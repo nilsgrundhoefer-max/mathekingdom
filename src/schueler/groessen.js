@@ -79,6 +79,12 @@ export function pruefeGroesse(aufgabe, eingabe) {
     return { richtig: false, fehlvorstellung: verwechselt ? 'einheit-art' : 'einheit-fehlt' };
   }
   const wert = inGrundeinheit(zahl, einheit);
+  // Klasse 6, Kapitel 10 (ADR 0060): Gerechnet wird mit π ≈ 3,14. Wer mit der π-Taste rechnet und sinnvoll rundet, liegt knapp darüber
+  // (78,54 cm² statt 78,5 cm²) und hat ebenfalls recht: `toleranz` nennt, wie weit das Ergebnis über der Lösung liegen darf.
+  if (aufgabe.toleranz && wert !== aufgabe.loesung) {
+    const k = leseKommazahl(zahl), genau = k ? (k.z * faktorVon(einheit)) / k.n : NaN;
+    if (genau > aufgabe.loesung && genau <= aufgabe.loesung + aufgabe.toleranz + 1e-9) return { richtig: true, fehlvorstellung: null };
+  }
   if (wert === aufgabe.loesung) {
     if (aufgabe.verlangt && einheit !== aufgabe.einheit) return { richtig: false, fehlvorstellung: 'einheit-verlangt', nachbessern: 'einheit' };
     return { richtig: true, fehlvorstellung: null };

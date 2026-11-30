@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.72 vom 30.11.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 6: „Flächenberechnungen“ mit 240 Aufgaben auf E. Du berechnest den Flächeninhalt von Dreieck, Parallelogramm und Trapez und findest fehlende Seiten und Höhen.
+- Am Kreis berechnest du Umfang und Flächeninhalt. Du rechnest mit π ≈ 3,14. Der Wert von der π-Taste zählt auch.
+- Zusammengesetzte Figuren zerlegst du in Teile oder ergänzt sie zu einem Rechteck.
+- Die Höhe ist in den Bildern gestrichelt und hat einen rechten Winkel.
+
+### Lehrkraft
+
+- Klasse 6, Kapitel 10 „Flächenberechnungen“ (ADR 0060): 10.1 Dreieck, 10.2 Parallelogramm, 10.3 Trapez, 10.4 Kreis, 10.5 zusammengesetzte Figuren. Jeder Meilenstein hat 2 Lernziele mit je 24 Aufgaben, alle nur auf E.
+- Das Tor zu Kapitel 10 öffnet sich beim Vorausarbeiten nur für Kinder mit dem Zielniveau E von selbst. Für alle anderen öffnet es die Lehrkraft.
+- Neue Fehlvorstellungen in der Auswertung: schräge Seite statt Höhe, Halbieren vergessen, Formel verwechselt, beim Trapez nur eine Seite, π vergessen, Teilfläche vergessen, Halbkreis als ganzer Kreis gerechnet.
+- Kreisaufgaben und längere Rechnungen in 10.5 sind Heftaufgaben mit Heftband.
+
 ## 0.71 vom 28.11.2026
 
 ### Schüler

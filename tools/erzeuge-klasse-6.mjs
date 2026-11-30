@@ -58,6 +58,11 @@ import { vergleichen69 } from './aufgaben/6-9-3-vergleichen.mjs';
 import { zunahme6 } from './aufgaben/6-9-4-zunahme.mjs';
 import { addieren69 } from './aufgaben/6-9-5-addieren.mjs';
 import { multiplizieren69 } from './aufgaben/6-9-6-multiplizieren.mjs';
+import { dreieck6 } from './aufgaben/6-10-1-dreieck.mjs';
+import { parallelogramm6 } from './aufgaben/6-10-2-parallelogramm.mjs';
+import { trapez6 } from './aufgaben/6-10-3-trapez.mjs';
+import { kreis6 } from './aufgaben/6-10-4-kreis.mjs';
+import { zusammengesetzt610 } from './aufgaben/6-10-5-zusammengesetzt.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0037)
@@ -121,6 +126,12 @@ const ERZEUGER = [
   [69469469, zunahme6],
   [69569569, addieren69],
   [69669669, multiplizieren69],
+  // Kapitel 10 (ADR 0060)
+  [61016101, dreieck6],
+  [61026102, parallelogramm6],
+  [61036103, trapez6],
+  [61046104, kreis6],
+  [61056105, zusammengesetzt610],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 

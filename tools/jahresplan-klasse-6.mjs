@@ -12,6 +12,7 @@ import { lernziele66, merkzettel66, wortspeicher66, voraussetzungen66, grundlage
 import { lernziele67, merkzettel67, wortspeicher67, voraussetzungen67, grundlagen67, bp67 } from './jahresplan-6-7.mjs';
 import { lernziele68, merkzettel68, wortspeicher68, voraussetzungen68, grundlagen68, bp68 } from './jahresplan-6-8.mjs';
 import { lernziele69, merkzettel69, wortspeicher69, voraussetzungen69, grundlagen69, bp69 } from './jahresplan-6-9.mjs';
+import { lernziele610, merkzettel610, wortspeicher610, voraussetzungen610, grundlagen610, bp610 } from './jahresplan-6-10.mjs';
 
 // `pflicht` (ADR 0044, 0045): Ein Meilenstein ist erst ab dieser Stufe verbindlich, hat aber Aufgaben auf allen Stufen.
 // `bp`: der Standard im Bildungsplan 2016 je Lernziel (ADR 0045, Quelle docs/quellen/niveaustufen-klasse-6.md).
@@ -134,11 +135,12 @@ const roh = [
     uk(6, 'Rationale Zahlen multiplizieren und dividieren', lernziele69[6], 'E'),
   ]],
   ['Flächenberechnungen', [
-    uk(1, 'Dreieck', ['Ich kann den Flächeninhalt von Dreiecken berechnen.'], 'E'),
-    uk(2, 'Parallelogramm', ['Ich kann den Flächeninhalt von Parallelogrammen berechnen.'], 'E'),
-    uk(3, 'Trapez', ['Ich kann den Flächeninhalt von Trapezen berechnen.'], 'E'),
-    uk(4, 'Kreis', ['Ich kann Umfang und Flächeninhalt von Kreisen berechnen.'], 'E'),
-    uk(5, 'Zusammengesetzte Figuren', ['Ich kann den Flächeninhalt zusammengesetzter Figuren berechnen.'], 'E'),
+    // Das ganze Kapitel trägt im Buch die Marke E (ADR 0045, 0060): Aufgaben nur auf E, 24 je Lernziel.
+    uk(1, 'Dreieck', lernziele610[1], 'E'),
+    uk(2, 'Parallelogramm', lernziele610[2], 'E'),
+    uk(3, 'Trapez', lernziele610[3], 'E'),
+    uk(4, 'Kreis', lernziele610[4], 'E'),
+    uk(5, 'Zusammengesetzte Figuren', lernziele610[5], 'E'),
   ]],
 ];
 
@@ -170,6 +172,7 @@ export const merkzettel = {
   ...merkzettel67,
   ...merkzettel68,
   ...merkzettel69,
+  ...merkzettel610,
 };
 
 // Wortspeicher je Unterkapitel: Wort, Niveaustufe, ab der es gezeigt und benutzt wird, und Erklärung.
@@ -232,6 +235,7 @@ export const wortspeicher = {
   ...wortspeicher67,
   ...wortspeicher68,
   ...wortspeicher69,
+  ...wortspeicher610,
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 liegen (ADR 0037).
@@ -256,6 +260,7 @@ const voraussetzungen = {
   ...voraussetzungen67,
   ...voraussetzungen68,
   ...voraussetzungen69,
+  ...voraussetzungen610,
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -280,6 +285,7 @@ const grundlagen = {
   ...grundlagen67,
   ...grundlagen68,
   ...grundlagen69,
+  ...grundlagen610,
 };
 
 // IDs: Kapitel "6.1", Unterkapitel "6.1.3", Lernziel "6.1.3-K2". Unterkapitel ohne feine Lernziele haben "6.2.1-L1".
@@ -289,7 +295,7 @@ export const kapitel = roh.map(([titel, unterkapitel], k) => ({
   unterkapitel: unterkapitel.map((u) => {
     const id = `6.${k + 1}.${u.nr}`;
     const paare = Array.isArray(u.lernziele) ? u.lernziele.map((text, i) => [`L${i + 1}`, text]) : Object.entries(u.lernziele);
-    const lernziele = paare.map(([kurz, text]) => ({ id: `${id}-${kurz}`, text, ...(merkzettel6[`${id}-${kurz}`] && { merkzettel: merkzettel6[`${id}-${kurz}`] }), voraussetzungen: voraussetzungen[`${id}-${kurz}`] ?? [], ...(grundlagen[`${id}-${kurz}`] && { grundlage: grundlagen[`${id}-${kurz}`] }), ...((bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`]) && { bp: bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`] }) }));
+    const lernziele = paare.map(([kurz, text]) => ({ id: `${id}-${kurz}`, text, ...(merkzettel6[`${id}-${kurz}`] && { merkzettel: merkzettel6[`${id}-${kurz}`] }), voraussetzungen: voraussetzungen[`${id}-${kurz}`] ?? [], ...(grundlagen[`${id}-${kurz}`] && { grundlage: grundlagen[`${id}-${kurz}`] }), ...((bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`] ?? bp610[`${id}-${kurz}`]) && { bp: bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`] ?? bp610[`${id}-${kurz}`] }) }));
     return { id, titel: u.titel, extra: false, ...(u.ab && { ab: u.ab }), ...(u.pflicht && { pflicht: u.pflicht }), lernziele, ...(merkzettel[id]?.heft && { heft: merkzettel[id].heft }), ...(wortspeicher[id] && { wortspeicher: wortspeicher[id] }) };
   }),
 }));

@@ -11,6 +11,7 @@ import { bGleichungen, bruchSprachMaengel, pruefeBruchAufgabe, bruchHatBild } fr
 import { rGleichungen, rationalSprachMaengel, pruefeRationalAufgabe, rationalHatBild } from './pruefe-rational.mjs';
 import { FIGURBILD, DREIECK_SONDER, DREIECK_ERGEBNIS, DREIECK_ARTEN, figurBildMaengel, figurBildZahlen, dreieckSprachMaengel } from './pruefe-dreiecke.mjs';
 import { pruefeQuaderAufgabe, qGleichungen } from './pruefe-quader.mjs';
+import { pruefeFlaechen6Aufgabe } from './pruefe-flaechen6.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
 import { KOERPERBILDER, KOERPER_SONDER, KOERPER_ERGEBNIS, KOERPER_ARTEN, koerperBildMaengel, koerperBildZahlen, koerperSprachMaengel, operatorMaengel, setzeUrteil } from './pruefe-koerper.mjs';
@@ -63,6 +64,9 @@ let koerperModus = false;
 // Klasse 6, Kapitel 6 (ADR 0049): Länge, Fläche und Volumen am Quader. Gleichungen, Format, Bild und Nachweis prüft tools/pruefe-quader.mjs.
 const istQuaderLernziel = (id) => id.startsWith('6.6.');
 let quaderModus = false;
+// Klasse 6, Kapitel 10 (ADR 0060): Dreieck, Parallelogramm, Trapez, Kreis. Format, Bild und Nachweis prüft tools/pruefe-flaechen6.mjs.
+const istFlaechen6Lernziel = (id) => id.startsWith('6.10.');
+let flaechen6Modus = false;
 // Klasse 6, Kapitel 7 (ADR 0050): Zuordnungen. Tabellen, Dreisatz, Schaubilder und Nachweise prüft tools/pruefe-zuordnungen.mjs.
 const istZuordnungLernziel = (id) => id.startsWith('6.7.');
 let zuordnungModus = false;
@@ -119,7 +123,7 @@ const EINHEITEN = /(?<=\d) (?:€|Euro|Cent|ct|cm|mm|km|m|kg|g|l|min|h|Einer|Zeh
 const GLEICHUNG = new RegExp(`(?<! [+−·:=≈] )(?<![\\d▢_(\\[A-Za-zÄÖÜäöüß\\u00a0])(${AUSDRUCK})((?: = ${AUSDRUCK})+)(?: Rest (\\d+))?(?! ?[+−·:=▢_\\d]| Rest)`, 'g');
 function gleichungenIn(text) {
   if (bruchModus) return bGleichungen(text);
-  if (quaderModus) return qGleichungen(text);
+  if (quaderModus || flaechen6Modus) return qGleichungen(text);
   if (zuordnungModus) return zGleichungen(text);
   // Kapitel 8: Brüche, Prozent und Grad („3⁄20 = 15 %“, „50 · 3,6° = 180°“).
   if (datenModus) return bGleichungen(String(text).replace(/°/g, ''));
@@ -228,7 +232,7 @@ function pruefeSprache(a) {
   if (istRationalLernziel(a.lernziel)) for (const x of rationalSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.[456789]\./.test(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[456789]|10)\./.test(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -2322,6 +2326,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   dreieckModus = istDreieckLernziel(a.lernziel);
   koerperModus = istKoerperLernziel(a.lernziel);
   quaderModus = istQuaderLernziel(a.lernziel);
+  flaechen6Modus = istFlaechen6Lernziel(a.lernziel);
   zuordnungModus = istZuordnungLernziel(a.lernziel);
   datenModus = istDatenLernziel(a.lernziel);
   setzeUrteil(a);
@@ -2339,6 +2344,11 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     quaderModus = false;
     if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
     if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
+    continue;
+  }
+  if (flaechen6Modus) {
+    for (const x of pruefeFlaechen6Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    flaechen6Modus = false;
     continue;
   }
   if (zuordnungModus) {
@@ -2410,6 +2420,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   bruchModus = BRUCHKAPITEL.includes(k.id);
   rationalModus = RATIONALKAPITEL.includes(k.id);
   quaderModus = k.id === '6.6';
+  flaechen6Modus = k.id === '6.10';
   zuordnungModus = k.id === '6.7';
   datenModus = k.id === '6.8';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
@@ -2433,6 +2444,7 @@ groessenModus = false;
 bruchModus = false;
 rationalModus = false;
 quaderModus = false;
+flaechen6Modus = false;
 zuordnungModus = false;
 datenModus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');

@@ -13,7 +13,7 @@ Seit Kapitel 3 dient zusätzlich die Niveauübersicht der Lehrkraft als Quelle: 
 - **M**: Meilenstein mit Aufgaben nur auf M und E, je zwölf. Für Schüler mit Zielniveau G ist er ein Abstecher und für den Kapitelabschluss nicht nötig.
 - **Pflicht ab M** (seit Kapitel 3, wie Klasse 7 nach ADR 0044): Aufgaben auf allen vier Stufen. Für ein Zielniveau unter M ist der Meilenstein ein freiwilliger Abstecher auf der eigenen Stufe. Das gilt für 3.2 Schrägbilder und 3.3 Grundriss und Aufriss, die der Bildungsplan erst auf M als Zeichnen verlangt.
 - **E**: Meilenstein mit Aufgaben nur auf E, 24 je Lernziel. Für alle anderen ein Abstecher; Schüler mit Zielniveau M dürfen ihn freiwillig versuchen.
-- Kapitel 10 trägt als Ganzes die Marke E: Aufgaben nur auf E. Das Tor öffnet die Lehrkraft für einzelne Schüler. Es wird zuletzt gebaut.
+- Kapitel 10 trägt als Ganzes die Marke E: Aufgaben nur auf E. Das Tor öffnet die Lehrkraft für einzelne Schüler; nur mit Zielniveau E öffnet es sich beim Vorausarbeiten von selbst (ADR 0060).
 - Alle übrigen Lernziele haben wie in Klasse 5 je sechs Aufgaben auf F, G, M und E.
 - Ab 1.3 „Brüche kürzen“ muss ein Bruch als Ergebnis vollständig gekürzt sein. Ein richtiger, aber ungekürzter Bruch gilt als fast richtig mit dem Hinweis „Kürze noch“ und kostet keinen Versuch. Davor zählt jeder gleichwertige Bruch.
 - Wo sich der Stoff mit Klasse 5 Kapitel 9 überschneidet (1.1, 1.5, 4.1), bleiben die Meilensteine und bekommen neue, anspruchsvollere Aufgaben. Die Lernziele aus Klasse 5 sind ihre Voraussetzungen; Brücken dürfen Aufgaben aus Klasse 5 zeigen.
@@ -148,6 +148,8 @@ Gebaut in Version 0.71 (ADR 0059): 12 Lernziele, zusammen 288 Aufgaben. 9.1 bis 
 | 10.4 | Kreis | E | Ich kann Umfang und Flächeninhalt von Kreisen berechnen. |
 | 10.5 | Zusammengesetzte Figuren | E | Ich kann den Flächeninhalt zusammengesetzter Figuren berechnen. |
 | 10.6 | Stop-Motion: Figuren in Bewegung | MK | entfällt |
+
+Gebaut in Version 0.72 (ADR 0060): 10 Lernziele, zusammen 240 Aufgaben, alle nur auf E. Jedes Unterkapitel hat ein zweites Lernziel für fehlende Größen, Sachaufgaben und das Begründen der Formel; 10.4 trennt Umfang und Flächeninhalt, 10.5 geradlinige Figuren und Figuren mit Kreisteilen. Gerechnet wird mit π ≈ 3,14, der Wert der π-Taste zählt auch. Neu ist das Bild für Figuren mit schrägen Seiten und Kreisteilen, am Raster oder als Skizze mit gestrichelter Höhe.
 
 ## Hinweis zu automatisch auswertbaren Aufgaben
 

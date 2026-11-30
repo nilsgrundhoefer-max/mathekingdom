@@ -1,10 +1,10 @@
 # Aufgaben Klasse 6: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-6.json` (2544 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-6.json` (2784 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2544).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2784).
 
 ## 6.1.1-B1: Ich kann Bruchteile an Bildern erkennen und darstellen, auch wenn sie größer als ein Ganzes sind.
 
@@ -8844,6 +8844,666 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Dividieren gelten dieselben Vorz
 - `23` AFB II · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Temperatur an 4 Tagen am Morgen. / Berechne den Mittelwert. _(Tabelle: Tag | Temperatur in °C / Montag | 3 / Dienstag | −7 / Mittwoch | −2 / Donnerstag | −6)_ Lösung: **-3 °C**. Typische Fehler: 3 (vorzeichen-division), -12 (sach-schritt-vergessen).
 - `24` AFB III · _Mit symbolischen Elementen umgehen_ · Berechne (−6) · (−2) : 2. Lösung: **6**. Typische Fehler: -6 (vorzeichen-division).
 
+## 6.10.1-D1: Ich kann den Flächeninhalt von Dreiecken berechnen.
+
+Grundlage, die F übt: Ein Rechteck am Raster mit einer Diagonale halbieren: Jedes Dreieck ist halb so groß wie das Rechteck
+
+Baut auf: 5.8.3-R1 (Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.), 5.5.2-S1 (Ich kann erkennen, ob Linien senkrecht zueinander sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grundseite und die Höhe an den Kästchen ab. Rechne dann A = g · h : 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **4,5 cm²**. Typische Fehler: 9 cm² (halbieren-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Lies die Maße ab und berechne den Flächeninhalt. / Grundseite: g = ▢ cm / Höhe: h = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Dreieck; Höhe gestrichelt mit rechtem Winkel)_ Lösung: g = **4**, h = **5**, A = **10**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **10,5 cm²**. Typische Fehler: 21 cm² (halbieren-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Dreiecke auf dem Raster. / Kreuze alle Figuren an, die den Flächeninhalt 6 cm² haben. _(Bild: Raster, 1 Feld = 1 cm²; A: Dreieck; B: Dreieck; C: Dreieck)_
+  - ☑ A
+  - ☐ B
+  - ☑ C
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Kreuze die Rechnung für den Flächeninhalt an. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck; Höhe gestrichelt mit rechtem Winkel)_
+  - ☐ A = 6 cm · 3 cm · 2
+  - ☐ A = 6 cm · 3 cm
+  - ☑ A = 6 cm · 3 cm : 2
+  - ☐ A = (6 cm + 3 cm) · 2
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Dreiecke auf dem Raster. / Ordne die Figuren nach dem Flächeninhalt. / Beginne mit dem kleinsten Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; A: Dreieck; B: Dreieck; C: Dreieck)_ _(Ordnen; die Karten liegen so da: C, A, B)_ Lösung: **A, C, B**
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 20 cm, 15 cm, 9 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **90 cm²**. Typische Fehler: 180 cm² (halbieren-vergessen), 150 cm² (hoehe-schraege-seite).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des Dreiecks. / Setze die Maße in die Formel ein. / A = ▢ cm · ▢ cm : 2 = ▢ cm² _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 8 cm, 10 cm, 8 cm)_ Lösung: g = **8**, h = **8**, A = **32**
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Grundseite g = 16 m und die Höhe h = 12 m. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **96 m²**. Typische Fehler: 192 m² (halbieren-vergessen), 120 m² (hoehe-schraege-seite).
+- `10` AFB III · _Argumentieren_ · Ole berechnet den Flächeninhalt des Dreiecks: / A = 9 cm · 12 cm = 108 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 9 cm, 13 cm, 12 cm)_
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 58,5 cm².
+  - ☐ Die Rechnung stimmt.
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 54 cm².
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Der Giebel von einem Haus hat die Form von einem Dreieck. / Das Bild zeigt die Maße. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 14 m, 15 m, 9 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **63 m²**. Typische Fehler: 126 m² (halbieren-vergessen), 105 m² (hoehe-schraege-seite).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Gesucht sind Dreiecke mit dem Flächeninhalt 36 cm². / Kreuze alle Dreiecke an, die passen.
+  - ☐ g = 12 cm, h = 3 cm
+  - ☑ g = 24 cm, h = 3 cm
+  - ☐ g = 13 cm, h = 6 cm
+  - ☑ g = 12 cm, h = 6 cm
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 19,5 cm, 19,5 cm, 18 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **175,5 cm²**. Typische Fehler: 351 cm² (halbieren-vergessen).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dreieck hat einen stumpfen Winkel. Die Höhe liegt außerhalb. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 4 cm, 5 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **10 cm²**. Typische Fehler: 20 cm² (halbieren-vergessen).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Grundseite g = 10 dm und die Höhe h = 60 cm. / Berechne den Flächeninhalt in cm². _(Größe eingeben, Einheit wählen aus cm², cm, cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **3000 cm²**. Typische Fehler: 300 cm² (einheiten-gemischt-multipliziert), 6000 cm² (halbieren-vergessen), 5000 cm² (hoehe-schraege-seite).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck wird verändert: / Die Grundseite wird verdoppelt. Die Höhe wird halbiert. / Gib an, wie sich der Flächeninhalt ändert.
+  - ☐ Er verdoppelt sich.
+  - ☑ Er bleibt gleich.
+  - ☐ Er vervierfacht sich.
+  - ☐ Er halbiert sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Die Rechnungen gehören zu drei Dreiecken. / Ordne jeder Rechnung den Flächeninhalt zu. Lösung: 22,5 cm · 9 cm : 2 → 101,25 cm², 5 cm · 6 cm : 2 → 15 cm², 6,5 cm · 3 cm : 2 → 9,75 cm²
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Grundseite g = 80 cm und die Höhe h = 80 cm. / Berechne den Flächeninhalt in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **32 dm²**. Typische Fehler: 320 dm² (umrechnungszahl-flaeche), 3,2 dm² (umrechnungszahl-flaeche), 64 dm² (halbieren-vergessen), 40 dm² (hoehe-schraege-seite).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild sind Strecken des Dreiecks mit Buchstaben benannt. / Kreuze an, welche Strecken du für den Flächeninhalt brauchst. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße z, x, y)_
+  - ☑ y und z
+  - ☐ x und y
+  - ☐ x und z
+- `20` AFB II · _Argumentieren_ · Ben berechnet den Flächeninhalt des Dreiecks: / A = 15 cm · 10 cm : 2 = 75 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 15 cm, 10 cm, 6 cm)_
+  - ☑ Die Rechnung stimmt nicht. Ben hat die schräge Seite statt der Höhe genommen. Richtig sind 45 cm².
+  - ☐ Die Rechnung stimmt nicht. Ben hat sich verrechnet. Richtig sind 90 cm².
+  - ☐ Die Rechnung stimmt.
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Der Giebel von einem Haus hat die Form von einem Dreieck. / Gegeben sind die Grundseite g = 12 m und die Höhe h = 8 m. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **48 m²**. Typische Fehler: 96 m² (halbieren-vergessen), 60 m² (hoehe-schraege-seite).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Der Giebel von einem Haus hat die Form von einem Dreieck. / Gegeben sind die Grundseite g = 9 m und die Höhe h = 4 m. / Die Fläche wird ganz mit Folie abgedeckt. / Eine Rolle Folie reicht für 2 m². / Berechne, wie viele Rollen man braucht. Lösung: **9**. Typische Fehler: 18 (halbieren-vergessen).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dach vom Burgturm hat vier gleiche Seitenflächen. Jede ist ein Dreieck. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 8 m, 10 m, 8 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **32 m²**. Typische Fehler: 64 m² (halbieren-vergessen), 40 m² (hoehe-schraege-seite).
+- `24` AFB III · _Mit symbolischen Elementen umgehen_ · Das Dreieck wurde mit einem zweiten gleichen Dreieck zu einem Parallelogramm ergänzt (gestrichelt). / Kreuze an, was das Bild zeigt. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck; Höhe gestrichelt mit rechtem Winkel)_
+  - ☐ Das Dreieck ist doppelt so groß wie das Parallelogramm. Deshalb gilt A = 2 · g · h.
+  - ☑ Das Dreieck ist halb so groß wie das Parallelogramm. Deshalb gilt A = g · h : 2.
+  - ☐ Das Dreieck ist so groß wie das Parallelogramm. Deshalb gilt A = g · h.
+
+## 6.10.1-D2: Ich kann fehlende Größen im Dreieck berechnen und Sachaufgaben dazu lösen.
+
+Grundlage, die F übt: Im Rechteck aus dem Flächeninhalt und einer Seite die andere Seite berechnen
+
+Baut auf: 6.10.1-D1 (Ich kann den Flächeninhalt von Dreiecken berechnen.), 5.8.3-R2 (Ich kann fehlende Seiten berechnen und Sachaufgaben zu Rechtecken lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe steht senkrecht auf der Grundseite. Sie kann auch außerhalb der Figur liegen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Lies die Maße für die Formel ab. / Grundseite: g = ▢ cm / Höhe: h = ▢ cm _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ Lösung: g = **4**, h = **2**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Ein Rechteck hat denselben Flächeninhalt. Es ist 4 cm breit. / Berechne die Länge von dem Rechteck. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2,5 cm**. Typische Fehler: 5 cm (halbieren-vergessen), 10 cm (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. Schräge Seiten sind beschriftet. / Bestimme den Umfang und den Flächeninhalt. / Umfang: u = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Dreieck; Maße 5 cm)_ Lösung: u = **12**, A = **6**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Ein zweites Dreieck hat denselben Flächeninhalt und die Grundseite g = 10 cm. / Berechne die Höhe. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2 cm**. Typische Fehler: 1 cm (halbieren-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Dreiecke auf dem Raster. / Berechne, um wie viel der Flächeninhalt von Figur A größer ist als der von Figur B. _(Bild: Raster, 1 Feld = 1 cm²; A: Dreieck; B: Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **1,5 cm²**. Typische Fehler: 13,5 cm² (sach-schritt-vergessen), 7,5 cm² (sach-schritt-vergessen), 3 cm² (halbieren-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck auf dem Raster. / Die Höhe wird verdreifacht. Die Grundseite bleibt gleich. / Berechne den neuen Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **45 cm²**. Typische Fehler: 15 cm² (sach-schritt-vergessen), 135 cm² (sach-schritt-vergessen).
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 35 cm². / Das Bild zeigt die anderen Maße. / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 14 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **5 cm**. Typische Fehler: 2,5 cm (halbieren-vergessen).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 96 dm² und die Höhe h = 12 dm. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **16 dm**. Typische Fehler: 8 dm (halbieren-vergessen), 4 dm (halbieren-vergessen).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 32 cm². / Die Höhe fehlt. Rechne rückwärts. / Doppelter Flächeninhalt: 2 · 32 cm² = ▢ cm² / Höhe: h = ▢ cm _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 8 cm, ?)_ Lösung: d = **64**, h = **8**
+- `10` AFB III · _Argumentieren_ · Ein Dreieck hat den Flächeninhalt A = 12 cm² und die Grundseite g = 6 cm. / Lina berechnet die Höhe: / h = 2 · 12 cm² : 6 cm = 4 cm / Prüfe die Rechnung.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 8 cm.
+  - ☑ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 2 cm.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Segel hat die Form von einem Dreieck. / Der Flächeninhalt ist A = 10 m². Bekannt ist die Grundseite g = 5 m. / Berechne die Höhe. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **4 m**. Typische Fehler: 2 m (halbieren-vergessen), 1 m (halbieren-vergessen).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 47,5 cm². / Berechne die Grundseite g. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße ?, 5 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **19 cm**. Typische Fehler: 9,5 cm (halbieren-vergessen).
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 22,5 cm². / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 10 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4,5 cm**.
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 19,5 dm² und die Höhe h = 6 dm. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **6,5 dm**. Typische Fehler: 3,25 dm (halbieren-vergessen).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 20 dm² und die Grundseite g = 100 cm. / Berechne die Höhe in cm. _(Größe eingeben, Einheit wählen aus cm, cm², cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **40 cm**. Typische Fehler: 4 cm (umrechnungszahl-flaeche), 0,4 cm (einheiten-gemischt-multipliziert), 20 cm (halbieren-vergessen), 10 cm (halbieren-vergessen).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck wird verändert: / Der Flächeninhalt soll gleich bleiben. Die Grundseite wird verdoppelt. / Gib an, wie sich die Höhe ändern muss.
+  - ☐ Sie bleibt gleich.
+  - ☑ Sie halbiert sich.
+  - ☐ Sie vervierfacht sich.
+  - ☐ Sie verdoppelt sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Dreieck. / Berechne den Umfang. _(Bild: Skizze, nicht maßstäblich; Dreieck; Maße 4 cm, 5 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**.
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Feld vor der Burg hat die Form von einem Dreieck. / Der Flächeninhalt ist 18 a. Bekannt ist die Grundseite g = 120 m. / Berechne die Höhe in m. _(Größe eingeben, Einheit wählen aus m, m², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **30 m**. Typische Fehler: 15 m (halbieren-vergessen), 7,5 m (halbieren-vergessen).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Zu jeder Figur gehört eine Formel für den Flächeninhalt. / Ordne zu. Lösung: Parallelogramm → A = g · h, Trapez → A = (a + c) · h : 2, Rechteck → A = a · b, Dreieck → A = g · h : 2
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet in der Gartenecke hat die Form von einem Dreieck. / Um das Beet soll ein Zaun. / Kreuze an, was dafür berechnet werden muss.
+  - ☑ der Umfang
+  - ☐ nur die Höhe
+  - ☐ der Flächeninhalt
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Wimpelkette am Burgtor näht Jonas 10 gleiche Wimpel. Jeder Wimpel ist ein Dreieck. / Gegeben sind die Grundseite g = 16 cm und die Höhe h = 6 cm. / Berechne den Flächeninhalt von allen 10 Wimpeln zusammen in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **4,8 dm²**. Typische Fehler: 0,48 dm² (sach-schritt-vergessen), 48 dm² (umrechnungszahl-flaeche), 9,6 dm² (halbieren-vergessen), 8 dm² (hoehe-schraege-seite).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Beet in der Gartenecke hat die Form von einem Dreieck. / Der Flächeninhalt ist 7,5 m². Bekannt ist die Höhe h = 3 m. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **5 m**. Typische Fehler: 2,5 m (halbieren-vergessen), 1,25 m (halbieren-vergessen).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dach vom Burgturm hat vier gleiche Seitenflächen. Jede ist ein Dreieck. / Der Flächeninhalt ist 42 m². / Berechne die fehlende Länge. _(Bild: Skizze, nicht maßstäblich; Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße ?, 6 m)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **14 m**. Typische Fehler: 7 m (halbieren-vergessen), 3,5 m (halbieren-vergessen).
+- `24` AFB III · _Argumentieren_ · Ein Segel hat die Form von einem Dreieck. / Gegeben sind die Grundseite g = 6 m und die Höhe h = 4 m. / Die Fläche wird ganz mit einer Plane abgedeckt. Die Plane ist 7 m² groß. / Prüfe, ob die Plane reicht.
+  - ☐ Nein, es fehlen 17 m².
+  - ☑ Nein, es fehlen 5 m².
+  - ☐ Ja, die Plane reicht.
+
+## 6.10.2-P1: Ich kann den Flächeninhalt von Parallelogrammen berechnen.
+
+Grundlage, die F übt: Am Raster ein Dreieck vom Parallelogramm abschneiden und auf der anderen Seite ansetzen: Es entsteht ein Rechteck
+
+Baut auf: 6.10.1-D1 (Ich kann den Flächeninhalt von Dreiecken berechnen.), 5.5.8-V2 (Ich kann Parallelogramm und Raute erkennen, beschreiben und ergänzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grundseite und die Höhe an den Kästchen ab. Die Höhe geht senkrecht nach oben. Rechne A = g · h.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **18 cm²**. Typische Fehler: 9 cm² (formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Lies die Maße ab und berechne den Flächeninhalt. / Grundseite: g = ▢ cm / Höhe: h = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Höhe gestrichelt mit rechtem Winkel)_ Lösung: g = **4**, h = **2**, A = **8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **12 cm²**. Typische Fehler: 6 cm² (formel-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Parallelogramme auf dem Raster. / Kreuze alle Figuren an, die den Flächeninhalt 8 cm² haben. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck; C: Viereck)_
+  - ☑ B
+  - ☐ C
+  - ☑ A
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Kreuze die Rechnung für den Flächeninhalt an. _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Höhe gestrichelt mit rechtem Winkel)_
+  - ☑ A = 6 cm · 4 cm
+  - ☐ A = 2 · (6 cm + 4 cm)
+  - ☐ A = 6 cm · 4 cm : 2
+  - ☐ A = 6 cm + 4 cm
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Parallelogramme auf dem Raster. / Ordne die Figuren nach dem Flächeninhalt. / Beginne mit dem kleinsten Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck; C: Viereck)_ _(Ordnen; die Karten liegen so da: B, C, A)_ Lösung: **A, B, C**
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 12 cm, 5 cm, 4 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **48 cm²**. Typische Fehler: 60 cm² (hoehe-schraege-seite), 3,4 cm² (umfang-flaeche-verwechselt), 24 cm² (formel-verwechselt).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des Parallelogramms. / Setze die Maße in die Formel ein. / A = ▢ cm · ▢ cm = ▢ cm² _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 11 cm, 10 cm, 6 cm)_ Lösung: g = **11**, h = **6**, A = **66**
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat die Grundseite g = 13 m und die Höhe h = 12 m. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **156 m²**. Typische Fehler: 195 m² (hoehe-schraege-seite), 0,056 m² (umfang-flaeche-verwechselt), 78 m² (formel-verwechselt).
+- `10` AFB III · _Argumentieren_ · Noah berechnet den Flächeninhalt des Parallelogramms: / A = 5 cm · 5 cm = 25 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 5 cm, 5 cm, 4 cm)_
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 20 cm².
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 2 cm².
+  - ☐ Die Rechnung stimmt.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parkplatz hat die Form von einem Parallelogramm. / Das Bild zeigt die Maße. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 8 m, 10 m, 8 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **64 m²**. Typische Fehler: 80 m² (hoehe-schraege-seite), 0,036 m² (umfang-flaeche-verwechselt), 32 m² (formel-verwechselt).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Gesucht sind Parallelogramme mit dem Flächeninhalt 72 cm². / Kreuze alle Parallelogramme an, die passen.
+  - ☑ g = 9 cm, h = 8 cm
+  - ☑ g = 8 cm, h = 9 cm
+  - ☐ g = 13 cm, h = 6 cm
+  - ☐ g = 12 cm, h = 12 cm
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 5,5 cm, 5 cm, 4 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **22 cm²**. Typische Fehler: 27,5 cm² (hoehe-schraege-seite), 2,1 cm² (umfang-flaeche-verwechselt), 11 cm² (formel-verwechselt).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 27 dm, 22,5 dm, 13,5 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **364,5 dm²**. Typische Fehler: 607,5 dm² (hoehe-schraege-seite), 0,99 dm² (umfang-flaeche-verwechselt), 182,25 dm² (formel-verwechselt).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat die Grundseite g = 6 dm und die Höhe h = 30 cm. / Berechne den Flächeninhalt in cm². _(Größe eingeben, Einheit wählen aus cm², cm, cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **1800 cm²**. Typische Fehler: 180 cm² (einheiten-gemischt-multipliziert), 3000 cm² (hoehe-schraege-seite), 22 cm² (umfang-flaeche-verwechselt), 900 cm² (formel-verwechselt).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm wird verändert: / Die Höhe wird verdreifacht. Die Grundseite bleibt gleich. / Gib an, wie sich der Flächeninhalt ändert.
+  - ☐ Er vervierfacht sich.
+  - ☑ Er verdreifacht sich.
+  - ☐ Er verdoppelt sich.
+  - ☐ Er bleibt gleich.
+  - ☐ Er halbiert sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Die Rechnungen gehören zu drei Parallelogrammen. / Ordne jeder Rechnung den Flächeninhalt zu. Lösung: 19,5 cm · 9 cm → 175,5 cm², 10,5 cm · 18 cm → 189 cm², 9 cm · 4,5 cm → 40,5 cm²
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat die Grundseite g = 60 cm und die Höhe h = 40 cm. / Berechne den Flächeninhalt in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **24 dm²**. Typische Fehler: 240 dm² (umrechnungszahl-flaeche), 2,4 dm² (umrechnungszahl-flaeche), 30 dm² (hoehe-schraege-seite), 0,22 dm² (umfang-flaeche-verwechselt), 12 dm² (formel-verwechselt).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild sind Strecken des Parallelogramms mit Buchstaben benannt. / Kreuze an, welche Strecken du für den Flächeninhalt brauchst. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße y, x, z)_
+  - ☑ y und z
+  - ☐ x und z
+  - ☐ x und y
+- `20` AFB II · _Argumentieren_ · Ida berechnet den Flächeninhalt des Parallelogramms: / A = 12 cm · 12 cm : 2 = 72 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 12 cm, 15 cm, 12 cm)_
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Ida hat sich verrechnet. Richtig sind 180 cm².
+  - ☑ Die Rechnung stimmt nicht. Ida hat durch 2 geteilt. Das gilt nur im Dreieck. Richtig sind 144 cm².
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Stück Stoff hat die Form von einem Parallelogramm. / Gegeben sind die Grundseite g = 50 cm und die Höhe h = 40 cm. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **2000 cm²**. Typische Fehler: 2500 cm² (hoehe-schraege-seite), 20 cm² (umfang-flaeche-verwechselt), 1000 cm² (formel-verwechselt).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form von einem Parallelogramm. / Gegeben sind die Grundseite g = 12 m und die Höhe h = 8 m. / Die Fläche wird ganz mit Folie abgedeckt. / Eine Rolle Folie reicht für 2 m². / Berechne, wie viele Rollen man braucht. Lösung: **48**. Typische Fehler: 96 (halbieren-vergessen), 24 (formel-verwechselt).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im Wappen der Burg liegt ein schräger Balken. Er hat die Form von einem Parallelogramm. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 15 cm, 10 cm, 6 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **90 cm²**. Typische Fehler: 150 cm² (hoehe-schraege-seite), 5 cm² (umfang-flaeche-verwechselt), 45 cm² (formel-verwechselt).
+- `24` AFB III · _Mit symbolischen Elementen umgehen_ · Vom Parallelogramm wird links ein Dreieck abgeschnitten und rechts wieder angesetzt (gestrichelt). / Kreuze an, was das Bild zeigt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_
+  - ☐ Die Fläche wird halb so groß. Deshalb gilt A = g · h : 2.
+  - ☐ Es entsteht ein Rechteck mit den Seiten g und b. Deshalb gilt A = g · b.
+  - ☑ Es entsteht ein Rechteck mit den Seiten g und h. Deshalb gilt A = g · h.
+
+## 6.10.2-P2: Ich kann fehlende Größen im Parallelogramm berechnen und die Formel am Bild begründen.
+
+Grundlage, die F übt: Im Rechteck aus dem Flächeninhalt und einer Seite die andere Seite berechnen
+
+Baut auf: 6.10.2-P1 (Ich kann den Flächeninhalt von Parallelogrammen berechnen.), 5.8.3-R2 (Ich kann fehlende Seiten berechnen und Sachaufgaben zu Rechtecken lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe steht senkrecht auf der Grundseite. Sie kann auch außerhalb der Figur liegen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Lies die Maße für die Formel ab. / Grundseite: g = ▢ cm / Höhe: h = ▢ cm _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ Lösung: g = **3**, h = **2**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Ein Rechteck hat denselben Flächeninhalt. Es ist 6 cm breit. / Berechne die Länge von dem Rechteck. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2 cm**. Typische Fehler: 4 cm (halbieren-vergessen), 12 cm (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. Schräge Seiten sind beschriftet. / Bestimme den Umfang und den Flächeninhalt. / Umfang: u = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Maße 5 cm, 5 cm)_ Lösung: u = **20**, A = **20**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Ein Parallelogramm hat denselben Flächeninhalt und die Grundseite g = 12 cm. / Berechne die Höhe. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **1 cm**. Typische Fehler: 2 cm (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Parallelogramme auf dem Raster. / Berechne, um wie viel der Flächeninhalt von Figur B größer ist als der von Figur A. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **10 cm²**. Typische Fehler: 22 cm² (sach-schritt-vergessen), 16 cm² (sach-schritt-vergessen), 20 cm² (halbieren-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm auf dem Raster. / Die Höhe wird verdoppelt. Die Grundseite bleibt gleich. / Berechne den neuen Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **24 cm²**. Typische Fehler: 12 cm² (sach-schritt-vergessen), 48 cm² (sach-schritt-vergessen).
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 156 cm². / Das Bild zeigt die anderen Maße. / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 13 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 24 cm (formel-verwechselt), 15,6 cm (umfang-flaeche-verwechselt).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 216 dm² und die Höhe h = 12 dm. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **18 dm**. Typische Fehler: 36 dm (formel-verwechselt), 216 dm (umfang-flaeche-verwechselt).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 126 cm². / Die Höhe fehlt. Rechne rückwärts. / Höhe: 126 cm² : 14 cm = ▢ cm / Probe: 14 cm · ▢ cm = ▢ cm² _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 14 cm, ?)_ Lösung: h = **9**, p = **9**, A = **126**
+- `10` AFB III · _Argumentieren_ · Ein Parallelogramm hat den Flächeninhalt A = 60 cm² und die Grundseite g = 10 cm. / Noah berechnet die Höhe: / h = 2 · 60 cm² : 10 cm = 12 cm / Prüfe die Rechnung.
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 3 cm.
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 6 cm.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form von einem Parallelogramm. / Der Flächeninhalt ist A = 112 m². Bekannt ist die Grundseite g = 14 m. / Berechne die Höhe. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **8 m**. Typische Fehler: 16 m (formel-verwechselt), 1120 m (umfang-flaeche-verwechselt).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 24 cm². / Berechne die Grundseite g. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße ?, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **8 cm**. Typische Fehler: 16 cm (formel-verwechselt), 2,4 cm (umfang-flaeche-verwechselt).
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 297 cm². / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 16,5 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **18 cm**. Typische Fehler: 36 cm (formel-verwechselt), 29,7 cm (umfang-flaeche-verwechselt).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 4,5 dm² und die Höhe h = 1,5 dm. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **3 dm**. Typische Fehler: 6 dm (formel-verwechselt), 4,5 dm (umfang-flaeche-verwechselt).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat den Flächeninhalt A = 104 dm² und die Grundseite g = 130 cm. / Berechne die Höhe in cm. _(Größe eingeben, Einheit wählen aus cm, cm², cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **80 cm**. Typische Fehler: 8 cm (umrechnungszahl-flaeche), 0,8 cm (einheiten-gemischt-multipliziert), 160 cm (formel-verwechselt), 1040 cm (umfang-flaeche-verwechselt).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm wird verändert: / Der Flächeninhalt soll gleich bleiben. Die Grundseite wird halbiert. / Gib an, wie sich die Höhe ändern muss.
+  - ☑ Sie verdoppelt sich.
+  - ☐ Sie halbiert sich.
+  - ☐ Sie bleibt gleich.
+  - ☐ Sie vervierfacht sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Parallelogramm. / Berechne den Umfang. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 5 cm, 5 cm, 5 cm, 5 cm, 4 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **20 cm**. Typische Fehler: 18 cm (hoehe-schraege-seite).
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Wiese unter der Burg hat die Form von einem Parallelogramm. / Der Flächeninhalt ist 36 a. Bekannt ist die Grundseite g = 90 m. / Berechne die Höhe in m. _(Größe eingeben, Einheit wählen aus m, m², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **40 m**. Typische Fehler: 80 m (formel-verwechselt), 36 000 m (umfang-flaeche-verwechselt).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Parallelogramme auf dem Raster. / Kreuze die richtige Aussage an. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck; C: Viereck)_
+  - ☐ Figur A hat den größten Flächeninhalt, denn sie ist ein Rechteck.
+  - ☐ Figur C hat den größten Flächeninhalt, denn sie hat die längsten schrägen Seiten.
+  - ☑ Alle drei haben denselben Flächeninhalt, denn Grundseite und Höhe sind gleich.
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form von einem Parallelogramm. / Auf dem Beet sollen überall Blumen wachsen. / Kreuze an, was dafür berechnet werden muss.
+  - ☑ der Flächeninhalt
+  - ☐ der Umfang
+  - ☐ nur die Höhe
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rittersaal liegen 8 gleiche Fliesen in einer Reihe. Jede Fliese ist ein Parallelogramm. / Gegeben sind die Grundseite g = 18 cm und die Höhe h = 8 cm. / Berechne den Flächeninhalt von allen 8 Fliesen zusammen in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **11,52 dm²**. Typische Fehler: 1,44 dm² (sach-schritt-vergessen), 115,2 dm² (umrechnungszahl-flaeche), 14,4 dm² (hoehe-schraege-seite), 0,448 dm² (umfang-flaeche-verwechselt), 5,76 dm² (formel-verwechselt).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parkplatz hat die Form von einem Parallelogramm. / Der Flächeninhalt ist 135 m². Bekannt ist die Höhe h = 9 m. / Berechne die Grundseite g. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **15 m**. Typische Fehler: 30 m (formel-verwechselt), 1350 m (umfang-flaeche-verwechselt).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im Wappen der Burg liegt ein schräger Balken. Er hat die Form von einem Parallelogramm. / Der Flächeninhalt ist 104 cm². / Berechne die fehlende Länge. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße ?, 8 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **13 cm**. Typische Fehler: 26 cm (formel-verwechselt), 10,4 cm (umfang-flaeche-verwechselt).
+- `24` AFB III · _Argumentieren_ · Ein Parkplatz hat die Form von einem Parallelogramm. / Gegeben sind die Grundseite g = 7 m und die Höhe h = 4 m. / Die Fläche wird ganz mit einer Plane abgedeckt. Die Plane ist 30 m² groß. / Prüfe, ob die Plane reicht.
+  - ☐ Nein, es fehlen 28 m².
+  - ☑ Ja, die Plane reicht.
+  - ☐ Nein, es fehlen 16 m².
+
+## 6.10.3-T1: Ich kann den Flächeninhalt von Trapezen berechnen.
+
+Grundlage, die F übt: Ein Trapez am Raster in ein Rechteck und Dreiecke zerlegen und die Kästchen zählen
+
+Baut auf: 6.10.2-P1 (Ich kann den Flächeninhalt von Parallelogrammen berechnen.), 5.5.9-V3 (Ich kann Drachen und Trapez erkennen, beschreiben und ergänzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die beiden parallelen Seiten und die Höhe an den Kästchen ab. Rechne A = (a + c) · h : 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **22 cm²**. Typische Fehler: 44 cm² (halbieren-vergessen), 14 cm² (trapez-nur-eine-seite), 28 cm² (trapez-nur-eine-seite).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Lies die Maße ab und berechne den Flächeninhalt. / Seite unten: a = ▢ cm / Seite oben: c = ▢ cm / Höhe: h = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Höhe gestrichelt mit rechtem Winkel)_ Lösung: a = **9**, c = **5**, h = **4**, A = **28**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Bestimme den Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **8 cm²**. Typische Fehler: 16 cm² (halbieren-vergessen), 5 cm² (trapez-nur-eine-seite), 10 cm² (trapez-nur-eine-seite).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Trapeze auf dem Raster. / Kreuze alle Figuren an, die den Flächeninhalt 10,5 cm² haben. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck; C: Viereck)_
+  - ☑ A
+  - ☐ C
+  - ☑ B
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Kreuze die Rechnung für den Flächeninhalt an. _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Höhe gestrichelt mit rechtem Winkel)_
+  - ☑ A = (6 cm + 4 cm) · 2 cm : 2
+  - ☐ A = 6 cm · 2 cm : 2
+  - ☐ A = 6 cm + 4 cm + 2 cm
+  - ☐ A = (6 cm + 4 cm) · 2 cm
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei Trapeze auf dem Raster. / Ordne die Figuren nach dem Flächeninhalt. / Beginne mit dem kleinsten Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck; C: Viereck)_ _(Ordnen; die Karten liegen so da: B, A, C)_ Lösung: **A, B, C**
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 11 cm, 6 cm, 5 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **25,5 cm²**. Typische Fehler: 51 cm² (halbieren-vergessen), 16,5 cm² (trapez-nur-eine-seite), 33 cm² (trapez-nur-eine-seite), 42,5 cm² (hoehe-schraege-seite).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des Trapezes. / Setze die Maße in die Formel ein. / A = (▢ cm + ▢ cm) · ▢ cm : 2 = ▢ cm² _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 14 cm, 8 cm, 13 cm, 12 cm)_ Lösung: a = **14**, c = **8**, h = **12**, A = **132**
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Seite a = 10 m, die Seite c = 2 m und die Höhe h = 3 m. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **18 m²**. Typische Fehler: 36 m² (halbieren-vergessen), 15 m² (trapez-nur-eine-seite), 30 m² (trapez-nur-eine-seite).
+- `10` AFB III · _Argumentieren_ · Paul berechnet den Flächeninhalt des Trapezes: / A = (12 cm + 2 cm) · 8 cm = 112 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 12 cm, 2 cm, 10 cm, 8 cm)_
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 48 cm².
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 56 cm².
+  - ☐ Die Rechnung stimmt.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form von einem Trapez. / Das Bild zeigt die Maße. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 11 m, 5 m, 13 m, 12 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **96 m²**. Typische Fehler: 192 m² (halbieren-vergessen), 66 m² (trapez-nur-eine-seite), 132 m² (trapez-nur-eine-seite), 104 m² (hoehe-schraege-seite).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Gesucht sind Trapeze mit dem Flächeninhalt 36 cm². / Kreuze alle Trapeze an, die passen.
+  - ☐ a = 12 cm, c = 1 cm, h = 6 cm
+  - ☑ a = 23 cm, c = 1 cm, h = 3 cm
+  - ☐ a = 5 cm, c = 1 cm, h = 6 cm
+  - ☐ a = 18 cm, c = 8 cm, h = 4 cm
+  - ☑ a = 7 cm, c = 5 cm, h = 6 cm
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 8 cm, 3,5 cm, 6,5 cm, 6 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **34,5 cm²**. Typische Fehler: 69 cm² (halbieren-vergessen), 24 cm² (trapez-nur-eine-seite), 48 cm² (trapez-nur-eine-seite).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Maße 16,5 dm, 7,5 dm, 12 dm, 15 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **144 dm²**. Typische Fehler: 288 dm² (halbieren-vergessen), 99 dm² (trapez-nur-eine-seite), 198 dm² (trapez-nur-eine-seite), 180 dm² (hoehe-schraege-seite).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Seite a = 6,5 dm, die Seite c = 15 cm und die Höhe h = 30 cm. / Berechne den Flächeninhalt in cm². _(Größe eingeben, Einheit wählen aus cm², cm, cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **1200 cm²**. Typische Fehler: 120 cm² (einheiten-gemischt-multipliziert), 2400 cm² (halbieren-vergessen), 975 cm² (trapez-nur-eine-seite), 1950 cm² (trapez-nur-eine-seite), 2000 cm² (hoehe-schraege-seite).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Trapez wird verändert: / Die Seiten a und c werden beide verdoppelt. Die Höhe wird halbiert. / Gib an, wie sich der Flächeninhalt ändert.
+  - ☐ Er verdoppelt sich.
+  - ☑ Er bleibt gleich.
+  - ☐ Er vervierfacht sich.
+  - ☐ Er halbiert sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Die Rechnungen gehören zu drei Trapezen. / Ordne jeder Rechnung den Flächeninhalt zu. Lösung: (15 cm + 9 cm) · 6 cm : 2 → 72 cm², (10 cm + 3,5 cm) · 6 cm : 2 → 40,5 cm², (19,5 cm + 4,5 cm) · 18 cm : 2 → 216 cm²
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Seite a = 170 cm, die Seite c = 70 cm und die Höhe h = 60 cm. / Berechne den Flächeninhalt in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **72 dm²**. Typische Fehler: 720 dm² (umrechnungszahl-flaeche), 7,2 dm² (umrechnungszahl-flaeche), 144 dm² (halbieren-vergessen), 51 dm² (trapez-nur-eine-seite), 102 dm² (trapez-nur-eine-seite), 120 dm² (hoehe-schraege-seite).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild sind Strecken des Trapezes mit Buchstaben benannt. / Kreuze an, welche Strecken du für den Flächeninhalt brauchst. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße w, z, x, y)_
+  - ☐ x, y und z
+  - ☐ w, x und z
+  - ☑ w, y und z
+- `20` AFB II · _Argumentieren_ · Lina berechnet den Flächeninhalt des Trapezes: / A = (12 cm + 2 cm) · 13 cm : 2 = 91 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 12 cm, 2 cm, 13 cm, 12 cm)_
+  - ☐ Die Rechnung stimmt.
+  - ☑ Die Rechnung stimmt nicht. Lina hat die schräge Seite statt der Höhe genommen. Richtig sind 84 cm².
+  - ☐ Die Rechnung stimmt nicht. Lina hat sich verrechnet. Richtig sind 168 cm².
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Dachfläche hat die Form von einem Trapez. / Gegeben sind die Seite a = 10 m, die Seite c = 4 m und die Höhe h = 4 m. / Berechne den Flächeninhalt. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **28 m²**. Typische Fehler: 56 m² (halbieren-vergessen), 20 m² (trapez-nur-eine-seite), 40 m² (trapez-nur-eine-seite), 35 m² (hoehe-schraege-seite).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat die Form von einem Trapez. / Gegeben sind die Seite a = 13 m, die Seite c = 8 m und die Höhe h = 4 m. / Die Fläche wird ganz mit Folie abgedeckt. / Eine Rolle Folie reicht für 3 m². / Berechne, wie viele Rollen man braucht. Lösung: **14**. Typische Fehler: 28 (halbieren-vergessen), 42 (sach-schritt-vergessen), 7 (formel-verwechselt).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Der Burggraben hat im Querschnitt die Form von einem Trapez. / Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 18 m, 7 m, 10 m, 6 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **75 m²**. Typische Fehler: 150 m² (halbieren-vergessen), 54 m² (trapez-nur-eine-seite), 108 m² (trapez-nur-eine-seite), 125 m² (hoehe-schraege-seite).
+- `24` AFB III · _Mit symbolischen Elementen umgehen_ · Das Trapez wurde mit einem zweiten gleichen Trapez zu einem Parallelogramm ergänzt (gestrichelt). / Kreuze an, was das Bild zeigt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Höhe gestrichelt mit rechtem Winkel)_
+  - ☐ Das Parallelogramm hat die Grundseite a. Das Trapez ist halb so groß. Deshalb gilt A = a · h : 2.
+  - ☑ Das Parallelogramm hat die Grundseite a + c. Das Trapez ist halb so groß. Deshalb gilt A = (a + c) · h : 2.
+  - ☐ Das Parallelogramm hat die Grundseite a + c. Das Trapez ist genauso groß. Deshalb gilt A = (a + c) · h.
+
+## 6.10.3-T2: Ich kann fehlende Größen im Trapez berechnen und Sachaufgaben dazu lösen.
+
+Grundlage, die F übt: Die beiden parallelen Seiten im Trapez finden und addieren
+
+Baut auf: 6.10.3-T1 (Ich kann den Flächeninhalt von Trapezen berechnen.), 5.8.3-R2 (Ich kann fehlende Seiten berechnen und Sachaufgaben zu Rechtecken lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe steht senkrecht auf der Grundseite. Sie kann auch außerhalb der Figur liegen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Lies die Maße für die Formel ab. / Seite unten: a = ▢ cm / Seite oben: c = ▢ cm / Höhe: h = ▢ cm _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ Lösung: a = **7**, c = **5**, h = **3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Ein Rechteck hat denselben Flächeninhalt. Es ist 3 cm breit. / Berechne die Länge von dem Rechteck. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **5,5 cm**. Typische Fehler: 11 cm (halbieren-vergessen), 16,5 cm (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. Schräge Seiten sind beschriftet. / Bestimme den Umfang und den Flächeninhalt. / Umfang: u = ▢ cm / Flächeninhalt: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck; Maße 5 cm)_ Lösung: u = **22**, A = **21**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Ein Parallelogramm hat denselben Flächeninhalt und die Grundseite g = 3 cm. / Berechne die Höhe. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **5,5 cm**. Typische Fehler: 11 cm (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Trapeze auf dem Raster. / Berechne, um wie viel der Flächeninhalt von Figur A größer ist als der von Figur B. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck; B: Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **9 cm²**. Typische Fehler: 19 cm² (sach-schritt-vergessen), 14 cm² (sach-schritt-vergessen), 18 cm² (halbieren-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez auf dem Raster. / Die Höhe wird verdreifacht. Die Seiten a und c bleiben gleich. / Berechne den neuen Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **84 cm²**. Typische Fehler: 28 cm² (sach-schritt-vergessen), 252 cm² (sach-schritt-vergessen).
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 132 cm². / Das Bild zeigt die anderen Maße. / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 14 cm, 8 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 6 cm (halbieren-vergessen).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 16,5 dm², die Seite a = 8 dm und die Höhe h = 3 dm. / Berechne die Seite c. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **3 dm**. Typische Fehler: 11 dm (sach-schritt-vergessen).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 18 cm². / Die Höhe fehlt. Rechne rückwärts. / Doppelter Flächeninhalt: 2 · 18 cm² = ▢ cm² / Summe der parallelen Seiten: 7 cm + 2 cm = ▢ cm / Höhe: h = ▢ cm _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 7 cm, 2 cm, ?)_ Lösung: d = **36**, s = **9**, h = **4**
+- `10` AFB III · _Argumentieren_ · Ein Trapez hat den Flächeninhalt A = 48 cm², die Seite a = 13 cm und die Seite c = 3 cm. / Jonas berechnet die Höhe: / h = 48 cm² : 16 cm = 3 cm / Prüfe die Rechnung.
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 6 cm.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 12 cm.
+  - ☐ Die Rechnung stimmt.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Dachfläche hat die Form von einem Trapez. / Der Flächeninhalt ist A = 44 m². Bekannt ist die Seite a = 9 m und die Seite c = 2 m. / Berechne die Höhe. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **8 m**. Typische Fehler: 4 m (halbieren-vergessen).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 66 cm². / Berechne die Seite c. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 16 cm, ?, 6 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **6 cm**. Typische Fehler: 22 cm (sach-schritt-vergessen).
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 175,5 cm². / Berechne die Höhe. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 27 cm, 12 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **9 cm**. Typische Fehler: 4,5 cm (halbieren-vergessen), 13 cm (trapez-nur-eine-seite).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 18,75 dm², die Seite a = 8,5 dm und die Höhe h = 3 dm. / Berechne die Seite c. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **4 dm**. Typische Fehler: 12,5 dm (sach-schritt-vergessen).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat den Flächeninhalt A = 92 dm² und die Seite a = 160 cm und die Seite c = 70 cm. / Berechne die Höhe in cm. _(Größe eingeben, Einheit wählen aus cm, cm², cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **80 cm**. Typische Fehler: 8 cm (umrechnungszahl-flaeche), 0,8 cm (einheiten-gemischt-multipliziert), 40 cm (halbieren-vergessen), 115 cm (trapez-nur-eine-seite).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Trapez wird verändert: / Der Flächeninhalt soll gleich bleiben. Die Seiten a und c werden beide verdoppelt. / Gib an, wie sich die Höhe ändern muss.
+  - ☐ Sie verdoppelt sich.
+  - ☐ Sie vervierfacht sich.
+  - ☐ Sie bleibt gleich.
+  - ☑ Sie halbiert sich.
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Trapez. / Berechne den Umfang. _(Bild: Skizze, nicht maßstäblich; Viereck; Maße 12 cm, 10 cm, 4 cm, 6 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **32 cm**.
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Acker neben der Burg hat die Form von einem Trapez. / Der Flächeninhalt ist 38 a. Bekannt ist die Seite a = 120 m und die Seite c = 70 m. / Berechne die Höhe in m. _(Größe eingeben, Einheit wählen aus m, m², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **40 m**. Typische Fehler: 20 m (halbieren-vergessen).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez wurde ausgemessen und berechnet. / Kreuze alle Angaben an, die ein Flächeninhalt sein können.
+  - ☐ 2,4 m
+  - ☐ 12 cm
+  - ☑ 25 mm²
+  - ☑ 4 a
+  - ☐ 7 dm³
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat die Form von einem Trapez. / Auf dem ganzen Grundstück wird Rasen gesät. / Kreuze an, was dafür berechnet werden muss.
+  - ☑ der Flächeninhalt
+  - ☐ der Umfang
+  - ☐ nur die Höhe
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · Für das Burgmodell sägt Ali 9 gleiche Bretter. Jedes Brett ist ein Trapez. / Gegeben sind die Seite a = 32 cm, die Seite c = 8 cm und die Höhe h = 12 cm. / Berechne den Flächeninhalt von allen 9 Brettern zusammen in dm². _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **21,6 dm²**. Typische Fehler: 2,4 dm² (sach-schritt-vergessen), 216 dm² (umrechnungszahl-flaeche), 43,2 dm² (halbieren-vergessen), 17,28 dm² (trapez-nur-eine-seite), 34,56 dm² (trapez-nur-eine-seite), 36 dm² (hoehe-schraege-seite).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Dachfläche hat die Form von einem Trapez. / Der Flächeninhalt ist 171 m². Bekannt ist die Seite a = 21 m und die Höhe h = 12 m. / Berechne die Seite c. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **7,5 m**. Typische Fehler: 28,5 m (sach-schritt-vergessen).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Der Burggraben hat im Querschnitt die Form von einem Trapez. / Der Flächeninhalt ist 78 m². / Berechne die fehlende Länge. _(Bild: Skizze, nicht maßstäblich; Viereck; Höhe gestrichelt mit rechtem Winkel; Maße 19 m, ?, 6 m)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **7 m**. Typische Fehler: 26 m (sach-schritt-vergessen).
+- `24` AFB III · _Argumentieren_ · Ein Grundstück hat die Form von einem Trapez. / Gegeben sind die Seite a = 15 m, die Seite c = 5 m und die Höhe h = 6 m. / Die Fläche wird ganz mit einer Plane abgedeckt. Die Plane ist 57 m² groß. / Prüfe, ob die Plane reicht.
+  - ☑ Nein, es fehlen 3 m².
+  - ☐ Nein, es fehlen 63 m².
+  - ☐ Ja, die Plane reicht.
+
+## 6.10.4-K1: Ich kann den Umfang von Kreisen berechnen.
+
+Grundlage, die F übt: Am Kreis Radius und Durchmesser zeigen: Der Durchmesser ist doppelt so lang wie der Radius
+
+Baut auf: 5.7.1-R1 (Ich kann Mittelpunkt, Radius und Durchmesser eines Kreises erkennen und bestimmen.), 6.5.3-M1 (Ich kann eine Dezimalzahl mit einer natürlichen Zahl multiplizieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht einmal ganz durch den Kreis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kreis mit dem Mittelpunkt M auf dem Raster. / Ein Feld ist 1 m breit. Lies ab. / Radius: r = ▢ m / Durchmesser: d = ▢ m _(Bild: Raster, 1 Feld = 1 m²; Kreis)_ Lösung: r = **3**, d = **6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis auf dem Raster. / Ein Feld ist 1 dm breit. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 dm²; Kreis)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **18,84 dm**. Typische Fehler: 9,42 dm (radius-durchmesser), 6 dm (pi-vergessen), 37,68 dm (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Am Kreis gibt es feste Begriffe. / Ordne jedem Begriff die Erklärung zu. Lösung: Mittelpunkt → Punkt genau in der Mitte, Radius → Strecke von M bis zur Kreislinie, Umfang → Länge der Kreislinie, Durchmesser → Strecke durch M quer durch den Kreis
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Kreise auf dem Raster. / Der Durchmesser von Kreis B ist doppelt so groß wie der von Kreis A. / Vergleiche die Umfänge und kreuze an. _(Bild: Raster, 1 Feld = 1 dm²; A: Kreis; B: Kreis)_
+  - ☐ Der Umfang von Kreis B ist gleich groß wie der von Kreis A.
+  - ☑ Der Umfang von Kreis B ist doppelt so groß wie der von Kreis A.
+  - ☐ Der Umfang von Kreis B ist viermal so groß wie der von Kreis A.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis auf dem Raster. / Ein Feld ist 1 dm breit. / Berechne den Umfang mit π ≈ 3,14. Rechne im Heft. / Durchmesser: d = ▢ dm / Umfang: u = ▢ dm _(Bild: Raster, 1 Feld = 1 dm²; Kreis)_ Lösung: d = **6**, u = **18,84**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Durchmesser d = 50 m. / Überschlage im Kopf. Kreuze die beste Schätzung für den Umfang an.
+  - ☐ etwa 50 m
+  - ☐ etwa 75 m
+  - ☐ etwa 300 m
+  - ☑ etwa 150 m
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis mit seinem Durchmesser. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Kreis; Maße 4 m)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **12,56 m**. Typische Fehler: 6,28 m (radius-durchmesser), 4 m (pi-vergessen), 25,12 m (radius-durchmesser).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis mit seinem Radius. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Kreis; Maße 2 m)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **12,56 m**. Typische Fehler: 6,28 m (radius-durchmesser), 4 m (pi-vergessen), 25,12 m (radius-durchmesser).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Durchmesser d = 20 cm. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **62,8 cm**. Typische Fehler: 31,4 cm (radius-durchmesser), 20 cm (pi-vergessen), 125,6 cm (radius-durchmesser).
+- `10` AFB III · _Argumentieren_ · Ein Kreis hat den Radius r = 6 dm. / Ole rechnet mit π ≈ 3,14: / u = 3,14 · 6 dm = 18,84 dm / Prüfe die Rechnung.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 9,42 dm.
+  - ☐ Die Rechnung stimmt.
+  - ☑ Die Rechnung stimmt nicht. Richtig sind 37,68 dm.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein rundes Blumenbeet hat den Radius r = 1,5 m. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **9,42 m**. Typische Fehler: 4,71 m (radius-durchmesser), 3 m (pi-vergessen), 18,84 m (radius-durchmesser).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Gesucht sind Kreise mit dem Umfang 94,2 cm. / Kreuze alle Kreise an, die passen. Rechne mit π ≈ 3,14.
+  - ☐ r = 30 cm
+  - ☐ d = 15 cm
+  - ☑ d = 30 cm
+  - ☐ d = 70 cm
+  - ☑ r = 15 cm
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Durchmesser d = 6,5 m. / Berechne den Umfang. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **20,41 m**. Typische Fehler: 10,205 m (radius-durchmesser), 6,5 m (pi-vergessen), 40,82 m (radius-durchmesser).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Umfang u = 15,7 dm. / Berechne den Durchmesser. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **5 dm**. Typische Fehler: 2,5 dm (radius-durchmesser), 10 dm (radius-durchmesser).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Umfang u = 37,68 m. / Berechne den Radius. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **6 m**. Typische Fehler: 12 m (radius-durchmesser), 24 m (radius-durchmesser).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Durchmesser d = 100 cm. / Berechne den Umfang in m. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **3,14 m**. Typische Fehler: 31,4 m (einheit-verlangt), 1,57 m (radius-durchmesser), 1 m (pi-vergessen).
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Fenster hat oben einen Halbkreis mit dem Durchmesser d = 70 cm. / Berechne die Länge von dem Bogen. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Halbkreis; Maße 70 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **109,9 cm**. Typische Fehler: 219,8 cm (halbkreis-ganz), 35 cm (pi-vergessen).
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Rad hat den Durchmesser d = 40 cm. / Berechne, wie weit das Rad bei 100 Umdrehungen rollt. Gib das Ergebnis in m an. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **125,6 m**. Typische Fehler: 1,256 m (sach-schritt-vergessen), 62,8 m (radius-durchmesser), 40 m (pi-vergessen).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Der Durchmesser von einem Kreis wird halbiert. / Gib an, wie sich der Umfang ändert.
+  - ☐ Er vervierfacht sich.
+  - ☐ Er bleibt gleich.
+  - ☑ Er halbiert sich.
+  - ☐ Er verdoppelt sich.
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · In einem runden Beet wird überall Rasen gesät. / Kreuze die Formel an, die dazu passt.
+  - ☐ u = π · d
+  - ☑ A = π · r · r
+  - ☐ d = 2 · r
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Der runde Burgturm hat den Durchmesser d = 6 m. / Ein Seil wird einmal um den Turm gelegt. / Berechne die Länge. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **18,84 m**. Typische Fehler: 9,42 m (radius-durchmesser), 6 m (pi-vergessen), 37,68 m (radius-durchmesser).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein dicker Baumstamm im Burghof hat den Umfang 1,57 m. / Berechne den Durchmesser in cm. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus cm, cm², cm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **50 cm**. Typische Fehler: 25 cm (radius-durchmesser), 5 cm (einheit-verlangt), 100 cm (radius-durchmesser).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Der runde Brunnen im Burghof hat den Durchmesser d = 2 m. / Um den Brunnen wird ein Zaun gebaut. Er hat überall 1 m Abstand vom Brunnen. / Berechne die Länge von dem Zaun. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **12,56 m**. Typische Fehler: 6,28 m (sach-schritt-vergessen), 9,42 m (sach-schritt-vergessen).
+- `24` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Rad hat den Durchmesser d = 1 m. / Berechne, wie oft sich das Rad auf einer Strecke von 942 m dreht. / Rechne im Heft mit π ≈ 3,14. Lösung: **300**. Typische Fehler: 600 (radius-durchmesser), 150 (radius-durchmesser).
+
+## 6.10.4-K2: Ich kann den Flächeninhalt von Kreisen berechnen.
+
+Grundlage, die F übt: Am Raster die Kästchen in einem Kreis zählen und mit dem Quadrat um den Kreis vergleichen
+
+Baut auf: 6.10.4-K1 (Ich kann den Umfang von Kreisen berechnen.), 6.5.3-M2 (Ich kann zwei Dezimalzahlen multiplizieren und das Ergebnis mit einem Überschlag prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Radius geht vom Mittelpunkt bis zur Kreislinie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kreis mit dem Mittelpunkt M auf dem Raster. / Lies den Radius ab. Rechne dann Radius mal Radius. / Radius: r = ▢ cm / Radius mal Radius: ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_ Lösung: r = **2**, q = **4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis auf dem Raster. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **28,26 cm²**. Typische Fehler: 113,04 cm² (radius-durchmesser), 9 cm² (pi-vergessen), 56,52 cm² (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kreis mit seinem Radius. / Kreuze die Rechnung für den Flächeninhalt an. _(Bild: Skizze, nicht maßstäblich; Kreis; Maße 5 cm)_
+  - ☐ A = 5 cm · 5 cm
+  - ☑ A = 3,14 · 5 cm · 5 cm
+  - ☐ A = 2 · 3,14 · 5 cm
+  - ☐ A = 3,14 · 10 cm · 10 cm
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Der Kreis liegt genau in einem Quadrat (gestrichelt). / Kreuze die richtige Aussage an. _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_
+  - ☑ Der Kreis ist kleiner als das Quadrat. Sein Flächeninhalt ist kleiner als 4 · r · r.
+  - ☐ Der Kreis ist so groß wie das Quadrat. Sein Flächeninhalt ist 4 · r · r.
+  - ☐ Der Kreis ist kleiner als das Quadrat. Sein Flächeninhalt ist r · r.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt zwei Kreise auf dem Raster. / Berechne, um wie viel der Flächeninhalt von Kreis B größer ist als der von Kreis A. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 cm²; A: Kreis; B: Kreis)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **9,42 cm²**. Typische Fehler: 12,56 cm² (sach-schritt-vergessen), 15,7 cm² (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Kreise auf dem Raster. / Der Radius von Kreis B ist doppelt so groß wie der von Kreis A. / Vergleiche die Flächeninhalte und kreuze an. _(Bild: Raster, 1 Feld = 1 cm²; A: Kreis; B: Kreis)_
+  - ☑ Der Flächeninhalt von Kreis B ist viermal so groß wie der von Kreis A.
+  - ☐ Der Flächeninhalt von Kreis B ist doppelt so groß wie der von Kreis A.
+  - ☐ Der Flächeninhalt von Kreis B ist gleich groß wie der von Kreis A.
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis mit seinem Radius. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Kreis; Maße 10 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **314 dm²**. Typische Fehler: 1256 dm² (radius-durchmesser), 100 dm² (pi-vergessen), 0,628 dm² (umfang-flaeche-verwechselt), 628 dm² (umfang-flaeche-verwechselt).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreis mit seinem Durchmesser. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Kreis; Maße 10 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **78,5 cm²**. Typische Fehler: 314 cm² (radius-durchmesser), 25 cm² (pi-vergessen), 3,14 cm² (umfang-flaeche-verwechselt), 157 cm² (umfang-flaeche-verwechselt).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Radius r = 10 cm. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **314 cm²**. Typische Fehler: 1256 cm² (radius-durchmesser), 100 cm² (pi-vergessen), 6,28 cm² (umfang-flaeche-verwechselt), 628 cm² (umfang-flaeche-verwechselt).
+- `10` AFB III · _Argumentieren_ · Ein Kreis hat den Radius r = 5 cm. / Mia rechnet mit π ≈ 3,14: / A = 3,14 · 5 cm · 5 cm = 78,5 cm² / Prüfe die Rechnung.
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 314 cm².
+  - ☐ Die Rechnung stimmt nicht. Richtig sind 31,4 cm².
+  - ☑ Die Rechnung stimmt.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein runder Teller hat den Durchmesser d = 20 cm. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **314 cm²**. Typische Fehler: 1256 cm² (radius-durchmesser), 100 cm² (pi-vergessen), 6,28 cm² (umfang-flaeche-verwechselt), 628 cm² (umfang-flaeche-verwechselt).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · Gesucht sind Kreise mit dem Flächeninhalt 28,26 cm². / Kreuze alle Kreise an, die passen. Rechne mit π ≈ 3,14.
+  - ☑ d = 6 cm
+  - ☐ r = 6 cm
+  - ☐ d = 3 cm
+  - ☐ r = 4 cm
+  - ☑ r = 3 cm
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Radius r = 30 cm. / Berechne den Flächeninhalt in dm². / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **28,26 dm²**. Typische Fehler: 282,6 dm² (umrechnungszahl-flaeche), 2,826 dm² (umrechnungszahl-flaeche), 113,04 dm² (radius-durchmesser), 9 dm² (pi-vergessen), 0,1884 dm² (umfang-flaeche-verwechselt), 56,52 dm² (umfang-flaeche-verwechselt).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Halbkreis. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Halbkreis; Maße 4 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **6,28 cm²**. Typische Fehler: 12,56 cm² (halbkreis-ganz), 25,12 cm² (radius-durchmesser), 50,24 cm² (radius-durchmesser).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Viertelkreis. / Berechne den Flächeninhalt. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viertelkreis; Maße 6 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **28,26 m²**. Typische Fehler: 113,04 m² (halbkreis-ganz), 56,52 m² (halbkreis-ganz), 9 m² (pi-vergessen).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Flächeninhalt A = 153,86 cm². / Berechne den Radius. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **7 cm**. Typische Fehler: 14 cm (radius-durchmesser), 49 cm (sach-schritt-vergessen), 24,5 cm (umfang-flaeche-verwechselt).
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Kreis hat den Radius r = 1 m. / Berechne den Umfang und den Flächeninhalt mit π ≈ 3,14. Rechne im Heft. / Umfang: u = ▢ m / Flächeninhalt: A = ▢ m² Lösung: u = **6,28**, A = **3,14**
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt einen Kreisring: Aus einem großen Kreis ist ein kleiner Kreis ausgeschnitten. / Der große Kreis hat den Radius 6 cm, der kleine Kreis den Radius 3 cm. / Berechne den Flächeninhalt von dem Ring. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Kreis und Loch Kreis; Maße 6 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **84,78 cm²**. Typische Fehler: 113,04 cm² (loch-nicht-abgezogen), 141,3 cm² (loch-nicht-abgezogen), 28,26 cm² (sach-schritt-vergessen).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Der Durchmesser von einem Kreis wird verdoppelt. / Gib an, wie sich der Flächeninhalt ändert.
+  - ☐ Er verdoppelt sich.
+  - ☐ Er bleibt gleich.
+  - ☑ Er vervierfacht sich.
+  - ☐ Er halbiert sich.
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Eine runde Tischplatte wird lackiert. / Kreuze die Formel an, die dazu passt.
+  - ☐ A = π · d
+  - ☐ u = π · d
+  - ☑ A = π · r · r
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Turmzimmer im runden Burgturm hat den Radius r = 4 m. / Der Boden wird ganz mit Holz ausgelegt. / Berechne den Flächeninhalt von dem Boden. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **50,24 m²**. Typische Fehler: 200,96 m² (radius-durchmesser), 16 m² (pi-vergessen), 0,02512 m² (umfang-flaeche-verwechselt), 100,48 m² (umfang-flaeche-verwechselt).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine große Pizza hat den Radius 20 cm. Eine kleine Pizza hat den Radius 15 cm. / Vergleiche: eine große Pizza oder zwei kleine Pizzen. / Kreuze an, wo es mehr Pizza gibt. Rechne im Heft mit π ≈ 3,14.
+  - ☐ Es ist gleich viel.
+  - ☑ bei den zwei kleinen Pizzen
+  - ☐ bei der großen Pizza
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein runder Teich im Burggarten hat den Flächeninhalt 28,26 m². / Berechne den Durchmesser. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **6 m**. Typische Fehler: 3 m (radius-durchmesser), 12 m (radius-durchmesser).
+- `24` AFB III · _Argumentieren_ · **[Heftaufgabe]** Ein rundes Beet hat den Radius r = 2 m. / Das Beet wird ganz mit Erde bedeckt. Die Erde reicht für 7 m². / Prüfe, ob die Erde reicht. Rechne im Heft mit π ≈ 3,14.
+  - ☑ Nein, es fehlt Erde für 5,56 m².
+  - ☐ Ja, die Erde reicht.
+  - ☐ Nein, es fehlt Erde für 43,24 m².
+
+## 6.10.5-Z1: Ich kann den Flächeninhalt von Figuren berechnen, die aus Rechtecken, Dreiecken und Trapezen zusammengesetzt sind.
+
+Grundlage, die F übt: Eine Figur aus zwei Rechtecken zerlegen und beide Flächeninhalte addieren
+
+Baut auf: 6.10.1-D1 (Ich kann den Flächeninhalt von Dreiecken berechnen.), 6.10.3-T1 (Ich kann den Flächeninhalt von Trapezen berechnen.), 5.8.4-S1 (Ich kann den Flächeninhalt zusammengesetzter Figuren durch Zerlegen oder Ergänzen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster ist in zwei Teile zerlegt. / Bestimme die Flächeninhalte. / Teil 1 (Rechteck): ▢ cm² / Teil 2 (Dreieck): ▢ cm² / Ganze Figur: ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Dreieck)_ Lösung: p = **9**, q = **1,5**, A = **10,5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der ganzen Figur. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **9 cm²**. Typische Fehler: 3 cm² (teilflaeche-vergessen), 6 cm² (teilflaeche-vergessen), 12 cm² (halbieren-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster besteht aus einem Rechteck und einem Trapez. / Berechne den Flächeninhalt der ganzen Figur. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Viereck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **16 cm²**. Typische Fehler: 6 cm² (teilflaeche-vergessen), 10 cm² (teilflaeche-vergessen), 22 cm² (halbieren-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei zusammengesetzte Figuren auf dem Raster. / Kreuze alle Figuren an, die den Flächeninhalt 10 cm² haben. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck und Viereck; B: Viereck und Viereck; C: Viereck und Dreieck)_
+  - ☑ A
+  - ☐ C
+  - ☑ B
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster besteht aus einem Rechteck und einem Dreieck. / Kreuze die Rechnung für den Flächeninhalt der ganzen Figur an. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Dreieck)_
+  - ☐ A = 2 cm · 2 cm + 2 cm · 2 cm
+  - ☐ A = 2 cm · 2 cm
+  - ☐ A = 2 cm · 2 cm : 2
+  - ☑ A = 2 cm · 2 cm + 2 cm · 2 cm : 2
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt eine Figur auf dem Raster. / Berechne ihren Flächeninhalt. Zerlege die Figur dazu in Gedanken. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Dreieck und Dreieck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **12 cm²**. Typische Fehler: 4 cm² (teilflaeche-vergessen), 10 cm² (teilflaeche-vergessen), 14 cm² (halbieren-vergessen).
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 9 cm, 5 cm, 5 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **67,5 cm²**. Typische Fehler: 22,5 cm² (teilflaeche-vergessen), 45 cm² (teilflaeche-vergessen), 90 cm² (halbieren-vergessen).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur ist in ein Rechteck und ein Trapez zerlegt. / Berechne die Flächeninhalte. Rechne im Heft. / Teil 1 (Rechteck): ▢ cm² / Teil 2 (Trapez): ▢ cm² / Ganze Figur: ▢ cm² _(Bild: Skizze, nicht maßstäblich; Viereck und Viereck; Maße 9 cm, 2 cm, 2 cm, 7 cm)_ Lösung: p = **18**, q = **16**, A = **34**
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 8 cm, 8 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **76 cm²**. Typische Fehler: 12 cm² (teilflaeche-vergessen), 64 cm² (teilflaeche-vergessen), 88 cm² (halbieren-vergessen).
+- `10` AFB III · _Argumentieren_ · Ali berechnet den Flächeninhalt der Figur: / A = 7 cm · 4 cm + 7 cm · 4 cm = 56 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 7 cm, 4 cm, 4 cm)_
+  - ☐ Die Rechnung stimmt nicht. Ali hat sich verrechnet. Richtig sind 14 cm².
+  - ☑ Die Rechnung stimmt nicht. Ali hat beim Dreieck nicht durch 2 geteilt. Richtig sind 42 cm².
+  - ☐ Die Rechnung stimmt.
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und zwei gleichen Dreiecken. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 4 m, 6 m, 4 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **48 m²**. Typische Fehler: 24 m² (teilflaeche-vergessen), 36 m² (teilflaeche-vergessen), 60 m² (halbieren-vergessen).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Bild zeigt eine Figur mit ihren Maßen. / Berechne ihren Flächeninhalt. Zerlege die Figur dazu selbst. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Viereck; Maße 6 cm, 2 cm, 2 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **20 cm²**. Typische Fehler: 8 cm² (teilflaeche-vergessen), 12 cm² (teilflaeche-vergessen), 28 cm² (halbieren-vergessen).
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 3 cm, 2,5 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **10,5 cm²**. Typische Fehler: 3 cm² (teilflaeche-vergessen), 7,5 cm² (teilflaeche-vergessen), 13,5 cm² (halbieren-vergessen).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und zwei gleichen Dreiecken. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 4 dm, 4 dm, 2 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **24 dm²**. Typische Fehler: 8 dm² (teilflaeche-vergessen), 20 dm² (teilflaeche-vergessen), 28 dm² (halbieren-vergessen).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur aus Rechteck und Dreieck hat den Flächeninhalt 36 cm². / Berechne die Höhe von dem Dreieck. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 6 cm, 4 cm, ?)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4 cm**. Typische Fehler: 2 cm (halbieren-vergessen), 6 cm (teilflaeche-vergessen), 12 cm (sach-schritt-vergessen).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Trapez. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Viereck; Maße 3,5 dm, 2 dm, 2,5 dm, 1 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **12,625 dm²**. Typische Fehler: 5,625 dm² (teilflaeche-vergessen), 7 dm² (teilflaeche-vergessen), 18,25 dm² (halbieren-vergessen).
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt drei zusammengesetzte Figuren auf dem Raster. / Ordne die Figuren nach dem Flächeninhalt. / Beginne mit dem kleinsten Flächeninhalt. _(Bild: Raster, 1 Feld = 1 cm²; A: Viereck und Dreieck; B: Viereck und Dreieck; C: Viereck und Dreieck und Dreieck)_ _(Ordnen; die Karten liegen so da: C, A, B)_ Lösung: **B, C, A**
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der ganzen Figur in dm². / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 60 cm, 40 cm, 50 cm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **34 dm²**. Typische Fehler: 340 dm² (umrechnungszahl-flaeche), 3,4 dm² (umrechnungszahl-flaeche), 10 dm² (teilflaeche-vergessen), 24 dm² (teilflaeche-vergessen), 44 dm² (halbieren-vergessen).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster ist in Teile zerlegt. / Kreuze an, aus welchen Teilen sie besteht. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Dreieck)_
+  - ☐ ein Rechteck und ein Trapez
+  - ☑ ein Rechteck und ein Dreieck
+  - ☐ ein Rechteck und zwei Dreiecke
+  - ☐ zwei Rechtecke
+- `20` AFB II · _Argumentieren_ · Ida berechnet den Flächeninhalt der Figur: / A = 5 cm · 6 cm + 6 cm · 2 cm : 2 = 36 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 5 cm, 6 cm, 2 cm)_
+  - ☑ Die Rechnung stimmt nicht. Ida hat nur ein Dreieck gerechnet. Richtig sind 42 cm².
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Ida hat sich verrechnet. Richtig sind 12 cm².
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Giebelwand von einem Haus besteht aus einem Rechteck und einem Dreieck. / Berechne den Flächeninhalt der Wand. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 4 m, 4 m, 5 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **26 m²**. Typische Fehler: 10 m² (teilflaeche-vergessen), 16 m² (teilflaeche-vergessen), 36 m² (halbieren-vergessen).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Giebelwand von einer Scheune besteht aus einem Rechteck und einem Dreieck. / Die Wand wird gestrichen. Ein Eimer Farbe reicht für 4 m². / Berechne, wie viele Eimer man braucht. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 8 m, 7 m, 5 m)_ Lösung: **19**. Typische Fehler: 76 (sach-schritt-vergessen), 14 (teilflaeche-vergessen), 24 (halbieren-vergessen).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Fahne am Burgturm ist ein Rechteck mit einer Spitze. / Berechne den Flächeninhalt der Fahne. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Dreieck; Höhe gestrichelt mit rechtem Winkel; Maße 7 dm, 4 dm, 5 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **38 dm²**. Typische Fehler: 10 dm² (teilflaeche-vergessen), 28 dm² (teilflaeche-vergessen), 48 dm² (halbieren-vergessen).
+- `24` AFB III · _Argumentieren_ · **[Heftaufgabe]** Das Dach vom Burgstall hat die Form der Figur. / Es wird ganz mit einer Plane abgedeckt. / Die Plane reicht für 64 m². / Prüfe, ob die Plane reicht. Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck und Viereck; Maße 10 m, 5 m, 3 m, 2 m)_
+  - ☐ Ja, die Plane reicht.
+  - ☐ Nein, es fehlt Plane für 46 m².
+  - ☑ Nein, es fehlt Plane für 4 m².
+
+## 6.10.5-Z2: Ich kann den Flächeninhalt von Figuren mit Kreisteilen berechnen, auch durch Ergänzen und Abziehen.
+
+Grundlage, die F übt: Ein Rechteck mit einem rechteckigen Loch berechnen: ganze Fläche minus Loch
+
+Baut auf: 6.10.5-Z1 (Ich kann den Flächeninhalt von Figuren berechnen, die aus Rechtecken, Dreiecken und Trapezen zusammengesetzt sind.), 6.10.4-K2 (Ich kann den Flächeninhalt von Kreisen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Von einem Rechteck wurde eine Ecke abgeschnitten (gestrichelt). / Bestimme die Flächeninhalte. / Ganzes Rechteck: ▢ cm² / Abgeschnittenes Dreieck: ▢ cm² / Figur: ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Vieleck)_ Lösung: p = **12**, q = **0,5**, A = **11,5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur auf dem Raster besteht aus einem Rechteck und einem Halbkreis. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Halbkreis)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **32,13 cm²**. Typische Fehler: 14,13 cm² (teilflaeche-vergessen), 18 cm² (teilflaeche-vergessen), 46,26 cm² (halbkreis-ganz).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Aus einem Rechteck ist ein Kreis ausgeschnitten. / Berechne den Flächeninhalt der gefärbten Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Loch Kreis)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **27,44 cm²**. Typische Fehler: 40 cm² (loch-nicht-abgezogen), 52,56 cm² (loch-nicht-abgezogen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Figur auf dem Raster besteht aus einem Rechteck und einem Halbkreis. / Kreuze die Rechnung für den Flächeninhalt an. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Halbkreis)_
+  - ☐ A = 2 cm · 4 cm + 3,14 · 2 cm · 2 cm : 2
+  - ☐ A = 2 cm · 4 cm + 3,14 · 1 cm · 1 cm
+  - ☑ A = 2 cm · 4 cm + 3,14 · 1 cm · 1 cm : 2
+  - ☐ A = 2 cm · 4 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur auf dem Raster besteht aus einem Rechteck und zwei Halbkreisen. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Halbkreis und Halbkreis)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **24,56 cm²**. Typische Fehler: 12,56 cm² (teilflaeche-vergessen), 12 cm² (teilflaeche-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt eine Figur auf dem Raster. / Berechne ihren Flächeninhalt. Ergänze die Figur dazu in Gedanken zu einem Rechteck. _(Bild: Raster, 1 Feld = 1 cm²; Vieleck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **7,5 cm²**. Typische Fehler: 8 cm² (loch-nicht-abgezogen), 8,5 cm² (loch-nicht-abgezogen), 7 cm² (halbieren-vergessen).
+- `07` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Halbkreis. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis; Maße 10 dm, 3 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **69,25 dm²**. Typische Fehler: 39,25 dm² (teilflaeche-vergessen), 30 dm² (teilflaeche-vergessen), 108,5 dm² (halbkreis-ganz).
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Aus einem Rechteck ist ein Kreis ausgeschnitten. / Berechne die Flächeninhalte. / Rechne im Heft mit π ≈ 3,14. / Rechteck: ▢ cm² / Kreis: ▢ cm² / Ganze Figur: ▢ cm² _(Bild: Skizze, nicht maßstäblich; Viereck und Loch Kreis; Maße 10 cm, 9 cm, 3 cm)_ Lösung: p = **90**, q = **28,26**, A = **61,74**
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Aus einem Quadrat ist ein Viertelkreis ausgeschnitten. / Der Radius vom Viertelkreis ist so lang wie die Seite vom Quadrat. / Berechne den Flächeninhalt der gefärbten Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Loch Viertelkreis; Maße 8 cm, 8 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **13,76 cm²**. Typische Fehler: 64 cm² (loch-nicht-abgezogen), 114,24 cm² (loch-nicht-abgezogen).
+- `10` AFB III · _Argumentieren_ · Elif berechnet den Flächeninhalt der Figur mit π ≈ 3,14: / A = 4 cm · 6 cm + 3,14 · 2 cm · 2 cm = 36,56 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis; Maße 4 cm, 6 cm)_
+  - ☑ Die Rechnung stimmt nicht. Elif hat einen ganzen Kreis gerechnet. Es ist aber nur ein Halbkreis. Richtig sind 30,28 cm².
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Elif hat sich verrechnet. Richtig sind 6,28 cm².
+- `11` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Von einem Rechteck wurde eine Ecke abgeschnitten (gestrichelt). / Berechne den Flächeninhalt der gefärbten Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Vieleck; Maße 6 cm, 4 cm, 4 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **20 cm²**. Typische Fehler: 24 cm² (loch-nicht-abgezogen), 28 cm² (loch-nicht-abgezogen), 16 cm² (halbieren-vergessen).
+- `12` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und zwei Halbkreisen. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis und Halbkreis; Maße 5 m, 4 m)_ _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **32,56 m²**. Typische Fehler: 12,56 m² (teilflaeche-vergessen), 20 m² (teilflaeche-vergessen).
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Halbkreis. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis; Maße 8 dm, 2,5 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **45,12 dm²**. Typische Fehler: 25,12 dm² (teilflaeche-vergessen), 20 dm² (teilflaeche-vergessen), 70,24 dm² (halbkreis-ganz).
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Aus einem Quadrat wird der größte Kreis ausgeschnitten, der hineinpasst. / Berechne den Flächeninhalt von dem Rest. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Loch Kreis; Maße 12 cm, 12 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **30,96 cm²**. Typische Fehler: 144 cm² (loch-nicht-abgezogen), 257,04 cm² (loch-nicht-abgezogen).
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Von einem Rechteck wurden zwei gleiche Dreiecke abgeschnitten (gestrichelt). / Berechne den Flächeninhalt der gefärbten Figur. / Rechne im Heft. _(Bild: Skizze, nicht maßstäblich; Viereck; Maße 3 cm, 3,5 cm, 1 cm, 1 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **7 cm²**. Typische Fehler: 10,5 cm² (loch-nicht-abgezogen), 14 cm² (loch-nicht-abgezogen), 5,25 cm² (halbieren-vergessen).
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Halbkreis. / Daraus ist ein Kreis ausgeschnitten. / Berechne den Flächeninhalt der gefärbten Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis und Loch Kreis; Maße 10 dm, 7 dm, 2 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **96,69 dm²**. Typische Fehler: 26,69 dm² (teilflaeche-vergessen), 57,44 dm² (teilflaeche-vergessen), 109,25 dm² (loch-nicht-abgezogen), 121,81 dm² (loch-nicht-abgezogen), 135,94 dm² (halbkreis-ganz).
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und einem Viertelkreis. / Berechne den Flächeninhalt der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Viertelkreis; Maße 3,5 cm, 6 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **49,26 cm²**. Typische Fehler: 28,26 cm² (teilflaeche-vergessen), 21 cm² (teilflaeche-vergessen), 134,04 cm² (halbkreis-ganz).
+- `18` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Figur besteht aus einem Rechteck und zwei Halbkreisen. / Berechne den Umfang der ganzen Figur. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis und Halbkreis; Maße 9 m, 8 m)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **43,12 m**. Typische Fehler: 59,12 m (teilflaeche-doppelt), 25,12 m (sach-schritt-vergessen), 30,56 m (halbkreis-ganz).
+- `19` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt eine Figur auf dem Raster. / Kreuze an, wie du ihren Flächeninhalt berechnest. _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Halbkreis und Halbkreis)_
+  - ☐ Rechteck minus Dreieck
+  - ☐ Rechteck minus Kreis
+  - ☑ Rechteck plus zwei Halbkreise
+  - ☐ Rechteck plus Halbkreis
+- `20` AFB II · _Argumentieren_ · Emre berechnet den Flächeninhalt der Figur mit π ≈ 3,14: / A = 9 cm · 9 cm + 3,14 · 2 cm · 2 cm = 93,56 cm² / Prüfe die Rechnung. _(Bild: Skizze, nicht maßstäblich; Viereck und Loch Kreis; Maße 9 cm, 9 cm, 2 cm)_
+  - ☑ Die Rechnung stimmt nicht. Emre hat den Kreis addiert. Er ist aber ausgeschnitten. Richtig sind 68,44 cm².
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht. Emre hat sich verrechnet. Richtig sind 81 cm².
+- `21` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Fenster im Rittersaal ist ein Rechteck mit einem Rundbogen (Halbkreis). / Berechne den Flächeninhalt von dem Fenster. / Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis; Maße 8 dm, 8 dm)_ _(Größe eingeben, Einheit wählen aus dm², dm, dm³)_ Lösung: **89,12 dm²**. Typische Fehler: 25,12 dm² (teilflaeche-vergessen), 64 dm² (teilflaeche-vergessen), 114,24 dm² (halbkreis-ganz).
+- `22` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Der Burghof ist ein Rechteck. Er ist 7 m lang und 5 m breit. / In der Mitte steht ein runder Brunnen mit dem Radius r = 1 m. / Der ganze Hof außer dem Brunnen wird gepflastert. / Berechne die Fläche, die gepflastert wird. / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus m², m, m³)_ Lösung: **31,86 m²**. Typische Fehler: 35 m² (loch-nicht-abgezogen), 38,14 m² (loch-nicht-abgezogen), 22,44 m² (radius-durchmesser).
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Aus einem quadratischen Brett mit der Seitenlänge 40 cm wird eine runde Tischplatte gesägt. / Die Tischplatte hat den Radius r = 20 cm. / Berechne den Abfall in dm². / Rechne im Heft mit π ≈ 3,14. _(Größe eingeben, Einheit wählen aus dm², dm, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **3,44 dm²**. Typische Fehler: 12,56 dm² (sach-schritt-vergessen), 34,4 dm² (umrechnungszahl-flaeche), 16 dm² (loch-nicht-abgezogen).
+- `24` AFB III · _Argumentieren_ · **[Heftaufgabe]** Das Burgtor ist ein Rechteck mit einem Rundbogen (Halbkreis). / Es wird ganz neu gestrichen. / Die Farbe reicht für 62 m². / Prüfe, ob die Farbe reicht. Rechne im Heft mit π ≈ 3,14. _(Bild: Skizze, nicht maßstäblich; Viereck und Halbkreis; Maße 8 m, 4 m)_
+  - ☐ Nein, es fehlt Farbe für 30 m².
+  - ☐ Nein, es fehlt Farbe für 36,88 m².
+  - ☑ Ja, die Farbe reicht.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -9124,11 +9784,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `prozent-als-grad` | Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°). | Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°. | Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°. |
 | `streifen-laenge-als-anteil` | Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist. | Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil. | Du teilst die Länge im Streifen jetzt durch die ganze Länge. |
 | `stichprobe-einseitig` | Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein). | Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht. | Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen. |
+| `hoehe-schraege-seite` | Rechnet mit der schrägen Seite statt mit der Höhe. | Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht. | Du nimmst jetzt die Höhe und nicht die schräge Seite. |
+| `halbieren-vergessen` | Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht). | Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2. | Du teilst im Dreieck und im Trapez jetzt am Ende durch 2. |
+| `formel-verwechselt` | Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2. | Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2. | Du nimmst jetzt für jede Figur die passende Formel. |
+| `trapez-nur-eine-seite` | Rechnet im Trapez nur mit einer der beiden parallelen Seiten. | Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2. | Du addierst im Trapez jetzt zuerst beide parallelen Seiten. |
+| `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
+| `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
+| `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 6.10.1-L1 Ich kann den Flächeninhalt von Dreiecken berechnen. Baut auf: nur Grundschulstoff
-- 6.10.2-L1 Ich kann den Flächeninhalt von Parallelogrammen berechnen. Baut auf: nur Grundschulstoff
-- 6.10.3-L1 Ich kann den Flächeninhalt von Trapezen berechnen. Baut auf: nur Grundschulstoff
-- 6.10.4-L1 Ich kann Umfang und Flächeninhalt von Kreisen berechnen. Baut auf: nur Grundschulstoff
-- 6.10.5-L1 Ich kann den Flächeninhalt zusammengesetzter Figuren berechnen. Baut auf: nur Grundschulstoff

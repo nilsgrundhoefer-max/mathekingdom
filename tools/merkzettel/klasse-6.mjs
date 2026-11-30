@@ -122,4 +122,15 @@ export const merkzettel6 = {
   '6.9.5-A2': { regel: 'Für Dezimalzahlen und Brüche gelten dieselben Regeln wie für ganze Zahlen.', beispiel: '−1,5 + 0,7 = −0,8\n1⁄4 − 3⁄4 = −1⁄2' },
   '6.9.6-P1': { regel: 'Gleiche Vorzeichen ergeben Plus, verschiedene Vorzeichen ergeben Minus. Bestimme zuerst das Vorzeichen, dann rechnest du ohne Vorzeichen.', beispiel: '3 · (−4) = −12\n(−3) · (−4) = 12' },
   '6.9.6-D1': { regel: 'Beim Dividieren gelten dieselben Vorzeichenregeln wie beim Multiplizieren.', beispiel: '(−12) : (−3) = 4\n(−12) : 3 = −4\n12 : (−3) = −4' },
+  // Kapitel 10 (ADR 0060): ohne Hochzahl und ohne Bruchstrich, π ≈ 3,14.
+  '6.10.1-D1': { regel: 'Flächeninhalt vom Dreieck: A = g · h : 2. Die Höhe h steht senkrecht auf der Grundseite g.', beispiel: 'g = 6 cm, h = 4 cm\nA = 6 cm · 4 cm : 2\nA = 12 cm²' },
+  '6.10.1-D2': { regel: 'Fehlt die Höhe oder die Grundseite, rechnest du rückwärts: erst den Flächeninhalt verdoppeln, dann durch die bekannte Länge teilen.', beispiel: 'A = 12 cm², g = 6 cm\n2 · 12 cm² = 24 cm²\n24 cm² : 6 cm = 4 cm\nh = 4 cm' },
+  '6.10.2-P1': { regel: 'Flächeninhalt vom Parallelogramm: A = g · h. Die Höhe h steht senkrecht auf der Grundseite g, die schräge Seite brauchst du nicht.', beispiel: 'g = 7 cm, h = 3 cm\nA = 7 cm · 3 cm\nA = 21 cm²' },
+  '6.10.2-P2': { regel: 'Schneidest du vom Parallelogramm ein Dreieck ab und setzt es gegenüber an, entsteht ein Rechteck mit g und h. Fehlt eine Länge, teilst du A durch die andere.', beispiel: 'A = 21 cm², g = 7 cm\nh = 21 cm² : 7 cm\nh = 3 cm' },
+  '6.10.3-T1': { regel: 'Flächeninhalt vom Trapez: A = (a + c) · h : 2. Die Seiten a und c sind parallel, die Höhe h ist ihr Abstand.', beispiel: 'a = 8 cm, c = 4 cm, h = 5 cm\nA = (8 cm + 4 cm) · 5 cm : 2\nA = 12 cm · 5 cm : 2\nA = 30 cm²' },
+  '6.10.3-T2': { regel: 'Rückwärts im Trapez: erst den Flächeninhalt verdoppeln. Für die Höhe teilst du dann durch a + c.', beispiel: 'A = 30 cm², a = 8 cm, c = 4 cm\n2 · 30 cm² = 60 cm²\n60 cm² : 12 cm = 5 cm\nh = 5 cm' },
+  '6.10.4-K1': { regel: 'Umfang vom Kreis: u = π · d oder u = 2 · π · r, denn d ist doppelt so lang wie r. Rechne mit π ≈ 3,14.', beispiel: 'r = 5 cm, also d = 10 cm\nu = 3,14 · 10 cm\nu = 31,4 cm' },
+  '6.10.4-K2': { regel: 'Flächeninhalt vom Kreis: A = π · r · r mit π ≈ 3,14. Ist der Durchmesser gegeben, halbierst du ihn zuerst.', beispiel: 'd = 4 cm, also r = 2 cm\nA = 3,14 · 2 cm · 2 cm\nA = 12,56 cm²' },
+  '6.10.5-Z1': { regel: 'Zerlege die Figur in Rechtecke, Dreiecke und Trapeze. Berechne jeden Teil und addiere die Flächeninhalte.', beispiel: 'Rechteck: 4 cm · 3 cm = 12 cm²\nDreieck: 4 cm · 2 cm : 2 = 4 cm²\nA = 12 cm² + 4 cm² = 16 cm²' },
+  '6.10.5-Z2': { regel: 'Was dazugesetzt ist, addierst du, und was ausgeschnitten ist, ziehst du ab. Ein Halbkreis ist die Hälfte vom Kreis.', beispiel: 'Rechteck: 4 cm · 3 cm = 12 cm²\nHalbkreis: 3,14 · 2 cm · 2 cm : 2 = 6,28 cm²\nA = 12 cm² + 6,28 cm² = 18,28 cm²' },
 };
