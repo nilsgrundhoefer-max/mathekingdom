@@ -341,7 +341,7 @@ Eine Zuordnung, bei der zum Doppelten, Dreifachen oder zur Hälfte des einen Wer
 _Avoid_: Proportionalitätsfaktor, lineare Zuordnung
 
 **Antiproportionale Zuordnung**:
-Eine Zuordnung, bei der zum Doppelten des einen Werts die Hälfte des anderen gehört; das Produkt der zusammengehörenden Werte bleibt gleich. In Klasse 6 nur auf E.
+Eine Zuordnung, bei der zum Doppelten des einen Werts die Hälfte des anderen gehört; das Produkt der zusammengehörenden Werte bleibt gleich. In Klasse 6 nur auf E, in Klasse 7 für alle Stufen: auf F mit „Zum Doppelten gehört die Hälfte“, ab G mit dem Produkt, ab M auch „produktgleich“. „Je mehr, desto weniger“ allein genügt nicht.
 _Avoid_: umgekehrt proportional, indirekt proportional
 
 **Schaubild**:
@@ -349,8 +349,16 @@ Das Bild einer Zuordnung im ersten Quadranten eines Koordinatensystems. Beide Ac
 _Avoid_: Graph, Diagramm (das sind Säulen, Balken, Bilder), Ursprung (steht nur im Merkzettel)
 
 **Dreisatz**:
-Rechenweg bei proportionalen (auf E auch antiproportionalen) Zuordnungen in drei Zeilen: gegebenes Wertepaar, Wert „für 1“ (ab M auch für einen gemeinsamen Teiler), gesuchter Wert. Die **Dreisatztabelle** zeigt die drei Zeilen; ein **Rechenpfeil** am Rand nennt, womit beide Seiten geteilt oder malgenommen werden.
+Rechenweg bei proportionalen Zuordnungen in drei Zeilen: gegebenes Wertepaar, Wert „für 1“ (ab M auch für einen gemeinsamen Teiler), gesuchter Wert. Die **Dreisatztabelle** zeigt die drei Zeilen; ein **Rechenpfeil** am Rand nennt, womit beide Seiten geteilt oder malgenommen werden.
 _Avoid_: Schlussrechnung, Verhältnisgleichung
+
+**Umgekehrter Dreisatz**:
+Der Dreisatz für antiproportionale Zuordnungen: Die Dreisatztabelle zeigt rechts die **Gegenrechnung** (links „: 4“, rechts „· 4“). In Klasse 6 nur auf E, in Klasse 7 für alle Stufen. Wer rechts dieselbe Rechnung wie links schreibt, hat „wie beim Dreisatz gerechnet“; das ist ein eigener Fehler.
+_Avoid_: antiproportionaler Dreisatz, indirekter Dreisatz
+
+**Annahme**:
+Ein Wert, von dem das Kind beim Schätzen ausgeht, zum Beispiel „Ein Schritt ist etwa 60 cm lang“. Von der Annahme oder einer Stichprobe rechnet es mit dem Dreisatz hoch und gibt das Ergebnis gerundet an. Eine Annahme muss nicht genau sein, aber ihre Größenordnung muss passen.
+_Avoid_: Vermutung, Voraussetzung (die ist ein früheres Lernziel)
 
 **Stichprobe**:
 Der Teil der Personen oder Dinge, die bei einer Umfrage oder Beobachtung wirklich gefragt oder gezählt werden, wenn man etwas über alle wissen will. Sie passt, wenn sie groß genug ist und nicht nur eine Gruppe erfasst. Das Wort steht ab G.

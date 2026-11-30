@@ -40,6 +40,12 @@ import { hausDerVierecke } from './aufgaben/7-5-x1-haus.mjs';
 import { viereckeZeichnen } from './aufgaben/7-5-3-zeichnen.mjs';
 import { regelmaessigeVielecke } from './aufgaben/7-5-x2-vielecke.mjs';
 import { vierecksWinkel } from './aufgaben/7-5-2-winkelsumme.mjs';
+import { proportional7 } from './aufgaben/7-6-1-proportional.mjs';
+import { dreisatz7 } from './aufgaben/7-6-2-dreisatz.mjs';
+import { antiproportional7 } from './aufgaben/7-6-3-antiproportional.mjs';
+import { umgekehrt7 } from './aufgaben/7-6-4-umgekehrt.mjs';
+import { darstellen7 } from './aufgaben/7-6-5-darstellen.mjs';
+import { schaetzen7 } from './aufgaben/7-6-x1-schaetzen.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -83,6 +89,13 @@ const ERZEUGER = [
   [75275275, vierecksWinkel],
   [75375375, viereckeZeichnen],
   [75975275, regelmaessigeVielecke],
+  // Kapitel 6 (ADR 0064)
+  [76176176, proportional7],
+  [76276276, dreisatz7],
+  [76976176, schaetzen7],
+  [76376376, antiproportional7],
+  [76476476, umgekehrt7],
+  [76576576, darstellen7],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).

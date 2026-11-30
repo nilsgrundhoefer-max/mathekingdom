@@ -148,12 +148,29 @@ const roh = [
     ex('Regelmäßige Vielecke', { R1: 'Ich kann regelmäßige Vielecke erkennen, ihre Winkel berechnen und sie im Kreis zeichnen.' }),
   ]],
   ['Proportional und antiproportional', [
-    uk(1, 'Proportionale Zuordnungen', ['Ich kann proportionale Zuordnungen erläutern und darstellen.']),
-    uk(2, 'Dreisatz', ['Ich kann proportionale Dreisatzberechnungen durchführen.']),
-    ex('Schätzen mithilfe von Proportionen', ['Ich kann Ergebnisse mithilfe von Proportionen unter Anwendung des Dreisatzes berechnen.']),
-    uk(3, 'Antiproportionale Zuordnungen', ['Ich kann antiproportionale Zuordnungen erläutern und darstellen.']),
-    uk(4, 'Umgekehrter Dreisatz', ['Ich kann antiproportionale Dreisatzberechnungen mit dem umgekehrten Dreisatz durchführen.']),
-    uk(5, 'Zuordnungen darstellen', ['Ich kann Zuordnungen grafisch, tabellarisch und verbal darstellen.']),
+    // Kapitel 6 (ADR 0064): je Meilenstein zwei Lernziele, der Abstecher eines, abgestimmt in der Fragerunde am 30.11.2026.
+    // Antiproportionale Zuordnungen sind hier Pflicht für alle Stufen (in Klasse 6 nur E). Die Kürzel meiden F, G, M und E.
+    uk(1, 'Proportionale Zuordnungen', {
+      P1: 'Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.',
+      P2: 'Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen.',
+    }),
+    uk(2, 'Dreisatz', {
+      R1: 'Ich kann mit dem Dreisatz rechnen.',
+      R2: 'Ich kann Sachaufgaben mit dem Dreisatz lösen.',
+    }),
+    ex('Schätzen mithilfe von Proportionen', { S1: 'Ich kann mit einer Annahme und dem Dreisatz große Anzahlen und Größen schätzen.' }),
+    uk(3, 'Antiproportionale Zuordnungen', {
+      A1: 'Ich kann erkennen, ob eine Zuordnung antiproportional ist.',
+      A2: 'Ich kann Tabellen zu antiproportionalen Zuordnungen ergänzen und ihr Schaubild lesen.',
+    }),
+    uk(4, 'Umgekehrter Dreisatz', {
+      U1: 'Ich kann mit dem umgekehrten Dreisatz rechnen.',
+      U2: 'Ich kann entscheiden, ob der Dreisatz oder der umgekehrte Dreisatz passt, und damit rechnen.',
+    }),
+    uk(5, 'Zuordnungen darstellen', {
+      D1: 'Ich kann Zuordnungen als Text, Tabelle und Schaubild darstellen und Werte ablesen.',
+      D2: 'Ich kann begründen, ob eine Zuordnung proportional, antiproportional oder keines von beiden ist, und beurteilen, ob das Modell passt.',
+    }),
   ]],
   ['Prozente', [
     uk(1, 'Prozente', ['Ich kann Anteile in der Prozentschreibweise notieren.']),
@@ -283,6 +300,25 @@ const merkzettel = {
   },
   '7.5.X2': {
     heft: 'Stelle den Zirkel einmal ein und verändere ihn nicht mehr. Prüfe am Ende: Alle Seiten sind gleich lang.',
+  },
+  // Kapitel 6 Proportional und antiproportional (ADR 0064).
+  '7.6.1': {
+    heft: 'Schreibe unter jedes Wertepaar der Tabelle den Quotienten. Ist er überall gleich, ist die Zuordnung proportional.',
+  },
+  '7.6.2': {
+    heft: 'Schreibe die drei Zeilen untereinander und die Rechenpfeile an beide Seiten. Schreibe zum Schluss einen Antwortsatz.',
+  },
+  '7.6.X1': {
+    heft: 'Schreibe zuerst deine Annahme auf. Rechne dann mit dem Dreisatz und runde das Ergebnis.',
+  },
+  '7.6.3': {
+    heft: 'Schreibe unter jedes Wertepaar der Tabelle das Produkt. Ist es überall gleich, ist die Zuordnung antiproportional.',
+  },
+  '7.6.4': {
+    heft: 'Überlege vor dem Rechnen: Wird der gesuchte Wert größer oder kleiner? Schreibe die Gegenrechnung an den rechten Rechenpfeil.',
+  },
+  '7.6.5': {
+    heft: 'Zeichne die Achsen mit dem Lineal. Schreibe an jede Achse die Größe mit Einheit und teile sie gleichmäßig ein.',
   },
 };
 
@@ -599,6 +635,60 @@ Object.assign(wortspeicher, {
   ],
 });
 
+// Kapitel 6 (ADR 0064). Stufen laut Fragerunde: Zuordnung, proportional, antiproportional, Schaubild, Dreisatz und umgekehrter Dreisatz
+// ab F; Produkt, Wertepaar und Einteilung ab G; Quotient, quotientengleich und produktgleich ab M. Es bleibt bei „Schaubild“ und „Nullpunkt“.
+Object.assign(wortspeicher, {
+  '7.6.1': [
+    w('Zuordnung', 'F', 'Zu jedem Wert einer Größe gehört ein Wert einer zweiten Größe: 2 kg → 5 €.'),
+    w('proportional', 'F', 'Zum Doppelten gehört das Doppelte, zum Dreifachen das Dreifache.'),
+    w('Schaubild', 'F', 'Ein Bild der Zuordnung mit zwei Achsen. Jeder Punkt zeigt zwei Werte, die zusammengehören.'),
+    w('Nullpunkt', 'F', 'Der Punkt (0|0), an dem sich die beiden Achsen treffen.'),
+    w('Wertepaar', 'G', 'Zwei Werte, die zusammengehören, zum Beispiel 2 kg und 5 €.'),
+    w('Einteilung', 'G', 'Wie viel ein Kästchen an einer Achse wert ist.'),
+    w('Grundgebühr', 'G', 'Ein fester Betrag, der immer dazukommt. Mit Grundgebühr ist eine Zuordnung nicht proportional.'),
+    w('Quotient', 'M', 'Das Ergebnis einer Division. Bei proportionalen Zuordnungen ist der Quotient der Wertepaare immer gleich.'),
+    w('quotientengleich', 'M', 'Alle Wertepaare haben denselben Quotienten. Dann ist die Zuordnung proportional.'),
+  ],
+  '7.6.2': [
+    w('Dreisatz', 'F', 'Rechnung in drei Zeilen: gegebenes Wertepaar, Wert für 1, gesuchter Wert.'),
+    w('Dreisatztabelle', 'F', 'Die drei Zeilen des Dreisatzes als Tabelle.'),
+    w('Rechenpfeil', 'F', 'Der Pfeil am Rand der Dreisatztabelle. Er sagt, womit geteilt oder malgenommen wird.'),
+    w('Zwischenschritt', 'G', 'Die mittlere Zeile im Dreisatz, meistens der Wert für 1.'),
+    w('gemeinsamer Teiler', 'M', 'Eine Zahl, durch die sich zwei Zahlen teilen lassen. 3 ist ein gemeinsamer Teiler von 6 und 9.'),
+    w('Verbrauch', 'M', 'Wie viel für eine feste Strecke oder Zeit gebraucht wird, zum Beispiel 6 l auf 100 km.'),
+  ],
+  '7.6.X1': [
+    w('schätzen', 'F', 'Einen Wert ungefähr bestimmen, ohne alles zu zählen oder zu messen.'),
+    w('Annahme', 'F', 'Ein Wert, von dem du beim Schätzen ausgehst, zum Beispiel: Ein Schritt ist etwa 60 cm lang.'),
+    w('ungefähr', 'F', 'Nicht ganz genau, aber nah dran.'),
+    w('hochrechnen', 'G', 'Von einem kleinen Teil mit dem Dreisatz auf das Ganze schließen.'),
+    w('Stichprobe', 'G', 'Ein kleiner Teil, den du genau zählst oder misst, um auf das Ganze zu schließen.'),
+    w('Größenordnung', 'M', 'Ob ein Wert bei Hunderten, Tausenden oder Millionen liegt.'),
+  ],
+  '7.6.3': [
+    w('antiproportional', 'F', 'Zum Doppelten gehört die Hälfte, zum Dreifachen ein Drittel.'),
+    w('die Hälfte', 'F', 'Geteilt durch 2.'),
+    w('Produkt', 'G', 'Das Ergebnis einer Multiplikation. Bei antiproportionalen Zuordnungen ist das Produkt der Wertepaare immer gleich.'),
+    w('Kurve', 'G', 'Eine gebogene Linie im Schaubild.'),
+    w('produktgleich', 'M', 'Alle Wertepaare haben dasselbe Produkt. Dann ist die Zuordnung antiproportional.'),
+  ],
+  '7.6.4': [
+    w('umgekehrter Dreisatz', 'F', 'Der Dreisatz für antiproportionale Zuordnungen: Links wird geteilt, rechts malgenommen, dann umgekehrt.'),
+    w('Gegenrechnung', 'F', 'Die umgekehrte Rechnung: mal statt geteilt, geteilt statt mal.'),
+    w('Vorrat', 'F', 'Eine Menge, die für eine bestimmte Zeit reicht.'),
+    w('Zwischenschritt', 'G', 'Die mittlere Zeile im Dreisatz, meistens der Wert für 1.'),
+    w('Gesamtgröße', 'M', 'Die Größe, die gleich bleibt, zum Beispiel die ganze Arbeit oder die ganze Strecke.'),
+  ],
+  '7.6.5': [
+    w('Schaubild', 'F', 'Ein Bild der Zuordnung mit zwei Achsen. Jeder Punkt zeigt zwei Werte, die zusammengehören.'),
+    w('Achse', 'F', 'Eine der beiden Linien mit Zahlen im Schaubild: eine nach rechts, eine nach oben.'),
+    w('Wertetabelle', 'F', 'Eine Tabelle mit zwei Zeilen. Untereinander stehen die Werte, die zusammengehören.'),
+    w('Einteilung', 'G', 'Wie viel ein Kästchen an einer Achse wert ist.'),
+    w('Verlauf', 'M', 'Wie sich die Werte ändern: Die Linie steigt, fällt oder bleibt gleich hoch.'),
+    w('Modell', 'M', 'Eine vereinfachte Annahme über die Wirklichkeit, zum Beispiel: Die Zuordnung ist proportional.'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -668,6 +758,18 @@ const voraussetzungen = {
   '7.5.3-Z1': ['7.5.1-V1', '7.2.4-K2', '5.5.3-P1'],
   '7.5.3-Z2': ['7.5.3-Z1', '7.5.1-V2'],
   '7.5.X2-R1': ['7.5.2-W1', '7.2.3-D2', '5.7.1-R2'],
+  // Kapitel 6 (ADR 0064): Brücken zu den Zuordnungen der Klasse 6 (6.7.x) und zum Rechnen mit Dezimalzahlen (6.5.x).
+  '7.6.1-P1': ['6.7.2-P1', '6.7.5-S1'],
+  '7.6.1-P2': ['7.6.1-P1', '6.7.2-P2', '6.7.5-S2'],
+  '7.6.2-R1': ['7.6.1-P2', '6.7.6-R1', '6.5.4-D1'],
+  '7.6.2-R2': ['7.6.2-R1', '6.7.6-R2'],
+  '7.6.X1-S1': ['7.6.2-R1', '6.5.3-M1'],
+  '7.6.3-A1': ['7.6.1-P1', '6.7.2-P1'],
+  '7.6.3-A2': ['7.6.3-A1', '6.7.2-P2'],
+  '7.6.4-U1': ['7.6.3-A2', '7.6.2-R1'],
+  '7.6.4-U2': ['7.6.4-U1', '7.6.2-R2'],
+  '7.6.5-D1': ['7.6.1-P2', '7.6.3-A2', '6.7.1-D2'],
+  '7.6.5-D2': ['7.6.5-D1', '7.6.4-U2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -735,6 +837,17 @@ const grundlagen = {
   '7.5.3-Z1': 'Am Karogitter die vierte Ecke eines Rechtecks oder Parallelogramms antippen',
   '7.5.3-Z2': 'Am Karogitter mit vorgegebenen Diagonalen die fehlende Ecke antippen',
   '7.5.X2-R1': 'Am Bild Ecken und Symmetrieachsen eines regelmäßigen Vielecks zählen',
+  '7.6.1-P1': 'An einer Wertetabelle prüfen, ob zum Doppelten das Doppelte gehört',
+  '7.6.1-P2': 'Eine Tabelle durch Verdoppeln und Halbieren ergänzen und zwei Punkte ins Schaubild eintragen',
+  '7.6.2-R1': 'Die Dreisatztabelle mit vorgegebenen Rechenpfeilen ausfüllen',
+  '7.6.2-R2': 'Eine Einkaufsaufgabe in der Dreisatztabelle mit vorgegebenen Rechenpfeilen lösen',
+  '7.6.X1-S1': 'Von 10 auf 100 hochrechnen, in der Dreisatztabelle mit vorgegebenen Rechenpfeilen',
+  '7.6.3-A1': 'An einer Wertetabelle prüfen, ob zum Doppelten die Hälfte gehört',
+  '7.6.3-A2': 'Eine Tabelle durch Verdoppeln und Halbieren in Gegenrichtung ergänzen',
+  '7.6.4-U1': 'Die Dreisatztabelle mit der Gegenrechnung an vorgegebenen Rechenpfeilen ausfüllen',
+  '7.6.4-U2': 'Entscheiden, ob zum Doppelten das Doppelte oder die Hälfte gehört',
+  '7.6.5-D1': 'Einen Wert aus einer Wertetabelle oder an einem Punkt im Schaubild ablesen',
+  '7.6.5-D2': 'Mit „Zum Doppelten gehört …“ die Art einer Zuordnung an einer Tabelle wählen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -806,6 +919,18 @@ const bp = {
   '7.5.3-Z1': '3.1.3 (8), (10) aus Kl. 5/6, maßstäblich 3.2.3 (8) nur M und E',
   '7.5.3-Z2': '3.2.3 (8) nur M und E, auf G 3.1.3 (8), (10) aus Kl. 5/6',
   '7.5.X2-R1': 'kein Standard (EXTRA im Buch)',
+  // Kapitel 6 (ADR 0064), Niveauübersicht K06. Der Wortlaut der Standards ist auf G, M und E gleich; die Staffel ist ein Vorschlag der Lehrkraft.
+  '7.6.1-P1': '3.2.4 (4), (5)',
+  '7.6.1-P2': '3.2.4 (1), (5)',
+  '7.6.2-R1': '3.2.4 (5)',
+  '7.6.2-R2': '3.2.4 (5), 2.3 (7)',
+  '7.6.X1-S1': '3.2.4 (5), 2.3 (3) (EXTRA im Buch)',
+  '7.6.3-A1': '3.2.4 (4), (5), auf G mit vorgegebener Tabelle',
+  '7.6.3-A2': '3.2.4 (1), (5), auf G mit vorgegebener Tabelle',
+  '7.6.4-U1': '3.2.4 (5), auf G mit vorgegebener Tabelle',
+  '7.6.4-U2': '3.2.4 (5), 2.1 (2)',
+  '7.6.5-D1': '3.2.4 (1), (2), (4)',
+  '7.6.5-D2': '3.2.4 (5), 2.1 (2), (8), 2.3 (12)',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".

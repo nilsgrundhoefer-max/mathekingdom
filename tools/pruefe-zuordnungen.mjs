@@ -1,4 +1,5 @@
-// Prüfprogramm für Klasse 6, Kapitel 7 „Zuordnungen“ (ADR 0050).
+// Prüfprogramm für Klasse 6, Kapitel 7 „Zuordnungen“ (ADR 0050) und Klasse 7, Kapitel 6 „Proportional und antiproportional“ (ADR 0064).
+// In Klasse 7 sind antiproportionale Zuordnungen für alle Stufen da, Heftaufgaben gibt es ab G, und im Abstecher „Schätzen“ wird gerundet.
 // Es rechnet jede Aufgabe unabhängig vom Erzeuger nach: Wertetabellen und Dreisatztabellen gegen ihre Regel (proportional: gleicher Quotient,
 // antiproportional: gleiches Produkt), den Dreisatz aus dem Wertepaar im Text, Schaubilder Punkt für Punkt, Einordnungen aus den Wertepaaren.
 // Gerechnet wird mit Brüchen aus ganzen Zahlen, nie mit Kommazahlen des Rechners.
@@ -171,8 +172,12 @@ function sprachMaengel(a) {
   const bilder = teile.join('\n');
   if (/Ursprung/.test(texte)) m.push('Der Punkt (0|0) heißt „Nullpunkt“ („Ursprung“ steht nur im Merkzettel)');
   if (/Proportionalitätsfaktor|\bGraph|Funktion|umgekehrt proportional|indirekt proportional/.test(texte)) m.push('Wort kommt in diesem Kapitel nicht vor (Proportionalitätsfaktor, Graph, Funktion, umgekehrt proportional)');
-  if (/antiproportional/i.test(texte) && !/^6\.7\.[78]-/.test(a.lernziel)) m.push('„antiproportional“ gibt es nur in 7.7 und 7.8');
-  if (/\b[Rr]unde\b|gerundet|ungefähr/.test(texte)) m.push('In diesem Kapitel wird nicht gerundet');
+  const k7 = a.lernziel.startsWith('7.6.');
+  if (/antiproportional/i.test(texte) && !k7 && !/^6\.7\.[78]-/.test(a.lernziel)) m.push('„antiproportional“ gibt es nur in 7.7 und 7.8');
+  // Klasse 7 (ADR 0064): Gerundet wird nur im Abstecher „Schätzen“. „Produkt“ steht ab G, „quotientengleich“ und „produktgleich“ ab M.
+  if (/\b[Rr]unde\b|gerundet|ungefähr/.test(texte) && !a.lernziel.startsWith('7.6.X1-')) m.push('In diesem Kapitel wird nicht gerundet');
+  if (k7 && ['F', 'G'].includes(a.niveau) && /quotientengleich|produktgleich|Quotient/.test(texte)) m.push('„Quotient“, „quotientengleich“ und „produktgleich“ stehen erst ab M');
+  if (k7 && a.niveau === 'F' && /Produkt/.test(texte)) m.push('„Produkt“ steht erst ab G');
   if (/,\d{4,}/.test(texte)) m.push('höchstens drei Stellen nach dem Komma');
   // F: ganze Zahlen, Geld auch mit ,50. G: Geld mit Cent (zwei Stellen), sonst höchstens eine Stelle.
   if (a.niveau === 'F' && /\d,(?!50(?!\d))\d/.test(`${texte}\n${bilder}`)) m.push('auf F nur ganze Zahlen und Geld mit ,50');
@@ -422,7 +427,7 @@ export function pruefeZuordnungAufgabe(a, fehlvorstellungen) {
     else if (b.art === 'dreisatz') { if (b.kopf?.length !== 2 || b.zeilen?.length !== 3 || b.pfeile?.length !== 2) m.push('Bild: Dreisatztabelle mit drei Zeilen und zwei Rechenpfeilen'); else if (!b.zeilen.flat().some((c) => typeof c === 'object')) m.push(...pfeilMaengel(a, b, b.regel ?? 'prop', Boolean(b.fehler)).map((x) => `Bild: ${x}`)); }
     else m.push(`Bild der Art ${b.art} gibt es in diesem Kapitel nicht`);
   }
-  if (a.heftaufgabe && !['M', 'E'].includes(a.niveau)) m.push('Heftaufgaben gibt es nur auf M und E');
+  if (a.heftaufgabe && !(a.lernziel.startsWith('7.6.') ? ['G', 'M', 'E'] : ['M', 'E']).includes(a.niveau)) m.push(a.lernziel.startsWith('7.6.') ? 'Heftaufgaben gibt es erst ab G' : 'Heftaufgaben gibt es nur auf M und E');
   m.push(...nachweisMaengel(a));
   return m;
 }

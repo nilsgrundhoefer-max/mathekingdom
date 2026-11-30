@@ -17,6 +17,7 @@
 // Klasse 7 Kapitel 4 (ADR 0062) wird mit Text und Gleichungseingabe gezeichnet: Auf der Waage liegt jedes Stück ganz auf seiner Schale,
 // keine Beschriftung überdeckt eine andere, und die Umformungskette ragt nicht aus der Karte.
 // Klasse 7 Kapitel 5 (ADR 0063): Die Figuren mit Diagonalen, Maßen und Winkeltermen laufen durch dieselben Prüfungen wie Kapitel 2.
+// Klasse 7 Kapitel 6 (ADR 0064): Schaubilder, Wertetabellen und Dreisatztabellen laufen durch dieselben Prüfungen wie Klasse 6 Kapitel 7.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';

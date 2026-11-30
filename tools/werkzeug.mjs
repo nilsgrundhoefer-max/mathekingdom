@@ -455,6 +455,10 @@ const KIND = {
   'variable-als-gegenstand': 'Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding.',
   'term-nicht-fertig': 'Du schreibst einen Term jetzt so kurz wie möglich.',
   // Klasse 7, Kapitel 4 (ADR 0062)
+  // Klasse 7, Kapitel 6 (ADR 0064)
+  'je-weniger-antiproportional': 'Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst.',
+  'annahme-unpassend': 'Du wählst beim Schätzen jetzt eine passende Annahme.',
+  'modell-ungeprueft': 'Du prüfst jetzt zuerst die Art der Zuordnung.',
   'seite-diagonale-verwechselt': 'Du hältst jetzt Seiten und Diagonalen auseinander.',
   'wenn-dann-umgekehrt': 'Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung.',
   'viereck-winkelsumme': 'Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°.',
@@ -779,6 +783,10 @@ export const fehlvorstellungen = {
   'variable-als-gegenstand': fv('Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl.', 'Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding.'),
   'term-nicht-fertig': fv('Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist.', 'Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.'),
   // Klasse 7, Kapitel 4 (ADR 0062)
+  // Klasse 7, Kapitel 6 (ADR 0064)
+  'je-weniger-antiproportional': fv('Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze).', 'Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte?'),
+  'annahme-unpassend': fv('Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang).', 'Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel?'),
+  'modell-ungeprueft': fv('Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist.', 'Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du.'),
   'seite-diagonale-verwechselt': fv('Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen).', 'Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie.'),
   'wenn-dann-umgekehrt': fv('Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“).', 'Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel.'),
   'viereck-winkelsumme': fv('Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck).', 'Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°.'),
@@ -1254,10 +1262,10 @@ export const KOMPETENZEN = {
 };
 // Lernziele, deren Aufgaben im Kern eine andere Kompetenz als das Rechnen verlangen.
 const KOMPETENZ_LERNZIEL = {
-  kommunizieren: ['6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
-  modellieren: ['7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
+  kommunizieren: ['7.6.5-D1', '6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
+  modellieren: ['7.6.2-R2', '7.6.X1-S1', '7.6.4-U1', '7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
   'probleme-loesen': ['6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
-  argumentieren: ['6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
+  argumentieren: ['7.6.1-P1', '7.6.3-A1', '7.6.4-U2', '7.6.5-D2', '6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
 };
 // Nachweisarten, die eine echte Suche oder ein Knobeln verlangen (Ziffernrätsel, größte Zahl, Zahlen zwischen …).
 const KNOBELN = new Set(['alleQuader', 'extrem', 'extremzahlen', 'ziffern', 'kombination', 'paarsumme', 'gleichungen', 'zwischen', 'kleinsteDifferenz', 'ersteUnterschreitung',

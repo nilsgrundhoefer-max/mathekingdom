@@ -340,3 +340,11 @@ Beschriftungen in der Figur weichen aus: Trifft der übliche Ort eine Linie, ein
 Nachweise in 7.5 (tools/pruefe-vierecke.mjs), nachgerechnet aus den Ecken der Figur: `viereckfigur` (der Name oder alle Namen, die auf die Figur zutreffen), `vmass` (eine Länge), `vwinkel` (ein Winkel), `steckbrief` (Merkmale und der engste Name, der sicher passt), `viereckhat` (welche Vierecke eine Eigenschaft immer haben, Zahl der Symmetrieachsen), `eigenschaften` (Aussagen über ein Viereck), `haus` (Feld, Pfeil, Weg und Sätze im Haus der Vierecke), `vieleck` (Ecken, Mittelpunktswinkel, Innenwinkel, Winkelsumme, Umfang), `heftviereck` und `heftvieleck` (die Heftaufgabe wird aus ihren Angaben nachgezeichnet, der Kontrollwert verglichen), `vieleckform`, `parkett`, `viereckpunkte`, `bestimmungsstuecke`.
 
 Regeln, die die Prüfung in 7.5 erzwingt: „Drachenviereck“ statt „Drachen“. Jede Angabe einer Heftaufgabe steht mit Einheit im Text. Auf F hat jede Aufgabe ein Bild. Die Regeln aus Kapitel 2 für Figuren (wahre Winkel, Operator am Anfang, einfache Sätze auf F und G) gelten weiter.
+
+## Klasse 7, Kapitel 6 „Proportional und antiproportional“ (ADR 0064)
+
+Kein neues Feld und kein neues Format. Das Kapitel nutzt Schaubild (`bild.art: "gitter"` mit `skala`), Punkte eintragen (`format: "gitter"`, `eingabe: "punkte"`, ab G mit `nachfrage`), Wertetabelle und Dreisatztabelle (`format: "tabelle"`, `tabelle.art: "werte" | "dreisatz"`) aus Klasse 6 Kapitel 7.
+
+Nachweise wie in 6.7 (tools/pruefe-zuordnungen.mjs): `tabelle` (Regel `prop`, `anti` oder `bild`), `dreisatz` (Regel `prop` oder `anti`, auch je Lücke mit `luecke`), `einordnung`, `ablesen`, `punkte`, `tabellenwert`, `bildart`, `karte`, `kartenpaare`, `tabwahl`, `wert`, `urteil` und `frei`. Bei der antiproportionalen Dreisatztabelle tragen die Rechenpfeile links und rechts verschiedene Zeichen (Gegenrechnung).
+
+Regeln, die die Prüfung in 7.6 erzwingt: „antiproportional“ auf allen Stufen, „Produkt“ ab G, „Quotient“, „quotientengleich“ und „produktgleich“ ab M. Gerundet wird nur im Abstecher 7.6.X1. Heftaufgaben gibt es ab G. Bildkarten mit Schaubild haben höchstens 8 Kästchen je Achse. Die Regeln aus 6.7 für Schaubilder (Achsenname mit Einheit, Einteilung, Operator am Satzanfang, einfache Sätze auf F und G) gelten weiter.
