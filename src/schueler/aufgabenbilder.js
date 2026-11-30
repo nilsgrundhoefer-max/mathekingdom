@@ -19,6 +19,7 @@ import { VIELECKBILDER } from './vieleckbilder.js';
 import { KOERPERBILDER } from './koerperbilder.js';
 import { TERMBILDER } from './termbilder.js';
 import { GLEICHUNGSBILDER } from './gleichungbilder.js';
+import { VIERECKBILDER } from './viereckbilder.js';
 
 const DUNKEL = '#2f4f7f';
 const HELL = '#fbf6e9';
@@ -245,7 +246,7 @@ function paeckchenbild({ einzeln = 0, paeckchen, je }) {
   return rahmen(breite, hoehe, titel, teile);
 }
 
-const ARTEN = { quadratbild, paeckchen: paeckchenbild, zehnerfeld, mengenbild, gruppenbild, punktefeld, zehnermaterial, stellenwerttafel, streifen, vergleich, zahlenstrahl: (b) => zahlenstrahl(b, { startwort: Boolean(b.spruenge?.length) }), ...DATENBILDER, ...ZAHLENBILDER, ...GEOBILDER, ...GROESSENBILDER, ...WINKELBILDER, ...FLAECHENBILDER, ...BRUCHBILDER, ...RATIONALBILDER, ...FIGURBILDER, ...KOERPERBILDER, ...DEZIMALBILDER, ...ZUORDNUNGSBILDER, ...DATENBILDER6, ...VIELECKBILDER, ...TERMBILDER, ...GLEICHUNGSBILDER };
+const ARTEN = { quadratbild, paeckchen: paeckchenbild, zehnerfeld, mengenbild, gruppenbild, punktefeld, zehnermaterial, stellenwerttafel, streifen, vergleich, zahlenstrahl: (b) => zahlenstrahl(b, { startwort: Boolean(b.spruenge?.length) }), ...DATENBILDER, ...ZAHLENBILDER, ...GEOBILDER, ...GROESSENBILDER, ...WINKELBILDER, ...FLAECHENBILDER, ...BRUCHBILDER, ...RATIONALBILDER, ...FIGURBILDER, ...KOERPERBILDER, ...DEZIMALBILDER, ...ZUORDNUNGSBILDER, ...DATENBILDER6, ...VIELECKBILDER, ...TERMBILDER, ...GLEICHUNGSBILDER, ...VIERECKBILDER };
 export const BILDARTEN = Object.keys(ARTEN);
 export function aufgabenBild(bild) {
   return ARTEN[bild?.art]?.(bild) ?? null;

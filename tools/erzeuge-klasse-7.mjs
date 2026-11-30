@@ -35,6 +35,11 @@ import { probieren } from './aufgaben/7-4-1-probieren.mjs';
 import { umformen } from './aufgaben/7-4-2-umformen.mjs';
 import { klammern as klammerGleichungen } from './aufgaben/7-4-3-klammern.mjs';
 import { sachaufgaben } from './aufgaben/7-4-4-sachaufgaben.mjs';
+import { vierecksformen } from './aufgaben/7-5-1-vierecksformen.mjs';
+import { hausDerVierecke } from './aufgaben/7-5-x1-haus.mjs';
+import { viereckeZeichnen } from './aufgaben/7-5-3-zeichnen.mjs';
+import { regelmaessigeVielecke } from './aufgaben/7-5-x2-vielecke.mjs';
+import { vierecksWinkel } from './aufgaben/7-5-2-winkelsumme.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -72,13 +77,19 @@ const ERZEUGER = [
   [74274274, umformen],
   [74374374, klammerGleichungen],
   [74474474, sachaufgaben],
+  // Kapitel 5 (ADR 0063)
+  [75175175, vierecksformen],
+  [75975175, hausDerVierecke],
+  [75275275, vierecksWinkel],
+  [75375375, viereckeZeichnen],
+  [75975275, regelmaessigeVielecke],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).
-for (const a of aufgaben) if (a.id.startsWith('7.2.')) { if (a.bild?.art === 'gitter') namenFrei(a.bild); if (a.gitter) namenFrei(a.gitter); }
+for (const a of aufgaben) if (/^7\.[25]\./.test(a.id)) { if (a.bild?.art === 'gitter') namenFrei(a.bild); if (a.gitter) namenFrei(a.gitter); }
 // Mehrere Punkte antippen: Sagt der Text „alle“, verrät das Dashboard nicht, wie viele es sind. Sonst verlangt es genau so viele
 // Punkte wie die Lösung hat; ein typischer Fehler mit anderer Anzahl ließe sich dann gar nicht abgeben.
-for (const a of aufgaben) if (a.id.startsWith('7.2.') && a.eingabe === 'punkte' && a.loesung.length > 1) {
+for (const a of aufgaben) if (/^7\.[25]\./.test(a.id) && a.eingabe === 'punkte' && a.loesung.length > 1) {
   if (/\balle\b/.test(a.text)) a.offen = true;
   else a.typischeFehler = (a.typischeFehler ?? []).filter((f) => f.punkte.length === a.loesung.length);
 }

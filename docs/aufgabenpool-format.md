@@ -325,3 +325,18 @@ Rückgabe der Prüfung bei `gleichung`: `{ richtig, fehlvorstellung, nachbessern
 Nachweise in 7.4 (tools/pruefe-gleichungen.mjs), nachgerechnet mit Brüchen aus großen ganzen Zahlen: `loesung` (die Lösung einer Gleichung in Lücke, Zahl, Teil oder Antwort), `einsetzen` (Ja/Nein: löst die Zahl die Gleichung), `seiten` (Werte beider Seiten für eine eingesetzte Zahl), `probiertabelle`, `passend` (die Gleichung zur Situation), `umformung` (Fehlersuche: `von`, `nach`), `paare` (Gleichung zu „x = 4“, „Keine Zahl“, „Jede Zahl“), `fuellen` (Lücke in der Gleichung), `zwischen`, `ergebnis` (`term`: eine Zahl, die aus der Lösung folgt), `waage` und `frei`. Jede Aufgabe im Format `gleichung` trägt dazu den Nachweis „hat die Lösung …“.
 
 Regeln, die die Prüfung in 7.4 erzwingt: Auf F hat jede Aufgabe eine Waage oder Tabelle, schreibt den Malpunkt („3 · x“) und nennt Zahlen bis 20. Auf F und G keine negativen Zahlen und keine Dezimalzahlen. Kein „Lösungsmenge“ und kein „L = {…}“. Eine Aufgabe mit `weg: "ergebnis"` ohne Bild und ohne `aufstellen` nennt die Gleichung im Text, außer einer Heftaufgabe („Im Heft: …“). Die Fachwörter folgen dem Wortspeicher: Probe, umformen und ausmultiplizieren ab G, Äquivalenzumformung, Minusklammer, aufstellen und „negative Lösung“ ab M.
+
+## Klasse 7, Kapitel 5 „Vierecke“ (ADR 0063)
+
+| Feld | Inhalt |
+|---|---|
+| `bild.art: "viereckhaus"` | Das Haus der Vierecke: `{ offen?: [Name], markiert?: [[von, nach]] }`. Felder: Quadrat, Rechteck, Raute, Parallelogramm, Drachenviereck, Trapez, Viereck. Ein offenes Feld zeigt ein Fragezeichen (höchstens drei), ein markierter Pfeil ist hervorgehoben. Pfeile zeigen vom besonderen zum allgemeineren Viereck. |
+| `bild.art: "figur"`, `linien[].par` | `1` oder `2`: Pfeilspitzen für parallele Seiten. Linien mit gleich vielen Pfeilspitzen sind parallel; eine Zahl kommt mindestens zweimal vor. |
+| `winkel[].ueber: true` | Der Winkel über 180° (eingedrücktes Viereck, nur E). |
+| `format: "gleichung"` mit `bild` | Winkel als Terme: `weg: "ergebnis"`, `aufstellen` mit `nach: " = 360"` oder `" = 180"`, die Figur trägt die Terme als Winkelnamen. Nur E. |
+
+Beschriftungen in der Figur weichen aus: Trifft der übliche Ort eine Linie, eine Ecke oder eine andere Beschriftung, steht die Beschriftung am ersten freien Ausweichort. Ragt sie über das Blatt, wächst das Blatt mit (`viewBox`).
+
+Nachweise in 7.5 (tools/pruefe-vierecke.mjs), nachgerechnet aus den Ecken der Figur: `viereckfigur` (der Name oder alle Namen, die auf die Figur zutreffen), `vmass` (eine Länge), `vwinkel` (ein Winkel), `steckbrief` (Merkmale und der engste Name, der sicher passt), `viereckhat` (welche Vierecke eine Eigenschaft immer haben, Zahl der Symmetrieachsen), `eigenschaften` (Aussagen über ein Viereck), `haus` (Feld, Pfeil, Weg und Sätze im Haus der Vierecke), `vieleck` (Ecken, Mittelpunktswinkel, Innenwinkel, Winkelsumme, Umfang), `heftviereck` und `heftvieleck` (die Heftaufgabe wird aus ihren Angaben nachgezeichnet, der Kontrollwert verglichen), `vieleckform`, `parkett`, `viereckpunkte`, `bestimmungsstuecke`.
+
+Regeln, die die Prüfung in 7.5 erzwingt: „Drachenviereck“ statt „Drachen“. Jede Angabe einer Heftaufgabe steht mit Einheit im Text. Auf F hat jede Aufgabe ein Bild. Die Regeln aus Kapitel 2 für Figuren (wahre Winkel, Operator am Anfang, einfache Sätze auf F und G) gelten weiter.

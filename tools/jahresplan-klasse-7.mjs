@@ -130,11 +130,22 @@ const roh = [
     }),
   ]],
   ['Vierecke', [
-    uk(1, 'Vierecksformen', ['Ich kann Vierecke anhand ihrer Eigenschaften unterscheiden.']),
-    ex('Haus der Vierecke', ['Ich kann beschreiben, in welcher Beziehung Vierecke zueinander stehen.']),
-    uk(2, 'Winkelsumme im Viereck', ['Ich kann Winkel mit dem Winkelsummensatz im Viereck berechnen.']),
-    uk(3, 'Vierecke zeichnen', ['Ich kann Vierecke unter Vorgaben konstruieren.']),
-    ex('Regelmäßige Vielecke', ['Ich kann mit Zirkel und Lineal regelmäßige Vielecke konstruieren.']),
+    // Kapitel 5 (ADR 0063): je Meilenstein zwei Lernziele, je Abstecher eines, abgestimmt in der Fragerunde am 30.11.2026.
+    // Beide EXTRA-Einheiten sind Abstecher für alle vier Stufen. Die Kürzel meiden F, G, M und E.
+    uk(1, 'Vierecksformen', {
+      V1: 'Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.',
+      V2: 'Ich kann Diagonalen und Symmetrie von Vierecken beschreiben und ein Viereck aus seinen Eigenschaften bestimmen.',
+    }),
+    ex('Haus der Vierecke', { H1: 'Ich kann beschreiben, wie die Vierecke im Haus der Vierecke zusammenhängen, und Wenn-dann-Sätze prüfen.' }),
+    uk(2, 'Winkelsumme im Viereck', {
+      W1: 'Ich kann einen fehlenden Winkel im Viereck mit der Winkelsumme 360° berechnen.',
+      W2: 'Ich kann Winkel in besonderen Vierecken mit ihren Eigenschaften berechnen und die Winkelsumme begründen.',
+    }),
+    uk(3, 'Vierecke zeichnen', {
+      Z1: 'Ich kann Vierecke aus Seiten und Winkeln nach einer Planfigur zeichnen.',
+      Z2: 'Ich kann Vierecke aus ihren Diagonalen zeichnen und fehlende Größen messen.',
+    }),
+    ex('Regelmäßige Vielecke', { R1: 'Ich kann regelmäßige Vielecke erkennen, ihre Winkel berechnen und sie im Kreis zeichnen.' }),
   ]],
   ['Proportional und antiproportional', [
     uk(1, 'Proportionale Zuordnungen', ['Ich kann proportionale Zuordnungen erläutern und darstellen.']),
@@ -256,6 +267,22 @@ const merkzettel = {
   },
   '7.4.4': {
     heft: 'Schreibe zuerst: x steht für … Prüfe am Ende am Text und antworte im Satz.',
+  },
+  // Kapitel 5 Vierecke (ADR 0063).
+  '7.5.1': {
+    heft: 'Lege eine Tabelle an: je Viereck eine Zeile, je Eigenschaft eine Spalte. Kreuze an, was immer gilt.',
+  },
+  '7.5.X1': {
+    heft: 'Zeichne das Haus der Vierecke ab. Schreibe an jeden Pfeil, welche Eigenschaft dazukommt.',
+  },
+  '7.5.2': {
+    heft: 'Mache immer die Probe: Die vier Winkel zusammen müssen 360° ergeben.',
+  },
+  '7.5.3': {
+    heft: 'Zeichne zuerst eine Planfigur und markiere farbig, was gegeben ist. Miss am Ende nach: Seiten auf 2 mm genau, Winkel auf 2° genau.',
+  },
+  '7.5.X2': {
+    heft: 'Stelle den Zirkel einmal ein und verändere ihn nicht mehr. Prüfe am Ende: Alle Seiten sind gleich lang.',
   },
 };
 
@@ -510,6 +537,68 @@ Object.assign(wortspeicher, {
   ],
 });
 
+// Kapitel 5 (ADR 0063). Stufen laut Fragerunde: die Namen der Vierecke, parallel, Symmetrieachse und Winkelsumme ab F; Diagonale und
+// benachbart ab G; e und f, Wenn-dann-Satz, gleichschenkliges Trapez und maßstäblich ab M; Gegenbeispiel und Umkehrung ab E.
+// Ab Klasse 7 heißt der Drachen „Drachenviereck“ (in Klasse 5: Drachen).
+Object.assign(wortspeicher, {
+  '7.5.1': [
+    w('Viereck', 'F', 'Eine Figur mit vier Ecken und vier Seiten.'),
+    w('Quadrat', 'F', 'Ein Viereck mit vier rechten Winkeln und vier gleich langen Seiten.'),
+    w('Rechteck', 'F', 'Ein Viereck mit vier rechten Winkeln.'),
+    w('Raute', 'F', 'Ein Viereck mit vier gleich langen Seiten.'),
+    w('Parallelogramm', 'F', 'Ein Viereck, bei dem gegenüberliegende Seiten parallel sind.'),
+    w('Trapez', 'F', 'Ein Viereck mit mindestens einem Paar paralleler Seiten.'),
+    w('Drachenviereck', 'F', 'Ein Viereck mit zwei Paaren gleich langer Nachbarseiten. In Klasse 5 hieß es Drachen.'),
+    w('parallel', 'F', 'Zwei Seiten sind parallel, wenn sie überall den gleichen Abstand haben.'),
+    w('gegenüberliegend', 'F', 'Zwei Seiten oder Winkel, die sich im Viereck gegenüberliegen und sich nicht berühren.'),
+    w('Symmetrieachse', 'F', 'Eine Linie, an der du die Figur falten kannst. Beide Hälften liegen dann genau aufeinander.'),
+    w('benachbart', 'G', 'Zwei Seiten oder Winkel, die im Viereck direkt nebeneinanderliegen.'),
+    w('Nachbarseiten', 'G', 'Zwei Seiten, die an einer Ecke zusammenstoßen.'),
+    w('Diagonale', 'G', 'Eine Strecke im Viereck von einer Ecke zur gegenüberliegenden Ecke.'),
+    w('halbieren', 'G', 'In zwei gleich lange Teile teilen.'),
+    w('punktsymmetrisch', 'M', 'Die Figur sieht nach einer halben Drehung um ihren Mittelpunkt genauso aus wie vorher.'),
+    w('gleichschenkliges Trapez', 'M', 'Ein Trapez, das eine Symmetrieachse durch die Mitten der parallelen Seiten hat. Seine Schenkel sind gleich lang.'),
+    w('Steckbrief', 'M', 'Eine Liste von Eigenschaften, die eine Figur beschreibt.'),
+  ],
+  '7.5.X1': [
+    w('Haus der Vierecke', 'F', 'Ein Bild, das die Vierecke ordnet. Oben steht das Quadrat, unten das allgemeine Viereck.'),
+    w('besonderes Viereck', 'F', 'Ein Viereck mit zusätzlichen Eigenschaften. Das Quadrat ist ein besonderes Rechteck.'),
+    w('Sonderfall', 'G', 'Eine Figur, die alle Eigenschaften einer anderen Figur hat und noch weitere.'),
+    w('Wenn-dann-Satz', 'M', 'Ein Satz mit einer Bedingung und einer Folge: Wenn ein Viereck ein Quadrat ist, dann ist es auch ein Rechteck.'),
+    w('Gegenbeispiel', 'M', 'Ein Beispiel, das zeigt, dass eine Aussage nicht immer stimmt.'),
+    w('Umkehrung', 'E', 'Der Satz mit vertauschter Bedingung und Folge. Die Umkehrung muss nicht stimmen.'),
+  ],
+  '7.5.2': [
+    w('Winkelsumme', 'F', 'Alle Winkel einer Figur zusammen. Im Viereck sind es 360°.'),
+    w('Innenwinkel', 'F', 'Ein Winkel innen im Viereck, an einer Ecke.'),
+    w('Diagonale', 'F', 'Eine Strecke im Viereck von einer Ecke zur gegenüberliegenden Ecke.'),
+    w('benachbart', 'G', 'Zwei Winkel an derselben Seite des Vierecks sind benachbart.'),
+    w('Nebenwinkel', 'G', 'Zwei Winkel nebeneinander an einer Geraden. Zusammen sind sie 180° groß.'),
+    w('Außenwinkel', 'M', 'Der Nebenwinkel eines Innenwinkels. Er liegt außen am Viereck.'),
+    w('begründen', 'M', 'Mit einem Grund zeigen, warum etwas immer stimmt.'),
+    w('überstumpf', 'E', 'Ein überstumpfer Winkel ist größer als 180°.'),
+  ],
+  '7.5.3': [
+    w('Planfigur', 'F', 'Eine schnelle Skizze, in der du alles Gegebene markierst. Sie muss nicht genau sein.'),
+    w('Geodreieck', 'F', 'Damit zeichnest du Strecken, Winkel, Senkrechte und Parallelen.'),
+    w('Diagonale', 'F', 'Eine Strecke im Viereck von einer Ecke zur gegenüberliegenden Ecke.'),
+    w('antragen', 'G', 'Einen Winkel an einer Seite mit dem Geodreieck einzeichnen.'),
+    w('Schnittpunkt', 'G', 'Der Punkt, in dem sich zwei Linien treffen.'),
+    w('Maßstab', 'M', 'Er sagt, wie stark verkleinert wird. 1 : 100 heißt: 1 cm in der Zeichnung ist 100 cm in Wirklichkeit.'),
+    w('maßstäblich', 'M', 'Im richtigen Maßstab gezeichnet: Alle Längen sind gleich stark verkleinert.'),
+    w('eindeutig', 'M', 'Es gibt genau ein Viereck mit diesen Angaben, bis auf seine Lage.'),
+    w('Bestimmungsstück', 'E', 'Eine Seite, ein Winkel oder eine Diagonale, die gegeben sein muss, damit das Viereck festliegt.'),
+  ],
+  '7.5.X2': [
+    w('Vieleck', 'F', 'Eine Figur mit geraden Seiten und mehreren Ecken, zum Beispiel ein Fünfeck.'),
+    w('regelmäßiges Vieleck', 'F', 'Ein Vieleck, bei dem alle Seiten gleich lang und alle Winkel gleich groß sind.'),
+    w('Umkreis', 'F', 'Der Kreis, auf dem alle Ecken eines regelmäßigen Vielecks liegen.'),
+    w('Mittelpunktswinkel', 'G', 'Der Winkel am Mittelpunkt zwischen den Strecken zu zwei benachbarten Ecken.'),
+    w('Innenwinkel', 'M', 'Der Winkel innen im Vieleck, an einer Ecke.'),
+    w('Parkett', 'E', 'Ein Muster aus Figuren, das eine Fläche ohne Lücken bedeckt.'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -570,6 +659,15 @@ const voraussetzungen = {
   '7.4.3-K2': ['7.4.3-K1', '7.4.2-U2', '7.3.4-K2'],
   '7.4.4-S1': ['7.4.2-U2', '7.3.1-V1', '7.3.2-A2'],
   '7.4.4-S2': ['7.4.4-S1', '7.4.3-K1'],
+  // Kapitel 5 (ADR 0063): Brücken zu den Vierecken der Klasse 5 (5.5.7 bis 5.5.9), zu Kapitel 2 (Winkel, Konstruieren) und zu Kapitel 4.
+  '7.5.1-V1': ['5.5.7-V1', '5.5.8-V2', '5.5.9-V3'],
+  '7.5.1-V2': ['7.5.1-V1', '5.5.6-A1', '5.5.9-V4'],
+  '7.5.X1-H1': ['7.5.1-V1', '5.5.9-V4'],
+  '7.5.2-W1': ['7.2.2-S1', '5.7.4-W1'],
+  '7.5.2-W2': ['7.5.2-W1', '7.5.1-V1', '7.2.1-W2'],
+  '7.5.3-Z1': ['7.5.1-V1', '7.2.4-K2', '5.5.3-P1'],
+  '7.5.3-Z2': ['7.5.3-Z1', '7.5.1-V2'],
+  '7.5.X2-R1': ['7.5.2-W1', '7.2.3-D2', '5.7.1-R2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -629,6 +727,14 @@ const grundlagen = {
   '7.4.3-K2': 'Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken',
   '7.4.4-S1': 'Zu einem Zahlenrätsel die passende Gleichung finden und mit der Waage lösen',
   '7.4.4-S2': 'Zu einer kurzen Sachaufgabe die passende Gleichung auswählen und die Lösung einsetzen',
+  '7.5.1-V1': 'Am Karogitter parallele Seiten, gleich lange Seiten und rechte Winkel eines Vierecks finden und den Namen wählen',
+  '7.5.1-V2': 'Am Karogitter die eingezeichneten Diagonalen vergleichen und Symmetrieachsen zählen',
+  '7.5.X1-H1': 'Im Haus der Vierecke einem Pfeil folgen und den Satz „Jedes … ist auch ein …“ ergänzen',
+  '7.5.2-W1': 'Drei Winkel im Bild addieren und das Ergebnis von 360° abziehen',
+  '7.5.2-W2': 'Im Bild die markierten gleich großen Winkel finden und abschreiben',
+  '7.5.3-Z1': 'Am Karogitter die vierte Ecke eines Rechtecks oder Parallelogramms antippen',
+  '7.5.3-Z2': 'Am Karogitter mit vorgegebenen Diagonalen die fehlende Ecke antippen',
+  '7.5.X2-R1': 'Am Bild Ecken und Symmetrieachsen eines regelmäßigen Vielecks zählen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -691,6 +797,15 @@ const bp = {
   '7.4.3-K2': '3.2.1 (11), (23), Lösbarkeit 3.2.1 (30) nur E',
   '7.4.4-S1': '3.2.1 (7), (23), 2.3 (5)',
   '7.4.4-S2': '3.2.1 (7), (23), 2.3 (5), (11)',
+  // Kapitel 5 (ADR 0063), Niveauübersicht K05. Für die Winkelsumme im Viereck und die regelmäßigen Vielecke hat der Bildungsplan keinen eigenen Standard.
+  '7.5.1-V1': '3.2.3 (2), auf G angeben statt beschreiben',
+  '7.5.1-V2': '3.2.3 (2)',
+  '7.5.X1-H1': '3.2.3 (2), 2.1 (2), (4)',
+  '7.5.2-W1': 'kein eigener Standard, angelehnt an 3.2.3 (4), (5)',
+  '7.5.2-W2': 'kein eigener Standard, angelehnt an 3.2.3 (4), (5), Begründen 2.1 (9)',
+  '7.5.3-Z1': '3.1.3 (8), (10) aus Kl. 5/6, maßstäblich 3.2.3 (8) nur M und E',
+  '7.5.3-Z2': '3.2.3 (8) nur M und E, auf G 3.1.3 (8), (10) aus Kl. 5/6',
+  '7.5.X2-R1': 'kein Standard (EXTRA im Buch)',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".

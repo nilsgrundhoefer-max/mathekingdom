@@ -8,6 +8,25 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.75 vom 30.11.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Vierecke“ mit 192 Aufgaben. Du erkennst Vierecke an ihren Eigenschaften, rechnest mit der Winkelsumme 360° und zeichnest Vierecke nach einer Planfigur.
+- Im Haus der Vierecke zeigt dir jeder Pfeil: „ist auch ein …“. So siehst du, dass jedes Quadrat auch ein Rechteck ist.
+- Pfeilspitzen an zwei Seiten heißen: Diese Seiten sind parallel. Gleich viele Striche heißen: gleich lang.
+- Bei Heftaufgaben zeichnest du im Heft und tippst nur einen Wert, den du nachgemessen hast.
+- Im Abstecher „Regelmäßige Vielecke“ zeichnest du Sechseck und Achteck im Kreis.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 5 „Vierecke“ (ADR 0063): 5.1 Vierecksformen, Abstecher Haus der Vierecke, 5.2 Winkelsumme im Viereck, 5.3 Vierecke zeichnen, Abstecher Regelmäßige Vielecke. Jeder Meilenstein hat 2 Lernziele, jeder Abstecher 1, je Lernziel 24 Aufgaben, 6 je Niveau. Beide Abstecher sind für alle Stufen da.
+- Es heißt „Drachenviereck“. Das Trapez hat mindestens ein Paar paralleler Seiten, jedes Parallelogramm ist also auch ein Trapez. Ecken A bis D gegen den Uhrzeigersinn, e und f für die Diagonalen ab M.
+- Staffelung: Auf F hat jede Aufgabe ein Bild. Maßstäbliches Zeichnen nur auf M und E. Auf E Winkel als Terme mit Gleichung, das eingedrückte Viereck, Umkehrung von Wenn-dann-Sätzen und Bestimmungsstücke.
+- Heftaufgaben in 5.3 und im Abstecher Regelmäßige Vielecke auf G, M und E: mit Heftband, Planfigur und Kontrollwert, 2 mm oder 2° Abweichung gelten als richtig.
+- Neue Fehlvorstellungen in der Auswertung: Seiten- und Diagonaleneigenschaften verwechselt, Wenn-dann-Satz umgekehrt gelesen, Winkelsumme mit 180° gerechnet, gegenüberliegende und benachbarte Winkel verwechselt, falsches Winkelpaar im Drachenviereck, Mittelpunktswinkel und Innenwinkel verwechselt.
+- Beschriftungen in Figuren weichen jetzt Linien, Ecken und anderen Beschriftungen aus (auch in Kapitel 2).
+
 ## 0.74 vom 30.11.2026
 
 ### Schüler

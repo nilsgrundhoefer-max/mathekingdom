@@ -72,13 +72,15 @@ Gebaut in Version 0.74 (ADR 0062): 8 Lernziele, zusammen 192 Aufgaben, 6 je Nive
 
 ## Kapitel 5: Vierecke
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 5.1 | Vierecksformen |  | Ich kann Vierecke anhand ihrer Eigenschaften unterscheiden. |
-| 5.X1 | Haus der Vierecke | EXTRA | Ich kann beschreiben, in welcher Beziehung Vierecke zueinander stehen. |
-| 5.2 | Winkelsumme im Viereck |  | Ich kann Winkel mit dem Winkelsummensatz im Viereck berechnen. |
-| 5.3 | Vierecke zeichnen |  | Ich kann Vierecke unter Vorgaben konstruieren. |
-| 5.X2 | Regelmäßige Vielecke | EXTRA | Ich kann mit Zirkel und Lineal regelmäßige Vielecke konstruieren. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 5.1 | Vierecksformen |  | Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.<br>Ich kann Diagonalen und Symmetrie von Vierecken beschreiben und ein Viereck aus seinen Eigenschaften bestimmen. | 3.2.3 (2) |
+| 5.X1 | Haus der Vierecke | EXTRA | Ich kann beschreiben, wie die Vierecke im Haus der Vierecke zusammenhängen, und Wenn-dann-Sätze prüfen. | 3.2.3 (2) |
+| 5.2 | Winkelsumme im Viereck |  | Ich kann einen fehlenden Winkel im Viereck mit der Winkelsumme 360° berechnen.<br>Ich kann Winkel in besonderen Vierecken mit ihren Eigenschaften berechnen und die Winkelsumme begründen. | ohne eigenen Standard |
+| 5.3 | Vierecke zeichnen |  | Ich kann Vierecke aus Seiten und Winkeln nach einer Planfigur zeichnen.<br>Ich kann Vierecke aus ihren Diagonalen zeichnen und fehlende Größen messen. | 3.2.3 (8), maßstäblich nur M und E |
+| 5.X2 | Regelmäßige Vielecke | EXTRA | Ich kann regelmäßige Vielecke erkennen, ihre Winkel berechnen und sie im Kreis zeichnen. | ohne eigenen Standard |
+
+Gebaut in Version 0.75 (ADR 0063): 8 Lernziele, zusammen 192 Aufgaben, 6 je Niveau und Lernziel. Beide Abstecher sind für alle Stufen da. Neues Bild „Haus der Vierecke“ mit Pfeilen, Pfeilspitzen für parallele Seiten in der Figur. „Drachenviereck“ statt „Drachen“, das Trapez hat mindestens ein Paar paralleler Seiten. Auf E Winkel als Terme im Format „Gleichung“. Heftaufgaben mit Planfigur und Kontrollwert in 5.3 und 5.X2 auf G, M und E.
 
 ## Kapitel 6: Proportional und antiproportional
 

@@ -906,6 +906,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .figurbild .kreis { fill: none; stroke: #2f4f7f; stroke-width: 2; }
 #mathekingdom .figurbild .kreis.hilfs { stroke: #6b7c93; stroke-dasharray: 6 5; }
 #mathekingdom .figurbild .gleichstrich { stroke: var(--nacht); stroke-width: 2; }
+#mathekingdom .figurbild .parpfeil { fill: none; stroke: var(--nacht); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #mathekingdom .figurbild .winkelflaeche { fill-opacity: .16; stroke: none; }
 #mathekingdom .figurbild .winkelbogen { fill: none; stroke-width: 2.2; }
 #mathekingdom .figurbild .winkelname { font-size: 17px; font-weight: 700; font-style: italic; paint-order: stroke; stroke: #fffdf6; stroke-width: 4px; }
@@ -1153,3 +1154,15 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .waagebild .gewicht { fill: #cfe3f5; stroke: var(--nacht); stroke-width: 1.6; }
 #mathekingdom .waagebild .paket { fill: none; stroke: #6b7c93; stroke-width: 1.6; stroke-dasharray: 5 3; }
 #mathekingdom .waagebild .stuecktext.variable { font-style: italic; }
+
+/* Klasse 7 Kapitel 5: Haus der Vierecke (viereckbilder.js, ADR 0063) */
+#mathekingdom svg.hausbild { display: block; width: 100%; min-width: 260px; height: auto; user-select: none; }
+#mathekingdom .hausbild .hausfeld { fill: #fffdf6; stroke: var(--nacht); stroke-width: 2; }
+#mathekingdom .hausbild .hausfeld.offen { fill: #fff6d6; stroke: var(--siegel); stroke-dasharray: 6 4; }
+#mathekingdom .hausbild .hausform { fill: #cfe3f5; stroke: var(--nacht); stroke-width: 1.6; stroke-linejoin: round; }
+#mathekingdom .hausbild .hausname { font-size: 15px; font-weight: 700; fill: var(--tinte); }
+#mathekingdom .hausbild .hausfrage { font-size: 26px; font-weight: 700; fill: var(--siegel); }
+#mathekingdom .hausbild .hauspfeil { stroke: #6b7c93; stroke-width: 2; }
+#mathekingdom .hausbild .hauspfeil.markiert { stroke: #c0392b; stroke-width: 3.4; }
+#mathekingdom .hausbild .hausspitze { fill: #6b7c93; }
+#mathekingdom .hausbild .hausspitze.markiert { fill: #c0392b; }

@@ -1,6 +1,7 @@
 // Aufgaben zu 5.5.7 bis 5.5.9 „Vierecke“ (Lernziele V1 bis V4) nach ADR 0015 und ADR 0032.
 // V1 Rechteck und Quadrat, V2 Parallelogramm und Raute, V3 Trapez und Drachen, V4 Haus der Vierecke.
 // Vierecke werden über Seiten, rechte Winkel und Symmetrieachsen beschrieben; Diagonalen kommen erst ab M vor.
+// Klasse 7 Kapitel 5 (ADR 0063) benutzt die Formen, `eig`, `bild` und `reihe` mit.
 // Die Ecken laufen gegen den Uhrzeigersinn. Ein Trapez hat mindestens ein Paar paralleler Seiten (Haus der Vierecke).
 import { sechs, zahl, auswahl, opt, luecken, zuordnen, gitterPunkte, gitterLinie, B, N, U, HILFSZAHL, Z, h1, h2, h3, fehlerliste, kind, zweiKinder } from '../werkzeug.mjs';
 import { zz, wahl, mische, suche, GT, PT, LN, FG, plus, minus, senk, drin, kreuzP, skalarP, schiebe } from './5-5-geo.mjs';
@@ -8,11 +9,11 @@ import { ACHSE } from '../werkzeug.mjs';
 
 const P = (p) => `(${p[0]}|${p[1]})`;
 const KAESTCHEN = HILFSZAHL(1, '2 Kästchen sind 1 cm');
-const norm = (e) => { const mx = Math.min(...e.map((p) => p[0])), my = Math.min(...e.map((p) => p[1])); return e.map((p) => [p[0] - mx, p[1] - my]); };
-const groesse = (e) => [Math.max(...e.map((p) => p[0])), Math.max(...e.map((p) => p[1]))];
+export const norm = (e) => { const mx = Math.min(...e.map((p) => p[0])), my = Math.min(...e.map((p) => p[1])); return e.map((p) => [p[0] - mx, p[1] - my]); };
+export const groesse = (e) => [Math.max(...e.map((p) => p[0])), Math.max(...e.map((p) => p[1]))];
 const l2 = (a, b) => skalarP(minus(b, a), minus(b, a));
 // Eigenschaften eines Vierecks aus seinen Ecken (wie der Prüfer, hier für Antworten und Hinweise).
-function eig(e) {
+export function eig(e) {
   const s = [0, 1, 2, 3].map((i) => minus(e[(i + 1) % 4], e[i])), len = s.map((v) => skalarP(v, v));
   const par = [kreuzP(s[0], s[2]) === 0, kreuzP(s[1], s[3]) === 0], rechte = [0, 1, 2, 3].filter((i) => skalarP(s[i], s[(i + 1) % 4]) === 0).length;
   const gleichlang = len.every((x) => x === len[0]), drachen = (len[0] === len[3] && len[1] === len[2]) || (len[0] === len[1] && len[2] === len[3]);
@@ -30,7 +31,7 @@ function eig(e) {
     dGleich: skalarP(d1, d1) === skalarP(d2, d2), dSenkrecht: skalarP(d1, d2) === 0, dHalb: e[0][0] + e[2][0] === e[1][0] + e[3][0] && e[0][1] + e[2][1] === e[1][1] + e[3][1] };
 }
 // Vierecke, Ecken gegen den Uhrzeigersinn, linke untere Ecke des Rahmens bei (0|0).
-const V = {
+export const V = {
   rechteck: () => { const [w, h] = suche(() => [zz(2, 6), zz(2, 5)], ([a, b]) => a !== b); return [[0, 0], [w, 0], [w, h], [0, h]]; },
   quadrat: () => { const s = zz(2, 4); return [[0, 0], [s, 0], [s, s], [0, s]]; },
   quadratSchraeg: () => { const v = wahl([[1, 1], [2, 2], [2, 1], [1, 2], [3, 1]]), u = senk(v); return norm([[0, 0], v, plus(v, u), u]); },
@@ -48,18 +49,18 @@ const V = {
   allgemein: () => suche(() => [[0, 0], [zz(3, 5), zz(0, 1)], [zz(3, 5), zz(3, 4)], [zz(0, 2), zz(2, 4)]], (e) => { const x = eig(e), s = [0, 1, 2, 3].map((i) => minus(e[(i + 1) % 4], e[i]));
     return x.namen.length === 0 && x.rechte === 0 && s.every((v, i) => kreuzP(v, s[(i + 1) % 4]) > 2) && e[3][0] < e[2][0] - 1; }),
 };
-const form = (key, maxB = 9, maxH = 9) => suche(() => V[key](), (e) => groesse(e)[0] <= maxB && groesse(e)[1] <= maxH);
+export const form = (key, maxB = 9, maxH = 9) => suche(() => V[key](), (e) => groesse(e)[0] <= maxB && groesse(e)[1] <= maxH);
 const lage = (e, i) => { const c = [e.reduce((s, p) => s + p[0], 0) / e.length, e.reduce((s, p) => s + p[1], 0) / e.length], dx = e[i][0] - c[0], dy = e[i][1] - c[1];
   return ((Math.abs(dx) < 0.6 ? '' : dx > 0 ? 'r' : 'l') + (Math.abs(dy) < 0.6 ? '' : dy > 0 ? 'o' : 'u')) || 'ro'; };
-const ecknamen = (e, ohne = -1) => e.map((q, i) => PT('ABCD'[i], ...q, lage(e, i))).filter((_, i) => i !== ohne);
+export const ecknamen = (e, ohne = -1) => e.map((q, i) => PT('ABCD'[i], ...q, lage(e, i))).filter((_, i) => i !== ohne);
 // Ein Viereck im Gitter: als Figur F oder mit benannten Ecken A bis D, auf Wunsch mit Diagonalen oder im Koordinatensystem.
-function bild(key, { b = 9, h = 8, namen = false, ks = false, diag = false, passt = () => true } = {}) {
+export function bild(key, { b = 9, h = 8, namen = false, ks = false, diag = false, passt = () => true } = {}) {
   const e0 = suche(() => form(key, b - 2, h - 2), passt), [w, hh] = groesse(e0), e = schiebe(e0, [zz(1, b - w - 1), zz(1, h - hh - 1)]);
   const g = GT(b, h, { ...(ks ? { achsen: true } : {}), figuren: [FG(namen ? null : 'F', e)], ...(namen ? { punkte: ecknamen(e) } : {}), ...(diag ? { linien: [LN(null, e[0], e[2], 'strecke', 'hilfs'), LN(null, e[1], e[3], 'strecke', 'hilfs')] } : {}) });
   return { e, g, x: eig(e), wer: namen ? { ecken: ['A', 'B', 'C', 'D'] } : { figur: 'F' } };
 }
 // Figuren A, B, C (, D) nebeneinander; vier Figuren stehen in zwei Reihen.
-function reihe(schluessel) {
+export function reihe(schluessel) {
   const zwei = schluessel.length === 4, formen = schluessel.map((k) => form(k, 4, 4));
   const figuren = formen.map((e, i) => { const [w, hh] = groesse(e), sp = zwei ? i % 2 : i, zeile = zwei ? 1 - Math.floor(i / 2) : 0; return FG('ABCD'[i], schiebe(e, [sp * 6 + 1 + Math.floor((5 - w) / 2), zeile * 6 + 1 + Math.floor((4 - hh) / 2)])); });
   return { g: GT(zwei ? 12 : schluessel.length * 6, zwei ? 12 : 6, { figuren }), x: formen.map(eig) };

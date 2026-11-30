@@ -16,6 +16,7 @@
 // Klasse 7 Kapitel 3 (ADR 0061) wird mit Text und Term-Eingabe gezeichnet: Im Streckenbild und im Rechteckbild passt jede Beschriftung in ihr Stück.
 // Klasse 7 Kapitel 4 (ADR 0062) wird mit Text und Gleichungseingabe gezeichnet: Auf der Waage liegt jedes Stück ganz auf seiner Schale,
 // keine Beschriftung überdeckt eine andere, und die Umformungskette ragt nicht aus der Karte.
+// Klasse 7 Kapitel 5 (ADR 0063): Die Figuren mit Diagonalen, Maßen und Winkeltermen laufen durch dieselben Prüfungen wie Kapitel 2.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';
