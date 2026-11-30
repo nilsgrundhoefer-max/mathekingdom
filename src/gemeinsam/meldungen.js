@@ -70,6 +70,7 @@ export function loesungVon(a) {
     case 'faerben': return faerbenLoesung(a);
     case 'streifenfaerben': return streifenFaerbenLoesung(a);
     case 'periode': return String(a.loesung);
+    case 'term': return `${a.form === 'frei' ? 'zum Beispiel ' : ''}${a.loesung}`;
     default: return '';
   }
 }

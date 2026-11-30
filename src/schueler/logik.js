@@ -4,6 +4,7 @@
 import { pruefeGitter } from './geo.js';
 import { pruefeStreifenFaerben, pruefeDatensatz } from './daten.js';
 import { pruefeWinkel } from './winkel.js';
+import { pruefeTerm } from './term.js';
 import { pruefeGroesse } from './groessen.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseDezimal, pruefePeriode } from './bruch.js';
 
@@ -226,6 +227,8 @@ function pruefeRoh(aufgabe, eingabe) {
     case 'faerben': return pruefeFaerben(aufgabe, eingabe);
     case 'streifenfaerben': return pruefeStreifenFaerben(aufgabe, eingabe);
     case 'periode': return pruefePeriode(aufgabe, eingabe);
+    // Klasse 7, Kapitel 3 (ADR 0061): ein frei getippter Term.
+    case 'term': return pruefeTerm(aufgabe, eingabe);
     default: throw new Error(`Unbekanntes Aufgabenformat: ${aufgabe.format}`);
   }
 }

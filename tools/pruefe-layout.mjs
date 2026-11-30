@@ -13,6 +13,7 @@
 // - ein kurzer Bruchstrahl ist ohne Schieben ganz zu sehen, die Stellenwerttafel mit Komma zeigt ihr Komma.
 // Klasse 7 Kapitel 1 (ADR 0043) wird ebenso mit Text, Kontoauszug und Eingabe gezeichnet. Dort gilt zusätzlich:
 // - an Zahlengerade, Thermometer und Koordinatensystem überdeckt keine Beschriftung eine andere, nichts ragt über die Karte hinaus.
+// Klasse 7 Kapitel 3 (ADR 0061) wird mit Text und Term-Eingabe gezeichnet: Im Streckenbild und im Rechteckbild passt jede Beschriftung in ihr Stück.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';
@@ -34,10 +35,10 @@ window.zeichne = (aufgaben) => {
   document.head.append(h('style', {}, stil));
   const halter = document.getElementById('mathekingdom');
   halter.replaceChildren(...aufgaben.map((auf) => h('section', { class: 'karte', 'data-aufgabe': auf.id },
-    /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1)\\./.test(auf.lernziel) && auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, auf.text),
+    /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf.lernziel) && auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, auf.text),
     auf.bild && h('div', { class: 'bildrahmen zumtext' }, aufgabenBild(auf.bild)),
     auf.daten && /^7\\.1\\./.test(auf.lernziel) && h('div', { class: 'bildrahmen zumtext' }, datenTabelle(auf.daten)),
-    (['winkel', 'gitter'].includes(auf.format) || /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1)\\./.test(auf.lernziel)) && h('form', { class: 'antwort' }, eingabefelder(auf, { eingaben: [], reihenfolge: auf.paare?.map((p) => p.rechts) ?? null }, false)))));
+    (['winkel', 'gitter'].includes(auf.format) || /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf.lernziel)) && h('form', { class: 'antwort' }, eingabefelder(auf, { eingaben: [], reihenfolge: auf.paare?.map((p) => p.rechts) ?? null }, false)))));
 };
 // Prüft alle Bilder einer Aufgabe und liefert Mängel als Text.
 // ABSTAND (ADR 0055): So viele Pixel bleiben zwischen zwei Beschriftungen mindestens frei.
@@ -46,7 +47,7 @@ window.pruefe = (soll, pc) => {
   const maengel = [];
   for (const sec of document.querySelectorAll('section[data-aufgabe]')) {
     const id = sec.dataset.aufgabe, auf = soll[id];
-    if (/^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1)\\./.test(auf?.lernziel ?? '')) {
+    if (/^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf?.lernziel ?? '')) {
       const karte = sec.getBoundingClientRect();
       // Bruchbilder nachzählen.
       const zaehle = (svg, figuren, was) => {
@@ -80,6 +81,14 @@ window.pruefe = (soll, pc) => {
       for (const svg of sec.querySelectorAll('svg.zahlenstrahl.kurz')) { const rahmen = svg.closest('.bildrahmen'); if (rahmen && rahmen.scrollWidth > rahmen.clientWidth + 1) maengel.push(id + ': kurzer Zahlenstrahl passt nicht in die Breite'); }
       const mitKomma = (auf.bild?.art === 'tafel' && auf.bild.komma != null ? 1 : 0) + (auf.tabelle?.art === 'stellentafel' && auf.tabelle.komma != null ? 1 : 0);
       if (mitKomma && !sec.querySelector('.kommaspalte')) maengel.push(id + ': Stellenwerttafel zeigt kein Komma');
+    }
+    // Klasse 7 Kapitel 3 (ADR 0061): Im Streckenbild und im Rechteckbild steht jede Beschriftung ganz in ihrem Stück.
+    if (/^7\\.3\\./.test(auf?.lernziel ?? '')) for (const svg of sec.querySelectorAll('svg.termbild')) {
+      const stuecke = [...svg.querySelectorAll('rect.stueck')].map((r) => r.getBoundingClientRect());
+      for (const t of svg.querySelectorAll('text.stuecktext')) {
+        const r = t.getBoundingClientRect(), cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2, st = stuecke.find((q) => cx > q.left && cx < q.right && cy > q.top && cy < q.bottom);
+        if (!st || r.left < st.left + 1 || r.right > st.right - 1) maengel.push(id + ': „' + t.textContent + '“ passt nicht in sein Stück');
+      }
     }
     // Am PC (ADR 0055) ist jedes Bild ohne Schieben ganz zu sehen. Lange Zahlenstrahlen und Tabellen mit eigenem Schieberahmen sind ausgenommen.
     if (pc) for (const r of sec.querySelectorAll('.bildrahmen')) if (r.scrollWidth > r.clientWidth + 1 && !r.querySelector('svg.zahlenstrahl:not(.kurz)')) maengel.push(id + ': Bild ist ' + (r.scrollWidth - r.clientWidth) + ' Pixel zu breit für die Karte');

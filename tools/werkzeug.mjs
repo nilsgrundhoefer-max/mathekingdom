@@ -1,6 +1,8 @@
 // Gemeinsames Werkzeug aller Aufgaben-Erzeuger: Zufall mit fester Saat, Bausteine je Aufgabenformat, Bilder, Sammeln der Gruppen.
 // Regeln der Niveaustufen: docs/adr/0015-niveaustufen-nach-abschluss.md
 
+import { liesTerm, gleichwertig } from '../src/schueler/term.js';
+
 export const NIVEAUS = ['F', 'G', 'M', 'E'];
 export const PRO_GRUPPE = 6;
 // Anforderungsbereiche der sechs Aufgaben je Niveaustufe (ADR 0015).
@@ -444,6 +446,14 @@ const KIND = {
   'pi-vergessen': 'Du rechnest beim Kreis jetzt mit π.',
   'teilflaeche-vergessen': 'Du rechnest jetzt jede Teilfläche mit.',
   'halbkreis-ganz': 'Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis.',
+  // Klasse 7, Kapitel 3 (ADR 0061)
+  'term-ungleichartig': 'Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen.',
+  'minusklammer-halb': 'Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um.',
+  'einsetzen-ohne-klammer': 'Du setzt eine negative Zahl jetzt mit Klammer ein.',
+  'quadrat-verdoppelt': 'Du unterscheidest jetzt x + x = 2x und x · x = x².',
+  'term-aneinandergereiht': 'Du weißt jetzt: 3x heißt 3 mal x.',
+  'variable-als-gegenstand': 'Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding.',
+  'term-nicht-fertig': 'Du schreibst einen Term jetzt so kurz wie möglich.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt die Fachbegriffe der Rechenart.', 'Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo?'),
@@ -746,6 +756,14 @@ export const fehlvorstellungen = {
   'pi-vergessen': fv('Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser).', 'Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r.'),
   'teilflaeche-vergessen': fv('Lässt bei einer zusammengesetzten Figur eine Teilfläche weg.', 'Nummeriere die Teilflächen. Rechne jede aus und addiere alle.'),
   'halbkreis-ganz': fv('Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis.', 'Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4.'),
+  // Klasse 7, Kapitel 3 (ADR 0061)
+  'term-ungleichartig': fv('Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x).', 'Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x.'),
+  'minusklammer-halb': fv('Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer.', 'Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +.'),
+  'einsetzen-ohne-klammer': fv('Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen.', 'Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts.'),
+  'quadrat-verdoppelt': fv('Verwechselt x · x = x² mit x + x = 2x.', 'Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x².'),
+  'term-aneinandergereiht': fv('Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34).', 'Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x.'),
+  'variable-als-gegenstand': fv('Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl.', 'Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding.'),
+  'term-nicht-fertig': fv('Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist.', 'Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
@@ -770,6 +788,13 @@ export const auswahl = (text, optionen, hilfen, extra) => ({
 const lueckenVon = (werte) => Object.fromEntries(Object.entries(werte).map(([n, w]) => [n, Array.isArray(w) ? { loesung: w[0], typischeFehler: w[1] ?? [] } : { loesung: w, typischeFehler: [] }]));
 // Lückentext: Im Text stehen {{name}}, `werte` nennt je Lücke die Lösung oder [Lösung, typische Fehler].
 export const luecken = (text, werte, hilfen, extra) => ({ format: 'luecken', text, luecken: lueckenVon(werte), hilfen, ...mit(extra) });
+// Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen. `fehler` als [[Term, Fehlvorstellung]]; was der Lösung gleichwertig ist oder doppelt vorkommt, entfällt.
+// `extra.form`: 'frei' (jeder gleichwertige Term zählt) oder 'ausgeklammert'; `extra.hoch`: die Taste „²“ (bei 3 auch „³“).
+export function term(text, loesung, variablen, fehler, hilfen, extra) {
+  const gesehen = [loesung];
+  const typischeFehler = (fehler ?? []).filter(([w]) => w != null && liesTerm(w) && !gesehen.some((x) => gleichwertig(x, w)) && gesehen.push(w)).map(([wert, fehlvorstellung]) => ({ wert, fehlvorstellung }));
+  return { format: 'term', text, loesung, variablen, typischeFehler, hilfen, ...mit(extra) };
+}
 export const L = (name) => ({ luecke: name });
 export const tabelle = (text, kopf, zeilen, werte, hilfen, extra) => ({
   format: 'tabelle', text,
@@ -1192,7 +1217,7 @@ export const KOMPETENZEN = {
 // Lernziele, deren Aufgaben im Kern eine andere Kompetenz als das Rechnen verlangen.
 const KOMPETENZ_LERNZIEL = {
   kommunizieren: ['6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
-  modellieren: ['6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
+  modellieren: ['7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
   'probleme-loesen': ['6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
   argumentieren: ['6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
 };

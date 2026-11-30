@@ -5,6 +5,7 @@
 
 import { pruefeGroesse } from '../schueler/groessen.js';
 import { pruefeStreifenFaerben, pruefeDatensatz, streifenAnzahlen } from '../schueler/daten.js';
+import { pruefeTerm } from '../schueler/term.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseTeile, pruefePeriode } from '../schueler/bruch.js';
 
 const TAG = 86400000;
@@ -98,6 +99,8 @@ export function falscheTeile(a, eingabe) {
     case 'streifenfaerben': { const e = pruefeStreifenFaerben(a, eingabe); return eingabe == null || e.richtig ? [] : [{ text: a.farben.map((f, i) => `${f.name} ${streifenAnzahlen(a, eingabe)[i]}`).join(', '), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Klasse 6, Kapitel 4 (ADR 0047): periodische Dezimalzahl aus zwei Feldern.
     case 'periode': { const e = pruefePeriode(a, eingabe); const t = eingabe ? `${eingabe.vor ?? ''}${eingabe.periode ? ` Periode ${eingabe.periode}` : ''}` : ''; return !t.trim() || e.richtig ? [] : [{ text: t, erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
+    // Klasse 7, Kapitel 3 (ADR 0061): ein frei getippter Term.
+    case 'term': { const e = pruefeTerm(a, eingabe); return !String(eingabe ?? '').trim() || e.richtig ? [] : [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     case 'zuordnen': return a.paare.filter((p) => eingabe?.[p.links] && eingabe[p.links] !== p.rechts).map((p) => ({ text: `${p.links} → ${eingabe[p.links]}`, erwartet: false }));
     default: return [];
   }

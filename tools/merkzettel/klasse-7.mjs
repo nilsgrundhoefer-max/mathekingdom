@@ -40,4 +40,15 @@ export const merkzettel7 = {
   '7.2.7-O2': { regel: 'Die Winkelhalbierende teilt einen Winkel in zwei gleich große Winkel. Bei zwei Bedingungen suchst du den Schnittpunkt der beiden Linien.', beispiel: 'Der Winkel hat 70°.\nDie Winkelhalbierende teilt ihn in zwei Winkel von 35°.' },
   '7.2.X2-U1': { regel: 'Zeichne um A und um B Kreisbögen mit demselben Radius und verbinde ihre beiden Schnittpunkte. Die drei Mittelsenkrechten eines Dreiecks schneiden sich im Mittelpunkt des Umkreises.', beispiel: 'A(0|0), B(8|0), C(0|6):\nDie Mittelsenkrechten treffen sich in U(4|3).\nDer Umkreis geht durch A, B und C.' },
   '7.2.X3-I1': { regel: 'Die Winkelhalbierende teilt den Winkel in zwei gleich große Winkel. Die drei Winkelhalbierenden eines Dreiecks schneiden sich im Mittelpunkt des Inkreises.', beispiel: 'Zeichne einen Bogen um den Scheitel. Zeichne um seine Schnittpunkte mit den Schenkeln zwei gleiche Bögen.\nVerbinde ihren Schnittpunkt mit dem Scheitel.' },
+  // 7.3 Rechnen mit Termen (ADR 0061)
+  '7.3.1-V1': { regel: 'Ein Term ist ein Rechenausdruck mit Zahlen und Variablen. Die Variable steht für eine Zahl, die du noch nicht kennst oder die sich ändern kann.', beispiel: 'Das Doppelte einer Zahl, vermindert um 3:\n2 · x − 3' },
+  '7.3.1-V2': { regel: 'Setze für die Variable die Zahl ein und rechne Punkt vor Strich. Eine negative Zahl setzt du in Klammern ein.', beispiel: '3 · x − 2 für x = 4:\n3 · 4 − 2 = 12 − 2 = 10' },
+  '7.3.2-A1': { regel: 'Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Rechne mit den Zahlen vor der Variable, die Variable bleibt.', beispiel: '5x + 3x = 8x\n4x + 7 + 2x = 6x + 7' },
+  '7.3.2-A2': { regel: 'Ordne die Glieder nach Variablen und nimm jedes Zeichen mit. Fasse dann jede Sorte für sich zusammen.', beispiel: '5x + 3y − 2x + y\n= 5x − 2x + 3y + y\n= 3x + 4y' },
+  '7.3.3-P1': { regel: 'Beim Multiplizieren rechnest du Zahl mal Zahl und schreibst die Variablen dahinter. Gleiche Variablen werden zum Quadrat.', beispiel: '3a · 4b = 12ab\nx · x = x²' },
+  '7.3.3-P2': { regel: 'Beim Dividieren teilst du die Zahl vor der Variable. Die Variable bleibt stehen.', beispiel: '12x : 4 = 3x\n2 · 6x : 3 = 12x : 3 = 4x' },
+  '7.3.4-K1': { regel: 'Eine Plusklammer darfst du weglassen. Bei einer Minusklammer dreht sich jedes Zeichen in der Klammer um.', beispiel: '7 + (2x − 3) = 7 + 2x − 3\n7 − (2x − 3) = 7 − 2x + 3' },
+  '7.3.4-K2': { regel: 'Löse zuerst die Klammer auf. Fasse danach gleichartige Glieder zusammen.', beispiel: '7 − (2x − 3)\n= 7 − 2x + 3\n= 10 − 2x' },
+  '7.3.5-D1': { regel: 'Beim Ausmultiplizieren nimmst du den Faktor vor der Klammer mit jedem Glied in der Klammer mal.', beispiel: '3 · (2a + 5) = 6a + 15\n(−2) · (x − 4) = −2x + 8' },
+  '7.3.5-D2': { regel: 'Multipliziere erst aus und fasse dann zusammen. Zwei Terme sind gleichwertig, wenn sie für jede eingesetzte Zahl denselben Wert haben.', beispiel: '2 · (x + 3) + 4x\n= 2x + 6 + 4x\n= 6x + 6' },
 };

@@ -49,13 +49,15 @@ Seit Kapitel 2 dient zusätzlich die Niveauübersicht der Lehrkraft als Quelle: 
 
 ## Kapitel 3: Rechnen mit Termen
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 3.1 | Terme und Variablen |  | Ich kann erläutern, was Terme und Variablen sind. |
-| 3.2 | Terme addieren und subtrahieren |  | Ich kann Terme aufstellen und vereinfachen. |
-| 3.3 | Terme multiplizieren und dividieren |  | Ich kann Terme multiplizieren und dividieren. |
-| 3.4 | Terme mit Plus- und Minusklammern |  | Ich kann Klammern in Termen unter Beachtung des Zeichenwechsels auflösen. |
-| 3.5 | Terme ausmultiplizieren |  | Ich kann Terme unter Verwendung des Distributivgesetzes ausmultiplizieren. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 3.1 | Terme und Variablen |  | Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.<br>Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle. | 3.2.1 (7), (9), auf G zuordnen statt aufstellen |
+| 3.2 | Terme addieren und subtrahieren |  | Ich kann gleichartige Glieder mit einer Variable zusammenfassen.<br>Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen. | 3.2.1 (7), (11) |
+| 3.3 | Terme multiplizieren und dividieren |  | Ich kann Produkte mit Variablen vereinfachen.<br>Ich kann Quotienten mit Variablen vereinfachen und Produkte und Quotienten verbinden. | 3.2.1 (11) |
+| 3.4 | Terme mit Plus- und Minusklammern |  | Ich kann Plusklammern und Minusklammern auflösen.<br>Ich kann Klammern auflösen und den Term danach zusammenfassen. | 3.2.1 (11) |
+| 3.5 | Terme ausmultiplizieren |  | Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.<br>Ich kann ausmultiplizieren und zusammenfassen und prüfen, ob zwei Terme gleichwertig sind. | 3.2.1 (10), (11), Ausklammern nur E |
+
+Gebaut in Version 0.73 (ADR 0061): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niveau und Lernziel. Neues Format „Term“ mit der Rückmeldung „Fast richtig“ für gleichwertige, aber unfertige Terme. Auf F nur Lücken und Auswahl, immer mit Bild. Heftaufgaben nur in 3.4 und 3.5 auf M und E.
 
 ## Kapitel 4: Gleichungen
 

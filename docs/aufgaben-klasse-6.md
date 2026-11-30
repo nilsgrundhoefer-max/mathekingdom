@@ -9791,6 +9791,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
 | `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
 | `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
+| `term-ungleichartig` | Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x). | Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x. | Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen. |
+| `minusklammer-halb` | Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer. | Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +. | Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um. |
+| `einsetzen-ohne-klammer` | Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen. | Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts. | Du setzt eine negative Zahl jetzt mit Klammer ein. |
+| `quadrat-verdoppelt` | Verwechselt x · x = x² mit x + x = 2x. | Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x². | Du unterscheidest jetzt x + x = 2x und x · x = x². |
+| `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
+| `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
+| `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

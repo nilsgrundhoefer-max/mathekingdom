@@ -2,6 +2,7 @@
 // Aufruf: node tools/uebersicht.mjs [Klassenstufe, z. B. 6]
 
 import { vieleckText } from '../src/schueler/vieleckbilder.js';
+import { termBildText } from '../src/schueler/termbilder.js';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { zustand } from '../src/gemeinsam/kontrolle.js';
 import { schreibe } from '../src/schueler/groessen.js';
@@ -108,6 +109,8 @@ const bild = (b) => {
     ...(b.art === 'netz' && b.einheit ? { netz: () => `Netz eines Quaders, Flächenpaare in drei Farben, ${b.masse ? `Maße ${b.masse.map((x) => x.t).join(', ')}` : `Flächeninhalte in den Flächen: ${b.flaechen.map((f) => f.n).join(', ')} ${b.einheit}²`}` } : {}),
     // Klasse 6, Kapitel 10 (ADR 0060)
     vieleck: () => vieleckText(b),
+    // Klasse 7, Kapitel 3 (ADR 0061)
+    streckenbild: () => termBildText(b), rechteckbild: () => termBildText(b), plattenrand: () => termBildText(b), variablenfigur: () => termBildText(b),
   }[b.art];
   return ` _(Bild: ${text ? text() : b.art})_`;
 };
@@ -126,6 +129,8 @@ const loesung = (a) => {
   }
   // Kapitel 9 (ADR 0036): Brucheingabe und „Teile färben“.
   // Kapitel 6.4 (ADR 0047): Periode in zwei Feldern, Vorschau mit Überstrich.
+  // Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen.
+  if (a.format === 'term') return `_(Term eintippen, Tasten ${[...(a.variablen ?? ['x']), ...(a.hoch ? ['²'] : [])].join(' ')}; ${a.form === 'frei' ? 'jeder gleichwertige Term ist richtig' : a.form === 'ausgeklammert' ? 'nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“' : 'nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“'})_ Lösung: **${a.loesung}**.${fehler(a.typischeFehler)}`;
   if (a.format === 'periode') return `_(Periodeneingabe: Ziffern vor der Periode und Periode in zwei Feldern)_ Lösung: ${zahl(a)}`;
   if (a.format === 'bruch') return `_(Brucheingabe${a.gemischt ? ' mit Feld für die Ganzen' : ''}; ${a.genau ? 'nur genau dieser Bruch ist richtig' : a.gekuerzt ? 'nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“' : a.form === 'gemischt' ? 'nur als gemischte Zahl richtig, sonst Hinweis „fast richtig“' : 'jeder gleichwertige Bruch ist richtig'})_ Lösung: ${zahl(a)}`;
   // Klasse 6 Kapitel 8 (ADR 0058): Streifen mit 20 Kästchen färben; nur die Anzahl je Farbe zählt.

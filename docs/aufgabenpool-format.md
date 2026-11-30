@@ -287,3 +287,21 @@ Sprachregeln, die die Prüfung erzwingt: „antiproportional“ und „Produkt�
 Nachweise in 6.8 (tools/pruefe-daten.mjs): Gleichungen als Text, `kenngroesse` (`was`: minimum, maximum, spannweite, mittelwert, zentralwert, summe, anzahl; `werte`, `wert`, `gerundet?`, `beispiel?`), `zaehlen` (Anzahl einer Antwort in der Urliste), `anteil` (`anzahl` von `gesamt` als bruch, prozent, dezimal oder grad), `anzahl` (Anteil in prozent, grad oder „mm von L“ von `gesamt`), `lesen` (Anteil eines Ausschnitts oder Abschnitts im Bild), `wert`, `urteil` und `frei`. `zwischen: true` markiert einen Zwischenschritt, `luecke` die Lücke, die er belegt.
 
 Sprachregeln, die die Prüfung erzwingt: kein Median, Durchschnitt, arithmetisches Mittel, Torten- oder Kuchendiagramm; „Ausreißer“ nur auf E; „Stichprobe“, „absolute“ und „relative Häufigkeit“ und „Ausschnitt“ erst ab G.
+
+## Klasse 7, Kapitel 3 „Rechnen mit Termen“ (ADR 0061)
+
+| Feld | Inhalt |
+|---|---|
+| `format: "term"` | Term-Eingabe: `loesung` als Text (`"3x + 4"`, Minus als `−`, Mal als `·`, Geteilt als `:`, Hochzahlen `²` `³`, Brüche als Vorzahl `1⁄2x`), `variablen` (Tasten der Eingabe, mindestens alle Variablen der Lösung), `typischeFehler: [{ wert, fehlvorstellung }]` mit Termen als `wert`. Optional `hoch: true` oder `3` (Tasten ² und ³), `vor` (Text vor dem Feld, zum Beispiel `"u ="`). Nicht auf F. |
+| `form` | Nur bei `term`. Fehlt es, muss der Term fertig vereinfacht sein. `"frei"`: Jeder gleichwertige Term zählt (Term aufstellen). `"ausgeklammert"`: ein Glied mal eine Klammer, so weit wie möglich ausgeklammert (nur E). |
+| `bild.art: "streckenbild"` | `{ reihen: [{ name?, stuecke: [{ t, l, art: "var" \| "var2" \| "zahl", weg? }], gesamt? }] }`. `t` ist die Beschriftung, `l` die gezeichnete Länge, `weg` ein weggenommenes Stück, `gesamt` die Beschriftung der Klammer unter der Reihe (`"?"` oder ein Term). Höchstens neun Stücke je Reihe; Stücke mit derselben Variable haben dieselbe Länge. |
+| `bild.art: "rechteckbild"` | `{ hoehe, teile: [{ t, l, art, innen? }] }`: ein Rechteck mit der Höhe `hoehe`, zerlegt in Teile mit den Breiten `t`. `innen` ist der Flächeninhalt eines Teils als Text oder `"?"`. |
+| `bild.art: "plattenrand"` | `{ innen, name, faerbung: "keine" \| "ecken" \| "lang" }`: ein quadratisches Beet mit `innen` Platten Seitenlänge und einem Rand aus 4 · innen + 4 Platten. `name` steht am Maßpfeil (`"x"` oder eine Zahl). |
+| `bild.art: "variablenfigur"` | `{ ecken: [[x, y], …], seiten: [Text oder null je Seite] }`, y nach oben. Skizze, nicht maßstäblich; gleiche Beschriftung heißt gleiche Länge. |
+| `tabelle.art: "werte"` | Wertetabelle zu einem Term: erste Zeile die Werte für die Variable, zweite Zeile die Termwerte mit Lücken. Zählt in 7.3 als Bild. |
+
+Rückgabe der Prüfung bei `term`: `{ richtig, fehlvorstellung, nachbessern? }`. `nachbessern` ist `term-lesen`, `term-klammer`, `term-produkt`, `term-zusammenfassen`, `term-schreibweise` oder `term-ausklammern`; die Antwort kostet dann keinen Versuch. Ein gleichwertiger, unfertiger Term trägt die Fehlvorstellung `term-nicht-fertig`.
+
+Nachweise in 7.3 (tools/pruefe-terme.mjs), nachgerechnet durch Einsetzen von sechs Belegungen mit ganzzahligen Brüchen: `term` (`aus`: Text oder `"bild"`; die Lösung ist gleichwertig dazu), `gleichwertig` (`zu`: Text oder `"bild"`; die richtigen Optionen sind gleichwertig, die falschen nicht; `fertig`, `fuer`), `umformung` (`von`, `nach`: Fehlersuche und Rechenwege), `luecken` und `bildluecken` (`term` mit `{{a}}`; der Term mit den Lösungen der Lücken ist gleichwertig zum Text oder zum Bild), `reihen` (Zuordnen: jede Reihe im Streckenbild zu ihrem Term), `einsetzen` (`term`, `fuer`, `wert`), `wertetabelle`, `rueckwaerts` (`term`, `wert`, `variable`), dazu Gleichungen als Text. `verdeckt: true` heißt, dass der Nachweis nicht im Aufgabentext stehen muss.
+
+Regeln, die die Prüfung in 7.3 erzwingt: Auf F hat jede Aufgabe ein Bild oder eine Wertetabelle, auf G mindestens drei je Gruppe. Kein „1x“ und kein „0x“ in Texten. Jeder typische Fehler ist nicht gleichwertig zur Lösung. Keine Lösung ist unfertig. Die Fachwörter folgen dem Wortspeicher: auf F kein Malpunkt, Glied, gleichartig, auflösen, ausmultiplizieren, Quotient, Wertetabelle; bis G kein vereinfachen, aufstellen, gleichwertig, Distributivgesetz, Zeichenwechsel, „hoch 2“; ausklammern nur auf E.

@@ -8,6 +8,23 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.73 vom 30.11.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Rechnen mit Termen“ mit 240 Aufgaben. Du stellst Terme auf, setzt Zahlen ein, fasst zusammen, löst Klammern auf und multiplizierst aus.
+- Terme tippst du in ein eigenes Feld. Unter dem Feld stehen Tasten für die Variablen, für ·, :, Klammern und Hochzahlen.
+- Stimmt dein Term, ist aber noch nicht fertig vereinfacht, steht dort „Fast richtig“. Das kostet dich keinen Versuch.
+- Neue Bilder helfen dir: Strecken aus x-Stücken und Zahlen, Rechtecke für Klammern, ein Beet mit Plattenrand und Figuren mit Variablen an den Seiten.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 3 „Rechnen mit Termen“ (ADR 0061): 3.1 Terme und Termwerte, 3.2 Terme zusammenfassen, 3.3 Terme multiplizieren und dividieren, 3.4 Klammern auflösen, 3.5 Ausmultiplizieren. Jeder Meilenstein hat 2 Lernziele mit je 24 Aufgaben, 6 je Niveau.
+- Neues Aufgabenformat „Term“: Richtig ist jeder gleichwertige Term, der fertig vereinfacht ist. Die Reihenfolge der Glieder und der Malpunkt sind frei. Beim Aufstellen eines Terms zählt jeder gleichwertige Term.
+- Staffelung: Auf F arbeiten die Kinder nur mit Lücken und Auswahl, mit einer Variablen und immer mit Bild. Mehrere Variablen, negative Zahlen und x² kommen ab M, Brüche als Vorzahlen, x³ und das Ausklammern nur auf E.
+- Neue Fehlvorstellungen in der Auswertung: ungleichartige Glieder zusammengefasst, Minusklammer nur halb aufgelöst, negative Zahl ohne Klammer eingesetzt, x² als 2x gerechnet, Zahl und Variable aneinandergereiht, Variable als Gegenstand gelesen, Term nicht fertig vereinfacht.
+- In 3.4 und 3.5 ist auf M und E je eine von sechs Aufgaben eine Heftaufgabe mit Heftband.
+
 ## 0.72 vom 30.11.2026
 
 ### Schüler

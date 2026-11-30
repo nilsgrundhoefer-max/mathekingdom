@@ -3,6 +3,8 @@
 // und ein schmales geschütztes Leerzeichen: „1 3⁄4“. Das Dashboard zeichnet beides gestapelt (dom.js).
 // Eine Dezimalzahl steht mit Komma: „0,25“. Gerechnet wird mit ganzen Zählern und Nennern, nie mit Kommazahlen des Rechners.
 
+import { NACHBESSERN_TERM } from './term.js';
+
 export const STRICH = '⁄';
 export const SCHMAL = ' ';
 const ggt = (a, b) => (b ? ggt(b, a % b) : Math.abs(a));
@@ -83,6 +85,8 @@ export function pruefeBruch(aufgabe, eingabe) {
 }
 // Hinweise zum Nachbessern. Sie kosten keinen Versuch (höchstens zweimal je Aufgabe, danach zählt die Eingabe als Fehlversuch).
 export const NACHBESSERN = {
+  // Klasse 7, Kapitel 3 (ADR 0061): Der Term ist gleichwertig, aber noch nicht fertig, oder er lässt sich nicht lesen.
+  ...NACHBESSERN_TERM,
   kuerzen: 'Fast richtig: Dein Bruch hat den richtigen Wert. Kürze ihn noch so weit wie möglich. Das kostet dich keinen Versuch.',
   gemischt: 'Fast richtig: Der Wert stimmt. Schreibe die Zahl noch als gemischte Zahl: erst die Ganzen, dahinter einen Bruch, der kleiner als 1 ist. Das kostet dich keinen Versuch.',
   // Klasse 6, Kapitel 6 (ADR 0049): richtiger Wert, aber nicht in der verlangten Einheit.
