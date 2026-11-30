@@ -24,6 +24,7 @@ const pool = lies(5);
 // Klasse 7 (ADR 0043) bringt das Thermometer und die Zahlengerade mit negativen Zahlen mit.
 // Klasse 6 Kapitel 3 (ADR 0045) bringt Körper, Netze und Ansichten mit, Kapitel 8 (ADR 0058) Kreis- und Streifendiagramme.
 // Kapitel 10 (ADR 0060) bringt das Bild „vieleck“ für Figuren mit schrägen Seiten und Kreisteilen mit.
+// Klasse 7 Kapitel 3 (ADR 0061) bringt Streckenbild, Rechteckbild, Plattenrand und die Figur mit Variablen mit.
 const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben].filter((a) => a.bild);
 const zahl = (x) => (typeof x === 'object' ? x.wert : x);
 const lesbar = (x) => (typeof x === 'object' && x.frage ? '?' : String(x));
@@ -207,6 +208,31 @@ test('Die Bilder zeigen genau die Anzahlen aus der Aufgabe', () => {
       const texte = svg.texte();
       for (const m of [...(b.masse ?? []), ...(b.hoehen ?? [])]) assert.ok(texte.includes(m.frage ? '?' : m.text) || (!m.text && !m.frage), `${a.id}: Maß ${m.text}`);
       assert.equal(svg.klasse('skizzenhinweis').length, b.skizze ? 1 : 0, a.id);
+    } else if (b.art === 'streckenbild') {
+      // Klasse 7 Kapitel 3 (ADR 0061): ein Stück je Glied, jede Beschriftung als Text, Weggenommenes durchgestrichen.
+      const stuecke = b.reihen.flatMap((r) => r.stuecke), texte = svg.texte();
+      assert.equal(svg.klasse('stueck').length, stuecke.length, a.id);
+      assert.equal(svg.klasse('wegstrich').length, stuecke.filter((x) => x.weg).length, a.id);
+      assert.equal(svg.klasse('klammerlinie').length, b.reihen.filter((r) => r.gesamt).length, a.id);
+      for (const x of stuecke) assert.ok(texte.includes(x.t), `${a.id}: Stück ${x.t}`);
+      for (const r of b.reihen) if (r.name) assert.ok(texte.includes(r.name), `${a.id}: Reihe ${r.name}`);
+    } else if (b.art === 'rechteckbild') {
+      const texte = svg.texte();
+      assert.equal(svg.klasse('stueck').length, b.teile.length, a.id);
+      assert.equal(svg.klasse('umriss').length, 1, a.id);
+      for (const t of b.teile) assert.ok(texte.includes(t.t) && (!t.innen || texte.includes(t.innen)), `${a.id}: Teil ${t.t}`);
+      assert.ok(texte.includes(b.hoehe), `${a.id}: Höhe ${b.hoehe}`);
+    } else if (b.art === 'plattenrand') {
+      // Der Rand um ein Beet mit der Seite n hat 4n + 4 Platten, davon immer genau 4 Ecken.
+      assert.equal(svg.klasse('platte').length, 4 * b.innen + 4, a.id);
+      if (b.faerbung === 'ecken') assert.equal(svg.klasse('ecke').length, 4, a.id);
+      if (b.faerbung === 'lang') assert.equal(svg.klasse('lang').length, 2 * (b.innen + 2), a.id);
+      assert.ok(svg.texte().includes(String(b.name)), a.id);
+    } else if (b.art === 'variablenfigur') {
+      const texte = svg.texte();
+      assert.equal(b.seiten.length, b.ecken.length, a.id);
+      for (const t of b.seiten.filter(Boolean)) assert.ok(texte.includes(t), `${a.id}: Seite ${t}`);
+      assert.equal(svg.klasse('skizzenhinweis').length, 1, a.id);
     } else if (b.art === 'lupe') {
       // Zahlenstrahl mit Lupe (ADR 0047): ein Rahmen um den vergrößerten Schritt oben.
       assert.equal(svg.klasse('lupenrahmen').length, 1, a.id);

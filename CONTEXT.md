@@ -412,6 +412,26 @@ _Avoid_: Rundungsfehler, ungefähr richtig
 Ein Halbkreis oder Viertelkreis als Teil einer zusammengesetzten Figur, auch ein ausgeschnittener Kreis (Loch).
 _Avoid_: Kreissektor, Bogen (für die Fläche)
 
+**Term-Eingabe**:
+Die Eingabe eines Terms in Klasse 7 Kapitel 3: ein Textfeld mit Tasten für die Variablen der Aufgabe, für ·, :, Klammern und Hochzahlen. Richtig ist jeder Term, der gleichwertig zur Lösung und **fertig vereinfacht** ist; die Reihenfolge der Glieder und der Malpunkt sind frei. Beim Aufstellen eines Terms zählt jeder gleichwertige Term. Auf F gibt es keine Term-Eingabe.
+_Avoid_: Formelfeld, Termfeld (für das Format)
+
+**Fertig vereinfacht**:
+Ein Term ohne Klammern, ohne unausgerechnete Produkte und Quotienten und ohne gleichartige Glieder, in kurzer Schreibweise (x statt 1x, die Zahl vor der Variable). Ein gleichwertiger Term, der nicht fertig vereinfacht ist, ist **fast richtig**: Das Kind bessert nach, und das kostet keinen Versuch.
+_Avoid_: Normalform, Endform
+
+**Streckenbild**:
+Ein Bild aus Stücken der Länge x und Zahlen, die hintereinander liegen, auch in mehreren Reihen. Stücke mit derselben Variable sind gleich lang; wie lang x ist, verrät das Bild nicht. Ein weggenommenes Stück ist durchgestrichen.
+_Avoid_: Streifenbild (das Streifenbild zeigt Zahlen als Teile eines Ganzen), Balkenmodell
+
+**Rechteckbild**:
+Ein Rechteck aus zwei oder mehr Teilen, das ein Produkt mit einer Klammer zeigt: Die Höhe ist der Faktor, die Breiten sind die Glieder der Klammer, die Flächen sind die Produkte.
+_Avoid_: Flächenmodell, Malkreuz
+
+**Plattenrand**:
+Ein quadratisches Beet mit einem Rand aus Platten. Die Zahl der Platten lässt sich auf mehrere Arten zählen; daraus entstehen verschiedene, gleichwertige Terme.
+_Avoid_: Fliesenmuster
+
 **Vorzeichenknopf**:
 Der Knopf „±“ neben jedem Zahlenfeld und jeder Brucheingabe der Aufgaben aus Klasse 6 Kapitel 9 und Klasse 7 Kapitel 1 (Rationale Zahlen) und ihren Abstechern, auch wenn sie später als Brücke kommen. In allen anderen Aufgaben tippt der Schüler das Minus selbst. Er setzt das Minus vor die Zahl und nimmt es wieder weg. Getippt zählen Bindestrich, Minuszeichen und Halbgeviertstrich gleich.
 _Avoid_: Minus-Taste, Plusminus-Feld

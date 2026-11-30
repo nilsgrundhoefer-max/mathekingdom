@@ -88,11 +88,27 @@ const roh = [
     ex('Mit Zirkel und Lineal: Winkelhalbierende. Inkreis', { I1: 'Ich kann die Winkelhalbierende mit Zirkel und Lineal konstruieren und den Inkreis eines Dreiecks zeichnen.' }, 'E'),
   ]],
   ['Rechnen mit Termen', [
-    uk(1, 'Terme und Variablen', ['Ich kann erläutern, was Terme und Variablen sind.']),
-    uk(2, 'Terme addieren und subtrahieren', ['Ich kann Terme aufstellen und vereinfachen.']),
-    uk(3, 'Terme multiplizieren und dividieren', ['Ich kann Terme multiplizieren und dividieren.']),
-    uk(4, 'Terme mit Plus- und Minusklammern', ['Ich kann Klammern in Termen unter Beachtung des Zeichenwechsels auflösen.']),
-    uk(5, 'Terme ausmultiplizieren', ['Ich kann Terme unter Verwendung des Distributivgesetzes ausmultiplizieren.']),
+    // Kapitel 3 (ADR 0061): je Meilenstein zwei Lernziele, abgestimmt in der Fragerunde am 30.11.2026.
+    uk(1, 'Terme und Variablen', {
+      V1: 'Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.',
+      V2: 'Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.',
+    }),
+    uk(2, 'Terme addieren und subtrahieren', {
+      A1: 'Ich kann gleichartige Glieder mit einer Variable zusammenfassen.',
+      A2: 'Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen.',
+    }),
+    uk(3, 'Terme multiplizieren und dividieren', {
+      P1: 'Ich kann Produkte mit Variablen vereinfachen.',
+      P2: 'Ich kann Quotienten mit Variablen vereinfachen und Produkte und Quotienten verbinden.',
+    }),
+    uk(4, 'Terme mit Plus- und Minusklammern', {
+      K1: 'Ich kann Plusklammern und Minusklammern auflösen.',
+      K2: 'Ich kann Klammern auflösen und den Term danach zusammenfassen.',
+    }),
+    uk(5, 'Terme ausmultiplizieren', {
+      D1: 'Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.',
+      D2: 'Ich kann ausmultiplizieren und zusammenfassen und prüfen, ob zwei Terme gleichwertig sind.',
+    }),
   ]],
   ['Gleichungen', [
     uk(1, 'Gleichungen durch Probieren lösen', ['Ich kann Gleichungen durch Probieren lösen.']),
@@ -200,6 +216,21 @@ const merkzettel = {
   },
   '7.2.X3': {
     heft: 'Den Radius des Inkreises misst du senkrecht zu einer Seite.',
+  },
+  '7.3.1': {
+    heft: 'Schreibe beim Einsetzen jeden Schritt in eine eigene Zeile. Setze negative Zahlen in Klammern.',
+  },
+  '7.3.2': {
+    heft: 'Unterstreiche gleichartige Glieder mit derselben Farbe. Fasse dann jede Farbe für sich zusammen.',
+  },
+  '7.3.3': {
+    heft: 'Ordne zuerst: die Zahlen nach vorn, die Variablen nach dem Alphabet dahinter.',
+  },
+  '7.3.4': {
+    heft: 'Markiere das Zeichen vor der Klammer. Schreibe bei einem Minus jedes Zeichen in der Klammer neu.',
+  },
+  '7.3.5': {
+    heft: 'Zeichne von der Zahl vor der Klammer einen Bogen zu jedem Glied in der Klammer.',
   },
 };
 
@@ -384,6 +415,46 @@ const wortspeicher = {
   ],
 };
 
+// Kapitel 3 (ADR 0061). Stufen laut Fragerunde: Term, Variable, Wert, einsetzen und zusammenfassen ab F; gleichartig, auflösen und
+// ausmultiplizieren ab G; gleichwertig und die Rechengesetze ab M; ausklammern nur E. „Koeffizient“ kommt nicht vor.
+Object.assign(wortspeicher, {
+  '7.3.1': [
+    w('Term', 'F', 'Ein Rechenausdruck aus Zahlen, Variablen und Rechenzeichen. 3 · x + 2 ist ein Term.'),
+    w('Variable', 'F', 'Ein Buchstabe, der für eine Zahl steht. Für x darfst du verschiedene Zahlen einsetzen.'),
+    w('einsetzen', 'F', 'Statt der Variable eine Zahl schreiben und dann rechnen.'),
+    w('Wert des Terms', 'F', 'Die Zahl, die herauskommt, wenn du für die Variable eine Zahl einsetzt.'),
+    w('Wertetabelle', 'G', 'Eine Tabelle: oben stehen die eingesetzten Zahlen, unten die Werte des Terms.'),
+    w('aufstellen', 'M', 'Zu einem Text oder einem Bild den passenden Term selbst schreiben.'),
+  ],
+  '7.3.2': [
+    w('zusammenfassen', 'F', 'Gleiches zusammenzählen und kürzer schreiben. Aus x + x + x wird 3 · x.'),
+    w('gleichartig', 'G', 'Glieder mit genau denselben Variablen. 3x und 5x sind gleichartig, 3x und 5 nicht.'),
+    w('Glied', 'G', 'Ein Teil einer Summe oder Differenz. Der Term 3x + 5 hat die Glieder 3x und 5.', ),
+    w('vereinfachen', 'M', 'Einen Term kürzer schreiben, ohne seinen Wert zu ändern.'),
+    w('Kommutativgesetz', 'M', 'Vertauschungsgesetz: In einer Summe und in einem Produkt darfst du die Reihenfolge ändern.'),
+  ],
+  '7.3.3': [
+    w('Produkt', 'F', 'Das Ergebnis einer Malaufgabe. Auch 3 · x ist ein Produkt.'),
+    w('Malpunkt', 'G', 'Das Zeichen · für mal. Zwischen Zahl und Variable darf er fehlen: 3x heißt 3 · x.'),
+    w('Quotient', 'G', 'Das Ergebnis einer Geteiltaufgabe. Auch 12x : 4 ist ein Quotient.'),
+    w('hoch 2', 'M', 'Eine Variable mal sich selbst: x · x = x². Man sagt „x hoch 2“ oder „x Quadrat“.'),
+  ],
+  '7.3.4': [
+    w('Klammer', 'F', 'Die Zeichen ( und ). Was in der Klammer steht, gehört zusammen.'),
+    w('auflösen', 'G', 'Einen Term ohne Klammer schreiben, ohne seinen Wert zu ändern.'),
+    w('Plusklammer', 'G', 'Eine Klammer, vor der ein Plus steht. Du darfst sie einfach weglassen.'),
+    w('Minusklammer', 'G', 'Eine Klammer, vor der ein Minus steht. Beim Auflösen dreht sich jedes Zeichen in der Klammer um.'),
+    w('Zeichenwechsel', 'M', 'Aus + wird − und aus − wird +. Das passiert beim Auflösen einer Minusklammer.'),
+  ],
+  '7.3.5': [
+    w('Summe', 'F', 'Das Ergebnis einer Plusaufgabe. Auch x + 4 ist eine Summe.'),
+    w('ausmultiplizieren', 'G', 'Den Faktor vor der Klammer mit jedem Glied in der Klammer malnehmen. Danach ist die Klammer weg.'),
+    w('Distributivgesetz', 'M', 'Verteilungsgesetz: a · (b + c) = a · b + a · c. Der Faktor wird auf jedes Glied verteilt.'),
+    w('gleichwertig', 'M', 'Zwei Terme sind gleichwertig, wenn sie für jede eingesetzte Zahl denselben Wert haben.'),
+    w('ausklammern', 'E', 'Einen gemeinsamen Faktor vor eine Klammer schreiben. Aus 6a + 9 wird 3 · (2a + 3).'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -424,6 +495,17 @@ const voraussetzungen = {
   '7.2.7-O2': ['7.2.7-O1', '5.7.4-W2'],
   '7.2.X2-U1': ['7.2.7-O1'],
   '7.2.X3-I1': ['7.2.7-O2'],
+  // Kapitel 3 (ADR 0061): Brücken zu Kapitel 1 (Klammern, Ausmultiplizieren, Malnehmen und Teilen mit Vorzeichen) und zu Klasse 5 und 6.
+  '7.3.1-V1': ['5.4.6-T3', '5.3.4-B2'],
+  '7.3.1-V2': ['7.3.1-V1', '7.1.8-T1', '6.7.1-D1'],
+  '7.3.2-A1': ['7.3.1-V1', '7.1.5-R2'],
+  '7.3.2-A2': ['7.3.2-A1', '5.8.3-R1'],
+  '7.3.3-P1': ['7.3.2-A1', '7.1.6-P1', '5.4.4-P1'],
+  '7.3.3-P2': ['7.3.3-P1', '7.1.7-D1'],
+  '7.3.4-K1': ['7.3.2-A1', '7.1.5-R1'],
+  '7.3.4-K2': ['7.3.4-K1', '7.3.2-A2'],
+  '7.3.5-D1': ['7.3.3-P1', '7.1.8-T2', '5.4.7-V1'],
+  '7.3.5-D2': ['7.3.5-D1', '7.3.4-K2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -465,6 +547,16 @@ const grundlagen = {
   '7.2.X1-T1': 'Am Karogitter prüfen, ob eine Gerade den Kreis trifft, berührt oder verfehlt',
   '7.2.X2-U1': 'Den Punkt finden, der von drei Ecken gleich weit entfernt ist, durch Kästchenzählen',
   '7.2.X3-I1': 'Den Punkt im Dreieck finden, der von allen Seiten gleich weit entfernt ist, durch Abzählen',
+  '7.3.1-V1': 'Am Streckenbild zu einem Term mit einer Variable das passende Bild und den passenden Text finden',
+  '7.3.1-V2': 'Für die Variable eine Zahl bis 10 einsetzen und in zwei Schritten rechnen, mit Lücken',
+  '7.3.2-A1': 'Am Streckenbild gleich lange Strecken x zählen und als Produkt schreiben: x + x + x = 3 · x',
+  '7.3.2-A2': 'Am Streckenbild Strecken x und Zahlen getrennt zusammenzählen',
+  '7.3.3-P1': 'Am Rechteckbild den Flächeninhalt als Produkt aus Zahl und Variable schreiben',
+  '7.3.3-P2': 'Ein Produkt aus Zahl und Variable am Streckenbild in gleich große Teile teilen',
+  '7.3.4-K1': 'Am Streckenbild sehen, dass eine Plusklammer wegfallen darf und nach einem Minus beide Stücke weggenommen werden',
+  '7.3.4-K2': 'Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken',
+  '7.3.5-D1': 'Am Rechteckbild eine Zahl mal eine Summe in zwei Malaufgaben zerlegen, mit Lücken',
+  '7.3.5-D2': 'Am Rechteckbild ausmultiplizieren und die Zahlen danach zusammenzählen, mit Lücken',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -507,6 +599,17 @@ const bp = {
   '7.2.7-O2': '3.2.3 (9), (10)',
   '7.2.X2-U1': '3.2.3 (9), (11), nur E',
   '7.2.X3-I1': '3.2.3 (9), (11), nur E',
+  // Kapitel 3 (ADR 0061), Niveauübersicht K03.
+  '7.3.1-V1': '3.2.1 (7), auf G zuordnen statt aufstellen',
+  '7.3.1-V2': '3.2.1 (9)',
+  '7.3.2-A1': '3.2.1 (11)',
+  '7.3.2-A2': '3.2.1 (7), (11)',
+  '7.3.3-P1': '3.2.1 (11)',
+  '7.3.3-P2': '3.2.1 (11)',
+  '7.3.4-K1': '3.2.1 (11)',
+  '7.3.4-K2': '3.2.1 (11)',
+  '7.3.5-D1': '3.2.1 (10), (11)',
+  '7.3.5-D2': '3.2.1 (10), (11), Ausklammern nur E',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".

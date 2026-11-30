@@ -29,6 +29,7 @@ import { bruchEingabe, liesBruch, faerbenEingabe, faerbenLoesungBild } from './b
 import { NACHBESSERN, NACHBESSERN_HOECHSTENS } from './bruch.js';
 import { faerbenLoesung, bruchLoesung } from './bruch.js';
 import { periodeEingabe, liesPeriode, divisionBild } from './dezimalbilder.js';
+import { termEingabe, liesTermEingabe } from './termbilder.js';
 import { klinge } from './ton.js';
 import { starteSpiel } from './spiele.js';
 
@@ -1128,7 +1129,7 @@ function aufgabenAnsicht() {
   const zweiKnoepfe = !fertig && a.versuch === 0 && z.einst.sicherheitsangabe && !a.einstieg;
   // Version 0.66 (ADR 0057): Ein hohes Bild steht links, Text und Antworten stehen rechts daneben. In einem schmalen Fenster bleibt alles untereinander.
   const felder = eingabefelder(auf, a, fertig);
-  const text = auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, rechnungen(auf.text).map((r) => (r.fest ? h('span', { class: 'rechnung' }, r.text) : r.text)));
+  const text = auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, rechnungen(auf.text, mitTermen(auf)).map((r) => (r.fest ? h('span', { class: 'rechnung' }, r.text) : r.text)));
   const bild = auf.bild && h('div', { class: 'bildrahmen zumtext' }, aufgabenBild(auf.bild));
   // Kapitel 1: die Antworten einer Umfrage und eine Tabelle, aus denen abgelesen wird.
   const beigaben = [auf.urliste && urlisteBild(auf.urliste, fertig), auf.daten && h('div', { class: 'bildrahmen zumtext' }, datenTabelle(auf.daten))];
@@ -1201,9 +1202,15 @@ function aufgabenAnsicht() {
 // Rechenzeichen und Einheiten mit mindestens einem Rechenzeichen. Sie bleibt beim Umbruch zusammen, solange sie kurz ist.
 const WORT_ZAHL = /^\(?[−-]?(?:\d|\{\{\w+\}\})(?:[\d\u202f.,\u2044]|\{\{\w+\}\})*\)?[%°²³]?[.,;:!?]?$/;
 const WORT_ZEICHEN = /^[=+−·:<>≈▢☐]$/;
+// Klasse 7, Kapitel 3 (ADR 0061): Auch ein Glied mit Variablen ist ein Wort einer Rechnung: „3x“, „(2a“, „x²“, „12ab)“. Ein Wort nur aus
+// Buchstaben zählt, wenn es ein einzelner Buchstabe ist oder aus zwei Buchstaben besteht, die kein deutsches Wort bilden.
+const WORT_TERM = /^\(*[−-]?(?:\d+(?:,\d+)?[a-z]{0,3}|[a-z]{1,2})[²³]?\)*[.,;:!?]?$/;
+const KEIN_TERM = /^(?:ab|am|an|da|du|er|es|im|in|ja|je|ob|so|um|wo|zu)[.,;:!?]?$/;
+const istTermwort = (w) => WORT_TERM.test(w) && !KEIN_TERM.test(w);
 const WORT_EINHEIT = /^(?:mm|cm|dm|m|km|g|kg|t|ml|l|€|ct|min|h|s|°C|[mcdk]?m[²³])[.,;:!?]?$/;
 const RECHNUNG_HOECHSTENS = 30; // Zeichen; eine Lücke zählt wie sieben
-export function rechnungen(text) {
+const mitTermen = (auf) => /^7\.3\./.test(auf?.lernziel ?? '');
+export function rechnungen(text, mitTermen = false) {
   const teile = [];
   const fliess = (t) => { if (teile.length && !teile.at(-1).fest) teile.at(-1).text += t; else teile.push({ text: t, fest: false }); };
   const laenge = (w) => w.reduce((n, x) => n + x.replace(/\{\{\w+\}\}/g, '1234567').length + 1, 0);
@@ -1220,7 +1227,7 @@ export function rechnungen(text) {
   let lauf = [], davor = '';
   String(text).split(' ').forEach((wort, i) => {
     const zwischen = i === 0 ? '' : ' ';
-    const passt = WORT_ZAHL.test(wort) || WORT_ZEICHEN.test(wort) || (lauf.length > 0 && WORT_EINHEIT.test(wort));
+    const passt = WORT_ZAHL.test(wort) || WORT_ZEICHEN.test(wort) || (lauf.length > 0 && WORT_EINHEIT.test(wort)) || (mitTermen && istTermwort(wort));
     if (!passt) { schliesse(lauf, davor); lauf = []; fliess(zwischen + wort); return; }
     if (!lauf.length) davor = zwischen;
     lauf.push(wort);
@@ -1276,7 +1283,7 @@ export function eingabefelder(auf, a, gesperrt) {
         return ganze ? h('span', { class: 'gemischt' }, ganze, bruch) : bruch;
       });
       // Version 0.66 (Audit L071, L141): Eine kurze Rechnung bleibt als Ganzes in einer Zeile.
-      return h('p', { class: 'aufgabentext luecken' }, rechnungen(auf.text).map((r) => (r.fest ? h('span', { class: 'rechnung' }, setze(r.text)) : setze(r.text))));
+      return h('p', { class: 'aufgabentext luecken' }, rechnungen(auf.text, mitTermen(auf)).map((r) => (r.fest ? h('span', { class: 'rechnung' }, setze(r.text)) : setze(r.text))));
     }
     // Version 0.66 (ADR 0057): Die Möglichkeiten stehen als sichtbare Liste über den Auswahlfeldern.
     case 'zuordnen': return h('div', { class: 'zuordnenfeld' }, h('p', { class: 'klein zuordnen-kopf' }, 'Diese Möglichkeiten gibt es:'),
@@ -1379,6 +1386,8 @@ export function eingabefelder(auf, a, gesperrt) {
     // Klasse 6, Kapitel 8 (ADR 0058): Streifendiagramm durch Färben von Kästchen erstellen.
     case 'streifenfaerben': return streifenFaerbenEingabe(auf, letzte, gesperrt);
     case 'periode': return periodeEingabe(auf, letzte, gesperrt);
+    // Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen, mit Tastenleiste.
+    case 'term': return termEingabe(auf, letzte, gesperrt);
     default: return null;
   }
 }
@@ -1410,6 +1419,7 @@ function liesEingabe(auf, formular) {
     case 'faerben': { const v = feld('faerben'); return { eingabe: v, leer: v === '' }; }
     case 'streifenfaerben': { const v = feld('streifenfaerben'); return { eingabe: v, leer: !/\d/.test(v) }; }
     case 'periode': return liesPeriode(formular);
+    case 'term': return liesTermEingabe(formular);
     case 'gitter': { const frage = auf.nachfrage ? formular.querySelector('input[name=nachfrage]:checked')?.value ?? null : null;
       const v = `${feld('gitter')}${frage != null ? ` [${frage}]` : ''}`, n = (feld('gitter').match(/\(/g) ?? []).length; return { eingabe: v, leer: (auf.nachfrage && frage == null) || n < (auf.eingabe === 'linie' || auf.eingabe === 'kreis' ? 2 : auf.eingabe === 'zellen' || auf.offen ? 1 : auf.loesung.length) }; }
     default: return { eingabe: null, leer: true };
@@ -1542,6 +1552,8 @@ function loesungstext(auf) {
     case 'faerben': return faerbenLoesung(auf);
     case 'streifenfaerben': return streifenFaerbenLoesung(auf);
     case 'periode': return String(auf.loesung);
+    // Klasse 7, Kapitel 3 (ADR 0061): Beim Aufstellen zählt jeder gleichwertige Term, die Lösung ist dann ein Beispiel.
+    case 'term': return `${auf.form === 'frei' ? 'zum Beispiel ' : ''}${auf.loesung}`;
     default: return '';
   }
 }

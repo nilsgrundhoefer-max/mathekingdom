@@ -12,6 +12,7 @@ import { rGleichungen, rationalSprachMaengel, pruefeRationalAufgabe, rationalHat
 import { FIGURBILD, DREIECK_SONDER, DREIECK_ERGEBNIS, DREIECK_ARTEN, figurBildMaengel, figurBildZahlen, dreieckSprachMaengel } from './pruefe-dreiecke.mjs';
 import { pruefeQuaderAufgabe, qGleichungen } from './pruefe-quader.mjs';
 import { pruefeFlaechen6Aufgabe } from './pruefe-flaechen6.mjs';
+import { pruefeTermAufgabe, tGleichungen, termHatBild } from './pruefe-terme.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
 import { KOERPERBILDER, KOERPER_SONDER, KOERPER_ERGEBNIS, KOERPER_ARTEN, koerperBildMaengel, koerperBildZahlen, koerperSprachMaengel, operatorMaengel, setzeUrteil } from './pruefe-koerper.mjs';
@@ -29,7 +30,7 @@ const AFB_FOLGE = { F: [1, 1, 1, 1, 2, 1], G: [1, 1, 2, 1, 2, 3], M: [1, 2, 2, 1
 const KARTEN = { F: ['tipp', 'beispiel', 'loesungsschritt'], G: ['tipp', 'beispiel', 'loesungsschritt'], M: ['tipp', 'loesungsschritt'], E: ['tipp'] };
 const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
-const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben'];
+const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
 const SCHLUESSEL = ['id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
@@ -41,7 +42,9 @@ const SCHLUESSEL = ['id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 't
   // Version 0.65: eigener Hinweis je Fehlvorstellung, wenn der allgemeine Hinweis zu dieser Aufgabe nicht passt.
   'hinweise',
   // Klasse 6 Kapitel 8 (ADR 0058): Datensatz erfinden, Streifen färben.
-  'datensatz', 'streifen', 'farben'];
+  'datensatz', 'streifen', 'farben',
+  // Klasse 7 Kapitel 3 (ADR 0061): Term eintippen.
+  'variablen', 'hoch', 'vor'];
 // Kapitel, in denen mit Brüchen gerechnet wird: Klasse 5 Kapitel 9 und Klasse 6 Kapitel 1 (ADR 0037).
 const BRUCHKAPITEL = ['5.9', '6.1', '6.2', '6.4', '6.5'];
 const istBruchLernziel = (id) => BRUCHKAPITEL.some((k) => id.startsWith(`${k}.`));
@@ -73,6 +76,9 @@ let zuordnungModus = false;
 // Klasse 6, Kapitel 8 (ADR 0058): Daten. Kenngrößen, Anteile, Diagramme und Nachweise prüft tools/pruefe-daten.mjs.
 const istDatenLernziel = (id) => id.startsWith('6.8.');
 let datenModus = false;
+// Klasse 7, Kapitel 3 (ADR 0061): Terme. Gleichungen mit Variablen, Format, Bild und Nachweis prüft tools/pruefe-terme.mjs.
+const istTermLernziel = (id) => id.startsWith('7.3.');
+let termModus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -127,6 +133,7 @@ function gleichungenIn(text) {
   if (zuordnungModus) return zGleichungen(text);
   // Kapitel 8: Brüche, Prozent und Grad („3⁄20 = 15 %“, „50 · 3,6° = 180°“).
   if (datenModus) return bGleichungen(String(text).replace(/°/g, ''));
+  if (termModus) return tGleichungen(text);
   if (rationalModus) return rGleichungen(text);
   // Klasse 7 Kapitel 2: Das Gradzeichen zählt beim Rechnen nicht mit („180° − 40° = 140°“).
   let roh = String(text).replace(/°/g, '');
@@ -232,7 +239,7 @@ function pruefeSprache(a) {
   if (istRationalLernziel(a.lernziel)) for (const x of rationalSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[456789]|10)\./.test(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || istTermLernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -1945,6 +1952,7 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (istRationalLernziel(a.lernziel) && rationalHatBild(a))
   || (istZuordnungLernziel(a.lernziel) && zuordnungHatBild(a))
   || (istDatenLernziel(a.lernziel) && datenHatBild(a))
+  || (istTermLernziel(a.lernziel) && termHatBild(a))
   // Klasse 6 Kapitel 3: Bildkarten sind das Bild der Aufgabe.
   || (a.optionen ?? []).some((o) => o.bild);
 
@@ -2329,6 +2337,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   flaechen6Modus = istFlaechen6Lernziel(a.lernziel);
   zuordnungModus = istZuordnungLernziel(a.lernziel);
   datenModus = istDatenLernziel(a.lernziel);
+  termModus = istTermLernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2349,6 +2358,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (flaechen6Modus) {
     for (const x of pruefeFlaechen6Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     flaechen6Modus = false;
+    continue;
+  }
+  if (termModus) {
+    for (const x of pruefeTermAufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    termModus = false;
+    if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
+    if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
     continue;
   }
   if (zuordnungModus) {
@@ -2423,6 +2439,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   flaechen6Modus = k.id === '6.10';
   zuordnungModus = k.id === '6.7';
   datenModus = k.id === '6.8';
+  termModus = k.id === '7.3';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2447,6 +2464,7 @@ quaderModus = false;
 flaechen6Modus = false;
 zuordnungModus = false;
 datenModus = false;
+termModus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

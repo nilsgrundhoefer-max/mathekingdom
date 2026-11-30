@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (888 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1128 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 888).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1128).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -2663,6 +2663,793 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* I ist von allen Seiten gleich weit en
 - `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 100°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **140 °**. Typische Fehler: 80 (umkreis-inkreis-verwechselt).
 - `24` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Mittelpunkt des Inkreises an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 7; Punkte A(1|1), B(13|1), C(1|6); Figur mit den Ecken (1|1) (13|1) (1|6))_ Lösung: **(3|3)**
 
+## 7.3.1-V1: Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.
+
+Grundlage, die F übt: Am Streckenbild zu einem Term mit einer Variable das passende Bild und den passenden Text finden
+
+Baut auf: 5.4.6-T3 (Ich kann zu einem Text den passenden Rechenausdruck aufstellen.), 5.3.4-B2 (Ich kann zu einem Text den passenden Rechenausdruck mit Klammern finden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Stücke mit x. Diese Anzahl steht vor dem x. Die Zahl kommt mit Plus dazu. *Beispiel:* Zwei Stücke x und ein Stück 5: Das ist 2 · x + 5. *Lösungsschritt:* Zähle zuerst die Stücke mit x. Schreibe dann die Anzahl, das Malzeichen und das x. Hänge die Zahl mit Plus an.
+
+- `01` AFB I · _Modellieren_ · Das Bild zeigt eine Strecke. / Wähle den Term für die ganze Länge. _(Bild: Streckenbild: x, x, x, x, x, 4, zusammen gesucht)_
+  - ☐ 5 + x + 4
+  - ☐ 9 · x
+  - ☑ 5 · x + 4
+- `02` AFB I · _Modellieren_ · Das Bild zeigt eine Strecke. / Ergänze den Term für die ganze Länge. / ▢ · x + ▢ _(Bild: Streckenbild: x, x, 9, zusammen gesucht)_ Lösung: a = **2**, b = **9**
+- `03` AFB I · _Modellieren_ · Ein Heft kostet x Euro. / Mara kauft 4 Hefte. / Wähle den Term für den Preis in Euro. _(Bild: Streckenbild: x, x, x, x, zusammen Preis)_
+  - ☐ 4
+  - ☑ 4 · x
+  - ☐ 4 + x
+- `04` AFB I · _Modellieren_ · Ordne jeder Reihe im Bild den passenden Term zu. _(Bild: Streckenbild: A: x, x, x, x, 3; B: x, x, 2; C: x, x, x, 7)_ Lösung: Reihe A → 4 · x + 3, Reihe B → 2 · x + 2, Reihe C → 3 · x + 7
+- `05` AFB II · _Modellieren_ · Das Dreieck hat zwei gleich lange Seiten. / Wähle den Term für den Umfang. _(Bild: Figur mit 3 Ecken, Seiten: 4, x, x)_
+  - ☐ x + 4
+  - ☑ 2 · x + 4
+  - ☐ 6 · x
+- `06` AFB I · _Modellieren_ · Ein Turm hat x Fenster. / Die Burg hat 4 gleiche Türme. / Dazu kommen 5 Fenster am Tor. / Ergänze den Term für alle Fenster. / ▢ · x + ▢ _(Bild: Streckenbild: x, x, x, x, 5, zusammen gesucht)_ Lösung: a = **4**, b = **5**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Achte auf die Wörter: „das Doppelte“ heißt mal 2, „vermehrt um“ heißt plus, „vermindert um“ heißt minus. *Beispiel:* Das Dreifache von x ist 3x. Die Zahl x vermehrt um 4 ist x + 4. *Lösungsschritt:* Suche in jedem Text das Rechenwort. Schreibe dann den Term mit diesem Rechenzeichen.
+
+- `01` AFB I · _Modellieren_ · Ordne jedem Text den passenden Term zu. Lösung: x vermehrt um 9 → x + 9, x vermindert um 7 → x − 7, das Dreifache von x → 3x
+- `02` AFB I · _Modellieren_ · Eine Kugel Eis kostet 3 €. / Die Waffel kostet einmal 1 € dazu. / Ali kauft x Kugeln in einer Waffel. / Wähle den Term für den Preis in Euro. _(Bild: Streckenbild: x, x, x, 1, zusammen Preis)_
+  - ☐ 4x
+  - ☐ x + 3
+  - ☑ 3x + 1
+- `03` AFB II · _Modellieren_ · Das Rechteck hat die Seiten x und 3. / Wähle den Term für den Umfang. _(Bild: Figur mit 4 Ecken, Seiten: x, 3, x, 3)_
+  - ☑ 2x + 6
+  - ☐ 3x
+  - ☐ x + 3
+- `04` AFB I · _Modellieren_ · Ein Tarif kostet 8 € im Monat. / Jedes Gigabyte kostet 2 € dazu. / Ali verbraucht x Gigabyte. / Gib den Term für die Kosten in Euro an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2x + 8**. Typische Fehler: 10x (term-ungleichartig), 8x + 2 (begriffe-verwechselt), x + 10 (term-aneinandergereiht).
+- `05` AFB II · _Modellieren_ · Um ein Beet liegt ein Rand aus Platten. / An jeder Seite des Beets liegen x Platten. / Dazu kommen die 4 Eckplatten. / Wähle den Term für alle Platten. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten, die vier Eckplatten sind dunkel)_
+  - ☐ x + 4
+  - ☐ 4x
+  - ☑ 4x + 4
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Lina ist x Jahre alt. / Ole ist 3 Jahre älter. / Lina schreibt für das Alter von Ole: 3x. / Beurteile den Term.
+  - ☐ Stimmt nicht. / Richtig ist x − 3.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist x + 3.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür die Variable steht. Übersetze dann Satz für Satz in Rechenzeichen. *Lösungsschritt:* Schreibe für jede Angabe ein Glied auf: Was hängt von der Variable ab, was ist fest?
+
+- `01` AFB I · _Modellieren_ · Ein Erwachsener zahlt a Euro Eintritt, ein Kind zahlt b Euro. Stelle einen Term für den Eintritt von 2 Erwachsenen und 4 Kindern auf. _(Term eintippen, Tasten a b; jeder gleichwertige Term ist richtig)_ Lösung: **2a + 4b**. Typische Fehler: 6ab (term-ungleichartig), a + b (sach-schritt-vergessen), 4a + 2b (begriffe-verwechselt).
+- `02` AFB II · _Modellieren_ · Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Stelle einen Term für die Anzahl der Platten auf. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x + 4**. Typische Fehler: 4x (sach-schritt-vergessen), 8x (term-ungleichartig), 4x + 8 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Mara ist x Jahre alt. Der Vater ist 3-mal so alt wie Mara. Die Mutter ist 6 Jahre jünger als der Vater. Stelle einen Term für das Alter der Mutter auf. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3x − 6**. Typische Fehler: 3x + 6 (sub-addiert), 3 · (x − 6) (klammer-falsch-gesetzt), x − 6 (sach-schritt-vergessen).
+- `04` AFB I · _Modellieren_ · Ordne jedem Text den passenden Term zu. Lösung: das Produkt aus a und der Summe aus b und 4 → a · (b + 4), die Differenz aus a und b → a − b, die Summe aus a und dem Doppelten von b → a + 2b, das Produkt aus a und b, vermehrt um 4 → ab + 4
+- `05` AFB II · _Modellieren_ · Ein Rechteck ist x cm breit. Es ist 6 cm länger als breit. Stelle einen Term für den Umfang in Zentimetern auf. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x + 12**. Typische Fehler: 2x + 6 (umfang-halb), x · (x + 6) (umfang-flaeche-verwechselt), 4x + 6 (verteilung-halb).
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ben schreibt zum Zahlenrätsel „Denke dir eine Zahl x, addiere 6 und nimm das Ergebnis mal 3“ den Term 3x + 6. Beurteile den Term.
+  - ☑ Stimmt nicht. Richtig ist 3 · (x + 6).
+  - ☐ Stimmt nicht. Richtig ist x + 18.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 6 · (x + 3).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verschiedene Zählweisen führen zu verschiedenen Termen. Prüfe jeden Term mit einer kleinen Zahl für x.
+
+- `01` AFB I · _Modellieren_ · Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten, oben und unten je eine lange Reihe mit den Ecken, links und rechts je eine kurze Reihe)_
+  - ☑ 4x + 4
+  - ☐ 2 · (x + 2) + 2 · (x + 2)
+  - ☑ 4 · (x + 1)
+  - ☐ 4x
+  - ☐ 4 · (x + 2)
+  - ☑ 2 · (x + 2) + 2x
+- `02` AFB II · _Modellieren_ · Lena ist x Jahre alt. Der Bruder ist 5 Jahre jünger. Die Mutter ist 3-mal so alt wie der Bruder. Stelle einen Term für das Alter aller drei zusammen auf und vereinfache ihn so weit wie möglich. _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x − 20**. Typische Fehler: 5x − 10 (verteilung-halb), 5x − 5 (sach-schritt-vergessen), 5x + 20 (sub-addiert).
+- `03` AFB II · _Modellieren_ · Für den Umfang eines Rechtecks mit den Seiten a und b schreibt Ida den Term 2a + 2b. Emre schreibt 2 · (a + b). Wähle die richtige Aussage. _(Bild: Figur mit 4 Ecken, Seiten: a, b, a, b)_
+  - ☐ Keiner der Terme stimmt: Der Umfang ist a · b.
+  - ☐ Nur der Term von Ida stimmt, denn zum Umfang gehören vier Seiten.
+  - ☑ Beide Terme stimmen: Sie sind gleichwertig, denn der Faktor 2 wird auf beide Glieder verteilt.
+  - ☐ Nur der Term von Emre stimmt, denn ohne Klammer fehlt eine Seite.
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Ein Rechteck ist x cm breit und 4-mal so lang wie breit. Mia gibt den Umfang in Zentimetern mit dem Term 5x an. Beurteile den Term.
+  - ☑ Stimmt nicht. Richtig ist 10x.
+  - ☐ Stimmt nicht. Richtig ist 4x².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 9x.
+  - ☐ Stimmt nicht. Richtig ist 16x.
+- `05` AFB II · _Modellieren_ · Das Rechteck im Bild besteht aus zwei Teilen. Stelle einen Term für den Flächeninhalt des ganzen Rechtecks auf. _(Bild: Rechteck: Höhe x, Breiten x und 4)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **x² + 4x**. Typische Fehler: 4x + 8 (umfang-flaeche-verwechselt), 4x² (term-ungleichartig), 2x + 4x (quadrat-verdoppelt), x² + 4 (verteilung-halb).
+- `06` AFB III · _Modellieren_ · Jedes Zahlenrätsel beginnt mit „Denke dir eine Zahl x“. Ordne jedem Rätsel den passenden Term zu. Lösung: Multipliziere mit 3, subtrahiere dann 4. → 3x − 4, Multipliziere mit 4, addiere dann 3. → 4x + 3, Addiere 4, multipliziere dann mit 3. → 3 · (x + 4), Subtrahiere 4, multipliziere dann mit 3. → 3 · (x − 4)
+
+## 7.3.1-V2: Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.
+
+Grundlage, die F übt: Für die Variable eine Zahl bis 10 einsetzen und in zwei Schritten rechnen, mit Lücken
+
+Baut auf: 7.3.1-V1 (Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.), 7.1.8-T1 (Ich kann Rechenausdrücke mit rationalen Zahlen berechnen: Klammern zuerst, dann Punkt vor Strich.), 6.7.1-D1 (Ich kann Zuordnungen aus Text, Tabelle und Schaubild lesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe statt x die Zahl. Rechne dann Punkt vor Strich. *Beispiel:* Für x = 2 wird aus 4 · x + 1 die Rechnung 4 · 2 + 1 = 9. *Lösungsschritt:* Schreibe den Term ab und setze die Zahl an die Stelle von x. Rechne erst mal, dann plus oder minus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Setze für x die Zahl 2 ein. / 5 · x + 6 = 5 · ▢ + 6 = ▢ _(Bild: Streckenbild: x, x, x, x, x, 6, zusammen gesucht)_ Lösung: a = **2**, b = **16**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jedes Stück im Bild ist x lang. / Berechne den Wert des Terms 2 · x für x = 4. _(Bild: Streckenbild: x, x, zusammen gesucht)_ Lösung: **8**. Typische Fehler: 24 (term-aneinandergereiht), 6 (term-aneinandergereiht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Setze die Zahlen für x in den Term 4 · x + 2 ein. / Fülle die Tabelle aus.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 4 |
+  |---|---|---|---|---|
+  | **4 · x + 2** | 6 | **10** | **14** | **18** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball kostet x Euro. / Der Term 4 · x gibt den Preis für 4 Bälle an. / Wähle den Preis für x = 3. _(Bild: Streckenbild: x, x, x, x, zusammen Preis)_
+  - ☑ 12 €
+  - ☐ 7 €
+  - ☐ 43 €
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Umfang des Dreiecks ist 2 · x + 5. / Berechne den Umfang für x = 5. _(Bild: Figur mit 3 Ecken, Seiten: 5, x, x)_ Lösung: **15**. Typische Fehler: 30 (term-aneinandergereiht), 10 (umfang-halb), 20 (punkt-vor-strich).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Setze für x die Zahl 3 ein. / 5 · x − 2 = 5 · ▢ − 2 = ▢ _(Bild: Streckenbild: x, x, x, x, x, zusammen 5 · x)_ Lösung: a = **3**, b = **13**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwischen Zahl und Variable steht ein unsichtbarer Malpunkt: 3x heißt 3 · x. Setze die Zahl ein und rechne Punkt vor Strich. *Beispiel:* Für x = 2 wird aus 4x + 1 die Rechnung 4 · 2 + 1 = 9. *Lösungsschritt:* Schreibe den Term mit Malpunkt. Setze die Zahl an die Stelle von x. Rechne erst mal, dann plus oder minus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Setze die Zahlen für x in den Term 4x + 1 ein. / Fülle die Wertetabelle aus.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 1 | 2 | 5 | 10 |
+  |---|---|---|---|---|---|
+  | **4x + 1** | **1** | 5 | **9** | **21** | **41** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 4x − 6 für x = 9. _(Bild: Streckenbild: x, x, x, x, zusammen 4x)_ Lösung: **30**. Typische Fehler: 43 (term-aneinandergereiht), 7 (term-aneinandergereiht), 12 (punkt-vor-strich), 42 (sub-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 5 · (x + 7) für x = 2. _(Bild: Rechteck: Höhe 5, Breiten x und 7)_ Lösung: **45**. Typische Fehler: 17 (klammer-ignoriert), 14 (term-aneinandergereiht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Setze für x die Zahl 2 ein. / 14 − 5x = 14 − 5 · ▢ = ▢ Lösung: a = **2**, b = **4**
+- `05` AFB II · _Modellieren_ · Ein Tarif kostet 3x + 11 Euro im Monat. / Dabei ist x die Zahl der Gigabyte. / Berechne die Kosten.
+  - a) Kosten für x = 3 **20 €**. Typische Fehler: 42 (term-ungleichartig).
+  - b) Kosten für x = 8 **35 €**. Typische Fehler: 112 (term-ungleichartig).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Angebot A kostet 3x + 12 Euro. / Angebot B kostet 6x Euro. / Dabei ist x die Zahl der Stunden. / Entscheide für x = 7.
+  - ☑ Angebot A ist günstiger.
+  - ☐ Angebot B ist günstiger.
+  - ☐ Beide Angebote kosten gleich viel.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze eine negative Zahl immer in Klammern ein. Rechne dann Punkt vor Strich und achte auf die Vorzeichen. *Lösungsschritt:* Schreibe den Term mit Malpunkt und setze die Zahl in Klammern ein, zum Beispiel 3 · (−4) + 7.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 6x + 2 für x = −5. Lösung: **−28**. Typische Fehler: 32 (vorzeichen-vergessen), 28 (vorzeichen-vergessen), 3 (term-aneinandergereiht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In den Term 9 − 4x wird x = −3 eingesetzt. Wähle die richtige Rechnung.
+  - ☐ 9 − 43
+  - ☐ 9 − 4 · 3
+  - ☑ 9 − 4 · (−3)
+  - ☐ 9 − 4 − 3
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Setze die Zahlen für x in den Term 4x − 8 ein und fülle die Wertetabelle aus.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −2 | −1 | 0 | 1 | 2 |
+  |---|---|---|---|---|---|
+  | **4x − 8** | **−16** | **−12** | **−8** | −4 | **0** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms x² + 4x für x = −6. Lösung: **12**. Typische Fehler: −60 (einsetzen-ohne-klammer), −36 (quadrat-verdoppelt), 60 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 2a − 4b für a = 5 und b = −4. Lösung: **26**. Typische Fehler: −6 (minus-minus-uebersehen), −26 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ben behauptet: „Die Terme 4 · (x + 4) und 4x + 4 sind gleichwertig.“ Setze x = 1 in beide Terme ein und beurteile die Behauptung.
+  - ☑ Die Behauptung stimmt nicht: Die Terme haben die Werte 20 und 8.
+  - ☐ Die Behauptung stimmt: Beide Terme haben den Wert 20.
+  - ☐ Die Behauptung stimmt: Beide Terme haben den Wert 8.
+  - ☐ Die Behauptung stimmt nicht: Die Terme haben die Werte 9 und 8.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Vorzahl ist ein Bruch: Multipliziere die eingesetzte Zahl mit dem Bruch. Setze negative Zahlen in Klammern.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 1⁄4x + 3 für x = −8. Lösung: **1**. Typische Fehler: 5 (vorzeichen-vergessen), −5 (sub-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms x² − 3x für x = −2. Lösung: **10**. Typische Fehler: −2 (minus-minus-uebersehen), 2 (einsetzen-ohne-klammer).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Wert des Terms 2 · (a − b) − ab für a = −3 und b = 3. Lösung: **−3**. Typische Fehler: −21 (minus-minus-uebersehen), 0 (klammer-ignoriert), 9 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Der Term 3x − 2 hat den Wert −20. Bestimme die Zahl, die für x eingesetzt wurde. Lösung: **−6**. Typische Fehler: 6 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Fülle die Wertetabelle für den Term −4x + 4 aus. In einer Spalte fehlt die eingesetzte Zahl.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −3 | −1 | 2 | **4** |
+  |---|---|---|---|---|
+  | **−4x + 4** | **16** | **8** | **−4** | −12 |
+
+- `06` AFB III · _Argumentieren_ · Emre setzt x = −5 in den Term x² + 5 ein und rechnet: −5² + 5 = −20. Beurteile die Rechnung.
+  - ☑ Die Rechnung stimmt nicht: Die negative Zahl gehört in Klammern, und (−5)² + 5 = 30.
+  - ☐ Die Rechnung stimmt nicht: Richtig ist 2 · (−5) + 5 = −5.
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Rechnung stimmt nicht: Richtig ist (−5)² + 5 = −30.
+
+## 7.3.2-A1: Ich kann gleichartige Glieder mit einer Variable zusammenfassen.
+
+Grundlage, die F übt: Am Streckenbild gleich lange Strecken x zählen und als Produkt schreiben: x + x + x = 3 · x
+
+Baut auf: 7.3.1-V1 (Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.), 7.1.5-R2 (Ich kann Summen vorteilhaft ordnen und geschickt rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft x vorkommt. Schreibe diese Anzahl vor das x. *Beispiel:* x + x ist 2 · x. Und 2 · x + 3 · x ist 5 · x. *Lösungsschritt:* Zähle im Bild alle Stücke mit x. Zahlen ohne x bleiben für sich stehen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / x + x + x + x = ▢ · x _(Bild: Streckenbild: x, x, x, x, zusammen gesucht)_ Lösung: a = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 2 · x + 4 · x = ▢ · x _(Bild: Streckenbild: x, x, x, x, x, x, zusammen gesucht)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 3 · x + 2 · x + 3 _(Bild: Streckenbild: x, x, x, x, x, 3, zusammen gesucht)_
+  - ☐ 8 · x
+  - ☐ 5 + x + 3
+  - ☑ 5 · x + 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 5 · x − 2 · x = ▢ · x _(Bild: Streckenbild: x, x, x, x (weggenommen), x (weggenommen))_ Lösung: a = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 3 · x + 5 + 3 · x + 7 = ▢ · x + ▢ _(Bild: Streckenbild: x, x, x, 5, x, x, x, 7)_ Lösung: a = **6**, b = **12**
+- `06` AFB I · _Argumentieren_ · Paul rechnet: 5 · x + 7 = 12 · x. / Beurteile die Rechnung. _(Bild: Streckenbild: x, x, x, x, x, 7)_
+  - ☐ Stimmt nicht. / Richtig ist 35 · x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 5 · x + 7.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind Glieder mit derselben Variable. Fasse sie zusammen. Zahlen ohne Variable fasst du für sich zusammen. *Beispiel:* 3x + 5 + 4x = 7x + 5. *Lösungsschritt:* Unterstreiche alle Glieder mit der Variable. Addiere ihre Zahlen. Rechne dann die übrigen Zahlen zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 4a + 7 + 6a _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10a + 7**. Typische Fehler: 17a (term-ungleichartig), 24a + 7 (begriffe-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 2x + 3 + 3x + 8 = ▢x + ▢ _(Bild: Streckenbild: x, x, 3, x, x, x, 8)_ Lösung: a = **5**, b = **11**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 9x + 6 − 5x − 5 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 1**. Typische Fehler: 14x + 11 (sub-addiert), 5x (term-ungleichartig), 4x + 11 (sub-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / x + 4x + x _(Bild: Streckenbild: x, x, x, x, x, x, zusammen gesucht)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x**. Typische Fehler: 4x (variable-als-gegenstand), 5x (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle den Term mit demselben Wert. / 3x + 2 + 2x + 5 _(Bild: Streckenbild: x, x, x, 2, x, x, 5)_
+  - ☐ 6x + 7
+  - ☐ 12x
+  - ☑ 5x + 7
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 8x + 7 − 5x = 10x. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 3x + 7.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 13x + 7.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Glieder mit ihrem Vorzeichen um und fasse gleichartige Glieder zusammen. *Lösungsschritt:* Sortiere: erst alle Glieder mit der Variable, dann die Zahlen. Das Zeichen vor einem Glied wandert mit.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 4x − 7x + 5 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−3x + 5**. Typische Fehler: 3x + 5 (vorzeichen-vergessen), 11x + 5 (sub-addiert), 2x (term-ungleichartig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 3,5x + 2,5 + 2,5x − 5 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x − 2,5**. Typische Fehler: 6x + 7,5 (sub-addiert), 6x + 2,5 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: −5a − 4 + a − 6 _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4a − 10**. Typische Fehler: −6a − 10 (vorzeichen-vergessen), −4a + 2 (sub-addiert), −4a + 10 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Term 3x + 9 + 3x wird zu 3x + 3x + 9 umgestellt. Nenne das Rechengesetz, das dieses Umstellen erlaubt.
+  - ☑ Kommutativgesetz (Vertauschungsgesetz)
+  - ☐ Punkt vor Strich
+  - ☐ Distributivgesetz (Verteilungsgesetz)
+  - ☐ Klammerregel
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl: 8x − ▢x + 3x = 6x Lösung: a = **5**
+- `06` AFB III · _Argumentieren_ · Emre rechnet: 4x − 5 − 7x + 4 = 3x − 1. Beurteile die Umformung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist −3x − 1.
+  - ☐ Stimmt nicht. Richtig ist −3x − 9.
+  - ☐ Stimmt nicht. Richtig ist 11x − 1.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Brüche als Vorzahlen addierst du wie gewohnt: gleiche Nenner, Zähler addieren. Glieder mit x² und Glieder mit x sind nicht gleichartig.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 3⁄4x + 6 + 5⁄4x − 7 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x − 1**. Typische Fehler: 8x − 1 (begriffe-verwechselt), 2x + 13 (sub-addiert), 2x + 1 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 4x² + 5x − 2x² + 4x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x² + 9x**. Typische Fehler: 11x² (term-ungleichartig), 11x (term-ungleichartig), 6x² + 9x (sub-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 3x − 5 gleichwertig sind.
+  - ☐ −2x
+  - ☑ x + 2x − 4 − 1
+  - ☐ 5x − 5 + 2x
+  - ☑ 5x − 5 − 2x
+  - ☐ 5 − 3x
+  - ☑ −5 + 3x
+- `04` AFB III · _Argumentieren_ · Tom rechnet: 1,5x + 2 − 3,5x − 3 = −2x − 1. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist −2x + 5.
+  - ☐ Stimmt nicht. Richtig ist 5x − 1.
+  - ☐ Stimmt nicht. Richtig ist 2x − 1.
+  - ☑ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist −3x.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen: ▢x − 8 + 3x + ▢ = 7x + 1 Lösung: a = **4**, b = **9**
+- `06` AFB III · _Argumentieren_ · Begründe, warum sich der Term 3x + 2 nicht weiter zusammenfassen lässt.
+  - ☑ 3x und 2 sind nicht gleichartig. Für x = 3 hat 3x + 2 den Wert 11, aber 5x den Wert 15.
+  - ☐ Die Zahlen 3 und 2 sind verschieden. Nur gleiche Zahlen lassen sich zusammenfassen.
+  - ☐ Der Term lässt sich zusammenfassen: 3 · 2 = 6, also 6x.
+  - ☐ Der Term lässt sich zusammenfassen: Für x = 1 haben 3x + 2 und 5x beide den Wert 5.
+
+## 7.3.2-A2: Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen.
+
+Grundlage, die F übt: Am Streckenbild Strecken x und Zahlen getrennt zusammenzählen
+
+Baut auf: 7.3.2-A1 (Ich kann gleichartige Glieder mit einer Variable zusammenfassen.), 5.8.3-R1 (Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang ist der Weg einmal um die Figur. Schreibe alle Seiten als Summe und fasse zusammen. *Beispiel:* Ein Dreieck mit den Seiten x, x und 6 hat den Umfang 2 · x + 6. *Lösungsschritt:* Gehe einmal um die Figur und schreibe jede Seite auf. Zähle dann die Seiten mit x zusammen und die Zahlen zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck hat vier gleich lange Seiten. / Fasse den Umfang zusammen. / x + x + x + x = ▢ · x _(Bild: Figur mit 4 Ecken, Seiten: x, x, x, x)_ Lösung: a = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse den Umfang des Dreiecks zusammen. / x + x + 4 = ▢ · x + ▢ _(Bild: Figur mit 3 Ecken, Seiten: 4, x, x)_ Lösung: a = **2**, b = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse den Umfang des Rechtecks zusammen. / x + 9 + x + 9 = ▢ · x + ▢ _(Bild: Figur mit 4 Ecken, Seiten: x, 9, x, 9)_ Lösung: a = **2**, b = **18**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck hat drei gleich lange Seiten. / Wähle den Term für den Umfang. _(Bild: Figur mit 3 Ecken, Seiten: x, x, x)_
+  - ☐ x
+  - ☑ 3 · x
+  - ☐ 3 + x
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vier Seiten der Figur sind gleich lang. / Ergänze den Term für den Umfang. / ▢ · x + ▢ _(Bild: Figur mit 5 Ecken, Seiten: 4, x, x, x, x)_ Lösung: a = **4**, b = **4**
+- `06` AFB I · _Argumentieren_ · Das Viereck hat vier gleich lange Seiten. / Ali rechnet für den Umfang: x + x + x + x = 4 + x. / Beurteile die Rechnung. _(Bild: Figur mit 4 Ecken, Seiten: x, x, x, x)_
+  - ☐ Stimmt nicht. / Richtig ist 4.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 4 · x.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang ist der Weg einmal um die Figur. Schreibe alle Seiten als Summe und fasse zusammen. *Beispiel:* Ein Dreieck mit den Seiten x, x und 6 hat den Umfang 2x + 6. *Lösungsschritt:* Gehe einmal um die Figur und schreibe jede Seite auf. Zähle dann die Seiten mit x zusammen und die Zahlen zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gib den Umfang des Rechtecks als Term an. / Fasse so weit wie möglich zusammen. _(Bild: Figur mit 4 Ecken, Seiten: 2x, x, 2x, x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x**. Typische Fehler: 3x (umfang-halb), 2x · x (umfang-flaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Gib den Umfang des Dreiecks als Term an. / Fasse so weit wie möglich zusammen. _(Bild: Figur mit 3 Ecken, Seiten: x + 7, x, x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 7**. Typische Fehler: 2x + 7 (sach-schritt-vergessen), 10x (term-ungleichartig), 3x (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Umfang der Figur als Term an. / Fasse so weit wie möglich zusammen. _(Bild: Figur mit 6 Ecken, Seiten: 4x, 2, x, 3, 3x, 5)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8x + 10**. Typische Fehler: 18x (term-ungleichartig), 4x + 5 (umfang-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Figur den Term für ihren Umfang zu. Lösung: Dreieck mit drei Seiten x → 3x, Viereck mit vier Seiten x → 4x, Dreieck mit den Seiten x, x und 5 → 2x + 5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 3x + 6 + x + 6 + 3x _(Bild: Streckenbild: x, x, x, 6, x, 6, x, x, x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7x + 12**. Typische Fehler: 6x + 12 (variable-als-gegenstand), 19x (term-ungleichartig).
+- `06` AFB III · _Argumentieren_ · Lina rechnet für den Umfang: x + 9 + x + 9 = 2x + 9. / Beurteile die Rechnung. _(Bild: Figur mit 4 Ecken, Seiten: x, 9, x, 9)_
+  - ☐ Stimmt nicht. / Richtig ist 20x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 2x + 18.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen. *Lösungsschritt:* Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 2a + 5b + 3a + b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5a + 6b**. Typische Fehler: 11ab (term-ungleichartig), 5a + 5b (variable-als-gegenstand), 7a + 4b (term-ungleichartig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 5x − 2y − 4x + 6y _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x + 4y**. Typische Fehler: x − 8y (vorzeichen-vergessen), 9x + 4y (sub-addiert), x − 4y (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Umfang des Rechtecks als Term an und fasse so weit wie möglich zusammen. _(Bild: Figur mit 4 Ecken, Seiten: a, b, a, b)_ _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a + 2b**. Typische Fehler: a + b (umfang-halb), ab (umfang-flaeche-verwechselt), 4ab (term-ungleichartig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 5xy + 6x + xy − 4x _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6xy + 2x**. Typische Fehler: 8xy (term-ungleichartig), 5xy + 2x (variable-als-gegenstand), 6xy + 10x (sub-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Umfang der Figur als Term an und fasse so weit wie möglich zusammen. _(Bild: Figur mit 6 Ecken, Seiten: a, b, 2, 5, a − 2, b + 5)_ _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a + 2b + 10**. Typische Fehler: a + b + 7 (umfang-halb), 2a + 2b + 7 (sach-schritt-vergessen), 2a + 2b (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom rechnet: 5a + 2b − 3a + 3b = 2a + b. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist 7ab.
+  - ☐ Stimmt nicht. Richtig ist 8a + 5b.
+  - ☑ Stimmt nicht. Richtig ist 2a + 5b.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere die Brüche vor a: gleiche Nenner, Zähler addieren. Fasse a und b getrennt zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 1⁄2a + 4b + 1⁄2a − 6b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a − 2b**. Typische Fehler: 2a − 2b (begriffe-verwechselt), a + 10b (sub-addiert), a + 2b (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: a² + 4ab − 5a² + 4ab + b² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4a² + 8ab + b²**. Typische Fehler: 6a² + 8ab + b² (sub-addiert), −4a² + 8ab (sach-schritt-vergessen), 4a² + 8ab + b² (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die den Umfang der Figur richtig angeben. _(Bild: Figur mit 6 Ecken, Seiten: a, b, 5, 3, a − 5, b + 3)_
+  - ☑ 2 · (a + b + 3)
+  - ☐ 2ab + 6
+  - ☐ 2a + 2b + 8
+  - ☑ 2a + 2b + 6
+  - ☑ 2 · (a + b) + 6
+  - ☐ a + b + 8
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Umfang 6a + 12b. Eine Seite ist a + 3b lang. Gib die Länge der anderen Seite als Term an. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a + 3b**. Typische Fehler: 5a + 9b (sach-schritt-vergessen), 4a + 6b (umfang-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen: ▢a − 5b + 4a + ▢b = 8a + 1b Lösung: a = **4**, b = **6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Paul behauptet: „3a + 2b = 5ab.“ Wähle die beste Begründung.
+  - ☐ Die Behauptung ist richtig: 3 + 2 = 5, und die Variablen werden nebeneinander geschrieben.
+  - ☑ Die Behauptung ist falsch: Für a = 2 und b = 1 hat 3a + 2b den Wert 8, aber 5ab hat den Wert 10.
+  - ☐ Die Behauptung ist richtig: Für a = 1 und b = 1 haben beide Terme den Wert 5.
+  - ☐ Die Behauptung ist falsch: Richtig ist 3a + 2b = 6ab.
+
+## 7.3.3-P1: Ich kann Produkte mit Variablen vereinfachen.
+
+Grundlage, die F übt: Am Rechteckbild den Flächeninhalt als Produkt aus Zahl und Variable schreiben
+
+Baut auf: 7.3.2-A1 (Ich kann gleichartige Glieder mit einer Variable zusammenfassen.), 7.1.6-P1 (Ich kann ganze Zahlen multiplizieren.), 5.4.4-P1 (Ich kann ein Produkt aus gleichen Faktoren als Potenz schreiben und Basis und Exponent benennen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Flächeninhalt eines Rechtecks ist Höhe mal Breite. *Beispiel:* Ein Rechteck ist 4 hoch und x breit. Sein Flächeninhalt ist 4 · x. *Lösungsschritt:* Schreibe die Höhe, das Zeichen · und die Breite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck ist 8 hoch und x breit. / Wähle den Term für den Flächeninhalt. _(Bild: Rechteck: Höhe 8, Breite x)_
+  - ☐ 8 + x
+  - ☐ 2 · x + 16
+  - ☑ 8 · x
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne die Zahlen aus. / 2 · 3 · x = ▢ · x _(Bild: Streckenbild: x, x; x, x; x, x)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne die Zahlen aus. / 2 · x · 3 = ▢ · x _(Bild: Streckenbild: x, x; x, x; x, x)_ Lösung: a = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle den Term mit demselben Wert. / x · 3 · 2 _(Bild: Streckenbild: x, x, x; x, x, x)_
+  - ☑ 6 · x
+  - ☐ 6 + x
+  - ☐ 5 · x
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Packung sind x Stifte. / In einem Karton sind 3 Packungen. / Mara kauft 2 Kartons. / Ergänze den Term für alle Stifte. / 2 · 3 · x = ▢ · x _(Bild: Streckenbild: x, x, x; x, x, x)_ Lösung: a = **6**
+- `06` AFB I · _Argumentieren_ · Lina rechnet: 2 · 4 · x = 6 · x. / Beurteile die Rechnung. _(Bild: Streckenbild: x, x, x, x; x, x, x, x)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 8 · x.
+  - ☐ Stimmt nicht. / Richtig ist 24 · x.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die Zahlen miteinander mal. Die Variable bleibt stehen. *Beispiel:* 3 · 2x = 6x, denn 3 · 2 = 6. *Lösungsschritt:* Schreibe den Term mit Malpunkten. Stelle die Zahlen nach vorn und rechne sie mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als ein Produkt. / 5 · 5x _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **25x**. Typische Fehler: 10x (1x1-addiert), 55x (term-aneinandergereiht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne die Zahlen aus. / 2x · 2 = ▢x Lösung: a = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck ist 6 hoch und 5x breit. / Gib den Flächeninhalt als Term an. _(Bild: Rechteck: Höhe 6, Breite 5x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **30x**. Typische Fehler: 11x (1x1-addiert), 10x + 12 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als ein Produkt. / 5 · x · 2 · 3 _(Bild: Rechteck: Höhe 5, Breite 6x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **30x**. Typische Fehler: 10x (1x1-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Kiste sind 10 Flaschen. / Jede Flasche kostet x Euro. / Mia kauft 6 Kisten. / Gib den Preis in Euro als ein Produkt an. _(Bild: Rechteck: Höhe 6, Breite 10x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **60x**. Typische Fehler: 16x (1x1-addiert), 10x (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Elif rechnet: 5x · 6 = 30x. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 5x + 6.
+  - ☑ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 11x.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere erst die Zahlen (mit Vorzeichen), dann die Variablen. Gleiche Variablen ergeben ein Quadrat: x · x = x². *Lösungsschritt:* Sortiere: Zahlen nach vorn, dann die Variablen in der Reihenfolge des Alphabets.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 8a · 7b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **56ab**. Typische Fehler: 15ab (1x1-addiert), 56a + b (term-ungleichartig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−4a) · (−8b) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **32ab**. Typische Fehler: −32ab (minus-mal-minus), −12ab (1x1-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: 6x · 2x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **12x²**. Typische Fehler: 12x (quadrat-verdoppelt), 8x² (1x1-addiert), 24x (quadrat-verdoppelt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 1,5x · 4y _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6xy**. Typische Fehler: 5,5xy (1x1-addiert), 60xy (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Flächeninhalt des Rechtecks als Term an und vereinfache. _(Bild: Rechteck: Höhe 5x, Breite 4x)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **20x²**. Typische Fehler: 20x (quadrat-verdoppelt), 18x (umfang-flaeche-verwechselt), 9x² (1x1-addiert).
+- `06` AFB III · _Argumentieren_ · Ole rechnet: 4a · 5a = 20a. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist 9a².
+  - ☑ Stimmt nicht. Richtig ist 20a².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 40a.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bruch mal ganze Zahl: Kürze vor dem Multiplizieren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 3⁄4a · 8b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6ab**. Typische Fehler: 8ab (sach-schritt-vergessen), 24ab (begriffe-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: 2x · 3x² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x³**. Typische Fehler: 6x² (sach-schritt-vergessen), 5x³ (1x1-addiert), 18x (quadrat-verdoppelt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−4a) · 4b · (−a) _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **16a²b**. Typische Fehler: −16a²b (minus-mal-minus), 16ab (sach-schritt-vergessen), 32ab (quadrat-verdoppelt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Faktor: 4a · ▢ = 20a²b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5ab**. Typische Fehler: 5a²b (sach-schritt-vergessen), 20ab (sach-schritt-vergessen), 5b (quadrat-verdoppelt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 16xy gleichwertig sind.
+  - ☑ 2x · 8y
+  - ☐ (−2x) · 8y
+  - ☑ (−4x) · (−4y)
+  - ☐ 8x · 8y
+  - ☐ 16x + y
+  - ☑ 4y · 4x
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Quader ist x cm breit, 2-mal so lang wie breit und 2 cm hoch. Gib das Volumen in Kubikzentimetern als Term an und vereinfache. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x²**. Typische Fehler: 4x (quadrat-verdoppelt), 3x + 2 (1x1-addiert), 2x² (sach-schritt-vergessen).
+
+## 7.3.3-P2: Ich kann Quotienten mit Variablen vereinfachen und Produkte und Quotienten verbinden.
+
+Grundlage, die F übt: Ein Produkt aus Zahl und Variable am Streckenbild in gleich große Teile teilen
+
+Baut auf: 7.3.3-P1 (Ich kann Produkte mit Variablen vereinfachen.), 7.1.7-D1 (Ich kann ganze Zahlen dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Zahl vor dem x. Das x bleibt stehen. *Beispiel:* 6 · x : 2 ist 3 · x. Die 6 Stücke x werden auf 2 Reihen verteilt. *Lösungsschritt:* Schau ins Bild: In jeder Reihe liegen gleich viele Stücke x. Zähle die Stücke in einer Reihe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Teile die Zahl vor dem x. / 9 · x : 3 = ▢ · x _(Bild: Streckenbild: x, x, x; x, x, x; x, x, x)_ Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle den Term mit demselben Wert. / 6 · x : 2 _(Bild: Streckenbild: x, x, x; x, x, x)_
+  - ☐ 3
+  - ☑ 3 · x
+  - ☐ 4 · x
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Drei Kinder teilen 12 · x Karten gerecht auf. / Ergänze den Term für ein Kind. / 12 · x : 3 = ▢ · x _(Bild: Streckenbild: x, x, x, x; x, x, x, x; x, x, x, x)_ Lösung: a = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne Schritt für Schritt. / 3 · x · 4 : 2 = ▢ · x : 2 = ▢ · x _(Bild: Streckenbild: x, x, x, x, x, x; x, x, x, x, x, x)_ Lösung: a = **12**, b = **6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Seil ist 6 · x Meter lang. / Es wird in 3 gleich lange Teile geschnitten. / Ergänze den Term für die Länge von einem Teil. / 6 · x : 3 = ▢ · x _(Bild: Streckenbild: x, x, x, x, x, x, zusammen 6 · x)_ Lösung: a = **2**
+- `06` AFB I · _Argumentieren_ · Jonas rechnet: 8 · x : 2 = 6 · x. / Beurteile die Rechnung. _(Bild: Streckenbild: x, x, x, x; x, x, x, x)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 4 · x.
+  - ☐ Stimmt nicht. / Richtig ist 4.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Zahl vor der Variable. Die Variable bleibt stehen. *Beispiel:* 12x : 4 = 3x, denn 12 : 4 = 3. *Lösungsschritt:* Schau nur auf die Zahlen und rechne die Geteiltaufgabe. Schreibe die Variable wieder dahinter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe den Quotienten kürzer. / 48x : 6 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8x**. Typische Fehler: 42x (div-falsche-rechenart), 8 (variable-als-gegenstand).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne Schritt für Schritt. / 8x · 4 : 4 = ▢x : 4 = ▢x _(Bild: Rechteck: Höhe 4, Breite 8x)_ Lösung: a = **32**, b = **8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe den Term so kurz wie möglich. / 2 · 3x : 3 _(Bild: Rechteck: Höhe 2, Breite 3x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x**. Typische Fehler: 6x (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Fünf Freunde teilen 45x Euro gerecht auf. / Gib den Anteil von einem Freund als Term an. _(Bild: Streckenbild: 9x, 9x, 9x, 9x, 9x, zusammen 45x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x**. Typische Fehler: 40x (div-falsche-rechenart), 9 (variable-als-gegenstand), 225x (div-falsche-rechenart).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle den Term mit demselben Wert. / 15x : 5 · 3
+  - ☐ x
+  - ☐ 3x
+  - ☑ 9x
+- `06` AFB III · _Argumentieren_ · Lina rechnet: 27x : 3 = 9. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 24x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 9x.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile erst die Zahlen (mit Vorzeichen). Jede Variable im Teiler hebt dieselbe Variable im ersten Term auf. *Lösungsschritt:* Schreibe den ersten Term mit Malpunkten. Streiche, was im Teiler vorkommt, und teile die Zahlen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30ab : 6a _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5b**. Typische Fehler: 5ab (sach-schritt-vergessen), 24b (div-falsche-rechenart), 5a (begriffe-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−24xy) : (−6x) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4y**. Typische Fehler: −4y (vorzeichen-division), 4xy (sach-schritt-vergessen), 4x (begriffe-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30x² : 6x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x**. Typische Fehler: 5x² (sach-schritt-vergessen), 5 (variable-als-gegenstand), 24x (div-falsche-rechenart).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 2a · 2b : 2 _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2ab**. Typische Fehler: 4ab (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Flächeninhalt 30ab und die Breite 5a. Gib die Länge als Term an. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6b**. Typische Fehler: 6ab (sach-schritt-vergessen), 150a²b (div-falsche-rechenart), 25b (div-falsche-rechenart).
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 10xy : 2x = 5xy. Beurteile die Umformung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 8y.
+  - ☐ Stimmt nicht. Richtig ist 5x.
+  - ☑ Stimmt nicht. Richtig ist 5y.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne von links nach rechts. Kürze den Bruch mit der ganzen Zahl, bevor du multiplizierst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 1⁄2x · 4y : 2 _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **xy**. Typische Fehler: 2xy (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−15x²y) : 3xy _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−5x**. Typische Fehler: 5x (vorzeichen-division), −5x² (sach-schritt-vergessen), −5xy (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (9a · 4b) : (3a · 2) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6b**. Typische Fehler: 6ab (sach-schritt-vergessen), 12b (sach-schritt-vergessen), 6a (begriffe-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Term: ▢ : 3x = 5xy _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **15x²y**. Typische Fehler: 15xy (quadrat-verdoppelt), 5y (div-falsche-rechenart), 8x²y (1x1-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 2x gleichwertig sind.
+  - ☑ (−6x) : (−3)
+  - ☐ 4x : 2x
+  - ☑ 4x² : 2x
+  - ☐ (−4x) : 2
+  - ☑ 2 · 4x : 4
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Quader hat das Volumen 32a²b. Er ist 4a lang und 2a breit. Gib die Höhe als Term an. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4b**. Typische Fehler: 4ab (sach-schritt-vergessen), 4a²b (sach-schritt-vergessen), 26b (div-falsche-rechenart).
+
+## 7.3.4-K1: Ich kann Plusklammern und Minusklammern auflösen.
+
+Grundlage, die F übt: Am Streckenbild sehen, dass eine Plusklammer wegfallen darf und nach einem Minus beide Stücke weggenommen werden
+
+Baut auf: 7.3.2-A1 (Ich kann gleichartige Glieder mit einer Variable zusammenfassen.), 7.1.5-R1 (Ich kann Klammern auflösen und Rechenzeichen und Vorzeichen zusammenfassen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht ein Plus vor der Klammer, darfst du die Klammer einfach weglassen. *Beispiel:* 2 + (x + 5) ist dasselbe wie 2 + x + 5. *Lösungsschritt:* Schreibe den Term noch einmal ab. Lass dabei nur die Klammer weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 4 + (x + 7) = 4 + x + ▢ _(Bild: Streckenbild: 4, x, 7)_ Lösung: a = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 2 · x + (3 · x + 5) _(Bild: Streckenbild: x, x, x, x, x, 5)_
+  - ☐ 2 · x + 3 · x
+  - ☐ 2 · x − 3 · x − 5
+  - ☑ 2 · x + 3 · x + 5
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 7 · x − (2 · x + 2 · x) _(Bild: Streckenbild: x, x, x, x (weggenommen), x (weggenommen), x (weggenommen), x (weggenommen))_
+  - ☐ 7 · x − 2 · x + 2 · x
+  - ☑ 7 · x − 2 · x − 2 · x
+  - ☐ 7 · x + 2 · x + 2 · x
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 11 − (x + 3) _(Bild: Streckenbild: Rest, x (weggenommen), 3 (weggenommen), zusammen 11)_
+  - ☐ 11 − x + 3
+  - ☑ 11 − x − 3
+  - ☐ 11 + x + 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 8 − (x + 2) = 8 − x − ▢ _(Bild: Streckenbild: Rest, x (weggenommen), 2 (weggenommen), zusammen 8)_ Lösung: a = **2**
+- `06` AFB I · _Argumentieren_ · Elif rechnet: 8 − (x + 4) = 8 − x + 4. / Beurteile die Rechnung. _(Bild: Streckenbild: Rest, x (weggenommen), 4 (weggenommen), zusammen 8)_
+  - ☐ Stimmt nicht. / Richtig ist 8 + x + 4.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 8 − x − 4.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Plusklammer darfst du einfach weglassen. Die Zeichen in der Klammer bleiben gleich. *Beispiel:* 5x + (2x + 3) = 5x + 2x + 3. *Lösungsschritt:* Schreibe den Term noch einmal ab. Lass dabei nur die Klammer weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Plusklammer auf. / 4x + (3x + 9) _(Bild: Streckenbild: x, x, x, x, x, x, x, 9)_
+  - ☐ 4x + 3x − 9
+  - ☐ 4x − 3x − 9
+  - ☑ 4x + 3x + 9
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Minusklammer auf. / 6x − (3x + 6) _(Bild: Streckenbild: Rest, 3x (weggenommen), 6 (weggenommen), zusammen 6x)_
+  - ☐ 6x − 3x + 6
+  - ☐ 6x + 3x + 6
+  - ☑ 6x − 3x − 6
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Minusklammer auf. / 8x − (2x − 7)
+  - ☐ 8x − 2x − 7
+  - ☑ 8x − 2x + 7
+  - ☐ 8x + 2x − 7
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Term den Term ohne Klammer zu. Lösung: 15 + (x + 3) → 15 + x + 3, 15 − (x + 3) → 15 − x − 3, 15 − (x − 3) → 15 − x + 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne beide Terme für x = 4 aus. / 17 − (4 + 4) = ▢ / 17 − 4 − 4 = ▢ _(Bild: Streckenbild: Rest, x (weggenommen), 4 (weggenommen), zusammen 17)_ Lösung: a = **9**, b = **9**
+- `06` AFB III · _Argumentieren_ · Noah rechnet: 8x − (4x + 8) = 8x − 4x + 8. / Beurteile die Rechnung. _(Bild: Streckenbild: Rest, 4x (weggenommen), 8 (weggenommen), zusammen 8x)_
+  - ☑ Stimmt nicht. / Richtig ist 8x − 4x − 8.
+  - ☐ Stimmt nicht. / Richtig ist 8x + 4x + 8.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Plusklammer: Klammer weglassen. Minusklammer: Jedes Vorzeichen in der Klammer wechselt (Zeichenwechsel). *Lösungsschritt:* Schreibe vor das erste Glied in der Klammer sein Vorzeichen. Löse dann die Klammer auf und ändere bei einem Minus davor jedes Zeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf: 2a + (4b − 3) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a + 4b − 3**. Typische Fehler: 2a − 4b + 3 (add-subtrahiert), 2a + 4b + 3 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf: 4a − (9b + 3) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4a − 9b − 3**. Typische Fehler: 4a − 9b + 3 (minusklammer-halb), 4a + 9b + 3 (sub-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf: 7x − (−7y + 9) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7x + 7y − 9**. Typische Fehler: 7x − 7y − 9 (minus-minus-uebersehen), 7x + 7y + 9 (minusklammer-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle die Regel für das Auflösen einer Minusklammer.
+  - ☑ Jedes Vorzeichen in der Klammer wechselt.
+  - ☐ Nur das letzte Vorzeichen in der Klammer wechselt.
+  - ☐ Nur das erste Vorzeichen in der Klammer wechselt.
+  - ☐ Kein Vorzeichen wechselt, die Klammer fällt einfach weg.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse beide Klammern Schritt für Schritt auf: −(4a − 3b) + (6ab − 6). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4a + 3b + 6ab − 6**. Typische Fehler: −4a − 3b + 6ab − 6 (minusklammer-halb), 4a − 3b + 6ab − 6 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom rechnet: 8a − (6b − 9) = 8a − 6b − 9. Beurteile die Umformung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 8a + 6b + 9.
+  - ☐ Stimmt nicht. Richtig ist 8a + 6b − 9.
+  - ☑ Stimmt nicht. Richtig ist 8a − 6b + 9.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse verschachtelte Klammern von innen nach außen auf. Bei jedem Minus vor einer Klammer wechseln alle Vorzeichen in dieser Klammer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf: 7x − (7y − (8 − 9xy)) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7x − 7y − 9xy + 8**. Typische Fehler: 7x − 7y + 9xy − 8 (minusklammer-halb), 7x − 7y + 9xy + 8 (minusklammer-halb), 7x + 7y − 9xy + 8 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse die Zahlen zusammen: −(−4a + 5) − (4b − 8) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4a − 4b + 3**. Typische Fehler: −4a − 4b + 3 (minus-minus-uebersehen), 4a − 4b − 13 (minusklammer-halb), 4a + 4b + 3 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 16 − (a − b) gleichwertig sind.
+  - ☐ 16 + (a − b)
+  - ☑ 16 + b − a
+  - ☐ 16 − (b − a)
+  - ☑ 16 − a + b
+  - ☐ 16 − a − b
+  - ☑ 16 − (−b + a)
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den Term in der Minusklammer: 6x − 3y + 7 = 6x − (▢) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3y − 7**. Typische Fehler: 3y + 7 (minusklammer-halb), −3y + 7 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse die Klammern von innen nach außen auf: 6a − (4b − (8ab − 4)). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6a − 4b + 8ab − 4**. Typische Fehler: 6a − 4b − 8ab + 4 (minusklammer-halb), 6a − 4b + 8ab + 4 (minusklammer-halb).
+- `06` AFB III · _Argumentieren_ · Begründe mit einem Zahlenbeispiel, warum 9 − (x + 5) und 9 − x + 5 nicht gleichwertig sind.
+  - ☑ Für x = 2 gilt 9 − (2 + 5) = 2, aber 9 − 2 + 5 = 12. Es wird die ganze Summe abgezogen.
+  - ☐ Die Terme sind nicht gleichwertig, denn richtig ist 9 + x + 5.
+  - ☐ Die Terme sind gleichwertig, denn eine Klammer darf man immer weglassen.
+  - ☐ Für x = 2 gilt 9 − (2 + 5) = 12 und 9 − 2 + 5 = 12. Die Terme sind doch gleichwertig.
+
+## 7.3.4-K2: Ich kann Klammern auflösen und den Term danach zusammenfassen.
+
+Grundlage, die F übt: Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken
+
+Baut auf: 7.3.4-K1 (Ich kann Plusklammern und Minusklammern auflösen.), 7.3.2-A2 (Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht ein Plus vor der Klammer, darfst du die Klammer einfach weglassen. *Beispiel:* 2 + (x + 5) ist dasselbe wie 2 + x + 5. *Lösungsschritt:* Schreibe den Term noch einmal ab. Lass dabei nur die Klammer weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 3 · x + (2 · x + 7) = 3 · x + 2 · x + 7 = ▢ · x + ▢ _(Bild: Streckenbild: x, x, x, x, x, 7)_ Lösung: a = **5**, b = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 6 + (x + 7) = x + ▢ _(Bild: Streckenbild: 6, x, 7)_ Lösung: a = **13**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 9 · x − (3 · x + 3 · x) = 9 · x − 3 · x − 3 · x = ▢ · x _(Bild: Streckenbild: x, x, x, x (weggenommen), x (weggenommen), x (weggenommen), x (weggenommen), x (weggenommen), x (weggenommen))_ Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 6 · x + (x + 8) _(Bild: Streckenbild: x, x, x, x, x, x, x, 8)_
+  - ☑ 7 · x + 8
+  - ☐ 6 · x + 8
+  - ☐ 15 · x
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 12 − (x + 3) = ▢ − x _(Bild: Streckenbild: Rest, x (weggenommen), 3 (weggenommen), zusammen 12)_ Lösung: a = **9**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Elif hat 15 Euro. / Sie kauft ein Heft für x Euro und einen Stift für 4 Euro. / Ergänze den Term für den Rest. / 15 − (x + 4) = ▢ − x _(Bild: Streckenbild: Rest, x (weggenommen), 4 (weggenommen), zusammen 15)_ Lösung: a = **11**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse erst die Klammer auf. Fasse dann gleichartige Glieder zusammen. *Beispiel:* 7x − (2x + 6) = 7x − 2x − 6 = 5x − 6. *Lösungsschritt:* Bei einem Plus vor der Klammer bleiben die Zeichen. Bei einem Minus dreht sich jedes Zeichen um. Fasse danach zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen. / 2x + (2x + 4) _(Bild: Streckenbild: x, x, x, x, 4)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 4**. Typische Fehler: 8x (term-ungleichartig), 2x + 4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen. / 5x − (2x + 7) _(Bild: Streckenbild: Rest, 2x (weggenommen), 7 (weggenommen), zusammen 5x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x − 7**. Typische Fehler: 3x + 7 (minusklammer-halb), 7x + 7 (sub-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen. / 6x − (4x − 9) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x + 9**. Typische Fehler: 2x − 9 (minusklammer-halb), 10x − 9 (sub-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen. / 4x + 7 − (2x + 2) = 4x + 7 − 2x − ▢ = ▢x + ▢ Lösung: a = **2**, b = **2**, c = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena hat 30 Euro. / Sie kauft x Hefte zu je 3 Euro und ein Buch für 5 Euro. / Gib den Rest in Euro als Term an. / Schreibe den Term ohne Klammer. _(Bild: Streckenbild: Rest, 3x (weggenommen), 5 (weggenommen), zusammen 30)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **25 − 3x**. Typische Fehler: 35 − 3x (minusklammer-halb), 25 + 3x (sub-addiert), 22x (term-ungleichartig).
+- `06` AFB III · _Argumentieren_ · Jonas rechnet: 7x − (5x + 3) = 2x + 3. / Beurteile die Rechnung. _(Bild: Streckenbild: Rest, 5x (weggenommen), 3 (weggenommen), zusammen 7x)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 12x + 3.
+  - ☑ Stimmt nicht. / Richtig ist 2x − 3.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse erst alle Klammern auf (Minusklammer: Zeichenwechsel). Fasse dann gleichartige Glieder zusammen. *Lösungsschritt:* Schreibe nach dem Auflösen alle Glieder mit Vorzeichen in eine Zeile. Sortiere sie dann nach Variablen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse zusammen: 3a + (2b − a) − (6b − 7) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a − 4b + 7**. Typische Fehler: 2a − 4b − 7 (minusklammer-halb), 2a + 8b + 7 (sub-addiert), 4a − 4b + 7 (add-subtrahiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse zusammen: −(2x − 3) + (6x − 6) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x − 3**. Typische Fehler: 4x − 9 (minusklammer-halb), 8x − 3 (vorzeichen-vergessen), 4x + 3 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen: 4,5x − (1,5x − 0,5) + 6 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 6,5**. Typische Fehler: 3x + 5,5 (minusklammer-halb), 6x + 6,5 (sub-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammer auf und fasse zusammen: 3a − (−5a + 6b) − b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8a − 7b**. Typische Fehler: −2a − 7b (minus-minus-uebersehen), 8a + 5b (minusklammer-halb), 8a − 6b (variable-als-gegenstand).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse die Klammern auf und fasse zusammen: (5x − 4y) − (3x − 9y) + (x − y). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 4y**. Typische Fehler: 3x − 14y (minusklammer-halb), 9x + 4y (sub-addiert), 2x + 5y (variable-als-gegenstand).
+- `06` AFB III · _Argumentieren_ · Mia rechnet: 5a − (2a − 2b) − b = 3a − 3b. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist 7a + b.
+  - ☐ Stimmt nicht. Richtig ist 3a + 2b.
+  - ☑ Stimmt nicht. Richtig ist 3a + b.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse verschachtelte Klammern von innen nach außen auf. Bei jedem Minus vor einer Klammer wechseln alle Vorzeichen in dieser Klammer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse zusammen: 8x − (3x − (5 − x)) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 5**. Typische Fehler: 6x − 5 (minusklammer-halb), 6x + 5 (minusklammer-halb), 10x + 5 (sub-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse zusammen: 1⁄2a − (3⁄2a − 6) + (4a − 4) _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3a + 2**. Typische Fehler: 3a − 10 (minusklammer-halb), 6a + 2 (sub-addiert), 3a − 2 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Klammern auf und fasse zusammen: x² − (4x − 3x²) − (x² − x) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x² − 3x**. Typische Fehler: −3x² − 5x (minusklammer-halb), 3x² − 5x (minusklammer-halb), 5x² − 3x (sub-addiert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den Term in der Klammer: 8x − (▢) = 6x + 4 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x − 4**. Typische Fehler: 2x + 4 (minusklammer-halb), 14x + 4 (sub-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse die Klammern von innen nach außen auf und fasse zusammen: 6a − (2b − (4a − (b − a))). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **11a − 3b**. Typische Fehler: 9a − b (minusklammer-halb), a − 3b (minusklammer-halb), 11a − b (minusklammer-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 3x − (x − 3) gleichwertig sind.
+  - ☐ 4x − 3
+  - ☑ 2x + 3
+  - ☐ 2x − 3
+  - ☑ 3x − x + 3
+  - ☐ 3x − x − 3
+  - ☑ 3 − (−2x)
+
+## 7.3.5-D1: Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.
+
+Grundlage, die F übt: Am Rechteckbild eine Zahl mal eine Summe in zwei Malaufgaben zerlegen, mit Lücken
+
+Baut auf: 7.3.3-P1 (Ich kann Produkte mit Variablen vereinfachen.), 7.1.8-T2 (Ich kann ausmultiplizieren und ausklammern und damit Rechenausdrücke vereinfachen.), 5.4.7-V1 (Ich kann ausmultiplizieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zahl vor der Klammer wird mit jedem Teil in der Klammer malgenommen. *Beispiel:* 2 · (x + 4) ist 2 · x + 8. Beide Teile des Rechtecks zählen. *Lösungsschritt:* Schau ins Bild: Das Rechteck hat zwei Teile. Rechne für jeden Teil Höhe mal Breite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 3 · (x + 3) = 3 · x + ▢ _(Bild: Rechteck: Höhe 3, Breiten x und 3, Flächen 3 · x und gesucht)_ Lösung: a = **9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 5 · (x + 4) = ▢ · x + ▢ _(Bild: Rechteck: Höhe 5, Breiten x und 4)_ Lösung: a = **5**, b = **20**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / 4 · (x + 3) _(Bild: Rechteck: Höhe 4, Breiten x und 3)_
+  - ☐ 4 · x + 7
+  - ☑ 4 · x + 12
+  - ☐ 4 · x + 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 2 · (x + 9) = x + 9 + x + 9 = ▢ · x + ▢ _(Bild: Streckenbild: x, 9; x, 9)_ Lösung: a = **2**, b = **18**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Heft kostet x Euro. / Ein Stift kostet 2 Euro. / Paul kauft 3 Hefte und 3 Stifte. / Ergänze den Term für den Preis. / 3 · (x + 2) = ▢ · x + ▢ _(Bild: Streckenbild: x, 2; x, 2; x, 2)_ Lösung: a = **3**, b = **6**
+- `06` AFB I · _Argumentieren_ · Noah rechnet: 4 · (x + 3) = 4 · x + 3. / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 4, Breiten x und 3)_
+  - ☐ Stimmt nicht. / Richtig ist 12 · x.
+  - ☑ Stimmt nicht. / Richtig ist 4 · x + 12.
+  - ☐ Stimmt.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ausmultiplizieren: Nimm den Faktor vor der Klammer mit jedem Glied in der Klammer mal. *Beispiel:* 3 · (x + 5) = 3x + 15. *Lösungsschritt:* Zeichne von dem Faktor einen Bogen zu jedem Glied in der Klammer. Rechne jeden Bogen als Malaufgabe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 3 · (x + 7) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 21**. Typische Fehler: 3x + 7 (verteilung-halb), 3x + 10 (1x1-addiert), 24x (term-ungleichartig).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 6 · (4x + 4) = ▢x + ▢ _(Bild: Rechteck: Höhe 6, Breiten 4x und 4)_ Lösung: a = **24**, b = **24**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 5 · (5x − 5) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **25x − 25**. Typische Fehler: 25x − 5 (verteilung-halb), 25x + 25 (sub-addiert), 10x − 10 (1x1-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 5) · 6 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x + 30**. Typische Fehler: x + 30 (verteilung-halb), 6x + 5 (verteilung-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck besteht aus zwei Teilen. / Gib den Flächeninhalt des ganzen Rechtecks an. / Schreibe den Term ohne Klammer. _(Bild: Rechteck: Höhe 2, Breiten x und 4)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x + 8**. Typische Fehler: 2x + 4 (verteilung-halb), 2x + 12 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Mia rechnet: 8 · (x + 7) = 8x + 7. / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 8, Breiten x und 7)_
+  - ☐ Stimmt nicht. / Richtig ist 64x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 8x + 56.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Distributivgesetz: Der Faktor wird mit jedem Glied in der Klammer multipliziert. Bestimme bei jedem Produkt zuerst das Vorzeichen. *Lösungsschritt:* Schreibe jedes Teilprodukt einzeln auf: Faktor mal erstes Glied, Faktor mal zweites Glied.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: −2 · (5a − 5) _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−10a + 10**. Typische Fehler: −10a − 10 (minus-mal-minus), −10a − 5 (verteilung-halb), 10a − 10 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: 2a · (3b + 4) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6ab + 8a**. Typische Fehler: 6ab + 4 (verteilung-halb), 6ab + 8 (sach-schritt-vergessen), 5ab + 6a (1x1-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: x · (x + 5) _(Bild: Rechteck: Höhe x, Breiten x und 5)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 5x**. Typische Fehler: 2x + 5x (quadrat-verdoppelt), x² + 5 (verteilung-halb), 5x² (term-ungleichartig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Umformung 5 · (x + 4) = 5 · x + 5 · 4 nutzt ein Rechengesetz. Nenne das Gesetz.
+  - ☐ Kommutativgesetz (Vertauschungsgesetz)
+  - ☐ Punkt vor Strich
+  - ☐ Regel für Minusklammern
+  - ☑ Distributivgesetz (Verteilungsgesetz)
+- `05` AFB II · _Argumentieren_ · Ida rechnet: −6 · (5a − 6) = −30a − 36. Beurteile die Umformung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist −30a − 6.
+  - ☐ Stimmt nicht. Richtig ist 30a + 36.
+  - ☑ Stimmt nicht. Richtig ist −30a + 36.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere Schritt für Schritt aus: −4x · (3x − 2y + 3). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−12x² + 8xy − 12x**. Typische Fehler: −12x² − 8xy + 12x (minus-mal-minus), −12x² − 2y + 3 (verteilung-halb), −12x + 8xy − 12x (quadrat-verdoppelt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mal ein Halb heißt: jedes Glied halbieren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: 1⁄2 · (8a − 6b) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4a − 3b**. Typische Fehler: 4a − 6b (verteilung-halb), 16a − 12b (begriffe-verwechselt), 4a + 3b (sub-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: −x · (5x − 5y + 1) _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−5x² + 5xy − x**. Typische Fehler: −5x² − 5xy − x (minus-mal-minus), −5x² + 5xy − 1 (verteilung-halb), −5x² − 5y + 1 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (a − 4b) · (−4a) _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4a² + 16ab**. Typische Fehler: −4a² − 16ab (minus-mal-minus), −4a² − 4b (verteilung-halb), −8a + 16ab (quadrat-verdoppelt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Faktor: ▢ · (2x − 3) = 4x² − 6x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x**. Typische Fehler: 2 (variable-als-gegenstand), 2x² (quadrat-verdoppelt), 4x (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere Schritt für Schritt aus: 3ab · (3a − b + 4). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9a²b − 3ab² + 12ab**. Typische Fehler: 9a²b − b + 4 (verteilung-halb), 9a²b − 3ab + 12ab (quadrat-verdoppelt), 9a²b + 3ab² + 12ab (sub-addiert).
+- `06` AFB III · _Argumentieren_ · Begründe am Bild, warum x · (x + 3) = x² + 3x gilt. _(Bild: Rechteck: Höhe x, Breiten x und 3)_
+  - ☐ Die Teile haben die Flächeninhalte 2x und 3x.
+  - ☑ Das ganze Rechteck hat den Flächeninhalt x · (x + 3). Die beiden Teile haben die Flächeninhalte x² und 3x.
+  - ☐ Das ganze Rechteck hat den Flächeninhalt x · (x + 3). Die beiden Teile haben die Flächeninhalte x² und 3.
+  - ☐ Für x = 1 haben beide Terme den Wert 4. Das genügt als Begründung.
+  - ☐ Das Rechteck hat den Umfang x² + 3x.
+
+## 7.3.5-D2: Ich kann ausmultiplizieren und zusammenfassen und prüfen, ob zwei Terme gleichwertig sind.
+
+Grundlage, die F übt: Am Rechteckbild ausmultiplizieren und die Zahlen danach zusammenzählen, mit Lücken
+
+Baut auf: 7.3.5-D1 (Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.), 7.3.4-K2 (Ich kann Klammern auflösen und den Term danach zusammenfassen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe erst ohne Klammer. Fasse dann zusammen: die Stücke mit x für sich, die Zahlen für sich. *Beispiel:* 2 · (x + 1) + x ist 2 · x + 2 + x. Das ist 3 · x + 2. *Lösungsschritt:* Zähle im Bild alle Stücke mit x. Rechne dann alle Zahlen zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 2 · (x + 5) + x = 2 · x + 10 + x = ▢ · x + ▢ _(Bild: Streckenbild: x, 5, x, 5, x)_ Lösung: a = **3**, b = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 3 · (x + 3) + 9 = 3 · x + ▢ + 9 = 3 · x + ▢ _(Bild: Streckenbild: x, 3, x, 3, x, 3, 9)_ Lösung: a = **9**, b = **18**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 2 · (x + 3) + 3 · x _(Bild: Streckenbild: x, 3, x, 3, x, x, x)_
+  - ☐ 11 · x
+  - ☑ 5 · x + 6
+  - ☐ 5 · x + 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne beide Terme für x = 4 aus. / 4 · (4 + 4) = ▢ / 4 · 4 + 16 = ▢ _(Bild: Rechteck: Höhe 4, Breiten x und 4)_ Lösung: a = **32**, b = **32**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und fasse zusammen. / 2 · (x + 3) + 2 · (x + 5) / = 2 · x + 6 + 2 · x + 10 = ▢ · x + ▢ _(Bild: Streckenbild: A: x, 3, x, 3; B: x, 5, x, 5)_ Lösung: a = **4**, b = **16**
+- `06` AFB I · _Argumentieren_ · Ben rechnet: 2 · (x + 2) + x = 3 · x + 2. / Beurteile die Rechnung. _(Bild: Streckenbild: x, 2, x, 2, x)_
+  - ☑ Stimmt nicht. / Richtig ist 3 · x + 4.
+  - ☐ Stimmt nicht. / Richtig ist 7 · x.
+  - ☐ Stimmt.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere erst aus. Fasse dann gleichartige Glieder zusammen. *Beispiel:* 2 · (x + 5) + 3x = 2x + 10 + 3x = 5x + 10. *Lösungsschritt:* Nimm den Faktor mit jedem Glied in der Klammer mal. Fasse danach die Glieder mit x zusammen und die Zahlen zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / 2 · (x + 2) + 6x _(Bild: Rechteck: Höhe 2, Breiten x und 2)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8x + 4**. Typische Fehler: 8x + 2 (verteilung-halb), 12x (term-ungleichartig).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / 2 · (2x + 1) + 4 · (x + 4) = 4x + 2 + ▢x + ▢ = ▢x + ▢ Lösung: a = **4**, b = **16**, c = **8**, d = **18**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / 5 · (3x + 2) − 12x _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 10**. Typische Fehler: 3x + 2 (verteilung-halb), 27x + 10 (sub-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle den Term mit demselben Wert. / 5 · (x + 6) + 6 _(Bild: Rechteck: Höhe 5, Breiten x und 6)_
+  - ☐ 41x
+  - ☐ 5x + 12
+  - ☑ 5x + 36
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne beide Terme für x = 4 aus. / 5 · (4 + 3) = ▢ / 5 · 4 + 3 = ▢ / Die Werte sind verschieden. / Der zweite Term ist falsch ausmultipliziert. _(Bild: Rechteck: Höhe 5, Breiten x und 3)_ Lösung: a = **35**, b = **23**
+- `06` AFB III · _Argumentieren_ · Ben rechnet: 3 · (2x + 2) + x = 7x + 2. / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 3, Breiten 2x und 2)_
+  - ☑ Stimmt nicht. / Richtig ist 7x + 6.
+  - ☐ Stimmt nicht. / Richtig ist 6x + 6.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen. *Lösungsschritt:* Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: 2 · (4a − 4) − 2 · (a − 2) _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6a − 4**. Typische Fehler: 6a − 12 (minus-mal-minus), 6a − 10 (verteilung-halb), 10a − 4 (sub-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: −3 · (x − 4y) + 3 · (3x − y) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x + 9y**. Typische Fehler: 6x − 15y (minus-mal-minus), 12x + 9y (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: x · (x + 6) − 2x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 4x**. Typische Fehler: x² + 8x (sub-addiert), 6x (quadrat-verdoppelt), x² + 6 − 2x (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle den Term, der zu 4 · (3x − 3) − 4x gleichwertig ist.
+  - ☐ 8x + 12
+  - ☑ 8x − 12
+  - ☐ 16x − 12
+  - ☐ 8x − 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: 0,5 · (12a + 2) − 1,5a _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4,5a + 1**. Typische Fehler: 4,5a + 2 (verteilung-halb), 7,5a + 1 (sub-addiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere aus und fasse zusammen: 6 · (2a − 2b) − 2 · (a − 7b) + 2a. Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **12a + 2b**. Typische Fehler: 12a − 26b (minus-mal-minus), 16a + 2b (sub-addiert), 12a − 5b (verteilung-halb).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ausklammern ist die Umkehrung des Ausmultiplizierens: Suche den größten Faktor, der in beiden Gliedern steckt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere den größten gemeinsamen Faktor aus: 6a + 10 _(Term eintippen, Tasten a; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **2 · (3a + 5)**. Typische Fehler: 2 · (3a + 10) (verteilung-halb), 2 · (6a + 10) (sach-schritt-vergessen), 6 · (a + 5) (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere so weit wie möglich aus: 15x² − 9x _(Term eintippen, Tasten x ²; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x · (5x − 3)**. Typische Fehler: 3x · (5x − 9) (verteilung-halb), 3x · (5x² − 3) (quadrat-verdoppelt), 3x · (5 − 3) (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: 4 · (2x − 1) − 2 · (x − 2) − (x + 4) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x − 4**. Typische Fehler: 5x − 12 (minus-mal-minus), 5x + 4 (minusklammer-halb), 7x − 4 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 18x − 54 gleichwertig sind.
+  - ☐ −18 · (x + 3)
+  - ☑ 6 · (3x − 9)
+  - ☐ 18 · (x − 4)
+  - ☑ 18 · (x − 3)
+  - ☐ 18 · (x − 54)
+  - ☑ 9 · (2x − 6)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere aus und fasse zusammen: 4x · (3x − 5) − 2 · (x² − 2x + 1). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10x² − 16x − 2**. Typische Fehler: 10x² − 24x − 2 (minus-mal-minus), 10x² − 16x + 2 (minus-mal-minus), 14x² − 16x − 2 (sub-addiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah behauptet: „Die Terme 2 · (x + 3) und 2x + 6 sind gleichwertig.“ Wähle die beste Begründung.
+  - ☑ Die Behauptung stimmt: Ausmultiplizieren ergibt 2 · x + 2 · 3, also 2x + 6.
+  - ☐ Die Behauptung stimmt: Für x = 1 haben beide Terme den Wert 8. Ein Beispiel genügt als Beweis.
+  - ☐ Die Behauptung stimmt nicht: Richtig ist 2x + 3.
+  - ☐ Die Behauptung stimmt nicht: Ein Term mit Klammer und ein Term ohne Klammer sind nie gleichwertig.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -2950,14 +3737,16 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
 | `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
 | `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
+| `term-ungleichartig` | Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x). | Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x. | Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen. |
+| `minusklammer-halb` | Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer. | Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +. | Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um. |
+| `einsetzen-ohne-klammer` | Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen. | Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts. | Du setzt eine negative Zahl jetzt mit Klammer ein. |
+| `quadrat-verdoppelt` | Verwechselt x · x = x² mit x + x = 2x. | Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x². | Du unterscheidest jetzt x + x = 2x und x · x = x². |
+| `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
+| `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
+| `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.3.1-L1 Ich kann erläutern, was Terme und Variablen sind. Baut auf: nur Grundschulstoff
-- 7.3.2-L1 Ich kann Terme aufstellen und vereinfachen. Baut auf: nur Grundschulstoff
-- 7.3.3-L1 Ich kann Terme multiplizieren und dividieren. Baut auf: nur Grundschulstoff
-- 7.3.4-L1 Ich kann Klammern in Termen unter Beachtung des Zeichenwechsels auflösen. Baut auf: nur Grundschulstoff
-- 7.3.5-L1 Ich kann Terme unter Verwendung des Distributivgesetzes ausmultiplizieren. Baut auf: nur Grundschulstoff
 - 7.4.1-L1 Ich kann Gleichungen durch Probieren lösen. Baut auf: nur Grundschulstoff
 - 7.4.2-L1 Ich kann Gleichungen durch Äquivalenzumformungen lösen. Baut auf: nur Grundschulstoff
 - 7.4.3-L1 Ich kann Gleichungen mit Klammern durch Äquivalenzumformungen lösen. Baut auf: nur Grundschulstoff

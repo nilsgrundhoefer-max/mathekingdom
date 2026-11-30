@@ -1407,6 +1407,41 @@
    "beschreibung": "Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis.",
    "hinweis": "Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4.",
    "kind": "Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis."
+  },
+  "term-ungleichartig": {
+   "beschreibung": "Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x).",
+   "hinweis": "Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x.",
+   "kind": "Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen."
+  },
+  "minusklammer-halb": {
+   "beschreibung": "Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer.",
+   "hinweis": "Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +.",
+   "kind": "Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um."
+  },
+  "einsetzen-ohne-klammer": {
+   "beschreibung": "Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen.",
+   "hinweis": "Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts.",
+   "kind": "Du setzt eine negative Zahl jetzt mit Klammer ein."
+  },
+  "quadrat-verdoppelt": {
+   "beschreibung": "Verwechselt x · x = x² mit x + x = 2x.",
+   "hinweis": "Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x².",
+   "kind": "Du unterscheidest jetzt x + x = 2x und x · x = x²."
+  },
+  "term-aneinandergereiht": {
+   "beschreibung": "Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34).",
+   "hinweis": "Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x.",
+   "kind": "Du weißt jetzt: 3x heißt 3 mal x."
+  },
+  "variable-als-gegenstand": {
+   "beschreibung": "Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl.",
+   "hinweis": "Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding.",
+   "kind": "Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding."
+  },
+  "term-nicht-fertig": {
+   "beschreibung": "Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist.",
+   "hinweis": "Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.",
+   "kind": "Du schreibst einen Term jetzt so kurz wie möglich."
   }
  },
  "kompetenzen": {

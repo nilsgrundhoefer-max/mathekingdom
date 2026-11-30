@@ -26,6 +26,11 @@ import { konstruieren } from './aufgaben/7-2-4-konstruieren.mjs';
 import { satzDesThales, tangenten } from './aufgaben/7-2-5-thales.mjs';
 import { hoehen } from './aufgaben/7-2-6-hoehen.mjs';
 import { ortslinien, umkreis, inkreis } from './aufgaben/7-2-7-ortslinien.mjs';
+import { termUndWert } from './aufgaben/7-3-1-term-wert.mjs';
+import { zusammenfassen } from './aufgaben/7-3-2-zusammenfassen.mjs';
+import { produkte } from './aufgaben/7-3-3-produkte.mjs';
+import { klammern } from './aufgaben/7-3-4-klammern.mjs';
+import { ausmultiplizieren } from './aufgaben/7-3-5-ausmultiplizieren.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -52,6 +57,12 @@ const ERZEUGER = [
   [72772772, ortslinien],
   [72972973, umkreis],
   [72972974, inkreis],
+  // Kapitel 3 (ADR 0061)
+  [73173173, termUndWert],
+  [73273273, zusammenfassen],
+  [73373373, produkte],
+  [73473473, klammern],
+  [73573573, ausmultiplizieren],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).
