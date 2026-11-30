@@ -1442,6 +1442,41 @@
    "beschreibung": "Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist.",
    "hinweis": "Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.",
    "kind": "Du schreibst einen Term jetzt so kurz wie möglich."
+  },
+  "gl-eine-seite": {
+   "beschreibung": "Formt nur eine Seite der Gleichung um.",
+   "hinweis": "Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen.",
+   "kind": "Du rechnest jetzt auf beiden Seiten dasselbe."
+  },
+  "gl-gegenoperation": {
+   "beschreibung": "Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :).",
+   "hinweis": "Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten.",
+   "kind": "Du machst jetzt das Gegenteil von dem, was am x steht."
+  },
+  "gl-teilen-statt": {
+   "beschreibung": "Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12).",
+   "hinweis": "3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3.",
+   "kind": "Du teilst jetzt durch die Zahl vor dem x."
+  },
+  "probe-umgeformt": {
+   "beschreibung": "Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung.",
+   "hinweis": "Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen.",
+   "kind": "Du machst die Probe jetzt immer mit der ersten Gleichung."
+  },
+  "gl-x-falsch-festgelegt": {
+   "beschreibung": "Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf.",
+   "hinweis": "Schreib zuerst auf: x steht für … Was ist in der Frage gesucht?",
+   "kind": "Du schreibst jetzt zuerst auf, wofür x steht."
+  },
+  "gl-keine-loesung-null": {
+   "beschreibung": "Verwechselt „keine Lösung“ mit der Lösung x = 0.",
+   "hinweis": "x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung.",
+   "kind": "Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes."
+  },
+  "gl-seitenwert-statt-x": {
+   "beschreibung": "Gibt den Wert einer Seite der Gleichung statt der Lösung für x an.",
+   "hinweis": "Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe.",
+   "kind": "Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite."
   }
  },
  "kompetenzen": {

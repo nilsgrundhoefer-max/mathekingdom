@@ -5,6 +5,7 @@ import { pruefeGitter } from './geo.js';
 import { pruefeStreifenFaerben, pruefeDatensatz } from './daten.js';
 import { pruefeWinkel } from './winkel.js';
 import { pruefeTerm } from './term.js';
+import { pruefeGleichung } from './gleichung.js';
 import { pruefeGroesse } from './groessen.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseDezimal, pruefePeriode } from './bruch.js';
 
@@ -229,6 +230,8 @@ function pruefeRoh(aufgabe, eingabe) {
     case 'periode': return pruefePeriode(aufgabe, eingabe);
     // Klasse 7, Kapitel 3 (ADR 0061): ein frei getippter Term.
     case 'term': return pruefeTerm(aufgabe, eingabe);
+    // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette, Lösung, Probe, Antwortsatz.
+    case 'gleichung': return pruefeGleichung(aufgabe, eingabe);
     default: throw new Error(`Unbekanntes Aufgabenformat: ${aufgabe.format}`);
   }
 }
@@ -1125,6 +1128,8 @@ export function heftWert(aufgabe) {
     if (!heftZahl(t.loesung)) return null; // Kapitel 6: Der letzte Teil ist eine Auswahl (Antwortsatz).
     return { wert: t.loesung, einheit: t.einheit ?? null, fehler: (t.typischeFehler ?? []).map((f) => f.wert) };
   }
+  // Klasse 7, Kapitel 4 (ADR 0062): die Lösung der Gleichung, wenn sie eine ganze Zahl oder eine Dezimalzahl ist.
+  if (aufgabe.format === 'gleichung') return heftZahl(aufgabe.loesung) && { wert: aufgabe.loesung, einheit: null, fehler: (aufgabe.typischeFehler ?? []).map((f) => f.wert).filter((w) => heftZahl(w)) };
   return null;
 }
 // Version 0.65: Der Hinweis ohne erkannte Fehlvorstellung passt zur Art der Aufgabe. „Rechne noch einmal nach“ steht nur noch dort, wo gerechnet wird.

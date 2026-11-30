@@ -8,6 +8,24 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.74 vom 30.11.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Gleichungen“ mit 192 Aufgaben. Du probierst, formst um, löst Gleichungen mit Klammern und beantwortest Fragen mit Gleichungen.
+- Eine Waage zeigt dir die Gleichung: Säckchen mit x und Gewichte mit Zahlen. Nimmst du auf beiden Seiten dasselbe weg, bleibt sie im Gleichgewicht.
+- Du schreibst die Gleichung Zeile für Zeile um und hinter jede Zeile die Umformung, zum Beispiel „| − 4“. Auf G wählst du die Umformung aus einer Liste.
+- Stimmt eine Zeile, fehlt aber die Umformung dahinter, steht dort „Fast richtig“. Das kostet dich keinen Versuch.
+- Bei manchen Aufgaben machst du die Probe, legst fest, wofür x steht, oder wählst den passenden Antwortsatz.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 4 „Gleichungen“ (ADR 0062): 4.1 Gleichungen durch Probieren lösen, 4.2 durch Umformen lösen, 4.3 Gleichungen mit Klammern, 4.4 Mit Gleichungen Fragen beantworten. Jeder Meilenstein hat 2 Lernziele mit je 24 Aufgaben, 6 je Niveau.
+- Neues Aufgabenformat „Gleichung“ mit bis zu fünf Teilen: x festlegen, Gleichung aufstellen, Umformungskette oder Lösung, Probe, Antwortsatz. Jede Zeile der Kette wird gegen die Zeile davor geprüft; Zusammenfassen und Seitentausch sind erlaubt.
+- Staffelung: Auf F keine Kette, immer mit Waage oder Tabelle und Malpunkt. Auf G wählt das Kind die Umformung, ab M schreibt es sie selbst. Negative Lösungen, Brüche und Minusklammern kommen ab M, Gleichungen ohne Lösung oder mit jeder Zahl als Lösung nur auf E.
+- Neue Fehlvorstellungen in der Auswertung: nur eine Seite umgeformt, falsche Gegenrechnung, Zahl vor dem x abgezogen statt geteilt, Probe mit umgeformter Gleichung, x falsch festgelegt, „keine Lösung“ mit x = 0 verwechselt, Wert einer Seite statt x angegeben.
+- In 4.2 bis 4.4 ist auf M und E je eine von sechs Aufgaben eine Heftaufgabe mit Heftband.
+
 ## 0.73 vom 30.11.2026
 
 ### Schüler

@@ -1,0 +1,33 @@
+# Klasse 7, Kapitel 4 „Gleichungen“
+
+Klasse 7 bekommt ihr viertes Kapitel nach dem Jahresplan (Schnittpunkt 7): vier Meilensteine mit je zwei Lernzielen, zusammen 192 Aufgaben. Grundlage ist eine Fragerunde mit Nils am 30.11.2026 (Fragen 1 bis 12), beantwortet mit „alle wie empfohlen“ als Freigabe zum Bau. Kleinere Entscheidungen beim Bau stehen unten. Quelle für die Niveaustufen ist die Niveauübersicht Klasse 7 (Leitidee Zahl – Variable – Operation, 3.2.1 (7), (9), (11), (23), (30), dazu die prozessbezogene Kompetenz Modellieren 2.3).
+
+**Lernziele.** 4.1 P1 durch Einsetzen prüfen, ob eine Zahl eine Gleichung löst, P2 durch Probieren lösen, auch mit einer Tabelle. 4.2 U1 durch Umformen lösen, wenn die Variable auf einer Seite steht, U2 die Variable auf beiden Seiten, mit Probe. 4.3 K1 eine Zahl vor der Klammer, K2 Plus- und Minusklammern und zusammenfassen. 4.4 S1 Zahlenrätsel und Figuren, S2 Sachsituationen mit Antwortsatz. Jedes Lernziel hat 24 Aufgaben, 6 je Niveau. Es gibt keine Abstecher und keine Pflicht-ab-Marke.
+
+**Format „gleichung“.** Neu ist ein Aufgabenformat mit bis zu fünf Teilen (`src/schueler/gleichung.js`): „x steht für …“ (Auswahl), eine Seite der Gleichung aufstellen (Term-Eingabe aus ADR 0061), die Umformungskette oder nur „x = …“, die Probe und der Antwortsatz (Auswahl). Jeder Teil wird für sich geprüft; die Rückmeldung nennt den ersten falschen Teil. Verworfen wurde, nur die Lösung abzufragen: Dann sieht die Lehrkraft nicht, ob das Kind umformen kann oder nur probiert hat.
+
+**Umformungskette.** Das Kind schreibt Zeile für Zeile die neue Gleichung und hinter einen Strich die Umformung („| − 4“, „| : 3“). Das Dashboard prüft jede Zeile gegen die Zeile davor: Die neue Gleichung muss aus der alten mit genau dieser Umformung folgen, wobei Zusammenfassen und Seitentausch erlaubt sind. Eine Zeile ohne Umformung dahinter ist erlaubt, wenn sie nur zusammenfasst. Am Ende steht „x = Zahl“. Verworfen wurde, nur die Lösungsmenge jeder Zeile zu vergleichen: Dann ginge jede Zeile mit der richtigen Lösung durch, auch ohne Rechenweg. Eine Zeile mit der richtigen Lösungsmenge, deren Umformung fehlt oder nicht passt, ist **fast richtig** und kostet keinen Versuch, ebenso eine Kette, die noch nicht bei „x = …“ angekommen ist. Höchstens acht Zeilen.
+
+**Staffel der Kette.** F: keine Kette, nur Einsetzen, Probieren, Lücken und „x = …“ an der Waage. G: das Kind wählt die Umformung aus einer Liste (`schritte`), die Zeilen schreibt es selbst. M und E: das Kind schreibt die Umformung selbst. Etwa jede dritte Kette ab G hat eine Probe.
+
+**Probe.** Ein eigener Teil: Das Kind setzt die Lösung in die linke und die rechte Seite der **Ausgangsgleichung** ein und tippt beide Werte. Wer die Probe in einer umgeformten Zeile macht, bekommt die Fehlvorstellung „Probe mit umgeformter Gleichung“.
+
+**Gleichungswaage.** Ein neues Bild (`src/schueler/gleichungbilder.js`): links und rechts Säckchen mit x und Gewichte mit Zahlen, auch Päckchen (3 · (x + 2) als drei Päckchen mit je einem Säckchen und einem Gewicht) und durchgestrichene Stücke für „auf beiden Seiten wegnehmen“. Säckchen sind gleich groß gezeichnet, wie schwer x ist, verrät das Bild nicht. Die Waage trägt nur positive Zahlen; sie steht auf F und G in 4.1 bis 4.3. Verworfen wurde eine Waage für negative Zahlen (Luftballons): ein zweites Zeichensystem, das ab M nicht mehr gebraucht wird.
+
+**Staffel.** F: Malpunkt („3 · x“), Zahlen bis 20 im Auftrag, jede Aufgabe mit Waage oder Tabelle, ganze Lösungen. G: „3x“, keine negativen Zahlen und keine Dezimalzahlen. M: negative Lösungen, Brüche und Dezimalzahlen als Lösung, Minusklammern, Gleichungen aufstellen. E: Begründen, Fehlersuche, Gleichungen ohne Lösung oder mit jeder Zahl als Lösung, Rätsel und Sachaufgaben in mehreren Schritten. „Lösungsmenge“ und „L = {…}“ kommen nicht vor; die Lösung heißt „x = 5“, sonst „keine Zahl“ oder „jede Zahl“.
+
+**Sachaufgaben.** Ab M legt das Kind zuerst fest, wofür x steht, stellt eine Seite der Gleichung auf, löst und wählt den Antwortsatz. Der richtige Antwortsatz nennt die Lösung oder eine Zahl, die aus ihr folgt (die Länge, wenn x die Breite ist). Kontexte aus dem Alltag: Alter, Preise, Taschengeld, Handytarif, Zahlenrätsel, Umfang und Winkel an Figuren.
+
+**Heftaufgaben.** In 4.2 bis 4.4 auf M und E je eine von sechs Aufgaben (12 Aufgaben). Sie beginnen mit „Im Heft:“, das Kind schreibt die Kette ins Heft und tippt nur x. Bei Rätseln und Sachaufgaben verrät der Text die Gleichung nicht.
+
+**Fehlvorstellungen.** Neu im Katalog: nur eine Seite umgeformt, falsche Gegenrechnung, die Zahl vor dem x abgezogen statt geteilt, Probe mit umgeformter Gleichung, Variable falsch festgelegt, „keine Lösung“ mit x = 0 verwechselt, Wert einer Seite statt x angegeben. Aus früheren Kapiteln kommen die Vorzeichenfehler, Minusklammer nur halb aufgelöst, Distributivgesetz nur auf das erste Glied angewendet, Umfang nur halb gerechnet.
+
+**Beim Bau entschieden.** Die Lernziele heißen P1/P2, U1/U2, K1/K2, S1/S2; „E1“ wäre mit dem Niveau E verwechselbar. U2 zeigt auf F und G an der Waage, dass auf beiden Seiten gleich viele Säckchen weggenommen werden. K2 hat auf F und G keine Minusklammer; sie kommt ab M. „Nimm“ zählt als Operator („Nimm auf beiden Seiten 4 weg.“). S1 und S2 gehören zur Kompetenz Modellieren. Die Version 0.52 (Kapitel 1 rückwirkend) bleibt getrennt offen.
+
+**Prüfung.** Das Dashboard und der Prüfer rechnen auf zwei Wegen: Das Dashboard liest beide Seiten als Polynome mit Brüchen, `tools/pruefe-gleichungen.mjs` setzt Zahlen ein und rechnet mit Brüchen aus großen ganzen Zahlen. Der Prüfer liest die Gleichung aus der Waage, prüft, dass die Lösung stimmt, dass jeder typische Fehler falsch ist, dass auf G alle nötigen Umformungen in der Liste stehen und dass der richtige Antwortsatz zur Lösung passt. `tests/gleichung-muster.mjs` löst jede Gleichung Zeile für Zeile wie ein Kind; `tests/browser-klasse-7-gleichungen.mjs` löst damit alle 192 Aufgaben im Browser bei 420 Pixel Breite. `tools/pruefe-layout.mjs` prüft bei 690 und 560 Pixel, dass jedes Stück auf seiner Schale liegt und die Kette nicht hinausragt.
+
+**Voraussetzungen.** P1 baut auf dem Termwert (7.3.1-V2), U1 auf dem Rechnen mit rationalen Zahlen (7.1.7-D2), U2 auf dem Zusammenfassen (7.3.2-A1), K1 auf dem Ausmultiplizieren (7.3.5-D1), K2 auf dem Auflösen von Klammern (7.3.4-K2), S1 auf dem Aufstellen von Termen (7.3.1-V1, 7.3.2-A2).
+
+**Glossar.** Neu: „Gleichungswaage“, „Umformungskette“, „Probe“ und „Antwortsatz“.
+
+**Bildungsplan.** Leitidee Zahl – Variable – Operation: 4.1 3.2.1 (9), (23), 4.2 und 4.3 3.2.1 (11), (23), Lösbarkeit 3.2.1 (30) nur auf E, 4.4 3.2.1 (7), (23) mit Modellieren 2.3 (5), (11).

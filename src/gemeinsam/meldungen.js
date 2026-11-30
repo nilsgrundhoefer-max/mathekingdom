@@ -9,6 +9,7 @@ import { gitterLoesung } from '../schueler/geo.js';
 import { loesungGroesse } from '../schueler/groessen.js';
 import { faerbenLoesung, bruchLoesung } from '../schueler/bruch.js';
 import { streifenFaerbenLoesung } from '../schueler/daten.js';
+import { gleichungLoesung } from '../schueler/gleichung.js';
 
 export const STATUS_DATEI = 'aufgabenmeldungen.json';
 export const ARTEN = { loesung: 'Lösung falsch', unloesbar: 'nicht lösbar', unklar: 'unklar formuliert', bild: 'Bild falsch' };
@@ -71,6 +72,7 @@ export function loesungVon(a) {
     case 'streifenfaerben': return streifenFaerbenLoesung(a);
     case 'periode': return String(a.loesung);
     case 'term': return `${a.form === 'frei' ? 'zum Beispiel ' : ''}${a.loesung}`;
+    case 'gleichung': return gleichungLoesung(a);
     default: return '';
   }
 }

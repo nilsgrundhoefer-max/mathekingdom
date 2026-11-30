@@ -10920,6 +10920,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
 | `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
 | `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
+| `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
+| `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
+| `probe-umgeformt` | Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung. | Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen. | Du machst die Probe jetzt immer mit der ersten Gleichung. |
+| `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
+| `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
+| `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

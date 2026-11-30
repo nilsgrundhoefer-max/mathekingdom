@@ -432,6 +432,22 @@ _Avoid_: Flächenmodell, Malkreuz
 Ein quadratisches Beet mit einem Rand aus Platten. Die Zahl der Platten lässt sich auf mehrere Arten zählen; daraus entstehen verschiedene, gleichwertige Terme.
 _Avoid_: Fliesenmuster
 
+**Gleichungswaage**:
+Ein Bild einer Waage im Gleichgewicht für Klasse 7 Kapitel 4: links und rechts Säckchen mit x und Gewichte mit Zahlen, auch Päckchen für eine Zahl vor der Klammer. Säckchen sind gleich groß, wie schwer x ist, verrät das Bild nicht. Was auf beiden Seiten weggenommen wird, ist durchgestrichen. Nur positive Zahlen, nur auf F und G.
+_Avoid_: Balkenwaage, Waagemodell
+
+**Umformungskette**:
+Der Rechenweg einer Gleichung in Zeilen: jede Zeile eine Gleichung, dahinter nach einem Strich die **Umformung** (| − 4, | : 3), am Ende „x = Zahl“. Jede Zeile muss aus der Zeile davor mit genau dieser Umformung folgen; zusammenfassen und die Seiten tauschen ist erlaubt. Eine richtige Zeile mit fehlender oder unpassender Umformung ist **fast richtig**. Auf F gibt es keine Umformungskette, auf G wählt der Schüler die Umformung aus einer Liste.
+_Avoid_: Lösungsweg (allgemein), Äquivalenzkette
+
+**Probe**:
+Der Teil einer Gleichungsaufgabe, in dem der Schüler die Lösung in die linke und die rechte Seite der **Ausgangsgleichung** einsetzt und beide Werte angibt. Die Probe in einer umgeformten Zeile zählt nicht.
+_Avoid_: Kontrolle, Gegenprobe
+
+**Antwortsatz**:
+Ein Satz, der die Frage einer Sachaufgabe beantwortet. Er nennt die Lösung oder eine Zahl, die aus ihr folgt, mit ihrer Bedeutung und Einheit. In Klasse 7 Kapitel 4 wählt der Schüler ihn aus mehreren Sätzen.
+_Avoid_: Ergebnissatz
+
 **Vorzeichenknopf**:
 Der Knopf „±“ neben jedem Zahlenfeld und jeder Brucheingabe der Aufgaben aus Klasse 6 Kapitel 9 und Klasse 7 Kapitel 1 (Rationale Zahlen) und ihren Abstechern, auch wenn sie später als Brücke kommen. In allen anderen Aufgaben tippt der Schüler das Minus selbst. Er setzt das Minus vor die Zahl und nimmt es wieder weg. Getippt zählen Bindestrich, Minuszeichen und Halbgeviertstrich gleich.
 _Avoid_: Minus-Taste, Plusminus-Feld

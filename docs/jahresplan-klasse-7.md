@@ -61,12 +61,14 @@ Gebaut in Version 0.73 (ADR 0061): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niv
 
 ## Kapitel 4: Gleichungen
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 4.1 | Gleichungen durch Probieren lösen |  | Ich kann Gleichungen durch Probieren lösen. |
-| 4.2 | Gleichungen durch Umformen lösen |  | Ich kann Gleichungen durch Äquivalenzumformungen lösen. |
-| 4.3 | Gleichungen mit Klammern |  | Ich kann Gleichungen mit Klammern durch Äquivalenzumformungen lösen. |
-| 4.4 | Mit Gleichungen Fragen beantworten |  | Ich kann Sachsituationen mithilfe von Gleichungen lösen. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 4.1 | Gleichungen durch Probieren lösen |  | Ich kann durch Einsetzen prüfen, ob eine Zahl eine Gleichung löst.<br>Ich kann Gleichungen durch Probieren lösen, auch mit einer Tabelle. | 3.2.1 (9), (23), systematisches Probieren |
+| 4.2 | Gleichungen durch Umformen lösen |  | Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.<br>Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen. | 3.2.1 (23), Lösbarkeit 3.2.1 (30) nur E |
+| 4.3 | Gleichungen mit Klammern |  | Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.<br>Ich kann Gleichungen mit Plus- und Minusklammern lösen und dabei zusammenfassen. | 3.2.1 (11), (23), Lösbarkeit 3.2.1 (30) nur E |
+| 4.4 | Mit Gleichungen Fragen beantworten |  | Ich kann zu Zahlenrätseln und Figuren Gleichungen aufstellen und lösen.<br>Ich kann Sachsituationen mit Gleichungen lösen und die Lösung in einem Antwortsatz deuten. | 3.2.1 (7), (23), 2.3 (5), (11) |
+
+Gebaut in Version 0.74 (ADR 0062): 8 Lernziele, zusammen 192 Aufgaben, 6 je Niveau und Lernziel. Neues Format „Gleichung“ mit Umformungskette, Probe und Antwortsatz und das Bild „Gleichungswaage“. Auf F keine Kette, auf G wählt das Kind die Umformung aus einer Liste, ab M schreibt es sie selbst. Heftaufgaben in 4.2 bis 4.4 auf M und E.
 
 ## Kapitel 5: Vierecke
 

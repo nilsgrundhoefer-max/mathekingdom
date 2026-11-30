@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1128 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1320 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1128).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1320).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -3450,6 +3450,688 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ausklammern ist die Umkehrung des Aus
   - ☐ Die Behauptung stimmt nicht: Richtig ist 2x + 3.
   - ☐ Die Behauptung stimmt nicht: Ein Term mit Klammer und ein Term ohne Klammer sind nie gleichwertig.
 
+## 7.4.1-P1: Ich kann durch Einsetzen prüfen, ob eine Zahl eine Gleichung löst.
+
+Grundlage, die F übt: An der Waage eine Zahl für x einsetzen und prüfen, ob beide Seiten gleich schwer sind
+
+Baut auf: 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x ein. Rechne dann beide Seiten aus. *Beispiel:* 2 · x + 1 = 7 mit x = 3: links 2 · 3 + 1 = 7, rechts 7. *Lösungsschritt:* Rechne zuerst mal, dann plus. Vergleiche dann links und rechts.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Setze x = 1 in die Gleichung ein. / 4 · x + 1 = 5 / Linke Seite: 4 · 1 + 1 = ▢ / Rechte Seite: ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 1. Rechts: Gewicht 5.)_ Lösung: a = **5**, b = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / x + 9 = 17 / Wähle die Zahl für x. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 9. Rechts: Gewicht 17.)_
+  - ☐ 26
+  - ☐ 17
+  - ☑ 8
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · 4 · x = 12 / Setze 2 für x ein. / Kreuze die passende Antwort an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x. Rechts: Gewicht 12.)_
+  - ☐ Ja. / Links und rechts stehen Zahlen.
+  - ☑ Nein. / Die Seiten sind verschieden.
+  - ☐ Ja. / Beide Seiten sind gleich.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Setze x = 2 auf beiden Seiten ein. / 3 · x + 4 = x + 8 / Linke Seite: ▢ / Rechte Seite: ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 4. Rechts: Säckchen x, Gewicht 8.)_ Lösung: a = **10**, b = **10**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 1. Rechts: Gewicht 10.)_
+  - ☐ x + 1 = 10
+  - ☑ 3 · x + 1 = 10
+  - ☐ 3 · x = 10
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · x + 7 = 13 / Emre sagt: Die Lösung ist 13. / Prüfe mit der Waage. / Kreuze die passende Antwort an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 7. Rechts: Gewicht 13.)_
+  - ☑ Nein. / Die Seiten sind verschieden.
+  - ☐ Ja. / 13 steht auf der rechten Seite.
+  - ☐ Ja. / Beide Seiten sind gleich.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x ein. Rechne beide Seiten aus. Sind sie gleich, löst die Zahl die Gleichung. *Beispiel:* 3x + 2 = 14 mit x = 4: links 3 · 4 + 2 = 14, rechts 14. Die Zahl 4 ist eine Lösung. *Lösungsschritt:* 3x bedeutet 3 · x. Rechne Punkt vor Strich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Setze x = 6 ein. / 5x + 3 = x + 27 / Linke Seite: ▢ / Rechte Seite: ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 3. Rechts: Säckchen x, Gewicht 27.)_ Lösung: a = **33**, b = **33**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 5x − 44 = 1 / Setze 9 für x ein. / Kreuze die passende Antwort an.
+  - ☐ Nein. / Die Seiten sind verschieden.
+  - ☑ Ja. / Beide Seiten sind gleich.
+  - ☐ Nein. x muss so groß sein wie die rechte Seite.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen mit der Lösung 5 an.
+  - ☐ x + 15 = 15
+  - ☐ 4x + 2 = 23
+  - ☑ 4x + 2 = 22
+  - ☐ 3x = 8
+  - ☑ 3x − 5 = 10
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3x + 4 = 10 / Wähle die Lösung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 4. Rechts: Gewicht 10.)_
+  - ☐ 10
+  - ☑ 2
+  - ☐ 6
+- `05` AFB II · _Argumentieren_ · Ben setzt x = 6 in 5x + 6 = 36 ein. / Er rechnet: 56 + 6 = 62. / Er sagt: 6 ist keine Lösung. / Beurteile die Aussage. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 6. Rechts: Gewicht 36.)_
+  - ☐ Stimmt. / 62 ist nicht 36.
+  - ☐ Stimmt. / 6 ist kleiner als 36.
+  - ☑ Stimmt nicht. / 5x heißt 5 · x. / Es gilt 5 · 6 + 6 = 36.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. / Dann ist 5 die Lösung. / 3x + ▢ = 21 Lösung: a = **6**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche. *Lösungsschritt:* Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Setze x = −1 in die Gleichung ein. / 3x − 8 = −3x + 2 / Linke Seite: ▢ / Rechte Seite: ▢ Lösung: a = **−11**, b = **5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 3x + 9 = 31,5 / Prüfe, ob x = 8 die Gleichung löst.
+  - ☑ Nein. Die Seiten sind verschieden.
+  - ☐ Ja. Links kommt eine Dezimalzahl heraus.
+  - ☐ Ja. Beide Seiten sind gleich.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen mit der Lösung −1 an.
+  - ☑ 2x − 6 = x − 7
+  - ☐ x + 9 = −10
+  - ☐ 2x − 6 = 4
+  - ☑ 5x + 9 = 4
+  - ☐ 5x + 9 = 14
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl so, dass x = −2 die Lösung ist. / 5x + ▢ = 11 Lösung: a = **21**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x − 1) = x + 8 / Prüfe, ob x = 5 die Gleichung löst.
+  - ☑ Nein. Die Seiten sind verschieden.
+  - ☐ Ja. Die Klammer darf man weglassen.
+  - ☐ Ja. Beide Seiten sind gleich.
+- `06` AFB III · _Argumentieren_ · Lina löst 5x + 3 = x + 15. / Sie rechnet: 5x + 3 = x + 15 | − 3 / Sie schreibt: 5x = x + 16 | − x / Sie schreibt: 4x = 16 | : 4 / Sie erhält x = 4. / Probe von Lina: 4 · 4 = 16. Sie sagt: Die Lösung stimmt. / Beurteile die Probe.
+  - ☐ Stimmt. 4 · 4 = 16.
+  - ☐ Stimmt. Am Ende steht x = 4.
+  - ☐ Stimmt nicht. 4 · 4 ist nicht 16.
+  - ☑ Stimmt nicht. Die Probe gehört in die Ausgangsgleichung: 5 · 4 + 3 = 23, aber 4 + 15 = 19.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze ein und rechne beide Seiten getrennt aus. Negative Zahlen und Brüche setzt du in Klammern ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl so, dass x = −1 die Lösung ist. / ▢ − 4x = 2x + 9 Lösung: a = **3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 5x + 4 = 3x + 9 / Wähle die Lösung. / Prüfe deine Wahl durch Einsetzen.
+  - ☐ 6,5
+  - ☐ 5
+  - ☐ −2,5
+  - ☑ 2,5
+  - ☐ 0,4
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen mit der Lösung −5,5 an.
+  - ☐ 2x − 3 = −8
+  - ☑ 4 · (x + 5) = −2
+  - ☐ 4 · (x + 5) = −17
+  - ☐ 2x + 3 = 14
+  - ☑ 2x + 3 = −8
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Untersuche die Gleichung 5 · (x + 4) = 5x + 16. / Wähle die passende Aussage.
+  - ☐ x = −4
+  - ☑ Keine Zahl löst die Gleichung.
+  - ☐ x = 0
+  - ☐ Jede Zahl löst die Gleichung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Setze x = −1,5 in die Gleichung ein. / 2,4x + 4 = 6 − 0,8x / Linke Seite: ▢ / Rechte Seite: ▢ Lösung: a = **0,4**, b = **7,2**
+- `06` AFB III · _Argumentieren_ · Lina prüft, ob x = −1 die Gleichung 3 · (x − 6) = −21 löst. / Sie rechnet: 3 · (−1) − 6 = −9. / Sie sagt: −1 ist keine Lösung. / Beurteile die Aussage.
+  - ☐ Stimmt. −9 ist nicht −21.
+  - ☐ Stimmt. Eine negative Zahl kann keine Lösung sein.
+  - ☑ Stimmt nicht. Die Klammer gilt für beide Glieder: 3 · (−1 − 6) = −21.
+  - ☐ Stimmt nicht. 3 · (−1) − 6 ist 9.
+
+## 7.4.1-P2: Ich kann Gleichungen durch Probieren lösen, auch mit einer Tabelle.
+
+Grundlage, die F übt: Für x der Reihe nach kleine Zahlen einsetzen, bis beide Seiten gleich sind, mit Tabelle
+
+Baut auf: 7.4.1-P1 (Ich kann durch Einsetzen prüfen, ob eine Zahl eine Gleichung löst.), 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahlen nacheinander für x ein. Schreibe auf, was links und rechts herauskommt. *Beispiel:* 2 · x + 1 mit x = 3: 2 · 3 + 1 = 7. *Lösungsschritt:* Die Lösung ist die Zahl, bei der beide Zeilen gleich sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen 1 bis 5 für x aus. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|---|
+  | **3 · x + 2** | 5 | **8** | 11 | **14** | 17 |
+  | **11** | 11 | 11 | 11 | 11 | 11 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt beide Seiten der Gleichung. / 2 · x + 2 = x + 6 / Lies ab: Für x = ▢ sind beide Seiten gleich. _(Tabelle: x | 1 | 2 | 3 | 4 | 5 / 2 · x + 2 | 4 | 6 | 8 | 10 | 12 / x + 6 | 7 | 8 | 9 | 10 | 11)_ Lösung: a = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 4 · x + 1 = 9 / Finde x durch Probieren. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 1. Rechts: Gewicht 9.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2**. Typische Fehler: 9 (gl-seitenwert-statt-x), 8 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen 1 bis 6 für x aus. / Ergänze die Tabelle. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x. Rechts: Säckchen x, Gewicht 4.)_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|---|---|
+  | **2 · x** | 2 | 4 | **6** | 8 | **10** | 12 |
+  | **x + 4** | 5 | **6** | 7 | 8 | 9 | **10** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen 1 bis 6 für x aus. / Ergänze die Tabelle. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x. Rechts: Säckchen x, Gewicht 14.)_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|---|---|
+  | **3 · x** | **3** | 6 | **9** | 12 | **15** | 18 |
+  | **x + 14** | 15 | **16** | 17 | **18** | 19 | **20** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · x + 5 = 11 / Probiere die Zahlen 2, 3 und 4 aus. / Wähle die Lösung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 5. Rechts: Gewicht 11.)_
+  - ☑ 3
+  - ☐ 2
+  - ☐ 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Probiere systematisch: Setze x = 1, 2, 3 … ein. Vergleiche jedes Mal die linke und die rechte Seite. *Beispiel:* 2x + 3 = 11: x = 3 ergibt 9, x = 4 ergibt 11. Die Lösung ist 4. *Lösungsschritt:* Wird die linke Seite zu groß, war die Zahl zu groß. Nimm dann eine kleinere Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen aus der Tabelle. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|
+  | **3x − 3** | **6** | 9 | **12** | 15 |
+  | **x + 7** | 10 | **11** | 12 | **13** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt beide Seiten der Gleichung. / 4x + 3 = x + 18 / Lies die Lösung ab: x = ▢ _(Tabelle: x | 3 | 4 | 5 | 6 | 7 / 4x + 3 | 15 | 19 | 23 | 27 | 31 / x + 18 | 21 | 22 | 23 | 24 | 25)_ Lösung: a = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 7x + 20 = 76 / Löse die Gleichung durch Probieren. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 8**. Typische Fehler: 56 (sach-schritt-vergessen), 76 (gl-seitenwert-statt-x).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3x + 5 = 23 / Wähle die Lösung durch Probieren. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Gewicht 23.)_
+  - ☐ 5
+  - ☐ 7
+  - ☑ 6
+- `05` AFB II · _Probleme lösen_ · 2x + 1 = 8 / Die Lösung ist keine ganze Zahl. / Probiere mit x = 3 und x = 4. / Wähle den passenden Bereich.
+  - ☑ Zwischen 3 und 4
+  - ☐ Zwischen 2 und 3
+  - ☐ Zwischen 4 und 5
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. / Dann ist 8 die Lösung. / 2x + ▢ = 4x + 2 Lösung: a = **18**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Probiere systematisch und auch mit negativen Zahlen. Wird der Unterschied der Seiten kleiner, bist du auf dem richtigen Weg. *Lösungsschritt:* Liegt die Lösung zwischen zwei ganzen Zahlen, probiere die Zahl mit „,5“ dazwischen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen aus der Tabelle. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −6 | −5 | −4 | −3 | −2 |
+  |---|---|---|---|---|---|
+  | **3x + 2** | **−16** | −13 | **−10** | −7 | **−4** |
+  | **x − 6** | −12 | **−11** | −10 | **−9** | −8 |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt beide Seiten der Gleichung. / 4x − 1 = 2x + 4 / Lies die Lösung ab: x = ▢ _(Tabelle: x | 1,5 | 2 | 2,5 | 3 | 3,5 / 4x − 1 | 5 | 7 | 9 | 11 | 13 / 2x + 4 | 7 | 8 | 9 | 10 | 11)_ Lösung: a = **2,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 4x + 4 = x − 8 / Löse die Gleichung durch Probieren. / Denke auch an negative Zahlen. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −4**. Typische Fehler: 4 (vorzeichen-vergessen), −2,4 (gl-eine-seite).
+- `04` AFB I · _Probleme lösen_ · 2x + 5 = 0 / Probiere ganze Zahlen aus. / Wähle den Bereich, in dem die Lösung liegt.
+  - ☐ Zwischen 2 und 3
+  - ☑ Zwischen −3 und −2
+  - ☐ Zwischen −4 und −3
+  - ☐ Zwischen −2 und −1
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen aus der Tabelle. / Ergänze die Tabelle. / Die Lösung steht in der Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1,5 | 2 | 2,5 | 3 |
+  |---|---|---|---|---|
+  | **4x + 1** | 7 | **9** | **11** | 13 |
+  | **2x + 6** | **9** | 10 | 11 | **12** |
+
+- `06` AFB III · _Argumentieren_ · 2x + 7 = 16 / Mara probiert x = 4 und x = 5. / Sie sagt: Die Gleichung hat keine Lösung. / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Die Lösung ist 9.
+  - ☑ Stimmt nicht. Die Lösung 4,5 liegt zwischen 4 und 5.
+  - ☐ Stimmt. Ganze Zahlen passen nicht.
+  - ☐ Stimmt. Eine Lösung muss eine ganze Zahl sein.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Probieren ist nur dann schnell, wenn die Lösung eine einfache Zahl ist. Grenze die Lösung erst mit ganzen Zahlen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen aus der Tabelle. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −2,5 | −2 | −1,5 | −1 | −0,5 |
+  |---|---|---|---|---|---|
+  | **5x + 5** | **−7,5** | −5 | **−2,5** | 0 | **2,5** |
+  | **x − 1** | −3,5 | **−3** | **−2,5** | **−2** | −1,5 |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 7x + 9 = 13 / Löse die Gleichung. / Gib die Lösung als Bruch an. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4⁄7**. Typische Fehler: 1,75 (div-vertauscht), 4 (sach-schritt-vergessen), 22⁄7 (gl-gegenoperation).
+- `03` AFB II · _Probleme lösen_ · 5x + 8 = 19 / Die Tabelle zeigt die linke Seite für einige Zahlen. / Wähle den Bereich, in dem die Lösung liegt. _(Tabelle: x | 1 | 2 | 3 | 4 / 5x + 8 | 13 | 18 | 23 | 28)_
+  - ☐ Zwischen 1 und 2
+  - ☐ Zwischen −3 und −2
+  - ☑ Zwischen 2 und 3
+  - ☐ Zwischen 3 und 4
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Lena probiert x = 1, x = 2 und x = 3 in 3 · (x + 5) − 2x = x + 15. / Jedes Mal sind beide Seiten gleich. / Wähle die passende Aussage.
+  - ☐ x = 3
+  - ☐ x = 0
+  - ☑ Jede Zahl löst die Gleichung.
+  - ☐ Keine Zahl löst die Gleichung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Probiere die Zahlen aus der Tabelle. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −1,5 | −1 | −0,5 | 0 |
+  |---|---|---|---|---|
+  | **4x + 9** | **3** | **5** | **7** | **9** |
+  | **2x + 8** | **5** | 6 | **7** | 8 |
+
+- `06` AFB III · _Argumentieren_ · 3x + 4 = 5 / Begründe, warum Probieren hier schwer ist.
+  - ☐ Die Lösung ist eine negative Zahl.
+  - ☐ Bei Gleichungen mit plus geht Probieren nie.
+  - ☑ Die Lösung 1⁄3 ist keine ganze Zahl und keine abbrechende Dezimalzahl.
+  - ☐ Die Gleichung hat keine Lösung.
+
+## 7.4.2-U1: Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.
+
+Grundlage, die F übt: An der Waage auf beiden Seiten dieselben Gewichte wegnehmen, bis x allein liegt
+
+Baut auf: 7.4.1-P2 (Ich kann Gleichungen durch Probieren lösen, auch mit einer Tabelle.), 7.1.7-D2 (Ich kann rationale Zahlen dividieren und fehlende Zahlen in Mal- und Geteilt-Aufgaben finden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm auf beiden Seiten dasselbe weg. Dann bleibt die Waage im Gleichgewicht. *Beispiel:* x + 3 = 10: Nimm auf beiden Seiten 3 kg weg. Dann ist x = 7. *Lösungsschritt:* Rechne rechts minus das, was neben x liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · x + 8 = 10 / Nimm auf beiden Seiten 8 kg weg. / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 8 (weggenommen). Rechts: Gewicht 8 (weggenommen), Gewicht 2.)_ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · x = 6 / Teile beide Seiten durch 3. / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x. Rechts: Gewicht 6.)_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · x + 4 = 13 / Wähle, was du zuerst auf beiden Seiten wegnimmst. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 4. Rechts: Gewicht 13.)_
+  - ☐ 3 kg
+  - ☑ 4 kg
+  - ☐ 13 kg
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · x + 3 = 9 / Nimm auf beiden Seiten 3 kg weg: 3 · x = ▢ / Teile beide Seiten durch 3: x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 3. Rechts: Gewicht 9.)_ Lösung: a = **6**, b = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / Auf beiden Seiten sind schon 4 kg weggenommen. / Gib x an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 4 (weggenommen). Rechts: Gewicht 4 (weggenommen), Gewicht 6.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2**. Typische Fehler: 6 (sach-schritt-vergessen), 10 (gl-seitenwert-statt-x), 3 (gl-teilen-statt).
+- `06` AFB I · _Argumentieren_ · x + 6 = 13 / Elif nimmt nur links 6 kg weg. / Sie schreibt: x = 13. / Beurteile die Rechnung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 6. Rechts: Gewicht 13.)_
+  - ☑ Falsch. / Rechts müssen auch 6 kg weg.
+  - ☐ Falsch. / Links müssen 13 kg weg.
+  - ☐ Richtig. / Links liegt dann nur noch x.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt. *Beispiel:* 3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5. *Lösungsschritt:* Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3x + 9 = 21 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 9. Rechts: Gewicht 21.)_ _(Umformungskette mit Auswahl der Umformung (− 9, + 9, : 3, · 3, − 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 12 (sach-schritt-vergessen), 9 (gl-teilen-statt), 10 (gl-gegenoperation).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 5x − 1 = 19 / Löse die Gleichung durch Umformen. _(Umformungskette mit Auswahl der Umformung (+ 1, − 1, : 5, · 5, − 5); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 15 (gl-teilen-statt), 20 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 2 + 3x = 8 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Bild: Waage im Gleichgewicht. Links: Gewicht 2, Säckchen x, Säckchen x, Säckchen x. Rechts: Gewicht 8.)_ _(Umformungskette mit Auswahl der Umformung (− 2, + 2, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 2; Probe: beide Seiten 8**. Typische Fehler: 6 (sach-schritt-vergessen), 3 (gl-teilen-statt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Lücken. / 3x + 6 = 21 | − 6 / 3x = ▢ | : 3 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 6. Rechts: Gewicht 21.)_ Lösung: a = **15**, b = **5**
+- `05` AFB II · _Argumentieren_ · Finn rechnet: 3x = 18 | − 3 / Er schreibt: x = 15. / Beurteile die Umformung.
+  - ☐ Stimmt nicht. / Richtig ist x = 21.
+  - ☑ Stimmt nicht. / Richtig ist x = 6.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · 39 = 5x + 14 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Umformungskette mit Auswahl der Umformung (− 14, + 14, : 5, · 5); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 5; Probe: beide Seiten 39**. Typische Fehler: 25 (sach-schritt-vergessen), 20 (gl-teilen-statt), 39 (gl-seitenwert-statt-x).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mach Schritt für Schritt rückgängig, was am x steht: erst plus und minus, dann mal und geteilt. Schreibe die Umformung hinter jede Zeile. *Lösungsschritt:* Teilst du durch eine negative Zahl, ändert sich das Vorzeichen auf beiden Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 8x − 7 = −39 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten −39**. Typische Fehler: 4 (vorzeichen-vergessen), −5,75 (gl-gegenoperation), −40 (gl-teilen-statt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 17 − 2x = 1 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 8**. Typische Fehler: −8 (vorzeichen-vergessen), −9 (gl-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 0,5x + 2 = 7 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 10**. Typische Fehler: 2,5 (gl-gegenoperation), 4,5 (gl-teilen-statt), 5 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 8x + 6 = 20 / Löse die Gleichung. / Gib die Lösung als Bruch oder als Dezimalzahl an. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 1,75**. Typische Fehler: 4⁄7 (div-vertauscht), 6 (gl-teilen-statt), 3,25 (gl-gegenoperation).
+- `05` AFB II · _Argumentieren_ · Elif rechnet: −3x = −24 | : 3 / Sie schreibt: x = −8. / Beurteile die Umformung.
+  - ☑ Stimmt nicht. Richtig ist x = 8.
+  - ☐ Stimmt nicht. Richtig ist x = −72.
+  - ☐ Stimmt nicht. Richtig ist x = −21.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 11 + 5x = −24. / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −7**. Typische Fehler: 7 (vorzeichen-vergessen), −2,6 (gl-gegenoperation).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Forme so um, dass x allein steht. Kontrolliere am Ende mit der Probe in der Ausgangsgleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3x + 5 = 22 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 17⁄3**. Typische Fehler: 3⁄17 (div-vertauscht), 14 (gl-teilen-statt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 0,4x − 1,5 = −3,1 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten −3,1**. Typische Fehler: 4 (vorzeichen-vergessen), −11,5 (gl-gegenoperation).
+- `03` AFB II · _Argumentieren_ · Elif löst 2x + 4 = 10. / Sie rechnet: 2x + 4 = 10 | : 2 / Sie schreibt: x + 4 = 5 | − 4 / Erkläre den Fehler in der zweiten Zeile.
+  - ☐ Die Zeile ist richtig.
+  - ☑ Geteilt werden muss jedes Glied: 2x + 4 geteilt durch 2 ist x + 2.
+  - ☐ Zuerst muss man 2 subtrahieren.
+  - ☐ Die rechte Seite hätte gleich bleiben müssen.
+  - ☐ Durch 2 teilen ist bei einer Gleichung verboten.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Wähle die Gleichung, die keine Lösung hat.
+  - ☐ 3 · x = 0
+  - ☐ 3x = 27
+  - ☑ 0 · x = 3
+  - ☐ 0 · x = 0
+  - ☐ x + 3 = 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 4 − 3x = −24. / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 28⁄3**. Typische Fehler: −28⁄3 (vorzeichen-vergessen), −20⁄3 (gl-gegenoperation).
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 14 − 5x = −21 | − 14 / Sie schreibt: 5x = −35 | : 5 / Sie erhält x = −7. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist x = 7.
+  - ☐ Stimmt nicht. Richtig ist x = −30.
+  - ☐ Stimmt nicht. Richtig ist x = −1,4.
+
+## 7.4.2-U2: Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.
+
+Grundlage, die F übt: An der Waage auf beiden Seiten gleich viele Säckchen x wegnehmen
+
+Baut auf: 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.), 7.3.2-A1 (Ich kann gleichartige Glieder mit einer Variable zusammenfassen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm auf beiden Seiten gleich viele Säckchen x weg. Dann liegt x nur noch auf einer Seite. *Beispiel:* 3 · x + 2 = x + 8: Weg mit 1 Säckchen gibt 2 · x + 2 = 8. *Lösungsschritt:* Nimm so viele Säckchen weg, wie auf der leichteren Seite liegen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 5 · x + 5 = 2 · x + 11 / Nimm auf beiden Seiten 2 Säckchen x weg. / Dann bleibt: ▢ · x + 5 = 11 _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Säckchen x, Säckchen x, Gewicht 11.)_ Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · x + 2 = x + 8 / Auf beiden Seiten ist 1 Säckchen x weggenommen. / Gib x an: x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x (weggenommen), Gewicht 2. Rechts: Säckchen x (weggenommen), Gewicht 8.)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Säckchen x, Gewicht 11.)_
+  - ☐ 5 · x + 5 = 11
+  - ☑ 4 · x + 5 = x + 11
+  - ☐ 4 · x + 5 = 11
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · x + 3 = x + 11 / Nimm 1 Säckchen x weg: 2 · x + 3 = 11 / Nimm 3 kg weg: 2 · x = ▢ / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 3. Rechts: Säckchen x, Gewicht 11.)_ Lösung: a = **8**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3 · x + 2 = x + 10 / Gib x an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 2. Rechts: Säckchen x, Gewicht 10.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: 10 (gl-seitenwert-statt-x), 8 (sach-schritt-vergessen).
+- `06` AFB I · _Argumentieren_ · 4 · x + 5 = x + 20 / Finn nimmt links 1 Säckchen x weg. / Rechts nimmt er nichts weg. / Beurteile die Rechnung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Säckchen x, Gewicht 20.)_
+  - ☑ Falsch. / Rechts muss auch 1 Säckchen x weg.
+  - ☐ Richtig. / Rechts liegt nur 1 Säckchen.
+  - ☐ Richtig. / Man nimmt immer nur links etwas weg.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe zuerst alle x auf eine Seite. Ziehe dazu auf beiden Seiten das kleinere x-Glied ab. Löse dann wie gewohnt. *Beispiel:* 5x + 2 = 2x + 14 | − 2x, dann 3x + 2 = 14 | − 2, dann 3x = 12 | : 3, dann x = 4. *Lösungsschritt:* Wie bei der Waage: Nimm auf beiden Seiten gleich viele x weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 4x + 2 = 2x + 6 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 2. Rechts: Säckchen x, Säckchen x, Gewicht 6.)_ _(Umformungskette mit Auswahl der Umformung (− 2x, + 2x, − 2, + 2, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 2**. Typische Fehler: 1 (gl-eine-seite).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 9x − 5 = 2x + 16 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Umformungskette mit Auswahl der Umformung (− 2x, + 2x, + 5, − 5, : 7, · 7); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 3; Probe: beide Seiten 22**. Typische Fehler: 14 (gl-teilen-statt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Lücken. / 4x + 3 = x + 24 | − x / ▢x + 3 = 24 | − 3 / 3x = ▢ | : 3 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 3. Rechts: Säckchen x, Gewicht 24.)_ Lösung: a = **3**, b = **21**, c = **7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · x + 28 = 5x + 8 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 28. Rechts: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 8.)_ _(Umformungskette mit Auswahl der Umformung (− x, + x, − 8, + 8, : 4, · 4); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 5**. Typische Fehler: 16 (gl-teilen-statt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 5x + 5 = 2x + 26 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Säckchen x, Säckchen x, Gewicht 26.)_ _(Umformungskette mit Auswahl der Umformung (− 2x, + 2x, − 5, + 5, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 7; Probe: beide Seiten 40**. Typische Fehler: 21 (sach-schritt-vergessen), 18 (gl-teilen-statt).
+- `06` AFB III · _Argumentieren_ · Ben rechnet: 5x + 5 = x + 17 | − x / Er schreibt: 5x + 5 = 17 / Beurteile die Umformung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 4x + 5 = 17.
+  - ☐ Stimmt nicht. / Richtig ist 6x + 5 = 17.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sammle die x-Glieder auf einer Seite und die Zahlen auf der anderen. Schreibe jede Umformung hinter die Zeile. Mache am Ende die Probe in der Ausgangsgleichung. *Lösungsschritt:* Ziehe zuerst auf beiden Seiten ein x-Glied ab, dann eine Zahl. Teile zum Schluss durch die Zahl vor x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 8x + 6 = x − 43 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −7; Probe: beide Seiten −50**. Typische Fehler: 7 (vorzeichen-vergessen), −49⁄9 (gl-gegenoperation), −6,125 (gl-eine-seite).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 5 − 6x = x + 47 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −6**. Typische Fehler: 6 (vorzeichen-vergessen), 8,4 (gl-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 7x + 11 = x + 14 / Löse die Gleichung. / Gib die Lösung als Bruch oder als Dezimalzahl an. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 0,5**. Typische Fehler: 2 (div-vertauscht), 0,375 (gl-gegenoperation), −3 (gl-teilen-statt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · −6x + 12 = 2x − 44 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 7**. Typische Fehler: −7 (vorzeichen-vergessen), 14 (gl-gegenoperation).
+- `05` AFB II · _Argumentieren_ · Mia löst 5x + 7 = 4x + 10 und erhält x = 4. / Sie setzt in die vorletzte Zeile ein: 1 · 4 = 4. / Sie sagt: Die Probe stimmt. / Beurteile die Probe.
+  - ☐ Stimmt. Die Probe darf man in jeder Zeile machen.
+  - ☑ Stimmt nicht. In der Ausgangsgleichung ist links 27 und rechts 26.
+  - ☐ Stimmt nicht. Die Lösung ist 5.
+  - ☐ Stimmt. 1 · 4 = 4.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 4x + 10 = x − 2. / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −4**. Typische Fehler: 4 (vorzeichen-vergessen), −2,4 (gl-gegenoperation).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sammle x-Glieder auf einer Seite und Zahlen auf der anderen. Fällt x ganz weg, entscheidet die Zeile ohne x: Ist sie wahr, löst jede Zahl die Gleichung, sonst keine.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 1,5x + 2,5 = 0,5x − 1,5 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten −3,5**. Typische Fehler: 4 (vorzeichen-vergessen), −2 (gl-gegenoperation).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · −7x + 1 = 8x − 10 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 11⁄15**. Typische Fehler: −11⁄15 (vorzeichen-vergessen), 11 (gl-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ben löst 4x + 6 = x + 27. / Zeile 1: 4x + 6 = x + 27 | − x / Zeile 2: 5x + 6 = 27 | − 6 / Zeile 3: 5x = 21 | : 5 / Zeile 4: x = 4,2 / Finde die Zeile mit dem Fehler.
+  - ☑ Zeile 2
+  - ☐ Zeile 4
+  - ☐ Es gibt keinen Fehler.
+  - ☐ Zeile 3
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Untersuche die Gleichung 4x + 5 = 4x − 4. / Wähle die passende Aussage.
+  - ☐ x = 0
+  - ☐ x = −9
+  - ☐ Jede Zahl löst die Gleichung.
+  - ☑ Keine Zahl löst die Gleichung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 9x + 1 = 2x − 4. / Schreibe jede Umformung auf. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −5⁄7**. Typische Fehler: 5⁄7 (vorzeichen-vergessen), −5⁄11 (gl-gegenoperation).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung zu, welche Zahlen sie lösen. Lösung: 7x + 1 = x − 29 → x = −5, 6x + 1 = 6x → Keine Zahl, 6x + 1 = 5x + 1 + x → Jede Zahl
+
+## 7.4.3-K1: Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.
+
+Grundlage, die F übt: An der Waage gleiche Päckchen aufteilen: Ein Päckchen ist ein Teil vom Ganzen
+
+Baut auf: 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.), 7.3.5-D1 (Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Auf der Waage liegen gleiche Päckchen. Teile beide Seiten durch die Zahl der Päckchen. Dann bleibt ein Päckchen. *Beispiel:* 2 · (x + 3) = 14: Teile durch 2. Ein Päckchen ist x + 3 = 7. Dann ist x = 4. *Lösungsschritt:* Rechne rechts geteilt durch die Zahl der Päckchen. Nimm dann die Gewichte weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 1) = 15 / Teile beide Seiten durch 3: x + 1 = ▢ / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Gewicht 15.)_ Lösung: a = **5**, b = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 1) = 6 / Schreibe ohne Klammer: 3 · x + ▢ = 6 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Gewicht 6.)_ Lösung: a = **3**, b = **1**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 2 · (x + 2) = 12 / Wähle die Zahl für x. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 2. Rechts: Gewicht 12.)_
+  - ☐ 5
+  - ☑ 4
+  - ☐ 6
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3 · (x + 1) = 9 / Gib x an. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Gewicht 9.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2**. Typische Fehler: 3 (gl-seitenwert-statt-x), 8 (klammer-ignoriert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 4. Rechts: Gewicht 15.)_
+  - ☐ x + 4 = 15
+  - ☐ 3 · x + 4 = 15
+  - ☑ 3 · (x + 4) = 15
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · (x + 1) = 12 / Sara sagt: x = 11. / Prüfe mit der Waage. / Kreuze die passende Antwort an. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Gewicht 12.)_
+  - ☑ Nein. / Die Seiten sind verschieden.
+  - ☐ Ja. / 11 + 1 = 12.
+  - ☐ Ja. / Beide Seiten sind gleich.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus oder teile zuerst beide Seiten durch die Zahl vor der Klammer. Löse dann wie gewohnt. *Beispiel:* 3 · (x + 2) = 21: ausmultipliziert 3x + 6 = 21 | − 6, dann 3x = 15 | : 3, dann x = 5. *Lösungsschritt:* Beim Ausmultiplizieren nimmst du jedes Glied in der Klammer mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 6) = 30 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 6. Rechts: Gewicht 30.)_ _(Umformungskette mit Auswahl der Umformung (− 18, − 6, + 18, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 8 (verteilung-halb), 10 (gl-seitenwert-statt-x), 16 (gl-gegenoperation).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · (x + 3) + 5 = 21 / Löse die Gleichung durch Umformen. _(Umformungskette mit Auswahl der Umformung (− 11, + 11, − 5, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 5**. Typische Fehler: 8 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und löse. / 5 · (x + 5) = 50 / 5x + ▢ = 50 / 5x = ▢ / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 5 Päckchen mit je Säckchen x und Gewicht 5. Rechts: Gewicht 50.)_ Lösung: a = **25**, b = **25**, c = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 7) = 30 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 7. Rechts: Gewicht 30.)_ _(Umformungskette mit Auswahl der Umformung (− 21, + 21, − 7, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 3; Probe: beide Seiten 30**. Typische Fehler: 9 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 8) · 2 = 28 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Umformungskette mit Auswahl der Umformung (− 16, + 16, − 8, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 6; Probe: beide Seiten 28**. Typische Fehler: 10 (verteilung-halb), 12 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ali rechnet: 5 · (x + 5) = 40 / Er schreibt: 5x + 5 = 40 / Beurteile die Umformung.
+  - ☐ Stimmt nicht. / Richtig ist x + 25 = 40.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 5x + 25 = 40.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt. *Lösungsschritt:* Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · −5 · (x − 5) = 30 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −1; Probe: beide Seiten 30**. Typische Fehler: −11 (minus-mal-minus), −5 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x + 1) = 2 · (x − 2) / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −4**. Typische Fehler: 0 (minus-mal-minus), −1,5 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x − 3) + x = −10 / Löse die Gleichung. / Gib die Lösung als Bruch oder als Dezimalzahl an. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 0,4**. Typische Fehler: −1,4 (verteilung-halb), −4,4 (minus-mal-minus).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 4 · (3x − 1) = 5x + 31 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5**. Typische Fehler: −5 (vorzeichen-vergessen), 32⁄7 (verteilung-halb).
+- `05` AFB II · _Argumentieren_ · Ida rechnet: −3 · (x − 2) = 24 / Sie schreibt: −3x − 6 = 24 / Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist −3x − 2 = 24.
+  - ☐ Stimmt nicht. Richtig ist 3x − 6 = 24.
+  - ☑ Stimmt nicht. Richtig ist −3x + 6 = 24.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 2 · (x + 1) = x − 2. / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −4**. Typische Fehler: 4 (vorzeichen-vergessen), −3 (verteilung-halb).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer auf und sammle die x-Glieder auf einer Seite. Fällt x weg, entscheidet die Zeile ohne x über die Lösung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 2,5 · (x − 2) = 0,5x − 15 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −5; Probe: beide Seiten −17,5**. Typische Fehler: 5 (vorzeichen-vergessen), −6,5 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 3 · (2x − 9) + 35 = 3x / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −8⁄3**. Typische Fehler: −26⁄3 (verteilung-halb), 8⁄3 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Lena löst 4 · (x + 2) = 2x + 26. / Zeile 1: 4 · (x + 2) = 2x + 26 | ausmultiplizieren / Zeile 2: 4x + 2 = 2x + 26 | − 2x / Zeile 3: 2x + 2 = 26 | − 2 / Zeile 4: 2x = 24 / Finde die Zeile mit dem Fehler.
+  - ☑ Zeile 2
+  - ☐ Es gibt keinen Fehler.
+  - ☐ Zeile 4
+  - ☐ Zeile 3
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Untersuche die Gleichung 5 · (x + 3) = 5x + 20. / Wähle die passende Aussage.
+  - ☐ x = 17
+  - ☑ Keine Zahl löst die Gleichung.
+  - ☐ Jede Zahl löst die Gleichung.
+  - ☐ x = 0
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 6 · (x − 5) = x − 9. / Schreibe jede Umformung auf. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4,2**. Typische Fehler: −4,2 (vorzeichen-vergessen), −0,8 (verteilung-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die Zahl so, dass jede Zahl die Gleichung löst. / 9 · (x + 2) + 2x = 11x + ▢ Lösung: a = **18**
+
+## 7.4.3-K2: Ich kann Gleichungen mit Plus- und Minusklammern lösen und dabei zusammenfassen.
+
+Grundlage, die F übt: Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken
+
+Baut auf: 7.4.3-K1 (Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.), 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.), 7.3.4-K2 (Ich kann Klammern auflösen und den Term danach zusammenfassen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe zuerst ohne Klammer. Zähle dann alle Säckchen x zusammen und alle Gewichte zusammen. *Beispiel:* 2 · (x + 1) + x ist 2 · x + 2 + x. Das ist 3 · x + 2. *Lösungsschritt:* Nimm danach die Gewichte weg. Teile durch die Zahl der Säckchen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · (x + 3) + x = 9 / Schreibe ohne Klammer und fasse zusammen: ▢ · x + 6 = 9 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 3, Säckchen x. Rechts: Gewicht 9.)_ Lösung: a = **3**, b = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · x + (x + 6) = 8 / Fasse zusammen: ▢ · x + 6 = 8 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 6. Rechts: Gewicht 8.)_ Lösung: a = **2**, b = **1**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 2 · (x + 1) = x + 8 / Wähle die Zahl für x. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Säckchen x, Gewicht 8.)_
+  - ☑ 6
+  - ☐ 7
+  - ☐ 8
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 2 · (x + 1) + 2 = 10 / Gib x an. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 1, Gewicht 2. Rechts: Gewicht 10.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: 8 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 2, Säckchen x. Rechts: Gewicht 10.)_
+  - ☐ 2 · x + 2 + x = 10
+  - ☑ 2 · (x + 2) + x = 10
+  - ☐ 2 · (x + 2) = 10
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 3) = x + 17 / Schreibe ohne Klammer: 3 · x + ▢ = x + 17 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 3. Rechts: Säckchen x, Gewicht 17.)_ Lösung: a = **9**, b = **4**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Fasse dann auf jeder Seite zusammen. Löse danach wie gewohnt. *Beispiel:* 2 · (x + 4) + 3x = 28: 2x + 8 + 3x = 28, also 5x + 8 = 28 | − 8, dann 5x = 20 | : 5, dann x = 4. *Lösungsschritt:* Gleichartige Glieder kannst du zusammenfassen: die mit x und die Zahlen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 2 · (x + 1) + x = 11 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 1, Säckchen x. Rechts: Gewicht 11.)_ _(Umformungskette mit Auswahl der Umformung (− 2, + 2, − 1, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 3**.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 6 · (x + 6) = 4x + 44 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Umformungskette mit Auswahl der Umformung (− 4x, + 4x, − 36, + 36, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 4; Probe: beide Seiten 60**. Typische Fehler: 19 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Lücken. / 3 · (x + 6) + 3x = 48 / 3x + ▢ + 3x = 48 / ▢x + 18 = 48 / x = ▢ Lösung: a = **18**, b = **6**, c = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 4 · (x + 1) = x + 25 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: 4 Päckchen mit je Säckchen x und Gewicht 1. Rechts: Säckchen x, Gewicht 25.)_ _(Umformungskette mit Auswahl der Umformung (− x, + x, − 4, + 4, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 7**. Typische Fehler: 8 (verteilung-halb), 21 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x + 4) + 2 · (x + 5) = 68 / Löse die Gleichung durch Umformen. / Mache danach die Probe. _(Umformungskette mit Auswahl der Umformung (− 26, + 26, − 9, : 6, · 6); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 7; Probe: beide Seiten 68**.
+- `06` AFB III · _Argumentieren_ · Tom rechnet: 2 · (x + 4) + x = 35 / Er schreibt: 3x + 4 = 35 / Beurteile die Umformung. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 4, Säckchen x. Rechts: Gewicht 35.)_
+  - ☐ Stimmt nicht. / Richtig ist 11x = 35.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 3x + 8 = 35.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse. *Lösungsschritt:* 10 − (x + 3) = 10 − x − 3 = 7 − x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 13 − (x + 8) = 9 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten 9**. Typische Fehler: 12 (minusklammer-halb), 4 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 7x − (2x − 2) = −17 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −3,8**. Typische Fehler: −3 (minusklammer-halb), −19⁄9 (minusklammer).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x − 6) − (x + 1) = −13 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 4; Probe: beide Seiten −13**. Typische Fehler: 10⁄3 (minusklammer-halb), −2 (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · −(2x − 7) + 6 = 2x − 3 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: −4 (vorzeichen-vergessen), 0,5 (minusklammer-halb).
+- `05` AFB II · _Argumentieren_ · Ida rechnet: 25 − (x + 3) = 6 / Sie schreibt: 25 − x + 3 = 6 / Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist 25 + x − 3 = 6.
+  - ☑ Stimmt nicht. Richtig ist 25 − x − 3 = 6.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 25 + x + 3 = 6.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 7x − (x − 6) + 8 = −34. / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −8**. Typische Fehler: 8 (vorzeichen-vergessen), −6 (minusklammer-halb).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse alle Klammern auf, achte auf jedes Minus vor einer Klammer und fasse auf jeder Seite zusammen. Erst dann formst du um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 4 · (x − 1) − 3 · (x + 2) = 5x − 18 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 2**. Typische Fehler: 5 (minusklammer-halb), −2 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 0,5 · (x − 2) − (2x − 5) = 10 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten 10**. Typische Fehler: 4 (vorzeichen-vergessen), −10,667 (minusklammer-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Lena löst 16 − (x − 6) = x + 7. / Zeile 1: 16 − (x − 6) = x + 7 | Klammer auflösen / Zeile 2: 16 − x − 6 = x + 7 | + x / Zeile 3: 10 = 2x + 7 | − 7 / Zeile 4: 3 = 2x | : 2 / Finde die Zeile mit dem Fehler.
+  - ☐ Zeile 3
+  - ☑ Zeile 2
+  - ☐ Zeile 4
+  - ☐ Es gibt keinen Fehler.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Untersuche die Gleichung 6x − (5x − 8) = x + 8. / Wähle die passende Aussage.
+  - ☐ Keine Zahl löst die Gleichung.
+  - ☐ x = 0
+  - ☑ Jede Zahl löst die Gleichung.
+  - ☐ x = 8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 6x − 2 · (x + 4) = x − 48. / Schreibe jede Umformung auf. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −40⁄3**. Typische Fehler: 40⁄3 (vorzeichen-vergessen), −44⁄3 (verteilung-halb).
+- `06` AFB III · _Argumentieren_ · 10 − (x − 4) = 10 − x + 4 / Begründe, warum vor der 4 jetzt ein Plus steht.
+  - ☐ Man darf die Zeichen in der Klammer beliebig ändern.
+  - ☐ Das ist falsch: Es müsste minus bleiben.
+  - ☐ Das Plus kommt vom ersten Glied x in der Klammer.
+  - ☐ Beim Weglassen der Klammer wird immer alles plus.
+  - ☑ Ein Minus vor der Klammer zieht jedes Glied ab: Minus 4 abziehen heißt 4 addieren.
+
+## 7.4.4-S1: Ich kann zu Zahlenrätseln und Figuren Gleichungen aufstellen und lösen.
+
+Grundlage, die F übt: Zu einem Zahlenrätsel die passende Gleichung finden und mit der Waage lösen
+
+Baut auf: 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.), 7.3.1-V1 (Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.), 7.3.2-A2 (Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe das Rätsel Schritt für Schritt als Rechnung mit x. „Mal 3“ heißt 3 · x, „addiere 4“ heißt + 4. *Beispiel:* Ich nehme eine Zahl mal 2 und addiere 1. Ich erhalte 9: 2 · x + 1 = 9. *Lösungsschritt:* Die Zahl, die du erhältst, steht rechts vom Gleichheitszeichen.
+
+- `01` AFB I · _Modellieren_ · Ich denke mir eine Zahl x. / Ich nehme sie mal 3 und addiere 3. / Ich erhalte 12. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 3. Rechts: Gewicht 12.)_
+  - ☑ 3 · x + 3 = 12
+  - ☐ 3 · (x + 3) = 12
+  - ☐ x + 3 + 3 = 12
+- `02` AFB I · _Modellieren_ · Ich denke mir eine Zahl x. / Ich addiere 4 und erhalte 13. / Die Gleichung ist x + 4 = 13. / Gib die Zahl an: x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Gewicht 4. Rechts: Gewicht 13.)_ Lösung: a = **9**
+- `03` AFB I · _Modellieren_ · Ich denke mir eine Zahl x. / Ich nehme sie mal 4 und erhalte 16. / Gib die Zahl an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x. Rechts: Gewicht 16.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: 12 (gl-teilen-statt), 16 (gl-seitenwert-statt-x).
+- `04` AFB I · _Modellieren_ · Das Rechteck hat den Umfang 18 cm. / Die Gleichung ist 2 · x + 8 = 18. / Gib die Länge x an: x = ▢ cm _(Bild: Figur mit 4 Ecken, Seiten: x, 4, x, 4)_ Lösung: a = **5**
+- `05` AFB II · _Modellieren_ · Das Dreieck hat den Umfang 18 cm. / Zwei Seiten sind gleich lang. / Wähle die passende Gleichung. _(Bild: Figur mit 3 Ecken, Seiten: 6, x, x)_
+  - ☐ x + 6 = 18
+  - ☑ 2 · x + 6 = 18
+  - ☐ 2 · x = 18
+- `06` AFB I · _Modellieren_ · Ich denke mir eine Zahl x. / Ich verdopple sie und addiere 5. / Ich erhalte 9. / Nimm auf beiden Seiten 5 weg: 2 · x = ▢ / x = ▢ _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 5. Rechts: Gewicht 9.)_ Lösung: a = **4**, b = **2**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Übersetze das Rätsel Wort für Wort: „das Dreifache“ heißt 3x, „vermindert um 4“ heißt − 4, „ergibt“ heißt =. *Beispiel:* Das Doppelte einer Zahl plus 5 ergibt 17: 2x + 5 = 17. *Lösungsschritt:* Steht „Summe“ oder „Ergebnis“ vor dem Malnehmen, brauchst du eine Klammer.
+
+- `01` AFB I · _Modellieren_ · Das Doppelte einer Zahl vermindert um 1 ergibt 11. / Wähle die passende Gleichung.
+  - ☐ 1 − 2x = 11
+  - ☑ 2x − 1 = 11
+  - ☐ 2 · (x − 1) = 11
+- `02` AFB I · _Modellieren_ · Ich denke mir eine Zahl x. / Ich nehme sie mal 2 und addiere 2. / Ich erhalte 8. / Die Gleichung ist 2x + 2 = 8. / Löse sie durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 2. Rechts: Gewicht 8.)_ _(Umformungskette mit Auswahl der Umformung (− 2, + 2, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 3**. Typische Fehler: 6 (sach-schritt-vergessen), 4 (gl-teilen-statt).
+- `03` AFB II · _Modellieren_ · Das Rechteck ist doppelt so lang wie breit. / Der Umfang ist 36 cm. / Die Gleichung ist x + 2x + x + 2x = 36. / Fasse zusammen: ▢x = 36 / x = ▢ _(Bild: Figur mit 4 Ecken, Seiten: x, 2x, x, 2x)_ Lösung: a = **6**, b = **6**
+- `04` AFB I · _Modellieren_ · Die Seiten des Dreiecks sind x, x + 2 und x + 4 lang. / Der Umfang ist 18 cm. / Die Gleichung ist x + (x + 2) + (x + 4) = 18. / Löse sie durch Umformen. _(Bild: Figur mit 3 Ecken, Seiten: x, x + 2, x + 4)_ _(Umformungskette mit Auswahl der Umformung (− 6, + 6, : 3, · 3, − 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 12 (sach-schritt-vergessen), 6 (term-ungleichartig).
+- `05` AFB II · _Modellieren_ · Ordne jedem Rätsel die passende Gleichung zu. Lösung: Das Doppelte einer Zahl plus 5 ergibt 17. → 2x + 5 = 17, Das Doppelte der Summe aus einer Zahl und 2 ergibt 16. → 2 · (x + 2) = 16, Eine Zahl plus 3 ergibt 9. → x + 3 = 9
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ich denke mir eine Zahl. / Ich addiere 4. / Das Ergebnis nehme ich mal 2 und erhalte 22. / Ole schreibt: 2x + 4 = 22 / Beurteile die Gleichung.
+  - ☐ Stimmt nicht. / Richtig ist x + 4 · 2 = 22.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 2 · (x + 4) = 22.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege zuerst fest, wofür x steht. Übersetze dann den Text Stück für Stück in einen Term. Prüfe am Ende, ob deine Zahl zum Text passt. *Lösungsschritt:* Für die gesuchte Größe nimmst du x. Was im Text „mehr als“ oder „das Doppelte“ ist, schreibst du mit x.
+
+- `01` AFB I · _Modellieren_ · Das Fünffache einer Zahl, vermindert um 2, ist so groß wie die Zahl plus 22. / Stelle eine Gleichung auf und löse sie. _(Gleichung aufstellen: ▢ = x + 22; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die gesuchte Zahl ist 6. / Die gesuchte Zahl ist 7. / Die gesuchte Zahl ist 28.))_ Lösung: **5x − 2 = x + 22; x = 6; Die gesuchte Zahl ist 6.**. Typische Fehler: 5 (sub-addiert), 4 (gl-gegenoperation).
+- `02` AFB II · _Modellieren_ · Ein Rechteck ist 2 cm länger als breit. / Sein Umfang ist 28 cm. / Berechne die Länge. _(Bild: Figur mit 4 Ecken, Seiten: x, x + 2, x, x + 2)_ _(x steht für (Auswahl: den Umfang in cm / die Breite in cm / die Länge in cm); Gleichung aufstellen: ▢ = 28; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Das Rechteck ist 14 cm lang. / Das Rechteck ist 8 cm lang. / Das Rechteck ist 6 cm lang.))_ Lösung: **x steht für die Breite in cm; 2x + 2 · (x + 2) = 28; x = 6; Das Rechteck ist 8 cm lang.**. Typische Fehler: 12 (umfang-halb).
+- `03` AFB II · _Modellieren_ · Ich denke mir eine Zahl. / Ich multipliziere sie mit 3 und addiere 14. / Ich erhalte −10. / Stelle eine Gleichung auf und löse sie. _(Gleichung aufstellen: ▢ = −10; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahl ist 8. / Die Zahl ist −10. / Die Zahl ist −8.))_ Lösung: **3x + 14 = −10; x = −8; Die Zahl ist −8.**. Typische Fehler: 8 (vorzeichen-vergessen), 4⁄3 (gl-gegenoperation).
+- `04` AFB I · _Modellieren_ · Ich denke mir eine Zahl. / Ich subtrahiere 4 und nehme das Ergebnis mal 6. / Ich erhalte 24. / Dazu gehört die Gleichung 6 · (x − 4) = 24. / Löse sie und mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 8; Probe: beide Seiten 24**. Typische Fehler: 14⁄3 (verteilung-halb), 0 (gl-gegenoperation).
+- `05` AFB II · _Modellieren_ · Im Dreieck ist β doppelt so groß wie α. / γ ist 24° größer als α. / Berechne β. _(x steht für (Auswahl: die Größe von β in Grad / die Winkelsumme in Grad / die Größe von α in Grad); Gleichung aufstellen: ▢ = 180; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: β ist 63° groß. / β ist 78° groß. / β ist 39° groß.))_ Lösung: **x steht für die Größe von α in Grad; x + 2x + x + 24 = 180; x = 39; β ist 78° groß.**. Typische Fehler: 52 (sach-schritt-vergessen).
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Im Heft: Das Fünffache einer Zahl ist um 20 größer als die Zahl. / Stelle eine Gleichung auf und löse sie. / Gib hier nur die Zahl x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5**. Typische Fehler: 4 (sach-schritt-vergessen), 10⁄3 (gl-gegenoperation).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür x steht, und drücke alle anderen Größen mit x aus. Prüfe die Lösung am Text, nicht nur an der Gleichung.
+
+- `01` AFB I · _Modellieren_ · Das Dreifache einer Zahl, vermindert um 4, ist so groß wie die Zahl plus 7. / Stelle eine Gleichung auf und löse sie. _(Gleichung aufstellen: ▢ = x + 7; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahl ist 1,5. / Die Zahl ist 5,5. / Die Zahl ist 11. / Es gibt keine solche Zahl.))_ Lösung: **3x − 4 = x + 7; x = 5,5; Die Zahl ist 5,5.**. Typische Fehler: 1,5 (sub-addiert), 2,75 (gl-gegenoperation).
+- `02` AFB II · _Modellieren_ · Ein Rechteck ist 3 cm breit. / Seine Länge ist 4 cm größer als x. / Der Flächeninhalt ist 28,5 cm². / Stelle eine Gleichung auf und berechne die Länge. _(Bild: Figur mit 4 Ecken, Seiten: x + 4, 3, x + 4, 3)_ _(Gleichung aufstellen: ▢ = 28,5; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Das Rechteck ist 5,5 cm lang. / Das Rechteck ist 9,5 cm lang. / Das Rechteck ist 13,5 cm lang.))_ Lösung: **3 · (x + 4) = 28,5; x = 5,5; Das Rechteck ist 9,5 cm lang.**. Typische Fehler: 9,5 (gl-seitenwert-statt-x), 8,167 (verteilung-halb).
+- `03` AFB II · _Argumentieren (+ Modellieren)_ · „Das Vierfache der Summe aus einer Zahl und 6 ist 48.“ / Ali stellt dazu die Gleichung 4x + 6 = 48 auf. / Beurteile die Gleichung.
+  - ☐ Richtig. Punkt vor Strich ist beachtet.
+  - ☐ Falsch. Richtig ist 4 + x + 6 = 48.
+  - ☐ Falsch. Richtig ist 4x = 54.
+  - ☑ Falsch. Die Summe muss in Klammern: 4 · (x + 6) = 48.
+  - ☐ Richtig. 6 ist die Lösung.
+- `04` AFB III · _Modellieren_ · Ben sagt: „Ich denke mir eine Zahl. Das Doppelte der Zahl plus 8 ist so groß wie das Doppelte der Summe aus der Zahl und 4.“ / Wähle die passende Aussage.
+  - ☐ Keine Zahl löst die Gleichung.
+  - ☑ Jede Zahl löst die Gleichung.
+  - ☐ x = 4
+  - ☐ x = 0
+- `05` AFB II · _Modellieren_ · **[Heftaufgabe]** Im Heft: Ich subtrahiere von einer Zahl 4 und nehme das Ergebnis mal 6. / So erhalte ich die Zahl plus 3. / Stelle eine Gleichung auf und löse sie. / Gib hier nur die Zahl x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5,4**. Typische Fehler: 1,4 (verteilung-halb), −4,2 (minus-mal-minus).
+- `06` AFB III · _Modellieren_ · Die Summe von drei aufeinanderfolgenden Zahlen ist 60. / x steht für die kleinste Zahl. / Stelle eine Gleichung auf und gib alle drei Zahlen an. _(Gleichung aufstellen: ▢ = 60; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahlen sind 20, 21 und 22. / Die Zahlen sind 21, 22 und 23. / Die Zahlen sind 19, 20 und 21.))_ Lösung: **x + (x + 1) + (x + 2) = 60; x = 19; Die Zahlen sind 19, 20 und 21.**. Typische Fehler: 20 (gl-x-falsch-festgelegt).
+
+## 7.4.4-S2: Ich kann Sachsituationen mit Gleichungen lösen und die Lösung in einem Antwortsatz deuten.
+
+Grundlage, die F übt: Zu einer kurzen Sachaufgabe die passende Gleichung auswählen und die Lösung einsetzen
+
+Baut auf: 7.4.4-S1 (Ich kann zu Zahlenrätseln und Figuren Gleichungen aufstellen und lösen.), 7.4.3-K1 (Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Gleichung steht schon da. Finde x und setze die Zahl in den Antwortsatz ein. *Beispiel:* Ein Paket wiegt x kg. 2 · x + 3 = 11. Dann ist x = 4: Ein Paket wiegt 4 kg. *Lösungsschritt:* Nimm zuerst das Gewicht weg. Teile dann durch die Zahl vor x.
+
+- `01` AFB I · _Modellieren_ · Ein Paket wiegt x kg. / 2 Pakete und ein Gewicht von 3 kg wiegen 7 kg. / Die Gleichung ist 2 · x + 3 = 7. / Ergänze: Ein Paket wiegt ▢ kg. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 3. Rechts: Gewicht 7.)_ Lösung: a = **2**
+- `02` AFB I · _Modellieren_ · Ein Heft kostet x Euro. / 4 Hefte kosten 12 Euro. / Die Gleichung ist 4 · x = 12. / Wähle den passenden Antwortsatz. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x. Rechts: Gewicht 12.)_
+  - ☑ Ein Heft kostet 3 Euro.
+  - ☐ Ein Heft kostet 12 Euro.
+  - ☐ Ein Heft kostet 8 Euro.
+- `03` AFB I · _Modellieren_ · Ein Kürbis wiegt x kg. / 2 Kürbisse und 3 kg Äpfel wiegen 13 kg. / Die Waage zeigt das. / Gib das Gewicht eines Kürbisses an. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 3. Rechts: Gewicht 13.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5**. Typische Fehler: 10 (sach-schritt-vergessen), 13 (gl-seitenwert-statt-x).
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Kinoticket kostet x Euro. / Tom zahlt für 2 Tickets und Popcorn für 3 Euro zusammen 11 Euro. / Ergänze die Tabelle durch Probieren.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 2 | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|---|
+  | **2 · x + 3** | 7 | **9** | **11** | **13** | 15 |
+  | **11** | 11 | 11 | 11 | 11 | 11 |
+
+- `05` AFB II · _Modellieren_ · Eine Packung Saft kostet x Euro. / Ben kauft 3 Packungen und eine Tüte für 5 Euro. / Er zahlt 17 Euro. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 5. Rechts: Gewicht 17.)_
+  - ☐ x + 3 + 5 = 17
+  - ☑ 3 · x + 5 = 17
+  - ☐ 5 · x + 3 = 17
+- `06` AFB I · _Modellieren_ · Ein Buch wiegt x kg. / 2 Bücher und ein Gewicht von 2 kg wiegen 8 kg. / Nimm auf beiden Seiten 2 kg weg: 2 · x = ▢ / Ein Buch wiegt ▢ kg. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Gewicht 2. Rechts: Gewicht 8.)_ Lösung: a = **6**, b = **3**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Gleichung gehört zum Text. Löse sie und prüfe dann: Wofür steht x? Danach schreibst du den Antwortsatz. *Beispiel:* Ein Eis kostet x Euro. 4x + 3 = 15: x = 3. Ein Eis kostet 3 Euro. *Lösungsschritt:* Lies die Frage noch einmal. Antworte genau auf die Frage.
+
+- `01` AFB I · _Modellieren_ · Ein Apfel wiegt x Gramm. / Ida legt 3 Äpfel und ein Gewicht von 8 Gramm auf die Waage. / Die Waage zeigt 29 Gramm. / Die Gleichung ist 3x + 8 = 29. / Löse sie durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 8. Rechts: Gewicht 29.)_ _(Umformungskette mit Auswahl der Umformung (− 8, + 8, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft; Antwortsatz (Auswahl: Ein Apfel wiegt 29 Gramm. / Ein Apfel wiegt 7 Gramm. / Ein Apfel wiegt 21 Gramm.))_ Lösung: **x = 7; Ein Apfel wiegt 7 Gramm.**. Typische Fehler: 21 (sach-schritt-vergessen), 18 (gl-teilen-statt).
+- `02` AFB I · _Modellieren_ · Ein Comic kostet x Euro. / 5 Comics und ein Poster für 2 Euro kosten 37 Euro. / Die Gleichung ist 5x + 2 = 37. / Ergänze: Ein Comic kostet ▢ Euro. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Säckchen x, Säckchen x, Gewicht 2. Rechts: Gewicht 37.)_ Lösung: a = **7**
+- `03` AFB II · _Modellieren_ · Ein Taxi kostet 10 Euro Grundpreis und 8 Euro pro Kilometer. / Eine Fahrt kostet 34 Euro. / x steht für die gefahrenen Kilometer. / Wähle die passende Gleichung.
+  - ☐ 8x = 34
+  - ☐ 10x + 8 = 34
+  - ☑ 8x + 10 = 34
+- `04` AFB I · _Modellieren_ · Eine Melone wiegt x kg. / 3 Melonen und 4 kg Kartoffeln wiegen zusammen 16 kg. / Die Gleichung ist 3x + 4 = 16. / Löse sie durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 4. Rechts: Gewicht 16.)_ _(Umformungskette mit Auswahl der Umformung (− 4, + 4, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite; Antwortsatz (Auswahl: Eine Melone wiegt 4 kg. / Eine Melone wiegt 16 kg. / Eine Melone wiegt 12 kg.))_ Lösung: **x = 4; Probe: beide Seiten 16; Eine Melone wiegt 4 kg.**. Typische Fehler: 12 (sach-schritt-vergessen), 9 (gl-teilen-statt).
+- `05` AFB II · _Modellieren_ · Ida ist x Jahre alt. / Idas Mutter ist dreimal so alt. / Zusammen sind sie 48 Jahre alt. / Die Gleichung ist x + 3x = 48. / Ergänze: Ida ist ▢ Jahre alt. / Die Mutter ist ▢ Jahre alt. Lösung: a = **12**, b = **36**
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ein Stift kostet x Euro. / 4 Stifte und ein Block für 4 Euro kosten 20 Euro. / Gefragt ist: Was kosten 8 Stifte. / Sara löst die Gleichung und erhält x = 4. / Sie antwortet: 8 Stifte kosten 4 Euro. / Beurteile die Antwort.
+  - ☐ Richtig. / Die Lösung ist x = 4.
+  - ☐ Falsch. / 8 Stifte kosten 20 Euro.
+  - ☑ Falsch. / 4 Euro kostet ein Stift. / 8 Stifte kosten 32 Euro.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe in vier Schritten vor: Lege fest, wofür x steht. Stelle die Gleichung auf. Löse sie. Antworte mit einem Satz, der zur Frage passt. *Lösungsschritt:* Beim Antwortsatz prüfst du: Ist x schon die gesuchte Größe, oder musst du noch etwas ausrechnen?
+
+- `01` AFB I · _Modellieren_ · Ein Taxi kostet 7 € Grundpreis und 3 € pro Kilometer. / Eine Fahrt kostet 34 €. / Berechne, wie lang die Fahrt war. _(x steht für (Auswahl: die gefahrenen Kilometer / den Preis pro Kilometer / den Preis der Fahrt in Euro); Gleichung aufstellen: ▢ = 34; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Fahrt war 9 km lang. / Die Fahrt war 16 km lang. / Die Fahrt war 34 km lang.))_ Lösung: **x steht für die gefahrenen Kilometer; 3x + 7 = 34; x = 9; Die Fahrt war 9 km lang.**. Typische Fehler: 34⁄3 (grundgebuehr-uebersehen), 27⁄7 (begriffe-verwechselt).
+- `02` AFB II · _Modellieren_ · Ben ist x Jahre alt. / Die Mutter ist 25 Jahre älter. / Zusammen sind sie 47 Jahre alt. / Berechne das Alter der Mutter. _(x steht für (Auswahl: das Alter der Mutter in Jahren / das Alter von beiden zusammen / das Alter von Ben in Jahren); Gleichung aufstellen: ▢ = 47; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Mutter ist 11 Jahre alt. / Die Mutter ist 36 Jahre alt. / Die Mutter ist 47 Jahre alt.))_ Lösung: **x steht für das Alter von Ben in Jahren; x + x + 25 = 47; x = 11; Die Mutter ist 36 Jahre alt.**. Typische Fehler: 22 (sach-schritt-vergessen), 23,5 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Eine Klassenfahrt für 27 Kinder kostet 3100 €. / Darin sind 400 € für den Bus. / Der Rest wird gleich auf alle Kinder verteilt. / Berechne den Betrag pro Kind. _(x steht für (Auswahl: die Kosten für den Bus / den Betrag pro Kind in Euro / die Zahl der Kinder); Gleichung aufstellen: ▢ = 3100; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Jedes Kind zahlt 114,815 € für die Fahrt. / Jedes Kind zahlt 2700 € für die Fahrt. / Jedes Kind zahlt 100 € für die Fahrt.))_ Lösung: **x steht für den Betrag pro Kind in Euro; 27x + 400 = 3100; x = 100; Jedes Kind zahlt 100 € für die Fahrt.**. Typische Fehler: 3100⁄27 (sach-schritt-vergessen), 2700 (sach-schritt-vergessen).
+- `04` AFB I · _Modellieren_ · Elifs Konto steht bei −40 €. / Sie zahlt jede Woche denselben Betrag ein. / Nach 5 Wochen hat sie 60 €. / Dazu gehört die Gleichung −40 + 5x = 60. / Löse sie und mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite; Antwortsatz (Auswahl: Elif zahlt jede Woche 60 € ein. / Elif zahlt jede Woche 4 € ein. / Elif zahlt jede Woche 20 € ein.))_ Lösung: **x = 20; Probe: beide Seiten 60; Elif zahlt jede Woche 20 € ein.**. Typische Fehler: 4 (vorzeichen-vergessen), 12 (sach-schritt-vergessen).
+- `05` AFB II · _Modellieren_ · Tarif A kostet 9 € im Monat und 3 € pro Stunde. / Tarif B kostet nur 4 € pro Stunde. / Berechne, bei wie vielen Stunden beide gleich viel kosten. _(x steht für (Auswahl: die Kosten von Tarif A / die Kosten von Tarif B / die Zahl der Stunden); Gleichung aufstellen: ▢ = 4x; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Bei 11 Stunden kosten beide Tarife gleich viel. / Bei 36 Stunden kosten beide Tarife gleich viel. / Bei 9 Stunden kosten beide Tarife gleich viel.))_ Lösung: **x steht für die Zahl der Stunden; 9 + 3x = 4x; x = 9; Bei 9 Stunden kosten beide Tarife gleich viel.**. Typische Fehler: 9⁄7 (gl-gegenoperation).
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Im Heft: Ein Fitnessstudio kostet 29 € Anmeldung und 3 € pro Besuch. / Lena hat 71 € bezahlt. / Stelle eine Gleichung auf und berechne die Zahl der Besuche. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 14**. Typische Fehler: 71⁄3 (grundgebuehr-uebersehen), 42 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege x so fest, dass sich alle anderen Größen leicht mit x schreiben lassen. Prüfe am Ende, ob deine Antwort zur Frage passt und ob sie im Sachzusammenhang sinnvoll ist.
+
+- `01` AFB I · _Modellieren_ · Ein Handytarif kostet 4,95 € im Monat und 0,09 € pro Minute. / Im März zahlt Emre 15,75 €. / Berechne, wie viele Minuten Emre telefoniert hat. _(x steht für (Auswahl: die Zahl der Minuten / den Grundpreis in Euro / den Preis im März in Euro); Gleichung aufstellen: ▢ = 15,75; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Emre hat 120 Minuten telefoniert. / Emre hat 15,75 Minuten telefoniert. / Emre hat 175 Minuten telefoniert.))_ Lösung: **x steht für die Zahl der Minuten; 0,09x + 4,95 = 15,75; x = 120; Emre hat 120 Minuten telefoniert.**. Typische Fehler: 175 (grundgebuehr-uebersehen).
+- `02` AFB II · _Modellieren_ · Ein Garten ist 4 m länger als doppelt so breit. / Für den Zaun rundherum braucht man 80 m. / Berechne Breite und Länge. _(x steht für (Auswahl: die Länge des Zauns in m / die Länge in m / die Breite in m); Gleichung aufstellen: ▢ = 80; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Der Garten ist 12 m breit und 24 m lang. / Der Garten ist 12 m breit und 28 m lang. / Der Garten ist 12 m breit und 16 m lang.))_ Lösung: **x steht für die Breite in m; 2x + 2 · (2x + 4) = 80; x = 12; Der Garten ist 12 m breit und 28 m lang.**. Typische Fehler: 38⁄3 (verteilung-halb), 18 (sach-schritt-vergessen).
+- `03` AFB II · _Argumentieren (+ Modellieren)_ · 4 Muffins und eine Kerze für 6 € kosten 26 €. / Mara schreibt: x steht für den Preis von allem. / Sie stellt auf: 4x + 6 = x. / Beurteile den Ansatz.
+  - ☐ Richtig. x darf für jede Größe stehen.
+  - ☑ Falsch. x muss für den Preis eines Muffins stehen. Der Gesamtpreis ist bekannt.
+  - ☐ Falsch. Richtig ist 4x = 26.
+  - ☐ Richtig. Die Gleichung hat eine Lösung.
+  - ☐ Falsch. Richtig ist 6x + 4 = 26.
+- `04` AFB III · _Modellieren_ · Tarif A kostet 7 € Grundpreis und 2 € pro Stunde. / Tarif B kostet 5 € Grundpreis und ebenfalls 2 € pro Stunde. / Untersuche, wann beide gleich viel kosten. / Wähle die passende Aussage.
+  - ☐ x = 0
+  - ☐ x = 2
+  - ☑ Keine Zahl löst die Gleichung: Tarif B ist immer 2 € billiger.
+  - ☐ Jede Zahl löst die Gleichung.
+- `05` AFB II · _Modellieren_ · **[Heftaufgabe]** Im Heft: Lina hat 18 € und spart jede Woche 6 €. / Ali hat 12 € und spart jede Woche 8 €. / Stelle eine Gleichung auf. / Berechne die Wochen bis zum Gleichstand. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: 3⁄7 (gl-gegenoperation).
+- `06` AFB III · _Modellieren_ · Lina hat 38 € und spart jede Woche 4 €. / Emre hat 20 € und spart jede Woche 6 €. / Berechne, wann beide gleich viel haben und wie viel das ist. _(x steht für (Auswahl: den Unterschied in Euro / das Geld in Euro / die Zahl der Wochen); Gleichung aufstellen: ▢ = 20 + 6x; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Nach 9 Wochen haben beide 74 €. / Nach 74 Wochen haben beide gleich viel. / Nach 10 Wochen haben beide 78 €.))_ Lösung: **x steht für die Zahl der Wochen; 38 + 4x = 20 + 6x; x = 9; Nach 9 Wochen haben beide 74 €.**. Typische Fehler: 1,8 (gl-gegenoperation).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -3744,13 +4426,16 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
 | `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
 | `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
+| `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
+| `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
+| `probe-umgeformt` | Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung. | Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen. | Du machst die Probe jetzt immer mit der ersten Gleichung. |
+| `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
+| `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
+| `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.4.1-L1 Ich kann Gleichungen durch Probieren lösen. Baut auf: nur Grundschulstoff
-- 7.4.2-L1 Ich kann Gleichungen durch Äquivalenzumformungen lösen. Baut auf: nur Grundschulstoff
-- 7.4.3-L1 Ich kann Gleichungen mit Klammern durch Äquivalenzumformungen lösen. Baut auf: nur Grundschulstoff
-- 7.4.4-L1 Ich kann Sachsituationen mithilfe von Gleichungen lösen. Baut auf: nur Grundschulstoff
 - 7.5.1-L1 Ich kann Vierecke anhand ihrer Eigenschaften unterscheiden. Baut auf: nur Grundschulstoff
 - 7.5.X1-L1 Ich kann beschreiben, in welcher Beziehung Vierecke zueinander stehen. Baut auf: nur Grundschulstoff
 - 7.5.2-L1 Ich kann Winkel mit dem Winkelsummensatz im Viereck berechnen. Baut auf: nur Grundschulstoff

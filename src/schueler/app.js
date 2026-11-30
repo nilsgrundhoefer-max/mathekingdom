@@ -30,6 +30,8 @@ import { NACHBESSERN, NACHBESSERN_HOECHSTENS } from './bruch.js';
 import { faerbenLoesung, bruchLoesung } from './bruch.js';
 import { periodeEingabe, liesPeriode, divisionBild } from './dezimalbilder.js';
 import { termEingabe, liesTermEingabe } from './termbilder.js';
+import { gleichungEingabe, liesGleichungEingabe } from './gleichungbilder.js';
+import { gleichungLoesung } from './gleichung.js';
 import { klinge } from './ton.js';
 import { starteSpiel } from './spiele.js';
 
@@ -1209,7 +1211,8 @@ const KEIN_TERM = /^(?:ab|am|an|da|du|er|es|im|in|ja|je|ob|so|um|wo|zu)[.,;:!?]?
 const istTermwort = (w) => WORT_TERM.test(w) && !KEIN_TERM.test(w);
 const WORT_EINHEIT = /^(?:mm|cm|dm|m|km|g|kg|t|ml|l|€|ct|min|h|s|°C|[mcdk]?m[²³])[.,;:!?]?$/;
 const RECHNUNG_HOECHSTENS = 30; // Zeichen; eine Lücke zählt wie sieben
-const mitTermen = (auf) => /^7\.3\./.test(auf?.lernziel ?? '');
+// Klasse 7, Kapitel 4 (ADR 0062): Auch Gleichungen mit Variablen bleiben als Rechnung zusammen.
+const mitTermen = (auf) => /^7\.[34]\./.test(auf?.lernziel ?? '');
 export function rechnungen(text, mitTermen = false) {
   const teile = [];
   const fliess = (t) => { if (teile.length && !teile.at(-1).fest) teile.at(-1).text += t; else teile.push({ text: t, fest: false }); };
@@ -1388,6 +1391,8 @@ export function eingabefelder(auf, a, gesperrt) {
     case 'periode': return periodeEingabe(auf, letzte, gesperrt);
     // Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen, mit Tastenleiste.
     case 'term': return termEingabe(auf, letzte, gesperrt);
+    // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette oder „x = …“, mit Probe und Antwortsatz.
+    case 'gleichung': return gleichungEingabe(auf, letzte, gesperrt, (name, einheit, wert) => zahlfeld(name, einheit, wert));
     default: return null;
   }
 }
@@ -1420,6 +1425,7 @@ function liesEingabe(auf, formular) {
     case 'streifenfaerben': { const v = feld('streifenfaerben'); return { eingabe: v, leer: !/\d/.test(v) }; }
     case 'periode': return liesPeriode(formular);
     case 'term': return liesTermEingabe(formular);
+    case 'gleichung': return liesGleichungEingabe(auf, formular);
     case 'gitter': { const frage = auf.nachfrage ? formular.querySelector('input[name=nachfrage]:checked')?.value ?? null : null;
       const v = `${feld('gitter')}${frage != null ? ` [${frage}]` : ''}`, n = (feld('gitter').match(/\(/g) ?? []).length; return { eingabe: v, leer: (auf.nachfrage && frage == null) || n < (auf.eingabe === 'linie' || auf.eingabe === 'kreis' ? 2 : auf.eingabe === 'zellen' || auf.offen ? 1 : auf.loesung.length) }; }
     default: return { eingabe: null, leer: true };
@@ -1435,7 +1441,8 @@ function pruefe(formular, sicher = null) {
   // Klasse 6 (ADR 0037): Der Wert stimmt, aber der Bruch ist noch nicht gekürzt oder keine gemischte Zahl. Das ist „fast richtig“ und kostet keinen Versuch.
   if (ergebnis.nachbessern && (a.nachbesserungen ?? 0) < NACHBESSERN_HOECHSTENS) {
     a.nachbesserungen = (a.nachbesserungen ?? 0) + 1;
-    a.hinweis = ergebnis.nachbessern === 'endnull' ? endnullHinweis(ergebnis.stellen) : NACHBESSERN[ergebnis.nachbessern];
+    // Klasse 7, Kapitel 4 (ADR 0062): In einer Umformungskette nennt der Hinweis die Zeile.
+    a.hinweis = `${ergebnis.zeile ? `Zeile ${ergebnis.zeile}: ` : ''}${ergebnis.nachbessern === 'endnull' ? endnullHinweis(ergebnis.stellen) : NACHBESSERN[ergebnis.nachbessern]}`;
     return maleMitEntwurf(eingabe);
   }
   a.versuch++;
@@ -1456,7 +1463,7 @@ function pruefe(formular, sicher = null) {
     // Nach dem ersten Fehlversuch geht der Tipp von selbst auf. Er kostet nichts (ADR 0010). Auf E bleibt er zu (ADR 0015).
     const tippNeu = a.hilfen === 0 && L.tippVonSelbst(auf);
     if (tippNeu) a.hilfen = 1;
-    a.hinweis = `Das stimmt noch nicht. ${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
+    a.hinweis = `Das stimmt noch nicht. ${ergebnis.zeile ? `Der Fehler steckt in Zeile ${ergebnis.zeile}. ` : ergebnis.teil === 'probe' ? 'Die Probe stimmt nicht. ' : ''}${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
     // Sicher, aber falsch: Hier lohnt genaues Hinschauen besonders (Hyperkorrektur, ADR 0014).
     if (a.sicher === true) {
       const typisch = ergebnis.fehlvorstellung && z.pool.fehlvorstellungen[ergebnis.fehlvorstellung]?.beschreibung;
@@ -1554,6 +1561,8 @@ function loesungstext(auf) {
     case 'periode': return String(auf.loesung);
     // Klasse 7, Kapitel 3 (ADR 0061): Beim Aufstellen zählt jeder gleichwertige Term, die Lösung ist dann ein Beispiel.
     case 'term': return `${auf.form === 'frei' ? 'zum Beispiel ' : ''}${auf.loesung}`;
+    // Klasse 7, Kapitel 4 (ADR 0062)
+    case 'gleichung': return gleichungLoesung(auf);
     default: return '';
   }
 }

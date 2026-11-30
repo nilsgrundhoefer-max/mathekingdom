@@ -111,10 +111,23 @@ const roh = [
     }),
   ]],
   ['Gleichungen', [
-    uk(1, 'Gleichungen durch Probieren lösen', ['Ich kann Gleichungen durch Probieren lösen.']),
-    uk(2, 'Gleichungen durch Umformen lösen', ['Ich kann Gleichungen durch Äquivalenzumformungen lösen.']),
-    uk(3, 'Gleichungen mit Klammern', ['Ich kann Gleichungen mit Klammern durch Äquivalenzumformungen lösen.']),
-    uk(4, 'Mit Gleichungen Fragen beantworten', ['Ich kann Sachsituationen mithilfe von Gleichungen lösen.']),
+    // Kapitel 4 (ADR 0062): je Meilenstein zwei Lernziele, abgestimmt in der Fragerunde am 30.11.2026. Die Kürzel meiden F, G, M und E.
+    uk(1, 'Gleichungen durch Probieren lösen', {
+      P1: 'Ich kann durch Einsetzen prüfen, ob eine Zahl eine Gleichung löst.',
+      P2: 'Ich kann Gleichungen durch Probieren lösen, auch mit einer Tabelle.',
+    }),
+    uk(2, 'Gleichungen durch Umformen lösen', {
+      U1: 'Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.',
+      U2: 'Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.',
+    }),
+    uk(3, 'Gleichungen mit Klammern', {
+      K1: 'Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.',
+      K2: 'Ich kann Gleichungen mit Plus- und Minusklammern lösen und dabei zusammenfassen.',
+    }),
+    uk(4, 'Mit Gleichungen Fragen beantworten', {
+      S1: 'Ich kann zu Zahlenrätseln und Figuren Gleichungen aufstellen und lösen.',
+      S2: 'Ich kann Sachsituationen mit Gleichungen lösen und die Lösung in einem Antwortsatz deuten.',
+    }),
   ]],
   ['Vierecke', [
     uk(1, 'Vierecksformen', ['Ich kann Vierecke anhand ihrer Eigenschaften unterscheiden.']),
@@ -231,6 +244,18 @@ const merkzettel = {
   },
   '7.3.5': {
     heft: 'Zeichne von der Zahl vor der Klammer einen Bogen zu jedem Glied in der Klammer.',
+  },
+  '7.4.1': {
+    heft: 'Schreibe beim Einsetzen jede Seite in eine eigene Zeile.',
+  },
+  '7.4.2': {
+    heft: 'Schreibe jede Umformung rechts hinter einen Strich: | −4. Mache am Ende die Probe mit der ersten Gleichung.',
+  },
+  '7.4.3': {
+    heft: 'Löse zuerst die Klammern auf. Schreibe danach jede Umformung hinter einen Strich.',
+  },
+  '7.4.4': {
+    heft: 'Schreibe zuerst: x steht für … Prüfe am Ende am Text und antworte im Satz.',
   },
 };
 
@@ -455,6 +480,36 @@ Object.assign(wortspeicher, {
   ],
 });
 
+// Kapitel 4 (ADR 0062). Stufen laut Fragerunde: Gleichung, Lösung, Waage ab F; Probe und umformen ab G (auf F gibt es keine Kette);
+// Äquivalenzumformung und Minusklammer ab M. „Lösungsmenge“ kommt nicht vor, die Lösung heißt „x = 5“.
+Object.assign(wortspeicher, {
+  '7.4.1': [
+    w('Gleichung', 'F', 'Zwei Terme mit einem Gleichheitszeichen dazwischen: 3 · x + 5 = 20.'),
+    w('Lösung', 'F', 'Die Zahl für x, mit der beide Seiten gleich sind. Bei 3 · x + 5 = 20 ist x = 5 die Lösung.'),
+    w('linke Seite', 'F', 'Alles, was in einer Gleichung links vom Gleichheitszeichen steht.'),
+    w('rechte Seite', 'F', 'Alles, was in einer Gleichung rechts vom Gleichheitszeichen steht.'),
+    w('Probe', 'G', 'Du setzt die Lösung in die Gleichung ein. Sind beide Seiten gleich, stimmt die Lösung.'),
+    w('negative Lösung', 'M', 'Eine Lösung kleiner als 0, etwa x = −3. Beim Einsetzen steht sie in Klammern: 2 · (−3).'),
+  ],
+  '7.4.2': [
+    w('Waage', 'F', 'Eine Gleichung ist wie eine Waage im Gleichgewicht. Nimmst du auf beiden Seiten gleich viel weg, bleibt sie im Gleichgewicht.'),
+    w('umformen', 'G', 'Auf beiden Seiten einer Gleichung dasselbe rechnen. Die Lösung bleibt dabei gleich.'),
+    w('Umformung', 'G', 'Was du auf beiden Seiten rechnest. Sie steht hinter einem Strich: | −4.'),
+    w('Äquivalenzumformung', 'M', 'Eine Umformung, bei der die Lösung gleich bleibt: auf beiden Seiten dasselbe addieren, subtrahieren, multiplizieren oder durch dieselbe Zahl außer 0 teilen.'),
+  ],
+  '7.4.3': [
+    w('Klammer', 'F', 'Die Zeichen ( und ). Was in der Klammer steht, gehört zusammen.'),
+    w('ausmultiplizieren', 'G', 'Die Zahl vor der Klammer mit jedem Glied in der Klammer malnehmen. Danach ist die Klammer weg.'),
+    w('Minusklammer', 'M', 'Eine Klammer, vor der ein Minus steht. Beim Auflösen dreht sich jedes Zeichen in der Klammer um.'),
+  ],
+  '7.4.4': [
+    w('Zahlenrätsel', 'F', 'Ein Rätsel um eine gesuchte Zahl. Die Zahl heißt in der Gleichung x.'),
+    w('Antwortsatz', 'F', 'Ein Satz, der die Frage aus dem Text beantwortet. Er nennt die Zahl mit ihrer Bedeutung.'),
+    w('Variable', 'G', 'Ein Buchstabe wie x. Er steht für die gesuchte Zahl.'),
+    w('aufstellen', 'M', 'Zu einem Text selbst die passende Gleichung schreiben.'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -506,6 +561,15 @@ const voraussetzungen = {
   '7.3.4-K2': ['7.3.4-K1', '7.3.2-A2'],
   '7.3.5-D1': ['7.3.3-P1', '7.1.8-T2', '5.4.7-V1'],
   '7.3.5-D2': ['7.3.5-D1', '7.3.4-K2'],
+  // Kapitel 4 (ADR 0062): Brücken zu Kapitel 3 (Einsetzen, Zusammenfassen, Klammern) und zu den fehlenden Zahlen aus Kapitel 1.
+  '7.4.1-P1': ['7.3.1-V2'],
+  '7.4.1-P2': ['7.4.1-P1', '7.3.1-V2'],
+  '7.4.2-U1': ['7.4.1-P2', '7.1.7-D2'],
+  '7.4.2-U2': ['7.4.2-U1', '7.3.2-A1'],
+  '7.4.3-K1': ['7.4.2-U1', '7.3.5-D1'],
+  '7.4.3-K2': ['7.4.3-K1', '7.4.2-U2', '7.3.4-K2'],
+  '7.4.4-S1': ['7.4.2-U2', '7.3.1-V1', '7.3.2-A2'],
+  '7.4.4-S2': ['7.4.4-S1', '7.4.3-K1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -557,6 +621,14 @@ const grundlagen = {
   '7.3.4-K2': 'Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken',
   '7.3.5-D1': 'Am Rechteckbild eine Zahl mal eine Summe in zwei Malaufgaben zerlegen, mit Lücken',
   '7.3.5-D2': 'Am Rechteckbild ausmultiplizieren und die Zahlen danach zusammenzählen, mit Lücken',
+  '7.4.1-P1': 'An der Waage eine Zahl für x einsetzen und prüfen, ob beide Seiten gleich schwer sind',
+  '7.4.1-P2': 'Für x der Reihe nach kleine Zahlen einsetzen, bis beide Seiten gleich sind, mit Tabelle',
+  '7.4.2-U1': 'An der Waage auf beiden Seiten dieselben Gewichte wegnehmen, bis x allein liegt',
+  '7.4.2-U2': 'An der Waage auf beiden Seiten gleich viele Säckchen x wegnehmen',
+  '7.4.3-K1': 'An der Waage gleiche Päckchen aufteilen: Ein Päckchen ist ein Teil vom Ganzen',
+  '7.4.3-K2': 'Eine Plusklammer weglassen und danach die Zahlen zusammenzählen, mit Lücken',
+  '7.4.4-S1': 'Zu einem Zahlenrätsel die passende Gleichung finden und mit der Waage lösen',
+  '7.4.4-S2': 'Zu einer kurzen Sachaufgabe die passende Gleichung auswählen und die Lösung einsetzen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -610,6 +682,15 @@ const bp = {
   '7.3.4-K2': '3.2.1 (11)',
   '7.3.5-D1': '3.2.1 (10), (11)',
   '7.3.5-D2': '3.2.1 (10), (11), Ausklammern nur E',
+  // Kapitel 4 (ADR 0062), Niveauübersicht K04. Der Wortlaut von 3.2.1 (23) ist auf G, M und E gleich.
+  '7.4.1-P1': '3.2.1 (9), (23)',
+  '7.4.1-P2': '3.2.1 (23), systematisches Probieren',
+  '7.4.2-U1': '3.2.1 (23)',
+  '7.4.2-U2': '3.2.1 (23), Lösbarkeit 3.2.1 (30) nur E',
+  '7.4.3-K1': '3.2.1 (11), (23)',
+  '7.4.3-K2': '3.2.1 (11), (23), Lösbarkeit 3.2.1 (30) nur E',
+  '7.4.4-S1': '3.2.1 (7), (23), 2.3 (5)',
+  '7.4.4-S2': '3.2.1 (7), (23), 2.3 (5), (11)',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".

@@ -1124,3 +1124,32 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .termbild .platte.ecke { fill: #7c6a55; }
 #mathekingdom .termbild .platte.lang { fill: #cfe3f5; }
 #mathekingdom .termbild .figurflaeche { fill: #fbf1dc; stroke: var(--nacht); stroke-width: 2.6; stroke-linejoin: round; }
+
+/* Klasse 7 Kapitel 4: Gleichungen (gleichungbilder.js, ADR 0062) */
+#mathekingdom .gleichungseingabe { display: grid; gap: 12px; }
+#mathekingdom .glteile .glteil-kopf { display: block; margin-bottom: 6px; }
+#mathekingdom .glteile .zahlfeld.glzeile { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+#mathekingdom .glteile .termvor { font-size: 1.25rem; font-weight: 600; }
+#mathekingdom .glteile input.termfeld { width: 12ch; }
+#mathekingdom .glteile .zahlfeld.glzeile input.termfeld { width: 22ch; }
+#mathekingdom input.termfeld.klein { width: 8ch; font-size: 1.15rem; }
+#mathekingdom .kette { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+#mathekingdom .kettenzeile { display: grid; grid-template-columns: 1.6em minmax(0, 12ch) auto minmax(0, 12ch) auto minmax(0, 9ch); align-items: center; gap: 6px; }
+#mathekingdom .kettenzeile.start .startgleichung { grid-column: 2 / 5; font-size: 1.3rem; font-weight: 600; letter-spacing: .03em; font-variant-numeric: tabular-nums; }
+#mathekingdom .kettenzeile input.termfeld { width: 100%; font-size: 1.2rem; }
+#mathekingdom .kettennr { color: var(--grau); font-size: .95rem; text-align: right; }
+#mathekingdom .kettenzeile .gleich { font-size: 1.3rem; font-weight: 600; }
+#mathekingdom .kettenzeile .strich { font-size: 1.4rem; color: var(--grau); }
+#mathekingdom .kettenzeile .umformungswahl { font-size: 1.1rem; padding: 4px 6px; }
+#mathekingdom .kettenknoepfe { display: flex; gap: 10px; margin-top: 8px; }
+#mathekingdom .glteile .probe { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+#mathekingdom .glteile .probe .zahlfeld { margin-top: 0; }
+#mathekingdom .waagebild .staender { fill: #cdb98a; stroke: var(--nacht); stroke-width: 2; }
+#mathekingdom .waagebild .balken { fill: #8a6a3b; stroke: var(--nacht); stroke-width: 1.5; }
+#mathekingdom .waagebild .drehpunkt { fill: var(--gold); stroke: var(--nacht); stroke-width: 1.5; }
+#mathekingdom .waagebild .gehaenge { stroke: var(--nacht); stroke-width: 1.5; opacity: .35; }
+#mathekingdom .waagebild .schale { fill: #e6d8b4; stroke: var(--nacht); stroke-width: 2; }
+#mathekingdom .waagebild .saeckchen { fill: #f6d7a7; stroke: #8a5a3b; stroke-width: 1.8; }
+#mathekingdom .waagebild .gewicht { fill: #cfe3f5; stroke: var(--nacht); stroke-width: 1.6; }
+#mathekingdom .waagebild .paket { fill: none; stroke: #6b7c93; stroke-width: 1.6; stroke-dasharray: 5 3; }
+#mathekingdom .waagebild .stuecktext.variable { font-style: italic; }
