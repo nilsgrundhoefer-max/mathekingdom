@@ -1372,6 +1372,41 @@
    "beschreibung": "Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein).",
    "hinweis": "Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht.",
    "kind": "Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen."
+  },
+  "hoehe-schraege-seite": {
+   "beschreibung": "Rechnet mit der schrägen Seite statt mit der Höhe.",
+   "hinweis": "Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht.",
+   "kind": "Du nimmst jetzt die Höhe und nicht die schräge Seite."
+  },
+  "halbieren-vergessen": {
+   "beschreibung": "Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht).",
+   "hinweis": "Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2.",
+   "kind": "Du teilst im Dreieck und im Trapez jetzt am Ende durch 2."
+  },
+  "formel-verwechselt": {
+   "beschreibung": "Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2.",
+   "hinweis": "Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2.",
+   "kind": "Du nimmst jetzt für jede Figur die passende Formel."
+  },
+  "trapez-nur-eine-seite": {
+   "beschreibung": "Rechnet im Trapez nur mit einer der beiden parallelen Seiten.",
+   "hinweis": "Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2.",
+   "kind": "Du addierst im Trapez jetzt zuerst beide parallelen Seiten."
+  },
+  "pi-vergessen": {
+   "beschreibung": "Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser).",
+   "hinweis": "Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r.",
+   "kind": "Du rechnest beim Kreis jetzt mit π."
+  },
+  "teilflaeche-vergessen": {
+   "beschreibung": "Lässt bei einer zusammengesetzten Figur eine Teilfläche weg.",
+   "hinweis": "Nummeriere die Teilflächen. Rechne jede aus und addiere alle.",
+   "kind": "Du rechnest jetzt jede Teilfläche mit."
+  },
+  "halbkreis-ganz": {
+   "beschreibung": "Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis.",
+   "hinweis": "Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4.",
+   "kind": "Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis."
   }
  },
  "kompetenzen": {

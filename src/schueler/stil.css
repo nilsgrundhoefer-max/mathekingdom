@@ -746,6 +746,31 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .flaechenbild .legendenfeld { fill: #f6d7a7; stroke: var(--nacht); stroke-width: 1.2; }
 #mathekingdom .flaechenbild .bildtext { font-size: 14px; fill: var(--grau); }
 #mathekingdom .flaechenbild .skizzenhinweis { font-style: italic; }
+/* Klasse 6 Kapitel 10: Flächenberechnungen (vieleckbilder.js, ADR 0060) */
+#mathekingdom svg.vieleckbild { display: block; width: 100%; min-width: 300px; height: auto; user-select: none; }
+#mathekingdom .vieleckbild .blatt { fill: #fffdf6; }
+#mathekingdom .vieleckbild .rasterlinie { stroke: #b9cbe0; stroke-width: 1; }
+#mathekingdom .vieleckbild .vieleckfuell { stroke: none; fill-opacity: .62; }
+#mathekingdom .vieleckbild.skizze .vieleckfuell { fill-opacity: 1; }
+#mathekingdom .vieleckbild .loch { fill: #fffdf6; stroke: none; }
+#mathekingdom .vieleckbild .geist { fill: none; stroke: #6b7c93; stroke-width: 1.8; stroke-dasharray: 5 5; }
+#mathekingdom .vieleckbild .zerlegung { fill: none; stroke: var(--nacht); stroke-width: 2.2; stroke-dasharray: 7 5; }
+#mathekingdom .vieleckbild .kante { fill: none; stroke: var(--nacht); stroke-width: 3; stroke-linecap: round; }
+#mathekingdom .vieleckbild .hoehe { stroke: #a8690a; stroke-width: 2.2; stroke-dasharray: 7 4; }
+#mathekingdom .vieleckbild .verlaengerung { stroke: #6b7c93; stroke-width: 1.6; stroke-dasharray: 4 4; }
+#mathekingdom .vieleckbild .rechterwinkel { fill: none; stroke: #a8690a; stroke-width: 1.6; }
+#mathekingdom .vieleckbild .radius { stroke: #a8690a; stroke-width: 2.2; }
+#mathekingdom .vieleckbild .mittelpunkt { fill: var(--nacht); }
+#mathekingdom .vieleckbild .schiebepfeil { stroke: var(--siegel); stroke-width: 2; }
+#mathekingdom .vieleckbild .pfeilspitze { fill: var(--siegel); }
+#mathekingdom .vieleckbild .teilkreis { fill: #fffdf6; stroke: var(--nacht); stroke-width: 1.2; }
+#mathekingdom .vieleckbild .teilnummer { font-size: 14px; font-weight: 700; fill: var(--nacht); }
+#mathekingdom .vieleckbild .figurname { font-size: 16px; font-weight: 700; fill: var(--nacht); }
+#mathekingdom .vieleckbild .masszahl { font-size: 15px; fill: var(--tinte); paint-order: stroke; stroke: #fffdf6; stroke-width: 4px; font-variant-numeric: tabular-nums; }
+#mathekingdom .vieleckbild .masszahl.frage { font-weight: 700; fill: var(--siegel); }
+#mathekingdom .vieleckbild .legendenfeld { fill: #f6d7a7; fill-opacity: .62; stroke: var(--nacht); stroke-width: 1.2; }
+#mathekingdom .vieleckbild .bildtext { font-size: 14px; fill: var(--grau); }
+#mathekingdom .vieleckbild .skizzenhinweis { font-style: italic; }
 #mathekingdom .gitterbild .legendenfeld { fill: #fffdf6; stroke: var(--nacht); stroke-width: 1.2; }
 #mathekingdom .gitterbild .bildtext { font-size: 14px; fill: var(--grau); }
 

@@ -510,7 +510,8 @@ export function vorausKapitel(pool, index, stand, einst) {
   if (!einst.voraus || !einst.aktuellesKapitel) return null;
   const i = pool.kapitel.findIndex((k) => k.id === einst.aktuellesKapitel), naechstes = pool.kapitel[i + 1];
   if (i < 0 || !naechstes || einst.offeneKapitel.has(naechstes.id)) return null;
-  if (!naechstes.unterkapitel.some((u) => hatAufgabenIn(index, u))) return null;
+  // Ein Kapitel nur aus Abstechern (Klasse 6 Kapitel 10 unter dem Zielniveau E, ADR 0060) öffnet sich nicht von selbst: Das Tor öffnet die Lehrkraft.
+  if (!pflichtMeilensteine(index, naechstes, einst).length) return null;
   return kapitelStand(index, stand, pool.kapitel[i], einst) ? naechstes.id : null;
 }
 // Die Einstellungen eines Kindes mit dem Tor zum Vorausarbeiten: Das Tor ist offen, das Kapitel beginnt mit dem Einstiegscheck.

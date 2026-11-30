@@ -1,6 +1,7 @@
 // Schreibt eine lesbare Übersicht aller Aufgaben zur Durchsicht durch die Lehrkraft.
 // Aufruf: node tools/uebersicht.mjs [Klassenstufe, z. B. 6]
 
+import { vieleckText } from '../src/schueler/vieleckbilder.js';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { zustand } from '../src/gemeinsam/kontrolle.js';
 import { schreibe } from '../src/schueler/groessen.js';
@@ -105,6 +106,8 @@ const bild = (b) => {
     ...(b.art === 'koerper' && b.form === 'quaderbau' ? { koerper: () => `${b.teile.length === 1 ? `Quader ${b.teile[0].a} × ${b.teile[0].b} × ${b.teile[0].c}` : `Körper aus ${b.teile.length} Quadern (${b.teile.map((t) => `${t.a} × ${t.b} × ${t.c}`).join(', ')})`}${b.raster ? ' mit sichtbaren Einheitswürfeln' : ''}${b.zerlegt ? ', Zerlegung in zwei Farben mit Schnittlinie' : ''}${b.masse?.length ? `, Maße ${b.masse.map((x) => x.t).join(', ')}` : ''}` } : {}),
     ...(b.art === 'koerper' && b.form === 'wuerfelbau' ? { koerper: () => `Würfelbau aus ${b.wuerfel.length} Würfeln, Türme von vorne nach hinten: ${[...new Set(b.wuerfel.map((w) => w[1]))].sort().map((y) => [...new Set(b.wuerfel.map((w) => w[0]))].sort().map((x) => b.wuerfel.filter((w) => w[0] === x && w[1] === y).length).join(' ')).join(' / ')}` } : {}),
     ...(b.art === 'netz' && b.einheit ? { netz: () => `Netz eines Quaders, Flächenpaare in drei Farben, ${b.masse ? `Maße ${b.masse.map((x) => x.t).join(', ')}` : `Flächeninhalte in den Flächen: ${b.flaechen.map((f) => f.n).join(', ')} ${b.einheit}²`}` } : {}),
+    // Klasse 6, Kapitel 10 (ADR 0060)
+    vieleck: () => vieleckText(b),
   }[b.art];
   return ` _(Bild: ${text ? text() : b.art})_`;
 };

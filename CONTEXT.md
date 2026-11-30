@@ -400,6 +400,18 @@ _Avoid_: Vorwissen (für die Verknüpfung)
 Der Zahlenstrahl, sobald er negative Zahlen zeigt (ab Klasse 6 Kapitel 9). Die Null ist hervorgehoben. Ohne negative Zahlen heißt das Bild weiter Zahlenstrahl.
 _Avoid_: Zahlenstrahl (für negative Zahlen), Zahlenlinie
 
+**Höhe im Bild**:
+Die Höhe einer Figur in Klasse 6 Kapitel 10: gestrichelt, mit dem Zeichen für den rechten Winkel an der Grundseite. Liegt ihr Fuß außerhalb der Figur, ist die Grundseite gestrichelt verlängert. Die schräge Seite ist nie die Höhe.
+_Avoid_: Lot, Senkrechte (für die Höhe einer Figur)
+
+**Wert der π-Taste**:
+Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch.
+_Avoid_: Rundungsfehler, ungefähr richtig
+
+**Kreisteil**:
+Ein Halbkreis oder Viertelkreis als Teil einer zusammengesetzten Figur, auch ein ausgeschnittener Kreis (Loch).
+_Avoid_: Kreissektor, Bogen (für die Fläche)
+
 **Vorzeichenknopf**:
 Der Knopf „±“ neben jedem Zahlenfeld und jeder Brucheingabe der Aufgaben aus Klasse 6 Kapitel 9 und Klasse 7 Kapitel 1 (Rationale Zahlen) und ihren Abstechern, auch wenn sie später als Brücke kommen. In allen anderen Aufgaben tippt der Schüler das Minus selbst. Er setzt das Minus vor die Zahl und nimmt es wieder weg. Getippt zählen Bindestrich, Minuszeichen und Halbgeviertstrich gleich.
 _Avoid_: Minus-Taste, Plusminus-Feld

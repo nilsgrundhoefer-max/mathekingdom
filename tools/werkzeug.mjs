@@ -436,6 +436,14 @@ const KIND = {
   'prozent-als-grad': 'Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°.',
   'streifen-laenge-als-anteil': 'Du teilst die Länge im Streifen jetzt durch die ganze Länge.',
   'stichprobe-einseitig': 'Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen.',
+  // Klasse 6, Kapitel 10 (ADR 0060)
+  'hoehe-schraege-seite': 'Du nimmst jetzt die Höhe und nicht die schräge Seite.',
+  'halbieren-vergessen': 'Du teilst im Dreieck und im Trapez jetzt am Ende durch 2.',
+  'formel-verwechselt': 'Du nimmst jetzt für jede Figur die passende Formel.',
+  'trapez-nur-eine-seite': 'Du addierst im Trapez jetzt zuerst beide parallelen Seiten.',
+  'pi-vergessen': 'Du rechnest beim Kreis jetzt mit π.',
+  'teilflaeche-vergessen': 'Du rechnest jetzt jede Teilfläche mit.',
+  'halbkreis-ganz': 'Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt die Fachbegriffe der Rechenart.', 'Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo?'),
@@ -730,6 +738,14 @@ export const fehlvorstellungen = {
   'prozent-als-grad': fv('Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°).', 'Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°.'),
   'streifen-laenge-als-anteil': fv('Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist.', 'Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil.'),
   'stichprobe-einseitig': fv('Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein).', 'Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht.'),
+  // Klasse 6, Kapitel 10 (ADR 0060)
+  'hoehe-schraege-seite': fv('Rechnet mit der schrägen Seite statt mit der Höhe.', 'Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht.'),
+  'halbieren-vergessen': fv('Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht).', 'Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2.'),
+  'formel-verwechselt': fv('Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2.', 'Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2.'),
+  'trapez-nur-eine-seite': fv('Rechnet im Trapez nur mit einer der beiden parallelen Seiten.', 'Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2.'),
+  'pi-vergessen': fv('Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser).', 'Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r.'),
+  'teilflaeche-vergessen': fv('Lässt bei einer zusammengesetzten Figur eine Teilfläche weg.', 'Nummeriere die Teilflächen. Rechne jede aus und addiere alle.'),
+  'halbkreis-ganz': fv('Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis.', 'Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

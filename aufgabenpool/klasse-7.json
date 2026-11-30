@@ -1372,6 +1372,41 @@
    "beschreibung": "Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein).",
    "hinweis": "Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht.",
    "kind": "Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen."
+  },
+  "hoehe-schraege-seite": {
+   "beschreibung": "Rechnet mit der schrägen Seite statt mit der Höhe.",
+   "hinweis": "Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht.",
+   "kind": "Du nimmst jetzt die Höhe und nicht die schräge Seite."
+  },
+  "halbieren-vergessen": {
+   "beschreibung": "Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht).",
+   "hinweis": "Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2.",
+   "kind": "Du teilst im Dreieck und im Trapez jetzt am Ende durch 2."
+  },
+  "formel-verwechselt": {
+   "beschreibung": "Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2.",
+   "hinweis": "Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2.",
+   "kind": "Du nimmst jetzt für jede Figur die passende Formel."
+  },
+  "trapez-nur-eine-seite": {
+   "beschreibung": "Rechnet im Trapez nur mit einer der beiden parallelen Seiten.",
+   "hinweis": "Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2.",
+   "kind": "Du addierst im Trapez jetzt zuerst beide parallelen Seiten."
+  },
+  "pi-vergessen": {
+   "beschreibung": "Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser).",
+   "hinweis": "Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r.",
+   "kind": "Du rechnest beim Kreis jetzt mit π."
+  },
+  "teilflaeche-vergessen": {
+   "beschreibung": "Lässt bei einer zusammengesetzten Figur eine Teilfläche weg.",
+   "hinweis": "Nummeriere die Teilflächen. Rechne jede aus und addiere alle.",
+   "kind": "Du rechnest jetzt jede Teilfläche mit."
+  },
+  "halbkreis-ganz": {
+   "beschreibung": "Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis.",
+   "hinweis": "Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4.",
+   "kind": "Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis."
   }
  },
  "kompetenzen": {
@@ -62299,6 +62334,166 @@
     "meilenstein": "6.9.5"
    },
    {
+    "wort": "Grundseite",
+    "erklaerung": "Die Seite, auf der die Höhe senkrecht steht. Jede Seite kann Grundseite sein.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "senkrecht",
+    "erklaerung": "Zwei Linien stehen senkrecht aufeinander, wenn sie einen rechten Winkel bilden.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "Flächeninhalt",
+    "erklaerung": "So viel Platz nimmt eine Fläche ein. Er wird in Flächeneinheiten wie cm² oder m² gemessen.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "stumpfer Winkel",
+    "erklaerung": "Ein Winkel, der größer als 90° und kleiner als 180° ist.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "Skizze",
+    "erklaerung": "Eine schnelle Zeichnung. Die Längen sind nicht genau, die Maße stehen dabei.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "Giebel",
+    "erklaerung": "Die dreieckige Wand oben an einem Haus, unter dem Dach.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "Wimpel",
+    "erklaerung": "Eine kleine Fahne, oft in Form von einem Dreieck.",
+    "meilenstein": "6.10.1"
+   },
+   {
+    "wort": "Parallelogramm",
+    "erklaerung": "Ein Viereck, bei dem die gegenüberliegenden Seiten parallel und gleich lang sind.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "parallel",
+    "erklaerung": "Zwei Linien sind parallel, wenn sie überall denselben Abstand haben.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "Umfang",
+    "erklaerung": "Die Länge vom ganzen Rand einer Figur.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "begründen",
+    "erklaerung": "Erklären, warum etwas stimmt.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "verdoppeln",
+    "erklaerung": "Mal 2 nehmen.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "halbieren",
+    "erklaerung": "Durch 2 teilen.",
+    "meilenstein": "6.10.2"
+   },
+   {
+    "wort": "Trapez",
+    "erklaerung": "Ein Viereck mit zwei parallelen Seiten. Sie heißen hier a und c.",
+    "meilenstein": "6.10.3"
+   },
+   {
+    "wort": "Querschnitt",
+    "erklaerung": "Die Fläche, die man sieht, wenn man etwas gerade durchschneidet.",
+    "meilenstein": "6.10.3"
+   },
+   {
+    "wort": "Ar",
+    "erklaerung": "Eine Flächeneinheit: 1 a = 100 m². Ein Quadrat mit 10 m Seitenlänge ist 1 a groß.",
+    "meilenstein": "6.10.3"
+   },
+   {
+    "wort": "Hochbeet",
+    "erklaerung": "Ein Beet in einem Kasten, bei dem die Erde höher liegt als der Boden.",
+    "meilenstein": "6.10.3"
+   },
+   {
+    "wort": "Kreis",
+    "erklaerung": "Alle Punkte, die von einem Mittelpunkt gleich weit entfernt sind.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Mittelpunkt",
+    "erklaerung": "Der Punkt genau in der Mitte vom Kreis. Er heißt oft M.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Radius",
+    "erklaerung": "Die Strecke vom Mittelpunkt bis zur Kreislinie. Kurz: r.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Durchmesser",
+    "erklaerung": "Die Strecke durch den Mittelpunkt von Kreislinie zu Kreislinie. Kurz: d. Er ist doppelt so lang wie der Radius.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Kreislinie",
+    "erklaerung": "Der Rand vom Kreis.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Kreiszahl π",
+    "erklaerung": "Die Zahl, mit der man am Kreis rechnet. Man liest sie „Pi“. Sie ist ungefähr 3,14.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Halbkreis",
+    "erklaerung": "Die Hälfte von einem Kreis.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Viertelkreis",
+    "erklaerung": "Ein Viertel von einem Kreis.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Kreisring",
+    "erklaerung": "Die Fläche zwischen einem großen und einem kleinen Kreis mit demselben Mittelpunkt.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "Umdrehung",
+    "erklaerung": "Ein Rad dreht sich einmal ganz herum.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "überschlagen",
+    "erklaerung": "Mit einfachen Zahlen ungefähr rechnen.",
+    "meilenstein": "6.10.4"
+   },
+   {
+    "wort": "zusammengesetzte Figur",
+    "erklaerung": "Eine Figur, die aus mehreren einfachen Figuren besteht.",
+    "meilenstein": "6.10.5"
+   },
+   {
+    "wort": "Teilfläche",
+    "erklaerung": "Ein Teil von einer zerlegten Figur.",
+    "meilenstein": "6.10.5"
+   },
+   {
+    "wort": "Rundbogen",
+    "erklaerung": "Ein Bogen in Form von einem Halbkreis, zum Beispiel oben an einem Fenster oder Tor.",
+    "meilenstein": "6.10.5"
+   },
+   {
+    "wort": "Abfall",
+    "erklaerung": "Der Rest, der beim Ausschneiden oder Aussägen übrig bleibt.",
+    "meilenstein": "6.10.5"
+   },
+   {
     "wort": "Körper",
     "erklaerung": "Eine Form, die man anfassen kann, zum Beispiel ein Würfel oder eine Kugel."
    },
@@ -62660,16 +62855,6 @@
     "meilenstein": "5.4.1"
    },
    {
-    "wort": "verdoppeln",
-    "erklaerung": "Mal 2 rechnen. Das Doppelte von 13 ist 26.",
-    "meilenstein": "5.4.1"
-   },
-   {
-    "wort": "halbieren",
-    "erklaerung": "Durch 2 teilen. Die Hälfte von 26 ist 13.",
-    "meilenstein": "5.4.1"
-   },
-   {
     "wort": "Quadratzahl",
     "erklaerung": "Eine Zahl mal sich selbst. 6 · 6 = 36, also ist 36 eine Quadratzahl.",
     "meilenstein": "5.4.1"
@@ -62795,11 +62980,6 @@
     "meilenstein": "5.5.1"
    },
    {
-    "wort": "senkrecht",
-    "erklaerung": "Zwei Linien sind senkrecht zueinander, wenn sie einen rechten Winkel bilden.",
-    "meilenstein": "5.5.2"
-   },
-   {
     "wort": "rechter Winkel",
     "erklaerung": "Die Ecke eines Blattes Papier. Das Geodreieck hat auch einen.",
     "meilenstein": "5.5.2"
@@ -62823,11 +63003,6 @@
     "wort": "orthogonal",
     "erklaerung": "Das Fachwort für senkrecht zueinander.",
     "meilenstein": "5.5.2"
-   },
-   {
-    "wort": "parallel",
-    "erklaerung": "Zwei Linien sind parallel zueinander, wenn sie überall gleich weit auseinander liegen.",
-    "meilenstein": "5.5.3"
    },
    {
     "wort": "Parallele",
@@ -62950,11 +63125,6 @@
     "meilenstein": "5.5.7"
    },
    {
-    "wort": "Parallelogramm",
-    "erklaerung": "Ein Viereck, bei dem die Seiten gegenüber parallel sind.",
-    "meilenstein": "5.5.8"
-   },
-   {
     "wort": "Raute",
     "erklaerung": "Ein Parallelogramm mit vier gleich langen Seiten.",
     "meilenstein": "5.5.8"
@@ -62968,11 +63138,6 @@
     "wort": "Sonderfall",
     "erklaerung": "Eine Figur mit noch mehr Eigenschaften. Das Quadrat ist ein Sonderfall des Rechtecks.",
     "meilenstein": "5.5.8"
-   },
-   {
-    "wort": "Trapez",
-    "erklaerung": "Ein Viereck mit zwei parallelen Seiten.",
-    "meilenstein": "5.5.9"
    },
    {
     "wort": "Drachen",
@@ -63175,31 +63340,6 @@
     "meilenstein": "5.6.X1"
    },
    {
-    "wort": "Kreis",
-    "erklaerung": "Eine runde Figur. Alle Punkte am Rand sind gleich weit vom Mittelpunkt entfernt.",
-    "meilenstein": "5.7.1"
-   },
-   {
-    "wort": "Mittelpunkt",
-    "erklaerung": "Der Punkt in der Mitte des Kreises. Er heißt M.",
-    "meilenstein": "5.7.1"
-   },
-   {
-    "wort": "Kreislinie",
-    "erklaerung": "Der runde Rand des Kreises.",
-    "meilenstein": "5.7.1"
-   },
-   {
-    "wort": "Radius",
-    "erklaerung": "Die Strecke vom Mittelpunkt bis zur Kreislinie. Man schreibt r.",
-    "meilenstein": "5.7.1"
-   },
-   {
-    "wort": "Durchmesser",
-    "erklaerung": "Die Strecke einmal ganz durch den Kreis, durch den Mittelpunkt. Man schreibt d.",
-    "meilenstein": "5.7.1"
-   },
-   {
     "wort": "Zirkel",
     "erklaerung": "Ein Werkzeug zum Zeichnen von Kreisen.",
     "meilenstein": "5.7.1"
@@ -63207,11 +63347,6 @@
    {
     "wort": "Kreismuster",
     "erklaerung": "Ein Bild aus mehreren Kreisen.",
-    "meilenstein": "5.7.1"
-   },
-   {
-    "wort": "Halbkreis",
-    "erklaerung": "Die Hälfte eines Kreises.",
     "meilenstein": "5.7.1"
    },
    {
@@ -63360,16 +63495,6 @@
     "meilenstein": "5.7.X2"
    },
    {
-    "wort": "Flächeninhalt",
-    "erklaerung": "So viel Platz hat eine Fläche. Man zählt, wie viele Kästchen sie bedeckt.",
-    "meilenstein": "5.8.1"
-   },
-   {
-    "wort": "Umfang",
-    "erklaerung": "Die Länge des Randes einer Figur, einmal ganz herum.",
-    "meilenstein": "5.8.1"
-   },
-   {
     "wort": "Kästchen",
     "erklaerung": "Ein kleines Quadrat im Karogitter.",
     "meilenstein": "5.8.1"
@@ -63410,11 +63535,6 @@
     "meilenstein": "5.8.2"
    },
    {
-    "wort": "Ar",
-    "erklaerung": "Eine Flächeneinheit für Gärten und Felder. Man schreibt a. 1 a = 100 m².",
-    "meilenstein": "5.8.2"
-   },
-   {
     "wort": "Hektar",
     "erklaerung": "Eine Flächeneinheit für große Felder und Wälder. Man schreibt ha. 1 ha = 100 a.",
     "meilenstein": "5.8.2"
@@ -63428,16 +63548,6 @@
     "wort": "verdoppelt",
     "erklaerung": "Doppelt so groß wie vorher. Aus 5 wird 10.",
     "meilenstein": "5.8.3"
-   },
-   {
-    "wort": "Teilfläche",
-    "erklaerung": "Ein Stück einer Figur nach dem Zerlegen.",
-    "meilenstein": "5.8.4"
-   },
-   {
-    "wort": "Skizze",
-    "erklaerung": "Eine Zeichnung mit Maßen, die nicht genau maßstäblich ist.",
-    "meilenstein": "5.8.4"
    },
    {
     "wort": "Rahmen",
