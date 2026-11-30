@@ -4,6 +4,7 @@
 // Eine Dezimalzahl steht mit Komma: „0,25“. Gerechnet wird mit ganzen Zählern und Nennern, nie mit Kommazahlen des Rechners.
 
 import { NACHBESSERN_TERM } from './term.js';
+import { NACHBESSERN_GLEICHUNG } from './gleichung.js';
 
 export const STRICH = '⁄';
 export const SCHMAL = ' ';
@@ -87,6 +88,8 @@ export function pruefeBruch(aufgabe, eingabe) {
 export const NACHBESSERN = {
   // Klasse 7, Kapitel 3 (ADR 0061): Der Term ist gleichwertig, aber noch nicht fertig, oder er lässt sich nicht lesen.
   ...NACHBESSERN_TERM,
+  // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette und Lösung einer Gleichung.
+  ...NACHBESSERN_GLEICHUNG,
   kuerzen: 'Fast richtig: Dein Bruch hat den richtigen Wert. Kürze ihn noch so weit wie möglich. Das kostet dich keinen Versuch.',
   gemischt: 'Fast richtig: Der Wert stimmt. Schreibe die Zahl noch als gemischte Zahl: erst die Ganzen, dahinter einen Bruch, der kleiner als 1 ist. Das kostet dich keinen Versuch.',
   // Klasse 6, Kapitel 6 (ADR 0049): richtiger Wert, aber nicht in der verlangten Einheit.

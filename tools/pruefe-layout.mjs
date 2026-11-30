@@ -14,6 +14,8 @@
 // Klasse 7 Kapitel 1 (ADR 0043) wird ebenso mit Text, Kontoauszug und Eingabe gezeichnet. Dort gilt zusätzlich:
 // - an Zahlengerade, Thermometer und Koordinatensystem überdeckt keine Beschriftung eine andere, nichts ragt über die Karte hinaus.
 // Klasse 7 Kapitel 3 (ADR 0061) wird mit Text und Term-Eingabe gezeichnet: Im Streckenbild und im Rechteckbild passt jede Beschriftung in ihr Stück.
+// Klasse 7 Kapitel 4 (ADR 0062) wird mit Text und Gleichungseingabe gezeichnet: Auf der Waage liegt jedes Stück ganz auf seiner Schale,
+// keine Beschriftung überdeckt eine andere, und die Umformungskette ragt nicht aus der Karte.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';
@@ -35,10 +37,10 @@ window.zeichne = (aufgaben) => {
   document.head.append(h('style', {}, stil));
   const halter = document.getElementById('mathekingdom');
   halter.replaceChildren(...aufgaben.map((auf) => h('section', { class: 'karte', 'data-aufgabe': auf.id },
-    /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf.lernziel) && auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, auf.text),
+    /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3|7\\.4)\\./.test(auf.lernziel) && auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, auf.text),
     auf.bild && h('div', { class: 'bildrahmen zumtext' }, aufgabenBild(auf.bild)),
     auf.daten && /^7\\.1\\./.test(auf.lernziel) && h('div', { class: 'bildrahmen zumtext' }, datenTabelle(auf.daten)),
-    (['winkel', 'gitter'].includes(auf.format) || /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf.lernziel)) && h('form', { class: 'antwort' }, eingabefelder(auf, { eingaben: [], reihenfolge: auf.paare?.map((p) => p.rechts) ?? null }, false)))));
+    (['winkel', 'gitter'].includes(auf.format) || /^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3|7\\.4)\\./.test(auf.lernziel)) && h('form', { class: 'antwort' }, eingabefelder(auf, { eingaben: [], reihenfolge: auf.paare?.map((p) => p.rechts) ?? null }, false)))));
 };
 // Prüft alle Bilder einer Aufgabe und liefert Mängel als Text.
 // ABSTAND (ADR 0055): So viele Pixel bleiben zwischen zwei Beschriftungen mindestens frei.
@@ -47,7 +49,7 @@ window.pruefe = (soll, pc) => {
   const maengel = [];
   for (const sec of document.querySelectorAll('section[data-aufgabe]')) {
     const id = sec.dataset.aufgabe, auf = soll[id];
-    if (/^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3)\\./.test(auf?.lernziel ?? '')) {
+    if (/^(5\\.9|6\\.1|6\\.3|6\\.6|7\\.1|7\\.3|7\\.4)\\./.test(auf?.lernziel ?? '')) {
       const karte = sec.getBoundingClientRect();
       // Bruchbilder nachzählen.
       const zaehle = (svg, figuren, was) => {
@@ -89,6 +91,18 @@ window.pruefe = (soll, pc) => {
         const r = t.getBoundingClientRect(), cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2, st = stuecke.find((q) => cx > q.left && cx < q.right && cy > q.top && cy < q.bottom);
         if (!st || r.left < st.left + 1 || r.right > st.right - 1) maengel.push(id + ': „' + t.textContent + '“ passt nicht in sein Stück');
       }
+    }
+    // Klasse 7 Kapitel 4 (ADR 0062): Jedes Stück auf der Waage steht auf seiner Schale (zwischen deren Enden), die Kette ragt nicht aus der Karte.
+    if (/^7\\.4\\./.test(auf?.lernziel ?? '')) {
+      for (const svg of sec.querySelectorAll('svg.waagebild')) {
+        const schalen = [...svg.querySelectorAll('path.schale')].map((x) => x.getBoundingClientRect());
+        for (const st of svg.querySelectorAll('path.saeckchen, path.gewicht, rect.paket')) {
+          const r = st.getBoundingClientRect(), cx = (r.left + r.right) / 2;
+          if (!schalen.some((q) => r.left >= q.left - 1 && r.right <= q.right + 1 && cx > q.left && cx < q.right)) { maengel.push(id + ': Stück auf der Waage liegt neben der Schale'); break; }
+        }
+      }
+      const karte4 = sec.getBoundingClientRect();
+      for (const el of sec.querySelectorAll('ol.kette, .kettenzeile, .glzeile, .zeichentasten')) { const r = el.getBoundingClientRect(); if (r.width && r.right > karte4.right + 1) { maengel.push(id + ': ' + el.className + ' ragt aus der Karte'); break; } }
     }
     // Am PC (ADR 0055) ist jedes Bild ohne Schieben ganz zu sehen. Lange Zahlenstrahlen und Tabellen mit eigenem Schieberahmen sind ausgenommen.
     if (pc) for (const r of sec.querySelectorAll('.bildrahmen')) if (r.scrollWidth > r.clientWidth + 1 && !r.querySelector('svg.zahlenstrahl:not(.kurz)')) maengel.push(id + ': Bild ist ' + (r.scrollWidth - r.clientWidth) + ' Pixel zu breit für die Karte');

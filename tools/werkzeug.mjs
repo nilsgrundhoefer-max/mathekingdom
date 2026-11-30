@@ -454,6 +454,14 @@ const KIND = {
   'term-aneinandergereiht': 'Du weißt jetzt: 3x heißt 3 mal x.',
   'variable-als-gegenstand': 'Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding.',
   'term-nicht-fertig': 'Du schreibst einen Term jetzt so kurz wie möglich.',
+  // Klasse 7, Kapitel 4 (ADR 0062)
+  'gl-eine-seite': 'Du rechnest jetzt auf beiden Seiten dasselbe.',
+  'gl-gegenoperation': 'Du machst jetzt das Gegenteil von dem, was am x steht.',
+  'gl-teilen-statt': 'Du teilst jetzt durch die Zahl vor dem x.',
+  'probe-umgeformt': 'Du machst die Probe jetzt immer mit der ersten Gleichung.',
+  'gl-x-falsch-festgelegt': 'Du schreibst jetzt zuerst auf, wofür x steht.',
+  'gl-keine-loesung-null': 'Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes.',
+  'gl-seitenwert-statt-x': 'Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt die Fachbegriffe der Rechenart.', 'Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo?'),
@@ -764,6 +772,14 @@ export const fehlvorstellungen = {
   'term-aneinandergereiht': fv('Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34).', 'Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x.'),
   'variable-als-gegenstand': fv('Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl.', 'Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding.'),
   'term-nicht-fertig': fv('Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist.', 'Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.'),
+  // Klasse 7, Kapitel 4 (ADR 0062)
+  'gl-eine-seite': fv('Formt nur eine Seite der Gleichung um.', 'Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen.'),
+  'gl-gegenoperation': fv('Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :).', 'Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten.'),
+  'gl-teilen-statt': fv('Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12).', '3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3.'),
+  'probe-umgeformt': fv('Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung.', 'Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen.'),
+  'gl-x-falsch-festgelegt': fv('Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf.', 'Schreib zuerst auf: x steht für … Was ist in der Frage gesucht?'),
+  'gl-keine-loesung-null': fv('Verwechselt „keine Lösung“ mit der Lösung x = 0.', 'x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung.'),
+  'gl-seitenwert-statt-x': fv('Gibt den Wert einer Seite der Gleichung statt der Lösung für x an.', 'Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
@@ -794,6 +810,16 @@ export function term(text, loesung, variablen, fehler, hilfen, extra) {
   const gesehen = [loesung];
   const typischeFehler = (fehler ?? []).filter(([w]) => w != null && liesTerm(w) && !gesehen.some((x) => gleichwertig(x, w)) && gesehen.push(w)).map(([wert, fehlvorstellung]) => ({ wert, fehlvorstellung }));
   return { format: 'term', text, loesung, variablen, typischeFehler, hilfen, ...mit(extra) };
+}
+// Klasse 7, Kapitel 4 (ADR 0062): Gleichung lösen. `gl` ist die Ausgangsgleichung, `loesung` die Lösung als Text („5“, „−2,5“, „7⁄2“),
+// `weg` 'kette' (Umformungskette) oder 'ergebnis' (nur x = …). `fehler` als [[Wert, Fehlvorstellung]]; was der Lösung gleicht oder doppelt ist, entfällt.
+// `extra`: schritte (Auswahl der Umformungen auf G), zeilen, probe, fuer, aufstellen, antwort, kettentext, ergebnistext.
+export function gleichung(text, gl, loesung, weg, fehler, hilfen, extra) {
+  const gesehen = new Set([String(loesung)]);
+  const typischeFehler = (fehler ?? []).filter(([w]) => w != null && !gesehen.has(String(w)) && gesehen.add(String(w))).map(([wert, fehlvorstellung]) => ({ wert: String(wert), fehlvorstellung }));
+  // Nachweis: Der Prüfer rechnet die Lösung der Gleichung ohnehin selbst nach (tools/pruefe-gleichungen.mjs).
+  const nachweis = [...(extra?.nachweis ?? []), { art: 'frei', grund: `${gl} hat die Lösung ${loesung}` }];
+  return { format: 'gleichung', text, gleichung: gl, loesung: String(loesung), weg, typischeFehler, hilfen, ...mit(extra), nachweis };
 }
 export const L = (name) => ({ luecke: name });
 export const tabelle = (text, kopf, zeilen, werte, hilfen, extra) => ({
@@ -1217,7 +1243,7 @@ export const KOMPETENZEN = {
 // Lernziele, deren Aufgaben im Kern eine andere Kompetenz als das Rechnen verlangen.
 const KOMPETENZ_LERNZIEL = {
   kommunizieren: ['6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
-  modellieren: ['7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
+  modellieren: ['7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
   'probleme-loesen': ['6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
   argumentieren: ['6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
 };
@@ -1243,7 +1269,7 @@ export function kompetenzVon(lernziel, a) {
 
 // ---------- Aufgaben sammeln ----------
 export const aufgaben = [];
-const schluessel = (a) => a.text + JSON.stringify(a.optionen?.map((o) => o.text).sort() ?? '') + JSON.stringify([a.strahl, a.tabelle, a.diagramm, a.paare, a.bild && { ...a.bild, saat: 0 }, a.daten, a.urliste, a.zeilen, a.karten && [...a.karten].sort(), a.gitter, a.bedingung, a.faerben, a.teile?.map((t) => t.text)].filter(Boolean));
+const schluessel = (a) => a.text + JSON.stringify(a.optionen?.map((o) => o.text).sort() ?? '') + JSON.stringify([a.strahl, a.tabelle, a.diagramm, a.paare, a.bild && { ...a.bild, saat: 0 }, a.daten, a.urliste, a.zeilen, a.karten && [...a.karten].sort(), a.gitter, a.bedingung, a.faerben, a.teile?.map((t) => t.text), a.gleichung].filter(Boolean));
 // Heftaufgabe (Nils, 2026-11-25, ADR 0047): Eine Aufgabe, die im Heft bearbeitet wird, trägt das Kennzeichen `heftaufgabe`.
 // Das Dashboard zeigt darüber das Heftband. Erkannt wird sie an ihrem Auftrag: „Im Heft: …“ oder „Zeichne … in dein Heft“.
 export const HEFTAUFTRAG = /(?:^|\n|[.:!] )Im Heft:|\b(?:Zeichne|Konstruiere|Rechne|Dividiere|Multipliziere|Addiere|Subtrahiere)\b[^.?!\n]*?\b(?:in dein Heft|ins Heft|im Heft)\b/;

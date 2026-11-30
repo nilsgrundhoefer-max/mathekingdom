@@ -31,6 +31,10 @@ import { zusammenfassen } from './aufgaben/7-3-2-zusammenfassen.mjs';
 import { produkte } from './aufgaben/7-3-3-produkte.mjs';
 import { klammern } from './aufgaben/7-3-4-klammern.mjs';
 import { ausmultiplizieren } from './aufgaben/7-3-5-ausmultiplizieren.mjs';
+import { probieren } from './aufgaben/7-4-1-probieren.mjs';
+import { umformen } from './aufgaben/7-4-2-umformen.mjs';
+import { klammern as klammerGleichungen } from './aufgaben/7-4-3-klammern.mjs';
+import { sachaufgaben } from './aufgaben/7-4-4-sachaufgaben.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -63,6 +67,11 @@ const ERZEUGER = [
   [73373373, produkte],
   [73473473, klammern],
   [73573573, ausmultiplizieren],
+  // Kapitel 4 (ADR 0062)
+  [74174174, probieren],
+  [74274274, umformen],
+  [74374374, klammerGleichungen],
+  [74474474, sachaufgaben],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).

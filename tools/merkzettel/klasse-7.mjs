@@ -51,4 +51,13 @@ export const merkzettel7 = {
   '7.3.4-K2': { regel: 'Löse zuerst die Klammer auf. Fasse danach gleichartige Glieder zusammen.', beispiel: '7 − (2x − 3)\n= 7 − 2x + 3\n= 10 − 2x' },
   '7.3.5-D1': { regel: 'Beim Ausmultiplizieren nimmst du den Faktor vor der Klammer mit jedem Glied in der Klammer mal.', beispiel: '3 · (2a + 5) = 6a + 15\n(−2) · (x − 4) = −2x + 8' },
   '7.3.5-D2': { regel: 'Multipliziere erst aus und fasse dann zusammen. Zwei Terme sind gleichwertig, wenn sie für jede eingesetzte Zahl denselben Wert haben.', beispiel: '2 · (x + 3) + 4x\n= 2x + 6 + 4x\n= 6x + 6' },
+  // 7.4 Gleichungen (ADR 0062)
+  '7.4.1-P1': { regel: 'Setze die Zahl für x ein und rechne beide Seiten aus. Sind beide Seiten gleich, ist die Zahl eine Lösung.', beispiel: '3 · x + 5 = 20 für x = 5:\n3 · 5 + 5 = 20\nBeide Seiten sind 20. x = 5 ist eine Lösung.' },
+  '7.4.1-P2': { regel: 'Setze nacheinander Zahlen für x ein. Ist die linke Seite zu klein, nimm eine größere Zahl.', beispiel: '2 · x + 3 = 11\nx = 3: 2 · 3 + 3 = 9, zu klein\nx = 4: 2 · 4 + 3 = 11, passt' },
+  '7.4.2-U1': { regel: 'Mach rückgängig, was am x steht, und rechne auf beiden Seiten dasselbe. Zuerst das Plus oder Minus, dann das Mal.', beispiel: '3x + 4 = 19 | −4\n3x = 15 | :3\nx = 5' },
+  '7.4.2-U2': { regel: 'Bring alle x auf eine Seite und alle Zahlen auf die andere. Mach am Ende die Probe mit der ersten Gleichung.', beispiel: '5x − 7 = 2x + 8 | −2x\n3x − 7 = 8 | +7\n3x = 15 | :3\nx = 5' },
+  '7.4.3-K1': { regel: 'Multipliziere zuerst die Klammer aus. Löse dann die Gleichung wie gewohnt.', beispiel: '3 · (x + 2) = 21\n3x + 6 = 21 | −6\n3x = 15 | :3\nx = 5' },
+  '7.4.3-K2': { regel: 'Bei einer Minusklammer dreht sich jedes Zeichen in der Klammer um. Fasse danach zusammen und forme um.', beispiel: '10 − (x − 2) = 7\n10 − x + 2 = 7\n12 − x = 7 | +x − 7\n5 = x' },
+  '7.4.4-S1': { regel: 'Lege fest, wofür x steht. Übersetze den Text Stück für Stück in eine Gleichung und löse sie.', beispiel: 'Das Dreifache einer Zahl plus 4 ergibt 31.\n3x + 4 = 31\nx = 9' },
+  '7.4.4-S2': { regel: 'Schreibe auf, wofür x steht, stelle die Gleichung auf und löse sie. Prüfe am Text und antworte im Satz.', beispiel: '20 € je Person, 3 Betreuer, zusammen 240 €:\n20 · (x + 3) = 240\nx = 9. Es sind 9 Kinder dabei.' },
 };
