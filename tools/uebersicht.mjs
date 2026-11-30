@@ -115,6 +115,8 @@ const bild = (b) => {
     streckenbild: () => termBildText(b), rechteckbild: () => termBildText(b), plattenrand: () => termBildText(b), variablenfigur: () => termBildText(b),
     // Klasse 7, Kapitel 4 (ADR 0062)
     gleichungswaage: () => waageText(b),
+    // Klasse 7, Kapitel 5 (ADR 0063)
+    viereckhaus: () => `Haus der Vierecke${(b.offen ?? []).length ? `, offenes Feld: ${b.offen.join(', ')}` : ''}${(b.markiert ?? []).length ? `, hervorgehobener Pfeil: ${b.markiert.map(([von, nach]) => `${von} → ${nach}`).join(', ')}` : ''}`,
   }[b.art];
   return ` _(Bild: ${text ? text() : b.art})_`;
 };

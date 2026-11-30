@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1320 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1512 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1320).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1512).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -4132,6 +4132,680 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege x so fest, dass sich alle andere
 - `05` AFB II · _Modellieren_ · **[Heftaufgabe]** Im Heft: Lina hat 18 € und spart jede Woche 6 €. / Ali hat 12 € und spart jede Woche 8 €. / Stelle eine Gleichung auf. / Berechne die Wochen bis zum Gleichstand. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: 3⁄7 (gl-gegenoperation).
 - `06` AFB III · _Modellieren_ · Lina hat 38 € und spart jede Woche 4 €. / Emre hat 20 € und spart jede Woche 6 €. / Berechne, wann beide gleich viel haben und wie viel das ist. _(x steht für (Auswahl: den Unterschied in Euro / das Geld in Euro / die Zahl der Wochen); Gleichung aufstellen: ▢ = 20 + 6x; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Nach 9 Wochen haben beide 74 €. / Nach 74 Wochen haben beide gleich viel. / Nach 10 Wochen haben beide 78 €.))_ Lösung: **x steht für die Zahl der Wochen; 38 + 4x = 20 + 6x; x = 9; Nach 9 Wochen haben beide 74 €.**. Typische Fehler: 1,8 (gl-gegenoperation).
 
+## 7.5.1-V1: Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.
+
+Grundlage, die F übt: Am Karogitter parallele Seiten, gleich lange Seiten und rechte Winkel eines Vierecks finden und den Namen wählen
+
+Baut auf: 5.5.7-V1 (Ich kann Rechteck und Quadrat erkennen, beschreiben und ergänzen.), 5.5.8-V2 (Ich kann Parallelogramm und Raute erkennen, beschreiben und ergänzen.), 5.5.9-V3 (Ich kann Drachen und Trapez erkennen, beschreiben und ergänzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? *Beispiel:* Vier rechte Winkel und vier gleich lange Seiten: Das ist ein Quadrat. *Lösungsschritt:* Zähle zuerst die Paare paralleler Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schau auf Seiten und Winkel. / Kreuze den Namen des Vierecks an. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (3|3) (8|3) (6|6) (1|6))_
+  - ☐ Rechteck
+  - ☐ Quadrat
+  - ☑ Parallelogramm
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schau auf Seiten und Winkel. / Kreuze den Namen des Vierecks an. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (1|4) (7|4) (5|7) (3|7))_
+  - ☐ Drachenviereck
+  - ☑ Trapez
+  - ☐ Raute
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle die rechten Winkel im Viereck. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (1|1) (5|1) (5|5) (1|5))_ Lösung: **4**. Typische Fehler: 2 (viereck-eigenschaft), 1 (viereck-eigenschaft).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze das Drachenviereck an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (3|1) (4|2) (3|4) (2|2), Figur B mit den Ecken (7|1) (11|1) (10|4) (8|4), Figur C mit den Ecken (14|1) (17|1) (16|5) (13|5))_
+  - ☐ Figur B
+  - ☐ Figur C
+  - ☑ Figur A
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Parallele Seiten haben überall den gleichen Abstand. / Zähle die Paare paralleler Seiten. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (1|1) (8|1) (6|3) (3|3))_ Lösung: **1**. Typische Fehler: 2 (viereck-eigenschaft).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze alle Vierecke mit vier gleich langen Seiten an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (1|2) (5|2) (5|4) (1|4), Figur B mit den Ecken (9|2) (11|3) (9|4) (7|3), Figur C mit den Ecken (14|2) (16|2) (16|4) (14|4))_
+  - ☑ Figur B
+  - ☑ Figur C
+  - ☐ Figur A
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? *Beispiel:* Vier rechte Winkel und vier gleich lange Seiten: Das ist ein Quadrat. *Lösungsschritt:* Zähle zuerst die Paare paralleler Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gleich viele Striche heißen: gleich lang. / Pfeilspitzen heißen: parallel. / Kreuze den Namen des Vierecks an. _(Bild: figur)_
+  - ☐ Parallelogramm
+  - ☑ Raute
+  - ☐ Rechteck
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Gleich viele Striche heißen: gleich lang. / Pfeilspitzen heißen: parallel. / Kreuze den Namen des Vierecks an. _(Bild: figur)_
+  - ☐ Trapez
+  - ☐ Quadrat
+  - ☑ Drachenviereck
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Viereck hat diese Eigenschaften. / Gegenüberliegende Seiten sind parallel. / Kreuze den Namen an. / Er muss sicher passen.
+  - ☑ Parallelogramm
+  - ☐ Rechteck
+  - ☐ Quadrat
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Gegenüberliegende Seiten sind gleich lang. / Trage die fehlenden Längen ein. / c = ▢ cm / d = ▢ cm _(Bild: figur)_ Lösung: c = **5**, d = **3**
+- `05` AFB II · _Argumentieren_ · Elif sagt: „Das ist kein Quadrat, denn es steht auf der Spitze.“ / Prüfe die Aussage am Bild. / Kreuze die richtige Antwort an. _(Bild: figur)_
+  - ☑ Falsch. / Es hat vier rechte Winkel und vier gleich lange Seiten. / Die Lage ist egal.
+  - ☐ Stimmt. / Ein Quadrat steht nie auf der Spitze.
+- `06` AFB III · _Argumentieren_ · Emre sagt: „Jedes Quadrat ist auch ein Rechteck.“ / Kreuze die richtige Antwort an.
+  - ☐ Falsch. / Im Quadrat sind alle Seiten gleich lang, im Rechteck nicht.
+  - ☑ Stimmt. / Jedes Quadrat hat vier rechte Winkel.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? *Lösungsschritt:* Zähle zuerst die Paare paralleler Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Namen des Vierecks an. _(Bild: figur)_
+  - ☐ gleichschenkliges Trapez
+  - ☐ Raute
+  - ☐ Drachenviereck
+  - ☑ Parallelogramm
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Steckbrief: Zwei Seiten sind parallel. Kreuze den Namen an, der sicher zu diesem Viereck passt.
+  - ☐ Quadrat
+  - ☐ Parallelogramm
+  - ☑ Trapez
+  - ☐ Rechteck
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Vierecke an, die immer vier gleich lange Seiten haben.
+  - ☑ Raute
+  - ☐ Rechteck
+  - ☐ Trapez
+  - ☐ Parallelogramm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Drachenviereck ABCD ist AC die Symmetrieachse. Es ist a = 4 cm und b = 5 cm. Gib c und d an. / c = ▢ cm / d = ▢ cm _(Bild: figur)_ Lösung: c = **5**, d = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Aussagen an, die für jedes Rechteck gelten.
+  - ☐ Es gibt zwei Paare gleich langer Nachbarseiten.
+  - ☑ Alle vier Winkel sind rechte Winkel.
+  - ☑ Gegenüberliegende Winkel sind gleich groß.
+  - ☑ Gegenüberliegende Seiten sind parallel.
+- `06` AFB III · _Argumentieren_ · Ida sagt: „Mein Viereck hat vier rechte Winkel. Also ist es ein Parallelogramm.“ Beurteile die Aussage. Kreuze die richtige Antwort an.
+  - ☑ Stimmt. Es ist ein Rechteck, und jedes Rechteck ist auch ein Parallelogramm.
+  - ☐ Falsch. Ein Parallelogramm hat keine rechten Winkel.
+  - ☐ Stimmt. Jedes Parallelogramm hat vier rechte Winkel.
+  - ☐ Falsch. Es ist ein Rechteck, und ein Rechteck ist kein Parallelogramm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein besonderes Viereck trägt auch die Namen aller Vierecke, deren Eigenschaften es hat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle Namen an, die auf das Viereck zutreffen. _(Bild: figur)_
+  - ☐ Rechteck
+  - ☑ Drachenviereck
+  - ☑ Raute
+  - ☑ Trapez
+  - ☑ Parallelogramm
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Für ein Viereck gilt: Gegenüberliegende Seiten sind parallel. Zwei benachbarte Seiten sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.
+  - ☐ Drachenviereck
+  - ☐ Trapez
+  - ☑ Raute
+  - ☐ Parallelogramm
+  - ☐ Quadrat
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat die Seiten a = 6 cm und b = 3 cm. Bestimme den Umfang. Lösung: **18 cm**. Typische Fehler: 12 (viereck-eigenschaft), 15 (viereck-eigenschaft).
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ole behauptet: „Ein Viereck mit vier gleich langen Seiten ist immer ein Quadrat.“ Widerlege die Behauptung. Kreuze das Gegenbeispiel an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (3|2) (5|3) (3|4) (1|3), Figur B mit den Ecken (8|1) (11|1) (11|5) (8|5), Figur C mit den Ecken (13|1) (17|1) (17|5) (13|5))_
+  - ☐ Figur B
+  - ☐ Figur C
+  - ☑ Figur A
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Aussagen an, die für jedes gleichschenklige Trapez gelten.
+  - ☑ Das Viereck ist achsensymmetrisch.
+  - ☐ Gegenüberliegende Winkel sind gleich groß.
+  - ☐ Es gibt zwei Paare gleich langer Nachbarseiten.
+  - ☐ Gegenüberliegende Seiten sind parallel.
+  - ☐ Alle vier Seiten sind gleich lang.
+- `06` AFB III · _Argumentieren_ · Begründe: Jede Raute ist auch ein Drachenviereck. Kreuze die richtige Begründung an.
+  - ☑ In der Raute sind alle Seiten gleich lang. Also gibt es auch zwei Paare gleich langer Nachbarseiten.
+  - ☐ Die Raute steht auf der Spitze wie ein Drachenviereck. Deshalb sehen beide Vierecke gleich aus.
+  - ☐ Jedes Drachenviereck hat vier gleich lange Seiten.
+  - ☐ Raute und Drachenviereck haben beide parallele Seiten.
+
+## 7.5.1-V2: Ich kann Diagonalen und Symmetrie von Vierecken beschreiben und ein Viereck aus seinen Eigenschaften bestimmen.
+
+Grundlage, die F übt: Am Karogitter die eingezeichneten Diagonalen vergleichen und Symmetrieachsen zählen
+
+Baut auf: 7.5.1-V1 (Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.), 5.5.6-A1 (Ich kann Symmetrieachsen erkennen und einzeichnen.), 5.5.9-V4 (Ich kann Vierecke nach ihren Eigenschaften ordnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* An einer Symmetrieachse kannst du die Figur falten. Beide Hälften liegen dann genau aufeinander. *Beispiel:* Ein Rechteck hat zwei Symmetrieachsen. Sie gehen durch die Mitten der Seiten. *Lösungsschritt:* Prüfe auch die Diagonalen: Liegen die Hälften beim Falten aufeinander?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle die Symmetrieachsen des Vierecks. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (4|1) (6|4) (4|7) (2|4))_ Lösung: **2**. Typische Fehler: 4 (diagonale-als-achse), 1 (viereck-eigenschaft).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonalen sind eingezeichnet. / Vergleiche ihre Längen. / Kreuze die richtige Aussage an. _(Bild: Karogitter 9 × 8; Punkte A(4|1), B(6|1), C(5|4), D(3|4); Strecke durch (4|1) und (5|4), Strecke durch (6|1) und (3|4); Figur mit den Ecken (4|1) (6|1) (5|4) (3|4))_
+  - ☑ Die Diagonalen sind verschieden lang.
+  - ☐ Die Diagonalen sind gleich lang.
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle die Symmetrieachsen des Vierecks. _(Bild: Karogitter 9 × 8; Figur F mit den Ecken (3|1) (5|5) (3|6) (1|5))_ Lösung: **1**. Typische Fehler: 2 (diagonale-als-achse).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze das Viereck ohne Symmetrieachse an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (1|1) (4|1) (5|4) (2|4), Figur B mit den Ecken (7|1) (11|1) (10|5) (8|5), Figur C mit den Ecken (15|1) (16|3) (15|5) (14|3))_
+  - ☐ Figur B
+  - ☐ Figur C
+  - ☑ Figur A
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonalen sind eingezeichnet. / Prüfe den Winkel zwischen ihnen. / Kreuze die richtige Aussage an. _(Bild: Karogitter 9 × 8; Punkte A(1|2), B(6|2), C(7|5), D(2|5); Strecke durch (1|2) und (7|5), Strecke durch (6|2) und (2|5); Figur mit den Ecken (1|2) (6|2) (7|5) (2|5))_
+  - ☑ Die Diagonalen sind nicht senkrecht zueinander.
+  - ☐ Die Diagonalen sind senkrecht zueinander.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze alle Vierecke mit genau zwei Symmetrieachsen an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (1|1) (5|1) (5|4) (1|4), Figur B mit den Ecken (9|2) (11|3) (9|4) (7|3), Figur C mit den Ecken (15|1) (17|2) (15|5) (13|2))_
+  - ☑ Figur A
+  - ☐ Figur C
+  - ☑ Figur B
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die Längen der Diagonalen. Schau auf den Winkel zwischen ihnen. *Beispiel:* Im Quadrat sind die Diagonalen gleich lang und senkrecht zueinander. *Lösungsschritt:* Der Punkt M teilt jede Diagonale. Vergleiche die beiden Teile.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist eine Raute. / Die Diagonalen sind eingezeichnet. / Kreuze alle richtigen Aussagen an. _(Bild: figur)_
+  - ☑ Die Diagonalen halbieren sich.
+  - ☐ Die Diagonalen sind gleich lang.
+  - ☑ Die Diagonalen sind senkrecht zueinander.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Quadrat. / Gib die Anzahl der Symmetrieachsen an. _(Bild: figur)_ Lösung: **4**. Typische Fehler: 2 (diagonale-als-achse), 1 (viereck-eigenschaft).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Rechteck. / Die Diagonale AC ist 7 cm lang. / Gib die Länge der Diagonale BD an. _(Bild: figur)_ Lösung: **7 cm**. Typische Fehler: 14 (viereck-eigenschaft), 6 (seite-diagonale-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Die Diagonalen halbieren sich im Punkt M. / Die Strecke AM ist 3 cm lang. / Berechne die Länge der Diagonale AC. _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 3 (viereck-eigenschaft), 5 (seite-diagonale-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Vierecke mit dieser Eigenschaft an. / Die Diagonalen sind immer senkrecht zueinander.
+  - ☑ Raute
+  - ☐ Parallelogramm
+  - ☐ Rechteck
+- `06` AFB III · _Argumentieren_ · Noah sagt: „Im Rechteck ist die Diagonale eine Symmetrieachse.“ / Prüfe die Aussage am Bild. / Kreuze die richtige Antwort an. _(Bild: figur)_
+  - ☐ Stimmt. / Die Diagonale teilt das Viereck in zwei gleiche Dreiecke.
+  - ☑ Falsch. / Beim Falten an der Diagonalen liegen die Hälften nicht aufeinander.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Halbieren sich die Diagonalen, ist es ein Parallelogramm. Jede weitere Eigenschaft macht es besonderer. *Lösungsschritt:* Halbieren sich die Diagonalen und sind sie gleich lang, ist es ein Rechteck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für die Diagonalen e und f eines Vierecks gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Die Diagonalen sind senkrecht zueinander. Kreuze den Namen an, der sicher passt.
+  - ☐ Raute
+  - ☑ Quadrat
+  - ☐ Rechteck
+  - ☐ Parallelogramm
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Aussagen an, die für jedes Parallelogramm gelten.
+  - ☐ Mindestens eine Diagonale ist Symmetrieachse.
+  - ☑ Das Viereck ist punktsymmetrisch.
+  - ☐ Die Diagonalen sind gleich lang.
+  - ☐ Die Diagonalen sind senkrecht zueinander.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Es ist e = 10 cm. Berechne die Länge der Strecke BM. _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 10 (viereck-eigenschaft), 20 (viereck-eigenschaft).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle punktsymmetrischen Vierecke an.
+  - ☑ Rechteck
+  - ☑ Raute
+  - ☑ Parallelogramm
+  - ☐ Drachenviereck
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Quadrat. Gib an, unter welchem Winkel sich die Diagonalen e und f schneiden. _(Bild: figur)_ Lösung: **90 °**. Typische Fehler: 45 (viereck-eigenschaft), 60 (viereck-eigenschaft), 180 (viereck-eigenschaft).
+- `06` AFB III · _Argumentieren_ · Ida sagt: „Wenn die Diagonalen eines Vierecks senkrecht zueinander sind, dann ist es eine Raute.“ Beurteile die Aussage. Kreuze die richtige Antwort an.
+  - ☐ Stimmt. Nur in der Raute sind die Diagonalen senkrecht zueinander. In allen anderen Vierecken sind sie schräg.
+  - ☐ Stimmt. In jeder Raute sind die Diagonalen senkrecht zueinander.
+  - ☑ Falsch. Auch im Drachenviereck sind die Diagonalen senkrecht zueinander. Dort halbieren sie sich aber nicht beide.
+  - ☐ Falsch. In der Raute sind die Diagonalen nicht senkrecht zueinander.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sicher passt der Name, den jedes Viereck mit diesen Eigenschaften trägt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Viereck gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.
+  - ☐ Drachenviereck
+  - ☑ Rechteck
+  - ☐ Raute
+  - ☐ Quadrat
+  - ☐ Parallelogramm
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale e bildet mit der Seite a einen Winkel von 30°. Bestimme den Winkel ε zwischen den Diagonalen bei M. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-eigenschaft), 150 (winkelsumme), 90 (seite-diagonale-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In der Raute ABCD ist α = 76°. Die Diagonalen schneiden sich in M. Bestimme den Winkel ε zwischen der Seite a und der Diagonalen f bei B. _(Bild: figur)_ Lösung: **52 °**. Typische Fehler: 38 (viereck-eigenschaft), 104 (winkel-gegenueber-benachbart), 90 (seite-diagonale-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Lina behauptet: „Ein Viereck mit gleich langen Diagonalen ist immer ein Rechteck.“ Widerlege die Behauptung. Kreuze das Gegenbeispiel an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (2|1) (4|1) (4|4) (2|4), Figur B mit den Ecken (7|1) (11|1) (11|5) (7|5), Figur C mit den Ecken (13|1) (17|1) (16|4) (14|4))_
+  - ☐ Figur A
+  - ☑ Figur C
+  - ☐ Figur B
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Vierecke an, bei denen mindestens eine Diagonale immer Symmetrieachse ist.
+  - ☑ Raute
+  - ☑ Quadrat
+  - ☐ Parallelogramm
+  - ☐ Rechteck
+  - ☑ Drachenviereck
+- `06` AFB III · _Argumentieren_ · In jedem Rechteck sind die Diagonalen gleich lang. Untersuche die Umkehrung: „Wenn die Diagonalen eines Vierecks gleich lang sind, dann ist es ein Rechteck.“ Kreuze die richtige Antwort an.
+  - ☐ Die Umkehrung ist richtig, denn jeder wahre Satz lässt sich umkehren.
+  - ☑ Die Umkehrung ist falsch. Ein gleichschenkliges Trapez hat gleich lange Diagonalen und ist kein Rechteck.
+  - ☐ Die Umkehrung ist falsch. Im Quadrat sind die Diagonalen gleich lang, und ein Quadrat ist kein Rechteck.
+  - ☐ Die Umkehrung ist richtig, weil nur Rechtecke gleich lange Diagonalen haben.
+
+## 7.5.X1-H1: Ich kann beschreiben, wie die Vierecke im Haus der Vierecke zusammenhängen, und Wenn-dann-Sätze prüfen.
+
+Grundlage, die F übt: Im Haus der Vierecke einem Pfeil folgen und den Satz „Jedes … ist auch ein …“ ergänzen
+
+Baut auf: 7.5.1-V1 (Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.), 5.5.9-V4 (Ich kann Vierecke nach ihren Eigenschaften ordnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau, welche Namen schon im Haus stehen. *Beispiel:* Unter dem Quadrat stehen Rechteck und Raute. *Lösungsschritt:* Der fehlende Name steht noch nicht im Haus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Haus der Vierecke fehlt ein Name. / Kreuze den fehlenden Namen an. _(Bild: Haus der Vierecke, offenes Feld: Parallelogramm)_
+  - ☑ Parallelogramm
+  - ☐ Rechteck
+  - ☐ Raute
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Pfeil ist hervorgehoben. / Kreuze den passenden Satz an. _(Bild: Haus der Vierecke, hervorgehobener Pfeil: Raute → Parallelogramm)_
+  - ☐ Jedes Parallelogramm ist auch ein Rechteck.
+  - ☐ Jedes Parallelogramm ist auch eine Raute.
+  - ☑ Jede Raute ist auch ein Parallelogramm.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Im Haus der Vierecke fehlt ein Name. / Kreuze den fehlenden Namen an. _(Bild: Haus der Vierecke, offenes Feld: Trapez)_
+  - ☑ Trapez
+  - ☐ Drachenviereck
+  - ☐ Quadrat
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schau ins Haus der Vierecke. / Folge dem Pfeil vom Rechteck aus. / Kreuze an, was jedes Rechteck auch ist. _(Bild: Haus der Vierecke)_
+  - ☑ Parallelogramm
+  - ☐ Raute
+  - ☐ Drachenviereck
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau ins Haus der Vierecke. / Folge allen Pfeilen von der Raute aus. / Kreuze alles an, was jede Raute auch ist. _(Bild: Haus der Vierecke)_
+  - ☐ Quadrat
+  - ☑ Trapez
+  - ☑ Drachenviereck
+- `06` AFB I · _Argumentieren_ · Ben sagt: „Jede Raute ist auch ein Parallelogramm.“ / Schau auf den hervorgehobenen Pfeil. / Kreuze die richtige Antwort an. _(Bild: Haus der Vierecke, hervorgehobener Pfeil: Raute → Parallelogramm)_
+  - ☐ Falsch. / Der Pfeil zeigt vom Parallelogramm zur Raute. / Nicht umgekehrt.
+  - ☑ Stimmt. / Der Pfeil zeigt von der Raute zum Parallelogramm.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Folge den Pfeilen zum leeren Feld und vom leeren Feld weg. *Beispiel:* Das Feld zwischen Quadrat und Parallelogramm ist ein Rechteck oder eine Raute. *Lösungsschritt:* Der fehlende Name steht noch nicht im Haus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Haus der Vierecke fehlt ein Name. / Kreuze den fehlenden Namen an. _(Bild: Haus der Vierecke, offenes Feld: Quadrat)_
+  - ☑ Quadrat
+  - ☐ Drachenviereck
+  - ☐ Parallelogramm
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schau ins Haus der Vierecke. / Kreuze alle richtigen Sätze an. _(Bild: Haus der Vierecke)_
+  - ☑ Jedes Quadrat ist auch ein Drachenviereck.
+  - ☐ Jedes Drachenviereck ist auch ein Trapez.
+  - ☐ Jedes Drachenviereck ist auch eine Raute.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schau ins Haus der Vierecke. / Folge allen Pfeilen vom Rechteck aus. / Zähle die Namen auf diesen Wegen. / Das Wort Viereck zählt nicht mit. _(Bild: Haus der Vierecke)_ Lösung: **2**. Typische Fehler: 3 (viereck-eigenschaft), 1 (sonderfall-uebersehen), 4 (wenn-dann-umgekehrt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an, was jedes Rechteck auch ist. _(Bild: Haus der Vierecke)_
+  - ☑ Trapez
+  - ☐ Quadrat
+  - ☐ Drachenviereck
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau ins Haus der Vierecke. / Von manchen Vierecken führt ein Weg zum Rechteck. / Kreuze alle diese Vierecke an. _(Bild: Haus der Vierecke)_
+  - ☐ Raute
+  - ☐ Parallelogramm
+  - ☑ Quadrat
+- `06` AFB III · _Argumentieren_ · Ida sagt: „Jede Raute ist auch ein Drachenviereck.“ / Prüfe die Aussage ohne Bild. / Kreuze die richtige Antwort an.
+  - ☐ Falsch. / Eine Raute sieht anders aus als ein Drachenviereck.
+  - ☑ Stimmt. / Im Haus der Vierecke führen die Pfeile von der Raute zum Drachenviereck.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Wenn-dann-Satz ist wahr, wenn im Haus der Vierecke ein Weg in Pfeilrichtung von der Bedingung zur Folge führt. *Lösungsschritt:* Wenn ein Viereck ein Quadrat ist, dann ist es auch eine Raute.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den wahren Wenn-dann-Satz an.
+  - ☑ Wenn ein Viereck ein Quadrat ist, dann ist es auch ein Rechteck.
+  - ☐ Wenn ein Viereck ein Rechteck ist, dann ist es auch ein Drachenviereck.
+  - ☐ Wenn ein Viereck ein Parallelogramm ist, dann ist es auch eine Raute.
+  - ☐ Wenn ein Viereck ein Drachenviereck ist, dann ist es auch ein Quadrat.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle wahren Wenn-dann-Sätze an.
+  - ☐ Wenn ein Viereck ein Parallelogramm ist, dann ist es auch ein Quadrat.
+  - ☑ Wenn ein Viereck ein Quadrat ist, dann ist es auch eine Raute.
+  - ☑ Wenn ein Viereck eine Raute ist, dann ist es auch ein Trapez.
+  - ☐ Wenn ein Viereck ein Rechteck ist, dann ist es auch eine Raute.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze den Satz „Ein Drachenviereck ist … ein Rechteck“ mit immer, manchmal oder nie. Kreuze den richtigen Satz an.
+  - ☑ Ein Drachenviereck ist manchmal ein Rechteck.
+  - ☐ Ein Drachenviereck ist nie ein Rechteck.
+  - ☐ Ein Drachenviereck ist immer ein Rechteck.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle Vierecke an, die immer auch ein Trapez sind.
+  - ☑ Rechteck
+  - ☑ Parallelogramm
+  - ☑ Raute
+  - ☐ Drachenviereck
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Satz „Jedes Trapez ist auch ein Parallelogramm.“ ist falsch. Kreuze das Gegenbeispiel an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (2|1) (4|1) (4|4) (2|4), Figur B mit den Ecken (8|1) (10|1) (11|5) (9|5), Figur C mit den Ecken (13|1) (17|1) (16|5) (14|5))_
+  - ☐ Figur B
+  - ☑ Figur C
+  - ☐ Figur A
+- `06` AFB III · _Argumentieren_ · Tom sagt: „Jedes Quadrat ist auch ein Trapez.“ Beurteile die Aussage. Kreuze die richtige Antwort an.
+  - ☑ Stimmt. Ein Quadrat hat sogar zwei Paare paralleler Seiten. Für ein Trapez genügt eines.
+  - ☐ Falsch. Im Haus der Vierecke führt kein Pfeil direkt vom Quadrat zum Trapez.
+  - ☐ Stimmt. Jedes Trapez ist auch ein Quadrat.
+  - ☐ Falsch. Ein Trapez hat nur ein Paar paralleler Seiten.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Denke bei „nie“ an das Quadrat: Es trägt alle Namen aus dem Haus der Vierecke.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle wahren Aussagen an.
+  - ☑ Ein Parallelogramm ist manchmal ein Drachenviereck.
+  - ☐ Ein Drachenviereck ist immer ein Quadrat.
+  - ☐ Ein Quadrat ist nie ein Trapez.
+  - ☐ Ein Trapez ist nie ein Quadrat.
+  - ☐ Ein Trapez ist immer ein Drachenviereck.
+- `02` AFB II · _Argumentieren_ · Bilde die Umkehrung des Satzes „Wenn ein Viereck eine Raute ist, dann ist es auch ein Trapez.“ Kreuze sie an.
+  - ☑ Wenn ein Viereck ein Trapez ist, dann ist es auch eine Raute.
+  - ☐ Wenn ein Viereck eine Raute ist, dann ist es kein Trapez.
+  - ☐ Wenn ein Viereck keine Raute ist, dann ist es auch kein Trapez.
+  - ☐ Jede Raute ist auch ein Trapez.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Untersuche den Satz „Wenn ein Viereck ein Quadrat ist, dann ist es auch ein Drachenviereck.“ und seine Umkehrung. Kreuze die richtige Aussage an.
+  - ☐ Der Satz ist falsch, die Umkehrung ist wahr.
+  - ☐ Der Satz und die Umkehrung sind beide falsch.
+  - ☐ Der Satz und die Umkehrung sind beide wahr.
+  - ☑ Der Satz ist wahr, die Umkehrung ist falsch.
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Widerlege den Satz „Jedes Parallelogramm ist auch eine Raute.“ Kreuze alle Gegenbeispiele an. _(Bild: Karogitter 12 × 12; Figur A mit den Ecken (3|7) (4|9) (3|11) (2|9), Figur B mit den Ecken (8|8) (10|8) (10|10) (8|10), Figur C mit den Ecken (2|1) (4|1) (4|4) (2|4), Figur D mit den Ecken (9|1) (11|1) (9|4) (7|4))_
+  - ☑ Figur C
+  - ☐ Figur B
+  - ☑ Figur D
+  - ☐ Figur A
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Namen, die in beide Lücken passen: „Jedes Quadrat ist auch ein(e) ▢, und jede(s) ▢ ist auch ein Trapez.“ Kreuze sie an.
+  - ☐ Drachenviereck
+  - ☑ Rechteck
+  - ☑ Parallelogramm
+  - ☑ Raute
+- `06` AFB III · _Argumentieren_ · Lena behauptet: „Ein Drachenviereck ist nie ein Parallelogramm.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+  - ☑ Falsch. Die Raute ist beides: Drachenviereck und Parallelogramm.
+  - ☐ Stimmt. Im Haus der Vierecke führt kein Pfeil vom Drachenviereck zum Parallelogramm.
+  - ☐ Stimmt. Ein Drachenviereck hat keine parallelen Seiten.
+  - ☐ Falsch. Jedes Drachenviereck ist ein Parallelogramm.
+
+## 7.5.2-W1: Ich kann einen fehlenden Winkel im Viereck mit der Winkelsumme 360° berechnen.
+
+Grundlage, die F übt: Drei Winkel im Bild addieren und das Ergebnis von 360° abziehen
+
+Baut auf: 7.2.2-S1 (Ich kann mit dem Winkelsummensatz fehlende Winkel im Dreieck berechnen.), 5.7.4-W1 (Ich kann Winkel mit dem Geodreieck messen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Viereck sind die vier Winkel zusammen 360°. *Beispiel:* α = 80°, β = 100° und γ = 70°. Dann ist δ = 360° − 80° − 100° − 70° = 110°. *Lösungsschritt:* Rechne 360° − 60° − 100° − 80°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die vier Winkel im Viereck sind zusammen 360°. / Berechne δ. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-winkelsumme), 200 (viereck-winkelsumme).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die vier Winkel im Viereck sind zusammen 360°. / Berechne α. _(Bild: figur)_ Lösung: **110 °**. Typische Fehler: 70 (viereck-winkelsumme), 170 (viereck-winkelsumme).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck hat einen rechten Winkel. / Die vier Winkel im Viereck sind zusammen 360°. / Berechne γ. _(Bild: figur)_ Lösung: **100 °**. Typische Fehler: 80 (viereck-winkelsumme), 210 (viereck-winkelsumme).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die vier Winkel im Viereck sind zusammen 360°. / Berechne γ. _(Bild: figur)_ Lösung: **60 °**. Typische Fehler: 120 (viereck-winkelsumme), 170 (viereck-winkelsumme).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne in zwei Schritten. / Zähle zuerst α, β und γ zusammen. / Berechne dann δ. / α + β + γ = ▢° / δ = ▢° _(Bild: figur)_ Lösung: s = **260**, d = **100**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat vier Ecken. / Zwei Winkel sind rechte Winkel. / Ein Winkel ist 60° groß. / Berechne den Winkel γ. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-winkelsumme), 210 (viereck-winkelsumme).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Viereck sind die vier Winkel zusammen 360°. *Beispiel:* α = 80°, β = 100° und γ = 70°. Dann ist δ = 360° − 80° − 100° − 70° = 110°. *Lösungsschritt:* Rechne 360° − 100° − 60° − 80°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die vier Winkel im Viereck sind zusammen 360°. / Berechne β. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-winkelsumme), 200 (viereck-winkelsumme).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck hat zwei rechte Winkel. / Berechne den fehlenden Winkel. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-winkelsumme), 180 (viereck-winkelsumme).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Viereck ABCD ist α = 100°, β = 50° und γ = 125°. / Berechne δ. _(Bild: figur)_ Lösung: **85 °**. Typische Fehler: 95 (viereck-winkelsumme), 210 (viereck-winkelsumme).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Rechteck. / Die Diagonale AC teilt den rechten Winkel bei A. / Ein Teil ist 25° groß. / Berechne den anderen Teil ε. _(Bild: figur)_ Lösung: **65 °**. Typische Fehler: 155 (winkelsumme), 335 (viereck-winkelsumme), 25 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Viereck sind 3 Winkel gleich groß. / Jeder ist 105° groß. / Berechne den vierten Winkel δ. _(Bild: figur)_ Lösung: **45 °**. Typische Fehler: 255 (viereck-winkelsumme), 75 (viereck-winkelsumme), 150 (viereck-winkelsumme).
+- `06` AFB III · _Argumentieren_ · Ole hat die Winkel in einem Viereck gemessen. / α = 55°, β = 95°, γ = 85° und δ = 140°. / Prüfe die Messung. / Kreuze die richtige Antwort an.
+  - ☐ Ja. / Jeder Winkel ist kleiner als 180°.
+  - ☐ Nein. / Zusammen müssen es 180° sein.
+  - ☑ Nein. / Zusammen sind das 375°. / Im Viereck sind es immer 360°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Viereck sind die vier Winkel zusammen 360°. *Lösungsschritt:* Rechne 360° − 119° − 67° − 117°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die vier Winkel im Viereck sind zusammen 360°. Berechne α. _(Bild: figur)_ Lösung: **57 °**. Typische Fehler: 123 (viereck-winkelsumme), 174 (viereck-winkelsumme).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Seite a ist über B hinaus verlängert. Der Außenwinkel bei B ist 63° groß. Berechne δ. _(Bild: figur)_ Lösung: **72 °**. Typische Fehler: 126 (nebenwinkel-gleich), 117 (viereck-winkelsumme).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Winkel β und δ sind gleich groß. Es ist α = 62° und γ = 96°. Berechne β. _(Bild: figur)_ Lösung: **101 °**. Typische Fehler: 202 (viereck-winkelsumme), 118 (winkel-gegenueber-benachbart).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Viereck ABCD ist α = 80°, β = 103° und δ = 65°. Berechne γ. _(Bild: figur)_ Lösung: **112 °**. Typische Fehler: 68 (viereck-winkelsumme), 177 (viereck-winkelsumme).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fenster hat die Form eines Trapezes mit zwei rechten Winkeln. Der Winkel β ist 57° groß. Berechne γ. _(Bild: figur)_ Lösung: **123 °**. Typische Fehler: 57 (viereck-eigenschaft), 213 (viereck-winkelsumme), 33 (winkelsumme).
+- `06` AFB III · _Argumentieren_ · Mia rechnet für ein Viereck: „δ = 180° − 93° − 97° − 83°.“ Das Ergebnis ist negativ. Erkläre den Fehler. Kreuze die richtige Erklärung an.
+  - ☐ So ein Viereck gibt es nicht.
+  - ☑ Im Viereck sind die Winkel zusammen 360°, nicht 180°. Richtig ist δ = 87°.
+  - ☐ Man muss die Winkel addieren: δ = 273°.
+  - ☐ Die Rechnung ist richtig. Der Winkel δ ist 93° groß, das Minus fällt weg.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die vier Winkel im Viereck sind zusammen 360°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme δ. _(Bild: figur)_ Lösung: **131 °**. Typische Fehler: 49 (viereck-winkelsumme), 204 (viereck-winkelsumme).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Winkel im Viereck sind als Terme angegeben. Stelle eine Gleichung auf und bestimme x. _(Bild: figur)_ _(Gleichung aufstellen: ▢ = 360; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x + 2x + x + 30 + 130 = 360; x = 50**. Typische Fehler: 5 (viereck-winkelsumme).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ABCD ist bei C eingedrückt. Es ist α = 47°, β = 32° und δ = 32°. Bestimme den Winkel γ im Inneren des Vierecks. _(Bild: figur)_ Lösung: **249 °**. Typische Fehler: 111 (viereck-winkelsumme).
+- `04` AFB III · _Argumentieren_ · Elif behauptet: „Ein Viereck kann drei stumpfe Winkel haben.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+  - ☐ Falsch. Drei stumpfe Winkel sind zusammen schon größer als 360°.
+  - ☑ Stimmt. Zum Beispiel 100°, 100°, 100° und 60°.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Viereck ist β doppelt so groß wie α, γ ist doppelt so groß wie α und δ ist dreimal so groß wie α. Bestimme α. Lösung: **45 °**. Typische Fehler: 90 (viereck-winkelsumme).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Winkel im Viereck sind als Terme angegeben. Stelle eine Gleichung auf und löse sie. Bestimme dann den größten Winkel. _(Bild: figur)_ _(Gleichung aufstellen: ▢ = 360; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Der größte Winkel ist 65° groß. / Der größte Winkel ist 130° groß. / Der größte Winkel ist 80° groß.))_ Lösung: **x + 2x + x + 20 + 80 = 360; x = 65; Der größte Winkel ist 130° groß.**. Typische Fehler: 20 (viereck-winkelsumme).
+
+## 7.5.2-W2: Ich kann Winkel in besonderen Vierecken mit ihren Eigenschaften berechnen und die Winkelsumme begründen.
+
+Grundlage, die F übt: Im Bild die markierten gleich großen Winkel finden und abschreiben
+
+Baut auf: 7.5.2-W1 (Ich kann einen fehlenden Winkel im Viereck mit der Winkelsumme 360° berechnen.), 7.5.1-V1 (Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.), 7.2.1-W2 (Ich kann Stufenwinkel und Wechselwinkel an geschnittenen Parallelen erkennen und berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Rechteck hat vier rechte Winkel. *Beispiel:* Ein rechter Winkel ist 90° groß. *Lösungsschritt:* 4 · 90° = 360°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Rechteck. / Es hat 4 gleich große Winkel. / Trage ein. / Jeder Winkel ist ▢° groß. / Zusammen sind es ▢°. _(Bild: figur)_ Lösung: w = **90**, s = **360**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Gegenüberliegende Winkel sind gleich groß. / Gib γ an. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (winkel-gegenueber-benachbart), 240 (viereck-winkelsumme).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Zwei Winkel an derselben Seite sind zusammen 180°. / Berechne β. _(Bild: figur)_ Lösung: **110 °**. Typische Fehler: 70 (winkel-gegenueber-benachbart), 290 (viereck-winkelsumme).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist eine Raute. / Gegenüberliegende Winkel sind gleich groß. / Gib γ an. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (winkel-gegenueber-benachbart), 90 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Gegenüberliegende Winkel sind gleich groß. / Zwei Winkel an derselben Seite sind zusammen 180°. / Trage ein. / γ = ▢° / β = ▢° / δ = ▢° _(Bild: figur)_ Lösung: g = **110**, b = **70**, d = **70**
+- `06` AFB I · _Argumentieren_ · Das Viereck ist ein Rechteck. / Paul sagt: „Der Winkel α ist 80° groß.“ / Kreuze die richtige Antwort an. _(Bild: figur)_
+  - ☐ Stimmt. / Die Winkel dürfen verschieden groß sein.
+  - ☑ Falsch. / Jeder Winkel im Rechteck ist 90° groß.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. *Beispiel:* α = 70°. Dann ist γ = 70° und β = 180° − 70° = 110°. *Lösungsschritt:* An derselben Seite: 180° − 120° = 60°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Berechne β. _(Bild: figur)_ Lösung: **60 °**. Typische Fehler: 120 (winkel-gegenueber-benachbart), 240 (viereck-winkelsumme).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist eine Raute. / Gib γ an. _(Bild: figur)_ Lösung: **115 °**. Typische Fehler: 65 (winkel-gegenueber-benachbart), 90 (viereck-eigenschaft).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Parallelogramm. / Es ist β = 130°. / Berechne die anderen Winkel. / α = ▢° / γ = ▢° / δ = ▢° _(Bild: figur)_ Lösung: a = **50**, g = **50**, d = **130**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Rechteck. / Die Diagonale AC teilt es in zwei Dreiecke. / Im Dreieck ABC ist der Winkel bei A 35° groß. / Berechne den Winkel ε bei C. _(Bild: figur)_ Lösung: **55 °**. Typische Fehler: 145 (winkelsumme), 35 (viereck-eigenschaft), 90 (winkelsumme).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Diagonale AC teilt das Viereck in 2 Dreiecke. / Ergänze die Lücken. / In jedem Dreieck sind die Winkel zusammen ▢°. / Im Viereck sind es zusammen ▢°. _(Bild: figur)_ Lösung: d = **180**, v = **360**
+- `06` AFB III · _Argumentieren_ · Lena sagt: „Im Parallelogramm ist β so groß wie α.“ / Prüfe die Aussage am Bild. / Kreuze die richtige Antwort an. _(Bild: figur)_
+  - ☑ Falsch. β liegt neben α. / Zusammen sind sie 180°, also ist β = 115°.
+  - ☐ Stimmt. β liegt α gegenüber.
+  - ☐ Stimmt. / Im Parallelogramm sind alle Winkel gleich groß.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. *Lösungsschritt:* An derselben Seite: 180° − 130° = 50°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Parallelogramm ABCD ist α = 130°. Berechne δ. _(Bild: figur)_ Lösung: **50 °**. Typische Fehler: 130 (winkel-gegenueber-benachbart), 230 (viereck-winkelsumme).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Drachenviereck ABCD ist AC die Symmetrieachse. Es ist α = 75° und γ = 103°. Berechne δ. _(Bild: figur)_ Lösung: **91 °**. Typische Fehler: 182 (viereck-winkelsumme), 75 (drachen-winkelpaar), 103 (drachen-winkelpaar), 105 (winkel-gegenueber-benachbart).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Trapez ABCD ist gleichschenklig, a und c sind parallel. Es ist α = 68°. Berechne die anderen Winkel. / β = ▢° / γ = ▢° / δ = ▢° _(Bild: figur)_ Lösung: b = **68**, g = **112**, d = **112**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In der Raute ABCD ist α = 76°. Die Diagonale AC halbiert den Winkel α. Berechne β. _(Bild: figur)_ Lösung: **104 °**. Typische Fehler: 76 (winkel-gegenueber-benachbart), 38 (viereck-eigenschaft), 284 (viereck-winkelsumme).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Trapez ABCD sind a und c parallel. Es ist α = 74° und β = 102°. Berechne γ und δ. / γ = ▢° / δ = ▢° _(Bild: figur)_ Lösung: g = **78**, d = **106**
+- `06` AFB III · _Argumentieren_ · Begründe, warum die Winkel in jedem Viereck zusammen 360° groß sind. Kreuze die richtige Begründung an. _(Bild: figur)_
+  - ☐ Ein Viereck hat eine Ecke mehr als ein Dreieck, also 180° + 180° = 360°. Bei fünf Ecken wären es 720°.
+  - ☑ Eine Diagonale teilt das Viereck in zwei Dreiecke. Jedes Dreieck hat die Winkelsumme 180°, zusammen 2 · 180° = 360°.
+  - ☐ Die Ecken liegen auf einem Kreis, und ein Kreis hat 360°.
+  - ☐ Ein Viereck hat vier rechte Winkel, und 4 · 90° = 360°.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Außenwinkel ist der Nebenwinkel von β. Gegenüberliegende Winkel im Parallelogramm sind gleich groß.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Parallelogramm ABCD ist die Seite a über B hinaus verlängert. Der Außenwinkel bei B ist 126° groß. Bestimme δ. _(Bild: figur)_ Lösung: **54 °**. Typische Fehler: 126 (winkel-gegenueber-benachbart), 306 (viereck-winkelsumme).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Parallelogramm ABCD sind zwei Winkel als Terme angegeben. Stelle eine Gleichung auf und bestimme x. _(Bild: figur)_ _(Gleichung aufstellen: ▢ = 180; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x + x + 36 = 180; x = 72**. Typische Fehler: 162 (viereck-winkelsumme), 36 (winkel-gegenueber-benachbart).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Drachenviereck ABCD ist AC die Symmetrieachse. Es ist α = 82° und β = 89°. Bestimme den Winkel ε zwischen der Diagonalen AC und der Seite b bei C. _(Bild: figur)_ Lösung: **50 °**. Typische Fehler: 100 (drachen-winkelpaar), 41 (drachen-winkelpaar).
+- `04` AFB III · _Argumentieren_ · Sara behauptet: „In einem Parallelogramm mit α = 77° ist γ = 103°, weil α und γ zusammen 180° ergeben.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+  - ☐ Stimmt. Das gilt aber nur, wenn das Parallelogramm kein Rechteck ist.
+  - ☑ Falsch. α und γ liegen sich gegenüber und sind gleich groß, also γ = 77°. Nur benachbarte Winkel ergeben zusammen 180°.
+  - ☐ Falsch. Richtig ist γ = 283°, weil die Winkelsumme 360° beträgt.
+  - ☐ Stimmt. Im Parallelogramm ergeben je zwei Winkel zusammen 180°.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In der Raute ABCD bildet die Diagonale AC mit der Seite a einen Winkel von 36°. Bestimme β. _(Bild: figur)_ Lösung: **108 °**. Typische Fehler: 72 (winkel-gegenueber-benachbart), 144 (viereck-eigenschaft), 54 (viereck-eigenschaft).
+- `06` AFB III · _Argumentieren_ · Ein eingedrücktes Viereck hat einen Winkel, der größer als 180° ist. Begründe, dass auch hier die Winkelsumme 360° beträgt. Kreuze die richtige Begründung an. _(Bild: figur)_
+  - ☐ Jede Diagonale teilt das Viereck in zwei Dreiecke, auch die Diagonale außerhalb des Vierecks.
+  - ☑ Die Diagonale durch die eingedrückte Ecke teilt das Viereck in zwei Dreiecke. Deren Winkel ergeben zusammen 2 · 180° = 360°.
+  - ☐ Der Winkel über 180° wird außen gemessen. Dann sind es 360°.
+  - ☐ Die Winkelsumme ist hier größer als 360°, weil ein Winkel über 180° groß ist.
+
+## 7.5.3-Z1: Ich kann Vierecke aus Seiten und Winkeln nach einer Planfigur zeichnen.
+
+Grundlage, die F übt: Am Karogitter die vierte Ecke eines Rechtecks oder Parallelogramms antippen
+
+Baut auf: 7.5.1-V1 (Ich kann Vierecke an ihren Seiten und Winkeln erkennen und ihre Eigenschaften angeben.), 7.2.4-K2 (Ich kann Dreiecke aus drei gegebenen Größen konstruieren.), 5.5.3-P1 (Ich kann erkennen, ob Linien parallel zueinander sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe von einer Ecke zur nächsten. Zähle die Schritte nach rechts und nach oben. *Beispiel:* Im Rechteck liegen sich gleich lange Seiten gegenüber. *Lösungsschritt:* Die fehlende Seite ist parallel zur Seite gegenüber.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Ecken eines Rechtecks sind gezeichnet. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(2|1), C(4|4), D(2|4); Strecke durch (4|4) und (2|4), Strecke durch (2|4) und (2|1))_ Lösung: **(4|1)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Ecken eines Parallelogramms sind gezeichnet. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(2|2), C(9|6), D(5|6); Strecke durch (9|6) und (5|6), Strecke durch (5|6) und (2|2))_ Lösung: **(6|2)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Ecken eines Quadrats sind gezeichnet. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(5|1), B(9|1), D(5|5); Strecke durch (5|1) und (9|1), Strecke durch (5|5) und (5|1))_ Lösung: **(9|5)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Planfigur zeigt ein Rechteck. / Du zeichnest es ins Heft. / Gib die Länge der Seite c an. _(Bild: figur)_ Lösung: **7 cm**. Typische Fehler: 4 (winkel-gegenueber-benachbart), 11 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Ecken einer Raute sind gezeichnet. / Alle vier Seiten sind gleich lang. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte B(6|1), C(9|5), D(4|5); Strecke durch (6|1) und (9|5), Strecke durch (9|5) und (4|5))_ Lösung: **(1|1)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Ecken eines Rechtecks sind gezeichnet. / Das Rechteck liegt schräg. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(5|3), B(7|5), C(4|8); Strecke durch (5|3) und (7|5), Strecke durch (7|5) und (4|8))_ Lösung: **(2|6)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne mit einem Stück, dessen Länge du kennst. *Beispiel:* Die Seite a ist gegeben. Du kannst sie sofort zeichnen. *Lösungsschritt:* C und D kennst du am Anfang noch nicht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Du zeichnest das Parallelogramm aus der Planfigur. / Kreuze an, womit du beginnst. _(Bild: figur)_
+  - ☐ Ich verbinde zuerst C und D.
+  - ☑ Ich zeichne die Seite a mit 5 cm.
+  - ☐ Ich zeichne zuerst die Diagonale AC.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck wird aus den Seiten a und b gezeichnet. / Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Zeichne in A und in B je eine Senkrechte zu a., Zeichne eine Planfigur. Markiere, was gegeben ist., Verbinde die Punkte C und D., Zeichne die Seite a., Miss auf beiden Senkrechten die Länge von b ab.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Seite a., Zeichne in A und in B je eine Senkrechte zu a., Miss auf beiden Senkrechten die Länge von b ab., Verbinde die Punkte C und D.**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Rechteck. / Gegeben: a = 7 cm und b = 4 cm. / Miss die Länge der Diagonale AC. / Gib sie in mm an. _(Bild: figur)_ Lösung: **81 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm wird aus a, d und α gezeichnet. / Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Trage in A den Winkel α an., Miss auf dem neuen Schenkel die Länge von d ab. So findest du D., Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Seite a., Zeichne die Parallele zu a durch D und die Parallele zu d durch B. Sie schneiden sich in C.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Seite a., Trage in A den Winkel α an., Miss auf dem neuen Schenkel die Länge von d ab. So findest du D., Zeichne die Parallele zu a durch D und die Parallele zu d durch B. Sie schneiden sich in C.**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm. / Gegeben: a = 5 cm, b = 3 cm und α = 65°. / Miss die Länge der Diagonale AC. / Gib sie in mm an. _(Bild: figur)_ Lösung: **68 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Sara zeichnet ein Parallelogramm. / Gegeben: a = 6 cm, b = 3 cm und α = 70°. / Das Bild zeigt die Zeichnung. / Kreuze den Fehler an. _(Bild: figur)_
+  - ☑ Der Winkel α ist falsch. / Er ist 110° statt 70° groß.
+  - ☐ Die Seiten a und c sind nicht parallel.
+  - ☐ Die Seite a ist zu kurz.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von B nach C gehst du genauso wie von A nach D. *Lösungsschritt:* Von B nach C: 1 nach links und 3 nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte A(2|2), B(4|3) und C(3|6) sind Ecken eines Parallelogramms ABCD. Bestimme die Koordinaten von D. / D(▢|▢) _(Bild: Koordinatensystem 10 × 9; Punkte A(2|2), B(4|3), C(3|6); Strecke durch (2|2) und (4|3), Strecke durch (4|3) und (3|6))_ Lösung: x = **1**, y = **5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC, a = 4 cm, b = 7 cm und α = 70°. Miss die Länge der Diagonale e. Gib sie in mm an. _(Bild: figur)_ Lösung: **99 mm** (bis 2 mm daneben gilt als richtig).
+- `03` AFB II · _Modellieren_ · Ein rechteckiges Beet ist 12 m lang und 8 m breit. Es wird maßstäblich im Maßstab 1 : 200 gezeichnet. Berechne die Seitenlängen in der Zeichnung. / Länge: ▢ cm / Breite: ▢ cm Lösung: l = **6**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez ABCD mit parallelen Seiten a und c wird aus a, d, α und β gezeichnet. Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Miss auf dem Schenkel bei A die Länge von d ab. So findest du D., Zeichne die Seite a., Trage in A den Winkel α und in B den Winkel β an., Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C., Zeichne eine Planfigur. Markiere, was gegeben ist.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Seite a., Trage in A den Winkel α und in B den Winkel β an., Miss auf dem Schenkel bei A die Länge von d ab. So findest du D., Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C.**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD mit a = 5 cm, b = 4 cm und α = 59°. Miss die Länge der Diagonale f. Gib sie in mm an. _(Bild: figur)_ Lösung: **45 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Argumentieren_ · Ole soll ein Parallelogramm zeichnen und kennt nur die Längen der Seiten a und b. Beurteile, ob das Parallelogramm damit eindeutig festgelegt ist. Kreuze die richtige Aussage an.
+  - ☐ Es lässt sich gar nicht zeichnen, weil die Diagonalen fehlen.
+  - ☑ Es ist nicht eindeutig. Ohne einen Winkel kann das Parallelogramm flacher oder steiler werden.
+  - ☐ Es ist eindeutig, weil im Parallelogramm gegenüberliegende Seiten gleich lang und parallel sind.
+  - ☐ Es ist eindeutig, denn zwei Seiten genügen wie beim Rechteck.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne mit a. Trage an beiden Enden die Winkel an und miss d und b ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Viereck ABCD mit a = 6 cm, α = 70°, d = 5 cm, β = 85° und b = 3 cm. Miss die Länge der Seite c. Gib sie in mm an. _(Bild: figur)_ Lösung: **44 mm** (bis 2 mm daneben gilt als richtig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme, wie viele Bestimmungsstücke (Seiten, Winkel oder Diagonalen) man mindestens braucht, um ein Drachenviereck eindeutig zu zeichnen. Lösung: **3**. Typische Fehler: 4 (viereck-eigenschaft), 2 (viereck-eigenschaft), 5 (viereck-eigenschaft).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Trapez ABCD (a parallel zu c) mit a = 7 cm, d = 3 cm, α = 75° und β = 55°. Miss die Länge der Seite c. Gib sie in mm an. _(Bild: figur)_ Lösung: **42 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB III · _Argumentieren_ · Paul behauptet: „Ein gleichschenkliges Trapez ist durch die beiden parallelen Seiten a und c eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+  - ☐ Stimmt. Zwei Seiten genügen wie beim Rechteck.
+  - ☐ Falsch. Ein Trapez lässt sich nur aus allen vier Seiten zeichnen.
+  - ☑ Falsch. Der Abstand von a und c ist noch frei: Das Trapez kann flach oder hoch sein.
+  - ☐ Stimmt. Die Schenkel sind gleich lang, deshalb ist nichts mehr frei.
+- `05` AFB II · _Modellieren_ · Ein Grundstück hat die Form eines Parallelogramms mit a = 30 m, b = 20 m und α = 75°. Es wird maßstäblich im Maßstab 1 : 500 gezeichnet. Der Winkel α bleibt dabei gleich groß. Bestimme die Seitenlängen in der Zeichnung. / a = ▢ cm / b = ▢ cm Lösung: a = **6**, b = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte A, B und C sind Ecken eines Drachenvierecks ABCD mit der Symmetrieachse AC. Ergänze die Ecke D. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(3|4), B(4|2), C(8|4); Strecke durch (3|4) und (4|2), Strecke durch (4|2) und (8|4), Strecke durch (3|4) und (8|4))_ Lösung: **(4|6)**
+
+## 7.5.3-Z2: Ich kann Vierecke aus ihren Diagonalen zeichnen und fehlende Größen messen.
+
+Grundlage, die F übt: Am Karogitter mit vorgegebenen Diagonalen die fehlende Ecke antippen
+
+Baut auf: 7.5.3-Z1 (Ich kann Vierecke aus Seiten und Winkeln nach einer Planfigur zeichnen.), 7.5.1-V2 (Ich kann Diagonalen und Symmetrie von Vierecken beschreiben und ein Viereck aus seinen Eigenschaften bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Diagonale verbindet zwei Ecken, die sich gegenüberliegen. *Beispiel:* In der Raute liegen B und D gleich weit von der Diagonale AC entfernt. *Lösungsschritt:* Zähle die Kästchen von der Diagonale bis zur Ecke gegenüber.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonale AC einer Raute ist gezeichnet. / Die Ecke B steht auch schon da. / Tippe die Ecke D an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(7|2), B(9|3), C(7|4); Strecke durch (7|2) und (9|3), Strecke durch (9|3) und (7|4), Strecke durch (7|2) und (7|4))_ Lösung: **(5|3)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonale AC ist gezeichnet. / Die Diagonale BD fehlt noch. / Tippe den Punkt an, in dem sich beide Diagonalen schneiden. _(Gitterzeichnen, einen Punkt antippen; Karogitter 9 × 8; Punkte A(1|3), B(3|3), C(3|7), D(1|7); Strecke durch (1|3) und (3|7); Figur mit den Ecken (1|3) (3|3) (3|7) (1|7))_ Lösung: **(2|5)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonale AC eines Drachenvierecks ist gezeichnet. / AC ist die Symmetrieachse. / Tippe die Ecke D an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte A(1|3), B(2|2), C(4|3); Strecke durch (1|3) und (2|2), Strecke durch (2|2) und (4|3), Strecke durch (1|3) und (4|3))_ Lösung: **(2|4)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonalen der Raute sind gezeichnet. / Zähle die Kästchen an der Diagonale BD. / Gib ihre Länge in Kästchen an. _(Bild: Karogitter 9 × 8; Punkte A(4|1), B(6|4), C(4|7), D(2|4); Strecke durch (4|1) und (4|7), Strecke durch (6|4) und (2|4); Figur mit den Ecken (4|1) (6|4) (4|7) (2|4))_ Lösung: **4**. Typische Fehler: 6 (seite-diagonale-verwechselt), 2 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonale eines Quadrats ist gezeichnet. / Drei Ecken stehen schon da. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte B(7|7), C(6|8), D(5|7); Strecke durch (7|7) und (6|8), Strecke durch (6|8) und (5|7), Strecke durch (7|7) und (5|7))_ Lösung: **(6|6)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Diagonale eines Rechtecks ist gezeichnet. / Drei Ecken stehen schon da. / Tippe die vierte Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 9; Punkte B(9|3), C(6|6), D(4|4); Strecke durch (9|3) und (6|6), Strecke durch (6|6) und (4|4), Strecke durch (9|3) und (4|4))_ Lösung: **(7|1)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuerst kommt immer die Planfigur. *Beispiel:* In der Raute halbieren sich die Diagonalen. Sie sind senkrecht zueinander. *Lösungsschritt:* Die Seiten zeichnest du zum Schluss.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Raute wird aus ihren Diagonalen AC und BD gezeichnet. / Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Zeichne durch M die Senkrechte zu AC., Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Diagonale AC., Markiere die Mitte M von AC., Miss von M aus nach beiden Seiten die halbe Länge von BD ab., Verbinde die Punkte A, B, C und D.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Diagonale AC., Markiere die Mitte M von AC., Zeichne durch M die Senkrechte zu AC., Miss von M aus nach beiden Seiten die halbe Länge von BD ab., Verbinde die Punkte A, B, C und D.**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Raute aus ihren Diagonalen. / Die Diagonale AC ist 8 cm lang. / Die Diagonale BD ist 6 cm lang. / Miss die Länge einer Seite. / Gib sie in mm an. _(Bild: figur)_ Lösung: **50 mm** (bis 2 mm daneben gilt als richtig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ist ein Drachenviereck. / AC ist die Symmetrieachse. / Die Strecke BM ist 3 cm lang. / Berechne die Länge der Diagonale BD. _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 3 (viereck-eigenschaft), 7 (seite-diagonale-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Du zeichnest ein Rechteck aus seinen Diagonalen. / Kreuze alles an, was für die Diagonalen gelten muss.
+  - ☐ Die Diagonalen sind senkrecht zueinander.
+  - ☑ Die Diagonalen halbieren sich.
+  - ☑ Die Diagonalen sind gleich lang.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Rechteck aus seinen Diagonalen. / Beide Diagonalen sind 9 cm lang. / Sie halbieren sich. / Sie schneiden sich unter einem Winkel von 70°. / Miss die Länge der längeren Seite. / Gib sie in mm an. _(Bild: figur)_ Lösung: **74 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Lina zeichnet eine Raute aus den Diagonalen. / AC soll 6 cm lang sein und BD 4 cm. / Das Bild zeigt die Zeichnung. / Kreuze den Fehler an. _(Bild: figur)_
+  - ☐ Die Diagonale AC ist zu kurz.
+  - ☐ Die Diagonalen sind nicht senkrecht zueinander.
+  - ☑ Die Diagonale BD geht nicht durch die Mitte von AC.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach der Planfigur beginnst du mit einer Diagonale. *Lösungsschritt:* Die zweite Diagonale geht durch den Schnittpunkt M.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck wird aus der Diagonale e und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Zeichne die Diagonale e und markiere ihre Mitte M., Verbinde die Punkte A, B, C und D., Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert., Zeichne eine Planfigur. Markiere, was gegeben ist., Trage in M den Winkel zwischen den Diagonalen an.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Diagonale e und markiere ihre Mitte M., Trage in M den Winkel zwischen den Diagonalen an., Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert., Verbinde die Punkte A, B, C und D.**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Raute ABCD mit den Diagonalen e = 8 cm und f = 4 cm. Miss den Winkel α. _(Bild: figur)_ Lösung: **53 °** (bis 2 ° daneben gilt als richtig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 5 cm. Sie halbieren sich und schneiden sich unter dem Winkel ε = 70°. Miss die Länge der Seite a. Gib sie in mm an. _(Bild: figur)_ Lösung: **39 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Raute ABCD hat die Diagonale AC mit A(3|5) und C(7|5). Die Ecke B liegt bei B(5|3). Bestimme die Koordinaten von D. / D(▢|▢) _(Bild: Koordinatensystem 10 × 8; Punkte A(3|5), B(5|3), C(7|5); Strecke durch (3|5) und (7|5), Strecke durch (3|5) und (5|3), Strecke durch (5|3) und (7|5))_ Lösung: x = **5**, y = **7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus den Diagonalen e = 8 cm und f = 5 cm. Die Diagonale f schneidet e im Abstand 3 cm von A. Miss die Länge der Seite b. Gib sie in mm an. _(Bild: figur)_ Lösung: **56 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Argumentieren_ · Elif sagt: „Ein Quadrat ist durch die Länge e seiner Diagonalen eindeutig festgelegt.“ Beurteile die Aussage. Kreuze die richtige Antwort an.
+  - ☐ Falsch. Der Winkel zwischen den Diagonalen kann verschieden groß sein.
+  - ☐ Falsch. Zusätzlich braucht man immer alle vier Seiten.
+  - ☑ Stimmt. Im Quadrat sind die Diagonalen gleich lang, halbieren sich und sind senkrecht zueinander.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Symmetrieachse e steht senkrecht auf f und halbiert f.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus e = 8 cm und f = 6 cm. Der Schnittpunkt M der Diagonalen ist 3 cm von A entfernt. Miss den Winkel α. _(Bild: figur)_ Lösung: **90 °** (bis 2 ° daneben gilt als richtig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 4 cm, die sich unter dem Winkel ε = 54° schneiden. Miss den Winkel α. _(Bild: figur)_ Lösung: **47 °** (bis 2 ° daneben gilt als richtig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Drachenviereck soll nur aus Angaben zu den Diagonalen gezeichnet werden. Bestimme, wie viele Bestimmungsstücke dafür mindestens nötig sind. Lösung: **3**. Typische Fehler: 4 (viereck-eigenschaft), 2 (viereck-eigenschaft).
+- `04` AFB III · _Argumentieren_ · Die Diagonalen eines Vierecks halbieren sich und sind gleich lang. Begründe, dass das Viereck ein Rechteck ist. Kreuze die richtige Begründung an.
+  - ☐ Wenn sich die Diagonalen halbieren, ist es ein Parallelogramm, und jedes Parallelogramm hat vier rechte Winkel, weil gegenüberliegende Seiten parallel sind.
+  - ☐ Gleich lange Diagonalen gibt es nur in Vierecken mit vier gleich langen Seiten.
+  - ☐ Die Diagonalen stehen dann senkrecht aufeinander, also stehen auch die Seiten senkrecht aufeinander.
+  - ☑ M ist von allen vier Ecken gleich weit entfernt. Die Ecken liegen auf einem Kreis um M, jede Diagonale ist ein Durchmesser. Nach dem Satz des Thales sind alle Winkel rechte Winkel.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Strecke AC ist eine Diagonale eines Quadrats. Ergänze die beiden fehlenden Ecken B und D. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 10 × 9; Punkte A(4|2), C(6|4); Strecke durch (4|2) und (6|4))_ Lösung: **(6|2) (4|4)**
+- `06` AFB III · _Argumentieren_ · Elif behauptet: „Kenne ich e, f und den Winkel zwischen den Diagonalen, dann ist jedes Viereck eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+  - ☐ Stimmt. Drei Angaben genügen für jedes Viereck.
+  - ☑ Falsch. Man muss auch wissen, wie der Schnittpunkt die beiden Diagonalen teilt. Nur im Parallelogramm halbieren sie sich.
+  - ☐ Falsch. Aus Diagonalen lässt sich nie ein Viereck zeichnen.
+  - ☐ Stimmt. Die Diagonalen eines Vierecks halbieren sich immer. Mit dem Winkel liegen dann alle vier Ecken fest.
+
+## 7.5.X2-R1: Ich kann regelmäßige Vielecke erkennen, ihre Winkel berechnen und sie im Kreis zeichnen.
+
+Grundlage, die F übt: Am Bild Ecken und Symmetrieachsen eines regelmäßigen Vielecks zählen
+
+Baut auf: 7.5.2-W1 (Ich kann einen fehlenden Winkel im Viereck mit der Winkelsumme 360° berechnen.), 7.2.3-D2 (Ich kann Eigenschaften gleichschenkliger und gleichseitiger Dreiecke nutzen, auch den Basiswinkelsatz.), 5.7.1-R2 (Ich kann Kreise und Kreismuster nach Vorgaben zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle der Reihe nach. Merke dir, wo du anfängst. *Beispiel:* Ein Quadrat hat 4 Ecken. *Lösungsschritt:* Beginne bei der Ecke unten links.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Vieleck ist regelmäßig. / Zähle die Ecken. _(Bild: figur)_ Lösung: **6**. Typische Fehler: 5 (viereck-eigenschaft), 7 (viereck-eigenschaft).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Vieleck ist regelmäßig. / Kreuze seinen Namen an. _(Bild: figur)_
+  - ☐ Fünfeck
+  - ☑ Achteck
+  - ☐ Sechseck
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Vieleck ist regelmäßig. / Es hat so viele Symmetrieachsen wie Ecken. / Gib die Anzahl der Symmetrieachsen an. _(Bild: figur)_ Lösung: **5**. Typische Fehler: 10 (diagonale-als-achse), 4 (viereck-eigenschaft).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe das Vieleck. / Kreuze die richtige Antwort an. _(Bild: figur)_
+  - ☐ Es ist nicht regelmäßig. / Die Seiten sind verschieden lang.
+  - ☑ Es ist regelmäßig. / Alle Seiten sind gleich lang und alle Winkel gleich groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das regelmäßige Fünfeck hat 5 gleich lange Seiten. / Jede Seite ist 4 cm lang. / Berechne den Umfang. _(Bild: figur)_ Lösung: **20 cm**. Typische Fehler: 9 (viereck-eigenschaft), 4 (viereck-eigenschaft), 16 (viereck-eigenschaft).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Vieleck ist regelmäßig. / Alle Seiten sind gleich lang. / Zähle die Seiten. _(Bild: figur)_ Lösung: **9**. Typische Fehler: 8 (viereck-eigenschaft), 10 (viereck-eigenschaft), 7 (viereck-eigenschaft).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Mittelpunkt liegen so viele gleich große Winkel, wie das Vieleck Ecken hat. Zusammen sind sie 360° groß. *Beispiel:* Im Quadrat sind es 4 Winkel: 360° : 4 = 90°. *Lösungsschritt:* Rechne 360° : 5.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das regelmäßige Fünfeck hat 5 Ecken. / Am Mittelpunkt M liegen 5 gleich große Winkel. / Berechne den Mittelpunktswinkel ε. _(Bild: figur)_ Lösung: **72 °**. Typische Fehler: 36 (viereck-winkelsumme), 108 (mittelpunkt-innenwinkel), 355 (viereck-eigenschaft).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das regelmäßige Zwölfeck hat 12 Ecken. / Am Mittelpunkt M liegen 12 gleich große Winkel. / Berechne den Mittelpunktswinkel ε. _(Bild: figur)_ Lösung: **30 °**. Typische Fehler: 15 (viereck-winkelsumme), 150 (mittelpunkt-innenwinkel), 348 (viereck-eigenschaft).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne einen Kreis mit dem Radius 5 cm. / Trage am Mittelpunkt 8-mal den Winkel 45° an. / Verbinde die Punkte auf dem Kreis zu einem Achteck. / Miss eine Seite. / Gib sie in mm an. _(Bild: figur)_ Lösung: **38 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Fünfeck hat 5 Ecken. / Gib die Anzahl der Symmetrieachsen an. _(Bild: figur)_ Lösung: **5**. Typische Fehler: 10 (diagonale-als-achse), 3 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne einen Kreis mit dem Radius 4 cm. / Trage am Mittelpunkt 6-mal den Winkel 60° an. / Verbinde die Punkte auf dem Kreis zu einem Sechseck. / Miss den Abstand von einer Ecke zur Ecke gegenüber. / Gib ihn in mm an. _(Bild: figur)_ Lösung: **80 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Argumentieren_ · Ein regelmäßiges Zwölfeck hat 12 Ecken, ein regelmäßiges Achteck hat 8 Ecken. / Elif sagt: „Mehr Ecken, also ist der Mittelpunktswinkel größer.“ / Kreuze die richtige Antwort an.
+  - ☐ Stimmt. / Es sind 12 · 360° statt 8 · 360°.
+  - ☑ Falsch. / 360° wird auf mehr Winkel verteilt: 30° ist kleiner als 45°.
+  - ☐ Stimmt. / Mit mehr Ecken wird jeder Winkel größer.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im gleichschenkligen Dreieck ABM sind die beiden Basiswinkel gleich groß. An jeder Ecke des Vielecks stoßen zwei Basiswinkel zusammen. *Lösungsschritt:* ε = 360° : 12 = 30°. Dann ist 180° − 30° = 150°, und die Hälfte davon ist ein Basiswinkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im regelmäßigen Zwölfeck (12 Ecken) mit dem Mittelpunkt M ist das Dreieck ABM gleichschenklig. Berechne der Reihe nach. / Mittelpunktswinkel ε = ▢° / Basiswinkel bei A = ▢° / Innenwinkel = ▢° _(Bild: figur)_ Lösung: m = **30**, b = **75**, i = **150**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Innenwinkel β eines regelmäßigen Achtecks (8 Ecken). _(Bild: figur)_ Lösung: **135 °**. Typische Fehler: 45 (mittelpunkt-innenwinkel), 315 (viereck-winkelsumme).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne einen Kreis mit dem Radius r = 3 cm. Trage den Radius sechsmal nacheinander auf der Kreislinie ab und verbinde die Punkte zu einem regelmäßigen Sechseck. Miss den Abstand zweier gegenüberliegender Ecken. Gib ihn in mm an. _(Bild: figur)_ Lösung: **60 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Von der Ecke A eines regelmäßigen Sechsecks (6 Ecken) sind alle Diagonalen gezeichnet. Gib an, in wie viele Dreiecke sie das Vieleck zerlegen. _(Bild: figur)_ Lösung: **4**. Typische Fehler: 6 (viereck-eigenschaft), 3 (viereck-eigenschaft), 5 (viereck-eigenschaft).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein regelmäßiges Achteck (8 Ecken) in einen Kreis mit dem Radius r = 5 cm. Der Mittelpunktswinkel ist 45° groß. Miss eine Seite. Gib sie in mm an. _(Bild: figur)_ Lösung: **38 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Argumentieren_ · Beim regelmäßigen Sechseck lässt sich der Radius genau sechsmal auf der Kreislinie abtragen. Begründe das. Kreuze die richtige Begründung an.
+  - ☐ Das Sechseck hat sechs Symmetrieachsen. An jeder Achse passt der Radius genau einmal, zusammen also sechsmal.
+  - ☐ In jedem regelmäßigen Vieleck ist die Seite so lang wie der Radius.
+  - ☐ Der Umfang eines Kreises ist genau sechsmal so lang wie sein Radius.
+  - ☑ Der Mittelpunktswinkel ist 60° groß. Jedes der sechs Dreiecke ist deshalb gleichseitig, also ist jede Seite so lang wie der Radius.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Vieleck von einer Ecke aus in Dreiecke.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Winkelsumme eines Achtecks (8 Ecken). Lösung: **1080 °**. Typische Fehler: 1440 (mittelpunkt-innenwinkel), 360 (viereck-winkelsumme), 1260 (viereck-winkelsumme).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Mittelpunktswinkel eines regelmäßigen Vielecks ist 18° groß. Bestimme die Zahl der Ecken. Lösung: **20**. Typische Fehler: 10 (mittelpunkt-innenwinkel), 40 (viereck-winkelsumme).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Konstruiere ein regelmäßiges Zehneck (10 Ecken) in einem Kreis mit dem Radius r = 5 cm. Berechne dazu zuerst den Mittelpunktswinkel. Miss eine Seite. Gib sie in mm an. _(Bild: figur)_ Lösung: **31 mm** (bis 2 mm daneben gilt als richtig).
+- `04` AFB III · _Argumentieren_ · Die Winkelsumme in einem Vieleck mit n Ecken ist (n − 2) · 180°. Begründe die Formel. Kreuze die richtige Begründung an.
+  - ☐ Mit jeder weiteren Ecke kommen 90° dazu.
+  - ☑ Die Diagonalen von einer Ecke aus zerlegen das Vieleck in n − 2 Dreiecke. Jedes hat die Winkelsumme 180°.
+  - ☐ Das Vieleck besteht aus n Dreiecken um den Mittelpunkt, deshalb ist die Winkelsumme n · 180°.
+  - ☐ Jedes Vieleck hat die Winkelsumme 360°, die Formel gilt nur für n = 4.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein regelmäßiges Fünfeck (5 Ecken) mit der Seitenlänge 4 cm. Jeder Innenwinkel ist 108° groß. Miss die Diagonale von A nach C. Gib sie in mm an. _(Bild: figur)_ Lösung: **65 mm** (bis 2 mm daneben gilt als richtig).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Parkett bedeckt eine Fläche lückenlos mit gleichen Figuren. Untersuche, mit welchen regelmäßigen Vielecken das gelingt. Kreuze alle an.
+  - ☐ regelmäßiges Achteck
+  - ☐ regelmäßiges Fünfeck
+  - ☑ regelmäßiges Sechseck
+  - ☑ regelmäßiges Dreieck
+  - ☑ Quadrat
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -4426,6 +5100,12 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
 | `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
 | `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
+| `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
+| `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
+| `winkel-gegenueber-benachbart` | Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich). | Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. | Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°. |
+| `drachen-winkelpaar` | Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen). | Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen. | Du findest im Drachenviereck jetzt die zwei gleich großen Winkel. |
+| `mittelpunkt-innenwinkel` | Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel. | Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°. | Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander. |
 | `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
 | `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
 | `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
@@ -4436,11 +5116,6 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.5.1-L1 Ich kann Vierecke anhand ihrer Eigenschaften unterscheiden. Baut auf: nur Grundschulstoff
-- 7.5.X1-L1 Ich kann beschreiben, in welcher Beziehung Vierecke zueinander stehen. Baut auf: nur Grundschulstoff
-- 7.5.2-L1 Ich kann Winkel mit dem Winkelsummensatz im Viereck berechnen. Baut auf: nur Grundschulstoff
-- 7.5.3-L1 Ich kann Vierecke unter Vorgaben konstruieren. Baut auf: nur Grundschulstoff
-- 7.5.X2-L1 Ich kann mit Zirkel und Lineal regelmäßige Vielecke konstruieren. Baut auf: nur Grundschulstoff
 - 7.6.1-L1 Ich kann proportionale Zuordnungen erläutern und darstellen. Baut auf: nur Grundschulstoff
 - 7.6.2-L1 Ich kann proportionale Dreisatzberechnungen durchführen. Baut auf: nur Grundschulstoff
 - 7.6.X1-L1 Ich kann Ergebnisse mithilfe von Proportionen unter Anwendung des Dreisatzes berechnen. Baut auf: nur Grundschulstoff

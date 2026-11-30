@@ -25,7 +25,7 @@ const pool = lies(5);
 // Klasse 6 Kapitel 3 (ADR 0045) bringt Körper, Netze und Ansichten mit, Kapitel 8 (ADR 0058) Kreis- und Streifendiagramme.
 // Kapitel 10 (ADR 0060) bringt das Bild „vieleck“ für Figuren mit schrägen Seiten und Kreisteilen mit.
 // Klasse 7 Kapitel 3 (ADR 0061) bringt Streckenbild, Rechteckbild, Plattenrand und die Figur mit Variablen mit.
-// Klasse 7 Kapitel 4 (ADR 0062) bringt die Gleichungswaage mit.
+// Klasse 7 Kapitel 4 (ADR 0062) bringt die Gleichungswaage mit, Kapitel 5 (ADR 0063) das Haus der Vierecke.
 const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben].filter((a) => a.bild);
 const zahl = (x) => (typeof x === 'object' ? x.wert : x);
 const lesbar = (x) => (typeof x === 'object' && x.frage ? '?' : String(x));
@@ -234,6 +234,20 @@ test('Die Bilder zeigen genau die Anzahlen aus der Aufgabe', () => {
       assert.equal(b.seiten.length, b.ecken.length, a.id);
       for (const t of b.seiten.filter(Boolean)) assert.ok(texte.includes(t), `${a.id}: Seite ${t}`);
       assert.equal(svg.klasse('skizzenhinweis').length, 1, a.id);
+    } else if (b.art === 'viereckhaus') {
+      // Klasse 7 Kapitel 5 (ADR 0063): 7 Felder, 8 Pfeile, ein offenes Feld zeigt ein Fragezeichen statt Name und Figur.
+      const offen = b.offen ?? [], texte = svg.texte();
+      assert.equal(svg.klasse('hausfeld').length, 7, a.id);
+      assert.equal(svg.klasse('hauspfeil').length, 8, a.id);
+      assert.equal(svg.klasse('hausfrage').length, offen.length, a.id);
+      assert.equal(svg.klasse('hausform').length, 7 - offen.length, a.id);
+      for (const n of offen) assert.ok(!texte.includes(n), `${a.id}: ${n} steht im offenen Feld`);
+      assert.equal(svg.klasse('hauspfeil').filter((k) => k.attribute.class.includes('markiert')).length, (b.markiert ?? []).length, a.id);
+    } else if (b.art === 'figur' && a.id.startsWith('7.5.')) {
+      // Pfeilspitzen für parallele Seiten: je Seite so viele, wie im Bild steht. Jeder Winkel hat seinen Bogen oder sein Quadrat.
+      assert.equal(svg.klasse('parpfeil').length, b.linien.reduce((n, l) => n + (l.par ?? 0), 0), a.id);
+      assert.equal(svg.klasse('winkelbogen').length, (b.winkel ?? []).length, a.id);
+      assert.equal(svg.klasse('masszahl').length, (b.masse ?? []).length, a.id);
     } else if (b.art === 'gleichungswaage') {
       // Klasse 7 Kapitel 4 (ADR 0062): je Säckchen x und je Gewicht ein Zeichen, Päckchen mehrfach, Weggenommenes durchgestrichen.
       const flach = (liste) => liste.flatMap((st) => (st?.paket ? Array.from({ length: st.paket }, () => st.inhalt).flat() : [st?.weg ?? st]));

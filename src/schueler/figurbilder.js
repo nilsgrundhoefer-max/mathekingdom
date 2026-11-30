@@ -6,7 +6,7 @@
 // - Gleich große Winkel und gleich lange Seiten tragen Striche (auf G ersetzen sie den Basiswinkelsatz).
 // - Beschriftungen überdecken keine Linie und keine andere Beschriftung (geprüft von tools/pruefe-layout.mjs).
 // b: { art: 'figur', punkte: [{ n, p: [x, y], zeigen?: false, pos?: Richtung des Namens in Grad, rand?: true (Punkt auf einem Kreis) }],
-//      linien: [{ a, b, n?, stil?: 'hilfs' | 'hoehe' | 'ort' | 'dick', gleich?: 1 | 2 }],
+//      linien: [{ a, b, n?, stil?: 'hilfs' | 'hoehe' | 'ort' | 'dick', gleich?: 1 | 2, par?: 1 | 2 (Pfeilspitzen für parallele Seiten) }],
 //      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true }], masse: [{ a, b, t, seite?: 1 | −1 }],
 //      kreise: [{ m, r, stil? }], titel? }
 // Koordinaten in Einheiten (meist Zentimeter), y nach oben. Ein Winkel liegt zwischen den Strahlen s→a und s→b, und zwar der kleinere.
@@ -71,9 +71,24 @@ export function figurSvg(b, dazu = {}) {
   const m = figurMasse(b), { P, SY } = m;
   const svg = s('svg', { class: `figurbild${dazu.klasse ? ` ${dazu.klasse}` : ''}`, viewBox: `0 0 ${m.B} ${m.H}`, role: 'img', 'aria-label': beschreibung(b) });
   svg.style.maxWidth = `${m.B}px`;
-  svg.append(s('rect', { x: 0, y: 0, width: m.B, height: m.H, class: 'blatt' }));
+  const blatt = s('rect', { x: 0, y: 0, width: m.B, height: m.H, class: 'blatt' });
+  svg.append(blatt);
   const namen = [], belegt = new Map(), winkelnamen = [];
   const merke = (n, g) => { if (!belegt.has(n)) belegt.set(n, []); belegt.get(n).push(g); };
+  // Klasse 7 Kapitel 5 (ADR 0063): Jede Beschriftung bekommt einen Kasten. Trifft der übliche Ort eine Linie, eine Ecke oder eine andere
+  // Beschriftung, nimmt sie den ersten freien Ausweichort. Ragt ein Kasten über das Blatt, wächst das Blatt mit.
+  const strecken = (b.linien ?? []).map((l) => [P(l.a), P(l.b)]), eckpunkte = b.punkte.filter((p) => p.zeigen !== false).map((p) => P(p.n)), kaesten = [];
+  const kasten = (o, t, gr) => ({ x: o[0], y: o[1], w: t.length * gr * 0.26 + 2, h: gr * 0.58 });
+  const trifft = (k) => strecken.some(([p, q]) => { for (let i = 0; i <= 60; i++) { const x = p[0] + ((q[0] - p[0]) * i) / 60, y = p[1] + ((q[1] - p[1]) * i) / 60; if (Math.abs(x - k.x) < k.w - 1 && Math.abs(y - k.y) < k.h - 2) return true; } return false; })
+    || eckpunkte.some((p) => Math.abs(p[0] - k.x) < k.w && Math.abs(p[1] - k.y) < k.h) || kaesten.some((z) => Math.abs(z.x - k.x) < z.w + k.w + 5 && Math.abs(z.y - k.y) < z.h + k.h + 5);
+  const setze = (orte, t, gr) => { const ort = orte.find((o) => !trifft(kasten(o, t, gr))) ?? orte[0]; kaesten.push(kasten(ort, t, gr)); return ort; };
+  // Punktnamen zuerst: Sie stehen dicht an ihrer Ecke und können am wenigsten ausweichen.
+  for (const w of b.winkel ?? []) { const { von, groesse } = winkelLage(P, w); merke(w.s, von + groesse / 2); }
+  const punktorte = new Map();
+  for (const p of b.punkte.filter((x) => x.zeigen !== false && x.name !== false)) {
+    const q = P(p.n), g = p.pos ?? freieRichtung(b, P, p.n, belegt);
+    punktorte.set(p.n, setze([[0, 16], [25, 17], [-25, 17], [50, 18], [-50, 18], [0, 24]].map(([dg, weit]) => plus(q, richtung(g + dg), weit)), p.n, 16));
+  }
   const linie = (p, q, klasse, extra = {}) => s('line', { x1: Z(p[0]), y1: Z(SY(p[1])), x2: Z(q[0]), y2: Z(SY(q[1])), class: klasse, ...extra });
   const text = (p, t, klasse, farbe) => s('text', { x: Z(p[0]), y: Z(SY(p[1]) + 6), 'text-anchor': 'middle', class: klasse, ...(farbe ? { fill: farbe } : {}) }, t);
   for (const k of b.kreise ?? []) { const c = P(k.m); svg.append(s('circle', { cx: Z(c[0]), cy: Z(SY(c[1])), r: Z(k.r * m.k), class: `kreis${k.stil ? ` ${k.stil}` : ''}` })); }
@@ -82,13 +97,12 @@ export function figurSvg(b, dazu = {}) {
     const S = P(w.s), { von, groesse } = winkelLage(P, w), farbe = FIGURFARBEN[w.farbe ?? i % FIGURFARBEN.length];
     const u = richtung(von), v = richtung(von + groesse), mitte = richtung(von + groesse / 2);
     const PS = (p) => `${Z(p[0])} ${Z(SY(p[1]))}`;
-    merke(w.s, von + groesse / 2);
     const recht = Math.abs(groesse - 90) < 0.5 && w.wert === 90 && !w.frage; // gerundete Koordinaten: knapp 90° ist auch ein rechter Winkel
     if (recht) {
       const k = 15, e1 = plus(S, u, k), e2 = plus(e1, v, k), e3 = plus(S, v, k), mp = plus(plus(S, u, k / 2), v, k / 2);
       svg.append(s('path', { d: `M${PS(S)} L${PS(e1)} L${PS(e2)} L${PS(e3)} Z`, class: 'winkelflaeche', fill: farbe }),
         s('path', { d: `M${PS(e1)} L${PS(e2)} L${PS(e3)}`, class: 'winkelbogen rechter', stroke: farbe }), s('circle', { cx: Z(mp[0]), cy: Z(SY(mp[1])), r: 2.2, fill: farbe, class: 'rechterpunkt' }));
-      if (w.n) namen.push(text(plus(S, mitte, 34), w.n, 'winkelname', farbe));
+      if (w.n) namen.push(text(setze([34, 44, 56].map((weit) => plus(S, mitte, weit)), w.n, 17), w.n, 'winkelname', farbe));
       return;
     }
     const rb = w.r ?? (groesse < 40 ? 36 : 26), p = plus(S, u, rb), q = plus(S, v, rb);
@@ -100,7 +114,8 @@ export function figurSvg(b, dazu = {}) {
     // damit die beiden Namen Abstand halten (ADR 0055).
     const nachbar = groesse < 40 && b.winkel.some((x, j) => j !== i && x.s === w.s && (x.a === w.b || x.b === w.a || x.a === w.a || x.b === w.b) && winkelLage(P, x).groesse < 40);
     const abstand = Math.max(rb + 10 + breit / 2, (breit / 2 + (nachbar ? 13 : 7)) / Math.sin((Math.min(groesse, 179) * Math.PI) / 360));
-    const ort = plus(S, mitte, abstand);
+    // Ausweichorte: weiter innen, dann zur Seite gedreht (wenn eine Diagonale durch den Winkel läuft).
+    const ort = setze([[0, 0], [0, 10], [0.25, 14], [-0.25, 14], [0.25, 28], [-0.25, 28], [0.3, 44], [-0.3, 44], [0, 22], [0.3, 60], [-0.3, 60]].map(([dreh, mehr]) => plus(S, richtung(von + groesse / 2 + dreh * groesse), abstand + mehr)), t, w.wert != null && !w.frage ? 15 : 17);
     winkelnamen.push([ort, breit]);
     namen.push(text(ort, t, `winkelname${w.wert != null && !w.frage ? ' wert' : ''}`, farbe));
   });
@@ -109,11 +124,23 @@ export function figurSvg(b, dazu = {}) {
     svg.append(linie(a, q, `kante${l.stil ? ` ${l.stil}` : ''}`));
     const d = [q[0] - a[0], q[1] - a[1]], len = Math.hypot(...d), e = [d[0] / len, d[1] / len], nrm = [-e[1], e[0]], mp = plus(a, d, 0.5);
     for (let j = 0; j < (l.gleich ?? 0); j++) { const c = plus(mp, e, (j - ((l.gleich ?? 1) - 1) / 2) * 5); svg.append(linie(plus(c, nrm, -6), plus(c, nrm, 6), 'gleichstrich')); }
+    // Klasse 7 Kapitel 5 (ADR 0063): Parallele Seiten tragen gleich viele Pfeilspitzen. Sie zeigen bei beiden Seiten in dieselbe Richtung
+    // und stehen neben der Mitte, damit sie die Striche für „gleich lang“ nicht treffen.
+    if (l.par) {
+      const r = e[0] < -0.01 || (Math.abs(e[0]) <= 0.01 && e[1] < 0) ? [-e[0], -e[1]] : e, ab = l.gleich ? 0.3 * len * Math.sign(r[0] * e[0] + r[1] * e[1]) * -1 : 0;
+      for (let j = 0; j < l.par; j++) {
+        const c = plus(plus(mp, e, ab), r, (j - (l.par - 1) / 2) * 7 + 3);
+        const p1 = plus(plus(c, r, -7), nrm, 5.5), p2 = plus(plus(c, r, -7), nrm, -5.5);
+        svg.append(s('path', { d: `M${Z(p1[0])} ${Z(SY(p1[1]))} L${Z(c[0])} ${Z(SY(c[1]))} L${Z(p2[0])} ${Z(SY(p2[1]))}`, class: 'parpfeil' }));
+      }
+    }
     // Der Name steht nahe am Ende der Linie. Steht dort schon ein Winkelname, wechselt er die Seite oder rückt nach innen (ADR 0055).
     if (l.n) {
       const orte = [14, 34, 54, 74].flatMap((weit) => [14, -14].map((seite) => plus(plus(q, e, -weit), nrm, seite)));
       const frei = (o) => winkelnamen.every(([w, breit]) => Math.abs(w[0] - o[0]) > breit + 5 + 5 * l.n.length + 8 || Math.abs(w[1] - o[1]) > 26);
-      namen.push(text(orte.find(frei) ?? orte[0], l.n, 'linienname'));
+      const erst = orte.find(frei) ?? orte[0];
+      const mehr = [0.3, 0.7, 0.2, 0.8, 0.4, 0.6].flatMap((teil) => [13, -13].map((seite) => plus(plus(a, d, teil), nrm, seite)));
+      namen.push(text(setze([erst, ...orte.filter(frei), ...mehr], l.n, 16), l.n, 'linienname'));
     }
   }
   // Maße stehen außen an der Seite: auf der Seite, die vom Schwerpunkt der Figur weg zeigt.
@@ -125,16 +152,24 @@ export function figurSvg(b, dazu = {}) {
     const aussen = (nrm[0] * (mp[0] - sp[0]) + nrm[1] * (mp[1] - sp[1])) >= 0 ? 1 : -1;
     nrm = [nrm[0] * (ms.seite ?? aussen), nrm[1] * (ms.seite ?? aussen)];
     const breit = 6 + 4.3 * ms.t.length, abstand = 9 + Math.abs(nrm[0]) * breit / 2 + Math.abs(nrm[1]) * 8;
-    namen.push(text(plus(mp, nrm, abstand), ms.t, `masszahl${ms.frage ? ' frage' : ''}`));
+    // Ausweichorte: an einer anderen Stelle der Strecke, dann auf der anderen Seite (Maß an einer Diagonale).
+    const orte = [[0.5, 1], [0.3, 1], [0.7, 1], [0.5, -1], [0.3, -1], [0.7, -1], [0.2, 1], [0.8, 1], [0.2, -1], [0.8, -1]].map(([teil, seite], i) => plus(plus(a, d, teil), nrm, seite * (i ? Math.max(abstand, Math.abs(nrm[0]) * (ms.t.length * 3.9 + 9) + Math.abs(nrm[1]) * 17) : abstand)));
+    namen.push(text(setze(orte, ms.t, 15), ms.t, `masszahl${ms.frage ? ' frage' : ''}`));
   }
   for (const p of b.punkte.filter((x) => x.zeigen !== false)) {
     const q = P(p.n);
     svg.append(s('circle', { cx: Z(q[0]), cy: Z(SY(q[1])), r: 3, class: 'ecke' }));
     if (p.name === false) continue;
-    const g = p.pos ?? freieRichtung(b, P, p.n, belegt);
-    namen.push(text(plus(q, richtung(g), 16), p.n, 'punktname'));
+    namen.push(text(punktorte.get(p.n), p.n, 'punktname'));
   }
   svg.append(...namen);
+  const x0 = Math.min(0, ...kaesten.map((k) => k.x - k.w - 4)), x1 = Math.max(m.B, ...kaesten.map((k) => k.x + k.w + 4));
+  const y0 = Math.min(0, ...kaesten.map((k) => SY(k.y) - k.h - 4)), y1 = Math.max(m.H, ...kaesten.map((k) => SY(k.y) + k.h + 4));
+  if (x0 < 0 || y0 < 0 || x1 > m.B || y1 > m.H) {
+    svg.setAttribute('viewBox', `${Z(x0)} ${Z(y0)} ${Z(x1 - x0)} ${Z(y1 - y0)}`);
+    svg.style.maxWidth = `${Z(x1 - x0)}px`;
+    for (const [n, v] of [['x', x0], ['y', y0], ['width', x1 - x0], ['height', y1 - y0]]) blatt.setAttribute(n, Z(v));
+  }
   return svg;
 }
 function beschreibung(b) {

@@ -9,6 +9,7 @@ import { flaecheBildMaengel, zellenMaengel, flaecheSprachMaengel } from './pruef
 import { gRechne } from './pruefe-groessen.mjs';
 import { bGleichungen, bruchSprachMaengel, pruefeBruchAufgabe, bruchHatBild } from './pruefe-brueche.mjs';
 import { rGleichungen, rationalSprachMaengel, pruefeRationalAufgabe, rationalHatBild } from './pruefe-rational.mjs';
+import { VIERECK_SONDER, VIERECK_ERGEBNIS, VIERECK_ARTEN, hausBildMaengel, parMaengel, viereckSprachMaengel } from './pruefe-vierecke.mjs';
 import { FIGURBILD, DREIECK_SONDER, DREIECK_ERGEBNIS, DREIECK_ARTEN, figurBildMaengel, figurBildZahlen, dreieckSprachMaengel } from './pruefe-dreiecke.mjs';
 import { pruefeQuaderAufgabe, qGleichungen } from './pruefe-quader.mjs';
 import { pruefeFlaechen6Aufgabe } from './pruefe-flaechen6.mjs';
@@ -61,7 +62,8 @@ const RATIONALKAPITEL = ['7.1', '6.9'];
 const istRationalLernziel = (id) => RATIONALKAPITEL.some((k) => id.startsWith(`${k}.`));
 let rationalModus = false;
 // Klasse 7, Kapitel 2 (ADR 0044): Figuren, Winkelbeziehungen, Kongruenzsätze und Ortslinien prüft tools/pruefe-dreiecke.mjs.
-const DREIECKKAPITEL = ['7.2'];
+// Klasse 7 Kapitel 5 „Vierecke“ (ADR 0063) rechnet mit denselben Figuren und Regeln.
+const DREIECKKAPITEL = ['7.2', '7.5'];
 const istDreieckLernziel = (id) => DREIECKKAPITEL.some((k) => id.startsWith(`${k}.`));
 let dreieckModus = false;
 // Klasse 6, Kapitel 3 (ADR 0045): Körper, Netze, Ansichten und Schrägbilder prüft tools/pruefe-koerper.mjs.
@@ -245,6 +247,7 @@ function pruefeSprache(a) {
   if (istBruchLernziel(a.lernziel)) for (const x of bruchSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istRationalLernziel(a.lernziel)) for (const x of rationalSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
+  if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
   if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -908,8 +911,9 @@ const GEO_SONDER = {
     if (!v.ok) return 'kein gewöhnliches Viereck';
     if (n.typ && v.genau !== n.typ) return `das Viereck ist ein ${v.genau}, kein ${n.typ}`;
     for (const k of ['parallelPaare', 'rechteWinkel', 'achsen', 'gleichlang', 'gegenGleich', 'diagonalenGleich', 'diagonalenSenkrecht', 'diagonalenHalbieren', 'punktsymmetrisch']) if (n[k] != null && v[k] !== n[k]) return `${k} ist ${v[k]}, nicht ${n[k]}`;
-    const NAMEN = ['Quadrat', 'Rechteck', 'Raute', 'Parallelogramm', 'Trapez', 'Drachen'];
-    if (a.format === 'auswahl' && a.optionen.every((o) => NAMEN.includes(o.text))) return stufeEin(a, (t) => (a.mehrfach ? v.typen.has(t) : v.genau === t));
+    // In Klasse 7 heißt der Drachen „Drachenviereck“ (ADR 0063).
+    const NAMEN = ['Quadrat', 'Rechteck', 'Raute', 'Parallelogramm', 'Trapez', 'Drachen', 'Drachenviereck', 'Viereck'], k5 = (t) => (t === 'Drachenviereck' ? 'Drachen' : t);
+    if (a.format === 'auswahl' && a.optionen.every((o) => NAMEN.includes(o.text))) return stufeEin(a, (t) => (a.mehrfach ? v.typen.has(k5(t)) : v.genau === k5(t)));
     return null;
   },
 };
@@ -1462,6 +1466,9 @@ Object.assign(ERGEBNIS, WINKEL_ERGEBNIS);
 const mittelsenkrechteNamen = SONDER.mittelsenkrechte;
 Object.assign(SONDER, DREIECK_SONDER, { mittelsenkrechte: (n, a) => (Array.isArray(n.a) ? DREIECK_SONDER.mittelsenkrechteAB(n, a) : mittelsenkrechteNamen(n, a)) });
 Object.assign(ERGEBNIS, DREIECK_ERGEBNIS);
+// Klasse 7 Kapitel 5 (ADR 0063).
+Object.assign(SONDER, VIERECK_SONDER);
+Object.assign(ERGEBNIS, VIERECK_ERGEBNIS);
 // Klasse 6 Kapitel 3 (ADR 0045).
 Object.assign(SONDER, KOERPER_SONDER);
 Object.assign(ERGEBNIS, KOERPER_ERGEBNIS);
@@ -1668,7 +1675,7 @@ function pruefeAblesefrage(a) {
 // Auswahlaufgaben: Die richtige Antwort muss an den Nachweis gebunden sein.
 const ARTEN_GEO = ['vierteEcke', 'lagezuZahl', 'schritt', 'rechterWinkel', 'lagepunkt', 'streckenwahl', 'linienart', 'linienzahl', 'verbindungen', 'schnittpunkt', 'punktwahl', 'lage', 'lagewahl', 'lagezu', 'lagezahl', 'koordinaten', 'spiegeln', 'lotfuss', 'strecke', 'abstand', 'abstandLinien', 'messen', 'achsen', 'punktsymmetrie', 'istAchse', 'achsenwahl', 'figurenwahl', 'viereck', ...WINKEL_ARTEN];
 const ARTEN_AUSWAHL = [...ARTEN_GEO, 'zahlwort', 'vergleich', 'ketten', 'rundenwahl', 'rundungsstelle', 'dual', 'roemisch', 'roemischGueltig', 'naechste', 'quotientUeber', 'ueberschlagVon', 'wert', 'gleichungen', 'zwischen', 'extrem', 'zahlenwahl', 'urteil', 'paarsumme', 'gleicheWerte', 'restBleibt',
-  'zeile', 'datenwahl', 'rangfolge', 'einteilung', 'mangel', 'aussagen', ...DREIECK_ARTEN, ...KOERPER_ARTEN];
+  'zeile', 'datenwahl', 'rangfolge', 'einteilung', 'mangel', 'aussagen', ...DREIECK_ARTEN, ...KOERPER_ARTEN, ...VIERECK_ARTEN];
 function pruefeAuswahlNachweis(a, ergebnisse) {
   const arten = a.nachweis.filter((n) => typeof n === 'object').map((n) => n.art);
   const gebunden = arten.some((x) => ARTEN_AUSWAHL.includes(x));
@@ -1753,7 +1760,9 @@ function pruefeBild(a) {
   // Kapitel 8: Figuren aus Rechtecken. Flächeninhalt und Umfang rechnet der Nachweis nach.
   if (b.art === 'flaeche') { flaecheBildMaengel(b, a, gRechne).forEach(m); return; }
   // Klasse 7 Kapitel 2: die maßstabsgetreue Figur. Winkel, Striche und Maße werden nachgemessen.
-  if (b.art === FIGURBILD) { figurBildMaengel(b).forEach(m); return; }
+  if (b.art === FIGURBILD) { figurBildMaengel(b).forEach(m); parMaengel(b).forEach(m); return; }
+  // Klasse 7 Kapitel 5: das Haus der Vierecke.
+  if (b.art === 'viereckhaus') { hausBildMaengel(b).forEach(m); return; }
   // Klasse 6 Kapitel 3: Körper, Netze und Ansichten. Was sie zeigen, rechnet der Nachweis nach.
   if (KOERPERBILDER.includes(b.art)) { koerperBildMaengel(b).forEach(m); return; }
   const kern = []; // Zahlen, die das Bild zeigt und die zur Aufgabe gehören müssen
@@ -2402,6 +2411,12 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     rationalModus = false;
     if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
     if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
+    continue;
+  }
+  // Klasse 7 Kapitel 5 (ADR 0063): Winkel als Terme. Die Gleichung prüft der Prüfer aus Kapitel 4, das Bild ist eine Figur.
+  if (a.lernziel.startsWith('7.5.') && a.format === 'gleichung') {
+    for (const x of pruefeGleichungAufgabe({ ...a, bild: undefined, mitBild: true }, pool.fehlvorstellungen)) melde(a.id, x);
+    pruefeBild(a);
     continue;
   }
   pruefeZahlenraum(a);

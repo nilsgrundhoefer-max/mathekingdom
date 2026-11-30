@@ -186,8 +186,12 @@ Ein Karogitter im Aufgabenbild, bei dem ein Feld 1 cm² und eine Feldseite 1 cm 
 _Avoid_: Millimeterpapier, Kästchen (für das Feld eines Zentimeterrasters)
 
 **Haus der Vierecke**:
-Die Ordnung der Vierecke nach ihren Eigenschaften, in der ein Name den anderen einschließt: Jedes Quadrat ist auch Rechteck und Raute, jedes Rechteck und jede Raute ein Parallelogramm, jedes Parallelogramm ein Trapez, jede Raute ein Drachen. „Genau“ meint den engsten Namen.
+Die Ordnung der Vierecke nach ihren Eigenschaften, in der ein Name den anderen einschließt: Jedes Quadrat ist auch Rechteck und Raute, jedes Rechteck und jede Raute ein Parallelogramm, jedes Parallelogramm ein Trapez, jede Raute ein Drachenviereck. „Genau“ meint den engsten Namen. In Klasse 7 Kapitel 5 ist es auch ein Bild: sieben Felder mit Pfeilen, ein Pfeil heißt „ist auch ein …“ und zeigt vom besonderen zum allgemeineren Viereck.
 _Avoid_: Vierecksarten, Stammbaum
+
+**Drachenviereck**:
+Ein Viereck mit zwei Paaren gleich langer Nachbarseiten; eine Diagonale ist Symmetrieachse. In Klasse 5 heißt es noch „Drachen“, ab Klasse 7 nur „Drachenviereck“.
+_Avoid_: Drachen (ab Klasse 7), Deltoid
 
 **Rechenraster**:
 Ein Aufgabenformat für das schriftliche Rechnen: ein Feld je Ziffer in Stellenwertspalten, beim Multiplizieren mit einer Zeile je Teilprodukt, so wie im Heft. Beim Multiplizieren steht über dem Ergebnis eine Zeile kleiner Übertragsfelder; sie sind Notizhilfe und werden nicht bewertet. Ab Klasse 6 Kapitel 5 hat das Raster beim Addieren und Subtrahieren eine **Kommaspalte** (Komma unter Komma), auch dort mit Übertragsfeldern; fehlende Stellen sind **Endnullen**, auf F grau vorgezeichnet, auf G trägt das Kind sie in Notizfelder ein. Beim Multiplizieren von Dezimalzahlen rechnet das Raster ohne Komma, danach setzt das Kind das Komma im **Kommafeld** unter dem Raster.
@@ -377,7 +381,7 @@ Ein Diagramm, in dem ein Streifen fester Länge (10 cm oder 20 cm) für die Gesa
 _Avoid_: Balken (das ist ein Balkendiagramm), Prozentstreifen
 
 **Planfigur**:
-Eine Skizze des gesuchten Dreiecks, in der alle gegebenen Seiten und Winkel markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.
+Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.
 _Avoid_: Skizze, Entwurf
 
 **Lernziel**:
@@ -431,6 +435,10 @@ _Avoid_: Flächenmodell, Malkreuz
 **Plattenrand**:
 Ein quadratisches Beet mit einem Rand aus Platten. Die Zahl der Platten lässt sich auf mehrere Arten zählen; daraus entstehen verschiedene, gleichwertige Terme.
 _Avoid_: Fliesenmuster
+
+**Mittelpunktswinkel**:
+Der Winkel am Mittelpunkt eines regelmäßigen Vielecks zwischen zwei Radien zu benachbarten Ecken: 360° geteilt durch die Zahl der Ecken. Er ist nicht der Innenwinkel an einer Ecke.
+_Avoid_: Zentriwinkel
 
 **Gleichungswaage**:
 Ein Bild einer Waage im Gleichgewicht für Klasse 7 Kapitel 4: links und rechts Säckchen mit x und Gewichte mit Zahlen, auch Päckchen für eine Zahl vor der Klammer. Säckchen sind gleich groß, wie schwer x ist, verrät das Bild nicht. Was auf beiden Seiten weggenommen wird, ist durchgestrichen. Nur positive Zahlen, nur auf F und G.

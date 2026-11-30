@@ -1443,6 +1443,36 @@
    "hinweis": "Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.",
    "kind": "Du schreibst einen Term jetzt so kurz wie möglich."
   },
+  "seite-diagonale-verwechselt": {
+   "beschreibung": "Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen).",
+   "hinweis": "Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie.",
+   "kind": "Du hältst jetzt Seiten und Diagonalen auseinander."
+  },
+  "wenn-dann-umgekehrt": {
+   "beschreibung": "Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“).",
+   "hinweis": "Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel.",
+   "kind": "Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung."
+  },
+  "viereck-winkelsumme": {
+   "beschreibung": "Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck).",
+   "hinweis": "Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°.",
+   "kind": "Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°."
+  },
+  "winkel-gegenueber-benachbart": {
+   "beschreibung": "Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich).",
+   "hinweis": "Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°.",
+   "kind": "Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°."
+  },
+  "drachen-winkelpaar": {
+   "beschreibung": "Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen).",
+   "hinweis": "Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen.",
+   "kind": "Du findest im Drachenviereck jetzt die zwei gleich großen Winkel."
+  },
+  "mittelpunkt-innenwinkel": {
+   "beschreibung": "Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel.",
+   "hinweis": "Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°.",
+   "kind": "Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander."
+  },
   "gl-eine-seite": {
    "beschreibung": "Formt nur eine Seite der Gleichung um.",
    "hinweis": "Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen.",
