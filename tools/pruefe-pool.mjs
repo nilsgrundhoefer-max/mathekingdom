@@ -13,6 +13,7 @@ import { VIERECK_SONDER, VIERECK_ERGEBNIS, VIERECK_ARTEN, hausBildMaengel, parMa
 import { FIGURBILD, DREIECK_SONDER, DREIECK_ERGEBNIS, DREIECK_ARTEN, figurBildMaengel, figurBildZahlen, dreieckSprachMaengel } from './pruefe-dreiecke.mjs';
 import { pruefeQuaderAufgabe, qGleichungen } from './pruefe-quader.mjs';
 import { pruefeFlaechen6Aufgabe } from './pruefe-flaechen6.mjs';
+import { pruefeFlaechen8Aufgabe, istFlaechen8Term } from './pruefe-flaechen8.mjs';
 import { pruefeTermAufgabe, tGleichungen, termHatBild } from './pruefe-terme.mjs';
 import { pruefeGleichungAufgabe, glGleichungen, gleichungHatBild } from './pruefe-gleichungen.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
@@ -103,6 +104,10 @@ let gleichungModus = false;
 // term8Modus: 'term' (Umformen: jede Gleichung mit Variablen muss für alle Zahlen stimmen) oder 'gleichung' (nur Rechnungen ohne Variable).
 const istTerm8Lernziel = (id) => id.startsWith('8.1.');
 let term8Modus = null;
+// Klasse 8, Kapitel 2 (ADR 0069): Umfang und Flächeninhalt. Bild und Nachweis prüft tools/pruefe-flaechen8.mjs mit dem Prüfer der Klasse 6;
+// Terme und Gleichungen (Stufe E) laufen wie in Kapitel 1.
+const istFlaechen8Lernziel = (id) => id.startsWith('8.2.');
+let flaechen8Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -153,7 +158,7 @@ const EINHEITEN = /(?<=\d) (?:€|Euro|Cent|ct|cm|mm|km|m|kg|g|l|min|h|Einer|Zeh
 const GLEICHUNG = new RegExp(`(?<! [+−·:=≈] )(?<![\\d▢_(\\[A-Za-zÄÖÜäöüß\\u00a0])(${AUSDRUCK})((?: = ${AUSDRUCK})+)(?: Rest (\\d+))?(?! ?[+−·:=▢_\\d]| Rest)`, 'g');
 function gleichungenIn(text) {
   if (bruchModus) return bGleichungen(text);
-  if (quaderModus || flaechen6Modus) return qGleichungen(text);
+  if (quaderModus || flaechen6Modus || flaechen8Modus) return qGleichungen(text);
   if (zuordnungModus) return zGleichungen(text);
   // Kapitel 8: Brüche, Prozent und Grad („3⁄20 = 15 %“, „50 · 3,6° = 180°“).
   if (datenModus) return bGleichungen(String(text).replace(/°/g, ''));
@@ -268,7 +273,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -2381,6 +2386,8 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   termModus = istTermLernziel(a.lernziel);
   gleichungModus = istGleichungLernziel(a.lernziel);
   term8Modus = istTerm8Lernziel(a.lernziel) ? (istTerm8Umformen(a.lernziel) ? 'term' : 'gleichung') : null;
+  flaechen8Modus = istFlaechen8Lernziel(a.lernziel) && !istFlaechen8Term(a);
+  if (istFlaechen8Lernziel(a.lernziel) && istFlaechen8Term(a)) term8Modus = 'gleichung';
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2401,6 +2408,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (flaechen6Modus) {
     for (const x of pruefeFlaechen6Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     flaechen6Modus = false;
+    continue;
+  }
+  if (istFlaechen8Lernziel(a.lernziel)) {
+    for (const x of pruefeFlaechen8Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    flaechen8Modus = false; term8Modus = null;
+    if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
+    if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
     continue;
   }
   if (term8Modus) {
@@ -2521,6 +2535,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   termModus = k.id === '7.3';
   gleichungModus = k.id === '7.4';
   term8Modus = k.id === '8.1' ? (istTerm8Umformen(u.id) ? 'term' : 'gleichung') : null;
+  flaechen8Modus = k.id === '8.2';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2550,6 +2565,7 @@ zufallModus = false;
 termModus = false;
 gleichungModus = false;
 term8Modus = null;
+flaechen8Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

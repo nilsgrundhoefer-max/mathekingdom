@@ -17,7 +17,7 @@ const zuViel = (...werte) => werte.some((w) => !ganz(w) || /,\d{3}/.test(T(w, 'c
 // ---------- Rezepte ----------
 // Jedes Rezept liefert { st (Stück fürs Bild), teile: [{ name, A, zeile }], A, zeilen (Nachweis), schluss, fehler }.
 // Maße in der Einheit e (k macht Dezimalzahlen: 0,5), Flächen in mm².
-function rezept(typ, e = 'cm', { k = 1, klein = false, zerlegt = true, nummern = false, masse = true } = {}) {
+export function rezept(typ, e = 'cm', { k = 1, klein = false, zerlegt = true, nummern = false, masse = true } = {}) {
   const f = LF[e], L = (x) => T(Math.round(x * f), e), F = (w) => T(w, Q(e)), q = f * f, R = (x) => r1(x * k);
   const fertig = (teile, plan, st0, extra = {}) => {
     const st = { ...verbund(teile, { nummern, zerlegt }), ...(masse ? st0 : {}) }, A = plan.reduce((s, t) => s + (t.minus ? -t.A : t.A), 0);
@@ -65,15 +65,15 @@ function rezept(typ, e = 'cm', { k = 1, klein = false, zerlegt = true, nummern =
   throw new Error(`Rezept ${typ}?`);
 }
 const hatPi = (z) => z.teile.some((t) => /3,14/.test(t.kurz));
-const bildVon = (z, raster) => (raster ? rasterBild([z.st], z.e) : skizze([z.st], z.e));
+export const bildVon = (z, raster) => (raster ? rasterBild([z.st], z.e) : skizze([z.st], z.e));
 const FA = (z) => T(z.A, Q(z.e));
 // Die ganze Rechnung in einer Zeile: „4 cm · 3 cm + 4 cm · 2 cm : 2“
-const ganzeRechnung = (z, teile = z.teile) => teile.map((t, i) => `${i ? (t.minus ? '− ' : '+ ') : ''}${t.kurz}`).join(' ');
+export const ganzeRechnung = (z, teile = z.teile) => teile.map((t, i) => `${i ? (t.minus ? '− ' : '+ ') : ''}${t.kurz}`).join(' ');
 const tZerlegen = hE('Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.');
 const tAbziehen = hE('Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.');
 const tippFuer = (z) => (z.teile.some((t) => t.minus) ? tAbziehen : tZerlegen);
 // Typische Fehler: eine Teilfläche fehlt, das Loch wird nicht abgezogen, nicht halbiert.
-function fehlerVon(z) {
+export function fehlerVon(z) {
   const l = [], plus = z.teile.filter((t) => !t.minus), minus = z.teile.filter((t) => t.minus);
   if (plus.length > 1) for (const t of plus) l.push([z.A - t.A, 'teilflaeche-vergessen']);
   if (minus.length) l.push([z.A + minus.reduce((s, t) => s + t.A, 0), 'loch-nicht-abgezogen'], [z.A + 2 * minus.reduce((s, t) => s + t.A, 0), 'loch-nicht-abgezogen']);

@@ -78,7 +78,9 @@ export function vieleckBildMaengel(b) {
     if (!nah(d[0] * (h.q[1] - a[1]) - d[1] * (h.q[0] - a[0]), 0)) m.push('Fußpunkt der Höhe liegt nicht auf der Seite');
   }
   // Jedes Maß mit Einheit passt zur Länge seiner Strecke (schräge Seiten auf eine Stelle nach dem Komma).
-  const beschriftet = [...(b.masse ?? []), ...(b.hoehen ?? []).filter((h) => h.text || h.frage)];
+  // Eine Diagonale darf ohne Maß gezeichnet sein (Klasse 8, ADR 0069).
+  const beschriftet = [...(b.masse ?? []).filter((x) => x.text || x.frage || x.linie !== 'diagonale'), ...(b.hoehen ?? []).filter((h) => h.text || h.frage)];
+  if (b.achsen && !b.raster) m.push('ein Koordinatensystem ist ein Raster');
   for (const x of beschriftet) {
     if (!x.frage && !x.text) { m.push('Maß ohne Text'); continue; }
     const g = x.text ? qRechne(x.text.replace(/^[a-zA-Z] = /, '')) : null;
@@ -96,6 +98,7 @@ function bildBekannt(b) {
 }
 
 // ---------- Formeln ----------
+const MASSNAMEN = ['g', 'h', 'a', 'b', 'c', 'r', 'd', 'e', 'f'];
 function formelWert(e) {
   const g = (n) => { const w = qRechne(e[n]); if (!w || w.dim !== 1) throw new Error(`Maß ${n} fehlt`); return wert(w); };
   const r = () => (e.r != null ? g('r') : g('d') / 2);
@@ -108,12 +111,17 @@ function formelWert(e) {
     case 'kreis': return 3.14 * r() * r();
     case 'halbkreis': return (3.14 * r() * r()) / 2;
     case 'viertelkreis': return (3.14 * r() * r()) / 4;
+    case 'drachen': case 'raute': return (g('e') * g('f')) / 2;
     default: throw new Error(`unbekannte Form ${e.form}`);
   }
   if (e.was === 'umfang') switch (e.form) {
     case 'rechteck': return 2 * (g('a') + g('b'));
     case 'quadrat': return 4 * g('a');
     case 'parallelogramm': return 2 * (g('g') + g('b'));
+    case 'dreieck': return g('a') + g('b') + g('c');
+    case 'trapez': return g('a') + g('b') + g('c') + g('d');
+    case 'drachen': return 2 * (g('a') + g('b'));
+    case 'raute': return 4 * g('a');
     case 'kreis': return 3.14 * 2 * r();
     default: throw new Error(`kein Umfang für ${e.form}`);
   }
@@ -121,7 +129,7 @@ function formelWert(e) {
 }
 
 // ---------- Format ----------
-const MAX_OPTIONEN = 5;
+const MAX_OPTIONEN = 5, MAX_JE_STUFE = { F: 3, G: 3, M: 4, E: 5 };
 function fehlerMaengel(liste, loesung, fv) {
   const m = [], werte = (liste ?? []).map((f) => String(f.wert));
   if (new Set(werte).size !== werte.length) m.push('typischer Fehler doppelt');
@@ -129,16 +137,18 @@ function fehlerMaengel(liste, loesung, fv) {
   return m;
 }
 const lueckenNamen = (a) => [...a.text.matchAll(/\{\{(\w+)\}\}/g)].map((x) => x[1]);
-function formatMaengel(a, fv) {
-  const m = [];
-  if (a.niveau !== 'E') m.push('Kapitel 10 hat nur Aufgaben auf E');
+function formatMaengel(a, fv, o = {}) {
+  const m = [], max = o.stufen ? MAX_JE_STUFE[a.niveau] : MAX_OPTIONEN;
+  if (!o.stufen && a.niveau !== 'E') m.push('Kapitel 10 hat nur Aufgaben auf E');
   switch (a.format) {
     case 'groesse': {
-      if (!DIM[a.groesse]) return [`Größenart ${a.groesse} gibt es in Kapitel 10 nicht`];
+      if (!DIM[a.groesse]) return [`Größenart ${a.groesse} gibt es in diesem Kapitel nicht`];
       if (!Number.isInteger(a.loesung) || a.loesung <= 0) m.push('Lösung ist keine positive ganze Zahl in mm oder mm²');
       if (EINHEITEN[a.einheit]?.[0] !== a.groesse) m.push('Einheit passt nicht zur Größenart');
       const e = a.einheiten ?? [];
-      if (!e.includes(a.einheit) || new Set(e).size !== e.length || e.length < 2 || !e.some((x) => EINHEITEN[x]?.[0] !== a.groesse)) m.push('Einheiten zur Wahl: die richtige, keine doppelt, mindestens eine einer anderen Größenart');
+      // Klasse 8 (ADR 0069): Auf F und G steht die Einheit fest hinter dem Feld, ab M wählt das Kind sie.
+      if (o.stufen && ['F', 'G'].includes(a.niveau)) { if (a.einheiten) m.push('auf F und G wählt das Kind die Einheit nicht'); }
+      else if (!e.includes(a.einheit) || new Set(e).size !== e.length || e.length < 2 || !e.some((x) => EINHEITEN[x]?.[0] !== a.groesse)) m.push('Einheiten zur Wahl: die richtige, keine doppelt, mindestens eine einer anderen Größenart');
       if (a.verlangt && !new RegExp(`in ${a.einheit}(?![²³a-z])`).test(a.text)) m.push('verlangte Einheit steht nicht im Text');
       if (a.toleranz != null && (!(a.toleranz > 0) || a.toleranz > a.loesung * 0.0007 + 0.005 * (EINHEITEN[a.einheit]?.[1] ?? 0) + 1 || !/π ≈ 3,14/.test(a.text))) m.push('Toleranz nur für Aufgaben mit π ≈ 3,14, und klein');
       for (const f of a.typischeFehler ?? []) if (a.toleranz && f.wert > a.loesung && f.wert <= a.loesung + a.toleranz) m.push('typischer Fehler liegt in der Toleranz');
@@ -151,7 +161,7 @@ function formatMaengel(a, fv) {
       break;
     case 'auswahl': {
       const o = a.optionen ?? [], richtig = o.filter((x) => x.richtig).length;
-      if (o.length < 3 || o.length > (a.mehrfach ? 6 : MAX_OPTIONEN)) m.push(`Auswahl mit ${o.length} Antworten`);
+      if (o.length < 3 || o.length > (a.mehrfach ? 6 : max)) m.push(`Auswahl mit ${o.length} Antworten`);
       if (a.mehrfach ? richtig < 1 || richtig === o.length : richtig !== 1) m.push(a.mehrfach ? 'Mehrfachauswahl braucht richtige und falsche Antworten' : 'genau eine Antwort ist richtig');
       if (new Set(o.map((x) => x.text)).size !== o.length) m.push('Antwort doppelt');
       for (const x of o) if (x.fehlvorstellung && (x.richtig || !(x.fehlvorstellung in fv))) m.push(`Fehlvorstellung ${x.fehlvorstellung} an richtiger Antwort oder unbekannt`);
@@ -171,7 +181,7 @@ function formatMaengel(a, fv) {
     case 'ordnen':
       if ((a.karten ?? []).length < 3 || [...a.karten].sort().join() !== [...(a.loesung ?? [])].sort().join() || a.karten.join() === a.loesung.join()) m.push('Ordnen: mindestens drei Karten, gemischt');
       break;
-    default: return [`Format ${a.format} gibt es in Kapitel 10 nicht`];
+    default: return [`Format ${a.format} gibt es in diesem Kapitel nicht`];
   }
   return m;
 }
@@ -179,10 +189,11 @@ function formatMaengel(a, fv) {
 // ---------- Sprache ----------
 // Grilling mit Nils (2026-11-30): keine Hochzahl außer in Einheiten (r · r statt r²), kein Bruchstrich, höchstens zwei Stellen nach dem Komma,
 // π steht immer als „π ≈ 3,14“ im Auftrag, zwischen Zahl und Einheit ein Leerzeichen.
-function sprachMaengel(a) {
+function sprachMaengel(a, o = {}) {
   const m = [], texte = [a.text, ...(a.optionen ?? []).map((o) => o.text), ...(a.paare ?? []).flatMap((p) => [p.links, p.rechts]), ...Object.values(a.hilfen ?? {})], alle = texte.join('\n');
-  if (/(?<!mm|cm|dm|m)[²³]/.test(alle)) m.push('Hochzahl nur in Einheiten (r · r statt r²)');
-  if (/⁄/.test(alle)) m.push('kein Bruchstrich in Kapitel 10 (g · h : 2)');
+  // Klasse 8 (ADR 0069) schreibt Formeln mit Hochzahl und Bruchstrich: A = a², A = {g·h⁄2}.
+  if (!o.stufen && /(?<!mm|cm|dm|m)[²³]/.test(alle)) m.push('Hochzahl nur in Einheiten (r · r statt r²)');
+  if (!o.stufen && /⁄/.test(alle)) m.push('kein Bruchstrich in Kapitel 10 (g · h : 2)');
   if (/\d,\d{3}/.test(alle)) m.push('höchstens zwei Stellen nach dem Komma');
   if (/\d(?:mm|cm|dm|m)\b/.test(alle)) m.push('zwischen Zahl und Einheit steht ein Leerzeichen');
   if (/π|3,14/.test(a.text + JSON.stringify(a.nachweis ?? '')) && !/π ≈ 3,14/.test(a.text) && a.format !== 'auswahl') m.push('Aufgaben mit π nennen „π ≈ 3,14“ im Auftrag');
@@ -195,7 +206,7 @@ const KONSTANTE = (w, a) => w.dim === 0 && ((w.n === 1 && (w.z <= 20 || [100, 18
 const polaritaet = (text) => (/^(Die Rechnung stimmt nicht|Die Aussage stimmt nicht|Stimmt nicht|Nein)\b/.test(text) ? false : /^(Die Rechnung stimmt|Die Aussage stimmt|Stimmt|Ja)\b/.test(text) ? true : null);
 const WORT = { 0.25: /ein Viertel|viertelt/, 0.5: /halbiert|halb so groß/, 1: /bleibt gleich|gleich groß/, 2: /verdoppelt|doppelt so groß/, 3: /verdreifacht|dreimal so groß/, 4: /vervierfacht|viermal so groß/, 6: /versechsfacht|sechsmal so groß/, 8: /achtmal so groß/, 9: /verneunfacht|neunmal so groß/ };
 
-function nachweisMaengel(a) {
+function nachweisMaengel(a, o = {}) {
   const m = [], n = a.nachweis;
   if (!Array.isArray(n) || !n.length) return ['Nachweis fehlt'];
   const b = a.bild?.art === 'vieleck' ? a.bild : null;
@@ -223,16 +234,22 @@ function nachweisMaengel(a) {
         if (!soll || !nah(ist, wert(soll), 1e-6 * Math.max(1, ist))) m.push(`Formel ${e.form}: ${e.was} ist ${ist}, der Nachweis nennt ${e.wert}`);
         else if (e.gesucht) {
           // Rückwärts: Der Flächeninhalt ist gegeben, das gesuchte Maß ist das Ergebnis.
-          for (const k of ['g', 'h', 'a', 'b', 'c', 'r', 'd']) if (e[k] != null && k !== e.gesucht && !kennt(qRechne(e[k]))) m.push(`Formel ${e.form}: Maß ${k} = ${e[k]} ist weder gegeben noch berechnet`);
+          for (const k of MASSNAMEN) if (e[k] != null && k !== e.gesucht && !kennt(qRechne(e[k]))) m.push(`Formel ${e.form}: Maß ${k} = ${e[k]} ist weder gegeben noch berechnet`);
           if (!kennt(soll)) m.push(`Formel ${e.form}: ${e.wert} ist weder gegeben noch berechnet`);
           if (e[e.gesucht] == null) m.push(`Formel ${e.form}: gesuchtes Maß ${e.gesucht} fehlt`); else { letzter = qRechne(e[e.gesucht]); ergebnisse.push(letzter); }
-        } else { for (const k of ['g', 'h', 'a', 'b', 'c', 'r', 'd']) if (e[k] != null && !kennt(qRechne(e[k]))) m.push(`Formel ${e.form}: Maß ${k} = ${e[k]} ist weder gegeben noch berechnet`); ergebnisse.push(soll); letzter = soll; }
+        } else { for (const k of MASSNAMEN) if (e[k] != null && !kennt(qRechne(e[k]))) m.push(`Formel ${e.form}: Maß ${k} = ${e[k]} ist weder gegeben noch berechnet`); ergebnisse.push(soll); letzter = soll; }
       } catch (x) { m.push(`Formel: ${x.message}`); }
     } else if (e?.art === 'umwandlung') {
       const von = flaecheAus(e.von), nach = flaecheAus(e.nach);
       if (!von || !nach || !gleich(von, nach)) m.push(`Umwandlung stimmt nicht: ${e.von} = ${e.nach}`);
       else if (!kennt(von)) m.push(`Umwandlung: ${e.von} ist weder gegeben noch berechnet`);
       else { ergebnisse.push(nach); letzter = nach; }
+    } else if (e?.art === 'mass' && o.stufen) {
+      // Klasse 8: die Maßzahl einer Größe als Zahl, um mit Preisen oder Stückzahlen weiterzurechnen („13,5 m²“ wird 13,5).
+      const g = qRechne(e.groesse) ?? flaecheAus(e.groesse), z = qRechne(String(e.zahl));
+      if (!g || !z || z.dim !== 0 || String(e.groesse).replace(/[\s\u00a0\u202f]/g, '').replace(/(mm|cm|dm|m|a|ha)²?$/, '') !== String(e.zahl).replace(/[\s\u00a0\u202f]/g, '')) m.push(`Maßzahl ${e.zahl} passt nicht zu ${e.groesse}`);
+      else if (!kennt(g)) m.push(`Maßzahl: ${e.groesse} ist weder gegeben noch berechnet`);
+      else { ergebnisse.push(z); letzter = z; }
     } else if (e?.art === 'frei') { if (!e.grund) m.push('freier Nachweis ohne Grund'); }
     else if (!['urteil', 'figuren', 'paare', 'faktor'].includes(e?.art)) m.push(`unbekannter Nachweis ${JSON.stringify(e)}`);
   }
@@ -292,6 +309,7 @@ function nachweisMaengel(a) {
       }
       break;
     case 'ordnen': {
+      if (o.stufen && arten.has('frei')) break;
       const werte = a.loesung.map((k) => (b && /^[A-Z]$/.test(k) ? bildWert(b, 'inhalt', k) : (() => { const w = lies(k); return w ? wert(w) : null; })()));
       const ab = /Beginne mit de[mr] größten/.test(a.text);
       if (werte.some((w) => w == null) || !werte.every((w, i) => i === 0 || (ab ? w < werte[i - 1] - 1e-6 : w > werte[i - 1] + 1e-6))) m.push('Reihenfolge der Lösung ist nicht nach dem Flächeninhalt geordnet');
@@ -303,12 +321,13 @@ function nachweisMaengel(a) {
 }
 
 export const f6Gleichungen = qGleichungen;
-export function pruefeFlaechen6Aufgabe(a, fehlvorstellungen) {
-  const m = formatMaengel(a, fehlvorstellungen);
+// `o.stufen`: Klasse 8 Kapitel 2 (ADR 0069) hat Aufgaben auf allen vier Stufen und schreibt Formeln mit Hochzahl und Bruchstrich.
+export function pruefeFlaechen6Aufgabe(a, fehlvorstellungen, o = {}) {
+  const m = formatMaengel(a, fehlvorstellungen, o);
   if (m.some((x) => /^Format|^Größenart/.test(x))) return m;
-  m.push(...sprachMaengel(a));
+  m.push(...sprachMaengel(a, o));
   if (a.bild) m.push(...vieleckBildMaengel(a.bild).map((x) => `Bild: ${x}`));
   if (m.some((x) => /^Bild: /.test(x))) return m;
-  m.push(...nachweisMaengel(a));
+  m.push(...nachweisMaengel(a, o));
   return m;
 }

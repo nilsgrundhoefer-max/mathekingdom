@@ -36,13 +36,15 @@ Gebaut in Version 0.84 (ADR 0068): 18 Lernziele, zusammen 432 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 2.1 | Rechteck und Quadrat |  | Ich kann den Umfang und Flächeninhalt von Rechtecken und Quadraten berechnen. |
-| 2.2 | Dreieck |  | Ich kann den Umfang und Flächeninhalt von Dreiecken berechnen. |
-| 2.3 | Parallelogramm |  | Ich kann den Umfang und Flächeninhalt von Parallelogrammen berechnen. |
-| 2.X1 | Drachen und Raute | EXTRA | Ich kann den Umfang und Flächeninhalt von Drachen und Raute berechnen. |
-| 2.4 | Trapez |  | Ich kann den Umfang und Flächeninhalt von Trapezen berechnen. |
-| 2.X2 | Formeln durch Falten | EXTRA | Ich kann Formeln durch Falten herleiten. |
-| 2.5 | Vielecke |  | Ich kann den Umfang und Flächeninhalt von Vielecken berechnen. |
+| 2.1 | Rechteck und Quadrat |  | Ich kann den Umfang und den Flächeninhalt von Rechtecken und Quadraten berechnen.<br>Ich kann aus dem Umfang oder dem Flächeninhalt eine fehlende Seite bestimmen und Sachaufgaben lösen. |
+| 2.2 | Dreieck |  | Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.<br>Ich kann im Dreieck eine fehlende Größe bestimmen und Sachaufgaben lösen. |
+| 2.3 | Parallelogramm |  | Ich kann den Umfang und den Flächeninhalt von Parallelogrammen berechnen.<br>Ich kann im Parallelogramm eine fehlende Größe bestimmen und Sachaufgaben lösen. |
+| 2.X1 | Drachen und Raute | EXTRA | Ich kann den Umfang und den Flächeninhalt von Drachenviereck und Raute berechnen. |
+| 2.4 | Trapez |  | Ich kann den Umfang und den Flächeninhalt von Trapezen berechnen.<br>Ich kann im Trapez eine fehlende Größe bestimmen und Sachaufgaben lösen. |
+| 2.X2 | Formeln durch Falten | EXTRA | Ich kann Formeln für den Flächeninhalt durch Falten herleiten. |
+| 2.5 | Vielecke |  | Ich kann Vielecke zerlegen oder ergänzen und ihren Umfang und Flächeninhalt berechnen.<br>Ich kann den Flächeninhalt von Vielecken im Koordinatensystem bestimmen und Sachaufgaben lösen. |
+
+Gebaut in Version 0.85 (ADR 0069): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niveau und Lernziel. Das Kapitel hat alle vier Stufen, auch wenn Klasse 6 Kapitel 10 dieselben Figuren schon auf E hatte. F zählt am Raster und rechnet mit ganzen Zahlen, immer mit Bild. G rechnet an der Skizze mit ganzen Zahlen. M rechnet mit Dezimalzahlen, gemischten Einheiten, rückwärts und mit der Höhe außerhalb der Figur. E rechnet mit Seiten als Termen, stellt Formeln um, begründet und sucht Fehler. Formeln mit Buchstaben stehen mit Bruchstrich und Hochzahl. Der Umfang kommt bei jeder Figur vor. Die Vielecke sind geradlinig, auf E kommt das regelmäßige Sechseck dazu. 24 Heftaufgaben auf M und E tragen das Heftband.
 
 ## Kapitel 3: Lineare Funktionen
 

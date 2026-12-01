@@ -13,6 +13,11 @@ import { faktorisieren8, rechentricks8 } from './aufgaben/8-1-4-faktorisieren.mj
 import { klammergleichungen8, ungleichungen8 } from './aufgaben/8-1-5-gleichungen.mjs';
 import { bruchgleichungen8, verhaeltnis8 } from './aufgaben/8-1-6-bruchgleichungen.mjs';
 import { formeln8 } from './aufgaben/8-1-7-formeln.mjs';
+import { rechteck8 } from './aufgaben/8-2-1-rechteck.mjs';
+import { drachen8 } from './aufgaben/8-2-x1-drachen.mjs';
+import { falten8 } from './aufgaben/8-2-x2-falten.mjs';
+import { vielecke8 } from './aufgaben/8-2-5-vielecke.mjs';
+import { berechnen8, fehlend8 } from './aufgaben/8-2-formen.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
@@ -27,6 +32,17 @@ const ERZEUGER = [
   [81681681, bruchgleichungen8],
   [81981481, verhaeltnis8],
   [81781781, formeln8],
+  // Kapitel 2 (ADR 0069)
+  [82182181, rechteck8],
+  [82282281, () => berechnen8('8.2.2-D1', 'dreieck')],
+  [82282282, () => fehlend8('8.2.2-D2', 'dreieck')],
+  [82382381, () => berechnen8('8.2.3-P1', 'parallelogramm')],
+  [82382382, () => fehlend8('8.2.3-P2', 'parallelogramm')],
+  [82982181, drachen8],
+  [82482481, () => berechnen8('8.2.4-T1', 'trapez')],
+  [82482482, () => fehlend8('8.2.4-T2', 'trapez')],
+  [82982281, falten8],
+  [82582581, vielecke8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 

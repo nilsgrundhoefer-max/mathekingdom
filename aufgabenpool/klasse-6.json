@@ -1687,6 +1687,31 @@
    "beschreibung": "Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich).",
    "hinweis": "Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6.",
    "kind": "Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren."
+  },
+  "umfang-seite-vergessen": {
+   "beschreibung": "Lässt beim Umfang eine Seite weg oder zählt eine Seite doppelt.",
+   "hinweis": "Fahre den Rand der Figur mit dem Finger ab. Hake jede Seite ab, die du addiert hast.",
+   "kind": "Du addierst beim Umfang jetzt jede Seite genau einmal."
+  },
+  "hoehe-im-umfang": {
+   "beschreibung": "Addiert beim Umfang die Höhe mit oder nimmt sie statt der schrägen Seite.",
+   "hinweis": "Der Umfang ist der Rand der Figur. Die Höhe liegt innen und gehört nicht zum Rand.",
+   "kind": "Du lässt die Höhe beim Umfang jetzt weg."
+  },
+  "diagonale-statt-seite": {
+   "beschreibung": "Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt).",
+   "hinweis": "Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten.",
+   "kind": "Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang."
+  },
+  "falten-lage-vergessen": {
+   "beschreibung": "Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur.",
+   "hinweis": "Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck.",
+   "kind": "Du verdoppelst das gefaltete Rechteck jetzt."
+  },
+  "koordinate-statt-laenge": {
+   "beschreibung": "Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen.",
+   "hinweis": "Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab.",
+   "kind": "Du zählst jetzt die Schritte zwischen zwei Ecken."
   }
  },
  "kompetenzen": {
