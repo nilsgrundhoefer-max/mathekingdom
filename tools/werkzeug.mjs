@@ -508,6 +508,12 @@ const KIND = {
   'formel-gegenoperation': 'Du stellst eine Formel jetzt mit der passenden Gegenrechnung um.',
   'verhaeltnis-vertauscht': 'Du achtest beim Verhältnis jetzt auf die Reihenfolge.',
   'verhaeltnis-additiv': 'Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren.',
+  // Klasse 8, Kapitel 2 (ADR 0069)
+  'umfang-seite-vergessen': 'Du addierst beim Umfang jetzt jede Seite genau einmal.',
+  'hoehe-im-umfang': 'Du lässt die Höhe beim Umfang jetzt weg.',
+  'diagonale-statt-seite': 'Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang.',
+  'falten-lage-vergessen': 'Du verdoppelst das gefaltete Rechteck jetzt.',
+  'koordinate-statt-laenge': 'Du zählst jetzt die Schritte zwischen zwei Ecken.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -872,6 +878,12 @@ export const fehlvorstellungen = {
   'formel-gegenoperation': fv('Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge).', 'Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten.'),
   'verhaeltnis-vertauscht': fv('Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3).', 'Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn.'),
   'verhaeltnis-additiv': fv('Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich).', 'Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6.'),
+  // Klasse 8, Kapitel 2 (ADR 0069)
+  'umfang-seite-vergessen': fv('Lässt beim Umfang eine Seite weg oder zählt eine Seite doppelt.', 'Fahre den Rand der Figur mit dem Finger ab. Hake jede Seite ab, die du addiert hast.'),
+  'hoehe-im-umfang': fv('Addiert beim Umfang die Höhe mit oder nimmt sie statt der schrägen Seite.', 'Der Umfang ist der Rand der Figur. Die Höhe liegt innen und gehört nicht zum Rand.'),
+  'diagonale-statt-seite': fv('Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt).', 'Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten.'),
+  'falten-lage-vergessen': fv('Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur.', 'Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck.'),
+  'koordinate-statt-laenge': fv('Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen.', 'Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

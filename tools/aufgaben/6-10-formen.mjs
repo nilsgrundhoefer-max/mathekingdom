@@ -10,18 +10,18 @@ const FORMEL = { dreieck: 'A = g · h : 2', parallelogramm: 'A = g · h', trapez
 const lang = (x, f) => T(mm(x, f.e), f.e);
 const AT = (f) => T(f.A, Q(f.e));
 // Die Maße im Satz: „die Grundseite g = 8 cm und die Höhe h = 5 cm“. ohne: dieses Maß fehlt.
-function gegeben(f, ohne = null, mitA = false) {
+export function gegeben(f, ohne = null, mitA = false) {
   const t = { g: `die Grundseite g = ${lang(f.p.g, f)}`, h: `die Höhe h = ${lang(f.p.h, f)}`, a: `die Seite a = ${lang(f.p.a, f)}`, c: `die Seite c = ${lang(f.p.c, f)}` };
   const l = [...(mitA ? [`den Flächeninhalt A = ${T(f.A, Q(f.e))}`] : []), ...(f.form === 'trapez' ? ['a', 'c', 'h'] : ['g', 'h']).filter((n) => n !== ohne).map((n) => t[n])];
   return l.length > 1 ? `${l.slice(0, -1).join(', ')} und ${l.at(-1)}` : l[0];
 }
-const MASSE = (form) => (form === 'trapez' ? ['a', 'c', 'h'] : ['g', 'h']);
-const ALLE = (form) => [...MASSE(form), 's'];
+export const MASSE = (form) => (form === 'trapez' ? ['a', 'c', 'h'] : ['g', 'h']);
+export const ALLE = (form) => [...MASSE(form), 's'];
 const tippFormel = (form) => hE({ dreieck: 'Im Dreieck gilt A = g · h : 2. Die Höhe steht senkrecht auf der Grundseite.', parallelogramm: 'Im Parallelogramm gilt A = g · h. Die Höhe steht senkrecht auf der Grundseite. Die schräge Seite brauchst du nicht.', trapez: 'Im Trapez gilt A = (a + c) · h : 2. Addiere zuerst die beiden parallelen Seiten.' }[form]);
 const tippRaster = (form) => hE({ dreieck: 'Zähle die Grundseite und die Höhe an den Kästchen ab. Rechne dann A = g · h : 2.', parallelogramm: 'Zähle die Grundseite und die Höhe an den Kästchen ab. Die Höhe geht senkrecht nach oben. Rechne A = g · h.', trapez: 'Zähle die beiden parallelen Seiten und die Höhe an den Kästchen ab. Rechne A = (a + c) · h : 2.' }[form]);
 const tippRueck = (form) => hE({ dreieck: 'Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.', parallelogramm: 'Rechne rückwärts: Teile den Flächeninhalt durch die bekannte Länge.', trapez: 'Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.' }[form]);
 // Rückwärts rechnen: Gleichungen zum gesuchten Maß.
-function rueck(f, n) {
+export function rueck(f, n) {
   const { form, p, e } = f, A2 = T(2 * f.A, Q(e));
   if (form === 'parallelogramm') return [`${AT(f)} : ${lang(n === 'h' ? p.g : p.h, f)} = ${lang(p[n], f)}`];
   if (form === 'dreieck') return [`2 · ${AT(f)} = ${A2}`, `${A2} : ${lang(n === 'h' ? p.g : p.h, f)} = ${lang(p[n], f)}`];
@@ -30,7 +30,7 @@ function rueck(f, n) {
   return [`2 · ${AT(f)} = ${A2}`, `${A2} : ${lang(p.h, f)} = ${S}`, `${S} − ${lang(n === 'c' ? p.a : p.c, f)} = ${lang(p[n], f)}`];
 }
 // Typische Fehler beim Rückwärtsrechnen (in mm).
-function rueckFehler(f, n) {
+export function rueckFehler(f, n) {
   const { form, p } = f, l = LF[f.e], andere = n === 'h' ? (form === 'trapez' ? p.a + p.c : p.g) : p.h;
   if (form === 'parallelogramm') return [[(2 * p[n]) * l, 'formel-verwechselt'], [f.A / 100, 'umfang-flaeche-verwechselt']];
   if (form === 'dreieck') return [[(p[n] / 2) * l, 'halbieren-vergessen'], [(f.A / (l * l) / 2 / andere) * l, 'halbieren-vergessen']];
@@ -38,7 +38,7 @@ function rueckFehler(f, n) {
 }
 const suchMass = (form) => (form === 'trapez' ? 'c' : 'g');
 // Alle Seiten beschriften (für den Umfang). null, wenn eine Seite kein genaues Maß hat.
-function seitenMasse(f, nurSchraeg = false) {
+export function seitenMasse(f, nurSchraeg = false) {
   const E = f.ecken, l = [];
   for (let i = 0; i < E.length; i++) { const p = E[i], q = E[(i + 1) % E.length], d = Math.hypot(q[0] - p[0], q[1] - p[1]);
     if (Math.abs(d * 10 - Math.round(d * 10)) > 1e-9) return null;
@@ -48,13 +48,13 @@ function seitenMasse(f, nurSchraeg = false) {
   return { masse: l, u: Math.round(summe * LF[f.e]), gleichung: `${teile.join(' + ')} = ${T(Math.round(summe * LF[f.e]), f.e)}` };
 }
 // Kleine Figur für Bilder mit mehreren Figuren am Raster.
-function klein(form) {
+export function klein(form) {
   if (form === 'dreieck') { const g = zz(2, 5); return figur(form, { g, h: zz(2, 4), s: zz(0, g) }); }
   if (form === 'parallelogramm') return figur(form, { g: zz(2, 4), h: zz(2, 4), s: zz(1, 2) });
   const c = zz(1, 3), s = zz(0, 1); return figur(form, { a: s + c + zz(s ? 0 : 1, 2), c, h: zz(2, 4), s });
 }
 const gleichePaare = (f, g) => JSON.stringify(f.p) === JSON.stringify(g.p);
-function dreiKleine(form, gleich) {
+export function dreiKleine(form, gleich) {
   for (let i = 0; i < 200; i++) {
     const a = klein(form), b = klein(form), c = klein(form);
     if (gleichePaare(a, b) || gleichePaare(a, c) || gleichePaare(b, c)) continue;
@@ -65,15 +65,15 @@ function dreiKleine(form, gleich) {
   return null;
 }
 // Antworten als Rechnung: [text, fehlvorstellung]
-function rechnungen(f) {
+export function rechnungen(f) {
   const t = (x) => lang(x, f), { p } = f;
   if (f.form === 'dreieck') return [[`${t(p.g)} · ${t(p.h)}`, 'halbieren-vergessen'], [`(${t(p.g)} + ${t(p.h)}) · 2`, 'umfang-flaeche-verwechselt'], [`${t(p.g)} · ${t(p.h)} · 2`, 'halbieren-vergessen']];
   if (f.form === 'parallelogramm') return [[`${t(p.g)} · ${t(p.h)} : 2`, 'formel-verwechselt'], [`2 · (${t(p.g)} + ${t(p.h)})`, 'umfang-flaeche-verwechselt'], [`${t(p.g)} + ${t(p.h)}`, 'umfang-flaeche-verwechselt']];
   return [[`(${t(p.a)} + ${t(p.c)}) · ${t(p.h)}`, 'halbieren-vergessen'], [`${t(p.a)} · ${t(p.h)} : 2`, 'trapez-nur-eine-seite'], [`${t(p.a)} + ${t(p.c)} + ${t(p.h)}`, 'umfang-flaeche-verwechselt']];
 }
 // Maße als Antwort: „g = 6 cm, h = 8 cm“
-const paarText = (form, p, e) => MASSE(form).map((n) => `${n} = ${T(mm(p[n], e), e)}`).join(', ');
-function paare(form, e) {
+export const paarText = (form, p, e) => MASSE(form).map((n) => `${n} = ${T(mm(p[n], e), e)}`).join(', ');
+export function paare(form, e) {
   const P = wahl([24, 36, 48, 60, 72]), teiler = (n) => [2, 3, 4, 5, 6, 8, 9, 10, 12].filter((d) => n % d === 0 && n / d >= 2 && n / d <= 24);
   const zerlege = (prod) => { const h = wahl(teiler(prod)), x = prod / h; if (form !== 'trapez') return { g: x, h }; if (x < 3) return null; const c = zz(1, Math.floor((x - 1) / 2)); return { a: x - c, c, h }; };
   const zwei = form === 'parallelogramm' ? P : P / 2;
@@ -87,23 +87,23 @@ function paare(form, e) {
   if (liste.length < 4 || liste.filter((o) => o.richtig).length < 2) return null;
   return { A: inhalt(form, { g: P, h: 1, a: P / 2, c: P / 2 }, e), liste, zwei, A0: A };
 }
-const FAKTOREN = {
+export const FAKTOREN = {
   dreieck: [['Die Grundseite wird verdoppelt. Die Höhe bleibt gleich.', 2], ['Die Grundseite und die Höhe werden beide verdoppelt.', 4], ['Die Grundseite wird verdoppelt. Die Höhe wird halbiert.', 1], ['Die Höhe wird halbiert. Die Grundseite bleibt gleich.', 0.5], ['Die Höhe wird verdreifacht. Die Grundseite bleibt gleich.', 3]],
   trapez: [['Die Höhe wird verdoppelt. Die Seiten a und c bleiben gleich.', 2], ['Die Seiten a und c werden beide verdoppelt. Die Höhe bleibt gleich.', 2], ['Die Seiten a und c und die Höhe werden verdoppelt.', 4], ['Die Höhe wird halbiert. Die Seiten a und c bleiben gleich.', 0.5], ['Die Seiten a und c werden beide verdoppelt. Die Höhe wird halbiert.', 1]],
 };
 FAKTOREN.parallelogramm = FAKTOREN.dreieck;
-const FAKTOREN_RUECK = {
+export const FAKTOREN_RUECK = {
   dreieck: [['Der Flächeninhalt soll gleich bleiben. Die Grundseite wird verdoppelt.', 0.5], ['Der Flächeninhalt soll gleich bleiben. Die Grundseite wird halbiert.', 2], ['Der Flächeninhalt soll sich verdoppeln. Die Grundseite bleibt gleich.', 2], ['Der Flächeninhalt soll sich vervierfachen. Die Grundseite wird verdoppelt.', 2], ['Der Flächeninhalt soll sich verdoppeln. Die Grundseite wird auch verdoppelt.', 1]],
   trapez: [['Der Flächeninhalt soll gleich bleiben. Die Seiten a und c werden beide verdoppelt.', 0.5], ['Der Flächeninhalt soll gleich bleiben. Die Seiten a und c werden beide halbiert.', 2], ['Der Flächeninhalt soll sich verdoppeln. Die Seiten a und c bleiben gleich.', 2], ['Der Flächeninhalt soll sich vervierfachen. Die Seiten a und c werden beide verdoppelt.', 2], ['Der Flächeninhalt soll sich verdoppeln. Die Seiten a und c werden auch verdoppelt.', 1]],
 };
 FAKTOREN_RUECK.parallelogramm = FAKTOREN_RUECK.dreieck;
 const WORTE = (subjekt) => [[2, `${subjekt} verdoppelt sich.`], [4, `${subjekt} vervierfacht sich.`], [0.5, `${subjekt} halbiert sich.`], [1, `${subjekt} bleibt gleich.`], [3, `${subjekt} verdreifacht sich.`]];
-function faktorAufgabe(text, k, subjekt, tipp) {
+export function faktorAufgabe(text, k, subjekt, tipp) {
   const o = WORTE(subjekt).filter(([x]) => x !== 3 || k === 3).map(([x, t]) => opt(t, x === k));
   return auswahl(text, o, hE(tipp), { nachweis: [FAKTOR(k)] });
 }
 // Sachzusammenhänge: Alltag und Burg (Grilling Q14).
-const SACH = {
+export const SACH = {
   dreieck: { alltag: [['Ein Wimpel hat die Form von einem Dreieck.', 'cm', 'Wimpel'], ['Ein Segel hat die Form von einem Dreieck.', 'm', 'Segel'], ['Der Giebel von einem Haus hat die Form von einem Dreieck.', 'm', 'Giebel'], ['Ein Beet in der Gartenecke hat die Form von einem Dreieck.', 'm', 'Beet'], ['Ein Verkehrsschild hat die Form von einem Dreieck.', 'cm', 'Schild']],
     burg: [['Über dem Burgtor hängt eine Fahne. Sie hat die Form von einem Dreieck.', 'm', 'Fahne'], ['Das Dach vom Burgturm hat vier gleiche Seitenflächen. Jede ist ein Dreieck.', 'm', 'Seitenfläche']], viele: ['Wimpel', 'cm', 'Für die Wimpelkette am Burgtor näht {k} {n} gleiche Wimpel. Jeder Wimpel ist ein Dreieck.'], feld: 'Ein Feld vor der Burg hat die Form von einem Dreieck.' },
   parallelogramm: { alltag: [['Ein Parkplatz hat die Form von einem Parallelogramm.', 'm', 'Parkplatz'], ['Ein Beet hat die Form von einem Parallelogramm.', 'm', 'Beet'], ['Eine Fliese hat die Form von einem Parallelogramm.', 'cm', 'Fliese'], ['Ein Stück Stoff hat die Form von einem Parallelogramm.', 'cm', 'Stoff'], ['Eine Fensterscheibe im Treppenhaus hat die Form von einem Parallelogramm.', 'dm', 'Scheibe']],
@@ -112,7 +112,7 @@ const SACH = {
     burg: [['Der Burggraben hat im Querschnitt die Form von einem Trapez.', 'm', 'Querschnitt'], ['Die Zugbrücke der Burg hat die Form von einem Trapez.', 'm', 'Zugbrücke']], viele: ['Bretter', 'cm', 'Für das Burgmodell sägt {k} {n} gleiche Bretter. Jedes Brett ist ein Trapez.'], feld: 'Ein Acker neben der Burg hat die Form von einem Trapez.' },
 };
 // Nicht zu große Zahlen für Sachaufgaben in Metern oder Zentimetern.
-const sachFigur = (form, e, o = {}) => ziehe(form, { e, max: 8, ...(e === 'cm' ? { mal: wahl([2, 5]) } : {}), ...o });
+export const sachFigur = (form, e, o = {}) => ziehe(form, { e, max: 8, ...(e === 'cm' ? { mal: wahl([2, 5]) } : {}), ...o });
 
 // ================= Lernziel 1: Flächeninhalt berechnen =================
 export function berechnen(LZ, form) {

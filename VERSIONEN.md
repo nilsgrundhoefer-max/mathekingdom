@@ -8,6 +8,28 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.85 vom 01.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein zweites Kapitel: „Umfang und Flächeninhalt“. Du rechnest mit Rechteck, Quadrat, Dreieck, Parallelogramm, Trapez, Drachenviereck und Raute.
+- Bei jeder Figur kommt auch der Umfang vor. Die Höhe gehört nicht zum Umfang.
+- Vielecke zerlegst du in Teile, die du schon kennst. Oder du ergänzt sie zu einem Rechteck und ziehst ab, was fehlt.
+- Neu ist das Koordinatensystem: Die Länge einer Seite ist der Abstand zwischen zwei Ecken.
+- Ab der Stufe M wählst du die Einheit selbst. Achte auf cm und cm².
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 2 „Umfang und Flächeninhalt“ ist gebaut: 5 Meilensteine und 2 Abstecher (Drachen und Raute, Formeln durch Falten), 12 Lernziele, 288 Aufgaben, 6 je Niveau.
+- Alle vier Stufen: F zählt am Raster und rechnet mit ganzen Zahlen, immer mit Bild. G rechnet an der Skizze mit ganzen Zahlen. M rechnet mit Dezimalzahlen, gemischten Einheiten, rückwärts und mit der Höhe außerhalb. E rechnet mit Seiten als Termen, stellt Formeln um, begründet und sucht Fehler.
+- Formeln mit Buchstaben stehen mit Bruchstrich und Hochzahl, zum Beispiel A = a² und die Dreiecksformel mit g · h über 2. Die Mittellinie beim Trapez kommt nur auf E vor.
+- Der Umfang kommt bei jeder Figur vor. Schräge Seiten sind im Bild beschriftet, gerechnet wird nie mit dem Satz des Pythagoras.
+- „Formeln durch Falten“ ist eine Bildfolge. Einen Auftrag zum Falten mit Papier gibt es nicht.
+- Vielecke sind geradlinig, auf E kommt das regelmäßige Sechseck dazu. Ar und Hektar stehen nur in Sachaufgaben auf M und E.
+- 24 Heftaufgaben auf M und E tragen das Heftband. Zeichenaufträge gibt es nicht.
+- 5 neue Fehlvorstellungen: „Seite beim Umfang vergessen“, „Höhe im Umfang mitgezählt“, „Diagonale statt Seite“, „gefaltetes Rechteck nicht verdoppelt“ und „Koordinate statt Länge“.
+- Behoben: Eine Aufgabe in Klasse 7 Kapitel 7 (Prozente) wurde bei jedem Erzeugen anders gewürfelt. Sie ist jetzt wie alle anderen fest.
+
 ## 0.84 vom 01.12.2026
 
 ### Schüler

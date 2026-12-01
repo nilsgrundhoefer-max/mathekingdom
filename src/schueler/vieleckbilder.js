@@ -5,7 +5,9 @@
 // - die Höhe ist gestrichelt und trägt das Zeichen für den rechten Winkel; liegt ihr Fußpunkt außerhalb, ist die Seite gestrichelt verlängert,
 // - Maße stehen außen an der Seite, das Maß der Höhe steht neben der Höhe.
 // Koordinaten in der Einheit des Bildes, die y-Achse zeigt nach oben. Winkel in Grad gegen den Uhrzeigersinn, 0° zeigt nach rechts.
-// Bild: { einheit, raster?, b?, h?, skizze?, figuren: [{ n?, teile, umriss?, trenn?, nummern? }], hoehen?, masse?, pfeile?, punkte? }
+// Bild: { einheit, raster?, b?, h?, skizze?, figuren: [{ n?, teile, umriss?, trenn?, nummern? }], hoehen?, masse?, pfeile?, punkte? }; Höhe mit winkel: false kommt ohne Zeichen für den rechten Winkel (wenn die Grundseite nicht gezeichnet ist)
+// Klasse 8, Kapitel 2 (ADR 0069): `achsen` macht aus dem Raster ein Koordinatensystem (Zahlen an beiden Achsen, keine Legende),
+// ein Maß mit linie: 'diagonale' zeichnet seine Strecke gestrichelt, ein Punkt mit ecke: true trägt seinen Namen außen an der Figur.
 // Teil: { ecken, farbe?, stil? } oder Kreisteil { m, r, von?, bis?, farbe?, stil? }; stil 'geist' (nur gestrichelter Rand) oder 'loch' (weiß).
 import { s } from './dom.js';
 
@@ -32,7 +34,7 @@ function massstab(b) {
   const w = x1 - x0, hh = y1 - y0;
   // Raster: ein Feld 22 bis 34 Pixel. Skizze: höchstens 360 · 220 Pixel, mindestens 120 Pixel hoch.
   const u = b.raster ? Math.max(22, Math.min(34, Math.floor(520 / w))) : Math.min(360 / w, 220 / hh);
-  const unten = b.raster ? u + 6 : b.skizze ? 24 : 0;
+  const unten = b.achsen ? 10 : b.raster ? u + 6 : b.skizze ? 24 : 0;
   // Seitlich so viel Platz, dass auch ein langes Maß an einer steilen Seite ins Bild passt (etwa 8,6 Pixel je Zeichen).
   const lang = Math.max(0, ...[...(b.masse ?? []), ...(b.hoehen ?? [])].map((x) => (x.frage ? 1 : (x.text ?? '').length)));
   const RX = Math.max(RAND, Math.ceil(26 + 8.6 * lang));
@@ -98,8 +100,8 @@ function hoehenSeite(h, ziel) {
 const formName = (t) => (istKreisteil(t) ? (voll(t) ? 'Kreis' : t.bis - t.von === 180 ? 'Halbkreis' : t.bis - t.von === 90 ? 'Viertelkreis' : 'Kreisausschnitt') : { 3: 'Dreieck', 4: 'Viereck' }[t.ecken.length] ?? 'Vieleck');
 export function vieleckText(b) {
   const figur = (f) => `${f.n ? `${f.n}: ` : ''}${f.teile.filter((t) => t.stil !== 'geist').map((t) => `${t.stil === 'loch' ? 'Loch ' : ''}${formName(t)}`).join(' und ')}`;
-  const masse = [...(b.masse ?? []), ...(b.hoehen ?? []).filter((h) => h.text || h.frage)].map((x) => (x.frage ? '?' : x.text));
-  return `${b.raster ? `Raster, 1 Feld = 1 ${b.einheit}²` : 'Skizze, nicht maßstäblich'}; ${b.figuren.map(figur).join('; ')}${(b.hoehen ?? []).length ? '; Höhe gestrichelt mit rechtem Winkel' : ''}${masse.length ? `; Maße ${masse.join(', ')}` : ''}`;
+  const masse = [...(b.masse ?? []), ...(b.hoehen ?? [])].filter((h) => h.text || h.frage).map((x) => (x.frage ? '?' : x.text));
+  return `${b.achsen ? `Koordinatensystem, 1 Einheit = 1 ${b.einheit}` : b.raster ? `Raster, 1 Feld = 1 ${b.einheit}²` : 'Skizze, nicht maßstäblich'}; ${b.figuren.map(figur).join('; ')}${(b.hoehen ?? []).length ? '; Höhe gestrichelt mit rechtem Winkel' : ''}${masse.length ? `; Maße ${masse.join(', ')}` : ''}`;
 }
 
 export function vieleckBild(b) {
@@ -110,6 +112,15 @@ export function vieleckBild(b) {
   if (b.raster) {
     for (let x = 0; x <= b.b; x++) svg.append(s('line', { x1: m.X(x), y1: m.Y(0), x2: m.X(x), y2: m.Y(b.h), class: 'rasterlinie' }));
     for (let y = 0; y <= b.h; y++) svg.append(s('line', { x1: m.X(0), y1: m.Y(y), x2: m.X(b.b), y2: m.Y(y), class: 'rasterlinie' }));
+  }
+  if (b.achsen) {
+    const x0 = m.X(0), y0 = m.Y(0), x1 = m.X(b.b) + 14, y1 = m.Y(b.h) - 14;
+    svg.append(s('line', { x1: x0, y1: y0, x2: x1, y2: y0, class: 'achse' }), s('line', { x1: x0, y1: y0, x2: x0, y2: y1, class: 'achse' }),
+      s('path', { d: `M${Z(x1 + 8)} ${y0} L${x1} ${Z(y0 - 5)} L${x1} ${Z(y0 + 5)} Z`, class: 'achsenspitze' }), s('path', { d: `M${x0} ${Z(y1 - 8)} L${Z(x0 - 5)} ${y1} L${Z(x0 + 5)} ${y1} Z`, class: 'achsenspitze' }),
+      s('text', { x: Z(x1 + 6), y: Z(y0 + 18), 'text-anchor': 'middle', class: 'achsenname' }, 'x'), s('text', { x: Z(x0 - 14), y: Z(y1 - 2), 'text-anchor': 'middle', class: 'achsenname' }, 'y'),
+      s('text', { x: Z(x0 - 8), y: Z(y0 + 16), 'text-anchor': 'end', class: 'achsenzahl' }, '0'));
+    for (let x = 1; x <= b.b; x++) svg.append(s('text', { x: m.X(x), y: Z(y0 + 16), 'text-anchor': 'middle', class: 'achsenzahl' }, String(x)));
+    for (let y = 1; y <= b.h; y++) svg.append(s('text', { x: Z(x0 - 8), y: Z(m.Y(y) + 4), 'text-anchor': 'end', class: 'achsenzahl' }, String(y)));
   }
   const zentrum = mitte(b.figuren.flatMap((f) => f.teile.filter((t) => t.stil !== 'geist').flatMap(teilPunkte)));
   b.figuren.forEach((f, k) => {
@@ -134,11 +145,13 @@ export function vieleckBild(b) {
   for (const h of b.hoehen ?? []) {
     const v = verlaengerung(m, h);
     if (v) svg.append(v);
-    svg.append(s('line', { x1: m.X(h.p[0]), y1: m.Y(h.p[1]), x2: m.X(h.q[0]), y2: m.Y(h.q[1]), class: 'hoehe' }), rechterWinkel(m, h));
+    svg.append(s('line', { x1: m.X(h.p[0]), y1: m.Y(h.p[1]), x2: m.X(h.q[0]), y2: m.Y(h.q[1]), class: 'hoehe' }));
+    if (h.winkel !== false) svg.append(rechterWinkel(m, h));
     if (h.text || h.frage) svg.append(massText(b, m, { ...h, seite: h.seite ?? hoehenSeite(h, b.figuren.length === 1 ? zentrum : null), bei: h.bei ?? 0.7 }, zentrum));
   }
   for (const x of b.masse ?? []) {
-    if (x.linie) svg.append(s('line', { x1: m.X(x.p[0]), y1: m.Y(x.p[1]), x2: m.X(x.q[0]), y2: m.Y(x.q[1]), class: 'radius' }));
+    if (x.linie) svg.append(s('line', { x1: m.X(x.p[0]), y1: m.Y(x.p[1]), x2: m.X(x.q[0]), y2: m.Y(x.q[1]), class: x.linie === 'diagonale' ? 'diagonale' : 'radius' }));
+    if (x.linie && !x.text && !x.frage) continue;
     svg.append(massText(b, m, x.linie ? { ...x, seite: x.seite ?? 1 } : x, zentrum));
   }
   for (const [p, q] of b.pfeile ?? []) {
@@ -148,9 +161,13 @@ export function vieleckBild(b) {
   }
   for (const pt of b.punkte ?? []) {
     svg.append(s('circle', { cx: m.X(pt.p[0]), cy: m.Y(pt.p[1]), r: 3, class: 'mittelpunkt' }));
-    if (pt.n) svg.append(s('text', { x: Z(m.X(pt.p[0]) - 8), y: Z(m.Y(pt.p[1]) + 16), 'text-anchor': 'end', class: 'masszahl' }, pt.n));
+    if (pt.n && pt.ecke) {
+      // Der Name einer Ecke steht außen: vom Schwerpunkt der Figur weg.
+      const l = Math.hypot(pt.p[0] - zentrum[0], pt.p[1] - zentrum[1]) || 1, e = [(pt.p[0] - zentrum[0]) / l, (pt.p[1] - zentrum[1]) / l];
+      svg.append(s('text', { x: Z(m.X(pt.p[0]) + e[0] * 15), y: Z(m.Y(pt.p[1]) - e[1] * 15 + 5), 'text-anchor': 'middle', class: 'eckname' }, pt.n));
+    } else if (pt.n) svg.append(s('text', { x: Z(m.X(pt.p[0]) - 8), y: Z(m.Y(pt.p[1]) + 16), 'text-anchor': 'end', class: 'masszahl' }, pt.n));
   }
-  if (b.raster) {
+  if (b.raster && !b.achsen) {
     const k = m.u, y = Z(m.H - 8 - k / 2);
     svg.append(s('rect', { x: m.RX, y: Z(y - k / 2), width: k, height: k, class: 'legendenfeld' }), s('text', { x: Z(m.RX + k + 8), y: Z(y + 5), class: 'bildtext' }, `= 1 ${b.einheit}²`));
   }

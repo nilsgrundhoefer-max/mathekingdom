@@ -6771,7 +6771,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 8 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **26,7 %**. Typische Fehler: 26,6 (runden-abschneiden), 375 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 23 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **76,7 %**. Typische Fehler: 76,6 (runden-abschneiden), 130,435 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 250 l. Im Fass sind 156,25 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. Lösung: **62,5 %**. Typische Fehler: 160 (grundwert-prozentwert-vertauscht), 156,25 (prozentsatz-als-prozentwert), 6,25 (prozent-dezimal-stelle), 0,625 (prozent-dezimal-stelle), 37,5 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 600 Kinder. 75 % der Kinder sind in einem Verein. 10 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **7,5 %**. Typische Fehler: 10 (alter-grundwert), 85 (prozentpunkte-prozent), 45 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 400 l. Im Fass sind 304 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. / Emre rechnet: 400 : 304 · 100. / Beschreibe den Fehler.
@@ -6871,7 +6871,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 7 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **23,3 %**. Typische Fehler: 428,571 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 23 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **76,7 %**. Typische Fehler: 76,6 (runden-abschneiden), 130,435 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Modellieren_ · Ein Verein hatte 150 Mitglieder. Jetzt sind es 160 Mitglieder. / Berechne die Zunahme in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **6,7 %**. Typische Fehler: 106,667 (sach-frage-verfehlt), 6,25 (alter-grundwert), 10 (prozentsatz-als-prozentwert).
 - `03` AFB II · _Modellieren_ · Ein Radweg ist 20 km lang. Die Gruppe hat 18,6 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **7 %**. Typische Fehler: 93 (sach-frage-verfehlt), 1,4 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Argumentieren (+ Modellieren)_ · Eine Lampe kostete 150 €. Jetzt kostet sie 120 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
@@ -8496,6 +8496,11 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `formel-gegenoperation` | Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge). | Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten. | Du stellst eine Formel jetzt mit der passenden Gegenrechnung um. |
 | `verhaeltnis-vertauscht` | Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3). | Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn. | Du achtest beim Verhältnis jetzt auf die Reihenfolge. |
 | `verhaeltnis-additiv` | Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich). | Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6. | Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren. |
+| `umfang-seite-vergessen` | Lässt beim Umfang eine Seite weg oder zählt eine Seite doppelt. | Fahre den Rand der Figur mit dem Finger ab. Hake jede Seite ab, die du addiert hast. | Du addierst beim Umfang jetzt jede Seite genau einmal. |
+| `hoehe-im-umfang` | Addiert beim Umfang die Höhe mit oder nimmt sie statt der schrägen Seite. | Der Umfang ist der Rand der Figur. Die Höhe liegt innen und gehört nicht zum Rand. | Du lässt die Höhe beim Umfang jetzt weg. |
+| `diagonale-statt-seite` | Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt). | Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten. | Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang. |
+| `falten-lage-vergessen` | Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur. | Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck. | Du verdoppelst das gefaltete Rechteck jetzt. |
+| `koordinate-statt-laenge` | Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen. | Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab. | Du zählst jetzt die Schritte zwischen zwei Ecken. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

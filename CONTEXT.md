@@ -456,6 +456,18 @@ _Avoid_: Zahlenstrahl (für negative Zahlen), Zahlenlinie
 Die Höhe einer Figur in Klasse 6 Kapitel 10: gestrichelt, mit dem Zeichen für den rechten Winkel an der Grundseite. Liegt ihr Fuß außerhalb der Figur, ist die Grundseite gestrichelt verlängert. Die schräge Seite ist nie die Höhe.
 _Avoid_: Lot, Senkrechte (für die Höhe einer Figur)
 
+**Drachenviereck**:
+Das Viereck mit zwei Paaren gleich langer Nachbarseiten. Das Wort steht immer ganz da, damit kein Kind an den Drachen aus der Burgwelt oder an einen Flugdrachen denkt. Die Raute ist ein Drachenviereck mit vier gleich langen Seiten.
+_Avoid_: Drachen, Deltoid
+
+**Faltbild**:
+Eine Bildfolge in Klasse 8 Kapitel 2: Eine Figur wird an gestrichelten Linien zu einem Rechteck gefaltet, ein Pfeil zeigt die Richtung. Das gefaltete Rechteck liegt doppelt, deshalb ist die Figur doppelt so groß wie das Rechteck. Gefaltet wird nur im Bild, nie mit Papier.
+_Avoid_: Bastelaufgabe, Faltauftrag
+
+**Vieleck im Koordinatensystem**:
+Eine Figur auf dem Raster mit zwei Achsen (Klasse 8 Kapitel 2). Die Ecken haben Namen und ganze Koordinaten, eine Einheit ist 1 cm lang. Eine Länge ist der Abstand von zwei Koordinaten, nicht die Koordinate selbst.
+_Avoid_: Gitterfigur, Achsenkreuz-Figur
+
 **Wert der π-Taste**:
 Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch.
 _Avoid_: Rundungsfehler, ungefähr richtig

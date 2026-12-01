@@ -3,7 +3,7 @@
 // Die Nummern der Unterkapitel stehen wie im Buch. EXTRA-Einheiten mit Mathe-Inhalt sind Abstecher für alle (`extra`), die am Computer entfallen.
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044).
-// Gebaut ist Kapitel 1 (ADR 0068). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
+// Gebaut sind Kapitel 1 (ADR 0068) und Kapitel 2 (ADR 0069). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
 // in der Fragerunde zum jeweiligen Kapitel.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
@@ -49,13 +49,29 @@ const roh = [
     }),
   ]],
   ['Umfang und Flächeninhalt', [
-    uk(1, 'Rechteck und Quadrat', ['Ich kann den Umfang und Flächeninhalt von Rechtecken und Quadraten berechnen.']),
-    uk(2, 'Dreieck', ['Ich kann den Umfang und Flächeninhalt von Dreiecken berechnen.']),
-    uk(3, 'Parallelogramm', ['Ich kann den Umfang und Flächeninhalt von Parallelogrammen berechnen.']),
-    ex('Drachen und Raute', ['Ich kann den Umfang und Flächeninhalt von Drachen und Raute berechnen.']),
-    uk(4, 'Trapez', ['Ich kann den Umfang und Flächeninhalt von Trapezen berechnen.']),
-    ex('Formeln durch Falten', ['Ich kann Formeln durch Falten herleiten.']),
-    uk(5, 'Vielecke', ['Ich kann den Umfang und Flächeninhalt von Vielecken berechnen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-01, ADR 0069). Das Kapitel hat im Buch kein Sternchen.
+    uk(1, 'Rechteck und Quadrat', {
+      R1: 'Ich kann den Umfang und den Flächeninhalt von Rechtecken und Quadraten berechnen.',
+      R2: 'Ich kann aus dem Umfang oder dem Flächeninhalt eine fehlende Seite bestimmen und Sachaufgaben lösen.',
+    }),
+    uk(2, 'Dreieck', {
+      D1: 'Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.',
+      D2: 'Ich kann im Dreieck eine fehlende Größe bestimmen und Sachaufgaben lösen.',
+    }),
+    uk(3, 'Parallelogramm', {
+      P1: 'Ich kann den Umfang und den Flächeninhalt von Parallelogrammen berechnen.',
+      P2: 'Ich kann im Parallelogramm eine fehlende Größe bestimmen und Sachaufgaben lösen.',
+    }),
+    ex('Drachen und Raute', { K1: 'Ich kann den Umfang und den Flächeninhalt von Drachenviereck und Raute berechnen.' }),
+    uk(4, 'Trapez', {
+      T1: 'Ich kann den Umfang und den Flächeninhalt von Trapezen berechnen.',
+      T2: 'Ich kann im Trapez eine fehlende Größe bestimmen und Sachaufgaben lösen.',
+    }),
+    ex('Formeln durch Falten', { N1: 'Ich kann Formeln für den Flächeninhalt durch Falten herleiten.' }),
+    uk(5, 'Vielecke', {
+      V1: 'Ich kann Vielecke zerlegen oder ergänzen und ihren Umfang und Flächeninhalt berechnen.',
+      V2: 'Ich kann den Flächeninhalt von Vielecken im Koordinatensystem bestimmen und Sachaufgaben lösen.',
+    }),
   ]],
   ['Lineare Funktionen', [
     uk(1, 'Funktionen', ['Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen.']),
@@ -115,6 +131,13 @@ const heft = {
   '8.1.6': 'Schreibe zuerst auf, welche Zahl x nicht sein darf. Vergleiche deine Lösung am Ende damit.',
   '8.1.X4': 'Schreibe beide Verhältnisse als Brüche nebeneinander. Achte auf dieselbe Reihenfolge.',
   '8.1.7': 'Schreibe erst die Formel auf, dann die Formel mit den eingesetzten Werten. Nimm die Einheiten mit.',
+  '8.2.1': 'Zeichne eine Skizze und schreibe die Maße an die Seiten. Notiere erst die Formel, dann die Rechnung mit Einheiten.',
+  '8.2.2': 'Zeichne die Höhe gestrichelt ein und markiere den rechten Winkel. Schreibe g und h an die Skizze.',
+  '8.2.3': 'Zeichne die Höhe senkrecht zur Grundseite ein. Die schräge Seite brauchst du nur für den Umfang.',
+  '8.2.X1': 'Zeichne beide Diagonalen gestrichelt ein und schreibe e und f daran.',
+  '8.2.4': 'Markiere die beiden parallelen Seiten farbig. Zeichne die Höhe als ihren Abstand ein.',
+  '8.2.X2': 'Falte ein Dreieck aus Papier nach und klebe es ins Heft. Schreibe die Maße vom Rechteck daneben.',
+  '8.2.5': 'Zeichne die Zerlegung in die Skizze ein und nummeriere die Teile. Rechne jede Teilfläche in einer eigenen Zeile.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -194,6 +217,57 @@ const wortspeicher = {
   ],
 };
 
+Object.assign(wortspeicher, {
+  // Kapitel 2 (ADR 0069). Es zählt die früheste Stufe im ganzen Kapitel.
+  '8.2.1': [
+    w('Umfang', 'F', 'Die Länge einmal außen um die Figur herum. Du addierst alle Seiten.'),
+    w('Flächeninhalt', 'F', 'Wie viel Platz eine Figur bedeckt. Du misst ihn in Quadraten wie cm².'),
+    w('Formel', 'F', 'Eine Rechenvorschrift mit Buchstaben. Für das Rechteck gilt A = a · b.'),
+    w('Seitenlänge', 'G', 'Wie lang eine Seite ist.'),
+    w('umstellen', 'M', 'Eine Formel so umformen, dass die gesuchte Größe allein auf einer Seite steht.'),
+  ],
+  '8.2.2': [
+    w('Grundseite', 'F', 'Die Seite, auf der die Höhe steht. Jede Seite kann Grundseite sein.'),
+    w('Höhe', 'F', 'Die Strecke von einer Ecke senkrecht zur Seite gegenüber.'),
+    w('rechtwinklig', 'G', 'Ein Dreieck mit einem rechten Winkel. Die beiden kurzen Seiten sind dann Grundseite und Höhe.'),
+    w('stumpfwinklig', 'M', 'Ein Dreieck mit einem Winkel über 90°. Zwei Höhen liegen dann außerhalb vom Dreieck.'),
+  ],
+  '8.2.3': [
+    w('Parallelogramm', 'F', 'Ein Viereck mit zwei Paaren paralleler Seiten.'),
+    w('Abstand', 'G', 'Die kürzeste Entfernung. Die Höhe ist der Abstand der beiden parallelen Seiten.'),
+    w('flächengleich', 'M', 'Zwei Figuren sind flächengleich, wenn sie denselben Flächeninhalt haben.'),
+  ],
+  '8.2.X1': [
+    w('Diagonale', 'F', 'Eine Strecke von einer Ecke zur Ecke gegenüber.'),
+    w('Raute', 'F', 'Ein Viereck mit vier gleich langen Seiten.'),
+    w('Drachenviereck', 'F', 'Ein Viereck mit zwei Paaren gleich langer Nachbarseiten. Eine Diagonale ist Symmetrieachse.'),
+    w('Symmetrieachse', 'G', 'Eine Linie, an der du die Figur falten kannst. Beide Hälften liegen dann genau aufeinander.'),
+    w('Teildreieck', 'M', 'Ein Dreieck, das beim Zerlegen einer Figur entsteht.'),
+  ],
+  '8.2.4': [
+    w('Trapez', 'F', 'Ein Viereck mit mindestens einem Paar paralleler Seiten.'),
+    w('Schenkel', 'G', 'Die beiden Seiten im Trapez, die nicht parallel sind.'),
+    w('gleichschenklig', 'M', 'Ein Trapez mit zwei gleich langen Schenkeln.'),
+    w('Mittellinie', 'E', 'Die Strecke zwischen den Mitten der Schenkel. Sie ist halb so lang wie a + c.'),
+  ],
+  '8.2.X2': [
+    w('falten', 'F', 'Papier umknicken, sodass ein Teil auf dem anderen liegt.'),
+    w('Faltlinie', 'F', 'Die Linie, an der das Papier geknickt wird.'),
+    w('Kreuzung', 'G', 'Der Punkt, in dem sich zwei Linien schneiden.'),
+    w('Lage', 'F', 'Eine Schicht Papier. Gefaltetes Papier liegt in zwei Lagen.'),
+    w('herleiten', 'M', 'Zeigen, warum eine Formel gilt.'),
+  ],
+  '8.2.5': [
+    w('Vieleck', 'F', 'Eine Figur mit geraden Seiten und mehreren Ecken.'),
+    w('zerlegen', 'F', 'Eine Figur in Teile schneiden, die du berechnen kannst.'),
+    w('Koordinatensystem', 'F', 'Zwei Achsen mit Zahlen. Jeder Punkt hat zwei Zahlen: erst nach rechts, dann nach oben.'),
+    w('Teilfläche', 'G', 'Der Flächeninhalt von einem Teil der Figur.'),
+    w('ergänzen', 'G', 'Eine Figur zu einem Rechteck auffüllen. Was dazukam, ziehst du am Ende ab.'),
+    w('Hektar', 'M', 'Eine Flächeneinheit für Felder: 1 ha = 100 a = 10 000 m².'),
+    w('regelmäßig', 'E', 'Ein Vieleck mit gleich langen Seiten und gleich großen Winkeln.'),
+  ],
+});
+
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
 const merkzettel = {
   '8.1.1-A1': { regel: 'Beim Ausmultiplizieren nimmst du den Faktor mit jedem Glied in der Klammer mal. Ein Minus vor dem Faktor gehört zum Faktor.', beispiel: '3 · (2x + 5) = 6x + 15\n−2 · (x − 4) = −2x + 8\n(6x + 9) : 3 = 2x + 3' },
@@ -214,6 +288,18 @@ const merkzettel = {
   '8.1.X4-V1': { regel: 'Zwei Verhältnisse sind gleich, wenn du beide Zahlen mit derselben Zahl malnimmst oder teilst. In a : b = c : d gilt a · d = b · c.', beispiel: 'x : 6 = 2 : 3\n3 · x = 6 · 2\nx = 4' },
   '8.1.7-W1': { regel: 'Schreibe die Formel auf und setze die gegebenen Werte ein. Rechne dann aus oder löse die Gleichung nach der fehlenden Größe.', beispiel: 'Rechteck mit a = 6 cm und A = 24 cm²:\nA = a · b\n24 = 6 · b\nb = 4 cm' },
   '8.1.7-W2': { regel: 'Eine Formel stellst du um wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, auf beiden Seiten.', beispiel: 'A = a · b | : a\nb = A : a\nu = 2a + 2b | − 2a | : 2\nb = (u − 2a) : 2' },
+  '8.2.1-R1': { regel: 'Rechteck: u = 2 · (a + b) und A = a · b. Quadrat: u = 4 · a und A = a².', beispiel: 'Rechteck mit a = 6 cm und b = 4 cm:\nu = 2 · (6 cm + 4 cm) = 20 cm\nA = 6 cm · 4 cm = 24 cm²' },
+  '8.2.1-R2': { regel: 'Teile den Flächeninhalt durch die bekannte Seite. Beim Umfang halbierst du zuerst und ziehst dann die bekannte Seite ab.', beispiel: 'A = 24 cm² und a = 6 cm:\n24 cm² : 6 cm = 4 cm\nu = 20 cm und a = 6 cm:\n20 cm : 2 − 6 cm = 4 cm' },
+  '8.2.2-D1': { regel: 'Im Dreieck gilt A = {g·h⁄2}: Die Höhe h steht senkrecht auf der Grundseite g. Der Umfang ist die Summe der drei Seiten.', beispiel: 'g = 8 cm und h = 5 cm:\n8 cm · 5 cm : 2 = 20 cm²\nSeiten 8 cm, 6 cm und 7 cm:\n8 cm + 6 cm + 7 cm = 21 cm' },
+  '8.2.2-D2': { regel: 'Rechne rückwärts: Verdopple den Flächeninhalt und teile durch die bekannte Länge. Als Formel: h = {2·A⁄g}.', beispiel: 'A = 20 cm² und g = 8 cm:\n2 · 20 cm² = 40 cm²\n40 cm² : 8 cm = 5 cm' },
+  '8.2.3-P1': { regel: 'Im Parallelogramm gilt A = g · h: Die Höhe h ist der Abstand der parallelen Seiten. Für den Umfang gilt u = 2 · (a + b).', beispiel: 'g = 7 cm, h = 4 cm, schräge Seite 5 cm:\n7 cm · 4 cm = 28 cm²\n2 · (7 cm + 5 cm) = 24 cm' },
+  '8.2.3-P2': { regel: 'Teile den Flächeninhalt durch die bekannte Länge: h = {A⁄g} und g = {A⁄h}. Zu jeder Seite gehört ihre eigene Höhe.', beispiel: 'A = 28 cm² und g = 7 cm:\n28 cm² : 7 cm = 4 cm' },
+  '8.2.X1-K1': { regel: 'Für Drachenviereck und Raute gilt A = {e·f⁄2}: Multipliziere die Diagonalen und halbiere. Die Raute hat vier gleich lange Seiten, also u = 4 · a.', beispiel: 'e = 8 cm und f = 5 cm:\n8 cm · 5 cm : 2 = 20 cm²\nRaute mit a = 6 cm:\n4 · 6 cm = 24 cm' },
+  '8.2.4-T1': { regel: 'Im Trapez gilt A = {a+c⁄2} · h: Addiere die parallelen Seiten, halbiere und multipliziere mit der Höhe. Der Umfang ist die Summe der vier Seiten.', beispiel: 'a = 9 cm, c = 5 cm, h = 4 cm:\n(9 cm + 5 cm) : 2 = 7 cm\n7 cm · 4 cm = 28 cm²' },
+  '8.2.4-T2': { regel: 'Rechne rückwärts: Verdopple den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.', beispiel: 'A = 28 cm², a = 9 cm, c = 5 cm:\n2 · 28 cm² = 56 cm²\n9 cm + 5 cm = 14 cm\n56 cm² : 14 cm = 4 cm' },
+  '8.2.X2-N1': { regel: 'Faltest du die drei Ecken eines Dreiecks auf die Grundseite, entsteht ein Rechteck in zwei Lagen. Es ist halb so breit und halb so hoch wie das Dreieck.', beispiel: 'Dreieck mit g = 8 cm und h = 6 cm:\nRechteck: 4 cm · 3 cm = 12 cm²\nzwei Lagen: 2 · 12 cm² = 24 cm²' },
+  '8.2.5-V1': { regel: 'Zerlege ein Vieleck in Rechtecke, Dreiecke und Trapeze und addiere die Teilflächen. Oder ergänze es zu einem Rechteck und ziehe ab, was dazukam.', beispiel: 'Haus aus Rechteck und Dreieck:\n6 m · 4 m = 24 m²\n6 m · 3 m : 2 = 9 m²\n24 m² + 9 m² = 33 m²' },
+  '8.2.5-V2': { regel: 'Im Koordinatensystem liest du Grundseite und Höhe an den Koordinaten ab. Eine Einheit ist so lang wie ein Kästchen.', beispiel: 'A(1|1), B(7|1), C(4|5):\nGrundseite: 7 − 1 = 6\nHöhe: 5 − 1 = 4\n6 · 4 : 2 = 12' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -236,6 +322,18 @@ const voraussetzungen = {
   '8.1.X4-V1': ['7.4.2-U1', '7.6.1-P1'],
   '8.1.7-W1': ['7.3.1-V2', '5.8.3-R1'],
   '8.1.7-W2': ['8.1.7-W1', '7.4.2-U1'],
+  '8.2.1-R1': ['5.8.3-R1'],
+  '8.2.1-R2': ['8.2.1-R1', '5.8.3-R2'],
+  '8.2.2-D1': ['8.2.1-R1', '7.2.6-H1'],
+  '8.2.2-D2': ['8.2.2-D1', '8.1.7-W1'],
+  '8.2.3-P1': ['8.2.1-R1', '5.5.8-V2'],
+  '8.2.3-P2': ['8.2.3-P1', '8.1.7-W1'],
+  '8.2.X1-K1': ['8.2.2-D1', '7.5.1-V2'],
+  '8.2.4-T1': ['8.2.3-P1', '5.5.9-V3'],
+  '8.2.4-T2': ['8.2.4-T1', '8.1.7-W1'],
+  '8.2.X2-N1': ['8.2.2-D1', '5.5.6-A1'],
+  '8.2.5-V1': ['8.2.2-D1', '8.2.4-T1', '5.8.4-S1'],
+  '8.2.5-V2': ['8.2.5-V1', '5.5.4-K1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -258,6 +356,18 @@ const grundlagen = {
   '8.1.X4-V1': 'In einer Tabelle zu einem Verhältnis beide Zahlen verdoppeln und verdreifachen',
   '8.1.7-W1': 'An einer beschrifteten Figur die Werte in die Formel einsetzen und ausrechnen, mit Lücken',
   '8.1.7-W2': 'Zu A = a · b die Umkehraufgabe mit Zahlen rechnen: Fläche geteilt durch eine Seite',
+  '8.2.1-R1': 'Am Raster die Seiten vom Rechteck abzählen und Umfang und Flächeninhalt mit Lücken berechnen',
+  '8.2.1-R2': 'Am beschrifteten Rechteck den Flächeninhalt durch die bekannte Seite teilen, mit Lücken',
+  '8.2.2-D1': 'Am Raster Grundseite und Höhe vom Dreieck abzählen und in g mal h geteilt durch 2 einsetzen',
+  '8.2.2-D2': 'Am beschrifteten Dreieck den Flächeninhalt verdoppeln und durch die Grundseite teilen, mit Lücken',
+  '8.2.3-P1': 'Am Raster Grundseite und Höhe vom Parallelogramm abzählen und g mal h rechnen',
+  '8.2.3-P2': 'Am beschrifteten Parallelogramm den Flächeninhalt durch die Grundseite teilen, mit Lücken',
+  '8.2.X1-K1': 'Am Raster die beiden Diagonalen abzählen und e mal f geteilt durch 2 rechnen',
+  '8.2.4-T1': 'Am Raster die beiden parallelen Seiten und die Höhe vom Trapez abzählen und in die Formel einsetzen',
+  '8.2.4-T2': 'Am beschrifteten Trapez den Flächeninhalt verdoppeln und durch a plus c teilen, mit Lücken',
+  '8.2.X2-N1': 'Am Raster das gefaltete Rechteck ausmessen und seinen Flächeninhalt verdoppeln',
+  '8.2.5-V1': 'Am Raster ein Haus aus Rechteck und Dreieck in zwei Teile zerlegen und die Teilflächen addieren',
+  '8.2.5-V2': 'Im Koordinatensystem die Seiten von einem Rechteck oder Dreieck an den Achsen ablesen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
@@ -281,6 +391,19 @@ const bp = {
   '8.1.X4-V1': '3.2.1 Verhältnisgleichungen, Nummer nicht geprüft',
   '8.1.7-W1': '3.2.1 (9), Formeln',
   '8.1.7-W2': '3.2.1 Formeln umstellen, Nummer nicht geprüft',
+  // Kapitel 2 (ADR 0069): Leitidee Messen. Die Nummern sind nicht geprüft.
+  '8.2.1-R1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.1-R2': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.2-D1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.2-D2': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.3-P1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.3-P2': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.X1-K1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.4-T1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.4-T2': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.X2-N1': '3.2.2 Messen, Formeln begründen, Nummer nicht geprüft',
+  '8.2.5-V1': '3.2.2 Messen, Nummer nicht geprüft',
+  '8.2.5-V2': '3.2.2 Messen, Nummer nicht geprüft',
 };
 
 // IDs: Kapitel "8.1", Unterkapitel "8.1.3", Abstecher "8.1.X2", Lernziel "8.1.3-B2". Unterkapitel ohne feine Lernziele haben "8.2.1-L1".

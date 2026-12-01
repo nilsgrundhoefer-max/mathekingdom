@@ -761,6 +761,12 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .vieleckbild .rechterwinkel { fill: none; stroke: #a8690a; stroke-width: 1.6; }
 #mathekingdom .vieleckbild .radius { stroke: #a8690a; stroke-width: 2.2; }
 #mathekingdom .vieleckbild .mittelpunkt { fill: var(--nacht); }
+#mathekingdom .vieleckbild .diagonale { stroke: #a8690a; stroke-width: 2.2; stroke-dasharray: 3 4; }
+#mathekingdom .vieleckbild .achse { stroke: var(--nacht); stroke-width: 1.8; }
+#mathekingdom .vieleckbild .achsenspitze { fill: var(--nacht); }
+#mathekingdom .vieleckbild .achsenzahl { font-size: 12px; fill: var(--grau); font-variant-numeric: tabular-nums; }
+#mathekingdom .vieleckbild .achsenname { font-size: 14px; font-style: italic; fill: var(--nacht); }
+#mathekingdom .vieleckbild .eckname { font-size: 15px; font-weight: 700; fill: var(--nacht); paint-order: stroke; stroke: #fffdf6; stroke-width: 4px; }
 #mathekingdom .vieleckbild .schiebepfeil { stroke: var(--siegel); stroke-width: 2; }
 #mathekingdom .vieleckbild .pfeilspitze { fill: var(--siegel); }
 #mathekingdom .vieleckbild .teilkreis { fill: #fffdf6; stroke: var(--nacht); stroke-width: 1.2; }

@@ -125,7 +125,8 @@ export const veraenderung = (n, X, opts = {}) => () => { const auf = wahl([true,
 
 // ---------- E: gerundet, mehrstufig, Werbung, Prozentpunkte ----------
 export const gerundet = (X, opts = {}) => () => { const kn = kind(), heft = opts.heft ? HEFT.E : null;
-  if (X === 'P') { const k = kx(K_STUECK), G = wahl([30, 45, 60, 70, 90, 120, 150, 35, 110]), W = suche(() => 2 + Math.floor(Math.random() * (G - 3)), (w) => !Number.isInteger((w * 1000) / G)), z = { G: E(G), W: E(W), p: 0 }, genau = (W * 100) / G, ab = Math.floor(genau * 10) / 10;
+  // Der Prozentwert folgt fest aus dem Grundwert und nicht aus Math.random(): Sonst änderte sich der Pool bei jedem Lauf.
+  if (X === 'P') { const k = kx(K_STUECK), G = wahl([30, 45, 60, 70, 90, 120, 150, 35, 110]), W = ((n) => suche(() => 2 + ((7 * G + 13 * n++) % (G - 3)), (w) => !Number.isInteger((w * 1000) / G)))(0), z = { G: E(G), W: E(W), p: 0 }, genau = (W * 100) / G, ab = Math.floor(genau * 10) / 10;
     return zahl(Z(text0('E', k, z, 'P', kn), heft, `${k.fP(kn)} Runde auf eine Stelle nach dem Komma.`), Math.round(Number(rund1(genau).replace(',', '.')) * 1000), '%', [[Math.round(ab * 1000), 'runden-abschneiden'], [Math.round((G * 100000) / W), GW]], hilfe('E', 'P', z), { nachweis: [RUND(`${W} : ${G} · 100`, 1, rund1(genau))] }); }
   const k = X === 'W' ? kx(['weg', 'ernte', 'garten']) : kx(K_MASS.filter((x) => x !== 'sparen'));
   if (X === 'W') { const z = suche(() => zahlen('E', k, { ohneWeg: true, Gs: [24, 36, 45, 65, 28, 52, 76, 84, 135, 245] }), (q) => q.W % 100 !== 0), genau = z.W / 1000, r = Math.round(genau * 10 + 1e-9) * 100, ab = Math.floor(genau * 10) * 100;
