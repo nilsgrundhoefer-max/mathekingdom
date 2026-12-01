@@ -912,7 +912,7 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(seite, 'lehrer-overlay');
   // Stundenverlauf (0.61, ADR 0053): Zeitleiste im Schülerfenster, Kachel mit den letzten Aufgaben.
   await seite.waitForSelector('#zeitleiste svg circle');
-  assert.match(await seite.innerText('#zeitleiste'), /Aufgabe \d+: [FGME](, [FGME])*/);
+  assert.match(await seite.innerText('#zeitleiste'), /\d+ Aufgaben?: [FGME](, [FGME])*/);
   await seite.click('#overlay-zu');
   assert.equal(await seite.locator('.overlay').count(), 0);
   assert.match(await seite.innerText('.sitzplan .platz[data-schueler] .heute >> nth=0'), /^heute \d+ Aufgaben?$/);
