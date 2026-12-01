@@ -26,7 +26,8 @@ const pool = lies(5);
 // Kapitel 10 (ADR 0060) bringt das Bild „vieleck“ für Figuren mit schrägen Seiten und Kreisteilen mit.
 // Klasse 7 Kapitel 3 (ADR 0061) bringt Streckenbild, Rechteckbild, Plattenrand und die Figur mit Variablen mit.
 // Klasse 7 Kapitel 4 (ADR 0062) bringt die Gleichungswaage mit, Kapitel 5 (ADR 0063) das Haus der Vierecke.
-const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben].filter((a) => a.bild);
+// Klasse 8 Kapitel 1 (ADR 0068) bringt das Termfeld und die Ungleichung an der Zahlengeraden mit.
+const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben, ...lies(8).aufgaben].filter((a) => a.bild);
 const zahl = (x) => (typeof x === 'object' ? x.wert : x);
 const lesbar = (x) => (typeof x === 'object' && x.frage ? '?' : String(x));
 
@@ -234,6 +235,20 @@ test('Die Bilder zeigen genau die Anzahlen aus der Aufgabe', () => {
       assert.equal(b.seiten.length, b.ecken.length, a.id);
       for (const t of b.seiten.filter(Boolean)) assert.ok(texte.includes(t), `${a.id}: Seite ${t}`);
       assert.equal(svg.klasse('skizzenhinweis').length, 1, a.id);
+    } else if (b.art === 'termfeld') {
+      // Klasse 8 Kapitel 1 (ADR 0068): ein Feld je Paar aus Breite und Höhe, jede Beschriftung als Text.
+      const texte = svg.texte();
+      assert.equal(svg.klasse('stueck').length, b.oben.length * b.links.length, a.id);
+      assert.equal(svg.klasse('umriss').length, 1, a.id);
+      for (const t of [...b.oben, ...b.links, ...(b.zellen ?? []).flat().filter(Boolean)]) assert.ok(texte.includes(t), `${a.id}: ${t}`);
+    } else if (b.art === 'ungleichungsbild') {
+      // Ein Grenzpunkt (voll bei ≤ und ≥), ein markierter Bereich, jede ganze Zahl beschriftet.
+      const texte = svg.texte();
+      assert.equal(svg.klasse('grenzpunkt').length, 1, a.id);
+      assert.equal(svg.klasse('voll').length, b.voll ? 1 : 0, a.id);
+      assert.equal(svg.klasse('bereich').length, 1, a.id);
+      assert.ok(b.grenze > b.von && b.grenze < b.bis, a.id);
+      for (let w = b.von; w <= b.bis; w++) assert.ok(texte.includes(String(w).replace('-', '−')), `${a.id}: ${w}`);
     } else if (b.art === 'viereckhaus') {
       // Klasse 7 Kapitel 5 (ADR 0063): 7 Felder, 8 Pfeile, ein offenes Feld zeigt ein Fragezeichen statt Name und Figur.
       const offen = b.offen ?? [], texte = svg.texte();

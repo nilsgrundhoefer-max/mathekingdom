@@ -1,0 +1,1713 @@
+# Aufgaben Klasse 8: Übersicht zur Durchsicht
+
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (432 Aufgaben). Nicht von Hand bearbeiten.
+
+Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
+
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 432).
+
+## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
+
+Grundlage, die F übt: Am Rechteckbild eine Zahl mal eine Summe in zwei Malaufgaben zerlegen, mit Lücken
+
+Baut auf: 7.3.5-D1 (Ich kann eine Zahl oder eine Variable mit einer Summe multiplizieren.), 7.3.3-P1 (Ich kann Produkte mit Variablen vereinfachen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Faktor vor der Klammer wird mit jedem Glied in der Klammer malgenommen. *Beispiel:* 2 · (x + 4) = 2x + 8. Beide Felder im Rechteck zählen. *Lösungsschritt:* Schau ins Bild: Das Rechteck hat zwei Felder. Rechne für jedes Feld Höhe mal Breite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 6 · (x + 2) = 6x + ▢ _(Bild: Rechteck: Höhe 6, Breiten x und 2, Flächen 6x und gesucht)_ Lösung: a = **12**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 3 · (2x + 4) = ▢x + ▢ _(Bild: Rechteck: Höhe 3, Breiten 2x und 4)_ Lösung: a = **6**, b = **12**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 2 · (x + 3) _(Bild: Rechteck: Höhe 2, Breiten x und 3)_
+  - ☑ 2x + 6
+  - ☐ 2x + 5
+  - ☐ 2x + 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck ist 3 hoch. / In den Feldern stehen die Flächeninhalte. / Teile jedes Glied durch 3. / (6x + 9) : 3 = ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **2**, b = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Heft kostet x Euro. / Ein Stift kostet 4 Euro. / Lena kauft 2 Hefte und 2 Stifte. / Ergänze den Term für den Preis. / 2 · (x + 4) = ▢x + ▢ _(Bild: Rechteck: Höhe 2, Breiten x und 4)_ Lösung: a = **2**, b = **8**
+- `06` AFB I · _Argumentieren_ · Elif rechnet: 4 · (x + 6) = 4x + 6. / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 4, Breiten x und 6)_
+  - ☐ Stimmt nicht. / Richtig ist 4x + 10.
+  - ☑ Stimmt nicht. / Richtig ist 4x + 24.
+  - ☐ Stimmt nicht. / Richtig ist 24x.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm den Faktor mit jedem Glied in der Klammer mal. Ein Minus vor dem Faktor gehört zum Faktor. *Beispiel:* 3 · (2x + 5) = 6x + 15 und −2 · (x + 4) = −2x − 8. *Lösungsschritt:* Zeichne vom Faktor einen Bogen zu jedem Glied. Bestimme bei jedem Bogen erst das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 3 · (6x + 8) _(Bild: Rechteck: Höhe 3, Breiten 6x und 8)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **18x + 24**. Typische Fehler: 18x + 8 (verteilung-halb), 9x + 11 (1x1-addiert), 6x + 24 (verteilung-halb).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / −3 · (x + 8) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−3x − 24**. Typische Fehler: −3x + 24 (vorzeichen-vergessen), −3x + 8 (verteilung-halb), −3x − 8 (verteilung-halb), 3x + 24 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / 6 · (5x − 3y) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **30x − 18y**. Typische Fehler: 30x − 3y (verteilung-halb), 30x + 18y (sub-addiert), 12xy (term-ungleichartig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Teile die Summe durch die Zahl. / (12x + 16) : 4 _(Bild: termfeld)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x + 4**. Typische Fehler: 3x + 16 (verteilung-halb), 12x + 4 (verteilung-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck besteht aus zwei Feldern. / Gib den Flächeninhalt des ganzen Rechtecks an. / Schreibe den Term ohne Klammer. _(Bild: Rechteck: Höhe 5, Breiten 4x und 4)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **20x + 20**. Typische Fehler: 20x + 4 (verteilung-halb), 8x + 18 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Sara rechnet: −6 · (x − 8) = −6x − 48. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist −6x − 8.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist −6x + 48.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Distributivgesetz: Der Faktor wird mit jedem Glied in der Klammer multipliziert. Bestimme bei jedem Teilprodukt zuerst das Vorzeichen. *Lösungsschritt:* Schreibe jedes Teilprodukt einzeln auf: Faktor mal erstes Glied, Faktor mal zweites Glied. Fasse erst danach zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: −5 · (6x − 5) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−30x + 25**. Typische Fehler: −30x − 25 (minus-mal-minus), −30x − 5 (verteilung-halb), 30x − 25 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: 2x · (2x + 5) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x² + 10x**. Typische Fehler: 4x + 10x (quadrat-verdoppelt), 4x² + 5 (verteilung-halb), 4x² + 10 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Teile die Differenz durch die Zahl: (30x − 42) : (−6) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−5x + 7**. Typische Fehler: −5x − 7 (minus-mal-minus), 5x − 7 (vorzeichen-vergessen), −5x − 42 (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: 2,5 · (6x − 10) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **15x − 25**. Typische Fehler: 15x − 10 (verteilung-halb), 15x + 25 (sub-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Flächeninhalt des ganzen Rechtecks an. Schreibe den Term ohne Klammer. _(Bild: Rechteck: Höhe 4x, Breiten x und 7)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x² + 28x**. Typische Fehler: 4x² + 7 (verteilung-halb), 4x² + 28 (verteilung-halb), 10x + 14 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Emre rechnet: (10x + 20) : 5 = 2x + 20. Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 10x + 4.
+  - ☐ Stimmt nicht. Richtig ist 6x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 2x + 4.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere den Faktor mit jedem Glied der Klammer. Bestimme das Vorzeichen jedes Teilprodukts, bevor du rechnest.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: 3⁄4 · (16x − 16y) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **12x − 12y**. Typische Fehler: 12x − 16y (verteilung-halb), 12x + 12y (sub-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: −3x · (2x − 5y + 5) _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−6x² + 15xy − 15x**. Typische Fehler: −6x² − 15xy + 15x (minus-mal-minus), −6x² − 5y + 5 (verteilung-halb), −6x² + 15xy − 15 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: 4 · (x + 5) − 3 · (x − 3) _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x + 29**. Typische Fehler: x + 11 (minus-mal-minus), x + 8 (verteilung-halb), 7x + 11 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den Faktor vor der Klammer. / ▢ · (5x − 4) = −10x + 8 Lösung: a = **−2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Teile die Summe durch die Zahl: (10x² − 20x + 20) : (−5) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−2x² + 4x − 4**. Typische Fehler: −2x² − 4x + 4 (minus-mal-minus), 2x² − 4x + 4 (vorzeichen-vergessen), −2x² + 20x − 20 (verteilung-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Terme an, die zu −5 · (2x − 6) gleichwertig sind.
+  - ☑ −10x + 30
+  - ☐ 10x − 30
+  - ☑ 5 · (6 − 2x)
+  - ☐ −10x − 30
+  - ☑ 30 − 10x
+  - ☐ −10x + 6
+
+## 8.1.1-A2: Ich kann einen gemeinsamen Faktor ausklammern.
+
+Grundlage, die F übt: Am Rechteckbild zu zwei Teilflächen die gemeinsame Höhe finden und den Term mit Klammer ergänzen
+
+Baut auf: 8.1.1-A1 (Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.), 7.3.5-D2 (Ich kann ausmultiplizieren und zusammenfassen und prüfen, ob zwei Terme gleichwertig sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Du schreibst die Summe als Malaufgabe mit Klammer. Der gemeinsame Faktor steht vor der Klammer. *Beispiel:* 10x + 15 = 5 · (2x + 3). Denn 5 · 2x = 10x und 5 · 3 = 15. *Lösungsschritt:* Schau ins Bild: Die Höhe ist der Faktor vor der Klammer. Teile jede Fläche durch die Höhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe mit Klammer. / 4x + 4 = 2 · (▢x + ▢) _(Bild: termfeld)_ Lösung: a = **2**, b = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe mit Klammer. / 2x + 8 = ▢ · (x + 4) _(Bild: termfeld)_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe mit Klammer. / 3x + 9 _(Bild: Rechteck: Höhe 3, Breiten x und 3, Flächen 3x und 9)_
+  - ☐ 3 · (x + 9)
+  - ☐ 3 · (3x + 3)
+  - ☑ 3 · (x + 3)
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe mit Klammer. / x² + 2x = x · (x + ▢) _(Bild: termfeld)_ Lösung: a = **2**
+- `05` AFB II · _Argumentieren_ · Ida rechnet: 3x + 9 = 3 · (x + 9). / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 3, Breiten x und 3, Flächen 3x und 9)_
+  - ☑ Stimmt nicht. / Richtig ist 3 · (x + 3).
+  - ☐ Stimmt nicht. / Richtig ist 3 · (3x + 3).
+  - ☐ Stimmt.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 15x + 20. / Es ist 5 hoch. / Wähle den Term für die Breite. _(Bild: termfeld)_
+  - ☐ 3x + 20
+  - ☑ 3x + 4
+  - ☐ 15x + 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ausklammern: Suche eine Zahl oder Variable, die in jedem Glied steckt. Schreibe sie vor die Klammer und teile jedes Glied durch sie. *Beispiel:* 6x + 9 = 3 · (2x + 3). *Lösungsschritt:* Suche die größte Zahl, durch die du beide Glieder teilen kannst. Mache am Ende die Rechnung rückwärts: Multipliziere aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere die größte Zahl aus. / 28x + 21 _(Term eintippen, Tasten x; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **7 · (4x + 3)**. Typische Fehler: 7 · (4x + 21) (verteilung-halb), 7 · (28x + 3) (verteilung-halb).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere aus. / 10x − 25 = 5 · (▢x − ▢) Lösung: a = **2**, b = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere x aus. / x² + 5x _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **x · (x + 5)**. Typische Fehler: x · (x + 5x) (verteilung-halb), x · (5x) (ausklammern-eins-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere die größte Zahl aus. / 12x + 8y _(Term eintippen, Tasten x y; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **4 · (3x + 2y)**. Typische Fehler: 4 · (3x + 8y) (verteilung-halb), 4 · (12x + 2y) (verteilung-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 16x + 28. / Es ist 4 hoch. / Gib den Term für die Breite an. _(Bild: termfeld)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 7**. Typische Fehler: 16x + 7 (verteilung-halb), 4x + 28 (verteilung-halb).
+- `06` AFB III · _Argumentieren_ · Lena rechnet: 4x + 4 = 4 · x. / Beurteile die Rechnung. _(Bild: Rechteck: Höhe 4, Breiten x und 1, Flächen 4x und 4)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 4 · (x + 1).
+  - ☐ Stimmt nicht. / Richtig ist 4 · (x + 4).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammere den größten gemeinsamen Faktor aus: die größte gemeinsame Zahl und jede Variable, die in allen Gliedern vorkommt. *Lösungsschritt:* Zerlege jedes Glied in Faktoren. Was in allen Gliedern steht, kommt vor die Klammer. Prüfe durch Ausmultiplizieren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere so viel wie möglich aus: 10x² + 25x _(Term eintippen, Tasten x ²; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x · (2x + 5)**. Typische Fehler: 5x · (2x + 25) (verteilung-halb), 5x · (2x² + 5) (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere so viel wie möglich aus: 4ab + 14a _(Term eintippen, Tasten a b; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **2a · (2b + 7)**. Typische Fehler: 2a · (2b + 14) (verteilung-halb), 2a · (2ab + 7) (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze den Faktor vor der Klammer. / ▢x · (2x − 3) = 8x² − 12x Lösung: a = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere die größte Zahl aus: 16x + 20y − 20 _(Term eintippen, Tasten x y; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **4 · (4x + 5y − 5)**. Typische Fehler: 4 · (4x + 5y − 20) (verteilung-halb), 4 · (4x + 5y + 5) (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Flächeninhalt 4x² + 8x und die Höhe 2x. Gib den Term für die Breite an. _(Bild: termfeld)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x + 4**. Typische Fehler: 2x + 8 (verteilung-halb), 2x² + 4x (verteilung-halb), 4x + 4 (verteilung-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Term 15x² + 18x soll vollständig ausgeklammert werden. Wähle den passenden Term.
+  - ☑ 3x · (5x + 6)
+  - ☐ x · (15x + 18)
+  - ☐ 3x · (5x + 18)
+  - ☐ 3 · (5x² + 6x)
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammere den größten gemeinsamen Faktor aus. Klammerst du eine negative Zahl aus, dreht sich jedes Vorzeichen in der Klammer um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere −3 aus: −6x + 15 _(Term eintippen, Tasten x; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **−3 · (2x − 5)**. Typische Fehler: −3 · (2x + 5) (vorzeichen-vergessen), −3 · (2x − 15) (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere so viel wie möglich aus: 9x³ − 15x² + 3x _(Term eintippen, Tasten x ²; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x · (3x² − 5x + 1)**. Typische Fehler: 3x · (3x² − 5x) (ausklammern-eins-vergessen), 3x · (3x² − 5x + 3) (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere so viel wie möglich aus: 20a²b − 15ab² _(Term eintippen, Tasten a b ²; nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“)_ Lösung: **5ab · (4a − 3b)**. Typische Fehler: 5ab · (4a − 15b) (verteilung-halb), 5ab · (4a + 3b) (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ben behauptet: „Die Summe von drei aufeinanderfolgenden natürlichen Zahlen ist immer durch 3 teilbar.“ Wähle die Begründung, die für alle Zahlen gilt.
+  - ☑ n + (n + 1) + (n + 2) = 3n + 3 = 3 · (n + 1). Der Faktor 3 lässt sich ausklammern.
+  - ☐ 4 + 5 + 6 = 15, und 15 ist durch 3 teilbar. Also stimmt es immer.
+  - ☐ Die Behauptung stimmt nicht, denn 1 + 2 + 4 = 7.
+  - ☐ n + (n + 1) + (n + 2) = 3n + 3. Das ist nur für gerade n durch 3 teilbar.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Klammer ist der gemeinsame Faktor. Klammere sie aus: x · (a + 3) + 4 · (a + 3) _(Term eintippen, Tasten a x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(a + 3) · (x + 4)**. Typische Fehler: (a + 3) · x + 4 (verteilung-halb), (a + 3) · 4x (term-ungleichartig).
+- `06` AFB III · _Argumentieren_ · Ida rechnet: −6x + 36 = −6 · (x + 6). Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 6 · (x − 6).
+  - ☑ Stimmt nicht. Richtig ist −6 · (x − 6).
+  - ☐ Stimmt nicht. Richtig ist −6 · (x − 36).
+  - ☐ Stimmt.
+
+## 8.1.2-S1: Ich kann zwei Summen miteinander multiplizieren.
+
+Grundlage, die F übt: Im Rechteck aus vier Feldern jedes Feld als Malaufgabe ausrechnen, mit Lücken
+
+Baut auf: 8.1.1-A1 (Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.), 7.3.3-P1 (Ich kann Produkte mit Variablen vereinfachen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer malgenommen. Das Rechteck hat dafür vier Felder. *Beispiel:* (x + 1) · (x + 4) = x² + 4x + x + 4. Jedes Feld ist Höhe mal Breite. *Lösungsschritt:* Schau ins Bild: Rechne für jedes der vier Felder Höhe mal Breite. Schreibe die vier Ergebnisse als Summe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 4) · (x + 5) = x² + 5x + 4x + ▢ _(Bild: termfeld)_ Lösung: a = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 3) · (x + 4) = x² + 4x + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **3**, b = **12**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 6) · (x + 3) _(Bild: termfeld)_
+  - ☐ x² + 3x + 18
+  - ☑ x² + 3x + 6x + 18
+  - ☐ x² + 18
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck ist x + 7 hoch und x + 8 breit. / Ergänze die Flächeninhalte der Felder. / Feld oben rechts: ▢x / Feld unten links: ▢x / Feld unten rechts: ▢ _(Bild: termfeld)_ Lösung: a = **8**, b = **7**, c = **56**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (2x + 2) · (x + 2) = ▢x² + 4x + 2x + ▢ _(Bild: termfeld)_ Lösung: a = **2**, b = **4**
+- `06` AFB I · _Argumentieren_ · Lena rechnet: (x + 5) · (x + 2) = x² + 10. / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☑ Stimmt nicht. / Richtig ist x² + 2x + 5x + 10.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist x² + 7.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm jedes Glied der ersten Klammer mit jedem Glied der zweiten Klammer mal. Bei zwei mal zwei Gliedern entstehen vier Teilprodukte. *Beispiel:* (x + 2) · (y + 5) = xy + 5x + 2y + 10. *Lösungsschritt:* Zeichne vier Bögen: vom ersten Glied zu beiden Gliedern der zweiten Klammer, dann vom zweiten Glied. Rechne jeden Bogen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 6) · (y + 7) = xy + ▢x + ▢y + ▢ _(Bild: termfeld)_ Lösung: a = **7**, b = **6**, c = **42**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (a + 6) · (b + 7) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **ab + 7a + 6b + 42**. Typische Fehler: ab + 42 (summen-teilprodukt-vergessen), ab + 7a + 42 (summen-teilprodukt-vergessen), ab + 6b + 42 (summen-teilprodukt-vergessen), ab + 7a + 6b + 13 (1x1-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / Achte auf die Rechenzeichen. / (x + 7) · (y − 8) = xy − ▢x + ▢y − ▢ Lösung: a = **8**, b = **7**, c = **56**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus. / (x + 4) · (y − 6) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **xy − 6x + 4y − 24**. Typische Fehler: xy − 24 (summen-teilprodukt-vergessen), xy − 6x + 4y + 24 (vorzeichen-vergessen), xy + 6x + 4y + 24 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck besteht aus vier Feldern. / Gib den Flächeninhalt des ganzen Rechtecks an. / Schreibe den Term ohne Klammer. _(Bild: termfeld)_ _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **xy + 6x + 7y + 42**. Typische Fehler: xy + 42 (summen-teilprodukt-vergessen), 2x + 2y + 26 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Mara rechnet: (x + 5) · (y + 7) = xy + 35. / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☐ Stimmt nicht. / Richtig ist xy + 7x + 35.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist xy + 7x + 5y + 35.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jedes Glied der ersten Summe mit jedem Glied der zweiten. Bestimme bei jedem Teilprodukt zuerst das Vorzeichen. *Lösungsschritt:* Schreibe die vier Teilprodukte der Reihe nach auf: erstes mal erstes, erstes mal zweites, zweites mal erstes, zweites mal zweites.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (4a + 4) · (b − 4) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4ab − 16a + 4b − 16**. Typische Fehler: 4ab − 16 (summen-teilprodukt-vergessen), 4ab − 16a + 4b + 16 (vorzeichen-vergessen), 4ab − 4a + 4b − 16 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (x − 3) · (y − 8) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **xy − 8x − 3y + 24**. Typische Fehler: xy − 8x − 3y − 24 (minus-mal-minus), xy + 24 (summen-teilprodukt-vergessen), xy − 24 (summen-teilprodukt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / (x + ▢) · (y − ▢) = xy − 3x + 5y − 15 Lösung: a = **5**, b = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (a + 5) · (b + c + 5) _(Term eintippen, Tasten a b c; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **ab + ac + 5a + 5b + 5c + 25**. Typische Fehler: ab + ac + 5a + 25 (summen-teilprodukt-vergessen), ab + 5c + 25 (summen-teilprodukt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere aus und schreibe alle vier Teilprodukte einzeln auf: (2x − 3) · (4y + 3). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8xy + 6x − 12y − 9**. Typische Fehler: 8xy − 9 (summen-teilprodukt-vergessen), 8xy + 6x − 12y + 9 (vorzeichen-vergessen), 8xy + 6x + 12y + 9 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom rechnet: (x − 6) · (y − 4) = xy − 4x − 6y − 24. Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist xy + 24.
+  - ☐ Stimmt nicht. Richtig ist xy + 4x + 6y + 24.
+  - ☑ Stimmt nicht. Richtig ist xy − 4x − 6y + 24.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Glied der einen Summe wird mit jedem Glied der anderen multipliziert. Zähle vorher, wie viele Teilprodukte entstehen müssen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (1⁄2x + 4) · (8y − 6) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4xy − 3x + 32y − 24**. Typische Fehler: 4xy − 24 (summen-teilprodukt-vergessen), 4xy − 3x + 32y + 24 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere aus und schreibe alle vier Teilprodukte einzeln auf: (3a − 3b) · (c + 3). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten a b c; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3ac + 9a − 3bc − 9b**. Typische Fehler: 3ac − 9b (summen-teilprodukt-vergessen), 3ac + 9a − 3bc + 9b (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (x² + 7) · (y − 4) _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x²y − 4x² + 7y − 28**. Typische Fehler: x²y − 28 (summen-teilprodukt-vergessen), x²y − 4x² + 7y + 28 (vorzeichen-vergessen), 2xy − 8x + 7y − 28 (quadrat-verdoppelt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Summe mit 2 Gliedern wird mit einer Summe mit 5 Gliedern multipliziert. Bestimme, wie viele Teilprodukte vor dem Zusammenfassen entstehen. Lösung: **10**. Typische Fehler: 7 (1x1-addiert), 5 (summen-teilprodukt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / (▢x − 4) · (2y + ▢) = 6xy + 12x − 8y − 16 Lösung: a = **3**, b = **4**
+- `06` AFB III · _Argumentieren_ · Tom rechnet: (2x − 6) · (y − 4) = 2xy − 8x − 6y − 24. Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 2xy − 4x − 6y + 24.
+  - ☐ Stimmt nicht. Richtig ist 2xy + 8x + 6y + 24.
+  - ☐ Stimmt nicht. Richtig ist 2xy + 24.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 2xy − 8x − 6y + 24.
+
+## 8.1.2-S2: Ich kann Summen multiplizieren und das Ergebnis zusammenfassen.
+
+Grundlage, die F übt: Im Rechteck aus vier Feldern die Felder ausrechnen und die beiden Felder mit x zusammenzählen
+
+Baut auf: 8.1.2-S1 (Ich kann zwei Summen miteinander multiplizieren.), 7.3.2-A2 (Ich kann Terme mit mehreren Variablen zusammenfassen und Terme an Figuren aufstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne erst die vier Felder aus. Fasse dann die beiden Felder mit x zusammen. *Beispiel:* (x + 1) · (x + 4) = x² + 4x + x + 4 = x² + 5x + 4. *Lösungsschritt:* Schau ins Bild: Zwei Felder haben ein x. Zähle diese beiden zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / (x + 2) · (x + 8) = x² + 8x + 2x + 16 = x² + ▢x + 16 _(Bild: termfeld)_ Lösung: a = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x + 7) · (x + 8) = x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **15**, b = **56**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x + 6) · (x + 3) _(Bild: termfeld)_
+  - ☐ x² + 9x + 9
+  - ☐ x² + 18
+  - ☑ x² + 9x + 18
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x + 7) · (x + 6) = x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **13**, b = **42**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet ist x Meter lang und x Meter breit. / Es wird 4 Meter länger und 5 Meter breiter. / Ergänze den Term für den neuen Flächeninhalt. / (x + 4) · (x + 5) = x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **9**, b = **20**
+- `06` AFB I · _Argumentieren_ · Lina rechnet: (x + 2) · (x + 5) = x² + 10. / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist x² + 7x + 10.
+  - ☐ Stimmt nicht. / Richtig ist x² + 10x + 7.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jedes Glied mit jedem Glied. Fasse danach gleichartige Glieder zusammen. *Beispiel:* (x + 2) · (x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10. *Lösungsschritt:* Schreibe erst alle vier Teilprodukte auf. Unterstreiche dann die beiden Glieder mit x und rechne sie zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x + 5) · (x + 4) _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 9x + 20**. Typische Fehler: x² + 20 (summen-teilprodukt-vergessen), x² + 20x + 9 (1x1-addiert), x² + 4x + 20 (summen-teilprodukt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x + 6) · (x − 4) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 2x − 24**. Typische Fehler: x² − 24 (summen-teilprodukt-vergessen), x² + 10x − 24 (vorzeichen-vergessen), x² + 2x + 24 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (x − 5) · (x − 2) = x² − ▢x + ▢ Lösung: a = **7**, b = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen. / (2x + 3) · (x + 3) _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x² + 9x + 9**. Typische Fehler: 2x² + 9 (summen-teilprodukt-vergessen), 2x² + 6x + 9 (verteilung-halb), x² + 9x + 9 (verteilung-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck besteht aus vier Feldern. / Gib den Flächeninhalt des ganzen Rechtecks an. / Schreibe den Term ohne Klammer und fasse zusammen. _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 10x + 24**. Typische Fehler: x² + 24 (summen-teilprodukt-vergessen), 4x + 20 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Paul rechnet: (x + 3) · (x − 2) = x² − 6. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist x² + x − 6.
+  - ☐ Stimmt nicht. / Richtig ist x² + x + 6.
+  - ☐ Stimmt nicht. / Richtig ist x² + 5x − 6.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jedes Glied mit jedem Glied und achte auf die Vorzeichenregel. Fasse danach gleichartige Glieder zusammen. *Lösungsschritt:* Schreibe erst alle Teilprodukte mit Vorzeichen auf. Unterstreiche gleichartige Glieder und fasse sie zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (2x − 4) · (3x − 2) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x² − 16x + 8**. Typische Fehler: 6x² − 16x − 8 (minus-mal-minus), 6x² + 8 (summen-teilprodukt-vergessen), 6x² + 16x + 8 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (3x + 5y) · (x − y) _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3x² + 2xy − 5y²**. Typische Fehler: 3x² − 5y² (summen-teilprodukt-vergessen), 3x² + 8xy − 5y² (vorzeichen-vergessen), 3x² + 2xy + 5y² (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (x + 7) · (x + 6) − x · (x + 4) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x + 42**. Typische Fehler: 17x + 42 (minusklammer-halb), 2x² + 17x + 42 (vorzeichen-vergessen), −4x + 42 (summen-teilprodukt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (x + 0,5) · (x + 2) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 2,5x + 1**. Typische Fehler: x² + 1 (summen-teilprodukt-vergessen), x² + x + 2,5 (1x1-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere aus und fasse zusammen: (3x + 2) · (3x − 6). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x² − 12x − 12**. Typische Fehler: 9x² − 12 (summen-teilprodukt-vergessen), 9x² + 24x − 12 (vorzeichen-vergessen), 9x² − 12x + 12 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Noah rechnet: (x − 7) · (x − 2) = x² − 9x − 14. Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist x² + 14.
+  - ☑ Stimmt nicht. Richtig ist x² − 9x + 14.
+  - ☐ Stimmt nicht. Richtig ist x² + 9x + 14.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe alle Teilprodukte mit Vorzeichen auf, bevor du zusammenfasst. Ein Minus vor einem Produkt gilt für jedes Glied des Ergebnisses.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (1⁄2x + 5) · (2x − 6) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 7x − 30**. Typische Fehler: x² − 30 (summen-teilprodukt-vergessen), x² + 13x − 30 (vorzeichen-vergessen), x² + 7x + 30 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (x + 4) · (x² + 3x + 2) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x³ + 7x² + 14x + 8**. Typische Fehler: x³ + 8 (summen-teilprodukt-vergessen), x³ + 3x² + 2x + 8 (summen-teilprodukt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: (x + 5) · (x − 8) − (x − 5) · (x + 6) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4x − 10**. Typische Fehler: −2x − 70 (minusklammer-halb), −4x − 70 (minusklammer-halb), 2x² − 2x − 70 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. / (x + ▢) · (x − 8) = x² − 5x − 24 Lösung: a = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Quadrat hat die Seitenlänge x. Eine Seite wird um 7 verlängert, die andere um 4 verkürzt. Stelle den Term für den neuen Flächeninhalt auf und multipliziere aus. Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 3x − 28**. Typische Fehler: x² − 28 (summen-teilprodukt-vergessen), x² + 11x + 28 (vorzeichen-vergessen), x² + 3x + 28 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Terme an, die zu (x + 3) · (x − 4) gleichwertig sind.
+  - ☐ x² − 12
+  - ☐ x² − x + 12
+  - ☐ x² + 7x − 12
+  - ☑ (x − 4) · (x + 3)
+  - ☑ x² − x − 12
+  - ☑ x · (x − 4) + 3 · (x − 4)
+
+## 8.1.3-B1: Ich kann die erste und die zweite binomische Formel anwenden.
+
+Grundlage, die F übt: Im Quadrat aus vier Feldern (x + 3)² ausrechnen und die Formel mit Lücken ergänzen
+
+Baut auf: 8.1.2-S2 (Ich kann Summen multiplizieren und das Ergebnis zusammenfassen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erste binomische Formel: Das Quadrat hat vier Felder. Zwei Felder sind gleich groß. *Beispiel:* (x + 1)² = x² + 2x + 1. Die Felder sind x², x, x und 1. *Lösungsschritt:* Schau ins Bild: Zähle die beiden gleichen Felder zusammen. Das Feld unten rechts ist Zahl mal Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (x + 7)² = x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **14**, b = **49**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (x + 4)² = x² + 2 · 4 · x + 4² = x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **8**, b = **16**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (x + 6)² _(Bild: termfeld)_
+  - ☑ x² + 12x + 36
+  - ☐ x² + 36
+  - ☐ x² + 6x + 36
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die zweite binomische Formel hat ein Minus in der Klammer. / Berechne die Werte von (x − 3)². / Rechne erst die Klammer aus.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 3 | 4 | 5 | 10 |
+  |---|---|---|---|---|
+  | **(x − 3)²** | 0 | **1** | **4** | **49** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (2x + 3)² = ▢x² + ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **4**, b = **12**, c = **9**
+- `06` AFB I · _Argumentieren_ · Jonas rechnet: (x + 9)² = x² + 81. / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist x² + 9x + 81.
+  - ☑ Stimmt nicht. / Richtig ist x² + 18x + 81.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erste Formel: (a + b)² = a² + 2ab + b². Zweite Formel: (a − b)² = a² − 2ab + b². Das letzte Glied ist immer plus. *Beispiel:* (x + 5)² = x² + 10x + 25 und (x − 5)² = x² − 10x + 25. *Lösungsschritt:* Schreibe auf, was a und was b ist. Berechne dann a², 2ab und b² einzeln.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (x + 9)² _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 18x + 81**. Typische Fehler: x² + 81 (binom-mittelglied), x² + 9x + 81 (binom-mittelglied-halb), x² + 18x + 18 (quadrat-verdoppelt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (x − 3)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 6x + 9**. Typische Fehler: x² − 6x − 9 (binom-vorzeichen), x² − 9 (binom-mittelglied), x² + 9 (binom-mittelglied), x² − 3x + 9 (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Produkt den passenden Term zu. Lösung: (x + 4)² → x² + 8x + 16, (x − 4)² → x² − 8x + 16, (x + 8)² → x² + 16x + 64, (x − 8)² → x² − 16x + 64
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (2x + 2)² _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x² + 8x + 4**. Typische Fehler: 2x² + 8x + 4 (binom-vorzahl-quadrat), 4x² + 4 (binom-mittelglied), 4x² + 4x + 4 (binom-mittelglied-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge x + 9. / Gib den Flächeninhalt an. / Schreibe den Term ohne Klammer. _(Bild: Figur mit 4 Ecken, Seiten: x + 9, x + 9, x + 9, x + 9)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 18x + 81**. Typische Fehler: x² + 81 (binom-mittelglied), 4x + 36 (umfang-flaeche-verwechselt), x² + 9x + 81 (binom-mittelglied-halb).
+- `06` AFB III · _Argumentieren_ · Jonas rechnet: (x − 5)² = x² − 10x − 25. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist x² − 5x + 25.
+  - ☑ Stimmt nicht. / Richtig ist x² − 10x + 25.
+  - ☐ Stimmt nicht. / Richtig ist x² − 25.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst a und b. Beim Quadrieren von 3x wird auch die 3 quadriert: (3x)² = 9x². *Lösungsschritt:* Schreibe a² und b² auf, dann das mittlere Glied 2ab. Bei der zweiten Formel ist nur das mittlere Glied negativ.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (3x − 6)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x² − 36x + 36**. Typische Fehler: 3x² − 36x + 36 (binom-vorzahl-quadrat), 9x² − 36x − 36 (binom-vorzeichen), 9x² + 36 (binom-mittelglied), 9x² − 18x + 36 (binom-mittelglied-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (4a + 4b)² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **16a² + 32ab + 16b²**. Typische Fehler: 16a² + 16b² (binom-mittelglied), 4a² + 32ab + 4b² (binom-vorzahl-quadrat), 16a² + 16ab + 16b² (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / (x − ▢)² = x² − 12x + ▢ Lösung: a = **6**, b = **36**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (x + 0,5)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + x + 0,25**. Typische Fehler: x² + 0,25 (binom-mittelglied), x² + 0,5x + 0,25 (binom-mittelglied-halb), x² + x + 1 (quadrat-verdoppelt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Schreibe auf, was a und was b ist, und multipliziere mit der binomischen Formel aus: (3x − 4)². Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x² − 24x + 16**. Typische Fehler: 3x² − 24x + 16 (binom-vorzahl-quadrat), 9x² − 24x − 16 (binom-vorzeichen), 9x² − 16 (binom-mittelglied).
+- `06` AFB III · _Argumentieren_ · Paul rechnet: (3x + 3)² = 3x² + 18x + 9. Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 9x² + 18x + 9.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 9x² + 9.
+  - ☐ Stimmt nicht. Richtig ist 9x² + 9x + 9.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Binom lässt sich als a + b oder a − b lesen. Schreibe a und b mit ihren Vorzeichen und Vorzahlen auf, bevor du die Formel anwendest.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (1⁄2x + 3)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4x² + 3x + 9**. Typische Fehler: 1⁄2x² + 3x + 9 (binom-vorzahl-quadrat), 1⁄4x² + 9 (binom-mittelglied), 1⁄4x² + 6x + 9 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere mit einer binomischen Formel aus: (−3x − 3)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x² + 18x + 9**. Typische Fehler: 9x² − 18x + 9 (vorzeichen-vergessen), −9x² − 18x − 9 (minus-mal-minus), 9x² + 18x − 9 (binom-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache so weit wie möglich: (x + 8)² − (x − 8)² _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **32x**. Typische Fehler: 0 (minusklammer-halb), 32x + 128 (minusklammer-halb), 128 (binom-mittelglied).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Noah behauptet: „(a − b)² und (b − a)² sind gleichwertig.“ Wähle die richtige Beurteilung.
+  - ☐ Stimmt nicht. Beim Vertauschen ändert sich das Vorzeichen des Ergebnisses.
+  - ☐ Stimmt nicht. (b − a)² ergibt b² − 2ab − a².
+  - ☑ Stimmt. Beide Terme ergeben a² − 2ab + b².
+  - ☐ Stimmt nur für a = b.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere beide Quadrate aus und fasse dann zusammen: (x + 7)² + (x − 6)². Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x² + 2x + 85**. Typische Fehler: 2x² + 2x + 13 (binom-vorzeichen), 2x² + 85 (binom-mittelglied), 2x² + 26x + 85 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. Alle Zahlen sind positiv. / (▢x − 2)² = 36x² − ▢x + 4 Lösung: a = **6**, b = **24**
+
+## 8.1.3-B2: Ich kann die dritte binomische Formel anwenden und erkennen, welche Formel passt.
+
+Grundlage, die F übt: Zu (x + 3) · (x − 3) die Teilprodukte in einer Tabelle ausrechnen und sehen, dass sich zwei aufheben
+
+Baut auf: 8.1.3-B1 (Ich kann die erste und die zweite binomische Formel anwenden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Dritte binomische Formel: Die Klammern sind gleich bis auf das Rechenzeichen. Dann bleibt x² minus Zahl mal Zahl. *Beispiel:* (x + 2) · (x − 2) = x² − 4. *Lösungsschritt:* Schau in die Tabelle: Vergleiche die beiden Zeilen. Das Produkt ist immer um dieselbe Zahl kleiner als x².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (x + 8) · (x − 8) = x² − ▢ _(Tabelle: x | 9 | 10 / (x + 8) · (x − 8) | 17 | 36 / x² | 81 | 100)_ Lösung: a = **64**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne die Werte von (x + 4) · (x − 4). / Rechne erst beide Klammern aus.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 4 | 5 | 6 | 10 |
+  |---|---|---|---|---|
+  | **(x + 4) · (x − 4)** | 0 | **9** | **20** | **84** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (x + 9) · (x − 9) _(Tabelle: x | 10 | 11 / (x + 9) · (x − 9) | 19 | 40 / x² | 100 | 121)_
+  - ☐ x² − 18x + 81
+  - ☐ x² + 81
+  - ☑ x² − 81
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle die passende binomische Formel. / (x + 9) · (x + 9) _(Bild: termfeld)_
+  - ☐ Zweite Formel: Zweimal dieselbe Klammer mit Minus.
+  - ☐ Dritte Formel: Eine Klammer mit Plus und eine mit Minus.
+  - ☑ Erste Formel: Zweimal dieselbe Klammer mit Plus.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / (2x + 3) · (2x − 3) = ▢x² − ▢ _(Tabelle: x | 4 | 5 | 10 / (2x + 3) · (2x − 3) | 55 | 91 | 391 / 4x² | 64 | 100 | 400)_ Lösung: a = **4**, b = **9**
+- `06` AFB I · _Argumentieren_ · Noah rechnet: (x + 9) · (x − 9) = x² + 81. / Beurteile die Rechnung. _(Tabelle: x | 10 | 11 / (x + 9) · (x − 9) | 19 | 40 / x² | 100 | 121)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist x² − 18x + 81.
+  - ☑ Stimmt nicht. / Richtig ist x² − 81.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Dritte Formel: (a + b) · (a − b) = a² − b². Die mittleren Glieder heben sich auf. *Beispiel:* (x + 5) · (x − 5) = x² − 25. *Lösungsschritt:* Prüfe erst: Sind die Klammern gleich bis auf das Rechenzeichen? Dann rechne a² minus b².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (x + 8) · (x − 8) _(Tabelle: x | 9 | 10 / (x + 8) · (x − 8) | 17 | 36 / x² | 81 | 100)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 64**. Typische Fehler: x² + 64 (binom-vorzeichen), x² − 16x + 64 (binom-formel-verwechselt), x² + 16x − 64 (binom-formel-verwechselt), x² − 16 (quadrat-verdoppelt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (7 + x) · (7 − x) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **49 − x²**. Typische Fehler: x² − 49 (angaben-vertauscht), 49 + x² (binom-vorzeichen), 49 − 14x + x² (binom-formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Produkt den passenden Term zu. Lösung: (x + 7)² → x² + 14x + 49, (x − 7)² → x² − 14x + 49, (x + 7) · (x − 7) → x² − 49
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus. / (3x + 1) · (3x − 1) _(Tabelle: x | 2 | 3 | 10 / (3x + 1) · (3x − 1) | 35 | 80 | 899 / 9x² | 36 | 81 | 900)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x² − 1**. Typische Fehler: 3x² − 1 (binom-vorzahl-quadrat), 9x² + 1 (binom-vorzeichen), 9x² − 6x + 1 (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle die passende binomische Formel. / (x − 9) · (x − 9)
+  - ☐ Erste Formel: (a + b)² = a² + 2ab + b²
+  - ☑ Zweite Formel: (a − b)² = a² − 2ab + b²
+  - ☐ Dritte Formel: (a + b) · (a − b) = a² − b²
+- `06` AFB III · _Argumentieren_ · Emre rechnet: (x + 3) · (x − 3) = x² − 6x + 9. / Beurteile die Rechnung. _(Tabelle: x | 4 | 5 | 10 / (x + 3) · (x − 3) | 7 | 16 | 91 / x² | 16 | 25 | 100)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist x² + 6x − 9.
+  - ☑ Stimmt nicht. / Richtig ist x² − 9.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Dritte Formel: (a + b) · (a − b) = a² − b². Quadriere beide Glieder vollständig, auch die Vorzahl. *Lösungsschritt:* Schreibe a und b auf. Prüfe, ob die Klammern sich nur im Rechenzeichen unterscheiden. Rechne dann a² − b².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (4x + 6) · (4x − 6) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **16x² − 36**. Typische Fehler: 4x² − 36 (binom-vorzahl-quadrat), 16x² + 36 (binom-vorzeichen), 16x² − 48x + 36 (binom-formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (5a − 2b) · (5a + 2b) _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **25a² − 4b²**. Typische Fehler: 5a² − 2b² (binom-vorzahl-quadrat), 25a² + 4b² (binom-vorzeichen), 25a² − 20ab + 4b² (binom-formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle den Term, der zu (7 − x) · (x + 7) gleichwertig ist.
+  - ☑ 49 − x²
+  - ☐ 49 − 14x + x²
+  - ☐ 49 + x²
+  - ☐ x² − 49
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (x + 2,5) · (x − 2,5) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 6,25**. Typische Fehler: x² + 6,25 (binom-vorzeichen), x² − 5 (quadrat-verdoppelt), x² − 5x + 6,25 (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Notiere zu jedem Produkt die passende binomische Formel und vereinfache: (x + 6)² + (x + 7) · (x − 7). Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x² + 12x − 13**. Typische Fehler: 2x² + 12x + 85 (binom-vorzeichen), 2x² − 13 (binom-mittelglied).
+- `06` AFB III · _Argumentieren_ · Emre fragt: „Warum hat (x + 8) · (x − 8) kein Glied mit x?“ Wähle die richtige Begründung.
+  - ☐ Plus mal Minus ergibt null.
+  - ☐ Bei der dritten Formel wird nur erstes mal erstes und zweites mal zweites gerechnet.
+  - ☐ Die Glieder 8x und 8x ergeben zusammen 16x und werden weggelassen.
+  - ☑ Beim Ausmultiplizieren entstehen −8x und +8x. Diese Glieder heben sich auf.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst, ob sich die Faktoren nur in einem Vorzeichen unterscheiden. Manchmal musst du Glieder umordnen oder −1 ausklammern, damit du die Formel erkennst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (1⁄2x + 2) · (1⁄2x − 2) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4x² − 4**. Typische Fehler: 1⁄2x² − 4 (binom-vorzahl-quadrat), 1⁄4x² + 4 (binom-vorzeichen), 1⁄4x² − 2x + 4 (binom-formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere mit der binomischen Formel aus: (−x + 5) · (−x − 5) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 25**. Typische Fehler: −x² − 25 (minus-mal-minus), x² + 25 (binom-vorzeichen), 25 − x² (angaben-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Multipliziere beide Produkte aus, setze das zweite in eine Klammer und fasse zusammen: (x + 5) · (x − 5) − (x − 4)². Gib das Ergebnis hier als Term ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8x − 41**. Typische Fehler: −8x − 9 (minusklammer-halb), 8x − 9 (minusklammer-halb), −41 (binom-mittelglied).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei drei der Produkte passt eine binomische Formel. Wähle das Produkt, bei dem keine binomische Formel passt.
+  - ☑ (x + 3) · (x − 4)
+  - ☐ (3 − x) · (3 + x)
+  - ☐ (x + 3) · (3 + x)
+  - ☐ (x − 4) · (x − 4)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache so weit wie möglich: (x + 2)² − (x + 2) · (x − 2) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 8**. Typische Fehler: 4x (minusklammer-halb), 8 (binom-mittelglied), 4x − 8 (binom-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. Alle Zahlen sind positiv. / (▢x + 8) · (▢x − 8) = 4x² − ▢ Lösung: a = **2**, b = **2**, c = **64**
+
+## 8.1.X1-R1: Ich kann die binomischen Formeln an Flächen im Rechteck zeigen und begründen.
+
+Grundlage, die F übt: Im Quadrat mit der Seite x und einer Zahl die vier Teilflächen benennen und zusammenzählen
+
+Baut auf: 8.1.3-B1 (Ich kann die erste und die zweite binomische Formel anwenden.), 5.8.3-R1 (Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Quadrat mit der Seite x + 3 besteht aus vier Feldern. Jedes Feld ist Höhe mal Breite. *Beispiel:* Seite x + 1: Die Felder sind x², x, x und 1. *Lösungsschritt:* Schau ins Bild: Rechne für jedes Feld Höhe mal Breite. Zwei Felder sind gleich groß.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge x + 5. / Ergänze die Flächeninhalte der Felder. / Feld oben rechts: ▢x / Feld unten links: ▢x / Feld unten rechts: ▢ _(Bild: termfeld)_ Lösung: a = **5**, b = **5**, c = **25**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse die vier Felder zusammen. / (x + 7)² = x² + 7x + 7x + 49 = x² + ▢x + 49 _(Bild: termfeld)_ Lösung: a = **14**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Wähle den Term für den Flächeninhalt des ganzen Quadrats. _(Bild: termfeld)_
+  - ☐ 4x + 12
+  - ☑ x² + 6x + 9
+  - ☐ x² + 9
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Felder im Quadrat sind gleich groß. / Rechne beide zusammen. / 8x + 8x = ▢x _(Bild: termfeld)_ Lösung: a = **16**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge 10 + 7. / Berechne den Flächeninhalt mit den vier Feldern. / (10 + 7)² = 100 + ▢ + ▢ + ▢ = ▢ _(Bild: termfeld)_ Lösung: a = **70**, b = **70**, c = **49**, d = **289**
+- `06` AFB I · _Argumentieren_ · Ali sagt: Das ganze Quadrat ist so groß wie x² und 49 zusammen. / Beurteile die Aussage. _(Bild: termfeld)_
+  - ☐ Stimmt nicht. / Es fehlt ein Feld mit 7x.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Es fehlen zwei Felder mit je 7x.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Quadrat mit der Seite a + b hat vier Teilflächen: a², b² und zweimal ab. *Beispiel:* Seite x + 5: Die Teilflächen sind x², 5x, 5x und 25. *Lösungsschritt:* Schreibe in jedes Feld seinen Flächeninhalt. Addiere dann alle Teilflächen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat vier Teilflächen. / Ergänze die Rechnung. / (x + 7)² = x² + ▢ · 7x + ▢ _(Bild: termfeld)_ Lösung: a = **2**, b = **49**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das große Quadrat hat die Seitenlänge x. / Das Feld oben links hat die Seitenlänge x − 4. / Ergänze seinen Flächeninhalt. / (x − 4)² = x² − ▢x + ▢ _(Bild: termfeld)_ Lösung: a = **8**, b = **16**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist x + 8 lang und x − 8 breit. / Gib den Flächeninhalt an. / Schreibe den Term ohne Klammer. _(Bild: Figur mit 4 Ecken, Seiten: x + 8, x − 8, x + 8, x − 8)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 64**. Typische Fehler: x² + 64 (binom-vorzeichen), 4x (umfang-flaeche-verwechselt), x² − 16x + 64 (binom-formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge 20 + 9. / Berechne den Flächeninhalt mit den Teilflächen. / (20 + 9)² = 400 + 2 · ▢ + ▢ = ▢ _(Bild: termfeld)_ Lösung: a = **180**, b = **81**, c = **841**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle die binomische Formel zum Bild. _(Bild: termfeld)_
+  - ☐ Zweite Formel: (a − b)² = a² − 2ab + b²
+  - ☑ Erste Formel: (a + b)² = a² + 2ab + b²
+  - ☐ Dritte Formel: (a + b) · (a − b) = a² − b²
+- `06` AFB III · _Argumentieren_ · Begründe am Bild: (x + 7)² ist nicht x² + 49. / Wähle die passende Begründung. _(Bild: termfeld)_
+  - ☑ Es fehlen die beiden Felder mit je 7x.
+  - ☐ Es fehlt ein Feld mit 7x.
+  - ☐ Das Bild zeigt nur ein Beispiel.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Beweis am Bild gilt für alle Seitenlängen: Die ganze Fläche ist die Summe der Teilflächen. *Lösungsschritt:* Beschrifte jede Teilfläche mit ihrem Flächeninhalt. Vergleiche die Summe mit der Formel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge a + b. Gib den Flächeninhalt als Summe der Teilflächen an und fasse zusammen. _(Bild: termfeld)_ _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a² + 2ab + b²**. Typische Fehler: a² + b² (binom-mittelglied), a² + ab + b² (binom-mittelglied-halb), 4a + 4b (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das große Quadrat hat die Seitenlänge x. Gib den Flächeninhalt des Feldes mit dem Fragezeichen ohne Klammer an. _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² − 12x + 36**. Typische Fehler: x² − 12x − 36 (binom-vorzeichen), x² − 36 (binom-mittelglied), x² − 6x + 36 (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Feld oben links entsteht, wenn du vom großen Quadrat x² die drei anderen Felder abziehst. Ergänze. / (x − 3)² = x² − 2 · ▢ · (x − 3) − ▢ _(Bild: termfeld)_ Lösung: a = **3**, b = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge x. Eine Seite wird um 5 verlängert, die andere um 5 verkürzt. Bestimme, um wie viel der Flächeninhalt kleiner wird. Lösung: **25**. Typische Fehler: 10 (quadrat-verdoppelt), 0 (umfang-flaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Quadrat mit der Seitenlänge a + b und beschrifte die vier Teilflächen. Gib hier den Flächeninhalt als Summe ohne Klammer an. _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a² + 2ab + b²**. Typische Fehler: a² + b² (binom-mittelglied), a² + ab + b² (binom-mittelglied-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wähle die Begründung, die als Beweis für (a + b)² = a² + 2ab + b² gilt. _(Bild: termfeld)_
+  - ☐ (a + b)² ist dasselbe wie a² + b², und 2ab kommt als Rand dazu.
+  - ☐ Die Formel wurde an vielen Zahlen ausprobiert und hat immer gestimmt.
+  - ☑ Das Quadrat mit der Seite a + b besteht aus den Teilflächen a², b² und zweimal ab. Das gilt für alle positiven Längen a und b.
+  - ☐ Für a = 1 und b = 2 stimmt die Formel, denn 9 = 1 + 4 + 4.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Fläche in Teilflächen oder lege sie um. Ein Beweis muss für alle Längen gelten, nicht nur für ein Beispiel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge 2a + b. Gib den Flächeninhalt als Summe ohne Klammer an und fasse zusammen. _(Bild: termfeld)_ _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4a² + 4ab + b²**. Typische Fehler: 4a² + b² (binom-mittelglied), 2a² + 4ab + b² (binom-vorzahl-quadrat), 4a² + 2ab + b² (binom-mittelglied-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge a + b + c. Gib den Flächeninhalt als Summe ohne Klammer an und fasse zusammen. _(Bild: termfeld)_ _(Term eintippen, Tasten a b c ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a² + b² + c² + 2ab + 2ac + 2bc**. Typische Fehler: a² + b² + c² (binom-mittelglied), a² + b² + c² + ab + ac + bc (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Quadrat mit der Seitenlänge a wird in einer Ecke ein Quadrat mit der Seitenlänge b herausgeschnitten. Die Restfläche wird zu einem Rechteck umgelegt. Gib den Flächeninhalt des Rechtecks als Produkt an. _(Bild: termfeld)_ _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(a + b) · (a − b)**. Typische Fehler: (a − b)² (binom-formel-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die zweite binomische Formel soll an einem Quadrat mit der Seitenlänge a begründet werden, von dem zwei Streifen der Breite b abgezogen werden. Wähle die richtige Begründung. _(Bild: termfeld)_
+  - ☐ Von a² wird ein Streifen mit ab abgezogen und das Eckquadrat b² addiert.
+  - ☐ Von a² werden zwei Streifen mit je ab abgezogen. Das Eckquadrat b² wurde noch nicht abgezogen und wird zusätzlich abgezogen.
+  - ☐ Von a² wird nur das Eckquadrat b² abgezogen.
+  - ☑ Von a² werden zwei Streifen mit je ab abgezogen. Das Eckquadrat b² wurde dabei doppelt abgezogen und wird einmal wieder addiert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Zahl. / (a + b)² − (a − b)² = ▢ab _(Bild: termfeld)_ Lösung: a = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Quadrat mit der Seitenlänge x wird auf jeder Seite um 2 länger. Gib als Term an, um wie viel der Flächeninhalt wächst. _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 4**. Typische Fehler: 4 (binom-mittelglied), 2x + 4 (binom-mittelglied-halb), 8 (umfang-flaeche-verwechselt).
+
+## 8.1.4-P1: Ich kann eine Summe mit einer binomischen Formel als Produkt schreiben.
+
+Grundlage, die F übt: Zu vier gegebenen Feldern die Seiten des Quadrats finden und das Produkt mit Lücken ergänzen
+
+Baut auf: 8.1.3-B2 (Ich kann die dritte binomische Formel anwenden und erkennen, welche Formel passt.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Du schreibst die Summe als Produkt. Das Quadrat im Bild zeigt dir die Seitenlänge. *Beispiel:* x² + 2x + 1 = (x + 1)². Die Seite des Quadrats ist x + 1. *Lösungsschritt:* Schau ins Bild: Das Feld unten rechts ist Zahl mal Zahl. Welche Zahl mal sich selbst passt?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / x² + 4x + 4 = (x + ▢)² _(Bild: termfeld)_ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / x² + 14x + 49 _(Bild: termfeld)_
+  - ☐ (x + 49)²
+  - ☑ (x + 7)²
+  - ☐ (x + 14)²
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / x² − 36 = (x + ▢) · (x − ▢) _(Tabelle: x | 7 | 8 | 10 / x² − 36 | 13 | 28 | 64 / x + 6 | 13 | 14 | 16 / x − 6 | 1 | 2 | 4)_ Lösung: a = **6**, b = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / x² − 25 _(Tabelle: x | 6 | 7 | 10 / x² − 25 | 11 | 24 | 75 / x + 5 | 11 | 12 | 15 / x − 5 | 1 | 2 | 5)_
+  - ☑ (x + 5) · (x − 5)
+  - ☐ (x − 5)²
+  - ☐ (x + 5)²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / 4x² + 12x + 9 = (▢x + ▢)² _(Bild: termfeld)_ Lösung: a = **2**, b = **3**
+- `06` AFB I · _Argumentieren_ · Mara rechnet: x² + 10x + 25 = (x + 25)². / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist (x + 10)².
+  - ☑ Stimmt nicht. / Richtig ist (x + 5)².
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Faktorisieren: Prüfe das erste und das letzte Glied. Sind beide Quadrate, kann eine binomische Formel passen. *Beispiel:* x² + 10x + 25 = (x + 5)² und x² − 25 = (x + 5) · (x − 5). *Lösungsschritt:* Schreibe auf, was a und was b ist. Prüfe dann, ob das mittlere Glied 2ab ist oder ganz fehlt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel. / x² + 24x + 144 _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x + 12)²**. Typische Fehler: (x + 144)² (binom-mittelglied), (x + 24)² (binom-mittelglied-halb), (x − 12)² (vorzeichen-vergessen), (x + 12) · (x − 12) (binom-formel-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel. / x² − 14x + 49 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x − 7)²**. Typische Fehler: (x + 7)² (vorzeichen-vergessen), (x + 7) · (x − 7) (binom-formel-verwechselt), (x − 49)² (binom-mittelglied), (x − 14)² (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel. / x² − 144 _(Tabelle: x | 13 | 14 | 10 / x² − 144 | 25 | 52 | −44 / x + 12 | 25 | 26 | 22 / x − 12 | 1 | 2 | −2)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x + 12) · (x − 12)**. Typische Fehler: (x − 12)² (binom-formel-verwechselt), (x + 12)² (binom-formel-verwechselt), (x + 144) · (x − 144) (binom-mittelglied).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / x² + ▢x + 144 = (x + ▢)² _(Bild: termfeld)_ Lösung: a = **24**, b = **12**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jeder Summe das passende Produkt zu. Lösung: x² + 12x + 36 → (x + 6)², x² − 12x + 36 → (x − 6)², x² − 36 → (x + 6) · (x − 6)
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei der Terme lassen sich mit einer binomischen Formel faktorisieren. / Wähle den Term, bei dem das nicht geht.
+  - ☐ x² + 8x + 16
+  - ☑ x² + 16
+  - ☐ x² − 16
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst das erste und das letzte Glied: Sind beide Quadrate? Das mittlere Glied entscheidet über die Formel. *Lösungsschritt:* Ziehe aus dem ersten und dem letzten Glied die Wurzel im Kopf: Das sind a und b. Vergleiche 2ab mit dem mittleren Glied.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: 25x² + 40x + 16 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(5x + 4)²**. Typische Fehler: (25x + 4)² (binom-vorzahl-quadrat), (5x + 16)² (binom-mittelglied), (5x + 4) · (5x − 4) (binom-formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: 4x² − 25 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(2x + 5) · (2x − 5)**. Typische Fehler: (2x − 5)² (binom-formel-verwechselt), (4x + 5) · (4x − 5) (binom-vorzahl-quadrat), (2x + 5)² (binom-formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: a² − 6ab + 9b² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(a − 3b)²**. Typische Fehler: (a + 3b)² (vorzeichen-vergessen), (a + 3b) · (a − 3b) (binom-formel-verwechselt), (a − 9b)² (binom-mittelglied).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: x² − 0,25 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x + 0,5) · (x − 0,5)**. Typische Fehler: (x − 0,5)² (binom-formel-verwechselt), (x + 0,5)² (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Prüfe erst das erste und das letzte Glied, dann das mittlere Glied. Faktorisiere: 9x² − 42x + 49. Gib das Ergebnis hier als Produkt ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(3x − 7)²**. Typische Fehler: (3x + 7)² (vorzeichen-vergessen), (3x + 7) · (3x − 7) (binom-formel-verwechselt), (9x − 7)² (binom-vorzahl-quadrat).
+- `06` AFB III · _Argumentieren_ · Noah rechnet: x² + 14x + 36 = (x + 6)². Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Das mittlere Glied müsste 12x sein, also passt keine binomische Formel.
+  - ☐ Stimmt nicht. Richtig ist (x + 6) · (x − 6).
+  - ☐ Stimmt nicht. Richtig ist (x + 7)².
+  - ☐ Stimmt. 36 ist das Quadrat von 6.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies jedes Glied als Quadrat oder als doppeltes Produkt. Auch Brüche, Produkte von Variablen und ganze Klammern können a oder b sein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: 1⁄4x² + 3x + 9 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(1⁄2x + 3)²**. Typische Fehler: (1⁄4x + 3)² (binom-vorzahl-quadrat), (1⁄2x + 3) · (1⁄2x − 3) (binom-formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: x²y² − 25 _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(xy + 5) · (xy − 5)**. Typische Fehler: (xy − 5)² (binom-formel-verwechselt), (x + 5) · (y − 5) (summen-teilprodukt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Faktorisiere mit der dritten binomischen Formel und fasse in den Klammern zusammen: (x + 1)² − 4. Gib das Ergebnis hier als Produkt ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x + 3) · (x − 1)**. Typische Fehler: (x − 1)² (binom-formel-verwechselt), (x + 3) · (x + 1) (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Terme an, die sich mit einer binomischen Formel faktorisieren lassen.
+  - ☐ x² + 6x − 9
+  - ☐ x² + 9
+  - ☑ x² + x + 1⁄4
+  - ☐ x² + 6x + 10
+  - ☑ 4x² − 12x + 9
+  - ☑ x² − 1
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere mit einer binomischen Formel: 9a² − 30ab + 25b² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(3a − 5b)²**. Typische Fehler: (3a + 5b)² (vorzeichen-vergessen), (3a + 5b) · (3a − 5b) (binom-formel-verwechselt), (9a − 25b)² (binom-vorzahl-quadrat).
+- `06` AFB III · _Argumentieren_ · Noah rechnet: x² − 14x − 49 = (x − 7)². Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist (x + 7) · (x − 7).
+  - ☐ Stimmt nicht. Richtig ist (x + 7)².
+  - ☐ Stimmt. Das mittlere Glied ist −2 · x · 7.
+  - ☑ Stimmt nicht. Das letzte Glied müsste +49 sein, also passt keine binomische Formel.
+
+## 8.1.4-P2: Ich kann erst ausklammern und dann faktorisieren und fehlende Glieder ergänzen.
+
+Grundlage, die F übt: Am Rechteckbild erst die gemeinsame Zahl herausziehen, mit Lücken
+
+Baut auf: 8.1.4-P1 (Ich kann eine Summe mit einer binomischen Formel als Produkt schreiben.), 8.1.1-A2 (Ich kann einen gemeinsamen Faktor ausklammern.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Quadrat sind zwei Felder gleich groß. Das Feld unten rechts ist Zahl mal Zahl. *Beispiel:* x² + 2x + 1 = (x + 1)². Die Felder sind x², x, x und 1. *Lösungsschritt:* Schau ins Bild: Rechne das Feld mit dem Fragezeichen aus. Es ist Höhe mal Breite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze das letzte Glied. / x² + 12x + ▢ = (x + 6)² _(Bild: termfeld)_ Lösung: a = **36**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze das mittlere Glied. / x² + ▢x + 81 = (x + 9)² _(Bild: termfeld)_ Lösung: a = **18**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 5 vor die Klammer. / 5x² + 20x + 20 = 5 · (x² + ▢x + ▢) _(Bild: termfeld)_ Lösung: a = **4**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe die Klammer als Quadrat. / 3 · (x² + 8x + 16) = 3 · (x + ▢)² _(Bild: termfeld)_ Lösung: a = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt. / 2x² + 8x + 8 _(Bild: termfeld)_
+  - ☐ 2 · (x + 4)²
+  - ☑ 2 · (x + 2)²
+  - ☐ (2x + 2)²
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. / x² − ▢ = (x + 8) · (x − 8) _(Tabelle: x | 9 | 10 / (x + 8) · (x − 8) | 17 | 36 / x² | 81 | 100)_ Lösung: a = **64**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammere zuerst eine gemeinsame Zahl aus. Faktorisiere danach die Klammer mit einer binomischen Formel. *Beispiel:* 2x² + 12x + 18 = 2 · (x² + 6x + 9) = 2 · (x + 3)². *Lösungsschritt:* Suche die größte Zahl, die in allen Gliedern steckt. Prüfe dann in der Klammer das erste und das letzte Glied.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere erst aus. / Faktorisiere dann die Klammer. / 2x² + 20x + 50 = 2 · (x² + ▢x + ▢) = 2 · (x + ▢)² _(Bild: termfeld)_ Lösung: a = **10**, b = **25**, c = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere erst aus. / Faktorisiere dann die Klammer. / 4x² − 16 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4 · (x + 2) · (x − 2)**. Typische Fehler: 4 · (x − 2)² (binom-formel-verwechselt), 4 · (x + 16) · (x − 16) (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / x² + 8x + ▢ = (x + ▢)² _(Bild: termfeld)_ Lösung: a = **16**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere erst aus. / Faktorisiere dann die Klammer. / 5x² + 30x + 45 _(Bild: termfeld)_ _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5 · (x + 3)²**. Typische Fehler: (5x + 3)² (binom-vorzahl-quadrat), 5 · (x + 9)² (binom-mittelglied), 5 · (x + 3) · (x − 3) (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / x² − ▢x + 36 = (x − ▢)² Lösung: a = **12**, b = **6**
+- `06` AFB III · _Argumentieren_ · Ole rechnet: 3x² + 24x + 48 = 3 · (x + 16)². / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 3 · (x + 4)².
+  - ☐ Stimmt nicht. / Richtig ist (3x + 4)².
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erst ausklammern, dann faktorisieren: Ein Produktterm ist erst fertig, wenn sich keine Klammer weiter zerlegen lässt. *Lösungsschritt:* Klammere den größten gemeinsamen Faktor aus. Prüfe dann die Klammer auf eine binomische Formel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere aus und faktorisiere: 4x² − 24x + 36 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4 · (x − 3)²**. Typische Fehler: 4 · (x + 3)² (vorzeichen-vergessen), 4 · (x + 3) · (x − 3) (binom-formel-verwechselt), (4x − 3)² (binom-vorzahl-quadrat).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere aus und faktorisiere: 3a² − 3b² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3 · (a + b) · (a − b)**. Typische Fehler: 3 · (a − b)² (binom-formel-verwechselt), (3a + b) · (3a − b) (binom-vorzahl-quadrat).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. Alle Zahlen sind positiv. / ▢x² + 20x + 4 = (▢x + 2)² Lösung: a = **25**, b = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / x² + 5x + ▢ = (x + ▢)² Lösung: a = **6,25**, b = **2,5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Klammere zuerst aus und faktorisiere dann. Schreibe beide Schritte auf: 3x² − 30x + 75. Gib das Ergebnis hier als Produkt ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3 · (x − 5)²**. Typische Fehler: 3 · (x + 5)² (vorzeichen-vergessen), 3 · (x + 5) · (x − 5) (binom-formel-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Summenterm 4x² − 16 soll vollständig faktorisiert werden. Wähle den passenden Produktterm.
+  - ☐ 4 · (x − 2)²
+  - ☐ 4 · (x² − 4)
+  - ☐ (4x + 8) · (x − 2)
+  - ☑ 4 · (x + 2) · (x − 2)
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammere zuerst alles aus, was in jedem Glied steckt, auch Variablen oder −1. Untersuche danach jede Klammer auf eine binomische Formel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Faktorisiere vollständig: x³ − 49x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x · (x + 7) · (x − 7)**. Typische Fehler: x · (x − 7)² (binom-formel-verwechselt), x · (x + 49) · (x − 49) (binom-mittelglied).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Faktorisiere vollständig: 2a²b − 32b _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2b · (a + 4) · (a − 4)**. Typische Fehler: 2b · (a − 4)² (binom-formel-verwechselt), 2 · (ab + 4) · (ab − 4) (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. Alle Zahlen sind positiv. / ▢x² − 24xy + 16y² = (▢x − ▢y)² Lösung: a = **9**, b = **3**, c = **4**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Faktorisiere in zwei Schritten: x² + 8x + 16 − 49. Schreibe erst die ersten drei Glieder als Quadrat. Gib das Ergebnis hier als Produkt ein. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(x + 11) · (x − 3)**. Typische Fehler: (x − 3)² (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere −1 aus und faktorisiere: −x² + 12x − 36 _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−(x − 6)²**. Typische Fehler: (x − 6)² (vorzeichen-vergessen), −(x + 6)² (vorzeichen-vergessen), −(x + 6) · (x − 6) (binom-formel-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Emre behauptet: „Die Differenz der Quadrate von zwei aufeinanderfolgenden natürlichen Zahlen ist immer ungerade.“ Wähle die Begründung, die für alle Zahlen gilt.
+  - ☐ 5² − 4² = 9 und 9 ist ungerade. Also stimmt es immer.
+  - ☑ (n + 1)² − n² = (n + 1 + n) · (n + 1 − n) = 2n + 1. Das ist für jedes n ungerade.
+  - ☐ (n + 1)² − n² = 1. Das ist ungerade.
+  - ☐ Die Behauptung stimmt nicht, denn 6² − 4² = 20 ist gerade.
+
+## 8.1.X2-T1: Ich kann mit den binomischen Formeln geschickt im Kopf rechnen.
+
+Grundlage, die F übt: Eine Quadratzahl wie 21² im Feldbild als 20 + 1 zerlegen und die vier Felder zusammenzählen
+
+Baut auf: 8.1.3-B2 (Ich kann die dritte binomische Formel anwenden und erkennen, welche Formel passt.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Zahl in eine Zehnerzahl und einen kleinen Rest. Das Quadrat hat dann vier Felder. *Beispiel:* 21² = (20 + 1)² = 400 + 40 + 1 = 441. *Lösungsschritt:* Schau ins Bild: Rechne die vier Felder aus. Zwei Felder sind gleich groß.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit der ersten binomischen Formel. / 32² = (30 + 2)² = 900 + ▢ + 4 = ▢ _(Bild: termfeld)_ Lösung: a = **120**, b = **1024**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zerlege die Zahl. / 44² = (▢ + 4)² _(Bild: termfeld)_ Lösung: a = **40**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit den vier Feldern. / Wähle den Wert von (20 + 3)². _(Bild: termfeld)_
+  - ☐ 469
+  - ☑ 529
+  - ☐ 409
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit der dritten binomischen Formel. / 39 · 41 = (40 − 1) · (40 + 1) = 1600 − ▢ = ▢ _(Tabelle: Aufgabe | 29 · 31 | 39 · 41 | 49 · 51 / Quadrat der Zehnerzahl | 900 | 1600 | 2500 / Ergebnis | 899 | 1599 | ?)_ Lösung: a = **1**, b = **1599**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne mit der zweiten binomischen Formel. / 47² = (50 − 3)² = 2500 − ▢ + 9 = ▢ _(Tabelle: erstes Glied | mittleres Glied | letztes Glied / 50 · 50 = 2500 | 2 · 50 · 3 = ? | 3 · 3 = 9)_ Lösung: a = **300**, b = **2209**
+- `06` AFB I · _Argumentieren_ · Elif rechnet: 41² = 1600 + 1 = 1601. / Beurteile die Rechnung. _(Bild: termfeld)_
+  - ☑ Stimmt nicht. / Es fehlen zwei Felder mit je 40.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Es fehlt ein Feld mit 40.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Zahl in eine runde Zahl und einen kleinen Rest. Rechne dann mit der passenden binomischen Formel. *Beispiel:* 21² = (20 + 1)² = 400 + 40 + 1 = 441. *Lösungsschritt:* Schreibe a und b auf. Berechne a², 2ab und b² einzeln und setze sie zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit der ersten binomischen Formel. / 92² = (90 + 2)² _(Bild: termfeld)_ Lösung: **8464**. Typische Fehler: 8104 (binom-mittelglied), 8284 (binom-mittelglied-halb).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit der zweiten binomischen Formel. / 27² = (30 − 3)² Lösung: **729**. Typische Fehler: 891 (binom-mittelglied), 711 (binom-vorzeichen), 819 (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne mit der dritten binomischen Formel. / 57 · 63 = (60 − 3) · (60 + 3) _(Tabelle: Aufgabe | 49 · 51 | 59 · 61 | 69 · 71 / Quadrat der Zehnerzahl | 2500 | 3600 | 4900 / Ergebnis | 2499 | 3599 | ?)_ Lösung: **3591**. Typische Fehler: 3609 (binom-vorzeichen), 3594 (quadrat-verdoppelt), 3249 (binom-formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zerlege geschickt. / 54² = (50 + ▢)² / 98² = (100 − ▢)² / 48 · 52 = (50 − ▢) · (50 + ▢) Lösung: a = **4**, b = **2**, c = **2**, d = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Platz hat die Seitenlänge 62 m. / Berechne den Flächeninhalt geschickt. _(Bild: termfeld)_ Lösung: **3844 m²**. Typische Fehler: 3604 (binom-mittelglied), 248 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Du rechnest 78 · 82 im Kopf. / Wähle die beste Zerlegung.
+  - ☐ (80 − 2)²
+  - ☑ (80 − 2) · (80 + 2)
+  - ☐ (70 + 8) · (80 + 2)
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Rechenvorteil entsteht, wenn a eine runde Zahl ist und b klein. Wähle danach die Formel. *Lösungsschritt:* Zerlege die Zahlen, bestimme a und b und setze in die passende Formel ein. Rechne die Glieder einzeln.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne geschickt mit einer binomischen Formel: 104² Lösung: **10816**. Typische Fehler: 10016 (binom-mittelglied), 10416 (binom-mittelglied-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne geschickt mit einer binomischen Formel: 97² Lösung: **9409**. Typische Fehler: 9991 (binom-mittelglied), 9391 (binom-vorzeichen), 9709 (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne geschickt mit einer binomischen Formel: 198 · 202 Lösung: **39996**. Typische Fehler: 40004 (binom-vorzeichen), 39204 (binom-formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne geschickt mit einer binomischen Formel: 66 · 74 Lösung: **4884**. Typische Fehler: 4916 (binom-vorzeichen), 4356 (binom-formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Nutze die dritte binomische Formel rückwärts. Ergänze. / 72² − 68² = (72 + 68) · (72 − 68) = ▢ · ▢ = ▢ Lösung: a = **140**, b = **4**, c = **560**
+- `06` AFB III · _Argumentieren_ · Sara rechnet: 28² = 30² − 2² = 896. Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 900 − 120 − 4 = 776.
+  - ☑ Stimmt nicht. Es fehlt das mittlere Glied: 28² = 900 − 120 + 4 = 784.
+  - ☐ Stimmt. Das ist die dritte binomische Formel.
+  - ☐ Stimmt nicht. Richtig ist 900 − 60 + 4 = 844.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche eine Zerlegung, bei der a² im Kopf geht. Auch eine Differenz von Quadraten lässt sich als Produkt schneller rechnen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne geschickt mit einer binomischen Formel: 998² Lösung: **996004**. Typische Fehler: 999996 (binom-mittelglied), 995996 (binom-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne geschickt, ohne die Quadrate einzeln auszurechnen: 63² − 37² Lösung: **2600**. Typische Fehler: 1300 (binom-mittelglied-halb), 676 (binom-formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zerlege so, dass die dritte binomische Formel passt. Ergänze. / 44 · 36 = (40 + ▢) · (40 − ▢) = ▢ Lösung: a = **4**, b = **4**, c = **1584**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Quadratzahl 30² = 900 ist bekannt. Bestimme damit 31², ohne neu zu multiplizieren. Lösung: **961**. Typische Fehler: 901 (binom-mittelglied), 931 (binom-mittelglied-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Grundstück hat die Seitenlänge 40 m. Es wird an einer Seite um 2 m verlängert und an der anderen um 2 m verkürzt. Berechne den neuen Flächeninhalt geschickt. Lösung: **1596 m²**. Typische Fehler: 1600 (umfang-flaeche-verwechselt), 1604 (binom-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Elif behauptet: „Jede ungerade Zahl ab 3 lässt sich als Differenz von zwei Quadratzahlen schreiben.“ Wähle die richtige Beurteilung.
+  - ☐ Stimmt nur, wenn die ungerade Zahl selbst eine Quadratzahl ist.
+  - ☐ Stimmt nicht. Die Zahl 7 ist keine Differenz von zwei Quadratzahlen.
+  - ☑ Stimmt. Denn (n + 1)² − n² = 2n + 1, und so entsteht jede ungerade Zahl ab 3.
+  - ☐ Stimmt, denn 9 − 4 = 5.
+
+## 8.1.5-K1: Ich kann Gleichungen mit Klammern und mit Produkten von Summen lösen.
+
+Grundlage, die F übt: An der Waage gleiche Päckchen aufteilen und die Klammer mit Lücken auflösen
+
+Baut auf: 8.1.1-A1 (Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.), 7.4.3-K1 (Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.), 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Auf der Waage liegen gleiche Päckchen. Jedes Päckchen hat ein x und ein Gewicht. *Beispiel:* 2 · (x + 3) = 14: Ohne Klammer ist das 2x + 6 = 14. Dann ist x = 4. *Lösungsschritt:* Zähle alle x und alle Gewichte auf der linken Seite. Nimm dann die Gewichte weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3 · (x + 3) = 18 / Schreibe ohne Klammer: 3x + ▢ = 18 / x = ▢ _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 3. Rechts: Gewicht 18.)_ Lösung: a = **9**, b = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3 · (x + 3) = 21 / Wähle die Zahl für x. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 3. Rechts: Gewicht 21.)_
+  - ☐ 7
+  - ☐ 6
+  - ☑ 4
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Waage ist im Gleichgewicht. / 3 · (x + 3) = 21 / Löse die Gleichung. _(Bild: Waage im Gleichgewicht. Links: 3 Päckchen mit je Säckchen x und Gewicht 3. Rechts: Gewicht 21.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: 7 (gl-seitenwert-statt-x), 18 (klammer-ignoriert), 6 (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 3) · (x + 6) = x² + 27 / Schreibe links ohne Klammer: x² + ▢x + 18 / Auf beiden Seiten fällt x² weg. / x = ▢ _(Bild: termfeld)_ Lösung: a = **9**, b = **1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 1) · (x + 4) = x² + 14 / Paul sagt: x = 3. / Prüfe mit der Tabelle. / Kreuze die passende Antwort an. _(Tabelle: x | 1 | 2 | 3 / (x + 1) · (x + 4) | 10 | 18 | 28 / x² + 14 | 15 | 18 | 23)_
+  - ☐ Ja. / Beide Seiten sind gleich.
+  - ☑ Nein. / Die Seiten sind verschieden.
+  - ☐ Ja. / Auf beiden Seiten steht x².
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 2) · (x + 4) = x² + 26 / Die Tabelle zeigt beide Seiten für einige Zahlen. / Wähle die Lösung. _(Tabelle: x | 2 | 3 | 4 / (x + 2) · (x + 4) | 24 | 35 | 48 / x² + 26 | 30 | 35 | 42)_
+  - ☐ 2
+  - ☑ 3
+  - ☐ 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus. Bringe dann alle x auf eine Seite und alle Zahlen auf die andere. *Beispiel:* 3 · (x + 2) = x + 12: 3x + 6 = x + 12 | − x, dann 2x + 6 = 12 | − 6, dann 2x = 6 | : 2, also x = 3. *Lösungsschritt:* Beim Ausmultiplizieren nimmst du jedes Glied in der Klammer mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 5 · (x + 5) = 2x + 34 / Löse die Gleichung durch Umformen. _(Umformungskette mit Auswahl der Umformung (− 2x, + 2x, − 25, + 25, : 3, · 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 3**.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 4) · (x + 7) = x² + 61 / Löse die Gleichung durch Umformen. _(Bild: termfeld)_ _(Umformungskette mit Auswahl der Umformung (− x², + x², − 28, + 28, : 11, · 11); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 3**.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 3) · (x − 1) = x² + 11 / Schreibe links ohne Klammer: x² + ▢x − ▢ / Löse dann die Gleichung. / x = ▢ Lösung: a = **2**, b = **3**, c = **7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 2) · (x + 6) = x² + 36 / Mia sagt: x = 3. / Mache die Probe. / Kreuze die passende Antwort an. _(Tabelle: x | 2 | 3 | 4 / (x + 2) · (x + 6) | 32 | 45 | 60 / x² + 36 | 40 | 45 | 52)_
+  - ☐ Nein. / Links steht eine Klammer und rechts nicht.
+  - ☑ Ja. / Beide Seiten sind gleich.
+  - ☐ Nein. / Die Seiten sind verschieden.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist x + 7 lang und x + 3 breit. / Sein Flächeninhalt ist um 41 größer als x². / Es gilt: (x + 3) · (x + 7) = x² + 41 / Löse die Gleichung. _(Bild: termfeld)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2**. Typische Fehler: 20 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Noah formt um: / (x + 2) · (x + 4) = x² + 26 / wird zu x² + 8 = x² + 26. / Beurteile die Umformung.
+  - ☑ Stimmt nicht. / Richtig ist x² + 6x + 8 = x² + 26.
+  - ☐ Stimmt nicht. / Richtig ist x² + 6x = x² + 26.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse alle Klammern auf und fasse zusammen. Mit der Äquivalenzumformung − x² fällt das Quadrat auf beiden Seiten weg. *Lösungsschritt:* Multipliziere erst jedes Glied mit jedem Glied und achte auf die Vorzeichen. Sortiere dann: x auf eine Seite, Zahlen auf die andere.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 5) · (x − 6) = x² − 36 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 6**. Typische Fehler: −6 (vorzeichen-vergessen), 66 (minus-mal-minus), −6⁄11 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (x − 4) · (x − 1) = (x + 4) · (x − 3) / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 8⁄3**. Typische Fehler: −8⁄3 (vorzeichen-vergessen), 4⁄3 (minus-mal-minus).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 5) · (x + 8) − x² = 105 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 5; Probe: beide Seiten 105**. Typische Fehler: −5 (vorzeichen-vergessen), 1,625 (summen-teilprodukt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (2x + 4) · (x − 1) = 2x² − 10 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −3**. Typische Fehler: 3 (vorzeichen-vergessen), −1 (vorzeichen-vergessen), −7 (minus-mal-minus).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse (x − 2) · (x + 5) = x · (x − 1). / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2,5**. Typische Fehler: −2,5 (vorzeichen-vergessen), 5 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Ben formt um: (x − 2) · (x − 3) = x² − 4 wird zu x² − 5x − 6 = x² − 4. Beurteile die Umformung.
+  - ☑ Stimmt nicht. Richtig ist x² − 5x + 6 = x² − 4.
+  - ☐ Stimmt nicht. Richtig ist x² + 6 = x² − 4.
+  - ☐ Stimmt nicht. Richtig ist x² + 5x + 6 = x² − 4.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse alle Klammern auf, auch wenn ein Minus davor steht. Prüfe am Ende, ob die Gleichung genau eine Lösung, keine Lösung oder jede Zahl als Lösung hat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1⁄2x + 5) · (2x − 2) = x² − 4 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 2⁄3**. Typische Fehler: −2⁄3 (vorzeichen-vergessen), −14⁄9 (minus-mal-minus).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 3) · (x − 2) − (x − 1) · (x + 4) = 2 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −2**. Typische Fehler: −6 (minusklammer-halb), 2 (vorzeichen-vergessen), 1 (minusklammer-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösung der Gleichung (x + 1) · (x + 2) = x² + 3x + 4.
+  - ☐ x = 2
+  - ☐ x = 0
+  - ☑ Keine Lösung
+  - ☐ Jede Zahl ist Lösung
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösung der Gleichung (x + 7) · (x − 7) + 49 = x · x.
+  - ☐ x = 0
+  - ☑ Jede Zahl ist Lösung
+  - ☐ x = 7
+  - ☐ Keine Lösung
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse (2x − 4) · (3x + 9) = 6x · (x − 1). / Schreibe jede Umformung auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: −3 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Bei drei der Gleichungen fällt x² beim Umformen weg. Wähle die Gleichung, bei der x² nicht wegfällt.
+  - ☐ (x − 5) · (x + 5) = x · (x + 5)
+  - ☐ (x + 5) · (x + 4) = x² + 5
+  - ☑ (x + 5) · (x + 4) = 2x² + 5
+  - ☐ (2x + 5) · (x − 4) = 2x · (x + 5)
+
+## 8.1.5-K2: Ich kann Gleichungen mit binomischen Formeln lösen und zu Zahlenrätseln und Figuren Gleichungen aufstellen.
+
+Grundlage, die F übt: Zu einem Zahlenrätsel die passende Gleichung auswählen und mit der Waage lösen
+
+Baut auf: 8.1.5-K1 (Ich kann Gleichungen mit Klammern und mit Produkten von Summen lösen.), 7.4.4-S1 (Ich kann zu Zahlenrätseln und Figuren Gleichungen aufstellen und lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer mit der binomischen Formel auf. Auf beiden Seiten fällt dann x² weg. *Beispiel:* (x + 1)² = x² + 5: Links steht x² + 2x + 1. Dann ist 2x + 1 = 5 und x = 2. *Lösungsschritt:* Schau ins Bild: Das Quadrat hat vier Felder. Schreibe die linke Seite ohne Klammer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 2)² = x² + 20 / Schreibe links ohne Klammer: x² + ▢x + 4 / Auf beiden Seiten fällt x² weg. / x = ▢ _(Bild: termfeld)_ Lösung: a = **4**, b = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 4)² = x² + 64 / Die Tabelle zeigt beide Seiten für einige Zahlen. / Wähle die Lösung. _(Tabelle: x | 5 | 6 | 7 / (x + 4)² | 81 | 100 | 121 / x² + 64 | 89 | 100 | 113)_
+  - ☐ 5
+  - ☑ 6
+  - ☐ 7
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat vier Felder. / (x + 4)² = x² + 24 / Löse die Gleichung. _(Bild: termfeld)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 1**. Typische Fehler: 2 (binom-mittelglied-halb), 8 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 1)² = x² + 7 / Mara sagt: x = 4. / Prüfe mit der Tabelle. / Kreuze die passende Antwort an. _(Tabelle: x | 2 | 3 | 4 / (x + 1)² | 9 | 16 | 25 / x² + 7 | 11 | 16 | 23)_
+  - ☐ Ja. / Auf beiden Seiten steht x².
+  - ☐ Ja. / Beide Seiten sind gleich.
+  - ☑ Nein. / Die Seiten sind verschieden.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ich denke mir eine Zahl x. / Ich addiere 3. / Das Ergebnis nehme ich mal 2. / Ich erhalte 12. / Wähle die passende Gleichung. _(Bild: Waage im Gleichgewicht. Links: 2 Päckchen mit je Säckchen x und Gewicht 3. Rechts: Gewicht 12.)_
+  - ☐ x + 3 = 12
+  - ☐ 2x + 3 = 12
+  - ☑ 2 · (x + 3) = 12
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seitenlänge x + 1. / Sein Flächeninhalt ist um 9 größer als x². / Es gilt: (x + 1)² = x² + 9 / Wähle die Zahl für x. _(Bild: termfeld)_
+  - ☐ 5
+  - ☑ 4
+  - ☐ 8
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer mit der binomischen Formel auf. Ziehe dann x² auf beiden Seiten ab. *Beispiel:* (x + 3)² = x² + 21: x² + 6x + 9 = x² + 21 | − x², dann 6x + 9 = 21 | − 9, dann 6x = 12 | : 6, also x = 2. *Lösungsschritt:* Schreibe erst a², 2ab und b² auf. Forme dann um wie gewohnt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 1)² = x² + 13 / Löse die Gleichung durch Umformen. _(Bild: termfeld)_ _(Umformungskette mit Auswahl der Umformung (− x², + x², − 1, + 1, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 6**. Typische Fehler: 12 (binom-mittelglied-halb).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · (x − 3)² = x² + 3 / Löse die Gleichung durch Umformen. _(Umformungskette mit Auswahl der Umformung (− x², + x², − 9, + 9, : (−6), : 6); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 1**. Typische Fehler: −1 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 1)² − x² = 3 / Schreibe links ohne Klammer: x² + ▢x + ▢ − x² / Fasse zusammen und löse. / x = ▢ _(Bild: termfeld)_ Lösung: a = **2**, b = **1**, c = **1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ich denke mir eine Zahl x. / Ich addiere 2. / Die Summe nehme ich mit sich selbst mal. / Ich erhalte 16 mehr als x². / Wähle die passende Gleichung.
+  - ☐ x + 2² = x² + 16
+  - ☐ x² + 4 = x² + 16
+  - ☑ (x + 2)² = x² + 16
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge x. / Jede Seite wird um 1 länger. / Der Flächeninhalt wächst dabei um 9. / Es gilt: (x + 1)² = x² + 9 / Löse die Gleichung. _(Bild: termfeld)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: 8 (binom-mittelglied-halb).
+- `06` AFB III · _Argumentieren_ · Lina formt um: / (x + 3)² = x² + 27 / wird zu x² + 9 = x² + 27. / Beurteile die Umformung.
+  - ☑ Stimmt nicht. / Richtig ist x² + 6x + 9 = x² + 27.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist x² + 3x + 9 = x² + 27.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse jede Klammer mit der passenden binomischen Formel auf. Ein Minus vor einer Klammer kehrt jedes Vorzeichen in der Klammer um. *Lösungsschritt:* Schreibe die aufgelösten Klammern erst vollständig hin. Subtrahiere dann x² auf beiden Seiten und löse die lineare Gleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x − 2)² = x² + 6 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −0,5**. Typische Fehler: 0,5 (vorzeichen-vergessen), −2,5 (binom-vorzeichen), −1,5 (binom-mittelglied).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 2)² = (x − 4)² / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 1**. Typische Fehler: −1 (vorzeichen-vergessen), −3 (vorzeichen-vergessen), −5⁄3 (binom-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 1) · (x − 1) = (x − 2)² / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = 1,25; Probe: beide Seiten 0,5625**. Typische Fehler: 0,75 (binom-vorzeichen), −1,25 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (2x + 2)² = 4x² − 4 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −1**. Typische Fehler: −2 (binom-mittelglied-halb), 1 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Quadrat einer Zahl ist um 80 kleiner als das Quadrat der um 4 größeren Zahl. / Stelle eine Gleichung auf und löse sie. _(Gleichung aufstellen: ▢ = x² + 80; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahl ist 80. / Die Zahl ist 12. / Die Zahl ist 8.))_ Lösung: **(x + 4)² = x² + 80; x = 8; Die Zahl ist 8.**. Typische Fehler: 16 (binom-mittelglied-halb), 10 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Quadrat hat die Seitenlänge x cm. Ein Rechteck ist 6 cm länger und 3 cm schmaler als das Quadrat und hat denselben Flächeninhalt. / Stelle eine Gleichung auf und löse sie. / Gib hier nur x ein. _(Bild: Figur mit 4 Ecken, Seiten: x + 6, x − 3, x + 6, x − 3)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 6**. Typische Fehler: 2 (vorzeichen-vergessen), −6 (vorzeichen-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Übersetze den Text Schritt für Schritt in Terme und löse alle Klammern mit den binomischen Formeln auf. Prüfe die Lösung am Text, nicht nur an der Gleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 1)² − (x − 1)² = −11 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −2,75**. Typische Fehler: 2,75 (vorzeichen-vergessen), −3,25 (binom-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (1⁄2x + 2)² = 1⁄4x² + 10 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 3**. Typische Fehler: 6 (binom-mittelglied-halb), −3 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Quadrate von zwei aufeinanderfolgenden natürlichen Zahlen unterscheiden sich um 43. / Stelle eine Gleichung auf und löse sie. _(x steht für (Auswahl: den Unterschied der Quadrate / die größere der beiden Zahlen / die kleinere der beiden Zahlen); Gleichung aufstellen: ▢ = 43; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahlen sind 22 und 23. / Die Zahlen sind 43 und 44. / Die Zahlen sind 21 und 22.))_ Lösung: **x steht für die kleinere der beiden Zahlen; (x + 1)² − x² = 43; x = 21; Die Zahlen sind 21 und 22.**. Typische Fehler: 22 (vorzeichen-vergessen), 42 (binom-mittelglied-halb).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösung der Gleichung (x + 5)² = x² + 10x + 25.
+  - ☑ Jede Zahl ist Lösung
+  - ☐ Keine Lösung
+  - ☐ x = 0
+  - ☐ x = 5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Verkürzt man eine Seite eines Quadrats um 3 cm und verlängert die andere um 5 cm, entsteht ein Rechteck. Sein Flächeninhalt ist um 7 cm² größer als der des Quadrats. / Stelle eine Gleichung auf und löse sie. / Gib hier nur die Seitenlänge x des Quadrats in cm ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 11**. Typische Fehler: −4 (minus-mal-minus), 2,75 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom formt um: (x − 6)² = x² − 24 wird zu x² − 12x − 36 = x² − 24. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist x² + 12x + 36 = x² − 24.
+  - ☐ Stimmt nicht. Richtig ist x² − 36 = x² − 24.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist x² − 12x + 36 = x² − 24.
+
+## 8.1.X3-U1: Ich kann Ungleichungen lösen und die Lösungen an der Zahlengeraden zeigen.
+
+Grundlage, die F übt: An der Zahlengeraden ablesen, welche Zahlen kleiner oder größer als eine Grenze sind
+
+Baut auf: 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.), 7.1.2-V1 (Ich kann rationale Zahlen vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ungleichung hat viele Lösungen. An der Zahlengeraden sind alle Lösungen markiert. *Beispiel:* x < 4 heißt: alle Zahlen links von 4. Die 4 gehört nicht dazu. *Lösungsschritt:* Schau ins Bild: Liegt die Markierung links oder rechts von der Zahl? Ist der Punkt leer oder voll?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+  - ☐ x < 7
+  - ☐ x ≥ 7
+  - ☑ x > 7
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Kreuze alle Lösungen an. _(Bild: ungleichungsbild)_
+  - ☐ 15
+  - ☑ 8
+  - ☐ 11
+  - ☑ 10
+  - ☐ 12
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · x + 4 < 11 / Lies die Grenze aus der Tabelle ab. / Lösung: x < ▢ _(Tabelle: x | 5 | 6 | 7 | 8 | 9 / x + 4 | 9 | 10 | 11 | 12 | 13)_ Lösung: a = **7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 5x < 25 / Löse die Ungleichung mit der Tabelle. _(Tabelle: x | 3 | 4 | 5 | 6 | 7 / 5x | 15 | 20 | 25 | 30 | 35)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x < 5**. Typische Fehler: 20 (gl-teilen-statt), 25 (gl-seitenwert-statt-x).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Paket wiegt x Kilogramm. / Es ist leichter als 5 Kilogramm. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+  - ☑ x < 5
+  - ☐ x > 5
+  - ☐ x ≤ 5
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf den Punkt bei 5. / Wähle die passende Aussage. _(Bild: ungleichungsbild)_
+  - ☐ Die Zahl 5 ist eine Lösung.
+  - ☑ Die Zahl 5 ist keine Lösung.
+  - ☐ Nur die Zahl 5 ist eine Lösung.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ungleichung löst du wie eine Gleichung: Rechne auf beiden Seiten dasselbe. Das Zeichen bleibt dabei stehen. *Beispiel:* 2x + 3 < 11 | − 3, dann 2x < 8 | : 2, also x < 4. *Lösungsschritt:* Bringe erst die Zahl ohne x auf die andere Seite. Teile dann durch die Zahl vor x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · x + 4 ≥ −1 / Löse die Ungleichung. _(Tabelle: x | −7 | −6 | −5 | −4 | −3 / x + 4 | −3 | −2 | −1 | 0 | 1)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ −5**. Typische Fehler: 3 (gl-gegenoperation), −1 (gl-seitenwert-statt-x).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 5x ≥ 25 / Löse die Ungleichung. _(Tabelle: x | 3 | 4 | 5 | 6 | 7 / 5x | 15 | 20 | 25 | 30 | 35)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ 5**. Typische Fehler: 20 (gl-teilen-statt), 125 (gl-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 2x + 3 < 15 / Löse die Ungleichung. / Wähle die Lösung.
+  - ☐ x ≤ 6
+  - ☐ x > 6
+  - ☑ x < 6
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+  - ☐ x < −2
+  - ☐ x ≥ −2
+  - ☑ x > −2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Emre hat 30 €. / Er spart jede Woche 8 €. / Er braucht mindestens 54 €. / Für die Zahl x der Wochen gilt: 8x + 30 ≥ 54 / Löse die Ungleichung. _(Bild: ungleichungsbild)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ 3**. Typische Fehler: 24 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · 3x + 4 ≤ 10 / Kreuze alle passenden Zahlen an.
+  - ☐ 4
+  - ☐ 3
+  - ☑ −1
+  - ☑ 2
+  - ☑ 1
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multiplizierst du eine Ungleichung mit einer negativen Zahl oder teilst durch sie, musst du das Zeichen umdrehen. *Lösungsschritt:* Forme um wie bei einer Gleichung. Prüfe bei jedem Malnehmen und Teilen: Ist die Zahl negativ? Dann dreht sich das Zeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · −5x ≤ 5 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ −1**. Typische Fehler: 1 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 12 − 5x ≤ 17 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ −1**. Typische Fehler: 1 (vorzeichen-vergessen), 5,8 (gl-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 2 · (x − 5) > x − 10 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x > 0**. Typische Fehler: −5 (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Ungleichung −4x + 1,5 ≤ 19,5 und wähle die Lösung.
+  - ☐ x > −4,5
+  - ☐ x ≥ 4,5
+  - ☐ x ≤ −4,5
+  - ☑ x ≥ −4,5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Aufzug trägt höchstens 740 kg. Eine Person mit 60 kg lädt x Kisten mit je 40 kg ein. Es gilt: 40x + 60 ≤ 740 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≤ 17**. Typische Fehler: 18,5 (sach-schritt-vergessen), 20 (gl-gegenoperation).
+- `06` AFB III · _Argumentieren_ · Sara löst −5x > 10 und erhält x > −2. Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist x > 2.
+  - ☐ Stimmt nicht. Richtig ist x < 2.
+  - ☑ Stimmt nicht. Beim Teilen durch −5 dreht sich das Zeichen um: x < −2.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Behalte bei jeder Umformung das Zeichen im Blick: Es dreht sich genau dann um, wenn du mit einer negativen Zahl multiplizierst oder durch sie teilst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · −1⁄2x + 4 > 0 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x < 8**. Typische Fehler: −8 (vorzeichen-vergessen), 4 (gl-gegenoperation), 2 (gl-gegenoperation).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 3)² > x² + 8 / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x > −1⁄6**. Typische Fehler: 4⁄3 (binom-mittelglied), −1⁄3 (binom-mittelglied-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 3 · (x − 3) < 5 · (x + 1) / Löse die Ungleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x > −7**. Typische Fehler: 7 (vorzeichen-vergessen), 2 (minus-mal-minus).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Zahlen an, die die Ungleichung −4x + 5 > 9 erfüllen.
+  - ☑ −3
+  - ☐ −1
+  - ☐ −0,5
+  - ☐ 2
+  - ☑ −1,5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Tarif A kostet 12 € Grundgebühr und 0,10 € je Minute. Tarif B kostet 0,20 € je Minute ohne Grundgebühr. Tarif A ist günstiger, wenn gilt: 12 + 0,1x < 0,2x / Löse die Ungleichung für die Zahl x der Minuten. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x > 120**. Typische Fehler: 40 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wähle die Begründung dafür, dass sich das Zeichen beim Multiplizieren mit einer negativen Zahl umdreht.
+  - ☐ Das ist eine Festlegung ohne Grund, ähnlich wie Punkt vor Strich.
+  - ☐ Das Zeichen dreht sich bei jeder Umformung um, bei der eine negative Zahl vorkommt, also auch beim Subtrahieren.
+  - ☐ Minus mal Minus ergibt Plus, deshalb wird aus < das Zeichen >.
+  - ☑ Es gilt 2 < 5, aber −2 > −5. Beim Multiplizieren mit −1 wird jede Zahl am Nullpunkt gespiegelt, und die Reihenfolge kehrt sich um.
+
+## 8.1.6-Q1: Ich kann angeben, welche Zahlen für x nicht erlaubt sind, und Bruchgleichungen mit einem Nenner lösen.
+
+Grundlage, die F übt: In einer Tabelle zu 12 geteilt durch x die Werte ablesen und sehen, dass x nicht 0 sein darf
+
+Baut auf: 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.), 7.1.7-D2 (Ich kann rationale Zahlen dividieren und fehlende Zahlen in Mal- und Geteilt-Aufgaben finden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruchstrich bedeutet geteilt. Suche die Zahl, durch die du teilen musst. *Beispiel:* {12⁄x} = 3: Rechne 12 : 3 = 4. Also ist x = 4. Denn 12 : 4 = 3. *Lösungsschritt:* Schau in die Tabelle: Suche in der unteren Zeile den Wert der rechten Seite. Darüber steht x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt Werte von {30⁄x}. / Für x = 6 ist {30⁄x} = ▢. / Ergänze die Zahl. _(Tabelle: x | 1 | 2 | 3 | 6 / {30⁄x} | 30 | 15 | 10 | 5)_ Lösung: a = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · {18⁄x} = 3 / Eine Zahl darf x nicht sein. / Wähle diese Zahl. _(Tabelle: x | 0 | 1 | 2 | 6 / {18⁄x} | geht nicht | 18 | 9 | 3)_
+  - ☐ 1
+  - ☐ 6
+  - ☑ 0
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · {10⁄x} = 2 / Wähle die Lösung. _(Tabelle: x | 1 | 2 | 5 | 10 / {10⁄x} | 10 | 5 | 2 | 1)_
+  - ☐ x = 2
+  - ☑ x = 5
+  - ☐ x = 20
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · {30⁄x} = 5 / Löse die Gleichung. _(Tabelle: x | 1 | 2 | 3 | 6 / {30⁄x} | 30 | 15 | 10 | 5)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 6**. Typische Fehler: 150 (bruchgl-mal-statt-geteilt), 5 (gl-seitenwert-statt-x), 25 (gl-gegenoperation).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · {30⁄x} = 6 / Nimm beide Seiten mal x: 30 = ▢ · x / Teile dann. / x = ▢ / Ergänze die Lücken. _(Tabelle: x | 1 | 2 | 3 | 5 / {30⁄x} | 30 | 15 | 10 | 6)_ Lösung: a = **6**, b = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · {12⁄x} = 4 / Prüfe die Zahl x = 3. / Kreuze die passende Antwort an. _(Tabelle: x | 1 | 2 | 3 | 4 / {12⁄x} | 12 | 6 | 4 | 3)_
+  - ☐ Nein. / Die Seiten sind verschieden.
+  - ☑ Ja. / Beide Seiten sind gleich.
+  - ☐ Nein. x muss so groß sein wie die rechte Seite.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nenner darf nicht 0 sein. Schreibe diese Zahl zuerst auf. Nimm dann beide Seiten mal den Nenner. *Beispiel:* {10⁄x+1} = 5: x darf nicht −1 sein. Mal (x + 1) ergibt 10 = 5 · (x + 1). Dann ist x = 1. *Lösungsschritt:* Setze den Nenner gleich 0: Diese Zahl ist nicht erlaubt. Löse dann die Gleichung ohne Bruch.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {4⁄x−2} = 4 / Eine Zahl darf x nicht sein. / Kreuze die passende Aussage an. _(Tabelle: x | 1 | 2 | 3 | 4 / {4⁄x−2} | −4 | geht nicht | 4 | 2)_
+  - ☐ x darf nicht −2 sein.
+  - ☑ x darf nicht 2 sein.
+  - ☐ x darf nicht 0 sein.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · {36⁄x} = −6 / Löse die Gleichung. _(Tabelle: x | −6 | −1 | 0 | 1 | 6 / {36⁄x} | −6 | −36 | geht nicht | 36 | 6)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **Nicht erlaubt: x = 0; x = −6**. Typische Fehler: 6 (vorzeichen-vergessen), −216 (bruchgl-mal-statt-geteilt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · {4⁄x−5} = 4 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **Nicht erlaubt: x = 5; x = 6**. Typische Fehler: 1 (sach-schritt-vergessen), −4 (vorzeichen-vergessen), −6 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · {6⁄x−5} = 2 / Nimm beide Seiten mal (x − 5): 6 = 2 · (x − 5) / Schreibe ohne Klammer: 6 = 2x − ▢ / x = ▢ Lösung: a = **10**, b = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Sara verteilt 56 Karten gleich auf x Stapel. / Auf jedem Stapel liegen 7 Karten. / Es gilt: {56⁄x} = 7 / Löse die Gleichung. _(Tabelle: Stapel x | 1 | 2 | 4 | 8 / Karten je Stapel | 56 | 28 | 14 | 7)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Es sind 8 Stapel. / Es sind 56 Stapel. / Es sind 7 Stapel.))_ Lösung: **x = 8; Es sind 8 Stapel.**. Typische Fehler: 392 (bruchgl-mal-statt-geteilt), 49 (gl-gegenoperation).
+- `06` AFB III · _Argumentieren_ · Emre löst {16⁄x} = 4 und erhält x = 64. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. / Richtig ist x = 12.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist x = 4, denn 16 : 4 = 4.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Definitionsmenge: Für welche Zahl wird der Nenner 0? Multipliziere dann beide Seiten mit dem Nenner. *Lösungsschritt:* Schreibe nach dem Multiplizieren eine Klammer um den Nenner. Löse die Klammer auf und löse dann wie gewohnt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {7⁄x−1} = 2 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {1}; x = 4,5**. Typische Fehler: 2,5 (vorzeichen-vergessen), 3,5 (sach-schritt-vergessen), 15 (bruchgl-mal-statt-geteilt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · {3⁄x} + 1 = 5 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {0}; x = 0,75**. Typische Fehler: 0,6 (bruchgl-nicht-alle-glieder), 0,5 (gl-gegenoperation), 12 (bruchgl-mal-statt-geteilt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · {2⁄5x} = 4 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 0,1**. Typische Fehler: 2,5 (bruchgl-mal-statt-geteilt), 0,5 (sach-schritt-vergessen), 10 (verhaeltnis-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Definitionsmenge der Gleichung {8⁄2x−6} = 5.
+  - ☐ D = ℚ \ {0}
+  - ☑ D = ℚ \ {3}
+  - ☐ D = ℚ \ {−3}
+  - ☐ D = ℚ \ {6}
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse {4x+5⁄x} = 5. / Gib zuerst die Definitionsmenge an und mache am Ende die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5**. Typische Fehler: 5⁄9 (vorzeichen-vergessen), −5 (vorzeichen-vergessen), 0,2 (verhaeltnis-vertauscht).
+- `06` AFB III · _Argumentieren_ · Jonas behauptet: Die Gleichung {9⁄x−1} = 0 hat die Lösung x = 1. Beurteile die Behauptung.
+  - ☐ Stimmt. Für x = 1 steht im Nenner 0.
+  - ☐ Stimmt nicht. Die Lösung ist x = 0.
+  - ☐ Stimmt nicht. Die Lösung ist x = 10.
+  - ☑ Stimmt nicht. Für x = 1 ist der Nenner 0. Der Bruch wird nie 0, weil der Zähler 9 ist. Es gibt keine Lösung.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Notiere die Definitionsmenge, bevor du rechnest. Multipliziere jedes Glied beider Seiten mit dem Nenner und vergleiche die Lösung am Ende mit der Definitionsmenge.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {2⁄x−2} + 1 = −3 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {2}; x = 1,5**. Typische Fehler: −2,5 (vorzeichen-vergessen), 4⁄3 (bruchgl-nicht-alle-glieder), −0,5 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · {5x+1⁄2x+5} = 3 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −14**. Typische Fehler: 14 (vorzeichen-vergessen), 0,4 (bruchgl-nicht-alle-glieder), −16 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für 360 km braucht ein Zug bei gleichbleibender Geschwindigkeit 4,5 Stunden. Seine Geschwindigkeit ist x Kilometer pro Stunde. / Es gilt: {360⁄x} = 4,5 / Bestimme x. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Der Zug fährt 360 Kilometer pro Stunde. / Der Zug fährt 4,5 Kilometer pro Stunde. / Der Zug fährt 80 Kilometer pro Stunde.))_ Lösung: **x = 80; Der Zug fährt 80 Kilometer pro Stunde.**. Typische Fehler: 1620 (bruchgl-mal-statt-geteilt), 355,5 (gl-gegenoperation).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung {x⁄x−4} − 2 = {7⁄x−4} und wähle die passende Aussage.
+  - ☑ x = 1
+  - ☐ x = −1
+  - ☐ Keine Lösung: x = 4 ist nur eine Scheinlösung.
+  - ☐ x = 9
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse {2⁄x+3} − 2 = {3⁄x+3}. / Gib die Definitionsmenge an und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −3,5**. Typische Fehler: 2,5 (vorzeichen-vergessen), 1 (bruchgl-nicht-alle-glieder), −0,5 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gleichung {a⁄x−1} = 5 hat die Lösung x = 5. Bestimme die Zahl a. Lösung: **20**. Typische Fehler: 25 (klammer-ignoriert), 30 (vorzeichen-vergessen), 4 (sach-schritt-vergessen).
+
+## 8.1.6-Q2: Ich kann Bruchgleichungen mit dem Hauptnenner lösen, auch mit einer Summe im Nenner.
+
+Grundlage, die F übt: Eine Bruchgleichung mit vorgegebenem Hauptnenner Schritt für Schritt mit Lücken lösen
+
+Baut auf: 8.1.6-Q1 (Ich kann angeben, welche Zahlen für x nicht erlaubt sind, und Bruchgleichungen mit einem Nenner lösen.), 6.2.2-U1 (Ich kann ungleichnamige Brüche addieren und subtrahieren, wenn ein Nenner ein Vielfaches des anderen ist.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Haben beide Brüche den Nenner x, nimm beide Seiten mal x. Dann sind die Brüche weg. *Beispiel:* {6⁄x} + {4⁄x} = 5: Mal x ergibt 6 + 4 = 5x. Also ist x = 2. *Lösungsschritt:* Zähle erst die beiden Zähler zusammen. Teile dann durch die Zahl auf der rechten Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {5⁄x} + {5⁄x} = 2 / Nimm beide Seiten mal x: ▢ = 2 · x / x = ▢ / Ergänze die Lücken. _(Tabelle: x | 1 | 2 | 5 | 10 / {5⁄x} + {5⁄x} | 10 | 5 | 2 | 1)_ Lösung: a = **10**, b = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · {4⁄x} + {4⁄x} = 4 / Wähle die Lösung. _(Tabelle: x | 1 | 2 | 4 | 8 / {4⁄x} + {4⁄x} | 8 | 4 | 2 | 1)_
+  - ☐ x = 32
+  - ☐ x = 8
+  - ☑ x = 2
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · {18⁄x} + {6⁄x} = 4 / Löse die Gleichung. _(Tabelle: x | 1 | 2 | 3 | 6 / {18⁄x} + {6⁄x} | 24 | 12 | 8 | 4)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 6**. Typische Fehler: 24 (sach-schritt-vergessen), 96 (bruchgl-mal-statt-geteilt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · {x⁄2} + {x⁄6} = 12 / Der Hauptnenner ist 6. / Nimm beide Seiten mal 6: ▢x + ▢x = 72 / x = ▢ / Ergänze die Lücken. _(Tabelle: x | 6 | 12 | 18 | 24 / {x⁄2} + {x⁄6} | 4 | 8 | 12 | 16)_ Lösung: a = **3**, b = **1**, c = **18**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · {x⁄2} + {x⁄6} = 4 / Löse die Gleichung. _(Tabelle: x | 6 | 12 | 18 | 24 / {x⁄2} + {x⁄6} | 4 | 8 | 12 | 16)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 6**. Typische Fehler: 24 (sach-schritt-vergessen), 4 (gl-seitenwert-statt-x).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · {x⁄2} + {x⁄6} = 12 / Wähle den Hauptnenner. _(Tabelle: x | 6 | 12 | 18 | 24 / {x⁄2} + {x⁄6} | 4 | 8 | 12 | 16)_
+  - ☑ 6
+  - ☐ 8
+  - ☐ 12
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Hauptnenner. Nimm jedes Glied auf beiden Seiten mal den Hauptnenner, auch Zahlen ohne Bruch. *Beispiel:* {x⁄2} + 1 = {x⁄3}: Mal 6 ergibt 3x + 6 = 2x. Also ist x = −6. *Lösungsschritt:* Schreibe den Hauptnenner neben die Gleichung. Kürze dann in jedem Bruch den Nenner weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {30⁄x} − {20⁄x} = 2 / Löse die Gleichung. _(Tabelle: x | −5 | 0 | 5 / {30⁄x} − {20⁄x} | −2 | geht nicht | 2)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **Nicht erlaubt: x = 0; x = 5**. Typische Fehler: −5 (vorzeichen-vergessen), 25 (vorzeichen-vergessen), 10 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · {x⁄3} − {x⁄6} = −2 / Löse die Gleichung. _(Tabelle: x | −12 | −6 | 6 | 12 / {x⁄3} − {x⁄6} | −2 | −1 | 1 | 2)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **6; x = −12**. Typische Fehler: 12 (vorzeichen-vergessen), −4 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · {x+5⁄2} = {x⁄4} + 2 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **4; x = −2**. Typische Fehler: −8 (bruchgl-nicht-alle-glieder), 3 (verteilung-halb), 2 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · {4⁄x} = {5⁄x+2} / Nimm beide Seiten mal x · (x + 2): 4 · (x + 2) = 5x / Schreibe ohne Klammer: 4x + ▢ = 5x / x = ▢ Lösung: a = **8**, b = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Hälfte und ein Sechstel einer Zahl x sind zusammen 12. / Es gilt: {x⁄2} + {x⁄6} = 12 / Löse die Gleichung. _(Tabelle: x | 6 | 12 | 18 | 24 / {x⁄2} | 3 | 6 | 9 | 12 / {x⁄6} | 1 | 2 | 3 | 4)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Zahl ist 12. / Die Zahl ist 72. / Die Zahl ist 18.))_ Lösung: **x = 18; Die Zahl ist 18.**. Typische Fehler: 72 (sach-schritt-vergessen), 24 (bruchgl-hauptnenner).
+- `06` AFB III · _Argumentieren_ · Tom nimmt beide Seiten mal 6: / {x⁄2} + 5 = {x⁄3} / wird zu 3x + 5 = 2x. / Beurteile die Umformung.
+  - ☑ Stimmt nicht. / Richtig ist 3x + 30 = 2x.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 3x + 5 = 2x + 6.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme die Definitionsmenge und den Hauptnenner. Multipliziere jedes Glied mit dem Hauptnenner und kürze. *Lösungsschritt:* Der Hauptnenner enthält jeden Nenner als Faktor. Nach dem Kürzen bleibt bei jedem Bruch der Zähler mal der Rest des Hauptnenners.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {6⁄x} + {3⁄2x} = 5 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {0}; Hauptnenner: 2x; x = 1,5**. Typische Fehler: 0,9 (bruchgl-nicht-alle-glieder), 3 (bruchgl-nicht-alle-glieder), 1,8 (bruchgl-hauptnenner).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · {3⁄x} = {4⁄x+2} / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {−2; 0}; x = 6**. Typische Fehler: −6 (vorzeichen-vergessen), 2 (verteilung-halb), 6⁄7 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · {x+4⁄2} − {x−3⁄3} = 1 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −12**. Typische Fehler: 0 (minusklammer-halb), −17 (bruchgl-nicht-alle-glieder), −1 (verteilung-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · {1⁄2x} + {2⁄3x} = 4 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **Hauptnenner: 6x; x = 7⁄24**. Typische Fehler: 0,125 (bruchgl-nicht-alle-glieder), 0,15 (bruchgl-hauptnenner), 1,75 (bruchgl-nicht-alle-glieder).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse {4⁄x+4} = {3⁄x−2}. / Gib die Definitionsmenge und den Hauptnenner an. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 20**. Typische Fehler: −20 (vorzeichen-vergessen), −4 (minus-mal-minus), 6 (verteilung-halb).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Pumpe füllt ein Becken allein in 10 Stunden, eine zweite Pumpe allein in 15 Stunden. Zusammen brauchen beide x Stunden. / Es gilt: {1⁄10} + {1⁄15} = {1⁄x} / Bestimme x. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Zusammen brauchen die Pumpen 6 Stunden. / Zusammen brauchen die Pumpen 25 Stunden. / Zusammen brauchen die Pumpen 12,5 Stunden.))_ Lösung: **x = 6; Zusammen brauchen die Pumpen 6 Stunden.**. Typische Fehler: 25 (bruchgl-hauptnenner), 5 (gl-gegenoperation).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Nenner in Faktoren, auch mit den binomischen Formeln. Der Hauptnenner enthält jeden Faktor einmal. Vergleiche die Lösung am Ende mit der Definitionsmenge: Eine Scheinlösung zählt nicht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · {1⁄x−2} + {2⁄x} = 0 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **D = ℚ \ {0; 2}; Hauptnenner: x · (x − 2); x = 4⁄3**. Typische Fehler: −4⁄3 (vorzeichen-vergessen), 2⁄3 (verteilung-halb), −4 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · {3⁄2x} + {1⁄3x} = {1⁄2} / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **Hauptnenner: 12x; x = 11⁄3**. Typische Fehler: 4⁄3 (bruchgl-nicht-alle-glieder), 11⁄12 (verhaeltnis-vertauscht), 1,6 (bruchgl-hauptnenner).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung {1⁄x−3} + {2⁄x+3} = {6⁄x²−9} und wähle die passende Aussage.
+  - ☑ Keine Lösung: x = 3 ist nur eine Scheinlösung.
+  - ☐ x = −3
+  - ☐ x = 2
+  - ☐ x = 3
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Addiert man zum Kehrwert einer Zahl x den Kehrwert der doppelten Zahl, so erhält man 3⁄8. / Stelle eine Gleichung auf und löse sie. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 4**. Typische Fehler: 16⁄3 (bruchgl-nicht-alle-glieder), 0,25 (verhaeltnis-vertauscht), 16⁄9 (bruchgl-hauptnenner).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse {6⁄x−3} + {1⁄x+3} = {7⁄x²−9}. / Zerlege zuerst den Nenner auf der rechten Seite in Faktoren. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = −8⁄7**. Typische Fehler: 1 (verteilung-halb), 22⁄7 (vorzeichen-vergessen), 8⁄7 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gleichung {a⁄x+1} = {9⁄x} hat die Lösung x = 3. Bestimme die Zahl a. Lösung: **12**. Typische Fehler: 9 (klammer-ignoriert), 6 (vorzeichen-vergessen), 36 (sach-schritt-vergessen).
+
+## 8.1.X4-V1: Ich kann Verhältnisse angeben und Verhältnisgleichungen lösen.
+
+Grundlage, die F übt: In einer Tabelle zu einem Verhältnis beide Zahlen verdoppeln und verdreifachen
+
+Baut auf: 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.), 7.6.1-P1 (Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Verhältnis bleibt gleich, wenn du beide Zahlen mit derselben Zahl malnimmst. *Beispiel:* 2 : 3 ist dasselbe Verhältnis wie 4 : 6. Beide Zahlen wurden verdoppelt. *Lösungsschritt:* Schau in die Tabelle: Womit wurde die obere Zahl malgenommen? Nimm die untere Zahl mit derselben Zahl mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Saft und Wasser werden im Verhältnis 3 : 5 gemischt. / Zu 6 Bechern Saft gehören ▢ Becher Wasser. / Ergänze die Zahl. _(Tabelle: Saft | 3 | 6 | 9 | 12 / Wasser | 5 | 10 | 15 | 20)_ Lösung: a = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Verhältnis ist 2 : 5. / Wähle das gleiche Verhältnis. _(Tabelle: erste Zahl | 2 | 4 | 6 / zweite Zahl | 5 | 10 | 15)_
+  - ☐ 10 : 4
+  - ☐ 4 : 7
+  - ☑ 4 : 10
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · x : 15 = 1 : 3 / Löse die Gleichung. _(Tabelle: erste Zahl | 1 | x / zweite Zahl | 3 | 15)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 5**. Typische Fehler: 13 (verhaeltnis-additiv), 15 (gl-seitenwert-statt-x).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · x : 15 = 1 : 3 / Aus 3 wird 15: Das ist mal ▢. / Dann ist x = 1 · 5 = ▢. / Ergänze die Lücken. _(Tabelle: erste Zahl | 1 | x / zweite Zahl | 3 | 15)_ Lösung: a = **5**, b = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für 1 Kuchen braucht man 2 Eier. / Für x Kuchen braucht man 6 Eier. / Es gilt: x : 6 = 1 : 2 / Löse die Gleichung. _(Tabelle: Kuchen | 1 | x / Eier | 2 | 6)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: 5 (verhaeltnis-additiv), 12 (verhaeltnis-vertauscht).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · 2 : 5 = x : 10 / Wähle die Lösung. _(Tabelle: erste Zahl | 2 | x / zweite Zahl | 5 | 10)_
+  - ☐ x = 2
+  - ☐ x = 7
+  - ☑ x = 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In einer Verhältnisgleichung stehen zwei gleiche Verhältnisse. Nimm beide Seiten mal die Zahl hinter dem Geteiltzeichen bei x. *Beispiel:* x : 6 = 2 : 3: Mal 6 ergibt x = 2 : 3 · 6 = 4. *Lösungsschritt:* Vergleiche die beiden zweiten Zahlen: Womit wurde malgenommen? Nimm die erste Zahl mit derselben Zahl mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · x : 9 = 1 : 3 / Löse die Verhältnisgleichung. _(Tabelle: erste Zahl | x | 1 / zweite Zahl | 9 | 3)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 3**. Typische Fehler: 7 (verhaeltnis-additiv), 9 (gl-seitenwert-statt-x).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 7 : x = 1 : 3 / Löse die Verhältnisgleichung. _(Tabelle: erste Zahl | 7 | 1 / zweite Zahl | x | 3)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 21**. Typische Fehler: 9 (verhaeltnis-additiv), 7 (gl-seitenwert-statt-x).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zement und Sand werden im Verhältnis 3 : 4 gemischt. / Zu 32 Eimern Sand gehören x Eimer Zement. / Es gilt: x : 32 = 3 : 4 / Löse die Gleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Es sind 24 Eimer Zement. / Es sind 31 Eimer Zement. / Es sind 32 Eimer Zement.))_ Lösung: **x = 24; Es sind 24 Eimer Zement.**. Typische Fehler: 31 (verhaeltnis-additiv), 128 (verhaeltnis-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Verhältnisgleichung ihre Lösung zu. Lösung: x : 12 = 1 : 4 → x = 3, x : 10 = 3 : 5 → x = 6, x : 20 = 3 : 4 → x = 15
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 10 cm breit und 15 cm lang. / Es wird vergrößert und ist dann 60 cm lang und x cm breit. / Es gilt: x : 60 = 10 : 15 / Löse die Gleichung. _(Tabelle:  | Foto | Vergrößerung / Breite in cm | 10 | x / Länge in cm | 15 | 60)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 40**. Typische Fehler: 55 (verhaeltnis-additiv), 60 (gl-seitenwert-statt-x).
+- `06` AFB III · _Argumentieren_ · Noah löst x : 15 = 3 : 5 und erhält x = 13. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. / Richtig ist x = 15.
+  - ☐ Stimmt. / Beide Zahlen sind um 2 verschieden.
+  - ☑ Stimmt nicht. / Richtig ist x = 9, denn beide Zahlen werden mit 3 malgenommen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In a : b = c : d gilt die Produktgleichheit: a · d = b · c. Damit wird aus der Verhältnisgleichung eine Gleichung ohne Geteiltzeichen. *Lösungsschritt:* Multipliziere über Kreuz: die äußeren Zahlen miteinander und die inneren Zahlen miteinander. Löse dann nach x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · x : 8 = 7 : 5 / Löse die Verhältnisgleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 11,2**. Typische Fehler: 10 (verhaeltnis-additiv).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 6 : x = 4 : 5 / Löse die Verhältnisgleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 7,5**. Typische Fehler: 4,8 (verhaeltnis-vertauscht), 7 (verhaeltnis-additiv).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (x + 5) : 8 = 3 : 4 / Löse die Verhältnisgleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 1**. Typische Fehler: 11 (vorzeichen-vergessen), 6 (sach-schritt-vergessen), 2 (verhaeltnis-additiv).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Karte hat den Maßstab 1 : 50000. Zwei Orte sind auf der Karte 4,5 cm voneinander entfernt. / Bestimme die Entfernung in Wirklichkeit.
+  - ☑ 2,25 km
+  - ☐ 225 km
+  - ☐ 0,225 km
+  - ☐ 22,5 km
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 9 : (x + 5) = 3 : 4. / Schreibe die Produktgleichheit auf und mache die Probe. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 7**. Typische Fehler: 17 (vorzeichen-vergessen), 12 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom schreibt zu 3 : 5 = 9 : x die Gleichung 3 · 9 = 5 · x. Beurteile die Rechnung.
+  - ☐ Stimmt. Es werden immer die ersten und die zweiten Zahlen multipliziert.
+  - ☐ Stimmt nicht. Richtig ist 3 + x = 5 + 9.
+  - ☑ Stimmt nicht. Nach der Produktgleichheit gilt 3 · x = 5 · 9.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Verhältnisgleichung mit der Produktgleichheit um. Steht eine Summe im Verhältnis, gehört sie in eine Klammer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (x + 2) : (x − 5) = 2 : 3 / Löse die Verhältnisgleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −16**. Typische Fehler: 16 (vorzeichen-vergessen), 4 (minus-mal-minus), −7 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · x : 1⁄2 = 4 : 3 / Löse die Verhältnisgleichung. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 2⁄3**. Typische Fehler: 8⁄3 (verhaeltnis-vertauscht), 0,375 (verhaeltnis-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 60 € werden im Verhältnis 3 : 7 aufgeteilt. Ida bekommt den kleineren Anteil x. / Es gilt: x : (60 − x) = 3 : 7 / Bestimme x. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Ida bekommt 60 €. / Ida bekommt 18 €. / Ida bekommt 42 €.))_ Lösung: **x = 18; Ida bekommt 18 €.**. Typische Fehler: 42 (verhaeltnis-vertauscht).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen an, die dieselbe Lösung haben wie 3 : 5 = 9 : x.
+  - ☑ 3 : 9 = 5 : x
+  - ☐ 3 · 9 = 5 · x
+  - ☑ 3 · x = 5 · 9
+  - ☐ 3 : x = 9 : 5
+  - ☑ x : 9 = 5 : 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zwei Zahlen stehen im Verhältnis 5 : 7. Die größere Zahl ist um 4 größer als die kleinere Zahl x. / Stelle eine Verhältnisgleichung auf und löse sie. / Gib hier nur x ein. _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x = 10**. Typische Fehler: 14 (verhaeltnis-vertauscht), 20⁄7 (verteilung-halb).
+- `06` AFB III · _Argumentieren_ · In einer Klasse stehen Mädchen und Jungen im Verhältnis 2 : 3. Paul sagt: „Dann sind 2⁄3 der Klasse Mädchen.“ Beurteile die Aussage.
+  - ☐ Stimmt nicht. Es sind 3⁄5 der Klasse Mädchen.
+  - ☑ Stimmt nicht. Die Klasse hat 2 + 3 = 5 Teile, also sind 2⁄5 der Klasse Mädchen.
+  - ☐ Stimmt. Das Verhältnis 2 : 3 ist der Bruch 2⁄3.
+
+## 8.1.7-W1: Ich kann Werte in Formeln einsetzen und eine fehlende Größe berechnen.
+
+Grundlage, die F übt: An einer beschrifteten Figur die Werte in die Formel einsetzen und ausrechnen, mit Lücken
+
+Baut auf: 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.), 5.8.3-R1 (Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Formel ist eine Rechenvorschrift mit Buchstaben. Setze für jeden Buchstaben die Zahl aus dem Bild ein. *Beispiel:* A = a · b mit a = 5 und b = 3: A = 5 · 3 = 15. *Lösungsschritt:* Schau ins Bild: Welche Zahl steht an welcher Seite? Schreibe die Zahlen an die Stelle der Buchstaben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Flächeninhalt vom Rechteck: A = a · b / A = 4 · ▢ / A = ▢ cm² / Ergänze die Lücken. _(Bild: Figur mit 4 Ecken, Seiten: a = 4 cm, b = 2 cm, a = 4 cm, b = 2 cm)_ Lösung: a = **2**, b = **8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Umfang vom Rechteck: u = 2 · a + 2 · b / u = 2 · 6 + 2 · ▢ / u = ▢ cm / Ergänze die Lücken. _(Bild: Figur mit 4 Ecken, Seiten: a = 6 cm, b = 5 cm, a = 6 cm, b = 5 cm)_ Lösung: a = **5**, b = **22**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Umfang vom Quadrat: u = 4 · a / Berechne den Umfang. _(Bild: Figur mit 4 Ecken, Seiten: a = 4 cm, a = 4 cm, a = 4 cm, a = 4 cm)_ Lösung: **16 cm**. Typische Fehler: 8 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Flächeninhalt vom Rechteck: A = a · b / Wähle die passende Rechnung. _(Bild: Figur mit 4 Ecken, Seiten: a = 9 cm, b = 6 cm, a = 9 cm, b = 6 cm)_
+  - ☐ A = 2 · 9 + 2 · 6
+  - ☐ A = 9 + 6
+  - ☑ A = 9 · 6
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Boot leihen kostet 4 € und 3 € für jede Stunde. / Für x Stunden gilt: K = 3 · x + 4 / Berechne K für x = 5. _(Tabelle: Stunden x | 1 | 2 | 3 | 4 / Kosten K in € | 7 | 10 | 13 | 16)_ Lösung: **19 €**. Typische Fehler: 27 (punkt-vor-strich), 15 (sach-schritt-vergessen), 12 (1x1-addiert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 15 cm². / A = a · b / 15 = 5 · b / b = ▢ cm / Ergänze die Zahl. _(Bild: Figur mit 4 Ecken, Seiten: a = 5 cm, b, a = 5 cm, b)_ Lösung: a = **3**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Formel auf. Setze die gegebenen Werte ein. Rechne aus oder löse nach der gesuchten Größe. *Beispiel:* u = 2a + 2b mit u = 26 und a = 8: 26 = 16 + 2b. Dann ist 2b = 10 und b = 5. *Lösungsschritt:* Unterstreiche, was gegeben ist. Schreibe die Zahlen an die Stelle der Buchstaben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader hat diese Kanten: a = 6 cm, b = 6 cm, c = 3 cm. / Volumen vom Quader: V = a · b · c / Berechne das Volumen. Lösung: **108 cm³**. Typische Fehler: 15 (1x1-addiert), 36 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Umfang u = 20 cm. / Umfang vom Rechteck: u = 2a + 2b / Berechne die Seite b. _(Bild: Figur mit 4 Ecken, Seiten: a = 6 cm, b, a = 6 cm, b)_ Lösung: **4 cm**. Typische Fehler: 8 (sach-schritt-vergessen), 14 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Am Abend sind es 6 °C. / Jede Stunde wird es 2 °C kälter. / Nach x Stunden gilt: T = 6 − 2x / Berechne T für x = 4. _(Tabelle: Stunden x | 0 | 1 | 2 / Temperatur T in °C | 6 | 4 | 2)_ Lösung: **−2 °C**. Typische Fehler: 2 (vorzeichen-vergessen), 16 (punkt-vor-strich), 14 (sub-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Grundwert ist G = 500 €. / Der Prozentsatz ist p = 20. / Prozentwert: W = G · p : 100 / Berechne den Prozentwert W. Lösung: **100 €**. Typische Fehler: 10000 (sach-schritt-vergessen), 25 (formel-gegenoperation), 520 (1x1-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bus fährt 480 km weit. / In jeder Stunde schafft er 80 km. / Es gilt: s = v · t / Berechne die Zeit t in Stunden. _(Tabelle: Größe | Strecke s | Tempo v | Zeit t / Wert | 480 km | 80 km in einer Stunde | gesucht)_ Lösung: **6 h**. Typische Fehler: 38400 (formel-gegenoperation), 400 (formel-gegenoperation), 80 (angaben-vertauscht).
+- `06` AFB III · _Argumentieren_ · Sara rechnet für den Umfang: u = 2 · 10 + 5 = 25. / Die Formel ist u = 2a + 2b. / Beurteile die Rechnung. _(Bild: Figur mit 4 Ecken, Seiten: a = 10 cm, b = 5 cm, a = 10 cm, b = 5 cm)_
+  - ☐ Stimmt nicht. / Richtig ist u = 15 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Auch b zählt doppelt: u = 30 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Formel auf, setze die gegebenen Werte mit ihren Einheiten ein und löse die Gleichung nach der gesuchten Größe. *Lösungsschritt:* Notiere „gegeben“ und „gesucht“. Nach dem Einsetzen steht nur noch ein Buchstabe in der Gleichung: Löse nach ihm auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader hat die Kanten a = 4 cm, b = 3 cm und c = 8 cm. Berechne den Oberflächeninhalt mit O = 2 · (a · b + a · c + b · c). Lösung: **136 cm²**. Typische Fehler: 68 (sach-schritt-vergessen), 112 (verteilung-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat das Volumen V = 260 cm³ und die Kanten a = 8 cm und b = 5 cm. Berechne die Kante c mit V = a · b · c. Lösung: **6,5 cm**. Typische Fehler: 32,5 (sach-schritt-vergessen), 220 (formel-gegenoperation), 20 (1x1-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Grundwert ist G = 50 €, der Prozentwert W = 6,25 €. Berechne den Prozentsatz p mit W = G · p : 100. Lösung: **12,5 %**. Typische Fehler: 0,125 (sach-schritt-vergessen), 3,125 (formel-gegenoperation), 8 (angaben-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zug fährt 0,75 Stunden lang mit 90 Kilometern pro Stunde. Berechne die Strecke s mit s = v · t. Lösung: **67,5 km**. Typische Fehler: 120 (formel-gegenoperation), 90,75 (1x1-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Umfang u = 21 cm und die Seite a = 7,5 cm. Berechne die Seite b mit u = 2a + 2b. Lösung: **3 cm**. Typische Fehler: 6 (sach-schritt-vergessen), 13,5 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ida verdreifacht beide Seiten eines Rechtecks. Beurteile mit der Formel A = a · b, wie sich der Flächeninhalt ändert.
+  - ☐ Er wird um 9 cm² größer.
+  - ☑ Er wird neunmal so groß, denn 3a · 3b = 9 · a · b.
+  - ☐ Er wird sechsmal so groß, denn 3 + 3 = 6.
+  - ☐ Er wird dreimal so groß, denn die Seiten werden dreimal so lang.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Formel erst nach der gesuchten Größe um oder setze erst ein: Beides führt zum Ziel. Prüfe das Ergebnis mit der Ausgangsformel und achte auf die Einheit.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Grundseite g = 4,5 cm und die Höhe h = 6,8 cm. Berechne den Flächeninhalt mit A = g · h : 2. Lösung: **15,3 cm²**. Typische Fehler: 30,6 (halbieren-vergessen), 11,3 (1x1-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 25,6 cm² und die Grundseite g = 8 cm. Berechne die Höhe h mit A = g · h : 2. Lösung: **6,4 cm**. Typische Fehler: 3,2 (halbieren-vergessen), 102,4 (formel-gegenoperation), 1,6 (formel-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat den Oberflächeninhalt O = 85 cm² und die Kanten a = 5 cm und b = 4 cm. Berechne die Kante c mit O = 2 · (a · b + a · c + b · c). Lösung: **2,5 cm**. Typische Fehler: 1,125 (ausklammern-eins-vergessen), 22,5 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Alle Kanten eines Quaders werden verdoppelt. Beurteile die Aussagen mit V = a · b · c und O = 2 · (a · b + a · c + b · c) und kreuze alle richtigen an.
+  - ☑ Das Volumen wird achtmal so groß.
+  - ☑ Der Oberflächeninhalt wird viermal so groß.
+  - ☐ Der Oberflächeninhalt wird achtmal so groß.
+  - ☐ Der Oberflächeninhalt wird doppelt so groß.
+  - ☐ Das Volumen wird doppelt so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 2,5 % eines Betrags sind 4 €. Berechne den Grundwert G mit W = G · p : 100. Lösung: **160 €**. Typische Fehler: 0,1 (formel-gegenoperation), 1,6 (sach-schritt-vergessen), 400 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Umfang u = 54 cm. Die Seite a ist doppelt so lang wie die Seite b. Berechne den Flächeninhalt. Lösung: **162 cm²**. Typische Fehler: 9 (sach-schritt-vergessen), 18 (sach-schritt-vergessen).
+
+## 8.1.7-W2: Ich kann Formeln nach einer gesuchten Größe umstellen.
+
+Grundlage, die F übt: Zu A = a · b die Umkehraufgabe mit Zahlen rechnen: Fläche geteilt durch eine Seite
+
+Baut auf: 8.1.7-W1 (Ich kann Werte in Formeln einsetzen und eine fehlende Größe berechnen.), 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu jeder Malaufgabe gehört eine Umkehraufgabe: teilen. Du kennst das Ergebnis und eine Zahl und suchst die andere. *Beispiel:* 15 = 5 · b: Rechne 15 : 5 = 3. Also ist b = 3. *Lösungsschritt:* Schau ins Bild: Welche Zahl kennst du? Teile den Flächeninhalt oder den Umfang durch diese Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 45 cm². / 45 = 9 · b / b = 45 : ▢ / b = ▢ cm / Ergänze die Lücken. _(Bild: Figur mit 4 Ecken, Seiten: a = 9 cm, b, a = 9 cm, b)_ Lösung: a = **9**, b = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 66 cm². / Es gilt: 66 = 11 · b / Wähle die passende Rechnung für b. _(Bild: Figur mit 4 Ecken, Seiten: a = 11 cm, b, a = 11 cm, b)_
+  - ☑ b = 66 : 11
+  - ☐ b = 66 · 11
+  - ☐ b = 11 : 66
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat den Umfang 44 cm. / 44 = 4 · a / a = ▢ cm / Ergänze die Zahl. _(Bild: Figur mit 4 Ecken, Seiten: a, a, a, a)_ Lösung: a = **11**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Boot leihen kostet für x Stunden: K = 2 · x + 2 / Lena zahlt 10 €. / Es gilt: 10 = 2 · x + 2 / Wähle die passende Zahl für x. _(Tabelle: Stunden x | 1 | 2 | 3 | 4 | 5 / Kosten K in € | 4 | 6 | 8 | 10 | 12)_
+  - ☐ x = 10
+  - ☑ x = 4
+  - ☐ x = 8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Umfang 14 cm. / 14 = 2 · 4 + 2 · b / 14 = ▢ + 2 · b / 2 · b = ▢ / b = ▢ cm / Ergänze die Lücken. _(Bild: Figur mit 4 Ecken, Seiten: a = 4 cm, b, a = 4 cm, b)_ Lösung: a = **8**, b = **6**, c = **3**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Flächeninhalt 66 cm². / Wähle die Länge der Seite a. _(Bild: Figur mit 4 Ecken, Seiten: a, b = 6 cm, a, b = 6 cm)_
+  - ☐ 66 cm
+  - ☐ 60 cm
+  - ☑ 11 cm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die gesuchte Größe soll allein stehen. Mach rückgängig, was an ihr steht: Aus mal wird geteilt, aus plus wird minus. *Beispiel:* A = a · b: An b steht „mal a“. Teile durch a, dann ist b = A : a. *Lösungsschritt:* Prüfe mit Zahlen: Setze einfache Zahlen ein und rechne beide Formeln aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Flächeninhalt vom Rechteck: A = a · b / Gesucht ist b. / Wähle die passende Formel. _(Bild: Figur mit 4 Ecken, Seiten: a, b, a, b)_
+  - ☑ b = A : a
+  - ☐ b = A · a
+  - ☐ b = A − a
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Strecke, Tempo und Zeit: s = v · t / Gesucht ist v. / Wähle die passende Formel.
+  - ☐ v = t : s
+  - ☑ v = s : t
+  - ☐ v = s · t
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat den Umfang 18 cm. / In u = 2a + 2b eingesetzt: 18 = 10 + 2b / Löse die Gleichung durch Umformen. _(Bild: Figur mit 4 Ecken, Seiten: a = 5 cm, b, a = 5 cm, b)_ _(Umformungskette mit Auswahl der Umformung (− 10, + 10, : 2, · 2); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **b = 4**. Typische Fehler: 8 (sach-schritt-vergessen), 14 (formel-gegenoperation).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Preisformel: K = 6x + 7 / Gesucht ist x. / Wähle die passende Formel.
+  - ☑ x = (K − 7) : 6
+  - ☐ x = (K − 7) · 6
+  - ☐ x = (K + 7) : 6
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat das Volumen 84 cm³. / In V = a · b · c eingesetzt: 84 = 4 · 3 · c / 84 = ▢ · c / c = ▢ cm / Ergänze die Lücken. _(Tabelle: Größe | V | a | b | c / Wert | 84 cm³ | 4 cm | 3 cm | gesucht)_ Lösung: a = **12**, b = **7**
+- `06` AFB III · _Argumentieren_ · Mara formt u = 2a + 2b um. / Mara erhält: b = u − 2a / Beurteile die Umformung. _(Bild: Figur mit 4 Ecken, Seiten: a, b, a, b)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist b = (u + 2a) : 2.
+  - ☑ Stimmt nicht. / Es fehlt das Teilen durch 2: b = (u − 2a) : 2.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Formel stellst du um wie eine Gleichung: Führe auf beiden Seiten dieselbe Äquivalenzumformung aus, bis die gesuchte Größe allein steht. *Lösungsschritt:* Notiere hinter jeder Zeile die Umformung. Bei einer Summe ziehst du zuerst ab und teilst danach die ganze Seite: Setze eine Klammer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Formel A = a · b nach b um. _(Term eintippen, Tasten A a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **A : a**. Typische Fehler: A · a (formel-gegenoperation), A − a (formel-gegenoperation), a : A (angaben-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Formel u = 2 · a + 2 · b nach a um. _(Term eintippen, Tasten b u; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(u − 2 · b) : 2**. Typische Fehler: u − 2 · b (sach-schritt-vergessen), (u + 2 · b) : 2 (formel-gegenoperation), u : 2 − 2 · b (punkt-vor-strich).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Formel W = G · p : 100 nach G um. _(Term eintippen, Tasten W p; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **W · 100 : p**. Typische Fehler: W · p : 100 (formel-gegenoperation), p · 100 : W (angaben-vertauscht), W : p (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Formel K = 5 · x + 10 nach x um. _(Term eintippen, Tasten K; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(K − 10) : 5**. Typische Fehler: K : 5 − 10 (punkt-vor-strich), (K + 10) : 5 (formel-gegenoperation), K − 10 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto fährt 210 km mit 60 Kilometern pro Stunde. Stelle die Formel s = v · t nach t um und berechne die Fahrzeit t in Stunden. Lösung: **3,5 h**. Typische Fehler: 12600 (formel-gegenoperation).
+- `06` AFB III · _Argumentieren_ · Mia stellt u = 2 · a + 2 · b nach a um und erhält a = u : 2 − 2 · b. Beurteile die Umformung.
+  - ☐ Stimmt nicht. Richtig ist a = u − 2 · b.
+  - ☐ Stimmt nicht. Richtig ist a = (u + 2 · b) : 2.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Beim Teilen durch 2 wird auch 2 · b geteilt: a = u : 2 − b.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse zuerst Brüche und Klammern auf oder klammere die gesuchte Größe aus, wenn sie mehrfach vorkommt. Prüfe die umgestellte Formel mit einfachen Zahlen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Formel A = g · h : 2 für den Flächeninhalt eines Dreiecks nach g um. _(Term eintippen, Tasten A h; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2 · A : h**. Typische Fehler: A : h (halbieren-vergessen), A : (2 · h) (formel-gegenoperation), A · h : 2 (formel-gegenoperation).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Formel u = 2 · (a + b) nach b um. _(Term eintippen, Tasten a u; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **u : 2 − a**. Typische Fehler: u : 2 + a (formel-gegenoperation), (u − a) : 2 (klammer-ignoriert), u − 2 · a (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Formel v = {s⁄t} nach s um. _(Term eintippen, Tasten t v; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **v · t**. Typische Fehler: v : t (formel-gegenoperation), t : v (angaben-vertauscht).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Stelle die Formel O = 2 · a · b + 2 · a · c + 2 · b · c für den Oberflächeninhalt eines Quaders nach c um. _(Term eintippen, Tasten O a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **(O − 2 · a · b) : (2 · a + 2 · b)**. Typische Fehler: (O − 2 · a · b) : (2 · a · b) (ausklammern-eins-vergessen), O − 2 · a · b (sach-schritt-vergessen), (O + 2 · a · b) : (2 · a + 2 · b) (formel-gegenoperation), (O − 2 · a · b) : (a + b) (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt A = 13 cm² und die Höhe h = 6,5 cm. Stelle A = g · h : 2 nach g um und berechne die Grundseite g. Lösung: **4 cm**. Typische Fehler: 2 (halbieren-vergessen), 42,25 (formel-gegenoperation).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Formeln an, die durch richtiges Umstellen aus W = G · p : 100 entstehen.
+  - ☑ p = W · 100 : G
+  - ☑ p = W : G · 100
+  - ☐ G = W · p : 100
+  - ☑ G = W · 100 : p
+  - ☐ p = G · 100 : W
+
+## Typische Fehler und Aha-Momente
+
+Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
+
+| Kürzel | Für die Lehrkraft | Hinweis an den Schüler | Aha-Moment |
+|---|---|---|---|
+| `begriffe-verwechselt` | Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden). | Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort? | Du hältst die Fachbegriffe jetzt auseinander. |
+| `sub-kleiner-von-groesser` | Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen. | Achte auf die Reihenfolge: Es wird immer die untere von der oberen Ziffer abgezogen. Geht das nicht, musst du tauschen. | Du tauschst jetzt richtig beim schriftlichen Minus. |
+| `sub-uebertrag-vergessen` | Tauscht richtig, berücksichtigt den Übertrag in der nächsten Stelle aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `sub-addiert` | Addiert, statt zu subtrahieren. | Schau auf das Rechenzeichen: Hier wird abgezogen. | Du achtest jetzt auf das Minuszeichen. |
+| `sub-klammerfehler` | Rechnet a − (b − c) statt a − b − c: Der zweite Subtrahend wird addiert. | Jede Zahl hinter einem Minus wird abgezogen. Prüfe, ob du eine davon addiert hast. | Du ziehst jetzt jede Zahl hinter einem Minus ab. |
+| `add-uebertrag-vergessen` | Addiert stellenweise, berücksichtigt den Übertrag aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `add-subtrahiert` | Subtrahiert, statt zu addieren. | Schau auf das Rechenzeichen: Hier wird addiert. | Du achtest jetzt auf das Pluszeichen. |
+| `stellenwert` | Verwechselt Stellenwerte (Einer, Zehner, Hunderter). | Prüfe die Stellen: Welche Ziffer steht bei den Einern, welche bei den Zehnern? | Du hältst jetzt Einer, Zehner und Hunderter auseinander. |
+| `kopf-stellenwert` | Verrechnet sich beim Kopfrechnen um eine Stelle. | Prüfe die Stellen: Rechnest du mit Einern, Zehnern oder Hundertern? | Du rechnest im Kopf jetzt an der richtigen Stelle. |
+| `ergaenzen-zu-viel` | Ergänzt jede Stelle einzeln bis zur vollen Zehn und erhält dadurch zu viel. | Nur die Einer werden bis 10 ergänzt. Alle anderen Stellen ergänzt du bis 9. | Du ergänzt jetzt richtig: die Einer bis 10, alle anderen Stellen bis 9. |
+| `geschickt-nicht-ausgeglichen` | Rechnet mit der glatten Nachbarzahl, gleicht danach aber nicht aus. | Du hast mit einer glatten Zahl gerechnet. Jetzt musst du noch ausgleichen. | Du gleichst jetzt nach dem Rechnen mit der glatten Zahl aus. |
+| `geschickt-falsch-ausgeglichen` | Gleicht nach dem Rechnen mit der glatten Nachbarzahl in die falsche Richtung aus. | Überlege: Hast du zu viel oder zu wenig gerechnet? In welche Richtung musst du ausgleichen? | Du gleichst jetzt in die richtige Richtung aus. |
+| `ueberschlag-nicht-gerundet` | Rechnet genau, statt mit gerundeten Zahlen zu überschlagen. | Du hast genau gerechnet. Beim Überschlag rundest du zuerst und rechnest dann. | Du rundest jetzt zuerst und überschlägst dann. |
+| `falsch-gerundet` | Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. | Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf. |
+| `probe-falsche-umkehr` | Wählt für die Probe nicht die Umkehraufgabe. | Die Probe macht die Rechnung rückgängig. Sie muss wieder zur ersten Zahl der Aufgabe führen. | Du findest jetzt die richtige Umkehraufgabe für die Probe. |
+| `klammer-ignoriert` | Rechnet von links nach rechts und beachtet die Klammer nicht. | Was in der Klammer steht, wird zuerst berechnet. | Du rechnest jetzt die Klammer zuerst. |
+| `klammer-falsch-gesetzt` | Setzt die Klammer an die falsche Stelle. | Lies genau: Was soll zuerst zusammengefasst werden? Das gehört in die Klammer. | Du setzt die Klammer jetzt an die richtige Stelle. |
+| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
+| `div-null-vergessen` | Lässt eine Null im Quotienten aus. | Passt der Divisor einmal nicht hinein, gehört an diese Stelle eine 0 ins Ergebnis. | Du denkst jetzt an die Null im Ergebnis. |
+| `div-stellenwert` | Irrt sich beim Stellenwert des Quotienten (eine Null zu viel oder zu wenig). | Prüfe mit einem Überschlag, wie viele Stellen dein Ergebnis haben muss. | Du prüfst jetzt mit dem Überschlag, wie viele Stellen das Ergebnis hat. |
+| `div-rest-nicht-gedeutet` | Berechnet den Quotienten richtig, deutet den Rest aber nicht im Sachzusammenhang. | Deine Rechnung stimmt. Überlege jetzt, was mit dem Rest in dieser Situation passiert. | Du überlegst jetzt, was der Rest in der Geschichte bedeutet. |
+| `div-rest-vergessen` | Gibt den Rest nicht oder falsch an. | Prüfe den Rest: Was bleibt übrig, wenn du Ergebnis mal Divisor vom Dividenden abziehst? | Du gibst den Rest jetzt richtig an. |
+| `div-vertauscht` | Vertauscht bei der Division die beiden Zahlen. | Beim Teilen darfst du die Zahlen nicht tauschen. Die erste Zahl wird geteilt. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen. |
+| `div-falsche-rechenart` | Wählt statt der Division eine andere Rechenart. | Überlege: Wird hier gerecht verteilt oder in gleiche Gruppen aufgeteilt? Dann wird geteilt. | Du erkennst jetzt, wann geteilt wird. |
+| `div-rest-zu-gross` | Lässt einen Rest stehen, der so groß wie der Divisor oder größer ist. | Der Rest muss kleiner sein als die Zahl, durch die du teilst. Passt sie noch einmal hinein? | Du weißt jetzt: Der Rest ist immer kleiner als die Zahl hinter dem Geteiltzeichen. |
+| `div-einmaleins` | Irrt sich im kleinen Einmaleins. | Prüfe mit der Mal-Aufgabe: Ergebnis mal die zweite Zahl muss die erste Zahl ergeben. | Du prüfst Geteilt-Aufgaben jetzt mit dem Einmaleins. |
+| `teilbar-summe` | Erkennt nicht, dass die Summe zweier Vielfacher wieder ein Vielfaches ist. | Zerlege in Päckchen: Was passiert, wenn du zu vollen Päckchen weitere volle Päckchen legst? | Du weißt jetzt: Volle Päckchen und volle Päckchen ergeben wieder volle Päckchen. |
+| `1x1-nachbar` | Irrt sich im Einmaleins um eine Reihe (Ergebnis der Nachbaraufgabe). | Geh von einer Kernaufgabe aus, zum Beispiel 5 mal. Rechne dann eine Reihe weiter. | Du triffst im Einmaleins jetzt die richtige Reihe. |
+| `1x1-addiert` | Addiert, statt zu multiplizieren. | Schau auf das Zeichen ·. Hier wird mal gerechnet, nicht plus. | Du achtest jetzt auf das Malzeichen. |
+| `1x1-null` | Meint, eine Zahl mal 0 ergibt die Zahl selbst. | Stell dir 0 Päckchen vor. Wie viel ist dann darin? | Du weißt jetzt: Mal 0 ergibt immer 0. |
+| `div-durch-sich-selbst` | Meint, eine Zahl geteilt durch sich selbst ergibt 0. | Verteile 4 Äpfel an 4 Kinder. Wie viele bekommt jedes Kind? | Du weißt jetzt: Eine Zahl geteilt durch sich selbst ergibt 1. |
+| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu? | Du findest jetzt die passende Rechnung zur Geschichte. |
+| `sach-unnoetige-angabe` | Verrechnet eine Angabe, die für die Frage nicht gebraucht wird. | Nicht jede Zahl im Text wird gebraucht. Welche Angaben gehören wirklich zur Frage? | Du erkennst jetzt, welche Zahlen du wirklich brauchst. |
+| `mal-uebertrag-vergessen` | Multipliziert stellenweise, nimmt den Übertrag aber nicht in die nächste Stelle mit. | Schau dir deine Überträge an: Den Zehner aus einer Stelle musst du bei der nächsten Stelle dazurechnen. | Du nimmst den Übertrag jetzt in die nächste Stelle mit. |
+| `mal-null-vergessen` | Übersieht eine Null im Faktor und lässt die Stelle im Ergebnis aus. | Auch die Null wird malgenommen. 0 mal eine Zahl ist 0, und die Stelle bleibt im Ergebnis stehen. | Du denkst jetzt auch an die Null im Faktor. |
+| `mal-nicht-eingerueckt` | Schreibt die Teilprodukte nicht stellengerecht untereinander. | Jedes Teilprodukt endet unter der Ziffer, mit der du gerade malnimmst. Prüfe mit einem Überschlag. | Du schreibst die Teilergebnisse jetzt an die richtige Stelle. |
+| `mal-stellenwert` | Irrt sich bei der Zahl der Nullen (Stellenwert) im Produkt. | Zähle die Nullen der Faktoren. Prüfe dann mit einer leichten Aufgabe ohne Nullen. | Du zählst die Nullen jetzt richtig. |
+| `mal-zerlegung-halb` | Multipliziert beim Zerlegen nur einen Teil und addiert den anderen Teil einfach dazu. | Beide Teile müssen malgenommen werden. Schau dir das Malkreuz an. | Du nimmst jetzt beide Teile mal. |
+| `punkt-vor-strich` | Rechnet von links nach rechts und beachtet „Punkt vor Strich“ nicht. | Mal und geteilt kommen vor plus und minus. Unterstreiche zuerst die Punktrechnung. | Du rechnest jetzt Punkt vor Strich. |
+| `klammer-innen-aussen` | Löst eine Klammer in der Klammer in der falschen Reihenfolge auf. | Bei einer Klammer in der Klammer beginnst du ganz innen. | Du beginnst jetzt bei der innersten Klammer. |
+| `potenz-mal-exponent` | Rechnet bei einer Potenz Basis mal Exponent (2³ = 6). | Der Exponent sagt, wie oft die Basis malgenommen wird. 2³ ist 2 · 2 · 2. | Du weißt jetzt: 2³ heißt 2 · 2 · 2. |
+| `potenz-vertauscht` | Vertauscht bei einer Potenz Basis und Exponent. | Die große Zahl ist die Basis. Die kleine Zahl oben sagt, wie oft sie vorkommt. | Du hältst Basis und Exponent jetzt auseinander. |
+| `potenz-nullen` | Zählt bei einer Zehnerpotenz die Nullen falsch. | Der Exponent sagt, wie viele Nullen die Zehnerpotenz hat. 10³ = 1000 hat 3 Nullen. | Du zählst die Nullen bei Zehnerpotenzen jetzt richtig. |
+| `verteilung-halb` | Multipliziert beim Ausmultiplizieren nur den ersten Summanden in der Klammer. | Jeder Teil in der Klammer wird mit der Zahl vor der Klammer malgenommen. | Du nimmst jetzt jeden Teil in der Klammer mal. |
+| `gesetz-auf-division` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Division. | Beim Dividieren darfst du die Zahlen nicht tauschen und die Klammern nicht verschieben. Rechne beide Seiten aus. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen und keine Klammern verschieben. |
+| `muster-falsche-regel` | Setzt ein Zahlenmuster mit einer falschen Regel fort (zum Beispiel immer gleich viel dazu statt immer mal gleich viel). | Prüfe deine Regel an allen Zahlen des Musters, nicht nur an den ersten beiden. | Du prüfst deine Regel jetzt an allen Zahlen des Musters. |
+| `sach-schritt-vergessen` | Führt nur einen von mehreren nötigen Rechenschritten aus. | Du bist noch nicht fertig: Es fehlt noch ein Rechenschritt. | Du denkst jetzt an alle Rechenschritte. |
+| `strich-buendel-falsch` | Bündelt die Strichliste falsch: Der Querstrich steht nicht als fünfter Strich. | Schau dir deine Bündel an: Vier Striche stehen gerade, der fünfte geht quer darüber. | Du bündelst jetzt richtig: Der fünfte Strich geht quer. |
+| `strich-buendel-als-vier` | Zählt ein Bündel der Strichliste als 4 statt als 5. | Zähle in einem Bündel auch den Querstrich mit. Ein Bündel sind 5 Striche. | Du weißt jetzt: Ein Bündel sind 5 Striche. |
+| `liste-verzaehlt` | Verzählt sich beim Auszählen einer Liste um eins oder zwei. | Zähle noch einmal und streiche dabei jede Antwort ab, die du schon gezählt hast. | Du zählst jetzt sorgfältig und streichst ab, was du schon gezählt hast. |
+| `skala-einerschritte` | Zählt die Linien des Diagramms, statt die Zahlen an der Achse zu beachten. | Schau auf die Zahlen an der Achse: In welchen Schritten geht es von Linie zu Linie? | Du schaust jetzt auf die Zahlen an der Achse. |
+| `skala-zwischenwert` | Liest bei einem Wert zwischen zwei beschrifteten Linien die nächste beschriftete Zahl ab. | Das Ende liegt zwischen zwei Zahlen. Zähle die feinen Linien in den richtigen Schritten weiter. | Du liest jetzt auch Werte zwischen zwei Zahlen genau ab. |
+| `bild-symbole-gezaehlt` | Zählt im Bilddiagramm die Bilder, ohne den Schlüssel zu beachten. | Lies den Schlüssel: Ein Bild steht nicht für 1, sondern für mehrere. | Du denkst jetzt an den Schlüssel: Ein Bild steht für mehrere. |
+| `bild-halbes-symbol` | Wertet ein halbes Bild im Bilddiagramm als ganzes oder lässt es weg. | Schau genau hin: Ein halbes Bild zählt die Hälfte des Schlüssels. | Du weißt jetzt: Ein halbes Bild ist die Hälfte wert. |
+| `diagramm-vertauscht` | Trägt Werte bei der falschen Säule ein (zwei Werte vertauscht). | Prüfe Säule für Säule: Gehört der Wert aus der Tabelle wirklich zu diesem Namen? | Du ordnest jetzt jeden Wert der richtigen Säule zu. |
+| `extrem-verwechselt` | Verwechselt den größten mit dem kleinsten Wert. | Lies die Frage noch einmal: Wird nach am meisten oder nach am wenigsten gefragt? | Du unterscheidest jetzt sicher zwischen am meisten und am wenigsten. |
+| `achse-abgeschnitten` | Lässt sich von einer Achse täuschen, die nicht bei 0 beginnt, und vergleicht nur die Höhe der Säulen. | Schau, bei welcher Zahl die Achse beginnt. Vergleiche die Zahlen, nicht nur die Höhe der Säulen. | Du schaust jetzt zuerst auf die unterste Zahl an der Achse. |
+| `einteilung-zu-fein` | Wählt eine Achseneinteilung mit viel zu kleinen Schritten. | Mit so kleinen Schritten wird die Achse sehr lang. Nimm größere Schritte. | Du wählst jetzt nicht zu kleine Schritte für die Achse. |
+| `einteilung-zu-grob` | Wählt eine Achseneinteilung, bei der Werte zwischen die Linien fallen. | Prüfe jeden Wert: Liegt er genau auf einer Linie? | Du wählst jetzt Schritte, bei denen jeder Wert auf einer Linie liegt. |
+| `einteilung-zu-kurz` | Wählt eine Achse, die vor dem größten Wert endet. | Prüfe den größten Wert: Passt seine Säule noch auf die Achse? | Du achtest jetzt darauf: Auch die größte Säule muss auf die Achse passen. |
+| `umfrage-unpassend` | Wählt eine Umfragefrage, deren Antworten sich nicht eindeutig zählen lassen. | Überlege: Kann jedes Kind genau eine von wenigen Antworten geben? | Du stellst jetzt Fragen mit klaren Antworten zum Zählen. |
+| `anteil-nicht-beachtet` | Vergleicht Anzahlen aus unterschiedlich großen Gruppen, ohne die Gruppengröße zu beachten. | Die Gruppen sind verschieden groß. Vergleiche, welcher Teil der Gruppe es jeweils ist. | Du vergleichst jetzt auch, wie viele insgesamt gefragt wurden. |
+| `null-platzhalter` | Lässt die Null als Platzhalter weg (dreitausendfünf wird 35 oder 305). | Prüfe jede Stelle: Wo nichts steht, gehört eine 0 hin. | Du schreibst jetzt eine 0 an jede leere Stelle. |
+| `zahl-nach-gehoer` | Schreibt eine Zahl so, wie sie gesprochen wird (dreihundertfünf wird 3005). | Schreibe die Zahl in die Stellenwerttafel: Jede Stelle bekommt genau eine Ziffer. | Du schreibst Zahlen jetzt Stelle für Stelle und nicht so, wie du sie hörst. |
+| `tafel-verrutscht` | Trägt Ziffern in die falsche Spalte der Stellenwerttafel ein. | Beginne ganz rechts bei den Einern und gehe Spalte für Spalte nach links. | Du trägst jetzt jede Ziffer in die richtige Spalte ein. |
+| `vergleich-erste-ziffer` | Hält die Zahl mit der größeren ersten Ziffer für größer, ohne auf die Zahl der Stellen zu achten. | Zähle zuerst die Stellen. Die Zahl mit mehr Stellen ist größer. | Du schaust beim Vergleichen jetzt zuerst auf die Zahl der Stellen. |
+| `zeichen-verwechselt` | Verwechselt die Zeichen < und >. | Die Spitze des Zeichens zeigt immer zur kleineren Zahl. | Du weißt jetzt: Die Spitze zeigt immer zur kleineren Zahl. |
+| `reihenfolge-umgekehrt` | Ordnet richtig, aber in umgekehrter Reihenfolge. | Lies den Auftrag noch einmal: Womit sollst du beginnen? | Du schaust jetzt genau, womit du beim Ordnen beginnen sollst. |
+| `strahl-gespiegelt` | Zählt am Zahlenstrahl in die falsche Richtung und trifft den gespiegelten Strich. | Schau, bei welchem beschrifteten Strich du anfängst und in welche Richtung du zählst. | Du zählst am Zahlenstrahl jetzt in die richtige Richtung. |
+| `strahl-zu-grob` | Liest am Zahlenstrahl nur den beschrifteten Strich ab und lässt die feinen Schritte weg. | Der Pfeil steht nicht auf einem beschrifteten Strich. Zähle die kleinen Schritte dazu. | Du zählst am Zahlenstrahl jetzt auch die kleinen Schritte mit. |
+| `kuerzen-subtrahiert` | Zieht beim Kürzen ab oder zählt dazu, statt Zähler und Nenner zu teilen. | Beim Kürzen teilst du Zähler und Nenner durch dieselbe Zahl. Abziehen ändert den Wert. | Du weißt jetzt: Kürzen heißt teilen, nicht abziehen. |
+| `ergaenzen-addiert` | Addiert die beiden Zahlen, statt zu bestimmen, was bis zum Ziel fehlt. | Gesucht ist, was noch fehlt. Rechne vom kleineren Bruch zum größeren. | Du rechnest jetzt aus, was bis zum Ziel noch fehlt. |
+| `strahl-ganzes` | Zählt am Zahlenstrahl alle Abstände des ganzen Strahls statt nur die von 0 bis 1. | Der Nenner zählt nur die Abstände von 0 bis 1. | Du zählst für den Nenner jetzt nur die Abstände von 0 bis 1. |
+| `ganzes-mehrere-figuren` | Nimmt mehrere Figuren zusammen als ein Ganzes. | Ein Ganzes ist eine Figur. Zähle die Teile von einer Figur: Das ist der Nenner. | Du weißt jetzt: Ein Ganzes ist eine Figur, nicht alle zusammen. |
+| `koerper-unvollstaendig-gezaehlt` | Zählt Ecken, Kanten oder Flächen eines Körpers nicht vollständig oder doppelt. | Zähle der Reihe nach: erst unten, dann oben, dann dazwischen. Hake jedes Teil in Gedanken ab. | Du zählst Ecken, Kanten und Flächen jetzt der Reihe nach. |
+| `mantel-streifen` | Bestimmt die Länge der Mantelfläche im Netz falsch. | Der Streifen der Mantelfläche ist so lang wie alle Grundkanten zusammen. | Du weißt jetzt: Der Mantelstreifen ist so lang wie alle Grundkanten zusammen. |
+| `netz-kleben` | Zählt beim Zusammenkleben eines Netzes die falschen Kanten. | Zähle alle Kanten des Körpers. Ziehe die Faltkanten ab, die im Netz schon zusammenhängen. | Du weißt jetzt, welche Kanten beim Falten eines Netzes noch offen sind. |
+| `netz-ansicht-verwechselt` | Verwechselt das Netz eines Körpers mit seiner Ansicht. | Ein Netz entsteht, wenn du den Körper aufschneidest und flach hinlegst. Eine Ansicht ist nur der Blick von einer Seite. | Du unterscheidest jetzt Netz und Ansicht eines Körpers. |
+| `zahlbereich-falsch` | Ordnet eine Zahl einem falschen Zahlbereich zu. | Natürliche Zahlen sind 0, 1, 2, 3 und so weiter. Ganze Zahlen haben kein Komma und keinen Bruch, dürfen aber negativ sein. | Du weißt jetzt, welche Zahlen natürlich, ganz oder rational sind. |
+| `unterschied-addiert` | Addiert zwei Werte, obwohl nach dem Unterschied gefragt ist. | Gefragt ist der Unterschied. Rechne: größerer Wert minus kleinerer Wert. | Du rechnest beim Unterschied jetzt: größerer Wert minus kleinerer Wert. |
+| `nachbar-verwechselt` | Verwechselt Vorgänger und Nachfolger. | Der Vorgänger kommt direkt vor der Zahl, der Nachfolger direkt danach. | Du hältst Vorgänger und Nachfolger jetzt auseinander. |
+| `strahl-einerschritte` | Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
+| `million-milliarde` | Verwechselt Tausender, Millionen und Milliarden. | Zähle die Dreierblöcke von rechts: Einer, Tausender, Millionen, Milliarden. | Du hältst Tausender, Millionen und Milliarden jetzt auseinander. |
+| `dreierblock-vergessen` | Lässt einen Dreierblock aus oder füllt ihn nicht mit Nullen auf. | Jeder Block hat drei Ziffern. Fehlt etwas, kommen Nullen hinein. | Du gibst jetzt jedem Dreierblock seine drei Ziffern. |
+| `runden-fuenf-ab` | Rundet bei der Ziffer 5 ab statt auf. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 5 wird schon aufgerundet. | Du weißt jetzt: Bei 5 wird aufgerundet. |
+| `runden-falsche-stelle` | Rundet auf eine andere Stelle als verlangt. | Lies noch einmal: Auf welche Stelle soll gerundet werden? | Du rundest jetzt auf die Stelle aus der Aufgabe. |
+| `runden-ziffern-stehen` | Lässt die Ziffern rechts von der Rundungsstelle stehen, statt Nullen zu schreiben. | Rechts von der Rundungsstelle stehen nach dem Runden nur Nullen. | Du schreibst nach dem Runden jetzt Nullen hinter die Rundungsstelle. |
+| `runden-kette` | Rundet in mehreren Schritten nacheinander (1449 erst auf 1450, dann auf 1500). | Runde in einem Schritt. Es zählt nur die Ziffer direkt rechts neben der Rundungsstelle. | Du rundest jetzt in einem Schritt. |
+| `runden-uebertrag` | Vergisst beim Aufrunden den Übertrag, wenn an der Rundungsstelle eine 9 steht. | An der Rundungsstelle steht eine 9. Wird sie um 1 größer, ändert sich auch die Stelle links davon. | Du denkst beim Aufrunden jetzt daran: Aus 9 wird 10. |
+| `schaetzen-nicht-hochgerechnet` | Zählt beim Schätzen nur ein Feld und rechnet nicht auf alle Felder hoch. | Du hast ein Feld gezählt. Wie viele Felder hat das ganze Bild? | Du rechnest jetzt von einem Feld auf alle Felder hoch. |
+| `schaetzen-addiert` | Addiert beim Schätzen die Anzahl im Feld und die Zahl der Felder, statt zu multiplizieren. | In jedem Feld sind ungefähr gleich viele. Nimm die Anzahl im Feld mal die Zahl der Felder. | Du nimmst die Anzahl im Feld jetzt mal die Zahl der Felder. |
+| `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
+| `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
+| `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
+| `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
+| `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
+| `roemisch-falsch-abgezogen` | Zieht bei römischen Zahlzeichen ein Zeichen ab, das man nicht abziehen darf (IC für 99, VX für 5). | Abgezogen wird nur I vor V und X, X vor L und C, C vor D und M. | Du weißt jetzt, welche Zeichen man abziehen darf. |
+| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen. | Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen. | Du rechnest jetzt mit dem Wert jedes römischen Zeichens. |
+| `gerade-begrenzt` | Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt. | Eine Strecke hat zwei Endpunkte, ein Strahl einen Anfangspunkt, eine Gerade hat kein Ende. | Du hältst Strecke, Strahl und Gerade jetzt auseinander. |
+| `laenge-kaestchen` | Zählt Kästchen und gibt sie als Zentimeter an (oder umgekehrt). | Im Heft sind 2 Kästchen 1 cm lang. Ein Kästchen ist 5 mm lang. | Du weißt jetzt: Zwei Kästchen im Heft sind ein Zentimeter. |
+| `lineal-nicht-null` | Liest am Lineal nur das Ende der Strecke ab, obwohl sie nicht bei 0 beginnt. | Schau auf den Anfang der Strecke: Bei welcher Zahl liegt er am Lineal? | Du schaust jetzt zuerst nach: Beginnt die Strecke am Lineal bei 0? |
+| `einheit-mm-cm` | Rechnet Zentimeter und Millimeter falsch um. | Ein Zentimeter sind 10 Millimeter. Rechne zuerst alles in Millimeter um. | Du weißt jetzt: Ein Zentimeter hat 10 Millimeter. |
+| `senkrecht-lotrecht` | Meint, „senkrecht“ heißt von oben nach unten, und erkennt rechte Winkel in schräger Lage nicht. | Senkrecht zueinander heißt: Die Linien bilden einen rechten Winkel. Dreh das Blatt in Gedanken. | Du weißt jetzt: Senkrecht zueinander heißt im rechten Winkel, egal in welcher Richtung. |
+| `parallel-gleichlang` | Hält Linien nur für parallel, wenn sie gleich lang sind oder genau untereinander liegen, oder hält Linien für parallel, die sich im Bild nur nicht treffen. | Parallele Linien haben überall den gleichen Abstand. Verlängere sie in Gedanken. | Du weißt jetzt: Parallel heißt überall gleicher Abstand, egal wie lang die Linien sind. |
+| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand. | Du hältst senkrecht und parallel jetzt auseinander. |
+| `koord-vertauscht` | Vertauscht im Koordinatensystem die beiden Koordinaten (erst nach oben, dann nach rechts). | Die erste Zahl sagt, wie weit es nach rechts geht. Die zweite Zahl sagt, wie weit es nach oben geht. | Du gehst im Koordinatensystem jetzt erst nach rechts und dann nach oben. |
+| `koord-ab-eins` | Beginnt im Koordinatensystem bei 1 statt bei 0 zu zählen und landet ein Kästchen daneben. | Die Achsen beginnen bei 0. Zähle die Schritte, nicht die Linien. | Du beginnst im Koordinatensystem jetzt bei 0 zu zählen. |
+| `abstand-schraeg` | Misst den Abstand zu einer Geraden schräg statt auf der Senkrechten. | Der Abstand ist der kürzeste Weg. Er steht immer senkrecht auf der Geraden. | Du misst den Abstand jetzt auf dem kürzesten Weg, im rechten Winkel zur Linie. |
+| `spiegel-verschoben` | Verschiebt die Figur auf die andere Seite der Achse, statt sie zu spiegeln. | Beim Spiegeln wird die Figur umgeklappt. Was nah an der Achse liegt, bleibt nah an der Achse. | Du spiegelst jetzt und verschiebst die Figur nicht mehr nur. |
+| `spiegel-abstand` | Setzt den Bildpunkt in einem anderen Abstand zur Symmetrieachse als den Punkt. | Zähle die Kästchen vom Punkt bis zur Achse. Genauso weit geht es auf der anderen Seite. | Du zählst beim Spiegeln jetzt den Abstand zur Symmetrieachse. |
+| `diagonale-als-achse` | Hält die Diagonale eines Rechtecks oder eine Linie durch ein Parallelogramm für eine Symmetrieachse. | Falte in Gedanken an der Linie. Liegen beide Hälften genau aufeinander? | Du prüfst eine Symmetrieachse jetzt durch Falten in Gedanken. |
+| `punkt-achsen-verwechselt` | Verwechselt Achsensymmetrie (umklappen) und Punktsymmetrie (halbe Drehung). | Achsensymmetrisch: umklappen an einer Linie. Punktsymmetrisch: eine halbe Drehung um einen Punkt. | Du hältst Spiegeln an einer Achse und Drehen um einen Punkt jetzt auseinander. |
+| `sonderfall-uebersehen` | Sieht nicht, dass ein Quadrat auch ein Rechteck ist (oder eine Raute auch ein Parallelogramm). | Prüfe die Eigenschaften: Hat die Figur alles, was die andere Figur braucht? | Du weißt jetzt: Ein Quadrat ist auch ein besonderes Rechteck. |
+| `lage-prototyp` | Erkennt eine Figur nur in der gewohnten Lage (ein gedrehtes Quadrat gilt als Raute). | Dreh das Blatt in Gedanken. Die Figur bleibt dieselbe. | Du erkennst eine Figur jetzt auch in gedrehter Lage. |
+| `viereck-eigenschaft` | Ordnet einem Viereck Eigenschaften zu, die es nicht hat, oder verwechselt die Namen der Vierecke. | Prüfe der Reihe nach: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? | Du prüfst bei einem Viereck jetzt Seiten und rechte Winkel einzeln nach. |
+| `umrechnungszahl` | Wandelt mit der falschen Umrechnungszahl um (100 statt 1000, 100 statt 60). | Welche Umrechnungszahl gehört zu diesen beiden Einheiten? Schau auf den Merkzettel. | Du nimmst beim Umwandeln jetzt die richtige Umrechnungszahl. |
+| `umrechnungsrichtung` | Rechnet beim Umwandeln in die falsche Richtung (teilt, statt malzunehmen, oder umgekehrt). | Ist die neue Einheit kleiner? Dann wird die Zahl davor größer. | Du weißt jetzt: Bei der kleineren Einheit steht die größere Zahl. |
+| `zeit-zehnersystem` | Rechnet bei der Zeit wie im Zehnersystem (1 h als 100 min, 50 min und 20 min als 70 min ohne neue Stunde). | Eine Stunde hat 60 Minuten, nicht 100. Rechne bis zur vollen Stunde und dann weiter. | Du rechnest bei der Zeit jetzt mit 60 Minuten für eine Stunde. |
+| `zeitpunkt-zeitspanne` | Verwechselt Zeitpunkt und Zeitspanne oder rechnet in die falsche Richtung auf der Zeitleiste. | Ein Zeitpunkt sagt wann, eine Zeitspanne sagt wie lange. Was ist hier gefragt? | Du unterscheidest jetzt Zeitpunkt und Zeitspanne. |
+| `komma-falsch-gelesen` | Liest die Stellen nach dem Komma falsch (3,5 € als 3 € 5 ct, 1,5 km als 1 km 5 m). | Was bedeuten die Ziffern nach dem Komma? Schreibe die Größe mit zwei Einheiten. | Du liest die Ziffern nach dem Komma jetzt richtig. |
+| `masszahlen-addiert` | Verrechnet die Zahlen verschiedener Einheiten, ohne umzuwandeln (2 m und 50 cm als 52). | Die Einheiten sind verschieden. Wandle zuerst in dieselbe Einheit um. | Du wandelst jetzt erst in dieselbe Einheit um und rechnest dann. |
+| `einheit-fehlt` | Gibt die Einheit nicht an oder wählt eine Einheit, die nicht zur Größe passt. | Zu einer Größe gehört eine Einheit. Welche passt hier? | Du schreibst jetzt zu jeder Größe die passende Einheit. |
+| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt). | Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu? | Du rechnest beim Maßstab jetzt in die richtige Richtung. |
+| `massstab-einheit` | Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um. | Dein Ergebnis steht noch in der Einheit der Karte. Wandle es in die gefragte Einheit um. | Du wandelst beim Maßstab das Ergebnis jetzt in die passende Einheit um. |
+| `groesse-ohne-vorstellung` | Hat keine tragfähige Vorstellung von der Größe und wählt eine unpassende Einheit oder Zahl. | Vergleiche mit etwas, das du kennst: Eine Tür ist 2 m hoch, eine Tafel Schokolade wiegt 100 g. | Du vergleichst eine Größe jetzt mit Dingen aus dem Alltag. |
+| `vergleich-nicht-genutzt` | Nennt beim Schätzen nur die Vergleichsgröße oder nur, wie oft sie hineinpasst. | Wie oft passt die Vergleichsgröße hinein? Rechne dann mal. | Du rechnest beim Schätzen jetzt mit der Vergleichsgröße weiter. |
+| `sach-frage-verfehlt` | Rechnet richtig, beantwortet aber nicht die gestellte Frage (nennt ein Zwischenergebnis oder eine andere Größe). | Lies die Frage noch einmal. Was genau ist gesucht? | Du liest am Ende jetzt noch einmal die Frage und prüfst deine Antwort. |
+| `rueckgeld-preis` | Nennt beim Rückgeld den Preis oder zählt zusammen, statt abzuziehen. | Rückgeld ist das, was übrig bleibt: der gegebene Betrag minus der Preis. | Du rechnest das Rückgeld jetzt als Unterschied aus. |
+| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie. | Du hältst Radius und Durchmesser jetzt auseinander. |
+| `kreis-mittelpunkt` | Zeichnet den Kreis nicht um den verlangten Mittelpunkt oder misst den Radius nicht vom Mittelpunkt aus. | Die Zirkelspitze gehört in den Mittelpunkt. Jeder Punkt der Kreislinie ist gleich weit davon entfernt. | Du setzt den Zirkel jetzt im Mittelpunkt ein. |
+| `winkel-schenkellaenge` | Hält einen Winkel für größer, weil seine Schenkel länger sind oder sein Bogen größer gezeichnet ist. | Die Größe eines Winkels hängt nicht von der Länge der Schenkel ab. Schau, wie weit sich die Schenkel öffnen. | Du weißt jetzt: Lange Schenkel machen einen Winkel nicht größer. |
+| `winkel-bezeichnung` | Liest die Bezeichnung eines Winkels falsch (Scheitel nicht in der Mitte von ∢ASB, Scheitel und Schenkel verwechselt). | Der Scheitel ist der Punkt, in dem beide Schenkel beginnen. In einem Winkelnamen aus drei Buchstaben steht er in der Mitte. | Du liest Namen von Winkeln jetzt richtig. |
+| `winkelart-grenze` | Ordnet einen Winkel der falschen Winkelart zu, vor allem an den Grenzen 90° und 180°. | Vergleiche mit 90° und 180°. Spitz ist kleiner als 90°, stumpf liegt zwischen 90° und 180°. | Du ordnest Winkel jetzt sicher der richtigen Art zu. |
+| `gestreckt-kein-winkel` | Hält einen gestreckten Winkel oder einen Vollwinkel nicht für einen Winkel. | Auch 180° und 360° sind Winkel. Die Schenkel bilden dann eine Gerade oder liegen aufeinander. | Du weißt jetzt: Auch 180° und 360° sind Winkel. |
+| `rechter-winkel-lage` | Erkennt einen rechten Winkel nur, wenn ein Schenkel waagerecht liegt. | Dreh das Bild in Gedanken. Ein rechter Winkel bleibt ein rechter Winkel. | Du erkennst rechte Winkel jetzt in jeder Lage. |
+| `winkel-ohne-stuetze` | Schätzt einen Winkel deutlich daneben, ohne mit dem rechten Winkel zu vergleichen. | Vergleiche mit einem rechten Winkel: Ist der Winkel kleiner oder größer als 90°? Um wie viel ungefähr? | Du vergleichst beim Schätzen jetzt mit dem rechten Winkel. |
+| `skala-falsch` | Liest am Geodreieck die falsche Skala ab und erhält 180° minus den Winkel. | Lies auf der Skala ab, die auf dem einen Schenkel bei 0 beginnt. Passt die Zahl zu spitz oder stumpf? | Du liest am Geodreieck jetzt auf der richtigen Skala ab. |
+| `geodreieck-angelegt` | Legt das Geodreieck falsch an: Der Nullpunkt liegt nicht auf dem Scheitel, oder die lange Seite liegt nicht auf einem Schenkel. | Der Nullpunkt gehört genau auf den Scheitel. Die lange Seite liegt genau auf einem Schenkel. | Du legst das Geodreieck jetzt richtig an. |
+| `ueberstumpf-klein` | Gibt bei einem überstumpfen Winkel den kleinen Winkel an und rechnet nicht 360° minus. | Der Bogen zeigt den großen Winkel. Miss den kleinen Winkel und rechne 360° minus. | Du rechnest bei überstumpfen Winkeln jetzt 360° minus. |
+| `gradnetz-vertauscht` | Vertauscht im Gradnetz Breite und Länge. | Zuerst kommt die Breite: Wie weit nördlich oder südlich vom Äquator? Dann kommt die Länge. | Du nennst im Gradnetz jetzt zuerst die Breite und dann die Länge. |
+| `gradnetz-richtung` | Verwechselt im Gradnetz Nord und Süd oder Ost und West. | Nördlich vom Äquator heißt N, südlich heißt S. Östlich vom Längengrad 0° heißt O, westlich heißt W. | Du hältst Nord, Süd, Ost und West im Gradnetz jetzt auseinander. |
+| `dreieck-sonderfall` | Sieht nicht, dass ein gleichseitiges Dreieck auch gleichschenklig ist. | Prüfe die Eigenschaft: Hat das Dreieck mindestens zwei gleich lange Seiten? | Du weißt jetzt: Ein gleichseitiges Dreieck ist auch gleichschenklig. |
+| `dreieck-art` | Teilt ein Dreieck falsch ein oder verwechselt die Einteilung nach Seiten mit der nach Winkeln. | Prüfe der Reihe nach: Welche Seiten sind gleich lang? Gibt es einen rechten oder einen stumpfen Winkel? | Du teilst Dreiecke jetzt richtig nach Seiten und Winkeln ein. |
+| `winkelsumme` | Rechnet im Dreieck mit einer falschen Winkelsumme (zum Beispiel 360°). | In jedem Dreieck ergeben die drei Winkel zusammen 180°. | Du weißt jetzt: Die drei Winkel im Dreieck ergeben zusammen 180°. |
+| `umfang-flaeche-verwechselt` | Verwechselt Umfang und Flächeninhalt: rechnet den einen, wenn der andere gefragt ist. | Der Flächeninhalt sagt, wie viel Platz die Fläche hat. Der Umfang ist die Länge des Randes einmal ganz herum. | Du hältst Flächeninhalt und Umfang jetzt auseinander. |
+| `gleicher-umfang-gleiche-flaeche` | Meint, dass Figuren mit gleichem Umfang auch gleich großen Flächeninhalt haben (oder umgekehrt). | Zähle bei beiden Figuren nach. Ein langes, schmales Rechteck kann denselben Umfang haben wie ein Quadrat und trotzdem viel kleiner sein. | Du weißt jetzt: Gleicher Umfang heißt nicht gleich große Fläche. |
+| `umfang-halb` | Rechnet beim Umfang nur a + b statt 2 · a + 2 · b und vergisst die beiden anderen Seiten. | Ein Rechteck hat vier Seiten. Zwei sind a lang, zwei sind b lang. | Du zählst beim Umfang jetzt alle vier Seiten. |
+| `randkaestchen-gezaehlt` | Zählt beim Umfang die Kästchen am Rand statt der Kästchenseiten auf dem Rand. | Fahre mit dem Finger auf dem Rand entlang und zähle die Kästchenseiten. An einer Ecke zählen zwei Seiten. | Du zählst beim Umfang jetzt die Kästchenseiten am Rand. |
+| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
+| `umrechnungszahl-flaeche` | Wandelt Flächeneinheiten mit der Umrechnungszahl 10 oder 1000 um statt mit 100. | Bei Flächen ist die Umrechnungszahl 100: 1 cm² sind 100 mm², 1 m² sind 100 dm². | Du nimmst bei Flächen jetzt die Umrechnungszahl 100. |
+| `einheiten-gemischt-multipliziert` | Multipliziert Seiten in verschiedenen Einheiten, ohne umzuwandeln (2 m · 50 cm = 100). | Die Seiten haben verschiedene Einheiten. Wandle zuerst beide in dieselbe Einheit um. | Du wandelst die Seiten jetzt erst in dieselbe Einheit um. |
+| `innere-linie-im-umfang` | Zählt bei zusammengesetzten Figuren Linien im Inneren zum Umfang. | Der Umfang ist nur der äußere Rand. Die Linien, mit denen du zerlegt hast, gehören nicht dazu. | Du zählst beim Umfang jetzt nur den äußeren Rand. |
+| `teilflaeche-doppelt` | Zählt beim Zerlegen eine Teilfläche doppelt oder lässt eine weg. | Färbe oder nummeriere jede Teilfläche. Jede wird genau einmal gezählt. | Du zählst jede Teilfläche jetzt genau einmal. |
+| `loch-nicht-abgezogen` | Zieht bei einer Figur mit Loch das Loch nicht vom Flächeninhalt ab. | Rechne zuerst die ganze Fläche aus. Ziehe dann das Loch ab. | Du ziehst das Loch jetzt vom Flächeninhalt ab. |
+| `bruch-vertauscht` | Vertauscht Zähler und Nenner. | Der Nenner steht unten und nennt alle Teile. Der Zähler steht oben und zählt die gemeinten Teile. | Du schreibst den Zähler jetzt oben und den Nenner unten. |
+| `bruch-teil-zu-rest` | Vergleicht die gefärbten Teile mit den ungefärbten statt mit allen Teilen (3 von 8 gefärbt als drei Fünftel). | Zähle für den Nenner alle Teile des Ganzen, die gefärbten und die weißen. | Du zählst beim Nenner jetzt alle Teile des Ganzen. |
+| `bruch-ungleiche-teile` | Zählt ungleich große Teile als Bruchteil. | Ein Bruch braucht gleich große Teile. Schau genau hin: Sind alle Teile gleich groß? | Du achtest jetzt auf gleich große Teile. |
+| `bruch-nenner-groesse` | Hält den Bruch mit dem größeren Nenner für größer (ein Achtel größer als ein Viertel). | Bei mehr Teilen wird jedes Teil kleiner. Stell dir eine Pizza für 4 und eine für 8 Kinder vor. | Du weißt jetzt: Ein größerer Nenner macht die Teile kleiner. |
+| `bruchteil-zaehler-vergessen` | Teilt beim Bruchteil einer Größe nur durch den Nenner und nimmt nicht mit dem Zähler mal. | Du hast erst einen Teil. Wie viele Teile sind gemeint? Nimm mit dem Zähler mal. | Du nimmst nach dem Teilen jetzt noch mit dem Zähler mal. |
+| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist. | Du hältst das Ganze und den Teil jetzt auseinander. |
+| `dezimal-wie-natuerlich` | Liest die Nachkommastellen wie eine natürliche Zahl (0,15 größer als 0,5, weil 15 größer als 5 ist). | Vergleiche Stelle für Stelle: zuerst die Zehntel, dann die Hundertstel. | Du vergleichst Dezimalzahlen jetzt Stelle für Stelle. |
+| `dezimal-stelle` | Verwechselt die Stellen nach dem Komma (0,5 als fünf Hundertstel, 0,05 als fünf Zehntel). | Die erste Stelle nach dem Komma sind die Zehntel, die zweite die Hundertstel. | Du hältst Zehntel und Hundertstel jetzt auseinander. |
+| `dezimal-endnull` | Meint, eine Null am Ende ändere den Wert der Dezimalzahl (0,50 größer als 0,5). | 0,5 und 0,50 sind gleich viel: 5 Zehntel sind 50 Hundertstel. | Du weißt jetzt: Eine Null am Ende ändert die Dezimalzahl nicht. |
+| `bruch-als-komma` | Schreibt Zähler und Nenner einfach mit Komma hintereinander (ein Viertel als 0,4 oder 1,4). | Wie viele Zehntel oder Hundertstel sind es? Erst dann kannst du die Dezimalzahl schreiben. | Du schreibst einen Bruch jetzt über Zehntel oder Hundertstel als Dezimalzahl. |
+| `erweitern-nur-ein-teil` | Erweitert oder kürzt nur den Zähler oder nur den Nenner. | Zähler und Nenner gehören zusammen. Rechne bei beiden mit derselben Zahl. | Du rechnest beim Erweitern und Kürzen jetzt mit Zähler und Nenner. |
+| `erweitern-addiert` | Zählt beim Erweitern dieselbe Zahl zu Zähler und Nenner dazu, statt malzunehmen (aus drei Vierteln werden fünf Sechstel). | Beim Erweitern nimmst du Zähler und Nenner mit derselben Zahl mal. Dazuzählen ändert den Wert. | Du nimmst beim Erweitern jetzt mal und zählst nichts dazu. |
+| `erweitern-kuerzen-verwechselt` | Verwechselt Erweitern und Kürzen oder rechnet in die falsche Richtung. | Erweitern heißt malnehmen: Die Zahlen werden größer. Kürzen heißt teilen: Die Zahlen werden kleiner. | Du weißt jetzt: Erweitern heißt malnehmen und Kürzen heißt teilen. |
+| `kuerzen-nicht-vollstaendig` | Kürzt nicht vollständig: Zähler und Nenner haben noch einen gemeinsamen Teiler. | Prüfe noch einmal: Lassen sich Zähler und Nenner noch durch dieselbe Zahl teilen? | Du kürzt jetzt so weit wie möglich. |
+| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
+| `gemischt-umwandeln` | Wandelt gemischte Zahl und Bruch falsch um: schreibt die Ziffern nebeneinander oder zählt die Ganzen nur zum Zähler dazu. | Ein Ganzes hat so viele Teile, wie der Nenner sagt. Rechne die Ganzen zuerst in solche Teile um. | Du rechnest die Ganzen jetzt erst in Bruchteile um. |
+| `bruchstrahl-striche` | Zählt am Zahlenstrahl die Teilstriche statt der Abstände und nennt deshalb einen falschen Nenner. | Zähle die Abstände von 0 bis 1, nicht die Striche. So viele Teile hat das Ganze. | Du zählst am Zahlenstrahl jetzt die Abstände bis zur 1. |
+| `bruch-add-zaehler-nenner` | Addiert oder subtrahiert Zähler und Nenner getrennt (ein Halbes plus ein Drittel als zwei Fünftel). | Der Nenner sagt nur, wie groß die Teile sind. Er wird nicht mitgerechnet. Sind die Brüche gleichnamig? | Du lässt beim Addieren jetzt den Nenner stehen und rechnest nur mit den Zählern. |
+| `bruch-add-ungleichnamig` | Addiert oder subtrahiert die Zähler, ohne die Brüche vorher gleichnamig zu machen, oder erweitert dabei nur den Nenner. | Die Teile sind verschieden groß. Erweitere zuerst so, dass beide Brüche denselben Nenner haben. | Du machst Brüche jetzt erst gleichnamig und addierst dann. |
+| `bruch-mal-nenner-mit` | Nimmt beim Vervielfachen auch den Nenner mit der Zahl mal (dreimal zwei Fünftel als sechs Fünfzehntel). | Die Teile bleiben gleich groß, es werden nur mehr. Nimm nur den Zähler mal. | Du nimmst beim Vervielfachen jetzt nur den Zähler mal. |
+| `bruch-mal-wie-plus` | Überträgt die Regel vom Addieren auf das Multiplizieren: macht gleichnamig und multipliziert nur die Zähler, oder addiert statt zu multiplizieren. | Beim Malnehmen brauchst du keinen gemeinsamen Nenner: Zähler mal Zähler und Nenner mal Nenner. | Du rechnest beim Malnehmen jetzt Zähler mal Zähler und Nenner mal Nenner. |
+| `bruch-teilen-nenner-geteilt` | Teilt beim Dividieren durch eine Zahl den Nenner oder nimmt den Zähler mal, statt den Zähler zu teilen oder den Nenner malzunehmen. | Beim Teilen wird jeder Anteil kleiner. Teile den Zähler, oder nimm den Nenner mal. | Du weißt jetzt: Beim Teilen wird der Nenner größer oder der Zähler kleiner. |
+| `bruch-kehrwert` | Bildet beim Dividieren keinen Kehrwert, den Kehrwert vom falschen Bruch oder von beiden Brüchen. | Nur der Bruch hinter dem Geteiltzeichen wird umgedreht. Dann wird malgenommen. | Du drehst beim Teilen jetzt den zweiten Bruch um. |
+| `gemischt-getrennt-mal` | Multipliziert oder dividiert bei gemischten Zahlen die Ganzen und die Bruchteile getrennt. | Wandle die gemischte Zahl zuerst in einen Bruch um. Rechne erst dann. | Du wandelst gemischte Zahlen vor dem Malnehmen jetzt in Brüche um. |
+| `gemischt-kleiner-von-groesser` | Zieht bei gemischten Zahlen den kleineren Bruchteil vom größeren ab, statt ein Ganzes umzuwandeln. | Der Bruch reicht nicht zum Abziehen. Wandle ein Ganzes in Bruchteile um. | Du wandelst beim Abziehen jetzt ein Ganzes um. |
+| `mal-macht-groesser` | Meint, Multiplizieren vergrößert immer und Dividieren verkleinert immer. | Die Hälfte von etwas ist weniger. Malnehmen mit einem Bruch unter 1 macht kleiner, Teilen durch ihn macht größer. | Du weißt jetzt: Malnehmen mit einem Bruch unter 1 macht kleiner. |
+| `negativ-groesser` | Hält bei negativen Zahlen die mit dem größeren Betrag für größer (−8 > −3). | Schau auf die Zahlengerade: Die Zahl weiter links ist kleiner. Bei −8 ist es kälter als bei −3. | Du weißt jetzt: Links auf der Zahlengeraden steht die kleinere Zahl. |
+| `betrag-gegenzahl` | Verwechselt Betrag und Gegenzahl oder gibt einen negativen Betrag an. | Der Betrag ist der Abstand zur Null, er ist nie negativ. Die Gegenzahl liegt auf der anderen Seite der Null. | Du unterscheidest jetzt den Abstand zur Null und die Gegenzahl. |
+| `betraege-addiert` | Addiert bei verschiedenen Vorzeichen die Beträge (−5 + 3 wird zu 8 oder −8). | Starte auf der Zahlengeraden bei der ersten Zahl. Plus geht nach rechts. Wo landest du? | Du schaust beim Addieren jetzt auf die Vorzeichen. |
+| `minus-minus-uebersehen` | Übersieht beim Subtrahieren einer negativen Zahl das doppelte Minus (3 − (−5) wird zu −2). | Eine negative Zahl abziehen heißt: ihre Gegenzahl addieren. Aus − (−5) wird + 5. | Du machst aus Minus und Minus jetzt ein Plus. |
+| `minus-mal-minus` | Rechnet Minus mal Minus zu Minus. | Bestimme zuerst das Vorzeichen: Zwei gleiche Vorzeichen ergeben Plus, zwei verschiedene ergeben Minus. | Du weißt jetzt: Minus mal Minus ergibt Plus. |
+| `vorzeichen-division` | Teilt nur die Beträge und setzt beim Dividieren das falsche oder kein Vorzeichen. | Beim Dividieren gilt dieselbe Regel wie beim Multiplizieren: gleiche Vorzeichen Plus, verschiedene Vorzeichen Minus. | Du bestimmst beim Teilen jetzt zuerst das Vorzeichen. |
+| `minusklammer` | Lässt beim Auflösen einer Minusklammer die Zeichen in der Klammer stehen. | Steht ein Minus vor der Klammer, drehen sich alle Zeichen in der Klammer um. | Du drehst nach einem Minus vor der Klammer jetzt jedes Zeichen um. |
+| `vorzeichen-vergessen` | Rechnet mit den Beträgen richtig, gibt das Ergebnis aber ohne oder mit falschem Vorzeichen an. | Der Betrag stimmt. Prüfe noch das Vorzeichen: Liegt das Ergebnis links oder rechts von der Null? | Du schreibst jetzt das Vorzeichen zum Ergebnis. |
+| `richtung-vertauscht` | Geht an der Zahlengeraden in die falsche Richtung (Plus nach links, Minus nach rechts) oder verwechselt Zunahme und Abnahme. | Plus heißt: nach rechts, es wird mehr. Minus heißt: nach links, es wird weniger. | Du gehst bei Plus jetzt nach rechts und bei Minus nach links. |
+| `abstand-ueber-null` | Zieht beim Abstand zweier Zahlen mit verschiedenen Vorzeichen die Beträge voneinander ab, statt über die Null zu zählen. | Zähle die Schritte auf der Zahlengeraden: erst bis zur Null, dann weiter bis zur zweiten Zahl. | Du zählst den Abstand jetzt über die Null hinweg. |
+| `koord-vorzeichen` | Achtet im Koordinatensystem nicht auf das Vorzeichen einer Koordinate (links und rechts oder oben und unten verwechselt). | Eine negative x-Koordinate liegt links vom Nullpunkt. Eine negative y-Koordinate liegt unter dem Nullpunkt. | Du achtest bei jedem Punkt jetzt auf das Vorzeichen der Koordinaten. |
+| `nebenwinkel-gleich` | Hält Nebenwinkel für gleich groß oder übernimmt den bekannten Winkel, statt ihn zu 180° zu ergänzen. | Liegen die beiden Winkel nebeneinander an einer Geraden? Dann ergeben sie zusammen 180°. | Du weißt jetzt: Nebenwinkel ergeben zusammen 180°. |
+| `scheitel-neben-verwechselt` | Verwechselt Scheitelwinkel (gegenüber, gleich groß) und Nebenwinkel (nebeneinander, zusammen 180°). | Schau, wo die beiden Winkel liegen: gegenüber oder nebeneinander? | Du hältst Scheitelwinkel und Nebenwinkel jetzt auseinander. |
+| `stufen-wechsel-verwechselt` | Verwechselt Stufenwinkel und Wechselwinkel oder nimmt einen Winkel in der falschen Lage an der zweiten Geraden. | Stufenwinkel liegen an beiden Geraden an derselben Stelle. Wechselwinkel liegen auf verschiedenen Seiten der schneidenden Geraden. | Du hältst Stufenwinkel und Wechselwinkel jetzt auseinander. |
+| `ohne-parallele` | Wendet die Sätze über Stufen- und Wechselwinkel an, obwohl die Geraden nicht parallel sind, oder schließt aus fast gleichen Winkeln auf Parallelität. | Stufen- und Wechselwinkel sind nur an parallelen Geraden gleich groß. Prüfe zuerst, ob die Geraden parallel sind. | Du prüfst jetzt zuerst: Sind die Geraden parallel? |
+| `gestreckt-voll` | Verwechselt den gestreckten Winkel (180°) mit dem Vollwinkel (360°). | Winkel nebeneinander an einer Geraden ergeben 180°. Erst rundherum um einen Punkt sind es 360°. | Du weißt jetzt: An einer Geraden sind es 180° und rundherum 360°. |
+| `basiswinkel-falsch` | Hält im gleichschenkligen Dreieck die falschen Winkel für gleich groß (zum Beispiel den Winkel an der Spitze und einen Basiswinkel). | Die gleich großen Winkel liegen an der Basis, also an der Seite, die nicht Schenkel ist. | Du findest die Basiswinkel jetzt an der Basis. |
+| `seite-ecke-vertauscht` | Verwechselt die Bezeichnungen im Dreieck: Die Seite a liegt nicht der Ecke A gegenüber oder der Winkel α nicht bei A. | Die Seite a liegt der Ecke A gegenüber. Der Winkel α liegt bei der Ecke A. | Du weißt jetzt: Die Seite a liegt der Ecke A gegenüber. |
+| `kongruenz-verwechselt` | Wählt den falschen Kongruenzsatz, weil die Lage des Winkels zu den Seiten nicht beachtet wird (sws und wsw, sws und SsW). | Schau genau: Liegt der Winkel zwischen den beiden Seiten, oder liegt die Seite zwischen den beiden Winkeln? | Du erkennst jetzt, welcher Kongruenzsatz passt. |
+| `drei-winkel-eindeutig` | Meint, drei Winkel legen ein Dreieck eindeutig fest. | Zeichne zwei Dreiecke mit denselben Winkeln, eins klein und eins groß. Sind sie deckungsgleich? | Du weißt jetzt: Drei Winkel legen die Größe eines Dreiecks nicht fest. |
+| `dreiecksungleichung` | Hält ein Dreieck für konstruierbar, obwohl zwei Seiten zusammen nicht länger als die dritte sind. | Lege die beiden kürzeren Seiten an die längste. Treffen sie sich, wenn sie zusammen nur so lang sind? | Du prüfst jetzt: Zwei Seiten zusammen müssen länger als die dritte sein. |
+| `hoehe-nicht-senkrecht` | Zeichnet die Höhe nicht senkrecht zur Seite (zum Beispiel senkrecht zum Heftrand oder zur Seitenmitte). | Die Höhe steht senkrecht auf der Seite. Lege das Geodreieck mit der Mittellinie auf die Seite. | Du zeichnest die Höhe jetzt senkrecht zur Seite. |
+| `hoehe-falsche-seite` | Zeichnet die Höhe von der falschen Ecke oder auf die falsche Seite, oder verlängert die Seite beim stumpfwinkligen Dreieck nicht. | Die Höhe h_c geht von der Ecke C aus und steht senkrecht auf der Seite c. Liegt ihr Fußpunkt außerhalb, verlängere die Seite. | Du zeichnest die Höhe jetzt von der richtigen Ecke aus. |
+| `mittelsenkrechte-nicht-mittig` | Zeichnet eine Senkrechte zur Strecke, die nicht durch die Mitte geht, oder eine Gerade durch die Mitte, die nicht senkrecht ist. | Die Mittelsenkrechte geht durch die Mitte der Strecke und steht senkrecht auf ihr. | Du zeichnest die Mittelsenkrechte jetzt genau durch die Mitte. |
+| `winkelhalbierende-seitenmitte` | Zeichnet statt der Winkelhalbierenden die Linie von der Ecke zur Mitte der gegenüberliegenden Seite. | Die Winkelhalbierende teilt den Winkel in zwei gleich große Winkel. Sie trifft die Gegenseite meist nicht in der Mitte. | Du weißt jetzt: Die Winkelhalbierende teilt den Winkel und nicht die Seite. |
+| `thales-durchmesser` | Sucht den rechten Winkel an der falschen Ecke oder nimmt eine Sehne, die nicht durch den Mittelpunkt geht, als Durchmesser des Thaleskreises. | Der rechte Winkel liegt an der Ecke auf dem Halbkreis. Die beiden anderen Ecken sind die Enden des Durchmessers. | Du findest den rechten Winkel jetzt gegenüber vom Durchmesser. |
+| `ortslinie-verwechselt` | Verwechselt die Ortslinien: Kreis (fester Abstand zu einem Punkt), Mittelsenkrechte (gleicher Abstand zu zwei Punkten), Winkelhalbierende (gleicher Abstand zu zwei Geraden), Parallele (fester Abstand zu einer Geraden). | Lies die Bedingung genau: Abstand zu einem Punkt, zu zwei Punkten oder zu Geraden? | Du weißt jetzt, welche Ortslinie zu welcher Bedingung gehört. |
+| `tangente-nicht-senkrecht` | Zeichnet die Tangente nicht senkrecht zum Radius im Berührpunkt. | Die Tangente berührt den Kreis in einem Punkt. Dort steht sie senkrecht auf dem Radius. | Du weißt jetzt: Die Tangente steht senkrecht auf dem Radius. |
+| `umkreis-inkreis-verwechselt` | Verwechselt Umkreis (Schnittpunkt der Mittelsenkrechten, durch die Ecken) und Inkreis (Schnittpunkt der Winkelhalbierenden, berührt die Seiten). | Der Umkreis geht durch alle Ecken. Der Inkreis berührt alle Seiten von innen. | Du hältst Umkreis und Inkreis jetzt auseinander. |
+| `innen-aussen-verwechselt` | Achtet nicht darauf, ob ein Punkt innerhalb oder außerhalb liegen soll (Kreis, Dreieck, Bereich). | Überlege genau: innen, außen oder genau auf der Linie? Eine Skizze hilft dir. | Du achtest jetzt darauf: Liegt der Punkt innen oder außen? |
+| `konstruktion-reihenfolge` | Bringt die Schritte einer Konstruktion oder einer Begründung in eine Reihenfolge, in der ein Schritt etwas benutzt, das es noch nicht gibt. | Prüfe jeden Schritt: Gibt es schon alles, was du dafür brauchst? | Du ordnest die Schritte einer Konstruktion jetzt richtig. |
+| `ecken-kanten-verwechselt` | Verwechselt Ecken, Kanten und Flächen eines Körpers (zählt zum Beispiel Kanten statt Ecken). | Ecken sind Punkte, Kanten sind Linien, Flächen sind die Seiten. Zeige beim Zählen auf jedes Teil. | Du hältst Ecken, Kanten und Flächen jetzt auseinander. |
+| `verdeckt-nicht-gezaehlt` | Zählt nur die Ecken, Kanten oder Flächen, die im Bild sichtbar sind. | Denk an die Rückseite: Was ist hinten verdeckt? Die gestrichelten Linien helfen dir. | Du zählst jetzt auch, was hinten verdeckt ist. |
+| `verdeckte-kante-durchgezogen` | Zeichnet verdeckte Kanten im Schrägbild durchgezogen oder lässt sie weg. | Kanten, die man von vorne nicht sieht, werden gestrichelt gezeichnet. Sie gehören trotzdem zum Bild. | Du zeichnest verdeckte Kanten jetzt gestrichelt. |
+| `tiefe-nicht-verkuerzt` | Zeichnet die Kanten nach hinten im Schrägbild nicht verkürzt oder nicht im Winkel von 45°. | 1 cm nach hinten ist eine Kästchendiagonale: ein Kästchen nach rechts und eins nach oben. | Du zeichnest Kanten nach hinten jetzt schräg und verkürzt. |
+| `netz-nur-gezaehlt` | Prüft beim Netz nur, ob die Zahl der Flächen stimmt, nicht, wie sie liegen. | Falte das Netz in Gedanken. Liegen zwei Flächen aufeinander, fehlt eine andere. | Du prüfst jetzt beim Netz auch die Lage der Flächen. |
+| `riss-verwechselt` | Verwechselt die Ansichten: Grundriss (von oben), Aufriss (von vorne) und Seitenriss (von links). | Stell dir vor, du schaust genau von oben, von vorne oder von links auf den Körper. | Du hältst die Ansichten von vorne, oben und der Seite jetzt auseinander. |
+| `riss-gespiegelt` | Zeichnet eine Ansicht spiegelverkehrt oder von der falschen Seite (zum Beispiel von hinten statt von vorne). | Was links vorne steht, steht in der Ansicht von vorne auch links. | Du zeichnest die Ansicht jetzt nicht mehr spiegelverkehrt. |
+| `wuerfel-verdeckt` | Zählt bei Würfelbauten nur die sichtbaren Würfel und vergisst verdeckte Würfel darunter oder dahinter. | Zähle Schicht für Schicht. Ein Würfel oben braucht einen Würfel darunter. | Du zählst jetzt auch verdeckte Würfel mit. |
+| `netz-ecken-gezaehlt` | Zählt Ecken oder Kanten im Netz statt am gefalteten Körper. | Beim Falten treffen sich mehrere Ecken des Netzes in einer Ecke des Körpers. | Du zählst Ecken jetzt am fertigen Körper und nicht im Netz. |
+| `prisma-pyramide` | Verwechselt Prisma (zwei gleiche Vielecke, Rechtecke an den Seiten) und Pyramide (ein Vieleck, Dreiecke bis zur Spitze). | Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma. | Du hältst Prisma und Pyramide jetzt auseinander. |
+| `name-nach-seitenflaeche` | Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche. | Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken. | Du benennst den Körper jetzt nach seiner Grundfläche. |
+| `gegenueber-benachbart` | Hält im Würfelnetz benachbarte Flächen für gegenüberliegend. | Zwei Flächen, die eine Kante gemeinsam haben, liegen nebeneinander. Gegenüber liegt die Fläche, die die andere nicht berührt. | Du findest gegenüberliegende Flächen jetzt sicher. |
+| `runde-koerper-zaehlen` | Zählt bei Zylinder und Kegel die gekrümmte Fläche oder die Kreislinien nicht mit oder hält die Spitze für eine Kante. | Eine gekrümmte Fläche ist auch eine Fläche. Eine Kante ist dort, wo zwei Flächen zusammenstoßen. | Du zählst Flächen und Kanten an runden Körpern jetzt richtig. |
+| `koerper-verwechselt` | Verwechselt Körperformen (zum Beispiel Zylinder und Kegel oder Quader und Prisma). | Schau auf die Flächen: Wie viele sind es, sind sie eben oder gekrümmt? | Du erkennst die Körper jetzt an ihren Flächen. |
+| `wuerfel-kein-quader` | Meint, ein Würfel sei kein Quader. | Ein Quader hat sechs Rechtecke als Flächen. Ein Quadrat ist ein besonderes Rechteck. Also ist jeder Würfel ein Quader. | Du weißt jetzt: Jeder Würfel ist auch ein Quader. |
+| `kanten-teilweise` | Nimmt bei der Kantenlänge eines Quaders nur die sichtbaren oder nur drei Kanten statt aller zwölf. | Ein Quader hat 12 Kanten, je 4 gleich lange. Rechne jede Länge viermal. | Du nimmst jetzt alle 12 Kanten mit. |
+| `kante-falsch-abgelesen` | Liest die Länge an einer Kante ab, die nicht parallel zur gesuchten Kante ist. | Gleich lange Kanten eines Quaders sind parallel. Suche die beschriftete Kante, die in dieselbe Richtung zeigt. | Du findest jetzt die gleich lange Kante. |
+| `kippen-richtung` | Kippt einen Körper in Gedanken in die falsche Richtung. | Lege einen Gegenstand vor dich und kippe ihn wirklich. Welche Fläche liegt danach unten? | Du kippst den Körper jetzt in die richtige Richtung. |
+| `dezimal-mehr-ziffern` | Hält die Dezimalzahl mit mehr Nachkommastellen für größer (0,705 viel größer als 0,7, 0,45 größer als 0,5). | Schreibe beide Zahlen mit gleich vielen Stellen nach dem Komma. Vergleiche dann Stelle für Stelle. | Du weißt jetzt: Mehr Ziffern machen eine Dezimalzahl nicht größer. |
+| `drittel-als-zehntel` | Schreibt ein Drittel als 0,3 oder zwei Drittel als 0,6, als ob der Nenner 10 wäre. | Rechne 1 : 3. Die Division geht nicht auf: Die 3 wiederholt sich immer weiter. | Du weißt jetzt: Ein Drittel ist nicht 0,3. |
+| `runden-abschneiden` | Schneidet die Stellen hinter der Rundungsstelle einfach ab, statt zu runden (4,38 auf Zehntel wird 4,3). | Schau auf die Ziffer rechts neben der Rundungsstelle. Ist sie 5 oder mehr, rundest du auf. | Du rundest jetzt, statt nur abzuschneiden. |
+| `prozent-als-zaehler` | Nimmt den Zähler des Bruchs als Prozentzahl (3⁄5 als 3 %). | Prozent heißt Hundertstel. Erweitere den Bruch zuerst auf den Nenner 100. | Du rechnest einen Anteil jetzt erst in Hundertstel um. |
+| `periode-zu-frueh` | Setzt den Periodenstrich auch über Ziffern, die sich nicht wiederholen (1⁄6 als 0,1̅6̅ statt 0,16̅). | Schau genau: Welche Ziffern wiederholen sich immer wieder? Nur über sie kommt der Strich. | Du setzt den Strich jetzt nur über die sich wiederholenden Ziffern. |
+| `komma-nicht-untereinander` | Schreibt die Zahlen beim schriftlichen Addieren und Subtrahieren rechtsbündig statt Komma unter Komma. | Schreibe Komma unter Komma. Dann stehen Zehntel unter Zehnteln und Hundertstel unter Hundertsteln. | Du schreibst jetzt Komma unter Komma. |
+| `mal-komma-wie-plus` | Setzt das Komma beim Multiplizieren wie beim Addieren (0,4 · 0,2 = 0,8). | Zähle die Stellen nach dem Komma in beiden Faktoren zusammen. So viele Stellen hat das Ergebnis. | Du zählst jetzt die Stellen nach dem Komma in beiden Faktoren zusammen. |
+| `stufe-null-angehaengt` | Hängt beim Multiplizieren mit 10, 100, 1000 eine Null an, statt das Komma zu verschieben (3,45 · 10 = 3,450). | Eine Null am Ende ändert eine Dezimalzahl nicht. Verschiebe das Komma um so viele Stellen, wie die Stufenzahl Nullen hat. | Du verschiebst jetzt das Komma, statt eine Null anzuhängen. |
+| `komma-falsche-richtung` | Verschiebt das Komma in die falsche Richtung (mal 10 nach links, durch 10 nach rechts). | Mal 10 macht die Zahl größer: Das Komma wandert nach rechts. Durch 10 macht sie kleiner: Es wandert nach links. | Du verschiebst das Komma jetzt in die richtige Richtung. |
+| `div-ein-komma-verschoben` | Verschiebt beim Dividieren durch eine Dezimalzahl das Komma nur im Divisor. | Verschiebe das Komma im Dividenden und im Divisor um gleich viele Stellen. Dann bleibt das Ergebnis gleich. | Du verschiebst das Komma jetzt in beiden Zahlen gleich weit. |
+| `div-komma-vergessen` | Setzt beim Dividieren das Komma im Ergebnis nicht oder an der falschen Stelle. | Setze im Ergebnis das Komma, sobald du beim Dividenden das Komma überschreitest. Prüfe mit einem Überschlag. | Du setzt jetzt das Komma im Ergebnis an der richtigen Stelle. |
+| `endnull-nicht-ergaenzt` | Ergänzt beim Subtrahieren keine Endnullen und schreibt die Ziffern der unteren Zahl einfach ab (5 − 2,35 = 3,35). | Ergänze oben Endnullen, bis beide Zahlen gleich viele Stellen nach dem Komma haben. Dann ziehe Stelle für Stelle ab. | Du ergänzt jetzt Endnullen, bevor du abziehst. |
+| `div-macht-kleiner` | Meint, Dividieren macht immer kleiner, auch beim Teilen durch eine Zahl kleiner als 1. | Überlege, wie oft der Divisor in die Zahl passt. 0,5 passt in 3 sechsmal hinein. | Du weißt jetzt: Teilen durch eine Zahl unter 1 macht größer. |
+| `periode-abgebrochen` | Bricht eine periodische Dezimalzahl ab und schreibt sie ohne Periode (2⁄3 als 0,6 oder 0,66). | Rechne weiter: Kommt derselbe Rest wieder, wiederholen sich die Ziffern ohne Ende. Dann setzt du den Strich. | Du erkennst jetzt endlos wiederholte Ziffern und schreibst sie als Periode. |
+| `oberflaeche-drei-flaechen` | Addiert beim Oberflächeninhalt nur drei Flächen statt sechs (vergisst die gegenüberliegenden Flächen). | Ein Quader hat sechs Flächen. Je zwei liegen sich gegenüber und sind gleich groß. Hast du jede Fläche zweimal genommen? | Du nimmst beim Oberflächeninhalt jetzt alle sechs Flächen mit. |
+| `volumen-oberflaeche-verwechselt` | Verwechselt Volumen und Oberflächeninhalt: berechnet das eine, wenn das andere gefragt ist. | Das Volumen sagt, wie viel hineinpasst. Der Oberflächeninhalt sagt, wie groß alle Flächen außen zusammen sind. Was ist gefragt? | Du hältst Volumen und Oberflächeninhalt jetzt auseinander. |
+| `einheit-art` | Wählt eine Einheit der falschen Art: cm² für ein Volumen, cm³ oder cm für eine Fläche. | Eine Länge misst du in cm, eine Fläche in cm², ein Volumen in cm³ oder in Litern. Welche Einheit passt hier? | Du nimmst jetzt cm² für Flächen und cm³ für Volumen. |
+| `einheit-verlangt` | Gibt das richtige Ergebnis in einer anderen Einheit an als verlangt. | Der Wert stimmt. Lies noch einmal, in welcher Einheit das Ergebnis stehen soll. | Du gibst das Ergebnis jetzt in der verlangten Einheit an. |
+| `volumen-kanten-addiert` | Addiert beim Volumen die drei Kantenlängen, statt sie zu multiplizieren. | Beim Volumen nimmst du mal: Länge mal Breite mal Höhe. | Du nimmst die drei Kanten beim Volumen jetzt mal. |
+| `einheiten-nicht-angeglichen` | Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg). | Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um. | Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest. |
+| `klebeflaeche-mitgezaehlt` | Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen. | Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teile sich berühren, ist keine Oberfläche. | Du zählst beim Oberflächeninhalt jetzt nur die Flächen außen. |
+| `liter-nicht-dm3` | Weiß nicht, dass 1 Liter 1 dm³ ist, oder setzt 1 Liter mit 1 cm³ oder 1 m³ gleich. | 1 Liter ist 1 dm³: ein Würfel mit 10 cm Kante. 1 Milliliter ist 1 cm³. | Du weißt jetzt: 1 Liter ist 1 dm³. |
+| `deckel-mitgerechnet` | Rechnet bei einem offenen Körper (ohne Deckel) alle sechs Flächen. | Lies noch einmal: Welche Fläche fehlt? Sie gehört nicht dazu. | Du lässt die offene Fläche jetzt weg. |
+| `volumen-waechst-wie-kante` | Meint, bei doppelter Kantenlänge verdoppeln sich auch Volumen und Oberflächeninhalt. | Probiere es an einem Würfel mit 1 cm und mit 2 cm Kante aus. Zähle die kleinen Würfel im großen. | Du weißt jetzt: Doppelte Kanten geben das achtfache Volumen. |
+| `je-mehr-proportional` | Hält jede Zuordnung „je mehr, desto mehr“ für proportional (auch mit Grundgebühr, Rabatt oder Alter und Größe). | Prüfe mit Zahlen: Gehört zum Doppelten genau das Doppelte? Nur dann ist die Zuordnung proportional. | Du prüfst jetzt: Gehört zum Doppelten wirklich das Doppelte? |
+| `prop-addiert` | Ergänzt eine proportionale Tabelle durch Addieren derselben Zahl statt durch Vervielfachen (2 → 5, also 4 → 7). | Wird der erste Wert doppelt so groß, wird auch der zweite doppelt so groß. Rechne mal, nicht plus. | Du rechnest in der Tabelle jetzt oben und unten mal dieselbe Zahl. |
+| `dreisatz-falsch-herum` | Rechnet im Dreisatz falsch herum: multipliziert, wo dividiert werden muss, oder umgekehrt. | Erst auf 1 zurück: Dafür teilst du. Dann auf den gesuchten Wert hoch: Dafür nimmst du mal. | Du teilst im Dreisatz jetzt zuerst und nimmst dann mal. |
+| `dreisatz-zwischenwert` | Gibt den Wert für 1 (den Zwischenschritt) als Ergebnis an. | Das ist erst der Wert für 1. Lies noch einmal, für wie viele gefragt ist, und rechne die dritte Zeile. | Du rechnest im Dreisatz jetzt bis zur dritten Zeile. |
+| `schaubild-achsen-vertauscht` | Vertauscht im Schaubild die beiden Achsen: liest den Wert an der falschen Achse ab oder trägt Punkte vertauscht ein. | Der erste Wert steht an der Achse nach rechts, der zugeordnete Wert an der Achse nach oben. | Du liest im Schaubild jetzt an der richtigen Achse ab. |
+| `achse-ungleichmaessig` | Teilt eine Achse ungleichmäßig ein oder trägt die Tabellenwerte in gleichen Abständen an die Achse. | An einer Achse ist jeder Schritt gleich viel wert. Zähle in gleichen Schritten: 0, 2, 4, 6. | Du teilst eine Achse jetzt in gleich große Schritte ein. |
+| `einteilung-uebersehen` | Beachtet die Einteilung der Achse nicht und zählt jedes Kästchen als 1. | Lies die Zahlen an der Achse: Wie viel ist ein Kästchen wert? | Du schaust jetzt zuerst nach: Wie viel ist ein Kästchen wert? |
+| `tabelle-falsche-zeile` | Liest in der Tabelle oder im Schaubild den Wert einer benachbarten Spalte oder Stelle ab. | Fahre mit dem Finger von dem gegebenen Wert genau nach unten oder nach oben. | Du liest in der Tabelle jetzt genau in der richtigen Spalte ab. |
+| `grundgebuehr-uebersehen` | Übersieht einen festen Betrag (Grundgebühr) und rechnet, als wäre die Zuordnung proportional. | Im Preis steckt ein fester Betrag, der nicht mitwächst. Rechne ihn getrennt. | Du achtest jetzt auf feste Beträge wie eine Grundgebühr. |
+| `anti-proportional-gerechnet` | Rechnet eine antiproportionale Zuordnung proportional (mehr Pumpen brauchen angeblich mehr Zeit). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Pumpen brauchen weniger Zeit. | Du erkennst jetzt: Mehr Helfer brauchen weniger Zeit. |
+| `prop-antiproportional-gerechnet` | Rechnet eine proportionale Zuordnung antiproportional (mehr Ware kostet angeblich weniger). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Ware kostet mehr. | Du prüfst jetzt zuerst: Wird der zweite Wert größer oder kleiner? |
+| `mittelwert-mitte` | Hält den Wert in der Mitte der Liste für den Mittelwert. | Der Mittelwert ist nicht der Wert in der Mitte. Zähle alle Werte zusammen und teile durch ihre Anzahl. | Du rechnest den Mittelwert jetzt aus allen Werten aus. |
+| `mittelwert-falsche-anzahl` | Teilt beim Mittelwert die Summe durch eine falsche Anzahl (einen Wert vergessen oder den neuen Wert nicht mitgezählt). | Zähle, wie viele Werte es sind. Durch genau diese Anzahl teilst du die Summe. | Du teilst jetzt durch die Anzahl aller Werte. |
+| `spannweite-groesster-wert` | Gibt als Spannweite den größten Wert an statt Maximum minus Minimum. | Die Spannweite sagt, wie weit die Werte auseinanderliegen. Rechne größter Wert minus kleinster Wert. | Du rechnest bei der Spannweite jetzt Maximum minus Minimum. |
+| `zentralwert-unsortiert` | Nimmt als Zentralwert den mittleren Wert der ungeordneten Liste. | Ordne die Werte zuerst der Größe nach. Erst dann suchst du den Wert in der Mitte. | Du ordnest die Werte jetzt, bevor du die Mitte suchst. |
+| `haeufigkeit-falsche-gesamtzahl` | Bezieht die relative Häufigkeit auf eine falsche Gesamtzahl (eine andere Anzahl aus der Tabelle oder nur einen Teil der Befragten). | Unten im Bruch steht immer die Gesamtzahl: alle, die gefragt wurden. | Du teilst jetzt durch die richtige Gesamtzahl. |
+| `relativ-absolut-verwechselt` | Vergleicht bei verschieden großen Gruppen die Anzahlen statt der Anteile. | Sind die Gruppen verschieden groß, vergleichst du die Anteile. Rechne für jede Gruppe Anzahl geteilt durch Gesamtzahl. | Du vergleichst jetzt Anteile, nicht nur Anzahlen. |
+| `prozent-als-grad` | Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°). | Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°. | Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°. |
+| `streifen-laenge-als-anteil` | Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist. | Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil. | Du teilst die Länge im Streifen jetzt durch die ganze Länge. |
+| `stichprobe-einseitig` | Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein). | Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht. | Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen. |
+| `hoehe-schraege-seite` | Rechnet mit der schrägen Seite statt mit der Höhe. | Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht. | Du nimmst jetzt die Höhe und nicht die schräge Seite. |
+| `halbieren-vergessen` | Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht). | Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2. | Du teilst im Dreieck und im Trapez jetzt am Ende durch 2. |
+| `formel-verwechselt` | Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2. | Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2. | Du nimmst jetzt für jede Figur die passende Formel. |
+| `trapez-nur-eine-seite` | Rechnet im Trapez nur mit einer der beiden parallelen Seiten. | Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2. | Du addierst im Trapez jetzt zuerst beide parallelen Seiten. |
+| `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
+| `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
+| `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
+| `term-ungleichartig` | Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x). | Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x. | Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen. |
+| `minusklammer-halb` | Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer. | Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +. | Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um. |
+| `einsetzen-ohne-klammer` | Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen. | Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts. | Du setzt eine negative Zahl jetzt mit Klammer ein. |
+| `quadrat-verdoppelt` | Verwechselt x · x = x² mit x + x = 2x. | Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x². | Du unterscheidest jetzt x + x = 2x und x · x = x². |
+| `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
+| `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
+| `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `je-weniger-antiproportional` | Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze). | Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte? | Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst. |
+| `annahme-unpassend` | Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang). | Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel? | Du wählst beim Schätzen jetzt eine passende Annahme. |
+| `modell-ungeprueft` | Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist. | Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du. | Du prüfst jetzt zuerst die Art der Zuordnung. |
+| `grundwert-prozentwert-vertauscht` | Vertauscht Grundwert und Prozentwert (teilt das Ganze durch den Teil oder nimmt den Teil als 100 %). | Frage zuerst: Was ist das Ganze? Das Ganze gehört zu 100 %, der Teil zum Prozentsatz. | Du fragst jetzt zuerst: Was ist das Ganze? |
+| `prozentsatz-als-prozentwert` | Liest den Prozentsatz als Prozentwert (20 % von 80 € sind angeblich 20 €). | Die Prozentzahl ist ein Anteil. Rechne aus, wie groß dieser Anteil vom Ganzen ist. | Du weißt jetzt: Die Prozentzahl ist ein Anteil und nicht der Teil selbst. |
+| `prozentpunkte-prozent` | Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr). | Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert. | Du hältst jetzt Prozent und Prozentpunkte auseinander. |
+| `alter-grundwert` | Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis). | Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes. | Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen. |
+| `prozent-dezimal-stelle` | Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %). | Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07. | Du weißt jetzt: 7 % sind 0,07 und nicht 0,7. |
+| `spielerfehlschluss` | Glaubt, dass nach vielen Nicht-Treffern ein Treffer wahrscheinlicher wird (nach fünfmal keine 6 komme jetzt bestimmt eine 6). | Der Würfel merkt sich frühere Würfe nicht. Die Wahrscheinlichkeit ist bei jedem Wurf wieder gleich. | Du weißt jetzt: Der Würfel merkt sich nichts. Jeder Wurf fängt neu an. |
+| `reihenfolge-ein-ergebnis` | Zählt bei zwei Würfeln oder zwei Münzen (1|6) und (6|1) als ein Ergebnis. | Stell dir einen roten und einen blauen Würfel vor: Rot 1 und Blau 6 ist ein anderes Ergebnis als Rot 6 und Blau 1. | Du zählst jetzt (1|6) und (6|1) als zwei verschiedene Ergebnisse. |
+| `haeufigkeit-gleich-wahrscheinlichkeit` | Setzt die relative Häufigkeit einer Versuchsreihe mit der Wahrscheinlichkeit gleich (7 von 10 Würfen Kopf, also 70 %). | Die relative Häufigkeit ist nur ein Schätzwert. Er wird erst bei sehr vielen Versuchen verlässlich. | Du weißt jetzt: Eine Versuchsreihe liefert nur einen Schätzwert für die Wahrscheinlichkeit. |
+| `guenstig-durch-unguenstig` | Teilt die günstigen durch die ungünstigen statt durch alle möglichen Ergebnisse (2 von 6 als 2⁄4). | In den Nenner gehören alle möglichen Ergebnisse, auch die günstigen. | Du teilst jetzt die günstigen Ergebnisse durch alle möglichen Ergebnisse. |
+| `farben-statt-kugeln` | Zählt die Farben statt der Kugeln (bei 3 Farben habe jede die Wahrscheinlichkeit 1⁄3). | Jede Kugel ist ein mögliches Ergebnis. Zähle alle Kugeln und die Kugeln der gesuchten Farbe. | Du zählst jetzt die Kugeln und nicht die Farben. |
+| `felder-statt-groesse` | Zählt am Glücksrad die Felder, obwohl sie verschieden groß sind. | Ein großes Feld wird öfter getroffen als ein kleines. Vergleiche die Winkel der Felder mit 360°. | Du achtest jetzt am Glücksrad auf die Größe der Felder. |
+| `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
+| `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
+| `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
+| `winkel-gegenueber-benachbart` | Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich). | Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. | Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°. |
+| `drachen-winkelpaar` | Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen). | Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen. | Du findest im Drachenviereck jetzt die zwei gleich großen Winkel. |
+| `mittelpunkt-innenwinkel` | Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel. | Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°. | Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander. |
+| `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
+| `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
+| `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
+| `probe-umgeformt` | Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung. | Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen. | Du machst die Probe jetzt immer mit der ersten Gleichung. |
+| `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
+| `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
+| `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
+| `grenzen-mitgezaehlt` | Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben. | Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann. | Du zählst jetzt genau ab, welche Zahlen dazugehören. |
+| `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
+| `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
+| `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
+| `term-nicht-faktorisiert` | Gibt beim Faktorisieren wieder eine Summe an oder multipliziert aus, statt ein Produkt zu schreiben. | Faktorisieren heißt: aus der Summe ein Produkt machen. Am Ende steht eine Klammer mal eine Klammer oder eine Klammer hoch 2. | Du schreibst beim Faktorisieren jetzt ein Produkt und keine Summe. |
+| `binom-mittelglied` | Quadriert bei (a + b)² nur die beiden Glieder und lässt das mittlere Glied 2ab weg. | Schreibe das Quadrat als Produkt: (a + b) · (a + b). Dann siehst du vier Teilprodukte. Zwei davon sind ab. | Du denkst beim Quadrat einer Summe jetzt an das mittlere Glied 2ab. |
+| `binom-mittelglied-halb` | Schreibt bei einer binomischen Formel das mittlere Glied nur einmal (ab statt 2ab) oder rechnet es falsch aus. | Das mittlere Glied kommt zweimal vor: a · b und b · a. Zusammen sind das 2ab. | Du nimmst das mittlere Glied jetzt doppelt: 2ab. |
+| `binom-vorzeichen` | Setzt bei der zweiten oder dritten binomischen Formel ein falsches Vorzeichen (schreibt − b² bei (a − b)² oder + b² bei (a + b) · (a − b)). | Prüfe die Vorzeichen: (a − b)² = a² − 2ab + b². Und (a + b) · (a − b) = a² − b². | Du setzt bei den binomischen Formeln jetzt die richtigen Vorzeichen. |
+| `binom-vorzahl-quadrat` | Quadriert bei (3x)² nur die Variable und nicht die Vorzahl. | Die Klammer wird als Ganzes quadriert: (3x)² = 3x · 3x = 9x². | Du quadrierst jetzt auch die Zahl vor der Variable: (3x)² = 9x². |
+| `binom-formel-verwechselt` | Wendet eine unpassende binomische Formel an oder hält einen Term für ein Binom, der keines ist. | Zähle die Glieder: Drei Glieder passen zur ersten oder zweiten Formel, eine Differenz von zwei Quadraten zur dritten. | Du erkennst jetzt, welche binomische Formel passt. |
+| `summen-teilprodukt-vergessen` | Multipliziert bei Summe mal Summe nur die ersten und die letzten Glieder miteinander. | Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer multipliziert. Bei zwei mal zwei Gliedern sind das vier Teilprodukte. | Du multiplizierst jetzt jedes Glied der ersten Klammer mit jedem Glied der zweiten. |
+| `ausklammern-eins-vergessen` | Lässt beim Ausklammern das Glied weg, das ganz im ausgeklammerten Faktor aufgeht (3x + 3 wird zu 3 · x). | Teile jedes Glied durch den Faktor vor der Klammer. Aus 3 : 3 wird 1, und diese 1 bleibt in der Klammer stehen. | Du schreibst beim Ausklammern jetzt die 1 in die Klammer. |
+| `bruchgl-nicht-alle-glieder` | Multipliziert beim Lösen einer Bruchgleichung nur die Brüche und nicht jedes Glied mit dem Hauptnenner. | Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner, auch die Zahlen ohne Bruch. | Du multiplizierst jetzt jedes Glied der Gleichung mit dem Hauptnenner. |
+| `bruchgl-definitionsmenge` | Beachtet nicht, welche Zahlen für x ausgeschlossen sind, oder schließt die falsche Zahl aus. | Der Nenner darf nicht null werden. Setze jeden Nenner gleich null und schließe diese Zahlen aus. | Du prüfst jetzt zuerst, welche Zahl den Nenner zu null macht. |
+| `bruchgl-hauptnenner` | Wählt einen falschen Hauptnenner (addiert die Nenner oder nimmt nur einen davon). | Der Hauptnenner ist das kleinste gemeinsame Vielfache aller Nenner. Jeder Nenner muss in ihm aufgehen. | Du findest jetzt den Hauptnenner einer Bruchgleichung. |
+| `bruchgl-mal-statt-geteilt` | Verwechselt bei einer Gleichung mit x im Nenner Malnehmen und Teilen (macht aus 12 durch x gleich 3 die Lösung 36). | Multipliziere zuerst beide Seiten mit x. Dann steht x nicht mehr im Nenner, und du teilst durch die Zahl vor dem x. | Du weißt jetzt: Steht x im Nenner, teilst du am Ende durch die Zahl vor dem x. |
+| `ungl-nicht-gedreht` | Dreht das Ungleichheitszeichen nicht um, wenn beide Seiten mit einer negativen Zahl multipliziert oder durch sie geteilt werden. | Bei mal oder geteilt mit einer negativen Zahl dreht sich das Zeichen um: Aus < wird >. Prüfe mit einer Zahl aus deiner Lösung. | Du drehst das Zeichen jetzt um, sobald du mit einer negativen Zahl malnimmst oder teilst. |
+| `ungl-zeichen-verwechselt` | Verwechselt die Zeichen < und > oder liest die Zahlengerade in der falschen Richtung. | Die Spitze zeigt immer zur kleineren Zahl. Setze zur Kontrolle eine Zahl aus deiner Lösung ein. | Du liest die Zeichen < und > jetzt richtig herum. |
+| `ungl-grenze-verwechselt` | Achtet nicht darauf, ob die Grenze zur Lösung gehört (verwechselt < mit ≤ oder > mit ≥). | Bei ≤ und ≥ gehört die Grenze dazu, bei < und > nicht. An der Zahlengeraden ist das der volle Punkt oder der leere Kreis. | Du prüfst jetzt bei jeder Ungleichung: Gehört die Grenze selbst dazu? |
+| `formel-gegenoperation` | Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge). | Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten. | Du stellst eine Formel jetzt mit der passenden Gegenrechnung um. |
+| `verhaeltnis-vertauscht` | Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3). | Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn. | Du achtest beim Verhältnis jetzt auf die Reihenfolge. |
+| `verhaeltnis-additiv` | Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich). | Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6. | Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren. |
+
+## Voraussetzungen der Lernziele ohne Aufgaben
+
+- 8.2.1-L1 Ich kann den Umfang und Flächeninhalt von Rechtecken und Quadraten berechnen. Baut auf: nur Grundschulstoff
+- 8.2.2-L1 Ich kann den Umfang und Flächeninhalt von Dreiecken berechnen. Baut auf: nur Grundschulstoff
+- 8.2.3-L1 Ich kann den Umfang und Flächeninhalt von Parallelogrammen berechnen. Baut auf: nur Grundschulstoff
+- 8.2.X1-L1 Ich kann den Umfang und Flächeninhalt von Drachen und Raute berechnen. Baut auf: nur Grundschulstoff
+- 8.2.4-L1 Ich kann den Umfang und Flächeninhalt von Trapezen berechnen. Baut auf: nur Grundschulstoff
+- 8.2.X2-L1 Ich kann Formeln durch Falten herleiten. Baut auf: nur Grundschulstoff
+- 8.2.5-L1 Ich kann den Umfang und Flächeninhalt von Vielecken berechnen. Baut auf: nur Grundschulstoff
+- 8.3.1-L1 Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen. Baut auf: nur Grundschulstoff
+- 8.3.X1-L1 Ich kann Schaubilder zu einer Situation beschreiben und zeichnen. Baut auf: nur Grundschulstoff
+- 8.3.X2-L1 Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt. Baut auf: nur Grundschulstoff
+- 8.3.2-L1 Ich kann mit Funktionsgleichungen Werte berechnen und Schaubilder zeichnen. Baut auf: nur Grundschulstoff
+- 8.3.3-L1 Ich kann Funktionsgleichungen proportionaler Funktionen bestimmen und Schaubilder zeichnen. Baut auf: nur Grundschulstoff
+- 8.3.4-L1 Ich kann Funktionsgleichungen linearer Funktionen bestimmen. Baut auf: nur Grundschulstoff
+- 8.3.5-L1 Ich kann zueinander parallele oder senkrechte Geraden bestimmen. Baut auf: nur Grundschulstoff
+- 8.3.6-L1 Ich kann eine Geradengleichung aufstellen. Baut auf: nur Grundschulstoff
+- 8.3.7-L1 Ich kann Modellierungen entwickeln und Sachaufgaben lösen. Baut auf: nur Grundschulstoff
+- 8.3.X3-L1 Ich kann Alltagsaufgaben mithilfe von Modellierungen lösen. Baut auf: nur Grundschulstoff
+- 8.4.1-L1 Ich kann lineare Gleichungen mit zwei Variablen lösen. Baut auf: nur Grundschulstoff
+- 8.4.2-L1 Ich kann lineare Gleichungssysteme lösen. Baut auf: nur Grundschulstoff
+- 8.4.3-L1 Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen. Baut auf: nur Grundschulstoff
+- 8.4.4-L1 Ich kann lineare Gleichungssysteme mithilfe des Einsetzungsverfahrens lösen. Baut auf: nur Grundschulstoff
+- 8.4.5-L1 Ich kann lineare Gleichungssysteme mithilfe des Additions- und Subtraktionsverfahrens lösen. Baut auf: nur Grundschulstoff
+- 8.4.6-L1 Ich kann die Anzahl der Lösungen eines linearen Gleichungssystems ablesen und bestimmen. Baut auf: nur Grundschulstoff
+- 8.5.1-L1 Ich kann Prozentrechnungen durchführen. Baut auf: nur Grundschulstoff
+- 8.5.2-L1 Ich kann den vermehrten oder verminderten Grundwert berechnen. Baut auf: nur Grundschulstoff
+- 8.5.3-L1 Ich kann mit der Zinsformel rechnen. Baut auf: nur Grundschulstoff
+- 8.5.4-L1 Ich kann Monats- und Tageszinsen berechnen. Baut auf: nur Grundschulstoff
+- 8.5.5-L1 Ich kann Zinseszinsen berechnen. Baut auf: nur Grundschulstoff
+- 8.6.1-L1 Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen. Baut auf: nur Grundschulstoff
+- 8.6.2-L1 Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen und selbst zeichnen. Baut auf: nur Grundschulstoff
+- 8.6.3-L1 Ich kann den Oberflächeninhalt von Prismen berechnen. Baut auf: nur Grundschulstoff
+- 8.6.4-L1 Ich kann das Schrägbild eines Prismas vervollständigen und selbst zeichnen. Baut auf: nur Grundschulstoff
+- 8.6.5-L1 Ich kann Grundfläche und Volumen eines Prismas berechnen und mit der Volumenformel arbeiten. Baut auf: nur Grundschulstoff
+- 8.6.X1-L1 Ich kann die Eigenschaften von Prismen erkennen und damit Oberflächeninhalte von zusammengesetzten Körpern berechnen. Baut auf: nur Grundschulstoff
+- 8.6.X2-L1 Ich kann mit verschiedenen Prismen-Netzen das Prisma mit dem größtmöglichen Volumen herstellen. Baut auf: nur Grundschulstoff
+- 8.7.1-L1 Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln. Baut auf: nur Grundschulstoff
+- 8.7.X1-L1 Ich kann in Schaubildern dargestellte Daten beschreiben. Baut auf: nur Grundschulstoff
+- 8.7.2-L1 Ich kann Schaubilder kritisch vergleichen und beurteilen. Baut auf: nur Grundschulstoff
+- 8.7.3-L1 Ich kann eine Rangliste erstellen und den Zentralwert sowie das obere und untere Quartil ermitteln. Baut auf: nur Grundschulstoff
+- 8.7.4-L1 Ich kann Kennwerte aus Boxplots ermitteln und Boxplots zeichnen. Baut auf: nur Grundschulstoff

@@ -1,0 +1,103 @@
+# Jahresplan Klasse 8
+
+Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 8, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744381-3), und das Kompetenzraster des Verlags zu Klasse 8 (Klett 2018), beide von der Lehrkraft am 01.12.2026 geliefert. Dazu die Kopiervorlagen „Was kann ich?“ KV 16 bis 21 (Kapitel 1) und KV 59 bis 61 (Kapitel 4) als Beispiele für drei Schwierigkeitsstufen.
+
+Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 7.
+Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 01.12.2026. Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut ist bisher nur Kapitel 1.
+
+Eine Niveauübersicht der Lehrkraft gibt es für Klasse 8 noch nicht. Die Stufen von Kapitel 1 folgen deshalb den Kopiervorlagen: KV 16 und 17 entsprechen G, KV 18 und 19 M, KV 20 und 21 E. F liegt darunter und hat immer ein Bild. Die Nummern im Bildungsplan 2016 habe ich selbst eingetragen. Wo „Nummer nicht geprüft“ steht, ist nur der Bereich sicher, die Nummer nicht.
+
+## Regeln für die Marken im Buch
+
+- **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen, wie in Klasse 7. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
+- **EXTRA am Computer** (Tabellenkalkulation in den Kapiteln 4, 5 und 7): lässt sich nicht automatisch auswerten und entfällt.
+- **Sternchen** (nicht verbindlich für den Hauptschulabschluss): Marke „Pflicht ab M“ (`pflicht: 'M'`). Die Einheit hat Aufgaben auf allen vier Stufen. Wer ein Zielniveau unter M hat, erlebt sie als freiwilligen Abstecher auf seiner eigenen Stufe (ADR 0044).
+- Alle Lernziele haben je sechs Aufgaben auf F, G, M und E.
+
+## Kapitel 1: Terme und Gleichungen
+
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 1.1 | Ausmultiplizieren. Ausklammern |  | Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.<br>Ich kann einen gemeinsamen Faktor ausklammern. | 3.2.1 (10), (11) |
+| 1.2 | Summen multiplizieren | Pflicht ab M | Ich kann zwei Summen miteinander multiplizieren.<br>Ich kann Summen multiplizieren und das Ergebnis zusammenfassen. | 3.2.1 (11), Nummer nicht geprüft |
+| 1.3 | Binomische Formeln | Pflicht ab M | Ich kann die erste und die zweite binomische Formel anwenden.<br>Ich kann die dritte binomische Formel anwenden und erkennen, welche Formel passt. | 3.2.1 Binomische Formeln, Nummer nicht geprüft |
+| 1.X1 | Binomische Formeln am Rechteck | EXTRA | Ich kann die binomischen Formeln an Flächen im Rechteck zeigen und begründen. | 3.2.1 Binomische Formeln, Nummer nicht geprüft |
+| 1.4 | Faktorisieren mit binomischen Formeln | Pflicht ab M | Ich kann eine Summe mit einer binomischen Formel als Produkt schreiben.<br>Ich kann erst ausklammern und dann faktorisieren und fehlende Glieder ergänzen. | 3.2.1 Faktorisieren, Nummer nicht geprüft |
+| 1.X2 | Rechentricks | EXTRA | Ich kann mit den binomischen Formeln geschickt im Kopf rechnen. | 3.2.1 Binomische Formeln, Nummer nicht geprüft |
+| 1.5 | Gleichungen mit Klammern |  | Ich kann Gleichungen mit Klammern und mit Produkten von Summen lösen.<br>Ich kann Gleichungen mit binomischen Formeln lösen und zu Zahlenrätseln und Figuren Gleichungen aufstellen. | 3.2.1 (11), (23)<br>3.2.1 (7), (23) |
+| 1.X3 | Ungleichungen | EXTRA | Ich kann Ungleichungen lösen und die Lösungen an der Zahlengeraden zeigen. | 3.2.1 Ungleichungen, Nummer nicht geprüft |
+| 1.6 | Bruchgleichungen | Pflicht ab M | Ich kann angeben, welche Zahlen für x nicht erlaubt sind, und Bruchgleichungen mit einem Nenner lösen.<br>Ich kann Bruchgleichungen mit dem Hauptnenner lösen, auch mit einer Summe im Nenner. | 3.2.1 Bruchgleichungen, Nummer nicht geprüft |
+| 1.X4 | Verhältnisgleichungen | EXTRA | Ich kann Verhältnisse angeben und Verhältnisgleichungen lösen. | 3.2.1 Verhältnisgleichungen, Nummer nicht geprüft |
+| 1.7 | Formeln |  | Ich kann Werte in Formeln einsetzen und eine fehlende Größe berechnen.<br>Ich kann Formeln nach einer gesuchten Größe umstellen. | 3.2.1 (9), Formeln<br>3.2.1 Formeln umstellen, Nummer nicht geprüft |
+
+Gebaut in Version 0.84 (ADR 0068): 18 Lernziele, zusammen 432 Aufgaben, 6 je Niveau und Lernziel. Auf allen Stufen steht 3x ohne Malpunkt, und x² kommt auf allen Stufen vor. F rechnet mit einer Variable und natürlichen Zahlen und hat immer ein Bild (Feldbild, Waage, Tabelle, Zahlengerade, Figur). G rechnet mit ganzen Zahlen und zwei Variablen. Dezimalzahlen und Brüche als Ergebnis ab M, Brüche als Vorzahlen und x³ nur auf E. Neue Formen: faktorisierter Term, Bruchgleichung in Teilen (ausgeschlossene Zahl, Hauptnenner, Rechnung), Ungleichung mit Zeichenwahl und umgestellte Formel. D = ℚ \ {…} steht ab M, „Lösungsmenge“ kommt nicht vor, die Scheinlösung nur auf E. Formeln werden ab M umgestellt, F und G rechnen die Umkehraufgabe mit Zahlen. Heftaufgaben in 1.2 bis 1.6 auf M und E, etwa eine von sechs.
+
+## Kapitel 2: Umfang und Flächeninhalt
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 2.1 | Rechteck und Quadrat |  | Ich kann den Umfang und Flächeninhalt von Rechtecken und Quadraten berechnen. |
+| 2.2 | Dreieck |  | Ich kann den Umfang und Flächeninhalt von Dreiecken berechnen. |
+| 2.3 | Parallelogramm |  | Ich kann den Umfang und Flächeninhalt von Parallelogrammen berechnen. |
+| 2.X1 | Drachen und Raute | EXTRA | Ich kann den Umfang und Flächeninhalt von Drachen und Raute berechnen. |
+| 2.4 | Trapez |  | Ich kann den Umfang und Flächeninhalt von Trapezen berechnen. |
+| 2.X2 | Formeln durch Falten | EXTRA | Ich kann Formeln durch Falten herleiten. |
+| 2.5 | Vielecke |  | Ich kann den Umfang und Flächeninhalt von Vielecken berechnen. |
+
+## Kapitel 3: Lineare Funktionen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 3.1 | Funktionen |  | Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen. |
+| 3.X1 | Schaubilder erzählen Geschichten | EXTRA | Ich kann Schaubilder zu einer Situation beschreiben und zeichnen. |
+| 3.X2 | Nicht alle Zuordnungen sind Funktionen | EXTRA | Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt. |
+| 3.2 | Funktionsgleichungen |  | Ich kann mit Funktionsgleichungen Werte berechnen und Schaubilder zeichnen. |
+| 3.3 | Steigung. Proportionale Funktionen | Pflicht ab M | Ich kann Funktionsgleichungen proportionaler Funktionen bestimmen und Schaubilder zeichnen. |
+| 3.4 | Lineare Funktionen | Pflicht ab M | Ich kann Funktionsgleichungen linearer Funktionen bestimmen. |
+| 3.5 | Parallele und senkrechte Geraden | Pflicht ab M | Ich kann zueinander parallele oder senkrechte Geraden bestimmen. |
+| 3.6 | Geradengleichung berechnen | Pflicht ab M | Ich kann eine Geradengleichung aufstellen. |
+| 3.7 | Modellieren |  | Ich kann Modellierungen entwickeln und Sachaufgaben lösen. |
+| 3.X3 | Erneuerbare Energien | EXTRA | Ich kann Alltagsaufgaben mithilfe von Modellierungen lösen. |
+
+## Kapitel 4: Lineare Gleichungssysteme
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 4.1 | Lineare Gleichungen mit zwei Variablen | Pflicht ab M | Ich kann lineare Gleichungen mit zwei Variablen lösen. |
+| 4.2 | Lineare Gleichungssysteme | Pflicht ab M | Ich kann lineare Gleichungssysteme lösen. |
+| 4.3 | Gleichsetzungsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen. |
+| 4.4 | Einsetzungsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Einsetzungsverfahrens lösen. |
+| 4.5 | Additionsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Additions- und Subtraktionsverfahrens lösen. |
+| 4.6 | Lösungsvielfalt | Pflicht ab M | Ich kann die Anzahl der Lösungen eines linearen Gleichungssystems ablesen und bestimmen. |
+
+## Kapitel 5: Prozente und Zinsen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 5.1 | Prozentrechnen |  | Ich kann Prozentrechnungen durchführen. |
+| 5.2 | Vermehrter und verminderter Grundwert |  | Ich kann den vermehrten oder verminderten Grundwert berechnen. |
+| 5.3 | Zinsrechnen |  | Ich kann mit der Zinsformel rechnen. |
+| 5.4 | Monatszinsen. Tageszinsen |  | Ich kann Monats- und Tageszinsen berechnen. |
+| 5.5 | Zinseszinsen |  | Ich kann Zinseszinsen berechnen. |
+
+## Kapitel 6: Prismen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 6.1 | Prisma |  | Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen. |
+| 6.2 | Netz |  | Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen und selbst zeichnen. |
+| 6.3 | Oberflächeninhalt |  | Ich kann den Oberflächeninhalt von Prismen berechnen. |
+| 6.4 | Schrägbild |  | Ich kann das Schrägbild eines Prismas vervollständigen und selbst zeichnen. |
+| 6.5 | Volumen |  | Ich kann Grundfläche und Volumen eines Prismas berechnen und mit der Volumenformel arbeiten. |
+| 6.X1 | Zusammengesetzte Körper | EXTRA | Ich kann die Eigenschaften von Prismen erkennen und damit Oberflächeninhalte von zusammengesetzten Körpern berechnen. |
+| 6.X2 | Wer findet das größte Prisma? | EXTRA | Ich kann mit verschiedenen Prismen-Netzen das Prisma mit dem größtmöglichen Volumen herstellen. |
+
+## Kapitel 7: Daten
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 7.1 | Daten erfassen und darstellen |  | Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln. |
+| 7.X1 | Schaubilder beschreiben | EXTRA | Ich kann in Schaubildern dargestellte Daten beschreiben. |
+| 7.2 | Schaubilder vergleichen und beurteilen | Pflicht ab M | Ich kann Schaubilder kritisch vergleichen und beurteilen. |
+| 7.3 | Quartile | Pflicht ab M | Ich kann eine Rangliste erstellen und den Zentralwert sowie das obere und untere Quartil ermitteln. |
+| 7.4 | Boxplots | Pflicht ab M | Ich kann Kennwerte aus Boxplots ermitteln und Boxplots zeichnen. |

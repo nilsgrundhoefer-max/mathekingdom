@@ -1,4 +1,4 @@
-// Fester Browsertest über alle Aufgaben (Version 0.66, ADR 0057): Jede Aufgabe der Klassen 5 bis 7 wird im gebauten
+// Fester Browsertest über alle Aufgaben (Version 0.66, ADR 0057): Jede Aufgabe der Klassen 5 bis 8 wird im gebauten
 // Schüler-Dashboard gezeigt, in der Prüfgröße 1366 × 650 Pixel (Schul-Notebook mit Browserleisten). Geprüft wird:
 // - „Prüfen“ ist ohne Scrollen ganz zu sehen,
 // - die Seite ist nicht breiter als das Fenster,
@@ -13,7 +13,7 @@ const BREITE = 1366, HOEHE = 650;
 const [anfang = ''] = process.argv.slice(2);
 const { chromium } = createRequire(import.meta.url)('playwright');
 const wurzel = new URL('../', import.meta.url);
-const kennungen = [5, 6, 7].flatMap((n) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${n}.json`, wurzel), 'utf8')).aufgaben.map((a) => a.id)).filter((id) => id.startsWith(anfang));
+const kennungen = [5, 6, 7, 8].flatMap((n) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${n}.json`, wurzel), 'utf8')).aufgaben.map((a) => a.id)).filter((id) => id.startsWith(anfang));
 
 const browser = await chromium.launch();
 const seite = await browser.newPage({ viewport: { width: BREITE, height: HOEHE } });

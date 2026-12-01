@@ -1597,6 +1597,96 @@
    "beschreibung": "Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt.",
    "hinweis": "Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt.",
    "kind": "Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt."
+  },
+  "term-nicht-faktorisiert": {
+   "beschreibung": "Gibt beim Faktorisieren wieder eine Summe an oder multipliziert aus, statt ein Produkt zu schreiben.",
+   "hinweis": "Faktorisieren heißt: aus der Summe ein Produkt machen. Am Ende steht eine Klammer mal eine Klammer oder eine Klammer hoch 2.",
+   "kind": "Du schreibst beim Faktorisieren jetzt ein Produkt und keine Summe."
+  },
+  "binom-mittelglied": {
+   "beschreibung": "Quadriert bei (a + b)² nur die beiden Glieder und lässt das mittlere Glied 2ab weg.",
+   "hinweis": "Schreibe das Quadrat als Produkt: (a + b) · (a + b). Dann siehst du vier Teilprodukte. Zwei davon sind ab.",
+   "kind": "Du denkst beim Quadrat einer Summe jetzt an das mittlere Glied 2ab."
+  },
+  "binom-mittelglied-halb": {
+   "beschreibung": "Schreibt bei einer binomischen Formel das mittlere Glied nur einmal (ab statt 2ab) oder rechnet es falsch aus.",
+   "hinweis": "Das mittlere Glied kommt zweimal vor: a · b und b · a. Zusammen sind das 2ab.",
+   "kind": "Du nimmst das mittlere Glied jetzt doppelt: 2ab."
+  },
+  "binom-vorzeichen": {
+   "beschreibung": "Setzt bei der zweiten oder dritten binomischen Formel ein falsches Vorzeichen (schreibt − b² bei (a − b)² oder + b² bei (a + b) · (a − b)).",
+   "hinweis": "Prüfe die Vorzeichen: (a − b)² = a² − 2ab + b². Und (a + b) · (a − b) = a² − b².",
+   "kind": "Du setzt bei den binomischen Formeln jetzt die richtigen Vorzeichen."
+  },
+  "binom-vorzahl-quadrat": {
+   "beschreibung": "Quadriert bei (3x)² nur die Variable und nicht die Vorzahl.",
+   "hinweis": "Die Klammer wird als Ganzes quadriert: (3x)² = 3x · 3x = 9x².",
+   "kind": "Du quadrierst jetzt auch die Zahl vor der Variable: (3x)² = 9x²."
+  },
+  "binom-formel-verwechselt": {
+   "beschreibung": "Wendet eine unpassende binomische Formel an oder hält einen Term für ein Binom, der keines ist.",
+   "hinweis": "Zähle die Glieder: Drei Glieder passen zur ersten oder zweiten Formel, eine Differenz von zwei Quadraten zur dritten.",
+   "kind": "Du erkennst jetzt, welche binomische Formel passt."
+  },
+  "summen-teilprodukt-vergessen": {
+   "beschreibung": "Multipliziert bei Summe mal Summe nur die ersten und die letzten Glieder miteinander.",
+   "hinweis": "Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer multipliziert. Bei zwei mal zwei Gliedern sind das vier Teilprodukte.",
+   "kind": "Du multiplizierst jetzt jedes Glied der ersten Klammer mit jedem Glied der zweiten."
+  },
+  "ausklammern-eins-vergessen": {
+   "beschreibung": "Lässt beim Ausklammern das Glied weg, das ganz im ausgeklammerten Faktor aufgeht (3x + 3 wird zu 3 · x).",
+   "hinweis": "Teile jedes Glied durch den Faktor vor der Klammer. Aus 3 : 3 wird 1, und diese 1 bleibt in der Klammer stehen.",
+   "kind": "Du schreibst beim Ausklammern jetzt die 1 in die Klammer."
+  },
+  "bruchgl-nicht-alle-glieder": {
+   "beschreibung": "Multipliziert beim Lösen einer Bruchgleichung nur die Brüche und nicht jedes Glied mit dem Hauptnenner.",
+   "hinweis": "Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner, auch die Zahlen ohne Bruch.",
+   "kind": "Du multiplizierst jetzt jedes Glied der Gleichung mit dem Hauptnenner."
+  },
+  "bruchgl-definitionsmenge": {
+   "beschreibung": "Beachtet nicht, welche Zahlen für x ausgeschlossen sind, oder schließt die falsche Zahl aus.",
+   "hinweis": "Der Nenner darf nicht null werden. Setze jeden Nenner gleich null und schließe diese Zahlen aus.",
+   "kind": "Du prüfst jetzt zuerst, welche Zahl den Nenner zu null macht."
+  },
+  "bruchgl-hauptnenner": {
+   "beschreibung": "Wählt einen falschen Hauptnenner (addiert die Nenner oder nimmt nur einen davon).",
+   "hinweis": "Der Hauptnenner ist das kleinste gemeinsame Vielfache aller Nenner. Jeder Nenner muss in ihm aufgehen.",
+   "kind": "Du findest jetzt den Hauptnenner einer Bruchgleichung."
+  },
+  "bruchgl-mal-statt-geteilt": {
+   "beschreibung": "Verwechselt bei einer Gleichung mit x im Nenner Malnehmen und Teilen (macht aus 12 durch x gleich 3 die Lösung 36).",
+   "hinweis": "Multipliziere zuerst beide Seiten mit x. Dann steht x nicht mehr im Nenner, und du teilst durch die Zahl vor dem x.",
+   "kind": "Du weißt jetzt: Steht x im Nenner, teilst du am Ende durch die Zahl vor dem x."
+  },
+  "ungl-nicht-gedreht": {
+   "beschreibung": "Dreht das Ungleichheitszeichen nicht um, wenn beide Seiten mit einer negativen Zahl multipliziert oder durch sie geteilt werden.",
+   "hinweis": "Bei mal oder geteilt mit einer negativen Zahl dreht sich das Zeichen um: Aus < wird >. Prüfe mit einer Zahl aus deiner Lösung.",
+   "kind": "Du drehst das Zeichen jetzt um, sobald du mit einer negativen Zahl malnimmst oder teilst."
+  },
+  "ungl-zeichen-verwechselt": {
+   "beschreibung": "Verwechselt die Zeichen < und > oder liest die Zahlengerade in der falschen Richtung.",
+   "hinweis": "Die Spitze zeigt immer zur kleineren Zahl. Setze zur Kontrolle eine Zahl aus deiner Lösung ein.",
+   "kind": "Du liest die Zeichen < und > jetzt richtig herum."
+  },
+  "ungl-grenze-verwechselt": {
+   "beschreibung": "Achtet nicht darauf, ob die Grenze zur Lösung gehört (verwechselt < mit ≤ oder > mit ≥).",
+   "hinweis": "Bei ≤ und ≥ gehört die Grenze dazu, bei < und > nicht. An der Zahlengeraden ist das der volle Punkt oder der leere Kreis.",
+   "kind": "Du prüfst jetzt bei jeder Ungleichung: Gehört die Grenze selbst dazu?"
+  },
+  "formel-gegenoperation": {
+   "beschreibung": "Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge).",
+   "hinweis": "Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten.",
+   "kind": "Du stellst eine Formel jetzt mit der passenden Gegenrechnung um."
+  },
+  "verhaeltnis-vertauscht": {
+   "beschreibung": "Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3).",
+   "hinweis": "Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn.",
+   "kind": "Du achtest beim Verhältnis jetzt auf die Reihenfolge."
+  },
+  "verhaeltnis-additiv": {
+   "beschreibung": "Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich).",
+   "hinweis": "Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6.",
+   "kind": "Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren."
   }
  },
  "kompetenzen": {
@@ -132490,16 +132580,16 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf der Burg leben 30 Menschen. 20 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "66,7",
+   "text": "Auf der Burg leben 30 Menschen. 8 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "26,7",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": "66,6",
+     "wert": "26,6",
      "fehlvorstellung": "runden-abschneiden"
     },
     {
-     "wert": 150,
+     "wert": 375,
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -132509,9 +132599,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "20 : 30 · 100",
+     "rechnung": "8 : 30 · 100",
      "stellen": 1,
-     "wert": "66,7"
+     "wert": "26,7"
     }
    ]
   },
@@ -133799,12 +133889,12 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In einer Klasse sind 30 Kinder. 28 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "93,3",
+   "text": "In einer Klasse sind 30 Kinder. 7 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "23,3",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": "107,143",
+     "wert": "428,571",
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -133814,9 +133904,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "28 : 30 · 100",
+     "rechnung": "7 : 30 · 100",
      "stellen": 1,
-     "wert": "93,3"
+     "wert": "23,3"
     }
    ],
    "heftaufgabe": true

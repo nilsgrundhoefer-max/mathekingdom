@@ -8,7 +8,7 @@
 // - Sachaufgaben ab M: „x steht für …“ (Auswahl), die Seite der Gleichung als Term, dann x, dann der Antwortsatz (Auswahl).
 // Gerechnet wird wie in term.js genau mit Brüchen. Dieses Modul kennt kein DOM; der Prüfer (tools/pruefe-gleichungen.mjs) rechnet unabhängig.
 
-import { liesTerm, polynom, polyGleich } from './term.js';
+import { liesTerm, polynom, polyGleich, baumWert, bGleich, bZahl } from './term.js';
 
 const ggt = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; };
 const Q = (z, n = 1) => { if (n < 0) { z = -z; n = -n; } const g = ggt(z, n); return { z: z / g, n: n / g }; };
@@ -63,7 +63,8 @@ const gleicheMenge = (a, b) => Boolean(a && b) && a.art === b.art && (a.art !== 
 
 // ---------- Umformungen ----------
 // „| −2x“, „+7“, „: 3“, „· (−2)“, „−2x + 7“. Ein Plus oder Minus vorn heißt: diesen Term auf beiden Seiten addieren.
-export function liesUmformung(text) {
+// `frei` (Bruchgleichungen, Klasse 8): Malnehmen und Teilen geht auch mit einem Term, zum Beispiel „· 2x“ oder „· (x + 2)“.
+export function liesUmformung(text, frei = false) {
   const t = String(text ?? '').replace(/^\s*\|\s*/, '').trim().replace(/^[*×⋅•]/, '·').replace(/^[/÷]/, ':').replace(/^[-‐‑–—]/, '−');
   if (!t) return null;
   const art = t[0], rest = t.slice(1).trim();
@@ -71,6 +72,7 @@ export function liesUmformung(text) {
   const term = art === '−' || art === '+' ? `${art === '−' ? '−' : ''}${rest}` : rest;
   const p = P(term);
   if (!p) return null;
+  if (frei && (art === '·' || art === ':') && !(p.size === 1 && p.has(''))) return { art, term: rest };
   if (art === '·' || art === ':') {
     // Malnehmen und Teilen nur mit einer Zahl, die nicht 0 ist.
     if (p.size !== 1 || !p.has('')) return null;
@@ -143,7 +145,38 @@ function isoliert(z, variable) {
   return null;
 }
 
+// ---------- Bruchgleichungen (Klasse 8, ADR 0068) ----------
+// Eine Bruchgleichung steht in `gleichung` mit Geteiltzeichen und Klammern („3 : (2x) + 3 : x = 9 : 8“), gezeigt wird `anzeige` mit
+// gestapelten Brüchen. Ihre Seiten sind keine Polynome. Eine Zeile der Kette wird deshalb durch Einsetzen fester Zahlen geprüft:
+// Für jede Zahl, für die die alte Zeile definiert ist, hat die neue Zeile auf jeder Seite den Wert der alten Seite nach der Umformung.
+const XS = [[2, 1], [3, 1], [5, 1], [-3, 1], [7, 2], [-5, 3], [11, 1], [4, 3], [-7, 1], [13, 5]];
+const wertBei = (text, v, x) => baumWert(liesTerm(text), { [v]: x });
+const umgeformt = (seite, u) => (!u ? seite : u.art === '+' ? `(${seite}) + (${u.term})` : u.art === '·' ? `(${seite}) · (${u.term})` : `(${seite}) : (${u.term})`);
+function folgtBruch(alt, neu, u, v) {
+  const probe = (nl, nr) => {
+    let gut = 0;
+    for (const [z, n] of XS) {
+      const x = bZahl(z, n), sl = wertBei(umgeformt(alt.links, u), v, x), sr = wertBei(umgeformt(alt.rechts, u), v, x);
+      if (!sl || !sr) continue;
+      if (u && u.art !== '+' && wertBei(u.term, v, x)?.z === 0n) continue;
+      if (!bGleich(wertBei(nl, v, x), sl) || !bGleich(wertBei(nr, v, x), sr)) return false;
+      gut++;
+    }
+    return gut >= 4;
+  };
+  return probe(neu.links, neu.rechts) || probe(neu.rechts, neu.links);
+}
+// Hat die Zeile die Zahl q als Lösung, ohne für jede Zahl zu stimmen?
+function loestBruch(zeile, v, q) {
+  const x = bZahl(q.z, q.n), y = bZahl(q.z + 3 * q.n, q.n);
+  return bGleich(wertBei(zeile.links, v, x), wertBei(zeile.rechts, v, x)) && !bGleich(wertBei(zeile.links, v, y), wertBei(zeile.rechts, v, y));
+}
+
 // ---------- Prüfen ----------
+// Klasse 8 (ADR 0068): `vorab` sind Teile vor allen anderen, zum Beispiel „x darf nicht … sein“ und der Hauptnenner:
+//   vorab: [{ art: 'wahl', text, optionen } | { art: 'zahl', text, vor, loesung, typischeFehler } | { art: 'term', text, vor, loesung, variablen, typischeFehler }]
+// `bruch: true` kennzeichnet eine Bruchgleichung (siehe oben). `zeichen` ('<', '>', '≤', '≥') macht aus „x = …“ die Lösung einer
+// Ungleichung: Das Kind wählt das Zeichen und tippt die Zahl.
 // Die Teile einer Aufgabe im Format „gleichung“, in dieser Folge:
 //   fuer:       { optionen }                       „x steht für …“ (Auswahl)
 //   aufstellen: { loesung, variablen, vor?, nach?, typischeFehler }   eine Seite der Gleichung als Term, die andere steht fest
@@ -155,15 +188,16 @@ export function pruefeGleichung(a, e = {}) {
   e = e ?? {};
   const v = a.variable ?? 'x';
   const soll = lieszahl(a.loesung)?.q;
+  for (const [i, t] of (a.vorab ?? []).entries()) { const r = pruefeVorab(t, e.vorab?.[i]); if (!r.richtig) return { ...r, teil: 'vorab', nr: i + 1 }; }
   if (a.fuer) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
   if (a.aufstellen) {
     const r = pruefeAufstellen(a.aufstellen, e.aufstellen);
     if (!r.richtig) return { ...r, teil: 'aufstellen' };
   }
   if (a.weg === 'kette') { const r = pruefeKette(a, e.kette, v); if (!r.richtig) return r; }
-  else if (a.weg === 'ergebnis') { const r = pruefeErgebnis(a, e.x, soll); if (!r.richtig) return { ...r, teil: 'x' }; }
+  else if (a.weg === 'ergebnis') { const r = pruefeErgebnis(a, e.x, soll, e.zeichen); if (!r.richtig) return { ...r, teil: 'x' }; }
   if (a.probe) {
-    const g = teileGleichung(a.gleichung), wert = (s) => { const q = termWertBei(s, v, soll); return q; };
+    const g = teileGleichung(a.gleichung), wert = (s) => { if (a.bruch) { const w = wertBei(s, v, bZahl(soll.z, soll.n)); return w && Q(Number(w.z), Number(w.n)); } const q = termWertBei(s, v, soll); return q; };
     const L = wert(g.links), ist = (e.probe ?? []).map((x) => lieszahl(x)?.q ?? null);
     if (!ist[0] || !ist[1]) return { richtig: false, fehlvorstellung: null, nachbessern: (e.probe ?? []).some((x) => String(x ?? '').trim() && !lieszahl(x)) ? 'gl-zahl-lesen' : null, teil: 'probe' };
     if (!(qGleich(ist[0], L) && qGleich(ist[1], L))) return { richtig: false, fehlvorstellung: qGleich(ist[0], ist[1]) ? 'probe-umgeformt' : null, teil: 'probe' };
@@ -186,6 +220,15 @@ function pruefeWahl(teil, gewaehlt) {
   const o = teil.optionen.find((x) => x.text === gewaehlt);
   return { richtig: Boolean(o?.richtig), fehlvorstellung: o && !o.richtig ? o.fehlvorstellung ?? null : null };
 }
+function pruefeVorab(teil, eingabe) {
+  if (teil.art === 'wahl') return pruefeWahl(teil, eingabe);
+  if (teil.art === 'term') return pruefeAufstellen(teil, eingabe);
+  const z = lieszahl(eingabe);
+  if (!z) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-zahl-lesen' };
+  if (qGleich(z.q, lieszahl(teil.loesung)?.q)) return { richtig: true, fehlvorstellung: null };
+  const f = (teil.typischeFehler ?? []).find((x) => qGleich(lieszahl(x.wert)?.q, z.q));
+  return { richtig: false, fehlvorstellung: f?.fehlvorstellung ?? null };
+}
 function pruefeAufstellen(teil, eingabe) {
   const ohne = String(eingabe ?? '').replace(/^\s*[A-Za-z]\s*=\s*/, '');
   const ist = P(ohne);
@@ -194,7 +237,8 @@ function pruefeAufstellen(teil, eingabe) {
   const f = (teil.typischeFehler ?? []).find((x) => polyGleich(P(x.wert), ist));
   return { richtig: false, fehlvorstellung: f?.fehlvorstellung ?? null };
 }
-function pruefeErgebnis(a, eingabe, soll) {
+const SPIEGEL = { '<': '>', '>': '<', '≤': '≥', '≥': '≤' };
+function pruefeErgebnis(a, eingabe, soll, zeichen) {
   const t = String(eingabe ?? '').replace(/^\s*[a-z]\s*=\s*/i, '');
   const z = lieszahl(t);
   if (!z) {
@@ -203,6 +247,7 @@ function pruefeErgebnis(a, eingabe, soll) {
     if (p && [...p.keys()].every((k) => k === '') && qGleich(p.get('') ?? Q(0), soll)) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-ausrechnen' };
     return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-zahl-lesen' };
   }
+  if (a.zeichen && qGleich(z.q, soll) && zeichen !== a.zeichen) return { richtig: false, fehlvorstellung: zeichen === SPIEGEL[a.zeichen] ? (a.gedreht ? 'ungl-nicht-gedreht' : 'ungl-zeichen-verwechselt') : 'ungl-grenze-verwechselt' };
   if (qGleich(z.q, soll)) return z.gekuerzt ? { richtig: true, fehlvorstellung: null } : { richtig: false, fehlvorstellung: 'kuerzen-nicht-vollstaendig', nachbessern: 'kuerzen' };
   const f = (a.typischeFehler ?? []).find((x) => qGleich(lieszahl(x.wert)?.q, z.q));
   return { richtig: false, fehlvorstellung: f?.fehlvorstellung ?? null };
@@ -211,15 +256,17 @@ function pruefeErgebnis(a, eingabe, soll) {
 function pruefeKette(a, kette, v) {
   const zeilen = (kette ?? []).slice(1).filter((z) => String(z?.links ?? '').trim() || String(z?.rechts ?? '').trim());
   let alt = teileGleichung(a.gleichung), op = kette?.[0]?.op;
-  const start = loesungsmenge(alt.links, alt.rechts, v);
+  const sollZahl = lieszahl(a.loesung)?.q;
+  const start = a.bruch ? null : loesungsmenge(alt.links, alt.rechts, v);
   if (!zeilen.length) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-weiter', zeile: 1 };
   for (let i = 0; i < zeilen.length; i++) {
     const nr = i + 1, neu = { links: String(zeilen[i].links ?? '').trim(), rechts: String(zeilen[i].rechts ?? '').trim() };
-    if (!P(neu.links) || !P(neu.rechts)) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-lesen', zeile: nr };
-    const u = String(op ?? '').replace(/^\s*\|?\s*/, '').trim() ? liesUmformung(op) : null;
+    if (a.bruch ? !liesTerm(neu.links) || !liesTerm(neu.rechts) : !P(neu.links) || !P(neu.rechts)) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-lesen', zeile: nr };
+    const u = String(op ?? '').replace(/^\s*\|?\s*/, '').trim() ? liesUmformung(op, Boolean(a.bruch)) : null;
     if (String(op ?? '').replace(/^\s*\|?\s*/, '').trim() && !u) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-umformung-lesen', zeile: nr };
-    if (!folgt(alt, neu, u)) {
-      const gleich = gleicheMenge(loesungsmenge(neu.links, neu.rechts, v), start);
+    if (a.bruch ? !folgtBruch(alt, neu, u, v) : !folgt(alt, neu, u)) {
+      const gleich = a.bruch ? loestBruch(neu, v, sollZahl) : gleicheMenge(loesungsmenge(neu.links, neu.rechts, v), start);
+      if (a.bruch && !gleich) return { richtig: false, fehlvorstellung: null, zeile: nr };
       // Die Zeile stimmt, nur die Umformung dahinter fehlt oder passt nicht: fast richtig.
       if (gleich) return { richtig: false, fehlvorstellung: null, nachbessern: u ? 'gl-umformung-passt' : 'gl-umformung-fehlt', zeile: nr };
       return { richtig: false, fehlvorstellung: zeilenFehler(alt, neu, u), zeile: nr };
@@ -246,14 +293,15 @@ export const NACHBESSERN_GLEICHUNG = {
 export function gleichungText(a, e) {
   if (!e) return '';
   const t = [];
+  for (const [i, x] of (a.vorab ?? []).entries()) if (e.vorab?.[i]) t.push(`${x.vor ?? ''} ${e.vorab[i]}`.trim());
   if (a.fuer && e.fuer) t.push(`x steht für: ${e.fuer}`);
   if (a.aufstellen && e.aufstellen) t.push(`${a.aufstellen.vor ?? ''}${e.aufstellen}${a.aufstellen.nach ?? ''}`.trim());
   if (a.weg === 'kette') {
-    const k = e.kette ?? [], z = [`${a.gleichung}${k[0]?.op ? ` | ${k[0].op}` : ''}`];
+    const k = e.kette ?? [], z = [`${a.anzeige ?? a.gleichung}${k[0]?.op ? ` | ${k[0].op}` : ''}`];
     for (const x of k.slice(1)) if (x?.links || x?.rechts) z.push(`${x.links ?? ''} = ${x.rechts ?? ''}${x.op ? ` | ${x.op}` : ''}`);
     t.push(z.join(' ⟶ '));
   }
-  if (a.weg === 'ergebnis' && e.x) t.push(`${a.variable ?? 'x'} = ${e.x}`);
+  if (a.weg === 'ergebnis' && e.x) t.push(`${a.variable ?? 'x'} ${a.zeichen ? e.zeichen ?? '?' : '='} ${e.x}`);
   if (a.probe && e.probe) t.push(`Probe: ${e.probe[0] ?? ''} und ${e.probe[1] ?? ''}`);
   if (a.antwort && e.antwort) t.push(e.antwort);
   return t.join('; ');
@@ -261,10 +309,11 @@ export function gleichungText(a, e) {
 // Die Lösung als Text: x = 5, mit Probe und Antwortsatz.
 export function gleichungLoesung(a) {
   const v = a.variable ?? 'x', t = [];
+  for (const x of a.vorab ?? []) t.push(`${x.vor ?? ''} ${x.art === 'wahl' ? x.optionen.find((o) => o.richtig).text : x.loesung}`.trim());
   if (a.fuer) t.push(`${v} steht für ${a.fuer.optionen.find((o) => o.richtig).text}`);
   if (a.aufstellen) t.push(`${a.aufstellen.vor ?? ''}${a.aufstellen.loesung}${a.aufstellen.nach ?? ''}`.trim());
-  t.push(`${v} = ${a.loesung}`);
-  if (a.probe) { const g = teileGleichung(a.gleichung), q = termWertBei(g.links, v, lieszahl(a.loesung).q); t.push(`Probe: beide Seiten ${zahlText(q)}`); }
+  t.push(`${v} ${a.zeichen ?? '='} ${a.loesung}`);
+  if (a.probe) { const g = teileGleichung(a.gleichung), s = lieszahl(a.loesung).q, w = a.bruch ? wertBei(g.links, v, bZahl(s.z, s.n)) : null, q = a.bruch ? Q(Number(w.z), Number(w.n)) : termWertBei(g.links, v, s); t.push(`Probe: beide Seiten ${zahlText(q)}`); }
   if (a.antwort) t.push(a.antwort.optionen.find((o) => o.richtig).text);
   return t.join('; ');
 }
