@@ -791,13 +791,13 @@ function abgelaufenZeile() {
 function impulse() {
   const gesehen = (schluessel) => h('button', { class: 'schlicht', onclick: () => { z.gesehen.add(schluessel); male(); } }, 'Gesehen');
   const karten = [];
-  for (const x of A.klasseHaengt(z.staende, z.index)) {
+  for (const x of A.klasseHaengt(z.staende, z.index, 3, jetzt())) {
     if (z.gesehen.has(`lz|${x.lernziel}`)) continue;
     karten.push(h('li', {}, h('span', {}, h('b', {}, 'Mini-Workshop: '), `${x.codes.length} Schüler kommen hier gerade nicht weiter: ${lernzieltext(x.lernziel)} (${x.codes.map(name).join(', ')})`), gesehen(`lz|${x.lernziel}`)));
   }
   for (const x of A.fehlerHaeufung(z.staende, jetzt())) {
     if (z.gesehen.has(`fv|${x.fehlvorstellung}`)) continue;
-    const tafel = A.tafelAufgabe(z.staende, x.fehlvorstellung);
+    const tafel = A.tafelAufgabe(z.staende, x.fehlvorstellung, jetzt());
     karten.push(h('li', {}, h('span', {}, h('b', {}, 'Mini-Workshop: '), `${x.codes.length} Schüler machen denselben Fehler. ${z.pool.fehlvorstellungen[x.fehlvorstellung]?.beschreibung ?? x.fehlvorstellung} (${x.codes.map(name).join(', ')})`),
       tafel && h('button', { class: 'haupt', 'data-tafelbild': tafel, onclick: () => { z.tafel = { aufgabe: tafel }; male(); } }, 'Tafelbild zeigen'),
       gesehen(`fv|${x.fehlvorstellung}`)));
@@ -910,7 +910,7 @@ function stundenverlauf() {
       ab === null ? h('p', { class: 'klein' }, 'Heute hat noch niemand eine Aufgabe abgeschlossen.') : saeulenBild(saeulen)),
     h('section', { class: 'karte' },
       h('h2', {}, 'Wer wie viele Aufgaben auf welchem Niveau'),
-      h('p', { class: 'klein' }, `Gelöst von bearbeitet in der laufenden Stunde (ab der ersten Aufgabe heute, höchstens ${A.STUNDE_MINUTEN} Minuten). Tempo: Aufgaben je ${A.TEMPO_MINUTEN} Minuten`,
+      h('p', { class: 'klein' }, `Gelöst von bearbeitet in der laufenden Stunde (ab der ersten Aufgabe heute, höchstens ${A.STUNDE_MINUTEN} Minuten). Tempo: Aufgaben je ${A.TEMPO_MINUTEN} Minuten. Es sagt nichts über die Schwierigkeit; verglichen wird nur mit Kindern, die überwiegend auf derselben Niveaustufe arbeiten (ab ${A.TEMPO_GRUPPE} Kindern)`,
         tabelle.median !== null ? `, Median der Klasse ${tempoText(tabelle.median)}.` : '.'),
       h('div', { class: 'rollbar' }, h('table', { class: 'tabelle stundentabelle' },
         h('thead', {}, h('tr', {}, h('th', {}, 'Name'), L.NIVEAUS.map((n) => h('th', { class: 'zahl' }, h('i', { class: `nk ${n}` }, n))), h('th', { class: 'zahl' }, 'Gesamt'), h('th', { class: 'zahl' }, 'Tempo'), h('th', {}, ''))),
@@ -919,7 +919,7 @@ function stundenverlauf() {
           L.NIVEAUS.map((n) => h('td', { class: 'zahl' }, x.je[n].bearbeitet ? `${x.je[n].geloest} von ${x.je[n].bearbeitet}` : '')),
           h('td', { class: 'zahl' }, x.bearbeitet ? `${x.geloest} von ${x.bearbeitet}` : h('span', { class: 'klein' }, 'noch keine')),
           h('td', { class: 'zahl' }, tempoText(x.tempo)),
-          h('td', {}, x.vergleich && h('span', { class: `marke ${x.vergleich === 'langsamer' ? 'warn' : 'gut'}` }, `deutlich ${x.vergleich} als die Klasse`)))))))));
+          h('td', {}, x.raet ? h('span', { class: 'marke warn' }, 'rät vermutlich') : x.vergleich && h('span', { class: 'marke' }, x.vergleich === 'langsamer' ? `deutlich weniger Aufgaben als andere auf ${x.haupt}` : `deutlich mehr Aufgaben als andere auf ${x.haupt}`)))))))));
 }
 // Gestapelte Säulen, eine je fünf Minuten. Zwischen den Teilen bleibt eine schmale Fuge, jede Säule hat einen Hinweis beim Darüberfahren.
 function saeulenBild(saeulen) {
@@ -962,7 +962,7 @@ function zeitleiste(code) {
   for (let m = 0; m <= (bis - ab) / 60000; m += 10) marken.push(svg('text', { x: x(ab + m * 60000), y: H - 6, 'text-anchor': 'middle', class: 'beschriftung' }, uhr(new Date(ab + m * 60000).toISOString())));
   return h('div', { class: 'zeitleiste', id: 'zeitleiste' },
     h('div', { class: 'reihe' }, h('h3', {}, 'Heute in dieser Stunde'),
-      h('span', { class: 'klein' }, `Aufgabe ${auf.length}: ${auf.slice(-8).map((v) => v.niveau).join(', ')}${auf.length > 8 ? ' (die letzten acht)' : ''} · ${auf.filter((v) => v.richtig).length} gelöst · Tempo ${tempoText(t)} je ${A.TEMPO_MINUTEN} Minuten`)),
+      h('span', { class: 'klein' }, `${auf.length} ${auf.length === 1 ? 'Aufgabe' : 'Aufgaben'}: ${auf.slice(-8).map((v) => v.niveau).join(', ')}${auf.length > 8 ? ' (die letzten acht)' : ''} · ${auf.filter((v) => v.richtig).length} gelöst · Tempo ${tempoText(t)} je ${A.TEMPO_MINUTEN} Minuten`)),
     svg('svg', { viewBox: `0 0 ${B} ${H}`, role: 'img', 'aria-label': `Zeitleiste: ${auf.map((v) => `${v.niveau} ${v.richtig ? 'gelöst' : 'nicht gelöst'}`).join(', ')}` },
       L.NIVEAUS.map((n) => [svg('line', { x1: links, x2: B - rechts, y1: zeile(n), y2: zeile(n), class: 'gitter' }), svg('text', { x: links - 16, y: zeile(n) + 4, 'text-anchor': 'end', class: 'beschriftung' }, n)]),
       svg('polyline', { points: auf.map((v) => `${x(v.t)},${zeile(v.niveau)}`).join(' '), class: 'verlauf' }),
@@ -1147,13 +1147,13 @@ const AUSWERTUNGEN = [
   { id: 'versuchsverlauf', seite: 'schueler', titel: 'Versuchsverlauf', wofuer: 'Was der Schüler bei den letzten 20 Aufgaben eingegeben hat, im ersten und im zweiten Versuch.' },
   { id: 'kompetenz-schueler', seite: 'schueler', titel: 'Kompetenzprofil', wofuer: 'Die prozessbezogenen Kompetenzen des Schülers im Vergleich zur Klasse.' },
   { id: 'afb-schueler', seite: 'schueler', titel: 'Lösungsquote nach Anforderungsbereich', wofuer: 'Ob der Schüler vor allem reproduziert oder auch Zusammenhänge herstellt und verallgemeinert.' },
-  { id: 'hilfewirkung', seite: 'schueler', titel: 'Wirkung der Hilfekärtchen', wofuer: 'Ob die Hilfekärtchen dem Schüler wirklich weiterhelfen.' },
+  { id: 'hilfewirkung', seite: 'schueler', titel: 'Nutzung der Hilfekärtchen', wofuer: 'Welche Kärtchen der Schüler zieht und wie oft die Aufgabe danach gelöst ist.' },
   { id: 'niveauverlauf', seite: 'schueler', titel: 'Niveau der letzten Aufgaben', wofuer: 'Auf welchem Niveau der Schüler zuletzt gearbeitet hat und ob er auf- oder absteigt.' },
   { id: 'versuchsprotokoll', seite: 'schueler', titel: 'Versuchsprotokoll', wofuer: 'Jede einzelne Aufgabe des Schülers mit Zeit, Versuchen und Hilfekärtchen.' },
   { id: 'gruppen', seite: 'aufgaben', titel: 'Nach Gruppen', wofuer: 'Lösungsquoten zusammengefasst nach Anforderungsbereich, Aufgabentyp oder Niveau.' },
   { id: 'spalte-afb', seite: 'spalten', titel: 'Anforderungsbereich (AFB)', wofuer: 'Mit Filter nach AFB I, II und III.' },
   { id: 'spalte-typ', seite: 'spalten', titel: 'Aufgabentyp', wofuer: 'Mit Filter nach Aufgabentyp, etwa Lückentext oder Zahlenstrahl.' },
-  { id: 'spalte-erster', seite: 'spalten', titel: 'Im ersten Versuch', wofuer: 'Anteil der Bearbeitungen, die gleich beim ersten Versuch stimmten.' },
+  { id: 'spalte-erster', seite: 'spalten', titel: 'Am Ende richtig', wofuer: 'Anteil der Bearbeitungen, die spätestens im zweiten Versuch stimmten.' },
   { id: 'spalte-abbrueche', seite: 'spalten', titel: 'Abgebrochen', wofuer: 'Wie oft Schüler die Aufgabe ohne Ergebnis verlassen haben.' },
   { id: 'spalte-zeit', seite: 'spalten', titel: 'Zeit pro Aufgabe', wofuer: 'Mittlere Bearbeitungszeit (Median).' },
 ];
@@ -1197,10 +1197,10 @@ function balken(wert) {
 // ---------- Lernstand: Klasse, darunter Lernziel, darunter Schüler ----------
 // Vier Zustände je Lernziel und Schüler, jeder mit eigenem Zeichen, damit die Farbe nie allein trägt.
 const ZUSTAND = {
-  gefestigt: ['Gefestigt', '★'], siegel: ['Siegel', '✓'], aufzufrischen: ['Aufzufrischen', '↻'], unterziel: ['Unter dem Ziel geschafft', '↓'], wackelig: ['Wackelig', '!'], begonnen: ['Begonnen', '…'], offen: ['Nicht begonnen', '·'],
+  gefestigt: ['Gefestigt', '★'], siegel: ['Siegel', '✓'], anlauf: ['Siegel mit Anlauf', '◐'], aufzufrischen: ['Aufzufrischen', '↻'], unterziel: ['Unter dem Ziel geschafft', '↓'], wackelig: ['Wackelig', '!'], begonnen: ['Begonnen', '…'], offen: ['Nicht begonnen', '·'],
 };
 const ZUSTAND_TEXT = {
-  gefestigt: 'Siegel und mindestens eine Woche später im Rückblick oder Seitenblick richtig gelöst', siegel: 'Lernziel erreicht', aufzufrischen: 'Siegel vorhanden, aber im Rückblick falsch gelöst', unterziel: 'auf einer Krone unter dem Zielniveau geschafft, noch ohne Siegel', wackelig: 'begonnen, aber viele Fehlversuche oder Lösungsschritt-Kärtchen', begonnen: 'begonnen', offen: 'noch nicht begonnen',
+  gefestigt: 'Siegel und mindestens eine Woche später im Rückblick oder Seitenblick richtig gelöst', siegel: 'Lernziel erreicht', anlauf: 'Lernziel erreicht, aber weniger als zwei der Aufgaben im ersten Versuch richtig', aufzufrischen: 'Siegel vorhanden, aber im Rückblick falsch gelöst', unterziel: 'auf einer Krone unter dem Zielniveau geschafft, noch ohne Siegel', wackelig: 'begonnen, aber viele Fehlversuche oder Lösungsschritt-Kärtchen', begonnen: 'begonnen', offen: 'noch nicht begonnen',
 };
 const zustandLegende = () => h('ul', { class: 'zlegende', 'aria-label': 'Zeichenerklärung' },
   Object.entries(ZUSTAND).map(([id, [titel, zeichen]]) => h('li', {}, h('i', { class: `zelle ${id}` }, zeichen), titel)));
@@ -1244,20 +1244,27 @@ function lernstandKlasse() {
   const staende = angemeldet();
   const codes = alleCodes();
   if (staende.length === 0) return h('section', { class: 'karte' }, h('p', {}, 'Noch hat sich kein Schüler angemeldet. Sobald Schüler Aufgaben bearbeiten, erscheint hier der Lernstand.'));
-  const zellen = A.lernzielmatrix(staende, alleZiele, kl().einst.zielniveaus).flatMap((m) => m.zellen);
+  // Version 0.79 (ADR 0067): Die Kennzahlen beziehen sich auf die gezeigten Kapitel (anfangs das Aktuelle Kapitel),
+  // die Zahl fürs Schuljahr steht klein dahinter. Abstecher zählen nicht als offene Siegel.
+  const zellenJahr = A.lernzielmatrix(staende, alleZiele, kl().einst.zielniveaus).flatMap((m) => m.zellen).filter((c) => !c.abstecher || A.hatSiegel(c.status));
   const { lernziele, auswahl } = lernstandKapitel(staende);
+  const zellen = A.lernzielmatrix(staende, lernziele.filter((l) => !z.index.meilensteinVon.get(l.id)?.extra), kl().einst.zielniveaus).flatMap((m) => m.zellen).filter((c) => !c.abstecher || A.hatSiegel(c.status));
+  const siegelJahr = zellenJahr.filter((c) => A.hatSiegel(c.status)).length, anlauf = zellen.filter((c) => c.status === 'anlauf').length;
   const auff = staende.flatMap(({ code, stand }) => [...A.auffaelligkeiten(stand, ziel(code), jetzt()), ...A.pruefeStand(stand, ziel(code)).map((text) => ({ art: 'datei', text }))].map((a) => ({ code, ...a })));
   const filter = lernstandFilter(staende, lernziele, ['Auffälligkeiten', auff.length]);
   const gezeigt = filter.aktiv ? staende.filter(({ code }) => filter.aktiv.treffer.has(code)) : staende;
   const matrix = A.lernzielmatrix(gezeigt, lernziele, kl().einst.zielniveaus);
   const sicht = z.lsSicht ?? 'lernziele';
-  const versuche = staende.flatMap(({ stand }) => stand.versuche);
-  const heuteAktiv = staende.filter(({ stand }) => stand.versuche.some((v) => new Date(v.t).toLocaleDateString('sv-SE') === heute())).length;
+  const idsGezeigt = new Set(lernziele.map((l) => l.id));
+  const versuche = staende.flatMap(({ stand }) => stand.versuche.filter((v) => A.gewertet(v) && idsGezeigt.has(v.lernziel)));
+  const ersterVersuch = versuche.filter(A.imErsten).length, amEnde = versuche.filter((v) => v.richtig).length;
+  const istHeute = (t) => t && new Date(t).toLocaleDateString('sv-SE') === heute();
+  const heuteAktiv = staende.filter(({ stand }) => istHeute(stand.aktiv?.seit) || stand.versuche.some((v) => istHeute(v.t))).length;
   const fehlen = codes.filter((c) => !staende.some((x) => x.code === c));
   // Häufigste typische Fehler der Klasse in den gezeigten Lernzielen: wie viele Schüler den Fehler gerade noch machen.
   const ids = new Set(lernziele.map((l) => l.id)), jeFehler = new Map();
   for (const { code, stand } of staende) {
-    for (const f of L.fehlvorstellungsStand(stand.versuche.filter((v) => ids.has(v.lernziel))).filter((x) => x.status === 'aktiv')) {
+    for (const f of A.fehlerStand(stand.versuche.filter((v) => ids.has(v.lernziel) && !v.einstieg), z.index).filter((x) => x.status === 'aktiv')) {
       if (!jeFehler.has(f.fehlvorstellung)) jeFehler.set(f.fehlvorstellung, []);
       jeFehler.get(f.fehlvorstellung).push(code);
     }
@@ -1265,10 +1272,10 @@ function lernstandKlasse() {
   const fehlerKlasse = [...jeFehler].sort((a, b) => b[1].length - a[1].length).slice(0, 6);
   return h('div', {},
     h('section', { class: 'kennzahlen' },
-      kennzahl(zellen.filter((c) => A.hatSiegel(c.status)).length, 'Siegel in der Klasse', `von ${zellen.length} möglichen`),
-      kennzahl(zellen.filter((c) => c.status === 'wackelig').length, 'wackelige Lernziele', 'genauer hinschauen'),
-      kennzahl(prozent(versuche.length ? versuche.filter((v) => v.richtig).length / versuche.length : null), 'Lösungsquote', `${versuche.length} Aufgaben`),
-      kennzahl(`${heuteAktiv} von ${codes.length}`, 'heute aktiv', fehlen.length ? `${fehlen.length} noch nie angemeldet` : null)),
+      kennzahl(zellen.filter((c) => A.hatSiegel(c.status)).length, 'Siegel in den gezeigten Kapiteln', `von ${zellen.length} möglichen${anlauf ? `, davon ${anlauf} mit Anlauf` : ''} · im Schuljahr ${siegelJahr}`),
+      kennzahl(zellen.filter((c) => c.status === 'wackelig').length, 'wackelige Stellen', 'je ein Kind bei einem Lernziel'),
+      kennzahl(prozent(versuche.length ? ersterVersuch / versuche.length : null), 'Lösungsquote', versuche.length ? `im ersten Versuch · am Ende richtig ${prozent(amEnde / versuche.length)} · ${versuche.length} Bearbeitungen` : 'noch keine Bearbeitungen'),
+      kennzahl(`${heuteAktiv} von ${codes.length}`, 'heute aktiv', fehlen.length ? `${fehlen.length} noch nie angemeldet` : 'mit geöffneter oder gelöster Aufgabe')),
     // Wen fördere ich? Auffälligkeiten und die drei Filter in einer Karte, mit Namen. Ein Filter wirkt auch auf die Heatmap.
     h('section', { class: 'karte', id: 'foerderung' }, h('h2', {}, 'Wer braucht Förderung?'),
       filter.leiste,
@@ -1396,6 +1403,7 @@ function heatmap(matrix, lernziele, klickbar) {
 function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
   const ids = lernziele.map((l) => l.id);
   const hilfe = new Map(), ueber = new Map(), unter = new Map();
+  const mehr = new Map(A.kannMehr(staende, z.pool, z.index, kl().einst.zielniveaus, jetzt()).map((x) => [x.code, `${x.gruende.join('; ')} (Zielniveau ${x.zielniveau}, möglich wäre ${x.naechstes})`]));
   for (const { code, stand } of staende) {
     const viel = A.vielHilfe(stand, ids);
     if (viel.length) hilfe.set(code, viel.map((x) => `${kurzname(lernziel(x.lernziel))} (${x.mitHilfe} von ${x.letzte})`).join(', '));
@@ -1407,6 +1415,7 @@ function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
     hilfe: { titel: 'Braucht viel Hilfe', treffer: hilfe, erklaerung: 'Beispiel oder Lösungsschritt in mindestens der Hälfte der letzten 10 Aufgaben eines Lernziels (ab 4 Aufgaben). Der Tipp zählt nicht.' },
     ueber: { titel: 'Überschätzt sich', treffer: ueber, erklaerung: 'Mindestens 3-mal „sicher falsch“ in den letzten 20 Aufgaben, oder am Meilenstein eher zu hoch gewählt.' },
     unter: { titel: 'Unterschätzt sich', treffer: unter, erklaerung: 'Mindestens die Hälfte von mindestens 6 „unsicher“-Antworten im ersten Versuch richtig, oder am Meilenstein eher zu niedrig gewählt.' },
+    mehr: { titel: 'Kann mehr', treffer: mehr, erklaerung: 'Dreimal in Folge am Meilenstein unterschätzt, oder die letzten zwei Meilensteine auf dem Zielniveau mit mindestens 80 % im ersten Versuch gemeistert (je mindestens 6 Bearbeitungen). Wer vermutlich rät oder gerade an einem Lernziel wackelt, steht hier nicht.' },
   };
   if (!filter[z.lsFilter]) z.lsFilter = null;
   const aktiv = z.lsFilter ? filter[z.lsFilter] : null;
@@ -1421,14 +1430,14 @@ function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
   return { aktiv, leiste };
 }
 
-const FEHLER_ZUSTAND = { aktiv: ['Aktiv', '!'], ueberwunden: ['Überwunden', '✓'], nie: ['Nie gezeigt', '·'] };
+const FEHLER_ZUSTAND = { aktiv: ['Aktiv', '!'], einmal: ['Bisher nur in einer Aufgabe', '?'], ueberwunden: ['Überwunden', '✓'], nie: ['Nie gezeigt', '·'] };
 const fehlerLegende = () => h('ul', { class: 'zlegende', 'aria-label': 'Zeichenerklärung' },
   Object.entries(FEHLER_ZUSTAND).map(([id, [titel, zeichen]]) => h('li', {}, h('i', { class: `zelle fv-${id}` }, zeichen), titel)));
 const fehlerName = (f) => z.pool.fehlvorstellungen[f]?.beschreibung ?? f;
 
 // Heatmap Schüler × Fehlvorstellung (ADR 0017): Überwunden heißt drei richtige Aufgaben desselben Lernziels ohne den Fehler.
 function fehlerHeatmap(staende, lernziele) {
-  const m = A.fehlvorstellungsMatrix(staende, z.pool, lernziele.map((l) => l.id));
+  const m = A.fehlvorstellungsMatrix(staende, z.pool, lernziele.map((l) => l.id), z.index);
   if (m.spalten.length === 0) return h('p', { class: 'klein', id: 'fehler-heatmap' }, 'In diesen Kapiteln hat noch niemand einen typischen Fehler gemacht.');
   const zeilen = [...m.zeilen].sort((a, b) => name(a.code).localeCompare(name(b.code), 'de'));
   const zelle = (code, s, c) => {
@@ -1437,7 +1446,7 @@ function fehlerHeatmap(staende, lernziele) {
     return h('td', { class: `zelle fv-${art}`, title: titel }, FEHLER_ZUSTAND[art][1]);
   };
   return h('div', { id: 'fehler-heatmap' },
-    h('p', { class: 'klein' }, 'Eine Zeile pro Schüler, eine Spalte pro typischem Fehler, die Fehler mit den meisten aktiven Schülern links. Überwunden ist ein Fehler, wenn danach drei Aufgaben desselben Lernziels ohne ihn richtig waren. Taucht er wieder auf, ist er wieder aktiv.'),
+    h('p', { class: 'klein' }, 'Eine Zeile pro Schüler, eine Spalte pro typischem Fehler, die Fehler mit den meisten aktiven Schülern links. Aktiv ist ein Fehler, wenn er in mindestens zwei verschiedenen Aufgaben vorkam; ein einzelnes Vorkommen steht als „?“. Überwunden ist er, wenn danach drei Aufgaben richtig waren, in denen genau dieser Fehler möglich gewesen wäre. Taucht er wieder auf, ist er wieder aktiv.'),
     h('div', { class: 'rollbar' }, h('table', { class: 'heatmap fehlermap' },
       h('thead', {}, h('tr', {}, h('th', { class: 'name' }, 'Name'),
         m.spalten.map((s, i) => h('th', { class: 'kurz', title: fehlerName(s.fehlvorstellung) }, String(i + 1))), h('th', { class: 'summe' }, 'aktiv'))),
@@ -1445,7 +1454,7 @@ function fehlerHeatmap(staende, lernziele) {
         h('th', { class: 'name', scope: 'row' }, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code: zeile.code }) }, name(zeile.code))),
         zeile.zellen.map((c, i) => zelle(zeile.code, m.spalten[i], c)),
         h('td', { class: 'summe' }, zeile.zellen.filter((c) => c?.status === 'aktiv').length)))))),
-    h('ol', { class: 'fehlerspalten klein' }, m.spalten.map((s) => h('li', {}, fehlerName(s.fehlvorstellung), h('span', { class: 'zahlen' }, ` · ${s.aktiv} aktiv, ${s.ueberwunden} überwunden`)))),
+    h('ol', { class: 'fehlerspalten klein' }, m.spalten.map((s) => h('li', {}, fehlerName(s.fehlvorstellung), h('span', { class: 'zahlen' }, ` · ${s.aktiv} aktiv, ${s.einmal} nur einmal, ${s.ueberwunden} überwunden`)))),
     m.nieGezeigt > 0 && h('p', { class: 'klein' }, `${m.nieGezeigt} weitere typische Fehler dieser Kapitel kamen in der Klasse noch nicht vor.`));
 }
 
@@ -1491,7 +1500,7 @@ function hilfebedarfTabelle(zeilen, erste) {
 
 // Gestapelte Balken je Lernziel: Siegel, begonnen, wackelig, nicht begonnen.
 function lernzielBalken(matrix, lernziele) {
-  const reihenfolge = ['gefestigt', 'siegel', 'aufzufrischen', 'unterziel', 'begonnen', 'wackelig', 'offen'];
+  const reihenfolge = ['gefestigt', 'siegel', 'anlauf', 'aufzufrischen', 'unterziel', 'begonnen', 'wackelig', 'offen'];
   return h('ul', { class: 'stapel' }, lernziele.map((l, i) => {
     const anzahl = Object.fromEntries(reihenfolge.map((s) => [s, matrix.filter((m) => m.zellen[i].status === s).length]));
     const gesamt = matrix.length || 1;
@@ -1499,7 +1508,7 @@ function lernzielBalken(matrix, lernziele) {
       h('span', { class: 'stapelname' }, h('small', {}, kurzname(l)), l.text),
       h('span', { class: 'stapelbalken', role: 'img', 'aria-label': reihenfolge.map((s) => `${anzahl[s]} ${ZUSTAND[s][0]}`).join(', ') },
         reihenfolge.filter((s) => anzahl[s]).map((s) => h('i', { class: `teil zelle ${s}`, style: `flex-grow:${anzahl[s] / gesamt}`, title: `${ZUSTAND[s][0]}: ${anzahl[s]}` }, anzahl[s] / gesamt >= 0.12 ? anzahl[s] : ''))),
-      h('span', { class: 'stapelzahl' }, `${anzahl.gefestigt + anzahl.siegel + anzahl.aufzufrischen}/${matrix.length}`)));
+      h('span', { class: 'stapelzahl' }, `${anzahl.gefestigt + anzahl.siegel + anzahl.anlauf + anzahl.aufzufrischen}/${matrix.length}`)));
   }));
 }
 
@@ -1520,14 +1529,14 @@ function lernstandLernziel(id) {
   const gruppen = { gefestigt: [], siegel: [], aufzufrischen: [], unterziel: [], wackelig: [], begonnen: [], offen: [] };
   for (const { code, stand } of staende) gruppen[A.lernzielZustand(stand, id)].push(code);
   const fehler = A.fehlerZuLernziel(staende, id).slice(0, 6);
-  const nachNiveau = L.NIVEAUS.map((n) => { const x = v.filter((y) => y.niveau === n); return { n, bearbeitet: x.length, quote: x.length ? x.filter((y) => y.richtig).length / x.length : 0 }; }).filter((x) => x.bearbeitet);
+  const nachNiveau = L.NIVEAUS.map((n) => { const x = v.filter((y) => y.niveau === n); return { n, bearbeitet: x.length, quote: x.length ? x.filter(A.imErsten).length / x.length : 0 }; }).filter((x) => x.bearbeitet);
   const audit = A.aufgabenAudit(staende, z.index, 2).filter((a) => a.lernziel === id).slice(0, 5);
   return h('div', {},
     h('section', { class: 'karte' }, h('p', { class: 'klein' }, `Meilenstein ${l.milestone}`), h('h2', {}, l.text),
       l.bp && h('p', { class: 'klein', id: 'bildungsplan' }, `Bildungsplan 2016, Standard ${l.bp}`), bautAufListe(id, staende)),
     h('section', { class: 'kennzahlen' },
       kennzahl(`${st.erreicht} von ${staende.length}`, 'mit Siegel'),
-      kennzahl(prozent(st.quote), 'Lösungsquote', `${st.bearbeitet} Aufgaben`),
+      kennzahl(prozent(st.quote), 'Lösungsquote', `im ersten Versuch · am Ende richtig ${prozent(st.amEnde)} · ${st.bearbeitet} Bearbeitungen`),
       kennzahl(st.zeitMedian == null ? '–' : `${st.zeitMedian} s`, 'Zeit pro Aufgabe', 'Median'),
       kennzahl(prozent(st.hilfenAnteil), 'mit Hilfekärtchen')),
     h('section', { class: 'karte' }, h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'), h('span', { class: 'rechts' }, zustandLegende())),
@@ -1540,7 +1549,7 @@ function lernstandLernziel(id) {
           : balkenListe(fehler.map((f) => ({ name: z.pool.fehlvorstellungen[f.fehlvorstellung]?.beschreibung ?? f.fehlvorstellung, wert: f.anzahl, zusatz: `· ${f.schueler.length} Schüler` })), { format: (x) => `${x}-mal` })),
       an('niveau-quote') && h('section', { class: 'karte', id: 'niveau-quote' }, h('h2', {}, 'Lösungsquote nach Niveau'),
         nachNiveau.length === 0 ? h('p', { class: 'klein' }, 'Noch keine Aufgaben bearbeitet.')
-          : balkenListe(nachNiveau.map((x) => ({ name: [chip(x.n), ` ${L.NIVEAU_NAMEN[x.n]}`], wert: x.quote, zusatz: `· ${x.bearbeitet} Aufgaben` })), { max: 1, format: prozent }))),
+          : balkenListe(nachNiveau.map((x) => ({ name: [chip(x.n), ` ${L.NIVEAU_NAMEN[x.n]}`], wert: x.quote, zusatz: `· ${x.bearbeitet} Bearbeitungen` })), { max: 1, format: prozent }))),
     (() => {
       const zeilen = staende.map(({ code, stand }) => ({ name: h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code }) }, name(code)), sortiert: name(code), ...L.hilfebedarf(stand, id) }))
         .filter((x) => x.bearbeitet > 0).sort((a, b) => Number(b.viel) - Number(a.viel) || a.sortiert.localeCompare(b.sortiert, 'de'));
@@ -1596,7 +1605,7 @@ const AUFGABEN_SPALTEN = [
   { titel: 'Häufigste falsche Antwort', zelle: (a) => h('td', {}, a.haeufigsteFalsche ? `${a.haeufigsteFalsche} (${a.haeufigsteAnzahl}-mal)` : '–') },
   { id: 'spalte-afb', titel: 'AFB', zelle: (a) => h('td', { class: 'zahl' }, ['', 'I', 'II', 'III'][a.afb] ?? '') },
   { id: 'spalte-typ', titel: 'Typ', zelle: (a) => h('td', {}, A.FORMAT_NAMEN[a.format] ?? a.format) },
-  { id: 'spalte-erster', titel: 'Im ersten Versuch', zelle: (a) => h('td', { class: 'zahl' }, prozent(a.ersterVersuch)) },
+  { id: 'spalte-erster', titel: 'Am Ende richtig', zelle: (a) => h('td', { class: 'zahl' }, prozent(a.amEnde)) },
   { id: 'spalte-abbrueche', titel: 'Abgebrochen', zelle: (a) => h('td', { class: 'zahl' }, a.abbrueche || '–') },
   { id: 'spalte-zeit', titel: 'Zeit', zelle: (a) => h('td', { class: 'zahl' }, a.zeitMedian == null ? '–' : `${a.zeitMedian} s`) },
 ];
@@ -1634,7 +1643,7 @@ function aufgabenAuswertung() {
       ansehen.length === 0 ? h('p', { class: 'klein' }, 'Gerade fällt keine Aufgabe auf.')
         : h('ul', { class: 'liste ansehen' }, ansehen.map(({ a, grund }) => h('li', { 'data-aufgabe': a.aufgabe },
           h('span', { class: `marke${grund === 'schwer' ? '' : ' schlecht'}` }, grund), ' ', aufgabentext(a.aufgabe), ' ', chip(a.niveau),
-          h('span', { class: 'klein' }, ` · ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} gelöst${a.haeufigsteFalsche ? `, oft „${a.haeufigsteFalsche}“` : ''} · `),
+          h('span', { class: 'klein' }, ` · ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} im ersten Versuch richtig${a.haeufigsteFalsche ? `, oft „${a.haeufigsteFalsche}“` : ''} · `),
           tafelbildKnopf(a.aufgabe), ' ', kennungMitMelden(a.aufgabe))))),
     h('section', { class: 'karte', id: 'alle-aufgaben' }, h('h2', {}, 'Alle Aufgaben'),
       h('div', { class: 'filter' },
@@ -1653,9 +1662,9 @@ function aufgabenAuswertung() {
         h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Gruppiert nach' }, Object.entries(GRUPPEN).map(([id, [text]]) =>
           h('button', { 'data-gruppe': id, 'aria-pressed': String((f.gruppe ?? 'afb') === id), onclick: () => { f.gruppe = id; male(); } }, text)))),
       h('div', { class: 'rollbar' }, h('table', { class: 'tabelle gruppen' },
-        h('thead', {}, h('tr', {}, [erste, 'Aufgaben im Pool', 'davon bearbeitet', 'Bearbeitungen', 'Lösungsquote', 'Im ersten Versuch', 'Abgebrochen', 'Zeit pro Aufgabe'].map((t) => h('th', {}, t)))),
+        h('thead', {}, h('tr', {}, [erste, 'Aufgaben im Pool', 'davon bearbeitet', 'Bearbeitungen', 'Lösungsquote', 'Am Ende richtig', 'Abgebrochen', 'Zeit pro Aufgabe'].map((t) => h('th', {}, t)))),
         h('tbody', {}, gruppe.map((g) => h('tr', {}, h('td', {}, zeige(g)), h('td', { class: 'zahl' }, g.imPool), h('td', { class: 'zahl' }, g.genutzt), h('td', { class: 'zahl' }, g.bearbeitet),
-          h('td', {}, g.bearbeitet ? balken(g.quote) : '–'), h('td', { class: 'zahl' }, prozent(g.ersterVersuch)), h('td', { class: 'zahl' }, g.abbrueche || '–'),
+          h('td', {}, g.bearbeitet ? balken(g.quote) : '–'), h('td', { class: 'zahl' }, prozent(g.amEnde)), h('td', { class: 'zahl' }, g.abbrueche || '–'),
           h('td', { class: 'zahl' }, g.zeitMedian == null ? '–' : `${g.zeitMedian} s`))))))),
     ausgeblendet('aufgaben', 'spalten'));
 }
@@ -1666,32 +1675,33 @@ function heftUndSicherText(stand) {
   const heft = A.heftQuote(stand), sicher = A.sicherheitsProfil(stand.versuche);
   return [heft.gesamt ? ` · Heftcheck ${heft.richtig} von ${heft.gesamt} richtig` : '', sicher.gesamt ? ` · ${sicher.sicherFalsch}-mal sicher falsch` : ''].join('');
 }
-// Der Diagnosebericht (PDF) zeigt immer dasselbe, unabhängig von der Ansicht. Ohne Kompetenzprofil, Wirkung der Hilfekärtchen
+// Der Diagnosebericht (PDF) zeigt immer dasselbe, unabhängig von der Ansicht. Ohne Kompetenzprofil, Nutzung der Hilfekärtchen
 // und Hilfebedarf (0.35); Versuchsverlauf und Versuchsprotokoll waren nie darin.
 const DIAGNOSEBERICHT = new Set(['meilensteine-schueler', 'afb-schueler', 'niveauverlauf']);
 function einzelInhalt(code, fuerDruck = false) {
   const stand = z.staende.find((s) => s.code === code)?.stand;
   if (!stand) return h('section', { class: 'karte' }, h('p', {}, `${name(code)} hat sich noch nicht angemeldet.`));
   const k = A.kennzahlen(stand, ziel(code), jetzt());
-  const auff = A.auffaelligkeiten(stand, ziel(code), jetzt(), !fuerDruck);
+  const auff = A.auffaelligkeiten(stand, ziel(code), jetzt());
   const maengel = A.pruefeStand(stand, ziel(code));
   const lernziele = A.lernzieleMitAufgaben(z.pool, z.index);
   const protokoll = [...stand.versuche].reverse();
-  const afb = A.afbProfil(stand, z.index), wirkung = A.hilfenWirkung(stand);
-  const fehler = L.fehlvorstellungsStand(stand.versuche).sort((a, b) => (a.status === b.status ? b.anzahl - a.anzahl : a.status === 'aktiv' ? -1 : 1)).slice(0, fuerDruck ? 4 : 8);
+  const afb = A.afbProfil(stand, z.index), nutzung = A.hilfenNutzung(stand);
+  const fehlerRang = { aktiv: 0, einmal: 1, ueberwunden: 2 };
+  const fehler = A.fehlerStand(stand.versuche.filter((v) => !v.einstieg), z.index).sort((a, b) => fehlerRang[a.status] - fehlerRang[b.status] || b.anzahl - a.anzahl).slice(0, fuerDruck ? 4 : 8);
   const hilfe = lernziele.map((l) => ({ name: `${kurzname(l)} ${l.text}`, ...L.hilfebedarf(stand, l.id) })).filter((x) => x.bearbeitet >= L.HILFE_MIN);
   const d = A.diskrepanz(stand, z.pool);
   const zuletzt = k.minutenStill == null ? 'noch nie' : k.minutenStill < 2 ? 'gerade eben' : k.minutenStill < 60 ? `vor ${k.minutenStill} min` : new Date(k.letzteAktivitaet).toLocaleDateString('de-DE');
   const gruppen = [];
   for (const l of lernziele) { const g = gruppen.at(-1); if (g?.id === l.unterkapitel) g.ziele.push(l); else gruppen.push({ id: l.unterkapitel, titel: l.milestone, ziele: [l] }); }
-  const quote = (x) => ({ wert: x.quote ?? 0, zusatz: `· ${x.bearbeitet} Aufgaben` });
+  const quote = (x) => ({ wert: x.quote ?? 0, zusatz: x.quote == null ? `· zu wenig Daten (${x.bearbeitet} von ${A.URTEIL_AB} Bearbeitungen)` : `· ${x.bearbeitet} Bearbeitungen` });
   const zeigt = (id) => (fuerDruck ? DIAGNOSEBERICHT.has(id) : an(id));
   return h('div', { class: 'schuelerseite' },
     h('section', { class: 'kennzahlen' },
       kennzahl(`${k.siegel} von ${lernziele.length}`, 'Siegel', k.rang),
       kennzahl(ziel(code), 'Zielniveau', L.NIVEAU_NAMEN[ziel(code)]),
       kennzahl(zuletzt, 'zuletzt aktiv')),
-    h('p', { class: 'klein nebenwerte' }, `${k.bearbeitet} Aufgaben · ${prozent(k.quote)} gelöst · ${prozent(k.ersterVersuch)} im ersten Versuch · ${k.hilfekaertchen} Hilfekärtchen · ${k.hilferufe} Hilferufe · ${prozent(k.trainingAnteil)} Training`,
+    h('p', { class: 'klein nebenwerte' }, `${k.gewertet} Bearbeitungen · ${prozent(k.quote)} im ersten Versuch richtig · ${prozent(k.amEnde)} am Ende richtig · ${k.hilfekaertchen} Hilfekärtchen · ${k.hilferufe} Hilferufe · ${prozent(k.trainingAnteil)} Training`,
       heftUndSicherText(stand)),
     A.ersterDurchgang(stand, parseInt(z.klasse, 10)).map((a) => h('p', { class: 'erster-durchgang', id: 'erster-durchgang' }, h('b', {}, `Erster Durchgang Klasse ${a.stufe}: `),
       `${a.siegel} Siegel, ${a.bearbeitet} Aufgaben, davon ${a.geloest} gelöst${a.klasse ? `, in der Klasse ${a.klasse}` : ''}${a.schuljahr ? ` (${a.schuljahr})` : ''}, bis ${new Date(a.bis).toLocaleDateString('de-DE')}. `,
@@ -1710,8 +1720,8 @@ function einzelInhalt(code, fuerDruck = false) {
     // Fest: Weg, Typische Fehler, Hilfebedarf (0.35). Der Rest folgt der Ansicht; der Diagnosebericht hat festen Inhalt.
     h('div', { class: 'zweispaltig' },
       h('section', { class: 'karte', id: 'fehler-schueler' }, h('h2', {}, 'Typische Fehler'),
-        fehler.length ? [balkenListe(fehler.map((f) => ({ name: [h('i', { class: `zelle fv-${f.status}`, title: FEHLER_ZUSTAND[f.status][0] }, FEHLER_ZUSTAND[f.status][1]), ' ', fehlerName(f.fehlvorstellung)], wert: f.anzahl, zusatz: f.status === 'ueberwunden' ? '· überwunden' : '' })), { format: (x) => `${x}-mal` }),
-          h('p', { class: 'klein' }, 'Aktive Fehler oben. Überwunden heißt: danach drei Aufgaben desselben Lernziels ohne den Fehler richtig.')]
+        fehler.length ? [balkenListe(fehler.map((f) => ({ name: [h('i', { class: `zelle fv-${f.status}`, title: FEHLER_ZUSTAND[f.status][0] }, FEHLER_ZUSTAND[f.status][1]), ' ', fehlerName(f.fehlvorstellung)], wert: f.anzahl, zusatz: f.status === 'ueberwunden' ? '· überwunden' : f.status === 'einmal' ? '· bisher nur in einer Aufgabe' : '' })), { format: (x) => `${x}-mal` }),
+          h('p', { class: 'klein' }, 'Aktive Fehler oben: in mindestens zwei verschiedenen Aufgaben gezeigt. Überwunden heißt: danach drei Aufgaben richtig, in denen genau dieser Fehler möglich gewesen wäre.')]
           : h('p', { class: 'klein' }, 'Noch keine typischen Fehler erkannt.')),
       zeigt('niveauverlauf') && h('section', { class: 'karte', id: 'niveauverlauf' }, h('h2', {}, 'Niveau der letzten Aufgaben'),
         k.niveauverlauf.length ? h('p', { class: 'verlauf' }, k.niveauverlauf.slice(-40).map(chip)) : h('p', { class: 'klein' }, 'Noch keine Aufgaben.'),
@@ -1726,9 +1736,12 @@ function einzelInhalt(code, fuerDruck = false) {
       kompetenzNetz(A.kompetenzProfil(stand.versuche, z.index), A.kompetenzProfil(z.staende.flatMap((x) => x.stand.versuche), z.index), `Kompetenzprofil von ${name(code)}`)),
     h('div', { class: 'zweispaltig' },
       zeigt('afb-schueler') && h('section', { class: 'karte', id: 'afb-schueler' }, h('h2', {}, 'Lösungsquote nach Anforderungsbereich'),
+        h('p', { class: 'klein' }, 'Im ersten Versuch richtig, über alle Niveaustufen.'),
         balkenListe([{ name: 'AFB I · Reproduzieren', ...quote(afb[1]) }, { name: 'AFB II · Zusammenhänge', ...quote(afb[2]) }, { name: 'AFB III · Verallgemeinern', ...quote(afb[3]) }], { max: 1, format: prozent })),
-      zeigt('hilfewirkung') && h('section', { class: 'karte', id: 'hilfewirkung' }, h('h2', {}, 'Wirkung der Hilfekärtchen'),
-        balkenListe([{ name: 'ohne Hilfekärtchen', ...quote(wirkung.ohne) }, { name: 'mit Hilfekärtchen', ...quote(wirkung.mit) }, { name: 'im ersten Versuch', wert: k.ersterVersuch ?? 0, zusatz: `· ${k.bearbeitet} Aufgaben` }], { max: 1, format: prozent }))),
+      zeigt('hilfewirkung') && h('section', { class: 'karte', id: 'hilfewirkung' }, h('h2', {}, 'Nutzung der Hilfekärtchen'),
+        nutzung.mit === 0 ? h('p', { class: 'klein' }, `Noch kein Kärtchen gezogen (${nutzung.bearbeitet} Bearbeitungen).`)
+          : [h('p', { class: 'klein' }, `Bei ${nutzung.mit} von ${nutzung.bearbeitet} Bearbeitungen wurde mindestens ein Kärtchen gezogen. Die Balken zeigen, wie oft die Aufgabe danach gelöst war. Das sagt nichts über die Wirkung: Ein Kärtchen zieht, wer schon feststeckt.`),
+            balkenListe([['tipp', 'Tipp'], ['beispiel', 'Beispiel'], ['loesungsschritt', 'Lösungsschritt']].filter(([id]) => nutzung.je[id].gezogen > 0).map(([id, titel]) => ({ name: titel, wert: nutzung.je[id].danachGeloest / nutzung.je[id].gezogen, zusatz: `· ${nutzung.je[id].danachGeloest} von ${nutzung.je[id].gezogen} danach gelöst` })), { max: 1, format: prozent })])),
     zeigt('versuchsprotokoll') && h('section', { class: 'karte', id: 'versuchsprotokoll' }, h('h2', {}, `Versuchsprotokoll (${protokoll.length})`),
       h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
         h('thead', {}, h('tr', {}, ['Wann', 'Aufgabe', 'Niveau', 'Gelöst', 'Versuche', 'Hilfekärtchen', 'Dauer', 'Erkannter Fehler'].map((t) => h('th', {}, t)))),
@@ -1781,7 +1794,7 @@ function meilensteineVon(code, stand) {
         h('td', {}, erreicht ? [chip(erreicht), status === 'gemeistert' ? ' gemeistert' : ` erreicht, Ziel ${L.stufeAb(zielN, u.ab)}`] : status === 'gemeistert' ? 'gemeistert' : 'begonnen'),
         h('td', {}, chip(L.stufeAb(zielN, u.ab))),
         h('td', {}, e ? chip(e.gewaehlt) : '–'),
-        h('td', {}, e?.urteil ? `${A.URTEIL_TEXT[e.urteil]}${e.abstieg ? ' (abgestiegen)' : ''}` : e ? 'noch offen' : '–')))))));
+        h('td', {}, e?.urteil ? `${A.URTEIL_TEXT[e.urteil]}${e.abstieg && !e.krone ? ' (selbst eine niedrigere Krone gewählt)' : ''}` : e ? 'noch offen' : '–')))))));
 }
 function klassenbericht() {
   const zeilen = A.berichtstabellen(z.staende, z.pool, z.index, kl().einst.zielniveaus, name, jetzt())[0].zeilen;

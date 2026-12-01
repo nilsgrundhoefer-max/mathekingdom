@@ -298,6 +298,10 @@ body { margin: 0; background: #f4f1ea; }
 /* Lernen sichtbar machen (ADR 0017) */
 .zelle.gefestigt { background: #164d31; color: #f5d76e; font-weight: 800; }
 #mathekingdom-lehrer button.zelle.gefestigt { color: #f5d76e; }
+/* Siegel mit Anlauf (0.79): heller als das Siegel und mit gestricheltem Rand, damit die Farbe nicht allein trägt. */
+.zelle.anlauf { background: #a9d6bb; color: #164d31; font-weight: 700; outline: 2px dashed #2a7a50; outline-offset: -2px; }
+#mathekingdom-lehrer button.zelle.anlauf { color: #164d31; }
+.zelle.fv-einmal { background: #f3e2b0; color: #5b4a12; font-weight: 700; }
 .zelle.fv-aktiv { background: #c8553d; color: #fff; font-weight: 800; }
 .zelle.fv-ueberwunden { background: #2a7a50; color: #fff; font-weight: 700; }
 .zelle.fv-nie { background: #ece9e2; color: #6b7280; }

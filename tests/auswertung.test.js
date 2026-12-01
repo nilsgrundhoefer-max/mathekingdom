@@ -44,7 +44,9 @@ test('Auffälligkeiten: inaktiv, Raten, Training, viel Arbeit ohne Erfolg', () =
   for (let i = 0; i < 6; i++) L.verbuche(stand, f[i], b({ geloest: false, dauer: 3 }), 'G', '2026-11-17T10:05:00Z');
   for (let i = 0; i < 3; i++) L.verbuche(stand, g[i], b({ geloest: false }), 'G', '2026-11-17T10:06:00Z');
   stand.geaendert = '2026-11-17T10:06:00Z';
-  const arten = A.auffaelligkeiten(stand, 'G', JETZT).map((x) => x.art);
+  // Version 0.79: „keine Eingabe“ gehört in den Bereich Jetzt und steht nur auf Wunsch dabei.
+  assert.deepEqual(A.auffaelligkeiten(stand, 'G', JETZT).map((x) => x.art).sort(), ['ohne-erfolg', 'raten', 'training']);
+  const arten = A.auffaelligkeiten(stand, 'G', JETZT, true).map((x) => x.art);
   assert.deepEqual(arten.sort(), ['inaktiv', 'ohne-erfolg', 'raten', 'training']);
   assert.deepEqual(A.auffaelligkeiten(neu(), 'G', JETZT), []);
 });
@@ -125,7 +127,15 @@ test('Live-Status: Hilferuf, blockiert, beobachten, im Flow, inaktiv, nicht da',
   assert.equal(mit((st) => { st.geaendert = '2026-11-16T10:00:00Z'; }).status, 'fehlt');
   assert.equal(mit((st) => { st.geaendert = JETZT; }).status, 'inaktiv');
   // drei richtige in Folge
-  assert.equal(mit((st) => { for (let i = 0; i < 3; i++) L.verbuche(st, g[i], b(), 'G', '2026-11-17T10:2' + i + ':00Z'); st.geaendert = JETZT; }).status, 'flow');
+  assert.equal(mit((st) => { for (let i = 0; i < 3; i++) L.verbuche(st, g[i], b(), 'G', '2026-11-17T10:2' + (i + 7) + ':00Z'); st.geaendert = JETZT; }).status, 'flow');
+  // Version 0.79: Still ist, wer seit fünf Minuten nichts eingegeben hat, auch wenn der Stand gerade gespeichert wurde.
+  assert.equal(mit((st) => { for (let i = 0; i < 3; i++) L.verbuche(st, g[i], b(), 'G', '2026-11-17T10:2' + i + ':00Z'); st.geaendert = JETZT; }).status, 'inaktiv');
+  // Raten geht vor „kommt nicht weiter“: drei schnelle falsche Aufgaben.
+  const raet = mit((st) => { for (let i = 0; i < 3; i++) L.verbuche(st, g[i], b({ geloest: false, versuche: 2, dauer: 8 }), 'G', '2026-11-17T10:2' + (i + 7) + ':00Z'); st.geaendert = JETZT; });
+  assert.equal(raet.status, 'beobachten');
+  assert.equal(raet.text, 'rät vermutlich');
+  // Zweiter Versuch richtig: im Flow nur mit dem ersten Versuch.
+  assert.equal(mit((st) => { for (let i = 0; i < 3; i++) L.verbuche(st, g[i], b({ versuche: 2 }), 'G', '2026-11-17T10:2' + (i + 7) + ':00Z'); st.geaendert = JETZT; }).status, 'arbeitet');
   // zwei ungelöste Aufgaben mit je zwei Versuchen: vier Fehlversuche in Folge
   const rot = mit((st) => { for (let i = 0; i < 2; i++) L.verbuche(st, g[i], b({ geloest: false, versuche: 2 }), 'G', '2026-11-17T10:2' + i + ':00Z'); st.geaendert = JETZT; });
   assert.equal(rot.status, 'blockiert');
@@ -135,7 +145,11 @@ test('Live-Status: Hilferuf, blockiert, beobachten, im Flow, inaktiv, nicht da',
   // Tipp gezogen
   const gelb = mit((st) => { st.aktiv = { aufgabe: g[0].id, seit: '2026-11-17T10:29:00Z', fehlversuche: 1, hilfen: 1 }; });
   assert.equal(gelb.status, 'beobachten');
-  assert.match(gelb.kontext, /1 Hilfekärtchen gezogen, 1 Fehlversuche/);
+  assert.match(gelb.kontext, /1 Hilfekärtchen gezogen, 1 Fehlversuch seit der letzten richtigen Aufgabe/);
+  // Der Tipp, der von selbst aufgeht, ist kein gezogenes Kärtchen.
+  const auto = mit((st) => { st.aktiv = { aufgabe: g[0].id, seit: '2026-11-17T10:29:00Z', fehlversuche: 1, hilfen: 1, tippVonSelbst: true }; });
+  assert.equal(auto.status, 'arbeitet');
+  assert.doesNotMatch(auto.kontext, /Hilfekärtchen/);
   // Hilferuf geht vor
   const ruf = mit((st) => { L.rufeHilfe(st, g[0].id, '2026-11-17T10:27:00Z'); });
   assert.equal(ruf.status, 'hilfe');
@@ -147,7 +161,7 @@ test('Live-Status: Hilferuf, blockiert, beobachten, im Flow, inaktiv, nicht da',
 test('Impulse: Lernbegleiter, Fehlerhäufung, Schnellläufer', () => {
   const g = aufgaben(S2, 'G');
   const gut = neu('5A-GUTE');
-  for (let i = 0; i < 3; i++) L.verbuche(gut, g[i], b(), 'G', '2026-11-17T10:1' + i + ':00Z');
+  for (let i = 0; i < 3; i++) L.verbuche(gut, g[i], b(), 'G', '2026-11-17T10:2' + (i + 7) + ':00Z');
   gut.geaendert = JETZT;
   assert.ok(gut.lernziele[S2]);
   const schwach = neu('5A-HILF');
@@ -179,10 +193,17 @@ test('Anforderungsbereiche, Wirkung der Hilfen und Aufgaben-Audit', () => {
   L.verbuche(stand, g[0], b(), 'G', JETZT);
   L.verbuche(stand, g[1], b({ geloest: false, versuche: 2, hilfen: 1, eingaben: ['77', '77'] }), 'G', JETZT);
   const profil = A.afbProfil(stand, index);
-  assert.deepEqual(profil[1], { bearbeitet: 2, quote: 0.5 });
+  // Version 0.79: unter sechs Bearbeitungen keine Quote.
+  assert.deepEqual(profil[1], { bearbeitet: 2, quote: null });
   assert.equal(profil[3].quote, null);
-  const w = A.hilfenWirkung(stand);
-  assert.equal(w.ohne.quote, 1); assert.equal(w.mit.quote, 0);
+  for (let i = 2; i < 6; i++) L.verbuche(stand, g[i], b({ versuche: i === 5 ? 2 : 1 }), 'G', JETZT);
+  assert.deepEqual(A.afbProfil(stand, index)[index.aufgabe.get(g[0].id).afb].bearbeitet >= 1, true);
+  const n = A.hilfenNutzung(stand);
+  assert.equal(n.mit, 1); assert.equal(n.danachGeloest, 0);
+  assert.deepEqual(n.je.tipp, { gezogen: 1, danachGeloest: 0 });
+  // Lösungsquote: erster Versuch, „am Ende richtig“ daneben.
+  const kz = A.kennzahlen(stand, 'G', JETZT);
+  assert.equal(kz.quote, 4 / 6); assert.equal(kz.amEnde, 5 / 6);
 
   const staende = ['5A-AAAA', '5A-BBBB', '5A-CCCC'].map((code) => {
     const st = neu(code);
@@ -190,13 +211,16 @@ test('Anforderungsbereiche, Wirkung der Hilfen und Aufgaben-Audit', () => {
     st.abbrueche.push({ t: JETZT, aufgabe: g[0].id, fehlversuche: 1, hilfen: 0 });
     return { code, stand: st };
   });
+  // Version 0.79: „Prüfen“ erst ab fünf Bearbeitungen.
+  assert.equal(A.aufgabenAudit(staende, index)[0].auffaellig, false);
+  staende[0].stand.versuche.push({ ...staende[0].stand.versuche[0] }, { ...staende[0].stand.versuche[0] });
   const [a] = A.aufgabenAudit(staende, index);
   assert.equal(a.aufgabe, g[0].id);
   assert.equal(a.quote, 0);
   assert.equal(a.abbrueche, 3);
-  assert.equal(a.abbruchquote, 0.5);
+  assert.equal(a.abbruchquote, 3 / 8);
   assert.equal(a.haeufigsteFalsche, '77');
-  assert.equal(a.haeufigsteAnzahl, 6);
+  assert.equal(a.haeufigsteAnzahl, 10);
   assert.equal(a.auffaellig, true);
 });
 
@@ -377,4 +401,37 @@ test('Hilferuf-Grund: Warteschlange und Live-Status nennen den Anlass (ADR 0041)
   const st = A.livestatus(a, 'M', JETZT);
   assert.equal(st.status, 'hilfe');
   assert.match(st.text, /zu schwer/);
+});
+
+// ---------- Version 0.79 (ADR 0067) ----------
+test('Überwunden zählt nur Aufgaben, bei denen die Fehlvorstellung hinterlegt ist', () => {
+  const alle = aufgaben(S2, 'G').concat(aufgaben(S2, 'F'), aufgaben(S2, 'M'));
+  const fv = L.fehlvorstellungenDer(alle.find((a) => L.fehlvorstellungenDer(a).size)).values().next().value;
+  const mit = alle.filter((a) => L.fehlvorstellungenDer(a).has(fv)), ohne = alle.filter((a) => !L.fehlvorstellungenDer(a).has(fv));
+  assert.ok(mit.length >= 4 && ohne.length >= 3, `${mit.length} mit, ${ohne.length} ohne`);
+  const v = (a, richtig, t) => ({ aufgabe: a.id, lernziel: S2, richtig, versuche: 1, fehlvorstellungen: richtig ? [] : [fv], t });
+  const liste = [v(mit[0], false, '2026-11-17T10:00:00Z'), ...ohne.slice(0, 3).map((a, i) => v(a, true, `2026-11-17T10:0${i + 1}:00Z`))];
+  assert.equal(L.fehlvorstellungsStand(liste, index)[0].status, 'aktiv', 'unpassende Aufgaben überwinden nichts');
+  assert.equal(L.fehlvorstellungsStand(liste)[0].status, 'ueberwunden', 'ohne Index gilt die alte Zählung');
+  liste.push(...mit.slice(1, 4).map((a, i) => v(a, true, `2026-11-17T10:1${i}:00Z`)));
+  assert.equal(L.fehlvorstellungsStand(liste, index)[0].status, 'ueberwunden');
+  // Für die Lehrkraft: einmal gezeigt ist noch kein aktiver Fehler.
+  assert.equal(A.fehlerStand([liste[0]], index)[0].status, 'einmal');
+  assert.equal(A.fehlerStand([liste[0], v(mit[1], false, '2026-11-17T10:30:00Z')], index)[0].status, 'aktiv');
+});
+
+test('„Kommen hier nicht weiter“ wertet nur die laufende Stunde', () => {
+  const staende = ['5A-AAAA', '5A-BBBB', '5A-CCCC'].map((code) => {
+    const stand = neu(code);
+    for (const a of aufgaben(S2, 'G').slice(0, 3)) L.verbuche(stand, a, b({ geloest: false, versuche: 2 }), 'G', '2026-11-17T10:10:00Z');
+    return { code, stand };
+  });
+  assert.equal(A.klasseHaengt(staende, index, 3, JETZT).length, 1);
+  assert.deepEqual(A.klasseHaengt(staende, index, 3, '2026-11-18T10:30:00Z'), []);
+});
+
+test('Kann mehr: wer rät oder schon auf E steht, fehlt', () => {
+  const stand = neu();
+  assert.deepEqual(A.kannMehr([{ code: stand.code, stand }], pool, index, { standard: 'G' }, JETZT), []);
+  assert.deepEqual(A.kannMehr([{ code: stand.code, stand }], pool, index, { standard: 'E' }, JETZT), []);
 });

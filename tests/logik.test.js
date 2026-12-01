@@ -322,8 +322,19 @@ test('Selbsteinschätzung: unterschätzt, passend, überschätzt', () => {
   const ueber = neu();
   L.merkeWahl(ueber, index, meilenstein, 'E', 't0');
   assert.equal(L.urteil(ueber.einschaetzung[meilenstein.id]), null, 'noch offen');
+  // Version 0.79: Eine Aufgabe unter der Wahl allein ist kein Abstieg (das kann die Grundlagen-Schleife oder das Absinken von selbst sein).
   L.verbuche(ueber, aufgaben(ziele[0], 'G')[0], ok(), 'M', 't1', index);
-  assert.equal(L.urteil(ueber.einschaetzung[meilenstein.id]), 'ueberschaetzt', 'abgestiegen');
+  assert.equal(L.urteil(ueber.einschaetzung[meilenstein.id]), null, 'nicht selbst gewählt');
+  // Das Kind nimmt das Absinken an: selbst gewählt.
+  L.sinkeAb(ueber, ziele[0], 'G', 'M', true);
+  L.verbuche(ueber, aufgaben(ziele[0], 'G')[1], ok(), 'M', 't2', index);
+  assert.equal(ueber.einschaetzung[meilenstein.id].abstieg, 'selbst');
+  assert.equal(L.urteil(ueber.einschaetzung[meilenstein.id]), 'ueberschaetzt', 'selbst abgestiegen');
+  // Der alte Merker aus Ständen vor 0.79 wird nicht mehr gewertet; mit Krone entscheidet allein der Vergleich.
+  assert.equal(L.urteil({ gewaehlt: 'G', abstieg: true }), null);
+  assert.equal(L.urteil({ gewaehlt: 'G', abstieg: true, krone: 'E' }), 'unterschaetzt');
+  assert.equal(L.urteil({ gewaehlt: 'G', abstieg: 'selbst', krone: 'G' }), 'passend');
+  assert.equal(L.urteil({ gewaehlt: 'M', abstieg: 'selbst', krone: 'G' }), 'ueberschaetzt');
 
   const alt = neu();
   L.verbuche(alt, aufgaben(ziele[0], 'M')[0], ok(), 'M', 't0', index);

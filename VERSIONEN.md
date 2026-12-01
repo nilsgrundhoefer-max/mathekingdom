@@ -8,6 +8,27 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.79 vom 01.12.2026
+
+### Schüler
+
+- Für dich ändert sich am Spiel nichts: Siegel, Kronen und Münzen bekommst du wie bisher.
+- „Das kannst du jetzt“ erscheint erst, wenn du einen Fehler an Aufgaben überwunden hast, in denen er wirklich vorkommen kann.
+
+### Lehrkraft
+
+- Erste von drei Versionen zum Audit aus Lehrersicht (ADR 0067): die Rechenregeln der Auswertung.
+- Lösungsquote: Die Hauptzahl zählt jetzt überall „im ersten Versuch richtig“. „Am Ende richtig“ steht klein daneben. Einstiegscheck und Rückblick zählen nicht mit.
+- Neuer Lernzielstand „Siegel mit Anlauf“: Das Kind hat das Siegel, aber weniger als zwei der Aufgaben im ersten Versuch gelöst. In der Heatmap ist das Feld heller, in den Kennzahlen wird es getrennt gezählt. Das Kind sieht davon nichts.
+- Raten wird vor „kommt nicht weiter“ geprüft. Wer vermutlich rät, bekommt keine Tempo-Marke und wird weder als Schnellläufer noch als Lernbegleiter vorgeschlagen. Das Tempo wird nur mit Kindern desselben Niveaus verglichen.
+- Mindestzahlen: Ein typischer Fehler gilt erst als aktiv, wenn er in zwei verschiedenen Aufgaben vorkam. Der Mini-Workshop wertet nur die laufende Stunde und nicht den Einstiegscheck. Das Aufgabenprofil gibt es ab 6 Bearbeitungen, „zum Prüfen markiert“ ab 5. Darunter steht „zu wenig Daten“.
+- „Überwunden“ zählt nur Aufgaben, bei denen die Fehlvorstellung hinterlegt ist.
+- Die Karte heißt „Nutzung der Hilfekärtchen“ statt „Wirkung“. Der Tipp, der nach einem Fehlversuch von selbst erscheint, zählt nicht als gezogenes Kärtchen.
+- Selbsteinschätzung: Als Abstieg zählt nur, wenn das Kind selbst eine niedrigere Krone wählt.
+- Kennzahlen im Lernstand beziehen sich auf die gezeigten Kapitel, die Zahl fürs Schuljahr steht klein dahinter. Abstecher erscheinen nicht mehr als „0 von 26“.
+- „Seit n Minuten keine Eingabe“ steht nur noch im Bereich Jetzt. Neu ist der Filter „Kann mehr“.
+- „Im Flow“ und „still seit“ richten sich nach der letzten Eingabe an einer Aufgabe, nicht nach dem letzten Speichern.
+
 ## 0.78 vom 01.12.2026
 
 ### Schüler

@@ -214,7 +214,7 @@ function speicherHinweis() {
 
 // Neue Aha-Momente und Ehrenzeichen als goldene Marke an der Ecke des Wappens (seit 0.34 gibt es keinen Knopf „Wappen“ mehr).
 function neuesBeimWappen() {
-  const n = z.ansicht.name === 'wappen' ? 0 : L.ahaMomente(z.stand).filter((a) => a.neu).length + (z.stand.neueEhre?.length ?? 0);
+  const n = z.ansicht.name === 'wappen' ? 0 : L.ahaMomente(z.stand, z.index).filter((a) => a.neu).length + (z.stand.neueEhre?.length ?? 0);
   return n > 0 && h('span', { class: 'aha-neu', id: 'aha-neu', title: `${n} Neues beim Wappen` }, `✦ ${n}`);
 }
 
@@ -1468,14 +1468,14 @@ function pruefe(formular, sicher = null) {
     const gezielt = ergebnis.fehlvorstellung && (auf.hinweise?.[ergebnis.fehlvorstellung] ?? z.pool.fehlvorstellungen[ergebnis.fehlvorstellung]?.hinweis);
     // Nach dem ersten Fehlversuch geht der Tipp von selbst auf. Er kostet nichts (ADR 0010). Auf E bleibt er zu (ADR 0015).
     const tippNeu = a.hilfen === 0 && L.tippVonSelbst(auf);
-    if (tippNeu) a.hilfen = 1;
+    if (tippNeu) { a.hilfen = 1; a.tippVonSelbst = true; }
     a.hinweis = `Das stimmt noch nicht. ${ergebnis.zeile ? `Der Fehler steckt in Zeile ${ergebnis.zeile}. ` : ergebnis.teil === 'probe' ? 'Die Probe stimmt nicht. ' : ''}${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
     // Sicher, aber falsch: Hier lohnt genaues Hinschauen besonders (Hyperkorrektur, ADR 0014).
     if (a.sicher === true) {
       const typisch = ergebnis.fehlvorstellung && z.pool.fehlvorstellungen[ergebnis.fehlvorstellung]?.beschreibung;
       a.ueberraschung = `Überraschung! Du warst dir sicher, aber das stimmt noch nicht. Schau genau hin.${typisch ? ` Typischer Fehler: ${typisch}` : ''}`;
     }
-    if (z.stand.aktiv) { z.stand.aktiv.fehlversuche = a.versuch; z.stand.aktiv.hilfen = a.hilfen; geaendert(); }
+    if (z.stand.aktiv) { z.stand.aktiv.fehlversuche = a.versuch; z.stand.aktiv.hilfen = a.hilfen; z.stand.aktiv.zuletzt = jetzt(); if (a.tippVonSelbst) z.stand.aktiv.tippVonSelbst = true; geaendert(); }
     male();
     return zeigeRueckmeldung();
   }
@@ -1771,7 +1771,7 @@ function ergebnisTafel(a, kapitelId, meilenstein) {
         : `Diese Aufgaben sind gerade ganz schön schwer. Möchtest du bei diesem Lernziel um ${L.KRONEN[ziel]} spielen und dort Sicherheit sammeln?${startNaechstes === ziel ? '' : ` Das nächste Lernziel beginnt ${startNaechstes === niveau ? 'wieder ' : ''}bei ${L.KRONEN[startNaechstes]}.`}`),
       // Version 0.67 (Audit L202): Beim Gold-Angebot sind beide Knöpfe gleich gewichtet, „Bei Silber bleiben“ steht zuerst.
       [h('button', { class: vorschlag === 'hoch' ? 'gleich' : 'haupt', id: 'krone-wechseln', onclick: danach(a, () => {
-        if (vorschlag === 'hoch') L.setzeNiveau(z.stand, kapitelId, ziel); else L.sinkeAb(z.stand, auf.lernziel, ziel, zielniveau);
+        if (vorschlag === 'hoch') L.setzeNiveau(z.stand, kapitelId, ziel); else L.sinkeAb(z.stand, auf.lernziel, ziel, zielniveau, true);
         geaendert(); weiter(); }) }, kroneBild(ziel, 20), ` Um ${L.KRONEN[ziel]} spielen`),
       h('button', { class: vorschlag === 'hoch' ? 'gleich' : 'schlicht', id: 'krone-bleiben', onclick: danach(a, () => {
         if (vorschlag === 'hoch') L.lehneVorschlagAb(z.stand, kapitelId); else L.lehneAbsinkenAb(z.stand, auf.lernziel);
@@ -1982,7 +1982,7 @@ function kaertchen(a) {
   // Zugedeckt zeigt sich nur das nächste Kärtchen; die übrigen stehen klein dahinter.
   return h('div', { class: 'kaertchen', 'aria-label': 'Hilfekärtchen' }, karten.map(([feld, titel, kosten], i) => i < a.hilfen
     ? h('div', { class: 'kaertchen-offen' }, h('b', {}, titel), h('p', {}, a.aufgabe.hilfen[feld]), feld === 'tipp' && a.aufgabe.tippBild && h('div', { class: 'bildrahmen tippbild', id: 'tippbild' }, aufgabenBild(a.aufgabe.tippBild)))
-    : h('button', { class: `kaertchen-zu${i > a.hilfen ? ' spaeter' : ''}`, type: 'button', disabled: i > a.hilfen, 'data-hilfe': feld, onclick: () => { a.hilfen++; if (z.stand.aktiv) { z.stand.aktiv.hilfen = a.hilfen; geaendert(); } maleMitEntwurf(liesEingabe(a.aufgabe, wurzel.querySelector('form.antwort')).eingabe); } },
+    : h('button', { class: `kaertchen-zu${i > a.hilfen ? ' spaeter' : ''}`, type: 'button', disabled: i > a.hilfen, 'data-hilfe': feld, onclick: () => { a.hilfen++; if (z.stand.aktiv) { z.stand.aktiv.hilfen = a.hilfen; z.stand.aktiv.zuletzt = jetzt(); geaendert(); } maleMitEntwurf(liesEingabe(a.aufgabe, wurzel.querySelector('form.antwort')).eingabe); } },
       h('b', {}, titel), h('span', {}, i > a.hilfen ? 'Erst das Kärtchen davor.' : kosten))));
 }
 // Seitenleiste: Merkzettel und der Hilferuf an die Lehrkraft. Den Wortspeicher-Kasten gibt es nicht mehr (ADR 0056).
@@ -2007,7 +2007,7 @@ function hilferufKnopf(a) {
 // ---------- Wappen ----------
 // Aha-Momente (ADR 0017): nur Überwundenes, nie offene Fehler, ohne Münzen. Beim Ansehen gelten sie als gesehen.
 function ahaKarte() {
-  const liste = L.ahaMomente(z.stand);
+  const liste = L.ahaMomente(z.stand, z.index);
   if (L.merkeAhaGesehen(z.stand)) geaendert();
   return h('section', { class: 'karte aha', id: 'aha' }, h('h2', {}, 'Deine Aha-Momente'),
     liste.length === 0
