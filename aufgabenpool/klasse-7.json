@@ -86328,7 +86328,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Viereck hat diese Eigenschaften.\nGegenüberliegende Seiten sind parallel.\nKreuze den Namen an.\nEr muss sicher passen.",
+   "text": "Von einem Viereck weißt du nur das:\nJe zwei gegenüberliegende Seiten sind parallel.\nKreuze den genauesten Namen an.\nEr muss sicher passen.",
    "mehrfach": false,
    "optionen": [
     {
@@ -86347,8 +86347,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Prüfe jeden Namen: Hat dieses Viereck immer genau diese Eigenschaften?",
-    "beispiel": "Vier rechte Winkel hat jedes Rechteck.",
+    "tipp": "Sicher passt ein Name, wenn jedes Viereck mit diesen Eigenschaften so heißt.",
+    "beispiel": "Genau heißt: Der Name sagt möglichst viel. Quadrat ist genauer als Rechteck.",
     "loesungsschritt": "Ein Quadrat braucht beides: rechte Winkel und gleich lange Seiten."
    },
    "nachweis": [
@@ -86750,7 +86750,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Steckbrief: Zwei Seiten sind parallel. Kreuze den Namen an, der sicher zu diesem Viereck passt.",
+   "text": "Von einem Viereck weißt du nur das:\nEs hat genau ein Paar paralleler Seiten.\nKreuze den genauesten Namen an, der sicher passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -86774,8 +86774,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ein Name passt sicher, wenn jedes Viereck mit diesen Eigenschaften so heißt.",
-    "loesungsschritt": "Gehe die Namen einzeln durch: Hat jedes Viereck mit diesem Namen die Eigenschaften aus dem Steckbrief? Und heißt jedes Viereck mit diesen Eigenschaften so?"
+    "tipp": "Ein Name passt sicher, wenn jedes Viereck mit diesen Eigenschaften so heißt. Ein Quadrat hat zum Beispiel parallele Seiten, aber nicht jedes Viereck mit parallelen Seiten ist ein Quadrat.",
+    "loesungsschritt": "Streiche alle Namen, die mehr verlangen, als du weißt. Passen dann noch mehrere Namen sicher, wähle den genauesten: Er sagt am meisten über das Viereck."
    },
    "nachweis": [
     {
@@ -87146,7 +87146,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Für ein Viereck gilt: Gegenüberliegende Seiten sind parallel. Zwei benachbarte Seiten sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.",
+   "text": "Von einem Viereck ist nur das bekannt:\nJe zwei gegenüberliegende Seiten sind parallel.\nZwei benachbarte Seiten sind gleich lang.\nBestimme den genauesten Namen, der sicher passt, und kreuze ihn an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -87175,7 +87175,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege, was aus den beiden Eigenschaften zusammen folgt."
+    "tipp": "Überlege, was aus den beiden Eigenschaften zusammen folgt. Auch allgemeinere Namen passen dann sicher, sind aber weniger genau."
    },
    "nachweis": [
     {
@@ -88633,7 +88633,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Für die Diagonalen e und f eines Vierecks gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Die Diagonalen sind senkrecht zueinander. Kreuze den Namen an, der sicher passt.",
+   "text": "Von den Diagonalen eines Vierecks weißt du nur das:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nDie Diagonalen sind senkrecht zueinander.\nKreuze den genauesten Namen an, der sicher passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -88658,7 +88658,7 @@
    ],
    "hilfen": {
     "tipp": "Halbieren sich die Diagonalen, ist es ein Parallelogramm. Jede weitere Eigenschaft macht es besonderer.",
-    "loesungsschritt": "Halbieren sich die Diagonalen und sind sie gleich lang, ist es ein Rechteck."
+    "loesungsschritt": "Sind die Diagonalen im Parallelogramm gleich lang, ist es ein Rechteck. Sind sie senkrecht zueinander, ist es eine Raute. Gilt beides, ist es ein Quadrat."
    },
    "nachweis": [
     {
@@ -88724,7 +88724,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Rechteck ABCD schneiden sich die Diagonalen in M. Es ist e = 10 cm. Berechne die Länge der Strecke BM.",
+   "text": "Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale AC hat die Länge e = 10 cm. Berechne die Länge der Strecke BM.",
    "loesung": 5,
    "typischeFehler": [
     {
@@ -88738,7 +88738,7 @@
    ],
    "hilfen": {
     "tipp": "Im Rechteck sind die Diagonalen gleich lang und halbieren sich.",
-    "loesungsschritt": "f = e = 10 cm, und M halbiert f."
+    "loesungsschritt": "Die Diagonale BD ist so lang wie AC, also 10 cm. M halbiert BD."
    },
    "einheit": "cm",
    "bild": {
@@ -89061,7 +89061,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Für ein Viereck gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.",
+   "text": "Von einem Viereck ist nur das bekannt:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nBestimme den genauesten Namen, der sicher passt, und kreuze ihn an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -89090,7 +89090,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Sicher passt der Name, den jedes Viereck mit diesen Eigenschaften trägt."
+    "tipp": "Sicher passt ein Name, den jedes Viereck mit diesen Eigenschaften trägt. Am genauesten ist der Name, der am meisten über das Viereck sagt."
    },
    "nachweis": [
     {
@@ -89112,7 +89112,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale e bildet mit der Seite a einen Winkel von 30°. Bestimme den Winkel ε zwischen den Diagonalen bei M.",
+   "text": "Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale AC bildet mit der Seite a einen Winkel von 30°. Bestimme den Winkel ε zwischen den Diagonalen bei M.",
    "loesung": 120,
    "typischeFehler": [
     {
@@ -89242,7 +89242,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In der Raute ABCD ist α = 76°. Die Diagonalen schneiden sich in M. Bestimme den Winkel ε zwischen der Seite a und der Diagonalen f bei B.",
+   "text": "In der Raute ABCD ist α = 76°. Die Diagonalen schneiden sich in M. Bestimme den Winkel ε zwischen der Seite a und der Diagonalen BD bei B.",
    "loesung": 52,
    "typischeFehler": [
     {
@@ -97524,7 +97524,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC, a = 4 cm, b = 7 cm und α = 70°. Miss die Länge der Diagonale e. Gib sie in mm an.",
+   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC, a = 4 cm, b = 7 cm und α = 70°. Miss die Länge e der Diagonale AC. Gib sie in mm an.",
    "loesung": 99,
    "typischeFehler": [],
    "hilfen": {
@@ -97794,7 +97794,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Parallelogramm ABCD mit a = 5 cm, b = 4 cm und α = 59°. Miss die Länge der Diagonale f. Gib sie in mm an.",
+   "text": "Im Heft: Zeichne das Parallelogramm ABCD mit a = 5 cm, b = 4 cm und α = 59°. Miss die Länge f der Diagonale BD. Gib sie in mm an.",
    "loesung": 45,
    "typischeFehler": [],
    "hilfen": {
@@ -99701,19 +99701,19 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Rechteck wird aus der Diagonale e und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge.",
+   "text": "Ein Rechteck wird aus der Diagonale AC und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge.",
    "karten": [
-    "Zeichne die Diagonale e und markiere ihre Mitte M.",
+    "Zeichne die Diagonale AC und markiere ihre Mitte M.",
     "Verbinde die Punkte A, B, C und D.",
-    "Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert.",
+    "Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert.",
     "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Trage in M den Winkel zwischen den Diagonalen an."
    ],
    "loesung": [
     "Zeichne eine Planfigur. Markiere, was gegeben ist.",
-    "Zeichne die Diagonale e und markiere ihre Mitte M.",
+    "Zeichne die Diagonale AC und markiere ihre Mitte M.",
     "Trage in M den Winkel zwischen den Diagonalen an.",
-    "Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert.",
+    "Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert.",
     "Verbinde die Punkte A, B, C und D."
    ],
    "hilfen": {
@@ -99807,7 +99807,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne die Raute ABCD mit den Diagonalen e = 8 cm und f = 4 cm. Miss den Winkel α.",
+   "text": "Im Heft: Zeichne die Raute ABCD aus ihren Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 4 cm. Miss den Winkel α.",
    "loesung": 53,
    "typischeFehler": [],
    "hilfen": {
@@ -99927,7 +99927,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 5 cm. Sie halbieren sich und schneiden sich unter dem Winkel ε = 70°. Miss die Länge der Seite a. Gib sie in mm an.",
+   "text": "Im Heft: Zeichne das Parallelogramm ABCD aus seinen Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 5 cm. Sie halbieren sich und schneiden sich unter dem Winkel ε = 70°. Miss die Länge der Seite a. Gib sie in mm an.",
    "loesung": 39,
    "typischeFehler": [],
    "hilfen": {
@@ -100166,7 +100166,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus den Diagonalen e = 8 cm und f = 5 cm. Die Diagonale f schneidet e im Abstand 3 cm von A. Miss die Länge der Seite b. Gib sie in mm an.",
+   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 5 cm. Die Diagonalen schneiden sich im Abstand 3 cm von A. Miss die Länge der Seite b. Gib sie in mm an.",
    "loesung": 56,
    "typischeFehler": [],
    "hilfen": {
@@ -100317,11 +100317,11 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus e = 8 cm und f = 6 cm. Der Schnittpunkt M der Diagonalen ist 3 cm von A entfernt. Miss den Winkel α.",
+   "text": "Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 6 cm. Der Schnittpunkt M der Diagonalen ist 3 cm von A entfernt. Miss den Winkel α.",
    "loesung": 90,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Die Symmetrieachse e steht senkrecht auf f und halbiert f."
+    "tipp": "Die Symmetrieachse AC steht senkrecht auf BD und halbiert BD."
    },
    "einheit": "°",
    "toleranz": 2,
@@ -100429,7 +100429,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 4 cm, die sich unter dem Winkel ε = 54° schneiden. Miss den Winkel α.",
+   "text": "Im Heft: Zeichne das Parallelogramm ABCD aus seinen Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 4 cm. Sie schneiden sich unter dem Winkel ε = 54°. Miss den Winkel α.",
    "loesung": 47,
    "typischeFehler": [],
    "hilfen": {
@@ -100696,7 +100696,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif behauptet: „Kenne ich e, f und den Winkel zwischen den Diagonalen, dann ist jedes Viereck eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.",
+   "text": "Elif behauptet: „Kenne ich die Längen e und f der beiden Diagonalen und den Winkel zwischen ihnen, dann ist jedes Viereck eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.",
    "mehrfach": false,
    "optionen": [
     {

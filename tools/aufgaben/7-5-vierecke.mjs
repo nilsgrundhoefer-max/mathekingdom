@@ -146,9 +146,9 @@ export function figurenWahl(text, schluessel, was, trifft, hilfen, { mehrfach = 
 }
 // Steckbrief: Aus Eigenschaften den Namen bestimmen. merkmale sind Schlüssel aus STECKBRIEF.
 export const MERKMAL = {
-  vierRechte: 'Es hat vier rechte Winkel.', vierGleich: 'Alle vier Seiten sind gleich lang.', gegenParallel: 'Gegenüberliegende Seiten sind parallel.', gegenGleich: 'Gegenüberliegende Seiten sind gleich lang.',
-  einParallel: 'Zwei Seiten sind parallel.', nachbarGleich: 'Es hat zwei Paare gleich langer Nachbarseiten.', einRechter: 'Ein Winkel ist ein rechter Winkel.', nachbarZwei: 'Zwei benachbarte Seiten sind gleich lang.',
-  dHalb: 'Die Diagonalen halbieren sich.', dGleich: 'Die Diagonalen sind gleich lang.', dSenk: 'Die Diagonalen sind senkrecht zueinander.', dAchse: 'Eine Diagonale ist Symmetrieachse.',
+  vierRechte: 'Es hat vier rechte Winkel.', vierGleich: 'Alle vier Seiten sind gleich lang.', gegenParallel: 'Je zwei gegenüberliegende Seiten sind parallel.', gegenGleich: 'Je zwei gegenüberliegende Seiten sind gleich lang.',
+  einParallel: 'Es hat genau ein Paar paralleler Seiten.', nachbarGleich: 'Es hat zwei Paare gleich langer Nachbarseiten.', einRechter: 'Mindestens ein Winkel ist ein rechter Winkel.', nachbarZwei: 'Zwei benachbarte Seiten sind gleich lang.',
+  dHalb: 'Die Diagonalen halbieren sich.', dGleich: 'Die Diagonalen sind gleich lang.', dSenk: 'Die Diagonalen sind senkrecht zueinander.', dAchse: 'Mindestens eine Diagonale ist Symmetrieachse.',
 };
 export const STECKBRIEFE = [
   [['vierRechte'], 'Rechteck'], [['vierGleich'], 'Raute'], [['vierRechte', 'vierGleich'], 'Quadrat'], [['gegenParallel'], 'Parallelogramm'], [['gegenGleich'], 'Parallelogramm'], [['einParallel'], 'Trapez'], [['nachbarGleich'], 'Drachenviereck'],

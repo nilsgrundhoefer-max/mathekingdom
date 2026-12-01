@@ -41,9 +41,9 @@ const STECKBRIEF = {
   dHalb: 'Parallelogramm', 'dGleich+dHalb': 'Rechteck', 'dHalb+dSenk': 'Raute', 'dGleich+dHalb+dSenk': 'Quadrat', dAchse: 'Drachenviereck',
 };
 const ECKZAHL = { Drei: 3, Vier: 4, Fünf: 5, Sechs: 6, Sieben: 7, Acht: 8, Neun: 9, Zehn: 10, Zwölf: 12 };
-const MERKMALTEXT = { vierRechte: /vier rechte Winkel/, vierGleich: /vier Seiten sind gleich lang/, gegenParallel: /Gegenüberliegende Seiten sind parallel/, gegenGleich: /Gegenüberliegende Seiten sind gleich lang/, einParallel: /Zwei Seiten sind parallel/,
-  nachbarGleich: /zwei Paare gleich langer Nachbarseiten/, einRechter: /Ein Winkel ist ein rechter Winkel/, nachbarZwei: /Zwei benachbarte Seiten sind gleich lang/, dHalb: /Diagonalen halbieren sich/, dGleich: /Diagonalen sind gleich lang/,
-  dSenk: /Diagonalen sind senkrecht zueinander/, dAchse: /Eine Diagonale ist Symmetrieachse/ };
+const MERKMALTEXT = { vierRechte: /vier rechte Winkel/, vierGleich: /vier Seiten sind gleich lang/, gegenParallel: /Je zwei gegenüberliegende Seiten sind parallel/, gegenGleich: /Je zwei gegenüberliegende Seiten sind gleich lang/, einParallel: /genau ein Paar paralleler Seiten/,
+  nachbarGleich: /zwei Paare gleich langer Nachbarseiten/, einRechter: /Mindestens ein Winkel ist ein rechter Winkel/, nachbarZwei: /Zwei benachbarte Seiten sind gleich lang/, dHalb: /Diagonalen halbieren sich/, dGleich: /Diagonalen sind gleich lang/,
+  dSenk: /Diagonalen sind senkrecht zueinander/, dAchse: /Mindestens eine Diagonale ist Symmetrieachse/ };
 
 function stufe(optionen, trifft, locker = false) {
   if (!Array.isArray(optionen) || !optionen.length) return 'Antworten fehlen';
@@ -161,6 +161,10 @@ export const VIERECK_SONDER = {
     if (soll !== n.typ) return `aus ${n.merkmale.join(', ')} folgt ${soll}, nicht ${n.typ}`;
     for (const m of n.merkmale) if (!MERKMALTEXT[m].test(a.text.replace(/\n/g, ' '))) return `das Merkmal ${m} steht nicht im Text`;
     for (const [m, re] of Object.entries(MERKMALTEXT)) if (!n.merkmale.includes(m) && re.test(a.text.replace(/\n/g, ' '))) return `im Text steht zusätzlich das Merkmal ${m}`;
+    // Version 0.83: Jedes Quadrat ist auch ein Rechteck. Steht ein allgemeinerer Name mit zur Wahl, passt er ebenfalls sicher.
+    // Eindeutig ist die Lösung dann nur, wenn der Text nach dem genauesten Namen fragt.
+    const auchSicher = (optionenVon(a, n) ?? []).map((o) => nameIn(String(o.text).trim())).filter((x) => x && x !== soll && istAuch(soll, x));
+    if (auchSicher.length && !/genauesten Namen/.test(a.text)) return `auch ${auchSicher.join(', ')} passt sicher, der Text fragt aber nicht nach dem genauesten Namen`;
     return stufe(optionenVon(a, n), (t) => { const x = nameIn(t.replace(/^(ist es|Es ist|Dann ist es) /, '')); return x === undefined ? undefined : x === soll; }, true);
   },
   // Welche Vierecke haben eine Eigenschaft immer? Antworten sind Namen. Mit `typ` und `wert`: Anzahl der Symmetrieachsen.

@@ -138,3 +138,34 @@ test('Sprache: „Drachenviereck“ statt „Drachen“, e und f erst ab M, auf 
   for (const a of kap5.filter((x) => x.niveau === 'F')) assert.ok(a.bild || a.gitter, `${a.id} ohne Bild`);
   assert.notDeepEqual(viereckSprachMaengel({ id: 'x' }, ['Der Drachen hat eine Symmetrieachse.']), []);
 });
+
+// Version 0.83 (Meldungen vom 01.12.2026): Steckbriefe fragen nach dem genauesten Namen, und jede Diagonale e oder f wird mit ihren Endpunkten genannt.
+test('Steckbriefe: Passt auch ein allgemeinerer Name sicher, fragt der Text nach dem genauesten Namen', () => {
+  const briefe = kap5.filter((a) => a.nachweis?.some((n) => n.art === 'steckbrief'));
+  assert.ok(briefe.length >= 5, `nur ${briefe.length} Steckbriefe`);
+  for (const a of briefe) {
+    assert.match(a.text, /nur das( bekannt)?:\n/, `${a.id}: Der Text sagt, dass nur diese Eigenschaften bekannt sind`);
+    assert.match(a.text, /genauesten Namen/, a.id);
+    assert.equal(a.optionen.filter((o) => o.richtig).length, 1, a.id);
+    assert.ok(!/Zwei Seiten sind parallel/.test(a.text), `${a.id}: „Zwei Seiten sind parallel“ ist mehrdeutig`);
+  }
+  const quadrat = kap5.find((a) => a.id === '7.5.1-V2-M-01'), n = quadrat.nachweis.find((x) => x.art === 'steckbrief');
+  assert.deepEqual(n.merkmale, ['dHalb', 'dGleich', 'dSenk']);
+  assert.equal(quadrat.optionen.find((o) => o.richtig).text, 'Quadrat');
+  assert.equal(VIERECK_SONDER.steckbrief(n, quadrat) ?? null, null);
+  // Mit der alten Frage passen neben dem Quadrat auch Raute, Rechteck und Parallelogramm sicher: Der Prüfer lehnt sie ab.
+  const alt = { ...quadrat, text: 'Für die Diagonalen e und f eines Vierecks gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Die Diagonalen sind senkrecht zueinander. Kreuze den Namen an, der sicher passt.' };
+  assert.match(VIERECK_SONDER.steckbrief(n, alt), /passt sicher/);
+  const trapez = kap5.find((a) => a.id === '7.5.1-V1-M-02');
+  assert.match(trapez.text, /genau ein Paar paralleler Seiten/);
+  assert.equal(trapez.optionen.find((o) => o.richtig).text, 'Trapez');
+});
+
+test('Diagonalen e und f: Der Text nennt die Endpunkte, ein bloßes „Es ist e = …“ gibt es nicht', () => {
+  for (const a of kap5) {
+    const texte = [a.text, ...(a.karten ?? []), ...Object.values(a.hilfen ?? {})].join(' ');
+    assert.ok(!/Diagonalen? [ef]\b(?! und f schneiden)/.test(texte), `${a.id}: Diagonale e oder f ohne Endpunkte`);
+    if (/\b[ef] = \d/.test(a.text)) assert.match(a.text, /Diagonale (AC hat die Länge e|BD die Länge f)/, a.id);
+  }
+  assert.match(kap5.find((a) => a.id === '7.5.1-V2-M-03').text, /Die Diagonale AC hat die Länge e = \d+ cm\. Berechne die Länge der Strecke BM\./);
+});
