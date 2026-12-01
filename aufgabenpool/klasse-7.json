@@ -86328,8 +86328,8 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von einem Viereck weißt du nur das:\nJe zwei gegenüberliegende Seiten sind parallel.\nKreuze den genauesten Namen an.\nEr muss sicher passen.",
-   "mehrfach": false,
+   "text": "Von einem Viereck weißt du nur das:\nJe zwei gegenüberliegende Seiten sind parallel.\nKreuze alle Namen an.\nSie müssen sicher passen.",
+   "mehrfach": true,
    "optionen": [
     {
      "text": "Parallelogramm",
@@ -86348,7 +86348,7 @@
    ],
    "hilfen": {
     "tipp": "Sicher passt ein Name, wenn jedes Viereck mit diesen Eigenschaften so heißt.",
-    "beispiel": "Genau heißt: Der Name sagt möglichst viel. Quadrat ist genauer als Rechteck.",
+    "beispiel": "Vier rechte Winkel: Das ist sicher ein Rechteck. Jedes Rechteck ist auch ein Parallelogramm.",
     "loesungsschritt": "Ein Quadrat braucht beides: rechte Winkel und gleich lange Seiten."
    },
    "nachweis": [
@@ -86750,8 +86750,8 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von einem Viereck weißt du nur das:\nEs hat genau ein Paar paralleler Seiten.\nKreuze den genauesten Namen an, der sicher passt.",
-   "mehrfach": false,
+   "text": "Von einem Viereck weißt du nur das:\nEs hat genau ein Paar paralleler Seiten.\nKreuze alle Namen an, die sicher passen.",
+   "mehrfach": true,
    "optionen": [
     {
      "text": "Quadrat",
@@ -86775,7 +86775,7 @@
    ],
    "hilfen": {
     "tipp": "Ein Name passt sicher, wenn jedes Viereck mit diesen Eigenschaften so heißt. Ein Quadrat hat zum Beispiel parallele Seiten, aber nicht jedes Viereck mit parallelen Seiten ist ein Quadrat.",
-    "loesungsschritt": "Streiche alle Namen, die mehr verlangen, als du weißt. Passen dann noch mehrere Namen sicher, wähle den genauesten: Er sagt am meisten über das Viereck."
+    "loesungsschritt": "Streiche alle Namen, die mehr verlangen, als du weißt. Alle übrigen Namen passen sicher. Das können auch mehrere sein."
    },
    "nachweis": [
     {
@@ -87146,18 +87146,16 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von einem Viereck ist nur das bekannt:\nJe zwei gegenüberliegende Seiten sind parallel.\nZwei benachbarte Seiten sind gleich lang.\nBestimme den genauesten Namen, der sicher passt, und kreuze ihn an.",
-   "mehrfach": false,
+   "text": "Von einem Viereck ist nur das bekannt:\nJe zwei gegenüberliegende Seiten sind parallel.\nZwei benachbarte Seiten sind gleich lang.\nBestimme alle Namen, die sicher passen, und kreuze sie an.",
+   "mehrfach": true,
    "optionen": [
     {
      "text": "Drachenviereck",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     },
     {
      "text": "Trapez",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     },
     {
      "text": "Raute",
@@ -87165,8 +87163,7 @@
     },
     {
      "text": "Parallelogramm",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     },
     {
      "text": "Quadrat",
@@ -87175,7 +87172,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege, was aus den beiden Eigenschaften zusammen folgt. Auch allgemeinere Namen passen dann sicher, sind aber weniger genau."
+    "tipp": "Überlege, was aus den beiden Eigenschaften zusammen folgt. Dann passen auch alle allgemeineren Namen sicher."
    },
    "nachweis": [
     {
@@ -88633,13 +88630,12 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von den Diagonalen eines Vierecks weißt du nur das:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nDie Diagonalen sind senkrecht zueinander.\nKreuze den genauesten Namen an, der sicher passt.",
-   "mehrfach": false,
+   "text": "Von den Diagonalen eines Vierecks weißt du nur das:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nDie Diagonalen sind senkrecht zueinander.\nKreuze alle Namen an, die sicher passen.",
+   "mehrfach": true,
    "optionen": [
     {
      "text": "Raute",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     },
     {
      "text": "Quadrat",
@@ -88647,18 +88643,21 @@
     },
     {
      "text": "Rechteck",
+     "richtig": true
+    },
+    {
+     "text": "Trapez mit genau einem Paar paralleler Seiten",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     },
     {
      "text": "Parallelogramm",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     }
    ],
    "hilfen": {
     "tipp": "Halbieren sich die Diagonalen, ist es ein Parallelogramm. Jede weitere Eigenschaft macht es besonderer.",
-    "loesungsschritt": "Sind die Diagonalen im Parallelogramm gleich lang, ist es ein Rechteck. Sind sie senkrecht zueinander, ist es eine Raute. Gilt beides, ist es ein Quadrat."
+    "loesungsschritt": "Sind die Diagonalen im Parallelogramm gleich lang, ist es auch ein Rechteck. Sind sie senkrecht zueinander, ist es auch eine Raute. Gilt beides, ist es auch ein Quadrat."
    },
    "nachweis": [
     {
@@ -89061,8 +89060,8 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von einem Viereck ist nur das bekannt:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nBestimme den genauesten Namen, der sicher passt, und kreuze ihn an.",
-   "mehrfach": false,
+   "text": "Von einem Viereck ist nur das bekannt:\nDie Diagonalen halbieren sich.\nDie Diagonalen sind gleich lang.\nBestimme alle Namen, die sicher passen, und kreuze sie an.",
+   "mehrfach": true,
    "optionen": [
     {
      "text": "Drachenviereck",
@@ -89085,12 +89084,11 @@
     },
     {
      "text": "Parallelogramm",
-     "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "richtig": true
     }
    ],
    "hilfen": {
-    "tipp": "Sicher passt ein Name, den jedes Viereck mit diesen Eigenschaften trägt. Am genauesten ist der Name, der am meisten über das Viereck sagt."
+    "tipp": "Sicher passt ein Name, den jedes Viereck mit diesen Eigenschaften trägt. Ein besonderes Viereck trägt auch die Namen der allgemeineren Vierecke."
    },
    "nachweis": [
     {

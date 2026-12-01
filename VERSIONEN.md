@@ -12,12 +12,12 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 
 ### Schüler
 
-- Vierecke in Klasse 7: Bei „Von einem Viereck weißt du nur das“ suchst du jetzt den genauesten Namen, der sicher passt. Die Eigenschaften stehen untereinander.
+- Vierecke in Klasse 7: Bei „Von einem Viereck weißt du nur das“ kreuzt du jetzt alle Namen an, die sicher passen. Das können mehrere sein. Die Eigenschaften stehen untereinander.
 - Bei Aufgaben mit Diagonalen steht jetzt immer dabei, welche Diagonale gemeint ist, zum Beispiel „Die Diagonale AC hat die Länge e = 10 cm“.
 
 ### Lehrkraft
 
-- Kapitel 5 der Klasse 7 (Vierecke): Drei gemeldete Aufgaben und 14 gleichartige sind klarer gefasst. Steckbriefe fragen nach dem genauesten Namen, weil auf ein Quadrat auch Rechteck, Raute und Parallelogramm sicher passen. Das Trapez im Steckbrief hat jetzt „genau ein Paar paralleler Seiten“. Die Diagonalen e und f werden im Text mit ihren Endpunkten genannt. Lösungen und Bilder sind unverändert. Gemeldete und gesperrte Aufgaben kannst du im Admin-Dashboard wieder freigeben.
+- Kapitel 5 der Klasse 7 (Vierecke): Drei gemeldete Aufgaben und 14 gleichartige sind klarer gefasst. Steckbriefe sind jetzt Mehrfachauswahlen „Kreuze alle Namen an, die sicher passen“, weil auf ein Quadrat auch Rechteck, Raute und Parallelogramm sicher passen. Das Trapez im Steckbrief hat jetzt „genau ein Paar paralleler Seiten“. Die Diagonalen e und f werden im Text mit ihren Endpunkten genannt. Die Bilder sind unverändert, bei den fünf Steckbriefen zählen jetzt auch die allgemeineren Namen als richtig. Gemeldete und gesperrte Aufgaben kannst du im Admin-Dashboard wieder freigeben.
 
 ## 0.82 vom 01.12.2026
 

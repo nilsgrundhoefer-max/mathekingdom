@@ -144,7 +144,8 @@ export function figurenWahl(text, schluessel, was, trifft, hilfen, { mehrfach = 
   if (!ja.some(Boolean) || (!mehrfach && ja.filter(Boolean).length !== 1)) return null;
   return auswahl(text, ks.map((k, i) => opt(`Figur ${'ABCD'[i]}`, ja[i], ja[i] ? undefined : fv(k, r.x[i]))), hilfen, { ...(mehrfach ? { mehrfach: true } : {}), bild: GITTER(r.g), nachweis: [...extra, { art: 'figurenwahl', was }] });
 }
-// Steckbrief: Aus Eigenschaften den Namen bestimmen. merkmale sind Schlüssel aus STECKBRIEF.
+// Steckbrief: Aus Eigenschaften alle Namen bestimmen, die sicher passen (Version 0.83: der engste Name und alle allgemeineren).
+// `mehr` sind weitere falsche Antworten: Aus den drei Diagonaleneigenschaften folgt das Quadrat, auf das jeder Vierecksname passt. merkmale sind Schlüssel aus STECKBRIEF.
 export const MERKMAL = {
   vierRechte: 'Es hat vier rechte Winkel.', vierGleich: 'Alle vier Seiten sind gleich lang.', gegenParallel: 'Je zwei gegenüberliegende Seiten sind parallel.', gegenGleich: 'Je zwei gegenüberliegende Seiten sind gleich lang.',
   einParallel: 'Es hat genau ein Paar paralleler Seiten.', nachbarGleich: 'Es hat zwei Paare gleich langer Nachbarseiten.', einRechter: 'Mindestens ein Winkel ist ein rechter Winkel.', nachbarZwei: 'Zwei benachbarte Seiten sind gleich lang.',
@@ -156,9 +157,12 @@ export const STECKBRIEFE = [
   [['dHalb'], 'Parallelogramm'], [['dHalb', 'dGleich'], 'Rechteck'], [['dHalb', 'dSenk'], 'Raute'], [['dHalb', 'dGleich', 'dSenk'], 'Quadrat'], [['dAchse'], 'Drachenviereck'],
 ];
 export const steckbriefTyp = (merkmale) => STECKBRIEFE.find(([m]) => m.length === merkmale.length && m.every((x) => merkmale.includes(x)))[1];
-export function steckbrief(text, merkmale, namen, hilfen, { fv = () => 'viereck-eigenschaft', als = (n) => n } = {}) {
+export function steckbrief(text, merkmale, namen, hilfen, { fv = () => 'viereck-eigenschaft', als = (n) => n, mehr = [] } = {}) {
   const typ = steckbriefTyp(merkmale);
-  return auswahl(text(merkmale.map((m) => MERKMAL[m])), namen.map((n) => opt(als(n), n === typ, n === typ ? undefined : fv(n, typ))), hilfen, { nachweis: [{ art: 'steckbrief', merkmale, typ }] });
+  const a = auswahl(text(merkmale.map((m) => MERKMAL[m])), namen.map((n) => opt(als(n), istAuch(typ, n), istAuch(typ, n) ? undefined : fv(n, typ))), hilfen, { mehrfach: true, nachweis: [{ art: 'steckbrief', merkmale, typ }] });
+  // Ohne Zufall eingefügt (vor der letzten Antwort), damit die folgenden Aufgaben des Pools unverändert bleiben.
+  if (a) for (const [t, f] of mehr) a.optionen.splice(a.optionen.length - 1, 0, opt(t, false, f));
+  return a;
 }
 // Welche Vierecke haben die Eigenschaft immer? Antworten sind Namen.
 export const HAT = {

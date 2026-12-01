@@ -161,11 +161,10 @@ export const VIERECK_SONDER = {
     if (soll !== n.typ) return `aus ${n.merkmale.join(', ')} folgt ${soll}, nicht ${n.typ}`;
     for (const m of n.merkmale) if (!MERKMALTEXT[m].test(a.text.replace(/\n/g, ' '))) return `das Merkmal ${m} steht nicht im Text`;
     for (const [m, re] of Object.entries(MERKMALTEXT)) if (!n.merkmale.includes(m) && re.test(a.text.replace(/\n/g, ' '))) return `im Text steht zusätzlich das Merkmal ${m}`;
-    // Version 0.83: Jedes Quadrat ist auch ein Rechteck. Steht ein allgemeinerer Name mit zur Wahl, passt er ebenfalls sicher.
-    // Eindeutig ist die Lösung dann nur, wenn der Text nach dem genauesten Namen fragt.
-    const auchSicher = (optionenVon(a, n) ?? []).map((o) => nameIn(String(o.text).trim())).filter((x) => x && x !== soll && istAuch(soll, x));
-    if (auchSicher.length && !/genauesten Namen/.test(a.text)) return `auch ${auchSicher.join(', ')} passt sicher, der Text fragt aber nicht nach dem genauesten Namen`;
-    return stufe(optionenVon(a, n), (t) => { const x = nameIn(t.replace(/^(ist es|Es ist|Dann ist es) /, '')); return x === undefined ? undefined : x === soll; }, true);
+    // Version 0.83: Jedes Quadrat ist auch ein Rechteck. Sicher passen deshalb der engste Name und alle allgemeineren: Die Aufgabe ist eine Mehrfachauswahl.
+    if (!a.mehrfach) return 'ein Steckbrief ist eine Mehrfachauswahl, denn auch allgemeinere Namen passen sicher';
+    if (!/alle Namen an, die sicher passen|Kreuze alle Namen an\. Sie müssen sicher passen|alle Namen, die sicher passen/.test(a.text.replace(/\n/g, ' '))) return 'der Text fragt nicht nach allen Namen, die sicher passen';
+    return stufe(optionenVon(a, n), (t) => { const x = nameIn(t.replace(/^(ist es|Es ist|Dann ist es) /, '')); return x === undefined ? undefined : istAuch(soll, x); }, true);
   },
   // Welche Vierecke haben eine Eigenschaft immer? Antworten sind Namen. Mit `typ` und `wert`: Anzahl der Symmetrieachsen.
   viereckhat: (n, a) => {
