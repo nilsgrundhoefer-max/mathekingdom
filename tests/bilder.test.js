@@ -206,7 +206,8 @@ test('Die Bilder zeigen genau die Anzahlen aus der Aufgabe', () => {
     } else if (b.art === 'vieleck') {
       // Klasse 6 Kapitel 10 (ADR 0060): jede Höhe gestrichelt mit rechtem Winkel, jedes Maß und jeder Punktname als Text.
       assert.equal(svg.klasse('hoehe').length, (b.hoehen ?? []).length, a.id);
-      assert.equal(svg.klasse('rechterwinkel').length, (b.hoehen ?? []).length, a.id);
+      // Eine Höhe mit winkel: false hat keine gezeichnete Grundseite und deshalb kein Zeichen für den rechten Winkel (ADR 0069).
+      assert.equal(svg.klasse('rechterwinkel').length, (b.hoehen ?? []).filter((h) => h.winkel !== false).length, a.id);
       const texte = svg.texte();
       for (const m of [...(b.masse ?? []), ...(b.hoehen ?? [])]) assert.ok(texte.includes(m.frage ? '?' : m.text) || (!m.text && !m.frage), `${a.id}: Maß ${m.text}`);
       assert.equal(svg.klasse('skizzenhinweis').length, b.skizze ? 1 : 0, a.id);
