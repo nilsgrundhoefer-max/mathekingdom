@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1776 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (2112 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1776).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2112).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -6158,6 +6158,1378 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne für jede Spalte den Quotien
   - ☑ Rechnerisch passt das Ergebnis. In Wirklichkeit verdirbt in 1200 Tagen ein Teil des Vorrats, das Modell passt dort nicht mehr.
 - `06` AFB III · _Argumentieren_ · Ein Handyvertrag kostet einmal 10 € für die Anmeldung und dann 12 € für jeden Monat. Emre rechnet mit dem Dreisatz: „1 Monat kostet 22 €, also kosten 12 Monate 264 €.“ / Beurteile das Modell und bestimme die richtigen Kosten für 12 Monate. Lösung: **154 €**. Typische Fehler: 264 (grundgebuehr-uebersehen), 144 (sach-schritt-vergessen).
 
+## 7.7.1-P1: Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.
+
+Grundlage, die F übt: Am Hunderterfeld und am Prozentband die Anteile 10 %, 25 %, 50 %, 75 % und 100 % als Bruch und in Prozent angeben
+
+Baut auf: 6.4.7-P1 (Ich kann Anteile in Prozent angeben: Prozent heißt Hundertstel.), 6.4.7-P2 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und vergleichen.), 6.4.5-U1 (Ich kann einen Bruch durch Erweitern auf 10, 100 oder 1000 in eine Dezimalzahl umwandeln.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Hunderterfeld hat 100 Felder. Ein Feld ist 1 %. *Beispiel:* 30 von 100 Feldern sind 30 %. *Lösungsschritt:* Zähle die gefärbten Felder. So viel Prozent sind es.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gib an, wie viel Prozent gefärbt sind. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 10 gefärbt)_ Lösung: **10 %**. Typische Fehler: 90 (bruch-teil-zu-rest).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze den Bruch zum gefärbten Teil an. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 75 gefärbt)_
+  - ☑ 3⁄4
+  - ☐ 1⁄10
+  - ☐ 1⁄2
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. 
+
+  | Bruch | Dezimalzahl | in Prozent |
+  |---|---|---|
+  | 1⁄10 | 0,1 | 10 |
+  | 3⁄4 | 0,75 | **75** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Bruch die passenden Prozent zu. _(Tabelle: Bruch | Dezimalzahl | Prozent / 1⁄100 | 0,01 | 1 %)_ Lösung: 1⁄10 → 10 %, 1⁄2 → 50 %, 3⁄4 → 75 %
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Finn sagt: „1⁄10 sind 10 %.“ / Beurteile die Aussage. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 10 gefärbt)_
+  - ☑ Falsch. / 1⁄10 sind 10 %.
+  - ☐ Stimmt.
+  - ☐ Falsch. / 1⁄10 sind 90 %.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe 0,1 in Prozent. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 10 gefärbt)_ Lösung: **10 %**. Typische Fehler: 1 (prozent-dezimal-stelle).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prozent heißt Hundertstel. Erweitere den Bruch auf den Nenner 100. *Beispiel:* 9⁄20 = 45⁄100 = 45 %. *Lösungsschritt:* Der Zähler über dem Nenner 100 ist die Prozentzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gib 3⁄5 in Prozent an. Lösung: **60 %**. Typische Fehler: 3 (prozent-als-zaehler), 5 (prozent-als-zaehler), 35 (prozent-als-zaehler).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 80 % als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 1⁄80 (prozent-als-zaehler), 8⁄1 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. 
+
+  | Bruch | Dezimalzahl | in Prozent |
+  |---|---|---|
+  | 11⁄20 | **0,55** | 55 |
+  | 2⁄5 | 0,4 | **40** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gib 0,09 in Prozent an. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 9 gefärbt)_ Lösung: **9 %**. Typische Fehler: 90 (prozent-dezimal-stelle), 0,9 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Bruch den passenden Prozentsatz zu. _(Tabelle: Bruch | Dezimalzahl | Prozent / 1⁄100 | 0,01 | 1 %)_ Lösung: 3⁄50 → 6 %, 2⁄5 → 40 %, 3⁄5 → 60 %, 7⁄10 → 70 %
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida sagt: „0,4 sind 4 %.“ / Beurteile die Aussage. _(Bild: Bruchbild: Hunderterfeld mit 100 Teilen, 40 gefärbt)_
+  - ☑ Falsch. / 0,4 sind 40 Hundertstel, also 40 %.
+  - ☐ Stimmt. / Nach dem Komma steht eine 4.
+  - ☐ Falsch. / 0,4 sind 60 %.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prozent heißt Hundertstel. Erweitere oder kürze auf den Nenner 100 oder dividiere den Zähler durch den Nenner. *Lösungsschritt:* Schreibe die Zahl als Dezimalzahl. Verschiebe dann das Komma um zwei Stellen nach rechts.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gib 5⁄8 in Prozent an. Lösung: **62,5 %**. Typische Fehler: 5 (prozent-als-zaehler), 6,25 (prozent-dezimal-stelle), 625 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe 12,5 % als Dezimalzahl. Lösung: **0,125**. Typische Fehler: 1,25 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gib 3⁄2 in Prozent an. Lösung: **150 %**. Typische Fehler: 3 (prozent-als-zaehler), 15 (prozent-dezimal-stelle), 50 (bruch-teil-zu-rest).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 16 % als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 1⁄16 (prozent-als-zaehler), 8⁄5 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Anteile. / Beginne mit dem kleinsten. _(Ordnen; die Karten liegen so da: 10 %, 2⁄25, 0,15, 1⁄8)_ Lösung: **2⁄25, 10 %, 1⁄8, 0,15**
+- `06` AFB III · _Argumentieren_ · Lina sagt: „0,625 sind 625 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Die Ziffern nach dem Komma sind die Prozentzahl.
+  - ☐ Stimmt. Prozent heißt Tausendstel.
+  - ☑ Falsch. 0,625 sind 625 Tausendstel, also 62,5 %.
+  - ☐ Falsch. 0,625 sind 6,25 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Dividiere den Zähler durch den Nenner, bis du drei Stellen nach dem Komma hast. Runde erst die Prozentzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gib 5⁄6 in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **83,3 %**. Typische Fehler: 56 (prozent-als-zaehler).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Anteile. / Beginne mit dem größten. _(Ordnen; die Karten liegen so da: 7⁄20, 36 %, 34 %, 3⁄8, 0,4)_ Lösung: **0,4, 3⁄8, 36 %, 7⁄20, 34 %**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bruch mit dem Nenner 80 hat den Wert 12,5 %. / Bestimme den Zähler. Lösung: **10**. Typische Fehler: 12,5 (prozent-als-zaehler), 70 (bruch-teil-zu-rest).
+- `04` AFB III · _Argumentieren_ · Ole sagt: „2⁄3 ist mehr als 67 %.“ / Beurteile die Aussage und begründe.
+  - ☑ Falsch. 2⁄3 sind ungefähr 66,7 %.
+  - ☐ Falsch. 2⁄3 sind 23 %.
+  - ☐ Das lässt sich nicht entscheiden. Der Bruch hat keinen Nenner 100.
+  - ☐ Stimmt. 2⁄3 sind 68 %.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Dezimalzahl und den Prozentsatz. / 3⁄8 = ▢ = ▢ % Lösung: a = **0,375**, b = **37,5**
+- `06` AFB III · _Argumentieren_ · Tom wandelt um: „0,04 = 40 %“ / Beschreibe den Fehler.
+  - ☑ Falsch. 0,04 sind 4 Hundertstel, also 4 %. Tom hat das Komma nur um eine Stelle verschoben.
+  - ☐ Stimmt. Die Ziffer 4 steht an der zweiten Stelle.
+  - ☐ Falsch. 0,04 sind 400 %. Prozent heißt Tausendstel.
+  - ☐ Falsch. 0,04 sind 0,4 %. Tom hat das Komma in die falsche Richtung verschoben.
+
+## 7.7.1-P2: Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen.
+
+Grundlage, die F übt: In einem Satz das Ganze, den Teil und die Prozente finden
+
+Baut auf: 7.7.1-P1 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.), 6.1.5-T1 (Ich kann den Bruchteil einer Größe berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Ganze gehört zu 100 %. Der Teil ist kleiner als das Ganze. *Beispiel:* Von 60 € sind 50 % genau 30 €. Das Ganze sind 60 €. *Lösungsschritt:* Suche am Prozentband den Wert unter 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Schulgarten ist 120 m² groß. / Auf 75 % der Fläche wachsen Kartoffeln. / Das sind 90 m². / Kreuze das Ganze an. _(Bild: Prozentband bis 100 % (unten: Fläche), gefärbt bis 75 %: · ↔ · | · ↔ · | · ↔ · | 75 % ↔ 90 m² | 100 % ↔ 120 m²)_
+  - ☐ 90 m²
+  - ☐ 75 %
+  - ☑ 120 m²
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Sportverein hat 400 Mitglieder. / 50 % der Mitglieder sind Jugendliche. / Das sind 200 Mitglieder. / Kreuze den Teil an. _(Bild: Prozentband bis 100 % (unten: Mitglieder), gefärbt bis 50 %: · ↔ · | · ↔ · | 50 % ↔ 200 Mitglieder | · ↔ · | 100 % ↔ 400 Mitglieder)_
+  - ☐ 50 %
+  - ☐ 400 Mitglieder
+  - ☑ 200 Mitglieder
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Prozentband ab. / Gib das Ganze an. _(Bild: Prozentband bis 100 % (unten: Wasser), gefärbt bis 75 %: · ↔ · | · ↔ · | · ↔ · | 75 % ↔ 150 l | 100 % ↔ 200 l)_ Lösung: **200 l**. Typische Fehler: 150 (grundwert-prozentwert-vertauscht), 100 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Prozentband ab. / Gib den gefärbten Teil an. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 75 %: · ↔ · | · ↔ · | · ↔ · | 75 % ↔ 150 € | 100 % ↔ 200 €)_ Lösung: **150 €**. Typische Fehler: 200 (grundwert-prozentwert-vertauscht), 75 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Noah hat 120 € gespart. / Noah gibt 50 % davon für ein Spiel aus. / Das sind 60 €. / Trage ein. / Das Ganze: ▢ € / Der Teil: ▢ € / Die Prozente: ▢ % _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 50 %: · ↔ · | · ↔ · | 50 % ↔ 60 € | · ↔ · | 100 % ↔ 120 €)_ Lösung: g = **120**, w = **60**, p = **50**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 200 l. / Es ist zu 25 % gefüllt. / Das sind 50 l. / Kreuze die Prozente an. _(Bild: Prozentband bis 100 % (unten: Wasser), gefärbt bis 25 %: · ↔ · | 25 % ↔ 50 l | · ↔ · | · ↔ · | 100 % ↔ 200 l)_
+  - ☑ 25 %
+  - ☐ 50 l
+  - ☐ 200 l
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Der Prozentwert ist der Teil davon. Der Prozentsatz trägt das Zeichen %. *Beispiel:* Von 60 € sind 30 % genau 18 €. Grundwert 60 €, Prozentsatz 30 %, Prozentwert 18 €. *Lösungsschritt:* Suche zuerst die Zahl mit dem Zeichen %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 900 kg Äpfel. / 20 % der Äpfel werden zu Saft. / Das sind 180 kg. / Kreuze den Grundwert an. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 20 %: 0 % ↔ 0 | 20 % ↔ 180 kg | 100 % ↔ 900 kg)_
+  - ☑ 900 kg
+  - ☐ 20 %
+  - ☐ 180 kg
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Klasse sind 20 Kinder. / 40 % der Kinder fahren mit dem Bus. / Das sind 8 Kinder. / Kreuze den Prozentwert an. _(Bild: Prozentband bis 100 % (unten: Kinder), gefärbt bis 40 %: 0 % ↔ 0 | 40 % ↔ 8 Kinder | 100 % ↔ 20 Kinder)_
+  - ☑ 8 Kinder
+  - ☐ 20 Kinder
+  - ☐ 40 %
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jonas hat 150 € gespart. / Jonas gibt 60 % davon für ein Spiel aus. / Das sind 90 €. / Trage ein. / Grundwert: ▢ € / Prozentwert: ▢ € / Prozentsatz: ▢ % _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 60 %: 0 % ↔ 0 | 60 % ↔ 90 € | 100 % ↔ 150 €)_ Lösung: g = **150**, w = **90**, p = **60**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 300 kg Äpfel. / 3 % der Äpfel werden zu Saft. / Das sind 9 kg. / Ordne die Fachwörter zu. _(Tabelle: Fachwort | kurz | Bedeutung / Grundwert | G | das Ganze / Prozentwert | W | der Teil / Prozentsatz | p % | der Anteil)_ Lösung: Grundwert → 300 kg, Prozentwert → 9 kg, Prozentsatz → 3 %
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Buch hat 180 Seiten. / Sara hat schon 70 % gelesen. / Berechne, wie viele Seiten das sind. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☐ der Grundwert
+  - ☑ der Prozentwert
+  - ☐ der Prozentsatz
+- `06` AFB III · _Argumentieren_ · Ein Schulgarten ist 500 m² groß. / Auf 40 % der Fläche wachsen Kartoffeln. / Das sind 200 m². / Ida sagt: „Der Grundwert ist 200 m².“ / Beurteile die Aussage.
+  - ☑ Falsch. / Der Grundwert ist das Ganze, also 500 m².
+  - ☐ Stimmt. / 200 m² ist die kleinere Zahl.
+  - ☐ Falsch. / Der Grundwert ist 40 %.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert ist das Ganze. Der Prozentwert ist der Teil. Der Prozentsatz trägt das Zeichen %. *Lösungsschritt:* Beginne mit dem Prozentsatz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 240 l. Es ist zu 38 % gefüllt. Das sind 91,2 l. / Ordne die Fachwörter zu. Lösung: Grundwert → 240 l, Prozentwert → 91,2 l, Prozentsatz → 38 %
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 92 % der Mitglieder von einem Sportverein sind Jugendliche. Das sind 230 Mitglieder. Berechne, wie viele Mitglieder der Verein hat. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☑ der Grundwert
+  - ☐ der Prozentsatz
+  - ☐ der Prozentwert
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 850 kg Äpfel. 484,5 kg Äpfel werden zu Saft. Berechne, wie viel Prozent der Äpfel zu Saft werden. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☐ der Grundwert
+  - ☑ der Prozentsatz
+  - ☐ der Prozentwert
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Buch hat 450 Seiten. Jonas hat schon 42 % gelesen. Das sind 189 Seiten. / Trage ein. / Grundwert: ▢ Seiten / Prozentwert: ▢ Seiten / Prozentsatz: ▢ % Lösung: g = **450**, w = **189**, p = **42**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Paul hat 45 € gespart. Paul gibt 92 % davon für ein Spiel aus. Berechne, wie viel Euro das Spiel kostet. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☐ der Grundwert
+  - ☐ der Prozentsatz
+  - ☑ der Prozentwert
+- `06` AFB III · _Argumentieren_ · Mara sagt: „Der Prozentwert ist immer kleiner als der Grundwert.“ / Beurteile die Aussage.
+  - ☐ Falsch. Der Prozentwert ist immer größer als der Grundwert.
+  - ☐ Stimmt. Ein Teil ist immer kleiner als das Ganze.
+  - ☐ Stimmt. Mehr als 100 % gibt es nicht.
+  - ☑ Falsch. 150 % von 40 € sind 60 €. Bei mehr als 100 % ist der Prozentwert größer als der Grundwert.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe auf, was gegeben ist. Was fehlt, ist gesucht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gruppe hat 96 % von einem Radweg geschafft. Das sind 34,56 km. Berechne, wie lang der Radweg ist. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☐ der Prozentwert
+  - ☐ der Prozentsatz
+  - ☑ der Grundwert
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Verein sind 40 Kinder. 50 % der Kinder sind Mädchen. 25 % der Mädchen spielen im Tor. / Gib den Grundwert zu den 25 % an. Lösung: **20 Kinder**. Typische Fehler: 40 (grundwert-prozentwert-vertauscht), 5 (grundwert-prozentwert-vertauscht), 50 (prozentsatz-als-prozentwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Buch hat 350 Seiten. Mia hat schon 252 Seiten gelesen. Berechne, wie viel Prozent des Buchs das sind. / Entscheide, welche Größe gesucht ist. / Rechne nicht.
+  - ☐ der Grundwert
+  - ☐ der Prozentwert
+  - ☑ der Prozentsatz
+- `04` AFB III · _Argumentieren_ · Eine Schule hat 300 Kinder. 40 % der Kinder kommen mit dem Rad. 50 % der Radfahrer tragen einen Helm. / Tom sagt: „50 % der Kinder der Schule tragen einen Helm.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Das sind 150 Kinder.
+  - ☑ Falsch. Die 50 % beziehen sich auf die 120 Radfahrer. Das sind 60 Kinder.
+  - ☐ Falsch. Es sind 90 % der Kinder der Schule.
+  - ☐ Falsch. Die 50 % beziehen sich auf die 120 Radfahrer. Das sind 70 Kinder.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 350 kg Äpfel. 7,5 % der Äpfel werden zu Saft. Das sind 26,25 kg. / Trage ein. / Grundwert: ▢ kg / Prozentwert: ▢ kg / Prozentsatz: ▢ % Lösung: g = **350**, w = **26,25**, p = **7,5**
+- `06` AFB III · _Argumentieren_ · Noah liest: „250 € sind 125 % von 200 €.“ Noah meint: „Das kann nicht sein. Der Prozentwert ist größer als der Grundwert.“ / Beurteile die Meinung.
+  - ☐ Stimmt. Der Grundwert muss 250 € sein.
+  - ☐ Stimmt. Mehr als 100 % gibt es nicht.
+  - ☑ Falsch. Bei 125 % ist der Prozentwert größer als der Grundwert: 200 € : 100 · 125 sind 250 €.
+  - ☐ Falsch. 125 % von 200 € sind 125 €.
+
+## 7.7.2-V1: Ich kann unterscheiden, ob Anzahlen oder Anteile verglichen werden.
+
+Grundlage, die F übt: Bei gleich großen Gruppen die Anzahlen und die Anteile vergleichen
+
+Baut auf: 7.7.1-P1 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.), 6.8.4-H1 (Ich kann absolute und relative Häufigkeiten bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hier zählt nur die Anzahl. *Beispiel:* 12 ist mehr als 9. *Lösungsschritt:* Lies die Spalte „richtig“.
+
+- `01` AFB I · _Argumentieren_ · Zwei Kinder lösen ein Quiz. / Vergleiche die Zahlen in der Spalte „richtig“. / Kreuze die Zeile mit der größeren Zahl an. _(Tabelle: Kind | Fragen | richtig / Jan | 10 | 4 / Ole | 40 | 30)_
+  - ☑ Ole
+  - ☐ Beide Zahlen sind gleich.
+  - ☐ Jan
+- `02` AFB I · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Mia sagt: „Team Blau hat 5 Körbe mehr.“ / Kreuze an. _(Tabelle: Team | Würfe | Körbe / Blau | 40 | 10 / Grün | 10 | 5)_
+  - ☑ Das ist ein Vergleich der Anzahlen.
+  - ☐ Das ist kein Vergleich.
+  - ☐ Das ist ein Vergleich der Anteile.
+- `03` AFB I · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Berechne den Anteil für Team Rot in Prozent. _(Tabelle: Team | Würfe | Körbe / Blau | 40 | 16 / Rot | 10 | 5)_ Lösung: **50 %**. Typische Fehler: 5 (relativ-absolut-verwechselt), 200 (grundwert-prozentwert-vertauscht).
+- `04` AFB I · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Lena sagt: „Team Grün trifft bei einem größeren Anteil der Würfe.“ / Kreuze an. _(Tabelle: Team | Würfe | Körbe / Blau | 20 | 15 / Grün | 10 | 8)_
+  - ☑ Das ist ein Vergleich der Anteile.
+  - ☐ Das ist kein Vergleich.
+  - ☐ Das ist ein Vergleich der Anzahlen.
+- `05` AFB II · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Lina sagt: „Beide Anteile sind gleich.“ / Beurteile die Aussage. _(Tabelle: Team | Würfe | Körbe / Blau | 20 | 8 / Rot | 10 | 8)_
+  - ☑ Falsch. / Bei Team Rot ist der Anteil größer: 80 % statt 40 %.
+  - ☐ Stimmt. / Es sind beide Male 8 Körbe.
+  - ☐ Falsch. / Bei Team Blau ist der Anteil größer.
+- `06` AFB I · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Vergleiche die Anzahlen und die Anteile. / Unterschied der Anzahlen: ▢ Körbe / Anteil Team Grün: ▢ % / Anteil Team Rot: ▢ % _(Tabelle: Team | Würfe | Körbe / Grün | 100 | 20 / Rot | 10 | 4)_ Lösung: d = **16**, a = **20**, b = **40**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Absolut vergleichst du Anzahlen. Relativ vergleichst du Anteile. *Beispiel:* „3 Tore mehr“ vergleicht Anzahlen. *Lösungsschritt:* Suche in der Aussage nach einer Anzahl oder nach dem Wort Anteil.
+
+- `01` AFB I · _Argumentieren_ · Zwei Klassen zählen die Kinder mit Rad. / Emre sagt: „In Klasse 7b kommen 5 Kinder mehr mit dem Rad.“ / Kreuze an. _(Tabelle: Klasse | Kinder | mit Rad / 7b | 60 | 45 / 7c | 50 | 40)_
+  - ☑ Das ist ein absoluter Vergleich.
+  - ☐ Das ist kein Vergleich.
+  - ☐ Das ist ein relativer Vergleich.
+- `02` AFB I · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Berechne den Anteil für Team Rot in Prozent. _(Tabelle: Team | Würfe | Körbe / Grün | 20 | 5 / Rot | 40 | 10)_ Lösung: **25 %**. Typische Fehler: 10 (relativ-absolut-verwechselt), 30 (relativ-absolut-verwechselt), 400 (grundwert-prozentwert-vertauscht), 2,5 (prozent-dezimal-stelle).
+- `03` AFB II · _Argumentieren_ · Zwei Kinder lösen ein Quiz. / Vergleiche absolut und relativ. / Unterschied absolut: ▢ Fragen / Anteil Jan: ▢ % / Anteil Ole: ▢ % _(Tabelle: Kind | Fragen | richtig / Jan | 40 | 22 / Ole | 20 | 15)_ Lösung: d = **7**, a = **55**, b = **75**
+- `04` AFB I · _Argumentieren_ · Zwei Kinder lösen ein Quiz. / Lena sagt: „Ole hat einen größeren Anteil richtig.“ / Kreuze an. _(Tabelle: Kind | Fragen | richtig / Jan | 40 | 22 / Ole | 20 | 12)_
+  - ☑ Das ist ein relativer Vergleich.
+  - ☐ Das ist kein Vergleich.
+  - ☐ Das ist ein absoluter Vergleich.
+- `05` AFB II · _Argumentieren_ · Zwei Teams werfen auf den Korb. / Vergleiche die Anteile. / Kreuze die Zeile mit dem größeren Anteil an. _(Tabelle: Team | Würfe | Körbe / Blau | 60 | 6 / Rot | 20 | 4)_
+  - ☐ Beide Anteile sind gleich.
+  - ☑ Team Rot
+  - ☐ Team Blau
+- `06` AFB III · _Argumentieren_ · Zwei Klassen zählen die Kinder mit Rad. / Ida sagt: „Bei Klasse 7b ist der Anteil größer.“ / Beurteile die Aussage. _(Tabelle: Klasse | Kinder | mit Rad / 7b | 25 | 15 / 7c | 20 | 13)_
+  - ☑ Falsch. / Der Anteil ist bei Klasse 7c größer: 65 % statt 60 %.
+  - ☐ Falsch. / Beide Anteile sind gleich.
+  - ☐ Stimmt. / 15 ist mehr als 13.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Anteil ist der Teil geteilt durch das Ganze. *Lösungsschritt:* Teile die kleine Zahl durch die große Zahl. Rechne dann mal 100.
+
+- `01` AFB I · _Argumentieren_ · Team Grün trifft bei 36 von 48 Würfen. Team Rot trifft bei 21 von 24 Würfen. / Vergleiche absolut und relativ. / Unterschied absolut: ▢ Körbe / Anteil Team Grün: ▢ % / Anteil Team Rot: ▢ % Lösung: d = **15**, a = **75**, b = **87,5**
+- `02` AFB II · _Argumentieren_ · Ein Helm kostet 200 €. Der Preis sinkt um 40 €. Ein Rucksack kostet 20 €. Der Preis sinkt um 10 €. / Entscheide, welcher Preis relativ stärker sinkt.
+  - ☑ Der Rucksack: um 50 %
+  - ☐ Der Helm: um 20 %
+  - ☐ Der Helm: um 40 %
+  - ☐ Beide Preise sinken relativ gleich stark.
+- `03` AFB II · _Argumentieren_ · In Klasse 7a kommen 65 von 125 Kindern mit dem Rad. In Klasse 7b kommen 42 von 48 Kindern mit dem Rad. / Kreuze die Aussage an, die relativ vergleicht.
+  - ☐ In Klasse 7a kommen 23 Kinder mehr mit dem Rad.
+  - ☐ Klasse 7b: 42 Kinder, Klasse 7a: 65 Kinder.
+  - ☐ Zusammen sind es 107 Kinder.
+  - ☑ Klasse 7b kommt auf 87,5 %, Klasse 7a nur auf 52 %.
+- `04` AFB I · _Argumentieren_ · Team Blau trifft bei 36 von 80 Würfen. Team Rot trifft bei 12 von 16 Würfen. / Sara sagt: „Team Blau hat 24 Körbe mehr.“ / Kreuze an.
+  - ☐ Das ist ein relativer Vergleich.
+  - ☑ Das ist ein absoluter Vergleich.
+  - ☐ Das ist kein Vergleich.
+- `05` AFB II · _Argumentieren_ · Jan löst 98 von 125 Fragen richtig. Mia löst 35 von 40 Fragen richtig. / Vergleiche relativ. / Entscheide, wo der Anteil größer ist.
+  - ☐ Beide Anteile sind gleich.
+  - ☐ Mia mit 78,4 %
+  - ☑ Mia mit 87,5 %
+  - ☐ Jan mit 87,5 %
+- `06` AFB III · _Argumentieren_ · Mia löst 22 von 40 Fragen richtig. Ole löst 18 von 24 Fragen richtig. / Eine Zeitung schreibt: „Mia liegt vorn: 22 statt 18 Fragen.“ / Beurteile die Aussage.
+  - ☐ Falsch. Ole liegt auch absolut vorn.
+  - ☐ Stimmt. Mia liegt absolut und relativ vorn.
+  - ☑ Irreführend. Absolut liegt Mia vorn, relativ aber Ole: 75 % statt 55 %.
+  - ☐ Stimmt. Mehr Fragen bedeuten immer den größeren Anteil.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Absolut vergleichst du Anzahlen. Relativ vergleichst du Anteile.
+
+- `01` AFB I · _Argumentieren_ · Team Grün trifft bei 62 von 125 Würfen. Team Rot trifft bei 14 von 16 Würfen. / Kreuze die Aussage an, die absolut vergleicht.
+  - ☐ Team Rot trifft bei einem größeren Anteil der Würfe.
+  - ☐ Der Anteil ist bei Team Grün kleiner.
+  - ☑ Team Grün hat 48 Körbe mehr.
+  - ☐ Team Rot kommt auf 87,5 %, Team Grün nur auf 49,6 %.
+- `02` AFB II · _Argumentieren_ · Der Anteil der Kinder mit Rad steigt in einer Klasse von 50 % auf 60 %. / Lina sagt: „Der Anteil ist um 10 % gestiegen.“ / Beurteile die Aussage.
+  - ☐ Falsch. Der Anteil ist um 20 Prozentpunkte gestiegen.
+  - ☐ Stimmt. 60 % − 50 % = 10 %.
+  - ☑ Falsch. Der Anteil ist um 10 Prozentpunkte gestiegen. Das sind 20 % vom alten Anteil.
+  - ☐ Falsch. Der Anteil ist um 60 % gestiegen.
+- `03` AFB II · _Argumentieren_ · Eine Jacke kostet 200 €. Der Preis sinkt um 60 €. Ein Helm kostet 125 €. Der Preis sinkt um 50 €. / Vergleiche absolut und relativ. / Die Jacke: ▢ % Nachlass / Der Helm: ▢ % Nachlass / Unterschied absolut: ▢ € Lösung: a = **30**, b = **40**, d = **10**
+- `04` AFB III · _Argumentieren_ · Team Blau trifft bei 12 von 40 Würfen. Team Rot hat 100 Würfe. / Bestimme die Anzahl für Team Rot, bei der beide Anteile gleich sind. Lösung: **30**. Typische Fehler: 12 (relativ-absolut-verwechselt), 72 (relativ-absolut-verwechselt).
+- `05` AFB II · _Argumentieren_ · Kuno trifft mit 16 von 64 Schüssen. Veit trifft mit 14 von 16 Schüssen. / Vergleiche absolut und relativ. / Unterschied absolut: ▢ Treffer / Unterschied der Anteile: ▢ Prozentpunkte Lösung: d = **2**, q = **62,5**
+- `06` AFB III · _Argumentieren_ · Veit trifft mit 80 von 200 Schüssen. Kuno trifft mit 40 von 50 Schüssen. / Veit wirbt: „Doppelt so viele Treffer wie Kuno.“ / Beurteile die Werbung.
+  - ☐ Irreführend. Beide haben den gleichen Anteil von 80 %.
+  - ☑ Irreführend. Absolut stimmt das, aber der Anteil ist nur halb so groß: 40 % statt 80 %.
+  - ☐ Falsch. Veit hat nicht doppelt so viele Treffer.
+  - ☐ Stimmt. Veit ist doppelt so gut.
+
+## 7.7.2-V2: Ich kann Anteile mit verschiedenen Grundwerten in Prozent vergleichen.
+
+Grundlage, die F übt: Anteile von 10, 20, 50 und 100 in Prozent angeben und vergleichen
+
+Baut auf: 7.7.2-V1 (Ich kann unterscheiden, ob Anzahlen oder Anteile verglichen werden.), 6.8.4-H2 (Ich kann relative Häufigkeiten als Bruch, Dezimalzahl und in Prozent angeben und vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Anteil ist der Teil geteilt durch das Ganze. *Beispiel:* 3 von 12 sind ein Viertel, also 25 %. *Lösungsschritt:* Teile die kleine Zahl durch die große Zahl. Rechne dann mal 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Knappen schießen auf die Scheibe. / Vergleiche die Anteile. / Kreuze die Zeile mit dem größeren Anteil an. _(Tabelle: Knappe | Schüsse | Treffer / Arno | 20 | 10 / Veit | 40 | 10)_
+  - ☐ Veit
+  - ☐ Beide Anteile sind gleich.
+  - ☑ Arno
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kinder lösen ein Quiz. / Berechne beide Anteile. / Anteil Mia: ▢ % / Anteil Ole: ▢ % _(Tabelle: Kind | Fragen | richtig / Mia | 10 | 5 / Ole | 40 | 8)_ Lösung: a = **50**, b = **20**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kinder lösen ein Quiz. / Vergleiche die Anteile. / Kreuze die Zeile mit dem größeren Anteil an. _(Tabelle: Kind | Fragen | richtig / Mia | 100 | 10 / Ole | 10 | 7)_
+  - ☐ Mia
+  - ☐ Beide Anteile sind gleich.
+  - ☑ Ole
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Knappen schießen auf die Scheibe. / Berechne den Anteil für Kuno in Prozent. _(Tabelle: Knappe | Schüsse | Treffer / Kuno | 40 | 20 / Veit | 10 | 7)_ Lösung: **50 %**. Typische Fehler: 20 (relativ-absolut-verwechselt), 200 (grundwert-prozentwert-vertauscht), 5 (prozent-dezimal-stelle).
+- `05` AFB II · _Argumentieren_ · Zwei Knappen schießen auf die Scheibe. / Sara sagt: „Bei Veit ist der Anteil größer.“ / Beurteile die Aussage. _(Tabelle: Knappe | Schüsse | Treffer / Kuno | 10 | 6 / Veit | 20 | 12)_
+  - ☐ Falsch. / Bei Kuno ist der Anteil größer.
+  - ☐ Stimmt. / 12 ist mehr als 6.
+  - ☑ Falsch. / Beide Anteile sind 60 %.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Drei Kinder lösen ein Quiz. / Ordne nach dem Anteil. / Beginne mit dem kleinsten Anteil. _(Tabelle: Kind | Fragen | richtig / Jan | 10 | 8 / Mia | 20 | 12 / Ole | 50 | 15)_ _(Ordnen; die Karten liegen so da: Mia, Ole, Jan)_ Lösung: **Ole, Mia, Jan**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Anteil ist der Teil geteilt durch das Ganze. *Beispiel:* 3 von 12 sind ein Viertel, also 25 %. *Lösungsschritt:* Teile die kleine Zahl durch die große Zahl. Rechne dann mal 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Knappen schießen auf die Scheibe. / Berechne beide Anteile. / Anteil Kuno: ▢ % / Anteil Veit: ▢ % _(Tabelle: Knappe | Schüsse | Treffer / Kuno | 50 | 5 / Veit | 40 | 8)_ Lösung: a = **10**, b = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Knappen schießen auf die Scheibe. / Vergleiche die Anteile. / Kreuze die Zeile mit dem größeren Anteil an. _(Tabelle: Knappe | Schüsse | Treffer / Arno | 200 | 110 / Veit | 40 | 24)_
+  - ☐ Beide Anteile sind gleich.
+  - ☑ Veit
+  - ☐ Arno
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Drei Kinder lösen ein Quiz. / Ordne nach dem Anteil. / Beginne mit dem kleinsten Anteil. _(Tabelle: Kind | Fragen | richtig / Jan | 20 | 10 / Mia | 40 | 14 / Ole | 20 | 16)_ _(Ordnen; die Karten liegen so da: Jan, Mia, Ole)_ Lösung: **Mia, Jan, Ole**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In Klasse 7c kommen 10 von 20 Kindern mit dem Rad. / Berechne den Anteil in Prozent. Lösung: **50 %**. Typische Fehler: 10 (relativ-absolut-verwechselt), 200 (grundwert-prozentwert-vertauscht), 5 (prozent-dezimal-stelle).
+- `05` AFB II · _Argumentieren_ · Zwei Klassen zählen die Kinder mit Rad. / Jonas sagt: „Bei Klasse 7a ist der Anteil größer.“ / Beurteile die Aussage. _(Tabelle: Klasse | Kinder | mit Rad / 7a | 50 | 5 / 7c | 20 | 2)_
+  - ☐ Falsch. / Bei Klasse 7c ist der Anteil größer.
+  - ☑ Falsch. / Beide Anteile sind 10 %.
+  - ☐ Stimmt. / 5 ist mehr als 2.
+- `06` AFB III · _Argumentieren_ · Zwei Kinder lösen ein Quiz. / Lina sagt: „Bei Mia ist der Anteil größer.“ / Beurteile die Aussage. _(Tabelle: Kind | Fragen | richtig / Mia | 60 | 39 / Ole | 40 | 32)_
+  - ☐ Stimmt. / 39 ist mehr als 32.
+  - ☐ Falsch. / Beide Anteile sind gleich.
+  - ☑ Falsch. / Der Anteil ist bei Ole größer: 80 % statt 65 %.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Anteil ist der Teil geteilt durch das Ganze. *Lösungsschritt:* Teile die kleine Zahl durch die große Zahl. Rechne dann mal 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In Klasse 7a kommen 7 von 40 Kindern mit dem Rad. / Berechne den Anteil in Prozent. Lösung: **17,5 %**. Typische Fehler: 7 (relativ-absolut-verwechselt), 33 (relativ-absolut-verwechselt), 571,429 (grundwert-prozentwert-vertauscht), 1,75 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kuno trifft mit 6 von 16 Schüssen. Veit trifft mit 19 von 125 Schüssen. / Berechne beide Anteile. / Anteil Kuno: ▢ % / Anteil Veit: ▢ % Lösung: a = **37,5**, b = **15,2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Drei Klassen zählen die Kinder mit Rad. / Ordne nach dem Anteil. / Beginne mit dem kleinsten Anteil. _(Tabelle: Klasse | Kinder | mit Rad / 7a | 125 | 49 / 7b | 80 | 14 / 7c | 40 | 9)_ _(Ordnen; die Karten liegen so da: Klasse 7c, Klasse 7a, Klasse 7b)_ Lösung: **Klasse 7b, Klasse 7c, Klasse 7a**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jan löst 12 von 16 Fragen richtig. Ole löst 69 von 120 Fragen richtig. / Vergleiche relativ. / Entscheide, wo der Anteil größer ist.
+  - ☐ Jan mit 57,5 %
+  - ☑ Jan mit 75 %
+  - ☐ Ole mit 75 %
+  - ☐ Beide Anteile sind gleich.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Jacke kostet 200 €. Der Preis sinkt um 50 €. Ein Fahrradschloss kostet 120 €. Der Preis sinkt um 36 €. / Entscheide, welcher Preis relativ stärker sinkt.
+  - ☐ Die Jacke: um 50 %
+  - ☐ Die Jacke: um 25 %
+  - ☐ Beide Preise sinken relativ gleich stark.
+  - ☑ Das Schloss: um 30 %
+- `06` AFB III · _Argumentieren_ · Team Grün trifft bei 34 von 40 Würfen. Team Rot trifft bei 14 von 16 Würfen. / Eine Zeitung schreibt: „Team Grün liegt vorn: 34 statt 14 Körbe.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Mehr Körbe bedeuten immer den größeren Anteil.
+  - ☐ Falsch. Team Rot liegt auch absolut vorn.
+  - ☑ Irreführend. Absolut liegt Team Grün vorn, relativ aber Team Rot: 87,5 % statt 85 %.
+  - ☐ Stimmt. Team Grün liegt absolut und relativ vorn.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Anteil ist der Teil geteilt durch das Ganze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jan löst 39 von 45 Fragen richtig. / Berechne den Anteil in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **86,7 %**. Typische Fehler: 39 (relativ-absolut-verwechselt), 6 (relativ-absolut-verwechselt), 115,385 (grundwert-prozentwert-vertauscht), 8,667 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Arno trifft mit 17 von 35 Schüssen. Kuno trifft mit 11 von 45 Schüssen. / Berechne die Anteile. Runde auf eine Stelle nach dem Komma. / Anteil Arno: ▢ % / Anteil Kuno: ▢ % Lösung: a = **48,6**, b = **24,4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In Klasse 7a kommen 7 von 45 Kindern mit dem Rad. In Klasse 7b kommen 19 von 150 Kindern mit dem Rad. In Klasse 7c kommen 52 von 150 Kindern mit dem Rad. / Ordne nach dem Anteil. / Beginne mit dem kleinsten Anteil. _(Ordnen; die Karten liegen so da: Klasse 7a, Klasse 7b, Klasse 7c)_ Lösung: **Klasse 7b, Klasse 7a, Klasse 7c**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Arno trifft mit 16 von 20 Schüssen. Veit hat 100 Schüsse. / Bestimme, wie viele Treffer Veit mindestens braucht, um einen größeren Anteil zu erreichen. Lösung: **81**. Typische Fehler: 17 (relativ-absolut-verwechselt), 96 (relativ-absolut-verwechselt), 80 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Umfrage in Dorf A: „Jeder Sechste fährt täglich Rad.“ Umfrage in Dorf B: „15 % fahren täglich Rad.“ / Entscheide, in welchem Dorf der Anteil größer ist.
+  - ☐ Das lässt sich nicht vergleichen. Es fehlt die Zahl der Befragten.
+  - ☐ In Dorf B: 15 % sind mehr als 16,7 %.
+  - ☐ In Dorf B: 15 % sind mehr als 6 %.
+  - ☑ In Dorf A: 16,7 % sind mehr als 15 %.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Team Rot trifft bei 14 von 20 Würfen. Team Blau trifft bei 56 von 80 Würfen. / Beide treffen danach bei allen 10 weiteren Würfen. / Entscheide, wer danach den größeren Anteil hat.
+  - ☑ Team Rot mit 80 %
+  - ☐ Team Blau mit 73,3 %
+  - ☐ Beide Anteile bleiben gleich groß.
+  - ☐ Team Blau, weil dort absolut mehr dazukommt.
+
+## 7.7.X1-B1: Ich kann am Prozentband Anteile an Längen ablesen und bestimmen.
+
+Grundlage, die F übt: Am Prozentband mit Schritten von 25 % den Wert unter einem Teilstrich ablesen
+
+Baut auf: 7.7.1-P2 (Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen.), 6.8.5-L2 (Ich kann Anteile aus Streifendiagrammen ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Oben stehen die Prozente. Unten steht der passende Wert. *Beispiel:* Die Hälfte von 100 % sind 50 %. Dann steht unten auch die Hälfte. *Lösungsschritt:* Halbiere den Wert unter 100 %. Halbiere noch einmal für 25 %.
+
+- `01` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 50 % | 100 % |
+  |---|---|---|---|
+  | Zaun | 0 | **120** m | 240 m |
+
+- `02` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Band | 0 | **10** cm | **20** cm | 30 cm | 40 cm |
+
+- `03` AFB I · _Kommunizieren_ · Lies am Prozentband ab. / Berechne den Wert für 75 %. _(Bild: Prozentband bis 100 % (unten: Burgmauer), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ 30 m | 50 % ↔ 60 m | 75 % ↔ ? | 100 % ↔ 120 m)_ Lösung: **90 m**. Typische Fehler: 30 (dreisatz-zwischenwert), 75 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Kommunizieren_ · Trage die fehlenden Prozente ein.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | **25** % | 50 % | **75** % | 100 % |
+  |---|---|---|---|---|---|
+  | Strecke | 0 | 20 km | 40 km | 60 km | 80 km |
+
+- `05` AFB II · _Kommunizieren_ · Ergänze das Prozentband. / Gesucht ist das Ganze.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 50 % | 100 % |
+  |---|---|---|---|
+  | Zaun | 0 | 200 m | **400** m |
+
+- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Ida sagt: „Unter 75 % gehören 150 m.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Zaun): 0 % ↔ 0 | 25 % ↔ 50 m | 50 % ↔ 100 m | 100 % ↔ 200 m)_
+  - ☐ Falsch. / Unter 75 % gehören 125 m.
+  - ☑ Stimmt. / 100 m plus 50 m sind 150 m.
+  - ☐ Falsch. / Unter 75 % gehören 75.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Oben stehen die Prozentsätze, unten die Prozentwerte. Der Grundwert steht unter 100 %. *Beispiel:* Unter 100 % stehen 80 m. Dann stehen unter 20 % genau 16 m. *Lösungsschritt:* Rechne erst den Wert für einen Schritt aus. Zähle dann in Schritten weiter.
+
+- `01` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 20 % | 40 % | 60 % | 80 % | 100 % |
+  |---|---|---|---|---|---|---|
+  | Seil | 0 | **6** m | 12 m | **18** m | 24 m | 30 m |
+
+- `02` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | **50** % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Seil | 0 | **12,5** m | 25 m | **37,5** m | 50 m |
+
+- `03` AFB II · _Kommunizieren_ · Ergänze das Prozentband. / Gesucht ist auch der Grundwert.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 20 % | 60 % | 100 % |
+  |---|---|---|---|---|
+  | Seil | 0 | 6 m | **18** m | **30** m |
+
+- `04` AFB I · _Kommunizieren_ · Lies am Prozentband ab. / Berechne den Prozentwert für 40 %. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 40 %: 0 % ↔ 0 | 20 % ↔ 10 km | 40 % ↔ ? | 100 % ↔ 50 km)_ Lösung: **20 km**. Typische Fehler: 10 (dreisatz-zwischenwert), 40 (prozentsatz-als-prozentwert), 30 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · Trage den fehlenden Prozentsatz ein.  _(Prozentband bis 100 %, gefärbt bis 60 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | **60** % | 100 % |
+  |---|---|---|---|
+  | Burgmauer | 0 | 90 m | 150 m |
+
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Mara sagt: „Unter 40 % steht der doppelte Wert von 20 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Band): 0 % ↔ 0 | 20 % ↔ 60 cm | 40 % ↔ 120 cm | 100 % ↔ 300 cm)_
+  - ☐ Falsch. / Von 20 % zu 40 % kommen immer 20 cm dazu.
+  - ☐ Falsch. / Die beiden Skalen haben nichts miteinander zu tun.
+  - ☑ Stimmt. / Zu doppelt so viel Prozent gehört der doppelte Wert.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Skalen wachsen im gleichen Verhältnis. Rechne über 1 % oder 10 %. *Lösungsschritt:* Teile den Grundwert durch 100 und multipliziere mit dem Prozentsatz.
+
+- `01` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 30 % | 55 % | 100 % |
+  |---|---|---|---|---|
+  | Strecke | 0 | **10,8** km | **19,8** km | 36 km |
+
+- `02` AFB II · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 150 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 50 % | 100 % | 150 % |
+  |---|---|---|---|---|
+  | Zaun | 0 | **160** m | 320 m | **480** m |
+
+- `03` AFB II · _Kommunizieren_ · Ergänze das Prozentband. / Gesucht ist der Grundwert.  _(Prozentband bis 100 %, gefärbt bis 45 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 45 % | 100 % |
+  |---|---|---|---|
+  | Band | 0 | 202,5 cm | **450** cm |
+
+- `04` AFB I · _Kommunizieren_ · Trage den fehlenden Prozentsatz ein.  _(Prozentband bis 100 %, gefärbt bis 48 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | **48** % | 100 % |
+  |---|---|---|---|
+  | Band | 0 | 72 cm | 150 cm |
+
+- `05` AFB II · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 200 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 50 % | 100 % | 150 % | 200 % |
+  |---|---|---|---|---|---|
+  | Zaun | 0 | 375 m | 750 m | **1125** m | **1500** m |
+
+- `06` AFB III · _Kommunizieren_ · Kreuze die Rechnung an, die zum roten Fragezeichen führt. _(Bild: Prozentband bis 100 % (unten: Seil), gefärbt bis 70 %: 0 % ↔ 0 | 70 % ↔ ? | 100 % ↔ 24 m)_
+  - ☑ 24 : 100 · 70
+  - ☐ 24 · 100 : 70
+  - ☐ 24 : 70
+  - ☐ 24 − 70
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne vom bekannten Wert zurück auf 1 % oder 5 %. Von dort erreichst du jeden Teilstrich.
+
+- `01` AFB I · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 20 % | 50 % | 100 % |
+  |---|---|---|---|---|
+  | Burgmauer | 0 | 90 m | **225** m | **450** m |
+
+- `02` AFB II · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 200 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 50 % | 100 % | 150 % | 200 % |
+  |---|---|---|---|---|---|
+  | Strecke | 0 | **12** km | **24** km | 36 km | **48** km |
+
+- `03` AFB II · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 20 % | **55** % | 100 % |
+  |---|---|---|---|---|
+  | Burgmauer | 0 | **40** m | 110 m | 200 m |
+
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ben sagt: „Unter 150 % steht der Wert 150 km.“ / Beurteile die Aussage und begründe. _(Bild: Prozentband bis 200 % (unten: Strecke): 0 % ↔ 0 | 100 % ↔ 60 km | 200 % ↔ ·)_
+  - ☑ Falsch. Unter 150 % stehen 90 km, denn 60 km : 100 · 150 sind 90 km.
+  - ☐ Falsch. Mehr als 100 % gibt es am Prozentband nicht.
+  - ☐ Falsch. Unter 150 % stehen 110 km.
+  - ☐ Stimmt. Zu 150 % gehören immer 150 km.
+- `05` AFB II · _Kommunizieren_ · Ergänze das Prozentband.  _(Prozentband bis 100 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 15 % | 40 % | 100 % |
+  |---|---|---|---|---|
+  | Zaun | 0 | 36 m | **96** m | **240** m |
+
+- `06` AFB III · _Kommunizieren_ · Auf einem Prozentband steht unter 30 % der Wert 48 m. / Bestimme den Wert unter 80 %. Lösung: **128 m**. Typische Fehler: 160 (sach-frage-verfehlt), 98 (prozentsatz-als-prozentwert), 38,4 (grundwert-prozentwert-vertauscht).
+
+## 7.7.3-S1: Ich kann den Prozentsatz berechnen.
+
+Grundlage, die F übt: Am Prozentband ablesen, wie viel Prozent ein Teil vom Ganzen ist
+
+Baut auf: 7.7.1-P2 (Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen.), 6.4.7-P2 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und vergleichen.), 6.5.4-D1 (Ich kann eine Dezimalzahl durch eine natürliche Zahl dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche den Teil mit dem Ganzen. *Beispiel:* Die Hälfte vom Ganzen sind 50 %. Ein Viertel sind 25 %. *Lösungsschritt:* Prüfe, wie oft der Teil in das Ganze passt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ole hat 80 € gespart. / Ole gibt 20 € davon für ein Spiel aus. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 25 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | **25** % | · | · | 100 % |
+  |---|---|---|---|---|---|
+  | Geld | 0 | 20 € | · | · | 80 € |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Knappe schießt beim Turnier 40 Pfeile. / 30 Pfeile treffen die Scheibe. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Pfeile | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 40 Pfeile | 100 % |  |
+  | : 4 | 10 Pfeile | **25** % | : 4 |
+  | · 3 | 30 Pfeile | **75** % | · 3 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Klasse sind 24 Kinder. / 6 Kinder fahren mit dem Bus. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. _(Bild: Prozentband bis 100 % (unten: Kinder), gefärbt bis 25 %: 0 % ↔ 0 | ? ↔ 6 Kinder | · ↔ · | · ↔ · | 100 % ↔ 24 Kinder)_ Lösung: **25 %**. Typische Fehler: 400 (grundwert-prozentwert-vertauscht), 6 (prozentsatz-als-prozentwert), 2,5 (prozent-dezimal-stelle), 0,25 (prozent-dezimal-stelle), 75 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Schulgarten ist 80 m² groß. / Auf 8 m² wachsen Kartoffeln. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Fläche | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 80 m² | 100 % |  |
+  | : 2 | 40 m² | **50** % | : 2 |
+  | : 5 | 8 m² | **10** % | : 5 |
+
+- `05` AFB II · _Argumentieren_ · Ein Hof erntet 400 kg Äpfel. / 200 kg Äpfel werden zu Saft. / Berechne, wie viel Prozent der Äpfel zu Saft werden. / Tom sagt: „Die Lösung ist 10 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 50 %: 0 % ↔ 0 | · ↔ · | ? ↔ 200 kg | · ↔ · | 100 % ↔ 400 kg)_
+  - ☐ Falsch. / Die Lösung ist 25 %.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 50 %.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 120 l. / Im Fass sind 90 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. _(Bild: Prozentband bis 100 % (unten: Wasser), gefärbt bis 75 %: 0 % ↔ 0 | · ↔ · | · ↔ · | ? ↔ 90 l | 100 % ↔ 120 l)_ Lösung: **75 %**. Typische Fehler: 90 (prozentsatz-als-prozentwert), 7,5 (prozent-dezimal-stelle), 0,75 (prozent-dezimal-stelle), 25 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Suche einen einfachen Zwischenschritt. *Beispiel:* 50 kg sind 100 %. 5 kg sind 10 %. Dann sind 15 kg genau 30 %. *Lösungsschritt:* Teile den Grundwert so, dass du den Prozentwert leicht erreichst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In einer Klasse sind 20 Kinder. / 12 Kinder fahren mit dem Bus. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Kinder | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 20 Kinder | 100 % |  |
+  | : **5** | 4 Kinder | **20** % | : **5** |
+  | · **3** | 12 Kinder | **60** % | · **3** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Radweg ist 30 km lang. / Die Gruppe hat 24 km geschafft. / Berechne, wie viel Prozent des Wegs das sind. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 80 %: 0 % ↔ 0 | ? ↔ 24 km | 100 % ↔ 30 km)_ Lösung: **80 %**. Typische Fehler: 125 (grundwert-prozentwert-vertauscht), 24 (prozentsatz-als-prozentwert), 8 (prozent-dezimal-stelle), 0,8 (prozent-dezimal-stelle), 20 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Radweg ist 50 km lang. / Die Gruppe hat 17,5 km geschafft. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Strecke | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 50 km | 100 % |  |
+  | : **20** | 2,5 km | **5** % | : **20** |
+  | · **7** | 17,5 km | **35** % | · **7** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Jahrgang 7 sind 120 Kinder. / 48 Kinder spielen ein Instrument. / Berechne, wie viel Prozent der Kinder ein Instrument spielen. Lösung: **40 %**. Typische Fehler: 250 (grundwert-prozentwert-vertauscht), 48 (prozentsatz-als-prozentwert), 4 (prozent-dezimal-stelle), 0,4 (prozent-dezimal-stelle), 60 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren_ · Ein Hof erntet 300 kg Äpfel. / 210 kg Äpfel werden zu Saft. / Berechne, wie viel Prozent der Äpfel zu Saft werden. / Sara sagt: „Die Lösung ist 30 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 70 %: 0 % ↔ 0 | ? ↔ 210 kg | 100 % ↔ 300 kg)_
+  - ☑ Falsch. / Die Lösung ist 70 %.
+  - ☐ Stimmt.
+  - ☐ Falsch. / Die Lösung ist 80 %.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah hat 150 € gespart. / Noah gibt 30 € davon aus. / Finn hat 50 € gespart. / Finn gibt 15 € davon aus. / Entscheide, wer den größeren Anteil ausgibt.
+  - ☑ Finn
+  - ☐ Beide Werte sind gleich.
+  - ☐ Noah
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Prozentwerts am Grundwert. *Lösungsschritt:* Teile den Prozentwert durch den Grundwert und multipliziere mit 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Klasse sind 50 Kinder. 19 Kinder fahren mit dem Bus. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Lösung: **38 %**. Typische Fehler: 19 (prozentsatz-als-prozentwert), 3,8 (prozent-dezimal-stelle), 0,38 (prozent-dezimal-stelle), 62 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 400 kg Äpfel. 372 kg Äpfel werden zu Saft. / Berechne, wie viel Prozent der Äpfel zu Saft werden. Lösung: **93 %**. Typische Fehler: 372 (prozentsatz-als-prozentwert), 9,3 (prozent-dezimal-stelle), 0,93 (prozent-dezimal-stelle), 7 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 500 l. Im Fass sind 20 l Wasser. / Rechne mit der Dezimalzahl. / 20 : 500 = ▢ / Prozentsatz: ▢ % Lösung: d = **0,04**, p = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne, wie viel Prozent 65 kg von 500 kg sind. Lösung: **13 %**. Typische Fehler: 65 (prozentsatz-als-prozentwert), 1,3 (prozent-dezimal-stelle), 0,13 (prozent-dezimal-stelle), 87 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hatte im letzten Jahr 80 Mitglieder. In diesem Jahr sind es 100 Mitglieder. / Berechne, wie viel Prozent vom letzten Jahr das sind. Lösung: **125 %**. Typische Fehler: 25 (sach-frage-verfehlt), 80 (grundwert-prozentwert-vertauscht), 20 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Klasse sind 50 Kinder. 1 Kinder fahren mit dem Bus. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. / Ben rechnet: 50 : 1 · 100. / Beschreibe den Fehler.
+  - ☐ Ben hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 50 − 1.
+  - ☐ Ben hat richtig gerechnet.
+  - ☐ Ben hat die falsche Rechenart gewählt. Richtig ist 1 : 100 · 50.
+  - ☑ Ben hat den Grundwert durch den Prozentwert geteilt. Richtig ist 1 : 50 · 100.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 17 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **56,7 %**. Typische Fehler: 56,6 (runden-abschneiden), 176,471 (grundwert-prozentwert-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 250 l. Im Fass sind 156,25 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. Lösung: **62,5 %**. Typische Fehler: 160 (grundwert-prozentwert-vertauscht), 156,25 (prozentsatz-als-prozentwert), 6,25 (prozent-dezimal-stelle), 0,625 (prozent-dezimal-stelle), 37,5 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 600 Kinder. 75 % der Kinder sind in einem Verein. 10 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **7,5 %**. Typische Fehler: 10 (alter-grundwert), 85 (prozentpunkte-prozent), 45 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 400 l. Im Fass sind 304 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. / Emre rechnet: 400 : 304 · 100. / Beschreibe den Fehler.
+  - ☐ Emre hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 400 − 304.
+  - ☐ Emre hat richtig gerechnet.
+  - ☐ Emre hat die falsche Rechenart gewählt. Richtig ist 304 : 100 · 400.
+  - ☑ Emre hat den Grundwert durch den Prozentwert geteilt. Richtig ist 304 : 400 · 100.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hatte im letzten Jahr 200 Mitglieder. In diesem Jahr sind es 320 Mitglieder. / Berechne, wie viel Prozent vom letzten Jahr das sind. Lösung: **160 %**. Typische Fehler: 60 (sach-frage-verfehlt), 62,5 (grundwert-prozentwert-vertauscht), 120 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Argumentieren_ · Bei der Wahl zum Schülerrat steigt der Anteil für Finn von 40 % auf 60 %. / Die Schülerzeitung schreibt: „Finn gewinnt 20 % dazu.“ / Beurteile die Aussage.
+  - ☐ Falsch. Es sind 50 Prozentpunkte.
+  - ☐ Stimmt. 60 % − 40 % = 20 %.
+  - ☑ Falsch. Es sind 20 Prozentpunkte. Das ist eine Zunahme um 50 %.
+
+## 7.7.3-S2: Ich kann Sachaufgaben zum Prozentsatz lösen.
+
+Grundlage, die F übt: In einer Alltagssituation am Prozentband den Anteil in Prozent ablesen
+
+Baut auf: 7.7.3-S1 (Ich kann den Prozentsatz berechnen.), 7.7.2-V2 (Ich kann Anteile mit verschiedenen Grundwerten in Prozent vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche den Teil mit dem Ganzen. *Beispiel:* Die Hälfte vom Ganzen sind 50 %. Ein Viertel sind 25 %. *Lösungsschritt:* Prüfe, wie oft der Teil in das Ganze passt.
+
+- `01` AFB I · _Modellieren_ · Ein Knappe schießt beim Turnier 60 Pfeile. / 15 Pfeile treffen die Scheibe. / Berechne, wie viel Prozent der Pfeile treffen. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 25 %: 0 % ↔ 0 | ? ↔ 15 Pfeile | · ↔ · | · ↔ · | 100 % ↔ 60 Pfeile)_ Lösung: **25 %**. Typische Fehler: 400 (grundwert-prozentwert-vertauscht), 15 (prozentsatz-als-prozentwert), 2,5 (prozent-dezimal-stelle), 0,25 (prozent-dezimal-stelle), 75 (sach-frage-verfehlt).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Hof erntet 600 kg Äpfel. / 300 kg Äpfel werden zu Saft. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Äpfel | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 600 kg | 100 % |  |
+  | : 10 | 60 kg | **10** % | : 10 |
+  | · 5 | 300 kg | **50** % | · 5 |
+
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Buch hat 200 Seiten. / Sara hat schon 50 Seiten gelesen. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 25 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | **25** % | · | · | 100 % |
+  |---|---|---|---|---|---|
+  | Seiten | 0 | 50 Seiten | · | · | 200 Seiten |
+
+- `04` AFB I · _Modellieren_ · Elif hat 80 € gespart. / Elif gibt 40 € davon für ein Spiel aus. / Berechne, wie viel Prozent des Geldes das sind. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 50 %: 0 % ↔ 0 | · ↔ · | ? ↔ 40 € | · ↔ · | 100 % ↔ 80 €)_ Lösung: **50 %**. Typische Fehler: 200 (grundwert-prozentwert-vertauscht), 40 (prozentsatz-als-prozentwert), 5 (prozent-dezimal-stelle), 0,5 (prozent-dezimal-stelle).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · In einer Klasse sind 20 Kinder. / 15 Kinder fahren mit dem Bus. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. / Ole sagt: „Die Lösung ist 25 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Kinder), gefärbt bis 75 %: 0 % ↔ 0 | · ↔ · | · ↔ · | ? ↔ 15 Kinder | 100 % ↔ 20 Kinder)_
+  - ☐ Falsch. / Die Lösung ist 10 %.
+  - ☑ Falsch. / Die Lösung ist 75 %.
+  - ☐ Stimmt.
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Knappe schießt beim Turnier 40 Pfeile. / 4 Pfeile treffen die Scheibe. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Pfeile | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 40 Pfeile | 100 % |  |
+  | : 2 | 20 Pfeile | **50** % | : 2 |
+  | : 5 | 4 Pfeile | **10** % | : 5 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Suche einen einfachen Zwischenschritt. *Beispiel:* 50 kg sind 100 %. 5 kg sind 10 %. Dann sind 15 kg genau 30 %. *Lösungsschritt:* Teile den Grundwert so, dass du den Prozentwert leicht erreichst.
+
+- `01` AFB I · _Modellieren_ · Auf der Burg leben 180 Menschen. / 126 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. _(Bild: Prozentband bis 100 % (unten: Menschen), gefärbt bis 70 %: 0 % ↔ 0 | ? ↔ 126 Menschen | 100 % ↔ 180 Menschen)_ Lösung: **70 %**. Typische Fehler: 126 (prozentsatz-als-prozentwert), 7 (prozent-dezimal-stelle), 0,7 (prozent-dezimal-stelle), 30 (sach-frage-verfehlt).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Schulgarten ist 500 m² groß. / Auf 225 m² wachsen Kartoffeln. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Fläche | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 500 m² | 100 % |  |
+  | : **20** | 25 m² | **5** % | : **20** |
+  | · **9** | 225 m² | **45** % | · **9** |
+
+- `03` AFB II · _Modellieren_ · Tom hat 300 € gespart. / Tom gibt 30 € davon für ein Spiel aus. / Berechne, wie viel Prozent des Geldes übrig bleiben. Lösung: **90 %**. Typische Fehler: 10 (sach-frage-verfehlt), 270 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Modellieren_ · Ein Schulgarten ist 250 m² groß. / Auf 37,5 m² wachsen Kartoffeln. / Berechne, auf wie viel Prozent der Fläche Kartoffeln wachsen. Lösung: **15 %**. Typische Fehler: 37,5 (prozentsatz-als-prozentwert), 1,5 (prozent-dezimal-stelle), 0,15 (prozent-dezimal-stelle), 85 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Ein Knappe schießt beim Turnier 60 Pfeile. / 42 Pfeile treffen die Scheibe. / Berechne, wie viel Prozent der Pfeile treffen. / Tom sagt: „Die Lösung ist 30 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 70 %: 0 % ↔ 0 | ? ↔ 42 Pfeile | 100 % ↔ 60 Pfeile)_
+  - ☐ Falsch. / Die Lösung ist 80 %.
+  - ☑ Falsch. / Die Lösung ist 70 %.
+  - ☐ Stimmt.
+- `06` AFB III · _Modellieren_ · Sara hat 250 € gespart. / Sara gibt 100 € davon aus. / Mia hat 70 € gespart. / Mia gibt 35 € davon aus. / Entscheide, wer den größeren Anteil ausgibt.
+  - ☑ Mia
+  - ☐ Beide Werte sind gleich.
+  - ☐ Sara
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Prozentwerts am Grundwert. *Lösungsschritt:* Teile den Prozentwert durch den Grundwert und multipliziere mit 100.
+
+- `01` AFB I · _Modellieren_ · Ein Knappe schießt beim Turnier 25 Pfeile. 16 Pfeile treffen die Scheibe. / Berechne, wie viel Prozent der Pfeile treffen. Lösung: **64 %**. Typische Fehler: 156,25 (grundwert-prozentwert-vertauscht), 16 (prozentsatz-als-prozentwert), 6,4 (prozent-dezimal-stelle), 0,64 (prozent-dezimal-stelle), 36 (sach-frage-verfehlt).
+- `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Sportverein hat 400 Mitglieder. 176 Mitglieder sind Jugendliche. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Mitglieder Jugendliche sind. Lösung: **44 %**. Typische Fehler: 176 (prozentsatz-als-prozentwert), 4,4 (prozent-dezimal-stelle), 0,44 (prozent-dezimal-stelle), 56 (sach-frage-verfehlt).
+- `03` AFB II · _Modellieren_ · Eine Jacke kostete 80 €. Jetzt kostet sie 52 €. / Berechne die Abnahme in Prozent. Lösung: **35 %**. Typische Fehler: 65 (sach-frage-verfehlt), 53,846 (alter-grundwert), 28 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Modellieren_ · Ein Radweg ist 25 km lang. Die Gruppe hat 5,75 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **77 %**. Typische Fehler: 23 (sach-frage-verfehlt), 19,25 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Modellieren_ · Elif hat 50 € gespart. Elif gibt 16,50 € davon aus. Lina hat 20 € gespart. Lina gibt 8,20 € davon aus. / Entscheide, wer den größeren Anteil ausgibt.
+  - ☑ Lina mit 41 %
+  - ☐ Elif mit 41 %
+  - ☐ Beide Werte sind gleich.
+  - ☐ Lina mit 33 %
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ein Knappe schießt beim Turnier 25 Pfeile. 11 Pfeile treffen die Scheibe. / Berechne, wie viel Prozent der Pfeile treffen. / Ali sagt: „Die Lösung ist 11 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☑ Falsch. Die Lösung ist 44 %.
+  - ☐ Falsch. Die Lösung ist 54 %.
+  - ☐ Falsch. Die Lösung ist 56 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
+
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 25 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **83,3 %**. Typische Fehler: 120 (grundwert-prozentwert-vertauscht).
+- `02` AFB II · _Modellieren_ · Ein Verein hatte 150 Mitglieder. Jetzt sind es 160 Mitglieder. / Berechne die Zunahme in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **6,7 %**. Typische Fehler: 106,667 (sach-frage-verfehlt), 6,25 (alter-grundwert), 10 (prozentsatz-als-prozentwert).
+- `03` AFB II · _Modellieren_ · Ein Radweg ist 20 km lang. Die Gruppe hat 18,6 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **7 %**. Typische Fehler: 93 (sach-frage-verfehlt), 1,4 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Eine Lampe kostete 150 €. Jetzt kostet sie 120 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
+  - ☐ Stimmt. 30 € von 120 € sind 25 %.
+  - ☐ Stimmt. Ein Viertel des Preises fällt weg.
+  - ☐ Falsch. Der Preis sinkt um 30 %.
+  - ☑ Falsch. Der Preis sinkt um 30 € von 150 €. Das sind 20 %.
+- `05` AFB II · _Modellieren_ · Die Trefferquote von Knappe Arno steigt von 40 % auf 50 %. / Gib die Zunahme an. / Zunahme: ▢ Prozentpunkte / Das sind ▢ % der alten Trefferquote. Lösung: q = **10**, r = **25**
+- `06` AFB III · _Modellieren_ · Ida hat 80 € gespart. Ida gibt 53,60 € davon aus. Paul hat 50 € gespart. Paul gibt 44,50 € davon aus. / Entscheide, wer den größeren Anteil ausgibt.
+  - ☑ Paul mit 89 %
+  - ☐ Paul mit 67 %
+  - ☐ Beide Werte sind gleich.
+  - ☐ Ida mit 89 %
+
+## 7.7.4-W1: Ich kann den Prozentwert berechnen.
+
+Grundlage, die F übt: 10 %, 25 %, 50 % und 75 % von einer glatten Zahl bestimmen, mit Prozentband oder Dreisatztabelle
+
+Baut auf: 7.7.1-P2 (Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen.), 7.6.2-R1 (Ich kann mit dem Dreisatz rechnen.), 6.1.5-T1 (Ich kann den Bruchteil einer Größe berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Ganze gehört zu 100 %. *Beispiel:* 25 % sind ein Viertel. Ein Viertel von 80 kg sind 20 kg. *Lösungsschritt:* Rechne erst 25 % aus. Nimm den Wert dann mal 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mia hat 60 € gespart. / Mia gibt 75 % davon für ein Spiel aus. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 75 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Geld | 0 | · | · | **45** € | 60 € |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Jahrgang 7 sind 160 Kinder. / 75 % der Kinder spielen ein Instrument. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Kinder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 160 Kinder |  |
+  | : 4 | 25 % | **40** Kinder | : 4 |
+  | · 3 | 75 % | **120** Kinder | · 3 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Knappe schießt beim Turnier 60 Pfeile. / 50 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 60 Pfeile)_ Lösung: **30 Pfeile**. Typische Fehler: 50 (prozentsatz-als-prozentwert), 6 (dreisatz-zwischenwert), 120 (grundwert-prozentwert-vertauscht), 300 (prozent-dezimal-stelle), 3 (prozent-dezimal-stelle).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Lina hat 80 € gespart. / Lina gibt 10 % davon für ein Spiel aus. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 80 € |  |
+  | : 2 | 50 % | **40** € | : 2 |
+  | : 5 | 10 % | **8** € | : 5 |
+
+- `05` AFB II · _Argumentieren_ · Ida hat 120 € gespart. / Ida gibt 75 % davon für ein Spiel aus. / Berechne, wie viel Euro das Spiel kostet. / Tom sagt: „Die Lösung ist 75 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ ? | 100 % ↔ 120 €)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 90 €.
+  - ☐ Falsch. / Die Lösung ist 30 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Schulgarten ist 80 m² groß. / Auf 50 % der Fläche wachsen Kartoffeln. / Berechne, auf wie vielen Quadratmetern Kartoffeln wachsen. _(Bild: Prozentband bis 100 % (unten: Fläche), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 80 m²)_ Lösung: **40 m²**. Typische Fehler: 50 (prozentsatz-als-prozentwert), 8 (dreisatz-zwischenwert), 160 (grundwert-prozentwert-vertauscht), 400 (prozent-dezimal-stelle), 4 (prozent-dezimal-stelle).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Rechne über einen Zwischenschritt. *Beispiel:* 30 % von 50 kg: 10 % sind 5 kg, 30 % sind 15 kg. *Lösungsschritt:* Rechne erst 20 % aus. Rechne dann auf 40 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Knappe schießt beim Turnier 60 Pfeile. / 40 % der Pfeile treffen die Scheibe. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Pfeile | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 60 Pfeile |  |
+  | : **5** | 20 % | **12** Pfeile | : **5** |
+  | · **2** | 40 % | **24** Pfeile | · **2** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Hof erntet 900 kg Äpfel. / 40 % der Äpfel werden zu Saft. / Berechne, wie viele Kilogramm Äpfel zu Saft werden. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 40 %: 0 % ↔ 0 | 40 % ↔ ? | 100 % ↔ 900 kg)_ Lösung: **360 kg**. Typische Fehler: 40 (prozentsatz-als-prozentwert), 180 (dreisatz-zwischenwert), 2250 (grundwert-prozentwert-vertauscht), 3600 (prozent-dezimal-stelle), 36 (prozent-dezimal-stelle), 540 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Radweg ist 90 km lang. / Die Gruppe hat 3 % geschafft. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Strecke | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 90 km |  |
+  | : **100** | 1 % | **0,9** km | : **100** |
+  | · **3** | 3 % | **2,7** km | · **3** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Knappe schießt beim Turnier 60 Pfeile. / 45 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. Lösung: **27 Pfeile**. Typische Fehler: 45 (prozentsatz-als-prozentwert), 3 (dreisatz-zwischenwert), 270 (prozent-dezimal-stelle), 2,7 (prozent-dezimal-stelle), 33 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren_ · Ein Radweg ist 30 km lang. / Die Gruppe hat 70 % geschafft. / Berechne, wie viele Kilometer das sind. / Ali sagt: „Die Lösung ist 70 km.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 70 %: 0 % ↔ 0 | 70 % ↔ ? | 100 % ↔ 30 km)_
+  - ☐ Stimmt.
+  - ☐ Falsch. / Die Lösung ist 3 km.
+  - ☑ Falsch. / Die Lösung ist 21 km.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Tom hat 50 € gespart. / Tom gibt 30 % davon aus. / Emre hat 300 € gespart. / Emre gibt 10 % davon aus. / Entscheide, wer mehr Euro ausgibt.
+  - ☐ Beide Werte sind gleich.
+  - ☑ Emre
+  - ☐ Tom
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit dem Dreisatz über 1 % oder mit der Formel W = G · p : 100. *Lösungsschritt:* Teile den Grundwert durch 100 und multipliziere mit dem Prozentsatz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Klasse sind 25 Kinder. 36 % der Kinder fahren mit dem Bus. / Berechne, wie viele Kinder mit dem Bus fahren. Lösung: **9 Kinder**. Typische Fehler: 36 (prozentsatz-als-prozentwert), 0,25 (dreisatz-zwischenwert), 90 (prozent-dezimal-stelle), 0,9 (prozent-dezimal-stelle), 16 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Radweg ist 24 km lang. Die Gruppe hat 18 % geschafft. / Berechne, wie viele Kilometer das sind. Lösung: **4,32 km**. Typische Fehler: 18 (prozentsatz-als-prozentwert), 0,24 (dreisatz-zwischenwert), 43,2 (prozent-dezimal-stelle), 0,432 (prozent-dezimal-stelle), 19,68 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sportverein hat 250 Mitglieder. 4 % der Mitglieder sind Jugendliche. / Rechne mit der Dezimalzahl. / 4 % = ▢ / Prozentwert: ▢ Mitglieder Lösung: d = **0,04**, w = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 68 % von 36 km. Lösung: **24,48 km**. Typische Fehler: 68 (prozentsatz-als-prozentwert), 0,36 (dreisatz-zwischenwert), 244,8 (prozent-dezimal-stelle), 2,448 (prozent-dezimal-stelle), 11,52 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hatte im letzten Jahr 240 Mitglieder. In diesem Jahr sind es 175 % davon. / Berechne die Zahl der Mitglieder in diesem Jahr. Lösung: **420 Mitglieder**. Typische Fehler: 180 (sach-frage-verfehlt), 60 (alter-grundwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 250 Menschen. 16 % davon sind Ritter. / Berechne die Anzahl der Ritter. / Lina rechnet: 250 : 16 · 100. / Beschreibe den Fehler.
+  - ☐ Lina hat die falsche Rechenart gewählt. Richtig ist 250 : 16.
+  - ☐ Lina hat richtig gerechnet.
+  - ☐ Lina hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 250 − 16.
+  - ☑ Lina hat durch den Prozentsatz geteilt und mit 100 multipliziert. Richtig ist 250 : 100 · 16.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert zu 100 % gehört. Rechne dann den Prozentwert aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Schulgarten ist 245 m² groß. Auf 83 % der Fläche wachsen Kartoffeln. / Berechne, auf wie vielen Quadratmetern Kartoffeln wachsen. Runde auf eine Stelle nach dem Komma. Lösung: **203,4 m²**. Typische Fehler: 203,3 (runden-abschneiden), 83 (prozentsatz-als-prozentwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 240 l. Es ist zu 12,5 % gefüllt. / Berechne, wie viele Liter Wasser im Fass sind. Lösung: **30 l**. Typische Fehler: 12,5 (prozentsatz-als-prozentwert), 2,4 (dreisatz-zwischenwert), 1920 (grundwert-prozentwert-vertauscht), 300 (prozent-dezimal-stelle), 3 (prozent-dezimal-stelle), 210 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 400 Kinder. 25 % der Kinder sind in einem Verein. 30 % der Vereinskinder spielen Fußball. / Berechne, wie viele Kinder Fußball spielen. Lösung: **30 Kinder**. Typische Fehler: 120 (alter-grundwert), 100 (sach-schritt-vergessen), 220 (prozentpunkte-prozent).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Schulgarten ist 160 m² groß. Auf 67 % der Fläche wachsen Kartoffeln. / Berechne, auf wie vielen Quadratmetern Kartoffeln wachsen. / Mia rechnet: 160 : 67 · 100. / Beschreibe den Fehler.
+  - ☐ Mia hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 160 − 67.
+  - ☐ Mia hat richtig gerechnet.
+  - ☑ Mia hat durch den Prozentsatz geteilt und mit 100 multipliziert. Richtig ist 160 : 100 · 67.
+  - ☐ Mia hat die falsche Rechenart gewählt. Richtig ist 160 : 67.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Hof erntete im letzten Jahr 160 kg Äpfel. In diesem Jahr sind es 105 % davon. / Berechne die Ernte in diesem Jahr. Lösung: **168 kg**. Typische Fehler: 8 (sach-frage-verfehlt), 152 (alter-grundwert).
+- `06` AFB III · _Argumentieren_ · Ein Roller kostet 800 €. Der Preis steigt um 20 %. Später sinkt der neue Preis noch einmal um 20 %. / Finn sagt: „Dann kostet der Roller wieder 800 €.“ / Beurteile die Aussage.
+  - ☐ Falsch. Der Preis ist am Ende 960 €.
+  - ☑ Falsch. Der Preis ist am Ende 768 €, denn die zweiten 20 % beziehen sich auf 960 €.
+  - ☐ Stimmt. Plus 20 % und minus 20 % heben sich auf.
+  - ☐ Falsch. Der Preis ist am Ende 760 €.
+
+## 7.7.4-W2: Ich kann Sachaufgaben zum Prozentwert lösen.
+
+Grundlage, die F übt: In einer Alltagssituation den Teil zu 10 %, 25 %, 50 % oder 75 % bestimmen
+
+Baut auf: 7.7.4-W1 (Ich kann den Prozentwert berechnen.), 7.6.2-R2 (Ich kann Sachaufgaben mit dem Dreisatz lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Ganze gehört zu 100 %. *Beispiel:* 25 % sind ein Viertel. Ein Viertel von 80 kg sind 20 kg. *Lösungsschritt:* Halbiere das Ganze zweimal.
+
+- `01` AFB I · _Modellieren_ · Ein Knappe schießt beim Turnier 20 Pfeile. / 25 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ ? | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 20 Pfeile)_ Lösung: **5 Pfeile**. Typische Fehler: 25 (prozentsatz-als-prozentwert), 10 (dreisatz-zwischenwert), 80 (grundwert-prozentwert-vertauscht), 50 (prozent-dezimal-stelle), 0,5 (prozent-dezimal-stelle), 15 (sach-frage-verfehlt).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Hof erntet 600 kg Äpfel. / 50 % der Äpfel werden zu Saft. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Äpfel | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 600 kg |  |
+  | : 10 | 10 % | **60** kg | : 10 |
+  | · 5 | 50 % | **300** kg | · 5 |
+
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Auf der Burg leben 200 Menschen. / 50 % davon sind Ritter. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 50 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Menschen | 0 | · | **100** Menschen | · | 200 Menschen |
+
+- `04` AFB I · _Modellieren_ · Ein Regenfass fasst 200 l. / Es ist zu 25 % gefüllt. / Berechne, wie viele Liter Wasser im Fass sind. _(Bild: Prozentband bis 100 % (unten: Wasser), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ ? | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 200 l)_ Lösung: **50 l**. Typische Fehler: 25 (prozentsatz-als-prozentwert), 100 (dreisatz-zwischenwert), 800 (grundwert-prozentwert-vertauscht), 500 (prozent-dezimal-stelle), 5 (prozent-dezimal-stelle), 150 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Ein Sportverein hat 200 Mitglieder. / 25 % der Mitglieder sind Jugendliche. / Berechne die Anzahl der Jugendlichen. / Noah sagt: „Die Lösung ist 25 Mitglieder.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Mitglieder), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ ? | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 200 Mitglieder)_
+  - ☐ Falsch. / Die Lösung ist 100 Mitglieder.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 50 Mitglieder.
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Knappe schießt beim Turnier 20 Pfeile. / 50 % der Pfeile treffen die Scheibe. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Pfeile | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 20 Pfeile |  |
+  | : 10 | 10 % | **2** Pfeile | : 10 |
+  | · 5 | 50 % | **10** Pfeile | · 5 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Rechne über einen Zwischenschritt. *Beispiel:* 30 % von 50 kg: 10 % sind 5 kg, 30 % sind 15 kg. *Lösungsschritt:* Rechne erst 20 % aus. Rechne dann auf 60 %.
+
+- `01` AFB I · _Modellieren_ · Ein Knappe schießt beim Turnier 80 Pfeile. / 60 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 60 %: 0 % ↔ 0 | 60 % ↔ ? | 100 % ↔ 80 Pfeile)_ Lösung: **48 Pfeile**. Typische Fehler: 60 (prozentsatz-als-prozentwert), 16 (dreisatz-zwischenwert), 480 (prozent-dezimal-stelle), 4,8 (prozent-dezimal-stelle), 32 (sach-frage-verfehlt).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Im Jahrgang 7 sind 120 Kinder. / 15 % der Kinder spielen ein Instrument. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Kinder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 120 Kinder |  |
+  | : **20** | 5 % | **6** Kinder | : **20** |
+  | · **3** | 15 % | **18** Kinder | · **3** |
+
+- `03` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Radweg ist 90 km lang. / Die Gruppe hat 80 % geschafft. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen. / Berechne, wie viele Kilometer das sind. Lösung: **72 km**. Typische Fehler: 80 (prozentsatz-als-prozentwert), 18 (dreisatz-zwischenwert), 112,5 (grundwert-prozentwert-vertauscht), 720 (prozent-dezimal-stelle), 7,2 (prozent-dezimal-stelle).
+- `04` AFB I · _Modellieren_ · Ein Regenfass fasst 300 l. / Es ist zu 80 % gefüllt. / Berechne, wie viele Liter noch hineinpassen. Lösung: **60 l**. Typische Fehler: 240 (sach-frage-verfehlt), 20 (prozentsatz-als-prozentwert), 220 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · In einer Klasse sind 30 Kinder. / 70 % der Kinder fahren mit dem Bus. / Berechne, wie viele Kinder mit dem Bus fahren. / Lina sagt: „Die Lösung ist 70 Kinder.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Kinder), gefärbt bis 70 %: 0 % ↔ 0 | 70 % ↔ ? | 100 % ↔ 30 Kinder)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 21 Kinder.
+  - ☐ Falsch. / Die Lösung ist 3 Kinder.
+- `06` AFB III · _Modellieren_ · Ole hat 90 € gespart. / Ole gibt 50 % davon aus. / Ida hat 300 € gespart. / Ida gibt 20 % davon aus. / Entscheide, wer mehr Euro ausgibt.
+  - ☐ Beide Werte sind gleich.
+  - ☑ Ida
+  - ☐ Ole
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit dem Dreisatz über 1 % oder mit der Formel W = G · p : 100. *Lösungsschritt:* Teile den Grundwert durch 100 und multipliziere mit dem Prozentsatz.
+
+- `01` AFB I · _Modellieren_ · Ein Knappe schießt beim Turnier 25 Pfeile. 44 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. Lösung: **11 Pfeile**. Typische Fehler: 44 (prozentsatz-als-prozentwert), 0,25 (dreisatz-zwischenwert), 110 (prozent-dezimal-stelle), 1,1 (prozent-dezimal-stelle), 14 (sach-frage-verfehlt).
+- `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Auf der Burg leben 150 Menschen. 72 % davon sind Ritter. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne die Anzahl der Ritter. Lösung: **108 Menschen**. Typische Fehler: 72 (prozentsatz-als-prozentwert), 1,5 (dreisatz-zwischenwert), 1080 (prozent-dezimal-stelle), 10,8 (prozent-dezimal-stelle), 42 (sach-frage-verfehlt).
+- `03` AFB II · _Modellieren_ · Eine Lampe kostet 200 €. Der Preis sinkt um 25 %. / Berechne den neuen Preis. Lösung: **150 €**. Typische Fehler: 50 (sach-schritt-vergessen), 175 (prozentsatz-als-prozentwert), 250 (sach-frage-verfehlt).
+- `04` AFB I · _Modellieren_ · Ein Radweg ist 45 km lang. Die Gruppe hat 19 % geschafft. / Berechne, wie viele Kilometer noch fehlen. Lösung: **36,45 km**. Typische Fehler: 8,55 (sach-frage-verfehlt), 81 (prozentsatz-als-prozentwert), 26 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Modellieren_ · Ida hat 45 € gespart. Ida gibt 94 % davon aus. Finn hat 85 € gespart. Finn gibt 58 % davon aus. / Entscheide, wer mehr Euro ausgibt.
+  - ☐ Ida mit 49,30 €
+  - ☐ Beide Werte sind gleich.
+  - ☑ Finn mit 49,30 €
+  - ☐ Finn mit 42,30 €
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ein Sportverein hat 450 Mitglieder. 56 % der Mitglieder sind Jugendliche. / Berechne die Anzahl der Jugendlichen. / Ole sagt: „Die Lösung ist 56 Mitglieder.“ / Beurteile die Aussage.
+  - ☐ Falsch. Die Lösung ist 198 Mitglieder.
+  - ☐ Falsch. Die Lösung ist 2520 Mitglieder.
+  - ☐ Stimmt.
+  - ☑ Falsch. Die Lösung ist 252 Mitglieder.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.
+
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** Auf einer Burg leben 400 Menschen. 25 % davon sind Handwerker. 30 % der Handwerker sind Schmiede. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne die Anzahl der Schmiede. Lösung: **30 Menschen**. Typische Fehler: 120 (alter-grundwert), 100 (sach-schritt-vergessen), 220 (prozentpunkte-prozent).
+- `02` AFB II · _Modellieren_ · Eine Lampe kostet 400 €. Der Preis sinkt um 50 %. Später sinkt der neue Preis noch einmal um 20 %. / Berechne den Endpreis. Lösung: **160 €**. Typische Fehler: 120 (prozentpunkte-prozent), 200 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Ein Schulgarten ist 84 m² groß. Auf 53 % der Fläche wachsen Kartoffeln. / Berechne, auf wie vielen Quadratmetern Kartoffeln wachsen. Runde auf eine Stelle nach dem Komma. Lösung: **44,5 m²**. Typische Fehler: 53 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Ein Laden wirbt: „Alles 30 % billiger“. Eine Jacke kostete 120 €. Jetzt kostet sie 96 €. / Beurteile die Werbung.
+  - ☐ Falsch. Der neue Preis müsste 90 € sein.
+  - ☐ Stimmt. Der Preis ist um 24 € gesunken.
+  - ☑ Falsch. 30 % von 120 € sind 36 €. Der neue Preis müsste 84 € sein.
+  - ☐ Stimmt. 96 € sind 30 % weniger als 120 €.
+- `05` AFB II · _Modellieren_ · Ben hat 360 € gespart. Ben gibt 54 % davon für ein Spiel aus. / Berechne, wie viel Euro übrig bleiben. Lösung: **165,60 €**. Typische Fehler: 194,40 (sach-frage-verfehlt), 46 (prozentsatz-als-prozentwert), 306 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Eine Jacke kostet 400 €. Der Preis steigt um 20 %. Später steigt der neue Preis noch einmal um 20 %. / Ida sagt: „Der Preis ist insgesamt um 40 % gestiegen.“ / Beurteile die Aussage.
+  - ☐ Falsch. Der Preis ist am Ende 480 €.
+  - ☑ Falsch. Der Preis ist am Ende 576 €, denn die zweiten 20 % beziehen sich auf 480 €.
+  - ☐ Falsch. Der Preis ist am Ende 440 €.
+  - ☐ Stimmt. 20 % und 20 % sind zusammen 40 %.
+
+## 7.7.5-R1: Ich kann den Grundwert berechnen.
+
+Grundlage, die F übt: Mit Prozentband oder Dreisatztabelle vom Teil auf das Ganze schließen
+
+Baut auf: 7.7.4-W1 (Ich kann den Prozentwert berechnen.), 6.1.5-T2 (Ich kann vom Bruchteil auf das Ganze schließen und Anteile als Bruch angeben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gesucht ist das Ganze. Es gehört zu 100 %. *Beispiel:* 50 % sind 30 kg. Dann sind 100 % das Doppelte: 60 kg. *Lösungsschritt:* Nimm den Teil mal 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Regenfass ist zu 25 % gefüllt. / Das sind 100 l. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 25 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Wasser | 0 | 100 l | · | · | **400** l |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ben hat schon 75 % von einem Buch gelesen. / Das sind 120 Seiten. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Seiten | Rechenpfeil |
+  |---|---|---|---|
+  |  | 75 % | 120 Seiten |  |
+  | : 3 | 25 % | **40** Seiten | : 3 |
+  | · 4 | 100 % | **160** Seiten | · 4 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ole hat schon 25 % von einem Buch gelesen. / Das sind 30 Seiten. / Berechne, wie viele Seiten das Buch hat. _(Bild: Prozentband bis 100 % (unten: Seiten), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ 30 Seiten | 50 % ↔ · | 75 % ↔ · | 100 % ↔ ?)_ Lösung: **120 Seiten**. Typische Fehler: 7,5 (grundwert-prozentwert-vertauscht), 60 (dreisatz-zwischenwert), 55 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 12 (prozent-dezimal-stelle).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10 % der Äpfel von einem Hof werden zu Saft. / Das sind 20 kg. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Äpfel | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 % | 20 kg |  |
+  | · 5 | 50 % | **100** kg | · 5 |
+  | · 2 | 100 % | **200** kg | · 2 |
+
+- `05` AFB II · _Argumentieren_ · Tom gibt 25 % vom gesparten Geld für ein Spiel aus. / Das sind 50 €. / Berechne, wie viel Euro Tom gespart hat. / Elif sagt: „Die Lösung ist 12,50 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ 50 € | 50 % ↔ · | 75 % ↔ · | 100 % ↔ ?)_
+  - ☐ Stimmt.
+  - ☐ Falsch. / Die Lösung ist 100 €.
+  - ☑ Falsch. / Die Lösung ist 200 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gruppe hat 75 % von einem Radweg geschafft. / Das sind 60 km. / Berechne, wie lang der Radweg ist. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ 60 km | 100 % ↔ ?)_ Lösung: **80 km**. Typische Fehler: 45 (grundwert-prozentwert-vertauscht), 20 (dreisatz-zwischenwert), 135 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 8 (prozent-dezimal-stelle).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gesucht ist der Grundwert. Er gehört zu 100 %. *Beispiel:* 30 % sind 15 kg. 10 % sind 5 kg. 100 % sind 50 kg. *Lösungsschritt:* Rechne erst 10 % aus. Rechne dann auf 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 90 % der Kinder im Jahrgang 7 spielen ein Instrument. / Das sind 144 Kinder. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Kinder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 90 % | 144 Kinder |  |
+  | : **9** | 10 % | **16** Kinder | : **9** |
+  | · **10** | 100 % | **160** Kinder | · **10** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gruppe hat 70 % von einem Radweg geschafft. / Das sind 49 km. / Berechne, wie lang der Radweg ist. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 70 %: 0 % ↔ 0 | 70 % ↔ 49 km | 100 % ↔ ?)_ Lösung: **70 km**. Typische Fehler: 34,3 (grundwert-prozentwert-vertauscht), 7 (dreisatz-zwischenwert), 119 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Regenfass ist zu 15 % gefüllt. / Das sind 22,5 l. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Wasser | Rechenpfeil |
+  |---|---|---|---|
+  |  | 15 % | 22,5 l |  |
+  | : **3** | 5 % | **7,5** l | : **3** |
+  | · **20** | 100 % | **150** l | · **20** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 70 % der Kinder einer Klasse fahren mit dem Bus. / Das sind 14 Kinder. / Berechne, wie viele Kinder in der Klasse sind. Lösung: **20 Kinder**. Typische Fehler: 9,8 (grundwert-prozentwert-vertauscht), 2 (dreisatz-zwischenwert), 84 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Argumentieren_ · Die Gruppe hat 40 % von einem Radweg geschafft. / Das sind 20 km. / Berechne, wie lang der Radweg ist. / Emre sagt: „Die Lösung ist 8 km.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 40 %: 0 % ↔ 0 | 40 % ↔ 20 km | 100 % ↔ ?)_
+  - ☑ Falsch. / Die Lösung ist 50 km.
+  - ☐ Stimmt.
+  - ☐ Falsch. / Die Lösung ist 10 km.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Paul gibt 20 % vom gesparten Geld aus. / Das sind 50 €. / Ida gibt 60 % vom gesparten Geld aus. / Das sind 54 €. / Entscheide, wer mehr Geld gespart hat.
+  - ☐ Ida
+  - ☑ Paul
+  - ☐ Beide Werte sind gleich.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne vom Prozentwert zurück auf 1 % und dann auf 100 %. *Lösungsschritt:* Teile den Prozentwert durch den Prozentsatz und multipliziere mit 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 8 % der Mitglieder von einem Sportverein sind Jugendliche. Das sind 36 Mitglieder. / Berechne, wie viele Mitglieder der Verein hat. Lösung: **450 Mitglieder**. Typische Fehler: 2,88 (grundwert-prozentwert-vertauscht), 4,5 (dreisatz-zwischenwert), 44 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 45 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf 24 % der Fläche von einem Schulgarten wachsen Kartoffeln. Das sind 38,4 m². / Berechne, wie groß der Schulgarten ist. Lösung: **160 m²**. Typische Fehler: 9,216 (grundwert-prozentwert-vertauscht), 1,6 (dreisatz-zwischenwert), 62,4 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 16 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gruppe hat 18 % von einem Radweg geschafft. Das sind 11,7 km. / Rechne über 1 %. / 1 % sind ▢ km. / 100 % sind ▢ km. Lösung: a = **0,65**, g = **65**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 32 % von einem Grundwert sind 76,8 m². / Berechne den Grundwert. Lösung: **240 m²**. Typische Fehler: 24,576 (grundwert-prozentwert-vertauscht), 2,4 (dreisatz-zwischenwert), 108,8 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 24 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hat in diesem Jahr 360 Mitglieder. Das sind 150 % vom letzten Jahr. / Berechne die Zahl der Mitglieder im letzten Jahr. Lösung: **240 Mitglieder**. Typische Fehler: 540 (grundwert-prozentwert-vertauscht), 180 (alter-grundwert), 310 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · 4 % der Kinder im Jahrgang 7 spielen ein Instrument. Das sind 6 Kinder. / Berechne, wie viele Kinder im Jahrgang 7 sind. / Paul rechnet: 6 : 100 · 4. / Beschreibe den Fehler.
+  - ☐ Paul hat die falsche Rechenart gewählt. Richtig ist 6 · 4.
+  - ☐ Paul hat richtig gerechnet.
+  - ☑ Paul hat den Prozentwert wie einen Grundwert behandelt. Richtig ist 6 : 4 · 100.
+  - ☐ Paul hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 6 + 4.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Rechne vom Prozentwert über 1 % zurück.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 45 % der Äpfel von einem Hof werden zu Saft. Das sind 34 kg. / Berechne, wie viele Kilogramm Äpfel der Hof erntet. Runde auf eine Stelle nach dem Komma. Lösung: **75,6 kg**. Typische Fehler: 75,5 (runden-abschneiden), 15,3 (grundwert-prozentwert-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lena hat schon 64 % von einem Buch gelesen. Es fehlen noch 90 Seiten. / Berechne, wie viele Seiten das Buch hat. Lösung: **250 Seiten**. Typische Fehler: 140,625 (alter-grundwert), 90 (sach-frage-verfehlt), 32,4 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 60 % der Menschen auf einer Burg sind Handwerker. 75 % der Handwerker sind Schmiede. Das sind 90 Menschen. / Berechne, wie viele Menschen auf der Burg leben. Lösung: **200 Menschen**. Typische Fehler: 120 (sach-schritt-vergessen), 150 (alter-grundwert), 66,667 (prozentpunkte-prozent).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · 48 % der Menschen auf der Burg sind Ritter. Das sind 216 Menschen. / Berechne, wie viele Menschen auf der Burg leben. / Paul rechnet: 216 : 100 · 48. / Beschreibe den Fehler.
+  - ☐ Paul hat die falsche Rechenart gewählt. Richtig ist 216 · 48.
+  - ☑ Paul hat den Prozentwert wie einen Grundwert behandelt. Richtig ist 216 : 48 · 100.
+  - ☐ Paul hat richtig gerechnet.
+  - ☐ Paul hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 216 + 48.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hat in diesem Jahr 174 Mitglieder. Das sind 145 % vom letzten Jahr. / Berechne die Zahl der Mitglieder im letzten Jahr. Lösung: **120 Mitglieder**. Typische Fehler: 252,3 (grundwert-prozentwert-vertauscht), 95,7 (alter-grundwert), 129 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Nach einer Preiserhöhung um 40 % kostet ein Helm 168 €. / Berechne den alten Preis. Lösung: **120 €**. Typische Fehler: 100,8 (alter-grundwert), 128 (prozentsatz-als-prozentwert), 420 (grundwert-prozentwert-vertauscht).
+
+## 7.7.5-R2: Ich kann entscheiden, ob Grundwert, Prozentwert oder Prozentsatz gesucht ist, und ihn berechnen.
+
+Grundlage, die F übt: Entscheiden, ob das Ganze, der Teil oder die Prozente gesucht sind
+
+Baut auf: 7.7.5-R1 (Ich kann den Grundwert berechnen.), 7.7.3-S1 (Ich kann den Prozentsatz berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Ganze gehört zu 100 %. Der Teil ist kleiner als das Ganze. *Beispiel:* Zu 100 % gehören 60 kg. Dann sind 60 kg das Ganze. *Lösungsschritt:* Suche am Prozentband das rote Fragezeichen.
+
+- `01` AFB I · _Argumentieren_ · Die Gruppe hat 75 % von einem Radweg geschafft. / Das sind 60 km. / Berechne, wie lang der Radweg ist. / Entscheide, was gesucht ist. / Rechne nicht. _(Bild: Prozentband bis 100 % (unten: Strecke), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ 60 km | 100 % ↔ ?)_
+  - ☐ der Teil
+  - ☐ die Prozente
+  - ☑ das Ganze
+- `02` AFB I · _Argumentieren_ · Ein Knappe schießt beim Turnier 40 Pfeile. / 75 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ ? | 100 % ↔ 40 Pfeile)_ Lösung: **30 Pfeile**. Typische Fehler: 75 (prozentsatz-als-prozentwert), 10 (dreisatz-zwischenwert), 300 (prozent-dezimal-stelle), 3 (prozent-dezimal-stelle).
+- `03` AFB I · _Argumentieren_ · 75 % der Äpfel von einem Hof werden zu Saft. / Das sind 300 kg. / Berechne, wie viele Kilogramm Äpfel der Hof erntet. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ 300 kg | 100 % ↔ ?)_ Lösung: **400 kg**. Typische Fehler: 225 (grundwert-prozentwert-vertauscht), 100 (dreisatz-zwischenwert), 375 (prozentsatz-als-prozentwert), 40 (prozent-dezimal-stelle).
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · 25 % der Kinder im Jahrgang 7 spielen ein Instrument. / Das sind 40 Kinder. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Kinder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 25 % | 40 Kinder |  |
+  | · 2 | 50 % | **80** Kinder | · 2 |
+  | · 2 | 100 % | **160** Kinder | · 2 |
+
+- `05` AFB II · _Argumentieren_ · 25 % der Menschen auf der Burg sind Ritter. / Das sind 20 Menschen. / Berechne, wie viele Menschen auf der Burg leben. / Paul sagt: „Die Lösung ist 5 Menschen.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Menschen), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ 20 Menschen | 50 % ↔ · | 75 % ↔ · | 100 % ↔ ?)_
+  - ☐ Falsch. / Die Lösung ist 40 Menschen.
+  - ☑ Falsch. / Die Lösung ist 80 Menschen.
+  - ☐ Stimmt.
+- `06` AFB I · _Argumentieren_ · Ein Knappe schießt beim Turnier 40 Pfeile. / 20 Pfeile treffen die Scheibe. / Berechne, wie viel Prozent der Pfeile treffen. / Entscheide, was gesucht ist. / Rechne nicht. _(Bild: Prozentband bis 100 % (unten: Pfeile), gefärbt bis 50 %: 0 % ↔ 0 | · ↔ · | ? ↔ 20 Pfeile | · ↔ · | 100 % ↔ 40 Pfeile)_
+  - ☐ der Teil
+  - ☑ die Prozente
+  - ☐ das Ganze
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Der Prozentwert ist der Teil davon. *Beispiel:* Zu 100 % gehören 60 kg. Dann sind 60 kg das Ganze. *Lösungsschritt:* Suche am Prozentband das rote Fragezeichen.
+
+- `01` AFB I · _Argumentieren_ · 20 % der Menschen auf der Burg sind Ritter. / Das sind 28 Menschen. / Berechne, wie viele Menschen auf der Burg leben. / Entscheide, was gesucht ist. / Rechne nicht. _(Bild: Prozentband bis 100 % (unten: Menschen), gefärbt bis 20 %: 0 % ↔ 0 | 20 % ↔ 28 Menschen | 100 % ↔ ?)_
+  - ☐ der Prozentsatz
+  - ☑ der Grundwert
+  - ☐ der Prozentwert
+- `02` AFB I · _Argumentieren_ · Ein Hof erntet 700 kg Äpfel. / 140 kg Äpfel werden zu Saft. / Berechne, wie viel Prozent der Äpfel zu Saft werden. _(Bild: Prozentband bis 100 % (unten: Äpfel), gefärbt bis 20 %: 0 % ↔ 0 | ? ↔ 140 kg | 100 % ↔ 700 kg)_ Lösung: **20 %**. Typische Fehler: 500 (grundwert-prozentwert-vertauscht), 140 (prozentsatz-als-prozentwert), 2 (prozent-dezimal-stelle), 0,2 (prozent-dezimal-stelle), 80 (sach-frage-verfehlt).
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · 30 % der Menschen auf der Burg sind Ritter. / Das sind 72 Menschen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Menschen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 30 % | 72 Menschen |  |
+  | : **3** | 10 % | **24** Menschen | : **3** |
+  | · **10** | 100 % | **240** Menschen | · **10** |
+
+- `04` AFB I · _Argumentieren_ · **[Heftaufgabe]** 30 % der Pfeile von einem Knappen treffen die Scheibe. / Das sind 18 Pfeile. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen. / Berechne, wie viele Pfeile der Knappe schießt. Lösung: **60 Pfeile**. Typische Fehler: 5,4 (grundwert-prozentwert-vertauscht), 6 (dreisatz-zwischenwert), 48 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Argumentieren_ · Mia hat 90 € gespart. / Mia gibt 70 % davon für ein Spiel aus. / Berechne, wie viel Euro das Spiel kostet. / Ida sagt: „Die Lösung ist 70 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 70 %: 0 % ↔ 0 | 70 % ↔ ? | 100 % ↔ 90 €)_
+  - ☐ Falsch. / Die Lösung ist 9 €.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 63 €.
+- `06` AFB III · _Argumentieren_ · Emre gibt 20 % vom gesparten Geld aus. / Das sind 30 €. / Jonas gibt 50 % vom gesparten Geld aus. / Das sind 35 €. / Entscheide, wer mehr Geld gespart hat.
+  - ☐ Beide Werte sind gleich.
+  - ☐ Jonas
+  - ☑ Emre
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, ob der Grundwert, der Prozentwert oder der Prozentsatz gesucht ist. *Lösungsschritt:* Der Grundwert gehört zu 100 %. Teile immer den Wert durch seine Prozente, dann hast du 1 %.
+
+- `01` AFB I · _Argumentieren_ · 48 % der Kinder einer Klasse fahren mit dem Bus. Das sind 12 Kinder. / Berechne, wie viele Kinder in der Klasse sind. / Kreuze die passende Rechnung an.
+  - ☐ 12 : 100 · 48
+  - ☑ 12 : 48 · 100
+  - ☐ 12 + 48
+  - ☐ 48 : 12 · 100
+- `02` AFB II · _Argumentieren_ · **[Heftaufgabe]** Jonas hat schon 6 % von einem Buch gelesen. Das sind 21 Seiten. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viele Seiten das Buch hat. Lösung: **350 Seiten**. Typische Fehler: 1,26 (grundwert-prozentwert-vertauscht), 3,5 (dreisatz-zwischenwert), 27 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 35 (prozent-dezimal-stelle).
+- `03` AFB II · _Argumentieren_ · Ein Knappe schießt beim Turnier 25 Pfeile. 56 % der Pfeile treffen die Scheibe. / Berechne, wie viele Pfeile die Scheibe treffen. Lösung: **14 Pfeile**. Typische Fehler: 56 (prozentsatz-als-prozentwert), 0,25 (dreisatz-zwischenwert), 140 (prozent-dezimal-stelle), 1,4 (prozent-dezimal-stelle), 11 (sach-frage-verfehlt).
+- `04` AFB I · _Argumentieren_ · Ein Hof erntet 125 kg Äpfel. 48,75 kg Äpfel werden zu Saft. / Berechne, wie viel Prozent der Äpfel zu Saft werden. Lösung: **39 %**. Typische Fehler: 48,75 (prozentsatz-als-prozentwert), 3,9 (prozent-dezimal-stelle), 0,39 (prozent-dezimal-stelle), 61 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren_ · Auf der Burg leben 200 Menschen. 8 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. / Kreuze die passende Rechnung an.
+  - ☐ 200 − 8
+  - ☐ 200 : 8 · 100
+  - ☐ 8 : 100 · 200
+  - ☑ 8 : 200 · 100
+- `06` AFB III · _Argumentieren_ · Die Gruppe hat 32 % von einem Radweg geschafft. Das sind 7,68 km. / Berechne, wie lang der Radweg ist. / Mara sagt: „Die Lösung ist 0,24 km.“ / Beurteile die Aussage.
+  - ☑ Falsch. Die Lösung ist 24 km.
+  - ☐ Falsch. Die Lösung ist 39,68 km.
+  - ☐ Stimmt.
+  - ☐ Falsch. Die Lösung ist 100 km.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, ob der Grundwert, der Prozentwert oder der Prozentsatz gesucht ist.
+
+- `01` AFB I · _Argumentieren_ · Ein Schulgarten ist 160 m² groß. Auf 57 % der Fläche wachsen Kartoffeln. / Berechne, auf wie vielen Quadratmetern Kartoffeln wachsen. / Kreuze die passende Rechnung an.
+  - ☑ 160 : 100 · 57
+  - ☐ 57 : 160 · 100
+  - ☐ 160 : 57 · 100
+  - ☐ 160 − 57
+- `02` AFB II · _Argumentieren_ · **[Heftaufgabe]** Nach einer Preissenkung um 30 % kostet ein Helm 105 €. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den alten Preis. Lösung: **150 €**. Typische Fehler: 136,5 (alter-grundwert), 135 (prozentsatz-als-prozentwert), 350 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Argumentieren_ · An einer Schule sind 800 Kinder. 20 % der Kinder sind in einem Verein. 75 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **15 %**. Typische Fehler: 75 (alter-grundwert), 95 (prozentpunkte-prozent), 120 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren_ · Elif hat schon 52 % von einem Buch gelesen. Es fehlen noch 72 Seiten. / Berechne, wie viele Seiten das Buch hat. Lösung: **150 Seiten**. Typische Fehler: 138,462 (alter-grundwert), 72 (sach-frage-verfehlt), 34,56 (grundwert-prozentwert-vertauscht).
+- `05` AFB II · _Argumentieren_ · Die Gruppe hat 35 % von einem Radweg geschafft. Das sind 26 km. / Berechne, wie lang der Radweg ist. Runde auf eine Stelle nach dem Komma. Lösung: **74,3 km**. Typische Fehler: 74,2 (runden-abschneiden), 9,1 (grundwert-prozentwert-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ein Roller kostete 300 €. Jetzt kostet er 240 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
+  - ☐ Falsch. Der Preis sinkt um 60 %.
+  - ☐ Stimmt. 60 € von 240 € sind 25 %.
+  - ☑ Falsch. Der Preis sinkt um 60 € von 300 €. Das sind 20 %.
+  - ☐ Stimmt. Ein Viertel des Preises fällt weg.
+
+## 7.7.6-D1: Ich kann Anteile in Streifen- und Balkendiagrammen ablesen und im Streifendiagramm darstellen.
+
+Grundlage, die F übt: Im Streifendiagramm mit vollen Zentimetern Anteile in Prozent ablesen
+
+Baut auf: 7.7.1-P1 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.), 6.8.5-L2 (Ich kann Anteile aus Streifendiagrammen ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Streifen steht für 100 %. 1 cm steht für 10 %. *Beispiel:* Ein Stück von 3 cm steht für 30 %. *Lösungsschritt:* Miss die Länge des Stücks am Lineal unter dem Streifen.
+
+- `01` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Schulweg. / Der Streifen ist 10 cm lang. / Gib den Anteil für „Roller“ in Prozent an. _(Bild: Streifendiagramm, 10 cm lang: Roller 1 cm, zu Fuß 6 cm, Fahrrad 3 cm)_ Lösung: **10 %**. Typische Fehler: 1 (streifen-laenge-als-anteil), 90 (sach-frage-verfehlt).
+- `02` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingstier. / Kreuze die häufigste Antwort an. _(Bild: Streifendiagramm, 10 cm lang: Vogel 1 cm, Katze 3 cm, Hamster 6 cm)_
+  - ☐ Katze
+  - ☐ Vogel
+  - ☑ Hamster
+- `03` AFB I · _Kommunizieren_ · Das Balkendiagramm zeigt eine Umfrage zum Lieblingsessen. / Lies den Anteil für „Salat“ ab. _(Bild: Balkendiagramm „Lieblingsessen“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Salat 30, Pommes 40, Pizza 20, Suppe 10)_ Lösung: **30 %**. Typische Fehler: 40 (diagramm-vertauscht).
+- `04` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingssport. / Bestimme den fehlenden Anteil für „Fußball“. _(Bild: Streifendiagramm, 10 cm lang: Fußball 4 cm (beschriftet ?), Reiten 5 cm (beschriftet 50 %), Tanzen 1 cm (beschriftet 10 %))_ Lösung: **40 %**. Typische Fehler: 50 (sach-schritt-vergessen), 60 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Balkendiagramm zeigt eine Umfrage zum Lieblingsessen. / Lina sagt: „Die Hälfte nennt Pommes.“ / Beurteile die Aussage. _(Bild: Balkendiagramm „Lieblingsessen“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Pommes 40, Reis 10, Suppe 30, Nudeln 20)_
+  - ☑ Falsch. / Der Balken endet bei 40 %.
+  - ☐ Stimmt. / Die Hälfte sind immer zwei Balken.
+  - ☐ Stimmt. / Es ist der längste Balken.
+- `06` AFB I · _Kommunizieren_ · 40 Kinder wurden nach dem Lieblingssport gefragt. / Der Streifen ist 10 cm lang. / Bestimme, wie viele Kinder „Reiten“ nennen. _(Bild: Streifendiagramm, 10 cm lang: Fußball 4 cm, Reiten 5 cm, Basketball 1 cm)_ Lösung: **20 Kinder**. Typische Fehler: 50 (prozentsatz-als-prozentwert), 5 (streifen-laenge-als-anteil).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Streifen hat 20 Kästchen. Ein Kästchen steht für 5 %. *Beispiel:* 30 % sind 6 Kästchen. *Lösungsschritt:* Teile jeden Prozentsatz durch 5.
+
+- `01` AFB I · _Kommunizieren_ · Eine Umfrage zum Schulweg ergibt die Anteile in der Tabelle. / Färbe den Streifen passend. / Der ganze Streifen sind 100 %. _(Tabelle: Antwort | Anteil / Bus | 10 % / zu Fuß | 60 % / Auto | 30 %)_ _(Streifen mit 20 Kästchen färben; nur die Anzahl je Farbe zählt)_ Lösung: **Bus 2, zu Fuß 12, Auto 6** · typische Fehler: 1/6/3 (streifen-laenge-als-anteil)
+- `02` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingstier. / Der Streifen ist 20 cm lang. / Gib den Anteil für „Hase“ in Prozent an. _(Bild: Streifendiagramm, 20 cm lang: Pferd 5 cm, Hase 13 cm, Katze 2 cm)_ Lösung: **65 %**. Typische Fehler: 130 (streifen-laenge-als-anteil), 6,5 (streifen-laenge-als-anteil), 35 (sach-frage-verfehlt).
+- `03` AFB II · _Kommunizieren_ · Das Balkendiagramm zeigt eine Umfrage zum Lieblingsobst. / Bestimme, wie viel Prozent „Traube“ und „Kirsche“ zusammen haben. _(Bild: Balkendiagramm „Lieblingsobst“; Achse 0 bis 40, Linien alle 10, beschriftet alle 10; Traube 30, Birne 25, Kirsche 10, Erdbeere 35)_ Lösung: **40 %**. Typische Fehler: 30 (sach-schritt-vergessen), 20 (sach-falsche-rechnung).
+- `04` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingssport. / Bestimme den fehlenden Anteil für „Turnen“. _(Bild: Streifendiagramm, 10 cm lang: Reiten 1 cm (beschriftet 10 %), Fußball 1,5 cm (beschriftet 15 %), Schwimmen 5,5 cm (beschriftet 55 %), Turnen 2 cm (beschriftet ?))_ Lösung: **20 %**. Typische Fehler: 90 (sach-schritt-vergessen), 80 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · 200 Kinder wurden nach dem Lieblingstier gefragt. / Der Streifen ist 10 cm lang. / Bestimme, wie viele Kinder „Hamster“ nennen. _(Bild: Streifendiagramm, 10 cm lang: Hamster 2 cm, Katze 4,5 cm, Hund 3,5 cm)_ Lösung: **40 Kinder**. Typische Fehler: 20 (prozentsatz-als-prozentwert), 160 (sach-frage-verfehlt), 2 (streifen-laenge-als-anteil).
+- `06` AFB III · _Kommunizieren_ · **[Heftaufgabe]** Eine Umfrage zum Lieblingsobst ergibt die Anteile in der Tabelle. / Im Heft: Zeichne ein Streifendiagramm mit der Länge 10 cm. / Gib die Länge des Stücks für „Erdbeere“ in Zentimetern an. _(Tabelle: Antwort | Anteil / Birne | 30 % / Erdbeere | 55 % / Apfel | 15 %)_ Lösung: **5,5 cm**. Typische Fehler: 55 (streifen-laenge-als-anteil), 11 (streifen-laenge-als-anteil).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Streifen steht für 100 %. 1 cm steht für 10 %. *Lösungsschritt:* Miss die Länge des Stücks am Lineal unter dem Streifen.
+
+- `01` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingssport. / Der Streifen ist 10 cm lang. / Gib den Anteil für „Turnen“ in Prozent an. _(Bild: Streifendiagramm, 10 cm lang: Fußball 1,7 cm, Turnen 2,1 cm, Reiten 4,9 cm, Basketball 1,3 cm)_ Lösung: **21 %**. Typische Fehler: 2,1 (streifen-laenge-als-anteil), 79 (sach-frage-verfehlt).
+- `02` AFB II · _Kommunizieren_ · 60 Kinder wurden nach dem Lieblingsobst gefragt. / Färbe den Streifen passend. Der ganze Streifen sind alle Befragten. _(Tabelle: Antwort | Anzahl / Banane | 39 / Erdbeere | 12 / Kirsche | 9)_ _(Streifen mit 20 Kästchen färben; nur die Anzahl je Farbe zählt)_ Lösung: **Banane 13, Erdbeere 4, Kirsche 3** · typische Fehler: 7/2/2 (streifen-laenge-als-anteil), 14/3/3 (sach-falsche-rechnung)
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Eine Umfrage zum Lieblingsobst ergibt die Anteile in der Tabelle. / Im Heft: Zeichne ein Streifendiagramm mit der Länge 20 cm. / Gib die Länge des Stücks für „Birne“ in Zentimetern an. _(Tabelle: Antwort | Anteil / Kirsche | 45 % / Birne | 31 % / Traube | 24 %)_ Lösung: **6,2 cm**. Typische Fehler: 31 (streifen-laenge-als-anteil), 3,1 (streifen-laenge-als-anteil).
+- `04` AFB I · _Kommunizieren_ · 80 Kinder wurden nach dem Schulweg gefragt. / Bestimme, wie viele Kinder „Auto“ nennen. _(Bild: Balkendiagramm „Schulweg“; Achse 0 bis 40, Linien alle 10, beschriftet alle 10; Auto 20, Bus 30, Roller 15, zu Fuß 35)_ Lösung: **16 Kinder**. Typische Fehler: 20 (prozentsatz-als-prozentwert), 64 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · 200 Kinder wurden nach dem Lieblingsobst gefragt. 72 nennen „Kirsche“. / Ein Streifendiagramm dazu ist 10 cm lang. / Berechne die Länge des Stücks für „Kirsche“ in Zentimetern. Lösung: **3,6 cm**. Typische Fehler: 7,2 (prozentsatz-als-prozentwert), 36 (streifen-laenge-als-anteil).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Streifendiagramm zeigt die Klasse 7a mit 30 Kindern. Der Streifen ist 10 cm lang. In der Klasse 7b mit 20 Kindern nennen 40 % „Nudeln“. / Mara sagt: „In der 7a nennen mehr Kinder Nudeln als in der 7b.“ / Beurteile die Aussage. _(Bild: Streifendiagramm, 10 cm lang: Nudeln 3 cm, Pommes 2,5 cm, Suppe 4,5 cm)_
+  - ☑ Stimmt. In der 7a sind es 9 Kinder, in der 7b 8 Kinder.
+  - ☐ Das lässt sich nicht entscheiden. Prozentsätze sagen nichts über Anzahlen.
+  - ☐ Falsch. 40 % sind mehr als 30 %.
+  - ☐ Falsch. In der 7a sind es 8 Kinder, in der 7b 9 Kinder.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Streifen steht für 100 %. 1 cm steht für 5 %.
+
+- `01` AFB I · _Kommunizieren_ · Das Streifendiagramm zeigt eine Umfrage zum Lieblingssport. / Der Streifen ist 20 cm lang. / Gib den Anteil für „Schwimmen“ in Prozent an. _(Bild: Streifendiagramm, 20 cm lang: Turnen 2,9 cm, Fußball 1,7 cm, Tanzen 5 cm, Schwimmen 10,4 cm)_ Lösung: **52 %**. Typische Fehler: 104 (streifen-laenge-als-anteil), 5,2 (streifen-laenge-als-anteil), 48 (sach-frage-verfehlt).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** 160 Kinder wurden nach dem Lieblingstier gefragt. / Im Heft: Zeichne ein Streifendiagramm mit der Länge 20 cm. / Gib die Länge des Stücks für „Hase“ in Zentimetern an. _(Tabelle: Antwort | Anzahl / Katze | 48 / Hase | 20 / Hamster | 92)_ Lösung: **2,5 cm**. Typische Fehler: 12,5 (streifen-laenge-als-anteil), 1,25 (streifen-laenge-als-anteil).
+- `03` AFB II · _Kommunizieren_ · 120 Kinder wurden nach dem Schulweg gefragt. / Färbe den Streifen passend. Der ganze Streifen sind alle Befragten. _(Tabelle: Antwort | Anzahl / Auto | 12 / Roller | 60 / Bus | 48)_ _(Streifen mit 20 Kästchen färben; nur die Anzahl je Farbe zählt)_ Lösung: **Auto 2, Roller 10, Bus 8** · typische Fehler: 1/5/4 (streifen-laenge-als-anteil), 3/9/8 (sach-falsche-rechnung)
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Lena zeichnet ein Streifendiagramm zum Schulweg. Der Streifen ist 10 cm lang. Lena schreibt in die Legende: „Fahrrad: 40 %“. / Beurteile die Legende. _(Bild: Streifendiagramm, 10 cm lang: Fahrrad 3,5 cm (beschriftet 40 %), zu Fuß 1,5 cm (beschriftet 15 %), Bus 5 cm (beschriftet 50 %))_
+  - ☑ Falsch. Das Stück für „Fahrrad“ ist 3,5 cm lang. Das sind 35 %.
+  - ☐ Falsch. Das Stück für „Fahrrad“ steht für 3,5 %.
+  - ☐ Stimmt. Die Legende muss nicht zur Länge passen.
+  - ☐ Stimmt. Das Stück ist 4 cm lang.
+- `05` AFB II · _Kommunizieren_ · Das Balkendiagramm zeigt eine Umfrage zum Lieblingstier. 36 Kinder nennen „Katze“. / Bestimme, wie viele Kinder befragt wurden. _(Bild: Balkendiagramm „Lieblingstier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Hamster 15, Vogel 10, Katze 45, Hund 30)_ Lösung: **80 Kinder**. Typische Fehler: 16,2 (grundwert-prozentwert-vertauscht), 81 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Streifendiagramm zeigt die Klasse 7a mit 20 Kindern. Der Streifen ist 10 cm lang. In der Klasse 7b mit 25 Kindern nennen 40 % „Schwimmen“. / Ida sagt: „In der 7a nennen mehr Kinder Schwimmen als in der 7b.“ / Beurteile die Aussage. _(Bild: Streifendiagramm, 10 cm lang: Schwimmen 4,5 cm, Reiten 3,5 cm, Fußball 2 cm)_
+  - ☐ Stimmt. 45 % sind mehr als 40 %.
+  - ☐ Stimmt. In der 7a sind es 10 Kinder, in der 7b 9 Kinder.
+  - ☑ Falsch. In der 7a sind es 9 Kinder, in der 7b 10 Kinder.
+  - ☐ Das lässt sich nicht entscheiden. Prozentsätze sagen nichts über Anzahlen.
+
+## 7.7.6-D2: Ich kann Kreisdiagramme lesen, die Winkel berechnen und ein Kreisdiagramm zeichnen.
+
+Grundlage, die F übt: Im Kreisdiagramm die Hälfte und das Viertel erkennen und in Prozent angeben
+
+Baut auf: 7.7.6-D1 (Ich kann Anteile in Streifen- und Balkendiagrammen ablesen und im Streifendiagramm darstellen.), 6.8.5-L1 (Ich kann Anteile aus Kreisdiagrammen ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Kreis steht für 100 %. *Beispiel:* Ein halber Kreis sind 50 %. Ein Viertelkreis sind 25 %. *Lösungsschritt:* Prüfe, ob das Stück ein halber Kreis oder ein Viertelkreis ist.
+
+- `01` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zur Lieblingsübung. / Gib den Anteil für „Schwertkampf“ in Prozent an. _(Bild: Kreisdiagramm: Schwertkampf 180°, Reiten 90°, Falknerei 90°)_ Lösung: **50 %**. Typische Fehler: 180 (prozent-als-grad).
+- `02` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingssport. / Kreuze die Antwort mit 50 % an. _(Bild: Kreisdiagramm: Tanzen 90°, Fußball 180°, Schwimmen 90°)_
+  - ☐ Schwimmen
+  - ☑ Fußball
+  - ☐ Tanzen
+- `03` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Schulweg. / Bestimme den fehlenden Anteil für „Bus“. _(Bild: Kreisdiagramm: Bus 180° (beschriftet ?), Fahrrad 90° (beschriftet 25 %), Auto 90° (beschriftet 25 %))_ Lösung: **50 %**. Typische Fehler: 75 (sach-schritt-vergessen).
+- `04` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zur Lieblingsübung. / Der ganze Kreis hat 360°. / Gib den Winkel für „Falknerei“ an. _(Bild: Kreisdiagramm: Schwertkampf 180° (beschriftet 50 %), Falknerei 90° (beschriftet 25 %), Reiten 90° (beschriftet 25 %))_ Lösung: **90 °**. Typische Fehler: 25 (prozent-als-grad), 270 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingssport. / Finn sagt: „Schwimmen hat 25 %.“ / Beurteile die Aussage. _(Bild: Kreisdiagramm: Reiten 180°, Tanzen 90°, Schwimmen 90°)_
+  - ☐ Falsch. / Schwimmen hat 100 %.
+  - ☐ Falsch. / Schwimmen hat 50 %.
+  - ☑ Stimmt. / Das Stück ist ein Viertelkreis.
+- `06` AFB I · _Kommunizieren_ · 80 Kinder wurden nach dem Lieblingstier gefragt. / Bestimme, wie viele Kinder „Hund“ nennen. _(Bild: Kreisdiagramm: Hund 90°, Katze 90°, Pferd 180°)_ Lösung: **20 Kinder**. Typische Fehler: 25 (prozentsatz-als-prozentwert), 60 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle Anteile zusammen sind 100 %. *Beispiel:* 40 % + 35 % = 75 %, es fehlen 25 %. *Lösungsschritt:* Addiere die bekannten Anteile. Ziehe die Summe von 100 % ab.
+
+- `01` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingstier. / Bestimme den fehlenden Anteil für „Vogel“. _(Bild: Kreisdiagramm: Vogel 90° (beschriftet ?), Hamster 72° (beschriftet 20 %), Hase 144° (beschriftet 40 %), Hund 54° (beschriftet 15 %))_ Lösung: **25 %**. Typische Fehler: 80 (sach-schritt-vergessen), 75 (sach-frage-verfehlt).
+- `02` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingssport. / Zu 10 % gehören 36°. / Bestimme den Winkel für „Basketball“. _(Bild: Kreisdiagramm: Schwimmen 36° (beschriftet 10 %), Basketball 108° (beschriftet 30 %), Fußball 72° (beschriftet 20 %), Reiten 144° (beschriftet 40 %))_ Lösung: **108 °**. Typische Fehler: 30 (prozent-als-grad), 1080 (prozent-dezimal-stelle), 252 (sach-frage-verfehlt).
+- `03` AFB II · _Kommunizieren_ · Eine Umfrage zum Lieblingsessen soll als Kreisdiagramm gezeichnet werden. / Ergänze die Winkel in der Tabelle. 
+
+  | Antwort | Anteil | Winkel |
+  |---|---|---|
+  | Salat | 10 % | 36° |
+  | Pommes | 40 % | **144** |
+  | Nudeln | 30 % | **108** |
+  | Pizza | 20 % | 72° |
+
+- `04` AFB I · _Kommunizieren_ · 40 Kinder wurden nach dem Lieblingsessen gefragt. / Bestimme, wie viele Kinder „Pizza“ nennen. _(Bild: Kreisdiagramm: Pizza 36° (beschriftet 10 %), Nudeln 72° (beschriftet 20 %), Reis 54° (beschriftet 15 %), Salat 198° (beschriftet 55 %))_ Lösung: **4 Kinder**. Typische Fehler: 10 (prozentsatz-als-prozentwert), 36 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Kreisdiagramm zeigt eine Umfrage zum Schulweg. / Lena sagt: „Der Ausschnitt für Bus hat 30°.“ / Beurteile die Aussage. _(Bild: Kreisdiagramm: Bus 108° (beschriftet 30 %), zu Fuß 72° (beschriftet 20 %), Auto 36° (beschriftet 10 %), Roller 144° (beschriftet 40 %))_
+  - ☐ Falsch. / 30 % sind 252°.
+  - ☐ Stimmt. / Prozent und Grad sind gleich.
+  - ☑ Falsch. / 30 % sind 108°.
+- `06` AFB III · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Schulweg. / Zu 36° gehören 10 %. / Bestimme den Anteil für „Fahrrad“ in Prozent. _(Bild: Kreisdiagramm: Roller 36° (beschriftet 36°), Fahrrad 144° (beschriftet 144°), zu Fuß 108° (beschriftet 108°), Auto 72° (beschriftet 72°))_ Lösung: **40 %**. Typische Fehler: 144 (prozent-als-grad), 60 (sach-frage-verfehlt).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Kreis hat 360° und steht für 100 %. Zu 1 % gehören 3,6°. *Lösungsschritt:* Multipliziere den Prozentsatz mit 3,6.
+
+- `01` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingstier. / Berechne den Winkel für „Katze“. _(Bild: Kreisdiagramm: Katze 54° (beschriftet 15 %), Hamster 108° (beschriftet 30 %), Vogel 126° (beschriftet 35 %), Pferd 72° (beschriftet 20 %))_ Lösung: **54 °**. Typische Fehler: 15 (prozent-als-grad), 540 (prozent-dezimal-stelle), 306 (sach-frage-verfehlt).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Eine Umfrage zum Lieblingssport ergibt die Anteile in der Tabelle. / Im Heft: Zeichne das Kreisdiagramm mit Zirkel und Geodreieck. / Gib den Winkel für „Basketball“ an. _(Tabelle: Antwort | Anteil / Schwimmen | 40 % / Basketball | 15 % / Reiten | 20 % / Fußball | 25 %)_ Lösung: **54 °**. Typische Fehler: 15 (prozent-als-grad), 306 (sach-frage-verfehlt).
+- `03` AFB II · _Kommunizieren_ · Eine Umfrage zum Schulweg soll als Kreisdiagramm gezeichnet werden. / Ergänze die Winkel in der Tabelle. 
+
+  | Antwort | Anteil | Winkel |
+  |---|---|---|
+  | Fahrrad | 10 % | **36** |
+  | Roller | 30 % | **108** |
+  | Bus | 40 % | **144** |
+  | zu Fuß | 20 % | 72° |
+
+- `04` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingsessen. / Bestimme den Anteil für „Pizza“ in Prozent. _(Bild: Kreisdiagramm: Nudeln 72° (beschriftet 72°), Salat 108° (beschriftet 108°), Suppe 144° (beschriftet 144°), Pizza 36° (beschriftet 36°))_ Lösung: **10 %**. Typische Fehler: 36 (prozent-als-grad), 90 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** 90 Kinder wurden nach dem Lieblingstier gefragt. / Im Heft: Zeichne das Kreisdiagramm mit Zirkel und Geodreieck. / Gib den Winkel für „Hund“ an. _(Tabelle: Antwort | Anzahl / Hund | 19 / Hamster | 45 / Vogel | 26)_ Lösung: **76 °**. Typische Fehler: 19 (prozentsatz-als-prozentwert), 21,111 (prozent-als-grad).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Finn zeichnet ein Kreisdiagramm. Für den Anteil 40 % zeichnet Finn einen Winkel von 40°. / Beurteile den Winkel.
+  - ☐ Falsch. Zu 40 % gehören 320°.
+  - ☐ Falsch. Zu 40 % gehören 1440°.
+  - ☑ Falsch. Zu 40 % gehören 144°, denn 1 % sind 3,6°.
+  - ☐ Stimmt. Prozent und Grad sind gleich.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der ganze Kreis hat 360° und steht für 100 %. Zu 1 % gehören 3,6°.
+
+- `01` AFB I · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingssport. / Berechne den Winkel für „Turnen“. _(Bild: Kreisdiagramm: Turnen 45° (beschriftet 12,5 %), Schwimmen 72° (beschriftet 20 %), Tanzen 180° (beschriftet 50 %), Reiten 63° (beschriftet 17,5 %))_ Lösung: **45 °**. Typische Fehler: 12,5 (prozent-als-grad), 450 (prozent-dezimal-stelle), 315 (sach-frage-verfehlt).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Eine Umfrage zum Lieblingsobst ergibt die Anteile in der Tabelle. / Im Heft: Zeichne das Kreisdiagramm mit Zirkel und Geodreieck. / Gib den Winkel für „Kirsche“ an. _(Tabelle: Antwort | Anteil / Banane | 15 % / Traube | 40 % / Kirsche | 17,5 % / Birne | 27,5 %)_ Lösung: **63 °**. Typische Fehler: 17,5 (prozent-als-grad), 297 (sach-frage-verfehlt).
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** 144 Kinder wurden nach dem Lieblingsessen gefragt. / Im Heft: Zeichne das Kreisdiagramm mit Zirkel und Geodreieck. / Gib den Winkel für „Suppe“ an. _(Tabelle: Antwort | Anzahl / Pommes | 66 / Suppe | 50 / Reis | 28)_ Lösung: **125 °**. Typische Fehler: 50 (prozentsatz-als-prozentwert), 34,722 (prozent-als-grad).
+- `04` AFB III · _Kommunizieren_ · Das Kreisdiagramm zeigt eine Umfrage zum Lieblingssport. 12 Kinder nennen „Reiten“. / Bestimme, wie viele Kinder befragt wurden. _(Bild: Kreisdiagramm: Reiten 54° (beschriftet 54°), Basketball 156° (beschriftet 156°), Tanzen 90° (beschriftet 90°), Fußball 60° (beschriftet 60°))_ Lösung: **80 Kinder**. Typische Fehler: 64,8 (prozent-als-grad), 48 (sach-falsche-rechnung).
+- `05` AFB II · _Kommunizieren_ · In einem Streifendiagramm mit 10 cm Länge ist ein Stück 2,4 cm lang. / Berechne den Winkel für denselben Anteil im Kreisdiagramm. Lösung: **86,4 °**. Typische Fehler: 24 (prozent-als-grad).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida will ein Kreisdiagramm zeichnen und berechnet die Winkel 126°, 72°, 108°, 72°. / Beurteile die Winkel.
+  - ☑ Fehlerhaft. Die Winkel ergeben zusammen 378°. Die Anteile sind zusammen 105 %.
+  - ☐ Fehlerhaft. Die Winkel ergeben zusammen 342°.
+  - ☐ In Ordnung. Die Winkel müssen zusammen nicht 360° ergeben.
+  - ☐ In Ordnung. Jeder Winkel ist kleiner als 360°.
+
+## 7.7.X2-A1: Ich kann mit Rabatt, Skonto und Mehrwertsteuer rechnen.
+
+Grundlage, die F übt: Den Rabatt und den neuen Preis bei 10 %, 25 % und 50 % bestimmen
+
+Baut auf: 7.7.4-W2 (Ich kann Sachaufgaben zum Prozentwert lösen.), 7.7.5-R1 (Ich kann den Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Preis gehört zu 100 %. Der Rabatt ist ein Teil davon. *Beispiel:* 25 % Rabatt auf 40 €: Ein Viertel von 40 € sind 10 €. *Lösungsschritt:* Halbiere den Preis.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Eine Jacke kostet 60 €. / Es gibt 50 % Rabatt. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 50 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Preis | 0 | · | **30** € | · | 60 € |
+
+- `02` AFB I · _Modellieren_ · Ein Helm kostet 200 €. / Es gibt 75 % Rabatt. / Berechne den Rabatt in Euro. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ ? | 100 % ↔ 200 €)_ Lösung: **150 €**. Typische Fehler: 75 (prozentsatz-als-prozentwert), 50 (sach-frage-verfehlt).
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Rucksack kostet 40 €. / Es gibt 25 % Rabatt. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 40 € |  |
+  | : 2 | 50 % | **20** € | : 2 |
+  | : 2 | 25 % | **10** € | : 2 |
+
+- `04` AFB I · _Modellieren_ · Ein Roller kostet 60 €. / Es gibt 50 % Rabatt. / Berechne den neuen Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 60 €)_ Lösung: **30 €**. Typische Fehler: 10 (prozentsatz-als-prozentwert), 90 (sach-falsche-rechnung).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Eine Jacke kostet 80 €. / Es gibt 25 % Rabatt. / Noah sagt: „Der neue Preis ist 20 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ 20 € | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 80 €)_
+  - ☑ Falsch. / 20 € ist der Rabatt. / Der neue Preis ist 60 €.
+  - ☐ Falsch. / Der neue Preis ist 55 €.
+  - ☐ Stimmt.
+- `06` AFB I · _Modellieren_ · Eine Lampe kostet 120 €. / Es gibt 75 % Rabatt. / Berechne den Rabatt und den neuen Preis. / Rabatt: ▢ € / Neuer Preis: ▢ € _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ ? | 100 % ↔ 120 €)_ Lösung: r = **90**, n = **30**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Preis ist der Grundwert. Der Rabatt ist der Prozentwert. *Beispiel:* 25 % Rabatt auf 40 €: Ein Viertel von 40 € sind 10 €. *Lösungsschritt:* Rechne erst 5 % aus. Rechne dann auf 15 %.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Rucksack kostet 80 €. / Es gibt 15 % Rabatt. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 80 € |  |
+  | : **20** | 5 % | **4** € | : **20** |
+  | · **3** | 15 % | **12** € | · **3** |
+
+- `02` AFB I · _Modellieren_ · Ein Roller kostet 90 €. / Es gibt 20 % Rabatt. / Berechne den neuen Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 20 %: 0 % ↔ 0 | 20 % ↔ ? | 100 % ↔ 90 €)_ Lösung: **72 €**. Typische Fehler: 18 (sach-frage-verfehlt), 70 (prozentsatz-als-prozentwert), 108 (sach-falsche-rechnung).
+- `03` AFB II · _Modellieren_ · Eine Lampe kostet 150 €. / Es gibt 10 % Rabatt. / Berechne den Rabatt und den neuen Preis. / Rabatt: ▢ € / Neuer Preis: ▢ € Lösung: r = **15**, n = **135**
+- `04` AFB I · _Modellieren_ · Ein Rucksack kostet 150 €. / Es gibt 40 % Rabatt. / Berechne den Rabatt in Euro. Lösung: **60 €**. Typische Fehler: 40 (prozentsatz-als-prozentwert), 90 (sach-frage-verfehlt), 30 (dreisatz-zwischenwert).
+- `05` AFB II · _Modellieren_ · Ein Zelt kostet 90 €. / Der Preis ist auf 63 € reduziert. / Berechne den Rabatt in Prozent. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 30 %: 0 % ↔ 0 | ? ↔ · | 100 % ↔ 90 €)_ Lösung: **30 %**. Typische Fehler: 27 (prozentsatz-als-prozentwert), 70 (sach-frage-verfehlt), 42,857 (alter-grundwert).
+- `06` AFB III · _Modellieren_ · Der Ball kostet in Laden A 70 €. / Dort gibt es 40 % Rabatt. / Der Ball kostet in Laden B 50 €. / Dort gibt es 10 % Rabatt. / Entscheide, wo der neue Preis kleiner ist.
+  - ☐ Beide Preise sind gleich.
+  - ☐ In Laden B
+  - ☑ In Laden A
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Skonto ist ein Preisnachlass. Der Rechnungsbetrag ist der Grundwert. *Lösungsschritt:* Berechne das Skonto in Euro und ziehe es vom Rechnungsbetrag ab.
+
+- `01` AFB I · _Modellieren_ · Eine Rechnung lautet über 150 €. Bei Zahlung in 10 Tagen gibt es 3 % Skonto. / Berechne den Betrag mit Skonto. Lösung: **145,50 €**. Typische Fehler: 4,50 (sach-frage-verfehlt), 147 (prozentsatz-als-prozentwert), 154,50 (sach-falsche-rechnung).
+- `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Helm kostet ohne Mehrwertsteuer 50 €. Die Mehrwertsteuer beträgt 19 %. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den Preis mit Mehrwertsteuer. Lösung: **59,50 €**. Typische Fehler: 9,50 (sach-frage-verfehlt), 69 (prozentsatz-als-prozentwert), 40,50 (sach-falsche-rechnung).
+- `03` AFB II · _Modellieren_ · Ein Atlas kostet ohne Mehrwertsteuer 80 €. Die Mehrwertsteuer beträgt 7 %. / Berechne. / Mehrwertsteuer: ▢ € / Preis mit Mehrwertsteuer: ▢ € Lösung: m = **5,60**, b = **85,60**
+- `04` AFB I · _Modellieren_ · Eine Lampe kostet 65 €. Es gibt 12 % Rabatt. / Berechne den neuen Preis. Lösung: **57,20 €**. Typische Fehler: 7,80 (sach-frage-verfehlt), 53 (prozentsatz-als-prozentwert), 72,80 (sach-falsche-rechnung).
+- `05` AFB II · _Modellieren_ · Eine Lampe kostet 85 €. Der Preis ist auf 71,40 € reduziert. / Berechne den Rabatt in Prozent. Lösung: **16 %**. Typische Fehler: 13,6 (prozentsatz-als-prozentwert), 84 (sach-frage-verfehlt), 19,048 (alter-grundwert).
+- `06` AFB III · _Modellieren_ · Die Lampe kostet 80 €. Es gibt zwei Gutscheine: 14 € Rabatt oder 25 % Rabatt. / Entscheide, welcher Gutschein mehr spart.
+  - ☐ Beide Gutscheine sparen gleich viel.
+  - ☐ Der Gutschein über 14 €. 25 % wären nur 25 €.
+  - ☑ Der Gutschein über 25 %. Er spart 20 € und damit mehr.
+  - ☐ Der Gutschein über 14 €. 25 % wären nur 20 €.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nettopreis gehört zu 100 %. Der Bruttopreis gehört zu 119 %.
+
+- `01` AFB I · _Modellieren_ · Ein Roller kostet mit 19 % Mehrwertsteuer 119 €. / Berechne den Nettopreis. Lösung: **100 €**. Typische Fehler: 96,39 (alter-grundwert).
+- `02` AFB II · _Modellieren_ · Ein Ball kostet 400 €. Der Laden gibt 25 % Rabatt. Auf den neuen Preis gibt es noch 2 % Skonto. / Berechne den Endpreis. Lösung: **294 €**. Typische Fehler: 292 (prozentpunkte-prozent), 300 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Ein Rucksack kostet nach 40 % Rabatt noch 90 €. / Berechne den alten Preis. Lösung: **150 €**. Typische Fehler: 126 (alter-grundwert), 130 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Ein Roller kostet 400 €. Es gibt 30 % Rabatt und danach 2 % Skonto auf den neuen Preis. / Elif sagt: „Das ist dasselbe wie 32 % Rabatt.“ / Beurteile die Aussage.
+  - ☑ Falsch. Der Endpreis ist 274,40 €. Bei 32 % Rabatt wären es 272 €.
+  - ☐ Falsch. Der Endpreis ist 280 €.
+  - ☐ Stimmt. Der Endpreis ist 272 €.
+  - ☐ Stimmt. 30 % und 2 % sind zusammen 32 %.
+- `05` AFB II · _Modellieren_ · Der Nettopreis einer Werkbank ist 200 €. Dazu kommen 19 % Mehrwertsteuer. Auf den Bruttopreis gibt es 2 % Skonto. / Berechne. / Bruttopreis: ▢ € / Betrag mit Skonto: ▢ € Lösung: b = **238**, s = **233,24**
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Ein Laden wirbt: „Wir schenken Ihnen die Mehrwertsteuer: 19 % Rabatt auf den Bruttopreis.“ Ein Sofa hat den Nettopreis 300 € und den Bruttopreis 357 €. / Beurteile die Werbung.
+  - ☐ Stimmt. Mit dem Rabatt kostet das Sofa genau 300 €.
+  - ☑ Irreführend. 19 % Rabatt auf 357 € sind 67,83 €. Das ist mehr als die Mehrwertsteuer von 57 €.
+  - ☐ Stimmt. 19 % Rabatt sind immer 57 €.
+  - ☐ Falsch. Der Rabatt ist kleiner als die Mehrwertsteuer von 57 €.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -6455,6 +7827,11 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `je-weniger-antiproportional` | Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze). | Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte? | Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst. |
 | `annahme-unpassend` | Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang). | Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel? | Du wählst beim Schätzen jetzt eine passende Annahme. |
 | `modell-ungeprueft` | Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist. | Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du. | Du prüfst jetzt zuerst die Art der Zuordnung. |
+| `grundwert-prozentwert-vertauscht` | Vertauscht Grundwert und Prozentwert (teilt das Ganze durch den Teil oder nimmt den Teil als 100 %). | Frage zuerst: Was ist das Ganze? Das Ganze gehört zu 100 %, der Teil zum Prozentsatz. | Du fragst jetzt zuerst: Was ist das Ganze? |
+| `prozentsatz-als-prozentwert` | Liest den Prozentsatz als Prozentwert (20 % von 80 € sind angeblich 20 €). | Die Prozentzahl ist ein Anteil. Rechne aus, wie groß dieser Anteil vom Ganzen ist. | Du weißt jetzt: Die Prozentzahl ist ein Anteil und nicht der Teil selbst. |
+| `prozentpunkte-prozent` | Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr). | Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert. | Du hältst jetzt Prozent und Prozentpunkte auseinander. |
+| `alter-grundwert` | Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis). | Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes. | Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen. |
+| `prozent-dezimal-stelle` | Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %). | Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07. | Du weißt jetzt: 7 % sind 0,07 und nicht 0,7. |
 | `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
 | `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
 | `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
@@ -6471,14 +7848,6 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.7.1-L1 Ich kann Anteile in der Prozentschreibweise notieren. Baut auf: nur Grundschulstoff
-- 7.7.2-L1 Ich kann den Unterschied zwischen absolutem und relativem Vergleich erklären. Baut auf: nur Grundschulstoff
-- 7.7.X1-L1 Ich kann mithilfe eines Prozentbandes Anteile an Längenmaßen bestimmen. Baut auf: nur Grundschulstoff
-- 7.7.3-L1 Ich kann Aufgaben zum Prozentsatz mit der Formel oder dem Dreisatz lösen. Baut auf: nur Grundschulstoff
-- 7.7.4-L1 Ich kann Aufgaben zum Prozentwert mit der Formel oder dem Dreisatz lösen. Baut auf: nur Grundschulstoff
-- 7.7.5-L1 Ich kann Aufgaben zum Grundwert mit der Formel oder dem Dreisatz lösen. Baut auf: nur Grundschulstoff
-- 7.7.6-L1 Ich kann Balken-, Streifen- und Kreisdiagramme per Hand zur Veranschaulichung von Anteilen darstellen. Baut auf: nur Grundschulstoff
-- 7.7.X2-L1 Ich kann mein Wissen zur Prozentrechnung im Sachkontext Rabatt, Skonto und Mehrwertsteuer anwenden. Baut auf: nur Grundschulstoff
 - 7.8.1-L1 Ich kann Zufallsgeräte und Zufallsexperimente benennen. Baut auf: nur Grundschulstoff
 - 7.8.2-L1 Ich kann die Wahrscheinlichkeit eines Laplace-Experimentes berechnen. Baut auf: nur Grundschulstoff
 - 7.8.3-L1 Ich kann zwischen Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeiten berechnen. Baut auf: nur Grundschulstoff

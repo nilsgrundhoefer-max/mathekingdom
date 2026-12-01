@@ -1458,6 +1458,31 @@
    "hinweis": "Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du.",
    "kind": "Du prüfst jetzt zuerst die Art der Zuordnung."
   },
+  "grundwert-prozentwert-vertauscht": {
+   "beschreibung": "Vertauscht Grundwert und Prozentwert (teilt das Ganze durch den Teil oder nimmt den Teil als 100 %).",
+   "hinweis": "Frage zuerst: Was ist das Ganze? Das Ganze gehört zu 100 %, der Teil zum Prozentsatz.",
+   "kind": "Du fragst jetzt zuerst: Was ist das Ganze?"
+  },
+  "prozentsatz-als-prozentwert": {
+   "beschreibung": "Liest den Prozentsatz als Prozentwert (20 % von 80 € sind angeblich 20 €).",
+   "hinweis": "Die Prozentzahl ist ein Anteil. Rechne aus, wie groß dieser Anteil vom Ganzen ist.",
+   "kind": "Du weißt jetzt: Die Prozentzahl ist ein Anteil und nicht der Teil selbst."
+  },
+  "prozentpunkte-prozent": {
+   "beschreibung": "Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr).",
+   "hinweis": "Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert.",
+   "kind": "Du hältst jetzt Prozent und Prozentpunkte auseinander."
+  },
+  "alter-grundwert": {
+   "beschreibung": "Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis).",
+   "hinweis": "Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes.",
+   "kind": "Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen."
+  },
+  "prozent-dezimal-stelle": {
+   "beschreibung": "Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %).",
+   "hinweis": "Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07.",
+   "kind": "Du weißt jetzt: 7 % sind 0,07 und nicht 0,7."
+  },
   "seite-diagonale-verwechselt": {
    "beschreibung": "Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen).",
    "hinweis": "Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie.",

@@ -173,14 +173,34 @@ const roh = [
     }),
   ]],
   ['Prozente', [
-    uk(1, 'Prozente', ['Ich kann Anteile in der Prozentschreibweise notieren.']),
-    uk(2, 'Absoluter und relativer Vergleich', ['Ich kann den Unterschied zwischen absolutem und relativem Vergleich erklären.']),
-    ex('Prozentband', ['Ich kann mithilfe eines Prozentbandes Anteile an Längenmaßen bestimmen.']),
-    uk(3, 'Prozentsatz', ['Ich kann Aufgaben zum Prozentsatz mit der Formel oder dem Dreisatz lösen.']),
-    uk(4, 'Prozentwert', ['Ich kann Aufgaben zum Prozentwert mit der Formel oder dem Dreisatz lösen.']),
-    uk(5, 'Grundwert', ['Ich kann Aufgaben zum Grundwert mit der Formel oder dem Dreisatz lösen.']),
-    uk(6, 'Prozentdiagramme', ['Ich kann Balken-, Streifen- und Kreisdiagramme per Hand zur Veranschaulichung von Anteilen darstellen.']),
-    ex('Rabatt, Skonto und Mehrwertsteuer', ['Ich kann mein Wissen zur Prozentrechnung im Sachkontext Rabatt, Skonto und Mehrwertsteuer anwenden.']),
+    // Kapitel 7 (ADR 0065): je Meilenstein zwei Lernziele, je Abstecher eines, abgestimmt in der Fragerunde am 01.12.2026.
+    // Beide EXTRA-Einheiten sind Abstecher für alle vier Stufen. Der Grundwert ist Pflicht für alle. Die Kürzel meiden F, G, M und E.
+    uk(1, 'Prozente', {
+      P1: 'Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.',
+      P2: 'Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen.',
+    }),
+    uk(2, 'Absoluter und relativer Vergleich', {
+      V1: 'Ich kann unterscheiden, ob Anzahlen oder Anteile verglichen werden.',
+      V2: 'Ich kann Anteile mit verschiedenen Grundwerten in Prozent vergleichen.',
+    }),
+    ex('Prozentband', { B1: 'Ich kann am Prozentband Anteile an Längen ablesen und bestimmen.' }),
+    uk(3, 'Prozentsatz', {
+      S1: 'Ich kann den Prozentsatz berechnen.',
+      S2: 'Ich kann Sachaufgaben zum Prozentsatz lösen.',
+    }),
+    uk(4, 'Prozentwert', {
+      W1: 'Ich kann den Prozentwert berechnen.',
+      W2: 'Ich kann Sachaufgaben zum Prozentwert lösen.',
+    }),
+    uk(5, 'Grundwert', {
+      R1: 'Ich kann den Grundwert berechnen.',
+      R2: 'Ich kann entscheiden, ob Grundwert, Prozentwert oder Prozentsatz gesucht ist, und ihn berechnen.',
+    }),
+    uk(6, 'Prozentdiagramme', {
+      D1: 'Ich kann Anteile in Streifen- und Balkendiagrammen ablesen und im Streifendiagramm darstellen.',
+      D2: 'Ich kann Kreisdiagramme lesen, die Winkel berechnen und ein Kreisdiagramm zeichnen.',
+    }),
+    ex('Rabatt, Skonto und Mehrwertsteuer', { A1: 'Ich kann mit Rabatt, Skonto und Mehrwertsteuer rechnen.' }),
   ]],
   ['Wahrscheinlichkeit', [
     uk(1, 'Zufallsexperimente', ['Ich kann Zufallsgeräte und Zufallsexperimente benennen.']),
@@ -319,6 +339,31 @@ const merkzettel = {
   },
   '7.6.5': {
     heft: 'Zeichne die Achsen mit dem Lineal. Schreibe an jede Achse die Größe mit Einheit und teile sie gleichmäßig ein.',
+  },
+  // Kapitel 7 Prozente (ADR 0065).
+  '7.7.1': {
+    heft: 'Schreibe die drei Schreibweisen nebeneinander: Bruch, Dezimalzahl, Prozent.',
+  },
+  '7.7.2': {
+    heft: 'Schreibe zu jeder Gruppe erst die Anzahl und die Gesamtzahl auf. Rechne dann den Anteil in Prozent aus.',
+  },
+  '7.7.X1': {
+    heft: 'Zeichne das Prozentband 10 cm lang. Dann ist 1 cm genau 10 %.',
+  },
+  '7.7.3': {
+    heft: 'Schreibe auf, was das Ganze ist und was der Teil ist. Rechne dann Teil geteilt durch Ganzes.',
+  },
+  '7.7.4': {
+    heft: 'Schreibe die Dreisatztabelle mit 100 % in der ersten Zeile. Schreibe zum Schluss einen Antwortsatz.',
+  },
+  '7.7.5': {
+    heft: 'Schreibe den bekannten Prozentsatz in die erste Zeile der Dreisatztabelle und 100 % in die letzte.',
+  },
+  '7.7.6': {
+    heft: 'Zeichne den Kreis mit dem Zirkel. Trage die Winkel der Reihe nach mit dem Geodreieck an und schreibe eine Legende.',
+  },
+  '7.7.X2': {
+    heft: 'Schreibe den alten Preis, den Prozentsatz und den neuen Preis untereinander.',
   },
 };
 
@@ -689,6 +734,74 @@ Object.assign(wortspeicher, {
   ],
 });
 
+// Kapitel 7 (ADR 0065). Stufen laut Fragerunde: Auf F heißt es „das Ganze“, „der Teil“ und „Prozent“; Grundwert, Prozentwert und Prozentsatz
+// stehen ab G. Formel, Skonto und Mehrwertsteuer ab M, Prozentpunkte, Netto- und Bruttopreis nur auf E. Es heißt „Prozentband“, nicht „Prozentstreifen“.
+Object.assign(wortspeicher, {
+  '7.7.1': [
+    w('Prozent', 'F', 'Prozent heißt Hundertstel. 1 % ist ein Hundertstel vom Ganzen.'),
+    w('Anteil', 'F', 'Ein Teil vom Ganzen, geschrieben als Bruch, als Dezimalzahl oder in Prozent.'),
+    w('das Ganze', 'F', 'Alles zusammen. Das Ganze sind immer 100 %.'),
+    w('Hundertstel', 'F', 'Ein Teil, wenn das Ganze in 100 gleiche Teile geteilt ist.'),
+    w('Grundwert', 'G', 'Das Ganze. Der Grundwert gehört zu 100 %. Kurz: G.'),
+    w('Prozentwert', 'G', 'Der Teil vom Ganzen. Er hat dieselbe Einheit wie der Grundwert. Kurz: W.'),
+    w('Prozentsatz', 'G', 'Der Anteil in Prozent, zum Beispiel 25 %. Kurz: p %.'),
+    w('Tausendstel', 'M', 'Ein Teil, wenn das Ganze in 1000 gleiche Teile geteilt ist. 0,125 sind 125 Tausendstel.'),
+  ],
+  '7.7.2': [
+    w('Anzahl', 'F', 'Wie viele es sind.'),
+    w('Anteil', 'F', 'Ein Teil vom Ganzen, geschrieben als Bruch, als Dezimalzahl oder in Prozent.'),
+    w('absolut', 'G', 'Beim absoluten Vergleich vergleichst du die Anzahlen selbst.'),
+    w('relativ', 'G', 'Beim relativen Vergleich vergleichst du die Anteile. Das ist fair, wenn die Gruppen verschieden groß sind.'),
+    w('Trefferquote', 'M', 'Der Anteil der Treffer an allen Versuchen, meistens in Prozent.'),
+    w('Prozentpunkte', 'E', 'Der Unterschied zwischen zwei Prozentsätzen. Von 20 % auf 25 % sind es 5 Prozentpunkte.'),
+  ],
+  '7.7.X1': [
+    w('Prozentband', 'F', 'Ein Band mit zwei Reihen von Zahlen: oben die Prozente von 0 % bis 100 %, unten die Größe.'),
+    w('Teilstrich', 'F', 'Ein kleiner Strich am Prozentband. Oben und unten gehören die Werte am selben Strich zusammen.'),
+    w('Skala', 'G', 'Eine Reihe von Zahlen in gleichen Abständen. Das Prozentband hat zwei davon.'),
+    w('Verhältnis', 'M', 'Wie zwei Werte zueinander stehen. Am Prozentband ist das Verhältnis von Größe und Prozent an jedem Teilstrich gleich.'),
+  ],
+  '7.7.3': [
+    w('Anteil', 'F', 'Ein Teil vom Ganzen, geschrieben als Bruch, als Dezimalzahl oder in Prozent.'),
+    w('Prozentband', 'F', 'Ein Band mit zwei Reihen von Zahlen: oben die Prozente von 0 % bis 100 %, unten die Größe.'),
+    w('Prozentsatz', 'G', 'Der Anteil in Prozent, zum Beispiel 25 %. Kurz: p %.'),
+    w('Formel', 'M', 'Eine Rechenvorschrift mit Buchstaben, zum Beispiel W = G · p : 100.'),
+    w('Zunahme', 'M', 'Etwas wird mehr. Die Zunahme in Prozent bezieht sich auf den alten Wert.'),
+    w('Abnahme', 'M', 'Etwas wird weniger. Die Abnahme in Prozent bezieht sich auf den alten Wert.'),
+  ],
+  '7.7.4': [
+    w('Dreisatztabelle', 'F', 'Die drei Zeilen des Dreisatzes als Tabelle. Bei Prozenten steht in der ersten Zeile 100 %.'),
+    w('Rechenpfeil', 'F', 'Der Pfeil am Rand der Dreisatztabelle. Er sagt, womit geteilt oder malgenommen wird.'),
+    w('Prozentwert', 'G', 'Der Teil vom Ganzen. Er hat dieselbe Einheit wie der Grundwert. Kurz: W.'),
+    w('Zwischenschritt', 'G', 'Die mittlere Zeile im Dreisatz, meistens der Wert für 1 % oder für 10 %.'),
+    w('Formel', 'M', 'Eine Rechenvorschrift mit Buchstaben, zum Beispiel W = G · p : 100.'),
+  ],
+  '7.7.5': [
+    w('das Ganze', 'F', 'Alles zusammen. Das Ganze sind immer 100 %.'),
+    w('Grundwert', 'G', 'Das Ganze. Der Grundwert gehört zu 100 %. Kurz: G.'),
+    w('Zwischenschritt', 'G', 'Die mittlere Zeile im Dreisatz, meistens der Wert für 1 % oder für 10 %.'),
+    w('Probe', 'M', 'Rechne zurück: Der Prozentsatz vom Grundwert muss wieder den Prozentwert ergeben.'),
+  ],
+  '7.7.6': [
+    w('Kreisdiagramm', 'F', 'Ein Kreis steht für das Ganze. Jeder Anteil ist ein farbiges Stück des Kreises.'),
+    w('Streifendiagramm', 'F', 'Ein Streifen steht für das Ganze. Jeder Anteil ist ein farbiges Stück des Streifens.'),
+    w('Balkendiagramm', 'F', 'Jeder Balken zeigt einen Wert. Je länger der Balken, desto größer der Wert.'),
+    w('Legende', 'F', 'Die Liste neben dem Diagramm. Sie sagt, welche Farbe wofür steht.'),
+    w('Winkel', 'F', 'Wie weit ein Stück des Kreises geöffnet ist. Der ganze Kreis hat 360°.'),
+    w('Ausschnitt', 'G', 'Ein Stück des Kreisdiagramms, wie ein Stück Kuchen.'),
+    w('Mittelpunktswinkel', 'M', 'Der Winkel eines Ausschnitts am Mittelpunkt des Kreises.'),
+  ],
+  '7.7.X2': [
+    w('Rabatt', 'F', 'Ein Preisnachlass: Die Ware wird um einen Anteil billiger.'),
+    w('Preisnachlass', 'F', 'Der Betrag, um den eine Ware billiger wird.'),
+    w('reduziert', 'G', 'Der Preis wurde gesenkt.'),
+    w('Skonto', 'M', 'Ein kleiner Preisnachlass für alle, die eine Rechnung schnell bezahlen.'),
+    w('Mehrwertsteuer', 'M', 'Eine Steuer, die zum Preis dazukommt. Meistens sind es 19 %, bei Lebensmitteln und Büchern 7 %.'),
+    w('Nettopreis', 'E', 'Der Preis ohne Mehrwertsteuer.'),
+    w('Bruttopreis', 'E', 'Der Preis mit Mehrwertsteuer. Das ist der Preis an der Kasse.'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -770,6 +883,20 @@ const voraussetzungen = {
   '7.6.4-U2': ['7.6.4-U1', '7.6.2-R2'],
   '7.6.5-D1': ['7.6.1-P2', '7.6.3-A2', '6.7.1-D2'],
   '7.6.5-D2': ['7.6.5-D1', '7.6.4-U2'],
+  '7.7.1-P1': ['6.4.7-P1', '6.4.7-P2', '6.4.5-U1'],
+  '7.7.1-P2': ['7.7.1-P1', '6.1.5-T1'],
+  '7.7.2-V1': ['7.7.1-P1', '6.8.4-H1'],
+  '7.7.2-V2': ['7.7.2-V1', '6.8.4-H2'],
+  '7.7.X1-B1': ['7.7.1-P2', '6.8.5-L2'],
+  '7.7.3-S1': ['7.7.1-P2', '6.4.7-P2', '6.5.4-D1'],
+  '7.7.3-S2': ['7.7.3-S1', '7.7.2-V2'],
+  '7.7.4-W1': ['7.7.1-P2', '7.6.2-R1', '6.1.5-T1'],
+  '7.7.4-W2': ['7.7.4-W1', '7.6.2-R2'],
+  '7.7.5-R1': ['7.7.4-W1', '6.1.5-T2'],
+  '7.7.5-R2': ['7.7.5-R1', '7.7.3-S1'],
+  '7.7.6-D1': ['7.7.1-P1', '6.8.5-L2'],
+  '7.7.6-D2': ['7.7.6-D1', '6.8.5-L1'],
+  '7.7.X2-A1': ['7.7.4-W2', '7.7.5-R1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -848,6 +975,20 @@ const grundlagen = {
   '7.6.4-U2': 'Entscheiden, ob zum Doppelten das Doppelte oder die Hälfte gehört',
   '7.6.5-D1': 'Einen Wert aus einer Wertetabelle oder an einem Punkt im Schaubild ablesen',
   '7.6.5-D2': 'Mit „Zum Doppelten gehört …“ die Art einer Zuordnung an einer Tabelle wählen',
+  '7.7.1-P1': 'Am Hunderterfeld und am Prozentband die Anteile 10 %, 25 %, 50 %, 75 % und 100 % als Bruch und in Prozent angeben',
+  '7.7.1-P2': 'In einem Satz das Ganze, den Teil und die Prozente finden',
+  '7.7.2-V1': 'Bei gleich großen Gruppen die Anzahlen und die Anteile vergleichen',
+  '7.7.2-V2': 'Anteile von 10, 20, 50 und 100 in Prozent angeben und vergleichen',
+  '7.7.X1-B1': 'Am Prozentband mit Schritten von 25 % den Wert unter einem Teilstrich ablesen',
+  '7.7.3-S1': 'Am Prozentband ablesen, wie viel Prozent ein Teil vom Ganzen ist',
+  '7.7.3-S2': 'In einer Alltagssituation am Prozentband den Anteil in Prozent ablesen',
+  '7.7.4-W1': '10 %, 25 %, 50 % und 75 % von einer glatten Zahl bestimmen, mit Prozentband oder Dreisatztabelle',
+  '7.7.4-W2': 'In einer Alltagssituation den Teil zu 10 %, 25 %, 50 % oder 75 % bestimmen',
+  '7.7.5-R1': 'Mit Prozentband oder Dreisatztabelle vom Teil auf das Ganze schließen',
+  '7.7.5-R2': 'Entscheiden, ob das Ganze, der Teil oder die Prozente gesucht sind',
+  '7.7.6-D1': 'Im Streifendiagramm mit vollen Zentimetern Anteile in Prozent ablesen',
+  '7.7.6-D2': 'Im Kreisdiagramm die Hälfte und das Viertel erkennen und in Prozent angeben',
+  '7.7.X2-A1': 'Den Rabatt und den neuen Preis bei 10 %, 25 % und 50 % bestimmen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -931,6 +1072,20 @@ const bp = {
   '7.6.4-U2': '3.2.4 (5), 2.1 (2)',
   '7.6.5-D1': '3.2.4 (1), (2), (4)',
   '7.6.5-D2': '3.2.4 (5), 2.1 (2), (8), 2.3 (12)',
+  '7.7.1-P1': '3.1.1 (11) aus Kl. 5/6, auf G in einfachen Fällen',
+  '7.7.1-P2': '3.2.1 (4)',
+  '7.7.2-V1': '3.2.1 (4), 2.6 (1)',
+  '7.7.2-V2': '3.2.1 (4), 3.1.5 (3) aus Kl. 5/6',
+  '7.7.X1-B1': '3.2.1 (4) (EXTRA im Buch)',
+  '7.7.3-S1': '3.2.1 (4)',
+  '7.7.3-S2': '3.2.1 (4), 2.3 (7)',
+  '7.7.4-W1': '3.2.1 (4)',
+  '7.7.4-W2': '3.2.1 (4), 2.3 (7)',
+  '7.7.5-R1': '3.2.1 (4), auf G mit Hilfe',
+  '7.7.5-R2': '3.2.1 (4), 2.1 (2)',
+  '7.7.6-D1': '3.2.1 (4), 3.2.5 (3), (4)',
+  '7.7.6-D2': '3.2.5 (3), (4), Zeichnen ab M',
+  '7.7.X2-A1': '3.2.1 (4), 3.2.5 (8), 2.3 (12) (EXTRA im Buch)',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".

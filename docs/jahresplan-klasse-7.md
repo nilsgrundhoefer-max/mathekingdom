@@ -97,16 +97,18 @@ Gebaut in Version 0.76 (ADR 0064): 11 Lernziele, zusammen 264 Aufgaben, 6 je Niv
 
 ## Kapitel 7: Prozente
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 7.1 | Prozente |  | Ich kann Anteile in der Prozentschreibweise notieren. |
-| 7.2 | Absoluter und relativer Vergleich |  | Ich kann den Unterschied zwischen absolutem und relativem Vergleich erklären. |
-| 7.X1 | Prozentband | EXTRA | Ich kann mithilfe eines Prozentbandes Anteile an Längenmaßen bestimmen. |
-| 7.3 | Prozentsatz |  | Ich kann Aufgaben zum Prozentsatz mit der Formel oder dem Dreisatz lösen. |
-| 7.4 | Prozentwert |  | Ich kann Aufgaben zum Prozentwert mit der Formel oder dem Dreisatz lösen. |
-| 7.5 | Grundwert |  | Ich kann Aufgaben zum Grundwert mit der Formel oder dem Dreisatz lösen. |
-| 7.6 | Prozentdiagramme |  | Ich kann Balken-, Streifen- und Kreisdiagramme per Hand zur Veranschaulichung von Anteilen darstellen. |
-| 7.X2 | Rabatt, Skonto und Mehrwertsteuer | EXTRA | Ich kann mein Wissen zur Prozentrechnung im Sachkontext Rabatt, Skonto und Mehrwertsteuer anwenden. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 7.1 | Prozente |  | Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.<br>Ich kann in einer Situation das Ganze, den Teil und den Anteil in Prozent erkennen. | 3.1.1 (11) aus Kl. 5/6, 3.2.1 (4) |
+| 7.2 | Absoluter und relativer Vergleich |  | Ich kann unterscheiden, ob Anzahlen oder Anteile verglichen werden.<br>Ich kann Anteile mit verschiedenen Grundwerten in Prozent vergleichen. | 3.2.1 (4), 2.6 (1), 3.1.5 (3) aus Kl. 5/6 |
+| 7.X1 | Prozentband | EXTRA | Ich kann am Prozentband Anteile an Längen ablesen und bestimmen. | 3.2.1 (4) |
+| 7.3 | Prozentsatz |  | Ich kann den Prozentsatz berechnen.<br>Ich kann Sachaufgaben zum Prozentsatz lösen. | 3.2.1 (4), 2.3 (7) |
+| 7.4 | Prozentwert |  | Ich kann den Prozentwert berechnen.<br>Ich kann Sachaufgaben zum Prozentwert lösen. | 3.2.1 (4), 2.3 (7) |
+| 7.5 | Grundwert |  | Ich kann den Grundwert berechnen.<br>Ich kann entscheiden, ob Grundwert, Prozentwert oder Prozentsatz gesucht ist, und ihn berechnen. | 3.2.1 (4), 2.1 (2), auf G mit Hilfe |
+| 7.6 | Prozentdiagramme |  | Ich kann Anteile in Streifen- und Balkendiagrammen ablesen und im Streifendiagramm darstellen.<br>Ich kann Kreisdiagramme lesen, die Winkel berechnen und ein Kreisdiagramm zeichnen. | 3.2.1 (4), 3.2.5 (3), (4), Zeichnen ab M |
+| 7.X2 | Rabatt, Skonto und Mehrwertsteuer | EXTRA | Ich kann mit Rabatt, Skonto und Mehrwertsteuer rechnen. | 3.2.1 (4), 3.2.5 (8), 2.3 (12) |
+
+Gebaut in Version 0.77 (ADR 0065): 14 Lernziele, zusammen 336 Aufgaben, 6 je Niveau und Lernziel. Grundwert, Prozentwert und Prozentsatz heißen ab G so, auf F „das Ganze“, „der Teil“ und „die Prozente“. Alle drei Grundaufgaben sind Pflicht für alle Stufen: F rechnet am Prozentband oder in der Dreisatztabelle mit vorgegebenen Rechenpfeilen, G in etwa der Hälfte der Aufgaben mit Gerüst, M und E wählen den Weg selbst (Dreisatz, Formel oder Dezimalzahl). Prozentsätze: F 10, 25, 50, 75 und 100 %, G dazu 1 bis 5 % und Vielfache von 5, M beliebige ganze, E auch gerundet. Über 100 % und Veränderungen ab M; zwei Änderungen nacheinander, Prozentpunkte und Werbeaussagen nur E. Das Prozentband ist neu als Bild und als Eingabe, sonst kein neues Format. Die Diagramme kommen aus Klasse 6 Kapitel 8. Keine Zinsen. 16 Heftaufgaben mit Kontrollwert.
 
 ## Kapitel 8: Wahrscheinlichkeit
 

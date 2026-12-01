@@ -8,6 +8,29 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.77 vom 01.12.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Prozente“ mit 336 Aufgaben. Du rechnest mit dem Ganzen, dem Teil und den Prozenten.
+- Neu ist das Prozentband: Oben stehen die Prozente, unten steht die Größe. Werte am selben Teilstrich gehören zusammen.
+- Du berechnest den Prozentsatz, den Prozentwert und den Grundwert. Am Anfang hilft dir das Prozentband oder die Dreisatztabelle.
+- Du vergleichst Anzahlen und Anteile: Mehr Kinder heißt nicht immer ein größerer Anteil.
+- Du liest Streifen-, Balken- und Kreisdiagramme mit Prozenten und färbst einen Streifen passend.
+- Im Abstecher rechnest du mit Rabatt, ab Gold auch mit Skonto und Mehrwertsteuer.
+- Bei Heftaufgaben schreibst du deinen Rechenweg ins Heft oder zeichnest ein Diagramm und tippst einen Kontrollwert.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 7 „Prozente“ (ADR 0065): 7.1 Prozente, 7.2 Absoluter und relativer Vergleich, Abstecher Prozentband, 7.3 Prozentsatz, 7.4 Prozentwert, 7.5 Grundwert, 7.6 Prozentdiagramme, Abstecher Rabatt, Skonto und Mehrwertsteuer. Jeder Meilenstein hat 2 Lernziele, jeder Abstecher 1, je Lernziel 24 Aufgaben, 6 je Niveau.
+- Fachwörter: Grundwert, Prozentwert und Prozentsatz stehen ab G. Auf F heißt es „das Ganze“, „der Teil“ und „die Prozente“. Prozentpunkte nur auf E.
+- Alle drei Grundaufgaben sind Pflicht für alle Stufen, auch der Grundwert. F: jede Aufgabe mit Prozentband oder Dreisatztabelle mit vorgegebenen Rechenpfeilen. G: etwa die Hälfte mit Gerüst, Rechenpfeile selbst. M und E wählen den Weg selbst (Dreisatz, Formel oder Dezimalzahl).
+- Staffelung der Prozentsätze: F 10, 25, 50, 75 und 100 %, G dazu 1 bis 5 % und Vielfache von 5, M beliebige ganze Prozentsätze, E auch gerundete Ergebnisse. Gerechnet wird ohne Taschenrechner, ab M mit bequemen Grundwerten.
+- Über 100 % und prozentuale Veränderung ab M. Zwei Änderungen nacheinander, Prozentpunkte, Werbeaussagen und der Weg vom Bruttopreis zum Nettopreis nur auf E. Keine Zinsen.
+- Das Prozentband ist neu als Bild und als Eingabe. Sonst kommt das Kapitel ohne neues Antwortformat aus; Streifen-, Balken- und Kreisdiagramm stammen aus Klasse 6 Kapitel 8.
+- 16 Heftaufgaben mit Heftband und Kontrollwert: Rechenweg bei Sachaufgaben ab G, Streifendiagramm ab G, Kreisdiagramm zeichnen ab M.
+- Neue Fehlvorstellungen in der Auswertung: Grundwert und Prozentwert vertauscht, Prozentsatz als Prozentwert gelesen, Prozent und Prozentpunkte verwechselt, Prozente auf den falschen Wert bezogen, Komma beim Umwandeln zwischen Prozent und Dezimalzahl falsch gesetzt.
+
 ## 0.76 vom 30.11.2026
 
 ### Schüler

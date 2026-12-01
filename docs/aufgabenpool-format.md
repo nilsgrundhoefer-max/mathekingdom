@@ -348,3 +348,17 @@ Kein neues Feld und kein neues Format. Das Kapitel nutzt Schaubild (`bild.art: "
 Nachweise wie in 6.7 (tools/pruefe-zuordnungen.mjs): `tabelle` (Regel `prop`, `anti` oder `bild`), `dreisatz` (Regel `prop` oder `anti`, auch je Lücke mit `luecke`), `einordnung`, `ablesen`, `punkte`, `tabellenwert`, `bildart`, `karte`, `kartenpaare`, `tabwahl`, `wert`, `urteil` und `frei`. Bei der antiproportionalen Dreisatztabelle tragen die Rechenpfeile links und rechts verschiedene Zeichen (Gegenrechnung).
 
 Regeln, die die Prüfung in 7.6 erzwingt: „antiproportional“ auf allen Stufen, „Produkt“ ab G, „Quotient“, „quotientengleich“ und „produktgleich“ ab M. Gerundet wird nur im Abstecher 7.6.X1. Heftaufgaben gibt es ab G. Bildkarten mit Schaubild haben höchstens 8 Kästchen je Achse. Die Regeln aus 6.7 für Schaubilder (Achsenname mit Einheit, Einteilung, Operator am Satzanfang, einfache Sätze auf F und G) gelten weiter.
+
+## Klasse 7, Kapitel 7 „Prozente“ (ADR 0065)
+
+Kein neues Antwortformat, aber ein neues Bild und eine neue Tabellenart: das Prozentband.
+
+Als Bild: `bild: { "art": "prozentband", "name": "Preis", "bis": 100, "gefuellt": 25, "marken": [{ "p": 0, "o": "0 %", "u": "0" }, { "p": 25, "o": "25 %", "u": { "luecke": "a", "einheit": "€" } }, { "p": 100, "o": "100 %", "u": "80 €" }] }`. `p` ist die Stelle des Teilstrichs in Prozent, `o` steht oben (Prozent), `u` unten (die Größe `name`). Ein Wert ist ein Text, `null` (nur der Teilstrich) oder eine Lücke; im Bild erscheint eine Lücke als rotes Fragezeichen. `bis` ist das rechte Ende (über 100 erst ab M, der Teil über 100 % ist schraffiert), `gefuellt` färbt das Band bis zu diesem Prozentsatz. Heißt die Skala wie die Einheit („Mitglieder“), zeigt das Band an den Marken nur die Zahl.
+
+Als Eingabe: `format: "tabelle"` mit `tabelle: { "art": "prozentband", … }` und denselben Feldern. Jede Lücke steht wie bei der Dreisatztabelle unter `luecken` und wird als Zahlfeld am Teilstrich gezeigt.
+
+Sonst nutzt das Kapitel die Dreisatztabelle aus 6.7 (`tabelle.art: "dreisatz"`; ist der Prozentsatz gesucht, steht „Prozent“ rechts), das Hunderterfeld (`bild.art: "bruch"`, `form: "hundert"`), Streifendiagramm, liegende Säulen als Balkendiagramm (`bild.art: "saeulen"`, `liegend: true`), Kreisdiagramm und `format: "streifenfaerben"` aus 6.8.
+
+Nachweise in 7.7 (tools/pruefe-prozent.mjs): Gleichungen als Text (`"80 : 100 · 25 = 20"`), `tabelle` (Dreisatztabelle), `band` (jede Lücke am Prozentband), `umwandeln` (Bruch, Dezimalzahl, Prozent), `paare`, `ordnung`, `feld` (gefärbte Felder im Hunderterfeld), `rolle` (welche Angabe Ganzes, Teil oder Prozentsatz ist), `max` (die angekreuzte Antwort gehört zum größten Wert), `lesen` (Anteil oder Winkel aus dem Diagramm), `faerben`, `runden` (gerundetes Ergebnis, nur E), `wert`, `urteil` und `frei`.
+
+Regeln, die die Prüfung in 7.7 erzwingt: „Grundwert“, „Prozentwert“ und „Prozentsatz“ erst ab G, „Prozentpunkte“ nur auf E, nie „Prozentstreifen“. Auf F hat jede Aufgabe ein Bild oder ein Gerüst, auf G mindestens drei je Lernziel. Am Prozentband stehen die Marken von links nach rechts, 0 % und 100 % sind dabei, und die Beschriftungen einer Reihe haben nebeneinander Platz. Operator am Satzanfang und einfache Sätze auf F und G gelten weiter.

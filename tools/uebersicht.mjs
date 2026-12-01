@@ -76,6 +76,8 @@ const bild = (b) => {
     gitter: () => gitterText(b),
     wertetabellen: () => `${b.tabellen.length > 1 ? `${b.tabellen.length} Wertetabellen` : 'Wertetabelle'}: ${wtabText(b)}`,
     dreisatz: () => `Dreisatztabelle ${dsText(b)}`,
+    // Klasse 7, Kapitel 7 (ADR 0065): Prozentband mit zwei Skalen.
+    prozentband: () => `Prozentband bis ${b.bis ?? 100} % (unten: ${b.name})${b.gefuellt != null ? `, gefärbt bis ${b.gefuellt} %` : ''}: ${b.marken.map((x) => `${x.o == null ? '·' : typeof x.o === 'object' ? '?' : x.o} ↔ ${x.u == null ? '·' : typeof x.u === 'object' ? '?' : x.u}`).join(' | ')}`,
     lineal: () => `Lineal, ${b.lang / 10} cm lang; die Strecke ${(b.namen ?? ['A', 'B']).join('')} beginnt bei ${b.von} mm und endet bei ${b.bis} mm`,
     // Kapitel 6 (ADR 0033)
     geld: () => `Geld: ${b.stuecke.map((x) => (x >= 100 ? `${x / 100} €` : `${x} ct`)).join(', ')}`,
@@ -152,6 +154,8 @@ const loesung = (a) => {
     if (t.art === 'werte') return ` _(Wertetabelle; fett = Eingabefeld)_\n\n  | ${t.zeilen[0].map((c, i) => (i ? zelle(c) : `**${c}**`)).join(' | ')} |\n  |${t.zeilen[0].map(() => '---').join('|')}|\n${t.zeilen.slice(1).map((z) => `  | ${z.map((c, i) => (i ? zelle(c) : `**${c}**`)).join(' | ')} |`).join('\n')}\n`;
     if (t.art === 'dreisatz') { const pf = (p) => (typeof p === 'object' ? `${p.zeichen} **${a.luecken[p.luecke].loesung}**` : p ?? ''), ze = (c) => (typeof c === 'object' ? `${zelle(c)}${c.einheit ? ` ${c.einheit}` : ''}` : c);
       return ` _(Dreisatztabelle; fett = Eingabefeld${t.pfeile?.some((p) => typeof p.links === 'object') ? ', auch in den Rechenpfeilen' : t.pfeile?.length ? ', Rechenpfeile vorgegeben' : ', ohne Rechenpfeile'})_\n\n  | Rechenpfeil | ${t.kopf.join(' | ')} | Rechenpfeil |\n  |---|---|---|---|\n${t.zeilen.map((z, i) => `  | ${i ? pf(t.pfeile?.[i - 1]?.links) : ''} | ${z.map(ze).join(' | ')} | ${i ? pf(t.pfeile?.[i - 1]?.rechts) : ''} |`).join('\n')}\n`; }
+    if (t.art === 'prozentband') { const ze = (c) => (c == null ? '·' : typeof c === 'object' ? `**${a.luecken[c.luecke].loesung}** ${c.einheit}` : c);
+      return ` _(Prozentband bis ${t.bis ?? 100} %${t.gefuellt != null ? `, gefärbt bis ${t.gefuellt} %` : ''}; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_\n\n  | Prozent | ${t.marken.map((x) => ze(x.o)).join(' | ')} |\n  |---|${t.marken.map(() => '---').join('|')}|\n  | ${t.name} | ${t.marken.map((x) => ze(x.u)).join(' | ')} |\n`; }
     if (t.art === 'mauer') return `_(${t.rechenart === '·' ? 'Mal-Mauer' : 'Zahlenmauer'}, von oben nach unten; fett = Eingabefeld)_ ${t.zeilen.map((r) => r.map(zelle).join(' · ')).join(' / ')}`;
     if (t.art === 'malkreuz') return `_(Malkreuz; fett = Eingabefeld)_\n\n  | ${t.kopf.join(' | ')} |\n  |${t.kopf.map(() => '---').join('|')}|\n${t.zeilen.map((z) => `  | ${z.map(zelle).join(' | ')} |`).join('\n')}\n\n  ${t.rechnung.faktoren.join(' · ')} = **${a.luecken[t.rechnung.summe].loesung}**\n`;
     if (t.art === 'raster' && t.rechnung?.zeichen === '·') return ` _(Rechenraster wie im Heft, hier mit Lösung)_\n\n\`\`\`\n${t.zeilen.map((z) => z.map((c) => (typeof c === 'object' ? a.luecken[c.luecke].loesung : c || ' ')).join(' ')).join('\n')}\n\`\`\`\n${t.ablesen ? `\n  Komma setzen: ${t.ablesen.text} **${a.luecken[t.ablesen.luecke].loesung}**\n` : ''}`;
