@@ -1483,6 +1483,36 @@
    "hinweis": "Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07.",
    "kind": "Du weißt jetzt: 7 % sind 0,07 und nicht 0,7."
   },
+  "spielerfehlschluss": {
+   "beschreibung": "Glaubt, dass nach vielen Nicht-Treffern ein Treffer wahrscheinlicher wird (nach fünfmal keine 6 komme jetzt bestimmt eine 6).",
+   "hinweis": "Der Würfel merkt sich frühere Würfe nicht. Die Wahrscheinlichkeit ist bei jedem Wurf wieder gleich.",
+   "kind": "Du weißt jetzt: Der Würfel merkt sich nichts. Jeder Wurf fängt neu an."
+  },
+  "reihenfolge-ein-ergebnis": {
+   "beschreibung": "Zählt bei zwei Würfeln oder zwei Münzen (1|6) und (6|1) als ein Ergebnis.",
+   "hinweis": "Stell dir einen roten und einen blauen Würfel vor: Rot 1 und Blau 6 ist ein anderes Ergebnis als Rot 6 und Blau 1.",
+   "kind": "Du zählst jetzt (1|6) und (6|1) als zwei verschiedene Ergebnisse."
+  },
+  "haeufigkeit-gleich-wahrscheinlichkeit": {
+   "beschreibung": "Setzt die relative Häufigkeit einer Versuchsreihe mit der Wahrscheinlichkeit gleich (7 von 10 Würfen Kopf, also 70 %).",
+   "hinweis": "Die relative Häufigkeit ist nur ein Schätzwert. Er wird erst bei sehr vielen Versuchen verlässlich.",
+   "kind": "Du weißt jetzt: Eine Versuchsreihe liefert nur einen Schätzwert für die Wahrscheinlichkeit."
+  },
+  "guenstig-durch-unguenstig": {
+   "beschreibung": "Teilt die günstigen durch die ungünstigen statt durch alle möglichen Ergebnisse (2 von 6 als 2⁄4).",
+   "hinweis": "In den Nenner gehören alle möglichen Ergebnisse, auch die günstigen.",
+   "kind": "Du teilst jetzt die günstigen Ergebnisse durch alle möglichen Ergebnisse."
+  },
+  "farben-statt-kugeln": {
+   "beschreibung": "Zählt die Farben statt der Kugeln (bei 3 Farben habe jede die Wahrscheinlichkeit 1⁄3).",
+   "hinweis": "Jede Kugel ist ein mögliches Ergebnis. Zähle alle Kugeln und die Kugeln der gesuchten Farbe.",
+   "kind": "Du zählst jetzt die Kugeln und nicht die Farben."
+  },
+  "felder-statt-groesse": {
+   "beschreibung": "Zählt am Glücksrad die Felder, obwohl sie verschieden groß sind.",
+   "hinweis": "Ein großes Feld wird öfter getroffen als ein kleines. Vergleiche die Winkel der Felder mit 360°.",
+   "kind": "Du achtest jetzt am Glücksrad auf die Größe der Felder."
+  },
   "seite-diagonale-verwechselt": {
    "beschreibung": "Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen).",
    "hinweis": "Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie.",

@@ -14,9 +14,9 @@ const RICHTIG = { richtig: true, fehlvorstellung: null };
 const aufgabe = (id) => pool.aufgaben.find((a) => a.id === id);
 const eins = pool.kapitel[0];
 
-test('Der Jahresplan hat 8 Kapitel wie das Buch, gebaut sind Kapitel 1 bis 7', () => {
+test('Der Jahresplan hat 8 Kapitel wie das Buch, gebaut sind Kapitel 1 bis 8', () => {
   assert.deepEqual(pool.kapitel.map((k) => k.titel), ['Rationale Zahlen', 'Dreiecke', 'Rechnen mit Termen', 'Gleichungen', 'Vierecke', 'Proportional und antiproportional', 'Prozente', 'Wahrscheinlichkeit']);
-  assert.ok(pool.aufgaben.every((a) => /^7\.[1234567]\./.test(a.id)));
+  assert.ok(pool.aufgaben.every((a) => /^7\.[12345678]\./.test(a.id)));
 });
 
 test('Kapitel 1 hat 8 Meilensteine mit je 2 Lernzielen und 4 Abstecher mit je 1 Lernziel, je Lernziel 24 Aufgaben', () => {

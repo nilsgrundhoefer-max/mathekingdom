@@ -404,6 +404,30 @@ _Avoid_: Prozent (für den Unterschied zweier Prozentsätze)
 Sachbegriffe der Prozentrechnung im Abstecher von Klasse 7 Kapitel 7. Rabatt ist ein Preisnachlass in Prozent vom alten Preis (für alle Stufen). Skonto ist ein Nachlass für schnelles Bezahlen, die Mehrwertsteuer (19 % oder 7 %) kommt auf den Nettopreis und ergibt den Bruttopreis (beide ab M). Vom Bruttopreis zurück zum Nettopreis rechnet nur E. Zinsen gehören nicht in dieses Kapitel.
 _Avoid_: Nachlass (allein), Umsatzsteuer, Preisreduktion
 
+**Zufallsexperiment, Zufallsgerät**:
+Ein Versuch, dessen Ausgang vorher nicht feststeht: Würfeln, eine Münze werfen, ein Glücksrad drehen, eine Kugel blind ziehen. Das Zufallsgerät ist das Ding dazu (Würfel, Münze, Glücksrad, Beutel mit Kugeln, Lostrommel). Am Bildschirm wird nicht gewürfelt: Eine **Versuchsreihe** ist immer als Tabelle vorgegeben. Beide Wörter stehen ab F.
+_Avoid_: Zufallsversuch, Zufallsvorgang, Simulation, Urne (im Text heißt das Gefäß Beutel, Schale, Kiste oder Truhe)
+
+**Ergebnis (Zufallsexperiment)**:
+Das, was bei einem Zufallsexperiment herauskommt: beim Würfeln 1, 2, 3, 4, 5 oder 6. In Klasse 7 Kapitel 8 meint „Ergebnis“ in den Aufgaben nur das; was das Kind eintippt, heißt dort „Antwort“. Überall sonst bleibt „Ergebnis“ das, was bei einer Rechnung herauskommt (so auch im Heftband). Das Wort steht ab F.
+_Avoid_: Ausgang, Ausfall, Elementarereignis
+
+**Ereignis (Zufallsexperiment)**:
+Mehrere Ergebnisse unter einer Beschreibung: „gerade Zahl“ ist beim Würfeln das Ereignis mit den Ergebnissen 2, 4 und 6. Das Wort steht ab G; auf F heißt es „Beschreibung“ oder „gewinnt bei …“. Das **Gegenereignis** (alle anderen Ergebnisse) und die Schreibweise P(…) stehen ab M, die Mengenschreibweise {2; 4; 6} nur auf E. Nicht zu verwechseln mit den technischen Ereignissen im Logbuch.
+_Avoid_: Ergebnismenge, Ergebnisraum, Komplement
+
+**Wahrscheinlichkeit, Laplace-Experiment**:
+Die Wahrscheinlichkeit ist eine Zahl von 0 (unmöglich) bis 1 (sicher). Bei einem Laplace-Experiment sind alle Ergebnisse gleich wahrscheinlich; dann gilt Anzahl der günstigen durch Anzahl der möglichen Ergebnisse. Auf F und G steht sie als vollständig gekürzter Bruch, ab M auch als Dezimalzahl und in Prozent, gerundet nur auf E. „Laplace-Experiment“ steht ab G. Die relative Häufigkeit einer langen Versuchsreihe ist nur ein Schätzwert für die Wahrscheinlichkeit.
+_Avoid_: Chance (als Fachwort ab G; auf F ist „Chance“ das Alltagswort), Erwartungswert, Baumdiagramm, Pfadregel (kommen in Klasse 7 nicht vor)
+
+**Glücksrad**:
+Ein Zufallsgerät als Bild: ein Kreis mit Feldern und einem Zeiger oben. Jedes Feld trägt eine Zahl oder eine Farbe mit ihrem Anfangsbuchstaben. Ohne Angabe sind alle Felder gleich groß; mit verschieden großen Feldern wird erst ab M gerechnet (Winkel durch 360°), F und G erkennen nur, welche Farbe mehr Platz hat.
+_Avoid_: Drehscheibe, Zufallsrad, Kreisel
+
+**Faires Spiel**:
+Ein Spiel, bei dem alle Spieler die gleiche Wahrscheinlichkeit für den Sieg haben. Geprüft wird durch Zählen der günstigen Ergebnisse je Spieler. Das Wort steht ab F.
+_Avoid_: gerechtes Spiel, ausgeglichenes Spiel
+
 **Planfigur**:
 Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.
 _Avoid_: Skizze, Entwurf

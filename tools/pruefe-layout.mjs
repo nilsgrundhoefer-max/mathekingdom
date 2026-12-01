@@ -19,6 +19,8 @@
 // Klasse 7 Kapitel 5 (ADR 0063): Die Figuren mit Diagonalen, Maßen und Winkeltermen laufen durch dieselben Prüfungen wie Kapitel 2.
 // Klasse 7 Kapitel 6 (ADR 0064): Schaubilder, Wertetabellen und Dreisatztabellen laufen durch dieselben Prüfungen wie Klasse 6 Kapitel 7.
 // Klasse 7 Kapitel 7 (ADR 0065): Am Prozentband überdeckt keine Beschriftung ihre Nachbarin, und keine ragt aus der Karte.
+// Klasse 7 Kapitel 8 (ADR 0066): Glücksrad, Gefäß mit Kugeln, Würfel und Münzen laufen durch die allgemeinen Prüfungen der Beschriftungen.
+// Die Bildkarten mit kleinen Glücksrädern prüft tests/browser-klasse-7-zufall.mjs mit BREITE=690 und BREITE=560.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';

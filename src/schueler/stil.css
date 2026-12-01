@@ -1181,3 +1181,26 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .prozentband .zahlfeld { gap: 4px; }
 #mathekingdom .prozentband .zahlfeld input { width: 5.5ch; font-size: 1rem; padding: 2px 4px; }
 #mathekingdom .prozentbandbild { margin: 0; }
+
+/* Klasse 7, Kapitel 8 (ADR 0066): Glücksrad, Gefäß mit Kugeln, Würfel und Münzen. Jede Farbe trägt zusätzlich einen Buchstaben. */
+#mathekingdom .zufallsfigur { margin: 0; }
+#mathekingdom svg.zufallsbild { display: block; width: 100%; height: auto; }
+#mathekingdom svg.zufallsbild.gluecksrad { max-width: 270px; }
+#mathekingdom svg.zufallsbild.gluecksrad.klein { max-width: 190px; margin: 0 auto; }
+#mathekingdom .zufallsbild .radfeld, #mathekingdom .zufallsbild .kugel, #mathekingdom .zufallsbild .wuerfelflaeche { stroke: var(--tinte); stroke-width: 2; }
+#mathekingdom .zufallsbild .radrand { fill: none; stroke: var(--tinte); stroke-width: 3; }
+#mathekingdom .zufallsbild .radnabe { fill: var(--tinte); }
+#mathekingdom .zufallsbild .radzeiger { fill: #2b2b2b; stroke: #fff; stroke-width: 2; }
+#mathekingdom .zufallsbild .radtext { font-size: 22px; font-weight: 700; }
+#mathekingdom .zufallsbild .gefaess { fill: #f4ecd8; stroke: var(--tinte); stroke-width: 3; }
+#mathekingdom .zufallsbild .kugeltext { font-size: 18px; font-weight: 700; }
+#mathekingdom .zufallsbild .kugeltext.lang { font-size: 15px; }
+#mathekingdom .zufallsbild .wuerfelflaeche.weiss { fill: #fff; }
+#mathekingdom .zufallsbild .auge { fill: #2b2b2b; }
+#mathekingdom .zufallsbild .flaechentext { font-size: 26px; font-weight: 700; }
+#mathekingdom .zufallsbild .muenzrand { fill: #e3b655; stroke: #8a6a1f; stroke-width: 2; }
+#mathekingdom .zufallsbild .muenzinnen { fill: #f0cd7c; stroke: #8a6a1f; stroke-width: 1; }
+#mathekingdom .zufallsbild .muenztext { font-size: 15px; font-weight: 700; fill: #4a3a12; }
+/* Tabelle mit 7 oder mehr Spalten (Klasse 7 Kapitel 8, zwei Würfel): schmale, mittige Zellen, damit sie auch im kleinen Notebookfenster in die Karte passt. */
+#mathekingdom .aufgabentabelle.breit th, #mathekingdom .aufgabentabelle.breit td { padding: 6px 4px; text-align: center; min-width: 2.9rem; }
+#mathekingdom .aufgabentabelle.breit td .zahlfeld input, #mathekingdom .aufgabentabelle.breit td input { width: 4ch; padding-left: 2px; padding-right: 2px; text-align: center; }

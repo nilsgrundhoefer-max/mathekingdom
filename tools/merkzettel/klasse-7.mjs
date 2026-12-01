@@ -96,4 +96,12 @@ export const merkzettel7 = {
   '7.7.6-D1': { regel: 'Der ganze Streifen steht für 100 %. Ist er 10 cm lang, steht 1 cm für 10 % und 1 mm für 1 %.', beispiel: 'Streifen 10 cm lang:\n35 % → 3,5 cm\n4 cm → 40 %' },
   '7.7.6-D2': { regel: 'Der ganze Kreis hat 360° und steht für 100 %. Zu 1 % gehören 3,6°.', beispiel: '100 % → 360°\n1 % → 3,6°\n25 % → 90°' },
   '7.7.X2-A1': { regel: 'Rabatt und Skonto ziehst du vom Preis ab, die Mehrwertsteuer kommt zum Preis dazu. Das Ganze ist immer der Preis vor der Änderung.', beispiel: '20 % Rabatt auf 80 €:\nRabatt: 16 €\nNeuer Preis: 80 € − 16 € = 64 €' },
+  // 7.8 Wahrscheinlichkeit (ADR 0066)
+  '7.8.1-Z1': { regel: 'Bei einem Zufallsexperiment weißt du vorher nicht, was herauskommt. Schreibe alle möglichen Ergebnisse geordnet auf.', beispiel: 'Würfel: 1, 2, 3, 4, 5, 6\nMünze: Kopf, Zahl' },
+  '7.8.1-Z2': { regel: 'Relative Häufigkeit = Anzahl der Treffer geteilt durch die Anzahl aller Versuche. Sie ist ein Schätzwert für die Wahrscheinlichkeit.', beispiel: '124 von 200 Würfen:\n124 : 200 = 0,62 = 62 %' },
+  '7.8.2-L1': { regel: 'Sind alle Ergebnisse gleich wahrscheinlich, dann gilt: Wahrscheinlichkeit = Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse.', beispiel: '3 rote von 10 Kugeln:\nWahrscheinlichkeit für Rot = 3⁄10' },
+  '7.8.2-L2': { regel: 'Unmöglich heißt Wahrscheinlichkeit 0, sicher heißt Wahrscheinlichkeit 1. Der Zufall merkt sich nichts: Jeder Versuch fängt neu an.', beispiel: 'Eine 7 würfeln: unmöglich, 0\nEine Zahl unter 7 würfeln: sicher, 1' },
+  '7.8.3-N1': { regel: 'Ein Ereignis fasst mehrere Ergebnisse zusammen. Zähle die günstigen Ergebnisse und teile durch alle möglichen.', beispiel: 'Gerade Zahl beim Würfeln: 2, 4, 6\nWahrscheinlichkeit = 3⁄6 = 1⁄2' },
+  '7.8.3-N2': { regel: 'Ein Spiel ist fair, wenn alle Spieler die gleiche Wahrscheinlichkeit für den Sieg haben. Rechne für jeden Spieler die Wahrscheinlichkeit aus.', beispiel: 'A gewinnt bei 1 und 2: 2⁄6\nB gewinnt bei 3, 4, 5 und 6: 4⁄6\nDas Spiel ist nicht fair.' },
+  '7.8.X1-K1': { regel: 'Bei zwei Würfeln gibt es 6 · 6 = 36 Ergebnisse. (1|6) und (6|1) sind zwei verschiedene Ergebnisse.', beispiel: 'Augensumme 4:\n{(1|3); (2|2); (3|1)}\nWahrscheinlichkeit = 3⁄36 = 1⁄12' },
 };

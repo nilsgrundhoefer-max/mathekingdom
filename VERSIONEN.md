@@ -8,6 +8,30 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.78 vom 01.12.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Wahrscheinlichkeit“ mit 168 Aufgaben. Es geht um Würfel, Münzen, Glücksräder und Beutel mit Kugeln.
+- Du erkennst Zufallsexperimente und schreibst alle möglichen Ergebnisse auf.
+- Du wertest Versuchsreihen aus: Wie oft kam ein Ergebnis, und wie groß ist sein Anteil.
+- Du berechnest Wahrscheinlichkeiten: Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse.
+- Du lernst: Der Zufall merkt sich nichts. Nach dreimal Kopf ist Zahl nicht wahrscheinlicher.
+- Du prüfst, ob ein Spiel fair ist.
+- In den Bildern trägt jede Kugel und jedes Feld einen Buchstaben oder eine Zahl. Du musst keine Farben unterscheiden.
+- Auf Purpur gibt es den Abstecher „Zwei Würfel“ mit allen 36 Ergebnissen.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 8 „Wahrscheinlichkeit“ (ADR 0066): 8.1 Zufallsexperimente, 8.2 Wahrscheinlichkeiten, 8.3 Ereignisse, dazu der Abstecher „Zwei Würfel“ nur für E. Jeder Meilenstein hat 2 Lernziele mit je 24 Aufgaben (6 je Niveau), der Abstecher 24 Aufgaben auf E. Damit ist der Jahresplan Klasse 7 vollständig gebaut.
+- Fachwörter: „Ergebnis“ und „Zufallsexperiment“ ab F, „Ereignis“, „Laplace-Experiment“ und „relative Häufigkeit“ ab G, „Gegenereignis“ und P(…) ab M, Mengenschreibweise nur auf E. In diesem Kapitel meint „Ergebnis“ in den Aufgaben nur das Ergebnis des Zufallsexperiments.
+- Schreibweise: F und G geben Wahrscheinlichkeiten als vollständig gekürzten Bruch an, ab M auch als Dezimalzahl und in Prozent, gerundet nur auf E. Bei gerundeten Prozentangaben zählt auch der Wert mit einer Nachkommastelle (33 % und 33,3 %).
+- Versuchsreihen sind als Tabelle vorgegeben; am Bildschirm wird nicht gewürfelt. Echtes Würfeln bleibt Sache des Unterrichts.
+- Neue Bilder: Glücksrad, Gefäß mit Kugeln, Würfel und Münze. Mit verschieden großen Feldern am Glücksrad rechnet erst M (Winkel durch 360°); F und G erkennen nur, welche Farbe mehr Platz hat.
+- Gezählt wird durch Auflisten und in der Tabelle (G bis 12, M bis 24 Möglichkeiten). Baumdiagramm, Pfadregeln und Erwartungswert kommen nicht vor.
+- Sechs neue Fehlvorstellungen in der Aufgabenanalyse, darunter der Spielerfehlschluss, „zwei Farben, also 1⁄2“ und „(1|6) und (6|1) sind dasselbe“.
+- Kein neues Antwortformat. 10 Heftaufgaben mit Kontrollwert, alle auf M und E.
+
 ## 0.77 vom 01.12.2026
 
 ### Schüler

@@ -112,8 +112,11 @@ Gebaut in Version 0.77 (ADR 0065): 14 Lernziele, zusammen 336 Aufgaben, 6 je Niv
 
 ## Kapitel 8: Wahrscheinlichkeit
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 8.1 | Zufallsexperimente |  | Ich kann Zufallsgeräte und Zufallsexperimente benennen. |
-| 8.2 | Wahrscheinlichkeiten |  | Ich kann die Wahrscheinlichkeit eines Laplace-Experimentes berechnen. |
-| 8.3 | Ereignisse |  | Ich kann zwischen Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeiten berechnen. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 8.1 | Zufallsexperimente |  | Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.<br>Ich kann Versuchsreihen auswerten und die relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit nutzen. | 3.2.5 (10), (12), (15), (16) |
+| 8.2 | Wahrscheinlichkeiten |  | Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.<br>Ich kann Wahrscheinlichkeitsaussagen deuten und entscheiden, ob ein Laplace-Experiment vorliegt. | 3.2.5 (9), (13), 2.1 (11) |
+| 8.3 | Ereignisse |  | Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.<br>Ich kann beurteilen, ob ein Spiel fair ist, und eine Regel fair machen. | 3.2.5 (9), (10), (11), (13), (14) ab M, 2.1 (7) |
+| 8.X1 | Zwei Würfel | EXTRA, nur E | Ich kann Ereignisse als Menge schreiben und bei zwei Würfeln alle 36 Ergebnisse zählen. | 3.2.5 (11), (12) auf E (nicht im Buch) |
+
+Gebaut in Version 0.78 (ADR 0066): 7 Lernziele, zusammen 168 Aufgaben (sechs Lernziele mit 6 je Niveau, der Abstecher mit 24 auf E). Es ist das erste Kapitel zum Zufall. „Ergebnis“ und „Zufallsexperiment“ stehen ab F, „Ereignis“ und „Laplace-Experiment“ ab G, „Gegenereignis“ und P(…) ab M, die Mengenschreibweise nur auf E. Wahrscheinlichkeiten stehen auf F und G als Bruch, ab M auch als Dezimalzahl und in Prozent, gerundet nur auf E. Versuchsreihen sind als Tabelle vorgegeben, es gibt keinen Simulator. Neu sind die Bilder Glücksrad, Gefäß mit Kugeln, Würfel und Münze; jede Kugel und jedes Feld trägt neben der Farbe einen Buchstaben oder eine Zahl. Mit verschieden großen Feldern rechnet erst M. Gezählt wird durch Auflisten und in der Tabelle, ohne Baumdiagramm und Pfadregeln. Kein neues Antwortformat. 10 Heftaufgaben mit Kontrollwert auf M und E.

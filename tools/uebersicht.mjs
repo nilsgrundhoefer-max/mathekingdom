@@ -76,6 +76,11 @@ const bild = (b) => {
     gitter: () => gitterText(b),
     wertetabellen: () => `${b.tabellen.length > 1 ? `${b.tabellen.length} Wertetabellen` : 'Wertetabelle'}: ${wtabText(b)}`,
     dreisatz: () => `Dreisatztabelle ${dsText(b)}`,
+    // Klasse 7, Kapitel 8 (ADR 0066): Glücksrad, Gefäß mit Kugeln, Würfel, Münzen.
+    gluecksrad: () => `Glücksrad mit ${b.felder.length} ${b.felder.some((f) => f.winkel) ? 'verschieden großen' : 'gleich großen'} Feldern: ${b.felder.map((f) => `${f.zeigt ?? f.name}${f.winkel ? ` (${f.winkel}°)` : ''}`).join(', ')}`,
+    urne: () => `${b.gefaess ?? 'Beutel'} mit ${b.kugeln.length} Kugeln: ${b.kugeln.join(', ')}`,
+    wuerfel: () => (b.flaechen ? `Würfel mit den Flächen ${b.flaechen.join(', ')}` : `Würfelbild: ${b.augen.join(' und ')}`),
+    muenzen: () => `Münzen: ${b.seiten.join(', ')}`,
     // Klasse 7, Kapitel 7 (ADR 0065): Prozentband mit zwei Skalen.
     prozentband: () => `Prozentband bis ${b.bis ?? 100} % (unten: ${b.name})${b.gefuellt != null ? `, gefärbt bis ${b.gefuellt} %` : ''}: ${b.marken.map((x) => `${x.o == null ? '·' : typeof x.o === 'object' ? '?' : x.o} ↔ ${x.u == null ? '·' : typeof x.u === 'object' ? '?' : x.u}`).join(' | ')}`,
     lineal: () => `Lineal, ${b.lang / 10} cm lang; die Strecke ${(b.namen ?? ['A', 'B']).join('')} beginnt bei ${b.von} mm und endet bei ${b.bis} mm`,
