@@ -225,7 +225,7 @@ test('Die Fehlvorstellungen des Kapitels haben eine Beschreibung und kommen in A
   const { fehlvorstellungen } = await import('../tools/werkzeug.mjs');
   const text = JSON.stringify(kap6);
   for (const k of ['je-mehr-proportional', 'je-weniger-antiproportional', 'grundgebuehr-uebersehen', 'prop-addiert', 'dreisatz-falsch-herum', 'dreisatz-zwischenwert', 'anti-proportional-gerechnet',
-    'prop-antiproportional-gerechnet', 'schaubild-achsen-vertauscht', 'einteilung-uebersehen', 'tabelle-falsche-zeile', 'ueberschlag-nicht-gerundet', 'annahme-unpassend', 'modell-ungeprueft']) {
+    'prop-antiproportional-gerechnet', 'schaubild-achsen-vertauscht', 'einteilung-uebersehen', 'tabelle-falsche-zeile', 'ergebnis-nicht-gerundet', 'annahme-unpassend', 'modell-ungeprueft']) {
     assert.ok(fehlvorstellungen[k], k);
     assert.ok(text.includes(`"${k}"`), `${k} kommt in keiner Aufgabe vor`);
   }

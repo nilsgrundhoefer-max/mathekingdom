@@ -31,7 +31,7 @@ test('Kapitel 7 hat 6 Meilensteine mit je 2 Lernzielen und 24 Aufgaben je Lernzi
     assert.equal(x.lernziele.length, 2, x.id);
     const nurE = ['6.7.7', '6.7.8'].includes(x.id);
     assert.equal(x.ab, nurE ? 'E' : undefined, `${x.id}: Niveau-Meilenstein`);
-    assert.equal(x.pflicht, x.id === '6.7.6' ? 'M' : undefined, `${x.id}: Pflicht-ab-Marke`);
+    assert.equal(x.pflicht, undefined, `${x.id}: seit 0.80 keine Pflicht-ab-Marke, der Dreisatz ist für alle Pflicht`);
     for (const l of x.lernziele) {
       assert.deepEqual(L.NIVEAUS.map((n) => (index.nach.get(`${l.id}|${n}`) ?? []).length), nurE ? [0, 0, 0, 24] : [6, 6, 6, 6], l.id);
       assert.match(l.bp ?? '', /^(FZ|DS|ZVO) \(\d+\)/, l.id);
