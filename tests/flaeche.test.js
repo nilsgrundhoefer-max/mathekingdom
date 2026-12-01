@@ -58,3 +58,24 @@ test('Pool: Bilder in Kapitel 8 rechnen sich nach (Zählaufgaben am Raster)', ()
   assert.ok(zaehlen.length > 0);
   for (const a of zaehlen) assert.equal(inhalt(a.bild.figuren[0]), a.loesung, a.id);
 });
+
+// Version 0.82: Wo zwei Rechtecke einer Figur aneinanderstoßen, fehlte die Rasterlinie; zwei Kästchen sahen aus wie eines.
+test('Raster auf der Figur: Zwischen je zwei benachbarten Kästchen der Figur liegt eine Linie', async () => {
+  const { innenlinien } = await import('../src/schueler/flaechenbilder.js');
+  const laenge = (f) => innenlinien(f).reduce((s, [p, q]) => s + Math.abs(q[0] - p[0]) + Math.abs(q[1] - p[1]), 0);
+  const nachbarn = (f) => {
+    const drin = (x, y) => f.rechtecke.some((r) => x >= r[0] && x < r[2] && y >= r[1] && y < r[3]);
+    let n = 0;
+    for (const r of f.rechtecke) for (let x = r[0]; x < r[2]; x++) for (let y = r[1]; y < r[3]; y++) n += (drin(x + 1, y) ? 1 : 0) + (drin(x, y + 1) ? 1 : 0);
+    return n;
+  };
+  assert.equal(laenge(L), 8 + 5 + 3 + 4 + 2, 'L-Figur mit der Linie an der Nahtstelle');
+  assert.equal(laenge({ ...L, zerlegt: true }), 8 + 5 + 3 + 4, 'zerlegt: an der Nahtstelle steht die gestrichelte Linie');
+  let geprueft = 0;
+  for (const a of aufgaben) {
+    const b = a.bild;
+    if (b?.art !== 'flaeche' || !b.raster) continue;
+    for (const f of b.figuren) if (!f.zerlegt) { assert.equal(laenge(f), nachbarn(f), a.id); geprueft++; }
+  }
+  assert.ok(geprueft > 40);
+});

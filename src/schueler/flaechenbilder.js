@@ -62,6 +62,34 @@ function trennlinien(rs) {
   return out;
 }
 
+// Die Rasterlinien, die auf einer Figur liegen: Kästchenseiten, an denen beide Kästchen zur Figur gehören (Löcher zählen hier mit,
+// das Raster läuft durch sie hindurch). Wo eine zerlegte Figur ihre gestrichelte Zerlegungslinie hat, steht keine Rasterlinie.
+export function innenlinien(f) {
+  const belegt = (x, y) => f.rechtecke.some((r) => x >= r[0] && x < r[2] && y >= r[1] && y < r[3]);
+  const gleich = (x, y, x2, y2) => f.rechtecke.some((r) => x >= r[0] && x < r[2] && y >= r[1] && y < r[3] && x2 >= r[0] && x2 < r[2] && y2 >= r[1] && y2 < r[3]);
+  const x0 = Math.min(...f.rechtecke.map((r) => r[0])), x1 = Math.max(...f.rechtecke.map((r) => r[2]));
+  const y0 = Math.min(...f.rechtecke.map((r) => r[1])), y1 = Math.max(...f.rechtecke.map((r) => r[3]));
+  const hat = (x, y, x2, y2) => belegt(x, y) && belegt(x2, y2) && !(f.zerlegt && !gleich(x, y, x2, y2));
+  const out = [];
+  for (let x = x0 + 1; x < x1; x++) {
+    let start = null;
+    for (let y = y0; y <= y1; y++) {
+      const da = y < y1 && hat(x - 1, y, x, y);
+      if (da && start === null) start = y;
+      if (!da && start !== null) { out.push([[x, start], [x, y]]); start = null; }
+    }
+  }
+  for (let y = y0 + 1; y < y1; y++) {
+    let start = null;
+    for (let x = x0; x <= x1; x++) {
+      const da = x < x1 && hat(x, y - 1, x, y);
+      if (da && start === null) start = x;
+      if (!da && start !== null) { out.push([[start, y], [x, y]]); start = null; }
+    }
+  }
+  return out;
+}
+
 export function flaechenBild(b) {
   const m = massstab(b);
   const svg = s('svg', { class: `flaechenbild${b.skizze ? ' skizze' : ''}`, viewBox: `0 0 ${m.B} ${m.H}`, role: 'img', 'aria-label': beschreibung(b) });
@@ -75,8 +103,9 @@ export function flaechenBild(b) {
     // Füllung: zerlegt jede Teilfläche in eigener Farbe, sonst die ganze Figur in einer Farbe.
     f.rechtecke.forEach((r, i) => { const farbe = f.zerlegt ? TEILFARBEN[i % TEILFARBEN.length] : FIGURFARBEN[k % FIGURFARBEN.length]; svg.append(s('path', { d: rechteckPfad(m, r), class: 'flaechenfuell', fill: farbe, stroke: farbe })); });
     for (const r of f.loecher ?? []) svg.append(s('path', { d: rechteckPfad(m, r), class: 'loch' }));
-    if (b.raster) for (let x = 0; x <= b.b; x++) for (const r of f.rechtecke) if (x > r[0] && x < r[2]) svg.append(s('line', { x1: m.X(x), y1: m.Y(r[1]), x2: m.X(x), y2: m.Y(r[3]), class: 'rasterlinie auf' }));
-    if (b.raster) for (let y = 0; y <= b.h; y++) for (const r of f.rechtecke) if (y > r[1] && y < r[3]) svg.append(s('line', { x1: m.X(r[0]), y1: m.Y(y), x2: m.X(r[2]), y2: m.Y(y), class: 'rasterlinie auf' }));
+    // Rasterlinien auf der Figur: jede Kästchenseite, an der auf beiden Seiten Figur liegt. Das gilt auch dort, wo zwei
+    // Rechtecke der Figur aneinanderstoßen; sonst sähen zwei Kästchen wie eines aus. Zerlegte Figuren haben dort die gestrichelte Linie.
+    if (b.raster) for (const [p, q] of innenlinien(f)) svg.append(s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(q[0]), y2: m.Y(q[1]), class: 'rasterlinie auf' }));
     // Zerlegung: nur die Stücke, an denen zwei Teilflächen aneinanderstoßen, je einmal gestrichelt (doppelte Striche würden die Lücken füllen).
     if (f.zerlegt) for (const [p, q] of trennlinien(f.rechtecke)) svg.append(s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(q[0]), y2: m.Y(q[1]), class: 'zerlegung' }));
     for (const [p, q] of rand(f)) svg.append(s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(q[0]), y2: m.Y(q[1]), class: 'kante' }));

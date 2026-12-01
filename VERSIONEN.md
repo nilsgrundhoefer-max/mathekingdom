@@ -8,6 +8,16 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.82 vom 01.12.2026
+
+### Schüler
+
+- In Bildern mit Kästchen ist jetzt jedes Kästchen der Figur einzeln zu sehen. Vorher fehlte manchmal eine Linie, und zwei Kästchen sahen aus wie eines.
+
+### Lehrkraft
+
+- Kapitel 8 der Klasse 5 (Flächeninhalt und Umfang): In 42 Aufgaben mit Raster fehlte auf der Figur die Linie zwischen zwei Kästchen. Sie ist jetzt da. Gemeldete und gesperrte Aufgaben kannst du im Admin-Dashboard wieder freigeben.
+
 ## 0.81 vom 01.12.2026
 
 ### Schüler
