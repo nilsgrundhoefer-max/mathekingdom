@@ -76,7 +76,8 @@ let quaderModus = false;
 const istFlaechen6Lernziel = (id) => id.startsWith('6.10.');
 let flaechen6Modus = false;
 // Klasse 6, Kapitel 7 (ADR 0050): Zuordnungen. Tabellen, Dreisatz, Schaubilder und Nachweise prüft tools/pruefe-zuordnungen.mjs.
-const istZuordnungLernziel = (id) => id.startsWith('6.7.');
+// Klasse 7 Kapitel 6 „Proportional und antiproportional“ (ADR 0064) nutzt dieselben Formate und denselben Prüfer.
+const istZuordnungLernziel = (id) => id.startsWith('6.7.') || id.startsWith('7.6.');
 let zuordnungModus = false;
 // Klasse 6, Kapitel 8 (ADR 0058): Daten. Kenngrößen, Anteile, Diagramme und Nachweise prüft tools/pruefe-daten.mjs.
 const istDatenLernziel = (id) => id.startsWith('6.8.');
@@ -249,7 +250,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -2468,7 +2469,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   rationalModus = RATIONALKAPITEL.includes(k.id);
   quaderModus = k.id === '6.6';
   flaechen6Modus = k.id === '6.10';
-  zuordnungModus = k.id === '6.7';
+  zuordnungModus = k.id === '6.7' || k.id === '7.6';
   datenModus = k.id === '6.8';
   termModus = k.id === '7.3';
   gleichungModus = k.id === '7.4';

@@ -1443,6 +1443,21 @@
    "hinweis": "Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich.",
    "kind": "Du schreibst einen Term jetzt so kurz wie möglich."
   },
+  "je-weniger-antiproportional": {
+   "beschreibung": "Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze).",
+   "hinweis": "Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte?",
+   "kind": "Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst."
+  },
+  "annahme-unpassend": {
+   "beschreibung": "Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang).",
+   "hinweis": "Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel?",
+   "kind": "Du wählst beim Schätzen jetzt eine passende Annahme."
+  },
+  "modell-ungeprueft": {
+   "beschreibung": "Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist.",
+   "hinweis": "Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du.",
+   "kind": "Du prüfst jetzt zuerst die Art der Zuordnung."
+  },
   "seite-diagonale-verwechselt": {
    "beschreibung": "Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen).",
    "hinweis": "Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie.",

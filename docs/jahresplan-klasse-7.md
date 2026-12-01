@@ -84,14 +84,16 @@ Gebaut in Version 0.75 (ADR 0063): 8 Lernziele, zusammen 192 Aufgaben, 6 je Nive
 
 ## Kapitel 6: Proportional und antiproportional
 
-| Nr. | Unterkapitel | Marke | Lernziel |
-|---|---|---|---|
-| 6.1 | Proportionale Zuordnungen |  | Ich kann proportionale Zuordnungen erläutern und darstellen. |
-| 6.2 | Dreisatz |  | Ich kann proportionale Dreisatzberechnungen durchführen. |
-| 6.X1 | Schätzen mithilfe von Proportionen | EXTRA | Ich kann Ergebnisse mithilfe von Proportionen unter Anwendung des Dreisatzes berechnen. |
-| 6.3 | Antiproportionale Zuordnungen |  | Ich kann antiproportionale Zuordnungen erläutern und darstellen. |
-| 6.4 | Umgekehrter Dreisatz |  | Ich kann antiproportionale Dreisatzberechnungen mit dem umgekehrten Dreisatz durchführen. |
-| 6.5 | Zuordnungen darstellen |  | Ich kann Zuordnungen grafisch, tabellarisch und verbal darstellen. |
+| Nr. | Unterkapitel | Marke | Lernziel | Bildungsplan |
+|---|---|---|---|---|
+| 6.1 | Proportionale Zuordnungen |  | Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.<br>Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen. | 3.2.4 (1), (4), (5) |
+| 6.2 | Dreisatz |  | Ich kann mit dem Dreisatz rechnen.<br>Ich kann Sachaufgaben mit dem Dreisatz lösen. | 3.2.4 (5), 2.3 (7) |
+| 6.X1 | Schätzen mithilfe von Proportionen | EXTRA | Ich kann mit einer Annahme und dem Dreisatz große Anzahlen und Größen schätzen. | 3.2.4 (5), 2.3 (3) |
+| 6.3 | Antiproportionale Zuordnungen |  | Ich kann erkennen, ob eine Zuordnung antiproportional ist.<br>Ich kann Tabellen zu antiproportionalen Zuordnungen ergänzen und ihr Schaubild lesen. | 3.2.4 (1), (4), (5), auf G mit vorgegebener Tabelle |
+| 6.4 | Umgekehrter Dreisatz |  | Ich kann mit dem umgekehrten Dreisatz rechnen.<br>Ich kann entscheiden, ob der Dreisatz oder der umgekehrte Dreisatz passt, und damit rechnen. | 3.2.4 (5), 2.1 (2), auf G mit vorgegebener Tabelle |
+| 6.5 | Zuordnungen darstellen |  | Ich kann Zuordnungen als Text, Tabelle und Schaubild darstellen und Werte ablesen.<br>Ich kann begründen, ob eine Zuordnung proportional, antiproportional oder keines von beiden ist, und beurteilen, ob das Modell passt. | 3.2.4 (1), (2), (4), (5), 2.1 (2), (8), 2.3 (12) |
+
+Gebaut in Version 0.76 (ADR 0064): 11 Lernziele, zusammen 264 Aufgaben, 6 je Niveau und Lernziel. Neue Kontexte und Zahlen gegenüber Klasse 6 Kapitel 7, dessen Lernziele als Voraussetzungen dienen. Antiproportionale Zuordnungen und der umgekehrte Dreisatz sind Pflicht für alle Stufen: F mit der Zeile „für 1“ und vorgegebenen Rechenpfeilen, G mit vorgegebener Tabelle, M und E ohne Gerüst. Der Abstecher ist für alle Stufen da; nur dort wird gerundet. Kein neues Format, kein Funktionsbegriff. 14 Heftaufgaben mit Kontrollwert (Dreisatz als Tabelle ab G, Schaubild mit eigener Achseneinteilung und Kurve ab M, zwei offene Schätzaufgaben auf E).
 
 ## Kapitel 7: Prozente
 

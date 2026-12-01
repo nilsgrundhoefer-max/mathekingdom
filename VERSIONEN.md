@@ -8,6 +8,28 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.76 vom 30.11.2026
+
+### Schüler
+
+- Neues Kapitel in Klasse 7: „Proportional und antiproportional“ mit 264 Aufgaben. Du rechnest mit dem Dreisatz und mit dem umgekehrten Dreisatz.
+- Proportional heißt: Zum Doppelten gehört das Doppelte. Antiproportional heißt: Zum Doppelten gehört die Hälfte.
+- Beim umgekehrten Dreisatz steht am rechten Rechenpfeil die Gegenrechnung: links „: 4“, rechts „· 4“.
+- Du entscheidest selbst, welcher Dreisatz passt. Manchmal passt keiner, zum Beispiel bei einer Grundgebühr.
+- Im Abstecher „Schätzen“ rechnest du von einer Annahme oder einer kleinen Stichprobe auf das Ganze hoch und rundest.
+- Bei Heftaufgaben schreibst du den Dreisatz als Tabelle ins Heft oder zeichnest ein Schaubild und tippst einen Kontrollwert.
+
+### Lehrkraft
+
+- Klasse 7, Kapitel 6 „Proportional und antiproportional“ (ADR 0064): 6.1 Proportionale Zuordnungen, 6.2 Dreisatz, Abstecher Schätzen, 6.3 Antiproportionale Zuordnungen, 6.4 Umgekehrter Dreisatz, 6.5 Zuordnungen darstellen. Jeder Meilenstein hat 2 Lernziele, der Abstecher 1, je Lernziel 24 Aufgaben, 6 je Niveau.
+- Neue Kontexte und Zahlen gegenüber Klasse 6 Kapitel 7. Dessen Lernziele sind Voraussetzungen, die Brücke führt bei Lücken dorthin zurück.
+- Antiproportionale Zuordnungen und der umgekehrte Dreisatz sind Pflicht für alle Stufen. F: Tabelle mit der Zeile „für 1“ und vorgegebenen Rechenpfeilen. G: Tabelle vorgegeben, Rechenpfeile selbst. M und E ohne Gerüst.
+- Staffelung der Zahlen: F ganze Zahlen und Faktoren bis 5, G bis 10 und Cent, M Dezimalzahlen, gemeinsamer Teiler und Einheiten angleichen, E rückwärts, Fehlersuche, zwei Schritte und Modellkritik. Alles geht auf; gerundet wird nur im Abstecher.
+- Entscheiden: In 6.1 ist die Hälfte der Erkenn-Aufgaben nicht proportional, in 6.3 die Hälfte nicht antiproportional. In 6.4 und 6.5 ist je etwa ein Drittel proportional, antiproportional und keines von beiden.
+- Kein neues Format und kein Funktionsbegriff: Es bleibt bei „Zuordnung“, „Schaubild“ und „Nullpunkt“. Ab G werden auch bei antiproportionalen Zuordnungen Punkte eingetragen, die Kurve wird nur im Heft gezeichnet (ab M).
+- 14 Heftaufgaben mit Heftband und Kontrollwert: in 6.2 und 6.4 ab G, in 6.3 und 6.5 ab M, im Abstecher zwei offene Schätzaufgaben auf E (geprüft wird nur die Größenordnung).
+- Neue Fehlvorstellungen in der Auswertung: „je mehr, desto weniger“ für antiproportional gehalten, unpassende Annahme beim Schätzen, Dreisatz gerechnet, ohne die Art der Zuordnung zu prüfen.
+
 ## 0.75 vom 30.11.2026
 
 ### Schüler

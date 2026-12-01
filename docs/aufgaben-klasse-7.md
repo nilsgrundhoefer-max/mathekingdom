@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1512 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (1776 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1512).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1776).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -4806,6 +4806,1358 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Vieleck von einer Ecke au
   - ☑ regelmäßiges Dreieck
   - ☑ Quadrat
 
+## 7.6.1-P1: Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.
+
+Grundlage, die F übt: An einer Wertetabelle prüfen, ob zum Doppelten das Doppelte gehört
+
+Baut auf: 6.7.2-P1 (Ich kann erkennen, ob eine Zuordnung proportional ist.), 6.7.5-S1 (Ich kann proportionale Zuordnungen am Schaubild erkennen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Proportional heißt: Zum Doppelten gehört das Doppelte. *Beispiel:* Bei „3 → 12“ und „6 → 24“ gehört zum Doppelten das Doppelte. *Lösungsschritt:* Vergleiche die Spalten für 1 und 2.
+
+- `01` AFB I · _Argumentieren_ · Jede Kinokarte kostet gleich viel. / Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Karten: 1 | 2 | 4 / Preis in €: 7 | 14 | 28)_
+  - ☑ Die Zuordnung ist proportional.
+  - ☐ Die Zuordnung ist nicht proportional.
+- `02` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Flaschen: 1 | 2 | 4 / Preis in €: 3 | 4 | 6)_
+  - ☑ Die Zuordnung ist nicht proportional.
+  - ☐ Die Zuordnung ist proportional.
+- `03` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 5 (ein Kästchen = 1), nach oben „Wasser in l“ bis 45 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (4|40))_
+  - ☑ Die Zuordnung ist proportional.
+  - ☐ Die Zuordnung ist nicht proportional.
+- `04` AFB I · _Argumentieren_ · Kreuze die proportionale Zuordnung an. _(Bild: 2 Wertetabellen: Tabelle A: Gewicht in kg: 2 | 4 | 8 / Preis in €: 10 | 18 | 34; Tabelle B: Gewicht in kg: 2 | 4 | 8 / Preis in €: 8 | 16 | 32)_
+  - ☐ Tabelle A
+  - ☑ Tabelle B
+- `05` AFB II · _Argumentieren_ · Sara sagt: „Die Zuordnung ist proportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Zeit in min: 1 | 2 | 4 / Wasser in l: 22 | 42 | 82)_
+  - ☐ Stimmt. / Beide Werte werden größer.
+  - ☑ Falsch. / Zu 2 gehört nicht das Doppelte von 22.
+  - ☐ Stimmt. / Zum Doppelten gehört immer das Doppelte.
+- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 5 (ein Kästchen = 1), nach oben „Wasser in l“ bis 55 (ein Kästchen = 5); Gerade von (0|10) bis (4|50))_
+  - ☑ Die Zuordnung ist nicht proportional.
+  - ☐ Die Zuordnung ist proportional.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Proportional heißt: Zum Doppelten gehört das Doppelte. *Beispiel:* Bei „3 → 12“ und „6 → 24“ gehört zum Doppelten das Doppelte. *Lösungsschritt:* Vergleiche die Spalten für 2 und 4.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Wertepaare in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Karten: 2 | 4 | 8 / Preis in €: 13 | 26 | 52)_
+  - ☐ Die Zuordnung ist nicht proportional.
+  - ☑ Die Zuordnung ist proportional.
+- `02` AFB I · _Argumentieren_ · Ein Tretboot kostet 3 € Grundgebühr. / Dazu kommen 2 € für jede Stunde. / Tom sagt: „Die Zuordnung ist proportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Zeit in h: 1 | 2 | 4 / Preis in €: 5 | 7 | 11)_
+  - ☐ Stimmt. / Jede Stunde kostet gleich viel.
+  - ☑ Falsch. / Zu 2 h gehört nicht das Doppelte von 5 €.
+  - ☐ Stimmt. / Beide Werte werden größer.
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Anzahl Fackeln“ bis 5 (ein Kästchen = 1), nach oben „Öl in ml“ bis 700 (ein Kästchen = 50); Punkte (1|200), (2|350), (3|500), (4|650))_
+  - ☑ Die Zuordnung ist nicht proportional.
+  - ☐ Die Zuordnung ist proportional.
+- `04` AFB I · _Argumentieren_ · Kreuze die proportionale Zuordnung an. _(Bild: 3 Wertetabellen: Tabelle A: Anzahl Karten: 2 | 4 | 6 / Preis in €: 17,50 | 32,50 | 47,50; Tabelle B: Anzahl Karten: 2 | 4 | 6 / Preis in €: 15 | 30 | 45; Tabelle C: Anzahl Karten: 2 | 4 | 6 / Preis in €: 15 | 16 | 19)_
+  - ☐ Tabelle A
+  - ☑ Tabelle B
+  - ☐ Tabelle C
+- `05` AFB II · _Argumentieren_ · Kreuze die proportionale Zuordnung an.
+  - ☐ Zeit → Höhe einer Sonnenblume
+  - ☐ Anzahl der Hefte → Preis / Ab 10 Heften wird jedes Heft billiger.
+  - ☑ Arbeitszeit → Lohn / Jede Stunde wird gleich bezahlt.
+- `06` AFB III · _Argumentieren_ · Angebot: 3 Flaschen zum Preis von 2. / Noah sagt: „Die Zuordnung ist proportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Anzahl Flaschen: 1 | 2 | 3 / Preis in €: 1,50 | 3 | 3)_
+  - ☐ Stimmt. / Zum Doppelten gehört das Doppelte.
+  - ☐ Stimmt. / Ein Angebot ändert nichts.
+  - ☑ Falsch. / 3 Flaschen kosten nicht das Dreifache von 1,50 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Quotient ist der Preis für 1. *Lösungsschritt:* Teile den Preis durch die erste Größe: 8,55 € : 3.
+
+- `01` AFB I · _Argumentieren_ · Jedes Kilogramm kostet gleich viel. / Berechne für beide Wertepaare den Quotienten. / 8,55 € : 3 = ▢ € / 22,80 € : 8 = ▢ € _(Bild: Wertetabelle: Gewicht in kg: 3 | 8 / Preis in €: 8,55 | 22,80)_ Lösung: a = **2,85**, b = **2,85**
+- `02` AFB II · _Argumentieren_ · Prüfe die Tabelle mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Gewicht in kg: 2 | 4 | 5 / Preis in €: 6,50 | 13 | 16,25)_
+  - ☑ Proportional. Die Wertepaare sind quotientengleich: immer 3,25.
+  - ☐ Proportional. Beide Werte werden größer.
+  - ☐ Nicht proportional. Zu 2 gehört nicht 2.
+  - ☐ Nicht proportional. Die Werte in der zweiten Zeile sind keine Vielfachen.
+- `03` AFB II · _Argumentieren_ · Prüfe die Tabelle mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Zeit in min: 2 | 4 | 5 / Wasser in l: 48 | 93 | 115,5)_
+  - ☐ Proportional. Die Wertepaare sind quotientengleich: immer 24.
+  - ☐ Proportional. Beide Werte werden größer.
+  - ☑ Nicht proportional. Die Quotienten sind verschieden: 24 und 23,25.
+  - ☐ Nicht proportional. Zu 2 gehört nicht 2.
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide und begründe. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 5 (ein Kästchen = 1), nach oben „Wasser in l“ bis 70 (ein Kästchen = 5); Gerade von (0|5) bis (4|65))_
+  - ☐ Proportional. Die Linie steigt.
+  - ☐ Nicht proportional. Die Achsen haben verschiedene Einteilungen.
+  - ☑ Nicht proportional. Die Gerade geht nicht durch den Nullpunkt.
+  - ☐ Proportional. Die Linie ist gerade.
+- `05` AFB II · _Argumentieren_ · Mara sagt: „Zu 10 gehört 70 €. Die Zuordnung ist proportional.“ / Beurteile die Aussage mit dem Quotienten. _(Bild: Wertetabelle: Anzahl Karten: 2 | 5 | 10 / Preis in €: 16 | 40 | 70)_
+  - ☑ Falsch. Für 2 und 5 ist der Quotient 8, für 10 aber 7.
+  - ☐ Stimmt. Der Quotient ist immer 8.
+  - ☐ Falsch. Der Preis wird bei 10 kleiner als bei 5.
+  - ☐ Stimmt. Zum Fünffachen von 2 gehört das Fünffache.
+- `06` AFB III · _Argumentieren_ · Kreuze die proportionale Zuordnung an.
+  - ☐ Anzahl der Hefte → Preis Ab 10 Heften wird jedes Heft billiger.
+  - ☐ Fahrstrecke im Taxi → Preis Es gibt eine Grundgebühr.
+  - ☐ Alter eines Kindes → Körpergröße
+  - ☑ Gewicht der Tomaten → Preis Jedes Kilogramm kostet gleich viel.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile in jeder Spalte den zweiten Wert durch den ersten.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Tabelle mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Gewicht in kg: 1,5 | 2,5 | 4 / Preis in €: 4,20 | 7 | 11,20)_
+  - ☐ Proportional. Beide Werte werden größer.
+  - ☑ Proportional. Die Wertepaare sind quotientengleich: immer 2,80.
+  - ☐ Nicht proportional. Die Werte in der zweiten Zeile sind keine Vielfachen.
+  - ☐ Nicht proportional. Zu 1,5 gehört nicht 1,5.
+- `02` AFB II · _Argumentieren_ · Prüfe die Tabelle mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Zeit in min: 1,5 | 2,5 | 4 / Wasser in l: 21 | 33 | 51)_
+  - ☑ Nicht proportional. Die Quotienten sind verschieden: 14 und 13,2.
+  - ☐ Proportional. Die Wertepaare sind quotientengleich: immer 14.
+  - ☐ Nicht proportional. Zu 1,5 gehört nicht 1,5.
+  - ☐ Proportional. Beide Werte werden größer.
+- `03` AFB II · _Argumentieren_ · Kreuze alle proportionalen Zuordnungen an.
+  - ☑ Arbeitszeit → Lohn Jede Stunde wird gleich bezahlt.
+  - ☐ Seitenlänge eines Quadrats → Flächeninhalt
+  - ☐ Fahrstrecke im Taxi → Preis Es gibt eine Grundgebühr.
+  - ☑ Anzahl der Kinokarten → Preis Jede Karte kostet gleich viel.
+  - ☐ Zeit → Höhe einer Sonnenblume
+- `04` AFB III · _Argumentieren_ · Jede Flasche kostet gleich viel. In der Tabelle ist ein Preis falsch. / Bestimme den richtigen Preis für das falsche Wertepaar. _(Bild: Wertetabelle: Anzahl Flaschen: 2 | 3 | 5 | 8 / Preis in €: 2,90 | 4,35 | 7,75 | 11,60)_ Lösung: **7,25 €**. Typische Fehler: 7,75 (je-mehr-proportional), 1,45 (dreisatz-zwischenwert).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Schaubild zeigt die Kosten bei zwei Kletterhallen A und B. / Entscheide, welche Zuordnung proportional ist. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Kosten in €“ bis 16 (ein Kästchen = 2); Gerade A von (0|4) bis (4|12); Gerade durch den Nullpunkt B von (0|0) bis (4|4))_
+  - ☐ Beide Zuordnungen sind proportional.
+  - ☐ Keine der beiden Zuordnungen ist proportional.
+  - ☐ Nur die Zuordnung A ist proportional.
+  - ☑ Nur die Zuordnung B ist proportional.
+- `06` AFB III · _Argumentieren_ · Die Tabellen gehören zu Quadraten. / Entscheide, welche Zuordnung proportional ist, und begründe. _(Bild: 2 Wertetabellen: Tabelle A: Seitenlänge in cm: 1 | 2 | 3 | 5 / Umfang in cm: 4 | 8 | 12 | 20; Tabelle B: Seitenlänge in cm: 1 | 2 | 3 | 5 / Umfang plus 2 cm: 6 | 10 | 14 | 22)_
+  - ☑ Nur Tabelle A. Der Quotient ist immer 4.
+  - ☐ Keine. Bei Figuren gibt es keine proportionale Zuordnung.
+  - ☐ Nur Tabelle B. Der zweite Wert wächst immer um 4.
+  - ☐ Beide. In beiden Tabellen werden die Werte größer.
+
+## 7.6.1-P2: Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen.
+
+Grundlage, die F übt: Eine Tabelle durch Verdoppeln und Halbieren ergänzen und zwei Punkte ins Schaubild eintragen
+
+Baut auf: 7.6.1-P1 (Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.), 6.7.2-P2 (Ich kann Tabellen zu proportionalen Zuordnungen ergänzen.), 6.7.5-S2 (Ich kann am Schaubild Werte ablesen und Punkte eintragen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zum Doppelten gehört das Doppelte. Zur Hälfte gehört die Hälfte. *Beispiel:* Aus „3 → 12“ wird „6 → 24“ und „1 → 4“. *Lösungsschritt:* 2 ist das Doppelte von 1. Rechne 4 € · 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Meter kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Länge in m** | 1 | 2 | 4 |
+  |---|---|---|---|
+  | **Preis in €** | 4 | **8** | **16** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Pumpe läuft gleichmäßig. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 2 | 4 | 8 |
+  |---|---|---|---|
+  | **Wasser in l** | 40 | **80** | **160** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt eine proportionale Zuordnung. / Trage zu jeder Spalte einen Punkt ein. _(Bild: Wertetabelle: Anzahl Karren: 2 | 4 / Anzahl Steine: 80 | 160)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Karren“ bis 6 (ein Kästchen = 1), nach oben „Anzahl Steine“ bis 220 (ein Kästchen = 20))_ Lösung: **(2|80) (4|160)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Flasche kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Flaschen** | 1 | 2 | 4 | 5 |
+  |---|---|---|---|---|
+  | **Preis in €** | 1 | **2** | **4** | **5** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Fackel im Burghof braucht gleich viel Öl. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Fackeln** | 1 | 2 | 4 |
+  |---|---|---|---|
+  | **Öl in ml** | **200** | 400 | **800** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Pumpe läuft gleichmäßig. / Lies die Werte am Schaubild ab und ergänze die Tabelle. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Wasser in l“ bis 30 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (5|25))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 1 | 2 | 4 |
+  |---|---|---|---|
+  | **Wasser in l** | **5** | **10** | **20** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Zeilen mit derselben Zahl mal oder geteilt. *Beispiel:* Aus „3 → 12“ wird „6 → 24“ und „1 → 4“. *Lösungsschritt:* 2 ist das Doppelte von 1. Rechne 2,60 € · 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in kg** | 1 | 2 | 5 | 10 |
+  |---|---|---|---|---|
+  | **Preis in €** | 2,60 | **5,20** | **13** | **26** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Pumpe läuft gleichmäßig. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 2 | 4 | 6 | 10 |
+  |---|---|---|---|---|
+  | **Wasser in l** | 30 | **60** | **90** | **150** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt eine proportionale Zuordnung. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Anzahl Personen: 1 | 3 | 5 / Reis in g: 50 | 150 | 250)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Personen“ bis 7 (ein Kästchen = 1), nach oben „Reis in g“ bis 350 (ein Kästchen = 50))_ Lösung: **(1|50) (3|150) (5|250)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden durch den Nullpunkt? ☑ Ja ☐ Nein
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in kg** | 5 | 1 | 10 | 3 |
+  |---|---|---|---|---|
+  | **Preis in €** | 16 | **3,20** | **32** | **9,60** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Flasche kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Flaschen** | 1 | 3 | 6 | **9** |
+  |---|---|---|---|---|
+  | **Preis in €** | 1,90 | **5,70** | **11,40** | 17,10 |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Flasche kostet gleich viel. / 1 Flasche Saft kostet 2 €. / Trage die Punkte für 2, 4 und 5 Flaschen ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Flaschen“ bis 7 (ein Kästchen = 1), nach oben „Preis in €“ bis 14 (ein Kästchen = 2))_ Lösung: **(2|4) (4|8) (5|10)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden durch den Nullpunkt? ☑ Ja ☐ Nein
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Zeilen mit derselben Zahl mal oder geteilt. *Lösungsschritt:* 1 ist der 4. Teil von 4. Rechne 25 € : 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Meter kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Länge in m** | 4 | 1 | 3 | 10 |
+  |---|---|---|---|---|
+  | **Preis in €** | 25 | **6,25** | **18,75** | **62,50** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Liter kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Diesel in l** | 4 | 2 | 6 | 10 |
+  |---|---|---|---|---|
+  | **Preis in €** | 7,40 | **3,70** | **11,10** | **18,50** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt eine proportionale Zuordnung. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Gewicht in kg: 0,5 | 2 | 3,5 / Preis in €: 2 | 8 | 14)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Gewicht in kg“ bis 4,5 (ein Kästchen = 0,5), nach oben „Preis in €“ bis 18 (ein Kästchen = 2))_ Lösung: **(0,5|2) (2|8) (3,5|14)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden durch den Nullpunkt? ☑ Ja ☐ Nein
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Zug fährt immer gleich schnell. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 2 | 1 | 3 | **5** |
+  |---|---|---|---|---|
+  | **Strecke in km** | 250 | **125** | **375** | 625 |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 1 kg Walnüsse kostet 2,80 €. Jedes Gramm kostet gleich viel. / Ergänze die Tabelle. Achte auf die Einheit.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in g** | 1000 | 500 | 250 | 1500 |
+  |---|---|---|---|---|
+  | **Preis in €** | 2,80 | **1,40** | **0,70** | **4,20** |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in kg** | 4 | 6 | 10 | **1,5** |
+  |---|---|---|---|---|
+  | **Preis in €** | 12,80 | **19,20** | **32** | 4,80 |
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Zeilen mit derselben Zahl mal oder geteilt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in kg** | 2,5 | 1 | 4 | 7,5 |
+  |---|---|---|---|---|
+  | **Preis in €** | 6 | **2,40** | **9,60** | **18** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Pumpe läuft gleichmäßig. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 1,5 | 0,5 | 2,5 | **4** |
+  |---|---|---|---|---|
+  | **Wasser in l** | 12 | **4** | **20** | 32 |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / 1 kg Tomaten kostet 4 €. / Trage die Punkte für 1, 2,5, 3 und 3,5 kg ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Gewicht in kg“ bis 4,5 (ein Kästchen = 0,5), nach oben „Preis in €“ bis 18 (ein Kästchen = 2))_ Lösung: **(1|4) (2,5|10) (3|12) (3,5|14)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden durch den Nullpunkt? ☑ Ja ☐ Nein
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Meter kostet gleich viel. Elif hat nur das erste Wertepaar sicher: 6 m Stoff kosten 49,50 €. / Ergänze die Tabelle über einen gemeinsamen Teiler.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Länge in m** | 6 | 3 | 9 | 15 | 21 |
+  |---|---|---|---|---|---|
+  | **Preis in €** | 49,50 | **24,75** | **74,25** | **123,75** | **173,25** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Pumpe läuft gleichmäßig. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 2,5 | 5 | **7,5** | 12,5 |
+  |---|---|---|---|---|
+  | **Wasser in l** | 8 | **16** | 24 | **40** |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Zug fährt gleichmäßig 180 km in einer Stunde. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in min** | 60 | 20 | 40 | **100** |
+  |---|---|---|---|---|
+  | **Strecke in km** | **180** | **60** | **120** | 300 |
+
+
+## 7.6.2-R1: Ich kann mit dem Dreisatz rechnen.
+
+Grundlage, die F übt: Die Dreisatztabelle mit vorgegebenen Rechenpfeilen ausfüllen
+
+Baut auf: 7.6.1-P2 (Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen.), 6.7.6-R1 (Ich kann mit dem Dreisatz rechnen.), 6.5.4-D1 (Ich kann eine Dezimalzahl durch eine natürliche Zahl dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Aus „4 Hefte → 6 €“ wird mit „: 4“ die Zeile „1 Heft → 1,50 €“. *Lösungsschritt:* Rechne zuerst 30 € : 5. Rechne das Ergebnis dann mal 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Kinokarte kostet gleich viel. / 5 Kinokarten kosten 30 €. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Karten | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 Karten | 30 € |  |
+  | : 5 | 1 Karte | **6** € | : 5 |
+  | · 4 | 4 Karten | **24** € | · 4 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Zug fährt immer gleich schnell. / In 4 Stunden fährt der Zug 400 km. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Strecke | Rechenpfeil |
+  |---|---|---|---|
+  |  | 4 h | 400 km |  |
+  | : 4 | 1 h | **100** km | : 4 |
+  | · 2 | 2 h | **200** km | · 2 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Fackel im Burghof braucht gleich viel Öl. / 5 Fackeln brauchen 1000 ml Öl. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Fackeln | Öl | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 Fackeln | 1000 ml |  |
+  | : 5 | 1 Fackel | **200** ml | : 5 |
+  | · 4 | 4 Fackeln | **800** ml | · 4 |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jede Kinokarte kostet gleich viel. / 5 Kinokarten kosten 30 €. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Karten | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 Karten | 30 € |  |
+  | : 5 | 1 Karte | **6** € | : 5 |
+  | · 3 | 3 Karten | **18** € | · 3 |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 3 Kinokarten kosten 24 €. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Anzahl Karten | Preis: 3 Karten → 24 € / 1 Karte → 8 € / 5 Karten → ? €; Rechenpfeile : 3, dann · 5)_
+  - ☑ 5 Karten → 40 €
+  - ☐ 5 Karten → 120 €
+  - ☐ 5 Karten → 8 €
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. / 3 kg Tomaten kosten 9 €. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Gewicht | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 3 kg | 9 € |  |
+  | : 3 | 1 kg | **3** € | : 3 |
+  | · 4 | 4 kg | **12** € | · 4 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Aus „4 Hefte → 6 €“ wird mit „: 4“ die Zeile „1 Heft → 1,50 €“. *Lösungsschritt:* Rechne zuerst 16,50 € : 3. Rechne das Ergebnis dann mal 9.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Meter kostet gleich viel. / 3 m Stoff kosten 16,50 €. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Länge | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 3 m | 16,50 € |  |
+  | : **3** | 1 m | **5,50** € | : **3** |
+  | · **9** | 9 m | **49,50** € | · **9** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Zug fährt immer gleich schnell. / In 8 Stunden fährt der Zug 960 km. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Zeit | Strecke | Rechenpfeil |
+  |---|---|---|---|
+  |  | 8 h | 960 km |  |
+  | : **8** | 1 h | **120** km | : **8** |
+  | · **6** | 6 h | **720** km | · **6** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ben hat eine Dreisatztabelle ausgefüllt. / Kreuze an, was falsch ist. _(Bild: Dreisatztabelle Anzahl Flaschen | Preis: 2 Flaschen → 3,40 € / 1 Flasche → 6,80 € / 3 Flaschen → 20,40 €; Rechenpfeile links : 2, rechts · 2, dann · 3)_
+  - ☑ In der zweiten Zeile muss rechts auch geteilt werden.
+  - ☐ In der ersten Zeile stehen die Werte in der falschen Spalte.
+  - ☐ Die Tabelle stimmt.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Karren bringt gleich viele Steine zur Burg. / 3 Karren bringen 135 Steine zur Burg. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Karren | Anzahl Steine | Rechenpfeil |
+  |---|---|---|---|
+  |  | 3 Karren | 135 Steine |  |
+  | : **3** | 1 Karren | **45** Steine | : **3** |
+  | · **2** | 2 Karren | **90** Steine | · **2** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 10 m Stoff kosten 45 €. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Länge | Preis: 10 m → 45 € / 1 m → 4,50 € / 2 m → ? €; Rechenpfeile : 10, dann · 2)_
+  - ☐ 2 m → 4,50 €
+  - ☑ 2 m → 9 €
+  - ☐ 2 m → 90 €
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jedes Kilogramm kostet gleich viel. / 6 kg Trauben kosten 22,80 €. / Berechne den Preis für 9 kg Trauben. _(Bild: Dreisatztabelle Gewicht | Preis: 6 kg → 22,80 € / 1 kg → ? € / 9 kg → ? €; Rechenpfeile : 6, dann · 9)_ Lösung: **34,20 €**. Typische Fehler: 3,80 (dreisatz-zwischenwert), 15,20 (prop-antiproportional-gerechnet), 25,80 (prop-addiert), 205,20 (dreisatz-falsch-herum).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst auf 1 zurück. *Lösungsschritt:* Rechne 8,05 € : 7 und dann das Ergebnis mal 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jede Flasche kostet gleich viel. 7 Flaschen Saft kosten 8,05 €. / Berechne den Preis für 10 Flaschen Saft. Lösung: **11,50 €**. Typische Fehler: 1,15 (dreisatz-zwischenwert), 5,63 (prop-antiproportional-gerechnet), 11,05 (prop-addiert), 80,50 (dreisatz-falsch-herum).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Zug fährt immer gleich schnell. In 2,5 Stunden fährt der Zug 225 km. / Berechne die Strecke für 1,5 Stunden. Lösung: **135 km**. Typische Fehler: 45 (dreisatz-zwischenwert), 375 (prop-antiproportional-gerechnet), 224 (prop-addiert), 337,5 (dreisatz-falsch-herum).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. 10 kg Tomaten kosten 32 €. / Ergänze die Dreisatztabelle. Die mittlere Zeile rechnet auf 5 kg zurück, einen gemeinsamen Teiler. / Trage auch die Zahlen an den Rechenpfeilen ein.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Gewicht | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 kg | 32 € |  |
+  | : **2** | 5 kg | **16** € | : **2** |
+  | · **3** | 15 kg | **48** € | · **3** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jeder Liter kostet gleich viel. 5 l Diesel kosten 9,25 €. / Berechne den Preis für 10 l Diesel. Lösung: **18,50 €**. Typische Fehler: 1,85 (dreisatz-zwischenwert), 4,63 (prop-antiproportional-gerechnet), 14,25 (prop-addiert), 92,50 (dreisatz-falsch-herum).
+- `05` AFB II · _Argumentieren_ · Jede Kinokarte kostet gleich viel. 5 Kinokarten kosten 46,25 €. Mara rechnet 46,25 € : 5 und antwortet: „Für 4 Karten sind es 9,25 €.“ / Beurteile die Antwort.
+  - ☑ Falsch. 9,25 € ist der Wert für 1. Für 4 Karten sind es 37 €.
+  - ☐ Stimmt. Der Dreisatz hat nur zwei Zeilen.
+  - ☐ Stimmt. 46,25 € : 5 ist 9,25 €.
+  - ☐ Falsch. Für 4 Karten sind es 185 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jedes Kilogramm kostet gleich viel. 20 kg Trauben kosten 68 €. / Berechne den Preis für 16 kg Trauben. Lösung: **54,40 €**. Typische Fehler: 13,60 (dreisatz-zwischenwert), 85 (prop-antiproportional-gerechnet), 64 (prop-addiert), 1088 (dreisatz-falsch-herum).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst auf 0,5 l zurück.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jeder Liter kostet gleich viel. 3,5 l Diesel kosten 4,20 €. / Berechne den Preis für 1,5 l Diesel. Lösung: **1,80 €**. Typische Fehler: 0,60 (dreisatz-zwischenwert), 9,80 (prop-antiproportional-gerechnet), 2,20 (prop-addiert), 6,30 (dreisatz-falsch-herum).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jedes Kilogramm kostet gleich viel. 8 kg Tomaten kosten 19,60 €. / Berechne das Gewicht der Tomaten für 24,50 €. Lösung: **10 kg**. Typische Fehler: 2 (dreisatz-zwischenwert), 6,4 (prop-antiproportional-gerechnet), 12,9 (prop-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jedes Kilogramm kostet gleich viel. 12 kg Trauben kosten 39 €. / Bestimme mit der Dreisatztabelle, wie viele kg es für 52 € gibt. / Ergänze die Tabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Preis | Gewicht | Rechenpfeil |
+  |---|---|---|---|
+  |  | 39 € | 12 kg |  |
+  | : **3** | 13 € | **4** kg | : **3** |
+  | · **4** | 52 € | **16** kg | · **4** |
+
+- `04` AFB III · _Argumentieren_ · Jeder Meter kostet gleich viel. 12 m Stoff kosten 99 €. Mara rechnet für 16 m: „Das sind 4 m mehr, also 103 €.“ / Beurteile die Rechnung.
+  - ☐ Stimmt. Der Preis wird größer.
+  - ☐ Stimmt. Auf beiden Seiten kommt 4 dazu.
+  - ☐ Falsch. Richtig sind 33 €.
+  - ☑ Falsch. Mara hat addiert. Richtig sind 132 €.
+- `05` AFB II · _Argumentieren_ · Jeder Meter kostet gleich viel. 12 m Stoff kosten 99 €. Mia rechnet 99 € : 12 und antwortet: „Für 5 m sind es 8,25 €.“ / Beurteile die Antwort.
+  - ☐ Stimmt. 99 € : 12 ist 8,25 €.
+  - ☑ Falsch. 8,25 € ist der Wert für 1. Für 5 m sind es 41,25 €.
+  - ☐ Falsch. Für 5 m sind es 495 €.
+  - ☐ Stimmt. Der Dreisatz hat nur zwei Zeilen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Pumpe läuft gleichmäßig. In 3,5 Minuten pumpt die Pumpe 26,25 l Wasser. / Berechne die Zeit für 18,75 l Wasser. Lösung: **2,5 min**. Typische Fehler: 0,5 (dreisatz-zwischenwert), 4,9 (prop-antiproportional-gerechnet).
+
+## 7.6.2-R2: Ich kann Sachaufgaben mit dem Dreisatz lösen.
+
+Grundlage, die F übt: Eine Einkaufsaufgabe in der Dreisatztabelle mit vorgegebenen Rechenpfeilen lösen
+
+Baut auf: 7.6.2-R1 (Ich kann mit dem Dreisatz rechnen.), 6.7.6-R2 (Ich kann Sachaufgaben mit dem Dreisatz lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Aus „4 Hefte → 6 €“ wird mit „: 4“ die Zeile „1 Heft → 1,50 €“. *Lösungsschritt:* Rechne zuerst 10 € : 5. Rechne das Ergebnis dann mal 4.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Tom kauft auf dem Wochenmarkt Tomaten. / 5 kg Tomaten kosten 10 €. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Gewicht | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 kg | 10 € |  |
+  | : 5 | 1 kg | **2** € | : 5 |
+  | · 4 | 4 kg | **8** € | · 4 |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Im Schulbüro läuft der Drucker. / In 2 Minuten druckt der Drucker 40 Seiten. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Anzahl Seiten | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 min | 40 Seiten |  |
+  | : 2 | 1 min | **20** Seiten | : 2 |
+  | · 4 | 4 min | **80** Seiten | · 4 |
+
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Im Burghof werden am Abend Fackeln gefüllt. / 2 Fackeln brauchen 200 ml Öl. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Fackeln | Öl | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 Fackeln | 200 ml |  |
+  | : 2 | 1 Fackel | **100** ml | : 2 |
+  | · 3 | 3 Fackeln | **300** ml | · 3 |
+
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Tom kocht Reis für Gäste. / Für 2 Personen braucht das Rezept 200 g Reis. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Personen | Reis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 Personen | 200 g |  |
+  | : 2 | 1 Person | **100** g | : 2 |
+  | · 4 | 4 Personen | **400** g | · 4 |
+
+- `05` AFB II · _Modellieren_ · Für 2 Personen braucht das Rezept 200 g Reis. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Anzahl Personen | Reis: 2 Personen → 200 g / 1 Person → 100 g / 3 Personen → ? g; Rechenpfeile : 2, dann · 3)_
+  - ☑ 3 Personen → 300 g
+  - ☐ 3 Personen → 600 g
+  - ☐ 3 Personen → 100 g
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Emre kauft Stoff für ein Kostüm. / 4 m Stoff kosten 20 €. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Länge | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 4 m | 20 € |  |
+  | : 4 | 1 m | **5** € | : 4 |
+  | · 5 | 5 m | **25** € | · 5 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Aus „4 Hefte → 6 €“ wird mit „: 4“ die Zeile „1 Heft → 1,50 €“. *Lösungsschritt:* Rechne zuerst 40,50 € : 9. Rechne das Ergebnis dann mal 4.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Mara kauft Stoff für ein Kostüm. / 9 m Stoff kosten 40,50 €. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Länge | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 9 m | 40,50 € |  |
+  | : **9** | 1 m | **4,50** € | : **9** |
+  | · **4** | 4 m | **18** € | · **4** |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Im Schulbüro läuft der Drucker. / In 5 Minuten druckt der Drucker 75 Seiten. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Zeit | Anzahl Seiten | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 min | 75 Seiten |  |
+  | : **5** | 1 min | **15** Seiten | : **5** |
+  | · **8** | 8 min | **120** Seiten | · **8** |
+
+- `03` AFB II · _Modellieren_ · 3 Kinokarten kosten 19,50 €. / Paul kauft 10 Karten und zahlt mit 100 €. / Berechne das Rückgeld. _(Bild: Dreisatztabelle Anzahl Karten | Preis: 3 Karten → 19,50 € / 1 Karte → ? € / 10 Karten → ? €; Rechenpfeile : 3, dann · 10)_ Lösung: **35 €**. Typische Fehler: 65 (sach-schritt-vergessen), 93,50 (dreisatz-zwischenwert).
+- `04` AFB I · _Modellieren_ · **[Heftaufgabe]** Im Burghof werden am Abend Fackeln gefüllt. / 6 Fackeln brauchen 1500 ml Öl. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen. / Berechne das Öl für 7 Fackeln. _(Bild: Dreisatztabelle Anzahl Fackeln | Öl: 6 Fackeln → 1500 ml / 1 Fackel → ? ml / 7 Fackeln → ? ml; Rechenpfeile : 6, dann · 7)_ Lösung: **1750 ml**. Typische Fehler: 250 (dreisatz-zwischenwert), 1501 (prop-addiert), 10500 (dreisatz-falsch-herum).
+- `05` AFB II · _Modellieren_ · Jonas hat eine Dreisatztabelle ausgefüllt. / Kreuze an, was falsch ist. _(Bild: Dreisatztabelle Gewicht | Preis: 6 kg → 10,80 € / 1 kg → 64,80 € / 8 kg → 518,40 €; Rechenpfeile links : 6, rechts · 6, dann · 8)_
+  - ☐ Die Tabelle stimmt.
+  - ☐ In der ersten Zeile stehen die Werte in der falschen Spalte.
+  - ☑ In der zweiten Zeile muss rechts auch geteilt werden.
+- `06` AFB III · _Modellieren_ · Markt A: 4 Radiergummis kosten 3,60 €. / Markt B: 2 Radiergummis kosten 2,20 €. / Kreuze den günstigeren Markt an.
+  - ☐ Markt B. / Dort ist der Preis an der Kasse kleiner.
+  - ☐ Markt B. / 1 Radiergummi kostet dort 0,90 €.
+  - ☑ Markt A. / 1 Radiergummi kostet dort 0,90 €, im anderen Markt 1,10 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in dieselbe Einheit um: 1 kg sind 1000 g. *Lösungsschritt:* 1,5 kg sind 1500 g. Rechne über 100 g: 0,52 € : 2 = 0,26 €.
+
+- `01` AFB I · _Modellieren_ · Ben kauft im Hofladen Pistazien. 200 g kosten 0,52 €. Jedes Gramm kostet gleich viel. / Berechne den Preis für 1,5 kg. Achte auf die Einheiten. Lösung: **3,90 €**. Typische Fehler: 0,78 (einheiten-nicht-angeglichen), 0,26 (dreisatz-zwischenwert).
+- `02` AFB II · _Modellieren_ · Im Burghof werden am Abend Fackeln gefüllt. 12 Fackeln brauchen 1800 ml Öl. / Berechne das Öl für 16 Fackeln. Lösung: **2400 ml**. Typische Fehler: 600 (dreisatz-zwischenwert), 1350 (prop-antiproportional-gerechnet), 1804 (prop-addiert), 28800 (dreisatz-falsch-herum).
+- `03` AFB II · _Modellieren_ · Markt A: 12 Radiergummis kosten 11,40 €. / Markt B: 3 Radiergummis kosten 3 €. / Entscheide, welcher Markt günstiger ist, und begründe.
+  - ☑ Markt A. 1 Radiergummi kostet dort 0,95 €, im anderen Markt 1 €.
+  - ☐ Markt B. 1 Radiergummi kostet dort 0,95 €.
+  - ☐ Markt B. Dort ist der Preis an der Kasse kleiner.
+  - ☐ Beide Märkte sind gleich günstig.
+- `04` AFB I · _Modellieren_ · Ole fährt mit dem Rad gleichmäßig 12 km in einer Stunde. / Berechne die Strecke für 50 Minuten. Achte auf die Einheiten. Lösung: **10 km**. Typische Fehler: 600 (einheiten-nicht-angeglichen), 0,2 (dreisatz-zwischenwert), 12 (sach-schritt-vergessen).
+- `05` AFB II · _Modellieren_ · 6 kg Tomaten kosten 15,60 €. Paul kauft 9 kg und zahlt mit 50 €. / Berechne das Rückgeld. Lösung: **26,60 €**. Typische Fehler: 23,40 (sach-schritt-vergessen), 42,20 (dreisatz-zwischenwert).
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Lina kauft Stoff für ein Kostüm. 12 m Stoff kosten 90 €. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen. / Berechne den Preis für 9 m Stoff. Lösung: **67,50 €**. Typische Fehler: 22,50 (dreisatz-zwischenwert), 120 (prop-antiproportional-gerechnet), 87 (prop-addiert), 810 (dreisatz-falsch-herum).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Diesmal ist der erste Wert gesucht. Schreibe € in die linke Spalte der Dreisatztabelle und rechne über einen gemeinsamen Teiler.
+
+- `01` AFB I · _Modellieren_ · Emre kauft Kinokarten für die Familie. 15 Kinokarten kosten 138,75 €. / Berechne die Anzahl der Kinokarten für 111 €. Lösung: **12 Karten**. Typische Fehler: 3 (dreisatz-zwischenwert), 18,75 (prop-antiproportional-gerechnet).
+- `02` AFB II · _Modellieren_ · Ein Lieferwagen verbraucht gleichmäßig 5 l Diesel auf 100 km. 1 l Diesel kostet 1,70 €. / Berechne die Kosten für den Diesel auf 150 km. Lösung: **12,75 €**. Typische Fehler: 7,50 (sach-schritt-vergessen), 8,50 (dreisatz-zwischenwert), 2,55 (sach-falsche-rechnung).
+- `03` AFB II · _Argumentieren (+ Modellieren)_ · Ein Bootsverleih verlangt 4 € Grundgebühr und 2 € für jede Stunde. 5 h kosten also 14 €. Emre rechnet mit dem Dreisatz: „10 h kosten 28 €.“ / Beurteile die Rechnung.
+  - ☑ Falsch. Die Zuordnung ist nicht proportional. 10 h kosten 24 €.
+  - ☐ Falsch. 10 h kosten 20 €.
+  - ☐ Stimmt. Zur doppelten Zeit gehört der doppelte Preis.
+  - ☐ Falsch. 10 h kosten 32 €.
+  - ☐ Stimmt. Der Dreisatz gilt für jede Zuordnung.
+- `04` AFB III · _Modellieren_ · **[Heftaufgabe]** Emre kauft im Hofladen Trauben. 3,5 kg Trauben kosten 8,40 €. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen. / Berechne den Preis für 2,5 kg Trauben. Lösung: **6 €**. Typische Fehler: 1,20 (dreisatz-zwischenwert), 11,76 (prop-antiproportional-gerechnet), 7,40 (prop-addiert), 21 (dreisatz-falsch-herum).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Jonas kauft Stoff für ein Kostüm. 6 m Stoff kosten 37,50 €. Jonas hat 51 € und sagt: „Das reicht für 8 m.“ / Beurteile die Aussage.
+  - ☐ Falsch. 8 m kosten 300 €.
+  - ☐ Stimmt. 8 m kosten 12,50 €.
+  - ☐ Falsch. 8 m kosten 52 €.
+  - ☑ Stimmt. 8 m kosten 50 €.
+- `06` AFB III · _Modellieren_ · Ida kocht Nudeln. Für 4 Personen braucht das Rezept 300 g. 1 kg Nudeln kostet 3,60 €. Jedes Gramm kostet gleich viel. / Berechne den Preis der Nudeln für 14 Personen. Lösung: **3,78 €**. Typische Fehler: 1050 (sach-schritt-vergessen), 1,08 (sach-schritt-vergessen), 50,40 (einheiten-nicht-angeglichen).
+
+## 7.6.X1-S1: Ich kann mit einer Annahme und dem Dreisatz große Anzahlen und Größen schätzen.
+
+Grundlage, die F übt: Von 10 auf 100 hochrechnen, in der Dreisatztabelle mit vorgegebenen Rechenpfeilen
+
+Baut auf: 7.6.2-R1 (Ich kann mit dem Dreisatz rechnen.), 6.5.3-M1 (Ich kann eine Dezimalzahl mit einer natürlichen Zahl multiplizieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Links steht „· 10“. Dann steht rechts auch „· 10“. *Lösungsschritt:* Rechne zuerst 6 · 10. Rechne das Ergebnis dann mal 10.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Finn misst die eigenen Schritte. / 10 Schritte sind zusammen 6 m lang. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Schritte | Länge | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 Schritte | 6 m |  |
+  | · 10 | 100 Schritte | **60** m | · 10 |
+  | · 10 | 1000 Schritte | **600** m | · 10 |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Burgmauer wird ausgebessert. / In einer Reihe der Burgmauer liegen auf 1 m Länge 4 Steine. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Länge der Mauer | Anzahl Steine | Rechenpfeil |
+  |---|---|---|---|
+  |  | 1 m | 4 Steine |  |
+  | · 10 | 10 m | **40** Steine | · 10 |
+  | · 10 | 100 m | **400** Steine | · 10 |
+
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Ben fühlt den eigenen Puls. / In 1 Minute schlägt das Herz ungefähr 80-mal. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Anzahl Herzschläge | Rechenpfeil |
+  |---|---|---|---|
+  |  | 1 min | 80 Schläge |  |
+  | · 10 | 10 min | **800** Schläge | · 10 |
+  | · 6 | 60 min | **4800** Schläge | · 6 |
+
+- `04` AFB I · _Modellieren_ · 1 Seite im Buch hat ungefähr 30 Zeilen. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Anzahl Seiten | Anzahl Zeilen: 1 Seite → 30 Zeilen / 10 Seiten → 300 Zeilen / 100 Seiten → ? Zeilen; Rechenpfeile · 10, dann · 10)_
+  - ☑ 100 Seiten → 3000 Zeilen
+  - ☐ 100 Seiten → 310 Zeilen
+  - ☐ 100 Seiten → 300 Zeilen
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · In der Schatzkammer der Burg liegen viele gleiche Münzen. / 10 Münzen wiegen zusammen 80 g. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Münzen | Gewicht | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 Münzen | 80 g |  |
+  | · 10 | 100 Münzen | **800** g | · 10 |
+  | · 10 | 1000 Münzen | **8000** g | · 10 |
+
+- `06` AFB I · _Modellieren_ · Im Burgkeller stehen Kisten mit Äpfeln. / Tom zählt nur 1 Kiste. / Es gibt 30 gleiche Kisten. / Kreuze die passende Schätzung an. _(Bild: Wertetabelle: Anzahl Kisten: 1 / Anzahl Äpfel: 10)_
+  - ☐ ungefähr 10 Äpfel
+  - ☐ ungefähr 40 Äpfel
+  - ☑ ungefähr 300 Äpfel
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *Beispiel:* Links steht „· 10“. Dann steht rechts auch „· 10“. *Lösungsschritt:* Rechne zuerst 7 · 5. Rechne das Ergebnis dann mal 4.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Ben misst die eigenen Schritte. / 10 Schritte sind zusammen 7 m lang. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Schritte | Länge | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 Schritte | 7 m |  |
+  | · **5** | 50 Schritte | **35** m | · **5** |
+  | · **4** | 200 Schritte | **140** m | · **4** |
+
+- `02` AFB I · _Modellieren_ · In 1 Minute schlägt das Herz von Mara 84-mal. / Berechne die Anzahl der Herzschläge in 1 Stunde. / Runde das Ergebnis auf Hunderter. _(Bild: Dreisatztabelle Zeit | Anzahl Herzschläge: 1 min → 84 Schläge / 10 min → ? Schläge / 60 min → ? Schläge; Rechenpfeile · 10, dann · 6)_ Lösung: **5000 Schläge**. Typische Fehler: 5040 (ueberschlag-nicht-gerundet), 840 (dreisatz-zwischenwert).
+- `03` AFB II · _Modellieren_ · Mia schätzt mit dem Dreisatz: Körner in einer Tüte Reis. / Die Rechnung ergibt 47 260. / Kreuze die sinnvolle Angabe an.
+  - ☐ ungefähr 100 000
+  - ☑ ungefähr 47 000
+  - ☐ genau 47 260
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Mia geht 10 Schritte und misst 6 m. / Bestimme die Anzahl der Schritte für 180 m. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Länge | Anzahl Schritte | Rechenpfeil |
+  |---|---|---|---|
+  |  | 6 m | 10 Schritte |  |
+  | · **10** | 60 m | **100** Schritte | · **10** |
+  | · **3** | 180 m | **300** Schritte | · **3** |
+
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Die Burgmauer wird ausgebessert. / In einer Reihe der Burgmauer liegen auf 1 m Länge 4 Steine. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Länge der Mauer | Anzahl Steine | Rechenpfeil |
+  |---|---|---|---|
+  |  | 1 m | 4 Steine |  |
+  | · **20** | 20 m | **80** Steine | · **20** |
+  | · **5** | 100 m | **400** Steine | · **5** |
+
+- `06` AFB III · _Modellieren_ · Ole zählt die eigenen Atemzüge. / In 1 Minute atmet ein Mensch ungefähr 16-mal. / Berechne die Anzahl der Atemzüge in 1 Stunde. Lösung: **960 Atemzüge**. Typische Fehler: 160 (dreisatz-zwischenwert), 76 (prop-addiert), 1600 (einheiten-nicht-angeglichen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir die Größe vor oder vergleiche sie mit etwas, das du kennst. *Lösungsschritt:* Eine Annahme muss nicht genau sein, aber die Größenordnung muss passen.
+
+- `01` AFB I · _Modellieren_ · Elif will schätzen und braucht dafür die Höhe von einem Stockwerk. / Kreuze die passende Annahme an.
+  - ☐ 30 cm
+  - ☑ 3 m
+  - ☐ 30 m
+  - ☐ 3 km
+- `02` AFB II · _Modellieren_ · Ben schätzt die Anzahl der Schritte für einen Weg von 3 km. Für die Länge von einem Schritt stehen drei Annahmen zur Wahl: 5 cm, 50 cm oder 5 m. / Wähle die passende Annahme und berechne damit die Anzahl der Schritte. Lösung: **6000 Schritte**. Typische Fehler: 60000 (annahme-unpassend), 600 (annahme-unpassend), 60 (einheiten-nicht-angeglichen).
+- `03` AFB II · _Modellieren_ · Das Herz schlägt ungefähr 70-mal in 1 Minute. / Bestimme die Größenordnung für die Anzahl der Herzschläge an 1 Tag.
+  - ☐ ungefähr 10 Millionen
+  - ☐ ungefähr 1000
+  - ☐ ungefähr 1 Milliarde
+  - ☑ ungefähr 100 000
+- `04` AFB I · _Modellieren_ · Tom zählt eine Stichprobe: In 20 g Reis sind 1062 Körner. / Rechne auf 1 kg Reis hoch. Runde das Ergebnis auf Tausender. Lösung: **53000 Körner**. Typische Fehler: 53100 (ueberschlag-nicht-gerundet), 5310 (einheiten-nicht-angeglichen).
+- `05` AFB II · _Modellieren_ · Ein Stapel mit 500 Blatt Papier ist 5 cm hoch. / Berechne die Höhe von einem Stapel mit 200 000 Blatt. Gib das Ergebnis in Metern an. Lösung: **20 m**. Typische Fehler: 2000 (einheiten-nicht-angeglichen), 200 (einheiten-nicht-angeglichen), 5 (sach-schritt-vergessen).
+- `06` AFB III · _Modellieren_ · In der Bücherei stehen 20 gleiche Regale. Jedes Regal hat 6 Böden. Auf einem Boden stehen ungefähr 32 Bücher. / Schätze die Anzahl der Bücher. Runde das Ergebnis auf Tausender. Lösung: **4000 Bücher**. Typische Fehler: 3840 (ueberschlag-nicht-gerundet), 192 (sach-schritt-vergessen), 640 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Frage: Schätze zuerst einen Wert für einen Tag oder eine Seite und rechne dann mit dem Dreisatz hoch.
+
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** Im Heft: Schätze, wie viele Schritte du in einem Jahr gehst. Schreibe deine Annahmen und deine Rechnung auf. / Kreuze die Größenordnung von deinem Ergebnis an.
+  - ☐ ungefähr 200 Millionen
+  - ☐ ungefähr 20 000
+  - ☐ ungefähr 20 Milliarden
+  - ☑ ungefähr 2 Millionen
+- `02` AFB II · _Argumentieren (+ Modellieren)_ · Ali schätzt die Anzahl der Schritte auf dem Schulweg von 1200 m. Ali nimmt an: „Ein Schritt ist 3 m lang.“ Die Rechnung ergibt 400 Schritte. / Beurteile die Schätzung.
+  - ☐ Die Annahme passt nicht. Ein Schritt ist länger als 3 m, es sind also weniger Schritte.
+  - ☐ Die Annahme passt, aber die Rechnung nicht.
+  - ☐ Annahme und Rechnung passen. Beim Schätzen ist jede Annahme erlaubt.
+  - ☑ Die Rechnung passt, aber die Annahme nicht. Ein Schritt ist kürzer als 1 m, es sind also viel mehr Schritte.
+- `03` AFB II · _Modellieren_ · Ein Wasserhahn tropft gleichmäßig 40-mal in 1 Minute. 20 Tropfen sind ungefähr 1 ml Wasser. / Schätze die Wassermenge an 1 Tag in Millilitern. Runde das Ergebnis auf Hunderter. Lösung: **2900 ml**. Typische Fehler: 2880 (ueberschlag-nicht-gerundet), 57600 (sach-schritt-vergessen), 100 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Paul zählt morgens um 8 Uhr an der Straße vor der Schule 18 Autos in 1 Minute. Paul rechnet mit dem Dreisatz hoch: „An 1 Tag fahren hier 25 920 Autos vorbei.“ / Beurteile die Schätzung.
+  - ☑ Die Rechnung passt, aber die Stichprobe nicht. Nachts fahren viel weniger Autos als morgens um 8 Uhr.
+  - ☐ Die Schätzung passt. Mit einer Stichprobe darf man immer auf den ganzen Tag hochrechnen.
+  - ☐ Die Rechnung ist falsch. An 1 Tag sind es 432 Autos.
+  - ☐ Die Stichprobe ist zu groß. Eine Sekunde hätte gereicht.
+- `05` AFB II · _Modellieren_ · Finn schätzt die Anzahl der Schritte für 3 km. Ein Schritt ist zwischen 60 cm und 75 cm lang. / Bestimme die kleinste Anzahl von Schritten, die zu diesen Annahmen passt. Lösung: **4000 Schritte**. Typische Fehler: 5000 (sach-frage-verfehlt), 3000 (annahme-unpassend).
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Im Heft: Schätze, wie viele Wörter ein Buch mit 200 Seiten hat. Schreibe deine Annahmen und deine Rechnung auf. / Kreuze die Größenordnung von deinem Ergebnis an.
+  - ☐ ungefähr 500
+  - ☑ ungefähr 50 000
+  - ☐ ungefähr 500 Millionen
+  - ☐ ungefähr 5 Millionen
+
+## 7.6.3-A1: Ich kann erkennen, ob eine Zuordnung antiproportional ist.
+
+Grundlage, die F übt: An einer Wertetabelle prüfen, ob zum Doppelten die Hälfte gehört
+
+Baut auf: 7.6.1-P1 (Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.), 6.7.2-P1 (Ich kann erkennen, ob eine Zuordnung proportional ist.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional heißt: Zum Doppelten gehört die Hälfte. *Beispiel:* Bei „2 → 12“ und „4 → 6“ gehört zum Doppelten die Hälfte. *Lösungsschritt:* Vergleiche die Spalten für 1 und 2.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Ritter: 1 | 2 | 4 / Zeit in Tagen: 40 | 20 | 10)_
+  - ☐ Die Zuordnung ist nicht antiproportional.
+  - ☑ Die Zuordnung ist antiproportional.
+- `02` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Zeit in Tagen: 1 | 2 | 4 / Heu im Burgstall in kg: 19 | 16 | 10)_
+  - ☑ Die Zuordnung ist nicht antiproportional.
+  - ☐ Die Zuordnung ist antiproportional.
+- `03` AFB I · _Argumentieren_ · Alle Bagger arbeiten gleich schnell. / 1 Bagger braucht für die Baugrube 12 Tage. / Die Zuordnung ist antiproportional. / Kreuze die passende Zuordnung an. _(Bild: Wertetabelle: Anzahl Bagger: 1 / Zeit in Tagen: 12)_
+  - ☐ 2 Bagger → 11 Tage
+  - ☐ 2 Bagger → 24 Tage
+  - ☑ 2 Bagger → 6 Tage
+- `04` AFB I · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an. _(Bild: 2 Wertetabellen: Tabelle A: Anzahl Personen: 1 | 2 | 4 / Beitrag je Person in €: 10 | 20 | 40; Tabelle B: Anzahl Personen: 1 | 2 | 4 / Beitrag je Person in €: 40 | 20 | 10)_
+  - ☐ Tabelle A
+  - ☑ Tabelle B
+- `05` AFB II · _Argumentieren_ · Mara sagt: „Der zweite Wert wird kleiner. / Also ist die Zuordnung antiproportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Zeit in Tagen: 1 | 2 | 4 / Heu im Burgstall in kg: 19 | 14 | 4)_
+  - ☑ Falsch. / Zum Doppelten gehört nicht die Hälfte.
+  - ☐ Stimmt. / Der zweite Wert wird immer kleiner.
+  - ☐ Stimmt. / Zum Doppelten gehört die Hälfte.
+- `06` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Zeit in h: 1 | 2 | 4 / Strecke in km: 60 | 120 | 240)_
+  - ☑ Die Zuordnung ist nicht antiproportional.
+  - ☐ Die Zuordnung ist antiproportional.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional: Das Produkt der Wertepaare ist immer gleich. *Beispiel:* Bei „2 → 12“ und „4 → 6“ ist das Produkt beide Male 24. *Lösungsschritt:* Rechne 2 · 36 und 3 · 24.
+
+- `01` AFB I · _Argumentieren_ · Berechne für jede Spalte das Produkt. / Entscheide. _(Bild: Wertetabelle: Anzahl Schläuche: 2 | 3 | 6 / Zeit in min: 36 | 24 | 12)_
+  - ☐ Nicht antiproportional. / Der zweite Wert wird kleiner.
+  - ☑ Antiproportional. / Das Produkt ist immer 72.
+  - ☐ Nicht antiproportional. / Die Produkte sind verschieden.
+- `02` AFB I · _Argumentieren_ · Berechne für jede Spalte das Produkt. / Entscheide. _(Bild: Wertetabelle: Zeit in min: 2 | 3 | 6 / Wasser in der Wanne in l: 20 | 17 | 8)_
+  - ☐ Antiproportional. / Der zweite Wert ändert sich.
+  - ☐ Antiproportional. / Das Produkt ist immer gleich.
+  - ☑ Nicht antiproportional. / Die Produkte sind verschieden.
+- `03` AFB II · _Argumentieren_ · Der Flächeninhalt des Beets bleibt gleich. / Kreuze das Schaubild der antiproportionalen Zuordnung an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Länge in m“ bis 8 (ein Kästchen = 1), nach oben „Breite in m“ bis 8 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (8|4))_
+  - ☑ B _(Bild: Schaubild: nach rechts „Länge in m“ bis 8 (ein Kästchen = 1), nach oben „Breite in m“ bis 8 (ein Kästchen = 1); gekrümmte Kurve von (1,5|8) bis (8|1,5))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Länge in m“ bis 8 (ein Kästchen = 1), nach oben „Breite in m“ bis 8 (ein Kästchen = 1); Gerade von (0|8) bis (8|0))_
+- `04` AFB I · _Argumentieren_ · Jeder Ritter isst jeden Tag gleich viel. / Der Vorrat der Burg reicht für 2 Ritter 24 Tage. / Die Zuordnung ist antiproportional. / Kreuze die passende Zuordnung an. _(Bild: Wertetabelle: Anzahl Ritter: 2 / Zeit in Tagen: 24)_
+  - ☐ 8 Ritter → 18 Tage
+  - ☑ 8 Ritter → 6 Tage
+  - ☐ 8 Ritter → 96 Tage
+- `05` AFB II · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an.
+  - ☐ gefahrene Stationen → Stationen bis zum Ziel
+  - ☐ Anzahl der Kinder → Anzahl der Stühle im Zimmer
+  - ☑ Geschwindigkeit → Fahrzeit / Die Strecke bleibt gleich.
+- `06` AFB III · _Argumentieren_ · Lina sagt: „Der zweite Wert wird kleiner. / Also ist die Zuordnung antiproportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Anzahl Ritter: 2 | 5 | 10 / Zeit in Tagen: 20 | 8 | 4)_
+  - ☐ Falsch. / Die Zuordnung ist proportional.
+  - ☑ Stimmt. / Zum Doppelten gehört die Hälfte.
+  - ☐ Falsch. / Zum Doppelten gehört nicht die Hälfte.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer antiproportionalen Zuordnung hat jedes Wertepaar dasselbe Produkt. *Lösungsschritt:* Rechne zuerst 6 · 7.
+
+- `01` AFB I · _Argumentieren_ · Alle Helfer pflücken gleich schnell. 6 Helfer ernten die Apfelwiese in 7 Stunden ab. / Ergänze die Rechnungen mit dem gleichen Produkt. / 6 · 7 = ▢ / 7 · ▢ = 42 / ▢ · 3,5 = 42 _(Bild: Wertetabelle: Anzahl Helfer: 6 / Zeit in h: 7)_ Lösung: a = **42**, b = **6**, c = **12**
+- `02` AFB II · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Länge in m: 4 | 5 | 12 / Breite in m: 7,5 | 6 | 2,5)_
+  - ☐ Proportional. Zum Doppelten gehört das Doppelte.
+  - ☑ Antiproportional. Die Wertepaare sind produktgleich: immer 30.
+  - ☐ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Antiproportional. Der zweite Wert wird kleiner. Mehr muss man nicht prüfen.
+- `03` AFB II · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Zeit in min: 2 | 3 | 6 / Wasser in l: 10 | 15 | 30)_
+  - ☐ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Antiproportional. Beide Werte werden größer.
+  - ☑ Proportional. Der Quotient ist immer 5.
+  - ☐ Antiproportional. Die Wertepaare sind produktgleich: immer 20.
+- `04` AFB I · _Argumentieren_ · Die Strecke bleibt gleich. / Kreuze das Schaubild der antiproportionalen Zuordnung an.
+  - ☑ A _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); gekrümmte Kurve von (15|8) bis (80|1,5))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Linienzug (0|6) → (40|2) → (80|2))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (80|8))_
+  - ☐ D _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade von (0|8) bis (80|0))_
+- `05` AFB II · _Argumentieren_ · Jonas sagt: „Je größer der erste Wert, desto kleiner der zweite. Also ist die Zuordnung antiproportional.“ / Beurteile die Begründung mit der Tabelle. _(Bild: Wertetabelle: Zeit in Tagen: 2 | 3 | 6 / Heu im Burgstall in kg: 14 | 12 | 6)_
+  - ☑ Falsch. Die Produkte der Wertepaare sind verschieden. Die Zuordnung ist nicht antiproportional.
+  - ☐ Stimmt. „Je mehr, desto weniger“ gilt nur bei antiproportionalen Zuordnungen.
+  - ☐ Stimmt. Das Produkt ist immer 28.
+  - ☐ Falsch. Die Zuordnung ist proportional.
+- `06` AFB III · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an.
+  - ☐ Anzahl der Kinder → Anzahl der Stühle im Zimmer
+  - ☐ Alter eines Kindes → Körpergröße
+  - ☐ gefahrene Stationen → Stationen bis zum Ziel
+  - ☑ Anzahl der Ritter → Tage für den Vorrat Jeder Ritter isst gleich viel.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional: Das Produkt der Wertepaare ist immer gleich.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Anzahl gefahrener Stationen: 2 | 3 | 6 / Anzahl Stationen bis zum Ziel: 28 | 23 | 8)_
+  - ☐ Antiproportional. Der zweite Wert wird kleiner. Mehr muss man nicht prüfen.
+  - ☑ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Proportional. Der Quotient ist immer 14.
+  - ☐ Antiproportional. Die Wertepaare sind produktgleich: immer 56.
+- `02` AFB II · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Inhalt eines Kanisters in l: 3 | 10 | 12 / Anzahl Kanister: 60 | 18 | 15)_
+  - ☐ Antiproportional. Der zweite Wert wird kleiner. Mehr muss man nicht prüfen.
+  - ☑ Antiproportional. Die Wertepaare sind produktgleich: immer 180.
+  - ☐ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Proportional. Der Quotient ist immer 20.
+- `03` AFB II · _Argumentieren_ · Kreuze alle antiproportionalen Zuordnungen an.
+  - ☑ Anzahl der Bagger → Zeit für die Baugrube Alle Bagger arbeiten gleich schnell.
+  - ☐ Zeit → Akkuladung eines Handys
+  - ☐ Alter eines Kindes → Körpergröße
+  - ☐ Anzahl der Kinder → Anzahl der Stühle im Zimmer
+  - ☑ Geschwindigkeit → Fahrzeit Die Strecke bleibt gleich.
+- `04` AFB III · _Argumentieren_ · Lena sagt: „Je größer der erste Wert, desto kleiner der zweite. Also ist die Zuordnung antiproportional.“ / Beurteile die Begründung mit der Tabelle. _(Bild: Wertetabelle: Inhalt eines Kanisters in l: 5 | 6 | 10 / Anzahl Kanister: 12 | 10 | 6)_
+  - ☐ Stimmt. „Je mehr, desto weniger“ gilt nur bei antiproportionalen Zuordnungen.
+  - ☐ Falsch. Die Produkte der Wertepaare sind verschieden. Die Zuordnung ist nicht antiproportional.
+  - ☐ Falsch. Die Zuordnung ist proportional.
+  - ☑ Falsch. Die Begründung reicht nicht. Antiproportional ist die Zuordnung nur, weil das Produkt immer 60 ist.
+- `05` AFB II · _Argumentieren_ · Alle Bagger arbeiten gleich schnell. Drei der vier Wertepaare gehören zu einer antiproportionalen Zuordnung. / Kreuze das Wertepaar an, das nicht passt. _(Bild: Wertetabelle: Anzahl Bagger: 2 | 3 | 6 | 7 / Zeit in Tagen: 21 | 14 | 9 | 6)_
+  - ☐ 3 Bagger → 14 Tage
+  - ☐ 7 Bagger → 6 Tage
+  - ☐ 2 Bagger → 21 Tage
+  - ☑ 6 Bagger → 9 Tage
+- `06` AFB III · _Argumentieren_ · Zuordnung: Anzahl der Ritter → Tage, die der Vorrat reicht. / Kreuze die Bedingung an, unter der diese Zuordnung antiproportional ist.
+  - ☐ Beide Werte stehen in einer Tabelle.
+  - ☐ Der zweite Wert wird kleiner.
+  - ☑ Jeder Ritter isst jeden Tag gleich viel.
+  - ☐ Alle Maler arbeiten gleich schnell.
+
+## 7.6.3-A2: Ich kann Tabellen zu antiproportionalen Zuordnungen ergänzen und ihr Schaubild lesen.
+
+Grundlage, die F übt: Eine Tabelle durch Verdoppeln und Halbieren in Gegenrichtung ergänzen
+
+Baut auf: 7.6.3-A1 (Ich kann erkennen, ob eine Zuordnung antiproportional ist.), 6.7.2-P2 (Ich kann Tabellen zu proportionalen Zuordnungen ergänzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zum Doppelten gehört die Hälfte. Zur Hälfte gehört das Doppelte. *Beispiel:* Aus „2 → 12“ wird „4 → 6“ und „1 → 24“. *Lösungsschritt:* Vergleiche 6 mit 3. Rechne unten in die Gegenrichtung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Ritter isst jeden Tag gleich viel. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Ritter** | 3 | 6 | 12 |
+  |---|---|---|---|
+  | **Zeit in Tagen** | 8 | **4** | **2** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Flächeninhalt des Beets bleibt gleich. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Länge in m** | 3 | 6 | 12 |
+  |---|---|---|---|
+  | **Breite in m** | 4 | **2** | **1** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle Bagger arbeiten gleich schnell. / Das Schaubild zeigt die Zuordnung. / Lies den Wert für 12 Bagger ab. _(Bild: Schaubild: nach rechts „Anzahl Bagger“ bis 13 (ein Kästchen = 1), nach oben „Zeit in Tagen“ bis 13 (ein Kästchen = 1); Punkte (1|12), (2|6), (3|4), (4|3), (6|2), (12|1))_ Lösung: **1 Tage**. Typische Fehler: 12 (schaubild-achsen-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Ritter isst jeden Tag gleich viel. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Ritter** | 5 | 10 | 20 |
+  |---|---|---|---|
+  | **Zeit in Tagen** | **4** | **2** | 1 |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Ritter isst jeden Tag gleich viel. / Lies die Werte am Schaubild ab und ergänze die Tabelle. _(Bild: Schaubild: nach rechts „Anzahl Ritter“ bis 10 (ein Kästchen = 1), nach oben „Zeit in Tagen“ bis 10 (ein Kästchen = 1); Punkte (2|9), (3|6), (6|3), (9|2))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Ritter** | 2 | 9 |
+  |---|---|---|
+  | **Zeit in Tagen** | **9** | **2** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle Maler arbeiten gleich schnell. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Maler** | 1 | 2 | 4 |
+  |---|---|---|---|
+  | **Zeit in h** | **24** | 12 | **6** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gleich: 2 · 24. *Beispiel:* Bei „2 → 12“ ist das Produkt 24. Zu 4 gehört dann 24 : 4 = 6. *Lösungsschritt:* Teile das Produkt durch den gegebenen Wert der Spalte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle Maler arbeiten gleich schnell. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Maler** | 2 | 3 | 4 |
+  |---|---|---|---|
+  | **Zeit in h** | 24 | **16** | **12** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Flächeninhalt des Beets bleibt gleich. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Länge in m** | 3 | 4 | 6 | 8 |
+  |---|---|---|---|---|
+  | **Breite in m** | 16 | **12** | **8** | **6** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt eine antiproportionale Zuordnung. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Anzahl Bagger: 1 | 2 | 10 / Zeit in Tagen: 20 | 10 | 2)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Bagger“ bis 11 (ein Kästchen = 1), nach oben „Zeit in Tagen“ bis 22 (ein Kästchen = 2))_ Lösung: **(1|20) (2|10) (10|2)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☐ Ja ☑ Nein
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Flächeninhalt des Beets bleibt gleich. / Das Schaubild zeigt die Zuordnung. / Lies den Wert für 2 m ab. _(Bild: Schaubild: nach rechts „Länge in m“ bis 10 (ein Kästchen = 1), nach oben „Breite in m“ bis 20 (ein Kästchen = 2); gekrümmte Kurve von (2|18) bis (10|3,6))_ Lösung: **18 m**. Typische Fehler: 2 (schaubild-achsen-vertauscht), 9 (einteilung-uebersehen), 12 (tabelle-falsche-zeile).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Ritter isst jeden Tag gleich viel. / Der Vorrat der Burg reicht für 2 Ritter 30 Tage. / Ergänze die Rechnungen. / 2 · 30 = ▢ / 4 · ▢ = 60 / ▢ · 12 = 60 _(Bild: Wertetabelle: Anzahl Ritter: 2 / Zeit in Tagen: 30)_ Lösung: a = **60**, b = **15**, c = **5**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle teilen sich den festen Preis gleichmäßig. / Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Personen** | 2 | 3 | 4 | **6** |
+  |---|---|---|---|---|
+  | **Beitrag je Person in €** | 24 | **16** | **12** | 8 |
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gleich: 2 · 30. *Lösungsschritt:* Teile das Produkt durch den gegebenen Wert der Spalte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle Helfer pflücken gleich schnell. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Helfer** | 2 | 8 | 10 | 12 |
+  |---|---|---|---|---|
+  | **Zeit in h** | 30 | **7,5** | **6** | **5** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt eine antiproportionale Zuordnung. / Trage die vier Wertepaare als Punkte ein. _(Bild: Wertetabelle: Anzahl Schläuche: 1 | 2 | 3 | 4 / Zeit in min: 12 | 6 | 4 | 3)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Schläuche“ bis 13 (ein Kästchen = 1), nach oben „Zeit in min“ bis 13 (ein Kästchen = 1))_ Lösung: **(1|12) (2|6) (3|4) (4|3)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☐ Ja ☑ Nein
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Flächeninhalt des Beets bleibt gleich. Das Schaubild zeigt die Zuordnung. / Lies am Schaubild die Länge bei der Breite 2 m ab. _(Bild: Schaubild: nach rechts „Länge in m“ bis 11 (ein Kästchen = 1), nach oben „Breite in m“ bis 22 (ein Kästchen = 2); gekrümmte Kurve von (1|20) bis (11|1,818))_ Lösung: **10 m**. Typische Fehler: 2 (schaubild-achsen-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Maler arbeiten gleich schnell. 9 Maler streichen die Turnhalle in 5 Stunden. / Berechne die Zeit für 1 Maler. Lösung: **45 h**. Typische Fehler: 5 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle teilen sich den festen Preis gleichmäßig. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Personen** | 3 | 6 | **11** | **12** |
+  |---|---|---|---|---|
+  | **Beitrag je Person in €** | 22 | **11** | 6 | 5,50 |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Strecke bleibt gleich. Mit 120 km/h dauert die Fahrt 1 Stunde. / Zeichne das Schaubild der Zuordnung in dein Heft. Berechne dazu mindestens vier Wertepaare, trage sie ein und verbinde sie zu einer Kurve. / Gib den Wert für 60 km/h an und kontrolliere ihn an deiner Kurve. Lösung: **2 h**. Typische Fehler: 0,5 (anti-proportional-gerechnet), 120 (dreisatz-zwischenwert), 3 (tabelle-falsche-zeile).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gleich: 4 · 22,50.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle teilen sich den festen Preis gleichmäßig. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Personen** | **2** | 4 | 5 | **9** |
+  |---|---|---|---|---|
+  | **Beitrag je Person in €** | 45 | 22,50 | **18** | 10 |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Flächeninhalt des Beets bleibt gleich. Ein Beet mit der Länge 3 m ist 6 m breit. / Berechne die Länge bei der Breite 2 m. Lösung: **9 m**. Typische Fehler: 1 (anti-proportional-gerechnet), 2 (schaubild-achsen-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Aus jedem Schlauch fließt gleich viel Wasser. 2 Schläuche füllen das Becken in 12 Minuten. / Trage die Punkte für 2, 3, 6 und 12 Schläuche ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Anzahl Schläuche“ bis 13 (ein Kästchen = 1), nach oben „Zeit in min“ bis 26 (ein Kästchen = 2))_ Lösung: **(2|12) (3|8) (6|4) (12|2)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☐ Ja ☑ Nein
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Aus jedem Schlauch fließt gleich viel Wasser. Mia hat eine Tabelle zu dieser antiproportionalen Zuordnung geschrieben. Ein Wert in der zweiten Zeile ist falsch. / Bestimme den richtigen Wert. _(Bild: Wertetabelle: Anzahl Schläuche: 2 | 3 | 9 | 10 / Zeit in min: 45 | 30 | 12 | 9)_ Lösung: **10 min**. Typische Fehler: 12 (sach-frage-verfehlt), 90 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Der Flächeninhalt des Beets bleibt gleich. Das Produkt der Wertepaare ist immer 24. Sara sagt: „Wenn der erste Wert groß genug ist, wird der zweite Wert 0.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Bei 24 als erstem Wert ist der zweite Wert 0.
+  - ☑ Falsch. Das Produkt muss 24 bleiben. Mit 0 als zweitem Wert wäre das Produkt 0.
+  - ☐ Falsch. Der zweite Wert wird ab einer bestimmten Stelle wieder größer.
+  - ☐ Stimmt. Der zweite Wert wird immer kleiner und erreicht irgendwann 0.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Strecke bleibt gleich. Mit 60 km/h dauert die Fahrt 2 Stunden. / Zeichne das Schaubild der Zuordnung in dein Heft. Berechne dazu mindestens vier Wertepaare, trage sie ein und verbinde sie zu einer Kurve. / Gib den Wert für 40 km/h an und kontrolliere ihn an deiner Kurve. Lösung: **3 h**. Typische Fehler: 120 (dreisatz-zwischenwert), 4 (tabelle-falsche-zeile).
+
+## 7.6.4-U1: Ich kann mit dem umgekehrten Dreisatz rechnen.
+
+Grundlage, die F übt: Die Dreisatztabelle mit der Gegenrechnung an vorgegebenen Rechenpfeilen ausfüllen
+
+Baut auf: 7.6.3-A2 (Ich kann Tabellen zu antiproportionalen Zuordnungen ergänzen und ihr Schaubild lesen.), 7.6.2-R1 (Ich kann mit dem Dreisatz rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim umgekehrten Dreisatz rechnest du rechts die Gegenrechnung. *Beispiel:* Links steht „: 4“. Dann steht rechts „· 4“. *Lösungsschritt:* Rechne zuerst 2 h · 6. Teile das Ergebnis dann durch 4.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Alle Maler arbeiten gleich schnell. / 6 Maler streichen die Turnhalle in 2 Stunden. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Maler | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 6 Maler | 2 h |  |
+  | : 6 | 1 Maler | **12** h | · 6 |
+  | · 4 | 4 Maler | **3** h | : 4 |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Alle Zimmerleute arbeiten gleich schnell. / 4 Zimmerleute bauen die Zugbrücke in 5 Tagen. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Zimmerleute | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 4 Zimmerleute | 5 Tage |  |
+  | : 4 | 1 Zimmermann | **20** Tage | · 4 |
+  | · 5 | 5 Zimmerleute | **4** Tage | : 5 |
+
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Aus jedem Schlauch fließt gleich viel Wasser. / 5 Schläuche füllen das Becken in 4 Minuten. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Schläuche | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 5 Schläuche | 4 min |  |
+  | : 5 | 1 Schlauch | **20** min | · 5 |
+  | · 2 | 2 Schläuche | **10** min | : 2 |
+
+- `04` AFB I · _Modellieren_ · Aus jedem Schlauch fließt gleich viel Wasser. / 3 Schläuche füllen das Becken in 8 Minuten. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Anzahl Schläuche | Zeit: 3 Schläuche → 8 min / 1 Schlauch → 24 min / 2 Schläuche → ? min; Rechenpfeile links : 3, rechts · 3, dann links · 2, rechts : 2)_
+  - ☐ 2 Schläuche → 48 min
+  - ☐ 2 Schläuche → 24 min
+  - ☑ 2 Schläuche → 12 min
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Alle Helfer pflücken gleich schnell. / 2 Helfer ernten die Apfelwiese in 9 Stunden ab. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Helfer | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 Helfer | 9 h |  |
+  | : 2 | 1 Helfer | **18** h | · 2 |
+  | · 3 | 3 Helfer | **6** h | : 3 |
+
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Jeder Ritter isst jeden Tag gleich viel. / Der Vorrat der Burg reicht für 2 Ritter 20 Tage. / Ergänze die Dreisatztabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Anzahl Ritter | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 Ritter | 20 Tage |  |
+  | : 2 | 1 Ritter | **40** Tage | · 2 |
+  | · 4 | 4 Ritter | **10** Tage | : 4 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim umgekehrten Dreisatz rechnest du rechts die Gegenrechnung. *Beispiel:* Links steht „: 4“. Dann steht rechts „· 4“. *Lösungsschritt:* Rechne zuerst 10 h · 3. Teile das Ergebnis dann durch 6.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Alle Helfer pflücken gleich schnell. / 3 Helfer ernten die Apfelwiese in 10 Stunden ab. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Helfer | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 3 Helfer | 10 h |  |
+  | : **3** | 1 Helfer | **30** h | · **3** |
+  | · **6** | 6 Helfer | **5** h | : **6** |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Alle teilen sich den festen Preis gleichmäßig. / Bei 6 Personen zahlt jede Person 10 € für das Geschenk. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Personen | Beitrag je Person | Rechenpfeil |
+  |---|---|---|---|
+  |  | 6 Personen | 10 € |  |
+  | : **6** | 1 Person | **60** € | · **6** |
+  | · **10** | 10 Personen | **6** € | : **10** |
+
+- `03` AFB II · _Modellieren_ · Alle Bagger arbeiten gleich schnell. / Mara hat eine Dreisatztabelle ausgefüllt. / Kreuze an, was falsch ist. _(Bild: Dreisatztabelle Anzahl Bagger | Zeit: 4 Bagger → 10 Tage / 1 Bagger → 2,5 Tage / 10 Bagger → 25 Tage; Rechenpfeile : 4, dann · 10)_
+  - ☐ In der ersten Zeile stehen die Werte in der falschen Spalte.
+  - ☑ Rechts fehlt die Gegenrechnung.
+  - ☐ Die Tabelle stimmt.
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Alle Maler arbeiten gleich schnell. / 4 Maler streichen die Turnhalle in 12 Stunden. / Ergänze die Dreisatztabelle und die Rechenpfeile.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Maler | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 4 Maler | 12 h |  |
+  | : **4** | 1 Maler | **48** h | · **4** |
+  | · **2** | 2 Maler | **24** h | : **2** |
+
+- `05` AFB II · _Modellieren_ · Alle Zimmerleute arbeiten gleich schnell. / 4 Zimmerleute bauen die Zugbrücke in 9 Tagen. / Die letzte Zeile der Dreisatztabelle fehlt. / Kreuze die passende Zuordnung an. _(Bild: Dreisatztabelle Anzahl Zimmerleute | Zeit: 4 Zimmerleute → 9 Tage / 1 Zimmermann → 36 Tage / 6 Zimmerleute → ? Tage; Rechenpfeile links : 4, rechts · 4, dann links · 6, rechts : 6)_
+  - ☑ 6 Zimmerleute → 6 Tage
+  - ☐ 6 Zimmerleute → 36 Tage
+  - ☐ 6 Zimmerleute → 216 Tage
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Alle Maler arbeiten gleich schnell. / 2 Maler streichen die Turnhalle in 15 Stunden. / Im Heft: Schreibe den umgekehrten Dreisatz als Tabelle mit Rechenpfeilen. / Berechne die Zeit für 6 Maler. _(Bild: Dreisatztabelle Anzahl Maler | Zeit: 2 Maler → 15 h / 1 Maler → ? h / 6 Maler → ? h; Rechenpfeile links : 2, rechts · 2, dann links · 6, rechts : 6)_ Lösung: **5 h**. Typische Fehler: 45 (anti-proportional-gerechnet), 30 (dreisatz-zwischenwert), 11 (prop-addiert).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst auf 1 Schlauch zurück. Dabei wird der zweite Wert größer. *Lösungsschritt:* Rechne 13,5 min · 4 und teile das Ergebnis durch 3.
+
+- `01` AFB I · _Modellieren_ · Aus jedem Schlauch fließt gleich viel Wasser. 4 Schläuche füllen das Becken in 13,5 Minuten. / Berechne die Zeit für 3 Schläuche. Lösung: **18 min**. Typische Fehler: 10,125 (anti-proportional-gerechnet), 54 (dreisatz-zwischenwert), 14,5 (prop-addiert).
+- `02` AFB II · _Modellieren (+ Kommunizieren)_ · Alle Bagger arbeiten gleich schnell. 6 Bagger brauchen für die Baugrube 6 Tage. / Ergänze die Dreisatztabelle. Die mittlere Zeile rechnet auf 2 Bagger zurück, einen gemeinsamen Teiler. / Trage auch die Zahlen an den Rechenpfeilen ein.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Anzahl Bagger | Zeit | Rechenpfeil |
+  |---|---|---|---|
+  |  | 6 Bagger | 6 Tage |  |
+  | : **3** | 2 Bagger | **18** Tage | · **3** |
+  | · **4** | 8 Bagger | **4,5** Tage | : **4** |
+
+- `03` AFB II · _Modellieren_ · Ole fährt mit dem Auto zu den Großeltern. Die Strecke bleibt gleich. Mit 60 km/h dauert die Fahrt 1 Stunde. / Berechne die Fahrzeit mit 120 km/h in Minuten. Lösung: **30 min**. Typische Fehler: 120 (anti-proportional-gerechnet), 60 (sach-schritt-vergessen).
+- `04` AFB I · _Argumentieren (+ Modellieren)_ · Jeder Ritter isst jeden Tag gleich viel. Der Vorrat der Burg reicht für 9 Ritter 6 Tage. Ole rechnet 6 · 9 und antwortet: „Für 2 Ritter sind es 54 Tage.“ / Beurteile die Antwort.
+  - ☐ Stimmt. 6 · 9 ist 54.
+  - ☐ Falsch. Für 2 Ritter sind es 108 Tage.
+  - ☐ Stimmt. Der umgekehrte Dreisatz hat nur zwei Zeilen.
+  - ☑ Falsch. 54 Tage ist der Wert für 1 Ritter. Für 2 Ritter sind es 27 Tage.
+- `05` AFB II · _Modellieren_ · Die Strecke bleibt gleich. Mit 40 km/h dauert die Fahrt 10,5 Stunden. / Berechne die Fahrzeit mit 60 km/h. Lösung: **7 h**. Typische Fehler: 15,75 (anti-proportional-gerechnet), 21 (dreisatz-zwischenwert).
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Alle Zimmerleute arbeiten gleich schnell. 6 Zimmerleute bauen die Zugbrücke in 7 Tagen. / Im Heft: Schreibe den umgekehrten Dreisatz als Tabelle mit Rechenpfeilen. / Berechne die Zeit für 12 Zimmerleute. Lösung: **3,5 Tage**. Typische Fehler: 14 (anti-proportional-gerechnet), 42 (dreisatz-zwischenwert), 1 (prop-addiert).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Diesmal ist der erste Wert gesucht. Das Produkt 5 · 18 bleibt gleich. Teile es durch den bekannten zweiten Wert.
+
+- `01` AFB I · _Modellieren_ · Aus jedem Schlauch fließt gleich viel Wasser. 5 Schläuche füllen das Becken in 18 Minuten. / Berechne die Anzahl der Schläuche für 45 Minuten. Lösung: **2 Schläuche**. Typische Fehler: 12,5 (anti-proportional-gerechnet), 45 (schaubild-achsen-vertauscht), 90 (dreisatz-zwischenwert).
+- `02` AFB II · _Argumentieren (+ Modellieren)_ · Alle Maler arbeiten gleich schnell. 3 Maler streichen die Turnhalle in 15 Stunden. Emre rechnet für 5 Maler mit dem Dreisatz und erhält 25 h. / Beurteile die Rechnung.
+  - ☐ Falsch. Richtig sind 45 h.
+  - ☑ Falsch. Die Zuordnung ist antiproportional. Richtig sind 9 h.
+  - ☐ Falsch. Richtig sind 16 h, denn der Unterschied ist klein.
+  - ☐ Stimmt. Zum größeren ersten Wert gehört ein größerer zweiter Wert.
+- `03` AFB II · _Modellieren_ · Alle Zimmerleute arbeiten gleich schnell. 5 Zimmerleute bauen die Zugbrücke in 9 Tagen. 2 Zimmerleute fallen aus. / Berechne, wie viele Tage länger die Arbeit dann dauert. Lösung: **6 Tage**. Typische Fehler: 15 (sach-schritt-vergessen), 3,6 (anti-proportional-gerechnet), 2 (prop-addiert).
+- `04` AFB III · _Modellieren_ · Die Strecke bleibt gleich. Mit 40 km/h dauert die Fahrt 12 Stunden. / Berechne die Geschwindigkeit für eine Fahrzeit von 8 Stunden. Lösung: **60 km/h**. Typische Fehler: 8 (schaubild-achsen-vertauscht), 480 (dreisatz-zwischenwert).
+- `05` AFB II · _Modellieren_ · **[Heftaufgabe]** Die Strecke bleibt gleich. Mit 40 km/h dauert die Fahrt 6 Stunden. / Im Heft: Schreibe den umgekehrten Dreisatz als Tabelle mit Rechenpfeilen. / Berechne die Fahrzeit mit 30 km/h. Lösung: **8 h**. Typische Fehler: 4,5 (anti-proportional-gerechnet), 24 (dreisatz-zwischenwert), 16 (prop-addiert).
+- `06` AFB III · _Modellieren_ · Tom fährt mit dem Auto zu den Großeltern. Die Strecke bleibt gleich. Mit 40 km/h dauert die Fahrt 1,5 Stunden. / Berechne die Fahrzeit mit 90 km/h in Minuten. Lösung: **40 min**. Typische Fehler: 202,5 (anti-proportional-gerechnet), 90 (sach-schritt-vergessen), 60 (sach-frage-verfehlt).
+
+## 7.6.4-U2: Ich kann entscheiden, ob der Dreisatz oder der umgekehrte Dreisatz passt, und damit rechnen.
+
+Grundlage, die F übt: Entscheiden, ob zum Doppelten das Doppelte oder die Hälfte gehört
+
+Baut auf: 7.6.4-U1 (Ich kann mit dem umgekehrten Dreisatz rechnen.), 7.6.2-R2 (Ich kann Sachaufgaben mit dem Dreisatz lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche zwei Spalten: Was gehört zum Doppelten? *Beispiel:* Das Doppelte: proportional. Die Hälfte: antiproportional. *Lösungsschritt:* Vergleiche die Spalten für 1 und 2.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Zeit in min: 1 | 2 | 4 / Wasser in l: 10 | 20 | 40)_
+  - ☐ Antiproportional. / Zum Doppelten gehört die Hälfte.
+  - ☐ Keines von beiden.
+  - ☑ Proportional. / Zum Doppelten gehört das Doppelte.
+- `02` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Bagger: 3 | 6 | 12 / Zeit in Tagen: 4 | 2 | 1)_
+  - ☐ Proportional. / Zum Doppelten gehört das Doppelte.
+  - ☐ Keines von beiden.
+  - ☑ Antiproportional. / Zum Doppelten gehört die Hälfte.
+- `03` AFB I · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Alter in Jahren: 2 | 4 | 8 / Körpergröße in cm: 88 | 104 | 128)_
+  - ☐ Antiproportional. / Zum Doppelten gehört die Hälfte.
+  - ☑ Keines von beiden.
+  - ☐ Proportional. / Zum Doppelten gehört das Doppelte.
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Jeder Karren bringt gleich viele Steine zur Burg. / Entscheide zuerst: proportional oder antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Karren** | 2 | 4 | 8 |
+  |---|---|---|---|
+  | **Anzahl Steine** | 40 | **80** | **160** |
+
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Alle Helfer pflücken gleich schnell. / Entscheide zuerst: proportional oder antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Helfer** | 1 | 2 | 4 |
+  |---|---|---|---|
+  | **Zeit in h** | 16 | **8** | **4** |
+
+- `06` AFB I · _Argumentieren_ · Die Burgkapelle spielt ein Lied. / 2 Musiker spielen das Lied in 4 Minuten. / Elif rechnet für 4 Musiker: „Das Doppelte, also 8 Minuten.“ / Beurteile die Rechnung mit der Tabelle. _(Bild: Wertetabelle: Anzahl Musiker: 2 | 4 | 8 / Dauer des Lieds in min: 4 | 4 | 4)_
+  - ☑ Falsch. / Die Zuordnung ist nicht proportional.
+  - ☐ Falsch. / Richtig sind 2 Minuten.
+  - ☐ Stimmt. / Zum Doppelten gehört das Doppelte.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege zuerst: Wird der zweite Wert größer oder kleiner? *Beispiel:* Größer: Dreisatz. Kleiner: umgekehrter Dreisatz. *Lösungsschritt:* Die Zuordnung ist proportional. Rechne zuerst auf 1 kg zurück.
+
+- `01` AFB I · _Argumentieren_ · Jedes Kilogramm kostet gleich viel. / 6 kg Tomaten kosten 10,80 €. / Entscheide zuerst: proportional oder antiproportional. / Berechne den Preis für 9 kg Tomaten. _(Bild: Wertetabelle: Gewicht in kg: 6 / Preis in €: 10,80)_ Lösung: **16,20 €**. Typische Fehler: 7,20 (prop-antiproportional-gerechnet), 1,80 (dreisatz-zwischenwert), 13,80 (prop-addiert).
+- `02` AFB I · _Argumentieren_ · Alle Bagger arbeiten gleich schnell. / 3 Bagger brauchen für die Baugrube 12 Tage. / Entscheide zuerst: proportional oder antiproportional. / Berechne die Zeit für 2 Bagger. _(Bild: Wertetabelle: Anzahl Bagger: 3 / Zeit in Tagen: 12)_ Lösung: **18 Tage**. Typische Fehler: 8 (anti-proportional-gerechnet), 36 (dreisatz-zwischenwert), 13 (prop-addiert).
+- `03` AFB II · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Zeit in h: 1 | 2 | 4 / Preis in €: 9 | 13 | 21)_
+  - ☐ Antiproportional. / Zum Doppelten gehört die Hälfte.
+  - ☐ Proportional. / Zum Doppelten gehört das Doppelte.
+  - ☑ Keines von beiden.
+- `04` AFB I · _Argumentieren_ · Länge eines Schritts → Anzahl der Schritte / Die Strecke bleibt gleich. / Entscheide.
+  - ☑ antiproportional
+  - ☐ proportional
+  - ☐ keines von beiden
+- `05` AFB II · _Argumentieren_ · Benzin im Tank → Strecke / Das Auto verbraucht gleichmäßig. / Entscheide.
+  - ☑ proportional
+  - ☐ keines von beiden
+  - ☐ antiproportional
+- `06` AFB III · _Argumentieren_ · Ein Kind wächst. / Mit 2 Jahren ist das Kind 88 cm groß. / Sara rechnet für 4 Jahre: „Das Doppelte, also 176 cm.“ / Beurteile die Rechnung mit der Tabelle. _(Bild: Wertetabelle: Alter in Jahren: 2 | 4 | 8 / Körpergröße in cm: 88 | 104 | 128)_
+  - ☐ Stimmt. / Zum Doppelten gehört das Doppelte.
+  - ☐ Falsch. / Richtig sind 44 cm.
+  - ☑ Falsch. / Die Zuordnung ist nicht proportional.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege zuerst: Wird der zweite Wert größer oder kleiner? *Lösungsschritt:* Die Zuordnung ist antiproportional. Rechne zuerst 3 · 4.
+
+- `01` AFB I · _Argumentieren_ · Die Menge Wasser bleibt gleich. Das Wasser füllt 3 Kanister mit je 20 l. / Berechne die Anzahl der Kanister mit je 15 l. Lösung: **4 Kanister**. Typische Fehler: 2,25 (anti-proportional-gerechnet), 12 (dreisatz-zwischenwert), 8 (prop-addiert).
+- `02` AFB II · _Argumentieren_ · Die Pumpe läuft gleichmäßig. In 14 Minuten pumpt die Pumpe 112 l Wasser. / Berechne die Wassermenge für 8 Minuten. Lösung: **64 l**. Typische Fehler: 196 (prop-antiproportional-gerechnet), 16 (dreisatz-zwischenwert), 106 (prop-addiert).
+- `03` AFB II · _Argumentieren_ · Alter eines Baums → Höhe des Baums / Entscheide.
+  - ☑ keines von beiden: kein Dreisatz
+  - ☐ proportional: Dreisatz
+  - ☐ antiproportional: umgekehrter Dreisatz
+- `04` AFB I · _Argumentieren_ · 3 Helfer pflücken in 8 Stunden 480 kg Äpfel. Alle arbeiten gleich schnell. / Entscheide in jeder Zeile zwischen Dreisatz und umgekehrtem Dreisatz. Ergänze. / 3 Helfer pflücken in 4 Stunden ▢ kg Äpfel. / 2 Helfer brauchen für 480 kg Äpfel ▢ Stunden. Lösung: a = **240**, b = **12**
+- `05` AFB II · _Argumentieren_ · Die Burgkapelle spielt ein Lied. 2 Musiker spielen das Lied in 4 Minuten. / Noah bestimmt die Dauer mit 4 Musikern mit dem Dreisatz: „Das Doppelte, also 8 Minuten.“ / Beurteile die Rechnung.
+  - ☑ Falsch. Die Zuordnung ist weder proportional noch antiproportional. Das Lied dauert mit jeder Anzahl von Musikern gleich lang.
+  - ☐ Stimmt. Der Dreisatz passt zu jeder Zuordnung mit zwei Größen.
+  - ☐ Stimmt. Zum Doppelten gehört immer das Doppelte.
+  - ☐ Falsch. Die Zuordnung ist antiproportional. Richtig sind 2 Minuten.
+- `06` AFB III · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Entscheide. _(Bild: Wertetabelle: Anzahl Personen: 2 | 5 | 9 / Beitrag je Person in €: 45 | 18 | 10)_
+  - ☐ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Proportional. Die Wertepaare sind quotientengleich.
+  - ☑ Antiproportional. Die Wertepaare sind produktgleich.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe in jeder Zeile, welche Größe sich ändert und welche gleich bleibt.
+
+- `01` AFB I · _Argumentieren_ · 3 Bäcker backen in 6 Stunden 270 Brote. Alle arbeiten gleich schnell. / Entscheide in jeder Zeile zwischen Dreisatz und umgekehrtem Dreisatz. Ergänze. / 3 Bäcker backen in 3 Stunden ▢ Brote. / 2 Bäcker brauchen für 270 Brote ▢ Stunden. / 6 Bäcker backen in 6 Stunden ▢ Brote. Lösung: a = **135**, b = **9**, c = **540**
+- `02` AFB II · _Argumentieren_ · Jeder Ritter isst jeden Tag gleich viel. Der Vorrat der Burg reicht für 2 Ritter 63 Tage. Emre rechnet für 3 Ritter: 63 : 2 · 3 = 94,5. / Prüfe die Art der Zuordnung und bestimme den richtigen Wert für 3 Ritter. Lösung: **42 Tage**. Typische Fehler: 94,5 (anti-proportional-gerechnet), 126 (dreisatz-zwischenwert).
+- `03` AFB II · _Argumentieren_ · Hemden trocknen an der Leine. 2 Hemden trocknen in 3 Stunden. / Jonas bestimmt die Zeit für 4 Hemden mit dem Dreisatz: „Das Doppelte, also 6 Stunden.“ / Beurteile die Rechnung.
+  - ☐ Stimmt. Zum Doppelten gehört immer das Doppelte.
+  - ☐ Falsch. Die Zuordnung ist antiproportional. Richtig sind 1,5 Stunden.
+  - ☑ Falsch. Die Zuordnung ist weder proportional noch antiproportional. Jedes Hemd trocknet für sich. Die Zeit bleibt gleich.
+  - ☐ Stimmt. Der Dreisatz passt zu jeder Zuordnung mit zwei Größen.
+- `04` AFB III · _Argumentieren_ · Alle Maler arbeiten gleich schnell. 12 Maler streichen die Turnhalle in 3 Stunden. Ein Maler kostet 30 € je Stunde. / Berechne die Kosten, wenn 2 Maler die Arbeit erledigen. Lösung: **1080 €**. Typische Fehler: 540 (sach-schritt-vergessen), 60 (sach-schritt-vergessen), 30 (anti-proportional-gerechnet).
+- `05` AFB II · _Argumentieren_ · Kreuze alle Zuordnungen an, zu denen der umgekehrte Dreisatz passt.
+  - ☐ Benzin im Tank → Strecke Das Auto verbraucht gleichmäßig.
+  - ☐ Anzahl der Brötchen → Preis Jedes Brötchen kostet gleich viel.
+  - ☑ Anzahl der Pumpen → Zeit zum Leeren des Kellers Alle Pumpen sind gleich stark.
+  - ☐ Anzahl der Hemden → Zeit zum Trocknen
+  - ☑ Anzahl der Gewinner → Gewinn je Person Der Gewinn wird gleichmäßig geteilt.
+- `06` AFB III · _Argumentieren_ · Jeder Meter kostet gleich viel. 1,5 m Stoff kosten 2,40 €. / Berechne den Preis für 2,5 m Stoff. Lösung: **4 €**. Typische Fehler: 1,44 (prop-antiproportional-gerechnet), 0,80 (dreisatz-zwischenwert), 3,40 (prop-addiert).
+
+## 7.6.5-D1: Ich kann Zuordnungen als Text, Tabelle und Schaubild darstellen und Werte ablesen.
+
+Grundlage, die F übt: Einen Wert aus einer Wertetabelle oder an einem Punkt im Schaubild ablesen
+
+Baut auf: 7.6.1-P2 (Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen.), 7.6.3-A2 (Ich kann Tabellen zu antiproportionalen Zuordnungen ergänzen und ihr Schaubild lesen.), 6.7.1-D2 (Ich kann zwischen Text, Tabelle und Schaubild wechseln.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den ersten Wert in der oberen Zeile. *Beispiel:* Der zweite Wert steht direkt darunter. *Lösungsschritt:* Suche die Spalte mit 3.
+
+- `01` AFB I · _Kommunizieren_ · Jede Kinokarte kostet gleich viel. / Die Tabelle zeigt die Zuordnung. / Lies den Wert für 3 Karten ab. _(Bild: Wertetabelle: Anzahl Karten: 1 | 3 | 5 | 6 / Preis in €: 8 | 24 | 40 | 48)_ Lösung: **24 €**. Typische Fehler: 3 (schaubild-achsen-vertauscht), 8 (tabelle-falsche-zeile).
+- `02` AFB I · _Kommunizieren_ · Jeder Meter kostet gleich viel. / Das Schaubild zeigt die Zuordnung. / Lies den Wert für 3 m ab. _(Bild: Schaubild: nach rechts „Länge in m“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 30 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (5|25))_ Lösung: **15 €**. Typische Fehler: 3 (schaubild-achsen-vertauscht).
+- `03` AFB I · _Kommunizieren_ · Alle Helfer pflücken gleich schnell. / Die Tabelle zeigt die Zuordnung. / Lies den Wert für 6 Helfer ab. _(Bild: Wertetabelle: Anzahl Helfer: 2 | 3 | 6 / Zeit in h: 9 | 6 | 3)_ Lösung: **3 h**. Typische Fehler: 6 (schaubild-achsen-vertauscht).
+- `04` AFB I · _Kommunizieren_ · Alle Bagger arbeiten gleich schnell. / Das Schaubild zeigt die Zuordnung. / Lies den Wert für 2 Bagger ab. _(Bild: Schaubild: nach rechts „Anzahl Bagger“ bis 13 (ein Kästchen = 1), nach oben „Zeit in Tagen“ bis 13 (ein Kästchen = 1); Punkte (1|12), (2|6), (3|4), (4|3), (6|2), (12|1))_ Lösung: **6 Tage**. Typische Fehler: 2 (schaubild-achsen-vertauscht).
+- `05` AFB II · _Kommunizieren_ · Jedes Kilogramm kostet gleich viel. / Lies die Werte am Schaubild ab und ergänze die Tabelle. _(Bild: Schaubild: nach rechts „Gewicht in kg“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 22 (ein Kästchen = 2); Gerade durch den Nullpunkt von (0|0) bis (5|20))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Gewicht in kg** | 4 | 5 |
+  |---|---|---|
+  | **Preis in €** | **16** | **20** |
+
+- `06` AFB I · _Kommunizieren_ · Diese Werte gehören zusammen: / 2 min → 40 l, 4 min → 80 l. / Kreuze das passende Schaubild an.
+  - ☑ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 5 (ein Kästchen = 1), nach oben „Wasser in l“ bis 100 (ein Kästchen = 20); Gerade durch den Nullpunkt von (0|0) bis (4|80))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 5 (ein Kästchen = 1), nach oben „Wasser in l“ bis 100 (ein Kästchen = 20); Gerade durch den Nullpunkt von (0|0) bis (4|40))_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe für jeden Wert nach rechts und dann hoch zum Punkt. *Beispiel:* Links an der Achse liest du den zweiten Wert ab. *Lösungsschritt:* Beginne mit 1 Maler.
+
+- `01` AFB I · _Kommunizieren_ · Alle Maler arbeiten gleich schnell. / Lies die Werte am Schaubild ab und ergänze die Tabelle. _(Bild: Schaubild: nach rechts „Anzahl Maler“ bis 13 (ein Kästchen = 1), nach oben „Zeit in h“ bis 13 (ein Kästchen = 1); Punkte (1|12), (2|6), (3|4), (4|3), (6|2), (12|1))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Anzahl Maler** | 1 | 2 | 3 |
+  |---|---|---|---|
+  | **Zeit in h** | **12** | **6** | **4** |
+
+- `02` AFB I · _Kommunizieren_ · Das Schaubild zeigt eine proportionale Zuordnung. / Kreuze den passenden Satz an. _(Bild: Schaubild: nach rechts „Diesel in l“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 11 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (5|10))_
+  - ☑ 3 l Diesel kosten 6 €.
+  - ☐ 4 l Diesel kosten 6 €.
+  - ☐ 3 l Diesel kosten 7 €.
+- `03` AFB II · _Kommunizieren_ · Wertepaare einer antiproportionalen Zuordnung: / 30 km/h → 4 h, 20 km/h → 6 h. / Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (60|8))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade von (0|7) bis (70|0))_
+  - ☑ C _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); gekrümmte Kurve von (15|8) bis (80|1,5))_
+- `04` AFB I · _Kommunizieren_ · Der Zug fährt immer gleich schnell. / Das Schaubild zeigt die Zuordnung. / Bestimme am Schaubild den ersten Wert zu 300 km. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Strecke in km“ bis 550 (ein Kästchen = 50); Gerade durch den Nullpunkt von (0|0) bis (5|500))_ Lösung: **3 h**. Typische Fehler: 300 (schaubild-achsen-vertauscht).
+- `05` AFB II · _Kommunizieren_ · Die Tabelle zeigt eine Zuordnung. / Ergänze die Wertepaare. / 3 Ritter → ▢ Tage / ▢ Ritter → 8 Tage _(Bild: Wertetabelle: Anzahl Ritter: 2 | 3 | 6 | 9 / Zeit in Tagen: 36 | 24 | 12 | 8)_ Lösung: a = **24**, b = **9**
+- `06` AFB III · _Kommunizieren_ · Die Menge Wasser bleibt gleich. / Die Tabelle zeigt die Zuordnung. / Bestimme mit der Tabelle den ersten Wert zu 16 Kanister. _(Bild: Wertetabelle: Inhalt eines Kanisters in l: 2 | 4 | 5 | 10 / Anzahl Kanister: 40 | 20 | 16 | 8)_ Lösung: **5 l**. Typische Fehler: 16 (schaubild-achsen-vertauscht), 4 (tabelle-falsche-zeile).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Schaubild einer proportionalen Zuordnung ist eine Gerade durch den Nullpunkt. Du brauchst nur einen weiteren Punkt. *Lösungsschritt:* Trage den Punkt für 2 kg ein und zeichne die Gerade durch den Nullpunkt und diesen Punkt.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Jedes Kilogramm kostet gleich viel. 2 kg Tomaten kosten 4 €. / Zeichne das Schaubild der Zuordnung in dein Heft. Wähle die Einteilung der Achsen selbst. / Gib den Wert für 5 kg an und kontrolliere ihn an deinem Schaubild. Lösung: **10 €**. Typische Fehler: 2 (dreisatz-zwischenwert), 1,60 (prop-antiproportional-gerechnet), 7 (prop-addiert).
+- `02` AFB II · _Kommunizieren_ · Jeder Meter kostet gleich viel. 2 m Stoff kosten 10 €. / Kreuze das Schaubild an, das zu diesem Text passt.
+  - ☐ A _(Bild: Schaubild: nach rechts „Länge in m“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 25 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (4|10))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Länge in m“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 25 (ein Kästchen = 5); Gerade von (0|10) bis (4|20))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Länge in m“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 25 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (2|20))_
+  - ☑ D _(Bild: Schaubild: nach rechts „Länge in m“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 25 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (4|20))_
+- `03` AFB II · _Kommunizieren_ · Die Strecke bleibt gleich. / Lies die Werte am Schaubild ab und ergänze die Tabelle. _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 130 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 26 (ein Kästchen = 2); gekrümmte Kurve von (10|24) bis (130|1,846))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Geschwindigkeit in km/h** | 20 | 30 | 60 | **120** |
+  |---|---|---|---|---|
+  | **Fahrzeit in h** | **12** | **8** | **4** | 2 |
+
+- `04` AFB I · _Kommunizieren_ · Für ein Schaubild im Heft reichen die Werte der zweiten Größe bis 60 €. Die Achse nach oben soll 10 bis 12 Kästchen hoch werden. / Kreuze die passende Einteilung an.
+  - ☐ 1 Kästchen für 25 €
+  - ☐ 1 Kästchen für 1 €
+  - ☑ 1 Kästchen für 5 €
+  - ☐ 1 Kästchen für 60 €
+- `05` AFB II · _Kommunizieren_ · Jeder Meter kostet gleich viel. Das Schaubild zeigt die Zuordnung nur bis 5 m. / Bestimme am Schaubild den Wert für 1 und berechne den Wert für 15 m. _(Bild: Schaubild: nach rechts „Länge in m“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 30 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (5|25))_ Lösung: **75 €**. Typische Fehler: 5 (dreisatz-zwischenwert), 25 (sach-frage-verfehlt).
+- `06` AFB III · _Kommunizieren_ · **[Heftaufgabe]** Die Strecke bleibt gleich. Mit 120 km/h dauert die Fahrt 2 Stunden. / Zeichne das Schaubild der Zuordnung in dein Heft. Berechne dazu mindestens vier Wertepaare und wähle die Einteilung der Achsen selbst. / Gib den Wert für 20 km/h an und kontrolliere ihn an deiner Kurve. Lösung: **12 h**. Typische Fehler: 102 (prop-addiert).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Schaubild einer proportionalen Zuordnung ist eine Gerade durch den Nullpunkt. Du brauchst nur einen weiteren Punkt.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Der Zug fährt immer gleich schnell. In 4 Stunden fährt der Zug 340 km. / Zeichne das Schaubild der Zuordnung in dein Heft. Wähle die Einteilung der Achsen selbst. / Gib den Wert für 2,5 h an und kontrolliere ihn an deinem Schaubild. Lösung: **212,5 km**. Typische Fehler: 85 (dreisatz-zwischenwert), 544 (prop-antiproportional-gerechnet), 338,5 (prop-addiert).
+- `02` AFB II · _Kommunizieren_ · Der Flächeninhalt des Beets bleibt gleich. Das Schaubild zeigt nur einen Ausschnitt der Zuordnung. / Bestimme mit einem Wertepaar aus dem Schaubild das Produkt und berechne den Wert für 20 m. _(Bild: Schaubild: nach rechts „Länge in m“ bis 11 (ein Kästchen = 1), nach oben „Breite in m“ bis 22 (ein Kästchen = 2); gekrümmte Kurve von (1|20) bis (11|1,818))_ Lösung: **1 m**. Typische Fehler: 20 (dreisatz-zwischenwert), 100 (anti-proportional-gerechnet).
+- `03` AFB II · _Kommunizieren_ · Die Strecke bleibt gleich. Mit 40 km/h dauert die Fahrt 3 Stunden. / Kreuze das Schaubild an, das zu diesem Text passt.
+  - ☐ A _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (80|6))_
+  - ☑ B _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); gekrümmte Kurve von (15|8) bis (80|1,5))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); Gerade von (0|7) bis (70|0))_
+  - ☐ D _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 80 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 8 (ein Kästchen = 1); gekrümmte Kurve von (7,5|8) bis (80|0,75))_
+- `04` AFB III · _Kommunizieren_ · Jedes Kilogramm kostet gleich viel. Ida hat am Schaubild vier Wertepaare abgelesen: 1 kg → 4 €; 2 kg → 8 €; 4 kg → 8 €; 5 kg → 20 €. Ein zweiter Wert ist falsch. / Bestimme am Schaubild den richtigen Wert für dieses Wertepaar. _(Bild: Schaubild: nach rechts „Gewicht in kg“ bis 7 (ein Kästchen = 1), nach oben „Preis in €“ bis 26 (ein Kästchen = 2); Gerade durch den Nullpunkt von (0|0) bis (6|24))_ Lösung: **16 €**. Typische Fehler: 8 (einteilung-uebersehen), 4 (tabelle-falsche-zeile).
+- `05` AFB II · _Kommunizieren_ · Jedes Kilogramm kostet gleich viel. Das Schaubild zeigt die Zuordnung nur bis 5 kg. / Bestimme am Schaubild den Wert für 1 und berechne damit den ersten Wert zu 40 €. _(Bild: Schaubild: nach rechts „Gewicht in kg“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 11 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (5|10))_ Lösung: **20 kg**. Typische Fehler: 2 (dreisatz-zwischenwert), 5 (sach-frage-verfehlt).
+- `06` AFB III · _Kommunizieren_ · **[Heftaufgabe]** Die Strecke bleibt gleich. Mit 20 km/h dauert die Fahrt 15 Stunden. / Zeichne das Schaubild der Zuordnung in dein Heft. Berechne dazu mindestens vier Wertepaare und wähle die Einteilung der Achsen selbst. / Gib den Wert für 120 km/h an und kontrolliere ihn an deiner Kurve. Lösung: **2,5 h**. Typische Fehler: 90 (anti-proportional-gerechnet).
+
+## 7.6.5-D2: Ich kann begründen, ob eine Zuordnung proportional, antiproportional oder keines von beiden ist, und beurteilen, ob das Modell passt.
+
+Grundlage, die F übt: Mit „Zum Doppelten gehört …“ die Art einer Zuordnung an einer Tabelle wählen
+
+Baut auf: 7.6.5-D1 (Ich kann Zuordnungen als Text, Tabelle und Schaubild darstellen und Werte ablesen.), 7.6.4-U2 (Ich kann entscheiden, ob der Dreisatz oder der umgekehrte Dreisatz passt, und damit rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Proportional: eine Gerade durch den Nullpunkt. *Beispiel:* Antiproportional: eine gebogene Linie, die fällt. *Lösungsschritt:* Prüfe zuerst den Nullpunkt und dann die Form der Linie.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Diesel in l“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 11 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (5|10))_
+  - ☑ proportional
+  - ☐ keines von beiden
+  - ☐ antiproportional
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Länge in m“ bis 13 (ein Kästchen = 1), nach oben „Breite in m“ bis 13 (ein Kästchen = 1); gekrümmte Kurve von (1|12) bis (13|0,923))_
+  - ☐ keines von beiden
+  - ☐ proportional
+  - ☑ antiproportional
+- `03` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Entscheide. _(Bild: Schaubild: nach rechts „Gewicht in kg“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 22 (ein Kästchen = 2); Gerade von (0|4) bis (4|20))_
+  - ☑ keines von beiden
+  - ☐ proportional
+  - ☐ antiproportional
+- `04` AFB I · _Argumentieren_ · Die Zuordnung in der Tabelle ist antiproportional. / Kreuze die passende Begründung an. _(Bild: Wertetabelle: Anzahl Ritter: 1 | 2 | 4 / Zeit in Tagen: 24 | 12 | 6)_
+  - ☐ Der zweite Wert wird kleiner.
+  - ☐ Zum Doppelten gehört das Doppelte.
+  - ☑ Zum Doppelten gehört die Hälfte.
+- `05` AFB II · _Argumentieren_ · Die Zuordnung in der Tabelle ist proportional. / Kreuze die passende Begründung an. _(Bild: Wertetabelle: Zeit in min: 1 | 2 | 4 / Wasser in l: 20 | 40 | 80)_
+  - ☑ Zum Doppelten gehört das Doppelte.
+  - ☐ Beide Werte werden größer.
+  - ☐ Zum Doppelten gehört die Hälfte.
+- `06` AFB I · _Argumentieren_ · Mit 4 Jahren ist ein Kind 116 cm groß. / Ali rechnet: „Mit 8 Jahren sind es 232 cm.“ / Beurteile die Rechnung mit der Tabelle. _(Bild: Wertetabelle: Alter in Jahren: 4 | 8 / Körpergröße in cm: 116 | 146)_
+  - ☐ Stimmt. / Zum Doppelten gehört das Doppelte.
+  - ☐ Stimmt. / Kinder werden jedes Jahr größer.
+  - ☑ Falsch. / Ein Kind wächst nicht immer gleich viel.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Proportional: eine Gerade durch den Nullpunkt. *Beispiel:* Antiproportional: eine gebogene Kurve, die fällt. *Lösungsschritt:* Prüfe zuerst den Nullpunkt und dann die Form der Linie.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Schaubild: nach rechts „Diesel in l“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 11 (ein Kästchen = 1); Gerade durch den Nullpunkt von (0|0) bis (5|10))_
+  - ☐ Antiproportional. / Die Kurve fällt und berührt keine Achse.
+  - ☐ Keines von beiden. / Die Gerade geht nicht durch den Nullpunkt.
+  - ☑ Proportional. / Die Gerade geht durch den Nullpunkt.
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Schaubild: nach rechts „Geschwindigkeit in km/h“ bis 130 (ein Kästchen = 10), nach oben „Fahrzeit in h“ bis 26 (ein Kästchen = 2); gekrümmte Kurve von (10|24) bis (130|1,846))_
+  - ☐ Keines von beiden. / Die Gerade geht nicht durch den Nullpunkt.
+  - ☐ Proportional. / Die Gerade geht durch den Nullpunkt.
+  - ☑ Antiproportional. / Die Kurve fällt und berührt keine Achse.
+- `03` AFB II · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Wertetabelle: Zeit in h: 2 | 3 | 6 / Akkuladung in %: 26 | 21 | 6)_
+  - ☑ Keines von beiden. / Die Produkte sind verschieden.
+  - ☐ Antiproportional. / Der zweite Wert wird kleiner.
+  - ☐ Proportional. / Zum Doppelten gehört das Doppelte.
+- `04` AFB I · _Argumentieren_ · Mara pflückt 3 kg Kirschen in 15 Minuten. / Mara rechnet mit dem Dreisatz: 30 kg in 150 Minuten. / Beurteile das Ergebnis.
+  - ☐ Das Ergebnis ist falsch gerechnet.
+  - ☐ Die Rechnung passt immer.
+  - ☑ Die Rechnung passt nur bei gleichem Tempo.
+- `05` AFB II · _Argumentieren_ · Prüfe die Zahlen in der Tabelle. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Wertetabelle: Anzahl Schläuche: 2 | 3 | 9 / Zeit in min: 36 | 24 | 8)_
+  - ☑ Antiproportional. / Das Produkt ist immer 72.
+  - ☐ Keines von beiden. / Die Produkte sind verschieden.
+  - ☐ Antiproportional. / Der zweite Wert wird kleiner.
+- `06` AFB III · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an. _(Bild: 3 Wertetabellen: Tabelle A: Anzahl Schläuche: 2 | 4 | 6 / Zeit in min: 24 | 22 | 20; Tabelle B: Anzahl Schläuche: 2 | 4 | 6 / Zeit in min: 24 | 12 | 8; Tabelle C: Anzahl Schläuche: 2 | 4 | 6 / Zeit in min: 24 | 48 | 72)_
+  - ☐ Tabelle A
+  - ☑ Tabelle B
+  - ☐ Tabelle C
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne für jede Spalte das Produkt und den Quotienten. *Lösungsschritt:* Beginne mit den Spalten für 2 und 3.
+
+- `01` AFB I · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Wertetabelle: Anzahl Karten: 2 | 3 | 5 / Preis in €: 10 | 15 | 25)_
+  - ☑ Proportional. Die Wertepaare sind quotientengleich: immer 5.
+  - ☐ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
+  - ☐ Antiproportional. Die Wertepaare sind produktgleich: immer 20.
+  - ☐ Proportional. Beide Werte werden größer.
+- `02` AFB II · _Argumentieren_ · Zuordnung: Anzahl der Pumpen → Zeit zum Leeren des Kellers. / Kreuze die Antwort mit der richtigen Begründung an.
+  - ☐ Antiproportional. Jede Zuordnung mit „je mehr, desto weniger“ ist antiproportional.
+  - ☐ Proportional. Mehr Pumpen brauchen mehr Zeit.
+  - ☐ Keines von beiden. Die beiden Größen hängen nicht zusammen.
+  - ☑ Antiproportional. Die gleiche Arbeit wird auf mehr Pumpen verteilt.
+- `03` AFB II · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Wertetabelle: Zeit in h: 2 | 3 | 6 / Akkuladung in %: 18 | 15 | 6)_
+  - ☐ Proportional. Die Wertepaare sind quotientengleich: immer 9.
+  - ☑ Keines von beiden. Die Quotienten sind verschieden (9 und 5), die Produkte auch (36 und 45).
+  - ☐ Antiproportional. Die Wertepaare sind produktgleich: immer 36.
+  - ☐ Antiproportional. Der zweite Wert wird kleiner.
+- `04` AFB I · _Argumentieren_ · 6 Helfer räumen eine Halle in 4 Stunden auf. Alle arbeiten gleich schnell. Ali rechnet mit dem umgekehrten Dreisatz: „240 Helfer brauchen 6 Minuten.“ / Beurteile das Ergebnis.
+  - ☐ Das Modell passt für jede Anzahl von Helfern. Mehr Helfer sind immer entsprechend schneller.
+  - ☐ Das Modell passt für keine Anzahl. Mehr Helfer sind nie schneller.
+  - ☐ Das Ergebnis ist falsch gerechnet. 240 Helfer brauchen 160 Stunden.
+  - ☑ Rechnerisch passt das Ergebnis. In Wirklichkeit stehen sich so viele Helfer im Weg, das Modell passt dort nicht mehr.
+- `05` AFB II · _Argumentieren_ · Eine Sonnenblume wächst im Juni in 3 Wochen um 30 cm. Elif rechnet mit dem Dreisatz: „In 52 Wochen wächst sie um 520 cm.“ / Beurteile das Modell.
+  - ☐ Das Modell passt für jede Zeit. Zur 13-fachen Zeit gehört die 13-fache Höhe.
+  - ☐ Das Modell passt nie. Pflanzen wachsen antiproportional.
+  - ☐ Das Ergebnis ist falsch gerechnet. Richtig sind 82 cm.
+  - ☑ Das Modell passt nur für kurze Zeit. Eine Sonnenblume wächst nicht das ganze Jahr gleichmäßig.
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Prüfe das Schaubild. / Kreuze die Antwort mit der richtigen Begründung an. _(Bild: Schaubild: nach rechts „Gewicht in kg“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 22 (ein Kästchen = 2); Linienzug (0|0) → (2|8) → (4|10))_
+  - ☑ Keines von beiden. Die Linie hat einen Knick.
+  - ☐ Proportional. Die Linie beginnt im Nullpunkt.
+  - ☐ Proportional. Die Linie steigt.
+  - ☐ Antiproportional. Die Linie ist keine Gerade.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne für jede Spalte den Quotienten und vergleiche. Bedenke, dass gemessene Werte kleine Abweichungen haben.
+
+- `01` AFB I · _Argumentieren_ · An eine Feder werden Gewichte gehängt. Die Tabelle zeigt gemessene Werte. Mia sagt: „Proportional passt als Modell.“ / Beurteile die Aussage mit den Quotienten. _(Bild: Wertetabelle: Gewicht in kg: 2 | 4 | 6 | 8 / Verlängerung in cm: 2,9 | 6,1 | 9,2 | 12,2)_
+  - ☑ Stimmt. Die Quotienten sind nicht genau gleich, liegen aber alle nahe bei 1,5. Messwerte weichen immer etwas ab.
+  - ☐ Falsch. Die Quotienten sind nicht genau gleich. Ein Modell muss genau stimmen.
+  - ☐ Stimmt. Beide Werte werden größer. Mehr muss man nicht prüfen.
+  - ☐ Falsch. Die Produkte sind fast gleich. Antiproportional passt besser.
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Ben sagt: „Jede Gerade im Schaubild gehört zu einer proportionalen Zuordnung.“ / Beurteile die Aussage mit dem Schaubild. _(Bild: Schaubild: nach rechts „Diesel in l“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 11 (ein Kästchen = 1); Gerade von (0|2) bis (4|10))_
+  - ☐ Falsch. Geraden gehören immer zu antiproportionalen Zuordnungen.
+  - ☐ Stimmt. Zum Doppelten gehört bei jeder Geraden das Doppelte.
+  - ☑ Falsch. Das Schaubild ist ein Gegenbeispiel: Die Gerade geht nicht durch den Nullpunkt.
+  - ☐ Stimmt. Eine Gerade heißt proportional, eine Kurve heißt antiproportional.
+- `03` AFB II · _Argumentieren_ · Kreuze alle Aussagen an, die zu der Tabelle passen. _(Bild: Wertetabelle: Anzahl Ritter: 2 | 3 | 7 / Zeit in Tagen: 63 | 42 | 18)_
+  - ☑ Zum Dreifachen gehört ein Drittel.
+  - ☐ Im Schaubild liegen alle Punkte auf einer fallenden Geraden.
+  - ☑ Die Wertepaare sind produktgleich: immer 126.
+  - ☐ Zum ersten Wert 0 gehört der zweite Wert 126.
+  - ☐ Die Wertepaare sind quotientengleich.
+- `04` AFB III · _Argumentieren_ · Kreuze alle Aussagen an, die zu der Tabelle passen. _(Bild: Wertetabelle: Anzahl Flaschen: 2 | 3 | 6 / Preis in €: 8 | 12 | 24)_
+  - ☐ Zum Doppelten gehört die Hälfte.
+  - ☑ Die Wertepaare sind quotientengleich: immer 4.
+  - ☑ Im Schaubild liegen alle Punkte auf einer Geraden durch den Nullpunkt.
+  - ☑ Zum Dreifachen gehört das Dreifache.
+  - ☐ Die Wertepaare sind produktgleich.
+- `05` AFB II · _Argumentieren_ · Der Vorrat der Burg reicht für 80 Ritter 15 Tage. Jeder Ritter isst jeden Tag gleich viel. Jonas rechnet: „Für 1 Ritter reicht der Vorrat 1200 Tage.“ / Beurteile das Ergebnis.
+  - ☐ Das Ergebnis ist falsch gerechnet. Weniger Ritter brauchen mehr Vorrat.
+  - ☐ Das Modell passt für jede Zeit. Der Vorrat wird nur verteilt.
+  - ☐ Das Ergebnis ist falsch gerechnet. Für 1 Ritter reicht der Vorrat kürzer als für 80 Ritter.
+  - ☑ Rechnerisch passt das Ergebnis. In Wirklichkeit verdirbt in 1200 Tagen ein Teil des Vorrats, das Modell passt dort nicht mehr.
+- `06` AFB III · _Argumentieren_ · Ein Handyvertrag kostet einmal 10 € für die Anmeldung und dann 12 € für jeden Monat. Emre rechnet mit dem Dreisatz: „1 Monat kostet 22 €, also kosten 12 Monate 264 €.“ / Beurteile das Modell und bestimme die richtigen Kosten für 12 Monate. Lösung: **154 €**. Typische Fehler: 264 (grundgebuehr-uebersehen), 144 (sach-schritt-vergessen).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -5100,6 +6452,9 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
 | `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
 | `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `je-weniger-antiproportional` | Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze). | Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte? | Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst. |
+| `annahme-unpassend` | Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang). | Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel? | Du wählst beim Schätzen jetzt eine passende Annahme. |
+| `modell-ungeprueft` | Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist. | Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du. | Du prüfst jetzt zuerst die Art der Zuordnung. |
 | `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
 | `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
 | `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
@@ -5116,12 +6471,6 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.6.1-L1 Ich kann proportionale Zuordnungen erläutern und darstellen. Baut auf: nur Grundschulstoff
-- 7.6.2-L1 Ich kann proportionale Dreisatzberechnungen durchführen. Baut auf: nur Grundschulstoff
-- 7.6.X1-L1 Ich kann Ergebnisse mithilfe von Proportionen unter Anwendung des Dreisatzes berechnen. Baut auf: nur Grundschulstoff
-- 7.6.3-L1 Ich kann antiproportionale Zuordnungen erläutern und darstellen. Baut auf: nur Grundschulstoff
-- 7.6.4-L1 Ich kann antiproportionale Dreisatzberechnungen mit dem umgekehrten Dreisatz durchführen. Baut auf: nur Grundschulstoff
-- 7.6.5-L1 Ich kann Zuordnungen grafisch, tabellarisch und verbal darstellen. Baut auf: nur Grundschulstoff
 - 7.7.1-L1 Ich kann Anteile in der Prozentschreibweise notieren. Baut auf: nur Grundschulstoff
 - 7.7.2-L1 Ich kann den Unterschied zwischen absolutem und relativem Vergleich erklären. Baut auf: nur Grundschulstoff
 - 7.7.X1-L1 Ich kann mithilfe eines Prozentbandes Anteile an Längenmaßen bestimmen. Baut auf: nur Grundschulstoff
