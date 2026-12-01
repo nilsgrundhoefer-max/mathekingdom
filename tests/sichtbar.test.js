@@ -29,7 +29,7 @@ test('Fehlvorstellung: aktiv, nach drei richtigen ohne sie überwunden, beim Wie
   assert.equal(wieder.ueberwundenAm, zeit(6));
 });
 
-test('Hilfebedarf: nur Beispiel und Lösungsschritt zählen, viel ab der Hälfte, Trend ab sechs Aufgaben', () => {
+test('Hilfebedarf: nur Beispiel und Lösungsschritt zählen, viel ab der Hälfte, Trend ab zwölf Aufgaben', () => {
   const stand = neu();
   const mit = (karten) => v('A', { karten, hilfen: karten.length });
   stand.versuche.push(mit(['tipp']), mit(['tipp', 'beispiel']), mit([]));
@@ -44,6 +44,9 @@ test('Hilfebedarf: nur Beispiel und Lösungsschritt zählen, viel ab der Hälfte
   h = L.hilfebedarf(stand, 'A');
   assert.equal(h.bearbeitet, 8);
   assert.equal(h.viel, false, '2 von 8');
+  assert.equal(h.trend, null, 'Version 0.79: unter zwölf Aufgaben kein Trend, sonst stünden drei gegen drei');
+  stand.versuche.push(mit([]), mit([]), mit([]), mit([]));
+  h = L.hilfebedarf(stand, 'A');
   assert.equal(h.trend, 'weniger', `vorher ${h.vorher}, nachher ${h.nachher}`);
   // Alte Einträge ohne karten: hilfen = 2 heißt Tipp und Beispiel.
   assert.equal(L.brauchteHilfe({ hilfen: 2 }), true);
@@ -114,10 +117,15 @@ test('Heatmap nach Fehlvorstellung: nur Fehler, die vorkamen, nur aus den gewäh
   b.versuche.push(v('5.4.6-D1', { richtig: false, fehlvorstellungen: ['div-rest-vergessen'], t: zeit(5) }));
   const m = A.fehlvorstellungsMatrix([{ code: a.code, stand: a }, { code: b.code, stand: b }], pool, [lz]);
   assert.deepEqual(m.spalten.map((s) => s.fehlvorstellung), [f]);
-  assert.equal(m.spalten[0].aktiv, 1);
+  // Version 0.79: ein einzelnes Vorkommen ist noch kein typischer Fehler.
+  assert.equal(m.spalten[0].aktiv, 0);
+  assert.equal(m.spalten[0].einmal, 1);
   assert.equal(m.spalten[0].ueberwunden, 1);
-  assert.equal(m.zeilen[0].zellen[0].status, 'aktiv');
+  assert.equal(m.zeilen[0].zellen[0].status, 'einmal');
   assert.equal(m.zeilen[1].zellen[0].status, 'ueberwunden');
+  a.versuche.push(v(lz, { aufgabe: 'y', richtig: false, fehlvorstellungen: [f], t: zeit(2) }));
+  const m2 = A.fehlvorstellungsMatrix([{ code: a.code, stand: a }], pool, [lz]);
+  assert.equal(m2.zeilen[0].zellen[0].status, 'aktiv', 'in zwei verschiedenen Aufgaben');
   assert.ok(A.fehlvorstellungenZu(pool, [lz]).has(f));
   assert.equal(m.nieGezeigt, A.fehlvorstellungenZu(pool, [lz]).size - 1);
 });

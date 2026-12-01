@@ -81,6 +81,42 @@ test('Lernzielstand: unter dem Ziel geschafft ist ein eigener Stand ohne Siegel'
   assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'begonnen');
   s.unterZiel = { '5.3.1-K1': { mal: 1, niveau: 'G', t: vor(10) } };
   assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'unterziel');
-  s.lernziele['5.3.1-K1'] = { t: vor(1) };
-  assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'siegel');
+  s.lernziele['5.3.1-K1'] = { erreichtAm: vor(1) };
+  // Version 0.79: Nur eine Aufgabe im ersten Versuch richtig, also ein Siegel mit Anlauf.
+  s.versuche[0].versuche = 1;
+  assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'anlauf');
+  assert.equal(A.hatSiegel('anlauf'), true);
+  s.versuche.push({ t: vor(5), aufgabe: 'x-zweite', lernziel: '5.3.1-K1', niveau: 'G', richtig: true, versuche: 2 });
+  assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'anlauf', 'der zweite Versuch zählt nicht');
+  s.versuche.push({ t: vor(4), aufgabe: 'x-dritte', lernziel: '5.3.1-K1', niveau: 'G', richtig: true, versuche: 1 });
+  assert.equal(A.lernzielZustand(s, '5.3.1-K1'), 'siegel', 'zwei verschiedene Aufgaben im ersten Versuch');
+  // Aufgaben nach dem Siegel ändern nichts mehr.
+  const spaet = stand([[10, 'G', true]]);
+  spaet.versuche[0].versuche = 1;
+  spaet.lernziele['5.3.1-K1'] = { erreichtAm: vor(8) };
+  spaet.versuche.push({ t: vor(2), aufgabe: 'x-spaet', lernziel: '5.3.1-K1', niveau: 'G', richtig: true, versuche: 1 });
+  assert.equal(A.lernzielZustand(spaet, '5.3.1-K1'), 'anlauf');
+});
+
+test('Tempo-Vergleich (0.79): nur innerhalb derselben Niveaustufe, ab vier Kindern, nie für Ratende', () => {
+  // Drei Kinder auf G und eines auf E: Die Gruppe G ist zu klein, das Kind auf E hat keine Vergleichsgruppe.
+  const wenig = A.stundenTabelle([
+    { code: 'A', stand: stand([[30, 'G', true], [20, 'G', true], [10, 'G', true], [5, 'G', true], [4, 'G', true], [3, 'G', true]]) },
+    { code: 'B', stand: stand([[30, 'G', true], [20, 'G', true], [10, 'G', true]]) },
+    { code: 'C', stand: stand([[30, 'G', true], [20, 'G', true], [10, 'G', true]]) },
+    { code: 'D', stand: stand([[30, 'E', true]]) },
+  ], JETZT);
+  assert.ok(wenig.zeilen.every((x) => x.vergleich === null));
+  assert.equal(wenig.zeilen.find((x) => x.code === 'D').haupt, 'E');
+  // Ein ratendes Kind mit vielen Aufgaben bekommt keine Marke und hebt den Median der anderen nicht.
+  const rater = stand([]);
+  for (let i = 0; i < 12; i++) rater.versuche.push({ t: vor(30 - 2 * i), aufgabe: `r-${i}`, lernziel: '5.3.1-K1', niveau: 'G', richtig: false, versuche: 2, dauer: 5 });
+  const mit = A.stundenTabelle([
+    { code: 'R', stand: rater },
+    ...['A', 'B', 'C', 'D'].map((code) => ({ code, stand: stand([[30, 'G', true], [20, 'G', true], [10, 'G', true]]) })),
+  ], JETZT);
+  const r = mit.zeilen.find((x) => x.code === 'R');
+  assert.equal(r.raet, true);
+  assert.equal(r.vergleich, null);
+  assert.ok(mit.zeilen.every((x) => x.vergleich === null));
 });

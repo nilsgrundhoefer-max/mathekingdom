@@ -9,6 +9,15 @@ const median = (werte) => {
 const anteil = (teil, ganz) => (ganz ? teil / ganz : null);
 const minutenSeit = (zeit, jetzt) => (zeit ? Math.max(0, Math.round((new Date(jetzt) - new Date(zeit)) / 60000)) : null);
 
+// Version 0.79 (ADR 0067): Die Lösungsquote ist der Anteil der Bearbeitungen, die im ersten Versuch richtig waren.
+// Einstiegscheck und Rückblick zählen nicht mit. „Am Ende richtig“ zählt auch den zweiten Versuch.
+export const gewertet = (x) => !x.einstieg && !x.rueckblick;
+export const imErsten = (x) => x.richtig && x.versuche === 1;
+// Ab so vielen Bearbeitungen erscheint ein Urteil. Darunter steht „zu wenig Daten“.
+export const URTEIL_AB = 6;
+export const PRUEFEN_AB = 5;
+export const FEHLER_AKTIV_AB = 2;
+
 export const INAKTIV_MINUTEN = 5;
 export const RATEN_SEKUNDEN = 6;
 // „Lösungen durchgeklickt“ (ADR 0031): mindestens 5 der letzten 10 Aufgaben mit gesehener Lösung, jede in unter 30 Sekunden.
@@ -30,47 +39,63 @@ export function erzeugeCode(klasse, vorhandene, zufall = Math.random) {
 // ---------- Ein Schüler ----------
 export function kennzahlen(stand, zielniveau, jetzt) {
   const v = stand.versuche;
-  const geloest = v.filter((x) => x.richtig);
-  const zeiten = [stand.geaendert, stand.aktiv?.seit, v.at(-1)?.t].filter(Boolean).sort();
-  const letzte = zeiten.at(-1) ?? null;
+  const w = v.filter(gewertet);
+  const geloest = w.filter((x) => x.richtig);
+  // Gesehen: irgendein Lebenszeichen (auch das Speichern nach dem Anmelden). Still: seit der letzten Eingabe an einer Aufgabe.
+  const gesehen = [stand.geaendert, stand.aktiv?.seit, v.at(-1)?.t].filter(Boolean).sort().at(-1) ?? null;
+  const letzte = [stand.aktiv?.zuletzt, stand.aktiv?.seit, v.at(-1)?.t, stand.hilferuf?.seit].filter(Boolean).sort().at(-1) ?? gesehen;
   const ziel = L.NIVEAUS.indexOf(zielniveau);
-  const training = v.filter((x) => L.NIVEAUS.indexOf(x.niveau) < ziel).length;
+  // Unter dem Zielniveau arbeitet, wer das selbst tut. Brücke, Seitenblick und Sonderauftrag hat jemand geschickt.
+  const eigene = w.filter((x) => !x.bruecke && !x.seitenblick && !x.sonderauftrag);
+  const training = eigene.filter((x) => L.NIVEAUS.indexOf(x.niveau) < ziel).length;
+  const erster = w.filter(imErsten).length;
   return {
     siegel: L.siegel(stand), muenzen: stand.muenzen, rang: L.rang(L.rangSiegel(stand), L.titelform(stand)).name,
-    bearbeitet: v.length, geloest: geloest.length, quote: anteil(geloest.length, v.length),
-    ersterVersuch: anteil(v.filter((x) => x.richtig && x.versuche === 1).length, v.length),
+    bearbeitet: v.length, gewertet: w.length, geloest: geloest.length, quote: anteil(erster, w.length), amEnde: anteil(geloest.length, w.length),
+    ersterVersuch: anteil(erster, w.length),
     tipp: v.filter((x) => L.hatKarte(x, 'tipp')).length, beispiel: v.filter((x) => L.hatKarte(x, 'beispiel')).length, loesungsschritt: v.filter((x) => L.hatKarte(x, 'loesungsschritt')).length,
     hilfekaertchen: v.reduce((s, x) => s + x.hilfen, 0),
     hilferufe: stand.hilferufe.length + (stand.hilferuf ? 1 : 0),
     zeitMedian: median(v.map((x) => x.dauer)),
-    trainingAnteil: anteil(training, v.length),
-    letzteAktivitaet: letzte, minutenStill: minutenSeit(letzte, jetzt),
+    trainingAnteil: anteil(training, eigene.length), eigene: eigene.length,
+    letzteAktivitaet: letzte, minutenStill: minutenSeit(letzte, jetzt), minutenGesehen: minutenSeit(gesehen, jetzt),
     aktiveAufgabe: stand.aktiv?.aufgabe ?? null,
     niveauverlauf: v.map((x) => x.niveau),
     niveaus: { ...stand.niveau },
   };
 }
 
-// Auffälligkeiten, auf die die Lehrkraft schauen sollte.
-export function auffaelligkeiten(stand, zielniveau, jetzt, sitzungLaeuft = true) {
+// Raten (Version 0.79, eine Regel für alle Stellen): Unter den letzten zehn Bearbeitungen sind mindestens drei, bei denen der erste
+// Versuch falsch war und die je Versuch höchstens RATEN_SEKUNDEN gedauert haben. `ab` begrenzt auf die laufende Stunde.
+export const RATEN_AB = 3;
+export const geraten = (x) => !imErsten(x) && x.dauer != null && x.dauer <= RATEN_SEKUNDEN * Math.max(1, x.versuche ?? 1);
+export function ratenZahl(stand, ab = null) {
+  const liste = (ab == null ? stand.versuche : stand.versuche.filter((x) => new Date(x.t).getTime() >= ab)).slice(-10);
+  return { geraten: liste.filter(geraten).length, von: liste.length };
+}
+export const raetVermutlich = (stand, jetzt) => ratenZahl(stand, new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000).geraten >= RATEN_AB;
+
+// Auffälligkeiten, auf die die Lehrkraft schauen sollte. „Keine Eingabe“ gehört in den Bereich Jetzt (`mitInaktiv`),
+// nicht in die Förderliste.
+export function auffaelligkeiten(stand, zielniveau, jetzt, mitInaktiv = false) {
   const liste = [];
   const v = stand.versuche;
   const k = kennzahlen(stand, zielniveau, jetzt);
-  if (sitzungLaeuft && v.length && k.minutenStill >= INAKTIV_MINUTEN && k.minutenStill < 90) {
+  if (mitInaktiv && v.length && k.minutenStill >= INAKTIV_MINUTEN && k.minutenStill < 90) {
     liste.push({ art: 'inaktiv', text: `Seit ${k.minutenStill} Minuten keine Eingabe` });
   }
   const letzte = v.slice(-10);
-  const geraten = letzte.filter((x) => !x.richtig && x.dauer <= RATEN_SEKUNDEN).length;
+  const geratenZahl = letzte.filter(geraten).length;
   // Wer schnell falsch rät, bekommt schon „Rät vermutlich“. „Durchgeklickt“ erfasst vor allem das Lösungsschritt-Kärtchen.
   const geklickt = letzte.filter((x) => L.loesungGesehen(x) && (x.dauer ?? Infinity) < DURCHKLICKEN_SEKUNDEN);
-  if (geklickt.length >= DURCHKLICKEN_AB && geraten < 3) {
+  if (geklickt.length >= DURCHKLICKEN_AB && geratenZahl < RATEN_AB) {
     const am = new Date(geklickt.at(-1).t).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' });
     liste.push({ art: 'durchgeklickt', text: `Lösungen durchgeklickt: ${geklickt.length} der letzten ${letzte.length} Aufgaben mit gesehener Lösung, jede in unter ${DURCHKLICKEN_SEKUNDEN} Sekunden (zuletzt am ${am})` });
   }
-  if (geraten >= 3) liste.push({ art: 'raten', text: `Rät vermutlich: ${geraten} der letzten ${letzte.length} Aufgaben in wenigen Sekunden falsch` });
-  if (v.length >= 8 && k.trainingAnteil >= 0.6) liste.push({ art: 'training', text: `Arbeitet überwiegend unter dem Zielniveau (${Math.round(k.trainingAnteil * 100)} % Training)` });
+  if (geratenZahl >= RATEN_AB) liste.push({ art: 'raten', text: `Rät vermutlich: ${geratenZahl} der letzten ${letzte.length} Aufgaben in wenigen Sekunden falsch` });
+  if (k.eigene >= 8 && k.trainingAnteil >= 0.6) liste.push({ art: 'training', text: `Arbeitet überwiegend unter dem Zielniveau (${Math.round(k.trainingAnteil * 100)} % Training)` });
   const jeLernziel = new Map();
-  for (const x of v) jeLernziel.set(x.lernziel, (jeLernziel.get(x.lernziel) ?? 0) + 1);
+  for (const x of v.filter(gewertet)) jeLernziel.set(x.lernziel, (jeLernziel.get(x.lernziel) ?? 0) + 1);
   for (const [lz, n] of jeLernziel) {
     if (n >= 8 && !stand.lernziele[lz]) liste.push({ art: 'ohne-erfolg', lernziel: lz, text: `${n} Aufgaben zu ${lz} bearbeitet, Lernziel noch nicht erreicht` });
   }
@@ -104,14 +129,31 @@ export function lernzieleMitAufgaben(pool, index) {
     .map((l) => ({ ...l, kapitel: k.id, unterkapitel: u.id, milestone: u.titel, ...(u.ab && { ab: u.ab }), ...(u.pflicht && { pflicht: u.pflicht }) }))));
 }
 
-// Lernzielstand eines Schülers: siegel | aufzufrischen | wackelig | begonnen | offen.
+// Lernzielstand eines Schülers: gefestigt | siegel | anlauf | aufzufrischen | unterziel | wackelig | begonnen | offen.
 // Aufzufrischen: Siegel vorhanden, aber im Rückblick falsch gelöst (ADR 0014). Das Siegel bleibt.
 // Wackelig: mindestens WACKELIG_AB Aufgaben, davon weniger als die Hälfte gelöst, oder zwei Mal das Lösungsschritt-Kärtchen.
 export const WACKELIG_AB = L.WACKELIG_AB;
 // Aufgaben aus dem Einstiegscheck zählen für den Lernzielstand nicht (ADR 0014).
 // Unter dem Ziel geschafft (ADR 0052): auf einer Krone unter dem Zielniveau nachgewiesen, aber noch ohne Siegel.
+// Siegel mit Anlauf (Version 0.79, ADR 0067): Siegel vorhanden, aber von den verschiedenen Aufgaben, die bis zum Siegel richtig
+// gelöst wurden, waren weniger als zwei im ersten Versuch richtig. Nur die Lehrkraft sieht diese Stufe.
+export const ANLAUF_UNTER = 2;
+export function mitAnlauf(stand, lernzielId) {
+  const s = stand.lernziele[lernzielId];
+  if (!s) return false;
+  const bis = s.erreichtAm ?? null;
+  const erste = new Set();
+  let gezaehlt = 0;
+  for (const x of stand.versuche) {
+    if (x.lernziel !== lernzielId || x.einstieg || !x.richtig || (bis && x.t > bis)) continue;
+    gezaehlt++;
+    if (x.versuche === 1) erste.add(x.aufgabe);
+  }
+  // Ohne Protokoll (etwa übernommene Siegel) gibt es kein Urteil.
+  return gezaehlt > 0 && erste.size < ANLAUF_UNTER;
+}
 export function lernzielZustand(stand, lernzielId) {
-  if (stand.lernziele[lernzielId]) return stand.rueckblick?.[lernzielId]?.aufzufrischen ? 'aufzufrischen' : L.istGefestigt(stand, lernzielId) ? 'gefestigt' : 'siegel';
+  if (stand.lernziele[lernzielId]) return stand.rueckblick?.[lernzielId]?.aufzufrischen ? 'aufzufrischen' : L.istGefestigt(stand, lernzielId) ? 'gefestigt' : mitAnlauf(stand, lernzielId) ? 'anlauf' : 'siegel';
   if (L.unterZielGeschafft(stand, lernzielId)) return 'unterziel';
   if (!stand.versuche.some((x) => x.lernziel === lernzielId && !x.einstieg)) return 'offen';
   return L.istWackelig(stand, lernzielId) ? 'wackelig' : 'begonnen';
@@ -132,10 +174,10 @@ export function lernzielmatrix(staende, lernziele, zielniveaus) {
 
 export function lernzielStatistik(staende, lernziele) {
   return lernziele.map((l) => {
-    const v = staende.flatMap(({ stand }) => stand.versuche.filter((x) => x.lernziel === l.id));
+    const v = staende.flatMap(({ stand }) => stand.versuche.filter((x) => x.lernziel === l.id && gewertet(x)));
     return {
       lernziel: l.id, text: l.text, milestone: l.milestone,
-      bearbeitet: v.length, quote: anteil(v.filter((x) => x.richtig).length, v.length),
+      bearbeitet: v.length, quote: anteil(v.filter(imErsten).length, v.length), amEnde: anteil(v.filter((x) => x.richtig).length, v.length),
       zeitMedian: median(v.map((x) => x.dauer)), hilfenAnteil: anteil(v.filter((x) => x.hilfen > 0).length, v.length),
       schueler: staende.filter(({ stand }) => stand.versuche.some((x) => x.lernziel === l.id)).length,
       erreicht: staende.filter(({ stand }) => stand.lernziele[l.id]).length,
@@ -149,7 +191,7 @@ export function aufgabenStatistik(staende, mindestens = 3) {
   for (const { code, stand } of staende) for (const x of stand.versuche) {
     if (!je.has(x.aufgabe)) je.set(x.aufgabe, { aufgabe: x.aufgabe, lernziel: x.lernziel, niveau: x.niveau, bearbeitet: 0, geloest: 0, schueler: new Set(), dauern: [] });
     const e = je.get(x.aufgabe);
-    e.bearbeitet++; if (x.richtig) e.geloest++; e.schueler.add(code); e.dauern.push(x.dauer);
+    e.bearbeitet++; if (imErsten(x)) e.geloest++; e.schueler.add(code); e.dauern.push(x.dauer);
   }
   return [...je.values()].filter((e) => e.bearbeitet >= mindestens)
     .map((e) => ({ aufgabe: e.aufgabe, lernziel: e.lernziel, niveau: e.niveau, bearbeitet: e.bearbeitet, quote: e.geloest / e.bearbeitet, schueler: e.schueler.size, zeitMedian: median(e.dauern) }))
@@ -203,10 +245,12 @@ export function abgelaufeneHilferufe(staende, jetzt) {
 }
 
 // Woran arbeitet die Klasse gerade? Lernziele mit mehreren Schülern, die dort gerade wenig Erfolg haben.
-export function klasseHaengt(staende, index, mindestens = 3) {
+// Version 0.79: nur Bearbeitungen der laufenden Stunde, ohne Einstiegscheck. Ohne `jetzt` zählt alles (alte Aufrufe).
+export function klasseHaengt(staende, index, mindestens = 3, jetzt = null) {
   const je = new Map();
+  const grenze = jetzt == null ? -Infinity : new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   for (const { code, stand } of staende) {
-    const letzte = stand.versuche.slice(-3);
+    const letzte = stand.versuche.filter((x) => !x.einstieg && new Date(x.t).getTime() >= grenze).slice(-3);
     if (letzte.length < 2 || letzte.some((x) => x.richtig)) continue;
     const lz = letzte.at(-1).lernziel;
     if (!letzte.every((x) => x.lernziel === lz)) continue;
@@ -219,6 +263,8 @@ export function klasseHaengt(staende, index, mindestens = 3) {
 export const SITZUNG_MINUTEN = 90;   // ältere Daten zählen nicht mehr zur laufenden Stunde
 export const BLOCKIERT_FEHLVERSUCHE = 3;
 export const BLOCKIERT_MINUTEN = 5;
+// Gezählt wird seit der letzten richtig gelösten Aufgabe, nicht nur an der laufenden.
+const fehlText = (n) => (n === 1 ? '1 Fehlversuch seit der letzten richtigen Aufgabe' : `${n} Fehlversuche seit der letzten richtigen Aufgabe`);
 const KAERTCHEN = ['', '1 Hilfekärtchen gezogen', '2 Hilfekärtchen gezogen', '3 Hilfekärtchen gezogen'];
 
 // ---------- Wegstücke (ADR 0016) ----------
@@ -239,33 +285,37 @@ export function laesstNach(stand, jetzt) {
 export function livestatus(stand, zielniveau, jetzt) {
   if (!stand) return { status: 'fehlt', text: 'noch nie angemeldet' };
   const k = kennzahlen(stand, zielniveau, jetzt);
-  if (k.minutenStill == null || k.minutenStill >= SITZUNG_MINUTEN) return { status: 'fehlt', text: 'nicht angemeldet' };
+  if (k.minutenGesehen == null || k.minutenGesehen >= SITZUNG_MINUTEN) return { status: 'fehlt', text: 'nicht angemeldet' };
   const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   const heute = stand.versuche.filter((x) => new Date(x.t).getTime() >= grenze);
   // Fehlversuche in Folge: die laufende Aufgabe und alle ungelösten direkt davor.
   let fehl = stand.aktiv?.fehlversuche ?? 0, ungeloest = 0;
   for (let i = heute.length - 1; i >= 0 && !heute[i].richtig; i--) { fehl += heute[i].versuche; ungeloest++; }
-  const hilfen = stand.aktiv?.hilfen ?? 0;
+  // Der Tipp, der nach einem Fehlversuch von selbst aufgeht, ist kein gezogenes Kärtchen.
+  const hilfen = Math.max(0, (stand.aktiv?.hilfen ?? 0) - (stand.aktiv?.tippVonSelbst ? 1 : 0));
   const anAufgabe = stand.aktiv ? minutenSeit(stand.aktiv.seit, jetzt) : null;
   const aufgabe = stand.hilferuf?.aufgabe ?? stand.aktiv?.aufgabe ?? heute.at(-1)?.aufgabe ?? null;
   const lernziel = stand.aktiv ? null : heute.at(-1)?.lernziel ?? null;
-  const kontext = [KAERTCHEN[Math.min(hilfen, 3)], fehl ? `${fehl} Fehlversuche in Folge` : '', anAufgabe >= 2 ? `seit ${anAufgabe} min an dieser Aufgabe` : ''].filter(Boolean).join(', ');
+  const kontext = [KAERTCHEN[Math.min(hilfen, 3)], fehl ? fehlText(fehl) : '', anAufgabe >= 2 ? `seit ${anAufgabe} min an dieser Aufgabe` : ''].filter(Boolean).join(', ');
   const basis = { aufgabe, lernziel, kontext, fehlversuche: fehl, hilfen, minuten: anAufgabe };
   if (stand.hilferuf && !L.hilferufVeraltet(stand.hilferuf, jetzt)) {
     const anlass = stand.hilferuf.anlass ?? null;
     return { ...basis, status: 'hilfe', anlass, text: anlass && L.HILFERUF_GRUENDE[anlass] ? `braucht Hilfe: ${L.HILFERUF_GRUENDE[anlass].kurz}` : 'braucht Hilfe', seit: stand.hilferuf.seit, minuten: minutenSeit(stand.hilferuf.seit, jetzt) };
   }
+  // Raten wird vor „kommt nicht weiter“ geprüft: Wer schnell falsch tippt, hat fast immer drei Fehlversuche in Folge,
+  // braucht aber ein Gespräch über das Arbeiten und keine Erklärung.
+  const raet = raetVermutlich(stand, jetzt);
+  if (raet && !(anAufgabe != null && anAufgabe >= BLOCKIERT_MINUTEN)) return { ...basis, status: 'beobachten', raet: true, text: 'rät vermutlich' };
   if (fehl >= BLOCKIERT_FEHLVERSUCHE) return { ...basis, status: 'blockiert', text: 'kommt nicht weiter', seit: heute.at(-ungeloest)?.t ?? stand.aktiv?.seit };
   if (anAufgabe != null && anAufgabe >= BLOCKIERT_MINUTEN) return { ...basis, status: 'blockiert', text: `seit ${anAufgabe} min an einer Aufgabe`, seit: stand.aktiv.seit };
   if (!stand.aktiv && k.minutenStill >= INAKTIV_MINUTEN) return { ...basis, status: 'inaktiv', text: `still seit ${k.minutenStill} min` };
   if (heute.length === 0 && !stand.aktiv) return { ...basis, status: 'inaktiv', text: 'noch keine Aufgabe' };
   const letzte = heute.slice(-5);
-  const geraten = letzte.filter((x) => !x.richtig && x.dauer <= RATEN_SEKUNDEN).length;
-  if (geraten >= 3) return { ...basis, status: 'beobachten', text: 'rät vermutlich' };
+  if (raet) return { ...basis, status: 'beobachten', raet: true, text: 'rät vermutlich' };
   if (hilfen >= 1) return { ...basis, status: 'beobachten', text: KAERTCHEN[Math.min(hilfen, 3)] };
-  if (fehl >= 2) return { ...basis, status: 'beobachten', text: `${fehl} Fehlversuche in Folge` };
+  if (fehl >= 2) return { ...basis, status: 'beobachten', text: fehlText(fehl) };
   if (laesstNach(stand, jetzt)) return { ...basis, status: 'laesstnach', text: 'lässt nach' };
-  const quote = anteil(letzte.filter((x) => x.richtig).length, letzte.length);
+  const quote = anteil(letzte.filter(imErsten).length, letzte.length);
   if (letzte.length >= 3 && quote >= 0.8) return { ...basis, status: 'flow', text: 'im Flow' };
   return { ...basis, status: 'arbeitet', text: 'arbeitet' };
 }
@@ -284,7 +334,7 @@ export function fehlerHaeufung(staende, jetzt, mindestens = 3) {
   const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   const je = new Map();
   for (const { code, stand } of staende) for (const x of stand.versuche) {
-    if (new Date(x.t).getTime() < grenze) continue;
+    if (new Date(x.t).getTime() < grenze || x.einstieg) continue;
     for (const f of x.fehlvorstellungen ?? []) { if (!je.has(f)) je.set(f, new Set()); je.get(f).add(code); }
   }
   return [...je].filter(([, codes]) => codes.size >= mindestens).map(([fehlvorstellung, codes]) => ({ fehlvorstellung, codes: [...codes] }))
@@ -297,6 +347,8 @@ export function schnelllaeufer(staende, pool, index, zielniveaus, jetzt) {
   const liste = [];
   for (const { code, stand } of staende) for (const u of pool.kapitel.flatMap((k) => k.unterkapitel)) {
     if (L.milestoneStatus(index, stand, u) !== 'gemeistert') continue;
+    // Wer vermutlich rät, ist kein Schnellläufer (Version 0.79).
+    if (raetVermutlich(stand, jetzt)) continue;
     const fertig = u.lernziele.map((l) => stand.lernziele[l.id]?.erreichtAm).filter(Boolean).sort().at(-1);
     if (new Date(fertig).getTime() < grenze) continue;
     const ziel = zielVon(zielniveaus, code);
@@ -312,7 +364,7 @@ export const SELBSTEINSCHAETZUNG_AB = 3;
 export function selbsteinschaetzung(stand, pool) {
   const titel = new Map(pool.kapitel.flatMap((k) => k.unterkapitel).map((u) => [u.id, u.titel]));
   const liste = Object.entries(stand.einschaetzung ?? {}).map(([id, e]) => ({ meilenstein: id, titel: titel.get(id) ?? id, gewaehlt: e.gewaehlt, krone: e.krone ?? null,
-    abstieg: Boolean(e.abstieg), urteil: L.urteil(e), t: e.kroneAm ?? e.t })).sort((a, b) => String(a.t).localeCompare(String(b.t)));
+    abstieg: L.selbstAbgestiegen(e), urteil: L.urteil(e), t: e.kroneAm ?? e.t })).sort((a, b) => String(a.t).localeCompare(String(b.t)));
   const bewertet = liste.filter((x) => x.urteil);
   const zahl = (u) => bewertet.filter((x) => x.urteil === u).length;
   const unter = zahl('unterschaetzt'), ueber = zahl('ueberschaetzt'), passend = zahl('passend');
@@ -330,23 +382,55 @@ export function unterschaetzer(staende, pool, zielniveaus, folge = 3) {
   });
 }
 
-// ---------- Anforderungsbereiche und Wirkung der Hilfen ----------
+// Kann mehr (Version 0.79, ADR 0067): dreimal in Folge unterschätzt, oder die letzten zwei gemeisterten Meilensteine auf dem
+// Zielniveau mit mindestens 80 % im ersten Versuch. Wer schon auf E steht, vermutlich rät oder gerade an einem Lernziel wackelt, steht nicht in der Liste.
+export const KANN_MEHR_QUOTE = 0.8;
+export function kannMehr(staende, pool, index, zielniveaus, jetzt) {
+  const unter = new Map(unterschaetzer(staende, pool, zielniveaus).map((x) => [x.code, x]));
+  const liste = [];
+  for (const { code, stand } of staende) {
+    const ziel = zielVon(zielniveaus, code);
+    const naechstes = L.NIVEAUS[L.NIVEAUS.indexOf(ziel) + 1] ?? null;
+    if (!naechstes || ratenZahl(stand).geraten >= RATEN_AB) continue;
+    // Wer gerade an einem Lernziel wackelt, bekommt keinen Vorschlag nach oben.
+    if (pool.kapitel.some((k) => k.unterkapitel.some((u) => u.lernziele.some((l) => lernzielZustand(stand, l.id) === 'wackelig')))) continue;
+    const gruende = [];
+    if (unter.has(code)) gruende.push('hat sich dreimal in Folge unterschätzt');
+    const gemeistert = pool.kapitel.flatMap((k) => k.unterkapitel).filter((u) => !u.extra && L.milestoneStatus(index, stand, u) === 'gemeistert')
+      .map((u) => {
+        const ids = new Set(u.lernziele.map((l) => l.id));
+        const v = stand.versuche.filter((x) => ids.has(x.lernziel) && gewertet(x) && L.NIVEAUS.indexOf(x.niveau) >= L.NIVEAUS.indexOf(ziel));
+        const fertig = u.lernziele.map((l) => stand.lernziele[l.id]?.erreichtAm).filter(Boolean).sort().at(-1) ?? '';
+        return { titel: u.titel, fertig, n: v.length, quote: anteil(v.filter(imErsten).length, v.length) };
+      }).sort((a, b) => String(a.fertig).localeCompare(String(b.fertig))).slice(-2);
+    if (gemeistert.length === 2 && gemeistert.every((m) => m.n >= URTEIL_AB && m.quote >= KANN_MEHR_QUOTE)) {
+      gruende.push(`„${gemeistert[0].titel}“ und „${gemeistert[1].titel}“ auf ${ziel} mit ${Math.round(gemeistert[0].quote * 100)} % und ${Math.round(gemeistert[1].quote * 100)} % im ersten Versuch`);
+    }
+    if (gruende.length) liste.push({ code, zielniveau: ziel, naechstes, gruende });
+  }
+  return liste;
+}
+
+// ---------- Anforderungsbereiche und Nutzung der Hilfen ----------
 // Lösungsquote je Anforderungsbereich: { 1: { bearbeitet, quote }, 2: …, 3: … }
 export function afbProfil(stand, index) {
   const je = { 1: [0, 0], 2: [0, 0], 3: [0, 0] };
   for (const x of stand.versuche) {
     const afb = index.aufgabe.get(x.aufgabe)?.afb;
     if (!je[afb]) continue;
-    je[afb][0]++; if (x.richtig) je[afb][1]++;
+    if (!gewertet(x)) continue;
+    je[afb][0]++; if (imErsten(x)) je[afb][1]++;
   }
-  return Object.fromEntries(Object.entries(je).map(([afb, [n, r]]) => [afb, { bearbeitet: n, quote: anteil(r, n) }]));
+  // Unter URTEIL_AB Bearbeitungen gibt es keine Quote: Eine einzige Aufgabe ergäbe 0 % oder 100 %.
+  return Object.fromEntries(Object.entries(je).map(([afb, [n, r]]) => [afb, { bearbeitet: n, quote: n >= URTEIL_AB ? anteil(r, n) : null }]));
 }
-export function hilfenWirkung(stand) {
-  const ohne = stand.versuche.filter((x) => !x.hilfen), mit = stand.versuche.filter((x) => x.hilfen);
-  return {
-    ohne: { bearbeitet: ohne.length, quote: anteil(ohne.filter((x) => x.richtig).length, ohne.length) },
-    mit: { bearbeitet: mit.length, quote: anteil(mit.filter((x) => x.richtig).length, mit.length) },
-  };
+// Nutzung der Hilfekärtchen (Version 0.79, ADR 0067): Wie oft wurde welches Kärtchen gezogen, und wie oft war die Aufgabe
+// danach gelöst? Kein Vergleich mit Aufgaben ohne Kärtchen: Kärtchen zieht, wer schon feststeckt.
+export function hilfenNutzung(stand) {
+  const w = stand.versuche.filter(gewertet);
+  const mit = w.filter((x) => x.hilfen > 0);
+  const je = Object.fromEntries(L.KARTEN.map((k) => { const v = w.filter((x) => L.hatKarte(x, k)); return [k, { gezogen: v.length, danachGeloest: v.filter((x) => x.richtig).length }]; }));
+  return { bearbeitet: w.length, mit: mit.length, danachGeloest: mit.filter((x) => x.richtig).length, je };
 }
 export function fehlerVon(stand) {
   const je = new Map();
@@ -366,7 +450,7 @@ export function aufgabenAudit(staende, index, mindestens = 3) {
   for (const { stand } of staende) {
     for (const x of stand.versuche) {
       const e = eintrag(x.aufgabe);
-      e.bearbeitet++; if (x.richtig) e.geloest++; if (x.richtig && x.versuche === 1) e.erster++; e.dauern.push(x.dauer);
+      e.bearbeitet++; if (x.richtig) e.geloest++; if (imErsten(x)) e.erster++; e.dauern.push(x.dauer);
       const falsche = x.richtig ? (x.eingaben ?? []).slice(0, -1) : x.eingaben ?? [];
       for (const f of falsche) { const t = alsText(f); if (t && t !== '?') e.falsch.set(t, (e.falsch.get(t) ?? 0) + 1); }
     }
@@ -376,11 +460,11 @@ export function aufgabenAudit(staende, index, mindestens = 3) {
     const [antwort, anzahl] = [...e.falsch].sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
     const falscheGesamt = [...e.falsch.values()].reduce((s, n) => s + n, 0);
     const a = index.aufgabe.get(e.aufgabe);
-    return { aufgabe: e.aufgabe, lernziel: a?.lernziel ?? null, niveau: a?.niveau ?? null, afb: a?.afb ?? null, bearbeitet: e.bearbeitet, geloest: e.geloest, erster: e.erster, quote: anteil(e.geloest, e.bearbeitet),
+    return { aufgabe: e.aufgabe, lernziel: a?.lernziel ?? null, niveau: a?.niveau ?? null, afb: a?.afb ?? null, bearbeitet: e.bearbeitet, geloest: e.geloest, erster: e.erster, quote: anteil(e.erster, e.bearbeitet), amEnde: anteil(e.geloest, e.bearbeitet),
       ersterVersuch: anteil(e.erster, e.bearbeitet), abbrueche: e.abbrueche, abbruchquote: anteil(e.abbrueche, e.bearbeitet + e.abbrueche),
       zeitMedian: median(e.dauern), haeufigsteFalsche: antwort, haeufigsteAnzahl: anzahl,
       // Viele scheitern, und fast alle mit derselben Antwort: Die Aufgabe ist womöglich missverständlich.
-      auffaellig: e.bearbeitet >= mindestens && e.geloest / e.bearbeitet < 0.4 && anzahl >= 3 && anzahl / falscheGesamt >= 0.6 };
+      auffaellig: e.bearbeitet >= Math.max(mindestens, PRUEFEN_AB) && e.geloest / e.bearbeitet < 0.4 && anzahl >= 3 && anzahl / falscheGesamt >= 0.6 };
   }).sort((a, b) => (a.quote ?? 1) - (b.quote ?? 1) || b.bearbeitet - a.bearbeitet);
 }
 
@@ -399,7 +483,7 @@ export function aufgabenUebersicht(staende, pool, index) {
     const e = zahlen.get(a.id);
     return { aufgabe: a.id, lernziel: a.lernziel, milestone: meilenstein.get(a.lernziel) ?? null, niveau: a.niveau, afb: a.afb, format: a.format,
       bearbeitet: e?.bearbeitet ?? 0, geloest: e?.geloest ?? 0, erster: e?.erster ?? 0, abbrueche: e?.abbrueche ?? 0,
-      quote: e?.quote ?? null, ersterVersuch: e?.ersterVersuch ?? null, zeitMedian: e?.zeitMedian ?? null,
+      quote: e?.quote ?? null, amEnde: e?.amEnde ?? null, ersterVersuch: e?.ersterVersuch ?? null, zeitMedian: e?.zeitMedian ?? null,
       haeufigsteFalsche: e?.haeufigsteFalsche ?? null, haeufigsteAnzahl: e?.haeufigsteAnzahl ?? 0, auffaellig: e?.auffaellig ?? false,
       angeboten: begonnen.has(`${a.lernziel}|${a.niveau}`) };
   });
@@ -407,7 +491,7 @@ export function aufgabenUebersicht(staende, pool, index) {
     const teil = aufgaben.filter((a) => a[feld] === wert);
     const n = teil.reduce((sum, a) => sum + a.bearbeitet, 0), ab = teil.reduce((sum, a) => sum + a.abbrueche, 0);
     return { wert, name: namen?.[wert] ?? String(wert), imPool: teil.length, genutzt: teil.filter((a) => a.bearbeitet > 0).length, bearbeitet: n,
-      quote: anteil(teil.reduce((sum, a) => sum + a.geloest, 0), n), ersterVersuch: anteil(teil.reduce((sum, a) => sum + a.erster, 0), n),
+      quote: anteil(teil.reduce((sum, a) => sum + a.erster, 0), n), amEnde: anteil(teil.reduce((sum, a) => sum + a.geloest, 0), n), ersterVersuch: anteil(teil.reduce((sum, a) => sum + a.erster, 0), n),
       abbrueche: ab, abbruchquote: anteil(ab, n + ab),
       zeitMedian: median(staende.flatMap(({ stand }) => stand.versuche.filter((x) => index.aufgabe.get(x.aufgabe)?.[feld] === wert).map((x) => x.dauer))) };
   }).filter((g) => g.imPool > 0);
@@ -432,18 +516,18 @@ export function aufgabenSicht(aufgaben, sicht, filter = {}) {
 const prozent = (x) => (x == null ? '' : Math.round(x * 100));
 export function berichtstabellen(staende, pool, index, zielniveaus, name, jetzt) {
   const lernziele = lernzieleMitAufgaben(pool, index);
-  const uebersicht = [['Name', 'Schülercode', 'Zielniveau', 'Rang', 'Siegel', 'Münzen', 'Aufgaben bearbeitet', 'davon gelöst', 'Lösungsquote in %',
-    'Im ersten Versuch in %', 'Tipp', 'Beispiel', 'Lösungsschritt', 'Hilferufe', 'Zeit pro Aufgabe (Median, s)', 'Training in %', 'Letzte Aktivität',
-    'AFB I in %', 'AFB II in %', 'AFB III in %', 'Lösungsquote ohne Hilfekärtchen in %', 'Lösungsquote mit Hilfekärtchen in %']];
+  const uebersicht = [['Name', 'Schülercode', 'Zielniveau', 'Rang', 'Siegel', 'Münzen', 'Aufgaben bearbeitet', 'davon am Ende gelöst', 'Lösungsquote (erster Versuch) in %',
+    'Am Ende richtig in %', 'Tipp', 'Beispiel', 'Lösungsschritt', 'Hilferufe', 'Zeit pro Aufgabe (Median, s)', 'Training in %', 'Letzte Aktivität',
+    'AFB I in %', 'AFB II in %', 'AFB III in %', 'Bearbeitungen mit Hilfekärtchen', 'davon danach gelöst']];
   for (const { code, stand } of staende) {
     const k = kennzahlen(stand, zielVon(zielniveaus, code), jetzt);
     uebersicht.push([name(code), code, zielVon(zielniveaus, code), k.rang, k.siegel, k.muenzen, k.bearbeitet, k.geloest, prozent(k.quote),
-      prozent(k.ersterVersuch), k.tipp, k.beispiel, k.loesungsschritt, k.hilferufe, k.zeitMedian ?? '', prozent(k.trainingAnteil), k.letzteAktivitaet ?? '',
-      ...[1, 2, 3].map((n) => prozent(afbProfil(stand, index)[n].quote)), prozent(hilfenWirkung(stand).ohne.quote), prozent(hilfenWirkung(stand).mit.quote)]);
+      prozent(k.amEnde), k.tipp, k.beispiel, k.loesungsschritt, k.hilferufe, k.zeitMedian ?? '', prozent(k.trainingAnteil), k.letzteAktivitaet ?? '',
+      ...[1, 2, 3].map((n) => prozent(afbProfil(stand, index)[n].quote)), hilfenNutzung(stand).mit, hilfenNutzung(stand).danachGeloest]);
   }
   const matrix = [['Name', 'Schülercode', ...lernziele.map((l) => l.id)], ['', 'Lernziel', ...lernziele.map((l) => l.text)]];
   for (const zeile of lernzielmatrix(staende, lernziele, zielniveaus)) {
-    matrix.push([name(zeile.code), zeile.code, ...zeile.zellen.map((c) => (c.status === 'siegel' ? 'Siegel' : c.status === 'gefestigt' ? 'Siegel, gefestigt' : c.status === 'aufzufrischen' ? 'Siegel, aufzufrischen' : c.status === 'unterziel' ? `unter dem Ziel geschafft (${L.unterZielGeschafft(staende.find((x) => x.code === zeile.code).stand, c.lernziel).niveau})` : c.status === 'begonnen' || c.status === 'wackelig' ? `${c.fortschritt} von ${L.LERNZIEL_RICHTIGE}` : c.abstecher ? 'Abstecher' : ''))]);
+    matrix.push([name(zeile.code), zeile.code, ...zeile.zellen.map((c) => (c.status === 'siegel' ? 'Siegel' : c.status === 'anlauf' ? 'Siegel mit Anlauf' : c.status === 'gefestigt' ? 'Siegel, gefestigt' : c.status === 'aufzufrischen' ? 'Siegel, aufzufrischen' : c.status === 'unterziel' ? `unter dem Ziel geschafft (${L.unterZielGeschafft(staende.find((x) => x.code === zeile.code).stand, c.lernziel).niveau})` : c.status === 'begonnen' || c.status === 'wackelig' ? `${c.fortschritt} von ${L.LERNZIEL_RICHTIGE}` : c.abstecher ? 'Abstecher' : ''))]);
   }
   const versuche = [['Name', 'Schülercode', 'Zeitpunkt', 'Aufgabe', 'Lernziel', 'Niveaustufe', 'Gelöst', 'Versuche', 'Hilfekärtchen', 'Dauer (s)', 'Münzen', 'Erkannte Fehlvorstellungen', 'Eingaben']];
   for (const { code, stand } of staende) for (const x of stand.versuche) {
@@ -483,7 +567,7 @@ export function berichtstabellen(staende, pool, index, zielniveaus, name, jetzt)
 // Behält alles der letzten 14 Tage und danach das jeweils erste Backup jeder Kalenderwoche.
 // namen: Ordnernamen im Format JJJJ-MM-TT_HH-MM. Liefert die Namen, die gelöscht werden dürfen.
 // Siegel zählen auch, wenn sie gerade aufzufrischen oder schon gefestigt sind.
-export const hatSiegel = (status) => status === 'siegel' || status === 'gefestigt' || status === 'aufzufrischen';
+export const hatSiegel = (status) => status === 'siegel' || status === 'anlauf' || status === 'gefestigt' || status === 'aufzufrischen';
 
 // Expedition: Beitrag jedes Schülers und Stand der Klasse (ADR 0014). Nur die Lehrkraft sieht die Einzelbeiträge.
 export function expeditionUebersicht(staende, expedition, jetzt) {
@@ -512,10 +596,17 @@ export function heftQuote(stand) {
 
 // ---------- Tafelbild (ADR 0014) ----------
 // Die Aufgabe, an der die Klasse eine Fehlvorstellung am häufigsten gezeigt hat, mit allen Antworten ohne Namen.
-export function tafelAufgabe(staende, fehlvorstellung) {
-  const je = new Map();
-  for (const { stand } of staende) for (const v of stand.versuche) if ((v.fehlvorstellungen ?? []).includes(fehlvorstellung)) je.set(v.aufgabe, (je.get(v.aufgabe) ?? 0) + 1);
-  return [...je].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+// Version 0.79: Mit `jetzt` zählt zuerst die laufende Stunde, damit das Tafelbild zu dem passt, was die Kinder gerade vor sich haben.
+export function tafelAufgabe(staende, fehlvorstellung, jetzt = null) {
+  const zaehle = (grenze) => {
+    const je = new Map();
+    for (const { stand } of staende) for (const v of stand.versuche) {
+      if (v.einstieg || new Date(v.t).getTime() < grenze || !(v.fehlvorstellungen ?? []).includes(fehlvorstellung)) continue;
+      je.set(v.aufgabe, (je.get(v.aufgabe) ?? 0) + 1);
+    }
+    return [...je].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  };
+  return (jetzt != null ? zaehle(new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000) : null) ?? zaehle(-Infinity);
 }
 export function tafelbild(staende, aufgabeId) {
   const falsch = new Map();
@@ -596,15 +687,19 @@ export function fehlvorstellungenZu(pool, lernzielIds) {
 }
 // Heatmap Schüler × Fehlvorstellung für die gegebenen Lernziele. Spalten nur für Fehlvorstellungen, die in der Klasse vorkamen,
 // häufigste zuerst. Zelle: null (nie gezeigt) oder { status: 'aktiv' | 'ueberwunden', anzahl, zuletzt }.
-export function fehlvorstellungsMatrix(staende, pool, lernzielIds) {
+// Version 0.79: Zelle zusätzlich 'einmal' (bisher nur in einer einzigen Aufgabe gezeigt, noch kein typischer Fehler).
+export function fehlerStand(versuche, index = null) {
+  return L.fehlvorstellungsStand(versuche, index).map((e) => (e.status === 'aktiv' && e.aufgaben < FEHLER_AKTIV_AB ? { ...e, status: 'einmal' } : e));
+}
+export function fehlvorstellungsMatrix(staende, pool, lernzielIds, index = null) {
   const ids = new Set(lernzielIds);
   const moeglich = fehlvorstellungenZu(pool, lernzielIds);
   const zeilen = staende.map(({ code, stand }) => ({
-    code, stand: new Map(L.fehlvorstellungsStand(stand.versuche.filter((v) => ids.has(v.lernziel))).map((e) => [e.fehlvorstellung, e])),
+    code, stand: new Map(fehlerStand(stand.versuche.filter((v) => ids.has(v.lernziel) && !v.einstieg), index).map((e) => [e.fehlvorstellung, e])),
   }));
   const zahl = new Map();
   for (const z of zeilen) for (const [f, e] of z.stand) {
-    const x = zahl.get(f) ?? { anzahl: 0, aktiv: 0, ueberwunden: 0 };
+    const x = zahl.get(f) ?? { anzahl: 0, aktiv: 0, ueberwunden: 0, einmal: 0 };
     x.anzahl += e.anzahl; x[e.status]++; zahl.set(f, x);
   }
   const spalten = [...zahl].sort((a, b) => b[1].aktiv - a[1].aktiv || b[1].anzahl - a[1].anzahl).map(([f, x]) => ({ fehlvorstellung: f, ...x }));
@@ -682,7 +777,7 @@ export function bautAuf(pool, lernzielId) {
 // Lernziele mit Siegel zählen nur, wenn sie aufzufrischen sind.
 export function schwaechsteLernziele(stand, index, anzahl = 3) {
   const aktiv = new Map();
-  for (const f of L.fehlvorstellungsStand(stand.versuche.filter((v) => !v.einstieg))) if (f.status === 'aktiv') aktiv.set(f.lernziel, (aktiv.get(f.lernziel) ?? 0) + 1);
+  for (const f of fehlerStand(stand.versuche.filter((v) => !v.einstieg), index)) if (f.status === 'aktiv') aktiv.set(f.lernziel, (aktiv.get(f.lernziel) ?? 0) + 1);
   const je = new Map();
   for (const v of stand.versuche) {
     if (v.einstieg || !index.lernzielMitAufgaben.has(v.lernziel)) continue;
@@ -695,7 +790,7 @@ export function schwaechsteLernziele(stand, index, anzahl = 3) {
     const fehlvorstellungen = aktiv.get(e.lernziel) ?? 0;
     const wert = (zustand === 'wackelig' ? 100 : 0) + (zustand === 'aufzufrischen' ? 50 : 0) + fehlvorstellungen * 10 + e.falsch * 5;
     return { ...e, zustand, fehlvorstellungen, wert };
-  }).filter((e) => !['siegel', 'gefestigt'].includes(e.zustand) && (e.falsch > 0 || e.zustand !== 'begonnen'))
+  }).filter((e) => !['siegel', 'anlauf', 'gefestigt'].includes(e.zustand) && (e.falsch > 0 || e.zustand !== 'begonnen'))
     .sort((a, b) => b.wert - a.wert || a.lernziel.localeCompare(b.lernziel)).slice(0, anzahl);
 }
 // Voraussetzungen der schwächsten Lernziele, ohne die Lernziele selbst und nur solche mit Aufgaben.
@@ -751,6 +846,7 @@ export const TEMPO_MINUTEN = 10;
 // Deutlich langsamer oder schneller als die Klasse: unter dem 0,6-Fachen oder über dem 1,6-Fachen des Medians.
 export const TEMPO_LANGSAM = 0.6;
 export const TEMPO_SCHNELL = 1.6;
+export const TEMPO_GRUPPE = 4;
 const ms = (t) => new Date(t).getTime();
 
 // Alle Aufgaben von heute, die ein Schüler abgeschlossen hat, in zeitlicher Folge.
@@ -786,12 +882,18 @@ export function stundenTabelle(staende, jetzt) {
     const auf = stundenAufgaben(stand, jetzt);
     const je = Object.fromEntries(L.NIVEAUS.map((n) => [n, { bearbeitet: 0, geloest: 0 }]));
     for (const x of auf) if (je[x.niveau]) { je[x.niveau].bearbeitet++; if (x.richtig) je[x.niveau].geloest++; }
-    return { code, je, bearbeitet: auf.length, geloest: auf.filter((x) => x.richtig).length, tempo: tempo(stand, jetzt) };
+    // Hauptniveau der Stunde: die Niveaustufe mit den meisten Bearbeitungen.
+    const haupt = auf.length ? L.NIVEAUS.reduce((a, n) => (je[n].bearbeitet > je[a].bearbeitet ? n : a), L.NIVEAUS[0]) : null;
+    return { code, je, bearbeitet: auf.length, geloest: auf.filter((x) => x.richtig).length, erster: auf.filter(imErsten).length, tempo: tempo(stand, jetzt), haupt, raet: stand ? raetVermutlich(stand, jetzt) : false };
   });
   const aktiv = zeilen.filter((z) => z.tempo !== null);
   const m = aktiv.length >= 3 ? mitte(aktiv.map((z) => z.tempo)) : null;
+  // Version 0.79 (ADR 0067): Verglichen wird nur mit Kindern, die überwiegend auf derselben Niveaustufe arbeiten, und nur,
+  // wenn es davon mindestens TEMPO_GRUPPE gibt. Wer vermutlich rät, bekommt keine Tempo-Marke und zählt im Vergleich nicht mit.
   for (const z of zeilen) {
-    z.vergleich = m && z.tempo !== null ? (z.tempo < m * TEMPO_LANGSAM ? 'langsamer' : z.tempo > m * TEMPO_SCHNELL ? 'schneller' : null) : null;
+    const gruppe = aktiv.filter((x) => x.haupt === z.haupt && !x.raet);
+    const mg = gruppe.length >= TEMPO_GRUPPE ? mitte(gruppe.map((x) => x.tempo)) : null;
+    z.vergleich = mg && z.tempo !== null && !z.raet ? (z.tempo < mg * TEMPO_LANGSAM ? 'langsamer' : z.tempo > mg * TEMPO_SCHNELL ? 'schneller' : null) : null;
   }
   return { zeilen, median: m };
 }

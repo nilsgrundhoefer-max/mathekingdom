@@ -62,9 +62,10 @@ test('Durchklicken bringt kein Siegel: sechs Lösungen ansehen, dann alle sechs 
 test('Lehrkraft: „Lösungen durchgeklickt“ ab 5 der letzten 10 Aufgaben mit gesehener Lösung, je unter 30 Sekunden', () => {
   const jetzt = '2026-11-17T09:00:00Z';
   const stand = neu();
-  gAufgaben.slice(0, 4).forEach((a, i) => falsch(stand, a, `2026-11-17T08:0${i}:00Z`, 12));
+  // 20 Sekunden für zwei Versuche: schneller wäre seit 0.79 „rät vermutlich“ (6 Sekunden je Versuch), und das geht vor.
+  gAufgaben.slice(0, 4).forEach((a, i) => falsch(stand, a, `2026-11-17T08:0${i}:00Z`, 20));
   assert.equal(A.auffaelligkeiten(stand, 'G', jetzt, false).some((x) => x.art === 'durchgeklickt'), false, 'vier reichen nicht');
-  falsch(stand, gAufgaben[4], '2026-11-17T08:05:00Z', 12);
+  falsch(stand, gAufgaben[4], '2026-11-17T08:05:00Z', 20);
   const treffer = A.auffaelligkeiten(stand, 'G', jetzt, false).find((x) => x.art === 'durchgeklickt');
   assert.ok(treffer);
   assert.match(treffer.text, /^Lösungen durchgeklickt: 5 der letzten 5 Aufgaben/);

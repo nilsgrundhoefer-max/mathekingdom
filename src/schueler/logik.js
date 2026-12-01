@@ -365,11 +365,14 @@ export function merkeWahl(stand, index, unterkapitel, niveau, jetzt) {
   if (stand.versuche.some((v) => !v.einstieg && ids.has(v.lernziel))) return;
   stand.einschaetzung[unterkapitel.id] = { gewaehlt: niveau, t: jetzt };
 }
-// unterschaetzt | passend | ueberschaetzt, oder null, solange noch keine Krone da ist und kein Abstieg.
+// unterschaetzt | passend | ueberschaetzt, oder null, solange noch keine Krone da ist und kein selbst gewählter Abstieg.
+// Version 0.79 (ADR 0067): Mit Krone entscheidet allein der Vergleich von Krone und Wahl. Als Abstieg zählt nur, wenn das Kind
+// selbst eine niedrigere Krone gewählt hat (`abstieg: 'selbst'`). Der alte Merker `true` stand auch nach der Grundlagen-Schleife
+// und nach dem Absinken von selbst; er wird nicht mehr gewertet.
+export const selbstAbgestiegen = (e) => e?.abstieg === 'selbst';
 export function urteil(e) {
   if (!e) return null;
-  if (e.abstieg) return 'ueberschaetzt';
-  if (!e.krone) return null;
+  if (!e.krone) return selbstAbgestiegen(e) ? 'ueberschaetzt' : null;
   const d = NIVEAUS.indexOf(e.krone) - NIVEAUS.indexOf(e.gewaehlt);
   return d > 0 ? 'unterschaetzt' : d < 0 ? 'ueberschaetzt' : 'passend';
 }
@@ -733,7 +736,10 @@ export function verbuche(stand, aufgabe, bearbeitung, zielniveau, jetzt, index =
   const e = meilenstein && eigen ? stand.einschaetzung?.[meilenstein.id] : null;
   let ersteKrone = false;
   if (e && !e.krone) {
-    if (unterZiel(aufgabe.niveau, e.gewaehlt)) e.abstieg = true;
+    // Selbst gewählt: die Kronenwahl des Kapitels liegt unter der ersten Wahl, oder das Kind hat das Absinken angenommen.
+    const kapWahl = stand.niveau?.[kapitelVon(aufgabe.lernziel)];
+    const selbst = stand.lernzielNiveau?.[aufgabe.lernziel]?.selbst || (kapWahl && unterZiel(kapWahl, e.gewaehlt));
+    if (unterZiel(aufgabe.niveau, e.gewaehlt) && selbst && !stand.grundlage?.[aufgabe.lernziel]?.aktiv) e.abstieg = 'selbst';
     if (kroneJetzt) { e.krone = kroneJetzt; e.kroneAm = jetzt; ersteKrone = true; }
   }
   const neueKrone = kroneJetzt && kroneJetzt !== kroneVorher ? { niveau: kroneJetzt, vorher: kroneVorher } : null;
@@ -1223,9 +1229,9 @@ export function setzeNiveau(stand, kapitelId, niveau) {
 }
 // Absinken bei einem Lernziel (Version 0.60): nur dieses Lernziel, bis es unter dem Ziel geschafft ist. Eine selbst gewählte
 // höhere Krone des Kapitels ist damit vorbei: Die nächsten Lernziele beginnen wieder auf dem Zielniveau.
-export function sinkeAb(stand, lernzielId, niveau, zielniveau) {
+export function sinkeAb(stand, lernzielId, niveau, zielniveau, selbst = false) {
   const kap = kapitelVon(lernzielId);
-  (stand.lernzielNiveau ??= {})[lernzielId] = { niveau, ab: stand.versuche.length };
+  (stand.lernzielNiveau ??= {})[lernzielId] = { niveau, ab: stand.versuche.length, ...(selbst && { selbst: true }) };
   (stand.niveauMarkeLz ??= {})[lernzielId] = stand.versuche.length;
   if (stand.niveau[kap] && NIVEAUS.indexOf(stand.niveau[kap]) > NIVEAUS.indexOf(zielniveau)) { stand.niveau[kap] = zielniveau; stand.niveauMarke[kap] = stand.versuche.length; }
   delete stand.absinkenAbgelehnt?.[lernzielId];
@@ -1706,7 +1712,7 @@ export const FESTIGUNG_TAGE = 7;     // so viele Tage nach dem Siegel festigt ei
 export const UEBERWUNDEN_NACH = 3;   // so viele richtige Aufgaben desselben Lernziels ohne die Fehlvorstellung
 export const HILFE_FENSTER = 10;     // Hilfebedarf: die letzten 10 Aufgaben eines Lernziels
 export const HILFE_MIN = 4;          // „braucht viel Hilfe“ erst ab 4 Aufgaben
-export const HILFE_TREND_AB = 6;     // Trend erste gegen zweite Hälfte ab 6 Aufgaben
+export const HILFE_TREND_AB = 12;    // Trend erste gegen zweite Hälfte ab 12 Aufgaben, also 6 je Hälfte (Version 0.79)
 export const HILFE_TREND_SCHRITT = 0.2;
 // Beispiel und Lösungsschritt zählen als Hilfe. Der Tipp nicht, weil er sich auf F, G und M von selbst öffnet.
 export const brauchteHilfe = (v) => hatKarte(v, 'beispiel') || hatKarte(v, 'loesungsschritt');
@@ -1723,21 +1729,40 @@ export function istGefestigt(stand, lernzielId) {
 // [{ fehlvorstellung, anzahl, lernziel, zuletzt, status: 'aktiv' | 'ueberwunden', ueberwundenAm }]
 // Überwunden nach drei richtigen Aufgaben desselben Lernziels ohne sie; taucht sie wieder auf, ist sie wieder aktiv.
 // ueberwundenAm bleibt beim ersten Mal stehen: Daraus wird später der Aha-Moment des Schülers.
-export function fehlvorstellungsStand(versuche) {
+// Version 0.79 (ADR 0067): Mit `index` zählt eine richtige Aufgabe nur, wenn bei ihr genau diese Fehlvorstellung hinterlegt ist,
+// der Fehler dort also möglich gewesen wäre. `aufgaben` nennt, in wie vielen verschiedenen Aufgaben sie aufgetreten ist.
+const moeglicheFehler = new WeakMap();
+export function fehlvorstellungenDer(aufgabe) {
+  if (!aufgabe) return new Set();
+  if (!moeglicheFehler.has(aufgabe)) {
+    const da = new Set();
+    const suche = (x) => {
+      if (Array.isArray(x)) x.forEach(suche);
+      else if (x && typeof x === 'object') for (const [k, w] of Object.entries(x)) { if (k === 'fehlvorstellung' && typeof w === 'string') da.add(w); else suche(w); }
+    };
+    suche(aufgabe);
+    moeglicheFehler.set(aufgabe, da);
+  }
+  return moeglicheFehler.get(aufgabe);
+}
+export function fehlvorstellungsStand(versuche, index = null) {
   const je = new Map();
   for (const v of [...versuche].sort((a, b) => String(a.t).localeCompare(String(b.t)))) {
     const eigene = v.fehlvorstellungen ?? [];
+    const moeglich = index ? fehlvorstellungenDer(index.aufgabe.get(v.aufgabe)) : null;
     for (const e of je.values()) {
       if (e.status !== 'aktiv' || e.lernziel !== v.lernziel || !v.richtig || eigene.includes(e.fehlvorstellung)) continue;
+      if (moeglich && !moeglich.has(e.fehlvorstellung)) continue;
       if (++e.sauber >= UEBERWUNDEN_NACH) { e.status = 'ueberwunden'; e.ueberwundenAm ??= v.t; }
     }
     for (const f of eigene) {
-      const e = je.get(f) ?? { fehlvorstellung: f, anzahl: 0, ueberwundenAm: null };
+      const e = je.get(f) ?? { fehlvorstellung: f, anzahl: 0, ueberwundenAm: null, in: new Set() };
+      e.in.add(v.aufgabe);
       Object.assign(e, { anzahl: e.anzahl + 1, lernziel: v.lernziel, zuletzt: v.t, status: 'aktiv', sauber: 0 });
       je.set(f, e);
     }
   }
-  return [...je.values()].map(({ sauber, ...e }) => e);
+  return [...je.values()].map(({ sauber, in: aufgaben, ...e }) => ({ ...e, aufgaben: aufgaben.size }));
 }
 
 // Hilfebedarf bei einem Lernziel: Wie oft Beispiel oder Lösungsschritt, und wird es mit der Zeit weniger?
@@ -1778,9 +1803,9 @@ export function mutSatzFaellig(stand) {
 
 // Aha-Momente (ADR 0017): überwundene Fehlvorstellungen, neueste zuerst. Ein einmal erreichter Aha-Moment bleibt stehen,
 // auch wenn der Fehler später wieder auftaucht. `neu`: noch nicht beim Wappen angesehen (stand.ahaGesehen).
-export function ahaMomente(stand) {
+export function ahaMomente(stand, index = null) {
   const gesehen = new Set(stand.ahaGesehen ?? []);
-  return fehlvorstellungsStand(stand.versuche).filter((e) => e.ueberwundenAm)
+  return fehlvorstellungsStand(stand.versuche, index).filter((e) => e.ueberwundenAm)
     .sort((a, b) => String(b.ueberwundenAm).localeCompare(String(a.ueberwundenAm)))
     .map((e) => ({ fehlvorstellung: e.fehlvorstellung, lernziel: e.lernziel, am: e.ueberwundenAm, neu: !gesehen.has(e.fehlvorstellung) }));
 }

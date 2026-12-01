@@ -559,7 +559,7 @@ Die Kronenfarbe, um die ein Schüler gerade spielt („Spiele um Gold“). Sie l
 _Avoid_: Straße wechseln, Niveauwahl (auf dem Bildschirm)
 
 **Selbsteinschätzung**:
-Der Vergleich der Kronenwahl beim ersten Start eines Meilensteins mit der ersten Krone, die der Schüler dort bekommt: unterschätzt (Krone besser), passend (gleich) oder überschätzt (Krone schlechter oder vorher abgestiegen). Spätere Aufwertungen zählen nicht. Der Schüler sieht das Ergebnis neutral, die Lehrkraft wertet es im Lernstand aus.
+Der Vergleich der Kronenwahl beim ersten Start eines Meilensteins mit der ersten Krone, die der Schüler dort bekommt: unterschätzt (Krone besser), passend (gleich) oder überschätzt (Krone schlechter oder vorher selbst eine niedrigere Krone gewählt). Aufgaben unter der Wahl, die die Aufgabenführung oder die Lehrkraft schickt, sind kein Abstieg. Spätere Aufwertungen zählen nicht. Der Schüler sieht das Ergebnis neutral, die Lehrkraft wertet es im Lernstand aus.
 _Avoid_: Selbstbewertung, Prognose
 
 **Rang**:
@@ -672,7 +672,7 @@ Eine vorab bei der Aufgabe hinterlegte falsche Antwort samt der Fehlvorstellung,
 _Avoid_: Fehlertyp, Distraktor
 
 **Überwundene Fehlvorstellung**:
-Eine Fehlvorstellung, die ein Schüler gezeigt hat und nach der er drei Aufgaben desselben Lernziels richtig und ohne sie gelöst hat. Taucht sie wieder auf, gilt sie für die Lehrkraft wieder als aktiv.
+Eine Fehlvorstellung, die ein Schüler gezeigt hat und nach der er drei Aufgaben desselben Lernziels richtig gelöst hat, bei denen genau diese Fehlvorstellung hinterlegt ist. Taucht sie wieder auf, gilt sie für die Lehrkraft wieder als aktiv. Als aktiv gilt eine Fehlvorstellung erst, wenn sie in zwei verschiedenen Aufgaben vorkam; vorher heißt sie „bisher nur in einer Aufgabe“.
 _Avoid_: korrigierter Fehler, behobener Fehler
 
 **Aha-Moment**:
@@ -942,8 +942,8 @@ _Avoid_: Statistik (allein), Auswertung
   _Avoid_: Geschwindigkeit, Leistung
 - **Zeitleiste**: Die Folge der Aufgaben eines Schülers in der laufenden Stunde, jede mit Niveaustufe und gelöst oder nicht, im Schülerfenster.
 - **Impuls**: Vorschlag des Lehrer-Dashboards an die Lehrkraft, zum Beispiel ein Mini-Workshop, wenn mehrere Schüler denselben typischen Fehler machen, oder ein Hinweis auf einen Schnellläufer.
-- **Lernbegleiter**: Ein Schüler, der ein Lernziel schon erreicht hat und einem blockierten Mitschüler helfen könnte. Nur ein Vorschlag an die Lehrkraft.
-- **Schnellläufer**: Ein Schüler, der in der laufenden Stunde einen Meilenstein gemeistert hat. Die Lehrkraft kann sein Zielniveau anheben.
+- **Lernbegleiter**: Ein Schüler, der ein Lernziel schon erreicht hat und einem blockierten Mitschüler helfen könnte. Wer vermutlich rät, wird nicht vorgeschlagen. Nur ein Vorschlag an die Lehrkraft.
+- **Schnellläufer**: Ein Schüler, der in der laufenden Stunde einen Meilenstein gemeistert hat. Wer vermutlich rät, ist kein Schnellläufer. Die Lehrkraft kann sein Zielniveau anheben.
 - **Gesperrter Meilenstein**: Ein Meilenstein, den die Lehrkraft für einen Schüler geschlossen hat. Der Schüler sieht sie, kann dort aber keine Aufgaben starten. Gemeistert wird ein Meilenstein nie von Hand, sondern nur über seine Lernziele.
 - **Nachricht**: Kurzer Text der Lehrkraft an einen einzelnen Schüler. Der Schüler bestätigt ihn.
 - **Anforderungsbereich (AFB)**: Einordnung jeder Aufgabe in I (Reproduzieren), II (Zusammenhänge herstellen) oder III (Verallgemeinern und Reflektieren). Unabhängig von der Niveaustufe.
@@ -956,7 +956,11 @@ _Avoid_: Statistik (allein), Auswertung
 - **Ansicht**: Welche ausschaltbaren Auswertungen eine Lehrkraft eingeschaltet hat. Sie gilt für alle Klassen dieser Lehrkraft und liegt in ihren Lehrerdaten, damit sie an jedem Schulrechner gleich ist. Eine ausgeschaltete Auswertung verschwindet ganz; der Bereich nennt nur, wie viele ausgeblendet sind. Geändert wird sie über „Ansicht anpassen“ oben im Bereich.
   _Avoid_: Einstellungen, Layout, Profil
 - **Tafelbild**: Vollbild-Ansicht im Bereich Jetzt, die eine Aufgabe mit den häufigsten falschen Antworten der Klasse am Beamer zeigt, ohne Codes und Namen. Sie wird aus einem Mini-Workshop-Impuls geöffnet.
-- **Lernzielstand**: Wie weit ein Schüler bei einem Lernziel ist: nicht begonnen, begonnen, wackelig, unter dem Ziel geschafft, Siegel, gefestigt oder aufzufrischen. Gefestigt heißt: Siegel vorhanden und das Lernziel mindestens sieben Tage nach dem Siegel im Rückblick oder im Seitenblick richtig gelöst. Aufzufrischen heißt: Siegel vorhanden, aber im Rückblick falsch gelöst.
+- **Lernzielstand**: Wie weit ein Schüler bei einem Lernziel ist: nicht begonnen, begonnen, wackelig, unter dem Ziel geschafft, Siegel mit Anlauf, Siegel, gefestigt oder aufzufrischen. Siegel mit Anlauf heißt: Siegel vorhanden, aber von den Aufgaben, die es tragen, waren weniger als zwei im ersten Versuch richtig. Nur die Lehrkraft sieht diese Stufe; für den Schüler ist es ein Siegel wie jedes andere. Gefestigt heißt: Siegel vorhanden und das Lernziel mindestens sieben Tage nach dem Siegel im Rückblick oder im Seitenblick richtig gelöst. Aufzufrischen heißt: Siegel vorhanden, aber im Rückblick falsch gelöst.
+- **Lösungsquote**: Der Anteil der Bearbeitungen, die im ersten Versuch richtig waren. Einstiegscheck und Rückblick zählen nicht mit. Daneben steht klein „am Ende richtig“, das auch den zweiten Versuch zählt.
+  _Avoid_: Erfolgsquote, Trefferquote
+- **Bearbeitung**: Ein Durchgang eines Schülers durch eine Aufgabe, mit einem oder zwei Versuchen. Wer dieselbe Aufgabe dreimal bearbeitet, hat drei Bearbeitungen.
+- **Kann mehr**: Filter in „Wer braucht Förderung?“ für Schüler, die sich dreimal in Folge unterschätzt haben oder zwei Meilensteine in Folge auf dem Zielniveau mit mindestens 80 % im ersten Versuch gemeistert haben. Wer gerade an einem Lernziel wackelt, steht nicht darin.
 - **Hilfebedarf**: Wie oft ein Schüler bei einem Lernziel Beispiel- oder Lösungsschritt-Kärtchen braucht, und ob das mit der Zeit weniger wird.
 - **Versuchsverlauf**: Für die Lehrkraft die letzten Aufgaben eines Schülers mit erstem Versuch, zweitem Versuch, Ergebnis und erkannter Fehlvorstellung. Wackelig heißt begonnen, aber mit vielen Fehlversuchen oder Lösungsschritt-Kärtchen.
 

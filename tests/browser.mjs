@@ -912,7 +912,7 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(seite, 'lehrer-overlay');
   // Stundenverlauf (0.61, ADR 0053): Zeitleiste im Schülerfenster, Kachel mit den letzten Aufgaben.
   await seite.waitForSelector('#zeitleiste svg circle');
-  assert.match(await seite.innerText('#zeitleiste'), /Aufgabe \d+: [FGME](, [FGME])*/);
+  assert.match(await seite.innerText('#zeitleiste'), /\d+ Aufgaben?: [FGME](, [FGME])*/);
   await seite.click('#overlay-zu');
   assert.equal(await seite.locator('.overlay').count(), 0);
   assert.match(await seite.innerText('.sitzplan .platz[data-schueler] .heute >> nth=0'), /^heute \d+ Aufgaben?$/);
@@ -2419,8 +2419,9 @@ async function weiter(seite, wahl = '#weiter') {
   stand.versuche = [...k1.slice(0, 3).map((a) => versuch(a, vor(10 * tag), { afb: a.afb })), versuch(k1[3], vor(2 * tag), { seitenblick: true }),
     versuch(k2, vor(3600000), { hilfen: 2, karten: ['tipp', 'beispiel'] })];
   stand.lernziele = { '5.3.1-K1': { erreichtAm: vor(10 * tag) } };
-  // Ein überwundener Fehler für die Aha-Momente: einmal falsch, danach dreimal richtig ohne ihn.
-  const s2 = pool.aufgaben.filter((a) => a.lernziel === '5.3.3-S2' && a.niveau === 'G');
+  // Ein überwundener Fehler für die Aha-Momente: einmal falsch, danach dreimal richtig an Aufgaben, bei denen er hinterlegt ist (0.79).
+  const s2 = pool.aufgaben.filter((a) => a.lernziel === '5.3.3-S2' && JSON.stringify(a).includes('sub-uebertrag-vergessen'));
+  assert.ok(s2.length >= 4, 'genug Aufgaben mit dem hinterlegten Fehler');
   stand.versuche.unshift(versuch(s2[0], vor(5 * tag), { richtig: false, versuche: 2, fehlvorstellungen: ['sub-uebertrag-vergessen'] }),
     ...s2.slice(1, 4).map((a, i) => versuch(a, vor(5 * tag - (i + 1) * 60000))));
   stand.einstieg = { '5.3': { uebersprungen: vor(10 * tag) } };
