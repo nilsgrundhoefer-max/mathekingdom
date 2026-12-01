@@ -4173,7 +4173,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Welche Seiten sind parallel? 
   - ☐ Trapez
   - ☐ Quadrat
   - ☑ Drachenviereck
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Viereck hat diese Eigenschaften. / Gegenüberliegende Seiten sind parallel. / Kreuze den Namen an. / Er muss sicher passen.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Von einem Viereck weißt du nur das: / Je zwei gegenüberliegende Seiten sind parallel. / Kreuze alle Namen an. / Sie müssen sicher passen.
   - ☑ Parallelogramm
   - ☐ Rechteck
   - ☐ Quadrat
@@ -4194,7 +4194,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Welche Seiten sind parallel? 
   - ☐ Raute
   - ☐ Drachenviereck
   - ☑ Parallelogramm
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Steckbrief: Zwei Seiten sind parallel. Kreuze den Namen an, der sicher zu diesem Viereck passt.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Von einem Viereck weißt du nur das: / Es hat genau ein Paar paralleler Seiten. / Kreuze alle Namen an, die sicher passen.
   - ☐ Quadrat
   - ☐ Parallelogramm
   - ☑ Trapez
@@ -4226,11 +4226,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein besonderes Viereck trägt auch di
   - ☑ Raute
   - ☑ Trapez
   - ☑ Parallelogramm
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Für ein Viereck gilt: Gegenüberliegende Seiten sind parallel. Zwei benachbarte Seiten sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.
-  - ☐ Drachenviereck
-  - ☐ Trapez
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Von einem Viereck ist nur das bekannt: / Je zwei gegenüberliegende Seiten sind parallel. / Zwei benachbarte Seiten sind gleich lang. / Bestimme alle Namen, die sicher passen, und kreuze sie an.
+  - ☑ Drachenviereck
+  - ☑ Trapez
   - ☑ Raute
-  - ☐ Parallelogramm
+  - ☑ Parallelogramm
   - ☐ Quadrat
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parallelogramm hat die Seiten a = 6 cm und b = 3 cm. Bestimme den Umfang. Lösung: **18 cm**. Typische Fehler: 12 (viereck-eigenschaft), 15 (viereck-eigenschaft).
 - `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ole behauptet: „Ein Viereck mit vier gleich langen Seiten ist immer ein Quadrat.“ Widerlege die Behauptung. Kreuze das Gegenbeispiel an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (3|2) (5|3) (3|4) (1|3), Figur B mit den Ecken (8|1) (11|1) (11|5) (8|5), Figur C mit den Ecken (13|1) (17|1) (17|5) (13|5))_
@@ -4297,19 +4297,20 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die Längen der Diagonalen
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Halbieren sich die Diagonalen, ist es ein Parallelogramm. Jede weitere Eigenschaft macht es besonderer. *Lösungsschritt:* Halbieren sich die Diagonalen und sind sie gleich lang, ist es ein Rechteck.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Halbieren sich die Diagonalen, ist es ein Parallelogramm. Jede weitere Eigenschaft macht es besonderer. *Lösungsschritt:* Sind die Diagonalen im Parallelogramm gleich lang, ist es auch ein Rechteck. Sind sie senkrecht zueinander, ist es auch eine Raute. Gilt beides, ist es auch ein Quadrat.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für die Diagonalen e und f eines Vierecks gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Die Diagonalen sind senkrecht zueinander. Kreuze den Namen an, der sicher passt.
-  - ☐ Raute
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Von den Diagonalen eines Vierecks weißt du nur das: / Die Diagonalen halbieren sich. / Die Diagonalen sind gleich lang. / Die Diagonalen sind senkrecht zueinander. / Kreuze alle Namen an, die sicher passen.
+  - ☑ Raute
   - ☑ Quadrat
-  - ☐ Rechteck
-  - ☐ Parallelogramm
+  - ☑ Rechteck
+  - ☐ Trapez mit genau einem Paar paralleler Seiten
+  - ☑ Parallelogramm
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Aussagen an, die für jedes Parallelogramm gelten.
   - ☐ Mindestens eine Diagonale ist Symmetrieachse.
   - ☑ Das Viereck ist punktsymmetrisch.
   - ☐ Die Diagonalen sind gleich lang.
   - ☐ Die Diagonalen sind senkrecht zueinander.
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Es ist e = 10 cm. Berechne die Länge der Strecke BM. _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 10 (viereck-eigenschaft), 20 (viereck-eigenschaft).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale AC hat die Länge e = 10 cm. Berechne die Länge der Strecke BM. _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 10 (viereck-eigenschaft), 20 (viereck-eigenschaft).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle punktsymmetrischen Vierecke an.
   - ☑ Rechteck
   - ☑ Raute
@@ -4324,16 +4325,16 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Halbieren sich die Diagonalen, ist es
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Sicher passt der Name, den jedes Viereck mit diesen Eigenschaften trägt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sicher passt ein Name, den jedes Viereck mit diesen Eigenschaften trägt. Ein besonderes Viereck trägt auch die Namen der allgemeineren Vierecke.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Viereck gilt: Die Diagonalen halbieren sich. Die Diagonalen sind gleich lang. Bestimme den Namen, der sicher passt, und kreuze ihn an.
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Von einem Viereck ist nur das bekannt: / Die Diagonalen halbieren sich. / Die Diagonalen sind gleich lang. / Bestimme alle Namen, die sicher passen, und kreuze sie an.
   - ☐ Drachenviereck
   - ☑ Rechteck
   - ☐ Raute
   - ☐ Quadrat
-  - ☐ Parallelogramm
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale e bildet mit der Seite a einen Winkel von 30°. Bestimme den Winkel ε zwischen den Diagonalen bei M. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-eigenschaft), 150 (winkelsumme), 90 (seite-diagonale-verwechselt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In der Raute ABCD ist α = 76°. Die Diagonalen schneiden sich in M. Bestimme den Winkel ε zwischen der Seite a und der Diagonalen f bei B. _(Bild: figur)_ Lösung: **52 °**. Typische Fehler: 38 (viereck-eigenschaft), 104 (winkel-gegenueber-benachbart), 90 (seite-diagonale-verwechselt).
+  - ☑ Parallelogramm
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Rechteck ABCD schneiden sich die Diagonalen in M. Die Diagonale AC bildet mit der Seite a einen Winkel von 30°. Bestimme den Winkel ε zwischen den Diagonalen bei M. _(Bild: figur)_ Lösung: **120 °**. Typische Fehler: 60 (viereck-eigenschaft), 150 (winkelsumme), 90 (seite-diagonale-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In der Raute ABCD ist α = 76°. Die Diagonalen schneiden sich in M. Bestimme den Winkel ε zwischen der Seite a und der Diagonalen BD bei B. _(Bild: figur)_ Lösung: **52 °**. Typische Fehler: 38 (viereck-eigenschaft), 104 (winkel-gegenueber-benachbart), 90 (seite-diagonale-verwechselt).
 - `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Lina behauptet: „Ein Viereck mit gleich langen Diagonalen ist immer ein Rechteck.“ Widerlege die Behauptung. Kreuze das Gegenbeispiel an. _(Bild: Karogitter 18 × 6; Figur A mit den Ecken (2|1) (4|1) (4|4) (2|4), Figur B mit den Ecken (7|1) (11|1) (11|5) (7|5), Figur C mit den Ecken (13|1) (17|1) (16|4) (14|4))_
   - ☐ Figur A
   - ☑ Figur C
@@ -4643,10 +4644,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne mit einem Stück, dessen Län
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Von B nach C gehst du genauso wie von A nach D. *Lösungsschritt:* Von B nach C: 1 nach links und 3 nach oben.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte A(2|2), B(4|3) und C(3|6) sind Ecken eines Parallelogramms ABCD. Bestimme die Koordinaten von D. / D(▢|▢) _(Bild: Koordinatensystem 10 × 9; Punkte A(2|2), B(4|3), C(3|6); Strecke durch (2|2) und (4|3), Strecke durch (4|3) und (3|6))_ Lösung: x = **1**, y = **5**
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC, a = 4 cm, b = 7 cm und α = 70°. Miss die Länge der Diagonale e. Gib sie in mm an. _(Bild: figur)_ Lösung: **99 mm** (bis 2 mm daneben gilt als richtig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC, a = 4 cm, b = 7 cm und α = 70°. Miss die Länge e der Diagonale AC. Gib sie in mm an. _(Bild: figur)_ Lösung: **99 mm** (bis 2 mm daneben gilt als richtig).
 - `03` AFB II · _Modellieren_ · Ein rechteckiges Beet ist 12 m lang und 8 m breit. Es wird maßstäblich im Maßstab 1 : 200 gezeichnet. Berechne die Seitenlängen in der Zeichnung. / Länge: ▢ cm / Breite: ▢ cm Lösung: l = **6**, b = **4**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez ABCD mit parallelen Seiten a und c wird aus a, d, α und β gezeichnet. Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Miss auf dem Schenkel bei A die Länge von d ab. So findest du D., Zeichne die Seite a., Trage in A den Winkel α und in B den Winkel β an., Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C., Zeichne eine Planfigur. Markiere, was gegeben ist.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Seite a., Trage in A den Winkel α und in B den Winkel β an., Miss auf dem Schenkel bei A die Länge von d ab. So findest du D., Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C.**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD mit a = 5 cm, b = 4 cm und α = 59°. Miss die Länge der Diagonale f. Gib sie in mm an. _(Bild: figur)_ Lösung: **45 mm** (bis 2 mm daneben gilt als richtig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD mit a = 5 cm, b = 4 cm und α = 59°. Miss die Länge f der Diagonale BD. Gib sie in mm an. _(Bild: figur)_ Lösung: **45 mm** (bis 2 mm daneben gilt als richtig).
 - `06` AFB III · _Argumentieren_ · Ole soll ein Parallelogramm zeichnen und kennt nur die Längen der Seiten a und b. Beurteile, ob das Parallelogramm damit eindeutig festgelegt ist. Kreuze die richtige Aussage an.
   - ☐ Es lässt sich gar nicht zeichnen, weil die Diagonalen fehlen.
   - ☑ Es ist nicht eindeutig. Ohne einen Winkel kann das Parallelogramm flacher oder steiler werden.
@@ -4706,11 +4707,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuerst kommt immer die Planfigur. *Be
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach der Planfigur beginnst du mit einer Diagonale. *Lösungsschritt:* Die zweite Diagonale geht durch den Schnittpunkt M.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck wird aus der Diagonale e und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Zeichne die Diagonale e und markiere ihre Mitte M., Verbinde die Punkte A, B, C und D., Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert., Zeichne eine Planfigur. Markiere, was gegeben ist., Trage in M den Winkel zwischen den Diagonalen an.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Diagonale e und markiere ihre Mitte M., Trage in M den Winkel zwischen den Diagonalen an., Zeichne die Diagonale f durch M. Sie ist so lang wie e und wird von M halbiert., Verbinde die Punkte A, B, C und D.**
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Raute ABCD mit den Diagonalen e = 8 cm und f = 4 cm. Miss den Winkel α. _(Bild: figur)_ Lösung: **53 °** (bis 2 ° daneben gilt als richtig).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 5 cm. Sie halbieren sich und schneiden sich unter dem Winkel ε = 70°. Miss die Länge der Seite a. Gib sie in mm an. _(Bild: figur)_ Lösung: **39 mm** (bis 2 mm daneben gilt als richtig).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck wird aus der Diagonale AC und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge. _(Bild: figur)_ _(Ordnen; die Karten liegen so da: Zeichne die Diagonale AC und markiere ihre Mitte M., Verbinde die Punkte A, B, C und D., Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert., Zeichne eine Planfigur. Markiere, was gegeben ist., Trage in M den Winkel zwischen den Diagonalen an.)_ Lösung: **Zeichne eine Planfigur. Markiere, was gegeben ist., Zeichne die Diagonale AC und markiere ihre Mitte M., Trage in M den Winkel zwischen den Diagonalen an., Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert., Verbinde die Punkte A, B, C und D.**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Raute ABCD aus ihren Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 4 cm. Miss den Winkel α. _(Bild: figur)_ Lösung: **53 °** (bis 2 ° daneben gilt als richtig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus seinen Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 5 cm. Sie halbieren sich und schneiden sich unter dem Winkel ε = 70°. Miss die Länge der Seite a. Gib sie in mm an. _(Bild: figur)_ Lösung: **39 mm** (bis 2 mm daneben gilt als richtig).
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Raute ABCD hat die Diagonale AC mit A(3|5) und C(7|5). Die Ecke B liegt bei B(5|3). Bestimme die Koordinaten von D. / D(▢|▢) _(Bild: Koordinatensystem 10 × 8; Punkte A(3|5), B(5|3), C(7|5); Strecke durch (3|5) und (7|5), Strecke durch (3|5) und (5|3), Strecke durch (5|3) und (7|5))_ Lösung: x = **5**, y = **7**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus den Diagonalen e = 8 cm und f = 5 cm. Die Diagonale f schneidet e im Abstand 3 cm von A. Miss die Länge der Seite b. Gib sie in mm an. _(Bild: figur)_ Lösung: **56 mm** (bis 2 mm daneben gilt als richtig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 5 cm. Die Diagonalen schneiden sich im Abstand 3 cm von A. Miss die Länge der Seite b. Gib sie in mm an. _(Bild: figur)_ Lösung: **56 mm** (bis 2 mm daneben gilt als richtig).
 - `06` AFB III · _Argumentieren_ · Elif sagt: „Ein Quadrat ist durch die Länge e seiner Diagonalen eindeutig festgelegt.“ Beurteile die Aussage. Kreuze die richtige Antwort an.
   - ☐ Falsch. Der Winkel zwischen den Diagonalen kann verschieden groß sein.
   - ☐ Falsch. Zusätzlich braucht man immer alle vier Seiten.
@@ -4718,10 +4719,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach der Planfigur beginnst du mit ei
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Symmetrieachse e steht senkrecht auf f und halbiert f.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Symmetrieachse AC steht senkrecht auf BD und halbiert BD.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC aus e = 8 cm und f = 6 cm. Der Schnittpunkt M der Diagonalen ist 3 cm von A entfernt. Miss den Winkel α. _(Bild: figur)_ Lösung: **90 °** (bis 2 ° daneben gilt als richtig).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus den Diagonalen e = 8 cm und f = 4 cm, die sich unter dem Winkel ε = 54° schneiden. Miss den Winkel α. _(Bild: figur)_ Lösung: **47 °** (bis 2 ° daneben gilt als richtig).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Drachenviereck ABCD mit der Symmetrieachse AC. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 6 cm. Der Schnittpunkt M der Diagonalen ist 3 cm von A entfernt. Miss den Winkel α. _(Bild: figur)_ Lösung: **90 °** (bis 2 ° daneben gilt als richtig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Parallelogramm ABCD aus seinen Diagonalen. Die Diagonale AC hat die Länge e = 8 cm, die Diagonale BD die Länge f = 4 cm. Sie schneiden sich unter dem Winkel ε = 54°. Miss den Winkel α. _(Bild: figur)_ Lösung: **47 °** (bis 2 ° daneben gilt als richtig).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Drachenviereck soll nur aus Angaben zu den Diagonalen gezeichnet werden. Bestimme, wie viele Bestimmungsstücke dafür mindestens nötig sind. Lösung: **3**. Typische Fehler: 4 (viereck-eigenschaft), 2 (viereck-eigenschaft).
 - `04` AFB III · _Argumentieren_ · Die Diagonalen eines Vierecks halbieren sich und sind gleich lang. Begründe, dass das Viereck ein Rechteck ist. Kreuze die richtige Begründung an.
   - ☐ Wenn sich die Diagonalen halbieren, ist es ein Parallelogramm, und jedes Parallelogramm hat vier rechte Winkel, weil gegenüberliegende Seiten parallel sind.
@@ -4729,7 +4730,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Symmetrieachse e steht senkrecht 
   - ☐ Die Diagonalen stehen dann senkrecht aufeinander, also stehen auch die Seiten senkrecht aufeinander.
   - ☑ M ist von allen vier Ecken gleich weit entfernt. Die Ecken liegen auf einem Kreis um M, jede Diagonale ist ein Durchmesser. Nach dem Satz des Thales sind alle Winkel rechte Winkel.
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Strecke AC ist eine Diagonale eines Quadrats. Ergänze die beiden fehlenden Ecken B und D. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 10 × 9; Punkte A(4|2), C(6|4); Strecke durch (4|2) und (6|4))_ Lösung: **(6|2) (4|4)**
-- `06` AFB III · _Argumentieren_ · Elif behauptet: „Kenne ich e, f und den Winkel zwischen den Diagonalen, dann ist jedes Viereck eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
+- `06` AFB III · _Argumentieren_ · Elif behauptet: „Kenne ich die Längen e und f der beiden Diagonalen und den Winkel zwischen ihnen, dann ist jedes Viereck eindeutig festgelegt.“ Beurteile die Behauptung. Kreuze die richtige Antwort an.
   - ☐ Stimmt. Drei Angaben genügen für jedes Viereck.
   - ☑ Falsch. Man muss auch wissen, wie der Schnittpunkt die beiden Diagonalen teilt. Nur im Parallelogramm halbieren sie sich.
   - ☐ Falsch. Aus Diagonalen lässt sich nie ein Viereck zeichnen.
@@ -6770,7 +6771,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 20 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **66,7 %**. Typische Fehler: 66,6 (runden-abschneiden), 150 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 8 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **26,7 %**. Typische Fehler: 26,6 (runden-abschneiden), 375 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 250 l. Im Fass sind 156,25 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. Lösung: **62,5 %**. Typische Fehler: 160 (grundwert-prozentwert-vertauscht), 156,25 (prozentsatz-als-prozentwert), 6,25 (prozent-dezimal-stelle), 0,625 (prozent-dezimal-stelle), 37,5 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 600 Kinder. 75 % der Kinder sind in einem Verein. 10 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **7,5 %**. Typische Fehler: 10 (alter-grundwert), 85 (prozentpunkte-prozent), 45 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 400 l. Im Fass sind 304 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. / Emre rechnet: 400 : 304 · 100. / Beschreibe den Fehler.
@@ -6870,7 +6871,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 28 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **93,3 %**. Typische Fehler: 107,143 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 7 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **23,3 %**. Typische Fehler: 428,571 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Modellieren_ · Ein Verein hatte 150 Mitglieder. Jetzt sind es 160 Mitglieder. / Berechne die Zunahme in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **6,7 %**. Typische Fehler: 106,667 (sach-frage-verfehlt), 6,25 (alter-grundwert), 10 (prozentsatz-als-prozentwert).
 - `03` AFB II · _Modellieren_ · Ein Radweg ist 20 km lang. Die Gruppe hat 18,6 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **7 %**. Typische Fehler: 93 (sach-frage-verfehlt), 1,4 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Argumentieren (+ Modellieren)_ · Eine Lampe kostete 150 €. Jetzt kostet sie 120 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
@@ -8477,6 +8478,24 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
 | `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
 | `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
+| `term-nicht-faktorisiert` | Gibt beim Faktorisieren wieder eine Summe an oder multipliziert aus, statt ein Produkt zu schreiben. | Faktorisieren heißt: aus der Summe ein Produkt machen. Am Ende steht eine Klammer mal eine Klammer oder eine Klammer hoch 2. | Du schreibst beim Faktorisieren jetzt ein Produkt und keine Summe. |
+| `binom-mittelglied` | Quadriert bei (a + b)² nur die beiden Glieder und lässt das mittlere Glied 2ab weg. | Schreibe das Quadrat als Produkt: (a + b) · (a + b). Dann siehst du vier Teilprodukte. Zwei davon sind ab. | Du denkst beim Quadrat einer Summe jetzt an das mittlere Glied 2ab. |
+| `binom-mittelglied-halb` | Schreibt bei einer binomischen Formel das mittlere Glied nur einmal (ab statt 2ab) oder rechnet es falsch aus. | Das mittlere Glied kommt zweimal vor: a · b und b · a. Zusammen sind das 2ab. | Du nimmst das mittlere Glied jetzt doppelt: 2ab. |
+| `binom-vorzeichen` | Setzt bei der zweiten oder dritten binomischen Formel ein falsches Vorzeichen (schreibt − b² bei (a − b)² oder + b² bei (a + b) · (a − b)). | Prüfe die Vorzeichen: (a − b)² = a² − 2ab + b². Und (a + b) · (a − b) = a² − b². | Du setzt bei den binomischen Formeln jetzt die richtigen Vorzeichen. |
+| `binom-vorzahl-quadrat` | Quadriert bei (3x)² nur die Variable und nicht die Vorzahl. | Die Klammer wird als Ganzes quadriert: (3x)² = 3x · 3x = 9x². | Du quadrierst jetzt auch die Zahl vor der Variable: (3x)² = 9x². |
+| `binom-formel-verwechselt` | Wendet eine unpassende binomische Formel an oder hält einen Term für ein Binom, der keines ist. | Zähle die Glieder: Drei Glieder passen zur ersten oder zweiten Formel, eine Differenz von zwei Quadraten zur dritten. | Du erkennst jetzt, welche binomische Formel passt. |
+| `summen-teilprodukt-vergessen` | Multipliziert bei Summe mal Summe nur die ersten und die letzten Glieder miteinander. | Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer multipliziert. Bei zwei mal zwei Gliedern sind das vier Teilprodukte. | Du multiplizierst jetzt jedes Glied der ersten Klammer mit jedem Glied der zweiten. |
+| `ausklammern-eins-vergessen` | Lässt beim Ausklammern das Glied weg, das ganz im ausgeklammerten Faktor aufgeht (3x + 3 wird zu 3 · x). | Teile jedes Glied durch den Faktor vor der Klammer. Aus 3 : 3 wird 1, und diese 1 bleibt in der Klammer stehen. | Du schreibst beim Ausklammern jetzt die 1 in die Klammer. |
+| `bruchgl-nicht-alle-glieder` | Multipliziert beim Lösen einer Bruchgleichung nur die Brüche und nicht jedes Glied mit dem Hauptnenner. | Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner, auch die Zahlen ohne Bruch. | Du multiplizierst jetzt jedes Glied der Gleichung mit dem Hauptnenner. |
+| `bruchgl-definitionsmenge` | Beachtet nicht, welche Zahlen für x ausgeschlossen sind, oder schließt die falsche Zahl aus. | Der Nenner darf nicht null werden. Setze jeden Nenner gleich null und schließe diese Zahlen aus. | Du prüfst jetzt zuerst, welche Zahl den Nenner zu null macht. |
+| `bruchgl-hauptnenner` | Wählt einen falschen Hauptnenner (addiert die Nenner oder nimmt nur einen davon). | Der Hauptnenner ist das kleinste gemeinsame Vielfache aller Nenner. Jeder Nenner muss in ihm aufgehen. | Du findest jetzt den Hauptnenner einer Bruchgleichung. |
+| `bruchgl-mal-statt-geteilt` | Verwechselt bei einer Gleichung mit x im Nenner Malnehmen und Teilen (macht aus 12 durch x gleich 3 die Lösung 36). | Multipliziere zuerst beide Seiten mit x. Dann steht x nicht mehr im Nenner, und du teilst durch die Zahl vor dem x. | Du weißt jetzt: Steht x im Nenner, teilst du am Ende durch die Zahl vor dem x. |
+| `ungl-nicht-gedreht` | Dreht das Ungleichheitszeichen nicht um, wenn beide Seiten mit einer negativen Zahl multipliziert oder durch sie geteilt werden. | Bei mal oder geteilt mit einer negativen Zahl dreht sich das Zeichen um: Aus < wird >. Prüfe mit einer Zahl aus deiner Lösung. | Du drehst das Zeichen jetzt um, sobald du mit einer negativen Zahl malnimmst oder teilst. |
+| `ungl-zeichen-verwechselt` | Verwechselt die Zeichen < und > oder liest die Zahlengerade in der falschen Richtung. | Die Spitze zeigt immer zur kleineren Zahl. Setze zur Kontrolle eine Zahl aus deiner Lösung ein. | Du liest die Zeichen < und > jetzt richtig herum. |
+| `ungl-grenze-verwechselt` | Achtet nicht darauf, ob die Grenze zur Lösung gehört (verwechselt < mit ≤ oder > mit ≥). | Bei ≤ und ≥ gehört die Grenze dazu, bei < und > nicht. An der Zahlengeraden ist das der volle Punkt oder der leere Kreis. | Du prüfst jetzt bei jeder Ungleichung: Gehört die Grenze selbst dazu? |
+| `formel-gegenoperation` | Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge). | Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten. | Du stellst eine Formel jetzt mit der passenden Gegenrechnung um. |
+| `verhaeltnis-vertauscht` | Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3). | Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn. | Du achtest beim Verhältnis jetzt auf die Reihenfolge. |
+| `verhaeltnis-additiv` | Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich). | Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6. | Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

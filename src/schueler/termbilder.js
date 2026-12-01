@@ -18,7 +18,7 @@ const breit = (t) => 8.6 * String(t ?? '').length;
 // Getippt gilt auch „-“ für „−“, „*“ für „·“, „/“ für „:“ und „^2“ für „²“.
 export function termEingabe(auf, letzte, gesperrt) {
   const feld = h('input', { name: 'term', class: 'termfeld', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, size: 20, disabled: gesperrt, value: letzte ?? '', 'aria-label': 'Dein Term',
-    oninput: (e) => { const f = e.target, neu = saeubereTerm(f.value); if (neu !== f.value) { const ende = f.value.length - (f.selectionStart ?? f.value.length); f.value = neu; const p = Math.max(0, neu.length - ende); f.setSelectionRange?.(p, p); } } });
+    oninput: (e) => { const f = e.target, neu = saeubereTerm(f.value, auf.form === 'formel'); if (neu !== f.value) { const ende = f.value.length - (f.selectionStart ?? f.value.length); f.value = neu; const p = Math.max(0, neu.length - ende); f.setSelectionRange?.(p, p); } } });
   const setze = (t) => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; feld.value = feld.value.slice(0, a) + t + feld.value.slice(b); const p = a + t.length; feld.focus(); feld.setSelectionRange?.(p, p); };
   const loesche = () => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; const von = a === b ? Math.max(0, a - 1) : a; feld.value = feld.value.slice(0, von) + feld.value.slice(b); feld.focus(); feld.setSelectionRange?.(von, von); };
   const knopf = (text, tue, label, klasse = '') => h('button', { type: 'button', class: `schlicht zeichentaste termtaste${klasse}`, disabled: gesperrt, 'aria-label': label, onclick: tue }, text);
@@ -140,5 +140,51 @@ function variablenFigur(b) {
   return h('figure', { class: 'datenbild termfigur' }, svg);
 }
 
-export const TERMBILDER = { streckenbild: streckenBild, rechteckbild: rechteckBild, plattenrand: plattenBild, variablenfigur: variablenFigur };
-export const termBildText = (b) => ({ streckenbild: () => `Streckenbild: ${streckenText(b)}`, rechteckbild: () => `Rechteck: ${rechteckText(b)}`, plattenrand: () => plattenText(b), variablenfigur: () => figurText(b) })[b.art]?.() ?? null;
+// ---------- Termfeld (Klasse 8, ADR 0068) ----------
+// b: { oben: ['x', '3'], links: ['x', '5'], zellen?: [['x²', '3x'], ['5x', '?']] }: ein Rechteck mit der Breite x + 3 und der Höhe x + 5,
+// zerlegt in vier Felder. So wird (x + 5) · (x + 3) Feld für Feld gerechnet; mit oben = links = ['a', 'b'] zeigt es die erste binomische Formel.
+// Gleiche Beschriftung ist gleich lang gezeichnet. Wie lang x wirklich ist, verrät das Bild nicht.
+export const feldmass = (t) => (/^\d+$/.test(t) ? Z(1.5 + 0.1 * Math.min(Number(t), 12)) : /\d/.test(t) ? 3.1 : 2.6);
+export const termfeldText = (b) => `Rechteck aus ${b.oben.length * b.links.length} Feldern. Breite: ${b.oben.join(' und ')}. Höhe: ${b.links.join(' und ')}.${b.zellen ? ` Felder: ${b.zellen.flat().map((z) => (z === '?' ? 'gesucht' : z)).filter(Boolean).join(', ')}.` : ''}`;
+function termfeldBild(b) {
+  const u = 30, links = Math.max(40, ...b.links.map((t) => breit(t) + 26)), oben = 34;
+  const bw = b.oben.map((t) => feldmass(t) * u), hh = b.links.map((t) => Math.max(1.5, feldmass(t) * 0.72) * u);
+  const B = links + bw.reduce((n, x) => n + x, 0) + 18, H = oben + hh.reduce((n, x) => n + x, 0) + 14;
+  const svg = s('svg', { class: 'termbild termfeld', viewBox: `0 0 ${Z(B)} ${Z(H)}`, role: 'img', 'aria-label': termfeldText(b) });
+  svg.style.maxWidth = `${Z(B * 1.25)}px`;
+  const zahl = (t) => /^\d+$/.test(t);
+  let y = oben;
+  b.links.forEach((zt, i) => {
+    let x = links;
+    b.oben.forEach((st, j) => {
+      const art = zahl(zt) && zahl(st) ? 'zahl' : zahl(zt) || zahl(st) ? 'var2' : 'var', innen = b.zellen?.[i]?.[j];
+      svg.append(s('rect', { x: Z(x), y: Z(y), width: Z(bw[j]), height: Z(hh[i]), class: `stueck ${art}`, fill: FARBE[art] }));
+      if (innen) svg.append(s('text', { x: Z(x + bw[j] / 2), y: Z(y + hh[i] / 2 + 5), 'text-anchor': 'middle', class: `stuecktext${innen === '?' ? ' frage' : ''}` }, innen));
+      if (i === 0) svg.append(s('text', { x: Z(x + bw[j] / 2), y: oben - 10, 'text-anchor': 'middle', class: 'masszahl' }, st));
+      x += bw[j];
+    });
+    svg.append(s('text', { x: links - 10, y: Z(y + hh[i] / 2 + 5), 'text-anchor': 'end', class: 'masszahl' }, zt));
+    y += hh[i];
+  });
+  svg.append(s('rect', { x: links, y: oben, width: Z(B - links - 18), height: Z(H - oben - 14), class: 'umriss' }));
+  return h('figure', { class: 'datenbild termfigur' }, svg);
+}
+
+// ---------- Ungleichung an der Zahlengeraden (Klasse 8, ADR 0068) ----------
+// b: { von, bis, grenze, richtung: 'links' | 'rechts', voll }: Alle Zahlen links oder rechts von der Grenze sind markiert.
+// Ein voller Punkt heißt: Die Grenze gehört dazu (≤, ≥). Ein leerer Kreis heißt: Sie gehört nicht dazu (<, >).
+export const ungleichungsText = (b) => `Zahlengerade von ${b.von} bis ${b.bis}. Markiert sind alle Zahlen ${b.richtung === 'links' ? 'links' : 'rechts'} von ${b.grenze}. Bei ${b.grenze} ist ein ${b.voll ? 'voller Punkt' : 'leerer Kreis'}.`.replace(/-/g, '−');
+function ungleichungsBild(b) {
+  const n = b.bis - b.von, u = Math.min(44, 440 / n), rand = 30, B = rand * 2 + n * u, H = 76, y = 34;
+  const X = (w) => Z(rand + (w - b.von) * u), ende = b.richtung === 'links' ? 8 : B - 8, pfeil = b.richtung === 'links' ? 1 : -1;
+  const svg = s('svg', { class: 'termbild ungleichungsbild', viewBox: `0 0 ${Z(B)} ${H}`, role: 'img', 'aria-label': ungleichungsText(b) });
+  svg.style.maxWidth = `${Z(B * 1.25)}px`;
+  svg.append(s('line', { x1: 6, y1: y, x2: Z(B - 6), y2: y, class: 'achse' }), s('path', { d: `M ${Z(B - 6)} ${y} l -9 -5 v 10 z`, class: 'achsenspitze' }));
+  for (let w = b.von; w <= b.bis; w++) svg.append(s('line', { x1: X(w), y1: y - 6, x2: X(w), y2: y + 6, class: 'achse' }), s('text', { x: X(w), y: y + 26, 'text-anchor': 'middle', class: 'masszahl' }, String(w).replace('-', '−')));
+  svg.append(s('line', { x1: X(b.grenze), y1: y, x2: Z(ende + pfeil * 8), y2: y, class: 'bereich' }), s('path', { d: `M ${Z(ende)} ${y} l ${pfeil * 12} -7 v 14 z`, class: 'bereichsspitze' }),
+    s('circle', { cx: X(b.grenze), cy: y, r: 7, class: `grenzpunkt${b.voll ? ' voll' : ''}` }));
+  return h('figure', { class: 'datenbild termfigur' }, svg);
+}
+
+export const TERMBILDER = { streckenbild: streckenBild, rechteckbild: rechteckBild, plattenrand: plattenBild, variablenfigur: variablenFigur, termfeld: termfeldBild, ungleichungsbild: ungleichungsBild };
+export const termBildText = (b) => ({ streckenbild: () => `Streckenbild: ${streckenText(b)}`, rechteckbild: () => `Rechteck: ${rechteckText(b)}`, plattenrand: () => plattenText(b), variablenfigur: () => figurText(b), termfeld: () => termfeldText(b), ungleichungsbild: () => ungleichungsText(b) })[b.art]?.() ?? null;

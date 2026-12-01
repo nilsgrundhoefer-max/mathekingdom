@@ -18,18 +18,18 @@ export const alsText = (q) => { if (q.n === 1n) return String(q.z).replace('-', 
 // Nebeneinander geschrieben (3x, 2(x + 1)) bindet stärker als · und :. Liefert null, wenn der Text kein Term ist oder eine Variable fehlt.
 export function tWert(text, belegung = {}) {
   const t = String(text ?? '').replace(/[\s\u00a0\u202f]/g, '');
-  const z = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-z]|[+−·:()²³]/g) ?? [];
+  const z = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-zA-Z]|[+−·:()²³]/g) ?? [];
   if (!z.length || z.join('') !== t) return null;
   let i = 0;
   const basis = () => {
     const c = z[i];
     if (c === '(') { i++; const w = summe(); if (!w || z[i++] !== ')') return null; return w; }
     if (/^\d/.test(c ?? '')) { i++; if (c.includes('⁄')) { const [o, u] = c.split('⁄').map(BigInt); return u ? R(o, u) : null; } return zahl(c); }
-    if (/^[a-z]$/.test(c ?? '')) { i++; return belegung[c] ?? null; }
+    if (/^[a-zA-Z]$/.test(c ?? '')) { i++; return belegung[c] ?? null; }
     return null;
   };
   const potenz = () => { let b = basis(); while (b && (z[i] === '²' || z[i] === '³')) b = z[i++] === '²' ? mal(b, b) : mal(b, mal(b, b)); return b; };
-  const neben = () => { let l = potenz(); while (l && /^[a-z(]$/.test(z[i] ?? '')) { const r = potenz(); if (!r) return null; l = mal(l, r); } if (l && /^\d/.test(z[i] ?? '')) return null; return l; };
+  const neben = () => { let l = potenz(); while (l && /^[a-zA-Z(]$/.test(z[i] ?? '')) { const r = potenz(); if (!r) return null; l = mal(l, r); } if (l && /^\d/.test(z[i] ?? '')) return null; return l; };
   const faktor = () => { if (z[i] === '−') { i++; const a = neben(); return a && R(-a.z, a.n); } return neben(); };
   const produkt = () => {
     let l = faktor();
@@ -46,7 +46,8 @@ export function tWert(text, belegung = {}) {
 }
 // Sechs Belegungen: Jeder Buchstabe bekommt je Belegung eine andere Zahl, darunter negative Zahlen und Brüche.
 const WERTE = [[2n, 1n], [-3n, 1n], [5n, 2n], [-7n, 3n], [11n, 1n], [1n, 4n], [-13n, 5n], [17n, 7n], [-2n, 9n], [19n, 1n], [-23n, 4n]];
-const BELEGUNGEN = [0, 1, 2, 3, 4, 5].map((k) => Object.fromEntries([...'abcdefghijklmnopqrstuvwxyz'].map((c, j) => [c, R(...WERTE[(j * (k + 1) + 3 * k) % WERTE.length])])));
+// Großbuchstaben (Formeln in Klasse 8: A, V, G, W) sind eigene Variablen.
+export const BELEGUNGEN = [0, 1, 2, 3, 4, 5].map((k) => Object.fromEntries([...'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((c, j) => [c, R(...WERTE[(j * (k + 1) + 3 * k) % WERTE.length])])));
 // Gleichwertig: für alle Belegungen derselbe Wert. null, wenn sich einer der beiden Texte nicht als Term lesen lässt.
 export function tGleich(a, b) {
   const wa = BELEGUNGEN.map((be) => tWert(a, be)), wb = BELEGUNGEN.map((be) => tWert(b, be));
@@ -188,7 +189,7 @@ function formatMaengel(a, fv) {
 // ---------- Bilder ----------
 const BILDER = ['streckenbild', 'rechteckbild', 'plattenrand', 'variablenfigur'];
 export const termHatBild = (a) => Boolean(a.bild) || a.tabelle?.art === 'werte';
-function bildMaengel(b) {
+export function bildMaengel(b) {
   const m = [];
   if (!BILDER.includes(b.art)) return [`unbekanntes Bild ${b.art}`];
   if (b.art === 'streckenbild') {

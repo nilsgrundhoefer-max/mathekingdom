@@ -1204,3 +1204,16 @@ body { margin: 0; background: #efe6d2; }
 /* Tabelle mit 7 oder mehr Spalten (Klasse 7 Kapitel 8, zwei Würfel): schmale, mittige Zellen, damit sie auch im kleinen Notebookfenster in die Karte passt. */
 #mathekingdom .aufgabentabelle.breit th, #mathekingdom .aufgabentabelle.breit td { padding: 6px 4px; text-align: center; min-width: 2.9rem; }
 #mathekingdom .aufgabentabelle.breit td .zahlfeld input, #mathekingdom .aufgabentabelle.breit td input { width: 4ch; padding-left: 2px; padding-right: 2px; text-align: center; }
+
+/* Klasse 8, Kapitel 1 (ADR 0068): Bruchterme, Termfeld, Ungleichung an der Zahlengeraden */
+#mathekingdom .bruch.termbruch, .bruch.termbruch { font-size: .9em; margin: 0 .2em; }
+#mathekingdom .bruch.termbruch .bz, #mathekingdom .bruch.termbruch .bn { padding-left: .3em; padding-right: .3em; }
+#mathekingdom .kettenzeile.start .startgleichung:has(.bruch) { line-height: 1.2; letter-spacing: 0; }
+#mathekingdom .glteile .glteil-kopf:has(.bruch) { line-height: 2.15; }
+#mathekingdom .glteile .zeichenwahl { font-size: 1.25rem; font-weight: 600; padding: 4px 6px; }
+#mathekingdom .ungleichungsbild .achse { stroke: var(--nacht); stroke-width: 1.8; }
+#mathekingdom .ungleichungsbild .achsenspitze { fill: var(--nacht); }
+#mathekingdom .ungleichungsbild .bereich { stroke: var(--siegel); stroke-width: 6; stroke-linecap: round; }
+#mathekingdom .ungleichungsbild .bereichsspitze { fill: var(--siegel); }
+#mathekingdom .ungleichungsbild .grenzpunkt { fill: #fffdf6; stroke: var(--siegel); stroke-width: 3; }
+#mathekingdom .ungleichungsbild .grenzpunkt.voll { fill: var(--siegel); }

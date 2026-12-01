@@ -43,7 +43,7 @@ const stueckTerm = (st) => (st?.weg != null ? stueckTerm(st.weg) : st?.paket ? `
 const seiteTerm = (liste, ohneWeg = false) => liste.filter((st) => !(ohneWeg && st?.weg != null)).map(stueckTerm).join(' + ') || '0';
 const zahlenAuf = (liste) => liste.flatMap((st) => (st?.weg != null ? zahlenAuf([st.weg]) : st?.paket ? zahlenAuf(st.inhalt) : typeof st === 'number' ? [st] : []));
 const anzahl = (liste) => liste.reduce((n, st) => n + (st?.paket ? st.paket * anzahl(st.inhalt) : 1), 0);
-function waageMaengel(b, a) {
+export function waageMaengel(b, a) {
   const m = [];
   // Streckenbild, Rechteckbild und Variablenfigur kommen aus Kapitel 3 und werden dort geprüft (tools/pruefe-terme.mjs).
   if (['streckenbild', 'rechteckbild', 'variablenfigur'].includes(b.art)) return [];

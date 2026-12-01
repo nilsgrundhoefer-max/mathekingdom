@@ -379,3 +379,22 @@ Neu im Format `zahl`: `auch` (Liste weiterer richtiger Werte, bisher nur in Teil
 Nachweise in 7.8 (tools/pruefe-zufall.mjs): Gleichungen als Text, `laplace` (Ergebnisliste und Regel des Ereignisses; `als` bruch, dezimal, prozent, guenstig, moeglich oder stufe für sicher, möglich, unmöglich), `verschiedene` (Anzahl oder Liste der möglichen Ergebnisse), `zweifach` (zwei Geräte, auch `als: "menge"`), `menge`, `treffer` (Mehrfachauswahl der günstigen Ergebnisse), `liste`, `paarliste`, `paarweise`, `beschreibung`, `karte` und `gleichgross` (Bildkarten), `fair` und `haelfte` (faires Spiel), `haeufigkeit` (aus der Datentabelle), `anteil`, `quotient`, `runden`, `max`, `ordnung`, `wert`, `urteil` und `frei`. Eine Regel ist ein Objekt wie `{ "gerade": true }`, `{ "groesser": 4 }`, `{ "in": ["rot", "blau"] }`, `{ "nicht": { "prim": true } }` oder bei zwei Geräten `{ "summe": 7 }`, `{ "pasch": true }`.
 
 Regeln, die die Prüfung in 7.8 erzwingt: „Ereignis“, „Laplace“ und „relative Häufigkeit“ erst ab G, „Gegenereignis“ und P(…) erst ab M, Mengenklammern nur auf E. In 7.8.2 und 7.8.3 stehen auf F und G keine Prozentangaben und keine Dezimalzahlen. Gerundet wird nur auf E. Mit verschieden großen Feldern rechnet erst M. Das Zufallsgerät im Nachweis muss zum Bild oder zum Text passen. Auf F hat jede Aufgabe ein Bild oder eine Tabelle, auf G mindestens drei je Lernziel. Heftaufgaben gibt es erst ab M. Nie „Urne“, „Baumdiagramm“, „Pfadregel“ oder „Erwartungswert“.
+
+## Klasse 8, Kapitel 1 „Terme und Gleichungen“ (ADR 0068)
+
+Der Pool entsteht mit `node tools/erzeuge-klasse-8.mjs` aus `tools/jahresplan-klasse-8.mjs` und den Erzeugern `tools/aufgaben/8-1-*.mjs`. `npm run pool` baut und prüft ihn mit.
+
+| Feld | Inhalt |
+|---|---|
+| `form: "faktorisiert"` | Bei `format: "term"`: Die Antwort muss ein Produkt sein, und in keiner Klammer darf ein gemeinsamer Zahlfaktor stehen. Eine gleichwertige Summe ist fast richtig (`term-nicht-faktorisiert`). |
+| `form: "formel"`, `vor` | Bei `format: "term"`: Umstellen einer Formel. `vor` steht fest vor dem Feld (`"b ="`), `loesung` ist die rechte Seite, `variablen` nennt die erlaubten Buchstaben. |
+| `bruch: true`, `anzeige` | Bei `format: "gleichung"`: Bruchgleichung. `anzeige` ist die Gleichung mit gestapelten Brüchen (`"{12⁄x−2} = 4"`, ohne Leerzeichen in der Klammer), `gleichung` dieselbe mit Geteiltzeichen (`"12 : (x−2) = 4"`). |
+| `vorab` | Teile vor der Kette: `{ art: "zahl", text, vor, loesung, typischeFehler? }` für die verbotene Zahl, `{ art: "wahl", text, optionen }` für Definitionsmenge oder Hauptnenner, `{ art: "term", text, loesung }` für einen Hauptnenner mit Variable. |
+| `zeichen`, `gedreht`, `zeichenwahl` | Bei `format: "gleichung"` mit `weg: "ergebnis"`: Ungleichung. `anzeige` zeigt sie mit ihrem Zeichen. `zeichen` ist `<`, `>`, `≤` oder `≥`, `gleichung` die zugehörige Gleichung für die Grenze. `gedreht: true`, wenn das Zeichen auf dem Musterweg dreht. `zeichenwahl` nennt die Zeichen zur Auswahl im Ergebnis. |
+| `variable` | Die Variable einer Gleichung, wenn sie nicht x heißt (zum Beispiel `"b"` beim Einsetzen in eine Formel). |
+| `bild.art: "termfeld"` | `{ oben: [Glied], links: [Glied], zellen?: [[Text]] }`: ein Rechteck aus Feldern. `"?"` in einer Zelle ist das gesuchte Teilprodukt. |
+| `bild.art: "ungleichungsbild"` | `{ von, bis, grenze, richtung: "links" oder "rechts", voll }`: Zahlengerade mit markiertem Bereich. `voll: true` zeichnet den Punkt gefüllt. |
+
+Nachweise in 8.1 (tools/pruefe-terme8.mjs), nachgerechnet mit Brüchen aus großen ganzen Zahlen: `bruchfrei` (die Gleichung nach „mal Hauptnenner“: `gleichung`, `mal`), `bruchloesung`, `verboten` (die Zahlen, die den Nenner zu null machen), `formel` (die umgestellte Formel: `gleichung`, `nach`; geprüft durch Einsetzen), `wert`, `loesung`, `glumformung`, `glpaare`, `ungleichung`, dazu die Nachweise aus 7.3 und 7.4. Ein Text der Form `"a = b"` wird als Gleichheit zweier Terme nachgerechnet.
+
+Regeln, die die Prüfung in 8.1 erzwingt: Auf F hat jede Aufgabe ein Bild oder eine Tabelle und rechnet mit natürlichen Zahlen. Auf G keine Dezimalzahlen und keine Brüche. „umstellen“, „Definitionsmenge“ und „Produktgleichheit“ stehen erst ab M, „Scheinlösung“ nur auf E. Kein „Lösungsmenge“ und kein „L = {…}“. Auf F und G hat jede Zeile einen Satz mit höchstens 14 Wörtern. Bei Formeln kein Trapez, keine Zinsen und kein Kreis.

@@ -1280,7 +1280,7 @@ export function eingabefelder(auf, a, gesperrt) {
       // Eine Zeile endet so nie mit „=“ oder „(“ und beginnt nie mit einem Punkt (Audit L051).
       const mitLuecken = (text) => text.split(/((?:[=+−·:<>] )?\(?\{\{\w+\}\}\)?(?: (?:€|°C|°F|K|Grad|mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s)(?![\wäöü]))?[.,;!?]?)/).map((stueck, i) => (i % 2 ? h('span', { class: 'lueckensatz' }, einfach(stueck)) : stueck));
       // Klasse 6 (ADR 0037): Steht eine Lücke im Zähler oder im Nenner, wird der Bruch gestapelt gezeichnet, mit dem Feld an seinem Platz.
-      const BRUCH = /((?:\d+\u202f)?(?:\{\{\w+\}\}|\d+)\u2044(?:\{\{\w+\}\}|\d+))/;
+      const BRUCH = /(?<!\{[^{}]*)((?:\d+\u202f)?(?:\{\{\w+\}\}|\d+)\u2044(?:\{\{\w+\}\}|\d+))/;
       const setze = (text) => text.split(BRUCH).map((stueck, i) => {
         if (i % 2 === 0 || !stueck.includes('{{')) return mitLuecken(stueck);
         const [, ganze, oben, unten] = stueck.match(/^(?:(\d+)\u202f)?(.+)\u2044(.+)$/);

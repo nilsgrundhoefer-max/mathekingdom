@@ -13,7 +13,24 @@ function setze(el, attribute) {
 // Zähler über Nenner mit waagerechtem Bruchstrich. In Auswahllisten (option) und in Zeichnungen bleibt er Text.
 // Klasse 7 (ADR 0043): Ein Vorzeichen direkt vor dem Bruch („−3⁄4“, „(−1 1⁄2)“) bleibt in derselben Zeile wie der Bruch.
 const BRUCH = /([(]?[−+])?(?:(\d+|▢|\?)\u202f)?(\d+|▢|\?)\u2044(\d+|▢|\?)([?.!,:;“”)]*)/g;
+// Klasse 8 (ADR 0068): Ein Bruchterm steht in geschweiften Klammern („{3⁄2x}“, „{100⁄x + 2}“). Zähler und Nenner dürfen Terme sein.
+const TERMBRUCH = /\{([^{}\u2044]+)\u2044([^{}\u2044]+)\}/;
+export const ohneTermbruch = (text) => String(text).replace(new RegExp(TERMBRUCH, 'g'), (_, z, n) => `${/[ +−]/.test(z.trim().slice(1)) ? `(${z})` : z} : ${/^\d+$|^[a-z]$/.test(n.trim()) ? n : `(${n})`}`);
+// Im Text steht der Bruchterm ohne Leerzeichen („{100⁄x+2}“), damit er beim Umbruch nie zerfällt. Gezeichnet wird er mit Luft um + und −.
+const luft = (t) => t.trim().replace(/(?<=.)([+−])/g, '\u2009$1\u2009');
 export function mitBruch(text) {
+  if (TERMBRUCH.test(text)) {
+    return text.split(new RegExp(`(${TERMBRUCH.source.replace(/\((?!\?)/g, '(?:')})`)).flatMap((stueck) => {
+      const m = stueck.match(new RegExp(`^${TERMBRUCH.source}$`));
+      if (!m) return stueck.includes('\u2044') ? mitBruch(stueck) : stueck ? [stueck] : [];
+      const bruch = document.createElement('span');
+      bruch.className = 'bruch termbruch'; bruch.setAttribute('role', 'img'); bruch.setAttribute('aria-label', `Bruch: ${m[1]} durch ${m[2]}`);
+      const z = document.createElement('span'); z.className = 'bz'; z.textContent = luft(m[1]);
+      const n = document.createElement('span'); n.className = 'bn'; n.textContent = luft(m[2]);
+      bruch.append(z, n);
+      return [bruch];
+    });
+  }
   const teile = [];
   let ende = 0;
   for (const m of text.matchAll(BRUCH)) {
@@ -55,7 +72,8 @@ export function mitIndex(text) {
 }
 function fuelle(el, kinder) {
   const stapeln = !(el instanceof SVGElement) && el.tagName !== 'OPTION';
-  for (const k of kinder.flat(Infinity)) if (k != null && k !== false) {
+  for (let k of kinder.flat(Infinity)) if (k != null && k !== false) {
+    if (!stapeln && typeof k === 'string' && k.includes('{') && k.includes('\u2044')) k = ohneTermbruch(k);
     if (!stapeln && typeof k === 'string' && k.includes('_')) { el.append(k.replace(INDEX, '$1$2')); continue; }
     const stuecke = stapeln && typeof k === 'string' && k.includes('\u2044') ? mitBruch(k) : [k];
     for (const x of stuecke) {

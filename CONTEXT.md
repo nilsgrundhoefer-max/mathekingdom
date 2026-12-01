@@ -657,6 +657,33 @@ _Avoid_: Punkte, Klassenpunkte
 Die Rolle des Schülers in der Rahmenhandlung: Er erkundet im Auftrag des Königs die Regionen des Reiches; jedes Kapitel ist eine Region.
 _Avoid_: Lokführer, Held, Spieler
 
+**Termfeld**:
+Ein Bild für Klasse 8 Kapitel 1: ein Rechteck, das in Felder zerlegt ist. An Breite und Höhe stehen die Glieder der beiden Summen, in den Feldern die Teilprodukte. So wird Summe mal Summe Feld für Feld gerechnet, und die binomischen Formeln werden sichtbar. Gleiche Beschriftung ist gleich lang gezeichnet; wie lang x ist, verrät das Bild nicht.
+_Avoid_: Flächenmodell, Malkreuz
+
+**Faktorisierte Form**:
+Die verlangte Form einer Term-Antwort beim Faktorisieren: ein Produkt, in dessen Klammern kein gemeinsamer Zahlfaktor mehr steht. Eine gleichwertige Summe ist **fast richtig** und kostet keinen Versuch.
+_Avoid_: Produktform
+
+**Bruchgleichung**:
+Eine Gleichungsaufgabe mit x im Nenner. Die Brüche stehen gestapelt da. Vor der **Umformungskette** kommen **Vorab-Teile**; die Kette beginnt mit „| · Hauptnenner“.
+
+**Vorab-Teil**:
+Ein Teil einer Bruchgleichung vor der Kette: die Zahl, die x nicht sein darf (G: „Nicht erlaubt: x = …“, ab M als Auswahl der **Definitionsmenge**), und der Hauptnenner. Jeder Vorab-Teil wird für sich geprüft.
+
+**Definitionsmenge**:
+Alle Zahlen, die für x erlaubt sind, in der Schreibweise D = ℚ \ {2}. Das Wort und die Schreibweise gibt es ab M; der Schüler wählt sie aus und tippt sie nicht.
+_Avoid_: Definitionsbereich, Lösungsmenge
+
+**Scheinlösung**:
+Eine Zahl, die beim Umformen einer Bruchgleichung herauskommt, aber nicht erlaubt ist, weil sie einen Nenner zu null macht. Die Gleichung hat dann keine Lösung. Nur auf E.
+
+**Ungleichungsbild**:
+Ein Bild der Zahlengeraden mit markierten Lösungen einer Ungleichung: voller Punkt, wenn die Grenze dazugehört (≤, ≥), leerer Kreis, wenn nicht (<, >).
+
+**Formel-Eingabe**:
+Eine Term-Eingabe beim Umstellen einer Formel: Vor dem Feld steht fest die gesuchte Größe („b =“), der Schüler tippt die rechte Seite. Jeder gleichwertige Term zählt.
+
 ## Hilfe und Diagnose
 
 **Prozessbezogene Kompetenz**:

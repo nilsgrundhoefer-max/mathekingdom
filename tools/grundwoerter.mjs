@@ -38,6 +38,12 @@ export const grundwoerter = {
     { wort: 'Konto', erklaerung: 'Hier steht, wie viel Geld jemand bei der Bank hat. Bei Schulden ist die Zahl negativ.' },
     { wort: 'Thermometer', erklaerung: 'Ein Messgerät für die Temperatur.' },
   ],
+  8: [
+    { wort: 'Gleichgewicht', erklaerung: 'Die Waage steht gerade. Auf beiden Seiten liegt gleich viel.' },
+    { wort: 'Geschwindigkeit', erklaerung: 'Sie sagt, wie weit etwas in einer Stunde kommt, zum Beispiel 60 Kilometer pro Stunde.' },
+    { wort: 'Tarif', erklaerung: 'Eine Preisregel, zum Beispiel beim Handy: eine Grundgebühr und ein Preis für jede Minute.' },
+    { wort: 'Restfläche', erklaerung: 'Die Fläche, die übrig bleibt, wenn ein Teil weggenommen wird.' },
+  ],
 };
 
 // Die Wörter früherer Klassenstufen für die Vorstufe eines Pools: jedes Wort einmal, die erste Erklärung gilt.

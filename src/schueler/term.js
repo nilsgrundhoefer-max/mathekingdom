@@ -15,20 +15,24 @@ const qDurch = (a, b) => Q(a.z * b.n, a.n * b.z);
 // ---------- Lesen ----------
 // Zeichen: Zahlen (auch mit Komma), Kleinbuchstaben als Variablen, + − · : ( ) und die Hochzahlen ² ³.
 // Auch „-“, „*“, „/“, „^2“ und Großbuchstaben werden verstanden, damit die Tastatur kein Hindernis ist.
-const abbilden = (text) => String(text ?? '')
+// Klasse 8 (ADR 0068): In Formeln (A = a · b) sind Groß- und Kleinbuchstaben verschiedene Variablen. Dann gilt `gross`.
+const abbilden = (text, gross = false) => { const t = String(text ?? '')
   .replace(/[-‐‑–—]/g, '−').replace(/[*×⋅•]/g, '·').replace(/[/÷]/g, ':').replace(/\^ ?2/g, '²').replace(/\^ ?3/g, '³')
-  .replace(/\./g, ',').replace(/[A-ZÄÖÜ]/g, (c) => c.toLowerCase());
+  .replace(/\./g, ','); return gross ? t : t.replace(/[A-ZÄÖÜ]/g, (c) => c.toLowerCase()); };
 // Für das Eingabefeld: Was kein Zeichen eines Terms ist, verschwindet beim Tippen.
-export const saeubereTerm = (text) => abbilden(text).replace(/[^0-9a-z,+−·:()²³ ]/g, '');
-function zerlege(text) {
-  const t = abbilden(text).replace(/[\s\u00a0\u202f]/g, '');
-  const zeichen = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-z]|[+−·:()²³]/g) ?? [];
+// Ein „/“ direkt hinter einer ganzen Zahl ist ein Bruchstrich (ADR 0068): „1/4x²“ wird zu „1⁄4x²“ und heißt ein Viertel mal x².
+// Überall sonst ist „/“ ein Geteiltzeichen („x/2“ wird zu „x:2“). Ein Bruchstrich, hinter dem keine Ziffer folgt, wird wieder zu „:“.
+export const saeubereTerm = (text, gross = false) => abbilden(String(text ?? '').replace(/(?<=(?<![\d,⁄\/])\d+)\/(?=\d|$)/g, '⁄'), gross)
+  .replace(gross ? /[^0-9a-zA-Z,+−·:()²³⁄ ]/g : /[^0-9a-z,+−·:()²³⁄ ]/g, '').replace(/(?<!(?<![\d,⁄])\d+)⁄|⁄(?=[^\d])/g, ':');
+function zerlege(text, gross) {
+  const t = abbilden(text, gross).replace(/[\s\u00a0\u202f]/g, '');
+  const zeichen = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-zA-Z]|[+−·:()²³]/g) ?? [];
   return zeichen.join('') === t && zeichen.length ? zeichen : null;
 }
 const schaele = (r) => { if (r?.t !== 'mul' || !r.impl) return null; if (r.l.t === 'num') return [r.l, r.r]; const s = schaele(r.l); return s && [s[0], { t: 'mul', l: s[1], r: r.r, impl: true }]; };
 // Baum: num { z, n }, var { v }, pow { b, e }, neg { a }, kl { a } (Klammer), mul { l, r, impl }, div { l, r }, add { l, r }, sub { l, r }.
-export function liesTerm(text) {
-  const z = zerlege(text);
+export function liesTerm(text, { gross = false } = {}) {
+  const z = zerlege(text, gross);
   if (!z) return null;
   let i = 0;
   const basis = () => {
@@ -36,7 +40,7 @@ export function liesTerm(text) {
     if (c === '(') { i++; const a = summe(); if (!a || z[i++] !== ')') return null; return { t: 'kl', a }; }
     if (/^\d+⁄/.test(c ?? '')) { i++; const [o, u] = c.split('⁄').map(Number); return u ? { t: 'num', ...Q(o, u), bruch: true } : null; }
     if (/^\d/.test(c ?? '')) { i++; const [g, k = ''] = c.split(','); return { t: 'num', ...Q(Number(g + k), 10 ** k.length) }; }
-    if (/^[a-z]$/.test(c ?? '')) { i++; return { t: 'var', v: c }; }
+    if (/^[a-zA-Z]$/.test(c ?? '')) { i++; return { t: 'var', v: c }; }
     return null;
   };
   const potenz = () => {
@@ -47,7 +51,7 @@ export function liesTerm(text) {
   // Nebeneinander geschrieben (3x, 2(x + 1), ab) bindet stärker als · und : (12ab : 4a ist (12ab) : (4a)).
   const neben = () => {
     let l = potenz();
-    while (l && (/^[a-z(]$/.test(z[i] ?? ''))) { const r = potenz(); if (!r) return null; l = { t: 'mul', l, r, impl: true }; }
+    while (l && (/^[a-zA-Z(]$/.test(z[i] ?? ''))) { const r = potenz(); if (!r) return null; l = { t: 'mul', l, r, impl: true }; }
     // Eine Zahl direkt hinter einer Variable oder Klammer („x3“) ist kein Term.
     if (l && /^\d/.test(z[i] ?? '')) return null;
     return l;
@@ -194,16 +198,97 @@ export function ausgeklammertMangel(baum) {
   return null;
 }
 
+// ---------- Rechnen mit Zahlen (Klasse 8, ADR 0068) ----------
+// Bruchterme und umgestellte Formeln (A : a, 12 : (x + 2)) sind keine Polynome. Sie werden verglichen, indem für die Variablen
+// feste Zahlen eingesetzt werden. Gerechnet wird genau, mit Brüchen aus großen ganzen Zahlen.
+const bggt = (a, b) => { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) [a, b] = [b, a % b]; return a || 1n; };
+const B = (z, n = 1n) => { if (n < 0n) { z = -z; n = -n; } const g = bggt(z, n); return { z: z / g, n: n / g }; };
+// Wert eines Baums für eine Belegung { x: { z, n } } mit großen ganzen Zahlen, oder null (Variable fehlt, Teilen durch 0).
+export function baumWert(baum, belegung) {
+  if (!baum) return null;
+  const w = (b) => {
+    switch (b.t) {
+      case 'num': return B(BigInt(b.z), BigInt(b.n));
+      case 'var': return belegung[b.v] ?? null;
+      case 'kl': return w(b.a);
+      case 'neg': { const a = w(b.a); return a && B(-a.z, a.n); }
+      case 'pow': { const a = w(b.b); if (!a) return null; let p = a; for (let n = 1; n < b.e; n++) p = B(p.z * a.z, p.n * a.n); return p; }
+      case 'add': case 'sub': { const l = w(b.l), r = w(b.r); return l && r && B(l.z * r.n + (b.t === 'sub' ? -r.z : r.z) * l.n, l.n * r.n); }
+      case 'mul': { const l = w(b.l), r = w(b.r); return l && r && B(l.z * r.z, l.n * r.n); }
+      case 'div': { const l = w(b.l), r = w(b.r); return l && r && r.z !== 0n ? B(l.z * r.n, l.n * r.z) : null; }
+      default: return null;
+    }
+  };
+  return w(baum);
+}
+export const bGleich = (a, b) => Boolean(a && b) && a.z === b.z && a.n === b.n;
+export const bZahl = (z, n = 1) => B(BigInt(z), BigInt(n));
+// Feste Belegungen: je Variable eine andere Zahl, auch negative Zahlen und Brüche. Keine 0 und keine 1.
+const PUNKTE = [[2, 1], [3, 1], [5, 1], [-3, 1], [7, 2], [-5, 3], [11, 1], [4, 3], [-7, 1], [13, 5], [9, 1], [-2, 1], [5, 2], [8, 1], [-11, 4], [6, 1]];
+export const belegungen = (variablen, anzahl = 6) => Array.from({ length: anzahl }, (_, k) => Object.fromEntries(variablen.map((v, i) => [v, bZahl(...PUNKTE[(k * 3 + i * 5 + k * i) % PUNKTE.length])])));
+// Gleichwertig nach Einsetzen: Für jede feste Belegung haben beide Terme denselben Wert. Wo einer nicht definiert ist, darf es der andere auch nicht sein.
+export function wertGleich(a, b, variablen, { gross = false } = {}) {
+  const ba = liesTerm(a, { gross }), bb = liesTerm(b, { gross });
+  if (!ba || !bb) return false;
+  let gut = 0;
+  for (const bel of belegungen(variablen, 8)) {
+    const wa = baumWert(ba, bel), wb = baumWert(bb, bel);
+    if (!wa && !wb) continue;
+    if (!bGleich(wa, wb)) return false;
+    gut++;
+  }
+  return gut >= 4;
+}
+const variablenImBaum = (b, s = new Set()) => { if (!b) return s; if (b.t === 'var') s.add(b.v); for (const k of ['a', 'b', 'l', 'r']) if (b[k] && typeof b[k] === 'object') variablenImBaum(b[k], s); return s; };
+
+// Faktorisiert (Klasse 8): ein Produkt aus Klammern, zum Beispiel (x + 3)², (x + 3)(x − 3) oder 2 · (x + 3)².
+// Liefert null, wenn alles passt. 'summe': kein Produkt aus genug Klammern. 'ausklammern': in einer Klammer steckt noch ein gemeinsamer Faktor.
+// 'zusammenfassen': eine Klammer ist nicht fertig vereinfacht.
+const faktoren = (baum) => { let b = baum; if (b.t === 'neg') b = b.a; const teile = []; const sammle = (x) => { if (x.t === 'mul') { sammle(x.l); sammle(x.r); } else if (x.t === 'pow' && x.b.t === 'kl') for (let i = 0; i < x.e; i++) teile.push(x.b); else teile.push(x); }; sammle(b); return teile; };
+const summenklammern = (baum) => faktoren(baum).filter((x) => x.t === 'kl' && ['add', 'sub'].includes(x.a.t));
+export function faktorisiertMangel(baum, soll) {
+  if (['add', 'sub'].includes(baum.t)) return 'summe';
+  const teile = faktoren(baum), klammern = summenklammern(baum);
+  if (teile.some((x) => !(['num', 'var'].includes(x.t) || (x.t === 'pow' && x.b.t === 'var') || klammern.includes(x)))) return 'summe';
+  if (klammern.length < Math.max(1, soll ? summenklammern(soll).length : 1)) return 'summe';
+  for (const k of klammern) {
+    if (vereinfachtMangel(k.a)) return 'zusammenfassen';
+    const p = [...polynom(k.a)];
+    if (p.length < 2) return 'zusammenfassen';
+    if (p.every(([, q]) => q.n === 1) && p.map(([, q]) => q.z).reduce(ggt) !== 1) return 'ausklammern';
+    const erste = p[0][0].split('.').filter(Boolean);
+    if (erste.some((v) => p.every(([key]) => key.split('.').includes(v)))) return 'ausklammern';
+  }
+  return null;
+}
+
 // ---------- Prüfen ----------
 // Aufgabe: { loesung: '3x + 4y', variablen: ['x', 'y'], form?: 'frei' | 'ausgeklammert', typischeFehler: [{ wert: '5x', fehlvorstellung }] }.
 // `form: 'frei'` (Term aufstellen): Jeder gleichwertige Term zählt. Sonst muss er fertig vereinfacht sein.
 // Ein „u =“ oder „A =“ vor dem Term stört nicht.
 const ohneName = (text) => String(text ?? '').replace(/^\s*[A-Za-z]\s*=\s*/, '');
+// Klasse 8 (ADR 0068): `form: 'faktorisiert'` verlangt ein Produkt aus Klammern; ausmultipliziert zurückgegeben ist falsch.
+// `form: 'formel'` (Formel umstellen): Groß- und Kleinbuchstaben sind verschiedene Variablen, verglichen wird durch Einsetzen,
+// jeder gleichwertige Term zählt (b = A : a oder b = A · 1 : a).
 export function pruefeTerm(aufgabe, eingabe) {
+  if (aufgabe.form === 'formel') {
+    const g = { gross: true }, text = ohneName(eingabe), b = liesTerm(text, g);
+    if (!b) return { richtig: false, fehlvorstellung: null, nachbessern: 'term-lesen' };
+    const fremd = [...variablenImBaum(b)].filter((v) => !aufgabe.variablen.includes(v));
+    if (fremd.length) return { richtig: false, fehlvorstellung: null, nachbessern: 'term-variable' };
+    if (wertGleich(text, aufgabe.loesung, aufgabe.variablen, g)) return { richtig: true, fehlvorstellung: null };
+    const f = (aufgabe.typischeFehler ?? []).find((x) => wertGleich(text, x.wert, aufgabe.variablen, g));
+    return { richtig: false, fehlvorstellung: f?.fehlvorstellung ?? null };
+  }
   const baum = liesTerm(ohneName(eingabe)), ist = polynom(baum), soll = polynom(liesTerm(aufgabe.loesung));
   if (!ist) return { richtig: false, fehlvorstellung: null, nachbessern: 'term-lesen' };
   if (polyGleich(ist, soll)) {
     if (aufgabe.form === 'frei') return { richtig: true, fehlvorstellung: null };
+    if (aufgabe.form === 'faktorisiert') {
+      const fm = faktorisiertMangel(baum, liesTerm(aufgabe.loesung));
+      if (fm === 'summe') return { richtig: false, fehlvorstellung: 'term-nicht-faktorisiert' };
+      return fm ? { richtig: false, fehlvorstellung: 'term-nicht-fertig', nachbessern: `term-${fm}` } : { richtig: true, fehlvorstellung: null };
+    }
     const mangel = aufgabe.form === 'ausgeklammert' ? ausgeklammertMangel(baum) : vereinfachtMangel(baum);
     return mangel ? { richtig: false, fehlvorstellung: 'term-nicht-fertig', nachbessern: `term-${mangel}` } : { richtig: true, fehlvorstellung: null };
   }
@@ -216,6 +301,7 @@ export const NACHBESSERN_TERM = {
   'term-produkt': 'Fast richtig: Dein Term hat den richtigen Wert. Rechne noch die Produkte und Quotienten aus. Das kostet dich keinen Versuch.',
   'term-zusammenfassen': 'Fast richtig: Dein Term hat den richtigen Wert. Fasse noch zusammen, was zusammenpasst. Das kostet dich keinen Versuch.',
   'term-schreibweise': 'Fast richtig: Dein Term hat den richtigen Wert. Schreibe ihn noch kürzer: die Zahl vor die Variable, x statt 1x, − 2 statt + −2. Das kostet dich keinen Versuch.',
+  'term-variable': 'In deinem Term steht ein Buchstabe, der nicht zur Formel gehört. Achte auf große und kleine Buchstaben. Das kostet dich keinen Versuch.',
   'term-ausklammern': 'Fast richtig: Dein Term hat den richtigen Wert. Klammere noch so weit wie möglich aus. Das kostet dich keinen Versuch.',
 };
 

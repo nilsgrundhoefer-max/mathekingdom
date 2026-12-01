@@ -8,6 +8,26 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.84 vom 01.12.2026
+
+### Schüler
+
+- Klasse 8 ist da. Das erste Kapitel heißt „Terme und Gleichungen“: ausmultiplizieren, ausklammern, binomische Formeln, Gleichungen mit Klammern, Bruchgleichungen und Formeln.
+- Bei Bruchgleichungen gibst du zuerst an, welche Zahl x nicht sein darf. Dann löst du die Gleichung.
+- Bei Ungleichungen wählst du am Ende das Zeichen und tippst die Zahl. Die Zahlengerade zeigt dir die Lösungen.
+- Beim Faktorisieren tippst du ein Produkt, zum Beispiel (x + 3) · (x − 3).
+- Einen Bruch vor dem x tippst du mit dem Schrägstrich: 1/4x wird zu ¼ mal x.
+
+### Lehrkraft
+
+- Klasse 8 hat einen Jahresplan mit sieben Kapiteln nach Schnittpunkt 8. Gebaut ist Kapitel 1 „Terme und Gleichungen“: 7 Meilensteine und 4 Abstecher (Binomische Formeln am Rechteck, Rechentricks, Ungleichungen, Verhältnisgleichungen), 18 Lernziele, 432 Aufgaben, 6 je Niveau. Die Einheiten 1.2, 1.3, 1.4 und 1.6 sind Pflicht ab M, wie das Sternchen im Buch.
+- Die Stufen folgen den Kopiervorlagen „Was kann ich?“: G wie KV 16 und 17, M wie KV 18 und 19, E wie KV 20 und 21. F liegt darunter und hat in jeder Aufgabe ein Bild.
+- Bruchgleichungen: G nennt die nicht erlaubte Zahl, ab M wählen die Kinder die Definitionsmenge D = ℚ \ {…}, auf E gibt es Scheinlösungen. Eine Lösungsmenge wird nicht verlangt.
+- Formeln: nur bekannte Formeln (Rechteck, Quadrat, Quader, Prozentwert, s = v · t, Preise, Dreieck nur auf E). Umstellen ab M.
+- 24 Heftaufgaben auf M und E tragen das Heftband.
+- Im Termfeld ist „/“ direkt hinter einer ganzen Zahl jetzt ein Bruchstrich (1/4x heißt ein Viertel mal x). Hinter einer Variable oder Klammer bleibt es ein Geteiltzeichen. Das gilt auch in Klasse 7.
+- 19 neue Fehlvorstellungen, zum Beispiel „mittleres Glied vergessen“, „nicht jedes Glied mit dem Hauptnenner multipliziert“ und „Zeichen nicht gedreht“.
+
 ## 0.83 vom 01.12.2026
 
 ### Schüler
