@@ -138,3 +138,37 @@ test('Sprache: „Drachenviereck“ statt „Drachen“, e und f erst ab M, auf 
   for (const a of kap5.filter((x) => x.niveau === 'F')) assert.ok(a.bild || a.gitter, `${a.id} ohne Bild`);
   assert.notDeepEqual(viereckSprachMaengel({ id: 'x' }, ['Der Drachen hat eine Symmetrieachse.']), []);
 });
+
+// Version 0.83 (Meldungen vom 01.12.2026): Steckbriefe sind Mehrfachauswahlen (alle Namen, die sicher passen), und jede Diagonale e oder f wird mit ihren Endpunkten genannt.
+test('Steckbriefe: Richtig sind alle Namen, die sicher passen, also der engste Name und jeder allgemeinere', () => {
+  const briefe = kap5.filter((a) => a.nachweis?.some((n) => n.art === 'steckbrief'));
+  assert.ok(briefe.length >= 5, `nur ${briefe.length} Steckbriefe`);
+  for (const a of briefe) {
+    assert.match(a.text, /nur das( bekannt)?:\n/, `${a.id}: Der Text sagt, dass nur diese Eigenschaften bekannt sind`);
+    assert.match(a.text.replace(/\n/g, ' '), /alle Namen an, die sicher passen|Kreuze alle Namen an\. Sie müssen sicher passen|alle Namen, die sicher passen/, a.id);
+    assert.equal(a.mehrfach, true, a.id);
+    assert.ok(a.optionen.some((o) => !o.richtig), `${a.id}: Mindestens eine Antwort ist falsch`);
+    assert.ok(!/Zwei Seiten sind parallel/.test(a.text), `${a.id}: „Zwei Seiten sind parallel“ ist mehrdeutig`);
+    assert.equal(VIERECK_SONDER.steckbrief(a.nachweis.find((n) => n.art === 'steckbrief'), a) ?? null, null, a.id);
+  }
+  const quadrat = kap5.find((a) => a.id === '7.5.1-V2-M-01'), n = quadrat.nachweis.find((x) => x.art === 'steckbrief');
+  assert.deepEqual(n.merkmale, ['dHalb', 'dGleich', 'dSenk']);
+  assert.deepEqual(quadrat.optionen.filter((o) => o.richtig).map((o) => o.text).sort(), ['Parallelogramm', 'Quadrat', 'Raute', 'Rechteck']);
+  assert.deepEqual(quadrat.optionen.filter((o) => !o.richtig).map((o) => o.text), ['Trapez mit genau einem Paar paralleler Seiten']);
+  // Die alte Einfachauswahl mit „Quadrat“ als einziger Lösung lehnt der Prüfer ab: Auch Raute, Rechteck und Parallelogramm passen sicher.
+  const alt = { ...quadrat, mehrfach: false, optionen: quadrat.optionen.map((o) => ({ ...o, richtig: o.text === 'Quadrat' })) };
+  assert.match(VIERECK_SONDER.steckbrief(n, alt), /Mehrfachauswahl/);
+  assert.match(VIERECK_SONDER.steckbrief(n, { ...alt, mehrfach: true }), /falsch eingestuft/);
+  const trapez = kap5.find((a) => a.id === '7.5.1-V1-M-02');
+  assert.match(trapez.text, /genau ein Paar paralleler Seiten/);
+  assert.deepEqual(trapez.optionen.filter((o) => o.richtig).map((o) => o.text), ['Trapez']);
+});
+
+test('Diagonalen e und f: Der Text nennt die Endpunkte, ein bloßes „Es ist e = …“ gibt es nicht', () => {
+  for (const a of kap5) {
+    const texte = [a.text, ...(a.karten ?? []), ...Object.values(a.hilfen ?? {})].join(' ');
+    assert.ok(!/Diagonalen? [ef]\b(?! und f schneiden)/.test(texte), `${a.id}: Diagonale e oder f ohne Endpunkte`);
+    if (/\b[ef] = \d/.test(a.text)) assert.match(a.text, /Diagonale (AC hat die Länge e|BD die Länge f)/, a.id);
+  }
+  assert.match(kap5.find((a) => a.id === '7.5.1-V2-M-03').text, /Die Diagonale AC hat die Länge e = \d+ cm\. Berechne die Länge der Strecke BM\./);
+});
