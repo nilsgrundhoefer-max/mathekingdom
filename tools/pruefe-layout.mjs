@@ -18,6 +18,7 @@
 // keine Beschriftung überdeckt eine andere, und die Umformungskette ragt nicht aus der Karte.
 // Klasse 7 Kapitel 5 (ADR 0063): Die Figuren mit Diagonalen, Maßen und Winkeltermen laufen durch dieselben Prüfungen wie Kapitel 2.
 // Klasse 7 Kapitel 6 (ADR 0064): Schaubilder, Wertetabellen und Dreisatztabellen laufen durch dieselben Prüfungen wie Klasse 6 Kapitel 7.
+// Klasse 7 Kapitel 7 (ADR 0065): Am Prozentband überdeckt keine Beschriftung ihre Nachbarin, und keine ragt aus der Karte.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';
@@ -105,6 +106,16 @@ window.pruefe = (soll, pc) => {
       }
       const karte4 = sec.getBoundingClientRect();
       for (const el of sec.querySelectorAll('ol.kette, .kettenzeile, .glzeile, .zeichentasten')) { const r = el.getBoundingClientRect(); if (r.width && r.right > karte4.right + 1) { maengel.push(id + ': ' + el.className + ' ragt aus der Karte'); break; } }
+    }
+    for (const pb of sec.querySelectorAll('.prozentband')) {
+      const karte7 = sec.getBoundingClientRect();
+      for (const reihe of pb.querySelectorAll('.pb-reihe')) {
+        const k = [...reihe.querySelectorAll('.pb-marke')].map((m) => ({ t: m.textContent || 'Feld', r: m.getBoundingClientRect() })).sort((x, y) => x.r.left - y.r.left);
+        for (const [i, m] of k.entries()) {
+          if (m.r.left < karte7.left - 1 || m.r.right > karte7.right + 1) maengel.push(id + ': „' + m.t + '“ ragt am Prozentband aus der Karte');
+          if (i && k[i - 1].r.right > m.r.left - 2) maengel.push(id + ': „' + k[i - 1].t + '“ und „' + m.t + '“ stoßen am Prozentband zusammen');
+        }
+      }
     }
     // Am PC (ADR 0055) ist jedes Bild ohne Schieben ganz zu sehen. Lange Zahlenstrahlen und Tabellen mit eigenem Schieberahmen sind ausgenommen.
     if (pc) for (const r of sec.querySelectorAll('.bildrahmen')) if (r.scrollWidth > r.clientWidth + 1 && !r.querySelector('svg.zahlenstrahl:not(.kurz)')) maengel.push(id + ': Bild ist ' + (r.scrollWidth - r.clientWidth) + ' Pixel zu breit für die Karte');

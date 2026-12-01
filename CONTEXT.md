@@ -378,7 +378,7 @@ _Avoid_: Median
 
 **Absolute und relative Häufigkeit**:
 Die absolute Häufigkeit ist die Anzahl, wie oft ein Ergebnis vorkommt. Die relative Häufigkeit ist ihr Anteil an der Gesamtzahl, als Bruch (vollständig gekürzt), Dezimalzahl oder in Prozent. Auf F heißt es nur „Anzahl“ und „Anteil“, die beiden Fachwörter stehen ab G.
-_Avoid_: Quote, Prozentsatz
+_Avoid_: Quote, Prozentsatz (das ist in der Prozentrechnung der Anteil in Prozent, nicht die Häufigkeit)
 
 **Kreisdiagramm**:
 Ein Diagramm, in dem ein Kreis für die Gesamtheit steht und jeder Anteil ein Kreisausschnitt mit eigener Farbe ist. Die Namen stehen in einer Legende rechts neben dem Kreis, nicht im Kreis. Zum Zeichnen berechnet man den Winkel jedes Ausschnitts als Anteil von 360°; das Zeichnen selbst ist eine Heftaufgabe.
@@ -387,6 +387,22 @@ _Avoid_: Tortendiagramm, Kuchendiagramm, Sektordiagramm
 **Streifendiagramm**:
 Ein Diagramm, in dem ein Streifen fester Länge (10 cm oder 20 cm) für die Gesamtheit steht und jeder Anteil ein Abschnitt ist; ein Zentimeterlineal darunter erlaubt das Ablesen. Am Bildschirm erstellt man es durch Färben eines Streifens aus 20 Kästchen. Es ist nicht der Teil-Ganzes-Streifen aus Klasse 5, der eine Zahl in Teile zerlegt.
 _Avoid_: Balken (das ist ein Balkendiagramm), Prozentstreifen
+
+**Grundwert, Prozentwert, Prozentsatz**:
+Die drei Größen der Prozentrechnung (Klasse 7 Kapitel 7). Der Grundwert ist das Ganze, er gehört zu 100 %. Der Prozentwert ist der Teil vom Ganzen, in derselben Einheit wie der Grundwert. Der Prozentsatz ist der Anteil in Prozent. Auf F heißt es „das Ganze“, „der Teil“ und „die Prozente“, die drei Fachwörter stehen ab G. Ab M darf der Prozentsatz über 100 % liegen; dann ist der Prozentwert größer als der Grundwert. Bei einer Änderung ist der Grundwert immer der Wert davor.
+_Avoid_: Basiswert, Prozentanteil, Prozentzahl, Bezugsgröße
+
+**Prozentband**:
+Ein Rechenhilfsmittel der Prozentrechnung: ein Band mit zwei Skalen, oben die Prozente von 0 % bis 100 % (ab M auch darüber hinaus), unten die Größe. Werte am selben Teilstrich gehören zusammen. Am Bildschirm trägt das Kind fehlende Werte an den Teilstrichen ein. Es ist kein Diagramm: Das Streifendiagramm zeigt die Anteile einer Umfrage, das Prozentband hilft beim Rechnen.
+_Avoid_: Prozentstreifen, Prozentleiste, doppelter Zahlenstrahl
+
+**Prozentpunkte**:
+Der Unterschied zwischen zwei Prozentsätzen: Von 20 % auf 25 % sind es 5 Prozentpunkte, aber 25 % mehr. Das Wort steht nur auf E.
+_Avoid_: Prozent (für den Unterschied zweier Prozentsätze)
+
+**Rabatt, Skonto, Mehrwertsteuer**:
+Sachbegriffe der Prozentrechnung im Abstecher von Klasse 7 Kapitel 7. Rabatt ist ein Preisnachlass in Prozent vom alten Preis (für alle Stufen). Skonto ist ein Nachlass für schnelles Bezahlen, die Mehrwertsteuer (19 % oder 7 %) kommt auf den Nettopreis und ergibt den Bruttopreis (beide ab M). Vom Bruttopreis zurück zum Nettopreis rechnet nur E. Zinsen gehören nicht in dieses Kapitel.
+_Avoid_: Nachlass (allein), Umsatzsteuer, Preisreduktion
 
 **Planfigur**:
 Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.

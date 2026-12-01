@@ -20,6 +20,7 @@ import { strichlisteEingabe, zeichnenEingabe, zeichnenLoesung, urlisteBild, date
 import { ordnenEingabe, liesOrdnung, zeichenEingabe, gliedereEingabe, gliedere, tafelBild, mitVorzeichen, abKlasse7, vorzeichenKnopf } from './zahlenbilder.js';
 import { gitterEingabe, gitterLoesungBild } from './geobilder.js';
 import { werteTabelle, dreisatzTabelle } from './zuordnungsbilder.js';
+import { prozentBand } from './prozentbilder.js';
 import { gitterLoesung } from './geo.js';
 import { winkelEingabe, winkelLoesungBild } from './winkelbilder.js';
 import { winkelLoesung } from './winkel.js';
@@ -1319,6 +1320,11 @@ export function eingabefelder(auf, a, gesperrt) {
         const f = (name, einheit, klasse) => { const e = zahlfeld(`luecke-${name}`, einheit, letzte?.[name]); if (klasse) e.classList.add(klasse); return e; };
         return h('div', { class: 'bildrahmen' }, t.art === 'werte' ? werteTabelle(t, f) : dreisatzTabelle(t, f));
       }
+      // Klasse 7, Kapitel 7 (ADR 0065): Prozentband mit Lücken an beiden Skalen.
+      if (t.art === 'prozentband') {
+        const f = (name, einheit, klasse) => { const e = zahlfeld(`luecke-${name}`, einheit, letzte?.[name]); if (klasse) e.classList.add(klasse); return e; };
+        return h('div', { class: 'bildrahmen' }, prozentBand(t, f));
+      }
       // Zahlenmauer: Steine in Reihen, in die leeren Steine wird direkt eingetragen.
       if (t.art === 'mauer') return h('div', { class: 'bildrahmen' }, h('div', { class: `mauer${t.rechenart === '·' ? ' malmauer' : ''}`, role: 'group', 'aria-label': t.rechenart === '·' ? 'Mal-Mauer' : 'Zahlenmauer' },
         t.zeilen.map((reihe) => h('div', { class: 'mauerreihe' }, reihe.map((c) => h('span', { class: `stein${typeof c === 'object' ? ' offen' : ''}` }, typeof c === 'object' ? feld(c) : c))))));
@@ -1536,6 +1542,7 @@ function loesungstext(auf) {
     case 'diagramm': return auf.teile.length === 1 ? zahl(auf.teile[0]) : auf.teile.map((t, i) => `${'abcdef'[i]}) ${zahl(t)}`).join('  ');
     case 'tabelle': if (auf.tabelle.art === 'stellentafel') return 'siehe Tafel';
       if (auf.tabelle.art === 'werte' || auf.tabelle.art === 'dreisatz') return 'siehe Tabelle';
+      if (auf.tabelle.art === 'prozentband') return 'siehe Prozentband';
       // Klasse 6, Kapitel 5 (ADR 0048): Rechenraster mit Komma nennen die ganze Rechnung.
       if (auf.tabelle.art === 'raster' && auf.tabelle.komma != null) { const r = auf.tabelle.rechnung; return `${r.zahlen.join(` ${r.zeichen} `)} = ${r.ergebnis}`; }
       if (auf.tabelle.art === 'raster' && auf.tabelle.ablesen) { const r = auf.tabelle.rechnung; return `${r.zahlen[0]} · ${r.zahlen[1]} = ${r.ergebnis}, also ${auf.tabelle.ablesen.text} ${auf.luecken[auf.tabelle.ablesen.luecke].loesung}`; }
@@ -1639,6 +1646,11 @@ export function loesungsbild(auf) {
     const voll = (c) => (typeof c === 'object' && c !== null ? `${gliedere(auf.luecken[c.luecke].loesung)}${c.einheit ? ` ${c.einheit}` : ''}` : c);
     const t = { ...auf.tabelle, zeilen: auf.tabelle.zeilen.map((z) => z.map(voll)), pfeile: auf.tabelle.pfeile?.map((p) => p && Object.fromEntries(Object.entries(p).map(([k, v]) => [k, typeof v === 'object' && v !== null ? `${v.zeichen} ${gliedere(auf.luecken[v.luecke].loesung)}` : v]))) };
     return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, auf.tabelle.art === 'werte' ? werteTabelle(t) : dreisatzTabelle(t));
+  }
+  // Klasse 7, Kapitel 7 (ADR 0065): das ausgefüllte Prozentband.
+  if (auf.tabelle?.art === 'prozentband') {
+    const voll = (c) => (typeof c === 'object' && c !== null ? `${gliedere(auf.luecken[c.luecke].loesung)}${c.einheit ? ` ${c.einheit}` : ''}` : c);
+    return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, prozentBand({ ...auf.tabelle, marken: auf.tabelle.marken.map((m) => ({ ...m, o: voll(m.o), u: voll(m.u) })) }));
   }
   // Kapitel 2: Die ausgefüllte Stellenwerttafel.
   if (auf.tabelle?.art === 'einheitentafel') {

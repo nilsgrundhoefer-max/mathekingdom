@@ -1166,3 +1166,18 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .hausbild .hauspfeil.markiert { stroke: #c0392b; stroke-width: 3.4; }
 #mathekingdom .hausbild .hausspitze { fill: #6b7c93; }
 #mathekingdom .hausbild .hausspitze.markiert { fill: #c0392b; }
+
+/* Klasse 7, Kapitel 7 (ADR 0065): Prozentband mit zwei Skalen. Werte am selben Teilstrich gehören zusammen. */
+#mathekingdom .prozentband { display: grid; grid-template-columns: auto minmax(0, 1fr); max-width: 660px; column-gap: 44px; row-gap: 2px; align-items: center; padding: 4px 76px 4px 2px; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+#mathekingdom .prozentband .pb-name { font-weight: 700; color: var(--nacht); }
+#mathekingdom .prozentband .pb-reihe { position: relative; height: 2.5rem; }
+#mathekingdom .prozentband .pb-marke { position: absolute; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+#mathekingdom .prozentband .pb-band { position: relative; height: 34px; border: 2px solid var(--tinte); background: #fff; margin: 7px 0; }
+#mathekingdom .prozentband .pb-fuellung { position: absolute; left: 0; top: 0; bottom: 0; background: #f0c477; }
+#mathekingdom .prozentband .pb-ganz { position: absolute; top: 0; bottom: 0; right: 0; background: repeating-linear-gradient(135deg, #fff 0 6px, #ece3cd 6px 12px); }
+#mathekingdom .prozentband .pb-strich { position: absolute; top: -8px; bottom: -8px; width: 2px; margin-left: -1px; background: var(--tinte); }
+#mathekingdom .prozentband .pb-strich.klein { top: 0; bottom: 0; width: 1px; margin-left: -.5px; background: #8d8371; }
+#mathekingdom .prozentband .frage { color: var(--schlecht); font-weight: 700; }
+#mathekingdom .prozentband .zahlfeld { gap: 4px; }
+#mathekingdom .prozentband .zahlfeld input { width: 5.5ch; font-size: 1rem; padding: 2px 4px; }
+#mathekingdom .prozentbandbild { margin: 0; }

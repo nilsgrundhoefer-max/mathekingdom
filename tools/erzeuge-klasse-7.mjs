@@ -46,6 +46,14 @@ import { antiproportional7 } from './aufgaben/7-6-3-antiproportional.mjs';
 import { umgekehrt7 } from './aufgaben/7-6-4-umgekehrt.mjs';
 import { darstellen7 } from './aufgaben/7-6-5-darstellen.mjs';
 import { schaetzen7 } from './aufgaben/7-6-x1-schaetzen.mjs';
+import { prozente7 } from './aufgaben/7-7-1-prozente.mjs';
+import { vergleich7 } from './aufgaben/7-7-2-vergleich.mjs';
+import { prozentband7 } from './aufgaben/7-7-x1-prozentband.mjs';
+import { prozentsatz7 } from './aufgaben/7-7-3-prozentsatz.mjs';
+import { prozentwert7 } from './aufgaben/7-7-4-prozentwert.mjs';
+import { grundwert7 } from './aufgaben/7-7-5-grundwert.mjs';
+import { diagramme7 } from './aufgaben/7-7-6-diagramme.mjs';
+import { rabatt7 } from './aufgaben/7-7-x2-rabatt.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -96,6 +104,14 @@ const ERZEUGER = [
   [76376376, antiproportional7],
   [76476476, umgekehrt7],
   [76576576, darstellen7],
+  [77177177, prozente7],
+  [77277277, vergleich7],
+  [77977177, prozentband7],
+  [77377377, prozentsatz7],
+  [77477477, prozentwert7],
+  [77577577, grundwert7],
+  [77677677, diagramme7],
+  [77977277, rabatt7],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).
