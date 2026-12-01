@@ -8,6 +8,28 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.81 vom 01.12.2026
+
+### Schüler
+
+- Die Münzen für einen Sonderauftrag gibt es jetzt, wenn mindestens die Hälfte der Aufgaben richtig ist. Das steht auch auf dem Brief.
+- Nach einer sicheren, aber falschen Antwort steht nur noch der Hinweis für dich da, kein Text für die Lehrkraft mehr.
+
+### Lehrkraft
+
+- Dritte von drei Versionen zum Audit aus Lehrersicht (ADR 0067): Live-Ansicht und Berichte.
+- Bereich „Jetzt“: Ab 1280 Pixeln Breite steht der Klassenraum neben Akut-Zone und Impulsen. Ab vier Einträgen sind die Akut-Karten einzeilig und klappen über den Pfeil auf. Hilferufe zur selben Aufgabe stehen gebündelt unter der Aufgabe. Ein Hilferuf, der länger als 10 Minuten wartet, ist rot.
+- Die Ansicht aktualisiert sich jetzt auch, während ein Nachrichten- oder Sonderauftragsfeld offen ist. Der getippte Text und die Schreibmarke bleiben stehen.
+- Start: Montag bis Freitag zwischen 7 und 16 Uhr öffnet eine Klasse im Bereich „Jetzt“, auch bevor das erste Kind angemeldet ist.
+- Aktuelles Kapitel: Ist das Tor noch zu, fragt das Dashboard nach. „Tor für alle öffnen“ öffnet es wie bisher, „Nur anzeigen“ zeigt dir das Kapitel, ohne dass sich für die Kinder etwas ändert.
+- Tafelbild: Das Bild der Aufgabe steht jetzt mit an der Tafel. Negative Antworten haben ein echtes Minuszeichen.
+- Schülerfenster: Die Notiz zum Kind steht jetzt oben im Fenster, das sich im Bereich „Jetzt“ beim Klick auf den Namen öffnet.
+- Neu: Hinter dem Fragezeichen in der Kopfzeile steht die Seite „Erste Stunde mit dieser Klasse“, gedacht für Vertretungen.
+- Neu: Elternbericht als PDF, eine Seite in Alltagssprache, ohne Anforderungsbereiche, Prozentwerte und Notiz. Der Diagnosebericht druckt die Notiz nur noch mit dem Haken „mit Notiz“.
+- Klassenbericht: gesetzt für A4 quer, mit einer Lernstandstabelle je Kapitel, in dem gearbeitet wurde.
+- Sonderauftrag: Die Belohnung gibt es erst, wenn mindestens die Hälfte der Aufgaben richtig ist.
+- Administrator: Der Text zur Testklasse sagt jetzt richtig, dass nur der Administrator Münzgaben schickt. Die Aufgabenanalyse stürzt nicht mehr ab, wenn eine Auswahlantwort als Text gespeichert ist.
+
 ## 0.80 vom 01.12.2026
 
 ### Schüler

@@ -84,3 +84,13 @@ test('Je Aufgabentyp: Bearbeitungen, Quote, Abbruchquote, Zahl auffälliger Aufg
   assert.equal(zahl.abbruchquote, 1 / 3); assert.equal(zahl.auffaellig, 1); assert.equal(zahl.genutzt, 1);
   assert.equal(auswahl.bearbeitet, 0); assert.equal(auswahl.quote, null);
 });
+
+// Version 0.81: Eine Auswahl mit nur einer Antwort steht in alten Speicherständen als Text, nicht als Liste.
+// Das Administrator-Dashboard stürzte daran mit „(t ?? []).map is not a function“ ab.
+test('Falsche Teile einer Auswahl: Eingabe als Text oder als Liste', () => {
+  const a = { format: 'auswahl', optionen: [{ text: '12', richtig: true }, { text: '21', fehlvorstellung: 'ziffern-vertauscht' }] };
+  const erwartet = [{ text: '21', erwartet: true, fehlvorstellung: 'ziffern-vertauscht' }];
+  assert.deepEqual(S.falscheTeile(a, ['21']), erwartet);
+  assert.deepEqual(S.falscheTeile(a, '21'), erwartet);
+  assert.deepEqual(S.falscheTeile(a, null), []);
+});

@@ -38,7 +38,7 @@ Das Audit aus Lehrersicht (Stand 0.78, 01.12.2026) lieferte 354 Befunde aus sech
 
 ## 0.81 Live-Ansicht und Berichte
 
-**Unter Last.** Ab 1280 Pixeln Breite steht der Sitzplan neben der Akut-Zone. Akut-Karten sind einzeilig und klappen auf. Hilferufe zur selben Aufgabe stehen gebündelt. Ein Hilferuf, der länger als 10 Minuten wartet, ist rot hervorgehoben und steht oben. Die Ansicht aktualisiert sich auch, während ein Nachrichten- oder Sonderauftragsfeld offen ist; nur das Feld selbst bleibt stehen.
+**Unter Last.** Ab 1280 Pixeln Breite steht der Sitzplan neben der Akut-Zone. Ab vier Einträgen sind die Akut-Karten einzeilig und klappen auf. Hilferufe zur selben Aufgabe stehen gebündelt. Ein Hilferuf, der länger als 10 Minuten wartet, ist rot hervorgehoben und steht oben. Die Ansicht aktualisiert sich auch, während ein Nachrichten- oder Sonderauftragsfeld offen ist; nur das Feld selbst bleibt stehen.
 
 **Start.** Beim Öffnen einer Klasse erscheint Jetzt, wenn in den letzten 10 Minuten jemand gearbeitet hat oder wenn es an einem Wochentag zwischen 7 und 16 Uhr ist. Sonst Lernstand.
 

@@ -223,6 +223,8 @@ export function fehlerZuLernziel(staende, lernzielId) {
   return fehlerStatistik(staende.map(({ code, stand }) => ({ code, stand: { ...stand, versuche: stand.versuche.filter((x) => x.lernziel === lernzielId) } })));
 }
 // Hat in der Klasse in den letzten `minuten` Minuten jemand gearbeitet? Entscheidet, welcher Bereich beim Öffnen erscheint.
+// Unterrichtszeit (Version 0.81, ADR 0067): Montag bis Freitag von 7 bis 16 Uhr, in Ortszeit.
+export const istUnterrichtszeit = (d) => d.getDay() >= 1 && d.getDay() <= 5 && d.getHours() >= 7 && d.getHours() < 16;
 export function jemandAktiv(staende, jetzt, minuten = 10) {
   const grenze = new Date(jetzt).getTime() - minuten * 60000;
   return staende.some(({ stand }) => [stand.geaendert, stand.aktiv?.seit, stand.versuche.at(-1)?.t].some((t) => t && new Date(t).getTime() >= grenze));
@@ -617,6 +619,22 @@ export function tafelAufgabe(staende, fehlvorstellung, jetzt = null) {
   };
   return (jetzt != null ? zaehle(new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000) : null) ?? zaehle(-Infinity);
 }
+// Elternbericht (Version 0.81, ADR 0067): eine Seite in Alltagssprache. Zahlen statt Quoten, keine Anforderungsbereiche, keine Notiz.
+// kann: Lernziele mit Siegel. uebt: begonnene Lernziele ohne Siegel, die wackeligen zuerst.
+export function elternbericht(stand, pool, index) {
+  const w = stand.versuche.filter(gewertet);
+  const lernziele = lernzieleMitAufgaben(pool, index).map((l) => ({ ...l, zustand: lernzielZustand(stand, l.id) }));
+  const rang = { wackelig: 0, begonnen: 1, unterziel: 2 };
+  const kapitelIds = new Set(lernziele.filter((l) => l.zustand !== 'offen').map((l) => l.kapitel));
+  return {
+    tage: new Set(stand.versuche.map((v) => L.tagVon(v.t))).size,
+    aufgaben: w.length, sofortRichtig: w.filter(imErsten).length, amEndeRichtig: w.filter((x) => x.richtig).length,
+    kapitel: pool.kapitel.filter((k) => kapitelIds.has(k.id)).map((k) => k.titel),
+    kann: lernziele.filter((l) => hatSiegel(l.zustand)).map((l) => l.text),
+    uebt: lernziele.filter((l) => l.zustand in rang).sort((a, b) => rang[a.zustand] - rang[b.zustand]).map((l) => l.text),
+  };
+}
+
 export function tafelbild(staende, aufgabeId) {
   const falsch = new Map();
   let richtig = 0, bearbeitet = 0;

@@ -1,5 +1,6 @@
 // Lehrer-Dashboard: Oberfläche. Die Auswertung steht in auswertung.js.
 import stil from './stil.css';
+import schuelerStil from '../schueler/stil.css';
 import { h, s as svg } from '../schueler/dom.js';
 import * as L from '../schueler/logik.js';
 import * as S from '../schueler/speicher.js';
@@ -8,6 +9,7 @@ import * as K from '../gemeinsam/krypto.js';
 import { xlsx } from './xlsx.js';
 import { beispielklasse } from './beispiel.js';
 import { NIVEAU_FARBE } from '../schueler/bilder.js';
+import { aufgabenBild } from '../schueler/aufgabenbilder.js';
 import { versionsHinweis, versionstext, VERSION_STIL } from '../gemeinsam/version.js';
 import * as P from '../gemeinsam/protokoll.js';
 import * as B from '../gemeinsam/backup.js';
@@ -34,7 +36,7 @@ const z = {
   lehrer: null, daten: null, klasse: null, ordner: null, pool: null, index: null,
   staende: [], unbekannt: [], warnungen: [], klassendateiText: null, aktualisiert: null, letztesBackup: null,
   ansicht: 'start', tab: 'jetzt', ls: null, schueler: null, fehler: null, backups: null, backupGewaehlt: null,
-  overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), pfadKapitel: null,
+  overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), akutOffen: new Set(), pfadKapitel: null,
   // Mit Schulverzeichnis (ADR 0024): { schueler, lehrer, kuerzel, verzeichnis, schuljahr }. Ohne: alte Lehrerdaten in einer Datei.
   schule: null, klasseText: null, alleCodes: [], andereOffen: [], wahl: null,
 };
@@ -43,6 +45,8 @@ let wurzel, takt;
 const jetzt = () => new Date().toISOString();
 const uhr = (d) => new Date(d).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
 const kl = () => z.daten.klassen[z.klasse];
+// Version 0.81 (ADR 0067): Ein Kapitel „nur anzeigen“ gilt für diese Sitzung der Lehrkraft und öffnet kein Tor.
+const aktKap = () => z.nurAnzeigen ?? kl().einst.aktuellesKapitel;
 const name = (code) => kl().namen[code] ?? code;
 const ziel = (code) => kl().einst.zielniveaus[code] ?? L.STANDARD_ZIELNIVEAU;
 const prozent = (x) => (x == null ? '–' : `${Math.round(x * 100)} %`);
@@ -198,7 +202,7 @@ async function oeffneKlasse(klasse, ablage) {
   // Bestehende Klassen ohne Torfreigabe behalten genau die Tore, die bisher offen waren.
   if (!Array.isArray(e.tore)) e.tore = [...L.toreDerKlasse(e, pool)];
   e.toreEinzeln ??= {};
-  Object.assign(z, { melden: null, meldungGesendet: null, overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), pfadKapitel: null, zweitesGemeldet: false });
+  Object.assign(z, { melden: null, meldungGesendet: null, overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), akutOffen: new Set(), pfadKapitel: null, zweitesGemeldet: false, nurAnzeigen: null, kapitelFrage: null });
   Object.assign(z, { klasse, ordner: ablage, pool, index: L.indexiere(pool), ansicht: 'klasse', fehler: null, warnungen: [], klassendateiText: null, schueler: null, ls: { art: 'klasse' } });
   // Kopien für den Unterricht ohne Internet. Ein Fehlschlag kommt nur ins Betriebsprotokoll und hält das Öffnen nicht auf.
   await ablage.schreibe(`${S.SYSTEMORDNER}/klasse-${stufe}.json`, JSON.stringify(pool))
@@ -213,15 +217,16 @@ async function oeffneKlasse(klasse, ablage) {
   schritt(`Speicherstände der Klasse ${klasse} lesen`);
   await lade();
   // Im Unterricht zuerst der Raum, sonst der Lernstand. Ohne Namensliste der Bereich Klasse.
+  // Version 0.81 (ADR 0067): Zur Unterrichtszeit öffnet „Jetzt“ auch, bevor das erste Kind angemeldet ist.
   if (!Object.keys(kl().namen).length) z.abschnitt = 'schueler';
-  z.tab = !Object.keys(kl().namen).length ? 'klasse' : A.jemandAktiv(z.staende, jetzt()) ? 'jetzt' : 'lernstand';
+  z.tab = !Object.keys(kl().namen).length ? 'klasse' : A.jemandAktiv(z.staende, jetzt()) || A.istUnterrichtszeit(new Date()) ? 'jetzt' : 'lernstand';
   clearInterval(takt);
   const frisch = async () => {
     const vorher = z.warnungen.length, vorherOffen = z.andereOffen.join();
     await lade();
     const fokus = document.activeElement?.tagName;
     // Eine neue Warnung wird sofort gezeigt. Sonst nur neu zeichnen, wo es nicht beim Tippen stört.
-    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (['jetzt', 'lernstand', 'aufgaben'].includes(z.tab) && !['SELECT', 'INPUT', 'TEXTAREA'].includes(fokus) && !document.querySelector('details.nachricht[open], details.sonderauftrag[open]'))) male();
+    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (['jetzt', 'lernstand', 'aufgaben'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
   };
   // Dauert das Lesen im Netz länger als 5 Sekunden, wird der nächste Durchgang ausgelassen statt doppelt gestartet.
   let laeuft = false;
@@ -364,6 +369,21 @@ function klassenwahl() {
     oeffneSchulklasse(ev.target.value).catch((e) => { z.fehler = `Die Klasse ${ev.target.value} ließ sich nicht öffnen: ${e.message}`; male(); });
   } }, meine.map((k) => h('option', { value: k, selected: k === z.klasse }, `Klasse ${k}${SCH.istTestklasse(z.schule.verzeichnis, z.schule.schuljahr, k) ? ' (Test)' : ''}`)));
 }
+// Version 0.81 (ADR 0067): Die Live-Ansicht läuft weiter, während ein Nachrichten- oder Sonderauftragsfeld offen ist.
+// Offene Nachrichtenfelder, ihr Text, der Fokus und die Schreibmarke überstehen das Neuzeichnen.
+const HAELT_STAND = '[data-nachricht], [data-sa-satz]';
+function maleSanft() {
+  const offen = [...document.querySelectorAll('details.nachricht[open]')].map((d) => d.dataset.nachrichtFeld);
+  const texte = [...document.querySelectorAll('input[data-nachricht]')].filter((e) => e.value).map((e) => [e.dataset.ort, e.dataset.nachricht, e.value]);
+  const a = document.activeElement?.matches?.(HAELT_STAND) ? document.activeElement : null;
+  const fokus = a && { sel: a.dataset.nachricht ? `input[data-nachricht="${a.dataset.nachricht}"][data-ort="${a.dataset.ort}"]` : `input[data-sa-satz="${a.dataset.saSatz}"]`, von: a.selectionStart, bis: a.selectionEnd };
+  const rollY = window.scrollY;
+  male();
+  for (const feld of offen) for (const d of document.querySelectorAll(`details.nachricht[data-nachricht-feld="${feld}"]`)) d.open = true;
+  for (const [ort, code, text] of texte) { const e = document.querySelector(`input[data-nachricht="${code}"][data-ort="${ort}"]`); if (e) e.value = text; }
+  if (fokus) { const e = document.querySelector(fokus.sel); if (e) { e.focus({ preventScroll: true }); try { e.setSelectionRange(fokus.von, fokus.bis); } catch { /* kein Textfeld */ } } }
+  if (Math.abs(window.scrollY - rollY) > 1) window.scrollTo(0, rollY);
+}
 function male() {
   const ansichten = { start, klassen, klasse: klassenAnsicht };
   const gerollt = wurzel.querySelector('.overlay-inhalt')?.scrollTop;
@@ -374,11 +394,13 @@ function male() {
       z.ansicht === 'klasse' && z.schule && SCH.istTestklasse(z.schule.verzeichnis, z.schule.schuljahr, z.klasse) && h('span', { class: 'demo', id: 'testklasse' }, 'Testklasse: simulierte Schüler'),
       z.ansicht === 'klasse' && z.andereOffen.length > 0 && h('span', { class: 'demo', id: 'andere-offen' }, `Auch ${z.andereOffen.join(' und ')} ${z.andereOffen.length > 1 ? 'haben' : 'hat'} die Klasse gerade offen`),
       z.ansicht === 'klasse' && klassenwahl(),
+      z.ansicht === 'klasse' && h('button', { class: 'schlicht hell rund', id: 'erste-stunde', title: 'Erste Stunde mit dieser Klasse', 'aria-label': 'Erste Stunde mit dieser Klasse', onclick: () => { z.ersteStunde = true; male(); } }, '?'),
       z.schule && laufwerkSchild(laufwerkEintraege(), { offen: z.laufwerkPanel, umschalten: () => { z.laufwerkPanel = !z.laufwerkPanel; male(); }, waehle: andererOrdner })),
     z.fehler && h('div', { class: 'meldung fehler', role: 'alert' }, z.fehler),
     h('main', {}, ansichten[z.ansicht]()),
     z.ansicht === 'klasse' && z.overlay && kl().namen[z.overlay] && overlay(),
     z.ansicht === 'klasse' && z.tafel && tafelbildAnsicht(),
+    z.ansicht === 'klasse' && z.ersteStunde && ersteStundeSeite(),
     z.ansicht === 'klasse' && z.melden && meldeDialog(),
     versionsHinweis('lehrkraft'),
   ].filter(Boolean));
@@ -575,22 +597,58 @@ function klassenAnsicht() {
     h('div', { class: 'leiste' },
       h('h1', {}, `Klasse ${z.klasse}`),
       // Ein Aktuelles Kapitel wählen öffnet sein Tor für die Klasse (ADR 0022).
-      h('label', {}, 'Aktuelles Kapitel ', h('select', { id: 'kapitel', onchange: (ev) => aendere((k) => {
-        k.einst.aktuellesKapitel = ev.target.value || null;
-        if (ev.target.value && !k.einst.tore.includes(ev.target.value)) k.einst.tore = ordneTore([...k.einst.tore, ev.target.value]);
-      }) },
+      // Version 0.81 (ADR 0067): Ist das Tor noch zu, fragt das Dashboard erst nach. Vorher öffnete die Wahl das Tor sofort für alle.
+      h('label', {}, 'Aktuelles Kapitel ', h('select', { id: 'kapitel', onchange: (ev) => {
+        const id = ev.target.value;
+        if (id && !L.toreDerKlasse(kl().einst, z.pool).has(id)) { z.kapitelFrage = id; male(); return; }
+        z.nurAnzeigen = null; z.kapitelFrage = null;
+        aendere((k) => { k.einst.aktuellesKapitel = id || null; });
+      } },
         h('option', { value: '' }, 'keins gewählt'),
-        z.pool.kapitel.map((k, i) => h('option', { value: k.id, selected: e.aktuellesKapitel === k.id }, `${i + 1} ${k.titel}`)))),
+        z.pool.kapitel.map((k, i) => h('option', { value: k.id, selected: (z.kapitelFrage ?? aktKap()) === k.id }, `${i + 1} ${k.titel}`)))),
+      z.nurAnzeigen && !z.kapitelFrage && h('span', { class: 'marke warn', id: 'nur-anzeigen' }, 'Nur Ansicht: Tor ist zu'),
       // Spielfreigabe (ADR 0018): aus, nur in der Spielpause oder verdient (Belohnungsspiel nach jedem vierten Wegstück).
       h('label', { title: 'Wann Minispiele gehen. Verdient: Rechenpause immer, ein Belohnungsspiel nach jedem vierten Wegstück.' }, 'Spiele ', h('select', { id: 'spielfreigabe', onchange: (ev) => aendere((k) => { k.einst.spielfreigabe = ev.target.value; }) },
         Object.entries({ aus: 'aus', spielpause: 'nur in der Spielpause', verdient: 'verdient (nach 4 Wegstücken)' }).map(([w, t]) => h('option', { value: w, selected: (e.spielfreigabe ?? 'spielpause') === w }, t)))),
       (e.spielfreigabe ?? 'spielpause') !== 'aus' && h('label', { class: 'schalter' }, h('input', { id: 'spielpause', type: 'checkbox', checked: e.spielpause, onchange: (ev) => aendere((k) => { k.einst.spielpause = ev.target.checked; }) }), ' Spielpause jetzt'),
       h('span', { class: 'klein rechts', id: 'aktualisiert' }, z.aktualisiert ? `Aktualisiert um ${z.aktualisiert.toLocaleTimeString('de-DE')}` : '')),
+    z.kapitelFrage && kapitelFrage(),
     z.warnungen.length > 0 && h('div', { class: 'meldung warnung' }, h('ul', {}, z.warnungen.slice(0, 4).map((w) => h('li', {}, w))),
       h('button', { class: 'schlicht', onclick: () => { z.warnungen = []; male(); } }, 'Gelesen')),
     h('nav', { class: 'tabs bereiche' }, BEREICHE.map(([id, titel]) => h('button', { class: z.tab === id ? 'aktiv' : '', 'data-tab': id, onclick: () => { z.tab = id; z.ansichtOffen = false; if (id === 'lernstand') z.ls = { art: 'klasse' }; if (id === 'klasse') z.backups = null; male(); } }, titel)),
       klapp.alleKnoepfe(() => wurzel.querySelector('main'))),
     inhalte[z.tab]());
+}
+
+// Version 0.81 (ADR 0067): Kurze Seite für die Vertretung und für die erste Stunde mit einer Klasse.
+function ersteStundeSeite() {
+  const zu = () => { z.ersteStunde = false; male(); };
+  const gehe = (tab) => h('button', { class: 'link', 'data-erste-tab': tab, onclick: () => { z.ersteStunde = false; z.tab = tab; if (tab === 'lernstand') z.ls = { art: 'klasse' }; male(); } }, BEREICHE.find(([id]) => id === tab)[1]);
+  const kap = z.pool.kapitel.find((k) => k.id === kl().einst.aktuellesKapitel);
+  setTimeout(() => wurzel.querySelector('#erste-stunde-seite')?.focus());
+  return h('div', { class: 'overlay', onclick: (ev) => { if (ev.target.classList.contains('overlay')) zu(); }, onkeydown: (ev) => { if (ev.key === 'Escape') zu(); } },
+    h('div', { class: 'overlay-inhalt schmal erste-stunde', id: 'erste-stunde-seite', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Erste Stunde mit dieser Klasse', tabindex: -1 },
+      h('div', { class: 'reihe overlay-kopf' }, h('h2', {}, `Erste Stunde mit der Klasse ${z.klasse}`), h('span', { class: 'rechts' }, h('button', { class: 'haupt', id: 'erste-stunde-zu', onclick: zu }, 'Schließen'))),
+      h('p', {}, kap ? `Die Klasse arbeitet gerade am Kapitel „${kap.titel}“. ` : 'Für die Klasse ist kein Aktuelles Kapitel gewählt. ', 'Die Kinder arbeiten selbstständig im eigenen Tempo. Du musst nichts starten.'),
+      h('ol', {},
+        h('li', {}, h('b', {}, 'Vor der Stunde: '), 'Die Kinder brauchen ihren Code und ihre PIN. Beides steht unter ', gehe('klasse'), ' im Abschnitt Schüler, dort gibt es auch Kärtchen zum Ausdrucken.'),
+        h('li', {}, h('b', {}, 'Während der Stunde: '), 'Bleib im Bereich ', gehe('jetzt'), '. Links steht die Akut-Zone mit den Hilferufen, daneben der Klassenraum. Die Ansicht aktualisiert sich von selbst.'),
+        h('li', {}, h('b', {}, 'Ein Kind ruft Hilfe: '), 'Klick auf „Ich komme“, dann sieht das Kind, dass du unterwegs bist. Danach „Erledigt“. Ein Ruf, der länger als 10 Minuten wartet, ist rot.'),
+        h('li', {}, h('b', {}, 'Ein Kind genauer ansehen: '), 'Klick auf den Namen. Im Fenster stehen die Notiz der Fachlehrkraft, die Aufgabe, an der das Kind gerade sitzt, und der Verlauf der Stunde. Dort kannst du auch eine kurze Nachricht schicken.'),
+        h('li', {}, h('b', {}, 'Viele machen denselben Fehler: '), 'Unter den Impulsen schlägt das Dashboard eine Aufgabe für die Tafel vor. Das Tafelbild zeigt die Aufgabe und die häufigsten falschen Antworten ohne Namen.'),
+        h('li', {}, h('b', {}, 'Nach der Stunde: '), 'Im Bereich ', gehe('jetzt'), ' zeigt der Stundenverlauf, wer wie viel geschafft hat. Der ', gehe('lernstand'), ' zeigt, welche Lernziele sicher sind und wo es wackelt.')),
+      h('p', { class: 'klein' }, 'Lass das Aktuelle Kapitel, die Tore und die Zielniveaus so, wie die Fachlehrkraft sie eingestellt hat. Alles andere kannst du gefahrlos ansehen.')));
+}
+
+function kapitelFrage() {
+  const id = z.kapitelFrage, k = z.pool.kapitel.find((x) => x.id === id);
+  const zu = () => { z.kapitelFrage = null; male(); };
+  return h('div', { class: 'meldung warnung', id: 'kapitel-frage', role: 'alertdialog', 'aria-label': 'Tor für alle öffnen?' },
+    h('p', {}, h('b', {}, `Tor zu „${k.titel}“ für alle öffnen? `), 'Das Tor ist für die Klasse noch zu. Wenn du es öffnest, können alle Kinder dort sofort arbeiten.'),
+    h('div', { class: 'reihe' },
+      h('button', { class: 'haupt', id: 'kapitel-oeffnen', onclick: () => { z.kapitelFrage = null; z.nurAnzeigen = null; aendere((kk) => { kk.einst.aktuellesKapitel = id; if (!kk.einst.tore.includes(id)) kk.einst.tore = ordneTore([...kk.einst.tore, id]); }); } }, 'Tor für alle öffnen'),
+      h('button', { class: 'schlicht', id: 'kapitel-nur-anzeigen', title: 'Du siehst das Kapitel im Dashboard. Für die Kinder ändert sich nichts.', onclick: () => { z.nurAnzeigen = id; z.lsKapitel = null; zu(); } }, 'Nur anzeigen'),
+      h('button', { class: 'schlicht', id: 'kapitel-abbrechen', onclick: zu }, 'Abbrechen')));
 }
 
 // ---------- Jetzt: Klassenraum und Akut-Zone ----------
@@ -669,12 +727,12 @@ function aufgabenreihe(stand) {
 }
 const anteilText = (q) => String(Math.round(q * 50) / 10).replace('.', ',');
 
-function nachrichtFeld(code) {
+function nachrichtFeld(code, ort = 'akut') {
   const sende = (text) => { if (text.trim()) aendere((k) => { k.einst.nachrichten[code] = { t: jetzt(), text: text.trim().slice(0, 200) }; }); };
-  const eingabe = h('input', { type: 'text', placeholder: 'Eigene Nachricht', maxLength: 200, 'data-nachricht': code });
+  const eingabe = h('input', { type: 'text', placeholder: 'Eigene Nachricht', maxLength: 200, 'data-nachricht': code, 'data-ort': ort });
   const letzte = kl().einst.nachrichten[code];
   const gelesen = letzte && z.staende.find((x) => x.code === code)?.stand.gelesen === letzte.t;
-  return h('details', { class: 'nachricht' }, h('summary', {}, 'Nachricht senden', letzte && h('span', { class: `marke ${gelesen ? 'gut' : 'warn'}` }, gelesen ? 'gelesen' : 'gesendet, noch nicht gelesen')),
+  return h('details', { class: 'nachricht', 'data-nachricht-feld': `${ort}|${code}` }, h('summary', {}, 'Nachricht senden', letzte && h('span', { class: `marke ${gelesen ? 'gut' : 'warn'}` }, gelesen ? 'gelesen' : 'gesendet, noch nicht gelesen')),
     letzte && h('p', { class: 'klein' }, `Zuletzt um ${uhr(letzte.t)} Uhr: „${letzte.text}“`),
     h('div', { class: 'reihe' }, ['Schau dir das Beispiel-Kärtchen an.', 'Lies die Aufgabe noch einmal genau.', 'Komm bitte zu mir nach vorn.'].map((t) => h('button', { class: 'schlicht', onclick: () => sende(t) }, t))),
     h('div', { class: 'reihe' }, eingabe, h('button', { class: 'haupt', 'data-sende': code, onclick: () => sende(eingabe.value) }, 'Senden')));
@@ -727,7 +785,7 @@ function sonderauftragFeld(code) {
   return h('div', { class: 'sonderauftrag' }, statusZeile,
     h('details', { class: 'sonderauftrag', open: sa.offen, ontoggle: (ev) => { sa.offen = ev.target.open; } },
       h('summary', {}, st ? 'Neuen Sonderauftrag schicken' : 'Sonderauftrag schicken'),
-      h('p', { class: 'klein' }, `3 bis 5 Aufgaben als Brief. Für das Bearbeiten aller Aufgaben gibt es ${L.sonderauftragBelohnung(kl().einst.sonderauftragBelohnung)} Münzen dazu, egal wie viele richtig sind. Die Belohnung stellst du unter Klasse › Unterricht ein.`),
+      h('p', { class: 'klein' }, `3 bis 5 Aufgaben als Brief. Sind alle Aufgaben bearbeitet und mindestens die Hälfte richtig, gibt es ${L.sonderauftragBelohnung(kl().einst.sonderauftragBelohnung)} Münzen dazu. Die Belohnung stellst du unter Klasse › Unterricht ein.`),
       h('div', { class: 'reihe' },
         h('label', {}, 'Lernziel ', h('select', { 'data-sa-lernziel': code, onchange: (ev) => { sa.lernziel = ev.target.value || null; neu(); } },
           !sa.lernziel && h('option', { value: '' }, 'bitte wählen'),
@@ -750,31 +808,52 @@ function sonderauftragFeld(code) {
         h('button', { class: 'haupt', 'data-sa-senden': code, disabled: !sa.aufgaben?.length, onclick: sende }, 'Sonderauftrag schicken'))));
 }
 
+// Version 0.81 (ADR 0067): Unter Last bleibt die Akut-Zone lesbar. Ab AKUT_EINZEILIG Einträgen ist jede Karte eine Zeile
+// und klappt auf; „Ich komme“ bleibt in der Zeile. Rufe zur selben Aufgabe stehen zusammen, ein Ruf über
+// RUF_LANG_MINUTEN Minuten ist rot und steht oben.
+const AKUT_EINZEILIG = 4, RUF_LANG_MINUTEN = 10;
 function akutZone(status) {
   const hilfe = kl().einst.hilfe;
   const akut = [...status].filter(([code, st]) => st.status === 'hilfe' || (st.status === 'blockiert' && !z.gesehen.has(`${code}|${st.seit}`)))
     .sort(([, a], [, b]) => (a.status === b.status ? (a.seit < b.seit ? -1 : 1) : a.status === 'hilfe' ? -1 : 1));
-  return h('section', { class: 'karte' },
+  // Rufe zur selben Aufgabe rücken zum ältesten Ruf dieser Aufgabe auf.
+  const jeAufgabe = new Map();
+  for (const e of akut) if (e[1].status === 'hilfe' && e[1].aufgabe) jeAufgabe.set(e[1].aufgabe, [...(jeAufgabe.get(e[1].aufgabe) ?? []), e]);
+  const gereiht = [], drin = new Set();
+  for (const e of akut) {
+    if (drin.has(e[0])) continue;
+    const gruppe = e[1].status === 'hilfe' && e[1].aufgabe ? jeAufgabe.get(e[1].aufgabe) : [e];
+    for (const g of gruppe) { gereiht.push([...g, gruppe.length > 1 ? gruppe : null]); drin.add(g[0]); }
+  }
+  const einzeilig = akut.length >= AKUT_EINZEILIG;
+  const karte = ([code, st, gruppe]) => {
+    const ruf = st.status === 'hilfe';
+    const unterwegs = ruf && hilfe[code]?.zu === st.seit && hilfe[code].status === 'unterwegs';
+    const lang = ruf && !unterwegs && st.minuten >= RUF_LANG_MINUTEN;
+    const lz = z.index.aufgabe.get(st.aufgabe)?.lernziel;
+    const helfer = A.lernbegleiter(z.staende, lz, kl().einst.zielniveaus, jetzt(), code);
+    const offen = !einzeilig || z.akutOffen.has(code);
+    const erster = gruppe && gruppe[0][0] === code;
+    return [erster && h('li', { class: 'ruf-gruppe', 'data-ruf-gruppe': st.aufgabe }, h('b', {}, `${gruppe.length} Hilferufe zur selben Aufgabe: `), aufgabentext(st.aufgabe), ' ', kennungMitMelden(st.aufgabe)),
+      h('li', { class: `${ruf ? 'ruf' : 'blockiert'}${unterwegs ? ' unterwegs' : ''}${lang ? ' lang' : ''}${gruppe ? ' in-gruppe' : ''}`, 'data-akut': code },
+        h('div', { class: 'akut-zeile' }, h('button', { class: 'link', title: name(code), onclick: () => { z.overlay = code; male(); } }, name(code)),
+          h('span', { class: `marke ${ruf ? (lang ? 'schlecht' : 'warn') : 'schlecht'}` }, ruf ? (einzeilig ? `${st.minuten} min` : `Hilferuf seit ${st.minuten} min`) : st.text),
+          ruf && st.anlass && L.HILFERUF_GRUENDE[st.anlass] && h('span', { class: `marke hilfegrund grund-${st.anlass}`, 'data-hilfegrund': st.anlass, title: L.HILFERUF_GRUENDE[st.anlass].kurz }, `${L.HILFERUF_GRUENDE[st.anlass].zeichen} ${L.HILFERUF_GRUENDE[st.anlass].kurz}`),
+          h('span', { class: 'rechts reihe' },
+            ruf && !unterwegs && h('button', { class: 'haupt', 'data-komme': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'unterwegs' }; }) }, 'Ich komme'),
+            ruf && h('button', { class: 'schlicht', 'data-erledigt': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'erledigt' }; }) }, 'Erledigt'),
+            !ruf && h('button', { class: 'schlicht', 'data-kuemmere': code, onclick: () => { z.gesehen.add(`${code}|${st.seit}`); male(); } }, 'Ich kümmere mich'),
+            einzeilig && h('button', { class: 'schlicht', 'data-akut-mehr': code, 'aria-expanded': String(offen), onclick: () => { if (offen) z.akutOffen.delete(code); else z.akutOffen.add(code); male(); }, 'aria-label': offen ? `Weniger zu ${name(code)}` : `Mehr zu ${name(code)}`, title: offen ? 'Weniger' : 'Mehr: Aufgabe, Helfer, Nachricht' }, offen ? '▴' : '▾'))),
+        offen && [
+          st.aufgabe && !gruppe && h('div', {}, aufgabentext(st.aufgabe), ' ', kennungMitMelden(st.aufgabe)),
+          st.kontext && h('div', { class: 'klein' }, st.kontext),
+          helfer.length > 0 && h('div', { class: 'klein' }, `Könnte helfen: ${helfer.map(name).join(', ')}`),
+          ruf && st.anlass === 'falsch' && st.aufgabe && z.schule && h('div', { class: 'reihe' }, h('button', { class: 'schlicht', 'data-ruf-melden': code, onclick: () => { z.melden = { kennung: st.aufgabe, art: '', satz: 'Aus einem Hilferuf: Ein Schüler hält die Aufgabe für falsch.' }; male(); } }, 'Als Aufgabenmeldung übernehmen')),
+          nachrichtFeld(code)])];
+  };
+  return h('section', { class: 'karte akut-zone' },
     h('h2', {}, `Akut-Zone (${akut.length})`),
-    akut.length === 0 ? h('p', { class: 'klein' }, 'Gerade braucht niemand Hilfe.') : h('ol', { class: 'schlange' }, akut.map(([code, st]) => {
-      const ruf = st.status === 'hilfe';
-      const unterwegs = ruf && hilfe[code]?.zu === st.seit && hilfe[code].status === 'unterwegs';
-      const lz = z.index.aufgabe.get(st.aufgabe)?.lernziel;
-      const helfer = A.lernbegleiter(z.staende, lz, kl().einst.zielniveaus, jetzt(), code);
-      return h('li', { class: `${ruf ? 'ruf' : 'blockiert'}${unterwegs ? ' unterwegs' : ''}` },
-        h('div', {}, h('button', { class: 'link', onclick: () => { z.overlay = code; male(); } }, name(code)),
-          h('span', { class: `marke ${ruf ? 'warn' : 'schlecht'}` }, ruf ? `Hilferuf seit ${st.minuten} min` : st.text),
-          ruf && st.anlass && L.HILFERUF_GRUENDE[st.anlass] && h('span', { class: `marke hilfegrund grund-${st.anlass}`, 'data-hilfegrund': st.anlass }, `${L.HILFERUF_GRUENDE[st.anlass].zeichen} ${L.HILFERUF_GRUENDE[st.anlass].kurz}`)),
-        st.aufgabe && h('div', {}, aufgabentext(st.aufgabe), ' ', kennungMitMelden(st.aufgabe)),
-        st.kontext && h('div', { class: 'klein' }, st.kontext),
-        helfer.length > 0 && h('div', { class: 'klein' }, `Könnte helfen: ${helfer.map(name).join(', ')}`),
-        h('div', { class: 'reihe' },
-          ruf && !unterwegs && h('button', { class: 'haupt', 'data-komme': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'unterwegs' }; }) }, 'Ich komme'),
-          ruf && st.anlass === 'falsch' && st.aufgabe && z.schule && h('button', { class: 'schlicht', 'data-ruf-melden': code, onclick: () => { z.melden = { kennung: st.aufgabe, art: '', satz: 'Aus einem Hilferuf: Ein Schüler hält die Aufgabe für falsch.' }; male(); } }, 'Als Aufgabenmeldung übernehmen'),
-          ruf && h('button', { class: 'schlicht', 'data-erledigt': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'erledigt' }; }) }, 'Erledigt'),
-          !ruf && h('button', { class: 'schlicht', 'data-kuemmere': code, onclick: () => { z.gesehen.add(`${code}|${st.seit}`); male(); } }, 'Ich kümmere mich')),
-        nachrichtFeld(code));
-    })),
+    akut.length === 0 ? h('p', { class: 'klein' }, 'Gerade braucht niemand Hilfe.') : h('ol', { class: `schlange${einzeilig ? ' einzeilig' : ''}` }, gereiht.map(karte)),
     abgelaufenZeile());
 }
 // Version 0.68 (ADR 0057): Hilferufe von gestern stehen nicht mehr in der Schlange, die Lehrkraft sieht sie aber noch.
@@ -885,10 +964,11 @@ function impulse() {
 
 function bereichJetzt() {
   const status = statusAller();
+  // Version 0.81 (ADR 0067): Ab 1280 Pixeln steht der Klassenraum neben Akut-Zone und Impulsen (stil.css, .jetzt-raster).
   return h('div', {},
-    akutZone(status),
-    impulse(),
-    alleCodes().length > 0 ? [jetztUmschalter(), z.jetztAnsicht === 'verlauf' ? stundenverlauf() : sitzplanKarte(status)] : h('section', { class: 'karte' }, h('p', {}, 'Lege zuerst unter „Klasse“ die Namensliste an.')),
+    h('div', { class: 'jetzt-raster' },
+      h('div', { class: 'jetzt-links' }, akutZone(status), impulse()),
+      h('div', { class: 'jetzt-rechts' }, alleCodes().length > 0 ? [jetztUmschalter(), z.jetztAnsicht === 'verlauf' ? stundenverlauf() : sitzplanKarte(status)] : h('section', { class: 'karte' }, h('p', {}, 'Lege zuerst unter „Klasse“ die Namensliste an.')))),
     z.unbekannt.length > 0 && h('div', { class: 'meldung warnung' }, `Im Klassenordner liegen Speicherstände mit Codes, die nicht in deiner Namensliste stehen: ${z.unbekannt.map((u) => u.code).join(', ')}.`));
 }
 
@@ -979,9 +1059,46 @@ function zielWahl(code) {
   return h('select', { 'data-ziel': code, 'aria-label': 'Zielniveau', onchange: (ev) => aendere((k) => { if (ev.target.value === L.STANDARD_ZIELNIVEAU) delete k.einst.zielniveaus[code]; else k.einst.zielniveaus[code] = ev.target.value; }) },
     L.NIVEAUS.map((n) => h('option', { value: n, selected: ziel(code) === n }, `${n} · ${L.NIVEAU_NAMEN[n]}`)));
 }
+// Version 0.81 (ADR 0067): Die Notiz ist intern. Sie steht nur im Diagnosebericht, wenn die Lehrkraft das ankreuzt.
 function druckeEinzelbericht(code) {
   drucke(h('h1', {}, `${name(code)}, Klasse ${z.klasse}`), h('p', {}, `Diagnosebericht, Stand ${new Date().toLocaleDateString('de-DE')}`), einzelInhalt(code, true),
-    kl().notizen[code] && h('p', {}, h('b', {}, kl().notizVon?.[code] ? `Notiz (${kl().notizVon[code]}): ` : 'Notiz: '), kl().notizen[code]));
+    z.notizDrucken && kl().notizen[code] && h('p', { class: 'bericht-notiz' }, h('b', {}, kl().notizVon?.[code] ? `Notiz (${kl().notizVon[code]}): ` : 'Notiz: '), kl().notizen[code]));
+}
+// Elternbericht: eine Seite in Alltagssprache, ohne Anforderungsbereiche und ohne die interne Notiz.
+const ELTERN_KANN = 8, ELTERN_UEBT = 4;
+function elternberichtInhalt(code) {
+  const stand = z.staende.find((s) => s.code === code)?.stand, vorname = name(code).split(' ')[0];
+  const kopf = [h('h1', {}, `${name(code)}, Klasse ${z.klasse}`), h('p', {}, `Rückmeldung zum Lernen in Mathematik, Stand ${new Date().toLocaleDateString('de-DE')}`)];
+  if (!stand || !stand.versuche.length) return h('div', { class: 'elternbericht' }, kopf, h('p', {}, `${vorname} hat im Mathekingdom noch keine Aufgaben bearbeitet.`));
+  const b = A.elternbericht(stand, z.pool, z.index);
+  const ohneIch = (t) => t.replace(/^Ich kann /, '').replace(/\.$/, '');
+  const liste = (texte, hoechstens) => [h('ul', {}, texte.slice(0, hoechstens).map((t) => h('li', {}, ohneIch(t)))),
+    texte.length > hoechstens && h('p', { class: 'klein' }, `und ${texte.length - hoechstens} weitere`)];
+  return h('div', { class: 'elternbericht', id: 'elternbericht' }, kopf,
+    h('p', {}, 'Das Mathekingdom ist das Übungsprogramm unserer Klasse. Die Kinder üben dort im eigenen Tempo. Wer ein Thema sicher beherrscht, bekommt dafür ein Siegel.'),
+    h('h2', {}, 'So hat ', vorname, ' gearbeitet'),
+    h('p', {}, `${vorname} hat an ${b.tage} ${b.tage === 1 ? 'Tag' : 'Tagen'} geübt und dabei ${b.aufgaben} ${b.aufgaben === 1 ? 'Aufgabe' : 'Aufgaben'} bearbeitet. `,
+      `${b.sofortRichtig} davon waren gleich beim ersten Versuch richtig, ${b.amEndeRichtig} am Ende richtig.`,
+      b.kapitel.length > 0 && ` ${b.kapitel.length === 1 ? 'Thema' : 'Themen'}: ${b.kapitel.join(', ')}.`),
+    h('h2', {}, 'Das kann ', vorname, ' schon sicher'),
+    b.kann.length ? liste(b.kann, ELTERN_KANN) : h('p', {}, 'Noch ist kein Thema mit einem Siegel abgeschlossen. Das ist am Anfang eines Themas normal.'),
+    h('h2', {}, 'Daran übt ', vorname, ' gerade'),
+    b.uebt.length ? liste(b.uebt, ELTERN_UEBT) : h('p', {}, 'Gerade ist kein Thema offen.'),
+    h('h2', {}, 'So können Sie unterstützen'),
+    h('p', {}, `Lassen Sie sich von ${vorname} eine Aufgabe zeigen und den Rechenweg erklären. Wer etwas erklärt, lernt dabei am meisten. Fehler gehören zum Üben dazu. Bei Fragen sprechen Sie mich gern an.`));
+}
+const druckeElternbericht = (code) => drucke(elternberichtInhalt(code));
+// Knöpfe für die Berichte eines Kindes: Diagnosebericht (für Lehrkräfte) und Elternbericht.
+function berichtKnoepfe(code, ort) {
+  return [h('label', { class: 'klein schalter', title: 'Die Notiz ist intern. Ohne Haken steht sie nicht im Diagnosebericht.' },
+    h('input', { type: 'checkbox', 'data-notiz-drucken': ort, checked: !!z.notizDrucken, onchange: (ev) => { z.notizDrucken = ev.target.checked; } }), ' mit Notiz'),
+  h('button', { class: 'schlicht', ...(ort === 'seite' && { id: 'einzelbericht' }), 'data-diagnosebericht': ort, onclick: () => druckeEinzelbericht(code) }, 'Diagnosebericht als PDF'),
+  h('button', { class: 'schlicht', 'data-elternbericht': ort, onclick: () => druckeElternbericht(code) }, 'Elternbericht als PDF')];
+}
+// Notiz zum Kind im Schülerfenster (Version 0.81): Eine Vertretung sieht sie dort, wo sie das Kind anklickt.
+function notizZeile(code) {
+  const text = kl().notizen[code]?.trim();
+  return text ? h('p', { class: 'fenster-notiz', id: 'fenster-notiz' }, h('b', {}, kl().notizVon?.[code] ? `Notiz (${kl().notizVon[code]}): ` : 'Notiz: '), text) : null;
 }
 // Detailansicht über dem Klassenraum: Der Sitzplan bleibt dahinter stehen.
 function overlay() {
@@ -990,11 +1107,12 @@ function overlay() {
   return h('div', { class: 'overlay', onclick: (ev) => { if (ev.target.classList.contains('overlay')) zu(); } },
     h('div', { class: 'overlay-inhalt', role: 'dialog', 'aria-modal': 'true', 'aria-label': name(code) },
       h('div', { class: 'reihe overlay-kopf' }, h('h2', {}, name(code)), h('span', { class: 'klein' }, code), h('label', {}, 'Zielniveau ', zielWahl(code)),
-        h('span', { class: 'rechts reihe' }, h('button', { class: 'schlicht', onclick: () => druckeEinzelbericht(code) }, 'Diagnosebericht als PDF'),
+        h('span', { class: 'rechts reihe' }, berichtKnoepfe(code, 'fenster'),
           h('button', { class: 'haupt', id: 'overlay-zu', onclick: zu }, 'Schließen'))),
+      notizZeile(code),
       aktuelleAufgabe(code),
       zeitleiste(code),
-      nachrichtFeld(code),
+      nachrichtFeld(code, 'fenster'),
       sonderauftragFeld(code),
       muenzgabenZeile(code),
       einzelInhalt(code)));
@@ -1068,6 +1186,8 @@ function meldungenKarte() {
 // ---------- Tafelbild (ADR 0014) ----------
 // Vollbild für den Beamer: eine Aufgabe und die häufigsten falschen Antworten der Klasse, ohne Codes und Namen.
 const loesungVon = M.loesungVon;
+// Antworten der Kinder stehen mit Bindestrich im Speicherstand. An der Tafel steht ein echtes Minuszeichen.
+const mitMinus = (t) => String(t).replace(/(^|[\s(=;:])-(?=[\d,a-zA-Z(])/g, '$1−');
 function tafelbildAnsicht() {
   const t = z.tafel, a = z.index.aufgabe.get(t.aufgabe);
   const zu = () => { z.tafel = null; male(); };
@@ -1080,6 +1200,8 @@ function tafelbildAnsicht() {
       h('span', { class: 'rechts reihe' }, h('button', { class: 'schlicht', id: 'tafel-loesung', onclick: () => { t.loesung = !t.loesung; male(); } }, t.loesung ? 'Lösung verbergen' : 'Lösung zeigen'),
         h('button', { class: 'haupt', id: 'tafel-zu', onclick: zu }, 'Schließen'))),
     h('p', { class: 'tafel-aufgabe' }, aufgabentext(a.id)),
+    // Das Bild trägt die Kennung des Schüler-Dashboards, damit dessen Bildregeln greifen (stil.css der Schüler).
+    a.bild && h('div', { class: 'tafel-bild', id: 'mathekingdom' }, aufgabenBild(a.bild)),
     a.format === 'auswahl' && h('ul', { class: 'tafel-optionen' }, a.optionen.map((o) => h('li', {}, o.text))),
     a.format === 'zuordnen' && h('ul', { class: 'tafel-optionen' }, a.paare.map((p) => h('li', {}, p.links))),
     a.format === 'strichliste' && h('ul', { class: 'tafel-optionen' }, a.zeilen.map((x) => h('li', {}, x.name))),
@@ -1088,7 +1210,7 @@ function tafelbildAnsicht() {
     a.teile && h('ol', { class: 'tafel-optionen' }, a.teile.map((x) => h('li', {}, x.text))),
     h('h2', {}, 'Antworten aus der Klasse'),
     bild.falsche.length === 0 ? h('p', {}, 'Noch keine falschen Antworten.')
-      : h('ul', { class: 'tafel-balken' }, bild.falsche.map((f) => h('li', {}, h('b', {}, f.antwort), h('span', { class: 'spur' }, h('i', { style: `width:${Math.round((f.anzahl / groesste) * 100)}%` })), h('span', {}, `${f.anzahl}-mal`)))),
+      : h('ul', { class: 'tafel-balken' }, bild.falsche.map((f) => h('li', {}, h('b', {}, mitMinus(f.antwort)), h('span', { class: 'spur' }, h('i', { style: `width:${Math.round((f.anzahl / groesste) * 100)}%` })), h('span', {}, `${f.anzahl}-mal`)))),
     h('p', { class: 'tafel-fuss' }, `${bild.richtig} von ${bild.bearbeitet} Bearbeitungen im ersten Versuch richtig.`),
     t.loesung && h('p', { class: 'tafel-loesung' }, h('b', {}, 'Lösung: '), loesungVon(a)),
     h('p', { class: 'tafel-frage' }, 'Wie könnte man auf diese Antworten kommen? Was wurde dabei gedacht?'));
@@ -1098,7 +1220,7 @@ function tafelbildAnsicht() {
 function meilensteineSperren() {
   const hatAufgaben = (u) => u.lernziele.some((l) => z.index.lernzielMitAufgaben.has(l.id));
   const kapitel = z.pool.kapitel.filter((k) => k.unterkapitel.some(hatAufgaben));
-  const kap = kapitel.find((k) => k.id === (z.pfadKapitel ?? kl().einst.aktuellesKapitel)) ?? kapitel[0];
+  const kap = kapitel.find((k) => k.id === (z.pfadKapitel ?? aktKap())) ?? kapitel[0];
   const codes = alleCodes();
   if (!kap || codes.length === 0) return null;
   const meilensteine = kap.unterkapitel.filter(hatAufgaben);
@@ -1232,8 +1354,8 @@ function lernstandKapitel(staende) {
   const mitDaten = [...new Set(alle.filter((l) => staende.some(({ stand }) => stand.versuche.some((v) => v.lernziel === l.id))).map((l) => l.kapitel))];
   const kapitel = [...new Set(alle.map((l) => l.kapitel))];
   // Anfangs nur das Aktuelle Kapitel (0.35), sobald dort jemand gearbeitet hat; sonst die Kapitel, in denen gearbeitet wurde.
-  const aktuell = kl().einst.aktuellesKapitel;
-  const wahl = z.lsKapitel ?? (mitDaten.includes(aktuell) ? aktuell : mitDaten.length ? 'daten' : 'alle');
+  const aktuell = aktKap();
+  const wahl = z.lsKapitel ?? (mitDaten.includes(aktuell) || z.nurAnzeigen === aktuell ? aktuell : mitDaten.length ? 'daten' : 'alle');
   const zeige = wahl === 'alle' ? kapitel : wahl === 'daten' ? mitDaten : [wahl];
   const auswahl = h('label', { class: 'klein' }, 'Zeige ', h('select', { id: 'ls-kapitel', onchange: (ev) => { z.lsKapitel = ev.target.value; male(); } },
     mitDaten.length > 0 && h('option', { value: 'daten', selected: wahl === 'daten' }, 'Kapitel, in denen gearbeitet wurde'),
@@ -1579,8 +1701,8 @@ function lernstandSchueler(code) {
         h('label', {}, 'Schüler ', h('select', { id: 'schueler', onchange: (ev) => gehe({ art: 'schueler', code: ev.target.value }) }, alleCodes().map((c) => h('option', { value: c, selected: c === code }, name(c))))),
         h('span', { class: 'klein' }, code),
         h('label', {}, 'Zielniveau ', zielWahl(code)),
-        h('span', { class: 'rechts reihe' }, h('button', { class: 'schlicht', id: 'einzelbericht', onclick: () => druckeEinzelbericht(code) }, 'Diagnosebericht als PDF'))),
-      nachrichtFeld(code)),
+        h('span', { class: 'rechts reihe' }, berichtKnoepfe(code, 'seite'))),
+      nachrichtFeld(code, 'seite')),
     einzelInhalt(code),
     h('section', { class: 'karte' }, h('h2', {}, 'Notiz'), notiz),
     ausgeblendet('schueler'));
@@ -1803,10 +1925,16 @@ function klassenbericht() {
   const zeilen = A.berichtstabellen(z.staende, z.pool, z.index, kl().einst.zielniveaus, name, jetzt())[0].zeilen;
   const spalten = [0, 2, 4, 6, 7, 8, 10, 11, 12, 13];
   const lernziele = A.lernzieleMitAufgaben(z.pool, z.index);
-  return h('div', {}, h('h1', {}, `Klassenbericht ${z.klasse}`), h('p', {}, `Stand: ${new Date().toLocaleString('de-DE')}`),
+  const bearbeitet = new Set(z.staende.flatMap(({ stand }) => stand.versuche.map((v) => v.lernziel)));
+  const kapitelMitDaten = z.pool.kapitel.filter((k) => lernziele.some((l) => l.kapitel === k.id && bearbeitet.has(l.id)));
+  return h('div', { class: 'quer' }, h('h1', {}, `Klassenbericht ${z.klasse}`), h('p', {}, `Stand: ${new Date().toLocaleString('de-DE')}`),
     h('table', { class: 'tabelle' }, h('thead', {}, h('tr', {}, spalten.map((i) => h('th', {}, zeilen[0][i])))), h('tbody', {}, zeilen.slice(1).map((r) => h('tr', {}, spalten.map((i) => h('td', {}, r[i])))))),
-    h('h2', {}, 'Lernstand'), zustandLegende(), heatmap(A.lernzielmatrix(z.staende, lernziele, kl().einst.zielniveaus), lernziele, false),
-    h('ul', { class: 'klein' }, lernziele.map((l) => h('li', {}, `${l.id.split('-').pop()} (${l.milestone}): ${l.text}`))));
+    h('h2', {}, 'Lernstand'), zustandLegende(),
+    // Version 0.81 (ADR 0067): je Kapitel eine Tabelle, nur Kapitel mit Bearbeitungen. So passt jede Tabelle auf A4 quer.
+    kapitelMitDaten.length === 0 && h('p', {}, 'Noch hat niemand Aufgaben bearbeitet.'),
+    kapitelMitDaten.map((k) => { const lz = lernziele.filter((l) => l.kapitel === k.id); return h('div', { class: 'bericht-kapitel', 'data-bericht-kapitel': k.id }, h('h3', {}, k.titel),
+      heatmap(A.lernzielmatrix(z.staende, lz, kl().einst.zielniveaus), lz, false),
+      h('ul', { class: 'klein' }, lz.map((l) => h('li', {}, `${l.id.split('-').pop()} (${l.milestone}): ${l.text}`)))); }));
 }
 
 // ---------- Bereich Klasse (ADR 0025): Schüler, Unterricht, Berichte ----------
@@ -1859,14 +1987,14 @@ function unterrichtAbschnitt() {
       h('p', { class: 'klein' }, 'Hoftitel: Die fünf Besten des Schuljahrs nach Kronen und Siegeln sehen oben in ihrer Kopfzeile einen Titel mit Symbol (Klassenkönig, Herzog, Graf, Ritter, Knappe). Die Mitschüler sehen ihn nicht. Wer gerade welchen Titel trägt, steht unter Klasse › Schüler.'),
       h('label', { class: 'schalter' }, h('input', { id: 'hoftitel-schalter', type: 'checkbox', checked: kl().einst.ehrentafel !== false, onchange: (ev) => aendere((k) => { k.einst.ehrentafel = ev.target.checked; }) }), ' Hoftitel zeigen')),
     h('section', { class: 'karte', id: 'belohnung-karte' }, h('h2', {}, 'Belohnung für den Sonderauftrag'),
-      h('p', { class: 'klein' }, 'So viele Münzen bekommt ein Schüler dazu, wenn er alle Aufgaben eines Sonderauftrags bearbeitet hat, egal wie viele richtig sind. Der Betrag gilt für alle Aufträge, die du ab jetzt in dieser Klasse schickst, und steht auf dem Brief. Bereits verschickte Aufträge behalten ihren Betrag. Zum Vergleich: Eine Aufgabe auf dem Zielniveau bringt 20 Münzen, der Wappenschrank eines Schuljahrs kostet etwa 5.000.'),
+      h('p', { class: 'klein' }, 'So viele Münzen bekommt ein Schüler dazu, wenn er alle Aufgaben eines Sonderauftrags bearbeitet hat und mindestens die Hälfte richtig ist. Der Betrag gilt für alle Aufträge, die du ab jetzt in dieser Klasse schickst, und steht auf dem Brief. Bereits verschickte Aufträge behalten ihren Betrag. Zum Vergleich: Eine Aufgabe auf dem Zielniveau bringt 20 Münzen, der Wappenschrank eines Schuljahrs kostet etwa 5.000.'),
       h('label', {}, 'Belohnung ', h('select', { id: 'sonderauftrag-belohnung', onchange: (ev) => aendere((k) => { k.einst.sonderauftragBelohnung = Number(ev.target.value); }) },
         L.SONDERAUFTRAG_BELOHNUNGEN.map((m) => h('option', { value: m, selected: L.sonderauftragBelohnung(kl().einst.sonderauftragBelohnung) === m }, `${m.toLocaleString('de-DE')} Münzen${m === L.SONDERAUFTRAG_BONUS ? ' (Standard)' : ''}`))))));
 }
 function berichteAbschnitt() {
   return h('div', {},
     h('section', { class: 'karte' }, h('h2', {}, 'Berichte'),
-      h('p', { class: 'klein' }, 'Den Diagnosebericht eines einzelnen Schülers findest du auf seiner Seite im Lernstand.'),
+      h('p', { class: 'klein' }, 'Den Diagnosebericht und den Elternbericht eines einzelnen Schülers findest du auf seiner Seite im Lernstand. Der Klassenbericht ist für A4 im Querformat gesetzt.'),
       h('div', { class: 'reihe' },
         h('button', { class: 'schlicht', id: 'excel', onclick: exportiereExcel }, 'Rohdaten als Excel-Datei'),
         h('button', { class: 'schlicht', id: 'pdf', onclick: () => drucke(klassenbericht()) }, 'Klassenbericht als PDF'))));
@@ -1943,7 +2071,7 @@ function meilensteinFreigabeKarte() {
   const hatAufgaben = (u) => u.lernziele.some((l) => z.index.lernzielMitAufgaben.has(l.id));
   const kapitel = z.pool.kapitel.filter((k) => (e.tore ?? []).includes(k.id) && k.unterkapitel.some(hatAufgaben));
   if (!kapitel.length) return null;
-  const kap = kapitel.find((k) => k.id === (z.freigabeKapitel ?? e.aktuellesKapitel)) ?? kapitel[0];
+  const kap = kapitel.find((k) => k.id === (z.freigabeKapitel ?? aktKap())) ?? kapitel[0];
   const frei = e.meilensteinFreigabe?.[kap.id];
   const beschraenkt = Array.isArray(frei);
   const meilensteine = kap.unterkapitel.filter(hatAufgaben);
@@ -2070,7 +2198,7 @@ function sicherung() {
 // ---------- Start ----------
 if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
-  document.head.append(h('style', {}, stil + VERSION_STIL + AUFKLAPP_STIL + LAUFWERK_STIL));
+  document.head.append(h('style', {}, schuelerStil.replace(/^body \{[^}]*\}$/m, '') + stil + VERSION_STIL + AUFKLAPP_STIL + LAUFWERK_STIL));
   klapp.binde(wurzel);
   // Spät nachgeladene Karten (z. B. Backups) werden ebenfalls aufklappbar.
   let geplant = false;

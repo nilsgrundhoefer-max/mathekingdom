@@ -1028,7 +1028,8 @@ export function naechsteSonderauftragAufgabe(stand, auftrag) {
   if (!auftrag || lauf?.id !== auftrag.id) return null;
   return auftrag.aufgaben.find((id) => !lauf.erledigt.some((e) => e.aufgabe === id)) ?? null;
 }
-// Nach dem Verbuchen einer Aufgabe. Ist die letzte bearbeitet, gibt es den Bonus, egal wie viele richtig sind.
+// Nach dem Verbuchen einer Aufgabe. Ist die letzte bearbeitet, gibt es den Bonus, wenn mindestens die Hälfte richtig ist
+// (Version 0.81, ADR 0067; vorher gab es ihn auch fürs Durchklicken).
 export function trageSonderauftragEin(stand, auftrag, aufgabe, richtig, jetzt) {
   const lauf = stand.sonderauftrag;
   if (!auftrag || lauf?.id !== auftrag.id || !auftrag.aufgaben.includes(aufgabe.id) || lauf.erledigt.some((e) => e.aufgabe === aufgabe.id)) return null;
@@ -1036,7 +1037,7 @@ export function trageSonderauftragEin(stand, auftrag, aufgabe, richtig, jetzt) {
   const ergebnis = { fertig: lauf.erledigt.length >= auftrag.aufgaben.length, nummer: lauf.erledigt.length, gesamt: auftrag.aufgaben.length,
     richtig: lauf.erledigt.filter((e) => e.richtig).length, bonus: 0, zurueck: lauf.zurueck ?? null };
   if (ergebnis.fertig) {
-    ergebnis.bonus = sonderauftragBelohnung(auftrag.belohnung);
+    ergebnis.bonus = ergebnis.richtig * 2 >= ergebnis.gesamt ? sonderauftragBelohnung(auftrag.belohnung) : 0;
     stand.muenzen += ergebnis.bonus;
     (stand.sonderauftraege ??= []).push({ id: auftrag.id, t: jetzt, lernziel: auftrag.lernziel, niveau: auftrag.niveau, richtig: ergebnis.richtig, gesamt: ergebnis.gesamt, bonus: ergebnis.bonus });
     stand.sonderauftrag = null;

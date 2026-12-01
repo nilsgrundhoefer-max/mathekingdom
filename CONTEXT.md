@@ -241,7 +241,7 @@ Die Folge der Kapitel einer Klassenstufe über das Schuljahr, in der Reihenfolge
 _Avoid_: Lernpfad (für diese Ebene), Stoffverteilungsplan
 
 **Aktuelles Kapitel**:
-Das Kapitel, das die Lehrkraft für eine Klasse gerade als laufendes Thema gesetzt hat.
+Das Kapitel, das die Lehrkraft für eine Klasse gerade als laufendes Thema gesetzt hat. Sein Tor ist für die Klasse offen. Ein Kapitel mit geschlossenem Tor kann sich die Lehrkraft nur anzeigen lassen; es wird dadurch nicht zum Aktuellen Kapitel.
 _Avoid_: aktuelles Thema
 
 **Torfreigabe**:
@@ -521,7 +521,7 @@ Die Lernziele und Aufgaben früherer Klassenstufen, auf die ein Lernziel der eig
 _Avoid_: Wiederholungskapitel, Klasse-5-Teil
 
 **Sonderauftrag**:
-Drei bis fünf Aufgaben zu einem Lernziel, die die Lehrkraft einem einzelnen Schüler im Schülerprofil schickt, auf einer Niveaustufe, die sie frei wählt (F bis E). Er kommt als versiegelter Brief des Königs, nie mitten in einer Aufgabe, und bleibt sichtbar, bis er erledigt ist oder die Lehrkraft ihn zurückzieht; höchstens einer ist offen. Freiwillig, ohne Ablaufdatum. Seine Aufgaben zählen wie sonst für Lernziel und Wegstück; sind alle bearbeitet, gibt es eine Belohnung in Münzen dazu, egal wie viele richtig sind. Wie hoch sie ist, stellt die Lehrkraft für ihre Klasse ein (50, 100, 250, 500 oder 1000, Standard 100); der Brief nennt den Betrag, der beim Abschicken galt. Danach geht es zurück an die Stelle, an der der Schüler war. Mitschüler erfahren nichts davon.
+Drei bis fünf Aufgaben zu einem Lernziel, die die Lehrkraft einem einzelnen Schüler im Schülerprofil schickt, auf einer Niveaustufe, die sie frei wählt (F bis E). Er kommt als versiegelter Brief des Königs, nie mitten in einer Aufgabe, und bleibt sichtbar, bis er erledigt ist oder die Lehrkraft ihn zurückzieht; höchstens einer ist offen. Freiwillig, ohne Ablaufdatum. Seine Aufgaben zählen wie sonst für Lernziel und Wegstück; sind alle bearbeitet und ist mindestens die Hälfte richtig, gibt es eine Belohnung in Münzen dazu. Wie hoch sie ist, stellt die Lehrkraft für ihre Klasse ein (50, 100, 250, 500 oder 1000, Standard 100); der Brief nennt den Betrag, der beim Abschicken galt. Danach geht es zurück an die Stelle, an der der Schüler war. Mitschüler erfahren nichts davon.
 _Avoid_: Bonusquest, Quest, Förderbrief, Bonuspunkte
 
 **Training**:
@@ -688,7 +688,7 @@ Die Auswertung des Lernstands im Lehrer-Dashboard: was Schüler und Klasse bearb
 _Avoid_: Statistik, Analyse
 
 **Bericht**:
-Ein Export der Diagnose als PDF oder Excel-Datei; Namen werden erst beim Export aus der Namensliste eingesetzt.
+Ein Export der Diagnose als PDF oder Excel-Datei; Namen werden erst beim Export aus der Namensliste eingesetzt. Der Diagnosebericht ist für Lehrkräfte und enthält die Notiz nur auf Wunsch. Der Elternbericht ist eine Seite in Alltagssprache für Eltern, ohne Anforderungsbereiche und ohne Notiz. Der Klassenbericht zeigt die ganze Klasse.
 _Avoid_: Report, Ausdruck
 
 **Merkzettel**:

@@ -262,7 +262,7 @@ function briefBanner() {
       h('span', { class: 'klein' }, 'Ein Brief des Königs'),
       h('h2', {}, 'Ein Sonderauftrag für dich'),
       h('p', {}, `${sa.gesamt} Aufgaben zu „${lernzielText(sa.lernziel)}“. Wenn du alle bearbeitet hast, bekommst du die Belohnung dazu, egal wie viele richtig sind.`),
-      h('p', { class: 'briefbelohnung', id: 'brief-belohnung' }, h('b', {}, 'Belohnung: '), muenze(16), ` ${sa.belohnung} Münzen`),
+      h('p', { class: 'briefbelohnung', id: 'brief-belohnung' }, h('b', {}, 'Belohnung: '), muenze(16), ` ${sa.belohnung} Münzen, wenn mindestens die Hälfte richtig ist`),
       sa.satz && h('p', { class: 'briefsatz' }, h('b', {}, 'Deine Lehrkraft schreibt: '), `„${sa.satz}“`),
       h('div', { class: 'knoepfe' }, knopf,
         h('button', { class: 'schlicht', id: 'brief-spaeter', onclick: () => { (z.briefSpaeter ??= new Set()).add(sa.id); male(); } }, 'Später'))));
@@ -358,7 +358,8 @@ function sonderauftragErgebnis(a) {
     !e.richtig && soGehtEs(auf),
     e.neuesLernziel && h('div', { class: 'moment', id: 'neues-siegel' }, siegel(48), h('div', {}, h('b', {}, 'Lernziel erreicht!'), h('p', {}, 'Du bekommst ein Siegel.'))),
     r?.fertig && h('div', { class: 'moment', id: 'sonderauftrag-fertig' }, siegel(48),
-      h('div', {}, h('b', {}, 'Sonderauftrag erfüllt!'), h('p', {}, `${r.richtig} von ${r.gesamt} richtig. Der König schickt dir `, muenze(18), h('b', {}, ` ${r.bonus} Münzen`), '.'))),
+      r.bonus > 0 ? h('div', {}, h('b', {}, 'Sonderauftrag erfüllt!'), h('p', {}, `${r.richtig} von ${r.gesamt} richtig. Der König schickt dir `, muenze(18), h('b', {}, ` ${r.bonus} Münzen`), '.'))
+        : h('div', { id: 'sonderauftrag-ohne-bonus' }, h('b', {}, 'Sonderauftrag bearbeitet.'), h('p', {}, `${r.richtig} von ${r.gesamt} richtig. Die Münzen gibt es, wenn mindestens die Hälfte richtig ist. Diesmal hat es nicht gereicht.`))),
     !r ? h('button', { class: 'haupt', id: 'weiter', onclick: danach(a, () => zeige({ name: 'schlossgarten' })) }, 'Zum Schlossgarten')
       : r.fertig ? h('button', { class: 'haupt', id: 'weiter', onclick: danach(a, () => kehreZurueck(r.zurueck)) }, 'Zurück auf deinen Weg')
         : h('button', { class: 'haupt', id: 'weiter', onclick: danach(a, () => starteSonderauftrag()) }, 'Nächste Aufgabe im Sonderauftrag'));
@@ -1472,8 +1473,8 @@ function pruefe(formular, sicher = null) {
     a.hinweis = `Das stimmt noch nicht. ${ergebnis.zeile ? `Der Fehler steckt in Zeile ${ergebnis.zeile}. ` : ergebnis.teil === 'probe' ? 'Die Probe stimmt nicht. ' : ''}${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
     // Sicher, aber falsch: Hier lohnt genaues Hinschauen besonders (Hyperkorrektur, ADR 0014).
     if (a.sicher === true) {
-      const typisch = ergebnis.fehlvorstellung && z.pool.fehlvorstellungen[ergebnis.fehlvorstellung]?.beschreibung;
-      a.ueberraschung = `Überraschung! Du warst dir sicher, aber das stimmt noch nicht. Schau genau hin.${typisch ? ` Typischer Fehler: ${typisch}` : ''}`;
+      // Version 0.81 (ADR 0067): Die Beschreibung der Fehlvorstellung ist Diagnosetext für die Lehrkraft. Das Kind bekommt nur den Hinweis oben.
+      a.ueberraschung = 'Überraschung! Du warst dir sicher, aber das stimmt noch nicht. Schau genau hin.';
     }
     if (z.stand.aktiv) { z.stand.aktiv.fehlversuche = a.versuch; z.stand.aktiv.hilfen = a.hilfen; z.stand.aktiv.zuletzt = jetzt(); if (a.tippVonSelbst) z.stand.aktiv.tippVonSelbst = true; geaendert(); }
     male();

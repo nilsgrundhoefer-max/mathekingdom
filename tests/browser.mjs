@@ -895,11 +895,12 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('[data-tab=jetzt].aktiv').count(), 1); // im Unterricht öffnet „Jetzt“
   await foto(seite, 'lehrer-jetzt');
   assert.match(await seite.innerText('.impulse'), /Selbsteinschätzung: Carla Rossi hat sich an den letzten 3 Meilensteinen unterschätzt/);
-  const wartend = await seite.locator('.schlange li').count();
+  // Seit 0.81 steht über Rufen zur selben Aufgabe eine Gruppenzeile; gezählt werden die Karten der Kinder.
+  const wartend = await seite.locator('.schlange li[data-akut]').count();
   await seite.locator('[data-komme]').first().click();
   await seite.waitForSelector('.schlange li.unterwegs');
   await seite.locator('.schlange li.unterwegs [data-erledigt]').click();
-  await seite.waitForFunction((n) => document.querySelectorAll('.schlange li').length === n - 1, wartend);
+  await seite.waitForFunction((n) => document.querySelectorAll('.schlange li[data-akut]').length === n - 1, wartend);
   // Klassenraum: 14 Plätze mit Ampel, mindestens ein blockierter Schüler ohne Hilferuf in der Akut-Zone.
   assert.equal(await seite.locator('.sitzplan .platz[data-schueler]').count(), 14);
   assert.ok(await seite.locator('.sitzplan .platz.blockiert').count() >= 1);
@@ -1070,7 +1071,9 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.locator('#einstieg-karte').screenshot(bilder ? { path: `${bilder}/lehrer-einstieg-pflicht.png` } : {});
   await seite.click('[data-abschnitt=berichte]');
   await seite.click('#pdf');
-  assert.equal(await seite.locator('#mk-druck .heatmap').count(), 1);
+  // Version 0.81 (ADR 0067): je Kapitel mit Bearbeitungen eine Tabelle, gesetzt für A4 quer.
+  assert.ok(await seite.locator('#mk-druck .quer [data-bericht-kapitel] .heatmap').count() >= 1);
+  assert.equal(await seite.locator('#mk-druck .heatmap').count(), await seite.locator('#mk-druck [data-bericht-kapitel]').count());
   assert.equal(await seite.evaluate(() => window.gedruckt), 2);
   await seite.emulateMedia({ media: 'print' });
   await foto(seite, 'lehrer-klassenbericht-druck');
@@ -1120,6 +1123,10 @@ async function weiter(seite, wahl = '#weiter') {
   const aylin = codes[0]; // alphabetisch nach Namen
   await lehrer.selectOption(`[data-ziel="${aylin}"]`, 'M');
   await lehrer.selectOption('#kapitel', '5.4');
+  // Version 0.81 (ADR 0067): Das Tor zu 5.4 ist noch zu, also fragt das Dashboard nach.
+  assert.match(await lehrer.innerText('#kapitel-frage'), /Tor zu „.+“ für alle öffnen\?/);
+  await lehrer.click('#kapitel-oeffnen');
+  await lehrer.waitForSelector('#kapitel-frage', { state: 'detached' });
 
   const lies = (pfad) => lehrer.evaluate(async (pfad) => {
     let o = await navigator.storage.getDirectory();

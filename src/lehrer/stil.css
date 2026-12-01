@@ -440,3 +440,59 @@ body { margin: 0; background: #f4f1ea; }
 /* Version 0.67: Marke „fertig“ oder „voraus“ auf der Sitzplan-Kachel (ADR 0057) */
 #mathekingdom-lehrer .platz .kapitelmarke { grid-column: 1 / -1; justify-self: start; font-size: .72rem; font-weight: 700; border-radius: 999px; padding: 1px 8px; background: #e3f1ea; color: #1d5a48; border: 1px solid #2e7d6b; }
 #mathekingdom-lehrer .platz .kapitelmarke.voraus { background: #efe6f7; color: #4a2a6b; border-color: #6b3fa0; }
+
+/* Version 0.81 (ADR 0067): Bereich „Jetzt“ zweispaltig, einzeilige Akut-Karten, gebündelte und lange Hilferufe. */
+#mathekingdom-lehrer main:has(.jetzt-raster) { max-width: 1680px; }
+#mathekingdom-lehrer .jetzt-raster { display: grid; gap: 16px; align-items: start; }
+#mathekingdom-lehrer .jetzt-raster > * { min-width: 0; display: grid; gap: 16px; }
+@media (min-width: 1280px) { #mathekingdom-lehrer .jetzt-raster { grid-template-columns: minmax(380px, 4fr) minmax(0, 5fr); } #mathekingdom-lehrer .jetzt-links .schlange { grid-template-columns: 1fr; } }
+#mathekingdom-lehrer .akut-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+#mathekingdom-lehrer .akut-zeile .rechts { margin-left: auto; gap: 6px; }
+#mathekingdom-lehrer .akut-zeile .marke { margin-left: 0; }
+#mathekingdom-lehrer .schlange.einzeilig { grid-template-columns: 1fr; gap: 6px; }
+#mathekingdom-lehrer .schlange.einzeilig li { padding-top: 6px; padding-bottom: 6px; }
+#mathekingdom-lehrer .schlange.einzeilig li::before { top: 7px; }
+#mathekingdom-lehrer .schlange li.lang { border-color: var(--schlecht, #c0392b); background: var(--schlecht-hell); }
+#mathekingdom-lehrer .schlange li.ruf-gruppe { counter-increment: none; grid-column: 1 / -1; padding: 6px 12px; border-style: dashed; background: #fff; display: block; }
+#mathekingdom-lehrer .schlange li.ruf-gruppe::before { content: none; }
+#mathekingdom-lehrer .schlange li.in-gruppe { margin-left: 18px; }
+#mathekingdom.tafel-bild { min-height: 0; background: none; margin: 0 0 1em; overflow-x: auto; }
+#mathekingdom.tafel-bild svg.aufgabenbild { min-width: min(100%, 520px); }
+#mathekingdom-lehrer .kopf button.rund { width: 30px; height: 30px; min-height: 0; padding: 0; border-radius: 50%; font-weight: 700; }
+#mathekingdom-lehrer .fenster-notiz { background: #fff8e1; border-left: 5px solid #d9a521; padding: 6px 10px; margin: 8px 0; white-space: pre-line; }
+#mathekingdom-lehrer .erste-stunde ol { display: grid; gap: 8px; padding-left: 1.3em; }
+#mk-druck .elternbericht { font-size: 11.5pt; line-height: 1.45; max-width: 17cm; }
+#mk-druck .elternbericht h1 { font-size: 17pt; margin: 0 0 2px; }
+#mk-druck .elternbericht h2 { font-size: 12.5pt; margin: 14px 0 4px; }
+#mk-druck .elternbericht ul { margin: 4px 0; padding-left: 1.2em; }
+#mk-druck .elternbericht li { break-inside: avoid; }
+@page quer { size: A4 landscape; margin: 10mm; }
+@media print {
+  #mk-druck .quer { page: quer; font-size: 8pt; }
+  #mk-druck .quer h1 { font-size: 13pt; margin: 0; }
+  #mk-druck .quer .tabelle { width: 100%; table-layout: auto; }
+  #mk-druck .quer .tabelle th, #mk-druck .quer .tabelle td { padding: 2px 3px; font-size: 7.5pt; white-space: normal; overflow-wrap: anywhere; }
+  #mk-druck .quer .heatmap th, #mk-druck .quer .heatmap td { padding: 1px 2px; font-size: 6.5pt; }
+  #mk-druck .quer ul.klein { columns: 3; font-size: 7pt; }
+}
+/* Einzeilig heißt einzeilig: Name und Grund kürzen sich, die Knöpfe bleiben stehen. */
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile { flex-wrap: nowrap; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile > .link, #mathekingdom-lehrer .schlange.einzeilig .akut-zeile > .hilfegrund { min-width: 0; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile > .marke:not(.hilfegrund) { flex: none; white-space: nowrap; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile .rechts { flex: none; flex-wrap: nowrap; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile button:not(.link) { min-height: 32px; padding: 4px 9px; font-size: .88rem; }
+#mathekingdom-lehrer .jetzt-raster .karte, #mathekingdom-lehrer .schlange li, #mathekingdom-lehrer .akut-zeile { min-width: 0; }
+#mathekingdom-lehrer .jetzt-links .schlange { grid-template-columns: minmax(0, 1fr); }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile > .link { flex: 0 0 auto; max-width: 11em; text-align: left; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile { gap: 6px; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile .rechts { gap: 4px; }
+#mathekingdom-lehrer .schlange.einzeilig .akut-zeile > .hilfegrund { flex: 0 100 auto; min-width: 26px; }
+@media print {
+  #mk-druck .quer .heatmap { width: 100%; table-layout: fixed; }
+  #mk-druck .quer .heatmap th:first-child, #mk-druck .quer .heatmap td:first-child { width: 32mm; }
+  #mk-druck .quer .bericht-kapitel { margin-top: 8px; }
+  #mk-druck .quer .bericht-kapitel h3 { break-after: avoid; }
+  #mk-druck .quer h3 { font-size: 10pt; margin: 6px 0 2px; }
+}
+@media (min-width: 1600px) { #mathekingdom-lehrer .jetzt-raster { grid-template-columns: minmax(380px, 5fr) minmax(0, 7fr); } }
+#mathekingdom-lehrer .jetzt-rechts .platz .heute { white-space: normal; }
