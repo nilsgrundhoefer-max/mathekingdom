@@ -132580,16 +132580,16 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf der Burg leben 30 Menschen. 8 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "26,7",
+   "text": "Auf der Burg leben 30 Menschen. 23 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "76,7",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": "26,6",
+     "wert": "76,6",
      "fehlvorstellung": "runden-abschneiden"
     },
     {
-     "wert": 375,
+     "wert": "130,435",
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -132599,9 +132599,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "8 : 30 · 100",
+     "rechnung": "23 : 30 · 100",
      "stellen": 1,
-     "wert": "26,7"
+     "wert": "76,7"
     }
    ]
   },
@@ -133889,12 +133889,16 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In einer Klasse sind 30 Kinder. 7 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "23,3",
+   "text": "In einer Klasse sind 30 Kinder. 23 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "76,7",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": "428,571",
+     "wert": "76,6",
+     "fehlvorstellung": "runden-abschneiden"
+    },
+    {
+     "wert": "130,435",
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -133904,9 +133908,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "7 : 30 · 100",
+     "rechnung": "23 : 30 · 100",
      "stellen": 1,
-     "wert": "23,3"
+     "wert": "76,7"
     }
    ],
    "heftaufgabe": true
