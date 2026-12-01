@@ -362,3 +362,20 @@ Sonst nutzt das Kapitel die Dreisatztabelle aus 6.7 (`tabelle.art: "dreisatz"`; 
 Nachweise in 7.7 (tools/pruefe-prozent.mjs): Gleichungen als Text (`"80 : 100 · 25 = 20"`), `tabelle` (Dreisatztabelle), `band` (jede Lücke am Prozentband), `umwandeln` (Bruch, Dezimalzahl, Prozent), `paare`, `ordnung`, `feld` (gefärbte Felder im Hunderterfeld), `rolle` (welche Angabe Ganzes, Teil oder Prozentsatz ist), `max` (die angekreuzte Antwort gehört zum größten Wert), `lesen` (Anteil oder Winkel aus dem Diagramm), `faerben`, `runden` (gerundetes Ergebnis, nur E), `wert`, `urteil` und `frei`.
 
 Regeln, die die Prüfung in 7.7 erzwingt: „Grundwert“, „Prozentwert“ und „Prozentsatz“ erst ab G, „Prozentpunkte“ nur auf E, nie „Prozentstreifen“. Auf F hat jede Aufgabe ein Bild oder ein Gerüst, auf G mindestens drei je Lernziel. Am Prozentband stehen die Marken von links nach rechts, 0 % und 100 % sind dabei, und die Beschriftungen einer Reihe haben nebeneinander Platz. Operator am Satzanfang und einfache Sätze auf F und G gelten weiter.
+
+## Klasse 7, Kapitel 8 „Wahrscheinlichkeit“ (ADR 0066)
+
+Kein neues Antwortformat, aber vier neue Bilder (`src/schueler/zufallsbilder.js`):
+
+- `bild: { "art": "gluecksrad", "felder": [{ "name": "rot" }, { "name": "7" }, { "name": "blau", "winkel": 150 }] }`. `name` ist ein Farbname (rot, blau, grün, weiß, lila, orange; im Feld steht der Anfangsbuchstabe) oder eine Zahl. Die Felder beginnen oben und laufen im Uhrzeigersinn. Ohne `winkel` sind alle Felder gleich groß; mit `winkel` hat jedes Feld einen (ganze Grad, mindestens 30°, zusammen 360°). 2 bis 12 Felder. Dasselbe Bild steht klein als Bildkarte an einer Antwort (`optionen[].bild`).
+- `bild: { "art": "urne", "gefaess": "Beutel", "kugeln": ["rot", "rot", "blau", "7"] }` in der Reihenfolge, in der die Kugeln im Bild liegen. 2 bis 24 Kugeln, auf F höchstens 12.
+- `bild: { "art": "wuerfel", "augen": [3, 5] }` zeigt ein bis drei geworfene Würfel, `{ "art": "wuerfel", "flaechen": ["1", …, "6"] }` die sechs Flächen eines Würfels nebeneinander (Zahlen oder Farben).
+- `bild: { "art": "muenzen", "seiten": ["Kopf", "Zahl"] }` zeigt ein bis vier Münzen.
+
+Eine Versuchsreihe steht als `daten` (Kopf und Zeilen) unter dem Text. Die Tabelle für zwei Würfel ist die allgemeine `tabelle` mit Lücken (7 Spalten, 6 Zeilen).
+
+Neu im Format `zahl`: `auch` (Liste weiterer richtiger Werte, bisher nur in Teilaufgaben des Überschlags). In Kapitel 8 trägt es bei gerundeten Prozentangaben den Wert mit einer Nachkommastelle (`loesung: 33`, `auch: ["33,3"]`).
+
+Nachweise in 7.8 (tools/pruefe-zufall.mjs): Gleichungen als Text, `laplace` (Ergebnisliste und Regel des Ereignisses; `als` bruch, dezimal, prozent, guenstig, moeglich oder stufe für sicher, möglich, unmöglich), `verschiedene` (Anzahl oder Liste der möglichen Ergebnisse), `zweifach` (zwei Geräte, auch `als: "menge"`), `menge`, `treffer` (Mehrfachauswahl der günstigen Ergebnisse), `liste`, `paarliste`, `paarweise`, `beschreibung`, `karte` und `gleichgross` (Bildkarten), `fair` und `haelfte` (faires Spiel), `haeufigkeit` (aus der Datentabelle), `anteil`, `quotient`, `runden`, `max`, `ordnung`, `wert`, `urteil` und `frei`. Eine Regel ist ein Objekt wie `{ "gerade": true }`, `{ "groesser": 4 }`, `{ "in": ["rot", "blau"] }`, `{ "nicht": { "prim": true } }` oder bei zwei Geräten `{ "summe": 7 }`, `{ "pasch": true }`.
+
+Regeln, die die Prüfung in 7.8 erzwingt: „Ereignis“, „Laplace“ und „relative Häufigkeit“ erst ab G, „Gegenereignis“ und P(…) erst ab M, Mengenklammern nur auf E. In 7.8.2 und 7.8.3 stehen auf F und G keine Prozentangaben und keine Dezimalzahlen. Gerundet wird nur auf E. Mit verschieden großen Feldern rechnet erst M. Das Zufallsgerät im Nachweis muss zum Bild oder zum Text passen. Auf F hat jede Aufgabe ein Bild oder eine Tabelle, auf G mindestens drei je Lernziel. Heftaufgaben gibt es erst ab M. Nie „Urne“, „Baumdiagramm“, „Pfadregel“ oder „Erwartungswert“.

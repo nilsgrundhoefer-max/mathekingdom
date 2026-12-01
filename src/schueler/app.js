@@ -1377,7 +1377,7 @@ export function eingabefelder(auf, a, gesperrt) {
           // Kapitel 6: Unter der Einheitentafel wird die Größe in einer Einheit abgelesen.
           t.ablesen && h('p', { class: 'malkreuzsumme tafel-ablesen' }, `${t.ablesen.text} `, zahlfeld(`luecke-${t.ablesen.luecke}`, t.ablesen.einheit, letzte?.[t.ablesen.luecke])));
       }
-      return h('div', { class: 'bildrahmen' }, h('table', { class: `aufgabentabelle${auf.tabelle.art === 'raster' ? ' raster' : ''}` },
+      return h('div', { class: 'bildrahmen' }, h('table', { class: `aufgabentabelle${auf.tabelle.art === 'raster' ? ' raster' : ''}${!auf.tabelle.art && auf.tabelle.kopf?.length >= 7 ? ' breit' : ''}` },
       h('thead', {}, h('tr', {}, auf.tabelle.kopf.map((k) => h('th', { scope: 'col' }, k)))),
       h('tbody', {}, auf.tabelle.zeilen.map((zeile) => h('tr', {}, zeile.map((zelle, i) => (typeof zelle === 'object'
         ? h('td', {}, auf.tabelle.art === 'raster' ? ziffernfeld(`luecke-${zelle.luecke}`, letzte?.[zelle.luecke], String(auf.luecken[zelle.luecke].loesung).length > 1 ? 2 : 1) : zahlfeld(`luecke-${zelle.luecke}`, null, letzte?.[zelle.luecke]))

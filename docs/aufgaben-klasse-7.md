@@ -1,10 +1,10 @@
 # Aufgaben Klasse 7: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (2112 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-7.json` (2280 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2112).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2280).
 
 ## 7.1.1-Z1: Ich kann negative Zahlen im Alltag deuten und an der Zahlengeraden ablesen und eintragen.
 
@@ -6770,7 +6770,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 17 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **56,7 %**. Typische Fehler: 56,6 (runden-abschneiden), 176,471 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 28 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **93,3 %**. Typische Fehler: 107,143 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 250 l. Im Fass sind 156,25 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. Lösung: **62,5 %**. Typische Fehler: 160 (grundwert-prozentwert-vertauscht), 156,25 (prozentsatz-als-prozentwert), 6,25 (prozent-dezimal-stelle), 0,625 (prozent-dezimal-stelle), 37,5 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 600 Kinder. 75 % der Kinder sind in einem Verein. 10 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **7,5 %**. Typische Fehler: 10 (alter-grundwert), 85 (prozentpunkte-prozent), 45 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 400 l. Im Fass sind 304 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. / Emre rechnet: 400 : 304 · 100. / Beschreibe den Fehler.
@@ -6870,7 +6870,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 25 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **83,3 %**. Typische Fehler: 120 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 10 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **33,3 %**. Typische Fehler: 300 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Modellieren_ · Ein Verein hatte 150 Mitglieder. Jetzt sind es 160 Mitglieder. / Berechne die Zunahme in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **6,7 %**. Typische Fehler: 106,667 (sach-frage-verfehlt), 6,25 (alter-grundwert), 10 (prozentsatz-als-prozentwert).
 - `03` AFB II · _Modellieren_ · Ein Radweg ist 20 km lang. Die Gruppe hat 18,6 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **7 %**. Typische Fehler: 93 (sach-frage-verfehlt), 1,4 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Argumentieren (+ Modellieren)_ · Eine Lampe kostete 150 €. Jetzt kostet sie 120 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
@@ -7530,6 +7530,628 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nettopreis gehört zu 100 %. Der 
   - ☐ Stimmt. 19 % Rabatt sind immer 57 €.
   - ☐ Falsch. Der Rabatt ist kleiner als die Mehrwertsteuer von 57 €.
 
+## 7.8.1-Z1: Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.
+
+Grundlage, die F übt: An Würfel, Münze und Glücksrad alle möglichen Ergebnisse nennen
+
+Baut auf: 6.8.1-E1 (Ich kann Daten erheben und in einer Häufigkeitstabelle ordnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Zufallsexperiment weißt du vorher nicht, was herauskommt. *Beispiel:* Beim Würfeln kann jede Zahl von 1 bis 6 kommen. *Lösungsschritt:* Frage bei jedem Vorgang: Gibt es mehrere mögliche Ergebnisse?
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Finn sagt: „Ich weiß vorher, was kommt.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_
+  - ☐ Stimmt. / Es kommt dasselbe wie beim letzten Mal.
+  - ☑ Falsch. / Das Ergebnis ist Zufall.
+  - ☐ Stimmt. / Es kommt immer die 2.
+- `02` AFB I · _Kommunizieren_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Bestimme die Anzahl der möglichen Ergebnisse. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: **5**. Typische Fehler: 6 (liste-verzaehlt), 4 (liste-verzaehlt).
+- `03` AFB I · _Kommunizieren_ · Eine Münze wird einmal geworfen. / Kreuze die Liste mit allen möglichen Ergebnissen an. _(Bild: Münzen: Kopf, Zahl)_
+  - ☐ Zahl
+  - ☑ Kopf, Zahl
+  - ☐ Kopf
+- `04` AFB I · _Kommunizieren_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Kreuze alle möglichen Ergebnisse an. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_
+  - ☐ 6
+  - ☐ 0
+  - ☑ 5
+  - ☑ 3
+- `05` AFB II · _Kommunizieren_ · Eine Münze wird einmal geworfen. / Bestimme die Anzahl der möglichen Ergebnisse. _(Bild: Münzen: Kopf, Zahl)_ Lösung: **2**. Typische Fehler: 3 (liste-verzaehlt), 1 (liste-verzaehlt).
+- `06` AFB I · _Kommunizieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Kreuze die Liste mit allen möglichen Ergebnissen an. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_
+  - ☐ 1, 2, 3, 4, 5, 6, 7, 8, 9
+  - ☑ 1, 2, 3, 4, 5, 6, 7, 8
+  - ☐ 1, 2, 3, 4, 5, 6, 7
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Zufallsexperiment weißt du vorher nicht, was herauskommt. *Beispiel:* Beim Würfeln kann jede Zahl von 1 bis 6 kommen. *Lösungsschritt:* Frage bei jedem Vorgang: Gibt es mehrere mögliche Ergebnisse?
+
+- `01` AFB I · _Kommunizieren_ · Kreuze das Zufallsexperiment an.
+  - ☐ Die Zahlen 3 und 4 werden addiert.
+  - ☑ Eine Münze wird geworfen.
+  - ☐ Ein Lichtschalter wird gedrückt.
+- `02` AFB I · _Kommunizieren_ · Das Glücksrad hat 8 gleich große Felder. / Es wird einmal gedreht. / Das Ergebnis ist die Farbe. / Bestimme die Anzahl der möglichen Ergebnisse. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, grün, blau, weiß, blau, grün, blau, blau)_ Lösung: **3**. Typische Fehler: 8 (sach-frage-verfehlt), 4 (liste-verzaehlt), 2 (liste-verzaehlt).
+- `03` AFB II · _Kommunizieren_ · In einer Schale liegen 2 rote, 6 grüne, 3 blaue und 4 weiße Kugeln. / Eine Kugel wird blind gezogen. / Das Ergebnis ist die Farbe. / Kreuze die Liste mit allen möglichen Ergebnissen an. _(Bild: Schale mit 15 Kugeln: rot, rot, grün, grün, grün, grün, grün, grün, blau, blau, blau, weiß, weiß, weiß, weiß)_
+  - ☐ Grün, Blau, Weiß
+  - ☑ Rot, Grün, Blau, Weiß
+  - ☐ Rot, Grün, Blau, Weiß, Lila
+- `04` AFB I · _Kommunizieren_ · Das Glücksrad hat 10 gleich große Felder mit den Zahlen von 1 bis 10. / Es wird einmal gedreht. / Kreuze alle möglichen Ergebnisse an. _(Bild: Glücksrad mit 10 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_
+  - ☑ 5
+  - ☐ 0
+  - ☐ 11
+  - ☑ 1
+- `05` AFB II · _Kommunizieren_ · Ein Ritter hat 3 Helme und 4 Schilde. / Er nimmt einen Helm und einen Schild. / Bestimme die Anzahl der verschiedenen Ausrüstungen. Lösung: **12**. Typische Fehler: 7 (sach-falsche-rechnung), 11 (liste-verzaehlt), 14 (sach-falsche-rechnung).
+- `06` AFB III · _Kommunizieren_ · Ordne jedem Zufallsgerät seine möglichen Ergebnisse zu. Lösung: Würfel → 1, 2, 3, 4, 5, 6, Glücksrad mit roten, blauen und grünen Feldern → Rot, Blau, Grün, Reißnagel → Spitze oben, Spitze schräg
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Zufallsexperiment weißt du vorher nicht, was herauskommt. *Lösungsschritt:* Frage bei jedem Vorgang: Gibt es mehrere mögliche Ergebnisse?
+
+- `01` AFB I · _Kommunizieren_ · Kreuze alle Zufallsexperimente an.
+  - ☐ Ein Lineal misst die Länge des Tischs.
+  - ☑ Ein Würfel wird geworfen.
+  - ☑ Eine Münze wird geworfen.
+  - ☐ Ein Ball rollt den Hang hinunter.
+  - ☐ Ein Eiswürfel liegt in der Sonne.
+- `02` AFB II · _Kommunizieren_ · In einer Kiste liegen 3 rote, 4 blaue und 5 grüne Kugeln. Eine Kugel wird blind gezogen. Das Ergebnis ist die Farbe. Bestimme die Anzahl der möglichen Ergebnisse. _(Bild: Kiste mit 12 Kugeln: blau, rot, rot, grün, grün, blau, rot, blau, blau, grün, grün, grün)_ Lösung: **3**. Typische Fehler: 12 (sach-frage-verfehlt), 4 (liste-verzaehlt), 2 (liste-verzaehlt).
+- `03` AFB II · _Kommunizieren_ · Ben hat 3 T-Shirts und 5 Hosen. Jedes T-Shirt passt zu jeder Hose. Bestimme die Anzahl der verschiedenen Outfits. Lösung: **15**. Typische Fehler: 8 (sach-falsche-rechnung), 14 (liste-verzaehlt), 16 (sach-falsche-rechnung).
+- `04` AFB I · _Kommunizieren_ · Ein Vorgang ist kein Zufallsexperiment. / Kreuze ihn an.
+  - ☐ Eine Münze wird geworfen.
+  - ☐ Ein Los wird aus der Lostrommel gezogen.
+  - ☑ Ein Eiswürfel liegt in der Sonne.
+  - ☐ Eine Kugel wird blind aus dem Beutel gezogen.
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Die Mensa bietet 3 Vorspeisen, 4 Hauptgerichte und 2 Nachtische. Ein Menü hat von jedem genau eines. Im Heft: Schreibe alle Menüs geordnet auf. Bestimme die Anzahl der verschiedenen Menüs. Lösung: **24**. Typische Fehler: 9 (sach-falsche-rechnung), 12 (sach-schritt-vergessen), 14 (sach-falsche-rechnung).
+- `06` AFB III · _Kommunizieren_ · Eine Münze wird zweimal geworfen. K steht für Kopf, Z steht für Zahl. Kreuze die Liste mit allen möglichen Ergebnissen an.
+  - ☑ (K|K), (K|Z), (Z|K), (Z|Z)
+  - ☐ (K|K), (K|Z), (Z|Z)
+  - ☐ (K|Z), (Z|K)
+  - ☐ K, Z
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Achte auf die Reihenfolge: erster Wurf, zweiter Wurf.
+
+- `01` AFB I · _Kommunizieren_ · Eine Münze wird zweimal geworfen. Finn schreibt jedes Ergebnis so auf: (Kopf|Zahl). Bestimme die Anzahl der möglichen Ergebnisse. Lösung: **4**. Typische Fehler: 3 (reihenfolge-ein-ergebnis), 2 (sach-frage-verfehlt).
+- `02` AFB II · _Kommunizieren_ · Die Mensa bietet 3 Vorspeisen, 2 Hauptgerichte und 2 Nachtische. Ein Menü hat von jedem genau eines. Bestimme die Anzahl der verschiedenen Menüs. Lösung: **12**. Typische Fehler: 7 (sach-falsche-rechnung), 6 (sach-schritt-vergessen), 8 (sach-falsche-rechnung).
+- `03` AFB II · _Kommunizieren_ · Eine Münze und ein Würfel werden zusammen geworfen. / Bestimme die Anzahl der möglichen Ergebnisse. Lösung: **12**. Typische Fehler: 8 (sach-falsche-rechnung), 11 (reihenfolge-ein-ergebnis), 6 (sach-frage-verfehlt).
+- `04` AFB III · _Kommunizieren_ · Ein Zahlenschloss hat 3 Ringe. Jeder Ring zeigt eine Ziffer von 1 bis 6. / Bestimme die Anzahl der möglichen Einstellungen. Lösung: **216**. Typische Fehler: 18 (sach-falsche-rechnung), 36 (sach-schritt-vergessen), 729 (sach-falsche-rechnung).
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Ein Würfel und ein Glücksrad mit 5 gleich großen Feldern werden benutzt. / Im Heft: Schreibe alle möglichen Ergebnisse geordnet auf. / Bestimme die Anzahl der möglichen Ergebnisse. Lösung: **30**. Typische Fehler: 11 (sach-falsche-rechnung), 29 (reihenfolge-ein-ergebnis), 6 (sach-frage-verfehlt).
+- `06` AFB III · _Kommunizieren_ · Ein Zahlenschloss hat 2 Ringe. Jeder Ring zeigt eine Ziffer von 0 bis 9. / Bestimme die Anzahl der möglichen Einstellungen. Lösung: **100**. Typische Fehler: 20 (sach-falsche-rechnung), 10 (sach-schritt-vergessen), 1024 (sach-falsche-rechnung).
+
+## 7.8.1-Z2: Ich kann Versuchsreihen auswerten und die relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit nutzen.
+
+Grundlage, die F übt: In einer Versuchsreihe mit 10, 20, 50 oder 100 Versuchen Anzahl und Anteil eines Ergebnisses bestimmen
+
+Baut auf: 7.8.1-Z1 (Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.), 6.8.4-H1 (Ich kann absolute und relative Häufigkeiten bestimmen.), 6.8.4-H2 (Ich kann relative Häufigkeiten als Bruch, Dezimalzahl und in Prozent angeben und vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere alle Anzahlen in der Tabelle. *Beispiel:* 7 + 5 = 12. *Lösungsschritt:* Addiere die Zahlen in der Spalte „Anzahl“.
+
+- `01` AFB I · _Modellieren_ · Eine Münze wird viele Male geworfen. / Die Tabelle zeigt die Ergebnisse. / Bestimme die Anzahl aller Würfe. _(Tabelle: Ergebnis | Anzahl / Kopf | 7 / Zahl | 13)_ Lösung: **20**. Typische Fehler: 13 (sach-frage-verfehlt), 30 (add-uebertrag-vergessen), 10 (add-uebertrag-vergessen).
+- `02` AFB I · _Modellieren_ · Ein Kronkorken wird 100-mal geworfen. / Die Tabelle zeigt die Ergebnisse. / Bestimme den Anteil von „Zacken unten“ als Bruch. / Kürze vollständig. _(Tabelle: Ergebnis | Anzahl / Zacken oben | 20 / Zacken unten | 80)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 4⁄1 (guenstig-durch-unguenstig), 1⁄5 (sach-frage-verfehlt), 1⁄2 (farben-statt-kugeln).
+- `03` AFB I · _Modellieren_ · Ein Kronkorken wird 10-mal geworfen. / Die Tabelle zeigt die Ergebnisse. / Bestimme den Anteil von „Zacken oben“ als Bruch. / Kürze vollständig. _(Tabelle: Ergebnis | Anzahl / Zacken oben | 4 / Zacken unten | 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄5**. Typische Fehler: 2⁄3 (guenstig-durch-unguenstig), 3⁄5 (sach-frage-verfehlt), 1⁄2 (farben-statt-kugeln).
+- `04` AFB I · _Modellieren_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird 50-mal gedreht. / Bestimme, wie oft die 2 etwa zu erwarten ist. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: **10**. Typische Fehler: 50 (sach-frage-verfehlt), 5 (sach-frage-verfehlt).
+- `05` AFB II · _Modellieren_ · Ein Kronkorken wird 10-mal geworfen. / Die Tabelle zeigt die Ergebnisse. / Ergänze. / Zacken oben: ▢ von ▢ Würfen / Zacken unten: ▢ von ▢ Würfen _(Tabelle: Ergebnis | Anzahl / Zacken oben | 7 / Zacken unten | 3)_ Lösung: a = **7**, g = **10**, b = **3**, h = **10**
+- `06` AFB I · _Modellieren_ · Das Glücksrad hat 4 gleich große Felder mit den Zahlen von 1 bis 4. / Es wird 40-mal gedreht. / Bestimme, wie oft die 3 etwa zu erwarten ist. _(Bild: Glücksrad mit 4 gleich großen Feldern: 1, 2, 3, 4)_ Lösung: **10**. Typische Fehler: 40 (sach-frage-verfehlt), 4 (sach-frage-verfehlt), 5 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Relative Häufigkeit = Anzahl geteilt durch die Anzahl aller Versuche. *Beispiel:* 3 von 10 Würfen sind 3⁄10. *Lösungsschritt:* Suche in der Tabelle die Anzahl. Teile sie durch die Anzahl aller Versuche.
+
+- `01` AFB I · _Modellieren_ · Ein Reißnagel wird 40-mal geworfen. / Die Tabelle zeigt die Ergebnisse. / Bestimme die relative Häufigkeit von „Spitze oben“ als Bruch. / Kürze vollständig. _(Tabelle: Ergebnis | Anzahl / Spitze oben | 28 / Spitze schräg | 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄10**. Typische Fehler: 7⁄3 (guenstig-durch-unguenstig), 3⁄10 (sach-frage-verfehlt), 1⁄2 (farben-statt-kugeln).
+- `02` AFB I · _Modellieren_ · Ein Glücksrad wird 25-mal gedreht. / Die Tabelle zeigt die Ergebnisse. / Bestimme die relative Häufigkeit von „Grün“ in Prozent. _(Tabelle: Ergebnis | Anzahl / Rot | 5 / Blau | 17 / Grün | 3)_ Lösung: **12 %**. Typische Fehler: 3 (relativ-absolut-verwechselt), 88 (sach-frage-verfehlt), 833,333 (grundwert-prozentwert-vertauscht), 1,2 (prozent-dezimal-stelle).
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Ein Glücksrad wird 20-mal gedreht. / Ergänze die relativen Häufigkeiten. 
+
+  | Ergebnis | absolute Häufigkeit | relative Häufigkeit in % |
+  |---|---|---|
+  | Rot | 3 | **15** |
+  | Blau | 15 | **75** |
+  | Grün | 2 | **10** |
+
+- `04` AFB I · _Modellieren_ · Ein Würfel wird 600-mal geworfen. / Bestimme, wie oft die 1 etwa zu erwarten ist. Lösung: **100**. Typische Fehler: 600 (sach-frage-verfehlt), 6 (sach-frage-verfehlt), 50 (sach-schritt-vergessen).
+- `05` AFB II · _Modellieren_ · Drei Kinder werfen denselben Kronkorken. / Sie zählen, wie oft „Zacken oben“ kommt. / Kreuze an, wer den besten Schätzwert für die Wahrscheinlichkeit bekommt. _(Tabelle: Kind | Würfe | Zacken oben / Ali | 400 | 248 / Ida | 10 | 7 / Lena | 50 | 28)_
+  - ☐ Lena
+  - ☑ Ali
+  - ☐ Ida
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Finn wirft eine Münze 10-mal. / Es kommt 2-mal Kopf. / Finn sagt: „Die Wahrscheinlichkeit für Kopf ist 20 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt. / Diese Münze zeigt eben öfter Zahl.
+  - ☑ Falsch. / 10 Würfe sind zu wenig für einen guten Schätzwert.
+  - ☐ Stimmt. / 2 von 10 sind genau 20 %.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Relative Häufigkeit = Anzahl geteilt durch die Anzahl aller Versuche. *Lösungsschritt:* Suche in der Tabelle die Anzahl. Teile sie durch die Anzahl aller Versuche.
+
+- `01` AFB I · _Modellieren_ · Ein Kronkorken wird 40-mal geworfen. Die Tabelle zeigt die Ergebnisse. Bestimme die relative Häufigkeit von „Zacken unten“ als Dezimalzahl. _(Tabelle: Ergebnis | Anzahl / Zacken oben | 16 / Zacken unten | 24)_ Lösung: **0,6**. Typische Fehler: 6 (prozent-dezimal-stelle), 60 (prozent-dezimal-stelle), 0,4 (sach-frage-verfehlt).
+- `02` AFB II · _Modellieren (+ Kommunizieren)_ · **[Heftaufgabe]** Ein Legostein wird 40-mal geworfen. Im Heft: Lege die Tabelle an und rechne dort. Ergänze die relativen Häufigkeiten. 
+
+  | Ergebnis | absolute Häufigkeit | relative Häufigkeit in % |
+  |---|---|---|
+  | Noppen oben | 3 | **7,5** |
+  | Seite | 28 | **70** |
+  | Noppen unten | 9 | **22,5** |
+
+- `03` AFB II · _Modellieren_ · Ein Kronkorken wird 200-mal geworfen. 164-mal kommt „Zacken oben“. Emre wirft danach 600-mal. / Bestimme, wie oft „Zacken oben“ bei 600 Würfen etwa zu erwarten ist. Lösung: **492**. Typische Fehler: 164 (haeufigkeit-gleich-wahrscheinlichkeit), 82 (prozentsatz-als-prozentwert), 108 (sach-frage-verfehlt).
+- `04` AFB I · _Modellieren_ · Ein Kronkorken wird 125-mal geworfen. Die Tabelle zeigt die Ergebnisse. Bestimme die relative Häufigkeit von „Zacken unten“ in Prozent. _(Tabelle: Ergebnis | Anzahl / Zacken oben | 71 / Zacken unten | 54)_ Lösung: **43,2 %**. Typische Fehler: 54 (relativ-absolut-verwechselt), 56,8 (sach-frage-verfehlt), 231,481 (grundwert-prozentwert-vertauscht), 4,32 (prozent-dezimal-stelle).
+- `05` AFB II · _Modellieren_ · Ein Kronkorken wird immer öfter geworfen. Die Tabelle zeigt die relative Häufigkeit von „Zacken oben“. Kreuze den besten Schätzwert für die Wahrscheinlichkeit an. _(Tabelle: Würfe | relative Häufigkeit / 20 | 0,15 / 100 | 0,32 / 500 | 0,25 / 2000 | 0,27)_
+  - ☑ 0,27
+  - ☐ 0,32
+  - ☐ 0,15
+  - ☐ 0,25
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Paul wirft eine Münze 10-mal. Es kommt 8-mal Kopf. Paul sagt: „Die Wahrscheinlichkeit für Kopf ist 80 %.“ Beurteile die Aussage.
+  - ☑ Falsch. 10 Würfe sind zu wenig für einen guten Schätzwert.
+  - ☐ Stimmt. 8 von 10 sind genau 80 %.
+  - ☐ Falsch. Die Wahrscheinlichkeit ist 8 %.
+  - ☐ Stimmt. Diese Münze zeigt eben öfter Kopf.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Relative Häufigkeit = Anzahl geteilt durch die Anzahl aller Versuche.
+
+- `01` AFB I · _Modellieren_ · Eine Streichholzschachtel wird 350-mal geworfen. Die Tabelle zeigt die Ergebnisse. Bestimme die relative Häufigkeit von „schmale Seite“ in Prozent. Runde auf ganze Prozent. _(Tabelle: Ergebnis | Anzahl / große Fläche | 31 / schmale Seite | 261 / kleine Seite | 58)_ Lösung: **75 %**. Typische Fehler: 261 (relativ-absolut-verwechselt), 25 (sach-frage-verfehlt), 134,1 (grundwert-prozentwert-vertauscht), 7,457 (prozent-dezimal-stelle).
+- `02` AFB II · _Modellieren (+ Kommunizieren)_ · Eine Streichholzschachtel wird 250-mal geworfen. Ergänze die Tabelle. 
+
+  | Ergebnis | absolute Häufigkeit | relative Häufigkeit in % |
+  |---|---|---|
+  | große Fläche | **29** | 11,6 % |
+  | schmale Seite | **148** | 59,2 % |
+  | kleine Seite | 73 | **29,2** |
+
+- `03` AFB II · _Modellieren_ · Ein Glücksrad hat 10 gleich große Felder. Einige Felder sind rot. Bei 500 Drehungen kommt 146-mal Rot. / Bestimme die wahrscheinlichste Anzahl der roten Felder. Lösung: **3**. Typische Fehler: 7 (sach-frage-verfehlt), 4 (haeufigkeit-gleich-wahrscheinlichkeit), 2 (haeufigkeit-gleich-wahrscheinlichkeit).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Ida wirft einen Würfel 1200-mal. Die 6 kommt 404-mal. / Beurteile, ob alle Augenzahlen gleich wahrscheinlich sind.
+  - ☑ Vermutlich nicht. Zu erwarten sind nur etwa 200 Sechsen.
+  - ☐ Vermutlich ja. Bei einem Würfel kann jede Zahl beliebig oft kommen.
+  - ☐ Sicher ja. 404 ist weniger als die Hälfte von 1200.
+  - ☐ Vermutlich ja. Zu erwarten sind etwa 400 Sechsen.
+- `05` AFB II · _Modellieren_ · Ein Kronkorken wird immer öfter geworfen. Die Tabelle zeigt die relative Häufigkeit von „Zacken oben“. Kreuze den besten Schätzwert für die Wahrscheinlichkeit an. _(Tabelle: Würfe | relative Häufigkeit / 20 | 0,58 / 100 | 0,39 / 500 | 0,46 / 2000 | 0,45)_
+  - ☑ 0,45
+  - ☐ 0,58
+  - ☐ 0,50
+  - ☐ 0,46
+  - ☐ 0,39
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Elif wirft einen Würfel 300-mal. Die 6 kommt 46-mal. / Beurteile, ob alle Augenzahlen gleich wahrscheinlich sind.
+  - ☐ Sicher nicht. Es müssten genau 50 Sechsen sein.
+  - ☑ Vermutlich ja. 46 liegt nahe bei den erwarteten 50 Sechsen.
+  - ☐ Vermutlich nicht. Zu erwarten sind etwa 150 Sechsen.
+  - ☐ Das lässt sich aus einer Versuchsreihe nie sagen.
+
+## 7.8.2-L1: Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.
+
+Grundlage, die F übt: Am Bild die günstigen und die möglichen Ergebnisse zählen und als Bruch schreiben
+
+Baut auf: 7.8.1-Z1 (Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.), 6.1.1-B1 (Ich kann Bruchteile an Bildern erkennen und darstellen, auch wenn sie größer als ein Ganzes sind.), 6.1.3-K2 (Ich kann einen Bruch vollständig kürzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wahrscheinlichkeit = Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse. *Beispiel:* 3 rote von 10 Kugeln: Die Wahrscheinlichkeit für Rot ist 3⁄10. *Lösungsschritt:* Zähle zuerst die günstigen Ergebnisse. Zähle dann alle möglichen Ergebnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder. / Es wird einmal gedreht. / Günstig ist Weiß. / Ergänze. / Anzahl der günstigen Ergebnisse: ▢ / Anzahl der möglichen Ergebnisse: ▢ _(Bild: Glücksrad mit 5 gleich großen Feldern: weiß, rot, weiß, rot, weiß)_ Lösung: g = **3**, m = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Bestimme die Wahrscheinlichkeit für eine 5 als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 1⁄4 (guenstig-durch-unguenstig), 4⁄5 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 2 rote und 4 blaue Kugeln. / Eine Kugel wird blind gezogen. / Bestimme die Wahrscheinlichkeit für Rot als Bruch. / Kürze vollständig. _(Bild: Kiste mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 1⁄2 (guenstig-durch-unguenstig), 2⁄3 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder. / Es wird einmal gedreht. / Bestimme die Wahrscheinlichkeit für Grün als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, grün, rot, grün, rot, grün, rot, rot)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄5 (guenstig-durch-unguenstig), 1⁄2 (farben-statt-kugeln), 5⁄8 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einem Glücksrad ist die Wahrscheinlichkeit für Grün genau 1⁄2. / Kreuze es an.
+  - ☑ Rad A _(Bild: Glücksrad mit 6 gleich großen Feldern: grün, lila, grün, lila, grün, lila)_
+  - ☐ Rad B _(Bild: Glücksrad mit 10 gleich großen Feldern: lila, grün, lila, grün, lila, grün, lila, lila, lila, lila)_
+  - ☐ Rad C _(Bild: Glücksrad mit 8 gleich großen Feldern: lila, grün, lila, grün, lila, grün, lila, lila)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird einmal geworfen. / Bestimme die Wahrscheinlichkeit für eine Zahl größer als 2 als Bruch. / Kürze vollständig. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 2⁄1 (guenstig-durch-unguenstig), 1⁄3 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wahrscheinlichkeit = Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse. *Beispiel:* 3 rote von 10 Kugeln: Die Wahrscheinlichkeit für Rot ist 3⁄10. *Lösungsschritt:* Zähle zuerst die günstigen Ergebnisse. Zähle dann alle möglichen Ergebnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 10 gleich große Felder mit den Zahlen von 1 bis 10. / Es wird einmal gedreht. / Bestimme die Wahrscheinlichkeit für eine 1 als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 10 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄10**. Typische Fehler: 1⁄9 (guenstig-durch-unguenstig), 9⁄10 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 2 rote, 3 grüne und 5 weiße Kugeln. / Eine Kugel wird blind gezogen. / Bestimme die Wahrscheinlichkeit für Grün oder Rot als Bruch. / Kürze vollständig. _(Bild: Kiste mit 10 Kugeln: rot, rot, grün, grün, grün, weiß, weiß, weiß, weiß, weiß)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄1 (guenstig-durch-unguenstig), 1⁄3 (farben-statt-kugeln).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 12 Kugeln mit den Zahlen von 1 bis 12. / Eine Kugel wird blind gezogen. / Bestimme die Wahrscheinlichkeit für eine Zahl größer als 3 als Bruch. / Kürze vollständig. _(Bild: Beutel mit 12 Kugeln: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄4**. Typische Fehler: 3⁄1 (guenstig-durch-unguenstig), 1⁄4 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Helm liegen 30 Lose mit den Zahlen von 1 bis 30. / Ein Los wird blind gezogen. / Bestimme die Wahrscheinlichkeit für eine Primzahl als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 1⁄2 (guenstig-durch-unguenstig), 2⁄3 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 12 Kugeln. / Die Wahrscheinlichkeit für Grün ist 1⁄4. / Bestimme die Anzahl der grünen Kugeln. Lösung: **3**. Typische Fehler: 9 (sach-frage-verfehlt), 4 (sach-frage-verfehlt), 8 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · In einer Truhe der Burg liegen 6 blaue und 2 rote Kugeln. / Eine Kugel wird blind gezogen. / Es gibt 2 Farben. / Ben sagt: „Die Wahrscheinlichkeit für Blau ist 1⁄2.“ / Beurteile die Aussage. _(Bild: Truhe mit 8 Kugeln: blau, blau, blau, blau, blau, blau, rot, rot)_
+  - ☐ Stimmt. / Bei 2 Farben hat jede Farbe die Wahrscheinlichkeit 1⁄2.
+  - ☑ Falsch. / Die Wahrscheinlichkeit ist 3⁄4.
+  - ☐ Falsch. / Die Wahrscheinlichkeit ist 3⁄1.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wahrscheinlichkeit = Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse. *Lösungsschritt:* Zähle zuerst die günstigen Ergebnisse. Zähle dann alle möglichen Ergebnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 10 gleich große Felder mit den Zahlen von 1 bis 10. Es wird einmal gedreht. Bestimme die Wahrscheinlichkeit für ein Vielfaches von 5 in Prozent. _(Bild: Glücksrad mit 10 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_ Lösung: **20 %**. Typische Fehler: 2 (relativ-absolut-verwechselt), 80 (sach-frage-verfehlt), 25 (guenstig-durch-unguenstig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Helm liegen 40 Lose mit den Zahlen von 1 bis 40. Ein Los wird blind gezogen. Bestimme die Wahrscheinlichkeit für ein Vielfaches von 4 als Dezimalzahl. Lösung: **0,25**. Typische Fehler: 2,5 (prozent-dezimal-stelle), 0,75 (sach-frage-verfehlt), 25 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 80 Lose. Die Wahrscheinlichkeit für einen Gewinn ist 35 %. / Bestimme die Anzahl der Gewinne. Lösung: **28**. Typische Fehler: 52 (sach-frage-verfehlt), 35 (prozentsatz-als-prozentwert), 2,286 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. Es wird einmal gedreht. Bestimme P(ungerade Zahl) als Bruch. Kürze vollständig. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄1 (guenstig-durch-unguenstig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Beutel A: 5 rote und 2 blaue Kugeln. Beutel B: 9 rote und 6 blaue Kugeln. Aus einem Beutel wird eine Kugel blind gezogen. / Entscheide, bei welchem Beutel die Wahrscheinlichkeit für Rot größer ist.
+  - ☐ Beutel B
+  - ☐ Bei beiden Beuteln gleich groß
+  - ☑ Beutel A
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 6 rote und 7 blaue Kugeln. Es kommen 2 rote Kugeln dazu. Dann wird eine Kugel blind gezogen. / Bestimme die Wahrscheinlichkeit für Rot als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄15**. Typische Fehler: 6⁄13 (sach-schritt-vergessen), 8⁄13 (sach-schritt-vergessen), 2⁄5 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wahrscheinlichkeit = Anzahl der günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Helm liegen 35 Lose mit den Zahlen von 1 bis 35. Ein Los wird blind gezogen. Bestimme P(Zahl kleiner als 32) in Prozent. Runde auf ganze Prozent. Lösung: **89 %**. Typische Fehler: 31 (relativ-absolut-verwechselt), 11 (sach-frage-verfehlt), 775 (guenstig-durch-unguenstig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 8 blaue Kugeln. Eine rote Kugel wird gezogen und nicht zurückgelegt. Dann wird noch eine Kugel gezogen. / Bestimme die Wahrscheinlichkeit für Blau bei der zweiten Kugel als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄11**. Typische Fehler: 2⁄3 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 9 rote Kugeln und einige blaue Kugeln. Die Wahrscheinlichkeit für Rot ist 60 %. / Bestimme die Anzahl der blauen Kugeln. Lösung: **6**. Typische Fehler: 15 (sach-schritt-vergessen), 5,4 (grundwert-prozentwert-vertauscht), 40 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 11 blaue Kugeln. Die Wahrscheinlichkeit für Rot soll 1⁄2 werden. / Bestimme die Anzahl der roten Kugeln, die noch in den Beutel kommen müssen. Lösung: **7**. Typische Fehler: 11 (sach-schritt-vergessen), 7,5 (sach-falsche-rechnung), 15 (sach-falsche-rechnung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vier Lostrommeln stehen bereit. Ordne nach der Wahrscheinlichkeit für einen Gewinn. Beginne mit der kleinsten Wahrscheinlichkeit. _(Ordnen; die Karten liegen so da: 5 Gewinne bei 12 Losen, 9 Gewinne bei 25 Losen, 1 Gewinne bei 4 Losen, 2 Gewinne bei 5 Losen)_ Lösung: **1 Gewinne bei 4 Losen, 9 Gewinne bei 25 Losen, 2 Gewinne bei 5 Losen, 5 Gewinne bei 12 Losen**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen rote und blaue Kugeln. Es sind doppelt so viele blaue wie rote Kugeln. Eine Kugel wird blind gezogen. / Bestimme die Wahrscheinlichkeit für Blau als Bruch. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 1⁄2 (guenstig-durch-unguenstig), 1⁄3 (sach-frage-verfehlt).
+
+## 7.8.2-L2: Ich kann Wahrscheinlichkeitsaussagen deuten und entscheiden, ob ein Laplace-Experiment vorliegt.
+
+Grundlage, die F übt: Entscheiden, ob etwas sicher, möglich oder unmöglich ist, und ob alle Felder eines Glücksrads gleich groß sind
+
+Baut auf: 7.8.2-L1 (Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.), 7.8.1-Z2 (Ich kann Versuchsreihen auswerten und die relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit nutzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sicher: Es tritt immer ein. Unmöglich: Es tritt nie ein. Möglich: Es kann eintreten. *Beispiel:* Beim Würfeln ist eine 7 unmöglich. Eine Zahl kleiner als 7 ist sicher. *Lösungsschritt:* Zähle die günstigen Ergebnisse. Kein günstiges Ergebnis heißt unmöglich. Nur günstige Ergebnisse heißt sicher.
+
+- `01` AFB I · _Argumentieren_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Tom wartet auf eine gerade Zahl. / Kreuze das passende Wort an. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_
+  - ☑ Möglich
+  - ☐ Unmöglich
+  - ☐ Sicher
+- `02` AFB I · _Argumentieren_ · Das Glücksrad hat 10 gleich große Felder. / Es wird einmal gedreht. / Kreuze die Farbe mit der größten Chance an. _(Bild: Glücksrad mit 10 gleich großen Feldern: rot, weiß, rot, weiß, rot, grün, rot, weiß, grün, rot)_
+  - ☑ Rot
+  - ☐ Weiß
+  - ☐ Grün
+- `03` AFB I · _Argumentieren_ · In einer Schale liegen 2 grüne und 5 blaue Kugeln. / Eine Kugel wird blind gezogen. / Mia wartet auf Rot. / Kreuze das passende Wort an. _(Bild: Schale mit 7 Kugeln: grün, grün, blau, blau, blau, blau, blau)_
+  - ☐ Sicher
+  - ☐ Möglich
+  - ☑ Unmöglich
+- `04` AFB I · _Argumentieren_ · Bei einem Glücksrad haben alle Felder die gleiche Chance. / Kreuze es an.
+  - ☐ Rad A _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (150°), orange (90°), blau (120°))_
+  - ☑ Rad B _(Bild: Glücksrad mit 3 gleich großen Feldern: rot, blau, grün)_
+  - ☐ Rad C _(Bild: Glücksrad mit 3 verschieden großen Feldern: orange (30°), rot (240°), weiß (90°))_
+- `05` AFB II · _Argumentieren_ · Eine Münze zeigt dreimal nacheinander Zahl. / Sara sagt: „Jetzt kommt sicher Kopf.“ / Beurteile die Aussage. _(Bild: Münzen: Zahl, Zahl, Zahl)_
+  - ☑ Falsch. / Jeder Wurf fängt neu an.
+  - ☐ Falsch. / Es kommt sicher wieder Zahl.
+  - ☐ Stimmt. / Kopf war lange nicht dran.
+- `06` AFB I · _Argumentieren_ · In einem Beutel liegen 2 blaue, 5 rote und 3 grüne Kugeln. / Eine Kugel wird blind gezogen. / Kreuze die Farbe mit der kleinsten Chance an. _(Bild: Beutel mit 10 Kugeln: blau, blau, rot, rot, rot, rot, rot, grün, grün, grün)_
+  - ☐ Rot
+  - ☑ Blau
+  - ☐ Grün
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sicher: Es tritt immer ein. Unmöglich: Es tritt nie ein. Möglich: Es kann eintreten. *Beispiel:* Beim Würfeln ist eine 7 unmöglich. Eine Zahl kleiner als 7 ist sicher. *Lösungsschritt:* Zähle die günstigen Ergebnisse. Kein günstiges Ergebnis heißt unmöglich. Nur günstige Ergebnisse heißt sicher.
+
+- `01` AFB I · _Argumentieren_ · In einem Helm liegen 10 Lose mit den Zahlen von 1 bis 10. / Ein Los wird blind gezogen. / Jonas wartet auf eine Zahl größer als 10. / Kreuze das passende Wort an.
+  - ☐ Sicher
+  - ☐ Möglich
+  - ☑ Unmöglich
+- `02` AFB I · _Argumentieren_ · Kreuze das Laplace-Experiment an.
+  - ☐ Ein Reißnagel wird geworfen.
+  - ☐ Eine Streichholzschachtel wird geworfen.
+  - ☑ Ein Würfel wird geworfen.
+- `03` AFB II · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. / Es wird einmal gedreht. / Kreuze die Farbe mit der größten Chance an. _(Bild: Glücksrad mit 4 verschieden großen Feldern: blau (60°), grün (135°), blau (60°), rot (105°))_
+  - ☐ Blau
+  - ☐ Rot
+  - ☑ Grün
+- `04` AFB I · _Argumentieren_ · Eine Münze zeigt dreimal nacheinander Kopf. / Mara sagt: „Jetzt kommt sicher Zahl.“ / Beurteile die Aussage. _(Bild: Münzen: Kopf, Kopf, Kopf)_
+  - ☐ Stimmt. / Zahl war lange nicht dran.
+  - ☑ Falsch. / Jeder Wurf fängt neu an.
+  - ☐ Falsch. / Es kommt sicher wieder Kopf.
+- `05` AFB II · _Argumentieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. / Es wird einmal gedreht. / Ordne jedem Ereignis seine Wahrscheinlichkeit zu. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ Lösung: Die 10 → 1⁄12, Zahl größer als 2 → 5⁄6, Primzahl → 5⁄12
+- `06` AFB III · _Argumentieren_ · Sara benutzt ein Glücksrad mit 5 gleich großen Feldern. / Die Wahrscheinlichkeit für Blau ist 1⁄5. / Sara macht 5 Versuche. / Sara sagt: „Es kommt genau einmal Blau.“ / Beurteile die Aussage.
+  - ☐ Falsch. / Blau kommt erst nach 5 Versuchen.
+  - ☑ Falsch. / Blau kann auch öfter oder gar nicht kommen.
+  - ☐ Stimmt. / 5 Versuche geteilt durch 5 sind 1.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Laplace-Experiment sind alle Ergebnisse gleich wahrscheinlich. *Lösungsschritt:* Prüfe bei jedem Gerät: Hat jedes Ergebnis die gleiche Chance?
+
+- `01` AFB I · _Argumentieren_ · Ein Zufallsexperiment ist kein Laplace-Experiment. Kreuze es an.
+  - ☐ Aus 20 gleichen Losen wird ein Los gezogen.
+  - ☐ Ein Würfel wird geworfen.
+  - ☐ Ein Glücksrad mit 5 gleich großen Feldern wird gedreht.
+  - ☑ Ein Glücksrad mit verschieden großen Feldern wird gedreht.
+- `02` AFB II · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Grün 240°, Orange 90°, Blau 30°. / Bestimme die Wahrscheinlichkeit für Grün als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 3 verschieden großen Feldern: grün (240°), orange (90°), blau (30°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 1⁄3 (felder-statt-groesse), 12⁄5 (sach-falsche-rechnung).
+- `03` AFB II · _Argumentieren_ · Sara zieht ein Los. Die Wahrscheinlichkeit für einen Gewinn ist 45 %. Jedes andere Los ist eine Niete. / Bestimme die Wahrscheinlichkeit für eine Niete in Prozent. Lösung: **55 %**. Typische Fehler: 45 (sach-frage-verfehlt), 145 (sach-falsche-rechnung).
+- `04` AFB I · _Argumentieren_ · Ein Würfel zeigt viermal nacheinander die 5. Ben sagt: „Jetzt kommt sicher die 6.“ Beurteile die Aussage.
+  - ☑ Falsch. Die Wahrscheinlichkeit für die 6 bleibt 1⁄6.
+  - ☐ Stimmt. Die 6 war lange nicht mehr an der Reihe.
+  - ☐ Falsch. Jetzt ist die 5 wahrscheinlicher als vorher.
+  - ☐ Stimmt. Die Wahrscheinlichkeit für die 6 ist jetzt größer als 1⁄6.
+- `05` AFB II · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Die Felder haben diese Winkel: Orange 150°, Blau 180°, Weiß 30°. Das Glücksrad wird 720-mal gedreht. / Bestimme, wie oft Orange etwa zu erwarten ist. _(Bild: Glücksrad mit 3 verschieden großen Feldern: orange (150°), blau (180°), weiß (30°))_ Lösung: **300**. Typische Fehler: 240 (felder-statt-groesse), 150 (sach-frage-verfehlt), 420 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Orange 90°, Rot 210°, Grün 60°. / Finn sagt: „Das Glücksrad hat 3 Felder. Also ist die Wahrscheinlichkeit für Orange 1⁄3.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 3 verschieden großen Feldern: orange (90°), rot (210°), grün (60°))_
+  - ☐ Stimmt. Bei einem Glücksrad zählt nur die Anzahl der Felder.
+  - ☐ Stimmt. Jedes der 3 Felder hat die Wahrscheinlichkeit 1⁄3.
+  - ☐ Falsch. Die Wahrscheinlichkeit für Orange ist 3⁄4.
+  - ☑ Falsch. Die Wahrscheinlichkeit für Orange ist 1⁄4.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei verschieden großen Feldern gilt: Wahrscheinlichkeit = Winkel des Feldes geteilt durch 360°.
+
+- `01` AFB I · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Blau 140°, Weiß 100°, Rot 120°. / Bestimme die Wahrscheinlichkeit für Rot in Prozent. / Runde auf ganze Prozent. _(Bild: Glücksrad mit 3 verschieden großen Feldern: blau (140°), weiß (100°), rot (120°))_ Lösung: **33 %**. Typische Fehler: 120 (sach-frage-verfehlt), 67 (sach-frage-verfehlt).
+- `02` AFB II · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Orange 180°, Grün 30°, Blau 150°. / Bestimme P(Grün oder Blau) als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 3 verschieden großen Feldern: orange (180°), grün (30°), blau (150°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 2⁄3 (felder-statt-groesse), 9⁄5 (sach-falsche-rechnung).
+- `03` AFB II · _Argumentieren_ · Ein Glücksrad hat genau ein blaues Feld. Die Wahrscheinlichkeit für Blau soll 35 % sein. / Bestimme den Winkel für das blaue Feld. Lösung: **126 °**. Typische Fehler: 35 (prozentsatz-als-prozentwert), 234 (sach-frage-verfehlt), 10 (grundwert-prozentwert-vertauscht).
+- `04` AFB III · _Argumentieren_ · Ein Glücksrad hat ein rotes Feld mit 90°. Bei 400 Drehungen kommt 163-mal Rot. / Beurteile, ob die Versuchsreihe zum Glücksrad passt.
+  - ☑ Nein. Zu erwarten ist etwa 100-mal Rot.
+  - ☐ Ja. Bei einem Zufallsexperiment ist jede Anzahl normal.
+  - ☐ Ja. Zu erwarten ist etwa 163-mal Rot.
+  - ☐ Nein. Zu erwarten ist etwa 90-mal Rot.
+- `05` AFB II · _Argumentieren_ · Ein Glücksrad hat rote, blaue und grüne Felder. Die Wahrscheinlichkeit für Rot ist 0,2, die Wahrscheinlichkeit für Blau ist 0,45. / Bestimme die Wahrscheinlichkeit für Grün als Dezimalzahl. Lösung: **0,35**. Typische Fehler: 0,65 (sach-schritt-vergessen), 0,8 (sach-schritt-vergessen), 35 (prozent-dezimal-stelle).
+- `06` AFB III · _Argumentieren_ · Ein Reißnagel wird geworfen. Lina sagt: „Es gibt zwei Ergebnisse: Spitze oben und Spitze schräg. Also hat jedes die Wahrscheinlichkeit 1⁄2.“ / Beurteile die Aussage.
+  - ☐ Falsch. Ein Reißnagel hat drei mögliche Ergebnisse.
+  - ☐ Stimmt. Bei zwei Ergebnissen hat jedes die Wahrscheinlichkeit 1⁄2.
+  - ☑ Falsch. Die beiden Ergebnisse sind nicht gleich wahrscheinlich.
+  - ☐ Stimmt. Jedes Zufallsexperiment ist ein Laplace-Experiment.
+
+## 7.8.3-N1: Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.
+
+Grundlage, die F übt: Die günstigen Ergebnisse zu einer Beschreibung wie „gerade Zahl“ ankreuzen und zählen
+
+Baut auf: 7.8.2-L1 (Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.), 7.7.1-P1 (Ich kann Anteile als Bruch, Dezimalzahl und in Prozent angeben und umwandeln.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Günstig sind alle Ergebnisse, die zur Beschreibung passen. *Beispiel:* Gerade Zahl beim Würfeln: Günstig sind 2, 4 und 6. *Lösungsschritt:* Gehe alle möglichen Ergebnisse der Reihe nach durch. Prüfe jedes einzeln.
+
+- `01` AFB I · _Kommunizieren_ · Ein Würfel wird einmal geworfen. / Mara gewinnt bei einer Zahl größer als 3. / Kreuze alle günstigen Ergebnisse an. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☑ 4
+  - ☑ 5
+  - ☑ 6
+  - ☐ 1
+- `02` AFB I · _Kommunizieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Jonas gewinnt bei einer geraden Zahl. / Bestimme die Anzahl der günstigen Ergebnisse. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ Lösung: **4**. Typische Fehler: 5 (liste-verzaehlt), 3 (liste-verzaehlt), 8 (sach-frage-verfehlt).
+- `03` AFB I · _Kommunizieren_ · In einem Beutel liegen 10 Kugeln mit den Zahlen von 1 bis 10. / Eine Kugel wird blind gezogen. / Lena gewinnt bei einer geraden Zahl. / Kreuze alle günstigen Ergebnisse an. _(Bild: Beutel mit 10 Kugeln: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_
+  - ☑ 2
+  - ☑ 4
+  - ☑ 8
+  - ☐ 9
+- `04` AFB I · _Kommunizieren_ · Ein Würfel wird einmal geworfen. / Jonas gewinnt bei einer Zahl kleiner als 5. / Bestimme die Wahrscheinlichkeit für einen Gewinn als Bruch. / Kürze vollständig. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 2⁄1 (guenstig-durch-unguenstig), 1⁄3 (sach-frage-verfehlt), 1⁄6 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · Ein Würfel wird einmal geworfen. / Ordne jeder Beschreibung die günstigen Ergebnisse zu. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: Gerade Zahl → 2, 4, 6, Ungerade Zahl → 1, 3, 5, Zahl größer als 3 → 4, 5, 6
+- `06` AFB I · _Kommunizieren_ · Das Glücksrad hat 6 gleich große Felder mit den Zahlen von 1 bis 6. / Es wird einmal gedreht. / Finn gewinnt bei einer geraden Zahl. / Bestimme die Wahrscheinlichkeit für einen Gewinn als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 6 gleich großen Feldern: 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄1 (guenstig-durch-unguenstig), 1⁄6 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu einem Ereignis gehören alle Ergebnisse, die zur Beschreibung passen. *Beispiel:* Gerade Zahl beim Würfeln: Günstig sind 2, 4 und 6. *Lösungsschritt:* Gehe alle möglichen Ergebnisse der Reihe nach durch. Prüfe jedes einzeln.
+
+- `01` AFB I · _Kommunizieren_ · Das Glücksrad hat 10 gleich große Felder mit den Zahlen von 1 bis 10. / Es wird einmal gedreht. / Das Ereignis heißt „Primzahl“. / Kreuze alle günstigen Ergebnisse an. _(Bild: Glücksrad mit 10 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_
+  - ☑ 5
+  - ☐ 8
+  - ☑ 3
+  - ☑ 7
+- `02` AFB I · _Kommunizieren_ · In einer Lostrommel liegen 20 Lose mit den Zahlen von 1 bis 20. / Ein Los wird blind gezogen. / Das Ereignis heißt „gerade Zahl“. / Bestimme die Anzahl der günstigen Ergebnisse. Lösung: **10**. Typische Fehler: 11 (liste-verzaehlt), 9 (liste-verzaehlt), 20 (sach-frage-verfehlt).
+- `03` AFB II · _Kommunizieren_ · In einem Beutel liegen 12 Kugeln mit den Zahlen von 1 bis 12. / Eine Kugel wird blind gezogen. / Das Ereignis heißt „Vielfaches von 3“. / Bestimme die Wahrscheinlichkeit für das Ereignis als Bruch. / Kürze vollständig. _(Bild: Beutel mit 12 Kugeln: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 1⁄2 (guenstig-durch-unguenstig), 2⁄3 (sach-frage-verfehlt), 1⁄12 (sach-frage-verfehlt).
+- `04` AFB I · _Kommunizieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Ordne jedem Ereignis seine günstigen Ergebnisse zu. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ Lösung: Vielfaches von 3 → 3, 6, Zahl kleiner als 6 → 1, 2, 3, 4, 5, Zahl größer als 4 → 5, 6, 7, 8
+- `05` AFB II · _Kommunizieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. / Es wird einmal gedreht. / Die günstigen Ergebnisse sind 3, 6, 9 und 12. / Kreuze das passende Ereignis an. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_
+  - ☑ Vielfaches von 3
+  - ☐ Gerade Zahl
+  - ☐ Primzahl
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Glücksrad hat 5 gleich große Felder mit den Zahlen von 1 bis 5. / Es wird einmal gedreht. / Elif sagt: „Gerade Zahl und ungerade Zahl sind gleich wahrscheinlich.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_
+  - ☑ Falsch. / Es gibt 3 ungerade und nur 2 gerade Zahlen.
+  - ☐ Stimmt. / Es gibt genau diese 2 Ereignisse.
+  - ☐ Stimmt. / Jede Zahl hat die gleiche Chance.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu einem Ereignis gehören alle Ergebnisse, die zur Beschreibung passen. *Lösungsschritt:* Gehe alle möglichen Ergebnisse der Reihe nach durch. Prüfe jedes einzeln.
+
+- `01` AFB I · _Kommunizieren_ · In einem Helm liegen 40 Lose mit den Zahlen von 1 bis 40. Ein Los wird blind gezogen. / Bestimme P(Vielfaches von 5) in Prozent. Lösung: **20 %**. Typische Fehler: 8 (relativ-absolut-verwechselt), 80 (sach-frage-verfehlt), 25 (guenstig-durch-unguenstig).
+- `02` AFB II · _Kommunizieren_ · Ein Würfel wird einmal geworfen. / Das Ereignis A heißt „Vielfaches von 3“. / Kreuze die Ergebnisse des Gegenereignisses von A an.
+  - ☐ 3, 6
+  - ☐ 1, 2, 3, 4, 5
+  - ☑ 1, 2, 4, 5
+  - ☐ 2, 4, 5
+- `03` AFB II · _Kommunizieren_ · In einer Schale liegen 6 grüne, 3 blaue und 11 weiße Kugeln. Eine Kugel wird blind gezogen. / Bestimme P(nicht Grün) als Bruch. / Kürze vollständig. _(Bild: Schale mit 20 Kugeln: grün, grün, grün, weiß, blau, weiß, weiß, grün, grün, grün, weiß, weiß, weiß, weiß, blau, weiß, weiß, weiß, blau, weiß)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄10**. Typische Fehler: 3⁄10 (sach-frage-verfehlt), 7⁄3 (guenstig-durch-unguenstig), 2⁄3 (farben-statt-kugeln).
+- `04` AFB I · _Kommunizieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. Es wird einmal gedreht. / Bestimme P(höchstens 9) als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄4**. Typische Fehler: 2⁄3 (liste-verzaehlt), 1⁄4 (sach-frage-verfehlt), 1⁄12 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** In einer Lostrommel liegen 30 Lose mit den Zahlen von 1 bis 30. Ein Los wird blind gezogen. / Das Ereignis A heißt „Vielfaches von 5“. / Im Heft: Schreibe alle günstigen Ergebnisse von A auf. / Bestimme die Wahrscheinlichkeit für das Gegenereignis von A als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 1⁄5 (sach-frage-verfehlt), 4⁄1 (guenstig-durch-unguenstig), 23⁄30 (liste-verzaehlt).
+- `06` AFB III · _Kommunizieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. Es wird einmal gedreht. / Bestimme P(gerade Zahl oder Vielfaches von 3) als Bruch. / Kürze vollständig. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 5⁄6 (sach-falsche-rechnung), 1⁄6 (sach-frage-verfehlt), 1⁄3 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In die Mengenklammern gehören genau die günstigen Ergebnisse.
+
+- `01` AFB I · _Kommunizieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. Es wird einmal gedreht. / Das Ereignis A heißt „gerade Zahl“. / Kreuze die Menge für A an. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_
+  - ☐ {1; 2; 4; 6; 8; 10; 12}
+  - ☐ {1; 3; 5; 7; 9; 11}
+  - ☐ {2; 4; 6; 8; 10}
+  - ☐ {4; 6; 8; 10; 12}
+  - ☑ {2; 4; 6; 8; 10; 12}
+- `02` AFB II · _Kommunizieren_ · In einem Helm liegen 30 Lose mit den Zahlen von 1 bis 30. Ein Los wird blind gezogen. / Das Ereignis A ist {4; 8; 12; 16; 20; 24; 28}. / Bestimme P(A) in Prozent. / Runde auf ganze Prozent. Lösung: **23 %**. Typische Fehler: 7 (relativ-absolut-verwechselt), 77 (sach-frage-verfehlt), 30 (guenstig-durch-unguenstig).
+- `03` AFB II · _Kommunizieren_ · Das Glücksrad hat 10 gleich große Felder mit den Zahlen von 1 bis 10. Es wird einmal gedreht. / Das Ereignis A heißt „Vielfaches von 3“. / Kreuze die Menge für das Gegenereignis von A an. _(Bild: Glücksrad mit 10 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_
+  - ☐ {2; 4; 5; 7; 8; 10}
+  - ☐ {1; 2; 4; 5; 7; 8}
+  - ☐ {3; 6; 9}
+  - ☑ {1; 2; 4; 5; 7; 8; 10}
+  - ☐ {1; 2; 3; 4; 5; 7; 8; 10}
+- `04` AFB III · _Kommunizieren_ · **[Heftaufgabe]** In einem Helm liegen 20 Lose mit den Zahlen von 1 bis 20. Ein Los wird blind gezogen. / Im Heft: Schreibe beide Ereignisse als Menge auf. / Bestimme P(Vielfaches von 3 oder Vielfaches von 4) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 11⁄20 (sach-falsche-rechnung), 1⁄20 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen von 1 bis 12. Es wird einmal gedreht. / Das Ereignis A ist {1; 3; 5; 7; 9; 11}. / Kreuze die passende Beschreibung für A an. _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_
+  - ☐ Vielfaches von 3
+  - ☐ Zahl größer als 10
+  - ☐ Höchstens 11
+  - ☑ Ungerade Zahl
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ein Würfel wird einmal geworfen. A heißt „ungerade Zahl“, B heißt „Zahl kleiner als 3“. Finn sagt: „Für P(A oder B) addiere ich 3⁄6 und 2⁄6 und erhalte 5⁄6.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Es gibt 5 günstige Ergebnisse.
+  - ☑ Falsch. Die 1 gehört zu A und zu B. Richtig ist 2⁄3.
+  - ☐ Falsch. Bei „oder“ wird multipliziert. Richtig ist 1⁄6.
+  - ☐ Stimmt. Bei „oder“ werden die Wahrscheinlichkeiten immer addiert.
+
+## 7.8.3-N2: Ich kann beurteilen, ob ein Spiel fair ist, und eine Regel fair machen.
+
+Grundlage, die F übt: Bei zwei Spielern zählen, wer bei wie vielen Ergebnissen gewinnt
+
+Baut auf: 7.8.3-N1 (Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.), 6.1.4-V2 (Ich kann Brüche mit verschiedenen Nennern vergleichen und ordnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel ist fair, wenn beide gleich viele günstige Ergebnisse haben. *Beispiel:* Würfel: Mia gewinnt bei 1, 2, 3. Tom gewinnt bei 4, 5, 6. Jeder hat 3 Ergebnisse. Das Spiel ist fair. *Lösungsschritt:* Zähle für jeden Spieler die günstigen Ergebnisse. Vergleiche die Anzahlen.
+
+- `01` AFB I · _Argumentieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Elif gewinnt bei einer Zahl kleiner als 7. / Ali gewinnt bei einer Zahl größer als 6. / Bestimme die Anzahl der günstigen Ergebnisse für Ali. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ Lösung: **2**. Typische Fehler: 6 (sach-frage-verfehlt), 3 (liste-verzaehlt), 1 (liste-verzaehlt).
+- `02` AFB I · _Argumentieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Paul gewinnt bei 1, 2 und 3. / Emre gewinnt bei 4, 5, 6, 7 und 8. / Beurteile das Spiel. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_
+  - ☐ Fair. / Beide haben die gleiche Chance.
+  - ☑ Nicht fair. / Emre ist im Vorteil.
+  - ☐ Nicht fair. / Paul ist im Vorteil.
+- `03` AFB I · _Argumentieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Noah gewinnt bei 1 und 2. / Ben gewinnt bei 3, 4, 5, 6, 7 und 8. / Ergänze. / Günstige Ergebnisse für Noah: ▢ / Günstige Ergebnisse für Ben: ▢ _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ Lösung: a = **2**, b = **6**
+- `04` AFB I · _Argumentieren_ · In einer Schale liegen 3 rote und 3 blaue Kugeln. / Eine Kugel wird blind gezogen. / Ali gewinnt bei Rot. / Finn gewinnt bei Blau. / Beurteile das Spiel. _(Bild: Schale mit 6 Kugeln: rot, rot, rot, blau, blau, blau)_
+  - ☑ Fair. / Beide haben die gleiche Chance.
+  - ☐ Nicht fair. / Finn ist im Vorteil.
+  - ☐ Nicht fair. / Ali ist im Vorteil.
+- `05` AFB II · _Argumentieren_ · Ein Würfel wird einmal geworfen. / Paul gewinnt bei einer Zahl kleiner als 5. / Elif gewinnt bei einer Zahl größer als 4. / Kreuze das Kind mit der größeren Chance an. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☐ Elif
+  - ☑ Paul
+- `06` AFB I · _Argumentieren_ · In einer Kiste liegen 3 weiße und 5 blaue Kugeln. / Eine Kugel wird blind gezogen. / Mara gewinnt bei Weiß. / Elif gewinnt bei Blau. / Beurteile das Spiel. _(Bild: Kiste mit 8 Kugeln: weiß, weiß, weiß, blau, blau, blau, blau, blau)_
+  - ☐ Fair. / Beide haben die gleiche Chance.
+  - ☑ Nicht fair. / Elif ist im Vorteil.
+  - ☐ Nicht fair. / Mara ist im Vorteil.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel ist fair, wenn beide gleich viele günstige Ergebnisse haben. *Beispiel:* Würfel: Mia gewinnt bei 1, 2, 3. Tom gewinnt bei 4, 5, 6. Jeder hat 3 Ergebnisse. Das Spiel ist fair. *Lösungsschritt:* Zähle für jeden Spieler die günstigen Ergebnisse. Vergleiche die Anzahlen.
+
+- `01` AFB I · _Argumentieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Ali gewinnt bei einem Vielfachen von 3. / Tom gewinnt bei allen anderen Zahlen. / Beurteile das Spiel. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_
+  - ☐ Nicht fair. / Ali ist im Vorteil.
+  - ☐ Fair. / Beide haben die gleiche Chance.
+  - ☑ Nicht fair. / Tom ist im Vorteil.
+- `02` AFB I · _Argumentieren_ · In einem Beutel liegen 10 Kugeln mit den Zahlen von 1 bis 10. / Eine Kugel wird blind gezogen. / Tom gewinnt bei einer Zahl größer als 6. / Mara gewinnt bei allen anderen Zahlen. / Bestimme die Wahrscheinlichkeit für einen Sieg von Tom als Bruch. / Kürze vollständig. _(Bild: Beutel mit 10 Kugeln: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄5**. Typische Fehler: 3⁄5 (sach-frage-verfehlt), 2⁄3 (guenstig-durch-unguenstig), 1⁄2 (farben-statt-kugeln).
+- `03` AFB II · _Argumentieren_ · Ein Würfel wird einmal geworfen. / Lena gewinnt bei 1 und 2. / Sara gewinnt bei einer 6. / Bei 3, 4 und 5 gewinnt niemand. / Beurteile das Spiel. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☑ Nicht fair. / Lena ist im Vorteil.
+  - ☐ Fair. / Beide haben die gleiche Chance.
+  - ☐ Nicht fair. / Sara ist im Vorteil.
+- `04` AFB I · _Argumentieren_ · In einem Helm liegen 20 Lose mit den Zahlen von 1 bis 20. / Ein Los wird blind gezogen. / Ben gewinnt bei einer Zahl größer als 9. / Ole gewinnt bei allen anderen Zahlen. / Bestimme die Anzahl der günstigen Ergebnisse für Ole. Lösung: **9**. Typische Fehler: 11 (sach-frage-verfehlt), 10 (liste-verzaehlt), 8 (liste-verzaehlt).
+- `05` AFB II · _Argumentieren_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen von 1 bis 8. / Es wird einmal gedreht. / Finn sucht sich Zahlen aus. / Ali gewinnt bei allen anderen Zahlen. / Das Spiel soll fair sein. / Kreuze die passende Regel für Finn an. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_
+  - ☑ Finn gewinnt bei 1, 2, 3 und 4.
+  - ☐ Finn gewinnt bei 1, 2 und 3.
+  - ☐ Finn gewinnt bei 1, 2, 3, 4 und 5.
+- `06` AFB III · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. / Es wird einmal gedreht. / Finn gewinnt bei Blau. / Paul gewinnt bei Rot. / Finn sagt: „Ich bin im Vorteil.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 3 verschieden großen Feldern: blau (45°), rot (270°), blau (45°))_
+  - ☑ Falsch. / Rot ist größer. / Paul ist im Vorteil.
+  - ☐ Falsch. / Das Spiel ist fair.
+  - ☐ Stimmt. / Blau hat mehr Felder.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel ist fair, wenn beide gleich viele günstige Ergebnisse haben. *Lösungsschritt:* Zähle für jeden Spieler die günstigen Ergebnisse. Vergleiche die Anzahlen.
+
+- `01` AFB I · _Argumentieren_ · In einer Lostrommel liegen 20 Lose mit den Zahlen von 1 bis 20. Ein Los wird blind gezogen. Tom gewinnt bei einer Zahl kleiner als 10. Finn gewinnt bei einer Zahl von mindestens 17. Entscheide, ob das Spiel fair ist.
+  - ☐ Nicht fair. Finn ist im Vorteil.
+  - ☐ Fair. Beide haben die gleiche Chance.
+  - ☑ Nicht fair. Tom ist im Vorteil.
+- `02` AFB II · _Argumentieren_ · In einer Lostrommel liegen 40 Lose mit den Zahlen von 1 bis 40. Ein Los wird blind gezogen. Elif gewinnt bei einem Teiler von 12. Jonas gewinnt bei einer Zahl von mindestens 27. / Bestimme die Wahrscheinlichkeit für einen Sieg von Elif in Prozent. Lösung: **15 %**. Typische Fehler: 6 (relativ-absolut-verwechselt), 35 (sach-frage-verfehlt), 50 (farben-statt-kugeln).
+- `03` AFB II · _Argumentieren_ · **[Heftaufgabe]** In einer Lostrommel liegen 24 Lose mit den Zahlen von 1 bis 24. Ein Los wird blind gezogen. Noah gewinnt bei einer Zahl größer als 10. Tom gewinnt bei einem Teiler von 10. Im Heft: Schreibe für beide die günstigen Ergebnisse auf. Entscheide, ob das Spiel fair ist.
+  - ☐ Nicht fair. Tom ist im Vorteil.
+  - ☑ Nicht fair. Noah ist im Vorteil.
+  - ☐ Fair. Beide haben die gleiche Chance.
+- `04` AFB I · _Argumentieren_ · Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Blau 120°, Rot 180°, Weiß 60°. Jonas gewinnt bei Rot, Sara gewinnt bei Blau oder Weiß. / Entscheide, ob das Spiel fair ist. _(Bild: Glücksrad mit 3 verschieden großen Feldern: blau (120°), rot (180°), weiß (60°))_
+  - ☑ Fair. Beide haben die gleiche Chance.
+  - ☐ Nicht fair. Sara ist im Vorteil.
+  - ☐ Nicht fair. Jonas ist im Vorteil.
+- `05` AFB II · _Argumentieren_ · In einem Beutel liegen 4 rote und 11 blaue Kugeln. Eine Kugel wird blind gezogen. Emre gewinnt bei Rot, Tom gewinnt bei Blau. Das Spiel soll fair werden. / Bestimme die Anzahl der roten Kugeln, die noch in den Beutel kommen müssen. Lösung: **7**. Typische Fehler: 11 (sach-schritt-vergessen), 15 (sach-falsche-rechnung), 7,5 (sach-falsche-rechnung).
+- `06` AFB III · _Argumentieren_ · Zwei Münzen werden geworfen. Mara gewinnt bei zweimal Kopf, Emre gewinnt bei genau einmal Kopf. / Entscheide, ob das Spiel fair ist.
+  - ☑ Nicht fair. Emre gewinnt bei 2 von 4 Ergebnissen, Mara nur bei 1.
+  - ☐ Fair. Beide gewinnen bei 1 von 3 Ergebnissen.
+  - ☐ Nicht fair. Mara gewinnt bei 2 von 4 Ergebnissen.
+  - ☐ Fair. Jede Münze zeigt Kopf oder Zahl.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel ist fair, wenn beide gleich viele günstige Ergebnisse haben.
+
+- `01` AFB I · _Argumentieren_ · In einem Helm liegen 24 Lose mit den Zahlen von 1 bis 24. Ein Los wird blind gezogen. Finn gewinnt bei einem Teiler von 8. Lena gewinnt bei einem Vielfachen von 3. Entscheide, ob das Spiel fair ist.
+  - ☐ Fair. Beide haben die gleiche Chance.
+  - ☑ Nicht fair. Lena ist im Vorteil.
+  - ☐ Nicht fair. Finn ist im Vorteil.
+- `02` AFB II · _Argumentieren_ · Zwei Würfel werden geworfen. Ali gewinnt bei einem Pasch, Lena gewinnt bei der Augensumme 6. / Entscheide, ob das Spiel fair ist.
+  - ☐ Fair. Beide haben die gleiche Chance.
+  - ☐ Nicht fair. Lena ist im Vorteil.
+  - ☑ Nicht fair. Ali ist im Vorteil.
+- `03` AFB II · _Argumentieren_ · **[Heftaufgabe]** Das Glücksrad hat verschieden große Felder. Es wird einmal gedreht. Die Felder haben diese Winkel: Grün 45°, Rot 180°, Blau 135°. Sara gewinnt bei Rot, Mia gewinnt bei Blau oder Grün. / Im Heft: Berechne beide Gewinnwahrscheinlichkeiten. / Entscheide, ob das Spiel fair ist. _(Bild: Glücksrad mit 3 verschieden großen Feldern: grün (45°), rot (180°), blau (135°))_
+  - ☐ Nicht fair. Sara ist im Vorteil.
+  - ☑ Fair. Beide haben die gleiche Chance.
+  - ☐ Nicht fair. Mia ist im Vorteil.
+- `04` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. Ida gewinnt bei einer Augensumme von mindestens 10, Elif gewinnt bei einer Augensumme von höchstens 6. Sonst gewinnt niemand. / Entscheide, ob das Spiel fair ist.
+  - ☐ Nicht fair. Ida ist im Vorteil.
+  - ☐ Fair. Beide haben die gleiche Chance.
+  - ☑ Nicht fair. Elif ist im Vorteil.
+- `05` AFB II · _Argumentieren_ · Zwei Würfel werden geworfen. Tom gewinnt bei einem Pasch, Lena gewinnt bei der Augensumme 7. / Bestimme die Wahrscheinlichkeit für einen Sieg von Tom in Prozent. / Runde auf ganze Prozent. Lösung: **17 %**. Typische Fehler: 6 (relativ-absolut-verwechselt), 50 (farben-statt-kugeln).
+- `06` AFB III · _Argumentieren_ · In einer Lostrommel liegen 20 Lose mit den Zahlen von 1 bis 20. Ein Los wird blind gezogen. / Sara gewinnt bei einem Ereignis, Ben gewinnt bei allen anderen Zahlen. Das Spiel soll fair sein. / Kreuze das passende Ereignis für Sara an.
+  - ☐ Vielfaches von 3
+  - ☐ Teiler von 12
+  - ☐ Zahl kleiner als 9
+  - ☑ Ungerade Zahl
+
+## 7.8.X1-K1: Ich kann Ereignisse als Menge schreiben und bei zwei Würfeln alle 36 Ergebnisse zählen.
+
+Grundlage, die F übt: Für zwei Münzwürfe alle vier Ergebnisse geordnet aufschreiben
+
+Baut auf: 7.8.3-N1 (Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu jeder Augenzahl des ersten Würfels passt jede Augenzahl des zweiten Würfels.
+
+- `01` AFB I · _Probleme lösen_ · Ein Würfel wird zweimal geworfen. Die Reihenfolge der Würfe zählt. / Bestimme die Anzahl der möglichen Ergebnisse. Lösung: **36**. Typische Fehler: 12 (sach-falsche-rechnung), 21 (reihenfolge-ein-ergebnis), 11 (sach-frage-verfehlt).
+- `02` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme die Anzahl der Ergebnisse mit der Augensumme 6. Lösung: **5**. Typische Fehler: 3 (reihenfolge-ein-ergebnis), 31 (sach-frage-verfehlt), 6 (liste-verzaehlt), 4 (liste-verzaehlt).
+- `03` AFB II · _Probleme lösen (+ Kommunizieren)_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Die Tabelle zeigt für jedes Ergebnis die Augensumme. Links steht der rote Würfel, oben der blaue. / Ergänze die Tabelle. 
+
+  | + | 1 | 2 | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|---|---|
+  | 1 | 2 | 3 | **4** | 5 | 6 | 7 |
+  | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  | 3 | 4 | 5 | 6 | 7 | 8 | **9** |
+  | 4 | **5** | 6 | 7 | 8 | **9** | 10 |
+  | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+  | 6 | 7 | 8 | 9 | 10 | 11 | **12** |
+
+- `04` AFB III · _Argumentieren (+ Probleme lösen)_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Zahlenpaar steht zuerst der rote Würfel. Mia sagt: „(6|2) und (2|6) sind dasselbe Ergebnis.“ / Beurteile die Aussage.
+  - ☐ Falsch. Zwei Würfel zeigen nie verschiedene Augenzahlen.
+  - ☐ Stimmt. Die Augensumme ist beide Male 8.
+  - ☐ Stimmt. Es sind beide Male dieselben zwei Augenzahlen.
+  - ☑ Falsch. Bei (6|2) zeigt der rote Würfel die 6, bei (2|6) die 2.
+- `05` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(Augensumme 8) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄36**. Typische Fehler: 1⁄12 (reihenfolge-ein-ergebnis), 1⁄7 (reihenfolge-ein-ergebnis), 31⁄36 (sach-frage-verfehlt), 5⁄12 (sach-falsche-rechnung).
+- `06` AFB III · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme die Anzahl der Ergebnisse mit mindestens einer 1. Lösung: **11**. Typische Fehler: 6 (reihenfolge-ein-ergebnis), 25 (sach-frage-verfehlt), 12 (liste-verzaehlt), 10 (liste-verzaehlt).
+- `07` AFB I · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(Pasch) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 2⁄7 (reihenfolge-ein-ergebnis), 5⁄6 (sach-frage-verfehlt), 1⁄2 (sach-falsche-rechnung).
+- `08` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Zahlenpaar steht zuerst der rote Würfel. / Kreuze die Menge für das Ereignis „Augensumme 4“ an.
+  - ☐ {(1|3); (2|2)}
+  - ☐ {(1|3); (3|1)}
+  - ☐ {(1|4); (2|3); (3|2)}
+  - ☑ {(1|3); (2|2); (3|1)}
+- `09` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Kreuze die wahrscheinlichste dieser Augensummen an.
+  - ☐ 5
+  - ☑ 7
+  - ☐ 2
+  - ☐ 11
+- `10` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Heft: Lege die Tabelle mit allen 36 Ergebnissen an und markiere die günstigen Ergebnisse. / Bestimme die Anzahl der Ergebnisse mit einer Augensumme von höchstens 5. Lösung: **10**. Typische Fehler: 6 (reihenfolge-ein-ergebnis), 26 (sach-frage-verfehlt), 11 (liste-verzaehlt), 9 (liste-verzaehlt).
+- `11` AFB II · _Probleme lösen_ · Eine Münze und ein Würfel werden zusammen geworfen. / Bestimme die Wahrscheinlichkeit für Zahl und eine Primzahl als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 1⁄2 (sach-schritt-vergessen), 3⁄8 (sach-falsche-rechnung).
+- `12` AFB III · _Argumentieren (+ Probleme lösen)_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Jonas sagt: „Es gibt die 11 Augensummen von 2 bis 12. Also hat die Augensumme 7 die Wahrscheinlichkeit 1⁄11.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Jede Augensumme kommt in der Tabelle gleich oft vor.
+  - ☐ Stimmt. Bei 11 Augensummen hat jede die Wahrscheinlichkeit 1⁄11.
+  - ☑ Falsch. Die Augensumme 7 hat die Wahrscheinlichkeit 1⁄6.
+  - ☐ Falsch. Die Augensumme 7 hat die Wahrscheinlichkeit 1⁄12.
+- `13` AFB I · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme die Anzahl der Ergebnisse mit dem Produkt 6 der Augenzahlen. Lösung: **4**. Typische Fehler: 2 (reihenfolge-ein-ergebnis), 32 (sach-frage-verfehlt), 5 (liste-verzaehlt), 3 (liste-verzaehlt).
+- `14` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(beide Augenzahlen gerade) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 1⁄6 (reihenfolge-ein-ergebnis), 2⁄7 (reihenfolge-ein-ergebnis), 3⁄4 (sach-frage-verfehlt).
+- `15` AFB II · _Probleme lösen (+ Kommunizieren)_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Die Tabelle zeigt für jedes Ergebnis das Produkt der Augenzahlen. Links steht der rote Würfel, oben der blaue. / Ergänze die Tabelle. 
+
+  | · | 1 | 2 | 3 | 4 | 5 | 6 |
+  |---|---|---|---|---|---|---|
+  | 1 | 1 | 2 | **3** | 4 | 5 | 6 |
+  | 2 | 2 | 4 | 6 | 8 | 10 | 12 |
+  | 3 | **3** | 6 | 9 | 12 | 15 | 18 |
+  | 4 | 4 | 8 | **12** | 16 | 20 | 24 |
+  | 5 | **5** | **10** | 15 | 20 | 25 | 30 |
+  | 6 | 6 | 12 | 18 | 24 | 30 | 36 |
+
+- `16` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Heft: Lege die Tabelle mit allen 36 Ergebnissen an und markiere die günstigen Ergebnisse. / Bestimme die Anzahl der Ergebnisse mit einer größeren Augenzahl auf dem roten Würfel. Lösung: **15**. Typische Fehler: 21 (sach-frage-verfehlt), 16 (liste-verzaehlt), 14 (liste-verzaehlt).
+- `17` AFB II · _Probleme lösen_ · Zwei Glücksräder werden gedreht. Jedes hat 4 gleich große Felder mit den Zahlen von 1 bis 4. / Bestimme P(Summe 5) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 1⁄2 (sach-falsche-rechnung), 3⁄4 (sach-frage-verfehlt).
+- `18` AFB III · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(Augensumme 7) in Prozent. / Runde auf ganze Prozent. Lösung: **17 %**. Typische Fehler: 6 (relativ-absolut-verwechselt), 83 (sach-frage-verfehlt), 50 (sach-falsche-rechnung).
+- `19` AFB I · _Probleme lösen_ · Eine Münze wird dreimal geworfen. Die Reihenfolge der Würfe zählt. / Bestimme die Wahrscheinlichkeit für dreimal dieselbe Seite als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 1⁄3 (sach-falsche-rechnung), 2⁄3 (sach-falsche-rechnung), 1⁄2 (sach-schritt-vergessen).
+- `20` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(Unterschied der Augenzahlen ist 1) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄18**. Typische Fehler: 5⁄36 (reihenfolge-ein-ergebnis), 5⁄21 (reihenfolge-ein-ergebnis), 13⁄18 (sach-frage-verfehlt), 5⁄6 (sach-falsche-rechnung).
+- `21` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(kein Pasch) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄6**. Typische Fehler: 5⁄12 (reihenfolge-ein-ergebnis), 5⁄7 (reihenfolge-ein-ergebnis), 1⁄6 (sach-frage-verfehlt).
+- `22` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Heft: Lege die Tabelle mit allen 36 Ergebnissen an und markiere die günstigen Ergebnisse. / Bestimme die Anzahl der Ergebnisse mit genau einer 6. Lösung: **10**. Typische Fehler: 5 (reihenfolge-ein-ergebnis), 26 (sach-frage-verfehlt), 11 (liste-verzaehlt), 9 (liste-verzaehlt).
+- `23` AFB II · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Im Zahlenpaar steht zuerst der rote Würfel. / Kreuze die Menge für das Ereignis „Augensumme 3“ an.
+  - ☐ {(2|1)}
+  - ☐ {(1|2)}
+  - ☑ {(1|2); (2|1)}
+  - ☐ {(1|3); (2|2)}
+- `24` AFB III · _Probleme lösen_ · Zwei Würfel werden geworfen, ein roter und ein blauer. / Bestimme P(keine 1) als Bruch. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **25⁄36**. Typische Fehler: 5⁄12 (reihenfolge-ein-ergebnis), 5⁄7 (reihenfolge-ein-ergebnis), 11⁄36 (sach-frage-verfehlt), 5⁄6 (sach-schritt-vergessen), 2⁄3 (sach-falsche-rechnung).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -7832,6 +8454,12 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `prozentpunkte-prozent` | Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr). | Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert. | Du hältst jetzt Prozent und Prozentpunkte auseinander. |
 | `alter-grundwert` | Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis). | Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes. | Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen. |
 | `prozent-dezimal-stelle` | Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %). | Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07. | Du weißt jetzt: 7 % sind 0,07 und nicht 0,7. |
+| `spielerfehlschluss` | Glaubt, dass nach vielen Nicht-Treffern ein Treffer wahrscheinlicher wird (nach fünfmal keine 6 komme jetzt bestimmt eine 6). | Der Würfel merkt sich frühere Würfe nicht. Die Wahrscheinlichkeit ist bei jedem Wurf wieder gleich. | Du weißt jetzt: Der Würfel merkt sich nichts. Jeder Wurf fängt neu an. |
+| `reihenfolge-ein-ergebnis` | Zählt bei zwei Würfeln oder zwei Münzen (1|6) und (6|1) als ein Ergebnis. | Stell dir einen roten und einen blauen Würfel vor: Rot 1 und Blau 6 ist ein anderes Ergebnis als Rot 6 und Blau 1. | Du zählst jetzt (1|6) und (6|1) als zwei verschiedene Ergebnisse. |
+| `haeufigkeit-gleich-wahrscheinlichkeit` | Setzt die relative Häufigkeit einer Versuchsreihe mit der Wahrscheinlichkeit gleich (7 von 10 Würfen Kopf, also 70 %). | Die relative Häufigkeit ist nur ein Schätzwert. Er wird erst bei sehr vielen Versuchen verlässlich. | Du weißt jetzt: Eine Versuchsreihe liefert nur einen Schätzwert für die Wahrscheinlichkeit. |
+| `guenstig-durch-unguenstig` | Teilt die günstigen durch die ungünstigen statt durch alle möglichen Ergebnisse (2 von 6 als 2⁄4). | In den Nenner gehören alle möglichen Ergebnisse, auch die günstigen. | Du teilst jetzt die günstigen Ergebnisse durch alle möglichen Ergebnisse. |
+| `farben-statt-kugeln` | Zählt die Farben statt der Kugeln (bei 3 Farben habe jede die Wahrscheinlichkeit 1⁄3). | Jede Kugel ist ein mögliches Ergebnis. Zähle alle Kugeln und die Kugeln der gesuchten Farbe. | Du zählst jetzt die Kugeln und nicht die Farben. |
+| `felder-statt-groesse` | Zählt am Glücksrad die Felder, obwohl sie verschieden groß sind. | Ein großes Feld wird öfter getroffen als ein kleines. Vergleiche die Winkel der Felder mit 360°. | Du achtest jetzt am Glücksrad auf die Größe der Felder. |
 | `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
 | `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
 | `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
@@ -7848,6 +8476,3 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 7.8.1-L1 Ich kann Zufallsgeräte und Zufallsexperimente benennen. Baut auf: nur Grundschulstoff
-- 7.8.2-L1 Ich kann die Wahrscheinlichkeit eines Laplace-Experimentes berechnen. Baut auf: nur Grundschulstoff
-- 7.8.3-L1 Ich kann zwischen Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeiten berechnen. Baut auf: nur Grundschulstoff

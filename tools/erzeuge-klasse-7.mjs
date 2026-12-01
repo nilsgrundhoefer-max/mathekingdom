@@ -54,6 +54,10 @@ import { prozentwert7 } from './aufgaben/7-7-4-prozentwert.mjs';
 import { grundwert7 } from './aufgaben/7-7-5-grundwert.mjs';
 import { diagramme7 } from './aufgaben/7-7-6-diagramme.mjs';
 import { rabatt7 } from './aufgaben/7-7-x2-rabatt.mjs';
+import { zufallsexperimente7 } from './aufgaben/7-8-1-zufallsexperimente.mjs';
+import { wahrscheinlichkeiten7 } from './aufgaben/7-8-2-wahrscheinlichkeiten.mjs';
+import { ereignisse7 } from './aufgaben/7-8-3-ereignisse.mjs';
+import { zweiWuerfel7 } from './aufgaben/7-8-x1-zwei-wuerfel.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0043)
@@ -112,6 +116,11 @@ const ERZEUGER = [
   [77577577, grundwert7],
   [77677677, diagramme7],
   [77977277, rabatt7],
+  // Kapitel 8 (ADR 0066)
+  [78178178, zufallsexperimente7],
+  [78278278, wahrscheinlichkeiten7],
+  [78378378, ereignisse7],
+  [78978978, zweiWuerfel7],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).

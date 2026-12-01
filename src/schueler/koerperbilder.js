@@ -15,6 +15,7 @@
 //      masse?: [{ von: [x, y, z], bis: [x, y, z], t, seite?: 'oben' | 'unten' | 'links' | 'rechts' | 'schraeg' | 'schraeg-links' }] }
 // b: { art: 'netz', flaechen: [{ ecken: [[x, y]], n?, farbe? }], kreise?: [{ m, r, n? }], sektoren?: [{ m, r, von, bis, n? }], titel? }  (Einheit Kästchen)
 // b: { art: 'risse', risse: [{ n, b, h, zellen: [[x, y]], zahlen?: [[x, y, z]] }] }  (Kästchen, x nach rechts, y nach oben)
+import { gluecksradSvg } from './zufallsbilder.js';
 import { h, s } from './dom.js';
 import { gitterSvg } from './geobilder.js';
 
@@ -366,5 +367,7 @@ export function kartenBild(b) {
   if (b.art === 'koerper') { const svg = koerperSvg(b); svg.classList.add('klein'); return svg; }
   // Klasse 6, Kapitel 7 (ADR 0050): Schaubilder als Bildkarten.
   if (b.art === 'gitter') { const svg = gitterSvg(b); svg.classList.add('klein'); return svg; }
+  // Klasse 7, Kapitel 8 (ADR 0066): Glücksräder als Bildkarten.
+  if (b.art === 'gluecksrad') return gluecksradSvg(b, { klein: true });
   return null;
 }

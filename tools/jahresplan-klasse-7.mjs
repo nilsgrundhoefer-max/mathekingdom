@@ -203,9 +203,21 @@ const roh = [
     ex('Rabatt, Skonto und Mehrwertsteuer', { A1: 'Ich kann mit Rabatt, Skonto und Mehrwertsteuer rechnen.' }),
   ]],
   ['Wahrscheinlichkeit', [
-    uk(1, 'Zufallsexperimente', ['Ich kann Zufallsgeräte und Zufallsexperimente benennen.']),
-    uk(2, 'Wahrscheinlichkeiten', ['Ich kann die Wahrscheinlichkeit eines Laplace-Experimentes berechnen.']),
-    uk(3, 'Ereignisse', ['Ich kann zwischen Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeiten berechnen.']),
+    // Kapitel 8 (ADR 0066): je Meilenstein zwei Lernziele, abgestimmt in der Fragerunde am 01.12.2026. Alles ist Pflicht für alle Stufen.
+    // Der Abstecher „Zwei Würfel“ ist ein Purpur-Abstecher nur für E (Mengenschreibweise, 36 Ergebnisse). Die Kürzel meiden F, G, M und E.
+    uk(1, 'Zufallsexperimente', {
+      Z1: 'Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.',
+      Z2: 'Ich kann Versuchsreihen auswerten und die relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit nutzen.',
+    }),
+    uk(2, 'Wahrscheinlichkeiten', {
+      L1: 'Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.',
+      L2: 'Ich kann Wahrscheinlichkeitsaussagen deuten und entscheiden, ob ein Laplace-Experiment vorliegt.',
+    }),
+    uk(3, 'Ereignisse', {
+      N1: 'Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.',
+      N2: 'Ich kann beurteilen, ob ein Spiel fair ist, und eine Regel fair machen.',
+    }),
+    ex('Zwei Würfel', { K1: 'Ich kann Ereignisse als Menge schreiben und bei zwei Würfeln alle 36 Ergebnisse zählen.' }, 'E'),
   ]],
 ];
 
@@ -364,6 +376,19 @@ const merkzettel = {
   },
   '7.7.X2': {
     heft: 'Schreibe den alten Preis, den Prozentsatz und den neuen Preis untereinander.',
+  },
+  // Kapitel 8 Wahrscheinlichkeit (ADR 0066).
+  '7.8.1': {
+    heft: 'Schreibe alle möglichen Ergebnisse geordnet auf. Zähle erst danach.',
+  },
+  '7.8.2': {
+    heft: 'Schreibe erst die Anzahl der günstigen und die Anzahl aller möglichen Ergebnisse auf. Schreibe dann den Bruch.',
+  },
+  '7.8.3': {
+    heft: 'Schreibe zu jedem Ereignis alle günstigen Ergebnisse auf.',
+  },
+  '7.8.X1': {
+    heft: 'Lege für zwei Würfel eine Tabelle mit 6 Zeilen und 6 Spalten an. Jedes Feld ist ein Ergebnis.',
   },
 };
 
@@ -802,6 +827,52 @@ Object.assign(wortspeicher, {
   ],
 });
 
+// Kapitel 8 (ADR 0066). Stufen laut Fragerunde: „Ergebnis“ und „Zufallsexperiment“ ab F, „Ereignis“ und „Laplace-Experiment“ ab G,
+// „Gegenereignis“ und die Schreibweise P(…) ab M, Mengenklammern nur auf E. „Ergebnis“ heißt in diesem Kapitel nur der Ausgang eines Zufallsexperiments.
+Object.assign(wortspeicher, {
+  '7.8.1': [
+    w('Zufallsexperiment', 'F', 'Ein Versuch, bei dem du vorher nicht weißt, was herauskommt. Beispiel: Würfeln.'),
+    w('Ergebnis', 'F', 'Das, was bei einem Zufallsexperiment herauskommt. Beim Würfeln gibt es die Ergebnisse 1, 2, 3, 4, 5 und 6.'),
+    w('Zufallsgerät', 'F', 'Ein Gerät für ein Zufallsexperiment: Würfel, Münze, Glücksrad oder Beutel mit Kugeln.'),
+    w('Glücksrad', 'F', 'Ein Rad mit Feldern. Du drehst es. Der Zeiger zeigt am Ende auf ein Feld.'),
+    w('Versuchsreihe', 'F', 'Dasselbe Zufallsexperiment wird viele Male wiederholt, und die Ergebnisse werden gezählt.'),
+    w('Anteil', 'F', 'Ein Teil vom Ganzen, geschrieben als Bruch, als Dezimalzahl oder in Prozent.'),
+    w('absolute Häufigkeit', 'G', 'Die Anzahl, wie oft ein Ergebnis vorkommt.'),
+    w('relative Häufigkeit', 'G', 'Der Anteil: absolute Häufigkeit geteilt durch die Anzahl aller Versuche.'),
+    w('Schätzwert', 'G', 'Ein Wert, der ungefähr stimmt. Die relative Häufigkeit ist ein Schätzwert für die Wahrscheinlichkeit.'),
+    w('Wahrscheinlichkeit', 'G', 'Eine Zahl von 0 bis 1. Sie sagt, wie groß die Chance für ein Ergebnis ist.'),
+    w('Reihenfolge', 'M', 'Bei zwei Würfen zählt, was zuerst kommt. Erst Kopf, dann Zahl ist ein anderes Ergebnis als erst Zahl, dann Kopf.'),
+    w('verlässlich', 'M', 'Darauf kannst du dich verlassen. Eine lange Versuchsreihe ist verlässlicher als eine kurze.'),
+  ],
+  '7.8.2': [
+    w('Chance', 'F', 'Wie leicht etwas eintritt. Eine große Chance heißt: Es kommt oft vor.'),
+    w('günstig', 'F', 'Ein Ergebnis ist günstig, wenn es zu dem passt, was du suchst.'),
+    w('möglich', 'F', 'Ein Ergebnis ist möglich, wenn es vorkommen kann.'),
+    w('Wahrscheinlichkeit', 'F', 'Eine Zahl von 0 bis 1. Sie sagt, wie groß die Chance ist. Du schreibst sie als Bruch.'),
+    w('sicher', 'F', 'Etwas tritt immer ein. Die Wahrscheinlichkeit ist 1.'),
+    w('unmöglich', 'F', 'Etwas tritt nie ein. Die Wahrscheinlichkeit ist 0.'),
+    w('Laplace-Experiment', 'G', 'Ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind. Beispiel: ein Wurf mit dem Würfel.'),
+    w('gleich wahrscheinlich', 'G', 'Zwei Ergebnisse haben dieselbe Chance.'),
+    w('P', 'M', 'Kurz für Wahrscheinlichkeit. P(6) ist die Wahrscheinlichkeit für eine 6.'),
+  ],
+  '7.8.3': [
+    w('Ergebnis', 'F', 'Das, was bei einem Zufallsexperiment herauskommt. Beim Würfeln gibt es die Ergebnisse 1, 2, 3, 4, 5 und 6.'),
+    w('günstig', 'F', 'Ein Ergebnis ist günstig, wenn es zu dem passt, was du suchst.'),
+    w('fair', 'F', 'Ein Spiel ist fair, wenn alle die gleiche Chance auf den Sieg haben.'),
+    w('Ereignis', 'G', 'Mehrere Ergebnisse zusammen. „Gerade Zahl“ ist beim Würfeln das Ereignis mit den Ergebnissen 2, 4 und 6.'),
+    w('Primzahl', 'G', 'Eine Zahl mit genau zwei Teilern: 1 und sie selbst. Die ersten Primzahlen sind 2, 3, 5 und 7.'),
+    w('Gegenereignis', 'M', 'Alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.'),
+    w('P', 'M', 'Kurz für Wahrscheinlichkeit. P(gerade Zahl) ist die Wahrscheinlichkeit für eine gerade Zahl.'),
+    w('Menge', 'E', 'Die Ergebnisse eines Ereignisses in geschweiften Klammern, zum Beispiel {2; 4; 6}.'),
+  ],
+  '7.8.X1': [
+    w('Augensumme', 'E', 'Die Summe der Augenzahlen von zwei Würfeln.'),
+    w('Pasch', 'E', 'Beide Würfel zeigen dieselbe Augenzahl.'),
+    w('Menge', 'E', 'Die Ergebnisse eines Ereignisses in geschweiften Klammern, zum Beispiel {(1|2); (2|1)}.'),
+    w('Zahlenpaar', 'E', 'Ein Ergebnis bei zwei Würfeln. Im Zahlenpaar steht zuerst der erste Würfel, dann der zweite.'),
+  ],
+});
+
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in Klasse 5 und 6 liegen (ADR 0037).
 const voraussetzungen = {
   // Seit Version 0.71 (ADR 0059) kennen die Kinder negative Zahlen schon aus Klasse 6 Kapitel 9: Die Vorstufe zeigt auf 6.9.1 bis 6.9.3.
@@ -897,6 +968,13 @@ const voraussetzungen = {
   '7.7.6-D1': ['7.7.1-P1', '6.8.5-L2'],
   '7.7.6-D2': ['7.7.6-D1', '6.8.5-L1'],
   '7.7.X2-A1': ['7.7.4-W2', '7.7.5-R1'],
+  '7.8.1-Z1': ['6.8.1-E1'],
+  '7.8.1-Z2': ['7.8.1-Z1', '6.8.4-H1', '6.8.4-H2'],
+  '7.8.2-L1': ['7.8.1-Z1', '6.1.1-B1', '6.1.3-K2'],
+  '7.8.2-L2': ['7.8.2-L1', '7.8.1-Z2'],
+  '7.8.3-N1': ['7.8.2-L1', '7.7.1-P1'],
+  '7.8.3-N2': ['7.8.3-N1', '6.1.4-V2'],
+  '7.8.X1-K1': ['7.8.3-N1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -989,6 +1067,13 @@ const grundlagen = {
   '7.7.6-D1': 'Im Streifendiagramm mit vollen Zentimetern Anteile in Prozent ablesen',
   '7.7.6-D2': 'Im Kreisdiagramm die Hälfte und das Viertel erkennen und in Prozent angeben',
   '7.7.X2-A1': 'Den Rabatt und den neuen Preis bei 10 %, 25 % und 50 % bestimmen',
+  '7.8.1-Z1': 'An Würfel, Münze und Glücksrad alle möglichen Ergebnisse nennen',
+  '7.8.1-Z2': 'In einer Versuchsreihe mit 10, 20, 50 oder 100 Versuchen Anzahl und Anteil eines Ergebnisses bestimmen',
+  '7.8.2-L1': 'Am Bild die günstigen und die möglichen Ergebnisse zählen und als Bruch schreiben',
+  '7.8.2-L2': 'Entscheiden, ob etwas sicher, möglich oder unmöglich ist, und ob alle Felder eines Glücksrads gleich groß sind',
+  '7.8.3-N1': 'Die günstigen Ergebnisse zu einer Beschreibung wie „gerade Zahl“ ankreuzen und zählen',
+  '7.8.3-N2': 'Bei zwei Spielern zählen, wer bei wie vielen Ergebnissen gewinnt',
+  '7.8.X1-K1': 'Für zwei Münzwürfe alle vier Ergebnisse geordnet aufschreiben',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Quelle: Niveauübersicht der Lehrkraft (docs/quellen/aufgabenniveaus-klasse-7.md).
@@ -1086,6 +1171,13 @@ const bp = {
   '7.7.6-D1': '3.2.1 (4), 3.2.5 (3), (4)',
   '7.7.6-D2': '3.2.5 (3), (4), Zeichnen ab M',
   '7.7.X2-A1': '3.2.1 (4), 3.2.5 (8), 2.3 (12) (EXTRA im Buch)',
+  '7.8.1-Z1': '3.2.5 (10), (12), (15)',
+  '7.8.1-Z2': '3.2.5 (15), (16)',
+  '7.8.2-L1': '3.2.5 (13)',
+  '7.8.2-L2': '3.2.5 (9), (13), 2.1 (11)',
+  '7.8.3-N1': '3.2.5 (10), (11), (13), (14) ab M',
+  '7.8.3-N2': '3.2.5 (9), (13), 2.1 (7)',
+  '7.8.X1-K1': '3.2.5 (11), (12) auf E (nicht im Buch)',
 };
 
 // IDs: Kapitel "7.1", Unterkapitel "7.1.3", Abstecher "7.1.X2", Lernziel "7.1.3-A2". Unterkapitel ohne feine Lernziele haben "7.2.1-L1".
