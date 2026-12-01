@@ -895,11 +895,12 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('[data-tab=jetzt].aktiv').count(), 1); // im Unterricht öffnet „Jetzt“
   await foto(seite, 'lehrer-jetzt');
   assert.match(await seite.innerText('.impulse'), /Selbsteinschätzung: Carla Rossi hat sich an den letzten 3 Meilensteinen unterschätzt/);
-  const wartend = await seite.locator('.schlange li').count();
+  // Seit 0.81 steht über Rufen zur selben Aufgabe eine Gruppenzeile; gezählt werden die Karten der Kinder.
+  const wartend = await seite.locator('.schlange li[data-akut]').count();
   await seite.locator('[data-komme]').first().click();
   await seite.waitForSelector('.schlange li.unterwegs');
   await seite.locator('.schlange li.unterwegs [data-erledigt]').click();
-  await seite.waitForFunction((n) => document.querySelectorAll('.schlange li').length === n - 1, wartend);
+  await seite.waitForFunction((n) => document.querySelectorAll('.schlange li[data-akut]').length === n - 1, wartend);
   // Klassenraum: 14 Plätze mit Ampel, mindestens ein blockierter Schüler ohne Hilferuf in der Akut-Zone.
   assert.equal(await seite.locator('.sitzplan .platz[data-schueler]').count(), 14);
   assert.ok(await seite.locator('.sitzplan .platz.blockiert').count() >= 1);
