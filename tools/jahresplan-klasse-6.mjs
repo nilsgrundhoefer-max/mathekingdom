@@ -115,7 +115,7 @@ const roh = [
     uk(1, 'Zuordnungen und ihre Darstellungen', lernziele67[1]),
     uk(2, 'Proportionale Zuordnungen', lernziele67[2]),
     uk(5, 'Schaubilder proportionaler Zuordnungen', lernziele67[5]),
-    uk(6, 'Dreisatz', lernziele67[6], null, { pflicht: 'M' }),
+    uk(6, 'Dreisatz', lernziele67[6]),
     uk(7, 'Antiproportionale Zuordnungen', lernziele67[7], 'E'),
     uk(8, 'Dreisatz bei antiproportionalen Zuordnungen', lernziele67[8], 'E'),
   ]],

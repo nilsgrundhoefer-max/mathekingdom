@@ -435,3 +435,16 @@ test('Kann mehr: wer rät oder schon auf E steht, fehlt', () => {
   assert.deepEqual(A.kannMehr([{ code: stand.code, stand }], pool, index, { standard: 'G' }, JETZT), []);
   assert.deepEqual(A.kannMehr([{ code: stand.code, stand }], pool, index, { standard: 'E' }, JETZT), []);
 });
+
+test('Ausgelassene Meilensteine: „Pflicht ab M“ ohne Bearbeitung bei Zielniveau darunter (0.80)', () => {
+  const pool6 = JSON.parse(readFileSync(new URL('../aufgabenpool/klasse-6.json', import.meta.url), 'utf8'));
+  const kap3 = pool6.kapitel.find((k) => k.id === '6.3'), kap7 = pool6.kapitel.find((k) => k.id === '6.7');
+  const staende = [{ code: '6A-AAAA', stand: L.neuerSpeicherstand('6A-AAAA', '6a', JETZT) }, { code: '6A-BBBB', stand: L.neuerSpeicherstand('6A-BBBB', '6a', JETZT) }];
+  const ziele = { '6A-AAAA': 'G', '6A-BBBB': 'M' };
+  const liste = A.ausgelasseneMeilensteine(staende, kap3, ziele);
+  assert.deepEqual(liste.map((x) => x.id), ['6.3.2', '6.3.3']);
+  assert.deepEqual(liste[0].codes, ['6A-AAAA']);
+  // Der Dreisatz ist seit 0.80 für alle Pflicht.
+  assert.equal(kap7.unterkapitel.find((u) => u.id === '6.7.6').pflicht, undefined);
+  assert.deepEqual(A.ausgelasseneMeilensteine(staende, kap7, ziele), []);
+});

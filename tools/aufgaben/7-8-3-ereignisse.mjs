@@ -36,7 +36,7 @@ export function ereignisse7() {
       : [opt(`Falsch. Es gibt ${ung} ungerade und nur ${ger} gerade Zahlen.`, true), opt('Stimmt. Es gibt genau diese 2 Ereignisse.', false, 'farben-statt-kugeln'), opt('Stimmt. Jede Zahl hat die gleiche Chance.', false, 'farben-statt-kugeln')],
       H(n, 'Zähle für beide Ereignisse die günstigen Ergebnisse.', 'Bei den Zahlen 1 bis 3 gibt es 1 gerade und 2 ungerade Zahlen.', 'Schreibe die geraden und die ungeraden Zahlen getrennt auf.'), { bild: d.bild, nachweis: [LAP(d, { gerade: true }, 'guenstig', { hilf: true }), LAP(d, { ungerade: true }, 'guenstig', { hilf: true }), URTEIL(stimmt)] }); };
   // ---- ab M ----
-  const hGegen = (n) => H(n, 'Zum Gegenereignis gehören alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.', 'Rechne 1 minus die Wahrscheinlichkeit des Ereignisses.');
+  const hGegen = (n) => H(n, 'Zum Gegenereignis gehören alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.', 'Schreibe alle möglichen Ergebnisse auf. Streiche die Ergebnisse des Ereignisses. Was übrig bleibt, gehört zum Gegenereignis. Für die Wahrscheinlichkeit rechnest du 1 minus die Wahrscheinlichkeit des Ereignisses.');
   const pProzent = (n) => () => { const d = geraet(n, 'lose'), r = regel(d, n), [g, m] = chance(d, r), p = (g * 100) / m;
     if (!Number.isInteger(p * 10) || p === 50) return null;
     return Zl(Z(d.saetze.join(' '), `Bestimme P(${wort(r).kurz}) in Prozent.`), p, '%', [[g, 'relativ-absolut-verwechselt'], [100 - p, 'sach-frage-verfehlt'], [(g * 100) / (m - g), 'guenstig-durch-unguenstig']], hG(n), { nachweis: [LAP(d, r, 'prozent')] }); };

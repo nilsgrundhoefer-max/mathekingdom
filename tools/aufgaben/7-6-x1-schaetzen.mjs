@@ -39,11 +39,11 @@ export function schaetzen7() {
       H('F', 'Du zählst einen kleinen Teil und rechnest dann mal.', `1 ${was[0]} hat ${je} ${was[2]}.`, `Rechne ${je} · ${reihen}.`), { bild: wbild({ namen: [`Anzahl ${was[1]}`, `Anzahl ${was[2]}`], paare: [['1', String(je)]] }), nachweis: [DS('prop', ['1', String(je)], String(reihen), String(je * reihen))] }); };
   // G: hochrechnen und runden.
   const puls = (n) => () => { const kn = kind(), y0 = wahl([68, 72, 76, 84]), genau = y0 * 60;
-    return zahl(Z(`In 1 Minute schlägt das Herz von ${kn} ${y0}-mal.`, 'Berechne die Anzahl der Herzschläge in 1 Stunde.', 'Runde das Ergebnis auf Hunderter.'), E(runde(genau, 100)), 'Schläge', [[E(genau), 'ueberschlag-nicht-gerundet'], [E(y0 * 10), 'dreisatz-zwischenwert'], [E(Math.floor(genau / 100) * 100), 'runden-abschneiden']],
+    return zahl(Z(`In 1 Minute schlägt das Herz von ${kn} ${y0}-mal.`, 'Berechne die Anzahl der Herzschläge in 1 Stunde.', 'Runde das Ergebnis auf Hunderter.'), E(runde(genau, 100)), 'Schläge', [[E(genau), 'ergebnis-nicht-gerundet'], [E(y0 * 10), 'dreisatz-zwischenwert'], [E(Math.floor(genau / 100) * 100), 'runden-abschneiden']],
       H(n, 'Eine Stunde hat 60 Minuten.', 'Rechne erst mal 10, dann mal 6.', `Rechne ${y0} · 60 und runde dann auf Hunderter.`), { bild: dbild(['Zeit', 'Anzahl Herzschläge'], [['1 min', `${y0} Schläge`], ['10 min', { luecke: 'a', einheit: 'Schläge' }], ['60 min', { luecke: 'b', einheit: 'Schläge' }]], [['· 10', '· 10'], ['· 6', '· 6']]), nachweis: [`${y0} · 60 = ${genau}`, WERT(String(runde(genau, 100)))] }); };
   // Sinnvoll gerundete Angabe wählen.
   const angabe = (n) => () => { const kn = kind(), [was, genau, stelle] = wahl([['Zuschauer im Stadion', 4318, 100], ['Körner in einer Tüte Reis', 47260, 1000], ['Schritte auf dem Wanderweg', 8742, 100], ['Steine in der Burgmauer', 12480, 1000]]), gut = runde(genau, stelle);
-    return auswahl(Z(`${kn} schätzt mit dem Dreisatz: ${was}.`, `Die Rechnung ergibt ${gz(genau)}.`, 'Kreuze die sinnvolle Angabe an.'), [opt(`ungefähr ${gz(gut)}`, true), opt(`genau ${gz(genau)}`, false, 'ueberschlag-nicht-gerundet'), opt(`ungefähr ${gz(10 ** String(genau).length)}`, false, 'runden-falsche-stelle')],
+    return auswahl(Z(`${kn} schätzt mit dem Dreisatz: ${was}.`, `Die Rechnung ergibt ${gz(genau)}.`, 'Kreuze die sinnvolle Angabe an.'), [opt(`ungefähr ${gz(gut)}`, true), opt(`genau ${gz(genau)}`, false, 'ergebnis-nicht-gerundet'), opt(`ungefähr ${gz(10 ** String(genau).length)}`, false, 'runden-falsche-stelle')],
       H(n, 'Eine Schätzung ist nie ganz genau.', 'Darum gibst du ein gerundetes Ergebnis an.', `Runde ${gz(genau)} auf ${STELLE[stelle]}.`), { nachweis: [FREI(`Geschätzte Werte werden gerundet angegeben: ${genau} ist ungefähr ${gut}`)] }); };
   // Rückwärts: von der Länge auf die Anzahl der Schritte.
   const rueck = (n) => () => { const y0 = wahl([6, 7, 8]), fs = wahl([[10, 5], [10, 3], [5, 4]]), ys = [y0, y0 * fs[0], y0 * fs[0] * fs[1]], xs = [10, 10 * fs[0], 10 * fs[0] * fs[1]], kn = kind();
@@ -69,7 +69,7 @@ export function schaetzen7() {
       H('M', 'Rechne in zwei Schritten hoch: von der Minute auf die Stunde, von der Stunde auf den Tag.', `Rechne ${r1.split(' = ')[0]} und das Ergebnis mal 24. Runde dann stark.`), { nachweis: [r1, r2, FREI('Größenordnung des gerundeten Ergebnisses')] }); };
   // Stichprobe hochrechnen und runden.
   const stichprobe = () => () => { const kn = kind(), c = wahl([946, 1018, 1062, 974]), genau = c * 50;
-    return zahl(Z(`${kn} zählt eine Stichprobe: In 20 g Reis sind ${c} Körner.`, 'Rechne auf 1 kg Reis hoch. Runde das Ergebnis auf Tausender.'), E(runde(genau, 1000)), 'Körner', [[E(genau), 'ueberschlag-nicht-gerundet'], [E(c * 5), 'einheiten-nicht-angeglichen'], [E(Math.floor(genau / 1000) * 1000), 'runden-abschneiden']],
+    return zahl(Z(`${kn} zählt eine Stichprobe: In 20 g Reis sind ${c} Körner.`, 'Rechne auf 1 kg Reis hoch. Runde das Ergebnis auf Tausender.'), E(runde(genau, 1000)), 'Körner', [[E(genau), 'ergebnis-nicht-gerundet'], [E(c * 5), 'einheiten-nicht-angeglichen'], [E(Math.floor(genau / 1000) * 1000), 'runden-abschneiden']],
       H('M', '1 kg sind 1000 g. Das ist das 50-Fache von 20 g.', `Rechne ${c} · 50 und runde auf Tausender.`), { nachweis: [`${c} · 50 = ${genau}`, WERT(String(runde(genau, 1000)))] }); };
   // Einheiten angleichen: Papierstapel.
   const papier = () => () => { const h = wahl([5, 6]), blatt = wahl([[100000, 200], [200000, 400], [1000000, 2000]]), cm = blatt[1] * h;
@@ -78,7 +78,7 @@ export function schaetzen7() {
   // Zwei Schritte: Bücherei.
   const buecherei = () => () => { const b = wahl([5, 6]), je = wahl([32, 38, 42]), r = wahl([20, 25, 30]), genau = b * je * r;
     if (genau % 1000 === 500 || genau % 1000 === 0) return null;
-    return zahl(Z(`In der Bücherei stehen ${r} gleiche Regale. Jedes Regal hat ${b} Böden. Auf einem Boden stehen ungefähr ${je} Bücher.`, 'Schätze die Anzahl der Bücher. Runde das Ergebnis auf Tausender.'), E(runde(genau, 1000)), 'Bücher', [[E(genau), 'ueberschlag-nicht-gerundet'], [E(b * je), 'sach-schritt-vergessen'], [E(je * r), 'sach-schritt-vergessen']],
+    return zahl(Z(`In der Bücherei stehen ${r} gleiche Regale. Jedes Regal hat ${b} Böden. Auf einem Boden stehen ungefähr ${je} Bücher.`, 'Schätze die Anzahl der Bücher. Runde das Ergebnis auf Tausender.'), E(runde(genau, 1000)), 'Bücher', [[E(genau), 'ergebnis-nicht-gerundet'], [E(b * je), 'sach-schritt-vergessen'], [E(je * r), 'sach-schritt-vergessen']],
       H('M', 'Rechne in zwei Schritten: erst die Bücher in einem Regal, dann die Bücher in allen Regalen.', `Rechne ${b} · ${je} und das Ergebnis mal ${r}. Runde dann auf Tausender.`), { nachweis: [`${b} · ${je} = ${b * je}`, `${b * je} · ${r} = ${genau}`, WERT(String(runde(genau, 1000)))] }); };
 
   // E: offene Heftaufgaben. Geprüft wird nur die Größenordnung.
@@ -94,7 +94,7 @@ export function schaetzen7() {
       H('E', 'Prüfe zwei Dinge getrennt: Ist richtig gerechnet, und passt die Annahme zur Wirklichkeit?'), { nachweis: [`${m} : 3 = ${falsch}`, FREI('Ein Schritt ist ungefähr 60 cm bis 75 cm lang')] }); };
   // Zwei verkettete Dreisätze: tropfender Wasserhahn.
   const tropfen = () => () => { const jeMin = wahl([20, 30, 40]), tropfen = jeMin * 60 * 24, ml = tropfen / 20;
-    return zahl(Z(`Ein Wasserhahn tropft gleichmäßig ${jeMin}-mal in 1 Minute. 20 Tropfen sind ungefähr 1 ml Wasser.`, 'Schätze die Wassermenge an 1 Tag in Millilitern. Runde das Ergebnis auf Hunderter.'), E(runde(ml, 100)), 'ml', [[E(ml), 'ueberschlag-nicht-gerundet'], [E(tropfen), 'sach-schritt-vergessen'], [E(runde((jeMin * 60) / 20, 100)), 'sach-schritt-vergessen']],
+    return zahl(Z(`Ein Wasserhahn tropft gleichmäßig ${jeMin}-mal in 1 Minute. 20 Tropfen sind ungefähr 1 ml Wasser.`, 'Schätze die Wassermenge an 1 Tag in Millilitern. Runde das Ergebnis auf Hunderter.'), E(runde(ml, 100)), 'ml', [[E(ml), 'ergebnis-nicht-gerundet'], [E(tropfen), 'sach-schritt-vergessen'], [E(runde((jeMin * 60) / 20, 100)), 'sach-schritt-vergessen']],
       H('E', 'Rechne zuerst die Anzahl der Tropfen an 1 Tag aus (1 Tag hat 24 Stunden mit je 60 Minuten). Rechne die Tropfen dann in Milliliter um.'), { nachweis: [`${jeMin} · 60 = ${jeMin * 60}`, `${jeMin * 60} · 24 = ${tropfen}`, `${tropfen} : 20 = ${ml}`, WERT(String(runde(ml, 100)))] }); };
   // Stichprobe beurteilen.
   const stichprobeUrteil = () => () => { const kn = kind(), autos = wahl([12, 15, 18]), hoch = autos * 60 * 24;

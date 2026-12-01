@@ -4,9 +4,9 @@
  "quelle": "Bildungsplan 2016 Baden-Württemberg, Kapitelfolge nach Schnittpunkt 5 (Klett)",
  "fehlvorstellungen": {
   "begriffe-verwechselt": {
-   "beschreibung": "Verwechselt die Fachbegriffe der Rechenart.",
-   "hinweis": "Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo?",
-   "kind": "Du weißt jetzt, welche Zahl wie heißt."
+   "beschreibung": "Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).",
+   "hinweis": "Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?",
+   "kind": "Du hältst die Fachbegriffe jetzt auseinander."
   },
   "sub-kleiner-von-groesser": {
    "beschreibung": "Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen.",
@@ -69,9 +69,9 @@
    "kind": "Du rundest jetzt zuerst und überschlägst dann."
   },
   "falsch-gerundet": {
-   "beschreibung": "Rundet immer ab, statt nach der Rundungsregel zu runden.",
-   "hinweis": "Prüfe dein Runden: Bei 5, 6, 7, 8 und 9 wird aufgerundet.",
-   "kind": "Du rundest jetzt richtig: Bei 5 bis 9 wird aufgerundet."
+   "beschreibung": "Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden.",
+   "hinweis": "Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet.",
+   "kind": "Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf."
   },
   "probe-falsche-umkehr": {
    "beschreibung": "Wählt für die Probe nicht die Umkehraufgabe.",
@@ -90,7 +90,7 @@
   },
   "gesetz-auf-subtraktion": {
    "beschreibung": "Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion.",
-   "hinweis": "Die beiden Gesetze gelten nur für die Addition. Rechne beide Seiten aus.",
+   "hinweis": "Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus.",
    "kind": "Du weißt jetzt: Beim Minus darfst du nicht tauschen."
   },
   "div-null-vergessen": {
@@ -160,7 +160,7 @@
   },
   "sach-falsche-rechnung": {
    "beschreibung": "Wählt eine Rechnung, die nicht zur Situation passt.",
-   "hinweis": "Lies die Frage noch einmal: Kommt etwas dazu, oder geht etwas weg?",
+   "hinweis": "Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu?",
    "kind": "Du findest jetzt die passende Rechnung zur Geschichte."
   },
   "sach-unnoetige-angabe": {
@@ -409,7 +409,7 @@
    "kind": "Du hältst Vorgänger und Nachfolger jetzt auseinander."
   },
   "strahl-einerschritte": {
-   "beschreibung": "Zählt am Zahlenstrahl jeden Strich als 1, statt die Schrittweite zu bestimmen.",
+   "beschreibung": "Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen.",
    "hinweis": "Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt?",
    "kind": "Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist."
   },
@@ -494,9 +494,9 @@
    "kind": "Du weißt jetzt, welche Zeichen man abziehen darf."
   },
   "roemisch-zeichen-verwechselt": {
-   "beschreibung": "Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X).",
-   "hinweis": "Schau im Merkzettel nach: Welchen Wert hat jedes Zeichen?",
-   "kind": "Du kennst jetzt den Wert jedes römischen Zeichens."
+   "beschreibung": "Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen.",
+   "hinweis": "Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen.",
+   "kind": "Du rechnest jetzt mit dem Wert jedes römischen Zeichens."
   },
   "gerade-begrenzt": {
    "beschreibung": "Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt.",
@@ -530,7 +530,7 @@
   },
   "senkrecht-parallel-verwechselt": {
    "beschreibung": "Verwechselt die Begriffe senkrecht und parallel.",
-   "hinweis": "Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien treffen sich nie.",
+   "hinweis": "Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand.",
    "kind": "Du hältst senkrecht und parallel jetzt auseinander."
   },
   "koord-vertauscht": {
@@ -619,9 +619,9 @@
    "kind": "Du schreibst jetzt zu jeder Größe die passende Einheit."
   },
   "massstab-verkehrt": {
-   "beschreibung": "Rechnet beim Maßstab in die falsche Richtung (teilt auf dem Weg zur Wirklichkeit oder umgekehrt).",
-   "hinweis": "In Wirklichkeit ist alles größer als auf der Karte. Passt dein Ergebnis dazu?",
-   "kind": "Du weißt jetzt: Von der Karte zur Wirklichkeit rechnest du mal."
+   "beschreibung": "Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt).",
+   "hinweis": "Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu?",
+   "kind": "Du rechnest beim Maßstab jetzt in die richtige Richtung."
   },
   "massstab-einheit": {
    "beschreibung": "Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um.",
@@ -650,7 +650,7 @@
   },
   "radius-durchmesser": {
    "beschreibung": "Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte.",
-   "hinweis": "Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht einmal ganz durch den Kreis.",
+   "hinweis": "Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie.",
    "kind": "Du hältst Radius und Durchmesser jetzt auseinander."
   },
   "kreis-mittelpunkt": {
@@ -750,7 +750,7 @@
   },
   "flaecheneinheit-laenge": {
    "beschreibung": "Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang.",
-   "hinweis": "Ein Flächeninhalt hat eine Einheit mit ², zum Beispiel cm². Ein Umfang ist eine Länge, zum Beispiel cm.",
+   "hinweis": "Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm.",
    "kind": "Du schreibst bei Flächen jetzt cm² und bei Längen cm."
   },
   "umrechnungszahl-flaeche": {
@@ -805,7 +805,7 @@
   },
   "bruch-ganzes-teil": {
    "beschreibung": "Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung.",
-   "hinweis": "Was ist gegeben: das Ganze oder ein Teil davon? Das Ganze ist größer als sein Teil.",
+   "hinweis": "Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist.",
    "kind": "Du hältst das Ganze und den Teil jetzt auseinander."
   },
   "dezimal-wie-natuerlich": {
@@ -849,7 +849,7 @@
    "kind": "Du kürzt jetzt so weit wie möglich."
   },
   "bruch-nur-zaehler-verglichen": {
-   "beschreibung": "Vergleicht Brüche nur über die Zähler oder die Zahlen einzeln, ohne auf die Größe der Teile zu achten.",
+   "beschreibung": "Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten.",
    "hinweis": "Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind.",
    "kind": "Du schaust beim Vergleichen jetzt auf Zähler und Nenner."
   },
@@ -1249,9 +1249,9 @@
    "kind": "Du nimmst die drei Kanten beim Volumen jetzt mal."
   },
   "einheiten-nicht-angeglichen": {
-   "beschreibung": "Rechnet mit Kantenlängen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm).",
-   "hinweis": "Schau auf die Einheiten der Kanten. Wandle zuerst alle Längen in dieselbe Einheit um.",
-   "kind": "Du bringst jetzt alle Längen auf dieselbe Einheit, bevor du rechnest."
+   "beschreibung": "Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg).",
+   "hinweis": "Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um.",
+   "kind": "Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest."
   },
   "klebeflaeche-mitgezaehlt": {
    "beschreibung": "Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen.",
@@ -1577,6 +1577,26 @@
    "beschreibung": "Gibt den Wert einer Seite der Gleichung statt der Lösung für x an.",
    "hinweis": "Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe.",
    "kind": "Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite."
+  },
+  "grenzen-mitgezaehlt": {
+   "beschreibung": "Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben.",
+   "hinweis": "Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann.",
+   "kind": "Du zählst jetzt genau ab, welche Zahlen dazugehören."
+  },
+  "angaben-vertauscht": {
+   "beschreibung": "Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück).",
+   "hinweis": "Lies noch einmal: Welche Zahl gehört zu welcher Angabe?",
+   "kind": "Du ordnest jetzt jede Zahl der richtigen Angabe zu."
+  },
+  "vorzahlen-multipliziert": {
+   "beschreibung": "Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x).",
+   "hinweis": "Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x.",
+   "kind": "Du addierst beim Zusammenfassen jetzt die Vorzahlen."
+  },
+  "ergebnis-nicht-gerundet": {
+   "beschreibung": "Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt.",
+   "hinweis": "Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt.",
+   "kind": "Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt."
   }
  },
  "kompetenzen": {
@@ -2019,7 +2039,7 @@
        ],
        "grundlage": "Zahlen bis zur Million in der Stellenwerttafel lesen: erst die Tausender, dann der Rest",
        "merkzettel": {
-        "regel": "Lies große Zahlen in Dreierblöcken von rechts. Jeder Block hat drei Ziffern.",
+        "regel": "Teile große Zahlen von rechts in Dreierblöcke. Lies dann von links Block für Block.",
         "rechnung": [
          "Mio.  Tsd.  Einer",
          " 12   040    000"
@@ -14367,7 +14387,7 @@
    "format": "zeichnen",
    "text": "Die Umfrage „Lieblingsfarben“ wurde in der 5a und der 5b gemacht.\nZeichne die Säulen für beide zusammen.",
    "diagramm": {
-    "titel": "Lieblingsfarben der 5a und 5b",
+    "titel": "Lieblingsfarben an der Schule",
     "einheit": "Kinder",
     "max": 400,
     "schritt": 100,
@@ -22813,8 +22833,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Von 2000 bis 2500 sind es 10 Schritte. Wie groß ist ein Schritt?",
-    "beispiel": "Ein Schritt ist 50 groß. Der dritte Teilstrich nach 2000 ist 2150.",
+    "tipp": "Von 8000 bis 8500 sind es 10 Schritte. Wie groß ist ein Schritt?",
+    "beispiel": "Von 2000 bis 2500 sind es 10 Schritte. Dann ist ein Schritt 50 groß. Der dritte Teilstrich nach 2000 ist 2150.",
     "loesungsschritt": "Ein Schritt ist 50 groß. Zähle von 8500 aus weiter."
    },
    "nachweis": [
@@ -23104,11 +23124,7 @@
    "typischeFehler": [
     {
      "wert": 500,
-     "fehlvorstellung": "begriffe-verwechselt"
-    },
-    {
-     "wert": 9800,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
@@ -24180,11 +24196,11 @@
    "typischeFehler": [
     {
      "wert": 10,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     },
     {
      "wert": 11,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     }
    ],
    "hilfen": {
@@ -24336,11 +24352,11 @@
    "typischeFehler": [
     {
      "wert": 40,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     },
     {
      "wert": 38,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     }
    ],
    "hilfen": {
@@ -26530,7 +26546,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Schau auf den Block der Tausender. Steht dort 300, 030 oder 003?",
+    "tipp": "Schau auf den Block der Tausender. Steht dort 600, 060 oder 006?",
     "beispiel": "2 030 000 heißt zwei Millionen dreißigtausend.",
     "loesungsschritt": "Alle Zahlen beginnen mit 8 Millionen. Lies nur den Block der Tausender."
    },
@@ -29510,7 +29526,7 @@
    "typischeFehler": [
     {
      "wert": 9,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     },
     {
      "wert": 5,
@@ -29518,7 +29534,7 @@
     },
     {
      "wert": 11,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     }
    ],
    "hilfen": {
@@ -29751,7 +29767,7 @@
    "typischeFehler": [
     {
      "wert": 99,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     },
     {
      "wert": 50,
@@ -29759,7 +29775,7 @@
     },
     {
      "wert": 101,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     }
    ],
    "hilfen": {
@@ -30180,8 +30196,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Wörter rund und etwa zeigen: Die Zahl ist gerundet.",
-    "beispiel": "Rund 500 Gäste: Das ist gerundet. 24 Kinder in der Klasse: Das ist gezählt.",
+    "tipp": "Die Wörter rund und etwa zeigen: Die Zahl ist nicht genau. Sie ist gerundet oder geschätzt.",
+    "beispiel": "Rund 500 Gäste: Das ist nicht die genaue Zahl. 24 Kinder in der Klasse: Das ist gezählt.",
     "loesungsschritt": "Suche den Satz ohne rund und ohne etwa."
    }
   },
@@ -33445,7 +33461,7 @@
    "typischeFehler": [
     {
      "wert": 288,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
      "wert": 589,
@@ -33477,11 +33493,11 @@
      "typischeFehler": [
       {
        "wert": 345,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       },
       {
        "wert": 70,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-schritt-vergessen"
       }
      ]
     },
@@ -33490,7 +33506,7 @@
      "typischeFehler": [
       {
        "wert": 355,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       }
      ]
     }
@@ -33608,11 +33624,11 @@
     },
     {
      "wert": 900,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-falsche-rechnung"
     },
     {
      "wert": 240,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -33719,11 +33735,11 @@
      "typischeFehler": [
       {
        "wert": 170,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-schritt-vergessen"
       },
       {
        "wert": 845,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       }
      ]
     },
@@ -33732,7 +33748,7 @@
      "typischeFehler": [
       {
        "wert": 855,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       }
      ]
     }
@@ -33760,7 +33776,7 @@
    "typischeFehler": [
     {
      "wert": 14976,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-falsche-rechnung"
     },
     {
      "wert": 600,
@@ -34894,7 +34910,7 @@
    "typischeFehler": [
     {
      "wert": 127,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "grenzen-mitgezaehlt"
     },
     {
      "wert": 14,
@@ -35424,9 +35440,9 @@
     }
    },
    "hilfen": {
-    "tipp": "Die zweite Zahl ist um 1 größer. Es ändert sich nur wenig.",
+    "tipp": "Die zweite Zahl ist um 1 größer. Zerlege beide Zahlen in die Werte 8, 4, 2 und 1.",
     "beispiel": "Die Zahl 4 ist 0, 1, 0, 0. Die Zahl 5 ist 0, 1, 0, 1.",
-    "loesungsschritt": "5 ist 4 + 1. Für 6 kommt noch die 1 dazu."
+    "loesungsschritt": "5 ist 4 + 1. 6 ist 4 + 2."
    },
    "nachweis": [
     {
@@ -37830,7 +37846,7 @@
    "hilfen": {
     "tipp": "Das größte Zeichen steht links. Die kleinen Zeichen kommen danach.",
     "beispiel": "Die Zahl 11: Die 10 passt. Es fehlt noch 1. Also XI.",
-    "loesungsschritt": "In 11 passt die 10. Es fehlen noch 1."
+    "loesungsschritt": "In 11 passt die 10. Es fehlt noch 1."
    },
    "nachweis": [
     {
@@ -111510,7 +111526,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau in die Tabelle.\nWelche Einheit passt?\nEin Fußballspiel dauert ohne Pause 90 ▢.",
+   "text": "Die Tabelle zeigt die Einheiten.\nWelche Einheit passt?\nEin Fußballspiel dauert ohne Pause 90 ▢.",
    "mehrfach": false,
    "optionen": [
     {
@@ -111575,7 +111591,7 @@
     "kommunizieren"
    ],
    "format": "zuordnen",
-   "text": "Schau in die Tabelle.\nWas passt zusammen?",
+   "text": "Die Tabelle zeigt die Einheiten.\nWas passt zusammen?",
    "paare": [
     {
      "links": "Tür",
@@ -111635,7 +111651,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau in die Tabelle.\nWas ist ungefähr 2 m lang oder hoch?",
+   "text": "Die Tabelle zeigt die Einheiten.\nWas ist ungefähr 2 m lang oder hoch?",
    "mehrfach": false,
    "optionen": [
     {
@@ -111759,7 +111775,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau in die Tabelle.\nWas wiegt ungefähr 1 kg?",
+   "text": "Die Tabelle zeigt die Einheiten.\nWas wiegt ungefähr 1 kg?",
    "mehrfach": false,
    "optionen": [
     {
@@ -111823,7 +111839,7 @@
     "kommunizieren"
    ],
    "format": "zuordnen",
-   "text": "Schau in die Tabelle.\nWas passt zusammen?",
+   "text": "Die Tabelle zeigt die Einheiten.\nWas passt zusammen?",
    "paare": [
     {
      "links": "Auto",
@@ -113090,7 +113106,7 @@
    "typischeFehler": [
     {
      "wert": 64,
-     "fehlvorstellung": "umrechnungsrichtung"
+     "fehlvorstellung": "sach-falsche-rechnung"
     },
     {
      "wert": 12,
@@ -115532,7 +115548,7 @@
    ],
    "hilfen": {
     "tipp": "Runde jeden Preis auf volle Euro.",
-    "loesungsschritt": "3,95 € sind ungefähr 4 €."
+    "loesungsschritt": "2,95 € sind ungefähr 3 €."
    },
    "nachweis": [
     "2,95 € ≈ 3 €",
@@ -120947,7 +120963,7 @@
    "einheit": "cm",
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Nach dem Komma stehen die mm. Bei cm und mm gehören 1 Stellen nach dem Komma.",
+    "tipp": "Nach dem Komma stehen die mm. Bei cm und mm gehört 1 Stelle nach dem Komma.",
     "loesungsschritt": "Fülle fehlende Stellen nach dem Komma mit Nullen auf."
    },
    "nachweis": [
@@ -130121,12 +130137,12 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Lina möchte Kopfhörer für 20 € kaufen.\nLaut Taschengeld-Plan legt Lina jede Woche 2,50 € zurück.\nNach wie vielen Wochen reicht das Geld?",
+   "text": "Lina möchte Kopfhörer für 20 € kaufen.\nLina legt jede Woche 2,50 € zurück.\nNach wie vielen Wochen reicht das Geld?",
    "loesung": 8,
    "typischeFehler": [
     {
      "wert": 80,
-     "fehlvorstellung": "umrechnungszahl"
+     "fehlvorstellung": "stellenwert"
     },
     {
      "wert": 9,
@@ -138050,7 +138066,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     },
     {
      "text": "spitzer Winkel",
@@ -138250,7 +138266,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     }
    ],
    "hilfen": {
@@ -138301,7 +138317,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "ueberstumpf-klein"
     },
     {
      "text": "überstumpfer Winkel",
@@ -138353,7 +138369,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "ueberstumpf-klein"
     },
     {
      "text": "überstumpfer Winkel",
@@ -138367,7 +138383,7 @@
     {
      "text": "Vollwinkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "ueberstumpf-klein"
     }
    ],
    "hilfen": {
@@ -138616,7 +138632,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     },
     {
      "text": "stumpfer Winkel",
@@ -138750,7 +138766,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     },
     {
      "text": "rechter Winkel",
@@ -138844,7 +138860,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     },
     {
      "text": "überstumpfer Winkel",
@@ -138888,7 +138904,7 @@
     {
      "text": "gestreckter Winkel",
      "richtig": false,
-     "fehlvorstellung": "gestreckt-kein-winkel"
+     "fehlvorstellung": "winkelart-grenze"
     },
     {
      "text": "spitzer Winkel",

@@ -60,7 +60,7 @@ export function klammern() {
     () => { const a = zz(2, 6), s = zz(2, 9), b = zz(2, 9), d = a * (s + b), k = kind(), g = GL(kl(a, b), d), nach = GL(`${a}x + ${b}`, d);
       return auswahl(Z(`${k} rechnet: ${g}`, `${Er(k)} schreibt: ${nach}`, 'Beurteile die Umformung.'), [opt(`Stimmt nicht. Richtig ist ${GL(`${a}x + ${a * b}`, d)}.`, true), opt('Stimmt.', false, 'verteilung-halb'), opt(`Stimmt nicht. Richtig ist ${GL(`x + ${a * b}`, d)}.`, false, 'verteilung-halb')], hG, { nachweis: [UMF(g, nach)] }); },
   ]);
-  const hM = H('M', 'Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.', null, 'Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus.');
+  const hM = H('M', 'Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.', null, 'Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus.');
   S(K1, 'M', [
     () => { const a = zz(2, 6), b = zz(1, 9), s = zz(-6, 9), d = -a * (s - b), g = GL(`−${kl(a, -b)}`, zt2(d));
       if (s === b || s === 0) return null;
@@ -142,7 +142,7 @@ export function klammern() {
       const g = GL(`${kl(a, b)} + ${xs(c)}`, d), nach = GL(lin(a + c, b), d);
       return auswahl(Z(`${k} rechnet: ${g}`, `${Er(k)} schreibt: ${nach}`, 'Beurteile die Umformung.'), [opt(`Stimmt nicht. Richtig ist ${GL(lin(a + c, a * b), d)}.`, true), opt('Stimmt.', false, 'verteilung-halb'), opt(`Stimmt nicht. Richtig ist ${GL(lin(a + c + a * b, 0), d)}.`, false, 'term-ungleichartig')], hG2, { bild: W([PAK(a, 'x', b), ...X(c)], [d]), nachweis: [UMF(g, nach), WG(g)] }); },
   ]);
-  const hM2 = H('M', 'Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.', null, '10 − (x + 3) = 10 − x − 3 = 7 − x.');
+  const hM2 = H('M', 'Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.', null, 'Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen.');
   S(K2, 'M', [
     () => { const d = zz(10, 30), b = zz(1, 9), s = zz(-9, 15), c = d - s - b, g = GL(`${d} − (x + ${b})`, zt2(c));
       if (s === 0 || c === 0) return null;

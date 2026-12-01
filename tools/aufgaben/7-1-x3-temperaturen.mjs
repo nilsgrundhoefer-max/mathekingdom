@@ -61,7 +61,7 @@ export function temperaturen() {
       if (istGanz(t) || istGanz(h)) return null;
       return antwort(`In einer Winternacht sinkt die Temperatur auf ${dt(t)} °C. Am Mittag sind es ${dt(h)} °C. Wie groß ist der Temperaturunterschied?`, d, 'd', unterschied(h, t), H(2, 'Der Unterschied ist: hohe Temperatur minus tiefe Temperatur.', 'Eine negative Zahl subtrahieren heißt, ihre Gegenzahl zu addieren.'), [`${dt(h)} − (${dt(t)}) = ${dt(d)}`], { einheit: 'Grad' }); },
     () => { const c = -5 * zz(1, 7), f = (c * 9) / 5 + 32;
-      return antwort(`In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: °F = °C · 1,8 + 32. Wie viel Grad Fahrenheit sind ${zt(c)} °C?`, f, 'd', [[(c + 32) * 1.8, 'punkt-vor-strich'], [-c * 1.8 + 32, 'vorzeichen-vergessen'], [c * 1.8 - 32, 'richtung-vertauscht']].filter(([w]) => Number.isInteger(w)),
+      return antwort(`In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Wie viel Grad Fahrenheit sind ${zt(c)} °C?`, f, 'd', [[(c + 32) * 1.8, 'punkt-vor-strich'], [-c * 1.8 + 32, 'vorzeichen-vergessen'], [c * 1.8 - 32, 'richtung-vertauscht']].filter(([w]) => Number.isInteger(w)),
         H(2, 'Setze die Temperatur in die Formel ein. Es gilt Punkt vor Strich.', 'Multipliziere zuerst mit 1,8. Das Produkt ist negativ. Addiere dann 32.'), [`${zt(c)} · 1,8 + 32 = ${zt(f)}`], { einheit: '°F' }); },
     () => { const st = wahl([8, 10, 12]), pro = D(wahl([5, 15, 25])), a = D(zz(15, 65)), z = minus(a, mal(pro, st));
       if (z[0] >= 0 || istGanz(a)) return null;
@@ -84,12 +84,12 @@ export function temperaturen() {
     () => antwort('Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Wie groß ist der Temperaturunterschied?', 300, 'd', [[46, 'abstand-ueber-null'], [-300, 'vorzeichen-vergessen'], [-46, 'abstand-ueber-null']],
       H(3, 'Der Unterschied geht über die Null hinweg. Die Beträge addieren sich.'), ['127 − (−173) = 300'], { einheit: 'Grad' }),
     () => { const c = -5 * zz(2, 8), f = (c * 9) / 5 + 32, ort = wahl(['Chicago', 'Boston', 'Denver', 'Detroit']);
-      return antwort(`Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. In ${ort} sind es ${zt(f)} °F. Wie viel Grad Celsius sind das?`, c, 'd', [[-c, 'vorzeichen-division'], [Math.round((f / 1.8 - 32) * 100) / 100, 'punkt-vor-strich']].filter(([w]) => Number.isInteger(w)),
+      return antwort(`Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In ${ort} sind es ${zt(f)} °F. Wie viel Grad Celsius sind das?`, c, 'd', [[-c, 'vorzeichen-division'], [Math.round((f / 1.8 - 32) * 100) / 100, 'punkt-vor-strich']].filter(([w]) => Number.isInteger(w)),
         H(3, 'Rechne rückwärts: erst 32 subtrahieren, dann durch 1,8 dividieren.'), [`(${zt(f)} − 32) : 1,8 = ${zt(c)}`], { einheit: '°C' }); },
     () => antwort('Die Formel für die Umrechnung in Kelvin ist: K = °C + 273. Stickstoff wird bei 77 K flüssig. Wie viel Grad Celsius sind das?', -196, 'd', [[196, 'vorzeichen-vergessen'], [350, 'richtung-vertauscht']],
       H(3, 'Stelle die Formel um: Grad Celsius sind Kelvin minus 273.'), ['77 − 273 = −196'], { einheit: '°C' }),
     () => { const falsche = mische([-32, 0, 40, 32]).slice(0, 3);
-      return auswahl('Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?', [opt('(−40) · 1,8 + 32 = −40', true), ...falsche.map((x) => opt(`${x < 0 ? `(${zt(x)})` : x} · 1,8 + 32 = ${zt(x)}`, false, x === 40 ? 'vorzeichen-vergessen' : 'punkt-vor-strich'))],
+      return auswahl('Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?', [opt('(−40) · 1,8 + 32 = −40', true), ...falsche.map((x) => opt(`${x < 0 ? `(${zt(x)})` : x} · 1,8 + 32 = ${zt(x)}`, false, x === 40 ? 'vorzeichen-vergessen' : 'punkt-vor-strich'))],
         H(3, 'Setze jede Temperatur in die Formel ein und rechne nach. Es gilt Punkt vor Strich.'), { nachweis: [AUSSAGEN] }); },
     () => { const boden = D(zz(85, 185)), hoehe = 1000 * zz(2, 5), z = minus(boden, mal(D(65, 2), hoehe / 100));
       if (z[0] >= 0 || istGanz(boden)) return null;

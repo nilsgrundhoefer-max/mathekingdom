@@ -492,7 +492,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Linien gehen in 2er-Schritten. Z�
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Linien gehen in 10er-Schritten. Zähle von der beschrifteten Linie weiter. *Lösungsschritt:* Die erste Säule geht bis 60.
 
 - `01` AFB I · _Kommunizieren_ · Die Tabelle zeigt die Umfrage „Besucher im Freibad“. / Zeichne zu jeder Zeile die Säule. _(Tabelle: Tag | Besucher / Do | 60 / Fr | 190 / Sa | 40 / So | 120)_ _(Säulen zeichnen „Besucher im Freibad“, Achse 0 bis 200, Linien alle 10, beschriftet alle 50)_ Lösung: Do **60**, Fr **190**, Sa **40**, So **120**
-- `02` AFB II · _Kommunizieren_ · Die Umfrage „Lieblingsfarben“ wurde in der 5a und der 5b gemacht. / Zeichne die Säulen für beide zusammen. _(Tabelle: Farbe | 5a | 5b / Rot | 75 | 50 / Blau | 50 | 100 / Grün | 25 | 75 / Gelb | 250 | 100)_ _(Säulen zeichnen „Lieblingsfarben der 5a und 5b“, Achse 0 bis 400, Linien alle 25, beschriftet alle 100)_ Lösung: Rot **125**, Blau **150**, Grün **100**, Gelb **350**
+- `02` AFB II · _Kommunizieren_ · Die Umfrage „Lieblingsfarben“ wurde in der 5a und der 5b gemacht. / Zeichne die Säulen für beide zusammen. _(Tabelle: Farbe | 5a | 5b / Rot | 75 | 50 / Blau | 50 | 100 / Grün | 25 | 75 / Gelb | 250 | 100)_ _(Säulen zeichnen „Lieblingsfarben an der Schule“, Achse 0 bis 400, Linien alle 25, beschriftet alle 100)_ Lösung: Rot **125**, Blau **150**, Grün **100**, Gelb **350**
 - `03` AFB II · _Kommunizieren_ · Das sind die Antworten der 5c. / Zähle jede Antwort. / Zeichne dann das Säulendiagramm. _(Antwortkärtchen: Erdbeere, Erdbeere, Erdbeere, Zitrone, Erdbeere, Schoko, Zitrone, Erdbeere, Nuss, Erdbeere, Schoko, Zitrone, Schoko, Erdbeere, Erdbeere, Schoko, Nuss, Schoko, Nuss, Schoko, Erdbeere, Erdbeere, Erdbeere, Erdbeere, Nuss, Zitrone, Erdbeere, Erdbeere, Zitrone, Schoko, Zitrone, Zitrone, Schoko, Erdbeere, Erdbeere, Schoko, Zitrone, Erdbeere, Erdbeere, Schoko, Schoko, Erdbeere, Erdbeere)_ _(Säulen zeichnen „Lieblingseis der 5c“, Achse 0 bis 20, Linien alle 1, beschriftet alle 5)_ Lösung: Schoko **11**, Erdbeere **20**, Zitrone **8**, Nuss **4**
 - `04` AFB I · _Kommunizieren_ · Die Tabelle zeigt die Umfrage „Besucher im Museum“. / Zeichne zu jeder Zeile die Säule. _(Tabelle: Tag | Besucher / Mo | 325 / Di | 400 / Mi | 275 / Do | 250 / Fr | 225)_ _(Säulen zeichnen „Besucher im Museum“, Achse 0 bis 400, Linien alle 25, beschriftet alle 100)_ Lösung: Mo **325**, Di **400**, Mi **275**, Do **250**, Fr **225**
 - `05` AFB II · _Kommunizieren_ · Die Tabelle ist nicht vollständig. / Insgesamt sind es 975 Besucher. / Rechne den fehlenden Wert aus und zeichne die Säule Samstag. _(Tabelle: Tag | Besucher / Mi | 275 / Do | 100 / Fr | 225 / Sa | ? / Gesamt | 975)_ _(Säulen zeichnen „Besucher im Museum“, Achse 0 bis 400, Linien alle 25, beschriftet alle 100)_ Lösung: Mi 275 (vorgegeben), Do 100 (vorgegeben), Fr 225 (vorgegeben), Sa **375**
@@ -981,7 +981,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Schrittweite: Wie
 - `02` AFB II · _Kommunizieren_ · Auf welche Zahl zeigt der Pfeil? _(Zahlenstrahl 30000 bis 50000, Teilstriche alle 500; Zahl eintragen)_ Lösung: **44500**. Typische Fehler: 44001 (strahl-einerschritte), 44100 (strahl-einerschritte).
 - `03` AFB II · _Kommunizieren_ · Markiere die Zahl 76 500 am Zahlenstrahl. _(Zahlenstrahl 70000 bis 80000, Teilstriche alle 500; antippen)_ Lösung: **76500**. Typische Fehler: 76000 (strahl-einerschritte), 77000 (strahl-einerschritte).
 - `04` AFB I · _Kommunizieren_ · Wie groß ist der Schritt von Teilstrich zu Teilstrich? _(Bild: Zahlenstrahl 3000 bis 7000, Teilstriche alle 250, Ausschnitt mit Bruchzeichen)_ Lösung: **250**. Typische Fehler: 1 (strahl-einerschritte), 1000 (strahl-einerschritte), 100 (strahl-einerschritte).
-- `05` AFB II · _Kommunizieren_ · Welche Zahl liegt genau in der Mitte zwischen 8800 und 9800? Lösung: **9300**. Typische Fehler: 500 (begriffe-verwechselt), 9800 (begriffe-verwechselt).
+- `05` AFB II · _Kommunizieren_ · Welche Zahl liegt genau in der Mitte zwischen 8800 und 9800? Lösung: **9300**. Typische Fehler: 500 (sach-schritt-vergessen).
 - `06` AFB III · _Kommunizieren_ · Auf einem Zahlenstrahl sind 6000 und 7200 beschriftet. Dazwischen liegen genau 3 weitere Teilstriche. Wie groß ist ein Schritt? Lösung: **300**. Typische Fehler: 400 (strahl-einerschritte), 1 (strahl-einerschritte).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
@@ -1060,7 +1060,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle zuerst die Stellen. Bei gleich
   - ☐ =
   - ☐ <
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Vorgänger von 100 000 ist ▢. Der Nachfolger von 49 999 ist ▢. Lösung: a = **99999**, b = **50000**
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen sind größer als 6993 und kleiner als 7003? Lösung: **9**. Typische Fehler: 10 (begriffe-verwechselt), 11 (begriffe-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen sind größer als 6993 und kleiner als 7003? Lösung: **9**. Typische Fehler: 10 (grenzen-mitgezaehlt), 11 (grenzen-mitgezaehlt).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -1074,7 +1074,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle Zahlen haben gleich viele Stelle
   - ☑ 108 833 < 279 720 < 902 016
   - ☐ 108 833 < 902 016 < 279 720
 - `03` AFB II · _Probleme lösen_ · Bilde aus den Ziffern 2, 0, 6, 5, 8 fünfstellige Zahlen. Jede Ziffer kommt genau einmal vor. Die größte Zahl ist ▢, die kleinste Zahl ist ▢. Lösung: a = **86520**, b = **20568**
-- `04` AFB III · _Modellieren_ · Wie viele fünfstellige Zahlen sind größer als 99 960? Lösung: **39**. Typische Fehler: 40 (begriffe-verwechselt), 38 (begriffe-verwechselt).
+- `04` AFB III · _Modellieren_ · Wie viele fünfstellige Zahlen sind größer als 99 960? Lösung: **39**. Typische Fehler: 40 (grenzen-mitgezaehlt), 38 (grenzen-mitgezaehlt).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl liegt am nächsten an 300 000?
   - ☐ 295 100
   - ☐ 214 000
@@ -1403,7 +1403,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Rundungsstelle und schau nu
 
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Runde 27 864 075 auf Millionen. Lösung: **28000000**. Typische Fehler: 27000000 (falsch-gerundet), 27900000 (runden-falsche-stelle), 30000000 (runden-falsche-stelle), 28864075 (runden-ziffern-stehen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Zahl wurde auf Zehner gerundet. Das Ergebnis ist 170. Die kleinste mögliche Zahl ist ▢, die größte mögliche Zahl ist ▢. Lösung: a = **165**, b = **174**
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen ergeben auf Zehner gerundet die Zahl 710? Lösung: **10**. Typische Fehler: 9 (begriffe-verwechselt), 5 (falsch-gerundet), 11 (begriffe-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen ergeben auf Zehner gerundet die Zahl 710? Lösung: **10**. Typische Fehler: 9 (grenzen-mitgezaehlt), 5 (falsch-gerundet), 11 (grenzen-mitgezaehlt).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -1418,7 +1418,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Übertrag kann über mehrere Stel
   - ☐ Zehntausender
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Zahl wurde auf Hunderttausender gerundet. Das Ergebnis ist 1 400 000. Die kleinste mögliche Zahl ist ▢, die größte mögliche Zahl ist ▢. Lösung: a = **1350000**, b = **1449999**
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Emre rundet 41 446 in Schritten: erst auf Zehner zu 41 450, dann auf Hunderter zu 41 500, dann auf Tausender zu ▢. Finn rundet 41 446 in einem Schritt auf Tausender und erhält ▢. Nur das Ergebnis von Finn ist richtig. Lösung: a = **42000**, b = **41000**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen ergeben auf Hunderter gerundet die Zahl 3400? Lösung: **100**. Typische Fehler: 99 (begriffe-verwechselt), 50 (falsch-gerundet), 101 (begriffe-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wie viele natürliche Zahlen ergeben auf Hunderter gerundet die Zahl 3400? Lösung: **100**. Typische Fehler: 99 (grenzen-mitgezaehlt), 50 (falsch-gerundet), 101 (grenzen-mitgezaehlt).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Zahl ergibt auf Hunderter gerundet 9300. Wie weit kann sie höchstens von 9300 entfernt sein? Lösung: **50**. Typische Fehler: 49 (runden-fuenf-ab), 100 (falsch-gerundet), 99 (falsch-gerundet).
 
 ## 5.2.3-R2: Ich kann sinnvoll runden und gerundete Zahlen deuten.
@@ -1656,14 +1656,14 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege, was genau gezählt wurde u
   - ☐ Sie ist genau gezählt.
   - ☐ Sie ist gerundet: Die genaue Zahl war bekannt und wurde vereinfacht.
   - ☑ Sie ist geschätzt: Von einer Stichprobe wurde auf das Ganze geschlossen.
-- `02` AFB II · _Argumentieren_ · Ali zählt in einem Feld 12 Vögel und rechnet mit 24 Feldern hoch. Auf einem Foto werden später genau 301 Vögel gezählt. Um wie viel weicht der Schätzwert von der genauen Zahl ab? Lösung: **13**. Typische Fehler: 288 (begriffe-verwechselt), 589 (sub-addiert).
+- `02` AFB II · _Argumentieren_ · Ali zählt in einem Feld 12 Vögel und rechnet mit 24 Feldern hoch. Auf einem Foto werden später genau 301 Vögel gezählt. Um wie viel weicht der Schätzwert von der genauen Zahl ab? Lösung: **13**. Typische Fehler: 288 (sach-schritt-vergessen), 589 (sub-addiert).
 - `03` AFB II · _Argumentieren_ · Eine Schätzung gilt hier als gut, wenn sie höchstens ein Fünftel von der genauen Zahl abweicht. Die genaue Zahl ist 350. Der Schätzbereich reicht dann von ▢ bis ▢. Lösung: a = **280**, b = **420**
 - `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Vier Kinder schätzen die Anzahl der Vögel auf dem Bild. Welcher Schätzwert liegt am nächsten an der genauen Zahl? _(Bild: Schätzbild mit 306 Symbolen (vogel) in 4 mal 6 Feldern, Raster zum Einschalten; je Feld 16 15 10 14 12 11 / 15 16 11 11 10 10 / 12 10 14 14 13 15 / 15 12 12 15 13 10)_
   - ☐ 150
   - ☐ 20
   - ☑ 310
   - ☐ 520
-- `05` AFB II · _Argumentieren_ · Paul zählt drei Felder als Stichprobe aus: 12, 15 und 18 Ameisen. Paul rechnet mit dem mittleren Wert und 20 Feldern hoch. Wie groß ist der Schätzwert? Lösung: **300**. Typische Fehler: 45 (schaetzen-nicht-hochgerechnet), 900 (begriffe-verwechselt), 240 (begriffe-verwechselt).
+- `05` AFB II · _Argumentieren_ · Paul zählt drei Felder als Stichprobe aus: 12, 15 und 18 Ameisen. Paul rechnet mit dem mittleren Wert und 20 Feldern hoch. Wie groß ist der Schätzwert? Lösung: **300**. Typische Fehler: 45 (schaetzen-nicht-hochgerechnet), 900 (sach-falsche-rechnung), 240 (angaben-vertauscht).
 - `06` AFB III · _Argumentieren_ · Nach einem Stadtfest schreibt eine Zeitung „etwa 3000 Besucher“, eine andere „etwa 3200 Besucher“. Jemand sagt: „Eine der beiden Zeitungen lügt.“ Stimmt das?
   - ☐ Falsch. Beide Zeitungen haben die Besucher einzeln gezählt, eine hat sich dabei verzählt.
   - ☐ Stimmt. Nur eine Zahl kann die richtige sein.
@@ -1680,7 +1680,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Unterscheide: Beim Runden kennt man d
   - ☐ Sie wurde aus einer Stichprobe hochgerechnet.
   - ☐ Sie wurde mit einem Raster geschätzt.
 - `02` AFB II · _Argumentieren_ · Eine Schätzung gilt als gut, wenn sie höchstens ein Fünftel von der genauen Zahl abweicht. Die genaue Zahl ist 850. Der Schätzbereich reicht von ▢ bis ▢. Lösung: a = **680**, b = **1020**
-- `03` AFB II · _Argumentieren_ · Ein Schätzwert von 624 Sternen wurde mit einem Raster aus 24 Feldern berechnet. Wie viele Sterne wurden im ausgezählten Feld gezählt? Lösung: **26 Sterne**. Typische Fehler: 14976 (begriffe-verwechselt), 600 (schaetzen-addiert).
+- `03` AFB II · _Argumentieren_ · Ein Schätzwert von 624 Sternen wurde mit einem Raster aus 24 Feldern berechnet. Wie viele Sterne wurden im ausgezählten Feld gezählt? Lösung: **26 Sterne**. Typische Fehler: 14976 (sach-falsche-rechnung), 600 (schaetzen-addiert).
 - `04` AFB III · _Argumentieren_ · In welchem Fall liefert das Hochrechnen aus einem einzigen Feld eine schlechte Schätzung?
   - ☐ wenn die Dinge auf dem Bild sehr klein sind
   - ☐ wenn das Raster aus sehr vielen Feldern besteht
@@ -1760,7 +1760,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst den Stellenwert der Z
   - ☐ Die Zahl hat eine gerade Anzahl von Stellen.
   - ☐ Die erste Ziffer ist eine 1.
   - ☐ Das kann man nicht erkennen, man muss umrechnen.
-- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Wie viele verschiedene Zahlen kann man im Zweiersystem mit höchstens 7 Stellen schreiben? Die 0 zählt mit. Lösung: **128**. Typische Fehler: 127 (begriffe-verwechselt), 14 (dual-gerade-werte), 49 (dual-gerade-werte).
+- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Wie viele verschiedene Zahlen kann man im Zweiersystem mit höchstens 7 Stellen schreiben? Die 0 zählt mit. Lösung: **128**. Typische Fehler: 127 (grenzen-mitgezaehlt), 14 (dual-gerade-werte), 49 (dual-gerade-werte).
 - `04` AFB III · _Kommunizieren_ · Die Dualzahl 1011₂ ist im Zehnersystem die Zahl 11. Hängt man rechts eine 0 an, erhält man 10110₂, das ist ▢. Hängt man noch eine 0 an, erhält man 101100₂, das ist ▢. Lösung: a = **22**, b = **44**
 - `05` AFB II · _Kommunizieren_ · Ordne die Dualzahlen. Beginne mit der kleinsten Zahl. _(Ordnen; die Karten liegen so da: 10011₂, 100010₂, 1010₂, 100100₂)_ Lösung: **1010₂, 10011₂, 100010₂, 100100₂**
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida behauptet: „Auch im Zweiersystem ist von zwei Zahlen immer die mit mehr Stellen die größere.“ Beurteile die Aussage.
@@ -7147,12 +7147,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Einheit in der Tabelle. *Be
   - ☐ 15 g
   - ☑ 15 kg
   - ☐ 150 g
-- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Schau in die Tabelle. / Welche Einheit passt? / Ein Fußballspiel dauert ohne Pause 90 ▢. _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Die Tabelle zeigt die Einheiten. / Welche Einheit passt? / Ein Fußballspiel dauert ohne Pause 90 ▢. _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
   - ☑ min
   - ☐ s
   - ☐ h
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in die Tabelle. / Was passt zusammen? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_ Lösung: Tür → 2 m, Nachtschlaf → 10 h, Schulranzen → 5 kg
-- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Schau in die Tabelle. / Was ist ungefähr 2 m lang oder hoch? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Die Tabelle zeigt die Einheiten. / Was passt zusammen? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_ Lösung: Tür → 2 m, Nachtschlaf → 10 h, Schulranzen → 5 kg
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Die Tabelle zeigt die Einheiten. / Was ist ungefähr 2 m lang oder hoch? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
   - ☐ Fingerbreite
   - ☐ Fußballfeld
   - ☑ Tür
@@ -7165,11 +7165,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche mit Dingen, die du kennst.
   - ☐ 60 h
   - ☑ 6 h
   - ☐ 6 s
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Schau in die Tabelle. / Was wiegt ungefähr 1 kg? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Tabelle zeigt die Einheiten. / Was wiegt ungefähr 1 kg? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_
   - ☐ Auto
   - ☐ Elefant
   - ☑ Liter Milch
-- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in die Tabelle. / Was passt zusammen? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_ Lösung: Auto → 1 t, Bus → 12 m, Fußballspiel → 90 min
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Die Tabelle zeigt die Einheiten. / Was passt zusammen? _(Tabelle: Das misst du | Einheiten / Länge | mm, cm, m, km / Gewicht | g, kg, t / Zeit | s, min, h / Geld | ct, €)_ Lösung: Auto → 1 t, Bus → 12 m, Fußballspiel → 90 min
 - `04` AFB I · _Modellieren_ · Welche Einheit passt? / Eine Fingerbreite ist ungefähr 1 ▢.
   - ☐ m
   - ☐ mm
@@ -7273,7 +7273,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft die Vergleichsgröße
 - `04` AFB I · _Modellieren_ · Schau auf das Bild. / Das Kind ist 150 cm groß. _(Bild: Vergleichsbild: kind als Vergleichsgröße neben mast, Höhe 3-mal so groß, mit Hilfslinien)_
   - a) Wie oft passt das Kind in den Fahnenmast? **3 mal**. Typische Fehler: 4 (vergleich-nicht-genutzt), 2 (vergleich-nicht-genutzt).
   - b) Wie hoch ist der Fahnenmast ungefähr? **450 cm**. Typische Fehler: 150 (vergleich-nicht-genutzt), 3 (vergleich-nicht-genutzt), 153 (schaetzen-addiert).
-- `05` AFB II · _Modellieren_ · Der Lastwagen ist 16 m lang. / Das Auto passt 4-mal hinein. / Wie lang ist das Auto ungefähr? _(Bild: Vergleichsbild: auto als Vergleichsgröße neben lkw, Länge 4-mal so groß)_ Lösung: **4 m**. Typische Fehler: 64 (umrechnungsrichtung), 12 (sach-falsche-rechnung).
+- `05` AFB II · _Modellieren_ · Der Lastwagen ist 16 m lang. / Das Auto passt 4-mal hinein. / Wie lang ist das Auto ungefähr? _(Bild: Vergleichsbild: auto als Vergleichsgröße neben lkw, Länge 4-mal so groß)_ Lösung: **4 m**. Typische Fehler: 64 (sach-falsche-rechnung), 12 (sach-falsche-rechnung).
 - `06` AFB III · _Argumentieren (+ Modellieren)_ · Die Tür ist 2 m hoch. / Finn schätzt: Der Fahnenmast ist ungefähr 12 m hoch. / Stimmt das? _(Bild: Vergleichsbild: tuer als Vergleichsgröße neben mast, Höhe 6-mal so groß, mit Hilfslinien)_
   - ☐ Falsch. / Es sind ungefähr 2 m.
   - ☑ Stimmt. / Das passt zum Bild.
@@ -7798,7 +7798,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* 1 dm sind 10 cm. *Beispiel:* 2 dm sin
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach dem Komma stehen die mm. Bei cm und mm gehören 1 Stellen nach dem Komma. *Lösungsschritt:* Fülle fehlende Stellen nach dem Komma mit Nullen auf.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach dem Komma stehen die mm. Bei cm und mm gehört 1 Stelle nach dem Komma. *Lösungsschritt:* Fülle fehlende Stellen nach dem Komma mit Nullen auf.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe mit Komma in cm. / 8 cm 2 mm _(Größe eingeben, Einheit cm steht fest)_ Lösung: **8,2 cm**.
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Wandle in zwei Schritten um. / 7 km = ▢ dm / 6000 mm = ▢ m Lösung: a = **70000**, b = **6**
@@ -8345,7 +8345,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst die Zeile und die Spalte
 - `01` AFB I · _Modellieren (+ Kommunizieren)_ · Schau auf die Handwerkerrechnung. / Der Stundenlohn gilt für 1 h Arbeit. / Wie hoch ist die Rechnung? _(Tabelle: Rechnung |  / Arbeitszeit | 2 h / Stundenlohn | 42 € / Material | 85 €)_ _(Größe eingeben, Einheit wählen aus ct, €, kg, h)_ Lösung: **169 €**. Typische Fehler: 127 € (sach-schritt-vergessen), 84 € (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in das Rezept. / Für ein Fest wird für 12 Personen gebacken. / Welche Menge Nüsse braucht man? _(Tabelle: Rezept für 4 Personen | Menge / Zucker | 100 g / Nüsse | 75 g / Butter | 125 g / Haferflocken | 150 g)_ _(Größe eingeben, Einheit wählen aus g, kg, t, cm)_ Lösung: **225 g**. Typische Fehler: 75 g (sach-schritt-vergessen), 900 g (sach-falsche-rechnung).
 - `03` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in den Fahrplan. / Die Fahrt von der Brücke bis zum Turm dauert ▢ h ▢ min. _(Tabelle: Halt | Abfahrt / Brücke | 11:42 / Hafen | 12:17 / Turm | 12:59)_ Lösung: a = **1**, b = **17**
-- `04` AFB I · _Modellieren_ · Lina möchte Kopfhörer für 20 € kaufen. / Laut Taschengeld-Plan legt Lina jede Woche 2,50 € zurück. / Nach wie vielen Wochen reicht das Geld? Lösung: **8 Wochen**. Typische Fehler: 80 (umrechnungszahl), 9 (liste-verzaehlt).
+- `04` AFB I · _Modellieren_ · Lina möchte Kopfhörer für 20 € kaufen. / Lina legt jede Woche 2,50 € zurück. / Nach wie vielen Wochen reicht das Geld? Lösung: **8 Wochen**. Typische Fehler: 80 (stellenwert), 9 (liste-verzaehlt).
 - `05` AFB II · _Modellieren (+ Kommunizieren)_ · Schau auf den Einkaufszettel für den Markt. / Wie viel kostet der ganze Einkauf? _(Tabelle: Ware | Menge | Preis für 1 kg / Äpfel | 3 kg | 2,80 € / Kartoffeln | 6 kg | 1,60 €)_ _(Größe eingeben, Einheit wählen aus ct, €, kg, h)_ Lösung: **18 €**. Typische Fehler: 4,40 € (sach-schritt-vergessen), 8,40 € (sach-schritt-vergessen).
 - `06` AFB III · _Modellieren (+ Kommunizieren)_ · Schau auf die beiden Angebote. / Die Arbeit dauert 5 h. Der Stundenlohn gilt für 1 h Arbeit. / Welcher Betrieb ist günstiger, und um wie viel? _(Tabelle: Betrieb | Stundenlohn | Anfahrt / A | 42 € | 25 € / B | 48 € | kostenlos)_
   - a) Wie viel € kostet die Arbeit bei Betrieb A? **235 €**. Typische Fehler: 210 (sach-schritt-vergessen), 67 (sach-schritt-vergessen).
@@ -10632,7 +10632,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 | Kürzel | Für die Lehrkraft | Hinweis an den Schüler | Aha-Moment |
 |---|---|---|---|
-| `begriffe-verwechselt` | Verwechselt die Fachbegriffe der Rechenart. | Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo? | Du weißt jetzt, welche Zahl wie heißt. |
+| `begriffe-verwechselt` | Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden). | Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort? | Du hältst die Fachbegriffe jetzt auseinander. |
 | `sub-kleiner-von-groesser` | Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen. | Achte auf die Reihenfolge: Es wird immer die untere von der oberen Ziffer abgezogen. Geht das nicht, musst du tauschen. | Du tauschst jetzt richtig beim schriftlichen Minus. |
 | `sub-uebertrag-vergessen` | Tauscht richtig, berücksichtigt den Übertrag in der nächsten Stelle aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
 | `sub-addiert` | Addiert, statt zu subtrahieren. | Schau auf das Rechenzeichen: Hier wird abgezogen. | Du achtest jetzt auf das Minuszeichen. |
@@ -10645,11 +10645,11 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `geschickt-nicht-ausgeglichen` | Rechnet mit der glatten Nachbarzahl, gleicht danach aber nicht aus. | Du hast mit einer glatten Zahl gerechnet. Jetzt musst du noch ausgleichen. | Du gleichst jetzt nach dem Rechnen mit der glatten Zahl aus. |
 | `geschickt-falsch-ausgeglichen` | Gleicht nach dem Rechnen mit der glatten Nachbarzahl in die falsche Richtung aus. | Überlege: Hast du zu viel oder zu wenig gerechnet? In welche Richtung musst du ausgleichen? | Du gleichst jetzt in die richtige Richtung aus. |
 | `ueberschlag-nicht-gerundet` | Rechnet genau, statt mit gerundeten Zahlen zu überschlagen. | Du hast genau gerechnet. Beim Überschlag rundest du zuerst und rechnest dann. | Du rundest jetzt zuerst und überschlägst dann. |
-| `falsch-gerundet` | Rundet immer ab, statt nach der Rundungsregel zu runden. | Prüfe dein Runden: Bei 5, 6, 7, 8 und 9 wird aufgerundet. | Du rundest jetzt richtig: Bei 5 bis 9 wird aufgerundet. |
+| `falsch-gerundet` | Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. | Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf. |
 | `probe-falsche-umkehr` | Wählt für die Probe nicht die Umkehraufgabe. | Die Probe macht die Rechnung rückgängig. Sie muss wieder zur ersten Zahl der Aufgabe führen. | Du findest jetzt die richtige Umkehraufgabe für die Probe. |
 | `klammer-ignoriert` | Rechnet von links nach rechts und beachtet die Klammer nicht. | Was in der Klammer steht, wird zuerst berechnet. | Du rechnest jetzt die Klammer zuerst. |
 | `klammer-falsch-gesetzt` | Setzt die Klammer an die falsche Stelle. | Lies genau: Was soll zuerst zusammengefasst werden? Das gehört in die Klammer. | Du setzt die Klammer jetzt an die richtige Stelle. |
-| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten nur für die Addition. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
+| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
 | `div-null-vergessen` | Lässt eine Null im Quotienten aus. | Passt der Divisor einmal nicht hinein, gehört an diese Stelle eine 0 ins Ergebnis. | Du denkst jetzt an die Null im Ergebnis. |
 | `div-stellenwert` | Irrt sich beim Stellenwert des Quotienten (eine Null zu viel oder zu wenig). | Prüfe mit einem Überschlag, wie viele Stellen dein Ergebnis haben muss. | Du prüfst jetzt mit dem Überschlag, wie viele Stellen das Ergebnis hat. |
 | `div-rest-nicht-gedeutet` | Berechnet den Quotienten richtig, deutet den Rest aber nicht im Sachzusammenhang. | Deine Rechnung stimmt. Überlege jetzt, was mit dem Rest in dieser Situation passiert. | Du überlegst jetzt, was der Rest in der Geschichte bedeutet. |
@@ -10663,7 +10663,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `1x1-addiert` | Addiert, statt zu multiplizieren. | Schau auf das Zeichen ·. Hier wird mal gerechnet, nicht plus. | Du achtest jetzt auf das Malzeichen. |
 | `1x1-null` | Meint, eine Zahl mal 0 ergibt die Zahl selbst. | Stell dir 0 Päckchen vor. Wie viel ist dann darin? | Du weißt jetzt: Mal 0 ergibt immer 0. |
 | `div-durch-sich-selbst` | Meint, eine Zahl geteilt durch sich selbst ergibt 0. | Verteile 4 Äpfel an 4 Kinder. Wie viele bekommt jedes Kind? | Du weißt jetzt: Eine Zahl geteilt durch sich selbst ergibt 1. |
-| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Kommt etwas dazu, oder geht etwas weg? | Du findest jetzt die passende Rechnung zur Geschichte. |
+| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu? | Du findest jetzt die passende Rechnung zur Geschichte. |
 | `sach-unnoetige-angabe` | Verrechnet eine Angabe, die für die Frage nicht gebraucht wird. | Nicht jede Zahl im Text wird gebraucht. Welche Angaben gehören wirklich zur Frage? | Du erkennst jetzt, welche Zahlen du wirklich brauchst. |
 | `mal-uebertrag-vergessen` | Multipliziert stellenweise, nimmt den Übertrag aber nicht in die nächste Stelle mit. | Schau dir deine Überträge an: Den Zehner aus einer Stelle musst du bei der nächsten Stelle dazurechnen. | Du nimmst den Übertrag jetzt in die nächste Stelle mit. |
 | `mal-null-vergessen` | Übersieht eine Null im Faktor und lässt die Stelle im Ergebnis aus. | Auch die Null wird malgenommen. 0 mal eine Zahl ist 0, und die Stelle bleibt im Ergebnis stehen. | Du denkst jetzt auch an die Null im Faktor. |
@@ -10713,7 +10713,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `zahlbereich-falsch` | Ordnet eine Zahl einem falschen Zahlbereich zu. | Natürliche Zahlen sind 0, 1, 2, 3 und so weiter. Ganze Zahlen haben kein Komma und keinen Bruch, dürfen aber negativ sein. | Du weißt jetzt, welche Zahlen natürlich, ganz oder rational sind. |
 | `unterschied-addiert` | Addiert zwei Werte, obwohl nach dem Unterschied gefragt ist. | Gefragt ist der Unterschied. Rechne: größerer Wert minus kleinerer Wert. | Du rechnest beim Unterschied jetzt: größerer Wert minus kleinerer Wert. |
 | `nachbar-verwechselt` | Verwechselt Vorgänger und Nachfolger. | Der Vorgänger kommt direkt vor der Zahl, der Nachfolger direkt danach. | Du hältst Vorgänger und Nachfolger jetzt auseinander. |
-| `strahl-einerschritte` | Zählt am Zahlenstrahl jeden Strich als 1, statt die Schrittweite zu bestimmen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
+| `strahl-einerschritte` | Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
 | `million-milliarde` | Verwechselt Tausender, Millionen und Milliarden. | Zähle die Dreierblöcke von rechts: Einer, Tausender, Millionen, Milliarden. | Du hältst Tausender, Millionen und Milliarden jetzt auseinander. |
 | `dreierblock-vergessen` | Lässt einen Dreierblock aus oder füllt ihn nicht mit Nullen auf. | Jeder Block hat drei Ziffern. Fehlt etwas, kommen Nullen hinein. | Du gibst jetzt jedem Dreierblock seine drei Ziffern. |
 | `runden-fuenf-ab` | Rundet bei der Ziffer 5 ab statt auf. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 5 wird schon aufgerundet. | Du weißt jetzt: Bei 5 wird aufgerundet. |
@@ -10730,14 +10730,14 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
 | `roemisch-falsch-abgezogen` | Zieht bei römischen Zahlzeichen ein Zeichen ab, das man nicht abziehen darf (IC für 99, VX für 5). | Abgezogen wird nur I vor V und X, X vor L und C, C vor D und M. | Du weißt jetzt, welche Zeichen man abziehen darf. |
-| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X). | Schau im Merkzettel nach: Welchen Wert hat jedes Zeichen? | Du kennst jetzt den Wert jedes römischen Zeichens. |
+| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen. | Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen. | Du rechnest jetzt mit dem Wert jedes römischen Zeichens. |
 | `gerade-begrenzt` | Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt. | Eine Strecke hat zwei Endpunkte, ein Strahl einen Anfangspunkt, eine Gerade hat kein Ende. | Du hältst Strecke, Strahl und Gerade jetzt auseinander. |
 | `laenge-kaestchen` | Zählt Kästchen und gibt sie als Zentimeter an (oder umgekehrt). | Im Heft sind 2 Kästchen 1 cm lang. Ein Kästchen ist 5 mm lang. | Du weißt jetzt: Zwei Kästchen im Heft sind ein Zentimeter. |
 | `lineal-nicht-null` | Liest am Lineal nur das Ende der Strecke ab, obwohl sie nicht bei 0 beginnt. | Schau auf den Anfang der Strecke: Bei welcher Zahl liegt er am Lineal? | Du schaust jetzt zuerst nach: Beginnt die Strecke am Lineal bei 0? |
 | `einheit-mm-cm` | Rechnet Zentimeter und Millimeter falsch um. | Ein Zentimeter sind 10 Millimeter. Rechne zuerst alles in Millimeter um. | Du weißt jetzt: Ein Zentimeter hat 10 Millimeter. |
 | `senkrecht-lotrecht` | Meint, „senkrecht“ heißt von oben nach unten, und erkennt rechte Winkel in schräger Lage nicht. | Senkrecht zueinander heißt: Die Linien bilden einen rechten Winkel. Dreh das Blatt in Gedanken. | Du weißt jetzt: Senkrecht zueinander heißt im rechten Winkel, egal in welcher Richtung. |
 | `parallel-gleichlang` | Hält Linien nur für parallel, wenn sie gleich lang sind oder genau untereinander liegen, oder hält Linien für parallel, die sich im Bild nur nicht treffen. | Parallele Linien haben überall den gleichen Abstand. Verlängere sie in Gedanken. | Du weißt jetzt: Parallel heißt überall gleicher Abstand, egal wie lang die Linien sind. |
-| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien treffen sich nie. | Du hältst senkrecht und parallel jetzt auseinander. |
+| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand. | Du hältst senkrecht und parallel jetzt auseinander. |
 | `koord-vertauscht` | Vertauscht im Koordinatensystem die beiden Koordinaten (erst nach oben, dann nach rechts). | Die erste Zahl sagt, wie weit es nach rechts geht. Die zweite Zahl sagt, wie weit es nach oben geht. | Du gehst im Koordinatensystem jetzt erst nach rechts und dann nach oben. |
 | `koord-ab-eins` | Beginnt im Koordinatensystem bei 1 statt bei 0 zu zählen und landet ein Kästchen daneben. | Die Achsen beginnen bei 0. Zähle die Schritte, nicht die Linien. | Du beginnst im Koordinatensystem jetzt bei 0 zu zählen. |
 | `abstand-schraeg` | Misst den Abstand zu einer Geraden schräg statt auf der Senkrechten. | Der Abstand ist der kürzeste Weg. Er steht immer senkrecht auf der Geraden. | Du misst den Abstand jetzt auf dem kürzesten Weg, im rechten Winkel zur Linie. |
@@ -10755,13 +10755,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `komma-falsch-gelesen` | Liest die Stellen nach dem Komma falsch (3,5 € als 3 € 5 ct, 1,5 km als 1 km 5 m). | Was bedeuten die Ziffern nach dem Komma? Schreibe die Größe mit zwei Einheiten. | Du liest die Ziffern nach dem Komma jetzt richtig. |
 | `masszahlen-addiert` | Verrechnet die Zahlen verschiedener Einheiten, ohne umzuwandeln (2 m und 50 cm als 52). | Die Einheiten sind verschieden. Wandle zuerst in dieselbe Einheit um. | Du wandelst jetzt erst in dieselbe Einheit um und rechnest dann. |
 | `einheit-fehlt` | Gibt die Einheit nicht an oder wählt eine Einheit, die nicht zur Größe passt. | Zu einer Größe gehört eine Einheit. Welche passt hier? | Du schreibst jetzt zu jeder Größe die passende Einheit. |
-| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt auf dem Weg zur Wirklichkeit oder umgekehrt). | In Wirklichkeit ist alles größer als auf der Karte. Passt dein Ergebnis dazu? | Du weißt jetzt: Von der Karte zur Wirklichkeit rechnest du mal. |
+| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt). | Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu? | Du rechnest beim Maßstab jetzt in die richtige Richtung. |
 | `massstab-einheit` | Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um. | Dein Ergebnis steht noch in der Einheit der Karte. Wandle es in die gefragte Einheit um. | Du wandelst beim Maßstab das Ergebnis jetzt in die passende Einheit um. |
 | `groesse-ohne-vorstellung` | Hat keine tragfähige Vorstellung von der Größe und wählt eine unpassende Einheit oder Zahl. | Vergleiche mit etwas, das du kennst: Eine Tür ist 2 m hoch, eine Tafel Schokolade wiegt 100 g. | Du vergleichst eine Größe jetzt mit Dingen aus dem Alltag. |
 | `vergleich-nicht-genutzt` | Nennt beim Schätzen nur die Vergleichsgröße oder nur, wie oft sie hineinpasst. | Wie oft passt die Vergleichsgröße hinein? Rechne dann mal. | Du rechnest beim Schätzen jetzt mit der Vergleichsgröße weiter. |
 | `sach-frage-verfehlt` | Rechnet richtig, beantwortet aber nicht die gestellte Frage (nennt ein Zwischenergebnis oder eine andere Größe). | Lies die Frage noch einmal. Was genau ist gesucht? | Du liest am Ende jetzt noch einmal die Frage und prüfst deine Antwort. |
 | `rueckgeld-preis` | Nennt beim Rückgeld den Preis oder zählt zusammen, statt abzuziehen. | Rückgeld ist das, was übrig bleibt: der gegebene Betrag minus der Preis. | Du rechnest das Rückgeld jetzt als Unterschied aus. |
-| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht einmal ganz durch den Kreis. | Du hältst Radius und Durchmesser jetzt auseinander. |
+| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie. | Du hältst Radius und Durchmesser jetzt auseinander. |
 | `kreis-mittelpunkt` | Zeichnet den Kreis nicht um den verlangten Mittelpunkt oder misst den Radius nicht vom Mittelpunkt aus. | Die Zirkelspitze gehört in den Mittelpunkt. Jeder Punkt der Kreislinie ist gleich weit davon entfernt. | Du setzt den Zirkel jetzt im Mittelpunkt ein. |
 | `winkel-schenkellaenge` | Hält einen Winkel für größer, weil seine Schenkel länger sind oder sein Bogen größer gezeichnet ist. | Die Größe eines Winkels hängt nicht von der Länge der Schenkel ab. Schau, wie weit sich die Schenkel öffnen. | Du weißt jetzt: Lange Schenkel machen einen Winkel nicht größer. |
 | `winkel-bezeichnung` | Liest die Bezeichnung eines Winkels falsch (Scheitel nicht in der Mitte von ∢ASB, Scheitel und Schenkel verwechselt). | Der Scheitel ist der Punkt, in dem beide Schenkel beginnen. In einem Winkelnamen aus drei Buchstaben steht er in der Mitte. | Du liest Namen von Winkeln jetzt richtig. |
@@ -10781,7 +10781,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gleicher-umfang-gleiche-flaeche` | Meint, dass Figuren mit gleichem Umfang auch gleich großen Flächeninhalt haben (oder umgekehrt). | Zähle bei beiden Figuren nach. Ein langes, schmales Rechteck kann denselben Umfang haben wie ein Quadrat und trotzdem viel kleiner sein. | Du weißt jetzt: Gleicher Umfang heißt nicht gleich große Fläche. |
 | `umfang-halb` | Rechnet beim Umfang nur a + b statt 2 · a + 2 · b und vergisst die beiden anderen Seiten. | Ein Rechteck hat vier Seiten. Zwei sind a lang, zwei sind b lang. | Du zählst beim Umfang jetzt alle vier Seiten. |
 | `randkaestchen-gezaehlt` | Zählt beim Umfang die Kästchen am Rand statt der Kästchenseiten auf dem Rand. | Fahre mit dem Finger auf dem Rand entlang und zähle die Kästchenseiten. An einer Ecke zählen zwei Seiten. | Du zählst beim Umfang jetzt die Kästchenseiten am Rand. |
-| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Einheit mit ², zum Beispiel cm². Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
+| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
 | `umrechnungszahl-flaeche` | Wandelt Flächeneinheiten mit der Umrechnungszahl 10 oder 1000 um statt mit 100. | Bei Flächen ist die Umrechnungszahl 100: 1 cm² sind 100 mm², 1 m² sind 100 dm². | Du nimmst bei Flächen jetzt die Umrechnungszahl 100. |
 | `einheiten-gemischt-multipliziert` | Multipliziert Seiten in verschiedenen Einheiten, ohne umzuwandeln (2 m · 50 cm = 100). | Die Seiten haben verschiedene Einheiten. Wandle zuerst beide in dieselbe Einheit um. | Du wandelst die Seiten jetzt erst in dieselbe Einheit um. |
 | `innere-linie-im-umfang` | Zählt bei zusammengesetzten Figuren Linien im Inneren zum Umfang. | Der Umfang ist nur der äußere Rand. Die Linien, mit denen du zerlegt hast, gehören nicht dazu. | Du zählst beim Umfang jetzt nur den äußeren Rand. |
@@ -10792,7 +10792,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `bruch-ungleiche-teile` | Zählt ungleich große Teile als Bruchteil. | Ein Bruch braucht gleich große Teile. Schau genau hin: Sind alle Teile gleich groß? | Du achtest jetzt auf gleich große Teile. |
 | `bruch-nenner-groesse` | Hält den Bruch mit dem größeren Nenner für größer (ein Achtel größer als ein Viertel). | Bei mehr Teilen wird jedes Teil kleiner. Stell dir eine Pizza für 4 und eine für 8 Kinder vor. | Du weißt jetzt: Ein größerer Nenner macht die Teile kleiner. |
 | `bruchteil-zaehler-vergessen` | Teilt beim Bruchteil einer Größe nur durch den Nenner und nimmt nicht mit dem Zähler mal. | Du hast erst einen Teil. Wie viele Teile sind gemeint? Nimm mit dem Zähler mal. | Du nimmst nach dem Teilen jetzt noch mit dem Zähler mal. |
-| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Teil davon? Das Ganze ist größer als sein Teil. | Du hältst das Ganze und den Teil jetzt auseinander. |
+| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist. | Du hältst das Ganze und den Teil jetzt auseinander. |
 | `dezimal-wie-natuerlich` | Liest die Nachkommastellen wie eine natürliche Zahl (0,15 größer als 0,5, weil 15 größer als 5 ist). | Vergleiche Stelle für Stelle: zuerst die Zehntel, dann die Hundertstel. | Du vergleichst Dezimalzahlen jetzt Stelle für Stelle. |
 | `dezimal-stelle` | Verwechselt die Stellen nach dem Komma (0,5 als fünf Hundertstel, 0,05 als fünf Zehntel). | Die erste Stelle nach dem Komma sind die Zehntel, die zweite die Hundertstel. | Du hältst Zehntel und Hundertstel jetzt auseinander. |
 | `dezimal-endnull` | Meint, eine Null am Ende ändere den Wert der Dezimalzahl (0,50 größer als 0,5). | 0,5 und 0,50 sind gleich viel: 5 Zehntel sind 50 Hundertstel. | Du weißt jetzt: Eine Null am Ende ändert die Dezimalzahl nicht. |
@@ -10801,7 +10801,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `erweitern-addiert` | Zählt beim Erweitern dieselbe Zahl zu Zähler und Nenner dazu, statt malzunehmen (aus drei Vierteln werden fünf Sechstel). | Beim Erweitern nimmst du Zähler und Nenner mit derselben Zahl mal. Dazuzählen ändert den Wert. | Du nimmst beim Erweitern jetzt mal und zählst nichts dazu. |
 | `erweitern-kuerzen-verwechselt` | Verwechselt Erweitern und Kürzen oder rechnet in die falsche Richtung. | Erweitern heißt malnehmen: Die Zahlen werden größer. Kürzen heißt teilen: Die Zahlen werden kleiner. | Du weißt jetzt: Erweitern heißt malnehmen und Kürzen heißt teilen. |
 | `kuerzen-nicht-vollstaendig` | Kürzt nicht vollständig: Zähler und Nenner haben noch einen gemeinsamen Teiler. | Prüfe noch einmal: Lassen sich Zähler und Nenner noch durch dieselbe Zahl teilen? | Du kürzt jetzt so weit wie möglich. |
-| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche nur über die Zähler oder die Zahlen einzeln, ohne auf die Größe der Teile zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
+| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
 | `gemischt-umwandeln` | Wandelt gemischte Zahl und Bruch falsch um: schreibt die Ziffern nebeneinander oder zählt die Ganzen nur zum Zähler dazu. | Ein Ganzes hat so viele Teile, wie der Nenner sagt. Rechne die Ganzen zuerst in solche Teile um. | Du rechnest die Ganzen jetzt erst in Bruchteile um. |
 | `bruchstrahl-striche` | Zählt am Zahlenstrahl die Teilstriche statt der Abstände und nennt deshalb einen falschen Nenner. | Zähle die Abstände von 0 bis 1, nicht die Striche. So viele Teile hat das Ganze. | Du zählst am Zahlenstrahl jetzt die Abstände bis zur 1. |
 | `bruch-add-zaehler-nenner` | Addiert oder subtrahiert Zähler und Nenner getrennt (ein Halbes plus ein Drittel als zwei Fünftel). | Der Nenner sagt nur, wie groß die Teile sind. Er wird nicht mitgerechnet. Sind die Brüche gleichnamig? | Du lässt beim Addieren jetzt den Nenner stehen und rechnest nur mit den Zählern. |
@@ -10881,7 +10881,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `einheit-art` | Wählt eine Einheit der falschen Art: cm² für ein Volumen, cm³ oder cm für eine Fläche. | Eine Länge misst du in cm, eine Fläche in cm², ein Volumen in cm³ oder in Litern. Welche Einheit passt hier? | Du nimmst jetzt cm² für Flächen und cm³ für Volumen. |
 | `einheit-verlangt` | Gibt das richtige Ergebnis in einer anderen Einheit an als verlangt. | Der Wert stimmt. Lies noch einmal, in welcher Einheit das Ergebnis stehen soll. | Du gibst das Ergebnis jetzt in der verlangten Einheit an. |
 | `volumen-kanten-addiert` | Addiert beim Volumen die drei Kantenlängen, statt sie zu multiplizieren. | Beim Volumen nimmst du mal: Länge mal Breite mal Höhe. | Du nimmst die drei Kanten beim Volumen jetzt mal. |
-| `einheiten-nicht-angeglichen` | Rechnet mit Kantenlängen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm). | Schau auf die Einheiten der Kanten. Wandle zuerst alle Längen in dieselbe Einheit um. | Du bringst jetzt alle Längen auf dieselbe Einheit, bevor du rechnest. |
+| `einheiten-nicht-angeglichen` | Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg). | Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um. | Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest. |
 | `klebeflaeche-mitgezaehlt` | Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen. | Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teile sich berühren, ist keine Oberfläche. | Du zählst beim Oberflächeninhalt jetzt nur die Flächen außen. |
 | `liter-nicht-dm3` | Weiß nicht, dass 1 Liter 1 dm³ ist, oder setzt 1 Liter mit 1 cm³ oder 1 m³ gleich. | 1 Liter ist 1 dm³: ein Würfel mit 10 cm Kante. 1 Milliliter ist 1 cm³. | Du weißt jetzt: 1 Liter ist 1 dm³. |
 | `deckel-mitgerechnet` | Rechnet bei einem offenen Körper (ohne Deckel) alle sechs Flächen. | Lies noch einmal: Welche Fläche fehlt? Sie gehört nicht dazu. | Du lässt die offene Fläche jetzt weg. |
@@ -10947,6 +10947,10 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
 | `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
 | `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
+| `grenzen-mitgezaehlt` | Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben. | Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann. | Du zählst jetzt genau ab, welche Zahlen dazugehören. |
+| `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
+| `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
+| `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

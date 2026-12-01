@@ -5,7 +5,7 @@
 import { sechs, zahl, auswahl, opt, B, N, U, HILFSZAHL, Z, h1, h2, h3, fehlerliste, kind } from '../werkzeug.mjs';
 import { zz, wahl, mische, suche, W, bildAus, reihe, GRIECH, richtungFuer, art, ARTNAME } from './5-7-winkel.mjs';
 
-const FV_ART = (richtig, falsch) => (richtig === 'recht' ? 'rechter-winkel-lage' : ['gestreckt', 'voll'].includes(richtig) || ['gestreckt', 'voll'].includes(falsch) ? 'gestreckt-kein-winkel' : richtig === 'überstumpf' ? 'ueberstumpf-klein' : 'winkelart-grenze');
+const FV_ART = (richtig, falsch) => (richtig === 'recht' ? 'rechter-winkel-lage' : ['gestreckt', 'voll'].includes(richtig) ? 'gestreckt-kein-winkel' : richtig === 'überstumpf' ? 'ueberstumpf-klein' : 'winkelart-grenze');
 const optArten = (g, arten) => arten.map((x) => opt(ARTNAME[x], x === art(g), x === art(g) ? undefined : FV_ART(art(g), x)));
 // Größen je Winkelart (in ganzen Grad; auf F und G in Zehner- oder Fünferschritten).
 const GROESSE = {

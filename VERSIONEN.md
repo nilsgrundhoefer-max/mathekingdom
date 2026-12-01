@@ -8,6 +8,25 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.80 vom 01.12.2026
+
+### Schüler
+
+- Viele Hinweise nach einem Fehler passen jetzt besser zu deinem Fehler, zum Beispiel beim Runden, beim Maßstab und bei Brüchen.
+- Tipps und Lösungsschritte nennen jetzt die Zahlen aus deiner Aufgabe. Wo ein allgemeines Beispiel steht, steht „zum Beispiel“ dabei.
+- In Klasse 6 gehört der Dreisatz jetzt für alle zum Kapitel „Zuordnungen“.
+- In Klasse 7 steht beim Teilen durch einen Term eine Klammer: 30ab : (6a).
+
+### Lehrkraft
+
+- Zweite von drei Versionen zum Audit aus Lehrersicht (ADR 0067): Texte und Zuordnungen.
+- Fehlvorstellungskatalog: Die fachlich falschen oder zu engen Hinweise sind korrigiert (Ganzes und Teil, Maßstab, Rechengesetze, parallel, Durchmesser, Flächeneinheit, Runden, Einheiten angleichen, Sachaufgabe, Zahlenstrahl, römische Zeichen, Bruchvergleich).
+- Vier neue Fehlvorstellungen ersetzen unpassende Sammeletiketten: „Grenzen mitgezählt“, „Angaben vertauscht“, „Vorzahlen multipliziert“ und „Ergebnis nicht gerundet“. „Sonderfall übersehen“ und „gestreckter Winkel“ hängen nur noch an Antworten, die dazu passen.
+- Einzelne Aufgaben korrigiert, unter anderem 7.6.3-A1-G-06 (ein Fehlschluss galt als richtig), 7.3.3-P2 (Division durch ein Produkt ohne Klammer, Merkzettel), Tipps mit Zahlen aus anderen Aufgaben in 5.2, 5.6, 6.1, 6.7 und 7.6 und allgemeine Lösungsschritte in 7.4, 7.5 und 7.8.
+- Klasse 6: Der Meilenstein 6.7.6 „Dreisatz“ ist für alle Niveaustufen Pflicht. Kinder mit Zielniveau F oder G, die das Kapitel schon als geschafft hatten, bekommen ihn jetzt angeboten.
+- Bei den übrigen Meilensteinen mit „Pflicht ab M“ (6.3.2, 6.3.3, 7.2.1, 7.2.5) nennt der Impuls „Kapitel fertig“ die Kinder, die den Meilenstein nicht bearbeitet haben.
+- Vier neue Prüfungen in der Testreihe schützen künftige Kapitel: Zahlen im Lösungsschritt stammen aus der Aufgabe, kein ausgerechnetes Beispiel wortgleich bei mehreren Aufgaben, jede Fehlvorstellung nur in geprüften Kapiteln und nur an passenden Aufgaben.
+
 ## 0.79 vom 01.12.2026
 
 ### Schüler

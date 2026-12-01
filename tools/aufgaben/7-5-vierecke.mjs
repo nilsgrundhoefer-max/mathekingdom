@@ -25,6 +25,8 @@ export const IM = { Quadrat: 'Im Quadrat', Rechteck: 'Im Rechteck', Raute: 'In d
 export const AUCH = { Quadrat: ['Rechteck', 'Raute', 'Parallelogramm', 'Drachenviereck', 'Trapez', 'Viereck'], Rechteck: ['Parallelogramm', 'Trapez', 'Viereck'], Raute: ['Parallelogramm', 'Drachenviereck', 'Trapez', 'Viereck'],
   Parallelogramm: ['Trapez', 'Viereck'], Drachenviereck: ['Viereck'], Trapez: ['Viereck'], Viereck: [] };
 export const istAuch = (x, y) => x === y || AUCH[x].includes(y);
+// Version 0.80: „Sonderfall übersehen“ nur, wenn der gewählte Name im Haus der Vierecke mit dem richtigen verwandt ist.
+export const fvVerwandt = (n, typ) => (AUCH[n] && AUCH[typ] && (istAuch(n, typ) || istAuch(typ, n)) ? 'sonderfall-uebersehen' : 'viereck-eigenschaft');
 // Name aus Klasse 5 („Drachen“) in der Sprache von Klasse 7.
 export const FUER = { Quadrat: 'jedes Quadrat', Rechteck: 'jedes Rechteck', Raute: 'jede Raute', Parallelogramm: 'jedes Parallelogramm', Drachenviereck: 'jedes Drachenviereck', Trapez: 'jedes Trapez', 'gleichschenkliges Trapez': 'jedes gleichschenklige Trapez' };
 export const K7 = (n) => (n === 'Drachen' ? 'Drachenviereck' : n);

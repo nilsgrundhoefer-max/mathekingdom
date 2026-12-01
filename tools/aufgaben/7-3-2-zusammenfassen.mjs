@@ -21,7 +21,7 @@ export function zusammenfassen() {
       return luecken(Z('Fasse zusammen.', `${mehr(n, 'x').join(' + ')} = {{a}} · x`), { a: lk(n, [[1, 'variable-als-gegenstand']]) }, hF, { bild: SB(mehr(n, 'x'), '?'), nachweis: LUECKEN }); },
     () => { const a = zz(2, 5), b = zz(2, 4);
       if (a + b > 8 || a === b) return null;
-      return luecken(Z('Fasse zusammen.', `${a} · x + ${b} · x = {{a}} · x`), { a: lk(a + b, [[a * b, 'begriffe-verwechselt']]) }, hF, { bild: SB(mehr(a + b, 'x'), '?'), nachweis: LUECKEN }); },
+      return luecken(Z('Fasse zusammen.', `${a} · x + ${b} · x = {{a}} · x`), { a: lk(a + b, [[a * b, 'vorzahlen-multipliziert']]) }, hF, { bild: SB(mehr(a + b, 'x'), '?'), nachweis: LUECKEN }); },
     () => { const a = zz(2, 4), b = zz(2, 3), c = zz(2, 9), aus = `${a} · x + ${b} · x + ${c}`;
       return gw(Z('Fasse zusammen.', aus), aus, tm(a + b, 'x', c, ''), [[tm(a + b + c, 'x'), 'term-ungleichartig'], [`${a + b} + x + ${c}`, 'term-aneinandergereiht']], hF, { bild: SB([...mehr(a + b, 'x'), c], '?') }, { fertig: true }); },
     () => { const a = zz(4, 7), b = zz(1, a - 2);
@@ -34,7 +34,7 @@ export function zusammenfassen() {
   const hG = H('G', 'Gleichartig sind Glieder mit derselben Variable. Fasse sie zusammen. Zahlen ohne Variable fasst du für sich zusammen.', ['3x + 5 + 4x = 7x + 5.', '6x + 1 + 2x = 8x + 1.'], 'Unterstreiche alle Glieder mit der Variable. Addiere ihre Zahlen. Rechne dann die übrigen Zahlen zusammen.');
   S(A1, 'G', [
     () => { const a = zz(2, 6), b = zz(2, 6), c = zz(2, 9), aus = t(a, 'a', c, '', b, 'a');
-      return term(Z('Fasse zusammen.', aus), tf(a, 'a', c, '', b, 'a'), ['a'], [[t(a + b + c, 'a'), 'term-ungleichartig'], [t(a * b, 'a', c, ''), 'begriffe-verwechselt']], hG, { nachweis: AUS(aus) }); },
+      return term(Z('Fasse zusammen.', aus), tf(a, 'a', c, '', b, 'a'), ['a'], [[t(a + b + c, 'a'), 'term-ungleichartig'], [t(a * b, 'a', c, ''), 'vorzahlen-multipliziert']], hG, { nachweis: AUS(aus) }); },
     () => { const a = zz(2, 4), b = zz(2, 3), c = zz(2, 9), d = zz(2, 9);
       return luecken(Z('Fasse zusammen.', `${t(a, 'x', c, '', b, 'x', d, '')} = {{a}}x + {{b}}`), { a: lk(a + b, [[a + b + c + d, 'term-ungleichartig']]), b: lk(c + d, [[a + b + c + d, 'term-ungleichartig']]) }, hG, { bild: SB([...mehr(a, 'x'), c, ...mehr(b, 'x'), d]), nachweis: LUECKEN }); },
     () => { const a = zz(5, 9), b = zz(2, a - 2), c = zz(5, 9), d = zz(1, c - 1), aus = t(a, 'x', c, '', -b, 'x', -d, '');
@@ -42,7 +42,7 @@ export function zusammenfassen() {
     () => { const a = zz(2, 5), aus = `x + ${a}x + x`;
       return term(Z('Fasse zusammen.', aus), t(a + 2, 'x'), X, [[t(a, 'x'), 'variable-als-gegenstand'], [t(a + 1, 'x'), 'sach-schritt-vergessen']], H('G', 'Ein x allein zählt wie 1x.', ['x + 2x = 3x. Das einzelne x zählt einmal.', 'x + 7x = 8x. Das einzelne x zählt einmal.'], 'Schreibe vor jedes einzelne x eine 1. Addiere dann die Zahlen vor dem x.'), { bild: SB(mehr(a + 2, 'x'), '?'), nachweis: AUS(aus) }); },
     () => { const a = zz(2, 5), b = zz(2, 4), c = zz(2, 8), d = zz(1, 6), aus = t(a, 'x', c, '', b, 'x', d, '');
-      return gw(Z('Wähle den Term mit demselben Wert.', aus), aus, t(a + b, 'x', c + d, ''), [[t(a + b + c + d, 'x'), 'term-ungleichartig'], [t(a + c, 'x', b + d, ''), 'term-ungleichartig'], [t(a * b, 'x', c + d, ''), 'begriffe-verwechselt']], hG, { bild: SB([...mehr(a, 'x'), c, ...mehr(b, 'x'), d]) }); },
+      return gw(Z('Wähle den Term mit demselben Wert.', aus), aus, t(a + b, 'x', c + d, ''), [[t(a + b + c + d, 'x'), 'term-ungleichartig'], [t(a + c, 'x', b + d, ''), 'term-ungleichartig'], [t(a * b, 'x', c + d, ''), 'vorzahlen-multipliziert']], hG, { bild: SB([...mehr(a, 'x'), c, ...mehr(b, 'x'), d]) }); },
     () => { const a = zz(5, 9), b = zz(2, a - 2), c = zz(2, 9), k = kind(), von = t(a, 'x', c, '', -b, 'x');
       return fehlersuche(rechnung(k, von, t(a - b + c, 'x')), von, t(a - b + c, 'x'), t(a - b, 'x', c, ''), 'term-ungleichartig', [[t(a + b, 'x', c, ''), 'sub-addiert']], hG); },
   ]);
@@ -66,7 +66,7 @@ export function zusammenfassen() {
   S(A1, 'E', [
     () => { const n = wahl([2, 4]), a = wahl([1, 3]), b = n * zz(1, 2) - a + (n === 4 ? 0 : 0), c = zz(1, 6), d = zz(c + 1, 9), aus = `${a}⁄${n}x + ${c} + ${b}⁄${n}x − ${d}`;
       if (b <= 0 || (a + b) % n !== 0 || b % n === 0) return null;
-      return term(`Fasse zusammen: ${aus}`, t((a + b) / n, 'x', c - d, ''), X, [[t(a + b, 'x', c - d, ''), 'begriffe-verwechselt'], [t((a + b) / n, 'x', c + d, ''), 'sub-addiert'], [t((a + b) / n, 'x', d - c, ''), 'vorzeichen-vergessen']], H('E', hE), { nachweis: AUS(aus) }); },
+      return term(`Fasse zusammen: ${aus}`, t((a + b) / n, 'x', c - d, ''), X, [[t(a + b, 'x', c - d, ''), 'sach-schritt-vergessen'], [t((a + b) / n, 'x', c + d, ''), 'sub-addiert'], [t((a + b) / n, 'x', d - c, ''), 'vorzeichen-vergessen']], H('E', hE), { nachweis: AUS(aus) }); },
     () => { const a = zz(4, 7), b = zz(2, a - 2), c = zz(2, 5), d = zz(2, 5), aus = `${a}x² + ${c}x − ${b}x² + ${d}x`;
       return term(`Fasse zusammen: ${aus}`, `${a - b}x² + ${c + d}x`, X, [[`${a - b + c + d}x²`, 'term-ungleichartig'], [`${a - b + c + d}x`, 'term-ungleichartig'], [`${a + b}x² + ${c + d}x`, 'sub-addiert']], H('E', hE), { hoch: 2, nachweis: AUS(aus) }); },
     () => { const a = zz(3, 6), c = zz(2, 8), aus = t(a, 'x', -c, '');
@@ -91,7 +91,7 @@ export function zusammenfassen() {
       return luecken(Z('Fasse den Umfang des Rechtecks zusammen.', `x + ${c} + x + ${c} = {{a}} · x + {{b}}`), { a: lk(2, [[1, 'umfang-halb']]), b: lk(2 * c, [[c, 'umfang-halb']]) }, hU('F'), { bild: RECHTECK('x', c), nachweis: LUECKEN }); },
     () => gw(Z('Das Dreieck hat drei gleich lange Seiten.', 'Wähle den Term für den Umfang.'), 'bild', '3 · x', [['3 + x', 'term-aneinandergereiht'], ['x', 'variable-als-gegenstand']], hU('F'), { bild: GLEICHSEITIG('x') }),
     () => { const c = zz(3, 9);
-      return luecken(Z('Vier Seiten der Figur sind gleich lang.', 'Ergänze den Term für den Umfang.', '{{a}} · x + {{b}}'), { a: lk(4, [[5, 'term-ungleichartig']]), b: lk(c, [[4, 'begriffe-verwechselt']]) }, hU('F'), { bild: HAUS('x', c), nachweis: [{ art: 'bildluecken', term: '{{a}} · x + {{b}}' }] }); },
+      return luecken(Z('Vier Seiten der Figur sind gleich lang.', 'Ergänze den Term für den Umfang.', '{{a}} · x + {{b}}'), { a: lk(4, [[5, 'term-ungleichartig']]), b: lk(c, [[4, 'angaben-vertauscht']]) }, hU('F'), { bild: HAUS('x', c), nachweis: [{ art: 'bildluecken', term: '{{a}} · x + {{b}}' }] }); },
     () => { const k = kind();
       return fehlersuche(Z('Das Viereck hat vier gleich lange Seiten.', `${k} rechnet für den Umfang: x + x + x + x = 4 + x.`, 'Beurteile die Rechnung.'), 'x + x + x + x', '4 + x', '4 · x', 'term-aneinandergereiht', [['4', 'variable-als-gegenstand']], hU('F'), { bild: QUADRAT('x') }); },
   ]);
@@ -109,7 +109,7 @@ export function zusammenfassen() {
     () => { const c = zz(2, 9), k = kind();
       return fehlersuche(Z(`${k} rechnet für den Umfang: x + ${c} + x + ${c} = 2x + ${c}.`, 'Beurteile die Rechnung.'), `x + ${c} + x + ${c}`, t(2, 'x', c, ''), t(2, 'x', 2 * c, ''), 'sach-schritt-vergessen', [[t(2 + 2 * c, 'x'), 'term-ungleichartig']], hU('G'), { bild: RECHTECK('x', c) }); },
   ]);
-  const hMV = H('M', 'Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen.', null, 'Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen.');
+  const hMV = H('M', 'Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen.', null, 'Markiere jede Sorte in einer eigenen Farbe: zum Beispiel die Glieder mit a, die Glieder mit b und die Zahlen.');
   S(A2, 'M', [
     () => { const a = zz(2, 6), b = zz(2, 6), c = zz(2, 6), aus = t(a, 'a', b, 'b', c, 'a', 1, 'b');
       return term(`Fasse zusammen: ${aus}`, t(a + c, 'a', b + 1, 'b'), AB, [[t(a + b + c + 1, 'ab'), 'term-ungleichartig'], [t(a + c, 'a', b, 'b'), 'variable-als-gegenstand'], [t(a + b, 'a', c + 1, 'b'), 'term-ungleichartig']], hMV, { nachweis: AUS(aus) }); },
@@ -125,7 +125,7 @@ export function zusammenfassen() {
   ]);
   S(A2, 'E', [
     () => { const a = wahl([1, 3]), b = wahl([1, 3, 5]), c = zz(2, 4), d = zz(c + 1, 8), aus = `${a}⁄2a + ${c}b + ${b}⁄2a − ${d}b`;
-      return term(`Fasse zusammen: ${aus}`, t((a + b) / 2, 'a', c - d, 'b'), AB, [[t(a + b, 'a', c - d, 'b'), 'begriffe-verwechselt'], [t((a + b) / 2, 'a', c + d, 'b'), 'sub-addiert'], [t((a + b) / 2, 'a', d - c, 'b'), 'vorzeichen-vergessen']], H('E', 'Addiere die Brüche vor a: gleiche Nenner, Zähler addieren. Fasse a und b getrennt zusammen.'), { nachweis: AUS(aus) }); },
+      return term(`Fasse zusammen: ${aus}`, t((a + b) / 2, 'a', c - d, 'b'), AB, [[t(a + b, 'a', c - d, 'b'), 'sach-schritt-vergessen'], [t((a + b) / 2, 'a', c + d, 'b'), 'sub-addiert'], [t((a + b) / 2, 'a', d - c, 'b'), 'vorzeichen-vergessen']], H('E', 'Addiere die Brüche vor a: gleiche Nenner, Zähler addieren. Fasse a und b getrennt zusammen.'), { nachweis: AUS(aus) }); },
     () => { const a = zz(2, 4), b = zz(2, 5), c = zz(2, 4), aus = `a² + ${b}ab − ${a + 1}a² + ${c}ab + b²`;
       return term(`Fasse zusammen: ${aus}`, `−${a}a² + ${b + c}ab + b²`, AB, [[`${a + 2}a² + ${b + c}ab + b²`, 'sub-addiert'], [`−${a}a² + ${b + c}ab`, 'sach-schritt-vergessen'], [`${a}a² + ${b + c}ab + b²`, 'vorzeichen-vergessen']], H('E', 'a², ab und b² sind drei verschiedene Sorten. Fasse jede Sorte für sich zusammen.'), { hoch: 2, nachweis: AUS(aus) }); },
     () => { const s = zz(2, 5), h = zz(2, 5);
@@ -135,7 +135,7 @@ export function zusammenfassen() {
     () => { const a = zz(2, 6), b = zz(2, 5), c = zz(2, 5), d = zz(c + 1, 9);
       return luecken(`Ergänze die fehlenden Zahlen: {{a}}a − ${c}b + ${b}a + {{b}}b = ${a + b}a + ${d - c}b`, { a: lk(a, [[a + 2 * b, 'sub-addiert']]), b: lk(d, [[d - 2 * c, 'vorzeichen-vergessen']].filter(([w]) => w > 0)) }, H('E', 'Vergleiche auf beiden Seiten die Glieder mit a und die Glieder mit b getrennt.'), { nachweis: LUECKEN }); },
     () => { const a = zz(2, 4), b = zz(2, 4), k = kind(), v = 2;
-      return auswahl(`${k} behauptet: „${a}a + ${b}b = ${a + b}ab.“ Wähle die beste Begründung.`, [opt(`Die Behauptung ist falsch: Für a = ${v} und b = 1 hat ${a}a + ${b}b den Wert ${a * v + b}, aber ${a + b}ab hat den Wert ${(a + b) * v}.`, true), opt(`Die Behauptung ist richtig: Für a = 1 und b = 1 haben beide Terme den Wert ${a + b}.`, false, 'term-ungleichartig'), opt(`Die Behauptung ist richtig: ${a} + ${b} = ${a + b}, und die Variablen werden nebeneinander geschrieben.`, false, 'term-ungleichartig'), opt(`Die Behauptung ist falsch: Richtig ist ${a}a + ${b}b = ${a * b}ab.`, false, 'begriffe-verwechselt')],
+      return auswahl(`${k} behauptet: „${a}a + ${b}b = ${a + b}ab.“ Wähle die beste Begründung.`, [opt(`Die Behauptung ist falsch: Für a = ${v} und b = 1 hat ${a}a + ${b}b den Wert ${a * v + b}, aber ${a + b}ab hat den Wert ${(a + b) * v}.`, true), opt(`Die Behauptung ist richtig: Für a = 1 und b = 1 haben beide Terme den Wert ${a + b}.`, false, 'term-ungleichartig'), opt(`Die Behauptung ist richtig: ${a} + ${b} = ${a + b}, und die Variablen werden nebeneinander geschrieben.`, false, 'term-ungleichartig'), opt(`Die Behauptung ist falsch: Richtig ist ${a}a + ${b}b = ${a * b}ab.`, false, 'vorzahlen-multipliziert')],
         H('E', 'Ein passendes Beispiel beweist eine Gleichwertigkeit nicht. Ein einziges Gegenbeispiel widerlegt sie.'), { nachweis: FREI(`${a} · ${v} + ${b} · 1 = ${a * v + b}, ${a + b} · ${v} · 1 = ${(a + b) * v}`) }); },
   ]);
 }

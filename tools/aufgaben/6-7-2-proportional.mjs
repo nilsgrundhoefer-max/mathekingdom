@@ -80,7 +80,7 @@ export function proportional6() {
     // Begründen: Welche Bedingung macht die Zuordnung proportional?
     () => { const [a, b] = mische([['Anzahl der Brötchen → Preis', 'Jedes Brötchen kostet gleich viel.'], ['Zeit → Strecke beim Wandern', 'Die Gruppe wandert immer gleich schnell.'], ['Zeit → Wassermenge in der Wanne', 'Das Wasser fließt gleichmäßig.'], ['Anzahl der Pferde → Hafer am Tag', 'Jedes Pferd bekommt gleich viel Hafer.']]);
       return auswahl(Z(`Zuordnung: ${a[0]}.`, 'Kreuze die Bedingung an, unter der diese Zuordnung proportional ist.'), [opt(a[1], true), opt(b[1], false), opt('Beide Werte werden größer.', false, 'je-mehr-proportional'), opt('Die Werte stehen in einer Tabelle.', false)],
-        H('M', 'Proportional ist eine Zuordnung nur, wenn für jede Einheit immer gleich viel dazukommt.', 'Überlege, was sich bei dieser Zuordnung nicht ändern darf.'), { nachweis: [FREI('Bedingung für Proportionalität im Sachzusammenhang')] }); },
+        H('M', 'Proportional ist die Zuordnung nur, wenn zum Doppelten das Doppelte gehört. Dann darf es keinen festen Anteil geben, der immer dazukommt.', 'Überlege, was sich bei dieser Zuordnung nicht ändern darf.'), { nachweis: [FREI('Bedingung für Proportionalität im Sachzusammenhang')] }); },
   ]);
   sechs(P1, 'E', [
     mitQuotient('E', ['kartoffeln', 'aepfel', 'benzin'], [1.5, 2.5, 4], true, [1200, 1600, 2400, 2800]),

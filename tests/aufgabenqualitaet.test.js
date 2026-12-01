@@ -119,3 +119,87 @@ test('Rechenaufgaben mit „ungefähr“ nehmen eine gute Schätzung an, aber ke
   assert.equal(L.pruefeAntwort(a, String(x)).richtig, false, 'nur eine Reihe');
   assert.equal(L.pruefeAntwort(a, String(a.loesung * 2)).richtig, false);
 });
+
+// ---------- Version 0.80 (ADR 0067): zwei Prüfungen aus dem Audit aus Lehrersicht ----------
+// 1. Die Zahlen eines Lösungsschritts kommen aus der Aufgabe. Geprüft werden Lösungsschritte mit einer Rechnung:
+//    Ihre Zahlen müssen mit Zahlen der Aufgabe verwandt sein (gleich, ein Teil ihrer Ziffern, gerundet, verdoppelt
+//    oder halbiert). Ein allgemeines Muster darf nur mit „zum Beispiel“ stehen.
+const zahlenIn = (s) => (String(s).replace(/(\d)[\s  ](?=\d{3}\b)/g, '$1').match(/\d+(?:,\d+)?/g) ?? []);
+const alsZahl = (s) => Number(String(s).replace(',', '.'));
+const FESTE_ZAHLEN = new Set([0, 1, 2, 4, 8, 16, 32, 64, 10, 100, 1000, 180, 90, 360, 60, 24, 12, 7, 365]);
+const verwandt = (x, vonAufgabe) => {
+  const v = alsZahl(x), ziffern = x.replace(',', '');
+  if (FESTE_ZAHLEN.has(v)) return true;
+  return vonAufgabe.some((t) => {
+    const w = alsZahl(t), tz = t.replace(',', '');
+    if (w === v || tz.includes(ziffern) || (tz.replace(/0+$/, '') !== '' && ziffern.replace(/0+$/, '') === tz.replace(/0+$/, ''))) return true;
+    if ([10, 100, 1000, 10000, 100000].some((p) => [Math.round, Math.floor, Math.ceil].some((f) => f(w / p) * p === v))) return true;
+    return Math.abs(w * 2 - v) < 1e-9 || Math.abs(w / 2 - v) < 1e-9;
+  });
+};
+// Bewusste Ausnahmen: Der Lösungsschritt rechnet mit eigenen Probierzahlen oder Zwischenwerten.
+const EIGENE_ZAHLEN = new Set(['5.3.1-K2-M-06', '5.4.4-P2-M-03', '6.2.1-A2-M-02']);
+export function fremdeZahlen(a) {
+  const ls = a.hilfen?.loesungsschritt;
+  if (!ls || /zum Beispiel|z\. B\./.test(ls)) return null;
+  const rechnungen = ls.match(/\(?[−-]?\d[\d\s,]*\)?(?:\s*[a-z]\b)?\s*[+−·:]\s*\(?[−-]?\d[\d\s,]*/g);
+  if (!rechnungen) return null;
+  const { hilfen, id, lernziel, nachweis, afb, niveau, ...rest } = a;
+  const vonAufgabe = zahlenIn(JSON.stringify(rest));
+  if (!vonAufgabe.length) return null;
+  const operanden = [...new Set(rechnungen.flatMap(zahlenIn))];
+  const fremd = operanden.filter((x) => !verwandt(x, vonAufgabe));
+  return fremd.length === operanden.length || (fremd.length >= 2 && fremd.length * 2 >= operanden.length) ? fremd : null;
+}
+test('Lösungsschritt: Die Zahlen einer Rechnung kommen aus der Aufgabe', () => {
+  const funde = aufgaben.filter((a) => !EIGENE_ZAHLEN.has(a.id)).map((a) => [a, fremdeZahlen(a)]).filter(([, f]) => f)
+    .map(([a, f]) => `${a.id}: fremde Zahlen ${f.join(', ')} in „${a.hilfen.loesungsschritt}“`);
+  assert.equal(funde.length, 0, zeige(funde));
+});
+test('Lösungsschritt: Ein ausgerechnetes Beispiel steht nicht wortgleich bei mehreren verschiedenen Aufgaben', () => {
+  const je = new Map();
+  for (const a of aufgaben) {
+    const ls = a.hilfen?.loesungsschritt;
+    if (!ls || !/=/.test(ls) || /zum Beispiel/.test(ls) || zahlenIn(ls).length < 4) continue;
+    if (!je.has(ls)) je.set(ls, []);
+    je.get(ls).push(a);
+  }
+  const funde = [...je].filter(([, l]) => l.length >= 3 && new Set(l.map((a) => zahlenIn(a.text ?? '').join('|'))).size > 1)
+    .map(([ls, l]) => `${l.length} Aufgaben (${l.slice(0, 3).map((a) => a.id).join(', ')}): „${ls}“`);
+  assert.equal(funde.length, 0, zeige(funde));
+});
+
+// 2. Eine Fehlvorstellung hängt nur an einer Antwort, die sie zeigen kann.
+//    a) Jede Fehlvorstellung hat ihre Kapitel (tests/fehlvorstellung-bereiche.json). Taucht sie in einem neuen Kapitel
+//       auf, schlägt der Test an: Dann den Katalogtext gegen die neue Aufgabe lesen und das Kapitel bewusst eintragen.
+//    b) Für einige Fehlvorstellungen muss die Aufgabe selbst zum Text passen (Einheiten, Runden, Kreis, Maßstab).
+const fvDer = (a) => {
+  const s = new Set(JSON.stringify(a).match(/"fehlvorstellung":"[^"]+"/g)?.map((x) => x.split('"')[3]) ?? []);
+  for (const k of ['umgekehrt', 'sonst']) if (typeof a[k] === 'string') s.add(a[k]);
+  return s;
+};
+const BEREICHE = JSON.parse(readFileSync(new URL('./fehlvorstellung-bereiche.json', import.meta.url), 'utf8'));
+const EINHEIT = /(?:\b(?:mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s|ct|a|ha)\b|€|²|³|[Ll]iter|[Mm]inute|[Ss]tunde|[Ss]ekunde|[Mm]eter|[Gg]ramm|Tag|Woche)/;
+const PASST_NUR_ZU = {
+  umrechnungsrichtung: EINHEIT, umrechnungszahl: EINHEIT, 'einheiten-nicht-angeglichen': EINHEIT,
+  'gestreckt-kein-winkel': /180|360|gestreckt|Vollwinkel/i,
+  'falsch-gerundet': /rund|überschl|ungefähr|schätz/i, 'runden-fuenf-ab': /rund|überschl/i,
+  'radius-durchmesser': /Radius|Durchmesser|Kreis|\br\b|\bd\b/,
+  'massstab-verkehrt': /Maßstab|Karte|Plan|Wirklichkeit|Modell|vergrößert|verkleinert/,
+};
+test('Fehlvorstellung: nur in Kapiteln, für die ihr Text geprüft ist', () => {
+  const funde = [];
+  for (const a of aufgaben) {
+    const kap = a.lernziel.split('.').slice(0, 2).join('.');
+    for (const f of fvDer(a)) if (!BEREICHE[f]?.includes(kap)) funde.push(`${a.id}: ${f} ist für Kapitel ${kap} nicht eingetragen`);
+  }
+  assert.equal(funde.length, 0, zeige(funde));
+});
+test('Fehlvorstellung: Die Aufgabe passt zum Text der Fehlvorstellung', () => {
+  const funde = [];
+  for (const a of aufgaben) {
+    const { hilfen, nachweis, ...rest } = a, text = JSON.stringify(rest);
+    for (const f of fvDer(a)) if (PASST_NUR_ZU[f] && !PASST_NUR_ZU[f].test(text)) funde.push(`${a.id}: ${f} passt nicht zur Aufgabe „${(a.text ?? '').replace(/\n/g, ' ').slice(0, 70)}“`);
+  }
+  assert.equal(funde.length, 0, zeige(funde));
+});

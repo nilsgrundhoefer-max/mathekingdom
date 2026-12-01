@@ -111,7 +111,7 @@ export function groessenSchaetzen() {
       { ...(mitTabelle ? { daten: vergleichsTabelle(s.ding, s.art) } : {}), nachweis: [SG({ ding: s.ding })] }); };
   const einheitWaehlen = (anzahl, mitTabelle) => () => { const s = stuetze(), e = einheitVon(s.wert), andere = [...new Set(s.falsch.filter((f) => zahlVon(f) === zahlVon(s.wert)).map(einheitVon))].filter((x) => x !== e);
     if (andere.length < anzahl - 1) return null;
-    return auswahl(Z(mitTabelle && 'Schau in die Tabelle.', 'Welche Einheit passt?', s.satz.replace('▢', `${zahlVon(s.wert)} ▢`)), [opt(e, true), ...andere.slice(0, anzahl - 1).map((x) => opt(x, false, 'groesse-ohne-vorstellung'))],
+    return auswahl(Z(mitTabelle && 'Die Tabelle zeigt die Einheiten.', 'Welche Einheit passt?', s.satz.replace('▢', `${zahlVon(s.wert)} ▢`)), [opt(e, true), ...andere.slice(0, anzahl - 1).map((x) => opt(x, false, 'groesse-ohne-vorstellung'))],
       anzahl <= 3 ? h3('Setze jede Einheit ein. Was kann stimmen?', 'Eine Tür ist 2 ▢ hoch. 2 cm ist viel zu klein, 2 km viel zu groß. Es passt 2 m.', 'Stell dir die Größe mit jeder Einheit vor.') : h2('Setze jede Einheit ein. Was kann stimmen?', 'Stell dir die Größe mit jeder Einheit vor.'),
       { ...(mitTabelle ? { daten: EINHEITEN_TABELLE } : {}), nachweis: [SG({ ding: s.ding, zahl: zahlVon(s.wert) })] }); };
   const groesseZuDing = (anzahl, mitTabelle) => () => { const art = wahl(['laenge', 'gewicht', 'zeit']), liste = mische(STUETZ[art]), [ding, , , wert] = liste[0];
@@ -119,11 +119,11 @@ export function groessenSchaetzen() {
     const klein = (w) => zahlVon(w) * FAKTOR[einheitVon(w)], andere = liste.slice(1).filter(([, , , w]) => klein(w) > klein(wert) * 3 || klein(w) * 3 < klein(wert)).slice(0, anzahl - 1);
     if (andere.length < anzahl - 1) return null;
     const verb = art === 'laenge' ? 'ist ungefähr' : art === 'gewicht' ? 'wiegt ungefähr' : 'dauert ungefähr';
-    return auswahl(Z(mitTabelle && 'Schau in die Tabelle.', `Was ${verb} ${wert}${art === 'laenge' ? ' lang oder hoch' : ''}?`), [opt(ding, true), ...andere.map(([d]) => opt(d, false, 'groesse-ohne-vorstellung'))],
+    return auswahl(Z(mitTabelle && 'Die Tabelle zeigt die Einheiten.', `Was ${verb} ${wert}${art === 'laenge' ? ' lang oder hoch' : ''}?`), [opt(ding, true), ...andere.map(([d]) => opt(d, false, 'groesse-ohne-vorstellung'))],
       anzahl <= 3 ? h3(TIPP_S, 'Was wiegt ungefähr 1 kg? Ein Liter Milch. Ein Auto ist viel schwerer.', 'Stell dir jedes Ding vor. Ist es viel kleiner oder viel größer?') : anzahl === 4 ? h2(TIPP_S, 'Stell dir jedes Ding vor. Ist es viel kleiner oder viel größer?') : h1(TIPP_S),
       { ...(mitTabelle ? { daten: EINHEITEN_TABELLE } : {}), nachweis: [SG({ groesse: wert })] }); };
   const zuordnung = (anzahl, arten, mitTabelle) => () => { const p = paare(anzahl, arten);
-    return zuordnen(Z(mitTabelle && 'Schau in die Tabelle.', 'Was passt zusammen?'), p, anzahl <= 3 ? h3(TIPP_S, 'Eine Tafel Schokolade wiegt 100 g. Ein Auto wiegt 1 t.', 'Achte zuerst auf die Einheit: Länge, Gewicht oder Zeit?') : anzahl === 4 ? h2(TIPP_S, 'Achte zuerst auf die Einheit: Länge, Gewicht oder Zeit?') : h1(TIPP_S),
+    return zuordnen(Z(mitTabelle && 'Die Tabelle zeigt die Einheiten.', 'Was passt zusammen?'), p, anzahl <= 3 ? h3(TIPP_S, 'Eine Tafel Schokolade wiegt 100 g. Ein Auto wiegt 1 t.', 'Achte zuerst auf die Einheit: Länge, Gewicht oder Zeit?') : anzahl === 4 ? h2(TIPP_S, 'Achte zuerst auf die Einheit: Länge, Gewicht oder Zeit?') : h1(TIPP_S),
       { ...(mitTabelle ? { daten: EINHEITEN_TABELLE } : {}), nachweis: [SG({})] }); };
   const urteilDing = (niveau) => () => { const s = stuetze(niveau === 'G' ? ['laenge', 'gewicht', 'zeit'] : ARTEN), stimmt = wahl([true, false, false]), genannt = stimmt ? s.wert : wahl(s.falsch), k = kind();
     return auswahl(Z(`${k} sagt:`, `„${s.satz.replace('▢', genannt)}“`, 'Stimmt das?'), [opt('Stimmt.', stimmt), opt(`Falsch. Es sind ungefähr ${s.wert}.`, !stimmt), opt(`Falsch. Es sind ungefähr ${stimmt ? s.falsch[0] : s.falsch.find((f) => f !== genannt)}.`, false, 'groesse-ohne-vorstellung')],
@@ -171,7 +171,7 @@ export function groessenSchaetzen() {
       H_S2(v), { bild: v.bild, nachweis: [v.vb(), G(`${v.mal} · ${g} = ${gr(v.mal * v.mm, e)}`)] }); };
   // Rückwärts: Das Große ist bekannt, gesucht ist die Vergleichsgröße.
   const rueckwaerts = (linien) => () => { const mal = zz(2, 4), bild = B.vergleichsbild('auto', wahl(['bus', 'lkw']), 'lang', mal * 10, linien), ganz = mal * 4, name = bild.gross === 'bus' ? 'Bus' : 'Lastwagen';
-    return zahl(Z(`Der ${name} ist ${ganz} m lang.`, `Das Auto passt ${mal}-mal hinein.`, 'Wie lang ist das Auto ungefähr?'), 4, fehlerliste(4, [[ganz * mal, 'umrechnungsrichtung'], [ganz - mal, 'sach-falsche-rechnung']]),
+    return zahl(Z(`Der ${name} ist ${ganz} m lang.`, `Das Auto passt ${mal}-mal hinein.`, 'Wie lang ist das Auto ungefähr?'), 4, fehlerliste(4, [[ganz * mal, 'sach-falsche-rechnung'], [ganz - mal, 'sach-falsche-rechnung']]),
       h3('Das Große ist bekannt. Teile durch die Anzahl.', 'Der Bus ist 12 m lang. Das Auto passt 3-mal hinein. Dann ist es 12 m : 3 = 4 m lang.', `Rechne ${ganz} m geteilt durch ${mal}.`), { einheit: 'm', bild, nachweis: [{ art: 'vergleichsbild', zehntel: mal * 10, mal }, G(`${ganz} m : ${mal} = 4 m`)] }); };
   const urteilSchaetzung = (liste, niveau, fein) => () => { const v = fein ? vergleichFein(liste, 25, 65, 5) : vergleich(liste, 3, 6, niveau === 'G'), e = einheitF(v), zehntel = v.zehntel ?? v.mal * 10, wahr = (v.mm * zehntel) / 10;
     if (wahr % FAKTOR[e]) return null;

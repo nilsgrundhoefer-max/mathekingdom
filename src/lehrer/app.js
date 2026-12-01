@@ -856,10 +856,13 @@ function impulse() {
     if (fertig.length && kap >= 0 && !z.gesehen.has(schluessel)) {
       const voraus = kl().einst.vorausarbeiten !== false, naechstes = z.pool.kapitel[kap + 1];
       const geht = voraus && naechstes && naechstes.unterkapitel.some((u) => u.lernziele.some((l) => z.index.lernzielMitAufgaben.has(l.id)));
+      const ausgelassen = A.ausgelasseneMeilensteine(fertig, z.pool.kapitel[kap], kl().einst.zielniveaus);
       karten.push(h('li', { class: 'gut', id: 'impuls-kapitel-fertig' }, h('span', {}, h('b', {}, 'Kapitel fertig: '),
         `${fertig.length === 1 ? '1 Kind ist' : `${fertig.length} Kinder sind`} mit Kapitel ${kap + 1} fertig (${fertig.map((x) => name(x.code)).join(', ')}). `,
         geht ? `Sie dürfen in Kapitel ${kap + 2} vorausarbeiten.` : voraus ? 'Im nächsten Kapitel gibt es noch keine Aufgaben. Ein Sonderauftrag oder die Rolle als Lernbegleiter passt jetzt.'
-          : 'Vorausarbeiten ist ausgeschaltet. Sie bekommen Rückblick, offene Lernziele und höhere Kronen angeboten.'), gesehen(schluessel)));
+          : 'Vorausarbeiten ist ausgeschaltet. Sie bekommen Rückblick, offene Lernziele und höhere Kronen angeboten.',
+        // Version 0.80 (ADR 0067): ehrlich sagen, welcher Meilenstein für das Zielniveau nicht Pflicht war und unbearbeitet blieb.
+        ...ausgelassen.map((x) => h('span', { class: 'klein', 'data-ausgelassen': x.id }, ` Nicht bearbeitet, weil erst ab ${L.KRONEN[x.pflicht]} Pflicht: „${x.titel}“ (${x.codes.map(name).join(', ')}).`))), gesehen(schluessel)));
     }
   }
   for (const x of A.schnelllaeufer(z.staende, z.pool, z.index, kl().einst.zielniveaus, jetzt())) {

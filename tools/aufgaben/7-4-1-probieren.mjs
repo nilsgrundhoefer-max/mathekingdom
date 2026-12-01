@@ -54,7 +54,7 @@ export function probieren() {
     () => { const a = zz(2, 5), s = zz(2, 6), d = zz(a * s + 1, a * s + 15), g = `${a}x + {{a}} = ${d}`;
       return luecken(Z('Ergänze die fehlende Zahl.', `Dann ist ${s} die Lösung.`, g), { a: lk(d - a * s, [[d - a - s, 'term-ungleichartig'], [d - Number(`${a}${s}`), 'term-aneinandergereiht']]) }, H('G', 'Setze die Lösung für x ein. Was fehlt noch bis zur rechten Seite?', ['2x + ▢ = 15 mit x = 6: 2 · 6 = 12. Es fehlen 3.', '4x + ▢ = 30 mit x = 5: 4 · 5 = 20. Es fehlen 10.'], `Rechne ${a} · ${s}. Rechne dann ${d} minus dieses Ergebnis.`), { nachweis: [{ art: 'fuellen', gleichung: g, x: String(s) }] }); },
   ]);
-  const hM = H('M', 'Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.', null, 'Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10.');
+  const hM = H('M', 'Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.', null, 'Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus.');
   S(P1, 'M', [
     () => { const a = zz(2, 5), b = zz(1, 9), c = zz(1, 4), s = -zz(1, 5), d = zz(1, 9), g = GL(lin(a, -b), lin(-c, d));
       return luecken(Z(`Setze x = ${zt2(s)} in die Gleichung ein.`, g, 'Linke Seite: {{a}}', 'Rechte Seite: {{b}}'), { a: lk(a * s - b, [[-a * s - b, 'vorzeichen-vergessen'], [a * s + b, 'sub-addiert']]), b: lk(-c * s + d, [[c * s + d, 'minus-mal-minus']]) }, hM, { nachweis: [SEITEN(g, zt2(s))] }); },

@@ -134,6 +134,15 @@ export function lernzieleMitAufgaben(pool, index) {
 // Wackelig: mindestens WACKELIG_AB Aufgaben, davon weniger als die Hälfte gelöst, oder zwei Mal das Lösungsschritt-Kärtchen.
 export const WACKELIG_AB = L.WACKELIG_AB;
 // Aufgaben aus dem Einstiegscheck zählen für den Lernzielstand nicht (ADR 0014).
+// Meilensteine mit der Marke „Pflicht ab …“, die ein Kind mit niedrigerem Zielniveau nicht bearbeitet hat (Version 0.80,
+// ADR 0067). Das Kapitel gilt für diese Kinder als geschafft; die Lehrkraft soll sehen, was dabei fehlt.
+export function ausgelasseneMeilensteine(staende, kapitel, zielniveaus) {
+  return (kapitel?.unterkapitel ?? []).filter((u) => u.pflicht && !u.extra).map((u) => ({
+    id: u.id, titel: u.titel, pflicht: u.pflicht,
+    codes: staende.filter(({ code, stand }) => L.istNiveauAbstecher(u, zielVon(zielniveaus, code)) && !u.lernziele.some((l) => stand.versuche.some((v) => v.lernziel === l.id))).map((x) => x.code),
+  })).filter((x) => x.codes.length);
+}
+
 // Unter dem Ziel geschafft (ADR 0052): auf einer Krone unter dem Zielniveau nachgewiesen, aber noch ohne Siegel.
 // Siegel mit Anlauf (Version 0.79, ADR 0067): Siegel vorhanden, aber von den verschiedenen Aufgaben, die bis zum Siegel richtig
 // gelöst wurden, waren weniger als zwei im ersten Versuch richtig. Nur die Lehrkraft sieht diese Stufe.
