@@ -448,3 +448,26 @@ test('Ausgelassene Meilensteine: „Pflicht ab M“ ohne Bearbeitung bei Zielniv
   assert.equal(kap7.unterkapitel.find((u) => u.id === '6.7.6').pflicht, undefined);
   assert.deepEqual(A.ausgelasseneMeilensteine(staende, kap7, ziele), []);
 });
+
+// Version 0.81 (ADR 0067)
+test('Unterrichtszeit: Montag bis Freitag von 7 bis 16 Uhr', () => {
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 1, 7, 0)), true);   // Dienstag
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 1, 15, 59)), true);
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 1, 16, 0)), false);
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 1, 6, 59)), false);
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 5, 10, 0)), false); // Samstag
+  assert.equal(A.istUnterrichtszeit(new Date(2026, 11, 6, 10, 0)), false); // Sonntag
+});
+
+test('Elternbericht: Zahlen statt Quoten, Siegel als „kann“, begonnene Lernziele als „übt“', () => {
+  const stand = neu('5A-AAAA');
+  for (const a of aufgaben(S2, 'G').slice(0, 3)) L.verbuche(stand, a, b(), 'G', JETZT);
+  const anderes = A.lernzieleMitAufgaben(pool, index).find((l) => l.kapitel === '5.3' && l.id !== S2);
+  L.verbuche(stand, aufgaben(anderes.id, 'G')[0], b({ geloest: false, versuche: 2 }), 'G', JETZT);
+  const e = A.elternbericht(stand, pool, index);
+  assert.deepEqual({ tage: e.tage, aufgaben: e.aufgaben, sofortRichtig: e.sofortRichtig, amEndeRichtig: e.amEndeRichtig }, { tage: 1, aufgaben: 4, sofortRichtig: 3, amEndeRichtig: 3 });
+  assert.deepEqual(e.kapitel, [pool.kapitel.find((k) => k.id === '5.3').titel]);
+  assert.deepEqual(e.kann, [A.lernzieleMitAufgaben(pool, index).find((l) => l.id === S2).text]);
+  assert.deepEqual(e.uebt, [anderes.text]);
+  assert.ok(!JSON.stringify(e).match(/AFB|Anforderungsbereich|Notiz/));
+});

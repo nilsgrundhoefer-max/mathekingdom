@@ -1070,7 +1070,9 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.locator('#einstieg-karte').screenshot(bilder ? { path: `${bilder}/lehrer-einstieg-pflicht.png` } : {});
   await seite.click('[data-abschnitt=berichte]');
   await seite.click('#pdf');
-  assert.equal(await seite.locator('#mk-druck .heatmap').count(), 1);
+  // Version 0.81 (ADR 0067): je Kapitel mit Bearbeitungen eine Tabelle, gesetzt für A4 quer.
+  assert.ok(await seite.locator('#mk-druck .quer [data-bericht-kapitel] .heatmap').count() >= 1);
+  assert.equal(await seite.locator('#mk-druck .heatmap').count(), await seite.locator('#mk-druck [data-bericht-kapitel]').count());
   assert.equal(await seite.evaluate(() => window.gedruckt), 2);
   await seite.emulateMedia({ media: 'print' });
   await foto(seite, 'lehrer-klassenbericht-druck');
@@ -1120,6 +1122,10 @@ async function weiter(seite, wahl = '#weiter') {
   const aylin = codes[0]; // alphabetisch nach Namen
   await lehrer.selectOption(`[data-ziel="${aylin}"]`, 'M');
   await lehrer.selectOption('#kapitel', '5.4');
+  // Version 0.81 (ADR 0067): Das Tor zu 5.4 ist noch zu, also fragt das Dashboard nach.
+  assert.match(await lehrer.innerText('#kapitel-frage'), /Tor zu „.+“ für alle öffnen\?/);
+  await lehrer.click('#kapitel-oeffnen');
+  await lehrer.waitForSelector('#kapitel-frage', { state: 'detached' });
 
   const lies = (pfad) => lehrer.evaluate(async (pfad) => {
     let o = await navigator.storage.getDirectory();

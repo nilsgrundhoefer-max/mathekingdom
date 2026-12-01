@@ -80,7 +80,7 @@ export function falscheTeile(a, eingabe) {
     case 'groesse': { const e = pruefeGroesse(a, eingabe); return !String(eingabe ?? '').trim() || e.richtig ? [] : [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Klasse 6, Kapitel 8 (ADR 0058): erfundener Datensatz und gefärbter Streifen.
     case 'luecken': case 'tabelle': if (a.datensatz) { const e = pruefeDatensatz(a, eingabe); const t = Object.keys(a.luecken).map((k) => eingabe?.[k] ?? '').join(', '); return !t.replace(/[, ]/g, '') || e.richtig ? [] : [{ text: t, erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; } { const n = Object.keys(a.luecken); return n.flatMap((k) => zahl(a.luecken[k], eingabe?.[k], n.length > 1 ? `${k}: ` : '')); }
-    case 'auswahl': return (eingabe ?? []).map((t) => a.optionen.find((o) => o.text === t)).filter((o) => o && !o.richtig).map((o) => ({ text: o.text, erwartet: !!o.fehlvorstellung, ...(o.fehlvorstellung && { fehlvorstellung: o.fehlvorstellung }) }));
+    case 'auswahl': return [eingabe ?? []].flat().map((t) => a.optionen.find((o) => o.text === t)).filter((o) => o && !o.richtig).map((o) => ({ text: o.text, erwartet: !!o.fehlvorstellung, ...(o.fehlvorstellung && { fehlvorstellung: o.fehlvorstellung }) }));
     // Kapitel 1: Strichliste und Säulen zeichnen, je falsche Zeile oder Säule.
     case 'strichliste': return a.zeilen.flatMap((z, i) => {
       const m = String(eingabe?.[i] ?? ''), n = [...m].filter((c) => c === 'I' || c === '/').length;

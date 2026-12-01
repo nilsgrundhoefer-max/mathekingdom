@@ -23,7 +23,27 @@ test('Klassendatei: Der Sonderauftrag kommt nur beim eigenen Code an, höchstens
   assert.equal(L.einstellungen({}, CODE, pool).sonderauftrag, null);
 });
 
-test('Ablauf: öffnen, Aufgaben der Reihe nach, am Ende 100 Münzen, egal wie viele richtig, danach erledigt', () => {
+// Version 0.81 (ADR 0067): Die Belohnung gibt es erst ab der Hälfte richtig. Vorher reichte das Durchklicken.
+test('Belohnung: nur wenn mindestens die Hälfte richtig ist', () => {
+  const lauf = (anzahl, richtige) => {
+    const stand = neu();
+    const ids = aufgaben(LZ, 'G').slice(0, anzahl).map((a) => a.id);
+    const sa = einst(auftrag(ids)).sonderauftrag;
+    L.oeffneSonderauftrag(stand, sa, null, '2026-11-19T10:06:00Z');
+    let r;
+    for (const [i, id] of ids.entries()) r = L.trageSonderauftragEin(stand, sa, index.aufgabe.get(id), i < richtige, '2026-11-19T10:07:00Z');
+    return { r, stand, sa };
+  };
+  const wenig = lauf(3, 1);
+  assert.deepEqual({ fertig: wenig.r.fertig, bonus: wenig.r.bonus, muenzen: wenig.stand.muenzen }, { fertig: true, bonus: 0, muenzen: 0 });
+  assert.equal(wenig.stand.sonderauftraege[0].bonus, 0);
+  assert.equal(L.offenerSonderauftrag(wenig.stand, wenig.sa), null, 'trotzdem erledigt, kein zweiter Anlauf');
+  assert.equal(lauf(4, 2).r.bonus, 100, 'genau die Hälfte reicht');
+  assert.equal(lauf(5, 2).r.bonus, 0);
+  assert.equal(lauf(5, 3).r.bonus, 100);
+});
+
+test('Ablauf: öffnen, Aufgaben der Reihe nach, am Ende 100 Münzen (2 von 3 richtig), danach erledigt', () => {
   const stand = neu();
   const ids = aufgaben(LZ, 'G').slice(0, 3).map((a) => a.id);
   const sa = einst(auftrag(ids)).sonderauftrag;
