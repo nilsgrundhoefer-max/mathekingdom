@@ -851,7 +851,7 @@ function akutZone(status) {
           ruf && st.anlass === 'falsch' && st.aufgabe && z.schule && h('div', { class: 'reihe' }, h('button', { class: 'schlicht', 'data-ruf-melden': code, onclick: () => { z.melden = { kennung: st.aufgabe, art: '', satz: 'Aus einem Hilferuf: Ein Schüler hält die Aufgabe für falsch.' }; male(); } }, 'Als Aufgabenmeldung übernehmen')),
           nachrichtFeld(code)])];
   };
-  return h('section', { class: 'karte', id: 'akut-zone' },
+  return h('section', { class: 'karte akut-zone' },
     h('h2', {}, `Akut-Zone (${akut.length})`),
     akut.length === 0 ? h('p', { class: 'klein' }, 'Gerade braucht niemand Hilfe.') : h('ol', { class: `schlange${einzeilig ? ' einzeilig' : ''}` }, gereiht.map(karte)),
     abgelaufenZeile());
