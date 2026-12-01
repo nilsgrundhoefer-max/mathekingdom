@@ -85,7 +85,7 @@ export function rundenAufgaben() {
       return luecken(`Eine Zahl wurde auf ${STELLENNAME[auf]} gerundet. Das Ergebnis ist ${fz(wert)}. Die kleinste mögliche Zahl ist {{a}}, die größte mögliche Zahl ist {{b}}.`, { a: [wert - auf / 2, fehlerliste(wert - auf / 2, [[wert - auf / 2 + 1, 'runden-fuenf-ab'], [wert - auf, 'falsch-gerundet']])], b: [wert + auf / 2 - 1, fehlerliste(wert + auf / 2 - 1, [[wert + auf / 2, 'runden-fuenf-ab'], [wert + auf - 1, 'falsch-gerundet']])] },
         h2('Ab der Ziffer 5 wird aufgerundet, bis zur Ziffer 4 wird abgerundet.', `Die kleinste Zahl endet auf ${String(auf / 2).slice(0, 1)}${'0'.repeat(String(auf / 2).length - 1)}, die größte liegt um 1 unter der nächsten solchen Grenze.`), { nachweis: [grenze(wert, auf, { kleinste: wert - auf / 2, groesste: wert + auf / 2 - 1 })], lang: true }); },
     () => { const [auf, wert] = wahl([[10, zz(3, 98) * 10], [100, zz(3, 98) * 100]]), k = wert - auf / 2, g = wert + auf / 2 - 1;
-      return zahl(`Wie viele natürliche Zahlen ergeben auf ${STELLENNAME[auf]} gerundet die Zahl ${wert}?`, auf, fehlerliste(auf, [[auf - 1, 'begriffe-verwechselt'], [auf / 2, 'falsch-gerundet'], [auf + 1, 'begriffe-verwechselt']]),
+      return zahl(`Wie viele natürliche Zahlen ergeben auf ${STELLENNAME[auf]} gerundet die Zahl ${wert}?`, auf, fehlerliste(auf, [[auf - 1, 'grenzen-mitgezaehlt'], [auf / 2, 'falsch-gerundet'], [auf + 1, 'grenzen-mitgezaehlt']]),
         h2('Bestimme die kleinste und die größte Zahl, die zu diesem Ergebnis gerundet wird. Zähle dann beide mit.', `Die kleinste Zahl ist ${k}, die größte ist ${g}.`), { nachweis: [grenze(wert, auf, { kleinste: k, groesste: g }), ...N(`${g} − ${k}`, `${g - k} + 1`)] }); },
   ]);
   sechs(R_('R1'), 'E', [
@@ -103,7 +103,7 @@ export function rundenAufgaben() {
       return luecken(`${a} rundet ${fz(n)} in Schritten: erst auf Zehner zu ${fz(s1)}, dann auf Hunderter zu ${fz(s2)}, dann auf Tausender zu {{a}}. ${b} rundet ${fz(n)} in einem Schritt auf Tausender und erhält {{b}}. Nur das Ergebnis von ${b} ist richtig.`, { a: [s3, fehlerliste(s3, [[rundeAuf(n, 1000), 'runden-kette']])], b: [rundeAuf(n, 1000), fehlerliste(rundeAuf(n, 1000), [[s3, 'runden-kette']])] },
         h1('Beim schrittweisen Runden kann jeder Schritt aufrunden, obwohl die ursprüngliche Zahl näher am unteren Nachbarn liegt.'), { nachweis: [runden(n, 10), runden(s1, 100), runden(s2, 1000), runden(n, 1000)], lang: true }); },
     () => { const [auf, wert] = wahl([[100, zz(12, 88) * 100], [1000, zz(12, 88) * 1000]]), k = wert - auf / 2, g = wert + auf / 2 - 1;
-      return zahl(`Wie viele natürliche Zahlen ergeben auf ${STELLENNAME[auf]} gerundet die Zahl ${fz(wert)}?`, auf, fehlerliste(auf, [[auf - 1, 'begriffe-verwechselt'], [auf / 2, 'falsch-gerundet'], [auf + 1, 'begriffe-verwechselt']]),
+      return zahl(`Wie viele natürliche Zahlen ergeben auf ${STELLENNAME[auf]} gerundet die Zahl ${fz(wert)}?`, auf, fehlerliste(auf, [[auf - 1, 'grenzen-mitgezaehlt'], [auf / 2, 'falsch-gerundet'], [auf + 1, 'grenzen-mitgezaehlt']]),
         h1('Bestimme die kleinste und die größte Zahl mit diesem Ergebnis und zähle beide mit.'), { nachweis: [grenze(wert, auf, { kleinste: k, groesste: g }), ...N(`${g} − ${k}`, `${g - k} + 1`)] }); },
     () => { const [auf, wert] = wahl([[1000, zz(3, 98) * 1000], [100, zz(3, 98) * 100], [10000, zz(3, 98) * 10000]]);
       return zahl(`Eine Zahl ergibt auf ${STELLENNAME[auf]} gerundet ${fz(wert)}. Wie weit kann sie höchstens von ${fz(wert)} entfernt sein?`, auf / 2, fehlerliste(auf / 2, [[auf / 2 - 1, 'runden-fuenf-ab'], [auf, 'falsch-gerundet'], [auf - 1, 'falsch-gerundet']]),
@@ -141,7 +141,7 @@ export function rundenAufgaben() {
         h3('Die Rundungsstelle sind die Tausender. Schau auf die Hunderter.', '4720 Gäste sind rund 5000 Gäste.', `Bei den Hundertern steht ${Math.floor(n / 100) % 10}.`), { nachweis: [runden(n, 1000)], einheit: ding }); },
     () => { const k = wahl(['5a', '5b', '5c']), n = zz(22, 29);
       return auswahl(Z('Welche Zahl ist genau gezählt?'), [opt(`In der Klasse ${k} sind ${n} Kinder.`, true), opt(`Im Stadion sind rund ${fz(zz(3, 7) * 10000)} Menschen.`, false, 'gezaehlt-geschaetzt'), opt(`Die Stadt hat etwa ${fz(zz(2, 9) * 100000)} Einwohner.`, false, 'gezaehlt-geschaetzt')],
-        h3('Die Wörter rund und etwa zeigen: Die Zahl ist gerundet.', 'Rund 500 Gäste: Das ist gerundet. 24 Kinder in der Klasse: Das ist gezählt.', 'Suche den Satz ohne rund und ohne etwa.')); },
+        h3('Die Wörter rund und etwa zeigen: Die Zahl ist nicht genau. Sie ist gerundet oder geschätzt.', 'Rund 500 Gäste: Das ist nicht die genaue Zahl. 24 Kinder in der Klasse: Das ist gezählt.', 'Suche den Satz ohne rund und ohne etwa.')); },
     () => { const h = zz(3, 9) * 100, r = suche(() => zz(h - 50, h + 49), (x) => x !== h && x % 10 !== 0), f1 = zz(h - 99, h - 51), f2 = zz(h + 50, h + 99);
       return auswahl(Z(`Eine Schule meldet: „Wir haben rund ${h} Kinder.“`, 'Die Zahl ist auf Hunderter gerundet.', 'Welche Zahl kann genau stimmen?'), [opt(String(r), true), opt(String(f1), false, 'falsch-gerundet'), opt(String(f2), false, f2 === h + 50 ? 'runden-fuenf-ab' : 'falsch-gerundet')],
         h3('Runde jede Zahl auf Hunderter.', '751 ergibt 800. Aber 749 ergibt 700.', `Passend sind alle Zahlen von ${h - 50} bis ${h + 49}.`),

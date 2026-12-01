@@ -20,7 +20,7 @@ const tG1 = h3('Unterstreiche zuerst, was du als Erstes rechnest.', '2,5 + 1,5 �
 const tM1 = h2('Klammer zuerst, dann Punkt vor Strich, sonst von links nach rechts.', 'Schreibe jeden Schritt in eine neue Zeile.');
 const tFg = h3('Rechne Schritt für Schritt.', 'Erst: Was kostet alles? Dann: Was bleibt übrig?', 'Schreibe jeden Schritt mit dem Euro-Zeichen.');
 const tG2 = h3('Suche Zahlen, die zusammen eine glatte Zahl ergeben.', '2,7 + 4,6 + 1,3 = 2,7 + 1,3 + 4,6 = 4 + 4,6 = 8,6.', 'Beim Addieren und Malnehmen darfst du tauschen.');
-const tM2 = h2('Tausche und fasse so zusammen, dass glatte Zahlen entstehen.', 'Nutze das Verteilungsgesetz: 4 · 2,35 = 4 · 2 + 4 · 0,35.');
+const tM2 = h2('Tausche und fasse so zusammen, dass glatte Zahlen entstehen.', 'Suche zwei Zahlen, die zusammen glatt werden. Beim Verteilungsgesetz zerlegst du die Dezimalzahl in Ganze und Rest, zum Beispiel 4 · 2,35 = 4 · 2 + 4 · 0,35.');
 
 export function verbinden6() {
   // ================= V1: Punkt vor Strich und Klammern =================

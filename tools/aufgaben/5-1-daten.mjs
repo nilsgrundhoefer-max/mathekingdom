@@ -626,7 +626,7 @@ function saeulenZeichnen() {
     const w = skalenWerte(sk, k, n, (x) => x.every((y) => y >= 2 * sk.fein)), a = w.map((x) => suche(() => zz(1, x / sk.fein - 1) * sk.fein, () => true)), b = w.map((x, i) => x - a[i]);
     const [s1, s2] = s.art === 'umfrage' ? ['5a', '5b'] : ['1. Woche', '2. Woche'];
     return zeichnen(Z(s.art === 'umfrage' ? `Die Umfrage „${s.titel}“ wurde in der 5a und der 5b gemacht.` : 'Die Tabelle zeigt zwei Wochen.', 'Zeichne die Säulen für beide zusammen.'),
-      dia(s, sk, namen.map((nm, i) => [nm, w[i], 'offen']), s.art === 'umfrage' ? `${s.titel} der 5a und 5b` : `${s.titel} in zwei Wochen`),
+      dia(s, sk, namen.map((nm, i) => [nm, w[i], 'offen']), s.art === 'umfrage' ? `${s.titel} an der Schule` : `${s.titel} in zwei Wochen`),
       hil(n, 'Rechne zuerst für jede Zeile beide Zahlen zusammen.', '', `${namen[0]}: ${a[0]} + ${b[0]} = ${w[0]}.`),
       { daten: { kopf: [s.spalte, s1, s2], zeilen: namen.map((nm, i) => [nm, String(a[i]), String(b[i])]) }, nachweis: namen.flatMap((nm, i) => [ABL(nm, a[i], 'daten', 1), ABL(nm, b[i], 'daten', 2), `${a[i]} + ${b[i]} = ${w[i]}`]) }); };
   // Säulen mit einer Beziehung: doppelt so viele, die Hälfte, um … mehr.

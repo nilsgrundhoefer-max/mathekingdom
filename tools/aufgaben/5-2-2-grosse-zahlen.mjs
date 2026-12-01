@@ -59,7 +59,7 @@ export function grosseZahlen() {
         { bild: B.zahlTafel(n), nachweis: [{ art: 'tafel', zahl: n }], lang: true }); },
     () => { const m = zz(2, 9), x = zz(2, 9), l = [m * MIO + x * 100000, m * MIO + x * 10000, m * MIO + x * 1000];
       return zuordnen(Z('Welche Zahl gehört zu welchem Zahlwort?'), l.map((n) => [fz(n), zahlwort(n)]),
-        h3('Schau auf den Block der Tausender. Steht dort 300, 030 oder 003?', '2 030 000 heißt zwei Millionen dreißigtausend.', `Alle Zahlen beginnen mit ${m} Millionen. Lies nur den Block der Tausender.`), { nachweis: l.map(wort) }); },
+        h3(`Schau auf den Block der Tausender. Steht dort ${x}00, 0${x}0 oder 00${x}?`, '2 030 000 heißt zwei Millionen dreißigtausend.', `Alle Zahlen beginnen mit ${m} Millionen. Lies nur den Block der Tausender.`), { nachweis: l.map(wort) }); },
     () => { const k = kind(), m = zz(2, 9), t = zz(2, 9), n = m * MIO + t * 1000;
       return auswahl(Z(`${k} soll diese Zahl schreiben: ${zahlwort(n)}`, `${k} schreibt ${fz(m * MIO + t * 100000)}.`, 'Stimmt das?'), [opt('Stimmt. So spricht man die Zahl.', false, 'dreierblock-vergessen'), opt(`Falsch. Richtig ist ${fz(n)}.`, true), opt(`Falsch. Richtig ist ${fz(m * MIO + t)}.`, false, 'dreierblock-vergessen')],
         h3('Jeder Dreierblock braucht 3 Ziffern. Fülle mit Nullen auf.', 'zwei Millionen dreitausend: 2, dann 003, dann 000.', `Der Block der Tausender heißt 00${t}.`), { nachweis: [U(false), HILFSZAHL(n, zahlwort(n))] }); },

@@ -1288,7 +1288,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Temperaturunterschied geht über 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied ist: hohe Temperatur minus tiefe Temperatur. *Lösungsschritt:* Eine negative Zahl subtrahieren heißt, ihre Gegenzahl zu addieren.
 
 - `01` AFB I · _Modellieren_ · In einer Winternacht sinkt die Temperatur auf −15,9 °C. Am Mittag sind es 10,6 °C. Wie groß ist der Temperaturunterschied? Lösung: **26,5 Grad**. Typische Fehler: −5,3 (abstand-ueber-null), 5,3 (abstand-ueber-null), −26,5 (vorzeichen-vergessen).
-- `02` AFB II · _Modellieren_ · In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: °F = °C · 1,8 + 32. Wie viel Grad Fahrenheit sind −25 °C? Lösung: **−13 °F**. Typische Fehler: 77 (vorzeichen-vergessen), −77 (richtung-vertauscht).
+- `02` AFB II · _Modellieren_ · In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Wie viel Grad Fahrenheit sind −25 °C? Lösung: **−13 °F**. Typische Fehler: 77 (vorzeichen-vergessen), −77 (richtung-vertauscht).
 - `03` AFB II · _Modellieren_ · Um 18 Uhr sind es 3,4 °C. In den nächsten 10 Stunden fällt die Temperatur gleichmäßig auf −1,6 °C. Um wie viel Grad fällt sie pro Stunde? Lösung: **0,5 Grad**. Typische Fehler: 0,18 (abstand-ueber-null), 5 (sach-schritt-vergessen).
 - `04` AFB I · _Modellieren_ · In der Wissenschaft misst man Temperaturen in Kelvin. Die Formel für die Umrechnung ist: K = °C + 273. Wie viel Kelvin sind −19 °C? Lösung: **254 K**. Typische Fehler: 292 (vorzeichen-vergessen), −292 (richtung-vertauscht).
 - `05` AFB II · _Modellieren_ · Die Temperatur steigt erst um 5,4 Grad und fällt dann um 12,8 Grad. Danach sind es −2,8 °C. Wie warm war es am Anfang? Lösung: **4,6 °C**. Typische Fehler: −10,2 (richtung-vertauscht), 10 (sach-schritt-vergessen), −4,6 (vorzeichen-vergessen).
@@ -1299,9 +1299,9 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied ist: hohe Temperatur 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied geht über die Null hinweg. Die Beträge addieren sich.
 
 - `01` AFB I · _Modellieren_ · Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Wie groß ist der Temperaturunterschied? Lösung: **300 Grad**. Typische Fehler: 46 (abstand-ueber-null), −300 (vorzeichen-vergessen), −46 (abstand-ueber-null).
-- `02` AFB II · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. In Denver sind es 14 °F. Wie viel Grad Celsius sind das? Lösung: **−10 °C**. Typische Fehler: 10 (vorzeichen-division).
+- `02` AFB II · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In Denver sind es 14 °F. Wie viel Grad Celsius sind das? Lösung: **−10 °C**. Typische Fehler: 10 (vorzeichen-division).
 - `03` AFB II · _Modellieren_ · Die Formel für die Umrechnung in Kelvin ist: K = °C + 273. Stickstoff wird bei 77 K flüssig. Wie viel Grad Celsius sind das? Lösung: **−196 °C**. Typische Fehler: 196 (vorzeichen-vergessen), 350 (richtung-vertauscht).
-- `04` AFB III · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?
+- `04` AFB III · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?
   - ☐ (−32) · 1,8 + 32 = −32
   - ☑ (−40) · 1,8 + 32 = −40
   - ☐ 0 · 1,8 + 32 = 0
@@ -2702,7 +2702,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Achte auf die Wörter: „das Doppelt
   - ☑ 2x + 6
   - ☐ 3x
   - ☐ x + 3
-- `04` AFB I · _Modellieren_ · Ein Tarif kostet 8 € im Monat. / Jedes Gigabyte kostet 2 € dazu. / Ali verbraucht x Gigabyte. / Gib den Term für die Kosten in Euro an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2x + 8**. Typische Fehler: 10x (term-ungleichartig), 8x + 2 (begriffe-verwechselt), x + 10 (term-aneinandergereiht).
+- `04` AFB I · _Modellieren_ · Ein Tarif kostet 8 € im Monat. / Jedes Gigabyte kostet 2 € dazu. / Ali verbraucht x Gigabyte. / Gib den Term für die Kosten in Euro an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2x + 8**. Typische Fehler: 10x (term-ungleichartig), 8x + 2 (angaben-vertauscht), x + 10 (term-aneinandergereiht).
 - `05` AFB II · _Modellieren_ · Um ein Beet liegt ein Rand aus Platten. / An jeder Seite des Beets liegen x Platten. / Dazu kommen die 4 Eckplatten. / Wähle den Term für alle Platten. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten, die vier Eckplatten sind dunkel)_
   - ☐ x + 4
   - ☐ 4x
@@ -2716,8 +2716,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Achte auf die Wörter: „das Doppelt
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür die Variable steht. Übersetze dann Satz für Satz in Rechenzeichen. *Lösungsschritt:* Schreibe für jede Angabe ein Glied auf: Was hängt von der Variable ab, was ist fest?
 
-- `01` AFB I · _Modellieren_ · Ein Erwachsener zahlt a Euro Eintritt, ein Kind zahlt b Euro. Stelle einen Term für den Eintritt von 2 Erwachsenen und 4 Kindern auf. _(Term eintippen, Tasten a b; jeder gleichwertige Term ist richtig)_ Lösung: **2a + 4b**. Typische Fehler: 6ab (term-ungleichartig), a + b (sach-schritt-vergessen), 4a + 2b (begriffe-verwechselt).
-- `02` AFB II · _Modellieren_ · Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Stelle einen Term für die Anzahl der Platten auf. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x + 4**. Typische Fehler: 4x (sach-schritt-vergessen), 8x (term-ungleichartig), 4x + 8 (sach-schritt-vergessen).
+- `01` AFB I · _Modellieren_ · Ein Erwachsener zahlt a Euro Eintritt, ein Kind zahlt b Euro. Stelle einen Term für den Eintritt von 2 Erwachsenen und 4 Kindern auf. _(Term eintippen, Tasten a b; jeder gleichwertige Term ist richtig)_ Lösung: **2a + 4b**. Typische Fehler: 6ab (term-ungleichartig), a + b (sach-schritt-vergessen), 4a + 2b (angaben-vertauscht).
+- `02` AFB II · _Modellieren_ · Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Stelle einen Term für die Anzahl der Platten auf. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x + 4**. Typische Fehler: 4x (sach-schritt-vergessen), 8x (term-ungleichartig), 4x + 8 (sach-schritt-vergessen).
 - `03` AFB II · _Modellieren_ · Mara ist x Jahre alt. Der Vater ist 3-mal so alt wie Mara. Die Mutter ist 6 Jahre jünger als der Vater. Stelle einen Term für das Alter der Mutter auf. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3x − 6**. Typische Fehler: 3x + 6 (sub-addiert), 3 · (x − 6) (klammer-falsch-gesetzt), x − 6 (sach-schritt-vergessen).
 - `04` AFB I · _Modellieren_ · Ordne jedem Text den passenden Term zu. Lösung: das Produkt aus a und der Summe aus b und 4 → a · (b + 4), die Differenz aus a und b → a − b, die Summe aus a und dem Doppelten von b → a + 2b, das Produkt aus a und b, vermehrt um 4 → ab + 4
 - `05` AFB II · _Modellieren_ · Ein Rechteck ist x cm breit. Es ist 6 cm länger als breit. Stelle einen Term für den Umfang in Zentimetern auf. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x + 12**. Typische Fehler: 2x + 6 (umfang-halb), x · (x + 6) (umfang-flaeche-verwechselt), 4x + 6 (verteilung-halb).
@@ -2731,7 +2731,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür die Variable steht.
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Verschiedene Zählweisen führen zu verschiedenen Termen. Prüfe jeden Term mit einer kleinen Zahl für x.
 
-- `01` AFB I · _Modellieren_ · Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten, oben und unten je eine lange Reihe mit den Ecken, links und rechts je eine kurze Reihe)_
+- `01` AFB I · _Modellieren_ · Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben. _(Bild: Quadratisches Beet mit der Seitenlänge x, darum ein Rand aus Platten, oben und unten je eine lange Reihe mit den Ecken, links und rechts je eine kurze Reihe)_
   - ☑ 4x + 4
   - ☐ 2 · (x + 2) + 2 · (x + 2)
   - ☑ 4 · (x + 1)
@@ -2870,7 +2870,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft x vorkommt. Schreibe 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind Glieder mit derselben Variable. Fasse sie zusammen. Zahlen ohne Variable fasst du für sich zusammen. *Beispiel:* 3x + 5 + 4x = 7x + 5. *Lösungsschritt:* Unterstreiche alle Glieder mit der Variable. Addiere ihre Zahlen. Rechne dann die übrigen Zahlen zusammen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 4a + 7 + 6a _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10a + 7**. Typische Fehler: 17a (term-ungleichartig), 24a + 7 (begriffe-verwechselt).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 4a + 7 + 6a _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10a + 7**. Typische Fehler: 17a (term-ungleichartig), 24a + 7 (vorzahlen-multipliziert).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 2x + 3 + 3x + 8 = ▢x + ▢ _(Bild: Streckenbild: x, x, 3, x, x, x, 8)_ Lösung: a = **5**, b = **11**
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / 9x + 6 − 5x − 5 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x + 1**. Typische Fehler: 14x + 11 (sub-addiert), 5x (term-ungleichartig), 4x + 11 (sub-addiert).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen. / x + 4x + x _(Bild: Streckenbild: x, x, x, x, x, x, zusammen gesucht)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x**. Typische Fehler: 4x (variable-als-gegenstand), 5x (sach-schritt-vergessen).
@@ -2906,7 +2906,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Glieder mit ihrem Vorzeich
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Brüche als Vorzahlen addierst du wie gewohnt: gleiche Nenner, Zähler addieren. Glieder mit x² und Glieder mit x sind nicht gleichartig.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 3⁄4x + 6 + 5⁄4x − 7 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x − 1**. Typische Fehler: 8x − 1 (begriffe-verwechselt), 2x + 13 (sub-addiert), 2x + 1 (vorzeichen-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 3⁄4x + 6 + 5⁄4x − 7 _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x − 1**. Typische Fehler: 8x − 1 (sach-schritt-vergessen), 2x + 13 (sub-addiert), 2x + 1 (vorzeichen-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 4x² + 5x − 2x² + 4x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x² + 9x**. Typische Fehler: 11x² (term-ungleichartig), 11x (term-ungleichartig), 6x² + 9x (sub-addiert).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 3x − 5 gleichwertig sind.
   - ☐ −2x
@@ -2967,7 +2967,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang ist der Weg einmal um die 
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen. *Lösungsschritt:* Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen. *Lösungsschritt:* Markiere jede Sorte in einer eigenen Farbe: zum Beispiel die Glieder mit a, die Glieder mit b und die Zahlen.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 2a + 5b + 3a + b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5a + 6b**. Typische Fehler: 11ab (term-ungleichartig), 5a + 5b (variable-als-gegenstand), 7a + 4b (term-ungleichartig).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 5x − 2y − 4x + 6y _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x + 4y**. Typische Fehler: x − 8y (vorzeichen-vergessen), 9x + 4y (sub-addiert), x − 4y (vorzeichen-vergessen).
@@ -2984,7 +2984,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichartig sind nur Glieder mit gena
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere die Brüche vor a: gleiche Nenner, Zähler addieren. Fasse a und b getrennt zusammen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 1⁄2a + 4b + 1⁄2a − 6b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a − 2b**. Typische Fehler: 2a − 2b (begriffe-verwechselt), a + 10b (sub-addiert), a + 2b (vorzeichen-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 1⁄2a + 4b + 1⁄2a − 6b _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a − 2b**. Typische Fehler: 2a − 2b (sach-schritt-vergessen), a + 10b (sub-addiert), a + 2b (vorzeichen-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: a² + 4ab − 5a² + 4ab + b² _(Term eintippen, Tasten a b ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−4a² + 8ab + b²**. Typische Fehler: 6a² + 8ab + b² (sub-addiert), −4a² + 8ab (sach-schritt-vergessen), 4a² + 8ab + b² (vorzeichen-vergessen).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die den Umfang der Figur richtig angeben. _(Bild: Figur mit 6 Ecken, Seiten: a, b, 5, 3, a − 5, b + 3)_
   - ☑ 2 · (a + b + 3)
@@ -3117,12 +3117,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Zahl vor der Variable. Die 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile erst die Zahlen (mit Vorzeichen). Jede Variable im Teiler hebt dieselbe Variable im ersten Term auf. *Lösungsschritt:* Schreibe den ersten Term mit Malpunkten. Streiche, was im Teiler vorkommt, und teile die Zahlen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30ab : 6a _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5b**. Typische Fehler: 5ab (sach-schritt-vergessen), 24b (div-falsche-rechenart), 5a (begriffe-verwechselt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−24xy) : (−6x) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4y**. Typische Fehler: −4y (vorzeichen-division), 4xy (sach-schritt-vergessen), 4x (begriffe-verwechselt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30x² : 6x _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x**. Typische Fehler: 5x² (sach-schritt-vergessen), 5 (variable-als-gegenstand), 24x (div-falsche-rechenart).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30ab : (6a) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5b**. Typische Fehler: 5ab (sach-schritt-vergessen), 24b (div-falsche-rechenart), 5a (angaben-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−24xy) : (−6x) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4y**. Typische Fehler: −4y (vorzeichen-division), 4xy (sach-schritt-vergessen), 4x (angaben-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: 30x² : (6x) _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5x**. Typische Fehler: 5x² (sach-schritt-vergessen), 5 (variable-als-gegenstand), 24x (div-falsche-rechenart).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 2a · 2b : 2 _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2ab**. Typische Fehler: 4ab (sach-schritt-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Flächeninhalt 30ab und die Breite 5a. Gib die Länge als Term an. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6b**. Typische Fehler: 6ab (sach-schritt-vergessen), 150a²b (div-falsche-rechenart), 25b (div-falsche-rechenart).
-- `06` AFB III · _Argumentieren_ · Mara rechnet: 10xy : 2x = 5xy. Beurteile die Umformung.
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 10xy : (2x) = 5xy. Beurteile die Umformung.
   - ☐ Stimmt.
   - ☐ Stimmt nicht. Richtig ist 8y.
   - ☐ Stimmt nicht. Richtig ist 5x.
@@ -3133,13 +3133,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile erst die Zahlen (mit Vorzeichen
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne von links nach rechts. Kürze den Bruch mit der ganzen Zahl, bevor du multiplizierst.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache: 1⁄2x · 4y : 2 _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **xy**. Typische Fehler: 2xy (sach-schritt-vergessen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−15x²y) : 3xy _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−5x**. Typische Fehler: 5x (vorzeichen-division), −5x² (sach-schritt-vergessen), −5xy (sach-schritt-vergessen).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (9a · 4b) : (3a · 2) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6b**. Typische Fehler: 6ab (sach-schritt-vergessen), 12b (sach-schritt-vergessen), 6a (begriffe-verwechselt).
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Term: ▢ : 3x = 5xy _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **15x²y**. Typische Fehler: 15xy (quadrat-verdoppelt), 5y (div-falsche-rechenart), 8x²y (1x1-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (−15x²y) : (3xy) _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **−5x**. Typische Fehler: 5x (vorzeichen-division), −5x² (sach-schritt-vergessen), −5xy (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache: (9a · 4b) : (3a · 2) _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6b**. Typische Fehler: 6ab (sach-schritt-vergessen), 12b (sach-schritt-vergessen), 6a (angaben-vertauscht).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Term: ▢ : (3x) = 5xy _(Term eintippen, Tasten x y ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **15x²y**. Typische Fehler: 15xy (quadrat-verdoppelt), 5y (div-falsche-rechenart), 8x²y (1x1-addiert).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Wähle alle Terme, die zu 2x gleichwertig sind.
   - ☑ (−6x) : (−3)
-  - ☐ 4x : 2x
-  - ☑ 4x² : 2x
+  - ☐ 4x : (2x)
+  - ☑ 4x² : (2x)
   - ☐ (−4x) : 2
   - ☑ 2 · 4x : 4
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Quader hat das Volumen 32a²b. Er ist 4a lang und 2a breit. Gib die Höhe als Term an. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4b**. Typische Fehler: 4ab (sach-schritt-vergessen), 4a²b (sach-schritt-vergessen), 26b (div-falsche-rechenart).
@@ -3416,7 +3416,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere erst aus. Fasse dann gl
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen. *Lösungsschritt:* Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen. *Lösungsschritt:* Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: 2 · (4a − 4) − 2 · (a − 2) _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6a − 4**. Typische Fehler: 6a − 12 (minus-mal-minus), 6a − 10 (verteilung-halb), 10a − 4 (sub-addiert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und fasse zusammen: −3 · (x − 4y) + 3 · (3x − y) _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6x + 9y**. Typische Fehler: 6x − 15y (minus-mal-minus), 12x + 9y (vorzeichen-vergessen).
@@ -3506,7 +3506,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x ein. Rechne bei
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche. *Lösungsschritt:* Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche. *Lösungsschritt:* Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Setze x = −1 in die Gleichung ein. / 3x − 8 = −3x + 2 / Linke Seite: ▢ / Rechte Seite: ▢ Lösung: a = **−11**, b = **5**
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · 3x + 9 = 31,5 / Prüfe, ob x = 8 die Gleichung löst.
@@ -3711,7 +3711,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm auf beiden Seiten dasselbe weg. 
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt. *Beispiel:* 3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5. *Lösungsschritt:* Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt. *Beispiel:* 3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5. *Lösungsschritt:* Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3x + 9 = 21 / Löse die Gleichung durch Umformen. _(Bild: Waage im Gleichgewicht. Links: Säckchen x, Säckchen x, Säckchen x, Gewicht 9. Rechts: Gewicht 21.)_ _(Umformungskette mit Auswahl der Umformung (− 9, + 9, : 3, · 3, − 3); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 12 (sach-schritt-vergessen), 9 (gl-teilen-statt), 10 (gl-gegenoperation).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · 5x − 1 = 19 / Löse die Gleichung durch Umformen. _(Umformungskette mit Auswahl der Umformung (+ 1, − 1, : 5, · 5, − 5); jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = 4**. Typische Fehler: 15 (gl-teilen-statt), 20 (sach-schritt-vergessen).
@@ -3876,7 +3876,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus oder te
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt. *Lösungsschritt:* Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt. *Lösungsschritt:* Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · −5 · (x − 5) = 30 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −1; Probe: beide Seiten 30**. Typische Fehler: −11 (minus-mal-minus), −5 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · 4 · (x + 1) = 2 · (x − 2) / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −4**. Typische Fehler: 0 (minus-mal-minus), −1,5 (verteilung-halb).
@@ -3947,7 +3947,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Fasse dann 
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse. *Lösungsschritt:* 10 − (x + 3) = 10 − x − 3 = 7 − x.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse. *Lösungsschritt:* Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · 13 − (x + 8) = 9 / Löse die Gleichung. / Mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite)_ Lösung: **x = −4; Probe: beide Seiten 9**. Typische Fehler: 12 (minusklammer-halb), 4 (vorzeichen-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · 7x − (2x − 2) = −17 / Löse die Gleichung. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft)_ Lösung: **x = −3,8**. Typische Fehler: −3 (minusklammer-halb), −19⁄9 (minusklammer).
@@ -4105,7 +4105,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Gleichung gehört zum Text. Löse
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe in vier Schritten vor: Lege fest, wofür x steht. Stelle die Gleichung auf. Löse sie. Antworte mit einem Satz, der zur Frage passt. *Lösungsschritt:* Beim Antwortsatz prüfst du: Ist x schon die gesuchte Größe, oder musst du noch etwas ausrechnen?
 
-- `01` AFB I · _Modellieren_ · Ein Taxi kostet 7 € Grundpreis und 3 € pro Kilometer. / Eine Fahrt kostet 34 €. / Berechne, wie lang die Fahrt war. _(x steht für (Auswahl: die gefahrenen Kilometer / den Preis pro Kilometer / den Preis der Fahrt in Euro); Gleichung aufstellen: ▢ = 34; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Fahrt war 9 km lang. / Die Fahrt war 16 km lang. / Die Fahrt war 34 km lang.))_ Lösung: **x steht für die gefahrenen Kilometer; 3x + 7 = 34; x = 9; Die Fahrt war 9 km lang.**. Typische Fehler: 34⁄3 (grundgebuehr-uebersehen), 27⁄7 (begriffe-verwechselt).
+- `01` AFB I · _Modellieren_ · Ein Taxi kostet 7 € Grundpreis und 3 € pro Kilometer. / Eine Fahrt kostet 34 €. / Berechne, wie lang die Fahrt war. _(x steht für (Auswahl: die gefahrenen Kilometer / den Preis pro Kilometer / den Preis der Fahrt in Euro); Gleichung aufstellen: ▢ = 34; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Fahrt war 9 km lang. / Die Fahrt war 16 km lang. / Die Fahrt war 34 km lang.))_ Lösung: **x steht für die gefahrenen Kilometer; 3x + 7 = 34; x = 9; Die Fahrt war 9 km lang.**. Typische Fehler: 34⁄3 (grundgebuehr-uebersehen), 27⁄7 (angaben-vertauscht).
 - `02` AFB II · _Modellieren_ · Ben ist x Jahre alt. / Die Mutter ist 25 Jahre älter. / Zusammen sind sie 47 Jahre alt. / Berechne das Alter der Mutter. _(x steht für (Auswahl: das Alter der Mutter in Jahren / das Alter von beiden zusammen / das Alter von Ben in Jahren); Gleichung aufstellen: ▢ = 47; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Die Mutter ist 11 Jahre alt. / Die Mutter ist 36 Jahre alt. / Die Mutter ist 47 Jahre alt.))_ Lösung: **x steht für das Alter von Ben in Jahren; x + x + 25 = 47; x = 11; Die Mutter ist 36 Jahre alt.**. Typische Fehler: 22 (sach-schritt-vergessen), 23,5 (sach-schritt-vergessen).
 - `03` AFB II · _Modellieren_ · Eine Klassenfahrt für 27 Kinder kostet 3100 €. / Darin sind 400 € für den Bus. / Der Rest wird gleich auf alle Kinder verteilt. / Berechne den Betrag pro Kind. _(x steht für (Auswahl: die Kosten für den Bus / den Betrag pro Kind in Euro / die Zahl der Kinder); Gleichung aufstellen: ▢ = 3100; nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“; Antwortsatz (Auswahl: Jedes Kind zahlt 114,815 € für die Fahrt. / Jedes Kind zahlt 2700 € für die Fahrt. / Jedes Kind zahlt 100 € für die Fahrt.))_ Lösung: **x steht für den Betrag pro Kind in Euro; 27x + 400 = 3100; x = 100; Jedes Kind zahlt 100 € für die Fahrt.**. Typische Fehler: 3100⁄27 (sach-schritt-vergessen), 2700 (sach-schritt-vergessen).
 - `04` AFB I · _Modellieren_ · Elifs Konto steht bei −40 €. / Sie zahlt jede Woche denselben Betrag ein. / Nach 5 Wochen hat sie 60 €. / Dazu gehört die Gleichung −40 + 5x = 60. / Löse sie und mache die Probe. _(Umformungskette, Umformung selbst schreiben; jede Zeile wird gegen die Zeile davor geprüft; Probe: Wert der linken und der rechten Seite; Antwortsatz (Auswahl: Elif zahlt jede Woche 60 € ein. / Elif zahlt jede Woche 4 € ein. / Elif zahlt jede Woche 20 € ein.))_ Lösung: **x = 20; Probe: beide Seiten 60; Elif zahlt jede Woche 20 € ein.**. Typische Fehler: 4 (vorzeichen-vergessen), 12 (sach-schritt-vergessen).
@@ -5400,7 +5400,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in beiden Spalten dasselbe. *B
   | · **5** | 50 Schritte | **35** m | · **5** |
   | · **4** | 200 Schritte | **140** m | · **4** |
 
-- `02` AFB I · _Modellieren_ · In 1 Minute schlägt das Herz von Mara 84-mal. / Berechne die Anzahl der Herzschläge in 1 Stunde. / Runde das Ergebnis auf Hunderter. _(Bild: Dreisatztabelle Zeit | Anzahl Herzschläge: 1 min → 84 Schläge / 10 min → ? Schläge / 60 min → ? Schläge; Rechenpfeile · 10, dann · 6)_ Lösung: **5000 Schläge**. Typische Fehler: 5040 (ueberschlag-nicht-gerundet), 840 (dreisatz-zwischenwert).
+- `02` AFB I · _Modellieren_ · In 1 Minute schlägt das Herz von Mara 84-mal. / Berechne die Anzahl der Herzschläge in 1 Stunde. / Runde das Ergebnis auf Hunderter. _(Bild: Dreisatztabelle Zeit | Anzahl Herzschläge: 1 min → 84 Schläge / 10 min → ? Schläge / 60 min → ? Schläge; Rechenpfeile · 10, dann · 6)_ Lösung: **5000 Schläge**. Typische Fehler: 5040 (ergebnis-nicht-gerundet), 840 (dreisatz-zwischenwert).
 - `03` AFB II · _Modellieren_ · Mia schätzt mit dem Dreisatz: Körner in einer Tüte Reis. / Die Rechnung ergibt 47 260. / Kreuze die sinnvolle Angabe an.
   - ☐ ungefähr 100 000
   - ☑ ungefähr 47 000
@@ -5438,9 +5438,9 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir die Größe vor oder vergle
   - ☐ ungefähr 1000
   - ☐ ungefähr 1 Milliarde
   - ☑ ungefähr 100 000
-- `04` AFB I · _Modellieren_ · Tom zählt eine Stichprobe: In 20 g Reis sind 1062 Körner. / Rechne auf 1 kg Reis hoch. Runde das Ergebnis auf Tausender. Lösung: **53000 Körner**. Typische Fehler: 53100 (ueberschlag-nicht-gerundet), 5310 (einheiten-nicht-angeglichen).
+- `04` AFB I · _Modellieren_ · Tom zählt eine Stichprobe: In 20 g Reis sind 1062 Körner. / Rechne auf 1 kg Reis hoch. Runde das Ergebnis auf Tausender. Lösung: **53000 Körner**. Typische Fehler: 53100 (ergebnis-nicht-gerundet), 5310 (einheiten-nicht-angeglichen).
 - `05` AFB II · _Modellieren_ · Ein Stapel mit 500 Blatt Papier ist 5 cm hoch. / Berechne die Höhe von einem Stapel mit 200 000 Blatt. Gib das Ergebnis in Metern an. Lösung: **20 m**. Typische Fehler: 2000 (einheiten-nicht-angeglichen), 200 (einheiten-nicht-angeglichen), 5 (sach-schritt-vergessen).
-- `06` AFB III · _Modellieren_ · In der Bücherei stehen 20 gleiche Regale. Jedes Regal hat 6 Böden. Auf einem Boden stehen ungefähr 32 Bücher. / Schätze die Anzahl der Bücher. Runde das Ergebnis auf Tausender. Lösung: **4000 Bücher**. Typische Fehler: 3840 (ueberschlag-nicht-gerundet), 192 (sach-schritt-vergessen), 640 (sach-schritt-vergessen).
+- `06` AFB III · _Modellieren_ · In der Bücherei stehen 20 gleiche Regale. Jedes Regal hat 6 Böden. Auf einem Boden stehen ungefähr 32 Bücher. / Schätze die Anzahl der Bücher. Runde das Ergebnis auf Tausender. Lösung: **4000 Bücher**. Typische Fehler: 3840 (ergebnis-nicht-gerundet), 192 (sach-schritt-vergessen), 640 (sach-schritt-vergessen).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -5456,7 +5456,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Frage: Schätze zuerst ei
   - ☐ Die Annahme passt, aber die Rechnung nicht.
   - ☐ Annahme und Rechnung passen. Beim Schätzen ist jede Annahme erlaubt.
   - ☑ Die Rechnung passt, aber die Annahme nicht. Ein Schritt ist kürzer als 1 m, es sind also viel mehr Schritte.
-- `03` AFB II · _Modellieren_ · Ein Wasserhahn tropft gleichmäßig 40-mal in 1 Minute. 20 Tropfen sind ungefähr 1 ml Wasser. / Schätze die Wassermenge an 1 Tag in Millilitern. Runde das Ergebnis auf Hunderter. Lösung: **2900 ml**. Typische Fehler: 2880 (ueberschlag-nicht-gerundet), 57600 (sach-schritt-vergessen), 100 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Ein Wasserhahn tropft gleichmäßig 40-mal in 1 Minute. 20 Tropfen sind ungefähr 1 ml Wasser. / Schätze die Wassermenge an 1 Tag in Millilitern. Runde das Ergebnis auf Hunderter. Lösung: **2900 ml**. Typische Fehler: 2880 (ergebnis-nicht-gerundet), 57600 (sach-schritt-vergessen), 100 (sach-schritt-vergessen).
 - `04` AFB III · _Argumentieren (+ Modellieren)_ · Paul zählt morgens um 8 Uhr an der Straße vor der Schule 18 Autos in 1 Minute. Paul rechnet mit dem Dreisatz hoch: „An 1 Tag fahren hier 25 920 Autos vorbei.“ / Beurteile die Schätzung.
   - ☑ Die Rechnung passt, aber die Stichprobe nicht. Nachts fahren viel weniger Autos als morgens um 8 Uhr.
   - ☐ Die Schätzung passt. Mit einer Stichprobe darf man immer auf den ganzen Tag hochrechnen.
@@ -5521,12 +5521,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional: Das Produkt der Wer
   - ☑ 8 Ritter → 6 Tage
   - ☐ 8 Ritter → 96 Tage
 - `05` AFB II · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an.
-  - ☐ gefahrene Stationen → Stationen bis zum Ziel
+  - ☐ Brenndauer → Länge einer Kerze
   - ☐ Anzahl der Kinder → Anzahl der Stühle im Zimmer
   - ☑ Geschwindigkeit → Fahrzeit / Die Strecke bleibt gleich.
 - `06` AFB III · _Argumentieren_ · Lina sagt: „Der zweite Wert wird kleiner. / Also ist die Zuordnung antiproportional.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Anzahl Ritter: 2 | 5 | 10 / Zeit in Tagen: 20 | 8 | 4)_
   - ☐ Falsch. / Die Zuordnung ist proportional.
-  - ☑ Stimmt. / Zum Doppelten gehört die Hälfte.
+  - ☑ Stimmt. / Aber die Begründung reicht nicht: Zum Doppelten muss die Hälfte gehören.
   - ☐ Falsch. / Zum Doppelten gehört nicht die Hälfte.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -5557,14 +5557,14 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer antiproportionalen Zuordnun
 - `06` AFB III · _Argumentieren_ · Kreuze die antiproportionale Zuordnung an.
   - ☐ Anzahl der Kinder → Anzahl der Stühle im Zimmer
   - ☐ Alter eines Kindes → Körpergröße
-  - ☐ gefahrene Stationen → Stationen bis zum Ziel
+  - ☐ Brenndauer → Länge einer Kerze
   - ☑ Anzahl der Ritter → Tage für den Vorrat Jeder Ritter isst gleich viel.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional: Das Produkt der Wertepaare ist immer gleich.
 
-- `01` AFB I · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Anzahl gefahrener Stationen: 2 | 3 | 6 / Anzahl Stationen bis zum Ziel: 28 | 23 | 8)_
+- `01` AFB I · _Argumentieren_ · Prüfe die Wertepaare der Tabelle mit dem Produkt und mit dem Quotienten. / Entscheide und begründe. _(Bild: Wertetabelle: Brenndauer in h: 2 | 3 | 6 / Länge der Kerze in cm: 28 | 23 | 8)_
   - ☐ Antiproportional. Der zweite Wert wird kleiner. Mehr muss man nicht prüfen.
   - ☑ Keines von beiden. Weder das Produkt noch der Quotient bleibt gleich.
   - ☐ Proportional. Der Quotient ist immer 14.
@@ -6115,7 +6115,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne für jede Spalte das Produkt
   - ☐ Das Ergebnis ist falsch gerechnet. 240 Helfer brauchen 160 Stunden.
   - ☑ Rechnerisch passt das Ergebnis. In Wirklichkeit stehen sich so viele Helfer im Weg, das Modell passt dort nicht mehr.
 - `05` AFB II · _Argumentieren_ · Eine Sonnenblume wächst im Juni in 3 Wochen um 30 cm. Elif rechnet mit dem Dreisatz: „In 52 Wochen wächst sie um 520 cm.“ / Beurteile das Modell.
-  - ☐ Das Modell passt für jede Zeit. Zur 13-fachen Zeit gehört die 13-fache Höhe.
+  - ☐ Das Modell passt für jede Zeit. Zur vielfachen Zeit gehört die vielfache Höhe.
   - ☐ Das Modell passt nie. Pflanzen wachsen antiproportional.
   - ☐ Das Ergebnis ist falsch gerechnet. Richtig sind 82 cm.
   - ☑ Das Modell passt nur für kurze Zeit. Eine Sonnenblume wächst nicht das ganze Jahr gleichmäßig.
@@ -6770,7 +6770,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 28 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **93,3 %**. Typische Fehler: 107,143 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf der Burg leben 30 Menschen. 20 davon sind Ritter. / Berechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma. Lösung: **66,7 %**. Typische Fehler: 66,6 (runden-abschneiden), 150 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 250 l. Im Fass sind 156,25 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. Lösung: **62,5 %**. Typische Fehler: 160 (grundwert-prozentwert-vertauscht), 156,25 (prozentsatz-als-prozentwert), 6,25 (prozent-dezimal-stelle), 0,625 (prozent-dezimal-stelle), 37,5 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule sind 600 Kinder. 75 % der Kinder sind in einem Verein. 10 % der Vereinskinder spielen Fußball. / Berechne, wie viel Prozent aller Kinder Fußball spielen. Lösung: **7,5 %**. Typische Fehler: 10 (alter-grundwert), 85 (prozentpunkte-prozent), 45 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Regenfass fasst 400 l. Im Fass sind 304 l Wasser. / Berechne, zu wie viel Prozent das Fass gefüllt ist. / Emre rechnet: 400 : 304 · 100. / Beschreibe den Fehler.
@@ -6870,7 +6870,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Prozentsatz ist der Anteil des Pr
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert der Grundwert ist. Teile dann den Prozentwert durch den Grundwert.
 
-- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 10 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **33,3 %**. Typische Fehler: 300 (grundwert-prozentwert-vertauscht).
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** In einer Klasse sind 30 Kinder. 28 Kinder fahren mit dem Bus. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma. Lösung: **93,3 %**. Typische Fehler: 107,143 (grundwert-prozentwert-vertauscht).
 - `02` AFB II · _Modellieren_ · Ein Verein hatte 150 Mitglieder. Jetzt sind es 160 Mitglieder. / Berechne die Zunahme in Prozent. Runde auf eine Stelle nach dem Komma. Lösung: **6,7 %**. Typische Fehler: 106,667 (sach-frage-verfehlt), 6,25 (alter-grundwert), 10 (prozentsatz-als-prozentwert).
 - `03` AFB II · _Modellieren_ · Ein Radweg ist 20 km lang. Die Gruppe hat 18,6 km geschafft. / Berechne, wie viel Prozent des Wegs noch fehlen. Lösung: **7 %**. Typische Fehler: 93 (sach-frage-verfehlt), 1,4 (prozentsatz-als-prozentwert).
 - `04` AFB III · _Argumentieren (+ Modellieren)_ · Eine Lampe kostete 150 €. Jetzt kostet sie 120 €. Die Werbung sagt: „25 % billiger“. / Beurteile die Werbung.
@@ -8158,7 +8158,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 | Kürzel | Für die Lehrkraft | Hinweis an den Schüler | Aha-Moment |
 |---|---|---|---|
-| `begriffe-verwechselt` | Verwechselt die Fachbegriffe der Rechenart. | Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo? | Du weißt jetzt, welche Zahl wie heißt. |
+| `begriffe-verwechselt` | Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden). | Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort? | Du hältst die Fachbegriffe jetzt auseinander. |
 | `sub-kleiner-von-groesser` | Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen. | Achte auf die Reihenfolge: Es wird immer die untere von der oberen Ziffer abgezogen. Geht das nicht, musst du tauschen. | Du tauschst jetzt richtig beim schriftlichen Minus. |
 | `sub-uebertrag-vergessen` | Tauscht richtig, berücksichtigt den Übertrag in der nächsten Stelle aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
 | `sub-addiert` | Addiert, statt zu subtrahieren. | Schau auf das Rechenzeichen: Hier wird abgezogen. | Du achtest jetzt auf das Minuszeichen. |
@@ -8171,11 +8171,11 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `geschickt-nicht-ausgeglichen` | Rechnet mit der glatten Nachbarzahl, gleicht danach aber nicht aus. | Du hast mit einer glatten Zahl gerechnet. Jetzt musst du noch ausgleichen. | Du gleichst jetzt nach dem Rechnen mit der glatten Zahl aus. |
 | `geschickt-falsch-ausgeglichen` | Gleicht nach dem Rechnen mit der glatten Nachbarzahl in die falsche Richtung aus. | Überlege: Hast du zu viel oder zu wenig gerechnet? In welche Richtung musst du ausgleichen? | Du gleichst jetzt in die richtige Richtung aus. |
 | `ueberschlag-nicht-gerundet` | Rechnet genau, statt mit gerundeten Zahlen zu überschlagen. | Du hast genau gerechnet. Beim Überschlag rundest du zuerst und rechnest dann. | Du rundest jetzt zuerst und überschlägst dann. |
-| `falsch-gerundet` | Rundet immer ab, statt nach der Rundungsregel zu runden. | Prüfe dein Runden: Bei 5, 6, 7, 8 und 9 wird aufgerundet. | Du rundest jetzt richtig: Bei 5 bis 9 wird aufgerundet. |
+| `falsch-gerundet` | Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. | Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf. |
 | `probe-falsche-umkehr` | Wählt für die Probe nicht die Umkehraufgabe. | Die Probe macht die Rechnung rückgängig. Sie muss wieder zur ersten Zahl der Aufgabe führen. | Du findest jetzt die richtige Umkehraufgabe für die Probe. |
 | `klammer-ignoriert` | Rechnet von links nach rechts und beachtet die Klammer nicht. | Was in der Klammer steht, wird zuerst berechnet. | Du rechnest jetzt die Klammer zuerst. |
 | `klammer-falsch-gesetzt` | Setzt die Klammer an die falsche Stelle. | Lies genau: Was soll zuerst zusammengefasst werden? Das gehört in die Klammer. | Du setzt die Klammer jetzt an die richtige Stelle. |
-| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten nur für die Addition. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
+| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
 | `div-null-vergessen` | Lässt eine Null im Quotienten aus. | Passt der Divisor einmal nicht hinein, gehört an diese Stelle eine 0 ins Ergebnis. | Du denkst jetzt an die Null im Ergebnis. |
 | `div-stellenwert` | Irrt sich beim Stellenwert des Quotienten (eine Null zu viel oder zu wenig). | Prüfe mit einem Überschlag, wie viele Stellen dein Ergebnis haben muss. | Du prüfst jetzt mit dem Überschlag, wie viele Stellen das Ergebnis hat. |
 | `div-rest-nicht-gedeutet` | Berechnet den Quotienten richtig, deutet den Rest aber nicht im Sachzusammenhang. | Deine Rechnung stimmt. Überlege jetzt, was mit dem Rest in dieser Situation passiert. | Du überlegst jetzt, was der Rest in der Geschichte bedeutet. |
@@ -8189,7 +8189,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `1x1-addiert` | Addiert, statt zu multiplizieren. | Schau auf das Zeichen ·. Hier wird mal gerechnet, nicht plus. | Du achtest jetzt auf das Malzeichen. |
 | `1x1-null` | Meint, eine Zahl mal 0 ergibt die Zahl selbst. | Stell dir 0 Päckchen vor. Wie viel ist dann darin? | Du weißt jetzt: Mal 0 ergibt immer 0. |
 | `div-durch-sich-selbst` | Meint, eine Zahl geteilt durch sich selbst ergibt 0. | Verteile 4 Äpfel an 4 Kinder. Wie viele bekommt jedes Kind? | Du weißt jetzt: Eine Zahl geteilt durch sich selbst ergibt 1. |
-| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Kommt etwas dazu, oder geht etwas weg? | Du findest jetzt die passende Rechnung zur Geschichte. |
+| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu? | Du findest jetzt die passende Rechnung zur Geschichte. |
 | `sach-unnoetige-angabe` | Verrechnet eine Angabe, die für die Frage nicht gebraucht wird. | Nicht jede Zahl im Text wird gebraucht. Welche Angaben gehören wirklich zur Frage? | Du erkennst jetzt, welche Zahlen du wirklich brauchst. |
 | `mal-uebertrag-vergessen` | Multipliziert stellenweise, nimmt den Übertrag aber nicht in die nächste Stelle mit. | Schau dir deine Überträge an: Den Zehner aus einer Stelle musst du bei der nächsten Stelle dazurechnen. | Du nimmst den Übertrag jetzt in die nächste Stelle mit. |
 | `mal-null-vergessen` | Übersieht eine Null im Faktor und lässt die Stelle im Ergebnis aus. | Auch die Null wird malgenommen. 0 mal eine Zahl ist 0, und die Stelle bleibt im Ergebnis stehen. | Du denkst jetzt auch an die Null im Faktor. |
@@ -8239,7 +8239,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `zahlbereich-falsch` | Ordnet eine Zahl einem falschen Zahlbereich zu. | Natürliche Zahlen sind 0, 1, 2, 3 und so weiter. Ganze Zahlen haben kein Komma und keinen Bruch, dürfen aber negativ sein. | Du weißt jetzt, welche Zahlen natürlich, ganz oder rational sind. |
 | `unterschied-addiert` | Addiert zwei Werte, obwohl nach dem Unterschied gefragt ist. | Gefragt ist der Unterschied. Rechne: größerer Wert minus kleinerer Wert. | Du rechnest beim Unterschied jetzt: größerer Wert minus kleinerer Wert. |
 | `nachbar-verwechselt` | Verwechselt Vorgänger und Nachfolger. | Der Vorgänger kommt direkt vor der Zahl, der Nachfolger direkt danach. | Du hältst Vorgänger und Nachfolger jetzt auseinander. |
-| `strahl-einerschritte` | Zählt am Zahlenstrahl jeden Strich als 1, statt die Schrittweite zu bestimmen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
+| `strahl-einerschritte` | Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
 | `million-milliarde` | Verwechselt Tausender, Millionen und Milliarden. | Zähle die Dreierblöcke von rechts: Einer, Tausender, Millionen, Milliarden. | Du hältst Tausender, Millionen und Milliarden jetzt auseinander. |
 | `dreierblock-vergessen` | Lässt einen Dreierblock aus oder füllt ihn nicht mit Nullen auf. | Jeder Block hat drei Ziffern. Fehlt etwas, kommen Nullen hinein. | Du gibst jetzt jedem Dreierblock seine drei Ziffern. |
 | `runden-fuenf-ab` | Rundet bei der Ziffer 5 ab statt auf. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 5 wird schon aufgerundet. | Du weißt jetzt: Bei 5 wird aufgerundet. |
@@ -8256,14 +8256,14 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
 | `roemisch-falsch-abgezogen` | Zieht bei römischen Zahlzeichen ein Zeichen ab, das man nicht abziehen darf (IC für 99, VX für 5). | Abgezogen wird nur I vor V und X, X vor L und C, C vor D und M. | Du weißt jetzt, welche Zeichen man abziehen darf. |
-| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X). | Schau im Merkzettel nach: Welchen Wert hat jedes Zeichen? | Du kennst jetzt den Wert jedes römischen Zeichens. |
+| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen. | Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen. | Du rechnest jetzt mit dem Wert jedes römischen Zeichens. |
 | `gerade-begrenzt` | Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt. | Eine Strecke hat zwei Endpunkte, ein Strahl einen Anfangspunkt, eine Gerade hat kein Ende. | Du hältst Strecke, Strahl und Gerade jetzt auseinander. |
 | `laenge-kaestchen` | Zählt Kästchen und gibt sie als Zentimeter an (oder umgekehrt). | Im Heft sind 2 Kästchen 1 cm lang. Ein Kästchen ist 5 mm lang. | Du weißt jetzt: Zwei Kästchen im Heft sind ein Zentimeter. |
 | `lineal-nicht-null` | Liest am Lineal nur das Ende der Strecke ab, obwohl sie nicht bei 0 beginnt. | Schau auf den Anfang der Strecke: Bei welcher Zahl liegt er am Lineal? | Du schaust jetzt zuerst nach: Beginnt die Strecke am Lineal bei 0? |
 | `einheit-mm-cm` | Rechnet Zentimeter und Millimeter falsch um. | Ein Zentimeter sind 10 Millimeter. Rechne zuerst alles in Millimeter um. | Du weißt jetzt: Ein Zentimeter hat 10 Millimeter. |
 | `senkrecht-lotrecht` | Meint, „senkrecht“ heißt von oben nach unten, und erkennt rechte Winkel in schräger Lage nicht. | Senkrecht zueinander heißt: Die Linien bilden einen rechten Winkel. Dreh das Blatt in Gedanken. | Du weißt jetzt: Senkrecht zueinander heißt im rechten Winkel, egal in welcher Richtung. |
 | `parallel-gleichlang` | Hält Linien nur für parallel, wenn sie gleich lang sind oder genau untereinander liegen, oder hält Linien für parallel, die sich im Bild nur nicht treffen. | Parallele Linien haben überall den gleichen Abstand. Verlängere sie in Gedanken. | Du weißt jetzt: Parallel heißt überall gleicher Abstand, egal wie lang die Linien sind. |
-| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien treffen sich nie. | Du hältst senkrecht und parallel jetzt auseinander. |
+| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand. | Du hältst senkrecht und parallel jetzt auseinander. |
 | `koord-vertauscht` | Vertauscht im Koordinatensystem die beiden Koordinaten (erst nach oben, dann nach rechts). | Die erste Zahl sagt, wie weit es nach rechts geht. Die zweite Zahl sagt, wie weit es nach oben geht. | Du gehst im Koordinatensystem jetzt erst nach rechts und dann nach oben. |
 | `koord-ab-eins` | Beginnt im Koordinatensystem bei 1 statt bei 0 zu zählen und landet ein Kästchen daneben. | Die Achsen beginnen bei 0. Zähle die Schritte, nicht die Linien. | Du beginnst im Koordinatensystem jetzt bei 0 zu zählen. |
 | `abstand-schraeg` | Misst den Abstand zu einer Geraden schräg statt auf der Senkrechten. | Der Abstand ist der kürzeste Weg. Er steht immer senkrecht auf der Geraden. | Du misst den Abstand jetzt auf dem kürzesten Weg, im rechten Winkel zur Linie. |
@@ -8281,13 +8281,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `komma-falsch-gelesen` | Liest die Stellen nach dem Komma falsch (3,5 € als 3 € 5 ct, 1,5 km als 1 km 5 m). | Was bedeuten die Ziffern nach dem Komma? Schreibe die Größe mit zwei Einheiten. | Du liest die Ziffern nach dem Komma jetzt richtig. |
 | `masszahlen-addiert` | Verrechnet die Zahlen verschiedener Einheiten, ohne umzuwandeln (2 m und 50 cm als 52). | Die Einheiten sind verschieden. Wandle zuerst in dieselbe Einheit um. | Du wandelst jetzt erst in dieselbe Einheit um und rechnest dann. |
 | `einheit-fehlt` | Gibt die Einheit nicht an oder wählt eine Einheit, die nicht zur Größe passt. | Zu einer Größe gehört eine Einheit. Welche passt hier? | Du schreibst jetzt zu jeder Größe die passende Einheit. |
-| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt auf dem Weg zur Wirklichkeit oder umgekehrt). | In Wirklichkeit ist alles größer als auf der Karte. Passt dein Ergebnis dazu? | Du weißt jetzt: Von der Karte zur Wirklichkeit rechnest du mal. |
+| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt). | Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu? | Du rechnest beim Maßstab jetzt in die richtige Richtung. |
 | `massstab-einheit` | Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um. | Dein Ergebnis steht noch in der Einheit der Karte. Wandle es in die gefragte Einheit um. | Du wandelst beim Maßstab das Ergebnis jetzt in die passende Einheit um. |
 | `groesse-ohne-vorstellung` | Hat keine tragfähige Vorstellung von der Größe und wählt eine unpassende Einheit oder Zahl. | Vergleiche mit etwas, das du kennst: Eine Tür ist 2 m hoch, eine Tafel Schokolade wiegt 100 g. | Du vergleichst eine Größe jetzt mit Dingen aus dem Alltag. |
 | `vergleich-nicht-genutzt` | Nennt beim Schätzen nur die Vergleichsgröße oder nur, wie oft sie hineinpasst. | Wie oft passt die Vergleichsgröße hinein? Rechne dann mal. | Du rechnest beim Schätzen jetzt mit der Vergleichsgröße weiter. |
 | `sach-frage-verfehlt` | Rechnet richtig, beantwortet aber nicht die gestellte Frage (nennt ein Zwischenergebnis oder eine andere Größe). | Lies die Frage noch einmal. Was genau ist gesucht? | Du liest am Ende jetzt noch einmal die Frage und prüfst deine Antwort. |
 | `rueckgeld-preis` | Nennt beim Rückgeld den Preis oder zählt zusammen, statt abzuziehen. | Rückgeld ist das, was übrig bleibt: der gegebene Betrag minus der Preis. | Du rechnest das Rückgeld jetzt als Unterschied aus. |
-| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht einmal ganz durch den Kreis. | Du hältst Radius und Durchmesser jetzt auseinander. |
+| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie. | Du hältst Radius und Durchmesser jetzt auseinander. |
 | `kreis-mittelpunkt` | Zeichnet den Kreis nicht um den verlangten Mittelpunkt oder misst den Radius nicht vom Mittelpunkt aus. | Die Zirkelspitze gehört in den Mittelpunkt. Jeder Punkt der Kreislinie ist gleich weit davon entfernt. | Du setzt den Zirkel jetzt im Mittelpunkt ein. |
 | `winkel-schenkellaenge` | Hält einen Winkel für größer, weil seine Schenkel länger sind oder sein Bogen größer gezeichnet ist. | Die Größe eines Winkels hängt nicht von der Länge der Schenkel ab. Schau, wie weit sich die Schenkel öffnen. | Du weißt jetzt: Lange Schenkel machen einen Winkel nicht größer. |
 | `winkel-bezeichnung` | Liest die Bezeichnung eines Winkels falsch (Scheitel nicht in der Mitte von ∢ASB, Scheitel und Schenkel verwechselt). | Der Scheitel ist der Punkt, in dem beide Schenkel beginnen. In einem Winkelnamen aus drei Buchstaben steht er in der Mitte. | Du liest Namen von Winkeln jetzt richtig. |
@@ -8307,7 +8307,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gleicher-umfang-gleiche-flaeche` | Meint, dass Figuren mit gleichem Umfang auch gleich großen Flächeninhalt haben (oder umgekehrt). | Zähle bei beiden Figuren nach. Ein langes, schmales Rechteck kann denselben Umfang haben wie ein Quadrat und trotzdem viel kleiner sein. | Du weißt jetzt: Gleicher Umfang heißt nicht gleich große Fläche. |
 | `umfang-halb` | Rechnet beim Umfang nur a + b statt 2 · a + 2 · b und vergisst die beiden anderen Seiten. | Ein Rechteck hat vier Seiten. Zwei sind a lang, zwei sind b lang. | Du zählst beim Umfang jetzt alle vier Seiten. |
 | `randkaestchen-gezaehlt` | Zählt beim Umfang die Kästchen am Rand statt der Kästchenseiten auf dem Rand. | Fahre mit dem Finger auf dem Rand entlang und zähle die Kästchenseiten. An einer Ecke zählen zwei Seiten. | Du zählst beim Umfang jetzt die Kästchenseiten am Rand. |
-| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Einheit mit ², zum Beispiel cm². Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
+| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
 | `umrechnungszahl-flaeche` | Wandelt Flächeneinheiten mit der Umrechnungszahl 10 oder 1000 um statt mit 100. | Bei Flächen ist die Umrechnungszahl 100: 1 cm² sind 100 mm², 1 m² sind 100 dm². | Du nimmst bei Flächen jetzt die Umrechnungszahl 100. |
 | `einheiten-gemischt-multipliziert` | Multipliziert Seiten in verschiedenen Einheiten, ohne umzuwandeln (2 m · 50 cm = 100). | Die Seiten haben verschiedene Einheiten. Wandle zuerst beide in dieselbe Einheit um. | Du wandelst die Seiten jetzt erst in dieselbe Einheit um. |
 | `innere-linie-im-umfang` | Zählt bei zusammengesetzten Figuren Linien im Inneren zum Umfang. | Der Umfang ist nur der äußere Rand. Die Linien, mit denen du zerlegt hast, gehören nicht dazu. | Du zählst beim Umfang jetzt nur den äußeren Rand. |
@@ -8318,7 +8318,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `bruch-ungleiche-teile` | Zählt ungleich große Teile als Bruchteil. | Ein Bruch braucht gleich große Teile. Schau genau hin: Sind alle Teile gleich groß? | Du achtest jetzt auf gleich große Teile. |
 | `bruch-nenner-groesse` | Hält den Bruch mit dem größeren Nenner für größer (ein Achtel größer als ein Viertel). | Bei mehr Teilen wird jedes Teil kleiner. Stell dir eine Pizza für 4 und eine für 8 Kinder vor. | Du weißt jetzt: Ein größerer Nenner macht die Teile kleiner. |
 | `bruchteil-zaehler-vergessen` | Teilt beim Bruchteil einer Größe nur durch den Nenner und nimmt nicht mit dem Zähler mal. | Du hast erst einen Teil. Wie viele Teile sind gemeint? Nimm mit dem Zähler mal. | Du nimmst nach dem Teilen jetzt noch mit dem Zähler mal. |
-| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Teil davon? Das Ganze ist größer als sein Teil. | Du hältst das Ganze und den Teil jetzt auseinander. |
+| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist. | Du hältst das Ganze und den Teil jetzt auseinander. |
 | `dezimal-wie-natuerlich` | Liest die Nachkommastellen wie eine natürliche Zahl (0,15 größer als 0,5, weil 15 größer als 5 ist). | Vergleiche Stelle für Stelle: zuerst die Zehntel, dann die Hundertstel. | Du vergleichst Dezimalzahlen jetzt Stelle für Stelle. |
 | `dezimal-stelle` | Verwechselt die Stellen nach dem Komma (0,5 als fünf Hundertstel, 0,05 als fünf Zehntel). | Die erste Stelle nach dem Komma sind die Zehntel, die zweite die Hundertstel. | Du hältst Zehntel und Hundertstel jetzt auseinander. |
 | `dezimal-endnull` | Meint, eine Null am Ende ändere den Wert der Dezimalzahl (0,50 größer als 0,5). | 0,5 und 0,50 sind gleich viel: 5 Zehntel sind 50 Hundertstel. | Du weißt jetzt: Eine Null am Ende ändert die Dezimalzahl nicht. |
@@ -8327,7 +8327,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `erweitern-addiert` | Zählt beim Erweitern dieselbe Zahl zu Zähler und Nenner dazu, statt malzunehmen (aus drei Vierteln werden fünf Sechstel). | Beim Erweitern nimmst du Zähler und Nenner mit derselben Zahl mal. Dazuzählen ändert den Wert. | Du nimmst beim Erweitern jetzt mal und zählst nichts dazu. |
 | `erweitern-kuerzen-verwechselt` | Verwechselt Erweitern und Kürzen oder rechnet in die falsche Richtung. | Erweitern heißt malnehmen: Die Zahlen werden größer. Kürzen heißt teilen: Die Zahlen werden kleiner. | Du weißt jetzt: Erweitern heißt malnehmen und Kürzen heißt teilen. |
 | `kuerzen-nicht-vollstaendig` | Kürzt nicht vollständig: Zähler und Nenner haben noch einen gemeinsamen Teiler. | Prüfe noch einmal: Lassen sich Zähler und Nenner noch durch dieselbe Zahl teilen? | Du kürzt jetzt so weit wie möglich. |
-| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche nur über die Zähler oder die Zahlen einzeln, ohne auf die Größe der Teile zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
+| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
 | `gemischt-umwandeln` | Wandelt gemischte Zahl und Bruch falsch um: schreibt die Ziffern nebeneinander oder zählt die Ganzen nur zum Zähler dazu. | Ein Ganzes hat so viele Teile, wie der Nenner sagt. Rechne die Ganzen zuerst in solche Teile um. | Du rechnest die Ganzen jetzt erst in Bruchteile um. |
 | `bruchstrahl-striche` | Zählt am Zahlenstrahl die Teilstriche statt der Abstände und nennt deshalb einen falschen Nenner. | Zähle die Abstände von 0 bis 1, nicht die Striche. So viele Teile hat das Ganze. | Du zählst am Zahlenstrahl jetzt die Abstände bis zur 1. |
 | `bruch-add-zaehler-nenner` | Addiert oder subtrahiert Zähler und Nenner getrennt (ein Halbes plus ein Drittel als zwei Fünftel). | Der Nenner sagt nur, wie groß die Teile sind. Er wird nicht mitgerechnet. Sind die Brüche gleichnamig? | Du lässt beim Addieren jetzt den Nenner stehen und rechnest nur mit den Zählern. |
@@ -8407,7 +8407,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `einheit-art` | Wählt eine Einheit der falschen Art: cm² für ein Volumen, cm³ oder cm für eine Fläche. | Eine Länge misst du in cm, eine Fläche in cm², ein Volumen in cm³ oder in Litern. Welche Einheit passt hier? | Du nimmst jetzt cm² für Flächen und cm³ für Volumen. |
 | `einheit-verlangt` | Gibt das richtige Ergebnis in einer anderen Einheit an als verlangt. | Der Wert stimmt. Lies noch einmal, in welcher Einheit das Ergebnis stehen soll. | Du gibst das Ergebnis jetzt in der verlangten Einheit an. |
 | `volumen-kanten-addiert` | Addiert beim Volumen die drei Kantenlängen, statt sie zu multiplizieren. | Beim Volumen nimmst du mal: Länge mal Breite mal Höhe. | Du nimmst die drei Kanten beim Volumen jetzt mal. |
-| `einheiten-nicht-angeglichen` | Rechnet mit Kantenlängen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm). | Schau auf die Einheiten der Kanten. Wandle zuerst alle Längen in dieselbe Einheit um. | Du bringst jetzt alle Längen auf dieselbe Einheit, bevor du rechnest. |
+| `einheiten-nicht-angeglichen` | Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg). | Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um. | Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest. |
 | `klebeflaeche-mitgezaehlt` | Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen. | Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teile sich berühren, ist keine Oberfläche. | Du zählst beim Oberflächeninhalt jetzt nur die Flächen außen. |
 | `liter-nicht-dm3` | Weiß nicht, dass 1 Liter 1 dm³ ist, oder setzt 1 Liter mit 1 cm³ oder 1 m³ gleich. | 1 Liter ist 1 dm³: ein Würfel mit 10 cm Kante. 1 Milliliter ist 1 cm³. | Du weißt jetzt: 1 Liter ist 1 dm³. |
 | `deckel-mitgerechnet` | Rechnet bei einem offenen Körper (ohne Deckel) alle sechs Flächen. | Lies noch einmal: Welche Fläche fehlt? Sie gehört nicht dazu. | Du lässt die offene Fläche jetzt weg. |
@@ -8473,6 +8473,10 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
 | `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
 | `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
+| `grenzen-mitgezaehlt` | Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben. | Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann. | Du zählst jetzt genau ab, welche Zahlen dazugehören. |
+| `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
+| `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
+| `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

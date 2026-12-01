@@ -91,7 +91,7 @@ export function zweiersystem() {
     () => auswahl('Woran erkennt man im Zweiersystem sofort, dass eine Zahl gerade ist?', [opt('Die letzte Ziffer ist eine 0.', true), opt('Die Zahl hat eine gerade Anzahl von Stellen.', false), opt('Die erste Ziffer ist eine 1.', false), opt('Die Zahl enthält eine gerade Anzahl von Einsen.', false), opt('Das kann man nicht erkennen, man muss umrechnen.', false, 'dual-zehnerwerte')],
       h1('Alle Stellenwerte außer einem einzigen sind gerade Zahlen.')),
     () => { const st = wahl([4, 5, 6, 7]);
-      return zahl(`Wie viele verschiedene Zahlen kann man im Zweiersystem mit höchstens ${st} Stellen schreiben? Die 0 zählt mit.`, 2 ** st, fehlerliste(2 ** st, [[2 ** st - 1, 'begriffe-verwechselt'], [2 * st, 'dual-gerade-werte'], [st * st, 'dual-gerade-werte']]),
+      return zahl(`Wie viele verschiedene Zahlen kann man im Zweiersystem mit höchstens ${st} Stellen schreiben? Die 0 zählt mit.`, 2 ** st, fehlerliste(2 ** st, [[2 ** st - 1, 'grenzen-mitgezaehlt'], [2 * st, 'dual-gerade-werte'], [st * st, 'dual-gerade-werte']]),
         h1('An jeder Stelle gibt es zwei Möglichkeiten. Mit jeder weiteren Stelle verdoppelt sich die Anzahl.'), { nachweis: [HILFSZAHL(st, 'Zahl der Stellen'), ...N(Array(st).fill(2).join(' · '))] }); },
     () => { const n = wahl([5, 7, 9, 11, 13]);
       return luecken(`Die Dualzahl ${d2(n)} ist im Zehnersystem die Zahl ${n}. Hängt man rechts eine 0 an, erhält man ${d2(2 * n)}, das ist {{a}}. Hängt man noch eine 0 an, erhält man ${d2(4 * n)}, das ist {{b}}.`, { a: [2 * n, fehlerliste(2 * n, [[10 * n, 'dual-zehnerwerte'], [n, 'dual-zehnerwerte']])], b: [4 * n, fehlerliste(4 * n, [[100 * n, 'dual-zehnerwerte'], [3 * n, 'dual-gerade-werte']])] },
@@ -127,7 +127,7 @@ export function zweiersystem() {
         h3('Welche der Werte 4, 2 und 1 brauchst du?', 'Die Zahl 6: Du brauchst 4 und 2. In der Tafel steht 1, 1, 0.', `${n} ist ${werte(n).join(' + ')}.`), { nachweis: [...N(werte(n).join(' + ')), HILFSZAHL(3, 'Zahl der Spalten')] }); },
     () => { const n = wahl([5, 6, 9, 10, 12, 13]);
       return trage2(Z(`Lege zuerst die Zahl ${n}.`, `Lege darunter die Zahl ${n + 1}.`, 'Schreibe 1 oder 0 in jede Spalte.'), [n, n + 1], 4,
-        h3('Die zweite Zahl ist um 1 größer. Es ändert sich nur wenig.', 'Die Zahl 4 ist 0, 1, 0, 0. Die Zahl 5 ist 0, 1, 0, 1.', `${n} ist ${werte(n).join(' + ')}. Für ${n + 1} kommt noch die 1 dazu.`), { nachweis: [...N(werte(n).join(' + ')), ...N(werte(n + 1).join(' + '))] }); },
+        h3('Die zweite Zahl ist um 1 größer. Zerlege beide Zahlen in die Werte 8, 4, 2 und 1.', 'Die Zahl 4 ist 0, 1, 0, 0. Die Zahl 5 ist 0, 1, 0, 1.', `${n} ist ${werte(n).join(' + ')}. ${n + 1} ist ${werte(n + 1).join(' + ')}.`), { nachweis: [...N(werte(n).join(' + ')), ...N(werte(n + 1).join(' + '))] }); },
     () => { const n = wahl([8, 15, 12, 4]);
       return trage2(Z(`Lege die Zahl ${n}.`, 'Schreibe 1 oder 0 in jede Spalte.'), [n], 4,
         h3('Manchmal reicht ein einziger Wert. Manchmal brauchst du alle.', 'Die Zahl 2: nur eine 1 bei der 2. In der Tafel steht 0, 0, 1, 0.', `${n} ist ${werte(n).join(' + ')}.`), { nachweis: n === 8 || n === 4 ? [HILFSZAHL(n, 'die Zahl ist selbst ein Spaltenwert')] : N(werte(n).join(' + ')) }); },

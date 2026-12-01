@@ -141,7 +141,7 @@ export function bruecheUndGroessen() {
         h3('Der Kreis hat 12 gleich große Teile. Jedes Teil sind 5 Minuten.', '45 min sind 9 von 12 Teilen. Der Anteil ist 9⁄12 = 3⁄4.', 'Zähle die gefärbten Teile. Schreibe den Bruch und kürze vollständig.'), { gekuerzt: true, bild: bild(fig('kreis', 12, vorn(k))), nachweis: [NB(br(k, 12)), `${m} min : 60 min = ${br(k / g, 12 / g)}`] }); },
     () => { const { z, n, e, T, G } = rueck([3, 4, 5, 6, 8], [6, 8, 10, 12, 15, 20]), kn = kind();
       return zahl(Z(`${kn} hat ${br(z, n)} eines Buches gelesen.`, `Das sind ${T} Seiten.`, 'Wie viele Seiten hat das Buch?'), G, fehlerliste(G, [[e, 'sach-schritt-vergessen'], [T * n, 'sach-schritt-vergessen'], [(T * z) / n, 'bruch-ganzes-teil'], [G - T, 'sach-frage-verfehlt']]), tT2z, { nachweis: [`${T} : ${z} = ${e}`, `${n} · ${e} = ${G}`] }); },
-    () => { const n = wahl([3, 4, 5, 6]), e = zz(4, 9), kn = kind(), stimmt = wahl([true, false, false]), gesagt = stimmt ? n * e : n + e;
+    () => { const n = wahl([3, 4, 5, 6]), e = zz(3, 5), kn = kind(), stimmt = wahl([true, false, false]), gesagt = stimmt ? n * e : n + e;
       if (n * e === n + e) return null;
       return auswahl(Z(`${br(1, n)} der Klasse sind ${e} Kinder.`, `${kn} sagt: „Die Klasse hat ${gesagt} Kinder.“`, 'Stimmt das?'), [opt('Stimmt.', stimmt, stimmt ? undefined : 'sach-falsche-rechnung'), opt(`Falsch. Es gilt ${n} · ${e} = ${stimmt ? n + e : n * e}.`, !stimmt, stimmt ? 'sach-falsche-rechnung' : undefined), opt(`Falsch. Es gilt ${n} · ${e} = ${n * e + n}.`, false, 'sach-falsche-rechnung')], tT2,
         { bild: streifen(1, n), nachweis: [{ art: 'urteil', stimmt, behauptung: `${n} · ${e} = ${gesagt}` }] }); },

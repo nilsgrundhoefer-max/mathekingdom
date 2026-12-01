@@ -42,7 +42,7 @@ export function umformen() {
       if (d > 20) return null;
       return auswahl(Z(g, `${k} nimmt nur links ${b} kg weg.`, `${Er(k)} schreibt: x = ${d}.`, 'Beurteile die Rechnung.'), [opt(`Falsch. Rechts müssen auch ${b} kg weg.`, true), opt('Richtig. Links liegt dann nur noch x.', false, 'gl-eine-seite'), opt(`Falsch. Links müssen ${d} kg weg.`, false, 'gl-seitenwert-statt-x')], hF, { bild: waage(1, b, 0, d), nachweis: [WG(g), FREI('auf beiden Seiten dasselbe wegnehmen')] }); },
   ]);
-  const hG = H('G', 'Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.', ['3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.', '4x − 2 = 18 | + 2, dann 4x = 20 | : 4, dann x = 5.'], 'Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst.');
+  const hG = H('G', 'Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.', ['3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.', '4x − 2 = 18 | + 2, dann 4x = 20 | : 4, dann x = 5.'], 'Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt.');
   S(U1, 'G', [
     () => { const a = zz(2, 5), s = zz(2, 9), b = zz(2, 12), d = a * s + b, g = GL(lin(a, b), d);
       return gl(Z(g, 'Löse die Gleichung durch Umformen.'), g, s, 'kette', [[d - b, 'sach-schritt-vergessen'], [d - b - a, 'gl-teilen-statt'], [(d + b) / a, 'gl-gegenoperation']].filter(([w]) => ganz(w)), hG, { bild: waage(a, b, 0, d), schritte: liste(`− ${b}`, `+ ${b}`, `: ${a}`, `· ${a}`, `− ${a}`), zeilen: 2, kettentext: KETTE_G }); },

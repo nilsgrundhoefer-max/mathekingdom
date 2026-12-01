@@ -4,7 +4,7 @@ Klasse 6 bekommt ihr siebtes Kapitel nach dem Jahresplan (Schnittpunkt 6): 6 Mei
 
 **Lernziele.** 7.1 D1 Zuordnungen aus Text, Tabelle und Schaubild lesen, D2 zwischen den Darstellungen wechseln. 7.2 P1 erkennen, ob eine Zuordnung proportional ist, P2 Tabellen ergänzen. 7.5 S1 proportionale Zuordnungen am Schaubild erkennen, S2 Werte ablesen und Punkte eintragen. 7.6 R1 mit dem Dreisatz rechnen, R2 Sachaufgaben. 7.7 A1 antiproportionale Zuordnungen erkennen, A2 Tabellen ergänzen. 7.8 U1 Dreisatz bei antiproportionalen Zuordnungen, U2 entscheiden, welche Zuordnung vorliegt, und passend rechnen.
 
-**Marken.** 7.7 und 7.8 sind Niveau-Meilensteine nur für E (Bildungsplan: antiproportional nur E) mit 24 E-Aufgaben je Lernziel; Klasse 7 wiederholt das Thema für alle. 7.6 Dreisatz trägt „Pflicht ab M“: Der Bildungsplan verlangt den Dreisatz erst auf M, F und G üben ihn als freiwilligen Abstecher an der Tabelle.
+**Marken.** 7.7 und 7.8 sind Niveau-Meilensteine nur für E (Bildungsplan: antiproportional nur E) mit 24 E-Aufgaben je Lernziel; Klasse 7 wiederholt das Thema für alle. (Seit Version 0.80 ist der Dreisatz für alle Pflicht, siehe ADR 0067.) 7.6 Dreisatz trägt „Pflicht ab M“: Der Bildungsplan verlangt den Dreisatz erst auf M, F und G üben ihn als freiwilligen Abstecher an der Tabelle.
 
 **Staffel.** F: ganze Zahlen, Faktor höchstens 5, Geld ganz oder mit ,50. G: Faktor bis 10, Centbeträge. M: Quotientengleichheit, Einheitswert als Dezimalzahl, Dreisatz über einen gemeinsamen Teiler, Einheiten angleichen. E bekommt keine längeren Zahlen, sondern Begründungen, Fehlersuche, „keines von beiden“ und Rückwärtsaufgaben. Alles geht auf, gerundet wird nie; 4,5 € und 4,50 € sind dieselbe Antwort.
 

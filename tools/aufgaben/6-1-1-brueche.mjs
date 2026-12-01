@@ -124,12 +124,13 @@ export function brueche() {
 
   // ================= B2: gemischte Zahl und Bruch umwandeln =================
   const tB2 = h3('Ein voller Kreis ist ein Ganzes. Zähle die vollen Kreise. Schau dann auf den Rest.', 'Ein voller Kreis und 1 von 4 Teilen: Das ist 1 1⁄4.', 'Schreibe zuerst die Ganzen. Schreibe dahinter den Bruch für den Rest.');
+  const tB2R = h3('Ein volles Rechteck ist ein Ganzes. Zähle die vollen Rechtecke. Schau dann auf den Rest.', 'Ein volles Rechteck und 1 von 4 Teilen: Das ist 1 1⁄4.', 'Schreibe zuerst die Ganzen. Schreibe dahinter den Bruch für den Rest.');
   sechs(B2, 'F', [
     () => { const n = wahl([2, 3, 4, 5]), k = zz(1, n - 1);
       return auswahl(Z('Jeder Kreis ist ein Ganzes.', 'Welche gemischte Zahl passt zum Bild?'), [opt(br(k, n, 1), true), opt(br(n + k, 2 * n), false, 'ganzes-mehrere-figuren'), opt(br(1, n, k === 1 ? 2 : k), false)], tB2,
         { bild: bild(fig('kreis', n, vorn(n + k), { ganze: 2 })), nachweis: [NBW(br(k, n, 1)), WERT(br(k, n, 1), true)] }); },
     () => { const n = wahl([[1, 2], [1, 3], [2, 2], [1, 4], [1, 5]]), N = anz(n), g = zz(1, 2), k = zz(1, N - 1);
-      return bruch(Z('Jedes Rechteck ist ein Ganzes.', 'Wie viel ist gefärbt?', 'Schreibe als gemischte Zahl.'), br(k, N, g), [[br(g * N + k, (g + 1) * N), 'ganzes-mehrere-figuren'], [br(N, k, g), 'bruch-vertauscht']], tB2,
+      return bruch(Z('Jedes Rechteck ist ein Ganzes.', 'Wie viel ist gefärbt?', 'Schreibe als gemischte Zahl.'), br(k, N, g), [[br(g * N + k, (g + 1) * N), 'ganzes-mehrere-figuren'], [br(N, k, g), 'bruch-vertauscht']], tB2R,
         { form: 'gemischt', bild: bild(fig('rechteck', n, vorn(g * N + k), { ganze: g + 1 })), nachweis: [NBW(br(k, N, g))] }); },
     () => { const n = wahl([2, 3, 4, 5]), k = zz(1, n - 1);
       return luecken(Z('Das Bild zeigt eine gemischte Zahl.', 'Schreibe sie als Bruch.', `${br(k, n, 1)} = {{a}}⁄${n}`), { a: [n + k, fehlerliste(n + k, [[10 + k, 'gemischt-umwandeln'], [1 + k, 'gemischt-umwandeln'], [k, 'gemischt-umwandeln']])] },

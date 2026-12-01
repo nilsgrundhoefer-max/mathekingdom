@@ -67,7 +67,7 @@ export function zahlenstrahlUndStellenwerte() {
         { bild: B.strahl(st), nachweis: [{ art: 'schrittweite', wert: s }] }); },
     () => { const z = zz(1, 8) * 1000, st = { von: z, bis: z + 1000, schritt: 50, beschriftung: 500 }, p = zwischen(st);
       return lies(Z('Der Zahlenstrahl zeigt nur einen Ausschnitt.', 'Auf welche Zahl zeigt der Pfeil?'), { ...st, ausschnitt: true }, p, [[einer(st, p), 'strahl-einerschritte']],
-        h3('Von 2000 bis 2500 sind es 10 Schritte. Wie groß ist ein Schritt?', 'Ein Schritt ist 50 groß. Der dritte Teilstrich nach 2000 ist 2150.', `Ein Schritt ist 50 groß. Zähle von ${p - ((p - z) % 500)} aus weiter.`)); },
+        h3(`Von ${fz(z)} bis ${fz(z + 500)} sind es 10 Schritte. Wie groß ist ein Schritt?`, 'Von 2000 bis 2500 sind es 10 Schritte. Dann ist ein Schritt 50 groß. Der dritte Teilstrich nach 2000 ist 2150.', `Ein Schritt ist 50 groß. Zähle von ${p - ((p - z) % 500)} aus weiter.`)); },
     () => { const a = zz(2, 8) * 100, b = a + 100, m = a + 50;
       return zahl(Z(`Eine Zahl liegt genau in der Mitte zwischen ${a} und ${b}.`, 'Wie heißt die Zahl?'), m, fehlerliste(m, [[a + 5, 'strahl-einerschritte'], [a + 55, 'stellenwert']]),
         h3('Zähle die Schritte zwischen den beiden Zahlen. Die Mitte ist nach der Hälfte der Schritte.', 'Die Mitte zwischen 200 und 300 ist 250.', `Von ${a} bis ${b} sind es 10 Schritte. Geh 5 Schritte weit.`),
@@ -92,7 +92,7 @@ export function zahlenstrahlUndStellenwerte() {
         h2('Teile den Abstand zweier beschrifteter Teilstriche durch die Zahl der Schritte dazwischen.', `Von ${fz(von)} bis ${fz(von + b)} sind es ${b / s} Schritte.`),
         { bild: B.strahl(st), nachweis: [{ art: 'schrittweite', wert: s }] }); },
     () => { const a = zz(12, 44) * 200, d = wahl([600, 1000, 1400, 1800]), b = a + d;
-      return zahl(`Welche Zahl liegt genau in der Mitte zwischen ${fz(a)} und ${fz(b)}?`, a + d / 2, fehlerliste(a + d / 2, [[d / 2, 'begriffe-verwechselt'], [a + d, 'begriffe-verwechselt']]),
+      return zahl(`Welche Zahl liegt genau in der Mitte zwischen ${fz(a)} und ${fz(b)}?`, a + d / 2, fehlerliste(a + d / 2, [[d / 2, 'sach-schritt-vergessen']]),
         h2('Bestimme den Abstand der beiden Zahlen und geh die Hälfte davon weiter.', `Der Abstand ist ${d}. Die Hälfte davon ist ${d / 2}.`), { nachweis: N(`${b} − ${a}`, `${d} : 2`, `${a} + ${d / 2}`) }); },
     () => { const [k, d] = wahl([[3, 1200], [4, 2000], [2, 600], [5, 3000], [3, 2400], [4, 1000]]), a = zz(2, 8) * 1000, b = a + d;
       return zahl(`Auf einem Zahlenstrahl sind ${fz(a)} und ${fz(b)} beschriftet. Dazwischen liegen genau ${k} weitere Teilstriche. Wie groß ist ein Schritt?`, d / (k + 1), fehlerliste(d / (k + 1), [[d / k, 'strahl-einerschritte'], [1, 'strahl-einerschritte']]),
@@ -200,7 +200,7 @@ export function zahlenstrahlUndStellenwerte() {
       return luecken(`Der Vorgänger von ${fz(a)} ist {{a}}. Der Nachfolger von ${fz(b)} ist {{b}}.`, { a: [a - 1, fehlerliste(a - 1, [[a + 1, 'nachbar-verwechselt'], [a - 10, 'stellenwert']])], b: [b + 1, fehlerliste(b + 1, [[b - 1, 'nachbar-verwechselt']])] },
         h2('Der Vorgänger ist um 1 kleiner, der Nachfolger um 1 größer. Achte darauf, wie sich die Stellen dabei ändern.', `Vor ${fz(a)} endet die Zahl auf lauter Neunen.`), { nachweis: N(`${a} − 1`, `${b} + 1`), lang: true }); },
     () => { const m = zz(2, 9) * 1000, u = zz(3, 7), o = zz(3, 8), a = m - u, b = m + o;
-      return zahl(`Wie viele natürliche Zahlen sind größer als ${a} und kleiner als ${b}?`, b - a - 1, fehlerliste(b - a - 1, [[b - a, 'begriffe-verwechselt'], [b - a + 1, 'begriffe-verwechselt']]),
+      return zahl(`Wie viele natürliche Zahlen sind größer als ${a} und kleiner als ${b}?`, b - a - 1, fehlerliste(b - a - 1, [[b - a, 'grenzen-mitgezaehlt'], [b - a + 1, 'grenzen-mitgezaehlt']]),
         h2('Die beiden Grenzen selbst zählen nicht mit. Probiere es mit kleinen Zahlen: Zwischen 3 und 7 liegen 4, 5 und 6.', `Die erste Zahl ist ${a + 1}, die letzte ist ${b - 1}.`), { nachweis: N(`${b} − ${a}`, `${b - a} − 1`) }); },
   ]);
   sechs(N_('N2'), 'E', [
@@ -215,7 +215,7 @@ export function zahlenstrahlUndStellenwerte() {
       return luecken(`Bilde aus den Ziffern ${zs.join(', ')} fünfstellige Zahlen. Jede Ziffer kommt genau einmal vor. Die größte Zahl ist {{a}}, die kleinste Zahl ist {{b}}.`, { a: gross, b: [klein, fehlerliste(klein, [[Number(aufw.join('')), 'null-platzhalter']])] },
         h1('Überlege für jede Stelle von links, welche Ziffer dort stehen muss. Eine fünfstellige Zahl beginnt nicht mit 0.'), { nachweis: [{ art: 'extremzahlen', ziffern: zs, gross, klein }], lang: true }); },
     () => { const st = wahl([4, 5]), groesste = 10 ** st - 1, d = zz(11, 48), a = groesste - d;
-      return zahl(`Wie viele ${st === 4 ? 'vierstellige' : 'fünfstellige'} Zahlen sind größer als ${fz(a)}?`, d, fehlerliste(d, [[d + 1, 'begriffe-verwechselt'], [d - 1, 'begriffe-verwechselt']]),
+      return zahl(`Wie viele ${st === 4 ? 'vierstellige' : 'fünfstellige'} Zahlen sind größer als ${fz(a)}?`, d, fehlerliste(d, [[d + 1, 'grenzen-mitgezaehlt'], [d - 1, 'grenzen-mitgezaehlt']]),
         h1('Überlege, welche die größte Zahl mit dieser Stellenzahl ist.'), { nachweis: [HILFSZAHL(groesste, 'größte Zahl mit dieser Stellenzahl'), ...N(`${groesste} − ${a}`)] }); },
     () => { const m = zz(2, 9) * 50000, l = [m - zz(11, 49) * 100, m + zz(11, 49) * 100, m + zz(51, 99) * 100, m - zz(51, 99) * 1000, m + zz(11, 99) * 10], d = l.map((x) => Math.abs(x - m)), kl = Math.min(...d);
       if (d.filter((x) => x === kl).length > 1) return null;

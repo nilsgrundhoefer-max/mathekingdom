@@ -99,7 +99,7 @@ export function dividieren6() {
     () => { const n = zz(14, 28), l = euro(dez(2, 8.05, 16.95)), s = euro(mal(l, String(n)));
       return dezimal(Z(`Eine Klasse bezahlt für ${n} Eintrittskarten zusammen ${s} €.`, 'Rechne im Heft den Preis für eine Karte aus.'), l, dfe(l, [[euro(schiebe(l, 1)), 'div-stellenwert'], [euro(schiebe(l, -1)), 'div-stellenwert']]), tM1, { einheit: '€', ...DIV(s, n), nachweis: [`${s} € : ${n} = ${l} €`] }); },
     () => { const n = zz(3, 9), l = T(zz(2, 9), 1), a = mal(l, String(n));
-      return dezimal(Z(`Rechne im Kopf: ${a} : ${n}`), l, dfe(l, kommaFehler(l)), h2('Denke an das Einmaleins mit Zehnteln.', '3,6 : 9: 36 Zehntel : 9 = 4 Zehntel = 0,4.'), { nachweis: [`${a} : ${n} = ${l}`] }); },
+      return dezimal(Z(`Rechne im Kopf: ${a} : ${n}`), l, dfe(l, kommaFehler(l)), h2('Denke an das Einmaleins mit Zehnteln.', `${a} sind ${a.replace(',', '').replace(/^0+/, '')} Zehntel. Teile die Zehntel durch ${n}.`), { nachweis: [`${a} : ${n} = ${l}`] }); },
     () => { const n = zz(6, 9), l = T(zz(2, 9), 1), a = mal(l, String(n)), o = [[`${a} : ${n}`, true], [`${mal(l, String(n - 1))} : ${n - 1}`, true], [`${schiebe(a, -1)} : ${n}`, false], [`${schiebe(a, 1)} : ${n}`, false]];
       return auswahl(Z(`Kreuze alle Rechnungen an, deren Quotient ${l} ist.`), mische(o).map(([x, r]) => opt(x, r, r ? undefined : 'div-stellenwert')), h2('Rechne jede Aufgabe im Kopf.', 'Achte auf das Komma im Dividenden.'), { mehrfach: true, nachweis: [`${a} : ${n} = ${l}`, WERT(l)] }); },
     () => { const n = String(zz(11, 19)), l = dez(1, 2.1, 9.9), a = mal(l, n), falsch = String(P(l)[0]), kn = kind(), ga = String(Math.round(wert(a) / 10) * 10), gn = ersteStelle(n), u = durch(ga, gn, 2);

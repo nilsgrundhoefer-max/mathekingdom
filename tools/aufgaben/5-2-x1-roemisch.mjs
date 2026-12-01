@@ -117,10 +117,10 @@ export function roemischeZahlzeichen() {
   sechs(X_('X2'), 'F', [
     () => { const n = wahl([6, 7, 8]);
       return schreiben(Z(`Schreibe die Zahl ${n} mit römischen Zahlzeichen.`, 'Tippe die Zeichen der Reihe nach an.'), n,
-        h3('Beginne mit dem größten Zeichen, das in die Zahl passt.', 'Die Zahl 6: Die 5 passt. Es fehlt noch 1. Also VI.', `In ${n} passt die 5. Es fehlen noch ${n - 5}.`), { bild: TAFEL_F() }); },
+        h3('Beginne mit dem größten Zeichen, das in die Zahl passt.', 'Die Zahl 6: Die 5 passt. Es fehlt noch 1. Also VI.', `In ${n} passt die 5. ${n - 5 === 1 ? 'Es fehlt noch 1' : `Es fehlen noch ${n - 5}`}.`), { bild: TAFEL_F() }); },
     () => { const n = wahl([11, 12, 13]);
       return schreiben(`Schreibe die Zahl ${n} mit römischen Zahlzeichen.`, n,
-        h3('Das größte Zeichen steht links. Die kleinen Zeichen kommen danach.', 'Die Zahl 11: Die 10 passt. Es fehlt noch 1. Also XI.', `In ${n} passt die 10. Es fehlen noch ${n - 10}.`), { bild: TAFEL_F() }); },
+        h3('Das größte Zeichen steht links. Die kleinen Zeichen kommen danach.', 'Die Zahl 11: Die 10 passt. Es fehlt noch 1. Also XI.', `In ${n} passt die 10. ${n - 10 === 1 ? 'Es fehlt noch 1' : `Es fehlen noch ${n - 10}`}.`), { bild: TAFEL_F() }); },
     () => { const n = wahl([15, 16]), rest = n === 16 ? 'I' : '';
       return auswahl(`Wie schreibt man die Zahl ${n}?`, [opt(r(n), true), opt(`VX${rest}`, false, 'roemisch-falsch-abgezogen'), opt(`VVV${rest}`, false, 'roemisch-vier-gleiche')],
         h3('Das größte Zeichen steht links. V kommt nur einmal vor.', 'Die Zahl 12 ist 10 + 1 + 1. Man schreibt XII.', `${n} ist ${teileVon(n).join(' + ')}.`), { bild: TAFEL_F(), nachweis: [R(n)] }); },

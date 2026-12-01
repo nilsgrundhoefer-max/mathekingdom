@@ -1,6 +1,6 @@
 // Klasse 6, Kapitel 7 „Zuordnungen“ (ADR 0050): Lernziele, Merkzettel, Wortspeicher, Voraussetzungen, Grundlagen und Bildungsplan.
 // Grilling mit Nils, 2026-11-25: sechs Meilensteine mit je zwei Lernzielen und 24 Aufgaben. 7.3 und 7.4 (Medienkompetenz) entfallen.
-// 7.6 „Dreisatz“ ist Pflicht ab M (der Bildungsplan verlangt ihn erst dort), hat aber Aufgaben auf allen Stufen.
+// 7.6 „Dreisatz“ war bis 0.79 erst ab M Pflicht (so liest sich der Bildungsplan). Seit 0.80 (ADR 0067) ist er für alle Pflicht, weil Klasse 7 darauf aufbaut.
 // 7.7 und 7.8 tragen im Buch die Marke E: Niveau-Meilensteine mit 24 Aufgaben nur auf E.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
@@ -131,8 +131,8 @@ export const bp67 = {
   '6.7.2-P2': 'FZ (4), (5)',
   '6.7.5-S1': 'FZ (4)',
   '6.7.5-S2': 'FZ (3), (4)',
-  '6.7.6-R1': 'FZ (5), Dreisatz ab M',
-  '6.7.6-R2': 'FZ (5), Dreisatz ab M',
+  '6.7.6-R1': 'FZ (5), Dreisatz im Bildungsplan ab M, hier für alle Pflicht (ADR 0067)',
+  '6.7.6-R2': 'FZ (5), Dreisatz im Bildungsplan ab M, hier für alle Pflicht (ADR 0067)',
   '6.7.7-A1': 'FZ (1), (5), antiproportional nur E',
   '6.7.7-A2': 'FZ (4), (5), antiproportional nur E',
   '6.7.8-U1': 'FZ (5), antiproportional nur E',

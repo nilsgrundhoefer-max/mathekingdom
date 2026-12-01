@@ -46,7 +46,7 @@ export const merkzettel7 = {
   '7.3.2-A1': { regel: 'Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Rechne mit den Zahlen vor der Variable, die Variable bleibt.', beispiel: '5x + 3x = 8x\n4x + 7 + 2x = 6x + 7' },
   '7.3.2-A2': { regel: 'Ordne die Glieder nach Variablen und nimm jedes Zeichen mit. Fasse dann jede Sorte für sich zusammen.', beispiel: '5x + 3y − 2x + y\n= 5x − 2x + 3y + y\n= 3x + 4y' },
   '7.3.3-P1': { regel: 'Beim Multiplizieren rechnest du Zahl mal Zahl und schreibst die Variablen dahinter. Gleiche Variablen werden zum Quadrat.', beispiel: '3a · 4b = 12ab\nx · x = x²' },
-  '7.3.3-P2': { regel: 'Beim Dividieren teilst du die Zahl vor der Variable. Die Variable bleibt stehen.', beispiel: '12x : 4 = 3x\n2 · 6x : 3 = 12x : 3 = 4x' },
+  '7.3.3-P2': { regel: 'Teilst du durch eine Zahl, teilst du die Zahl vor der Variable und die Variable bleibt stehen. Teilst du durch eine Variable, fällt dieselbe Variable weg.', beispiel: '12x : 4 = 3x\n12xy : (4x) = 3y' },
   '7.3.4-K1': { regel: 'Eine Plusklammer darfst du weglassen. Bei einer Minusklammer dreht sich jedes Zeichen in der Klammer um.', beispiel: '7 + (2x − 3) = 7 + 2x − 3\n7 − (2x − 3) = 7 − 2x + 3' },
   '7.3.4-K2': { regel: 'Löse zuerst die Klammer auf. Fasse danach gleichartige Glieder zusammen.', beispiel: '7 − (2x − 3)\n= 7 − 2x + 3\n= 10 − 2x' },
   '7.3.5-D1': { regel: 'Beim Ausmultiplizieren nimmst du den Faktor vor der Klammer mit jedem Glied in der Klammer mal.', beispiel: '3 · (2a + 5) = 6a + 15\n(−2) · (x − 4) = −2x + 8' },

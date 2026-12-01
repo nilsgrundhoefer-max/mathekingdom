@@ -109,7 +109,7 @@ export function ausmultiplizieren() {
     () => { const a = zz(2, 4), b = zz(2, 3), c = zz(2, 5), k = kind(), von = `${a} · (${b}x + ${c}) + x`;
       return fehlersuche(rechnung(k, von, t(a * b + 1, 'x', c, '')), von, t(a * b + 1, 'x', c, ''), t(a * b + 1, 'x', a * c, ''), 'verteilung-halb', [[t(a * b, 'x', a * c, ''), 'variable-als-gegenstand']], hG2, { bild: RB(a, [`${b}x`, c]) }); },
   ]);
-  const hM2 = H('M', 'Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.', null, 'Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10.');
+  const hM2 = H('M', 'Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.', null, 'Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10.');
   S(D2, 'M', [
     () => { const a = zz(2, 4), b = zz(2, 4), c = zz(2, 5), d = zz(2, 5), e = zz(2, 4), aus = `${a} · (${b}a − ${c}) − ${d} · (a − ${e})`;
       if (a * b === d || d * e === a * c) return null;

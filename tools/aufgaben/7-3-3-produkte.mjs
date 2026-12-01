@@ -112,30 +112,30 @@ export function produkte() {
   ]);
   const hQM = H('M', 'Teile erst die Zahlen (mit Vorzeichen). Jede Variable im Teiler hebt dieselbe Variable im ersten Term auf.', null, 'Schreibe den ersten Term mit Malpunkten. Streiche, was im Teiler vorkommt, und teile die Zahlen.');
   S(P2, 'M', [
-    () => { const a = zz(2, 9), b = zz(2, 6), aus = `${a * b}ab : ${b}a`;
-      return term(`Vereinfache: ${aus}`, `${a}b`, AB, [[`${a}ab`, 'sach-schritt-vergessen'], [`${a * b - b}b`, 'div-falsche-rechenart'], [`${a}a`, 'begriffe-verwechselt']], hQM, { nachweis: AUS(aus) }); },
+    () => { const a = zz(2, 9), b = zz(2, 6), aus = `${a * b}ab : (${b}a)`;
+      return term(`Vereinfache: ${aus}`, `${a}b`, AB, [[`${a}ab`, 'sach-schritt-vergessen'], [`${a * b - b}b`, 'div-falsche-rechenart'], [`${a}a`, 'angaben-vertauscht']], hQM, { nachweis: AUS(aus) }); },
     () => { const a = zz(2, 9), b = zz(2, 6), aus = `(−${a * b}xy) : (−${b}x)`;
-      return term(`Vereinfache: ${aus}`, `${a}y`, XY, [[`−${a}y`, 'vorzeichen-division'], [`${a}xy`, 'sach-schritt-vergessen'], [`${a}x`, 'begriffe-verwechselt']], hQM, { nachweis: AUS(aus) }); },
-    () => { const a = zz(2, 9), b = zz(2, 6), aus = `${a * b}x² : ${b}x`;
+      return term(`Vereinfache: ${aus}`, `${a}y`, XY, [[`−${a}y`, 'vorzeichen-division'], [`${a}xy`, 'sach-schritt-vergessen'], [`${a}x`, 'angaben-vertauscht']], hQM, { nachweis: AUS(aus) }); },
+    () => { const a = zz(2, 9), b = zz(2, 6), aus = `${a * b}x² : (${b}x)`;
       return term(`Vereinfache: ${aus}`, t(a, 'x'), X, [[`${a}x²`, 'sach-schritt-vergessen'], [String(a), 'variable-als-gegenstand'], [t(a * b - b, 'x'), 'div-falsche-rechenart']], H('M', 'x² ist x · x. Beim Teilen durch x bleibt ein x übrig.', null, 'Schreibe x² als x · x. Streiche ein x und teile die Zahlen.'), { hoch: 2, nachweis: AUS(aus) }); },
     () => { const c = wahl([2, 4]), a = zz(2, 5), b = c * zz(1, 3), aus = `${a}a · ${b}b : ${c}`;
       return term(`Vereinfache: ${aus}`, `${(a * b) / c}ab`, AB, [[`${a * b}ab`, 'sach-schritt-vergessen'], [`${a + b - c}ab`, '1x1-addiert']], hQM, { nachweis: AUS(aus) }); },
     () => { const a = zz(2, 6), b = zz(2, 5);
       return term(`Ein Rechteck hat den Flächeninhalt ${a * b}ab und die Breite ${b}a. Gib die Länge als Term an.`, `${a}b`, AB, [[`${a}ab`, 'sach-schritt-vergessen'], [`${a * b * b}a²b`, 'div-falsche-rechenart'], [`${a * b - b}b`, 'div-falsche-rechenart']], H('M', 'Flächeninhalt geteilt durch Breite ergibt die Länge.', null, `Rechne ${a * b}ab : ${b}a. Teile erst die Zahlen, dann die Variablen.`), { nachweis: AUS(`${a * b}ab : ${b}a`, true) }); },
     () => { const a = zz(2, 9), b = zz(2, 6), k = kind();
-      return fehlersuche(`${k} rechnet: ${a * b}xy : ${b}x = ${a}xy. Beurteile die Umformung.`, `${a * b}xy : ${b}x`, `${a}xy`, `${a}y`, 'sach-schritt-vergessen', [[`${a * b - b}y`, 'div-falsche-rechenart'], [`${a}x`, 'begriffe-verwechselt']], hQM); },
+      return fehlersuche(`${k} rechnet: ${a * b}xy : (${b}x) = ${a}xy. Beurteile die Umformung.`, `${a * b}xy : (${b}x)`, `${a}xy`, `${a}y`, 'sach-schritt-vergessen', [[`${a * b - b}y`, 'div-falsche-rechenart'], [`${a}x`, 'angaben-vertauscht']], hQM); },
   ]);
   S(P2, 'E', [
     () => { const n = wahl([2, 3, 4]), z = n === 2 ? 1 : wahl([1, n - 1]), m = 2, k = m * zz(1, 3), aus = `${z}⁄${n}x · ${n * k}y : ${m}`;
       return term(`Vereinfache: ${aus}`, `${(z * k) / m === 1 ? '' : (z * k) / m}xy`, XY, [[`${z * k}xy`, 'sach-schritt-vergessen'], [`${(n * k) / m}xy`, 'sach-schritt-vergessen']], H('E', 'Rechne von links nach rechts. Kürze den Bruch mit der ganzen Zahl, bevor du multiplizierst.'), { nachweis: AUS(aus) }); },
-    () => { const a = zz(2, 9), b = zz(2, 6), aus = `(−${a * b}x²y) : ${b}xy`;
+    () => { const a = zz(2, 9), b = zz(2, 6), aus = `(−${a * b}x²y) : (${b}xy)`;
       return term(`Vereinfache: ${aus}`, `−${a}x`, XY, [[`${a}x`, 'vorzeichen-division'], [`−${a}x²`, 'sach-schritt-vergessen'], [`−${a}xy`, 'sach-schritt-vergessen']], H('E', 'Schreibe x² als x · x. Jede Variable im Teiler hebt dieselbe Variable im ersten Term einmal auf.'), { hoch: 2, nachweis: AUS(aus) }); },
     () => { const a = zz(2, 4), b = zz(2, 5), c = zz(2, 3), aus = `(${a * c}a · ${2 * b}b) : (${a}a · 2)`;
-      return term(`Vereinfache: ${aus}`, `${c * b}b`, AB, [[`${c * b}ab`, 'sach-schritt-vergessen'], [`${2 * c * b}b`, 'sach-schritt-vergessen'], [`${c * b}a`, 'begriffe-verwechselt']], H('E', 'Vereinfache erst beide Klammern zu je einem Produkt. Teile dann.'), { nachweis: AUS(aus) }); },
+      return term(`Vereinfache: ${aus}`, `${c * b}b`, AB, [[`${c * b}ab`, 'sach-schritt-vergessen'], [`${2 * c * b}b`, 'sach-schritt-vergessen'], [`${c * b}a`, 'angaben-vertauscht']], H('E', 'Vereinfache erst beide Klammern zu je einem Produkt. Teile dann.'), { nachweis: AUS(aus) }); },
     () => { const a = zz(2, 5), b = zz(2, 6);
-      return term(`Ergänze den fehlenden Term: ▢ : ${a}x = ${b}xy`, `${a * b}x²y`, XY, [[`${a * b}xy`, 'quadrat-verdoppelt'], [`${b}y`, 'div-falsche-rechenart'], [`${a + b}x²y`, '1x1-addiert']], H('E', 'Die Umkehrung der Division ist die Multiplikation: Multipliziere das Ergebnis mit dem Teiler.'), { hoch: 2, nachweis: AUS(`${a}x · ${b}xy`, true) }); },
+      return term(`Ergänze den fehlenden Term: ▢ : (${a}x) = ${b}xy`, `${a * b}x²y`, XY, [[`${a * b}xy`, 'quadrat-verdoppelt'], [`${b}y`, 'div-falsche-rechenart'], [`${a + b}x²y`, '1x1-addiert']], H('E', 'Die Umkehrung der Division ist die Multiplikation: Multipliziere das Ergebnis mit dem Teiler.'), { hoch: 2, nachweis: AUS(`${a}x · ${b}xy`, true) }); },
     () => { const a = zz(2, 6);
-      return gw(`Wähle alle Terme, die zu ${a}x gleichwertig sind.`, `${a}x`, [`${2 * a}x² : 2x`, `${a} · 4x : 4`, `(−${3 * a}x) : (−3)`], [[`${2 * a}x : 2x`, 'variable-als-gegenstand'], [`${a * a}x : ${a}x`, 'variable-als-gegenstand'], [`(−${2 * a}x) : 2`, 'vorzeichen-division']], H('E', 'Vereinfache jeden Term: erst die Zahlen mit Vorzeichen, dann die Variablen.')); },
+      return gw(`Wähle alle Terme, die zu ${a}x gleichwertig sind.`, `${a}x`, [`${2 * a}x² : (2x)`, `${a} · 4x : 4`, `(−${3 * a}x) : (−3)`], [[`${2 * a}x : (2x)`, 'variable-als-gegenstand'], [`${a * a}x : (${a}x)`, 'variable-als-gegenstand'], [`(−${2 * a}x) : 2`, 'vorzeichen-division']], H('E', 'Vereinfache jeden Term: erst die Zahlen mit Vorzeichen, dann die Variablen.')); },
     () => { const l = zz(2, 4), b = zz(2, 3), h = zz(2, 5);
       return term(`Ein Quader hat das Volumen ${l * b * h}a²b. Er ist ${l}a lang und ${b}a breit. Gib die Höhe als Term an.`, `${h}b`, AB, [[`${h}ab`, 'sach-schritt-vergessen'], [`${h}a²b`, 'sach-schritt-vergessen'], [`${l * b * h - l - b}b`, 'div-falsche-rechenart']], H('E', 'Volumen geteilt durch Grundfläche ergibt die Höhe. Berechne erst die Grundfläche als Term.'), { nachweis: AUS(`${l * b * h}a²b : (${l}a · ${b}a)`, true) }); },
   ]);

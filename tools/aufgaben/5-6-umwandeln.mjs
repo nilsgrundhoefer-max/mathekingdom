@@ -59,7 +59,7 @@ export function umwandeln(lz, cfg) {
   sechs(lz, 'M', [
     () => { const [g, k] = wahl(KO), w = kommaWert(g, k);
       return groesse(Z(`Schreibe mit Komma in ${g}.`, mix(w, g, k)), cfg.art, w, g, [[Math.floor(w / FAKTOR[g]) * FAKTOR[g] + ((w % FAKTOR[g]) / FAKTOR[k]) * (FAKTOR[g] / 10 ** String((w % FAKTOR[g]) / FAKTOR[k]).length), 'komma-falsch-gelesen']].filter(([x]) => Number.isInteger(x)),
-        h2(`Nach dem Komma stehen die ${k}. Bei ${g} und ${k} gehören ${String(f(g, k)).length - 1} Stellen nach dem Komma.`, 'Fülle fehlende Stellen nach dem Komma mit Nullen auf.'), { nachweis: [G(`${mix(w, g, k)} = ${gr(w, g)}`)] }); },
+        h2(`Nach dem Komma stehen die ${k}. Bei ${g} und ${k} ${String(f(g, k)).length - 1 === 1 ? 'gehört 1 Stelle' : `gehören ${String(f(g, k)).length - 1} Stellen`} nach dem Komma.`, 'Fülle fehlende Stellen nach dem Komma mit Nullen auf.'), { nachweis: [G(`${mix(w, g, k)} = ${gr(w, g)}`)] }); },
     () => { const [g, k] = wahl(ZS), n = zz(2, 9), [g2, k2] = wahl(ZS.filter(([x]) => x !== g).concat([ZS[0]])), n2 = zz(2, 9);
       return luecken(Z('Wandle in zwei Schritten um.', `${n} ${g} = {{a}} ${k}`, `${gr(n2 * FAKTOR[g2], k2)} = {{b}} ${g2}`), { a: [n * f(g, k), fehlerliste(n * f(g, k), [[n * f(g, k) / 10, 'umrechnungszahl'], [n * f(g, k) * 10, 'umrechnungszahl']])], b: n2 },
         h2('Gehe über die Einheit dazwischen.', 'Wandle erst in die Nachbareinheit um, dann noch einmal.'), { nachweis: [G(`${n} ${g} = ${gr(n * FAKTOR[g], k)}`), G(`${gr(n2 * FAKTOR[g2], k2)} = ${n2} ${g2}`)] }); },

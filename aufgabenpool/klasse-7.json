@@ -4,9 +4,9 @@
  "quelle": "Bildungsplan 2016 Baden-Württemberg, Kapitelfolge nach Schnittpunkt Mathematik 7, Differenzierende Ausgabe (Klett)",
  "fehlvorstellungen": {
   "begriffe-verwechselt": {
-   "beschreibung": "Verwechselt die Fachbegriffe der Rechenart.",
-   "hinweis": "Schau dir die Fachbegriffe noch einmal an: Welche Zahl steht wo?",
-   "kind": "Du weißt jetzt, welche Zahl wie heißt."
+   "beschreibung": "Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).",
+   "hinweis": "Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?",
+   "kind": "Du hältst die Fachbegriffe jetzt auseinander."
   },
   "sub-kleiner-von-groesser": {
    "beschreibung": "Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen.",
@@ -69,9 +69,9 @@
    "kind": "Du rundest jetzt zuerst und überschlägst dann."
   },
   "falsch-gerundet": {
-   "beschreibung": "Rundet immer ab, statt nach der Rundungsregel zu runden.",
-   "hinweis": "Prüfe dein Runden: Bei 5, 6, 7, 8 und 9 wird aufgerundet.",
-   "kind": "Du rundest jetzt richtig: Bei 5 bis 9 wird aufgerundet."
+   "beschreibung": "Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden.",
+   "hinweis": "Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet.",
+   "kind": "Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf."
   },
   "probe-falsche-umkehr": {
    "beschreibung": "Wählt für die Probe nicht die Umkehraufgabe.",
@@ -90,7 +90,7 @@
   },
   "gesetz-auf-subtraktion": {
    "beschreibung": "Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion.",
-   "hinweis": "Die beiden Gesetze gelten nur für die Addition. Rechne beide Seiten aus.",
+   "hinweis": "Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus.",
    "kind": "Du weißt jetzt: Beim Minus darfst du nicht tauschen."
   },
   "div-null-vergessen": {
@@ -160,7 +160,7 @@
   },
   "sach-falsche-rechnung": {
    "beschreibung": "Wählt eine Rechnung, die nicht zur Situation passt.",
-   "hinweis": "Lies die Frage noch einmal: Kommt etwas dazu, oder geht etwas weg?",
+   "hinweis": "Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu?",
    "kind": "Du findest jetzt die passende Rechnung zur Geschichte."
   },
   "sach-unnoetige-angabe": {
@@ -409,7 +409,7 @@
    "kind": "Du hältst Vorgänger und Nachfolger jetzt auseinander."
   },
   "strahl-einerschritte": {
-   "beschreibung": "Zählt am Zahlenstrahl jeden Strich als 1, statt die Schrittweite zu bestimmen.",
+   "beschreibung": "Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen.",
    "hinweis": "Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt?",
    "kind": "Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist."
   },
@@ -494,9 +494,9 @@
    "kind": "Du weißt jetzt, welche Zeichen man abziehen darf."
   },
   "roemisch-zeichen-verwechselt": {
-   "beschreibung": "Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X).",
-   "hinweis": "Schau im Merkzettel nach: Welchen Wert hat jedes Zeichen?",
-   "kind": "Du kennst jetzt den Wert jedes römischen Zeichens."
+   "beschreibung": "Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen.",
+   "hinweis": "Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen.",
+   "kind": "Du rechnest jetzt mit dem Wert jedes römischen Zeichens."
   },
   "gerade-begrenzt": {
    "beschreibung": "Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt.",
@@ -530,7 +530,7 @@
   },
   "senkrecht-parallel-verwechselt": {
    "beschreibung": "Verwechselt die Begriffe senkrecht und parallel.",
-   "hinweis": "Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien treffen sich nie.",
+   "hinweis": "Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand.",
    "kind": "Du hältst senkrecht und parallel jetzt auseinander."
   },
   "koord-vertauscht": {
@@ -619,9 +619,9 @@
    "kind": "Du schreibst jetzt zu jeder Größe die passende Einheit."
   },
   "massstab-verkehrt": {
-   "beschreibung": "Rechnet beim Maßstab in die falsche Richtung (teilt auf dem Weg zur Wirklichkeit oder umgekehrt).",
-   "hinweis": "In Wirklichkeit ist alles größer als auf der Karte. Passt dein Ergebnis dazu?",
-   "kind": "Du weißt jetzt: Von der Karte zur Wirklichkeit rechnest du mal."
+   "beschreibung": "Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt).",
+   "hinweis": "Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu?",
+   "kind": "Du rechnest beim Maßstab jetzt in die richtige Richtung."
   },
   "massstab-einheit": {
    "beschreibung": "Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um.",
@@ -650,7 +650,7 @@
   },
   "radius-durchmesser": {
    "beschreibung": "Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte.",
-   "hinweis": "Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht einmal ganz durch den Kreis.",
+   "hinweis": "Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie.",
    "kind": "Du hältst Radius und Durchmesser jetzt auseinander."
   },
   "kreis-mittelpunkt": {
@@ -750,7 +750,7 @@
   },
   "flaecheneinheit-laenge": {
    "beschreibung": "Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang.",
-   "hinweis": "Ein Flächeninhalt hat eine Einheit mit ², zum Beispiel cm². Ein Umfang ist eine Länge, zum Beispiel cm.",
+   "hinweis": "Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm.",
    "kind": "Du schreibst bei Flächen jetzt cm² und bei Längen cm."
   },
   "umrechnungszahl-flaeche": {
@@ -805,7 +805,7 @@
   },
   "bruch-ganzes-teil": {
    "beschreibung": "Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung.",
-   "hinweis": "Was ist gegeben: das Ganze oder ein Teil davon? Das Ganze ist größer als sein Teil.",
+   "hinweis": "Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist.",
    "kind": "Du hältst das Ganze und den Teil jetzt auseinander."
   },
   "dezimal-wie-natuerlich": {
@@ -849,7 +849,7 @@
    "kind": "Du kürzt jetzt so weit wie möglich."
   },
   "bruch-nur-zaehler-verglichen": {
-   "beschreibung": "Vergleicht Brüche nur über die Zähler oder die Zahlen einzeln, ohne auf die Größe der Teile zu achten.",
+   "beschreibung": "Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten.",
    "hinweis": "Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind.",
    "kind": "Du schaust beim Vergleichen jetzt auf Zähler und Nenner."
   },
@@ -1249,9 +1249,9 @@
    "kind": "Du nimmst die drei Kanten beim Volumen jetzt mal."
   },
   "einheiten-nicht-angeglichen": {
-   "beschreibung": "Rechnet mit Kantenlängen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm).",
-   "hinweis": "Schau auf die Einheiten der Kanten. Wandle zuerst alle Längen in dieselbe Einheit um.",
-   "kind": "Du bringst jetzt alle Längen auf dieselbe Einheit, bevor du rechnest."
+   "beschreibung": "Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg).",
+   "hinweis": "Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um.",
+   "kind": "Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest."
   },
   "klebeflaeche-mitgezaehlt": {
    "beschreibung": "Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen.",
@@ -1577,6 +1577,26 @@
    "beschreibung": "Gibt den Wert einer Seite der Gleichung statt der Lösung für x an.",
    "hinweis": "Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe.",
    "kind": "Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite."
+  },
+  "grenzen-mitgezaehlt": {
+   "beschreibung": "Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben.",
+   "hinweis": "Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann.",
+   "kind": "Du zählst jetzt genau ab, welche Zahlen dazugehören."
+  },
+  "angaben-vertauscht": {
+   "beschreibung": "Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück).",
+   "hinweis": "Lies noch einmal: Welche Zahl gehört zu welcher Angabe?",
+   "kind": "Du ordnest jetzt jede Zahl der richtigen Angabe zu."
+  },
+  "vorzahlen-multipliziert": {
+   "beschreibung": "Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x).",
+   "hinweis": "Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x.",
+   "kind": "Du addierst beim Zusammenfassen jetzt die Vorzahlen."
+  },
+  "ergebnis-nicht-gerundet": {
+   "beschreibung": "Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt.",
+   "hinweis": "Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt.",
+   "kind": "Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt."
   }
  },
  "kompetenzen": {
@@ -3175,8 +3195,8 @@
        "id": "7.3.3-P2",
        "text": "Ich kann Quotienten mit Variablen vereinfachen und Produkte und Quotienten verbinden.",
        "merkzettel": {
-        "regel": "Beim Dividieren teilst du die Zahl vor der Variable. Die Variable bleibt stehen.",
-        "beispiel": "12x : 4 = 3x\n2 · 6x : 3 = 12x : 3 = 4x"
+        "regel": "Teilst du durch eine Zahl, teilst du die Zahl vor der Variable und die Variable bleibt stehen. Teilst du durch eine Variable, fällt dieselbe Variable weg.",
+        "beispiel": "12x : 4 = 3x\n12xy : (4x) = 3y"
        },
        "voraussetzungen": [
         "7.3.3-P1",
@@ -24324,7 +24344,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: °F = °C · 1,8 + 32. Wie viel Grad Fahrenheit sind −25 °C?",
+   "text": "In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Wie viel Grad Fahrenheit sind −25 °C?",
    "loesung": -13,
    "typischeFehler": [
     {
@@ -24524,7 +24544,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. In Denver sind es 14 °F. Wie viel Grad Celsius sind das?",
+   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In Denver sind es 14 °F. Wie viel Grad Celsius sind das?",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -24578,7 +24598,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: °F = °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?",
+   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?",
    "mehrfach": false,
    "optionen": [
     {
@@ -62919,7 +62939,7 @@
      "typischeFehler": [
       {
        "wert": 9,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "angaben-vertauscht"
       },
       {
        "wert": 1,
@@ -62932,7 +62952,7 @@
      "typischeFehler": [
       {
        "wert": 2,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "angaben-vertauscht"
       }
      ]
     }
@@ -63235,7 +63255,7 @@
      "typischeFehler": [
       {
        "wert": 5,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "angaben-vertauscht"
       }
      ]
     },
@@ -63244,7 +63264,7 @@
      "typischeFehler": [
       {
        "wert": 4,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "angaben-vertauscht"
       }
      ]
     }
@@ -63352,7 +63372,7 @@
     {
      "text": "x + 3",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     },
     {
      "text": "3x + 1",
@@ -63489,7 +63509,7 @@
     },
     {
      "wert": "8x + 2",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     },
     {
      "wert": "x + 10",
@@ -63623,7 +63643,7 @@
     },
     {
      "wert": "4a + 2b",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -63648,7 +63668,7 @@
     "modellieren"
    ],
    "format": "term",
-   "text": "Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Stelle einen Term für die Anzahl der Platten auf.",
+   "text": "Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Stelle einen Term für die Anzahl der Platten auf.",
    "loesung": "4x + 4",
    "variablen": [
     "x"
@@ -63836,7 +63856,7 @@
     {
      "text": "Stimmt nicht. Richtig ist 6 · (x + 3).",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -63861,7 +63881,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben.",
+   "text": "Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben.",
    "mehrfach": true,
    "optionen": [
     {
@@ -64051,7 +64071,7 @@
     {
      "text": "Stimmt nicht. Richtig ist 16x.",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -65632,7 +65652,7 @@
      "typischeFehler": [
       {
        "wert": 8,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "vorzahlen-multipliziert"
       }
      ]
     }
@@ -66026,7 +66046,7 @@
     },
     {
      "wert": "24a + 7",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "vorzahlen-multipliziert"
     }
    ],
    "hilfen": {
@@ -66257,7 +66277,7 @@
     {
      "text": "6x + 7",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "vorzahlen-multipliziert"
     },
     {
      "text": "12x",
@@ -66616,7 +66636,7 @@
    "typischeFehler": [
     {
      "wert": "8x − 1",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
      "wert": "2x + 13",
@@ -67659,7 +67679,7 @@
    ],
    "hilfen": {
     "tipp": "Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen.",
-    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen."
+    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: zum Beispiel die Glieder mit a, die Glieder mit b und die Zahlen."
    },
    "nachweis": [
     {
@@ -67699,7 +67719,7 @@
    ],
    "hilfen": {
     "tipp": "Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen.",
-    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen."
+    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: zum Beispiel die Glieder mit a, die Glieder mit b und die Zahlen."
    },
    "nachweis": [
     {
@@ -67926,7 +67946,7 @@
    ],
    "hilfen": {
     "tipp": "Gleichartig sind nur Glieder mit genau denselben Variablen. Fasse jede Sorte für sich zusammen.",
-    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: die Glieder mit a, die Glieder mit b und die Zahlen."
+    "loesungsschritt": "Markiere jede Sorte in einer eigenen Farbe: zum Beispiel die Glieder mit a, die Glieder mit b und die Zahlen."
    },
    "nachweis": [
     {
@@ -67954,7 +67974,7 @@
    "typischeFehler": [
     {
      "wert": "2a − 2b",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
      "wert": "a + 10b",
@@ -68201,7 +68221,7 @@
     {
      "text": "Die Behauptung ist falsch: Richtig ist 3a + 2b = 6ab.",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "vorzahlen-multipliziert"
     }
    ],
    "hilfen": {
@@ -70267,7 +70287,7 @@
     "symbolisch"
    ],
    "format": "term",
-   "text": "Vereinfache: 30ab : 6a",
+   "text": "Vereinfache: 30ab : (6a)",
    "loesung": "5b",
    "variablen": [
     "a",
@@ -70284,7 +70304,7 @@
     },
     {
      "wert": "5a",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -70294,7 +70314,7 @@
    "nachweis": [
     {
      "art": "term",
-     "aus": "30ab : 6a"
+     "aus": "30ab : (6a)"
     }
    ]
   },
@@ -70324,7 +70344,7 @@
     },
     {
      "wert": "4x",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -70347,7 +70367,7 @@
     "symbolisch"
    ],
    "format": "term",
-   "text": "Vereinfache: 30x² : 6x",
+   "text": "Vereinfache: 30x² : (6x)",
    "loesung": "5x",
    "variablen": [
     "x"
@@ -70374,7 +70394,7 @@
    "nachweis": [
     {
      "art": "term",
-     "aus": "30x² : 6x"
+     "aus": "30x² : (6x)"
     }
    ]
   },
@@ -70460,7 +70480,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mara rechnet: 10xy : 2x = 5xy. Beurteile die Umformung.",
+   "text": "Mara rechnet: 10xy : (2x) = 5xy. Beurteile die Umformung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -70476,7 +70496,7 @@
     {
      "text": "Stimmt nicht. Richtig ist 5x.",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     },
     {
      "text": "Stimmt nicht. Richtig ist 5y.",
@@ -70490,7 +70510,7 @@
    "nachweis": [
     {
      "art": "umformung",
-     "von": "10xy : 2x",
+     "von": "10xy : (2x)",
      "nach": "5xy"
     }
    ]
@@ -70535,7 +70555,7 @@
     "symbolisch"
    ],
    "format": "term",
-   "text": "Vereinfache: (−15x²y) : 3xy",
+   "text": "Vereinfache: (−15x²y) : (3xy)",
    "loesung": "−5x",
    "variablen": [
     "x",
@@ -70562,7 +70582,7 @@
    "nachweis": [
     {
      "art": "term",
-     "aus": "(−15x²y) : 3xy"
+     "aus": "(−15x²y) : (3xy)"
     }
    ]
   },
@@ -70592,7 +70612,7 @@
     },
     {
      "wert": "6a",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -70614,7 +70634,7 @@
     "symbolisch"
    ],
    "format": "term",
-   "text": "Ergänze den fehlenden Term: ▢ : 3x = 5xy",
+   "text": "Ergänze den fehlenden Term: ▢ : (3x) = 5xy",
    "loesung": "15x²y",
    "variablen": [
     "x",
@@ -70663,12 +70683,12 @@
      "richtig": true
     },
     {
-     "text": "4x : 2x",
+     "text": "4x : (2x)",
      "richtig": false,
      "fehlvorstellung": "variable-als-gegenstand"
     },
     {
-     "text": "4x² : 2x",
+     "text": "4x² : (2x)",
      "richtig": true
     },
     {
@@ -75257,7 +75277,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.",
-    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10."
+    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10."
    },
    "nachweis": [
     {
@@ -75293,7 +75313,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.",
-    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10."
+    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10."
    },
    "nachweis": [
     {
@@ -75332,7 +75352,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.",
-    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10."
+    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10."
    },
    "hoch": 2,
    "nachweis": [
@@ -75411,7 +75431,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.",
-    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10."
+    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10."
    },
    "nachweis": [
     {
@@ -75451,7 +75471,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere jede Klammer aus (Vorzeichen des Faktors beachten). Fasse dann gleichartige Glieder zusammen.",
-    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor: −5 · (a − 2) = −5a + 10."
+    "loesungsschritt": "Steht ein Minus vor dem Faktor, gehört es zum Faktor, zum Beispiel −5 · (a − 2) = −5a + 10."
    },
    "nachweis": [
     {
@@ -76360,7 +76380,7 @@
    },
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -76399,7 +76419,7 @@
    ],
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -76447,7 +76467,7 @@
    ],
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -76479,7 +76499,7 @@
    },
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -76517,7 +76537,7 @@
    ],
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -76560,7 +76580,7 @@
    ],
    "hilfen": {
     "tipp": "Setze die Zahl in Klammern ein, wenn sie negativ ist. Rechne beide Seiten getrennt aus und vergleiche.",
-    "loesungsschritt": "Für x = −2 wird 3x − 4 zu 3 · (−2) − 4 = −6 − 4 = −10."
+    "loesungsschritt": "Schreibe für x die Zahl, bei einer negativen Zahl in Klammern. Rechne dann jede Seite für sich aus: zuerst mal, dann plus und minus."
    },
    "nachweis": [
     {
@@ -78700,7 +78720,7 @@
    "hilfen": {
     "tipp": "Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.",
     "beispiel": "3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.",
-    "loesungsschritt": "Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst."
+    "loesungsschritt": "Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt."
    },
    "bild": {
     "art": "gleichungswaage",
@@ -78756,7 +78776,7 @@
    "hilfen": {
     "tipp": "Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.",
     "beispiel": "3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.",
-    "loesungsschritt": "Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst."
+    "loesungsschritt": "Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt."
    },
    "schritte": [
     "+ 1",
@@ -78800,7 +78820,7 @@
    "hilfen": {
     "tipp": "Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.",
     "beispiel": "3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.",
-    "loesungsschritt": "Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst."
+    "loesungsschritt": "Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt."
    },
    "bild": {
     "art": "gleichungswaage",
@@ -78863,7 +78883,7 @@
    "hilfen": {
     "tipp": "Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.",
     "beispiel": "3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.",
-    "loesungsschritt": "Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst."
+    "loesungsschritt": "Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt."
    },
    "bild": {
     "art": "gleichungswaage",
@@ -78919,7 +78939,7 @@
    "hilfen": {
     "tipp": "Mach rückgängig, was am x steht. Rechne es auf beiden Seiten. Erst plus und minus, dann mal und geteilt.",
     "beispiel": "3x + 5 = 20 | − 5, dann 3x = 15 | : 3, dann x = 5.",
-    "loesungsschritt": "Aus + 5 wird − 5. Aus 3x wird x, wenn du durch 3 teilst."
+    "loesungsschritt": "Schau, was am x steht. Eine Zahl, die dazukommt, ziehst du auf beiden Seiten ab. Durch die Zahl vor dem x teilst du zuletzt."
    },
    "nachweis": [
     {
@@ -81220,7 +81240,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "probe": true,
    "nachweis": [
@@ -81255,7 +81275,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "nachweis": [
     {
@@ -81289,7 +81309,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "nachweis": [
     {
@@ -81323,7 +81343,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "nachweis": [
     {
@@ -81366,7 +81386,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "nachweis": [
     {
@@ -81401,7 +81421,7 @@
    ],
    "hilfen": {
     "tipp": "Multipliziere die Klammer aus: Die Zahl davor wird mit jedem Glied malgenommen, auch mit dem Vorzeichen. Löse dann wie gewohnt.",
-    "loesungsschritt": "Bei −3 · (x − 4) entsteht −3x + 12. Minus mal minus ergibt plus."
+    "loesungsschritt": "Nimm die Zahl vor der Klammer mit jedem Glied in der Klammer mal. Achte auf die Vorzeichen: Minus mal minus ergibt plus."
    },
    "nachweis": [
     {
@@ -82285,7 +82305,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "probe": true,
    "nachweis": [
@@ -82320,7 +82340,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "nachweis": [
     {
@@ -82354,7 +82374,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "probe": true,
    "nachweis": [
@@ -82389,7 +82409,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "nachweis": [
     {
@@ -82432,7 +82452,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "nachweis": [
     {
@@ -82467,7 +82487,7 @@
    ],
    "hilfen": {
     "tipp": "Minusklammer: Steht ein Minus vor der Klammer, dreht sich beim Weglassen jedes Zeichen in der Klammer um. Fasse danach zusammen und löse.",
-    "loesungsschritt": "10 − (x + 3) = 10 − x − 3 = 7 − x."
+    "loesungsschritt": "Lass die Klammer weg und dreh dabei jedes Zeichen in der Klammer um. Fasse dann die Zahlen zusammen."
    },
    "nachweis": [
     {
@@ -84372,7 +84392,7 @@
     {
      "text": "5 · x + 3 = 17",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -84615,7 +84635,7 @@
     {
      "text": "10x + 8 = 34",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     },
     {
      "text": "8x + 10 = 34",
@@ -84827,7 +84847,7 @@
     },
     {
      "wert": "27⁄7",
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -84860,7 +84880,7 @@
     "typischeFehler": [
      {
       "wert": "7x + 3",
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "angaben-vertauscht"
      },
      {
       "wert": "3x",
@@ -85183,7 +85203,7 @@
     "typischeFehler": [
      {
       "wert": "9x + 3",
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "angaben-vertauscht"
      }
     ]
    },
@@ -85299,7 +85319,7 @@
     "typischeFehler": [
      {
       "wert": "4,95x + 0,09",
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "angaben-vertauscht"
      },
      {
       "wert": "0,09x",
@@ -85462,7 +85482,7 @@
     {
      "text": "Falsch. Richtig ist 6x + 4 = 26.",
      "richtig": false,
-     "fehlvorstellung": "begriffe-verwechselt"
+     "fehlvorstellung": "angaben-vertauscht"
     }
    ],
    "hilfen": {
@@ -85595,7 +85615,7 @@
     "typischeFehler": [
      {
       "wert": "38x + 4",
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "angaben-vertauscht"
      }
     ]
    },
@@ -86736,12 +86756,12 @@
     {
      "text": "Quadrat",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     },
     {
      "text": "Parallelogramm",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     },
     {
      "text": "Trapez",
@@ -86750,12 +86770,12 @@
     {
      "text": "Rechteck",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     }
    ],
    "hilfen": {
     "tipp": "Ein Name passt sicher, wenn jedes Viereck mit diesen Eigenschaften so heißt.",
-    "loesungsschritt": "Gegenüberliegende Seiten parallel: Das ist sicher ein Parallelogramm, aber nicht sicher ein Rechteck."
+    "loesungsschritt": "Gehe die Namen einzeln durch: Hat jedes Viereck mit diesem Namen die Eigenschaften aus dem Steckbrief? Und heißt jedes Viereck mit diesen Eigenschaften so?"
    },
    "nachweis": [
     {
@@ -88686,7 +88706,7 @@
    ],
    "hilfen": {
     "tipp": "Skizziere das Viereck mit beiden Diagonalen.",
-    "loesungsschritt": "Im Drachenviereck halbiert die Symmetrieachse die andere Diagonale."
+    "loesungsschritt": "Prüfe jede Aussage an deiner Skizze: Gilt sie für jedes solche Viereck oder nur für ein besonderes?"
    },
    "nachweis": [
     {
@@ -89047,7 +89067,7 @@
     {
      "text": "Drachenviereck",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     },
     {
      "text": "Rechteck",
@@ -89056,7 +89076,7 @@
     {
      "text": "Raute",
      "richtig": false,
-     "fehlvorstellung": "sonderfall-uebersehen"
+     "fehlvorstellung": "viereck-eigenschaft"
     },
     {
      "text": "Quadrat",
@@ -111715,7 +111735,7 @@
    "typischeFehler": [
     {
      "wert": 5040,
-     "fehlvorstellung": "ueberschlag-nicht-gerundet"
+     "fehlvorstellung": "ergebnis-nicht-gerundet"
     },
     {
      "wert": 840,
@@ -111796,7 +111816,7 @@
     {
      "text": "genau 47 260",
      "richtig": false,
-     "fehlvorstellung": "ueberschlag-nicht-gerundet"
+     "fehlvorstellung": "ergebnis-nicht-gerundet"
     }
    ],
    "hilfen": {
@@ -112223,7 +112243,7 @@
    "typischeFehler": [
     {
      "wert": 53100,
-     "fehlvorstellung": "ueberschlag-nicht-gerundet"
+     "fehlvorstellung": "ergebnis-nicht-gerundet"
     },
     {
      "wert": 5310,
@@ -112296,7 +112316,7 @@
    "typischeFehler": [
     {
      "wert": 3840,
-     "fehlvorstellung": "ueberschlag-nicht-gerundet"
+     "fehlvorstellung": "ergebnis-nicht-gerundet"
     },
     {
      "wert": 192,
@@ -112421,7 +112441,7 @@
    "typischeFehler": [
     {
      "wert": 2880,
-     "fehlvorstellung": "ueberschlag-nicht-gerundet"
+     "fehlvorstellung": "ergebnis-nicht-gerundet"
     },
     {
      "wert": 57600,
@@ -113461,7 +113481,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "gefahrene Stationen → Stationen bis zum Ziel",
+     "text": "Brenndauer → Länge einer Kerze",
      "richtig": false,
      "fehlvorstellung": "je-weniger-antiproportional"
     },
@@ -113504,7 +113524,7 @@
      "fehlvorstellung": "anti-proportional-gerechnet"
     },
     {
-     "text": "Stimmt.\nZum Doppelten gehört die Hälfte.",
+     "text": "Stimmt.\nAber die Begründung reicht nicht: Zum Doppelten muss die Hälfte gehören.",
      "richtig": true
     },
     {
@@ -113515,7 +113535,7 @@
    "hilfen": {
     "tipp": "Prüfe: Gehört zum Doppelten die Hälfte?",
     "beispiel": "„Je mehr, desto weniger“ reicht nicht.",
-    "loesungsschritt": "Vergleiche die Spalten für 2 und 5."
+    "loesungsschritt": "Vergleiche die Spalten für 5 und 10."
    },
    "bild": {
     "art": "wertetabellen",
@@ -113579,7 +113599,7 @@
      "typischeFehler": [
       {
        "wert": 13,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       }
      ]
     },
@@ -114086,7 +114106,7 @@
    ],
    "hilfen": {
     "tipp": "Prüfe: Gehört zum Doppelten die Hälfte?",
-    "loesungsschritt": "Vergleiche die Spalten für 2 und 3."
+    "loesungsschritt": "Vergleiche die Spalten für 3 und 6."
    },
    "bild": {
     "art": "wertetabellen",
@@ -114157,7 +114177,7 @@
      "richtig": false
     },
     {
-     "text": "gefahrene Stationen → Stationen bis zum Ziel",
+     "text": "Brenndauer → Länge einer Kerze",
      "richtig": false,
      "fehlvorstellung": "je-weniger-antiproportional"
     },
@@ -114217,13 +114237,13 @@
      {
       "zeilen": [
        [
-        "Anzahl gefahrener Stationen",
+        "Brenndauer in h",
         "2",
         "3",
         "6"
        ],
        [
-        "Anzahl Stationen bis zum Ziel",
+        "Länge der Kerze in cm",
         "28",
         "23",
         "8"
@@ -115556,7 +115576,7 @@
      "typischeFehler": [
       {
        "wert": 32,
-       "fehlvorstellung": "begriffe-verwechselt"
+       "fehlvorstellung": "sach-falsche-rechnung"
       }
      ]
     },
@@ -116150,7 +116170,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zum dritten Teil gehört bei antiproportionalen Zuordnungen das Dreifache.",
+    "tipp": "Von 9 auf 1 teilst du durch 9. Bei antiproportionalen Zuordnungen nimmst du den zweiten Wert dann mal 9.",
     "loesungsschritt": "Rechne 9 · 5."
    },
    "nachweis": [
@@ -123984,7 +124004,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Das Modell passt für jede Zeit. Zur 13-fachen Zeit gehört die 13-fache Höhe.",
+     "text": "Das Modell passt für jede Zeit. Zur vielfachen Zeit gehört die vielfache Höhe.",
      "richtig": false,
      "fehlvorstellung": "modell-ungeprueft"
     },
@@ -132472,12 +132492,16 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf der Burg leben 30 Menschen. 28 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "93,3",
+   "text": "Auf der Burg leben 30 Menschen. 20 davon sind Ritter.\nBerechne, wie viel Prozent der Menschen Ritter sind. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "66,7",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": "107,143",
+     "wert": "66,6",
+     "fehlvorstellung": "runden-abschneiden"
+    },
+    {
+     "wert": 150,
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -132487,9 +132511,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "28 : 30 · 100",
+     "rechnung": "20 : 30 · 100",
      "stellen": 1,
-     "wert": "93,3"
+     "wert": "66,7"
     }
    ]
   },
@@ -133777,12 +133801,12 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In einer Klasse sind 30 Kinder. 10 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
-   "loesung": "33,3",
+   "text": "In einer Klasse sind 30 Kinder. 28 Kinder fahren mit dem Bus.\nIm Heft: Schreibe deinen Rechenweg auf.\nBerechne, wie viel Prozent der Kinder mit dem Bus fahren. Runde auf eine Stelle nach dem Komma.",
+   "loesung": "93,3",
    "einheit": "%",
    "typischeFehler": [
     {
-     "wert": 300,
+     "wert": "107,143",
      "fehlvorstellung": "grundwert-prozentwert-vertauscht"
     }
    ],
@@ -133792,9 +133816,9 @@
    "nachweis": [
     {
      "art": "runden",
-     "rechnung": "10 : 30 · 100",
+     "rechnung": "28 : 30 · 100",
      "stellen": 1,
-     "wert": "33,3"
+     "wert": "93,3"
     }
    ],
    "heftaufgabe": true
@@ -150195,7 +150219,7 @@
    ],
    "hilfen": {
     "tipp": "Zum Gegenereignis gehören alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.",
-    "loesungsschritt": "Rechne 1 minus die Wahrscheinlichkeit des Ereignisses."
+    "loesungsschritt": "Schreibe alle möglichen Ergebnisse auf. Streiche die Ergebnisse des Ereignisses. Was übrig bleibt, gehört zum Gegenereignis. Für die Wahrscheinlichkeit rechnest du 1 minus die Wahrscheinlichkeit des Ereignisses."
    },
    "nachweis": [
     {
@@ -150243,7 +150267,7 @@
    "gekuerzt": true,
    "hilfen": {
     "tipp": "Zum Gegenereignis gehören alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.",
-    "loesungsschritt": "Rechne 1 minus die Wahrscheinlichkeit des Ereignisses."
+    "loesungsschritt": "Schreibe alle möglichen Ergebnisse auf. Streiche die Ergebnisse des Ereignisses. Was übrig bleibt, gehört zum Gegenereignis. Für die Wahrscheinlichkeit rechnest du 1 minus die Wahrscheinlichkeit des Ereignisses."
    },
    "bild": {
     "art": "urne",
@@ -150428,7 +150452,7 @@
    "gekuerzt": true,
    "hilfen": {
     "tipp": "Zum Gegenereignis gehören alle Ergebnisse, die nicht zum Ereignis gehören. Beide Wahrscheinlichkeiten ergeben zusammen 1.",
-    "loesungsschritt": "Rechne 1 minus die Wahrscheinlichkeit des Ereignisses."
+    "loesungsschritt": "Schreibe alle möglichen Ergebnisse auf. Streiche die Ergebnisse des Ereignisses. Was übrig bleibt, gehört zum Gegenereignis. Für die Wahrscheinlichkeit rechnest du 1 minus die Wahrscheinlichkeit des Ereignisses."
    },
    "nachweis": [
     {
@@ -157953,8 +157977,8 @@
      }
     ],
     "hilfen": {
-     "tipp": "Von 2000 bis 2500 sind es 10 Schritte. Wie groß ist ein Schritt?",
-     "beispiel": "Ein Schritt ist 50 groß. Der dritte Teilstrich nach 2000 ist 2150.",
+     "tipp": "Von 8000 bis 8500 sind es 10 Schritte. Wie groß ist ein Schritt?",
+     "beispiel": "Von 2000 bis 2500 sind es 10 Schritte. Dann ist ein Schritt 50 groß. Der dritte Teilstrich nach 2000 ist 2150.",
      "loesungsschritt": "Ein Schritt ist 50 groß. Zähle von 8500 aus weiter."
     },
     "nachweis": [
@@ -158244,11 +158268,7 @@
     "typischeFehler": [
      {
       "wert": 500,
-      "fehlvorstellung": "begriffe-verwechselt"
-     },
-     {
-      "wert": 9800,
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "sach-schritt-vergessen"
      }
     ],
     "hilfen": {
@@ -159105,11 +159125,11 @@
     "typischeFehler": [
      {
       "wert": 10,
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "grenzen-mitgezaehlt"
      },
      {
       "wert": 11,
-      "fehlvorstellung": "begriffe-verwechselt"
+      "fehlvorstellung": "grenzen-mitgezaehlt"
      }
     ],
     "hilfen": {
@@ -185352,7 +185372,7 @@
     ],
     "hilfen": {
      "tipp": "Runde jeden Preis auf volle Euro.",
-     "loesungsschritt": "3,95 € sind ungefähr 4 €."
+     "loesungsschritt": "2,95 € sind ungefähr 3 €."
     },
     "nachweis": [
      "2,95 € ≈ 3 €",
@@ -188192,7 +188212,7 @@
      {
       "text": "gestreckter Winkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "winkelart-grenze"
      },
      {
       "text": "spitzer Winkel",
@@ -188392,7 +188412,7 @@
      {
       "text": "gestreckter Winkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "winkelart-grenze"
      }
     ],
     "hilfen": {
@@ -188443,7 +188463,7 @@
      {
       "text": "gestreckter Winkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "ueberstumpf-klein"
      },
      {
       "text": "überstumpfer Winkel",
@@ -188495,7 +188515,7 @@
      {
       "text": "gestreckter Winkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "ueberstumpf-klein"
      },
      {
       "text": "überstumpfer Winkel",
@@ -188509,7 +188529,7 @@
      {
       "text": "Vollwinkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "ueberstumpf-klein"
      }
     ],
     "hilfen": {
@@ -188758,7 +188778,7 @@
      {
       "text": "gestreckter Winkel",
       "richtig": false,
-      "fehlvorstellung": "gestreckt-kein-winkel"
+      "fehlvorstellung": "winkelart-grenze"
      },
      {
       "text": "stumpfer Winkel",
@@ -199842,11 +199862,11 @@
      "modellieren"
     ],
     "format": "auswahl",
-    "text": "1⁄6 der Klasse sind 9 Kinder.\nMara sagt: „Die Klasse hat 15 Kinder.“\nStimmt das?",
+    "text": "1⁄6 der Klasse sind 5 Kinder.\nMara sagt: „Die Klasse hat 11 Kinder.“\nStimmt das?",
     "mehrfach": false,
     "optionen": [
      {
-      "text": "Falsch.\nEs gilt 6 · 9 = 60.",
+      "text": "Falsch.\nEs gilt 6 · 5 = 36.",
       "richtig": false,
       "fehlvorstellung": "sach-falsche-rechnung"
      },
@@ -199856,7 +199876,7 @@
       "fehlvorstellung": "sach-falsche-rechnung"
      },
      {
-      "text": "Falsch.\nEs gilt 6 · 9 = 54.",
+      "text": "Falsch.\nEs gilt 6 · 5 = 30.",
       "richtig": true
      }
     ],
@@ -199881,7 +199901,7 @@
      {
       "art": "urteil",
       "stimmt": false,
-      "behauptung": "6 · 9 = 15"
+      "behauptung": "6 · 5 = 11"
      }
     ]
    },
@@ -209009,7 +209029,7 @@
     ],
     "hilfen": {
      "tipp": "Denke an das Einmaleins mit Zehnteln.",
-     "loesungsschritt": "3,6 : 9: 36 Zehntel : 9 = 4 Zehntel = 0,4."
+     "loesungsschritt": "5,6 sind 56 Zehntel. Teile die Zehntel durch 7."
     },
     "nachweis": [
      "5,6 : 7 = 0,8"
@@ -213683,7 +213703,7 @@
      }
     ],
     "hilfen": {
-     "tipp": "Proportional ist eine Zuordnung nur, wenn für jede Einheit immer gleich viel dazukommt.",
+     "tipp": "Proportional ist die Zuordnung nur, wenn zum Doppelten das Doppelte gehört. Dann darf es keinen festen Anteil geben, der immer dazukommt.",
      "loesungsschritt": "Überlege, was sich bei dieser Zuordnung nicht ändern darf."
     },
     "nachweis": [

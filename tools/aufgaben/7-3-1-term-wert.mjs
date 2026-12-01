@@ -19,7 +19,7 @@ export function termUndWert() {
       return gw(Z('Das Bild zeigt eine Strecke.', 'Wähle den Term für die ganze Länge.'), 'bild', tm(n, 'x', c, ''), [[`${n} + x + ${c}`, 'term-aneinandergereiht'], [tm(n + c, 'x'), 'term-ungleichartig']], hBild('F'), { bild: SB([...mehr(n, 'x'), c], '?') }); },
     () => { const n = zz(2, 5), c = zz(2, 9);
       if (n === c) return null;
-      return luecken(Z('Das Bild zeigt eine Strecke.', 'Ergänze den Term für die ganze Länge.', '{{a}} · x + {{b}}'), { a: lk(n, [[c, 'begriffe-verwechselt'], [1, 'variable-als-gegenstand']]), b: lk(c, [[n, 'begriffe-verwechselt']]) }, hBild('F'), { bild: SB([...mehr(n, 'x'), c], '?'), nachweis: [{ art: 'bildluecken', term: '{{a}} · x + {{b}}' }] }); },
+      return luecken(Z('Das Bild zeigt eine Strecke.', 'Ergänze den Term für die ganze Länge.', '{{a}} · x + {{b}}'), { a: lk(n, [[c, 'angaben-vertauscht'], [1, 'variable-als-gegenstand']]), b: lk(c, [[n, 'angaben-vertauscht']]) }, hBild('F'), { bild: SB([...mehr(n, 'x'), c], '?'), nachweis: [{ art: 'bildluecken', term: '{{a}} · x + {{b}}' }] }); },
     () => { const n = zz(3, 6), [ding, viele] = wahl(DINGE), k = kind();
       return gw(Z(`${ding} kostet x Euro.`, `${k} kauft ${n} ${viele}.`, 'Wähle den Term für den Preis in Euro.'), 'bild', tm(n, 'x'), [[`${n} + x`, 'term-aneinandergereiht'], [String(n), 'variable-als-gegenstand']],
         H('F', 'Das x steht für eine Zahl: den Preis für ein Stück. Mehrere Stücke kosten ein Vielfaches davon.', ['2 Hefte zu je x Euro kosten 2 · x Euro.', '7 Hefte zu je x Euro kosten 7 · x Euro.'], 'Zähle die Stücke. Schreibe die Anzahl mal x.'), { bild: SB(mehr(n, 'x'), 'Preis') }); },
@@ -31,7 +31,7 @@ export function termUndWert() {
         H('F', 'Der Umfang ist der Weg einmal um die Figur. Zähle alle Seiten zusammen.', ['Seiten x, x und 4: Der Umfang ist 2 · x + 4.', 'Seiten x, x und 10: Der Umfang ist 2 · x + 10.'], 'Gehe einmal um das Dreieck. Schreibe jede Seite auf. Zähle die Seiten mit x zusammen.'), { bild: DREIECK('x', c) }); },
     () => { const n = zz(2, 5), c = zz(2, 9);
       if (n === c) return null;
-      return luecken(Z('Ein Turm hat x Fenster.', `Die Burg hat ${n} gleiche Türme.`, `Dazu kommen ${c} Fenster am Tor.`, 'Ergänze den Term für alle Fenster.', '{{a}} · x + {{b}}'), { a: lk(n, [[c, 'begriffe-verwechselt']]), b: lk(c, [[n, 'begriffe-verwechselt']]) },
+      return luecken(Z('Ein Turm hat x Fenster.', `Die Burg hat ${n} gleiche Türme.`, `Dazu kommen ${c} Fenster am Tor.`, 'Ergänze den Term für alle Fenster.', '{{a}} · x + {{b}}'), { a: lk(n, [[c, 'angaben-vertauscht']]), b: lk(c, [[n, 'angaben-vertauscht']]) },
         H('F', 'Das x steht für die Zahl der Fenster an einem Turm. Alle Türme zusammen haben ein Vielfaches davon.', ['2 Türme mit je x Fenstern und 5 Fenster am Tor: 2 · x + 5.', '6 Türme mit je x Fenstern und 3 Fenster am Tor: 6 · x + 3.'], 'Schreibe zuerst die Zahl der Türme mal x. Hänge die Fenster am Tor mit Plus an.'), { bild: SB([...mehr(n, 'x'), c], '?'), nachweis: [{ art: 'bildluecken', term: '{{a}} · x + {{b}}' }] }); },
   ]);
   const hWort = (n) => H(n, 'Achte auf die Wörter: „das Doppelte“ heißt mal 2, „vermehrt um“ heißt plus, „vermindert um“ heißt minus.',
@@ -42,13 +42,13 @@ export function termUndWert() {
       return zuordnen('Ordne jedem Text den passenden Term zu.', mische(alle).slice(0, 3), hWort('G'), { nachweis: FREI('Wortform und Term: das Doppelte 2x, vermehrt um k ist x + k, vermindert um k ist x − k, die Hälfte x : 2') }); },
     () => { const p = zz(2, 4), w = zz(1, 3), k = kind();
       if (p === w) return null;
-      return gw(Z(`Eine Kugel Eis kostet ${p} €.`, `Die Waffel kostet einmal ${w} € dazu.`, `${k} kauft x Kugeln in einer Waffel.`, 'Wähle den Term für den Preis in Euro.'), t(p, 'x', w, ''), t(p, 'x', w, ''), [[t(p + w, 'x'), 'term-ungleichartig'], [`x + ${p + w}`, 'term-aneinandergereiht'], [t(w, 'x', p, ''), 'begriffe-verwechselt']],
+      return gw(Z(`Eine Kugel Eis kostet ${p} €.`, `Die Waffel kostet einmal ${w} € dazu.`, `${k} kauft x Kugeln in einer Waffel.`, 'Wähle den Term für den Preis in Euro.'), t(p, 'x', w, ''), t(p, 'x', w, ''), [[t(p + w, 'x'), 'term-ungleichartig'], [`x + ${p + w}`, 'term-aneinandergereiht'], [t(w, 'x', p, ''), 'angaben-vertauscht']],
         H('G', 'Überlege: Was kommt für jede Kugel dazu? Was kommt nur einmal dazu?', ['3 € je Stück und einmal 2 € dazu: 3x + 2.', '5 € je Stück und einmal 4 € dazu: 5x + 4.'], 'Der Preis je Kugel steht vor dem x. Der Preis für die Waffel kommt mit Plus dazu.'), { bild: SB([...mehr(p, 'x'), w], 'Preis') }, { verdeckt: true }); },
     () => { const c = zz(3, 9);
       return gw(Z('Das Rechteck hat die Seiten x und ' + c + '.', 'Wähle den Term für den Umfang.'), 'bild', t(2, 'x', 2 * c, ''), [[t(1, 'x', c, ''), 'umfang-halb'], [t(c, 'x'), 'umfang-flaeche-verwechselt']],
         H('G', 'Der Umfang ist der Weg einmal um die Figur. Jede Seite kommt zweimal vor.', ['Seiten x und 3: Der Umfang ist x + 3 + x + 3 = 2x + 6.', 'Seiten x und 10: Der Umfang ist x + 10 + x + 10 = 2x + 20.'], 'Schreibe alle vier Seiten als Summe auf. Zähle dann die x zusammen und die Zahlen zusammen.'), { bild: RECHTECK('x', c) }); },
     () => { const g = zz(4, 9), p = zz(2, 3), k = kind();
-      return term(Z(`Ein Tarif kostet ${g} € im Monat.`, `Jedes Gigabyte kostet ${p} € dazu.`, `${k} verbraucht x Gigabyte.`, 'Gib den Term für die Kosten in Euro an.'), t(p, 'x', g, ''), X, [[t(p + g, 'x'), 'term-ungleichartig'], [t(g, 'x', p, ''), 'begriffe-verwechselt'], [`x + ${p + g}`, 'term-aneinandergereiht']],
+      return term(Z(`Ein Tarif kostet ${g} € im Monat.`, `Jedes Gigabyte kostet ${p} € dazu.`, `${k} verbraucht x Gigabyte.`, 'Gib den Term für die Kosten in Euro an.'), t(p, 'x', g, ''), X, [[t(p + g, 'x'), 'term-ungleichartig'], [t(g, 'x', p, ''), 'angaben-vertauscht'], [`x + ${p + g}`, 'term-aneinandergereiht']],
         H('G', 'Überlege: Was kommt für jedes Gigabyte dazu? Was kommt nur einmal dazu?', ['5 € fest und 3 € je Stück: 3x + 5.', '10 € fest und 4 € je Stück: 4x + 10.'], 'Der Preis je Gigabyte steht vor dem x. Der feste Preis kommt mit Plus dazu.'), { form: 'frei', nachweis: [{ art: 'term', aus: t(p, 'x', g, ''), verdeckt: true }] }); },
     () => { const innen = zz(2, 4);
       return gw(Z('Um ein Beet liegt ein Rand aus Platten.', 'An jeder Seite des Beets liegen x Platten.', 'Dazu kommen die 4 Eckplatten.', 'Wähle den Term für alle Platten.'), 'bild', '4x + 4', [['8x', 'term-ungleichartig'], ['x + 4', 'sach-schritt-vergessen'], ['4x', 'sach-schritt-vergessen']],
@@ -61,9 +61,9 @@ export function termUndWert() {
   S(V1, 'M', [
     () => { const m = zz(2, 4), n = zz(2, 5);
       if (m === n) return null;
-      return term(`Ein Erwachsener zahlt a Euro Eintritt, ein Kind zahlt b Euro. Stelle einen Term für den Eintritt von ${m} Erwachsenen und ${n} Kindern auf.`, t(m, 'a', n, 'b'), ['a', 'b'], [[t(m + n, 'ab'), 'term-ungleichartig'], ['a + b', 'sach-schritt-vergessen'], [t(n, 'a', m, 'b'), 'begriffe-verwechselt']], hAuf('M'), { form: 'frei', nachweis: [{ art: 'term', aus: t(m, 'a', n, 'b'), verdeckt: true }] }); },
+      return term(`Ein Erwachsener zahlt a Euro Eintritt, ein Kind zahlt b Euro. Stelle einen Term für den Eintritt von ${m} Erwachsenen und ${n} Kindern auf.`, t(m, 'a', n, 'b'), ['a', 'b'], [[t(m + n, 'ab'), 'term-ungleichartig'], ['a + b', 'sach-schritt-vergessen'], [t(n, 'a', m, 'b'), 'angaben-vertauscht']], hAuf('M'), { form: 'frei', nachweis: [{ art: 'term', aus: t(m, 'a', n, 'b'), verdeckt: true }] }); },
     () => { const innen = zz(2, 5);
-      return term('Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Stelle einen Term für die Anzahl der Platten auf.', '4x + 4', X, [['4x', 'sach-schritt-vergessen'], ['8x', 'term-ungleichartig'], ['4x + 8', 'sach-schritt-vergessen']],
+      return term('Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Stelle einen Term für die Anzahl der Platten auf.', '4x + 4', X, [['4x', 'sach-schritt-vergessen'], ['8x', 'term-ungleichartig'], ['4x + 8', 'sach-schritt-vergessen']],
         H('M', 'Zerlege den Rand: vier Seiten mit je x Platten und die vier Ecken.', null, 'Zähle die Platten an einer Seite des Beets. Nimm sie mal 4. Vergiss die Eckplatten nicht.'), { form: 'frei', bild: PR(innen, 'x'), nachweis: [{ art: 'term', aus: 'bild' }] }); },
     () => { const f = zz(2, 4), d = zz(2, 6), k = kind();
       return term(`${k} ist x Jahre alt. Der Vater ist ${f}-mal so alt wie ${k}. Die Mutter ist ${d} Jahre jünger als der Vater. Stelle einen Term für das Alter der Mutter auf.`, t(f, 'x', -d, ''), X, [[t(f, 'x', d, ''), 'sub-addiert'], [`${f} · (x − ${d})`, 'klammer-falsch-gesetzt'], [`x − ${d}`, 'sach-schritt-vergessen']], hAuf('M'), { form: 'frei', nachweis: [{ art: 'term', aus: t(f, 'x', -d, ''), verdeckt: true }] }); },
@@ -75,12 +75,12 @@ export function termUndWert() {
       return term(`Ein Rechteck ist x cm breit. Es ist ${c} cm länger als breit. Stelle einen Term für den Umfang in Zentimetern auf.`, t(4, 'x', 2 * c, ''), X, [[t(2, 'x', c, ''), 'umfang-halb'], [`x · (x + ${c})`, 'umfang-flaeche-verwechselt'], [t(4, 'x', c, ''), 'verteilung-halb']],
         H('M', 'Schreibe zuerst die Länge als Term. Der Umfang besteht aus zwei Längen und zwei Breiten.', null, `Die Länge ist x + ${c}. Addiere zweimal die Breite und zweimal die Länge.`), { form: 'frei', nachweis: [{ art: 'term', aus: `2 · x + 2 · (x + ${c})`, verdeckt: true }] }); },
     () => { const c = zz(2, 6), f = zz(2, 4), k = kind();
-      return fehlersuche(`${k} schreibt zum Zahlenrätsel „Denke dir eine Zahl x, addiere ${c} und nimm das Ergebnis mal ${f}“ den Term ${t(f, 'x', c, '')}. Beurteile den Term.`, `${f} · (x + ${c})`, t(f, 'x', c, ''), `${f} · (x + ${c})`, 'klammer-ignoriert', [[t(1, 'x', f * c, ''), 'verteilung-halb'], [`${c} · (x + ${f})`, 'begriffe-verwechselt']],
+      return fehlersuche(`${k} schreibt zum Zahlenrätsel „Denke dir eine Zahl x, addiere ${c} und nimm das Ergebnis mal ${f}“ den Term ${t(f, 'x', c, '')}. Beurteile den Term.`, `${f} · (x + ${c})`, t(f, 'x', c, ''), `${f} · (x + ${c})`, 'klammer-ignoriert', [[t(1, 'x', f * c, ''), 'verteilung-halb'], [`${c} · (x + ${f})`, 'angaben-vertauscht']],
         H('M', 'Was zuerst gerechnet wird, gehört in eine Klammer.', null, 'Rechne das Rätsel mit einer Zahl durch, zum Beispiel mit x = 1. Vergleiche mit dem Wert des Terms.'), {}, true); },
   ]);
   S(V1, 'E', [
     () => { const innen = zz(2, 5);
-      return gw('Um ein quadratisches Beet mit der Seitenlänge x liegt ein Rand aus Platten. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben.', 'bild', ['4x + 4', '2 · (x + 2) + 2x', '4 · (x + 1)'], [['4 · (x + 2)', 'sach-schritt-vergessen'], ['4x', 'sach-schritt-vergessen'], ['2 · (x + 2) + 2 · (x + 2)', 'sach-schritt-vergessen']],
+      return gw('Um ein quadratisches Beet liegt ein Rand aus quadratischen Platten. An jeder Seite des Beets liegen x Platten, dazu kommen die Ecken. Die Färbung zeigt eine Zählweise. Wähle alle Terme, die die Anzahl der Platten richtig angeben.', 'bild', ['4x + 4', '2 · (x + 2) + 2x', '4 · (x + 1)'], [['4 · (x + 2)', 'sach-schritt-vergessen'], ['4x', 'sach-schritt-vergessen'], ['2 · (x + 2) + 2 · (x + 2)', 'sach-schritt-vergessen']],
         H('E', 'Verschiedene Zählweisen führen zu verschiedenen Termen. Prüfe jeden Term mit einer kleinen Zahl für x.'), { bild: PR(innen, 'x', 'lang') }); },
     () => { const d = zz(2, 5), f = zz(2, 3), k = kind();
       return term(`${k} ist x Jahre alt. Der Bruder ist ${d} Jahre jünger. Die Mutter ist ${f}-mal so alt wie der Bruder. Stelle einen Term für das Alter aller drei zusammen auf und vereinfache ihn so weit wie möglich.`, t(2 + f, 'x', -(d + f * d), ''), X, [[t(2 + f, 'x', -2 * d, ''), 'verteilung-halb'], [t(2 + f, 'x', -d, ''), 'sach-schritt-vergessen'], [t(2 + f, 'x', d + f * d, ''), 'sub-addiert']],
@@ -93,7 +93,7 @@ export function termUndWert() {
         opt('Keiner der Terme stimmt: Der Umfang ist a · b.', false, 'umfang-flaeche-verwechselt'),
       ], H('E', 'Zwei Terme sind gleichwertig, wenn sie für jede Einsetzung denselben Wert haben. Multipliziere die Klammer aus.'), { bild: RECHTECK('a', 'b'), nachweis: [{ art: 'gleichwertig', zu: 'bild' }, { art: 'frei', grund: '2 · (a + b) = 2a + 2b' }].slice(1) }); },
     () => { const f = zz(2, 4), k = kind();
-      return fehlersuche(`Ein Rechteck ist x cm breit und ${f}-mal so lang wie breit. ${k} gibt den Umfang in Zentimetern mit dem Term ${t(f + 1, 'x')} an. Beurteile den Term.`, t(2 * f + 2, 'x'), t(f + 1, 'x'), t(2 * f + 2, 'x'), 'umfang-halb', [[`${f}x²`, 'umfang-flaeche-verwechselt'], [t(2 * f + 1, 'x'), 'sach-schritt-vergessen'], [t(4 * f, 'x'), 'begriffe-verwechselt']],
+      return fehlersuche(`Ein Rechteck ist x cm breit und ${f}-mal so lang wie breit. ${k} gibt den Umfang in Zentimetern mit dem Term ${t(f + 1, 'x')} an. Beurteile den Term.`, t(2 * f + 2, 'x'), t(f + 1, 'x'), t(2 * f + 2, 'x'), 'umfang-halb', [[`${f}x²`, 'umfang-flaeche-verwechselt'], [t(2 * f + 1, 'x'), 'sach-schritt-vergessen'], [t(4 * f, 'x'), 'angaben-vertauscht']],
         H('E', 'Zum Umfang gehören alle vier Seiten. Schreibe sie einzeln auf.'), {}, true); },
     () => { const c = zz(2, 6);
       return term('Das Rechteck im Bild besteht aus zwei Teilen. Stelle einen Term für den Flächeninhalt des ganzen Rechtecks auf.', `x² + ${c}x`, X, [[t(4, 'x', 2 * c, ''), 'umfang-flaeche-verwechselt'], [`${c}x²`, 'term-ungleichartig'], [`2x + ${c}x`, 'quadrat-verdoppelt'], [`x² + ${c}`, 'verteilung-halb']],
