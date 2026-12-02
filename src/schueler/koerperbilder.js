@@ -285,13 +285,30 @@ function grundBild(b) {
   linien.sort((u, v) => (u.getAttribute('class').includes('verdeckt') ? 0 : 1) - (v.getAttribute('class').includes('verdeckt') ? 0 : 1));
   svg.append(...linien);
   const c2 = P(mitte3([...k.punkte.values()])), texte = [];
-  for (const hh of b.hoehen ?? []) { const [striche, text] = hoeheImBild(m, b, P, hh); svg.append(...striche); if (text) texte.push(text); }
+  // Kein Text liegt auf einer Kante oder auf einem anderen Text: Sonst rückt er an der Kante entlang oder auf ihre andere Seite.
+  const zahl = (e, x) => Number(e.getAttribute(x)), strecken = linien.map((l) => [zahl(l, 'x1'), zahl(l, 'y1'), zahl(l, 'x2'), zahl(l, 'y2')]), belegt = [];
+  const kasten = ([x, y], t, gross) => { const w = (gross ? 12 : 7.8) * t.length + 2; return [x - w / 2, y - 8, x + w / 2, y + 8]; };
+  const trifft = ([x1, y1, x2, y2], ka) => { for (let i = 0; i <= 60; i++) { const x = x1 + (x2 - x1) * i / 60, y = y1 + (y2 - y1) * i / 60; if (x > ka[0] && x < ka[2] && y > ka[1] && y < ka[3]) return true; } return false; };
+  const frei = (ka, rand) => (!rand || (ka[0] >= 1 && ka[1] >= 1 && ka[2] <= m.B - 1 && ka[3] <= m.H - 1)) && !belegt.some((o) => ka[0] < o[2] + 3 && o[0] < ka[2] + 3 && ka[1] < o[3] + 2 && o[1] < ka[3] + 2) && !strecken.some((st) => trifft(st, ka));
+  const setze = (text, t, orte, gross = false) => {
+    const v = gross ? 5.5 : 5, ort = [zahl(text, 'x'), zahl(text, 'y') - v];
+    const wahl = frei(kasten(ort, t, gross), false) ? ort : orte(ort).find((o) => frei(kasten(o, t, gross), true)) ?? ort;
+    text.setAttribute('x', Z(wahl[0])); text.setAttribute('y', Z(wahl[1] + v)); belegt.push(kasten(wahl, t, gross)); texte.push(text);
+  };
+  // An einer Strecke: erst entlang der Strecke verschieben, dann auf die andere Seite, zuletzt weiter weg.
+  // Das Maß einer Höhe bleibt immer direkt an der Höhe.
+  const anStrecke = ([x1, y1, x2, y2], weit = [1, -1, 1.5, -1.5, 2.1, -2.1]) => (ort) => { const o = [ort[0] - (x1 + x2) / 2, ort[1] - (y1 + y2) / 2];
+    return weit.flatMap((vz) => [0.5, 0.36, 0.64, 0.25, 0.75, 0.15, 0.85].map((t) => [x1 + t * (x2 - x1) + vz * o[0], y1 + t * (y2 - y1) + vz * o[1]])).slice(1); };
+  for (const hh of b.hoehen ?? []) { const [striche, text] = hoeheImBild(m, b, P, hh); svg.append(...striche); const st = [zahl(striche[0], 'x1'), zahl(striche[0], 'y1'), zahl(striche[0], 'x2'), zahl(striche[0], 'y2')]; strecken.push(st); if (text) setze(text, hh.t, anStrecke(st, [1, -1])); }
   for (const [name, p3] of k.punkte) {
-    const p = P(p3);
-    if ((mark.ecken ?? []).includes(name)) svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 4.2, class: 'ecke markiert' }));
-    if (b.namen === true || (Array.isArray(b.namen) && b.namen.includes(name))) texte.push(namenText(m, p, c2, name, k, P));
+    const p = P(p3), ecke = [m.X(p[0]), m.Y(p[1])];
+    if ((mark.ecken ?? []).includes(name)) svg.append(s('circle', { cx: ecke[0], cy: ecke[1], r: 4.2, class: 'ecke markiert' }));
+    // Ein Eckenname dreht sich um seine Ecke, bis er frei steht.
+    if (b.namen === true || (Array.isArray(b.namen) && b.namen.includes(name))) setze(namenText(m, p, c2, name, k, P), name, (ort) => { const w0 = Math.atan2(ort[1] - ecke[1], ort[0] - ecke[0]);
+      return [15, 19, 24, 30].flatMap((r) => [1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6].map((i) => [ecke[0] + r * Math.cos(w0 + rad(20 * i)), ecke[1] + r * Math.sin(w0 + rad(20 * i))])); }, true);
   }
-  for (const ms of b.masse ?? []) texte.push(massText(m, P(k.punkte.get(ms.von)), P(k.punkte.get(ms.bis)), grundAussen(b, k, P, ms) ?? flaechenMitte(k, P, ms), ms.t, ms.innen));
+  for (const ms of b.masse ?? []) { const a = P(k.punkte.get(ms.von)), e = P(k.punkte.get(ms.bis));
+    setze(massText(m, a, e, grundAussen(b, k, P, ms) ?? flaechenMitte(k, P, ms), ms.t, ms.innen), ms.t, anStrecke([m.X(a[0]), m.Y(a[1]), m.X(e[0]), m.Y(e[1])])); }
   svg.append(...texte);
   return svg;
 }

@@ -6036,34 +6036,34 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *B
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in cm² |
+  | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
   | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
   | Seitenfläche 1 | 4 · 7 | **28** |
   | Seitenfläche 2 | 5 · 7 | **35** |
   | Seitenfläche 3 | 3 · 7 | **21** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **96** |
+  | Oberflächeninhalt | alle Flächen zusammen | **96** |
 
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Netz von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 2 cm)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in cm² |
+  | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
   | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
   | Seitenfläche 1 | 4 · 2 | **8** |
   | Seitenfläche 2 | 5 · 2 | **10** |
   | Seitenfläche 3 | 3 · 2 | **6** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **36** |
+  | Oberflächeninhalt | alle Flächen zusammen | **36** |
 
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Prisma hat ein Rechteck als Grundfläche. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in cm² |
+  | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
   | Grundfläche (Rechteck) | 5 · 2 | **10** |
   | Seitenfläche 1 | 5 · 3 | **15** |
   | Seitenfläche 2 | 2 · 3 | **6** |
   | Seitenfläche 3 | 5 · 3 | **15** |
   | Seitenfläche 4 | 2 · 3 | **6** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **62** |
+  | Oberflächeninhalt | alle Flächen zusammen | **62** |
 
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Seitenflächen bilden zusammen den Mantel. / Der Mantel ist ein langes Rechteck. / Ergänze die Zahlen. / Länge vom Mantel: 4 cm + 2 cm + 4 cm + 2 cm = ▢ cm / Flächeninhalt vom Mantel: ▢ cm · 6 cm = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 2 cm, 4 cm, 2 cm, 6 cm)_ Lösung: u = **12**, u2 = **12**, m = **72**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena sucht den Oberflächeninhalt von dem Prisma. / Eine Grundfläche ist 6 cm² groß. / Der Mantel ist 60 cm² groß. / Kreuze die richtige Rechnung an. _(Bild: koerper)_
@@ -6072,13 +6072,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *B
   - ☑ 2 · 6 cm² + 60 cm² = 72 cm²
 - `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Keil aus Holz hat die Form von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in dm² |
+  | Fläche | Rechnung | Größe in dm² |
   |---|---|---|
   | Grundfläche (Dreieck) | 8 · 6 : 2 | **24** |
   | Seitenfläche 1 | 8 · 7 | **56** |
   | Seitenfläche 2 | 10 · 7 | **70** |
   | Seitenfläche 3 | 6 · 7 | **42** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **216** |
+  | Oberflächeninhalt | alle Flächen zusammen | **216** |
 
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
@@ -6158,13 +6158,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *B
 
 - `02` AFB I · _Modellieren (+ Kommunizieren)_ · Eine Schachtel für Schokolade hat die Form von einem Prisma. / Die Schachtel ist aus Pappe. / Berechne, wie viel Pappe außen zu sehen ist. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in cm² |
+  | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
   | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
   | Seitenfläche 1 | 4 · 10 | **40** |
   | Seitenfläche 2 | 5 · 10 | **50** |
   | Seitenfläche 3 | 3 · 10 | **30** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **132** |
+  | Oberflächeninhalt | alle Flächen zusammen | **132** |
 
 - `03` AFB I · _Modellieren_ · Um die Schachtel wird ein Band aus Papier geklebt. / Das Band bedeckt alle Seitenflächen genau. / Ergänze die Zahlen. / Länge vom Band: 6 cm + 3 cm + 6 cm + 3 cm = ▢ cm / Flächeninhalt vom Band: ▢ cm · 8 cm = ▢ cm² _(Bild: koerper)_ Lösung: u = **18**, u2 = **18**, m = **144**
 - `04` AFB I · _Modellieren_ · Das Dach von einem Haus hat die Form von einem Prisma. / Die zwei schrägen Dachflächen bekommen neue Ziegel. / Ergänze die Zahlen. / Eine Dachfläche: 10 m · 9 m = ▢ m² / Beide Dachflächen: 2 · ▢ m² = ▢ m² _(Bild: koerper)_ Lösung: d = **90**, d2 = **90**, z = **180**
@@ -6174,13 +6174,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *B
   - ☐ den Umfang der Grundfläche
 - `06` AFB I · _Modellieren (+ Kommunizieren)_ · Eine Rampe vor dem Burgtor hat die Form von einem Prisma. / Alle Flächen werden mit Holz verkleidet. / Berechne, wie viel Holz gebraucht wird. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in dm² |
+  | Fläche | Rechnung | Größe in dm² |
   |---|---|---|
   | Grundfläche (Dreieck) | 8 · 6 : 2 | **24** |
   | Seitenfläche 1 | 8 · 15 | **120** |
   | Seitenfläche 2 | 10 · 15 | **150** |
   | Seitenfläche 3 | 6 · 15 | **90** |
-  | Oberflächeninhalt | 2 Grundflächen und alle Seitenflächen | **408** |
+  | Oberflächeninhalt | alle Flächen zusammen | **408** |
 
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
@@ -6253,7 +6253,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in einen Quader u
 - `04` AFB I · _Probleme lösen_ · Ein Quader und ein Prisma werden zusammengeklebt. / Die gestrichelte Linie zeigt die Klebefläche von vorn. / Die Klebefläche ist ein Rechteck: 6 cm lang und 5 cm breit. / Berechne den Flächeninhalt von der Klebefläche. _(Bild: koerper)_ _(Größe eingeben, Einheit cm² steht fest)_ Lösung: **30 cm²**. Typische Fehler: 22 cm² (umfang-flaeche-verwechselt), 11 cm² (umfang-flaeche-verwechselt).
 - `05` AFB II · _Probleme lösen (+ Kommunizieren)_ · Das Haus wird außen ganz mit Papier beklebt. / Die Fläche vorn ist 42 cm² groß. / Die Fläche hinten ist genauso groß. / Fülle die Tabelle aus. _(Bild: koerper)_ 
 
-  | Fläche | Rechnung | Flächeninhalt in cm² |
+  | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
   | Boden | 6 · 7 | **42** |
   | zwei Wände | 2 · 5 · 7 | **70** |
@@ -6294,9 +6294,9 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Fläche vorn in ein Recht
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne den ganzen Quader aus und ziehe die Aussparung ab. *Lösungsschritt:* Erster Schritt: 6 dm · 5 dm = 30 dm².
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne den ganzen Quader aus und ziehe die Aussparung ab. *Lösungsschritt:* Erster Schritt: 8 dm · 5 dm = 40 dm².
 
-- `01` AFB I · _Probleme lösen_ · Ein Trog aus Stein ist ein Quader mit einer Aussparung. / Berechne das Volumen vom Stein. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **105 dm³**. Typische Fehler: 225 dm³ (sach-frage-verfehlt), 14 dm³ (sach-schritt-vergessen).
+- `01` AFB I · _Probleme lösen_ · Ein Trog aus Stein ist ein Quader mit einer Aussparung. / Berechne das Volumen vom Stein. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **180 dm³**. Typische Fehler: 300 dm³ (sach-frage-verfehlt), 24 dm³ (sach-schritt-vergessen).
 - `02` AFB II · _Probleme lösen_ · Aus einem Quader wurde eine Aussparung herausgeschnitten. / Berechne den Oberflächeninhalt von dem Körper. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **280 cm²**. Typische Fehler: 240 cm² (prisma-grundflaeche-vergessen), 260 cm² (prisma-grundflaeche-vergessen), 232 cm² (sach-frage-verfehlt).
 - `03` AFB II · _Probleme lösen_ · Ein Balken ist ein Quader mit 7 cm Breite, 5 cm Höhe und 20 cm Länge. / Über die ganze Länge wird eine Kerbe herausgeschnitten. Sie ist ein Prisma mit der Grundfläche 4 cm². / Berechne das Volumen von dem Balken mit Kerbe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **620 cm³**. Typische Fehler: 780 cm³ (sach-frage-verfehlt), 700 cm³ (sach-schritt-vergessen), 696 cm³ (sach-schritt-vergessen).
 - `04` AFB III · _Argumentieren (+ Probleme lösen)_ · Ein Quader ist 8 cm breit, 8 cm hoch und 12 cm lang. / Durch die ganze Länge wird ein Loch gebohrt. Es ist ein Quader mit 2 cm Breite und 2 cm Höhe. / Ali sagt: „Das Volumen wird kleiner. Also wird auch der Oberflächeninhalt kleiner.“ / Beurteile die Aussage.

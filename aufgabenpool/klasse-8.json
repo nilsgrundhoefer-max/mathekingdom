@@ -134964,7 +134964,8 @@
       "bis": "H",
       "t": "2,5 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "4 cm − 1 cm = 3 cm",
@@ -135795,7 +135796,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in cm²"
+     "Größe in cm²"
     ],
     "zeilen": [
      [
@@ -135828,7 +135829,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -135965,7 +135966,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in cm²"
+     "Größe in cm²"
     ],
     "zeilen": [
      [
@@ -135998,7 +135999,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -136240,7 +136241,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in cm²"
+     "Größe in cm²"
     ],
     "zeilen": [
      [
@@ -136280,7 +136281,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -136755,7 +136756,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in dm²"
+     "Größe in dm²"
     ],
     "zeilen": [
      [
@@ -136788,7 +136789,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -137829,7 +137830,8 @@
       "bis": "H",
       "t": "2,5 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "5 cm · 1 cm = 5 cm²",
@@ -138611,7 +138613,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in cm²"
+     "Größe in cm²"
     ],
     "zeilen": [
      [
@@ -138644,7 +138646,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -139060,7 +139062,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in dm²"
+     "Größe in dm²"
     ],
     "zeilen": [
      [
@@ -139093,7 +139095,7 @@
      ],
      [
       "Oberflächeninhalt",
-      "2 Grundflächen und alle Seitenflächen",
+      "alle Flächen zusammen",
       {
        "luecke": "o"
       }
@@ -140094,7 +140096,8 @@
       "bis": "H",
       "t": "9,5 dm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "5 dm − 1 dm = 4 dm",
@@ -140707,7 +140710,8 @@
       "bis": "G",
       "t": "7 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 5 cm · 7 cm = 280 cm³",
@@ -140852,7 +140856,8 @@
        3
       ]
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "5 cm · 3 cm · 3 cm = 45 cm³",
@@ -140967,7 +140972,8 @@
       "bis": "G",
       "t": "5 dm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "80 dm³ + 60 dm³ = 140 dm³",
@@ -141079,7 +141085,8 @@
       "bis": "G",
       "t": "5 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "6 cm · 5 cm = 30 cm²"
@@ -141100,7 +141107,7 @@
     "kopf": [
      "Fläche",
      "Rechnung",
-     "Flächeninhalt in cm²"
+     "Größe in cm²"
     ],
     "zeilen": [
      [
@@ -141269,7 +141276,8 @@
       "bis": "G",
       "t": "7 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "6 · 7 = 42",
@@ -141539,7 +141547,8 @@
       "bis": "G",
       "t": "10 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 2 cm · 10 cm = 160 cm³",
@@ -141690,7 +141699,8 @@
       "bis": "G",
       "t": "11 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 2 cm = 16 cm²",
@@ -141924,7 +141934,8 @@
        2
       ]
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "5 dm · 2 dm = 10 dm²",
@@ -142122,7 +142133,8 @@
       "bis": "G",
       "t": "5 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "6 cm · 5 cm = 30 cm²",
@@ -142234,7 +142246,8 @@
       "bis": "G",
       "t": "12,5 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 3 cm = 24 cm²",
@@ -142377,7 +142390,8 @@
       "bis": "N",
       "t": "4,5 dm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "4 dm · 1 dm = 4 dm²",
@@ -142529,7 +142543,8 @@
       "bis": "G",
       "t": "5 m"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 m · 3 m = 24 m²",
@@ -142673,7 +142688,8 @@
       "bis": "G",
       "t": "6 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 4 cm · 6 cm = 192 cm³",
@@ -142805,7 +142821,8 @@
       "bis": "A",
       "t": "5 dm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "1,2 m = 12 dm",
@@ -142948,21 +142965,21 @@
    "format": "groesse",
    "text": "Ein Trog aus Stein ist ein Quader mit einer Aussparung.\nBerechne das Volumen vom Stein.",
    "groesse": "volumen",
-   "loesung": 105000000,
+   "loesung": 180000000,
    "einheit": "dm³",
    "typischeFehler": [
     {
-     "wert": 225000000,
+     "wert": 300000000,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 14000000,
+     "wert": 24000000,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
     "tipp": "Rechne den ganzen Quader aus und ziehe die Aussparung ab.",
-    "loesungsschritt": "Erster Schritt: 6 dm · 5 dm = 30 dm²."
+    "loesungsschritt": "Erster Schritt: 8 dm · 5 dm = 40 dm²."
    },
    "einheiten": [
     "dm",
@@ -142978,27 +142995,27 @@
       0
      ],
      [
-      6,
+      8,
       0
      ],
      [
+      8,
+      5
+     ],
+     [
       6,
       5
      ],
      [
-      5,
-      5
-     ],
-     [
-      5,
+      6,
       1
      ],
      [
-      1,
+      2,
       1
      ],
      [
-      1,
+      2,
       5
      ],
      [
@@ -143012,7 +143029,7 @@
      {
       "von": "A",
       "bis": "B",
-      "t": "6 dm"
+      "t": "8 dm"
      },
      {
       "von": "B",
@@ -143022,7 +143039,7 @@
      {
       "von": "C",
       "bis": "D",
-      "t": "1 dm"
+      "t": "2 dm"
      },
      {
       "von": "F",
@@ -143034,14 +143051,15 @@
       "bis": "J",
       "t": "7,5 dm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
-    "6 dm · 5 dm = 30 dm²",
-    "6 dm − 2 · 1 dm = 4 dm",
+    "8 dm · 5 dm = 40 dm²",
+    "8 dm − 2 · 2 dm = 4 dm",
     "4 dm · 4 dm = 16 dm²",
-    "30 dm² − 16 dm² = 14 dm²",
-    "14 dm² · 7,5 dm = 105 dm³",
+    "40 dm² − 16 dm² = 24 dm²",
+    "24 dm² · 7,5 dm = 180 dm³",
     {
      "art": "prisma",
      "grund": {
@@ -143052,27 +143070,27 @@
         0
        ],
        [
-        6,
+        8,
         0
        ],
        [
+        8,
+        5
+       ],
+       [
         6,
         5
        ],
        [
-        5,
-        5
-       ],
-       [
-        5,
+        6,
         1
        ],
        [
-        1,
+        2,
         1
        ],
        [
-        1,
+        2,
         5
        ],
        [
@@ -143084,7 +143102,7 @@
      },
      "h": "7,5 dm",
      "was": "V",
-     "wert": "105 dm³"
+     "wert": "180 dm³"
     }
    ]
   },
@@ -143189,7 +143207,8 @@
       "bis": "J",
       "t": "8 cm"
      }
-    ]
+    ],
+    "verdeckt": "ohne"
    },
    "nachweis": [
     "8 cm · 4 cm = 32 cm²",

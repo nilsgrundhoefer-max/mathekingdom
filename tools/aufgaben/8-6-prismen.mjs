@@ -120,8 +120,12 @@ export function K(P, { masse = 'alle', liegend = true, karo = false, namen = fal
       liste.push({ von: BUCHSTABEN[i + o], bis: BUCHSTABEN[((i + 1) % n) + o], t: tl(F.sm[i], e), ...(innen.includes(i) || (liegend && (F.innen ?? []).includes(i)) ? { innen: true } : {}) }); }
     if (tiefe) { const i = liegend ? F.tiefeAn ?? 1 : 1; liste.push({ von: BUCHSTABEN[i], bis: BUCHSTABEN[i + n], t: tl(P.h, e) }); }
   }
-  return ohneUndefined({ art: 'koerper', form: 'prisma', grund: F.ecken, h: P.hK, einheit: e, ...(liegend ? {} : { liegend: false }), ...(karo ? { karo: true } : {}), ...(namen ? { namen } : {}),
+  const bild = ohneUndefined({ art: 'koerper', form: 'prisma', grund: F.ecken, h: P.hK, einheit: e, ...(liegend ? {} : { liegend: false }), ...(karo ? { karo: true } : {}), ...(namen ? { namen } : {}),
     ...(masse !== 'ohne' && hoehe && F.hoehen.length && liegend ? { hoehen: F.hoehen.map((x) => ({ von: x.von, bis: x.bis, t: TL(x.l, e), seite: x.seite })) } : {}), ...(liste.length ? { masse: liste } : {}), ...extra });
+  // Zusammengesetzte Grundfläche mit Maßen (L-Form, T-Form, Haus mit Höhe im Dach): ohne verdeckte Kanten, sonst liegen Maße auf gestrichelten Linien.
+  const eingebuchtet = F.ecken.some((p, i) => { const q = F.ecken[(i + 1) % n], r = F.ecken[(i + 2) % n]; return (q[0] - p[0]) * (r[1] - q[1]) - (q[1] - p[1]) * (r[0] - q[0]) < -1e-9; });
+  if (bild.masse && !bild.verdeckt && (eingebuchtet || (n >= 5 && (bild.hoehen ?? []).length > 0))) bild.verdeckt = 'ohne';
+  return bild;
 }
 export const ecke = (i) => BUCHSTABEN[i];
 // Namen der Flächen als Eckenlisten: vordere und hintere Grundfläche, Seitenfläche i.

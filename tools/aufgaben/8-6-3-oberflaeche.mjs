@@ -20,10 +20,10 @@ function flaechenTabelle(zeilen, P, bild, hilfen = hTab) {
   if (!Number.isInteger(g)) return null;
   const reihen = [[`Grundfläche (${F.art === 'rechteck' ? F.name : 'Dreieck'})`, ohneE(F.gWort, e), L('g')]];
   F.seiten.forEach((s, i) => { w[`s${i}`] = lk(s * h, [[s + h, UF]]); nw.push(`${s} · ${h} = ${s * h}`); reihen.push([`Seitenfläche ${i + 1}`, `${s} · ${h}`, L(`s${i}`)]); });
-  reihen.push(['Oberflächeninhalt', '2 Grundflächen und alle Seitenflächen', L('o')]);
+  reihen.push(['Oberflächeninhalt', 'alle Flächen zusammen', L('o')]);
   w.o = lk(o, [[o - g, GV], [o - 2 * g, GV], [zahlIn(P.V, e, 3), VO]]);
   nw.push(`2 · ${g} + ${F.seiten.map((s) => s * h).join(' + ')} = ${o}`, BN('oberflaeche', `${o} ${f}`));
-  return tabelle(Z(...zeilen, 'Fülle die Tabelle aus.'), ['Fläche', 'Rechnung', `Flächeninhalt in ${f}`], reihen, w, hilfen, { bild, nachweis: nw });
+  return tabelle(Z(...zeilen, 'Fülle die Tabelle aus.'), ['Fläche', 'Rechnung', `Größe in ${f}`], reihen, w, hilfen, { bild, nachweis: nw });
 }
 // G: Zwischenergebnisse u, M, G, O als Lücken.
 function schritte(zeilen, P, bild) {

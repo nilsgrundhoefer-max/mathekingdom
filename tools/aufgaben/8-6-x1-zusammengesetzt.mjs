@@ -36,7 +36,7 @@ export function zusammengesetzt8() {
       return flaeche(Z('Ein Quader und ein Prisma werden zusammengeklebt.', 'Die gestrichelte Linie zeigt die Klebefläche von vorn.', `Die Klebefläche ist ein Rechteck: ${a} cm lang und ${h} cm breit.`, 'Berechne den Flächeninhalt von der Klebefläche.'), f2(a * h), 'cm²', [[(2 * (a + h)) * 100, UF], [(a + h) * 100, UF]],
         H('F', 'Die Klebefläche ist ein Rechteck. Rechne Länge mal Breite.', 'Ein Rechteck mit 6 cm und 5 cm: 6 cm · 5 cm = 30 cm².', 'Nimm die zwei Längen aus dem Text mal.'), { bild: KZ(P), nachweis: [`${a} cm · ${h} cm = ${a * h} cm²`] }); },
     () => { const P = PR(haus(), zz(3, 9)), { a, b, h } = teile(P), s = P.F.p.s, G = P.G / 100, o = P.O / 100;
-      return tabelle(Z('Das Haus wird außen ganz mit Papier beklebt.', `Die Fläche vorn ist ${G} cm² groß.`, 'Die Fläche hinten ist genauso groß.', 'Fülle die Tabelle aus.'), ['Fläche', 'Rechnung', 'Flächeninhalt in cm²'],
+      return tabelle(Z('Das Haus wird außen ganz mit Papier beklebt.', `Die Fläche vorn ist ${G} cm² groß.`, 'Die Fläche hinten ist genauso groß.', 'Fülle die Tabelle aus.'), ['Fläche', 'Rechnung', 'Größe in cm²'],
         [['Boden', `${a} · ${h}`, L('bo')], ['zwei Wände', `2 · ${b} · ${h}`, L('w')], ['zwei Dachflächen', `2 · ${s} · ${h}`, L('d')], ['vorn und hinten', `2 · ${G}`, L('g')], ['Oberflächeninhalt', 'alle Flächen zusammen', L('o')]],
         { bo: lk(a * h, [[a + h, UF]]), w: lk(2 * b * h, [[b * h, SV]]), d: lk(2 * s * h, [[s * h, SV]]), g: lk(2 * G, [[G, GV]]), o: lk(o, [[o - G, GV], [o + a * h, KL]]) },
         H('F', 'Rechne jede Zeile für sich aus. Addiere am Ende alle Zeilen.', 'Boden 6 · 5 = 30. Zwei Wände: 2 · 3 · 5 = 30.', 'Beginne mit dem Boden.'),
@@ -85,7 +85,7 @@ export function zusammengesetzt8() {
         { einheiten: EW('cm'), bild: K(P), nachweis: [`${TL(a, 'cm')} · ${TL(b, 'cm')} = ${TF(x, 'cm')}`, `${TL(a, 'cm')} · ${TL(h, 'cm')} = ${TF(y, 'cm')}`, `${TL(b, 'cm')} · ${TL(h, 'cm')} = ${TF(z, 'cm')}`, `2 · (${TF(x, 'cm')} + ${TF(y, 'cm')} + ${TF(z, 'cm')}) = ${TF(o, 'cm')}`] }); },
   ]);
   sechs(K1, 'E', [
-    () => { const w = zz(1, 2), a = 2 * w + zz(3, 4), c = zz(4, 6), P = PR(FORM.uform(a, c, w, zz(1, c - 2), 'dm'), wahl([5, 6, 7.5, 8]));
+    () => { const w = zz(2, 2), a = 2 * w + zz(3, 4), c = zz(4, 6), P = PR(FORM.uform(a, c, w, zz(1, c - 2), 'dm'), wahl([5, 6, 7.5, 8]));
       return volumen(Z('Ein Trog aus Stein ist ein Quader mit einer Aussparung.', 'Berechne das Volumen vom Stein.'), P.V, 'dm³', [[f3(P.F.p.a * P.F.p.c * P.hK, 'dm'), FV], [P.G * 100, SV]], H('E', 'Rechne den ganzen Quader aus und ziehe die Aussparung ab.', 'Du kannst auch zuerst die Fläche vorn berechnen: großes Rechteck minus kleines Rechteck.'), { einheiten: EW('dm'), bild: K(P), nachweis: [...vZeilen(P), PN(P, 'V')] }); },
     () => { const w = zz(1, 2), a = 2 * w + zz(3, 4), c = zz(4, 6), P = PR(FORM.uform(a, c, w, zz(1, c - 2)), wahl([4, 5, 6, 8]));
       return flaeche(Z('Aus einem Quader wurde eine Aussparung herausgeschnitten.', 'Berechne den Oberflächeninhalt von dem Körper.'), P.O, 'cm²', [[P.M, GV], [P.G + P.M, GV], [2 * P.G + f2(2 * (P.F.p.a + P.F.p.c) * P.hK), FV]], H('E', 'Der Körper ist ein Prisma: O = 2 · G + M.', 'Zum Umfang gehören auch die drei Seiten in der Aussparung.'), { einheiten: EW('cm'), bild: K(P), nachweis: [...oZeilen(P), PN(P, 'O')] }); },

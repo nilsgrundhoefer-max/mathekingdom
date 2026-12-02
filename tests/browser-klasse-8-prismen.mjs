@@ -91,6 +91,8 @@ for (const auf of aufgaben) {
       const t = [...svg.querySelectorAll('text.masszahl')].map((x) => [x.textContent, x.getBoundingClientRect()]).filter(([, b]) => b.width);
       for (let i = 0; i < t.length; i++) for (let j = i + 1; j < t.length; j++) { const [a, b] = [t[i][1], t[j][1]]; if (Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1) aus.push(`„${t[i][0]}“ und „${t[j][0]}“ überdecken sich`); }
     }
+    // Keine Tabelle ist breiter als ihr Platz (sonst ist eine Spalte abgeschnitten).
+    for (const t of document.querySelectorAll('section.aufgabe table.aufgabentabelle')) { const e = t.parentElement; if (t.getBoundingClientRect().width > e.clientWidth + 2) aus.push(`Tabelle ist ${Math.round(t.getBoundingClientRect().width)} px breit, Platz sind ${e.clientWidth} px`); }
     return aus;
   });
   for (const x of ueber) layout.push(`${auf.id}: ${x}`);
@@ -119,7 +121,7 @@ for (const auf of aufgaben) {
 assert.equal(heft, aufgaben.filter((a) => a.heftaufgabe).length);
 if (!process.env.AB) { assert.equal(heft, 16); assert.ok(fast >= 3, `nur ${fast} Aufgaben mit „Fast richtig“ geprüft`); assert.ok(gitter >= 25, `nur ${gitter} Gitteraufgaben`); }
 
-assert.deepEqual(layout, [], 'Maße überdecken sich');
+assert.deepEqual(layout, [], 'Maße überdecken sich oder eine Tabelle ist zu breit');
 assert.deepEqual(fehler, []);
 await browser.close();
 console.log(`Klasse 8 Kapitel 6 im Browser bei ${breite} Pixel: ${aufgaben.length} Aufgaben gelöst, ${mitBild} mit Bild, ${gitter} im Gitter, ${heft} Heftaufgaben mit Heftband, ${fast} mit „Fast richtig“ bei der Einheit, ${falschGeprueft} typische Fehler geprüft.`);
