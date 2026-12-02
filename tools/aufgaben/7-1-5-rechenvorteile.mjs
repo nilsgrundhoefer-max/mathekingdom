@@ -4,7 +4,8 @@
 // F ganze Zahlen bis ±20 mit Bild, G bis ±100 und eine Nachkommastelle, M zwei Stellen und gleichnamige Brüche, E ungleichnamige Brüche und Fehlersuche.
 // Typische Fehler: Minus und Minus bleibt Minus, bei der Minusklammer nur das erste Zeichen umdrehen, beim Tauschen das Vorzeichen stehen lassen.
 
-import { sechs, auswahl, luecken, Z } from '../werkzeug.mjs';
+import { sechs, auswahl, luecken, Z, mitErsatz } from '../werkzeug.mjs';
+import { STOLPER } from './7-1-stolpersteine.mjs';
 import { Q, D, plus, minus, neg, T, zt, dt, bt, opt, zz, wahl, mische, antwort, lk, lkd, gerade, weg, wegZ, H, X, KL, kette, val, txt, rechne, pruefe, urteil, AUSSAGEN, kind, ohneKlammern, summe, istGanz } from './7-1-rational.mjs';
 
 const R1 = '7.1.5-R1', R2 = '7.1.5-R2';
@@ -144,7 +145,7 @@ export function rechenvorteile() {
       return antwort(Z('Auf einem Konto gibt es vier Buchungen:', `${a} € dazu, ${b} € weg, ${c} € dazu, ${d} € weg.`, 'Um wie viel Euro ändert sich der Kontostand?', 'Ordne vorteilhaft.'), z, 'd', [[a + b + c + d, 'betraege-addiert'], [-z, 'vorzeichen-vergessen'], [a - b + c + d, 'vorzeichen-vergessen']],
         H(1, 'Fasse erst alles zusammen, was dazukommt. Fasse dann alles zusammen, was weggeht.', '45 + 55 = 100 und 28 + 22 = 50. Der Kontostand steigt um 50 €.', 'Addiere die beiden Zahlen mit Plus. Addiere die beiden Zahlen mit Minus. Ziehe die zweite Summe von der ersten ab.'), [`${a} + ${c} − ${b} − ${d} = ${zt(z)}`], { einheit: '€' }); },
   ]);
-  sechs(R2, 'M', [
+  sechs(R2, 'M', mitErsatz({ 5: STOLPER.tauschenMinus }, [
     () => { const a = zz(105, 240), c = 25 * zz(3, 9), b = 100 * zz(4, 9) - a - c + 100 * zz(0, 0), d = zz(110, 480);
       if (b < 30) return null;
       const z = -a + d - b - c;
@@ -168,8 +169,8 @@ export function rechenvorteile() {
     () => { const n = 2 * zz(6, 15);
       return antwort(`Berechne geschickt: 1 − 2 + 3 − 4 + … + ${n - 1} − ${n}\nBilde dazu Paare.`, -n / 2, 'd', [[n / 2, 'vorzeichen-vergessen'], [-n, 'sach-schritt-vergessen'], [-1, 'sach-schritt-vergessen']],
         H(2, 'Fasse immer zwei Nachbarn zu einem Paar zusammen: 1 − 2, dann 3 − 4 und so weiter.', 'Jedes Paar ergibt −1. Zähle, wie viele Paare es sind.'), [`${n} : 2 · (1 − 2) = ${zt(-n / 2)}`]); },
-  ]);
-  sechs(R2, 'E', [
+  ]));
+  sechs(R2, 'E', mitErsatz({ 4: STOLPER.klammerMinus }, [
     () => { const a = D(zz(1025, 1975), 2), c = minus(Q(zz(21, 29)), a), b = D(zz(52, 98)), d = minus(Q(zz(15, 19)), b), x = D(zz(3125, 4875), 3), z = minus(minus(plus(b, d), plus(a, c)), x);
       if (a[1] !== 100 || istGanz(b) || x[1] !== 1000) return null;
       const t = ohneKlammern([`−${dt(a)}`, dt(b), `−${dt(c)}`, dt(d), `−${dt(x)}`]);
@@ -189,5 +190,5 @@ export function rechenvorteile() {
     () => { const a = D(zz(12, 48)), c = minus(Q(10), a), d = D(zz(15, 45)), x = minus(plus(a, c), d);
       if (istGanz(a) || istGanz(d)) return null;
       return antwort(`Welche Zahl fehlt? −${dt(a)} + ▢ − ${dt(c)} + ${dt(d)} = 0`, x, 'd', [[neg(x), 'vorzeichen-vergessen'], [plus(plus(a, c), d), 'betraege-addiert'], [plus(a, c), 'sach-schritt-vergessen']], H(3, 'Fasse zuerst alle bekannten Zahlen zusammen. Die fehlende Zahl ist die Gegenzahl dieser Summe.'), [`${dt(a)} + ${dt(c)} − ${dt(d)} = ${dt(x)}`]); },
-  ]);
+  ]));
 }

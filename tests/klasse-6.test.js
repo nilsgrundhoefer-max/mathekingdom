@@ -13,12 +13,24 @@ const index = L.indexiere(pool);
 const lernziele = pool.kapitel.flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele);
 
 test('Kapitel 1 hat 12 Lernziele mit je 24 Aufgaben, 6 je Niveau', () => {
-  const eins = pool.aufgaben.filter((a) => a.id.startsWith('6.1.'));
+  const eins = pool.aufgaben.filter((a) => a.id.startsWith('6.1.') && !a.id.startsWith('6.1.X'));
   assert.equal(eins.length, 288);
   const je = {};
   for (const a of eins) je[`${a.lernziel} ${a.niveau}`] = (je[`${a.lernziel} ${a.niveau}`] ?? 0) + 1;
   assert.equal(Object.keys(je).length, 48);
   assert.ok(Object.values(je).every((n) => n === 6));
+});
+
+// Version 0.90 (ADR 0073): freiwilliger Abstecher „Teiler und Teilbarkeit“ hinter „Brüche kürzen“.
+test('Abstecher Teiler und Teilbarkeit: hinter 6.1.3, ein Lernziel, 24 Aufgaben, 6 je Niveau', () => {
+  const kap = pool.kapitel.find((k) => k.id === '6.1');
+  const i = kap.unterkapitel.findIndex((u) => u.id === '6.1.X1');
+  assert.equal(kap.unterkapitel[i - 1].id, '6.1.3');
+  const u = kap.unterkapitel[i];
+  assert.equal(u.extra, true);
+  assert.deepEqual(u.lernziele.map((l) => l.id), ['6.1.X1-R1']);
+  assert.deepEqual(L.NIVEAUS.map((n) => (index.nach.get(`6.1.X1-R1|${n}`) ?? []).length), [6, 6, 6, 6]);
+  assert.ok(u.lernziele[0].merkzettel?.regel);
 });
 
 // ---------- Kapitel 2 „Rechnen mit Brüchen“ und der Niveau-Meilenstein (ADR 0038) ----------

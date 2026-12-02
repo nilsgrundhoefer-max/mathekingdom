@@ -793,6 +793,14 @@ _Avoid_: Kompetenz (allein, das ist mehrdeutig mit Lernziel), Skill
 Die Darstellung eines Schülers oder einer Klasse über die fünf prozessbezogenen Kompetenzen als Netzdiagramm. Zunächst nur im Lehrer-Dashboard.
 _Avoid_: Radar (allein), Kompetenzradar, Stärkenprofil
 
+**Operator**:
+Das Verb, mit dem ein Auftrag beginnt und das sagt, was der Schüler tun soll: Berechne, Gib an, Kreuze an, Ergänze, Beurteile, Prüfe, Begründe. Jeder Auftrag beginnt mit einem Operator; eine Frage an den Schüler gibt es nicht, außer in einem Zitat.
+_Avoid_: Arbeitsanweisung, Frage
+
+**Stolperstein**:
+Ein Fehler, den die Niveauübersicht eines Kapitels als typisch nennt und für den das Kapitel eigene Aufgaben hat (z. B. „beim Minus darf ich tauschen“). Jeder Stolperstein ist mit einer Fehlvorstellung verbunden.
+_Avoid_: Fehlerfalle
+
 **Typischer Fehler**:
 Eine vorab bei der Aufgabe hinterlegte falsche Antwort samt der Fehlvorstellung, die sie verrät (z. B. „Zähler und Nenner addiert“).
 _Avoid_: Fehlertyp, Distraktor

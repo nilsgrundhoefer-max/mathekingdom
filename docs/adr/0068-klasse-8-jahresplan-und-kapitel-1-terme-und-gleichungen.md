@@ -41,3 +41,5 @@ Klasse 8 bekommt ihren Jahresplan und ihr erstes Kapitel. Grundlage sind das Inh
 **Voraussetzungen.** Das Kapitel baut auf Klasse 7 Kapitel 3 (ADR 0061, Term-Eingabe, Streckenbild, Rechteckbild) und Kapitel 4 (ADR 0062, Format „gleichung“, Umformungskette, Gleichungswaage).
 
 **Glossar.** Neu in CONTEXT.md: Termfeld, Faktorisierte Form, Bruchgleichung, Vorab-Teil, Definitionsmenge, Scheinlösung, Ungleichungsbild, Formel-Eingabe.
+
+**Bestätigt am 02.12.2026.** Nils hat die fünf Bauentscheidungen oben bestätigt: „3x“ ohne Malpunkt auf allen Stufen, „faktorisiert“ ohne Zahlfaktor in einer Klammer, Definitionsmenge wählen statt tippen, Ungleichung mit Zeichen und Grenze, „/“ hinter einer ganzen Zahl als Bruchstrich (ADR 0073).

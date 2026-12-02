@@ -37,3 +37,5 @@ Klasse 8 bekommt ihr fünftes Kapitel. Grundlage sind das Inhaltsverzeichnis und
 **Beim Bau entschieden.** Die Version ist 0.89, weil 0.88 inzwischen an die Korrektur in Klasse 6 Kapitel 10 ging. Auf F und G heißt es „im ersten Jahr“ und „im zweiten Jahr“ statt „im 1. Jahr“, weil der Punkt in einfacher Sprache als Satzende gelesen wird. Ein falscher Wert, der selbst erst gerundet werden müsste, steht nicht als Antwort zur Wahl.
 
 **Geprüft.** `tests/klasse-8-zinsen.test.js` und `tests/browser-klasse-8-zinsen.mjs` (alle 240 Aufgaben im gebauten Dashboard gelöst, bei 1366, 690 und 600 Pixel Fensterbreite). Die Layoutprüfung läuft für alle 240 Aufgaben bei 690 und 560 Pixel Breite ohne Mängel, dazu wurden Bilder aus allen Unterkapiteln angesehen. Die Übersicht der Aufgaben schreibt eine Dreisatztabelle jetzt auch dann, wenn ein Rechenpfeil leer bleibt.
+
+**Bestätigt am 02.12.2026.** Nils hat bestätigt, dass das Heftband bei 10 Aufgaben bleibt (ADR 0073).

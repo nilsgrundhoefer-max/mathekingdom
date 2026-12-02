@@ -1832,6 +1832,36 @@
    "beschreibung": "Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.",
    "hinweis": "Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.",
    "kind": "Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus."
+  },
+  "konto-abheben-addiert": {
+   "beschreibung": "Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt.",
+   "hinweis": "Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus.",
+   "kind": "Du weißt jetzt: Abheben heißt Minus."
+  },
+  "teiler-vielfache-verwechselt": {
+   "beschreibung": "Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12.",
+   "hinweis": "Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl.",
+   "kind": "Du hältst Teiler und Vielfache jetzt auseinander."
+  },
+  "teilbar-regel-verwechselt": {
+   "beschreibung": "Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme.",
+   "hinweis": "Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe.",
+   "kind": "Du nimmst jetzt für jeden Teiler die passende Regel."
+  },
+  "kgv-produkt": {
+   "beschreibung": "Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen.",
+   "hinweis": "Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf.",
+   "kind": "Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt."
+  },
+  "eins-ist-primzahl": {
+   "beschreibung": "Hält 1 für eine Primzahl.",
+   "hinweis": "Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler.",
+   "kind": "Du weißt jetzt: 1 ist keine Primzahl."
+  },
+  "verhaeltnis-als-anteil": {
+   "beschreibung": "Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.",
+   "hinweis": "Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.",
+   "kind": "Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile."
   }
  },
  "kompetenzen": {
@@ -5508,7 +5538,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf das Thermometer.\nWie viel Grad Celsius sind es?",
+   "text": "Schau auf das Thermometer.\nBerechne, wie viel Grad Celsius es sind.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -5550,7 +5580,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nAuf welche Zahl zeigt der Pfeil?",
+   "text": "Schau auf die Zahlengerade.\nGib an, auf welche Zahl der Pfeil zeigt.",
    "loesung": -3,
    "typischeFehler": [
     {
@@ -5624,7 +5654,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Es sind 8 Grad unter null.\nWelche Zahl passt dazu?",
+   "text": "Es sind 8 Grad unter null.\nKreuze an, welche Zahl dazu passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -5680,7 +5710,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Thermometer zeigen drei Temperaturen an einem Tag.\nWann war es am kältesten?",
+   "text": "Die Thermometer zeigen drei Temperaturen an einem Tag.\nKreuze an, wann es am kältesten war.",
    "mehrfach": false,
    "optionen": [
     {
@@ -5740,7 +5770,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nAuf welche Zahl zeigt der Pfeil?",
+   "text": "Schau auf die Zahlengerade.\nGib an, auf welche Zahl der Pfeil zeigt.",
    "loesung": -11,
    "typischeFehler": [
     {
@@ -5781,7 +5811,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nAuf welche Zahl zeigt der Pfeil?",
+   "text": "Schau auf die Zahlengerade.\nGib an, auf welche Zahl der Pfeil zeigt.",
    "loesung": "−0,6",
    "typischeFehler": [
     {
@@ -5889,7 +5919,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf das Thermometer.\nWie viel Grad Celsius sind es?",
+   "text": "Schau auf das Thermometer.\nBerechne, wie viel Grad Celsius es sind.",
    "loesung": -14,
    "typischeFehler": [
     {
@@ -5979,7 +6009,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ida liest am Thermometer −2 °C ab.\nDas ist falsch.\nWie viel Grad sind es wirklich?",
+   "text": "Ida liest am Thermometer −2 °C ab.\nDas ist falsch.\nKreuze an, wie viel Grad es wirklich sind.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6034,7 +6064,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Auf welche Zahl zeigt der Pfeil an der Zahlengeraden?",
+   "text": "Gib an, auf welche Zahl der Pfeil an der Zahlengeraden zeigt.",
    "loesung": "−0,17",
    "typischeFehler": [
     {
@@ -6116,7 +6146,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Zwischen welchen benachbarten ganzen Zahlen liegt −2,9? {{a}} < −2,9 < {{b}}",
+   "text": "Gib an, zwischen welchen benachbarten ganzen Zahlen −2,9 liegt. {{a}} < −2,9 < {{b}}",
    "luecken": {
     "a": {
      "loesung": -3,
@@ -6195,7 +6225,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil? Schreibe sie als Bruch oder gemischte Zahl.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt. Schreibe sie als Bruch oder gemischte Zahl.",
    "loesung": "−1 1⁄3",
    "gemischt": true,
    "typischeFehler": [
@@ -6239,7 +6269,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ben behauptet: −4 < −4,7 < −5. Stimmt das?",
+   "text": "Ben behauptet: −4 < −4,7 < −5. Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6281,7 +6311,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Auf welche Zahl zeigt der Pfeil an der Zahlengeraden?",
+   "text": "Gib an, auf welche Zahl der Pfeil an der Zahlengeraden zeigt.",
    "loesung": -100,
    "typischeFehler": [
     {
@@ -6356,7 +6386,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Zwischen welchen benachbarten ganzen Zahlen liegt −8⁄5? {{a}} < −8⁄5 < {{b}}",
+   "text": "Gib an, zwischen welchen benachbarten ganzen Zahlen −8⁄5 liegt. {{a}} < −8⁄5 < {{b}}",
    "luecken": {
     "a": {
      "loesung": -2,
@@ -6403,7 +6433,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "An der Zahlengeraden sind nur wenige Zahlen beschriftet. Auf welche Zahl zeigt der Pfeil?",
+   "text": "An der Zahlengeraden sind nur wenige Zahlen beschriftet. Gib an, auf welche Zahl der Pfeil zeigt.",
    "loesung": "−0,15",
    "typischeFehler": [
     {
@@ -6480,7 +6510,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Pfeil zeigt auf eine Zahl. Welche Zahl liegt 15 Teilstriche weiter links?",
+   "text": "Der Pfeil zeigt auf eine Zahl. Gib an, welche Zahl 15 Teilstriche weiter links liegt.",
    "loesung": "−0,9",
    "typischeFehler": [
     {
@@ -6525,7 +6555,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Punkt liegt bei −4.\nWie viele Schritte sind es von dort bis zur Null?",
+   "text": "Der Punkt liegt bei −4.\nGib an, wie viele Schritte es von dort bis zur Null sind.",
    "loesung": 4,
    "typischeFehler": [
     {
@@ -6565,7 +6595,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nWie heißt die Gegenzahl von −3?",
+   "text": "Schau auf die Zahlengerade.\nGib an, wie die Gegenzahl von −3 heißt.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -6639,7 +6669,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Punkt liegt bei 3.\nEine andere Zahl ist gleich weit von der Null entfernt.\nWie heißt diese Zahl?",
+   "text": "Der Punkt liegt bei 3.\nEine andere Zahl ist gleich weit von der Null entfernt.\nGib an, wie diese Zahl heißt.",
    "loesung": -3,
    "typischeFehler": [
     {
@@ -6679,7 +6709,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Zahl ist am weitesten von der Null entfernt?",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze an, welche Zahl am weitesten von der Null entfernt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6729,7 +6759,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nWie heißt die Gegenzahl von 18?",
+   "text": "Schau auf die Zahlengerade.\nGib an, wie die Gegenzahl von 18 heißt.",
    "loesung": -18,
    "typischeFehler": [
     {
@@ -6791,7 +6821,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Punkt liegt bei −1,4.\nWie groß ist der Abstand zur Null?",
+   "text": "Der Punkt liegt bei −1,4.\nGib an, wie groß der Abstand zur Null ist.",
    "loesung": "1,4",
    "typischeFehler": [
     {
@@ -6828,7 +6858,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Eine Zahl hat die Gegenzahl −27.\nWie heißt die Zahl?",
+   "text": "Eine Zahl hat die Gegenzahl −27.\nGib an, wie die Zahl heißt.",
    "loesung": 27,
    "typischeFehler": [
     {
@@ -6931,7 +6961,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif sagt: Die Gegenzahl einer Zahl ist immer negativ.\nStimmt das?",
+   "text": "Elif sagt: Die Gegenzahl einer Zahl ist immer negativ.\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6995,7 +7025,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Zu welchen Zahlbereichen gehört −3,2? Kreuze alle an.",
+   "text": "Kreuze alle Zahlbereiche an, zu denen −3,2 gehört.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7032,7 +7062,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Zahlen haben den Betrag 7,9? Kreuze alle an.",
+   "text": "Kreuze alle Zahlen an, die den Betrag 7,9 haben.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7128,7 +7158,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussagen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Aussagen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7169,7 +7199,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Zu welchen Zahlbereichen gehört −9⁄4? Kreuze alle an.",
+   "text": "Kreuze alle Zahlbereiche an, zu denen −9⁄4 gehört.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7205,7 +7235,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Für welche Zahlen x gilt |x| = 1,4? Kreuze alle an.",
+   "text": "Kreuze alle Zahlen x an, für die |x| = 1,4 gilt.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7278,7 +7308,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussagen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Aussagen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -7324,7 +7354,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Zahl a hat den Betrag 14 und ist kleiner als ihre Gegenzahl. Wie heißt a?",
+   "text": "Die Zahl a hat den Betrag 14 und ist kleiner als ihre Gegenzahl. Gib an, wie a heißt.",
    "loesung": -14,
    "typischeFehler": [
     {
@@ -7352,7 +7382,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie viele ganze Zahlen haben einen Betrag, der kleiner als 12 ist?",
+   "text": "Gib an, wie viele ganze Zahlen einen Betrag haben, der kleiner als 12 ist.",
    "loesung": 23,
    "typischeFehler": [
     {
@@ -7384,7 +7414,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf den Punkt A.\nWelche Koordinaten hat A?",
+   "text": "Schau auf den Punkt A.\nGib die Koordinaten von A an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7647,7 +7677,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte A, B und C.\nWelcher Punkt hat die Koordinaten (1|−2)?",
+   "text": "Schau auf die Punkte A, B und C.\nKreuze den Punkt mit den Koordinaten (1|−2) an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7967,7 +7997,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf den Punkt B.\nWelche Koordinaten hat B?",
+   "text": "Schau auf den Punkt B.\nGib die Koordinaten von B an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8088,7 +8118,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jonas soll den Punkt (4|−6) eintragen.\nJonas zeichnet aber den Punkt Q.\nWelche Koordinaten hat Q wirklich?",
+   "text": "Jonas soll den Punkt (4|−6) eintragen.\nJonas zeichnet aber den Punkt Q.\nGib die richtigen Koordinaten von Q an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8145,7 +8175,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "In welchem Quadranten liegt der Punkt P(−9|1)?",
+   "text": "Kreuze an, in welchem Quadranten der Punkt P(−9|1) liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8267,7 +8297,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Punkt P(0|−7)?",
+   "text": "Kreuze an, wo der Punkt P(0|−7) liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8786,7 +8816,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Punkt P(3|8) wird an der y-Achse gespiegelt. Welche Koordinaten hat der Spiegelpunkt?",
+   "text": "Der Punkt P(3|8) wird an der y-Achse gespiegelt. Gib die Koordinaten des Spiegelpunkts an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8832,7 +8862,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Punkt P(2|10) wird an der y-Achse gespiegelt. In welchem Quadranten liegt der Spiegelpunkt?",
+   "text": "Der Punkt P(2|10) wird an der y-Achse gespiegelt. Kreuze an, in welchem Quadranten der Spiegelpunkt liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8882,7 +8912,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −3 ▢ −2",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −3 ▢ −2",
    "mehrfach": false,
    "optionen": [
     {
@@ -8933,7 +8963,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −8 ▢ 3",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −8 ▢ 3",
    "mehrfach": false,
    "optionen": [
     {
@@ -8985,7 +9015,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Zahl ist am kleinsten?",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze an, welche Zahl am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9036,7 +9066,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die Thermometer zeigen die Temperatur in zwei Orten.\nWo ist es kälter?",
+   "text": "Die Thermometer zeigen die Temperatur in zwei Orten.\nKreuze an, wo es kälter ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9087,7 +9117,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelche Aussage stimmt?",
+   "text": "Schau auf die Zahlengerade.\nKreuze die richtige Aussage an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9135,7 +9165,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelches Zeichen passt? −2 ▢ 0",
+   "text": "Schau auf die Zahlengerade.\nKreuze das passende Zeichen an. −2 ▢ 0",
    "mehrfach": false,
    "optionen": [
     {
@@ -9185,7 +9215,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −40 ▢ −16",
+   "text": "Kreuze das passende Zeichen an. −40 ▢ −16",
    "mehrfach": false,
    "optionen": [
     {
@@ -9225,7 +9255,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −0,7 ▢ −1,6",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −0,7 ▢ −1,6",
    "mehrfach": false,
    "optionen": [
     {
@@ -9278,7 +9308,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Zahl ist am größten?",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze an, welche Zahl am größten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9330,7 +9360,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −7⁄8 ▢ −3⁄8",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −7⁄8 ▢ −3⁄8",
    "mehrfach": false,
    "optionen": [
     {
@@ -9382,7 +9412,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Aussage stimmt?",
+   "text": "Kreuze die richtige Aussage an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9420,7 +9450,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Zahl passt in das Kästchen?\n−7 < ▢ < −5",
+   "text": "Kreuze an, welche Zahl in das Kästchen passt.\n−7 < ▢ < −5",
    "mehrfach": false,
    "optionen": [
     {
@@ -9459,7 +9489,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −4,3 ▢ −4,47",
+   "text": "Kreuze das passende Zeichen an. −4,3 ▢ −4,47",
    "mehrfach": false,
    "optionen": [
     {
@@ -9498,7 +9528,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −3⁄5 ▢ −0,63",
+   "text": "Kreuze das passende Zeichen an. −3⁄5 ▢ −0,63",
    "mehrfach": false,
    "optionen": [
     {
@@ -9537,7 +9567,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Aussagen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Aussagen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9578,7 +9608,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −3⁄5 ▢ −1⁄5",
+   "text": "Kreuze das passende Zeichen an. −3⁄5 ▢ −1⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -9617,7 +9647,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Zahlen passen in das Kästchen? −2 < ▢ < −1,7\nKreuze alle an.",
+   "text": "Kreuze alle Zahlen an, die in das Kästchen passen. −2 < ▢ < −1,7\nKreuze alle an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9659,7 +9689,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Aussagen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Aussagen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9700,7 +9730,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −2⁄3 ▢ −3⁄5",
+   "text": "Kreuze das passende Zeichen an. −2⁄3 ▢ −3⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -9738,7 +9768,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Zahlen passen in das Kästchen? −3⁄4 < ▢ < −1⁄2\nKreuze alle an.",
+   "text": "Kreuze alle Zahlen an, die in das Kästchen passen. −3⁄4 < ▢ < −1⁄2\nKreuze alle an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9784,7 +9814,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? −3 5⁄6 ▢ −3,83",
+   "text": "Kreuze das passende Zeichen an. −3 5⁄6 ▢ −3,83",
    "mehrfach": false,
    "optionen": [
     {
@@ -9822,7 +9852,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Ziffern können im Kästchen stehen? −4,▢5 > −4,35\nKreuze alle an.",
+   "text": "Kreuze an, welche Ziffern im Kästchen stehen können. −4,▢5 > −4,35\nKreuze alle an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9869,7 +9899,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Aussagen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Aussagen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9909,7 +9939,7 @@
     "argumentieren"
    ],
    "format": "zahl",
-   "text": "Wie viele ganze Zahlen liegen zwischen −5,7 und 4,2?",
+   "text": "Berechne, wie viele ganze Zahlen zwischen −5,7 und 4,2 liegen.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -9989,7 +10019,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Punkte liegen bei −4 und 6.\nWie viele Schritte liegen zwischen den beiden Zahlen?",
+   "text": "Die Punkte liegen bei −4 und 6.\nGib an, wie viele Schritte zwischen den beiden Zahlen liegen.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -10077,7 +10107,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Punkte liegen bei −9 und −1.\nWie viele Schritte liegen zwischen den beiden Zahlen?",
+   "text": "Die Punkte liegen bei −9 und −1.\nGib an, wie viele Schritte zwischen den beiden Zahlen liegen.",
    "loesung": 8,
    "typischeFehler": [
     {
@@ -10118,7 +10148,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Thermometer zeigen zwei Temperaturen.\nWie viel Grad liegen dazwischen?",
+   "text": "Die Thermometer zeigen zwei Temperaturen.\nBerechne, wie viel Grad dazwischen liegen.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -10302,7 +10332,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Punkte liegen bei −5 und 3.\nWelche Zahl liegt genau in der Mitte?",
+   "text": "Die Punkte liegen bei −5 und 3.\nGib an, welche Zahl genau in der Mitte liegt.",
    "loesung": -1,
    "typischeFehler": [
     {
@@ -10347,7 +10377,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie groß ist der Abstand zwischen −54 und 39?",
+   "text": "Gib an, wie groß der Abstand zwischen −54 und 39 ist.",
    "loesung": 93,
    "typischeFehler": [
     {
@@ -10377,7 +10407,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Punkte liegen bei −1,7 und 0,3.\nWie groß ist der Abstand zwischen den beiden Zahlen?",
+   "text": "Die Punkte liegen bei −1,7 und 0,3.\nGib an, wie groß der Abstand zwischen den beiden Zahlen ist.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -10415,7 +10445,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Punkt −3 liegt genau in der Mitte zwischen zwei Zahlen.\nDie eine Zahl ist −7.\nWie heißt die andere Zahl?",
+   "text": "Der Punkt −3 liegt genau in der Mitte zwischen zwei Zahlen.\nDie eine Zahl ist −7.\nGib an, wie die andere Zahl heißt.",
    "loesung": 1,
    "typischeFehler": [
     {
@@ -10528,7 +10558,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl liegt genau in der Mitte zwischen −2 und 0?",
+   "text": "Gib an, welche Zahl genau in der Mitte zwischen −2 und 0 liegt.",
    "loesung": -1,
    "typischeFehler": [
     {
@@ -10557,7 +10587,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie groß ist der Abstand zwischen −2,97 und 1,2?",
+   "text": "Gib an, wie groß der Abstand zwischen −2,97 und 1,2 ist.",
    "loesung": "4,17",
    "typischeFehler": [
     {
@@ -10586,7 +10616,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Wie groß ist der Abstand zwischen −3⁄5 und 3⁄5? Kürze vollständig.",
+   "text": "Gib an, wie groß der Abstand zwischen −3⁄5 und 3⁄5 ist. Kürze vollständig.",
    "loesung": "1 1⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -10613,7 +10643,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zwei Zahlen haben den Abstand 5. Genau in ihrer Mitte liegt −1,7. Wie heißt die kleinere der beiden Zahlen?",
+   "text": "Zwei Zahlen haben den Abstand 5. Genau in ihrer Mitte liegt −1,7. Gib an, wie die kleinere der beiden Zahlen heißt.",
    "loesung": "−4,2",
    "typischeFehler": [
     {
@@ -10677,7 +10707,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl liegt genau in der Mitte zwischen −3⁄8 und 3⁄4? Kürze vollständig.",
+   "text": "Gib an, welche Zahl genau in der Mitte zwischen −3⁄8 und 3⁄4 liegt. Kürze vollständig.",
    "loesung": "3⁄16",
    "typischeFehler": [
     {
@@ -10710,7 +10740,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie groß ist der Abstand zwischen −1⁄2 und 1⁄2? Kürze vollständig.",
+   "text": "Gib an, wie groß der Abstand zwischen −1⁄2 und 1⁄2 ist. Kürze vollständig.",
    "loesung": 1,
    "typischeFehler": [
     {
@@ -10738,7 +10768,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Zahl −2,7 liegt genau in der Mitte zwischen −4,5 und einer zweiten Zahl. Wie heißt die zweite Zahl?",
+   "text": "Die Zahl −2,7 liegt genau in der Mitte zwischen −4,5 und einer zweiten Zahl. Gib an, wie die zweite Zahl heißt.",
    "loesung": "−0,9",
    "typischeFehler": [
     {
@@ -10770,7 +10800,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Das Ufer des Toten Meeres liegt bei −377 m, ein Berggipfel bei 4775 m. Wie groß ist der Höhenunterschied?",
+   "text": "Das Ufer des Toten Meeres liegt bei −377 m, ein Berggipfel bei 4775 m. Gib an, wie groß der Höhenunterschied ist.",
    "loesung": 5152,
    "typischeFehler": [
     {
@@ -10799,7 +10829,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Zwei Zahlen haben von −0,9 den Abstand 1,53. Die kleinere Zahl ist {{a}}, die größere Zahl ist {{b}}.",
+   "text": "Ergänze die fehlenden Zahlen.\nZwei Zahlen haben von −0,9 den Abstand 1,53. Die kleinere Zahl ist {{a}}, die größere Zahl ist {{b}}.",
    "luecken": {
     "a": {
      "loesung": "−2,43",
@@ -10845,7 +10875,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Weg startet bei −3.\nEr geht 5 Schritte nach rechts.\nBei welcher Zahl ist das Ziel?",
+   "text": "Der Weg startet bei −3.\nEr geht 5 Schritte nach rechts.\nGib an, bei welcher Zahl das Ziel ist.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -10933,7 +10963,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Weg startet bei −1.\nEr geht erst 4 Schritte nach rechts.\nDann geht er 2 Schritte nach links.\nBei welcher Zahl ist das Ziel?",
+   "text": "Der Weg startet bei −1.\nEr geht erst 4 Schritte nach rechts.\nDann geht er 2 Schritte nach links.\nGib an, bei welcher Zahl das Ziel ist.",
    "loesung": 1,
    "typischeFehler": [
     {
@@ -10987,7 +11017,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Aufzug startet im Stockwerk 3.\nEr fährt 6 Stockwerke nach unten.\nIn welchem Stockwerk hält er?",
+   "text": "Ein Aufzug startet im Stockwerk 3.\nEr fährt 6 Stockwerke nach unten.\nGib an, in welchem Stockwerk er hält.",
    "loesung": -3,
    "typischeFehler": [
     {
@@ -11025,7 +11055,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Weg startet bei −6 und endet bei 8.\nPlus heißt nach rechts, Minus heißt nach links.\nWelcher Schritt passt?",
+   "text": "Der Weg startet bei −6 und endet bei 8.\nPlus heißt nach rechts, Minus heißt nach links.\nKreuze den passenden Schritt an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11080,7 +11110,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Weg startet bei −4.\nEr geht 2 Schritte nach links.\nBei welcher Zahl ist das Ziel?",
+   "text": "Der Weg startet bei −4.\nEr geht 2 Schritte nach links.\nGib an, bei welcher Zahl das Ziel ist.",
    "loesung": -6,
    "typischeFehler": [
     {
@@ -11125,7 +11155,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Weg startet bei −40.\nEr geht 60 Schritte nach rechts.\nBei welcher Zahl ist das Ziel?",
+   "text": "Der Weg startet bei −40.\nEr geht 60 Schritte nach rechts.\nGib an, bei welcher Zahl das Ziel ist.",
    "loesung": 20,
    "typischeFehler": [
     {
@@ -11167,7 +11197,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei −23.\nEr geht 36 Schritte nach rechts und 51 Schritte nach links.\nDann geht er noch 8 Schritte nach rechts.\nBei welcher Zahl ist das Ziel?",
+   "text": "Ein Weg startet bei −23.\nEr geht 36 Schritte nach rechts und 51 Schritte nach links.\nDann geht er noch 8 Schritte nach rechts.\nGib an, bei welcher Zahl das Ziel ist.",
    "loesung": -30,
    "typischeFehler": [
     {
@@ -11241,7 +11271,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Taucher ist 19 m unter der Wasseroberfläche.\nEr taucht 13 m tiefer.\nDann steigt er 18 m nach oben.\nAuf welcher Höhe ist er jetzt?",
+   "text": "Ein Taucher ist 19 m unter der Wasseroberfläche.\nEr taucht 13 m tiefer.\nDann steigt er 18 m nach oben.\nGib an, auf welcher Höhe er jetzt ist.",
    "loesung": -14,
    "typischeFehler": [
     {
@@ -11277,7 +11307,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Lena startet bei −20 und geht 25 Schritte nach links.\nLena sagt: „Mein Ziel ist −45.“\nStimmt das?",
+   "text": "Lena startet bei −20 und geht 25 Schritte nach links.\nLena sagt: „Mein Ziel ist −45.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11325,7 +11355,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Der Weg startet bei −1,4.\nErst geht er 1,2 nach rechts.\nDann ist er bei {{a}}.\nDanach geht er 0,9 nach links.\nJetzt ist er bei {{b}}.",
+   "text": "Der Weg startet bei −1,4.\nErst geht er 1,2 nach rechts.\nErgänze die fehlenden Zahlen.\nDann ist er bei {{a}}.\nDanach geht er 0,9 nach links.\nJetzt ist er bei {{b}}.",
    "luecken": {
     "a": {
      "loesung": "−0,2",
@@ -11382,7 +11412,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei −1,91. Er geht 3,2 nach rechts. Bei welcher Zahl ist das Ziel?",
+   "text": "Ein Weg startet bei −1,91. Er geht 3,2 nach rechts. Gib an, bei welcher Zahl das Ziel ist.",
    "loesung": "1,29",
    "typischeFehler": [
     {
@@ -11415,7 +11445,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg geht 6,4 nach links und endet bei −1,7. Bei welcher Zahl war der Start?",
+   "text": "Ein Weg geht 6,4 nach links und endet bei −1,7. Gib an, bei welcher Zahl der Start war.",
    "loesung": "4,7",
    "typischeFehler": [
     {
@@ -11444,7 +11474,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg geht erst 37 nach rechts und dann 64 nach links. Er endet bei −43. Bei welcher Zahl war der Start?",
+   "text": "Ein Weg geht erst 37 nach rechts und dann 64 nach links. Er endet bei −43. Gib an, bei welcher Zahl der Start war.",
    "loesung": -16,
    "typischeFehler": [
     {
@@ -11477,7 +11507,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Weg startet bei −2⁄11. Er geht 6⁄11 nach rechts. Bei welcher Zahl ist das Ziel? Kürze vollständig.",
+   "text": "Ein Weg startet bei −2⁄11. Er geht 6⁄11 nach rechts. Gib an, bei welcher Zahl das Ziel ist. Kürze vollständig.",
    "loesung": "4⁄11",
    "typischeFehler": [
     {
@@ -11511,7 +11541,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei 3,2. Er geht dreimal 1,3 nach links. Bei welcher Zahl ist das Ziel?",
+   "text": "Ein Weg startet bei 3,2. Er geht dreimal 1,3 nach links. Gib an, bei welcher Zahl das Ziel ist.",
    "loesung": "−0,7",
    "typischeFehler": [
     {
@@ -11544,7 +11574,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei −2,5 und endet bei −0,24. Er besteht aus zwei gleich langen Schritten nach rechts. Wie lang ist ein Schritt?",
+   "text": "Ein Weg startet bei −2,5 und endet bei −0,24. Er besteht aus zwei gleich langen Schritten nach rechts. Berechne, wie lang ein Schritt ist.",
    "loesung": "1,13",
    "typischeFehler": [
     {
@@ -11573,7 +11603,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Weg startet bei −2⁄3. Er geht 1⁄4 nach rechts. Bei welcher Zahl ist das Ziel? Kürze vollständig.",
+   "text": "Ein Weg startet bei −2⁄3. Er geht 1⁄4 nach rechts. Gib an, bei welcher Zahl das Ziel ist. Kürze vollständig.",
    "loesung": "−5⁄12",
    "typischeFehler": [
     {
@@ -11606,7 +11636,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei 3,2 und endet bei −1,43. Welcher Schritt führt vom Start zum Ziel? Schreibe einen Schritt nach links mit Minus.",
+   "text": "Ein Weg startet bei 3,2 und endet bei −1,43. Gib an, welcher Schritt vom Start zum Ziel führt. Schreibe einen Schritt nach links mit Minus.",
    "loesung": "−4,63",
    "typischeFehler": [
     {
@@ -11638,7 +11668,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei −2593. Er geht 2641 nach links und dann 7802 nach rechts. Bei welcher Zahl ist das Ziel?",
+   "text": "Ein Weg startet bei −2593. Er geht 2641 nach links und dann 7802 nach rechts. Gib an, bei welcher Zahl das Ziel ist.",
    "loesung": 2568,
    "typischeFehler": [
     {
@@ -11674,7 +11704,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg geht 3,3 nach rechts. Sein Ziel ist die Gegenzahl des Starts. Bei welcher Zahl ist der Start?",
+   "text": "Ein Weg geht 3,3 nach rechts. Sein Ziel ist die Gegenzahl des Starts. Gib an, bei welcher Zahl der Start ist.",
    "loesung": "−1,65",
    "typischeFehler": [
     {
@@ -11707,7 +11737,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ben startet bei −3,5 und geht 2,31 nach links. Ben sagt: „Mein Ziel ist −1,19.“ Stimmt das?",
+   "text": "Ben startet bei −3,5 und geht 2,31 nach links. Ben sagt: „Mein Ziel ist −1,19.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11745,7 +11775,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Weg startet bei −110. Er geht 460 nach rechts, dann einen unbekannten Schritt und zuletzt 110 nach links. Das Ziel ist −300. Wie heißt der unbekannte Schritt? Schreibe einen Schritt nach links mit Minus.",
+   "text": "Ein Weg startet bei −110. Er geht 460 nach rechts, dann einen unbekannten Schritt und zuletzt 110 nach links. Das Ziel ist −300. Gib an, wie der unbekannte Schritt heißt. Schreibe einen Schritt nach links mit Minus.",
    "loesung": -540,
    "typischeFehler": [
     {
@@ -11920,7 +11950,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Morgens sind es −6 °C.\nBis mittags wird es 12 Grad wärmer.\nWie warm ist es mittags?",
+   "text": "Morgens sind es −6 °C.\nBis mittags wird es 12 Grad wärmer.\nBerechne, wie warm es mittags ist.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -11968,7 +11998,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelche Rechnung passt zum Bild?",
+   "text": "Schau auf die Zahlengerade.\nKreuze an, welche Rechnung zum Bild passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -12252,7 +12282,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Lena hat 48 € Schulden auf dem Konto.\nLena zahlt 38 € ein.\nWie hoch ist der Kontostand jetzt?",
+   "text": "Lena hat 48 € Schulden auf dem Konto.\nLena zahlt 38 € ein.\nBerechne, wie hoch der Kontostand jetzt ist.",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -12287,7 +12317,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n−35 + {{a}} = 30",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n−35 + {{a}} = 30",
    "luecken": {
     "a": {
      "loesung": 65,
@@ -12338,7 +12368,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Summe von zwei Zahlen ist −24.\nDie eine Zahl ist 23.\nWie heißt die andere Zahl?",
+   "text": "Die Summe von zwei Zahlen ist −24.\nDie eine Zahl ist 23.\nGib an, wie die andere Zahl heißt.",
    "loesung": -47,
    "typischeFehler": [
     {
@@ -12401,7 +12431,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ + (−48) = −17",
+   "text": "Ergänze die fehlende Zahl. ▢ + (−48) = −17",
    "loesung": 31,
    "typischeFehler": [
     {
@@ -12430,7 +12460,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -12618,7 +12648,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl musst du zu −125 addieren, damit die Gegenzahl von −125 herauskommt?",
+   "text": "Gib an, welche Zahl du zu −125 addieren musst, damit die Gegenzahl von −125 herauskommt.",
    "loesung": 250,
    "typischeFehler": [
     {
@@ -12683,7 +12713,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Lena rechnet: (−296) + (+215) = −81. Stimmt das?",
+   "text": "Lena rechnet: (−296) + (+215) = −81. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -12721,7 +12751,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? (−348) + ▢ + (+147) = −153",
+   "text": "Ergänze die fehlende Zahl. (−348) + ▢ + (+147) = −153",
    "loesung": 48,
    "typischeFehler": [
     {
@@ -12753,7 +12783,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Summe von 3 aufeinanderfolgenden ganzen Zahlen ist −60. Wie heißt die kleinste der 3 Zahlen?",
+   "text": "Die Summe von 3 aufeinanderfolgenden ganzen Zahlen ist −60. Gib an, wie die kleinste der 3 Zahlen heißt.",
    "loesung": -21,
    "typischeFehler": [
     {
@@ -12898,7 +12928,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussage stimmt immer?",
+   "text": "Kreuze an, welche Aussage immer stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -12999,7 +13029,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Emre hat 6 € Schulden auf dem Konto.\nEs kommen 12 € dazu.\nWie hoch ist der Kontostand jetzt?",
+   "text": "Emre hat 6 € Schulden auf dem Konto.\nEs kommen 12 € dazu.\nBerechne, wie hoch der Kontostand jetzt ist.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -13042,7 +13072,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Aufzug steht im Stockwerk −2.\nEr fährt 5 Stockwerke nach oben.\nIn welchem Stockwerk hält er?",
+   "text": "Ein Aufzug steht im Stockwerk −2.\nEr fährt 5 Stockwerke nach oben.\nGib an, in welchem Stockwerk er hält.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -13084,7 +13114,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Morgens sind es −5 °C.\nBis mittags wird es 10 Grad wärmer.\nBis abends wird es 2 Grad kälter.\nWie warm ist es abends?",
+   "text": "Morgens sind es −5 °C.\nBis mittags wird es 10 Grad wärmer.\nBis abends wird es 2 Grad kälter.\nBerechne, wie warm es abends ist.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -13132,7 +13162,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Zahlengerade hilft dir.\nWelche Rechnung stimmt?",
+   "text": "Die Zahlengerade hilft dir.\nKreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13177,7 +13207,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n−5 + {{a}} = 1",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n−5 + {{a}} = 1",
    "luecken": {
     "a": {
      "loesung": 6,
@@ -13369,7 +13399,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In Oslo sind es morgens −1,7 °C.\nBis mittags steigt die Temperatur um 8,4 Grad.\nWie warm ist es mittags?",
+   "text": "In Oslo sind es morgens −1,7 °C.\nBis mittags steigt die Temperatur um 8,4 Grad.\nBerechne, wie warm es mittags ist.",
    "loesung": "6,7",
    "typischeFehler": [
     {
@@ -13404,7 +13434,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n−1,4 + {{a}} = 0,2",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n−1,4 + {{a}} = 0,2",
    "luecken": {
     "a": {
      "loesung": "1,6",
@@ -13456,7 +13486,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Summe von zwei Zahlen ist −2,2.\nDie eine Zahl ist 3,3.\nWie heißt die andere Zahl?",
+   "text": "Die Summe von zwei Zahlen ist −2,2.\nDie eine Zahl ist 3,3.\nGib an, wie die andere Zahl heißt.",
    "loesung": "−5,5",
    "typischeFehler": [
     {
@@ -13585,29 +13615,30 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Berechne: (−0,93) + (+1,7) + (−1,76)",
-   "loesung": "−0,99",
+   "text": "Auf dem Konto von Emil sind −18,60 €.\nEmil hebt 25,90 € ab.\nDanach kommen 60 € Taschengeld auf das Konto.\nBerechne den neuen Kontostand.",
+   "loesung": "15,50",
    "typischeFehler": [
     {
-     "wert": "0,99",
+     "wert": "67,30",
+     "fehlvorstellung": "konto-abheben-addiert"
+    },
+    {
+     "wert": "−15,50",
      "fehlvorstellung": "vorzeichen-vergessen"
     },
     {
-     "wert": "4,39",
-     "fehlvorstellung": "betraege-addiert"
-    },
-    {
-     "wert": "0,77",
+     "wert": "−44,50",
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Fasse zuerst die beiden negativen Zahlen zusammen.",
-    "loesungsschritt": "Addiere die Beträge der negativen Zahlen. Verrechne dann mit der positiven Zahl."
+    "tipp": "Abheben heißt Minus. Geld, das auf das Konto kommt, heißt Plus.",
+    "loesungsschritt": "Rechne −18,60 − 25,90 + 60."
    },
    "nachweis": [
-    "(−0,93) + (+1,7) + (−1,76) = −0,99"
-   ]
+    "−18,60 − 25,90 + 60 = 15,50"
+   ],
+   "einheit": "€"
   },
   {
    "id": "7.1.3-A2-M-05",
@@ -13618,7 +13649,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ + (−2,73) = −2",
+   "text": "Ergänze die fehlende Zahl. ▢ + (−2,73) = −2",
    "loesung": "0,73",
    "typischeFehler": [
     {
@@ -13647,7 +13678,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -13757,7 +13788,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ali rechnet: (−7⁄10) + (+1⁄5) = −2⁄5. Stimmt das?",
+   "text": "Ali rechnet: (−7⁄10) + (+1⁄5) = −2⁄5. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13795,7 +13826,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl fehlt? ▢ + (−1 1⁄2) = 2⁄3\nKürze vollständig und schreibe als gemischte Zahl.",
+   "text": "Ergänze die fehlende Zahl. ▢ + (−1 1⁄2) = 2⁄3\nKürze vollständig und schreibe als gemischte Zahl.",
    "loesung": "2 1⁄6",
    "gemischt": true,
    "typischeFehler": [
@@ -13853,7 +13884,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Konto hat den Stand −115,63 €. Es kommen 67,38 € dazu, dann gehen 46,97 € ab. Wie viel Euro müssen danach eingezahlt werden, damit der Kontostand genau 0 € ist?",
+   "text": "Ein Konto hat den Stand −115,63 €. Es kommen 67,38 € dazu, dann gehen 46,97 € ab. Berechne, wie viel Euro danach eingezahlt werden müssen, damit der Kontostand genau 0 € ist.",
    "loesung": "95,22",
    "typischeFehler": [
     {
@@ -13866,7 +13897,7 @@
     },
     {
      "wert": "1,28",
-     "fehlvorstellung": "richtung-vertauscht"
+     "fehlvorstellung": "konto-abheben-addiert"
     }
    ],
    "hilfen": {
@@ -14030,7 +14061,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Abends sind es 1 °C.\nIn der Nacht wird es 9 Grad kälter.\nWie kalt ist es in der Nacht?",
+   "text": "Abends sind es 1 °C.\nIn der Nacht wird es 9 Grad kälter.\nBerechne, wie kalt es in der Nacht ist.",
    "loesung": -8,
    "typischeFehler": [
     {
@@ -14078,7 +14109,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelche Rechnung passt zum Bild?",
+   "text": "Schau auf die Zahlengerade.\nKreuze an, welche Rechnung zum Bild passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14315,7 +14346,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der SV Grün hat 32 Tore geschossen.\nDie Gegner haben 50 Tore geschossen.\nWie groß ist die Tordifferenz?",
+   "text": "Der SV Grün hat 32 Tore geschossen.\nDie Gegner haben 50 Tore geschossen.\nGib an, wie groß die Tordifferenz ist.",
    "loesung": -18,
    "typischeFehler": [
     {
@@ -14345,7 +14376,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Thermometer zeigen die Temperatur mittags und nachts.\nWie groß ist der Temperaturunterschied?",
+   "text": "Die Thermometer zeigen die Temperatur mittags und nachts.\nGib an, wie groß der Temperaturunterschied ist.",
    "loesung": 45,
    "typischeFehler": [
     {
@@ -14393,7 +14424,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Von einer Zahl werden 40 subtrahiert.\nDas Ergebnis ist −18.\nWie heißt die Zahl?",
+   "text": "Von einer Zahl werden 40 subtrahiert.\nDas Ergebnis ist −18.\nGib an, wie die Zahl heißt.",
    "loesung": 22,
    "typischeFehler": [
     {
@@ -14460,7 +14491,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ − (−32) = 8",
+   "text": "Ergänze die fehlende Zahl. ▢ − (−32) = 8",
    "loesung": -24,
    "typischeFehler": [
     {
@@ -14489,7 +14520,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -14592,7 +14623,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Differenz von zwei Zahlen ist −42. Der Subtrahend ist −50. Wie heißt der Minuend?",
+   "text": "Die Differenz von zwei Zahlen ist −42. Der Subtrahend ist −50. Gib an, wie der Minuend heißt.",
    "loesung": -92,
    "typischeFehler": [
     {
@@ -14657,7 +14688,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Lena rechnet: (−474) − (−78) = −552. Stimmt das?",
+   "text": "Lena rechnet: (−474) − (−78) = −552. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14695,7 +14726,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? (−267) − ▢ − (+147) = −142",
+   "text": "Ergänze die fehlende Zahl. (−267) − ▢ − (+147) = −142",
    "loesung": -272,
    "typischeFehler": [
     {
@@ -14727,7 +14758,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussage stimmt immer?",
+   "text": "Kreuze an, welche Aussage immer stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14779,7 +14810,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Eine Berghütte liegt 1340 m über dem Meeresspiegel. Ein Tal liegt 474 m unter dem Meeresspiegel. Der Boden eines Sees im Tal liegt noch 79 m tiefer. Wie groß ist der Höhenunterschied zwischen Hütte und Seeboden?",
+   "text": "Eine Berghütte liegt 1340 m über dem Meeresspiegel. Ein Tal liegt 474 m unter dem Meeresspiegel. Der Boden eines Sees im Tal liegt noch 79 m tiefer. Gib an, wie groß der Höhenunterschied zwischen Hütte und Seeboden ist.",
    "loesung": 1893,
    "typischeFehler": [
     {
@@ -14813,7 +14844,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Von einer Zahl wird erst −161 subtrahiert und dann 437. Das Ergebnis ist −38. Wie heißt die Zahl?",
+   "text": "Von einer Zahl wird erst −161 subtrahiert und dann 437. Das Ergebnis ist −38. Gib an, wie die Zahl heißt.",
    "loesung": 238,
    "typischeFehler": [
     {
@@ -14899,7 +14930,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf dem Konto sind 4 €.\nEs gehen 9 € ab.\nWie hoch ist der Kontostand jetzt?",
+   "text": "Auf dem Konto sind 4 €.\nEs gehen 9 € ab.\nBerechne, wie hoch der Kontostand jetzt ist.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -14942,7 +14973,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Taucher ist bei −2 m.\nEr taucht 2 m tiefer.\nBei welcher Höhe ist er jetzt?",
+   "text": "Ein Taucher ist bei −2 m.\nEr taucht 2 m tiefer.\nGib an, bei welcher Höhe er jetzt ist.",
    "loesung": -4,
    "typischeFehler": [
     {
@@ -14981,7 +15012,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Mittags sind es 5 °C.\nBis abends wird es 7 Grad kälter.\nIn der Nacht wird es noch 2 Grad kälter.\nWie kalt ist es in der Nacht?",
+   "text": "Mittags sind es 5 °C.\nBis abends wird es 7 Grad kälter.\nIn der Nacht wird es noch 2 Grad kälter.\nBerechne, wie kalt es in der Nacht ist.",
    "loesung": -4,
    "typischeFehler": [
     {
@@ -15029,7 +15060,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Zahlengerade hilft dir.\nWelche Rechnung stimmt?",
+   "text": "Die Zahlengerade hilft dir.\nKreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15074,7 +15105,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n1 − {{a}} = −1",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n1 − {{a}} = −1",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -15257,7 +15288,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Abends sind es 3,8 °C.\nIn der Nacht fällt die Temperatur um 7,2 Grad.\nWie kalt ist es in der Nacht?",
+   "text": "Abends sind es 3,8 °C.\nIn der Nacht fällt die Temperatur um 7,2 Grad.\nBerechne, wie kalt es in der Nacht ist.",
    "loesung": "−3,4",
    "typischeFehler": [
     {
@@ -15292,7 +15323,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n0,9 − {{a}} = −1,6",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n0,9 − {{a}} = −1,6",
    "luecken": {
     "a": {
      "loesung": "2,5",
@@ -15340,7 +15371,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Von einer Zahl werden 2,6 subtrahiert.\nDas Ergebnis ist −3,3.\nWie heißt die Zahl?",
+   "text": "Von einer Zahl werden 2,6 subtrahiert.\nDas Ergebnis ist −3,3.\nGib an, wie die Zahl heißt.",
    "loesung": "−0,7",
    "typischeFehler": [
     {
@@ -15467,29 +15498,30 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Berechne: (−0,23) − (+3,4) − (−1,83)",
-   "loesung": "−1,8",
+   "text": "Auf einem Konto sind −42,30 €.\nEs werden 75 € eingezahlt.\nDanach werden 50,80 € abgehoben.\nBerechne den neuen Kontostand.",
+   "loesung": "−18,10",
    "typischeFehler": [
     {
-     "wert": "−5,46",
-     "fehlvorstellung": "minus-minus-uebersehen"
+     "wert": "83,50",
+     "fehlvorstellung": "konto-abheben-addiert"
     },
     {
-     "wert": "1,8",
+     "wert": "18,10",
      "fehlvorstellung": "vorzeichen-vergessen"
     },
     {
-     "wert": "−3,63",
-     "fehlvorstellung": "sach-schritt-vergessen"
+     "wert": "−168,10",
+     "fehlvorstellung": "richtung-vertauscht"
     }
    ],
    "hilfen": {
-    "tipp": "Schreibe die Aufgabe ohne Klammern.",
-    "loesungsschritt": "Aus − (+…) wird Minus, aus − (−…) wird Plus. Rechne dann von links nach rechts."
+    "tipp": "Einzahlen heißt Plus. Abheben heißt Minus.",
+    "loesungsschritt": "Rechne −42,30 + 75 − 50,80."
    },
    "nachweis": [
-    "(−0,23) − (+3,4) − (−1,83) = −1,8"
-   ]
+    "−42,30 + 75 − 50,80 = −18,10"
+   ],
+   "einheit": "€"
   },
   {
    "id": "7.1.4-S2-M-05",
@@ -15500,7 +15532,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ − (−2,63) = 2,4",
+   "text": "Ergänze die fehlende Zahl. ▢ − (−2,63) = 2,4",
    "loesung": "−0,23",
    "typischeFehler": [
     {
@@ -15529,7 +15561,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -15637,7 +15669,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben rechnet: (−5⁄8) − (−1⁄4) = −3⁄8. Stimmt das?",
+   "text": "Ben rechnet: (−5⁄8) − (−1⁄4) = −3⁄8. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15675,7 +15707,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl fehlt? ▢ − (−1 1⁄4) = 1⁄3\nKürze vollständig.",
+   "text": "Ergänze die fehlende Zahl. ▢ − (−1 1⁄4) = 1⁄3\nKürze vollständig.",
    "loesung": "−11⁄12",
    "typischeFehler": [
     {
@@ -15704,24 +15736,29 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Berechne: (−15,73) − (+5,8) − (−4,519) − (+1,93)",
-   "loesung": "−18,941",
+   "text": "Ein Konto steht bei −128,40 €. Ole hebt zweimal je 35,80 € ab und zahlt dann 150,50 € ein. Berechne den neuen Kontostand.",
+   "loesung": "−49,50",
    "typischeFehler": [
     {
-     "wert": "18,941",
-     "fehlvorstellung": "vorzeichen-vergessen"
+     "wert": "93,70",
+     "fehlvorstellung": "konto-abheben-addiert"
     },
     {
-     "wert": "−27,979",
-     "fehlvorstellung": "minus-minus-uebersehen"
+     "wert": "−13,70",
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": "49,50",
+     "fehlvorstellung": "vorzeichen-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Schreibe die Aufgabe ohne Klammern. Schreibe alle Zahlen mit gleich vielen Nachkommastellen."
+    "tipp": "Jede Abhebung ist eine Minusrechnung."
    },
    "nachweis": [
-    "(−15,73) − (+5,8) − (−4,519) − (+1,93) = −18,941"
-   ]
+    "−128,40 − 35,80 − 35,80 + 150,50 = −49,50"
+   ],
+   "einheit": "€"
   },
   {
    "id": "7.1.4-S2-E-06",
@@ -15732,7 +15769,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf einem Konto sind 237,03 €. Es werden 258,36 € und 133,33 € abgebucht. Um wie viel Euro ist das Konto danach überzogen?",
+   "text": "Auf einem Konto sind 237,03 €. Es werden 258,36 € und 133,33 € abgebucht. Berechne, um wie viel Euro das Konto danach überzogen ist.",
    "loesung": "154,66",
    "typischeFehler": [
     {
@@ -15876,7 +15913,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Klammer soll weg.\nWelche Zeile stimmt?",
+   "text": "Die Klammer soll weg.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15984,7 +16021,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Rechenzeichen fehlt?\n1 − (−4) = 1 ▢ 4",
+   "text": "Ergänze das fehlende Rechenzeichen.\n1 − (−4) = 1 ▢ 4",
    "mehrfach": false,
    "optionen": [
     {
@@ -16306,7 +16343,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Minusklammer soll weg.\nWelche Zeile stimmt?",
+   "text": "Die Minusklammer soll weg.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16344,7 +16381,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben löst die Klammer auf:\n13 − (8 − 27) = 13 − 8 − 27\nStimmt das?",
+   "text": "Ben löst die Klammer auf:\n13 − (8 − 27) = 13 − 8 − 27\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16483,7 +16520,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Klammern sollen weg. Welche Zeile stimmt?",
+   "text": "Die Klammern sollen weg. Kreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16555,7 +16592,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ole rechnet: 76 − (20 + (−36)) = 20. Stimmt das?",
+   "text": "Ole rechnet: 76 − (20 + (−36)) = 20. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16679,7 +16716,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo muss die Klammer stehen, damit die Rechnung stimmt?",
+   "text": "Kreuze an, wo die Klammer stehen muss, damit die Rechnung stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16720,7 +16757,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ − (−116) + (−309) = −81",
+   "text": "Ergänze die fehlende Zahl. ▢ − (−116) + (−309) = −81",
    "loesung": 112,
    "typischeFehler": [
     {
@@ -16752,7 +16789,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Umformungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Umformungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -16796,7 +16833,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Die Zahlen dürfen die Plätze tauschen.\n−7 + 9 = 9 − {{a}} = {{b}}",
+   "text": "Die Zahlen dürfen die Plätze tauschen.\nErgänze die fehlenden Zahlen.\n−7 + 9 = 9 − {{a}} = {{b}}",
    "luecken": {
     "a": {
      "loesung": 7,
@@ -16851,7 +16888,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Eine Zahl und ihre Gegenzahl ergeben zusammen null.\n6 + 2 − 6 = {{a}}",
+   "text": "Eine Zahl und ihre Gegenzahl ergeben zusammen null.\nErgänze die fehlende Zahl.\n6 + 2 − 6 = {{a}}",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -16907,7 +16944,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Eine Zahl und ihre Gegenzahl ergeben zusammen null.\n−6 + 3 + 6 = 3 + {{a}} = {{b}}",
+   "text": "Eine Zahl und ihre Gegenzahl ergeben zusammen null.\nErgänze die fehlenden Zahlen.\n−6 + 3 + 6 = 3 + {{a}} = {{b}}",
    "luecken": {
     "a": {
      "loesung": 0,
@@ -16972,7 +17009,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Zahlen tauschen die Plätze.\nWelche Zeile stimmt?",
+   "text": "Die Zahlen tauschen die Plätze.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -17371,7 +17408,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Zahlen tauschen die Plätze.\nWelche Zeile stimmt?",
+   "text": "Die Zahlen tauschen die Plätze.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -17409,7 +17446,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Auf einem Konto gibt es vier Buchungen:\n39 € dazu, 20 € weg, 51 € dazu, 30 € weg.\nUm wie viel Euro ändert sich der Kontostand?\nOrdne vorteilhaft.",
+   "text": "Auf einem Konto gibt es vier Buchungen:\n39 € dazu, 20 € weg, 51 € dazu, 30 € weg.\nBerechne, um wie viel Euro sich der Kontostand ändert.\nOrdne vorteilhaft.",
    "loesung": 40,
    "typischeFehler": [
     {
@@ -17506,7 +17543,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Umstellungen sind erlaubt? Kreuze alle an.",
+   "text": "Kreuze alle Umstellungen an, die erlaubt sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -17611,31 +17648,37 @@
    "niveau": "M",
    "afb": 3,
    "kompetenz": [
-    "symbolisch"
+    "argumentieren"
    ],
-   "format": "zahl",
-   "text": "Berechne geschickt: 1 − 2 + 3 − 4 + … + 21 − 22\nBilde dazu Paare.",
-   "loesung": -11,
-   "typischeFehler": [
+   "format": "auswahl",
+   "text": "Lea sagt: „Beim Minus darf ich die Zahlen tauschen: 47 − 18 = 18 − 47.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
     {
-     "wert": 11,
+     "text": "Stimmt nicht. 47 − 18 = 29, aber 18 − 47 = −29.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. Beim Rechnen darf man die Zahlen immer tauschen.",
+     "richtig": false,
+     "fehlvorstellung": "gesetz-auf-subtraktion"
+    },
+    {
+     "text": "Stimmt. Beide Seiten ergeben 29.",
+     "richtig": false,
      "fehlvorstellung": "vorzeichen-vergessen"
-    },
-    {
-     "wert": -22,
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "wert": -1,
-     "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Fasse immer zwei Nachbarn zu einem Paar zusammen: 1 − 2, dann 3 − 4 und so weiter.",
-    "loesungsschritt": "Jedes Paar ergibt −1. Zähle, wie viele Paare es sind."
+    "tipp": "Das Vertauschungsgesetz gilt für Plus und Mal. Rechne beide Seiten aus.",
+    "loesungsschritt": "Berechne 47 − 18 und 18 − 47. Vergleiche die beiden Ergebnisse."
    },
    "nachweis": [
-    "22 : 2 · (1 − 2) = −11"
+    {
+     "art": "urteil",
+     "stimmt": false,
+     "behauptung": "47 − 18 = 18 − 47"
+    }
    ]
   },
   {
@@ -17768,32 +17811,32 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Paul stellt um: 59 − 91 + 38 = 91 − 59 + 38. Stimmt das?",
+   "text": "Tom rechnet: (−20) − 8 − 5 = (−20) − (8 − 5) = (−20) − 3 = −23\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
+     "text": "Falsch. Richtig ist: (−20) − 8 − 5 = −7.",
+     "richtig": false,
+     "fehlvorstellung": "minus-minus-uebersehen"
+    },
+    {
      "text": "Stimmt.",
      "richtig": false,
-     "fehlvorstellung": "vorzeichen-vergessen"
+     "fehlvorstellung": "gesetz-auf-subtraktion"
     },
     {
-     "text": "Falsch. Richtig ist: 59 − 91 + 38 = 59 + 38 − 91.",
+     "text": "Falsch. Richtig ist: (−20) − 8 − 5 = −33.",
      "richtig": true
-    },
-    {
-     "text": "Falsch. Richtig ist: 59 − 91 + 38 = 59 − 38 + 91.",
-     "richtig": false,
-     "fehlvorstellung": "vorzeichen-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Beim Tauschen nimmt jede Zahl das Zeichen mit, das vor ihr steht."
+    "tipp": "Das Verbindungsgesetz gilt nicht für Minus. Rechne von links nach rechts."
    },
    "nachweis": [
     {
      "art": "urteil",
      "stimmt": false,
-     "behauptung": "59 − 91 + 38 = 91 − 59 + 38"
+     "behauptung": "(−20) − 8 − 5 = −23"
     }
    ]
   },
@@ -17806,7 +17849,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? −1,9 + ▢ − 8,1 + 3,1 = 0",
+   "text": "Ergänze die fehlende Zahl. −1,9 + ▢ − 8,1 + 3,1 = 0",
    "loesung": "6,9",
    "typischeFehler": [
     {
@@ -18004,7 +18047,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Jetzt sind es 0 °C.\nDie Temperatur sinkt jede Stunde um 5 Grad.\nWie kalt ist es nach 2 Stunden?",
+   "text": "Jetzt sind es 0 °C.\nDie Temperatur sinkt jede Stunde um 5 Grad.\nBerechne, wie kalt es nach 2 Stunden ist.",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -18052,7 +18095,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelche Rechnung passt zum Bild?",
+   "text": "Schau auf die Zahlengerade.\nKreuze an, welche Rechnung zum Bild passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18273,7 +18316,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Jetzt sind es 10 °C.\nDie Temperatur sinkt jede Stunde um 4 Grad.\nWie kalt ist es nach 3 Stunden?",
+   "text": "Jetzt sind es 10 °C.\nDie Temperatur sinkt jede Stunde um 4 Grad.\nBerechne, wie kalt es nach 3 Stunden ist.",
    "loesung": -2,
    "typischeFehler": [
     {
@@ -18321,7 +18364,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnung stimmt?",
+   "text": "Kreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18359,7 +18402,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt 4 gleiche Abbuchungen.\nUm wie viel Euro ändert sich der Kontostand?\nSchreibe das Ergebnis mit Vorzeichen.",
+   "text": "Der Kontoauszug zeigt 4 gleiche Abbuchungen.\nBerechne, um wie viel Euro sich der Kontostand ändert.\nSchreibe das Ergebnis mit Vorzeichen.",
    "loesung": -120,
    "typischeFehler": [
     {
@@ -18419,7 +18462,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ich denke mir eine Zahl.\nIch nehme sie mit −7 mal und addiere 17.\nIch erhalte 52.\nWie heißt meine Zahl?",
+   "text": "Ich denke mir eine Zahl.\nIch nehme sie mit −7 mal und addiere 17.\nIch erhalte 52.\nGib an, wie meine Zahl heißt.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -18503,7 +18546,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -18573,7 +18616,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Entscheide ohne zu rechnen. Welches Zeichen passt? (−8) · (−4) · (−7) · (−6) ▢ 0",
+   "text": "Entscheide ohne zu rechnen. Kreuze das passende Zeichen an. (−8) · (−4) · (−7) · (−6) ▢ 0",
    "mehrfach": false,
    "optionen": [
     {
@@ -18612,7 +18655,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Das Produkt aus drei Zahlen ist −54. Zwei der Faktoren sind −9 und 2. Wie heißt der dritte Faktor?",
+   "text": "Das Produkt aus drei Zahlen ist −54. Zwei der Faktoren sind −9 und 2. Gib an, wie der dritte Faktor heißt.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -18697,7 +18740,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif rechnet: (−14) · (−15) = −210. Stimmt das?",
+   "text": "Elif rechnet: (−14) · (−15) = −210. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18763,7 +18806,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? (−3)⁴ ▢ −3⁴",
+   "text": "Kreuze das passende Zeichen an. (−3)⁴ ▢ −3⁴",
    "mehrfach": false,
    "optionen": [
     {
@@ -18801,7 +18844,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussage stimmt immer?",
+   "text": "Kreuze an, welche Aussage immer stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18898,7 +18941,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Taucher sinkt jede Minute 4 m tiefer.\nEr startet an der Wasseroberfläche bei 0 m.\nBei welcher Höhe ist er nach 5 Minuten?",
+   "text": "Ein Taucher sinkt jede Minute 4 m tiefer.\nEr startet an der Wasseroberfläche bei 0 m.\nGib an, bei welcher Höhe er nach 5 Minuten ist.",
    "loesung": -20,
    "typischeFehler": [
     {
@@ -18968,7 +19011,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Lina hat 0 € auf dem Konto.\nLina leiht sich 3-mal 5 €.\nWie hoch ist der Kontostand jetzt?",
+   "text": "Lina hat 0 € auf dem Konto.\nLina leiht sich 3-mal 5 €.\nBerechne, wie hoch der Kontostand jetzt ist.",
    "loesung": -15,
    "typischeFehler": [
     {
@@ -19093,7 +19136,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Rechnung stimmt?",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -19327,7 +19370,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Jetzt sind es 0 °C.\nDie Temperatur sinkt jede Stunde um 0,5 Grad.\nWie kalt ist es nach 6 Stunden?",
+   "text": "Jetzt sind es 0 °C.\nDie Temperatur sinkt jede Stunde um 0,5 Grad.\nBerechne, wie kalt es nach 6 Stunden ist.",
    "loesung": -3,
    "typischeFehler": [
     {
@@ -19367,7 +19410,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n5 · ({{a}}) = −1,5",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n5 · ({{a}}) = −1,5",
    "luecken": {
     "a": {
      "loesung": "−0,3",
@@ -19435,7 +19478,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ich denke mir eine Zahl.\nIch nehme sie mit −3 mal und addiere 1,8.\nIch erhalte −16,2.\nWie heißt meine Zahl?",
+   "text": "Ich denke mir eine Zahl.\nIch nehme sie mit −3 mal und addiere 1,8.\nIch erhalte −16,2.\nGib an, wie meine Zahl heißt.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -19570,7 +19613,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Entscheide ohne zu rechnen. Welches Zeichen passt? (−2,5) · (−5) · 0,4 · 4 ▢ 0",
+   "text": "Entscheide ohne zu rechnen. Kreuze das passende Zeichen an. (−2,5) · (−5) · 0,4 · 4 ▢ 0",
    "mehrfach": false,
    "optionen": [
     {
@@ -19609,7 +19652,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -19735,7 +19778,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben rechnet: (−4⁄7) · (−7⁄8) = 1⁄2. Stimmt das?",
+   "text": "Ben rechnet: (−4⁄7) · (−7⁄8) = 1⁄2. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -19797,7 +19840,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl fehlt? ▢ · (−1 1⁄3) = 2⁄3\nKürze vollständig.",
+   "text": "Ergänze die fehlende Zahl. ▢ · (−1 1⁄3) = 2⁄3\nKürze vollständig.",
    "loesung": "−1⁄2",
    "typischeFehler": [
     {
@@ -19890,7 +19933,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Die Malaufgabe hilft dir.\n3 · ({{a}}) = −9\nAlso ist (−9) : 3 = {{b}}",
+   "text": "Die Malaufgabe hilft dir.\nErgänze die fehlenden Zahlen.\n3 · ({{a}}) = −9\nAlso ist (−9) : 3 = {{b}}",
    "luecken": {
     "a": {
      "loesung": -3,
@@ -19960,7 +20003,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "2 Kinder haben zusammen 8 € Schulden.\nSie teilen die Schulden gerecht auf.\nWie hoch ist der Kontostand von jedem Kind?",
+   "text": "2 Kinder haben zusammen 8 € Schulden.\nSie teilen die Schulden gerecht auf.\nBerechne, wie hoch der Kontostand von jedem Kind ist.",
    "loesung": -4,
    "typischeFehler": [
     {
@@ -20011,7 +20054,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Schau auf die Zahlengerade.\nWie oft passt der Sprung −3 in den Weg bis −9?\nRechne: (−9) : (−3)",
+   "text": "Schau auf die Zahlengerade.\nBerechne, wie oft der Sprung −3 in den Weg bis −9 passt.\nRechne: (−9) : (−3)",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -20070,7 +20113,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Zahlengerade.\nWelche Rechnung passt zum Bild?",
+   "text": "Schau auf die Zahlengerade.\nKreuze an, welche Rechnung zum Bild passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20372,7 +20415,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Vor 4 Stunden waren es 0 °C.\nSeitdem ist die Temperatur jede Stunde gleich viel gefallen.\nUm wie viel Grad hat sie sich jede Stunde geändert?\nSchreibe das Ergebnis mit Vorzeichen.",
+   "text": "Vor 4 Stunden waren es 0 °C.\nSeitdem ist die Temperatur jede Stunde gleich viel gefallen.\nBerechne, um wie viel Grad sie sich jede Stunde geändert hat.\nSchreibe das Ergebnis mit Vorzeichen.",
    "loesung": -2,
    "typischeFehler": [
     {
@@ -20416,7 +20459,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Kontostand ist durch 3 gleiche Abbuchungen gefallen.\nWie hoch war jede Abbuchung?\nSchreibe das Ergebnis mit Vorzeichen.",
+   "text": "Der Kontostand ist durch 3 gleiche Abbuchungen gefallen.\nBerechne, wie hoch jede Abbuchung war.\nSchreibe das Ergebnis mit Vorzeichen.",
    "loesung": -25,
    "typischeFehler": [
     {
@@ -20485,7 +20528,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ : (−12) = 11",
+   "text": "Ergänze die fehlende Zahl. ▢ : (−12) = 11",
    "loesung": -132,
    "typischeFehler": [
     {
@@ -20510,7 +20553,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? (−100) : ▢ = −10",
+   "text": "Ergänze die fehlende Zahl. (−100) : ▢ = −10",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -20560,7 +20603,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -20659,7 +20702,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif rechnet: (−98) : (−7) = −14. Stimmt das?",
+   "text": "Elif rechnet: (−98) : (−7) = −14. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20697,7 +20740,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnung hat kein Ergebnis?",
+   "text": "Kreuze an, welche Rechnung kein Ergebnis hat.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20744,7 +20787,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ich teile eine Zahl durch −9 und subtrahiere dann 21. Ich erhalte −13. Wie heißt die Zahl?",
+   "text": "Ich teile eine Zahl durch −9 und subtrahiere dann 21. Ich erhalte −13. Gib an, wie die Zahl heißt.",
    "loesung": -72,
    "typischeFehler": [
     {
@@ -20804,7 +20847,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Aussage stimmt immer?",
+   "text": "Kreuze an, welche Aussage immer stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20851,7 +20894,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWie viele Sprünge sind es?\n(−8) : {{a}} = −4",
+   "text": "Schau auf die Zahlengerade.\nGib an, wie viele Sprünge es sind.\n(−8) : {{a}} = −4",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -20903,7 +20946,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Taucher sinkt in 3 Minuten auf −15 m.\nEr sinkt in jeder Minute gleich viel.\nBei welcher Höhe ist er nach 1 Minute?",
+   "text": "Ein Taucher sinkt in 3 Minuten auf −15 m.\nEr sinkt in jeder Minute gleich viel.\nGib an, bei welcher Höhe er nach 1 Minute ist.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -21013,7 +21056,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n({{a}}) : 3 = −4",
+   "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n({{a}}) : 3 = −4",
    "luecken": {
     "a": {
      "loesung": -12,
@@ -21074,7 +21117,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Rechnung stimmt?",
+   "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -21123,7 +21166,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Vor 2 Stunden waren es 0 °C.\nSeitdem fällt die Temperatur jede Stunde gleich viel.\nWie kalt war es nach 1 Stunde?",
+   "text": "Vor 2 Stunden waren es 0 °C.\nSeitdem fällt die Temperatur jede Stunde gleich viel.\nBerechne, wie kalt es nach 1 Stunde war.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -21298,7 +21341,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "6 Freunde haben zusammen 15,00 € Schulden.\nSie teilen die Schulden gerecht auf.\nWie hoch ist der Kontostand von jedem?",
+   "text": "6 Freunde haben zusammen 15,00 € Schulden.\nSie teilen die Schulden gerecht auf.\nBerechne, wie hoch der Kontostand von jedem ist.",
    "loesung": "−2,50",
    "typischeFehler": [
     {
@@ -21338,7 +21381,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Schau auf die Zahlengerade.\nWie oft passt der Sprung −0,3 in den Weg?\n(−1,8) : ({{a}}) = 6",
+   "text": "Schau auf die Zahlengerade.\nBerechne, wie oft der Sprung −0,3 in den Weg passt.\n(−1,8) : ({{a}}) = 6",
    "luecken": {
     "a": {
      "loesung": "−0,3",
@@ -21411,7 +21454,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "An 4 Tagen wurden diese Temperaturen gemessen:\n−0,8 °C, 1 °C, −2,8 °C, 0,6 °C.\nWie hoch ist der Durchschnitt?",
+   "text": "An 4 Tagen wurden diese Temperaturen gemessen:\n−0,8 °C, 1 °C, −2,8 °C, 0,6 °C.\nBerechne, wie hoch der Durchschnitt ist.",
    "loesung": "−0,5",
    "typischeFehler": [
     {
@@ -21525,23 +21568,37 @@
    "niveau": "M",
    "afb": 1,
    "kompetenz": [
-    "symbolisch"
+    "argumentieren"
    ],
-   "format": "zahl",
-   "text": "Berechne: 1,4 : (−7)",
-   "loesung": "−0,2",
-   "typischeFehler": [
+   "format": "auswahl",
+   "text": "Mia sagt: „Beim Teilen darf ich die Zahlen tauschen: (−48) : 6 = 6 : (−48).“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
     {
-     "wert": "0,2",
-     "fehlvorstellung": "vorzeichen-division"
+     "text": "Stimmt nicht. (−48) : 6 = −8, aber 6 : (−48) = −1⁄8.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. Beim Teilen darf man die Zahlen tauschen.",
+     "richtig": false,
+     "fehlvorstellung": "gesetz-auf-division"
+    },
+    {
+     "text": "Stimmt. Beide Seiten ergeben −8.",
+     "richtig": false,
+     "fehlvorstellung": "gesetz-auf-division"
     }
    ],
    "hilfen": {
-    "tipp": "Verschiedene Vorzeichen ergeben Minus.",
-    "loesungsschritt": "Dividiere die Beträge. Der Dividend ist positiv, der Divisor negativ."
+    "tipp": "Das Vertauschungsgesetz gilt für Plus und Mal, nicht für Geteilt.",
+    "loesungsschritt": "Berechne beide Seiten. Vergleiche die Ergebnisse und ihre Vorzeichen."
    },
    "nachweis": [
-    "1,4 : (−7) = −0,2"
+    {
+     "art": "urteil",
+     "stimmt": false,
+     "behauptung": "(−48) : 6 = 6 : (−48)"
+    }
    ]
   },
   {
@@ -21553,7 +21610,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ : (−2,5) = 2,6",
+   "text": "Ergänze die fehlende Zahl. ▢ : (−2,5) = 2,6",
    "loesung": "−6,5",
    "typischeFehler": [
     {
@@ -21582,7 +21639,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Rechnungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -21703,7 +21760,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ali rechnet: (−2⁄3) : (−4) = 2 2⁄3. Stimmt das?",
+   "text": "Ali rechnet: (−2⁄3) : (−4) = 2 2⁄3. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -21738,22 +21795,36 @@
    "niveau": "E",
    "afb": 2,
    "kompetenz": [
-    "symbolisch"
+    "argumentieren"
    ],
-   "format": "zahl",
-   "text": "Welche Zahl fehlt? (−2 1⁄4) : ▢ = 3⁄8",
-   "loesung": -6,
-   "typischeFehler": [
+   "format": "auswahl",
+   "text": "Ben rechnet: (−72) : 6 : (−3) = (−72) : (6 : (−3)) = (−72) : (−2) = 36\nBeurteile die Rechnung.",
+   "mehrfach": false,
+   "optionen": [
     {
-     "wert": 6,
+     "text": "Falsch. Richtig ist: (−72) : 6 : (−3) = 4.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "gesetz-auf-division"
+    },
+    {
+     "text": "Falsch. Richtig ist: (−72) : 6 : (−3) = −4.",
+     "richtig": false,
      "fehlvorstellung": "vorzeichen-division"
     }
    ],
    "hilfen": {
-    "tipp": "Gesucht ist der Divisor: Teile den Dividenden durch den Quotienten."
+    "tipp": "Beim Teilen darfst du keine Klammern verschieben. Rechne von links nach rechts."
    },
    "nachweis": [
-    "(−2 1⁄4) : 3⁄8 = −6"
+    {
+     "art": "urteil",
+     "stimmt": false,
+     "behauptung": "(−72) : 6 : (−3) = 36"
+    }
    ]
   },
   {
@@ -21765,7 +21836,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Durchschnitt von 4 Zahlen ist −0,5. Drei der Zahlen sind −4,6; 1,2; −1,2. Wie heißt die vierte Zahl?",
+   "text": "Der Durchschnitt von 4 Zahlen ist −0,5. Drei der Zahlen sind −4,6; 1,2; −1,2. Gib an, wie die vierte Zahl heißt.",
    "loesung": "2,6",
    "typischeFehler": [
     {
@@ -21992,7 +22063,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Rechne Punkt vor Strich.\nWelche Zeile stimmt?",
+   "text": "Rechne Punkt vor Strich.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22380,7 +22451,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Rechne erst die Klammer.\nWelche Zeile stimmt?",
+   "text": "Rechne erst die Klammer.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22418,7 +22489,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Mittags sind es 4 °C.\nDann fällt die Temperatur 4 Stunden lang jede Stunde um 2 Grad.\nDanach steigt sie um 3 Grad.\nWie kalt ist es jetzt?",
+   "text": "Mittags sind es 4 °C.\nDann fällt die Temperatur 4 Stunden lang jede Stunde um 2 Grad.\nDanach steigt sie um 3 Grad.\nBerechne, wie kalt es jetzt ist.",
    "loesung": -1,
    "typischeFehler": [
     {
@@ -22594,7 +22665,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Emre rechnet: −7 + 6 · (−6) = 6. Stimmt das?",
+   "text": "Emre rechnet: −7 + 6 · (−6) = 6. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22633,7 +22704,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo müssen die Klammern stehen, damit die Rechnung stimmt?",
+   "text": "Kreuze an, wo die Klammern stehen müssen, damit die Rechnung stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22759,7 +22830,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? ▢ · (−9) + 11 = −97",
+   "text": "Ergänze die fehlende Zahl. ▢ · (−9) + 11 = −97",
    "loesung": 12,
    "typischeFehler": [
     {
@@ -22986,7 +23057,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Klammer soll weg.\nWelche Zeile stimmt?",
+   "text": "Die Klammer soll weg.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23112,7 +23183,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welche Zahlen fehlen?\n2 · (−5 + 1) = 2 · (−5) + {{a}} · 1 = {{b}}",
+   "text": "Ergänze die fehlenden Zahlen.\n2 · (−5 + 1) = 2 · (−5) + {{a}} · 1 = {{b}}",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -23441,7 +23512,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Klammer soll weg.\nWelche Zeile stimmt?",
+   "text": "Die Klammer soll weg.\nKreuze die richtige Zeile an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23533,7 +23604,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt die Buchungen in einem Monat.\nJeder Monat sieht gleich aus.\nUm wie viel Euro ändert sich der Kontostand in 6 Monaten?\nSchreibe das Ergebnis mit Vorzeichen.",
+   "text": "Der Kontoauszug zeigt die Buchungen in einem Monat.\nJeder Monat sieht gleich aus.\nBerechne, um wie viel Euro sich der Kontostand in 6 Monaten ändert.\nSchreibe das Ergebnis mit Vorzeichen.",
    "loesung": -42,
    "typischeFehler": [
     {
@@ -23655,7 +23726,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welcher Rechenausdruck ist gleich (−9) · 17 + (−9) · 4?",
+   "text": "Kreuze an, welcher Rechenausdruck gleich (−9) · 17 + (−9) · 4 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23726,7 +23797,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Welche Zahl fehlt? (−9) · 12 + (−9) · ▢ = (−9) · 40",
+   "text": "Ergänze die fehlende Zahl. (−9) · 12 + (−9) · ▢ = (−9) · 40",
    "loesung": 28,
    "typischeFehler": [
     {
@@ -23832,7 +23903,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mara rechnet: (−3) · (15 − 29) = −74. Stimmt das?",
+   "text": "Mara rechnet: (−3) · (15 − 29) = −74. Beurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23870,7 +23941,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In beide Kästchen gehört dieselbe Zahl: ▢ · 45 + ▢ · 55 = −510. Wie heißt die Zahl?",
+   "text": "In beide Kästchen gehört dieselbe Zahl: ▢ · 45 + ▢ · 55 = −510. Gib an, wie die Zahl heißt.",
    "loesung": "−5,1",
    "typischeFehler": [
     {
@@ -23894,7 +23965,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Umformungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Umformungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -23938,7 +24009,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein U-Boot ist bei −20 m. Es sinkt 10 Minuten lang jede Minute 3,5 m und steigt danach 10 Minuten lang jede Minute 1,75 m. Bei welcher Höhe ist es dann?",
+   "text": "Ein U-Boot ist bei −20 m. Es sinkt 10 Minuten lang jede Minute 3,5 m und steigt danach 10 Minuten lang jede Minute 1,75 m. Gib an, bei welcher Höhe es dann ist.",
    "loesung": "−37,5",
    "typischeFehler": [
     {
@@ -23971,7 +24042,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Thermometer zeigen die Temperatur in drei Orten.\nWo herrscht Frost?",
+   "text": "Die Thermometer zeigen die Temperatur in drei Orten.\nKreuze an, wo Frost herrscht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24031,7 +24102,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Thermometer zeigen die Temperatur morgens und mittags.\nUm wie viel Grad ist die Temperatur gestiegen?",
+   "text": "Die Thermometer zeigen die Temperatur morgens und mittags.\nBerechne, um wie viel Grad die Temperatur gestiegen ist.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -24075,7 +24146,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In der Nacht sind es −7 °C.\nBis zum Morgen steigt die Temperatur um 3 Grad.\nWie kalt ist es am Morgen?",
+   "text": "In der Nacht sind es −7 °C.\nBis zum Morgen steigt die Temperatur um 3 Grad.\nBerechne, wie kalt es am Morgen ist.",
    "loesung": -4,
    "typischeFehler": [
     {
@@ -24123,7 +24194,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Thermometer zeigen die Temperatur an drei Tagen.\nAn welchem Tag war es am wärmsten?",
+   "text": "Die Thermometer zeigen die Temperatur an drei Tagen.\nKreuze an, an welchem Tag es am wärmsten war.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24183,7 +24254,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Thermometer zeigen die Temperatur abends und nachts.\nUm wie viel Grad ist die Temperatur gefallen?",
+   "text": "Die Thermometer zeigen die Temperatur abends und nachts.\nBerechne, um wie viel Grad die Temperatur gefallen ist.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -24235,7 +24306,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Im Gefrierfach sind es −17 °C.\nIm Kühlschrank ist es 26 Grad wärmer.\nWie warm ist es im Kühlschrank?",
+   "text": "Im Gefrierfach sind es −17 °C.\nIm Kühlschrank ist es 26 Grad wärmer.\nBerechne, wie warm es im Kühlschrank ist.",
    "loesung": 9,
    "typischeFehler": [
     {
@@ -24283,7 +24354,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Thermometer zeigen die Temperatur in Oslo und in Wien.\nWie groß ist der Temperaturunterschied?",
+   "text": "Die Thermometer zeigen die Temperatur in Oslo und in Wien.\nGib an, wie groß der Temperaturunterschied ist.",
    "loesung": 19,
    "typischeFehler": [
     {
@@ -24335,7 +24406,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Morgens sind es −4,1 °C.\nBis mittags steigt die Temperatur um 8,9 Grad.\nWie warm ist es mittags?",
+   "text": "Morgens sind es −4,1 °C.\nBis mittags steigt die Temperatur um 8,9 Grad.\nBerechne, wie warm es mittags ist.",
    "loesung": "4,8",
    "typischeFehler": [
     {
@@ -24370,7 +24441,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Temperatur ist um 9 Grad gestiegen.\nDas Thermometer zeigt die Temperatur jetzt.\nWie kalt war es vorher?",
+   "text": "Die Temperatur ist um 9 Grad gestiegen.\nDas Thermometer zeigt die Temperatur jetzt.\nBerechne, wie kalt es vorher war.",
    "loesung": -5,
    "typischeFehler": [
     {
@@ -24414,7 +24485,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der tiefste Wert des Tages war −4,8 °C.\nDer höchste Wert war 5,3 °C.\nWie groß ist der Temperaturunterschied?",
+   "text": "Der tiefste Wert des Tages war −4,8 °C.\nDer höchste Wert war 5,3 °C.\nGib an, wie groß der Temperaturunterschied ist.",
    "loesung": "10,1",
    "typischeFehler": [
     {
@@ -24449,7 +24520,7 @@
     "modellieren"
    ],
    "format": "luecken",
-   "text": "Um 6 Uhr sind es −2 °C.\nBis 12 Uhr steigt die Temperatur um 9 Grad.\nUm 12 Uhr sind es {{a}} °C.\nBis 22 Uhr fällt sie um 8 Grad.\nUm 22 Uhr sind es {{b}} °C.",
+   "text": "Um 6 Uhr sind es −2 °C.\nBis 12 Uhr steigt die Temperatur um 9 Grad.\nErgänze die fehlenden Zahlen.\nUm 12 Uhr sind es {{a}} °C.\nBis 22 Uhr fällt sie um 8 Grad.\nUm 22 Uhr sind es {{b}} °C.",
    "luecken": {
     "a": {
      "loesung": 7,
@@ -24510,7 +24581,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Morgens sind es −10 °C, mittags sind es 16 °C.\nDie Temperatur steigt gleichmäßig.\nWelche Temperatur ist nach der halben Zeit erreicht?",
+   "text": "Morgens sind es −10 °C, mittags sind es 16 °C.\nDie Temperatur steigt gleichmäßig.\nGib an, welche Temperatur nach der halben Zeit erreicht ist.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -24545,7 +24616,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In einer Winternacht sinkt die Temperatur auf −15,9 °C. Am Mittag sind es 10,6 °C. Wie groß ist der Temperaturunterschied?",
+   "text": "In einer Winternacht sinkt die Temperatur auf −15,9 °C. Am Mittag sind es 10,6 °C. Gib an, wie groß der Temperaturunterschied ist.",
    "loesung": "26,5",
    "typischeFehler": [
     {
@@ -24579,7 +24650,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Wie viel Grad Fahrenheit sind −25 °C?",
+   "text": "In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Berechne, wie viel Grad Fahrenheit −25 °C sind.",
    "loesung": -13,
    "typischeFehler": [
     {
@@ -24609,7 +24680,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Um 18 Uhr sind es 3,4 °C. In den nächsten 10 Stunden fällt die Temperatur gleichmäßig auf −1,6 °C. Um wie viel Grad fällt sie pro Stunde?",
+   "text": "Um 18 Uhr sind es 3,4 °C. In den nächsten 10 Stunden fällt die Temperatur gleichmäßig auf −1,6 °C. Berechne, um wie viel Grad sie pro Stunde fällt.",
    "loesung": "0,5",
    "typischeFehler": [
     {
@@ -24639,7 +24710,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In der Wissenschaft misst man Temperaturen in Kelvin. Die Formel für die Umrechnung ist: K = °C + 273. Wie viel Kelvin sind −19 °C?",
+   "text": "In der Wissenschaft misst man Temperaturen in Kelvin. Die Formel für die Umrechnung ist: K = °C + 273. Berechne, wie viel Kelvin −19 °C sind.",
    "loesung": 254,
    "typischeFehler": [
     {
@@ -24669,7 +24740,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Temperatur steigt erst um 5,4 Grad und fällt dann um 12,8 Grad. Danach sind es −2,8 °C. Wie warm war es am Anfang?",
+   "text": "Die Temperatur steigt erst um 5,4 Grad und fällt dann um 12,8 Grad. Danach sind es −2,8 °C. Berechne, wie warm es am Anfang war.",
    "loesung": "4,6",
    "typischeFehler": [
     {
@@ -24703,7 +24774,7 @@
     "modellieren"
    ],
    "format": "luecken",
-   "text": "Wien: am Tag 5,3 °C, in der Nacht −5,3 °C.\nKiruna: am Tag −2,1 °C, in der Nacht −15,8 °C.\nTemperaturunterschied in Wien: {{a}} Grad\nTemperaturunterschied in Kiruna: {{b}} Grad",
+   "text": "Wien: am Tag 5,3 °C, in der Nacht −5,3 °C.\nKiruna: am Tag −2,1 °C, in der Nacht −15,8 °C.\nErgänze die fehlenden Zahlen.\nTemperaturunterschied in Wien: {{a}} Grad\nTemperaturunterschied in Kiruna: {{b}} Grad",
    "luecken": {
     "a": {
      "loesung": "10,6",
@@ -24746,7 +24817,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Wie groß ist der Temperaturunterschied?",
+   "text": "Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Gib an, wie groß der Temperaturunterschied ist.",
    "loesung": 300,
    "typischeFehler": [
     {
@@ -24779,7 +24850,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In Denver sind es 14 °F. Wie viel Grad Celsius sind das?",
+   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In Denver sind es 14 °F. Berechne, wie viel Grad Celsius das sind.",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -24804,7 +24875,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Formel für die Umrechnung in Kelvin ist: K = °C + 273. Stickstoff wird bei 77 K flüssig. Wie viel Grad Celsius sind das?",
+   "text": "Die Formel für die Umrechnung in Kelvin ist: K = °C + 273. Stickstoff wird bei 77 K flüssig. Berechne, wie viel Grad Celsius das sind.",
    "loesung": -196,
    "typischeFehler": [
     {
@@ -24833,7 +24904,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Welche Rechnung stimmt?",
+   "text": "Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Kreuze die richtige Rechnung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24874,7 +24945,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ein Wetterballon steigt auf. Je 100 m Höhe fällt die Temperatur um 0,65 Grad. Am Boden sind es 16,8 °C. Wie kalt ist es in 5000 m Höhe?",
+   "text": "Ein Wetterballon steigt auf. Je 100 m Höhe fällt die Temperatur um 0,65 Grad. Am Boden sind es 16,8 °C. Berechne, wie kalt es in 5000 m Höhe ist.",
    "loesung": "−15,7",
    "typischeFehler": [
     {
@@ -24907,7 +24978,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Durchschnittstemperatur von 5 Tagen ist −1,3 °C. An 4 Tagen wurden −5,5 °C; −3,6 °C; 1,4 °C; −1,1 °C gemessen. Wie warm war es am fünften Tag?",
+   "text": "Die Durchschnittstemperatur von 5 Tagen ist −1,3 °C. An 4 Tagen wurden −5,5 °C; −3,6 °C; 1,4 °C; −1,1 °C gemessen. Berechne, wie warm es am fünften Tag war.",
    "loesung": "2,3",
    "typischeFehler": [
     {
@@ -24940,7 +25011,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Tabelle zeigt ein Konto.\nEs geht Geld weg.\nWie hoch ist der neue Kontostand?",
+   "text": "Die Tabelle zeigt ein Konto.\nEs geht Geld weg.\nBerechne, wie hoch der neue Kontostand ist.",
    "loesung": -15,
    "typischeFehler": [
     {
@@ -24988,7 +25059,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Tabelle zeigt ein Konto.\nEs kommt Geld dazu.\nWie hoch ist der neue Kontostand?",
+   "text": "Die Tabelle zeigt ein Konto.\nEs kommt Geld dazu.\nBerechne, wie hoch der neue Kontostand ist.",
    "loesung": 28,
    "typischeFehler": [
     {
@@ -25040,7 +25111,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Tabelle zeigt ein Konto mit Schulden.\nEs geht noch mehr Geld weg.\nWie hoch ist der neue Kontostand?",
+   "text": "Die Tabelle zeigt ein Konto mit Schulden.\nEs geht noch mehr Geld weg.\nBerechne, wie hoch der neue Kontostand ist.",
    "loesung": -39,
    "typischeFehler": [
     {
@@ -25088,7 +25159,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Tabelle zeigt ein Konto.\nWas bedeutet der Kontostand?",
+   "text": "Die Tabelle zeigt ein Konto.\nKreuze an, was der Kontostand bedeutet.",
    "mehrfach": false,
    "optionen": [
     {
@@ -25140,7 +25211,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Tabelle zeigt ein Konto.\nEine Buchung fehlt.\nWelche Zahl gehört an die Stelle mit dem Fragezeichen?",
+   "text": "Die Tabelle zeigt ein Konto.\nEine Buchung fehlt.\nGib an, welche Zahl an die Stelle mit dem Fragezeichen gehört.",
    "loesung": -50,
    "typischeFehler": [
     {
@@ -25196,7 +25267,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Tabelle zeigt das Konto von Mia.\nDer Kontostand soll 0 € sein.\nWie viel Euro müssen dazukommen?",
+   "text": "Die Tabelle zeigt das Konto von Mia.\nDer Kontostand soll 0 € sein.\nBerechne, wie viel Euro dazukommen müssen.",
    "loesung": 38,
    "typischeFehler": [
     {
@@ -25240,7 +25311,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt drei Buchungen.\nWie hoch ist der neue Kontostand?",
+   "text": "Der Kontoauszug zeigt drei Buchungen.\nBerechne, wie hoch der neue Kontostand ist.",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -25383,7 +25454,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt drei Buchungen.\nUm wie viel Euro ändert sich der Kontostand insgesamt?\nSchreibe das Ergebnis mit Vorzeichen.",
+   "text": "Der Kontoauszug zeigt drei Buchungen.\nBerechne, um wie viel Euro sich der Kontostand insgesamt ändert.\nSchreibe das Ergebnis mit Vorzeichen.",
    "loesung": -60,
    "typischeFehler": [
     {
@@ -25435,7 +25506,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt eine Gutschrift und eine Abbuchung.\nWie hoch ist der neue Kontostand?",
+   "text": "Der Kontoauszug zeigt eine Gutschrift und eine Abbuchung.\nBerechne, wie hoch der neue Kontostand ist.",
    "loesung": -10,
    "typischeFehler": [
     {
@@ -25491,7 +25562,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Im Kontoauszug fehlt der alte Kontostand.\nWie hoch war er?",
+   "text": "Im Kontoauszug fehlt der alte Kontostand.\nBerechne, wie hoch er war.",
    "loesung": -45,
    "typischeFehler": [
     {
@@ -25551,7 +25622,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt zwei Abbuchungen.\nDanach soll der Kontostand wieder 50 € sein.\nWie viel Euro müssen dazukommen?",
+   "text": "Der Kontoauszug zeigt zwei Abbuchungen.\nDanach soll der Kontostand wieder 50 € sein.\nBerechne, wie viel Euro dazukommen müssen.",
    "loesung": 120,
    "typischeFehler": [
     {
@@ -25672,7 +25743,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Im Kontoauszug fehlt eine Buchung. Wie hoch ist sie? Schreibe eine Abbuchung mit Minus.",
+   "text": "Im Kontoauszug fehlt eine Buchung. Berechne, wie hoch sie ist. Schreibe eine Abbuchung mit Minus.",
    "loesung": -95,
    "typischeFehler": [
     {
@@ -25735,7 +25806,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ein Konto darf um höchstens 800 € überzogen werden. Der Kontoauszug zeigt den Kontostand. Wie viel Euro können noch abgehoben werden?",
+   "text": "Ein Konto darf um höchstens 800 € überzogen werden. Der Kontoauszug zeigt den Kontostand. Berechne, wie viel Euro noch abgehoben werden können.",
    "loesung": 640,
    "typischeFehler": [
     {
@@ -25841,7 +25912,7 @@
     "modellieren"
    ],
    "format": "luecken",
-   "text": "Auf dem Kontoauszug steht S für Soll und H für Haben.\nAlle Buchungen im Soll: {{a}} €\nAlle Buchungen im Haben: {{b}} €\nÄnderung des Kontostands insgesamt: {{c}} €",
+   "text": "Auf dem Kontoauszug steht S für Soll und H für Haben.\nErgänze die fehlenden Zahlen.\nAlle Buchungen im Soll: {{a}} €\nAlle Buchungen im Haben: {{b}} €\nÄnderung des Kontostands insgesamt: {{c}} €",
    "luecken": {
     "a": {
      "loesung": 405,
@@ -25914,7 +25985,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt den Kontostand. Jeden Monat gibt es eine Gutschrift von 150 € und eine Abbuchung von 40 €. Nach wie vielen Monaten ist das Konto ausgeglichen?",
+   "text": "Der Kontoauszug zeigt den Kontostand. Jeden Monat gibt es eine Gutschrift von 150 € und eine Abbuchung von 40 €. Berechne, nach wie vielen Monaten das Konto ausgeglichen ist.",
    "loesung": 12,
    "typischeFehler": [
     {
@@ -26007,7 +26078,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Im Kontoauszug hat die Bank den neuen Kontostand ausgerechnet. Stimmt er?",
+   "text": "Im Kontoauszug hat die Bank den neuen Kontostand ausgerechnet. Prüfe, ob er stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -26070,7 +26141,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Im Kontoauszug fehlt eine Buchung. Wie hoch ist sie? Schreibe eine Abbuchung mit Minus.",
+   "text": "Im Kontoauszug fehlt eine Buchung. Berechne, wie hoch sie ist. Schreibe eine Abbuchung mit Minus.",
    "loesung": "−63,10",
    "typischeFehler": [
     {
@@ -26128,7 +26199,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug nennt nach jeder Buchung den Kontostand. In einer Zeile hat sich die Bank verrechnet. Wie hoch ist der richtige Kontostand in dieser Zeile?",
+   "text": "Der Kontoauszug nennt nach jeder Buchung den Kontostand. In einer Zeile hat sich die Bank verrechnet. Berechne, wie hoch der richtige Kontostand in dieser Zeile ist.",
    "loesung": "−19,65",
    "typischeFehler": [
     {
@@ -26191,7 +26262,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Kontoauszug zeigt den Kontostand und eine Abbuchung. Die Abbuchung wiederholt sich jeden Monat. Wie hoch ist der Kontostand nach 7 Monaten, wenn sonst nichts gebucht wird?",
+   "text": "Der Kontoauszug zeigt den Kontostand und eine Abbuchung. Die Abbuchung wiederholt sich jeden Monat. Berechne, wie hoch der Kontostand nach 7 Monaten ist, wenn sonst nichts gebucht wird.",
    "loesung": "−188,55",
    "typischeFehler": [
     {
@@ -26241,7 +26312,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Auf dem Kontoauszug steht S für Soll und H für Haben. Der alte Kontostand fehlt. Wie hoch war er? Schreibe einen Kontostand im Soll mit Minus.",
+   "text": "Auf dem Kontoauszug steht S für Soll und H für Haben. Der alte Kontostand fehlt. Berechne, wie hoch er war. Schreibe einen Kontostand im Soll mit Minus.",
    "loesung": "−97,05",
    "typischeFehler": [
     {
@@ -26524,7 +26595,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h schneiden sich.\nWelcher Winkel liegt α genau gegenüber?\nKreuze ihn an.",
+   "text": "Die Geraden g und h schneiden sich.\nKreuze an, welcher Winkel α genau gegenüberliegt.\nKreuze ihn an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27135,7 +27206,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h schneiden sich.\nWie heißen α und β zueinander?\nKreuze an.",
+   "text": "Die Geraden g und h schneiden sich.\nKreuze an, wie α und β zueinander heißen.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27630,7 +27701,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Sara rechnet: β = 180° − 65° = 115°.\nWarum darf Sara so rechnen?\nKreuze die richtige Begründung an.",
+   "text": "Sara rechnet: β = 180° − 65° = 115°.\nBegründe, warum Sara so rechnen darf.\nKreuze die richtige Begründung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -28177,7 +28248,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h schneiden sich. Welche Winkel sind Nebenwinkel von β? Kreuze alle an.",
+   "text": "Die Geraden g und h schneiden sich. Kreuze an, welche Winkel Nebenwinkel von β sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -29355,7 +29426,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h sind parallel.\nWelcher Winkel ist der Stufenwinkel zu β?\nKreuze ihn an.",
+   "text": "Die Geraden g und h sind parallel.\nKreuze an, welcher Winkel der Stufenwinkel zu β ist.\nKreuze ihn an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30228,7 +30299,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h sind parallel.\nWie heißen γ und α′ zueinander?\nKreuze an.",
+   "text": "Die Geraden g und h sind parallel.\nKreuze an, wie γ und α′ zueinander heißen.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31517,7 +31588,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Geraden g und h sind parallel. Welche Winkel sind so groß wie α? Kreuze alle an.",
+   "text": "Die Geraden g und h sind parallel. Kreuze an, welche Winkel so groß wie α sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -31711,7 +31782,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die Gerade s schneidet g und h. Es ist α = 55° und α′ = 58°. Sind g und h parallel? Kreuze die richtige Antwort an.",
+   "text": "Die Gerade s schneidet g und h. Es ist α = 55° und α′ = 58°. Prüfe, ob g und h parallel sind. Kreuze die richtige Antwort an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -35305,7 +35376,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Linie AC teilt das Viereck in zwei Dreiecke.\nWie groß sind alle Winkel im Viereck zusammen?\nKreuze an.",
+   "text": "Die Linie AC teilt das Viereck in zwei Dreiecke.\nKreuze an, wie groß alle Winkel im Viereck zusammen sind.",
    "mehrfach": false,
    "optionen": [
     {
@@ -35512,7 +35583,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Jonas misst die Winkel in einem Dreieck.\nα = 40°, β = 80°, γ = 80°\nHat Jonas richtig gemessen?\nKreuze an.",
+   "text": "Jonas misst die Winkel in einem Dreieck.\nα = 40°, β = 80°, γ = 80°\nBeurteile die Messung von Jonas.\nKreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -36325,7 +36396,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Fünfeck lässt sich in 3 Dreiecke zerlegen.\nWie groß sind alle Winkel zusammen?\nKreuze an.",
+   "text": "Ein Fünfeck lässt sich in 3 Dreiecke zerlegen.\nKreuze an, wie groß alle Winkel zusammen sind.",
    "mehrfach": false,
    "optionen": [
     {
@@ -36362,7 +36433,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die Gerade p ist parallel zu AB.\nWarum ist der linke Winkel an p so groß wie α?\nKreuze die richtige Begründung an.",
+   "text": "Die Gerade p ist parallel zu AB.\nBegründe, warum der linke Winkel an p so groß wie α ist.\nKreuze die richtige Begründung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -37546,7 +37617,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau dir die Winkel an.\nWie heißt das Dreieck nach seinen Winkeln?\nKreuze an.",
+   "text": "Schau dir die Winkel an.\nKreuze an, wie das Dreieck nach seinen Winkeln heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -37650,7 +37721,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau dir die Seiten an.\nWie heißt das Dreieck nach seinen Seiten?\nKreuze an.",
+   "text": "Schau dir die Seiten an.\nKreuze an, wie das Dreieck nach seinen Seiten heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -37751,7 +37822,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die dicke Seite geht von A nach B.\nWie heißt sie?\nKreuze an.",
+   "text": "Die dicke Seite geht von A nach B.\nKreuze an, wie sie heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -37839,7 +37910,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Der Winkel α ist im Bild markiert.\nAn welcher Ecke liegt er?\nKreuze an.",
+   "text": "Der Winkel α ist im Bild markiert.\nKreuze an, an welcher Ecke er liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38067,7 +38138,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Geodreieck hat einen rechten Winkel.\nWie heißt das Dreieck nach seinen Winkeln?\nKreuze an.",
+   "text": "Ein Geodreieck hat einen rechten Winkel.\nKreuze an, wie das Dreieck nach seinen Winkeln heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38172,7 +38243,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wie heißt das Dreieck nach seinen Winkeln?\nKreuze an.",
+   "text": "Kreuze an, wie das Dreieck nach seinen Winkeln heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38276,7 +38347,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gleich lange Seiten haben gleich viele Striche.\nWie heißt das Dreieck nach seinen Seiten?\nKreuze an.",
+   "text": "Gleich lange Seiten haben gleich viele Striche.\nKreuze an, wie das Dreieck nach seinen Seiten heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38502,7 +38573,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Seite liegt der Ecke B gegenüber?\nKreuze an.",
+   "text": "Kreuze an, welche Seite der Ecke B gegenüberliegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38582,7 +38653,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Namen passen zum Dreieck?\nKreuze alle an.",
+   "text": "Kreuze an, welche Namen zum Dreieck passen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -38811,7 +38882,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Das Dreieck heißt PQR. Die Seiten heißen wie die gegenüberliegenden Ecken, nur klein. Wie heißt die Seite zwischen Q und R? Kreuze an.",
+   "text": "Das Dreieck heißt PQR. Die Seiten heißen wie die gegenüberliegenden Ecken, nur klein. Kreuze an, wie die Seite zwischen Q und R heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -38858,7 +38929,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Dreiecke gibt es nicht? Kreuze alle an.",
+   "text": "Kreuze an, welche Dreiecke es nicht gibt.",
    "mehrfach": true,
    "optionen": [
     {
@@ -38906,7 +38977,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wie heißt das Dreieck nach seinen Winkeln? Kreuze an.",
+   "text": "Kreuze an, wie das Dreieck nach seinen Winkeln heißt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -39260,7 +39331,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ein Dreieck hat einen Winkel von 130°. Welche Namen sind für das Dreieck möglich? Kreuze alle an.",
+   "text": "Ein Dreieck hat einen Winkel von 130°. Kreuze alle Namen an, die für das Dreieck möglich sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -40491,7 +40562,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Das Dreieck ist gleichschenklig.\nWelche Seite ist die Basis?\nKreuze an.",
+   "text": "Das Dreieck ist gleichschenklig.\nKreuze an, welche Seite die Basis ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41527,7 +41598,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Kann ein gleichschenkliges Dreieck einen Basiswinkel von 97° haben? Begründe. Kreuze die richtige Antwort an.",
+   "text": "Prüfe, ob ein gleichschenkliges Dreieck einen Basiswinkel von 97° haben kann. Begründe. Kreuze die richtige Antwort an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41603,7 +41674,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "In der Planfigur ist markiert, was gegeben ist.\nWas ist gegeben?\nKreuze an.",
+   "text": "In der Planfigur ist markiert, was gegeben ist.\nKreuze an, was gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41704,7 +41775,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welcher Winkel liegt zwischen den Seiten a und c?\nKreuze an.",
+   "text": "Kreuze an, welcher Winkel zwischen den Seiten a und c liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41787,7 +41858,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Seite liegt zwischen den Winkeln α und γ?\nKreuze an.",
+   "text": "Kreuze an, welche Seite zwischen den Winkeln α und γ liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41870,7 +41941,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau dir die Planfigur an.\nWas ist gegeben?\nKreuze an.",
+   "text": "Schau dir die Planfigur an.\nKreuze an, was gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -41971,7 +42042,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben: b = 6 cm, c = 5 cm, α = 30°.\nWelche Planfigur-Beschreibung passt?\nKreuze an.",
+   "text": "Gegeben: b = 6 cm, c = 5 cm, α = 30°.\nKreuze die passende Planfigur-Beschreibung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42072,7 +42143,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Beet hat die Form eines Dreiecks.\nDie Seiten sind 4 m, 6 m und 7 m lang.\nWas ist gegeben?\nKreuze an.",
+   "text": "Ein Beet hat die Form eines Dreiecks.\nDie Seiten sind 4 m, 6 m und 7 m lang.\nKreuze an, was gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42170,7 +42241,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Was ist in der Planfigur gegeben?\nKreuze an.",
+   "text": "Kreuze an, was in der Planfigur gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42271,7 +42342,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben ist c = 4 cm, α = 65°, β = 35°.\nWas ist gegeben?\nKreuze an.",
+   "text": "Gegeben ist c = 4 cm, α = 65°, β = 35°.\nKreuze an, was gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42373,7 +42444,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben sind c = 6 cm und β = 55°.\nDer Winkel soll zwischen zwei Seiten liegen.\nWelche Seite fehlt noch?\nKreuze an.",
+   "text": "Gegeben sind c = 6 cm und β = 55°.\nDer Winkel soll zwischen zwei Seiten liegen.\nKreuze an, welche Seite noch fehlt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42413,7 +42484,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau dir die Planfigur an.\nWas ist gegeben?\nKreuze an.",
+   "text": "Schau dir die Planfigur an.\nKreuze an, was gegeben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42511,7 +42582,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Gegeben sind nur β = 40° und γ = 60°.\nKann man damit genau ein Dreieck zeichnen?\nKreuze die richtige Antwort an.",
+   "text": "Gegeben sind nur β = 40° und γ = 60°.\nIda sagt: „Damit kann man genau ein Dreieck zeichnen.“ Beurteile die Aussage.\nKreuze die richtige Antwort an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42589,7 +42660,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben ist a = 4 cm, b = 8 cm, c = 6 cm. Welcher Kongruenzsatz passt? Kreuze an.",
+   "text": "Gegeben ist a = 4 cm, b = 8 cm, c = 6 cm. Kreuze den passenden Kongruenzsatz an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42662,7 +42733,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Tom und Lena zeichnen beide ein Dreieck mit a = 3 cm, c = 6 cm, β = 50°. Sind ihre Dreiecke kongruent? Kreuze die richtige Antwort an.",
+   "text": "Tom und Lena zeichnen beide ein Dreieck mit a = 3 cm, c = 6 cm, β = 50°. Prüfe, ob ihre Dreiecke kongruent sind. Kreuze die richtige Antwort an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42705,7 +42776,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welcher Kongruenzsatz passt zu den Angaben in der Planfigur? Kreuze an.",
+   "text": "Kreuze an, welcher Kongruenzsatz zu den Angaben in der Planfigur passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -42901,7 +42972,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Kann man ein Dreieck mit a = 3 cm, b = 8 cm und c = 11 cm konstruieren? Begründe. Kreuze an.",
+   "text": "Prüfe, ob man ein Dreieck mit a = 3 cm, b = 8 cm und c = 11 cm konstruieren kann. Begründe. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -43072,7 +43143,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben sind b = 6 cm, β = 60° und γ = 44°. Welche Größe berechnest du zuerst, damit du mit wsw konstruieren kannst? Kreuze an.",
+   "text": "Gegeben sind b = 6 cm, β = 60° und γ = 44°. Kreuze an, welche Größe du zuerst berechnest, damit du mit wsw konstruieren kannst.",
    "mehrfach": false,
    "optionen": [
     {
@@ -44657,7 +44728,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die beiden Kreisbögen um A und B schneiden sich oberhalb und unterhalb von c. Wie viele verschiedene Dreiecke gibt es? Kreuze die richtige Antwort an.",
+   "text": "Die beiden Kreisbögen um A und B schneiden sich oberhalb und unterhalb von c. Kreuze an, wie viele verschiedene Dreiecke es gibt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -45468,7 +45539,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "C liegt auf dem Thaleskreis über AB.\nAn welcher Ecke ist der rechte Winkel?\nKreuze an.",
+   "text": "C liegt auf dem Thaleskreis über AB.\nKreuze an, an welcher Ecke der rechte Winkel ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -46126,7 +46197,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Punkte bilden mit A und B einen rechten Winkel?\nKreuze alle an.",
+   "text": "Kreuze an, welche Punkte mit A und B einen rechten Winkel bilden.",
    "mehrfach": true,
    "optionen": [
     {
@@ -46494,7 +46565,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "C liegt auf dem Thaleskreis über AB.\nWarum ist γ ein rechter Winkel?\nKreuze die richtige Begründung an.",
+   "text": "C liegt auf dem Thaleskreis über AB.\nBegründe, warum γ ein rechter Winkel ist.\nKreuze die richtige Begründung an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -48880,7 +48951,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Ortslinie enthält alle Punkte C, für die das Dreieck ABC bei C einen rechten Winkel hat? Kreuze an.",
+   "text": "Kreuze die Ortslinie an, die alle Punkte C enthält, für die das Dreieck ABC bei C einen rechten Winkel hat.",
    "mehrfach": false,
    "optionen": [
     {
@@ -49212,7 +49283,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Gegeben sind c = 8 cm und γ = 90°. Für welche Höhe h_c gibt es genau ein Dreieck oberhalb von c (bis auf Spiegeln an der Mittelsenkrechten)? Kreuze an.",
+   "text": "Gegeben sind c = 8 cm und γ = 90°. Kreuze an, für welche Höhe h_c es genau ein Dreieck oberhalb von c (bis auf Spiegeln an der Mittelsenkrechten) gibt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -50676,7 +50747,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Warum schneidet der Thaleskreis über MQ den Kreis genau in den Berührpunkten? Kreuze an.",
+   "text": "Begründe, warum der Thaleskreis über MQ den Kreis genau in den Berührpunkten schneidet. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -51550,7 +51621,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Von C gehen drei Linien aus.\nWelche Linie ist die Höhe h_c?\nKreuze an.",
+   "text": "Von C gehen drei Linien aus.\nKreuze an, welche Linie die Höhe h_c ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -51820,7 +51891,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Die Höhe h_c geht von C senkrecht zur Seite c.\nZähle die Kästchen.\nWie lang ist h_c?",
+   "text": "Die Höhe h_c geht von C senkrecht zur Seite c.\nZähle die Kästchen.\nBerechne, wie lang h_c ist.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -52375,7 +52446,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welche Linie ist die Höhe h_c?\nKreuze an.",
+   "text": "Kreuze an, welche Linie die Höhe h_c ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -52515,7 +52586,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Zähle die Kästchen.\nWie lang ist die Höhe h_a?",
+   "text": "Zähle die Kästchen.\nBerechne, wie lang die Höhe h_a ist.",
    "loesung": 6,
    "typischeFehler": [],
    "hilfen": {
@@ -52863,7 +52934,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Von welcher Ecke geht die Höhe h_b aus, und auf welcher Seite steht sie senkrecht? Kreuze an.",
+   "text": "Kreuze an, von welcher Ecke die Höhe h_b ausgeht und auf welcher Seite sie senkrecht steht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -53663,7 +53734,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Das Dreieck ist stumpfwinklig.\nWo liegt der Fußpunkt von h_c?\nKreuze an.",
+   "text": "Das Dreieck ist stumpfwinklig.\nKreuze an, wo der Fußpunkt von h_c liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -53762,7 +53833,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Das Dreieck hat bei C einen rechten Winkel.\nWelche Seite ist zugleich die Höhe h_a?\nKreuze an.",
+   "text": "Das Dreieck hat bei C einen rechten Winkel.\nKreuze an, welche Seite zugleich die Höhe h_a ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -54473,7 +54544,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Fußpunkt der Höhe h_c?\nKreuze an.",
+   "text": "Kreuze an, wo der Fußpunkt der Höhe h_c liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -55039,7 +55110,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Höhenschnittpunkt in einem spitzwinkligen Dreieck? Kreuze an.",
+   "text": "Kreuze an, wo der Höhenschnittpunkt in einem spitzwinkligen Dreieck liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -55960,7 +56031,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welche Linie ist die Mittelsenkrechte von AB?\nKreuze an.",
+   "text": "Kreuze an, welche Linie die Mittelsenkrechte von AB ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -57031,7 +57102,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Ortslinie gehört zur Bedingung: „genau 3 cm von M entfernt“? Kreuze an.",
+   "text": "Kreuze die Ortslinie zur Bedingung „genau 3 cm von M entfernt“ an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -58000,7 +58071,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welcher Strahl ist die Winkelhalbierende?\nKreuze an.",
+   "text": "Kreuze an, welcher Strahl die Winkelhalbierende ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -59205,7 +59276,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Punkt P ist von den beiden Schenkeln eines Winkels gleich weit entfernt. Auf welcher Linie liegt P? Kreuze an.",
+   "text": "Ein Punkt P ist von den beiden Schenkeln eines Winkels gleich weit entfernt. Kreuze an, auf welcher Linie P liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -60276,7 +60347,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Umkreismittelpunkt eines stumpfwinkligen Dreiecks? Kreuze an.",
+   "text": "Kreuze an, wo der Umkreismittelpunkt eines stumpfwinkligen Dreiecks liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -60570,7 +60641,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Umkreismittelpunkt eines rechtwinkligen Dreiecks? Kreuze an.",
+   "text": "Kreuze an, wo der Umkreismittelpunkt eines rechtwinkligen Dreiecks liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -61258,7 +61329,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Wo liegt der Umkreismittelpunkt eines spitzwinkligen Dreiecks? Kreuze an.",
+   "text": "Kreuze an, wo der Umkreismittelpunkt eines spitzwinkligen Dreiecks liegt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -61416,7 +61487,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Warum schneiden sich die drei Mittelsenkrechten in einem Punkt? Kreuze an.",
+   "text": "Begründe, warum sich die drei Mittelsenkrechten in einem Punkt schneiden. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -61607,7 +61678,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Linien brauchst du, um den Inkreismittelpunkt zu finden? Kreuze an.",
+   "text": "Kreuze an, welche Linien du brauchst, um den Inkreismittelpunkt zu finden.",
    "mehrfach": false,
    "optionen": [
     {
@@ -62807,7 +62878,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Paul will den Inkreis eines Dreiecks zeichnen. Welche Linien braucht es dafür zuerst? Kreuze an.",
+   "text": "Paul will den Inkreis eines Dreiecks zeichnen. Kreuze an, welche Linien es dafür zuerst braucht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -62932,7 +63003,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Warum schneiden sich die drei Winkelhalbierenden in einem Punkt? Kreuze an.",
+   "text": "Begründe, warum sich die drei Winkelhalbierenden in einem Punkt schneiden. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -155421,6 +155492,21 @@
     "meilenstein": "6.1.3"
    },
    {
+    "wort": "Primzahl",
+    "erklaerung": "Eine Zahl mit genau zwei Teilern: 1 und sich selbst. 2, 3, 5 und 7 sind Primzahlen. 1 ist keine Primzahl.",
+    "meilenstein": "6.1.X1"
+   },
+   {
+    "wort": "Primfaktorzerlegung",
+    "erklaerung": "Eine Zahl als Produkt von Primzahlen schreiben: 60 = 2 · 2 · 3 · 5.",
+    "meilenstein": "6.1.X1"
+   },
+   {
+    "wort": "kgV",
+    "erklaerung": "Das kleinste gemeinsame Vielfache von zwei Zahlen. Das kgV von 4 und 6 ist 12.",
+    "meilenstein": "6.1.X1"
+   },
+   {
     "wort": "vergleichen",
     "erklaerung": "Herausfinden, welcher Bruch größer oder kleiner ist.",
     "meilenstein": "6.1.4"
@@ -155523,11 +155609,6 @@
    {
     "wort": "ungleichnamig",
     "erklaerung": "Brüche mit verschiedenen Nennern heißen ungleichnamig.",
-    "meilenstein": "6.2.2"
-   },
-   {
-    "wort": "kgV",
-    "erklaerung": "Das kleinste gemeinsame Vielfache von zwei Zahlen. Es ist der Hauptnenner.",
     "meilenstein": "6.2.2"
    },
    {
@@ -195709,7 +195790,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Der Kreis ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?",
+    "text": "Der Kreis ist in gleich große Teile geteilt.\nKreuze an, welcher Bruchteil gefärbt ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -195767,7 +195848,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Das Rechteck ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?\nSchreibe den Bruch.",
+    "text": "Das Rechteck ist in gleich große Teile geteilt.\nGib an, welcher Bruchteil gefärbt ist.\nSchreibe den Bruch.",
     "loesung": "2⁄8",
     "typischeFehler": [
      {
@@ -195852,7 +195933,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Im Kreis ist 2⁄6 gefärbt.\nWie viele Teile sind weiß?",
+    "text": "Im Kreis ist 2⁄6 gefärbt.\nGib an, wie viele Teile weiß sind.",
     "loesung": 4,
     "typischeFehler": [
      {
@@ -195899,7 +195980,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "In welcher Figur ist 2⁄6 gefärbt?\nAchte auf gleich große Teile.",
+    "text": "Kreuze an, in welcher Figur 2⁄6 gefärbt ist.\nAchte auf gleich große Teile.",
     "mehrfach": false,
     "optionen": [
      {
@@ -196005,7 +196086,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Jeder Kreis ist ein Ganzes.\nWie viel ist gefärbt?\nSchreibe als Bruch.",
+    "text": "Jeder Kreis ist ein Ganzes.\nBerechne, wie viel gefärbt ist.\nSchreibe als Bruch.",
     "loesung": "5⁄4",
     "typischeFehler": [
      {
@@ -196056,7 +196137,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Der Streifen ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?",
+    "text": "Der Streifen ist in gleich große Teile geteilt.\nKreuze an, welcher Bruchteil gefärbt ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -196163,7 +196244,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Im Bild siehst du 12 Kugeln.\nWelcher Bruchteil der Kugeln ist nicht gefärbt?",
+    "text": "Im Bild siehst du 12 Kugeln.\nGib an, welcher Bruchteil der Kugeln nicht gefärbt ist.",
     "loesung": "8⁄12",
     "typischeFehler": [
      {
@@ -196217,7 +196298,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "In welchen Figuren ist 1⁄4 gefärbt?\nKreuze alle passenden Figuren an.",
+    "text": "Kreuze alle an, in welchen Figuren 1⁄4 gefärbt ist.\nKreuze alle passenden Figuren an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -196301,7 +196382,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Jeder Kreis ist ein Ganzes.\nIda zählt 8⁄10.\nFinn zählt 8⁄5.\nWelcher Bruch stimmt?",
+    "text": "Jeder Kreis ist ein Ganzes.\nIda zählt 8⁄10.\nFinn zählt 8⁄5.\nKreuze den richtigen Bruch an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -196370,7 +196451,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Jedes Rechteck ist ein Ganzes. Wie viel ist gefärbt?\nSchreibe als Bruch.",
+    "text": "Jedes Rechteck ist ein Ganzes. Berechne, wie viel gefärbt ist.\nSchreibe als Bruch.",
     "loesung": "30⁄12",
     "typischeFehler": [
      {
@@ -196491,7 +196572,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Im Hunderterfeld sollen 13⁄25 gefärbt werden. Wie viele Kästchen sind das?",
+    "text": "Im Hunderterfeld sollen 13⁄25 gefärbt werden. Gib an, wie viele Kästchen das sind.",
     "loesung": 52,
     "typischeFehler": [
      {
@@ -196524,7 +196605,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Jedes Rechteck ist ein Ganzes. Welcher Bruch gibt an, wie viel weiß geblieben ist?",
+    "text": "Jedes Rechteck ist ein Ganzes. Kreuze den Bruch an, der angibt, wie viel weiß geblieben ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -196615,7 +196696,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Ein Kalender hat 40 gleich große Türchen. Ben öffnet zuerst 14 und dann noch 5 Türchen. Welcher Bruchteil ist das zusammen?",
+    "text": "Ein Kalender hat 40 gleich große Türchen. Ben öffnet zuerst 14 und dann noch 5 Türchen. Gib an, welcher Bruchteil das zusammen ist.",
     "loesung": "19⁄40",
     "typischeFehler": [
      {
@@ -196653,7 +196734,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "In welchen Bildern ist 4⁄3 gefärbt? Bei zwei gleichen Figuren ist jede ein Ganzes. Kreuze alle passenden an.",
+    "text": "Kreuze alle Bilder an, in denen 4⁄3 gefärbt ist. Bei zwei gleichen Figuren ist jede ein Ganzes.",
     "mehrfach": true,
     "optionen": [
      {
@@ -196803,7 +196884,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Im Kreis ist 6⁄12 gefärbt.\nAlle drei Brüche sind gleich groß.\nWelcher Bruch ist so weit wie möglich gekürzt?",
+    "text": "Im Kreis ist 6⁄12 gefärbt.\nAlle drei Brüche sind gleich groß.\nKreuze an, welcher Bruch so weit wie möglich gekürzt ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -196859,7 +196940,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Welcher Bruchteil ist gefärbt?\nKürze so weit wie möglich.",
+    "text": "Gib an, welcher Bruchteil gefärbt ist.\nKürze so weit wie möglich.",
     "loesung": "1⁄6",
     "typischeFehler": [
      {
@@ -197373,7 +197454,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Im Bild siehst du 16 Kugeln.\nWelcher Bruchteil der Kugeln ist gefärbt?\nKürze vollständig.",
+    "text": "Im Bild siehst du 16 Kugeln.\nGib an, welcher Bruchteil der Kugeln gefärbt ist.\nKürze vollständig.",
     "loesung": "3⁄4",
     "typischeFehler": [
      {
@@ -197439,7 +197520,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Brüche sind vollständig gekürzt?\nKreuze alle an.",
+    "text": "Kreuze an, welche Brüche vollständig gekürzt sind.",
     "mehrfach": true,
     "optionen": [
      {
@@ -197519,7 +197600,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Von 128 Fahrrädern sind 56 Mountainbikes. Welcher Anteil der Fahrräder ist das? Kürze vollständig.",
+    "text": "Von 128 Fahrrädern sind 56 Mountainbikes. Gib an, welcher Anteil der Fahrräder das ist. Kürze vollständig.",
     "loesung": "7⁄16",
     "typischeFehler": [
      {
@@ -197618,7 +197699,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Brüche ergeben vollständig gekürzt 3⁄5? Kreuze alle an.",
+    "text": "Kreuze alle Brüche an, die vollständig gekürzt 3⁄5 ergeben.",
     "mehrfach": true,
     "optionen": [
      {
@@ -197665,7 +197746,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Der Bruch ergibt vollständig gekürzt 4⁄9. Welcher Nenner fehlt? 40⁄{{a}} = 4⁄9",
+    "text": "Der Bruch ergibt vollständig gekürzt 4⁄9. Ergänze den fehlenden Nenner. 40⁄{{a}} = 4⁄9",
     "luecken": {
      "a": {
       "loesung": 90,
@@ -197710,7 +197791,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt?\n1⁄2 ▢ 1⁄4",
+    "text": "Kreuze das passende Zeichen an.\n1⁄2 ▢ 1⁄4",
     "mehrfach": false,
     "optionen": [
      {
@@ -197783,7 +197864,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Kreise sind gleich groß.\nWelches Zeichen passt?\n5⁄10 ▢ 3⁄5",
+    "text": "Die Kreise sind gleich groß.\nKreuze das passende Zeichen an.\n5⁄10 ▢ 3⁄5",
     "mehrfach": false,
     "optionen": [
      {
@@ -197862,7 +197943,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Die Streifen zeigen drei Brüche.\nWelcher Bruch ist am kleinsten?",
+    "text": "Die Streifen zeigen drei Brüche.\nKreuze an, welcher Bruch am kleinsten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -197933,7 +198014,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Streifen sind gleich lang.\nWelches Zeichen passt?\n1⁄3 ▢ 2⁄9",
+    "text": "Die Streifen sind gleich lang.\nKreuze das passende Zeichen an.\n1⁄3 ▢ 2⁄9",
     "mehrfach": false,
     "optionen": [
      {
@@ -198007,7 +198088,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Kreise sind gleich groß.\nIn welcher Figur ist am wenigsten gefärbt?",
+    "text": "Die Kreise sind gleich groß.\nKreuze an, in welcher Figur am wenigsten gefärbt ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198143,7 +198224,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt?\n14⁄20 ▢ 3⁄5",
+    "text": "Kreuze das passende Zeichen an.\n14⁄20 ▢ 3⁄5",
     "mehrfach": false,
     "optionen": [
      {
@@ -198191,7 +198272,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Streifen sind gleich lang.\nWelches Zeichen passt?\n2⁄5 ▢ 3⁄10",
+    "text": "Die Streifen sind gleich lang.\nKreuze das passende Zeichen an.\n2⁄5 ▢ 3⁄10",
     "mehrfach": false,
     "optionen": [
      {
@@ -198267,7 +198348,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welcher Bruch ist am größten?",
+    "text": "Kreuze an, welcher Bruch am größten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198307,7 +198388,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Jeder Kreis ist ein Ganzes.\nWelches Zeichen passt?\n8⁄6 ▢ 17⁄12",
+    "text": "Jeder Kreis ist ein Ganzes.\nKreuze das passende Zeichen an.\n8⁄6 ▢ 17⁄12",
     "mehrfach": false,
     "optionen": [
      {
@@ -198468,7 +198549,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Jonas sagt: „4⁄5 ist kleiner als 15⁄20.“\nStimmt das?",
+    "text": "Jonas sagt: „4⁄5 ist kleiner als 15⁄20.“\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198508,7 +198589,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? 7⁄9 ▢ 11⁄12",
+    "text": "Kreuze das passende Zeichen an. 7⁄9 ▢ 11⁄12",
     "mehrfach": false,
     "optionen": [
      {
@@ -198647,7 +198728,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welcher Bruch ist am größten?",
+    "text": "Kreuze an, welcher Bruch am größten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198691,7 +198772,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Brüche liegen zwischen 1⁄2 und 2⁄3? Kreuze alle an.",
+    "text": "Kreuze alle Brüche an, die zwischen 1⁄2 und 2⁄3 liegen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -198739,7 +198820,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Mia hat schon 3⁄4 ihres Puzzles gelegt, Ben hat 5⁄6 und Lena hat 5⁄8. Welcher Anteil ist am kleinsten?",
+    "text": "Mia hat schon 3⁄4 ihres Puzzles gelegt, Ben hat 5⁄6 und Lena hat 5⁄8. Kreuze an, welcher Anteil am kleinsten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198837,7 +198918,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie viel sind 5⁄6 von 18 kg?",
+    "text": "Berechne, wie viel 5⁄6 von 18 kg sind.",
     "loesung": 15,
     "typischeFehler": [
      {
@@ -198885,7 +198966,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Wie viel sind 3⁄8 von 16 €?",
+    "text": "Kreuze an, wie viel 3⁄8 von 16 € sind.",
     "mehrfach": false,
     "optionen": [
      {
@@ -198983,7 +199064,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Eine Schnur ist 36 m lang.\nSara schneidet 5⁄6 davon ab.\nWie lang ist das Stück?",
+    "text": "Eine Schnur ist 36 m lang.\nSara schneidet 5⁄6 davon ab.\nBerechne, wie lang das Stück ist.",
     "loesung": 30,
     "typischeFehler": [
      {
@@ -199027,7 +199108,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie viel Cent sind 2⁄5 von 25 ct?",
+    "text": "Berechne, wie viel Cent 2⁄5 von 25 ct sind.",
     "loesung": 10,
     "typischeFehler": [
      {
@@ -199071,7 +199152,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Wie viele Minuten sind 3⁄4 h?",
+    "text": "Berechne, wie viele Minuten 3⁄4 h sind.",
     "loesung": 45,
     "typischeFehler": [
      {
@@ -199170,7 +199251,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Wie viele Zentimeter sind 4 2⁄5 m?",
+    "text": "Berechne, wie viele Zentimeter 4 2⁄5 m sind.",
     "loesung": 440,
     "typischeFehler": [
      {
@@ -199206,7 +199287,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Ein Wanderweg ist 3 km lang.\nOle hat schon 3⁄10 davon geschafft.\nWie viele Meter sind das?",
+    "text": "Ein Wanderweg ist 3 km lang.\nOle hat schon 3⁄10 davon geschafft.\nBerechne, wie viele Meter das sind.",
     "loesung": 900,
     "typischeFehler": [
      {
@@ -199257,7 +199338,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Emre rechnet: 4⁄5 von 15 kg = 12 kg\nStimmt das?",
+    "text": "Emre rechnet: 4⁄5 von 15 kg = 12 kg\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -199312,7 +199393,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt?\n3⁄4 von 16 € ▢ 2⁄3 von 6 €",
+    "text": "Kreuze das passende Zeichen an.\n3⁄4 von 16 € ▢ 2⁄3 von 6 €",
     "mehrfach": false,
     "optionen": [
      {
@@ -199432,7 +199513,7 @@
      "symbolisch"
     ],
     "format": "groesse",
-    "text": "Von 3 1⁄2 kg Mehl werden 4⁄5 verbacken. Wie viel Mehl ist das? Gib das Ergebnis in einer passenden Einheit an.",
+    "text": "Von 3 1⁄2 kg Mehl werden 4⁄5 verbacken. Berechne, wie viel Mehl das ist. Gib das Ergebnis in einer passenden Einheit an.",
     "groesse": "gewicht",
     "loesung": 2800000,
     "einheit": "g",
@@ -199470,7 +199551,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Wie viele Cent sind 17⁄20 von 5 €?",
+    "text": "Berechne, wie viele Cent 17⁄20 von 5 € sind.",
     "loesung": 425,
     "typischeFehler": [
      {
@@ -199505,7 +199586,7 @@
      "symbolisch"
     ],
     "format": "groesse",
-    "text": "Eine Zugfahrt dauert 1 h 40 min. 9⁄10 davon sind schon vorbei. Wie lange dauert der Rest? Gib das Ergebnis in einer passenden Einheit an.",
+    "text": "Eine Zugfahrt dauert 1 h 40 min. 9⁄10 davon sind schon vorbei. Berechne, wie lange der Rest dauert. Gib das Ergebnis in einer passenden Einheit an.",
     "groesse": "zeit",
     "loesung": 600,
     "einheit": "min",
@@ -199543,7 +199624,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? 3⁄4 von 2 km ▢ 7⁄10 von 2000 m",
+    "text": "Kreuze das passende Zeichen an. 3⁄4 von 2 km ▢ 7⁄10 von 2000 m",
     "mehrfach": false,
     "optionen": [
      {
@@ -199585,7 +199666,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "1⁄8 der Strecke sind 4 km.\nWie lang ist die ganze Strecke?",
+    "text": "1⁄8 der Strecke sind 4 km.\nBerechne, wie lang die ganze Strecke ist.",
     "loesung": 32,
     "typischeFehler": [
      {
@@ -199629,7 +199710,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Im Bild siehst du 9 Kugeln.\n6 Kugeln sind gefärbt.\nWelcher Anteil der Kugeln ist gefärbt?\nKürze so weit wie möglich.",
+    "text": "Im Bild siehst du 9 Kugeln.\n6 Kugeln sind gefärbt.\nGib an, welcher Anteil der Kugeln gefärbt ist.\nKürze so weit wie möglich.",
     "loesung": "2⁄3",
     "typischeFehler": [
      {
@@ -199679,7 +199760,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "1⁄3 des Preises sind 8 €.\nWie hoch ist der ganze Preis?",
+    "text": "1⁄3 des Preises sind 8 €.\nBerechne, wie hoch der ganze Preis ist.",
     "loesung": 24,
     "typischeFehler": [
      {
@@ -199723,7 +199804,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "1⁄3 der Kinder sind 7 Kinder.\nWie viele Kinder sind es zusammen?",
+    "text": "1⁄3 der Kinder sind 7 Kinder.\nKreuze an, wie viele Kinder es zusammen sind.",
     "mehrfach": false,
     "optionen": [
      {
@@ -199777,7 +199858,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "2⁄3 des Weges sind 6 km.\nWie lang ist der ganze Weg?",
+    "text": "2⁄3 des Weges sind 6 km.\nBerechne, wie lang der ganze Weg ist.",
     "loesung": 9,
     "typischeFehler": [
      {
@@ -199827,7 +199908,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Von 10 Feldern sind 6 gefärbt.\nWelcher Anteil ist das?\nKürze so weit wie möglich.",
+    "text": "Von 10 Feldern sind 6 gefärbt.\nGib an, welcher Anteil das ist.\nKürze so weit wie möglich.",
     "loesung": "3⁄5",
     "typischeFehler": [
      {
@@ -199878,7 +199959,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "5⁄8 der Strecke sind 35 km.\nWie lang ist die ganze Strecke?",
+    "text": "5⁄8 der Strecke sind 35 km.\nBerechne, wie lang die ganze Strecke ist.",
     "loesung": 56,
     "typischeFehler": [
      {
@@ -199927,7 +200008,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "3⁄4 vom Gewicht sind 18 kg.\nEin Teil: 18 kg : 3 = {{a}} kg\nDas Ganze: {{b}} kg",
+    "text": "3⁄4 vom Gewicht sind 18 kg.\nErgänze die fehlenden Zahlen.\nEin Teil: 18 kg : 3 = {{a}} kg\nDas Ganze: {{b}} kg",
     "luecken": {
      "a": {
       "loesung": 6,
@@ -199985,7 +200066,7 @@
      "modellieren"
     ],
     "format": "bruch",
-    "text": "Von 20 Bällen sind 4 rot.\nWelcher Anteil ist das?\nKürze vollständig.",
+    "text": "Von 20 Bällen sind 4 rot.\nGib an, welcher Anteil das ist.\nKürze vollständig.",
     "loesung": "1⁄5",
     "typischeFehler": [
      {
@@ -200017,7 +200098,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Der Kreis zeigt eine Stunde.\nGefärbt sind 35 min.\nWelcher Anteil von 1 h ist das?\nKürze vollständig.",
+    "text": "Der Kreis zeigt eine Stunde.\nGefärbt sind 35 min.\nGib das als Anteil von 1 h an.\nKürze vollständig.",
     "loesung": "7⁄12",
     "typischeFehler": [
      {
@@ -200067,7 +200148,7 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Jonas hat 5⁄6 eines Buches gelesen.\nDas sind 75 Seiten.\nWie viele Seiten hat das Buch?",
+    "text": "Jonas hat 5⁄6 eines Buches gelesen.\nDas sind 75 Seiten.\nBerechne, wie viele Seiten das Buch hat.",
     "loesung": 90,
     "typischeFehler": [
      {
@@ -200099,7 +200180,7 @@
      "modellieren"
     ],
     "format": "auswahl",
-    "text": "1⁄6 der Klasse sind 5 Kinder.\nMara sagt: „Die Klasse hat 11 Kinder.“\nStimmt das?",
+    "text": "1⁄6 der Klasse sind 5 Kinder.\nMara sagt: „Die Klasse hat 11 Kinder.“\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -200151,7 +200232,7 @@
      "modellieren"
     ],
     "format": "groesse",
-    "text": "5⁄8 einer Lieferung sind 2000 g. Wie schwer ist die ganze Lieferung? Gib das Ergebnis in einer passenden Einheit an.",
+    "text": "5⁄8 einer Lieferung sind 2000 g. Berechne, wie schwer die ganze Lieferung ist. Gib das Ergebnis in einer passenden Einheit an.",
     "groesse": "gewicht",
     "loesung": 3200000,
     "einheit": "g",
@@ -200193,7 +200274,7 @@
      "modellieren"
     ],
     "format": "bruch",
-    "text": "Welcher Anteil von 4 kg sind 1000 g? Kürze vollständig.",
+    "text": "Gib 1000 g als Anteil von 4 kg an. Kürze vollständig.",
     "loesung": "1⁄4",
     "typischeFehler": [
      {
@@ -200220,7 +200301,7 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Tom kauft ein und hat danach noch 3⁄4 des Geldes übrig. Das sind 27 €. Wie viel Euro hatte Tom vor dem Einkauf?",
+    "text": "Tom kauft ein und hat danach noch 3⁄4 des Geldes übrig. Das sind 27 €. Berechne, wie viel Euro Tom vor dem Einkauf hatte.",
     "loesung": 36,
     "typischeFehler": [
      {
@@ -200251,7 +200332,7 @@
      "modellieren"
     ],
     "format": "bruch",
-    "text": "Welcher Anteil von 1 h sind 16 min? Kürze vollständig.",
+    "text": "Gib 16 min als Anteil von 1 h an. Kürze vollständig.",
     "loesung": "4⁄15",
     "typischeFehler": [
      {
@@ -200277,7 +200358,7 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Jonas hat schon 3⁄4 eines Buches gelesen. Es fehlen noch 15 Seiten. Wie viele Seiten hat das Buch?",
+    "text": "Jonas hat schon 3⁄4 eines Buches gelesen. Es fehlen noch 15 Seiten. Berechne, wie viele Seiten das Buch hat.",
     "loesung": 60,
     "typischeFehler": [
      {
@@ -200312,7 +200393,7 @@
      "modellieren"
     ],
     "format": "auswahl",
-    "text": "In der einen Klasse kommen 11 von 24 Kindern mit dem Rad, in der anderen sind es 15 von 30 Kindern. Vergleiche die Anteile. Welches Zeichen passt? 11⁄24 ▢ 15⁄30",
+    "text": "In der einen Klasse kommen 11 von 24 Kindern mit dem Rad, in der anderen sind es 15 von 30 Kindern. Vergleiche die Anteile. Kreuze das passende Zeichen an. 11⁄24 ▢ 15⁄30",
     "mehrfach": false,
     "optionen": [
      {
@@ -200467,7 +200548,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nWie viel ist 1⁄7 + 2⁄7?",
+    "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nKreuze an, wie viel 1⁄7 + 2⁄7 ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -200531,7 +200612,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Streifen ist 6⁄7 gefärbt.\nDavon nimmst du 4⁄7 weg.\n6⁄7 − 4⁄7 = {{a}}⁄7",
+    "text": "Im Streifen ist 6⁄7 gefärbt.\nDavon nimmst du 4⁄7 weg.\nErgänze die fehlende Zahl.\n6⁄7 − 4⁄7 = {{a}}⁄7",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -200583,7 +200664,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Der Akku ist zu 8⁄10 voll.\nAli spielt und verbraucht 7⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?",
+    "text": "Der Akku ist zu 8⁄10 voll.\nAli spielt und verbraucht 7⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.",
     "loesung": "1⁄10",
     "typischeFehler": [
      {
@@ -200773,7 +200854,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Streifen ist 7⁄8 gefärbt.\nWelcher Zähler fehlt?\n3⁄8 + {{a}}⁄8 = 7⁄8",
+    "text": "Im Streifen ist 7⁄8 gefärbt.\nErgänze den fehlenden Zähler.\n3⁄8 + {{a}}⁄8 = 7⁄8",
     "luecken": {
      "a": {
       "loesung": 4,
@@ -200861,7 +200942,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Der Akku ist zu 9⁄10 voll.\nTom hört Musik und verbraucht 7⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?\nKürze das Ergebnis vollständig.",
+    "text": "Der Akku ist zu 9⁄10 voll.\nTom hört Musik und verbraucht 7⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.\nKürze das Ergebnis vollständig.",
     "loesung": "1⁄5",
     "typischeFehler": [
      {
@@ -200916,7 +200997,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6\nStimmt das?",
+    "text": "Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -200990,7 +201071,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Welchen Bruch musst du zu 1⁄30 addieren, um 23⁄30 zu erhalten? Kürze vollständig.",
+    "text": "Gib an, welchen Bruch du zu 1⁄30 addieren musst, um 23⁄30 zu erhalten. Kürze vollständig.",
     "loesung": "11⁄15",
     "typischeFehler": [
      {
@@ -201020,7 +201101,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Ein Blechkuchen ist in 20 gleich große Stücke geschnitten. Ben nimmt 7⁄20 des Kuchens mit, Tom nimmt 3⁄20. Welcher Bruchteil des Kuchens bleibt übrig? Kürze vollständig.",
+    "text": "Ein Blechkuchen ist in 20 gleich große Stücke geschnitten. Ben nimmt 7⁄20 des Kuchens mit, Tom nimmt 3⁄20. Gib an, welcher Bruchteil des Kuchens übrig bleibt. Kürze vollständig.",
     "loesung": "1⁄2",
     "typischeFehler": [
      {
@@ -201087,7 +201168,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Gleichungen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -201128,7 +201209,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Warum bleibt der Nenner gleich, wenn du gleichnamige Brüche addierst?",
+    "text": "Begründe, warum der Nenner gleich bleibt, wenn du gleichnamige Brüche addierst.",
     "mehrfach": false,
     "optionen": [
      {
@@ -201241,7 +201322,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\n1⁄2 = {{a}}⁄4",
+    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nErgänze die fehlende Zahl.\n1⁄2 = {{a}}⁄4",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -201359,7 +201440,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nWie viel ist 1⁄2 + 1⁄4?",
+    "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nKreuze an, wie viel 1⁄2 + 1⁄4 ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -201422,7 +201503,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nWie viel Pizza essen beide zusammen?",
+    "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nBerechne, wie viel Pizza beide zusammen essen.",
     "loesung": "2⁄3",
     "typischeFehler": [
      {
@@ -201618,7 +201699,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?\nKürze das Ergebnis vollständig.",
+    "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.\nKürze das Ergebnis vollständig.",
     "loesung": "1⁄2",
     "typischeFehler": [
      {
@@ -201751,7 +201832,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nStimmt das?",
+    "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -201880,7 +201961,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Wie viele Kilometer sind das zusammen? Kürze vollständig.",
+    "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Berechne, wie viele Kilometer das zusammen sind. Kürze vollständig.",
     "loesung": "5 5⁄8",
     "gemischt": true,
     "typischeFehler": [
@@ -201946,7 +202027,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Welchen Bruch musst du von 3⁄5 subtrahieren, um 13⁄25 zu erhalten? Kürze vollständig.",
+    "text": "Gib an, welchen Bruch du von 3⁄5 subtrahieren musst, um 13⁄25 zu erhalten. Kürze vollständig.",
     "loesung": "2⁄25",
     "typischeFehler": [
      {
@@ -201976,7 +202057,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Gleichungen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -202165,7 +202246,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Im Streifen ist 1⁄2 gefärbt.\nWie viel ist 1⁄2 : 3?",
+    "text": "Im Streifen ist 1⁄2 gefärbt.\nKreuze an, wie viel 1⁄2 : 3 ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -202528,7 +202609,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Im Streifen ist 9⁄10 gefärbt.\nLina rechnet: 9⁄10 : 3 = 27⁄10\nStimmt das?",
+    "text": "Im Streifen ist 9⁄10 gefärbt.\nLina rechnet: 9⁄10 : 3 = 27⁄10\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -202644,7 +202725,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Durch welche Zahl musst du 4⁄9 dividieren, um 4⁄63 zu erhalten?",
+    "text": "Gib an, durch welche Zahl du 4⁄9 dividieren musst, um 4⁄63 zu erhalten.",
     "loesung": 7,
     "typischeFehler": [
      {
@@ -202704,7 +202785,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? 5⁄6 : 2 ▢ 5⁄6",
+    "text": "Kreuze das passende Zeichen an. 5⁄6 : 2 ▢ 5⁄6",
     "mehrfach": false,
     "optionen": [
      {
@@ -202742,7 +202823,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Ein Bruch wird durch eine natürliche Zahl dividiert, die größer als 1 ist. Was gilt für das Ergebnis?",
+    "text": "Ein Bruch wird durch eine natürliche Zahl dividiert, die größer als 1 ist. Kreuze an, was für das Ergebnis gilt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -202901,7 +202982,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nWie viel ist 1⁄2 · 1⁄4?",
+    "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nKreuze an, wie viel 1⁄2 · 1⁄4 ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -203222,7 +203303,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\n4⁄5 · 3⁄4 = {{a}}⁄{{b}}",
+    "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\nErgänze die fehlenden Zahlen.\n4⁄5 · 3⁄4 = {{a}}⁄{{b}}",
     "luecken": {
      "a": {
       "loesung": 12,
@@ -203311,7 +203392,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Welcher Zähler fehlt?\n3⁄4 · {{a}}⁄5 = 9⁄20",
+    "text": "Ergänze den fehlenden Zähler.\n3⁄4 · {{a}}⁄5 = 9⁄20",
     "luecken": {
      "a": {
       "loesung": 3,
@@ -203414,7 +203495,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nMara rechnet: 1⁄4 · 1⁄4 = 1⁄4\nStimmt das?",
+    "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nMara rechnet: 1⁄4 · 1⁄4 = 1⁄4\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -203598,7 +203679,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? 1⁄5 · 1⁄6 ▢ 1⁄5",
+    "text": "Kreuze das passende Zeichen an. 1⁄5 · 1⁄6 ▢ 1⁄5",
     "mehrfach": false,
     "optionen": [
      {
@@ -203636,7 +203717,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Du multiplizierst eine Zahl mit einem Bruch, der kleiner als 1 ist. Was gilt für das Ergebnis?",
+    "text": "Du multiplizierst eine Zahl mit einem Bruch, der kleiner als 1 ist. Kreuze an, was für das Ergebnis gilt.",
     "mehrfach": false,
     "optionen": [
      {

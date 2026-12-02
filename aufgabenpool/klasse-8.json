@@ -1832,6 +1832,36 @@
    "beschreibung": "Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.",
    "hinweis": "Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.",
    "kind": "Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus."
+  },
+  "konto-abheben-addiert": {
+   "beschreibung": "Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt.",
+   "hinweis": "Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus.",
+   "kind": "Du weißt jetzt: Abheben heißt Minus."
+  },
+  "teiler-vielfache-verwechselt": {
+   "beschreibung": "Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12.",
+   "hinweis": "Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl.",
+   "kind": "Du hältst Teiler und Vielfache jetzt auseinander."
+  },
+  "teilbar-regel-verwechselt": {
+   "beschreibung": "Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme.",
+   "hinweis": "Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe.",
+   "kind": "Du nimmst jetzt für jeden Teiler die passende Regel."
+  },
+  "kgv-produkt": {
+   "beschreibung": "Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen.",
+   "hinweis": "Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf.",
+   "kind": "Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt."
+  },
+  "eins-ist-primzahl": {
+   "beschreibung": "Hält 1 für eine Primzahl.",
+   "hinweis": "Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler.",
+   "kind": "Du weißt jetzt: 1 ist keine Primzahl."
+  },
+  "verhaeltnis-als-anteil": {
+   "beschreibung": "Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.",
+   "hinweis": "Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.",
+   "kind": "Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile."
   }
  },
  "kompetenzen": {
@@ -124144,6 +124174,16 @@
     "meilenstein": "6.1.3"
    },
    {
+    "wort": "Primfaktorzerlegung",
+    "erklaerung": "Eine Zahl als Produkt von Primzahlen schreiben: 60 = 2 · 2 · 3 · 5.",
+    "meilenstein": "6.1.X1"
+   },
+   {
+    "wort": "kgV",
+    "erklaerung": "Das kleinste gemeinsame Vielfache von zwei Zahlen. Das kgV von 4 und 6 ist 12.",
+    "meilenstein": "6.1.X1"
+   },
+   {
     "wort": "vergleichen",
     "erklaerung": "Herausfinden, welcher Bruch größer oder kleiner ist.",
     "meilenstein": "6.1.4"
@@ -124196,11 +124236,6 @@
    {
     "wort": "ungleichnamig",
     "erklaerung": "Brüche mit verschiedenen Nennern heißen ungleichnamig.",
-    "meilenstein": "6.2.2"
-   },
-   {
-    "wort": "kgV",
-    "erklaerung": "Das kleinste gemeinsame Vielfache von zwei Zahlen. Es ist der Hauptnenner.",
     "meilenstein": "6.2.2"
    },
    {
@@ -135507,7 +135542,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\n1⁄2 = {{a}}⁄4",
+    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nErgänze die fehlende Zahl.\n1⁄2 = {{a}}⁄4",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -135625,7 +135660,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nWie viel ist 1⁄2 + 1⁄4?",
+    "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nKreuze an, wie viel 1⁄2 + 1⁄4 ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -135688,7 +135723,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nWie viel Pizza essen beide zusammen?",
+    "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nBerechne, wie viel Pizza beide zusammen essen.",
     "loesung": "2⁄3",
     "typischeFehler": [
      {
@@ -135884,7 +135919,7 @@
      "kommunizieren"
     ],
     "format": "bruch",
-    "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?\nKürze das Ergebnis vollständig.",
+    "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.\nKürze das Ergebnis vollständig.",
     "loesung": "1⁄2",
     "typischeFehler": [
      {
@@ -136017,7 +136052,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nStimmt das?",
+    "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -136146,7 +136181,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Wie viele Kilometer sind das zusammen? Kürze vollständig.",
+    "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Berechne, wie viele Kilometer das zusammen sind. Kürze vollständig.",
     "loesung": "5 5⁄8",
     "gemischt": true,
     "typischeFehler": [
@@ -136212,7 +136247,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "Welchen Bruch musst du von 3⁄5 subtrahieren, um 13⁄25 zu erhalten? Kürze vollständig.",
+    "text": "Gib an, welchen Bruch du von 3⁄5 subtrahieren musst, um 13⁄25 zu erhalten. Kürze vollständig.",
     "loesung": "2⁄25",
     "typischeFehler": [
      {
@@ -136242,7 +136277,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Gleichungen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -136282,7 +136317,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf den Punkt A.\nWelche Koordinaten hat A?",
+    "text": "Schau auf den Punkt A.\nGib die Koordinaten von A an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -136545,7 +136580,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte A, B und C.\nWelcher Punkt hat die Koordinaten (1|−2)?",
+    "text": "Schau auf die Punkte A, B und C.\nKreuze den Punkt mit den Koordinaten (1|−2) an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -136865,7 +136900,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf den Punkt B.\nWelche Koordinaten hat B?",
+    "text": "Schau auf den Punkt B.\nGib die Koordinaten von B an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -136986,7 +137021,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Jonas soll den Punkt (4|−6) eintragen.\nJonas zeichnet aber den Punkt Q.\nWelche Koordinaten hat Q wirklich?",
+    "text": "Jonas soll den Punkt (4|−6) eintragen.\nJonas zeichnet aber den Punkt Q.\nGib die richtigen Koordinaten von Q an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137043,7 +137078,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "In welchem Quadranten liegt der Punkt P(−9|1)?",
+    "text": "Kreuze an, in welchem Quadranten der Punkt P(−9|1) liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137165,7 +137200,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Wo liegt der Punkt P(0|−7)?",
+    "text": "Kreuze an, wo der Punkt P(0|−7) liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137401,7 +137436,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −3 ▢ −2",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −3 ▢ −2",
     "mehrfach": false,
     "optionen": [
      {
@@ -137452,7 +137487,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −8 ▢ 3",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −8 ▢ 3",
     "mehrfach": false,
     "optionen": [
      {
@@ -137504,7 +137539,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Zahl ist am kleinsten?",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze an, welche Zahl am kleinsten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137555,7 +137590,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Die Thermometer zeigen die Temperatur in zwei Orten.\nWo ist es kälter?",
+    "text": "Die Thermometer zeigen die Temperatur in zwei Orten.\nKreuze an, wo es kälter ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137606,7 +137641,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Zahlengerade.\nWelche Aussage stimmt?",
+    "text": "Schau auf die Zahlengerade.\nKreuze die richtige Aussage an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137654,7 +137689,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Zahlengerade.\nWelches Zeichen passt? −2 ▢ 0",
+    "text": "Schau auf die Zahlengerade.\nKreuze das passende Zeichen an. −2 ▢ 0",
     "mehrfach": false,
     "optionen": [
      {
@@ -137704,7 +137739,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? −40 ▢ −16",
+    "text": "Kreuze das passende Zeichen an. −40 ▢ −16",
     "mehrfach": false,
     "optionen": [
      {
@@ -137744,7 +137779,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −0,7 ▢ −1,6",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −0,7 ▢ −1,6",
     "mehrfach": false,
     "optionen": [
      {
@@ -137797,7 +137832,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Zahl ist am größten?",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze an, welche Zahl am größten ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137849,7 +137884,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelches Zeichen passt? −7⁄8 ▢ −3⁄8",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze das passende Zeichen an. −7⁄8 ▢ −3⁄8",
     "mehrfach": false,
     "optionen": [
      {
@@ -137901,7 +137936,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Aussage stimmt?",
+    "text": "Kreuze die richtige Aussage an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -137939,7 +137974,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Zahl passt in das Kästchen?\n−7 < ▢ < −5",
+    "text": "Kreuze an, welche Zahl in das Kästchen passt.\n−7 < ▢ < −5",
     "mehrfach": false,
     "optionen": [
      {
@@ -137978,7 +138013,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? −4,3 ▢ −4,47",
+    "text": "Kreuze das passende Zeichen an. −4,3 ▢ −4,47",
     "mehrfach": false,
     "optionen": [
      {
@@ -138017,7 +138052,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? −3⁄5 ▢ −0,63",
+    "text": "Kreuze das passende Zeichen an. −3⁄5 ▢ −0,63",
     "mehrfach": false,
     "optionen": [
      {
@@ -138056,7 +138091,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Aussagen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Aussagen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -138097,7 +138132,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welches Zeichen passt? −3⁄5 ▢ −1⁄5",
+    "text": "Kreuze das passende Zeichen an. −3⁄5 ▢ −1⁄5",
     "mehrfach": false,
     "optionen": [
      {
@@ -138136,7 +138171,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Zahlen passen in das Kästchen? −2 < ▢ < −1,7\nKreuze alle an.",
+    "text": "Kreuze alle Zahlen an, die in das Kästchen passen. −2 < ▢ < −1,7\nKreuze alle an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -138178,7 +138213,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Welche Aussagen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Aussagen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -138219,7 +138254,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Schau auf die Zahlengerade.\nWie viele Sprünge sind es?\n(−8) : {{a}} = −4",
+    "text": "Schau auf die Zahlengerade.\nGib an, wie viele Sprünge es sind.\n(−8) : {{a}} = −4",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -138271,7 +138306,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Ein Taucher sinkt in 3 Minuten auf −15 m.\nEr sinkt in jeder Minute gleich viel.\nBei welcher Höhe ist er nach 1 Minute?",
+    "text": "Ein Taucher sinkt in 3 Minuten auf −15 m.\nEr sinkt in jeder Minute gleich viel.\nGib an, bei welcher Höhe er nach 1 Minute ist.",
     "loesung": -5,
     "typischeFehler": [
      {
@@ -138381,7 +138416,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Schau auf die Zahlengerade.\nWelche Zahl fehlt?\n({{a}}) : 3 = −4",
+    "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n({{a}}) : 3 = −4",
     "luecken": {
      "a": {
       "loesung": -12,
@@ -138442,7 +138477,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Schau auf die Punkte an der Zahlengeraden.\nWelche Rechnung stimmt?",
+    "text": "Schau auf die Punkte an der Zahlengeraden.\nKreuze die richtige Rechnung an.",
     "mehrfach": false,
     "optionen": [
      {
@@ -138491,7 +138526,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Vor 2 Stunden waren es 0 °C.\nSeitdem fällt die Temperatur jede Stunde gleich viel.\nWie kalt war es nach 1 Stunde?",
+    "text": "Vor 2 Stunden waren es 0 °C.\nSeitdem fällt die Temperatur jede Stunde gleich viel.\nBerechne, wie kalt es nach 1 Stunde war.",
     "loesung": -5,
     "typischeFehler": [
      {
@@ -138666,7 +138701,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "6 Freunde haben zusammen 15,00 € Schulden.\nSie teilen die Schulden gerecht auf.\nWie hoch ist der Kontostand von jedem?",
+    "text": "6 Freunde haben zusammen 15,00 € Schulden.\nSie teilen die Schulden gerecht auf.\nBerechne, wie hoch der Kontostand von jedem ist.",
     "loesung": "−2,50",
     "typischeFehler": [
      {
@@ -138706,7 +138741,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Schau auf die Zahlengerade.\nWie oft passt der Sprung −0,3 in den Weg?\n(−1,8) : ({{a}}) = 6",
+    "text": "Schau auf die Zahlengerade.\nBerechne, wie oft der Sprung −0,3 in den Weg passt.\n(−1,8) : ({{a}}) = 6",
     "luecken": {
      "a": {
       "loesung": "−0,3",
@@ -138779,7 +138814,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "An 4 Tagen wurden diese Temperaturen gemessen:\n−0,8 °C, 1 °C, −2,8 °C, 0,6 °C.\nWie hoch ist der Durchschnitt?",
+    "text": "An 4 Tagen wurden diese Temperaturen gemessen:\n−0,8 °C, 1 °C, −2,8 °C, 0,6 °C.\nBerechne, wie hoch der Durchschnitt ist.",
     "loesung": "−0,5",
     "typischeFehler": [
      {
@@ -138893,23 +138928,37 @@
     "niveau": "M",
     "afb": 1,
     "kompetenz": [
-     "symbolisch"
+     "argumentieren"
     ],
-    "format": "zahl",
-    "text": "Berechne: 1,4 : (−7)",
-    "loesung": "−0,2",
-    "typischeFehler": [
+    "format": "auswahl",
+    "text": "Mia sagt: „Beim Teilen darf ich die Zahlen tauschen: (−48) : 6 = 6 : (−48).“\nBeurteile die Aussage.",
+    "mehrfach": false,
+    "optionen": [
      {
-      "wert": "0,2",
-      "fehlvorstellung": "vorzeichen-division"
+      "text": "Stimmt nicht. (−48) : 6 = −8, aber 6 : (−48) = −1⁄8.",
+      "richtig": true
+     },
+     {
+      "text": "Stimmt. Beim Teilen darf man die Zahlen tauschen.",
+      "richtig": false,
+      "fehlvorstellung": "gesetz-auf-division"
+     },
+     {
+      "text": "Stimmt. Beide Seiten ergeben −8.",
+      "richtig": false,
+      "fehlvorstellung": "gesetz-auf-division"
      }
     ],
     "hilfen": {
-     "tipp": "Verschiedene Vorzeichen ergeben Minus.",
-     "loesungsschritt": "Dividiere die Beträge. Der Dividend ist positiv, der Divisor negativ."
+     "tipp": "Das Vertauschungsgesetz gilt für Plus und Mal, nicht für Geteilt.",
+     "loesungsschritt": "Berechne beide Seiten. Vergleiche die Ergebnisse und ihre Vorzeichen."
     },
     "nachweis": [
-     "1,4 : (−7) = −0,2"
+     {
+      "art": "urteil",
+      "stimmt": false,
+      "behauptung": "(−48) : 6 = 6 : (−48)"
+     }
     ]
    },
    {
@@ -138921,7 +138970,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Welche Zahl fehlt? ▢ : (−2,5) = 2,6",
+    "text": "Ergänze die fehlende Zahl. ▢ : (−2,5) = 2,6",
     "loesung": "−6,5",
     "typischeFehler": [
      {
@@ -138950,7 +138999,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Rechnungen stimmen? Kreuze alle an.",
+    "text": "Kreuze alle richtigen Rechnungen an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -139220,7 +139269,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Von C gehen drei Linien aus.\nWelche Linie ist die Höhe h_c?\nKreuze an.",
+    "text": "Von C gehen drei Linien aus.\nKreuze an, welche Linie die Höhe h_c ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -139490,7 +139539,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Höhe h_c geht von C senkrecht zur Seite c.\nZähle die Kästchen.\nWie lang ist h_c?",
+    "text": "Die Höhe h_c geht von C senkrecht zur Seite c.\nZähle die Kästchen.\nBerechne, wie lang h_c ist.",
     "loesung": 2,
     "typischeFehler": [
      {
@@ -140045,7 +140094,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche Linie ist die Höhe h_c?\nKreuze an.",
+    "text": "Kreuze an, welche Linie die Höhe h_c ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -140185,7 +140234,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Zähle die Kästchen.\nWie lang ist die Höhe h_a?",
+    "text": "Zähle die Kästchen.\nBerechne, wie lang die Höhe h_a ist.",
     "loesung": 6,
     "typischeFehler": [],
     "hilfen": {
@@ -140533,7 +140582,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Von welcher Ecke geht die Höhe h_b aus, und auf welcher Seite steht sie senkrecht? Kreuze an.",
+    "text": "Kreuze an, von welcher Ecke die Höhe h_b ausgeht und auf welcher Seite sie senkrecht steht.",
     "mehrfach": false,
     "optionen": [
      {

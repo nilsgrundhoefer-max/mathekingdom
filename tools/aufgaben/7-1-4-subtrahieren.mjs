@@ -4,7 +4,8 @@
 // M zwei Stellen und gleichnamige Brüche, E ungleichnamige Brüche, Fehlersuche und Rückwärtsaufgaben.
 // Typische Fehler: bei 3 − (−5) das zweite Minus übersehen, das Vorzeichen des Ergebnisses vergessen, in die falsche Richtung gehen.
 
-import { sechs, auswahl, luecken, Z } from '../werkzeug.mjs';
+import { sechs, auswahl, luecken, Z, mitErsatz } from '../werkzeug.mjs';
+import { STOLPER } from './7-1-stolpersteine.mjs';
 import { Q, D, plus, minus, neg, betrag, gleich, T, zt, dt, bt, opt, zz, zn, wahl, antwort, lk, lkd, gerade, weg, wegZ, thermo, H, X, kette, val, txt, rechne, pruefe, aussagen, fSub, AUSSAGEN, FREI, kind, istGanz } from './7-1-rational.mjs';
 
 const S1 = '7.1.4-S1', S2 = '7.1.4-S2';
@@ -141,7 +142,7 @@ export function subtrahieren() {
         H(1, 'Rechne rückwärts: Gehe vom Ergebnis aus wieder nach rechts.', 'Eine Zahl minus 2,5 ergibt −1. Die Zahl ist 1,5, denn −1 + 2,5 = 1,5.', 'Addiere zum Ergebnis die Zahl, die subtrahiert wurde.'), [`${dt(z)} + ${dt(b)} = ${dt(a)}`]); },
   ]);
   const fBruch = (a, b) => [...fSub(a, b), [Q(Math.abs(a[0]) - Math.abs(b[0]), a[1] === b[1] ? a[1] : Math.abs(a[1] - b[1]) || 1), 'bruch-add-zaehler-nenner']];
-  sechs(S2, 'M', [
+  sechs(S2, 'M', mitErsatz({ 3: STOLPER.abhebenM }, [
     () => { const a = D(zz(12, 38)), b = D(zz(405, 895), 2), e = X('−', a, b);
       if (b[1] !== 100) return null;
       return rechne(`Berechne: ${txt(e, P)}`, e, P, fSub(a, b), H(2, 'Schreibe beide Zahlen mit zwei Nachkommastellen.', 'Der Subtrahend ist größer. Ziehe die kleinere Zahl von der größeren ab und schreibe ein Minus davor.')); },
@@ -160,8 +161,8 @@ export function subtrahieren() {
     () => aussagen('Welche Rechnungen stimmen? Kreuze alle an.', 4, (stimmt, i) => { const N = [5, 7, 9, 11][i], a = Q(zn(1, N - 1), N), b = Q(zn(1, N - 1), N), z = minus(a, b), f = wahl([neg(z), plus(a, b)]);
       if (istGanz(z) || (a[0] > 0 && b[0] > 0 && a[0] > b[0]) || a[1] !== N || b[1] !== N || (!stimmt && (gleich(f, z) || istGanz(f)))) return null;
       return `${txt(X('−', a, b), PB)} = ${bt(stimmt ? z : f)}`; }, 'minus-minus-uebersehen', H(2, 'Der Nenner bleibt. Schreibe jede Aufgabe als Plusaufgabe mit der Gegenzahl.', 'Rechne jede Aufgabe mit den Zählern nach. Achte auf Minus und Minus.')),
-  ]);
-  sechs(S2, 'E', [
+  ]));
+  sechs(S2, 'E', mitErsatz({ 4: STOLPER.abhebenE }, [
     () => { const [n1, n2] = wahl([[4, 3], [5, 2], [6, 4], [8, 3], [6, 5], [3, 2], [5, 4]]), a = Q(zz(1, n1 - 1), n1), b = Q(zz(1, n2 - 1), n2), e = X('−', a, b);
       if (a[1] !== n1 || b[1] !== n2 || val(e)[0] >= 0) return null;
       return rechne(`Berechne: ${txt(e, PB)} Kürze vollständig.`, e, PB, fSub(a, b), H(3, 'Mache die Brüche gleichnamig. Ist der zweite Zähler größer, wird das Ergebnis negativ.')); },
@@ -181,5 +182,5 @@ export function subtrahieren() {
       if (st[0] >= 0) return null;
       return antwort(`Auf einem Konto sind ${dt(s, 2)} €. Es werden ${dt(x, 2)} € und ${dt(y, 2)} € abgebucht. Um wie viel Euro ist das Konto danach überzogen?`, z, 'd',
         [[st, 'vorzeichen-vergessen'], [minus(x, s), 'sach-schritt-vergessen'], [plus(plus(s, x), y), 'richtung-vertauscht']], H(3, 'Berechne den neuen Kontostand. Er ist negativ. Gesucht ist sein Betrag.'), [`${dt(s)} − ${dt(x)} − ${dt(y)} = ${dt(st)}`, `0 − (${dt(st)}) = ${dt(z)}`], { einheit: '€', geld: true }); },
-  ]);
+  ]));
 }

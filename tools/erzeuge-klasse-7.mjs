@@ -3,6 +3,7 @@
 // Wie in Klasse 5 und 6: fester Zufall, jedes Unterkapitel mit eigenem Erzeuger in tools/aufgaben/ und eigener Saat.
 
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { stelleAufgabeUm } from './operator.mjs';
 import { kapitel } from './jahresplan-klasse-7.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
@@ -123,6 +124,8 @@ const ERZEUGER = [
   [78978978, zweiWuerfel7],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+// Operator am Satzanfang auch in den Kapiteln, die vor der Regel entstanden (ADR 0073): Fragen werden zu Aufträgen, Kennungen bleiben.
+{ const offen = []; for (const a of aufgaben) if (/^7\.[12]\./.test(a.id)) stelleAufgabeUm(a, offen); if (offen.length) throw new Error(`Operator fehlt:\n${offen.join('\n')}`); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).
 for (const a of aufgaben) if (/^7\.[25]\./.test(a.id)) { if (a.bild?.art === 'gitter') namenFrei(a.bild); if (a.gitter) namenFrei(a.gitter); }
 // Mehrere Punkte antippen: Sagt der Text „alle“, verrät das Dashboard nicht, wie viele es sind. Sonst verlangt es genau so viele

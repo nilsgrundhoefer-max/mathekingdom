@@ -4,7 +4,8 @@
 // M zwei Stellen und gleichnamige Brüche, E ungleichnamige Brüche, Fehlersuche und Rückwärtsaufgaben.
 // Typische Fehler: die Beträge immer addieren, das Vorzeichen des Ergebnisses vergessen, in die falsche Richtung gehen.
 
-import { sechs, auswahl, luecken, Z } from '../werkzeug.mjs';
+import { sechs, auswahl, luecken, Z, mitErsatz } from '../werkzeug.mjs';
+import { STOLPER } from './7-1-stolpersteine.mjs';
 import { Q, D, plus, minus, neg, betrag, gleich, T, zt, dt, bt, opt, zz, zn, wahl, antwort, lk, lkd, gerade, weg, wegZ, thermo, H, X, kette, val, txt, rechne, pruefe, aussagen, mauerR, fAdd, AUSSAGEN, FREI, kind, istGanz } from './7-1-rational.mjs';
 
 const A1 = '7.1.3-A1', A2 = '7.1.3-A2';
@@ -144,7 +145,7 @@ export function addieren() {
         H(1, 'Die andere Zahl muss negativ sein. Sie zieht die Summe unter die Null.', 'Summe −1, eine Zahl 2,5: Die andere Zahl ist −3,5, denn 2,5 + (−3,5) = −1.', 'Gehe von der bekannten Zahl bis zur Summe. So lang ist der Weg nach links.'), [`${dt(s)} − ${dt(a)} = ${dt(b)}`]); },
   ]);
   const fBruch = (a, b) => [...fAdd(a, b), [Q(a[0] + b[0], a[1] + b[1]), 'bruch-add-zaehler-nenner']];
-  sechs(A2, 'M', [
+  sechs(A2, 'M', mitErsatz({ 3: STOLPER.abhebenA }, [
     () => { const a = D(-zz(105, 495), 2), b = D(zz(12, 38)), e = X('+', a, b);
       if (a[1] !== 100) return null;
       return rechne(`Berechne: ${txt(e, P)}`, e, P, fAdd(a, b), H(2, 'Schreibe beide Zahlen mit zwei Nachkommastellen.', 'Verschiedene Vorzeichen: Ziehe den kleineren Betrag vom größeren ab. Das Vorzeichen kommt von der Zahl mit dem größeren Betrag.')); },
@@ -163,7 +164,7 @@ export function addieren() {
     () => aussagen('Welche Rechnungen stimmen? Kreuze alle an.', 4, (stimmt, i) => { const N = [5, 7, 9, 11][i], a = Q(zn(1, N - 1), N), b = Q(zn(1, N - 1), N), z = plus(a, b), f = wahl([neg(z), plus(betrag(a), betrag(b)), minus(a, b)]);
       if (istGanz(z) || (a[0] > 0 && b[0] > 0) || a[1] !== N || b[1] !== N || (!stimmt && (gleich(f, z) || istGanz(f)))) return null;
       return `${txt(X('+', a, b), PB)} = ${bt(stimmt ? z : f)}`; }, 'betraege-addiert', H(2, 'Der Nenner bleibt. Prüfe bei den Zählern zuerst das Vorzeichen.', 'Rechne jede Aufgabe mit den Zählern nach: gleiche Vorzeichen addieren, verschiedene Vorzeichen subtrahieren.')),
-  ]);
+  ]));
   sechs(A2, 'E', [
     () => { const [n1, n2] = wahl([[3, 4], [2, 5], [4, 6], [3, 8], [5, 6], [2, 3], [4, 5]]), a = Q(-zz(1, n1 - 1), n1), b = Q(zz(1, n2 - 1), n2), e = X('+', a, b);
       if (a[1] !== n1 || b[1] !== n2 || val(e)[0] === 0) return null;
@@ -184,6 +185,6 @@ export function addieren() {
     () => { const s = D(-zz(8050, 19950), 2), g = D(zz(2505, 6995), 2), ab = D(zz(1205, 4995), 2), st = minus(plus(s, g), ab), z = neg(st);
       if ([s, g, ab].some((x) => x[1] !== 100 && x[1] !== 20 && x[1] !== 50) || st[0] >= 0) return null;
       return antwort(`Ein Konto hat den Stand ${dt(s, 2)} €. Es kommen ${dt(g, 2)} € dazu, dann gehen ${dt(ab, 2)} € ab. Wie viel Euro müssen danach eingezahlt werden, damit der Kontostand genau 0 € ist?`, z, 'd',
-        [[st, 'vorzeichen-vergessen'], [neg(plus(s, g)), 'sach-schritt-vergessen'], [neg(plus(plus(s, g), ab)), 'richtung-vertauscht']], H(3, 'Berechne zuerst den neuen Kontostand. Gesucht ist dann seine Gegenzahl.'), [`${dt(s)} + ${dt(g)} − ${dt(ab)} = ${dt(st)}`, `0 − (${dt(st)}) = ${dt(z)}`], { einheit: '€', geld: true }); },
+        [[st, 'vorzeichen-vergessen'], [neg(plus(s, g)), 'sach-schritt-vergessen'], [neg(plus(plus(s, g), ab)), 'konto-abheben-addiert']], H(3, 'Berechne zuerst den neuen Kontostand. Gesucht ist dann seine Gegenzahl.'), [`${dt(s)} + ${dt(g)} − ${dt(ab)} = ${dt(st)}`, `0 − (${dt(st)}) = ${dt(z)}`], { einheit: '€', geld: true }); },
   ]);
 }
