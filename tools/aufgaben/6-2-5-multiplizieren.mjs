@@ -194,7 +194,7 @@ export function multiplizieren() {
       h1('Jedes Mal bleibt nur ein Teil von dem übrig, was vorher da war.'), { nachweis: [FREI('Bruchteil vom Bruchteil ist kleiner als beide')] }),
     () => { const a = echt([3, 4, 5]), c = echt([3, 4, 5, 6]), e = echt([3, 4, 5, 7]), f = echt([3, 4, 5, 6]), l = mal(a, c), r = mal(e, f);
       if (a[1] === c[1] || e[1] === f[1] || gleich(a, e) || gleich(c, f) || Math.abs(l[0] * r[1] - r[0] * l[1]) > l[1] * r[1] / 4) return null;
-      return auswahl(`In der Klasse A sind ${B2(c)} der Kinder in einem Verein, ${B2(a)} davon in einem Sportverein. In der Klasse B sind ${B2(f)} in einem Verein, ${B2(e)} davon in einem Sportverein. Vergleiche die Bruchteile der Kinder im Sportverein. Welches Zeichen passt? ${B2(a)} · ${B2(c)} ▢ ${B2(e)} · ${B2(f)}`, ZEICHEN(l[0] * r[1] - r[0] * l[1], 'vergleich-nicht-genutzt'),
+      return auswahl(`Klasse A: ${B2(c)} der Kinder sind im Verein, ${B2(a)} davon im Sportverein. Klasse B: ${B2(f)} sind im Verein, ${B2(e)} davon im Sportverein. Vergleiche die Anteile im Sportverein. Welches Zeichen passt? ${B2(a)} · ${B2(c)} ▢ ${B2(e)} · ${B2(f)}`, ZEICHEN(l[0] * r[1] - r[0] * l[1], 'vergleich-nicht-genutzt'),
         h1('Berechne beide Bruchteile und bringe sie auf einen gemeinsamen Nenner.'), { nachweis: [VGL(`${B2(a)} · ${B2(c)}`, `${B2(e)} · ${B2(f)}`)] }); },
     () => { const roh = [];
       for (let i = 0; i < 5; i++) { const a = echt([2, 3, 4, 5, 6]), e = gz([0, 1, 2], [2, 3, 4, 5, 6, 8]), p = mal(a, e), stimmt = i < 2 ? i === 0 : wahl([true, false]);

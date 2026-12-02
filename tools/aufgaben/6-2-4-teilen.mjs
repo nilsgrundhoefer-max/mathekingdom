@@ -195,7 +195,7 @@ export function teilen() {
         h1('Der Durchschnitt ist die Summe, gerecht auf die Tage verteilt.'), [`(${tage.map((t) => `${T(t)} km`).join(' + ')}) : 4 = ${T(q)} km`, { wert: '4', grund: 'vier Tage' }], { einheit: 'km' }); },
     () => { const a = gz([2, 3, 4], [2, 4]), ka = wahl([3, 5, 6]), kc = wahl([4, 5, 6, 9]), d = wahl([0, 1, -1]), qa = durch(a, ganz(ka)), c = kz([qa[0] * kc * 4 + d * qa[1], qa[1] * 4]);
       if (ka === kc || !istBruch(c) || c[1] > 8 || c[0] < c[1]) return null;
-      return auswahl(`Bei Fest A teilen sich ${ka} Gäste ${T(a)} l Punsch, bei Fest B teilen sich ${kc} Gäste ${T(c)} l. Vergleiche, wie viel ein Gast bekommt. Welches Zeichen passt? ${T(a)} l : ${ka} ▢ ${T(c)} l : ${kc}`, ZEICHEN(-d, 'vergleich-nicht-genutzt'),
+      return auswahl(`Fest A: ${ka} Gäste teilen sich ${T(a)} l Punsch. Fest B: ${kc} Gäste teilen sich ${T(c)} l. Vergleiche die Menge je Gast. Welches Zeichen passt? ${T(a)} l : ${ka} ▢ ${T(c)} l : ${kc}`, ZEICHEN(-d, 'vergleich-nicht-genutzt'),
         h1('Berechne beide Anteile und bringe sie auf denselben Nenner.'), { nachweis: [VGL(`${T(a)} l : ${ka}`, `${T(c)} l : ${kc}`)] }); },
   ]);
 }

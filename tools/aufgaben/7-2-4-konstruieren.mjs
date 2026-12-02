@@ -218,7 +218,7 @@ function k2() {
   sechs(K2, 'E', [
     () => heft('E', 'sws', wahl(['β', 'γ'])),
     () => { const m = wahl([1000, 2000, 5000]), k = m / 100, c = zz(5, 8), al = winkelFuer('M', 35, 70), be = winkelFuer('M', 35, 70);
-      return massstab(heft('E', 'wsw', 'b', () => `Von zwei Punkten A und B am Ufer, ${c * k} m voneinander entfernt, wird ein Baum C auf einer Insel angepeilt: α = ${al}°, β = ${be}°. Zeichne im Maßstab 1 : ${m} und gib die Länge von b in der Zeichnung in Millimetern an.`, { c, α: al, β: be }), m, [c]); },
+      return massstab(heft('E', 'wsw', 'b', () => `A und B liegen ${c * k} m voneinander entfernt am Ufer. Von dort wird ein Baum C auf einer Insel angepeilt: α = ${al}°, β = ${be}°. Zeichne im Maßstab 1 : ${m}. Gib b in der Zeichnung in mm an.`, { c, α: al, β: be }), m, [c]); },
     () => { const c = zz(5, 8), al = winkelFuer('M', 35, 70), ga = winkelFuer('M', 40, 80), be = 180 - al - ga; if (be < 30) return null;
       const E = dreieckWsw(c, al, be), wert = runde(seiteVon(E, 'a') * 10);
       return zahl(`Konstruiere im Heft ein Dreieck mit c = ${cm(c)}, α = ${al}° und γ = ${ga}°. Miss dann die Seite a in Millimetern.`, wert, [], H('E', 'Berechne zuerst β. Dann geht es mit wsw.'),

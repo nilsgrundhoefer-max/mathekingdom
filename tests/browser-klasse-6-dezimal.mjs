@@ -70,7 +70,7 @@ for (const auf of aufgaben) {
   // Das Heftband steht genau über den Heftaufgaben, mit „Rechne im Heft“.
   const band = await seite.locator('section.aufgabe #heftband').count();
   assert.equal(band, auf.heftaufgabe ? 1 : 0, `${auf.id}: Heftband ${band ? 'zu viel' : 'fehlt'}`);
-  if (band) { heft++; assert.match(await seite.innerText('#heftband'), /Heftaufgabe:\s+Rechne im Heft\. Gib danach nur dein Ergebnis ein\./, auf.id); }
+  if (band) { heft++; assert.match(await seite.innerText('#heftband'), /Heftaufgabe:\s+Gib danach nur dein Ergebnis ein\./, auf.id); }
   if (bilder && FOTOS[auf.id]) await seite.locator('section.aufgabe').screenshot({ path: `${bilder}/${FOTOS[auf.id]}-1200.png` });
   assert.equal(await antworte(auf), true, `${auf.id}: Die richtige Lösung gilt nicht als richtig`);
   if (await seite.locator('#endnull').count()) {

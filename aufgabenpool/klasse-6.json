@@ -7822,7 +7822,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n1 3⁄6 = 9⁄6.",
      "richtig": true
     },
     {
@@ -9398,7 +9398,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 45⁄54 = 5⁄6.",
      "richtig": true
     },
     {
@@ -11739,7 +11739,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 50⁄60 = 5⁄6.",
      "richtig": true
     },
     {
@@ -15624,7 +15624,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n6⁄19 < 6⁄13.",
      "richtig": true
     },
     {
@@ -17976,7 +17976,7 @@
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n4⁄5 von 15 kg = 12 kg.",
      "richtig": true
     }
    ],
@@ -18411,7 +18411,7 @@
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 3⁄4 von 2 h = 2⁄4 von 3 h.",
      "richtig": true
     }
    ],
@@ -20026,7 +20026,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n5⁄3 = 1 2⁄3.",
      "richtig": true
     },
     {
@@ -22291,7 +22291,7 @@
      "fehlvorstellung": "bruch-add-zaehler-nenner"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n4⁄6 + 1⁄6 = 5⁄6.",
      "richtig": true
     },
     {
@@ -25557,7 +25557,7 @@
      "fehlvorstellung": "bruch-add-zaehler-nenner"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n1⁄2 + 2⁄7 = 11⁄14.",
      "richtig": true
     },
     {
@@ -26642,7 +26642,7 @@
      "fehlvorstellung": "bruch-mal-nenner-mit"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n2 · 2⁄9 = 4⁄9.",
      "richtig": true
     },
     {
@@ -30116,7 +30116,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Bei Fest A teilen sich 3 Gäste 4 1⁄2 l Punsch, bei Fest B teilen sich 5 Gäste 7 1⁄4 l. Vergleiche, wie viel ein Gast bekommt. Kreuze das passende Zeichen an. 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5",
+   "text": "Fest A: 3 Gäste teilen sich 4 1⁄2 l Punsch. Fest B: 5 Gäste teilen sich 7 1⁄4 l. Vergleiche die Menge je Gast. Kreuze das passende Zeichen an. 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5",
    "mehrfach": false,
    "optionen": [
     {
@@ -32244,7 +32244,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "In der Klasse A sind 2⁄3 der Kinder in einem Verein, 2⁄5 davon in einem Sportverein. In der Klasse B sind 1⁄5 in einem Verein, 1⁄4 davon in einem Sportverein. Vergleiche die Bruchteile der Kinder im Sportverein. Kreuze das passende Zeichen an. 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5",
+   "text": "Klasse A: 2⁄3 der Kinder sind im Verein, 2⁄5 davon im Sportverein. Klasse B: 1⁄5 sind im Verein, 1⁄4 davon im Sportverein. Vergleiche die Anteile im Sportverein. Kreuze das passende Zeichen an. 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -32646,7 +32646,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 3⁄5 : 1⁄2 = 1 1⁄5.",
      "richtig": true
     },
     {
@@ -43756,7 +43756,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Quader hat a = 4 cm, b = 2 cm und c = 3 cm. Du zeichnest sein Schrägbild ins Heft: Ein Zentimeter sind zwei Kästchen. Ein Zentimeter Tiefe ist eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist.",
+   "text": "Ein Quader hat a = 4 cm, b = 2 cm und c = 3 cm. Im Schrägbild ist ein Zentimeter zwei Kästchen, ein Zentimeter Tiefe eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist.",
    "loesung": 8,
    "typischeFehler": [
     {
@@ -79783,7 +79783,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n7⁄1000 = 0,007.",
      "richtig": true
     },
     {
@@ -80278,7 +80278,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer.\nDie Zehntel und die Hundertstel haben verschiedene Ziffern.\nDie Zehntel sind 1, die Tausendstel sind 7.\nDie Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln.\nGib die Zahl an.",
+   "text": "Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer.\nDie Zehntel sind 1, die Tausendstel sind 7.\nDie Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln.\nGib die Zahl an.",
    "loesung": "0,187",
    "typischeFehler": [
     {
@@ -109120,7 +109120,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Quader ist aus Würfeln gebaut: 5 Würfel lang, 3 Würfel tief und 4 Würfel hoch. Von vorne nach hinten führt ein gerader Tunnel durch den Quader. Er ist einen Würfel breit und einen Würfel hoch.\nBestimme die Anzahl der Würfel des Körpers.",
+   "text": "Ein Quader aus Würfeln ist 5 Würfel lang, 3 tief und 4 hoch. Ein gerader Tunnel führt von vorne nach hinten hindurch. Er ist einen Würfel breit und einen Würfel hoch.\nBestimme die Anzahl der Würfel des Körpers.",
    "loesung": 57,
    "typischeFehler": [
     {
@@ -118527,7 +118527,7 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Ein Körper besteht aus zwei Quadern. Der untere Quader ist 6 cm lang, 4 cm breit und 6 cm hoch. Der obere Quader ist 3 cm lang und 4 cm breit. Der ganze Körper hat das Volumen 192 cm³.\nBestimme die Höhe des oberen Quaders.",
+   "text": "Ein Körper besteht aus zwei Quadern. Unten: 6 cm lang, 4 cm breit, 6 cm hoch. Oben: 3 cm lang, 4 cm breit. Der Körper hat das Volumen 192 cm³.\nBestimme die Höhe des oberen Quaders.",
    "groesse": "laenge",
    "loesung": 40,
    "einheit": "cm",
@@ -138529,7 +138529,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Das Schaubild zeigt die Zuordnung.\nLies den Wert für 3 Personen ab.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Das Schaubild zeigt die Zuordnung.\nLies den Wert für 3 Personen ab.",
    "loesung": 8,
    "einheit": "€",
    "typischeFehler": [
@@ -139454,7 +139454,7 @@
     "kommunizieren"
    ],
    "format": "tabelle",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
    "tabelle": {
     "art": "werte",
     "kopf": [],
@@ -139798,7 +139798,7 @@
     "kommunizieren"
    ],
    "format": "tabelle",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
    "tabelle": {
     "art": "werte",
     "kopf": [],
@@ -140380,7 +140380,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 40 € für den Bus.\nBerechne die Anzahl der Personen für einen Preis von 20 € je Person.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 40 € für den Bus.\nBerechne die Anzahl der Personen für einen Preis von 20 € je Person.",
    "loesung": 12,
    "einheit": "Personen",
    "typischeFehler": [
@@ -140420,7 +140420,7 @@
     "kommunizieren"
    ],
    "format": "tabelle",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
    "tabelle": {
     "art": "werte",
     "kopf": [],
@@ -140805,7 +140805,7 @@
     "kommunizieren"
    ],
    "format": "tabelle",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional.\nErgänze die Tabelle.",
    "tabelle": {
     "art": "werte",
     "kopf": [],
@@ -141381,7 +141381,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 4 Personen mit, zahlt jede Person 150 € für den Bus.\nBerechne den Preis je Person bei 8 Personen.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 4 Personen mit, zahlt jede Person 150 € für den Bus.\nBerechne den Preis je Person bei 8 Personen.",
    "loesung": 75,
    "einheit": "€",
    "typischeFehler": [
@@ -141513,7 +141513,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 60 € für den Bus. Ali rechnet für 9 Personen: „Erst geteilt durch 6, dann mal 9. Das ergibt 90 €.“\nBeurteile die Rechnung.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 60 € für den Bus. Ali rechnet für 9 Personen: „Erst geteilt durch 6, dann mal 9. Das ergibt 90 €.“\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -141762,7 +141762,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 8 Personen mit, zahlt jede Person 45 € für den Bus.\nIm Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen und Gegenrechnung.\nBerechne den Preis je Person bei 10 Personen.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 8 Personen mit, zahlt jede Person 45 € für den Bus.\nIm Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen und Gegenrechnung.\nBerechne den Preis je Person bei 10 Personen.",
    "loesung": 36,
    "einheit": "€",
    "typischeFehler": [
@@ -141805,7 +141805,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 3 Personen mit, zahlt jede Person 80 € für den Bus.\nBerechne die Anzahl der Personen für einen Preis von 48 € je Person.",
+   "text": "Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 3 Personen mit, zahlt jede Person 80 € für den Bus.\nBerechne die Anzahl der Personen für einen Preis von 48 € je Person.",
    "loesung": 5,
    "einheit": "Personen",
    "typischeFehler": [
@@ -142437,7 +142437,7 @@
     "argumentieren"
    ],
    "format": "zahl",
-   "text": "Fahren 10 Personen mit, zahlt jede Person 60 € für den Bus.\nDie Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Entscheide zuerst: proportional oder antiproportional. Berechne den Preis je Person bei 6 Personen.",
+   "text": "Fahren 10 Personen mit, zahlt jede Person 60 € für den Bus.\nDie Busmiete ist fest. Alle zahlen gleich viel. Entscheide zuerst: proportional oder antiproportional. Berechne den Preis je Person bei 6 Personen.",
    "loesung": 100,
    "einheit": "€",
    "typischeFehler": [
@@ -146719,17 +146719,17 @@
      "fehlvorstellung": "stichprobe-einseitig"
     },
     {
-     "text": "Aus jeder Klasse einige Kinder zufällig auslosen und fragen.",
-     "richtig": true
+     "text": "Die ganze Fußballmannschaft zweimal fragen.",
+     "richtig": false,
+     "fehlvorstellung": "stichprobe-einseitig"
     },
     {
      "text": "Die Lehrkräfte fragen, wie die Kinder kommen.",
      "richtig": false
     },
     {
-     "text": "Die ganze Fußballmannschaft zweimal fragen.",
-     "richtig": false,
-     "fehlvorstellung": "stichprobe-einseitig"
+     "text": "Aus jeder Klasse einige Kinder zufällig auslosen und fragen.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -146751,24 +146751,24 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben fragt 25 Kinder in der Schwimm-AG: „Schwimmst du gern?“\n21 Kinder sagen ja.\nBen schreibt: „Fast alle Kinder der Schule schwimmen gern.“\nBeurteile die Aussage.",
+   "text": "Ida fragt 25 Kinder in der Schwimm-AG: „Schwimmst du gern?“\n18 Kinder sagen ja.\nIda schreibt: „Fast alle Kinder der Schule schwimmen gern.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "Falsch. In der Schwimm-AG sind Kinder, die gern schwimmen. Für die Schule sagt das wenig.",
-     "richtig": true
-    },
-    {
-     "text": "Falsch. 21 von 25 ist weniger als die Hälfte.",
-     "richtig": false
-    },
     {
      "text": "Stimmt. 25 Kinder sind genug.",
      "richtig": false,
      "fehlvorstellung": "stichprobe-einseitig"
     },
     {
-     "text": "Stimmt. 21 von 25 sind fast alle.",
+     "text": "Falsch. 18 von 25 ist weniger als die Hälfte.",
+     "richtig": false
+    },
+    {
+     "text": "Falsch. In der Schwimm-AG sind Kinder, die gern schwimmen. Für die Schule sagt das wenig.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. 18 von 25 sind fast alle.",
      "richtig": false,
      "fehlvorstellung": "stichprobe-einseitig"
     }
@@ -146796,26 +146796,26 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Paul fragt im Schwimmbad 50 Kinder, ob die Kinder der Stadt gern schwimmen.\nIm Heft: Begründe, warum die Stichprobe nicht passt. Schreibe einen besseren Vorschlag auf.\nKreuze dann an, welcher Vorschlag deinem am nächsten kommt.",
+   "text": "Lina fragt morgens am Fahrradständer 30 Kinder, wie sie zur Schule kommen.\nIm Heft: Begründe, warum die Stichprobe nicht passt. Schreibe einen besseren Vorschlag auf.\nKreuze dann an, welcher Vorschlag deinem am nächsten kommt.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Im Schwimmbad 100 Kinder fragen.",
+     "text": "Am Fahrradständer 60 Kinder fragen.",
      "richtig": false,
      "fehlvorstellung": "stichprobe-einseitig"
     },
     {
-     "text": "Die Bademeister fragen.",
+     "text": "Morgens an allen Eingängen und an der Bushaltestelle einige Kinder fragen.",
+     "richtig": true
+    },
+    {
+     "text": "Am Nachmittag am Fahrradständer fragen.",
      "richtig": false
     },
     {
-     "text": "Nur die Kinder im Schwimmkurs fragen.",
+     "text": "Nur die Kinder fragen, die zu Fuß kommen.",
      "richtig": false,
      "fehlvorstellung": "stichprobe-einseitig"
-    },
-    {
-     "text": "In mehreren Schulen der Stadt einige Kinder aus jeder Klasse fragen.",
-     "richtig": true
     }
    ],
    "hilfen": {
@@ -148834,20 +148834,20 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ali sagt: „Zwei Gruppen mit gleicher Spannweite haben auch das gleiche Maximum.“\nBeurteile die Aussage.",
+   "text": "Ole sagt: „Ist die Spannweite groß, sind alle Werte groß.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Bei 2 bis 6 und bei 10 bis 14 ist die Spannweite beide Male 4.",
-     "richtig": true
+     "text": "Das kann man nicht entscheiden.",
+     "richtig": false
     },
     {
      "text": "Stimmt. Das folgt aus der Spannweite.",
      "richtig": false
     },
     {
-     "text": "Das kann man nicht entscheiden.",
-     "richtig": false
+     "text": "Falsch. Bei 1 und 50 ist die Spannweite 49, aber 1 ist klein.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -148874,26 +148874,22 @@
    ],
    "format": "zahl",
    "text": "Kinder nennen ihr Taschengeld in der Woche.\nBestimme den Mittelwert.",
-   "loesung": 16,
+   "loesung": 12,
    "einheit": "€",
    "typischeFehler": [
     {
-     "wert": 17,
-     "fehlvorstellung": "mittelwert-mitte"
-    },
-    {
-     "wert": 24,
+     "wert": 18,
      "fehlvorstellung": "mittelwert-falsche-anzahl"
     },
     {
-     "wert": 48,
+     "wert": 36,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
     "tipp": "Zähle alle Werte zusammen. Teile die Summe durch die Anzahl der Werte.",
     "beispiel": "Bei 2, 4 und 6: 12 : 3 = 4.",
-    "loesungsschritt": "Rechne 15 + 17 + 16 und teile durch 3."
+    "loesungsschritt": "Rechne 10 + 12 + 14 und teile durch 3."
    },
    "daten": {
     "kopf": [
@@ -148902,16 +148898,16 @@
     ],
     "zeilen": [
      [
+      "Ida",
+      "10"
+     ],
+     [
+      "Noah",
+      "12"
+     ],
+     [
       "Finn",
-      "15"
-     ],
-     [
-      "Paul",
-      "17"
-     ],
-     [
-      "Elif",
-      "16"
+      "14"
      ]
     ]
    },
@@ -148920,11 +148916,11 @@
      "art": "kenngroesse",
      "was": "mittelwert",
      "werte": [
-      "15",
-      "17",
-      "16"
+      "10",
+      "12",
+      "14"
      ],
-     "wert": "16"
+     "wert": "12"
     }
    ]
   },
@@ -163305,7 +163301,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. −4 < −3,5 < −3.",
      "richtig": true
     },
     {
@@ -166549,7 +166545,7 @@
     },
     "4 − (−1) = 5"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -10,
@@ -166732,7 +166728,7 @@
     },
     "−3 − (−7) = 4"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -10,
@@ -166832,7 +166828,7 @@
    "nachweis": [
     "22 − (−15) = 37"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "6.9.4-Z1-G-02",
@@ -166873,7 +166869,7 @@
     },
     "4 − (−18) = 22"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -20,
@@ -167139,7 +167135,7 @@
    "nachweis": [
     "3,7 − (−2,7) = 6,4"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "6.9.4-Z1-M-03",
@@ -167288,7 +167284,7 @@
    "nachweis": [
     "12 − (−20,1) = 32,1"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "6.9.4-Z1-E-01",
@@ -167875,7 +167871,7 @@
    "nachweis": [
     "4 − (−13) = 17"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "6.9.4-Z2-G-04",
@@ -168094,7 +168090,7 @@
    "nachweis": [
     "2,5 − (−5,2) = 7,7"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "6.9.4-Z2-M-04",
@@ -168974,7 +168970,7 @@
      "fehlvorstellung": "vorzeichen-vergessen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. −31 + (−29) = −60.",
      "richtig": true
     }
    ],
@@ -169724,7 +169720,7 @@
      "fehlvorstellung": "minus-minus-uebersehen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. −5,5 − (−2,3) = −3,2.",
      "richtig": true
     },
     {
@@ -170361,7 +170357,7 @@
      "fehlvorstellung": "minus-mal-minus"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. (−13) · (−8) = 104.",
      "richtig": true
     },
     {
@@ -171041,7 +171037,7 @@
      "fehlvorstellung": "vorzeichen-division"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 30 : (−6) = −5.",
      "richtig": true
     }
    ],
@@ -238968,7 +238964,7 @@
       "richtig": false
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n1⁄5 > 1⁄8.",
       "richtig": true
      },
      {
@@ -240021,64 +240017,24 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Auf der Burg leben 12 Ritter.\n1⁄2 der Ritter reitet zum Turnier.\nWie viele Ritter sind das?",
-    "loesung": 6,
+    "text": "In der Klasse sind 24 Kinder.\n1⁄3 der Kinder kommt mit dem Bus.\nWie viele Kinder sind das?",
+    "loesung": 8,
     "typischeFehler": [
      {
-      "wert": 10,
-      "fehlvorstellung": "div-falsche-rechenart"
-     }
-    ],
-    "hilfen": {
-     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-     "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
-     "loesungsschritt": "Teile die Anzahl durch den Nenner."
-    },
-    "einheit": "Ritter",
-    "bild": {
-     "art": "bruch",
-     "figuren": [
-      {
-       "form": "streifen",
-       "teile": 2,
-       "gefaerbt": [
-        0
-       ]
-      }
-     ]
-    },
-    "nachweis": [
-     "1⁄2 von 12 = 6"
-    ]
-   },
-   {
-    "id": "5.9.2-T2-F-02",
-    "lernziel": "5.9.2-T2",
-    "niveau": "F",
-    "afb": 1,
-    "kompetenz": [
-     "modellieren",
-     "kommunizieren"
-    ],
-    "format": "zahl",
-    "text": "Ein Buch kostet 6 €.\nTom hat schon 1⁄3 davon gespart.\nWie viel Euro sind das?",
-    "loesung": 2,
-    "typischeFehler": [
-     {
-      "wert": 3,
+      "wert": 21,
       "fehlvorstellung": "div-falsche-rechenart"
      },
      {
-      "wert": 4,
+      "wert": 16,
       "fehlvorstellung": "sach-frage-verfehlt"
      }
     ],
     "hilfen": {
      "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-     "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+     "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
      "loesungsschritt": "Teile die Anzahl durch den Nenner."
     },
-    "einheit": "€",
+    "einheit": "Kinder",
     "bild": {
      "art": "bruch",
      "figuren": [
@@ -240092,7 +240048,42 @@
      ]
     },
     "nachweis": [
-     "1⁄3 von 6 € = 2 €"
+     "1⁄3 von 24 = 8"
+    ]
+   },
+   {
+    "id": "5.9.2-T2-F-02",
+    "lernziel": "5.9.2-T2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "modellieren",
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Ein Spiel kostet 4 €.\nAli hat schon 1⁄2 davon gespart.\nWie viel Euro sind das?",
+    "loesung": 2,
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
+     "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
+     "loesungsschritt": "Teile die Anzahl durch den Nenner."
+    },
+    "einheit": "€",
+    "bild": {
+     "art": "bruch",
+     "figuren": [
+      {
+       "form": "streifen",
+       "teile": 2,
+       "gefaerbt": [
+        0
+       ]
+      }
+     ]
+    },
+    "nachweis": [
+     "1⁄2 von 4 € = 2 €"
     ]
    },
    {
@@ -240105,22 +240096,22 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Korb liegen 12 Birnen.\n1⁄3 davon ist gelb.\nRechnung: 12 : 3 = {{a}}\nEs sind {{b}} gelbe Birnen.",
+    "text": "Im Korb liegen 12 Äpfel.\n1⁄4 davon ist rot.\nRechnung: 12 : 4 = {{a}}\nEs sind {{b}} rote Äpfel.",
     "luecken": {
      "a": {
-      "loesung": 4,
+      "loesung": 3,
       "typischeFehler": [
        {
-        "wert": 9,
+        "wert": 8,
         "fehlvorstellung": "div-falsche-rechenart"
        }
       ]
      },
      "b": {
-      "loesung": 4,
+      "loesung": 3,
       "typischeFehler": [
        {
-        "wert": 8,
+        "wert": 9,
         "fehlvorstellung": "sach-frage-verfehlt"
        }
       ]
@@ -240128,7 +240119,7 @@
     },
     "hilfen": {
      "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-     "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+     "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
      "loesungsschritt": "Teile die Anzahl durch den Nenner."
     },
     "bild": {
@@ -240142,7 +240133,7 @@
      ]
     },
     "nachweis": [
-     "1⁄3 von 12 = 4"
+     "1⁄4 von 12 = 3"
     ]
    },
    {
@@ -240155,77 +240146,29 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "15 Kinder spielen im Hof.\n1⁄3 von ihnen spielt Fangen.\nWelche Rechnung passt?",
+    "text": "12 Kinder spielen im Hof.\n1⁄2 von ihnen spielt Fangen.\nWelche Rechnung passt?",
     "mehrfach": false,
     "optionen": [
      {
-      "text": "15 − 3",
-      "richtig": false,
-      "fehlvorstellung": "div-falsche-rechenart"
+      "text": "12 : 2",
+      "richtig": true
      },
      {
-      "text": "15 · 3",
+      "text": "12 · 2",
       "richtig": false,
       "fehlvorstellung": "bruch-ganzes-teil"
      },
      {
-      "text": "15 : 3",
-      "richtig": true
+      "text": "12 − 2",
+      "richtig": false,
+      "fehlvorstellung": "div-falsche-rechenart"
      }
     ],
     "hilfen": {
      "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-     "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+     "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
      "loesungsschritt": "Teile die Anzahl durch den Nenner."
     },
-    "bild": {
-     "art": "bruch",
-     "figuren": [
-      {
-       "form": "streifen",
-       "teile": 3,
-       "gefaerbt": [
-        0
-       ]
-      }
-     ]
-    },
-    "nachweis": [
-     "1⁄3 von 15 = 5",
-     {
-      "art": "wert",
-      "wert": "5"
-     }
-    ]
-   },
-   {
-    "id": "5.9.2-T2-F-05",
-    "lernziel": "5.9.2-T2",
-    "niveau": "F",
-    "afb": 2,
-    "kompetenz": [
-     "modellieren",
-     "kommunizieren"
-    ],
-    "format": "zahl",
-    "text": "1⁄2 des Streifens ist gefärbt.\nDieses Teil ist 3 m lang.\nWie lang ist der ganze Streifen?",
-    "loesung": 6,
-    "typischeFehler": [
-     {
-      "wert": 3,
-      "fehlvorstellung": "bruch-ganzes-teil"
-     },
-     {
-      "wert": 5,
-      "fehlvorstellung": "sach-falsche-rechnung"
-     }
-    ],
-    "hilfen": {
-     "tipp": "Der ganze Streifen besteht aus lauter gleich langen Teilen. Zähle sie im Bild.",
-     "beispiel": "Ein Teil ist 3 cm lang. 2 Teile sind 3 cm · 2 = 6 cm lang.",
-     "loesungsschritt": "Nimm die Länge eines Teils mal den Nenner."
-    },
-    "einheit": "m",
     "bild": {
      "art": "bruch",
      "figuren": [
@@ -240239,7 +240182,55 @@
      ]
     },
     "nachweis": [
-     "3 m · 2 = 6 m"
+     "1⁄2 von 12 = 6",
+     {
+      "art": "wert",
+      "wert": "6"
+     }
+    ]
+   },
+   {
+    "id": "5.9.2-T2-F-05",
+    "lernziel": "5.9.2-T2",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "modellieren",
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "1⁄2 des Streifens ist gefärbt.\nDieses Teil ist 4 cm lang.\nWie lang ist der ganze Streifen?",
+    "loesung": 8,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "bruch-ganzes-teil"
+     },
+     {
+      "wert": 6,
+      "fehlvorstellung": "sach-falsche-rechnung"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der ganze Streifen besteht aus lauter gleich langen Teilen. Zähle sie im Bild.",
+     "beispiel": "Ein Teil ist 3 cm lang. 2 Teile sind 3 cm · 2 = 6 cm lang.",
+     "loesungsschritt": "Nimm die Länge eines Teils mal den Nenner."
+    },
+    "einheit": "cm",
+    "bild": {
+     "art": "bruch",
+     "figuren": [
+      {
+       "form": "streifen",
+       "teile": 2,
+       "gefaerbt": [
+        0
+       ]
+      }
+     ]
+    },
+    "nachweis": [
+     "4 cm · 2 = 8 cm"
     ]
    },
    {
@@ -240262,7 +240253,7 @@
     ],
     "hilfen": {
      "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-     "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+     "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
      "loesungsschritt": "Teile die Anzahl durch den Nenner."
     },
     "einheit": "min",
@@ -240292,11 +240283,11 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "In der Klasse sind 30 Kinder.\n5⁄6 der Kinder haben ein Haustier.\nWie viele Kinder sind das?",
-    "loesung": 25,
+    "text": "In der Klasse sind 21 Kinder.\n2⁄3 der Kinder spielen ein Instrument.\nWie viele Kinder sind das?",
+    "loesung": 14,
     "typischeFehler": [
      {
-      "wert": 5,
+      "wert": 7,
       "fehlvorstellung": "bruchteil-zaehler-vergessen"
      }
     ],
@@ -240311,19 +240302,16 @@
      "figuren": [
       {
        "form": "streifen",
-       "teile": 6,
+       "teile": 3,
        "gefaerbt": [
         0,
-        1,
-        2,
-        3,
-        4
+        1
        ]
       }
      ]
     },
     "nachweis": [
-     "5⁄6 von 30 = 25"
+     "2⁄3 von 21 = 14"
     ]
    },
    {
@@ -240336,29 +240324,33 @@
      "kommunizieren"
     ],
     "format": "sachaufgabe",
-    "text": "Im Stall der Burg stehen 36 Tiere.\n5⁄6 davon sind Pferde.",
+    "text": "Auf dem Hof leben 25 Tiere.\n2⁄5 davon sind Hühner.",
     "teile": [
      {
       "format": "zahl",
-      "text": "Wie viele Tiere sind 1⁄6 davon?",
-      "loesung": 6,
+      "text": "Wie viele Tiere sind 1⁄5 davon?",
+      "loesung": 5,
       "einheit": "Tiere",
       "typischeFehler": [
        {
-        "wert": 30,
+        "wert": 20,
         "fehlvorstellung": "div-falsche-rechenart"
        }
       ]
      },
      {
       "format": "zahl",
-      "text": "Wie viele Pferde sind es?",
-      "loesung": 30,
-      "einheit": "Pferde",
+      "text": "Wie viele Hühner sind es?",
+      "loesung": 10,
+      "einheit": "Hühner",
       "typischeFehler": [
        {
-        "wert": 6,
+        "wert": 5,
         "fehlvorstellung": "bruchteil-zaehler-vergessen"
+       },
+       {
+        "wert": 15,
+        "fehlvorstellung": "sach-frage-verfehlt"
        }
       ]
      }
@@ -240373,20 +240365,17 @@
      "figuren": [
       {
        "form": "streifen",
-       "teile": 6,
+       "teile": 5,
        "gefaerbt": [
         0,
-        1,
-        2,
-        3,
-        4
+        1
        ]
       }
      ]
     },
     "nachweis": [
-     "1⁄6 von 36 = 6",
-     "5⁄6 von 36 = 30"
+     "1⁄5 von 25 = 5",
+     "2⁄5 von 25 = 10"
     ]
    },
    {
@@ -240399,11 +240388,11 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Ein Buch hat 36 Seiten.\nLina hat schon 2⁄3 davon gelesen.\nWie viele Seiten fehlen noch?",
-    "loesung": 12,
+    "text": "Ein Buch hat 100 Seiten.\nFinn hat schon 4⁄5 davon gelesen.\nWie viele Seiten fehlen noch?",
+    "loesung": 20,
     "typischeFehler": [
      {
-      "wert": 24,
+      "wert": 80,
       "fehlvorstellung": "sach-schritt-vergessen"
      }
     ],
@@ -240418,17 +240407,19 @@
      "figuren": [
       {
        "form": "streifen",
-       "teile": 3,
+       "teile": 5,
        "gefaerbt": [
         0,
-        1
+        1,
+        2,
+        3
        ]
       }
      ]
     },
     "nachweis": [
-     "2⁄3 von 36 = 24",
-     "36 − 24 = 12"
+     "4⁄5 von 100 = 80",
+     "100 − 80 = 20"
     ]
    },
    {
@@ -240440,22 +240431,22 @@
      "modellieren"
     ],
     "format": "auswahl",
-    "text": "5⁄8 von 32 Kindern fahren mit dem Rad.\nWelche Rechnung passt?",
+    "text": "3⁄8 von 24 Kindern fahren mit dem Rad.\nWelche Rechnung passt?",
     "mehrfach": false,
     "optionen": [
      {
-      "text": "32 : 8",
+      "text": "24 : 8",
       "richtig": false,
       "fehlvorstellung": "bruchteil-zaehler-vergessen"
      },
      {
-      "text": "32 : 8 · 5",
-      "richtig": true
-     },
-     {
-      "text": "32 − 8 · 5",
+      "text": "24 − 8 · 3",
       "richtig": false,
       "fehlvorstellung": "div-falsche-rechenart"
+     },
+     {
+      "text": "24 : 8 · 3",
+      "richtig": true
      }
     ],
     "hilfen": {
@@ -240464,10 +240455,10 @@
      "loesungsschritt": "Rechne zuerst einen Teil aus. Wie viele Teile sind gemeint?"
     },
     "nachweis": [
-     "5⁄8 von 32 = 20",
+     "3⁄8 von 24 = 9",
      {
       "art": "wert",
-      "wert": "20"
+      "wert": "9"
      }
     ]
    },
@@ -240481,15 +240472,15 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "1⁄8 der Mauer ist 50 m lang.\nWie lang ist die ganze Mauer?",
+    "text": "1⁄10 des Weges ist 40 m lang.\nWie lang ist der ganze Weg?",
     "loesung": 400,
     "typischeFehler": [
      {
-      "wert": 50,
+      "wert": 40,
       "fehlvorstellung": "bruch-ganzes-teil"
      },
      {
-      "wert": 58,
+      "wert": 50,
       "fehlvorstellung": "sach-falsche-rechnung"
      }
     ],
@@ -240504,7 +240495,7 @@
      "figuren": [
       {
        "form": "streifen",
-       "teile": 8,
+       "teile": 10,
        "gefaerbt": [
         0
        ]
@@ -240512,7 +240503,7 @@
      ]
     },
     "nachweis": [
-     "50 m · 8 = 400 m"
+     "40 m · 10 = 400 m"
     ]
    },
    {
@@ -240524,19 +240515,19 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Mia und Jonas haben je 40 €.\nMia gibt 3⁄4 davon aus.\nJonas gibt 3⁄5 davon aus.\nWie viel Euro gibt Mia mehr aus als Jonas?",
-    "loesung": 6,
+    "text": "Mia und Ali haben je 40 €.\nMia gibt 3⁄4 davon aus.\nAli gibt 1⁄2 davon aus.\nWie viel Euro gibt Mia mehr aus als Ali?",
+    "loesung": 10,
     "typischeFehler": [
      {
       "wert": 30,
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "wert": 24,
+      "wert": 20,
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "wert": 54,
+      "wert": 50,
       "fehlvorstellung": "sub-addiert"
      }
     ],
@@ -240548,8 +240539,8 @@
     "einheit": "€",
     "nachweis": [
      "3⁄4 von 40 € = 30 €",
-     "3⁄5 von 40 € = 24 €",
-     "30 € − 24 € = 6 €"
+     "1⁄2 von 40 € = 20 €",
+     "30 € − 20 € = 10 €"
     ]
    },
    {
@@ -240561,15 +240552,19 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "5⁄8 eines Weges sind 1500 m lang. Wie lang ist der ganze Weg?",
-    "loesung": 2400,
+    "text": "4⁄5 einer Mauer sind 1200 m lang. Wie lang ist die ganze Mauer?",
+    "loesung": 1500,
     "typischeFehler": [
      {
       "wert": 300,
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "wert": 12000,
+      "wert": 960,
+      "fehlvorstellung": "bruch-ganzes-teil"
+     },
+     {
+      "wert": 6000,
       "fehlvorstellung": "bruchteil-zaehler-vergessen"
      }
     ],
@@ -240579,8 +240574,8 @@
     },
     "einheit": "m",
     "nachweis": [
-     "1500 m : 5 = 300 m",
-     "300 m · 8 = 2400 m"
+     "1200 m : 4 = 300 m",
+     "300 m · 5 = 1500 m"
     ]
    },
    {
@@ -240592,27 +240587,31 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Ein Sack Mehl wiegt 2 kg. 9⁄10 davon werden verbacken. Wie viel Gramm bleiben übrig?",
-    "loesung": 200,
+    "text": "Ein Sack Mehl wiegt 4 kg. 5⁄8 davon werden verbacken. Wie viel Gramm bleiben übrig?",
+    "loesung": 1500,
     "typischeFehler": [
      {
-      "wert": 1800,
+      "wert": 2500,
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "wert": 20,
+      "wert": 3500,
+      "fehlvorstellung": "bruchteil-zaehler-vergessen"
+     },
+     {
+      "wert": 150,
       "fehlvorstellung": "umrechnungszahl"
      }
     ],
     "hilfen": {
      "tipp": "Wandle zuerst in Gramm um: 1 kg = 1000 g. Berechne dann den Bruchteil.",
-     "loesungsschritt": "2 kg sind 2000 g. Rechne 9⁄10 davon aus und ziehe das Ergebnis von 2000 g ab."
+     "loesungsschritt": "4 kg sind 4000 g. Rechne 5⁄8 davon aus und ziehe das Ergebnis von 4000 g ab."
     },
     "einheit": "g",
     "nachweis": [
-     "2 kg = 2000 g",
-     "9⁄10 von 2000 g = 1800 g",
-     "2000 g − 1800 g = 200 g"
+     "4 kg = 4000 g",
+     "5⁄8 von 4000 g = 2500 g",
+     "4000 g − 2500 g = 1500 g"
     ]
    },
    {
@@ -240624,19 +240623,19 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Ali hat schon 2⁄5 des Preises gespart, das sind 10 €. Wie viel kostet das Fahrrad?",
-    "loesung": 25,
+    "text": "Mia hat schon 7⁄10 des Preises gespart, das sind 105 €. Wie viel kostet der Roller?",
+    "loesung": 150,
     "typischeFehler": [
      {
-      "wert": 5,
+      "wert": 15,
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "wert": 15,
+      "wert": 45,
       "fehlvorstellung": "sach-frage-verfehlt"
      },
      {
-      "wert": 50,
+      "wert": 1050,
       "fehlvorstellung": "bruchteil-zaehler-vergessen"
      }
     ],
@@ -240646,8 +240645,8 @@
     },
     "einheit": "€",
     "nachweis": [
-     "10 € : 2 = 5 €",
-     "5 € · 5 = 25 €"
+     "105 € : 7 = 15 €",
+     "15 € · 10 = 150 €"
     ]
    },
    {
@@ -240659,16 +240658,16 @@
      "modellieren"
     ],
     "format": "sachaufgabe",
-    "text": "Auf dem Hof leben 60 Tiere. 1⁄4 davon sind Kühe, 3⁄5 sind Schafe.",
+    "text": "Auf dem Hof leben 20 Tiere. 1⁄2 davon sind Kühe, 2⁄5 sind Schafe.",
     "teile": [
      {
       "format": "zahl",
       "text": "Wie viele Kühe sind es?",
-      "loesung": 15,
+      "loesung": 10,
       "einheit": "Kühe",
       "typischeFehler": [
        {
-        "wert": 56,
+        "wert": 18,
         "fehlvorstellung": "div-falsche-rechenart"
        }
       ]
@@ -240676,11 +240675,11 @@
      {
       "format": "zahl",
       "text": "Wie viele Schafe sind es?",
-      "loesung": 36,
+      "loesung": 8,
       "einheit": "Schafe",
       "typischeFehler": [
        {
-        "wert": 12,
+        "wert": 4,
         "fehlvorstellung": "bruchteil-zaehler-vergessen"
        }
       ]
@@ -240691,8 +240690,8 @@
      "loesungsschritt": "Teile durch den Nenner und nimm das Ergebnis mit dem Zähler mal."
     },
     "nachweis": [
-     "1⁄4 von 60 = 15",
-     "3⁄5 von 60 = 36"
+     "1⁄2 von 20 = 10",
+     "2⁄5 von 20 = 8"
     ]
    },
    {
@@ -240740,31 +240739,27 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Paul hat schon 3⁄8 eines Buches gelesen, das sind 90 Seiten. Wie viele Seiten muss Paul noch lesen?",
-    "loesung": 150,
+    "text": "Mia hat schon 2⁄3 eines Buches gelesen, das sind 40 Seiten. Wie viele Seiten muss Mia noch lesen?",
+    "loesung": 20,
     "typischeFehler": [
      {
-      "wert": 240,
+      "wert": 60,
       "fehlvorstellung": "sach-frage-verfehlt"
      },
      {
-      "wert": 30,
-      "fehlvorstellung": "sach-schritt-vergessen"
-     },
-     {
-      "wert": 90,
+      "wert": 40,
       "fehlvorstellung": "bruch-ganzes-teil"
      }
     ],
     "hilfen": {
      "tipp": "Rechne zuerst rückwärts zum Ganzen: Wie viele Seiten hat ein Teil, wie viele das ganze Buch?",
-     "loesungsschritt": "Ein Teil sind 90 : 3 = 30 Seiten. Das Buch hat 8 solche Teile. Ziehe am Ende die gelesenen Seiten ab."
+     "loesungsschritt": "Ein Teil sind 40 : 2 = 20 Seiten. Das Buch hat 3 solche Teile. Ziehe am Ende die gelesenen Seiten ab."
     },
     "einheit": "Seiten",
     "nachweis": [
-     "90 : 3 = 30",
-     "30 · 8 = 240",
-     "240 − 90 = 150"
+     "40 : 2 = 20",
+     "20 · 3 = 60",
+     "60 − 40 = 20"
     ]
    },
    {
@@ -241365,7 +241360,7 @@
       "fehlvorstellung": "dezimal-endnull"
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n0,2 = 0,20.",
       "richtig": true
      },
      {
@@ -241376,7 +241371,7 @@
     ],
     "hilfen": {
      "tipp": "Trage beide Zahlen in die Stellenwerttafel ein. Vergleiche Stelle für Stelle.",
-     "beispiel": "0,2 und 0,20 haben beide 2 Zehntel und 0 Hundertstel. Es gilt 0,2 = 0,20.",
+     "beispiel": "0,7 und 0,70 haben dieselben Zehntel und 0 Hundertstel. Sie sind gleich viel.",
      "loesungsschritt": "Eine Endnull ändert die Zahl nicht. Eine Null direkt nach dem Komma ändert sie."
     },
     "bild": {

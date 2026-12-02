@@ -1,7 +1,7 @@
 // Aufgaben zu 5.7.1 „Kreise“ (Lernziele R1 und R2) nach ADR 0034.
 // R1: Mittelpunkt, Radius und Durchmesser erkennen und bestimmen. R2: Kreise und Kreismuster zeichnen.
 // Im Gitter sind 2 Kästchen 1 cm. Am Lineal wird in Millimetern abgelesen. Es gilt d = 2 · r.
-import { sechs, zahl, auswahl, opt, gitterKreis, B, N, U, HILFSZAHL, Z, h1, h2, h3, fehlerliste, kind, GT, PT, LN } from '../werkzeug.mjs';
+import { sechs, reihum, zahl, auswahl, opt, gitterKreis, B, N, U, HILFSZAHL, Z, h1, h2, h3, fehlerliste, kind, GT, PT, LN } from '../werkzeug.mjs';
 import { zz, wahl, mische, suche } from './5-7-winkel.mjs';
 
 const KAESTCHEN = HILFSZAHL(1, '2 Kästchen sind 1 cm');
@@ -160,8 +160,8 @@ export function kreise() {
   const SCHNITTE = [[50, 60, 80], [50, 80, 60], [34, 32, 60], [34, 60, 32], [29, 40, 42], [29, 42, 40], [25, 14, 48], [25, 48, 14], [41, 18, 80], [41, 80, 18], [37, 24, 70], [37, 70, 24], [65, 50, 120]];
   const cmText = (mm) => (mm % 10 === 0 ? `${mm / 10} cm` : `${Math.floor(mm / 10)} cm ${mm % 10} mm`);
   const cmZeile = (mm) => (mm % 10 === 0 ? `${mm / 10} · 10` : `${Math.floor(mm / 10)} · 10 + ${mm % 10}`);
-  const heft = (text, hilfen) => { const [r, d, w] = wahl(SCHNITTE);
-    return zahl(text(cmText(r), cmText(d)), w, fehlerliste(w, [[2 * r, 'radius-durchmesser'], [d, 'kreis-mittelpunkt']]), hilfen, { einheit: 'mm', toleranz: 2, nachweis: [...N(cmZeile(r), cmZeile(d)), { art: 'kreisschnitt', r, d, wert: w }] }); };
+  const heft = (text, hilfen) => { const [r, d, w] = reihum(SCHNITTE);
+    return zahl(text(cmText(r), cmText(d)), w, fehlerliste(w, [[2 * r, 'radius-durchmesser'], [d, 'kreis-mittelpunkt']].filter(([x]) => Math.abs(x - w) > 2)), hilfen, { einheit: 'mm', toleranz: 2, nachweis: [...N(cmZeile(r), cmZeile(d)), { art: 'kreisschnitt', r, d, wert: w }] }); };
 
   sechs(R2, 'F', [
     () => zeichne((r) => Z(`Zeichne einen Kreis um M.`, `Der Radius ist ${r} Kästchen lang.`, 'Tippe zuerst auf M, dann auf einen Punkt der Kreislinie.'), zz(2, 4),

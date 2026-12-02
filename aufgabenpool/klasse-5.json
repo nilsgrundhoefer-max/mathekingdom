@@ -19006,12 +19006,12 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Hund 20.",
      "richtig": false,
      "fehlvorstellung": "extrem-verwechselt"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Hund 20.",
      "richtig": true
     }
    ],
@@ -19075,11 +19075,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.",
      "richtig": false
     }
    ],
@@ -19155,11 +19155,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.",
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.",
      "richtig": true
     }
    ],
@@ -19236,11 +19236,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Schafe 1, Ziegen 10, Hühner 2.",
      "richtig": false
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Schafe 1, Ziegen 10, Hühner 2.",
      "richtig": true
     }
    ],
@@ -19317,11 +19317,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.",
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.",
      "richtig": true
     }
    ],
@@ -19398,11 +19398,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Tanzen 16.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Tanzen 16.",
      "richtig": false,
      "fehlvorstellung": "extrem-verwechselt"
     }
@@ -19468,11 +19468,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Banane 40, Kirsche 26, Traube 28.",
      "richtig": true
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Banane 40, Kirsche 26, Traube 28.",
      "richtig": false
     }
    ],
@@ -19553,11 +19553,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.",
      "richtig": true
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.",
      "richtig": false
     }
    ],
@@ -19640,11 +19640,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Hund 65, Pferd 40, Hamster 95.",
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Hund 65, Pferd 40, Hamster 95.",
      "richtig": true
     }
    ],
@@ -19726,11 +19726,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Traube 36, Erdbeere 36, Apfel 34.",
      "richtig": true
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Traube 36, Erdbeere 36, Apfel 34.",
      "richtig": false
     }
    ],
@@ -19811,11 +19811,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch.\nIm Diagramm: Gänse 60, Kühe 10, Schafe 95.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\nIm Diagramm: Gänse 60, Kühe 10, Schafe 95.",
      "richtig": false
     }
    ],
@@ -20004,11 +20004,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Sa 75, Mi 30, Do 55.",
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Sa 75, Mi 30, Do 55.",
      "richtig": true
     }
    ],
@@ -20087,11 +20087,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Di 80, Mi 170, Do 180.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Di 80, Mi 170, Do 180.",
      "richtig": false
     }
    ],
@@ -20292,11 +20292,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Mo 160, Di 360, Do 80.",
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Mo 160, Di 360, Do 80.",
      "richtig": true
     }
    ],
@@ -20377,11 +20377,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Mi 160, Mo 20, Di 140.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Mi 160, Mo 20, Di 140.",
      "richtig": false
     }
    ],
@@ -20552,11 +20552,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Do 1050, So 700, Fr 850.",
      "richtig": true
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Do 1050, So 700, Fr 850.",
      "richtig": false
     }
    ],
@@ -20637,11 +20637,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Di 650, Do 1000, Mi 500.",
      "richtig": false
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Di 650, Do 1000, Mi 500.",
      "richtig": true
     }
    ],
@@ -20920,11 +20920,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. Im Diagramm: Fr 1200, Mi 600, Di 350.",
      "richtig": true
     },
     {
-     "text": "Falsch.",
+     "text": "Falsch. Im Diagramm: Fr 1200, Mi 600, Di 350.",
      "richtig": false
     }
    ],
@@ -22428,20 +22428,16 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Tom will eine Umfrage mit Strichliste machen.\nWelche Frage eignet sich dafür am besten?",
+   "text": "Sara will eine Umfrage mit Strichliste machen.\nWelche Frage eignet sich dafür am besten?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Was isst du gern?",
+     "text": "Wie findest du die Schule?",
      "richtig": false,
      "fehlvorstellung": "umfrage-unpassend"
     },
     {
-     "text": "Welche Farbe magst du am liebsten?",
-     "richtig": true
-    },
-    {
-     "text": "Wie findest du die Schule?",
+     "text": "Was isst du gern?",
      "richtig": false,
      "fehlvorstellung": "umfrage-unpassend"
     },
@@ -22449,6 +22445,10 @@
      "text": "Was machst du am Wochenende?",
      "richtig": false,
      "fehlvorstellung": "umfrage-unpassend"
+    },
+    {
+     "text": "Welche Eissorte isst du am liebsten?",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -22464,7 +22464,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Ben will wissen, wie beliebt „Schwimmen“ an der Schule ist.\nEr befragt nur Kinder aus dem Schwimmverein.\nWas ist das Problem?",
+   "text": "Mia will wissen, wie beliebt „Schwimmen“ an der Schule ist.\nSie befragt nur Kinder aus dem Schwimmverein.\nWas ist das Problem?",
    "mehrfach": false,
    "optionen": [
     {
@@ -22473,16 +22473,16 @@
      "fehlvorstellung": "anteil-nicht-beachtet"
     },
     {
+     "text": "Sie hätte eine Strichliste machen müssen.",
+     "richtig": false
+    },
+    {
+     "text": "Sie hätte zweimal fragen müssen.",
+     "richtig": false
+    },
+    {
      "text": "Diese Kinder antworten besonders oft mit „Schwimmen“. Das Ergebnis gilt nicht für die ganze Schule.",
      "richtig": true
-    },
-    {
-     "text": "Er hätte eine Strichliste machen müssen.",
-     "richtig": false
-    },
-    {
-     "text": "Er hätte zweimal fragen müssen.",
-     "richtig": false
     },
     {
      "text": "Es sind zu wenige Antworten zum Zählen.",
@@ -22503,33 +22503,33 @@
     "kommunizieren"
    ],
    "format": "tabelle",
-   "text": "Lina fragt an zwei Tagen: „Welche Eissorte isst du am liebsten?“\nDie Strichliste zeigt den ersten Tag, die Karten zeigen den zweiten Tag.\nWerte beide Tage zusammen aus.",
+   "text": "Tom fragt an zwei Tagen: „Welches Obst isst du am liebsten?“\nDie Strichliste zeigt den ersten Tag, die Karten zeigen den zweiten Tag.\nWerte beide Tage zusammen aus.",
    "tabelle": {
     "kopf": [
-     "Eissorte",
+     "Obst",
      "Anzahl"
     ],
     "zeilen": [
      [
-      "Vanille",
+      "Apfel",
       {
        "luecke": "z0"
       }
      ],
      [
-      "Schoko",
+      "Banane",
       {
        "luecke": "z1"
       }
      ],
      [
-      "Zitrone",
+      "Kirsche",
       {
        "luecke": "z2"
       }
      ],
      [
-      "Nuss",
+      "Traube",
       {
        "luecke": "z3"
       }
@@ -22544,7 +22544,16 @@
    },
    "luecken": {
     "z0": {
-     "loesung": 6,
+     "loesung": 10,
+     "typischeFehler": [
+      {
+       "wert": 7,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "z1": {
+     "loesung": 9,
      "typischeFehler": [
       {
        "wert": 4,
@@ -22552,8 +22561,8 @@
       }
      ]
     },
-    "z1": {
-     "loesung": 10,
+    "z2": {
+     "loesung": 7,
      "typischeFehler": [
       {
        "wert": 5,
@@ -22561,7 +22570,7 @@
       }
      ]
     },
-    "z2": {
+    "z3": {
      "loesung": 15,
      "typischeFehler": [
       {
@@ -22570,17 +22579,8 @@
       }
      ]
     },
-    "z3": {
-     "loesung": 13,
-     "typischeFehler": [
-      {
-       "wert": 10,
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ]
-    },
     "g": {
-     "loesung": 44,
+     "loesung": 41,
      "typischeFehler": []
     }
    },
@@ -22589,98 +22589,98 @@
    },
    "bild": {
     "art": "strichliste",
-    "titel": "Lieblingseis am ersten Tag",
+    "titel": "Lieblingsobst am ersten Tag",
     "zeilen": [
      {
-      "name": "Vanille",
+      "name": "Apfel",
+      "anzahl": 7
+     },
+     {
+      "name": "Banane",
       "anzahl": 4
      },
      {
-      "name": "Schoko",
+      "name": "Kirsche",
       "anzahl": 5
      },
      {
-      "name": "Zitrone",
+      "name": "Traube",
       "anzahl": 9
-     },
-     {
-      "name": "Nuss",
-      "anzahl": 10
      }
     ]
    },
    "urliste": [
-    "Schoko",
-    "Schoko",
-    "Nuss",
-    "Zitrone",
-    "Nuss",
-    "Zitrone",
-    "Zitrone",
-    "Schoko",
-    "Nuss",
-    "Schoko",
-    "Zitrone",
-    "Schoko",
-    "Zitrone",
-    "Vanille",
-    "Zitrone",
-    "Vanille"
+    "Kirsche",
+    "Banane",
+    "Kirsche",
+    "Banane",
+    "Apfel",
+    "Apfel",
+    "Traube",
+    "Apfel",
+    "Traube",
+    "Traube",
+    "Banane",
+    "Traube",
+    "Banane",
+    "Traube",
+    "Banane",
+    "Traube"
    ],
    "nachweis": [
     {
      "art": "ablesen",
-     "name": "Vanille",
+     "name": "Apfel",
+     "wert": 7,
+     "quelle": "bild"
+    },
+    {
+     "art": "ablesen",
+     "name": "Apfel",
+     "wert": 3,
+     "quelle": "urliste"
+    },
+    "7 + 3 = 10",
+    {
+     "art": "ablesen",
+     "name": "Banane",
      "wert": 4,
      "quelle": "bild"
     },
     {
      "art": "ablesen",
-     "name": "Vanille",
-     "wert": 2,
+     "name": "Banane",
+     "wert": 5,
      "quelle": "urliste"
     },
-    "4 + 2 = 6",
+    "4 + 5 = 9",
     {
      "art": "ablesen",
-     "name": "Schoko",
+     "name": "Kirsche",
      "wert": 5,
      "quelle": "bild"
     },
     {
      "art": "ablesen",
-     "name": "Schoko",
-     "wert": 5,
+     "name": "Kirsche",
+     "wert": 2,
      "quelle": "urliste"
     },
-    "5 + 5 = 10",
+    "5 + 2 = 7",
     {
      "art": "ablesen",
-     "name": "Zitrone",
+     "name": "Traube",
      "wert": 9,
      "quelle": "bild"
     },
     {
      "art": "ablesen",
-     "name": "Zitrone",
+     "name": "Traube",
      "wert": 6,
      "quelle": "urliste"
     },
     "9 + 6 = 15",
-    {
-     "art": "ablesen",
-     "name": "Nuss",
-     "wert": 10,
-     "quelle": "bild"
-    },
-    {
-     "art": "ablesen",
-     "name": "Nuss",
-     "wert": 3,
-     "quelle": "urliste"
-    },
-    "10 + 3 = 13",
-    "6 + 10 + 15 + 13 = 44"
+    "10 + 9 + 7 + 15 = 41"
    ]
   },
   {
@@ -22692,11 +22692,11 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Bei einer Umfrage nennt jedes Kind genau 3 Lieblingsfarben.\nIn der Strichliste stehen 12 volle Bündel und 3 einzelne Striche.\nWie viele Kinder wurden befragt?",
-   "loesung": 21,
+   "text": "Bei einer Umfrage nennt jedes Kind genau 3 Lieblingsfarben.\nIn der Strichliste stehen 10 volle Bündel und 4 einzelne Striche.\nWie viele Kinder wurden befragt?",
+   "loesung": 18,
    "typischeFehler": [
     {
-     "wert": 63,
+     "wert": 54,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -22704,8 +22704,8 @@
     "tipp": "Rechne zuerst aus, wie viele Striche es sind."
    },
    "nachweis": [
-    "12 · 5 + 3 = 63",
-    "63 : 3 = 21"
+    "10 · 5 + 4 = 54",
+    "54 : 3 = 18"
    ]
   },
   {
@@ -52650,7 +52650,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. Ebenso 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.",
+   "text": "50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.",
    "mehrfach": false,
    "optionen": [
     {
@@ -54601,7 +54601,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "(50 − 20) − 5 = 25 und 50 − (20 − 5) = 35. Ebenso (80 − 40) − 10 = 30 und 80 − (40 − 10) = 50. Stelle eine Regel für die Terme (a − b) − c und a − (b − c) auf.",
+   "text": "(50 − 20) − 5 = 25 und 50 − (20 − 5) = 35. (80 − 40) − 10 = 30 und 80 − (40 − 10) = 50. Kreuze die passende Regel an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -55499,7 +55499,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Die Zahlen 10, 20, 30, 40 und 50 werden in ein Kreuz aus 5 Feldern geschrieben: ein Feld in der Mitte und je ein Feld links, rechts, oben und unten. Die drei Zahlen waagerecht und die drei Zahlen senkrecht sollen dieselbe Summe haben. Welche Zahlen können in der Mitte stehen? Wähle alle richtigen aus.",
+   "text": "Die Zahlen 10, 20, 30, 40 und 50 kommen in ein Kreuz aus 5 Feldern: Mitte, links, rechts, oben, unten. Waagerecht und senkrecht sollen die drei Zahlen dieselbe Summe haben. Kreuze alle Zahlen an, die in der Mitte stehen können.",
    "mehrfach": true,
    "optionen": [
     {
@@ -114525,7 +114525,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n9,08 € = 9 € 8 ct.",
      "richtig": true
     },
     {
@@ -115592,7 +115592,7 @@
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n1,20 € + 0,70 € = 1,90 €.",
      "richtig": true
     },
     {
@@ -122174,7 +122174,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n3 m + 45 cm = 345 cm.",
      "richtig": true
     },
     {
@@ -123496,7 +123496,7 @@
     "modellieren"
    ],
    "format": "groesse",
-   "text": "Auf einer Karte im Maßstab 1:25 000 ist der Weg zum See 10 cm lang.\nAuf einer Karte im Maßstab 1:50 000 ist der Weg zur Hütte 7 cm lang.\nUm wie viel ist einer der Wege in Wirklichkeit länger als der andere?",
+   "text": "Auf einer Karte im Maßstab 1:25 000 ist der Weg zum See 10 cm lang.\nAuf einer Karte im Maßstab 1:50 000 ist der Weg zur Hütte 7 cm lang.\nBerechne den Unterschied der Wege in Wirklichkeit.",
    "groesse": "laenge",
    "loesung": 1000000,
    "einheit": "km",
@@ -133472,15 +133472,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft eine Strecke AB von 6 cm. Zeichne Kreise um A und um B mit dem Radius 5 cm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm?",
-   "loesung": 80,
+   "text": "Zeichne in dein Heft eine Strecke AB von 3 cm 2 mm. Zeichne Kreise um A und um B mit dem Radius 3 cm 4 mm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm?",
+   "loesung": 60,
    "typischeFehler": [
     {
-     "wert": 100,
+     "wert": 68,
      "fehlvorstellung": "radius-durchmesser"
     },
     {
-     "wert": 60,
+     "wert": 32,
      "fehlvorstellung": "kreis-mittelpunkt"
     }
    ],
@@ -133491,13 +133491,13 @@
    "einheit": "mm",
    "toleranz": 2,
    "nachweis": [
-    "5 · 10 = 50",
-    "6 · 10 = 60",
+    "3 · 10 + 4 = 34",
+    "3 · 10 + 2 = 32",
     {
      "art": "kreisschnitt",
-     "r": 50,
-     "d": 60,
-     "wert": 80
+     "r": 34,
+     "d": 32,
+     "wert": 60
     }
    ],
    "heftaufgabe": true
@@ -133513,16 +133513,16 @@
    ],
    "format": "gitter",
    "eingabe": "kreis",
-   "text": "Zeichne den Kreis um M(4|4), der durch den Punkt (6|4) geht.",
+   "text": "Zeichne den Kreis um M(3|3), der durch den Punkt (5|3) geht.",
    "gitter": {
-    "b": 7,
-    "h": 7,
+    "b": 6,
+    "h": 6,
     "achsen": true,
     "punkte": [
      {
       "n": "M",
-      "x": 4,
-      "y": 4,
+      "x": 3,
+      "y": 3,
       "pos": "lu"
      }
     ],
@@ -133531,19 +133531,19 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     4,
-     4
+     3,
+     3
     ],
     "r": 2
    },
    "beispiel": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
-     6,
-     4
+     5,
+     3
     ]
    ],
    "typischeFehler": [
@@ -133564,7 +133564,7 @@
     "tipp": "Der Abstand von M bis zu dem Punkt ist der Radius."
    },
    "nachweis": [
-    "4 + 2 = 6",
+    "3 + 2 = 5",
     {
      "art": "kreisGitter",
      "r": 2
@@ -133580,15 +133580,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft zwei Kreise mit dem Radius 6 cm 5 mm, deren Mittelpunkte 5 cm auseinanderliegen. Wie weit sind die beiden Schnittpunkte voneinander entfernt? Miss in mm.",
-   "loesung": 120,
+   "text": "Zeichne in dein Heft zwei Kreise mit dem Radius 3 cm 4 mm, deren Mittelpunkte 6 cm auseinanderliegen. Wie weit sind die beiden Schnittpunkte voneinander entfernt? Miss in mm.",
+   "loesung": 32,
    "typischeFehler": [
     {
-     "wert": 130,
+     "wert": 68,
      "fehlvorstellung": "radius-durchmesser"
     },
     {
-     "wert": 50,
+     "wert": 60,
      "fehlvorstellung": "kreis-mittelpunkt"
     }
    ],
@@ -133598,13 +133598,13 @@
    "einheit": "mm",
    "toleranz": 2,
    "nachweis": [
-    "6 · 10 + 5 = 65",
-    "5 · 10 = 50",
+    "3 · 10 + 4 = 34",
+    "6 · 10 = 60",
     {
      "art": "kreisschnitt",
-     "r": 65,
-     "d": 50,
-     "wert": 120
+     "r": 34,
+     "d": 60,
+     "wert": 32
     }
    ],
    "heftaufgabe": true
@@ -133627,8 +133627,8 @@
     "punkte": [
      {
       "n": "M",
-      "x": 7,
-      "y": 5,
+      "x": 8,
+      "y": 6,
       "pos": "lu"
      }
     ],
@@ -133637,19 +133637,19 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     7,
-     5
+     8,
+     6
     ],
     "r": 4
    },
    "beispiel": [
     [
-     7,
-     5
+     8,
+     6
     ],
     [
-     11,
-     5
+     12,
+     6
     ]
    ],
    "typischeFehler": [
@@ -133694,12 +133694,12 @@
    "eingabe": "kreis",
    "text": "Zeichne um M den Kreis, der die Gerade g genau berührt. Er hat mit g nur einen Punkt gemeinsam.",
    "gitter": {
-    "b": 11,
+    "b": 8,
     "h": 8,
     "punkte": [
      {
       "n": "M",
-      "x": 6,
+      "x": 4,
       "y": 4,
       "pos": "lu"
      }
@@ -133712,7 +133712,7 @@
        1
       ],
       "b": [
-       11,
+       8,
        1
       ],
       "art": "gerade"
@@ -133722,18 +133722,18 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     6,
+     4,
      4
     ],
     "r": 3
    },
    "beispiel": [
     [
-     6,
+     4,
      4
     ],
     [
-     6,
+     4,
      1
     ]
    ],
@@ -133847,16 +133847,12 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft eine Strecke AB von 6 cm. Zeichne um A und um B Kreise mit dem Radius 5 cm. Wie lang ist die Strecke zwischen den beiden Schnittpunkten in mm?",
-   "loesung": 80,
+   "text": "Zeichne in dein Heft eine Strecke AB von 4 cm. Zeichne um A und um B Kreise mit dem Radius 2 cm 9 mm. Wie lang ist die Strecke zwischen den beiden Schnittpunkten in mm?",
+   "loesung": 42,
    "typischeFehler": [
     {
-     "wert": 100,
+     "wert": 58,
      "fehlvorstellung": "radius-durchmesser"
-    },
-    {
-     "wert": 60,
-     "fehlvorstellung": "kreis-mittelpunkt"
     }
    ],
    "hilfen": {
@@ -133865,13 +133861,13 @@
    "einheit": "mm",
    "toleranz": 2,
    "nachweis": [
-    "5 · 10 = 50",
-    "6 · 10 = 60",
+    "2 · 10 + 9 = 29",
+    "4 · 10 = 40",
     {
      "art": "kreisschnitt",
-     "r": 50,
-     "d": 60,
-     "wert": 80
+     "r": 29,
+     "d": 40,
+     "wert": 42
     }
    ],
    "heftaufgabe": true
@@ -136495,7 +136491,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Schau dir die beiden Winkel an.\nWelcher Winkel ist größer?",
+   "text": "Die Bögen sind verschieden groß.\nKreuze den größeren Winkel an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -149495,7 +149491,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n4 · 1 + 7 · 3 = 25.",
      "richtig": true
     },
     {
@@ -150019,20 +150015,20 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Wie viele Kästchen bedeckt die Figur?",
-   "loesung": 12,
+   "text": "Bestimme, wie viele Kästchen man dazufärben muss, damit aus der Figur ein Rechteck wird.",
+   "loesung": 8,
    "typischeFehler": [
     {
-     "wert": 18,
-     "fehlvorstellung": "umfang-flaeche-verwechselt"
+     "wert": 24,
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 6,
-     "fehlvorstellung": "teilflaeche-doppelt"
+     "wert": 16,
+     "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
    "hilfen": {
-    "tipp": "Teile die Figur in Rechtecke."
+    "tipp": "Stell dir das kleinste Rechteck um die Figur vor."
    },
    "einheit": "Kästchen",
    "bild": {
@@ -150040,7 +150036,7 @@
     "raster": "kaestchen",
     "einheit": "kaestchen",
     "b": 8,
-    "h": 5,
+    "h": 6,
     "figuren": [
      {
       "rechtecke": [
@@ -150048,31 +150044,27 @@
         1,
         1,
         7,
-        2
-       ],
-       [
-        1,
-        2,
-        5,
         3
        ],
        [
         1,
         3,
         3,
-        4
+        5
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "6 · 1 + 4 · 1 + 2 · 1 = 12",
+    "2 + 2 = 4",
+    "6 · 4 = 24",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "12"
-    }
+     "groesse": "16"
+    },
+    "24 − 16 = 8"
    ]
   },
   {
@@ -150089,7 +150081,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "B",
+     "text": "C",
      "richtig": true
     },
     {
@@ -150098,11 +150090,11 @@
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
-     "text": "Alle sind gleich groß.",
+     "text": "B",
      "richtig": false
     },
     {
-     "text": "C",
+     "text": "Alle sind gleich groß.",
      "richtig": false
     }
    ],
@@ -150114,7 +150106,7 @@
     "raster": "kaestchen",
     "einheit": "kaestchen",
     "b": 16,
-    "h": 7,
+    "h": 6,
     "figuren": [
      {
       "n": "A",
@@ -150146,13 +150138,13 @@
         6,
         1,
         9,
-        4
+        2
        ],
        [
         6,
-        4,
+        2,
         7,
-        6
+        4
        ]
       ]
      },
@@ -150163,13 +150155,13 @@
         12,
         1,
         14,
-        2
+        3
        ],
        [
         11,
-        2,
+        3,
         15,
-        3
+        5
        ]
       ]
      }
@@ -150185,13 +150177,13 @@
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "11",
+     "groesse": "5",
      "figur": "B"
     },
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "6",
+     "groesse": "12",
      "figur": "C"
     },
     {
@@ -150212,14 +150204,14 @@
    ],
    "format": "zahl",
    "text": "Wie viele Kästchen fehlen der Figur zu einem Rechteck?",
-   "loesung": 16,
+   "loesung": 4,
    "typischeFehler": [
     {
-     "wert": 42,
+     "wert": 18,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 26,
+     "wert": 14,
      "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
@@ -150231,7 +150223,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 9,
+    "b": 5,
     "h": 8,
     "figuren": [
      {
@@ -150239,13 +150231,13 @@
        [
         1,
         1,
-        8,
-        3
+        4,
+        5
        ],
        [
         1,
-        3,
-        4,
+        5,
+        2,
         7
        ]
       ]
@@ -150253,14 +150245,14 @@
     ]
    },
    "nachweis": [
-    "2 + 4 = 6",
-    "7 · 6 = 42",
+    "4 + 2 = 6",
+    "3 · 6 = 18",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "26"
+     "groesse": "14"
     },
-    "42 − 26 = 16"
+    "18 − 14 = 4"
    ]
   },
   {
@@ -150272,15 +150264,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Rechteck besteht aus 12 Kästchen und ist 2 Kästchen breit.\nEin zweites Rechteck ist genauso lang, aber 2 Kästchen breiter.\nAus wie vielen Kästchen besteht das zweite Rechteck?",
-   "loesung": 24,
+   "text": "Ein Rechteck besteht aus 28 Kästchen und ist 4 Kästchen breit.\nEin zweites Rechteck ist genauso lang, aber 1 Kästchen breiter.\nAus wie vielen Kästchen besteht das zweite Rechteck?",
+   "loesung": 35,
    "typischeFehler": [
     {
-     "wert": 14,
+     "wert": 29,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 16,
+     "wert": 32,
      "fehlvorstellung": "sach-falsche-rechnung"
     }
    ],
@@ -150289,9 +150281,9 @@
    },
    "einheit": "Kästchen",
    "nachweis": [
-    "12 : 2 = 6",
-    "2 + 2 = 4",
-    "6 · 4 = 24"
+    "28 : 4 = 7",
+    "4 + 1 = 5",
+    "7 · 5 = 35"
    ]
   },
   {
@@ -150305,10 +150297,10 @@
    ],
    "format": "zahl",
    "text": "Um wie viele Kästchen ist Figur A größer als Figur B?",
-   "loesung": 6,
+   "loesung": 1,
    "typischeFehler": [
     {
-     "wert": 42,
+     "wert": 23,
      "fehlvorstellung": "sub-addiert"
     },
     {
@@ -150325,7 +150317,7 @@
     "raster": "kaestchen",
     "einheit": "kaestchen",
     "b": 15,
-    "h": 8,
+    "h": 5,
     "figuren": [
      {
       "n": "A",
@@ -150334,19 +150326,19 @@
         1,
         1,
         7,
+        2
+       ],
+       [
+        1,
+        2,
+        5,
         3
        ],
        [
         1,
         3,
-        5,
-        5
-       ],
-       [
-        1,
-        5,
         3,
-        7
+        4
        ]
       ]
      },
@@ -150357,13 +150349,13 @@
         9,
         1,
         14,
-        4
+        3
        ],
        [
         9,
-        4,
+        3,
         10,
-        7
+        4
        ]
       ]
      }
@@ -150373,16 +150365,16 @@
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "24",
+     "groesse": "12",
      "figur": "A"
     },
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "18",
+     "groesse": "11",
      "figur": "B"
     },
-    "24 − 18 = 6"
+    "12 − 11 = 1"
    ]
   },
   {
@@ -150395,20 +150387,20 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Elif hat die Kästchen der Figur gezählt und sagt: Es sind 26 Kästchen. Stimmt das?",
+   "text": "Lena hat die Kästchen der Figur gezählt und sagt: Es sind 26 Kästchen. Stimmt das?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Es sind 12 Kästchen.",
+     "text": "Falsch. Es sind 28 Kästchen.",
      "richtig": true
     },
     {
-     "text": "Stimmt.",
+     "text": "Falsch. Es sind 29 Kästchen.",
      "richtig": false,
      "fehlvorstellung": "liste-verzaehlt"
     },
     {
-     "text": "Falsch. Es sind 13 Kästchen.",
+     "text": "Stimmt.",
      "richtig": false,
      "fehlvorstellung": "liste-verzaehlt"
     }
@@ -150421,7 +150413,7 @@
     "raster": "kaestchen",
     "einheit": "kaestchen",
     "b": 8,
-    "h": 6,
+    "h": 7,
     "figuren": [
      {
       "rechtecke": [
@@ -150429,30 +150421,30 @@
         1,
         1,
         7,
-        2
+        5
        ],
        [
         1,
-        2,
-        2,
-        5
+        5,
+        3,
+        6
        ],
        [
-        6,
-        2,
+        5,
+        5,
         7,
-        5
+        6
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "6 · 1 + 1 · 3 + 1 · 3 = 12",
+    "6 · 4 + 2 · 1 + 2 · 1 = 28",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "12"
+     "groesse": "28"
     },
     {
      "art": "urteil",
@@ -150472,14 +150464,14 @@
    ],
    "format": "zahl",
    "text": "Wie lang ist der Rand des Rechtecks?\nZähle die Kästchenseiten.",
-   "loesung": 12,
+   "loesung": 14,
    "typischeFehler": [
     {
-     "wert": 8,
+     "wert": 10,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
-     "wert": 6,
+     "wert": 7,
      "fehlvorstellung": "umfang-halb"
     }
    ],
@@ -150493,7 +150485,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 6,
+    "b": 7,
     "h": 4,
     "figuren": [
      {
@@ -150501,7 +150493,7 @@
        [
         1,
         1,
-        5,
+        6,
         3
        ]
       ]
@@ -150509,11 +150501,11 @@
     ]
    },
    "nachweis": [
-    "4 + 4 + 2 + 2 = 12",
+    "5 + 5 + 2 + 2 = 14",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "12"
+     "groesse": "14"
     }
    ]
   },
@@ -150528,10 +150520,10 @@
    ],
    "format": "zahl",
    "text": "Wie lang ist der Rand der Figur?\nZähle die Kästchenseiten.",
-   "loesung": 16,
+   "loesung": 10,
    "typischeFehler": [
     {
-     "wert": 12,
+     "wert": 4,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -150545,33 +150537,33 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 7,
-    "h": 5,
+    "b": 5,
+    "h": 4,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        6,
-        3
+        4,
+        2
        ],
        [
         1,
-        3,
-        3,
-        4
+        2,
+        2,
+        3
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "5 + 3 + 2 + 3 + 1 + 2 = 16",
+    "3 + 2 + 1 + 2 + 1 + 1 = 10",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "16"
+     "groesse": "10"
     }
    ]
   },
@@ -150586,18 +150578,18 @@
    ],
    "format": "zahl",
    "text": "Wie lang ist der Rand des Quadrats?\nZähle die Kästchenseiten.",
-   "loesung": 20,
+   "loesung": 12,
    "typischeFehler": [
     {
-     "wert": 25,
+     "wert": 9,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
-     "wert": 10,
+     "wert": 6,
      "fehlvorstellung": "umfang-halb"
     },
     {
-     "wert": 16,
+     "wert": 8,
      "fehlvorstellung": "randkaestchen-gezaehlt"
     }
    ],
@@ -150611,27 +150603,27 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 7,
-    "h": 7,
+    "b": 5,
+    "h": 5,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        6,
-        6
+        4,
+        4
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "5 + 5 + 5 + 5 = 20",
+    "3 + 3 + 3 + 3 = 12",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "20"
+     "groesse": "12"
     }
    ]
   },
@@ -150646,14 +150638,14 @@
    ],
    "format": "gitter",
    "eingabe": "zellen",
-   "text": "Färbe ein Rechteck.\nSein Rand soll 14 Kästchenseiten lang sein.",
+   "text": "Färbe ein Rechteck.\nSein Rand soll 16 Kästchenseiten lang sein.",
    "gitter": {
     "b": 10,
     "h": 7
    },
    "bedingung": {
     "art": "flaeche",
-    "umfang": 14,
+    "umfang": 16,
     "rechteck": true
    },
    "loesung": [
@@ -150670,6 +150662,18 @@
      1
     ],
     [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
      1,
      2
     ],
@@ -150682,35 +150686,23 @@
      2
     ],
     [
-     1,
-     3
+     4,
+     2
     ],
     [
-     2,
-     3
+     5,
+     2
     ],
     [
-     3,
-     3
-    ],
-    [
-     1,
-     4
-    ],
-    [
-     2,
-     4
-    ],
-    [
-     3,
-     4
+     6,
+     2
     ]
    ],
    "typischeFehler": [
     {
      "bedingung": {
       "art": "flaeche",
-      "n": 14,
+      "n": 16,
       "rechteck": true
      },
      "fehlvorstellung": "umfang-flaeche-verwechselt"
@@ -150741,17 +150733,17 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "B",
+     "text": "A",
      "richtig": true
+    },
+    {
+     "text": "B",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
      "text": "Beide sind gleich lang.",
      "richtig": false
-    },
-    {
-     "text": "A",
-     "richtig": false,
-     "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
    "hilfen": {
@@ -150772,8 +150764,8 @@
        [
         1,
         1,
-        5,
-        5
+        8,
+        3
        ]
       ]
      },
@@ -150781,10 +150773,10 @@
       "n": "B",
       "rechtecke": [
        [
-        7,
+        10,
         1,
         14,
-        3
+        5
        ]
       ]
      }
@@ -150794,13 +150786,13 @@
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "16",
+     "groesse": "18",
      "figur": "A"
     },
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "18",
+     "groesse": "16",
      "figur": "B"
     },
     {
@@ -150823,19 +150815,19 @@
    "text": "Zähle beim Rechteck.\nKästchen: {{a}}\nKästchenseiten am Rand: {{b}}",
    "luecken": {
     "a": {
-     "loesung": 6,
+     "loesung": 15,
      "typischeFehler": [
       {
-       "wert": 10,
+       "wert": 16,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
     },
     "b": {
-     "loesung": 10,
+     "loesung": 16,
      "typischeFehler": [
       {
-       "wert": 6,
+       "wert": 15,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
@@ -150850,7 +150842,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 4,
+    "b": 7,
     "h": 5,
     "figuren": [
      {
@@ -150858,7 +150850,7 @@
        [
         1,
         1,
-        3,
+        6,
         4
        ]
       ]
@@ -150866,17 +150858,17 @@
     ]
    },
    "nachweis": [
-    "2 · 3 = 6",
+    "5 · 3 = 15",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "6"
+     "groesse": "15"
     },
-    "2 + 2 + 3 + 3 = 10",
+    "5 + 5 + 3 + 3 = 16",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "10"
+     "groesse": "16"
     }
    ]
   },
@@ -150894,7 +150886,7 @@
    "loesung": 20,
    "typischeFehler": [
     {
-     "wert": 24,
+     "wert": 21,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -150916,23 +150908,23 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 8,
-    "h": 6,
+    "b": 9,
+    "h": 5,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        7,
-        5
+        8,
+        4
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "6 + 6 + 4 + 4 = 20",
+    "7 + 7 + 3 + 3 = 20",
     {
      "art": "flaeche",
      "was": "umfang",
@@ -150951,10 +150943,10 @@
    ],
    "format": "zahl",
    "text": "Wie groß ist der Umfang der Figur?",
-   "loesung": 20,
+   "loesung": 18,
    "typischeFehler": [
     {
-     "wert": 18,
+     "wert": 14,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -150969,12 +150961,12 @@
     "raster": "kaestchen",
     "einheit": "kaestchen",
     "b": 8,
-    "h": 6,
+    "h": 5,
     "figuren": [
      {
       "rechtecke": [
        [
-        3,
+        2,
         1,
         6,
         3
@@ -150983,18 +150975,18 @@
         1,
         3,
         7,
-        5
+        4
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "3 + 2 + 1 + 6 + 2 + 2 + 2 + 2 = 20",
+    "4 + 1 + 1 + 6 + 1 + 2 + 2 + 1 = 18",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "20"
+     "groesse": "18"
     }
    ]
   },
@@ -151011,19 +151003,19 @@
    "text": "Bestimme Flächeninhalt und Umfang.\nFlächeninhalt: {{a}} Kästchen\nUmfang: {{b}} Kästchenseiten",
    "luecken": {
     "a": {
-     "loesung": 11,
+     "loesung": 21,
      "typischeFehler": [
       {
-       "wert": 18,
+       "wert": 22,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
     },
     "b": {
-     "loesung": 18,
+     "loesung": 22,
      "typischeFehler": [
       {
-       "wert": 11,
+       "wert": 21,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
@@ -151038,39 +151030,39 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 6,
-    "h": 7,
+    "b": 7,
+    "h": 8,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        5,
-        3
+        6,
+        4
        ],
        [
         1,
+        4,
         3,
-        2,
-        6
+        7
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "4 · 2 + 1 · 3 = 11",
+    "5 · 3 + 2 · 3 = 21",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "11"
+     "groesse": "21"
     },
-    "4 + 3 + 1 + 5 + 3 + 2 = 18",
+    "5 + 3 + 2 + 6 + 3 + 3 = 22",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "18"
+     "groesse": "22"
     }
    ]
   },
@@ -151085,14 +151077,14 @@
    ],
    "format": "gitter",
    "eingabe": "zellen",
-   "text": "Färbe ein Rechteck mit dem Umfang 14 Kästchenseiten.",
+   "text": "Färbe ein Rechteck mit dem Umfang 18 Kästchenseiten.",
    "gitter": {
     "b": 10,
     "h": 7
    },
    "bedingung": {
     "art": "flaeche",
-    "umfang": 14,
+    "umfang": 18,
     "rechteck": true
    },
    "loesung": [
@@ -151113,6 +151105,10 @@
      1
     ],
     [
+     5,
+     1
+    ],
+    [
      1,
      2
     ],
@@ -151129,6 +151125,10 @@
      2
     ],
     [
+     5,
+     2
+    ],
+    [
      1,
      3
     ],
@@ -151143,13 +151143,37 @@
     [
      4,
      3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
     ]
    ],
    "typischeFehler": [
     {
      "bedingung": {
       "art": "flaeche",
-      "n": 14,
+      "n": 18,
       "rechteck": true
      },
      "fehlvorstellung": "umfang-flaeche-verwechselt"
@@ -151180,17 +151204,17 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "A",
+     "text": "C",
+     "richtig": false
+    },
+    {
+     "text": "B",
      "richtig": false,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
-     "text": "C",
+     "text": "A",
      "richtig": true
-    },
-    {
-     "text": "B",
-     "richtig": false
     }
    ],
    "hilfen": {
@@ -151202,8 +151226,8 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 15,
-    "h": 5,
+    "b": 16,
+    "h": 6,
     "figuren": [
      {
       "n": "A",
@@ -151218,7 +151242,7 @@
         1,
         3,
         2,
-        4
+        5
        ]
       ]
      },
@@ -151228,8 +151252,8 @@
        [
         6,
         1,
-        8,
-        3
+        9,
+        4
        ]
       ]
      },
@@ -151237,16 +151261,16 @@
       "n": "C",
       "rechtecke": [
        [
-        11,
-        1,
         12,
-        3
+        1,
+        14,
+        2
        ],
        [
-        10,
-        3,
-        14,
-        4
+        11,
+        2,
+        15,
+        3
        ]
       ]
      }
@@ -151256,19 +151280,19 @@
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "12",
+     "groesse": "14",
      "figur": "A"
     },
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "8",
+     "groesse": "12",
      "figur": "B"
     },
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "14",
+     "groesse": "12",
      "figur": "C"
     },
     {
@@ -151296,13 +151320,13 @@
      "richtig": false
     },
     {
+     "text": "B",
+     "richtig": true
+    },
+    {
      "text": "Beide sind gleich groß.",
      "richtig": false,
      "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
-    },
-    {
-     "text": "B",
-     "richtig": true
     }
    ],
    "hilfen": {
@@ -151314,7 +151338,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 11,
+    "b": 13,
     "h": 5,
     "figuren": [
      {
@@ -151323,7 +151347,7 @@
        [
         1,
         1,
-        5,
+        6,
         3
        ]
       ]
@@ -151332,9 +151356,9 @@
       "n": "B",
       "rechtecke": [
        [
-        7,
+        8,
         1,
-        10,
+        12,
         4
        ]
       ]
@@ -151345,13 +151369,13 @@
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "8",
+     "groesse": "10",
      "figur": "A"
     },
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "9",
+     "groesse": "12",
      "figur": "B"
     },
     {
@@ -151375,7 +151399,7 @@
    "loesung": 24,
    "typischeFehler": [
     {
-     "wert": 21,
+     "wert": 18,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -151388,29 +151412,29 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 8,
-    "h": 8,
+    "b": 10,
+    "h": 6,
     "figuren": [
      {
       "rechtecke": [
        [
-        5,
+        2,
         1,
-        6,
-        4
+        3,
+        3
        ],
        [
         1,
-        4,
-        7,
-        7
+        3,
+        9,
+        5
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "1 + 4 + 1 + 6 + 3 + 3 + 3 + 3 = 24",
+    "1 + 1 + 6 + 8 + 2 + 2 + 2 + 2 = 24",
     {
      "art": "flaeche",
      "was": "umfang",
@@ -151432,7 +151456,7 @@
    "loesung": 24,
    "typischeFehler": [
     {
-     "wert": 19,
+     "wert": 15,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -151445,35 +151469,35 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 7,
-    "h": 7,
+    "b": 5,
+    "h": 8,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        6,
+        4,
         4
        ],
        [
         1,
         4,
         2,
-        6
+        7
        ],
        [
-        5,
+        3,
         4,
-        6,
-        6
+        4,
+        7
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "5 + 3 + 1 + 1 + 5 + 2 + 2 + 5 = 24",
+    "3 + 1 + 1 + 1 + 6 + 3 + 3 + 6 = 24",
     {
      "art": "flaeche",
      "was": "umfang",
@@ -151494,19 +151518,19 @@
    "text": "Bestimme Flächeninhalt und Umfang der Figur.\nFlächeninhalt: {{a}} Kästchen\nUmfang: {{b}} Kästchenseiten",
    "luecken": {
     "a": {
-     "loesung": 10,
+     "loesung": 19,
      "typischeFehler": [
       {
-       "wert": 22,
+       "wert": 28,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
     },
     "b": {
-     "loesung": 22,
+     "loesung": 28,
      "typischeFehler": [
       {
-       "wert": 10,
+       "wert": 19,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
@@ -151520,7 +151544,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 6,
+    "b": 9,
     "h": 6,
     "figuren": [
      {
@@ -151528,19 +151552,19 @@
        [
         1,
         1,
-        5,
+        8,
         2
        ],
        [
         1,
         2,
-        2,
+        3,
         5
        ],
        [
-        4,
+        6,
         2,
-        5,
+        8,
         5
        ]
       ]
@@ -151548,17 +151572,17 @@
     ]
    },
    "nachweis": [
-    "4 · 1 + 1 · 3 + 1 · 3 = 10",
+    "7 · 1 + 2 · 3 + 2 · 3 = 19",
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "10"
+     "groesse": "19"
     },
-    "4 + 2 + 1 + 1 + 4 + 3 + 3 + 4 = 22",
+    "7 + 3 + 2 + 2 + 4 + 3 + 3 + 4 = 28",
     {
      "art": "flaeche",
      "was": "umfang",
-     "groesse": "22"
+     "groesse": "28"
     }
    ]
   },
@@ -151573,371 +151597,10 @@
    ],
    "format": "gitter",
    "eingabe": "zellen",
-   "text": "Färbe eine Figur aus 8 Kästchen mit dem Umfang 12 Kästchenseiten.",
+   "text": "Färbe eine Figur aus 10 Kästchen mit dem Umfang 14 Kästchenseiten.",
    "gitter": {
     "b": 10,
     "h": 7
-   },
-   "bedingung": {
-    "art": "flaeche",
-    "umfang": 12,
-    "n": 8
-   },
-   "loesung": [
-    [
-     1,
-     1
-    ],
-    [
-     2,
-     1
-    ],
-    [
-     1,
-     2
-    ],
-    [
-     2,
-     2
-    ],
-    [
-     1,
-     3
-    ],
-    [
-     2,
-     3
-    ],
-    [
-     1,
-     4
-    ],
-    [
-     2,
-     4
-    ]
-   ],
-   "typischeFehler": [],
-   "hilfen": {
-    "tipp": "Die Figur muss nicht unbedingt ein Rechteck sein.",
-    "loesungsschritt": "Probiere zuerst ein Rechteck und zähle seinen Umfang."
-   },
-   "nachweis": [
-    {
-     "art": "zellen"
-    }
-   ]
-  },
-  {
-   "id": "5.8.1-Z2-M-05",
-   "lernziel": "5.8.1-Z2",
-   "niveau": "M",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "auswahl",
-   "text": "A und B haben den gleichen Umfang. Welche Figur hat den größeren Flächeninhalt?",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "B",
-     "richtig": false
-    },
-    {
-     "text": "Beide sind gleich groß.",
-     "richtig": false,
-     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
-    },
-    {
-     "text": "A",
-     "richtig": true
-    }
-   ],
-   "hilfen": {
-    "tipp": "Zähle bei beiden Figuren die Kästchen.",
-    "loesungsschritt": "Gleicher Umfang heißt nicht gleich viele Kästchen."
-   },
-   "bild": {
-    "art": "flaeche",
-    "raster": "kaestchen",
-    "einheit": "kaestchen",
-    "b": 9,
-    "h": 6,
-    "figuren": [
-     {
-      "n": "A",
-      "rechtecke": [
-       [
-        1,
-        1,
-        4,
-        4
-       ]
-      ]
-     },
-     {
-      "n": "B",
-      "rechtecke": [
-       [
-        6,
-        1,
-        8,
-        5
-       ]
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    {
-     "art": "flaeche",
-     "was": "inhalt",
-     "groesse": "9",
-     "figur": "A"
-    },
-    {
-     "art": "flaeche",
-     "was": "inhalt",
-     "groesse": "8",
-     "figur": "B"
-    },
-    {
-     "art": "figurwahl",
-     "was": "inhalt",
-     "ziel": "groesste"
-    }
-   ]
-  },
-  {
-   "id": "5.8.1-Z2-M-06",
-   "lernziel": "5.8.1-Z2",
-   "niveau": "M",
-   "afb": 3,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "zahl",
-   "text": "Ein Rechteck besteht aus 24 Kästchen.\nEs ist 4 Kästchen breit.\nWie viele Kästchenseiten ist sein Umfang?",
-   "loesung": 20,
-   "typischeFehler": [
-    {
-     "wert": 10,
-     "fehlvorstellung": "umfang-halb"
-    },
-    {
-     "wert": 24,
-     "fehlvorstellung": "umfang-flaeche-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Rechne zuerst aus, wie lang das Rechteck ist.",
-    "loesungsschritt": "Der Umfang ist zweimal die Länge und zweimal die Breite."
-   },
-   "einheit": "Kästchenseiten",
-   "nachweis": [
-    "24 : 4 = 6",
-    "2 · 6 + 2 · 4 = 20"
-   ]
-  },
-  {
-   "id": "5.8.1-Z2-E-01",
-   "lernziel": "5.8.1-Z2",
-   "niveau": "E",
-   "afb": 1,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "zahl",
-   "text": "Wie groß ist der Umfang der Figur in Kästchenseiten?",
-   "loesung": 26,
-   "typischeFehler": [
-    {
-     "wert": 12,
-     "fehlvorstellung": "umfang-flaeche-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Fahre einmal ganz herum, auch in die Lücke hinein."
-   },
-   "einheit": "Kästchenseiten",
-   "bild": {
-    "art": "flaeche",
-    "raster": "kaestchen",
-    "einheit": "kaestchen",
-    "b": 6,
-    "h": 7,
-    "figuren": [
-     {
-      "rechtecke": [
-       [
-        1,
-        1,
-        5,
-        2
-       ],
-       [
-        1,
-        2,
-        2,
-        6
-       ],
-       [
-        4,
-        2,
-        5,
-        6
-       ]
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    "4 + 2 + 1 + 1 + 5 + 4 + 4 + 5 = 26",
-    {
-     "art": "flaeche",
-     "was": "umfang",
-     "groesse": "26"
-    }
-   ]
-  },
-  {
-   "id": "5.8.1-Z2-E-02",
-   "lernziel": "5.8.1-Z2",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "auswahl",
-   "text": "Welche Figur hat den kleinsten Umfang?",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "B",
-     "richtig": false
-    },
-    {
-     "text": "A",
-     "richtig": false,
-     "fehlvorstellung": "umfang-flaeche-verwechselt"
-    },
-    {
-     "text": "C",
-     "richtig": true
-    },
-    {
-     "text": "Alle sind gleich lang.",
-     "richtig": false
-    }
-   ],
-   "hilfen": {
-    "tipp": "Bestimme den Umfang jeder Figur."
-   },
-   "bild": {
-    "art": "flaeche",
-    "raster": "kaestchen",
-    "einheit": "kaestchen",
-    "b": 15,
-    "h": 6,
-    "figuren": [
-     {
-      "n": "A",
-      "rechtecke": [
-       [
-        1,
-        1,
-        4,
-        2
-       ],
-       [
-        1,
-        2,
-        2,
-        4
-       ],
-       [
-        3,
-        2,
-        4,
-        4
-       ]
-      ]
-     },
-     {
-      "n": "B",
-      "rechtecke": [
-       [
-        6,
-        1,
-        10,
-        4
-       ],
-       [
-        6,
-        4,
-        8,
-        5
-       ]
-      ]
-     },
-     {
-      "n": "C",
-      "rechtecke": [
-       [
-        12,
-        1,
-        14,
-        5
-       ]
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    {
-     "art": "flaeche",
-     "was": "umfang",
-     "groesse": "16",
-     "figur": "A"
-    },
-    {
-     "art": "flaeche",
-     "was": "umfang",
-     "groesse": "16",
-     "figur": "B"
-    },
-    {
-     "art": "flaeche",
-     "was": "umfang",
-     "groesse": "12",
-     "figur": "C"
-    },
-    {
-     "art": "figurwahl",
-     "was": "umfang",
-     "ziel": "kleinste"
-    }
-   ]
-  },
-  {
-   "id": "5.8.1-Z2-E-03",
-   "lernziel": "5.8.1-Z2",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "gitter",
-   "eingabe": "zellen",
-   "text": "Färbe eine Figur aus 10 Kästchen mit dem Umfang 14 Kästchenseiten.",
-   "gitter": {
-    "b": 12,
-    "h": 8
    },
    "bedingung": {
     "art": "flaeche",
@@ -151988,6 +151651,395 @@
    ],
    "typischeFehler": [],
    "hilfen": {
+    "tipp": "Die Figur muss nicht unbedingt ein Rechteck sein.",
+    "loesungsschritt": "Probiere zuerst ein Rechteck und zähle seinen Umfang."
+   },
+   "nachweis": [
+    {
+     "art": "zellen"
+    }
+   ]
+  },
+  {
+   "id": "5.8.1-Z2-M-05",
+   "lernziel": "5.8.1-Z2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "A und B haben den gleichen Umfang. Welche Figur hat den größeren Flächeninhalt?",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": false
+    },
+    {
+     "text": "Beide sind gleich groß.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "B",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle bei beiden Figuren die Kästchen.",
+    "loesungsschritt": "Gleicher Umfang heißt nicht gleich viele Kästchen."
+   },
+   "bild": {
+    "art": "flaeche",
+    "raster": "kaestchen",
+    "einheit": "kaestchen",
+    "b": 13,
+    "h": 5,
+    "figuren": [
+     {
+      "n": "A",
+      "rechtecke": [
+       [
+        1,
+        1,
+        6,
+        3
+       ]
+      ]
+     },
+     {
+      "n": "B",
+      "rechtecke": [
+       [
+        8,
+        1,
+        12,
+        4
+       ]
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "flaeche",
+     "was": "inhalt",
+     "groesse": "10",
+     "figur": "A"
+    },
+    {
+     "art": "flaeche",
+     "was": "inhalt",
+     "groesse": "12",
+     "figur": "B"
+    },
+    {
+     "art": "figurwahl",
+     "was": "inhalt",
+     "ziel": "groesste"
+    }
+   ]
+  },
+  {
+   "id": "5.8.1-Z2-M-06",
+   "lernziel": "5.8.1-Z2",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Ein Rechteck besteht aus 18 Kästchen.\nEs ist 2 Kästchen breit.\nWie viele Kästchenseiten ist sein Umfang?",
+   "loesung": 22,
+   "typischeFehler": [
+    {
+     "wert": 11,
+     "fehlvorstellung": "umfang-halb"
+    },
+    {
+     "wert": 18,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne zuerst aus, wie lang das Rechteck ist.",
+    "loesungsschritt": "Der Umfang ist zweimal die Länge und zweimal die Breite."
+   },
+   "einheit": "Kästchenseiten",
+   "nachweis": [
+    "18 : 2 = 9",
+    "2 · 9 + 2 · 2 = 22"
+   ]
+  },
+  {
+   "id": "5.8.1-Z2-E-01",
+   "lernziel": "5.8.1-Z2",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Wie groß ist der Umfang der Figur in Kästchenseiten?",
+   "loesung": 26,
+   "typischeFehler": [
+    {
+     "wert": 12,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Fahre einmal ganz herum, auch in die Lücke hinein."
+   },
+   "einheit": "Kästchenseiten",
+   "bild": {
+    "art": "flaeche",
+    "raster": "kaestchen",
+    "einheit": "kaestchen",
+    "b": 8,
+    "h": 6,
+    "figuren": [
+     {
+      "rechtecke": [
+       [
+        1,
+        1,
+        7,
+        2
+       ],
+       [
+        1,
+        2,
+        2,
+        5
+       ],
+       [
+        6,
+        2,
+        7,
+        5
+       ]
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "6 + 4 + 1 + 1 + 4 + 3 + 3 + 4 = 26",
+    {
+     "art": "flaeche",
+     "was": "umfang",
+     "groesse": "26"
+    }
+   ]
+  },
+  {
+   "id": "5.8.1-Z2-E-02",
+   "lernziel": "5.8.1-Z2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Welche Figur hat den kleinsten Umfang?",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "B",
+     "richtig": false
+    },
+    {
+     "text": "C",
+     "richtig": true
+    },
+    {
+     "text": "A",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "text": "Alle sind gleich lang.",
+     "richtig": false
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bestimme den Umfang jeder Figur."
+   },
+   "bild": {
+    "art": "flaeche",
+    "raster": "kaestchen",
+    "einheit": "kaestchen",
+    "b": 15,
+    "h": 7,
+    "figuren": [
+     {
+      "n": "A",
+      "rechtecke": [
+       [
+        1,
+        1,
+        4,
+        2
+       ],
+       [
+        1,
+        2,
+        2,
+        5
+       ],
+       [
+        3,
+        2,
+        4,
+        5
+       ]
+      ]
+     },
+     {
+      "n": "B",
+      "rechtecke": [
+       [
+        6,
+        1,
+        9,
+        4
+       ],
+       [
+        6,
+        4,
+        7,
+        6
+       ]
+      ]
+     },
+     {
+      "n": "C",
+      "rechtecke": [
+       [
+        11,
+        1,
+        14,
+        5
+       ]
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "flaeche",
+     "was": "umfang",
+     "groesse": "20",
+     "figur": "A"
+    },
+    {
+     "art": "flaeche",
+     "was": "umfang",
+     "groesse": "16",
+     "figur": "B"
+    },
+    {
+     "art": "flaeche",
+     "was": "umfang",
+     "groesse": "14",
+     "figur": "C"
+    },
+    {
+     "art": "figurwahl",
+     "was": "umfang",
+     "ziel": "kleinste"
+    }
+   ]
+  },
+  {
+   "id": "5.8.1-Z2-E-03",
+   "lernziel": "5.8.1-Z2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "zellen",
+   "text": "Färbe eine Figur aus 15 Kästchen mit dem Umfang 16 Kästchenseiten.",
+   "gitter": {
+    "b": 12,
+    "h": 8
+   },
+   "bedingung": {
+    "art": "flaeche",
+    "umfang": 16,
+    "n": 15
+   },
+   "loesung": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
     "tipp": "Probiere verschiedene Figuren und zähle jeweils den Umfang."
    },
    "nachweis": [
@@ -152005,15 +152057,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Rechteck hat den Umfang 30 Kästchenseiten.\nEs ist 9 Kästchen lang.\nAus wie vielen Kästchen besteht es?",
-   "loesung": 54,
+   "text": "Ein Rechteck hat den Umfang 22 Kästchenseiten.\nEs ist 9 Kästchen lang.\nAus wie vielen Kästchen besteht es?",
+   "loesung": 18,
    "typischeFehler": [
     {
-     "wert": 189,
+     "wert": 117,
      "fehlvorstellung": "umfang-halb"
     },
     {
-     "wert": 30,
+     "wert": 22,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -152022,9 +152074,9 @@
    },
    "einheit": "Kästchen",
    "nachweis": [
-    "30 : 2 = 15",
-    "15 − 9 = 6",
-    "9 · 6 = 54"
+    "22 : 2 = 11",
+    "11 − 9 = 2",
+    "9 · 2 = 18"
    ]
   },
   {
@@ -152065,41 +152117,41 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 5,
-    "h": 8,
+    "b": 8,
+    "h": 5,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        4,
+        7,
+        2
+       ],
+       [
+        1,
+        2,
+        5,
         3
        ],
        [
         1,
         3,
         3,
-        5
-       ],
-       [
-        1,
-        5,
-        2,
-        7
+        4
        ]
       ]
      }
     ]
    },
    "nachweis": [
-    "3 · 2 + 2 · 2 + 1 · 2 = 12",
+    "6 · 1 + 4 · 1 + 2 · 1 = 12",
     {
      "art": "flaeche",
      "was": "inhalt",
      "groesse": "12"
     },
-    "3 + 1 + 1 + 1 + 6 + 2 + 2 + 2 = 18",
+    "6 + 2 + 2 + 2 + 3 + 1 + 1 + 1 = 18",
     {
      "art": "flaeche",
      "was": "umfang",
@@ -152117,21 +152169,21 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ali sagt: A und B haben den gleichen Umfang, also sind sie gleich groß. Welche Figur hat den größeren Flächeninhalt?",
+   "text": "Mara sagt: A und B haben den gleichen Umfang, also sind sie gleich groß. Welche Figur hat den größeren Flächeninhalt?",
    "mehrfach": false,
    "optionen": [
+    {
+     "text": "A",
+     "richtig": false
+    },
+    {
+     "text": "B",
+     "richtig": true
+    },
     {
      "text": "Beide sind gleich groß.",
      "richtig": false,
      "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
-    },
-    {
-     "text": "B",
-     "richtig": false
-    },
-    {
-     "text": "A",
-     "richtig": true
     }
    ],
    "hilfen": {
@@ -152141,7 +152193,7 @@
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 15,
+    "b": 11,
     "h": 5,
     "figuren": [
      {
@@ -152150,8 +152202,8 @@
        [
         1,
         1,
-        6,
-        4
+        5,
+        3
        ]
       ]
      },
@@ -152159,10 +152211,10 @@
       "n": "B",
       "rechtecke": [
        [
-        8,
+        7,
         1,
-        14,
-        3
+        10,
+        4
        ]
       ]
      }
@@ -152172,13 +152224,13 @@
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "15",
+     "groesse": "8",
      "figur": "A"
     },
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "12",
+     "groesse": "9",
      "figur": "B"
     },
     {
@@ -155019,15 +155071,11 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Das Brett ist mit Postkarten ausgelegt.\nEine Postkarte ist ungefähr 150 cm² groß.\nWie groß ist das Brett ungefähr?",
-   "loesung": 600,
+   "text": "Der Boden des Kinderzimmers ist mit Zeitungen ausgelegt.\nEine aufgeklappte Zeitung ist ungefähr 1 m² groß.\nWie groß ist der Boden des Kinderzimmers ungefähr?",
+   "loesung": 15,
    "typischeFehler": [
     {
-     "wert": 4,
-     "fehlvorstellung": "schaetzen-nicht-hochgerechnet"
-    },
-    {
-     "wert": 154,
+     "wert": 16,
      "fehlvorstellung": "schaetzen-addiert"
     }
    ],
@@ -155036,34 +155084,34 @@
     "beispiel": "Passen 5 Postkarten auf das Brett, sind es 5 · 150 cm² = 750 cm².",
     "loesungsschritt": "Rechne: Anzahl mal die Größe eines Dings."
    },
-   "einheit": "cm²",
+   "einheit": "m²",
    "bild": {
     "art": "flaeche",
     "raster": "kaestchen",
     "einheit": "kaestchen",
-    "b": 4,
-    "h": 4,
+    "b": 5,
+    "h": 7,
     "figuren": [
      {
       "rechtecke": [
        [
         1,
         1,
-        3,
-        3
+        4,
+        6
        ]
       ]
      }
     ],
-    "legende": "1 Postkarte"
+    "legende": "1 Zeitung"
    },
    "nachweis": [
     {
      "art": "flaeche",
      "was": "inhalt",
-     "groesse": "4"
+     "groesse": "15"
     },
-    "4 · 150 cm² = 600 cm²"
+    "15 · 1 m² = 15 m²"
    ]
   },
   {
@@ -155075,20 +155123,20 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mara sagt: Ein Klassenzimmer ist ungefähr 60 m² groß.\nStimmt das?",
+   "text": "Finn sagt: Eine Briefmarke ist ungefähr 6 m² groß.\nStimmt das?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
-     "richtig": true
-    },
-    {
-     "text": "Falsch.\nEs sind ungefähr 60 dm².",
+     "text": "Falsch.\nEs sind ungefähr 6 dm².",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
     {
-     "text": "Falsch.\nEs sind ungefähr 60 cm².",
+     "text": "Falsch.\nEs sind ungefähr 6 cm².",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt.",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     }
@@ -155101,20 +155149,20 @@
    "nachweis": [
     {
      "art": "urteil",
-     "stimmt": true,
-     "ding": "Klassenzimmer",
-     "groesse": "60 m²"
+     "stimmt": false,
+     "ding": "Briefmarke",
+     "groesse": "6 m²"
     },
     {
-     "groesse": "60 m²",
+     "groesse": "6 cm²",
      "grund": "passende Größe"
     },
     {
-     "groesse": "60 cm²",
+     "groesse": "6 m²",
      "grund": "unpassende Größe"
     },
     {
-     "groesse": "60 dm²",
+     "groesse": "6 dm²",
      "grund": "unpassende Größe"
     }
    ]
@@ -155128,11 +155176,11 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Klassenzimmer ist ungefähr 80 m² groß.\nEin Sportplatz ist ungefähr 4000 m² groß.\nWie viele Klassenzimmer passen ungefähr auf den Sportplatz?",
+   "text": "Ein Klassenzimmer ist ungefähr 60 m² groß.\nEin Sportplatz ist ungefähr 3000 m² groß.\nWie viele Klassenzimmer passen ungefähr auf den Sportplatz?",
    "loesung": 50,
    "typischeFehler": [
     {
-     "wert": 320000,
+     "wert": 180000,
      "fehlvorstellung": "div-falsche-rechenart"
     },
     {
@@ -155146,7 +155194,7 @@
     "loesungsschritt": "Rechne die Fläche des Sportplatzes geteilt durch die Fläche eines Klassenzimmers."
    },
    "nachweis": [
-    "4000 m² : 80 m² = 50"
+    "3000 m² : 60 m² = 50"
    ]
   },
   {
@@ -155158,19 +155206,9 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Garten ist ungefähr 4 ▢ groß.\nWelche Einheit passt?",
+   "text": "Ein Fußballfeld ist ungefähr 70 ▢ groß.\nWelche Einheit passt?",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "km²",
-     "richtig": false,
-     "fehlvorstellung": "groesse-ohne-vorstellung"
-    },
-    {
-     "text": "ha",
-     "richtig": false,
-     "fehlvorstellung": "groesse-ohne-vorstellung"
-    },
     {
      "text": "m²",
      "richtig": false,
@@ -155179,6 +155217,16 @@
     {
      "text": "a",
      "richtig": true
+    },
+    {
+     "text": "ha",
+     "richtig": false,
+     "fehlvorstellung": "groesse-ohne-vorstellung"
+    },
+    {
+     "text": "km²",
+     "richtig": false,
+     "fehlvorstellung": "groesse-ohne-vorstellung"
     }
    ],
    "hilfen": {
@@ -155188,8 +155236,8 @@
    "nachweis": [
     {
      "art": "stuetzgroesse",
-     "ding": "Garten",
-     "zahl": 4
+     "ding": "Fußballfeld",
+     "zahl": 70
     }
    ]
   },
@@ -155236,17 +155284,17 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Ein Tisch ist so groß wie 11 Heftseiten. Eine Heftseite ist ungefähr 6 dm² groß. Gib einen Schätzwert für die Fläche des Tisches an. Wähle dazu eine passende Einheit.",
+   "text": "Ein Tisch ist so groß wie 8 Heftseiten. Eine Heftseite ist ungefähr 6 dm² groß. Gib einen Schätzwert für die Fläche des Tisches an. Wähle dazu eine passende Einheit.",
    "groesse": "flaeche",
-   "loesung": 660000,
+   "loesung": 480000,
    "einheit": "dm²",
    "typischeFehler": [
     {
-     "wert": 110000,
+     "wert": 80000,
      "fehlvorstellung": "schaetzen-nicht-hochgerechnet"
     },
     {
-     "wert": 170000,
+     "wert": 140000,
      "fehlvorstellung": "schaetzen-addiert"
     }
    ],
@@ -155260,7 +155308,7 @@
     "m²"
    ],
    "nachweis": [
-    "11 · 6 dm² = 66 dm²"
+    "8 · 6 dm² = 48 dm²"
    ]
   },
   {
@@ -155272,22 +155320,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Jonas sagt: Ein Schulhof ist ungefähr 20 m² groß. Stimmt das?",
+   "text": "Lina sagt: Ein Garten ist ungefähr 4 ha groß. Stimmt das?",
    "mehrfach": false,
    "optionen": [
+    {
+     "text": "Falsch. Es sind ungefähr 4 a.",
+     "richtig": true
+    },
+    {
+     "text": "Falsch. Es sind ungefähr 4 km².",
+     "richtig": false,
+     "fehlvorstellung": "groesse-ohne-vorstellung"
+    },
     {
      "text": "Stimmt.",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
-    },
-    {
-     "text": "Falsch. Es sind ungefähr 20 km².",
-     "richtig": false,
-     "fehlvorstellung": "groesse-ohne-vorstellung"
-    },
-    {
-     "text": "Falsch. Es sind ungefähr 20 a.",
-     "richtig": true
     }
    ],
    "hilfen": {
@@ -155298,19 +155346,19 @@
     {
      "art": "urteil",
      "stimmt": false,
-     "ding": "Schulhof",
-     "groesse": "20 m²"
+     "ding": "Garten",
+     "groesse": "4 ha"
     },
     {
-     "groesse": "20 a",
+     "groesse": "4 a",
      "grund": "passende Größe"
     },
     {
-     "groesse": "20 m²",
+     "groesse": "4 ha",
      "grund": "unpassende Größe"
     },
     {
-     "groesse": "20 km²",
+     "groesse": "4 km²",
      "grund": "unpassende Größe"
     }
    ]
@@ -155327,20 +155375,20 @@
    "text": "Welche Fläche passt zu welchem Ding?\nOrdne zu.",
    "paare": [
     {
-     "links": "Fußballfeld",
-     "rechts": "70 a"
-    },
-    {
-     "links": "Stadt",
-     "rechts": "90 km²"
+     "links": "Bodensee",
+     "rechts": "536 km²"
     },
     {
      "links": "Bauernhof",
      "rechts": "40 ha"
     },
     {
-     "links": "Tischplatte",
-     "rechts": "80 dm²"
+     "links": "Fußballfeld",
+     "rechts": "70 a"
+    },
+    {
+     "links": "Fingernagel",
+     "rechts": "80 mm²"
     }
    ],
    "hilfen": {
@@ -155362,15 +155410,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Schulhof ist ungefähr 28 a groß. Ein Klassenzimmer ist ungefähr 70 m² groß. Wie viele Klassenzimmer passen ungefähr auf den Schulhof?",
-   "loesung": 40,
+   "text": "Ein Schulhof ist ungefähr 21 a groß. Ein Klassenzimmer ist ungefähr 70 m² groß. Wie viele Klassenzimmer passen ungefähr auf den Schulhof?",
+   "loesung": 30,
    "typischeFehler": [
     {
-     "wert": 1960,
+     "wert": 1470,
      "fehlvorstellung": "div-falsche-rechenart"
     },
     {
-     "wert": 4000,
+     "wert": 3000,
      "fehlvorstellung": "umrechnungszahl-flaeche"
     }
    ],
@@ -155379,8 +155427,8 @@
     "loesungsschritt": "Teile dann durch die Fläche eines Klassenzimmers."
    },
    "nachweis": [
-    "28 a = 2800 m²",
-    "2800 m² : 70 m² = 40"
+    "21 a = 2100 m²",
+    "2100 m² : 70 m² = 30"
    ]
   },
   {
@@ -155392,16 +155440,16 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Garten ist ungefähr 4 ▢ groß.\nWelche Einheit passt?",
+   "text": "Ein Klassenzimmer ist ungefähr 60 ▢ groß.\nWelche Einheit passt?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "m²",
+     "text": "a",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
     {
-     "text": "ha",
+     "text": "cm²",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
@@ -155411,12 +155459,12 @@
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
     {
-     "text": "km²",
+     "text": "ha",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
     {
-     "text": "a",
+     "text": "m²",
      "richtig": true
     }
    ],
@@ -155426,8 +155474,8 @@
    "nachweis": [
     {
      "art": "stuetzgroesse",
-     "ding": "Garten",
-     "zahl": 4
+     "ding": "Klassenzimmer",
+     "zahl": 60
     }
    ]
   },
@@ -155468,17 +155516,17 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Ein Wald ist ungefähr so groß wie 200 Fußballfelder. Ein Fußballfeld ist ungefähr 70 a groß. Wie groß ist der Wald ungefähr? Wähle eine passende Einheit.",
+   "text": "Ein Wald ist ungefähr so groß wie 400 Fußballfelder. Ein Fußballfeld ist ungefähr 70 a groß. Wie groß ist der Wald ungefähr? Wähle eine passende Einheit.",
    "groesse": "flaeche",
-   "loesung": 1400000000000,
+   "loesung": 2800000000000,
    "einheit": "ha",
    "typischeFehler": [
     {
-     "wert": 20000000000,
+     "wert": 40000000000,
      "fehlvorstellung": "schaetzen-nicht-hochgerechnet"
     },
     {
-     "wert": 14000000000,
+     "wert": 28000000000,
      "fehlvorstellung": "umrechnungszahl-flaeche"
     }
    ],
@@ -155491,8 +155539,8 @@
     "km²"
    ],
    "nachweis": [
-    "200 · 70 a = 14 000 a",
-    "14 000 a = 140 ha"
+    "400 · 70 a = 28 000 a",
+    "28 000 a = 280 ha"
    ]
   },
   {
@@ -155504,22 +155552,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Finn sagt: Der Wald ist ungefähr 30 m² groß. Stimmt das?",
+   "text": "Emre sagt: Der Bodensee ist ungefähr 536 km² groß. Stimmt das?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Falsch. Es sind ungefähr 536 dm².",
      "richtig": false,
      "fehlvorstellung": "groesse-ohne-vorstellung"
     },
     {
-     "text": "Falsch. Es sind ungefähr 30 km².",
+     "text": "Falsch. Es sind ungefähr 536 a.",
+     "richtig": false,
+     "fehlvorstellung": "groesse-ohne-vorstellung"
+    },
+    {
+     "text": "Stimmt. Die Einheit km² passt zu dieser Größe.",
      "richtig": true
-    },
-    {
-     "text": "Falsch. Es sind ungefähr 30 dm².",
-     "richtig": false,
-     "fehlvorstellung": "groesse-ohne-vorstellung"
     }
    ],
    "hilfen": {
@@ -155528,20 +155576,20 @@
    "nachweis": [
     {
      "art": "urteil",
-     "stimmt": false,
-     "ding": "Wald",
-     "groesse": "30 m²"
+     "stimmt": true,
+     "ding": "Bodensee",
+     "groesse": "536 km²"
     },
     {
-     "groesse": "30 km²",
+     "groesse": "536 km²",
      "grund": "passende Größe"
     },
     {
-     "groesse": "30 m²",
+     "groesse": "536 dm²",
      "grund": "unpassende Größe"
     },
     {
-     "groesse": "30 dm²",
+     "groesse": "536 a",
      "grund": "unpassende Größe"
     }
    ]
@@ -155558,8 +155606,16 @@
    "text": "Welche Fläche passt zu welchem Ding?\nOrdne zu.",
    "paare": [
     {
-     "links": "Fingernagel",
-     "rechts": "80 mm²"
+     "links": "Tafel",
+     "rechts": "5 m²"
+    },
+    {
+     "links": "Schulhof",
+     "rechts": "20 a"
+    },
+    {
+     "links": "Postkarte",
+     "rechts": "150 cm²"
     },
     {
      "links": "Stadt",
@@ -155568,14 +155624,6 @@
     {
      "links": "Tischplatte",
      "rechts": "80 dm²"
-    },
-    {
-     "links": "Postkarte",
-     "rechts": "150 cm²"
-    },
-    {
-     "links": "Bauernhof",
-     "rechts": "40 ha"
     }
    ],
    "hilfen": {
@@ -162106,7 +162154,7 @@
      "fehlvorstellung": "umfang-halb"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 36 m + 6 m + 14 m + 11 m + 12 m + 11 m + 10 m + 6 m = 106 m.",
      "richtig": true
     }
    ],
@@ -163714,7 +163762,7 @@
      "fehlvorstellung": "bruch-nenner-groesse"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 1⁄3 = 2⁄6.",
      "richtig": true
     }
    ],
@@ -165376,7 +165424,7 @@
      "richtig": false
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n1⁄5 > 1⁄8.",
      "richtig": true
     },
     {
@@ -166766,17 +166814,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Finn sagt: „1⁄4 h sind 14 min.“ Stimmt das?",
+   "text": "Finn sagt: „1⁄4 h sind 14 min.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Es gilt 1⁄4 h = 15 min.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt.",
+     "text": "Stimmt. Bei 1⁄4 h steht die 1 für die Zehner.",
      "richtig": false,
      "fehlvorstellung": "bruch-als-komma"
+    },
+    {
+     "text": "Stimmt. Eine Stunde hat 100 min.",
+     "richtig": false,
+     "fehlvorstellung": "umrechnungszahl"
+    },
+    {
+     "text": "Stimmt nicht. Finn hat den Bruch wie eine Dezimalzahl gelesen.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -166801,21 +166854,21 @@
    "format": "ordnen",
    "text": "Ordne die Größen.\nBeginne mit der kleinsten.",
    "karten": [
-    "150 m",
-    "9⁄10 km",
-    "7⁄10 km",
-    "950 m",
-    "1⁄5 km"
+    "3⁄4 kg",
+    "1⁄4 kg",
+    "300 g",
+    "700 g",
+    "2⁄5 kg"
    ],
    "loesung": [
-    "150 m",
-    "1⁄5 km",
-    "7⁄10 km",
-    "9⁄10 km",
-    "950 m"
+    "1⁄4 kg",
+    "300 g",
+    "2⁄5 kg",
+    "700 g",
+    "3⁄4 kg"
    ],
    "hilfen": {
-    "tipp": "Wandle alle Bruchteile in Meter um. Dann kannst du die Zahlen vergleichen."
+    "tipp": "Wandle alle Bruchteile in Gramm um. Dann kannst du die Zahlen vergleichen."
    },
    "nachweis": [
     {
@@ -166834,16 +166887,20 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Burgmauer ist 180 m lang. 2⁄3 davon sind fertig gebaut. Vom fertigen Stück ist 1⁄2 schon verputzt. Wie viele Meter sind verputzt?",
-   "loesung": 60,
+   "text": "Die Burgmauer ist 300 m lang. 3⁄5 davon sind fertig gebaut. Vom fertigen Stück sind 2⁄3 schon verputzt. Wie viele Meter sind verputzt?",
+   "loesung": 120,
    "typischeFehler": [
     {
-     "wert": 120,
+     "wert": 180,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 90,
+     "wert": 200,
      "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 60,
+     "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
    "hilfen": {
@@ -166851,8 +166908,8 @@
    },
    "einheit": "m",
    "nachweis": [
-    "2⁄3 von 180 m = 120 m",
-    "1⁄2 von 120 m = 60 m"
+    "3⁄5 von 300 m = 180 m",
+    "2⁄3 von 180 m = 120 m"
    ]
   },
   {
@@ -166865,64 +166922,24 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Auf der Burg leben 12 Ritter.\n1⁄2 der Ritter reitet zum Turnier.\nWie viele Ritter sind das?",
-   "loesung": 6,
+   "text": "In der Klasse sind 24 Kinder.\n1⁄3 der Kinder kommt mit dem Bus.\nWie viele Kinder sind das?",
+   "loesung": 8,
    "typischeFehler": [
     {
-     "wert": 10,
-     "fehlvorstellung": "div-falsche-rechenart"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-    "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
-    "loesungsschritt": "Teile die Anzahl durch den Nenner."
-   },
-   "einheit": "Ritter",
-   "bild": {
-    "art": "bruch",
-    "figuren": [
-     {
-      "form": "streifen",
-      "teile": 2,
-      "gefaerbt": [
-       0
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    "1⁄2 von 12 = 6"
-   ]
-  },
-  {
-   "id": "5.9.2-T2-F-02",
-   "lernziel": "5.9.2-T2",
-   "niveau": "F",
-   "afb": 1,
-   "kompetenz": [
-    "modellieren",
-    "kommunizieren"
-   ],
-   "format": "zahl",
-   "text": "Ein Buch kostet 6 €.\nTom hat schon 1⁄3 davon gespart.\nWie viel Euro sind das?",
-   "loesung": 2,
-   "typischeFehler": [
-    {
-     "wert": 3,
+     "wert": 21,
      "fehlvorstellung": "div-falsche-rechenart"
     },
     {
-     "wert": 4,
+     "wert": 16,
      "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
    "hilfen": {
     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-    "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+    "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
     "loesungsschritt": "Teile die Anzahl durch den Nenner."
    },
-   "einheit": "€",
+   "einheit": "Kinder",
    "bild": {
     "art": "bruch",
     "figuren": [
@@ -166936,7 +166953,42 @@
     ]
    },
    "nachweis": [
-    "1⁄3 von 6 € = 2 €"
+    "1⁄3 von 24 = 8"
+   ]
+  },
+  {
+   "id": "5.9.2-T2-F-02",
+   "lernziel": "5.9.2-T2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Ein Spiel kostet 4 €.\nAli hat schon 1⁄2 davon gespart.\nWie viel Euro sind das?",
+   "loesung": 2,
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
+    "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
+    "loesungsschritt": "Teile die Anzahl durch den Nenner."
+   },
+   "einheit": "€",
+   "bild": {
+    "art": "bruch",
+    "figuren": [
+     {
+      "form": "streifen",
+      "teile": 2,
+      "gefaerbt": [
+       0
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "1⁄2 von 4 € = 2 €"
    ]
   },
   {
@@ -166949,22 +167001,22 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Korb liegen 12 Birnen.\n1⁄3 davon ist gelb.\nRechnung: 12 : 3 = {{a}}\nEs sind {{b}} gelbe Birnen.",
+   "text": "Im Korb liegen 12 Äpfel.\n1⁄4 davon ist rot.\nRechnung: 12 : 4 = {{a}}\nEs sind {{b}} rote Äpfel.",
    "luecken": {
     "a": {
-     "loesung": 4,
+     "loesung": 3,
      "typischeFehler": [
       {
-       "wert": 9,
+       "wert": 8,
        "fehlvorstellung": "div-falsche-rechenart"
       }
      ]
     },
     "b": {
-     "loesung": 4,
+     "loesung": 3,
      "typischeFehler": [
       {
-       "wert": 8,
+       "wert": 9,
        "fehlvorstellung": "sach-frage-verfehlt"
       }
      ]
@@ -166972,7 +167024,7 @@
    },
    "hilfen": {
     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-    "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+    "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
     "loesungsschritt": "Teile die Anzahl durch den Nenner."
    },
    "bild": {
@@ -166986,7 +167038,7 @@
     ]
    },
    "nachweis": [
-    "1⁄3 von 12 = 4"
+    "1⁄4 von 12 = 3"
    ]
   },
   {
@@ -166999,77 +167051,29 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "15 Kinder spielen im Hof.\n1⁄3 von ihnen spielt Fangen.\nWelche Rechnung passt?",
+   "text": "12 Kinder spielen im Hof.\n1⁄2 von ihnen spielt Fangen.\nWelche Rechnung passt?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "15 − 3",
-     "richtig": false,
-     "fehlvorstellung": "div-falsche-rechenart"
+     "text": "12 : 2",
+     "richtig": true
     },
     {
-     "text": "15 · 3",
+     "text": "12 · 2",
      "richtig": false,
      "fehlvorstellung": "bruch-ganzes-teil"
     },
     {
-     "text": "15 : 3",
-     "richtig": true
+     "text": "12 − 2",
+     "richtig": false,
+     "fehlvorstellung": "div-falsche-rechenart"
     }
    ],
    "hilfen": {
     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-    "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+    "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
     "loesungsschritt": "Teile die Anzahl durch den Nenner."
    },
-   "bild": {
-    "art": "bruch",
-    "figuren": [
-     {
-      "form": "streifen",
-      "teile": 3,
-      "gefaerbt": [
-       0
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    "1⁄3 von 15 = 5",
-    {
-     "art": "wert",
-     "wert": "5"
-    }
-   ]
-  },
-  {
-   "id": "5.9.2-T2-F-05",
-   "lernziel": "5.9.2-T2",
-   "niveau": "F",
-   "afb": 2,
-   "kompetenz": [
-    "modellieren",
-    "kommunizieren"
-   ],
-   "format": "zahl",
-   "text": "1⁄2 des Streifens ist gefärbt.\nDieses Teil ist 3 m lang.\nWie lang ist der ganze Streifen?",
-   "loesung": 6,
-   "typischeFehler": [
-    {
-     "wert": 3,
-     "fehlvorstellung": "bruch-ganzes-teil"
-    },
-    {
-     "wert": 5,
-     "fehlvorstellung": "sach-falsche-rechnung"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Der ganze Streifen besteht aus lauter gleich langen Teilen. Zähle sie im Bild.",
-    "beispiel": "Ein Teil ist 3 cm lang. 2 Teile sind 3 cm · 2 = 6 cm lang.",
-    "loesungsschritt": "Nimm die Länge eines Teils mal den Nenner."
-   },
-   "einheit": "m",
    "bild": {
     "art": "bruch",
     "figuren": [
@@ -167083,7 +167087,55 @@
     ]
    },
    "nachweis": [
-    "3 m · 2 = 6 m"
+    "1⁄2 von 12 = 6",
+    {
+     "art": "wert",
+     "wert": "6"
+    }
+   ]
+  },
+  {
+   "id": "5.9.2-T2-F-05",
+   "lernziel": "5.9.2-T2",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "1⁄2 des Streifens ist gefärbt.\nDieses Teil ist 4 cm lang.\nWie lang ist der ganze Streifen?",
+   "loesung": 8,
+   "typischeFehler": [
+    {
+     "wert": 4,
+     "fehlvorstellung": "bruch-ganzes-teil"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "sach-falsche-rechnung"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der ganze Streifen besteht aus lauter gleich langen Teilen. Zähle sie im Bild.",
+    "beispiel": "Ein Teil ist 3 cm lang. 2 Teile sind 3 cm · 2 = 6 cm lang.",
+    "loesungsschritt": "Nimm die Länge eines Teils mal den Nenner."
+   },
+   "einheit": "cm",
+   "bild": {
+    "art": "bruch",
+    "figuren": [
+     {
+      "form": "streifen",
+      "teile": 2,
+      "gefaerbt": [
+       0
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "4 cm · 2 = 8 cm"
    ]
   },
   {
@@ -167106,7 +167158,7 @@
    ],
    "hilfen": {
     "tipp": "Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.",
-    "beispiel": "1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.",
+    "beispiel": "1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.",
     "loesungsschritt": "Teile die Anzahl durch den Nenner."
    },
    "einheit": "min",
@@ -167136,11 +167188,11 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "In der Klasse sind 30 Kinder.\n5⁄6 der Kinder haben ein Haustier.\nWie viele Kinder sind das?",
-   "loesung": 25,
+   "text": "In der Klasse sind 21 Kinder.\n2⁄3 der Kinder spielen ein Instrument.\nWie viele Kinder sind das?",
+   "loesung": 14,
    "typischeFehler": [
     {
-     "wert": 5,
+     "wert": 7,
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     }
    ],
@@ -167155,19 +167207,16 @@
     "figuren": [
      {
       "form": "streifen",
-      "teile": 6,
+      "teile": 3,
       "gefaerbt": [
        0,
-       1,
-       2,
-       3,
-       4
+       1
       ]
      }
     ]
    },
    "nachweis": [
-    "5⁄6 von 30 = 25"
+    "2⁄3 von 21 = 14"
    ]
   },
   {
@@ -167180,29 +167229,33 @@
     "kommunizieren"
    ],
    "format": "sachaufgabe",
-   "text": "Im Stall der Burg stehen 36 Tiere.\n5⁄6 davon sind Pferde.",
+   "text": "Auf dem Hof leben 25 Tiere.\n2⁄5 davon sind Hühner.",
    "teile": [
     {
      "format": "zahl",
-     "text": "Wie viele Tiere sind 1⁄6 davon?",
-     "loesung": 6,
+     "text": "Wie viele Tiere sind 1⁄5 davon?",
+     "loesung": 5,
      "einheit": "Tiere",
      "typischeFehler": [
       {
-       "wert": 30,
+       "wert": 20,
        "fehlvorstellung": "div-falsche-rechenart"
       }
      ]
     },
     {
      "format": "zahl",
-     "text": "Wie viele Pferde sind es?",
-     "loesung": 30,
-     "einheit": "Pferde",
+     "text": "Wie viele Hühner sind es?",
+     "loesung": 10,
+     "einheit": "Hühner",
      "typischeFehler": [
       {
-       "wert": 6,
+       "wert": 5,
        "fehlvorstellung": "bruchteil-zaehler-vergessen"
+      },
+      {
+       "wert": 15,
+       "fehlvorstellung": "sach-frage-verfehlt"
       }
      ]
     }
@@ -167217,20 +167270,17 @@
     "figuren": [
      {
       "form": "streifen",
-      "teile": 6,
+      "teile": 5,
       "gefaerbt": [
        0,
-       1,
-       2,
-       3,
-       4
+       1
       ]
      }
     ]
    },
    "nachweis": [
-    "1⁄6 von 36 = 6",
-    "5⁄6 von 36 = 30"
+    "1⁄5 von 25 = 5",
+    "2⁄5 von 25 = 10"
    ]
   },
   {
@@ -167243,11 +167293,11 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Buch hat 36 Seiten.\nLina hat schon 2⁄3 davon gelesen.\nWie viele Seiten fehlen noch?",
-   "loesung": 12,
+   "text": "Ein Buch hat 100 Seiten.\nFinn hat schon 4⁄5 davon gelesen.\nWie viele Seiten fehlen noch?",
+   "loesung": 20,
    "typischeFehler": [
     {
-     "wert": 24,
+     "wert": 80,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -167262,17 +167312,19 @@
     "figuren": [
      {
       "form": "streifen",
-      "teile": 3,
+      "teile": 5,
       "gefaerbt": [
        0,
-       1
+       1,
+       2,
+       3
       ]
      }
     ]
    },
    "nachweis": [
-    "2⁄3 von 36 = 24",
-    "36 − 24 = 12"
+    "4⁄5 von 100 = 80",
+    "100 − 80 = 20"
    ]
   },
   {
@@ -167284,22 +167336,22 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "5⁄8 von 32 Kindern fahren mit dem Rad.\nWelche Rechnung passt?",
+   "text": "3⁄8 von 24 Kindern fahren mit dem Rad.\nWelche Rechnung passt?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "32 : 8",
+     "text": "24 : 8",
      "richtig": false,
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     },
     {
-     "text": "32 : 8 · 5",
-     "richtig": true
-    },
-    {
-     "text": "32 − 8 · 5",
+     "text": "24 − 8 · 3",
      "richtig": false,
      "fehlvorstellung": "div-falsche-rechenart"
+    },
+    {
+     "text": "24 : 8 · 3",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -167308,10 +167360,10 @@
     "loesungsschritt": "Rechne zuerst einen Teil aus. Wie viele Teile sind gemeint?"
    },
    "nachweis": [
-    "5⁄8 von 32 = 20",
+    "3⁄8 von 24 = 9",
     {
      "art": "wert",
-     "wert": "20"
+     "wert": "9"
     }
    ]
   },
@@ -167325,15 +167377,15 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "1⁄8 der Mauer ist 50 m lang.\nWie lang ist die ganze Mauer?",
+   "text": "1⁄10 des Weges ist 40 m lang.\nWie lang ist der ganze Weg?",
    "loesung": 400,
    "typischeFehler": [
     {
-     "wert": 50,
+     "wert": 40,
      "fehlvorstellung": "bruch-ganzes-teil"
     },
     {
-     "wert": 58,
+     "wert": 50,
      "fehlvorstellung": "sach-falsche-rechnung"
     }
    ],
@@ -167348,7 +167400,7 @@
     "figuren": [
      {
       "form": "streifen",
-      "teile": 8,
+      "teile": 10,
       "gefaerbt": [
        0
       ]
@@ -167356,7 +167408,7 @@
     ]
    },
    "nachweis": [
-    "50 m · 8 = 400 m"
+    "40 m · 10 = 400 m"
    ]
   },
   {
@@ -167368,19 +167420,19 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Mia und Jonas haben je 40 €.\nMia gibt 3⁄4 davon aus.\nJonas gibt 3⁄5 davon aus.\nWie viel Euro gibt Mia mehr aus als Jonas?",
-   "loesung": 6,
+   "text": "Mia und Ali haben je 40 €.\nMia gibt 3⁄4 davon aus.\nAli gibt 1⁄2 davon aus.\nWie viel Euro gibt Mia mehr aus als Ali?",
+   "loesung": 10,
    "typischeFehler": [
     {
      "wert": 30,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 24,
+     "wert": 20,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 54,
+     "wert": 50,
      "fehlvorstellung": "sub-addiert"
     }
    ],
@@ -167392,8 +167444,8 @@
    "einheit": "€",
    "nachweis": [
     "3⁄4 von 40 € = 30 €",
-    "3⁄5 von 40 € = 24 €",
-    "30 € − 24 € = 6 €"
+    "1⁄2 von 40 € = 20 €",
+    "30 € − 20 € = 10 €"
    ]
   },
   {
@@ -167405,15 +167457,19 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "5⁄8 eines Weges sind 1500 m lang. Wie lang ist der ganze Weg?",
-   "loesung": 2400,
+   "text": "4⁄5 einer Mauer sind 1200 m lang. Wie lang ist die ganze Mauer?",
+   "loesung": 1500,
    "typischeFehler": [
     {
      "wert": 300,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 12000,
+     "wert": 960,
+     "fehlvorstellung": "bruch-ganzes-teil"
+    },
+    {
+     "wert": 6000,
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     }
    ],
@@ -167423,8 +167479,8 @@
    },
    "einheit": "m",
    "nachweis": [
-    "1500 m : 5 = 300 m",
-    "300 m · 8 = 2400 m"
+    "1200 m : 4 = 300 m",
+    "300 m · 5 = 1500 m"
    ]
   },
   {
@@ -167436,27 +167492,31 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ein Sack Mehl wiegt 2 kg. 9⁄10 davon werden verbacken. Wie viel Gramm bleiben übrig?",
-   "loesung": 200,
+   "text": "Ein Sack Mehl wiegt 4 kg. 5⁄8 davon werden verbacken. Wie viel Gramm bleiben übrig?",
+   "loesung": 1500,
    "typischeFehler": [
     {
-     "wert": 1800,
+     "wert": 2500,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 20,
+     "wert": 3500,
+     "fehlvorstellung": "bruchteil-zaehler-vergessen"
+    },
+    {
+     "wert": 150,
      "fehlvorstellung": "umrechnungszahl"
     }
    ],
    "hilfen": {
     "tipp": "Wandle zuerst in Gramm um: 1 kg = 1000 g. Berechne dann den Bruchteil.",
-    "loesungsschritt": "2 kg sind 2000 g. Rechne 9⁄10 davon aus und ziehe das Ergebnis von 2000 g ab."
+    "loesungsschritt": "4 kg sind 4000 g. Rechne 5⁄8 davon aus und ziehe das Ergebnis von 4000 g ab."
    },
    "einheit": "g",
    "nachweis": [
-    "2 kg = 2000 g",
-    "9⁄10 von 2000 g = 1800 g",
-    "2000 g − 1800 g = 200 g"
+    "4 kg = 4000 g",
+    "5⁄8 von 4000 g = 2500 g",
+    "4000 g − 2500 g = 1500 g"
    ]
   },
   {
@@ -167468,19 +167528,19 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ali hat schon 2⁄5 des Preises gespart, das sind 10 €. Wie viel kostet das Fahrrad?",
-   "loesung": 25,
+   "text": "Mia hat schon 7⁄10 des Preises gespart, das sind 105 €. Wie viel kostet der Roller?",
+   "loesung": 150,
    "typischeFehler": [
     {
-     "wert": 5,
+     "wert": 15,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 15,
+     "wert": 45,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 50,
+     "wert": 1050,
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     }
    ],
@@ -167490,8 +167550,8 @@
    },
    "einheit": "€",
    "nachweis": [
-    "10 € : 2 = 5 €",
-    "5 € · 5 = 25 €"
+    "105 € : 7 = 15 €",
+    "15 € · 10 = 150 €"
    ]
   },
   {
@@ -167503,16 +167563,16 @@
     "modellieren"
    ],
    "format": "sachaufgabe",
-   "text": "Auf dem Hof leben 60 Tiere. 1⁄4 davon sind Kühe, 3⁄5 sind Schafe.",
+   "text": "Auf dem Hof leben 20 Tiere. 1⁄2 davon sind Kühe, 2⁄5 sind Schafe.",
    "teile": [
     {
      "format": "zahl",
      "text": "Wie viele Kühe sind es?",
-     "loesung": 15,
+     "loesung": 10,
      "einheit": "Kühe",
      "typischeFehler": [
       {
-       "wert": 56,
+       "wert": 18,
        "fehlvorstellung": "div-falsche-rechenart"
       }
      ]
@@ -167520,11 +167580,11 @@
     {
      "format": "zahl",
      "text": "Wie viele Schafe sind es?",
-     "loesung": 36,
+     "loesung": 8,
      "einheit": "Schafe",
      "typischeFehler": [
       {
-       "wert": 12,
+       "wert": 4,
        "fehlvorstellung": "bruchteil-zaehler-vergessen"
       }
      ]
@@ -167535,8 +167595,8 @@
     "loesungsschritt": "Teile durch den Nenner und nimm das Ergebnis mit dem Zähler mal."
    },
    "nachweis": [
-    "1⁄4 von 60 = 15",
-    "3⁄5 von 60 = 36"
+    "1⁄2 von 20 = 10",
+    "2⁄5 von 20 = 8"
    ]
   },
   {
@@ -167584,31 +167644,27 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Paul hat schon 3⁄8 eines Buches gelesen, das sind 90 Seiten. Wie viele Seiten muss Paul noch lesen?",
-   "loesung": 150,
+   "text": "Mia hat schon 2⁄3 eines Buches gelesen, das sind 40 Seiten. Wie viele Seiten muss Mia noch lesen?",
+   "loesung": 20,
    "typischeFehler": [
     {
-     "wert": 240,
+     "wert": 60,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 30,
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "wert": 90,
+     "wert": 40,
      "fehlvorstellung": "bruch-ganzes-teil"
     }
    ],
    "hilfen": {
     "tipp": "Rechne zuerst rückwärts zum Ganzen: Wie viele Seiten hat ein Teil, wie viele das ganze Buch?",
-    "loesungsschritt": "Ein Teil sind 90 : 3 = 30 Seiten. Das Buch hat 8 solche Teile. Ziehe am Ende die gelesenen Seiten ab."
+    "loesungsschritt": "Ein Teil sind 40 : 2 = 20 Seiten. Das Buch hat 3 solche Teile. Ziehe am Ende die gelesenen Seiten ab."
    },
    "einheit": "Seiten",
    "nachweis": [
-    "90 : 3 = 30",
-    "30 · 8 = 240",
-    "240 − 90 = 150"
+    "40 : 2 = 20",
+    "20 · 3 = 60",
+    "60 − 40 = 20"
    ]
   },
   {
@@ -167649,19 +167705,19 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Von 12 Kindern kommen 8 mit dem Bus. Welcher Bruchteil ist das?",
-   "loesung": "8⁄12",
+   "text": "Von 12 Kindern kommen 9 mit dem Bus. Welcher Bruchteil ist das?",
+   "loesung": "9⁄12",
    "typischeFehler": [
     {
-     "wert": "8⁄4",
+     "wert": "9⁄3",
      "fehlvorstellung": "bruch-teil-zu-rest"
     },
     {
-     "wert": "12⁄8",
+     "wert": "12⁄9",
      "fehlvorstellung": "bruch-vertauscht"
     },
     {
-     "wert": "4⁄12",
+     "wert": "3⁄12",
      "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
@@ -167669,7 +167725,7 @@
     "tipp": "Das Ganze sind alle zusammen: Diese Zahl ist der Nenner. Der Zähler ist die Zahl derer, um die es geht."
    },
    "nachweis": [
-    "8 : 12 = 8⁄12"
+    "9 : 12 = 9⁄12"
    ]
   },
   {
@@ -167681,29 +167737,29 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "5⁄8 der Ladung sind 500 kg. Wie schwer ist die ganze Ladung?",
-   "loesung": 800,
+   "text": "10⁄12 des Weges sind 1000 m. Wie lang ist der ganze Weg?",
+   "loesung": 1200,
    "typischeFehler": [
     {
      "wert": 100,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 300,
+     "wert": 200,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 4000,
+     "wert": 12000,
      "fehlvorstellung": "bruchteil-zaehler-vergessen"
     }
    ],
    "hilfen": {
     "tipp": "Berechne zuerst einen einzelnen Teil: Teile durch den Zähler. Das Ganze hat so viele Teile, wie der Nenner sagt."
    },
-   "einheit": "kg",
+   "einheit": "m",
    "nachweis": [
-    "500 kg : 5 = 100 kg",
-    "100 kg · 8 = 800 kg"
+    "1000 m : 10 = 100 m",
+    "100 m · 12 = 1200 m"
    ]
   },
   {
@@ -167715,20 +167771,20 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Brett ist 2 m lang. Emre sägt 50 cm ab. Welcher Bruchteil ist das?",
-   "loesung": "1⁄4",
+   "text": "Ein Käse wiegt 2 kg. Tom schneidet 250 g ab. Welcher Bruchteil ist das?",
+   "loesung": "1⁄8",
    "typischeFehler": [
     {
-     "wert": "50⁄100",
+     "wert": "250⁄1000",
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst in dieselbe Einheit um. Überlege dann: Wie oft passen 50 cm in das Ganze?"
+    "tipp": "Wandle zuerst in dieselbe Einheit um. Überlege dann: Wie oft passen 250 g in das Ganze?"
    },
    "nachweis": [
-    "2 m = 200 cm",
-    "50 cm : 200 cm = 1⁄4"
+    "2 kg = 2000 g",
+    "250 g : 2000 g = 1⁄8"
    ]
   },
   {
@@ -167740,19 +167796,19 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Eine Wanderung ist 24 km lang. Vor der Rast schafft die Gruppe 1⁄4 der Strecke, nach der Rast noch einmal 1⁄6 der Strecke. Wie viele Kilometer fehlen dann noch?",
-   "loesung": 14,
+   "text": "Eine Wanderung ist 12 km lang. Vor der Rast schafft die Gruppe 1⁄3 der Strecke, nach der Rast noch einmal 1⁄4 der Strecke. Wie viele Kilometer fehlen dann noch?",
+   "loesung": 5,
    "typischeFehler": [
     {
-     "wert": 10,
+     "wert": 7,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 18,
+     "wert": 8,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 20,
+     "wert": 9,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -167761,9 +167817,9 @@
    },
    "einheit": "km",
    "nachweis": [
-    "1⁄4 von 24 km = 6 km",
-    "1⁄6 von 24 km = 4 km",
-    "24 km − 6 km − 4 km = 14 km"
+    "1⁄3 von 12 km = 4 km",
+    "1⁄4 von 12 km = 3 km",
+    "12 km − 4 km − 3 km = 5 km"
    ]
   },
   {
@@ -167775,16 +167831,16 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ida gibt 3⁄8 des Taschengelds aus. Danach sind noch 25 € übrig. Wie viel Taschengeld hatte Ida am Anfang?",
-   "loesung": 40,
+   "text": "Mia gibt 1⁄5 des Taschengelds aus. Danach sind noch 16 € übrig. Wie viel Taschengeld hatte Mia am Anfang?",
+   "loesung": 20,
    "typischeFehler": [
     {
-     "wert": 15,
+     "wert": 4,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 5,
-     "fehlvorstellung": "sach-schritt-vergessen"
+     "wert": 80,
+     "fehlvorstellung": "bruch-ganzes-teil"
     }
    ],
    "hilfen": {
@@ -167792,10 +167848,10 @@
    },
    "einheit": "€",
    "nachweis": [
-    "1 − 3⁄8 = 5⁄8",
-    "8 − 3 = 5",
-    "25 € : 5 = 5 €",
-    "5 € · 8 = 40 €"
+    "1 − 1⁄5 = 4⁄5",
+    "5 − 1 = 4",
+    "16 € : 4 = 4 €",
+    "4 € · 5 = 20 €"
    ]
   },
   {
@@ -168396,7 +168452,7 @@
      "fehlvorstellung": "dezimal-endnull"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n0,2 = 0,20.",
      "richtig": true
     },
     {
@@ -168407,7 +168463,7 @@
    ],
    "hilfen": {
     "tipp": "Trage beide Zahlen in die Stellenwerttafel ein. Vergleiche Stelle für Stelle.",
-    "beispiel": "0,2 und 0,20 haben beide 2 Zehntel und 0 Hundertstel. Es gilt 0,2 = 0,20.",
+    "beispiel": "0,7 und 0,70 haben dieselben Zehntel und 0 Hundertstel. Sie sind gleich viel.",
     "loesungsschritt": "Eine Endnull ändert die Zahl nicht. Eine Null direkt nach dem Komma ändert sie."
    },
    "bild": {
@@ -168900,7 +168956,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 9⁄1000 = 0,009.",
      "richtig": true
     },
     {

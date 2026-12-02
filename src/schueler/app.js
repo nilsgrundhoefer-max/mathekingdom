@@ -1938,10 +1938,10 @@ function brueckeErgebnis(a, meilenstein) {
 // Heftcode unter jeder gelösten Aufgabe ab Gold.
 // Nils, 2026-11-25 (ADR 0047): klein und grau, damit er nicht wie eine Heftaufgabe aussieht.
 const heftHinweis = (e) => e.heft && h('p', { class: 'heftcode', id: 'heftcode' }, 'Notiere im Heft: ', h('b', { class: 'code' }, e.heft), ' und dein Ergebnis. Ab und zu fragt dich der Heftcheck danach.');
-// Das Heftband über einer Heftaufgabe. Bei Zeichenaufgaben heißt es „Zeichne“, sonst „Rechne“.
-export const heftband = (auf) => h('p', { class: 'heftband', id: 'heftband', role: 'note' },
-  h('span', { class: 'heftsymbol', 'aria-hidden': 'true' }, '✎'), h('b', {}, 'Heftaufgabe: '),
-  `${/\b(Zeichne|Konstruiere|Zeichnet)\b/.test(auf.text) ? 'Zeichne' : 'Rechne'} im Heft. Gib danach nur dein Ergebnis ein.`);
+// Das Heftband über einer Heftaufgabe. Version 0.91 (Audit L133): Was im Heft zu tun ist, sagt der Auftrag („Im Heft: …“).
+// Das Band wiederholt es nicht, es sagt nur, was danach eingegeben wird.
+export const heftband = () => h('p', { class: 'heftband', id: 'heftband', role: 'note' },
+  h('span', { class: 'heftsymbol', 'aria-hidden': 'true' }, '✎'), h('b', {}, 'Heftaufgabe: '), 'Gib danach nur dein Ergebnis ein.');
 
 // ---------- Heftcheck (ADR 0014) ----------
 function heftcheckAnsicht() {

@@ -80,7 +80,7 @@ export function klammern() {
         h1('Der Wert wird groß, wenn insgesamt möglichst wenig subtrahiert wird.'), { nachweis: [GROESSTES, ...N(`${a} − (${b} − ${c}) + ${d}`)] }); },
     () => { const a = zz(2, 3) * 100, c = zz(3, 9) * 5, x = zz(11, 17) * 5, r = a - x - c;
       return luecken(`Bestimme die fehlende Zahl: ${a} − ({{a}} + ${c}) = ${r}`, { a: [x, fehlerliste(x, [[a - r, 'sach-schritt-vergessen'], [a - r + c, 'klammer-ignoriert']])] }, h1('Bestimme zuerst den Wert der ganzen Klammer.'), { nachweis: N(`${a} − ${r}`, `${a - r} − ${c}`, `${a} − (${x} + ${c})`) }); },
-    () => auswahl('50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. Ebenso 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.', [
+    () => auswahl('50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.', [
       opt('a − (b − c) = a − b + c: Es wird um c weniger abgezogen, also kommt c wieder dazu.', true),
       opt('a − (b − c) = a − b − c: Die Klammer darf man einfach weglassen.', false, 'klammer-ignoriert'),
       opt('a − (b − c) = a + b − c: Das Minus vor der Klammer wird zu einem Plus.', false, 'klammer-falsch-gesetzt'),

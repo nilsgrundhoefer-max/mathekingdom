@@ -11311,7 +11311,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n−20 − 25 = −45.",
      "richtig": true
     },
     {
@@ -12717,7 +12717,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. (−296) + (+215) = −81.",
      "richtig": true
     },
     {
@@ -14396,7 +14396,7 @@
    "nachweis": [
     "25 − (−20) = 45"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -20,
@@ -15678,7 +15678,7 @@
      "fehlvorstellung": "minus-minus-uebersehen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. (−5⁄8) − (−1⁄4) = −3⁄8.",
      "richtig": true
     },
     {
@@ -19787,7 +19787,7 @@
      "fehlvorstellung": "minus-mal-minus"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. (−4⁄7) · (−7⁄8) = 1⁄2.",
      "richtig": true
     },
     {
@@ -20435,7 +20435,7 @@
    "nachweis": [
     "(−8) : 4 = −2"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -20,
@@ -24118,7 +24118,7 @@
    "nachweis": [
     "5 − (−5) = 10"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -10,
@@ -24278,7 +24278,7 @@
    "nachweis": [
     "1 − (−2) = 3"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -10,
@@ -24378,7 +24378,7 @@
    "nachweis": [
     "7 − (−12) = 19"
    ],
-   "einheit": "Grad",
+   "einheit": "°C",
    "bild": {
     "art": "thermometer",
     "von": -20,
@@ -24509,7 +24509,7 @@
    "nachweis": [
     "5,3 − (−4,8) = 10,1"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "7.1.X3-C1-G-05",
@@ -24639,7 +24639,7 @@
    "nachweis": [
     "10,6 − (−15,9) = 26,5"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "7.1.X3-C1-M-02",
@@ -24699,7 +24699,7 @@
    "nachweis": [
     "(3,4 − (−1,6)) : 10 = 0,5"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "7.1.X3-C1-M-04",
@@ -24839,7 +24839,7 @@
    "nachweis": [
     "127 − (−173) = 300"
    ],
-   "einheit": "Grad"
+   "einheit": "°C"
   },
   {
    "id": "7.1.X3-C1-E-02",
@@ -26082,7 +26082,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 122,35 − 186,45 + 23,05 = −41,05.",
      "richtig": true
     },
     {
@@ -44911,7 +44911,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Von zwei Punkten A und B am Ufer, 100 m voneinander entfernt, wird ein Baum C auf einer Insel angepeilt: α = 37°, β = 37°. Zeichne im Maßstab 1 : 2000 und gib die Länge von b in der Zeichnung in Millimetern an.",
+   "text": "A und B liegen 100 m voneinander entfernt am Ufer. Von dort wird ein Baum C auf einer Insel angepeilt: α = 37°, β = 37°. Zeichne im Maßstab 1 : 2000. Gib b in der Zeichnung in mm an.",
    "loesung": 31,
    "typischeFehler": [],
    "hilfen": {
@@ -50320,22 +50320,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif sagt: „In jedem Punkt des Kreises gibt es genau eine Tangente.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Elif sagt: „Die Tangente in P ist parallel zum Radius MP.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
+    {
+     "text": "Stimmt. Das sieht man ohne Begründung an der Zeichnung.",
+     "richtig": false,
+     "fehlvorstellung": "tangente-nicht-senkrecht"
+    },
+    {
+     "text": "Stimmt nicht. Sie steht senkrecht auf dem Radius MP.",
+     "richtig": true
+    },
     {
      "text": "Das hängt vom Radius ab.",
      "richtig": false,
      "fehlvorstellung": "tangente-nicht-senkrecht"
-    },
-    {
-     "text": "Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.",
-     "richtig": false,
-     "fehlvorstellung": "tangente-nicht-senkrecht"
-    },
-    {
-     "text": "Stimmt. Es gibt genau eine Senkrechte zum Radius durch diesen Punkt.",
-     "richtig": true
     }
    ],
    "hilfen": {
@@ -50344,7 +50344,7 @@
    "nachweis": [
     {
      "art": "urteil",
-     "stimmt": true
+     "stimmt": false
     }
    ]
   },
@@ -50357,7 +50357,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Kreis hat den Radius 6 cm. Eine Gerade hat vom Mittelpunkt den Abstand 6 cm. Entscheide, wie die Gerade heißt. Kreuze an.",
+   "text": "Ein Kreis hat den Radius 7 cm. Eine Gerade hat vom Mittelpunkt den Abstand 5 cm. Entscheide, wie die Gerade heißt. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -50366,11 +50366,11 @@
      "fehlvorstellung": "innen-aussen-verwechselt"
     },
     {
-     "text": "Tangente",
+     "text": "Sekante",
      "richtig": true
     },
     {
-     "text": "Sekante",
+     "text": "Tangente",
      "richtig": false,
      "fehlvorstellung": "innen-aussen-verwechselt"
     }
@@ -50384,9 +50384,9 @@
    "nachweis": [
     {
      "art": "kreislage",
-     "r": 6,
-     "d": 6,
-     "was": "Tangente"
+     "r": 7,
+     "d": 5,
+     "was": "Sekante"
     }
    ]
   },
@@ -50413,8 +50413,8 @@
      },
      {
       "n": "Q",
-      "x": 8,
-      "y": 14
+      "x": 2,
+      "y": 12
      }
     ],
     "kreise": [
@@ -50429,12 +50429,12 @@
    },
    "loesung": [
     [
-     11,
-     10
+     7,
+     12
     ],
     [
-     4,
-     11
+     2,
+     7
     ]
    ],
    "typischeFehler": [],
@@ -50460,8 +50460,8 @@
         7
        ],
        "b": [
-        8,
-        14
+        2,
+        12
        ]
       }
      ]
@@ -50477,15 +50477,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 83°. Bestimme den Winkel φ bei Q.",
-   "loesung": 97,
+   "text": "Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 88°. Bestimme den Winkel φ bei Q.",
+   "loesung": 92,
    "typischeFehler": [
     {
-     "wert": 83,
+     "wert": 88,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     },
     {
-     "wert": 277,
+     "wert": 272,
      "fehlvorstellung": "winkelsumme"
     }
    ],
@@ -50506,22 +50506,22 @@
      {
       "n": "T₁",
       "p": [
-       1.15,
-       -1.876
+       1.845,
+       1.199
       ]
      },
      {
       "n": "T₂",
       "p": [
-       2.002,
-       0.912
+       -1.133,
+       1.886
       ]
      },
      {
       "n": "Q",
       "p": [
-       2.809,
-       -0.859
+       0.688,
+       2.98
       ]
      }
     ],
@@ -50550,7 +50550,7 @@
       "s": "M",
       "a": "T₁",
       "b": "T₂",
-      "wert": 83,
+      "wert": 88,
       "farbe": 0
      },
      {
@@ -50572,7 +50572,7 @@
       "a": "T₁",
       "b": "T₂",
       "n": "φ",
-      "wert": 97,
+      "wert": 92,
       "frage": true,
       "farbe": 2
      }
@@ -50585,7 +50585,7 @@
     ]
    },
    "nachweis": [
-    "360° − 90° − 90° − 83° = 97°",
+    "360° − 90° − 90° − 88° = 92°",
     {
      "art": "figur",
      "winkel": "φ"
@@ -50632,15 +50632,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Gerade t ist die Tangente im Punkt P. Die Sehne PR bildet mit dem Radius MP den Winkel 28°. Bestimme den Winkel φ zwischen Sehne und Tangente.",
-   "loesung": 62,
+   "text": "Die Gerade t ist die Tangente im Punkt P. Die Sehne PR bildet mit dem Radius MP den Winkel 22°. Bestimme den Winkel φ zwischen Sehne und Tangente.",
+   "loesung": 68,
    "typischeFehler": [
     {
-     "wert": 28,
+     "wert": 22,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     },
     {
-     "wert": 118,
+     "wert": 112,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     }
    ],
@@ -50661,31 +50661,31 @@
      {
       "n": "P",
       "p": [
-       -0.643,
-       -2.104
+       1.166,
+       -1.866
       ]
      },
      {
       "n": "Q",
       "p": [
-       2.226,
-       -2.981
+       3.71,
+       -0.276
       ],
       "zeigen": false
      },
      {
       "n": "S",
       "p": [
-       -2.556,
-       -1.519
+       -0.53,
+       -2.926
       ],
       "zeigen": false
      },
      {
       "n": "R",
       "p": [
-       2.104,
-       0.643
+       0.457,
+       2.152
       ]
      }
     ],
@@ -50710,7 +50710,7 @@
       "s": "P",
       "a": "M",
       "b": "R",
-      "wert": 28,
+      "wert": 22,
       "farbe": 0
      },
      {
@@ -50718,7 +50718,7 @@
       "a": "R",
       "b": "Q",
       "n": "φ",
-      "wert": 62,
+      "wert": 68,
       "frage": true,
       "farbe": 2
      }
@@ -50731,7 +50731,7 @@
     ]
    },
    "nachweis": [
-    "90° − 28° = 62°",
+    "90° − 22° = 68°",
     {
      "art": "figur",
      "winkel": "φ"
@@ -50751,11 +50751,6 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Weil der Thaleskreis so groß ist wie der Kreis und ihn deshalb genau zweimal trifft.",
-     "richtig": false,
-     "fehlvorstellung": "thales-durchmesser"
-    },
-    {
      "text": "Weil MQ eine Tangente ist.",
      "richtig": false,
      "fehlvorstellung": "tangente-nicht-senkrecht"
@@ -50763,6 +50758,11 @@
     {
      "text": "Für Punkte T auf dem Thaleskreis ist ∢MTQ = 90°. Dann steht QT senkrecht auf dem Radius MT.",
      "richtig": true
+    },
+    {
+     "text": "Weil der Thaleskreis so groß ist wie der Kreis und ihn deshalb genau zweimal trifft.",
+     "richtig": false,
+     "fehlvorstellung": "thales-durchmesser"
     },
     {
      "text": "Weil Q auf dem Kreis liegt.",
@@ -50807,9 +50807,9 @@
      },
      {
       "n": "P",
-      "x": 11,
-      "y": 4,
-      "pos": "ru"
+      "x": 3,
+      "y": 10,
+      "pos": "lo"
      }
     ],
     "kreise": [
@@ -50828,8 +50828,8 @@
        7
       ],
       "b": [
-       11,
-       4
+       3,
+       10
       ],
       "art": "strecke",
       "stil": "hilfs"
@@ -50844,23 +50844,23 @@
       7
      ],
      [
-      11,
-      4
+      3,
+      10
      ]
     ],
     "durch": [
-     11,
-     4
+     3,
+     10
     ]
    },
    "beispiel": [
     [
-     11,
-     4
+     3,
+     10
     ],
     [
-     14,
-     8
+     0,
+     6
     ]
    ],
    "typischeFehler": [
@@ -50872,8 +50872,8 @@
        7
       ],
       "b": [
-       11,
-       4
+       3,
+       10
       ]
      },
      "fehlvorstellung": "tangente-nicht-senkrecht"
@@ -50887,13 +50887,13 @@
         7
        ],
        [
-        11,
-        4
+        3,
+        10
        ]
       ],
       "durch": [
-       11,
-       4
+       3,
+       10
       ]
      },
      "fehlvorstellung": "tangente-nicht-senkrecht"
@@ -50913,8 +50913,8 @@
       7
      ],
      "p": [
-      11,
-      4
+      3,
+      10
      ]
     }
    ]
@@ -51025,12 +51025,12 @@
      "richtig": true
     },
     {
-     "text": "Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.",
+     "text": "Das hängt vom Radius ab.",
      "richtig": false,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     },
     {
-     "text": "Das hängt vom Radius ab.",
+     "text": "Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.",
      "richtig": false,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     }
@@ -51068,8 +51068,8 @@
      },
      {
       "n": "Q",
-      "x": 12,
-      "y": 12
+      "x": 0,
+      "y": 8
      }
     ],
     "kreise": [
@@ -51084,12 +51084,12 @@
    },
    "loesung": [
     [
-     7,
-     12
+     4,
+     11
     ],
     [
-     12,
-     7
+     3,
+     4
     ]
    ],
    "typischeFehler": [],
@@ -51115,8 +51115,8 @@
         7
        ],
        "b": [
-        12,
-        12
+        0,
+        8
        ]
       }
      ]
@@ -51143,13 +51143,13 @@
      {
       "n": "M",
       "x": 7,
-      "y": 7
+      "y": 7,
+      "pos": "lo"
      },
      {
       "n": "P",
       "x": 10,
-      "y": 3,
-      "pos": "ru"
+      "y": 11
      }
     ],
     "kreise": [
@@ -51169,7 +51169,7 @@
       ],
       "b": [
        10,
-       3
+       11
       ],
       "art": "strecke",
       "stil": "hilfs"
@@ -51185,22 +51185,22 @@
      ],
      [
       10,
-      3
+      11
      ]
     ],
     "durch": [
      10,
-     3
+     11
     ]
    },
    "beispiel": [
     [
      10,
-     3
+     11
     ],
     [
-     14,
-     6
+     6,
+     14
     ]
    ],
    "typischeFehler": [
@@ -51213,7 +51213,7 @@
       ],
       "b": [
        10,
-       3
+       11
       ]
      },
      "fehlvorstellung": "tangente-nicht-senkrecht"
@@ -51228,12 +51228,12 @@
        ],
        [
         10,
-        3
+        11
        ]
       ],
       "durch": [
        10,
-       3
+       11
       ]
      },
      "fehlvorstellung": "tangente-nicht-senkrecht"
@@ -51254,7 +51254,7 @@
      ],
      "p": [
       10,
-      3
+      11
      ]
     }
    ]
@@ -51268,15 +51268,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 110°. Bestimme den Winkel φ bei Q.",
-   "loesung": 70,
+   "text": "Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 101°. Bestimme den Winkel φ bei Q.",
+   "loesung": 79,
    "typischeFehler": [
     {
-     "wert": 110,
+     "wert": 101,
      "fehlvorstellung": "tangente-nicht-senkrecht"
     },
     {
-     "wert": 250,
+     "wert": 259,
      "fehlvorstellung": "winkelsumme"
     }
    ],
@@ -51297,22 +51297,22 @@
      {
       "n": "T₁",
       "p": [
-       -2.08,
-       -0.716
+       -2.17,
+       -0.363
       ]
      },
      {
       "n": "T₂",
       "p": [
-       1.384,
-       -1.71
+       0.771,
+       -2.061
       ]
      },
      {
       "n": "Q",
       "p": [
-       -1.057,
-       -3.687
+       -1.73,
+       -2.996
       ]
      }
     ],
@@ -51341,7 +51341,7 @@
       "s": "M",
       "a": "T₁",
       "b": "T₂",
-      "wert": 110,
+      "wert": 101,
       "farbe": 0
      },
      {
@@ -51363,7 +51363,7 @@
       "a": "T₁",
       "b": "T₂",
       "n": "φ",
-      "wert": 70,
+      "wert": 79,
       "frage": true,
       "farbe": 2
      }
@@ -51376,7 +51376,7 @@
     ]
    },
    "nachweis": [
-    "360° − 90° − 90° − 110° = 70°",
+    "360° − 90° − 90° − 101° = 79°",
     {
      "art": "figur",
      "winkel": "φ"
@@ -60384,22 +60384,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mia sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Mia sagt: „Der Umkreismittelpunkt liegt immer im Dreieck.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt. Er liegt auf allen drei Mittelsenkrechten.",
+     "text": "Stimmt nicht. Beim stumpfwinkligen Dreieck liegt er außerhalb.",
      "richtig": true
-    },
-    {
-     "text": "Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.",
-     "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
     },
     {
      "text": "Das hängt von der Größe des Dreiecks ab.",
      "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+     "fehlvorstellung": "innen-aussen-verwechselt"
+    },
+    {
+     "text": "Stimmt. Das sieht man an jedem gezeichneten Beispiel.",
+     "richtig": false,
+     "fehlvorstellung": "innen-aussen-verwechselt"
     }
    ],
    "hilfen": {
@@ -60408,7 +60408,7 @@
    "nachweis": [
     {
      "art": "urteil",
-     "stimmt": true
+     "stimmt": false
     }
    ]
   },
@@ -60430,35 +60430,37 @@
     "punkte": [
      {
       "n": "A",
-      "x": 7,
-      "y": 2
+      "x": 4,
+      "y": 4,
+      "pos": "lo"
      },
      {
       "n": "B",
-      "x": 3,
-      "y": 10
+      "x": 8,
+      "y": 2,
+      "pos": "ru"
      },
      {
       "n": "C",
-      "x": 2,
-      "y": 7,
-      "pos": "lo"
+      "x": 8,
+      "y": 12,
+      "pos": "r"
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        7,
+        4,
+        4
+       ],
+       [
+        8,
         2
        ],
        [
-        3,
-        10
-       ],
-       [
-        2,
-        7
+        8,
+        12
        ]
       ]
      }
@@ -60466,7 +60468,7 @@
    },
    "loesung": [
     [
-     7,
+     8,
      7
     ]
    ],
@@ -60474,8 +60476,8 @@
     {
      "punkte": [
       [
-       5,
-       6
+       6,
+       3
       ]
      ],
      "fehlvorstellung": "mittelsenkrechte-nicht-mittig"
@@ -60491,23 +60493,23 @@
       {
        "art": "gleichweit",
        "a": [
-        7,
-        2
+        4,
+        4
        ],
        "b": [
-        3,
-        10
+        8,
+        2
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        3,
-        10
+        8,
+        2
        ],
        "b": [
-        2,
-        7
+        8,
+        12
        ]
       }
      ]
@@ -60547,40 +60549,41 @@
     "punkte": [
      {
       "n": "A",
-      "x": 10,
-      "y": 3,
-      "pos": "ru"
+      "x": 5,
+      "y": 10
      },
      {
       "n": "B",
-      "x": 11,
-      "y": 6
+      "x": 3,
+      "y": 6,
+      "pos": "lo"
      },
      {
       "n": "C",
-      "x": 2,
-      "y": 9
+      "x": 12,
+      "y": 3
      },
      {
       "n": "U",
-      "x": 6,
-      "y": 6
+      "x": 8,
+      "y": 6,
+      "pos": "lo"
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        10,
-        3
+        5,
+        10
        ],
        [
-        11,
+        3,
         6
        ],
        [
-        2,
-        9
+        12,
+        3
        ]
       ]
      }
@@ -60590,11 +60593,11 @@
     {
      "art": "gitterlaenge",
      "a": [
-      6,
+      8,
       6
      ],
      "b": [
-      11,
+      3,
       6
      ],
      "wert": 5
@@ -60610,15 +60613,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im spitzwinkligen Dreieck ABC ist γ = 47°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
-   "loesung": 43,
+   "text": "Im spitzwinkligen Dreieck ABC ist γ = 40°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
+   "loesung": 50,
    "typischeFehler": [
     {
-     "wert": 47,
+     "wert": 40,
      "fehlvorstellung": "basiswinkel-falsch"
     },
     {
-     "wert": 86,
+     "wert": 100,
      "fehlvorstellung": "basiswinkel-falsch"
     }
    ],
@@ -60627,9 +60630,9 @@
    },
    "einheit": "°",
    "nachweis": [
-    "2 · 47° = 94°",
-    "180° − 94° = 86°",
-    "86° : 2 = 43°"
+    "2 · 40° = 80°",
+    "180° − 80° = 100°",
+    "100° : 2 = 50°"
    ]
   },
   {
@@ -60641,22 +60644,22 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Kreuze an, wo der Umkreismittelpunkt eines rechtwinkligen Dreiecks liegt.",
+   "text": "Kreuze an, wo der Umkreismittelpunkt eines spitzwinkligen Dreiecks liegt.",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "in der Mitte der längsten Seite",
-     "richtig": true
-    },
-    {
-     "text": "innerhalb des Dreiecks",
-     "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
-    },
     {
      "text": "außerhalb des Dreiecks",
      "richtig": false,
      "fehlvorstellung": "innen-aussen-verwechselt"
+    },
+    {
+     "text": "in der Mitte der längsten Seite",
+     "richtig": false,
+     "fehlvorstellung": "innen-aussen-verwechselt"
+    },
+    {
+     "text": "innerhalb des Dreiecks",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -60665,7 +60668,7 @@
    "nachweis": [
     {
      "art": "umkreislage",
-     "dreieck": "recht"
+     "dreieck": "spitz"
     }
    ]
   },
@@ -60687,34 +60690,36 @@
     "punkte": [
      {
       "n": "A",
-      "x": 12,
-      "y": 6
+      "x": 6,
+      "y": 12,
+      "pos": "u"
      },
      {
       "n": "B",
-      "x": 11,
-      "y": 9
+      "x": 1,
+      "y": 7,
+      "pos": "lo"
      },
      {
       "n": "C",
-      "x": 7,
-      "y": 11
+      "x": 10,
+      "y": 10
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        12,
-        6
+        6,
+        12
        ],
        [
-        11,
-        9
+        1,
+        7
        ],
        [
-        7,
-        11
+        10,
+        10
        ]
       ]
      }
@@ -60723,19 +60728,19 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     7,
-     6
+     6,
+     7
     ],
     "r": 5
    },
    "beispiel": [
     [
-     7,
-     6
+     6,
+     7
     ],
     [
-     12,
-     6
+     6,
+     12
     ]
    ],
    "typischeFehler": [
@@ -60766,23 +60771,23 @@
       {
        "art": "gleichweit",
        "a": [
-        12,
-        6
+        6,
+        12
        ],
        "b": [
-        11,
-        9
+        1,
+        7
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        11,
-        9
+        1,
+        7
        ],
        "b": [
-        7,
-        11
+        10,
+        10
        ]
       }
      ]
@@ -60798,7 +60803,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Tom sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -60844,35 +60849,36 @@
     "punkte": [
      {
       "n": "A",
-      "x": 6,
-      "y": 11
+      "x": 4,
+      "y": 4,
+      "pos": "lo"
      },
      {
       "n": "B",
-      "x": 9,
-      "y": 2,
+      "x": 12,
+      "y": 4,
       "pos": "ru"
      },
      {
       "n": "C",
-      "x": 10,
-      "y": 9
+      "x": 13,
+      "y": 7
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        6,
-        11
+        4,
+        4
        ],
        [
-        9,
-        2
+        12,
+        4
        ],
        [
-        10,
-        9
+        13,
+        7
        ]
       ]
      }
@@ -60880,11 +60886,21 @@
    },
    "loesung": [
     [
-     6,
-     6
+     8,
+     7
     ]
    ],
-   "typischeFehler": [],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       8,
+       4
+      ]
+     ],
+     "fehlvorstellung": "mittelsenkrechte-nicht-mittig"
+    }
+   ],
    "hilfen": {
     "tipp": "Der Umkreismittelpunkt ist der Schnittpunkt der Mittelsenkrechten."
    },
@@ -60895,23 +60911,23 @@
       {
        "art": "gleichweit",
        "a": [
-        6,
-        11
+        4,
+        4
        ],
        "b": [
-        9,
-        2
+        12,
+        4
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        9,
-        2
+        12,
+        4
        ],
        "b": [
-        10,
-        9
+        13,
+        7
        ]
       }
      ]
@@ -60929,10 +60945,10 @@
    "format": "ordnen",
    "text": "Konstruiere die Mittelsenkrechte von BC mit Zirkel und Lineal. Ordne die Schritte.",
    "karten": [
-    "Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte.",
     "Stelle den Zirkel auf mehr als die halbe Länge von BC ein.",
-    "Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden.",
-    "Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC."
+    "Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte.",
+    "Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC.",
+    "Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden."
    ],
    "loesung": [
     "Stelle den Zirkel auf mehr als die halbe Länge von BC ein.",
@@ -60968,36 +60984,36 @@
     "punkte": [
      {
       "n": "A",
-      "x": 10,
-      "y": 11
-     },
-     {
-      "n": "B",
-      "x": 7,
-      "y": 2,
+      "x": 2,
+      "y": 6,
       "pos": "lo"
      },
      {
+      "n": "B",
+      "x": 11,
+      "y": 9
+     },
+     {
       "n": "C",
-      "x": 10,
-      "y": 3,
-      "pos": "ru"
+      "x": 3,
+      "y": 9,
+      "pos": "lo"
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        10,
-        11
+        2,
+        6
        ],
        [
-        7,
-        2
+        11,
+        9
        ],
        [
-        10,
-        3
+        3,
+        9
        ]
       ]
      }
@@ -61007,18 +61023,18 @@
     "art": "kreis",
     "m": [
      7,
-     7
+     6
     ],
     "r": 5
    },
    "beispiel": [
     [
      7,
-     7
+     6
     ],
     [
-     10,
-     11
+     2,
+     6
     ]
    ],
    "typischeFehler": [
@@ -61049,23 +61065,23 @@
       {
        "art": "gleichweit",
        "a": [
-        10,
-        11
+        2,
+        6
        ],
        "b": [
-        7,
-        2
+        11,
+        9
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        7,
-        2
+        11,
+        9
        ],
        "b": [
-        10,
-        3
+        3,
+        9
        ]
       }
      ]
@@ -61081,15 +61097,11 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im spitzwinkligen Dreieck ABC ist γ = 77°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
-   "loesung": 13,
+   "text": "Im spitzwinkligen Dreieck ABC ist γ = 45°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
+   "loesung": 45,
    "typischeFehler": [
     {
-     "wert": 77,
-     "fehlvorstellung": "basiswinkel-falsch"
-    },
-    {
-     "wert": 26,
+     "wert": 90,
      "fehlvorstellung": "basiswinkel-falsch"
     }
    ],
@@ -61098,9 +61110,9 @@
    },
    "einheit": "°",
    "nachweis": [
-    "2 · 77° = 154°",
-    "180° − 154° = 26°",
-    "26° : 2 = 13°"
+    "2 · 45° = 90°",
+    "180° − 90° = 90°",
+    "90° : 2 = 45°"
    ]
   },
   {
@@ -61136,42 +61148,41 @@
     "punkte": [
      {
       "n": "A",
-      "x": 6,
-      "y": 1,
-      "pos": "ru"
-     },
-     {
-      "n": "B",
-      "x": 6,
-      "y": 11
-     },
-     {
-      "n": "C",
-      "x": 2,
-      "y": 3,
+      "x": 4,
+      "y": 4,
       "pos": "lo"
      },
      {
+      "n": "B",
+      "x": 8,
+      "y": 2,
+      "pos": "ru"
+     },
+     {
+      "n": "C",
+      "x": 11,
+      "y": 11
+     },
+     {
       "n": "U",
-      "x": 6,
-      "y": 6,
-      "pos": "r"
+      "x": 8,
+      "y": 7
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
-        6,
-        1
+        4,
+        4
        ],
        [
-        6,
+        8,
+        2
+       ],
+       [
+        11,
         11
-       ],
-       [
-        2,
-        3
        ]
       ]
      }
@@ -61181,12 +61192,12 @@
     {
      "art": "gitterlaenge",
      "a": [
-      6,
-      6
+      8,
+      7
      ],
      "b": [
-      6,
-      1
+      8,
+      2
      ],
      "wert": 5
     }
@@ -61201,20 +61212,20 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mara sagt: „Für den Umkreis braucht man die Winkelhalbierenden.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Tom sagt: „Für den Umkreis braucht man die Winkelhalbierenden.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "Das hängt von der Größe des Dreiecks ab.",
-     "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    },
     {
      "text": "Stimmt nicht. Man braucht die Mittelsenkrechten. Die Winkelhalbierenden gehören zum Inkreis.",
      "richtig": true
     },
     {
      "text": "Stimmt. Das sieht man an jedem gezeichneten Beispiel.",
+     "richtig": false,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "text": "Das hängt von der Größe des Dreiecks ab.",
      "richtig": false,
      "fehlvorstellung": "umkreis-inkreis-verwechselt"
     }
@@ -61247,34 +61258,35 @@
     "punkte": [
      {
       "n": "A",
-      "x": 8,
-      "y": 1
+      "x": 11,
+      "y": 2
      },
      {
       "n": "B",
-      "x": 3,
-      "y": 6
+      "x": 8,
+      "y": 11
      },
      {
       "n": "C",
-      "x": 4,
-      "y": 3
+      "x": 5,
+      "y": 10,
+      "pos": "lo"
      }
     ],
     "figuren": [
      {
       "ecken": [
        [
+        11,
+        2
+       ],
+       [
         8,
-        1
+        11
        ],
        [
-        3,
-        6
-       ],
-       [
-        4,
-        3
+        5,
+        10
        ]
       ]
      }
@@ -61297,23 +61309,23 @@
       {
        "art": "gleichweit",
        "a": [
-        8,
-        1
+        11,
+        2
        ],
        "b": [
-        3,
-        6
+        8,
+        11
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        3,
-        6
+        8,
+        11
        ],
        "b": [
-        4,
-        3
+        5,
+        10
        ]
       }
      ]
@@ -61329,22 +61341,22 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Kreuze an, wo der Umkreismittelpunkt eines spitzwinkligen Dreiecks liegt.",
+   "text": "Kreuze an, wo der Umkreismittelpunkt eines rechtwinkligen Dreiecks liegt.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "außerhalb des Dreiecks",
+     "text": "innerhalb des Dreiecks",
      "richtig": false,
      "fehlvorstellung": "innen-aussen-verwechselt"
     },
     {
      "text": "in der Mitte der längsten Seite",
-     "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
+     "richtig": true
     },
     {
-     "text": "innerhalb des Dreiecks",
-     "richtig": true
+     "text": "außerhalb des Dreiecks",
+     "richtig": false,
+     "fehlvorstellung": "innen-aussen-verwechselt"
     }
    ],
    "hilfen": {
@@ -61353,7 +61365,7 @@
    "nachweis": [
     {
      "art": "umkreislage",
-     "dreieck": "spitz"
+     "dreieck": "recht"
     }
    ]
   },
@@ -61375,18 +61387,18 @@
     "punkte": [
      {
       "n": "A",
-      "x": 5,
-      "y": 2,
-      "pos": "ru"
+      "x": 9,
+      "y": 10
      },
      {
       "n": "B",
-      "x": 11,
-      "y": 2
+      "x": 1,
+      "y": 6,
+      "pos": "lo"
      },
      {
       "n": "C",
-      "x": 3,
+      "x": 11,
       "y": 6
      }
     ],
@@ -61394,15 +61406,15 @@
      {
       "ecken": [
        [
-        5,
-        2
+        9,
+        10
+       ],
+       [
+        1,
+        6
        ],
        [
         11,
-        2
-       ],
-       [
-        3,
         6
        ]
       ]
@@ -61412,19 +61424,19 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     8,
+     6,
      6
     ],
     "r": 5
    },
    "beispiel": [
     [
-     8,
+     6,
      6
     ],
     [
-     5,
-     2
+     9,
+     10
     ]
    ],
    "typischeFehler": [
@@ -61455,22 +61467,22 @@
       {
        "art": "gleichweit",
        "a": [
-        5,
-        2
+        9,
+        10
        ],
        "b": [
-        11,
-        2
+        1,
+        6
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        11,
-        2
+        1,
+        6
        ],
        "b": [
-        3,
+        11,
         6
        ]
       }
@@ -61491,9 +61503,9 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Weil sie parallel sind.",
+     "text": "Weil drei Geraden sich immer in einem Punkt schneiden, wenn sie nicht parallel sind.",
      "richtig": false,
-     "fehlvorstellung": "ortslinie-verwechselt"
+     "fehlvorstellung": "mittelsenkrechte-nicht-mittig"
     },
     {
      "text": "Weil das Dreieck gleichseitig ist.",
@@ -61501,13 +61513,13 @@
      "fehlvorstellung": "dreieck-sonderfall"
     },
     {
-     "text": "Weil drei Geraden sich immer in einem Punkt schneiden, wenn sie nicht parallel sind.",
-     "richtig": false,
-     "fehlvorstellung": "mittelsenkrechte-nicht-mittig"
-    },
-    {
      "text": "Der Schnittpunkt von zwei ist gleich weit von A, B und C entfernt. Also liegt er auch auf der dritten.",
      "richtig": true
+    },
+    {
+     "text": "Weil sie parallel sind.",
+     "richtig": false,
+     "fehlvorstellung": "ortslinie-verwechselt"
     }
    ],
    "hilfen": {
@@ -61529,15 +61541,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im spitzwinkligen Dreieck ABC ist γ = 43°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
-   "loesung": 47,
+   "text": "Im spitzwinkligen Dreieck ABC ist γ = 77°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB.",
+   "loesung": 13,
    "typischeFehler": [
     {
-     "wert": 43,
+     "wert": 77,
      "fehlvorstellung": "basiswinkel-falsch"
     },
     {
-     "wert": 94,
+     "wert": 26,
      "fehlvorstellung": "basiswinkel-falsch"
     }
    ],
@@ -61546,9 +61558,9 @@
    },
    "einheit": "°",
    "nachweis": [
-    "2 · 43° = 86°",
-    "180° − 86° = 94°",
-    "94° : 2 = 47°"
+    "2 · 77° = 154°",
+    "180° − 154° = 26°",
+    "26° : 2 = 13°"
    ]
   },
   {
@@ -61570,18 +61582,19 @@
      {
       "n": "A",
       "x": 6,
-      "y": 2,
-      "pos": "lo"
+      "y": 1,
+      "pos": "ru"
      },
      {
       "n": "B",
-      "x": 11,
-      "y": 7
+      "x": 6,
+      "y": 11
      },
      {
       "n": "C",
-      "x": 9,
-      "y": 11
+      "x": 2,
+      "y": 3,
+      "pos": "lo"
      }
     ],
     "figuren": [
@@ -61589,15 +61602,15 @@
       "ecken": [
        [
         6,
-        2
+        1
        ],
        [
-        11,
-        7
-       ],
-       [
-        9,
+        6,
         11
+       ],
+       [
+        2,
+        3
        ]
       ]
      }
@@ -61606,11 +61619,11 @@
      {
       "a": [
        6,
-       7
+       6
       ],
       "b": [
        5,
-       8
+       6
       ],
       "art": "gerade",
       "stil": "hilfs"
@@ -61618,11 +61631,11 @@
      {
       "a": [
        6,
-       7
+       6
       ],
       "b": [
-       4,
-       6
+       8,
+       5
       ],
       "art": "gerade",
       "stil": "hilfs"
@@ -61632,7 +61645,7 @@
    "loesung": [
     [
      6,
-     7
+     6
     ]
    ],
    "typischeFehler": [],
@@ -61647,22 +61660,22 @@
        "art": "gleichweit",
        "a": [
         6,
-        2
+        1
        ],
        "b": [
-        11,
-        7
+        6,
+        11
        ]
       },
       {
        "art": "gleichweit",
        "a": [
-        11,
-        7
+        6,
+        11
        ],
        "b": [
-        9,
-        11
+        2,
+        3
        ]
       }
      ]
@@ -61987,22 +62000,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben sagt: „Der Inkreismittelpunkt ist von allen drei Seiten gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Ben sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
      "text": "Das gilt nur im gleichseitigen Dreieck.",
      "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+     "fehlvorstellung": "innen-aussen-verwechselt"
     },
     {
-     "text": "Stimmt. Er liegt auf allen drei Winkelhalbierenden.",
+     "text": "Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.",
      "richtig": true
     },
     {
-     "text": "Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.",
+     "text": "Stimmt. Das sieht man an jedem gezeichneten Beispiel.",
      "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+     "fehlvorstellung": "innen-aussen-verwechselt"
     }
    ],
    "hilfen": {
@@ -62011,7 +62024,7 @@
    "nachweis": [
     {
      "art": "urteil",
-     "stimmt": true
+     "stimmt": false
     }
    ]
   },
@@ -62111,15 +62124,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Dreieck ABC ist γ = 76°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
-   "loesung": 128,
+   "text": "Im Dreieck ABC ist γ = 44°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
+   "loesung": 112,
    "typischeFehler": [
     {
-     "wert": 104,
+     "wert": 136,
      "fehlvorstellung": "umkreis-inkreis-verwechselt"
     },
     {
-     "wert": 142,
+     "wert": 158,
      "fehlvorstellung": "winkelhalbierende-seitenmitte"
     }
    ],
@@ -62128,9 +62141,9 @@
    },
    "einheit": "°",
    "nachweis": [
-    "180° − 76° = 104°",
-    "104° : 2 = 52°",
-    "180° − 52° = 128°"
+    "180° − 44° = 136°",
+    "136° : 2 = 68°",
+    "180° − 68° = 112°"
    ]
   },
   {
@@ -62146,29 +62159,28 @@
    "eingabe": "kreis",
    "text": "Zeichne den Inkreis des Dreiecks mit dem Mittelpunkt I.",
    "gitter": {
-    "b": 11,
-    "h": 14,
+    "b": 14,
+    "h": 11,
     "punkte": [
      {
       "n": "A",
       "x": 1,
       "y": 1,
-      "pos": "lo"
-     },
-     {
-      "n": "B",
-      "x": 10,
-      "y": 1,
       "pos": "ru"
      },
      {
+      "n": "B",
+      "x": 13,
+      "y": 1
+     },
+     {
       "n": "C",
-      "x": 10,
-      "y": 13
+      "x": 1,
+      "y": 10
      },
      {
       "n": "I",
-      "x": 7,
+      "x": 4,
       "y": 4
      }
     ],
@@ -62180,12 +62192,12 @@
         1
        ],
        [
-        10,
+        13,
         1
        ],
        [
-        10,
-        13
+        1,
+        10
        ]
       ]
      }
@@ -62194,18 +62206,18 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     7,
+     4,
      4
     ],
     "r": 3
    },
    "beispiel": [
     [
-     7,
+     4,
      4
     ],
     [
-     7,
+     4,
      1
     ]
    ],
@@ -62236,12 +62248,12 @@
          1
         ],
         [
-         10,
+         13,
          1
         ],
         [
-         10,
-         13
+         1,
+         10
         ]
        ]
       }
@@ -62258,16 +62270,12 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Dreieck ABC ist γ = 68°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
-   "loesung": 124,
+   "text": "Im Dreieck ABC ist γ = 92°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
+   "loesung": 136,
    "typischeFehler": [
     {
-     "wert": 112,
+     "wert": 88,
      "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    },
-    {
-     "wert": 146,
-     "fehlvorstellung": "winkelhalbierende-seitenmitte"
     }
    ],
    "hilfen": {
@@ -62275,9 +62283,9 @@
    },
    "einheit": "°",
    "nachweis": [
-    "180° − 68° = 112°",
-    "112° : 2 = 56°",
-    "180° − 56° = 124°"
+    "180° − 92° = 88°",
+    "88° : 2 = 44°",
+    "180° − 44° = 136°"
    ]
   },
   {
@@ -62372,22 +62380,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Lena sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.",
+   "text": "Finn sagt: „Der Inkreis geht durch die drei Ecken.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.",
-     "richtig": true
-    },
-    {
      "text": "Stimmt. Das sieht man an jedem gezeichneten Beispiel.",
      "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
     },
     {
      "text": "Das gilt nur im gleichseitigen Dreieck.",
      "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "text": "Stimmt nicht. Der Inkreis berührt die drei Seiten. Durch die Ecken geht der Umkreis.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -62413,24 +62421,24 @@
    "eingabe": "punkte",
    "text": "Ein runder Tisch soll so in eine dreieckige Ecke passen, dass er alle drei Wände berührt. Tippe seinen Mittelpunkt an.",
    "gitter": {
-    "b": 6,
-    "h": 5,
+    "b": 16,
+    "h": 14,
     "punkte": [
      {
       "n": "A",
       "x": 1,
       "y": 1,
-      "pos": "ru"
+      "pos": "lo"
      },
      {
       "n": "B",
-      "x": 5,
+      "x": 15,
       "y": 1
      },
      {
       "n": "C",
-      "x": 1,
-      "y": 4
+      "x": 6,
+      "y": 13
      }
     ],
     "figuren": [
@@ -62441,12 +62449,12 @@
         1
        ],
        [
-        5,
+        15,
         1
        ],
        [
-        1,
-        4
+        6,
+        13
        ]
       ]
      }
@@ -62454,8 +62462,8 @@
    },
    "loesung": [
     [
-     2,
-     2
+     7,
+     5
     ]
    ],
    "typischeFehler": [],
@@ -62474,12 +62482,12 @@
          1
         ],
         [
-         5,
+         15,
          1
         ],
         [
-         1,
-         4
+         6,
+         13
         ]
        ]
       }
@@ -62498,10 +62506,10 @@
    "format": "ordnen",
    "text": "Konstruiere die Winkelhalbierende des Winkels bei A mit Zirkel und Lineal. Ordne die Schritte.",
    "karten": [
-    "Zeichne um A einen Kreisbogen, der beide Schenkel schneidet.",
+    "Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius.",
     "Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld.",
-    "Verbinde den Schnittpunkt der Bögen mit dem Scheitel.",
-    "Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius."
+    "Zeichne um A einen Kreisbogen, der beide Schenkel schneidet.",
+    "Verbinde den Schnittpunkt der Bögen mit dem Scheitel."
    ],
    "loesung": [
     "Zeichne um A einen Kreisbogen, der beide Schenkel schneidet.",
@@ -62532,29 +62540,28 @@
    "eingabe": "kreis",
    "text": "Zeichne den Kreis um I, der alle drei Seiten berührt.",
    "gitter": {
-    "b": 10,
-    "h": 8,
+    "b": 14,
+    "h": 7,
     "punkte": [
      {
       "n": "A",
       "x": 1,
       "y": 1,
-      "pos": "lo"
-     },
-     {
-      "n": "B",
-      "x": 9,
-      "y": 1,
       "pos": "ru"
      },
      {
+      "n": "B",
+      "x": 13,
+      "y": 1
+     },
+     {
       "n": "C",
-      "x": 9,
-      "y": 7
+      "x": 1,
+      "y": 6
      },
      {
       "n": "I",
-      "x": 7,
+      "x": 3,
       "y": 3
      }
     ],
@@ -62566,12 +62573,12 @@
         1
        ],
        [
-        9,
+        13,
         1
        ],
        [
-        9,
-        7
+        1,
+        6
        ]
       ]
      }
@@ -62580,18 +62587,18 @@
    "bedingung": {
     "art": "kreis",
     "m": [
-     7,
+     3,
      3
     ],
     "r": 2
    },
    "beispiel": [
     [
-     7,
+     3,
      3
     ],
     [
-     7,
+     3,
      1
     ]
    ],
@@ -62622,12 +62629,12 @@
          1
         ],
         [
-         9,
+         13,
          1
         ],
         [
-         9,
-         7
+         1,
+         6
         ]
        ]
       }
@@ -62644,12 +62651,16 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Im Dreieck ABC ist γ = 90°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
-   "loesung": 135,
+   "text": "Im Dreieck ABC ist γ = 62°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
+   "loesung": 121,
    "typischeFehler": [
     {
-     "wert": 90,
+     "wert": 118,
      "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "wert": 149,
+     "fehlvorstellung": "winkelhalbierende-seitenmitte"
     }
    ],
    "hilfen": {
@@ -62657,262 +62668,13 @@
    },
    "einheit": "°",
    "nachweis": [
-    "180° − 90° = 90°",
-    "90° : 2 = 45°",
-    "180° − 45° = 135°"
+    "180° − 62° = 118°",
+    "118° : 2 = 59°",
+    "180° − 59° = 121°"
    ]
   },
   {
    "id": "7.2.X3-I1-E-17",
-   "lernziel": "7.2.X3-I1",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "zahl",
-   "text": "I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen.",
-   "loesung": 3,
-   "typischeFehler": [
-    {
-     "wert": 4,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Zähle senkrecht von I bis zu einer Seite, die auf einer Gitterlinie liegt."
-   },
-   "einheit": "Kästchen",
-   "bild": {
-    "art": "gitter",
-    "b": 14,
-    "h": 11,
-    "punkte": [
-     {
-      "n": "A",
-      "x": 1,
-      "y": 1,
-      "pos": "ru"
-     },
-     {
-      "n": "B",
-      "x": 13,
-      "y": 1
-     },
-     {
-      "n": "C",
-      "x": 1,
-      "y": 10
-     },
-     {
-      "n": "I",
-      "x": 4,
-      "y": 4
-     }
-    ],
-    "figuren": [
-     {
-      "ecken": [
-       [
-        1,
-        1
-       ],
-       [
-        13,
-        1
-       ],
-       [
-        1,
-        10
-       ]
-      ]
-     }
-    ]
-   },
-   "nachweis": [
-    {
-     "art": "gitterlaenge",
-     "a": [
-      4,
-      4
-     ],
-     "b": [
-      4,
-      1
-     ],
-     "wert": 3
-    }
-   ]
-  },
-  {
-   "id": "7.2.X3-I1-E-18",
-   "lernziel": "7.2.X3-I1",
-   "niveau": "E",
-   "afb": 3,
-   "kompetenz": [
-    "argumentieren"
-   ],
-   "format": "auswahl",
-   "text": "Lina sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt. Das sieht man an jedem gezeichneten Beispiel.",
-     "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
-    },
-    {
-     "text": "Das gilt nur im gleichseitigen Dreieck.",
-     "richtig": false,
-     "fehlvorstellung": "innen-aussen-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Denke an die Winkelhalbierenden."
-   },
-   "nachweis": [
-    {
-     "art": "urteil",
-     "stimmt": false
-    }
-   ]
-  },
-  {
-   "id": "7.2.X3-I1-E-19",
-   "lernziel": "7.2.X3-I1",
-   "niveau": "E",
-   "afb": 1,
-   "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "gitter",
-   "eingabe": "punkte",
-   "text": "Tippe den Punkt an, der von allen drei Seiten des Dreiecks gleich weit entfernt ist.",
-   "gitter": {
-    "b": 8,
-    "h": 10,
-    "punkte": [
-     {
-      "n": "A",
-      "x": 1,
-      "y": 1,
-      "pos": "ru"
-     },
-     {
-      "n": "B",
-      "x": 7,
-      "y": 1
-     },
-     {
-      "n": "C",
-      "x": 1,
-      "y": 9
-     }
-    ],
-    "figuren": [
-     {
-      "ecken": [
-       [
-        1,
-        1
-       ],
-       [
-        7,
-        1
-       ],
-       [
-        1,
-        9
-       ]
-      ]
-     }
-    ]
-   },
-   "loesung": [
-    [
-     3,
-     3
-    ]
-   ],
-   "typischeFehler": [],
-   "hilfen": {
-    "tipp": "Der Inkreismittelpunkt ist der Schnittpunkt der Winkelhalbierenden."
-   },
-   "nachweis": [
-    {
-     "art": "ort",
-     "bedingungen": [
-      {
-       "art": "inkreis",
-       "ecken": [
-        [
-         1,
-         1
-        ],
-        [
-         7,
-         1
-        ],
-        [
-         1,
-         9
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "7.2.X3-I1-E-20",
-   "lernziel": "7.2.X3-I1",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "auswahl",
-   "text": "Paul will den Inkreis eines Dreiecks zeichnen. Kreuze an, welche Linien es dafür zuerst braucht.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "zwei Winkelhalbierende",
-     "richtig": true
-    },
-    {
-     "text": "die Linien von den Ecken zu den Seitenmitten",
-     "richtig": false,
-     "fehlvorstellung": "winkelhalbierende-seitenmitte"
-    },
-    {
-     "text": "zwei Mittelsenkrechten",
-     "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    },
-    {
-     "text": "zwei Höhen",
-     "richtig": false,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "I ist von allen Seiten gleich weit entfernt."
-   },
-   "nachweis": [
-    {
-     "art": "ortslinie",
-     "was": "wh"
-    }
-   ]
-  },
-  {
-   "id": "7.2.X3-I1-E-21",
    "lernziel": "7.2.X3-I1",
    "niveau": "E",
    "afb": 2,
@@ -62995,7 +62757,7 @@
    ]
   },
   {
-   "id": "7.2.X3-I1-E-22",
+   "id": "7.2.X3-I1-E-18",
    "lernziel": "7.2.X3-I1",
    "niveau": "E",
    "afb": 3,
@@ -63003,31 +62765,26 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Begründe, warum sich die drei Winkelhalbierenden in einem Punkt schneiden. Kreuze an.",
+   "text": "Lina sagt: „Der Inkreismittelpunkt ist von allen drei Seiten gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Das ist Zufall.",
-     "richtig": false,
-     "fehlvorstellung": "ortslinie-verwechselt"
-    },
-    {
-     "text": "Weil das Dreieck rechtwinklig ist.",
-     "richtig": false,
-     "fehlvorstellung": "dreieck-art"
-    },
-    {
-     "text": "Weil sie zur Seitenmitte gehen. Die drei Seitenmitten liegen immer um einen gemeinsamen Punkt.",
-     "richtig": false,
-     "fehlvorstellung": "winkelhalbierende-seitenmitte"
-    },
-    {
-     "text": "Der Schnittpunkt von zwei ist von allen drei Seiten gleich weit entfernt. Also liegt er auch auf der dritten.",
+     "text": "Stimmt. Er liegt auf allen drei Winkelhalbierenden.",
      "richtig": true
+    },
+    {
+     "text": "Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.",
+     "richtig": false,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "text": "Das gilt nur im gleichseitigen Dreieck.",
+     "richtig": false,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
     }
    ],
    "hilfen": {
-    "tipp": "Nutze die Eigenschaft der Winkelhalbierenden zweimal."
+    "tipp": "Denke an die Winkelhalbierenden."
    },
    "nachweis": [
     {
@@ -63037,47 +62794,20 @@
    ]
   },
   {
-   "id": "7.2.X3-I1-E-23",
+   "id": "7.2.X3-I1-E-19",
    "lernziel": "7.2.X3-I1",
    "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "zahl",
-   "text": "Im Dreieck ABC ist γ = 100°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
-   "loesung": 140,
-   "typischeFehler": [
-    {
-     "wert": 80,
-     "fehlvorstellung": "umkreis-inkreis-verwechselt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
-   },
-   "einheit": "°",
-   "nachweis": [
-    "180° − 100° = 80°",
-    "80° : 2 = 40°",
-    "180° − 40° = 140°"
-   ]
-  },
-  {
-   "id": "7.2.X3-I1-E-24",
-   "lernziel": "7.2.X3-I1",
-   "niveau": "E",
-   "afb": 3,
+   "afb": 1,
    "kompetenz": [
     "symbolisch",
     "kommunizieren"
    ],
    "format": "gitter",
    "eingabe": "punkte",
-   "text": "Tippe den Mittelpunkt des Inkreises an.",
+   "text": "Tippe den Punkt an, der von allen drei Seiten des Dreiecks gleich weit entfernt ist.",
    "gitter": {
     "b": 14,
-    "h": 7,
+    "h": 11,
     "punkte": [
      {
       "n": "A",
@@ -63093,7 +62823,7 @@
      {
       "n": "C",
       "x": 1,
-      "y": 6
+      "y": 10
      }
     ],
     "figuren": [
@@ -63109,7 +62839,7 @@
        ],
        [
         1,
-        6
+        10
        ]
       ]
      }
@@ -63117,8 +62847,8 @@
    },
    "loesung": [
     [
-     3,
-     3
+     4,
+     4
     ]
    ],
    "typischeFehler": [],
@@ -63142,7 +62872,292 @@
         ],
         [
          1,
-         6
+         10
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.2.X3-I1-E-20",
+   "lernziel": "7.2.X3-I1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Lena will den Inkreis eines Dreiecks zeichnen. Kreuze an, welche Linien es dafür zuerst braucht.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "zwei Mittelsenkrechten",
+     "richtig": false,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "text": "zwei Winkelhalbierende",
+     "richtig": true
+    },
+    {
+     "text": "zwei Höhen",
+     "richtig": false,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "text": "die Linien von den Ecken zu den Seitenmitten",
+     "richtig": false,
+     "fehlvorstellung": "winkelhalbierende-seitenmitte"
+    }
+   ],
+   "hilfen": {
+    "tipp": "I ist von allen Seiten gleich weit entfernt."
+   },
+   "nachweis": [
+    {
+     "art": "ortslinie",
+     "was": "wh"
+    }
+   ]
+  },
+  {
+   "id": "7.2.X3-I1-E-21",
+   "lernziel": "7.2.X3-I1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 4,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle senkrecht von I bis zu einer Seite, die auf einer Gitterlinie liegt."
+   },
+   "einheit": "Kästchen",
+   "bild": {
+    "art": "gitter",
+    "b": 14,
+    "h": 11,
+    "punkte": [
+     {
+      "n": "A",
+      "x": 1,
+      "y": 1,
+      "pos": "ru"
+     },
+     {
+      "n": "B",
+      "x": 13,
+      "y": 1
+     },
+     {
+      "n": "C",
+      "x": 1,
+      "y": 10
+     },
+     {
+      "n": "I",
+      "x": 4,
+      "y": 4
+     }
+    ],
+    "figuren": [
+     {
+      "ecken": [
+       [
+        1,
+        1
+       ],
+       [
+        13,
+        1
+       ],
+       [
+        1,
+        10
+       ]
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "gitterlaenge",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      4,
+      1
+     ],
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "7.2.X3-I1-E-22",
+   "lernziel": "7.2.X3-I1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Begründe, warum sich die drei Winkelhalbierenden in einem Punkt schneiden. Kreuze an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Der Schnittpunkt von zwei ist von allen drei Seiten gleich weit entfernt. Also liegt er auch auf der dritten.",
+     "richtig": true
+    },
+    {
+     "text": "Das ist Zufall.",
+     "richtig": false,
+     "fehlvorstellung": "ortslinie-verwechselt"
+    },
+    {
+     "text": "Weil sie zur Seitenmitte gehen. Die drei Seitenmitten liegen immer um einen gemeinsamen Punkt.",
+     "richtig": false,
+     "fehlvorstellung": "winkelhalbierende-seitenmitte"
+    },
+    {
+     "text": "Weil das Dreieck rechtwinklig ist.",
+     "richtig": false,
+     "fehlvorstellung": "dreieck-art"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Nutze die Eigenschaft der Winkelhalbierenden zweimal."
+   },
+   "nachweis": [
+    {
+     "art": "urteil",
+     "stimmt": true
+    }
+   ]
+  },
+  {
+   "id": "7.2.X3-I1-E-23",
+   "lernziel": "7.2.X3-I1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Im Dreieck ABC ist γ = 52°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB.",
+   "loesung": 116,
+   "typischeFehler": [
+    {
+     "wert": 128,
+     "fehlvorstellung": "umkreis-inkreis-verwechselt"
+    },
+    {
+     "wert": 154,
+     "fehlvorstellung": "winkelhalbierende-seitenmitte"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
+   },
+   "einheit": "°",
+   "nachweis": [
+    "180° − 52° = 128°",
+    "128° : 2 = 64°",
+    "180° − 64° = 116°"
+   ]
+  },
+  {
+   "id": "7.2.X3-I1-E-24",
+   "lernziel": "7.2.X3-I1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Tippe den Mittelpunkt des Inkreises an.",
+   "gitter": {
+    "b": 6,
+    "h": 5,
+    "punkte": [
+     {
+      "n": "A",
+      "x": 1,
+      "y": 1,
+      "pos": "ru"
+     },
+     {
+      "n": "B",
+      "x": 5,
+      "y": 1
+     },
+     {
+      "n": "C",
+      "x": 1,
+      "y": 4
+     }
+    ],
+    "figuren": [
+     {
+      "ecken": [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        1,
+        4
+       ]
+      ]
+     }
+    ]
+   },
+   "loesung": [
+    [
+     2,
+     2
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Der Inkreismittelpunkt ist der Schnittpunkt der Winkelhalbierenden."
+   },
+   "nachweis": [
+    {
+     "art": "ort",
+     "bedingungen": [
+      {
+       "art": "inkreis",
+       "ecken": [
+        [
+         1,
+         1
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         1,
+         4
         ]
        ]
       }
@@ -67080,7 +67095,7 @@
      "fehlvorstellung": "vorzeichen-vergessen"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt. 1,5x + 2 − 3,5x − 3 = −2x − 1.",
      "richtig": true
     },
     {
@@ -69221,7 +69236,7 @@
      "fehlvorstellung": "term-ungleichartig"
     },
     {
-     "text": "Stimmt.",
+     "text": "Stimmt.\n5x · 6 = 30x.",
      "richtig": true
     },
     {
@@ -185469,7 +185484,7 @@
       "fehlvorstellung": "sach-schritt-vergessen"
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n1,20 € + 0,70 € = 1,90 €.",
       "richtig": true
      },
      {
@@ -187959,15 +187974,15 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Zeichne in dein Heft eine Strecke AB von 6 cm. Zeichne Kreise um A und um B mit dem Radius 5 cm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm?",
-    "loesung": 80,
+    "text": "Zeichne in dein Heft eine Strecke AB von 3 cm 2 mm. Zeichne Kreise um A und um B mit dem Radius 3 cm 4 mm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm?",
+    "loesung": 60,
     "typischeFehler": [
      {
-      "wert": 100,
+      "wert": 68,
       "fehlvorstellung": "radius-durchmesser"
      },
      {
-      "wert": 60,
+      "wert": 32,
       "fehlvorstellung": "kreis-mittelpunkt"
      }
     ],
@@ -187978,13 +187993,13 @@
     "einheit": "mm",
     "toleranz": 2,
     "nachweis": [
-     "5 · 10 = 50",
-     "6 · 10 = 60",
+     "3 · 10 + 4 = 34",
+     "3 · 10 + 2 = 32",
      {
       "art": "kreisschnitt",
-      "r": 50,
-      "d": 60,
-      "wert": 80
+      "r": 34,
+      "d": 32,
+      "wert": 60
      }
     ],
     "heftaufgabe": true
@@ -199352,7 +199367,7 @@
       "fehlvorstellung": "bruchteil-zaehler-vergessen"
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n4⁄5 von 15 kg = 12 kg.",
       "richtig": true
      }
     ],
@@ -201006,7 +201021,7 @@
       "fehlvorstellung": "bruch-add-zaehler-nenner"
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n4⁄6 + 1⁄6 = 5⁄6.",
       "richtig": true
      },
      {

@@ -51,7 +51,7 @@ export function flaechenSchaetzen() {
     () => einheitWaehlen('G', h3('Vergleiche mit Dingen, die du kennst.', 'Eine Stadt ist riesig. Dafür nimmt man km².', 'Ist das Ding sehr klein oder sehr groß?'), { extra: { daten: VORSTELLUNG_G } }),
     () => { const n = wahl([20, 25, 30]);
       return wieOft(Z('Eine Briefmarke ist ungefähr 6 cm² groß.', `Ein Blatt ist ungefähr ${q(n * 6, 'cm²')} groß.`, 'Wie viele Briefmarken passen ungefähr auf das Blatt?'), [n * 6, 'cm²'], [6, 'cm²'], h3('Teile die große Fläche durch die kleine.', '60 cm² : 6 cm² = 10. Es passen ungefähr 10 Briefmarken darauf.', 'Rechne die große Fläche geteilt durch die Stützgröße.')); },
-    () => auslegenAufgabe(h3('Zähle die Kästchen. Jedes Kästchen ist ein Ding.', 'Passen 5 Postkarten auf das Brett, sind es 5 · 150 cm² = 750 cm².', 'Rechne: Anzahl mal die Größe eines Dings.'), { nur: 'Postkarte' }),
+    () => auslegenAufgabe(h3('Zähle die Kästchen. Jedes Kästchen ist ein Ding.', 'Passen 5 Postkarten auf das Brett, sind es 5 · 150 cm² = 750 cm².', 'Rechne: Anzahl mal die Größe eines Dings.'), { nur: 'Zeitung' }),
     () => urteilDing([...DINGE.F, ...DINGE.G], wahl([true, false]), h3('Stell es dir genau vor.', 'Ein Klassenzimmer ist ungefähr 60 m² groß.', 'Passt die Einheit zur Größe des Dings?'), true),
     () => { const k = wahl([60, 70, 80]), n = wahl([50, 100]);
       return wieOft(Z(`Ein Klassenzimmer ist ungefähr ${q(k, 'm²')} groß.`, `Ein Sportplatz ist ungefähr ${q(k * n, 'm²')} groß.`, 'Wie viele Klassenzimmer passen ungefähr auf den Sportplatz?'), [k * n, 'm²'], [k, 'm²'], h3('Teile die große Fläche durch die Stützgröße.', '600 m² : 60 m² = 10.', 'Rechne die Fläche des Sportplatzes geteilt durch die Fläche eines Klassenzimmers.')); },

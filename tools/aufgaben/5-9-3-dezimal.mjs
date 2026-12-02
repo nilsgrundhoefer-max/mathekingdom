@@ -68,7 +68,7 @@ export function dezimalschreibweise() {
         h3('Zähle die Stellen nach dem Komma: zuerst Zehntel, dann Hundertstel.', 'In 2,05 steht 0 bei den Zehnteln und 5 bei den Hundertsteln.', 'Die erste Ziffer nach dem Komma gehört zu den Zehnteln.'), { nachweis: [{ art: 'stelle', zahl: `${e},${z}${h}`, stelle: sp, ziffer }] }); },
     () => { const k = zz(1, 9), stimmt = wahl([true, false]), kn = kind(), a = `0,${k}`, c = stimmt ? `0,${k}0` : `0,0${k}`;
       return auswahl(Z(`${kn} sagt: „${a} und ${c} sind gleich viel.“`, 'Stimmt das?', 'Die Stellenwerttafel hilft dir.'), richtigZuerst([opt('Stimmt.', stimmt, 'dezimal-stelle'), opt(`Falsch. Es gilt ${a} > ${c}.`, !stimmt, 'dezimal-endnull'), opt(`Falsch. Es gilt ${a} < ${c}.`, false, stimmt ? 'dezimal-endnull' : 'dezimal-wie-natuerlich')]),
-        h3('Trage beide Zahlen in die Stellenwerttafel ein. Vergleiche Stelle für Stelle.', '0,2 und 0,20 haben beide 2 Zehntel und 0 Hundertstel. Es gilt 0,2 = 0,20.', 'Eine Endnull ändert die Zahl nicht. Eine Null direkt nach dem Komma ändert sie.'),
+        h3('Trage beide Zahlen in die Stellenwerttafel ein. Vergleiche Stelle für Stelle.', `${k === 7 ? '0,4 und 0,40' : '0,7 und 0,70'} haben dieselben Zehntel und 0 Hundertstel. Sie sind gleich viel.`, 'Eine Endnull ändert die Zahl nicht. Eine Null direkt nach dem Komma ändert sie.'),
         { bild: B.kommaTafel(['E', 'z', 'h'], [0, k, null], [stimmt ? [0, k, 0] : [0, 0, k]]), nachweis: [urteil(stimmt, `${a} = ${c}`)] }); },
   ]);
   const tK1M = h2('Die Stellen nach dem Komma heißen der Reihe nach Zehntel, Hundertstel, Tausendstel.', 'Tausendstel brauchen drei Stellen nach dem Komma. Fülle leere Stellen mit 0 auf.');

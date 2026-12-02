@@ -203,3 +203,17 @@ test('Fehlvorstellung: Die Aufgabe passt zum Text der Fehlvorstellung', () => {
   }
   assert.equal(funde.length, 0, zeige(funde));
 });
+
+// Version 0.91 (Audit L155): Zwei Aufgaben eines Lernziels unterscheiden sich nicht nur im Namen des Kindes.
+test('Keine Dubletten: Aufgaben eines Lernziels unterscheiden sich nicht nur im Namen', async () => {
+  const { KINDER } = await import('../tools/werkzeug.mjs');
+  const name = new RegExp(`\\b(${KINDER.join('|')})\\b`, 'g'), gruppen = new Map();
+  for (const a of aufgaben) {
+    const { id, niveau, afb, hilfen, nachweis, kompetenz, heft, ...rest } = a;
+    if (rest.optionen) rest.optionen = rest.optionen.map((o) => JSON.stringify(o)).sort();
+    const k = a.lernziel + JSON.stringify(rest).replace(name, 'N');
+    gruppen.set(k, [...(gruppen.get(k) ?? []), id]);
+  }
+  const funde = [...gruppen.values()].filter((v) => v.length > 1).map((v) => v.join(' = '));
+  assert.equal(funde.length, 0, zeige(funde));
+});

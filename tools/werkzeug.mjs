@@ -21,6 +21,9 @@ const zufall = () => {
 };
 export const zz = (von, bis) => von + Math.floor(zufall() * (bis - von + 1));
 export const wahl = (liste) => liste[zz(0, liste.length - 1)];
+// Version 0.91 (Audit L155): wie wahl, aber dieselbe Liste gibt reihum weiter statt zufällig, damit keine Aussage doppelt kommt.
+const REIHUM = new Map();
+export const reihum = (liste) => { const k = JSON.stringify(liste), z = REIHUM.has(k) ? (REIHUM.get(k) + 1) % liste.length : zz(0, liste.length - 1); REIHUM.set(k, z); return liste[z]; };
 export const mische = (liste) => {
   const a = [...liste];
   for (let i = a.length - 1; i > 0; i--) { const j = zz(0, i); [a[i], a[j]] = [a[j], a[i]]; }

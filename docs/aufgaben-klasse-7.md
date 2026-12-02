@@ -431,7 +431,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Schritt nach rechts macht die Zah
 - `03` AFB II · _Kommunizieren_ · Der Weg startet bei −0,8. / Er geht 1,8 nach rechts. / Markiere das Ziel. _(Zahlenstrahl −2 bis 2, Teilstriche alle 0,1; antippen)_ Lösung: **1**. Typische Fehler: −1 (vorzeichen-vergessen), 1,8 (sach-schritt-vergessen).
 - `04` AFB I · _Kommunizieren_ · Ein Taucher ist 19 m unter der Wasseroberfläche. / Er taucht 13 m tiefer. / Dann steigt er 18 m nach oben. / Gib an, auf welcher Höhe er jetzt ist. Lösung: **−14 m**. Typische Fehler: 14 (vorzeichen-vergessen), −24 (richtung-vertauscht), −32 (sach-schritt-vergessen).
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Lena startet bei −20 und geht 25 Schritte nach links. / Lena sagt: „Mein Ziel ist −45.“ / Beurteile die Aussage. _(Bild: Zahlengerade −50 bis 50, Teilstriche alle 5, Startpunkt −20)_
-  - ☑ Stimmt.
+  - ☑ Stimmt. / −20 − 25 = −45.
   - ☐ Falsch. / Richtig ist: −20 − 25 = 5.
   - ☐ Falsch. / Richtig ist: −20 − 25 = 45.
 - `06` AFB III · _Kommunizieren_ · Der Weg startet bei −1,4. / Erst geht er 1,2 nach rechts. / Ergänze die fehlenden Zahlen. / Dann ist er bei ▢. / Danach geht er 0,9 nach links. / Jetzt ist er bei ▢. _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,4)_ Lösung: a = **−0,2**, b = **−1,1**
@@ -513,7 +513,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse erst alle negativen Zahlen zusa
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: (−1928) + (+3132) + (−770) + (−254) Lösung: **180**. Typische Fehler: −180 (vorzeichen-vergessen), 6084 (betraege-addiert), 2228 (vorzeichen-vergessen).
 - `02` AFB II · _Argumentieren_ · Lena rechnet: (−296) + (+215) = −81. Beurteile die Rechnung.
-  - ☑ Stimmt.
+  - ☑ Stimmt. (−296) + (+215) = −81.
   - ☐ Falsch. Richtig ist: (−296) + (+215) = 81.
   - ☐ Falsch. Richtig ist: (−296) + (+215) = −511.
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. (−348) + ▢ + (+147) = −153 Lösung: **48**. Typische Fehler: −354 (richtung-vertauscht), −48 (vorzeichen-vergessen), 195 (sach-schritt-vergessen).
@@ -614,7 +614,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine positive Zahl subtrahieren heiß
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Rechne: (−20) − (−35) _(Bild: Zahlengerade −50 bis 50, Teilstriche alle 5, Startpunkt −20, Sprünge −20 nach 15 (+35))_ Lösung: **15**. Typische Fehler: −55 (minus-minus-uebersehen), −15 (vorzeichen-vergessen).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Plusaufgabe und rechne. / (−31) − (−19) = (−31) + ▢ = ▢ Lösung: a = **19**, b = **−12**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der SV Grün hat 32 Tore geschossen. / Die Gegner haben 50 Tore geschossen. / Gib an, wie groß die Tordifferenz ist. Lösung: **−18**. Typische Fehler: 18 (vorzeichen-vergessen), 82 (betraege-addiert).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur mittags und nachts. / Gib an, wie groß der Temperaturunterschied ist. _(Bild: 2 Thermometer von −20 °C bis 30 °C, Striche alle 5 Grad: mittags 25 °C, nachts −20 °C)_ Lösung: **45 Grad**. Typische Fehler: 5 (abstand-ueber-null), −45 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur mittags und nachts. / Gib an, wie groß der Temperaturunterschied ist. _(Bild: 2 Thermometer von −20 °C bis 30 °C, Striche alle 5 Grad: mittags 25 °C, nachts −20 °C)_ Lösung: **45 °C**. Typische Fehler: 5 (abstand-ueber-null), −45 (vorzeichen-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Von einer Zahl werden 40 subtrahiert. / Das Ergebnis ist −18. / Gib an, wie die Zahl heißt. Lösung: **22**. Typische Fehler: −58 (richtung-vertauscht), −22 (vorzeichen-vergessen), 58 (vorzeichen-vergessen).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -705,7 +705,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Mache die Brüche gleichnamig. Ist de
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne: −7⁄8 − 0,25 / Gib das Ergebnis als vollständig gekürzten Bruch oder als gemischte Zahl an. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **−1 1⁄8**. Typische Fehler: −5⁄8 (richtung-vertauscht), 1 1⁄8 (vorzeichen-vergessen), 5⁄8 (betraege-addiert).
 - `03` AFB II · _Argumentieren_ · Ben rechnet: (−5⁄8) − (−1⁄4) = −3⁄8. Beurteile die Rechnung.
   - ☐ Falsch. Richtig ist: (−5⁄8) − (−1⁄4) = 3⁄8.
-  - ☑ Stimmt.
+  - ☑ Stimmt. (−5⁄8) − (−1⁄4) = −3⁄8.
   - ☐ Falsch. Richtig ist: (−5⁄8) − (−1⁄4) = −7⁄8.
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. ▢ − (−1 1⁄4) = 1⁄3 / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **−11⁄12**. Typische Fehler: 1 7⁄12 (minus-minus-uebersehen), 11⁄12 (vorzeichen-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Konto steht bei −128,40 €. Ole hebt zweimal je 35,80 € ab und zahlt dann 150,50 € ein. Berechne den neuen Kontostand. Lösung: **−49,50 €**. Typische Fehler: 93,70 (konto-abheben-addiert), −13,70 (sach-schritt-vergessen), 49,50 (vorzeichen-vergessen).
@@ -986,7 +986,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle die gemischte Zahl zuerst in e
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Potenz: (−0,2)³ Lösung: **−0,008**. Typische Fehler: 0,008 (minus-mal-minus), −0,6 (potenz-mal-exponent), −0,08 (dezimal-stelle).
 - `04` AFB III · _Argumentieren_ · Ben rechnet: (−4⁄7) · (−7⁄8) = 1⁄2. Beurteile die Rechnung.
   - ☐ Falsch. Richtig ist: (−4⁄7) · (−7⁄8) = −1⁄2.
-  - ☑ Stimmt.
+  - ☑ Stimmt. (−4⁄7) · (−7⁄8) = 1⁄2.
   - ☐ Falsch. Richtig ist: (−4⁄7) · (−7⁄8) = 1 13⁄15.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne geschickt: (−2) · 0,5 · (−4) · (−2,5) · 3 Lösung: **−30**. Typische Fehler: 30 (minus-mal-minus).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. ▢ · (−1 1⁄3) = 2⁄3 / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **−1⁄2**. Typische Fehler: 1⁄2 (vorzeichen-division), −8⁄9 (bruch-kehrwert).
@@ -1019,7 +1019,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teilen heißt: Der Weg wird in gleich
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne: (−72) : (−9) Lösung: **8**. Typische Fehler: −8 (vorzeichen-division), 648 (div-falsche-rechenart), −63 (div-falsche-rechenart).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne und mache die Probe. / (−77) : 7 = ▢ / Probe: (▢) · 7 = −77 Lösung: a = **−11**, b = **−11**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne: 40 : (−5) Lösung: **−8**. Typische Fehler: 8 (vorzeichen-division), −200 (div-falsche-rechenart), 45 (div-falsche-rechenart).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vor 4 Stunden waren es 0 °C. / Seitdem ist die Temperatur jede Stunde gleich viel gefallen. / Berechne, um wie viel Grad sie sich jede Stunde geändert hat. / Schreibe das Ergebnis mit Vorzeichen. _(Bild: Thermometer von −20 °C bis 10 °C, Striche alle 1 Grad: jetzt −8 °C)_ Lösung: **−2 Grad**. Typische Fehler: 2 (vorzeichen-division), −8 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vor 4 Stunden waren es 0 °C. / Seitdem ist die Temperatur jede Stunde gleich viel gefallen. / Berechne, um wie viel Grad sie sich jede Stunde geändert hat. / Schreibe das Ergebnis mit Vorzeichen. _(Bild: Thermometer von −20 °C bis 10 °C, Striche alle 1 Grad: jetzt −8 °C)_ Lösung: **−2 °C**. Typische Fehler: 2 (vorzeichen-division), −8 (sach-schritt-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Kontostand ist durch 3 gleiche Abbuchungen gefallen. / Berechne, wie hoch jede Abbuchung war. / Schreibe das Ergebnis mit Vorzeichen. _(Tabelle: Kontostand | Euro / vorher | 10 / nachher | −65)_ Lösung: **−25 €**. Typische Fehler: 25 (vorzeichen-division).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -1272,23 +1272,23 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Frost herrscht bei Temperaturen unter
   - ☐ Oslo
   - ☐ Zermatt
   - ☑ Rom
-- `02` AFB I · _Modellieren_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Berechne, um wie viel Grad die Temperatur gestiegen ist. _(Bild: 2 Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: morgens −5 °C, mittags 5 °C)_ Lösung: **10 Grad**. Typische Fehler: −10 (vorzeichen-vergessen).
+- `02` AFB I · _Modellieren_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Berechne, um wie viel Grad die Temperatur gestiegen ist. _(Bild: 2 Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: morgens −5 °C, mittags 5 °C)_ Lösung: **10 °C**. Typische Fehler: −10 (vorzeichen-vergessen).
 - `03` AFB I · _Modellieren_ · In der Nacht sind es −7 °C. / Bis zum Morgen steigt die Temperatur um 3 Grad. / Berechne, wie kalt es am Morgen ist. _(Bild: Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: nachts −7 °C)_ Lösung: **−4 °C**. Typische Fehler: −10 (richtung-vertauscht), 4 (vorzeichen-vergessen), 10 (vorzeichen-vergessen).
 - `04` AFB I · _Modellieren_ · Die Thermometer zeigen die Temperatur an drei Tagen. / Kreuze an, an welchem Tag es am wärmsten war. _(Bild: 3 Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: Montag −5 °C, Dienstag −7 °C, Mittwoch −1 °C)_
   - ☐ Dienstag
   - ☑ Mittwoch
   - ☐ Montag
-- `05` AFB II · _Modellieren_ · Die Thermometer zeigen die Temperatur abends und nachts. / Berechne, um wie viel Grad die Temperatur gefallen ist. _(Bild: 2 Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: abends 1 °C, nachts −2 °C)_ Lösung: **3 Grad**. Typische Fehler: −1 (abstand-ueber-null), 1 (abstand-ueber-null), −3 (vorzeichen-vergessen).
+- `05` AFB II · _Modellieren_ · Die Thermometer zeigen die Temperatur abends und nachts. / Berechne, um wie viel Grad die Temperatur gefallen ist. _(Bild: 2 Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: abends 1 °C, nachts −2 °C)_ Lösung: **3 °C**. Typische Fehler: −1 (abstand-ueber-null), 1 (abstand-ueber-null), −3 (vorzeichen-vergessen).
 - `06` AFB I · _Modellieren_ · Im Gefrierfach sind es −17 °C. / Im Kühlschrank ist es 26 Grad wärmer. / Berechne, wie warm es im Kühlschrank ist. _(Bild: Thermometer von −20 °C bis 10 °C, Striche alle 1 Grad: Gefrierfach −17 °C)_ Lösung: **9 °C**. Typische Fehler: −43 (richtung-vertauscht), −9 (vorzeichen-vergessen), 43 (vorzeichen-vergessen).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Temperaturunterschied geht über die Null hinweg. *Beispiel:* Von −17 °C bis 14 °C: erst 17 Grad bis zur Null, dann noch 14 Grad. Das sind 31 Grad. *Lösungsschritt:* Lies beide Temperaturen ab. Zähle von der tiefen bis zur Null und dann weiter bis zur hohen.
 
-- `01` AFB I · _Modellieren_ · Die Thermometer zeigen die Temperatur in Oslo und in Wien. / Gib an, wie groß der Temperaturunterschied ist. _(Bild: 2 Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: Oslo −12 °C, Wien 7 °C)_ Lösung: **19 Grad**. Typische Fehler: −5 (abstand-ueber-null), 5 (abstand-ueber-null), −19 (vorzeichen-vergessen).
+- `01` AFB I · _Modellieren_ · Die Thermometer zeigen die Temperatur in Oslo und in Wien. / Gib an, wie groß der Temperaturunterschied ist. _(Bild: 2 Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: Oslo −12 °C, Wien 7 °C)_ Lösung: **19 °C**. Typische Fehler: −5 (abstand-ueber-null), 5 (abstand-ueber-null), −19 (vorzeichen-vergessen).
 - `02` AFB I · _Modellieren_ · Morgens sind es −4,1 °C. / Bis mittags steigt die Temperatur um 8,9 Grad. / Berechne, wie warm es mittags ist. Lösung: **4,8 °C**. Typische Fehler: −13 (richtung-vertauscht), −4,8 (vorzeichen-vergessen), 13 (betraege-addiert).
 - `03` AFB II · _Modellieren_ · Die Temperatur ist um 9 Grad gestiegen. / Das Thermometer zeigt die Temperatur jetzt. / Berechne, wie kalt es vorher war. _(Bild: Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: jetzt 4 °C)_ Lösung: **−5 °C**. Typische Fehler: 13 (richtung-vertauscht), 5 (vorzeichen-vergessen).
-- `04` AFB I · _Modellieren_ · Der tiefste Wert des Tages war −4,8 °C. / Der höchste Wert war 5,3 °C. / Gib an, wie groß der Temperaturunterschied ist. Lösung: **10,1 Grad**. Typische Fehler: 0,5 (abstand-ueber-null), −0,5 (abstand-ueber-null), −10,1 (vorzeichen-vergessen).
+- `04` AFB I · _Modellieren_ · Der tiefste Wert des Tages war −4,8 °C. / Der höchste Wert war 5,3 °C. / Gib an, wie groß der Temperaturunterschied ist. Lösung: **10,1 °C**. Typische Fehler: 0,5 (abstand-ueber-null), −0,5 (abstand-ueber-null), −10,1 (vorzeichen-vergessen).
 - `05` AFB II · _Modellieren_ · Um 6 Uhr sind es −2 °C. / Bis 12 Uhr steigt die Temperatur um 9 Grad. / Ergänze die fehlenden Zahlen. / Um 12 Uhr sind es ▢ °C. / Bis 22 Uhr fällt sie um 8 Grad. / Um 22 Uhr sind es ▢ °C. _(Bild: Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: 6 Uhr −2 °C)_ Lösung: a = **7**, b = **−1**
 - `06` AFB III · _Modellieren_ · Morgens sind es −10 °C, mittags sind es 16 °C. / Die Temperatur steigt gleichmäßig. / Gib an, welche Temperatur nach der halben Zeit erreicht ist. Lösung: **3 °C**. Typische Fehler: 13 (abstand-ueber-null), −3 (vorzeichen-vergessen), 6 (sach-schritt-vergessen).
 
@@ -1296,9 +1296,9 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Temperaturunterschied geht über 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied ist: hohe Temperatur minus tiefe Temperatur. *Lösungsschritt:* Eine negative Zahl subtrahieren heißt, ihre Gegenzahl zu addieren.
 
-- `01` AFB I · _Modellieren_ · In einer Winternacht sinkt die Temperatur auf −15,9 °C. Am Mittag sind es 10,6 °C. Gib an, wie groß der Temperaturunterschied ist. Lösung: **26,5 Grad**. Typische Fehler: −5,3 (abstand-ueber-null), 5,3 (abstand-ueber-null), −26,5 (vorzeichen-vergessen).
+- `01` AFB I · _Modellieren_ · In einer Winternacht sinkt die Temperatur auf −15,9 °C. Am Mittag sind es 10,6 °C. Gib an, wie groß der Temperaturunterschied ist. Lösung: **26,5 °C**. Typische Fehler: −5,3 (abstand-ueber-null), 5,3 (abstand-ueber-null), −26,5 (vorzeichen-vergessen).
 - `02` AFB II · _Modellieren_ · In den USA misst man Temperaturen in Grad Fahrenheit. Die Formel für die Umrechnung ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Berechne, wie viel Grad Fahrenheit −25 °C sind. Lösung: **−13 °F**. Typische Fehler: 77 (vorzeichen-vergessen), −77 (richtung-vertauscht).
-- `03` AFB II · _Modellieren_ · Um 18 Uhr sind es 3,4 °C. In den nächsten 10 Stunden fällt die Temperatur gleichmäßig auf −1,6 °C. Berechne, um wie viel Grad sie pro Stunde fällt. Lösung: **0,5 Grad**. Typische Fehler: 0,18 (abstand-ueber-null), 5 (sach-schritt-vergessen).
+- `03` AFB II · _Modellieren_ · Um 18 Uhr sind es 3,4 °C. In den nächsten 10 Stunden fällt die Temperatur gleichmäßig auf −1,6 °C. Berechne, um wie viel Grad sie pro Stunde fällt. Lösung: **0,5 °C**. Typische Fehler: 0,18 (abstand-ueber-null), 5 (sach-schritt-vergessen).
 - `04` AFB I · _Modellieren_ · In der Wissenschaft misst man Temperaturen in Kelvin. Die Formel für die Umrechnung ist: K = °C + 273. Berechne, wie viel Kelvin −19 °C sind. Lösung: **254 K**. Typische Fehler: 292 (vorzeichen-vergessen), −292 (richtung-vertauscht).
 - `05` AFB II · _Modellieren_ · Die Temperatur steigt erst um 5,4 Grad und fällt dann um 12,8 Grad. Danach sind es −2,8 °C. Berechne, wie warm es am Anfang war. Lösung: **4,6 °C**. Typische Fehler: −10,2 (richtung-vertauscht), 10 (sach-schritt-vergessen), −4,6 (vorzeichen-vergessen).
 - `06` AFB III · _Modellieren_ · Wien: am Tag 5,3 °C, in der Nacht −5,3 °C. / Kiruna: am Tag −2,1 °C, in der Nacht −15,8 °C. / Ergänze die fehlenden Zahlen. / Temperaturunterschied in Wien: ▢ Grad / Temperaturunterschied in Kiruna: ▢ Grad Lösung: a = **10,6**, b = **13,7**
@@ -1307,7 +1307,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied ist: hohe Temperatur 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Unterschied geht über die Null hinweg. Die Beträge addieren sich.
 
-- `01` AFB I · _Modellieren_ · Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Gib an, wie groß der Temperaturunterschied ist. Lösung: **300 Grad**. Typische Fehler: 46 (abstand-ueber-null), −300 (vorzeichen-vergessen), −46 (abstand-ueber-null).
+- `01` AFB I · _Modellieren_ · Auf dem Mond kann es am Tag 127 °C heiß und in der Nacht −173 °C kalt werden. Gib an, wie groß der Temperaturunterschied ist. Lösung: **300 °C**. Typische Fehler: 46 (abstand-ueber-null), −300 (vorzeichen-vergessen), −46 (abstand-ueber-null).
 - `02` AFB II · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. In Denver sind es 14 °F. Berechne, wie viel Grad Celsius das sind. Lösung: **−10 °C**. Typische Fehler: 10 (vorzeichen-division).
 - `03` AFB II · _Modellieren_ · Die Formel für die Umrechnung in Kelvin ist: K = °C + 273. Stickstoff wird bei 77 K flüssig. Berechne, wie viel Grad Celsius das sind. Lösung: **−196 °C**. Typische Fehler: 196 (vorzeichen-vergessen), 350 (richtung-vertauscht).
 - `04` AFB III · _Modellieren_ · Die Formel für die Umrechnung in Grad Fahrenheit ist: Temperatur in °F = Temperatur in °C · 1,8 + 32. Bei einer einzigen Temperatur zeigen beide Skalen dieselbe Zahl. Kreuze die richtige Rechnung an.
@@ -1366,7 +1366,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse die Gutschrift und alle Zahlen 
 
 - `01` AFB I · _Modellieren_ · Berechne den neuen Kontostand. _(Tabelle: Buchung | Euro / alter Kontostand | −73,05 / Gutschrift Zeitungen austragen | 415,45 / Abbuchung Schuhe | −104,35 / Abbuchung Bücher | −25,00)_ Lösung: **213,05 €**. Typische Fehler: −213,05 (vorzeichen-vergessen), 359,15 (vorzeichen-vergessen).
 - `02` AFB II · _Argumentieren (+ Modellieren)_ · Im Kontoauszug hat die Bank den neuen Kontostand ausgerechnet. Prüfe, ob er stimmt. _(Tabelle: Buchung | Euro / alter Kontostand | 122,35 / Abbuchung Geschenk | −186,45 / Gutschrift Geburtstagsgeld | 23,05 / neuer Kontostand | −41,05)_
-  - ☑ Stimmt.
+  - ☑ Stimmt. 122,35 − 186,45 + 23,05 = −41,05.
   - ☐ Falsch. Richtig ist: 122,35 − 186,45 + 23,05 = 41,05.
   - ☐ Falsch. Richtig ist: 122,35 − 186,45 + 23,05 = −87,15.
 - `03` AFB II · _Modellieren_ · Im Kontoauszug fehlt eine Buchung. Berechne, wie hoch sie ist. Schreibe eine Abbuchung mit Minus. _(Tabelle: Buchung | Euro / alter Kontostand | −112,70 / Gutschrift Babysitten | 195,95 / fehlende Buchung | ? / neuer Kontostand | 20,15)_ Lösung: **−63,10 €**. Typische Fehler: 63,10 (vorzeichen-vergessen), −288,50 (minus-minus-uebersehen), 132,85 (sach-schritt-vergessen).
@@ -2029,7 +2029,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* C ist von A so weit entfernt wie b la
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne mit einer Planfigur. Die Konstruktion geht nach sws.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Konstruiere im Heft ein Dreieck. / Gegeben: b = 5 cm, c = 5 cm, α = 102°. / Miss dann den Winkel β. _(Bild: figur)_ Lösung: **39 °** (bis 2 ° daneben gilt als richtig).
-- `02` AFB II · _Modellieren_ · Von zwei Punkten A und B am Ufer, 100 m voneinander entfernt, wird ein Baum C auf einer Insel angepeilt: α = 37°, β = 37°. Zeichne im Maßstab 1 : 2000 und gib die Länge von b in der Zeichnung in Millimetern an. _(Bild: figur)_ Lösung: **31 mm** (bis 2 mm daneben gilt als richtig).
+- `02` AFB II · _Modellieren_ · A und B liegen 100 m voneinander entfernt am Ufer. Von dort wird ein Baum C auf einer Insel angepeilt: α = 37°, β = 37°. Zeichne im Maßstab 1 : 2000. Gib b in der Zeichnung in mm an. _(Bild: figur)_ Lösung: **31 mm** (bis 2 mm daneben gilt als richtig).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Konstruiere im Heft ein Dreieck mit c = 5 cm, α = 69° und γ = 56°. Miss dann die Seite a in Millimetern. _(Bild: figur)_ Lösung: **56 mm** (bis 2 mm daneben gilt als richtig).
 - `04` AFB III · _Argumentieren_ · Noah will ein Dreieck mit a = 2 cm, b = 5 cm und c = 9 cm konstruieren. Die Kreisbögen um A und B treffen sich nicht. Erkläre, woran das liegt. Kreuze an.
   - ☑ a + b = 7 cm ist nicht länger als c = 9 cm. Das Dreieck gibt es nicht.
@@ -2225,32 +2225,32 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche den Abstand mit dem Radius
   - ☑ Tangente
   - ☐ Passante
   - ☐ Sekante
-- `12` AFB III · _Argumentieren_ · Elif sagt: „In jedem Punkt des Kreises gibt es genau eine Tangente.“ Beurteile die Aussage. Kreuze an.
+- `12` AFB III · _Argumentieren_ · Elif sagt: „Die Tangente in P ist parallel zum Radius MP.“ Beurteile die Aussage. Kreuze an.
+  - ☐ Stimmt. Das sieht man ohne Begründung an der Zeichnung.
+  - ☑ Stimmt nicht. Sie steht senkrecht auf dem Radius MP.
   - ☐ Das hängt vom Radius ab.
-  - ☐ Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.
-  - ☑ Stimmt. Es gibt genau eine Senkrechte zum Radius durch diesen Punkt.
-- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius 6 cm. Eine Gerade hat vom Mittelpunkt den Abstand 6 cm. Entscheide, wie die Gerade heißt. Kreuze an.
+- `13` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius 7 cm. Eine Gerade hat vom Mittelpunkt den Abstand 5 cm. Entscheide, wie die Gerade heißt. Kreuze an.
   - ☐ Passante
-  - ☑ Tangente
-  - ☐ Sekante
-- `14` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe die Berührpunkte der beiden Tangenten von Q an den Kreis an. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 14 × 14; Punkte M(7|7), Q(8|14); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **(11|10) (4|11)**
-- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 83°. Bestimme den Winkel φ bei Q. _(Bild: figur)_ Lösung: **97 °**. Typische Fehler: 83 (tangente-nicht-senkrecht), 277 (winkelsumme).
+  - ☑ Sekante
+  - ☐ Tangente
+- `14` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe die Berührpunkte der beiden Tangenten von Q an den Kreis an. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 14 × 14; Punkte M(7|7), Q(2|12); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **(7|12) (2|7)**
+- `15` AFB II · _Mit symbolischen Elementen umgehen_ · Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 88°. Bestimme den Winkel φ bei Q. _(Bild: figur)_ Lösung: **92 °**. Typische Fehler: 88 (tangente-nicht-senkrecht), 272 (winkelsumme).
 - `16` AFB III · _Mit symbolischen Elementen umgehen_ · Der Radius MP und die Tangente in P bilden einen Winkel. Gib seine Größe an. Lösung: **90 °**. Typische Fehler: 180 (tangente-nicht-senkrecht), 45 (tangente-nicht-senkrecht).
-- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade t ist die Tangente im Punkt P. Die Sehne PR bildet mit dem Radius MP den Winkel 28°. Bestimme den Winkel φ zwischen Sehne und Tangente. _(Bild: figur)_ Lösung: **62 °**. Typische Fehler: 28 (tangente-nicht-senkrecht), 118 (tangente-nicht-senkrecht).
+- `17` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade t ist die Tangente im Punkt P. Die Sehne PR bildet mit dem Radius MP den Winkel 22°. Bestimme den Winkel φ zwischen Sehne und Tangente. _(Bild: figur)_ Lösung: **68 °**. Typische Fehler: 22 (tangente-nicht-senkrecht), 112 (tangente-nicht-senkrecht).
 - `18` AFB III · _Argumentieren_ · Begründe, warum der Thaleskreis über MQ den Kreis genau in den Berührpunkten schneidet. Kreuze an.
-  - ☐ Weil der Thaleskreis so groß ist wie der Kreis und ihn deshalb genau zweimal trifft.
   - ☐ Weil MQ eine Tangente ist.
   - ☑ Für Punkte T auf dem Thaleskreis ist ∢MTQ = 90°. Dann steht QT senkrecht auf dem Radius MT.
+  - ☐ Weil der Thaleskreis so groß ist wie der Kreis und ihn deshalb genau zweimal trifft.
   - ☐ Weil Q auf dem Kreis liegt.
-- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne die Tangente in P. Sie soll senkrecht zum Radius MP stehen. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Karogitter 14 × 14; Punkte M(7|7), P(11|4); Strecke durch (7|7) und (11|4); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **zum Beispiel durch (11|4) und (14|8)**
+- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne die Tangente in P. Sie soll senkrecht zum Radius MP stehen. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Karogitter 14 × 14; Punkte M(7|7), P(3|10); Strecke durch (7|7) und (3|10); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **zum Beispiel durch (3|10) und (0|6)**
 - `20` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Von Q geht eine Tangente an den Kreis um M. Sie berührt ihn im Punkt T. Bestimme die Länge der Strecke QT in Kästchen. _(Bild: Karogitter 14 × 14; Punkte M(7|7), Q(12|12), T(7|12); Strecke durch (12|12) und (7|12), Strecke durch (7|7) und (7|12); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **5**.
 - `21` AFB II · _Argumentieren_ · Ida sagt: „Von einem Punkt außerhalb gibt es genau zwei Tangenten an einen Kreis.“ Beurteile die Aussage. Kreuze an.
   - ☑ Stimmt. Der Thaleskreis über MQ schneidet den Kreis in zwei Punkten.
-  - ☐ Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.
   - ☐ Das hängt vom Radius ab.
-- `22` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Q liegt außerhalb des Kreises. Tippe die Punkte an, in denen die Tangenten von Q den Kreis berühren. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 14 × 14; Punkte M(7|7), Q(12|12); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **(7|12) (12|7)**
-- `23` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Konstruiere die Tangente im Punkt P des Kreises. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Karogitter 14 × 14; Punkte M(7|7), P(10|3); Strecke durch (7|7) und (10|3); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **zum Beispiel durch (10|3) und (14|6)**
-- `24` AFB III · _Mit symbolischen Elementen umgehen_ · Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 110°. Bestimme den Winkel φ bei Q. _(Bild: figur)_ Lösung: **70 °**. Typische Fehler: 110 (tangente-nicht-senkrecht), 250 (winkelsumme).
+  - ☐ Stimmt nicht. Das sieht man ohne Begründung an der Zeichnung.
+- `22` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Q liegt außerhalb des Kreises. Tippe die Punkte an, in denen die Tangenten von Q den Kreis berühren. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 14 × 14; Punkte M(7|7), Q(0|8); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **(4|11) (3|4)**
+- `23` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Konstruiere die Tangente im Punkt P des Kreises. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Karogitter 14 × 14; Punkte M(7|7), P(10|11); Strecke durch (7|7) und (10|11); Kreis um (7|7) mit Radius 5 Kästchen)_ Lösung: **zum Beispiel durch (10|11) und (6|14)**
+- `24` AFB III · _Mit symbolischen Elementen umgehen_ · Von Q aus gehen zwei Tangenten an den Kreis um M. Sie berühren ihn in T₁ und T₂. Es ist ∢T₁MT₂ = 101°. Bestimme den Winkel φ bei Q. _(Bild: figur)_ Lösung: **79 °**. Typische Fehler: 101 (tangente-nicht-senkrecht), 259 (winkelsumme).
 
 ## 7.2.6-H1: Ich kann zu den Seiten eines Dreiecks die Höhen einzeichnen.
 
@@ -2565,44 +2565,44 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umkreismittelpunkt ist der Schnit
   - ☐ in der Mitte der längsten Seite
   - ☐ innerhalb des Dreiecks
   - ☑ außerhalb des Dreiecks
-- `06` AFB III · _Argumentieren_ · Mia sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.
-  - ☑ Stimmt. Er liegt auf allen drei Mittelsenkrechten.
-  - ☐ Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.
+- `06` AFB III · _Argumentieren_ · Mia sagt: „Der Umkreismittelpunkt liegt immer im Dreieck.“ Beurteile die Aussage. Kreuze an.
+  - ☑ Stimmt nicht. Beim stumpfwinkligen Dreieck liegt er außerhalb.
   - ☐ Das hängt von der Größe des Dreiecks ab.
-- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Umkreismittelpunkt U des Dreiecks und tippe ihn an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(7|2), B(3|10), C(2|7); Figur mit den Ecken (7|2) (3|10) (2|7))_ Lösung: **(7|7)**
-- `08` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Umkreismittelpunkt U ist eingezeichnet. Bestimme den Radius des Umkreises in Kästchen. _(Bild: Karogitter 14 × 12; Punkte A(10|3), B(11|6), C(2|9), U(6|6); Figur mit den Ecken (10|3) (11|6) (2|9))_ Lösung: **5 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt), 10 (thales-durchmesser).
-- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 47°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **43 °**. Typische Fehler: 47 (basiswinkel-falsch), 86 (basiswinkel-falsch).
-- `10` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo der Umkreismittelpunkt eines rechtwinkligen Dreiecks liegt.
-  - ☑ in der Mitte der längsten Seite
-  - ☐ innerhalb des Dreiecks
-  - ☐ außerhalb des Dreiecks
-- `11` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis durch A, B und C. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(12|6), B(11|9), C(7|11); Figur mit den Ecken (12|6) (11|9) (7|11))_ Lösung: **Kreis um (7|6) mit Radius 5 Kästchen**, zum Beispiel durch (12|6)
-- `12` AFB III · _Argumentieren_ · Elif sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.
-  - ☐ Das hängt von der Größe des Dreiecks ab.
-  - ☑ Stimmt. Er liegt auf allen drei Mittelsenkrechten.
-  - ☐ Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.
-- `13` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Häuser A, B und C bekommen einen gemeinsamen Spielplatz. Er soll von allen gleich weit entfernt sein. Tippe den Ort an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(6|11), B(9|2), C(10|9); Figur mit den Ecken (6|11) (9|2) (10|9))_ Lösung: **(6|6)**
-- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Konstruiere die Mittelsenkrechte von BC mit Zirkel und Lineal. Ordne die Schritte. _(Ordnen; die Karten liegen so da: Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte., Stelle den Zirkel auf mehr als die halbe Länge von BC ein., Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden., Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC.)_ Lösung: **Stelle den Zirkel auf mehr als die halbe Länge von BC ein., Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC., Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden., Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte.**
-- `15` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Umkreis. Sein Mittelpunkt ist der Schnittpunkt der Mittelsenkrechten. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(10|11), B(7|2), C(10|3); Figur mit den Ecken (10|11) (7|2) (10|3))_ Lösung: **Kreis um (7|7) mit Radius 5 Kästchen**, zum Beispiel durch (10|11)
-- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 77°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **13 °**. Typische Fehler: 77 (basiswinkel-falsch), 26 (basiswinkel-falsch).
-- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Umkreismittelpunkt U ist eingezeichnet. Bestimme den Radius des Umkreises in Kästchen. _(Bild: Karogitter 14 × 12; Punkte A(6|1), B(6|11), C(2|3), U(6|6); Figur mit den Ecken (6|1) (6|11) (2|3))_ Lösung: **5 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt), 10 (thales-durchmesser).
-- `18` AFB III · _Argumentieren_ · Mara sagt: „Für den Umkreis braucht man die Winkelhalbierenden.“ Beurteile die Aussage. Kreuze an.
-  - ☐ Das hängt von der Größe des Dreiecks ab.
-  - ☑ Stimmt nicht. Man braucht die Mittelsenkrechten. Die Winkelhalbierenden gehören zum Inkreis.
   - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
-- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Punkt an, der von A, B und C gleich weit entfernt ist. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(8|1), B(3|6), C(4|3); Figur mit den Ecken (8|1) (3|6) (4|3))_ Lösung: **(8|6)**
-- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo der Umkreismittelpunkt eines spitzwinkligen Dreiecks liegt.
+- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Umkreismittelpunkt U des Dreiecks und tippe ihn an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(4|4), B(8|2), C(8|12); Figur mit den Ecken (4|4) (8|2) (8|12))_ Lösung: **(8|7)**
+- `08` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Umkreismittelpunkt U ist eingezeichnet. Bestimme den Radius des Umkreises in Kästchen. _(Bild: Karogitter 14 × 12; Punkte A(5|10), B(3|6), C(12|3), U(8|6); Figur mit den Ecken (5|10) (3|6) (12|3))_ Lösung: **5 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt), 10 (thales-durchmesser).
+- `09` AFB II · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 40°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **50 °**. Typische Fehler: 40 (basiswinkel-falsch), 100 (basiswinkel-falsch).
+- `10` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo der Umkreismittelpunkt eines spitzwinkligen Dreiecks liegt.
   - ☐ außerhalb des Dreiecks
   - ☐ in der Mitte der längsten Seite
   - ☑ innerhalb des Dreiecks
-- `21` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Umkreis des Dreiecks ABC. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(5|2), B(11|2), C(3|6); Figur mit den Ecken (5|2) (11|2) (3|6))_ Lösung: **Kreis um (8|6) mit Radius 5 Kästchen**, zum Beispiel durch (5|2)
+- `11` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis durch A, B und C. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(6|12), B(1|7), C(10|10); Figur mit den Ecken (6|12) (1|7) (10|10))_ Lösung: **Kreis um (6|7) mit Radius 5 Kästchen**, zum Beispiel durch (6|12)
+- `12` AFB III · _Argumentieren_ · Tom sagt: „Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.
+  - ☐ Das hängt von der Größe des Dreiecks ab.
+  - ☑ Stimmt. Er liegt auf allen drei Mittelsenkrechten.
+  - ☐ Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.
+- `13` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Drei Häuser A, B und C bekommen einen gemeinsamen Spielplatz. Er soll von allen gleich weit entfernt sein. Tippe den Ort an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(4|4), B(12|4), C(13|7); Figur mit den Ecken (4|4) (12|4) (13|7))_ Lösung: **(8|7)**
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Konstruiere die Mittelsenkrechte von BC mit Zirkel und Lineal. Ordne die Schritte. _(Ordnen; die Karten liegen so da: Stelle den Zirkel auf mehr als die halbe Länge von BC ein., Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte., Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC., Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden.)_ Lösung: **Stelle den Zirkel auf mehr als die halbe Länge von BC ein., Zeichne um B einen Kreisbogen oberhalb und unterhalb von BC., Zeichne um C mit demselben Radius zwei Bögen, die die ersten schneiden., Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte.**
+- `15` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Umkreis. Sein Mittelpunkt ist der Schnittpunkt der Mittelsenkrechten. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(2|6), B(11|9), C(3|9); Figur mit den Ecken (2|6) (11|9) (3|9))_ Lösung: **Kreis um (7|6) mit Radius 5 Kästchen**, zum Beispiel durch (2|6)
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 45°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **45 °**. Typische Fehler: 90 (basiswinkel-falsch).
+- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Umkreismittelpunkt U ist eingezeichnet. Bestimme den Radius des Umkreises in Kästchen. _(Bild: Karogitter 14 × 12; Punkte A(4|4), B(8|2), C(11|11), U(8|7); Figur mit den Ecken (4|4) (8|2) (11|11))_ Lösung: **5 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt), 10 (thales-durchmesser).
+- `18` AFB III · _Argumentieren_ · Tom sagt: „Für den Umkreis braucht man die Winkelhalbierenden.“ Beurteile die Aussage. Kreuze an.
+  - ☑ Stimmt nicht. Man braucht die Mittelsenkrechten. Die Winkelhalbierenden gehören zum Inkreis.
+  - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
+  - ☐ Das hängt von der Größe des Dreiecks ab.
+- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Punkt an, der von A, B und C gleich weit entfernt ist. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(11|2), B(8|11), C(5|10); Figur mit den Ecken (11|2) (8|11) (5|10))_ Lösung: **(8|6)**
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo der Umkreismittelpunkt eines rechtwinkligen Dreiecks liegt.
+  - ☐ innerhalb des Dreiecks
+  - ☑ in der Mitte der längsten Seite
+  - ☐ außerhalb des Dreiecks
+- `21` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Umkreis des Dreiecks ABC. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 12; Punkte A(9|10), B(1|6), C(11|6); Figur mit den Ecken (9|10) (1|6) (11|6))_ Lösung: **Kreis um (6|6) mit Radius 5 Kästchen**, zum Beispiel durch (9|10)
 - `22` AFB III · _Argumentieren_ · Begründe, warum sich die drei Mittelsenkrechten in einem Punkt schneiden. Kreuze an.
-  - ☐ Weil sie parallel sind.
-  - ☐ Weil das Dreieck gleichseitig ist.
   - ☐ Weil drei Geraden sich immer in einem Punkt schneiden, wenn sie nicht parallel sind.
+  - ☐ Weil das Dreieck gleichseitig ist.
   - ☑ Der Schnittpunkt von zwei ist gleich weit von A, B und C entfernt. Also liegt er auch auf der dritten.
-- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 43°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **47 °**. Typische Fehler: 43 (basiswinkel-falsch), 94 (basiswinkel-falsch).
-- `24` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Mittelsenkrechten von AB und BC sind eingezeichnet. Tippe ihren Schnittpunkt an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(6|2), B(11|7), C(9|11); Gerade durch (6|7) und (5|8), Gerade durch (6|7) und (4|6); Figur mit den Ecken (6|2) (11|7) (9|11))_ Lösung: **(6|7)**
+  - ☐ Weil sie parallel sind.
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC ist γ = 77°. U ist der Umkreismittelpunkt. Die Strecken UA und UB sind gleich lang. Der Winkel ∢AUB ist doppelt so groß wie γ. Bestimme den Winkel ∢UAB. Lösung: **13 °**. Typische Fehler: 77 (basiswinkel-falsch), 26 (basiswinkel-falsch).
+- `24` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Mittelsenkrechten von AB und BC sind eingezeichnet. Tippe ihren Schnittpunkt an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 12; Punkte A(6|1), B(6|11), C(2|3); Gerade durch (6|6) und (5|6), Gerade durch (6|6) und (8|5); Figur mit den Ecken (6|1) (6|11) (2|3))_ Lösung: **(6|6)**
 
 ## 7.2.X3-I1: Ich kann die Winkelhalbierende mit Zirkel und Lineal konstruieren und den Inkreis eines Dreiecks zeichnen.
 
@@ -2635,42 +2635,42 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* I ist von allen Seiten gleich weit en
   - ☐ Das gilt nur im gleichseitigen Dreieck.
   - ☑ Stimmt nicht. Man misst von I senkrecht zu einer Seite.
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 16 × 14; Punkte A(1|1), B(15|1), C(6|13), I(7|5); Figur mit den Ecken (1|1) (15|1) (6|13))_ Lösung: **4 Kästchen**. Typische Fehler: 7 (umkreis-inkreis-verwechselt).
-- `06` AFB III · _Argumentieren_ · Ben sagt: „Der Inkreismittelpunkt ist von allen drei Seiten gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.
+- `06` AFB III · _Argumentieren_ · Ben sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.
   - ☐ Das gilt nur im gleichseitigen Dreieck.
+  - ☑ Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.
+  - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
+- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Inkreismittelpunkt I und tippe ihn an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 8; Punkte A(1|1), B(9|1), C(1|7); Figur mit den Ecken (1|1) (9|1) (1|7))_ Lösung: **(3|3)**
+- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 44°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **112 °**. Typische Fehler: 136 (umkreis-inkreis-verwechselt), 158 (winkelhalbierende-seitenmitte).
+- `09` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Inkreis des Dreiecks mit dem Mittelpunkt I. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 11; Punkte A(1|1), B(13|1), C(1|10), I(4|4); Figur mit den Ecken (1|1) (13|1) (1|10))_ Lösung: **Kreis um (4|4) mit Radius 3 Kästchen**, zum Beispiel durch (4|1)
+- `10` AFB III · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 92°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **136 °**. Typische Fehler: 88 (umkreis-inkreis-verwechselt).
+- `11` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 14 × 7; Punkte A(1|1), B(13|1), C(1|6), I(3|3); Figur mit den Ecken (1|1) (13|1) (1|6))_ Lösung: **2 Kästchen**. Typische Fehler: 3 (umkreis-inkreis-verwechselt).
+- `12` AFB III · _Argumentieren_ · Finn sagt: „Der Inkreis geht durch die drei Ecken.“ Beurteile die Aussage. Kreuze an.
+  - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
+  - ☐ Das gilt nur im gleichseitigen Dreieck.
+  - ☑ Stimmt nicht. Der Inkreis berührt die drei Seiten. Durch die Ecken geht der Umkreis.
+- `13` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein runder Tisch soll so in eine dreieckige Ecke passen, dass er alle drei Wände berührt. Tippe seinen Mittelpunkt an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 16 × 14; Punkte A(1|1), B(15|1), C(6|13); Figur mit den Ecken (1|1) (15|1) (6|13))_ Lösung: **(7|5)**
+- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Konstruiere die Winkelhalbierende des Winkels bei A mit Zirkel und Lineal. Ordne die Schritte. _(Ordnen; die Karten liegen so da: Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius., Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld., Zeichne um A einen Kreisbogen, der beide Schenkel schneidet., Verbinde den Schnittpunkt der Bögen mit dem Scheitel.)_ Lösung: **Zeichne um A einen Kreisbogen, der beide Schenkel schneidet., Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius., Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld., Verbinde den Schnittpunkt der Bögen mit dem Scheitel.**
+- `15` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis um I, der alle drei Seiten berührt. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 7; Punkte A(1|1), B(13|1), C(1|6), I(3|3); Figur mit den Ecken (1|1) (13|1) (1|6))_ Lösung: **Kreis um (3|3) mit Radius 2 Kästchen**, zum Beispiel durch (3|1)
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 62°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **121 °**. Typische Fehler: 118 (umkreis-inkreis-verwechselt), 149 (winkelhalbierende-seitenmitte).
+- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 11 × 14; Punkte A(1|1), B(10|1), C(1|13), I(4|4); Figur mit den Ecken (1|1) (10|1) (1|13))_ Lösung: **3 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt).
+- `18` AFB III · _Argumentieren_ · Lina sagt: „Der Inkreismittelpunkt ist von allen drei Seiten gleich weit entfernt.“ Beurteile die Aussage. Kreuze an.
   - ☑ Stimmt. Er liegt auf allen drei Winkelhalbierenden.
   - ☐ Stimmt nicht. Das sieht man an jedem gezeichneten Beispiel.
-- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Inkreismittelpunkt I und tippe ihn an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 10 × 8; Punkte A(1|1), B(9|1), C(1|7); Figur mit den Ecken (1|1) (9|1) (1|7))_ Lösung: **(3|3)**
-- `08` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 76°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **128 °**. Typische Fehler: 104 (umkreis-inkreis-verwechselt), 142 (winkelhalbierende-seitenmitte).
-- `09` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Inkreis des Dreiecks mit dem Mittelpunkt I. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 11 × 14; Punkte A(1|1), B(10|1), C(10|13), I(7|4); Figur mit den Ecken (1|1) (10|1) (10|13))_ Lösung: **Kreis um (7|4) mit Radius 3 Kästchen**, zum Beispiel durch (7|1)
-- `10` AFB III · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 68°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **124 °**. Typische Fehler: 112 (umkreis-inkreis-verwechselt), 146 (winkelhalbierende-seitenmitte).
-- `11` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 14 × 7; Punkte A(1|1), B(13|1), C(1|6), I(3|3); Figur mit den Ecken (1|1) (13|1) (1|6))_ Lösung: **2 Kästchen**. Typische Fehler: 3 (umkreis-inkreis-verwechselt).
-- `12` AFB III · _Argumentieren_ · Lena sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.
-  - ☑ Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.
-  - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
   - ☐ Das gilt nur im gleichseitigen Dreieck.
-- `13` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein runder Tisch soll so in eine dreieckige Ecke passen, dass er alle drei Wände berührt. Tippe seinen Mittelpunkt an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 6 × 5; Punkte A(1|1), B(5|1), C(1|4); Figur mit den Ecken (1|1) (5|1) (1|4))_ Lösung: **(2|2)**
-- `14` AFB II · _Mit symbolischen Elementen umgehen_ · Konstruiere die Winkelhalbierende des Winkels bei A mit Zirkel und Lineal. Ordne die Schritte. _(Ordnen; die Karten liegen so da: Zeichne um A einen Kreisbogen, der beide Schenkel schneidet., Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld., Verbinde den Schnittpunkt der Bögen mit dem Scheitel., Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius.)_ Lösung: **Zeichne um A einen Kreisbogen, der beide Schenkel schneidet., Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius., Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld., Verbinde den Schnittpunkt der Bögen mit dem Scheitel.**
-- `15` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis um I, der alle drei Seiten berührt. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 10 × 8; Punkte A(1|1), B(9|1), C(9|7), I(7|3); Figur mit den Ecken (1|1) (9|1) (9|7))_ Lösung: **Kreis um (7|3) mit Radius 2 Kästchen**, zum Beispiel durch (7|1)
-- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 90°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **135 °**. Typische Fehler: 90 (umkreis-inkreis-verwechselt).
-- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 14 × 11; Punkte A(1|1), B(13|1), C(1|10), I(4|4); Figur mit den Ecken (1|1) (13|1) (1|10))_ Lösung: **3 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt).
-- `18` AFB III · _Argumentieren_ · Lina sagt: „Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.“ Beurteile die Aussage. Kreuze an.
-  - ☑ Stimmt nicht. Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.
-  - ☐ Stimmt. Das sieht man an jedem gezeichneten Beispiel.
-  - ☐ Das gilt nur im gleichseitigen Dreieck.
-- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Punkt an, der von allen drei Seiten des Dreiecks gleich weit entfernt ist. _(Gitterzeichnen, einen Punkt antippen; Karogitter 8 × 10; Punkte A(1|1), B(7|1), C(1|9); Figur mit den Ecken (1|1) (7|1) (1|9))_ Lösung: **(3|3)**
-- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Paul will den Inkreis eines Dreiecks zeichnen. Kreuze an, welche Linien es dafür zuerst braucht.
-  - ☑ zwei Winkelhalbierende
-  - ☐ die Linien von den Ecken zu den Seitenmitten
+- `19` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Punkt an, der von allen drei Seiten des Dreiecks gleich weit entfernt ist. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 11; Punkte A(1|1), B(13|1), C(1|10); Figur mit den Ecken (1|1) (13|1) (1|10))_ Lösung: **(4|4)**
+- `20` AFB II · _Mit symbolischen Elementen umgehen_ · Lena will den Inkreis eines Dreiecks zeichnen. Kreuze an, welche Linien es dafür zuerst braucht.
   - ☐ zwei Mittelsenkrechten
+  - ☑ zwei Winkelhalbierende
   - ☐ zwei Höhen
-- `21` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 11 × 14; Punkte A(1|1), B(10|1), C(1|13), I(4|4); Figur mit den Ecken (1|1) (10|1) (1|13))_ Lösung: **3 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt).
+  - ☐ die Linien von den Ecken zu den Seitenmitten
+- `21` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · I ist der Inkreismittelpunkt. Bestimme den Radius des Inkreises in Kästchen. _(Bild: Karogitter 14 × 11; Punkte A(1|1), B(13|1), C(1|10), I(4|4); Figur mit den Ecken (1|1) (13|1) (1|10))_ Lösung: **3 Kästchen**. Typische Fehler: 4 (umkreis-inkreis-verwechselt).
 - `22` AFB III · _Argumentieren_ · Begründe, warum sich die drei Winkelhalbierenden in einem Punkt schneiden. Kreuze an.
-  - ☐ Das ist Zufall.
-  - ☐ Weil das Dreieck rechtwinklig ist.
-  - ☐ Weil sie zur Seitenmitte gehen. Die drei Seitenmitten liegen immer um einen gemeinsamen Punkt.
   - ☑ Der Schnittpunkt von zwei ist von allen drei Seiten gleich weit entfernt. Also liegt er auch auf der dritten.
-- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 100°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **140 °**. Typische Fehler: 80 (umkreis-inkreis-verwechselt).
-- `24` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Mittelpunkt des Inkreises an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 14 × 7; Punkte A(1|1), B(13|1), C(1|6); Figur mit den Ecken (1|1) (13|1) (1|6))_ Lösung: **(3|3)**
+  - ☐ Das ist Zufall.
+  - ☐ Weil sie zur Seitenmitte gehen. Die drei Seitenmitten liegen immer um einen gemeinsamen Punkt.
+  - ☐ Weil das Dreieck rechtwinklig ist.
+- `23` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 52°. I ist der Inkreismittelpunkt. Bestimme den Winkel ∢AIB. Lösung: **116 °**. Typische Fehler: 128 (umkreis-inkreis-verwechselt), 154 (winkelhalbierende-seitenmitte).
+- `24` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Tippe den Mittelpunkt des Inkreises an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 6 × 5; Punkte A(1|1), B(5|1), C(1|4); Figur mit den Ecken (1|1) (5|1) (1|4))_ Lösung: **(2|2)**
 
 ## 7.3.1-V1: Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.
 
@@ -2928,7 +2928,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Brüche als Vorzahlen addierst du wie
   - ☐ Stimmt nicht. Richtig ist −2x + 5.
   - ☐ Stimmt nicht. Richtig ist 5x − 1.
   - ☐ Stimmt nicht. Richtig ist 2x − 1.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 1,5x + 2 − 3,5x − 3 = −2x − 1.
   - ☐ Stimmt nicht. Richtig ist −3x.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen: ▢x − 8 + 3x + ▢ = 7x + 1 Lösung: a = **4**, b = **9**
 - `06` AFB III · _Argumentieren_ · Begründe, warum sich der Term 3x + 2 nicht weiter zusammenfassen lässt.
@@ -3047,7 +3047,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die Zahlen miteinander mal. Di
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Kiste sind 10 Flaschen. / Jede Flasche kostet x Euro. / Mia kauft 6 Kisten. / Gib den Preis in Euro als ein Produkt an. _(Bild: Rechteck: Höhe 6, Breite 10x)_ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **60x**. Typische Fehler: 16x (1x1-addiert), 10x (sach-schritt-vergessen).
 - `06` AFB III · _Argumentieren_ · Elif rechnet: 5x · 6 = 30x. / Beurteile die Rechnung.
   - ☐ Stimmt nicht. / Richtig ist 5x + 6.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 5x · 6 = 30x.
   - ☐ Stimmt nicht. / Richtig ist 11x.
 
 ### M · Mittleres Niveau (Realschulabschluss)

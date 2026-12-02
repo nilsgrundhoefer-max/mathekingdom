@@ -3,7 +3,7 @@
 // Achsen beginnen bei 0 und haben gleiche Schritte (Ausnahme: bewusst täuschende Diagramme in V2 auf M und E),
 // halbe Bilder im Bilddiagramm erst ab M, Bündeln der Strichliste auf F und G von selbst, ab M selbst.
 
-import { sechs, zahl, auswahl, opt, luecken, sach, teil, tabelle, L, Z, B, frage, h1, h2, h3, zz, wahl, mische, suche, summe, kind, zweiKinder, U,
+import { sechs, reihum, zahl, auswahl, opt, luecken, sach, teil, tabelle, L, Z, B, frage, h1, h2, h3, zz, wahl, mische, suche, summe, kind, zweiKinder, U,
   HILFSZAHL, er, Er, strichlisteAnlegen, zeichnen, aufgaben } from '../werkzeug.mjs';
 
 const ID = (uk, kurz) => `5.1.${uk}-${kurz}`;
@@ -1008,7 +1008,7 @@ function umfragen() {
     ['Wie findest du die Schule?', 'Jedes Kind antwortet mit eigenen Worten. Gleiche Antworten sind selten.'],
     ['Was machst du am Wochenende?', 'Jedes Kind macht viele verschiedene Dinge.'],
   ];
-  const klareFrage = (n, k) => () => { const u = kleinUmfrage(), unklar = mische(UNKLAR).slice(0, k - 1);
+  const klareFrage = (n, k) => () => { const u = umfrage(reihum(UMFRAGEN)), unklar = mische(UNKLAR).slice(0, k - 1);
     return auswahl(Z(`${kind()} will eine Umfrage mit Strichliste machen.`, 'Welche Frage eignet sich dafür am besten?'), [opt(u.frage, true), ...unklar.map(([f]) => opt(f, false, 'umfrage-unpassend'))],
       hil(n, 'Gut ist eine Frage, auf die jedes Kind genau eine von wenigen Antworten gibt.', 'Bei „Welche Farbe magst du am liebsten?“ gibt es wenige Antworten.', 'Bei welcher Frage kannst du die Antworten in Zeilen zählen?')); };
 
