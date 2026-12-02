@@ -23,7 +23,7 @@ export function zunahme6() {
   const hW = (n) => H(n, 'Zähle die Grade von der einen Säule zur anderen. Zähle über die Null hinweg.', 'Von −2 °C bis 3 °C: 2 Grad bis zur Null und 3 Grad weiter, zusammen 5 Grad.', 'Zähle erst bis zur Null. Zähle dann weiter bis zur zweiten Säule.');
   sechs(Z1, 'F', [
     () => { const a = -zz(1, 7), b = zz(1, 8), [t1, t2] = wahl(STUNDEN.slice(0, 2)), { d, rechnung, fehler } = aenderung(Q(a), Q(b));
-      return antwort(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(0), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: 'Grad', bild: thermo(-10, 10, 1, 5, [a, t1], [b, t2]) }); },
+      return antwort(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(0), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: '°C', bild: thermo(-10, 10, 1, 5, [a, t1], [b, t2]) }); },
     () => { const a = zz(1, 6), s = zz(a + 1, 9), b = a - s;
       return antwort(Z(`Das Thermometer zeigt die Temperatur am Abend.`, `In der Nacht wird es ${s} Grad kälter.`, 'Gib die Temperatur in der Nacht an.'), b, 'd', [[-b, 'vorzeichen-vergessen'], [a + s, 'richtung-vertauscht']],
         H(0, 'Kälter heißt: Die Säule geht nach unten.', 'Von 2 °C aus 5 Grad kälter: 2 Grad bis zur Null, 3 Grad weiter. Das sind −3 °C.', 'Zähle von der Säule aus nach unten. Zähle über die Null hinweg.'), [BILD(zt(a)), `${a} − ${s} = ${zt(b)}`], { einheit: '°C', bild: thermo(-10, 10, 1, 5, a) }); },
@@ -36,7 +36,7 @@ export function zunahme6() {
         H(0, 'Zähle die Schritte über die Null hinweg.', 'Von −3 bis 4: 3 Schritte bis zur Null und 4 Schritte weiter, zusammen 7.', 'Zähle erst bis zur Null. Zähle dann weiter bis zum zweiten Punkt.'), [rechnung], { bild: ZG({ punkte: [a, b] }) }); },
     () => { const a = -zz(1, 4), b = -zz(5, 9), [t1, t2] = wahl(STUNDEN.slice(2)), { d, rechnung, fehler } = aenderung(Q(a), Q(b));
       return antwort(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Bestimme, um wie viel Grad es kälter geworden ist.'), d, 'd', fehler,
-        H(0, 'Beide Temperaturen sind unter null. Zähle die Striche zwischen den beiden Säulen.', 'Von −2 °C bis −7 °C sind es 5 Grad.', 'Zähle von der höheren Säule nach unten bis zur niedrigeren.'), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: 'Grad', bild: thermo(-10, 10, 1, 5, [a, t1], [b, t2]) }); },
+        H(0, 'Beide Temperaturen sind unter null. Zähle die Striche zwischen den beiden Säulen.', 'Von −2 °C bis −7 °C sind es 5 Grad.', 'Zähle von der höheren Säule nach unten bis zur niedrigeren.'), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: '°C', bild: thermo(-10, 10, 1, 5, [a, t1], [b, t2]) }); },
     () => { const a = -zz(2, 7), b = zz(1, 6), { d } = aenderung(Q(a), Q(b)), ab = Math.abs(b + a), [t1, t2] = wahl(STUNDEN.slice(0, 2));
       if (ab === 0 || ab === d[0]) return null;
       return auswahl(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Kreuze die passende Änderung an.'), [opt(`${d[0]} Grad wärmer`, true), opt(`${ab} Grad wärmer`, false, 'abstand-ueber-null'), opt(`${d[0]} Grad kälter`, false, 'richtung-vertauscht')],
@@ -44,9 +44,9 @@ export function zunahme6() {
   ]);
   sechs(Z1, 'G', [
     () => { const a = -zz(3, 18), b = zz(2, 25), { d, rechnung, fehler } = aenderung(Q(a), Q(b));
-      return antwort(Z(`Morgens zeigt das Thermometer ${zt(a)} °C, mittags ${b} °C.`, 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(1), [rechnung], { einheit: 'Grad' }); },
+      return antwort(Z(`Morgens zeigt das Thermometer ${zt(a)} °C, mittags ${b} °C.`, 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(1), [rechnung], { einheit: '°C' }); },
     () => { const a = -2 * zz(1, 9), b = 2 * zz(1, 12), { d, rechnung, fehler } = aenderung(Q(a), Q(b)), [t1, t2] = wahl(STUNDEN.slice(0, 2));
-      return antwort(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Ein Strich bedeutet 2 Grad.', 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', [...fehler, [d[0] / 2, 'strahl-einerschritte']], hW(1), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: 'Grad', bild: thermo(-20, 30, 2, 10, [a, t1], [b, t2]) }); },
+      return antwort(Z(`Die Thermometer zeigen die Temperatur ${t1} und ${t2}.`, 'Ein Strich bedeutet 2 Grad.', 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', [...fehler, [d[0] / 2, 'strahl-einerschritte']], hW(1), [BILD(zt(a), { name: t1 }), BILD(zt(b), { name: t2 }), rechnung], { einheit: '°C', bild: thermo(-20, 30, 2, 10, [a, t1], [b, t2]) }); },
     () => { const s = zz(-5, 3), p1 = -zz(4, 8), p2 = zz(2, 7), z = s + p1 + p2;
       if (s + p1 < -10 || z > 10 || s === 0) return null;
       return antwort(Z('Schau auf die Zahlengerade.', 'Der Weg startet beim Punkt und folgt den Pfeilen.', 'Gib die Zahl an, bei der der Weg endet.'), z, 'd', [[s - p1 - p2, 'richtung-vertauscht'], [-z, 'vorzeichen-vergessen'], [s + p1, 'sach-schritt-vergessen']],
@@ -70,7 +70,7 @@ export function zunahme6() {
     () => { const a = D(-zz(11, 95)), b = D(zz(11, 95)), [t1, t2] = wahl(STUNDEN.slice(0, 2)), { d, rechnung, fehler } = aenderung(a, b);
       if (istGanz(a) || istGanz(b)) return null;
       return antwort(Z(`${t1[0].toUpperCase()}${t1.slice(1)} sind es ${dt(a)} °C, ${t2} ${dt(b)} °C.`, 'Bestimme, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler,
-        H(2, 'Über die Null hinweg addierst du die beiden Abstände zur Null.', 'Rechne die höhere minus die tiefere Temperatur.'), [rechnung], { einheit: 'Grad' }); },
+        H(2, 'Über die Null hinweg addierst du die beiden Abstände zur Null.', 'Rechne die höhere minus die tiefere Temperatur.'), [rechnung], { einheit: '°C' }); },
     () => { const s = zz(-15, 15), z = zz(-18, 18), p = z - s;
       if (s === 0 || z === 0 || Math.abs(p) < 4 || s % 10 === 0 || z % 10 === 0 || Math.sign(s) === Math.sign(z)) return null;
       return antwort(Z(`Ein Pfeil an der Zahlengeraden startet bei ${dt(D(s))} und endet bei ${dt(D(z))}.`, 'Gib die Änderung mit Vorzeichen an.', 'Ein Pfeil nach rechts bekommt ein Plus, ein Pfeil nach links ein Minus.'), D(p), 'd',
@@ -89,7 +89,7 @@ export function zunahme6() {
     () => { const a = -zz(5, 20), b = zz(3, 25), m = D(5 * zz(1, 9), 2), A = plus(Q(a), neg(m)), { d, rechnung, fehler } = aenderung(A, Q(b));
       if (!istDezimal(A, 2)) return null;
       return antwort(Z(`In einer Kühlkammer sind es ${dt(A)} °C.`, `Draußen sind es ${b} °C.`, 'Bestimme den Temperaturunterschied.'), d, 'd', fehler,
-        H(2, 'Rechne die höhere minus die tiefere Temperatur.', 'Über die Null hinweg addierst du die Abstände zur Null.'), [rechnung], { einheit: 'Grad' }); },
+        H(2, 'Rechne die höhere minus die tiefere Temperatur.', 'Über die Null hinweg addierst du die Abstände zur Null.'), [rechnung], { einheit: '°C' }); },
   ]);
   sechs(Z1, 'E', [
     () => { const s = D(zz(11, 95)), z = D(-zz(11, 95));
@@ -146,7 +146,7 @@ export function zunahme6() {
       return antwort(Z(`Ein Fisch schwimmt ${t} m unter der Wasseroberfläche.`, `Eine Möwe fliegt ${h} m darüber.`, 'Berechne den Höhenunterschied zwischen Fisch und Möwe.'), d, 'd', fehler,
         H(1, 'Die Wasseroberfläche hat die Höhe 0 m. Über die Null hinweg addierst du die Abstände.', '20 m unter und 30 m über dem Wasser: 20 + 30 = 50.', 'Rechne den Abstand des Fisches zur 0 plus den Abstand der Möwe zur 0.'), [rechnung], { einheit: 'm' }); },
     () => { const a = -zz(5, 25), b = zz(1, 15), [o, z1, z2] = [wahl(['In Moskau', 'In Kiruna', 'In Helsinki']), wahl(['6 Uhr', '7 Uhr']), wahl(['14 Uhr', '15 Uhr'])], { d, rechnung, fehler } = aenderung(Q(a), Q(b));
-      return antwort(Z(`${o} sind es um ${z1} ${zt(a)} °C.`, `Um ${z2} sind es ${b} °C.`, 'Berechne, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(1), [rechnung], { einheit: 'Grad' }); },
+      return antwort(Z(`${o} sind es um ${z1} ${zt(a)} °C.`, `Um ${z2} sind es ${b} °C.`, 'Berechne, um wie viel Grad es wärmer geworden ist.'), d, 'd', fehler, hW(1), [rechnung], { einheit: '°C' }); },
     () => { const u = -zz(1, 3), o = zz(3, 12), { d, rechnung, fehler } = aenderung(Q(u), Q(o));
       return antwort(Z(`Lea steigt im Stockwerk ${zt(u)} in den Aufzug.`, `Sie fährt in das Stockwerk ${o}.`, 'Bestimme, um wie viele Stockwerke sie nach oben fährt.'), d, 'd', fehler,
         H(1, 'Zähle über das Erdgeschoss (0) hinweg.', 'Von −2 bis 5: 2 Stockwerke bis zum Erdgeschoss und 5 weiter, zusammen 7.', 'Rechne Ziel minus Start.'), [rechnung], { bild: gerade(-5, 15, 1, 5, { punkte: [u, o] }) }); },
@@ -169,7 +169,7 @@ export function zunahme6() {
         H(2, 'Aufsteigen heißt plus. Unter Wasser ist die Höhe negativ.', 'Rechne die Tiefe mit Minus plus die Strecke nach oben.'), [`${dt(neg(t))} + ${dt(s)} = ${dt(b)}`], { einheit: 'm' }); },
     () => { const a = D(-zz(11, 95)), b = D(zz(11, 95)), { d, rechnung, fehler } = aenderung(a, b), [o1, o2] = mische(['Oslo', 'Rom', 'Kiruna', 'Madrid']).slice(0, 2);
       if (istGanz(a) || istGanz(b)) return null;
-      return antwort(Z(`An einem Wintertag sind es in ${o1} ${dt(a)} °C, in ${o2} ${dt(b)} °C.`, 'Berechne den Temperaturunterschied.'), d, 'd', fehler, H(2, 'Rechne die höhere minus die tiefere Temperatur.', 'Über die Null hinweg addierst du die Abstände zur Null.'), [rechnung], { einheit: 'Grad' }); },
+      return antwort(Z(`An einem Wintertag sind es in ${o1} ${dt(a)} °C, in ${o2} ${dt(b)} °C.`, 'Berechne den Temperaturunterschied.'), d, 'd', fehler, H(2, 'Rechne die höhere minus die tiefere Temperatur.', 'Über die Null hinweg addierst du die Abstände zur Null.'), [rechnung], { einheit: '°C' }); },
     () => { const a = D(zz(1005, 4995), 2), s1 = D(zz(5005, 9995), 2), e = D(zz(1005, 2995), 2), b = plus(minus(a, s1), e);
       if ([a, s1, e].some((x) => x[1] !== 100) || vgl(minus(a, s1), Q(0)) >= 0 || vgl(b, Q(0)) === 0) return null;
       return antwort(Z('Hier siehst du einen Kontoauszug.', 'Berechne den neuen Kontostand.'), b, 'd', [[minus(a, s1), 'sach-schritt-vergessen'], [neg(b), 'vorzeichen-vergessen'], [minus(plus(a, s1), e), 'richtung-vertauscht']],

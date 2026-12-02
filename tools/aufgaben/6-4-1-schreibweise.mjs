@@ -101,7 +101,7 @@ export function dezimalschreibweise6() {
       return dezimal(`Schreibe als Dezimalzahl: ${e} Einer und ${k} Zehntausendstel.`, lsg, dfe(lsg, [[`${e},0${k}`, 'stellenwert'], [`${e}${k}`, 'dezimal-stelle']]), h1('1000 Zehntausendstel sind ein Zehntel. Schreibe die Zehntausendstel mit vier Stellen nach dem Komma.'), { nachweis: [`${e} Einer + ${k} Zehntausendstel = ${lsg}`] }); },
     () => { const h = zz(1, 4), t = zz(5, 9), lsg = `0,${h}${h + t > 9 ? 0 : h + t}${t}`;
       if (h + t > 9) return null;
-      return dezimal(Z('Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer.', `Die Zehntel und die Hundertstel haben dieselbe Ziffer ${h}.`.replace(/dieselbe Ziffer \d/, 'verschiedene Ziffern'), `Die Zehntel sind ${h}, die Tausendstel sind ${t}.`, 'Die Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln.', 'Gib die Zahl an.'), lsg, dfe(lsg, [[`0,${h}${t}${h + t}`, 'stellenwert'], [`0,${t}${h + t}${h}`, 'stellenwert']]),
+      return dezimal(Z('Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer.', `Die Zehntel sind ${h}, die Tausendstel sind ${t}.`, 'Die Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln.', 'Gib die Zahl an.'), lsg, dfe(lsg, [[`0,${h}${t}${h + t}`, 'stellenwert'], [`0,${t}${h + t}${h}`, 'stellenwert']]),
         h1('Zeichne eine Stellenwerttafel mit den Spalten E, z, h und t. Trage die Ziffern Schritt für Schritt ein.'), { nachweis: [`${h} + ${t} = ${h + t}`, `${h} Zehntel + ${h + t} Hundertstel + ${t} Tausendstel = ${lsg}`] }); },
   ]);
 

@@ -3,7 +3,7 @@
 // Grilling mit Nils (2026-11-25), Niveauübersicht K02: Ortslinien auf G nur Kreis und Mittelsenkrechte, die Winkelhalbierende
 // als Ortslinie ab M. E: Ortslinien mit zwei Bedingungen einschließlich Mittelparallele, Fehlersuche, Zirkel und Lineal.
 // Am Karogitter liegen alle Lösungen auf Gitterpunkten: Winkelhalbierende mit ganzzahliger Richtung, Kreise mit r = 5.
-import { sechs } from '../werkzeug.mjs';
+import { sechs, reihum } from '../werkzeug.mjs';
 import { zz, wahl, suche, mische, figur, plus, dir, drehe, cm, WERT, GESUCHT, NAME, H, grad, zahl, auswahl, opt, luecken, lk, Z, ordnen, FIG, R, winkelFuer, drehFuer, kind, gitterPunkte, gitterLinie, gitterKreis, gitterBild, GT, PT, LN, FG, dreieckAus, dreieckBild, kuerze } from './7-2-figur.mjs';
 
 const O1 = '7.2.7-O1', O2 = '7.2.7-O2', X2 = '7.2.X2-U1', X3 = '7.2.X3-I1';
@@ -213,7 +213,7 @@ function umkreis() {
       [opt({ spitz: 'innerhalb des Dreiecks', recht: 'in der Mitte der längsten Seite', stumpf: 'außerhalb des Dreiecks' }[a], true), ...['innerhalb des Dreiecks', 'in der Mitte der längsten Seite', 'außerhalb des Dreiecks'].filter((x) => x !== { spitz: 'innerhalb des Dreiecks', recht: 'in der Mitte der längsten Seite', stumpf: 'außerhalb des Dreiecks' }[a]).map((x) => opt(x, false, 'innen-aussen-verwechselt'))],
       H('E', 'Beim rechtwinkligen Dreieck hilft der Thaleskreis.'), { nachweis: [{ art: 'umkreislage', dreieck: a }] }); };
   const msMitZirkel = (P = 'A', Q = 'B') => ordnen(`Konstruiere die Mittelsenkrechte von ${P}${Q} mit Zirkel und Lineal. Ordne die Schritte.`, [`Stelle den Zirkel auf mehr als die halbe Länge von ${P}${Q} ein.`, `Zeichne um ${P} einen Kreisbogen oberhalb und unterhalb von ${P}${Q}.`, `Zeichne um ${Q} mit demselben Radius zwei Bögen, die die ersten schneiden.`, 'Verbinde die beiden Schnittpunkte. Das ist die Mittelsenkrechte.'], H('E', 'Beide Bögen brauchen denselben Radius.'));
-  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = wahl([
+  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = reihum([
     ['Der Umkreismittelpunkt liegt immer im Dreieck.', false, 'Beim stumpfwinkligen Dreieck liegt er außerhalb.', 'innen-aussen-verwechselt'],
     ['Der Umkreismittelpunkt ist von allen drei Ecken gleich weit entfernt.', true, 'Er liegt auf allen drei Mittelsenkrechten.', 'umkreis-inkreis-verwechselt'],
     ['Für den Umkreis braucht man die Winkelhalbierenden.', false, 'Man braucht die Mittelsenkrechten. Die Winkelhalbierenden gehören zum Inkreis.', 'umkreis-inkreis-verwechselt'],
@@ -254,7 +254,7 @@ function inkreis() {
   const kreis = (text) => { const t = inkreisDreieck();
     return gitterKreis(text, t.g({ punkte: [PT('A', ...t.A), PT('B', ...t.B), PT('C', ...t.C), PT('I', ...t.I)] }), t.I, t.r, t.T, [[{ r: t.r + 1 }, 'umkreis-inkreis-verwechselt']], H('E', 'Der Radius ist der Abstand von I zu einer Seite, senkrecht gemessen.'), { nachweis: [{ art: 'kreisGitter', r: t.r }, { art: 'ort', bedingungen: [{ art: 'inkreis', ecken: [t.A, t.B, t.C] }] }] }); };
   const whMitZirkel = (E = null) => ordnen(E ? `Konstruiere die Winkelhalbierende des Winkels bei ${E} mit Zirkel und Lineal. Ordne die Schritte.` : 'Konstruiere die Winkelhalbierende eines Winkels mit Zirkel und Lineal. Ordne die Schritte.', [E ? `Zeichne um ${E} einen Kreisbogen, der beide Schenkel schneidet.` : 'Zeichne um den Scheitel einen Kreisbogen, der beide Schenkel schneidet.', 'Zeichne um die beiden Schnittpunkte Bögen mit demselben Radius.', 'Die beiden Bögen schneiden sich in einem Punkt im Winkelfeld.', 'Verbinde den Schnittpunkt der Bögen mit dem Scheitel.'], H('E', 'Der erste Bogen geht um den Scheitel.'));
-  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = wahl([
+  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = reihum([
     ['Der Inkreismittelpunkt kann außerhalb des Dreiecks liegen.', false, 'Er liegt immer innen, denn die Winkelhalbierenden verlaufen im Dreieck.', 'innen-aussen-verwechselt'],
     ['Der Inkreis geht durch die drei Ecken.', false, 'Der Inkreis berührt die drei Seiten. Durch die Ecken geht der Umkreis.', 'umkreis-inkreis-verwechselt'],
     ['Der Inkreismittelpunkt ist von allen drei Seiten gleich weit entfernt.', true, 'Er liegt auf allen drei Winkelhalbierenden.', 'umkreis-inkreis-verwechselt'],

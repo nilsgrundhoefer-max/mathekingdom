@@ -30,9 +30,10 @@ function masse(g) {
     zurueck: (px, py) => [px / u - rl + x0, y1 - (py / u - ro)] };
 }
 // Eine Gerade durch a und b, bis zum Rand des Gitters verlängert. strahl: nur über b hinaus.
-function bisZumRand(g, a, b, strahl = false) {
+// Version 0.91 (Audit L040): Gezeichnet läuft die Linie bis über den Bildrand (ueber = 1,5), damit eine Gerade kein sichtbares Ende hat.
+function bisZumRand(g, a, b, strahl = false, ueber = 0.6) {
   const d = [b[0] - a[0], b[1] - a[1]], grenzen = [];
-  const r = bereich(g), lo = r.x0 - 0.6, hx = r.x1 + 0.6, ly = r.y0 - 0.6, hy = r.y1 + 0.6;
+  const r = bereich(g), lo = r.x0 - ueber, hx = r.x1 + ueber, ly = r.y0 - ueber, hy = r.y1 + ueber;
   for (const [i, lim] of [[0, lo], [0, hx], [1, ly], [1, hy]]) if (d[i] !== 0) grenzen.push((lim - a[i]) / d[i]);
   const drin = grenzen.filter((t) => { const x = a[0] + t * d[0], y = a[1] + t * d[1]; return x >= lo - 1e-9 && x <= hx + 1e-9 && y >= ly - 1e-9 && y <= hy + 1e-9; }).sort((p, q) => p - q);
   const t0 = strahl ? 0 : drin[0], t1 = drin.at(-1);
@@ -40,7 +41,7 @@ function bisZumRand(g, a, b, strahl = false) {
 }
 const VERSATZ = { ro: [0.3, 0.32], lo: [-0.3, 0.32], ru: [0.3, -0.42], lu: [-0.3, -0.42], o: [0, 0.42], u: [0, -0.5], r: [0.42, -0.05], l: [-0.42, -0.05] };
 function linieSvg(g, m, l, klasse = '', namensort = null) {
-  const [p, q] = l.art === 'strecke' ? [l.a, l.b] : bisZumRand(g, l.a, l.b, l.art === 'strahl');
+  const [p, q] = l.art === 'strecke' ? [l.a, l.b] : bisZumRand(g, l.a, l.b, l.art === 'strahl', 1.5);
   const teile = [s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(q[0]), y2: m.Y(q[1]), class: `linie ${l.art}${l.stil ? ` ${l.stil}` : ''}${klasse ? ` ${klasse}` : ''}` })];
   // Strecke und Strahl zeigen ihre Endpunkte als kleine Querstriche.
   const d = [q[0] - p[0], q[1] - p[1]], len = Math.hypot(d[0], d[1]) || 1, n = [-d[1] / len * 0.16, d[0] / len * 0.16];

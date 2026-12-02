@@ -8,6 +8,25 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.91 vom 02.12.2026
+
+### Schüler
+
+- Antworten wie „Stimmt.“ nennen jetzt kurz den Grund.
+- Ein Wort, das du antippst, wird direkt darunter erklärt. Die Erklärung verdeckt nichts mehr.
+- Bei Heftaufgaben steht nur noch: „Heftaufgabe: Gib danach nur dein Ergebnis ein.“
+- Temperaturen stehen in °C.
+- Bei Sachaufgaben mit fehlender Angabe kommt Teil b erst nach Teil a.
+- Die Lösung steht in derselben Form wie die Aufgabe, zum Beispiel als gemischte Zahl.
+
+### Lehrkraft
+
+- Reste aus dem Audit aus Schülersicht (ADR 0074), alle außer L167.
+- Schwierige Aufgaben auf E mit mehreren Schritten haben jetzt einen ersten Schritt als Hilfe.
+- Aufgaben, die sich nur im Namen unterschieden, sind ersetzt. Ein Test findet solche Dubletten.
+- Bilder: Geraden bis zum Rand, Raster bei Ansichten zugeschnitten, kein verdeckter Würfel auf G, Gradnetz ohne Text auf dem Nullmeridian.
+- Zwölf lange Aufgabentexte gekürzt.
+
 ## 0.90 vom 02.12.2026
 
 ### Schüler

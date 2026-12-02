@@ -4,6 +4,7 @@
 // E2: Stichproben beurteilen, auf allen Stufen als Auswahl. F und G einfache Fragen, M plant mit Hilfe, E begründet und schlägt Besseres vor.
 
 import { zz, wahl, mische, Z, opt, auswahl, kind, sechs, H, FREI, zahl, tabelle, LU, daten, summe, umfrage, ZAEHL, KENN, URTEIL, WERT } from './6-8-daten.mjs';
+import { reihum } from '../werkzeug.mjs';
 
 const E1 = '6.8.1-E1', E2 = '6.8.1-E2';
 // Urliste mit gegebenen Anzahlen, gemischt.
@@ -174,7 +175,7 @@ export function erheben6() {
   sechs(E2, 'M', [nurEine('M', true), planen('M'), jeKlasse('M'), verein('M', true), planen('M'), wenFragen('M', true)]);
 
   // E: begründen und besseren Vorschlag wählen. Mit heft: zuerst im Heft einen eigenen Vorschlag schreiben.
-  const besser = (n, heft = false) => () => { const kn = kind(), [plan, gut, schlecht] = wahl([
+  const besser = (n, heft = false) => () => { const kn = kind(), [plan, gut, schlecht] = reihum([
     ['fragt nur seine Fußballmannschaft, wie die Kinder der Schule zur Schule kommen.', 'Aus jeder Klasse einige Kinder zufällig auslosen und fragen.', ['Die ganze Fußballmannschaft zweimal fragen.', 'Nur die Kinder fragen, die mit dem Rad kommen.', 'Die Lehrkräfte fragen, wie die Kinder kommen.']],
     ['fragt morgens am Fahrradständer 30 Kinder, wie sie zur Schule kommen.', 'Morgens an allen Eingängen und an der Bushaltestelle einige Kinder fragen.', ['Am Fahrradständer 60 Kinder fragen.', 'Nur die Kinder fragen, die zu Fuß kommen.', 'Am Nachmittag am Fahrradständer fragen.']],
     ['fragt im Schwimmbad 50 Kinder, ob die Kinder der Stadt gern schwimmen.', 'In mehreren Schulen der Stadt einige Kinder aus jeder Klasse fragen.', ['Im Schwimmbad 100 Kinder fragen.', 'Nur die Kinder im Schwimmkurs fragen.', 'Die Bademeister fragen.']],

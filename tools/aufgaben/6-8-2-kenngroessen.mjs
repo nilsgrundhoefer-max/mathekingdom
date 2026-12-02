@@ -4,6 +4,7 @@
 // M Zentralwert bei gerader Anzahl, neuer Wert, auf zwei Stellen gerundet, Heftaufgaben. E rückwärts, Ausreißer, Datensätze erfinden.
 
 import { zz, wahl, mische, Z, opt, auswahl, kind, sechs, H, FREI, zahl, luecken, datensatz, summe, sortiert, zentral, mittel, dz, messung, namenFuer, werte, wt, wv, tab, ME, KENN, URTEIL, WERT } from './6-8-daten.mjs';
+import { reihum } from '../werkzeug.mjs';
 
 const K1 = '6.8.2-K1', K2 = '6.8.2-K2';
 const GANZ = ['ballwurf', 'bogen', 'temperatur', 'taschengeld', 'groesse'], ZEHNTEL = ['weitsprung', 'lauf'];
@@ -75,7 +76,7 @@ export function kenngroessen6() {
     return auswahl(Z(m.satz, `${nm[6]} kommt dazu: ${ME(m, neu)}.`, 'Beurteile, was dieser Wert mit der Spannweite macht.'), [opt(`Die Spannweite wächst von ${ME(m, mx - mn)} auf ${ME(m, neu - mn)}. Ein einzelner Ausreißer macht sie viel größer.`, true), opt(`Die Spannweite bleibt ${ME(m, mx - mn)}. Ein Wert ändert nichts.`, false), opt(`Die Spannweite ist jetzt ${ME(m, neu)}.`, false, 'spannweite-groesster-wert'), opt(`Die Spannweite wächst um ${ME(m, neu)}.`, false, 'unterschied-addiert')],
       H(n, 'Die Spannweite hängt nur vom größten und vom kleinsten Wert ab. Ein einziger Ausreißer kann sie stark verändern.'), { daten: tab(m, nm, l), nachweis: [KENN('spannweite', TW(m, l), wt(m, mx - mn), { zwischen: true }), KENN('spannweite', TW(m, [...l, neu]), wt(m, neu - mn)), FREI('Wirkung eines Ausreißers auf die Spannweite')] }); };
   // E: Aussage: Spannweite 0.
-  const null0 = (n) => () => { const [aussage, stimmt, grund] = wahl([['Ist die Spannweite 0, sind alle Werte gleich.', true, 'Maximum und Minimum sind dann gleich, also auch alle Werte dazwischen.'], ['Zwei Gruppen mit gleicher Spannweite haben auch das gleiche Maximum.', false, 'Bei 2 bis 6 und bei 10 bis 14 ist die Spannweite beide Male 4.'], ['Ist die Spannweite groß, sind alle Werte groß.', false, 'Bei 1 und 50 ist die Spannweite 49, aber 1 ist klein.']]), kn = kind();
+  const null0 = (n) => () => { const [aussage, stimmt, grund] = reihum([['Ist die Spannweite 0, sind alle Werte gleich.', true, 'Maximum und Minimum sind dann gleich, also auch alle Werte dazwischen.'], ['Zwei Gruppen mit gleicher Spannweite haben auch das gleiche Maximum.', false, 'Bei 2 bis 6 und bei 10 bis 14 ist die Spannweite beide Male 4.'], ['Ist die Spannweite groß, sind alle Werte groß.', false, 'Bei 1 und 50 ist die Spannweite 49, aber 1 ist klein.']]), kn = kind();
     return auswahl(Z(`${kn} sagt: „${aussage}“`, 'Beurteile die Aussage.'), [opt(`${stimmt ? 'Stimmt' : 'Falsch'}. ${grund}`, true), opt(`${stimmt ? 'Falsch' : 'Stimmt'}. ${stimmt ? 'Es kann trotzdem verschiedene Werte geben.' : 'Das folgt aus der Spannweite.'}`, false), opt('Das kann man nicht entscheiden.', false)],
       H(n, 'Probiere die Aussage mit eigenen Zahlen aus.'), { nachweis: [URTEIL(stimmt), FREI('Allgemeine Aussage über die Spannweite')] }); };
   // E: Spannweite aus zwei Gruppen zusammen.

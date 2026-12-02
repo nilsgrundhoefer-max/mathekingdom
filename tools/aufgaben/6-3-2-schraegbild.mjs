@@ -87,7 +87,7 @@ function s1() {
       return zahl(`Das Schrägbild zeigt ein ${n === 3 ? 'dreiseitiges' : 'sechsseitiges'} Prisma. Gib an, wie viele Ecken verdeckt sind.`, w, [[0, 'verdeckt-nicht-gezaehlt'], [w + 2, 'verdeckt-nicht-gezaehlt']],
         H('E', 'Eine Ecke ist verdeckt, wenn an ihr nur gestrichelte Kanten liegen.'), { bild: b, nachweis: [SICHT('ecken', w)] }); },
     () => { const [a, b, c] = dreiMasse(), w = 2 * c + b;
-      return zahl(`Ein Quader hat a = ${a} cm, b = ${b} cm und c = ${c} cm. Du zeichnest sein Schrägbild ins Heft: Ein Zentimeter sind zwei Kästchen. Ein Zentimeter Tiefe ist eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist.`, w,
+      return zahl(`Ein Quader hat a = ${a} cm, b = ${b} cm und c = ${c} cm. Im Schrägbild ist ein Zentimeter zwei Kästchen, ein Zentimeter Tiefe eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist.`, w,
         [[2 * c, 'tiefe-nicht-verkuerzt'], [2 * c + 2 * b, 'tiefe-nicht-verkuerzt'], [c + b, 'tiefe-nicht-verkuerzt']], H('E', 'Die Höhe der Vorderfläche und dazu, wie weit die Kanten nach hinten oben gehen.'),
         { nachweis: [SB(a, b, c, [0, 0], { frage: 'hoehe', wert: w }), `2 · ${c} + ${b} = ${w}`] }); },
     () => { const a = zz(3, 6), b = zz(2, 5), c = zz(2, 4), breit = 2 * a + b;

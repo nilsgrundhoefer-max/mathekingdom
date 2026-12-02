@@ -37,6 +37,8 @@ function treppenKoerper(s, b, h, e) {
   return { teile, bild: bauBild(teile, e, { masse: [MS([2 * s, 0, 0], [3 * s, 0, 0], t(s)), MS([3 * s, b, 0], [3 * s, b, h], t(h), 'rechts'), MS([0, 0, 3 * h], [0, b, 3 * h], t(b), 'schraeg-links')] }) };
 }
 const offenerBau = (n, b = 3, t = 2, h = 2) => zufallsBau(b, t, h, n);
+// Version 0.91 (Audit L105): Auf G zählt das Kind Quadrate außen am Bild. Kein Würfel hat dort einen Würfel direkt vor sich, damit keiner ganz verdeckt ist.
+const sichtbarerBau = (n) => suche(() => offenerBau(n), (w) => { const s = new Set(w.map((p) => p.join(','))); return w.every(([x, y, z]) => !s.has([x, y - 1, z].join(','))); });
 
 export function zusammengesetzt6() {
   // ================= Z1: Volumen zusammengesetzter Körper =================
@@ -101,7 +103,7 @@ export function zusammengesetzt6() {
       return volumen(Z('Rechne im Heft.', 'Berechne das Volumen des Körpers.'), v * 1e6, 'dm³', [[(a * b * c1 + w * b * c2) * 1e6, 'sach-schritt-vergessen'], [a * b * (c1 + c2) * 1e6, 'teilflaeche-doppelt']],
         H('E', 'Zerlege in drei Quader oder ergänze zu einem Quader und ziehe die Lücke ab.'), { einheiten: EW('dm'), bild: k.bild, nachweis: [`${a} dm · ${b} dm · ${c1} dm = ${a * b * c1} dm³`, `${w} dm · ${b} dm · ${c2} dm = ${w * b * c2} dm³`, `${a * b * c1} dm³ + 2 · ${w * b * c2} dm³ = ${v} dm³`, BN('volumen', `${v} dm³`)] }); },
     () => { const m = masse('cm', 10, 6), [a, b, c1, a2, c2] = m, s = stufe(...m, 'cm');
-      return laenge(Z(`Ein Körper besteht aus zwei Quadern. Der untere Quader ist ${T(a, 'cm')} lang, ${T(b, 'cm')} breit und ${T(c1, 'cm')} hoch. Der obere Quader ist ${T(a2, 'cm')} lang und ${T(b, 'cm')} breit. Der ganze Körper hat das Volumen ${T(s.V, 'cm³')}.`, 'Bestimme die Höhe des oberen Quaders.'), c2, 'cm', [[(s.V / (a2 * b)), 'sach-schritt-vergessen'], [c1, 'sach-schritt-vergessen']].filter(([w]) => Number.isInteger(w)),
+      return laenge(Z(`Ein Körper besteht aus zwei Quadern. Unten: ${T(a, 'cm')} lang, ${T(b, 'cm')} breit, ${T(c1, 'cm')} hoch. Oben: ${T(a2, 'cm')} lang, ${T(b, 'cm')} breit. Der Körper hat das Volumen ${T(s.V, 'cm³')}.`, 'Bestimme die Höhe des oberen Quaders.'), c2, 'cm', [[(s.V / (a2 * b)), 'sach-schritt-vergessen'], [c1, 'sach-schritt-vergessen']].filter(([w]) => Number.isInteger(w)),
         H('E', 'Ziehe das Volumen des unteren Quaders ab. Der Rest ist das Volumen des oberen Quaders.'), { einheiten: EW('cm'), nachweis: [`${T(a, 'cm')} · ${T(b, 'cm')} · ${T(c1, 'cm')} = ${T(s.x, 'cm³')}`, `${T(s.V, 'cm³')} − ${T(s.x, 'cm³')} = ${T(s.y, 'cm³')}`, `${T(a2, 'cm')} · ${T(b, 'cm')} = ${T(a2 * b, 'cm²')}`, `${T(s.y, 'cm³')} : ${T(a2 * b, 'cm²')} = ${T(c2, 'cm')}`] }); },
     () => { const [a, b, c] = [zz(8, 12), zz(5, 7), zz(4, 6)], w = 1, innen = (a - 2 * w) * (b - 2 * w) * (c - w), v = a * b * c - innen;
       return volumen(Z(`Im Heft: Ein Wassertrog aus Stein ist außen ${a} dm lang, ${b} dm breit und ${c} dm hoch. Die Wände und der Boden sind überall ${w} dm dick. Oben ist der Trog offen.`, 'Bestimme das Volumen des Steins.'), v * 1e6, 'dm³', [[innen * 1e6, 'sach-schritt-vergessen'], [(a * b * c - (a - w) * (b - w) * (c - w)) * 1e6, 'sach-schritt-vergessen'], [(a * b * c - (a - 2 * w) * (b - 2 * w) * (c - 2 * w)) * 1e6, 'deckel-mitgerechnet']],
@@ -136,12 +138,12 @@ export function zusammengesetzt6() {
       return zahl(Z('Die Treppe ist aus Würfeln gebaut.', 'Zähle die Quadrate außen an der Treppe.', 'Zähle auch unten, hinten und links.'), o, [[6 * w.length, 'klebeflaeche-mitgezaehlt'], [o - 3, 'oberflaeche-drei-flaechen']], hAussen('F'), { bild: bau(w), nachweis: [BN('aussen', o)] }); },
   ]);
   sechs(Z2, 'G', [
-    () => { const n = zz(5, 7), w = offenerBau(n), o = aussenflaechen(w);
+    () => { const n = zz(5, 6), w = sichtbarerBau(n), o = aussenflaechen(w);
       return zahl(Z('Der Körper ist aus Würfeln gebaut.', 'Bestimme die Anzahl der Quadrate außen.', 'Zähle auch unten, hinten und links.'), o, [[6 * n, 'klebeflaeche-mitgezaehlt']], hAussen('G'), { bild: bau(w), nachweis: [BN('aussen', o)] }); },
-    () => { const n = zz(4, 6), w = offenerBau(n), o = aussenflaechen(w);
+    () => { const n = zz(4, 6), w = sichtbarerBau(n), o = aussenflaechen(w);
       return flaeche(Z('Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut.', 'Bestimme den Oberflächeninhalt.', 'Wähle auch die passende Einheit.'), o * 100, 'cm²', [[6 * n * 100, 'klebeflaeche-mitgezaehlt']],
         H('G', 'Jedes Quadrat außen hat den Flächeninhalt 1 cm².', '14 Quadrate außen sind zusammen 14 cm².', 'Zähle die Quadrate außen: auch unten, hinten und links.'), { einheiten: EW('cm'), bild: bau(w), nachweis: [BN('aussen', o), `${o} · 1 cm² = ${o} cm²`] }); },
-    () => { const n = zz(4, 6), w = offenerBau(n), o = aussenflaechen(w), k = (6 * n - o) / 2;
+    () => { const n = zz(4, 6), w = sichtbarerBau(n), o = aussenflaechen(w), k = (6 * n - o) / 2;
       return luecken(Z(`Der Körper besteht aus ${n} Würfeln.`, `Einzeln haben die Würfel 6 · ${n} = {{e}} Quadrate.`, `Der Körper hat ${k} Klebestellen.`, 'Bestimme die Anzahl der Quadrate außen.', `Dort fallen 2 · ${k} = {{w}} Quadrate weg.`, 'Außen bleiben {{z}} Quadrate.'), { e: lk(6 * n), w: lk(2 * k, [[k, 'klebeflaeche-mitgezaehlt']]), z: lk(o, [[6 * n - k, 'klebeflaeche-mitgezaehlt'], [6 * n, 'klebeflaeche-mitgezaehlt']]) },
         H('G', 'An jeder Klebestelle berühren sich zwei Quadrate. Beide sind nicht mehr außen.', '2 Würfel: 12 Quadrate. Eine Klebestelle: 12 − 2 = 10 Quadrate außen.', 'Ziehe die Quadrate an den Klebestellen ab.'), { bild: bau(w), nachweis: [`6 · ${n} = ${6 * n}`, `2 · ${k} = ${2 * k}`, `${6 * n} − ${2 * k} = ${o}`, BN('aussen', o)] }); },
     () => { const [a, b, c] = mische([zz(2, 3), zz(2, 3), zz(1, 3)]), o = 2 * (a * b + a * c + b * c);

@@ -70,7 +70,7 @@ for (const auf of aufgaben) {
   if (auf.bild) assert.equal(await seite.locator('section.aufgabe .bildrahmen svg, section.aufgabe .bildrahmen table, section.aufgabe .bildrahmen .geld, section.aufgabe .bildrahmen img').count() >= 1, true, `${auf.id}: Bild fehlt`);
   const band = await seite.locator('section.aufgabe #heftband').count();
   assert.equal(band, auf.heftaufgabe ? 1 : 0, `${auf.id}: Heftband ${band ? 'zu viel' : 'fehlt'}`);
-  if (band) { heft++; assert.match(await seite.innerText('#heftband'), /Heftaufgabe:\s+Rechne im Heft\. Gib danach nur dein Ergebnis ein\./, auf.id); }
+  if (band) { heft++; assert.match(await seite.innerText('#heftband'), /Heftaufgabe:\s+Gib danach nur dein Ergebnis ein\./, auf.id); }
   // Rechenraster mit Kommaspalte: das Komma in eigener Spalte, auf F graue Endnullen, auf G Notizfelder.
   if (auf.tabelle?.komma != null) {
     raster++;

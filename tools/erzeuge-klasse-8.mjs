@@ -6,6 +6,7 @@ import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { kapitel } from './jahresplan-klasse-8.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
+import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
 import { ausklammern8 } from './aufgaben/8-1-1-ausklammern.mjs';
 import { summen8 } from './aufgaben/8-1-2-summen.mjs';
 import { binome8, binomRechteck8 } from './aufgaben/8-1-3-binome.mjs';
@@ -67,6 +68,7 @@ const ERZEUGER = [
   [85285281, grundwert8], [85385381, zinsen8], [85485481, zeit8], [85585581, zinseszins8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+{ const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
 
 // Vorstufe (ADR 0037): Eine Brücke darf zu einem Lernziel aus einer früheren Klassenstufe führen. Die Aufgaben dieser Lernziele
 // (Niveaustufen F, G und M) liegen als Kopie im Pool. Zuerst müssen deshalb die Pools der Klassen 5 bis 7 erzeugt sein (npm run pool).

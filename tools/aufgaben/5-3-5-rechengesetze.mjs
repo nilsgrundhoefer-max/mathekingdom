@@ -95,7 +95,7 @@ export function rechengesetze() {
       return auswahl(`Für welche Zahlen im Kästchen gilt (${a} − ${b}) − ▢ = ${a} − (${b} − ▢)?`, [opt('Nur für die Zahl 0.', true), opt(`Für jede Zahl von 0 bis ${b}.`, false, 'gesetz-auf-subtraktion'), opt('Für keine Zahl.'), opt(`Nur für die Zahl ${b}.`), opt(`Nur für die Zahl ${b / 2}.`)],
         h1('Links wird die Zahl im Kästchen abgezogen, rechts kommt sie dazu. Setze mehrere Zahlen ein.'), { nachweis: N(`(${a} − ${b}) − 0`, `${a} − (${b} − 0)`, `(${a} − ${b}) − 10`, `${a} − (${b} − 10)`, `(${a} − ${b}) − ${b / 2}`, `${a} − (${b} − ${b / 2})`) }); },
     () => { const a1 = zz(5, 6) * 10, a2 = zz(8, 9) * 10;
-      return auswahl(`(${a1} − 20) − 5 = ${a1 - 25} und ${a1} − (20 − 5) = ${a1 - 15}. Ebenso (${a2} − 40) − 10 = ${a2 - 50} und ${a2} − (40 − 10) = ${a2 - 30}. Stelle eine Regel für die Terme (a − b) − c und a − (b − c) auf.`, [
+      return auswahl(`(${a1} − 20) − 5 = ${a1 - 25} und ${a1} − (20 − 5) = ${a1 - 15}. (${a2} − 40) − 10 = ${a2 - 50} und ${a2} − (40 − 10) = ${a2 - 30}. Kreuze die passende Regel an.`, [
         opt('a − (b − c) ist immer um 2 · c größer als (a − b) − c.', true), opt('a − (b − c) ist immer um c größer als (a − b) − c.'), opt('Beide Terme haben immer denselben Wert.', false, 'gesetz-auf-subtraktion'), opt('a − (b − c) ist immer um b größer als (a − b) − c.'), opt('a − (b − c) ist immer um 2 · c kleiner als (a − b) − c.')],
       h1('Vergleiche in beiden Beispielen den Unterschied der Ergebnisse mit der Zahl c.'), { nachweis: N(`(${a1} − 20) − 5`, `${a1} − (20 − 5)`, `${a1 - 15} − ${a1 - 25} = 10`, '2 · 5', `(${a2} − 40) − 10`, `${a2} − (40 − 10)`, `${a2 - 30} − ${a2 - 50} = 20`, '2 · 10') }); },
     () => { const b = suche(() => krumm(27, 43), (x) => x !== 25), c = 50 - b, x = zz(12, 38) * 5, s = x + 50;
@@ -190,7 +190,7 @@ export function rechengesetze() {
     () => { const s1 = wahl([200, 300]), s2 = wahl([300, 400]), a = krumm(113, 187), b = s1 - a, c = krumm(123, 177), d = s2 - c;
       return zahl(`Berechne vorteilhaft: 1000 − ${a} − ${b} − ${c} − ${d}`, 1000 - s1 - s2, fehlerliste(1000 - s1 - s2, [[1000 - s1, 'sach-schritt-vergessen']]),
         h1('Fasse Subtrahenden zusammen, die sich zu vollen Hundertern ergänzen.'), { nachweis: N(`${a} + ${b}`, `${c} + ${d}`, `1000 − ${s1} − ${s2}`, `1000 − ${a} − ${b} − ${c} − ${d}`) }); },
-    () => auswahl('Die Zahlen 10, 20, 30, 40 und 50 werden in ein Kreuz aus 5 Feldern geschrieben: ein Feld in der Mitte und je ein Feld links, rechts, oben und unten. Die drei Zahlen waagerecht und die drei Zahlen senkrecht sollen dieselbe Summe haben. Welche Zahlen können in der Mitte stehen? Wähle alle richtigen aus.', [
+    () => auswahl('Die Zahlen 10, 20, 30, 40 und 50 kommen in ein Kreuz aus 5 Feldern: Mitte, links, rechts, oben, unten. Waagerecht und senkrecht sollen die drei Zahlen dieselbe Summe haben. Kreuze alle Zahlen an, die in der Mitte stehen können.', [
       opt('10', true), opt('20'), opt('30', true), opt('40'), opt('50', true)],
     h1('Die Zahl in der Mitte zählt in beiden Richtungen. Die vier übrigen Zahlen müssen sich in zwei Paare mit gleicher Summe aufteilen lassen.'), { mehrfach: true, nachweis: N('20 + 50', '30 + 40', '10 + 50', '20 + 40', '10 + 40', '20 + 30', '10 + 30 + 40 + 50', '10 + 20 + 30 + 50') }),
     () => { const off = wahl([10, 20, 30]);

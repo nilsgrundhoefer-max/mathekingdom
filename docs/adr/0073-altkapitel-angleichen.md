@@ -16,7 +16,7 @@ Die Kapitel 6.1, 6.2, 7.1 und 7.2 sind vor den Niveauübersichten (ADR 0044, ADR
 
 **Fehler unterwegs.** In 6.3.1 sahen Kinder „Gib an, wie viele Quadrate ${k} braucht.“, weil ein Text in einfachen statt in Backticks stand. Die Poolprüfung meldet jetzt jeden Platzhalter „${“ im sichtbaren Text.
 
-**Offener Widerspruch.** Die Fragerunde zu Klasse 7 Kapitel 1 und ADR 0043 setzen Betragsstriche ab M. Die Bildungsplan-Notiz im Jahresplan sagt „Betrag nur E“. Gebaut ist ab M. Die Aufgaben 7.1.1-Z2 M-01, M-03, M-05, M-06 und 7.1.2-V1 M-06 sind unverändert, bis Nils entschieden hat.
+**Betragsstriche ab M.** Die Fragerunde zu Klasse 7 Kapitel 1 und ADR 0043 setzen Betragsstriche ab M, die Bildungsplan-Notiz im Jahresplan sagte „Betrag nur E“. Nils hat am 02.12.2026 entschieden: Es bleibt bei ab M. Die Notiz im Jahresplan ist angepasst, die Aufgaben 7.1.1-Z2 M-01, M-03, M-05, M-06 und 7.1.2-V1 M-06 bleiben.
 
 **Bestätigt ohne Änderung.** Das Heftband in Klasse 8 Kapitel 5 bleibt bei 10 Aufgaben (ADR 0072). Die fünf Bauentscheidungen aus Klasse 8 Kapitel 1 bleiben (ADR 0068). Vorgemerkt, aber nicht gebaut: eine Lösungsansicht für die Lehrkraft im Lehrer-Dashboard. Gestrichen: Münzlob und eine Einstufung nach Bildungsplan und Anforderungsbereich.
 

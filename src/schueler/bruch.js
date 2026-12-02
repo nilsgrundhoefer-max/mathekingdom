@@ -106,4 +106,10 @@ export function pruefeFaerben(aufgabe, eingabe) {
 // Anzahl aller Teile eines Bildes zum Färben (über alle Ganzen).
 export const teileVon = (f) => (f.form === 'rechteck' ? f.reihen * f.spalten : f.teile) * (f.ganze ?? 1);
 export const faerbenLoesung = (a) => `${a.loesung} von ${teileVon(a.faerben)} Teilen färben, zum Beispiel wie im Bild`;
-export const bruchLoesung = (a) => String(a.loesung);
+// Version 0.91 (Audit L108): Ist die gespeicherte Lösung nicht gekürzt und zählt jeder gleichwertige Bruch, steht die gekürzte Form dahinter.
+export function bruchLoesung(a) {
+  const b = leseBruch(a.loesung);
+  if (a.genau || !b || b.z === 0 || ggt(b.z, b.n) === 1) return String(a.loesung);
+  const k = kuerze({ z: b.z, n: b.n });
+  return `${a.loesung} = ${b.v === -1 ? '−' : ''}${bruchText(k.z, k.n, b.g)}`;
+}

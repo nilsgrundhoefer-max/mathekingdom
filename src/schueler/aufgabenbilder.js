@@ -31,7 +31,8 @@ const ROT = '#a3302a';
 const istFrage = (x) => typeof x === 'object' && x !== null && x.frage === true;
 const wertVon = (x) => (istFrage(x) ? x.wert : x);
 // Tausenderlücke wie im Aufgabentext (schmales geschütztes Leerzeichen ab fünf Stellen).
-const lies = (x) => (istFrage(x) ? '?' : String(x).replace(/\B(?=(\d{3})+(?!\d))/g, x >= 10000 ? ' ' : ''));
+// Version 0.91 (Audit L036): Ein Feld kann statt der Zahl eine Rechnung zeigen ({ wert, text }), damit das Bild die Lösung nicht verrät.
+const lies = (x) => (istFrage(x) ? '?' : x && typeof x === 'object' && x.text ? x.text : String(x).replace(/\B(?=(\d{3})+(?!\d))/g, x >= 10000 ? ' ' : ''));
 
 function rahmen(breite, hoehe, titel, ...kinder) {
   return s('svg', { class: 'aufgabenbild', viewBox: `0 0 ${breite} ${hoehe}`, width: breite, height: hoehe, role: 'img', 'aria-label': titel }, ...kinder);
@@ -187,7 +188,7 @@ function streifen({ ganz, teile: stuecke }) {
   const el = [feld(rand, rand, B, ganz, 'ganz')];
   let x = rand;
   stuecke.forEach((t, i) => { el.push(feld(x, rand + hoch, breiten[i], t, 'teil')); x += breiten[i]; });
-  const titel = `Streifen: Das Ganze ist ${istFrage(ganz) ? 'gesucht' : ganz}. Die Teile sind ${stuecke.map((t) => (istFrage(t) ? 'gesucht' : t)).join(', ')}.`;
+  const titel = `Streifen: Das Ganze ist ${istFrage(ganz) ? 'gesucht' : lies(ganz)}. Die Teile sind ${stuecke.map((t) => (istFrage(t) ? 'gesucht' : t)).join(', ')}.`;
   return rahmen(B + rand * 2, hoch * 2 + rand * 2, titel, el);
 }
 

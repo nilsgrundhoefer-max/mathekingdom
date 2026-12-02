@@ -2,7 +2,7 @@
 // Grilling mit Nils (2026-11-25): Die Lerneinheit trägt im Buch ein Sternchen und im Bildungsplan auf G [MSA].
 // Sie hat Aufgaben auf allen Stufen und ist Pflicht ab M. Thales als „Satz“ ab M, auf F und G heißt es „Thaleskreis“.
 // E: Thales begründen. Tangenten (3.2.3 (12)) nur E. Heftaufgaben mit Kontrollwert in T2 je 2 von 6 auf G bis E.
-import { sechs } from '../werkzeug.mjs';
+import { sechs, reihum } from '../werkzeug.mjs';
 import { zz, wahl, suche, mische, figur, plus, dir, drehe, cm, WERT, GESUCHT, NAME, H, grad, zahl, auswahl, opt, luecken, lk, Z, sach, teilWahl, ordnen, FIG, R, winkelFuer, drehFuer, kind, gitterBild, gitterPunkte, gitterLinie, gitterKreis, GT, PT, LN } from './7-2-figur.mjs';
 
 const T1 = '7.2.5-T1', T2 = '7.2.5-T2', X1 = '7.2.X1-T1';
@@ -195,7 +195,7 @@ function tangenten() {
       { bild: figur({ punkte: { M, 'T₁': T1, 'T₂': T2, Q }, linien: [['M', 'T₁', { stil: 'hilfs' }], ['M', 'T₂', { stil: 'hilfs' }], ['Q', 'T₁'], ['Q', 'T₂']], kreise: [['M', r]], winkel: [['M', 'T₁', 'T₂', { wert: m, farbe: 0 }], ['T₁', 'M', 'Q', { wert: 90, farbe: 1 }], ['T₂', 'Q', 'M', { wert: 90, farbe: 1 }], ['Q', 'T₁', 'T₂', { n: 'φ', wert: q, frage: true, farbe: 2 }]] }),
         nachweis: [R(`360° − 90° − 90° − ${m}° = ${q}°`), FIG('φ')] }); };
   const SCHRITTE = ['Verbinde M mit Q und bestimme die Mitte von MQ.', 'Zeichne den Thaleskreis über MQ.', 'Die Schnittpunkte des Thaleskreises mit dem Kreis sind die Berührpunkte T₁ und T₂.', 'Zeichne die Geraden QT₁ und QT₂.'];
-  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = wahl([
+  const urteil = () => { const k = kind(), [satz, stimmt, grund, fv] = reihum([
     ['Die Tangente in P ist parallel zum Radius MP.', false, 'Sie steht senkrecht auf dem Radius MP.', 'tangente-nicht-senkrecht'],
     ['Von einem Punkt außerhalb gibt es genau zwei Tangenten an einen Kreis.', true, 'Der Thaleskreis über MQ schneidet den Kreis in zwei Punkten.', 'tangente-nicht-senkrecht'],
     ['Von einem Punkt innerhalb des Kreises gibt es eine Tangente.', false, 'Jede Gerade durch einen Punkt innerhalb schneidet den Kreis zweimal.', 'innen-aussen-verwechselt'],

@@ -712,43 +712,43 @@ Baut auf: 5.1.4-V1 (Ich kann Daten vergleichen: Unterschiede, größter und klei
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die höchsten Säulen. *Beispiel:* Säulen 6 und 4: 6 ist mehr als 4. *Lösungsschritt:* Lies die Werte ab: „Hund“ 20.
 
 - `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Noah sagt: / „‚Hund‘ wurde am häufigsten gewählt.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingstiere der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Hund 20, Pferd 18, Hamster 16)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. / Im Diagramm: Hund 20.
+  - ☑ Stimmt. / Im Diagramm: Hund 20.
 - `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welchen Sport machst du am liebsten?“ / Lena sagt: / „Bei ‚Schwimmen‘ sind es mehr Kinder als bei ‚Fußball‘.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingssport der 5b“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Fußball 16, Schwimmen 10, Tanzen 14)_
-  - ☑ Falsch.
-  - ☐ Stimmt.
+  - ☑ Falsch. / Im Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.
+  - ☐ Stimmt. / Im Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.
 - `03` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Mara sagt: / „Bei ‚Erdbeere‘ sind es 9 Kinder.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Apfel 6, Erdbeere 9, Kirsche 1)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. / Im Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.
+  - ☑ Stimmt. / Im Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.
 - `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Mia sagt: / „Bei den Schafen sind es mehr Tiere als bei den Ziegen.“ / Stimmt das? _(Bild: Balkendiagramm „Tiere auf dem Burghof“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Schafe 1, Ziegen 10, Hühner 2)_
-  - ☐ Stimmt.
-  - ☑ Falsch.
+  - ☐ Stimmt. / Im Diagramm: Schafe 1, Ziegen 10, Hühner 2.
+  - ☑ Falsch. / Im Diagramm: Schafe 1, Ziegen 10, Hühner 2.
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Wie kommst du zur Schule?“ / Ali sagt: / „Bei ‚Roller‘ und bei ‚zu Fuß‘ sind es zusammen mehr Kinder als bei ‚Fahrrad‘.“ / Stimmt das? _(Bild: Säulendiagramm „Schulweg der 5a“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; zu Fuß 3, Fahrrad 5, Roller 9)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. / Im Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.
+  - ☑ Stimmt. / Im Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.
 - `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welchen Sport machst du am liebsten?“ / Elif sagt: / „‚Tanzen‘ wurde am häufigsten gewählt.“ / Stimmt das? _(Bild: Balkendiagramm „Lieblingssport der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Fußball 18, Turnen 12, Tanzen 16)_
-  - ☑ Falsch.
-  - ☐ Stimmt.
+  - ☑ Falsch. / Im Diagramm: Tanzen 16.
+  - ☐ Stimmt. / Im Diagramm: Tanzen 16.
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Beispiel:* Säulen 6 und 4: 6 ist mehr als 4. *Lösungsschritt:* Lies die Werte ab: „Banane“ 40, „Kirsche“ 26, „Traube“ 28.
 
 - `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Sara sagt: / „Bei ‚Banane‘ sind es mehr Kinder als bei ‚Kirsche‘.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 6, Banane 40, Kirsche 26, Traube 28)_
-  - ☑ Stimmt.
-  - ☐ Falsch.
+  - ☑ Stimmt. / Im Diagramm: Banane 40, Kirsche 26, Traube 28.
+  - ☐ Falsch. / Im Diagramm: Banane 40, Kirsche 26, Traube 28.
 - `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Lena sagt: / „Bei ‚Erdbeere‘ sind es 40 Kinder.“ / Stimmt das? _(Bild: Balkendiagramm „Lieblingseis der 5c“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Vanille 12, Schoko 38, Erdbeere 40, Zitrone 20)_
-  - ☑ Stimmt.
-  - ☐ Falsch.
+  - ☑ Stimmt. / Im Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.
+  - ☐ Falsch. / Im Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.
 - `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Emre sagt: / „Bei ‚Hund‘ und bei ‚Pferd‘ sind es zusammen mehr Kinder als bei ‚Hamster‘.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingstiere der 5c“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Hund 65, Katze 35, Pferd 40, Hamster 95)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. / Im Diagramm: Hund 65, Pferd 40, Hamster 95.
+  - ☑ Stimmt. / Im Diagramm: Hund 65, Pferd 40, Hamster 95.
 - `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Lena sagt: / „Bei ‚Traube‘ und bei ‚Erdbeere‘ sind es gleich viele Kinder.“ / Stimmt das? _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 34, Erdbeere 36, Kirsche 6, Traube 36)_
-  - ☑ Stimmt.
-  - ☐ Falsch.
+  - ☑ Stimmt. / Im Diagramm: Traube 36, Erdbeere 36, Apfel 34.
+  - ☐ Falsch. / Im Diagramm: Traube 36, Erdbeere 36, Apfel 34.
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Ole sagt: / „Bei den Gänsen sind es doppelt so viele Tiere wie bei den Kühen.“ / Stimmt das? _(Bild: Säulendiagramm „Tiere auf dem Burghof“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Schafe 95, Hühner 25, Kühe 10, Gänse 60)_
-  - ☑ Falsch.
-  - ☐ Stimmt.
+  - ☑ Falsch. / Im Diagramm: Gänse 60, Kühe 10, Schafe 95.
+  - ☐ Stimmt. / Im Diagramm: Gänse 60, Kühe 10, Schafe 95.
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Welche Aussage stimmt? _(Bild: Säulendiagramm „Lieblingsobst der 5b“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 8, Banane 16, Erdbeere 36, Traube 18)_
   - ☐ Bei „Apfel“ sind es doppelt so viele Kinder wie bei „Banane“.
   - ☑ „Erdbeere“ wurde am häufigsten gewählt.
@@ -759,22 +759,22 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Beispie
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Lösungsschritt:* Lies die Werte ab: Samstag 75, Mittwoch 30, Donnerstag 55.
 
 - `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Jonas sagt: / „Am Samstag sind es mehr Besucher als am Mittwoch.“ / Stimmt das? _(Bild: Bilddiagramm „Besucher im Zoo“, ein Bild (kind) = 10 Besucher; Mi 30, Do 55, Fr 70, Sa 75)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. Im Diagramm: Sa 75, Mi 30, Do 55.
+  - ☑ Stimmt. Im Diagramm: Sa 75, Mi 30, Do 55.
 - `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Mara sagt: / „Am Dienstag sind es doppelt so viele Besucher wie am Mittwoch.“ / Stimmt das? _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Di 80, Mi 170, Do 180, Fr 200)_
-  - ☑ Falsch.
-  - ☐ Stimmt.
+  - ☑ Falsch. Im Diagramm: Di 80, Mi 170, Do 180.
+  - ☐ Stimmt. Im Diagramm: Di 80, Mi 170, Do 180.
 - `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Welche Aussage stimmt? _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Mo 190, Di 140, Mi 150, Do 160)_
   - ☐ Am Mittwoch sind es doppelt so viele Besucher wie am Dienstag.
   - ☑ Am Mittwoch und am Donnerstag sind es zusammen mehr Besucher als am Montag.
   - ☐ Am Montag sind es doppelt so viele Besucher wie am Donnerstag.
   - ☐ Am Donnerstag sind es die meisten Besucher.
 - `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Montag sind es 160 Besucher.“ / Stimmt das? _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 400, Linien alle 20, beschriftet alle 100; Mo 160, Di 360, Mi 200, Do 80)_
-  - ☐ Falsch.
-  - ☑ Stimmt.
+  - ☐ Falsch. Im Diagramm: Mo 160, Di 360, Do 80.
+  - ☑ Stimmt. Im Diagramm: Mo 160, Di 360, Do 80.
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Mittwoch sind es mehr als die Hälfte aller Besucher.“ / Stimmt das? _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Mo 20, Di 140, Mi 160, Do 200)_
-  - ☑ Falsch.
-  - ☐ Stimmt.
+  - ☑ Falsch. Im Diagramm: Mi 160, Mo 20, Di 140.
+  - ☐ Stimmt. Im Diagramm: Mi 160, Mo 20, Di 140.
 - `06` AFB III · _Argumentieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Tom sagt: „Am Sonntag kamen mehr als doppelt so viele Besucher wie am Freitag.“ / Stimmt das? _(Bild: Säulendiagramm „Besucher im Museum“; Achse 100 bis 220, Linien alle 10, beschriftet alle 40; Fr 110, Sa 130, So 200)_
   - ☐ Das kann man nicht ablesen.
   - ☑ Falsch: Die Achse beginnt bei 100. Es waren 200 und 110 Besucher, und 2 · 110 = 220.
@@ -786,11 +786,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Lösung
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die beiden Werte zusammen.
 
 - `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Tom sagt: / „Am Donnerstag und am Sonntag sind es zusammen mehr Besucher als am Freitag.“ / Stimmt das? _(Bild: Balkendiagramm „Besucher im Freibad“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Do 1050, Fr 850, Sa 1150, So 700)_
-  - ☑ Stimmt.
-  - ☐ Falsch.
+  - ☑ Stimmt. Im Diagramm: Do 1050, So 700, Fr 850.
+  - ☐ Falsch. Im Diagramm: Do 1050, So 700, Fr 850.
 - `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Emre sagt: / „Am Dienstag sind es mehr als die Hälfte aller Besucher.“ / Stimmt das? _(Bild: Säulendiagramm „Besucher im Zoo“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; Mo 550, Di 650, Mi 500, Do 1000)_
-  - ☐ Stimmt.
-  - ☑ Falsch.
+  - ☐ Stimmt. Im Diagramm: Di 650, Do 1000, Mi 500.
+  - ☑ Falsch. Im Diagramm: Di 650, Do 1000, Mi 500.
 - `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Bücherei zählt die ausgeliehenen Bücher der Klassen. / Welche Aussage stimmt? _(Bild: Säulendiagramm „Ausgeliehene Bücher im Schuljahr“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; 5a 900, 5c 200, 5d 650, 5e 300)_
   - ☑ Bei der 5a und bei der 5d sind es zusammen mehr Bücher als bei der 5e.
   - ☐ Bei der 5c sind es mehr Bücher als bei der 5d.
@@ -804,8 +804,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die beiden Werte zusammen.
   - ☐ Eine Säule fehlt.
   - ☐ Nichts, das Diagramm ist in Ordnung.
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher auf der Burg. / Tom sagt: / „Am Freitag sind es doppelt so viele Besucher wie am Mittwoch.“ / Stimmt das? _(Bild: Balkendiagramm „Besucher auf der Burg“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Di 350, Mi 600, Do 1100, Fr 1200)_
-  - ☑ Stimmt.
-  - ☐ Falsch.
+  - ☑ Stimmt. Im Diagramm: Fr 1200, Mi 600, Di 350.
+  - ☐ Falsch. Im Diagramm: Fr 1200, Mi 600, Di 350.
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Die Säule für Samstag sieht viel höher aus als die für Freitag. / Wie viele Besucher kamen am Samstag wirklich mehr? _(Bild: Säulendiagramm „Besucher im Museum“; Achse 400 bis 640, Linien alle 20, beschriftet alle 80; Fr 460, Sa 600, So 500)_ Lösung: **140**. Typische Fehler: 200 (achse-abgeschnitten).
 
 ## 5.1.5-U1: Ich kann eine Umfrage planen und auswerten.
@@ -919,28 +919,28 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welche
   - a) Wie viele Kinder wurden befragt? **24 Kinder**.
   - b) Wie viele Kinder mehr haben „Fußball“ gesagt als „Tanzen“? **6 Kinder**.
   - c) Wie viele Kinder haben weder „Fußball“ noch „Tanzen“ gesagt? **14 Kinder**. Typische Fehler: 16 (sach-schritt-vergessen).
-- `03` AFB II · _Modellieren_ · Tom will eine Umfrage mit Strichliste machen. / Welche Frage eignet sich dafür am besten?
-  - ☐ Was isst du gern?
-  - ☑ Welche Farbe magst du am liebsten?
+- `03` AFB II · _Modellieren_ · Sara will eine Umfrage mit Strichliste machen. / Welche Frage eignet sich dafür am besten?
   - ☐ Wie findest du die Schule?
+  - ☐ Was isst du gern?
   - ☐ Was machst du am Wochenende?
-- `04` AFB III · _Modellieren_ · Ben will wissen, wie beliebt „Schwimmen“ an der Schule ist. / Er befragt nur Kinder aus dem Schwimmverein. / Was ist das Problem?
+  - ☑ Welche Eissorte isst du am liebsten?
+- `04` AFB III · _Modellieren_ · Mia will wissen, wie beliebt „Schwimmen“ an der Schule ist. / Sie befragt nur Kinder aus dem Schwimmverein. / Was ist das Problem?
   - ☐ Es gibt kein Problem.
+  - ☐ Sie hätte eine Strichliste machen müssen.
+  - ☐ Sie hätte zweimal fragen müssen.
   - ☑ Diese Kinder antworten besonders oft mit „Schwimmen“. Das Ergebnis gilt nicht für die ganze Schule.
-  - ☐ Er hätte eine Strichliste machen müssen.
-  - ☐ Er hätte zweimal fragen müssen.
   - ☐ Es sind zu wenige Antworten zum Zählen.
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Lina fragt an zwei Tagen: „Welche Eissorte isst du am liebsten?“ / Die Strichliste zeigt den ersten Tag, die Karten zeigen den zweiten Tag. / Werte beide Tage zusammen aus. _(Bild: Strichliste „Lieblingseis am ersten Tag“: Vanille 4, Schoko 5, Zitrone 9, Nuss 10)_ _(Antwortkärtchen: Schoko, Schoko, Nuss, Zitrone, Nuss, Zitrone, Zitrone, Schoko, Nuss, Schoko, Zitrone, Schoko, Zitrone, Vanille, Zitrone, Vanille)_ 
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Tom fragt an zwei Tagen: „Welches Obst isst du am liebsten?“ / Die Strichliste zeigt den ersten Tag, die Karten zeigen den zweiten Tag. / Werte beide Tage zusammen aus. _(Bild: Strichliste „Lieblingsobst am ersten Tag“: Apfel 7, Banane 4, Kirsche 5, Traube 9)_ _(Antwortkärtchen: Kirsche, Banane, Kirsche, Banane, Apfel, Apfel, Traube, Apfel, Traube, Traube, Banane, Traube, Banane, Traube, Banane, Traube)_ 
 
-  | Eissorte | Anzahl |
+  | Obst | Anzahl |
   |---|---|
-  | Vanille | **6** |
-  | Schoko | **10** |
-  | Zitrone | **15** |
-  | Nuss | **13** |
-  | Gesamt | **44** |
+  | Apfel | **10** |
+  | Banane | **9** |
+  | Kirsche | **7** |
+  | Traube | **15** |
+  | Gesamt | **41** |
 
-- `06` AFB III · _Modellieren_ · Bei einer Umfrage nennt jedes Kind genau 3 Lieblingsfarben. / In der Strichliste stehen 12 volle Bündel und 3 einzelne Striche. / Wie viele Kinder wurden befragt? Lösung: **21**. Typische Fehler: 63 (sach-schritt-vergessen).
+- `06` AFB III · _Modellieren_ · Bei einer Umfrage nennt jedes Kind genau 3 Lieblingsfarben. / In der Strichliste stehen 10 volle Bündel und 4 einzelne Striche. / Wie viele Kinder wurden befragt? Lösung: **18**. Typische Fehler: 54 (sach-schritt-vergessen).
 
 ## 5.2.1-N1: Ich kann Zahlen am Zahlenstrahl ablesen und eintragen.
 
@@ -2257,7 +2257,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit 400 statt 397 und gleiche 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle drei Summanden liegen knapp unter derselben glatten Zahl.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle drei Summanden liegen knapp unter derselben glatten Zahl. *Lösungsschritt:* Erster Schritt: 997 + 998 + 999 = 2994.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 997 + 998 + 999 Lösung: **2994**. Typische Fehler: 3000 (geschickt-nicht-ausgeglichen), 3006 (geschickt-falsch-ausgeglichen).
 - `02` AFB II · _Modellieren_ · Verändere die Summanden gegensinnig: 398 + 200 = 400 + ▢ = ▢ Lösung: a = **198**, b = **598**
@@ -2334,7 +2334,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Summe ist das Ergebnis einer Addi
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Summe und die Differenz getrennt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Summe und die Differenz getrennt. *Lösungsschritt:* Erster Schritt: 260 + 517 = 777.
 
 - `01` AFB I · _Kommunizieren_ · Addiere zur Summe von 260 und 517 die Differenz von 500 und 110. Lösung: **1167**. Typische Fehler: 1387 (add-subtrahiert), 777 (sach-schritt-vergessen).
 - `02` AFB II · _Kommunizieren_ · Die Summe zweier Zahlen ist 600. Der erste Summand wird um 30 größer, der zweite um 30 kleiner. Bestimme die neue Summe. Lösung: **600**. Typische Fehler: 660 (add-subtrahiert), 630 (sach-schritt-vergessen).
@@ -3208,7 +3208,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei verschachtelten Klammern rechnest
   - ☑ 80 − (40 − 20) + 10
   - ☐ 80 − (40 − 20 + 10)
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme die fehlende Zahl: 300 − (▢ + 40) = 180 Lösung: a = **80**
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · 50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. Ebenso 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · 50 − (20 − 5) = 35 und 50 − 20 + 5 = 35. 90 − (40 − 10) = 60 und 90 − 40 + 10 = 60. Stelle die Regel für a − (b − c) auf.
   - ☐ a − (b − c) = a − b − c: Die Klammer darf man einfach weglassen.
   - ☑ a − (b − c) = a − b + c: Es wird um c weniger abgezogen, also kommt c wieder dazu.
   - ☐ a − (b − c) = (a − b) − c: Die Klammer darf man verschieben.
@@ -3417,7 +3417,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Verbindungsgesetz bleibt die Rei
   - ☐ Für jede Zahl von 0 bis 40.
   - ☐ Nur für die Zahl 40.
   - ☐ Für keine Zahl.
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (50 − 20) − 5 = 25 und 50 − (20 − 5) = 35. Ebenso (80 − 40) − 10 = 30 und 80 − (40 − 10) = 50. Stelle eine Regel für die Terme (a − b) − c und a − (b − c) auf.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (50 − 20) − 5 = 25 und 50 − (20 − 5) = 35. (80 − 40) − 10 = 30 und 80 − (40 − 10) = 50. Kreuze die passende Regel an.
   - ☐ a − (b − c) ist immer um 2 · c kleiner als (a − b) − c.
   - ☐ a − (b − c) ist immer um b größer als (a − b) − c.
   - ☐ a − (b − c) ist immer um c größer als (a − b) − c.
@@ -3488,7 +3488,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche Summanden, die sich zu vollen H
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner. *Lösungsschritt:* Erster Schritt: 10 + 90 = 100.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne vorteilhaft: 10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90 Lösung: **450**. Typische Fehler: 500 (sach-schritt-vergessen), 400 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Wie lässt sich die Summe 1 + 2 + 3 + … + 20 aller Zahlen von 1 bis 20 vorteilhaft berechnen?
@@ -3498,7 +3498,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde Paare mit gleicher Summe. Eine 
   - ☐ 10 Paare mit der Summe 20 bilden: 10 · 20 = 200.
   - ☐ Nur die erste und die letzte Zahl addieren: 1 + 20 = 21.
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne vorteilhaft: 1000 − 152 − 48 − 173 − 127 Lösung: **500**. Typische Fehler: 800 (sach-schritt-vergessen).
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahlen 10, 20, 30, 40 und 50 werden in ein Kreuz aus 5 Feldern geschrieben: ein Feld in der Mitte und je ein Feld links, rechts, oben und unten. Die drei Zahlen waagerecht und die drei Zahlen senkrecht sollen dieselbe Summe haben. Welche Zahlen können in der Mitte stehen? Wähle alle richtigen aus.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahlen 10, 20, 30, 40 und 50 kommen in ein Kreuz aus 5 Feldern: Mitte, links, rechts, oben, unten. Waagerecht und senkrecht sollen die drei Zahlen dieselbe Summe haben. Kreuze alle Zahlen an, die in der Mitte stehen können.
   - ☑ 50
   - ☑ 10
   - ☐ 40
@@ -3661,7 +3661,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze die Umkehraufgabe. *Lösungssch
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wie kannst du das Teilen rückgängig machen?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wie kannst du das Teilen rückgängig machen? *Lösungsschritt:* Erster Schritt: 7 · 6 = 42.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ich denke mir eine Zahl. Ich teile sie durch 6 und erhalte 7. Welche Zahl habe ich mir gedacht? Lösung: **42**. Typische Fehler: 13 (div-falsche-rechenart).
 - `02` AFB II · _Probleme lösen_ · Durch welche Zahl ist 72 nicht teilbar?
@@ -3885,7 +3885,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Faktoren werden malgenommen, das 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse die beiden bekannten Faktoren zuerst zusammen.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse die beiden bekannten Faktoren zuerst zusammen. *Lösungsschritt:* Erster Schritt: 2 · 5 = 10.
 
 - `01` AFB I · _Kommunizieren_ · Das Produkt von drei Faktoren ist 40. Zwei Faktoren sind 2 und 5. Wie heißt der dritte Faktor? Lösung: **4**. Typische Fehler: 33 (begriffe-verwechselt).
 - `02` AFB II · _Probleme lösen (+ Kommunizieren)_ · Wie viele Mal-Aufgaben mit zwei natürlichen Zahlen haben das Produkt 48? Zähle Tauschaufgaben wie 6 · 8 und 8 · 6 einzeln. Lösung: **10**. Typische Fehler: 5 (begriffe-verwechselt).
@@ -4462,7 +4462,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen 100
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Welche zwei Faktoren ergeben zusammen eine Stufenzahl?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Welche zwei Faktoren ergeben zusammen eine Stufenzahl? *Lösungsschritt:* Erster Schritt: 8 · 125 = 1000.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne vorteilhaft: 8 · 69 · 125 Lösung: **69000**. Typische Fehler: 6900 (mal-stellenwert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne vorteilhaft: 4 · 125 · 2 · 25 · 8 Lösung: **200000**. Typische Fehler: 20000 (mal-stellenwert).
@@ -4620,7 +4620,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Potenz als Produkt. *Lö
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne beide Potenzen einzeln.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne beide Potenzen einzeln. *Lösungsschritt:* Erster Schritt: 5⁴ = 625.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 5⁴ − 4⁴. Lösung: **369**. Typische Fehler: 1 (potenz-vertauscht), 4 (potenz-mal-exponent).
 - `02` AFB II · _Modellieren_ · Welche ist die größte Quadratzahl, die kleiner als 300 ist? Lösung: **289**.
@@ -4706,7 +4706,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Dividend wird geteilt, der Diviso
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Was ist hier der Divisor: eine Zahl oder ein Term?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Was ist hier der Divisor: eine Zahl oder ein Term? *Lösungsschritt:* Erster Schritt: 3 · 5 = 15.
 
 - `01` AFB I · _Kommunizieren_ · Berechne den Wert des Quotienten aus 225 und dem Produkt von 3 und 5. Lösung: **15**. Typische Fehler: 75 (sach-schritt-vergessen), 45 (sach-schritt-vergessen).
 - `02` AFB II · _Kommunizieren_ · Der Divisor ist 16, der Quotient 35 und der Rest 3. Bestimme den Dividenden. Lösung: **563**. Typische Fehler: 560 (div-rest-vergessen).
@@ -5182,7 +5182,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die Punktrechnung. Rech
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Erst alle Punktrechnungen, dann von links nach rechts.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erst alle Punktrechnungen, dann von links nach rechts. *Lösungsschritt:* Erster Schritt: 9 · 9 = 81.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 9 · 9 + 63 : 9 − 4 · 8. Lösung: **56**. Typische Fehler: 672 (punkt-vor-strich).
 - `02` AFB II · _Probleme lösen_ · Welche Gleichung stimmt?
@@ -5272,7 +5272,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuerst die Klammer, dann das Mal, dan
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Arbeite dich von der innersten Klammer nach außen vor.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Arbeite dich von der innersten Klammer nach außen vor. *Lösungsschritt:* Erster Schritt: 6 + 5 = 11.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 3 · (57 − (6 + 5) · 5). Lösung: **6**. Typische Fehler: 78 (klammer-ignoriert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ((11 + 11) · 6 − 60) : 8. Lösung: **9**.
@@ -5367,7 +5367,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt ist das Ergebnis einer Ma
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Differenz und Summe kommen je in eine Klammer.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Differenz und Summe kommen je in eine Klammer. *Lösungsschritt:* Erster Schritt: 63 − 21 = 42.
 
 - `01` AFB I · _Modellieren_ · Multipliziere die Differenz von 63 und 21 mit der Summe von 7 und 9. Lösung: **672**.
 - `02` AFB II · _Modellieren_ · Eine Klasse mit 26 Kindern fährt in den Zoo. Der Eintritt kostet für jedes Kind 7 €. Der Bus kostet für alle zusammen 156 €. Die Kosten werden gerecht verteilt. Wie viel muss jedes Kind bezahlen? Lösung: **13 €**. Typische Fehler: 188 (punkt-vor-strich), 163 (sach-schritt-vergessen).
@@ -5478,7 +5478,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Summand in der Klammer wird mit
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Was fällt dir dann auf?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Was fällt dir dann auf? *Lösungsschritt:* Erster Schritt: 14 · 60 = 840.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und berechne: 14 · (60 + 4) − 14 · 4 Lösung: **840**. Typische Fehler: 892 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze: ▢ · (60 + 7) = 360 + 42 Lösung: a = **6**
@@ -5560,7 +5560,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der gemeinsame Faktor kommt vor die K
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die einzelne 32 als Produkt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die einzelne 32 als Produkt. *Lösungsschritt:* Erster Schritt: 99 + 1 = 100.
 
 - `01` AFB I · _Modellieren_ · Klammere aus und berechne: 32 · 99 + 32 Lösung: **3200**. Typische Fehler: 3169 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere aus und berechne: 125 · 14 − 125 · 6 Lösung: **1000**. Typische Fehler: 1744 (verteilung-halb).
@@ -5644,7 +5644,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 83 in 80 und 3. *Lösungsschr
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 101 geschickt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 101 geschickt. *Lösungsschritt:* Erster Schritt: 100 · 55 = 5500.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 101 · 55 Lösung: **5555**. Typische Fehler: 5501 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 25 · 62 + 25 · 38 Lösung: **2500**. Typische Fehler: 1588 (verteilung-halb).
@@ -7348,7 +7348,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vor dem Komma stehen die Euro. Nach d
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in Euro. / 465 ct _(Bild: Geld: 2 €, 2 €, 50 ct, 10 ct, 5 ct)_ _(Größe eingeben, Einheit € steht fest)_ Lösung: **4,65 €**. Typische Fehler: 465 € (umrechnungsrichtung), 46,50 € (umrechnungszahl).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Beträge. / Beginne mit dem kleinsten Betrag. _(Ordnen; die Karten liegen so da: 2,95 €, 3 € 50 ct, 3 € 5 ct, 3,95 €)_ Lösung: **2,95 €, 3 € 5 ct, 3 € 50 ct, 3,95 €**
 - `06` AFB III · _Argumentieren_ · Elif sagt: 9,08 € = 9 € 8 ct. / Stimmt das?
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 9,08 € = 9 € 8 ct.
   - ☐ Falsch. / 9,08 € sind 9 € 80 ct.
   - ☐ Falsch. / 9,08 € sind 90 € 8 ct.
 
@@ -7420,7 +7420,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Beträge untereinander: 
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · 3 Hefte kosten zusammen 2,40 €. / Wie viel kostet 1 Heft? _(Größe eingeben, Einheit € steht fest)_ Lösung: **0,80 €**. Typische Fehler: 2,40 € (sach-schritt-vergessen), 7,20 € (div-falsche-rechenart).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Schau in die Preisliste. / Ben kauft 2-mal Bleistift und dazu Radiergummi. / Ben rechnet: Das kostet zusammen 1,90 €. / Stimmt das? _(Tabelle: Ware | Preis / Bleistift | 0,60 € / Radiergummi | 0,70 € / Eis | 1,50 €)_
   - ☐ Falsch. / Es kostet 1,30 €.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 1,20 € + 0,70 € = 1,90 €.
   - ☐ Falsch. / Es kostet 2,50 €.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -7870,7 +7870,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst alles in cm um. *Beispi
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Fliese ist 60 cm lang. / In einer Reihe liegen 8 Fliesen. / Das sind zusammen ▢ m ▢ cm. Lösung: a = **4**, b = **80**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Seil ist 2 m lang. / Es wird in 5 gleiche Stücke geschnitten. / Wie lang ist ein Stück in cm? Lösung: **40 cm**. Typische Fehler: 200 (sach-schritt-vergessen), 400 (umrechnungszahl).
 - `06` AFB III · _Argumentieren_ · Ali rechnet: 3 m + 45 cm = 345 cm. / Stimmt das?
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 3 m + 45 cm = 345 cm.
   - ☐ Falsch. / Es sind 3045 cm.
   - ☐ Falsch. / Es sind 48 cm.
 
@@ -7950,7 +7950,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die Länge auf der Karte mal d
 - `02` AFB II · _Modellieren_ · Eine Karte hat den Maßstab 1:50 000. / Zwei Orte liegen auf der Karte 9 cm auseinander. / Wie weit sind sie in Wirklichkeit voneinander entfernt? _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **4,5 km**. Typische Fehler: 45 km (umrechnungszahl), 0,45 km (umrechnungszahl).
 - `03` AFB II · _Modellieren (+ Kommunizieren)_ · Schau auf die Karte. / Wie weit ist es in Wirklichkeit von der Mühle bis zum Wald? _(Bild: Karte mit Lineal (11 cm): Mühle bei 1 cm, Turm bei 5 cm, Wald bei 8 cm; Maßstab 1:25000)_ _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **1,75 km**. Typische Fehler: 1 km (sach-frage-verfehlt), 0,75 km (sach-frage-verfehlt).
 - `04` AFB I · _Modellieren_ · Wie lang ist 1 cm auf der Karte in Wirklichkeit? / Ordne jedem Maßstab die passende Länge zu. Lösung: 1:10 000 → 100 m, 1:50 000 → 500 m, 1:1000 → 10 m, 1:25 000 → 250 m
-- `05` AFB II · _Modellieren_ · Auf einer Karte im Maßstab 1:25 000 ist der Weg zum See 10 cm lang. / Auf einer Karte im Maßstab 1:50 000 ist der Weg zur Hütte 7 cm lang. / Um wie viel ist einer der Wege in Wirklichkeit länger als der andere? _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **1 km**. Typische Fehler: 0,75 km (sach-schritt-vergessen), 6 km (sub-addiert).
+- `05` AFB II · _Modellieren_ · Auf einer Karte im Maßstab 1:25 000 ist der Weg zum See 10 cm lang. / Auf einer Karte im Maßstab 1:50 000 ist der Weg zur Hütte 7 cm lang. / Berechne den Unterschied der Wege in Wirklichkeit. _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **1 km**. Typische Fehler: 0,75 km (sach-schritt-vergessen), 6 km (sub-addiert).
 - `06` AFB III · _Modellieren_ · Eine Wanderung ist auf einer Karte im Maßstab 1:50 000 genau 16 cm lang. / Die Gruppe macht nach jeweils 2 km eine Rast, auch am Ziel. / Wie oft rastet die Gruppe? Lösung: **4 mal**. Typische Fehler: 40 (umrechnungszahl), 8 (massstab-einheit).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
@@ -8354,7 +8354,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst die Zeile und die Spalte
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest. *Lösungsschritt:* Erster Schritt: 3 h 30 min : 30 min = 7.
 
 - `01` AFB I · _Modellieren (+ Kommunizieren)_ · Schau auf die Handwerkerrechnung. Der Stundenlohn gilt für eine volle Stunde, jede halbe Stunde kostet die Hälfte. Wie hoch ist die Rechnung? _(Tabelle: Rechnung |  / Arbeitszeit | 3 h 30 min / Stundenlohn | 44 € / Material | 37 €)_ _(Größe eingeben, Einheit wählen aus ct, €, kg, h)_ Lösung: **191 €**. Typische Fehler: 169 € (sach-schritt-vergessen), 154 € (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in das Rezept. Es soll nur für 4 Personen gebacken werden. Wie viel Mehl wird gebraucht? _(Tabelle: Rezept für 6 Personen | Menge / Mehl | 450 g / Zucker | 150 g / Butter | 210 g / Nüsse | 90 g)_ _(Größe eingeben, Einheit wählen aus g, kg, t, cm)_ Lösung: **300 g**. Typische Fehler: 450 g (sach-schritt-vergessen), 75 g (sach-schritt-vergessen).
@@ -8471,18 +8471,18 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den Mittelpunkt im Koord
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft zwei Kreise mit dem Radius 5 cm. Ihre Mittelpunkte sollen 8 cm voneinander entfernt sein. Die Kreise schneiden sich in zwei Punkten. Wie weit liegen die beiden Schnittpunkte auseinander? Miss in mm. Lösung: **60 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 100 (radius-durchmesser), 80 (kreis-mittelpunkt).
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Kreise um M bilden ein Kreismuster. Jeder Kreis hat einen um 1 Kästchen größeren Radius. Zeichne den nächsten Kreis. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 10 × 10; Punkte M(5|5); Kreis um (5|5) mit Radius 1 Kästchen, Kreis um (5|5) mit Radius 2 Kästchen, Kreis um (5|5) mit Radius 3 Kästchen)_ Lösung: **Kreis um (5|5) mit Radius 4 Kästchen**, zum Beispiel durch (9|5)
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne einen Kreis um M, der durch den Punkt P geht. Gib nur den Mittelpunkt und einen Punkt der Kreislinie an. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 15 × 13; Punkte M(9|6), P(14|6))_ Lösung: **Kreis um (9|6) mit Radius 5 Kästchen**, zum Beispiel durch (14|6)
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft eine Strecke AB von 6 cm. Zeichne Kreise um A und um B mit dem Radius 5 cm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm? Lösung: **80 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 100 (radius-durchmesser), 60 (kreis-mittelpunkt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft eine Strecke AB von 3 cm 2 mm. Zeichne Kreise um A und um B mit dem Radius 3 cm 4 mm. Verbinde die beiden Schnittpunkte. Wie lang ist diese Verbindung in mm? Lösung: **60 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 68 (radius-durchmesser), 32 (kreis-mittelpunkt).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Abstand von M bis zu dem Punkt ist der Radius.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis um M(4|4), der durch den Punkt (6|4) geht. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Koordinatensystem 7 × 7; Punkte M(4|4))_ Lösung: **Kreis um (4|4) mit Radius 2 Kästchen**, zum Beispiel durch (6|4)
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft zwei Kreise mit dem Radius 6 cm 5 mm, deren Mittelpunkte 5 cm auseinanderliegen. Wie weit sind die beiden Schnittpunkte voneinander entfernt? Miss in mm. Lösung: **120 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 130 (radius-durchmesser), 50 (kreis-mittelpunkt).
-- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Zeichne einen Kreis mit dem Durchmesser 4 cm um M. Im Gitter sind 2 Kästchen 1 cm. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 13 × 11; Punkte M(7|5))_ Lösung: **Kreis um (7|5) mit Radius 4 Kästchen**, zum Beispiel durch (11|5)
-- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne um M den Kreis, der die Gerade g genau berührt. Er hat mit g nur einen Punkt gemeinsam. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 11 × 8; Punkte M(6|4); Gerade g durch (0|1) und (11|1))_ Lösung: **Kreis um (6|4) mit Radius 3 Kästchen**, zum Beispiel durch (6|1)
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne den Kreis um M(3|3), der durch den Punkt (5|3) geht. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Koordinatensystem 6 × 6; Punkte M(3|3))_ Lösung: **Kreis um (3|3) mit Radius 2 Kästchen**, zum Beispiel durch (5|3)
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft zwei Kreise mit dem Radius 3 cm 4 mm, deren Mittelpunkte 6 cm auseinanderliegen. Wie weit sind die beiden Schnittpunkte voneinander entfernt? Miss in mm. Lösung: **32 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 68 (radius-durchmesser), 60 (kreis-mittelpunkt).
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Zeichne einen Kreis mit dem Durchmesser 4 cm um M. Im Gitter sind 2 Kästchen 1 cm. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 13 × 11; Punkte M(8|6))_ Lösung: **Kreis um (8|6) mit Radius 4 Kästchen**, zum Beispiel durch (12|6)
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne um M den Kreis, der die Gerade g genau berührt. Er hat mit g nur einen Punkt gemeinsam. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 8 × 8; Punkte M(4|4); Gerade g durch (0|1) und (8|1))_ Lösung: **Kreis um (4|4) mit Radius 3 Kästchen**, zum Beispiel durch (4|1)
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Kreise bilden ein Kreismuster. Finde die Regel und zeichne den nächsten Kreis um M. _(Gitterzeichnen, Kreis: erst Mittelpunkt, dann Punkt der Kreislinie; Karogitter 14 × 4; Punkte M(10|2); Kreis um (1|2) mit Radius 1 Kästchen, Kreis um (4|2) mit Radius 1 Kästchen, Kreis um (7|2) mit Radius 1 Kästchen)_ Lösung: **Kreis um (10|2) mit Radius 1 Kästchen**, zum Beispiel durch (10|3)
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft eine Strecke AB von 6 cm. Zeichne um A und um B Kreise mit dem Radius 5 cm. Wie lang ist die Strecke zwischen den beiden Schnittpunkten in mm? Lösung: **80 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 100 (radius-durchmesser), 60 (kreis-mittelpunkt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Zeichne in dein Heft eine Strecke AB von 4 cm. Zeichne um A und um B Kreise mit dem Radius 2 cm 9 mm. Wie lang ist die Strecke zwischen den beiden Schnittpunkten in mm? Lösung: **42 mm** (bis 2 mm daneben gilt als richtig). Typische Fehler: 58 (radius-durchmesser).
 
 ## 5.7.2-V1: Ich kann Scheitel, Schenkel und Winkel erkennen und benennen.
 
@@ -8662,7 +8662,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Dreh die Winkel in Gedanken. *Beispie
   - ☐ β
   - ☐ γ
   - ☑ α
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schau dir die beiden Winkel an. / Welcher Winkel ist größer? _(Bild: Winkel α 100°, β 75°)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bögen sind verschieden groß. / Kreuze den größeren Winkel an. _(Bild: Winkel α 100°, β 75°)_
   - ☐ β
   - ☑ α
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Winkel sind kleiner als ein rechter Winkel? / Kreuze alle an. _(Bild: Winkel α 50°, β 70°, γ 150°)_
@@ -9051,22 +9051,22 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst die Breite mit N oder S a
   - ☐ 114° N, 22° O
   - ☑ 22° N, 114° O
 - `02` AFB II · _Kommunizieren_ · Sydney liegt bei 34° S, 151° O, Hongkong bei 22° N, 114° O. Wie groß ist der Gradunterschied in der Breite? _(Bild: Gradnetz -40° bis 40° Breite, 100° bis 180° Länge, Linien alle 20°: Sydney, Hongkong, Perth)_ Lösung: **56 °**. Typische Fehler: 12 (gradnetz-richtung), 37 (gradnetz-vertauscht).
-- `03` AFB II · _Kommunizieren_ · München liegt bei 48° N, 12° O, Madrid bei 40° N, 4° W. Wie groß ist der Gradunterschied in der Länge? _(Bild: Gradnetz 20° bis 80° Breite, -100° bis 20° Länge, Linien alle 20°: München, Madrid, Toronto)_ Lösung: **16 °**. Typische Fehler: 8 (gradnetz-richtung).
-- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ole schreibt für Rio de Janeiro: „43° W, 23° S“. Was ist der Fehler? _(Bild: Gradnetz -40° bis 40° Breite, -120° bis -20° Länge, Linien alle 20°: Rio de Janeiro, Bogotá, Santiago, Buenos Aires)_
+- `03` AFB II · _Kommunizieren_ · Reykjavik liegt bei 64° N, 22° W, Paris bei 49° N, 2° O. Wie groß ist der Gradunterschied in der Länge? _(Bild: Gradnetz 20° bis 80° Breite, -100° bis 20° Länge, Linien alle 20°: Reykjavik, Paris, Rom)_ Lösung: **24 °**. Typische Fehler: 20 (gradnetz-richtung), 15 (gradnetz-vertauscht).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ole schreibt für Riad: „47° O, 25° N“. Was ist der Fehler? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Riad, Kairo, Daressalam, Lagos)_
+  - ☐ Nichts. Die Angabe ist richtig.
+  - ☐ Nord und Süd sind verwechselt. Riad liegt nördlich vom Äquator.
   - ☑ Breite und Länge sind vertauscht. Zuerst kommt die Breite.
-  - ☐ Nord und Süd sind verwechselt. Rio de Janeiro liegt südlich vom Äquator.
+  - ☐ Ost und West sind verwechselt. Riad liegt östlich vom Nullmeridian.
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Lina gibt die Lage von Lagos mit „7° N, 3° W“ an. Was ist falsch? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Lagos, Casablanca, Antananarivo, Luanda)_
   - ☐ Nichts. Die Angabe ist richtig.
-  - ☐ Ost und West sind verwechselt. Rio de Janeiro liegt westlich vom Nullmeridian.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Ole gibt die Lage von Dakar mit „15° N, 17° O“ an. Was ist falsch? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Dakar, Lagos, Daressalam, Riad)_
+  - ☐ Nord und Süd sind verwechselt. Lagos liegt nördlich vom Äquator.
   - ☐ Breite und Länge sind vertauscht. Zuerst kommt die Breite.
-  - ☑ Ost und West sind verwechselt. Dakar liegt westlich vom Nullmeridian.
-  - ☐ Nichts. Die Angabe ist richtig.
-  - ☐ Nord und Süd sind verwechselt. Dakar liegt nördlich vom Äquator.
-- `06` AFB III · _Kommunizieren_ · Ein Flugzeug startet bei 10° N, 40° W. Es fliegt 40° nach Süden und dann 60° nach Osten. Wo landet es?
-  - ☑ 30° S, 20° O
-  - ☐ 20° S, 30° O
-  - ☐ 50° S, 100° O
-  - ☐ 30° N, 20° W
+  - ☑ Ost und West sind verwechselt. Lagos liegt östlich vom Nullmeridian.
+- `06` AFB III · _Kommunizieren_ · Ein Flugzeug startet bei 30° N, 10° W. Es fliegt 50° nach Süden und dann 50° nach Osten. Wo landet es?
+  - ☐ 40° S, 20° O
+  - ☐ 80° S, 60° O
+  - ☑ 20° S, 40° O
+  - ☐ 20° N, 40° W
 
 ## 5.7.4-W1: Ich kann Winkel mit dem Geodreieck messen.
 
@@ -9288,7 +9288,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Entscheidend ist der größte Winkel.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Die drei Winkel eines Dreiecks ergeben zusammen 180°.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die drei Winkel eines Dreiecks ergeben zusammen 180°. *Lösungsschritt:* Erster Schritt: 82 + 76 = 158.
 
 - `01` AFB I · _Kommunizieren (+ Modellieren)_ · Zwei Winkel eines Dreiecks sind 82° und 76° groß. Wie groß ist der dritte Winkel? Lösung: **22 °**. Typische Fehler: 202 (winkelsumme), 158 (winkelsumme).
 - `02` AFB II · _Kommunizieren (+ Modellieren)_ · Ein Dreieck hat die Winkel 65° und 50°. Welche Namen passen? Kreuze alle an.
@@ -9397,7 +9397,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen Reihe für Reihe
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe eine Figur aus 10 Kästchen. / Die Kästchen sollen mit einer Seite aneinanderstoßen. _(Gitterzeichnen, Kästchen färben; Karogitter 12 × 7)_ Lösung: **jede zusammenhängende Figur mit 10 Kästchen**, zum Beispiel (1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4) (1|5) (2|5)
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie viele Kästchen hat Figur A mehr als Figur B? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 7 × 2, 4 × 2; B: Rechteck 4 × 4)_ Lösung: **6 Kästchen**. Typische Fehler: 38 (sub-addiert).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ali hat die Kästchen der Figur gezählt. / Ali sagt: Es sind 25 Kästchen. / Stimmt das? _(Bild: Kästchenraster; Figur aus den Rechtecken 4 × 1, 7 × 3)_
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 4 · 1 + 7 · 3 = 25.
   - ☐ Falsch. / Es sind 24 Kästchen.
   - ☐ Falsch. / Es sind 26 Kästchen.
 
@@ -9418,21 +9418,21 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Figur in Rechtecke und zäh
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Figur in Rechtecke.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir das kleinste Rechteck um die Figur vor. *Lösungsschritt:* Erster Schritt: 2 + 2 = 4.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie viele Kästchen bedeckt die Figur? _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 1, 4 × 1, 2 × 1)_ Lösung: **12 Kästchen**. Typische Fehler: 18 (umfang-flaeche-verwechselt), 6 (teilflaeche-doppelt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur ist am größten? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 1, 1 × 3, 1 × 3; B: Figur aus den Rechtecken 3 × 3, 1 × 2; C: Figur aus den Rechtecken 2 × 1, 4 × 1)_
-  - ☑ B
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme, wie viele Kästchen man dazufärben muss, damit aus der Figur ein Rechteck wird. _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 2, 2 × 2)_ Lösung: **8 Kästchen**. Typische Fehler: 24 (sach-schritt-vergessen), 16 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur ist am größten? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 1, 1 × 3, 1 × 3; B: Figur aus den Rechtecken 3 × 1, 1 × 2; C: Figur aus den Rechtecken 2 × 2, 4 × 2)_
+  - ☑ C
   - ☐ A
+  - ☐ B
   - ☐ Alle sind gleich groß.
-  - ☐ C
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie viele Kästchen fehlen der Figur zu einem Rechteck? _(Bild: Kästchenraster; Figur aus den Rechtecken 7 × 2, 3 × 4)_ Lösung: **16 Kästchen**. Typische Fehler: 42 (sach-schritt-vergessen), 26 (sach-frage-verfehlt).
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck besteht aus 12 Kästchen und ist 2 Kästchen breit. / Ein zweites Rechteck ist genauso lang, aber 2 Kästchen breiter. / Aus wie vielen Kästchen besteht das zweite Rechteck? Lösung: **24 Kästchen**. Typische Fehler: 14 (sach-schritt-vergessen), 16 (sach-falsche-rechnung).
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Um wie viele Kästchen ist Figur A größer als Figur B? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 6 × 2, 4 × 2, 2 × 2; B: Figur aus den Rechtecken 5 × 3, 1 × 3)_ Lösung: **6 Kästchen**. Typische Fehler: 42 (sub-addiert), 2 (umfang-flaeche-verwechselt).
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Elif hat die Kästchen der Figur gezählt und sagt: Es sind 26 Kästchen. Stimmt das? _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 1, 1 × 3, 1 × 3)_
-  - ☑ Falsch. Es sind 12 Kästchen.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie viele Kästchen fehlen der Figur zu einem Rechteck? _(Bild: Kästchenraster; Figur aus den Rechtecken 3 × 4, 1 × 2)_ Lösung: **4 Kästchen**. Typische Fehler: 18 (sach-schritt-vergessen), 14 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck besteht aus 28 Kästchen und ist 4 Kästchen breit. / Ein zweites Rechteck ist genauso lang, aber 1 Kästchen breiter. / Aus wie vielen Kästchen besteht das zweite Rechteck? Lösung: **35 Kästchen**. Typische Fehler: 29 (sach-schritt-vergessen), 32 (sach-falsche-rechnung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Um wie viele Kästchen ist Figur A größer als Figur B? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 6 × 1, 4 × 1, 2 × 1; B: Figur aus den Rechtecken 5 × 2, 1 × 1)_ Lösung: **1 Kästchen**. Typische Fehler: 23 (sub-addiert), 2 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Lena hat die Kästchen der Figur gezählt und sagt: Es sind 26 Kästchen. Stimmt das? _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 4, 2 × 1, 2 × 1)_
+  - ☑ Falsch. Es sind 28 Kästchen.
+  - ☐ Falsch. Es sind 29 Kästchen.
   - ☐ Stimmt.
-  - ☐ Falsch. Es sind 13 Kästchen.
 
 ## 5.8.1-Z2: Ich kann den Umfang einer Figur bestimmen und vom Flächeninhalt unterscheiden.
 
@@ -9444,64 +9444,64 @@ Baut auf: 5.8.1-Z1 (Ich kann Flächeninhalte durch Abzählen von Kästchen angeb
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Fahre mit dem Finger den Rand entlang. *Beispiel:* Ein Rechteck mit 3 und 2 Kästchen hat 3 + 2 + 3 + 2 = 10 Kästchenseiten Rand. *Lösungsschritt:* Zähle jede Kästchenseite auf dem Rand. An einer Ecke zählen zwei Seiten.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand des Rechtecks? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Rechteck 4 × 2)_ Lösung: **12 Kästchenseiten**. Typische Fehler: 8 (umfang-flaeche-verwechselt), 6 (umfang-halb).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand der Figur? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Figur aus den Rechtecken 5 × 2, 2 × 1)_ Lösung: **16 Kästchenseiten**. Typische Fehler: 12 (umfang-flaeche-verwechselt).
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand des Quadrats? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Rechteck 5 × 5)_ Lösung: **20 Kästchenseiten**. Typische Fehler: 25 (umfang-flaeche-verwechselt), 10 (umfang-halb), 16 (randkaestchen-gezaehlt).
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe ein Rechteck. / Sein Rand soll 14 Kästchenseiten lang sein. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jedes Rechteck mit einem Rand von 14 Kästchenseiten**, zum Beispiel (1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3) (1|4) (2|4) (3|4)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den längeren Rand? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; A: Rechteck 4 × 4; B: Rechteck 7 × 2)_
-  - ☑ B
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand des Rechtecks? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Rechteck 5 × 2)_ Lösung: **14 Kästchenseiten**. Typische Fehler: 10 (umfang-flaeche-verwechselt), 7 (umfang-halb).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand der Figur? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Figur aus den Rechtecken 3 × 1, 1 × 1)_ Lösung: **10 Kästchenseiten**. Typische Fehler: 4 (umfang-flaeche-verwechselt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist der Rand des Quadrats? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; Rechteck 3 × 3)_ Lösung: **12 Kästchenseiten**. Typische Fehler: 9 (umfang-flaeche-verwechselt), 6 (umfang-halb), 8 (randkaestchen-gezaehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe ein Rechteck. / Sein Rand soll 16 Kästchenseiten lang sein. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jedes Rechteck mit einem Rand von 16 Kästchenseiten**, zum Beispiel (1|1) (2|1) (3|1) (4|1) (5|1) (6|1) (1|2) (2|2) (3|2) (4|2) (5|2) (6|2)
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den längeren Rand? / Zähle die Kästchenseiten. _(Bild: Kästchenraster; A: Rechteck 7 × 2; B: Rechteck 4 × 4)_
+  - ☑ A
+  - ☐ B
   - ☐ Beide sind gleich lang.
-  - ☐ A
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle beim Rechteck. / Kästchen: ▢ / Kästchenseiten am Rand: ▢ _(Bild: Kästchenraster; Rechteck 2 × 3)_ Lösung: a = **6**, b = **10**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle beim Rechteck. / Kästchen: ▢ / Kästchenseiten am Rand: ▢ _(Bild: Kästchenraster; Rechteck 5 × 3)_ Lösung: a = **15**, b = **16**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Fahre mit dem Finger den Rand entlang. *Beispiel:* Ein Rechteck mit 3 und 2 Kästchen hat 3 + 2 + 3 + 2 = 10 Kästchenseiten Rand. *Lösungsschritt:* Zähle jede Kästchenseite auf dem Rand. An einer Ecke zählen zwei Seiten.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang des Rechtecks? / Gib ihn in Kästchenseiten an. _(Bild: Kästchenraster; Rechteck 6 × 4)_ Lösung: **20 Kästchenseiten**. Typische Fehler: 24 (umfang-flaeche-verwechselt), 10 (umfang-halb), 16 (randkaestchen-gezaehlt).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur? _(Bild: Kästchenraster; Figur aus den Rechtecken 3 × 2, 6 × 2)_ Lösung: **20 Kästchenseiten**. Typische Fehler: 18 (umfang-flaeche-verwechselt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme Flächeninhalt und Umfang. / Flächeninhalt: ▢ Kästchen / Umfang: ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 4 × 2, 1 × 3)_ Lösung: a = **11**, b = **18**
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe ein Rechteck mit dem Umfang 14 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jedes Rechteck mit einem Rand von 14 Kästchenseiten**, zum Beispiel (1|1) (2|1) (3|1) (4|1) (1|2) (2|2) (3|2) (4|2) (1|3) (2|3) (3|3) (4|3)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den größeren Umfang? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 2, 1 × 1; B: Rechteck 2 × 2; C: Figur aus den Rechtecken 1 × 2, 4 × 1)_
-  - ☐ A
-  - ☑ C
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang des Rechtecks? / Gib ihn in Kästchenseiten an. _(Bild: Kästchenraster; Rechteck 7 × 3)_ Lösung: **20 Kästchenseiten**. Typische Fehler: 21 (umfang-flaeche-verwechselt), 10 (umfang-halb), 16 (randkaestchen-gezaehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur? _(Bild: Kästchenraster; Figur aus den Rechtecken 4 × 2, 6 × 1)_ Lösung: **18 Kästchenseiten**. Typische Fehler: 14 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme Flächeninhalt und Umfang. / Flächeninhalt: ▢ Kästchen / Umfang: ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 5 × 3, 2 × 3)_ Lösung: a = **21**, b = **22**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe ein Rechteck mit dem Umfang 18 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jedes Rechteck mit einem Rand von 18 Kästchenseiten**, zum Beispiel (1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2) (1|3) (2|3) (3|3) (4|3) (5|3) (1|4) (2|4) (3|4) (4|4) (5|4)
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den größeren Umfang? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 2, 1 × 2; B: Rechteck 3 × 3; C: Figur aus den Rechtecken 2 × 1, 4 × 1)_
+  - ☐ C
   - ☐ B
-- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A und B haben den gleichen Umfang. / Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 4 × 2; B: Rechteck 3 × 3)_
+  - ☑ A
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A und B haben den gleichen Umfang. / Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 5 × 2; B: Rechteck 4 × 3)_
   - ☐ A
-  - ☐ Beide sind gleich groß.
   - ☑ B
+  - ☐ Beide sind gleich groß.
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle jede Kästchenseite auf dem Rand. *Lösungsschritt:* Mache an einer Ecke einen Punkt und fahre einmal ganz herum.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 1 × 3, 6 × 3)_ Lösung: **24 Kästchenseiten**. Typische Fehler: 21 (umfang-flaeche-verwechselt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 5 × 3, 1 × 2, 1 × 2)_ Lösung: **24 Kästchenseiten**. Typische Fehler: 19 (umfang-flaeche-verwechselt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme Flächeninhalt und Umfang der Figur. / Flächeninhalt: ▢ Kästchen / Umfang: ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 4 × 1, 1 × 3, 1 × 3)_ Lösung: a = **10**, b = **22**
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe eine Figur aus 8 Kästchen mit dem Umfang 12 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jede zusammenhängende Figur mit 8 Kästchen und einem Rand von 12 Kästchenseiten**, zum Beispiel (1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A und B haben den gleichen Umfang. Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 3 × 3; B: Rechteck 2 × 4)_
-  - ☐ B
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 1 × 2, 8 × 2)_ Lösung: **24 Kästchenseiten**. Typische Fehler: 18 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 3 × 3, 1 × 3, 1 × 3)_ Lösung: **24 Kästchenseiten**. Typische Fehler: 15 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme Flächeninhalt und Umfang der Figur. / Flächeninhalt: ▢ Kästchen / Umfang: ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 7 × 1, 2 × 3, 2 × 3)_ Lösung: a = **19**, b = **28**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe eine Figur aus 10 Kästchen mit dem Umfang 14 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 10 × 7)_ Lösung: **jede zusammenhängende Figur mit 10 Kästchen und einem Rand von 14 Kästchenseiten**, zum Beispiel (1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4) (1|5) (2|5)
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A und B haben den gleichen Umfang. Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 5 × 2; B: Rechteck 4 × 3)_
+  - ☐ A
   - ☐ Beide sind gleich groß.
-  - ☑ A
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck besteht aus 24 Kästchen. / Es ist 4 Kästchen breit. / Wie viele Kästchenseiten ist sein Umfang? Lösung: **20 Kästchenseiten**. Typische Fehler: 10 (umfang-halb), 24 (umfang-flaeche-verwechselt).
+  - ☑ B
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck besteht aus 18 Kästchen. / Es ist 2 Kästchen breit. / Wie viele Kästchenseiten ist sein Umfang? Lösung: **22 Kästchenseiten**. Typische Fehler: 11 (umfang-halb), 18 (umfang-flaeche-verwechselt).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Fahre einmal ganz herum, auch in die Lücke hinein.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 4 × 1, 1 × 4, 1 × 4)_ Lösung: **26 Kästchenseiten**. Typische Fehler: 12 (umfang-flaeche-verwechselt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den kleinsten Umfang? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 1, 1 × 2, 1 × 2; B: Figur aus den Rechtecken 4 × 3, 2 × 1; C: Rechteck 2 × 4)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie groß ist der Umfang der Figur in Kästchenseiten? _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 1, 1 × 3, 1 × 3)_ Lösung: **26 Kästchenseiten**. Typische Fehler: 12 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur hat den kleinsten Umfang? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 1, 1 × 3, 1 × 3; B: Figur aus den Rechtecken 3 × 3, 1 × 2; C: Rechteck 3 × 4)_
   - ☐ B
-  - ☐ A
   - ☑ C
+  - ☐ A
   - ☐ Alle sind gleich lang.
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe eine Figur aus 10 Kästchen mit dem Umfang 14 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 12 × 8)_ Lösung: **jede zusammenhängende Figur mit 10 Kästchen und einem Rand von 14 Kästchenseiten**, zum Beispiel (1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4) (1|5) (2|5)
-- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Umfang 30 Kästchenseiten. / Es ist 9 Kästchen lang. / Aus wie vielen Kästchen besteht es? Lösung: **54 Kästchen**. Typische Fehler: 189 (umfang-halb), 30 (umfang-flaeche-verwechselt).
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Flächeninhalt in Kästchen und den Umfang in Kästchenseiten: ▢ Kästchen, ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 3 × 2, 2 × 2, 1 × 2)_ Lösung: a = **12**, b = **18**
-- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ali sagt: A und B haben den gleichen Umfang, also sind sie gleich groß. Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 5 × 3; B: Rechteck 6 × 2)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Färbe eine Figur aus 15 Kästchen mit dem Umfang 16 Kästchenseiten. _(Gitterzeichnen, Kästchen färben; Karogitter 12 × 8)_ Lösung: **jede zusammenhängende Figur mit 15 Kästchen und einem Rand von 16 Kästchenseiten**, zum Beispiel (1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3) (1|4) (2|4) (3|4) (1|5) (2|5) (3|5)
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Umfang 22 Kästchenseiten. / Es ist 9 Kästchen lang. / Aus wie vielen Kästchen besteht es? Lösung: **18 Kästchen**. Typische Fehler: 117 (umfang-halb), 22 (umfang-flaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme den Flächeninhalt in Kästchen und den Umfang in Kästchenseiten: ▢ Kästchen, ▢ Kästchenseiten _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 1, 4 × 1, 2 × 1)_ Lösung: a = **12**, b = **18**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mara sagt: A und B haben den gleichen Umfang, also sind sie gleich groß. Welche Figur hat den größeren Flächeninhalt? _(Bild: Kästchenraster; A: Rechteck 4 × 2; B: Rechteck 3 × 3)_
+  - ☐ A
+  - ☑ B
   - ☐ Beide sind gleich groß.
-  - ☐ B
-  - ☑ A
 
 ## 5.8.2-H1: Ich kann Flächeneinheiten nennen und zu einer Fläche die passende Einheit wählen.
 
@@ -9715,48 +9715,48 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen. Jedes Kästchen
   - ☑ km²
   - ☐ m²
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Briefmarke ist ungefähr 6 cm² groß. / Ein Blatt ist ungefähr 120 cm² groß. / Wie viele Briefmarken passen ungefähr auf das Blatt? Lösung: **20**. Typische Fehler: 720 (div-falsche-rechenart), 2000 (umrechnungszahl-flaeche).
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Brett ist mit Postkarten ausgelegt. / Eine Postkarte ist ungefähr 150 cm² groß. / Wie groß ist das Brett ungefähr? _(Bild: Kästchenraster, 1 Kästchen = 1 Postkarte; Rechteck 2 × 2)_ Lösung: **600 cm²**. Typische Fehler: 4 (schaetzen-nicht-hochgerechnet), 154 (schaetzen-addiert).
-- `05` AFB II · _Argumentieren_ · Mara sagt: Ein Klassenzimmer ist ungefähr 60 m² groß. / Stimmt das?
-  - ☑ Stimmt.
-  - ☐ Falsch. / Es sind ungefähr 60 dm².
-  - ☐ Falsch. / Es sind ungefähr 60 cm².
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Klassenzimmer ist ungefähr 80 m² groß. / Ein Sportplatz ist ungefähr 4000 m² groß. / Wie viele Klassenzimmer passen ungefähr auf den Sportplatz? Lösung: **50**. Typische Fehler: 320000 (div-falsche-rechenart), 5000 (umrechnungszahl-flaeche).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Boden des Kinderzimmers ist mit Zeitungen ausgelegt. / Eine aufgeklappte Zeitung ist ungefähr 1 m² groß. / Wie groß ist der Boden des Kinderzimmers ungefähr? _(Bild: Kästchenraster, 1 Kästchen = 1 Zeitung; Rechteck 3 × 5)_ Lösung: **15 m²**. Typische Fehler: 16 (schaetzen-addiert).
+- `05` AFB II · _Argumentieren_ · Finn sagt: Eine Briefmarke ist ungefähr 6 m² groß. / Stimmt das?
+  - ☐ Falsch. / Es sind ungefähr 6 dm².
+  - ☑ Falsch. / Es sind ungefähr 6 cm².
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Klassenzimmer ist ungefähr 60 m² groß. / Ein Sportplatz ist ungefähr 3000 m² groß. / Wie viele Klassenzimmer passen ungefähr auf den Sportplatz? Lösung: **50**. Typische Fehler: 180000 (div-falsche-rechenart), 5000 (umrechnungszahl-flaeche).
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche mit Flächen, die du kennst. *Lösungsschritt:* Ein Klassenzimmer hat etwa 60 m², ein Fußballfeld etwa 70 a.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Garten ist ungefähr 4 ▢ groß. / Welche Einheit passt?
-  - ☐ km²
-  - ☐ ha
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fußballfeld ist ungefähr 70 ▢ groß. / Welche Einheit passt?
   - ☐ m²
   - ☑ a
+  - ☐ ha
+  - ☐ km²
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fußballfeld ist ungefähr 70 a groß, ein Klassenzimmer ungefähr 70 m². Wie viele Klassenzimmer passen ungefähr auf ein Fußballfeld? Lösung: **100**. Typische Fehler: 4900 (div-falsche-rechenart), 1 (umrechnungszahl-flaeche), 10000 (umrechnungszahl-flaeche).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Tisch ist so groß wie 11 Heftseiten. Eine Heftseite ist ungefähr 6 dm² groß. Gib einen Schätzwert für die Fläche des Tisches an. Wähle dazu eine passende Einheit. _(Größe eingeben, Einheit wählen aus cm², dm², m²)_ Lösung: **66 dm²**. Typische Fehler: 11 dm² (schaetzen-nicht-hochgerechnet), 17 dm² (schaetzen-addiert).
-- `04` AFB I · _Argumentieren_ · Jonas sagt: Ein Schulhof ist ungefähr 20 m² groß. Stimmt das?
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Tisch ist so groß wie 8 Heftseiten. Eine Heftseite ist ungefähr 6 dm² groß. Gib einen Schätzwert für die Fläche des Tisches an. Wähle dazu eine passende Einheit. _(Größe eingeben, Einheit wählen aus cm², dm², m²)_ Lösung: **48 dm²**. Typische Fehler: 8 dm² (schaetzen-nicht-hochgerechnet), 14 dm² (schaetzen-addiert).
+- `04` AFB I · _Argumentieren_ · Lina sagt: Ein Garten ist ungefähr 4 ha groß. Stimmt das?
+  - ☑ Falsch. Es sind ungefähr 4 a.
+  - ☐ Falsch. Es sind ungefähr 4 km².
   - ☐ Stimmt.
-  - ☐ Falsch. Es sind ungefähr 20 km².
-  - ☑ Falsch. Es sind ungefähr 20 a.
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Fläche passt zu welchem Ding? / Ordne zu. Lösung: Fußballfeld → 70 a, Stadt → 90 km², Bauernhof → 40 ha, Tischplatte → 80 dm²
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Schulhof ist ungefähr 28 a groß. Ein Klassenzimmer ist ungefähr 70 m² groß. Wie viele Klassenzimmer passen ungefähr auf den Schulhof? Lösung: **40**. Typische Fehler: 1960 (div-falsche-rechenart), 4000 (umrechnungszahl-flaeche).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Fläche passt zu welchem Ding? / Ordne zu. Lösung: Bodensee → 536 km², Bauernhof → 40 ha, Fußballfeld → 70 a, Fingernagel → 80 mm²
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Schulhof ist ungefähr 21 a groß. Ein Klassenzimmer ist ungefähr 70 m² groß. Wie viele Klassenzimmer passen ungefähr auf den Schulhof? Lösung: **30**. Typische Fehler: 1470 (div-falsche-rechenart), 3000 (umrechnungszahl-flaeche).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche mit Flächen, die du kennst.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Garten ist ungefähr 4 ▢ groß. / Welche Einheit passt?
-  - ☐ m²
-  - ☐ ha
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Klassenzimmer ist ungefähr 60 ▢ groß. / Welche Einheit passt?
+  - ☐ a
+  - ☐ cm²
   - ☐ dm²
-  - ☐ km²
-  - ☑ a
+  - ☐ ha
+  - ☑ m²
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Bodensee ist ungefähr 540 km² groß. Eine Stadt ist ungefähr 90 km² groß. Wie viele solcher Städte hätten ungefähr im Bodensee Platz? Lösung: **6**. Typische Fehler: 48600 (div-falsche-rechenart), 600 (umrechnungszahl-flaeche).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wald ist ungefähr so groß wie 200 Fußballfelder. Ein Fußballfeld ist ungefähr 70 a groß. Wie groß ist der Wald ungefähr? Wähle eine passende Einheit. _(Größe eingeben, Einheit wählen aus a, ha, km²)_ Lösung: **140 ha**. Typische Fehler: 2 ha (schaetzen-nicht-hochgerechnet), 1 ha 40 a (umrechnungszahl-flaeche).
-- `04` AFB III · _Argumentieren_ · Finn sagt: Der Wald ist ungefähr 30 m² groß. Stimmt das?
-  - ☐ Stimmt.
-  - ☑ Falsch. Es sind ungefähr 30 km².
-  - ☐ Falsch. Es sind ungefähr 30 dm².
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Fläche passt zu welchem Ding? / Ordne zu. Lösung: Fingernagel → 80 mm², Stadt → 90 km², Tischplatte → 80 dm², Postkarte → 150 cm², Bauernhof → 40 ha
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wald ist ungefähr so groß wie 400 Fußballfelder. Ein Fußballfeld ist ungefähr 70 a groß. Wie groß ist der Wald ungefähr? Wähle eine passende Einheit. _(Größe eingeben, Einheit wählen aus a, ha, km²)_ Lösung: **280 ha**. Typische Fehler: 4 ha (schaetzen-nicht-hochgerechnet), 2 ha 80 a (umrechnungszahl-flaeche).
+- `04` AFB III · _Argumentieren_ · Emre sagt: Der Bodensee ist ungefähr 536 km² groß. Stimmt das?
+  - ☐ Falsch. Es sind ungefähr 536 dm².
+  - ☐ Falsch. Es sind ungefähr 536 a.
+  - ☑ Stimmt. Die Einheit km² passt zu dieser Größe.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Fläche passt zu welchem Ding? / Ordne zu. Lösung: Tafel → 5 m², Schulhof → 20 a, Postkarte → 150 cm², Stadt → 90 km², Tischplatte → 80 dm²
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Tafel ist ungefähr 3 m² groß. Eine Heftseite ist ungefähr 6 dm² groß. Wie viele Heftseiten braucht man ungefähr, um die Tafel ganz zu bedecken? Lösung: **50**. Typische Fehler: 18 (div-falsche-rechenart), 5000 (umrechnungszahl-flaeche).
 
 ## 5.8.3-R1: Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.
@@ -9863,7 +9863,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* b = A : a. *Lösungsschritt:* Rechne 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst die Fläche in m² um.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst die Fläche in m² um. *Lösungsschritt:* Erster Schritt: 4 ha = 40 000 m².
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Feld ist 4 ha groß und 400 m lang. Wie breit ist es? Lösung: **100 m**. Typische Fehler: 1000 (umrechnungszahl-flaeche).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zimmer ist 6 m lang und 5 m breit. Darin liegt ein Teppich, 2 m lang und 250 cm breit. Wie viel m² Boden sind nicht bedeckt? Lösung: **25 m²**. Typische Fehler: 30 (sach-schritt-vergessen).
@@ -9983,7 +9983,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Verschiebe die Stufen in Gedanken nac
 - `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ali rechnet den Umfang aus und erhält 106 m. Stimmt das? _(Bild: Skizze, nicht maßstäblich; Figur aus den Rechtecken 12 × 11, 36 × 6 (in m); Maße 36 m, 6 m, 12 m, 11 m, 10 m)_
   - ☐ Falsch. Der Umfang ist 130 m.
   - ☐ Falsch. Der Umfang ist 72 m.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 36 m + 6 m + 14 m + 11 m + 12 m + 11 m + 10 m + 6 m = 106 m.
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Weide hat diese Form. Sie bekommt einen Zaun. Es gibt ein Tor für den Traktor, 4 m breit, und ein Tor für Menschen, 1 m breit. Wie viel m Zaun braucht man? _(Bild: Skizze, nicht maßstäblich; Figur aus den Rechtecken 47 × 19, 26 × 33 (in m); Maße 47 m, 52 m, 26 m, 19 m)_ Lösung: **193 m**. Typische Fehler: 198 (sach-schritt-vergessen), 194 (sach-schritt-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Aus einem Rechteck, 12 cm lang und 10 cm breit, wird an einer langen Seite in der Mitte ein Stück herausgeschnitten: 8 cm breit und 7 cm tief. Um wie viel cm wird der Umfang länger? Lösung: **14 cm**. Typische Fehler: 56 (umfang-flaeche-verwechselt), 7 (sach-schritt-vergessen).
 
@@ -10082,7 +10082,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse gleich große Teile zu größer
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Tom sagt: „1⁄3 und 2⁄6 sind gleichwertig.“ Stimmt das? Die Figuren helfen dir. _(Bild: Bruchbild: A: Streifen mit 3 Teilen, 1 gefärbt; B: Streifen mit 6 Teilen, 2 gefärbt)_
   - ☐ Falsch. Es gilt 1⁄3 < 2⁄6.
   - ☐ Falsch. Es gilt 1⁄3 > 2⁄6.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 1⁄3 = 2⁄6.
 
 ## 5.9.1-B2: Ich kann Bruchteile darstellen und einen Bruchteil zum Ganzen ergänzen.
 
@@ -10192,7 +10192,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nenner ist gleich: Die Teile sind
 - `05` AFB II · _Argumentieren_ · Ordne die Stammbrüche. / Beginne mit dem kleinsten. _(Ordnen; die Karten liegen so da: 1⁄3, 1⁄4, 1⁄10, 1⁄6)_ Lösung: **1⁄10, 1⁄6, 1⁄4, 1⁄3**
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Emre sagt: „1⁄5 ist größer als 1⁄8.“ / Stimmt das? _(Bild: Bruchbild: A: Kreis mit 5 Teilen, 1 gefärbt; B: Kreis mit 8 Teilen, 1 gefärbt)_
   - ☐ Falsch. / Es gilt 1⁄5 = 1⁄8.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 1⁄5 > 1⁄8.
   - ☐ Falsch. / Es gilt 1⁄5 < 1⁄8.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -10301,7 +10301,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst um: 1 km = 1000 m. Dann
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil. *Lösungsschritt:* Erster Schritt: 2 km = 2000 m.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie viele Meter sind 3⁄4 von 2 km? Lösung: **1500 m**. Typische Fehler: 750 (sach-schritt-vergessen), 500 (bruchteil-zaehler-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Welches Zeichen passt? / 4⁄5 von 60 kg ▢ 3⁄4 von 48 kg
@@ -10309,11 +10309,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle 2 km zuerst in Meter um. Berec
   - ☐ =
   - ☐ <
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Brett ist 4 m lang. 3⁄4 davon werden abgesägt. Wie viele Zentimeter bleiben übrig? Lösung: **100 cm**. Typische Fehler: 300 (sach-schritt-vergessen), 25 (sach-schritt-vergessen).
-- `04` AFB III · _Argumentieren_ · Finn sagt: „1⁄4 h sind 14 min.“ Stimmt das?
-  - ☑ Falsch. Es gilt 1⁄4 h = 15 min.
-  - ☐ Stimmt.
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Größen. / Beginne mit der kleinsten. _(Ordnen; die Karten liegen so da: 150 m, 9⁄10 km, 7⁄10 km, 950 m, 1⁄5 km)_ Lösung: **150 m, 1⁄5 km, 7⁄10 km, 9⁄10 km, 950 m**
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Burgmauer ist 180 m lang. 2⁄3 davon sind fertig gebaut. Vom fertigen Stück ist 1⁄2 schon verputzt. Wie viele Meter sind verputzt? Lösung: **60 m**. Typische Fehler: 120 (sach-schritt-vergessen), 90 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Finn sagt: „1⁄4 h sind 14 min.“ Beurteile die Aussage.
+  - ☐ Stimmt. Bei 1⁄4 h steht die 1 für die Zehner.
+  - ☐ Stimmt. Eine Stunde hat 100 min.
+  - ☑ Stimmt nicht. Finn hat den Bruch wie eine Dezimalzahl gelesen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Größen. / Beginne mit der kleinsten. _(Ordnen; die Karten liegen so da: 3⁄4 kg, 1⁄4 kg, 300 g, 700 g, 2⁄5 kg)_ Lösung: **1⁄4 kg, 300 g, 2⁄5 kg, 700 g, 3⁄4 kg**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Burgmauer ist 300 m lang. 3⁄5 davon sind fertig gebaut. Vom fertigen Stück sind 2⁄3 schon verputzt. Wie viele Meter sind verputzt? Lösung: **120 m**. Typische Fehler: 180 (sach-schritt-vergessen), 200 (sach-schritt-vergessen), 60 (sach-frage-verfehlt).
 
 ## 5.9.2-T2: Ich kann das Ganze oder den Anteil bestimmen und Sachaufgaben mit Bruchteilen lösen.
 
@@ -10323,57 +10324,57 @@ Baut auf: 5.9.2-T1 (Ich kann den Bruchteil einer Größe berechnen.)
 
 ### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nenner sagt: In so viele gleich große Gruppen wird geteilt. *Beispiel:* 1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder. *Lösungsschritt:* Teile die Anzahl durch den Nenner.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nenner sagt: In so viele gleich große Gruppen wird geteilt. *Beispiel:* 1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder. *Lösungsschritt:* Teile die Anzahl durch den Nenner.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Auf der Burg leben 12 Ritter. / 1⁄2 der Ritter reitet zum Turnier. / Wie viele Ritter sind das? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: **6 Ritter**. Typische Fehler: 10 (div-falsche-rechenart).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Buch kostet 6 €. / Tom hat schon 1⁄3 davon gespart. / Wie viel Euro sind das? _(Bild: Bruchbild: Streifen mit 3 Teilen, 1 gefärbt)_ Lösung: **2 €**. Typische Fehler: 3 (div-falsche-rechenart), 4 (sach-frage-verfehlt).
-- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Im Korb liegen 12 Birnen. / 1⁄3 davon ist gelb. / Rechnung: 12 : 3 = ▢ / Es sind ▢ gelbe Birnen. _(Bild: Bruchbild: Kugeln mit 12 Teilen, 0 gefärbt)_ Lösung: a = **4**, b = **4**
-- `04` AFB I · _Modellieren (+ Kommunizieren)_ · 15 Kinder spielen im Hof. / 1⁄3 von ihnen spielt Fangen. / Welche Rechnung passt? _(Bild: Bruchbild: Streifen mit 3 Teilen, 1 gefärbt)_
-  - ☐ 15 − 3
-  - ☐ 15 · 3
-  - ☑ 15 : 3
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · 1⁄2 des Streifens ist gefärbt. / Dieses Teil ist 3 m lang. / Wie lang ist der ganze Streifen? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: **6 m**. Typische Fehler: 3 (bruch-ganzes-teil), 5 (sach-falsche-rechnung).
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · In der Klasse sind 24 Kinder. / 1⁄3 der Kinder kommt mit dem Bus. / Wie viele Kinder sind das? _(Bild: Bruchbild: Streifen mit 3 Teilen, 1 gefärbt)_ Lösung: **8 Kinder**. Typische Fehler: 21 (div-falsche-rechenart), 16 (sach-frage-verfehlt).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Spiel kostet 4 €. / Ali hat schon 1⁄2 davon gespart. / Wie viel Euro sind das? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: **2 €**.
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Im Korb liegen 12 Äpfel. / 1⁄4 davon ist rot. / Rechnung: 12 : 4 = ▢ / Es sind ▢ rote Äpfel. _(Bild: Bruchbild: Kugeln mit 12 Teilen, 0 gefärbt)_ Lösung: a = **3**, b = **3**
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · 12 Kinder spielen im Hof. / 1⁄2 von ihnen spielt Fangen. / Welche Rechnung passt? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_
+  - ☑ 12 : 2
+  - ☐ 12 · 2
+  - ☐ 12 − 2
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · 1⁄2 des Streifens ist gefärbt. / Dieses Teil ist 4 cm lang. / Wie lang ist der ganze Streifen? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: **8 cm**. Typische Fehler: 4 (bruch-ganzes-teil), 6 (sach-falsche-rechnung).
 - `06` AFB I · _Modellieren (+ Kommunizieren)_ · Das Fest dauert 60 min. / 1⁄2 der Zeit wird getanzt. / Wie viele Minuten sind das? _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: **30 min**. Typische Fehler: 58 (div-falsche-rechenart).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile zuerst durch den Nenner. Nimm das Ergebnis dann mit dem Zähler mal. *Beispiel:* 3⁄4 von 8 Kindern: 8 : 4 = 2 und 2 · 3 = 6. *Lösungsschritt:* Rechne zuerst einen Teil aus. Wie viele Teile sind gemeint?
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · In der Klasse sind 30 Kinder. / 5⁄6 der Kinder haben ein Haustier. / Wie viele Kinder sind das? _(Bild: Bruchbild: Streifen mit 6 Teilen, 5 gefärbt)_ Lösung: **25 Kinder**. Typische Fehler: 5 (bruchteil-zaehler-vergessen).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Im Stall der Burg stehen 36 Tiere. / 5⁄6 davon sind Pferde. _(Bild: Bruchbild: Streifen mit 6 Teilen, 5 gefärbt)_
-  - a) Wie viele Tiere sind 1⁄6 davon? **6 Tiere**. Typische Fehler: 30 (div-falsche-rechenart).
-  - b) Wie viele Pferde sind es? **30 Pferde**. Typische Fehler: 6 (bruchteil-zaehler-vergessen).
-- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Ein Buch hat 36 Seiten. / Lina hat schon 2⁄3 davon gelesen. / Wie viele Seiten fehlen noch? _(Bild: Bruchbild: Streifen mit 3 Teilen, 2 gefärbt)_ Lösung: **12 Seiten**. Typische Fehler: 24 (sach-schritt-vergessen).
-- `04` AFB I · _Modellieren_ · 5⁄8 von 32 Kindern fahren mit dem Rad. / Welche Rechnung passt?
-  - ☐ 32 : 8
-  - ☑ 32 : 8 · 5
-  - ☐ 32 − 8 · 5
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · 1⁄8 der Mauer ist 50 m lang. / Wie lang ist die ganze Mauer? _(Bild: Bruchbild: Streifen mit 8 Teilen, 1 gefärbt)_ Lösung: **400 m**. Typische Fehler: 50 (bruch-ganzes-teil), 58 (sach-falsche-rechnung).
-- `06` AFB III · _Modellieren_ · Mia und Jonas haben je 40 €. / Mia gibt 3⁄4 davon aus. / Jonas gibt 3⁄5 davon aus. / Wie viel Euro gibt Mia mehr aus als Jonas? Lösung: **6 €**. Typische Fehler: 30 (sach-schritt-vergessen), 24 (sach-schritt-vergessen), 54 (sub-addiert).
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · In der Klasse sind 21 Kinder. / 2⁄3 der Kinder spielen ein Instrument. / Wie viele Kinder sind das? _(Bild: Bruchbild: Streifen mit 3 Teilen, 2 gefärbt)_ Lösung: **14 Kinder**. Typische Fehler: 7 (bruchteil-zaehler-vergessen).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Auf dem Hof leben 25 Tiere. / 2⁄5 davon sind Hühner. _(Bild: Bruchbild: Streifen mit 5 Teilen, 2 gefärbt)_
+  - a) Wie viele Tiere sind 1⁄5 davon? **5 Tiere**. Typische Fehler: 20 (div-falsche-rechenart).
+  - b) Wie viele Hühner sind es? **10 Hühner**. Typische Fehler: 5 (bruchteil-zaehler-vergessen), 15 (sach-frage-verfehlt).
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Ein Buch hat 100 Seiten. / Finn hat schon 4⁄5 davon gelesen. / Wie viele Seiten fehlen noch? _(Bild: Bruchbild: Streifen mit 5 Teilen, 4 gefärbt)_ Lösung: **20 Seiten**. Typische Fehler: 80 (sach-schritt-vergessen).
+- `04` AFB I · _Modellieren_ · 3⁄8 von 24 Kindern fahren mit dem Rad. / Welche Rechnung passt?
+  - ☐ 24 : 8
+  - ☐ 24 − 8 · 3
+  - ☑ 24 : 8 · 3
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · 1⁄10 des Weges ist 40 m lang. / Wie lang ist der ganze Weg? _(Bild: Bruchbild: Streifen mit 10 Teilen, 1 gefärbt)_ Lösung: **400 m**. Typische Fehler: 40 (bruch-ganzes-teil), 50 (sach-falsche-rechnung).
+- `06` AFB III · _Modellieren_ · Mia und Ali haben je 40 €. / Mia gibt 3⁄4 davon aus. / Ali gibt 1⁄2 davon aus. / Wie viel Euro gibt Mia mehr aus als Ali? Lösung: **10 €**. Typische Fehler: 30 (sach-schritt-vergessen), 20 (sach-schritt-vergessen), 50 (sub-addiert).
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruchteil besteht aus mehreren gleich großen Teilen. Rechne zuerst einen Teil aus: Teile durch den Zähler. *Lösungsschritt:* Das Ganze hat so viele Teile, wie der Nenner sagt. Nimm einen Teil mal den Nenner.
 
-- `01` AFB I · _Modellieren_ · 5⁄8 eines Weges sind 1500 m lang. Wie lang ist der ganze Weg? Lösung: **2400 m**. Typische Fehler: 300 (sach-schritt-vergessen), 12000 (bruchteil-zaehler-vergessen).
-- `02` AFB II · _Modellieren_ · Ein Sack Mehl wiegt 2 kg. 9⁄10 davon werden verbacken. Wie viel Gramm bleiben übrig? Lösung: **200 g**. Typische Fehler: 1800 (sach-schritt-vergessen), 20 (umrechnungszahl).
-- `03` AFB II · _Modellieren_ · Ali hat schon 2⁄5 des Preises gespart, das sind 10 €. Wie viel kostet das Fahrrad? Lösung: **25 €**. Typische Fehler: 5 (sach-schritt-vergessen), 15 (sach-frage-verfehlt), 50 (bruchteil-zaehler-vergessen).
-- `04` AFB I · _Modellieren_ · Auf dem Hof leben 60 Tiere. 1⁄4 davon sind Kühe, 3⁄5 sind Schafe.
-  - a) Wie viele Kühe sind es? **15 Kühe**. Typische Fehler: 56 (div-falsche-rechenart).
-  - b) Wie viele Schafe sind es? **36 Schafe**. Typische Fehler: 12 (bruchteil-zaehler-vergessen).
+- `01` AFB I · _Modellieren_ · 4⁄5 einer Mauer sind 1200 m lang. Wie lang ist die ganze Mauer? Lösung: **1500 m**. Typische Fehler: 300 (sach-schritt-vergessen), 960 (bruch-ganzes-teil), 6000 (bruchteil-zaehler-vergessen).
+- `02` AFB II · _Modellieren_ · Ein Sack Mehl wiegt 4 kg. 5⁄8 davon werden verbacken. Wie viel Gramm bleiben übrig? Lösung: **1500 g**. Typische Fehler: 2500 (sach-schritt-vergessen), 3500 (bruchteil-zaehler-vergessen), 150 (umrechnungszahl).
+- `03` AFB II · _Modellieren_ · Mia hat schon 7⁄10 des Preises gespart, das sind 105 €. Wie viel kostet der Roller? Lösung: **150 €**. Typische Fehler: 15 (sach-schritt-vergessen), 45 (sach-frage-verfehlt), 1050 (bruchteil-zaehler-vergessen).
+- `04` AFB I · _Modellieren_ · Auf dem Hof leben 20 Tiere. 1⁄2 davon sind Kühe, 2⁄5 sind Schafe.
+  - a) Wie viele Kühe sind es? **10 Kühe**. Typische Fehler: 18 (div-falsche-rechenart).
+  - b) Wie viele Schafe sind es? **8 Schafe**. Typische Fehler: 4 (bruchteil-zaehler-vergessen).
 - `05` AFB II · _Modellieren_ · Auf dem Hof leben 12 Tiere. 1⁄4 davon sind Kühe, 1⁄3 sind Schafe. Der Rest sind Hühner. Wie viele Hühner sind es? Lösung: **5 Hühner**. Typische Fehler: 7 (sach-frage-verfehlt), 9 (sach-schritt-vergessen), 8 (sach-schritt-vergessen).
-- `06` AFB III · _Modellieren_ · Paul hat schon 3⁄8 eines Buches gelesen, das sind 90 Seiten. Wie viele Seiten muss Paul noch lesen? Lösung: **150 Seiten**. Typische Fehler: 240 (sach-frage-verfehlt), 30 (sach-schritt-vergessen), 90 (bruch-ganzes-teil).
+- `06` AFB III · _Modellieren_ · Mia hat schon 2⁄3 eines Buches gelesen, das sind 40 Seiten. Wie viele Seiten muss Mia noch lesen? Lösung: **20 Seiten**. Typische Fehler: 60 (sach-frage-verfehlt), 40 (bruch-ganzes-teil).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen? *Lösungsschritt:* Erster Schritt: 1 h = 60 min.
 
 - `01` AFB I · _Modellieren_ · Welcher Bruchteil einer Stunde sind 15 min? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **1⁄4**. Typische Fehler: 15⁄100 (umrechnungszahl), 4⁄1 (bruch-vertauscht).
-- `02` AFB II · _Modellieren_ · Von 12 Kindern kommen 8 mit dem Bus. Welcher Bruchteil ist das? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **8⁄12**. Typische Fehler: 8⁄4 (bruch-teil-zu-rest), 12⁄8 (bruch-vertauscht), 4⁄12 (sach-frage-verfehlt).
-- `03` AFB II · _Modellieren_ · 5⁄8 der Ladung sind 500 kg. Wie schwer ist die ganze Ladung? Lösung: **800 kg**. Typische Fehler: 100 (sach-schritt-vergessen), 300 (sach-frage-verfehlt), 4000 (bruchteil-zaehler-vergessen).
-- `04` AFB III · _Modellieren_ · Ein Brett ist 2 m lang. Emre sägt 50 cm ab. Welcher Bruchteil ist das? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **1⁄4**. Typische Fehler: 50⁄100 (sach-schritt-vergessen).
-- `05` AFB II · _Modellieren_ · Eine Wanderung ist 24 km lang. Vor der Rast schafft die Gruppe 1⁄4 der Strecke, nach der Rast noch einmal 1⁄6 der Strecke. Wie viele Kilometer fehlen dann noch? Lösung: **14 km**. Typische Fehler: 10 (sach-frage-verfehlt), 18 (sach-schritt-vergessen), 20 (sach-schritt-vergessen).
-- `06` AFB III · _Modellieren_ · Ida gibt 3⁄8 des Taschengelds aus. Danach sind noch 25 € übrig. Wie viel Taschengeld hatte Ida am Anfang? Lösung: **40 €**. Typische Fehler: 15 (sach-frage-verfehlt), 5 (sach-schritt-vergessen).
+- `02` AFB II · _Modellieren_ · Von 12 Kindern kommen 9 mit dem Bus. Welcher Bruchteil ist das? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **9⁄12**. Typische Fehler: 9⁄3 (bruch-teil-zu-rest), 12⁄9 (bruch-vertauscht), 3⁄12 (sach-frage-verfehlt).
+- `03` AFB II · _Modellieren_ · 10⁄12 des Weges sind 1000 m. Wie lang ist der ganze Weg? Lösung: **1200 m**. Typische Fehler: 100 (sach-schritt-vergessen), 200 (sach-frage-verfehlt), 12000 (bruchteil-zaehler-vergessen).
+- `04` AFB III · _Modellieren_ · Ein Käse wiegt 2 kg. Tom schneidet 250 g ab. Welcher Bruchteil ist das? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **1⁄8**. Typische Fehler: 250⁄1000 (sach-schritt-vergessen).
+- `05` AFB II · _Modellieren_ · Eine Wanderung ist 12 km lang. Vor der Rast schafft die Gruppe 1⁄3 der Strecke, nach der Rast noch einmal 1⁄4 der Strecke. Wie viele Kilometer fehlen dann noch? Lösung: **5 km**. Typische Fehler: 7 (sach-frage-verfehlt), 8 (sach-schritt-vergessen), 9 (sach-schritt-vergessen).
+- `06` AFB III · _Modellieren_ · Mia gibt 1⁄5 des Taschengelds aus. Danach sind noch 16 € übrig. Wie viel Taschengeld hatte Mia am Anfang? Lösung: **20 €**. Typische Fehler: 4 (sach-frage-verfehlt), 80 (bruch-ganzes-teil).
 
 ## 5.9.3-K1: Ich kann Dezimalzahlen in die Stellenwerttafel eintragen und Brüche mit dem Nenner 10, 100 oder 1000 als Dezimalzahl schreiben.
 
@@ -10419,7 +10420,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Feld ist ein Hundertstel. Eine 
 - `05` AFB II · _Kommunizieren_ · Schau auf die Zahl 8,49. / Welche Ziffer steht an der Stelle der Hundertstel? Lösung: **9**. Typische Fehler: 4 (dezimal-stelle), 8 (dezimal-stelle).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Elif sagt: „0,2 und 0,20 sind gleich viel.“ / Stimmt das? / Die Stellenwerttafel hilft dir. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h: 0 2 · / 0 2 0)_
   - ☐ Falsch. / Es gilt 0,2 < 0,20.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 0,2 = 0,20.
   - ☐ Falsch. / Es gilt 0,2 > 0,20.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -10457,7 +10458,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst das Komma: Links davon s
 - `02` AFB II · _Kommunizieren_ · Schreibe als Dezimalzahl: 9 Einer, 7 Hundertstel und 2 Tausendstel. Lösung: **9,072**. Typische Fehler: 9,72 (null-platzhalter), 97,2 (dezimal-stelle).
 - `03` AFB II · _Kommunizieren_ · Schreibe 1,07 als gemischte Zahl. _(Brucheingabe mit Feld für die Ganzen; jeder gleichwertige Bruch ist richtig)_ Lösung: **1 7⁄100**. Typische Fehler: 1 7⁄10 (dezimal-stelle), 107⁄1000 (dezimal-stelle).
 - `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Emre schreibt: 9⁄1000 = 0,009. Stimmt das?
-  - ☑ Stimmt.
+  - ☑ Stimmt. 9⁄1000 = 0,009.
   - ☐ Falsch. Es gilt 9⁄1000 = 0,0009.
   - ☐ Falsch. Es gilt 9⁄1000 = 0,09.
 - `05` AFB II · _Kommunizieren_ · Vier Gleichungen stimmen, eine ist falsch. Welche Gleichung ist falsch?
@@ -10726,6 +10727,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |

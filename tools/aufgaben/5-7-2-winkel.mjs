@@ -158,7 +158,7 @@ export function winkelVergleichen() {
     () => { const g = 5 * zz(8, 28), rest = suche(() => [5 * zz(6, 32), 5 * zz(6, 32)], ([a, b]) => Math.abs(a - b) >= 15 && Math.abs(a - g) >= 15 && Math.abs(b - g) >= 15);
       return vergleich(Z('Zwei der Winkel sind gleich groß.', 'Welche sind es?', 'Kreuze beide an.'), mische([g, g, ...rest]), 'gleich', 'G',
         h3('Gleich große Winkel können verschieden liegen.', 'Auch die Schenkel können verschieden lang sein.', 'Vergleiche nur die Öffnungen.'), { mehrfach: true }); },
-    () => vergleich(Z('Schau dir die beiden Winkel an.', 'Welcher Winkel ist größer?'), fuenfer(2, 6, 32, 4), 'groesster', 'G',
+    () => vergleich(Z('Die Bögen sind verschieden groß.', 'Kreuze den größeren Winkel an.'), fuenfer(2, 6, 32, 4), 'groesster', 'G',
       h3('Ein großer Bogen macht einen Winkel nicht größer.', 'Schau nur auf die Schenkel.', 'Vergleiche, wie weit sie sich öffnen.')),
     () => { const gs = mische([5 * zz(6, 17), 5 * zz(20, 34), wahl([5 * zz(6, 17), 5 * zz(20, 34)])]);
       return vergleich(Z('Welche Winkel sind kleiner als ein rechter Winkel?', 'Kreuze alle an.'), gs, 'spitz', 'G',

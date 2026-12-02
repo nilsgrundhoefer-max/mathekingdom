@@ -473,6 +473,11 @@
    "hinweis": "Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16.",
    "kind": "Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16."
   },
+  "dual-ziffer": {
+   "beschreibung": "Schreibt im Zweiersystem eine Ziffer größer als 1.",
+   "hinweis": "Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0.",
+   "kind": "Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1."
+  },
   "dual-umgedreht": {
    "beschreibung": "Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge.",
    "hinweis": "Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem.",
@@ -27196,7 +27201,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 5 m · 3 m = 15 m²."
    },
    "einheit": "€",
    "nachweis": [
@@ -28674,7 +28680,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Quadrat gilt A = a² und u = 4 · a."
+    "tipp": "Im Quadrat gilt A = a² und u = 4 · a.",
+    "loesungsschritt": "Erster Schritt: 12,5 cm · 8 cm = 100 cm²."
    },
    "einheiten": [
     "cm",
@@ -30951,7 +30958,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 9 m · 3 m : 2 = 13,5 m²."
    },
    "einheit": "€",
    "nachweis": [
@@ -32430,7 +32438,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = {g·h⁄2} nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = {g·h⁄2} nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: 300 mm = 30 cm."
    },
    "einheiten": [
     "cm",
@@ -32558,7 +32567,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = {g·h⁄2} nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = {g·h⁄2} nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: 4 cm · 6 cm : 2 = 12 cm²."
    },
    "einheiten": [
     "cm",
@@ -32604,7 +32614,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 16 m + 20 m + 12 m = 48 m."
    },
    "einheit": "€",
    "bild": {
@@ -35043,7 +35054,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 13 m · 6 m = 78 m²."
    },
    "einheit": "€",
    "nachweis": [
@@ -36637,7 +36649,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = g · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = g · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: 400 mm = 40 cm."
    },
    "einheiten": [
     "cm",
@@ -36764,7 +36777,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = g · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = g · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: 16 cm · 12 cm = 192 cm²."
    },
    "einheiten": [
     "cm",
@@ -36810,7 +36824,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 3 m + 2,5 m + 3 m + 2,5 m = 11 m."
    },
    "einheit": "€",
    "bild": {
@@ -39325,7 +39340,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 20 cm · 10 cm : 2 = 100 cm²."
    },
    "einheiten": [
     "m²",
@@ -41955,7 +41971,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: (6 m + 2,5 m) · 4 m : 2 = 17 m²."
    },
    "einheit": "€",
    "nachweis": [
@@ -43596,7 +43613,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = {a+c⁄2} · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = {a+c⁄2} · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: 2 · 45 cm² = 90 cm²."
    },
    "einheiten": [
     "cm",
@@ -43719,7 +43737,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stelle A = {a+c⁄2} · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung."
+    "tipp": "Stelle A = {a+c⁄2} · h nach der gesuchten Größe um oder setze zuerst ein und löse die Gleichung.",
+    "loesungsschritt": "Erster Schritt: (12 cm + 2 cm) · 12 cm : 2 = 84 cm²."
    },
    "einheiten": [
     "cm",
@@ -43766,7 +43785,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 9,5 m + 5 m + 1,5 m + 5 m = 21 m."
    },
    "einheit": "€",
    "bild": {
@@ -45987,7 +46007,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Mittellinie ist der Mittelwert der beiden parallelen Seiten: m = {a+c⁄2}."
+    "tipp": "Die Mittellinie ist der Mittelwert der beiden parallelen Seiten: m = {a+c⁄2}.",
+    "loesungsschritt": "Erster Schritt: 12 cm + 7 cm = 19 cm."
    },
    "einheiten": [
     "cm",
@@ -46031,7 +46052,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Länge vom Rechteck ist {a+c⁄2}. Stelle nach c um oder rechne in Schritten zurück."
+    "tipp": "Die Länge vom Rechteck ist {a+c⁄2}. Stelle nach c um oder rechne in Schritten zurück.",
+    "loesungsschritt": "Erster Schritt: 2 · 6,5 cm = 13 cm."
    },
    "einheiten": [
     "cm",
@@ -49682,7 +49704,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege oder ergänze. Wähle den Weg mit den wenigsten Rechnungen."
+    "tipp": "Zerlege oder ergänze. Wähle den Weg mit den wenigsten Rechnungen.",
+    "loesungsschritt": "Erster Schritt: 10 cm · 8,7 cm : 2 = 43,5 cm²."
    },
    "einheiten": [
     "cm²",
@@ -49879,7 +49902,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ergänze die Figur zu einem Rechteck und ziehe ab, was dazukam."
+    "tipp": "Ergänze die Figur zu einem Rechteck und ziehe ab, was dazukam.",
+    "loesungsschritt": "Erster Schritt: 4 cm · 2 cm = 8 cm²."
    },
    "einheiten": [
     "mm²",
@@ -50079,7 +50103,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst das Rechteck aus. Der Rest ist das Dreieck. Rechne dann im Dreieck rückwärts."
+    "tipp": "Rechne zuerst das Rechteck aus. Der Rest ist das Dreieck. Rechne dann im Dreieck rückwärts.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 6 cm = 36 cm²."
    },
    "einheiten": [
     "cm",
@@ -50489,7 +50514,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 9 m − 4 m = 5 m."
    },
    "einheit": "€",
    "bild": {
@@ -53120,7 +53146,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Lies die Längen als Abstand der Koordinaten ab. Zerlege oder ergänze, wenn keine Formel direkt passt."
+    "tipp": "Lies die Längen als Abstand der Koordinaten ab. Zerlege oder ergänze, wenn keine Formel direkt passt.",
+    "loesungsschritt": "Erster Schritt: 5 cm · 4 cm = 20 cm²."
    },
    "einheiten": [
     "cm²",
@@ -53244,7 +53271,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst die Höhe aus dem Flächeninhalt und der Grundseite. Die Höhe beginnt auf der Seite AB, nicht auf der x-Achse."
+    "tipp": "Berechne zuerst die Höhe aus dem Flächeninhalt und der Grundseite. Die Höhe beginnt auf der Seite AB, nicht auf der x-Achse.",
+    "loesungsschritt": "Erster Schritt: 2 · 3 cm² = 6 cm²."
    },
    "nachweis": [
     {
@@ -53297,7 +53325,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 6 m − 2 m = 4 m."
    },
    "einheiten": [
     "ha",
@@ -53651,7 +53680,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit."
+    "tipp": "Überlege zuerst, ob der Rand oder die Fläche gefragt ist. Rechne dann Schritt für Schritt und prüfe die Einheit.",
+    "loesungsschritt": "Erster Schritt: 6 m · 5,2 m : 2 = 15,6 m²."
    },
    "einheit": "€",
    "bild": {
@@ -110946,7 +110976,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Bruttopreis gehört zu 119 %. Der Nettopreis gehört zu 100 %."
+    "tipp": "Der Bruttopreis gehört zu 119 %. Der Nettopreis gehört zu 100 %.",
+    "loesungsschritt": "Erster Schritt: 100 + 19 = 119."
    },
    "nachweis": [
     "100 + 19 = 119",
@@ -110976,7 +111007,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nach dem Rabatt gibt es einen neuen Grundwert. Das Skonto bezieht sich auf den neuen Preis."
+    "tipp": "Nach dem Rabatt gibt es einen neuen Grundwert. Das Skonto bezieht sich auf den neuen Preis.",
+    "loesungsschritt": "Erster Schritt: 500 : 100 · 10 = 50."
    },
    "nachweis": [
     "500 : 100 · 10 = 50",
@@ -111013,7 +111045,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe."
+    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.",
+    "loesungsschritt": "Erster Schritt: 800 : 100 · 45 = 360."
    },
    "nachweis": [
     "800 : 100 · 45 = 360",
@@ -111096,7 +111129,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe."
+    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.",
+    "loesungsschritt": "Erster Schritt: 36 : 15 · 100 = 240."
    },
    "nachweis": [
     "36 : 15 · 100 = 240",
@@ -112256,7 +112290,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100."
+    "tipp": "Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100.",
+    "loesungsschritt": "Erster Schritt: 1 + 17,5 : 100 = 1,175."
    },
    "nachweis": [
     "1 + 17,5 : 100 = 1,175",
@@ -112286,7 +112321,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nach der ersten Änderung gibt es einen neuen Grundwert. Jede Änderung hat ihren eigenen Faktor."
+    "tipp": "Nach der ersten Änderung gibt es einen neuen Grundwert. Jede Änderung hat ihren eigenen Faktor.",
+    "loesungsschritt": "Erster Schritt: 1200 : 100 · 10 = 120."
    },
    "nachweis": [
     "1200 : 100 · 10 = 120",
@@ -113674,7 +113710,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der neue Wert ist der alte Wert mal Faktor q."
+    "tipp": "Der neue Wert ist der alte Wert mal Faktor q.",
+    "loesungsschritt": "Erster Schritt: 1 + 3,5 : 100 = 1,035."
    },
    "nachweis": [
     "1 + 3,5 : 100 = 1,035",
@@ -113708,7 +113745,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Mache zuerst die letzte Änderung rückgängig, dann die erste."
+    "tipp": "Rechne rückwärts: Mache zuerst die letzte Änderung rückgängig, dann die erste.",
+    "loesungsschritt": "Erster Schritt: 100 − 25 = 75."
    },
    "nachweis": [
     "100 − 25 = 75",
@@ -113744,7 +113782,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den alten Preis. Die Prozente beziehen sich auf den alten Preis."
+    "tipp": "Berechne zuerst den alten Preis. Die Prozente beziehen sich auf den alten Preis.",
+    "loesungsschritt": "Erster Schritt: 100 − 35 = 65."
    },
    "nachweis": [
     "100 − 35 = 65",
@@ -113824,7 +113863,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der neue Wert ist der alte Wert mal Faktor q."
+    "tipp": "Der neue Wert ist der alte Wert mal Faktor q.",
+    "loesungsschritt": "Erster Schritt: 1 + 3,5 : 100 = 1,035."
    },
    "nachweis": [
     "1 + 3,5 : 100 = 1,035",
@@ -113855,7 +113895,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Senkung bezieht sich auf den neuen Preis. Rechne mit einem Beispielpreis von 100 €."
+    "tipp": "Die Senkung bezieht sich auf den neuen Preis. Rechne mit einem Beispielpreis von 100 €.",
+    "loesungsschritt": "Erster Schritt: 100 + 60 = 160."
    },
    "nachweis": [
     "100 + 60 = 160",
@@ -115052,7 +115093,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jedes Konto hat sein eigenes Kapital und seinen eigenen Zinssatz. Rechne die Zinsen einzeln aus."
+    "tipp": "Jedes Konto hat sein eigenes Kapital und seinen eigenen Zinssatz. Rechne die Zinsen einzeln aus.",
+    "loesungsschritt": "Erster Schritt: 4800 : 100 · 2,25 = 108."
    },
    "nachweis": [
     "4800 : 100 · 2,25 = 108",
@@ -115176,7 +115218,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nur der Unterschied der beiden Zinssätze bringt mehr Zinsen."
+    "tipp": "Nur der Unterschied der beiden Zinssätze bringt mehr Zinsen.",
+    "loesungsschritt": "Erster Schritt: 2,75 − 2,25 = 0,5."
    },
    "nachweis": [
     "2,75 − 2,25 = 0,5",
@@ -116536,7 +116579,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst die Zinsen in Euro. Der Kredit ist der Grundwert."
+    "tipp": "Berechne zuerst die Zinsen in Euro. Der Kredit ist der Grundwert.",
+    "loesungsschritt": "Erster Schritt: 2556 − 2400 = 156."
    },
    "nachweis": [
     "2556 − 2400 = 156",
@@ -116661,7 +116705,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne in zwei Schritten zurück: erst auf die Zinsen vor der Steuer, dann auf das Kapital."
+    "tipp": "Rechne in zwei Schritten zurück: erst auf die Zinsen vor der Steuer, dann auf das Kapital.",
+    "loesungsschritt": "Erster Schritt: 100 − 25 = 75."
    },
    "nachweis": [
     "100 − 25 = 75",
@@ -119386,7 +119431,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne erst auf die Zinsen für ein ganzes Jahr. Rechne dann vom Prozentwert auf den Grundwert."
+    "tipp": "Rechne erst auf die Zinsen für ein ganzes Jahr. Rechne dann vom Prozentwert auf den Grundwert.",
+    "loesungsschritt": "Erster Schritt: 15 : 60 · 360 = 90."
    },
    "nachweis": [
     "15 : 60 · 360 = 90",
@@ -119416,7 +119462,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne die Zinsen in Euro und rechne sie auf 360 Tage hoch. Teile dann durch das Kapital."
+    "tipp": "Berechne die Zinsen in Euro und rechne sie auf 360 Tage hoch. Teile dann durch das Kapital.",
+    "loesungsschritt": "Erster Schritt: 7272 − 7200 = 72."
    },
    "nachweis": [
     "7272 − 7200 = 72",
@@ -120763,7 +120810,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das erste Geld bringt zwei Jahre lang Zinsen, das zweite nur ein Jahr."
+    "tipp": "Das erste Geld bringt zwei Jahre lang Zinsen, das zweite nur ein Jahr.",
+    "loesungsschritt": "Erster Schritt: 100 + 10 = 110."
    },
    "nachweis": [
     "100 + 10 = 110",
@@ -120799,7 +120847,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne Jahr für Jahr: erst die Zinsen addieren, dann die Rückzahlung abziehen."
+    "tipp": "Rechne Jahr für Jahr: erst die Zinsen addieren, dann die Rückzahlung abziehen.",
+    "loesungsschritt": "Erster Schritt: 100 + 8 = 108."
    },
    "nachweis": [
     "100 + 8 = 108",
@@ -143630,7 +143679,7 @@
       "fehlvorstellung": "term-ungleichartig"
      },
      {
-      "text": "Stimmt.",
+      "text": "Stimmt.\n5x · 6 = 30x.",
       "richtig": true
      },
      {

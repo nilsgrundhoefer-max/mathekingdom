@@ -53,7 +53,7 @@ export function dividieren() {
     () => { const k = zz(2, 6), n = zz(2, 4), z = -k * n;
       if (z < -20) return null;
       return antwort(Z(`Vor ${k} Stunden waren es 0 °C.`, 'Seitdem ist die Temperatur jede Stunde gleich viel gefallen.', 'Um wie viel Grad hat sie sich jede Stunde geändert?', 'Schreibe das Ergebnis mit Vorzeichen.'), -n, 'd', [[n, 'vorzeichen-division'], [z, 'sach-schritt-vergessen']],
-        H(1, 'Die ganze Änderung wird gleichmäßig auf die Stunden verteilt.', '(−12) : 4 = −3. Die Temperatur fällt jede Stunde um 3 Grad.', 'Lies die Temperatur am Thermometer ab. Teile sie durch die Anzahl der Stunden.'), [`(${zt(z)}) : ${k} = −${n}`], { einheit: 'Grad', bild: thermo(-20, 10, 1, 5, [z, 'jetzt']) }); },
+        H(1, 'Die ganze Änderung wird gleichmäßig auf die Stunden verteilt.', '(−12) : 4 = −3. Die Temperatur fällt jede Stunde um 3 Grad.', 'Lies die Temperatur am Thermometer ab. Teile sie durch die Anzahl der Stunden.'), [`(${zt(z)}) : ${k} = −${n}`], { einheit: '°C', bild: thermo(-20, 10, 1, 5, [z, 'jetzt']) }); },
     () => { const k = zz(3, 6), n = 5 * zz(2, 6), alt = 10 * zz(1, 6), neu = alt - k * n;
       if (neu >= 0) return null;
       return antwort(Z(`Der Kontostand ist durch ${k} gleiche Abbuchungen gefallen.`, 'Wie hoch war jede Abbuchung?', 'Schreibe das Ergebnis mit Vorzeichen.'), -n, 'd', [[n, 'vorzeichen-division'], [neu / k, 'sach-schritt-vergessen'], [(neu + alt) / k, 'abstand-ueber-null']].filter(([w]) => Number.isInteger(w)),

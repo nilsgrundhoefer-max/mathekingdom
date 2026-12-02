@@ -8,6 +8,7 @@ import { teilbarkeit } from './aufgaben/6-1-x1-teilbarkeit.mjs';
 import { kapitel } from './jahresplan-klasse-6.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
+import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
 import { brueche } from './aufgaben/6-1-1-brueche.mjs';
 import { erweitern } from './aufgaben/6-1-2-erweitern.mjs';
 import { kuerzen } from './aufgaben/6-1-3-kuerzen.mjs';
@@ -137,6 +138,7 @@ const ERZEUGER = [
   [61056105, zusammengesetzt610],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+{ const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
 // Operator am Satzanfang auch in den Kapiteln, die vor der Regel entstanden (ADR 0073): Fragen werden zu Aufträgen, Kennungen bleiben.
 { const offen = []; for (const a of aufgaben) if (/^6\.[12]\./.test(a.id)) stelleAufgabeUm(a, offen); if (offen.length) throw new Error(`Operator fehlt:\n${offen.join('\n')}`); }
 

@@ -148,7 +148,7 @@ export function flaechenVergleichen() {
     () => ohneBild.lang(h2('Das Rechteck hat Reihen mit gleich vielen Kästchen.', 'Teile die Anzahl der Kästchen durch die Breite.')),
   ]);
   sechs(Z1, 'E', [
-    () => zaehlen('Wie viele Kästchen bedeckt die Figur?', 'treppe', 3, h1('Teile die Figur in Rechtecke.')),
+    () => fehlenZumRechteck('Bestimme, wie viele Kästchen man dazufärben muss, damit aus der Figur ein Rechteck wird.', 3, h1('Stell dir das kleinste Rechteck um die Figur vor.')),
     () => welcheGroesser('Welche Figur ist am größten?', ['U', 'L', 'T'], 2, h1('Bestimme die Anzahl der Kästchen jeder Figur.'), { alle: true }),
     () => fehlenZumRechteck('Wie viele Kästchen fehlen der Figur zu einem Rechteck?', 3, h1('Rechne das ganze Rechteck aus und ziehe die Figur ab.')),
     () => ohneBild.breiter(h1('Rechne zuerst aus, wie lang das erste Rechteck ist.')),

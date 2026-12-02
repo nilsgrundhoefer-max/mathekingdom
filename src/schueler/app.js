@@ -873,13 +873,10 @@ export function markiereWoerter(karte, verzeichnis, ort) {
   const zeige = (el) => {
     blase?.remove();
     blase = h('div', { class: 'worterklaerung', id: 'worterklaerung', role: 'tooltip' }, h('b', {}, el.dataset.wort), h('span', {}, el.dataset.erklaerung));
-    karte.append(blase);
-    // Über dem Wort, damit Rechnung und Eingabefeld darunter frei bleiben; die Blase darf dabei über den Kartenrand ragen.
-    // Ist im Fenster oben kein Platz, steht sie unter dem Wort.
-    const k = karte.getBoundingClientRect(), w = el.getBoundingClientRect(), b = blase.getBoundingClientRect();
-    const oben = w.top - k.top - b.height - 6;
-    blase.style.left = `${Math.max(8, Math.min(w.left - k.left, k.width - b.width - 8))}px`;
-    blase.style.top = `${w.top - b.height - 6 >= 4 ? oben : w.bottom - k.top + 6}px`;
+    // Version 0.91 (Audit L164): Die Erklärung schwebt nicht mehr über dem Inhalt. Sie steht als eigene Zeile direkt unter der Zeile mit dem Wort
+    // und schiebt den Rest nach unten. So verdeckt sie weder den Aufgabentext noch eine Antwort oder eine Zeichnung.
+    const zeile = el.closest('.option, .teile li, .zuordnen b, .kaertchen-offen p, .aufgabentext') ?? el.parentElement;
+    (zeile?.closest('label.option, .zuordnen label') ?? zeile).after(blase);
   };
   const wortEl = (text, f) => h('span', { class: 'wort', tabIndex: 0, role: 'button', 'aria-describedby': 'worterklaerung', 'data-wort': f.wort, 'data-erklaerung': f.erklaerung,
     onmouseenter: (e) => { if (!fest) zeige(e.currentTarget); }, onmouseleave: () => { if (!fest) schliesse(); },
@@ -1296,10 +1293,18 @@ export function eingabefelder(auf, a, gesperrt) {
       h('select', { name: `paar-${p.links}`, disabled: gesperrt }, h('option', { value: '' }, 'bitte wählen'),
         a.reihenfolge.map((r) => h('option', { value: r, selected: letzte?.[p.links] === r }, r)))))));
     // Kapitel 6: Ein Teil kann auch eine Auswahl sein (wichtige Angaben, passende Rechnung, Antwortsatz).
-    case 'sachaufgabe': return h('ol', { class: 'teile' }, auf.teile.map((t, i) => h('li', { class: t.optionen ? 'teil-auswahl' : null }, h('span', {}, t.text), t.optionen
-      ? h('div', { class: 'optionen' }, t.optionen.map((o) => h('label', { class: 'option' },
-        h('input', { type: t.mehrfach ? 'checkbox' : 'radio', name: `teil-${i}`, value: o.text, disabled: gesperrt, checked: Boolean(Array.isArray(letzte?.[i]) && letzte[i].includes(o.text)) }), h('span', {}, o.text))))
-      : zahlfeld(`teil-${i}`, t.einheit, letzte?.[i]))));
+    case 'sachaufgabe': {
+      // Version 0.91 (Audit L036): Fragt Teil a nach der fehlenden Angabe, nennen die späteren Teile sie. Sie erscheinen deshalb erst,
+      // wenn das Kind in Teil a gewählt hat; die Wahl in Teil a steht dann fest. Nach einem Fehlversuch ist alles offen.
+      const verdeckt = auf.teile[0]?.art === 'fehlt' && !gesperrt && !(Array.isArray(letzte?.[0]) && letzte[0].length);
+      const liste = h('ol', { class: 'teile' }, auf.teile.map((t, i) => h('li', { class: t.optionen ? 'teil-auswahl' : null, hidden: verdeckt && i > 0 ? true : null }, h('span', {}, t.text), t.optionen
+        ? h('div', { class: 'optionen' }, t.optionen.map((o) => h('label', { class: 'option' },
+          h('input', { type: t.mehrfach ? 'checkbox' : 'radio', name: `teil-${i}`, value: o.text, disabled: gesperrt, checked: Boolean(Array.isArray(letzte?.[i]) && letzte[i].includes(o.text)),
+            onchange: verdeckt && i === 0 ? () => { liste.querySelectorAll('input[name="teil-0"]').forEach((x) => { x.disabled = true; }); liste.querySelectorAll('li[hidden]').forEach((x) => { x.hidden = false; }); liste.querySelector('.teil-hinweis')?.remove(); } : null }), h('span', {}, o.text))))
+        : zahlfeld(`teil-${i}`, t.einheit, letzte?.[i]))));
+      if (verdeckt) liste.append(h('li', { class: 'teil-hinweis klein' }, 'Wähle zuerst die fehlende Angabe. Dann geht es weiter.'));
+      return liste;
+    }
     case 'groesse': return groesseEingabe(auf, letzte, gesperrt);
     case 'diagramm': return h('div', { class: 'mitbild' }, h('div', { class: 'bildrahmen' }, saeulendiagramm(auf.diagramm)),
       h('ol', { class: `teile${auf.teile.length === 1 ? ' einzeln' : ''}` }, auf.teile.map((t, i) => h('li', {}, h('span', {}, t.text), zahlfeld(`teil-${i}`, t.einheit, letzte?.[i])))));
@@ -1527,6 +1532,9 @@ function loesungstext(auf) {
   if (auf.format === 'zahl' && auf.toleranz && /ungefähr/.test(auf.text ?? '')) return `ungefähr ${zahl(auf)} (richtig ist alles von ${gliedere(auf.loesung - auf.toleranz)} bis ${gliedere(auf.loesung + auf.toleranz)})`;
   switch (auf.format) {
     case 'zahlenstrahl': {
+      // Version 0.91 (Audit L188): Nennt die Aufgabe die Zahl (Markiere −1 3⁄5), steht die Lösung in derselben Form da.
+      const angabe = auf.eingabe === 'markieren' && auf.nachweis?.find((n) => n?.art === 'angabe')?.wert;
+      if (angabe) return String(angabe);
       // Kapitel 9: Am Strahl mit Teiler ist die Lösung die Nummer des Teilstrichs. Gezeigt wird die Zahl, die dort steht.
       const T = auf.strahl?.teiler ?? 1;
       if (T === 1 || typeof auf.loesung !== 'number') return zahl(auf);
@@ -1541,7 +1549,8 @@ function loesungstext(auf) {
     case 'zeichen': return zahl(auf);
     case 'schaetzen': return `ungefähr ${zahl(auf)} (richtig ist alles von ${gliedere(auf.bereich[0])} bis ${gliedere(auf.bereich[1])})`;
     case 'diagramm': return auf.teile.length === 1 ? zahl(auf.teile[0]) : auf.teile.map((t, i) => `${'abcdef'[i]}) ${zahl(t)}`).join('  ');
-    case 'tabelle': if (auf.tabelle.art === 'stellentafel') return 'siehe Tafel';
+    // Version 0.91 (Audit L013): Die Stellentafel nennt ihre Ziffern, nicht nur „siehe Tafel“.
+    case 'tabelle': if (auf.tabelle.art === 'stellentafel') return `${auf.tabelle.zeilen.map((z) => z.map((c) => (c && typeof c === 'object' ? auf.luecken[c.luecke].loesung : c)).join('')).join(', ')} (siehe Tafel)`;
       if (auf.tabelle.art === 'werte' || auf.tabelle.art === 'dreisatz') return 'siehe Tabelle';
       if (auf.tabelle.art === 'prozentband') return 'siehe Prozentband';
       // Klasse 6, Kapitel 5 (ADR 0048): Rechenraster mit Komma nennen die ganze Rechnung.
@@ -1938,10 +1947,10 @@ function brueckeErgebnis(a, meilenstein) {
 // Heftcode unter jeder gelösten Aufgabe ab Gold.
 // Nils, 2026-11-25 (ADR 0047): klein und grau, damit er nicht wie eine Heftaufgabe aussieht.
 const heftHinweis = (e) => e.heft && h('p', { class: 'heftcode', id: 'heftcode' }, 'Notiere im Heft: ', h('b', { class: 'code' }, e.heft), ' und dein Ergebnis. Ab und zu fragt dich der Heftcheck danach.');
-// Das Heftband über einer Heftaufgabe. Bei Zeichenaufgaben heißt es „Zeichne“, sonst „Rechne“.
-export const heftband = (auf) => h('p', { class: 'heftband', id: 'heftband', role: 'note' },
-  h('span', { class: 'heftsymbol', 'aria-hidden': 'true' }, '✎'), h('b', {}, 'Heftaufgabe: '),
-  `${/\b(Zeichne|Konstruiere|Zeichnet)\b/.test(auf.text) ? 'Zeichne' : 'Rechne'} im Heft. Gib danach nur dein Ergebnis ein.`);
+// Das Heftband über einer Heftaufgabe. Version 0.91 (Audit L133): Was im Heft zu tun ist, sagt der Auftrag („Im Heft: …“).
+// Das Band wiederholt es nicht, es sagt nur, was danach eingegeben wird.
+export const heftband = () => h('p', { class: 'heftband', id: 'heftband', role: 'note' },
+  h('span', { class: 'heftsymbol', 'aria-hidden': 'true' }, '✎'), h('b', {}, 'Heftaufgabe: '), 'Gib danach nur dein Ergebnis ein.');
 
 // ---------- Heftcheck (ADR 0014) ----------
 function heftcheckAnsicht() {

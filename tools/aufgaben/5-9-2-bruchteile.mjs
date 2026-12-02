@@ -108,7 +108,9 @@ export function bruchteile() {
         h1('Wandle die Länge in Zentimeter um. Berechne den Bruchteil und ziehe ihn von der ganzen Länge ab.'), { einheit: 'cm', nachweis: [`${m} m = ${G} cm`, `${br(z, n)} von ${G} cm = ${x} cm`, `${G} cm − ${x} cm = ${G - x} cm`] }); },
     () => { const [z, n] = wahl([[3, 5], [2, 5], [3, 4], [1, 4], [2, 3], [5, 6], [1, 6]]), x = (60 / n) * z, stimmt = wahl([true, false, false]), kn = kind(), falle = z * 10 + n, gesagt = stimmt ? x : falle, g = (w) => `${br(z, n)} h = ${w} min`;
       if (falle === x) return null;
-      return auswahl(`${kn} sagt: „${br(z, n)} h sind ${gesagt} min.“ Stimmt das?`, richtigZuerst([opt('Stimmt.', stimmt, 'bruch-als-komma'), opt(`Falsch. Es gilt ${g(stimmt ? falle : x)}.`, !stimmt, 'bruch-als-komma'), opt(`Falsch. Es gilt ${g(60 / n)}.`, false, 'bruchteil-zaehler-vergessen')].filter((o, i, l) => l.findIndex((p) => p.text === o.text) === i)),
+      return auswahl(`${kn} sagt: „${br(z, n)} h sind ${gesagt} min.“ Beurteile die Aussage.`, richtigZuerst(stimmt
+        ? [opt(`Stimmt. 60 min : ${n} · ${z} = ${x} min.`, true), opt(`Stimmt nicht. ${kn} hat den Bruch wie eine Dezimalzahl gelesen.`, false, 'bruch-als-komma'), opt('Stimmt nicht. Eine Stunde hat 100 min.', false, 'umrechnungszahl')]
+        : [opt(`Stimmt nicht. ${kn} hat den Bruch wie eine Dezimalzahl gelesen.`, true), opt(`Stimmt. Bei ${br(z, n)} h steht die ${z} für die Zehner.`, false, 'bruch-als-komma'), opt('Stimmt. Eine Stunde hat 100 min.', false, 'umrechnungszahl')]),
         h1('Eine Stunde hat 60 min. Berechne den Bruchteil von 60 min.'), { nachweis: [{ art: 'urteil', stimmt, behauptung: g(gesagt) }] }); },
     () => { const [g, k, f] = wahl([['kg', 'g', 1000], ['km', 'm', 1000], ['m', 'cm', 100]]), basis = mische([[1, 2], [1, 4], [3, 4], [1, 5], [2, 5], [3, 5], [4, 5], [3, 10], [7, 10], [9, 10]]).slice(0, 3), werte = basis.map(([z, n]) => (f / n) * z);
       const extra = [werte[0] + f / 20, werte[1] - f / 20].filter((w) => w > 0), alle = [...basis.map(([z, n], i) => [werte[i], `${br(z, n)} ${g}`]), ...extra.map((w) => [w, `${w} ${k}`])];
@@ -121,7 +123,7 @@ export function bruchteile() {
   ]);
 
   // ================= T2: Ganzes oder Anteil bestimmen, Sachaufgaben =================
-  const tT2 = h3('Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.', '1⁄2 von 8 Kindern: 8 : 2 = 4. Es sind 4 Kinder.', 'Teile die Anzahl durch den Nenner.');
+  const tT2 = h3('Der Nenner sagt: In so viele gleich große Gruppen wird geteilt.', '1⁄3 von 9 Kindern: 9 : 3 = 3. Es sind 3 Kinder.', 'Teile die Anzahl durch den Nenner.');
   sechs(T2, 'F', [
     () => { const { n, G } = stammF(), e = G / n, [wer, tut, einheit] = wahl([['Kinder', 'singt im Chor', 'Kinder'], ['Kinder', 'kommt mit dem Bus', 'Kinder'], ['Ritter', 'reitet zum Turnier', 'Ritter']]);
       if (G < 12 || G > 30) return null;

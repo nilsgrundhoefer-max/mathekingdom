@@ -79,7 +79,7 @@ export function volumenVergleichen6() {
       return zahl(Z(`Ein Quader ist aus Würfeln gebaut: ${a} Würfel lang, ${b} Würfel breit und ${c} Würfel hoch. An jeder Ecke des Quaders wird ein Würfel entfernt.`, 'Bestimme die Anzahl der übrigen Würfel.'), n - 8, [[n - 4, 'wuerfel-verdeckt'], [n, 'sach-schritt-vergessen']],
         H('E', 'Ein Quader hat 8 Ecken.'), { nachweis: [`${a} · ${b} · ${c} = ${n}`, `${n} − 8 = ${n - 8}`] }); },
     () => { const [a, b, c] = [zz(3, 5), zz(3, 6), zz(3, 5)], n = a * b * c;
-      return zahl(Z(`Ein Quader ist aus Würfeln gebaut: ${a} Würfel lang, ${b} Würfel tief und ${c} Würfel hoch. Von vorne nach hinten führt ein gerader Tunnel durch den Quader. Er ist einen Würfel breit und einen Würfel hoch.`, 'Bestimme die Anzahl der Würfel des Körpers.'), n - b, [[n - 1, 'wuerfel-verdeckt'], [n, 'sach-schritt-vergessen']],
+      return zahl(Z(`Ein Quader aus Würfeln ist ${a} Würfel lang, ${b} tief und ${c} hoch. Ein gerader Tunnel führt von vorne nach hinten hindurch. Er ist einen Würfel breit und einen Würfel hoch.`, 'Bestimme die Anzahl der Würfel des Körpers.'), n - b, [[n - 1, 'wuerfel-verdeckt'], [n, 'sach-schritt-vergessen']],
         H('E', 'Der Tunnel ist so lang wie der Quader tief ist.'), { nachweis: [`${a} · ${b} · ${c} = ${n}`, `${n} − ${b} = ${n - b}`] }); },
     () => { const [k, gleich, anders] = wahl([[[4, 3, 2], [[6, 2, 2], [12, 2, 1], [8, 3, 1]], [[4, 4, 2], [5, 3, 2], [6, 3, 2]]], [[6, 3, 2], [[9, 2, 2], [4, 3, 3], [6, 6, 1]], [[5, 4, 2], [8, 2, 2], [6, 3, 3]]], [[5, 4, 2], [[10, 2, 2], [8, 5, 1], [5, 2, 4]], [[6, 3, 2], [4, 4, 3], [5, 5, 2]]]]);
       const r = mische(gleich).slice(0, zz(2, 3)), f = mische(anders).slice(0, 5 - r.length), t = ([x, y, z]) => `${x} · ${y} · ${z} Würfel`;

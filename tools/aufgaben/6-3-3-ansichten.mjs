@@ -41,11 +41,12 @@ function bauKarten(text, w, von, falsche, hilfen, name, extra = {}) {
   return bildkarten(text, karten, hilfen, { bild: risseBild(riss(name, ansicht(w, von))), nachweis: [ANSICHT(von)], ...extra });
 }
 // Gitterzeichnen einer Ansicht: die Lösung liegt bei (1, 1), gefärbt werden darf an jeder Stelle.
-function ansichtFaerben(text, soll, fehler, hilfen, { bild = null, nachweis, rand = 2 } = {}) {
-  const b = Math.max(...soll.map((p) => p[0])) + 1, h = Math.max(...soll.map((p) => p[1])) + 1;
+// Version 0.91 (Audit L086): Das Raster ist nur eine Zeile und eine Spalte größer als nötig, mindestens 5 × 4. So bleibt die Seite kurz.
+function ansichtFaerben(text, soll, fehler, hilfen, { bild = null, nachweis, rand = 1 } = {}) {
+  const alle = [...soll, ...fehler.filter(([z]) => z).flatMap(([z]) => z)], b = Math.max(...alle.map((p) => p[0])) + 1, h = Math.max(...alle.map((p) => p[1])) + 1;
   const loesung = soll.map(([x, y]) => [x + 1, y + 1]);
   const fl = fehler.filter(([z]) => z && !gleicheZellen(z, soll)).map(([z, fv]) => [z.map(([x, y]) => [x + 1, y + 1]), fv]).filter(([z], i, l) => l.findIndex(([y]) => gleicheZellen(y, z)) === i);
-  return gitterZellen(text, GT(Math.max(b + rand + 1, 6), Math.max(h + rand + 1, 5)), loesung, fl, hilfen, { bedingung: { art: 'form', zellen: loesung }, ...(bild ? { bild } : {}), nachweis });
+  return gitterZellen(text, GT(Math.max(b + rand + 1, 5), Math.max(h + rand + 1, 4)), loesung, fl, hilfen, { bedingung: { art: 'form', zellen: loesung }, ...(bild ? { bild } : {}), nachweis });
 }
 
 // ---------- A1: Ansichten zuordnen ----------

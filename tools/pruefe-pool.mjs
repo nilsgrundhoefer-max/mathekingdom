@@ -257,7 +257,8 @@ const istFrage = (x) => typeof x === 'object' && x !== null && x.frage === true;
 function pruefeHilfen(a) {
   const soll = KARTEN[a.niveau] ?? [];
   for (const h of soll) if (!a.hilfen?.[h]?.trim()) melde(a.id, `Hilfekärtchen ${h} fehlt`);
-  for (const h of Object.keys(a.hilfen ?? {})) if (!soll.includes(h)) melde(a.id, `Hilfekärtchen ${h} ist auf Niveaustufe ${a.niveau} nicht vorgesehen`);
+  // Version 0.91 (Audit L129): Auf E darf zum Tipp ein Lösungsschritt kommen (mehrschrittige Aufgaben).
+  for (const h of Object.keys(a.hilfen ?? {})) if (!soll.includes(h) && !(a.niveau === 'E' && h === 'loesungsschritt')) melde(a.id, `Hilfekärtchen ${h} ist auf Niveaustufe ${a.niveau} nicht vorgesehen`);
   for (const [name, h] of Object.entries(a.hilfen ?? {})) for (const g of gleichungenIn(h)) {
     if (g.danach === '?') continue; // vorgeführte Rechnung, die geprüft werden soll („20 : 4 = 6?“)
     if (!stimmt(g)) melde(a.id, `Gleichung im Hilfekärtchen ${name} stimmt nicht: ${g.ganz}`);

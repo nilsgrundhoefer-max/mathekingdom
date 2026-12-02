@@ -116,7 +116,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wie oft passt der Nenner in den Zähl
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Kreis ist ein Ganzes. / Schreibe auf zwei Arten. / 8⁄3 = ▢ + ▢⁄3 _(Bild: Bruchbild: 3 Ganze, je Kreis mit 3 Teilen, 8 gefärbt)_ Lösung: g = **2**, k = **2**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Kuchen hat 6 gleich große Stücke. / Die Gäste essen 7 Stücke. / Berechne, wie viele Kuchen das sind. / Schreibe als gemischte Zahl. _(Brucheingabe mit Feld für die Ganzen; nur als gemischte Zahl richtig, sonst Hinweis „fast richtig“)_ Lösung: **1 1⁄6**. Typische Fehler: 2 1⁄6 (gemischt-umwandeln), 1 7⁄6 (gemischt-umwandeln).
 - `06` AFB III · _Argumentieren_ · Elif rechnet: 1 3⁄6 = 9⁄6 / Beurteile die Rechnung.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 1 3⁄6 = 9⁄6.
   - ☐ Falsch. / Es gilt 1 3⁄6 = 13⁄6.
   - ☐ Falsch. / Es gilt 1 3⁄6 = 4⁄6.
 
@@ -214,7 +214,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm Zähler und Nenner mit derselben
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bruch wird zuerst mit 5 und dann mit 7 erweitert. Gib an, mit welcher einen Zahl du ihn gleich hättest erweitern können. Lösung: **35**. Typische Fehler: 12 (erweitern-addiert), 7 (sach-schritt-vergessen), 40 (sach-falsche-rechnung).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Erweitere 3⁄4 nacheinander mit 4, mit 5 und mit 2. Gib an, wie der Bruch am Ende heißt. _(Brucheingabe; nur genau dieser Bruch ist richtig)_ Lösung: **120⁄160**. Typische Fehler: 60⁄80 (sach-schritt-vergessen), 33⁄44 (erweitern-addiert), 3⁄160 (erweitern-nur-ein-teil).
 - `04` AFB III · _Argumentieren_ · Elif behauptet: „45⁄54 ist genauso groß wie 5⁄6, denn der Bruch wurde nur mit 9 erweitert.“ Beurteile die Aussage.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 45⁄54 = 5⁄6.
   - ☐ Falsch. Es gilt 45⁄54 < 5⁄6.
   - ☐ Falsch. Es gilt 45⁄54 > 5⁄6.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Mosaik ist 9⁄40 der Fläche blau. Die Fläche wird in ein Raster mit 600 gleich großen Feldern geteilt. Gib an, wie viele Felder blau sind. Lösung: **135**. Typische Fehler: 9 (erweitern-nur-ein-teil), 15 (sach-schritt-vergessen), 465 (sach-frage-verfehlt).
@@ -362,7 +362,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Kürzen teilst du Zähler und Ne
   - ☑ 4
   - ☐ 8
 - `06` AFB III · _Argumentieren_ · Ida kürzt 50⁄60 so: Den Zähler teilt Ida durch 10, den Nenner durch 10. Das Ergebnis ist 5⁄6. Prüfe, ob die Gleichung 50⁄60 = 5⁄6 stimmt.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 50⁄60 = 5⁄6.
   - ☐ Falsch. Es gilt 50⁄60 = 5⁄60.
   - ☐ Falsch. Es gilt 50⁄60 = 10⁄6.
   - ☐ Falsch. Es gilt 50⁄60 = 5⁄12.
@@ -610,7 +610,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Teile sind gleich groß. Mehr Tei
   - ☐ 7⁄9
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den passenden Zähler an. / 8⁄19 < ▢⁄19 < 10⁄19 Lösung: a = **9**
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Noah sagt: „6⁄19 ist kleiner als 6⁄13.“ / Beurteile die Aussage. _(Bild: Bruchbild: A: Streifen mit 19 Teilen, 6 gefärbt; B: Streifen mit 13 Teilen, 6 gefärbt)_
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 6⁄19 < 6⁄13.
   - ☐ Falsch. / Es gilt 6⁄19 > 6⁄13.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -812,7 +812,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in die kleinere Einheit
 - `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Emre rechnet: 4⁄5 von 15 kg = 12 kg / Beurteile die Rechnung. _(Bild: Bruchbild: Streifen mit 5 Teilen, 4 gefärbt)_
   - ☐ Falsch. / Es gilt 4⁄5 von 15 kg = 3 kg.
   - ☐ Falsch. / Es gilt 4⁄5 von 15 kg = 10 kg.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 4⁄5 von 15 kg = 12 kg.
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze das passende Zeichen an. / 3⁄4 von 16 € ▢ 2⁄3 von 6 €
   - ☐ =
   - ☐ <
@@ -834,7 +834,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* In t geht die Rechnung nicht auf. Wan
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht. *Lösungsschritt:* Erster Schritt: 2 t = 2000 kg.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 77⁄80 von 2 t. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mg, g, kg, t)_ Lösung: **1925 kg**. Typische Fehler: 25 kg (bruchteil-zaehler-vergessen), 75 kg (sach-frage-verfehlt).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wanderweg ist 2 km lang. 3⁄4 davon sind im Wald. Von diesem Stück sind wieder 2⁄5 steil. Berechne, wie lang das steile Stück ist. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **600 m**. Typische Fehler: 1500 m (sach-schritt-vergessen), 800 m (sach-schritt-vergessen).
@@ -842,7 +842,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in die kleinere Einheit um, da
 - `04` AFB III · _Argumentieren_ · Paul behauptet: „3⁄4 von 2 h sind genauso lang wie 2⁄4 von 3 h.“ Beurteile die Aussage.
   - ☐ Falsch. Es gilt 3⁄4 von 2 h < 2⁄4 von 3 h.
   - ☐ Falsch. Es gilt 3⁄4 von 2 h > 2⁄4 von 3 h.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 3⁄4 von 2 h = 2⁄4 von 3 h.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Mia mischt Apfelsaft und Wasser im Verhältnis 1 : 4. / Sie macht 2 l Schorle. / Berechne, wie viel Milliliter Apfelsaft sie braucht. Lösung: **400 ml**. Typische Fehler: 500 (verhaeltnis-als-anteil), 1600 (sach-frage-verfehlt), 200 (sach-schritt-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne die Zeitspannen. Beginne mit der kürzesten. _(Ordnen; die Karten liegen so da: 2⁄3 h, 7⁄12 h, 5⁄6 h, 41 min, 2760 s)_ Lösung: **7⁄12 h, 2⁄3 h, 41 min, 2760 s, 5⁄6 h**
 
@@ -896,7 +896,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne rückwärts: Teile zuerst durc
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal. *Lösungsschritt:* Erster Schritt: 17 km 200 m = 17200 m.
 
 - `01` AFB I · _Modellieren_ · 43⁄50 einer Strecke sind 17 km 200 m. Berechne, wie lang die ganze Strecke ist. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **20 km**. Typische Fehler: 0,4 km (sach-schritt-vergessen), 860 km (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren_ · In einer Gruppe kommen auf 2 Jungen 3 Mädchen. / Gib an, welcher Anteil der Gruppe Mädchen sind. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄2 (verhaeltnis-als-anteil), 2⁄3 (verhaeltnis-als-anteil), 2⁄5 (sach-frage-verfehlt).
@@ -938,7 +938,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Abstände von 0 bis 1. Das
   - ☐ 4⁄4
   - ☐ 4⁄6
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Der Pfeil zeigt auf 5⁄3. / Ida sagt: „Das ist dasselbe wie 1 2⁄3.“ / Beurteile die Aussage. _(Bild: Zahlenstrahl 0 bis 2, Teilstriche alle 1⁄3, Pfeil auf 5⁄3)_
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 5⁄3 = 1 2⁄3.
   - ☐ Falsch. / Es gilt 5⁄3 = 2 2⁄3.
   - ☐ Falsch. / Es gilt 5⁄3 = 1 1⁄3.
 
@@ -1045,7 +1045,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit den Zählern. Der Nenner b
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Akku ist zu 9⁄10 voll. / Tom hört Musik und verbraucht 7⁄10 vom ganzen Akku. / Berechne, wie voll der Akku jetzt ist. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: undefined mit 10 Teilen, 9 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 16⁄10 (sub-addiert), 7⁄10 (sach-frage-verfehlt), 1⁄10 (sach-frage-verfehlt).
 - `06` AFB III · _Argumentieren_ · Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6 / Beurteile die Rechnung.
   - ☐ Falsch. / Es gilt 4⁄6 + 1⁄6 = 6⁄6.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 4⁄6 + 1⁄6 = 5⁄6.
   - ☐ Falsch. / Es gilt 4⁄6 + 1⁄6 = 5⁄12.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -1243,7 +1243,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm die beiden Nenner miteinander ma
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für einen Teig braucht man 2⁄3 l Milch. / Dazu kommen 1⁄8 l Wasser. / Berechne, wie viel Flüssigkeit das zusammen ist. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: A: Kreis mit 3 Teilen, 2 gefärbt; B: Kreis mit 8 Teilen, 1 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **19⁄24 l**. Typische Fehler: 3⁄11 (bruch-add-zaehler-nenner), 3⁄24 (bruch-add-ungleichnamig).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Kreis A zeigt 1⁄2. / Kreis B zeigt 2⁄7. / Mara rechnet: 1⁄2 + 2⁄7 = 11⁄14 / Beurteile die Rechnung. _(Bild: Bruchbild: A: Kreis mit 2 Teilen, 1 gefärbt; B: Kreis mit 7 Teilen, 2 gefärbt)_
   - ☐ Falsch. / Es gilt 1⁄2 + 2⁄7 = 3⁄9.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 1⁄2 + 2⁄7 = 11⁄14.
   - ☐ Falsch. / Es gilt 1⁄2 + 2⁄7 = 3⁄14.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -1311,7 +1311,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm nur den Zähler mal. Der Nenner 
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne 11⁄12 · 6. / Kürze das Ergebnis vollständig. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5 1⁄2**. Typische Fehler: 66⁄72 (bruch-mal-nenner-mit), 11⁄72 (bruch-mal-nenner-mit).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jeder Kreis zeigt 2⁄9. / Sara rechnet: 2 · 2⁄9 = 4⁄9 / Beurteile die Rechnung. _(Bild: Bruchbild: A: Kreis mit 9 Teilen, 2 gefärbt; B: Kreis mit 9 Teilen, 2 gefärbt)_
   - ☐ Falsch. / Es gilt 2 · 2⁄9 = 4⁄9.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 2 · 2⁄9 = 4⁄9.
   - ☐ Falsch. / Es gilt 2 · 2⁄9 = 4⁄18.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -1568,7 +1568,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in einen unechten Bruch um und
   - ☐ Die Menge mit der Gruppenzahl und mit der Kinderzahl multiplizieren.
   - ☑ Die Menge durch das Produkt aus Gruppenzahl und Kinderzahl dividieren.
 - `05` AFB II · _Modellieren_ · Ole fährt an vier Tagen 3 1⁄2 km, 3 3⁄4 km, 1 1⁄2 km und 2 km. Berechne, wie viele Kilometer das im Durchschnitt pro Tag sind. Kürze vollständig. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2 11⁄16 km**. Typische Fehler: 43⁄4 (sach-schritt-vergessen), 43⁄12 (sach-falsche-rechnung).
-- `06` AFB III · _Modellieren_ · Bei Fest A teilen sich 3 Gäste 4 1⁄2 l Punsch, bei Fest B teilen sich 5 Gäste 7 1⁄4 l. Vergleiche, wie viel ein Gast bekommt. Kreuze das passende Zeichen an. 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5
+- `06` AFB III · _Modellieren_ · Fest A: 3 Gäste teilen sich 4 1⁄2 l Punsch. Fest B: 5 Gäste teilen sich 7 1⁄4 l. Vergleiche die Menge je Gast. Kreuze das passende Zeichen an. 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5
   - ☑ >
   - ☐ =
   - ☐ <
@@ -1714,7 +1714,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Bruchteil bezieht sich auf den 
   - ☐ Es ist größer als der erste Bruchteil, weil noch einmal multipliziert wird.
   - ☐ Es ist so groß wie die Summe der beiden Bruchteile.
   - ☐ Es liegt zwischen den beiden Bruchteilen.
-- `05` AFB II · _Modellieren_ · In der Klasse A sind 2⁄3 der Kinder in einem Verein, 2⁄5 davon in einem Sportverein. In der Klasse B sind 1⁄5 in einem Verein, 1⁄4 davon in einem Sportverein. Vergleiche die Bruchteile der Kinder im Sportverein. Kreuze das passende Zeichen an. 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5
+- `05` AFB II · _Modellieren_ · Klasse A: 2⁄3 der Kinder sind im Verein, 2⁄5 davon im Sportverein. Klasse B: 1⁄5 sind im Verein, 1⁄4 davon im Sportverein. Vergleiche die Anteile im Sportverein. Kreuze das passende Zeichen an. 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5
   - ☐ =
   - ☐ <
   - ☑ >
@@ -1753,7 +1753,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Dividieren heißt hier: zählen, wie 
   - ☐ Es ist kleiner als die Zahl, denn Dividieren verkleinert immer.
 - `07` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 1⁄2 : 3⁄8. Gib das Ergebnis als vollständig gekürzte gemischte Zahl an. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1 1⁄3**. Typische Fehler: 3⁄16 (bruch-kehrwert), 3⁄4 (bruch-kehrwert).
 - `08` AFB II · _Argumentieren_ · Paul rechnet: 3⁄5 : 1⁄2 = 1 1⁄5 / Beurteile die Rechnung.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 3⁄5 : 1⁄2 = 1 1⁄5.
   - ☐ Falsch. Es gilt 3⁄5 : 1⁄2 = 5⁄6.
   - ☐ Falsch. Es gilt 3⁄5 : 1⁄2 = 3⁄10.
 - `09` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne 3⁄14 : 9⁄16 und kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄21**. Typische Fehler: 27⁄224 (bruch-kehrwert), 21⁄8 (bruch-kehrwert).
@@ -2285,7 +2285,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die beschriftete Kante, die zu 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ecke ist verdeckt, wenn an ihr nur gestrichelte Kanten liegen.
 
 - `01` AFB I · _Kommunizieren_ · Das Schrägbild zeigt ein dreiseitiges Prisma. Gib an, wie viele Ecken verdeckt sind. _(Bild: koerper)_ Lösung: **1**. Typische Fehler: 3 (verdeckt-nicht-gezaehlt).
-- `02` AFB II · _Kommunizieren_ · Ein Quader hat a = 4 cm, b = 2 cm und c = 3 cm. Du zeichnest sein Schrägbild ins Heft: Ein Zentimeter sind zwei Kästchen. Ein Zentimeter Tiefe ist eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist. Lösung: **8**. Typische Fehler: 6 (tiefe-nicht-verkuerzt), 10 (tiefe-nicht-verkuerzt), 5 (tiefe-nicht-verkuerzt).
+- `02` AFB II · _Kommunizieren_ · Ein Quader hat a = 4 cm, b = 2 cm und c = 3 cm. Im Schrägbild ist ein Zentimeter zwei Kästchen, ein Zentimeter Tiefe eine Kästchendiagonale. Gib an, wie viele Kästchen hoch das Schrägbild ist. Lösung: **8**. Typische Fehler: 6 (tiefe-nicht-verkuerzt), 10 (tiefe-nicht-verkuerzt), 5 (tiefe-nicht-verkuerzt).
 - `03` AFB II · _Kommunizieren_ · Das Schrägbild eines Quaders ist im Heft 10 Kästchen breit. Die Vorderfläche ist 8 Kästchen breit. Gib an, wie viele Zentimeter tief der Quader ist. Lösung: **2**. Typische Fehler: 4 (tiefe-nicht-verkuerzt), 1 (tiefe-nicht-verkuerzt).
 - `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ali sagt: „Im Schrägbild eines Würfels sind alle Kanten gleich lang gezeichnet.“ Beurteile die Aussage. _(Bild: koerper)_
   - ☐ Stimmt. Im Schrägbild sieht man alle Teile gleich gut.
@@ -2468,45 +2468,45 @@ Baut auf: 6.3.3-A1 (Ich kann Ansichten von vorne, von oben und von der Seite ein
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir vor, du schaust von vorne. *Beispiel:* Färbe für jeden Würfel, den du siehst, ein Kästchen. *Lösungsschritt:* Würfel hintereinander siehst du nur einmal.
 
-- `01` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (3|3)**
-- `02` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von vorne. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 8 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2)**
-- `03` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von oben. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1)**
-- `04` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 2 1 3 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (3|2) (3|3)**
-- `05` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von oben. _(Bild: Quader im Schrägbild, Maße 4 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (2|2) (3|2) (4|2) (1|3) (2|3) (3|3) (4|3)**
-- `06` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Würfels von vorne. _(Bild: Würfel im Schrägbild, Maße 3 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (3|3)**
+- `02` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von vorne. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2)**
+- `03` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von oben. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 4)_ Lösung: **(1|1) (2|1) (3|1) (4|1)**
+- `04` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 2 1 3 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (3|2) (3|3)**
+- `05` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von oben. _(Bild: Quader im Schrägbild, Maße 4 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (2|2) (3|2) (4|2) (1|3) (2|3) (3|3) (4|3)**
+- `06` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Würfels von vorne. _(Bild: Würfel im Schrägbild, Maße 3 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3)**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir vor, du schaust von vorne. *Beispiel:* Färbe für jeden Würfel, den du siehst, ein Kästchen. *Lösungsschritt:* Würfel hintereinander siehst du nur einmal.
 
-- `01` AFB I · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 0 3 / 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (3|2) (3|3)**
-- `02` AFB I · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 2 / 1 0 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2)**
-- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe den Grundriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 8 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2) (1|3) (2|3) (3|3) (4|3) (5|3)**
-- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. / Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
-- `05` AFB II · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 0 1 / 0 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (2|2)**
-- `06` AFB III · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 1 0 / 0 1 0 / 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 0 3 / 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2) (3|3)**
+- `02` AFB I · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 2 / 1 0 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 4)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2)**
+- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe den Grundriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2) (1|3) (2|3) (3|3) (4|3) (5|3)**
+- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. / Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 4)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
+- `05` AFB II · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 0 1 / 0 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 4)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (2|2)**
+- `06` AFB III · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 1 0 / 0 1 0 / 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dich links neben den Würfelbau. *Lösungsschritt:* Was vorne ist, liegt im Seitenriss rechts.
 
-- `01` AFB I · _Kommunizieren_ · Der Seitenriss ist die Ansicht von links. Färbe den Seitenriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 2 1 / 1 1 0 / 0 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
-- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (1|3)**
-- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. Färbe den Seitenriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 2 cm, 4 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 7)_ Lösung: **(1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4)**
-- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
-- `05` AFB II · _Kommunizieren_ · Färbe den Grundriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 2 0 / 0 1 0 / 2 3 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
-- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 3 0 0 / 1 2 1 1 / 0 0 0 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Seitenriss ist die Ansicht von links. Färbe den Seitenriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 2 1 / 1 1 0 / 0 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
+- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (1|3)**
+- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. Färbe den Seitenriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 2 cm, 4 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4)**
+- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
+- `05` AFB II · _Kommunizieren_ · Färbe den Grundriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 2 0 / 0 1 0 / 2 3 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
+- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 3 0 0 / 1 2 1 1 / 0 0 0 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (3|3)**
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Von hinten sind links und rechts vertauscht.
 
-- `01` AFB I · _Kommunizieren_ · Du gehst um den Würfelbau herum. Färbe die Ansicht von hinten. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 1 0 / 1 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
-- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe die Ansicht von rechts. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
-- `03` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
-- `04` AFB III · _Kommunizieren_ · Der Aufriss eines Quaders hat 5 mal 2 Kästchen. Sein Grundriss hat 5 mal 3 Kästchen. Färbe seinen Seitenriss. _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2)**
-- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Auf den Turm hinten in Spalte 1 von links kommt noch ein Würfel. Färbe den neuen Aufriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 1 / 3 0 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 7)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3) (1|4)**
-- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 9 Würfeln, Türme von vorne nach hinten: 0 1 1 0 / 0 0 1 1 / 3 1 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `01` AFB I · _Kommunizieren_ · Du gehst um den Würfelbau herum. Färbe die Ansicht von hinten. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 1 0 / 1 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe die Ansicht von rechts. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `03` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
+- `04` AFB III · _Kommunizieren_ · Der Aufriss eines Quaders hat 5 mal 2 Kästchen. Sein Grundriss hat 5 mal 3 Kästchen. Färbe seinen Seitenriss. _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2)**
+- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Auf den Turm hinten in Spalte 1 von links kommt noch ein Würfel. Färbe den neuen Aufriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 1 / 3 0 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3) (1|4)**
+- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 9 Würfeln, Türme von vorne nach hinten: 0 1 1 0 / 0 0 1 1 / 3 1 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
 
 ## 6.3.4-P1: Ich kann Prismen erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.
 
@@ -2671,7 +2671,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Grundflächen gehören nicht zur 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke. *Lösungsschritt:* Erster Schritt: 10 − 2 = 8.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Netz eines Prismas besteht aus 10 Flächen. Gib an, wie viele Ecken das Prisma hat. Lösung: **16**. Typische Fehler: 10 (netz-ecken-gezaehlt), 8 (koerper-unvollstaendig-gezaehlt), 24 (ecken-kanten-verwechselt).
 - `02` AFB II · _Argumentieren_ · Prüfe, ob sich das Netz zu einem Prisma falten lässt. Kreuze die richtige Antwort an. _(Bild: netz)_
@@ -2758,7 +2758,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Seitendreieck liegt an einer Ka
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine der Flächen ist die Grundfläche.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine der Flächen ist die Grundfläche. *Lösungsschritt:* Erster Schritt: 11 − 1 = 10.
 
 - `01` AFB I · _Kommunizieren_ · Eine Pyramide hat 11 Flächen. Gib an, wie viele Kanten sie hat. Lösung: **20**. Typische Fehler: 22 (koerper-unvollstaendig-gezaehlt), 30 (prisma-pyramide), 11 (ecken-kanten-verwechselt).
 - `02` AFB II · _Kommunizieren_ · Zähle an der sechsseitigen Pyramide Ecken, Flächen und Kanten. Rechne dann Ecken plus Flächen minus Kanten. Gib das Ergebnis an. _(Bild: koerper)_ Lösung: **2**. Typische Fehler: 4 (koerper-unvollstaendig-gezaehlt), 14 (koerper-unvollstaendig-gezaehlt).
@@ -3184,7 +3184,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei Treppen-Netzen hilft es, Quadrat 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Finde für A und für B die gegenüberliegende Fläche.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Finde für A und für B die gegenüberliegende Fläche. *Lösungsschritt:* Erster Schritt: 7 − 1 = 6.
 
 - `01` AFB I · _Probleme lösen_ · Das Würfelnetz gehört zu einem Spielwürfel. Gib an, welche Zahl du erhältst, wenn du die Zahlen auf A und B addierst. _(Bild: netz)_ Lösung: **8**. Typische Fehler: 6 (gegenueber-benachbart), 7 (gegenueber-benachbart).
 - `02` AFB II · _Argumentieren (+ Probleme lösen)_ · Noah sagt: „Bei einem Spielwürfel ist die Summe der Augen oben und unten immer gleich.“ Beurteile die Aussage.
@@ -3306,7 +3306,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Spalte t zählt die Tausendstel. 
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Lies die Zahl in der Stellenwerttafel ab. / Schreibe sie als Dezimalzahl. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 7 1 8 8)_ Lösung: **7,188**. Typische Fehler: 7188 (dezimal-stelle).
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe die Zahl aus der Stellenwerttafel als Bruch. / Nimm den Nenner 1000. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 0 4 7 3)_ _(Brucheingabe; nur genau dieser Bruch ist richtig)_ Lösung: **473⁄1000**. Typische Fehler: 473⁄100 (dezimal-stelle), 1000⁄473 (bruch-vertauscht).
 - `06` AFB III · _Argumentieren_ · Lena schreibt: 7⁄1000 = 0,007 / Beurteile die Aussage.
-  - ☑ Stimmt.
+  - ☑ Stimmt. / 7⁄1000 = 0,007.
   - ☐ Falsch. / Es gilt 7⁄1000 = 0,07.
   - ☐ Falsch. / Es gilt 7⁄1000 = 0,7.
 
@@ -3349,7 +3349,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne beim Komma und arbeite nach l
   - ☑ 6,5 = 6 5⁄100
   - ☐ 6⁄10 = 0,6
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Dezimalzahl: 1 Einer und 8189 Zehntausendstel. Lösung: **1,8189**. Typische Fehler: 18189 (dezimal-stelle).
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer. / Die Zehntel und die Hundertstel haben verschiedene Ziffern. / Die Zehntel sind 1, die Tausendstel sind 7. / Die Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln. / Gib die Zahl an. Lösung: **0,187**. Typische Fehler: 0,178 (stellenwert), 0,781 (stellenwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Finde die Dezimalzahl mit drei Stellen nach dem Komma und ohne Einer. / Die Zehntel sind 1, die Tausendstel sind 7. / Die Ziffer der Hundertstel ist die Summe aus Zehnteln und Tausendsteln. / Gib die Zahl an. Lösung: **0,187**. Typische Fehler: 0,178 (stellenwert), 0,781 (stellenwert).
 
 ## 6.4.1-S2: Ich kann den Stellenwert einer Ziffer angeben, Endnullen erkennen und Größen mit Komma schreiben.
 
@@ -4951,7 +4951,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich. *Lösungsschritt:* Erster Schritt: 6 − 1,5 = 4,5.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: 0,2 · (6 − 1,5) + 0,4 Lösung: **1,3**.
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo die Klammer stehen muss, damit das Ergebnis 19,6 ist.
@@ -5024,7 +5024,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Tausche und fasse so zusammen, dass g
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben. *Lösungsschritt:* Erster Schritt: 0,125 · 8 = 1.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 0,125 · 3,2 · 8 Lösung: **3,2**. Typische Fehler: 0,4 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto braucht auf 100 km 6,8 l Benzin. / Gib an, wie viel es auf 250 km braucht. Lösung: **17 l**. Typische Fehler: 1700 (sach-schritt-vergessen).
@@ -5271,10 +5271,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Würfel in einer 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Quader hat 8 Ecken.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Quader hat 8 Ecken. *Lösungsschritt:* Erster Schritt: 5 · 4 · 3 = 60.
 
 - `01` AFB I · _Kommunizieren_ · Ein Quader ist aus Würfeln gebaut: 5 Würfel lang, 4 Würfel breit und 3 Würfel hoch. An jeder Ecke des Quaders wird ein Würfel entfernt. / Bestimme die Anzahl der übrigen Würfel. Lösung: **52**. Typische Fehler: 56 (wuerfel-verdeckt), 60 (sach-schritt-vergessen).
-- `02` AFB II · _Kommunizieren_ · Ein Quader ist aus Würfeln gebaut: 5 Würfel lang, 3 Würfel tief und 4 Würfel hoch. Von vorne nach hinten führt ein gerader Tunnel durch den Quader. Er ist einen Würfel breit und einen Würfel hoch. / Bestimme die Anzahl der Würfel des Körpers. Lösung: **57**. Typische Fehler: 59 (wuerfel-verdeckt), 60 (sach-schritt-vergessen).
+- `02` AFB II · _Kommunizieren_ · Ein Quader aus Würfeln ist 5 Würfel lang, 3 tief und 4 hoch. Ein gerader Tunnel führt von vorne nach hinten hindurch. Er ist einen Würfel breit und einen Würfel hoch. / Bestimme die Anzahl der Würfel des Körpers. Lösung: **57**. Typische Fehler: 59 (wuerfel-verdeckt), 60 (sach-schritt-vergessen).
 - `03` AFB II · _Kommunizieren_ · Ein Quader ist 4 Würfel lang, 3 Würfel breit und 2 Würfel hoch. Alle Würfel sind gleich groß. / Kreuze alle Quader an, die dasselbe Volumen haben.
   - ☑ 8 · 3 · 1 Würfel
   - ☐ 6 · 3 · 2 Würfel
@@ -5352,7 +5352,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Würfel mit 1 dm Kantenlänge hat
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch. *Lösungsschritt:* Erster Schritt: 4 · 5 = 20.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader besteht aus 140 Würfeln mit der Kantenlänge 1 cm. Er ist 4 cm lang und 5 cm breit. / Bestimme seine Höhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **7 cm**. Typische Fehler: 120 cm (sach-schritt-vergessen), 20 cm (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader ist aus Würfeln mit der Kantenlänge 3 cm gebaut. Er ist 5 Würfel lang, 4 Würfel breit und 3 Würfel hoch. / Bestimme sein Volumen. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **1620 cm³**. Typische Fehler: 540 cm³ (volumen-oberflaeche-verwechselt), 180 cm³ (volumen-waechst-wie-kante), 60 cm³ (sach-schritt-vergessen).
@@ -5588,7 +5588,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* V = a · b · c. Alle Kanten brauchen
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst alle Kanten in Dezimeter um.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst alle Kanten in Dezimeter um. *Lösungsschritt:* Erster Schritt: 1,5 m = 15 dm.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Truhe ist 1,5 m lang, 60 cm breit und 3 dm hoch. / Berechne ihr Volumen in Kubikdezimetern. _(Größe eingeben, Einheit wählen aus dm³, m³, cm³, dm²; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **270 dm³**. Typische Fehler: 27 dm³ (umrechnungszahl), 2700 dm³ (umrechnungszahl).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat die Kanten 6 cm, 2 cm und 2 cm. Alle drei Kanten werden verdoppelt. / Gib an, wie viel mal so groß das Volumen dann ist. Lösung: **8**. Typische Fehler: 2 (volumen-waechst-wie-kante), 6 (volumen-kanten-addiert), 4 (volumen-oberflaeche-verwechselt).
@@ -5657,7 +5657,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne das Volumen in dm³. 1 dm³ 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite. *Lösungsschritt:* Erster Schritt: 72 l = 72 dm³.
 
 - `01` AFB I · _Modellieren_ · Ein Aquarium fasst 72 l. Es ist 8 dm lang und 20 cm breit. / Bestimme seine Höhe. _(Größe eingeben, Einheit wählen aus dm, cm, dm², dm³)_ Lösung: **4,5 dm**. Typische Fehler: 0,45 dm (einheiten-nicht-angeglichen), 9 dm (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Schwimmbecken ist 50 m lang, 12 m breit und 2 m tief. / Rechne im Heft. / Bestimme, wie viele Hektoliter Wasser in das Becken passen. _(Größe eingeben, Einheit wählen aus hl, l, m³, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **12 000 hl**. Typische Fehler: 1200 hl (umrechnungszahl), 120 000 hl (umrechnungszahl), 120 hl (umrechnungszahl).
@@ -5722,11 +5722,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in zwei Quader. E
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist. *Lösungsschritt:* Erster Schritt: 10 cm · 5 cm · 5 cm = 250 cm³.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne das Volumen des Körpers. _(Bild: Körper aus 4 Quadern (10 × 5 × 1, 10 × 5 × 2, 3 × 5 × 2, 4 × 5 × 2), Maße 10 cm, 5 cm, 5 cm, 3 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **220 cm³**. Typische Fehler: 250 cm³ (sach-schritt-vergessen), 30 cm³ (sach-schritt-vergessen), 244 cm³ (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne das Volumen des Körpers. _(Bild: Körper aus 3 Quadern (7 × 5 × 3, 2 × 5 × 4, 2 × 5 × 4), Maße 7 dm, 3 dm, 2 dm, 4 dm, 5 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **185 dm³**. Typische Fehler: 145 dm³ (sach-schritt-vergessen), 245 dm³ (teilflaeche-doppelt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Körper besteht aus zwei Quadern. Der untere Quader ist 6 cm lang, 4 cm breit und 6 cm hoch. Der obere Quader ist 3 cm lang und 4 cm breit. Der ganze Körper hat das Volumen 192 cm³. / Bestimme die Höhe des oberen Quaders. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4 cm**. Typische Fehler: 16 cm (sach-schritt-vergessen), 6 cm (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Körper besteht aus zwei Quadern. Unten: 6 cm lang, 4 cm breit, 6 cm hoch. Oben: 3 cm lang, 4 cm breit. Der Körper hat das Volumen 192 cm³. / Bestimme die Höhe des oberen Quaders. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4 cm**. Typische Fehler: 16 cm (sach-schritt-vergessen), 6 cm (sach-schritt-vergessen).
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Wassertrog aus Stein ist außen 12 dm lang, 5 dm breit und 6 dm hoch. Die Wände und der Boden sind überall 1 dm dick. Oben ist der Trog offen. / Bestimme das Volumen des Steins. _(Größe eingeben, Einheit wählen aus dm³, l, dm², m³)_ Lösung: **210 dm³**. Typische Fehler: 150 dm³ (sach-schritt-vergessen), 140 dm³ (sach-schritt-vergessen), 240 dm³ (deckel-mitgerechnet).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Würfel mit der Kantenlänge 7 cm wird an einer Ecke ein Würfel mit der Kantenlänge 3 cm herausgeschnitten. / Bestimme das Volumen des Restkörpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **316 cm³**. Typische Fehler: 343 cm³ (sach-schritt-vergessen), 64 cm³ (volumen-waechst-wie-kante).
 - `06` AFB III · _Argumentieren_ · Aus einem Würfel wird an einer Ecke ein kleiner Würfel herausgeschnitten. / Sara sagt: „Volumen und Oberflächeninhalt werden beide kleiner.“ / Beurteile die Aussage.
@@ -5759,15 +5759,15 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unt
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unten, hinten und links. *Beispiel:* Ein einzelner Würfel hat 6 Quadrate außen. *Lösungsschritt:* Zähle Seite für Seite: oben, unten, vorne, hinten, links, rechts.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. / Zähle auch unten, hinten und links. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 2 / 1 1 0)_ Lösung: **26**. Typische Fehler: 42 (klebeflaeche-mitgezaehlt).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut. / Bestimme den Oberflächeninhalt. / Wähle auch die passende Einheit. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 0 / 0 1 2)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **26 cm²**. Typische Fehler: 36 cm² (klebeflaeche-mitgezaehlt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus 6 Würfeln. / Einzeln haben die Würfel 6 · 6 = ▢ Quadrate. / Der Körper hat 5 Klebestellen. / Bestimme die Anzahl der Quadrate außen. / Dort fallen 2 · 5 = ▢ Quadrate weg. / Außen bleiben ▢ Quadrate. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 0 2 / 1 1 1)_ Lösung: e = **36**, w = **10**, z = **26**
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Quader ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. _(Bild: Quader 3 × 2 × 1 mit sichtbaren Einheitswürfeln)_ Lösung: **22**. Typische Fehler: 11 (oberflaeche-drei-flaechen), 36 (klebeflaeche-mitgezaehlt), 6 (volumen-oberflaeche-verwechselt).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. / Zähle auch unten, hinten und links. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 2 2)_ Lösung: **22**. Typische Fehler: 36 (klebeflaeche-mitgezaehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut. / Bestimme den Oberflächeninhalt. / Wähle auch die passende Einheit. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 2 2)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **22 cm²**. Typische Fehler: 36 cm² (klebeflaeche-mitgezaehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus 4 Würfeln. / Einzeln haben die Würfel 6 · 4 = ▢ Quadrate. / Der Körper hat 3 Klebestellen. / Bestimme die Anzahl der Quadrate außen. / Dort fallen 2 · 3 = ▢ Quadrate weg. / Außen bleiben ▢ Quadrate. _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 1 1)_ Lösung: e = **24**, w = **6**, z = **18**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Quader ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. _(Bild: Quader 3 × 1 × 3 mit sichtbaren Einheitswürfeln)_ Lösung: **30**. Typische Fehler: 15 (oberflaeche-drei-flaechen), 54 (klebeflaeche-mitgezaehlt), 9 (volumen-oberflaeche-verwechselt).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Körper besteht aus 4 Würfeln. / Kreuze den Körper mit den wenigsten Quadraten außen an.
-  - ☑ A _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 1 / 1 1)_
-  - ☐ B _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 1 / 2 0)_
-  - ☐ C _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 2 / 1 0)_
-- `06` AFB III · _Argumentieren_ · Eine Stange besteht aus 4 Würfeln in einer Reihe. / Ein Block besteht aus 2 · 2 Würfeln. / Lena sagt: „Beide haben gleich viele Quadrate außen.“ / Beurteile die Aussage.
+  - ☐ A _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 1 1)_
+  - ☐ B _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 2 / 0 1)_
+  - ☑ C _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 / 2)_
+- `06` AFB III · _Argumentieren_ · Eine Stange besteht aus 4 Würfeln in einer Reihe. / Ein Block besteht aus 2 · 2 Würfeln. / Paul sagt: „Beide haben gleich viele Quadrate außen.“ / Beurteile die Aussage.
   - ☐ Falsch. / Die Stange hat 16 Quadrate außen. / Der Block hat 18 Quadrate außen.
   - ☐ Stimmt. / Beide bestehen aus 4 Würfeln.
   - ☑ Falsch. / Der Block hat 16 Quadrate außen. / Die Stange hat 18 Quadrate außen.
@@ -5776,31 +5776,31 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unt
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Klebefläche liegt innen und zählt nicht zum Oberflächeninhalt. Sie fehlt an beiden Quadern. *Lösungsschritt:* Berechne beide Oberflächeninhalte, addiere sie und ziehe zweimal die Klebefläche ab.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus zwei Quadern zusammengeklebt. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (5 × 2 × 4, 3 × 2 × 4), Zerlegung in zwei Farben mit Schnittlinie, Maße 5 cm, 2 cm, 4 cm, 3 cm, 4 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **116 cm²**. Typische Fehler: 128 cm² (klebeflaeche-mitgezaehlt), 122 cm² (klebeflaeche-mitgezaehlt), 76 cm² (sach-schritt-vergessen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (8 × 3 × 2, 2 × 3 × 5), Maße 8 dm, 3 dm, 2 dm, 2 dm, 7 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **142 dm²**. Typische Fehler: 154 dm² (klebeflaeche-mitgezaehlt), 148 dm² (klebeflaeche-mitgezaehlt), 92 dm² (sach-schritt-vergessen).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Quader sind 5 cm lang, 5 cm breit und 2 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt. / Berechne den Oberflächeninhalt des neuen Körpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **130 cm²**. Typische Fehler: 180 cm² (klebeflaeche-mitgezaehlt), 155 cm² (klebeflaeche-mitgezaehlt), 90 cm² (sach-schritt-vergessen).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit der Kantenlänge 2 cm gebaut. / Bestimme seinen Oberflächeninhalt. _(Bild: Würfelbau aus 8 Würfeln, Türme von vorne nach hinten: 2 2 1 / 1 2 0)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **112 cm²**. Typische Fehler: 28 cm² (sach-schritt-vergessen), 56 cm² (volumen-waechst-wie-kante), 192 cm² (klebeflaeche-mitgezaehlt).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 2 dm lang, 6 dm breit und 1 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht. / Rechne im Heft. / Berechne die Fläche, die gestrichen wird. _(Bild: Körper aus 3 Quadern (6 × 6 × 1, 4 × 6 × 1, 2 × 6 × 1), Maße 2 dm, 1 dm, 6 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **96 dm²**. Typische Fehler: 132 dm² (deckel-mitgerechnet), 36 dm² (sach-schritt-vergessen).
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader. / Kreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.
-  - ☑ 72 cm²
-  - ☐ 36 cm²
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus zwei Quadern zusammengeklebt. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (8 × 4 × 2, 3 × 4 × 1), Zerlegung in zwei Farben mit Schnittlinie, Maße 8 cm, 4 cm, 2 cm, 3 cm, 1 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **126 cm²**. Typische Fehler: 150 cm² (klebeflaeche-mitgezaehlt), 138 cm² (klebeflaeche-mitgezaehlt), 112 cm² (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (4 × 2 × 3, 2 × 2 × 4), Maße 4 dm, 2 dm, 3 dm, 2 dm, 7 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **84 dm²**. Typische Fehler: 92 dm² (klebeflaeche-mitgezaehlt), 88 dm² (klebeflaeche-mitgezaehlt), 52 dm² (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Quader sind 11 cm lang, 8 cm breit und 5 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt. / Berechne den Oberflächeninhalt des neuen Körpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **556 cm²**. Typische Fehler: 732 cm² (klebeflaeche-mitgezaehlt), 644 cm² (klebeflaeche-mitgezaehlt), 366 cm² (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit der Kantenlänge 3 cm gebaut. / Bestimme seinen Oberflächeninhalt. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 1 2 / 0 0 1)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **198 cm²**. Typische Fehler: 22 cm² (sach-schritt-vergessen), 66 cm² (volumen-waechst-wie-kante), 270 cm² (klebeflaeche-mitgezaehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 4 dm lang, 4 dm breit und 2 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht. / Rechne im Heft. / Berechne die Fläche, die gestrichen wird. _(Bild: Körper aus 3 Quadern (12 × 4 × 2, 8 × 4 × 2, 4 × 4 × 2), Maße 4 dm, 2 dm, 4 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **192 dm²**. Typische Fehler: 240 dm² (deckel-mitgerechnet), 48 dm² (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ali klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader. / Kreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.
   - ☐ 216 cm²
+  - ☑ 72 cm²
   - ☐ 144 cm²
+  - ☐ 36 cm²
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu. *Lösungsschritt:* Erster Schritt: 2 · 2 cm · 2 cm = 8 cm².
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne den Oberflächeninhalt des Körpers. Die Innenflächen des Lochs gehören dazu. _(Bild: Körper aus 4 Quadern (6 × 3 × 2, 6 × 3 × 3, 2 × 3 × 3, 2 × 3 × 3), Maße 6 cm, 3 cm, 8 cm, 2 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **198 cm²**. Typische Fehler: 180 cm² (sach-schritt-vergessen), 168 cm² (sach-schritt-vergessen), 210 cm² (klebeflaeche-mitgezaehlt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 3 Quadern (9 × 3 × 1, 2 × 3 × 4, 2 × 3 × 4), Maße 9 dm, 1 dm, 2 dm, 4 dm, 3 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **158 dm²**. Typische Fehler: 174 dm² (sach-schritt-vergessen), 182 dm² (klebeflaeche-mitgezaehlt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Würfel mit der Kantenlänge 9 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten. / Bestimme den Oberflächeninhalt des Restkörpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **486 cm²**. Typische Fehler: 483 cm² (sach-schritt-vergessen), 480 cm² (volumen-oberflaeche-verwechselt), 489 cm² (klebeflaeche-mitgezaehlt).
-- `04` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Im Heft: Aus 24 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten. / Kleinster Oberflächeninhalt: ▢ cm² / Größter Oberflächeninhalt: ▢ cm² Lösung: min = **52**, max = **98**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (7 × 2 × 2.5, 2 × 2 × 3.5), Maße 7 dm, 2 dm, 2,5 dm, 2 dm, 6 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **101 dm²**. Typische Fehler: 109 dm² (klebeflaeche-mitgezaehlt), 105 dm² (klebeflaeche-mitgezaehlt), 73 dm² (sach-schritt-vergessen).
-- `06` AFB III · _Probleme lösen_ · Zwei gleiche Quader mit den Kanten 6 cm, 4 cm und 1 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben. / Kreuze die Fläche an, an der geklebt wird.
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne den Oberflächeninhalt des Körpers. Die Innenflächen des Lochs gehören dazu. _(Bild: Körper aus 4 Quadern (7 × 6 × 1, 7 × 6 × 2, 2 × 6 × 2, 3 × 6 × 2), Maße 7 cm, 6 cm, 5 cm, 2 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **254 cm²**. Typische Fehler: 214 cm² (sach-schritt-vergessen), 206 cm² (sach-schritt-vergessen), 262 cm² (klebeflaeche-mitgezaehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 3 Quadern (9 × 2 × 2, 2 × 2 × 2, 2 × 2 × 2), Maße 9 dm, 2 dm, 2 dm, 2 dm, 2 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **112 dm²**. Typische Fehler: 124 dm² (sach-schritt-vergessen), 128 dm² (klebeflaeche-mitgezaehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Würfel mit der Kantenlänge 4 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten. / Bestimme den Oberflächeninhalt des Restkörpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **96 cm²**. Typische Fehler: 93 cm² (sach-schritt-vergessen), 90 cm² (volumen-oberflaeche-verwechselt), 99 cm² (klebeflaeche-mitgezaehlt).
+- `04` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Im Heft: Aus 16 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten. / Kleinster Oberflächeninhalt: ▢ cm² / Größter Oberflächeninhalt: ▢ cm² Lösung: min = **40**, max = **66**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (5 × 3 × 1.5, 2 × 3 × 3.5), Maße 5 dm, 3 dm, 1,5 dm, 2 dm, 5 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **89 dm²**. Typische Fehler: 101 dm² (klebeflaeche-mitgezaehlt), 95 dm² (klebeflaeche-mitgezaehlt), 54 dm² (sach-schritt-vergessen).
+- `06` AFB III · _Probleme lösen_ · Zwei gleiche Quader mit den Kanten 7 cm, 5 cm und 4 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben. / Kreuze die Fläche an, an der geklebt wird.
+  - ☐ die Fläche mit 28 cm²
   - ☐ Das ist egal, der Oberflächeninhalt ist immer gleich.
-  - ☐ die Fläche mit 4 cm²
-  - ☐ die Fläche mit 6 cm²
-  - ☑ die Fläche mit 24 cm²
+  - ☐ die Fläche mit 20 cm²
+  - ☑ die Fläche mit 35 cm²
 
 ## 6.7.1-D1: Ich kann Zuordnungen aus Text, Tabelle und Schaubild lesen.
 
@@ -6847,7 +6847,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Antiproportional: Das Produkt der Wer
   - ☐ Brenndauer → Höhe einer Kerze
   - ☑ Anzahl der Pumpen → Zeit zum Leeren eines Beckens (alle Pumpen arbeiten gleich schnell)
   - ☐ Zeit → Strecke bei gleichem Tempo
-- `17` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Das Schaubild zeigt die Zuordnung. / Lies den Wert für 3 Personen ab. _(Bild: Schaubild: nach rechts „Anzahl Personen“ bis 13 (ein Kästchen = 1), nach oben „Preis je Person in €“ bis 26 (ein Kästchen = 2); gekrümmte Kurve von (1|24) bis (13|1,846))_ Lösung: **8 €**. Typische Fehler: 3 (schaubild-achsen-vertauscht), 4 (einteilung-uebersehen), 6 (tabelle-falsche-zeile).
+- `17` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Das Schaubild zeigt die Zuordnung. / Lies den Wert für 3 Personen ab. _(Bild: Schaubild: nach rechts „Anzahl Personen“ bis 13 (ein Kästchen = 1), nach oben „Preis je Person in €“ bis 26 (ein Kästchen = 2); gekrümmte Kurve von (1|24) bis (13|1,846))_ Lösung: **8 €**. Typische Fehler: 3 (schaubild-achsen-vertauscht), 4 (einteilung-uebersehen), 6 (tabelle-falsche-zeile).
 - `18` AFB III · _Argumentieren_ · Sara sagt: „Je größer der erste Wert, desto kleiner der zweite. Also ist die Zuordnung antiproportional.“ / Beurteile die Begründung mit der Tabelle. _(Bild: Wertetabelle: Anzahl verkaufter Karten: 1 | 2 | 6 / Anzahl freier Plätze: 14 | 12 | 4)_
   - ☑ Falsch. Die Produkte der Wertepaare sind verschieden. Die Zuordnung ist nicht antiproportional.
   - ☐ Falsch. Die Zuordnung ist proportional.
@@ -6900,7 +6900,7 @@ Baut auf: 6.7.7-A1 (Ich kann antiproportionale Zuordnungen erkennen.)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gleich: 5 · 48. Teile dieses Produkt durch den gegebenen Wert.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
 
   | **Anzahl Personen** | 5 | 8 | 12 |
   |---|---|---|---|
@@ -6916,7 +6916,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gle
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Alle Handwerker arbeiten gleich schnell. Emre hat eine Tabelle zu dieser antiproportionalen Zuordnung geschrieben. Ein Wert in der zweiten Zeile ist falsch. / Bestimme den richtigen Wert. _(Bild: Wertetabelle: Anzahl Handwerker: 2 | 6 | 8 | 12 / Zeit in Tagen: 12 | 4 | 4 | 2)_ Lösung: **3 Tage**. Typische Fehler: 4 (sach-frage-verfehlt), 24 (sach-schritt-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Handwerker arbeiten gleich schnell. 2 Handwerker brauchen für die Burgmauer 12 Tage. / Ergänze die Rechnungen mit dem gleichen Produkt. / 2 · 12 = ▢ / 6 · ▢ = 24 / ▢ · 2 = 24 _(Bild: Wertetabelle: Anzahl Handwerker: 2 / Zeit in Tagen: 12)_ Lösung: a = **24**, b = **4**, c = **12**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Alle Handwerker arbeiten gleich schnell. 2 Handwerker brauchen für die Burgmauer 18 Tage. / Berechne, wie viele Handwerker die Burgmauer in 9 Tagen schaffen. Lösung: **4 Handwerker**. Typische Fehler: 1 (anti-proportional-gerechnet), 9 (schaubild-achsen-vertauscht).
-- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+- `07` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
 
   | **Anzahl Personen** | 3 | 4 | 10 | 12 |
   |---|---|---|---|---|
@@ -6945,8 +6945,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gle
   | **Breite in cm** | 12 | **8** | 4 | 2 |
 
 - `15` AFB II · _Mit symbolischen Elementen umgehen_ · Jedes Pferd frisst jeden Tag gleich viel. Der Hafer im Burgstall reicht für 5 Pferde 8 Tage. / Ergänze die Rechnungen mit dem gleichen Produkt. / 5 · 8 = ▢ / 8 · ▢ = 40 / ▢ · 4 = 40 _(Bild: Wertetabelle: Anzahl Pferde: 5 / Zeit in Tagen: 8)_ Lösung: a = **40**, b = **5**, c = **10**
-- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 40 € für den Bus. / Berechne die Anzahl der Personen für einen Preis von 20 € je Person. Lösung: **12 Personen**. Typische Fehler: 3 (anti-proportional-gerechnet), 20 (schaubild-achsen-vertauscht).
-- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+- `16` AFB III · _Mit symbolischen Elementen umgehen_ · Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 40 € für den Bus. / Berechne die Anzahl der Personen für einen Preis von 20 € je Person. Lösung: **12 Personen**. Typische Fehler: 3 (anti-proportional-gerechnet), 20 (schaubild-achsen-vertauscht).
+- `17` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
 
   | **Anzahl Personen** | 5 | **6** | 10 | 12 |
   |---|---|---|---|---|
@@ -6967,7 +6967,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt der Wertepaare bleibt gle
 
 - `21` AFB II · _Mit symbolischen Elementen umgehen_ · Die Strecke bleibt gleich. Mit 20 km/h dauert die Fahrt 9 Stunden. / Ergänze die Rechnungen mit dem gleichen Produkt. / 20 · 9 = ▢ / 45 · ▢ = 180 / ▢ · 2 = 180 _(Bild: Wertetabelle: Geschwindigkeit in km/h: 20 / Fahrzeit in h: 9)_ Lösung: a = **180**, b = **4**, c = **90**
 - `22` AFB III · _Mit symbolischen Elementen umgehen_ · Alle Handwerker arbeiten gleich schnell. 3 Handwerker brauchen für die Burgmauer 12 Tage. / Berechne, wie viele Handwerker die Burgmauer in 6 Tagen schaffen. Lösung: **6 Handwerker**. Typische Fehler: 1,5 (anti-proportional-gerechnet).
-- `23` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
+- `23` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Die Zuordnung ist antiproportional. / Ergänze die Tabelle.  _(Wertetabelle; fett = Eingabefeld)_
 
   | **Anzahl Personen** | 4 | **8** | **10** | 12 |
   |---|---|---|---|---|
@@ -7019,10 +7019,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Links wird geteilt, rechts wird mit d
   | : **12** | 1 Lastwagen | **48** Fahrten | · **12** |
   | · **6** | 6 Lastwagen | **8** Fahrten | : **6** |
 
-- `08` AFB II · _Modellieren_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 4 Personen mit, zahlt jede Person 150 € für den Bus. / Berechne den Preis je Person bei 8 Personen. Lösung: **75 €**. Typische Fehler: 300 (anti-proportional-gerechnet), 600 (dreisatz-zwischenwert), 146 (prop-addiert).
+- `08` AFB II · _Modellieren_ · Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 4 Personen mit, zahlt jede Person 150 € für den Bus. / Berechne den Preis je Person bei 8 Personen. Lösung: **75 €**. Typische Fehler: 300 (anti-proportional-gerechnet), 600 (dreisatz-zwischenwert), 146 (prop-addiert).
 - `09` AFB II · _Modellieren_ · **[Heftaufgabe]** Der Flächeninhalt bleibt gleich. Ein Rechteck mit der Länge 6 cm ist 8 cm breit. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen und Gegenrechnung. / Berechne die Breite bei der Länge 12 cm. Lösung: **4 cm**. Typische Fehler: 16 (anti-proportional-gerechnet), 48 (dreisatz-zwischenwert), 2 (prop-addiert).
 - `10` AFB III · _Modellieren_ · Alle Handwerker arbeiten gleich schnell. 3 Handwerker brauchen für die Burgmauer 16 Tage. Es kommen noch 5 Handwerker dazu. / Bestimme, um wie viele Tage die Arbeit dadurch kürzer wird. Lösung: **10 Tage**. Typische Fehler: 6 (sach-schritt-vergessen), 5 (sach-falsche-rechnung).
-- `11` AFB II · _Argumentieren (+ Modellieren)_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 60 € für den Bus. Ali rechnet für 9 Personen: „Erst geteilt durch 6, dann mal 9. Das ergibt 90 €.“ / Beurteile die Rechnung.
+- `11` AFB II · _Argumentieren (+ Modellieren)_ · Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 6 Personen mit, zahlt jede Person 60 € für den Bus. Ali rechnet für 9 Personen: „Erst geteilt durch 6, dann mal 9. Das ergibt 90 €.“ / Beurteile die Rechnung.
   - ☐ Stimmt. Beim Dreisatz wird immer erst geteilt und dann malgenommen.
   - ☐ Falsch. Richtig sind 360 €.
   - ☐ Stimmt. Zu 9 Personen gehören 90 €.
@@ -7037,8 +7037,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Links wird geteilt, rechts wird mit d
   | · **6** | 6 cm | **10** cm | : **6** |
 
 - `14` AFB II · _Modellieren_ · Jedes Pferd frisst jeden Tag gleich viel. Der Hafer im Burgstall reicht für 10 Pferde 4 Tage. / Berechne, wie viele Tage der Hafer für 8 Pferde reicht. Lösung: **5 Tage**. Typische Fehler: 3,2 (anti-proportional-gerechnet), 40 (dreisatz-zwischenwert), 6 (prop-addiert).
-- `15` AFB II · _Modellieren_ · **[Heftaufgabe]** Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 8 Personen mit, zahlt jede Person 45 € für den Bus. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen und Gegenrechnung. / Berechne den Preis je Person bei 10 Personen. Lösung: **36 €**. Typische Fehler: 56,25 (anti-proportional-gerechnet), 360 (dreisatz-zwischenwert), 43 (prop-addiert).
-- `16` AFB III · _Modellieren_ · Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Fahren 3 Personen mit, zahlt jede Person 80 € für den Bus. / Berechne die Anzahl der Personen für einen Preis von 48 € je Person. Lösung: **5 Personen**. Typische Fehler: 1,8 (anti-proportional-gerechnet), 240 (dreisatz-zwischenwert).
+- `15` AFB II · _Modellieren_ · **[Heftaufgabe]** Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 8 Personen mit, zahlt jede Person 45 € für den Bus. / Im Heft: Schreibe den Dreisatz als Tabelle mit Rechenpfeilen und Gegenrechnung. / Berechne den Preis je Person bei 10 Personen. Lösung: **36 €**. Typische Fehler: 56,25 (anti-proportional-gerechnet), 360 (dreisatz-zwischenwert), 43 (prop-addiert).
+- `16` AFB III · _Modellieren_ · Die Busmiete ist fest. Alle zahlen gleich viel. Fahren 3 Personen mit, zahlt jede Person 80 € für den Bus. / Berechne die Anzahl der Personen für einen Preis von 48 € je Person. Lösung: **5 Personen**. Typische Fehler: 1,8 (anti-proportional-gerechnet), 240 (dreisatz-zwischenwert).
 - `17` AFB II · _Argumentieren (+ Modellieren)_ · Der Flächeninhalt bleibt gleich. Ein Rechteck mit der Länge 3 cm ist 8 cm breit. Ole rechnet für 6 cm: „Erst geteilt durch 3, dann mal 6. Das ergibt 16 cm.“ / Beurteile die Rechnung.
   - ☑ Falsch. Ole hat proportional gerechnet. Richtig ist die Gegenrechnung: 4 cm.
   - ☐ Stimmt. Beim Dreisatz wird immer erst geteilt und dann malgenommen.
@@ -7099,7 +7099,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe: Gehört zum Doppelten das Dop
   - ☐ Stimmt. Mit dem Dreisatz lässt sich jede Zuordnung berechnen.
   - ☐ Falsch. Die Zuordnung ist antiproportional: Mit 12 Jahren sind es 60 cm.
   - ☑ Falsch. Ein Kind wächst nicht in jedem Jahr gleich viel. Die Zuordnung ist weder proportional noch antiproportional.
-- `05` AFB II · _Argumentieren_ · Fahren 10 Personen mit, zahlt jede Person 60 € für den Bus. / Die Miete für den Bus bleibt gleich. Alle zahlen gleich viel. Entscheide zuerst: proportional oder antiproportional. Berechne den Preis je Person bei 6 Personen. Lösung: **100 €**. Typische Fehler: 36 (anti-proportional-gerechnet), 600 (dreisatz-zwischenwert), 64 (prop-addiert).
+- `05` AFB II · _Argumentieren_ · Fahren 10 Personen mit, zahlt jede Person 60 € für den Bus. / Die Busmiete ist fest. Alle zahlen gleich viel. Entscheide zuerst: proportional oder antiproportional. Berechne den Preis je Person bei 6 Personen. Lösung: **100 €**. Typische Fehler: 36 (anti-proportional-gerechnet), 600 (dreisatz-zwischenwert), 64 (prop-addiert).
 - `06` AFB III · _Argumentieren_ · Eine Taxifahrt über 4 km kostet 11 €, darin stecken 3 € Grundgebühr. Jemand rechnet: „8 km kosten 22 €.“ / Beurteile die Rechnung.
   - ☐ Stimmt. Zur doppelten Strecke gehört der doppelte Preis.
   - ☐ Falsch. Die Zuordnung ist antiproportional: 8 km kosten 5,50 €.
@@ -7427,19 +7427,19 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Es geht um die ganze Schule. Dann mü
   - ☐ Keine passt. Man muss alle Kinder der Stadt fragen.
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Noah fragt nur seine Fußballmannschaft, wie die Kinder der Schule zur Schule kommen. / Die Stichprobe passt nicht. / Kreuze den besseren Vorschlag an.
   - ☐ Nur die Kinder fragen, die mit dem Rad kommen.
-  - ☑ Aus jeder Klasse einige Kinder zufällig auslosen und fragen.
-  - ☐ Die Lehrkräfte fragen, wie die Kinder kommen.
   - ☐ Die ganze Fußballmannschaft zweimal fragen.
-- `05` AFB II · _Argumentieren_ · Ben fragt 25 Kinder in der Schwimm-AG: „Schwimmst du gern?“ / 21 Kinder sagen ja. / Ben schreibt: „Fast alle Kinder der Schule schwimmen gern.“ / Beurteile die Aussage.
-  - ☑ Falsch. In der Schwimm-AG sind Kinder, die gern schwimmen. Für die Schule sagt das wenig.
-  - ☐ Falsch. 21 von 25 ist weniger als die Hälfte.
+  - ☐ Die Lehrkräfte fragen, wie die Kinder kommen.
+  - ☑ Aus jeder Klasse einige Kinder zufällig auslosen und fragen.
+- `05` AFB II · _Argumentieren_ · Ida fragt 25 Kinder in der Schwimm-AG: „Schwimmst du gern?“ / 18 Kinder sagen ja. / Ida schreibt: „Fast alle Kinder der Schule schwimmen gern.“ / Beurteile die Aussage.
   - ☐ Stimmt. 25 Kinder sind genug.
-  - ☐ Stimmt. 21 von 25 sind fast alle.
-- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Paul fragt im Schwimmbad 50 Kinder, ob die Kinder der Stadt gern schwimmen. / Im Heft: Begründe, warum die Stichprobe nicht passt. Schreibe einen besseren Vorschlag auf. / Kreuze dann an, welcher Vorschlag deinem am nächsten kommt.
-  - ☐ Im Schwimmbad 100 Kinder fragen.
-  - ☐ Die Bademeister fragen.
-  - ☐ Nur die Kinder im Schwimmkurs fragen.
-  - ☑ In mehreren Schulen der Stadt einige Kinder aus jeder Klasse fragen.
+  - ☐ Falsch. 18 von 25 ist weniger als die Hälfte.
+  - ☑ Falsch. In der Schwimm-AG sind Kinder, die gern schwimmen. Für die Schule sagt das wenig.
+  - ☐ Stimmt. 18 von 25 sind fast alle.
+- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Lina fragt morgens am Fahrradständer 30 Kinder, wie sie zur Schule kommen. / Im Heft: Begründe, warum die Stichprobe nicht passt. Schreibe einen besseren Vorschlag auf. / Kreuze dann an, welcher Vorschlag deinem am nächsten kommt.
+  - ☐ Am Fahrradständer 60 Kinder fragen.
+  - ☑ Morgens an allen Eingängen und an der Bushaltestelle einige Kinder fragen.
+  - ☐ Am Nachmittag am Fahrradständer fragen.
+  - ☐ Nur die Kinder fragen, die zu Fuß kommen.
 
 ## 6.8.2-K1: Ich kann Minimum, Maximum und Spannweite bestimmen.
 
@@ -7513,10 +7513,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Minimum ist der kleinste Wert. Da
   - ☐ Die Spannweite bleibt 10 Punkte. Ein Wert ändert nichts.
   - ☐ Die Spannweite ist jetzt 38 Punkte.
   - ☐ Die Spannweite wächst um 38 Punkte.
-- `06` AFB III · _Argumentieren_ · Ali sagt: „Zwei Gruppen mit gleicher Spannweite haben auch das gleiche Maximum.“ / Beurteile die Aussage.
-  - ☑ Falsch. Bei 2 bis 6 und bei 10 bis 14 ist die Spannweite beide Male 4.
-  - ☐ Stimmt. Das folgt aus der Spannweite.
+- `06` AFB III · _Argumentieren_ · Ole sagt: „Ist die Spannweite groß, sind alle Werte groß.“ / Beurteile die Aussage.
   - ☐ Das kann man nicht entscheiden.
+  - ☐ Stimmt. Das folgt aus der Spannweite.
+  - ☑ Falsch. Bei 1 und 50 ist die Spannweite 49, aber 1 ist klein.
 
 ## 6.8.2-K2: Ich kann den Mittelwert und den Zentralwert bestimmen und deuten.
 
@@ -7526,9 +7526,9 @@ Baut auf: 6.8.2-K1 (Ich kann Minimum, Maximum und Spannweite bestimmen.), 6.5.4-
 
 ### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Werte zusammen. Teile die Summe durch die Anzahl der Werte. *Beispiel:* Bei 2, 4 und 6: 12 : 3 = 4. *Lösungsschritt:* Rechne 15 + 17 + 16 und teile durch 3.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Werte zusammen. Teile die Summe durch die Anzahl der Werte. *Beispiel:* Bei 2, 4 und 6: 12 : 3 = 4. *Lösungsschritt:* Rechne 10 + 12 + 14 und teile durch 3.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kinder nennen ihr Taschengeld in der Woche. / Bestimme den Mittelwert. _(Tabelle: Kind | Taschengeld in € / Finn | 15 / Paul | 17 / Elif | 16)_ Lösung: **16 €**. Typische Fehler: 17 (mittelwert-mitte), 24 (mittelwert-falsche-anzahl), 48 (sach-schritt-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kinder nennen ihr Taschengeld in der Woche. / Bestimme den Mittelwert. _(Tabelle: Kind | Taschengeld in € / Ida | 10 / Noah | 12 / Finn | 14)_ Lösung: **12 €**. Typische Fehler: 18 (mittelwert-falsche-anzahl), 36 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kinder nennen ihr Taschengeld in der Woche. / Bestimme den Mittelwert. _(Tabelle: Kind | Taschengeld in € / Lena | 15 / Ole | 19 / Jonas | 20 / Emre | 6)_ Lösung: **15 €**. Typische Fehler: 20 (mittelwert-mitte), 60 (sach-schritt-vergessen).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Klasse misst jeden Mittag die Temperatur. / Bestimme den Mittelwert in zwei Schritten. / Summe: ▢ °C / Mittelwert: ▢ °C _(Tabelle: Tag | Temperatur in °C / Montag | 22 / Dienstag | 24 / Mittwoch | 19 / Donnerstag | 15)_ Lösung: a = **80**, b = **20**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kinder werfen einen Ball. / Bestimme den Mittelwert. _(Tabelle: Kind | Weite in m / Ole | 22 / Jonas | 18 / Finn | 26 / Paul | 38 / Lena | 21)_ Lösung: **25 m**. Typische Fehler: 26 (mittelwert-mitte), 31,25 (mittelwert-falsche-anzahl), 125 (sach-schritt-vergessen).
@@ -8289,7 +8289,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwischen zwei beschrifteten Zahlen li
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die benachbarten ganzen Zahlen. ▢ < −2,87 < ▢ Lösung: a = **-3**, b = **-2**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Bruch die gleich große Dezimalzahl zu. Lösung: −7⁄10 → −0,7, −2⁄5 → −0,4, −1⁄2 → −0,5, −1⁄4 → −0,25
 - `06` AFB III · _Argumentieren_ · Lina behauptet: −4 < −3,5 < −3. / Prüfe die Behauptung.
-  - ☑ Stimmt.
+  - ☑ Stimmt. −4 < −3,5 < −3.
   - ☐ Falsch. Richtig ist: −3 < −3,5 < −4.
   - ☐ Falsch. Richtig ist: −3 < −3,5 < −2.
 
@@ -8606,11 +8606,11 @@ Baut auf: 6.9.1-N2 (Ich kann ganze Zahlen an der Zahlengerade ablesen und eintra
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grade von der einen Säule zur anderen. Zähle über die Null hinweg. *Beispiel:* Von −2 °C bis 3 °C: 2 Grad bis zur Null und 3 Grad weiter, zusammen 5 Grad. *Lösungsschritt:* Zähle erst bis zur Null. Zähle dann weiter bis zur zweiten Säule.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Bestimme, um wie viel Grad es wärmer geworden ist. _(Bild: 2 Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: morgens -1 °C, mittags 4 °C)_ Lösung: **5 Grad**. Typische Fehler: 3 (abstand-ueber-null).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Bestimme, um wie viel Grad es wärmer geworden ist. _(Bild: 2 Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: morgens -1 °C, mittags 4 °C)_ Lösung: **5 °C**. Typische Fehler: 3 (abstand-ueber-null).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Thermometer zeigt die Temperatur am Abend. / In der Nacht wird es 9 Grad kälter. / Gib die Temperatur in der Nacht an. _(Bild: Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: 5 °C)_ Lösung: **-4 °C**. Typische Fehler: 4 (vorzeichen-vergessen), 14 (richtung-vertauscht).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Der Pfeil startet beim Punkt. / Gib die Zahl an, bei der der Pfeil endet. _(Bild: Zahlengerade -10 bis 10, Teilstriche alle 1, Startpunkt -6, Sprünge -6 nach 1 (+7))_ Lösung: **1**. Typische Fehler: -13 (richtung-vertauscht), -1 (vorzeichen-vergessen).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte liegen bei −2 und 5. / Bestimme, wie viele Schritte es von der linken zur rechten Zahl sind. _(Bild: Zahlengerade -10 bis 10, Teilstriche alle 1, Punkte bei -2, 5)_ Lösung: **7**. Typische Fehler: 3 (abstand-ueber-null).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur mittags und abends. / Bestimme, um wie viel Grad es kälter geworden ist. _(Bild: 2 Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: mittags -3 °C, abends -7 °C)_ Lösung: **4 Grad**. Typische Fehler: 10 (betraege-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur mittags und abends. / Bestimme, um wie viel Grad es kälter geworden ist. _(Bild: 2 Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: mittags -3 °C, abends -7 °C)_ Lösung: **4 °C**. Typische Fehler: 10 (betraege-addiert).
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur nachts und mittags. / Kreuze die passende Änderung an. _(Bild: 2 Thermometer von -10 °C bis 10 °C, Striche alle 1 Grad: nachts -7 °C, mittags 6 °C)_
   - ☐ 1 Grad wärmer
   - ☑ 13 Grad wärmer
@@ -8620,8 +8620,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grade von der einen Säule
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grade von der einen Säule zur anderen. Zähle über die Null hinweg. *Beispiel:* Von −2 °C bis 3 °C: 2 Grad bis zur Null und 3 Grad weiter, zusammen 5 Grad. *Lösungsschritt:* Zähle erst bis zur Null. Zähle dann weiter bis zur zweiten Säule.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Morgens zeigt das Thermometer −15 °C, mittags 22 °C. / Bestimme, um wie viel Grad es wärmer geworden ist. Lösung: **37 Grad**. Typische Fehler: 7 (abstand-ueber-null).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Ein Strich bedeutet 2 Grad. / Bestimme, um wie viel Grad es wärmer geworden ist. _(Bild: 2 Thermometer von -20 °C bis 30 °C, Striche alle 2 Grad: morgens -18 °C, mittags 4 °C)_ Lösung: **22 Grad**. Typische Fehler: 14 (abstand-ueber-null), 11 (strahl-einerschritte).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Morgens zeigt das Thermometer −15 °C, mittags 22 °C. / Bestimme, um wie viel Grad es wärmer geworden ist. Lösung: **37 °C**. Typische Fehler: 7 (abstand-ueber-null).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Thermometer zeigen die Temperatur morgens und mittags. / Ein Strich bedeutet 2 Grad. / Bestimme, um wie viel Grad es wärmer geworden ist. _(Bild: 2 Thermometer von -20 °C bis 30 °C, Striche alle 2 Grad: morgens -18 °C, mittags 4 °C)_ Lösung: **22 °C**. Typische Fehler: 14 (abstand-ueber-null), 11 (strahl-einerschritte).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Der Weg startet beim Punkt und folgt den Pfeilen. / Gib die Zahl an, bei der der Weg endet. _(Bild: Zahlengerade -10 bis 10, Teilstriche alle 1, Startpunkt -1, Sprünge -1 nach -6 (−5), -6 nach -2 (+4))_ Lösung: **-2**. Typische Fehler: 0 (richtung-vertauscht), 2 (vorzeichen-vergessen), -6 (sach-schritt-vergessen).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Am Nachmittag sind es 9 °C. / Bis zum Morgen fällt die Temperatur um 20 Grad. / Gib die Temperatur am Morgen an. Lösung: **-11 °C**. Typische Fehler: 11 (vorzeichen-vergessen), 29 (richtung-vertauscht).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Thermometer zeigt die Temperatur am Mittag. / Bis zum Abend wird es 24 Grad kälter. / Gib die Temperatur am Abend an. _(Bild: Thermometer von -20 °C bis 30 °C, Striche alle 2 Grad: 6 °C)_ Lösung: **-18 °C**. Typische Fehler: 18 (vorzeichen-vergessen), 30 (richtung-vertauscht), -6 (strahl-einerschritte).
@@ -8632,14 +8632,14 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Grade von der einen Säule
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Strich bedeutet hier 0,1. Plus geht nach rechts. *Lösungsschritt:* Rechne Start plus Pfeil. Achte darauf, ob du über die Null kommst.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Gib die Zahl an, bei der der Pfeil endet. _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,3, Sprünge −1,3 nach 1,6 (+2,9))_ Lösung: **1,6**. Typische Fehler: −4,2 (richtung-vertauscht), −1,6 (vorzeichen-vergessen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Nachts sind es −2,7 °C, mittags 3,7 °C. / Bestimme, um wie viel Grad es wärmer geworden ist. Lösung: **6,4 Grad**. Typische Fehler: 1 (abstand-ueber-null).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Nachts sind es −2,7 °C, mittags 3,7 °C. / Bestimme, um wie viel Grad es wärmer geworden ist. Lösung: **6,4 °C**. Typische Fehler: 1 (abstand-ueber-null).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Pfeil an der Zahlengeraden startet bei −0,6 und endet bei 1,5. / Gib die Änderung mit Vorzeichen an. / Ein Pfeil nach rechts bekommt ein Plus, ein Pfeil nach links ein Minus. Lösung: **2,1**. Typische Fehler: −2,1 (richtung-vertauscht), 0,9 (abstand-ueber-null).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · In Nordheim fällt die Temperatur von 4,4 °C auf −4,4 °C. / In Südheim fällt sie von −0,5 °C auf −5,4 °C. / Kreuze an, wo die Temperatur stärker fällt.
   - ☐ in beiden Orten gleich stark
   - ☑ in Nordheim, um 8,8 Grad
   - ☐ in Südheim, um 4,9 Grad
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Der Weg startet beim Punkt und folgt den drei Pfeilen. / Gib die Zahl an, bei der der Weg endet. _(Bild: Zahlengerade -10 bis 10, Teilstriche alle 1, Startpunkt -2, Sprünge -2 nach 6 (+8), 6 nach -2 (−8), -2 nach 2 (+4))_ Lösung: **2**. Typische Fehler: -6 (richtung-vertauscht), -2 (vorzeichen-vergessen).
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Kühlkammer sind es −20,1 °C. / Draußen sind es 12 °C. / Bestimme den Temperaturunterschied. Lösung: **32,1 Grad**. Typische Fehler: 8,1 (abstand-ueber-null).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Kühlkammer sind es −20,1 °C. / Draußen sind es 12 °C. / Bestimme den Temperaturunterschied. Lösung: **32,1 °C**. Typische Fehler: 8,1 (abstand-ueber-null).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -8678,7 +8678,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Kommt Geld dazu, rechnest du plus. Ge
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Konto sind 44 €. / Es werden 50 € abgebucht. / Berechne den neuen Kontostand. _(Tabelle: Buchung | Betrag / alter Kontostand | 44 € / Abbuchung | −50 € / neuer Kontostand | ?)_ Lösung: **-6 €**. Typische Fehler: 6 (vorzeichen-vergessen), 94 (richtung-vertauscht).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fisch schwimmt 40 m unter der Wasseroberfläche. / Eine Möwe fliegt 35 m darüber. / Berechne den Höhenunterschied zwischen Fisch und Möwe. Lösung: **75 m**. Typische Fehler: 5 (abstand-ueber-null).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In Helsinki sind es um 7 Uhr −13 °C. / Um 14 Uhr sind es 4 °C. / Berechne, um wie viel Grad es wärmer geworden ist. Lösung: **17 Grad**. Typische Fehler: 9 (abstand-ueber-null).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In Helsinki sind es um 7 Uhr −13 °C. / Um 14 Uhr sind es 4 °C. / Berechne, um wie viel Grad es wärmer geworden ist. Lösung: **17 °C**. Typische Fehler: 9 (abstand-ueber-null).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lea steigt im Stockwerk −3 in den Aufzug. / Sie fährt in das Stockwerk 8. / Bestimme, um wie viele Stockwerke sie nach oben fährt. _(Bild: Zahlengerade -5 bis 15, Teilstriche alle 1, Punkte bei -3, 8)_ Lösung: **11**. Typische Fehler: 5 (abstand-ueber-null).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf Tims Konto sind 28 €. / Erst werden 35 € abgebucht, dann 22 € eingezahlt. / Berechne den neuen Kontostand. _(Tabelle: Buchung | Betrag / alter Kontostand | 28 € / Abbuchung | −35 € / Einzahlung | 22 €)_ Lösung: **15 €**. Typische Fehler: 41 (richtung-vertauscht), -7 (sach-schritt-vergessen), -15 (vorzeichen-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Konto zeigt −34 €. / Dann werden 9 € eingezahlt. / Kreuze die passende Rechnung an.
@@ -8692,7 +8692,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Geht mehr Geld ab, als auf dem Konto 
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Konto sind 29,19 €. / Es werden 182,37 € abgebucht. / Berechne den neuen Kontostand. Lösung: **−153,18 €**. Typische Fehler: 153,18 (vorzeichen-vergessen), 211,56 (richtung-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Taucher ist 13,4 m unter der Wasseroberfläche. / Er steigt 5,7 m auf. / Berechne seine neue Höhe als Zahl mit Vorzeichen. Lösung: **−7,7 m**. Typische Fehler: 7,7 (vorzeichen-vergessen), −19,1 (richtung-vertauscht).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einem Wintertag sind es in Oslo −5,2 °C, in Rom 2,5 °C. / Berechne den Temperaturunterschied. Lösung: **7,7 Grad**. Typische Fehler: 2,7 (abstand-ueber-null).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einem Wintertag sind es in Oslo −5,2 °C, in Rom 2,5 °C. / Berechne den Temperaturunterschied. Lösung: **7,7 °C**. Typische Fehler: 2,7 (abstand-ueber-null).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Hier siehst du einen Kontoauszug. / Berechne den neuen Kontostand. _(Tabelle: Buchung | Betrag / alter Kontostand | 40,49 € / Abbuchung | −54,67 € / Gutschrift | 18,07 €)_ Lösung: **3,89 €**. Typische Fehler: −14,18 (sach-schritt-vergessen), −3,89 (vorzeichen-vergessen), 77,09 (richtung-vertauscht).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Wasserstand im Burggraben liegt bei −0,79 m, also unter dem Normalwert. / Nach einem Regen steigt er um 1,23 m. / Berechne den neuen Wasserstand. Lösung: **0,44 m**. Typische Fehler: −2,02 (richtung-vertauscht), −0,44 (vorzeichen-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Auto fährt im Parkhaus vom Stockwerk −3 in das Stockwerk 8. / Jedes Stockwerk ist 3,21 m hoch. / Berechne, wie viele Meter das Auto nach oben fährt. Lösung: **35,31 m**. Typische Fehler: 16,05 (abstand-ueber-null), 25,68 (sach-schritt-vergessen).
@@ -8747,7 +8747,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Plus eine negative Zahl geht nach lin
 - `15` AFB II · _Argumentieren_ · Emre rechnet: −31 + (−29) = −60 / Prüfe die Rechnung.
   - ☐ Falsch. Richtig ist: −31 + (−29) = 60.
   - ☐ Falsch. Richtig ist: −31 + (−29) = −2.
-  - ☑ Stimmt.
+  - ☑ Stimmt. −31 + (−29) = −60.
 - `16` AFB III · _Argumentieren_ · Ida rechnet: −15 − (−22) = −37 / Prüfe die Rechnung.
   - ☐ Stimmt.
   - ☐ Falsch. Richtig ist: −15 − (−22) = −7.
@@ -8804,7 +8804,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe beide Zahlen mit gleich viel
 - `14` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlende Zahl. / ▢ + (−4,1) = −6,7 Lösung: a = **−2,6**
 - `15` AFB II · _Argumentieren_ · Noah rechnet: −5,5 − (−2,3) = −3,2 / Prüfe die Rechnung.
   - ☐ Falsch. Richtig ist: −5,5 − (−2,3) = 3,2.
-  - ☑ Stimmt.
+  - ☑ Stimmt. −5,5 − (−2,3) = −3,2.
   - ☐ Falsch. Richtig ist: −5,5 − (−2,3) = −7,8.
 - `16` AFB III · _Argumentieren_ · Paul rechnet: −7,1 + (−1,8) = 8,9 / Prüfe die Rechnung.
   - ☐ Stimmt.
@@ -8863,7 +8863,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Vorzeichen ergeben Plus. Vers
   - ☐ (−3) · 7 = 21
 - `10` AFB III · _Argumentieren_ · Ali rechnet: (−13) · (−8) = 104 / Prüfe die Rechnung.
   - ☐ Falsch. Richtig ist: (−13) · (−8) = −104.
-  - ☑ Stimmt.
+  - ☑ Stimmt. (−13) · (−8) = 104.
   - ☐ Falsch. Richtig ist: (−13) · (−8) = −21.
 - `11` AFB II · _Argumentieren_ · Paul rechnet: (−14) · (−7) = −98 / Prüfe die Rechnung.
   - ☐ Falsch. Richtig ist: (−14) · (−7) = −21.
@@ -8913,7 +8913,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Dividieren gelten dieselben Vorz
 - `05` AFB II · _Argumentieren_ · Finn rechnet: 30 : (−6) = −5 / Prüfe die Rechnung.
   - ☐ Falsch. Richtig ist: 30 : (−6) = 5.
   - ☐ Falsch. Richtig ist: 30 : (−6) = −180.
-  - ☑ Stimmt.
+  - ☑ Stimmt. 30 : (−6) = −5.
 - `06` AFB III · _Argumentieren_ · Ben rechnet: (−108) : (−9) = −12 / Prüfe die Rechnung.
   - ☐ Stimmt.
   - ☑ Falsch. Richtig ist: (−108) : (−9) = 12.
@@ -9712,6 +9712,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
