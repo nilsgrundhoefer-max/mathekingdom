@@ -153274,6 +153274,1809 @@
     "(5 m + 3 m) · 1,5 m : 2 = 6 m²",
     "48 m³ : 6 m² = 8 m"
    ]
+  },
+  {
+   "id": "8.6.X2-G1-F-01",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Alle drei Prismen sind gleich hoch.\nJede Grundfläche hat den Umfang 12 cm.\nKreuze das Prisma mit dem größten Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "B",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "C",
+     "richtig": true,
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen.",
+    "beispiel": "Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm².",
+    "loesungsschritt": "Berechne bei jedem Prisma zuerst die Grundfläche."
+   },
+   "nachweis": [
+    {
+     "art": "karten",
+     "was": "volumen",
+     "regel": "max"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-F-02",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "luecken",
+   "text": "In der Grundfläche ist jedes Kästchen 1 cm² groß.\nErgänze die Zahlen.\nUmfang der Grundfläche: 5 cm + 1 cm + 5 cm + 1 cm = {{u}} cm\nGrundfläche: {{g}} cm²\nVolumen: {{g2}} cm² · 4 cm = {{v}} cm³",
+   "luecken": {
+    "u": {
+     "loesung": 12,
+     "typischeFehler": [
+      {
+       "wert": 6,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 5,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "g": {
+     "loesung": 5,
+     "typischeFehler": [
+      {
+       "wert": 12,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 5,
+     "typischeFehler": []
+    },
+    "v": {
+     "loesung": 20,
+     "typischeFehler": [
+      {
+       "wert": 48,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      },
+      {
+       "wert": 9,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Der Umfang ist der Weg einmal um die Grundfläche. Die Grundfläche sind die Kästchen innen.",
+    "beispiel": "Rechteck mit 4 cm und 2 cm: Umfang 12 cm, Grundfläche 8 cm².",
+    "loesungsschritt": "Addiere zuerst die vier Seiten."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "karo": true,
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "1 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "4 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "5 cm + 1 cm + 5 cm + 1 cm = 12 cm",
+    {
+     "art": "bild",
+     "was": "umfang",
+     "wert": "12 cm"
+    },
+    {
+     "art": "bild",
+     "was": "grund",
+     "wert": "5 cm²"
+    },
+    "5 cm² · 4 cm = 20 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "20 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-F-03",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Alle drei Prismen sind gleich hoch.\nJede Grundfläche hat den Umfang 16 cm.\nKreuze das Prisma mit dem kleinsten Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "B",
+     "richtig": true,
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "C",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "h": 6,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "6 cm"
+       }
+      ]
+     }
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen.",
+    "beispiel": "Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm².",
+    "loesungsschritt": "Berechne bei jedem Prisma zuerst die Grundfläche."
+   },
+   "nachweis": [
+    {
+     "art": "karten",
+     "was": "volumen",
+     "regel": "min"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-F-04",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "tabelle",
+   "text": "Drei Prismen haben ein Rechteck als Grundfläche.\nJedes Rechteck hat den Umfang 12 cm.\nJedes Prisma ist 5 cm hoch.\nFülle die Tabelle aus.",
+   "tabelle": {
+    "kopf": [
+     "Länge in cm",
+     "Breite in cm",
+     "Grundfläche in cm²",
+     "Volumen in cm³"
+    ],
+    "zeilen": [
+     [
+      "5",
+      "1",
+      {
+       "luecke": "g0"
+      },
+      {
+       "luecke": "v0"
+      }
+     ],
+     [
+      "4",
+      "2",
+      {
+       "luecke": "g1"
+      },
+      {
+       "luecke": "v1"
+      }
+     ],
+     [
+      "3",
+      "3",
+      {
+       "luecke": "g2"
+      },
+      {
+       "luecke": "v2"
+      }
+     ]
+    ]
+   },
+   "luecken": {
+    "g0": {
+     "loesung": 5,
+     "typischeFehler": [
+      {
+       "wert": 12,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v0": {
+     "loesung": 25,
+     "typischeFehler": [
+      {
+       "wert": 10,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g1": {
+     "loesung": 8,
+     "typischeFehler": [
+      {
+       "wert": 12,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v1": {
+     "loesung": 40,
+     "typischeFehler": [
+      {
+       "wert": 13,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 9,
+     "typischeFehler": [
+      {
+       "wert": 12,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v2": {
+     "loesung": 45,
+     "typischeFehler": [
+      {
+       "wert": 14,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Grundfläche: Länge mal Breite. Volumen: Grundfläche mal Körperhöhe.",
+    "beispiel": "Länge 5 und Breite 1: Grundfläche 5. Bei Höhe 2: Volumen 10.",
+    "loesungsschritt": "Fülle zuerst die Spalte mit der Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "karo": true,
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "4 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "2 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "5 · 1 = 5",
+    "5 · 5 = 25",
+    "4 · 2 = 8",
+    "8 · 5 = 40",
+    "3 · 3 = 9",
+    "9 · 5 = 45"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-F-05",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Alle Seitenflächen zusammen bilden den Mantel.\nDer Mantel ist ein langes Rechteck.\nBerechne die Länge von diesem Rechteck.",
+   "groesse": "laenge",
+   "loesung": 120,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 7200,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "wert": 100,
+     "fehlvorstellung": "prisma-mantel-teil"
+    },
+    {
+     "wert": 60,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Mantel ist so lang wie der Umfang der Grundfläche.",
+    "beispiel": "Seiten 3 cm, 4 cm und 5 cm: Der Mantel ist 12 cm lang.",
+    "loesungsschritt": "Addiere alle Seiten der Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "2 · (4 cm + 2 cm) = 12 cm",
+    {
+     "art": "bild",
+     "was": "umfang",
+     "wert": "12 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-F-06",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Prisma A hat ein Quadrat mit 3 cm Seitenlänge als Grundfläche.\nPrisma B hat ein Rechteck mit 5 cm und 1 cm als Grundfläche.\nBeide Prismen sind 7 cm hoch.\nKreuze das Prisma mit dem größeren Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Beide haben dasselbe Volumen.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Prisma A",
+     "richtig": true
+    },
+    {
+     "text": "Prisma B",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen.",
+    "beispiel": "Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm².",
+    "loesungsschritt": "Berechne bei jedem Prisma zuerst die Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "karo": true,
+    "masse": [
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "3 cm · 3 cm = 9 cm²",
+    "9 cm² · 7 cm = 63 cm³",
+    "5 cm · 1 cm = 5 cm²",
+    "5 cm² · 7 cm = 35 cm³",
+    {
+     "art": "vergleich",
+     "links": "63 cm³",
+     "rechts": "35 cm³",
+     "wenn": {
+      "groesser": "Prisma A",
+      "kleiner": "Prisma B",
+      "gleich": "Beide haben dasselbe Volumen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-01",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Papierstreifen ist 36 cm lang und 7 cm breit.\nEr wird zum Mantel von einem Prisma gefaltet.\nDie Grundfläche ist ein Quadrat.\nBerechne die Seitenlänge von dem Quadrat.",
+   "groesse": "laenge",
+   "loesung": 90,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 180,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 70,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "wert": 360,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Papierstreifen ist so lang wie der Umfang der Grundfläche.",
+    "beispiel": "Streifen 24 cm, Quadrat: 24 cm : 4 = 6 cm Seitenlänge.",
+    "loesungsschritt": "Teile die Länge vom Streifen durch die Zahl der Seiten."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "36 cm : 4 = 9 cm"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-02",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Papierstreifen ist 28 cm lang und 6 cm breit.\nEr wird zum Mantel von diesem Prisma gefaltet.\nDie Grundfläche ist ein Quadrat.\nBerechne das Volumen von dem Prisma.",
+   "groesse": "volumen",
+   "loesung": 294000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 168000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 42000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Papierstreifen ist so lang wie der Umfang der Grundfläche.",
+    "beispiel": "Streifen 24 cm, Quadrat: 24 cm : 4 = 6 cm Seitenlänge.",
+    "loesungsschritt": "Teile die Länge vom Streifen durch die Zahl der Seiten."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      7
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    "28 cm : 4 = 7 cm",
+    "7 cm · 7 cm = 49 cm²",
+    "49 cm² · 6 cm = 294 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "294 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-03",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem 24 cm langen Papierstreifen wurde der Mantel von diesem Prisma gefaltet.\nDie Grundfläche ist ein rechtwinkliges Dreieck.\nBerechne das Volumen von dem Prisma.",
+   "groesse": "volumen",
+   "loesung": 240000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 480000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen.",
+    "beispiel": "Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm².",
+    "loesungsschritt": "Berechne bei jedem Prisma zuerst die Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "h": 10,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "10 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "10 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 6 cm : 2 = 24 cm²",
+    "24 cm² · 10 cm = 240 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "240 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-04",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet.\nAlle Prismen sind gleich hoch.\nKreuze das Prisma mit dem größten Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": true,
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "masse": [
+       {
+        "von": "A",
+        "bis": "B",
+        "t": "6 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "B",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "masse": [
+       {
+        "von": "A",
+        "bis": "B",
+        "t": "8 cm"
+       },
+       {
+        "von": "D",
+        "bis": "A",
+        "t": "4 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "C",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "masse": [
+       {
+        "von": "A",
+        "bis": "B",
+        "t": "8 cm"
+       },
+       {
+        "von": "B",
+        "bis": "C",
+        "t": "10 cm"
+       },
+       {
+        "von": "C",
+        "bis": "A",
+        "t": "6 cm"
+       }
+      ]
+     }
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen.",
+    "beispiel": "Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm².",
+    "loesungsschritt": "Berechne bei jedem Prisma zuerst die Grundfläche."
+   },
+   "nachweis": [
+    {
+     "art": "karten",
+     "was": "volumen",
+     "regel": "max"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-05",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren",
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Aus zwei gleichen Papierstreifen werden zwei Prismen gefaltet.\nEine Grundfläche ist ein Quadrat mit 6 cm Seitenlänge.\nDie andere ist ein Rechteck mit 10 cm und 2 cm.\nEmre sagt: „Beide Prismen haben dasselbe Volumen.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt.\nBeide Grundflächen haben den Umfang 24 cm.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Falsch.\nDie Grundflächen sind verschieden groß: 36 cm² und 20 cm².",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt.\nBeide Prismen haben denselben Mantel.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Gleicher Umfang bedeutet nicht gleiche Fläche.",
+    "beispiel": "Quadrat mit 6 cm: 36 cm². Rechteck mit 8 cm und 4 cm: 32 cm².",
+    "loesungsschritt": "Berechne beide Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 9,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "10 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "2 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "9 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 6 cm = 36 cm²",
+    "10 cm · 2 cm = 20 cm²",
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-G-06",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "luecken",
+   "text": "Ein Papierstreifen ist 28 cm lang.\nEr wird zum Mantel von einem Prisma.\nDie Grundfläche ist ein Rechteck mit 10 cm Länge.\nErgänze die Zahlen.\nBreite vom Rechteck: {{b}} cm\nGrundfläche: G = {{g}} cm²\nVolumen bei h_K = 5 cm: V = {{v}} cm³",
+   "luecken": {
+    "b": {
+     "loesung": 4,
+     "typischeFehler": [
+      {
+       "wert": 18,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 8,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g": {
+     "loesung": 40,
+     "typischeFehler": [
+      {
+       "wert": 28,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v": {
+     "loesung": 200,
+     "typischeFehler": [
+      {
+       "wert": 140,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Zwei Längen und zwei Breiten ergeben zusammen den Umfang.",
+    "beispiel": "Umfang 20 cm, Länge 7 cm: 20 − 2 · 7 = 6, also Breite 3 cm.",
+    "loesungsschritt": "Der halbe Umfang ist Länge plus Breite."
+   },
+   "nachweis": [
+    "28 : 2 = 14",
+    "14 − 10 = 4",
+    "10 · 4 = 40",
+    "40 · 5 = 200"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-01",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "tabelle",
+   "text": "Aus 20 cm langen Papierstreifen werden Prismen mit einem Rechteck als Grundfläche gefaltet. Alle sind 5 cm hoch.\nFülle die Tabelle aus.",
+   "tabelle": {
+    "kopf": [
+     "Länge in cm",
+     "Breite in cm",
+     "Grundfläche in cm²",
+     "Volumen in cm³"
+    ],
+    "zeilen": [
+     [
+      "9",
+      {
+       "luecke": "b0"
+      },
+      {
+       "luecke": "g0"
+      },
+      {
+       "luecke": "v0"
+      }
+     ],
+     [
+      "7",
+      {
+       "luecke": "b1"
+      },
+      {
+       "luecke": "g1"
+      },
+      {
+       "luecke": "v1"
+      }
+     ],
+     [
+      "5",
+      {
+       "luecke": "b2"
+      },
+      {
+       "luecke": "g2"
+      },
+      {
+       "luecke": "v2"
+      }
+     ]
+    ]
+   },
+   "luecken": {
+    "b0": {
+     "loesung": 1,
+     "typischeFehler": [
+      {
+       "wert": 11,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g0": {
+     "loesung": 9,
+     "typischeFehler": [
+      {
+       "wert": 20,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v0": {
+     "loesung": 45,
+     "typischeFehler": [
+      {
+       "wert": 100,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    },
+    "b1": {
+     "loesung": 3,
+     "typischeFehler": [
+      {
+       "wert": 13,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g1": {
+     "loesung": 21,
+     "typischeFehler": [
+      {
+       "wert": 20,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v1": {
+     "loesung": 105,
+     "typischeFehler": [
+      {
+       "wert": 100,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    },
+    "b2": {
+     "loesung": 5,
+     "typischeFehler": [
+      {
+       "wert": 15,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 25,
+     "typischeFehler": [
+      {
+       "wert": 20,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "v2": {
+     "loesung": 125,
+     "typischeFehler": [
+      {
+       "wert": 100,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Länge plus Breite ist der halbe Umfang.",
+    "loesungsschritt": "Je näher das Rechteck am Quadrat ist, desto größer ist seine Fläche."
+   },
+   "nachweis": [
+    "20 : 2 = 10",
+    "10 − 9 = 1",
+    "9 · 1 = 9",
+    "9 · 5 = 45",
+    "10 − 7 = 3",
+    "7 · 3 = 21",
+    "21 · 5 = 105",
+    "10 − 5 = 5",
+    "5 · 5 = 25",
+    "25 · 5 = 125"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-02",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Papierstreifen ist 10 cm lang und 8 cm breit. Er wird zum Mantel von einem Prisma mit einem Quadrat als Grundfläche.\nBerechne das Volumen von dem Prisma.",
+   "groesse": "volumen",
+   "loesung": 50000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 80000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 20000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Papierstreifen ist so lang wie der Umfang der Grundfläche.",
+    "loesungsschritt": "Teile die Länge vom Streifen durch die Zahl der Seiten."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "10 cm : 4 = 2,5 cm",
+    "2,5 cm · 2,5 cm = 6,25 cm²",
+    "6,25 cm² · 8 cm = 50 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-03",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Vier Rechtecke haben alle den Umfang 24 cm.\nKreuze das Rechteck an, das als Grundfläche das größte Volumen ergibt.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "7 cm und 5 cm",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "10 cm und 2 cm",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "text": "6 cm und 6 cm",
+     "richtig": true
+    },
+    {
+     "text": "8 cm und 4 cm",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe entscheidet die Grundfläche.",
+    "loesungsschritt": "Berechne alle vier Flächeninhalte."
+   },
+   "nachweis": [
+    "6 cm · 6 cm = 36 cm²",
+    "7 cm · 5 cm = 35 cm²",
+    "8 cm · 4 cm = 32 cm²",
+    "10 cm · 2 cm = 20 cm²",
+    {
+     "art": "frei",
+     "grund": "Bei gleichem Umfang hat das Quadrat die größte Fläche"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-04",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem 30 cm langen und 4,5 cm breiten Papierstreifen werden nacheinander verschiedene Prismen gefaltet.\nBerechne den Flächeninhalt vom Mantel.",
+   "groesse": "flaeche",
+   "loesung": 13500,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 6900,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "wert": 5625,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Mantel ist der ganze Papierstreifen.",
+    "loesungsschritt": "Er ist bei jedem dieser Prismen gleich groß."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "30 cm · 4,5 cm = 135 cm²"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-05",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem 32 cm langen Papierstreifen wird der Mantel von einem Prisma mit einem Quadrat als Grundfläche.\nDas Prisma hat das Volumen 160 cm³.\nBerechne die Körperhöhe.",
+   "groesse": "laenge",
+   "loesung": 25,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 50,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "wert": 200,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst die Seitenlänge und die Grundfläche vom Quadrat.",
+    "loesungsschritt": "h_K = V : G."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "32 cm : 4 = 8 cm",
+    "8 cm · 8 cm = 64 cm²",
+    "160 cm³ : 64 cm² = 2,5 cm"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-M-06",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem 24 cm langen Papierstreifen wird der Mantel von einem Prisma. Die Grundfläche ist ein Rechteck, das doppelt so lang wie breit ist.\nDie Körperhöhe ist 7,5 cm.\nBerechne das Volumen.",
+   "groesse": "volumen",
+   "loesung": 240000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 270000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 180000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zum Umfang gehören zwei Breiten und zwei Längen. Das sind zusammen sechs Breiten.",
+    "loesungsschritt": "Teile die Länge vom Streifen durch 6."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "24 cm : 6 = 4 cm",
+    "2 · 4 cm = 8 cm",
+    "8 cm · 4 cm = 32 cm²",
+    "32 cm² · 7,5 cm = 240 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-01",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem 24 cm langen Papierstreifen wird der Mantel von einem Prisma. Die Grundfläche ist ein regelmäßiges Sechseck.\nEin regelmäßiges Sechseck mit 4 cm Seitenlänge ist 41,6 cm² groß. Die Körperhöhe ist 10 cm.\nBerechne das Volumen von dem Prisma.",
+   "groesse": "volumen",
+   "loesung": 416000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 240000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 360000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Prüfe zuerst, ob die Seitenlänge passt: 24 cm : 6."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "24 cm : 6 = 4 cm",
+    "41,6 cm² · 10 cm = 416 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-02",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Aus gleich langen Papierstreifen werden Prismen mit gleicher Körperhöhe gefaltet.\nKreuze die Aussage an, die stimmt.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Das Volumen hängt nur von der Körperhöhe ab.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Das Prisma mit dem Dreieck hat das größte Volumen, weil es die wenigsten Seitenflächen hat.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Alle Prismen haben dasselbe Volumen, weil der Mantel gleich groß ist.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Je näher die Grundfläche an einem Kreis ist, desto größer ist das Volumen.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Vergleiche Dreieck, Quadrat und Sechseck mit gleichem Umfang."
+   },
+   "nachweis": [
+    {
+     "art": "frei",
+     "grund": "Bei gleichem Umfang wächst die Fläche mit der Zahl der Ecken"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-03",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Aus drei 24 cm langen Papierstreifen werden drei gleich hohe Prismen gefaltet.\nDie Grundflächen: ein Dreieck mit 24 cm², ein Quadrat und ein regelmäßiges Sechseck mit 41,6 cm².\nLina ordnet die Prismen vom kleinsten zum größten Volumen.\nKreuze die richtige Reihenfolge an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Dreieck, Quadrat, Sechseck",
+     "richtig": true
+    },
+    {
+     "text": "Quadrat, Dreieck, Sechseck",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Sechseck, Quadrat, Dreieck",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "text": "Alle drei sind gleich groß.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne die Grundfläche vom Quadrat: Seitenlänge 24 cm : 4."
+   },
+   "nachweis": [
+    "24 cm : 4 = 6 cm",
+    "6 cm · 6 cm = 36 cm²",
+    {
+     "art": "frei",
+     "grund": "24 cm² < 36 cm² < 41,6 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-04",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Blatt Papier ist 28 cm lang und 20 cm breit. Es wird zum Mantel von einem Prisma mit einem Quadrat als Grundfläche.\nMan kann das Blatt längs oder quer falten.\nBerechne das Volumen von dem größeren der zwei Prismen.",
+   "groesse": "volumen",
+   "loesung": 980000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 700000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 560000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Einmal ist die lange Seite der Umfang, einmal die kurze Seite."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "28 cm : 4 = 7 cm",
+    "7 cm · 7 cm = 49 cm²",
+    "49 cm² · 20 cm = 980 cm³",
+    "20 cm : 4 = 5 cm",
+    "5 cm · 5 cm = 25 cm²",
+    "25 cm² · 28 cm = 700 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-05",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Rechteck hat den Umfang 26 cm. Seine Seiten sind ganze Zentimeter lang (1 cm, 2 cm, 3 cm und so weiter).\nBestimme den größten Flächeninhalt, den das Rechteck haben kann.",
+   "groesse": "flaeche",
+   "loesung": 4200,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 4225,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 1200,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "wert": 2600,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Probiere der Reihe nach: Länge plus Breite ist der halbe Umfang.",
+    "loesungsschritt": "Erster Schritt: 26 : 2 = 13."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "26 : 2 = 13",
+    "13 − 4 = 9",
+    "9 · 4 = 36",
+    "13 − 5 = 8",
+    "8 · 5 = 40",
+    "13 − 6 = 7",
+    "7 · 6 = 42",
+    "7 · 1 cm = 7 cm",
+    "6 · 1 cm = 6 cm",
+    "7 cm · 6 cm = 42 cm²"
+   ]
+  },
+  {
+   "id": "8.6.X2-G1-E-06",
+   "lernziel": "8.6.X2-G1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "argumentieren",
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Zwei Prismen sind 9 cm hoch. Die Grundflächen sind ein Quadrat mit 6 cm Seitenlänge und ein Rechteck mit 9 cm und 4 cm.\nLena sagt: „Die Prismen haben dasselbe Volumen. Also ist auch ihr Mantel gleich groß.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt. Beide Grundflächen sind 36 cm² groß.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Falsch. Schon die Volumen sind verschieden.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Stimmt. Gleiche Grundfläche und gleiche Körperhöhe ergeben denselben Mantel.",
+     "richtig": false,
+     "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
+    },
+    {
+     "text": "Falsch. Das Volumen ist gleich, aber die Umfänge sind 24 cm und 26 cm. Die Mäntel sind 216 cm² und 234 cm² groß.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für den Mantel brauchst du den Umfang, nicht die Fläche."
+   },
+   "nachweis": [
+    "6 cm · 6 cm = 36 cm²",
+    "9 cm · 4 cm = 36 cm²",
+    "4 · 6 cm = 24 cm",
+    "2 · (9 cm + 4 cm) = 26 cm",
+    "24 cm · 9 cm = 216 cm²",
+    "26 cm · 9 cm = 234 cm²",
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
   }
  ],
  "vorstufe": {
