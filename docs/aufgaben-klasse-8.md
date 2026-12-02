@@ -1,10 +1,10 @@
 # Aufgaben Klasse 8: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (720 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1128 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 720).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1128).
 
 ## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
 
@@ -2208,6 +2208,1428 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Längen als Abstand der Koor
   - ☑ A(2|1), B(8|1), C(6|5)
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft: Der Boden vom Pavillon im Burggarten ist ein regelmäßiges Sechseck aus sechs gleichen Dreiecken mit der Höhe h = 5,2 m. Er wird neu gefliest. Ein Quadratmeter kostet 25 €. Berechne die Kosten. _(Bild: Skizze, nicht maßstäblich; Vieleck; Höhe gestrichelt mit rechtem Winkel; Maße 6 m)_ Lösung: **2340 €**. Typische Fehler: 4680 (halbieren-vergessen).
 
+## 8.3.1-A1: Ich kann Schaubildern Informationen entnehmen.
+
+Grundlage, die F übt: Am Schaubild mit Gitter zu einem Wert an der Achse nach rechts den Wert an der Achse nach oben ablesen
+
+Baut auf: 7.6.5-D1 (Ich kann Zuordnungen als Text, Tabelle und Schaubild darstellen und Werte ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe an der Achse nach rechts zum gegebenen Wert. Gehe dann nach oben bis zur Linie. *Beispiel:* Für 3 nach rechts gehst du bei der 3 nach oben. Dann liest du links den Wert ab. *Lösungsschritt:* Lies den Wert an der Achse nach oben ab. Achte auf die Zahlen an der Achse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine Wanderung. / Lies ab: die Entfernung vom Start nach 3 h. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 16 (ein Kästchen = 2); Linienzug (0|6) → (1|14) → (3|6) → (5|2))_ Lösung: **6 km**. Typische Fehler: 3 (einteilung-uebersehen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Temperatur in einem Gewächshaus. / Lies ab: die Temperatur nach 2 h. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 2), nach oben „Temperatur in °C“ bis 14 (ein Kästchen = 2); Linienzug (0|8) → (4|12) → (6|8) → (8|6))_ Lösung: **10 °C**. Typische Fehler: 5 (einteilung-uebersehen), 2 (schaubild-achsen-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. / Gib den größten Wert für den Wasserstand an. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 8 (ein Kästchen = 2), nach oben „Wasserstand in m“ bis 5 (ein Kästchen = 1); Linienzug (0|3) → (4|2) → (6|4) → (8|1))_ Lösung: **4 m**. Typische Fehler: 1 (sach-frage-verfehlt), 6 (schaubild-achsen-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Temperatur in einem Gewächshaus. / Gib an, nach wie vielen Stunden die Temperatur 2 °C beträgt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 4 (ein Kästchen = 1), nach oben „Temperatur in °C“ bis 10 (ein Kästchen = 2); Linienzug (0|8) → (1|4) → (3|8) → (4|2))_ Lösung: **4 h**. Typische Fehler: 2 (schaubild-achsen-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. / Kreuze an, in welchem Abschnitt die Ladung gleich bleibt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 4 (ein Kästchen = 1), nach oben „Ladung in %“ bis 70 (ein Kästchen = 10); Linienzug (0|30) → (2|30) → (3|40) → (4|60))_
+  - ☑ von 0 h bis 2 h
+  - ☐ von 2 h bis 3 h
+  - ☐ von 3 h bis 4 h
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. / Lies ab: die Ladung nach 4 h. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 4 (ein Kästchen = 1), nach oben „Ladung in %“ bis 90 (ein Kästchen = 10); Linienzug (0|40) → (2|70) → (3|80) → (4|50))_ Lösung: **50 %**. Typische Fehler: 5 (einteilung-uebersehen), 4 (schaubild-achsen-vertauscht).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe an der Achse nach rechts zum gegebenen Wert. Gehe dann nach oben bis zur Linie. *Beispiel:* Für 3 nach rechts gehst du bei der 3 nach oben. Dann liest du links den Wert ab. *Lösungsschritt:* Lies den Wert an der Achse nach oben ab. Achte auf die Zahlen an der Achse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. / Lies ab: der Wasserstand nach 4 min. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 16 (ein Kästchen = 2), nach oben „Wasserstand in cm“ bis 40 (ein Kästchen = 5); Linienzug (0|0) → (4|5) → (10|15) → (12|35) → (16|30))_ Lösung: **5 cm**. Typische Fehler: 1 (einteilung-uebersehen), 4 (schaubild-achsen-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. / Gib an, nach wie vielen Tagen der Wasserstand 8 m beträgt. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 12 (ein Kästchen = 2), nach oben „Wasserstand in m“ bis 9 (ein Kästchen = 1); Linienzug (0|1) → (2|4) → (4|8) → (10|6) → (12|6))_ Lösung: **4 Tage**. Typische Fehler: 2 (einteilung-uebersehen), 8 (schaubild-achsen-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. / Kreuze an, in welchem Abschnitt der Wasserstand kleiner wird. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 14 (ein Kästchen = 2), nach oben „Wasserstand in cm“ bis 30 (ein Kästchen = 5); Linienzug (0|15) → (6|25) → (8|15) → (14|15))_
+  - ☐ von 8 min bis 14 min
+  - ☐ von 0 min bis 6 min
+  - ☑ von 6 min bis 8 min
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. / Gib an, nach wie vielen Minuten der Wasserstand am größten ist. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 10 (ein Kästchen = 1), nach oben „Wasserstand in cm“ bis 30 (ein Kästchen = 5); Linienzug (0|0) → (3|5) → (6|25) → (9|20) → (10|10))_ Lösung: **6 min**. Typische Fehler: 25 (schaubild-achsen-vertauscht), 10 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. / Berechne, um wie viel der Wasserstand von 2 min bis 8 min fällt. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 9 (ein Kästchen = 1), nach oben „Wasserstand in cm“ bis 25 (ein Kästchen = 5); Linienzug (0|0) → (2|20) → (3|5) → (6|0) → (9|0))_ Lösung: **20 cm**. Typische Fehler: 0 (sach-frage-verfehlt), 4 (einteilung-uebersehen), 6 (schaubild-achsen-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. / Kreuze die richtige Aussage an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 9 (ein Kästchen = 1), nach oben „Ladung in %“ bis 60 (ein Kästchen = 10); Linienzug (0|20) → (1|20) → (4|50) → (6|30) → (9|20))_
+  - ☐ Die Ladung steigt von 4 h bis 6 h.
+  - ☐ Der größte Wert für die Ladung ist 60 %.
+  - ☑ Die Ladung bleibt von 0 h bis 1 h gleich.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe an der Achse nach oben zum gegebenen Wert. Gehe dann nach rechts bis zur Linie. *Lösungsschritt:* Lies den Wert an der Achse nach rechts ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. Gib an, nach wie vielen Stunden die Ladung 60 % beträgt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 7 (ein Kästchen = 1), nach oben „Ladung in %“ bis 70 (ein Kästchen = 10); Linienzug (0|10) → (1|50) → (2|60) → (5|20) → (7|10))_ Lösung: **2 h**. Typische Fehler: 60 (schaubild-achsen-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Temperatur in einem Gewächshaus. Berechne, um wie viel die Temperatur von 3 h bis 6 h fällt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 9 (ein Kästchen = 1), nach oben „Temperatur in °C“ bis 45 (ein Kästchen = 5); Linienzug (0|20) → (3|40) → (4|25) → (6|10) → (9|30))_ Lösung: **30 °C**. Typische Fehler: 10 (sach-frage-verfehlt), 6 (einteilung-uebersehen), 3 (schaubild-achsen-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine Wanderung. Kreuze alle richtigen Aussagen an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 4 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 25 (ein Kästchen = 5); Linienzug (0|0) → (1|0) → (2|5) → (3|0) → (4|20))_
+  - ☑ Nach 2 h beträgt die Entfernung vom Start 5 km.
+  - ☐ Die Entfernung vom Start steigt von 2 h bis 3 h.
+  - ☑ Die Entfernung vom Start steigt von 1 h bis 2 h.
+  - ☐ Nach 4 h beträgt die Entfernung vom Start 15 km.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. Kreuze an, in welchem Abschnitt die Ladung am schnellsten steigt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 1), nach oben „Ladung in %“ bis 70 (ein Kästchen = 10); Linienzug (0|30) → (1|10) → (3|10) → (6|20) → (8|60))_
+  - ☑ von 6 h bis 8 h
+  - ☐ von 1 h bis 3 h
+  - ☐ von 0 h bis 1 h
+  - ☐ von 3 h bis 6 h
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · **[Heftaufgabe]** Das Schaubild zeigt die Ladung von einem Akku. Im Heft: Notiere zu jedem Abschnitt, ob die Ladung steigt, fällt oder gleich bleibt, und um wie viel. Gib die größte Änderung in einem Abschnitt an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 11 (ein Kästchen = 1), nach oben „Ladung in %“ bis 80 (ein Kästchen = 10); Linienzug (0|40) → (3|60) → (5|60) → (8|70) → (11|70))_ Lösung: **20 %**. Typische Fehler: 2 (einteilung-uebersehen), 70 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Wanderungen der Gruppen A und B. Gib an, nach wie vielen Stunden beide Gruppen gleich weit vom Start entfernt sind. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 22 (ein Kästchen = 2); Gerade durch den Nullpunkt A von (0|0) bis (5|20); Gerade B von (0|6) bis (5|16))_ Lösung: **3 h**. Typische Fehler: 12 (schaubild-achsen-vertauscht).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Werte am Anfang und am Ende vom Abschnitt ab. Teile den Unterschied der Werte durch die Zahl der Stunden.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine Wanderung. Bestimme, um wie viel die Entfernung vom Start im Abschnitt von 4 h bis 6 h je Stunde steigt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 10 (ein Kästchen = 2); Linienzug (0|0) → (3|2) → (4|0) → (6|6) → (7|6) → (8|8))_ Lösung: **3 km**. Typische Fehler: 6 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. Kreuze alle richtigen Aussagen an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 9 (ein Kästchen = 1), nach oben „Ladung in %“ bis 70 (ein Kästchen = 10); Linienzug (0|20) → (2|20) → (3|30) → (4|60) → (6|30) → (9|50))_
+  - ☑ Die Ladung bleibt von 0 h bis 2 h gleich.
+  - ☑ Nach 3 h beträgt die Ladung 30 %.
+  - ☐ Die Ladung steigt von 4 h bis 6 h.
+  - ☐ Der größte Wert für die Ladung ist 70 %.
+  - ☑ Die Ladung steigt von 2 h bis 3 h.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Wanderungen der Gruppen A und B. Berechne den Unterschied der beiden Werte nach 4 h. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 4 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 20 (ein Kästchen = 2); Gerade A von (0|2) bis (4|18); Gerade B von (0|8) bis (4|12))_ Lösung: **6 km**. Typische Fehler: 3 (einteilung-uebersehen), 18 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Schaubild zeigt eine Wanderung. Finn sagt: „Die Entfernung vom Start ändert sich dort am schnellsten, wo die Linie am höchsten liegt.“ Beurteile die Aussage. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 10 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 20 (ein Kästchen = 2); Linienzug (0|0) → (2|0) → (3|2) → (6|4) → (7|12) → (10|18))_
+  - ☐ Das stimmt. Am höchsten Punkt ist der Wert am größten und die Änderung auch.
+  - ☐ Das stimmt. Je höher die Linie liegt, desto schneller ändert sich der Wert.
+  - ☐ Das stimmt nicht. Am schnellsten ändert sich der Wert im längsten Abschnitt.
+  - ☑ Das stimmt nicht. Am schnellsten ändert sich der Wert im steilsten Abschnitt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · **[Heftaufgabe]** Das Schaubild zeigt die Temperatur in einem Gewächshaus. Im Heft: Notiere zu jedem Abschnitt, ob die Temperatur steigt, fällt oder gleich bleibt, und um wie viel. Gib die größte Änderung in einem Abschnitt an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 10 (ein Kästchen = 1), nach oben „Temperatur in °C“ bis 35 (ein Kästchen = 5); Linienzug (0|15) → (3|15) → (5|10) → (7|25) → (8|30) → (10|25))_ Lösung: **15 °C**. Typische Fehler: 3 (einteilung-uebersehen), 30 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. Berechne, um wie viel die Ladung vom Anfang bis zum Ende im Mittel je Stunde steigt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 10 (ein Kästchen = 1), nach oben „Ladung in %“ bis 90 (ein Kästchen = 10); Linienzug (0|20) → (3|50) → (5|60) → (8|80) → (9|60) → (10|60))_ Lösung: **4 %**. Typische Fehler: 40 (sach-frage-verfehlt).
+
+## 8.3.1-A2: Ich kann eine Wertetabelle anlegen und die Wertepaare als Punkte in ein Schaubild eintragen.
+
+Grundlage, die F übt: Eine Wertetabelle mit drei Lücken am Schaubild ergänzen und zwei Wertepaare als Punkte eintragen
+
+Baut auf: 8.3.1-A1 (Ich kann Schaubildern Informationen entnehmen.), 7.1.X1-K1 (Ich kann Punkte im Koordinatensystem mit vier Quadranten ablesen und eintragen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Spalte der Tabelle ist ein Punkt auf der Linie. *Beispiel:* Für 2 in der oberen Zeile gehst du bei 2 nach oben bis zur Linie. *Lösungsschritt:* Lies für jede Lücke den Wert am Schaubild ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. / Ergänze die Wertetabelle. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 5 (ein Kästchen = 1), nach oben „Wasserstand in m“ bis 6 (ein Kästchen = 1); Linienzug (0|2) → (2|1) → (3|5) → (5|5))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in Tagen** | 0 | 2 | 4 | 5 |
+  |---|---|---|---|---|
+  | **Wasserstand in m** | 2 | **1** | 5 | **5** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einem Schaubild. / Trage die zwei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Zeit in min: 4 | 6 / Wasserstand in cm: 0 | 15)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in min“ bis 12 (ein Kästchen = 2), nach oben „Wasserstand in cm“ bis 30 (ein Kästchen = 5))_ Lösung: **(4|0) (6|15)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Zahl x wird das Dreifache zugeordnet. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 5 |
+  |---|---|---|---|---|
+  | **y** | **3** | **6** | **9** | 15 |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. / Ergänze die Wertetabelle. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Ladung in %“ bis 60 (ein Kästchen = 10); Linienzug (0|30) → (1|30) → (3|50) → (5|20))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 0 | 1 | 3 | 5 |
+  |---|---|---|---|---|
+  | **Ladung in %** | **30** | 30 | 50 | **20** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einem Schaubild. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Zeit in min: 0 | 10 | 15 / Höhe in m: 100 | 100 | 300)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100))_ Lösung: **(0|100) (10|100) (15|300)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Zahl x wird die um 5 größere Zahl zugeordnet. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 2 | 5 | 6 |
+  |---|---|---|---|---|
+  | **y** | **5** | 7 | **10** | **11** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Zeile nach der Regel. *Beispiel:* Das Doppelte von 4 ist 8. *Lösungsschritt:* Beginne mit der Zahl 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Zahl x wird das Doppelte plus 1 zugeordnet. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 1 | 2 | 5 | 10 |
+  |---|---|---|---|---|---|
+  | **y** | **1** | **3** | **5** | 11 | **21** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. / Ergänze die Wertetabelle. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 16 (ein Kästchen = 2), nach oben „Wasserstand in m“ bis 10 (ein Kästchen = 2); Linienzug (0|8) → (2|2) → (8|0) → (12|8) → (16|6))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in Tagen** | 2 | **8** | 10 | 12 | 16 |
+  |---|---|---|---|---|---|
+  | **Wasserstand in m** | **2** | 0 | 4 | **8** | 6 |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einem Schaubild. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: Zeit in h: 1 | 4 | 7 / Entfernung in km: 8 | 14 | 8)_ _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 16 (ein Kästchen = 2))_ Lösung: **(1|8) (4|14) (7|8)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −2 | 2 | 3 / y: 3 | −3 | −2)_ _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **(−2|3) (2|−3) (3|−2)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Zahl x wird ihre Gegenzahl zugeordnet. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −2 | −1 | 0 | 1 | 2 |
+  |---|---|---|---|---|---|
+  | **y** | **2** | **1** | 0 | **−1** | **−2** |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −1 | 1 | 2 / y: 1 | −3 | −5)_ _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **(−1|1) (1|−3) (2|−5)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Zeile nach der Regel. *Lösungsschritt:* Beginne mit der Zahl −3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für eine Funktion gilt die Zuordnung x → −3x − 1. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −3 | −1 | 0 | 2 | 4 |
+  |---|---|---|---|---|---|
+  | **y** | **8** | **2** | −1 | **−7** | **−13** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. Trage die vier Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −2 | 0 | 1 | 3 / y: −3 | 1 | 0 | 2)_ _(Gitterzeichnen, 4 Punkte antippen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **(−2|−3) (0|1) (1|0) (3|2)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für eine Funktion gilt die Zuordnung x → 4x + 2. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −2 | 0 | 1 | 3 | **5** |
+  |---|---|---|---|---|---|
+  | **y** | **−6** | **2** | **6** | 14 | 22 |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Akku. Ergänze die Wertetabelle. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Ladung in %“ bis 40 (ein Kästchen = 10); Linienzug (0|30) → (2|20) → (3|10) → (4|20) → (6|20))_  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 2 | **3** | 4 | 5 | 6 |
+  |---|---|---|---|---|---|
+  | **Ladung in %** | 20 | 10 | **20** | **20** | 20 |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Für eine Funktion gilt die Zuordnung x → 3x + 2. Im Heft: Lege eine Wertetabelle für x von −3 bis 3 an und zeichne das Schaubild. Gib den y-Wert für x = −3 an. Lösung: **−7**. Typische Fehler: 11 (koord-vorzeichen), −9 (fkt-grundgebuehr-vergessen), 7 (koord-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Zahl x wird ihr Quadrat x · x zugeordnet. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −3 | −2 | −1 | 0 | 1 | 2 |
+  |---|---|---|---|---|---|---|
+  | **y** | **9** | 4 | **1** | **0** | **1** | 4 |
+
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Zeile nach der Regel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für eine Funktion gilt die Zuordnung x → −3x − 1. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −6 | −4 | **−3** | 2 | 3 |
+  |---|---|---|---|---|---|
+  | **y** | 17 | **11** | 8 | **−7** | **−10** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. Emre liest vier Wertepaare ab: (2|10), (8|2), (14|8), (20|12). Ein Wertepaar ist falsch. Gib für dieses Wertepaar den richtigen zweiten Wert an. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 20 (ein Kästchen = 2), nach oben „Wasserstand in m“ bis 14 (ein Kästchen = 2); Linienzug (0|2) → (2|10) → (8|2) → (14|10) → (18|8) → (20|12))_ Lösung: **10 m**. Typische Fehler: 8 (sach-frage-verfehlt), 14 (schaubild-achsen-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. Trage die fünf Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −3 | −2 | 0 | 2 | 3 / y: 2 | 3 | −1 | −3 | −4)_ _(Gitterzeichnen, 5 Punkte antippen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **(−3|2) (−2|3) (0|−1) (2|−3) (3|−4)**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die Zuordnung an, die zur Wertetabelle passt. _(Bild: Wertetabelle: x: −2 | −1 | 0 | 1 | 2 / y: −7 | −5 | −3 | −1 | 1)_
+  - ☐ x → −3x + 2
+  - ☐ x → 2x
+  - ☐ x → −2x − 3
+  - ☑ x → 2x − 3
+  - ☐ x → 2x + 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Für eine Funktion gilt die Zuordnung x → −3x − 3. Im Heft: Lege eine Wertetabelle für x von −3 bis 3 an und zeichne das Schaubild. Gib den y-Wert für x = −3 an. Lösung: **6**. Typische Fehler: −12 (koord-vorzeichen), 9 (fkt-grundgebuehr-vergessen), −6 (koord-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für eine Funktion gilt die Zuordnung x → x · x − 4. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −4 | −2 | −1 | 1 | 3 | 5 |
+  |---|---|---|---|---|---|---|
+  | **y** | **12** | 0 | **−3** | **−3** | **5** | 21 |
+
+
+## 8.3.X1-T1: Ich kann Schaubilder zu einer Situation beschreiben und zeichnen.
+
+Grundlage, die F übt: Zu einem Schaubild mit drei Abschnitten die passende Geschichte aus drei Geschichten wählen
+
+Baut auf: 8.3.1-A1 (Ich kann Schaubildern Informationen entnehmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steigt die Linie, wird der Wert größer. Fällt die Linie, wird der Wert kleiner. *Beispiel:* Eine waagrechte Linie heißt: Der Wert bleibt gleich. *Lösungsschritt:* Gehe das Schaubild von links nach rechts Abschnitt für Abschnitt durch.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe von einem Heißluftballon. / Kreuze die passende Geschichte an. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 500 (ein Kästchen = 100); Linienzug (0|0) → (10|0) → (20|200) → (30|200))_
+  - ☐ Der Ballon sinkt. / Der Ballon steigt langsam. / Der Ballon bleibt auf gleicher Höhe.
+  - ☑ Der Ballon bleibt auf gleicher Höhe. / Der Ballon steigt langsam. / Der Ballon bleibt auf gleicher Höhe.
+  - ☐ Der Ballon bleibt auf gleicher Höhe. / Der Ballon sinkt. / Der Ballon bleibt auf gleicher Höhe.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Heißluftballon ist unterwegs. / Der Ballon bleibt auf gleicher Höhe. / Der Ballon steigt langsam. / Der Ballon bleibt auf gleicher Höhe. / Kreuze das passende Schaubild an.
+  - ☑ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 500 (ein Kästchen = 100); Linienzug (0|0) → (10|0) → (20|200) → (30|200))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|500) → (10|500) → (20|100) → (30|100))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|300) → (20|500) → (30|100))_
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Wassermenge in der Zisterne im Burghof. / Gib an, wie viele Stunden es trocken ist. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Wasser in l“ bis 300 (ein Kästchen = 50); Linienzug (0|150) → (2|250) → (4|250) → (6|50))_ Lösung: **2 h**. Typische Fehler: 4 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. / Kreuze die passende Geschichte an. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Wasserstand in cm“ bis 30 (ein Kästchen = 5); Linienzug (0|15) → (2|25) → (4|5) → (6|5))_
+  - ☑ Das Wasser läuft langsam ein. / Das Wasser läuft ab. / Der Hahn ist zu.
+  - ☐ Das Wasser läuft langsam ein. / Der Hahn ist zu. / Das Wasser läuft ab.
+  - ☐ Der Hahn ist zu. / Das Wasser läuft ab. / Der Hahn ist zu.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe von einem Heißluftballon. / Ordne jedem Abschnitt den passenden Satz zu. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 30 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|500) → (30|100))_ Lösung: von 0 min bis 10 min → Der Ballon steigt langsam., von 10 min bis 20 min → Der Ballon bleibt auf gleicher Höhe., von 20 min bis 30 min → Der Ballon sinkt.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kind ist auf dem Schulweg. / Das Kind geht langsam. / Das Kind geht ein Stück zurück. / Das Kind wartet an der Ampel. / Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|500) → (2|500) → (4|100) → (6|100))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (2|500) → (4|500) → (6|100))_
+  - ☑ C _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (2|500) → (4|100) → (6|100))_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steigt die Linie, wird der Wert größer. Fällt die Linie, wird der Wert kleiner. *Beispiel:* Eine waagrechte Linie heißt: Der Wert bleibt gleich. *Lösungsschritt:* Gehe das Schaubild von links nach rechts Abschnitt für Abschnitt durch.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Ladung von einem Handy. / Kreuze die passende Geschichte an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Ladung in %“ bis 100 (ein Kästchen = 10); Linienzug (0|10) → (2|30) → (4|90) → (6|90))_
+  - ☑ Das Handy lädt langsam. / Das Handy lädt schnell. / Das Handy ist aus.
+  - ☐ Das Handy lädt langsam. / Das Handy lädt schnell. / Das Handy wird benutzt.
+  - ☐ Das Handy lädt schnell. / Das Handy lädt langsam. / Das Handy ist aus.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Wassermenge in der Zisterne im Burghof. / Gib an, wie viele Stunden es trocken ist. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 1), nach oben „Wasser in l“ bis 300 (ein Kästchen = 50); Linienzug (0|150) → (2|250) → (4|50) → (6|150) → (8|150))_ Lösung: **2 h**. Typische Fehler: 8 (sach-frage-verfehlt), 6 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Heißluftballon ist unterwegs. / Der Ballon steigt langsam. / Der Ballon bleibt auf gleicher Höhe. / Der Ballon sinkt. / Der Ballon steigt langsam. / Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|100) → (30|100) → (40|300))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|500) → (30|100) → (40|100))_
+  - ☑ C _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|500) → (30|100) → (40|300))_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Wassermenge in der Zisterne im Burghof. / Ordne jedem Abschnitt den passenden Satz zu. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Wasser in l“ bis 300 (ein Kästchen = 50); Linienzug (0|150) → (2|150) → (4|250) → (6|50))_ Lösung: von 0 h bis 2 h → Es ist trocken., von 2 h bis 4 h → Es regnet leicht., von 4 h bis 6 h → Die Burgleute holen Wasser.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Am Anfang beträgt der Wasserstand 5 cm. / Nach 2 min beträgt der Wasserstand 15 cm. / Bis 4 min bleibt der Wasserstand gleich. / Trage die drei Punkte ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Wasserstand in cm“ bis 30 (ein Kästchen = 5))_ Lösung: **(0|5) (2|15) (4|15)**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Schaubild zeigt die Entfernung von zu Hause. / Mia sagt: „Im letzten Abschnitt geht das Kind bergab.“ / Beurteile die Aussage. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (2|500) → (4|500) → (6|100))_
+  - ☐ Das stimmt. / Bergab ist das Kind schneller, deshalb fällt die Linie.
+  - ☑ Das stimmt nicht. / Das Kind kommt dem Haus wieder näher.
+  - ☐ Das stimmt. / Die Linie geht nach unten.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steigt die Linie, wird der Wert größer. Fällt die Linie, wird der Wert kleiner. *Lösungsschritt:* Gehe das Schaubild von links nach rechts Abschnitt für Abschnitt durch.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kind ist auf dem Schulweg. Das Kind wartet an der Ampel. Das Kind geht ein Stück zurück. Das Kind wartet an der Ampel. Das Kind geht ein Stück zurück. Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 800 (ein Kästchen = 100); Linienzug (0|700) → (2|700) → (4|300) → (6|500) → (8|100))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (2|300) → (4|500) → (6|500) → (8|100))_
+  - ☐ C _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|500) → (2|500) → (4|100) → (6|100) → (8|300))_
+  - ☑ D _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 1000 (ein Kästchen = 100); Linienzug (0|900) → (2|900) → (4|500) → (6|500) → (8|100))_
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Am Anfang beträgt die Höhe 300 m. Nach 10 min beträgt die Höhe 500 m. Nach 20 min beträgt die Höhe 100 m. Bis 30 min bleibt die Höhe gleich. Trage die vier Punkte vom Anfang und vom Ende jedes Abschnitts ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100))_ Lösung: **(0|300) (10|500) (20|100) (30|100)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe von einem Heißluftballon. Kreuze die passende Geschichte an. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 700 (ein Kästchen = 100); Linienzug (0|0) → (10|600) → (20|200) → (30|400) → (40|400))_
+  - ☐ Der Ballon steigt schnell. Der Ballon sinkt. Der Ballon steigt langsam. Der Ballon sinkt.
+  - ☐ Der Ballon sinkt. Der Ballon steigt schnell. Der Ballon steigt langsam. Der Ballon bleibt auf gleicher Höhe.
+  - ☑ Der Ballon steigt schnell. Der Ballon sinkt. Der Ballon steigt langsam. Der Ballon bleibt auf gleicher Höhe.
+  - ☐ Der Ballon steigt schnell. Der Ballon sinkt. Der Ballon bleibt auf gleicher Höhe. Der Ballon steigt langsam.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe von einem Heißluftballon. Gib an, wie viele Minuten der Ballon auf gleicher Höhe bleibt. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|100) → (30|100) → (40|300))_ Lösung: **10 min**. Typische Fehler: 30 (sach-frage-verfehlt), 2 (einteilung-uebersehen), 20 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine Wanderung. Bestimme, um wie viel die Entfernung vom Start im Abschnitt von 3 h bis 5 h je Stunde fällt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 10 (ein Kästchen = 1), nach oben „Entfernung in km“ bis 25 (ein Kästchen = 5); Linienzug (0|0) → (3|20) → (5|10) → (7|15) → (10|20))_ Lösung: **5 km**. Typische Fehler: 10 (sach-frage-verfehlt), 1 (fkt-steigung-kaestchen).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Schaubild zeigt die Entfernung von zu Hause. Mara sagt: „Im letzten Abschnitt geht das Kind bergab.“ Beurteile die Aussage. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 1000 (ein Kästchen = 100); Linienzug (0|700) → (2|900) → (4|500) → (6|500) → (8|100))_
+  - ☐ Das stimmt. Die Linie geht nach unten, also geht auch der Weg nach unten.
+  - ☐ Das stimmt. Bergab ist das Kind schneller, deshalb fällt die Linie.
+  - ☐ Das stimmt nicht. Im letzten Abschnitt bleibt das Kind stehen.
+  - ☑ Das stimmt nicht. Die Entfernung wird kleiner: Das Kind kommt dem Haus wieder näher.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steigt die Linie, wird der Wert größer. Fällt die Linie, wird der Wert kleiner.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe von einem Heißluftballon. Kreuze die passende Geschichte an. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 800 (ein Kästchen = 100); Linienzug (0|300) → (10|500) → (20|500) → (30|100) → (40|700))_
+  - ☐ Der Ballon steigt langsam. Der Ballon bleibt auf gleicher Höhe. Der Ballon steigt schnell. Der Ballon sinkt.
+  - ☐ Der Ballon sinkt. Der Ballon bleibt auf gleicher Höhe. Der Ballon sinkt. Der Ballon steigt schnell.
+  - ☐ Der Ballon steigt langsam. Der Ballon sinkt. Der Ballon bleibt auf gleicher Höhe. Der Ballon steigt schnell.
+  - ☑ Der Ballon steigt langsam. Der Ballon bleibt auf gleicher Höhe. Der Ballon sinkt. Der Ballon steigt schnell.
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Am Anfang beträgt die Höhe 700 m. Dann steigt die Höhe 10 min lang um 20 m je Minute. Dann fällt die Höhe 10 min lang um 40 m je Minute. Bis 30 min bleibt die Höhe gleich. Dann fällt die Höhe 10 min lang um 40 m je Minute. Trage die fünf Punkte vom Anfang und vom Ende jedes Abschnitts ein. _(Punkte im Schaubild antippen; Schaubild: nach rechts „Zeit in min“ bis 45 (ein Kästchen = 5), nach oben „Höhe in m“ bis 1000 (ein Kästchen = 100))_ Lösung: **(0|700) (10|900) (20|500) (30|500) (40|100)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Heißluftballon ist unterwegs. Der Ballon bleibt auf gleicher Höhe. Der Ballon steigt schnell. Der Ballon steigt langsam. Der Ballon sinkt. Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 800 (ein Kästchen = 100); Linienzug (0|700) → (10|700) → (20|300) → (30|500) → (40|100))_
+  - ☐ B _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 1000 (ein Kästchen = 100); Linienzug (0|500) → (10|100) → (20|700) → (30|900) → (40|500))_
+  - ☑ C _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 900 (ein Kästchen = 100); Linienzug (0|0) → (10|0) → (20|600) → (30|800) → (40|400))_
+  - ☐ D _(Bild: Schaubild: nach rechts „Zeit in min“ bis 40 (ein Kästchen = 5), nach oben „Höhe in m“ bis 700 (ein Kästchen = 100); Linienzug (0|0) → (10|0) → (20|600) → (30|200) → (40|400))_
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Schaubild zeigt die Entfernung von zu Hause. Mara sagt: „Im letzten Abschnitt geht das Kind bergab.“ Beurteile die Aussage. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 8 (ein Kästchen = 1), nach oben „Entfernung in m“ bis 600 (ein Kästchen = 100); Linienzug (0|300) → (2|300) → (4|500) → (6|500) → (8|100))_
+  - ☑ Das stimmt nicht. Die Entfernung wird kleiner: Das Kind kommt dem Haus wieder näher.
+  - ☐ Das stimmt nicht. Im letzten Abschnitt bleibt das Kind stehen.
+  - ☐ Das stimmt. Die Linie geht nach unten, also geht auch der Weg nach unten.
+  - ☐ Das stimmt. Bergab ist das Kind schneller, deshalb fällt die Linie.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand in einer Badewanne. Bestimme, um wie viel der Wasserstand im Abschnitt von 7 min bis 9 min je Minute steigt. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 10 (ein Kästchen = 1), nach oben „Wasserstand in cm“ bis 35 (ein Kästchen = 5); Linienzug (0|10) → (3|0) → (4|0) → (7|10) → (9|20) → (10|30))_ Lösung: **5 cm**. Typische Fehler: 10 (sach-frage-verfehlt), 1 (fkt-steigung-kaestchen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Handy liegt am Ladekabel und wird später benutzt. Das Handy lädt langsam. Das Handy wird benutzt. Das Handy lädt langsam. Das Handy ist aus. Das Schaubild soll diese Geschichte zeigen, aber ein Abschnitt passt nicht. Gib an, bei wie vielen Stunden dieser Abschnitt beginnt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 8 (ein Kästchen = 1), nach oben „Ladung in %“ bis 80 (ein Kästchen = 10); Linienzug (0|50) → (2|70) → (4|30) → (6|50) → (8|10))_ Lösung: **6 h**. Typische Fehler: 8 (sach-frage-verfehlt), 4 (einteilung-uebersehen).
+
+## 8.3.X2-Z1: Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt.
+
+Grundlage, die F übt: An einer Wertetabelle prüfen, ob ein Wert der oberen Zeile zweimal mit verschiedenen Werten vorkommt
+
+Baut auf: 8.3.1-A2 (Ich kann eine Wertetabelle anlegen und die Wertepaare als Punkte in ein Schaubild eintragen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? *Beispiel:* Die Wertepaare (2|3) und (2|5) haben denselben x-Wert. Das ist keine Funktion. *Lösungsschritt:* Suche einen x-Wert, der zweimal vorkommt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Wertetabelle: x: 1 | 2 | 4 | 5 | 6 / y: 0 | 1 | 5 | 6 | 4)_
+  - ☑ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☐ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Wertetabelle: x: 0 | 2 | 3 | 4 | 4 / y: 2 | 3 | 4 | 1 | 0)_
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☑ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 7 × 7; Punkte (0|1), (1|3), (3|2), (4|5), (4|6))_
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☑ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 7 × 7; Punkte (1|2), (3|6), (4|3), (5|0), (6|1))_
+  - ☐ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+  - ☑ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Wertetabelle: x: 0 | 3 | 4 | 4 | 6 / y: 6 | 1 | 5 | 2 | 4)_
+  - ☑ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 7 × 7; Punkte (0|4), (0|6), (2|5), (5|2), (6|0))_
+  - ☑ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? *Beispiel:* Die Wertepaare (2|3) und (2|5) haben denselben x-Wert. Das ist keine Funktion. *Lösungsschritt:* Suche einen x-Wert, der zweimal vorkommt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Wertetabelle: x: −3 | −2 | −1 | 0 | 0 / y: 2 | −3 | 4 | −2 | 0)_
+  - ☐ Nein. / Ein y-Wert kommt zweimal vor.
+  - ☑ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Punkte (−2|1), (1|2), (2|0), (3|−2), (4|−3))_
+  - ☑ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☐ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+  - ☐ Nein. / Ein y-Wert kommt zweimal vor.
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (1|−3) und (1|3))_
+  - ☐ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☑ Nein. / Zu einem x-Wert gehören mehrere y-Werte.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Wertetabelle: x: −3 | −2 | −1 | 0 | 4 / y: −3 | 3 | −2 | 3 | 0)_
+  - ☐ Nein. / Ein y-Wert kommt zweimal vor.
+  - ☑ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☐ Nein. / Zu einem x-Wert gehören zwei y-Werte.
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt eine Zuordnung. / Kreuze an: Funktion oder keine Funktion. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_
+  - ☐ Nein. / Zu einem x-Wert gehören mehrere y-Werte.
+  - ☑ Ja. / Zu jedem x-Wert gehört genau ein y-Wert.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Bilder zeigen Zuordnungen. / Ein Bild zeigt keine Funktion. / Kreuze dieses Bild an.
+  - ☐ A _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_
+  - ☐ B _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−3|1) und (3|1))_
+  - ☑ C _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (3|−3) und (3|3))_
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe an jeder Stelle der x-Achse senkrecht nach oben und unten. *Lösungsschritt:* Lege in Gedanken ein Lineal senkrecht an das Bild.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt eine Zuordnung. Entscheide, ob die Zuordnung eine Funktion ist. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−3|−2) und (3|−2))_
+  - ☑ Ja. Zu jedem x-Wert gehört genau ein y-Wert.
+  - ☐ Nein. Zu einem x-Wert gehören mehrere y-Werte.
+  - ☐ Ja. Die Linie hat keine Lücke.
+  - ☐ Nein. Die Linie ist keine Gerade.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Zuordnung, die keine Funktion ist. Gib den x-Wert an, zu dem zwei y-Werte gehören. _(Bild: Wertetabelle: x: −2 | −2 | 0 | 1 | 2 | 3 / y: −2 | 2 | 1 | 3 | −3 | −1)_ Lösung: **−2**. Typische Fehler: 2 (fkt-xy-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Zuordnungen an, die Funktionen sind.
+  - ☐ Jedem Ritter werden seine Pferde zugeordnet.
+  - ☑ Jeder Zahl wird ihr Doppeltes zugeordnet.
+  - ☐ Jeder Mutter werden ihre Kinder zugeordnet.
+  - ☑ Jedem Buch wird seine Seitenzahl zugeordnet.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung. Entscheide, ob die Zuordnung eine Funktion ist. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Punkte (−2|−3), (−1|−1), (0|0), (2|−1), (3|3))_
+  - ☐ Nein. Ein y-Wert kommt zweimal vor.
+  - ☐ Nein. Zu einem x-Wert gehören zwei y-Werte.
+  - ☑ Ja. Zu jedem x-Wert gehört genau ein y-Wert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Funktion. Ein Wertepaar soll dazukommen. Kreuze das Wertepaar an, mit dem die Zuordnung eine Funktion bleibt. _(Bild: Wertetabelle: x: −3 | −1 | 0 | 3 / y: −3 | 3 | 1 | −1)_
+  - ☐ (0|−2)
+  - ☑ (6|1)
+  - ☐ (−1|5)
+  - ☐ (−3|−2)
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Funktion. Bei der Umkehrung wird jedem y-Wert sein x-Wert zugeordnet. Entscheide, ob auch die Umkehrung eine Funktion ist. _(Bild: Wertetabelle: x: −3 | −2 | −1 | 0 | 2 / y: 2 | −2 | 3 | −3 | −1)_
+  - ☐ Nein. Ein y-Wert kommt zweimal vor, zu ihm gehören dann zwei x-Werte.
+  - ☐ Ja. Die Umkehrung einer Funktion ist immer eine Funktion.
+  - ☐ Nein. Eine Umkehrung ist nie eine Funktion.
+  - ☑ Ja. Jeder y-Wert kommt nur einmal vor.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Funktion gehört zu jedem x-Wert nur ein y-Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bilder zeigen Zuordnungen. Kreuze das Bild an, das eine Funktion zeigt.
+  - ☐ A _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Kreis um (0|0) mit Radius 2 Kästchen)_
+  - ☐ B _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|−3) und (−2|3))_
+  - ☐ C _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_
+  - ☑ D _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Zuordnungen an, die Funktionen sind.
+  - ☑ Jeder Zahl wird ihr Doppeltes zugeordnet.
+  - ☑ Jedem Buch wird seine Seitenzahl zugeordnet.
+  - ☐ Jeder Seitenzahl werden alle Bücher mit dieser Seitenzahl zugeordnet.
+  - ☑ Jeder Uhrzeit wird die Temperatur zu dieser Uhrzeit zugeordnet.
+  - ☑ Jeder Burg wird ihr höchster Turm zugeordnet.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Funktion. Bei der Umkehrung wird jedem y-Wert sein x-Wert zugeordnet. Entscheide, ob auch die Umkehrung eine Funktion ist. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Punkte (−1|2), (0|−1), (1|3), (2|−1), (3|−2))_
+  - ☐ Ja. Die Umkehrung einer Funktion ist immer eine Funktion.
+  - ☐ Nein. Eine Umkehrung ist nie eine Funktion.
+  - ☑ Nein. Ein y-Wert kommt zweimal vor, zu ihm gehören dann zwei x-Werte.
+  - ☐ Ja. Jeder y-Wert kommt nur einmal vor.
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Gerade im Bild verläuft senkrecht durch x = 2. Begründe, warum sie nicht das Schaubild einer Funktion ist. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (2|−3) und (2|3))_
+  - ☑ Zum x-Wert 2 gehören unendlich viele y-Werte.
+  - ☐ Zu jedem y-Wert gehört derselbe x-Wert.
+  - ☐ Die Gerade hat keine Steigung, die man ablesen kann.
+  - ☐ Die Gerade geht nicht durch den Nullpunkt.
+  - ☐ Die Gerade schneidet die y-Achse nicht.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte im Bild zeigen eine Zuordnung, die keine Funktion ist. Gib den x-Wert an, zu dem zwei y-Werte gehören. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Punkte (−3|0), (−2|3), (−1|2), (−1|−2), (2|1), (4|−1))_ Lösung: **−1**. Typische Fehler: 2 (fkt-xy-vertauscht), −2 (fkt-xy-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt eine Funktion. Ein Wertepaar soll dazukommen. Kreuze das Wertepaar an, mit dem die Zuordnung eine Funktion bleibt. _(Bild: Wertetabelle: x: −3 | 0 | 1 | 2 / y: 3 | 2 | −1 | −3)_
+  - ☐ (1|−4)
+  - ☑ (5|−1)
+  - ☐ (−3|4)
+  - ☐ (0|4)
+
+## 8.3.2-Q1: Ich kann mit einer Funktionsgleichung Werte berechnen.
+
+Grundlage, die F übt: In einer Wertetabelle zu y = 2x + 1 die fehlenden y-Werte für natürliche Zahlen berechnen
+
+Baut auf: 8.3.1-A2 (Ich kann eine Wertetabelle anlegen und die Wertepaare als Punkte in ein Schaubild eintragen.), 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x in die Gleichung ein. Rechne zuerst mal, dann plus oder minus. *Beispiel:* Für x = 0 rechnest du: y = 1 · 0 + 1. *Lösungsschritt:* y = 1 · 0 + 1 = 1
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 1. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 1 | 4 | 6 |
+  |---|---|---|---|---|
+  | **y** | **1** | **2** | 5 | **7** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 2x + 3. / Setze x = 4 ein. / Ergänze die Rechnung. / y = 2 · 4 + 3 = ▢ _(Bild: Wertetabelle: x: 0 | 1 | 4 / y: 3 | 5 | ?)_ Lösung: y = **11**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x + 4. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 2 | 5 | 8 | 10 |
+  |---|---|---|---|---|
+  | **y** | **10** | **19** | 28 | **34** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 3. / Berechne den y-Wert für x = 2. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|3) und (7|10))_ Lösung: **5**. Typische Fehler: 7 (fkt-m-b-vertauscht), 1 (koord-vorzeichen), 2 (sach-falsche-rechnung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x + 4. / Der y-Wert ist 10. / Bestimme den x-Wert dazu. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|4) und (2|10))_ Lösung: **2**. Typische Fehler: 34 (fkt-xy-vertauscht), −2 (koord-vorzeichen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 2. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 2 | 4 | 6 |
+  |---|---|---|---|---|
+  | **y** | 2 | **4** | **6** | **8** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x in die Gleichung ein. Rechne zuerst mal, dann plus oder minus. *Beispiel:* Für x = −2 rechnest du: y = 3 · (−2) − 2. *Lösungsschritt:* y = 3 · (−2) − 2 = −8
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x − 2. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −2 | −1 | 0 | 1 | 2 |
+  |---|---|---|---|---|---|
+  | **y** | **−8** | −5 | **−2** | **1** | **4** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = −3x + 4. / Berechne den y-Wert für x = 3. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (0|4) und (3|−5))_ Lösung: **−5**. Typische Fehler: 9 (fkt-m-b-vertauscht), 13 (koord-vorzeichen), −9 (sach-falsche-rechnung).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 3. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −3 | **−1** | 0 | 2 | 4 |
+  |---|---|---|---|---|---|
+  | **y** | **0** | 2 | **3** | **5** | 7 |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 2x − 4. / Setze x = 6 ein. / Ergänze die Rechnung. / y = 2 · 6 − 4 = ▢ Lösung: y = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −3x + 2. / Der y-Wert ist 20. / Bestimme den x-Wert dazu. Lösung: **−6**. Typische Fehler: −58 (fkt-xy-vertauscht), 6 (koord-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Fass sind am Anfang 60 Liter Wasser. / Für die Wassermenge y (in Litern) nach x Minuten gilt: y = −6x + 60. / Der Wert ist jetzt 24 l. / Bestimme die Zahl der Minuten. Lösung: **6 min**. Typische Fehler: 24 (sach-frage-verfehlt), −84 (fkt-xy-vertauscht).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x in die Gleichung ein. Rechne zuerst mal, dann plus oder minus. *Lösungsschritt:* y = −1⁄3 · (−6) − 4 = −2
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −1⁄3x − 4. Berechne den y-Wert für x = −6. Lösung: **−2**. Typische Fehler: −6 (koord-vorzeichen), 2 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 1⁄2x + 2. Bestimme den x-Wert, zu dem der y-Wert 0 gehört. Lösung: **−4**. Typische Fehler: 2 (fkt-xy-vertauscht), 4 (koord-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = −1⁄4x − 3. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −8 | −4 | 0 | 4 | 12 |
+  |---|---|---|---|---|---|
+  | **y** | **−1** | **−2** | −3 | **−4** | **−6** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zu x = −2 gehört bei einer Funktion der Wert y = −1. Kreuze die passende Funktionsgleichung an.
+  - ☐ y = 3x + 2
+  - ☐ y = 2x + 4
+  - ☑ y = 2x + 3
+  - ☐ y = −2x + 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = 3⁄2x + 3. Im Heft: Berechne die y-Werte für x = −6, x = 4 und x = 6. Gib den größten der drei y-Werte an. Lösung: **12**. Typische Fehler: −6 (sach-frage-verfehlt), 6 (fkt-xy-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kerze ist am Anfang 18 cm hoch. Für ihre Höhe y (in cm) nach x Stunden gilt: y = −x + 18. Bestimme, nach wie vielen Stunden die Höhe der Kerze 14 cm beträgt. Lösung: **4 h**. Typische Fehler: 14 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Koordinaten von P für x und y ein. Löse dann die Gleichung nach m auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Punkt P(−2|−5) liegt auf dem Schaubild der Funktion y = mx − 1. Bestimme die Steigung m. Lösung: **2**. Typische Fehler: −2 (vorzeichen-vergessen), −4 (sach-falsche-rechnung).
+- `02` AFB II · _Argumentieren_ · Noah rechnet für die Funktion y = −4x + 2 an der Stelle x = −2: y = −4 · (−2) + 2 = −6. Beurteile die Rechnung.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist y = −10.
+  - ☑ Das stimmt nicht. Richtig ist y = 10.
+  - ☐ Das stimmt nicht. Richtig ist y = −4.
+  - ☐ Das stimmt nicht. Richtig ist y = 0.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 1⁄4x − 4. Bestimme den x-Wert, für den y = 0 ist. Lösung: **16**. Typische Fehler: −4 (fkt-b-x-achse), −16 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kerze ist am Anfang 30 cm hoch. Für ihre Höhe y (in cm) nach x Stunden gilt: y = −3x + 30. Bestimme, nach wie vielen Stunden nur noch die Hälfte vom Anfangswert da ist. Lösung: **5 h**. Typische Fehler: 15 (sach-frage-verfehlt), 10 (sach-falsche-rechnung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = 5⁄2x + 4. Im Heft: Bestimme die x-Werte, zu denen y = 19 und y = −11 gehören. Gib den größeren der beiden x-Werte an. Lösung: **6**. Typische Fehler: −6 (sach-frage-verfehlt), 19 (fkt-xy-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −2x + 5. Kreuze alle richtigen Aussagen an.
+  - ☐ Zu x = 2 gehört der Wert y = −4.
+  - ☐ Zu x = 1 gehört der Wert y = −2.
+  - ☑ Wird x um 1 größer, dann ändert sich y um −2.
+  - ☑ Zu x = 2 gehört der Wert y = 1.
+  - ☑ Zu x = 0 gehört der Wert y = 5.
+
+## 8.3.2-Q2: Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und das Schaubild zu einer Funktionsgleichung zeichnen.
+
+Grundlage, die F übt: Die Wertepaare einer ausgefüllten Wertetabelle als Punkte eintragen und am Bild prüfen, ob ein Punkt auf der Geraden liegt
+
+Baut auf: 8.3.2-Q1 (Ich kann mit einer Funktionsgleichung Werte berechnen.), 7.1.X1-K1 (Ich kann Punkte im Koordinatensystem mit vier Quadranten ablesen und eintragen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert vom Punkt in die Gleichung ein. Vergleiche das Ergebnis mit dem y-Wert vom Punkt. *Beispiel:* Für x = 1 rechnest du: 3 · 1 + 3. *Lösungsschritt:* 3 · 1 + 3 = 6
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x + 3. / Prüfe den Punkt P(1|6). / Kreuze an: Der Punkt liegt auf dem Schaubild oder nicht. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|3) und (2|9))_
+  - ☑ Ja. / Der Punkt liegt auf dem Schaubild.
+  - ☐ Nein. / Der Punkt liegt nicht auf dem Schaubild.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x. / Trage die Punkte für x = 0, x = 1 und x = 2 ein. _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 8 × 10)_ Lösung: **(0|0) (1|3) (2|6)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 5. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|5) und (2|9)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 2. / Nur ein Punkt liegt auf dem Schaubild. / Kreuze diesen Punkt an. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (4|10))_
+  - ☐ (4|11)
+  - ☑ (4|10)
+  - ☐ (4|8)
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 1. / Trage die Punkte für x = 1, x = 2 und x = 3 ein. _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 8 × 10)_ Lösung: **(1|2) (2|3) (3|4)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 2. / Prüfe den Punkt P(1|5). / Kreuze an: Der Punkt liegt auf dem Schaubild oder nicht. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (4|10))_
+  - ☑ Nein. / Der Punkt liegt nicht auf dem Schaubild.
+  - ☐ Ja. / Der Punkt liegt auf dem Schaubild.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert vom Punkt in die Gleichung ein. Vergleiche das Ergebnis mit dem y-Wert vom Punkt. *Beispiel:* Für x = 4 rechnest du: 1 · 4 − 2. *Lösungsschritt:* 1 · 4 − 2 = 2
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = x − 2. / Prüfe den Punkt P(4|2). / Kreuze an: Der Punkt liegt auf dem Schaubild oder nicht.
+  - ☐ Nein. / Der Punkt liegt nicht auf dem Schaubild.
+  - ☑ Ja. / Der Punkt liegt auf dem Schaubild.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = −2x − 1. / Trage die Punkte für x = −2, x = 0 und x = 2 ein. _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **(−2|3) (0|−1) (2|−5)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 4. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (−4|−4) und (0|4)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −x − 3. / Nur ein Punkt liegt auf dem Schaubild. / Kreuze diesen Punkt an.
+  - ☐ (−3|1)
+  - ☐ (−4|4)
+  - ☑ (−4|1)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = x + 1. / Der Punkt P(−5|▢) liegt auf dem Schaubild. / Bestimme die fehlende Koordinate. Lösung: **−4**. Typische Fehler: −5 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (−5|−5) und (5|5)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zwei Punkte. Nimm zum Beispiel x = 0 und einen zweiten x-Wert. *Lösungsschritt:* Ein zweiter Punkt ist (−5|−1).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2⁄5x + 1. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−5|−1) und (5|3)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 3⁄5x − 1. Prüfe mit einer Rechnung, ob der Punkt P(−5|−2) auf dem Schaubild liegt.
+  - ☐ Nein, denn 3⁄5 · (−2) − 1 = −11⁄5.
+  - ☐ Ja, denn 3⁄5 · (−5) − 1 = −2.
+  - ☑ Nein, denn 3⁄5 · (−5) − 1 = −4.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 3x + 1. Der Punkt P(▢|16) liegt auf dem Schaubild. Bestimme die fehlende Koordinate. Lösung: **5**. Typische Fehler: 49 (fkt-xy-vertauscht), −5 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 1⁄2x + 4. Trage die Punkte für x = −2, x = 0, x = 2 und x = 4 ein. _(Gitterzeichnen, 4 Punkte antippen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **(−2|3) (0|4) (2|5) (4|6)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = −1⁄2x + 2. Im Heft: Zeichne das Schaubild in ein Koordinatensystem. Gib an, bei welchem x-Wert die Gerade die x-Achse schneidet. Lösung: **4**. Typische Fehler: 2 (fkt-b-x-achse), −4 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Punkt P(3|−3) liegt auf dem Schaubild einer Funktion. Kreuze die passende Gleichung an.
+  - ☐ y = x − 4
+  - ☐ y = −3x + 7
+  - ☑ y = x − 6
+  - ☐ y = −x − 2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mache für jeden Punkt die Punktprobe: x einsetzen und mit y vergleichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −5⁄2x − 1. Kreuze alle Punkte an, die auf dem Schaubild liegen.
+  - ☑ (2|−6)
+  - ☐ (−2|2)
+  - ☐ (−4|11)
+  - ☐ (4|−12)
+  - ☑ (6|−16)
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Paul soll das Schaubild von y = x + 4 zeichnen. Das Bild zeigt die Zeichnung. Beurteile die Zeichnung. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−1|−3) und (1|5))_
+  - ☐ Die Zeichnung ist falsch. Die Gerade müsste fallen.
+  - ☑ Die Zeichnung ist falsch. Steigung und y-Achsenabschnitt sind vertauscht.
+  - ☐ Die Zeichnung ist falsch. Die Gerade müsste durch den Nullpunkt gehen.
+  - ☐ Die Zeichnung ist falsch. Nur der y-Achsenabschnitt stimmt nicht.
+  - ☐ Die Zeichnung ist richtig.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = −1⁄2x − 1. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−6|2) und (6|−4)**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 3⁄4x + 2. Der Punkt P(▢|17) liegt auf dem Schaubild. Bestimme die fehlende Koordinate. Lösung: **20**. Typische Fehler: −20 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Schaubilder von y = −1⁄2x + 2 und y = 1⁄2x in ein Koordinatensystem. Gib den x-Wert vom Schnittpunkt der beiden Geraden an. Lösung: **2**. Typische Fehler: 1 (fkt-xy-vertauscht), −2 (koord-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen an, auf deren Schaubild der Punkt P(−3|6) liegt.
+  - ☑ y = x + 9
+  - ☐ y = −2x − 2
+  - ☐ y = −x + 5
+  - ☐ y = −3x − 5
+  - ☑ y = −2x
+
+## 8.3.3-P1: Ich kann die Steigung einer Geraden am Steigungsdreieck bestimmen.
+
+Grundlage, die F übt: Am beschrifteten Steigungsdreieck „1 nach rechts“ die Steigung ablesen
+
+Baut auf: 8.3.2-Q2 (Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und das Schaubild zu einer Funktionsgleichung zeichnen.), 7.6.1-P1 (Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe am Steigungsdreieck erst nach rechts und dann nach oben oder unten. *Beispiel:* 1 nach rechts und 3 nach oben heißt: Die Steigung ist 3. *Lösungsschritt:* Hier geht es 1 nach rechts und 1 nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Bestimme die Steigung m. _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (6|6))_ Lösung: **1**. Typische Fehler: −1 (fkt-steigung-vorzeichen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Bestimme die Steigung m. _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (2|6))_ Lösung: **3**. Typische Fehler: −3 (fkt-steigung-vorzeichen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Ergänze die Sätze. / Das Dreieck geht 1 nach rechts und ▢ nach oben. / Die Steigung ist m = ▢. _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (2|6))_ Lösung: h = **3**, m = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Kreuze die Gerade mit der größten Steigung an. _(Bild: Koordinatensystem 6 × 8; Gerade g durch (0|0) und (6|6), Gerade h durch (0|0) und (2|6), Gerade k durch (0|0) und (2|8))_
+  - ☑ k
+  - ☐ g
+  - ☐ h
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade durch den Nullpunkt. / Bestimme die Steigung m. _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (4|8))_ Lösung: **2**. Typische Fehler: −2 (fkt-steigung-vorzeichen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung 4. / Kreuze das passende Bild an.
+  - ☐ A _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (4|8))_
+  - ☐ B _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (2|6))_
+  - ☑ C _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (2|8))_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe am Steigungsdreieck erst nach rechts und dann nach oben oder unten. *Beispiel:* 1 nach rechts und 3 nach oben heißt: Die Steigung ist 3. *Lösungsschritt:* Hier geht es 1 nach rechts und 2 nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Bestimme die Steigung m. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|−4) und (2|4))_ Lösung: **2**. Typische Fehler: −2 (fkt-steigung-vorzeichen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade. / Kreuze die richtige Aussage an. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|4) und (2|−4))_
+  - ☐ Die Gerade fällt. / Die Steigung ist positiv.
+  - ☑ Die Gerade fällt. / Die Steigung ist negativ.
+  - ☐ Die Gerade steigt. / Die Steigung ist positiv.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade durch den Nullpunkt. / Bestimme die Steigung m. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−4|−4) und (4|4))_ Lösung: **1**. Typische Fehler: −1 (fkt-steigung-vorzeichen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Ergänze die Sätze. / Das Dreieck geht 1 nach rechts und ▢ nach unten. / Die Steigung ist m = ▢. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−4|4) und (4|−4))_ Lösung: h = **1**, m = **−1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Kreuze die Gerade mit der größten Steigung an. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade g durch (−1|−3) und (1|3), Gerade h durch (−4|−4) und (4|4), Gerade k durch (−2|−4) und (2|4))_
+  - ☐ h
+  - ☑ g
+  - ☐ k
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung 2. / Kreuze das passende Bild an.
+  - ☐ A _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−4|4) und (4|−4))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|4) und (2|−4))_
+  - ☑ C _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|−4) und (2|4))_
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe am Steigungsdreieck erst nach rechts und dann nach oben oder unten. *Lösungsschritt:* Hier geht es 3 nach rechts und 1 nach unten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. Bestimme die Steigung m. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|2) und (6|−2))_ _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄3**. Typische Fehler: −3 (fkt-steigung-kehrwert), 1⁄3 (fkt-steigung-vorzeichen), 3 (fkt-steigung-kehrwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Nullpunkt und durch den Punkt P(−8|−6). Berechne die Steigung m. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **3⁄4**. Typische Fehler: 4⁄3 (fkt-steigung-kehrwert), −3⁄4 (fkt-steigung-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade durch den Nullpunkt. Bestimme die Steigung m. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|3) und (6|−3))_ _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄2**. Typische Fehler: −2 (fkt-steigung-kehrwert), 1⁄2 (fkt-steigung-vorzeichen), 2 (fkt-steigung-kehrwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · An einer Geraden liegt ein Steigungsdreieck. Es geht 2 nach rechts und 3 nach oben. Ein größeres Steigungsdreieck an derselben Geraden geht 6 nach rechts. Berechne, wie weit es nach oben geht. Lösung: **9**. Typische Fehler: 7 (sach-falsche-rechnung), 6 (fkt-steigung-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Gerade durch den Nullpunkt und durch P(6|2). Zeichne ein Steigungsdreieck ein. Gib die Steigung m an. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄3**. Typische Fehler: 3 (fkt-steigung-kehrwert), −1⁄3 (fkt-steigung-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine proportionale Funktion. Bestimme die Steigung der Geraden. Achte auf die Einteilung der Achsen. _(Bild: Schaubild: nach rechts „Zeit in min“ bis 6 (ein Kästchen = 1), nach oben „Wasser in l“ bis 30 (ein Kästchen = 5); Gerade durch den Nullpunkt von (0|0) bis (5|25))_ Lösung: **5**. Typische Fehler: 1 (fkt-steigung-kaestchen), 25 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Steigung ist der Weg nach oben geteilt durch den Weg nach rechts.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Noah liest am Steigungsdreieck ab: m = 3⁄2. Beurteile das Ergebnis. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|−4) und (6|4))_
+  - ☐ Das stimmt nicht. Richtig ist m = −3⁄2.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist m = −2⁄3.
+  - ☐ Das stimmt nicht. Richtig ist m = 2.
+  - ☑ Das stimmt nicht. Richtig ist m = 2⁄3.
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt eine proportionale Funktion. Bestimme die Steigung der Geraden. Achte auf die Einteilung der Achsen. _(Bild: Schaubild: nach rechts „Zeit in s“ bis 35 (ein Kästchen = 5), nach oben „Strecke in m“ bis 200 (ein Kästchen = 50); Gerade durch den Nullpunkt von (0|0) bis (30|150))_ Lösung: **5**. Typische Fehler: 150 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Nullpunkt und durch den Punkt P(−12|−3). Berechne die Steigung m. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄4**. Typische Fehler: 4 (fkt-steigung-kehrwert), −1⁄4 (fkt-steigung-vorzeichen).
+- `04` AFB III · _Argumentieren_ · Ali zeichnet an eine Gerade zwei Steigungsdreiecke. Das erste geht 4 nach rechts und 6 nach oben, das zweite 8 nach rechts und 12 nach oben. Begründe, warum beide Dreiecke dieselbe Steigung liefern.
+  - ☐ Die Dreiecke liefern verschiedene Steigungen, das größere die größere.
+  - ☐ Beide Dreiecke sind gleich hoch.
+  - ☑ Das Verhältnis von Höhe zu Breite ist in beiden Dreiecken gleich.
+  - ☐ Beide Dreiecke haben denselben Flächeninhalt.
+  - ☐ Die Steigung hängt nur von der Breite des Dreiecks ab.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Gerade geht durch den Nullpunkt und durch P(6|2). Berechne zuerst die Steigung und dann den y-Wert für x = 15. Gib diesen y-Wert an. Lösung: **5**. Typische Fehler: −5 (fkt-steigung-vorzeichen), 45 (fkt-steigung-kehrwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden durch den Nullpunkt. Ordne jeder Geraden ihre Steigung zu. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−6|6) und (6|−6), Gerade h durch (−6|−3) und (6|3), Gerade k durch (−3|6) und (3|−6))_ Lösung: Gerade g → m = −1, Gerade h → m = 1⁄2, Gerade k → m = −2
+
+## 8.3.3-P2: Ich kann die Funktionsgleichung einer proportionalen Funktion bestimmen und ihr Schaubild zeichnen.
+
+Grundlage, die F übt: Zu einer Geraden durch den Nullpunkt mit Steigungsdreieck die Zahl m in y = mx ergänzen
+
+Baut auf: 8.3.3-P1 (Ich kann die Steigung einer Geraden am Steigungsdreieck bestimmen.), 7.6.1-P2 (Ich kann Tabellen zu proportionalen Zuordnungen ergänzen und die Zuordnung im Schaubild darstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gerade durch den Nullpunkt hat die Gleichung y = mx. Du brauchst nur die Steigung m. *Beispiel:* Zur Steigung 3 gehört die Gleichung y = 3x. *Lösungsschritt:* Die Steigung ist 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (6|6))_ Lösung: m = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 4x. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 3 | 5 | 10 |
+  |---|---|---|---|---|
+  | **y** | 4 | **12** | **20** | **40** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 6 × 8)_ Lösung: **zum Beispiel durch (0|0) und (4|8)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer Geraden durch den Nullpunkt. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Wertetabelle: x: 1 | 2 | 3 | 5 / y: 3 | 6 | 9 | 15)_ Lösung: m = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Koordinatensystem 6 × 8; Gerade durch (0|0) und (6|6))_ Lösung: m = **1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 6 × 8)_ Lösung: **zum Beispiel durch (0|0) und (6|6)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gerade durch den Nullpunkt hat die Gleichung y = mx. Du brauchst nur die Steigung m. *Beispiel:* Zur Steigung 3 gehört die Gleichung y = 3x. *Lösungsschritt:* Die Steigung ist 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer proportionalen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Gerade durch (−2|−4) und (2|4))_ Lösung: m = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = −3x. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | −3 | −1 | 0 | 2 | 5 |
+  |---|---|---|---|---|---|
+  | **y** | **9** | **3** | **0** | −6 | **−15** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nur eine Gleichung gehört zu einer proportionalen Funktion. / Kreuze diese Gleichung an.
+  - ☐ y = 5x + 3
+  - ☐ y = x + 5
+  - ☑ y = 5x
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_ Lösung: **zum Beispiel durch (−2|−4) und (2|4)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer Geraden durch den Nullpunkt. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Wertetabelle: x: −2 | −1 | 1 | 3 / y: 6 | 3 | −3 | −9)_ Lösung: m = **−3**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Heft kostet 2 €. / x Hefte kosten y €. / Ergänze die Funktionsgleichung. / y = ▢x Lösung: m = **2**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gerade durch den Nullpunkt hat die Gleichung y = mx. Du brauchst nur die Steigung m. *Lösungsschritt:* Die Steigung ist 5⁄2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer proportionalen Funktion. Gib die Funktionsgleichung an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−2|−5) und (2|5))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **5⁄2x**. Typische Fehler: 2⁄5x (fkt-steigung-kehrwert), −5⁄2x (fkt-steigung-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Schaubild einer proportionalen Funktion geht durch den Punkt P(−15|9). Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄5x**. Typische Fehler: −5⁄3x (fkt-steigung-kehrwert), 3⁄5x (fkt-steigung-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 1⁄2x. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−6|−3) und (6|3)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Nur eine Gleichung gehört zu einer proportionalen Funktion. Kreuze diese Gleichung an.
+  - ☑ y = 3x
+  - ☐ y = x + 3
+  - ☐ y = 3x + 4
+  - ☐ y = 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = 2⁄3x. Im Heft: Zeichne das Schaubild mit dem Nullpunkt und einem Steigungsdreieck. Lies den y-Wert für x = −9 ab und prüfe ihn mit einer Rechnung. Gib den y-Wert an. Lösung: **−6**. Typische Fehler: 6 (fkt-steigung-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Für 8 Meter Stoff zahlt man 32 €. Die Zuordnung ist proportional: x Meter kosten y €. Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x**. Typische Fehler: 1⁄4x (fkt-steigung-kehrwert), 32x (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche einen Gitterpunkt auf der Geraden. Teile seinen y-Wert durch seinen x-Wert.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Elif gibt für das Schaubild die Gleichung y = 3⁄2x an. Beurteile das Ergebnis. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|−4) und (6|4))_
+  - ☐ Das stimmt nicht. Richtig ist y = x + 2⁄3.
+  - ☐ Das stimmt nicht. Richtig ist y = −3⁄2x.
+  - ☐ Das stimmt nicht. Richtig ist y = −2⁄3x.
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Richtig ist y = 2⁄3x.
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Schaubilder von drei proportionalen Funktionen. Ordne jeder Geraden ihre Gleichung zu. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−6|6) und (6|−6), Gerade h durch (−3|−6) und (3|6), Gerade k durch (−6|−3) und (6|3))_ Lösung: Gerade g → y = −x, Gerade h → y = 2x, Gerade k → y = 1⁄2x
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Schaubild einer proportionalen Funktion geht durch den Punkt P(15|−9). Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄5x**. Typische Fehler: −5⁄3x (fkt-steigung-kehrwert), 3⁄5x (fkt-steigung-vorzeichen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 3x. Kreuze alle richtigen Aussagen an.
+  - ☑ Wird x verdoppelt, dann verdoppelt sich auch y.
+  - ☐ Das Schaubild schneidet die y-Achse bei 3.
+  - ☑ Das Schaubild geht durch den Nullpunkt.
+  - ☐ Die Gerade fällt.
+  - ☐ Das Schaubild geht durch den Punkt (6|2).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Das Schaubild einer proportionalen Funktion geht durch P(9|6). Stelle die Funktionsgleichung auf und berechne damit den y-Wert für x = −15. Gib diesen y-Wert an. Lösung: **−10**. Typische Fehler: 10 (fkt-steigung-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In 8 Minuten fließen 28 Liter Wasser in einen Trog. Die Zuordnung ist proportional: in x Minuten fließen y Liter. Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **7⁄2x**. Typische Fehler: 2⁄7x (fkt-steigung-kehrwert), 28x (sach-frage-verfehlt).
+
+## 8.3.4-L1: Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.
+
+Grundlage, die F übt: Den y-Achsenabschnitt einer Geraden auf der y-Achse antippen und m und b an der Gleichung ablesen, mit Bild
+
+Baut auf: 8.3.3-P2 (Ich kann die Funktionsgleichung einer proportionalen Funktion bestimmen und ihr Schaubild zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Steigung m ist die Zahl vor dem x. Der y-Achsenabschnitt b steht ohne x. *Beispiel:* Bei y = 2x + 3 ist m = 2 und b = 3. *Lösungsschritt:* Vor dem x steht keine Zahl. Dann ist m = 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 3. / Ergänze. / Steigung: m = ▢ / y-Achsenabschnitt: b = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|3) und (7|10))_ Lösung: m = **1**, b = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade schneidet die y-Achse in einem Punkt. / Markiere diesen Punkt. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 10; Gerade durch (0|3) und (7|10))_ Lösung: **(0|3)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x + 2. / So zeichnest du die Gerade. / Ergänze. / Starte auf der y-Achse bei ▢. / Gehe dann 1 nach rechts und ▢ nach oben. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (8|10))_ Lösung: b = **2**, h = **1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 4. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|4) und (3|10)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 2x + 2. / Kreuze das passende Schaubild an.
+  - ☑ A _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (4|10))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (8|6))_
+  - ☐ C _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|4) und (3|10))_
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 2x + 1. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|1) und (4|9)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Steigung m ist die Zahl vor dem x. Der y-Achsenabschnitt b steht ohne x. *Beispiel:* Bei y = 2x + 3 ist m = 2 und b = 3. *Lösungsschritt:* Vor dem x steht −2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −2x − 1. / Ergänze. / Steigung: m = ▢ / y-Achsenabschnitt: b = ▢ Lösung: m = **−2**, b = **−1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = x − 1. / Das Schaubild schneidet die y-Achse in einem Punkt. / Markiere diesen Punkt. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **(0|−1)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 4x − 4. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (0|−4) und (2|4)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −4x + 1. / So zeichnest du die Gerade. / Ergänze. / Starte auf der y-Achse bei ▢. / Gehe dann 1 nach rechts und ▢ nach unten. Lösung: b = **1**, h = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −2x − 4. / Kreuze das passende Schaubild an.
+  - ☑ A _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−4|4) und (0|−4))_
+  - ☐ B _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (0|4) und (4|−4))_
+  - ☐ C _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−3|4) und (1|−4))_
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3x − 1. / Zeichne das Schaubild. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (−1|−4) und (2|5)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beginne auf der y-Achse beim y-Achsenabschnitt. Gehe von dort mit dem Steigungsdreieck weiter. *Lösungsschritt:* Gehe von (0|−2) aus 2 nach rechts und 3 nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3⁄2x − 2. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−2|−5) und (4|4)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Gleichung 4y = 12x − 16. Forme die Gleichung nach y um. Ergänze dann: Steigung m = ▢, y-Achsenabschnitt b = ▢. Lösung: m = **3**, b = **−4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 0,25x + 3. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−4|2) und (4|4)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −1 − 4x. / Ergänze. / Steigung: m = ▢ / y-Achsenabschnitt: b = ▢ Lösung: m = **−4**, b = **−1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = 1⁄3x + 1. Im Heft: Zeichne das Schaubild mit dem y-Achsenabschnitt und einem Steigungsdreieck. Lies den y-Wert an der Stelle x = 6 ab und prüfe ihn mit einer Rechnung. Gib den y-Wert an. Lösung: **3**. Typische Fehler: −1 (fkt-steigung-vorzeichen), 2 (fkt-grundgebuehr-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = −2⁄3x − 1. Kreuze das passende Schaubild an.
+  - ☐ A _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−4|5) und (2|−4))_
+  - ☑ B _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|3) und (6|−5))_
+  - ☐ C _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|5) und (6|−3))_
+  - ☐ D _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|−5) und (6|3))_
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe zuerst den Summanden mit x auf die andere Seite. Teile dann durch 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Gleichung 6x + 2y = −8. Forme die Gleichung nach y um. Ergänze dann: Steigung m = ▢, y-Achsenabschnitt b = ▢. Lösung: m = **−3**, b = **−4**
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Mia soll das Schaubild von y = −x − 2 zeichnen. Das Bild zeigt die Zeichnung. Beurteile die Zeichnung. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|4) und (4|−6))_
+  - ☐ Die Zeichnung ist falsch. Steigung und y-Achsenabschnitt sind vertauscht.
+  - ☐ Die Zeichnung ist falsch. Die Steigung hat das falsche Vorzeichen.
+  - ☑ Die Zeichnung ist falsch. Der Wert −2 wurde auf der x-Achse abgetragen statt auf der y-Achse.
+  - ☐ Die Zeichnung ist falsch. Die Gerade müsste durch den Nullpunkt gehen.
+  - ☐ Die Zeichnung ist richtig.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Schaubild der Funktion y = 4x + b geht durch den Punkt P(−3|−8). Bestimme den y-Achsenabschnitt b. Lösung: **4**. Typische Fehler: −8 (sach-frage-verfehlt), −20 (vorzeichen-vergessen), −4 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Funktion hat die Gleichung y = 3x + 5. Kreuze alle richtigen Aussagen über das Schaubild an.
+  - ☑ Die Gerade steigt.
+  - ☑ Die Gerade schneidet die y-Achse im Punkt (0|5).
+  - ☑ Die Gerade geht durch den Punkt (1|8).
+  - ☐ Die Gerade geht durch den Nullpunkt.
+  - ☐ Die Gerade schneidet die y-Achse im Punkt (5|0).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Funktion hat die Gleichung y = −1⁄2x + 4. Im Heft: Zeichne das Schaubild. Die Gerade schließt mit den beiden Achsen ein Dreieck ein. Berechne den Flächeninhalt von diesem Dreieck in Kästchen (1 Kästchen = 1 Einheit). Lösung: **16 Kästchen**. Typische Fehler: 32 (sach-falsche-rechnung), 12 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Funktion hat die Gleichung y = 3⁄5x + 3. Zeichne das Schaubild. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−5|0) und (5|6)**
+
+## 8.3.4-L2: Ich kann die Funktionsgleichung einer linearen Funktion am Schaubild bestimmen.
+
+Grundlage, die F übt: Am Bild mit markiertem y-Achsenabschnitt und Steigungsdreieck die Lücken in y = mx + b ergänzen
+
+Baut auf: 8.3.4-L1 (Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt, an dem die Gerade die y-Achse trifft. *Beispiel:* Die y-Achse ist die Achse nach oben. *Lösungsschritt:* Lies an der y-Achse die Zahl ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade. / Lies den y-Achsenabschnitt b ab. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|3) und (2|9))_ Lösung: **3**.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|5) und (5|10))_ Lösung: m = **1**, b = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Gerade mit Steigungsdreieck. / Bestimme die Steigung m. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|5) und (2|9))_ Lösung: **2**. Typische Fehler: 5 (fkt-m-b-vertauscht), −2 (fkt-steigung-vorzeichen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|5) und (2|9))_ Lösung: m = **2**, b = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Kreuze die passende Funktionsgleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|1) und (4|9))_
+  - ☑ y = 2x + 1
+  - ☐ y = 2x + 2
+  - ☐ y = x + 2
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|4) und (2|10))_ Lösung: m = **3**, b = **4**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst den y-Achsenabschnitt b an der y-Achse ab. Bestimme dann die Steigung m mit einem Steigungsdreieck. *Beispiel:* Die Gerade schneidet die y-Achse bei −4. *Lösungsschritt:* Von (0|−4) aus geht es 1 nach rechts und 2 nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer linearen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (0|−4) und (4|4))_ Lösung: m = **2**, b = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer Funktion. / Kreuze die passende Funktionsgleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−1|4) und (3|−4))_
+  - ☐ y = 2x + 2
+  - ☑ y = −2x + 2
+  - ☐ y = 2x − 2
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer linearen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−4|−4) und (0|4))_ Lösung: m = **2**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer linearen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: x: 0 | 1 | 2 | 3 / y: 4 | 5 | 6 | 7)_ Lösung: m = **1**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer linearen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−5|−3) und (3|5))_ Lösung: m = **1**, b = **2**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Ergänze die Funktionsgleichung von h. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−3|−5) und (5|3), Gerade h durch (−5|2) und (2|−5))_ Lösung: m = **−1**, b = **3**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst den y-Achsenabschnitt b an der y-Achse ab. Bestimme dann die Steigung m mit einem Steigungsdreieck. *Lösungsschritt:* Von (0|3) aus geht es 2 nach rechts und 3 nach unten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer linearen Funktion. Gib die Funktionsgleichung an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−2|6) und (6|−6))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄2x + 3**. Typische Fehler: −2⁄3x + 3 (fkt-steigung-kehrwert), 3⁄2x + 3 (fkt-steigung-vorzeichen), −3⁄2x − 3 (koord-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer linearen Funktion. Gib die Funktionsgleichung an. _(Bild: Wertetabelle: x: −3 | −2 | −1 | 4 / y: 11 | 8 | 5 | −10)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3x + 2**. Typische Fehler: 2x − 3 (fkt-m-b-vertauscht), −1⁄3x + 2 (fkt-steigung-kehrwert), 3x + 2 (fkt-steigung-vorzeichen), −3x − 2 (koord-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Schaubilder von drei linearen Funktionen. Ordne jeder Geraden ihre Gleichung zu. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−4|−6) und (6|4), Gerade h durch (−4|6) und (6|−4), Gerade k durch (−1|−6) und (3|6))_ Lösung: Gerade g → y = x − 2, Gerade h → y = −x + 2, Gerade k → y = 3x − 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Schaubild einer linearen Funktion. Gib die Funktionsgleichung an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−4|2) und (4|−4))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄4x − 1**. Typische Fehler: −4⁄3x − 1 (fkt-steigung-kehrwert), 3⁄4x − 1 (fkt-steigung-vorzeichen), −3⁄4x + 1 (koord-vorzeichen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · **[Heftaufgabe]** Das Bild zeigt das Schaubild einer linearen Funktion. Im Heft: Stelle die Funktionsgleichung auf. Berechne damit den y-Wert für x = 30. Gib diesen y-Wert an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−6|1) und (3|−5))_ Lösung: **−23**. Typische Fehler: 17 (fkt-steigung-vorzeichen), −20 (fkt-grundgebuehr-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Kosten für eine Fahrt mit dem Taxi. Gib die Funktionsgleichung an (x in km, y in €). Achte auf die Einteilung der Achsen. _(Bild: Schaubild: nach rechts „Strecke in km“ bis 8 (ein Kästchen = 1), nach oben „Preis in €“ bis 22 (ein Kästchen = 2); Gerade von (0|6) bis (7|20))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2x + 6**. Typische Fehler: x + 6 (fkt-steigung-kaestchen), −2x + 6 (fkt-steigung-vorzeichen), 2x (fkt-grundgebuehr-vergessen), 6x + 2 (fkt-m-b-vertauscht).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der y-Achsenabschnitt steht in der Gleichung ohne x. Die Steigung steht vor dem x.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Ben gibt für das Schaubild die Gleichung y = −x − 2 an. Beurteile das Ergebnis. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade durch (−3|5) und (2|−5))_
+  - ☐ Das stimmt nicht. Richtig ist y = −1⁄2x − 1.
+  - ☐ Das stimmt nicht. Richtig ist y = −2x + 1.
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Richtig ist y = −2x − 1.
+  - ☐ Das stimmt nicht. Richtig ist y = 2x − 1.
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt die Höhe einer Kerze, die abbrennt. Gib die Funktionsgleichung an (x in Stunden, y in cm). Achte auf die Einteilung der Achsen. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Höhe in cm“ bis 18 (ein Kästchen = 2); Gerade von (0|16) bis (5|6))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−2x + 16**. Typische Fehler: −x + 16 (fkt-steigung-kaestchen), 2x + 16 (fkt-steigung-vorzeichen), −2x (fkt-grundgebuehr-vergessen), 16x − 2 (fkt-m-b-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. Gib die Funktionsgleichung von h an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−2|−6) und (4|6), Gerade h durch (−6|−1) und (6|5))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄2x + 2**. Typische Fehler: 2x + 2 (fkt-steigung-kehrwert), −1⁄2x + 2 (fkt-steigung-vorzeichen), 1⁄2x − 2 (koord-vorzeichen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Schaubilder von drei linearen Funktionen. Ordne jeder Geraden ihre Gleichung zu. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−6|2) und (6|−4), Gerade h durch (0|5) und (5|−5), Gerade k durch (−6|−5) und (6|1))_ Lösung: Gerade g → y = −1⁄2x − 1, Gerade h → y = −2x + 5, Gerade k → y = 1⁄2x − 2
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · **[Heftaufgabe]** Das Bild zeigt die Geraden g und h. Im Heft: Stelle beide Funktionsgleichungen auf. Berechne für x = 20 die beiden y-Werte. Gib an, um wie viel sich die beiden y-Werte unterscheiden. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−1|−6) und (5|6), Gerade h durch (−4|6) und (6|1))_ Lösung: **42**. Typische Fehler: 30 (sach-falsche-rechnung), 36 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer linearen Funktion. Gib die Funktionsgleichung an. _(Bild: Wertetabelle: x: −4 | −2 | 4 | 6 / y: −5 | −2 | 7 | 10)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3⁄2x + 1**. Typische Fehler: 2⁄3x + 1 (fkt-steigung-kehrwert), −3⁄2x + 1 (fkt-steigung-vorzeichen), 3⁄2x − 1 (koord-vorzeichen).
+
+## 8.3.5-S1: Ich kann zueinander parallele Geraden erkennen und bestimmen.
+
+Grundlage, die F übt: Im Bild eine Gerade zeichnen, die parallel zu einer gegebenen Geraden durch einen Punkt geht
+
+Baut auf: 8.3.4-L2 (Ich kann die Funktionsgleichung einer linearen Funktion am Schaubild bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Parallele Geraden haben überall den gleichen Abstand. Sie sind gleich steil. *Beispiel:* Vergleiche die Steigungsdreiecke: Sie müssen gleich aussehen. *Lösungsschritt:* Zwei der Geraden schneiden sich nie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Kreuze die zwei parallelen Geraden an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|6) und (2|10), Gerade h durch (0|1) und (4|9), Gerade k durch (0|4) und (4|0))_
+  - ☑ g und h
+  - ☐ h und k
+  - ☐ g und k
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g hat die Gleichung y = x + 2. / Die Gerade h ist parallel zu g. / Sie schneidet die y-Achse bei 6. / Ergänze die Gleichung von h. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|6) und (4|10))_ Lösung: m = **1**, b = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt P. / Zeichne eine parallele Gerade durch P. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte P(2|6); Gerade g durch (0|6) und (2|10))_ Lösung: **zum Beispiel durch (2|6) und (3|8)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Kreuze die zwei parallelen Geraden an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|6) und (4|10), Gerade h durch (0|0) und (8|8), Gerade k durch (0|1) und (4|9))_
+  - ☐ g und k
+  - ☑ g und h
+  - ☐ h und k
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt A. / Zeichne eine parallele Gerade durch A. / Tippe dazu A und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte A(2|7); Gerade g durch (0|1) und (4|9))_ Lösung: **zum Beispiel durch (2|7) und (3|9)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g hat die Gleichung y = 2x + 4. / Die Gerade h ist parallel zu g. / Sie schneidet die y-Achse bei 3. / Ergänze die Gleichung von h. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (3|10), Gerade h durch (0|3) und (3|9))_ Lösung: m = **2**, b = **3**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Parallele Geraden haben überall den gleichen Abstand. Sie sind gleich steil. *Beispiel:* Vergleiche die Steigungsdreiecke: Sie müssen gleich aussehen. *Lösungsschritt:* Zwei der Geraden schneiden sich nie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Kreuze die zwei parallelen Geraden an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|−3) und (0|3), Gerade h durch (0|4) und (4|−4), Gerade k durch (−2|5) und (3|−5))_
+  - ☐ g und h
+  - ☐ g und k
+  - ☑ h und k
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = −x − 3. / Eine Gerade ist parallel zu g. / Kreuze ihre Gleichung an.
+  - ☐ y = x + 5
+  - ☑ y = −x + 5
+  - ☐ y = −3x − 1
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt P. / Zeichne die Parallele zu g durch P. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte P(0|2); Gerade g durch (−2|−5) und (3|5))_ Lösung: **zum Beispiel durch (0|2) und (1|4)**
+- `04` AFB I · _Argumentieren_ · g: y = 4x + 3 / h: y = 4x − 4 / Kreuze an: parallel oder nicht parallel.
+  - ☑ Ja. / Beide Geraden haben die Steigung 4.
+  - ☐ Nein. / Die Geraden haben verschiedene y-Achsenabschnitte.
+  - ☐ Nein. / Die Geraden haben verschiedene Steigungen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt A. / Zeichne die Parallele zu g durch A. / Tippe dazu A und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte A(1|0); Gerade g durch (−5|2) und (2|−5))_ Lösung: **zum Beispiel durch (1|0) und (2|−1)**
+- `06` AFB III · _Argumentieren_ · g: y = 4x − 3 / h: y = 5x + 3 / Kreuze an: parallel oder nicht parallel.
+  - ☐ Ja. / Beide Geraden haben die Steigung 4.
+  - ☐ Nein. / Die Geraden haben verschiedene y-Achsenabschnitte.
+  - ☑ Nein. / Die Geraden haben verschiedene Steigungen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Steigung von h ist dieselbe wie bei g. Setze dann P in y = mx + b ein und berechne b. *Lösungsschritt:* Setze ein: y = 11, m = 3 und x = 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = 3x + 2. Die Gerade h ist parallel zu g und geht durch den Punkt P(2|11). Gib die Funktionsgleichung von h an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3x + 5**. Typische Fehler: 3x + 2 (sach-frage-verfehlt), 3x + 11 (fkt-b-x-achse), −1⁄3x + 5 (senkrecht-parallel-verwechselt), 3x + 17 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = −2⁄5x + 3. Kreuze die Gleichung der Geraden an, die parallel zu g ist.
+  - ☐ y = −5⁄2x − 1
+  - ☑ y = −2⁄5x − 1
+  - ☐ y = 5⁄2x + 3
+  - ☐ y = 2⁄5x − 1
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = 3x + 1. Kreuze alle Geraden an, die parallel zu g sind.
+  - ☑ y = 3x − 4
+  - ☑ y = 5 + 3x
+  - ☐ y = 1⁄3x − 1
+  - ☑ y = 3x + 2
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt P. Zeichne die Parallele zu g durch P. Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Punkte P(4|2); Gerade g durch (−2|−6) und (6|−2))_ Lösung: **zum Beispiel durch (4|2) und (6|3)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Gerade g hat die Gleichung y = 1⁄2x + 1. Die Gerade h ist parallel zu g und geht durch P(6|2). Im Heft: Zeichne beide Geraden und stelle die Gleichung von h auf. Gib den y-Achsenabschnitt von h an. Lösung: **−1**. Typische Fehler: 1 (sach-frage-verfehlt), 2 (fkt-b-x-achse).
+- `06` AFB III · _Argumentieren_ · Die Gerade g geht durch A(0|0) und B(2|3). Die Gerade h geht durch C(0|−2) und D(6|7). Prüfe mit einer Rechnung, ob g und h parallel sind.
+  - ☑ Ja, beide Geraden haben die Steigung 3⁄2.
+  - ☐ Nein, die Steigungen sind 3⁄2 und −3⁄2.
+  - ☐ Nein, die Steigungen sind 2⁄3 und 2⁄3.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe jede Gleichung in die Form y = mx + b. Parallel sind die Geraden mit derselben Steigung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = −3x + 4. Kreuze alle Geraden an, die parallel zu g sind.
+  - ☑ 2y = −6x − 8
+  - ☐ 2y = −3x − 2
+  - ☑ y = 5 − 3x
+  - ☐ y = 3x + 4
+  - ☑ y = −3x + 2
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = 4⁄3x + 3. Die Gerade h ist parallel zu g und geht durch den Punkt P(−6|−9). Gib die Funktionsgleichung von h an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4⁄3x − 1**. Typische Fehler: 4⁄3x + 3 (sach-frage-verfehlt), 4⁄3x − 9 (fkt-b-x-achse), −3⁄4x − 1 (senkrecht-parallel-verwechselt), 4⁄3x − 17 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Geraden mit den Gleichungen y = −4x + 1 und 2y = ax − 6 sind parallel. Bestimme a. Lösung: **−8**. Typische Fehler: −4 (sach-falsche-rechnung), 8 (vorzeichen-vergessen).
+- `04` AFB III · _Argumentieren_ · Die Gerade g geht durch A(−5|−4) und B(0|−6). Die Gerade h geht durch C(2|2) und D(7|1). Prüfe mit einer Rechnung, ob g und h parallel sind.
+  - ☐ Nein, die Steigungen sind −5⁄2 und 5.
+  - ☑ Nein, die Steigungen sind −2⁄5 und −1⁄5.
+  - ☐ Ja, denn beide Geraden steigen oder beide fallen.
+  - ☐ Ja, beide Geraden haben die Steigung −2⁄5.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Gerade g hat die Gleichung y = −3⁄2x + 4. Die Gerade h ist parallel zu g und geht durch P(−2|−3). Im Heft: Stelle die Gleichung von h auf. Berechne, bei welchem x-Wert h die x-Achse schneidet. Gib diesen x-Wert an. Lösung: **−4**. Typische Fehler: −6 (fkt-b-x-achse), 4 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Begründe, warum sich die Geraden y = −3x − 4 und y = −3x + 5 nie schneiden.
+  - ☑ Für jeden x-Wert unterscheiden sich die y-Werte um genau 9.
+  - ☐ Beide Geraden gehen durch den Nullpunkt.
+  - ☐ Die Geraden schneiden sich erst bei x = 9.
+  - ☐ Geraden mit verschiedenen y-Achsenabschnitten schneiden sich nie.
+  - ☐ Die Geraden haben verschiedene Steigungen.
+
+## 8.3.5-S2: Ich kann zueinander senkrechte Geraden erkennen und bestimmen.
+
+Grundlage, die F übt: Im Bild eine Gerade zeichnen, die senkrecht zu einer gegebenen Geraden durch einen Punkt geht
+
+Baut auf: 8.3.5-S1 (Ich kann zueinander parallele Geraden erkennen und bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Senkrechte Geraden bilden einen rechten Winkel. *Beispiel:* Lege in Gedanken die Ecke von einem Blatt Papier an die Kreuzung der Geraden. *Lösungsschritt:* Prüfe die Kästchen: Aus „1 nach rechts, 2 nach oben“ wird „2 nach rechts, 1 nach unten“.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Zwei Geraden stehen senkrecht aufeinander. / Kreuze diese zwei Geraden an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (3|10), Gerade h durch (0|0) und (3|9), Gerade k durch (0|9) und (8|5))_
+  - ☐ g und h
+  - ☑ g und k
+  - ☐ h und k
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze an: senkrecht oder nicht senkrecht. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|5) und (5|10), Gerade h durch (0|9) und (8|1))_
+  - ☑ Ja. / Die Geraden stehen senkrecht aufeinander.
+  - ☐ Nein. / Die Geraden stehen nicht senkrecht aufeinander.
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt P. / Zeichne eine senkrechte Gerade durch P. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte P(2|4); Gerade g durch (0|3) und (3|9))_ Lösung: **zum Beispiel durch (2|4) und (4|3)**
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze an: senkrecht oder nicht senkrecht. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (5|10), Gerade h durch (0|9) und (4|1))_
+  - ☐ Ja. / Die Geraden stehen senkrecht aufeinander.
+  - ☑ Nein. / Die Geraden stehen nicht senkrecht aufeinander.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt A. / Zeichne eine senkrechte Gerade durch A. / Tippe dazu A und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte A(2|1); Gerade g durch (0|0) und (5|10))_ Lösung: **zum Beispiel durch (2|1) und (4|0)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Zwei Geraden stehen senkrecht aufeinander. / Kreuze diese zwei Geraden an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (3|10), Gerade h durch (0|9) und (8|1), Gerade k durch (0|7) und (8|3))_
+  - ☐ g und h
+  - ☐ h und k
+  - ☑ g und k
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Senkrechte Geraden bilden einen rechten Winkel. *Beispiel:* Lege in Gedanken die Ecke von einem Blatt Papier an die Kreuzung der Geraden. *Lösungsschritt:* Prüfe die Kästchen: Aus „1 nach rechts, 2 nach oben“ wird „2 nach rechts, 1 nach unten“.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Geraden. / Zwei Geraden stehen senkrecht aufeinander. / Kreuze diese zwei Geraden an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|1) und (4|5), Gerade h durch (−5|−3) und (3|5), Gerade k durch (−5|3) und (3|−5))_
+  - ☑ h und k
+  - ☐ g und k
+  - ☐ g und h
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze an: senkrecht oder nicht senkrecht. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−3|4) und (1|−4), Gerade h durch (−4|−1) und (4|3))_
+  - ☐ Nein. / Die Geraden stehen nicht senkrecht aufeinander.
+  - ☑ Ja. / Die Geraden stehen senkrecht aufeinander.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt P. / Zeichne die Senkrechte zu g durch P. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte P(−2|1); Gerade g durch (−5|−4) und (4|5))_ Lösung: **zum Beispiel durch (−2|1) und (−1|0)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g geht 1 nach rechts und 3 nach unten. / Die Gerade h steht senkrecht auf g. / Ergänze. / Die Gerade h geht ▢ nach rechts und 1 nach oben. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−1|4) und (2|−5), Gerade h durch (−3|3) und (3|5))_ Lösung: r = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g und den Punkt A. / Zeichne die Senkrechte zu g durch A. / Tippe dazu A und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte A(−3|0); Gerade g durch (−4|−5) und (1|5))_ Lösung: **zum Beispiel durch (−3|0) und (−1|−1)**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze an: senkrecht oder nicht senkrecht. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|1) und (1|−5), Gerade h durch (−2|−5) und (3|5))_
+  - ☐ Ja. / Die Geraden stehen senkrecht aufeinander.
+  - ☑ Nein. / Die Geraden stehen nicht senkrecht aufeinander.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für senkrechte Geraden gilt: m₁ · m₂ = −1. Bilde den Kehrwert der Steigung und ändere das Vorzeichen. *Lösungsschritt:* Probe: −2 · 1⁄2 = −1
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Steigung −2. Die Gerade h steht senkrecht auf g. Gib die Steigung von h an. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄2**. Typische Fehler: 2 (fkt-senkrecht-nur-vorzeichen), −1⁄2 (fkt-steigung-kehrwert), −2 (senkrecht-parallel-verwechselt).
+- `02` AFB II · _Argumentieren_ · Prüfe mit einer Rechnung, ob die Geraden y = 2⁄3x − 3 und y = −3⁄2x + 2 senkrecht aufeinander stehen.
+  - ☐ Nein, denn m₁ · m₂ = 1.
+  - ☑ Ja, denn m₁ · m₂ = −1.
+  - ☐ Nein, denn die Steigungen sind verschieden.
+  - ☐ Ja, denn eine Gerade steigt und die andere fällt.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = −2x + 4. Kreuze die Gleichung der Geraden an, die senkrecht auf g steht.
+  - ☑ y = 1⁄2x + 5
+  - ☐ y = −1⁄2x + 5
+  - ☐ y = −2x + 5
+  - ☐ y = 2x + 5
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = 2⁄3x − 1. Die Gerade h steht senkrecht auf g und geht durch den Punkt P(4|−2). Gib die Funktionsgleichung von h an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄2x + 4**. Typische Fehler: −2⁄3x + 2⁄3 (fkt-senkrecht-nur-vorzeichen), 2⁄3x − 14⁄3 (senkrecht-parallel-verwechselt), −3⁄2x − 2 (fkt-b-x-achse), 3⁄2x − 8 (fkt-steigung-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Gerade g hat die Gleichung y = 3x + 2. Die Gerade h steht senkrecht auf g und geht durch P(3|2). Im Heft: Zeichne beide Geraden und stelle die Gleichung von h auf. Gib den y-Achsenabschnitt von h an. Lösung: **3**. Typische Fehler: 2 (sach-frage-verfehlt), 11 (fkt-senkrecht-nur-vorzeichen).
+- `06` AFB III · _Argumentieren_ · Prüfe mit einer Rechnung, ob die Geraden y = 2⁄3x − 4 und y = 3⁄2x + 2 senkrecht aufeinander stehen.
+  - ☑ Nein, denn m₁ · m₂ = 1.
+  - ☐ Ja, denn m₁ · m₂ = −1.
+  - ☐ Nein, denn die Steigungen sind verschieden.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für senkrechte Geraden gilt: m₁ · m₂ = −1. Bilde den Kehrwert der Steigung und ändere das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Steigung 3⁄2. Die Gerade h steht senkrecht auf g. Gib die Steigung von h an. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **−2⁄3**. Typische Fehler: −3⁄2 (fkt-senkrecht-nur-vorzeichen), 2⁄3 (fkt-steigung-kehrwert), 3⁄2 (senkrecht-parallel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g hat die Gleichung y = −3x − 1. Die Gerade h steht senkrecht auf g und geht durch den Punkt P(−3|−6). Gib die Funktionsgleichung von h an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄3x − 5**. Typische Fehler: 3x + 3 (fkt-senkrecht-nur-vorzeichen), −3x − 15 (senkrecht-parallel-verwechselt), 1⁄3x − 6 (fkt-b-x-achse), −1⁄3x − 7 (fkt-steigung-kehrwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade mit der Gleichung y = ax − 3 steht senkrecht auf der Geraden y = −4⁄3x + 4. Bestimme a. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **3⁄4**. Typische Fehler: 4⁄3 (fkt-senkrecht-nur-vorzeichen), −3⁄4 (fkt-steigung-kehrwert), −4⁄3 (senkrecht-parallel-verwechselt).
+- `04` AFB III · _Argumentieren_ · Tom behauptet: „Eine Senkrechte zur Geraden y = 3x + 3 hat die Steigung −3.“ Beurteile die Aussage.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist m = 1⁄3.
+  - ☐ Das stimmt nicht. Richtig ist m = 3.
+  - ☐ Das stimmt nicht. Jede fallende Gerade steht senkrecht auf einer steigenden Geraden.
+  - ☑ Das stimmt nicht. Richtig ist m = −1⁄3.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Gerade g hat die Gleichung y = 3⁄2x − 3. Die Gerade h steht senkrecht auf g und geht durch P(−5|−4). Im Heft: Stelle die Gleichung von h auf und berechne den Schnittpunkt von g und h. Gib den x-Wert vom Schnittpunkt an. Lösung: **−2**. Typische Fehler: −6 (fkt-xy-vertauscht), −5 (sach-frage-verfehlt), 2 (vorzeichen-vergessen).
+- `06` AFB III · _Argumentieren_ · Gegeben ist das Dreieck mit den Ecken A(−2|−1), B(1|1) und C(5|−5). Prüfe mit den Steigungen, ob das Dreieck bei B einen rechten Winkel hat.
+  - ☐ Nein, denn 2⁄3 · 3⁄2 = 1.
+  - ☑ Ja, denn 2⁄3 · (−3⁄2) = −1.
+  - ☐ Ja, denn eine Seite steigt und die andere fällt.
+  - ☐ Nein, denn die Steigungen 2⁄3 und −3⁄2 sind verschieden.
+
+## 8.3.6-B1: Ich kann eine Geradengleichung aus einem Punkt und der Steigung aufstellen.
+
+Grundlage, die F übt: Zu einem Punkt auf der y-Achse und einem Steigungsdreieck die Lücken in y = mx + b ergänzen
+
+Baut auf: 8.3.4-L1 (Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.), 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Punkt auf der y-Achse gibt dir den y-Achsenabschnitt b. Die Steigung m steht im Text. *Beispiel:* Bei P(0|3) und Steigung 2 heißt die Gleichung y = 2x + 3. *Lösungsschritt:* Der Punkt (0|4) liegt auf der y-Achse. Also ist b = 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|4). / Sie hat die Steigung 1. / Ergänze die Geradengleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Punkte P(0|4))_ Lösung: m = **1**, b = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|1). / Sie hat die Steigung 1. / Zeichne die Gerade. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte P(0|1))_ Lösung: **zum Beispiel durch (0|1) und (8|9)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|1). / Sie hat die Steigung 2. / Kreuze die passende Geradengleichung an. _(Bild: Koordinatensystem 8 × 10; Punkte P(0|1))_
+  - ☐ y = 2x
+  - ☑ y = 2x + 1
+  - ☐ y = x + 2
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|4). / Sie hat die Steigung 3. / Ergänze die Geradengleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Punkte P(0|4))_ Lösung: m = **3**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|5). / Sie hat die Steigung 1. / Zeichne die Gerade. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10; Punkte P(0|5))_ Lösung: **zum Beispiel durch (0|5) und (5|10)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(0|4). / Sie hat die Steigung 2. / Kreuze die passende Geradengleichung an. _(Bild: Koordinatensystem 8 × 10; Punkte P(0|4))_
+  - ☐ y = 4x + 2
+  - ☐ y = 2x
+  - ☑ y = 2x + 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst mal. Ziehe das Ergebnis dann vom y-Wert ab. *Beispiel:* 1 · (−3) = −3 *Lösungsschritt:* −4 − (−3) = −1
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(−3|−4). / Sie hat die Steigung 1. / Ergänze die Rechnung für den y-Achsenabschnitt. / b = −4 − 1 · (−3) = ▢ Lösung: b = **−1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(1|2). / Sie hat die Steigung 1. / Ergänze die Geradengleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte P(1|2))_ Lösung: m = **1**, b = **1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(−1|−3). / Sie hat die Steigung −1. / Zeichne die Gerade. / Tippe dazu P und einen zweiten Punkt an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte P(−1|−3))_ Lösung: **zum Beispiel durch (−5|1) und (1|−5)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(1|3). / Sie hat die Steigung 4. / Berechne den y-Achsenabschnitt b. Lösung: **−1**. Typische Fehler: 3 (fkt-b-x-achse), 7 (vorzeichen-vergessen), 1 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch den Punkt P(−2|1). / Sie hat die Steigung −1. / Ergänze die Geradengleichung. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte P(−2|1))_ Lösung: m = **−1**, b = **1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(1|−2). / Sie hat die Steigung 2. / Kreuze die passende Geradengleichung an.
+  - ☑ y = 2x − 4
+  - ☐ y = 2x
+  - ☐ y = 2x − 2
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Steigung und die Koordinaten vom Punkt in y = mx + b ein. Berechne dann b. *Lösungsschritt:* Rechne: b = 4 − 2⁄5 · 5
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(5|4) und hat die Steigung 2⁄5. Gib die Geradengleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2⁄5x + 2**. Typische Fehler: 2⁄5x + 4 (fkt-b-x-achse), 2⁄5x + 6 (vorzeichen-vergessen), −2⁄5x + 2 (fkt-steigung-vorzeichen), 5⁄2x + 2 (fkt-steigung-kehrwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(−3|3). Sie hat die Steigung 1⁄3. Berechne den y-Achsenabschnitt b. Lösung: **4**. Typische Fehler: 3 (fkt-b-x-achse), 2 (vorzeichen-vergessen), −4 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung 4 und geht durch P(−1|−3). Der Punkt Q(3|▢) liegt auch auf der Geraden. Bestimme die fehlende Koordinate. Lösung: **13**. Typische Fehler: −11 (fkt-steigung-vorzeichen), 9 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch den Punkt P(−2|3) und hat die Steigung −0,5. Gib die Geradengleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄2x + 2**. Typische Fehler: −1⁄2x + 3 (fkt-b-x-achse), −1⁄2x + 4 (vorzeichen-vergessen), 1⁄2x + 2 (fkt-steigung-vorzeichen), −2x + 2 (fkt-steigung-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Gerade hat die Steigung 1⁄2 und geht durch P(2|−2). Im Heft: Stelle die Geradengleichung in drei Zeilen auf. Gib den y-Achsenabschnitt b an. Lösung: **−3**. Typische Fehler: −2 (fkt-b-x-achse), −1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung −3 und geht durch P(1|9). Bestimme den x-Wert, bei dem die Gerade die x-Achse schneidet. Lösung: **4**. Typische Fehler: 12 (fkt-b-x-achse), −4 (vorzeichen-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = mx + b folgt: b = y − m · x. Der Summand m · x wird abgezogen.
+
+- `01` AFB I · _Argumentieren_ · Eine Gerade hat die Steigung 3 und geht durch P(4|10). Ali rechnet: b = 10 + 3 · 4 = 22. Beurteile die Rechnung.
+  - ☐ Das stimmt nicht. Richtig ist b = 2.
+  - ☑ Das stimmt nicht. Richtig ist b = −2.
+  - ☐ Das stimmt nicht. Richtig ist b = 28.
+  - ☐ Das stimmt nicht. Richtig ist b = 10.
+  - ☐ Das stimmt.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Fahrt mit dem Taxi kostet für jeden Kilometer 3 €. Dazu kommt eine Grundgebühr. Für 5 km zahlt man 20 €. Gib die Funktionsgleichung an (x in km, y in €). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3x + 5**. Typische Fehler: 3x + 20 (fkt-b-x-achse), 3x (fkt-grundgebuehr-vergessen), −3x + 5 (fkt-steigung-vorzeichen), 3x + 35 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung 1⁄4 und geht durch P(−8|2). Bestimme den x-Wert, bei dem die Gerade die x-Achse schneidet. Lösung: **−16**. Typische Fehler: 4 (fkt-b-x-achse), 16 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung −1⁄3 und geht durch P(−3|−2). Der Punkt Q(−6|▢) liegt auch auf der Geraden. Bestimme die fehlende Koordinate. Lösung: **−1**. Typische Fehler: −5 (fkt-steigung-vorzeichen), 0 (sach-falsche-rechnung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Kerze wird in jeder Stunde 3 cm kürzer. Nach 6 Stunden ist sie noch 6 cm hoch. Im Heft: Stelle die Funktionsgleichung auf (x in Stunden, y in cm). Gib die Höhe am Anfang an. Lösung: **24 cm**. Typische Fehler: 6 (sach-frage-verfehlt), −12 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade hat die Steigung 3⁄2 und geht durch den Punkt P(4|k). Bestimme k so, dass die Gerade auch durch den Nullpunkt geht. Lösung: **6**. Typische Fehler: −6 (fkt-steigung-vorzeichen).
+
+## 8.3.6-B2: Ich kann eine Geradengleichung aus zwei Punkten aufstellen.
+
+Grundlage, die F übt: Zu zwei Punkten im Bild, einer davon auf der y-Achse, die Steigung am Steigungsdreieck ablesen und die Gleichung ergänzen
+
+Baut auf: 8.3.6-B1 (Ich kann eine Geradengleichung aus einem Punkt und der Steigung aufstellen.), 8.3.3-P1 (Ich kann die Steigung einer Geraden am Steigungsdreieck bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Punkt A auf der y-Achse gibt dir b. Der Weg von A nach B gibt dir die Steigung. *Beispiel:* Von A nach B geht es 1 nach rechts und 2 nach oben. *Lösungsschritt:* Rechne: m = (3 − 1) : (1 − 0)
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|1) und B(1|3). / Ergänze. / Von A nach B geht es 1 nach rechts und ▢ nach oben. / Die Gleichung heißt y = ▢x + ▢. _(Bild: Koordinatensystem 8 × 10; Punkte A(0|1), B(1|3))_ Lösung: h = **2**, m = **2**, b = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|3) und B(1|5). / Zeichne die Gerade. / Tippe dazu die beiden Punkte an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|3) und (3|9)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|1) und B(2|3). / Ergänze die Geradengleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Punkte A(0|1), B(2|3))_ Lösung: m = **1**, b = **1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|4) und B(1|7). / Ergänze. / Von A nach B geht es 1 nach rechts und ▢ nach oben. / Die Gleichung heißt y = ▢x + ▢. _(Bild: Koordinatensystem 8 × 10; Punkte A(0|4), B(1|7))_ Lösung: h = **3**, m = **3**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|5) und B(2|9). / Ergänze die Geradengleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Punkte A(0|5), B(2|9))_ Lösung: m = **2**, b = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(0|3) und B(2|7). / Zeichne die Gerade. / Tippe dazu die beiden Punkte an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|3) und (3|9)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne immer „Wert von B minus Wert von A“. Teile dann den Unterschied der y-Werte durch den Unterschied der x-Werte. *Beispiel:* Eine negative Zahl abziehen heißt: ihren Betrag dazuzählen. *Lösungsschritt:* Die Steigung ist 2 geteilt durch 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(−3|−2) und B(−2|0). / Ergänze die Rechnung für die Steigung. / Unterschied der y-Werte: 0 − (−2) = ▢ / Unterschied der x-Werte: −2 − (−3) = ▢ / Steigung: m = ▢ Lösung: dy = **2**, dx = **1**, m = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(−1|−3) und B(2|0). / Ergänze die Geradengleichung. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte A(−1|−3), B(2|0))_ Lösung: m = **1**, b = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(2|0) und B(4|−4). / Zeichne die Gerade. / Tippe dazu die beiden Punkte an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (0|4) und (4|−4)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zeigt zwei Wertepaare einer linearen Funktion. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: x: −1 | 1 / y: 2 | 4)_ Lösung: m = **1**, b = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(1|0) und B(3|4). / Ergänze die Geradengleichung. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Punkte A(1|0), B(3|4))_ Lösung: m = **2**, b = **2**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(1|−1) und B(3|5). / Der Punkt C(−4|▢) liegt auch auf der Geraden. / Bestimme die fehlende Koordinate. Lösung: **−16**. Typische Fehler: 8 (fkt-steigung-vorzeichen), −12 (fkt-grundgebuehr-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Steigung: Unterschied der y-Werte geteilt durch Unterschied der x-Werte. Berechne dann b mit einem Punkt. *Lösungsschritt:* Rechne: m = (3 − (−5)) : (1 − (−1))
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(−1|−5) und B(1|3). Gib die Geradengleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4x − 1**. Typische Fehler: 1⁄4x − 19⁄4 (fkt-steigung-kehrwert), −4x − 9 (fkt-steigung-vorzeichen), 4x − 5 (fkt-b-x-achse), 4x (fkt-grundgebuehr-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(−4|−6) und B(4|0). Berechne die Steigung m. _(Term eintippen, Tasten ; jeder gleichwertige Term ist richtig)_ Lösung: **3⁄4**. Typische Fehler: 4⁄3 (fkt-steigung-kehrwert), −3⁄4 (fkt-steigung-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gerade geht durch die Punkte A(−4|0) und B(−2|−1). Gib die Geradengleichung an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Punkte A(−4|0), B(−2|−1))_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄2x − 2**. Typische Fehler: −2x − 8 (fkt-steigung-kehrwert), 1⁄2x + 2 (fkt-steigung-vorzeichen), −1⁄2x (fkt-b-x-achse).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(2|−1) und B(4|−6). Der Punkt C(8|▢) liegt auch auf der Geraden. Bestimme die fehlende Koordinate. Lösung: **−16**. Typische Fehler: 24 (fkt-steigung-vorzeichen), −20 (fkt-grundgebuehr-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Gerade geht durch die Punkte A(−6|6) und B(−2|4). Im Heft: Berechne zuerst die Steigung und stelle dann die Geradengleichung auf. Gib den y-Achsenabschnitt b an. Lösung: **3**. Typische Fehler: 6 (fkt-b-x-achse), −6 (fkt-steigung-kehrwert), −3 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(−1|−1) und B(1|3). Prüfe mit einer Rechnung, ob der Punkt C(3|7) auch auf dieser Geraden liegt.
+  - ☑ Ja, denn die Gleichung y = 2x + 1 liefert für x = 3 den Wert 7.
+  - ☐ Ja, denn die Gleichung y = 1⁄2x + 1 liefert für x = 3 den passenden Wert.
+  - ☐ Nein, denn die Gleichung y = 2x + 1 liefert für x = 3 den Wert 8.
+  - ☐ Nein, denn drei Punkte liegen nie auf einer Geraden.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die beiden Angaben sind zwei Punkte der Geraden. Berechne die Steigung und dann b.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kerze brennt gleichmäßig ab. Nach 2 Stunden ist sie 15 cm hoch, nach 6 Stunden noch 9 cm. Gib die Funktionsgleichung an (x in Stunden, y in cm). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3⁄2x + 18**. Typische Fehler: −2⁄3x + 18 (fkt-steigung-kehrwert), 3⁄2x + 18 (fkt-steigung-vorzeichen), −3⁄2x + 15 (fkt-b-x-achse), −3⁄2x (fkt-grundgebuehr-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(−2|1) und B(2|3). Gib die Geradengleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄2x + 2**. Typische Fehler: 2x + 5 (fkt-steigung-kehrwert), −1⁄2x (fkt-steigung-vorzeichen), 1⁄2x + 1 (fkt-b-x-achse), 1⁄2x (fkt-grundgebuehr-vergessen).
+- `03` AFB II · _Argumentieren_ · Eine Gerade geht durch die Punkte A(−3|−4) und B(3|−2). Ole berechnet die Steigung so: Unterschied der x-Werte geteilt durch Unterschied der y-Werte. Ole erhält m = 3. Beurteile das Ergebnis.
+  - ☐ Das stimmt nicht. Richtig ist m = −3.
+  - ☐ Das stimmt nicht. Richtig ist m = −1⁄3.
+  - ☑ Das stimmt nicht. Richtig ist m = 1⁄3.
+  - ☐ Das stimmt nicht. Aus zwei Punkten lässt sich die Steigung nicht berechnen.
+  - ☐ Das stimmt.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte A(2|0) und B(4|−3). Prüfe mit einer Rechnung, ob der Punkt C(6|−5) auch auf dieser Geraden liegt.
+  - ☐ Ja, denn die Gleichung y = −2⁄3x + 3 liefert für x = 6 den passenden Wert.
+  - ☐ Ja, denn die Gleichung y = −3⁄2x + 3 liefert für x = 6 den Wert −5.
+  - ☑ Nein, denn die Gleichung y = −3⁄2x + 3 liefert für x = 6 den Wert −6.
+  - ☐ Nein, denn drei Punkte liegen nie auf einer Geraden.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Kerze brennt gleichmäßig ab. Nach 4 Stunden ist sie 18 cm hoch, nach 8 Stunden noch 6 cm. Im Heft: Stelle die Funktionsgleichung auf (x in Stunden, y in cm). Gib an, nach wie vielen Stunden die Kerze abgebrannt ist. Lösung: **10 h**. Typische Fehler: 30 (sach-frage-verfehlt), 8 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zisterne der Burg wird gleichmäßig leer gepumpt. Nach 4 Minuten sind noch 440 Liter darin, nach 6 Minuten noch 360 Liter. Gib die Funktionsgleichung an (x in Minuten, y in Litern). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−40x + 600**. Typische Fehler: −1⁄40x + 600 (fkt-steigung-kehrwert), 40x + 600 (fkt-steigung-vorzeichen), −40x + 440 (fkt-b-x-achse), −40x (fkt-grundgebuehr-vergessen).
+
+## 8.3.7-K1: Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.
+
+Grundlage, die F übt: Zu einer Situation mit Grundgebühr die passende Gleichung aus drei Gleichungen wählen, mit Wertetabelle
+
+Baut auf: 8.3.4-L1 (Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.), 7.4.4-S2 (Ich kann Sachsituationen mit Gleichungen lösen und die Lösung in einem Antwortsatz deuten.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Wert am Anfang ist b. In jedem Schritt kommt die Steigung m dazu. *Beispiel:* Grundgebühr 5 € und 3 € für jede Stunde: y = 3x + 5. *Lösungsschritt:* Am Anfang sind es 12. In jedem Schritt ändert sich der Wert um 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Spardose sind am Anfang 12 €. / Jede Woche kommen 2 € dazu. / Nach x Wochen sind es y €. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in Wochen: 0 | 1 | 2 | 3 / Betrag in €: 12 | 14 | 16 | 18)_ Lösung: m = **2**, b = **12**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Pflanze ist am Anfang 8 cm hoch. / Sie wächst jede Woche um 2 cm. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in Wochen** | 0 | 1 | 2 | 5 |
+  |---|---|---|---|---|
+  | **Höhe in cm** | **8** | 10 | **12** | **18** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fahrrad zu leihen kostet eine Grundgebühr von 8 €. / Dazu kommen 2 € für jede Stunde. / x Stunden kosten y €. / Kreuze die passende Funktionsgleichung an. _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Preis in €: 8 | 10 | 12 | 14)_
+  - ☑ y = 2x + 8
+  - ☐ y = 2x
+  - ☐ y = 8x + 2
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pflanze ist am Anfang 4 cm hoch. / Sie wächst jede Woche um 3 cm. / Nach x Wochen ist sie y cm hoch. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in Wochen: 0 | 1 | 2 | 3 / Höhe in cm: 4 | 7 | 10 | 13)_ Lösung: m = **3**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In der Zisterne der Burg sind am Anfang 30 Liter Wasser. / Bei Regen kommen jede Stunde 5 Liter dazu. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 0 | 1 | 2 | 5 |
+  |---|---|---|---|---|
+  | **Wasser in l** | **30** | 35 | **40** | **55** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Spardose sind am Anfang 20 €. / Jede Woche kommen 2 € dazu. / Nach x Wochen sind es y €. / Kreuze die passende Funktionsgleichung an. _(Bild: Wertetabelle: Zeit in Wochen: 0 | 1 | 2 | 3 / Betrag in €: 20 | 22 | 24 | 26)_
+  - ☐ y = 20x + 2
+  - ☐ y = 2x
+  - ☑ y = 2x + 20
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Wert am Anfang ist b. In jedem Schritt kommt die Steigung m dazu. *Beispiel:* Grundgebühr 5 € und 3 € für jede Stunde: y = 3x + 5. *Lösungsschritt:* Am Anfang sind es 50. In jedem Schritt ändert sich der Wert um 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In der Zisterne der Burg sind am Anfang 50 Liter Wasser. / Bei Regen kommen jede Stunde 10 Liter dazu. / Nach x Stunden sind es y Liter. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Wasser in l: 50 | 60 | 70 | 80)_ Lösung: m = **10**, b = **50**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für eine Situation gilt die Gleichung y = 2x + 5. / Nach x Wochen ist sie y cm hoch. / Kreuze die Bedeutung der Zahl 5 an.
+  - ☐ das Wachstum in jeder Woche in cm
+  - ☐ die Zahl der Wochen
+  - ☑ die Höhe am Anfang in cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Fass sind am Anfang 80 Liter Wasser. / Jede Minute fließen 2 Liter ab. / Nach x Minuten sind es y Liter. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in min: 0 | 1 | 2 | 3 / Wasser in l: 80 | 78 | 76 | 74)_ Lösung: m = **−2**, b = **80**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Auf einer Karte für die Mensa sind am Anfang 30 €. / Jedes Essen kostet 3 €. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zahl der Essen** | 0 | 1 | 2 | 4 | 6 |
+  |---|---|---|---|---|---|
+  | **Guthaben in €** | **30** | 27 | **24** | **18** | **12** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf einer Karte für die Mensa sind am Anfang 45 €. / Jedes Essen kostet 5 €. / Nach x Essen sind es y €. / Kreuze die passende Funktionsgleichung an. _(Bild: Wertetabelle: Zahl der Essen: 0 | 1 | 2 | 3 / Guthaben in €: 45 | 40 | 35 | 30)_
+  - ☐ y = 45x + 5
+  - ☑ y = −5x + 45
+  - ☐ y = 5x + 45
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kerze ist am Anfang 18 cm hoch. / Sie wird jede Stunde 2 cm kürzer. / Nach x Stunden ist sie y cm hoch. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ Lösung: m = **−2**, b = **18**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Wert am Anfang ist b. Die Änderung in jedem Schritt ist die Steigung m. Wird der Wert kleiner, ist m negativ. *Lösungsschritt:* Am Anfang sind es 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pflanze ist am Anfang 10 cm hoch. Sie wächst jede Woche um 2,5 cm. Gib die Funktionsgleichung an (x in Wochen, y in cm). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **5⁄2x + 10**. Typische Fehler: 10x + 5⁄2 (fkt-m-b-vertauscht), −5⁄2x + 10 (fkt-steigung-vorzeichen), 5⁄2x (fkt-grundgebuehr-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Für eine Situation gilt die Gleichung y = 3x + 8 (x in Stunden, y in €). Kreuze an, was die Zahl 3 in der Situation bedeutet.
+  - ☑ der Preis für jede Stunde in €
+  - ☐ die Grundgebühr in €
+  - ☐ der Wert für x = 3
+  - ☐ die Zahl der Stunden
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer linearen Funktion. Gib die Funktionsgleichung an (x in Stunden, y in Litern). _(Bild: Wertetabelle: Zeit in h: 0 | 2 | 4 | 6 / Wasser in l: 30 | 50 | 70 | 90)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **10x + 30**. Typische Fehler: 20x + 30 (sach-falsche-rechnung), 10x (fkt-grundgebuehr-vergessen), −10x + 30 (fkt-steigung-vorzeichen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Situation die passende Funktionsgleichung zu. Lösung: Ein Fahrrad zu leihen kostet eine Grundgebühr von 5 €. Dazu kommen 3 € für jede Stunde. → y = 3x + 5, Eine Fahrt mit dem Taxi kostet eine Grundgebühr von 3 €. Dazu kommen 5 € für jeden Kilometer. → y = 5x + 3, Auf einer Karte für die Mensa sind am Anfang 25 €. Jedes Essen kostet 3 €. → y = −3x + 25
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Pflanze ist am Anfang 8 cm hoch. Sie wächst jede Woche um 2 cm. Im Heft: Schreibe auf, wofür x und y stehen. Stelle die Funktionsgleichung auf und berechne die Höhe nach 12 Wochen. Gib das Ergebnis an. Lösung: **32 cm**. Typische Fehler: 24 (fkt-grundgebuehr-vergessen), 98 (fkt-m-b-vertauscht), −16 (fkt-steigung-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jede Woche kommen 3 € dazu. Nach 3 Schritten sind 29 € in der Spardose. Der Wert am Anfang ist nicht bekannt. Gib die Funktionsgleichung an (x in Wochen, y in €). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **3x + 20**. Typische Fehler: 3x + 29 (fkt-b-x-achse), 3x (fkt-grundgebuehr-vergessen), 3x + 38 (vorzeichen-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze x = 0 ein. Dann muss der Wert vom Anfang herauskommen.
+
+- `01` AFB I · _Argumentieren_ · Eine Fahrt mit dem Taxi kostet eine Grundgebühr von 4 €. Dazu kommen 2 € für jeden Kilometer. Emre stellt dafür die Gleichung y = 4x + 2 auf. Beurteile die Gleichung.
+  - ☑ Die Gleichung ist falsch. Der Startwert und die Änderung je Schritt sind vertauscht.
+  - ☐ Die Gleichung ist falsch. Der Startwert fehlt.
+  - ☐ Die Gleichung ist falsch. Die Steigung müsste negativ sein.
+  - ☐ Die Gleichung ist richtig.
+  - ☐ Die Gleichung ist falsch. Richtig ist y = 6x.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Druckerei berechnet 50 € für die Vorlage und 8 € für je 10 Plakate. Gib die Funktionsgleichung an (x ist die Zahl der Plakate, y der Preis in €). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **4⁄5x + 50**. Typische Fehler: 8x + 50 (sach-falsche-rechnung), 50x + 4⁄5 (fkt-m-b-vertauscht), 4⁄5x (fkt-grundgebuehr-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jedes Essen kostet 3 €. Nach 6 Schritten sind 22 € auf der Karte. Der Wert am Anfang ist nicht bekannt. Gib die Funktionsgleichung an (x ist die Zahl der Essen, y das Guthaben in €). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−3x + 40**. Typische Fehler: −3x + 22 (fkt-b-x-achse), −3x (fkt-grundgebuehr-vergessen), −3x + 4 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Tarif A: Grundgebühr 6 €, dazu 2 € für jeden Kilometer. Tarif B: Grundgebühr 2 €, dazu 4 € für jeden Kilometer. Stelle beide Gleichungen auf und kreuze alle richtigen Aussagen an.
+  - ☐ Für 4 Kilometer ist Tarif B günstiger.
+  - ☑ Für 4 Kilometer ist Tarif A günstiger.
+  - ☐ Tarif A ist immer günstiger.
+  - ☑ Tarif B hat die kleinere Grundgebühr.
+  - ☑ Für 2 Kilometer kosten beide gleich viel.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Boot zu leihen kostet eine Grundgebühr von 20 € und 10 € für jede Viertelstunde. Im Heft: Stelle die Funktionsgleichung auf (x in Stunden, y in €). Berechne damit den Preis für 3 Stunden. Gib den Preis an. Lösung: **140 €**. Typische Fehler: 50 (sach-falsche-rechnung), 120 (fkt-grundgebuehr-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zu einer linearen Funktion. Gib die Funktionsgleichung an (x in Stunden, y in cm). _(Bild: Wertetabelle: Zeit in h: 2 | 4 | 6 | 10 / Höhe in cm: 23 | 22 | 21 | 19)_ _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄2x + 24**. Typische Fehler: −x + 24 (sach-falsche-rechnung), −1⁄2x (fkt-grundgebuehr-vergessen), 1⁄2x + 24 (fkt-steigung-vorzeichen), −1⁄2x + 23 (fkt-b-x-achse).
+
+## 8.3.7-K2: Ich kann mit einem linearen Modell Sachaufgaben lösen und das Modell beurteilen.
+
+Grundlage, die F übt: Am Schaubild einer Situation mit Grundgebühr einen Wert ablesen und mit der Gleichung nachrechnen
+
+Baut auf: 8.3.7-K1 (Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.), 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Wert für x in die Gleichung ein. *Beispiel:* Rechne: 4 · 7 + 3 *Lösungsschritt:* 4 · 7 + 3 = 31
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fahrrad zu leihen kostet eine Grundgebühr von 3 €. / Dazu kommen 4 € für jede Stunde. / Es gilt: y = 4x + 3. / Berechne den Preis für 7 Stunden. _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Preis in €: 3 | 7 | 11 | 15)_ Lösung: **31 €**. Typische Fehler: 28 (fkt-grundgebuehr-vergessen), 25 (fkt-m-b-vertauscht), 14 (sach-falsche-rechnung).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In der Zisterne der Burg sind am Anfang 20 Liter Wasser. / Bei Regen kommen jede Stunde 10 Liter dazu. / Das Schaubild zeigt den Verlauf. / Lies ab: die Wassermenge nach 4 Stunden. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Wasser in l“ bis 80 (ein Kästchen = 10); Gerade von (0|20) bis (5|70))_ Lösung: **60 l**. Typische Fehler: 6 (einteilung-uebersehen), 4 (schaubild-achsen-vertauscht), 40 (fkt-grundgebuehr-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Spardose sind am Anfang 15 €. / Jede Woche kommen 5 € dazu. / Es gilt: y = 5x + 15. / Berechne den Betrag nach 6 Wochen. _(Bild: Wertetabelle: Zeit in Wochen: 0 | 1 | 2 | 3 / Betrag in €: 15 | 20 | 25 | 30)_ Lösung: **45 €**. Typische Fehler: 30 (fkt-grundgebuehr-vergessen), 95 (fkt-m-b-vertauscht), 26 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In einer Spardose sind am Anfang 15 €. / Jede Woche kommen 5 € dazu. / Das Schaubild zeigt den Verlauf. / Jetzt sind 25 € in der Spardose. / Lies die Zahl der Wochen ab. _(Bild: Schaubild: nach rechts „Zeit in Wochen“ bis 6 (ein Kästchen = 1), nach oben „Betrag in €“ bis 45 (ein Kästchen = 5); Gerade von (0|15) bis (5|40))_ Lösung: **2 Wochen**. Typische Fehler: 25 (schaubild-achsen-vertauscht), 5 (einteilung-uebersehen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In einer Spardose sind am Anfang 15 €. / Jede Woche kommen 5 € dazu. / Das Schaubild zeigt den Verlauf. / Lies ab: den Betrag nach 5 Wochen. _(Bild: Schaubild: nach rechts „Zeit in Wochen“ bis 7 (ein Kästchen = 1), nach oben „Betrag in €“ bis 50 (ein Kästchen = 5); Gerade von (0|15) bis (6|45))_ Lösung: **40 €**. Typische Fehler: 8 (einteilung-uebersehen), 5 (schaubild-achsen-vertauscht), 25 (fkt-grundgebuehr-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In der Zisterne der Burg sind am Anfang 20 Liter Wasser. / Bei Regen kommen jede Stunde 10 Liter dazu. / Es gilt: y = 10x + 20. / Berechne die Wassermenge nach 8 Stunden. _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Wasser in l: 20 | 30 | 40 | 50)_ Lösung: **100 l**. Typische Fehler: 80 (fkt-grundgebuehr-vergessen), 170 (fkt-m-b-vertauscht), 38 (sach-falsche-rechnung).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Wert für x in die Gleichung ein. *Beispiel:* Rechne: −2 · 7 + 40 *Lösungsschritt:* −2 · 7 + 40 = 26
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Fass sind am Anfang 40 Liter Wasser. / Jede Minute fließen 2 Liter ab. / Es gilt: y = −2x + 40. / Berechne die Wassermenge nach 7 Minuten. _(Bild: Wertetabelle: Zeit in min: 0 | 1 | 2 | 3 / Wasser in l: 40 | 38 | 36 | 34)_ Lösung: **26 l**. Typische Fehler: 14 (fkt-grundgebuehr-vergessen), 278 (fkt-m-b-vertauscht), 45 (sach-falsche-rechnung).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Spardose sind am Anfang 10 €. / Jede Woche kommen 5 € dazu. / Es gilt: y = 5x + 10. / Jetzt sind 50 € in der Spardose. / Bestimme die Zahl der Wochen. Lösung: **8 Wochen**. Typische Fehler: 50 (sach-frage-verfehlt), 260 (fkt-xy-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kletterpark bietet zwei Tarife an. / Das Schaubild zeigt die Preise von Tarif A und Tarif B. / Lies ab: Bei dieser Zahl der Stunden kosten beide gleich viel. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 50 (ein Kästchen = 5); Gerade A von (0|15) bis (4|35); Gerade B von (0|5) bis (4|45))_ Lösung: **2 h**. Typische Fehler: 25 (schaubild-achsen-vertauscht), 5 (einteilung-uebersehen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Kerze ist am Anfang 24 cm hoch. / Sie wird jede Stunde 4 cm kürzer. / Das Schaubild zeigt den Verlauf. / Lies ab: Nach dieser Zeit ist die Kerze abgebrannt. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 7 (ein Kästchen = 1), nach oben „Höhe in cm“ bis 26 (ein Kästchen = 2); Gerade von (0|24) bis (6|0))_ Lösung: **6 h**. Typische Fehler: 24 (schaubild-achsen-vertauscht), 4 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Fass sind am Anfang 80 Liter Wasser. / Jede Minute fließen 4 Liter ab. / Es gilt: y = −4x + 80. / Jetzt sind 64 Liter im Fass. / Bestimme die Zahl der Minuten. Lösung: **4 min**. Typische Fehler: 64 (sach-frage-verfehlt), −176 (fkt-xy-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kletterpark bietet zwei Tarife an. / Das Schaubild zeigt die Preise von Tarif A und Tarif B. / Kreuze den günstigeren Tarif für 3 Stunden an. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Preis in €“ bis 50 (ein Kästchen = 5); Gerade A von (0|15) bis (4|35); Gerade B von (0|5) bis (4|45))_
+  - ☐ Beide kosten gleich viel.
+  - ☐ Tarif B
+  - ☑ Tarif A
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle zuerst die Funktionsgleichung auf. Setze dann den Wert für x ein. *Lösungsschritt:* Die Gleichung ist y = −1⁄2x + 12.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kerze ist am Anfang 12 cm hoch. Sie wird jede Stunde 0,5 cm kürzer. Berechne die Höhe nach 6 Stunden. Lösung: **9 cm**. Typische Fehler: 3 (fkt-grundgebuehr-vergessen), 15 (fkt-steigung-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Verleihe für Fahrräder haben verschiedene Preise. Das Schaubild zeigt die Preise von Verleih A und Verleih B. Kreuze an, welcher Verleih für 5 Stunden günstiger ist. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 65 (ein Kästchen = 5); Gerade A von (0|25) bis (5|50); Gerade B von (0|10) bis (5|60))_
+  - ☑ Verleih A
+  - ☐ Verleih B, denn dort ist die Grundgebühr kleiner.
+  - ☐ Beide kosten gleich viel.
+  - ☐ Verleih B
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für zwei Angebote gelten die Gleichungen y = 5x + 20 (Angebot A) und y = 10x + 10 (Angebot B). Bestimme durch Probieren oder mit einer Wertetabelle den x-Wert, für den beide Angebote gleich viel kosten. Lösung: **2**. Typische Fehler: 30 (fkt-xy-vertauscht), 10 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Fass sind am Anfang 60 Liter Wasser. Jede Minute fließen 2 Liter ab. Bestimme, nach wie vielen Minuten 52 Liter im Fass sind. Lösung: **4 min**. Typische Fehler: 52 (sach-frage-verfehlt), −44 (fkt-xy-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Tarif A: Grundgebühr 20 €, dazu 5 € für jeden Kilometer. Tarif B: Grundgebühr 10 €, dazu 10 € für jeden Kilometer. Im Heft: Stelle beide Funktionsgleichungen auf und lege für beide eine Wertetabelle an. Gib an, für wie viele Kilometer beide gleich viel kosten. Lösung: **2 km**. Typische Fehler: 30 (fkt-xy-vertauscht), 10 (sach-falsche-rechnung).
+- `06` AFB III · _Modellieren_ · Zwei Verleihe für Fahrräder haben verschiedene Preise. Verleih A: Grundgebühr 10 €, dazu 2 € für jede Stunde. Verleih B: Grundgebühr 4 €, dazu 4 € für jede Stunde. Vergleiche die beiden Angebote.
+  - a) Berechne den Preis bei A für 4 Stunden. **18 €**. Typische Fehler: 8 (fkt-grundgebuehr-vergessen), 42 (fkt-m-b-vertauscht).
+  - b) Berechne den Preis bei B für 4 Stunden. **20 €**. Typische Fehler: 16 (fkt-grundgebuehr-vergessen).
+  - c) Berechne, wie viel € man mit dem günstigeren Angebot spart. **2 €**. Typische Fehler: 38 (sach-falsche-rechnung).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege, was ein negativer Wert in der Situation bedeuten würde. Berechne, für welchen x-Wert y = 0 ist.
+
+- `01` AFB I · _Argumentieren_ · Auf einer Karte für die Mensa sind am Anfang 40 €. Jedes Essen kostet 5 €. Dafür gilt die Gleichung y = −5x + 40. Für x = 11 liefert die Gleichung y = −15. Beurteile dieses Ergebnis.
+  - ☐ Das Modell gilt nur bis x = 40.
+  - ☐ Die Gleichung ist falsch aufgestellt, denn y darf nie negativ werden.
+  - ☑ Das Modell gilt nur bis x = 8. Dann ist die Karte leer.
+  - ☐ Das Ergebnis passt: Der Wert ist dann −15 €.
+  - ☐ Das Ergebnis passt, wenn man das Minus weglässt: Der Wert ist dann 15 €.
+- `02` AFB II · _Modellieren_ · Ein Taxi-Unternehmen bietet zwei Tarife an. Tarif A: Grundgebühr 6 €, dazu 2 € für jeden Kilometer. Tarif B: Grundgebühr 2 €, dazu 4 € für jeden Kilometer. Vergleiche die beiden Angebote.
+  - a) Berechne den Preis bei A für 4 Kilometer. **14 €**. Typische Fehler: 8 (fkt-grundgebuehr-vergessen), 26 (fkt-m-b-vertauscht).
+  - b) Berechne den Preis bei B für 4 Kilometer. **18 €**. Typische Fehler: 16 (fkt-grundgebuehr-vergessen).
+  - c) Bestimme durch Probieren, für wie viele Kilometer beide gleich viel kosten. **2 km**. Typische Fehler: 10 (fkt-xy-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für zwei Angebote gelten die Gleichungen y = 5x + 200 (Angebot A) und y = 10x + 50 (Angebot B). Bestimme durch Probieren oder mit einer Wertetabelle den x-Wert, für den beide Angebote gleich viel kosten. Lösung: **30**. Typische Fehler: 350 (fkt-xy-vertauscht), 150 (sach-falsche-rechnung).
+- `04` AFB III · _Argumentieren_ · Eine Sonnenblume ist 10 cm hoch und wächst in den ersten Wochen jede Woche um 12 cm. Dafür gilt am Anfang die Gleichung y = 12x + 10. Für x = 100 liefert die Gleichung y = 1210 (cm). Beurteile, ob das Modell für diesen x-Wert noch passt.
+  - ☑ Nein. Eine Pflanze wächst nicht unbegrenzt gleichmäßig weiter.
+  - ☐ Nein. Die Gleichung müsste eine negative Steigung haben.
+  - ☐ Ja. Die Rechnung ist richtig, also stimmt auch das Ergebnis.
+  - ☐ Ja. Eine lineare Funktion gilt für jeden x-Wert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Tarif A: Grundgebühr 6 €, dazu 2 € für jede Stunde. Tarif B: Grundgebühr 2 €, dazu 4 € für jede Stunde. Im Heft: Stelle beide Funktionsgleichungen auf. Berechne, wie viel € man für 7 Stunden mit dem günstigeren Angebot spart. Gib die Ersparnis an. Lösung: **10 €**. Typische Fehler: 30 (sach-frage-verfehlt), 20 (sach-frage-verfehlt), 14 (fkt-grundgebuehr-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Taxi-Unternehmen bietet zwei Tarife an. Das Schaubild zeigt die Preise von Tarif A und Tarif B. Kreuze alle richtigen Aussagen an. _(Bild: Schaubild: nach rechts „Strecke in km“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 24 (ein Kästchen = 2); Gerade A von (0|8) bis (5|18); Gerade B von (0|2) bis (5|22))_
+  - ☑ Tarif A hat die größere Grundgebühr.
+  - ☑ Für mehr als 3 Kilometer ist Tarif A günstiger.
+  - ☐ Für 4 Kilometer ist Tarif B günstiger.
+  - ☑ Für 3 Kilometer kosten beide gleich viel.
+  - ☐ Beide kosten nie gleich viel.
+
+## 8.3.X3-N1: Ich kann Alltagsaufgaben zu erneuerbaren Energien mithilfe von Modellierungen lösen.
+
+Grundlage, die F übt: Am Schaubild einer Solaranlage den Ertrag für eine Zahl von Sonnenstunden ablesen
+
+Baut auf: 8.3.7-K1 (Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In jeder Stunde kommt gleich viel Strom dazu. Rechne die Zahl der Stunden mal den Strom für eine Stunde. *Beispiel:* Für 2 Stunden rechnest du: 3 · 2. *Lösungsschritt:* 3 · 2 = 6
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Solaranlage steht auf dem Dach der Schule. / In jeder Sonnenstunde erzeugt sie 3 Kilowattstunden Strom. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 1 | 2 | 4 | 5 |
+  |---|---|---|---|---|
+  | **Strom in kWh** | 3 | **6** | **12** | **15** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Solaranlage steht auf dem Dach der Schule. / Das Schaubild zeigt den erzeugten Strom. / Lies ab: den Strom für 4 Sonnenstunden. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 7 (ein Kästchen = 1), nach oben „Strom in kWh“ bis 14 (ein Kästchen = 2); Gerade durch den Nullpunkt von (0|0) bis (6|12))_ Lösung: **8 kWh**. Typische Fehler: 4 (einteilung-uebersehen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Solaranlage steht auf dem Dach der Schule. / In jeder Sonnenstunde erzeugt sie 3 Kilowattstunden Strom. / In x Sonnenstunden erzeugt sie y Kilowattstunden. / Ergänze die Funktionsgleichung. / y = ▢x _(Bild: Wertetabelle: Zeit in h: 1 | 2 | 3 / Strom in kWh: 3 | 6 | 9)_ Lösung: m = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Speicher sind am Anfang 5 Kilowattstunden Strom. / Die Solaranlage lädt in jeder Stunde 2 Kilowattstunden dazu. / Es gilt: y = 2x + 5. / Berechne den Strom im Speicher nach 5 Stunden. _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 / Strom in kWh: 5 | 7 | 9)_ Lösung: **15 kWh**. Typische Fehler: 10 (fkt-grundgebuehr-vergessen), 27 (fkt-m-b-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein kleines Windrad steht neben der Burg. / Das Schaubild zeigt den erzeugten Strom. / Die Anlage hat 16 Kilowattstunden erzeugt. / Lies die Zahl der Stunden ab. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 7 (ein Kästchen = 1), nach oben „Strom in kWh“ bis 26 (ein Kästchen = 2); Gerade durch den Nullpunkt von (0|0) bis (6|24))_ Lösung: **4 h**. Typische Fehler: 16 (schaubild-achsen-vertauscht), 8 (einteilung-uebersehen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Speicher sind am Anfang 8 Kilowattstunden Strom. / Die Solaranlage lädt in jeder Stunde 2 Kilowattstunden dazu. / Nach x Stunden sind es y Kilowattstunden. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Strom in kWh: 8 | 10 | 12 | 14)_ Lösung: m = **2**, b = **8**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die Zahl der Monate mal die Ersparnis für einen Monat. *Beispiel:* Rechne: 50 · 15 *Lösungsschritt:* 50 · 15 = 750
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine neue Wärmepumpe für den Burgladen spart jeden Monat 50 € Stromkosten. / Berechne die Ersparnis nach 15 Monaten. Lösung: **750 €**. Typische Fehler: 65 (sach-falsche-rechnung).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Speicher sind am Anfang 15 Kilowattstunden Strom. / Das Haus verbraucht in jeder Stunde 1 Kilowattstunden. / Nach x Stunden sind es y Kilowattstunden. / Ergänze die Funktionsgleichung. / y = ▢x + ▢ _(Bild: Wertetabelle: Zeit in h: 0 | 1 | 2 | 3 / Strom in kWh: 15 | 14 | 13 | 12)_ Lösung: m = **−1**, b = **15**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Balkonkraftwerk spart jeden Monat 10 € Stromkosten. / Nach x Monaten beträgt die Ersparnis y €. / Ergänze die Funktionsgleichung. / y = ▢x Lösung: m = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Solaranlage steht auf dem Dach der Schule. / In jeder Sonnenstunde erzeugt sie 4 Kilowattstunden Strom. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **Zeit in h** | 1 | 2 | 4 | 5 | 10 |
+  |---|---|---|---|---|---|
+  | **Strom in kWh** | 4 | **8** | **16** | **20** | **40** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In einem Speicher sind am Anfang 12 Kilowattstunden Strom. / Das Haus verbraucht in jeder Stunde 3 Kilowattstunden. / Das Schaubild zeigt den Strom im Speicher. / Lies ab: Nach dieser Zeit ist der Speicher leer. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 5 (ein Kästchen = 1), nach oben „Strom in kWh“ bis 14 (ein Kästchen = 2); Gerade von (0|12) bis (4|0))_ Lösung: **4 h**. Typische Fehler: 12 (schaubild-achsen-vertauscht), 3 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Solaranlage auf dem Carport spart jeden Monat 20 € Stromkosten. / Die Ersparnis beträgt jetzt 180 €. / Bestimme die Zahl der Monate. Lösung: **9 Monate**. Typische Fehler: 180 (sach-frage-verfehlt), 3600 (sach-falsche-rechnung).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Ersparnis nach x Monaten ist das x-Fache der Ersparnis für einen Monat. Teile die Anschaffung durch diese Ersparnis. *Lösungsschritt:* Rechne: 3000 : 30
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Solaranlage auf dem Carport kostet in der Anschaffung 3000 €. Danach spart sie jeden Monat 30 € Stromkosten. Bestimme, nach wie vielen Monaten die Ersparnis so groß ist wie die Anschaffung. Lösung: **100 Monate**. Typische Fehler: 2970 (sach-falsche-rechnung), 90000 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Tarife für Ökostrom im Monat: Tarif A hat eine Grundgebühr von 10 € und kostet 35 Cent je Kilowattstunde. Tarif B hat eine Grundgebühr von 6 € und kostet 40 Cent je Kilowattstunde. Berechne die Kosten bei Tarif A für 180 Kilowattstunden im Monat. Lösung: **73 €**. Typische Fehler: 6310 (sach-falsche-rechnung), 63 (fkt-grundgebuehr-vergessen), 78 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine neue Wärmepumpe für den Burgladen kostet in der Anschaffung 9000 €. Danach spart sie jeden Monat 60 € Stromkosten. y ist der Gewinn in € nach x Monaten, am Anfang ist er negativ. Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **60x − 9000**. Typische Fehler: 60x + 9000 (vorzeichen-vergessen), −60x + 9000 (fkt-steigung-vorzeichen), 60x (fkt-grundgebuehr-vergessen), 9000x − 60 (fkt-m-b-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Tarife für Ökostrom im Monat: Tarif A hat eine Grundgebühr von 11 € und kostet 32 Cent je Kilowattstunde. Tarif B hat eine Grundgebühr von 5 € und kostet 36 Cent je Kilowattstunde. Bestimme durch Probieren oder mit einer Wertetabelle, bei wie vielen Kilowattstunden im Monat beide Tarife gleich viel kosten. Lösung: **150 kWh**. Typische Fehler: 6 (sach-falsche-rechnung), 59 (fkt-xy-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Balkonkraftwerk kostet in der Anschaffung 600 € und spart jeden Monat 10 € Stromkosten. y ist der Gewinn in € nach x Jahren. Gib die Funktionsgleichung an. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **120x − 600**. Typische Fehler: 10x − 600 (sach-falsche-rechnung), 120x + 600 (vorzeichen-vergessen), 120x (fkt-grundgebuehr-vergessen).
+- `06` AFB III · _Modellieren_ · Zwei Tarife für Ökostrom im Monat: Tarif A hat eine Grundgebühr von 9 € und kostet 30 Cent je Kilowattstunde. Tarif B hat eine Grundgebühr von 6 € und kostet 32 Cent je Kilowattstunde. Vergleiche die beiden Tarife.
+  - a) Berechne die Kosten bei Tarif A für 250 Kilowattstunden. **84 €**. Typische Fehler: 75 (fkt-grundgebuehr-vergessen).
+  - b) Berechne die Kosten bei Tarif B für 250 Kilowattstunden. **86 €**. Typische Fehler: 80 (fkt-grundgebuehr-vergessen).
+  - c) Berechne, wie viel € man mit dem günstigeren Tarif im Monat spart. **2 €**. Typische Fehler: 170 (sach-falsche-rechnung).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Startwert ist negativ: Das ist die Anschaffung. Die Steigung ist die Ersparnis in jedem Monat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Gewinn y in € von einer Wärmepumpe nach x Monaten gilt: y = 50x − 7200. Kreuze alle richtigen Aussagen an.
+  - ☑ Jeden Monat wächst der Gewinn um 50 €.
+  - ☐ Die Anschaffung kostet 50 €.
+  - ☑ Die Anschaffung kostet 7200 €.
+  - ☐ Der Gewinn wird mit jedem Monat kleiner.
+  - ☑ Nach 144 Monaten ist der Gewinn 0 €.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Anlage A kostet 300 € und spart jeden Monat 20 €. Anlage B kostet 800 € und spart jeden Monat 30 €. Für den Gewinn y in € nach x Monaten gilt: y = 20x − 300 (A) und y = 30x − 800 (B). Bestimme durch Probieren, nach wie vielen Monaten beide Anlagen denselben Gewinn haben. Lösung: **50 Monate**. Typische Fehler: 500 (sach-falsche-rechnung), 15 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Balkonkraftwerk wurde gekauft. Nach 2 Jahren beträgt der Gewinn −288 €, nach 5 Jahren 0 €. Der Gewinn wächst gleichmäßig. Gib die Funktionsgleichung an (x in Jahren, y in €). _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **96x − 480**. Typische Fehler: 96x + 480 (vorzeichen-vergessen), 96x − 288 (fkt-b-x-achse), 1⁄96x − 480 (fkt-steigung-kehrwert).
+- `04` AFB III · _Argumentieren_ · Eine Solaranlage erzeugt in jeder Sonnenstunde 5 Kilowattstunden Strom. Mara rechnet mit y = 5x für einen ganzen Tag: 24 Stunden ergeben 120 Kilowattstunden. Beurteile die Rechnung.
+  - ☐ Das Modell passt nicht. Richtig sind 29 Kilowattstunden.
+  - ☐ Die Rechnung passt, wenn man noch eine Grundgebühr dazuzählt.
+  - ☐ Das Modell passt nicht. Die Steigung müsste negativ sein.
+  - ☐ Die Rechnung passt. An jedem Tag erzeugt die Anlage 120 Kilowattstunden.
+  - ☑ Das Modell passt hier nicht. Die Gleichung gilt nur für Stunden, in denen die Sonne scheint.
+- `05` AFB II · _Modellieren_ · Zwei Tarife für Ökostrom im Monat: Tarif A hat eine Grundgebühr von 7 € und kostet 35 Cent je Kilowattstunde. Tarif B hat eine Grundgebühr von 6 € und kostet 37 Cent je Kilowattstunde. Vergleiche die beiden Tarife.
+  - a) Berechne die Kosten bei Tarif A für 100 Kilowattstunden. **42 €**. Typische Fehler: 35 (fkt-grundgebuehr-vergessen).
+  - b) Berechne die Kosten bei Tarif B für 100 Kilowattstunden. **43 €**. Typische Fehler: 37 (fkt-grundgebuehr-vergessen).
+  - c) Bestimme durch Probieren, bei wie vielen Kilowattstunden beide Tarife gleich viel kosten. **50 kWh**. Typische Fehler: 1 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Balkonkraftwerk kostet in der Anschaffung 480 € und spart jeden Monat 8 € Stromkosten. Berechne den Gewinn nach 10 Jahren. Lösung: **480 €**. Typische Fehler: −400 (sach-falsche-rechnung), 960 (fkt-grundgebuehr-vergessen), 1440 (vorzeichen-vergessen).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -2556,19 +3978,19 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `diagonale-statt-seite` | Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt). | Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten. | Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang. |
 | `falten-lage-vergessen` | Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur. | Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck. | Du verdoppelst das gefaltete Rechteck jetzt. |
 | `koordinate-statt-laenge` | Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen. | Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab. | Du zählst jetzt die Schritte zwischen zwei Ecken. |
+| `fkt-steigung-kehrwert` | Teilt bei der Steigung die Schritte nach rechts durch die Schritte nach oben und erhält den Kehrwert. | Steigung heißt: Schritte nach oben geteilt durch Schritte nach rechts. | Du teilst bei der Steigung jetzt die Schritte nach oben durch die Schritte nach rechts. |
+| `fkt-steigung-vorzeichen` | Übersieht bei einer fallenden Geraden das Minus der Steigung oder setzt es bei einer steigenden Geraden. | Geht es am Steigungsdreieck nach unten, ist die Steigung negativ. Geht es nach oben, ist sie positiv. | Du schreibst bei einer fallenden Geraden jetzt ein Minus vor die Steigung. |
+| `fkt-b-x-achse` | Liest den y-Achsenabschnitt an der x-Achse ab: nimmt die Stelle, an der die Gerade die x-Achse schneidet. | Die Zahl b liest du an der y-Achse ab. Dort schneidet die Gerade die Achse nach oben. | Du liest b jetzt an der y-Achse ab. |
+| `fkt-senkrecht-nur-vorzeichen` | Ändert für die senkrechte Gerade nur das Vorzeichen der Steigung oder bildet nur den Kehrwert. | Für die senkrechte Gerade brauchst du beides: den Kehrwert und das andere Vorzeichen. | Du nimmst für die senkrechte Gerade jetzt den Kehrwert und das andere Vorzeichen. |
+| `fkt-grundgebuehr-vergessen` | Lässt den festen Betrag (Grundgebühr, Startwert) weg und rechnet nur mit der Änderung je Einheit. | Am Anfang ist schon ein fester Wert da. Er kommt als b in die Gleichung. | Du rechnest jetzt den festen Betrag vom Anfang mit ein. |
+| `fkt-steigung-kaestchen` | Bestimmt die Steigung im Schaubild in Kästchen statt in den Einheiten der Achsen. | Lies am Steigungsdreieck die Werte an den Achsen ab. Zähle nicht nur die Kästchen. | Du liest die Steigung jetzt mit den Zahlen an den Achsen ab. |
+| `fkt-xy-vertauscht` | Vertauscht beim Einsetzen in die Funktionsgleichung den x-Wert und den y-Wert. | In P(x|y) steht zuerst der x-Wert. Ihn setzt du für x ein. | Du setzt jetzt die erste Zahl vom Punkt für x ein. |
+| `fkt-m-b-vertauscht` | Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b. | Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b. | Du weißt jetzt: Die Zahl vor dem x ist die Steigung. |
+| `fkt-mehrere-werte` | Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt. | Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen. | Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln. |
+| `fkt-schaubild-als-bild` | Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab. | Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg. | Du liest am Schaubild jetzt zuerst die Größen an den Achsen. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 8.3.1-L1 Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen. Baut auf: nur Grundschulstoff
-- 8.3.X1-L1 Ich kann Schaubilder zu einer Situation beschreiben und zeichnen. Baut auf: nur Grundschulstoff
-- 8.3.X2-L1 Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt. Baut auf: nur Grundschulstoff
-- 8.3.2-L1 Ich kann mit Funktionsgleichungen Werte berechnen und Schaubilder zeichnen. Baut auf: nur Grundschulstoff
-- 8.3.3-L1 Ich kann Funktionsgleichungen proportionaler Funktionen bestimmen und Schaubilder zeichnen. Baut auf: nur Grundschulstoff
-- 8.3.4-L1 Ich kann Funktionsgleichungen linearer Funktionen bestimmen. Baut auf: nur Grundschulstoff
-- 8.3.5-L1 Ich kann zueinander parallele oder senkrechte Geraden bestimmen. Baut auf: nur Grundschulstoff
-- 8.3.6-L1 Ich kann eine Geradengleichung aufstellen. Baut auf: nur Grundschulstoff
-- 8.3.7-L1 Ich kann Modellierungen entwickeln und Sachaufgaben lösen. Baut auf: nur Grundschulstoff
-- 8.3.X3-L1 Ich kann Alltagsaufgaben mithilfe von Modellierungen lösen. Baut auf: nur Grundschulstoff
 - 8.4.1-L1 Ich kann lineare Gleichungen mit zwei Variablen lösen. Baut auf: nur Grundschulstoff
 - 8.4.2-L1 Ich kann lineare Gleichungssysteme lösen. Baut auf: nur Grundschulstoff
 - 8.4.3-L1 Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen. Baut auf: nur Grundschulstoff

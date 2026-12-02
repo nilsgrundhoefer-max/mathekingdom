@@ -70,6 +70,12 @@ function linienOrte(g, m, l, amEnde = false) {
   const stellen = l.art === 'strecke' ? (amEnde ? [0.78, 0.6, 0.5, 0.4, 0.22] : [0.22, 0.78, 0.5, 0.36, 0.64]) : [0.86, 0.92, 0.78, 0.7, 0.14, 0.08, 0.22, 0.3, 0.6, 0.4, 0.5];
   return stellen.flatMap((t) => [1, -1].map((seite) => [m.X(p[0] + d[0] * t + n[0] * seite), m.Y(p[1] + d[1] * t + n[1] * seite)]));
 }
+// Klasse 8 Kapitel 3 (ADR 0070): Steigungsdreieck { a: [x, y], dx, dy, tx?, ty? }. Von a aus dx nach rechts, dann dy nach oben
+// (dy negativ: nach unten). tx und ty sind die Maße an den beiden Seiten („1“, „3“ oder „?“). Die Maße stehen außen am Dreieck.
+function dreieckOrte(d) {
+  const [x, y] = d.a, ecke = [x + d.dx, y], ende = [x + d.dx, y + d.dy];
+  return { ecke, ende, tx: [x + d.dx / 2, y + (d.dy > 0 ? -0.42 : 0.42)], ty: [x + d.dx + 0.24 + 0.14 * String(d.ty ?? '').length, y + d.dy / 2] };
+}
 // ---------- Beschriftungsplan (ADR 0055) ----------
 // Jeder Name im Gitterbild bekommt seinen Platz, bevor gezeichnet wird: Zwei Namen halten Abstand voneinander, kein Name liegt auf einer Linie
 // oder auf einem fremden Punkt. Jeder Name hat eine Liste möglicher Orte, der gewohnte Ort steht vorn. Genommen wird der erste freie Ort;
@@ -99,6 +105,13 @@ function beschriftungsplan(g, m) {
   if (g.achsen || g.skala) strecken.push({ a: P([g.skala ? 0 : r.x0, 0]), b: P([r.x1, 0]) }, { a: P([0, g.skala ? 0 : r.y0]), b: P([0, r.y1]) });
   if (g.zentrum) { marken.push(P(g.zentrum)); belegt.push(kasten(X(g.zentrum[0] + 0.32), Y(g.zentrum[1] + 0.3), 'Z')); }
   for (const t of g.texte ?? []) belegt.push(kasten(X(t.x), Y(t.y), t.t));
+  // Klasse 8 Kapitel 3 (ADR 0070): Die Maße am Steigungsdreieck und seine beiden Seiten halten Namen fern.
+  for (const d of g.dreiecke ?? []) {
+    const o = dreieckOrte(d);
+    strecken.push({ a: P(d.a), b: P(o.ecke) }, { a: P(o.ecke), b: P(o.ende) });
+    if (d.tx != null) belegt.push(kasten(X(o.tx[0]), Y(o.tx[1]), d.tx));
+    if (d.ty != null) belegt.push(kasten(X(o.ty[0]), Y(o.ty[1]), d.ty));
+  }
   // Mangel eines Orts: Überdeckung wiegt am schwersten, dann ein fremder Punkt, dann eine Linie, zuletzt der Bildrand.
   const mangel = (k, eigen, eigenerPunkt, frei = 6) => {
     let n = 0;
@@ -158,6 +171,7 @@ const beschreibung = (g) => [g.skala ? `Schaubild: nach rechts ${g.skala.x.name}
   !g.skala && g.punkte?.length && `Punkte ${g.punkte.map((p) => (g.achsen ? `${p.n ?? ''}(${mz(p.x)}|${mz(p.y)})` : p.n)).filter(Boolean).join(', ')}`,
   g.linien?.some((l) => l.n) && `Linien ${g.linien.filter((l) => l.n).map((l) => l.n).join(', ')}`,
   g.figuren?.length && `${g.figuren.length === 1 ? 'eine Figur' : `${g.figuren.length} Figuren`}`,
+  g.dreiecke?.length && (g.dreiecke.length === 1 ? 'ein Steigungsdreieck' : `${g.dreiecke.length} Steigungsdreiecke`),
   g.zellen?.length && `${g.zellen.length} gefärbte Kästchen`].filter(Boolean).join(', ');
 
 let gitterId = 0;
@@ -210,6 +224,14 @@ export function gitterSvg(g, dazu = {}) {
     svg.append(s('polyline', { points: eckenText(m, z.punkte), class: `linie zug${z.stil ? ` ${z.stil}` : ''}` }));
     if (z.n) svg.append(s('text', { x: ZL(plan.zuege[i][0]), y: ZL(plan.zuege[i][1] + 5), 'text-anchor': 'middle', class: 'linienname' }, z.n));
   });
+  for (const d of g.dreiecke ?? []) {
+    const o = dreieckOrte(d), [ex, ey] = o.ecke, [zx, zy] = o.ende, v = d.dy > 0 ? 1 : -1;
+    svg.append(s('path', { d: `M${X(d.a[0])} ${Y(d.a[1])} L${X(ex)} ${Y(ey)} L${X(zx)} ${Y(zy)}`, class: 'steigungsdreieck' }),
+      s('path', { d: `M${X(ex) - 9} ${Y(ey) - 5} L${X(ex)} ${Y(ey)} L${X(ex) - 9} ${Y(ey) + 5}`, class: 'steigungsdreieck spitze' }),
+      s('path', { d: `M${X(zx) - 5} ${Y(zy) + 9 * v} L${X(zx)} ${Y(zy)} L${X(zx) + 5} ${Y(zy) + 9 * v}`, class: 'steigungsdreieck spitze' }));
+    if (d.tx != null) svg.append(s('text', { x: X(o.tx[0]), y: Y(o.tx[1]) + 5, 'text-anchor': 'middle', class: 'dreieckmass' }, d.tx));
+    if (d.ty != null) svg.append(s('text', { x: X(o.ty[0]), y: Y(o.ty[1]) + 5, 'text-anchor': 'middle', class: 'dreieckmass' }, d.ty));
+  }
   for (const r of g.rechte ?? []) {
     const e = (v) => { const len = Math.hypot(v[0], v[1]); return [v[0] / len * 0.45, v[1] / len * 0.45]; }, a = e(r.u), b = e(r.v), p = r.p;
     svg.append(s('path', { d: `M${X(p[0] + a[0])} ${Y(p[1] + a[1])} L${X(p[0] + a[0] + b[0])} ${Y(p[1] + a[1] + b[1])} L${X(p[0] + b[0])} ${Y(p[1] + b[1])}`, class: 'rechter' }),

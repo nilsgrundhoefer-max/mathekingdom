@@ -21,6 +21,8 @@
 // Klasse 7 Kapitel 7 (ADR 0065): Am Prozentband überdeckt keine Beschriftung ihre Nachbarin, und keine ragt aus der Karte.
 // Klasse 7 Kapitel 8 (ADR 0066): Glücksrad, Gefäß mit Kugeln, Würfel und Münzen laufen durch die allgemeinen Prüfungen der Beschriftungen.
 // Die Bildkarten mit kleinen Glücksrädern prüft tests/browser-klasse-7-zufall.mjs mit BREITE=690 und BREITE=560.
+// Klasse 8 Kapitel 3 (ADR 0070): Koordinatensysteme mit vier Quadranten, Steigungsdreiecke und Geraden mit Namen laufen durch die
+// allgemeinen Prüfungen der Beschriftungen. Die Bildkarten mit Koordinatensystem prüft tests/browser-klasse-8-funktionen.mjs mit BREITE=690 und 600.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';

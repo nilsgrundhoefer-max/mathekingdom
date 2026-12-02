@@ -1712,6 +1712,56 @@
    "beschreibung": "Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen.",
    "hinweis": "Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab.",
    "kind": "Du zählst jetzt die Schritte zwischen zwei Ecken."
+  },
+  "fkt-steigung-kehrwert": {
+   "beschreibung": "Teilt bei der Steigung die Schritte nach rechts durch die Schritte nach oben und erhält den Kehrwert.",
+   "hinweis": "Steigung heißt: Schritte nach oben geteilt durch Schritte nach rechts.",
+   "kind": "Du teilst bei der Steigung jetzt die Schritte nach oben durch die Schritte nach rechts."
+  },
+  "fkt-steigung-vorzeichen": {
+   "beschreibung": "Übersieht bei einer fallenden Geraden das Minus der Steigung oder setzt es bei einer steigenden Geraden.",
+   "hinweis": "Geht es am Steigungsdreieck nach unten, ist die Steigung negativ. Geht es nach oben, ist sie positiv.",
+   "kind": "Du schreibst bei einer fallenden Geraden jetzt ein Minus vor die Steigung."
+  },
+  "fkt-b-x-achse": {
+   "beschreibung": "Liest den y-Achsenabschnitt an der x-Achse ab: nimmt die Stelle, an der die Gerade die x-Achse schneidet.",
+   "hinweis": "Die Zahl b liest du an der y-Achse ab. Dort schneidet die Gerade die Achse nach oben.",
+   "kind": "Du liest b jetzt an der y-Achse ab."
+  },
+  "fkt-senkrecht-nur-vorzeichen": {
+   "beschreibung": "Ändert für die senkrechte Gerade nur das Vorzeichen der Steigung oder bildet nur den Kehrwert.",
+   "hinweis": "Für die senkrechte Gerade brauchst du beides: den Kehrwert und das andere Vorzeichen.",
+   "kind": "Du nimmst für die senkrechte Gerade jetzt den Kehrwert und das andere Vorzeichen."
+  },
+  "fkt-grundgebuehr-vergessen": {
+   "beschreibung": "Lässt den festen Betrag (Grundgebühr, Startwert) weg und rechnet nur mit der Änderung je Einheit.",
+   "hinweis": "Am Anfang ist schon ein fester Wert da. Er kommt als b in die Gleichung.",
+   "kind": "Du rechnest jetzt den festen Betrag vom Anfang mit ein."
+  },
+  "fkt-steigung-kaestchen": {
+   "beschreibung": "Bestimmt die Steigung im Schaubild in Kästchen statt in den Einheiten der Achsen.",
+   "hinweis": "Lies am Steigungsdreieck die Werte an den Achsen ab. Zähle nicht nur die Kästchen.",
+   "kind": "Du liest die Steigung jetzt mit den Zahlen an den Achsen ab."
+  },
+  "fkt-xy-vertauscht": {
+   "beschreibung": "Vertauscht beim Einsetzen in die Funktionsgleichung den x-Wert und den y-Wert.",
+   "hinweis": "In P(x|y) steht zuerst der x-Wert. Ihn setzt du für x ein.",
+   "kind": "Du setzt jetzt die erste Zahl vom Punkt für x ein."
+  },
+  "fkt-m-b-vertauscht": {
+   "beschreibung": "Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b.",
+   "hinweis": "Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b.",
+   "kind": "Du weißt jetzt: Die Zahl vor dem x ist die Steigung."
+  },
+  "fkt-mehrere-werte": {
+   "beschreibung": "Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt.",
+   "hinweis": "Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen.",
+   "kind": "Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln."
+  },
+  "fkt-schaubild-als-bild": {
+   "beschreibung": "Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab.",
+   "hinweis": "Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg.",
+   "kind": "Du liest am Schaubild jetzt zuerst die Größen an den Achsen."
   }
  },
  "kompetenzen": {

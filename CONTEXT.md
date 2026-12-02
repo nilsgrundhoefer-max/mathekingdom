@@ -333,8 +333,36 @@ Der Platz, den ein Körper einnimmt, gemessen in Einheitswürfeln. In Aufgaben h
 _Avoid_: Rauminhalt (steht nur im Merkzettel), Inhalt
 
 **Zuordnung**:
-Eine Vorschrift, die jedem Wert einer Größe genau einen Wert einer zweiten Größe zuweist, geschrieben mit Pfeil („2 Hefte → 3 €“). Sie hat drei Darstellungen: Text, Tabelle (waagrecht, zwei Zeilen) und Schaubild.
-_Avoid_: Funktion, Abbildung, Beziehung
+Eine Vorschrift, die Werten einer Größe Werte einer zweiten Größe zuweist, geschrieben mit Pfeil („2 Hefte → 3 €“). Sie hat drei Darstellungen: Text, Tabelle (waagrecht, zwei Zeilen) und Schaubild. In Klasse 6 und 7 gehört zu jedem Wert genau ein zweiter Wert, das Wort „Funktion“ fällt dort nicht. Ab Klasse 8 ist die Zuordnung der allgemeinere Begriff: Zu einem Wert dürfen auch mehrere gehören.
+_Avoid_: Abbildung, Beziehung, Relation
+
+**Funktion**:
+Eine eindeutige Zuordnung: Zu jedem x-Wert gehört genau ein y-Wert. Das Wort gibt es ab Klasse 8 Kapitel 3. Im Schaubild erkennt man sie daran, dass nie zwei Punkte übereinander liegen. Geschrieben wird nur mit x und y, nie f(x).
+_Avoid_: Abbildung, f(x), Funktionsterm
+
+**Funktionsgleichung**:
+Die Gleichung, mit der man zu jedem x-Wert den y-Wert berechnet, immer in der Form y = mx + b. Bei einer Geraden heißt sie auch **Geradengleichung**. Auf F und G steht sie als Lücke da (y = ☐x + ☐), ab M tippt das Kind die rechte Seite; jede gleichwertige Form zählt.
+_Avoid_: Funktionsvorschrift, Zuordnungsvorschrift, Normalform
+
+**Proportionale Funktion**:
+Eine Funktion mit der Gleichung y = mx. Ihr Schaubild ist eine Gerade durch den Nullpunkt. Sie ist die proportionale Zuordnung aus Klasse 7 mit neuem Namen.
+_Avoid_: Ursprungsgerade
+
+**Lineare Funktion**:
+Eine Funktion mit der Gleichung y = mx + b. Ihr Schaubild ist eine **Gerade**. Die proportionale Funktion ist der Sonderfall b = 0.
+_Avoid_: lineare Zuordnung, affine Funktion
+
+**Steigung**:
+Die Zahl m in y = mx + b. Sie sagt, um wie viel y wächst, wenn x um 1 größer wird; fällt die Gerade, ist m negativ. Abgelesen wird sie am **Steigungsdreieck**: Schritte nach oben geteilt durch Schritte nach rechts. Eine ungekürzte Bruchsteigung zählt als richtig. In Sachaufgaben ist sie die Änderung je Schritt.
+_Avoid_: Anstieg, Steigungsfaktor, Änderungsrate
+
+**Steigungsdreieck**:
+Das rechtwinklige Dreieck an einer Geraden: erst waagrecht nach rechts, dann senkrecht nach oben oder unten bis zur Geraden. An beiden Seiten steht die Zahl der Schritte. Auf F geht es immer 1 nach rechts.
+_Avoid_: Stufendreieck, Treppe
+
+**y-Achsenabschnitt**:
+Die Zahl b in y = mx + b: Bei b schneidet die Gerade die y-Achse. In Sachaufgaben ist b der Startwert für x = 0, zum Beispiel die Grundgebühr.
+_Avoid_: Achsenabschnitt (allein), Ordinatenabschnitt, absolutes Glied
 
 **Proportionale Zuordnung**:
 Eine Zuordnung, bei der zum Doppelten, Dreifachen oder zur Hälfte des einen Werts das Doppelte, Dreifache oder die Hälfte des anderen gehört. Ab M auch: Der Quotient der zusammengehörenden Werte ist immer gleich. „Je mehr, desto mehr“ allein genügt nicht.
@@ -345,7 +373,7 @@ Eine Zuordnung, bei der zum Doppelten des einen Werts die Hälfte des anderen ge
 _Avoid_: umgekehrt proportional, indirekt proportional
 
 **Schaubild**:
-Das Bild einer Zuordnung im ersten Quadranten eines Koordinatensystems. Beide Achsen tragen den Namen der Größe mit Einheit und eine gleichmäßige Einteilung. Bei Stückzahlen stehen nur Punkte, bei messbaren Größen eine durchgezogene Linie. Der Punkt (0|0) heißt „Nullpunkt“.
+Das Bild einer Zuordnung im ersten Quadranten eines Koordinatensystems. Beide Achsen tragen den Namen der Größe mit Einheit und eine gleichmäßige Einteilung. Bei Stückzahlen stehen nur Punkte, bei messbaren Größen eine durchgezogene Linie. Der Punkt (0|0) heißt „Nullpunkt“. Ab Klasse 8 Kapitel 3 heißt auch das Bild einer Funktion so. Eine Funktion ohne Sachzusammenhang steht dann im Koordinatensystem mit vier Quadranten und den Achsen x und y, ein Kästchen ist 1. Sachaufgaben bleiben im ersten Quadranten mit Größen an den Achsen.
 _Avoid_: Graph, Diagramm (das sind Säulen, Balken, Bilder), Ursprung (steht nur im Merkzettel)
 
 **Dreisatz**:
