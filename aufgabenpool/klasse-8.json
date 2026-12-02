@@ -125931,7 +125931,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Du startest unten links in der Ecke.\nBis zum Punkt P gehst du {{x}} nach rechts und {{y}} nach oben.",
+    "text": "Du startest unten links in der Ecke.\nTrage die fehlenden Zahlen ein.\nBis zum Punkt P gehst du {{x}} nach rechts und {{y}} nach oben.",
     "luecken": {
      "x": {
       "loesung": 3,
@@ -126000,7 +126000,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir den Punkt A an.\nWo liegt er?",
+    "text": "Schau dir den Punkt A an.\nKreuze an, wo er liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126054,7 +126054,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die Punkte an.\nWelcher Punkt liegt bei (5|3)?",
+    "text": "Schau dir die Punkte an.\nKreuze an, welcher Punkt bei (5|3) liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126117,7 +126117,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Karte zeigt einen Schatz beim Punkt S.\nDu startest unten links in der Ecke.\nWie viele Schritte gehst du nach oben?",
+    "text": "Die Karte zeigt einen Schatz beim Punkt S.\nDu startest unten links in der Ecke.\nGib an, wie viele Schritte du nach oben gehst.",
     "loesung": 3,
     "typischeFehler": [
      {
@@ -126233,7 +126233,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die Punkte an.\nWelcher Punkt liegt auf der y-Achse?",
+    "text": "Schau dir die Punkte an.\nKreuze an, welcher Punkt auf der y-Achse liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126295,7 +126295,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Schau dir den Punkt P an.\nEr hat die Koordinaten ({{x}}|{{y}}).",
+    "text": "Schau dir den Punkt P an.\nTrage die fehlenden Zahlen ein.\nEr hat die Koordinaten ({{x}}|{{y}}).",
     "luecken": {
      "x": {
       "loesung": 10,
@@ -126364,7 +126364,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir den Punkt Q an.\nWelche Koordinaten hat er?",
+    "text": "Schau dir den Punkt Q an.\nKreuze an, welche Koordinaten er hat.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126516,7 +126516,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Karte zeigt drei Orte im Königreich.\nWelcher Punkt liegt bei (10|3)?",
+    "text": "Die Karte zeigt drei Orte im Königreich.\nKreuze an, welcher Punkt bei (10|3) liegt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126579,7 +126579,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die Punkte an.\nWelcher Punkt hat die y-Koordinate 8?",
+    "text": "Schau dir die Punkte an.\nKreuze an, welcher Punkt die y-Koordinate 8 hat.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126642,7 +126642,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Elif sagt: „Der Punkt P liegt bei (4|1).“\nStimmt das?",
+    "text": "Elif sagt: „Der Punkt P liegt bei (4|1).“\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126700,7 +126700,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Der Punkt P hat die Koordinaten ({{x}}|{{y}}).",
+    "text": "Ergänze die fehlenden Zahlen.\nDer Punkt P hat die Koordinaten ({{x}}|{{y}}).",
     "luecken": {
      "x": {
       "loesung": 8,
@@ -126768,7 +126768,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Bei welchen Punkten ist die x-Koordinate größer als die y-Koordinate? Kreuze alle an.",
+    "text": "Kreuze alle Punkten an, bei denen die x-Koordinate größer als die y-Koordinate ist.",
     "mehrfach": true,
     "optionen": [
      {
@@ -126838,7 +126838,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Der Mittelpunkt der Strecke AB hat die Koordinaten ({{x}}|{{y}}).",
+    "text": "Ergänze die fehlenden Zahlen.\nDer Mittelpunkt der Strecke AB hat die Koordinaten ({{x}}|{{y}}).",
     "luecken": {
      "x": {
       "loesung": 7,
@@ -126919,7 +126919,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Der Punkt Q liegt auf der y-Achse. Welche Koordinaten kann Q haben?",
+    "text": "Der Punkt Q liegt auf der y-Achse. Kreuze an, welche Koordinaten Q haben kann.",
     "mehrfach": false,
     "optionen": [
      {
@@ -126962,7 +126962,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Ein Ritter startet im Punkt S(1|5). Er reitet 5 Einheiten nach rechts und 3 Einheiten nach oben. Er kommt im Punkt ({{x}}|{{y}}) an.",
+    "text": "Ergänze die fehlenden Zahlen.\nEin Ritter startet im Punkt S(1|5). Er reitet 5 Einheiten nach rechts und 3 Einheiten nach oben. Er kommt im Punkt ({{x}}|{{y}}) an.",
     "luecken": {
      "x": {
       "loesung": 6,
@@ -127009,7 +127009,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Mara soll den Punkt P(3|10) eintragen. Das Bild zeigt, wo Mara den Punkt gezeichnet hat. Welcher Fehler ist passiert?",
+    "text": "Mara soll den Punkt P(3|10) eintragen. Das Bild zeigt, wo Mara den Punkt gezeichnet hat. Kreuze an, welcher Fehler passiert ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -127063,7 +127063,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Falte die Figur in Gedanken an der Linie g.\nLiegen beide Hälften genau aufeinander?",
+    "text": "Falte die Figur in Gedanken an der Linie g.\nPrüfe: Beide Hälften liegen genau aufeinander.",
     "mehrfach": false,
     "optionen": [
      {
@@ -127185,7 +127185,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist symmetrisch?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur symmetrisch ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -127419,7 +127419,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir die Figur an.\nWie viele Symmetrieachsen hat sie?",
+    "text": "Schau dir die Figur an.\nBerechne, wie viele Symmetrieachsen sie hat.",
     "loesung": 0,
     "typischeFehler": [
      {
@@ -127489,7 +127489,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Du siehst die Figur F und zwei Linien.\nWelche Linie ist die Symmetrieachse?",
+    "text": "Du siehst die Figur F und zwei Linien.\nKreuze an, welche Linie die Symmetrieachse ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -127575,7 +127575,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Figur sieht aus wie der Buchstabe T.\nWie viele Symmetrieachsen hat sie?",
+    "text": "Die Figur sieht aus wie der Buchstabe T.\nBerechne, wie viele Symmetrieachsen sie hat.",
     "loesung": 1,
     "typischeFehler": [
      {
@@ -127641,7 +127641,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist nicht achsensymmetrisch?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur nicht achsensymmetrisch ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -127753,7 +127753,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir die Figur F an.\nWie viele Symmetrieachsen hat sie?",
+    "text": "Schau dir die Figur F an.\nBerechne, wie viele Symmetrieachsen sie hat.",
     "loesung": 2,
     "typischeFehler": [
      {
@@ -127946,7 +127946,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Die Linie g geht von Ecke zu Ecke.\nIst g eine Symmetrieachse der Figur F?",
+    "text": "Die Linie g geht von Ecke zu Ecke.\nPrüfe: g ist eine Symmetrieachse der Figur F.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128026,7 +128026,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Du siehst die Figur F und drei Linien.\nWelche Linie ist die Symmetrieachse?",
+    "text": "Du siehst die Figur F und drei Linien.\nKreuze an, welche Linie die Symmetrieachse ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128134,7 +128134,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Jonas sagt: „Dieses Rechteck hat 4 Symmetrieachsen.“\nStimmt das?",
+    "text": "Jonas sagt: „Dieses Rechteck hat 4 Symmetrieachsen.“\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128206,7 +128206,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie viele Symmetrieachsen hat die Figur F? Denke auch an schräge Achsen.",
+    "text": "Berechne, wie viele Symmetrieachsen die Figur F hat. Denke auch an schräge Achsen.",
     "loesung": 4,
     "typischeFehler": [
      {
@@ -128436,7 +128436,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche der Linien sind Symmetrieachsen der Figur F? Kreuze alle an.",
+    "text": "Kreuze an, welche der Linien Symmetrieachsen der Figur F sind.",
     "mehrfach": true,
     "optionen": [
      {
@@ -128561,7 +128561,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche Figur hat genau 2 Symmetrieachsen?",
+    "text": "Kreuze an, welche Figur genau 2 Symmetrieachsen hat.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128695,7 +128695,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Ole sagt: „Die Linie g geht durch zwei Ecken des Parallelogramms F. Also ist sie eine Symmetrieachse.“ Stimmt das?",
+    "text": "Ole sagt: „Die Linie g geht durch zwei Ecken des Parallelogramms F. Also ist sie eine Symmetrieachse.“ Beurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128782,7 +128782,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist ein Parallelogramm?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur ein Parallelogramm ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -128891,7 +128891,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir das Viereck F an.\nWie heißt es genau?",
+    "text": "Schau dir das Viereck F an.\nKreuze an, wie es genau heißt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -129060,7 +129060,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist eine Raute?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur eine Raute ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -129169,7 +129169,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Du siehst das Parallelogramm ABCD.\nWelche Seiten sind parallel?\nKreuze alle Paare an.",
+    "text": "Du siehst das Parallelogramm ABCD.\nKreuze an, welche Seiten parallel sind.\nKreuze alle Paare an.",
     "mehrfach": true,
     "optionen": [
      {
@@ -129266,7 +129266,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Du siehst das Parallelogramm ABCD.\nWie viele Kästchen ist die Seite CD lang?",
+    "text": "Du siehst das Parallelogramm ABCD.\nGib an, wie viele Kästchen die Seite CD lang ist.",
     "loesung": 5,
     "typischeFehler": [
      {
@@ -129356,7 +129356,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir das Viereck F an.\nWie viele Paare paralleler Seiten hat es?",
+    "text": "Schau dir das Viereck F an.\nBerechne, wie viele Paare paralleler Seiten es hat.",
     "loesung": 0,
     "typischeFehler": [
      {
@@ -129418,7 +129418,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Drei Ecken des Parallelogramms ABCD sind A(2|2), B(6|2) und C(5|4).\nDie Ecke D hat die Koordinaten ({{x}}|{{y}}).",
+    "text": "Drei Ecken des Parallelogramms ABCD sind A(2|2), B(6|2) und C(5|4).\nTrage die fehlenden Zahlen ein.\nDie Ecke D hat die Koordinaten ({{x}}|{{y}}).",
     "luecken": {
      "x": {
       "loesung": 1,
@@ -129532,7 +129532,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Das Viereck F steht schräg im Gitter.\nWie heißt es genau?",
+    "text": "Das Viereck F steht schräg im Gitter.\nKreuze an, wie es genau heißt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -129697,7 +129697,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Tom sagt: „Eine Raute ist auch ein Parallelogramm.“\nStimmt das?",
+    "text": "Tom sagt: „Eine Raute ist auch ein Parallelogramm.“\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -129731,7 +129731,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Das Viereck F ist ein Parallelogramm.\nWas stimmt für jedes Parallelogramm?",
+    "text": "Das Viereck F ist ein Parallelogramm.\nKreuze an, was für jedes Parallelogramm stimmt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -129802,7 +129802,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Im Bild sind die Diagonalen eingezeichnet. Welche Aussagen stimmen für dieses Viereck? Kreuze alle an.",
+    "text": "Im Bild sind die Diagonalen eingezeichnet. Kreuze alle Aussagen an, die für dieses Viereck stimmen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -130039,7 +130039,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie viele Symmetrieachsen hat das Viereck F?",
+    "text": "Berechne, wie viele Symmetrieachsen das Viereck F hat.",
     "loesung": 2,
     "typischeFehler": [
      {
@@ -130100,7 +130100,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche Namen passen zu dem Viereck F? Kreuze alle an.",
+    "text": "Kreuze alle Namen an, die zu dem Viereck F passen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -130173,7 +130173,7 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Im Parallelogramm ABCD ist die Seite AB 12 cm lang und die Seite BC 3 cm lang. Wie lang sind die Seiten BC und AD zusammen?",
+    "text": "Im Parallelogramm ABCD ist die Seite AB 12 cm lang und die Seite BC 3 cm lang. Berechne, wie lang die Seiten BC und AD zusammen sind.",
     "loesung": 6,
     "typischeFehler": [
      {
@@ -130312,7 +130312,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist ein Trapez?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur ein Trapez ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -130421,7 +130421,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir die drei Figuren an.\nWelche Figur ist ein Drachen?",
+    "text": "Schau dir die drei Figuren an.\nKreuze an, welche Figur ein Drachen ist.",
     "mehrfach": false,
     "optionen": [
      {
@@ -130530,7 +130530,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir das Viereck F an.\nWie heißt es?",
+    "text": "Schau dir das Viereck F an.\nKreuze an, wie es heißt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -130593,7 +130593,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Du siehst das Trapez ABCD.\nWelche Seiten sind parallel?",
+    "text": "Du siehst das Trapez ABCD.\nKreuze an, welche Seiten parallel sind.",
     "mehrfach": false,
     "optionen": [
      {
@@ -130787,7 +130787,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir das Viereck F an.\nWie viele Symmetrieachsen hat es?",
+    "text": "Schau dir das Viereck F an.\nBerechne, wie viele Symmetrieachsen es hat.",
     "loesung": 1,
     "typischeFehler": [
      {
@@ -130849,7 +130849,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir das Viereck F an.\nWie viele Paare paralleler Seiten hat es?",
+    "text": "Schau dir das Viereck F an.\nBerechne, wie viele Paare paralleler Seiten es hat.",
     "loesung": 0,
     "typischeFehler": [
      {
@@ -130911,7 +130911,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Schau dir das Viereck F genau an.\nWie heißt es?",
+    "text": "Schau dir das Viereck F genau an.\nKreuze an, wie es heißt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -130979,7 +130979,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Schau dir das Viereck F an.\nWie viele rechte Winkel hat es?",
+    "text": "Schau dir das Viereck F an.\nBerechne, wie viele rechte Winkel es hat.",
     "loesung": 0,
     "typischeFehler": [
      {
@@ -131137,7 +131137,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Das Viereck F ist ein Drachen.\nWas stimmt für jeden Drachen?",
+    "text": "Das Viereck F ist ein Drachen.\nKreuze an, was für jeden Drachen stimmt.",
     "mehrfach": false,
     "optionen": [
      {
@@ -131208,7 +131208,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Ole sagt: „Jedes Trapez hat eine Symmetrieachse.“\nSchau dir das Trapez F an.\nStimmt das?",
+    "text": "Ole sagt: „Jedes Trapez hat eine Symmetrieachse.“\nSchau dir das Trapez F an.\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -131276,7 +131276,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Im Bild sind die Diagonalen eingezeichnet. Welche Aussagen stimmen für dieses Viereck? Kreuze alle an.",
+    "text": "Im Bild sind die Diagonalen eingezeichnet. Kreuze alle Aussagen an, die für dieses Viereck stimmen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -131407,7 +131407,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche Namen passen zu dem Viereck F? Kreuze alle an.",
+    "text": "Kreuze alle Namen an, die zu dem Viereck F passen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -131551,7 +131551,7 @@
      "modellieren"
     ],
     "format": "zahl",
-    "text": "Im Drachen ABCD ist die Diagonale AC die Symmetrieachse. Die Seite AB ist 6 cm lang und die Seite BC 8 cm lang. Wie lang sind die Seiten BC und CD zusammen?",
+    "text": "Im Drachen ABCD ist die Diagonale AC die Symmetrieachse. Die Seite AB ist 6 cm lang und die Seite BC 8 cm lang. Berechne, wie lang die Seiten BC und CD zusammen sind.",
     "loesung": 16,
     "typischeFehler": [
      {
@@ -131585,7 +131585,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Welche Vierecke haben genau eine Symmetrieachse? Kreuze alle an.",
+    "text": "Kreuze alle Vierecke an, die genau eine Symmetrieachse haben.",
     "mehrfach": true,
     "optionen": [
      {
@@ -131719,7 +131719,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Tom sagt: „Im Drachen sind die Diagonalen senkrecht zueinander.“ Im Bild siehst du einen Drachen mit seinen Diagonalen. Stimmt das?",
+    "text": "Tom sagt: „Im Drachen sind die Diagonalen senkrecht zueinander.“ Im Bild siehst du einen Drachen mit seinen Diagonalen. Beurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -131843,7 +131843,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck ist 4 cm lang und 2 cm breit.\nWie groß ist sein Flächeninhalt?",
+    "text": "Das Rechteck ist 4 cm lang und 2 cm breit.\nGib an, wie groß sein Flächeninhalt ist.",
     "loesung": 8,
     "typischeFehler": [
      {
@@ -131916,7 +131916,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck ist 3 cm lang und 2 cm breit.\nWie lang ist sein Umfang?",
+    "text": "Das Rechteck ist 3 cm lang und 2 cm breit.\nBerechne, wie lang sein Umfang ist.",
     "loesung": 10,
     "typischeFehler": [
      {
@@ -131989,7 +131989,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Quadrat ist 6 cm lang und 6 cm breit.\nWie groß ist sein Flächeninhalt?",
+    "text": "Das Quadrat ist 6 cm lang und 6 cm breit.\nGib an, wie groß sein Flächeninhalt ist.",
     "loesung": 36,
     "typischeFehler": [
      {
@@ -132152,7 +132152,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt ein Beet im Burggarten.\nDas Beet ist 9 m lang und 4 m breit.\nWie groß ist das Beet?",
+    "text": "Der Plan zeigt ein Beet im Burggarten.\nDas Beet ist 9 m lang und 4 m breit.\nGib an, wie groß das Beet ist.",
     "loesung": 36,
     "typischeFehler": [
      {
@@ -132225,7 +132225,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Quadrat ist 8 cm lang und 8 cm breit.\nWie lang ist sein Umfang?",
+    "text": "Das Quadrat ist 8 cm lang und 8 cm breit.\nBerechne, wie lang sein Umfang ist.",
     "loesung": 32,
     "typischeFehler": [
      {
@@ -132443,7 +132443,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Ein Rechteck ist 70 cm lang und 7 cm breit.\nA = {{a}} cm²\nu = {{b}} cm",
+    "text": "Ein Rechteck ist 70 cm lang und 7 cm breit.\nTrage die fehlenden Zahlen ein.\nA = {{a}} cm²\nu = {{b}} cm",
     "luecken": {
      "a": {
       "loesung": 490,
@@ -132492,7 +132492,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt einen Hof der Burg.\nEr ist ein Quadrat.\nWie groß ist der Hof?",
+    "text": "Der Plan zeigt einen Hof der Burg.\nEr ist ein Quadrat.\nGib an, wie groß der Hof ist.",
     "loesung": 16,
     "typischeFehler": [
      {
@@ -132561,7 +132561,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "A und B haben den gleichen Umfang.\nWelches Rechteck hat den größeren Flächeninhalt?",
+    "text": "A und B haben den gleichen Umfang.\nKreuze an, welches Rechteck den größeren Flächeninhalt hat.",
     "mehrfach": false,
     "optionen": [
      {
@@ -132685,7 +132685,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Ein Rechteck ist 70 cm lang und 20 cm breit.\nAli sagt: Der Umfang ist 90 cm.\nStimmt das?",
+    "text": "Ein Rechteck ist 70 cm lang und 20 cm breit.\nAli sagt: Der Umfang ist 90 cm.\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -132806,7 +132806,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Im Heft: Zeichne ein Rechteck, das 9 cm lang und 2 cm 5 mm breit ist. Miss alle vier Seiten. Wie viele mm ist der Umfang lang?",
+    "text": "Im Heft: Zeichne ein Rechteck, das 9 cm lang und 2 cm 5 mm breit ist. Miss alle vier Seiten. Berechne, wie viele mm der Umfang lang ist.",
     "loesung": 230,
     "typischeFehler": [
      {
@@ -132918,7 +132918,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Um den Acker kommt ein Zaun. Wie lang wird der Zaun?",
+    "text": "Um den Acker kommt ein Zaun. Berechne, wie lang der Zaun wird.",
     "loesung": 428,
     "typischeFehler": [
      {
@@ -132987,7 +132987,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Im Heft: Zeichne ein Quadrat mit der Seitenlänge 6 cm 5 mm. Miss alle vier Seiten. Wie viele mm ist der Umfang lang?",
+    "text": "Im Heft: Zeichne ein Quadrat mit der Seitenlänge 6 cm 5 mm. Miss alle vier Seiten. Berechne, wie viele mm der Umfang lang ist.",
     "loesung": 260,
     "typischeFehler": [
      {
@@ -133019,7 +133019,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Ein Rechteck ist 16 m lang und 8 m breit. Ein Quadrat hat die Seitenlänge 12 m. Beide haben den gleichen Umfang. Um wie viel m² ist das Quadrat größer?",
+    "text": "Ein Rechteck ist 16 m lang und 8 m breit. Ein Quadrat hat die Seitenlänge 12 m. Beide haben den gleichen Umfang. Berechne, um wie viel m² das Quadrat größer ist.",
     "loesung": 16,
     "typischeFehler": [
      {
@@ -133054,7 +133054,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck ist 12 cm² groß und 6 cm lang.\nWie breit ist es?",
+    "text": "Das Rechteck ist 12 cm² groß und 6 cm lang.\nGib an, wie breit es ist.",
     "loesung": 2,
     "typischeFehler": [
      {
@@ -133128,7 +133128,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck hat einen Umfang von 20 cm.\nEs ist 6 cm lang.\nWie breit ist es?",
+    "text": "Das Rechteck hat einen Umfang von 20 cm.\nEs ist 6 cm lang.\nGib an, wie breit es ist.",
     "loesung": 4,
     "typischeFehler": [
      {
@@ -133204,7 +133204,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt ein Beet.\nEs ist 6 m lang und 2 m breit.\nUm das Beet kommt ein Zaun.\nWie lang ist der Zaun?",
+    "text": "Der Plan zeigt ein Beet.\nEs ist 6 m lang und 2 m breit.\nUm das Beet kommt ein Zaun.\nBerechne, wie lang der Zaun ist.",
     "loesung": 16,
     "typischeFehler": [
      {
@@ -133277,7 +133277,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Quadrat hat einen Umfang von 12 cm.\nWie lang ist eine Seite?",
+    "text": "Das Quadrat hat einen Umfang von 12 cm.\nBerechne, wie lang eine Seite ist.",
     "loesung": 3,
     "typischeFehler": [
      {
@@ -133328,7 +133328,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Burghof ist 7 m lang und 5 m breit.\nEr wird mit Platten belegt.\nJede Platte ist 1 m² groß.\nWie viele Platten braucht man?",
+    "text": "Der Burghof ist 7 m lang und 5 m breit.\nEr wird mit Platten belegt.\nJede Platte ist 1 m² groß.\nBerechne, wie viele Platten man braucht.",
     "loesung": 35,
     "typischeFehler": [
      {
@@ -133402,7 +133402,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck ist 28 cm² groß und 4 cm breit.\nWie lang ist es?",
+    "text": "Das Rechteck ist 28 cm² groß und 4 cm breit.\nBerechne, wie lang es ist.",
     "loesung": 7,
     "typischeFehler": [
      {
@@ -133472,7 +133472,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Das Rechteck hat A = 66 cm².\nEs ist a = 11 cm lang.\nWie breit ist es?",
+    "text": "Das Rechteck hat A = 66 cm².\nEs ist a = 11 cm lang.\nGib an, wie breit es ist.",
     "loesung": 6,
     "typischeFehler": [
      {
@@ -133542,7 +133542,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Garten ist 12 m lang und 3 m breit.\nUm den Garten kommt ein Zaun.\nDas Tor ist 2 m breit und braucht keinen Zaun.\nWie viel m Zaun braucht man?",
+    "text": "Der Garten ist 12 m lang und 3 m breit.\nUm den Garten kommt ein Zaun.\nDas Tor ist 2 m breit und braucht keinen Zaun.\nBerechne, wie viel m Zaun man braucht.",
     "loesung": 28,
     "typischeFehler": [
      {
@@ -133615,7 +133615,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Ein Rechteck hat A = 250 cm² und ist 50 cm lang.\nWie breit ist es?",
+    "text": "Ein Rechteck hat A = 250 cm² und ist 50 cm lang.\nGib an, wie breit es ist.",
     "loesung": 5,
     "typischeFehler": [
      {
@@ -133647,7 +133647,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt einen quadratischen Platz.\nSein Umfang ist 28 m.\nWie groß ist der Platz?",
+    "text": "Der Plan zeigt einen quadratischen Platz.\nSein Umfang ist 28 m.\nGib an, wie groß der Platz ist.",
     "loesung": 49,
     "typischeFehler": [
      {
@@ -133698,7 +133698,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Ein Feld ist 30 m lang und 30 m breit.\nAuf 1 m² wachsen 2 Kohlköpfe.\nWie viele Kohlköpfe wachsen auf dem Feld?",
+    "text": "Ein Feld ist 30 m lang und 30 m breit.\nAuf 1 m² wachsen 2 Kohlköpfe.\nBerechne, wie viele Kohlköpfe auf dem Feld wachsen.",
     "loesung": 1800,
     "typischeFehler": [
      {
@@ -133731,7 +133731,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "Ein Quadrat hat den Umfang 24 cm.\nTom sagt: Dann ist sein Flächeninhalt 24 cm².\nStimmt das?",
+    "text": "Ein Quadrat hat den Umfang 24 cm.\nTom sagt: Dann ist sein Flächeninhalt 24 cm².\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -133778,7 +133778,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Ein Grundstück ist 252 m² groß und 18 m lang. Wie breit ist es?",
+    "text": "Ein Grundstück ist 252 m² groß und 18 m lang. Gib an, wie breit es ist.",
     "loesung": 14,
     "typischeFehler": [
      {
@@ -133845,7 +133845,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Um einen Garten kommt ein Zaun. Das Tor ist 3 m breit. Wie viel m Zaun braucht man?",
+    "text": "Um einen Garten kommt ein Zaun. Das Tor ist 3 m breit. Berechne, wie viel m Zaun man braucht.",
     "loesung": 77,
     "typischeFehler": [
      {
@@ -133916,7 +133916,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Ein Zimmer wird mit Teppichfliesen ausgelegt. Eine Fliese ist 50 cm lang und 50 cm breit. Wie viele Fliesen braucht man?",
+    "text": "Ein Zimmer wird mit Teppichfliesen ausgelegt. Eine Fliese ist 50 cm lang und 50 cm breit. Berechne, wie viele Fliesen man braucht.",
     "loesung": 72,
     "typischeFehler": [
      {
@@ -133991,7 +133991,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Ein Quadrat hat den Umfang 48 m. Wie groß ist sein Flächeninhalt?",
+    "text": "Ein Quadrat hat den Umfang 48 m. Gib an, wie groß sein Flächeninhalt ist.",
     "loesung": 144,
     "typischeFehler": [
      {
@@ -134023,7 +134023,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Ein Rechteck hat den Umfang 72 cm und ist 20 cm lang. Wie groß ist sein Flächeninhalt?",
+    "text": "Ein Rechteck hat den Umfang 72 cm und ist 20 cm lang. Gib an, wie groß sein Flächeninhalt ist.",
     "loesung": 320,
     "typischeFehler": [
      {
@@ -134096,7 +134096,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Welche Rechtecke haben den Flächeninhalt 48 cm²? Kreuze alle Rechnungen an, die passen.",
+    "text": "Kreuze alle Rechtecke an, die den Flächeninhalt 48 cm² haben. Kreuze alle Rechnungen an, die passen.",
     "mehrfach": true,
     "optionen": [
      {
@@ -134136,7 +134136,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Figur besteht aus zwei Teilflächen.\nWie groß ist die ganze Figur?",
+    "text": "Die Figur besteht aus zwei Teilflächen.\nGib an, wie groß die ganze Figur ist.",
     "loesung": 8,
     "typischeFehler": [
      {
@@ -134196,7 +134196,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Figur besteht aus zwei Teilflächen.\nWie groß ist die ganze Figur?",
+    "text": "Die Figur besteht aus zwei Teilflächen.\nGib an, wie groß die ganze Figur ist.",
     "loesung": 10,
     "typischeFehler": [
      {
@@ -134331,7 +134331,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Figur besteht aus drei Teilflächen.\nWie groß ist die ganze Figur?",
+    "text": "Die Figur besteht aus drei Teilflächen.\nGib an, wie groß die ganze Figur ist.",
     "loesung": 7,
     "typischeFehler": [
      {
@@ -134398,7 +134398,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt den Kräutergarten der Burg.\nEr besteht aus zwei Teilflächen.\nWie groß ist der Garten?",
+    "text": "Der Plan zeigt den Kräutergarten der Burg.\nEr besteht aus zwei Teilflächen.\nGib an, wie groß der Garten ist.",
     "loesung": 20,
     "typischeFehler": [
      {
@@ -134458,7 +134458,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Die Treppe besteht aus drei Teilflächen.\nWie groß ist sie?",
+    "text": "Die Treppe besteht aus drei Teilflächen.\nGib an, wie groß sie ist.",
     "loesung": 12,
     "typischeFehler": [
      {
@@ -134525,7 +134525,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Figur?\nZerlege sie in Rechtecke.",
+    "text": "Gib an, wie groß die Figur ist.\nZerlege sie in Rechtecke.",
     "loesung": 16,
     "typischeFehler": [
      {
@@ -134584,7 +134584,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Figur?\nZerlege sie in Rechtecke.",
+    "text": "Gib an, wie groß die Figur ist.\nZerlege sie in Rechtecke.",
     "loesung": 6,
     "typischeFehler": [
      {
@@ -134643,7 +134643,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Der Plan zeigt den Burghof.\nWie groß ist er?",
+    "text": "Der Plan zeigt den Burghof.\nGib an, wie groß er ist.",
     "loesung": 18,
     "typischeFehler": [
      {
@@ -134709,7 +134709,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Treppe?",
+    "text": "Gib an, wie groß die Treppe ist.",
     "loesung": 12,
     "typischeFehler": [
      {
@@ -134775,7 +134775,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Aus dem Rechteck ist ein Stück ausgeschnitten.\nWie groß ist die Fläche jetzt?",
+    "text": "Aus dem Rechteck ist ein Stück ausgeschnitten.\nGib an, wie groß die Fläche jetzt ist.",
     "loesung": 40,
     "typischeFehler": [
      {
@@ -134836,7 +134836,7 @@
      "kommunizieren"
     ],
     "format": "auswahl",
-    "text": "Noah sagt: Die Figur ist 29 cm² groß.\nStimmt das?",
+    "text": "Noah sagt: Die Figur ist 29 cm² groß.\nBeurteile die Aussage.",
     "mehrfach": false,
     "optionen": [
      {
@@ -134913,7 +134913,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Fläche? Zerlege sie in zwei Rechtecke.",
+    "text": "Gib an, wie groß die Fläche ist. Zerlege sie in zwei Rechtecke.",
     "loesung": 307,
     "typischeFehler": [
      {
@@ -135012,7 +135012,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Fläche? Ergänze sie zu einem Rechteck und ziehe das fehlende Stück ab.",
+    "text": "Gib an, wie groß die Fläche ist. Ergänze sie zu einem Rechteck und ziehe das fehlende Stück ab.",
     "loesung": 494,
     "typischeFehler": [
      {
@@ -135112,7 +135112,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Aus einer Platte ist ein Rechteck ausgeschnitten. Wie groß ist die Fläche, die übrig bleibt?",
+    "text": "Aus einer Platte ist ein Rechteck ausgeschnitten. Gib an, wie groß die Fläche ist, die übrig bleibt.",
     "loesung": 570,
     "typischeFehler": [
      {
@@ -135212,7 +135212,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Fläche?",
+    "text": "Gib an, wie groß die Fläche ist.",
     "loesung": 186,
     "typischeFehler": [
      {
@@ -135316,7 +135316,7 @@
      "kommunizieren"
     ],
     "format": "zahl",
-    "text": "Wie groß ist die Fläche? Rechne zuerst die fehlende Seite aus.",
+    "text": "Gib an, wie groß die Fläche ist. Rechne zuerst die fehlende Seite aus.",
     "loesung": 192,
     "typischeFehler": [
      {
@@ -135417,7 +135417,7 @@
      "kommunizieren"
     ],
     "format": "groesse",
-    "text": "Ein Grundstück hat diese Form. Wie groß ist es? Wähle eine passende Einheit.",
+    "text": "Ein Grundstück hat diese Form. Gib an, wie groß es ist. Wähle eine passende Einheit.",
     "groesse": "flaeche",
     "loesung": 400000000,
     "einheit": "m²",
@@ -135591,7 +135591,7 @@
      "kommunizieren"
     ],
     "format": "luecken",
-    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nErgänze die fehlende Zahl.\n1⁄2 = {{a}}⁄4",
+    "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nTrage die fehlende Zahl ein.\n1⁄2 = {{a}}⁄4",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -138465,7 +138465,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Schau auf die Zahlengerade.\nErgänze die fehlende Zahl.\n({{a}}) : 3 = −4",
+    "text": "Schau auf die Zahlengerade.\nTrage die fehlende Zahl ein.\n({{a}}) : 3 = −4",
     "luecken": {
      "a": {
       "loesung": -12,

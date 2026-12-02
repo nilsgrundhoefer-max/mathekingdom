@@ -8,6 +8,17 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.92 vom 02.12.2026
+
+### Schüler
+
+- In Klasse 5 beginnt jeder Auftrag mit einem Verb wie „Berechne“, „Kreuze an“ oder „Gib an“. Fragen wie „Wie viele sind es?“ gibt es dort nicht mehr.
+- Auf Bronze und Silber heißt es „Trage die fehlende Zahl ein.“ statt „Ergänze“.
+
+### Lehrkraft
+
+- Operator am Satzanfang in Klasse 5 nachgezogen (ADR 0075). Die Kennungen der Aufgaben bleiben gleich, nur der Wortlaut ändert sich. Die Poolprüfung prüft das jetzt auch für Klasse 5.
+
 ## 0.91 vom 02.12.2026
 
 ### Schüler

@@ -122,7 +122,7 @@ export function messenUndZeichnen() {
     () => { const g = zehn(10, 16); return drehen(Z(`Zeichne einen Winkel von ${g}°.`, 'Drehe den zweiten Schenkel.'), 'F', g, h3('Der Winkel ist stumpf.', 'Er ist größer als eine Heftecke.', 'Suche die Zahl auf der richtigen Skala.')); },
     () => { const g = suche(() => zehn(2, 16), (x) => x !== 90); return drehen(Z(`Zeichne einen Winkel von ${g}°.`), 'F', g, h3('Beginne am festen Schenkel bei 0.', 'Zähle auf der Skala in Zehnerschritten.', 'Drehe bis zu der gesuchten Zahl.')); },
     () => drehen(Z('Zeichne einen rechten Winkel.', 'Drehe dazu den zweiten Schenkel.'), 'F', 90, h3('Ein rechter Winkel hat 90°.', 'Die 90 steht oben in der Mitte.', 'Drehe den Schenkel bis zur 90.')),
-    () => { const g = zehn(11, 16); return drehen(Z(`Zeichne einen stumpfen Winkel von ${g}°.`, 'Prüfe danach: Ist er größer als eine Heftecke?'), 'F', g, h3('Ein stumpfer Winkel ist größer als 90°.', 'Die beiden Skalen haben verschiedene Zahlen.', 'Nimm die Skala, die am festen Schenkel bei 0 beginnt.')); },
+    () => { const g = zehn(11, 16); return drehen(Z(`Zeichne einen stumpfen Winkel von ${g}°.`, 'Lege danach eine Heftecke an.', 'Der Winkel muss größer sein.'), 'F', g, h3('Ein stumpfer Winkel ist größer als 90°.', 'Die beiden Skalen haben verschiedene Zahlen.', 'Nimm die Skala, die am festen Schenkel bei 0 beginnt.')); },
     () => { const g = zehn(5, 8); return drehen(Z(`Zeichne einen spitzen Winkel von ${g}°.`), 'F', g, h3('Ein spitzer Winkel ist kleiner als 90°.', 'Suche die Zahl am Rand des Geodreiecks.', 'Drehe den Schenkel bis dorthin.')); },
   ]);
   sechs(W2, 'G', [

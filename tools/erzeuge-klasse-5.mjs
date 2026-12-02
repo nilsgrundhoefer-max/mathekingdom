@@ -9,6 +9,7 @@ import { kapitel } from './jahresplan-klasse-5.mjs';
 import { grundwoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
 import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
+import { stelleAufgabeUm } from './operator.mjs';
 import { datenUndDiagramme } from './aufgaben/5-1-daten.mjs';
 import { zahlenstrahlUndStellenwerte } from './aufgaben/5-2-1-zahlenstrahl.mjs';
 import { grosseZahlen } from './aufgaben/5-2-2-grosse-zahlen.mjs';
@@ -101,6 +102,8 @@ const ERZEUGER = [
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
+// Operator am Satzanfang auch in Klasse 5 (ADR 0075): Fragen werden zu Aufträgen, Kennungen bleiben.
+{ const offen = []; for (const a of aufgaben) stelleAufgabeUm(a, offen); if (offen.length) throw new Error(`Operator fehlt:\n${offen.join('\n')}`); }
 
 const pool = {
   version: 3,
