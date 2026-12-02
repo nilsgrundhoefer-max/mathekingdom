@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const wurzel = new URL('../', import.meta.url);
-const pools = [5, 6, 7, 8].map((k) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${k}.json`, wurzel), 'utf8')));
+const pools = [5, 6, 7, 8, 9].map((k) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${k}.json`, wurzel), 'utf8')));
 
 const eingang = `
 import stil from './src/schueler/stil.css';

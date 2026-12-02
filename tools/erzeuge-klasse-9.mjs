@@ -1,0 +1,50 @@
+// Erzeugt aufgabenpool/klasse-9.json.
+// Aufruf: node tools/erzeuge-klasse-9.mjs
+// Wie in den Klassen 5 bis 8: fester Zufall, jedes Unterkapitel mit eigenem Erzeuger in tools/aufgaben/ und eigener Saat.
+
+import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { kapitel } from './jahresplan-klasse-9.mjs';
+import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
+import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
+import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
+import { potenzen9 } from './aufgaben/9-1-potenzen.mjs';
+import { wurzeln9 } from './aufgaben/9-1-wurzeln.mjs';
+import { rechnen9 } from './aufgaben/9-1-rechnen.mjs';
+
+const ERZEUGER = [
+  // Kapitel 1 (ADR 0078)
+  [91191191, potenzen9],
+  [91391391, wurzeln9],
+  [91591591, rechnen9],
+];
+for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+{ const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
+
+// Vorstufe (ADR 0037): Eine Brücke darf zu einem Lernziel aus einer früheren Klassenstufe führen. Die Aufgaben dieser Lernziele
+// (Niveaustufen F, G und M) liegen als Kopie im Pool. Zuerst müssen deshalb die Pools der Klassen 5 bis 8 erzeugt sein (npm run pool).
+const mitAufgaben = new Set(aufgaben.map((a) => a.lernziel));
+const fremd = [...new Set(kapitel.flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).filter((l) => mitAufgaben.has(l.id)).flatMap((l) => l.voraussetzungen).filter((id) => !id.startsWith('9.')))].sort();
+const frueher = [5, 6, 7, 8].map((k) => JSON.parse(readFileSync(new URL(`../aufgabenpool/klasse-${k}.json`, import.meta.url), 'utf8')));
+const lernzieleFrueher = new Map(frueher.flatMap((p) => p.kapitel).flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).map((l) => [l.id, l]));
+const vorstufe = {
+  klassenstufen: [5, 6, 7, 8],
+  lernziele: fremd.map((id) => ({ id, text: lernzieleFrueher.get(id).text, ...(lernzieleFrueher.get(id).merkzettel && { merkzettel: lernzieleFrueher.get(id).merkzettel }) })),
+  // Worterklärung am Wort (ADR 0056): die Wortspeicher und Grundwörter der früheren Klassen, jedes Wort einmal (die jüngste Klasse zuerst).
+  woerter: fruehereWoerter([frueher[3], frueher[2], frueher[1], frueher[0]]),
+  aufgaben: frueher.flatMap((p) => p.aufgaben).filter((a) => fremd.includes(a.lernziel) && a.niveau !== 'E'),
+};
+
+const pool = {
+  version: 3,
+  klassenstufe: 9,
+  quelle: 'Bildungsplan 2016 Baden-Württemberg, Kapitelfolge nach Schnittpunkt Mathematik 9, Differenzierende Ausgabe (Klett)',
+  fehlvorstellungen,
+  kompetenzen: KOMPETENZEN,
+  kapitel,
+  grundwoerter: grundwoerter[9] ?? [],
+  aufgaben,
+  vorstufe,
+};
+mkdirSync(new URL('../aufgabenpool/', import.meta.url), { recursive: true });
+writeFileSync(new URL('../aufgabenpool/klasse-9.json', import.meta.url), JSON.stringify(pool, null, 1) + '\n');
+console.log(`${aufgaben.length} Aufgaben geschrieben, dazu ${vorstufe.aufgaben.length} Aufgaben aus Klasse 5 bis 8 für Brücken (${fremd.length} Lernziele).`);

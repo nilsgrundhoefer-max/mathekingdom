@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.95 vom 02.12.2026
+
+### Schüler
+
+- Klasse 9 ist da. Das erste Kapitel heißt „Potenzen. Wurzeln“: Potenzen, Zehnerpotenzen, Quadratwurzeln, Kubikwurzeln und n-te Wurzeln.
+- In der Term-Eingabe gibt es eine Taste √. Schreibst du √50 statt 5√2, sagt dir das Dashboard, dass du die Wurzel noch vereinfachen sollst. Das kostet keinen Versuch.
+- Wurzeln stehen mit Strich über der Zahl, wie im Heft. Beim Runden einer Wurzel ist ein Wert knapp daneben „fast richtig“.
+
+### Lehrkraft
+
+- Klasse 9 mit Jahresplan nach Schnittpunkt 9 (8 Kapitel) und Kapitel 1 „Potenzen. Wurzeln“ mit 16 Lernzielen und 384 Aufgaben (ADR 0078). 1.5 und 1.6 sind Pflicht ab M, Heron und „rational, nicht rational“ sind Abstecher.
+- F hat immer ein Bild und rechnet mit natürlichen Zahlen, E rechnet mit Variablen unter der Wurzel. Kein Taschenrechner. 12 Heftaufgaben auf M und E.
+- Zwanzig neue typische Fehler, zum Beispiel „−3² = 9“, „10⁻³ = −1000“, „√16 = 8“ und „√9 + √16 = √25“.
+- Dezimalzahlen dürfen jetzt sechs Nachkommastellen haben (für 10⁻⁵ = 0,00001).
+
 ## 0.94 vom 02.12.2026
 
 ### Schüler

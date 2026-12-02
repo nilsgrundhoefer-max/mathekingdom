@@ -444,6 +444,22 @@ _Avoid_: Viertelwert, Q1, Q3, erstes und drittes Quartil, Interquartilsabstand
 Ein Diagramm über einer Skala, das fünf Kenngrößen einer Datenreihe zeigt: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. Die **Box** reicht vom unteren bis zum oberen Quartil, der Strich in der Box ist der Zentralwert, die zwei **Antennen** reichen bis zum Minimum und zum Maximum, auch wenn ein Ausreißer dabei ist. In jedem der vier Stücke liegt etwa ein Viertel der Werte. „Boxplot zeichnen“ heißt in der App: die fünf Striche an die Skala setzen; frei gezeichnet wird im Heft.
 _Avoid_: Kastenschaubild, Kastendiagramm, Whisker, Fühler
 
+**Quadratwurzel**:
+Die nicht negative Zahl, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt: √49 = 7. Ab Klasse 9 Kapitel 1. Die Wurzel ist immer positiv; x² = a mit zwei Lösungen kommt erst in Kapitel 2. Die Zahl unter der Wurzel heißt **Radikand**; im Text steht ein Strich über ihr wie im Heft. Kubikwurzel (∛27 = 3) und n-te Wurzel (⁵√32 = 2) tragen den **Wurzelexponenten** klein links oben.
+_Avoid_: Wurzel ziehen als Name der Zahl, Grundzahl, Basis (für den Radikanden)
+
+**Fertig vereinfacht (Wurzel)**:
+Ein Term mit Wurzeln ist fertig, wenn unter keiner Wurzel mehr eine Quadratzahl als Faktor steckt (5√2 statt √50) und gleiche Wurzeln zusammengefasst sind. Dahin führt das **teilweise Wurzelziehen**. Ein richtiger Wert, der nur nicht fertig ist, ist „Fast richtig“ und kostet keinen Versuch.
+_Avoid_: Wurzel kürzen, Wurzel auflösen
+
+**Wissenschaftliche Schreibweise**:
+Eine Zahl als Vorzahl mal Zehnerpotenz, wobei die Vorzahl mindestens 1 und kleiner als 10 ist: 3,2 · 10⁵. Bei der **technischen Schreibweise** ist die Hochzahl durch 3 teilbar, passend zu Vorsätzen wie Kilo, Mega, Milli und Mikro. Ab M in Klasse 9 Kapitel 1.
+_Avoid_: Gleitkommadarstellung, Exponentialschreibweise, E-Notation
+
+**Irrationale Zahl**:
+Eine Zahl, die sich nicht als Bruch schreiben lässt, etwa √2; ihre Dezimalzahl bricht nicht ab und ist nicht periodisch. Das Wort steht ab G. Rationale und irrationale Zahlen zusammen heißen **reell**; das Wort und ℝ stehen nur auf E.
+_Avoid_: unendliche Zahl, krumme Zahl
+
 **Diagramm**:
 Ein Bild, das Daten zeigt: Säulen-, Balken-, Streifen-, Kreis-, Bild- und Liniendiagramm und der Boxplot. Das Schulbuch der Klasse 8 nennt das „Schaubild“; in der App ist **Schaubild** nur das Bild einer Zuordnung oder Funktion. Ein **Liniendiagramm** (ab Klasse 8) verbindet Werte zu aufeinander folgenden Zeitpunkten durch Strecken und zeigt einen Verlauf. Ein **irreführendes Diagramm** lässt Unterschiede größer oder kleiner wirken, als die Zahlen sind: durch eine Achse, die nicht bei 0 beginnt, durch eine ungleiche Teilung oder durch Symbole, die in Breite und Höhe zugleich wachsen.
 _Avoid_: Schaubild (für Daten), Grafik, Chart, manipuliertes Diagramm

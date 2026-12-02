@@ -1953,6 +1953,106 @@
    "hinweis": "Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler.",
    "kind": "Du weißt jetzt: 1 ist keine Primzahl."
   },
+  "potenz-vorzeichen": {
+   "beschreibung": "Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis.",
+   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9.",
+   "kind": "Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus."
+  },
+  "hochzahl-negativ-minus": {
+   "beschreibung": "Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000).",
+   "hinweis": "Eine negative Hochzahl heißt: durch 10 teilen. 10⁻³ = 1 : 1000 = 0,001. Die Zahl bleibt positiv.",
+   "kind": "Du weißt jetzt: Eine negative Hochzahl bei 10 macht die Zahl klein und nicht negativ."
+  },
+  "wissenschaftlich-vorzahl": {
+   "beschreibung": "Schreibt in der wissenschaftlichen Schreibweise eine Vorzahl, die nicht zwischen 1 und 10 liegt (32 · 10⁴ statt 3,2 · 10⁵).",
+   "hinweis": "Vor der Zehnerpotenz steht genau eine Ziffer vor dem Komma, und sie ist nicht 0. Verschiebe das Komma und passe die Hochzahl an.",
+   "kind": "Du schreibst vor die Zehnerpotenz jetzt eine Zahl von 1 bis unter 10."
+  },
+  "vorsatz-verwechselt": {
+   "beschreibung": "Verwechselt die Vorsätze Kilo, Mega, Giga, Milli, Mikro und Nano oder ihre Zehnerpotenzen.",
+   "hinweis": "Kilo ist 10³, Mega 10⁶, Giga 10⁹. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹.",
+   "kind": "Du hältst Kilo, Mega, Milli und Mikro jetzt auseinander."
+  },
+  "wurzel-halbiert": {
+   "beschreibung": "Teilt die Zahl unter der Wurzel durch 2, statt die Wurzel zu ziehen (√16 = 8).",
+   "hinweis": "Die Wurzel ist die Zahl, die mit sich selbst malgenommen die Zahl ergibt. 8 · 8 = 64, aber 4 · 4 = 16.",
+   "kind": "Du weißt jetzt: Die Wurzel aus 16 ist 4 und nicht die Hälfte 8."
+  },
+  "wurzel-quadriert": {
+   "beschreibung": "Quadriert die Zahl, statt die Wurzel zu ziehen, oder verwechselt Wurzel und Quadrat.",
+   "hinweis": "Wurzelziehen macht das Quadrieren rückgängig. Suche die Zahl, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt.",
+   "kind": "Du ziehst jetzt die Wurzel und quadrierst nicht."
+  },
+  "wurzel-komma": {
+   "beschreibung": "Setzt beim Wurzelziehen aus einer Dezimalzahl das Komma falsch (√0,49 = 0,07, √0,9 = 0,3).",
+   "hinweis": "Mache die Probe: 0,07 · 0,07 = 0,0049. Das Ergebnis hat doppelt so viele Nachkommastellen wie die Wurzel.",
+   "kind": "Du prüfst die Wurzel aus einer Dezimalzahl jetzt mit dem Quadrat."
+  },
+  "wurzel-bruch-halb": {
+   "beschreibung": "Zieht bei einem Bruch die Wurzel nur aus dem Zähler oder nur aus dem Nenner.",
+   "hinweis": "Ziehe die Wurzel aus dem Zähler und aus dem Nenner: √(9⁄16) = 3⁄4, denn 3⁄4 · 3⁄4 = 9⁄16.",
+   "kind": "Du ziehst die Wurzel jetzt aus Zähler und Nenner."
+  },
+  "wurzel-negativ": {
+   "beschreibung": "Gibt als Quadratwurzel eine negative Zahl an oder zieht die Wurzel aus einer negativen Zahl (√(−9) = −3).",
+   "hinweis": "Die Quadratwurzel ist nie negativ. Aus einer negativen Zahl gibt es keine Quadratwurzel, denn jede Zahl mal sich selbst ist positiv oder 0.",
+   "kind": "Du weißt jetzt: Die Wurzel ist nie negativ, und aus einer negativen Zahl gibt es keine."
+  },
+  "wurzel-summe": {
+   "beschreibung": "Zieht die Wurzel aus einer Summe gliedweise oder fasst eine Summe von Wurzeln unter einer Wurzel zusammen (√9 + √16 = √25).",
+   "hinweis": "Für Plus gibt es kein Wurzelgesetz: √9 + √16 = 3 + 4 = 7, aber √25 = 5.",
+   "kind": "Du weißt jetzt: Bei Plus darfst du nicht unter eine Wurzel zusammenziehen."
+  },
+  "wurzel-zwischen-falsch": {
+   "beschreibung": "Grenzt eine Wurzel mit den Nachbarzahlen des Radikanden oder mit falschen Quadratzahlen ein.",
+   "hinweis": "Suche die Quadratzahlen direkt unter und über der Zahl. Die Wurzel liegt zwischen den Wurzeln dieser Quadratzahlen.",
+   "kind": "Du suchst jetzt die Quadratzahlen rechts und links von der Zahl."
+  },
+  "heron-mittelwert-vergessen": {
+   "beschreibung": "Nimmt beim Heron-Verfahren die Summe von Länge und Breite statt ihres Mittelwerts.",
+   "hinweis": "Die neue Länge liegt zwischen der alten Länge und der alten Breite. Teile ihre Summe durch 2.",
+   "kind": "Du teilst die Summe von Länge und Breite jetzt durch 2."
+  },
+  "rational-verwechselt": {
+   "beschreibung": "Hält abbrechende oder periodische Dezimalzahlen oder Wurzeln aus Quadratzahlen für irrational, oder Wurzeln aus anderen Zahlen für rational.",
+   "hinweis": "Rational ist jede Zahl, die du als Bruch schreiben kannst. Abbrechende und periodische Dezimalzahlen und √9 = 3 sind rational, √2 ist es nicht.",
+   "kind": "Du erkennst jetzt: Abbrechende und periodische Zahlen sind rational."
+  },
+  "wurzel-mal-plus": {
+   "beschreibung": "Addiert beim Multiplizieren oder Dividieren von Wurzeln die Radikanden (√2 · √8 = √10).",
+   "hinweis": "Unter der gemeinsamen Wurzel steht dieselbe Rechenart: √2 · √8 = √(2 · 8) = √16 = 4.",
+   "kind": "Du nimmst unter der Wurzel jetzt mal und rechnest nicht plus."
+  },
+  "wurzel-radikand-addiert": {
+   "beschreibung": "Addiert beim Zusammenfassen gleicher Wurzeln auch die Radikanden (3√2 + 4√2 = 7√4).",
+   "hinweis": "Fasse Wurzeln wie gleiche Gegenstände zusammen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2 sind 7 Wurzeln aus 2.",
+   "kind": "Du lässt beim Zusammenfassen die Zahl unter der Wurzel jetzt gleich."
+  },
+  "wurzel-teilweise-quadrat": {
+   "beschreibung": "Schreibt beim teilweisen Wurzelziehen die Quadratzahl selbst vor die Wurzel (√50 = 25√2).",
+   "hinweis": "Vor die Wurzel kommt die Wurzel der Quadratzahl: √50 = √(25 · 2) = √25 · √2 = 5√2.",
+   "kind": "Du ziehst beim teilweisen Wurzelziehen jetzt die Wurzel aus der Quadratzahl."
+  },
+  "kubikwurzel-geteilt": {
+   "beschreibung": "Teilt die Zahl durch 3, statt die Kubikwurzel zu ziehen (∛27 = 9).",
+   "hinweis": "Die Kubikwurzel ist die Zahl, die dreimal mit sich selbst malgenommen die Zahl ergibt: 3 · 3 · 3 = 27.",
+   "kind": "Du weißt jetzt: Die Kubikwurzel aus 27 ist 3 und nicht 27 : 3."
+  },
+  "wurzelexponent-ignoriert": {
+   "beschreibung": "Übersieht den Wurzelexponenten und zieht die Quadratwurzel oder verwechselt die Hochzahl (⁴√16 = 4).",
+   "hinweis": "Die kleine Zahl vor dem Wurzelzeichen sagt, wie oft die Lösung als Faktor vorkommt: ⁴√16 = 2, denn 2 · 2 · 2 · 2 = 16.",
+   "kind": "Du achtest jetzt auf die kleine Zahl vor dem Wurzelzeichen."
+  },
+  "wurzel-nicht-fertig": {
+   "beschreibung": "Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18).",
+   "hinweis": "Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken.",
+   "kind": "Du suchst jetzt die größte Quadratzahl als Faktor."
+  },
+  "wurzel-teilweise-rest": {
+   "beschreibung": "Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10).",
+   "hinweis": "Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5.",
+   "kind": "Du teilst beim Zerlegen jetzt durch die Quadratzahl."
+  },
   "verhaeltnis-als-anteil": {
    "beschreibung": "Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.",
    "hinweis": "Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.",

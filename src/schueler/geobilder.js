@@ -370,7 +370,10 @@ export function linealBild(b) {
   svg.append(s('text', { x: X(b.lang) + 4, y: yL + 57, 'text-anchor': 'end', class: 'cmwort' }, 'cm'));
   svg.append(s('line', { x1: X(b.von), y1: yS, x2: X(b.bis), y2: yS, class: 'strecke' }),
     s('line', { x1: X(b.von), y1: yS - 9, x2: X(b.von), y2: yL, class: 'streckenende' }), s('line', { x1: X(b.bis), y1: yS - 9, x2: X(b.bis), y2: yL, class: 'streckenende' }),
-    s('text', { x: X(b.von), y: yS - 14, 'text-anchor': 'middle', class: 'punktname' }, b.namen?.[0] ?? 'A'), s('text', { x: X(b.bis), y: yS - 14, 'text-anchor': 'middle', class: 'punktname' }, b.namen?.[1] ?? 'B'));
+    // Klasse 9 (ADR 0078): Bei einer sehr kurzen Strecke (1 mm) rücken A nach links und B nach rechts, damit sie sich nicht überdecken.
+    ...(() => { const eng = X(b.bis) - X(b.von) < 24; return [
+      s('text', { x: X(b.von) - (eng ? 3 : 0), y: yS - 14, 'text-anchor': eng ? 'end' : 'middle', class: 'punktname' }, b.namen?.[0] ?? 'A'),
+      s('text', { x: X(b.bis) + (eng ? 3 : 0), y: yS - 14, 'text-anchor': eng ? 'start' : 'middle', class: 'punktname' }, b.namen?.[1] ?? 'B')]; })());
   return h('figure', { class: 'datenbild geobild' }, svg);
 }
 
