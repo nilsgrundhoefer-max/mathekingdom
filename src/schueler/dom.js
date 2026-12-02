@@ -58,7 +58,7 @@ export function mitPeriode(text) {
     ? Object.assign(document.createElement('span'), { className: 'periode', textContent: t.replace(/\u0305/g, '') }) : t));
 }
 // Version 0.65: Ein Index im Text („h_c“, die Höhe auf c) wird tiefgestellt gezeichnet. In Auswahllisten und Zeichnungen bleibt er Text.
-const INDEX = /(?<![A-Za-zÄÖÜäöüß0-9_])([A-Za-zα-ω])_([a-z0-9])(?![A-Za-zÄÖÜäöüß0-9_])/g;
+const INDEX = /(?<![A-Za-zÄÖÜäöüß0-9_])([A-Za-zα-ω])_([a-zK0-9])(?![A-Za-zÄÖÜäöüß0-9_])/g;
 export function mitIndex(text) {
   const teile = [];
   let ende = 0;

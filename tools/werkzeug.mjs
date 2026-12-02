@@ -385,6 +385,13 @@ const KIND = {
   'wuerfel-verdeckt': 'Du zählst jetzt auch verdeckte Würfel mit.',
   'netz-ecken-gezaehlt': 'Du zählst Ecken jetzt am fertigen Körper und nicht im Netz.',
   'prisma-pyramide': 'Du hältst Prisma und Pyramide jetzt auseinander.',
+  'prisma-grundflaeche-vergessen': 'Du denkst beim Oberflächeninhalt jetzt an beide Grundflächen.',
+  'prisma-mantel-teil': 'Du nimmst für den Mantel jetzt alle Seitenflächen.',
+  'prisma-hoehe-verwechselt': 'Du hältst die Körperhöhe und die Höhe in der Grundfläche jetzt auseinander.',
+  'prisma-grundflaeche-unten': 'Du erkennst die Grundfläche jetzt auch bei einem liegenden Prisma.',
+  'prisma-dreieck-halb': 'Du denkst beim Dreieck jetzt an das Halbieren.',
+  'prisma-netz-gespiegelt': 'Du prüfst jetzt die Lage der Grundfläche im Netz.',
+  'prisma-klebeflaeche': 'Du lässt bei zusammengesetzten Körpern jetzt die Klebefläche weg.',
   'name-nach-seitenflaeche': 'Du benennst den Körper jetzt nach seiner Grundfläche.',
   'gegenueber-benachbart': 'Du findest gegenüberliegende Flächen jetzt sicher.',
   'runde-koerper-zaehlen': 'Du zählst Flächen und Kanten an runden Körpern jetzt richtig.',
@@ -788,6 +795,14 @@ export const fehlvorstellungen = {
   'wuerfel-verdeckt': fv('Zählt bei Würfelbauten nur die sichtbaren Würfel und vergisst verdeckte Würfel darunter oder dahinter.', 'Zähle Schicht für Schicht. Ein Würfel oben braucht einen Würfel darunter.'),
   'netz-ecken-gezaehlt': fv('Zählt Ecken oder Kanten im Netz statt am gefalteten Körper.', 'Beim Falten treffen sich mehrere Ecken des Netzes in einer Ecke des Körpers.'),
   'prisma-pyramide': fv('Verwechselt Prisma (zwei gleiche Vielecke, Rechtecke an den Seiten) und Pyramide (ein Vieleck, Dreiecke bis zur Spitze).', 'Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma.'),
+  // Klasse 8, Kapitel 6 (ADR 0076): Prismen.
+  'prisma-grundflaeche-vergessen': fv('Vergisst beim Oberflächeninhalt des Prismas eine oder beide Grundflächen (rechnet G + M oder nur M).', 'Ein Prisma hat zwei Grundflächen. Zum Mantel kommen beide dazu: O = 2 · G + M.'),
+  'prisma-mantel-teil': fv('Nimmt für den Mantel nur eine Seitenfläche oder nicht alle Seitenflächen.', 'Der Mantel besteht aus allen Seitenflächen. Zusammen sind sie ein Rechteck: so lang wie der Umfang der Grundfläche, so hoch wie das Prisma.'),
+  'prisma-hoehe-verwechselt': fv('Verwechselt die Körperhöhe des Prismas mit der Höhe in der Grundfläche.', 'Die Höhe h gehört zur Grundfläche, zum Beispiel zum Dreieck. Die Körperhöhe ist der Abstand der beiden Grundflächen.'),
+  'prisma-grundflaeche-unten': fv('Hält bei einem liegenden Prisma die Fläche, auf der es liegt, für die Grundfläche.', 'Die Grundflächen sind die zwei gleichen Flächen, die sich gegenüberliegen. Ein Prisma kann auch auf einer Seitenfläche liegen.'),
+  'prisma-dreieck-halb': fv('Vergisst bei der Grundfläche das Halbieren (Dreieck, Trapez) oder halbiert an der falschen Stelle.', 'Ein Dreieck ist ein halbes Rechteck: Grundseite mal Höhe, dann durch 2. Erst danach kommt die Körperhöhe.'),
+  'prisma-netz-gespiegelt': fv('Erkennt nicht, dass eine Grundfläche im Netz falsch herum oder an der falschen Stelle liegt.', 'Falte das Netz in Gedanken. Jede Seite der Grundfläche muss auf die Seitenfläche mit derselben Breite treffen.'),
+  'prisma-klebeflaeche': fv('Zählt bei zusammengesetzten Körpern die Klebefläche zur Oberfläche oder zieht sie nur einmal ab.', 'Wo zwei Körper aneinanderstoßen, liegt keine Fläche außen. Zur Oberfläche gehört nur, was du von außen anfassen kannst.'),
   'name-nach-seitenflaeche': fv('Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche.', 'Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken.'),
   'gegenueber-benachbart': fv('Hält im Würfelnetz benachbarte Flächen für gegenüberliegend.', 'Zwei Flächen, die eine Kante gemeinsam haben, liegen nebeneinander. Gegenüber liegt die Fläche, die die andere nicht berührt.'),
   'runde-koerper-zaehlen': fv('Zählt bei Zylinder und Kegel die gekrümmte Fläche oder die Kreislinien nicht mit oder hält die Spitze für eine Kante.', 'Eine gekrümmte Fläche ist auch eine Fläche. Eine Kante ist dort, wo zwei Flächen zusammenstoßen.'),
@@ -1419,9 +1434,9 @@ export const KOMPETENZEN = {
 };
 // Lernziele, deren Aufgaben im Kern eine andere Kompetenz als das Rechnen verlangen.
 const KOMPETENZ_LERNZIEL = {
-  kommunizieren: ['7.8.1-Z1', '7.8.3-N1', '7.7.6-D1', '7.7.6-D2', '7.7.X1-B1', '7.6.5-D1', '6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
-  modellieren: ['7.8.1-Z2', '7.7.3-S2', '7.7.4-W2', '7.7.X2-A1', '7.6.2-R2', '7.6.X1-S1', '7.6.4-U1', '7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
-  'probleme-loesen': ['7.8.X1-K1', '6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
+  kommunizieren: ['8.6.1-P1', '8.6.1-P2', '8.6.2-N1', '8.6.2-N2', '8.6.4-S1', '8.6.4-S2', '7.8.1-Z1', '7.8.3-N1', '7.7.6-D1', '7.7.6-D2', '7.7.X1-B1', '7.6.5-D1', '6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
+  modellieren: ['8.6.3-O2', '8.6.5-V2', '7.8.1-Z2', '7.7.3-S2', '7.7.4-W2', '7.7.X2-A1', '7.6.2-R2', '7.6.X1-S1', '7.6.4-U1', '7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
+  'probleme-loesen': ['8.6.X1-K1', '8.6.X2-G1', '7.8.X1-K1', '6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
   argumentieren: ['7.8.2-L2', '7.8.3-N2', '7.7.2-V1', '7.7.5-R2', '7.6.1-P1', '7.6.3-A1', '7.6.4-U2', '7.6.5-D2', '6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
 };
 // Nachweisarten, die eine echte Suche oder ein Knobeln verlangen (Ziffernrätsel, größte Zahl, Zahlen zwischen …).

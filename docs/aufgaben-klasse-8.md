@@ -1,10 +1,10 @@
 # Aufgaben Klasse 8: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1656 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1944 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1656).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1944).
 
 ## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
 
@@ -5616,6 +5616,1062 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus Kₙ = K₀ · qⁿ wird K₀ = K
   - ☑ Ben hat die 1 im Zinsfaktor vergessen. Richtig ist 5000 € · 1,03⁴.
   - ☐ Ben hat das Komma falsch gesetzt. Richtig ist 5000 € · 1,3⁴.
 
+## 8.6.1-P1: Ich kann Prismen von anderen Körpern unterscheiden und ihre Grundfläche erkennen.
+
+Grundlage, die F übt: An Bildern von Körpern die zwei gleichen Flächen suchen und Prisma, Pyramide und Zylinder unterscheiden
+
+Baut auf: 6.3.4-P1 (Ich kann Prismen erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.), 6.3.5-Y1 (Ich kann Pyramiden erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Prisma hat zwei gleiche Flächen, die sich gegenüberliegen. *Beispiel:* Eine Pyramide hat eine Spitze. Ein Prisma hat keine Spitze. *Lösungsschritt:* Suche die zwei gleichen Flächen. Prüfe dann: Sind alle anderen Flächen Rechtecke?
+
+- `01` AFB I · _Kommunizieren_ · Kreuze das Prisma an.
+  - ☐ A _(Bild: koerper)_
+  - ☑ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `02` AFB I · _Kommunizieren_ · Zwei Körper sind Prismen. / Ein Körper ist kein Prisma. / Kreuze ihn an.
+  - ☑ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `03` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Kreuze an, welche Form die Grundfläche hat. _(Bild: koerper)_
+  - ☐ Rechteck
+  - ☐ Dreieck
+  - ☑ Fünfeck
+- `04` AFB I · _Kommunizieren_ · Kreuze das Prisma mit einem Dreieck als Grundfläche an.
+  - ☑ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `05` AFB II · _Kommunizieren_ · Ein Türkeil hat die Form wie im Bild. / Kreuze den Namen von dem Körper an. _(Bild: koerper)_
+  - ☑ Prisma
+  - ☐ Pyramide
+  - ☐ Zylinder
+- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Ben sagt: „Der Körper ist ein Prisma.“ / Beurteile die Aussage. _(Bild: koerper)_
+  - ☐ Falsch. / Der Körper hat eine Spitze. / Er ist eine Pyramide.
+  - ☑ Stimmt. / Der Körper hat zwei gleiche Grundflächen. / Sie liegen sich gegenüber.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Prisma hat zwei gleiche Flächen, die sich gegenüberliegen. *Beispiel:* Eine Pyramide hat eine Spitze. Ein Prisma hat keine Spitze. *Lösungsschritt:* Suche die zwei gleichen Flächen. Prüfe dann: Sind alle anderen Flächen Rechtecke?
+
+- `01` AFB I · _Kommunizieren_ · Kreuze alle Prismen an.
+  - ☑ A _(Bild: koerper)_
+  - ☑ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+  - ☐ D _(Bild: koerper)_
+- `02` AFB I · _Kommunizieren_ · Das Prisma liegt auf einer Seitenfläche. / Kreuze an, welche Form die Grundfläche hat. _(Bild: koerper)_
+  - ☐ Dreieck
+  - ☑ Trapez
+  - ☐ Rechteck
+- `03` AFB II · _Kommunizieren_ · Eine Aussage stimmt für jedes Prisma. / Kreuze sie an.
+  - ☑ Die zwei Grundflächen sind gleich und liegen sich gegenüber.
+  - ☐ Alle Seitenflächen treffen sich oben in einer Spitze.
+  - ☐ Die Grundfläche ist immer die Fläche unten.
+- `04` AFB I · _Kommunizieren_ · Kreuze das Prisma mit einem Trapez als Grundfläche an.
+  - ☐ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☑ C _(Bild: koerper)_
+- `05` AFB II · _Kommunizieren_ · Ein Gegenstand hat die Form von einem Prisma. / Kreuze ihn an.
+  - ☐ ein Partyhut
+  - ☐ ein Fußball
+  - ☑ ein Zelt mit dreieckigem Eingang
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Elif sagt: „Ein Würfel ist auch ein Prisma.“ / Beurteile die Aussage.
+  - ☑ Stimmt. / Ein Würfel hat zwei gleiche Quadrate als Grundflächen. / Die Seitenflächen sind Rechtecke.
+  - ☐ Falsch. / Ein Prisma hat immer Dreiecke als Grundflächen.
+  - ☐ Falsch. / Ein Würfel hat sechs Flächen. / Ein Prisma hat nur fünf.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Prisma hat zwei gleiche Vielecke als Grundflächen und nur Rechtecke als Seitenflächen. *Lösungsschritt:* Die Grundfläche darf viele Ecken haben, auch eine L-Form.
+
+- `01` AFB I · _Kommunizieren_ · Kreuze alle Prismen an. / Achte auf die Grundflächen.
+  - ☐ A _(Bild: koerper)_
+  - ☑ B _(Bild: koerper)_
+  - ☑ C _(Bild: koerper)_
+  - ☐ D _(Bild: koerper)_
+- `02` AFB II · _Kommunizieren_ · Lina betrachtet das Prisma im Bild. / Gib an, wie viele Ecken die Grundfläche hat. _(Bild: koerper)_ Lösung: **6**. Typische Fehler: 12 (verdeckt-nicht-gezaehlt), 4 (prisma-grundflaeche-unten), 8 (ecken-kanten-verwechselt).
+- `03` AFB II · _Kommunizieren_ · Kreuze die Begründung an, warum ein Zylinder kein Prisma ist.
+  - ☐ Er hat zu wenige Ecken, denn ein Prisma braucht mindestens acht.
+  - ☐ Er hat oben eine Spitze.
+  - ☑ Seine Grundflächen sind Kreise und keine Vielecke. Der Mantel ist gekrümmt.
+  - ☐ Er hat keine zwei gleichen Grundflächen.
+- `04` AFB I · _Kommunizieren_ · Kreuze das Prisma an, das auf einer Seitenfläche liegt.
+  - ☑ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `05` AFB II · _Kommunizieren_ · Kreuze alle Aussagen an, die für jedes gerade Prisma stimmen.
+  - ☑ Alle Seitenflächen sind Rechtecke.
+  - ☑ Alle Seitenkanten sind gleich lang.
+  - ☐ Es gibt genau drei Seitenflächen.
+  - ☐ Die Grundfläche liegt immer unten.
+  - ☑ Die zwei Grundflächen sind deckungsgleich.
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Sara sagt: „Ein Prisma mit einem Fünfeck als Grundfläche gibt es nicht. Die Grundfläche ist immer ein Dreieck oder ein Viereck.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Mit mehr als vier Ecken wird der Körper ein Zylinder.
+  - ☐ Stimmt. Sonst wären die Seitenflächen keine Rechtecke mehr.
+  - ☐ Falsch. Die Grundfläche kann auch ein Kreis sein.
+  - ☑ Falsch. Die Grundfläche kann jedes Vieleck sein, zum Beispiel ein Fünfeck.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die zwei Grundflächen sind gleich und parallel, nur gegeneinander verschoben.
+
+- `01` AFB I · _Kommunizieren_ · Bei einem schiefen Prisma stehen die Seitenkanten schräg auf der Grundfläche. / Kreuze an, welche Form seine Seitenflächen haben.
+  - ☐ Trapeze
+  - ☐ Dreiecke
+  - ☐ immer Rechtecke
+  - ☑ Parallelogramme
+- `02` AFB II · _Kommunizieren_ · Kreuze alle Körper an, die Prismen sind.
+  - ☑ eine Säule mit einem Sechseck als Grundfläche
+  - ☑ ein Quader
+  - ☑ ein Würfel
+  - ☐ ein Zylinder
+  - ☐ ein Kegel
+- `03` AFB II · _Kommunizieren_ · Ein Prisma liegt auf einer Seitenfläche. / Kreuze an, woran du seine Grundflächen sicher erkennst.
+  - ☐ Es sind die Flächen, die im Bild vorn zu sehen sind.
+  - ☐ Die Grundfläche ist immer die Fläche, auf der der Körper liegt.
+  - ☑ Es sind die zwei gleichen Flächen, die parallel zueinander liegen.
+  - ☐ Die Grundfläche ist immer die größte Fläche.
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Lina sagt: „Bei einem Quader kann jedes Paar gegenüberliegender Flächen die Grundflächen sein.“ / Beurteile die Aussage.
+  - ☑ Stimmt. Zu jedem Paar sind die vier anderen Flächen Rechtecke.
+  - ☐ Falsch. Ein Quader ist kein Prisma und hat deshalb keine Grundfläche.
+  - ☐ Stimmt. Aber nur, wenn der Quader ein Würfel ist.
+  - ☐ Falsch. Nur die Fläche unten und die Fläche oben sind Grundflächen.
+- `05` AFB II · _Kommunizieren_ · Kreuze alle Prismen an. / Zwei Körper haben eine Grundfläche mit vielen Ecken.
+  - ☑ A _(Bild: koerper)_
+  - ☑ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+  - ☑ D _(Bild: koerper)_
+  - ☐ E _(Bild: koerper)_
+- `06` AFB III · _Kommunizieren_ · Kreuze die Begründung an, warum eine Pyramide kein Prisma ist.
+  - ☐ Ihre Grundfläche hat zu viele Ecken.
+  - ☐ Sie hat zwei Grundflächen, aber die sind verschieden groß.
+  - ☑ Sie hat nur eine Grundfläche und Dreiecke als Seitenflächen.
+  - ☐ Sie hat eine gekrümmte Fläche.
+
+## 8.6.1-P2: Ich kann die Eigenschaften von Prismen benennen: Ecken, Kanten, Flächen, Grundfläche, Mantel und Körperhöhe.
+
+Grundlage, die F übt: An einem Prisma mit dreieckiger Grundfläche Ecken, Kanten und Flächen der Reihe nach zählen
+
+Baut auf: 8.6.1-P1 (Ich kann Prismen von anderen Körpern unterscheiden und ihre Grundfläche erkennen.), 6.3.4-P1 (Ich kann Prismen erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle der Reihe nach: erst vorn, dann hinten, dann dazwischen. *Beispiel:* Dreieck als Grundfläche: 3 Ecken vorn und 3 Ecken hinten. Das sind 6 Ecken. *Lösungsschritt:* Zähle auch, was hinten verdeckt ist. Die gestrichelten Linien helfen dir.
+
+- `01` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Zähle seine Ecken. / Zähle auch, was verdeckt ist. _(Bild: koerper)_ Lösung: **6**. Typische Fehler: 3 (verdeckt-nicht-gezaehlt), 9 (ecken-kanten-verwechselt), 5 (koerper-unvollstaendig-gezaehlt).
+- `02` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Zähle seine Flächen. / Zähle auch, was verdeckt ist. _(Bild: koerper)_ Lösung: **6**. Typische Fehler: 4 (verdeckt-nicht-gezaehlt), 8 (ecken-kanten-verwechselt), 5 (verdeckt-nicht-gezaehlt).
+- `03` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Zähle seine Kanten. / Zähle auch, was verdeckt ist. _(Bild: koerper)_ Lösung: **9**. Typische Fehler: 3 (verdeckt-nicht-gezaehlt), 6 (ecken-kanten-verwechselt), 5 (koerper-unvollstaendig-gezaehlt), 8 (verdeckt-nicht-gezaehlt).
+- `04` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Ergänze die Zahlen. / Das Prisma hat ▢ Grundflächen. / Das Prisma hat ▢ Seitenflächen. _(Bild: koerper)_ Lösung: g = **2**, s = **3**
+- `05` AFB II · _Kommunizieren_ · Das Bild zeigt ein gerades Prisma. / Kreuze an, welche Form alle Seitenflächen haben. _(Bild: koerper)_
+  - ☐ Dreieck
+  - ☑ Rechteck
+  - ☐ Kreis
+- `06` AFB I · _Kommunizieren_ · Das Bild zeigt ein Prisma. / Zähle seine Ecken. / Zähle auch, was verdeckt ist. _(Bild: koerper)_ Lösung: **8**. Typische Fehler: 4 (verdeckt-nicht-gezaehlt), 12 (ecken-kanten-verwechselt), 6 (koerper-unvollstaendig-gezaehlt), 7 (verdeckt-nicht-gezaehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle erst vorn, dann hinten, dann dazwischen. *Beispiel:* Dreieck: 3 + 3 = 6 Ecken. 3 + 3 + 3 = 9 Kanten. 3 + 2 = 5 Flächen. *Lösungsschritt:* Die Flächen sind die Seitenflächen und die 2 Grundflächen.
+
+- `01` AFB I · _Kommunizieren_ · Ein Prisma hat ein Fünfeck als Grundfläche. / Ergänze die Zahlen. / Es hat ▢ Ecken. / Es hat ▢ Kanten. / Es hat ▢ Flächen. Lösung: e = **10**, k = **15**, f = **7**
+- `02` AFB I · _Kommunizieren_ · Zähle die Kanten von dem Prisma. / Zähle auch die gestrichelten Kanten. _(Bild: koerper)_ Lösung: **12**. Typische Fehler: 8 (ecken-kanten-verwechselt), 9 (verdeckt-nicht-gezaehlt), 6 (ecken-kanten-verwechselt).
+- `03` AFB II · _Kommunizieren_ · Die Ecken von dem Prisma haben Namen. / Eine Kante ist so lang wie die Körperhöhe. / Kreuze sie an. _(Bild: koerper)_
+  - ☐ DE
+  - ☑ BE
+  - ☐ CA
+- `04` AFB I · _Kommunizieren_ · Ein Prisma hat ein Achteck als Grundfläche. / Gib an, wie viele Seitenflächen es hat. Lösung: **8**. Typische Fehler: 10 (koerper-unvollstaendig-gezaehlt), 16 (ecken-kanten-verwechselt), 24 (ecken-kanten-verwechselt).
+- `05` AFB II · _Kommunizieren_ · Die Ecken von dem Prisma haben Namen. / Kreuze eine Grundfläche an. _(Bild: koerper)_
+  - ☐ CADF
+  - ☐ BCFE
+  - ☑ ABC
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Mara sagt: „Ein Prisma mit einem Viereck als Grundfläche hat 6 Kanten.“ / Beurteile die Aussage.
+  - ☐ Falsch. / Es hat 10 Kanten.
+  - ☑ Falsch. / Es hat 12 Kanten: 4 vorn, 4 hinten und 4 dazwischen.
+  - ☐ Stimmt. / Vorn und hinten sind es zusammen 6 Kanten.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Grundfläche gibt es zweimal, dazwischen liegen die Seitenkanten. *Lösungsschritt:* Dreieck: 6 Ecken, 9 Kanten, 5 Flächen.
+
+- `01` AFB I · _Kommunizieren_ · Fülle die Tabelle für die drei Prismen aus. 
+
+  | Grundfläche | Ecken | Kanten | Flächen |
+  |---|---|---|---|
+  | Viereck | **8** | **12** | **6** |
+  | Sechseck | **12** | **18** | **8** |
+  | Achteck | **16** | **24** | **10** |
+
+- `02` AFB II · _Kommunizieren_ · Ein Prisma hat 27 Kanten. / Gib an, wie viele Ecken seine Grundfläche hat. Lösung: **9**. Typische Fehler: 18 (ecken-kanten-verwechselt), 25 (koerper-unvollstaendig-gezaehlt).
+- `03` AFB II · _Kommunizieren_ · Die Ecken von dem Prisma haben Namen. / Kreuze alle Kanten an, die so lang wie die Körperhöhe sind. _(Bild: koerper)_
+  - ☐ AB
+  - ☑ BE
+  - ☑ CF
+  - ☑ AD
+  - ☐ BC
+- `04` AFB I · _Kommunizieren_ · Ein Prisma hat 9 Flächen. / Gib an, wie viele Ecken das Prisma hat. Lösung: **14**. Typische Fehler: 7 (sach-schritt-vergessen), 9 (ecken-kanten-verwechselt), 18 (koerper-unvollstaendig-gezaehlt).
+- `05` AFB II · _Kommunizieren_ · Die Grundfläche von einem Prisma hat n Ecken. / Kreuze den Term für die Anzahl aller Kanten an.
+  - ☐ 2 · n
+  - ☐ n · n
+  - ☑ 3 · n
+  - ☐ n + 2
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Finn sagt: „Ich habe ein Prisma mit genau 11 Ecken gebaut.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Jede Zahl ab 6 ist möglich.
+  - ☐ Stimmt. Die Grundfläche hat dann 11 Ecken.
+  - ☑ Falsch. Die Zahl der Ecken ist immer gerade.
+  - ☐ Falsch. Ein Prisma hat immer genau 6 Ecken.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst, wie viele Ecken die Grundfläche hat. *Lösungsschritt:* Erster Schritt: 18 : 2 = 9.
+
+- `01` AFB I · _Kommunizieren_ · Ein Prisma hat 18 Ecken. / Gib an, wie viele Flächen es hat. Lösung: **11**. Typische Fehler: 9 (koerper-unvollstaendig-gezaehlt), 20 (koerper-unvollstaendig-gezaehlt), 27 (ecken-kanten-verwechselt).
+- `02` AFB II · _Kommunizieren_ · Ein Prisma hat ein Siebeneck als Grundfläche. / Ergänze die Zahlen. / Ecken: ▢ / Flächen: ▢ / Kanten: ▢ / Ecken + Flächen − Kanten = ▢ Lösung: e = **14**, f = **9**, k = **21**, x = **2**
+- `03` AFB II · _Kommunizieren_ · Kreuze alle Zahlen an, die die Anzahl der Kanten von einem Prisma sein können.
+  - ☑ 18
+  - ☑ 15
+  - ☑ 12
+  - ☐ 20
+  - ☐ 16
+- `04` AFB III · _Kommunizieren_ · Kreuze die Begründung an, warum jedes Prisma zwei Flächen mehr hat als seine Grundfläche Ecken hat.
+  - ☑ An jeder Seite der Grundfläche hängt eine Seitenfläche, dazu 2 Grundflächen.
+  - ☐ Das gilt nur für Prismen mit einem Dreieck als Grundfläche.
+  - ☐ Vorn und hinten gibt es je eine Ecke mehr als Flächen.
+  - ☐ Jede Ecke gehört zu genau einer Fläche. Zwei Flächen bleiben übrig.
+- `05` AFB II · _Kommunizieren_ · Ein Prisma hat 30 Kanten. / Gib an, wie viele Flächen es hat. Lösung: **12**. Typische Fehler: 10 (koerper-unvollstaendig-gezaehlt), 20 (ecken-kanten-verwechselt), 32 (koerper-unvollstaendig-gezaehlt).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Paul sagt: „Verdoppelt man die Zahl der Ecken in der Grundfläche, dann verdoppelt sich auch die Zahl der Flächen vom Prisma.“ / Beurteile die Aussage.
+  - ☑ Falsch. Nur die Seitenflächen verdoppeln sich, nicht die 2 Grundflächen.
+  - ☐ Stimmt. Ecken, Kanten und Flächen verdoppeln sich alle zusammen.
+  - ☐ Falsch. Die Zahl der Flächen bleibt gleich.
+  - ☐ Stimmt. Zu jeder Ecke gehört genau eine Fläche.
+
+## 8.6.2-N1: Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen.
+
+Grundlage, die F übt: Im Gitter die fehlende Fläche von einem Quadernetz ergänzen und die Flächen im Netz zählen
+
+Baut auf: 8.6.1-P2 (Ich kann die Eigenschaften von Prismen benennen: Ecken, Kanten, Flächen, Grundfläche, Mantel und Körperhöhe.), 6.3.4-P2 (Ich kann Netze von Prismen erkennen und prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem Prisma. *Beispiel:* Ein Prisma mit einem Dreieck als Grundfläche hat 2 Dreiecke und 3 Rechtecke. *Lösungsschritt:* Die fehlende Fläche hängt an der roten Kante. Sie ist dort genauso breit wie die Kante.
+
+- `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 14 × 13; Strecke durch (1|5) und (4|5); Figur mit den Ecken (1|5) (4|5) (4|8) (1|8), Figur mit den Ecken (4|5) (9|5) (9|8) (4|8), Figur mit den Ecken (9|5) (13|5) (13|8) (9|8), Figur mit den Ecken (1|8) (4|8) (1|12))_ Lösung: **(1|5) (4|5) (1|1)**
+- `02` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 14 × 9; Strecke durch (11|3) und (11|6); Figur mit den Ecken (1|3) (5|3) (5|6) (1|6), Figur mit den Ecken (5|3) (7|3) (7|6) (5|6), Figur mit den Ecken (7|3) (11|3) (11|6) (7|6), Figur mit den Ecken (1|3) (5|3) (5|1) (1|1), Figur mit den Ecken (1|6) (5|6) (5|8) (1|8))_ Lösung: **(11|3) (13|3) (13|6) (11|6)**
+- `03` AFB I · _Kommunizieren_ · Aus einem Netz entsteht ein Prisma. / Kreuze dieses Netz an.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Grundflächen sind dunkler. / Zähle alle Flächen im Netz. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_ Lösung: **6**. Typische Fehler: 4 (koerper-unvollstaendig-gezaehlt), 2 (koerper-unvollstaendig-gezaehlt), 5 (koerper-unvollstaendig-gezaehlt).
+- `05` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz liegt eine Grundfläche in der Mitte. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 12 × 10; Strecke durch (8|2) und (4|2); Figur mit den Ecken (4|5) (8|5) (8|6) (4|6), Figur mit den Ecken (4|5) (8|5) (8|2) (4|2), Figur mit den Ecken (8|5) (8|6) (11|6) (11|5), Figur mit den Ecken (8|6) (4|6) (4|9) (8|9), Figur mit den Ecken (4|6) (4|5) (1|5) (1|6))_ Lösung: **(4|2) (8|2) (8|1) (4|1)**
+- `06` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 14 × 12; Strecke durch (9|5) und (9|7); Figur mit den Ecken (1|5) (4|5) (4|7) (1|7), Figur mit den Ecken (4|5) (9|5) (9|7) (4|7), Figur mit den Ecken (1|5) (4|5) (1|1), Figur mit den Ecken (1|7) (4|7) (1|11))_ Lösung: **(9|5) (13|5) (13|7) (9|7)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem Prisma. *Beispiel:* Ein Prisma mit einem Dreieck als Grundfläche hat 2 Dreiecke und 3 Rechtecke. *Lösungsschritt:* Die fehlende Fläche hängt an der roten Kante. Sie ist dort genauso breit wie die Kante.
+
+- `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 14 × 10; Strecke durch (5|6) und (1|6); Figur mit den Ecken (1|4) (5|4) (5|6) (1|6), Figur mit den Ecken (5|4) (10|4) (10|6) (5|6), Figur mit den Ecken (10|4) (13|4) (13|6) (10|6), Figur mit den Ecken (1|4) (5|4) (1|1))_ Lösung: **(1|6) (5|6) (1|9)**
+- `02` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 18 × 13; Strecke durch (12|5) und (12|8); Figur mit den Ecken (1|5) (7|5) (7|8) (1|8), Figur mit den Ecken (7|5) (12|5) (12|8) (7|8), Figur mit den Ecken (1|5) (7|5) (4|1), Figur mit den Ecken (1|8) (7|8) (4|12))_ Lösung: **(12|5) (17|5) (17|8) (12|8)**
+- `03` AFB II · _Kommunizieren_ · Nur ein Netz lässt sich zu einem Prisma falten. / Kreuze dieses Netz an.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Seitenflächen bilden zusammen einen Streifen. / Gib an, wie lang der Streifen ist. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 360 cm (umfang-flaeche-verwechselt), 4 cm (mantel-streifen), 9 cm (mantel-streifen).
+- `05` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz liegt eine Grundfläche in der Mitte. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 10 × 8; Strecke durch (7|5) und (3|5); Figur mit den Ecken (3|4) (7|4) (7|5) (3|5), Figur mit den Ecken (3|4) (7|4) (7|2) (3|2), Figur mit den Ecken (7|4) (7|5) (9|5) (9|4), Figur mit den Ecken (3|5) (3|4) (1|4) (1|5), Figur mit den Ecken (3|2) (7|2) (7|1) (3|1))_ Lösung: **(7|5) (3|5) (3|7) (7|7)**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Finn sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Falsch. / Beide Grundflächen liegen auf derselben Seite vom Streifen. / Eine Seite vom Prisma bleibt offen.
+  - ☐ Falsch. / Es fehlt eine Seitenfläche.
+  - ☐ Stimmt. / Das Netz hat zwei Grundflächen und drei Seitenflächen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem Prisma. *Lösungsschritt:* Die fehlende Fläche hängt an der roten Kante. Sie ist dort genauso breit wie die Kante.
+
+- `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist eine L-Form. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 6 Punkte antippen; Karogitter 16 × 10; Strecke durch (5|6) und (1|6); Figur mit den Ecken (1|4) (5|4) (5|6) (1|6), Figur mit den Ecken (5|4) (6|4) (6|6) (5|6), Figur mit den Ecken (6|4) (8|4) (8|6) (6|6), Figur mit den Ecken (8|4) (10|4) (10|6) (8|6), Figur mit den Ecken (10|4) (12|4) (12|6) (10|6), Figur mit den Ecken (12|4) (15|4) (15|6) (12|6), Figur mit den Ecken (1|4) (5|4) (5|3) (3|3) (3|1) (1|1))_ Lösung: **(1|6) (5|6) (5|7) (3|7) (3|9) (1|9)**
+- `02` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Trapez. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 13; Strecke durch (1|5) und (5|5); Figur mit den Ecken (1|5) (5|5) (5|8) (1|8), Figur mit den Ecken (5|5) (10|5) (10|8) (5|8), Figur mit den Ecken (10|5) (11|5) (11|8) (10|8), Figur mit den Ecken (11|5) (15|5) (15|8) (11|8), Figur mit den Ecken (1|8) (5|8) (2|12) (1|12))_ Lösung: **(1|5) (5|5) (2|1) (1|1)**
+- `03` AFB II · _Kommunizieren_ · Kreuze das Netz an, das sich zu einem Prisma falten lässt.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `04` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 18 × 12; Strecke durch (12|5) und (12|7); Figur mit den Ecken (1|5) (7|5) (7|7) (1|7), Figur mit den Ecken (7|5) (12|5) (12|7) (7|7), Figur mit den Ecken (1|5) (7|5) (4|1), Figur mit den Ecken (1|7) (7|7) (4|11))_ Lösung: **(12|5) (17|5) (17|7) (12|7)**
+- `05` AFB II · _Kommunizieren_ · Ein Prisma hat ein rechtwinkliges Dreieck mit den Seiten 3 cm, 4 cm und 5 cm als Grundfläche. / Es ist 2 cm hoch. / Kreuze das Netz an, das zu diesem Prisma gehört. Ein Kästchen ist 1 cm lang.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jonas hat ein Netz gezeichnet und sagt: „Ich habe zwei Dreiecke und drei Rechtecke. Also wird es ein Prisma.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Falsch. Eine Grundfläche liegt falsch herum und passt beim Falten nicht.
+  - ☐ Stimmt. Die Grundflächen liegen oben und unten.
+  - ☐ Stimmt. Die Zahl der Flächen ist richtig, mehr muss man nicht prüfen.
+  - ☐ Falsch. Ein Prisma braucht vier Rechtecke.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem Prisma.
+
+- `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Trapez. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 13; Strecke durch (11|8) und (10|8); Figur mit den Ecken (1|5) (5|5) (5|8) (1|8), Figur mit den Ecken (5|5) (10|5) (10|8) (5|8), Figur mit den Ecken (10|5) (11|5) (11|8) (10|8), Figur mit den Ecken (11|5) (15|5) (15|8) (11|8), Figur mit den Ecken (1|5) (5|5) (2|1) (1|1))_ Lösung: **(11|12) (7|12) (10|8) (11|8)**
+- `02` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist eine L-Form. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 11; Strecke durch (12|4) und (12|7); Figur mit den Ecken (1|4) (5|4) (5|7) (1|7), Figur mit den Ecken (5|4) (6|4) (6|7) (5|7), Figur mit den Ecken (6|4) (9|4) (9|7) (6|7), Figur mit den Ecken (9|4) (11|4) (11|7) (9|7), Figur mit den Ecken (11|4) (12|4) (12|7) (11|7), Figur mit den Ecken (1|4) (5|4) (5|3) (2|3) (2|1) (1|1), Figur mit den Ecken (1|7) (5|7) (5|8) (2|8) (2|10) (1|10))_ Lösung: **(12|4) (15|4) (15|7) (12|7)**
+- `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, die sich zu einem Prisma falten lassen.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ E _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `04` AFB III · _Kommunizieren_ · Aus dem Netz im Bild entsteht kein Prisma. / Kreuze die Erklärung an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ Die Grundflächen liegen beide auf derselben Seite vom Papierstreifen.
+  - ☑ Eine Seitenfläche ist zu schmal. Ihre Breite passt nicht zur Seite der Grundfläche.
+  - ☐ Die Grundflächen müssten Rechtecke sein.
+  - ☐ Es sind zu wenige Flächen.
+- `05` AFB II · _Kommunizieren_ · Das Prisma zu diesem Netz hat 9 Kanten. / Im Netz hängen die 5 Flächen an 4 Faltkanten zusammen. / Gib an, wie viele Kanten man beim Zusammenbauen noch kleben muss. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_ Lösung: **5**. Typische Fehler: 9 (netz-kleben), 4 (netz-kleben), 6 (netz-kleben).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida sagt: „In einem Netz dürfen beide Grundflächen an derselben Seitenfläche hängen.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Stimmt. Beim Falten liegen sich die Grundflächen dann gegenüber.
+  - ☐ Falsch. Dann liegen die Grundflächen beim Falten aufeinander.
+  - ☐ Falsch. Die Grundflächen müssen immer an verschiedenen Seitenflächen hängen.
+  - ☐ Stimmt. Sie dürfen auch beide unten hängen.
+
+## 8.6.2-N2: Ich kann Netze von Prismen prüfen und selbst zeichnen.
+
+Grundlage, die F übt: An einem Netz mit farbigen Grundflächen prüfen, ob beide Grundflächen auf verschiedenen Seiten vom Streifen liegen
+
+Baut auf: 8.6.2-N1 (Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen.), 6.3.4-P2 (Ich kann Netze von Prismen erkennen und prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe drei Dinge: die Zahl der Flächen, ihre Größe und ihre Lage. *Beispiel:* Die zwei Grundflächen liegen auf verschiedenen Seiten vom Streifen. *Lösungsschritt:* Jede Seitenfläche ist so breit wie eine Seite der Grundfläche.
+
+- `01` AFB I · _Kommunizieren_ · Ein Netz ist richtig. / Kreuze das richtige Netz von einem Prisma an.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
+  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Lena sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Stimmt. / Alle Flächen sind da und liegen richtig.
+  - ☐ Falsch. / Beide Grundflächen liegen auf derselben Seite.
+- `03` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib an, wie viele Ecken die Grundfläche hat. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_ Lösung: **3**. Typische Fehler: 5 (koerper-unvollstaendig-gezaehlt), 6 (koerper-unvollstaendig-gezaehlt), 4 (koerper-unvollstaendig-gezaehlt).
+- `04` AFB I · _Kommunizieren_ · Ein Prisma hat ein Dreieck als Grundfläche. / Kreuze sein Netz an.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
+- `05` AFB II · _Kommunizieren_ · Aus dem Netz soll ein Prisma werden. / Eine Fläche fehlt noch. / Kreuze an, welche Fläche fehlt. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
+  - ☑ eine Seitenfläche
+  - ☐ eine Grundfläche
+  - ☐ eine Seitenfläche und eine Grundfläche
+- `06` AFB I · _Kommunizieren_ · Die Netze haben eine Grundfläche in der Mitte. / Kreuze das richtige Netz von einem Prisma an.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst den Streifen aus allen Seitenflächen. *Beispiel:* Dreieck mit 3 cm, 4 cm und 5 cm: Der Streifen ist 3 cm + 4 cm + 5 cm = 12 cm lang. *Lösungsschritt:* Addiere alle Seiten der Grundfläche. Das ist die Länge vom Streifen.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **24**. Typische Fehler: 12 (sach-schritt-vergessen), 18 (mantel-streifen), 8 (mantel-streifen).
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Mara hat das Netz im Bild gezeichnet. / Mara sagt: „Daraus kann ich ein Prisma falten.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Falsch. / Eine Grundfläche liegt falsch herum.
+  - ☐ Falsch. / Es fehlt eine Seitenfläche.
+  - ☐ Stimmt. / Es sind zwei Grundflächen und drei Seitenflächen.
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / Miss den Streifen aus allen Seitenflächen. / Gib seine Länge an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **10 cm**. Typische Fehler: 300 cm (umfang-flaeche-verwechselt), 9 cm (mantel-streifen), 4 cm (mantel-streifen).
+- `04` AFB I · _Kommunizieren_ · Die Grundfläche von einem Prisma ist ein Dreieck. / Die Seiten sind 3 cm, 4 cm und 5 cm lang. / Das Prisma ist 3 cm hoch. / Ein Kästchen ist 1 cm lang. / Kreuze das Netz von diesem Prisma an.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+- `05` AFB II · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib den Umfang der Grundfläche an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 60 cm (umfang-flaeche-verwechselt), 360 cm (umfang-flaeche-verwechselt), 8 cm (mantel-streifen).
+- `06` AFB III · _Kommunizieren_ · Emre prüft das Netz im Bild. / Kreuze das richtige Urteil an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ Kein Prisma: Die Seitenflächen sind verschieden breit.
+  - ☑ Kein Prisma: Beide Grundflächen liegen auf derselben Seite.
+  - ☐ Ein Prisma: Die Zahl der Flächen stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst den Streifen aus allen Seitenflächen. *Lösungsschritt:* Addiere alle Seiten der Grundfläche. Das ist die Länge vom Streifen.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **32**. Typische Fehler: 16 (sach-schritt-vergessen), 24 (mantel-streifen), 10 (mantel-streifen).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / Gib den Flächeninhalt vom Streifen aus allen Seitenflächen an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **56 cm²**. Typische Fehler: 1,6 cm² (umfang-flaeche-verwechselt), 80 cm² (prisma-grundflaeche-vergessen), 10,5 cm² (mantel-streifen).
+- `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, aus denen ein Prisma entsteht.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `04` AFB I · _Kommunizieren_ · Ein Prisma hat ein Trapez als Grundfläche. Die Seiten sind 8 cm, 5 cm, 2 cm, 5 cm lang. / Die Körperhöhe ist 3 cm. / Gib an, wie lang der Streifen aus allen Seitenflächen im Netz ist. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **20 cm**. Typische Fehler: 600 cm (umfang-flaeche-verwechselt), 18 cm (mantel-streifen), 26 cm (mantel-streifen).
+- `05` AFB II · _Kommunizieren_ · Das Netz im Bild ist falsch. / Kreuze die Erklärung an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ Eine Grundfläche ist gespiegelt und passt beim Falten nicht.
+  - ☐ Es fehlt eine Fläche.
+  - ☐ Der Streifen ist zu kurz.
+  - ☐ Beide Grundflächen liegen auf derselben Seite vom Streifen.
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ole sagt: „Ein Netz ist richtig, wenn es zwei Grundflächen hat und so viele Rechtecke wie die Grundfläche Ecken hat.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Die Lage der Flächen ist beim Falten egal.
+  - ☑ Falsch. Die Flächen müssen auch die richtige Größe haben und richtig liegen.
+  - ☐ Falsch. Ein Netz braucht ein Rechteck mehr als die Grundfläche Ecken hat.
+  - ☐ Stimmt. Mehr gehört nicht zu einem Prisma.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das ganze Netz ist so groß wie die Oberfläche: zwei Grundflächen und alle Seitenflächen. *Lösungsschritt:* Erster Schritt: 3 cm · 2 cm = 6 cm².
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne ein Sternnetz von dem Prisma in dein Heft: eine Grundfläche in der Mitte. / Gib den Flächeninhalt von deinem ganzen Netz an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **42 cm²**. Typische Fehler: 30 cm² (prisma-grundflaeche-vergessen), 36 cm² (prisma-grundflaeche-vergessen), 18 cm² (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Die Grundfläche ist eine L-Form. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **28**. Typische Fehler: 14 (sach-schritt-vergessen), 22 (mantel-streifen), 8 (mantel-streifen).
+- `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, die falsch sind.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ E _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+- `04` AFB III · _Kommunizieren_ · Ein Prisma hat ein Dreieck mit drei verschieden langen Seiten als Grundfläche. / Im Bandnetz hängt eine Grundfläche oben am Streifen, die andere unten an derselben Seitenfläche. / Kreuze an, wie die zwei Grundflächen zueinander liegen müssen.
+  - ☐ Eine ist um 180° gedreht.
+  - ☑ Sie sind Spiegelbilder voneinander. Die Spiegelachse läuft längs durch den Streifen.
+  - ☐ Sie sind gleich gedreht, wie verschoben.
+  - ☐ Das ist egal, beide passen immer.
+- `05` AFB II · _Kommunizieren_ · Ein Prisma hat ein Dreieck mit den Seiten 3 cm, 4 cm und 5 cm als Grundfläche und ist 3 cm hoch. / Im Bandnetz kann jede Grundfläche an jeder der drei Seitenflächen hängen: eine oben, eine unten. / Gib an, wie viele verschiedene Möglichkeiten es dafür gibt. Lösung: **9**. Typische Fehler: 3 (sach-schritt-vergessen), 6 (sach-schritt-vergessen), 2 (netz-nur-gezaehlt).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Mara sagt: „Zu jedem Prisma gibt es nur ein einziges richtiges Netz.“ / Beurteile die Aussage.
+  - ☐ Falsch. Es gibt genau zwei: das Bandnetz und das Sternnetz.
+  - ☑ Falsch. Die Grundflächen können an verschiedenen Seitenflächen hängen.
+  - ☐ Stimmt. Das einzige Netz ist das Bandnetz.
+  - ☐ Stimmt. Sonst würde ein anderes Prisma entstehen.
+
+## 8.6.3-O1: Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.
+
+Grundlage, die F übt: In einer Tabelle Fläche für Fläche ausrechnen und die Flächeninhalte addieren
+
+Baut auf: 8.6.2-N1 (Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen.), 8.2.2-D1 (Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.), 6.6.1-O1 (Ich kann den Oberflächeninhalt von Quader und Würfel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *Beispiel:* Dreieck mit 4 cm und 3 cm: 4 · 3 : 2 = 6. Rechteck mit 4 cm und 5 cm: 4 · 5 = 20. *Lösungsschritt:* Addiere am Ende: 2 Grundflächen und alle Seitenflächen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in cm² |
+  |---|---|---|
+  | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
+  | Seitenfläche 1 | 4 · 7 | **28** |
+  | Seitenfläche 2 | 5 · 7 | **35** |
+  | Seitenfläche 3 | 3 · 7 | **21** |
+  | Oberflächeninhalt | alle Flächen zusammen | **96** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Netz von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 2 cm)_ 
+
+  | Fläche | Rechnung | Größe in cm² |
+  |---|---|---|
+  | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
+  | Seitenfläche 1 | 4 · 2 | **8** |
+  | Seitenfläche 2 | 5 · 2 | **10** |
+  | Seitenfläche 3 | 3 · 2 | **6** |
+  | Oberflächeninhalt | alle Flächen zusammen | **36** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Prisma hat ein Rechteck als Grundfläche. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in cm² |
+  |---|---|---|
+  | Grundfläche (Rechteck) | 5 · 2 | **10** |
+  | Seitenfläche 1 | 5 · 3 | **15** |
+  | Seitenfläche 2 | 2 · 3 | **6** |
+  | Seitenfläche 3 | 5 · 3 | **15** |
+  | Seitenfläche 4 | 2 · 3 | **6** |
+  | Oberflächeninhalt | alle Flächen zusammen | **62** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Seitenflächen bilden zusammen den Mantel. / Der Mantel ist ein langes Rechteck. / Ergänze die Zahlen. / Länge vom Mantel: 4 cm + 2 cm + 4 cm + 2 cm = ▢ cm / Flächeninhalt vom Mantel: ▢ cm · 6 cm = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 2 cm, 4 cm, 2 cm, 6 cm)_ Lösung: u = **12**, u2 = **12**, m = **72**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena sucht den Oberflächeninhalt von dem Prisma. / Eine Grundfläche ist 6 cm² groß. / Der Mantel ist 60 cm² groß. / Kreuze die richtige Rechnung an. _(Bild: koerper)_
+  - ☐ 6 cm² · 5 cm = 30 cm³
+  - ☐ 6 cm² + 60 cm² = 66 cm²
+  - ☑ 2 · 6 cm² + 60 cm² = 72 cm²
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Keil aus Holz hat die Form von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in dm² |
+  |---|---|---|
+  | Grundfläche (Dreieck) | 8 · 6 : 2 | **24** |
+  | Seitenfläche 1 | 8 · 7 | **56** |
+  | Seitenfläche 2 | 10 · 7 | **70** |
+  | Seitenfläche 3 | 6 · 7 | **42** |
+  | Oberflächeninhalt | alle Flächen zusammen | **216** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in drei Schritten: Grundfläche G, Mantel M = u · h_K, dann O = 2 · G + M. *Beispiel:* G = 6 cm², u = 12 cm, h_K = 5 cm: M = 12 cm · 5 cm = 60 cm². O = 2 · 6 cm² + 60 cm² = 72 cm². *Lösungsschritt:* Der Umfang u ist die Summe aller Seiten der Grundfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche. / Berechne Schritt für Schritt. / Umfang der Grundfläche: u = ▢ cm / Mantel: M = u · h_K = ▢ cm² / Grundfläche: G = ▢ cm² / Oberflächeninhalt: O = 2 · G + M = ▢ cm² _(Bild: koerper)_ Lösung: u = **36**, m = **144**, g = **54**, o = **252**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt vom Mantel. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **360 cm²**. Typische Fehler: 108 cm² (prisma-mantel-teil), 468 cm² (prisma-grundflaeche-vergessen), 54 cm² (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein Dreieck als Grundfläche. / Die gestrichelte Linie ist die Höhe h im Dreieck. / Berechne Schritt für Schritt. / Umfang der Grundfläche: u = ▢ cm / Mantel: M = u · h_K = ▢ cm² / Grundfläche: G = ▢ cm² / Oberflächeninhalt: O = 2 · G + M = ▢ cm² _(Bild: koerper)_ Lösung: u = **16**, m = **112**, g = **12**, o = **136**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Säule hat ein Quadrat mit 4 dm Seitenlänge als Grundfläche. / Die Säule ist 11 dm hoch. / Berechne ihren Oberflächeninhalt. / Wähle auch die passende Einheit. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **208 dm²**. Typische Fehler: 192 dm² (prisma-grundflaeche-vergessen), 176 dm² (prisma-grundflaeche-vergessen), 76 dm² (prisma-mantel-teil).
+- `05` AFB II · _Argumentieren_ · Ali rechnet für das Prisma: 54 cm² + 288 cm² = 342 cm². / Ali sagt: „Das ist der Oberflächeninhalt.“ / Beurteile die Aussage. _(Bild: koerper)_
+  - ☐ Falsch. / Der Oberflächeninhalt ist 288 cm².
+  - ☐ Stimmt. / Grundfläche und Mantel zusammen sind die ganze Oberfläche.
+  - ☑ Falsch. / Das Prisma hat zwei Grundflächen. / Der Oberflächeninhalt ist 396 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Lena berechnet den Mantel so: 3 · 12 cm · 10 cm = 360 cm². / Kreuze die Erklärung für den Fehler an. _(Bild: koerper)_
+  - ☐ Der Mantel hat nur eine Seitenfläche.
+  - ☑ Die drei Seitenflächen sind verschieden breit. / Richtig ist M = 48 cm · 10 cm = 480 cm².
+  - ☐ Die Rechnung stimmt. / Es fehlen nur noch die Grundflächen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne G mit der Trapezformel, dann M = u · h_K und O = 2 · G + M. *Lösungsschritt:* Der Umfang ist die Summe der vier Seiten vom Trapez.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein Trapez als Grundfläche. / Berechne den Oberflächeninhalt. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **164 cm²**. Typische Fehler: 142 cm² (prisma-grundflaeche-vergessen), 120 cm² (prisma-grundflaeche-vergessen), 86 cm² (prisma-mantel-teil), 132 cm² (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein Parallelogramm als Grundfläche. / Berechne den Flächeninhalt vom Mantel. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **70 cm²**. Typische Fehler: 17,5 cm² (prisma-mantel-teil), 110 cm² (prisma-grundflaeche-vergessen), 20 cm² (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche von dem Prisma ist eine L-Form. / Berechne den Oberflächeninhalt. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **54 cm²**. Typische Fehler: 39 cm² (prisma-mantel-teil), 47 cm² (prisma-grundflaeche-vergessen), 40 cm² (prisma-grundflaeche-vergessen), 26,5 cm² (prisma-mantel-teil), 17,5 cm² (volumen-oberflaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 4,5 cm, 6 cm, 7,5 cm. / Die zwei kurzen Seiten bilden den rechten Winkel. / Die Körperhöhe ist 5 cm. / Berechne den Oberflächeninhalt. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **117 cm²**. Typische Fehler: 103,5 cm² (prisma-grundflaeche-vergessen), 90 cm² (prisma-grundflaeche-vergessen), 49,5 cm² (prisma-mantel-teil), 144 cm² (prisma-dreieck-halb), 67,5 cm² (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 12 cm, 16 cm und 20 cm. / Die zwei kurzen Seiten bilden den rechten Winkel. / Die Körperhöhe ist 4 dm. / Berechne den Oberflächeninhalt. _(Größe eingeben, Einheit wählen aus cm², dm², cm³, dm)_ Lösung: **2112 cm²**. Typische Fehler: 384 cm² (einheiten-nicht-angeglichen), 2016 cm² (prisma-grundflaeche-vergessen), 1920 cm² (prisma-grundflaeche-vergessen), 832 cm² (prisma-mantel-teil), 2304 cm² (prisma-dreieck-halb), 3840 cm² (volumen-oberflaeche-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Lena berechnet den Mantel von dem Prisma so: 18 cm · 3 cm = 54 cm². / Kreuze die Erklärung für den Fehler an. _(Bild: koerper)_
+  - ☐ Der Umfang ist falsch, es fehlt die Höhe im Dreieck.
+  - ☐ Für den Mantel braucht man die Grundfläche statt den Umfang.
+  - ☑ Es wurde mit der Höhe im Dreieck gerechnet statt mit der Körperhöhe. Richtig ist 18 cm · 6 cm = 108 cm².
+  - ☐ Die Rechnung stimmt, es ist nur die Einheit falsch.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle M = u · h_K nach h_K um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel von einem Prisma ist 288 cm² groß. / Der Umfang der Grundfläche ist 24 cm. / Berechne die Körperhöhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 6912 cm (volumen-oberflaeche-verwechselt), 24 cm (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat den Oberflächeninhalt 864 cm². / Seine Grundfläche ist 96 cm² groß und hat den Umfang 48 cm. / Berechne die Körperhöhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **14 cm**. Typische Fehler: 16 cm (prisma-grundflaeche-vergessen), 18 cm (prisma-grundflaeche-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 5 cm, 12 cm und 13 cm. / Die zwei kurzen Seiten bilden den rechten Winkel. / Die Körperhöhe ist 7 cm. / Kreuze alle Rechnungen an, die seinen Oberflächeninhalt ergeben.
+  - ☐ 30 cm² + 210 cm²
+  - ☑ 2 · 30 cm² + 30 cm · 7 cm
+  - ☑ 210 cm² + 30 cm² + 30 cm²
+  - ☐ 30 cm² · 7 cm
+  - ☑ 2 · 30 cm² + 210 cm²
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einem Prisma wird nur die Körperhöhe verdoppelt. Die Grundfläche bleibt gleich. / Kreuze an, was dann stimmt.
+  - ☐ Der Mantel bleibt gleich, nur die Grundflächen wachsen.
+  - ☐ Der Oberflächeninhalt wird viermal so groß.
+  - ☐ Mantel und Oberflächeninhalt verdoppeln sich beide.
+  - ☑ Der Mantel verdoppelt sich, der Oberflächeninhalt aber nicht.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 30 cm, 40 cm und 50 cm. / Die zwei kurzen Seiten bilden den rechten Winkel. / Die Körperhöhe ist 25 cm. / Berechne den Oberflächeninhalt in Quadratdezimetern. _(Größe eingeben, Einheit wählen aus dm², cm², m², dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **42 dm²**. Typische Fehler: 420 dm² (umrechnungszahl), 4,2 dm² (umrechnungszahl), 36 dm² (prisma-grundflaeche-vergessen), 30 dm² (prisma-grundflaeche-vergessen), 19,5 dm² (prisma-mantel-teil), 54 dm² (prisma-dreieck-halb), 150 dm² (volumen-oberflaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Finn sagt: „Zwei Prismen mit gleich großer Grundfläche und gleicher Körperhöhe haben immer denselben Oberflächeninhalt.“ / Beurteile die Aussage.
+  - ☐ Falsch. Der Oberflächeninhalt hängt nur von der Körperhöhe ab.
+  - ☐ Stimmt. In O = 2 · G + M kommt nur die Grundfläche vor.
+  - ☐ Stimmt. Gleiche Grundfläche heißt gleicher Umfang.
+  - ☑ Falsch. Der Mantel hängt vom Umfang der Grundfläche ab.
+
+## 8.6.3-O2: Ich kann Sachaufgaben zum Oberflächeninhalt von Prismen lösen und rückwärts rechnen.
+
+Grundlage, die F übt: An einem Zelt oder einer Schachtel entscheiden, welche Flächen gebraucht werden, und sie in einer Tabelle addieren
+
+Baut auf: 8.6.3-O1 (Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.), 6.6.1-O2 (Ich kann Sachaufgaben zum Oberflächeninhalt lösen und eine fehlende Kante bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *Beispiel:* Dreieck mit 4 cm und 3 cm: 4 · 3 : 2 = 6. Rechteck mit 4 cm und 5 cm: 4 · 5 = 20. *Lösungsschritt:* Addiere am Ende: 2 Grundflächen und alle Seitenflächen.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Ein Festzelt hat die Form von einem Prisma. / Der Stoff bedeckt alle Flächen, auch den Boden. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Flächeninhalt in m² |
+  |---|---|---|
+  | zwei Dreiecke (vorn und hinten) | 2 · 6 · 4 : 2 | **24** |
+  | zwei Dachflächen | 2 · 5 · 7 | **70** |
+  | Boden | 6 · 7 | **42** |
+  | Stoff insgesamt |  | **136** |
+
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Eine Schachtel für Schokolade hat die Form von einem Prisma. / Die Schachtel ist aus Pappe. / Berechne, wie viel Pappe außen zu sehen ist. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in cm² |
+  |---|---|---|
+  | Grundfläche (Dreieck) | 4 · 3 : 2 | **6** |
+  | Seitenfläche 1 | 4 · 10 | **40** |
+  | Seitenfläche 2 | 5 · 10 | **50** |
+  | Seitenfläche 3 | 3 · 10 | **30** |
+  | Oberflächeninhalt | alle Flächen zusammen | **132** |
+
+- `03` AFB I · _Modellieren_ · Um die Schachtel wird ein Band aus Papier geklebt. / Das Band bedeckt alle Seitenflächen genau. / Ergänze die Zahlen. / Länge vom Band: 6 cm + 3 cm + 6 cm + 3 cm = ▢ cm / Flächeninhalt vom Band: ▢ cm · 8 cm = ▢ cm² _(Bild: koerper)_ Lösung: u = **18**, u2 = **18**, m = **144**
+- `04` AFB I · _Modellieren_ · Das Dach von einem Haus hat die Form von einem Prisma. / Die zwei schrägen Dachflächen bekommen neue Ziegel. / Ergänze die Zahlen. / Eine Dachfläche: 10 m · 9 m = ▢ m² / Beide Dachflächen: 2 · ▢ m² = ▢ m² _(Bild: koerper)_ Lösung: d = **90**, d2 = **90**, z = **180**
+- `05` AFB II · _Modellieren_ · Mara will die Schachtel im Bild ganz mit Papier bekleben. / Kreuze an, was Mara dafür berechnen muss. _(Bild: koerper)_
+  - ☐ das Volumen
+  - ☑ den Oberflächeninhalt
+  - ☐ den Umfang der Grundfläche
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Eine Rampe vor dem Burgtor hat die Form von einem Prisma. / Alle Flächen werden mit Holz verkleidet. / Berechne, wie viel Holz gebraucht wird. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in dm² |
+  |---|---|---|
+  | Grundfläche (Dreieck) | 8 · 6 : 2 | **24** |
+  | Seitenfläche 1 | 8 · 15 | **120** |
+  | Seitenfläche 2 | 10 · 15 | **150** |
+  | Seitenfläche 3 | 6 · 15 | **90** |
+  | Oberflächeninhalt | alle Flächen zusammen | **408** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zum Zelt gehören zwei Dreiecke und zwei Dachflächen. *Beispiel:* Dreieck mit g = 6 m und h = 4 m: 6 m · 4 m : 2 = 12 m². Dachfläche mit 5 m und 3 m: 15 m². *Lösungsschritt:* Lass den Boden weg: Er ist das Rechteck unten.
+
+- `01` AFB I · _Modellieren_ · Ein Zelt hat die Form von einem Prisma. / Es hat keinen Boden. / Berechne, wie viel Stoff für das Zelt gebraucht wird. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **114 m²**. Typische Fehler: 168 m² (sach-frage-verfehlt), 102 m² (prisma-grundflaeche-vergessen), 90 m² (prisma-grundflaeche-vergessen).
+- `02` AFB I · _Modellieren_ · Eine Schachtel hat die Form von einem Prisma. / Berechne, wie viel Pappe außen zu sehen ist. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **252 cm²**. Typische Fehler: 246 cm² (prisma-grundflaeche-vergessen), 240 cm² (prisma-grundflaeche-vergessen), 72 cm² (prisma-mantel-teil), 264 cm² (prisma-dreieck-halb), 120 cm² (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Modellieren_ · Eine Säule im Burghof hat ein Quadrat mit 7 dm Seitenlänge als Grundfläche. / Sie ist 18 dm hoch. / Die Säule wird rundherum gestrichen, aber nicht oben und nicht unten. / Berechne die gestrichene Fläche. / Wähle auch die passende Einheit. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **504 dm²**. Typische Fehler: 602 dm² (sach-frage-verfehlt), 126 dm² (prisma-mantel-teil), 49 dm² (umfang-flaeche-verwechselt).
+- `04` AFB I · _Modellieren_ · Ein Keil aus Holz wird überall lackiert. / Berechne die lackierte Fläche. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **288 dm²**. Typische Fehler: 264 dm² (prisma-grundflaeche-vergessen), 240 dm² (prisma-grundflaeche-vergessen), 128 dm² (prisma-mantel-teil), 336 dm² (prisma-dreieck-halb).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Sara deckt ein Dach neu. / Das Dach hat die Form von einem liegenden Prisma mit einem Dreieck vorn. / Sara sagt: „Für die Ziegel brauche ich den ganzen Oberflächeninhalt.“ / Beurteile die Aussage.
+  - ☐ Stimmt. / Zur Oberfläche gehören alle Flächen vom Dach.
+  - ☐ Falsch. / Man braucht das Volumen vom Dach.
+  - ☑ Falsch. / Ziegel liegen nur auf den zwei schrägen Dachflächen.
+- `06` AFB III · _Modellieren_ · Eine Rampe hat die Form von einem Prisma. / Alle Flächen werden gestrichen. / Eine Dose Farbe reicht für 450 dm². / Ben fragt: „Reicht eine Dose?“ / Kreuze die richtige Antwort an. _(Bild: koerper)_
+  - ☑ Ja. / Die Farbe reicht.
+  - ☐ Nein. / Die Farbe reicht nicht.
+  - ☐ Ja. / Die Farbe reicht genau.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Rasen wächst auf drei Seitenflächen: zwei schräge und die obere. *Lösungsschritt:* Addiere die drei Breiten und multipliziere mit der Länge vom Wall.
+
+- `01` AFB I · _Modellieren_ · Ein Erdwall vor der Burg hat ein Trapez als Querschnitt. / Auf die zwei schrägen Flächen und oben auf den Wall wird Rasen gesät. / Berechne die Rasenfläche. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **175 m²**. Typische Fehler: 300 m² (sach-frage-verfehlt), 356 m² (sach-frage-verfehlt), 62,5 m² (prisma-mantel-teil).
+- `02` AFB II · _Modellieren_ · Eine Verpackung hat die Form von einem Prisma mit einem Trapez als Grundfläche. / Berechne, wie viel Pappe außen zu sehen ist. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **323 cm²**. Typische Fehler: 299 cm² (prisma-grundflaeche-vergessen), 275 cm² (prisma-grundflaeche-vergessen), 160,5 cm² (prisma-mantel-teil), 300 cm² (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Zelt hat vorn und hinten ein Dreieck mit der Grundseite 6 m und der Höhe 4 m. / Die zwei schrägen Seiten vom Dreieck sind je 5 m lang. Das Zelt ist 3,5 m lang. / Berechne, wie viel Stoff für das Zelt ohne Boden gebraucht wird. / Im Heft: Schreibe deinen Rechenweg auf. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **59 m²**. Typische Fehler: 80 m² (sach-frage-verfehlt), 47 m² (prisma-grundflaeche-vergessen), 35 m² (prisma-grundflaeche-vergessen).
+- `04` AFB I · _Modellieren_ · Ein Pfeiler hat eine L-Form als Grundfläche. / Er wird rundherum tapeziert, aber nicht oben und nicht unten. / Berechne die tapezierte Fläche. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **171 dm²**. Typische Fehler: 187 dm² (sach-frage-verfehlt), 47,5 dm² (prisma-mantel-teil), 8 dm² (umfang-flaeche-verwechselt).
+- `05` AFB II · _Modellieren_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 8 dm, 15 dm und 17 dm. / Die zwei kurzen Seiten bilden den rechten Winkel. / Die Körperhöhe ist 12,5 dm. Alle Flächen werden gestrichen. / Eine Dose Farbe reicht für 600 dm². / Kreuze an, ob eine Dose reicht.
+  - ☐ Ja, die Farbe reicht.
+  - ☑ Nein, die Farbe reicht nicht.
+  - ☐ Ja, die Farbe reicht genau.
+  - ☐ Das kann man ohne das Volumen nicht entscheiden.
+- `06` AFB III · _Modellieren_ · Paul berechnet den Stoff für ein Zelt ohne Boden und rechnet: O = 2 · G + M. / Kreuze die Erklärung für den Fehler an.
+  - ☐ Die Rechnung stimmt, denn ein Zelt hat immer einen festen Boden.
+  - ☐ Es fehlt eine dritte Grundfläche.
+  - ☑ Im Mantel steckt auch der Boden. Die Seitenfläche unten muss abgezogen werden.
+  - ☐ Statt O muss das Volumen berechnet werden.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Dachflächen zusammen sind ein Rechteck mit der Breite 2 · s. *Lösungsschritt:* Erster Schritt: 2 · 13 m = 26 m.
+
+- `01` AFB I · _Modellieren_ · Für die zwei rechteckigen Dachflächen von einem Zelt wurden 182 m² Stoff verbraucht. / Die schräge Seite vom Dreieck vorn ist 13 m lang. / Berechne, wie lang das Zelt ist. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **7 m**. Typische Fehler: 14 m (sach-schritt-vergessen), 28 m (sach-schritt-vergessen).
+- `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Eine Schachtel hat die Form von einem Prisma. Die Grundfläche ist ein rechtwinkliges Dreieck mit den Seiten 6 cm, 8 cm und 10 cm. / Für die ganze Schachtel werden 384 cm² Pappe gebraucht. / Berechne die Körperhöhe der Schachtel. / Im Heft: Schreibe deinen Rechenweg auf. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **14 cm**. Typische Fehler: 16 cm (prisma-grundflaeche-vergessen), 15 cm (prisma-grundflaeche-vergessen).
+- `03` AFB II · _Modellieren_ · Zwei gleiche Prismen haben als Grundfläche ein rechtwinkliges Dreieck mit den Seiten 5 cm, 12 cm und 13 cm. / Die Körperhöhe ist 4 cm. / Sie werden an den größten Seitenflächen zu einem Quader zusammengeklebt. / Berechne den Oberflächeninhalt von dem Quader. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **256 cm²**. Typische Fehler: 360 cm² (prisma-klebeflaeche), 308 cm² (prisma-klebeflaeche), 180 cm² (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Tom sagt: „Verdoppelt man alle Kanten von einem Prisma, dann verdoppelt sich auch sein Oberflächeninhalt.“ / Beurteile die Aussage.
+  - ☑ Falsch. Der Oberflächeninhalt wird viermal so groß.
+  - ☐ Stimmt. Doppelte Kanten geben doppelte Flächen.
+  - ☐ Falsch. Der Oberflächeninhalt bleibt gleich, nur das Volumen wächst.
+  - ☐ Falsch. Der Oberflächeninhalt wird achtmal so groß.
+- `05` AFB II · _Modellieren_ · Eine Rampe hat die Form von einem Prisma. Die Grundfläche ist ein rechtwinkliges Dreieck mit den Seiten 30 cm, 40 cm und 50 cm. / Die Rampe ist 4 m breit. Das ist die Körperhöhe. / Berechne den Oberflächeninhalt der Rampe in Quadratmetern. _(Größe eingeben, Einheit wählen aus m², dm², cm², m³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **4,92 m²**. Typische Fehler: 492 m² (umrechnungszahl), 0,0492 m² (umrechnungszahl), 4,86 m² (prisma-grundflaeche-vergessen), 4,8 m² (prisma-grundflaeche-vergessen), 1,32 m² (prisma-mantel-teil), 5,04 m² (prisma-dreieck-halb), 24 m² (volumen-oberflaeche-verwechselt).
+- `06` AFB III · _Modellieren_ · Zwei Verpackungen haben dasselbe Volumen und dieselbe Körperhöhe. / Verpackung A hat als Grundfläche ein Rechteck mit den Seiten 6 cm und 4 cm, Verpackung B ein rechtwinkliges Dreieck mit den Seiten 6 cm, 8 cm und 10 cm. / Beide sind 5 cm hoch. / Kreuze an, für welche Verpackung weniger Pappe gebraucht wird.
+  - ☑ für Verpackung A
+  - ☐ Für beide wird gleich viel gebraucht.
+  - ☐ für Verpackung B
+
+## 8.6.X1-K1: Ich kann Volumen und Oberflächeninhalt von Körpern berechnen, die aus Prismen zusammengesetzt sind.
+
+Grundlage, die F übt: Einen Körper mit eingezeichneter Trennlinie in Quader und Prisma zerlegen und die Volumen addieren
+
+Baut auf: 8.6.3-O1 (Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.), 6.6.5-Z1 (Ich kann das Volumen von Körpern berechnen, die aus Quadern zusammengesetzt sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in einen Quader und ein Prisma. Addiere die zwei Volumen. *Beispiel:* Quader 6 cm · 3 cm · 5 cm = 90 cm³. Prisma: 6 cm · 4 cm : 2 = 12 cm², 12 cm² · 5 cm = 60 cm³. Zusammen 150 cm³. *Lösungsschritt:* Rechne zuerst das Volumen vom Quader aus.
+
+- `01` AFB I · _Probleme lösen_ · Das Haus ist in einen Quader und ein Prisma zerlegt. / Ergänze die Zahlen. / Quader: 8 cm · 5 cm · 7 cm = ▢ cm³ / Dreieck vom Dach: 8 cm · 3 cm : 2 = ▢ cm² / Dach: ▢ cm² · 7 cm = ▢ cm³ / Ganzes Haus: ▢ cm³ _(Bild: koerper)_ Lösung: q = **280**, g = **12**, g2 = **12**, d = **84**, v = **364**
+- `02` AFB I · _Probleme lösen_ · Der Körper ist in zwei Quader zerlegt. / Ergänze die Zahlen. / Quader unten: 5 cm · 3 cm · 3 cm = ▢ cm³ / Höhe vom Quader oben: 5 cm − 3 cm = ▢ cm / Quader oben: 1 cm · ▢ cm · 3 cm = ▢ cm³ / Ganzer Körper: ▢ cm³ _(Bild: koerper)_ Lösung: u = **45**, x = **2**, x2 = **2**, o = **6**, v = **51**
+- `03` AFB I · _Probleme lösen_ · Ein Turm der Burg besteht aus einem Quader und einem Dach. / Der Quader hat 80 dm³ Volumen. / Das Dach hat 60 dm³ Volumen. / Berechne das Volumen von dem ganzen Turm. _(Bild: koerper)_ _(Größe eingeben, Einheit dm³ steht fest)_ Lösung: **140 dm³**. Typische Fehler: 20 dm³ (sach-frage-verfehlt), 80 dm³ (sach-schritt-vergessen).
+- `04` AFB I · _Probleme lösen_ · Ein Quader und ein Prisma werden zusammengeklebt. / Die gestrichelte Linie zeigt die Klebefläche von vorn. / Die Klebefläche ist ein Rechteck: 6 cm lang und 5 cm breit. / Berechne den Flächeninhalt von der Klebefläche. _(Bild: koerper)_ _(Größe eingeben, Einheit cm² steht fest)_ Lösung: **30 cm²**. Typische Fehler: 22 cm² (umfang-flaeche-verwechselt), 11 cm² (umfang-flaeche-verwechselt).
+- `05` AFB II · _Probleme lösen (+ Kommunizieren)_ · Das Haus wird außen ganz mit Papier beklebt. / Die Fläche vorn ist 42 cm² groß. / Die Fläche hinten ist genauso groß. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Fläche | Rechnung | Größe in cm² |
+  |---|---|---|
+  | Boden | 6 · 7 | **42** |
+  | zwei Wände | 2 · 5 · 7 | **70** |
+  | zwei Dachflächen | 2 · 5 · 7 | **70** |
+  | vorn und hinten | 2 · 42 | **84** |
+  | Oberflächeninhalt | alle Flächen zusammen | **266** |
+
+- `06` AFB I · _Probleme lösen_ · Eine Rampe mit Podest besteht aus einem Quader und einem Prisma. / Ergänze die Zahlen. / Quader: 4 cm · 4 cm · 7 cm = ▢ cm³ / Breite vom Dreieck: 7 cm − 4 cm = ▢ cm / Dreieck: ▢ cm · 4 cm : 2 = ▢ cm² / Prisma: ▢ cm² · 7 cm = ▢ cm³ / Ganzer Körper: ▢ cm³ _(Bild: koerper)_ Lösung: q = **112**, x = **3**, x2 = **3**, g = **6**, g2 = **6**, p = **42**, v = **154**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in einen Quader und ein Prisma. Addiere die zwei Volumen. *Beispiel:* Quader 6 cm · 3 cm · 5 cm = 90 cm³. Prisma: 6 cm · 4 cm : 2 = 12 cm², 12 cm² · 5 cm = 60 cm³. Zusammen 150 cm³. *Lösungsschritt:* Rechne zuerst das Volumen vom Quader aus.
+
+- `01` AFB I · _Probleme lösen_ · Der Körper besteht aus einem Quader und einem Prisma mit dreieckiger Grundfläche. / Berechne das Volumen von dem ganzen Körper. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **280 cm³**. Typische Fehler: 400 cm³ (prisma-dreieck-halb), 160 cm³ (sach-schritt-vergessen), 276 cm³ (volumen-oberflaeche-verwechselt).
+- `02` AFB I · _Probleme lösen_ · Ein Quader und ein Prisma sind zu einem Körper zusammengeklebt. / Berechne den Oberflächeninhalt von dem ganzen Körper. / Die Klebefläche zählt nicht mit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **298 cm²**. Typische Fehler: 474 cm² (prisma-klebeflaeche), 242 cm² (prisma-grundflaeche-vergessen), 270 cm² (prisma-grundflaeche-vergessen).
+- `03` AFB II · _Argumentieren (+ Probleme lösen)_ · Emre addiert die Oberflächen von Quader und Prisma. / Emre sagt: „Das ist der Oberflächeninhalt von dem ganzen Körper.“ / Beurteile die Aussage. _(Bild: koerper)_
+  - ☐ Falsch. / Es zählen nur die Flächen vom Quader.
+  - ☑ Falsch. / Die Klebefläche liegt innen und zählt nicht mit.
+  - ☐ Stimmt. / Alle Flächen von beiden Körpern zählen mit.
+- `04` AFB I · _Probleme lösen_ · Eine Mauer der Burg ist aus zwei Quadern zusammengesetzt. / Berechne das Volumen von der Mauer. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **126 dm³**. Typische Fehler: 180 dm³ (sach-frage-verfehlt), 14 dm³ (sach-schritt-vergessen), 190 dm³ (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Probleme lösen_ · Ein Quader hat das Volumen 360 cm³. / Ein Prisma hat die Grundfläche 12 cm² und die Körperhöhe 9 cm. / Beide Körper werden zusammengeklebt. / Berechne das Volumen von dem neuen Körper. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **468 cm³**. Typische Fehler: 372 cm³ (sach-schritt-vergessen), 108 cm³ (sach-schritt-vergessen), 252 cm³ (sach-frage-verfehlt).
+- `06` AFB III · _Probleme lösen_ · Der Quader allein hat den Oberflächeninhalt 104 cm². / Das Prisma allein hat den Oberflächeninhalt 104 cm². / Die Klebefläche ist 6 cm lang und 5 cm breit. / Berechne den Oberflächeninhalt von dem ganzen Körper. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **148 cm²**. Typische Fehler: 208 cm² (prisma-klebeflaeche), 178 cm² (prisma-klebeflaeche), 104 cm² (sach-schritt-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Fläche vorn in ein Rechteck und ein Dreieck. *Lösungsschritt:* Das ganze Haus ist ein Prisma: V = G · h_K.
+
+- `01` AFB I · _Probleme lösen_ · Ein Vogelhaus hat diese Form. / Berechne sein Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **450 cm³**. Typische Fehler: 600 cm³ (prisma-dreieck-halb), 300 cm³ (sach-schritt-vergessen), 372 cm³ (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Probleme lösen_ · Ein Träger aus Stahl hat eine T-Form als Querschnitt. / Berechne sein Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **45 dm³**. Typische Fehler: 72 dm³ (sach-frage-verfehlt), 10 dm³ (sach-schritt-vergessen), 92 dm³ (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Probleme lösen_ · Ein Gartenhaus wird außen gestrichen: alle Wände und das Dach. / Der Boden wird nicht gestrichen. / Berechne die Fläche, die gestrichen wird. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **152 m²**. Typische Fehler: 192 m² (sach-frage-verfehlt), 116 m² (prisma-grundflaeche-vergessen), 120 m² (prisma-grundflaeche-vergessen).
+- `04` AFB I · _Probleme lösen_ · Ida rechnet für das Volumen: 8 cm · 4 cm · 6 cm + 8 cm · 3 cm · 6 cm = 336 cm³. / Kreuze die Erklärung für den Fehler an. _(Bild: koerper)_
+  - ☑ Beim Dach fehlt „: 2“, denn seine Grundfläche ist ein Dreieck. Richtig sind 264 cm³.
+  - ☐ Die Rechnung stimmt.
+  - ☐ Das Dach zählt nicht zum Volumen. Richtig sind 192 cm³.
+  - ☐ Die zwei Volumen muss man malnehmen.
+- `05` AFB II · _Probleme lösen_ · Eine Treppenstufe aus Beton hat eine L-Form als Querschnitt. / Die Stufe ist 1,2 m breit. Das ist die Körperhöhe. / Berechne das Volumen von der Stufe in Kubikdezimetern. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm³, m³, cm³, dm²; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **204 dm³**. Typische Fehler: 20,4 dm³ (einheiten-nicht-angeglichen), 17 dm³ (sach-schritt-vergessen).
+- `06` AFB III · _Probleme lösen_ · Zwei gleiche Prismen werden an ihrer größten Seitenfläche zusammengeklebt. / Es entsteht ein Quader. / Berechne den Oberflächeninhalt von dem Quader. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **108 cm²**. Typische Fehler: 168 cm² (prisma-klebeflaeche), 84 cm² (sach-schritt-vergessen), 54 cm² (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne den ganzen Quader aus und ziehe die Aussparung ab. *Lösungsschritt:* Erster Schritt: 8 dm · 5 dm = 40 dm².
+
+- `01` AFB I · _Probleme lösen_ · Ein Trog aus Stein ist ein Quader mit einer Aussparung. / Berechne das Volumen vom Stein. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **180 dm³**. Typische Fehler: 300 dm³ (sach-frage-verfehlt), 24 dm³ (sach-schritt-vergessen).
+- `02` AFB II · _Probleme lösen_ · Aus einem Quader wurde eine Aussparung herausgeschnitten. / Berechne den Oberflächeninhalt von dem Körper. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **280 cm²**. Typische Fehler: 240 cm² (prisma-grundflaeche-vergessen), 260 cm² (prisma-grundflaeche-vergessen), 232 cm² (sach-frage-verfehlt).
+- `03` AFB II · _Probleme lösen_ · Ein Balken ist ein Quader mit 7 cm Breite, 5 cm Höhe und 20 cm Länge. / Über die ganze Länge wird eine Kerbe herausgeschnitten. Sie ist ein Prisma mit der Grundfläche 4 cm². / Berechne das Volumen von dem Balken mit Kerbe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **620 cm³**. Typische Fehler: 780 cm³ (sach-frage-verfehlt), 700 cm³ (sach-schritt-vergessen), 696 cm³ (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren (+ Probleme lösen)_ · Ein Quader ist 8 cm breit, 8 cm hoch und 12 cm lang. / Durch die ganze Länge wird ein Loch gebohrt. Es ist ein Quader mit 2 cm Breite und 2 cm Höhe. / Ali sagt: „Das Volumen wird kleiner. Also wird auch der Oberflächeninhalt kleiner.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Es fehlen vorn und hinten zusammen 8 cm².
+  - ☑ Falsch. Innen kommen vier Flächen dazu. Der Oberflächeninhalt wächst von 512 cm² auf 600 cm².
+  - ☐ Stimmt. Weniger Volumen bedeutet immer weniger Oberfläche.
+  - ☐ Falsch. Der Oberflächeninhalt bleibt bei 512 cm².
+- `05` AFB II · _Probleme lösen_ · Ein Stein ist ein Quader mit 6 cm Breite, 6 cm Höhe und 5 cm Länge. / Durch die ganze Länge geht ein Loch. Es ist ein Quader mit 4 cm Breite und 4 cm Höhe. / Berechne das Volumen von dem Stein. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **100 cm³**. Typische Fehler: 180 cm³ (sach-schritt-vergessen), 260 cm³ (sach-frage-verfehlt), 164 cm³ (sach-schritt-vergessen).
+- `06` AFB III · _Probleme lösen_ · Zwei gleiche Quader sind 8 cm lang, 5 cm breit und 3 cm hoch. / Sie werden an zwei gleichen Flächen zusammengeklebt. / Berechne den kleinsten Oberflächeninhalt, den der neue Körper haben kann. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **236 cm²**. Typische Fehler: 316 cm² (prisma-klebeflaeche), 286 cm² (sach-frage-verfehlt), 276 cm² (prisma-klebeflaeche).
+
+## 8.6.4-S1: Ich kann Schrägbilder von Prismen lesen und vervollständigen.
+
+Grundlage, die F übt: Im Schrägbild von einem Quader sichtbare und verdeckte Kanten zählen und eine fehlende Kante ergänzen
+
+Baut auf: 8.6.1-P2 (Ich kann die Eigenschaften von Prismen benennen: Ecken, Kanten, Flächen, Grundfläche, Mantel und Körperhöhe.), 6.3.2-S1 (Ich kann Schrägbilder von Quadern lesen: sichtbare und verdeckte Kanten, Ecken und Maße.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen. *Beispiel:* Ein Quader hat im Schrägbild 3 gestrichelte Kanten. *Lösungsschritt:* Suche zuerst alle gestrichelten Linien.
+
+- `01` AFB I · _Kommunizieren_ · Das Bild zeigt das Schrägbild von einem Quader. / Zähle die gestrichelten Kanten. _(Bild: Karogitter 11 × 9; Strecke durch (1|1) und (7|1), Strecke durch (4|4) und (10|4), Strecke durch (1|1) und (4|4), Strecke durch (7|1) und (7|5), Strecke durch (10|4) und (10|8), Strecke durch (7|1) und (10|4), Strecke durch (7|5) und (1|5), Strecke durch (10|8) und (4|8), Strecke durch (7|5) und (10|8), Strecke durch (1|5) und (1|1), Strecke durch (4|8) und (4|4), Strecke durch (1|5) und (4|8))_ Lösung: **3**. Typische Fehler: 9 (verdeckt-nicht-gezaehlt), 12 (verdeckt-nicht-gezaehlt).
+- `02` AFB I · _Kommunizieren_ · Das Bild zeigt das Schrägbild von einem Prisma. / Die Kanten nach hinten laufen über Kästchendiagonalen. / Zähle die Kästchendiagonalen von einer Kante nach hinten. _(Bild: Karogitter 10 × 12; Strecke durch (1|1) und (7|1), Strecke durch (3|3) und (9|3), Strecke durch (1|1) und (3|3), Strecke durch (7|1) und (1|9), Strecke durch (9|3) und (3|11), Strecke durch (7|1) und (9|3), Strecke durch (1|9) und (1|1), Strecke durch (3|11) und (3|3), Strecke durch (1|9) und (3|11))_ Lösung: **2**. Typische Fehler: 4 (tiefe-nicht-verkuerzt), 3 (ecken-kanten-verwechselt).
+- `03` AFB I · _Kommunizieren_ · Eine Kante sieht man von vorn nicht. / Kreuze diese verdeckte Kante an. _(Bild: koerper)_
+  - ☐ BC
+  - ☑ EF
+  - ☐ FG
+- `04` AFB I · _Kommunizieren_ · Im Schrägbild sind einige Kanten gestrichelt. / Kreuze den Grund dafür an. _(Bild: Karogitter 13 × 11; Strecke durch (1|1) und (9|1), Strecke durch (4|4) und (12|4), Strecke durch (1|1) und (4|4), Strecke durch (9|1) und (1|7), Strecke durch (12|4) und (4|10), Strecke durch (9|1) und (12|4), Strecke durch (1|7) und (1|1), Strecke durch (4|10) und (4|4), Strecke durch (1|7) und (4|10))_
+  - ☐ Diese Kanten sind falsch gezeichnet.
+  - ☑ Man sieht diese Kanten von vorn nicht.
+  - ☐ Diese Kanten sind kürzer als die anderen.
+- `05` AFB II · _Kommunizieren_ · Bei einem Prisma liegt das Dreieck vorn. / Kreuze dieses Bild an.
+  - ☑ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `06` AFB I · _Kommunizieren_ · Das Prisma hat ein Dreieck als Grundfläche. / Zähle die verdeckten Kanten im Schrägbild. _(Bild: Karogitter 13 × 11; Strecke durch (1|1) und (9|1), Strecke durch (4|4) und (12|4), Strecke durch (1|1) und (4|4), Strecke durch (9|1) und (5|7), Strecke durch (12|4) und (8|10), Strecke durch (9|1) und (12|4), Strecke durch (5|7) und (1|1), Strecke durch (8|10) und (4|4), Strecke durch (5|7) und (8|10))_ Lösung: **3**. Typische Fehler: 6 (verdeckt-nicht-gezaehlt), 9 (verdeckt-nicht-gezaehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Unverkürzt sind alle Kanten der vorderen und der hinteren Fläche. *Beispiel:* Kanten nach hinten sind verkürzt gezeichnet. *Lösungsschritt:* Suche eine Kante, die nicht schräg nach hinten läuft.
+
+- `01` AFB I · _Kommunizieren_ · Im Schrägbild sind manche Kanten unverkürzt gezeichnet. / Kreuze eine solche Kante an. _(Bild: koerper)_
+  - ☑ AB
+  - ☐ AD
+  - ☐ CF
+- `02` AFB I · _Kommunizieren_ · Das Bild zeigt das Schrägbild von einem Prisma. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib die Körperhöhe von dem Prisma an. _(Bild: Karogitter 12 × 10; Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (1|7), Strecke durch (11|3) und (3|9), Strecke durch (9|1) und (11|3), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3), Strecke durch (1|7) und (3|9))_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2 cm**. Typische Fehler: 4 cm (tiefe-nicht-verkuerzt), 1 cm (tiefe-nicht-verkuerzt).
+- `03` AFB II · _Kommunizieren_ · Die Kante AB ist im Schrägbild 6 Kästchen lang. / 1 cm sind 2 Kästchen. / Gib an, wie viele Zentimeter die Kante AB lang ist. _(Bild: Karogitter 10 × 8; Punkte A(1|1), B(7|1); Strecke durch (1|1) und (7|1), Strecke durch (3|3) und (9|3), Strecke durch (1|1) und (3|3), Strecke durch (7|1) und (7|5), Strecke durch (9|3) und (9|7), Strecke durch (7|1) und (9|3), Strecke durch (7|5) und (1|5), Strecke durch (9|7) und (3|7), Strecke durch (7|5) und (9|7), Strecke durch (1|5) und (1|1), Strecke durch (3|7) und (3|3), Strecke durch (1|5) und (3|7))_ Lösung: **3**. Typische Fehler: 6 (laenge-kaestchen), 12 (laenge-kaestchen).
+- `04` AFB I · _Kommunizieren_ · Paul hat das Schrägbild von einem Prisma gezeichnet. / Kreuze den Fehler an. _(Bild: Karogitter 15 × 9; Strecke durch (1|1) und (11|1), Strecke durch (4|4) und (14|4), Strecke durch (1|1) und (4|4), Strecke durch (11|1) und (11|5), Strecke durch (14|4) und (14|8), Strecke durch (11|1) und (14|4), Strecke durch (11|5) und (1|5), Strecke durch (14|8) und (4|8), Strecke durch (11|5) und (14|8), Strecke durch (1|5) und (1|1), Strecke durch (4|8) und (4|4), Strecke durch (1|5) und (4|8))_
+  - ☑ Die verdeckten Kanten sind nicht gestrichelt.
+  - ☐ Es fehlt eine Kante.
+  - ☐ Die Kanten nach hinten sind zu lang.
+- `05` AFB II · _Kommunizieren_ · Das Prisma hat ein Dreieck als Grundfläche. / Zähle die verdeckten Kanten. _(Bild: koerper)_ Lösung: **3**. Typische Fehler: 6 (verdeckt-nicht-gezaehlt), 9 (verdeckt-nicht-gezaehlt).
+- `06` AFB III · _Kommunizieren_ · Das Schrägbild zeigt einen Quader. / Einige Flächen sieht man von vorn nicht. / Zähle diese Flächen. _(Bild: koerper)_ Lösung: **3**. Typische Fehler: 6 (verdeckt-nicht-gezaehlt), 2 (verdeckt-nicht-gezaehlt).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Breite besteht aus zwei Teilen: der vorderen Fläche und dem Stück nach hinten. *Lösungsschritt:* Eine Kästchendiagonale geht ein Kästchen nach rechts und ein Kästchen nach oben.
+
+- `01` AFB I · _Kommunizieren_ · Ein Prisma hat als Grundfläche ein Rechteck mit 3 cm Breite und 4 cm Höhe. Die Körperhöhe ist 4 cm. / Im Schrägbild steht das Rechteck vorn. 1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen das ganze Schrägbild breit ist. Lösung: **10**. Typische Fehler: 6 (sach-schritt-vergessen), 14 (tiefe-nicht-verkuerzt), 7 (laenge-kaestchen).
+- `02` AFB II · _Kommunizieren_ · Tiefenkanten laufen im Schrägbild nach hinten. / Kreuze alle Tiefenkanten an. _(Bild: koerper)_
+  - ☑ AE
+  - ☐ HE
+  - ☐ AB
+  - ☑ CG
+- `03` AFB II · _Kommunizieren_ · Dieses Prisma steht auf seiner Grundfläche. / Gib an, wie viele Kanten verdeckt sind. _(Bild: koerper)_ Lösung: **1**. Typische Fehler: 8 (verdeckt-nicht-gezaehlt), 9 (verdeckt-nicht-gezaehlt).
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Ein Prisma hat die Körperhöhe 3 cm. Noah zeichnet jede Tiefenkante über 6 Kästchendiagonalen. / Noah sagt: „Vorn sind 1 cm auch 2 Kästchen.“ / Beurteile die Zeichnung.
+  - ☐ Falsch. Richtig sind 12 Kästchendiagonalen.
+  - ☐ Stimmt. Alle Kanten werden im selben Maßstab gezeichnet.
+  - ☑ Falsch. Nach hinten ist 1 cm nur eine Kästchendiagonale. Richtig sind 3 Kästchendiagonalen.
+- `05` AFB II · _Kommunizieren_ · Das Bild zeigt das Schrägbild von einem Prisma. / Gib an, wie viele Kanten verdeckt sind. _(Bild: Karogitter 12 × 8; Strecke durch (1|1) und (7|1), Strecke durch (3|3) und (9|3), Strecke durch (1|1) und (3|3), Strecke durch (7|1) und (9|5), Strecke durch (9|3) und (11|7), Strecke durch (7|1) und (9|3), Strecke durch (9|5) und (3|5), Strecke durch (11|7) und (5|7), Strecke durch (9|5) und (11|7), Strecke durch (3|5) und (1|1), Strecke durch (5|7) und (3|3), Strecke durch (3|5) und (5|7))_ Lösung: **3**. Typische Fehler: 9 (verdeckt-nicht-gezaehlt).
+- `06` AFB III · _Kommunizieren_ · Im Schrägbild sind sichtbare Kanten durchgezogen. / Gib an, wie viele Kanten von diesem Prisma durchgezogen sind. _(Bild: koerper)_ Lösung: **6**. Typische Fehler: 3 (sach-frage-verfehlt), 9 (verdeckt-nicht-gezaehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ziehe von der ganzen Breite die Breite der vorderen Fläche in Kästchen ab. *Lösungsschritt:* Erster Schritt: 2 · 5 = 10.
+
+- `01` AFB I · _Kommunizieren_ · Das Schrägbild von einem Prisma ist 13 Kästchen breit. Vorn steht ein Rechteck mit 5 cm Breite. / 1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale. / Berechne die Körperhöhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **3 cm**. Typische Fehler: 8 cm (laenge-kaestchen), 1,5 cm (tiefe-nicht-verkuerzt), 6 cm (tiefe-nicht-verkuerzt).
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Im Schrägbild von einem Quader sieht die rechte Seitenfläche wie ein Parallelogramm aus. / Noah sagt: „Dann hat diese Fläche in Wirklichkeit keine rechten Winkel.“ / Beurteile die Aussage.
+  - ☑ Falsch. Die Fläche ist ein Rechteck und nur im Schrägbild verzerrt.
+  - ☐ Stimmt. Das Schrägbild zeigt jede Fläche so, wie sie ist.
+  - ☐ Stimmt. Nur die vordere Fläche hat rechte Winkel.
+  - ☐ Falsch. Die Fläche ist in Wirklichkeit ein Dreieck.
+- `03` AFB II · _Kommunizieren_ · Das Prisma hat ein Sechseck als Grundfläche. / Bestimme, wie viele Kanten verdeckt sind. _(Bild: koerper)_ Lösung: **5**. Typische Fehler: 13 (verdeckt-nicht-gezaehlt), 3 (verdeckt-nicht-gezaehlt), 6 (verdeckt-nicht-gezaehlt).
+- `04` AFB III · _Kommunizieren_ · Das Schrägbild zeigt ein Prisma mit der Grundfläche 12 cm². / 1 cm nach hinten ist eine Kästchendiagonale. / Berechne das Volumen von dem Prisma. _(Bild: Karogitter 13 × 11; Strecke durch (1|1) und (9|1), Strecke durch (4|4) und (12|4), Strecke durch (1|1) und (4|4), Strecke durch (9|1) und (1|7), Strecke durch (12|4) und (4|10), Strecke durch (9|1) und (12|4), Strecke durch (1|7) und (1|1), Strecke durch (4|10) und (4|4), Strecke durch (1|7) und (4|10))_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **36 cm³**. Typische Fehler: 72 cm³ (tiefe-nicht-verkuerzt), 12 cm³ (sach-schritt-vergessen).
+- `05` AFB II · _Kommunizieren_ · Ein Schrägbild ist 9 Kästchen breit und 9 Kästchen hoch. Vorn steht ein Rechteck mit 3 cm Breite. / 1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale. / Bestimme, wie viele Zentimeter das Rechteck vorn hoch ist. Lösung: **3**. Typische Fehler: 6 (laenge-kaestchen).
+- `06` AFB III · _Kommunizieren_ · Dieses Prisma steht auf einem Trapez. / Bestimme, wie viele Kanten durchgezogen sind. _(Bild: koerper)_ Lösung: **7**. Typische Fehler: 5 (sach-frage-verfehlt), 12 (verdeckt-nicht-gezaehlt).
+
+## 8.6.4-S2: Ich kann das Schrägbild eines Prismas selbst zeichnen.
+
+Grundlage, die F übt: Im Gitter das Schrägbild von einem Quader vervollständigen: 1 cm nach hinten ist eine Kästchendiagonale
+
+Baut auf: 8.6.4-S1 (Ich kann Schrägbilder von Prismen lesen und vervollständigen.), 6.3.2-S2 (Ich kann Schrägbilder von Quadern im Gitter vervollständigen und zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung. *Beispiel:* Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben. *Lösungsschritt:* Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist.
+
+- `01` AFB I · _Kommunizieren_ · Im Schrägbild von dem Quader fehlt eine Kante nach hinten. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 13 × 11; Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (9|7), Strecke durch (11|3) und (11|9), Strecke durch (9|7) und (1|7), Strecke durch (11|9) und (3|9), Strecke durch (9|7) und (11|9), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3), Strecke durch (1|7) und (3|9))_ Lösung: **zum Beispiel durch (9|1) und (11|3)**
+- `02` AFB I · _Kommunizieren_ · Das Prisma hat ein Dreieck als Grundfläche. / Hinten fehlt eine Kante. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 11 × 13; Strecke durch (1|1) und (7|1), Strecke durch (3|3) und (9|3), Strecke durch (1|1) und (3|3), Strecke durch (7|1) und (1|9), Strecke durch (7|1) und (9|3), Strecke durch (1|9) und (1|1), Strecke durch (3|11) und (3|3), Strecke durch (1|9) und (3|11))_ Lösung: **zum Beispiel durch (9|3) und (3|11)**
+- `03` AFB I · _Kommunizieren_ · Im Schrägbild von dem Quader fehlt hinten eine Ecke. / Tippe die fehlende Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 15 × 13; Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (9|7), Strecke durch (9|1) und (11|3), Strecke durch (9|7) und (1|7), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3), Strecke durch (1|7) und (3|9))_ Lösung: **(11|9)**
+- `04` AFB I · _Kommunizieren_ · Im Schrägbild von dem Quader fehlt vorn eine Kante. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 14 × 10; Strecke durch (1|1) und (9|1), Strecke durch (4|4) und (12|4), Strecke durch (1|1) und (4|4), Strecke durch (9|1) und (9|5), Strecke durch (12|4) und (12|8), Strecke durch (9|1) und (12|4), Strecke durch (12|8) und (4|8), Strecke durch (9|5) und (12|8), Strecke durch (1|5) und (1|1), Strecke durch (4|8) und (4|4), Strecke durch (1|5) und (4|8))_ Lösung: **zum Beispiel durch (9|5) und (1|5)**
+- `05` AFB II · _Kommunizieren_ · Vorn ist die Grundfläche von einem Prisma gezeichnet. / Die Körperhöhe ist 3 cm. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, über wie viele Kästchendiagonalen jede Kante nach hinten läuft. _(Bild: Karogitter 13 × 11; Strecke durch (1|1) und (9|1), Strecke durch (9|1) und (1|7), Strecke durch (1|7) und (1|1))_ Lösung: **3**. Typische Fehler: 6 (tiefe-nicht-verkuerzt).
+- `06` AFB I · _Kommunizieren_ · Das Prisma hat ein Dreieck als Grundfläche. / Hinten fehlt eine Ecke. / Tippe die fehlende Ecke an. _(Gitterzeichnen, einen Punkt antippen; Karogitter 15 × 13; Strecke durch (1|1) und (9|1), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (1|7), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3), Strecke durch (1|7) und (3|9))_ Lösung: **(11|3)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten. *Beispiel:* Rechteck 4 cm breit, Körperhöhe 3 cm: 8 Kästchen und 3 Kästchen dazu, also 11 Kästchen breit. *Lösungsschritt:* Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen dein Schrägbild breit ist. _(Bild: koerper)_ Lösung: **12**. Typische Fehler: 10 (sach-schritt-vergessen), 14 (tiefe-nicht-verkuerzt), 6 (laenge-kaestchen).
+- `02` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen dein Schrägbild hoch ist. _(Bild: koerper)_ Lösung: **10**. Typische Fehler: 8 (sach-schritt-vergessen), 12 (tiefe-nicht-verkuerzt), 5 (laenge-kaestchen).
+- `03` AFB II · _Kommunizieren_ · Im Schrägbild fehlt eine verdeckte Kante. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 14 × 12; Strecke durch (1|1) und (9|1), Strecke durch (1|1) und (4|4), Strecke durch (9|1) und (5|7), Strecke durch (12|4) und (8|10), Strecke durch (9|1) und (12|4), Strecke durch (5|7) und (1|1), Strecke durch (8|10) und (4|4), Strecke durch (5|7) und (8|10))_ Lösung: **zum Beispiel durch (4|4) und (12|4)**
+- `04` AFB I · _Kommunizieren_ · Im Schrägbild von dem Quader fehlen hinten zwei Ecken. / Tippe die zwei fehlenden Ecken an. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 17 × 13; Strecke durch (1|1) und (11|1), Strecke durch (1|1) und (3|3), Strecke durch (11|1) und (11|7), Strecke durch (11|7) und (1|7), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3), Strecke durch (1|7) und (3|9))_ Lösung: **(13|3) (13|9)**
+- `05` AFB II · _Kommunizieren_ · Im Schrägbild fehlt die Kante CF. / Zeichne diese Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 13 × 11; Punkte A(1|1), B(9|1), C(1|7), D(3|3), E(11|3), F(3|9); Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (1|7), Strecke durch (11|3) und (3|9), Strecke durch (9|1) und (11|3), Strecke durch (1|7) und (1|1), Strecke durch (3|9) und (3|3))_ Lösung: **zum Beispiel durch (1|7) und (3|9)**
+- `06` AFB III · _Kommunizieren_ · Vorn ist die Grundfläche von einem Prisma gezeichnet. / Die Körperhöhe ist 2 cm. / 1 cm nach hinten ist eine Kästchendiagonale. / Tippe die drei hinteren Ecken an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 15 × 13; Strecke durch (1|1) und (9|1), Strecke durch (9|1) und (1|7), Strecke durch (1|7) und (1|1))_ Lösung: **(3|3) (11|3) (3|9)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten. *Lösungsschritt:* Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / Die Grundfläche ist ein symmetrisches Trapez. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen dein Schrägbild breit ist. _(Bild: koerper)_ Lösung: **18**. Typische Fehler: 16 (sach-schritt-vergessen), 20 (tiefe-nicht-verkuerzt), 9 (laenge-kaestchen).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / Die Grundfläche ist ein Parallelogramm. / Die obere Seite ist um 3 cm nach rechts verschoben. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen dein Schrägbild breit ist. _(Bild: koerper)_ Lösung: **18**. Typische Fehler: 14 (sach-schritt-vergessen), 22 (tiefe-nicht-verkuerzt), 9 (laenge-kaestchen).
+- `03` AFB II · _Kommunizieren_ · Vorn ist die Grundfläche von einem Prisma gezeichnet: ein Trapez. / Die Körperhöhe ist 2 cm. 1 cm nach hinten ist eine Kästchendiagonale. / Tippe die vier hinteren Ecken an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 17 × 13; Strecke durch (1|1) und (11|1), Strecke durch (11|1) und (5|7), Strecke durch (5|7) und (1|7), Strecke durch (1|7) und (1|1))_ Lösung: **(3|3) (13|3) (7|9) (3|9)**
+- `04` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Parallelogramm. / Im Schrägbild fehlt eine verdeckte Kante. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 14 × 10; Strecke durch (1|1) und (7|1), Strecke durch (1|1) und (4|4), Strecke durch (7|1) und (9|5), Strecke durch (10|4) und (12|8), Strecke durch (7|1) und (10|4), Strecke durch (9|5) und (3|5), Strecke durch (12|8) und (6|8), Strecke durch (9|5) und (12|8), Strecke durch (3|5) und (1|1), Strecke durch (6|8) und (4|4), Strecke durch (3|5) und (6|8))_ Lösung: **zum Beispiel durch (4|4) und (10|4)**
+- `05` AFB II · _Kommunizieren_ · Vorn ist ein Dreieck gezeichnet. Es ist die Grundfläche von einem Prisma. / Die Körperhöhe ist 3 cm. 1 cm nach hinten ist eine Kästchendiagonale. / Tippe die hinteren Ecken an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 17 × 15; Strecke durch (1|1) und (9|1), Strecke durch (9|1) und (5|7), Strecke durch (5|7) und (1|1))_ Lösung: **(4|4) (12|4) (8|10)**
+- `06` AFB III · _Kommunizieren_ · Im Schrägbild von dem Prisma fehlt die Tiefenkante BF. / Zeichne diese Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 13 × 9; Punkte A(1|1), B(9|1), C(7|5), D(3|5), E(3|3), F(11|3), G(9|7), H(5|7); Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (9|1) und (7|5), Strecke durch (11|3) und (9|7), Strecke durch (7|5) und (3|5), Strecke durch (9|7) und (5|7), Strecke durch (7|5) und (9|7), Strecke durch (3|5) und (1|1), Strecke durch (5|7) und (3|3), Strecke durch (3|5) und (5|7))_ Lösung: **zum Beispiel durch (9|1) und (11|3)**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten. *Lösungsschritt:* Erster Schritt: 2 · 4,5 = 9.
+
+- `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / Die Grundfläche ist ein rechtwinkliges Dreieck. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kästchen dein Schrägbild breit ist. _(Bild: koerper)_ Lösung: **12**. Typische Fehler: 9 (sach-schritt-vergessen), 15 (tiefe-nicht-verkuerzt), 6 (laenge-kaestchen).
+- `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Schrägbild von dem Prisma in dein Heft. / 1 cm nach rechts oder oben sind 2 Kästchen. / 1 cm nach hinten ist eine Kästchendiagonale. / Gib an, wie viele Kanten du gestrichelt hast. _(Bild: koerper)_ Lösung: **3**. Typische Fehler: 9 (verdeckt-nicht-gezaehlt), 4 (verdeckt-nicht-gezaehlt).
+- `03` AFB II · _Kommunizieren_ · Hinten ist die Grundfläche von einem Prisma gezeichnet. / Die Körperhöhe ist 2 cm. 1 cm nach hinten ist eine Kästchendiagonale. / Tippe die vier vorderen Ecken an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 15 × 11; Strecke durch (3|3) und (9|3), Strecke durch (9|3) und (11|7), Strecke durch (11|7) und (5|7), Strecke durch (5|7) und (3|3))_ Lösung: **(1|1) (7|1) (9|5) (3|5)**
+- `04` AFB III · _Kommunizieren_ · Im Schrägbild von dem Prisma fehlt eine Kante. / Zeichne die fehlende Kante. _(Gitterzeichnen, Strecke durch zwei Punkte zeichnen; Karogitter 13 × 9; Strecke durch (1|1) und (9|1), Strecke durch (3|3) und (11|3), Strecke durch (9|1) und (7|5), Strecke durch (11|3) und (9|7), Strecke durch (9|1) und (11|3), Strecke durch (7|5) und (3|5), Strecke durch (9|7) und (5|7), Strecke durch (7|5) und (9|7), Strecke durch (3|5) und (1|1), Strecke durch (5|7) und (3|3), Strecke durch (3|5) und (5|7))_ Lösung: **zum Beispiel durch (1|1) und (3|3)**
+- `05` AFB II · _Kommunizieren_ · Ein Schrägbild soll genau 13 Kästchen breit werden. Die Körperhöhe ist 5 cm. / 1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale. / Vorn steht ein Rechteck. / Berechne, wie breit das Rechteck in Wirklichkeit sein muss. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4 cm**. Typische Fehler: 8 cm (laenge-kaestchen), 1,5 cm (tiefe-nicht-verkuerzt).
+- `06` AFB III · _Kommunizieren_ · Im Schrägbild von dem Prisma fehlen zwei Ecken: eine vorn und eine hinten. / Tippe die zwei fehlenden Ecken an. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 15 × 13; Strecke durch (3|3) und (11|3), Strecke durch (1|1) und (3|3), Strecke durch (1|7) und (1|1))_ Lösung: **(9|1) (3|9)**
+
+## 8.6.5-V1: Ich kann die Grundfläche und das Volumen eines Prismas berechnen.
+
+Grundlage, die F übt: Die Kästchen in der Grundfläche zählen und mit der Körperhöhe malnehmen
+
+Baut auf: 8.6.1-P2 (Ich kann die Eigenschaften von Prismen benennen: Ecken, Kanten, Flächen, Grundfläche, Mantel und Körperhöhe.), 8.2.2-D1 (Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.), 6.6.4-V1 (Ich kann das Volumen von Quader und Würfel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen in der Grundfläche. Nimm die Zahl mal die Körperhöhe. *Beispiel:* 6 Kästchen und Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³. *Lösungsschritt:* Zähle zuerst die Kästchen in einer Reihe und dann die Reihen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In der Grundfläche ist jedes Kästchen 1 cm² groß. / Ergänze die Zahlen. / Grundfläche: ▢ cm² / Volumen: ▢ cm² · 6 cm = ▢ cm³ _(Bild: koerper)_ Lösung: g = **10**, g2 = **10**, v = **60**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist halb so groß wie ein Rechteck. / Ergänze die Zahlen. / Grundfläche: 6 cm · 8 cm : 2 = ▢ cm² / Volumen: ▢ cm² · 5 cm = ▢ cm³ _(Bild: koerper)_ Lösung: g = **24**, g2 = **24**, v = **120**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche von dem Prisma ist 12 cm² groß. / Berechne das Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit cm³ steht fest)_ Lösung: **84 cm³**. Typische Fehler: 19 cm³ (sach-schritt-vergessen), 12 cm³ (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche. / Kreuze die richtige Rechnung für das Volumen an. _(Bild: koerper)_
+  - ☐ 4 cm + 3 cm + 7 cm = 14 cm
+  - ☐ 4 cm · 3 cm · 7 cm = 84 cm³
+  - ☑ 4 cm · 3 cm : 2 · 7 cm = 42 cm³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wassertrog hat die Form von einem Prisma. / Ergänze die Zahlen. / Grundfläche: 3 dm · 2 dm = ▢ dm² / Volumen: ▢ dm² · 3 dm = ▢ dm³ _(Bild: koerper)_ Lösung: g = **6**, g2 = **6**, v = **18**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Alle drei Prismen sind gleich hoch. / Jedes Kästchen in der Grundfläche ist 1 cm² groß. / Kreuze das Prisma mit dem größten Volumen an.
+  - ☐ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☑ C _(Bild: koerper)_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für jedes Prisma gilt: V = G · h_K. *Beispiel:* G = 6 cm² und h_K = 5 cm: V = 6 cm² · 5 cm = 30 cm³. *Lösungsschritt:* Berechne zuerst den Flächeninhalt G der Grundfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche. / Berechne das Volumen. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **1152 cm³**. Typische Fehler: 2304 cm³ (prisma-dreieck-halb), 768 cm³ (volumen-oberflaeche-verwechselt), 96 cm³ (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die gestrichelte Linie ist die Höhe h im Dreieck. / Berechne das Volumen von dem Prisma. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **120 cm³**. Typische Fehler: 240 cm³ (prisma-dreieck-halb), 48 cm³ (prisma-hoehe-verwechselt), 184 cm³ (volumen-oberflaeche-verwechselt), 12 cm³ (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Säule ist 4 dm hoch. / Ihre Grundfläche ist ein Rechteck mit 3 dm und 8 dm. / Berechne ihr Volumen. / Wähle auch die passende Einheit. _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **96 dm³**. Typische Fehler: 136 dm³ (volumen-oberflaeche-verwechselt), 24 dm³ (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne Schritt für Schritt. / Grundfläche: G = ▢ cm² / Volumen: V = G · h_K = ▢ cm³ _(Bild: koerper)_ Lösung: g = **24**, v = **144**
+- `05` AFB II · _Argumentieren_ · Lena rechnet für das Volumen: 12 cm² · 3 cm = 36 cm³. / Beurteile die Rechnung. _(Bild: koerper)_
+  - ☐ Falsch. / Richtig ist 12 cm² + 6 cm.
+  - ☐ Stimmt. / Grundfläche mal Höhe ergibt das Volumen.
+  - ☑ Falsch. / 3 cm ist die Höhe im Dreieck. / Richtig ist 12 cm² · 6 cm = 72 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ole rechnet für das Volumen: 16 cm · 12 cm · 7 cm = 1344 cm³. / Kreuze die Erklärung für den Fehler an. _(Bild: koerper)_
+  - ☐ Es fehlt die dritte Seite vom Dreieck.
+  - ☐ Die Rechnung stimmt.
+  - ☑ Die Grundfläche ist ein Dreieck. / Es fehlt „: 2“. / Richtig sind 672 cm³.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für jedes Prisma gilt: V = G · h_K. *Lösungsschritt:* Berechne zuerst den Flächeninhalt G der Grundfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche von dem Prisma ist ein Trapez. / Berechne das Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **135 cm³**. Typische Fehler: 270 cm³ (prisma-dreieck-halb), 171 cm³ (volumen-oberflaeche-verwechselt), 18 cm³ (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche von dem Prisma ist ein Parallelogramm. / Berechne das Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **90 cm³**. Typische Fehler: 80 cm³ (prisma-hoehe-verwechselt), 130 cm³ (volumen-oberflaeche-verwechselt), 20 cm³ (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Keil hat ein rechtwinkliges Dreieck als Grundfläche. / Berechne sein Volumen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **60 cm³**. Typische Fehler: 120 cm³ (prisma-dreieck-halb), 45 cm³ (prisma-hoehe-verwechselt), 135 cm³ (volumen-oberflaeche-verwechselt), 7,5 cm³ (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dachboden ist 8,5 m lang. / Sein Querschnitt ist ein Dreieck mit der Grundseite 8 m und der Höhe 3 m. / Berechne das Volumen von dem Dachboden. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **102 m³**. Typische Fehler: 204 m³ (prisma-dreieck-halb), 36 m³ (prisma-hoehe-verwechselt), 177 m³ (volumen-oberflaeche-verwechselt), 12 m³ (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein Rechteck mit den Seiten 5 cm und 4 cm. / Die Körperhöhe ist 1,5 dm. / Berechne das Volumen in Kubikzentimetern. _(Größe eingeben, Einheit wählen aus cm³, dm³, cm², dm²; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **300 cm³**. Typische Fehler: 30 cm³ (einheiten-nicht-angeglichen), 310 cm³ (volumen-oberflaeche-verwechselt), 20 cm³ (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prisma A hat als Grundfläche ein Dreieck mit der Grundseite 6 cm und der Höhe 4 cm. / Prisma B hat als Grundfläche ein Rechteck mit den Seiten 6 cm und 3 cm. / Beide Prismen haben die Körperhöhe 9 cm. / Kreuze an, welches Prisma das größere Volumen hat.
+  - ☐ Prisma A
+  - ☐ Beide haben dasselbe Volumen.
+  - ☐ Das kann man nicht entscheiden.
+  - ☑ Prisma B
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne das Volumen vorher und nachher aus.
+
+- `01` AFB I · _Argumentieren_ · Ein Prisma hat die Grundfläche 12 cm² und die Körperhöhe 3 cm. / Ali sagt: „Wenn ich die Körperhöhe verdopple, verdoppelt sich auch das Volumen.“ / Beurteile die Aussage.
+  - ☐ Falsch. Das Volumen wird viermal so groß: 144 cm³.
+  - ☑ Stimmt. Aus 36 cm³ werden 72 cm³.
+  - ☐ Falsch. Das Volumen hängt nur von der Grundfläche ab.
+  - ☐ Falsch. Das Volumen wächst nur um 3 cm³.
+- `02` AFB II · _Argumentieren_ · Ein Prisma hat als Grundfläche ein Rechteck mit den Seiten 2 cm und 5 cm. Die Körperhöhe ist 5 cm. / Ali verdoppelt beide Seiten vom Rechteck und sagt: „Jetzt ist das Volumen doppelt so groß.“ / Beurteile die Aussage.
+  - ☐ Falsch. Das Volumen wird achtmal so groß: 400 cm³.
+  - ☑ Falsch. Die Grundfläche wird viermal so groß. Aus 50 cm³ werden 200 cm³.
+  - ☐ Stimmt. Aus 50 cm³ werden 100 cm³.
+  - ☐ Falsch. Das Volumen bleibt gleich, weil die Körperhöhe gleich bleibt.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein Dreieck mit der Grundseite 4 cm und der Höhe 3 cm. Die Körperhöhe ist 3 dm. / Paul rechnet: 4 · 3 : 2 · 3 = 18. Paul schreibt: V = 18 cm³. / Kreuze die Erklärung für den Fehler an.
+  - ☐ Die Rechnung stimmt.
+  - ☑ Die Körperhöhe muss zuerst in Zentimeter umgewandelt werden. Richtig sind 180 cm³.
+  - ☐ „: 2“ ist falsch. Richtig sind 36 cm³.
+  - ☐ Es fehlt nur die Einheit. Richtig sind 18 dm³.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck. Die zwei kurzen Seiten heißen a und b, die lange Seite heißt c. / Kreuze den Term für das Volumen an.
+  - ☐ a · c : 2 · h_K
+  - ☐ a · b : 2 + h_K
+  - ☑ a · b : 2 · h_K
+  - ☐ (a + b + c) · h_K
+  - ☐ a · b · h_K
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Pflanzkasten hat ein Trapez als Grundfläche. / Berechne, wie viel Erde hineinpasst. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **192 dm³**. Typische Fehler: 216 dm³ (volumen-oberflaeche-verwechselt), 384 dm³ (prisma-dreieck-halb), 24 dm³ (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prisma A hat als Grundfläche ein Dreieck mit der Grundseite 12 cm und der Höhe 4 cm. / Prisma B hat als Grundfläche ein Rechteck mit den Seiten 12 cm und 2 cm. / Beide Prismen haben die Körperhöhe 5 cm. / Kreuze an, welches Prisma das größere Volumen hat.
+  - ☐ Prisma A
+  - ☑ Beide haben dasselbe Volumen.
+  - ☐ Prisma B
+  - ☐ Das kann man ohne die Seiten vom Dreieck nicht entscheiden.
+
+## 8.6.5-V2: Ich kann mit der Volumenformel rückwärts rechnen und Sachaufgaben lösen, auch mit Litern.
+
+Grundlage, die F übt: An einem Quader aus Volumen und Grundfläche die Höhe bestimmen und Kubikdezimeter in Liter umwandeln
+
+Baut auf: 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas berechnen.), 6.6.3-U2 (Ich kann Liter und Milliliter umwandeln und Volumen über mehrere Einheiten umrechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Volumen ist Grundfläche mal Körperhöhe. Rückwärts teilst du. *Beispiel:* 60 cm³ und 12 cm²: 60 : 12 = 5. Die Körperhöhe ist 5 cm. *Lösungsschritt:* Teile das Volumen durch die Grundfläche.
+
+- `01` AFB I · _Modellieren_ · Das Prisma hat das Volumen 42 cm³. / Seine Grundfläche ist 6 cm² groß. / Berechne die Körperhöhe. _(Bild: koerper)_ _(Größe eingeben, Einheit cm steht fest)_ Lösung: **7 cm**. Typische Fehler: 36 cm (sach-schritt-vergessen), 252 cm (sach-schritt-vergessen).
+- `02` AFB I · _Modellieren_ · Eine Rampe aus Erde hat die Form von einem Prisma. / Die Fläche vorn ist 24 m² groß. / Berechne das Volumen von der Rampe. _(Bild: koerper)_ _(Größe eingeben, Einheit m³ steht fest)_ Lösung: **96 m³**. Typische Fehler: 28 m³ (sach-schritt-vergessen), 192 m³ (prisma-dreieck-halb).
+- `03` AFB I · _Modellieren_ · Das Prisma hat das Volumen 75 cm³ und die Grundfläche 15 cm². / Kreuze die richtige Rechnung für die Körperhöhe an. _(Bild: koerper)_
+  - ☐ 75 − 15 = 60
+  - ☑ 75 cm³ : 15 cm² = 5 cm
+  - ☐ 75 · 15 = 1125
+- `04` AFB I · _Modellieren_ · Das Prisma hat das Volumen 60 cm³. / In der Grundfläche ist jedes Kästchen 1 cm² groß. / Ergänze die Zahlen. / Grundfläche: ▢ cm² / Körperhöhe: 60 cm³ : ▢ cm² = ▢ cm _(Bild: koerper)_ Lösung: g = **20**, g2 = **20**, h = **3**
+- `05` AFB II · _Modellieren_ · Eine Schachtel hat die Form von einem Prisma. / Die Grundfläche ist ein Rechteck. / Berechne das Volumen von der Schachtel. _(Bild: koerper)_ _(Größe eingeben, Einheit cm³ steht fest)_ Lösung: **60 cm³**. Typische Fehler: 104 cm³ (volumen-oberflaeche-verwechselt), 30 cm³ (sach-schritt-vergessen).
+- `06` AFB I · _Modellieren_ · Das Prisma hat das Volumen 120 cm³. / Berechne den Flächeninhalt von der Grundfläche. _(Bild: koerper)_ _(Größe eingeben, Einheit cm² steht fest)_ Lösung: **24 cm²**. Typische Fehler: 115 cm² (sach-schritt-vergessen), 600 cm² (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts teilst du: h_K = V : G und G = V : h_K. *Beispiel:* V = 60 cm³ und G = 12 cm²: h_K = 60 cm³ : 12 cm² = 5 cm. *Lösungsschritt:* Überlege zuerst, welche zwei Größen du kennst.
+
+- `01` AFB I · _Modellieren_ · Ein Prisma hat das Volumen 150 cm³. / Seine Grundfläche ist 30 cm² groß. / Berechne die Körperhöhe. / Wähle auch die passende Einheit. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **5 cm**. Typische Fehler: 120 cm (sach-schritt-vergessen).
+- `02` AFB I · _Modellieren_ · Das Prisma hat das Volumen 486 cm³. / Berechne den Flächeninhalt G der Grundfläche. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **54 cm²**. Typische Fehler: 477 cm² (sach-schritt-vergessen), 108 cm² (prisma-dreieck-halb).
+- `03` AFB II · _Modellieren_ · Ein Aquarium hat die Form von einem Prisma. / Berechne, wie viele Liter Wasser hineinpassen. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus l, dm², dm; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **20 l**. Typische Fehler: 2 l (umrechnungszahl), 10 l (sach-schritt-vergessen).
+- `04` AFB I · _Modellieren_ · 1 dm³ ist genauso viel wie 1 l. / Ergänze die Zahlen. / 9 dm³ = ▢ l / 37 l = ▢ dm³ / 2 l = ▢ cm³ Lösung: a = **9**, b = **37**, c = **2000**
+- `05` AFB II · _Modellieren_ · Eine Kerze hat ein Dreieck als Grundfläche. / Für die Kerze werden 120 cm³ Wachs gebraucht. / Berechne die Körperhöhe von der Kerze. / Wähle auch die passende Einheit. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **10 cm**. Typische Fehler: 5 cm (prisma-dreieck-halb), 30 cm (prisma-hoehe-verwechselt).
+- `06` AFB III · _Modellieren_ · In eine Vase passen 12 l Wasser. / Die Vase ist ein Prisma mit der Grundfläche 6 dm². / Berechne die Körperhöhe von der Vase. / Wähle auch die passende Einheit. _(Größe eingeben, Einheit wählen aus dm, dm², l)_ Lösung: **2 dm**. Typische Fehler: 6 dm (sach-schritt-vergessen), 72 dm (sach-schritt-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst das Volumen in Kubikmetern. 1 m³ = 1000 l. *Lösungsschritt:* Trapez: G = (a + c) · h : 2.
+
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** Ein Schwimmbecken wird von einer Seite zur anderen gleichmäßig tiefer. / Sein Querschnitt ist ein Trapez: Die parallelen Seiten sind 1,2 m und 2,2 m lang, die Höhe im Trapez ist 10 m. / Das Becken ist 5 m breit. Das ist die Körperhöhe. / Berechne, wie viele Liter Wasser in das Becken passen. / Im Heft: Schreibe deinen Rechenweg auf. _(Größe eingeben, Einheit wählen aus l, m³, m², dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **85 000 l**. Typische Fehler: 85 l (umrechnungszahl), 170 000 l (prisma-dreieck-halb), 110 000 l (sach-frage-verfehlt).
+- `02` AFB II · _Modellieren_ · Eine Dachrinne hat als Querschnitt ein Trapez: Die parallelen Seiten sind 12 cm und 8 cm lang, die Höhe ist 4 cm. / Die Dachrinne ist 5 m lang. / Berechne, wie viele Liter Wasser in die volle Dachrinne passen. _(Größe eingeben, Einheit wählen aus l, cm³, ml, cm²; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **20 l**. Typische Fehler: 0,2 l (einheiten-nicht-angeglichen), 40 l (prisma-dreieck-halb), 0,02 l (umrechnungszahl).
+- `03` AFB II · _Modellieren_ · Das Prisma hat das Volumen 288 cm³. / Seine Grundfläche ist ein Trapez. / Berechne die Körperhöhe. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 6 cm (prisma-dreieck-halb), 7,2 cm (prisma-hoehe-verwechselt).
+- `04` AFB I · _Modellieren_ · Für einen Graben vor der Burg wird Erde ausgehoben. Der Querschnitt ist 4,5 m² groß, der Graben ist 12 m lang. / Ein Wagen kann 6 m³ Erde laden. / Berechne, wie oft der Wagen fahren muss. Lösung: **9**. Typische Fehler: 54 (sach-schritt-vergessen), 324 (sach-schritt-vergessen).
+- `05` AFB II · _Modellieren_ · Eine Schachtel für Schokolade ist ein Prisma. Die Grundfläche ist ein Dreieck mit der Grundseite 6 cm und der Höhe 4 cm. / Die Schachtel ist 20 cm lang. / Berechne das Volumen in Millilitern. _(Größe eingeben, Einheit wählen aus ml, l, cm², cm; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **240 ml**. Typische Fehler: 480 ml (prisma-dreieck-halb), 240 000 ml (umrechnungszahl).
+- `06` AFB III · _Modellieren_ · Ein Prisma hat das Volumen 576 cm³ und die Körperhöhe 12 cm. / Seine Grundfläche ist ein Rechteck. Eine Seite ist 6 cm lang. / Berechne die andere Seite vom Rechteck. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **8 cm**. Typische Fehler: 48 cm (sach-schritt-vergessen), 42 cm (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst das Volumen in Kubikmetern und wandle in Liter um: 1 m³ = 1000 l. *Lösungsschritt:* Erster Schritt: (1 m + 3 m) · 20 m : 2 = 40 m².
+
+- `01` AFB I · _Modellieren_ · **[Heftaufgabe]** Der Querschnitt von einem Schwimmbecken ist ein Trapez: Die parallelen Seiten sind 1 m und 3 m lang, die Höhe im Trapez ist 20 m. Das Becken ist 4 m breit. / Eine Pumpe füllt in jeder Stunde 2000 l Wasser ein. / Berechne, nach wie vielen Stunden das Becken voll ist. / Im Heft: Schreibe deinen Rechenweg auf. Lösung: **80**. Typische Fehler: 160 (prisma-dreieck-halb), 80000 (umrechnungszahl).
+- `02` AFB II · _Modellieren_ · Ein Prisma hat das Volumen 128 cm³ und die Körperhöhe 8 cm. / Seine Grundfläche ist ein Dreieck mit der Grundseite 8 cm. / Berechne die Höhe h in diesem Dreieck. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **4 cm**. Typische Fehler: 2 cm (prisma-dreieck-halb), 16 cm (sach-schritt-vergessen), 8 cm (prisma-hoehe-verwechselt).
+- `03` AFB II · _Modellieren_ · Ein Aquarium hat als Boden ein Rechteck mit den Seiten 7 dm und 5 dm. / Es werden 87,5 l Wasser eingefüllt. / Berechne, wie hoch das Wasser steht. _(Größe eingeben, Einheit wählen aus dm, cm, dm², l)_ Lösung: **2,5 dm**. Typische Fehler: 25 dm (umrechnungszahl), 52,5 dm (sach-schritt-vergessen).
+- `04` AFB III · _Modellieren_ · Ein Aquarium hat als Boden ein Rechteck mit den Seiten 30 cm und 25 cm. / Ein Stein wird ganz ins Wasser gelegt. Das Wasser steigt um 3 cm. / Berechne das Volumen von dem Stein. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2250 cm³**. Typische Fehler: 750 cm³ (sach-schritt-vergessen), 165 cm³ (umfang-flaeche-verwechselt).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Ein Prisma hat die Grundfläche 12 cm² und die Körperhöhe 10 cm. / Noah sagt: „Wenn ich die Grundfläche halbiere und die Körperhöhe verdopple, bleibt das Volumen gleich.“ / Beurteile die Aussage.
+  - ☑ Stimmt. Vorher und nachher sind es 120 cm³.
+  - ☐ Das kommt auf die Form der Grundfläche an.
+  - ☐ Falsch. Das Volumen halbiert sich auf 60 cm³.
+  - ☐ Falsch. Das Volumen verdoppelt sich auf 240 cm³.
+- `06` AFB III · _Modellieren_ · Für einen Wall vor der Burg sind 48 m³ Erde da. / Der Querschnitt vom Wall ist ein Trapez: Die parallelen Seiten sind 5 m und 3 m lang, die Höhe ist 1,5 m. / Berechne, wie lang der Wall wird. _(Größe eingeben, Einheit wählen aus m, m², m³)_ Lösung: **8 m**. Typische Fehler: 4 m (prisma-dreieck-halb), 6,4 m (sach-frage-verfehlt).
+
+## 8.6.X2-G1: Ich kann Prismen mit gleichem Mantel vergleichen und das Prisma mit dem größten Volumen finden.
+
+Grundlage, die F übt: Zwei Prismen mit Kästchen in der Grundfläche vergleichen: Grundfläche zählen und mit der Körperhöhe malnehmen
+
+Baut auf: 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas berechnen.), 8.2.1-R1 (Ich kann den Umfang und den Flächeninhalt von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen. *Beispiel:* Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm². *Lösungsschritt:* Berechne bei jedem Prisma zuerst die Grundfläche.
+
+- `01` AFB I · _Probleme lösen_ · Alle drei Prismen sind gleich hoch. / Jede Grundfläche hat den Umfang 12 cm. / Kreuze das Prisma mit dem größten Volumen an.
+  - ☐ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☑ C _(Bild: koerper)_
+- `02` AFB I · _Probleme lösen_ · In der Grundfläche ist jedes Kästchen 1 cm² groß. / Ergänze die Zahlen. / Umfang der Grundfläche: 5 cm + 1 cm + 5 cm + 1 cm = ▢ cm / Grundfläche: ▢ cm² / Volumen: ▢ cm² · 4 cm = ▢ cm³ _(Bild: koerper)_ Lösung: u = **12**, g = **5**, g2 = **5**, v = **20**
+- `03` AFB I · _Probleme lösen_ · Alle drei Prismen sind gleich hoch. / Jede Grundfläche hat den Umfang 16 cm. / Kreuze das Prisma mit dem kleinsten Volumen an.
+  - ☐ A _(Bild: koerper)_
+  - ☑ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `04` AFB I · _Probleme lösen (+ Kommunizieren)_ · Drei Prismen haben ein Rechteck als Grundfläche. / Jedes Rechteck hat den Umfang 12 cm. / Jedes Prisma ist 5 cm hoch. / Fülle die Tabelle aus. _(Bild: koerper)_ 
+
+  | Länge in cm | Breite in cm | Grundfläche in cm² | Volumen in cm³ |
+  |---|---|---|---|
+  | 5 | 1 | **5** | **25** |
+  | 4 | 2 | **8** | **40** |
+  | 3 | 3 | **9** | **45** |
+
+- `05` AFB II · _Probleme lösen_ · Alle Seitenflächen zusammen bilden den Mantel. / Der Mantel ist ein langes Rechteck. / Berechne die Länge von diesem Rechteck. _(Bild: koerper)_ _(Größe eingeben, Einheit cm steht fest)_ Lösung: **12 cm**. Typische Fehler: 720 cm (umfang-flaeche-verwechselt), 10 cm (prisma-mantel-teil), 6 cm (prisma-hoehe-verwechselt).
+- `06` AFB I · _Probleme lösen_ · Prisma A hat ein Quadrat mit 3 cm Seitenlänge als Grundfläche. / Prisma B hat ein Rechteck mit 5 cm und 1 cm als Grundfläche. / Beide Prismen sind 7 cm hoch. / Kreuze das Prisma mit dem größeren Volumen an. _(Bild: koerper)_
+  - ☐ Beide haben dasselbe Volumen.
+  - ☑ Prisma A
+  - ☐ Prisma B
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Papierstreifen ist so lang wie der Umfang der Grundfläche. *Beispiel:* Streifen 24 cm, Quadrat: 24 cm : 4 = 6 cm Seitenlänge. *Lösungsschritt:* Teile die Länge vom Streifen durch die Zahl der Seiten.
+
+- `01` AFB I · _Probleme lösen_ · Ein Papierstreifen ist 36 cm lang und 7 cm breit. / Er wird zum Mantel von einem Prisma gefaltet. / Die Grundfläche ist ein Quadrat. / Berechne die Seitenlänge von dem Quadrat. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **9 cm**. Typische Fehler: 18 cm (sach-schritt-vergessen), 7 cm (prisma-hoehe-verwechselt), 36 cm (sach-schritt-vergessen).
+- `02` AFB I · _Probleme lösen_ · Ein Papierstreifen ist 28 cm lang und 6 cm breit. / Er wird zum Mantel von diesem Prisma gefaltet. / Die Grundfläche ist ein Quadrat. / Berechne das Volumen von dem Prisma. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **294 cm³**. Typische Fehler: 168 cm³ (volumen-oberflaeche-verwechselt), 42 cm³ (sach-schritt-vergessen).
+- `03` AFB II · _Probleme lösen_ · Aus einem 24 cm langen Papierstreifen wurde der Mantel von diesem Prisma gefaltet. / Die Grundfläche ist ein rechtwinkliges Dreieck. / Berechne das Volumen von dem Prisma. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **240 cm³**. Typische Fehler: 480 cm³ (prisma-dreieck-halb).
+- `04` AFB I · _Probleme lösen_ · Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet. / Alle Prismen sind gleich hoch. / Kreuze das Prisma mit dem größten Volumen an.
+  - ☑ A _(Bild: koerper)_
+  - ☐ B _(Bild: koerper)_
+  - ☐ C _(Bild: koerper)_
+- `05` AFB II · _Argumentieren (+ Probleme lösen)_ · Aus zwei gleichen Papierstreifen werden zwei Prismen gefaltet. / Eine Grundfläche ist ein Quadrat mit 6 cm Seitenlänge. / Die andere ist ein Rechteck mit 10 cm und 2 cm. / Emre sagt: „Beide Prismen haben dasselbe Volumen.“ / Beurteile die Aussage. _(Bild: koerper)_
+  - ☐ Stimmt. / Beide Grundflächen haben den Umfang 24 cm.
+  - ☑ Falsch. / Die Grundflächen sind verschieden groß: 36 cm² und 20 cm².
+  - ☐ Stimmt. / Beide Prismen haben denselben Mantel.
+- `06` AFB III · _Probleme lösen_ · Ein Papierstreifen ist 28 cm lang. / Er wird zum Mantel von einem Prisma. / Die Grundfläche ist ein Rechteck mit 10 cm Länge. / Ergänze die Zahlen. / Breite vom Rechteck: ▢ cm / Grundfläche: G = ▢ cm² / Volumen bei h_K = 5 cm: V = ▢ cm³ Lösung: b = **4**, g = **40**, v = **200**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Länge plus Breite ist der halbe Umfang. *Lösungsschritt:* Je näher das Rechteck am Quadrat ist, desto größer ist seine Fläche.
+
+- `01` AFB I · _Probleme lösen (+ Kommunizieren)_ · Aus 20 cm langen Papierstreifen werden Prismen mit einem Rechteck als Grundfläche gefaltet. Alle sind 5 cm hoch. / Fülle die Tabelle aus. 
+
+  | Länge in cm | Breite in cm | Grundfläche in cm² | Volumen in cm³ |
+  |---|---|---|---|
+  | 9 | **1** | **9** | **45** |
+  | 7 | **3** | **21** | **105** |
+  | 5 | **5** | **25** | **125** |
+
+- `02` AFB II · _Probleme lösen_ · Ein Papierstreifen ist 10 cm lang und 8 cm breit. Er wird zum Mantel von einem Prisma mit einem Quadrat als Grundfläche. / Berechne das Volumen von dem Prisma. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **50 cm³**. Typische Fehler: 80 cm³ (volumen-oberflaeche-verwechselt), 20 cm³ (sach-schritt-vergessen).
+- `03` AFB II · _Probleme lösen_ · Vier Rechtecke haben alle den Umfang 24 cm. / Kreuze das Rechteck an, das als Grundfläche das größte Volumen ergibt.
+  - ☐ 7 cm und 5 cm
+  - ☐ 10 cm und 2 cm
+  - ☑ 6 cm und 6 cm
+  - ☐ 8 cm und 4 cm
+- `04` AFB I · _Probleme lösen_ · Aus einem 30 cm langen und 4,5 cm breiten Papierstreifen werden nacheinander verschiedene Prismen gefaltet. / Berechne den Flächeninhalt vom Mantel. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **135 cm²**. Typische Fehler: 69 cm² (umfang-flaeche-verwechselt), 56,25 cm² (sach-frage-verfehlt).
+- `05` AFB II · _Probleme lösen_ · Aus einem 32 cm langen Papierstreifen wird der Mantel von einem Prisma mit einem Quadrat als Grundfläche. / Das Prisma hat das Volumen 160 cm³. / Berechne die Körperhöhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **2,5 cm**. Typische Fehler: 5 cm (umfang-flaeche-verwechselt), 20 cm (sach-schritt-vergessen).
+- `06` AFB III · _Probleme lösen_ · Aus einem 24 cm langen Papierstreifen wird der Mantel von einem Prisma. Die Grundfläche ist ein Rechteck, das doppelt so lang wie breit ist. / Die Körperhöhe ist 7,5 cm. / Berechne das Volumen. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **240 cm³**. Typische Fehler: 270 cm³ (sach-frage-verfehlt), 180 cm³ (volumen-oberflaeche-verwechselt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst, ob die Seitenlänge passt: 24 cm : 6.
+
+- `01` AFB I · _Probleme lösen_ · Aus einem 24 cm langen Papierstreifen wird der Mantel von einem Prisma. Die Grundfläche ist ein regelmäßiges Sechseck. / Ein regelmäßiges Sechseck mit 4 cm Seitenlänge ist 41,6 cm² groß. Die Körperhöhe ist 10 cm. / Berechne das Volumen von dem Prisma. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **416 cm³**. Typische Fehler: 240 cm³ (volumen-oberflaeche-verwechselt), 360 cm³ (sach-frage-verfehlt).
+- `02` AFB II · _Probleme lösen_ · Aus gleich langen Papierstreifen werden Prismen mit gleicher Körperhöhe gefaltet. / Kreuze die Aussage an, die stimmt.
+  - ☐ Das Volumen hängt nur von der Körperhöhe ab.
+  - ☐ Das Prisma mit dem Dreieck hat das größte Volumen, weil es die wenigsten Seitenflächen hat.
+  - ☐ Alle Prismen haben dasselbe Volumen, weil der Mantel gleich groß ist.
+  - ☑ Je näher die Grundfläche an einem Kreis ist, desto größer ist das Volumen.
+- `03` AFB II · _Probleme lösen_ · Aus drei 24 cm langen Papierstreifen werden drei gleich hohe Prismen gefaltet. / Die Grundflächen: ein Dreieck mit 24 cm², ein Quadrat und ein regelmäßiges Sechseck mit 41,6 cm². / Lina ordnet die Prismen vom kleinsten zum größten Volumen. / Kreuze die richtige Reihenfolge an.
+  - ☑ Dreieck, Quadrat, Sechseck
+  - ☐ Quadrat, Dreieck, Sechseck
+  - ☐ Sechseck, Quadrat, Dreieck
+  - ☐ Alle drei sind gleich groß.
+- `04` AFB III · _Probleme lösen_ · Ein Blatt Papier ist 28 cm lang und 20 cm breit. Es wird zum Mantel von einem Prisma mit einem Quadrat als Grundfläche. / Man kann das Blatt längs oder quer falten. / Berechne das Volumen von dem größeren der zwei Prismen. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **980 cm³**. Typische Fehler: 700 cm³ (sach-frage-verfehlt), 560 cm³ (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Probleme lösen_ · Ein Rechteck hat den Umfang 26 cm. Seine Seiten sind ganze Zentimeter lang (1 cm, 2 cm, 3 cm und so weiter). / Bestimme den größten Flächeninhalt, den das Rechteck haben kann. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **42 cm²**. Typische Fehler: 42,25 cm² (sach-frage-verfehlt), 12 cm² (gleicher-umfang-gleiche-flaeche), 26 cm² (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren (+ Probleme lösen)_ · Zwei Prismen sind 9 cm hoch. Die Grundflächen sind ein Quadrat mit 6 cm Seitenlänge und ein Rechteck mit 9 cm und 4 cm. / Lena sagt: „Die Prismen haben dasselbe Volumen. Also ist auch ihr Mantel gleich groß.“ / Beurteile die Aussage.
+  - ☐ Stimmt. Beide Grundflächen sind 36 cm² groß.
+  - ☐ Falsch. Schon die Volumen sind verschieden.
+  - ☐ Stimmt. Gleiche Grundfläche und gleiche Körperhöhe ergeben denselben Mantel.
+  - ☑ Falsch. Das Volumen ist gleich, aber die Umfänge sind 24 cm und 26 cm. Die Mäntel sind 216 cm² und 234 cm² groß.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -5845,6 +6901,13 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `wuerfel-verdeckt` | Zählt bei Würfelbauten nur die sichtbaren Würfel und vergisst verdeckte Würfel darunter oder dahinter. | Zähle Schicht für Schicht. Ein Würfel oben braucht einen Würfel darunter. | Du zählst jetzt auch verdeckte Würfel mit. |
 | `netz-ecken-gezaehlt` | Zählt Ecken oder Kanten im Netz statt am gefalteten Körper. | Beim Falten treffen sich mehrere Ecken des Netzes in einer Ecke des Körpers. | Du zählst Ecken jetzt am fertigen Körper und nicht im Netz. |
 | `prisma-pyramide` | Verwechselt Prisma (zwei gleiche Vielecke, Rechtecke an den Seiten) und Pyramide (ein Vieleck, Dreiecke bis zur Spitze). | Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma. | Du hältst Prisma und Pyramide jetzt auseinander. |
+| `prisma-grundflaeche-vergessen` | Vergisst beim Oberflächeninhalt des Prismas eine oder beide Grundflächen (rechnet G + M oder nur M). | Ein Prisma hat zwei Grundflächen. Zum Mantel kommen beide dazu: O = 2 · G + M. | Du denkst beim Oberflächeninhalt jetzt an beide Grundflächen. |
+| `prisma-mantel-teil` | Nimmt für den Mantel nur eine Seitenfläche oder nicht alle Seitenflächen. | Der Mantel besteht aus allen Seitenflächen. Zusammen sind sie ein Rechteck: so lang wie der Umfang der Grundfläche, so hoch wie das Prisma. | Du nimmst für den Mantel jetzt alle Seitenflächen. |
+| `prisma-hoehe-verwechselt` | Verwechselt die Körperhöhe des Prismas mit der Höhe in der Grundfläche. | Die Höhe h gehört zur Grundfläche, zum Beispiel zum Dreieck. Die Körperhöhe ist der Abstand der beiden Grundflächen. | Du hältst die Körperhöhe und die Höhe in der Grundfläche jetzt auseinander. |
+| `prisma-grundflaeche-unten` | Hält bei einem liegenden Prisma die Fläche, auf der es liegt, für die Grundfläche. | Die Grundflächen sind die zwei gleichen Flächen, die sich gegenüberliegen. Ein Prisma kann auch auf einer Seitenfläche liegen. | Du erkennst die Grundfläche jetzt auch bei einem liegenden Prisma. |
+| `prisma-dreieck-halb` | Vergisst bei der Grundfläche das Halbieren (Dreieck, Trapez) oder halbiert an der falschen Stelle. | Ein Dreieck ist ein halbes Rechteck: Grundseite mal Höhe, dann durch 2. Erst danach kommt die Körperhöhe. | Du denkst beim Dreieck jetzt an das Halbieren. |
+| `prisma-netz-gespiegelt` | Erkennt nicht, dass eine Grundfläche im Netz falsch herum oder an der falschen Stelle liegt. | Falte das Netz in Gedanken. Jede Seite der Grundfläche muss auf die Seitenfläche mit derselben Breite treffen. | Du prüfst jetzt die Lage der Grundfläche im Netz. |
+| `prisma-klebeflaeche` | Zählt bei zusammengesetzten Körpern die Klebefläche zur Oberfläche oder zieht sie nur einmal ab. | Wo zwei Körper aneinanderstoßen, liegt keine Fläche außen. Zur Oberfläche gehört nur, was du von außen anfassen kannst. | Du lässt bei zusammengesetzten Körpern jetzt die Klebefläche weg. |
 | `name-nach-seitenflaeche` | Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche. | Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken. | Du benennst den Körper jetzt nach seiner Grundfläche. |
 | `gegenueber-benachbart` | Hält im Würfelnetz benachbarte Flächen für gegenüberliegend. | Zwei Flächen, die eine Kante gemeinsam haben, liegen nebeneinander. Gegenüber liegt die Fläche, die die andere nicht berührt. | Du findest gegenüberliegende Flächen jetzt sicher. |
 | `runde-koerper-zaehlen` | Zählt bei Zylinder und Kegel die gekrümmte Fläche oder die Kreislinien nicht mit oder hält die Spitze für eine Kante. | Eine gekrümmte Fläche ist auch eine Fläche. Eine Kante ist dort, wo zwei Flächen zusammenstoßen. | Du zählst Flächen und Kanten an runden Körpern jetzt richtig. |
@@ -5998,13 +7061,6 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 8.6.1-L1 Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen. Baut auf: nur Grundschulstoff
-- 8.6.2-L1 Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen und selbst zeichnen. Baut auf: nur Grundschulstoff
-- 8.6.3-L1 Ich kann den Oberflächeninhalt von Prismen berechnen. Baut auf: nur Grundschulstoff
-- 8.6.4-L1 Ich kann das Schrägbild eines Prismas vervollständigen und selbst zeichnen. Baut auf: nur Grundschulstoff
-- 8.6.5-L1 Ich kann Grundfläche und Volumen eines Prismas berechnen und mit der Volumenformel arbeiten. Baut auf: nur Grundschulstoff
-- 8.6.X1-L1 Ich kann die Eigenschaften von Prismen erkennen und damit Oberflächeninhalte von zusammengesetzten Körpern berechnen. Baut auf: nur Grundschulstoff
-- 8.6.X2-L1 Ich kann mit verschiedenen Prismen-Netzen das Prisma mit dem größtmöglichen Volumen herstellen. Baut auf: nur Grundschulstoff
 - 8.7.1-L1 Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln. Baut auf: nur Grundschulstoff
 - 8.7.X1-L1 Ich kann in Schaubildern dargestellte Daten beschreiben. Baut auf: nur Grundschulstoff
 - 8.7.2-L1 Ich kann Schaubilder kritisch vergleichen und beurteilen. Baut auf: nur Grundschulstoff

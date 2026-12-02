@@ -156,13 +156,28 @@ const roh = [
     }),
   ]],
   ['Prismen', [
-    uk(1, 'Prisma', ['Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen.']),
-    uk(2, 'Netz', ['Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen und selbst zeichnen.']),
-    uk(3, 'Oberflächeninhalt', ['Ich kann den Oberflächeninhalt von Prismen berechnen.']),
-    uk(4, 'Schrägbild', ['Ich kann das Schrägbild eines Prismas vervollständigen und selbst zeichnen.']),
-    uk(5, 'Volumen', ['Ich kann Grundfläche und Volumen eines Prismas berechnen und mit der Volumenformel arbeiten.']),
-    ex('Zusammengesetzte Körper', ['Ich kann die Eigenschaften von Prismen erkennen und damit Oberflächeninhalte von zusammengesetzten Körpern berechnen.']),
-    ex('Wer findet das größte Prisma?', ['Ich kann mit verschiedenen Prismen-Netzen das Prisma mit dem größtmöglichen Volumen herstellen.']),
+    uk(1, 'Prisma', {
+      P1: 'Ich kann Prismen von anderen Körpern unterscheiden und ihre Grundfläche erkennen.',
+      P2: 'Ich kann die Eigenschaften von Prismen benennen: Ecken, Kanten, Flächen, Grundfläche, Mantel und Körperhöhe.',
+    }),
+    uk(2, 'Netz', {
+      N1: 'Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen.',
+      N2: 'Ich kann Netze von Prismen prüfen und selbst zeichnen.',
+    }),
+    uk(3, 'Oberflächeninhalt', {
+      O1: 'Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.',
+      O2: 'Ich kann Sachaufgaben zum Oberflächeninhalt von Prismen lösen und rückwärts rechnen.',
+    }),
+    ex('Zusammengesetzte Körper', { K1: 'Ich kann Volumen und Oberflächeninhalt von Körpern berechnen, die aus Prismen zusammengesetzt sind.' }),
+    uk(4, 'Schrägbild', {
+      S1: 'Ich kann Schrägbilder von Prismen lesen und vervollständigen.',
+      S2: 'Ich kann das Schrägbild eines Prismas selbst zeichnen.',
+    }),
+    uk(5, 'Volumen', {
+      V1: 'Ich kann die Grundfläche und das Volumen eines Prismas berechnen.',
+      V2: 'Ich kann mit der Volumenformel rückwärts rechnen und Sachaufgaben lösen, auch mit Litern.',
+    }),
+    ex('Wer findet das größte Prisma?', { G1: 'Ich kann Prismen mit gleichem Mantel vergleichen und das Prisma mit dem größten Volumen finden.' }),
   ]],
   ['Daten', [
     uk(1, 'Daten erfassen und darstellen', ['Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln.']),
@@ -214,6 +229,13 @@ const heft = {
   '8.5.3': 'Schreibe K, p % und Z untereinander und markiere, was gesucht ist. Schreibe erst die Formel, dann die Formel mit den eingesetzten Werten.',
   '8.5.4': 'Schreibe die Zeit als Bruch vom Jahr auf: 5 Monate sind 5⁄12 Jahr, 90 Tage sind 90⁄360 Jahr.',
   '8.5.5': 'Lege eine Tabelle an: Jahr, Kapital am Anfang, Zinsen, Kapital am Ende. Das Kapital am Ende ist das Kapital am Anfang vom nächsten Jahr.',
+  '8.6.1': 'Male bei jedem Prisma zuerst die zwei Grundflächen farbig an. Schreibe die Körperhöhe h_K an eine Kante zwischen den Grundflächen.',
+  '8.6.2': 'Zeichne zuerst den Streifen aus allen Seitenflächen. Er ist so lang wie der Umfang der Grundfläche. Setze dann die zwei Grundflächen an.',
+  '8.6.3': 'Schreibe drei Zeilen: Grundfläche G, Mantel M = u · h_K, Oberflächeninhalt O = 2 · G + M. Schreibe zu jedem Ergebnis die Einheit.',
+  '8.6.X1': 'Zeichne den Körper als Skizze und zerlege ihn mit einer Linie in bekannte Körper. Streiche die Klebefläche durch.',
+  '8.6.4': 'Zeichne zuerst die Grundfläche vorn in wahrer Größe. Zeichne dann alle Kanten nach hinten schräg über die Kästchendiagonalen. Verdeckte Kanten strichelst du.',
+  '8.6.5': 'Schreibe zwei Zeilen: erst die Grundfläche G, dann V = G · h_K. Prüfe vor dem Rechnen, ob alle Längen dieselbe Einheit haben.',
+  '8.6.X2': 'Lege eine Tabelle an: Form der Grundfläche, Seitenlängen, Grundfläche G, Volumen V. Markiere das größte Volumen.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -443,6 +465,57 @@ const wortspeicher = {
     w('Zinsfaktor', 'M', 'Die Zahl, mit der das Kapital jedes Jahr malgenommen wird. Bei 3 % ist q = 1,03.'),
     w('Laufzeit', 'M', 'Die Zeit, für die das Geld angelegt ist.'),
   ],
+  '8.6.1': [
+    w('Prisma', 'F', 'Ein Körper mit zwei gleichen Vielecken als Grundflächen. Die Seitenflächen sind Rechtecke.'),
+    w('Grundfläche', 'F', 'Eine der zwei gleichen Flächen vom Prisma. Sie liegen sich gegenüber. Das Prisma kann auch auf einer Seitenfläche liegen.'),
+    w('Seitenfläche', 'F', 'Ein Rechteck zwischen den zwei Grundflächen.'),
+    w('Körperhöhe', 'F', 'Der Abstand zwischen den zwei Grundflächen. Sie heißt h_K.'),
+    w('Seitenkante', 'G', 'Eine Kante zwischen den zwei Grundflächen. Sie ist so lang wie die Körperhöhe.'),
+    w('gerades Prisma', 'M', 'Die Seitenkanten stehen senkrecht auf der Grundfläche. Alle Seitenflächen sind Rechtecke.'),
+    w('schiefes Prisma', 'E', 'Die Seitenkanten stehen schräg auf der Grundfläche. Die Seitenflächen sind Parallelogramme.'),
+  ],
+  '8.6.2': [
+    w('Netz', 'F', 'Der aufgeklappte Körper: Alle Flächen liegen flach nebeneinander.'),
+    w('Bandnetz', 'F', 'Ein Netz, in dem alle Seitenflächen als Streifen nebeneinander liegen.'),
+    w('Sternnetz', 'G', 'Ein Netz mit einer Grundfläche in der Mitte. An jeder Seite hängt eine Seitenfläche.'),
+    w('Umfang', 'F', 'Die Länge vom Rand der Grundfläche einmal ganz herum. So lang ist der Streifen aus den Seitenflächen.'),
+    w('Faltkante', 'M', 'Eine Kante, an der zwei Flächen im Netz zusammenhängen.'),
+  ],
+  '8.6.3': [
+    w('Oberflächeninhalt', 'F', 'So groß sind alle Flächen von einem Körper zusammen.'),
+    w('Mantel', 'F', 'Alle Seitenflächen von einem Prisma zusammen.'),
+    w('Mantelfläche', 'G', 'Der Flächeninhalt vom Mantel: M = u · h_K.'),
+    w('Körperhöhe', 'F', 'Der Abstand zwischen den zwei Grundflächen. Sie heißt h_K.'),
+    w('Umfang', 'F', 'Die Länge vom Rand der Grundfläche einmal ganz herum. Er heißt u.'),
+    w('Banderole', 'M', 'Ein Papierstreifen, der einmal um eine Packung herumgeht.'),
+  ],
+  '8.6.X1': [
+    w('zusammengesetzter Körper', 'F', 'Ein Körper aus mehreren bekannten Körpern, zum Beispiel aus einem Quader und einem Prisma.'),
+    w('Klebefläche', 'F', 'Die Fläche, an der zwei Teilkörper aneinanderstoßen. Sie liegt innen und gehört nicht zur Oberfläche.'),
+    w('Teilkörper', 'G', 'Einer der bekannten Körper, aus denen ein zusammengesetzter Körper besteht.'),
+    w('Aussparung', 'M', 'Ein Stück, das aus einem Körper herausgeschnitten ist.'),
+  ],
+  '8.6.4': [
+    w('Schrägbild', 'F', 'Ein Bild von einem Körper, das räumlich aussieht. Kanten nach hinten sind schräg und verkürzt gezeichnet.'),
+    w('verdeckte Kante', 'F', 'Eine Kante, die man von vorne nicht sieht. Sie wird gestrichelt gezeichnet.'),
+    w('Kästchendiagonale', 'F', 'Die Strecke quer durch ein Kästchen, von Ecke zu Ecke.'),
+    w('unverkürzt', 'G', 'So lang wie in Wirklichkeit gezeichnet. Im Schrägbild gilt das für alle Kanten der vorderen Fläche.'),
+    w('Tiefenkante', 'M', 'Eine Kante, die im Schrägbild nach hinten läuft.'),
+  ],
+  '8.6.5': [
+    w('Volumen', 'F', 'So viel Platz nimmt ein Körper ein. Ein anderes Wort ist Rauminhalt.'),
+    w('Grundfläche', 'F', 'Eine der zwei gleichen Flächen vom Prisma. Ihr Flächeninhalt heißt G.'),
+    w('Körperhöhe', 'F', 'Der Abstand zwischen den zwei Grundflächen. Sie heißt h_K.'),
+    w('Liter', 'G', 'Eine Einheit für das Volumen: 1 l = 1 dm³.'),
+    w('Querschnitt', 'M', 'Die Fläche, die man beim geraden Durchschneiden sieht. Bei einem Becken ist sie die Grundfläche vom Prisma.'),
+  ],
+  '8.6.X2': [
+    w('Mantel', 'F', 'Alle Seitenflächen von einem Prisma zusammen.'),
+    w('Umfang', 'F', 'Die Länge vom Rand der Grundfläche einmal ganz herum.'),
+    w('Volumen', 'F', 'So viel Platz nimmt ein Körper ein.'),
+    w('Papierstreifen', 'G', 'Ein langes Rechteck aus Papier. Gefaltet wird es zum Mantel von einem Prisma.'),
+    w('regelmäßig', 'M', 'Alle Seiten sind gleich lang und alle Winkel sind gleich groß.'),
+  ],
 };
 
 Object.assign(wortspeicher, {
@@ -567,6 +640,18 @@ const merkzettel = {
   '8.5.4-T2': { regel: 'Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. Für t Tage gilt Z = K · p : 100 · t : 360.', beispiel: '1800 € zu 2 % für 90 Tage:\nJahreszinsen: 1800 € · 2 : 100 = 36 €\n36 € : 360 · 90 = 9 €' },
   '8.5.5-J1': { regel: 'Bleiben die Zinsen auf dem Konto, bringen sie im nächsten Jahr selbst Zinsen. Rechne Jahr für Jahr mit dem neuen Guthaben.', beispiel: '1000 € zu 10 %:\nJahr 1: 1000 € + 100 € = 1100 €\nJahr 2: 1100 € + 110 € = 1210 €' },
   '8.5.5-J2': { regel: 'Jedes Jahr wird das Kapital mit dem Zinsfaktor q = 1 + p : 100 malgenommen. Nach n Jahren gilt Kₙ = K₀ · qⁿ.', beispiel: '2000 € zu 5 % für 2 Jahre:\nq = 1,05\n2000 € · 1,05 · 1,05 = 2205 €' },
+  '8.6.1-P1': { regel: 'Ein Prisma hat zwei gleiche Vielecke als Grundflächen. Sie liegen sich gegenüber, alle anderen Flächen sind Rechtecke.', beispiel: 'Dreieck als Grundfläche:\n2 Dreiecke und 3 Rechtecke\nEin Quader ist auch ein Prisma.' },
+  '8.6.1-P2': { regel: 'Hat die Grundfläche n Ecken, dann hat das Prisma 2 · n Ecken, 3 · n Kanten und n + 2 Flächen. Die Körperhöhe h_K ist der Abstand der Grundflächen.', beispiel: 'Grundfläche Fünfeck:\nEcken: 2 · 5 = 10\nKanten: 3 · 5 = 15\nFlächen: 5 + 2 = 7' },
+  '8.6.2-N1': { regel: 'Im Bandnetz liegen die Seitenflächen als Streifen nebeneinander, oben und unten hängt je eine Grundfläche. Im Sternnetz liegt eine Grundfläche in der Mitte.', beispiel: 'Dreieck mit 3 cm, 4 cm und 5 cm:\nDer Streifen hat drei Rechtecke.\nSie sind 3 cm, 4 cm und 5 cm breit.' },
+  '8.6.2-N2': { regel: 'Der Streifen aus den Seitenflächen ist so lang wie der Umfang der Grundfläche und so hoch wie das Prisma. Die Grundflächen liegen auf verschiedenen Seiten vom Streifen.', beispiel: 'Dreieck mit 3 cm, 4 cm und 5 cm:\n3 cm + 4 cm + 5 cm = 12 cm\nDer Streifen ist 12 cm lang.' },
+  '8.6.3-O1': { regel: 'Der Mantel ist ein Rechteck: M = u · h_K. Für den Oberflächeninhalt kommen beide Grundflächen dazu: O = 2 · G + M.', beispiel: 'G = 6 cm², u = 12 cm, h_K = 5 cm:\n12 cm · 5 cm = 60 cm²\n2 · 6 cm² + 60 cm² = 72 cm²' },
+  '8.6.3-O2': { regel: 'Überlege zuerst, welche Flächen gebraucht werden: alle, nur der Mantel oder alle bis auf eine. Rückwärts gilt h_K = M : u.', beispiel: 'M = 60 cm² und u = 12 cm:\n60 cm² : 12 cm = 5 cm' },
+  '8.6.X1-K1': { regel: 'Zerlege den Körper in bekannte Körper und addiere die Volumen. Zur Oberfläche gehören nur die Flächen außen, die Klebefläche zählt nicht.', beispiel: 'Quader mit 40 cm³, Prisma mit 12 cm³:\n40 cm³ + 12 cm³ = 52 cm³' },
+  '8.6.4-S1': { regel: 'Im Schrägbild steht die Grundfläche vorn in wahrer Größe. Kanten nach hinten sind schräg und verkürzt, verdeckte Kanten sind gestrichelt.', beispiel: '1 cm nach rechts: 2 Kästchen\n1 cm nach hinten: 1 Kästchendiagonale' },
+  '8.6.4-S2': { regel: 'Zeichne zuerst die Grundfläche vorn. Zeichne dann von jeder Ecke die Körperhöhe über die Kästchendiagonalen nach hinten und verbinde die hinteren Ecken.', beispiel: 'h_K = 3 cm:\n3 Kästchendiagonalen nach hinten\nVerdeckte Kanten: gestrichelt' },
+  '8.6.5-V1': { regel: 'Für jedes Prisma gilt V = G · h_K. Berechne zuerst den Flächeninhalt G der Grundfläche.', beispiel: 'Dreieck mit g = 4 cm und h = 3 cm, h_K = 5 cm:\n4 cm · 3 cm : 2 = 6 cm²\n6 cm² · 5 cm = 30 cm³' },
+  '8.6.5-V2': { regel: 'Rückwärts gilt h_K = V : G und G = V : h_K. Für Liter rechnest du in Dezimetern: 1 dm³ = 1 l.', beispiel: 'V = 60 cm³ und G = 12 cm²:\n60 cm³ : 12 cm² = 5 cm' },
+  '8.6.X2-G1': { regel: 'Prismen mit gleichem Umfang und gleicher Körperhöhe haben denselben Mantel, aber nicht dasselbe Volumen. Das größte Volumen hat das Prisma mit der größten Grundfläche.', beispiel: 'Umfang 24 cm:\nRechteck 8 cm · 4 cm = 32 cm²\nQuadrat 6 cm · 6 cm = 36 cm²' },
   '8.4.6-L2': { regel: 'Fallen beim Rechnen beide Variablen weg, entscheidet die Aussage: Eine falsche Aussage heißt keine Lösung, eine wahre Aussage unendlich viele Lösungen.', beispiel: '0 = 5 ist falsch: keine Lösung\n0 = 0 ist wahr: unendlich viele Lösungen' },
 };
 
@@ -642,6 +727,18 @@ const voraussetzungen = {
   '8.5.4-T2': ['8.5.4-T1'],
   '8.5.5-J1': ['8.5.3-Z1', '8.5.2-V1'],
   '8.5.5-J2': ['8.5.5-J1', '8.5.2-V1'],
+  '8.6.1-P1': ['6.3.4-P1', '6.3.5-Y1'],
+  '8.6.1-P2': ['8.6.1-P1', '6.3.4-P1'],
+  '8.6.2-N1': ['8.6.1-P2', '6.3.4-P2'],
+  '8.6.2-N2': ['8.6.2-N1', '6.3.4-P2'],
+  '8.6.3-O1': ['8.6.2-N1', '8.2.2-D1', '6.6.1-O1'],
+  '8.6.3-O2': ['8.6.3-O1', '6.6.1-O2'],
+  '8.6.X1-K1': ['8.6.3-O1', '6.6.5-Z1'],
+  '8.6.4-S1': ['8.6.1-P2', '6.3.2-S1'],
+  '8.6.4-S2': ['8.6.4-S1', '6.3.2-S2'],
+  '8.6.5-V1': ['8.6.1-P2', '8.2.2-D1', '6.6.4-V1'],
+  '8.6.5-V2': ['8.6.5-V1', '6.6.3-U2'],
+  '8.6.X2-G1': ['8.6.5-V1', '8.2.1-R1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -716,6 +813,18 @@ const grundlagen = {
   '8.5.4-T2': 'In der Tabelle mit 360 Tagen für ein Jahr die Zinsen für 180, 90 oder 30 Tage bestimmen',
   '8.5.5-J1': 'In einer Tabelle für zwei Jahre mit 10 % die Zinsen und das neue Guthaben eintragen',
   '8.5.5-J2': 'Eine Tabelle mit dem Guthaben Jahr für Jahr fortsetzen und zwei Angebote vergleichen',
+  '8.6.1-P1': 'An Bildern von Körpern die zwei gleichen Flächen suchen und Prisma, Pyramide und Zylinder unterscheiden',
+  '8.6.1-P2': 'An einem Prisma mit dreieckiger Grundfläche Ecken, Kanten und Flächen der Reihe nach zählen',
+  '8.6.2-N1': 'Im Gitter die fehlende Fläche von einem Quadernetz ergänzen und die Flächen im Netz zählen',
+  '8.6.2-N2': 'An einem Netz mit farbigen Grundflächen prüfen, ob beide Grundflächen auf verschiedenen Seiten vom Streifen liegen',
+  '8.6.3-O1': 'In einer Tabelle Fläche für Fläche ausrechnen und die Flächeninhalte addieren',
+  '8.6.3-O2': 'An einem Zelt oder einer Schachtel entscheiden, welche Flächen gebraucht werden, und sie in einer Tabelle addieren',
+  '8.6.X1-K1': 'Einen Körper mit eingezeichneter Trennlinie in Quader und Prisma zerlegen und die Volumen addieren',
+  '8.6.4-S1': 'Im Schrägbild von einem Quader sichtbare und verdeckte Kanten zählen und eine fehlende Kante ergänzen',
+  '8.6.4-S2': 'Im Gitter das Schrägbild von einem Quader vervollständigen: 1 cm nach hinten ist eine Kästchendiagonale',
+  '8.6.5-V1': 'Die Kästchen in der Grundfläche zählen und mit der Körperhöhe malnehmen',
+  '8.6.5-V2': 'An einem Quader aus Volumen und Grundfläche die Höhe bestimmen und Kubikdezimeter in Liter umwandeln',
+  '8.6.X2-G1': 'Zwei Prismen mit Kästchen in der Grundfläche vergleichen: Grundfläche zählen und mit der Körperhöhe malnehmen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
@@ -792,6 +901,18 @@ const bp = {
   '8.5.4-T2': '3.2.1 Zinsrechnung, Nummer nicht geprüft',
   '8.5.5-J1': '3.2.1 Zinseszins, Nummer nicht geprüft',
   '8.5.5-J2': '3.2.1 Zinseszins, Nummer nicht geprüft',
+  '8.6.1-P1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.1-P2': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.2-N1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.2-N2': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.3-O1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.3-O2': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.X1-K1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.4-S1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.4-S2': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.5-V1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.5-V2': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
+  '8.6.X2-G1': '3.2.2 Messen und 3.2.3 Raum und Form (Prismen), Nummer nicht geprüft',
 };
 
 // IDs: Kapitel "8.1", Unterkapitel "8.1.3", Abstecher "8.1.X2", Lernziel "8.1.3-B2". Unterkapitel ohne feine Lernziele haben "8.2.1-L1".

@@ -100,6 +100,8 @@ Gebaut in Version 0.89 (ADR 0072): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niv
 | 6.X1 | Zusammengesetzte Körper | EXTRA | Ich kann die Eigenschaften von Prismen erkennen und damit Oberflächeninhalte von zusammengesetzten Körpern berechnen. |
 | 6.X2 | Wer findet das größte Prisma? | EXTRA | Ich kann mit verschiedenen Prismen-Netzen das Prisma mit dem größtmöglichen Volumen herstellen. |
 
+Gebaut in Version 0.93 (ADR 0076): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niveau und Lernziel. Es gibt nur gerade Prismen. F arbeitet immer am Bild, mit Kästchen und ganzen Zahlen, mit Rechteck und rechtwinkligem Dreieck als Grundfläche. G rechnet mit O = 2 · G + M, M = u · h_K und V = G · h_K. M nimmt Trapez, Parallelogramm, L-Form und T-Form, Kommazahlen und verschiedene Einheiten. E rechnet rückwärts, sucht Fehler und begründet. Schräge Seiten sind immer gegeben, alle Ergebnisse gehen ohne Taschenrechner auf. Netze und Schrägbilder ergänzt das Kind in der App im Karogitter, ganze Zeichnungen gehören ins Heft (16 Heftaufgaben).
+
 ## Kapitel 7: Daten
 
 | Nr. | Unterkapitel | Marke | Lernziel |

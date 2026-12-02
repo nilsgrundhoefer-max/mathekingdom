@@ -29,6 +29,13 @@ import { vielfalt8 } from './aufgaben/8-4-6-vielfalt.mjs';
 import { prozent8, grundwert8 } from './aufgaben/8-5-1-prozent.mjs';
 import { zinsen8, zeit8 } from './aufgaben/8-5-3-zinsen.mjs';
 import { zinseszins8 } from './aufgaben/8-5-5-zinseszins.mjs';
+import { prisma8 } from './aufgaben/8-6-1-prisma.mjs';
+import { netz8 } from './aufgaben/8-6-2-netz.mjs';
+import { oberflaeche8 } from './aufgaben/8-6-3-oberflaeche.mjs';
+import { zusammengesetzt8 } from './aufgaben/8-6-x1-zusammengesetzt.mjs';
+import { schraegbild8 } from './aufgaben/8-6-4-schraegbild.mjs';
+import { volumen8 } from './aufgaben/8-6-5-volumen.mjs';
+import { groesstesPrisma8 } from './aufgaben/8-6-x2-groesstes-prisma.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
@@ -66,6 +73,8 @@ const ERZEUGER = [
   // Kapitel 5 (ADR 0072)
   [85185181, prozent8],
   [85285281, grundwert8], [85385381, zinsen8], [85485481, zeit8], [85585581, zinseszins8],
+  // Kapitel 6 (ADR 0076)
+  [86186181, prisma8], [86286281, netz8], [86386381, oberflaeche8], [86986181, zusammengesetzt8], [86486481, schraegbild8], [86586581, volumen8], [86986281, groesstesPrisma8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
