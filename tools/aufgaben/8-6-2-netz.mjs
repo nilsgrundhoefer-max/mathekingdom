@@ -102,9 +102,9 @@ export function netz8() {
   ]);
   // Heftaufgabe: Netz zeichnen, Kontrollwert ist die Länge des Streifens in Kästchen (1 cm sind 2 Kästchen).
   const heftStreifen = (niveau, F, h, extra = []) => { const P = PR(F, h), u = P.u / 10;
-    return zahl(Z('Zeichne das Netz von dem Prisma in dein Heft.', '1 cm sind 2 Kästchen.', ...extra, 'Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist.'), 2 * u, [[u, SV], [2 * (u - F.seiten.at(-1)), MS], [2 * F.seiten[0], MS]], hHeft(niveau), { bild: K(P), nachweis: [uZeile(P), `2 · ${String(u).replace('.', ',')} = ${String(2 * u).replace('.', ',')}`] }); };
+    return zahl(Z('Zeichne das Netz von dem Prisma in dein Heft.', '1 cm sind 2 Kästchen.', ...extra, 'Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist.'), 2 * u, [[u, SV], [2 * (u - F.seiten.at(-1)), MS], [2 * F.seiten[0], MS]], hHeft(niveau), { bild: K(P), nachweis: [...(F.uVor ?? []), uZeile(P), `2 · ${String(u).replace('.', ',')} = ${String(2 * u).replace('.', ',')}`] }); };
   const heftLaenge = (niveau, F, h) => { const P = PR(F, h);
-    return laenge(Z('Zeichne das Netz von dem Prisma in dein Heft.', 'Miss den Streifen aus allen Seitenflächen.', 'Gib seine Länge an.'), P.u, 'cm', [[P.M, UF], [P.u - F.sm.at(-1), MS], [F.sm[0], MS]], hHeft(niveau), { einheiten: EW('cm'), bild: K(P), nachweis: [uZeile(P)] }); };
+    return laenge(Z('Zeichne das Netz von dem Prisma in dein Heft.', 'Miss den Streifen aus allen Seitenflächen.', 'Gib seine Länge an.'), P.u, 'cm', [[P.M, UF], [P.u - F.sm.at(-1), MS], [F.sm[0], MS]], hHeft(niveau), { einheiten: EW('cm'), bild: K(P), nachweis: [...(F.uVor ?? []), uZeile(P)] }); };
   sechs(N2, 'G', [
     () => heftStreifen('G', gRd(), hk()),
     () => { const P = PR(gRd(), hk(3)), kn = kind();

@@ -192,8 +192,8 @@ function karoVorn(m, b) {
 function hoeheImBild(m, b, P, hh) {
   const liegend = b.liegend !== false, P2 = (p) => P(liegend ? [p[0], 0, p[1]] : [p[0], p[1], b.h]);
   const a = P2(hh.von), f = P2(hh.bis), linien = [s('line', { x1: m.X(a[0]), y1: m.Y(a[1]), x2: m.X(f[0]), y2: m.Y(f[1]), class: 'hoehe' })];
-  if (hh.winkel !== false) {
-    // Zwei kurze Schenkel am Fußpunkt: einer zur Höhe hin, einer quer dazu (in der Grundfläche gedreht).
+  if (hh.winkel !== false && hh.t) {
+    // Zwei kurze Schenkel am Fußpunkt (nicht an einer Trennlinie ohne Maß): einer zur Höhe hin, einer quer dazu (in der Grundfläche gedreht).
     const d = [hh.von[0] - hh.bis[0], hh.von[1] - hh.bis[1]], l = Math.hypot(...d) || 1, e = [d[0] / l, d[1] / l], vz = hh.seite === 'links' ? -1 : 1, qv = [vz * e[1], -vz * e[0]], k = Math.min(0.35, l / 3);
     const p1 = P2([hh.bis[0] + k * e[0], hh.bis[1] + k * e[1]]), p2 = P2([hh.bis[0] + k * e[0] + k * qv[0], hh.bis[1] + k * e[1] + k * qv[1]]), p3 = P2([hh.bis[0] + k * qv[0], hh.bis[1] + k * qv[1]]);
     linien.push(s('path', { d: `M${m.X(p1[0])} ${m.Y(p1[1])} L${m.X(p2[0])} ${m.Y(p2[1])} L${m.X(p3[0])} ${m.Y(p3[1])}`, class: 'rechterwinkel' }));
@@ -291,9 +291,18 @@ function grundBild(b) {
     if ((mark.ecken ?? []).includes(name)) svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 4.2, class: 'ecke markiert' }));
     if (b.namen === true || (Array.isArray(b.namen) && b.namen.includes(name))) texte.push(namenText(m, p, c2, name, k, P));
   }
-  for (const ms of b.masse ?? []) texte.push(massText(m, P(k.punkte.get(ms.von)), P(k.punkte.get(ms.bis)), flaechenMitte(k, P, ms), ms.t, ms.innen));
+  for (const ms of b.masse ?? []) texte.push(massText(m, P(k.punkte.get(ms.von)), P(k.punkte.get(ms.bis)), grundAussen(b, k, P, ms) ?? flaechenMitte(k, P, ms), ms.t, ms.innen));
   svg.append(...texte);
   return svg;
+}
+// Ein Maß an einer Seite der Grundfläche steht außen an dieser Seite, auch an einer Einbuchtung (L- und T-Form).
+// Zurück kommt ein Punkt auf der Innenseite der Kante: Das Maß wird von ihm weg gesetzt.
+function grundAussen(b, k, P, ms) {
+  const n = b.grund.length, namen = [...k.punkte.keys()], i = namen.indexOf(ms.von), j = namen.indexOf(ms.bis);
+  if ((i < n) !== (j < n) || ((i % n) + 1) % n !== j % n) return null;
+  const p = b.grund[i % n], r = b.grund[j % n], l = Math.hypot(r[0] - p[0], r[1] - p[1]) || 1, au = [(r[1] - p[1]) / l, -(r[0] - p[0]) / l];
+  const a3 = b.liegend !== false ? [au[0], 0, au[1]] : [au[0], au[1], 0], d = P(a3), a = P(k.punkte.get(ms.von)), e = P(k.punkte.get(ms.bis));
+  return [(a[0] + e[0]) / 2 - d[0], (a[1] + e[1]) / 2 - d[1]];
 }
 
 // ---------- Würfelbau ----------

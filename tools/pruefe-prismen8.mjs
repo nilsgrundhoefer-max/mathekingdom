@@ -152,9 +152,9 @@ function bildMaengel(b, niveau) {
   for (const x of b.hoehen ?? []) {
     if (x.t == null) continue; // Trennlinie einer zerlegten Grundfläche
     laenge(x.t, abst(x.von, x.bis), 'der Höhe');
-    // Der Fußpunkt liegt auf einer Seite (oder ihrer Verlängerung), die Höhe steht senkrecht darauf.
-    const senkrecht = b.grund.some((p, i) => { const q = b.grund[(i + 1) % n], d = [q[0] - p[0], q[1] - p[1]], l = Math.hypot(...d);
-      return nah(((x.bis[0] - p[0]) * d[1] - (x.bis[1] - p[1]) * d[0]) / l, 0, 1e-6) && nah(((x.bis[0] - x.von[0]) * d[0] + (x.bis[1] - x.von[1]) * d[1]) / l, 0, 1e-6); });
+    // Der Fußpunkt liegt auf einer Seite, ihrer Verlängerung oder einer Trennlinie zwischen zwei Ecken, die Höhe steht senkrecht darauf.
+    const senkrecht = b.grund.some((p, i) => b.grund.some((q, j) => { if (j === i) return false; const d = [q[0] - p[0], q[1] - p[1]], l = Math.hypot(...d);
+      return nah(((x.bis[0] - p[0]) * d[1] - (x.bis[1] - p[1]) * d[0]) / l, 0, 1e-6) && nah(((x.bis[0] - x.von[0]) * d[0] + (x.bis[1] - x.von[1]) * d[1]) / l, 0, 1e-6); }));
     if (!senkrecht) m.push('Prisma: Die Höhe in der Grundfläche steht nicht senkrecht auf einer Seite');
   }
   return m;

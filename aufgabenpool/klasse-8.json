@@ -134084,7 +134084,8 @@
      {
       "von": "B",
       "bis": "C",
-      "t": "5 cm"
+      "t": "5 cm",
+      "innen": true
      },
      {
       "von": "B",
@@ -134904,7 +134905,7 @@
    ],
    "hilfen": {
     "tipp": "Zeichne zuerst den Streifen aus allen Seitenflächen.",
-    "loesungsschritt": "Erster Schritt: 4 cm + 1 cm + 3 cm + 2 cm + 1 cm + 3 cm = 14 cm."
+    "loesungsschritt": "Erster Schritt: 4 cm − 1 cm = 3 cm."
    },
    "bild": {
     "art": "koerper",
@@ -134946,12 +134947,8 @@
      {
       "von": "B",
       "bis": "C",
-      "t": "1 cm"
-     },
-     {
-      "von": "D",
-      "bis": "E",
-      "t": "2 cm"
+      "t": "1 cm",
+      "innen": true
      },
      {
       "von": "E",
@@ -134971,6 +134968,8 @@
     ]
    },
    "nachweis": [
+    "4 cm − 1 cm = 3 cm",
+    "3 cm − 1 cm = 2 cm",
     "4 cm + 1 cm + 3 cm + 2 cm + 1 cm + 3 cm = 14 cm",
     "2 · 14 = 28"
    ],
@@ -137703,7 +137702,8 @@
      {
       "von": "B",
       "bis": "C",
-      "t": "5 cm"
+      "t": "5 cm",
+      "innen": true
      },
      {
       "von": "B",
@@ -137813,12 +137813,8 @@
      {
       "von": "B",
       "bis": "C",
-      "t": "1 cm"
-     },
-     {
-      "von": "D",
-      "bis": "E",
-      "t": "2 cm"
+      "t": "1 cm",
+      "innen": true
      },
      {
       "von": "E",
@@ -137843,6 +137839,7 @@
     "1 cm · 2 cm = 2 cm²",
     "5 cm² + 2 cm² = 7 cm²",
     "5 cm − 1 cm = 4 cm",
+    "3 cm − 1 cm = 2 cm",
     "5 cm + 1 cm + 4 cm + 2 cm + 1 cm + 3 cm = 16 cm",
     "16 cm · 2,5 cm = 40 cm²",
     "2 · 7 cm² + 40 cm² = 54 cm²",
@@ -140080,23 +140077,18 @@
       "t": "5 dm"
      },
      {
-      "von": "B",
-      "bis": "C",
+      "von": "H",
+      "bis": "I",
       "t": "1 dm"
      },
      {
-      "von": "D",
-      "bis": "E",
-      "t": "3 dm"
-     },
-     {
-      "von": "E",
-      "bis": "F",
+      "von": "K",
+      "bis": "L",
       "t": "1 dm"
      },
      {
-      "von": "F",
-      "bis": "A",
+      "von": "L",
+      "bis": "G",
       "t": "4 dm"
      },
      {
@@ -140108,6 +140100,7 @@
    },
    "nachweis": [
     "5 dm − 1 dm = 4 dm",
+    "4 dm − 1 dm = 3 dm",
     "5 dm + 1 dm + 4 dm + 3 dm + 1 dm + 4 dm = 18 dm",
     "18 dm · 9,5 dm = 171 dm²",
     {
@@ -140577,6 +140570,2860 @@
      }
     }
    ]
+  },
+  {
+   "id": "8.6.X1-K1-F-01",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "luecken",
+   "text": "Das Haus ist in einen Quader und ein Prisma zerlegt.\nErgänze die Zahlen.\nQuader: 8 cm · 5 cm · 7 cm = {{q}} cm³\nDreieck vom Dach: 8 cm · 3 cm : 2 = {{g}} cm²\nDach: {{g2}} cm² · 7 cm = {{d}} cm³\nGanzes Haus: {{v}} cm³",
+   "luecken": {
+    "q": {
+     "loesung": 280,
+     "typischeFehler": [
+      {
+       "wert": 40,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 262,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    },
+    "g": {
+     "loesung": 12,
+     "typischeFehler": [
+      {
+       "wert": 24,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 12,
+     "typischeFehler": []
+    },
+    "d": {
+     "loesung": 84,
+     "typischeFehler": [
+      {
+       "wert": 168,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "v": {
+     "loesung": 364,
+     "typischeFehler": [
+      {
+       "wert": 280,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 448,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Zerlege den Körper in einen Quader und ein Prisma. Addiere die zwei Volumen.",
+    "beispiel": "Quader 6 cm · 3 cm · 5 cm = 90 cm³. Prisma: 6 cm · 4 cm : 2 = 12 cm², 12 cm² · 5 cm = 60 cm³. Zusammen 150 cm³.",
+    "loesungsschritt": "Rechne zuerst das Volumen vom Quader aus."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       8
+      ],
+      "bis": [
+       4,
+       5
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       5
+      ],
+      "bis": [
+       8,
+       5
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 5 cm · 7 cm = 280 cm³",
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "12 cm² · 7 cm = 84 cm³",
+    "280 cm³ + 84 cm³ = 364 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "364 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-F-02",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "luecken",
+   "text": "Der Körper ist in zwei Quader zerlegt.\nErgänze die Zahlen.\nQuader unten: 5 cm · 3 cm · 3 cm = {{u}} cm³\nHöhe vom Quader oben: 5 cm − 3 cm = {{x}} cm\nQuader oben: 1 cm · {{x2}} cm · 3 cm = {{o}} cm³\nGanzer Körper: {{v}} cm³",
+   "luecken": {
+    "u": {
+     "loesung": 45,
+     "typischeFehler": [
+      {
+       "wert": 15,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "x": {
+     "loesung": 2,
+     "typischeFehler": [
+      {
+       "wert": 5,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "x2": {
+     "loesung": 2,
+     "typischeFehler": []
+    },
+    "o": {
+     "loesung": 6,
+     "typischeFehler": [
+      {
+       "wert": 15,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "v": {
+     "loesung": 51,
+     "typischeFehler": [
+      {
+       "wert": 60,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 75,
+       "fehlvorstellung": "sach-frage-verfehlt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Rechne jeden Quader für sich aus: Länge mal Breite mal Höhe.",
+    "beispiel": "Quader unten 6 cm · 1 cm · 2 cm = 12 cm³. Quader oben 2 cm · 3 cm · 2 cm = 12 cm³. Zusammen 24 cm³.",
+    "loesungsschritt": "Rechne zuerst den Quader unten aus."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 3,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "3 cm",
+      "innen": true
+     },
+     {
+      "von": "E",
+      "bis": "F",
+      "t": "1 cm"
+     },
+     {
+      "von": "F",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "H",
+      "t": "3 cm"
+     }
+    ],
+    "hoehen": [
+     {
+      "von": [
+       0,
+       3
+      ],
+      "bis": [
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "5 cm · 3 cm · 3 cm = 45 cm³",
+    "5 cm − 3 cm = 2 cm",
+    "1 cm · 2 cm · 3 cm = 6 cm³",
+    "45 cm³ + 6 cm³ = 51 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "51 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-F-03",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Turm der Burg besteht aus einem Quader und einem Dach.\nDer Quader hat 80 dm³ Volumen.\nDas Dach hat 60 dm³ Volumen.\nBerechne das Volumen von dem ganzen Turm.",
+   "groesse": "volumen",
+   "loesung": 140000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 20000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 80000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Turm besteht aus zwei Teilen. Addiere ihre Volumen.",
+    "beispiel": "90 dm³ und 60 dm³ sind zusammen 150 dm³.",
+    "loesungsschritt": "Schreibe die zwei Volumen untereinander und addiere."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 5,
+    "einheit": "dm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       5
+      ],
+      "bis": [
+       4,
+       2
+      ],
+      "t": "3 dm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       8,
+       2
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 dm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 dm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "5 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "80 dm³ + 60 dm³ = 140 dm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "140 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-F-04",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Quader und ein Prisma werden zusammengeklebt.\nDie gestrichelte Linie zeigt die Klebefläche von vorn.\nDie Klebefläche ist ein Rechteck: 6 cm lang und 5 cm breit.\nBerechne den Flächeninhalt von der Klebefläche.",
+   "groesse": "flaeche",
+   "loesung": 3000,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 2200,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "wert": 1100,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die Klebefläche ist ein Rechteck. Rechne Länge mal Breite.",
+    "beispiel": "Ein Rechteck mit 6 cm und 5 cm: 6 cm · 5 cm = 30 cm².",
+    "loesungsschritt": "Nimm die zwei Längen aus dem Text mal."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       9
+      ],
+      "bis": [
+       3,
+       5
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       5
+      ],
+      "bis": [
+       6,
+       5
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 5 cm = 30 cm²"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-F-05",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "tabelle",
+   "text": "Das Haus wird außen ganz mit Papier beklebt.\nDie Fläche vorn ist 42 cm² groß.\nDie Fläche hinten ist genauso groß.\nFülle die Tabelle aus.",
+   "tabelle": {
+    "kopf": [
+     "Fläche",
+     "Rechnung",
+     "Flächeninhalt in cm²"
+    ],
+    "zeilen": [
+     [
+      "Boden",
+      "6 · 7",
+      {
+       "luecke": "bo"
+      }
+     ],
+     [
+      "zwei Wände",
+      "2 · 5 · 7",
+      {
+       "luecke": "w"
+      }
+     ],
+     [
+      "zwei Dachflächen",
+      "2 · 5 · 7",
+      {
+       "luecke": "d"
+      }
+     ],
+     [
+      "vorn und hinten",
+      "2 · 42",
+      {
+       "luecke": "g"
+      }
+     ],
+     [
+      "Oberflächeninhalt",
+      "alle Flächen zusammen",
+      {
+       "luecke": "o"
+      }
+     ]
+    ]
+   },
+   "luecken": {
+    "bo": {
+     "loesung": 42,
+     "typischeFehler": [
+      {
+       "wert": 13,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "w": {
+     "loesung": 70,
+     "typischeFehler": [
+      {
+       "wert": 35,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "d": {
+     "loesung": 70,
+     "typischeFehler": [
+      {
+       "wert": 35,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "g": {
+     "loesung": 84,
+     "typischeFehler": [
+      {
+       "wert": 42,
+       "fehlvorstellung": "prisma-grundflaeche-vergessen"
+      }
+     ]
+    },
+    "o": {
+     "loesung": 266,
+     "typischeFehler": [
+      {
+       "wert": 224,
+       "fehlvorstellung": "prisma-grundflaeche-vergessen"
+      },
+      {
+       "wert": 308,
+       "fehlvorstellung": "prisma-klebeflaeche"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Rechne jede Zeile für sich aus. Addiere am Ende alle Zeilen.",
+    "beispiel": "Boden 6 · 5 = 30. Zwei Wände: 2 · 3 · 5 = 30.",
+    "loesungsschritt": "Beginne mit dem Boden."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       9
+      ],
+      "bis": [
+       3,
+       5
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       5
+      ],
+      "bis": [
+       6,
+       5
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 · 7 = 42",
+    "2 · 5 · 7 = 70",
+    "2 · 5 · 7 = 70",
+    "2 · 42 = 84",
+    "42 + 70 + 70 + 84 = 266",
+    {
+     "art": "bild",
+     "was": "oberflaeche",
+     "wert": "266 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-F-06",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "luecken",
+   "text": "Eine Rampe mit Podest besteht aus einem Quader und einem Prisma.\nErgänze die Zahlen.\nQuader: 4 cm · 4 cm · 7 cm = {{q}} cm³\nBreite vom Dreieck: 7 cm − 4 cm = {{x}} cm\nDreieck: {{x2}} cm · 4 cm : 2 = {{g}} cm²\nPrisma: {{g2}} cm² · 7 cm = {{p}} cm³\nGanzer Körper: {{v}} cm³",
+   "luecken": {
+    "q": {
+     "loesung": 112,
+     "typischeFehler": [
+      {
+       "wert": 16,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    },
+    "x": {
+     "loesung": 3,
+     "typischeFehler": []
+    },
+    "x2": {
+     "loesung": 3,
+     "typischeFehler": []
+    },
+    "g": {
+     "loesung": 6,
+     "typischeFehler": [
+      {
+       "wert": 12,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 6,
+     "typischeFehler": []
+    },
+    "p": {
+     "loesung": 42,
+     "typischeFehler": [
+      {
+       "wert": 84,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "v": {
+     "loesung": 154,
+     "typischeFehler": [
+      {
+       "wert": 196,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      },
+      {
+       "wert": 112,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Zerlege den Körper in einen Quader und ein Prisma. Addiere die zwei Volumen.",
+    "beispiel": "Quader 6 cm · 3 cm · 5 cm = 90 cm³. Prisma: 6 cm · 4 cm : 2 = 12 cm², 12 cm² · 5 cm = 60 cm³. Zusammen 150 cm³.",
+    "loesungsschritt": "Rechne zuerst das Volumen vom Quader aus."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "7 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "4 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "7 cm"
+     }
+    ],
+    "hoehen": [
+     {
+      "von": [
+       4,
+       4
+      ],
+      "bis": [
+       4,
+       0
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "4 cm · 4 cm · 7 cm = 112 cm³",
+    "7 cm − 4 cm = 3 cm",
+    "3 cm · 4 cm : 2 = 6 cm²",
+    "6 cm² · 7 cm = 42 cm³",
+    "112 cm³ + 42 cm³ = 154 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "154 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-01",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Der Körper besteht aus einem Quader und einem Prisma mit dreieckiger Grundfläche.\nBerechne das Volumen von dem ganzen Körper.\nWähle auch die passende Einheit.",
+   "groesse": "volumen",
+   "loesung": 280000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 400000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 160000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 276000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zerlege den Körper in einen Quader und ein Prisma. Addiere die zwei Volumen.",
+    "beispiel": "Quader 6 cm · 3 cm · 5 cm = 90 cm³. Prisma: 6 cm · 4 cm : 2 = 12 cm², 12 cm² · 5 cm = 60 cm³. Zusammen 150 cm³.",
+    "loesungsschritt": "Rechne zuerst das Volumen vom Quader aus."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 10,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       5
+      ],
+      "bis": [
+       4,
+       2
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       8,
+       2
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "10 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 2 cm · 10 cm = 160 cm³",
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "12 cm² · 10 cm = 120 cm³",
+    "160 cm³ + 120 cm³ = 280 cm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "einheit": "cm"
+     },
+     "h": "10 cm",
+     "was": "V",
+     "wert": "280 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-02",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Quader und ein Prisma sind zu einem Körper zusammengeklebt.\nBerechne den Oberflächeninhalt von dem ganzen Körper.\nDie Klebefläche zählt nicht mit.",
+   "groesse": "flaeche",
+   "loesung": 29800,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 47400,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    },
+    {
+     "wert": 24200,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    },
+    {
+     "wert": 27000,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zur Oberfläche gehören nur die Flächen außen. Die Klebefläche liegt innen.",
+    "beispiel": "Der ganze Körper ist ein Prisma: O = 2 · G + M.",
+    "loesungsschritt": "Addiere alle Seiten der Fläche vorn zum Umfang u."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 11,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       5
+      ],
+      "bis": [
+       4,
+       2
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       8,
+       2
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "11 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 2 cm = 16 cm²",
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "16 cm² + 12 cm² = 28 cm²",
+    "8 cm + 2 cm + 5 cm + 5 cm + 2 cm = 22 cm",
+    "22 cm · 11 cm = 242 cm²",
+    "2 · 28 cm² + 242 cm² = 298 cm²",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "einheit": "cm"
+     },
+     "h": "11 cm",
+     "was": "O",
+     "wert": "298 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-03",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren",
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Emre addiert die Oberflächen von Quader und Prisma.\nEmre sagt: „Das ist der Oberflächeninhalt von dem ganzen Körper.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch.\nEs zählen nur die Flächen vom Quader.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Falsch.\nDie Klebefläche liegt innen und zählt nicht mit.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt.\nAlle Flächen von beiden Körpern zählen mit.",
+     "richtig": false,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zur Oberfläche gehört nur, was man von außen anfassen kann.",
+    "beispiel": "Zwei Würfel werden zusammengeklebt: Zwei Flächen verschwinden innen.",
+    "loesungsschritt": "Suche die Fläche, an der die zwei Körper aneinander liegen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       8,
+       2
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "frei",
+     "grund": "Die Klebefläche liegt innen und gehört nicht zur Oberfläche"
+    },
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-04",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Eine Mauer der Burg ist aus zwei Quadern zusammengesetzt.\nBerechne das Volumen von der Mauer.\nWähle auch die passende Einheit.",
+   "groesse": "volumen",
+   "loesung": 126000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 180000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 14000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 190000000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne jeden Quader für sich aus und addiere.",
+    "beispiel": "Quader unten 6 dm · 1 dm · 2 dm = 12 dm³. Quader oben 2 dm · 3 dm · 2 dm = 12 dm³. Zusammen 24 dm³.",
+    "loesungsschritt": "Die Höhe vom Quader oben ist die ganze Höhe minus die Höhe vom Quader unten."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "dm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 9,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 dm",
+      "innen": true
+     },
+     {
+      "von": "E",
+      "bis": "F",
+      "t": "2 dm"
+     },
+     {
+      "von": "F",
+      "bis": "A",
+      "t": "4 dm"
+     },
+     {
+      "von": "B",
+      "bis": "H",
+      "t": "9 dm"
+     }
+    ],
+    "hoehen": [
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "nachweis": [
+    "5 dm · 2 dm = 10 dm²",
+    "4 dm − 2 dm = 2 dm",
+    "2 dm · 2 dm = 4 dm²",
+    "10 dm² + 4 dm² = 14 dm²",
+    "14 dm² · 9 dm = 126 dm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "einheit": "dm"
+     },
+     "h": "9 dm",
+     "was": "V",
+     "wert": "126 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-05",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Quader hat das Volumen 360 cm³.\nEin Prisma hat die Grundfläche 12 cm² und die Körperhöhe 9 cm.\nBeide Körper werden zusammengeklebt.\nBerechne das Volumen von dem neuen Körper.",
+   "groesse": "volumen",
+   "loesung": 468000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 372000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 108000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 252000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst das Volumen vom Prisma: V = G · h_K. Addiere dann.",
+    "beispiel": "G = 12 cm² und h_K = 5 cm: 12 cm² · 5 cm = 60 cm³.",
+    "loesungsschritt": "Beim Zusammenkleben geht kein Volumen verloren."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "12 cm² · 9 cm = 108 cm³",
+    "360 cm³ + 108 cm³ = 468 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-G-06",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Der Quader allein hat den Oberflächeninhalt 104 cm².\nDas Prisma allein hat den Oberflächeninhalt 104 cm².\nDie Klebefläche ist 6 cm lang und 5 cm breit.\nBerechne den Oberflächeninhalt von dem ganzen Körper.",
+   "groesse": "flaeche",
+   "loesung": 14800,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 20800,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    },
+    {
+     "wert": 17800,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    },
+    {
+     "wert": 10400,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die Klebefläche verschwindet zweimal: einmal am Quader, einmal am Prisma.",
+    "beispiel": "Klebefläche 30 cm²: Ziehe 2 · 30 cm² = 60 cm² von der Summe ab.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt von der Klebefläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       6
+      ],
+      "bis": [
+       3,
+       2
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     },
+     {
+      "von": [
+       0,
+       2
+      ],
+      "bis": [
+       6,
+       2
+      ]
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "2 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 5 cm = 30 cm²",
+    "2 · 30 cm² = 60 cm²",
+    "104 cm² + 104 cm² − 60 cm² = 148 cm²",
+    {
+     "art": "bild",
+     "was": "oberflaeche",
+     "wert": "148 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-01",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Vogelhaus hat diese Form.\nBerechne sein Volumen.",
+   "groesse": "volumen",
+   "loesung": 450000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 600000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 300000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 372000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zerlege die Fläche vorn in ein Rechteck und ein Dreieck.",
+    "loesungsschritt": "Das ganze Haus ist ein Prisma: V = G · h_K."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 12.5,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       6
+      ],
+      "bis": [
+       4,
+       3
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "3 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "12,5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 3 cm = 24 cm²",
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "24 cm² + 12 cm² = 36 cm²",
+    "36 cm² · 12,5 cm = 450 cm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "einheit": "cm"
+     },
+     "h": "12,5 cm",
+     "was": "V",
+     "wert": "450 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-02",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Träger aus Stahl hat eine T-Form als Querschnitt.\nBerechne sein Volumen.",
+   "groesse": "volumen",
+   "loesung": 45000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 72000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 10000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 92000000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zerlege die T-Form in zwei Rechtecke.",
+    "loesungsschritt": "Rechne Balken und Steg einzeln aus und addiere."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "dm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "h": 4.5,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "2 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "3 dm"
+     },
+     {
+      "von": "D",
+      "bis": "E",
+      "t": "1 dm"
+     },
+     {
+      "von": "E",
+      "bis": "F",
+      "t": "4 dm",
+      "innen": true
+     },
+     {
+      "von": "F",
+      "bis": "N",
+      "t": "4,5 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "4 dm · 1 dm = 4 dm²",
+    "2 dm · 3 dm = 6 dm²",
+    "4 dm² + 6 dm² = 10 dm²",
+    "10 dm² · 4,5 dm = 45 dm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "einheit": "dm"
+     },
+     "h": "4,5 dm",
+     "was": "V",
+     "wert": "45 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-03",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Gartenhaus wird außen gestrichen: alle Wände und das Dach.\nDer Boden wird nicht gestrichen.\nBerechne die Fläche, die gestrichen wird.",
+   "groesse": "flaeche",
+   "loesung": 152000000,
+   "einheit": "m²",
+   "typischeFehler": [
+    {
+     "wert": 192000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 116000000,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    },
+    {
+     "wert": 120000000,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst die ganze Oberfläche. Ziehe dann den Boden ab.",
+    "loesungsschritt": "Der Boden ist ein Rechteck: Breite vom Haus mal Länge vom Haus."
+   },
+   "einheiten": [
+    "m",
+    "m²",
+    "m³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 5,
+    "einheit": "m",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       6
+      ],
+      "bis": [
+       4,
+       3
+      ],
+      "t": "3 m",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 m"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "3 m",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 m"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "5 m"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 m · 3 m = 24 m²",
+    "8 m · 3 m : 2 = 12 m²",
+    "24 m² + 12 m² = 36 m²",
+    "8 m + 3 m + 5 m + 5 m + 3 m = 24 m",
+    "24 m · 5 m = 120 m²",
+    "2 · 36 m² + 120 m² = 192 m²",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "einheit": "m"
+     },
+     "h": "5 m",
+     "was": "O",
+     "wert": "192 m²"
+    },
+    "8 m · 5 m = 40 m²",
+    "192 m² − 40 m² = 152 m²"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-04",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Ida rechnet für das Volumen: 8 cm · 4 cm · 6 cm + 8 cm · 3 cm · 6 cm = 336 cm³.\nKreuze die Erklärung für den Fehler an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Beim Dach fehlt „: 2“, denn seine Grundfläche ist ein Dreieck. Richtig sind 264 cm³.",
+     "richtig": true
+    },
+    {
+     "text": "Die Rechnung stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "Das Dach zählt nicht zum Volumen. Richtig sind 192 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Die zwei Volumen muss man malnehmen.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Prüfe die zwei Teile einzeln: Welche Form hat die Grundfläche vom Dach?",
+    "loesungsschritt": "Dreieck: g · h : 2."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       7
+      ],
+      "bis": [
+       4,
+       4
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "4 cm",
+      "innen": true
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "G",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 4 cm · 6 cm = 192 cm³",
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "12 cm² · 6 cm = 72 cm³",
+    "192 cm³ + 72 cm³ = 264 cm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "einheit": "cm"
+     },
+     "h": "6 cm",
+     "was": "V",
+     "wert": "264 cm³"
+    },
+    {
+     "art": "frei",
+     "grund": "Die Grundfläche vom Dach ist ein Dreieck"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-05",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Eine Treppenstufe aus Beton hat eine L-Form als Querschnitt.\nDie Stufe ist 1,2 m breit. Das ist die Körperhöhe.\nBerechne das Volumen von der Stufe in Kubikdezimetern.",
+   "groesse": "volumen",
+   "loesung": 204000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 20400000,
+     "fehlvorstellung": "einheiten-nicht-angeglichen"
+    },
+    {
+     "wert": 17000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Wandle zuerst alle Längen in Dezimeter um.",
+    "loesungsschritt": "0,9 m = 9 dm."
+   },
+   "einheiten": [
+    "dm³",
+    "m³",
+    "cm³",
+    "dm²"
+   ],
+   "verlangt": true,
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 12,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "3 dm",
+      "innen": true
+     },
+     {
+      "von": "E",
+      "bis": "F",
+      "t": "1 dm"
+     },
+     {
+      "von": "F",
+      "bis": "A",
+      "t": "5 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "1,2 m = 12 dm",
+    "5 dm · 3 dm = 15 dm²",
+    "5 dm − 3 dm = 2 dm",
+    "1 dm · 2 dm = 2 dm²",
+    "15 dm² + 2 dm² = 17 dm²",
+    "17 dm² · 12 dm = 204 dm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ],
+      "einheit": "dm"
+     },
+     "h": "12 dm",
+     "was": "V",
+     "wert": "204 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-M-06",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Zwei gleiche Prismen werden an ihrer größten Seitenfläche zusammengeklebt.\nEs entsteht ein Quader.\nBerechne den Oberflächeninhalt von dem Quader.",
+   "groesse": "flaeche",
+   "loesung": 10800,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 16800,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    },
+    {
+     "wert": 8400,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 5400,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Quader hat die zwei kurzen Seiten vom Dreieck und die Körperhöhe als Kanten.",
+    "loesungsschritt": "Quader: O = 2 · (a · b + a · c + b · c)."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "3 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "3 cm · 4 cm = 12 cm²",
+    "3 cm · 6 cm = 18 cm²",
+    "4 cm · 6 cm = 24 cm²",
+    "2 · (12 cm² + 18 cm² + 24 cm²) = 108 cm²"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-01",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Trog aus Stein ist ein Quader mit einer Aussparung.\nBerechne das Volumen vom Stein.",
+   "groesse": "volumen",
+   "loesung": 105000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 225000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 14000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne den ganzen Quader aus und ziehe die Aussparung ab.",
+    "loesungsschritt": "Erster Schritt: 6 dm · 5 dm = 30 dm²."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "dm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 7.5,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 dm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "1 dm"
+     },
+     {
+      "von": "F",
+      "bis": "G",
+      "t": "4 dm"
+     },
+     {
+      "von": "B",
+      "bis": "J",
+      "t": "7,5 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 dm · 5 dm = 30 dm²",
+    "6 dm − 2 · 1 dm = 4 dm",
+    "4 dm · 4 dm = 16 dm²",
+    "30 dm² − 16 dm² = 14 dm²",
+    "14 dm² · 7,5 dm = 105 dm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ],
+      "einheit": "dm"
+     },
+     "h": "7,5 dm",
+     "was": "V",
+     "wert": "105 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-02",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Aus einem Quader wurde eine Aussparung herausgeschnitten.\nBerechne den Oberflächeninhalt von dem Körper.",
+   "groesse": "flaeche",
+   "loesung": 28000,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 24000,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    },
+    {
+     "wert": 26000,
+     "fehlvorstellung": "prisma-grundflaeche-vergessen"
+    },
+    {
+     "wert": 23200,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Körper ist ein Prisma: O = 2 · G + M.",
+    "loesungsschritt": "Erster Schritt: 8 cm · 4 cm = 32 cm²."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 8,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "4 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "2 cm"
+     },
+     {
+      "von": "F",
+      "bis": "G",
+      "t": "3 cm"
+     },
+     {
+      "von": "B",
+      "bis": "J",
+      "t": "8 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 4 cm = 32 cm²",
+    "8 cm − 2 · 2 cm = 4 cm",
+    "4 cm · 3 cm = 12 cm²",
+    "32 cm² − 12 cm² = 20 cm²",
+    "8 cm − 2 · 2 cm = 4 cm",
+    "8 cm + 4 cm + 2 cm + 3 cm + 4 cm + 3 cm + 2 cm + 4 cm = 30 cm",
+    "30 cm · 8 cm = 240 cm²",
+    "2 · 20 cm² + 240 cm² = 280 cm²",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "vieleck",
+      "ecken": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        6,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "einheit": "cm"
+     },
+     "h": "8 cm",
+     "was": "O",
+     "wert": "280 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-03",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Balken ist ein Quader mit 7 cm Breite, 5 cm Höhe und 20 cm Länge.\nÜber die ganze Länge wird eine Kerbe herausgeschnitten. Sie ist ein Prisma mit der Grundfläche 4 cm².\nBerechne das Volumen von dem Balken mit Kerbe.",
+   "groesse": "volumen",
+   "loesung": 620000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 780000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 700000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 696000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die Kerbe ist ein Prisma mit der Körperhöhe 20 cm.",
+    "loesungsschritt": "Erster Schritt: 7 cm · 5 cm · 20 cm = 700 cm³."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "7 cm · 5 cm · 20 cm = 700 cm³",
+    "4 cm² · 20 cm = 80 cm³",
+    "700 cm³ − 80 cm³ = 620 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-04",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "argumentieren",
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Ein Quader ist 8 cm breit, 8 cm hoch und 12 cm lang.\nDurch die ganze Länge wird ein Loch gebohrt. Es ist ein Quader mit 2 cm Breite und 2 cm Höhe.\nAli sagt: „Das Volumen wird kleiner. Also wird auch der Oberflächeninhalt kleiner.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt. Es fehlen vorn und hinten zusammen 8 cm².",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Falsch. Innen kommen vier Flächen dazu. Der Oberflächeninhalt wächst von 512 cm² auf 600 cm².",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. Weniger Volumen bedeutet immer weniger Oberfläche.",
+     "richtig": false,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "text": "Falsch. Der Oberflächeninhalt bleibt bei 512 cm².",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle, welche Flächen wegfallen und welche neu dazukommen."
+   },
+   "nachweis": [
+    "8 cm · 8 cm = 64 cm²",
+    "8 cm · 12 cm = 96 cm²",
+    "2 · 64 cm² + 4 · 96 cm² = 512 cm²",
+    "2 cm · 2 cm = 4 cm²",
+    "2 cm · 12 cm = 24 cm²",
+    "512 cm² − 2 · 4 cm² + 4 · 24 cm² = 600 cm²",
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-05",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Ein Stein ist ein Quader mit 6 cm Breite, 6 cm Höhe und 5 cm Länge.\nDurch die ganze Länge geht ein Loch. Es ist ein Quader mit 4 cm Breite und 4 cm Höhe.\nBerechne das Volumen von dem Stein.",
+   "groesse": "volumen",
+   "loesung": 100000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 180000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 260000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 164000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ziehe das Volumen vom Loch vom ganzen Quader ab.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 6 cm · 5 cm = 180 cm³."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "6 cm · 6 cm · 5 cm = 180 cm³",
+    "4 cm · 4 cm · 5 cm = 80 cm³",
+    "180 cm³ − 80 cm³ = 100 cm³"
+   ]
+  },
+  {
+   "id": "8.6.X1-K1-E-06",
+   "lernziel": "8.6.X1-K1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "groesse",
+   "text": "Zwei gleiche Quader sind 8 cm lang, 5 cm breit und 3 cm hoch.\nSie werden an zwei gleichen Flächen zusammengeklebt.\nBerechne den kleinsten Oberflächeninhalt, den der neue Körper haben kann.",
+   "groesse": "flaeche",
+   "loesung": 23600,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 31600,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    },
+    {
+     "wert": 28600,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 27600,
+     "fehlvorstellung": "prisma-klebeflaeche"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Je größer die Klebefläche ist, desto mehr Oberfläche verschwindet.",
+    "loesungsschritt": "Erster Schritt: 8 cm · 5 cm = 40 cm²."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "8 cm · 5 cm = 40 cm²",
+    "8 cm · 3 cm = 24 cm²",
+    "5 cm · 3 cm = 15 cm²",
+    "2 · (40 cm² + 24 cm² + 15 cm²) = 158 cm²",
+    "2 · 158 cm² − 2 · 40 cm² = 236 cm²"
+   ]
   }
  ],
  "vorstufe": {
@@ -140688,6 +143535,14 @@
     "merkzettel": {
      "regel": "Überlege zuerst, welche Flächen gebraucht werden. Eine offene Kiste hat keinen Deckel.",
      "beispiel": "Offene Kiste mit 5 dm, 4 dm und 2 dm Höhe:\nBoden: 5 · 4 = 20\nSeiten: 2 · 10 + 2 · 8 = 36\n20 dm² + 36 dm² = 56 dm²"
+    }
+   },
+   {
+    "id": "6.6.5-Z1",
+    "text": "Ich kann das Volumen von Körpern berechnen, die aus Quadern zusammengesetzt sind.",
+    "merkzettel": {
+     "regel": "Zerlege den Körper in Quader. Berechne jedes Volumen und addiere.",
+     "beispiel": "Unten: 6 · 4 · 2 = 48\nOben: 2 · 4 · 3 = 24\n48 cm³ + 24 cm³ = 72 cm³"
     }
    },
    {
@@ -163902,6 +166757,2463 @@
        "kleiner": "Karton A",
        "gleich": "Für beide ist gleich viel Pappe nötig."
       }
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-01",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nBerechne das Volumen.\nQuader unten: 4 cm · 4 cm · 2 cm = {{x}} cm³\nQuader oben: 2 cm · 4 cm · 2 cm = {{y}} cm³\nZusammen: {{v}} cm³",
+    "luecken": {
+     "x": {
+      "loesung": 32,
+      "typischeFehler": [
+       {
+        "wert": 10,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "y": {
+      "loesung": 16,
+      "typischeFehler": [
+       {
+        "wert": 8,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "v": {
+      "loesung": 48,
+      "typischeFehler": [
+       {
+        "wert": 32,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       },
+       {
+        "wert": 64,
+        "fehlvorstellung": "teilflaeche-doppelt"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 4,
+       "b": 4,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 2,
+       "b": 4,
+       "c": 2
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        4,
+        0,
+        0
+       ],
+       "t": "4 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        0,
+        4,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        4,
+        4,
+        0
+       ],
+       "bis": [
+        4,
+        4,
+        2
+       ],
+       "t": "2 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        2,
+        0,
+        4
+       ],
+       "t": "2 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "2 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "4 cm · 4 cm · 2 cm = 32 cm³",
+     "2 cm · 4 cm · 2 cm = 16 cm³",
+     "32 cm³ + 16 cm³ = 48 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "48 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-02",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nDer Quader unten hat das Volumen 72 cm³.\nDer Quader oben hat das Volumen 12 cm³.\nGib das Volumen von dem ganzen Körper an.",
+    "groesse": "volumen",
+    "loesung": 84000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 72000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 60000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der ganze Körper ist so groß wie beide Quader zusammen.",
+     "beispiel": "Quader mit 10 cm³ und 8 cm³: zusammen 10 cm³ + 8 cm³ = 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 8,
+       "b": 3,
+       "c": 3
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 3,
+       "a": 4,
+       "b": 3,
+       "c": 1
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        8,
+        0,
+        0
+       ],
+       "t": "8 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        0,
+        3,
+        4
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        8,
+        3,
+        0
+       ],
+       "bis": [
+        8,
+        3,
+        3
+       ],
+       "t": "3 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        4,
+        0,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        3
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "1 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "72 cm³ + 12 cm³ = 84 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "84 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-03",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nBerechne das Volumen.\nQuader unten: 7 dm · 2 dm · 2 dm = {{x}} dm³\nQuader oben: 4 dm · 2 dm · 3 dm = {{y}} dm³\nZusammen: {{v}} dm³",
+    "luecken": {
+     "x": {
+      "loesung": 28,
+      "typischeFehler": [
+       {
+        "wert": 11,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "y": {
+      "loesung": 24,
+      "typischeFehler": [
+       {
+        "wert": 9,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "v": {
+      "loesung": 52,
+      "typischeFehler": [
+       {
+        "wert": 28,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       },
+       {
+        "wert": 70,
+        "fehlvorstellung": "teilflaeche-doppelt"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "dm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 7,
+       "b": 2,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 4,
+       "b": 2,
+       "c": 3
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        7,
+        0,
+        0
+       ],
+       "t": "7 dm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        0,
+        2,
+        5
+       ],
+       "t": "2 dm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        7,
+        2,
+        0
+       ],
+       "bis": [
+        7,
+        2,
+        2
+       ],
+       "t": "2 dm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        4,
+        0,
+        5
+       ],
+       "t": "4 dm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        5
+       ],
+       "t": "3 dm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "7 dm · 2 dm · 2 dm = 28 dm³",
+     "4 dm · 2 dm · 3 dm = 24 dm³",
+     "28 dm³ + 24 dm³ = 52 dm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "52 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-04",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nBerechne das Volumen von dem ganzen Körper.",
+    "groesse": "volumen",
+    "loesung": 18000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 12000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 6000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 24000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 4,
+       "b": 3,
+       "c": 1
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 1,
+       "a": 2,
+       "b": 3,
+       "c": 1
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        4,
+        0,
+        0
+       ],
+       "t": "4 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        3,
+        2
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        4,
+        3,
+        0
+       ],
+       "bis": [
+        4,
+        3,
+        1
+       ],
+       "t": "1 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        2,
+        0,
+        2
+       ],
+       "t": "2 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        1
+       ],
+       "bis": [
+        0,
+        0,
+        2
+       ],
+       "t": "1 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "4 cm · 3 cm · 1 cm = 12 cm³",
+     "2 cm · 3 cm · 1 cm = 6 cm³",
+     "12 cm³ + 6 cm³ = 18 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "18 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-05",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Ida hat die beiden Quader schon berechnet.\nUnten sind es 48 cm³, oben 18 cm³.\nKreuze die richtige Rechnung für den ganzen Körper an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "48 cm³ − 18 cm³ = 30 cm³",
+      "richtig": false,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "text": "2 · 48 cm³ = 96 cm³",
+      "richtig": false,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     },
+     {
+      "text": "48 cm³ + 18 cm³ = 66 cm³",
+      "richtig": true
+     }
+    ],
+    "hilfen": {
+     "tipp": "Lies die Frage genau. Was passiert mit den beiden Teilen?",
+     "beispiel": "Quader mit 10 cm³ und 8 cm³: zusammen 10 cm³ + 8 cm³ = 18 cm³.",
+     "loesungsschritt": "Suche die Rechnung mit dem Pluszeichen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 8,
+       "b": 3,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 2,
+       "b": 3,
+       "c": 3
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        8,
+        0,
+        0
+       ],
+       "t": "8 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        0,
+        3,
+        5
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        8,
+        3,
+        0
+       ],
+       "bis": [
+        8,
+        3,
+        2
+       ],
+       "t": "2 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        2,
+        0,
+        5
+       ],
+       "t": "2 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        5
+       ],
+       "t": "3 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "66 cm³"
+     },
+     {
+      "art": "wert",
+      "wert": "66 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-F-06",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Auf der Burg steht ein Podest aus Stein.\nEs ist in zwei Quader zerlegt.\nBerechne das Volumen.\nQuader unten: 5 m · 3 m · 2 m = {{x}} m³\nQuader oben: 3 m · 3 m · 2 m = {{y}} m³\nZusammen: {{v}} m³",
+    "luecken": {
+     "x": {
+      "loesung": 30,
+      "typischeFehler": [
+       {
+        "wert": 10,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "y": {
+      "loesung": 18,
+      "typischeFehler": [
+       {
+        "wert": 8,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "v": {
+      "loesung": 48,
+      "typischeFehler": [
+       {
+        "wert": 30,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       },
+       {
+        "wert": 60,
+        "fehlvorstellung": "teilflaeche-doppelt"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "m",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 5,
+       "b": 3,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 3,
+       "b": 3,
+       "c": 2
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        5,
+        0,
+        0
+       ],
+       "t": "5 m"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        0,
+        3,
+        4
+       ],
+       "t": "3 m",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        5,
+        3,
+        0
+       ],
+       "bis": [
+        5,
+        3,
+        2
+       ],
+       "t": "2 m",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        3,
+        0,
+        4
+       ],
+       "t": "3 m",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "2 m",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "5 m · 3 m · 2 m = 30 m³",
+     "3 m · 3 m · 2 m = 18 m³",
+     "30 m³ + 18 m³ = 48 m³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "48 m³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-01",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nBerechne das Volumen von dem ganzen Körper.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 304000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 88000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 216000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 352000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 11,
+       "b": 4,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 9,
+       "b": 4,
+       "c": 6
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        11,
+        0,
+        0
+       ],
+       "t": "11 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        8
+       ],
+       "bis": [
+        0,
+        4,
+        8
+       ],
+       "t": "4 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        11,
+        4,
+        0
+       ],
+       "bis": [
+        11,
+        4,
+        2
+       ],
+       "t": "2 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        8
+       ],
+       "bis": [
+        9,
+        0,
+        8
+       ],
+       "t": "9 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        8
+       ],
+       "t": "6 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "11 cm · 4 cm · 2 cm = 88 cm³",
+     "9 cm · 4 cm · 6 cm = 216 cm³",
+     "88 cm³ + 216 cm³ = 304 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "304 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-02",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Körper ist in zwei Quader zerlegt.\nBerechne das Volumen.\nQuader unten: 8 dm · 2 dm · 3 dm = {{x}} dm³\nQuader oben: 4 dm · 2 dm · 3 dm = {{y}} dm³\nZusammen: {{v}} dm³",
+    "luecken": {
+     "x": {
+      "loesung": 48,
+      "typischeFehler": [
+       {
+        "wert": 13,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "y": {
+      "loesung": 24,
+      "typischeFehler": [
+       {
+        "wert": 9,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       }
+      ]
+     },
+     "v": {
+      "loesung": 72,
+      "typischeFehler": [
+       {
+        "wert": 48,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       },
+       {
+        "wert": 96,
+        "fehlvorstellung": "teilflaeche-doppelt"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "dm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 8,
+       "b": 2,
+       "c": 3
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 3,
+       "a": 4,
+       "b": 2,
+       "c": 3
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        8,
+        0,
+        0
+       ],
+       "t": "8 dm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        6
+       ],
+       "bis": [
+        0,
+        2,
+        6
+       ],
+       "t": "2 dm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        8,
+        2,
+        0
+       ],
+       "bis": [
+        8,
+        2,
+        3
+       ],
+       "t": "3 dm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        6
+       ],
+       "bis": [
+        4,
+        0,
+        6
+       ],
+       "t": "4 dm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        3
+       ],
+       "bis": [
+        0,
+        0,
+        6
+       ],
+       "t": "3 dm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "8 dm · 2 dm · 3 dm = 48 dm³",
+     "4 dm · 2 dm · 3 dm = 24 dm³",
+     "48 dm³ + 24 dm³ = 72 dm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "72 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-03",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Quader ist 6 cm lang, 4 cm breit und 4 cm hoch.\nAuf dem Quader steht ein Würfel mit 2 cm Kantenlänge.\nBerechne das Volumen von dem ganzen Körper.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 104000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 96000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 8000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 144000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "nachweis": [
+     {
+      "art": "quader",
+      "kanten": [
+       "6 cm",
+       "4 cm",
+       "4 cm"
+      ],
+      "was": "volumen",
+      "wert": "96 cm³"
+     },
+     {
+      "art": "quader",
+      "kanten": [
+       "2 cm",
+       "2 cm",
+       "2 cm"
+      ],
+      "was": "volumen",
+      "wert": "8 cm³"
+     },
+     "96 cm³ + 8 cm³ = 104 cm³"
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-04",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Eine Mauer der Burg hat eine Stufe.\nSie ist in zwei Quader zerlegt.\nBerechne das Volumen von der Mauer.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 28000000000,
+    "einheit": "m³",
+    "typischeFehler": [
+     {
+      "wert": 16000000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 12000000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 40000000000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Der Körper besteht aus zwei Quadern. Rechne jeden Quader einzeln.",
+     "beispiel": "Unten 5 cm · 2 cm · 1 cm = 10 cm³, oben 2 cm · 2 cm · 2 cm = 8 cm³. Zusammen sind es 18 cm³.",
+     "loesungsschritt": "Addiere die beiden Volumen."
+    },
+    "einheiten": [
+     "m",
+     "m²",
+     "m³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "m",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 4,
+       "b": 2,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 2,
+       "b": 2,
+       "c": 3
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        4,
+        0,
+        0
+       ],
+       "t": "4 m"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        0,
+        2,
+        5
+       ],
+       "t": "2 m",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        4,
+        2,
+        0
+       ],
+       "bis": [
+        4,
+        2,
+        2
+       ],
+       "t": "2 m",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        2,
+        0,
+        5
+       ],
+       "t": "2 m",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        2
+       ],
+       "bis": [
+        0,
+        0,
+        5
+       ],
+       "t": "3 m",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "4 m · 2 m · 2 m = 16 m³",
+     "2 m · 2 m · 3 m = 12 m³",
+     "16 m³ + 12 m³ = 28 m³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "28 m³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-05",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "argumentieren"
+    ],
+    "format": "auswahl",
+    "text": "Ali rechnet nur den Quader unten aus.\nAli sagt: „Der Körper hat das Volumen 63 cm³.“\nBeurteile die Aussage.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Stimmt.\nDer Quader unten ist der ganze Körper.",
+      "richtig": false,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "text": "Falsch.\nDer Quader oben fehlt.\nDas Volumen ist 138 cm³.",
+      "richtig": true
+     },
+     {
+      "text": "Falsch.\nDas Volumen ist 168 cm³.",
+      "richtig": false,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zähle die Quader im Bild.",
+     "beispiel": "Der Körper besteht aus zwei Quadern. Beide gehören zum Volumen.",
+     "loesungsschritt": "Berechne auch den Quader oben. Addiere dann."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 7,
+       "b": 3,
+       "c": 3
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 3,
+       "a": 5,
+       "b": 3,
+       "c": 5
+      }
+     ],
+     "zerlegt": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        7,
+        0,
+        0
+       ],
+       "t": "7 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        8
+       ],
+       "bis": [
+        0,
+        3,
+        8
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        7,
+        3,
+        0
+       ],
+       "bis": [
+        7,
+        3,
+        3
+       ],
+       "t": "3 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        8
+       ],
+       "bis": [
+        5,
+        0,
+        8
+       ],
+       "t": "5 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        3
+       ],
+       "bis": [
+        0,
+        0,
+        8
+       ],
+       "t": "5 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "7 cm · 3 cm · 3 cm = 63 cm³",
+     "5 cm · 3 cm · 5 cm = 75 cm³",
+     "63 cm³ + 75 cm³ = 138 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "138 cm³"
+     },
+     {
+      "art": "urteil",
+      "stimmt": false
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-G-06",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "G",
+    "afb": 3,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Die Treppe hat drei gleich hohe Stufen.\nJede Stufe ist 5 dm lang, 7 dm breit und 1 dm hoch.\nBerechne das Volumen von der ganzen Treppe.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 210000000,
+    "einheit": "dm³",
+    "typischeFehler": [
+     {
+      "wert": 105000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 35000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 315000000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zerlege die Treppe in Quader.",
+     "beispiel": "Unten liegen 3 Blöcke nebeneinander, darüber 2 und oben 1. Das sind 6 gleiche Blöcke.",
+     "loesungsschritt": "Berechne einen Block. Nimm ihn mal 6."
+    },
+    "einheiten": [
+     "dm",
+     "dm²",
+     "dm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "dm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 15,
+       "b": 7,
+       "c": 1
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 1,
+       "a": 10,
+       "b": 7,
+       "c": 1
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 5,
+       "b": 7,
+       "c": 1
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        10,
+        0,
+        0
+       ],
+       "bis": [
+        15,
+        0,
+        0
+       ],
+       "t": "5 dm"
+      },
+      {
+       "von": [
+        15,
+        7,
+        0
+       ],
+       "bis": [
+        15,
+        7,
+        1
+       ],
+       "t": "1 dm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        3
+       ],
+       "bis": [
+        0,
+        7,
+        3
+       ],
+       "t": "7 dm",
+       "seite": "schraeg-links"
+      }
+     ]
+    },
+    "nachweis": [
+     "5 dm · 7 dm · 1 dm = 35 dm³",
+     "3 + 2 + 1 = 6",
+     "6 · 35 dm³ = 210 dm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "210 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-M-01",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Berechne das Volumen des Körpers.",
+    "groesse": "volumen",
+    "loesung": 96000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 66000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 30000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 231000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zerlege den Körper in zwei Quader. Eine Höhe steht nicht im Bild.",
+     "loesungsschritt": "Höhe des oberen Quaders: 7 cm − 2 cm = 5 cm."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 11,
+       "b": 3,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 2,
+       "b": 3,
+       "c": 5
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        11,
+        0,
+        0
+       ],
+       "t": "11 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        7
+       ],
+       "bis": [
+        0,
+        3,
+        7
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        11,
+        3,
+        0
+       ],
+       "bis": [
+        11,
+        3,
+        2
+       ],
+       "t": "2 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        7
+       ],
+       "bis": [
+        2,
+        0,
+        7
+       ],
+       "t": "2 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        7
+       ],
+       "t": "7 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "7 cm − 2 cm = 5 cm",
+     "11 cm · 3 cm · 2 cm = 66 cm³",
+     "2 cm · 3 cm · 5 cm = 30 cm³",
+     "66 cm³ + 30 cm³ = 96 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "96 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-M-02",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Rechne im Heft.\nBerechne das Volumen des Körpers.",
+    "groesse": "volumen",
+    "loesung": 46500,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 31500,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 15000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 84000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zerlege den Körper in zwei Quader. Eine Höhe steht nicht im Bild.",
+     "loesungsschritt": "Höhe des oberen Quaders: 4 cm − 1,5 cm = 2,5 cm."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 7,
+       "b": 3,
+       "c": 1.5
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 1.5,
+       "a": 2,
+       "b": 3,
+       "c": 2.5
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        7,
+        0,
+        0
+       ],
+       "t": "7 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        0,
+        3,
+        4
+       ],
+       "t": "3 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        7,
+        3,
+        0
+       ],
+       "bis": [
+        7,
+        3,
+        1.5
+       ],
+       "t": "1,5 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        2,
+        0,
+        4
+       ],
+       "t": "2 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "4 cm − 1,5 cm = 2,5 cm",
+     "7 cm · 3 cm · 1,5 cm = 31,5 cm³",
+     "2 cm · 3 cm · 2,5 cm = 15 cm³",
+     "31,5 cm³ + 15 cm³ = 46,5 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "46,5 cm³"
+     }
+    ],
+    "heftaufgabe": true
+   },
+   {
+    "id": "6.6.5-Z1-M-03",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Der Körper besteht aus zwei Quadern.\nBestimme die Höhe des oberen Quaders.",
+    "groesse": "laenge",
+    "loesung": 100,
+    "einheit": "dm",
+    "typischeFehler": [
+     {
+      "wert": 600,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 500,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Im Bild steht die ganze Höhe und die Höhe des unteren Quaders.",
+     "loesungsschritt": "Ziehe die Höhe des unteren Quaders von der ganzen Höhe ab."
+    },
+    "einheiten": [
+     "dm",
+     "dm²",
+     "dm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "dm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 5,
+       "b": 3,
+       "c": 5
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 5,
+       "a": 2,
+       "b": 3,
+       "c": 1
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        5,
+        0,
+        0
+       ],
+       "t": "5 dm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        6
+       ],
+       "bis": [
+        0,
+        3,
+        6
+       ],
+       "t": "3 dm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        5,
+        3,
+        0
+       ],
+       "bis": [
+        5,
+        3,
+        5
+       ],
+       "t": "5 dm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        6
+       ],
+       "bis": [
+        2,
+        0,
+        6
+       ],
+       "t": "2 dm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        6
+       ],
+       "t": "6 dm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "6 dm − 5 dm = 1 dm"
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-M-04",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Eine Treppe aus Beton hat drei Stufen. Jede Stufe ist 3 dm lang, 4 dm breit und 2,5 dm hoch.\nBerechne das Volumen der Treppe.",
+    "groesse": "volumen",
+    "loesung": 180000000,
+    "einheit": "dm³",
+    "typischeFehler": [
+     {
+      "wert": 90000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 30000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 270000000,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zerlege die Treppe in gleiche Blöcke: unten 3, darüber 2, oben 1.",
+     "loesungsschritt": "Berechne das Volumen eines Blocks und multipliziere mit 6."
+    },
+    "einheiten": [
+     "dm³",
+     "dm²",
+     "m³",
+     "l"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "dm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 9,
+       "b": 4,
+       "c": 2.5
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2.5,
+       "a": 6,
+       "b": 4,
+       "c": 2.5
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 5,
+       "a": 3,
+       "b": 4,
+       "c": 2.5
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        6,
+        0,
+        0
+       ],
+       "bis": [
+        9,
+        0,
+        0
+       ],
+       "t": "3 dm"
+      },
+      {
+       "von": [
+        9,
+        4,
+        0
+       ],
+       "bis": [
+        9,
+        4,
+        2.5
+       ],
+       "t": "2,5 dm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        7.5
+       ],
+       "bis": [
+        0,
+        4,
+        7.5
+       ],
+       "t": "4 dm",
+       "seite": "schraeg-links"
+      }
+     ]
+    },
+    "nachweis": [
+     "3 dm · 4 dm · 2,5 dm = 30 dm³",
+     "3 + 2 + 1 = 6",
+     "6 · 30 dm³ = 180 dm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "180 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.5-Z1-M-05",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "zahl",
+    "text": "Das Bild zeigt ein Fundament aus Beton.\nEin Kubikmeter Beton kostet 120 €.\nRechne im Heft.\nGib die Kosten für den Beton an.",
+    "loesung": 4560,
+    "typischeFehler": [
+     {
+      "wert": 2400,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 38,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Berechne zuerst das Volumen des Fundaments in m³.",
+     "loesungsschritt": "Multipliziere die Maßzahl des Volumens mit dem Preis für einen Kubikmeter."
+    },
+    "einheit": "€",
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "m",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 5,
+       "b": 2,
+       "c": 2
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 2,
+       "a": 3,
+       "b": 2,
+       "c": 3
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        5,
+        0,
+        0
+       ],
+       "t": "5 m"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        0,
+        2,
+        5
+       ],
+       "t": "2 m",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        5,
+        2,
+        0
+       ],
+       "bis": [
+        5,
+        2,
+        2
+       ],
+       "t": "2 m",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        5
+       ],
+       "bis": [
+        3,
+        0,
+        5
+       ],
+       "t": "3 m",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        5
+       ],
+       "t": "5 m",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "5 m − 2 m = 3 m",
+     "5 m · 2 m · 2 m = 20 m³",
+     "3 m · 2 m · 3 m = 18 m³",
+     "20 m³ + 18 m³ = 38 m³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "38 m³"
+     },
+     "38 · 120 = 4560"
+    ],
+    "heftaufgabe": true
+   },
+   {
+    "id": "6.6.5-Z1-M-06",
+    "lernziel": "6.6.5-Z1",
+    "niveau": "M",
+    "afb": 3,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Kreuze alle Rechnungen an, die das Volumen des Körpers ergeben.",
+    "mehrfach": true,
+    "optionen": [
+     {
+      "text": "24 cm³ + 48 cm³",
+      "richtig": true
+     },
+     {
+      "text": "6 cm · 4 cm · 4 cm",
+      "richtig": false,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "text": "96 cm³ − 24 cm³",
+      "richtig": true
+     },
+     {
+      "text": "24 cm³ + 24 cm³",
+      "richtig": false,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     },
+     {
+      "text": "96 cm³ − 48 cm³",
+      "richtig": false,
+      "fehlvorstellung": "teilflaeche-doppelt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Es gibt zwei Wege: zerlegen und addieren oder zu einem Quader ergänzen und abziehen.",
+     "loesungsschritt": "Berechne das Volumen und dann jede Rechnung."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 6,
+       "b": 4,
+       "c": 1
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "z": 1,
+       "a": 4,
+       "b": 4,
+       "c": 3
+      }
+     ],
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        6,
+        0,
+        0
+       ],
+       "t": "6 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        0,
+        4,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "schraeg-links"
+      },
+      {
+       "von": [
+        6,
+        4,
+        0
+       ],
+       "bis": [
+        6,
+        4,
+        1
+       ],
+       "t": "1 cm",
+       "seite": "rechts"
+      },
+      {
+       "von": [
+        0,
+        0,
+        4
+       ],
+       "bis": [
+        4,
+        0,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "unten"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "4 cm",
+       "seite": "links"
+      }
+     ]
+    },
+    "nachweis": [
+     "4 cm − 1 cm = 3 cm",
+     "6 cm · 4 cm · 1 cm = 24 cm³",
+     "4 cm · 4 cm · 3 cm = 48 cm³",
+     "24 cm³ + 48 cm³ = 72 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "72 cm³"
+     },
+     {
+      "art": "wert",
+      "wert": "72 cm³"
      }
     ]
    },
