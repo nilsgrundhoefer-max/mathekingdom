@@ -1080,7 +1080,7 @@ const grundlagen = {
 // „aus Kl. 5/6“ heißt: ein Standard der Klassen 5/6, den das Kapitel wieder aufgreift.
 const bp = {
   '7.1.1-Z1': '3.1.1 (4), (7) aus Kl. 5/6',
-  '7.1.1-Z2': '3.1.1 (7) aus Kl. 5/6, Betrag 3.1.1 (8) nur E',
+  '7.1.1-Z2': '3.1.1 (7) aus Kl. 5/6, Betrag 3.1.1 (8), Betragsstriche ab M (Nils 02.12.2026)',
   '7.1.X1-K1': '3.1.1 (7) aus Kl. 5/6',
   '7.1.2-V1': '3.1.1 (7) aus Kl. 5/6',
   '7.1.2-V2': '3.1.1 (7) aus Kl. 5/6',
