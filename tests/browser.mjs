@@ -22,7 +22,7 @@ const server = createServer((req, res) => {
 const basis = `http://localhost:${server.address().port}/`;
 const pool = JSON.parse(readFileSync(new URL('aufgabenpool/klasse-5.json', wurzel), 'utf8'));
 // Der Aufgabentester des Administrators zählt die Aufgaben aller Klassenstufen (seit 0.43 auch Klasse 6).
-const alleAufgaben = pool.aufgaben.length + [6, 7].reduce((n, k) => n + JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${k}.json`, wurzel), 'utf8')).aufgaben.length, 0);
+const alleAufgaben = pool.aufgaben.length + [6, 7, 8].reduce((n, k) => n + JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${k}.json`, wurzel), 'utf8')).aufgaben.length, 0);
 const browser = await chromium.launch();
 // Seit 0.32 sind die Karten in Lehrer- und Administrator-Dashboard anfangs zugeklappt. Die Tests arbeiten mit allem
 // offen; das Auf- und Zuklappen selbst prüft Teil 8.
@@ -420,8 +420,9 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('#worterklaerung').count(), 0);
   await wort.hover();
   assert.match(await seite.innerText('#worterklaerung'), /schriftlich dividieren[\s\S]*Schritt für Schritt/);
-  { const b = await seite.locator('#worterklaerung').boundingBox(), w = await wort.boundingBox(), feld = await seite.locator('form.antwort').boundingBox();
-    assert.ok(b.y + b.height <= w.y, 'Die Erklärung steht über dem Wort'); assert.ok(b.y + b.height <= feld.y, 'Die Erklärung verdeckt das Eingabefeld nicht'); }
+  // Version 0.91 (Audit L164): Die Erklärung steht als eigene Zeile unter dem Text und schiebt das Eingabefeld nach unten.
+  { const b = await seite.locator('#worterklaerung').boundingBox(), w = await wort.boundingBox(), feld = await seite.locator('form.antwort input').first().boundingBox();
+    assert.ok(b.y >= w.y + w.height, 'Die Erklärung steht unter dem Wort'); assert.ok(b.y + b.height <= feld.y, 'Die Erklärung verdeckt das Eingabefeld nicht'); }
   await seite.mouse.move(5, 500);
   assert.equal(await seite.locator('#worterklaerung').count(), 0);
   await wort.click(); await seite.mouse.move(5, 500);

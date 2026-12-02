@@ -1649,7 +1649,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Diagonale teilt das Viereck in z
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* α und γ sind zusammen 360° − β − δ. Verteile den Rest wie bei einer Summe mit Unterschied.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* α und γ sind zusammen 360° − β − δ. Verteile den Rest wie bei einer Summe mit Unterschied. *Lösungsschritt:* Erster Schritt: 360° − 90° − 96° = 174°.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Viereck ABCD ist β = 90° und δ = 96°. Der Winkel α ist um 50° kleiner als γ. Bestimme γ. _(Bild: figur)_ Lösung: **112 °**. Typische Fehler: 62 (seite-ecke-vertauscht), 87 (seite-ecke-vertauscht).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges 10-Eck hat lauter gleich große Winkel. Bestimme die Größe eines Winkels. Lösung: **144 °**. Typische Fehler: 36 (winkelsumme), 180 (winkelsumme).
@@ -4798,7 +4798,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Im gleichschenkligen Dreieck ABM sind
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Vieleck von einer Ecke aus in Dreiecke.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Vieleck von einer Ecke aus in Dreiecke. *Lösungsschritt:* Erster Schritt: 8 − 2 = 6.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Winkelsumme eines Achtecks (8 Ecken). Lösung: **1080 °**. Typische Fehler: 1440 (mittelpunkt-innenwinkel), 360 (viereck-winkelsumme), 1260 (viereck-winkelsumme).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Mittelpunktswinkel eines regelmäßigen Vielecks ist 18° groß. Bestimme die Zahl der Ecken. Lösung: **20**. Typische Fehler: 10 (mittelpunkt-innenwinkel), 40 (viereck-winkelsumme).
@@ -7523,7 +7523,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Skonto ist ein Preisnachlass. Der Rec
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nettopreis gehört zu 100 %. Der Bruttopreis gehört zu 119 %.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nettopreis gehört zu 100 %. Der Bruttopreis gehört zu 119 %. *Lösungsschritt:* Erster Schritt: 100 + 19 = 119.
 
 - `01` AFB I · _Modellieren_ · Ein Roller kostet mit 19 % Mehrwertsteuer 119 €. / Berechne den Nettopreis. Lösung: **100 €**. Typische Fehler: 96,39 (alter-grundwert).
 - `02` AFB II · _Modellieren_ · Ein Ball kostet 400 €. Der Laden gibt 25 % Rabatt. Auf den neuen Preis gibt es noch 2 % Skonto. / Berechne den Endpreis. Lösung: **294 €**. Typische Fehler: 292 (prozentpunkte-prozent), 300 (sach-schritt-vergessen).
@@ -8262,6 +8262,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |

@@ -473,6 +473,11 @@
    "hinweis": "Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16.",
    "kind": "Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16."
   },
+  "dual-ziffer": {
+   "beschreibung": "Schreibt im Zweiersystem eine Ziffer größer als 1.",
+   "hinweis": "Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0.",
+   "kind": "Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1."
+  },
   "dual-umgedreht": {
    "beschreibung": "Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge.",
    "hinweis": "Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem.",
@@ -13901,7 +13906,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den neuen Kontostand. Gesucht ist dann seine Gegenzahl."
+    "tipp": "Berechne zuerst den neuen Kontostand. Gesucht ist dann seine Gegenzahl.",
+    "loesungsschritt": "Erster Schritt: −115,63 + 67,38 − 46,97 = −95,22."
    },
    "nachweis": [
     "−115,63 + 67,38 − 46,97 = −95,22",
@@ -14827,7 +14833,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst die Höhe des Seebodens als negative Zahl. Subtrahiere sie von der Höhe der Hütte."
+    "tipp": "Bestimme zuerst die Höhe des Seebodens als negative Zahl. Subtrahiere sie von der Höhe der Hütte.",
+    "loesungsschritt": "Erster Schritt: −474 − 79 = −553."
    },
    "nachweis": [
     "−474 − 79 = −553",
@@ -15786,7 +15793,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne den neuen Kontostand. Er ist negativ. Gesucht ist sein Betrag."
+    "tipp": "Berechne den neuen Kontostand. Er ist negativ. Gesucht ist sein Betrag.",
+    "loesungsschritt": "Erster Schritt: 237,03 − 258,36 − 133,33 = −154,66."
    },
    "nachweis": [
     "237,03 − 258,36 − 133,33 = −154,66",
@@ -28812,7 +28820,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nimmst du von 180° die 18° weg, bleiben zwei gleich große Winkel."
+    "tipp": "Nimmst du von 180° die 18° weg, bleiben zwei gleich große Winkel.",
+    "loesungsschritt": "Erster Schritt: 180° − 18° = 162°."
    },
    "einheit": "°",
    "bild": {
@@ -34879,7 +34888,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "α und β sind zusammen drei gleich große Teile."
+    "tipp": "α und β sind zusammen drei gleich große Teile.",
+    "loesungsschritt": "Erster Schritt: 180° − 72° = 108°."
    },
    "einheit": "°",
    "bild": {
@@ -34975,7 +34985,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nimm von α + β zuerst die 38° weg. Dann bleiben zwei gleich große Teile."
+    "tipp": "Nimm von α + β zuerst die 38° weg. Dann bleiben zwei gleich große Teile.",
+    "loesungsschritt": "Erster Schritt: 180° − 66° − 38° = 76°."
    },
    "einheit": "°",
    "bild": {
@@ -35114,7 +35125,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst α und β als Nebenwinkel der Außenwinkel."
+    "tipp": "Berechne zuerst α und β als Nebenwinkel der Außenwinkel.",
+    "loesungsschritt": "Erster Schritt: 180° − 155° = 25°."
    },
    "einheit": "°",
    "bild": {
@@ -37166,7 +37178,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "α und γ sind zusammen 360° − β − δ. Verteile den Rest wie bei einer Summe mit Unterschied."
+    "tipp": "α und γ sind zusammen 360° − β − δ. Verteile den Rest wie bei einer Summe mit Unterschied.",
+    "loesungsschritt": "Erster Schritt: 360° − 90° − 96° = 174°."
    },
    "einheit": "°",
    "bild": {
@@ -37306,7 +37319,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Arbeite dich über den Winkel bei D ins rechte Dreieck."
+    "tipp": "Arbeite dich über den Winkel bei D ins rechte Dreieck.",
+    "loesungsschritt": "Erster Schritt: 180° − 68° − 43° = 69°."
    },
    "einheit": "°",
    "bild": {
@@ -41355,7 +41369,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck ADC ist gleichschenklig. Wo liegen seine Basiswinkel?"
+    "tipp": "Das Dreieck ADC ist gleichschenklig. Wo liegen seine Basiswinkel?",
+    "loesungsschritt": "Erster Schritt: 180° − 38° − 38° = 104°."
    },
    "einheit": "°",
    "bild": {
@@ -47276,7 +47291,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck AMC ist gleichschenklig."
+    "tipp": "Das Dreieck AMC ist gleichschenklig.",
+    "loesungsschritt": "Erster Schritt: 180° − 66° = 114°."
    },
    "einheit": "°",
    "bild": {
@@ -59704,7 +59720,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst ∢ADB im Dreieck ABD."
+    "tipp": "Berechne zuerst ∢ADB im Dreieck ABD.",
+    "loesungsschritt": "Erster Schritt: 46° : 2 = 23°."
    },
    "einheit": "°",
    "bild": {
@@ -59822,7 +59839,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Halbierenden teilen 40° und 140°."
+    "tipp": "Die Halbierenden teilen 40° und 140°.",
+    "loesungsschritt": "Erster Schritt: 40° : 2 = 20°."
    },
    "einheit": "°",
    "nachweis": [
@@ -60626,7 +60644,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck ABU ist gleichschenklig."
+    "tipp": "Das Dreieck ABU ist gleichschenklig.",
+    "loesungsschritt": "Erster Schritt: 2 · 40° = 80°."
    },
    "einheit": "°",
    "nachweis": [
@@ -61106,7 +61125,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck ABU ist gleichschenklig."
+    "tipp": "Das Dreieck ABU ist gleichschenklig.",
+    "loesungsschritt": "Erster Schritt: 2 · 45° = 90°."
    },
    "einheit": "°",
    "nachweis": [
@@ -61554,7 +61574,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck ABU ist gleichschenklig."
+    "tipp": "Das Dreieck ABU ist gleichschenklig.",
+    "loesungsschritt": "Erster Schritt: 2 · 77° = 154°."
    },
    "einheit": "°",
    "nachweis": [
@@ -62137,7 +62158,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
+    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β.",
+    "loesungsschritt": "Erster Schritt: 180° − 44° = 136°."
    },
    "einheit": "°",
    "nachweis": [
@@ -62279,7 +62301,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
+    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β.",
+    "loesungsschritt": "Erster Schritt: 180° − 92° = 88°."
    },
    "einheit": "°",
    "nachweis": [
@@ -62664,7 +62687,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
+    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β.",
+    "loesungsschritt": "Erster Schritt: 180° − 62° = 118°."
    },
    "einheit": "°",
    "nachweis": [
@@ -63069,7 +63093,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β."
+    "tipp": "Im Dreieck ABI sind die Winkel bei A und B halb so groß wie α und β.",
+    "loesungsschritt": "Erster Schritt: 180° − 52° = 128°."
    },
    "einheit": "°",
    "nachweis": [
@@ -89448,7 +89473,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Dreieck ABM ist gleichschenklig, weil AM und BM gleich lang sind."
+    "tipp": "Das Dreieck ABM ist gleichschenklig, weil AM und BM gleich lang sind.",
+    "loesungsschritt": "Erster Schritt: 2 · 30 = 60."
    },
    "einheit": "°",
    "bild": {
@@ -89578,7 +89604,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Diagonalen der Raute halbieren die Winkel und stehen senkrecht aufeinander. Betrachte das Dreieck ABM."
+    "tipp": "Die Diagonalen der Raute halbieren die Winkel und stehen senkrecht aufeinander. Betrachte das Dreieck ABM.",
+    "loesungsschritt": "Erster Schritt: 76 : 2 = 38."
    },
    "einheit": "°",
    "bild": {
@@ -96009,7 +96036,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst γ mit der Winkelsumme. Die Symmetrieachse halbiert γ."
+    "tipp": "Bestimme zuerst γ mit der Winkelsumme. Die Symmetrieachse halbiert γ.",
+    "loesungsschritt": "Erster Schritt: 360° − 82° − 89° − 89° = 100°."
    },
    "einheit": "°",
    "bild": {
@@ -96177,7 +96205,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Diagonale der Raute ist Symmetrieachse: Sie halbiert den Winkel α."
+    "tipp": "Die Diagonale der Raute ist Symmetrieachse: Sie halbiert den Winkel α.",
+    "loesungsschritt": "Erster Schritt: 2 · 36 = 72."
    },
    "einheit": "°",
    "bild": {
@@ -103539,7 +103568,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege das Vieleck von einer Ecke aus in Dreiecke."
+    "tipp": "Zerlege das Vieleck von einer Ecke aus in Dreiecke.",
+    "loesungsschritt": "Erster Schritt: 8 − 2 = 6."
    },
    "einheit": "°",
    "nachweis": [
@@ -103834,7 +103864,8 @@
    "loesung": 65,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Zeichne eine Seite, trage an beiden Enden den Innenwinkel an und miss wieder die Seitenlänge ab."
+    "tipp": "Zeichne eine Seite, trage an beiden Enden den Innenwinkel an und miss wieder die Seitenlänge ab.",
+    "loesungsschritt": "Erster Schritt: 360 : 5 = 72."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -105494,7 +105525,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte den Quotienten. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte den Quotienten. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 2,90 € : 2 = 1,45 €."
    },
    "bild": {
     "art": "wertetabellen",
@@ -112772,7 +112804,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die Anzahl der Tropfen an 1 Tag aus (1 Tag hat 24 Stunden mit je 60 Minuten). Rechne die Tropfen dann in Milliliter um."
+    "tipp": "Rechne zuerst die Anzahl der Tropfen an 1 Tag aus (1 Tag hat 24 Stunden mit je 60 Minuten). Rechne die Tropfen dann in Milliliter um.",
+    "loesungsschritt": "Erster Schritt: 40 · 60 = 2400."
    },
    "nachweis": [
     "40 · 60 = 2400",
@@ -112851,7 +112884,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Mit langen Schritten braucht man weniger Schritte. Rechne die Strecke in Zentimeter um und teile durch die größere Schrittlänge."
+    "tipp": "Mit langen Schritten braucht man weniger Schritte. Rechne die Strecke in Zentimeter um und teile durch die größere Schrittlänge.",
+    "loesungsschritt": "Erster Schritt: 3000 · 100 = 300000."
    },
    "nachweis": [
     "3000 · 100 = 300000",
@@ -116918,7 +116952,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 2 · 45 = 90."
    },
    "bild": {
     "art": "wertetabellen",
@@ -118562,7 +118597,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst die neue Anzahl. Bestimme dann mit dem umgekehrten Dreisatz den neuen zweiten Wert und vergleiche ihn mit 9 Tage."
+    "tipp": "Berechne zuerst die neue Anzahl. Bestimme dann mit dem umgekehrten Dreisatz den neuen zweiten Wert und vergleiche ihn mit 9 Tage.",
+    "loesungsschritt": "Erster Schritt: 5 − 2 = 3."
    },
    "nachweis": [
     "5 − 2 = 3",
@@ -118694,7 +118730,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle die Fahrzeit zuerst in Minuten um. Rechne dann mit dem umgekehrten Dreisatz."
+    "tipp": "Wandle die Fahrzeit zuerst in Minuten um. Rechne dann mit dem umgekehrten Dreisatz.",
+    "loesungsschritt": "Erster Schritt: 40 · 90 = 3600."
    },
    "nachweis": [
     "40 · 90 = 3600",
@@ -129850,7 +129887,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Gleicher Anteil heißt gleicher Prozentsatz. Rechne den Prozentsatz von der neuen Anzahl aus."
+    "tipp": "Gleicher Anteil heißt gleicher Prozentsatz. Rechne den Prozentsatz von der neuen Anzahl aus.",
+    "loesungsschritt": "Erster Schritt: 16 : 20 · 100 = 80."
    },
    "nachweis": [
     "16 : 20 · 100 = 80",
@@ -132904,7 +132942,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe."
+    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.",
+    "loesungsschritt": "Erster Schritt: 600 : 100 · 75 = 450."
    },
    "nachweis": [
     "600 : 100 · 75 = 450",
@@ -134208,7 +134247,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Gesucht ist der Prozentsatz für den Rest."
+    "tipp": "Gesucht ist der Prozentsatz für den Rest.",
+    "loesungsschritt": "Erster Schritt: 18,6 : 20 · 100 = 93."
    },
    "nachweis": [
     "18,6 : 20 · 100 = 93",
@@ -137005,7 +137045,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nach der ersten Senkung gibt es einen neuen Grundwert. Rechne Schritt für Schritt."
+    "tipp": "Nach der ersten Senkung gibt es einen neuen Grundwert. Rechne Schritt für Schritt.",
+    "loesungsschritt": "Erster Schritt: 400 : 100 · 50 = 200."
    },
    "nachweis": [
     "400 : 100 · 50 = 200",
@@ -137116,7 +137157,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Gesucht ist der Rest, nicht der Prozentwert."
+    "tipp": "Gesucht ist der Rest, nicht der Prozentwert.",
+    "loesungsschritt": "Erster Schritt: 360 : 100 · 54 = 194,4."
    },
    "nachweis": [
     "360 : 100 · 54 = 194,4",
@@ -138441,7 +138483,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Rest gehört nicht zum genannten Prozentsatz. Bestimme zuerst den Prozentsatz für den Rest."
+    "tipp": "Der Rest gehört nicht zum genannten Prozentsatz. Bestimme zuerst den Prozentsatz für den Rest.",
+    "loesungsschritt": "Erster Schritt: 100 − 64 = 36."
    },
    "nachweis": [
     "100 − 64 = 36",
@@ -138475,7 +138518,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe."
+    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.",
+    "loesungsschritt": "Erster Schritt: 90 : 75 · 100 = 120."
    },
    "nachweis": [
     "90 : 75 · 100 = 120",
@@ -138584,7 +138628,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 140 %."
+    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 140 %.",
+    "loesungsschritt": "Erster Schritt: 100 + 40 = 140."
    },
    "nachweis": [
     "100 + 40 = 140",
@@ -139792,7 +139837,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 70 %."
+    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 70 %.",
+    "loesungsschritt": "Erster Schritt: 100 − 30 = 70."
    },
    "nachweis": [
     "100 − 30 = 70",
@@ -139827,7 +139873,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe."
+    "tipp": "Jeder Prozentsatz hat seinen eigenen Grundwert. Der zweite Prozentsatz bezieht sich nur auf die kleinere Gruppe.",
+    "loesungsschritt": "Erster Schritt: 800 : 100 · 20 = 160."
    },
    "nachweis": [
     "800 : 100 · 20 = 160",
@@ -139862,7 +139909,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Rest gehört nicht zum genannten Prozentsatz. Bestimme zuerst den Prozentsatz für den Rest."
+    "tipp": "Der Rest gehört nicht zum genannten Prozentsatz. Bestimme zuerst den Prozentsatz für den Rest.",
+    "loesungsschritt": "Erster Schritt: 100 − 52 = 48."
    },
    "nachweis": [
     "100 − 52 = 48",
@@ -141104,7 +141152,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der ganze Streifen steht für 100 %. 1 cm steht für 5 %."
+    "tipp": "Der ganze Streifen steht für 100 %. 1 cm steht für 5 %.",
+    "loesungsschritt": "Erster Schritt: 20 : 160 · 100 = 12,5."
    },
    "daten": {
     "kopf": [
@@ -142737,7 +142786,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst den Anteil in Prozent. Rechne ihn dann in einen Winkel um."
+    "tipp": "Bestimme zuerst den Anteil in Prozent. Rechne ihn dann in einen Winkel um.",
+    "loesungsschritt": "Erster Schritt: 2,4 · 10 = 24."
    },
    "nachweis": [
     "2,4 · 10 = 24",
@@ -143865,7 +143915,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Nettopreis gehört zu 100 %. Der Bruttopreis gehört zu 119 %."
+    "tipp": "Der Nettopreis gehört zu 100 %. Der Bruttopreis gehört zu 119 %.",
+    "loesungsschritt": "Erster Schritt: 100 + 19 = 119."
    },
    "nachweis": [
     "100 + 19 = 119",
@@ -143927,7 +143978,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 60 %."
+    "tipp": "Der alte Preis gehört zu 100 %. Der neue Preis gehört zu 60 %.",
+    "loesungsschritt": "Erster Schritt: 100 − 40 = 60."
    },
    "nachweis": [
     "100 − 40 = 60",
@@ -148021,7 +148073,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst die Anzahl aller Kugeln: Die roten Kugeln sind der Prozentwert."
+    "tipp": "Berechne zuerst die Anzahl aller Kugeln: Die roten Kugeln sind der Prozentwert.",
+    "loesungsschritt": "Erster Schritt: 9 : 60 · 100 = 15."
    },
    "nachweis": [
     "9 : 60 · 100 = 15",
@@ -154514,7 +154567,8 @@
    ],
    "gekuerzt": true,
    "hilfen": {
-    "tipp": "Zu jedem Wurf gibt es 2 Möglichkeiten. Schreibe alle Ergebnisse geordnet auf."
+    "tipp": "Zu jedem Wurf gibt es 2 Möglichkeiten. Schreibe alle Ergebnisse geordnet auf.",
+    "loesungsschritt": "Erster Schritt: 2 · 2 · 2 = 8."
    },
    "nachweis": [
     "2 · 2 · 2 = 8",

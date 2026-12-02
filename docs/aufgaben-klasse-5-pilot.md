@@ -2257,7 +2257,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit 400 statt 397 und gleiche 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle drei Summanden liegen knapp unter derselben glatten Zahl.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Alle drei Summanden liegen knapp unter derselben glatten Zahl. *Lösungsschritt:* Erster Schritt: 997 + 998 + 999 = 2994.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 997 + 998 + 999 Lösung: **2994**. Typische Fehler: 3000 (geschickt-nicht-ausgeglichen), 3006 (geschickt-falsch-ausgeglichen).
 - `02` AFB II · _Modellieren_ · Verändere die Summanden gegensinnig: 398 + 200 = 400 + ▢ = ▢ Lösung: a = **198**, b = **598**
@@ -2334,7 +2334,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Summe ist das Ergebnis einer Addi
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Summe und die Differenz getrennt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Summe und die Differenz getrennt. *Lösungsschritt:* Erster Schritt: 260 + 517 = 777.
 
 - `01` AFB I · _Kommunizieren_ · Addiere zur Summe von 260 und 517 die Differenz von 500 und 110. Lösung: **1167**. Typische Fehler: 1387 (add-subtrahiert), 777 (sach-schritt-vergessen).
 - `02` AFB II · _Kommunizieren_ · Die Summe zweier Zahlen ist 600. Der erste Summand wird um 30 größer, der zweite um 30 kleiner. Bestimme die neue Summe. Lösung: **600**. Typische Fehler: 660 (add-subtrahiert), 630 (sach-schritt-vergessen).
@@ -3488,7 +3488,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche Summanden, die sich zu vollen H
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner. *Lösungsschritt:* Erster Schritt: 10 + 90 = 100.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne vorteilhaft: 10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90 Lösung: **450**. Typische Fehler: 500 (sach-schritt-vergessen), 400 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Wie lässt sich die Summe 1 + 2 + 3 + … + 20 aller Zahlen von 1 bis 20 vorteilhaft berechnen?
@@ -3661,7 +3661,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze die Umkehraufgabe. *Lösungssch
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wie kannst du das Teilen rückgängig machen?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wie kannst du das Teilen rückgängig machen? *Lösungsschritt:* Erster Schritt: 7 · 6 = 42.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ich denke mir eine Zahl. Ich teile sie durch 6 und erhalte 7. Welche Zahl habe ich mir gedacht? Lösung: **42**. Typische Fehler: 13 (div-falsche-rechenart).
 - `02` AFB II · _Probleme lösen_ · Durch welche Zahl ist 72 nicht teilbar?
@@ -3885,7 +3885,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Faktoren werden malgenommen, das 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse die beiden bekannten Faktoren zuerst zusammen.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Fasse die beiden bekannten Faktoren zuerst zusammen. *Lösungsschritt:* Erster Schritt: 2 · 5 = 10.
 
 - `01` AFB I · _Kommunizieren_ · Das Produkt von drei Faktoren ist 40. Zwei Faktoren sind 2 und 5. Wie heißt der dritte Faktor? Lösung: **4**. Typische Fehler: 33 (begriffe-verwechselt).
 - `02` AFB II · _Probleme lösen (+ Kommunizieren)_ · Wie viele Mal-Aufgaben mit zwei natürlichen Zahlen haben das Produkt 48? Zähle Tauschaufgaben wie 6 · 8 und 8 · 6 einzeln. Lösung: **10**. Typische Fehler: 5 (begriffe-verwechselt).
@@ -4462,7 +4462,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen 100
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Welche zwei Faktoren ergeben zusammen eine Stufenzahl?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Welche zwei Faktoren ergeben zusammen eine Stufenzahl? *Lösungsschritt:* Erster Schritt: 8 · 125 = 1000.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne vorteilhaft: 8 · 69 · 125 Lösung: **69000**. Typische Fehler: 6900 (mal-stellenwert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne vorteilhaft: 4 · 125 · 2 · 25 · 8 Lösung: **200000**. Typische Fehler: 20000 (mal-stellenwert).
@@ -4620,7 +4620,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die Potenz als Produkt. *Lö
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne beide Potenzen einzeln.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne beide Potenzen einzeln. *Lösungsschritt:* Erster Schritt: 5⁴ = 625.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 5⁴ − 4⁴. Lösung: **369**. Typische Fehler: 1 (potenz-vertauscht), 4 (potenz-mal-exponent).
 - `02` AFB II · _Modellieren_ · Welche ist die größte Quadratzahl, die kleiner als 300 ist? Lösung: **289**.
@@ -4706,7 +4706,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Dividend wird geteilt, der Diviso
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Was ist hier der Divisor: eine Zahl oder ein Term?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Was ist hier der Divisor: eine Zahl oder ein Term? *Lösungsschritt:* Erster Schritt: 3 · 5 = 15.
 
 - `01` AFB I · _Kommunizieren_ · Berechne den Wert des Quotienten aus 225 und dem Produkt von 3 und 5. Lösung: **15**. Typische Fehler: 75 (sach-schritt-vergessen), 45 (sach-schritt-vergessen).
 - `02` AFB II · _Kommunizieren_ · Der Divisor ist 16, der Quotient 35 und der Rest 3. Bestimme den Dividenden. Lösung: **563**. Typische Fehler: 560 (div-rest-vergessen).
@@ -5182,7 +5182,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die Punktrechnung. Rech
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Erst alle Punktrechnungen, dann von links nach rechts.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erst alle Punktrechnungen, dann von links nach rechts. *Lösungsschritt:* Erster Schritt: 9 · 9 = 81.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 9 · 9 + 63 : 9 − 4 · 8. Lösung: **56**. Typische Fehler: 672 (punkt-vor-strich).
 - `02` AFB II · _Probleme lösen_ · Welche Gleichung stimmt?
@@ -5272,7 +5272,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuerst die Klammer, dann das Mal, dan
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Arbeite dich von der innersten Klammer nach außen vor.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Arbeite dich von der innersten Klammer nach außen vor. *Lösungsschritt:* Erster Schritt: 6 + 5 = 11.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 3 · (57 − (6 + 5) · 5). Lösung: **6**. Typische Fehler: 78 (klammer-ignoriert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ((11 + 11) · 6 − 60) : 8. Lösung: **9**.
@@ -5367,7 +5367,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Produkt ist das Ergebnis einer Ma
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Differenz und Summe kommen je in eine Klammer.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Differenz und Summe kommen je in eine Klammer. *Lösungsschritt:* Erster Schritt: 63 − 21 = 42.
 
 - `01` AFB I · _Modellieren_ · Multipliziere die Differenz von 63 und 21 mit der Summe von 7 und 9. Lösung: **672**.
 - `02` AFB II · _Modellieren_ · Eine Klasse mit 26 Kindern fährt in den Zoo. Der Eintritt kostet für jedes Kind 7 €. Der Bus kostet für alle zusammen 156 €. Die Kosten werden gerecht verteilt. Wie viel muss jedes Kind bezahlen? Lösung: **13 €**. Typische Fehler: 188 (punkt-vor-strich), 163 (sach-schritt-vergessen).
@@ -5478,7 +5478,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Summand in der Klammer wird mit
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Was fällt dir dann auf?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Multipliziere zuerst aus. Was fällt dir dann auf? *Lösungsschritt:* Erster Schritt: 14 · 60 = 840.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus und berechne: 14 · (60 + 4) − 14 · 4 Lösung: **840**. Typische Fehler: 892 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze: ▢ · (60 + 7) = 360 + 42 Lösung: a = **6**
@@ -5560,7 +5560,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der gemeinsame Faktor kommt vor die K
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die einzelne 32 als Produkt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe die einzelne 32 als Produkt. *Lösungsschritt:* Erster Schritt: 99 + 1 = 100.
 
 - `01` AFB I · _Modellieren_ · Klammere aus und berechne: 32 · 99 + 32 Lösung: **3200**. Typische Fehler: 3169 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Klammere aus und berechne: 125 · 14 − 125 · 6 Lösung: **1000**. Typische Fehler: 1744 (verteilung-halb).
@@ -5644,7 +5644,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 83 in 80 und 3. *Lösungsschr
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 101 geschickt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege 101 geschickt. *Lösungsschritt:* Erster Schritt: 100 · 55 = 5500.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 101 · 55 Lösung: **5555**. Typische Fehler: 5501 (verteilung-halb).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 25 · 62 + 25 · 38 Lösung: **2500**. Typische Fehler: 1588 (verteilung-halb).
@@ -8354,7 +8354,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst die Zeile und die Spalte
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest. *Lösungsschritt:* Erster Schritt: 3 h 30 min : 30 min = 7.
 
 - `01` AFB I · _Modellieren (+ Kommunizieren)_ · Schau auf die Handwerkerrechnung. Der Stundenlohn gilt für eine volle Stunde, jede halbe Stunde kostet die Hälfte. Wie hoch ist die Rechnung? _(Tabelle: Rechnung |  / Arbeitszeit | 3 h 30 min / Stundenlohn | 44 € / Material | 37 €)_ _(Größe eingeben, Einheit wählen aus ct, €, kg, h)_ Lösung: **191 €**. Typische Fehler: 169 € (sach-schritt-vergessen), 154 € (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren (+ Kommunizieren)_ · Schau in das Rezept. Es soll nur für 4 Personen gebacken werden. Wie viel Mehl wird gebraucht? _(Tabelle: Rezept für 6 Personen | Menge / Mehl | 450 g / Zucker | 150 g / Butter | 210 g / Nüsse | 90 g)_ _(Größe eingeben, Einheit wählen aus g, kg, t, cm)_ Lösung: **300 g**. Typische Fehler: 450 g (sach-schritt-vergessen), 75 g (sach-schritt-vergessen).
@@ -9051,22 +9051,22 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst die Breite mit N oder S a
   - ☐ 114° N, 22° O
   - ☑ 22° N, 114° O
 - `02` AFB II · _Kommunizieren_ · Sydney liegt bei 34° S, 151° O, Hongkong bei 22° N, 114° O. Wie groß ist der Gradunterschied in der Breite? _(Bild: Gradnetz -40° bis 40° Breite, 100° bis 180° Länge, Linien alle 20°: Sydney, Hongkong, Perth)_ Lösung: **56 °**. Typische Fehler: 12 (gradnetz-richtung), 37 (gradnetz-vertauscht).
-- `03` AFB II · _Kommunizieren_ · München liegt bei 48° N, 12° O, Madrid bei 40° N, 4° W. Wie groß ist der Gradunterschied in der Länge? _(Bild: Gradnetz 20° bis 80° Breite, -100° bis 20° Länge, Linien alle 20°: München, Madrid, Toronto)_ Lösung: **16 °**. Typische Fehler: 8 (gradnetz-richtung).
-- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ole schreibt für Rio de Janeiro: „43° W, 23° S“. Was ist der Fehler? _(Bild: Gradnetz -40° bis 40° Breite, -120° bis -20° Länge, Linien alle 20°: Rio de Janeiro, Bogotá, Santiago, Buenos Aires)_
+- `03` AFB II · _Kommunizieren_ · Reykjavik liegt bei 64° N, 22° W, Paris bei 49° N, 2° O. Wie groß ist der Gradunterschied in der Länge? _(Bild: Gradnetz 20° bis 80° Breite, -100° bis 20° Länge, Linien alle 20°: Reykjavik, Paris, Rom)_ Lösung: **24 °**. Typische Fehler: 20 (gradnetz-richtung), 15 (gradnetz-vertauscht).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ole schreibt für Riad: „47° O, 25° N“. Was ist der Fehler? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Riad, Kairo, Daressalam, Lagos)_
+  - ☐ Nichts. Die Angabe ist richtig.
+  - ☐ Nord und Süd sind verwechselt. Riad liegt nördlich vom Äquator.
   - ☑ Breite und Länge sind vertauscht. Zuerst kommt die Breite.
-  - ☐ Nord und Süd sind verwechselt. Rio de Janeiro liegt südlich vom Äquator.
+  - ☐ Ost und West sind verwechselt. Riad liegt östlich vom Nullmeridian.
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Lina gibt die Lage von Lagos mit „7° N, 3° W“ an. Was ist falsch? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Lagos, Casablanca, Antananarivo, Luanda)_
   - ☐ Nichts. Die Angabe ist richtig.
-  - ☐ Ost und West sind verwechselt. Rio de Janeiro liegt westlich vom Nullmeridian.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Ole gibt die Lage von Dakar mit „15° N, 17° O“ an. Was ist falsch? _(Bild: Gradnetz -40° bis 40° Breite, -20° bis 60° Länge, Linien alle 20°: Dakar, Lagos, Daressalam, Riad)_
+  - ☐ Nord und Süd sind verwechselt. Lagos liegt nördlich vom Äquator.
   - ☐ Breite und Länge sind vertauscht. Zuerst kommt die Breite.
-  - ☑ Ost und West sind verwechselt. Dakar liegt westlich vom Nullmeridian.
-  - ☐ Nichts. Die Angabe ist richtig.
-  - ☐ Nord und Süd sind verwechselt. Dakar liegt nördlich vom Äquator.
-- `06` AFB III · _Kommunizieren_ · Ein Flugzeug startet bei 10° N, 40° W. Es fliegt 40° nach Süden und dann 60° nach Osten. Wo landet es?
-  - ☑ 30° S, 20° O
-  - ☐ 20° S, 30° O
-  - ☐ 50° S, 100° O
-  - ☐ 30° N, 20° W
+  - ☑ Ost und West sind verwechselt. Lagos liegt östlich vom Nullmeridian.
+- `06` AFB III · _Kommunizieren_ · Ein Flugzeug startet bei 30° N, 10° W. Es fliegt 50° nach Süden und dann 50° nach Osten. Wo landet es?
+  - ☐ 40° S, 20° O
+  - ☐ 80° S, 60° O
+  - ☑ 20° S, 40° O
+  - ☐ 20° N, 40° W
 
 ## 5.7.4-W1: Ich kann Winkel mit dem Geodreieck messen.
 
@@ -9288,7 +9288,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Entscheidend ist der größte Winkel.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Die drei Winkel eines Dreiecks ergeben zusammen 180°.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die drei Winkel eines Dreiecks ergeben zusammen 180°. *Lösungsschritt:* Erster Schritt: 82 + 76 = 158.
 
 - `01` AFB I · _Kommunizieren (+ Modellieren)_ · Zwei Winkel eines Dreiecks sind 82° und 76° groß. Wie groß ist der dritte Winkel? Lösung: **22 °**. Typische Fehler: 202 (winkelsumme), 158 (winkelsumme).
 - `02` AFB II · _Kommunizieren (+ Modellieren)_ · Ein Dreieck hat die Winkel 65° und 50°. Welche Namen passen? Kreuze alle an.
@@ -9418,7 +9418,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile die Figur in Rechtecke und zäh
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir das kleinste Rechteck um die Figur vor.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir das kleinste Rechteck um die Figur vor. *Lösungsschritt:* Erster Schritt: 2 + 2 = 4.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme, wie viele Kästchen man dazufärben muss, damit aus der Figur ein Rechteck wird. _(Bild: Kästchenraster; Figur aus den Rechtecken 6 × 2, 2 × 2)_ Lösung: **8 Kästchen**. Typische Fehler: 24 (sach-schritt-vergessen), 16 (sach-frage-verfehlt).
 - `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur ist am größten? _(Bild: Kästchenraster; A: Figur aus den Rechtecken 3 × 1, 1 × 3, 1 × 3; B: Figur aus den Rechtecken 3 × 1, 1 × 2; C: Figur aus den Rechtecken 2 × 2, 4 × 2)_
@@ -9863,7 +9863,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* b = A : a. *Lösungsschritt:* Rechne 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst die Fläche in m² um.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst die Fläche in m² um. *Lösungsschritt:* Erster Schritt: 4 ha = 40 000 m².
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Feld ist 4 ha groß und 400 m lang. Wie breit ist es? Lösung: **100 m**. Typische Fehler: 1000 (umrechnungszahl-flaeche).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zimmer ist 6 m lang und 5 m breit. Darin liegt ein Teppich, 2 m lang und 250 cm breit. Wie viel m² Boden sind nicht bedeckt? Lösung: **25 m²**. Typische Fehler: 30 (sach-schritt-vergessen).
@@ -10301,7 +10301,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst um: 1 km = 1000 m. Dann
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil. *Lösungsschritt:* Erster Schritt: 2 km = 2000 m.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie viele Meter sind 3⁄4 von 2 km? Lösung: **1500 m**. Typische Fehler: 750 (sach-schritt-vergessen), 500 (bruchteil-zaehler-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Welches Zeichen passt? / 4⁄5 von 60 kg ▢ 3⁄4 von 48 kg
@@ -10367,7 +10367,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruchteil besteht aus mehreren gl
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen?
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen? *Lösungsschritt:* Erster Schritt: 1 h = 60 min.
 
 - `01` AFB I · _Modellieren_ · Welcher Bruchteil einer Stunde sind 15 min? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **1⁄4**. Typische Fehler: 15⁄100 (umrechnungszahl), 4⁄1 (bruch-vertauscht).
 - `02` AFB II · _Modellieren_ · Von 12 Kindern kommen 9 mit dem Bus. Welcher Bruchteil ist das? _(Brucheingabe; jeder gleichwertige Bruch ist richtig)_ Lösung: **9⁄12**. Typische Fehler: 9⁄3 (bruch-teil-zu-rest), 12⁄9 (bruch-vertauscht), 3⁄12 (sach-frage-verfehlt).
@@ -10727,6 +10727,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |

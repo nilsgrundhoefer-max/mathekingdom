@@ -100,8 +100,8 @@ test('Heftcheck: die Frage zu einer Dezimalaufgabe trägt die Einheit an allen A
   stand.heftSeitCheck = 8;
   const f = L.heftcheckFrage(stand, i7, () => 0);
   assert.equal(f.optionen.length, 4);
-  assert.ok(f.optionen.every((o) => o.text.endsWith(' Grad')));
-  assert.ok(f.optionen.some((o) => o.richtig && o.text === '26,5 Grad'));
+  assert.ok(f.optionen.every((o) => o.text.endsWith(' °C')));
+  assert.ok(f.optionen.some((o) => o.richtig && o.text === '26,5 °C'));
 });
 
 test('Feedbackfrage: höchstens sechs am Tag und keine Frage zweimal am selben Tag', () => {

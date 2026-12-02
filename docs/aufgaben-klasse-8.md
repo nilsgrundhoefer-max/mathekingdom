@@ -2127,7 +2127,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in Rechtecke, Dreie
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege oder ergänze. Wähle den Weg mit den wenigsten Rechnungen.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege oder ergänze. Wähle den Weg mit den wenigsten Rechnungen. *Lösungsschritt:* Erster Schritt: 10 cm · 8,7 cm : 2 = 43,5 cm².
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das regelmäßige Sechseck besteht aus sechs gleichen Dreiecken. Jedes Dreieck hat die Höhe h = 8,7 cm. Berechne den Flächeninhalt. _(Bild: Skizze, nicht maßstäblich; Vieleck; Höhe gestrichelt mit rechtem Winkel; Maße 10 cm)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **261 cm²**. Typische Fehler: 43,5 cm² (sach-schritt-vergessen), 522 cm² (halbieren-vergessen), 130,5 cm² (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Rechteck mit den Seiten 6x und 4x wird an einer Ecke ein Quadrat mit der Seite x herausgeschnitten (in cm). Gib einen Term für den Umfang der Figur an und vereinfache ihn. _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **20x**. Typische Fehler: 18x (umfang-seite-vergessen), 10x (umfang-halb), 23x² (umfang-flaeche-verwechselt).
@@ -2194,7 +2194,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Länge ist der Abstand von zwei 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Längen als Abstand der Koordinaten ab. Zerlege oder ergänze, wenn keine Formel direkt passt.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Längen als Abstand der Koordinaten ab. Zerlege oder ergänze, wenn keine Formel direkt passt. *Lösungsschritt:* Erster Schritt: 5 cm · 4 cm = 20 cm².
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Vieleck hat die Ecken A(1|1), B(6|1), C(6|4), D(4|5), E(1|5). Eine Einheit ist 1 cm lang. Berechne den Flächeninhalt. _(Bild: Koordinatensystem, 1 Einheit = 1 cm; Vieleck)_ _(Größe eingeben, Einheit wählen aus cm², cm, cm³)_ Lösung: **19 cm²**. Typische Fehler: 20 cm² (loch-nicht-abgezogen), 18 cm² (halbieren-vergessen), 21 cm² (loch-nicht-abgezogen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dreieck ABC hat die Ecken A(1|2) und B(4|2). Die Seite AB ist 3 cm lang. Die Ecke C liegt bei x = 2 über der Seite AB. Der Flächeninhalt ist 3 cm², eine Einheit ist 1 cm lang. Gib die y-Koordinate von C an. Lösung: **4**. Typische Fehler: 2 (sach-schritt-vergessen), 3 (halbieren-vergessen), 1 (halbieren-vergessen).
@@ -4761,7 +4761,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Mehrwertsteuer kommt auf den Nett
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruttopreis gehört zu 119 %. Der Nettopreis gehört zu 100 %.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruttopreis gehört zu 119 %. Der Nettopreis gehört zu 100 %. *Lösungsschritt:* Erster Schritt: 100 + 19 = 119.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Handy kostet mit 19 % Mehrwertsteuer 535,50 €. / Du darfst den Taschenrechner nutzen. / Berechne den Nettopreis. Lösung: **450 €**. Typische Fehler: 433,76 (alter-grundwert), 101,75 (sach-frage-verfehlt), 516,50 (prozentsatz-als-prozentwert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Tor für den Verein kostet 500 €. Der Händler gibt 10 % Rabatt. Auf den neuen Preis gibt es noch 2 % Skonto. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den Endpreis. Lösung: **441 €**. Typische Fehler: 440 (prozentpunkte-prozent), 450 (sach-schritt-vergessen).
@@ -4860,7 +4860,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Erhöhung um p % ist der Wa
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100. *Lösungsschritt:* Erster Schritt: 1 + 17,5 : 100 = 1,175.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rucksack kostet 356 €. Der Preis steigt um 17,5 %. / Du darfst den Taschenrechner nutzen. / Berechne den neuen Preis. Lösung: **418,30 €**. Typische Fehler: 62,30 (sach-frage-verfehlt), 373,50 (prozentsatz-als-prozentwert), 293,70 (sach-falsche-rechnung).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Laptop kostet 1200 €. Der Preis steigt um 10 %. Später sinkt der neue Preis um 40 %. / Du darfst den Taschenrechner nutzen. / Berechne den Endpreis. Lösung: **792 €**. Typische Fehler: 840 (prozentpunkte-prozent), 1320 (sach-schritt-vergessen).
@@ -4968,7 +4968,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der neue Wert ist der alte Wert mal F
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Der neue Wert ist der alte Wert mal Faktor q.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der neue Wert ist der alte Wert mal Faktor q. *Lösungsschritt:* Erster Schritt: 1 + 3,5 : 100 = 1,035.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einer Preiserhöhung um 3,5 % kostet ein Drucker 273,24 €. / Du darfst den Taschenrechner nutzen. / Berechne den alten Preis. Lösung: **264 €**. Typische Fehler: 269,74 (prozentsatz-als-prozentwert).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Laptop wird erst um 50 % teurer. Später sinkt der neue Preis um 25 %. Am Ende ist der Preis 450 €. / Du darfst den Taschenrechner nutzen. / Berechne den Preis am Anfang. Lösung: **400 €**. Typische Fehler: 600 (sach-schritt-vergessen), 360 (prozentpunkte-prozent), 337,5 (alter-grundwert).
@@ -5716,6 +5716,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |

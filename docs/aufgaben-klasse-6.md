@@ -834,7 +834,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* In t geht die Rechnung nicht auf. Wan
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht. *Lösungsschritt:* Erster Schritt: 2 t = 2000 kg.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 77⁄80 von 2 t. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mg, g, kg, t)_ Lösung: **1925 kg**. Typische Fehler: 25 kg (bruchteil-zaehler-vergessen), 75 kg (sach-frage-verfehlt).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wanderweg ist 2 km lang. 3⁄4 davon sind im Wald. Von diesem Stück sind wieder 2⁄5 steil. Berechne, wie lang das steile Stück ist. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **600 m**. Typische Fehler: 1500 m (sach-schritt-vergessen), 800 m (sach-schritt-vergessen).
@@ -896,7 +896,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne rückwärts: Teile zuerst durc
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal. *Lösungsschritt:* Erster Schritt: 17 km 200 m = 17200 m.
 
 - `01` AFB I · _Modellieren_ · 43⁄50 einer Strecke sind 17 km 200 m. Berechne, wie lang die ganze Strecke ist. Gib das Ergebnis in einer passenden Einheit an. _(Größe eingeben, Einheit wählen aus mm, cm, m, km)_ Lösung: **20 km**. Typische Fehler: 0,4 km (sach-schritt-vergessen), 860 km (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren_ · In einer Gruppe kommen auf 2 Jungen 3 Mädchen. / Gib an, welcher Anteil der Gruppe Mädchen sind. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄2 (verhaeltnis-als-anteil), 2⁄3 (verhaeltnis-als-anteil), 2⁄5 (sach-frage-verfehlt).
@@ -2468,45 +2468,45 @@ Baut auf: 6.3.3-A1 (Ich kann Ansichten von vorne, von oben und von der Seite ein
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir vor, du schaust von vorne. *Beispiel:* Färbe für jeden Würfel, den du siehst, ein Kästchen. *Lösungsschritt:* Würfel hintereinander siehst du nur einmal.
 
-- `01` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (3|3)**
-- `02` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von vorne. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 8 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2)**
-- `03` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von oben. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1)**
-- `04` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 2 1 3 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (3|2) (3|3)**
-- `05` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von oben. _(Bild: Quader im Schrägbild, Maße 4 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (2|2) (3|2) (4|2) (1|3) (2|3) (3|3) (4|3)**
-- `06` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Würfels von vorne. _(Bild: Würfel im Schrägbild, Maße 3 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (3|3)**
+- `02` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von vorne. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2)**
+- `03` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von oben. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 4)_ Lösung: **(1|1) (2|1) (3|1) (4|1)**
+- `04` AFB I · _Kommunizieren_ · Der Würfelbau steht in einer Reihe. / Färbe die Ansicht von vorne. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 2 1 3 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (3|2) (3|3)**
+- `05` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Quaders von oben. _(Bild: Quader im Schrägbild, Maße 4 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (1|2) (2|2) (3|2) (4|2) (1|3) (2|3) (3|3) (4|3)**
+- `06` AFB I · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe die Ansicht des Würfels von vorne. _(Bild: Würfel im Schrägbild, Maße 3 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (1|3) (2|3) (3|3)**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dir vor, du schaust von vorne. *Beispiel:* Färbe für jeden Würfel, den du siehst, ein Kästchen. *Lösungsschritt:* Würfel hintereinander siehst du nur einmal.
 
-- `01` AFB I · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 0 3 / 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (3|2) (3|3)**
-- `02` AFB I · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 2 / 1 0 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2)**
-- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe den Grundriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 8 × 6)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2) (1|3) (2|3) (3|3) (4|3) (5|3)**
-- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. / Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
-- `05` AFB II · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 0 1 / 0 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (2|2)**
-- `06` AFB III · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 1 0 / 0 1 0 / 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 0 3 / 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2) (3|3)**
+- `02` AFB I · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 2 / 1 0 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 4)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2)**
+- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. / Färbe den Grundriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 3 cm, 2 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (5|1) (1|2) (2|2) (3|2) (4|2) (5|2) (1|3) (2|3) (3|3) (4|3) (5|3)**
+- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. / Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 4)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
+- `05` AFB II · _Kommunizieren_ · Der Aufriss ist die Ansicht von vorne. / Färbe den Aufriss. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 0 1 / 0 1 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 4)_ Lösung: **(1|1) (2|1) (3|1) (4|1) (2|2)**
+- `06` AFB III · _Kommunizieren_ · Der Grundriss ist die Ansicht von oben. / Färbe den Grundriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 1 0 / 0 1 0 / 2 1 1)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Stell dich links neben den Würfelbau. *Lösungsschritt:* Was vorne ist, liegt im Seitenriss rechts.
 
-- `01` AFB I · _Kommunizieren_ · Der Seitenriss ist die Ansicht von links. Färbe den Seitenriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 2 1 / 1 1 0 / 0 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
-- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (1|3)**
-- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. Färbe den Seitenriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 2 cm, 4 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 7)_ Lösung: **(1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4)**
-- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
-- `05` AFB II · _Kommunizieren_ · Färbe den Grundriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 2 0 / 0 1 0 / 2 3 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
-- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 3 0 0 / 1 2 1 1 / 0 0 0 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (3|3)**
+- `01` AFB I · _Kommunizieren_ · Der Seitenriss ist die Ansicht von links. Färbe den Seitenriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 0 2 1 / 1 1 0 / 0 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (3|2)**
+- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (3|2) (1|3)**
+- `03` AFB II · _Kommunizieren_ · Ein Kästchen steht für einen Zentimeter. Färbe den Seitenriss des Quaders. _(Bild: Quader im Schrägbild, Maße 5 cm, 2 cm, 4 cm)_ _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 6)_ Lösung: **(1|1) (2|1) (1|2) (2|2) (1|3) (2|3) (1|4) (2|4)**
+- `04` AFB I · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Aufriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
+- `05` AFB II · _Kommunizieren_ · Färbe den Grundriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 2 0 / 0 1 0 / 2 3 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(2|1) (2|2) (1|3) (2|3) (3|3)**
+- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 10 Würfeln, Türme von vorne nach hinten: 0 3 0 0 / 1 2 1 1 / 0 0 0 2)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2) (3|3)**
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Von hinten sind links und rechts vertauscht.
 
-- `01` AFB I · _Kommunizieren_ · Du gehst um den Würfelbau herum. Färbe die Ansicht von hinten. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 1 0 / 1 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
-- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe die Ansicht von rechts. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
-- `03` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
-- `04` AFB III · _Kommunizieren_ · Der Aufriss eines Quaders hat 5 mal 2 Kästchen. Sein Grundriss hat 5 mal 3 Kästchen. Färbe seinen Seitenriss. _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2)**
-- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Auf den Turm hinten in Spalte 1 von links kommt noch ein Würfel. Färbe den neuen Aufriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 1 / 3 0 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 7)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3) (1|4)**
-- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 9 Würfeln, Türme von vorne nach hinten: 0 1 1 0 / 0 0 1 1 / 3 1 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `01` AFB I · _Kommunizieren_ · Du gehst um den Würfelbau herum. Färbe die Ansicht von hinten. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 1 0 / 1 1 3)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `02` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe die Ansicht von rechts. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
+- `03` AFB II · _Kommunizieren_ · Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss. _(Bild: risse)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 5)_ Lösung: **(1|1) (2|1) (3|1) (2|2) (3|2) (2|3)**
+- `04` AFB III · _Kommunizieren_ · Der Aufriss eines Quaders hat 5 mal 2 Kästchen. Sein Grundriss hat 5 mal 3 Kästchen. Färbe seinen Seitenriss. _(Gitterzeichnen, Kästchen färben; Karogitter 7 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (2|2) (3|2)**
+- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Auf den Turm hinten in Spalte 1 von links kommt noch ein Würfel. Färbe den neuen Aufriss. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 1 1 / 3 0 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 5 × 6)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3) (1|4)**
+- `06` AFB III · _Kommunizieren_ · Färbe den Seitenriss des Würfelbaus. _(Bild: Würfelbau aus 9 Würfeln, Türme von vorne nach hinten: 0 1 1 0 / 0 0 1 1 / 3 1 1 0)_ _(Gitterzeichnen, Kästchen färben; Karogitter 6 × 5)_ Lösung: **(1|1) (2|1) (3|1) (1|2) (1|3)**
 
 ## 6.3.4-P1: Ich kann Prismen erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.
 
@@ -2671,7 +2671,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Grundflächen gehören nicht zur 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke. *Lösungsschritt:* Erster Schritt: 10 − 2 = 8.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Netz eines Prismas besteht aus 10 Flächen. Gib an, wie viele Ecken das Prisma hat. Lösung: **16**. Typische Fehler: 10 (netz-ecken-gezaehlt), 8 (koerper-unvollstaendig-gezaehlt), 24 (ecken-kanten-verwechselt).
 - `02` AFB II · _Argumentieren_ · Prüfe, ob sich das Netz zu einem Prisma falten lässt. Kreuze die richtige Antwort an. _(Bild: netz)_
@@ -2758,7 +2758,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Seitendreieck liegt an einer Ka
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine der Flächen ist die Grundfläche.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine der Flächen ist die Grundfläche. *Lösungsschritt:* Erster Schritt: 11 − 1 = 10.
 
 - `01` AFB I · _Kommunizieren_ · Eine Pyramide hat 11 Flächen. Gib an, wie viele Kanten sie hat. Lösung: **20**. Typische Fehler: 22 (koerper-unvollstaendig-gezaehlt), 30 (prisma-pyramide), 11 (ecken-kanten-verwechselt).
 - `02` AFB II · _Kommunizieren_ · Zähle an der sechsseitigen Pyramide Ecken, Flächen und Kanten. Rechne dann Ecken plus Flächen minus Kanten. Gib das Ergebnis an. _(Bild: koerper)_ Lösung: **2**. Typische Fehler: 4 (koerper-unvollstaendig-gezaehlt), 14 (koerper-unvollstaendig-gezaehlt).
@@ -3184,7 +3184,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei Treppen-Netzen hilft es, Quadrat 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Finde für A und für B die gegenüberliegende Fläche.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Finde für A und für B die gegenüberliegende Fläche. *Lösungsschritt:* Erster Schritt: 7 − 1 = 6.
 
 - `01` AFB I · _Probleme lösen_ · Das Würfelnetz gehört zu einem Spielwürfel. Gib an, welche Zahl du erhältst, wenn du die Zahlen auf A und B addierst. _(Bild: netz)_ Lösung: **8**. Typische Fehler: 6 (gegenueber-benachbart), 7 (gegenueber-benachbart).
 - `02` AFB II · _Argumentieren (+ Probleme lösen)_ · Noah sagt: „Bei einem Spielwürfel ist die Summe der Augen oben und unten immer gleich.“ Beurteile die Aussage.
@@ -4951,7 +4951,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Klammer zuerst, dann Punkt vor Strich. *Lösungsschritt:* Erster Schritt: 6 − 1,5 = 4,5.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: 0,2 · (6 − 1,5) + 0,4 Lösung: **1,3**.
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze an, wo die Klammer stehen muss, damit das Ergebnis 19,6 ist.
@@ -5024,7 +5024,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Tausche und fasse so zusammen, dass g
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben. *Lösungsschritt:* Erster Schritt: 0,125 · 8 = 1.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt: 0,125 · 3,2 · 8 Lösung: **3,2**. Typische Fehler: 0,4 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto braucht auf 100 km 6,8 l Benzin. / Gib an, wie viel es auf 250 km braucht. Lösung: **17 l**. Typische Fehler: 1700 (sach-schritt-vergessen).
@@ -5271,7 +5271,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst die Würfel in einer 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Quader hat 8 Ecken.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Quader hat 8 Ecken. *Lösungsschritt:* Erster Schritt: 5 · 4 · 3 = 60.
 
 - `01` AFB I · _Kommunizieren_ · Ein Quader ist aus Würfeln gebaut: 5 Würfel lang, 4 Würfel breit und 3 Würfel hoch. An jeder Ecke des Quaders wird ein Würfel entfernt. / Bestimme die Anzahl der übrigen Würfel. Lösung: **52**. Typische Fehler: 56 (wuerfel-verdeckt), 60 (sach-schritt-vergessen).
 - `02` AFB II · _Kommunizieren_ · Ein Quader aus Würfeln ist 5 Würfel lang, 3 tief und 4 hoch. Ein gerader Tunnel führt von vorne nach hinten hindurch. Er ist einen Würfel breit und einen Würfel hoch. / Bestimme die Anzahl der Würfel des Körpers. Lösung: **57**. Typische Fehler: 59 (wuerfel-verdeckt), 60 (sach-schritt-vergessen).
@@ -5352,7 +5352,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Würfel mit 1 dm Kantenlänge hat
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch. *Lösungsschritt:* Erster Schritt: 4 · 5 = 20.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader besteht aus 140 Würfeln mit der Kantenlänge 1 cm. Er ist 4 cm lang und 5 cm breit. / Bestimme seine Höhe. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **7 cm**. Typische Fehler: 120 cm (sach-schritt-vergessen), 20 cm (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader ist aus Würfeln mit der Kantenlänge 3 cm gebaut. Er ist 5 Würfel lang, 4 Würfel breit und 3 Würfel hoch. / Bestimme sein Volumen. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **1620 cm³**. Typische Fehler: 540 cm³ (volumen-oberflaeche-verwechselt), 180 cm³ (volumen-waechst-wie-kante), 60 cm³ (sach-schritt-vergessen).
@@ -5588,7 +5588,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* V = a · b · c. Alle Kanten brauchen
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst alle Kanten in Dezimeter um.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle zuerst alle Kanten in Dezimeter um. *Lösungsschritt:* Erster Schritt: 1,5 m = 15 dm.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Truhe ist 1,5 m lang, 60 cm breit und 3 dm hoch. / Berechne ihr Volumen in Kubikdezimetern. _(Größe eingeben, Einheit wählen aus dm³, m³, cm³, dm²; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **270 dm³**. Typische Fehler: 27 dm³ (umrechnungszahl), 2700 dm³ (umrechnungszahl).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat die Kanten 6 cm, 2 cm und 2 cm. Alle drei Kanten werden verdoppelt. / Gib an, wie viel mal so groß das Volumen dann ist. Lösung: **8**. Typische Fehler: 2 (volumen-waechst-wie-kante), 6 (volumen-kanten-addiert), 4 (volumen-oberflaeche-verwechselt).
@@ -5657,7 +5657,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne das Volumen in dm³. 1 dm³ 
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite. *Lösungsschritt:* Erster Schritt: 72 l = 72 dm³.
 
 - `01` AFB I · _Modellieren_ · Ein Aquarium fasst 72 l. Es ist 8 dm lang und 20 cm breit. / Bestimme seine Höhe. _(Größe eingeben, Einheit wählen aus dm, cm, dm², dm³)_ Lösung: **4,5 dm**. Typische Fehler: 0,45 dm (einheiten-nicht-angeglichen), 9 dm (sach-schritt-vergessen).
 - `02` AFB II · _Modellieren_ · **[Heftaufgabe]** Ein Schwimmbecken ist 50 m lang, 12 m breit und 2 m tief. / Rechne im Heft. / Bestimme, wie viele Hektoliter Wasser in das Becken passen. _(Größe eingeben, Einheit wählen aus hl, l, m³, dm³; die Einheit ist verlangt, eine gleichwertige Angabe in anderer Einheit ist „fast richtig“)_ Lösung: **12 000 hl**. Typische Fehler: 1200 hl (umrechnungszahl), 120 000 hl (umrechnungszahl), 120 hl (umrechnungszahl).
@@ -5722,7 +5722,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in zwei Quader. E
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist. *Lösungsschritt:* Erster Schritt: 10 cm · 5 cm · 5 cm = 250 cm³.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne das Volumen des Körpers. _(Bild: Körper aus 4 Quadern (10 × 5 × 1, 10 × 5 × 2, 3 × 5 × 2, 4 × 5 × 2), Maße 10 cm, 5 cm, 5 cm, 3 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **220 cm³**. Typische Fehler: 250 cm³ (sach-schritt-vergessen), 30 cm³ (sach-schritt-vergessen), 244 cm³ (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne das Volumen des Körpers. _(Bild: Körper aus 3 Quadern (7 × 5 × 3, 2 × 5 × 4, 2 × 5 × 4), Maße 7 dm, 3 dm, 2 dm, 4 dm, 5 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **185 dm³**. Typische Fehler: 145 dm³ (sach-schritt-vergessen), 245 dm³ (teilflaeche-doppelt).
@@ -5759,15 +5759,15 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unt
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unten, hinten und links. *Beispiel:* Ein einzelner Würfel hat 6 Quadrate außen. *Lösungsschritt:* Zähle Seite für Seite: oben, unten, vorne, hinten, links, rechts.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. / Zähle auch unten, hinten und links. _(Bild: Würfelbau aus 7 Würfeln, Türme von vorne nach hinten: 1 2 2 / 1 1 0)_ Lösung: **26**. Typische Fehler: 42 (klebeflaeche-mitgezaehlt).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut. / Bestimme den Oberflächeninhalt. / Wähle auch die passende Einheit. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 1 0 / 0 1 2)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **26 cm²**. Typische Fehler: 36 cm² (klebeflaeche-mitgezaehlt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus 6 Würfeln. / Einzeln haben die Würfel 6 · 6 = ▢ Quadrate. / Der Körper hat 5 Klebestellen. / Bestimme die Anzahl der Quadrate außen. / Dort fallen 2 · 5 = ▢ Quadrate weg. / Außen bleiben ▢ Quadrate. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 1 0 2 / 1 1 1)_ Lösung: e = **36**, w = **10**, z = **26**
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Quader ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. _(Bild: Quader 3 × 2 × 1 mit sichtbaren Einheitswürfeln)_ Lösung: **22**. Typische Fehler: 11 (oberflaeche-drei-flaechen), 36 (klebeflaeche-mitgezaehlt), 6 (volumen-oberflaeche-verwechselt).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. / Zähle auch unten, hinten und links. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 2 2)_ Lösung: **22**. Typische Fehler: 36 (klebeflaeche-mitgezaehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut. / Bestimme den Oberflächeninhalt. / Wähle auch die passende Einheit. _(Bild: Würfelbau aus 6 Würfeln, Türme von vorne nach hinten: 2 2 2)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **22 cm²**. Typische Fehler: 36 cm² (klebeflaeche-mitgezaehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus 4 Würfeln. / Einzeln haben die Würfel 6 · 4 = ▢ Quadrate. / Der Körper hat 3 Klebestellen. / Bestimme die Anzahl der Quadrate außen. / Dort fallen 2 · 3 = ▢ Quadrate weg. / Außen bleiben ▢ Quadrate. _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 1 1)_ Lösung: e = **24**, w = **6**, z = **18**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Quader ist aus Würfeln gebaut. / Bestimme die Anzahl der Quadrate außen. _(Bild: Quader 3 × 1 × 3 mit sichtbaren Einheitswürfeln)_ Lösung: **30**. Typische Fehler: 15 (oberflaeche-drei-flaechen), 54 (klebeflaeche-mitgezaehlt), 9 (volumen-oberflaeche-verwechselt).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Körper besteht aus 4 Würfeln. / Kreuze den Körper mit den wenigsten Quadraten außen an.
-  - ☑ A _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 1 / 1 1)_
-  - ☐ B _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 1 / 2 0)_
-  - ☐ C _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 2 / 1 0)_
-- `06` AFB III · _Argumentieren_ · Eine Stange besteht aus 4 Würfeln in einer Reihe. / Ein Block besteht aus 2 · 2 Würfeln. / Lena sagt: „Beide haben gleich viele Quadrate außen.“ / Beurteile die Aussage.
+  - ☐ A _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 1 1)_
+  - ☐ B _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 1 2 / 0 1)_
+  - ☑ C _(Bild: Würfelbau aus 4 Würfeln, Türme von vorne nach hinten: 2 / 2)_
+- `06` AFB III · _Argumentieren_ · Eine Stange besteht aus 4 Würfeln in einer Reihe. / Ein Block besteht aus 2 · 2 Würfeln. / Paul sagt: „Beide haben gleich viele Quadrate außen.“ / Beurteile die Aussage.
   - ☐ Falsch. / Die Stange hat 16 Quadrate außen. / Der Block hat 18 Quadrate außen.
   - ☐ Stimmt. / Beide bestehen aus 4 Würfeln.
   - ☑ Falsch. / Der Block hat 16 Quadrate außen. / Die Stange hat 18 Quadrate außen.
@@ -5776,31 +5776,31 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle Quadrate außen: auch unt
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Klebefläche liegt innen und zählt nicht zum Oberflächeninhalt. Sie fehlt an beiden Quadern. *Lösungsschritt:* Berechne beide Oberflächeninhalte, addiere sie und ziehe zweimal die Klebefläche ab.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus zwei Quadern zusammengeklebt. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (5 × 2 × 4, 3 × 2 × 4), Zerlegung in zwei Farben mit Schnittlinie, Maße 5 cm, 2 cm, 4 cm, 3 cm, 4 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **116 cm²**. Typische Fehler: 128 cm² (klebeflaeche-mitgezaehlt), 122 cm² (klebeflaeche-mitgezaehlt), 76 cm² (sach-schritt-vergessen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (8 × 3 × 2, 2 × 3 × 5), Maße 8 dm, 3 dm, 2 dm, 2 dm, 7 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **142 dm²**. Typische Fehler: 154 dm² (klebeflaeche-mitgezaehlt), 148 dm² (klebeflaeche-mitgezaehlt), 92 dm² (sach-schritt-vergessen).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Quader sind 5 cm lang, 5 cm breit und 2 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt. / Berechne den Oberflächeninhalt des neuen Körpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **130 cm²**. Typische Fehler: 180 cm² (klebeflaeche-mitgezaehlt), 155 cm² (klebeflaeche-mitgezaehlt), 90 cm² (sach-schritt-vergessen).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit der Kantenlänge 2 cm gebaut. / Bestimme seinen Oberflächeninhalt. _(Bild: Würfelbau aus 8 Würfeln, Türme von vorne nach hinten: 2 2 1 / 1 2 0)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **112 cm²**. Typische Fehler: 28 cm² (sach-schritt-vergessen), 56 cm² (volumen-waechst-wie-kante), 192 cm² (klebeflaeche-mitgezaehlt).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 2 dm lang, 6 dm breit und 1 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht. / Rechne im Heft. / Berechne die Fläche, die gestrichen wird. _(Bild: Körper aus 3 Quadern (6 × 6 × 1, 4 × 6 × 1, 2 × 6 × 1), Maße 2 dm, 1 dm, 6 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **96 dm²**. Typische Fehler: 132 dm² (deckel-mitgerechnet), 36 dm² (sach-schritt-vergessen).
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader. / Kreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.
-  - ☑ 72 cm²
-  - ☐ 36 cm²
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus zwei Quadern zusammengeklebt. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (8 × 4 × 2, 3 × 4 × 1), Zerlegung in zwei Farben mit Schnittlinie, Maße 8 cm, 4 cm, 2 cm, 3 cm, 1 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **126 cm²**. Typische Fehler: 150 cm² (klebeflaeche-mitgezaehlt), 138 cm² (klebeflaeche-mitgezaehlt), 112 cm² (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (4 × 2 × 3, 2 × 2 × 4), Maße 4 dm, 2 dm, 3 dm, 2 dm, 7 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **84 dm²**. Typische Fehler: 92 dm² (klebeflaeche-mitgezaehlt), 88 dm² (klebeflaeche-mitgezaehlt), 52 dm² (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Quader sind 11 cm lang, 8 cm breit und 5 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt. / Berechne den Oberflächeninhalt des neuen Körpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **556 cm²**. Typische Fehler: 732 cm² (klebeflaeche-mitgezaehlt), 644 cm² (klebeflaeche-mitgezaehlt), 366 cm² (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus Würfeln mit der Kantenlänge 3 cm gebaut. / Bestimme seinen Oberflächeninhalt. _(Bild: Würfelbau aus 5 Würfeln, Türme von vorne nach hinten: 1 1 2 / 0 0 1)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **198 cm²**. Typische Fehler: 22 cm² (sach-schritt-vergessen), 66 cm² (volumen-waechst-wie-kante), 270 cm² (klebeflaeche-mitgezaehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 4 dm lang, 4 dm breit und 2 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht. / Rechne im Heft. / Berechne die Fläche, die gestrichen wird. _(Bild: Körper aus 3 Quadern (12 × 4 × 2, 8 × 4 × 2, 4 × 4 × 2), Maße 4 dm, 2 dm, 4 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **192 dm²**. Typische Fehler: 240 dm² (deckel-mitgerechnet), 48 dm² (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ali klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader. / Kreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.
   - ☐ 216 cm²
+  - ☑ 72 cm²
   - ☐ 144 cm²
+  - ☐ 36 cm²
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu. *Lösungsschritt:* Erster Schritt: 2 · 2 cm · 2 cm = 8 cm².
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne den Oberflächeninhalt des Körpers. Die Innenflächen des Lochs gehören dazu. _(Bild: Körper aus 4 Quadern (6 × 3 × 2, 6 × 3 × 3, 2 × 3 × 3, 2 × 3 × 3), Maße 6 cm, 3 cm, 8 cm, 2 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **198 cm²**. Typische Fehler: 180 cm² (sach-schritt-vergessen), 168 cm² (sach-schritt-vergessen), 210 cm² (klebeflaeche-mitgezaehlt).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 3 Quadern (9 × 3 × 1, 2 × 3 × 4, 2 × 3 × 4), Maße 9 dm, 1 dm, 2 dm, 4 dm, 3 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **158 dm²**. Typische Fehler: 174 dm² (sach-schritt-vergessen), 182 dm² (klebeflaeche-mitgezaehlt).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Würfel mit der Kantenlänge 9 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten. / Bestimme den Oberflächeninhalt des Restkörpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **486 cm²**. Typische Fehler: 483 cm² (sach-schritt-vergessen), 480 cm² (volumen-oberflaeche-verwechselt), 489 cm² (klebeflaeche-mitgezaehlt).
-- `04` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Im Heft: Aus 24 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten. / Kleinster Oberflächeninhalt: ▢ cm² / Größter Oberflächeninhalt: ▢ cm² Lösung: min = **52**, max = **98**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (7 × 2 × 2.5, 2 × 2 × 3.5), Maße 7 dm, 2 dm, 2,5 dm, 2 dm, 6 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **101 dm²**. Typische Fehler: 109 dm² (klebeflaeche-mitgezaehlt), 105 dm² (klebeflaeche-mitgezaehlt), 73 dm² (sach-schritt-vergessen).
-- `06` AFB III · _Probleme lösen_ · Zwei gleiche Quader mit den Kanten 6 cm, 4 cm und 1 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben. / Kreuze die Fläche an, an der geklebt wird.
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch den Quader führt von vorne nach hinten ein Loch in Quaderform. / Berechne den Oberflächeninhalt des Körpers. Die Innenflächen des Lochs gehören dazu. _(Bild: Körper aus 4 Quadern (7 × 6 × 1, 7 × 6 × 2, 2 × 6 × 2, 3 × 6 × 2), Maße 7 cm, 6 cm, 5 cm, 2 cm, 2 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **254 cm²**. Typische Fehler: 214 cm² (sach-schritt-vergessen), 206 cm² (sach-schritt-vergessen), 262 cm² (klebeflaeche-mitgezaehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Rechne im Heft. / Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 3 Quadern (9 × 2 × 2, 2 × 2 × 2, 2 × 2 × 2), Maße 9 dm, 2 dm, 2 dm, 2 dm, 2 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **112 dm²**. Typische Fehler: 124 dm² (sach-schritt-vergessen), 128 dm² (klebeflaeche-mitgezaehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Würfel mit der Kantenlänge 4 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten. / Bestimme den Oberflächeninhalt des Restkörpers. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **96 cm²**. Typische Fehler: 93 cm² (sach-schritt-vergessen), 90 cm² (volumen-oberflaeche-verwechselt), 99 cm² (klebeflaeche-mitgezaehlt).
+- `04` AFB III · _Probleme lösen_ · **[Heftaufgabe]** Im Heft: Aus 16 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten. / Kleinster Oberflächeninhalt: ▢ cm² / Größter Oberflächeninhalt: ▢ cm² Lösung: min = **40**, max = **66**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Körpers. _(Bild: Körper aus 2 Quadern (5 × 3 × 1.5, 2 × 3 × 3.5), Maße 5 dm, 3 dm, 1,5 dm, 2 dm, 5 dm)_ _(Größe eingeben, Einheit wählen aus dm, dm², dm³)_ Lösung: **89 dm²**. Typische Fehler: 101 dm² (klebeflaeche-mitgezaehlt), 95 dm² (klebeflaeche-mitgezaehlt), 54 dm² (sach-schritt-vergessen).
+- `06` AFB III · _Probleme lösen_ · Zwei gleiche Quader mit den Kanten 7 cm, 5 cm und 4 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben. / Kreuze die Fläche an, an der geklebt wird.
+  - ☐ die Fläche mit 28 cm²
   - ☐ Das ist egal, der Oberflächeninhalt ist immer gleich.
-  - ☐ die Fläche mit 4 cm²
-  - ☐ die Fläche mit 6 cm²
-  - ☑ die Fläche mit 24 cm²
+  - ☐ die Fläche mit 20 cm²
+  - ☑ die Fläche mit 35 cm²
 
 ## 6.7.1-D1: Ich kann Zuordnungen aus Text, Tabelle und Schaubild lesen.
 
@@ -9712,6 +9712,7 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
 | `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
 | `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
 | `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
 | `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
 | `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |

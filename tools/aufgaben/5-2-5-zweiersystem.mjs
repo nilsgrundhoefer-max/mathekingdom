@@ -11,6 +11,8 @@ const d2 = (n) => `${dual(n)}${TIEF2}`;
 const D = (n, extra = {}) => ({ art: 'dual', dual: dual(n), wert: n, ...extra });
 const um = (n, stellen) => parseInt(dual(n).padStart(stellen, '0').split('').reverse().join(''), 2);
 const werte = (n) => { const t = dual(n); return [...t].map((c, i) => (c === '1' ? 2 ** (t.length - 1 - i) : 0)).filter(Boolean); };
+// Version 0.91 (Audit L013): Der Lösungsschritt zeigt die ganze Kette bis zum Rest 0.
+const kette = (n) => { let r = n; return werte(n).map((w) => `${r} − ${w} = ${(r -= w)}`).join(', ') + '.'; };
 const einsen = (n) => werte(n).length;
 // Typische Fehler beim Lesen: umgedreht gelesen, als Zehnerzahl gelesen, Einsen gezählt.
 const lesefehler = (n, stellen = dual(n).length) => fehlerliste(n, [[um(n, stellen), 'dual-umgedreht'], [Number(dual(n)), 'dual-zehnerwerte'], [[...dual(n).padStart(stellen, '0')].reduce((s, c, i) => s + (c === '1' ? [2, 4, 6, 8, 10, 12, 14, 16][stellen - 1 - i] : 0), 0), 'dual-gerade-werte']]);
@@ -157,7 +159,7 @@ export function zweiersystem() {
     () => { const n = mitEinsen(33, 62);
       return trage2(`Schreibe die Zahl ${n} als Dualzahl. Die Tafel hat sechs Stellen, die Stellenwerte musst du selbst wissen.`, [n], 6, h2('Der größte Stellenwert der Tafel ist 32. Ziehe nacheinander alle Stellenwerte ab, die noch passen.', `${n} − 32 = ${n - 32}`), { koepfe: false, nachweis: N(werte(n).join(' + ')) }); },
     () => { const n = mitEinsen(130, 254, 3, 6);
-      return trage2(`Schreibe die Zahl ${n} als Dualzahl mit acht Stellen.`, [n], 8, h2('Die Stellenwerte von links: 128, 64, 32, 16, 8, 4, 2, 1. Passt ein Stellenwert, schreibst du 1 und rechnest mit dem Rest weiter.', `${n} − 128 = ${n - 128}`), { koepfe: false, nachweis: N(werte(n).join(' + ')) }); },
+      return trage2(`Schreibe die Zahl ${n} als Dualzahl mit acht Stellen.`, [n], 8, h2('Die Stellenwerte von links: 128, 64, 32, 16, 8, 4, 2, 1. Passt ein Stellenwert, schreibst du 1 und rechnest mit dem Rest weiter.', kette(n)), { koepfe: false, nachweis: N(werte(n).join(' + ')) }); },
     () => { const n = wahl([100, 200, 50, 75, 150, 250]), t = dual(n);
       return zahl(`Wie viele Stellen hat die Zahl ${n}, wenn man sie als Dualzahl schreibt?`, t.length, fehlerliste(t.length, [[String(n).length, 'dual-zehnerwerte'], [t.length - 1, 'dual-gerade-werte'], [t.length + 1, 'dual-gerade-werte']]),
         h2('Suche den größten Stellenwert, der in die Zahl passt. Zähle, an der wievielten Stelle von rechts er steht.', `Der größte passende Stellenwert ist ${2 ** (t.length - 1)}.`), { nachweis: [D(n), { art: 'ziffernzahl', zahl: Number(t), was: 'stellen', anzahl: t.length }] }); },

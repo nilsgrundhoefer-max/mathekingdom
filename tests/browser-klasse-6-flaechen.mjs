@@ -39,8 +39,9 @@ await seite.addInitScript(() => { window.MK_PROBE = true; window.ergebnisse = []
 await seite.goto(new URL('dist/Mathekingdom-ohne-Netz.html', wurzel).href);
 
 const zeige = async (id) => {
-  await seite.evaluate((kennung) => { window.ergebnisse.length = 0; window.postMessage({ mkProbe: kennung }, '*'); }, id);
-  await seite.waitForSelector(`section.aufgabe[data-aufgabe="${id}"]`);
+  // Die alte Karte wird markiert. Sonst findet der Test bei derselben Aufgabe noch die alte Karte und füllt sie aus, bevor die neue kommt.
+  await seite.evaluate((kennung) => { document.querySelector('section.aufgabe')?.setAttribute('data-alt', '1'); window.ergebnisse.length = 0; window.postMessage({ mkProbe: kennung }, '*'); }, id);
+  await seite.waitForSelector(`section.aufgabe[data-aufgabe="${id}"]:not([data-alt])`);
 };
 const teileBruch = (text) => { const m = String(text).match(/^(−)?(?:(\d+)\D)?(\d+)⁄(\d+)$/); return { minus: Boolean(m[1]), g: m[2], z: m[3], n: m[4] }; };
 const kreuze = (name, richtige) => seite.evaluate(([n, r]) => { for (const i of document.querySelectorAll(`form.antwort input[name="${n}"]`)) if (i.checked !== r.includes(i.value)) i.click(); }, [name, richtige]);

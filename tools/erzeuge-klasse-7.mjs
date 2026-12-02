@@ -7,7 +7,7 @@ import { stelleAufgabeUm } from './operator.mjs';
 import { kapitel } from './jahresplan-klasse-7.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
-import { begruende } from './begruende.mjs';
+import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
 import { zahlen } from './aufgaben/7-1-1-zahlen.mjs';
 import { koordinaten } from './aufgaben/7-1-x1-koordinaten.mjs';
 import { vergleichen } from './aufgaben/7-1-2-vergleichen.mjs';
@@ -125,7 +125,7 @@ const ERZEUGER = [
   [78978978, zweiWuerfel7],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
-{ const offen = []; for (const a of aufgaben) begruende(a, offen); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
+{ const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
 // Operator am Satzanfang auch in den Kapiteln, die vor der Regel entstanden (ADR 0073): Fragen werden zu Aufträgen, Kennungen bleiben.
 { const offen = []; for (const a of aufgaben) if (/^7\.[12]\./.test(a.id)) stelleAufgabeUm(a, offen); if (offen.length) throw new Error(`Operator fehlt:\n${offen.join('\n')}`); }
 // Kapitel 2: Punktnamen im Karogitter stehen frei (ADR 0044).

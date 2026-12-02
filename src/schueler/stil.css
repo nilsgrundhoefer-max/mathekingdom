@@ -352,8 +352,9 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .wort { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: #8a6d1f; cursor: help; border-radius: 4px; }
 #mathekingdom .wort:hover, #mathekingdom .wort:focus-visible, #mathekingdom .wort.fest { background: #f3e6b8; outline: none; }
 #mathekingdom .wort:focus-visible { box-shadow: 0 0 0 2px #8a6d1f; }
-#mathekingdom .worterklaerung { position: absolute; z-index: 5; max-width: min(340px, calc(100% - 16px)); background: #fffbea; border: 2px solid #c9ab52; border-radius: 10px; padding: 8px 12px; box-shadow: 0 4px 14px rgba(58,48,41,.22); font-size: 1rem; line-height: 1.4; pointer-events: none; }
+#mathekingdom .worterklaerung { position: static; margin: 4px 0 8px; max-width: min(340px, 100%); background: #fffbea; border: 2px solid #c9ab52; border-radius: 10px; padding: 8px 12px; font-size: 1rem; line-height: 1.4; pointer-events: none; }
 #mathekingdom .worterklaerung b { display: block; }
+#mathekingdom .zuordnen > .worterklaerung { grid-column: 1 / -1; margin: 0; }
 #mathekingdom .worthinweis { color: var(--grau); margin: -8px 0 14px; }
 #mathekingdom .option span { white-space: pre-line; }
 /* Ein Bruch mit Vorzeichen, Klammer oder Satzzeichen bleibt auch in einer Antwort zusammen (ADR 0043). */

@@ -473,6 +473,11 @@
    "hinweis": "Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16.",
    "kind": "Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16."
   },
+  "dual-ziffer": {
+   "beschreibung": "Schreibt im Zweiersystem eine Ziffer größer als 1.",
+   "hinweis": "Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0.",
+   "kind": "Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1."
+  },
   "dual-umgedreht": {
    "beschreibung": "Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge.",
    "hinweis": "Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem.",
@@ -7104,7 +7109,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viele Steine am Ende fehlen. Der Nenner ist die Zahl aller Steine."
+    "tipp": "Rechne zuerst aus, wie viele Steine am Ende fehlen. Der Nenner ist die Zahl aller Steine.",
+    "loesungsschritt": "Erster Schritt: 120 − 75 − 10 = 35."
    },
    "nachweis": [
     "120 − 75 − 10 = 35",
@@ -7192,7 +7198,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne beide Bruchteile in Teile des Streifens um. Ziehe beide von allen Teilen ab."
+    "tipp": "Rechne beide Bruchteile in Teile des Streifens um. Ziehe beide von allen Teilen ab.",
+    "loesungsschritt": "Erster Schritt: 1⁄2 von 20 = 10."
    },
    "nachweis": [
     "1⁄2 von 20 = 10",
@@ -8262,7 +8269,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Schreibe 5 und 6 als Brüche mit dem Nenner 7. Welche Zähler liegen dazwischen?"
+    "tipp": "Schreibe 5 und 6 als Brüche mit dem Nenner 7. Welche Zähler liegen dazwischen?",
+    "loesungsschritt": "Erster Schritt: 5 · 7 = 35."
    },
    "nachweis": [
     "5 · 7 = 35",
@@ -9484,7 +9492,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Finde zuerst die Erweiterungszahl: Vergleiche dazu die beiden Nenner."
+    "tipp": "Finde zuerst die Erweiterungszahl: Vergleiche dazu die beiden Nenner.",
+    "loesungsschritt": "Erster Schritt: 56 : 7 = 8."
    },
    "nachweis": [
     "56 : 7 = 8",
@@ -13161,7 +13170,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viele noch übrig sind. Der Anteil ist dann ein Bruch mit der Gesamtzahl im Nenner."
+    "tipp": "Rechne zuerst aus, wie viele noch übrig sind. Der Anteil ist dann ein Bruch mit der Gesamtzahl im Nenner.",
+    "loesungsschritt": "Erster Schritt: 240 − 100 = 140."
    },
    "gekuerzt": true,
    "nachweis": [
@@ -13199,7 +13209,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Beim Erweitern von 7⁄9 wächst auch die Summe aus Zähler und Nenner mit der Erweiterungszahl."
+    "tipp": "Beim Erweitern von 7⁄9 wächst auch die Summe aus Zähler und Nenner mit der Erweiterungszahl.",
+    "loesungsschritt": "Erster Schritt: 7 + 9 = 16."
    },
    "nachweis": [
     "7 + 9 = 16",
@@ -14757,7 +14768,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Eine Zahl, die durch 6 und 9 teilbar ist, ist ein Vielfaches des kgV von 6 und 9."
+    "tipp": "Eine Zahl, die durch 6 und 9 teilbar ist, ist ein Vielfaches des kgV von 6 und 9.",
+    "loesungsschritt": "Erster Schritt: 2 · 9 = 18."
    },
    "nachweis": [
     {
@@ -14892,7 +14904,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Gesucht ist das kleinste gemeinsame Vielfache von 12 und 18."
+    "tipp": "Gesucht ist das kleinste gemeinsame Vielfache von 12 und 18.",
+    "loesungsschritt": "Erster Schritt: 3 · 12 = 36."
    },
    "einheit": "min",
    "nachweis": [
@@ -18304,7 +18317,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht."
+    "tipp": "Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht.",
+    "loesungsschritt": "Erster Schritt: 2 t = 2000 kg."
    },
    "einheiten": [
     "mg",
@@ -18341,7 +18355,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne in zwei Schritten: erst den Bruchteil der ganzen Strecke, dann den Bruchteil von diesem Stück."
+    "tipp": "Rechne in zwei Schritten: erst den Bruchteil der ganzen Strecke, dann den Bruchteil von diesem Stück.",
+    "loesungsschritt": "Erster Schritt: 2 km = 2000 m."
    },
    "einheiten": [
     "mm",
@@ -18381,7 +18396,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "2 Jungen und 3 Mädchen sind zusammen 5 Kinder. Die Mädchen sind 3 von 5 Teilen."
+    "tipp": "2 Jungen und 3 Mädchen sind zusammen 5 Kinder. Die Mädchen sind 3 von 5 Teilen.",
+    "loesungsschritt": "Erster Schritt: 2 + 3 = 5."
    },
    "nachweis": [
     "2 + 3 = 5",
@@ -18452,7 +18468,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Verhältnis 1 : 4 sind 1 Teil Saft und 4 Teile Wasser zusammen 5 Teile."
+    "tipp": "Im Verhältnis 1 : 4 sind 1 Teil Saft und 4 Teile Wasser zusammen 5 Teile.",
+    "loesungsschritt": "Erster Schritt: 2 l = 2000 ml."
    },
    "einheit": "ml",
    "nachweis": [
@@ -19287,7 +19304,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal."
+    "tipp": "Wandle zuerst in Meter um. Teile dann durch den Zähler und nimm mit dem Nenner mal.",
+    "loesungsschritt": "Erster Schritt: 17 km 200 m = 17200 m."
    },
    "einheiten": [
     "mm",
@@ -19327,7 +19345,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zähle zuerst alle Teile zusammen: 2 Jungen und 3 Mädchen. Das ist das Ganze."
+    "tipp": "Zähle zuerst alle Teile zusammen: 2 Jungen und 3 Mädchen. Das ist das Ganze.",
+    "loesungsschritt": "Erster Schritt: 2 + 3 = 5."
    },
    "gekuerzt": true,
    "nachweis": [
@@ -19357,7 +19376,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst zurück zum ganzen Betrag. Berechne davon dann den neuen Bruchteil."
+    "tipp": "Rechne zuerst zurück zum ganzen Betrag. Berechne davon dann den neuen Bruchteil.",
+    "loesungsschritt": "Erster Schritt: 54 € : 3 = 18 €."
    },
    "einheit": "€",
    "nachweis": [
@@ -19392,7 +19412,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welcher Bruchteil des Ganzen wurde nachgefüllt? Mache die beiden Brüche gleichnamig und bilde den Unterschied."
+    "tipp": "Welcher Bruchteil des Ganzen wurde nachgefüllt? Mache die beiden Brüche gleichnamig und bilde den Unterschied.",
+    "loesungsschritt": "Erster Schritt: 5⁄6 − 1⁄3 = 1⁄2."
    },
    "einheit": "kg",
    "nachweis": [
@@ -19427,7 +19448,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Auf 3 rote kommen 5 blaue Kugeln. Wie viele Kugeln sind das zusammen?"
+    "tipp": "Auf 3 rote kommen 5 blaue Kugeln. Wie viele Kugeln sind das zusammen?",
+    "loesungsschritt": "Erster Schritt: 3 + 5 = 8."
    },
    "gekuerzt": true,
    "nachweis": [
@@ -19457,7 +19479,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die rechte Seite aus. Schließe dann vom Bruchteil auf das Ganze."
+    "tipp": "Rechne zuerst die rechte Seite aus. Schließe dann vom Bruchteil auf das Ganze.",
+    "loesungsschritt": "Erster Schritt: 5⁄8 von 320 = 200."
    },
    "nachweis": [
     "5⁄8 von 320 = 200",
@@ -20478,7 +20501,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zwischen zwei Ganzen gibt es einen Abstand mehr als Teilstriche."
+    "tipp": "Zwischen zwei Ganzen gibt es einen Abstand mehr als Teilstriche.",
+    "loesungsschritt": "Erster Schritt: 9 + 1 = 10."
    },
    "gekuerzt": true,
    "form": "gemischt",
@@ -21529,7 +21553,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne für jeden Bruch aus, beim wievielten Kästchen er liegt. Bilde dann den Unterschied."
+    "tipp": "Rechne für jeden Bruch aus, beim wievielten Kästchen er liegt. Bilde dann den Unterschied.",
+    "loesungsschritt": "Erster Schritt: 1⁄3 von 24 = 8."
    },
    "nachweis": [
     "1⁄3 von 24 = 8",
@@ -28180,7 +28205,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne den Inhalt beider Pakete und bilde dann die Differenz."
+    "tipp": "Berechne den Inhalt beider Pakete und bilde dann die Differenz.",
+    "loesungsschritt": "Erster Schritt: 6 · 1⁄2 l = 3 l."
    },
    "gekuerzt": true,
    "nachweis": [
@@ -51027,8 +51053,8 @@
    "eingabe": "zellen",
    "text": "Der Würfelbau steht in einer Reihe.\nFärbe die Ansicht von vorne.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -51243,7 +51269,7 @@
    "eingabe": "zellen",
    "text": "Ein Kästchen steht für einen Zentimeter.\nFärbe die Ansicht des Quaders von vorne.",
    "gitter": {
-    "b": 8,
+    "b": 7,
     "h": 5
    },
    "loesung": [
@@ -51478,8 +51504,8 @@
    "eingabe": "zellen",
    "text": "Der Würfelbau steht in einer Reihe.\nFärbe die Ansicht von oben.",
    "gitter": {
-    "b": 7,
-    "h": 5
+    "b": 6,
+    "h": 4
    },
    "loesung": [
     [
@@ -51643,8 +51669,8 @@
    "eingabe": "zellen",
    "text": "Der Würfelbau steht in einer Reihe.\nFärbe die Ansicht von vorne.",
    "gitter": {
-    "b": 7,
-    "h": 6
+    "b": 6,
+    "h": 5
    },
    "loesung": [
     [
@@ -51885,8 +51911,8 @@
    "eingabe": "zellen",
    "text": "Ein Kästchen steht für einen Zentimeter.\nFärbe die Ansicht des Quaders von oben.",
    "gitter": {
-    "b": 7,
-    "h": 6
+    "b": 6,
+    "h": 5
    },
    "loesung": [
     [
@@ -52109,7 +52135,7 @@
    "text": "Ein Kästchen steht für einen Zentimeter.\nFärbe die Ansicht des Würfels von vorne.",
    "gitter": {
     "b": 6,
-    "h": 6
+    "h": 5
    },
    "loesung": [
     [
@@ -52288,8 +52314,8 @@
    "eingabe": "zellen",
    "text": "Der Aufriss ist die Ansicht von vorne.\nFärbe den Aufriss.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -52514,8 +52540,8 @@
    "eingabe": "zellen",
    "text": "Der Grundriss ist die Ansicht von oben.\nFärbe den Grundriss.",
    "gitter": {
-    "b": 6,
-    "h": 5
+    "b": 5,
+    "h": 4
    },
    "loesung": [
     [
@@ -52697,8 +52723,8 @@
    "eingabe": "zellen",
    "text": "Ein Kästchen steht für einen Zentimeter.\nFärbe den Grundriss des Quaders.",
    "gitter": {
-    "b": 8,
-    "h": 6
+    "b": 7,
+    "h": 5
    },
    "loesung": [
     [
@@ -52952,8 +52978,8 @@
    "eingabe": "zellen",
    "text": "Im Grundriss steht, wie viele Würfel übereinander stehen.\nFärbe den Aufriss.",
    "gitter": {
-    "b": 6,
-    "h": 5
+    "b": 5,
+    "h": 4
    },
    "loesung": [
     [
@@ -53156,8 +53182,8 @@
    "eingabe": "zellen",
    "text": "Der Aufriss ist die Ansicht von vorne.\nFärbe den Aufriss.",
    "gitter": {
-    "b": 7,
-    "h": 5
+    "b": 6,
+    "h": 4
    },
    "loesung": [
     [
@@ -53382,8 +53408,8 @@
    "eingabe": "zellen",
    "text": "Der Grundriss ist die Ansicht von oben.\nFärbe den Grundriss.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -53548,7 +53574,7 @@
    "eingabe": "zellen",
    "text": "Der Seitenriss ist die Ansicht von links. Färbe den Seitenriss.",
    "gitter": {
-    "b": 6,
+    "b": 5,
     "h": 5
    },
    "loesung": [
@@ -53751,8 +53777,8 @@
    "eingabe": "zellen",
    "text": "Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -54023,8 +54049,8 @@
    "eingabe": "zellen",
    "text": "Ein Kästchen steht für einen Zentimeter. Färbe den Seitenriss des Quaders.",
    "gitter": {
-    "b": 6,
-    "h": 7
+    "b": 7,
+    "h": 6
    },
    "loesung": [
     [
@@ -54277,8 +54303,8 @@
    "eingabe": "zellen",
    "text": "Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Aufriss.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -54544,8 +54570,8 @@
    "eingabe": "zellen",
    "text": "Färbe den Grundriss des Würfelbaus.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -54791,7 +54817,7 @@
    "text": "Färbe den Seitenriss des Würfelbaus.",
    "gitter": {
     "b": 6,
-    "h": 6
+    "h": 5
    },
    "loesung": [
     [
@@ -55085,8 +55111,8 @@
    "eingabe": "zellen",
    "text": "Du gehst um den Würfelbau herum. Färbe die Ansicht von hinten.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -55309,8 +55335,8 @@
    "eingabe": "zellen",
    "text": "Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe die Ansicht von rechts.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -55554,8 +55580,8 @@
    "eingabe": "zellen",
    "text": "Im Grundriss steht, wie viele Würfel übereinander stehen. Färbe den Seitenriss.",
    "gitter": {
-    "b": 6,
-    "h": 6
+    "b": 5,
+    "h": 5
    },
    "loesung": [
     [
@@ -55861,7 +55887,7 @@
    "eingabe": "zellen",
    "text": "Der Aufriss eines Quaders hat 5 mal 2 Kästchen. Sein Grundriss hat 5 mal 3 Kästchen. Färbe seinen Seitenriss.",
    "gitter": {
-    "b": 6,
+    "b": 7,
     "h": 5
    },
    "loesung": [
@@ -56088,8 +56114,8 @@
    "eingabe": "zellen",
    "text": "Auf den Turm hinten in Spalte 1 von links kommt noch ein Würfel. Färbe den neuen Aufriss.",
    "gitter": {
-    "b": 6,
-    "h": 7
+    "b": 5,
+    "h": 6
    },
    "loesung": [
     [
@@ -56303,7 +56329,7 @@
    "text": "Färbe den Seitenriss des Würfelbaus.",
    "gitter": {
     "b": 6,
-    "h": 6
+    "h": 5
    },
    "loesung": [
     [
@@ -57596,7 +57622,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zwei der Flächen sind Grundflächen. Wie viele Ecken hat dann eine Grundfläche?"
+    "tipp": "Zwei der Flächen sind Grundflächen. Wie viele Ecken hat dann eine Grundfläche?",
+    "loesungsschritt": "Erster Schritt: 9 − 2 = 7."
    },
    "nachweis": [
     {
@@ -62153,7 +62180,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke."
+    "tipp": "Zwei Flächen sind Grundflächen. Die übrigen sind Rechtecke.",
+    "loesungsschritt": "Erster Schritt: 10 − 2 = 8."
    },
    "nachweis": [
     "10 − 2 = 8",
@@ -63325,7 +63353,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jede Kante des Prismas ist entweder eine Faltkante oder eine Klebekante."
+    "tipp": "Jede Kante des Prismas ist entweder eine Faltkante oder eine Klebekante.",
+    "loesungsschritt": "Erster Schritt: 8 − 1 = 7."
    },
    "nachweis": [
     {
@@ -64285,7 +64314,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Eine der Flächen ist die Grundfläche."
+    "tipp": "Eine der Flächen ist die Grundfläche.",
+    "loesungsschritt": "Erster Schritt: 11 − 1 = 10."
    },
    "nachweis": [
     {
@@ -68317,7 +68347,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Eine Fläche ist die Grundfläche, die anderen sind Seitendreiecke."
+    "tipp": "Eine Fläche ist die Grundfläche, die anderen sind Seitendreiecke.",
+    "loesungsschritt": "Erster Schritt: 9 − 1 = 8."
    },
    "nachweis": [
     "9 − 1 = 8",
@@ -69141,7 +69172,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das Prismennetz hat zwei Flächen mehr als die Grundfläche Ecken hat, das Pyramidennetz eine mehr."
+    "tipp": "Das Prismennetz hat zwei Flächen mehr als die Grundfläche Ecken hat, das Pyramidennetz eine mehr.",
+    "loesungsschritt": "Erster Schritt: 6 + 2 + 6 + 1 = 15."
    },
    "nachweis": [
     "6 + 2 + 6 + 1 = 15",
@@ -75990,7 +76022,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Finde für A und für B die gegenüberliegende Fläche."
+    "tipp": "Finde für A und für B die gegenüberliegende Fläche.",
+    "loesungsschritt": "Erster Schritt: 7 − 1 = 6."
    },
    "bild": {
     "art": "netz",
@@ -80291,7 +80324,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zeichne eine Stellenwerttafel mit den Spalten E, z, h und t. Trage die Ziffern Schritt für Schritt ein."
+    "tipp": "Zeichne eine Stellenwerttafel mit den Spalten E, z, h und t. Trage die Ziffern Schritt für Schritt ein.",
+    "loesungsschritt": "Erster Schritt: 1 + 7 = 8."
    },
    "nachweis": [
     "1 + 7 = 8",
@@ -81329,7 +81363,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "1 m = 100 cm = 1000 mm. Rechne alles in Millimeter um und setze dann das Komma."
+    "tipp": "1 m = 100 cm = 1000 mm. Rechne alles in Millimeter um und setze dann das Komma.",
+    "loesungsschritt": "Erster Schritt: 2 m 23 cm 6 mm = 2236 mm."
    },
    "einheit": "m",
    "nachweis": [
@@ -88359,7 +88394,8 @@
    "gemischt": true,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Die Ganzen bleiben stehen. Kürze nur den Bruchteil."
+    "tipp": "Die Ganzen bleiben stehen. Kürze nur den Bruchteil.",
+    "loesungsschritt": "Erster Schritt: 1,125 = 1 125⁄1000."
    },
    "gekuerzt": true,
    "nachweis": [
@@ -95656,7 +95692,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst einen Einkauf aus. Nimm ihn dann dreimal."
+    "tipp": "Rechne zuerst einen Einkauf aus. Nimm ihn dann dreimal.",
+    "loesungsschritt": "Erster Schritt: 4,04 € + 1,78 € + 0,60 € = 6,42 €."
    },
    "einheit": "€",
    "nachweis": [
@@ -96614,7 +96651,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zähle zusammen: Wie viele Stellen nach rechts und wie viele nach links?"
+    "tipp": "Zähle zusammen: Wie viele Stellen nach rechts und wie viele nach links?",
+    "loesungsschritt": "Erster Schritt: 1,7 · 100 = 170."
    },
    "nachweis": [
     "1,7 · 100 = 170",
@@ -97484,7 +97522,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst in Millimetern. Rechne dann in Zentimeter um."
+    "tipp": "Rechne zuerst in Millimetern. Rechne dann in Zentimeter um.",
+    "loesungsschritt": "Erster Schritt: 0,1 mm · 1000 = 100 mm."
    },
    "einheit": "cm",
    "nachweis": [
@@ -98714,7 +98753,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Prüfe mit einem Überschlag, wo das Komma stehen muss."
+    "tipp": "Prüfe mit einem Überschlag, wo das Komma stehen muss.",
+    "loesungsschritt": "Erster Schritt: 1,34 · 6 = 8,04."
    },
    "nachweis": [
     "1,34 · 6 = 8,04",
@@ -100076,7 +100116,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege zuerst: Ist der Preis höher oder niedriger als für einen Meter?"
+    "tipp": "Überlege zuerst: Ist der Preis höher oder niedriger als für einen Meter?",
+    "loesungsschritt": "Erster Schritt: 0,25 m : 1 m = 0,25."
    },
    "einheit": "€",
    "nachweis": [
@@ -100140,7 +100181,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zähle die Nachkommastellen beider Faktoren zusammen."
+    "tipp": "Zähle die Nachkommastellen beider Faktoren zusammen.",
+    "loesungsschritt": "Erster Schritt: 1,6 · 0,8 = 1,28."
    },
    "nachweis": [
     "1,6 · 0,8 = 1,28",
@@ -101195,7 +101237,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Mache die Probe mit der Mal-Aufgabe."
+    "tipp": "Mache die Probe mit der Mal-Aufgabe.",
+    "loesungsschritt": "Erster Schritt: 0,3 : 6 = 0,05."
    },
    "nachweis": [
     "0,3 : 6 = 0,05",
@@ -102216,7 +102259,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Verschiebe das Komma in beiden Zahlen."
+    "tipp": "Verschiebe das Komma in beiden Zahlen.",
+    "loesungsschritt": "Erster Schritt: 6,4 : 0,8 = 8."
    },
    "nachweis": [
     "6,4 : 0,8 = 8",
@@ -102962,7 +103006,8 @@
    "loesung": "1,3",
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Klammer zuerst, dann Punkt vor Strich."
+    "tipp": "Klammer zuerst, dann Punkt vor Strich.",
+    "loesungsschritt": "Erster Schritt: 6 − 1,5 = 4,5."
    },
    "nachweis": [
     "6 − 1,5 = 4,5",
@@ -103837,7 +103882,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben."
+    "tipp": "Suche zwei Faktoren, die zusammen eine glatte Zahl ergeben.",
+    "loesungsschritt": "Erster Schritt: 0,125 · 8 = 1."
    },
    "nachweis": [
     "0,125 · 8 = 1",
@@ -103862,7 +103908,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst für 1 km oder für 50 km."
+    "tipp": "Rechne zuerst für 1 km oder für 50 km.",
+    "loesungsschritt": "Erster Schritt: 250 km : 100 km = 2,5."
    },
    "einheit": "l",
    "nachweis": [
@@ -103888,7 +103935,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Ziehe zuerst den Block ab."
+    "tipp": "Rechne rückwärts: Ziehe zuerst den Block ab.",
+    "loesungsschritt": "Erster Schritt: 5,40 € − 1,20 € = 4,20 €."
    },
    "einheit": "€",
    "nachweis": [
@@ -105668,7 +105716,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne den Oberflächeninhalt vorher und nachher und teile."
+    "tipp": "Berechne den Oberflächeninhalt vorher und nachher und teile.",
+    "loesungsschritt": "Erster Schritt: 2 · 4 cm = 8 cm."
    },
    "nachweis": [
     "2 · 4 cm = 8 cm",
@@ -105814,7 +105863,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst alle Kanten in Meter um."
+    "tipp": "Wandle zuerst alle Kanten in Meter um.",
+    "loesungsschritt": "Erster Schritt: 80 cm = 0,8 m."
    },
    "einheiten": [
     "m²",
@@ -107628,7 +107678,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Hälfte des Oberflächeninhalts ist a · b + a · c + b · c. Ziehe a · b ab. Der Rest ist (a + b) · c."
+    "tipp": "Die Hälfte des Oberflächeninhalts ist a · b + a · c + b · c. Ziehe a · b ab. Der Rest ist (a + b) · c.",
+    "loesungsschritt": "Erster Schritt: 180 cm² : 2 = 90 cm²."
    },
    "einheiten": [
     "cm",
@@ -107788,7 +107839,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ziehe den Boden ab. Der Rest sind vier gleich große Seitenflächen."
+    "tipp": "Ziehe den Boden ab. Der Rest sind vier gleich große Seitenflächen.",
+    "loesungsschritt": "Erster Schritt: 7 dm · 7 dm = 49 dm²."
    },
    "einheiten": [
     "dm",
@@ -109104,7 +109156,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ein Quader hat 8 Ecken."
+    "tipp": "Ein Quader hat 8 Ecken.",
+    "loesungsschritt": "Erster Schritt: 5 · 4 · 3 = 60."
    },
    "nachweis": [
     "5 · 4 · 3 = 60",
@@ -109133,7 +109186,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Tunnel ist so lang wie der Quader tief ist."
+    "tipp": "Der Tunnel ist so lang wie der Quader tief ist.",
+    "loesungsschritt": "Erster Schritt: 5 · 3 · 4 = 60."
    },
    "nachweis": [
     "5 · 3 · 4 = 60",
@@ -109206,7 +109260,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ohne Farbe bleiben nur Würfel im Inneren. Denke dir außen ringsum eine Schicht weg."
+    "tipp": "Ohne Farbe bleiben nur Würfel im Inneren. Denke dir außen ringsum eine Schicht weg.",
+    "loesungsschritt": "Erster Schritt: 4 − 2 = 2."
    },
    "nachweis": [
     "4 − 2 = 2",
@@ -109235,7 +109290,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Anzahl der Würfel bleibt gleich."
+    "tipp": "Die Anzahl der Würfel bleibt gleich.",
+    "loesungsschritt": "Erster Schritt: 5 · 3 · 2 = 30."
    },
    "nachweis": [
     "5 · 3 · 2 = 30",
@@ -110437,7 +110493,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch."
+    "tipp": "Berechne die Würfel in einer Schicht. Jede Schicht ist 1 cm hoch.",
+    "loesungsschritt": "Erster Schritt: 4 · 5 = 20."
    },
    "einheiten": [
     "cm",
@@ -110478,7 +110535,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst das Volumen von einem Würfel."
+    "tipp": "Berechne zuerst das Volumen von einem Würfel.",
+    "loesungsschritt": "Erster Schritt: 3 cm · 3 cm · 3 cm = 27 cm³."
    },
    "einheiten": [
     "cm",
@@ -110591,7 +110649,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die längste Kante des Quaders ist die Kantenlänge des Würfels."
+    "tipp": "Die längste Kante des Quaders ist die Kantenlänge des Würfels.",
+    "loesungsschritt": "Erster Schritt: 4 · 2 · 2 = 16."
    },
    "nachweis": [
     "4 · 2 · 2 = 16",
@@ -111864,7 +111923,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ein Würfel mit der Kantenlänge 1 cm hat das Volumen 1 cm³. Wandle Schritt für Schritt um."
+    "tipp": "Ein Würfel mit der Kantenlänge 1 cm hat das Volumen 1 cm³. Wandle Schritt für Schritt um.",
+    "loesungsschritt": "Erster Schritt: 2 m³ = 2 000 000 cm³."
    },
    "nachweis": [
     "2 m³ = 2 000 000 cm³",
@@ -112963,7 +113023,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "1 hl sind 100 l."
+    "tipp": "1 hl sind 100 l.",
+    "loesungsschritt": "Erster Schritt: 3 hl = 300 l."
    },
    "nachweis": [
     "3 hl = 300 l",
@@ -114220,7 +114281,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst alle Kanten in Dezimeter um."
+    "tipp": "Wandle zuerst alle Kanten in Dezimeter um.",
+    "loesungsschritt": "Erster Schritt: 1,5 m = 15 dm."
    },
    "einheiten": [
     "dm³",
@@ -114271,7 +114333,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne das Volumen vorher und nachher und teile."
+    "tipp": "Berechne das Volumen vorher und nachher und teile.",
+    "loesungsschritt": "Erster Schritt: 2 · 6 cm = 12 cm."
    },
    "nachweis": [
     {
@@ -114328,7 +114391,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jede Verdopplung einer Kante verdoppelt das Volumen."
+    "tipp": "Jede Verdopplung einer Kante verdoppelt das Volumen.",
+    "loesungsschritt": "Erster Schritt: 2 · 2 = 4."
    },
    "einheiten": [
     "cm",
@@ -115518,7 +115582,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite."
+    "tipp": "Wandle alle Angaben in Dezimeter und Kubikdezimeter um. Teile dann das Volumen durch Länge mal Breite.",
+    "loesungsschritt": "Erster Schritt: 72 l = 72 dm³."
    },
    "einheiten": [
     "dm",
@@ -115610,7 +115675,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Das neue Wasser bildet einen flachen Quader mit der Grundfläche des Aquariums."
+    "tipp": "Das neue Wasser bildet einen flachen Quader mit der Grundfläche des Aquariums.",
+    "loesungsschritt": "Erster Schritt: 36 l = 36 dm³."
    },
    "einheiten": [
     "cm",
@@ -115648,7 +115714,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege für jede Richtung, wie viele Schachteln nebeneinander passen."
+    "tipp": "Überlege für jede Richtung, wie viele Schachteln nebeneinander passen.",
+    "loesungsschritt": "Erster Schritt: 20 cm : 10 cm = 2."
    },
    "nachweis": [
     "20 cm : 10 cm = 2",
@@ -115682,7 +115749,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Stein verdrängt so viel Wasser, wie er selbst an Volumen hat. Achte auf die Einheiten."
+    "tipp": "Der Stein verdrängt so viel Wasser, wie er selbst an Volumen hat. Achte auf die Einheiten.",
+    "loesungsschritt": "Erster Schritt: 5 cm = 0,5 dm."
    },
    "einheiten": [
     "dm³",
@@ -118246,7 +118314,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist."
+    "tipp": "Berechne den vollen Quader und ziehe das Loch ab. Das Loch ist so lang, wie der Quader tief ist.",
+    "loesungsschritt": "Erster Schritt: 10 cm · 5 cm · 5 cm = 250 cm³."
    },
    "einheiten": [
     "cm",
@@ -118397,7 +118466,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege in drei Quader oder ergänze zu einem Quader und ziehe die Lücke ab."
+    "tipp": "Zerlege in drei Quader oder ergänze zu einem Quader und ziehe die Lücke ab.",
+    "loesungsschritt": "Erster Schritt: 7 dm · 5 dm · 3 dm = 105 dm³."
    },
    "einheiten": [
     "dm",
@@ -118542,7 +118612,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ziehe das Volumen des unteren Quaders ab. Der Rest ist das Volumen des oberen Quaders."
+    "tipp": "Ziehe das Volumen des unteren Quaders ab. Der Rest ist das Volumen des oberen Quaders.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 4 cm · 6 cm = 144 cm³."
    },
    "einheiten": [
     "cm",
@@ -118584,7 +118655,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne den Quader außen und den Hohlraum innen. Der Hohlraum ist in Länge und Breite um zwei Wände kleiner, in der Höhe nur um den Boden."
+    "tipp": "Berechne den Quader außen und den Hohlraum innen. Der Hohlraum ist in Länge und Breite um zwei Wände kleiner, in der Höhe nur um den Boden.",
+    "loesungsschritt": "Erster Schritt: 12 dm · 5 dm · 6 dm = 360 dm³."
    },
    "einheiten": [
     "dm³",
@@ -119073,10 +119145,10 @@
    ],
    "format": "zahl",
    "text": "Der Körper ist aus Würfeln gebaut.\nBestimme die Anzahl der Quadrate außen.\nZähle auch unten, hinten und links.",
-   "loesung": 26,
+   "loesung": 22,
    "typischeFehler": [
     {
-     "wert": 42,
+     "wert": 36,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
@@ -119095,6 +119167,11 @@
       0
      ],
      [
+      0,
+      0,
+      1
+     ],
+     [
       1,
       0,
       0
@@ -119113,16 +119190,6 @@
       2,
       0,
       1
-     ],
-     [
-      0,
-      1,
-      0
-     ],
-     [
-      1,
-      1,
-      0
      ]
     ]
    },
@@ -119130,7 +119197,7 @@
     {
      "art": "bild",
      "was": "aussen",
-     "wert": 26
+     "wert": 22
     }
    ]
   },
@@ -119145,7 +119212,7 @@
    "format": "groesse",
    "text": "Der Körper ist aus Würfeln mit 1 cm Kantenlänge gebaut.\nBestimme den Oberflächeninhalt.\nWähle auch die passende Einheit.",
    "groesse": "flaeche",
-   "loesung": 2600,
+   "loesung": 2200,
    "einheit": "cm²",
    "typischeFehler": [
     {
@@ -119184,17 +119251,17 @@
      ],
      [
       1,
-      1,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
       0
      ],
      [
       2,
-      1,
-      0
-     ],
-     [
-      2,
-      1,
+      0,
       1
      ]
     ]
@@ -119203,9 +119270,9 @@
     {
      "art": "bild",
      "was": "aussen",
-     "wert": 26
+     "wert": 22
     },
-    "26 · 1 cm² = 26 cm²"
+    "22 · 1 cm² = 22 cm²"
    ]
   },
   {
@@ -119217,30 +119284,30 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Der Körper besteht aus 6 Würfeln.\nEinzeln haben die Würfel 6 · 6 = {{e}} Quadrate.\nDer Körper hat 5 Klebestellen.\nBestimme die Anzahl der Quadrate außen.\nDort fallen 2 · 5 = {{w}} Quadrate weg.\nAußen bleiben {{z}} Quadrate.",
+   "text": "Der Körper besteht aus 4 Würfeln.\nEinzeln haben die Würfel 6 · 4 = {{e}} Quadrate.\nDer Körper hat 3 Klebestellen.\nBestimme die Anzahl der Quadrate außen.\nDort fallen 2 · 3 = {{w}} Quadrate weg.\nAußen bleiben {{z}} Quadrate.",
    "luecken": {
     "e": {
-     "loesung": 36,
+     "loesung": 24,
      "typischeFehler": []
     },
     "w": {
-     "loesung": 10,
+     "loesung": 6,
      "typischeFehler": [
       {
-       "wert": 5,
+       "wert": 3,
        "fehlvorstellung": "klebeflaeche-mitgezaehlt"
       }
      ]
     },
     "z": {
-     "loesung": 26,
+     "loesung": 18,
      "typischeFehler": [
       {
-       "wert": 31,
+       "wert": 21,
        "fehlvorstellung": "klebeflaeche-mitgezaehlt"
       },
       {
-       "wert": 36,
+       "wert": 24,
        "fehlvorstellung": "klebeflaeche-mitgezaehlt"
       }
      ]
@@ -119261,40 +119328,30 @@
       0
      ],
      [
-      2,
       0,
-      0
-     ],
-     [
-      2,
       0,
       1
      ],
      [
+      1,
       0,
-      1,
-      0
-     ],
-     [
-      1,
-      1,
       0
      ],
      [
       2,
-      1,
+      0,
       0
      ]
     ]
    },
    "nachweis": [
-    "6 · 6 = 36",
-    "2 · 5 = 10",
-    "36 − 10 = 26",
+    "6 · 4 = 24",
+    "2 · 3 = 6",
+    "24 − 6 = 18",
     {
      "art": "bild",
      "was": "aussen",
-     "wert": 26
+     "wert": 18
     }
    ]
   },
@@ -119308,18 +119365,18 @@
    ],
    "format": "zahl",
    "text": "Der Quader ist aus Würfeln gebaut.\nBestimme die Anzahl der Quadrate außen.",
-   "loesung": 22,
+   "loesung": 30,
    "typischeFehler": [
     {
-     "wert": 11,
+     "wert": 15,
      "fehlvorstellung": "oberflaeche-drei-flaechen"
     },
     {
-     "wert": 36,
+     "wert": 54,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 6,
+     "wert": 9,
      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
     }
    ],
@@ -119338,18 +119395,18 @@
       "y": 0,
       "z": 0,
       "a": 3,
-      "b": 2,
-      "c": 1
+      "b": 1,
+      "c": 3
      }
     ],
     "raster": true
    },
    "nachweis": [
-    "2 · (6 + 3 + 2) = 22",
+    "2 · (3 + 9 + 3) = 30",
     {
      "art": "bild",
      "was": "aussen",
-     "wert": 22
+     "wert": 30
     }
    ]
   },
@@ -119367,7 +119424,8 @@
    "optionen": [
     {
      "text": "A",
-     "richtig": true,
+     "richtig": false,
+     "fehlvorstellung": "klebeflaeche-mitgezaehlt",
      "bild": {
       "art": "koerper",
       "form": "wuerfelbau",
@@ -119378,18 +119436,18 @@
         0
        ],
        [
+        0,
+        0,
+        1
+       ],
+       [
         1,
         0,
         0
        ],
        [
+        2,
         0,
-        1,
-        0
-       ],
-       [
-        1,
-        1,
         0
        ]
       ]
@@ -119414,22 +119472,21 @@
         0
        ],
        [
-        0,
         1,
-        0
+        0,
+        1
        ],
        [
-        0,
         1,
-        1
+        1,
+        0
        ]
       ]
      }
     },
     {
      "text": "C",
-     "richtig": false,
-     "fehlvorstellung": "klebeflaeche-mitgezaehlt",
+     "richtig": true,
      "bild": {
       "art": "koerper",
       "form": "wuerfelbau",
@@ -119440,12 +119497,7 @@
         0
        ],
        [
-        1,
         0,
-        0
-       ],
-       [
-        1,
         0,
         1
        ],
@@ -119453,6 +119505,11 @@
         0,
         1,
         0
+       ],
+       [
+        0,
+        1,
+        1
        ]
       ]
      }
@@ -119480,7 +119537,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Eine Stange besteht aus 4 Würfeln in einer Reihe.\nEin Block besteht aus 2 · 2 Würfeln.\nLena sagt: „Beide haben gleich viele Quadrate außen.“\nBeurteile die Aussage.",
+   "text": "Eine Stange besteht aus 4 Würfeln in einer Reihe.\nEin Block besteht aus 2 · 2 Würfeln.\nPaul sagt: „Beide haben gleich viele Quadrate außen.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -119523,19 +119580,19 @@
    "format": "groesse",
    "text": "Der Körper ist aus zwei Quadern zusammengeklebt.\nBerechne den Oberflächeninhalt des Körpers.",
    "groesse": "flaeche",
-   "loesung": 11600,
+   "loesung": 12600,
    "einheit": "cm²",
    "typischeFehler": [
     {
-     "wert": 12800,
+     "wert": 15000,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 12200,
+     "wert": 13800,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 7600,
+     "wert": 11200,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -119557,17 +119614,17 @@
       "x": 0,
       "y": 0,
       "z": 0,
-      "a": 5,
-      "b": 2,
-      "c": 4
+      "a": 8,
+      "b": 4,
+      "c": 2
      },
      {
       "x": 0,
       "y": 0,
-      "z": 4,
+      "z": 2,
       "a": 3,
-      "b": 2,
-      "c": 4
+      "b": 4,
+      "c": 1
      }
     ],
     "zerlegt": true,
@@ -119579,50 +119636,50 @@
        0
       ],
       "bis": [
-       5,
+       8,
        0,
        0
       ],
-      "t": "5 cm"
+      "t": "8 cm"
      },
      {
       "von": [
        0,
        0,
-       8
+       3
       ],
       "bis": [
        0,
-       2,
-       8
+       4,
+       3
       ],
-      "t": "2 cm",
+      "t": "4 cm",
       "seite": "schraeg-links"
      },
      {
       "von": [
-       5,
-       2,
+       8,
+       4,
        0
       ],
       "bis": [
-       5,
-       2,
-       4
+       8,
+       4,
+       2
       ],
-      "t": "4 cm",
+      "t": "2 cm",
       "seite": "rechts"
      },
      {
       "von": [
        0,
        0,
-       8
+       3
       ],
       "bis": [
        3,
        0,
-       8
+       3
       ],
       "t": "3 cm",
       "seite": "unten"
@@ -119631,14 +119688,14 @@
       "von": [
        0,
        0,
-       4
+       2
       ],
       "bis": [
        0,
        0,
-       8
+       3
       ],
-      "t": "4 cm",
+      "t": "1 cm",
       "seite": "links"
      }
     ]
@@ -119647,29 +119704,29 @@
     {
      "art": "quader",
      "kanten": [
-      "5 cm",
-      "2 cm",
-      "4 cm"
+      "8 cm",
+      "4 cm",
+      "2 cm"
      ],
      "was": "oberflaeche",
-     "wert": "76 cm²"
+     "wert": "112 cm²"
     },
     {
      "art": "quader",
      "kanten": [
       "3 cm",
-      "2 cm",
-      "4 cm"
+      "4 cm",
+      "1 cm"
      ],
      "was": "oberflaeche",
-     "wert": "52 cm²"
+     "wert": "38 cm²"
     },
-    "3 cm · 2 cm = 6 cm²",
-    "76 cm² + 52 cm² − 2 · 6 cm² = 116 cm²",
+    "3 cm · 4 cm = 12 cm²",
+    "112 cm² + 38 cm² − 2 · 12 cm² = 126 cm²",
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "116 cm²"
+     "wert": "126 cm²"
     }
    ]
   },
@@ -119684,19 +119741,19 @@
    "format": "groesse",
    "text": "Rechne im Heft.\nBerechne den Oberflächeninhalt des Körpers.",
    "groesse": "flaeche",
-   "loesung": 1420000,
+   "loesung": 840000,
    "einheit": "dm²",
    "typischeFehler": [
     {
-     "wert": 1540000,
-     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
-    },
-    {
-     "wert": 1480000,
-     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
-    },
-    {
      "wert": 920000,
+     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
+    },
+    {
+     "wert": 880000,
+     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
+    },
+    {
+     "wert": 520000,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -119718,17 +119775,17 @@
       "x": 0,
       "y": 0,
       "z": 0,
-      "a": 8,
-      "b": 3,
-      "c": 2
+      "a": 4,
+      "b": 2,
+      "c": 3
      },
      {
       "x": 0,
       "y": 0,
-      "z": 2,
+      "z": 3,
       "a": 2,
-      "b": 3,
-      "c": 5
+      "b": 2,
+      "c": 4
      }
     ],
     "masse": [
@@ -119739,11 +119796,11 @@
        0
       ],
       "bis": [
-       8,
+       4,
        0,
        0
       ],
-      "t": "8 dm"
+      "t": "4 dm"
      },
      {
       "von": [
@@ -119753,24 +119810,24 @@
       ],
       "bis": [
        0,
-       3,
+       2,
        7
       ],
-      "t": "3 dm",
+      "t": "2 dm",
       "seite": "schraeg-links"
      },
      {
       "von": [
-       8,
-       3,
+       4,
+       2,
        0
       ],
       "bis": [
-       8,
-       3,
-       2
+       4,
+       2,
+       3
       ],
-      "t": "2 dm",
+      "t": "3 dm",
       "seite": "rechts"
      },
      {
@@ -119804,33 +119861,33 @@
     ]
    },
    "nachweis": [
-    "7 dm − 2 dm = 5 dm",
+    "7 dm − 3 dm = 4 dm",
     {
      "art": "quader",
      "kanten": [
-      "8 dm",
-      "3 dm",
-      "2 dm"
+      "4 dm",
+      "2 dm",
+      "3 dm"
      ],
      "was": "oberflaeche",
-     "wert": "92 dm²"
+     "wert": "52 dm²"
     },
     {
      "art": "quader",
      "kanten": [
       "2 dm",
-      "3 dm",
-      "5 dm"
+      "2 dm",
+      "4 dm"
      ],
      "was": "oberflaeche",
-     "wert": "62 dm²"
+     "wert": "40 dm²"
     },
-    "2 dm · 3 dm = 6 dm²",
-    "92 dm² + 62 dm² − 2 · 6 dm² = 142 dm²",
+    "2 dm · 2 dm = 4 dm²",
+    "52 dm² + 40 dm² − 2 · 4 dm² = 84 dm²",
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "142 dm²"
+     "wert": "84 dm²"
     }
    ],
    "heftaufgabe": true
@@ -119844,21 +119901,21 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Zwei gleiche Quader sind 5 cm lang, 5 cm breit und 2 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt.\nBerechne den Oberflächeninhalt des neuen Körpers.",
+   "text": "Zwei gleiche Quader sind 11 cm lang, 8 cm breit und 5 cm hoch. Sie werden genau aufeinander gestapelt und zusammengeklebt.\nBerechne den Oberflächeninhalt des neuen Körpers.",
    "groesse": "flaeche",
-   "loesung": 13000,
+   "loesung": 55600,
    "einheit": "cm²",
    "typischeFehler": [
     {
-     "wert": 18000,
+     "wert": 73200,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 15500,
+     "wert": 64400,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 9000,
+     "wert": 36600,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -119875,25 +119932,25 @@
     {
      "art": "quader",
      "kanten": [
-      "5 cm",
-      "5 cm",
-      "2 cm"
+      "11 cm",
+      "8 cm",
+      "5 cm"
      ],
      "was": "oberflaeche",
-     "wert": "90 cm²"
+     "wert": "366 cm²"
     },
-    "5 cm · 5 cm = 25 cm²",
-    "2 · 90 cm² − 2 · 25 cm² = 130 cm²",
-    "2 · 2 cm = 4 cm",
+    "11 cm · 8 cm = 88 cm²",
+    "2 · 366 cm² − 2 · 88 cm² = 556 cm²",
+    "2 · 5 cm = 10 cm",
     {
      "art": "quader",
      "kanten": [
-      "5 cm",
-      "5 cm",
-      "4 cm"
+      "11 cm",
+      "8 cm",
+      "10 cm"
      ],
      "was": "oberflaeche",
-     "wert": "130 cm²"
+     "wert": "556 cm²"
     }
    ]
   },
@@ -119906,27 +119963,27 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Der Körper ist aus Würfeln mit der Kantenlänge 2 cm gebaut.\nBestimme seinen Oberflächeninhalt.",
+   "text": "Der Körper ist aus Würfeln mit der Kantenlänge 3 cm gebaut.\nBestimme seinen Oberflächeninhalt.",
    "groesse": "flaeche",
-   "loesung": 11200,
+   "loesung": 19800,
    "einheit": "cm²",
    "typischeFehler": [
     {
-     "wert": 2800,
+     "wert": 2200,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 5600,
+     "wert": 6600,
      "fehlvorstellung": "volumen-waechst-wie-kante"
     },
     {
-     "wert": 19200,
+     "wert": 27000,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
    "hilfen": {
     "tipp": "Zähle die Quadrate außen, auch unten, hinten und links.",
-    "loesungsschritt": "Jedes Quadrat hat den Flächeninhalt 2 cm · 2 cm = 4 cm²."
+    "loesungsschritt": "Jedes Quadrat hat den Flächeninhalt 3 cm · 3 cm = 9 cm²."
    },
    "einheiten": [
     "cm",
@@ -119943,19 +120000,9 @@
       0
      ],
      [
-      0,
-      0,
-      1
-     ],
-     [
       1,
       0,
       0
-     ],
-     [
-      1,
-      0,
-      1
      ],
      [
       2,
@@ -119963,19 +120010,14 @@
       0
      ],
      [
+      2,
       0,
-      1,
-      0
-     ],
-     [
-      1,
-      1,
-      0
-     ],
-     [
-      1,
-      1,
       1
+     ],
+     [
+      2,
+      1,
+      0
      ]
     ]
    },
@@ -119983,10 +120025,10 @@
     {
      "art": "bild",
      "was": "aussen",
-     "wert": 28
+     "wert": 22
     },
-    "2 cm · 2 cm = 4 cm²",
-    "28 · 4 cm² = 112 cm²"
+    "3 cm · 3 cm = 9 cm²",
+    "22 · 9 cm² = 198 cm²"
    ]
   },
   {
@@ -119998,17 +120040,17 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 2 dm lang, 6 dm breit und 1 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht.\nRechne im Heft.\nBerechne die Fläche, die gestrichen wird.",
+   "text": "Ein Siegerpodest hat die Form einer Treppe mit drei Stufen. Jede Stufe ist 4 dm lang, 4 dm breit und 2 dm hoch. Das Podest wird außen gestrichen, nur die Unterseite nicht.\nRechne im Heft.\nBerechne die Fläche, die gestrichen wird.",
    "groesse": "flaeche",
-   "loesung": 960000,
+   "loesung": 1920000,
    "einheit": "dm²",
    "typischeFehler": [
     {
-     "wert": 1320000,
+     "wert": 2400000,
      "fehlvorstellung": "deckel-mitgerechnet"
     },
     {
-     "wert": 360000,
+     "wert": 480000,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -120030,67 +120072,67 @@
       "x": 0,
       "y": 0,
       "z": 0,
-      "a": 6,
-      "b": 6,
-      "c": 1
-     },
-     {
-      "x": 0,
-      "y": 0,
-      "z": 1,
-      "a": 4,
-      "b": 6,
-      "c": 1
+      "a": 12,
+      "b": 4,
+      "c": 2
      },
      {
       "x": 0,
       "y": 0,
       "z": 2,
-      "a": 2,
-      "b": 6,
-      "c": 1
+      "a": 8,
+      "b": 4,
+      "c": 2
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "a": 4,
+      "b": 4,
+      "c": 2
      }
     ],
     "masse": [
      {
       "von": [
-       4,
+       8,
        0,
        0
       ],
       "bis": [
-       6,
+       12,
        0,
        0
       ],
-      "t": "2 dm"
+      "t": "4 dm"
      },
      {
       "von": [
-       6,
-       6,
+       12,
+       4,
        0
       ],
       "bis": [
-       6,
-       6,
-       1
+       12,
+       4,
+       2
       ],
-      "t": "1 dm",
+      "t": "2 dm",
       "seite": "rechts"
      },
      {
       "von": [
        0,
        0,
-       3
+       6
       ],
       "bis": [
        0,
-       6,
-       3
+       4,
+       6
       ],
-      "t": "6 dm",
+      "t": "4 dm",
       "seite": "schraeg-links"
      }
     ]
@@ -120099,10 +120141,10 @@
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "132 dm²"
+     "wert": "240 dm²"
     },
-    "3 · 2 dm · 6 dm = 36 dm²",
-    "132 dm² − 36 dm² = 96 dm²"
+    "3 · 4 dm · 4 dm = 48 dm²",
+    "240 dm² − 48 dm² = 192 dm²"
    ],
    "heftaufgabe": true
   },
@@ -120115,25 +120157,25 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Noah klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader.\nKreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.",
+   "text": "Ali klebt einen Würfel mit der Kantenlänge 6 cm mit einer ganzen Fläche auf einen größeren Quader.\nKreuze an, um wie viel der Oberflächeninhalt des neuen Körpers kleiner ist als die Summe der beiden einzelnen Oberflächeninhalte.",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "72 cm²",
-     "richtig": true
-    },
-    {
-     "text": "36 cm²",
-     "richtig": false,
-     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
-    },
     {
      "text": "216 cm²",
      "richtig": false
     },
     {
+     "text": "72 cm²",
+     "richtig": true
+    },
+    {
      "text": "144 cm²",
      "richtig": false
+    },
+    {
+     "text": "36 cm²",
+     "richtig": false,
+     "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
    "hilfen": {
@@ -120160,24 +120202,25 @@
    "format": "groesse",
    "text": "Durch den Quader führt von vorne nach hinten ein Loch in Quaderform.\nBerechne den Oberflächeninhalt des Körpers. Die Innenflächen des Lochs gehören dazu.",
    "groesse": "flaeche",
-   "loesung": 19800,
+   "loesung": 25400,
    "einheit": "cm²",
    "typischeFehler": [
     {
-     "wert": 18000,
+     "wert": 21400,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 16800,
+     "wert": 20600,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 21000,
+     "wert": 26200,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
    "hilfen": {
-    "tipp": "Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu."
+    "tipp": "Vorne und hinten fehlt das Rechteck des Lochs. Dafür kommen innen vier Flächen dazu.",
+    "loesungsschritt": "Erster Schritt: 2 · 2 cm · 2 cm = 8 cm²."
    },
    "einheiten": [
     "cm",
@@ -120193,33 +120236,33 @@
       "x": 0,
       "y": 0,
       "z": 0,
-      "a": 6,
-      "b": 3,
+      "a": 7,
+      "b": 6,
+      "c": 1
+     },
+     {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "a": 7,
+      "b": 6,
       "c": 2
      },
      {
       "x": 0,
       "y": 0,
-      "z": 5,
-      "a": 6,
-      "b": 3,
-      "c": 3
-     },
-     {
-      "x": 0,
-      "y": 0,
-      "z": 2,
+      "z": 1,
       "a": 2,
-      "b": 3,
-      "c": 3
+      "b": 6,
+      "c": 2
      },
      {
       "x": 4,
       "y": 0,
-      "z": 2,
-      "a": 2,
-      "b": 3,
-      "c": 3
+      "z": 1,
+      "a": 3,
+      "b": 6,
+      "c": 2
      }
     ],
     "masse": [
@@ -120230,27 +120273,27 @@
        0
       ],
       "bis": [
-       6,
+       7,
        0,
+       0
+      ],
+      "t": "7 cm"
+     },
+     {
+      "von": [
+       7,
+       0,
+       0
+      ],
+      "bis": [
+       7,
+       6,
        0
       ],
       "t": "6 cm"
      },
      {
       "von": [
-       6,
-       0,
-       0
-      ],
-      "bis": [
-       6,
-       3,
-       0
-      ],
-      "t": "3 cm"
-     },
-     {
-      "von": [
        0,
        0,
        0
@@ -120258,21 +120301,21 @@
       "bis": [
        0,
        0,
-       8
+       5
       ],
-      "t": "8 cm",
+      "t": "5 cm",
       "seite": "links"
      },
      {
       "von": [
        2,
        0,
-       5
+       3
       ],
       "bis": [
        4,
        0,
-       5
+       3
       ],
       "t": "2 cm",
       "seite": "oben"
@@ -120281,14 +120324,14 @@
       "von": [
        2,
        0,
-       2
+       1
       ],
       "bis": [
        2,
        0,
-       5
+       3
       ],
-      "t": "3 cm",
+      "t": "2 cm",
       "seite": "links"
      }
     ]
@@ -120297,20 +120340,20 @@
     {
      "art": "quader",
      "kanten": [
+      "7 cm",
       "6 cm",
-      "3 cm",
-      "8 cm"
+      "5 cm"
      ],
      "was": "oberflaeche",
-     "wert": "180 cm²"
+     "wert": "214 cm²"
     },
-    "2 · 2 cm · 3 cm = 12 cm²",
-    "2 · 2 cm · 3 cm + 2 · 3 cm · 3 cm = 30 cm²",
-    "180 cm² − 12 cm² + 30 cm² = 198 cm²",
+    "2 · 2 cm · 2 cm = 8 cm²",
+    "2 · 2 cm · 6 cm + 2 · 2 cm · 6 cm = 48 cm²",
+    "214 cm² − 8 cm² + 48 cm² = 254 cm²",
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "198 cm²"
+     "wert": "254 cm²"
     }
    ]
   },
@@ -120325,15 +120368,15 @@
    "format": "groesse",
    "text": "Rechne im Heft.\nBerechne den Oberflächeninhalt des Körpers.",
    "groesse": "flaeche",
-   "loesung": 1580000,
+   "loesung": 1120000,
    "einheit": "dm²",
    "typischeFehler": [
     {
-     "wert": 1740000,
+     "wert": 1240000,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 1820000,
+     "wert": 1280000,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
@@ -120355,24 +120398,24 @@
       "y": 0,
       "z": 0,
       "a": 9,
-      "b": 3,
-      "c": 1
+      "b": 2,
+      "c": 2
      },
      {
       "x": 0,
       "y": 0,
-      "z": 1,
+      "z": 2,
       "a": 2,
-      "b": 3,
-      "c": 4
+      "b": 2,
+      "c": 2
      },
      {
       "x": 7,
       "y": 0,
-      "z": 1,
+      "z": 2,
       "a": 2,
-      "b": 3,
-      "c": 4
+      "b": 2,
+      "c": 2
      }
     ],
     "masse": [
@@ -120392,27 +120435,27 @@
      {
       "von": [
        9,
-       3,
+       2,
        0
       ],
       "bis": [
        9,
-       3,
-       1
+       2,
+       2
       ],
-      "t": "1 dm",
+      "t": "2 dm",
       "seite": "rechts"
      },
      {
       "von": [
        0,
        0,
-       5
+       4
       ],
       "bis": [
        2,
        0,
-       5
+       4
       ],
       "t": "2 dm",
       "seite": "unten"
@@ -120421,28 +120464,28 @@
       "von": [
        0,
        0,
-       1
+       2
       ],
       "bis": [
        0,
        0,
-       5
+       4
       ],
-      "t": "4 dm",
+      "t": "2 dm",
       "seite": "links"
      },
      {
       "von": [
        0,
        0,
-       5
+       4
       ],
       "bis": [
        0,
-       3,
-       5
+       2,
+       4
       ],
-      "t": "3 dm",
+      "t": "2 dm",
       "seite": "schraeg-links"
      }
     ]
@@ -120451,7 +120494,7 @@
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "158 dm²"
+     "wert": "112 dm²"
     }
    ],
    "heftaufgabe": true
@@ -120465,26 +120508,27 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Aus einem Würfel mit der Kantenlänge 9 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten.\nBestimme den Oberflächeninhalt des Restkörpers.",
+   "text": "Aus einem Würfel mit der Kantenlänge 4 cm wird an einer Ecke ein Würfel mit der Kantenlänge 1 cm herausgeschnitten.\nBestimme den Oberflächeninhalt des Restkörpers.",
    "groesse": "flaeche",
-   "loesung": 48600,
+   "loesung": 9600,
    "einheit": "cm²",
    "typischeFehler": [
     {
-     "wert": 48300,
+     "wert": 9300,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 48000,
+     "wert": 9000,
      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
     },
     {
-     "wert": 48900,
+     "wert": 9900,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     }
    ],
    "hilfen": {
-    "tipp": "An der Ecke fallen drei Quadrate weg. In der Lücke kommen drei gleich große Quadrate dazu."
+    "tipp": "An der Ecke fallen drei Quadrate weg. In der Lücke kommen drei gleich große Quadrate dazu.",
+    "loesungsschritt": "Erster Schritt: 1 cm · 1 cm = 1 cm²."
    },
    "einheiten": [
     "cm",
@@ -120495,15 +120539,15 @@
     {
      "art": "quader",
      "kanten": [
-      "9 cm",
-      "9 cm",
-      "9 cm"
+      "4 cm",
+      "4 cm",
+      "4 cm"
      ],
      "was": "oberflaeche",
-     "wert": "486 cm²"
+     "wert": "96 cm²"
     },
     "1 cm · 1 cm = 1 cm²",
-    "486 cm² − 3 · 1 cm² + 3 · 1 cm² = 486 cm²"
+    "96 cm² − 3 · 1 cm² + 3 · 1 cm² = 96 cm²"
    ]
   },
   {
@@ -120515,17 +120559,17 @@
     "probleme-loesen"
    ],
    "format": "luecken",
-   "text": "Im Heft: Aus 24 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten.\nKleinster Oberflächeninhalt: {{min}} cm²\nGrößter Oberflächeninhalt: {{max}} cm²",
+   "text": "Im Heft: Aus 16 Würfeln mit der Kantenlänge 1 cm werden Quader gebaut. Untersuche alle Möglichkeiten.\nKleinster Oberflächeninhalt: {{min}} cm²\nGrößter Oberflächeninhalt: {{max}} cm²",
    "luecken": {
     "min": {
-     "loesung": 52,
+     "loesung": 40,
      "typischeFehler": []
     },
     "max": {
-     "loesung": 98,
+     "loesung": 66,
      "typischeFehler": [
       {
-       "wert": 144,
+       "wert": 96,
        "fehlvorstellung": "klebeflaeche-mitgezaehlt"
       }
      ]
@@ -120537,9 +120581,9 @@
    "nachweis": [
     {
      "art": "alleQuader",
-     "volumen": 24,
-     "min": 52,
-     "max": 98
+     "volumen": 16,
+     "min": 40,
+     "max": 66
     }
    ],
    "heftaufgabe": true
@@ -120555,24 +120599,25 @@
    "format": "groesse",
    "text": "Berechne den Oberflächeninhalt des Körpers.",
    "groesse": "flaeche",
-   "loesung": 1010000,
+   "loesung": 890000,
    "einheit": "dm²",
    "typischeFehler": [
     {
-     "wert": 1090000,
+     "wert": 1010000,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 1050000,
+     "wert": 950000,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "wert": 730000,
+     "wert": 540000,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Die Fläche, an der die beiden Quader zusammenstoßen, gehört nicht zum Oberflächeninhalt."
+    "tipp": "Die Fläche, an der die beiden Quader zusammenstoßen, gehört nicht zum Oberflächeninhalt.",
+    "loesungsschritt": "Erster Schritt: 5 dm − 1,5 dm = 3,5 dm."
    },
    "einheiten": [
     "dm",
@@ -120588,16 +120633,16 @@
       "x": 0,
       "y": 0,
       "z": 0,
-      "a": 7,
-      "b": 2,
-      "c": 2.5
+      "a": 5,
+      "b": 3,
+      "c": 1.5
      },
      {
       "x": 0,
       "y": 0,
-      "z": 2.5,
+      "z": 1.5,
       "a": 2,
-      "b": 2,
+      "b": 3,
       "c": 3.5
      }
     ],
@@ -120609,50 +120654,50 @@
        0
       ],
       "bis": [
-       7,
+       5,
        0,
        0
       ],
-      "t": "7 dm"
+      "t": "5 dm"
      },
      {
       "von": [
        0,
        0,
-       6
+       5
       ],
       "bis": [
        0,
-       2,
-       6
+       3,
+       5
       ],
-      "t": "2 dm",
+      "t": "3 dm",
       "seite": "schraeg-links"
      },
      {
       "von": [
-       7,
-       2,
+       5,
+       3,
        0
       ],
       "bis": [
-       7,
-       2,
-       2.5
+       5,
+       3,
+       1.5
       ],
-      "t": "2,5 dm",
+      "t": "1,5 dm",
       "seite": "rechts"
      },
      {
       "von": [
        0,
        0,
-       6
+       5
       ],
       "bis": [
        2,
        0,
-       6
+       5
       ],
       "t": "2 dm",
       "seite": "unten"
@@ -120666,41 +120711,41 @@
       "bis": [
        0,
        0,
-       6
+       5
       ],
-      "t": "6 dm",
+      "t": "5 dm",
       "seite": "links"
      }
     ]
    },
    "nachweis": [
-    "6 dm − 2,5 dm = 3,5 dm",
+    "5 dm − 1,5 dm = 3,5 dm",
     {
      "art": "quader",
      "kanten": [
-      "7 dm",
-      "2 dm",
-      "2,5 dm"
+      "5 dm",
+      "3 dm",
+      "1,5 dm"
      ],
      "was": "oberflaeche",
-     "wert": "73 dm²"
+     "wert": "54 dm²"
     },
     {
      "art": "quader",
      "kanten": [
       "2 dm",
-      "2 dm",
+      "3 dm",
       "3,5 dm"
      ],
      "was": "oberflaeche",
-     "wert": "36 dm²"
+     "wert": "47 dm²"
     },
-    "2 dm · 2 dm = 4 dm²",
-    "73 dm² + 36 dm² − 2 · 4 dm² = 101 dm²",
+    "2 dm · 3 dm = 6 dm²",
+    "54 dm² + 47 dm² − 2 · 6 dm² = 89 dm²",
     {
      "art": "bild",
      "was": "oberflaeche",
-     "wert": "101 dm²"
+     "wert": "89 dm²"
     }
    ]
   },
@@ -120713,25 +120758,25 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Zwei gleiche Quader mit den Kanten 6 cm, 4 cm und 1 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben.\nKreuze die Fläche an, an der geklebt wird.",
+   "text": "Zwei gleiche Quader mit den Kanten 7 cm, 5 cm und 4 cm werden an einer ganzen Fläche zusammengeklebt. Der neue Körper soll einen möglichst kleinen Oberflächeninhalt haben.\nKreuze die Fläche an, an der geklebt wird.",
    "mehrfach": false,
    "optionen": [
+    {
+     "text": "die Fläche mit 28 cm²",
+     "richtig": false
+    },
     {
      "text": "Das ist egal, der Oberflächeninhalt ist immer gleich.",
      "richtig": false,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "text": "die Fläche mit 4 cm²",
+     "text": "die Fläche mit 20 cm²",
      "richtig": false,
      "fehlvorstellung": "klebeflaeche-mitgezaehlt"
     },
     {
-     "text": "die Fläche mit 6 cm²",
-     "richtig": false
-    },
-    {
-     "text": "die Fläche mit 24 cm²",
+     "text": "die Fläche mit 35 cm²",
      "richtig": true
     }
    ],
@@ -120739,9 +120784,9 @@
     "tipp": "Die Klebefläche verschwindet zweimal. Je größer sie ist, desto mehr Oberfläche fällt weg."
    },
    "nachweis": [
-    "6 cm · 4 cm = 24 cm²",
-    "6 cm · 1 cm = 6 cm²",
-    "4 cm · 1 cm = 4 cm²",
+    "7 cm · 5 cm = 35 cm²",
+    "7 cm · 4 cm = 28 cm²",
+    "5 cm · 4 cm = 20 cm²",
     {
      "art": "extrem",
      "was": "groesste"
@@ -125043,7 +125088,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ziehe zuerst die Anmeldung ab und teile dann durch den Monatsbeitrag."
+    "tipp": "Ziehe zuerst die Anmeldung ab und teile dann durch den Monatsbeitrag.",
+    "loesungsschritt": "Erster Schritt: 66 € − 10 € = 56 €."
    },
    "nachweis": [
     "66 € − 10 € = 56 €",
@@ -126788,7 +126834,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte den Quotienten. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte den Quotienten. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 5,50 € : 2 = 2,75 €."
    },
    "bild": {
     "art": "wertetabellen",
@@ -139657,7 +139704,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 2 · 12 = 24."
    },
    "bild": {
     "art": "wertetabellen",
@@ -140014,7 +140062,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 30 · 6 = 180."
    },
    "bild": {
     "art": "wertetabellen",
@@ -140517,7 +140566,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 2 · 12 = 24."
    },
    "bild": {
     "art": "wertetabellen",
@@ -140906,7 +140956,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab."
+    "tipp": "Berechne für jede Spalte das Produkt. Eine Spalte weicht ab.",
+    "loesungsschritt": "Erster Schritt: 3 · 8 = 24."
    },
    "bild": {
     "art": "wertetabellen",
@@ -141239,7 +141290,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert."
+    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert.",
+    "loesungsschritt": "Erster Schritt: 6 + 2 = 8."
    },
    "nachweis": [
     "6 + 2 = 8",
@@ -141480,7 +141532,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert."
+    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert.",
+    "loesungsschritt": "Erster Schritt: 3 + 5 = 8."
    },
    "nachweis": [
     "3 + 5 = 8",
@@ -142135,7 +142188,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert."
+    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert.",
+    "loesungsschritt": "Erster Schritt: 3 + 3 = 6."
    },
    "nachweis": [
     "3 + 3 = 6",
@@ -142216,7 +142270,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert."
+    "tipp": "Bestimme zuerst die neue Anzahl. Rechne dann mit dem Dreisatz und vergleiche mit dem alten Wert.",
+    "loesungsschritt": "Erster Schritt: 3 + 3 = 6."
    },
    "nachweis": [
     "3 + 3 = 6",
@@ -152201,7 +152256,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Neu sind die Anzahl und die Gesamtzahl größer."
+    "tipp": "Neu sind die Anzahl und die Gesamtzahl größer.",
+    "loesungsschritt": "Erster Schritt: 10 + 5 = 15."
    },
    "nachweis": [
     "10 + 5 = 15",
@@ -162520,7 +162576,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Null liegt genau in der Mitte zwischen den beiden Zahlen."
+    "tipp": "Die Null liegt genau in der Mitte zwischen den beiden Zahlen.",
+    "loesungsschritt": "Erster Schritt: 70 : 2 = 35."
    },
    "nachweis": [
     "70 : 2 = 35",
@@ -168263,7 +168320,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst, um wie viel Grad die Temperatur insgesamt fällt."
+    "tipp": "Bestimme zuerst, um wie viel Grad die Temperatur insgesamt fällt.",
+    "loesungsschritt": "Erster Schritt: 23 − 18 = 5."
    },
    "nachweis": [
     "23 − 18 = 5",
@@ -173135,7 +173193,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm."
+    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm.",
+    "loesungsschritt": "Erster Schritt: 10 dm = 100 cm."
    },
    "einheiten": [
     "cm²",
@@ -173260,7 +173319,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm²."
+    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm².",
+    "loesungsschritt": "Erster Schritt: 80 cm · 80 cm : 2 = 3200 cm²."
    },
    "einheiten": [
     "dm²",
@@ -173576,7 +173636,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht."
+    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht.",
+    "loesungsschritt": "Erster Schritt: 9 m · 4 m : 2 = 18 m²."
    },
    "nachweis": [
     "9 m · 4 m : 2 = 18 m²",
@@ -174308,7 +174369,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 35 cm² = 70 cm²."
    },
    "einheiten": [
     "cm",
@@ -174412,7 +174474,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 96 dm² = 192 dm²."
    },
    "einheiten": [
     "dm",
@@ -174605,7 +174668,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 10 m² = 20 m²."
    },
    "einheiten": [
     "m",
@@ -174646,7 +174710,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 47,5 cm² = 95 cm²."
    },
    "einheiten": [
     "cm",
@@ -174741,7 +174806,8 @@
    "einheit": "cm",
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 22,5 cm² = 45 cm²."
    },
    "einheiten": [
     "cm",
@@ -174841,7 +174907,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 19,5 dm² = 39 dm²."
    },
    "einheiten": [
     "dm",
@@ -174894,7 +174961,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts."
+    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts.",
+    "loesungsschritt": "Erster Schritt: 20 dm² = 2000 cm²."
    },
    "einheiten": [
     "cm",
@@ -175206,7 +175274,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl."
+    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl.",
+    "loesungsschritt": "Erster Schritt: 16 cm · 6 cm : 2 = 48 cm²."
    },
    "einheiten": [
     "dm²",
@@ -175252,7 +175321,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 7,5 m² = 15 m²."
    },
    "einheiten": [
     "m",
@@ -175297,7 +175367,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die bekannte Länge.",
+    "loesungsschritt": "Erster Schritt: 2 · 42 m² = 84 m²."
    },
    "einheiten": [
     "m",
@@ -176899,7 +176970,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm."
+    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm.",
+    "loesungsschritt": "Erster Schritt: 6 dm = 60 cm."
    },
    "einheiten": [
     "cm²",
@@ -177032,7 +177104,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm²."
+    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm².",
+    "loesungsschritt": "Erster Schritt: 60 cm · 40 cm = 2400 cm²."
    },
    "einheiten": [
     "dm²",
@@ -177364,7 +177437,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht."
+    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht.",
+    "loesungsschritt": "Erster Schritt: 12 m · 8 m = 96 m²."
    },
    "nachweis": [
     "12 m · 8 m = 96 m²",
@@ -178764,7 +178838,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts."
+    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts.",
+    "loesungsschritt": "Erster Schritt: 104 dm² = 10 400 cm²."
    },
    "einheiten": [
     "cm",
@@ -179222,7 +179297,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl."
+    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl.",
+    "loesungsschritt": "Erster Schritt: 18 cm · 8 cm = 144 cm²."
    },
    "einheiten": [
     "dm²",
@@ -181032,7 +181108,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm."
+    "tipp": "Die Längen haben verschiedene Einheiten. Wandle zuerst alles in cm um: 1 dm = 10 cm.",
+    "loesungsschritt": "Erster Schritt: 6,5 dm = 65 cm."
    },
    "einheiten": [
     "cm²",
@@ -181166,7 +181243,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm²."
+    "tipp": "Rechne zuerst in cm². Wandle dann um: 100 cm² = 1 dm².",
+    "loesungsschritt": "Erster Schritt: (170 cm + 70 cm) · 60 cm : 2 = 7200 cm²."
    },
    "einheiten": [
     "dm²",
@@ -181530,7 +181608,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht."
+    "tipp": "Berechne zuerst den Flächeninhalt. Teile ihn dann durch die Fläche, für die ein Stück reicht.",
+    "loesungsschritt": "Erster Schritt: (13 m + 8 m) · 4 m : 2 = 42 m²."
    },
    "nachweis": [
     "(13 m + 8 m) · 4 m : 2 = 42 m²",
@@ -182332,7 +182411,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 132 cm² = 264 cm²."
    },
    "einheiten": [
     "cm",
@@ -182448,7 +182528,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 16,5 dm² = 33 dm²."
    },
    "einheiten": [
     "dm",
@@ -182662,7 +182743,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 44 m² = 88 m²."
    },
    "einheiten": [
     "m",
@@ -182705,7 +182787,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 66 cm² = 132 cm²."
    },
    "einheiten": [
     "cm",
@@ -182825,7 +182908,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 175,5 cm² = 351 cm²."
    },
    "einheiten": [
     "cm",
@@ -182941,7 +183025,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 18,75 dm² = 37,5 dm²."
    },
    "einheiten": [
     "dm",
@@ -182996,7 +183081,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts."
+    "tipp": "Wandle zuerst den Flächeninhalt in cm² um: 1 dm² = 100 cm². Rechne dann rückwärts.",
+    "loesungsschritt": "Erster Schritt: 92 dm² = 9200 cm²."
    },
    "einheiten": [
     "cm",
@@ -183339,7 +183425,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl."
+    "tipp": "Berechne zuerst den Flächeninhalt von einem Stück. Nimm ihn dann mal die Anzahl.",
+    "loesungsschritt": "Erster Schritt: (32 cm + 8 cm) · 12 cm : 2 = 240 cm²."
    },
    "einheiten": [
     "dm²",
@@ -183382,7 +183469,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 171 m² = 342 m²."
    },
    "einheiten": [
     "m",
@@ -183425,7 +183513,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c."
+    "tipp": "Rechne rückwärts: Verdopple zuerst den Flächeninhalt. Teile dann durch die Höhe oder durch a + c.",
+    "loesungsschritt": "Erster Schritt: 2 · 78 m² = 156 m²."
    },
    "einheiten": [
     "m",
@@ -184083,7 +184172,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Umfang ist u = π · d. Der Durchmesser ist doppelt so lang wie der Radius."
+    "tipp": "Der Umfang ist u = π · d. Der Durchmesser ist doppelt so lang wie der Radius.",
+    "loesungsschritt": "Erster Schritt: 2 · 2 m = 4 m."
    },
    "einheiten": [
     "m",
@@ -184266,7 +184356,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Umfang ist u = π · d. Der Durchmesser ist doppelt so lang wie der Radius."
+    "tipp": "Der Umfang ist u = π · d. Der Durchmesser ist doppelt so lang wie der Radius.",
+    "loesungsschritt": "Erster Schritt: 2 · 1,5 m = 3 m."
    },
    "einheiten": [
     "m",
@@ -184450,7 +184541,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: d = u : π. Der Radius ist die Hälfte vom Durchmesser."
+    "tipp": "Rechne rückwärts: d = u : π. Der Radius ist die Hälfte vom Durchmesser.",
+    "loesungsschritt": "Erster Schritt: 37,68 m : 3,14 = 12 m."
    },
    "einheiten": [
     "m",
@@ -184499,7 +184591,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst um: 100 cm = 1 m. Rechne dann u = π · d."
+    "tipp": "Wandle zuerst um: 100 cm = 1 m. Rechne dann u = π · d.",
+    "loesungsschritt": "Erster Schritt: 100 cm = 1 m."
    },
    "einheiten": [
     "m",
@@ -184545,7 +184638,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Bogen ist die Hälfte vom Umfang: Rechne u = π · d und teile durch 2."
+    "tipp": "Der Bogen ist die Hälfte vom Umfang: Rechne u = π · d und teile durch 2.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 70 cm = 219,8 cm."
    },
    "einheiten": [
     "cm",
@@ -184634,7 +184728,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bei einer Umdrehung rollt das Rad einmal seinen Umfang weit."
+    "tipp": "Bei einer Umdrehung rollt das Rad einmal seinen Umfang weit.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 40 cm = 125,6 cm."
    },
    "einheiten": [
     "m",
@@ -184808,7 +184903,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: d = u : π. Wandle dann in cm um."
+    "tipp": "Rechne rückwärts: d = u : π. Wandle dann in cm um.",
+    "loesungsschritt": "Erster Schritt: 1,57 m : 3,14 = 0,5 m."
    },
    "einheiten": [
     "cm",
@@ -184854,7 +184950,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Zaun ist ein größerer Kreis. Sein Durchmesser ist auf beiden Seiten um den Abstand länger."
+    "tipp": "Der Zaun ist ein größerer Kreis. Sein Durchmesser ist auf beiden Seiten um den Abstand länger.",
+    "loesungsschritt": "Erster Schritt: 2 m + 2 · 1 m = 4 m."
    },
    "einheiten": [
     "m",
@@ -184897,7 +184994,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Umfang. Teile dann die Strecke durch den Umfang."
+    "tipp": "Berechne zuerst den Umfang. Teile dann die Strecke durch den Umfang.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 1 m = 3,14 m."
    },
    "nachweis": [
     "3,14 · 1 m = 3,14 m",
@@ -185266,7 +185364,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser."
+    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 1 cm · 1 cm = 3,14 cm²."
    },
    "einheiten": [
     "cm²",
@@ -185563,7 +185662,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser."
+    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser.",
+    "loesungsschritt": "Erster Schritt: 10 cm : 2 = 5 cm."
    },
    "einheiten": [
     "cm²",
@@ -185753,7 +185853,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser."
+    "tipp": "Der Flächeninhalt ist A = π · r · r. Der Radius ist halb so lang wie der Durchmesser.",
+    "loesungsschritt": "Erster Schritt: 20 cm : 2 = 10 cm."
    },
    "einheiten": [
     "cm²",
@@ -185861,7 +185962,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst den Radius um: 10 cm = 1 dm. Rechne dann A = π · r · r."
+    "tipp": "Wandle zuerst den Radius um: 10 cm = 1 dm. Rechne dann A = π · r · r.",
+    "loesungsschritt": "Erster Schritt: 30 cm = 3 dm."
    },
    "einheiten": [
     "dm²",
@@ -185911,7 +186013,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst den ganzen Kreis: A = π · r · r. Der Halbkreis ist die Hälfte davon."
+    "tipp": "Rechne zuerst den ganzen Kreis: A = π · r · r. Der Halbkreis ist die Hälfte davon.",
+    "loesungsschritt": "Erster Schritt: 4 cm : 2 = 2 cm."
    },
    "einheiten": [
     "cm²",
@@ -185995,7 +186098,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst den ganzen Kreis: A = π · r · r. Der Viertelkreis ist ein Viertel davon."
+    "tipp": "Rechne zuerst den ganzen Kreis: A = π · r · r. Der Viertelkreis ist ein Viertel davon.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 6 m · 6 m = 113,04 m²."
    },
    "einheiten": [
     "m²",
@@ -186181,7 +186285,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne den großen Kreis und den kleinen Kreis aus. Ziehe dann den kleinen vom großen ab."
+    "tipp": "Rechne den großen Kreis und den kleinen Kreis aus. Ziehe dann den kleinen vom großen ab.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 6 cm · 6 cm = 113,04 cm²."
    },
    "einheiten": [
     "cm²",
@@ -186482,7 +186587,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Teile durch 3,14. Suche die Zahl, die mit sich selbst multipliziert das Ergebnis gibt: Das ist der Radius. Verdopple ihn."
+    "tipp": "Teile durch 3,14. Suche die Zahl, die mit sich selbst multipliziert das Ergebnis gibt: Das ist der Radius. Verdopple ihn.",
+    "loesungsschritt": "Erster Schritt: 28,26 m² : 3,14 = 9 m²."
    },
    "einheiten": [
     "m",
@@ -187818,7 +187924,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 9 cm · 5 cm = 45 cm²."
    },
    "einheiten": [
     "cm²",
@@ -188248,7 +188355,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 8 cm · 8 cm = 64 cm²."
    },
    "einheiten": [
     "cm²",
@@ -188658,7 +188766,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 4 m · 6 m = 24 m²."
    },
    "einheiten": [
     "m²",
@@ -188902,7 +189011,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 2 cm = 12 cm²."
    },
    "einheiten": [
     "cm²",
@@ -189108,7 +189218,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 3 cm · 2,5 cm = 7,5 cm²."
    },
    "einheiten": [
     "cm²",
@@ -189314,7 +189425,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 4 dm · 4 dm = 16 dm²."
    },
    "einheiten": [
     "dm²",
@@ -189558,7 +189670,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst das Rechteck. Ziehe es vom ganzen Flächeninhalt ab: Das ist das Dreieck. Rechne dann rückwärts."
+    "tipp": "Berechne zuerst das Rechteck. Ziehe es vom ganzen Flächeninhalt ab: Das ist das Dreieck. Rechne dann rückwärts.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 4 cm = 24 cm²."
    },
    "einheiten": [
     "cm",
@@ -189765,7 +189878,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 3,5 dm · 2 dm = 7 dm²."
    },
    "einheiten": [
     "dm²",
@@ -190395,7 +190509,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 60 cm · 40 cm = 2400 cm²."
    },
    "einheiten": [
     "dm²",
@@ -191002,7 +191117,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 4 m · 4 m = 16 m²."
    },
    "einheiten": [
     "m²",
@@ -191206,7 +191322,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst den Flächeninhalt der ganzen Wand. Teile dann durch die Fläche, für die ein Eimer reicht."
+    "tipp": "Berechne zuerst den Flächeninhalt der ganzen Wand. Teile dann durch die Fläche, für die ein Eimer reicht.",
+    "loesungsschritt": "Erster Schritt: 8 m · 7 m = 56 m²."
    },
    "bild": {
     "art": "vieleck",
@@ -191408,7 +191525,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 7 dm · 4 dm = 28 dm²."
    },
    "einheiten": [
     "dm²",
@@ -192610,7 +192728,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 4 cm · 2 cm = 8 cm²."
    },
    "einheiten": [
     "cm²",
@@ -192745,7 +192864,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 10 dm · 3 dm = 30 dm²."
    },
    "einheiten": [
     "dm²",
@@ -193092,7 +193212,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 8 cm · 8 cm = 64 cm²."
    },
    "einheiten": [
     "cm²",
@@ -193411,7 +193532,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 6 cm · 4 cm = 24 cm²."
    },
    "einheiten": [
     "cm²",
@@ -193606,7 +193728,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 5 m · 4 m = 20 m²."
    },
    "einheiten": [
     "m²",
@@ -193811,7 +193934,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 8 dm · 2,5 dm = 20 dm²."
    },
    "einheiten": [
     "dm²",
@@ -193984,7 +194108,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 12 cm · 12 cm = 144 cm²."
    },
    "einheiten": [
     "cm²",
@@ -194147,7 +194272,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 3 cm · 3,5 cm = 10,5 cm²."
    },
    "einheiten": [
     "cm²",
@@ -194358,7 +194484,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 10 dm · 7 dm = 70 dm²."
    },
    "einheiten": [
     "dm²",
@@ -194565,7 +194692,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 3,5 cm · 6 cm = 21 cm²."
    },
    "einheiten": [
     "cm²",
@@ -194741,7 +194869,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Rand besteht aus zwei geraden Strecken und zwei Halbkreisbögen. Die zwei Bögen sind zusammen ein ganzer Kreis."
+    "tipp": "Der Rand besteht aus zwei geraden Strecken und zwei Halbkreisbögen. Die zwei Bögen sind zusammen ein ganzer Kreis.",
+    "loesungsschritt": "Erster Schritt: 3,14 · 8 m = 25,12 m."
    },
    "einheiten": [
     "m",
@@ -195299,7 +195428,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere."
+    "tipp": "Zerlege die Figur in Teile, die du berechnen kannst. Rechne jeden Teil aus und addiere.",
+    "loesungsschritt": "Erster Schritt: 8 dm · 8 dm = 64 dm²."
    },
    "einheiten": [
     "dm²",
@@ -195476,7 +195606,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 7 m · 5 m = 35 m²."
    },
    "einheiten": [
     "m²",
@@ -195534,7 +195665,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt."
+    "tipp": "Rechne zuerst die ganze Fläche aus. Ziehe dann ab, was fehlt.",
+    "loesungsschritt": "Erster Schritt: 40 cm · 40 cm = 1600 cm²."
    },
    "einheiten": [
     "dm²",

@@ -203,6 +203,8 @@ function pruefeRoh(aufgabe, eingabe) {
       // Klasse 6, Kapitel 8 (ADR 0058): Datensatz erfinden. Jede Zahlenreihe mit den verlangten Kenngrößen ist richtig.
       if (aufgabe.datensatz) return pruefeDatensatz(aufgabe, eingabe);
       // Klasse 6, Kapitel 6 (ADR 0049): Bei `reihenfolgeEgal` dürfen die Zahlen dieser Lücken in beliebiger Reihenfolge stehen (die drei Kanten eines Quaders).
+      // Version 0.91 (Audit L013): In einer Stellentafel des Zweiersystems gibt es nur die Ziffern 0 und 1.
+      if (aufgabe.nachweis?.some((n) => n?.art === 'tafel' && n.basis === 2) && Object.values(eingabe ?? {}).some((w) => /[2-9]/.test(String(w ?? '')))) return { richtig: false, fehlvorstellung: 'dual-ziffer' };
       const frei = aufgabe.reihenfolgeEgal ?? [];
       const ist = frei.map((n) => leseZahl(eingabe?.[n])).sort((x, y) => x - y), soll = frei.map((n) => aufgabe.luecken[n].loesung).sort((x, y) => x - y);
       const ein = frei.length && ist.every((w, i) => w === soll[i]) ? { ...eingabe, ...Object.fromEntries(frei.map((n) => [n, String(aufgabe.luecken[n].loesung)])) } : eingabe;

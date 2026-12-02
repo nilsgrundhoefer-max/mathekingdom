@@ -473,6 +473,11 @@
    "hinweis": "Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16.",
    "kind": "Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16."
   },
+  "dual-ziffer": {
+   "beschreibung": "Schreibt im Zweiersystem eine Ziffer größer als 1.",
+   "hinweis": "Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0.",
+   "kind": "Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1."
+  },
   "dual-umgedreht": {
    "beschreibung": "Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge.",
    "hinweis": "Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem.",
@@ -18761,7 +18766,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die beiden Tage jeweils zusammen."
+    "tipp": "Rechne zuerst die beiden Tage jeweils zusammen.",
+    "loesungsschritt": "Erster Schritt: 1100 + 1800 = 2900."
    },
    "bild": {
     "art": "saeulen",
@@ -18947,7 +18953,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die beiden anderen zusammen."
+    "tipp": "Rechne zuerst die beiden anderen zusammen.",
+    "loesungsschritt": "Erster Schritt: 12 + 8 = 20."
    },
    "daten": {
     "kopf": [
@@ -23524,7 +23531,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Teilstriche dazwischen teilen die Strecke in einen Schritt mehr, als es Teilstriche sind."
+    "tipp": "Die Teilstriche dazwischen teilen die Strecke in einen Schritt mehr, als es Teilstriche sind.",
+    "loesungsschritt": "Erster Schritt: 425000 − 300000 = 125000."
    },
    "nachweis": [
     "425000 − 300000 = 125000",
@@ -31058,7 +31066,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Überlege, was mit den Fans geschieht, die nach den vollen Bussen übrig bleiben."
+    "tipp": "Überlege, was mit den Fans geschieht, die nach den vollen Bussen übrig bleiben.",
+    "loesungsschritt": "Erster Schritt: 1139 : 45 = 25 Rest 14."
    },
    "nachweis": [
     "1139 : 45 = 25 Rest 14",
@@ -32679,7 +32688,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne die dichten und die dünnen Felder getrennt hoch und addiere dann."
+    "tipp": "Rechne die dichten und die dünnen Felder getrennt hoch und addiere dann.",
+    "loesungsschritt": "Erster Schritt: 4 · 30 = 120."
    },
    "nachweis": [
     "4 · 30 = 120",
@@ -32872,7 +32882,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst, wie viele Quadratmeter der Platz hat. Jeder Quadratmeter ist dann ein Feld deines Rasters."
+    "tipp": "Bestimme zuerst, wie viele Quadratmeter der Platz hat. Jeder Quadratmeter ist dann ein Feld deines Rasters.",
+    "loesungsschritt": "Erster Schritt: 50 · 25 = 1250."
    },
    "nachweis": [
     "50 · 25 = 1250",
@@ -36458,7 +36469,7 @@
    },
    "hilfen": {
     "tipp": "Die Stellenwerte von links: 128, 64, 32, 16, 8, 4, 2, 1. Passt ein Stellenwert, schreibst du 1 und rechnest mit dem Rest weiter.",
-    "loesungsschritt": "152 − 128 = 24"
+    "loesungsschritt": "152 − 128 = 24, 24 − 16 = 8, 8 − 8 = 0."
    },
    "nachweis": [
     {
@@ -41111,7 +41122,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die gesuchte Zahl und die Differenz ergeben zusammen 100."
+    "tipp": "Die gesuchte Zahl und die Differenz ergeben zusammen 100.",
+    "loesungsschritt": "Erster Schritt: 100 − 42 = 58."
    },
    "nachweis": [
     "100 − 42 = 58",
@@ -41887,7 +41899,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Alle drei Summanden liegen knapp unter derselben glatten Zahl."
+    "tipp": "Alle drei Summanden liegen knapp unter derselben glatten Zahl.",
+    "loesungsschritt": "Erster Schritt: 997 + 998 + 999 = 2994."
    },
    "nachweis": [
     "997 + 998 + 999 = 2994",
@@ -42054,7 +42067,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bilde Paare, die sich gegenseitig ausgleichen."
+    "tipp": "Bilde Paare, die sich gegenseitig ausgleichen.",
+    "loesungsschritt": "Erster Schritt: 79 + 81 + 78 + 82 + 77 + 83 = 480."
    },
    "nachweis": [
     "79 + 81 + 78 + 82 + 77 + 83 = 480",
@@ -42079,7 +42093,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wird eine Zahl subtrahiert statt addiert, sinkt das Ergebnis um das Doppelte dieser Zahl."
+    "tipp": "Wird eine Zahl subtrahiert statt addiert, sinkt das Ergebnis um das Doppelte dieser Zahl.",
+    "loesungsschritt": "Erster Schritt: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45."
    },
    "nachweis": [
     "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45",
@@ -42755,7 +42770,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst die Summe und die Differenz getrennt."
+    "tipp": "Berechne zuerst die Summe und die Differenz getrennt.",
+    "loesungsschritt": "Erster Schritt: 260 + 517 = 777."
    },
    "nachweis": [
     "260 + 517 = 777",
@@ -45891,7 +45907,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Probe müsste den ersten Summanden ergeben. Vergleiche."
+    "tipp": "Die Probe müsste den ersten Summanden ergeben. Vergleiche.",
+    "loesungsschritt": "Erster Schritt: 4477 + 3237 = 7714."
    },
    "nachweis": [
     "4477 + 3237 = 7714",
@@ -45966,7 +45983,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Probe zieht von der Summe einen Summanden ab und liefert den anderen."
+    "tipp": "Die Probe zieht von der Summe einen Summanden ab und liefert den anderen.",
+    "loesungsschritt": "Erster Schritt: 5000 − 1899 = 3101."
    },
    "nachweis": [
     "5000 − 1899 = 3101",
@@ -46862,7 +46880,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne die Kosten für Erwachsene, Kinder und Eis getrennt."
+    "tipp": "Berechne die Kosten für Erwachsene, Kinder und Eis getrennt.",
+    "loesungsschritt": "Erster Schritt: 2 · 10 = 20."
    },
    "einheit": "€",
    "nachweis": [
@@ -46935,7 +46954,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Drücke alle drei Anzahlen durch die Anzahl von Dana aus."
+    "tipp": "Drücke alle drei Anzahlen durch die Anzahl von Dana aus.",
+    "loesungsschritt": "Erster Schritt: 26 + 11 = 37."
    },
    "nachweis": [
     "26 + 11 = 37",
@@ -47733,7 +47753,8 @@
    "loesung": 56,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Die Differenz gibt an, wie weit Minuend und Subtrahend auseinanderliegen."
+    "tipp": "Die Differenz gibt an, wie weit Minuend und Subtrahend auseinanderliegen.",
+    "loesungsschritt": "Erster Schritt: 100 + 56 = 156."
    },
    "nachweis": [
     {
@@ -49733,7 +49754,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Mache jede Subtraktion rückgängig."
+    "tipp": "Rechne rückwärts: Mache jede Subtraktion rückgängig.",
+    "loesungsschritt": "Erster Schritt: 800 + 165 + 400 + 115 = 1480."
    },
    "nachweis": [
     "800 + 165 + 400 + 115 = 1480",
@@ -49834,7 +49856,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst, wie viel insgesamt subtrahiert wird."
+    "tipp": "Berechne zuerst, wie viel insgesamt subtrahiert wird.",
+    "loesungsschritt": "Erster Schritt: 510 − 120 − 120 = 270."
    },
    "nachweis": [
     "510 − 120 − 120 = 270",
@@ -50734,7 +50757,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Probe müsste den Minuenden ergeben. Vergleiche."
+    "tipp": "Die Probe müsste den Minuenden ergeben. Vergleiche.",
+    "loesungsschritt": "Erster Schritt: 8578 − 6586 = 1992."
    },
    "nachweis": [
     "8578 − 6586 = 1992",
@@ -50809,7 +50833,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Probe addiert Differenz und Subtrahend zum Minuenden."
+    "tipp": "Die Probe addiert Differenz und Subtrahend zum Minuenden.",
+    "loesungsschritt": "Erster Schritt: 4000 − 2197 = 1803."
    },
    "nachweis": [
     "4000 − 2197 = 1803",
@@ -51640,7 +51665,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst, was an der Kasse tatsächlich bezahlt wird."
+    "tipp": "Berechne zuerst, was an der Kasse tatsächlich bezahlt wird.",
+    "loesungsschritt": "Erster Schritt: 46 + 2 · 12 − 3 = 67."
    },
    "einheit": "€",
    "nachweis": [
@@ -51707,7 +51733,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst für jeden Tag die Seitenzahl."
+    "tipp": "Bestimme zuerst für jeden Tag die Seitenzahl.",
+    "loesungsschritt": "Erster Schritt: 20 + 10 = 30."
    },
    "einheit": "Seiten",
    "nachweis": [
@@ -52709,7 +52736,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Probiere alle Möglichkeiten: Die Klammer kann zwei oder drei Zahlen umfassen."
+    "tipp": "Probiere alle Möglichkeiten: Die Klammer kann zwei oder drei Zahlen umfassen.",
+    "loesungsschritt": "Erster Schritt: 100 − 50 − 30 − 10 = 10."
    },
    "nachweis": [
     "100 − 50 − 30 − 10 = 10",
@@ -53560,7 +53588,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst in einer Klammer, wie viele Personen tatsächlich mitfahren."
+    "tipp": "Berechne zuerst in einer Klammer, wie viele Personen tatsächlich mitfahren.",
+    "loesungsschritt": "Erster Schritt: 28 − 3 + 3 = 28."
    },
    "nachweis": [
     "28 − 3 + 3 = 28",
@@ -53680,7 +53709,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Nicht jede Angabe wird gebraucht. Die Klammer fasst alle Ausgaben zusammen."
+    "tipp": "Nicht jede Angabe wird gebraucht. Die Klammer fasst alle Ausgaben zusammen.",
+    "loesungsschritt": "Erster Schritt: 3 · 5 + 9 = 24."
    },
    "einheit": "€",
    "nachweis": [
@@ -55409,7 +55439,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner."
+    "tipp": "Bilde Paare mit gleicher Summe. Eine Zahl bleibt ohne Partner.",
+    "loesungsschritt": "Erster Schritt: 10 + 90 = 100."
    },
    "nachweis": [
     "10 + 90 = 100",
@@ -55481,7 +55512,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Fasse Subtrahenden zusammen, die sich zu vollen Hundertern ergänzen."
+    "tipp": "Fasse Subtrahenden zusammen, die sich zu vollen Hundertern ergänzen.",
+    "loesungsschritt": "Erster Schritt: 152 + 48 = 200."
    },
    "nachweis": [
     "152 + 48 = 200",
@@ -57235,7 +57267,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie kannst du das Teilen rückgängig machen?"
+    "tipp": "Wie kannst du das Teilen rückgängig machen?",
+    "loesungsschritt": "Erster Schritt: 7 · 6 = 42."
    },
    "nachweis": [
     "7 · 6 = 42",
@@ -57387,7 +57420,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Was kommt nach dem ersten Teilen heraus? Und was passiert, wenn du gleich durch 6 teilst?"
+    "tipp": "Was kommt nach dem ersten Teilen heraus? Und was passiert, wenn du gleich durch 6 teilst?",
+    "loesungsschritt": "Erster Schritt: 24 : 2 = 12."
    },
    "nachweis": [
     "24 : 2 = 12",
@@ -58248,7 +58282,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie viele Seiten sind es an einem Tag?"
+    "tipp": "Wie viele Seiten sind es an einem Tag?",
+    "loesungsschritt": "Erster Schritt: 3000 · 6 = 18000."
    },
    "einheit": "Seiten",
    "nachweis": [
@@ -59054,7 +59089,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie hängt 999 · 84 mit 1000 · 84 zusammen?"
+    "tipp": "Wie hängt 999 · 84 mit 1000 · 84 zusammen?",
+    "loesungsschritt": "Erster Schritt: 1000 · 84 = 84000."
    },
    "nachweis": [
     "1000 · 84 = 84000",
@@ -59084,7 +59120,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts. Was macht das Halbieren rückgängig?"
+    "tipp": "Rechne rückwärts. Was macht das Halbieren rückgängig?",
+    "loesungsschritt": "Erster Schritt: 47 · 2 = 94."
    },
    "nachweis": [
     "47 · 2 = 94",
@@ -59159,7 +59196,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche zwei Zahlen ergeben malgenommen genau 100?"
+    "tipp": "Welche zwei Zahlen ergeben malgenommen genau 100?",
+    "loesungsschritt": "Erster Schritt: 25 · 16 = 400."
    },
    "einheit": "Plätze",
    "nachweis": [
@@ -59855,7 +59893,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Fasse die beiden bekannten Faktoren zuerst zusammen."
+    "tipp": "Fasse die beiden bekannten Faktoren zuerst zusammen.",
+    "loesungsschritt": "Erster Schritt: 2 · 5 = 10."
    },
    "nachweis": [
     "2 · 5 = 10",
@@ -59881,7 +59920,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Gehe die Zahlen von 1 an der Reihe nach durch. Welche passen als erster Faktor?"
+    "tipp": "Gehe die Zahlen von 1 an der Reihe nach durch. Welche passen als erster Faktor?",
+    "loesungsschritt": "Erster Schritt: 6 · 8 = 48."
    },
    "nachweis": [
     "6 · 8 = 48",
@@ -61039,7 +61079,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Mache zuerst einen Überschlag, dann prüfe genau."
+    "tipp": "Mache zuerst einen Überschlag, dann prüfe genau.",
+    "loesungsschritt": "Erster Schritt: 23436 : 2604 = 9."
    },
    "nachweis": [
     "23436 : 2604 = 9",
@@ -61115,7 +61156,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Mache zuerst einen Überschlag, dann prüfe genau."
+    "tipp": "Mache zuerst einen Überschlag, dann prüfe genau.",
+    "loesungsschritt": "Erster Schritt: 29898 : 3322 = 9."
    },
    "nachweis": [
     "29898 : 3322 = 9",
@@ -62439,7 +62481,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Umkehraufgabe hilft dir."
+    "tipp": "Die Umkehraufgabe hilft dir.",
+    "loesungsschritt": "Erster Schritt: 5792 : 32 = 181."
    },
    "nachweis": [
     "5792 : 32 = 181",
@@ -63190,7 +63233,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie viel wurde beim Runden dazugegeben, und wie oft zählt das?"
+    "tipp": "Wie viel wurde beim Runden dazugegeben, und wie oft zählt das?",
+    "loesungsschritt": "Erster Schritt: 500 − 497 = 3."
    },
    "nachweis": [
     "500 − 497 = 3",
@@ -63218,7 +63262,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche Rechnung macht das Malnehmen rückgängig?"
+    "tipp": "Welche Rechnung macht das Malnehmen rückgängig?",
+    "loesungsschritt": "Erster Schritt: 7896 : 8 = 987."
    },
    "nachweis": [
     "7896 : 8 = 987",
@@ -63284,7 +63329,8 @@
    "loesung": 324,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Rechne beides aus und bilde den Unterschied."
+    "tipp": "Rechne beides aus und bilde den Unterschied.",
+    "loesungsschritt": "Erster Schritt: 40 · 70 = 2800."
    },
    "nachweis": [
     "40 · 70 = 2800",
@@ -65085,7 +65131,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche Gesetze verbinden die beiden Rechnungen?"
+    "tipp": "Welche Gesetze verbinden die beiden Rechnungen?",
+    "loesungsschritt": "Erster Schritt: (12 · 9) · 7 = 756."
    },
    "nachweis": [
     "(12 · 9) · 7 = 756",
@@ -65787,7 +65834,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche zwei Faktoren ergeben zusammen eine Stufenzahl?"
+    "tipp": "Welche zwei Faktoren ergeben zusammen eine Stufenzahl?",
+    "loesungsschritt": "Erster Schritt: 8 · 125 = 1000."
    },
    "nachweis": [
     "8 · 125 = 1000",
@@ -65813,7 +65861,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bilde Paare, die Stufenzahlen ergeben."
+    "tipp": "Bilde Paare, die Stufenzahlen ergeben.",
+    "loesungsschritt": "Erster Schritt: 4 · 25 = 100."
    },
    "nachweis": [
     "4 · 25 = 100",
@@ -67607,7 +67656,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne beide Potenzen einzeln."
+    "tipp": "Berechne beide Potenzen einzeln.",
+    "loesungsschritt": "Erster Schritt: 5⁴ = 625."
    },
    "nachweis": [
     "5⁴ = 625",
@@ -67660,7 +67710,8 @@
    "loesung": 10000,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Schreibe beide Zehnerpotenzen aus. Wie viele Nullen hat das Produkt?"
+    "tipp": "Schreibe beide Zehnerpotenzen aus. Wie viele Nullen hat das Produkt?",
+    "loesungsschritt": "Erster Schritt: 10² = 100."
    },
    "nachweis": [
     "10² = 100",
@@ -68451,7 +68502,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Was ist hier der Divisor: eine Zahl oder ein Term?"
+    "tipp": "Was ist hier der Divisor: eine Zahl oder ein Term?",
+    "loesungsschritt": "Erster Schritt: 3 · 5 = 15."
    },
    "nachweis": [
     "3 · 5 = 15",
@@ -68591,7 +68643,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Dividend ist das 3-Fache des Divisors. Wie viele gleich große Teile stecken dann in der Summe?"
+    "tipp": "Der Dividend ist das 3-Fache des Divisors. Wie viele gleich große Teile stecken dann in der Summe?",
+    "loesungsschritt": "Erster Schritt: 3 + 1 = 4."
    },
    "nachweis": [
     "3 + 1 = 4",
@@ -70171,7 +70224,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Divisor ist nur noch halb so groß. Wie oft passt er dann hinein?"
+    "tipp": "Der Divisor ist nur noch halb so groß. Wie oft passt er dann hinein?",
+    "loesungsschritt": "Erster Schritt: 2176 : 34 = 64."
    },
    "nachweis": [
     "2176 : 34 = 64",
@@ -70192,7 +70246,8 @@
    "loesung": 442,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Welchen Rest lässt 430 bei Division durch 13? Wie viel fehlt bis zum nächsten Vielfachen?"
+    "tipp": "Welchen Rest lässt 430 bei Division durch 13? Wie viel fehlt bis zum nächsten Vielfachen?",
+    "loesungsschritt": "Erster Schritt: 442 : 13 = 34."
    },
    "nachweis": [
     {
@@ -70272,7 +70327,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie groß kann ein Rest bei Division durch 18 höchstens sein?"
+    "tipp": "Wie groß kann ein Rest bei Division durch 18 höchstens sein?",
+    "loesungsschritt": "Erster Schritt: 18 − 1 = 17."
    },
    "nachweis": [
     "18 − 1 = 17",
@@ -72907,7 +72963,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche Gesamtmenge wird verteilt? Welche Zahl im Text spielt für die Frage keine Rolle?"
+    "tipp": "Welche Gesamtmenge wird verteilt? Welche Zahl im Text spielt für die Frage keine Rolle?",
+    "loesungsschritt": "Erster Schritt: 36 · 56 = 2016."
    },
    "einheit": "Säcke",
    "nachweis": [
@@ -73016,7 +73073,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welche Größe bleibt gleich, wenn Personen absagen?"
+    "tipp": "Welche Größe bleibt gleich, wenn Personen absagen?",
+    "loesungsschritt": "Erster Schritt: 15 · 34 = 510."
    },
    "einheit": "€",
    "nachweis": [
@@ -73726,7 +73784,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Erst alle Punktrechnungen, dann von links nach rechts."
+    "tipp": "Erst alle Punktrechnungen, dann von links nach rechts.",
+    "loesungsschritt": "Erster Schritt: 9 · 9 = 81."
    },
    "nachweis": [
     "9 · 9 = 81",
@@ -73800,7 +73859,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts. Was hast du zuletzt gemacht?"
+    "tipp": "Rechne rückwärts. Was hast du zuletzt gemacht?",
+    "loesungsschritt": "Erster Schritt: 47 − 17 = 30."
    },
    "nachweis": [
     "47 − 17 = 30",
@@ -74611,7 +74671,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Arbeite dich von der innersten Klammer nach außen vor."
+    "tipp": "Arbeite dich von der innersten Klammer nach außen vor.",
+    "loesungsschritt": "Erster Schritt: 6 + 5 = 11."
    },
    "nachweis": [
     "6 + 5 = 11",
@@ -74634,7 +74695,8 @@
    "loesung": 9,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Rechne von innen nach außen."
+    "tipp": "Rechne von innen nach außen.",
+    "loesungsschritt": "Erster Schritt: 11 + 11 = 22."
    },
    "nachweis": [
     "11 + 11 = 22",
@@ -74757,7 +74819,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Was steht in der Klammer?"
+    "tipp": "Rechne rückwärts: Was steht in der Klammer?",
+    "loesungsschritt": "Erster Schritt: 36 : 4 = 9."
    },
    "nachweis": [
     "36 : 4 = 9",
@@ -75494,7 +75557,8 @@
    "loesung": 672,
    "typischeFehler": [],
    "hilfen": {
-    "tipp": "Differenz und Summe kommen je in eine Klammer."
+    "tipp": "Differenz und Summe kommen je in eine Klammer.",
+    "loesungsschritt": "Erster Schritt: 63 − 21 = 42."
    },
    "nachweis": [
     "63 − 21 = 42",
@@ -75524,7 +75588,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Schreibe zuerst einen Rechenausdruck für die Gesamtkosten."
+    "tipp": "Schreibe zuerst einen Rechenausdruck für die Gesamtkosten.",
+    "loesungsschritt": "Erster Schritt: 26 · 7 = 182."
    },
    "einheit": "€",
    "nachweis": [
@@ -75643,7 +75708,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: zuerst die letzte Rechnung umkehren."
+    "tipp": "Rechne rückwärts: zuerst die letzte Rechnung umkehren.",
+    "loesungsschritt": "Erster Schritt: 45 : 3 = 15."
    },
    "nachweis": [
     "45 : 3 = 15",
@@ -76552,7 +76618,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Multipliziere zuerst aus. Was fällt dir dann auf?"
+    "tipp": "Multipliziere zuerst aus. Was fällt dir dann auf?",
+    "loesungsschritt": "Erster Schritt: 14 · 60 = 840."
    },
    "nachweis": [
     "14 · 60 = 840",
@@ -76609,7 +76676,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Summand der ersten Klammer wird mit jedem Summanden der zweiten Klammer malgenommen."
+    "tipp": "Jeder Summand der ersten Klammer wird mit jedem Summanden der zweiten Klammer malgenommen.",
+    "loesungsschritt": "Erster Schritt: 20 · 20 = 400."
    },
    "nachweis": [
     "20 · 20 = 400",
@@ -77422,7 +77490,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Schreibe die einzelne 32 als Produkt."
+    "tipp": "Schreibe die einzelne 32 als Produkt.",
+    "loesungsschritt": "Erster Schritt: 99 + 1 = 100."
    },
    "nachweis": [
     {
@@ -77452,7 +77521,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Klammere aus. Was steht dann in der Klammer?"
+    "tipp": "Klammere aus. Was steht dann in der Klammer?",
+    "loesungsschritt": "Erster Schritt: 14 − 6 = 8."
    },
    "nachweis": [
     "14 − 6 = 8",
@@ -77561,7 +77631,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Man kann auch aus drei Produkten den gleichen Faktor ausklammern."
+    "tipp": "Man kann auch aus drei Produkten den gleichen Faktor ausklammern.",
+    "loesungsschritt": "Erster Schritt: 25 + 16 + 59 = 100."
    },
    "nachweis": [
     "25 + 16 + 59 = 100",
@@ -78368,7 +78439,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zerlege 101 geschickt."
+    "tipp": "Zerlege 101 geschickt.",
+    "loesungsschritt": "Erster Schritt: 100 · 55 = 5500."
    },
    "nachweis": [
     "100 · 55 = 5500",
@@ -78395,7 +78467,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Suche den gemeinsamen Faktor."
+    "tipp": "Suche den gemeinsamen Faktor.",
+    "loesungsschritt": "Erster Schritt: 62 + 38 = 100."
    },
    "nachweis": [
     "62 + 38 = 100",
@@ -78421,7 +78494,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie weit ist 999 von 1000 entfernt?"
+    "tipp": "Wie weit ist 999 von 1000 entfernt?",
+    "loesungsschritt": "Erster Schritt: 1000 · 13 = 13000."
    },
    "nachweis": [
     "1000 · 13 = 13000",
@@ -78497,7 +78571,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Fasse zuerst 8 · 125 zusammen. Klammere dann aus."
+    "tipp": "Fasse zuerst 8 · 125 zusammen. Klammere dann aus.",
+    "loesungsschritt": "Erster Schritt: 8 · 125 = 1000."
    },
    "nachweis": [
     "8 · 125 = 1000",
@@ -79668,7 +79743,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wie viele Sprünge brauchst du von der ersten Zahl bis zur Zahl an dieser Stelle?"
+    "tipp": "Wie viele Sprünge brauchst du von der ersten Zahl bis zur Zahl an dieser Stelle?",
+    "loesungsschritt": "Erster Schritt: 2 + 3 = 5."
    },
    "nachweis": [
     "2 + 3 = 5",
@@ -83536,7 +83612,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der Mittelpunkt teilt die Strecke in zwei gleich lange Teile."
+    "tipp": "Der Mittelpunkt teilt die Strecke in zwei gleich lange Teile.",
+    "loesungsschritt": "Erster Schritt: 8 · 10 + 6 = 86."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -83603,7 +83680,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Strecke AC ist der direkte Weg von A nach C. Sie ist kürzer als der Weg über B."
+    "tipp": "Die Strecke AC ist der direkte Weg von A nach C. Sie ist kürzer als der Weg über B.",
+    "loesungsschritt": "Erster Schritt: 5 · 10 = 50."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -87558,7 +87636,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zeichne zuerst eine Senkrechte zu g, markiere auf ihr den Punkt P im richtigen Abstand und arbeite dann von F aus weiter."
+    "tipp": "Zeichne zuerst eine Senkrechte zu g, markiere auf ihr den Punkt P im richtigen Abstand und arbeite dann von F aus weiter.",
+    "loesungsschritt": "Erster Schritt: 4 · 10 + 5 = 45."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -91627,7 +91706,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zeichne eine gemeinsame Senkrechte und miss alle Abstände auf ihr."
+    "tipp": "Zeichne eine gemeinsame Senkrechte und miss alle Abstände auf ihr.",
+    "loesungsschritt": "Erster Schritt: 8 · 10 = 80."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -91769,7 +91849,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Es entsteht ein Rechteck ABCD. Kontrolliere deine Zeichnung: AC und BD müssen gleich lang sein."
+    "tipp": "Es entsteht ein Rechteck ABCD. Kontrolliere deine Zeichnung: AC und BD müssen gleich lang sein.",
+    "loesungsschritt": "Erster Schritt: 6 · 10 = 60."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -115921,7 +116002,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst den Preis aus, dann das Rückgeld."
+    "tipp": "Rechne zuerst den Preis aus, dann das Rückgeld.",
+    "loesungsschritt": "Erster Schritt: 3 · 3,65 € = 10,95 €."
    },
    "einheiten": [
     "ct",
@@ -115958,7 +116040,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Ziehe zuerst die Getränke ab. Teile dann durch die Anzahl der Karten."
+    "tipp": "Ziehe zuerst die Getränke ab. Teile dann durch die Anzahl der Karten.",
+    "loesungsschritt": "Erster Schritt: 2 · 2,50 € = 5 €."
    },
    "einheiten": [
     "ct",
@@ -116066,7 +116149,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viel jeder zahlen muss."
+    "tipp": "Rechne zuerst aus, wie viel jeder zahlen muss.",
+    "loesungsschritt": "Erster Schritt: 28,50 € : 3 = 9,50 €."
    },
    "einheiten": [
     "ct",
@@ -119935,7 +120019,10 @@
    },
    "bild": {
     "art": "streifen",
-    "ganz": 5250,
+    "ganz": {
+     "wert": 5250,
+     "text": "7 · 750"
+    },
     "teile": [
      800,
      {
@@ -120443,7 +120530,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie groß ein Teil ist."
+    "tipp": "Rechne zuerst aus, wie groß ein Teil ist.",
+    "loesungsschritt": "Erster Schritt: 3,2 kg : 8 = 400 g."
    },
    "einheiten": [
     "g",
@@ -120480,7 +120568,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Ziehe zuerst ab, was du schon kennst."
+    "tipp": "Rechne rückwärts: Ziehe zuerst ab, was du schon kennst.",
+    "loesungsschritt": "Erster Schritt: 8,7 kg − 4,2 kg = 4,5 kg."
    },
    "einheiten": [
     "g",
@@ -122074,7 +122163,10 @@
    },
    "bild": {
     "art": "streifen",
-    "ganz": 600,
+    "ganz": {
+     "wert": 600,
+     "text": "8 · 75"
+    },
     "teile": [
      40,
      {
@@ -122589,7 +122681,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie groß ein Teil ist."
+    "tipp": "Rechne zuerst aus, wie groß ein Teil ist.",
+    "loesungsschritt": "Erster Schritt: 1,75 m : 5 = 35 cm."
    },
    "einheiten": [
     "mm",
@@ -122623,7 +122716,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne rückwärts: Ziehe zuerst ab, was du schon kennst."
+    "tipp": "Rechne rückwärts: Ziehe zuerst ab, was du schon kennst.",
+    "loesungsschritt": "Erster Schritt: 14,5 m − 8,5 m = 6 m."
    },
    "einheiten": [
     "mm",
@@ -124815,7 +124909,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne Länge und Breite für die Zeichnung in mm aus. Das Rechteck hat zwei lange und zwei kurze Seiten."
+    "tipp": "Rechne Länge und Breite für die Zeichnung in mm aus. Das Rechteck hat zwei lange und zwei kurze Seiten.",
+    "loesungsschritt": "Erster Schritt: 36 m : 400 = 90 mm."
    },
    "einheit": "mm",
    "nachweis": [
@@ -124849,7 +124944,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne Länge und Breite in die Wirklichkeit um. Der Zaun führt um alle vier Seiten."
+    "tipp": "Rechne Länge und Breite in die Wirklichkeit um. Der Zaun führt um alle vier Seiten.",
+    "loesungsschritt": "Erster Schritt: 7 cm · 500 = 35 m."
    },
    "einheiten": [
     "mm",
@@ -124916,7 +125012,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Bestimme zuerst den Maßstab aus den beiden Längen. Teile dann die Höhe durch die Maßstabszahl."
+    "tipp": "Bestimme zuerst den Maßstab aus den beiden Längen. Teile dann die Höhe durch die Maßstabszahl.",
+    "loesungsschritt": "Erster Schritt: 4,5 m : 9 cm = 50."
    },
    "einheiten": [
     "mm",
@@ -130618,7 +130715,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest."
+    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest.",
+    "loesungsschritt": "Erster Schritt: 3 h 30 min : 30 min = 7."
    },
    "einheiten": [
     "ct",
@@ -130682,7 +130780,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viel eine Person bekommt."
+    "tipp": "Rechne zuerst aus, wie viel eine Person bekommt.",
+    "loesungsschritt": "Erster Schritt: 450 g : 6 = 75 g."
    },
    "einheiten": [
     "g",
@@ -130744,7 +130843,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest."
+    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest.",
+    "loesungsschritt": "Erster Schritt: 8,60 € : 2 = 4,30 €."
    },
    "einheiten": [
     "ct",
@@ -130802,7 +130902,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viel in einer Woche übrig bleibt."
+    "tipp": "Rechne zuerst aus, wie viel in einer Woche übrig bleibt.",
+    "loesungsschritt": "Erster Schritt: 7 € − 2,50 € = 4,50 €."
    },
    "einheit": "Wochen",
    "daten": {
@@ -130856,7 +130957,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest."
+    "tipp": "Lies die Tabelle genau. Überlege, welche Angaben du brauchst und in welcher Reihenfolge du rechnest.",
+    "loesungsschritt": "Erster Schritt: 2 · 2,49 € = 4,98 €."
    },
    "einheiten": [
     "ct",
@@ -132022,7 +132124,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Erst verdoppeln, dann in mm umrechnen. 1 cm sind 10 mm."
+    "tipp": "Erst verdoppeln, dann in mm umrechnen. 1 cm sind 10 mm.",
+    "loesungsschritt": "Erster Schritt: 2 · 5 = 10."
    },
    "einheit": "mm",
    "nachweis": [
@@ -132048,7 +132151,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Länge der Dose besteht aus lauter Durchmessern."
+    "tipp": "Die Länge der Dose besteht aus lauter Durchmessern.",
+    "loesungsschritt": "Erster Schritt: 12 : 2 = 6."
    },
    "einheit": "cm",
    "nachweis": [
@@ -132158,7 +132262,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Jeder Kreis braucht in der Reihe so viel Platz wie sein Durchmesser."
+    "tipp": "Jeder Kreis braucht in der Reihe so viel Platz wie sein Durchmesser.",
+    "loesungsschritt": "Erster Schritt: 2 · 3 = 6."
    },
    "nachweis": [
     "2 · 3 = 6",
@@ -132183,7 +132288,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die kleinen Kreise füllen zusammen den Durchmesser des großen Kreises aus."
+    "tipp": "Die kleinen Kreise füllen zusammen den Durchmesser des großen Kreises aus.",
+    "loesungsschritt": "Erster Schritt: 15 · 2 = 30."
    },
    "einheit": "cm",
    "nachweis": [
@@ -133593,7 +133699,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Zeichne zuerst die Strecke zwischen den Mittelpunkten und setze den Zirkel genau in ihre Endpunkte."
+    "tipp": "Zeichne zuerst die Strecke zwischen den Mittelpunkten und setze den Zirkel genau in ihre Endpunkte.",
+    "loesungsschritt": "Erster Schritt: 3 · 10 + 4 = 34."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -133856,7 +133963,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Je genauer du die Mittelpunkte triffst, desto genauer stimmt dein Ergebnis."
+    "tipp": "Je genauer du die Mittelpunkte triffst, desto genauer stimmt dein Ergebnis.",
+    "loesungsschritt": "Erster Schritt: 2 · 10 + 9 = 29."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -141287,7 +141395,7 @@
       "n": "Casablanca",
       "b": 34,
       "l": -8,
-      "pos": "r"
+      "pos": "o"
      }
     ]
    },
@@ -141997,7 +142105,7 @@
       "n": "Casablanca",
       "b": 34,
       "l": -8,
-      "pos": "r"
+      "pos": "o"
      },
      {
       "n": "Lagos",
@@ -142342,12 +142450,16 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "München liegt bei 48° N, 12° O, Madrid bei 40° N, 4° W. Wie groß ist der Gradunterschied in der Länge?",
-   "loesung": 16,
+   "text": "Reykjavik liegt bei 64° N, 22° W, Paris bei 49° N, 2° O. Wie groß ist der Gradunterschied in der Länge?",
+   "loesung": 24,
    "typischeFehler": [
     {
-     "wert": 8,
+     "wert": 20,
      "fehlvorstellung": "gradnetz-richtung"
+    },
+    {
+     "wert": 15,
+     "fehlvorstellung": "gradnetz-vertauscht"
     }
    ],
    "hilfen": {
@@ -142367,53 +142479,53 @@
     "schritt": 20,
     "orte": [
      {
-      "n": "München",
-      "b": 48,
-      "l": 12,
-      "pos": "l"
-     },
-     {
-      "n": "Madrid",
-      "b": 40,
-      "l": -4,
-      "pos": "o"
-     },
-     {
-      "n": "Toronto",
-      "b": 44,
-      "l": -79,
+      "n": "Reykjavik",
+      "b": 64,
+      "l": -22,
       "pos": "r"
+     },
+     {
+      "n": "Paris",
+      "b": 49,
+      "l": 2,
+      "pos": "r"
+     },
+     {
+      "n": "Rom",
+      "b": 42,
+      "l": 12,
+      "pos": "o"
      }
     ]
    },
    "nachweis": [
     {
      "art": "gradnetz",
-     "ort": "München",
-     "b": 48,
-     "l": 12,
+     "ort": "Reykjavik",
+     "b": 64,
+     "l": -22,
      "grad": [
-      48,
-      12
+      64,
+      22
      ]
     },
     {
      "art": "gradnetz",
-     "ort": "Madrid",
-     "b": 40,
-     "l": -4,
+     "ort": "Paris",
+     "b": 49,
+     "l": 2,
      "grad": [
-      40,
-      4
+      49,
+      2
      ]
     },
-    "12 + 4 = 16",
+    "22 + 2 = 24",
     {
      "art": "gradunterschied",
-     "von": "München",
-     "nach": "Madrid",
+     "von": "Reykjavik",
+     "nach": "Paris",
      "achse": "l",
-     "wert": 16
+     "wert": 24
     }
    ]
   },
@@ -142427,25 +142539,25 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ole schreibt für Rio de Janeiro: „43° W, 23° S“. Was ist der Fehler?",
+   "text": "Ole schreibt für Riad: „47° O, 25° N“. Was ist der Fehler?",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "Breite und Länge sind vertauscht. Zuerst kommt die Breite.",
-     "richtig": true
-    },
-    {
-     "text": "Nord und Süd sind verwechselt. Rio de Janeiro liegt südlich vom Äquator.",
-     "richtig": false,
-     "fehlvorstellung": "gradnetz-richtung"
-    },
     {
      "text": "Nichts. Die Angabe ist richtig.",
      "richtig": false,
      "fehlvorstellung": "gradnetz-vertauscht"
     },
     {
-     "text": "Ost und West sind verwechselt. Rio de Janeiro liegt westlich vom Nullmeridian.",
+     "text": "Nord und Süd sind verwechselt. Riad liegt nördlich vom Äquator.",
+     "richtig": false,
+     "fehlvorstellung": "gradnetz-richtung"
+    },
+    {
+     "text": "Breite und Länge sind vertauscht. Zuerst kommt die Breite.",
+     "richtig": true
+    },
+    {
+     "text": "Ost und West sind verwechselt. Riad liegt östlich vom Nullmeridian.",
      "richtig": false,
      "fehlvorstellung": "gradnetz-richtung"
     }
@@ -142460,33 +142572,33 @@
      40
     ],
     "laenge": [
-     -120,
-     -20
+     -20,
+     60
     ],
     "schritt": 20,
     "orte": [
      {
-      "n": "Rio de Janeiro",
-      "b": -23,
-      "l": -43,
+      "n": "Riad",
+      "b": 25,
+      "l": 47,
       "pos": "r"
      },
      {
-      "n": "Bogotá",
-      "b": 5,
-      "l": -74,
+      "n": "Kairo",
+      "b": 30,
+      "l": 31,
       "pos": "r"
      },
      {
-      "n": "Santiago",
-      "b": -33,
-      "l": -71,
-      "pos": "l"
+      "n": "Daressalam",
+      "b": -7,
+      "l": 39,
+      "pos": "r"
      },
      {
-      "n": "Buenos Aires",
-      "b": -35,
-      "l": -58,
+      "n": "Lagos",
+      "b": 7,
+      "l": 3,
       "pos": "r"
      }
     ]
@@ -142498,9 +142610,9 @@
     },
     {
      "art": "gradnetz",
-     "ort": "Rio de Janeiro",
-     "b": -23,
-     "l": -43
+     "ort": "Riad",
+     "b": 25,
+     "l": 47
     }
    ]
   },
@@ -142514,27 +142626,27 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ole gibt die Lage von Dakar mit „15° N, 17° O“ an. Was ist falsch?",
+   "text": "Lina gibt die Lage von Lagos mit „7° N, 3° W“ an. Was ist falsch?",
    "mehrfach": false,
    "optionen": [
-    {
-     "text": "Breite und Länge sind vertauscht. Zuerst kommt die Breite.",
-     "richtig": false,
-     "fehlvorstellung": "gradnetz-vertauscht"
-    },
-    {
-     "text": "Ost und West sind verwechselt. Dakar liegt westlich vom Nullmeridian.",
-     "richtig": true
-    },
     {
      "text": "Nichts. Die Angabe ist richtig.",
      "richtig": false,
      "fehlvorstellung": "gradnetz-richtung"
     },
     {
-     "text": "Nord und Süd sind verwechselt. Dakar liegt nördlich vom Äquator.",
+     "text": "Nord und Süd sind verwechselt. Lagos liegt nördlich vom Äquator.",
      "richtig": false,
      "fehlvorstellung": "gradnetz-richtung"
+    },
+    {
+     "text": "Breite und Länge sind vertauscht. Zuerst kommt die Breite.",
+     "richtig": false,
+     "fehlvorstellung": "gradnetz-vertauscht"
+    },
+    {
+     "text": "Ost und West sind verwechselt. Lagos liegt östlich vom Nullmeridian.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -142553,27 +142665,27 @@
     "schritt": 20,
     "orte": [
      {
-      "n": "Dakar",
-      "b": 15,
-      "l": -17,
-      "pos": "r"
-     },
-     {
       "n": "Lagos",
       "b": 7,
       "l": 3,
       "pos": "r"
      },
      {
-      "n": "Daressalam",
-      "b": -7,
-      "l": 39,
-      "pos": "r"
+      "n": "Casablanca",
+      "b": 34,
+      "l": -8,
+      "pos": "o"
      },
      {
-      "n": "Riad",
-      "b": 25,
-      "l": 47,
+      "n": "Antananarivo",
+      "b": -19,
+      "l": 48,
+      "pos": "o"
+     },
+     {
+      "n": "Luanda",
+      "b": -9,
+      "l": 13,
       "pos": "r"
      }
     ]
@@ -142585,9 +142697,9 @@
     },
     {
      "art": "gradnetz",
-     "ort": "Dakar",
-     "b": 15,
-     "l": -17
+     "ort": "Lagos",
+     "b": 7,
+     "l": 3
     }
    ]
   },
@@ -142600,25 +142712,25 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ein Flugzeug startet bei 10° N, 40° W. Es fliegt 40° nach Süden und dann 60° nach Osten. Wo landet es?",
+   "text": "Ein Flugzeug startet bei 30° N, 10° W. Es fliegt 50° nach Süden und dann 50° nach Osten. Wo landet es?",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "30° S, 20° O",
-     "richtig": true
-    },
-    {
-     "text": "20° S, 30° O",
+     "text": "40° S, 20° O",
      "richtig": false,
      "fehlvorstellung": "gradnetz-vertauscht"
     },
     {
-     "text": "50° S, 100° O",
+     "text": "80° S, 60° O",
      "richtig": false,
      "fehlvorstellung": "gradnetz-richtung"
     },
     {
-     "text": "30° N, 20° W",
+     "text": "20° S, 40° O",
+     "richtig": true
+    },
+    {
+     "text": "20° N, 40° W",
      "richtig": false,
      "fehlvorstellung": "gradnetz-richtung"
     }
@@ -142630,14 +142742,14 @@
     {
      "art": "gradfahrt",
      "von": [
-      10,
-      -40
+      30,
+      -10
      ],
-     "nord": -40,
-     "ost": 60
+     "nord": -50,
+     "ost": 50
     },
-    "40 − 10 = 30",
-    "60 − 40 = 20"
+    "50 − 30 = 20",
+    "50 − 10 = 40"
    ]
   },
   {
@@ -146308,7 +146420,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die drei Winkel eines Dreiecks ergeben zusammen 180°."
+    "tipp": "Die drei Winkel eines Dreiecks ergeben zusammen 180°.",
+    "loesungsschritt": "Erster Schritt: 82 + 76 = 158."
    },
    "einheit": "°",
    "nachweis": [
@@ -146473,7 +146586,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die beiden Basiswinkel sind gleich groß."
+    "tipp": "Die beiden Basiswinkel sind gleich groß.",
+    "loesungsschritt": "Erster Schritt: 180 − 104 = 76."
    },
    "einheit": "°",
    "nachweis": [
@@ -148395,7 +148509,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Beginne mit der Seite, an der der Winkel liegt. Du darfst 2 mm daneben liegen."
+    "tipp": "Beginne mit der Seite, an der der Winkel liegt. Du darfst 2 mm daneben liegen.",
+    "loesungsschritt": "Erster Schritt: 7 · 10 = 70."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -148470,7 +148585,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die dritte Ecke findest du mit zwei Kreisbögen. Du darfst 2° daneben liegen."
+    "tipp": "Die dritte Ecke findest du mit zwei Kreisbögen. Du darfst 2° daneben liegen.",
+    "loesungsschritt": "Erster Schritt: 8 · 10 = 80."
    },
    "einheit": "°",
    "toleranz": 2,
@@ -150028,7 +150144,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Stell dir das kleinste Rechteck um die Figur vor."
+    "tipp": "Stell dir das kleinste Rechteck um die Figur vor.",
+    "loesungsschritt": "Erster Schritt: 2 + 2 = 4."
    },
    "einheit": "Kästchen",
    "bild": {
@@ -150216,7 +150333,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne das ganze Rechteck aus und ziehe die Figur ab."
+    "tipp": "Rechne das ganze Rechteck aus und ziehe die Figur ab.",
+    "loesungsschritt": "Erster Schritt: 4 + 2 = 6."
    },
    "einheit": "Kästchen",
    "bild": {
@@ -150277,7 +150395,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie lang das erste Rechteck ist."
+    "tipp": "Rechne zuerst aus, wie lang das erste Rechteck ist.",
+    "loesungsschritt": "Erster Schritt: 28 : 4 = 7."
    },
    "einheit": "Kästchen",
    "nachweis": [
@@ -152070,7 +152189,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Die Hälfte des Umfangs ist Länge plus Breite."
+    "tipp": "Die Hälfte des Umfangs ist Länge plus Breite.",
+    "loesungsschritt": "Erster Schritt: 22 : 2 = 11."
    },
    "einheit": "Kästchen",
    "nachweis": [
@@ -153314,7 +153434,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst in m². 10 000 m² sind 1 ha."
+    "tipp": "Rechne zuerst in m². 10 000 m² sind 1 ha.",
+    "loesungsschritt": "Erster Schritt: 400 m · 200 m = 80 000 m²."
    },
    "nachweis": [
     "400 m · 200 m = 80 000 m²",
@@ -154409,7 +154530,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst alles in dm² um, dann in cm²."
+    "tipp": "Wandle zuerst alles in dm² um, dann in cm².",
+    "loesungsschritt": "Erster Schritt: 8 m² 45 dm² = 845 dm²."
    },
    "einheit": "cm²",
    "nachweis": [
@@ -154561,7 +154683,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst die Seiten in dm um oder rechne zuerst in m²."
+    "tipp": "Wandle zuerst die Seiten in dm um oder rechne zuerst in m².",
+    "loesungsschritt": "Erster Schritt: 3 m · 3 m = 9 m²."
    },
    "einheit": "dm²",
    "nachweis": [
@@ -155531,7 +155654,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne Anzahl mal Stützgröße und wandle in ha um."
+    "tipp": "Rechne Anzahl mal Stützgröße und wandle in ha um.",
+    "loesungsschritt": "Erster Schritt: 400 · 70 a = 28 000 a."
    },
    "einheiten": [
     "a",
@@ -155657,7 +155781,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst in dieselbe Einheit um."
+    "tipp": "Wandle zuerst in dieselbe Einheit um.",
+    "loesungsschritt": "Erster Schritt: 3 m² = 300 dm²."
    },
    "nachweis": [
     "3 m² = 300 dm²",
@@ -156973,7 +157098,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die Länge aus und zeichne genau. Zur Kontrolle: u = 2 · a + 2 · b."
+    "tipp": "Rechne zuerst die Länge aus und zeichne genau. Zur Kontrolle: u = 2 · a + 2 · b.",
+    "loesungsschritt": "Erster Schritt: 2 · 4 cm 5 mm = 9 cm."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -157006,7 +157132,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst alle Längen in cm um."
+    "tipp": "Wandle zuerst alle Längen in cm um.",
+    "loesungsschritt": "Erster Schritt: 3 m 20 cm = 320 cm."
    },
    "einheit": "cm",
    "bild": {
@@ -157072,7 +157199,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne beide Flächeninhalte aus und vergleiche."
+    "tipp": "Rechne beide Flächeninhalte aus und vergleiche.",
+    "loesungsschritt": "Erster Schritt: 2 · 9 cm = 18 cm."
    },
    "nachweis": [
     "2 · 9 cm = 18 cm",
@@ -157179,7 +157307,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst rückwärts die Breite aus: A : a. Zeichne dann genau."
+    "tipp": "Rechne zuerst rückwärts die Breite aus: A : a. Zeichne dann genau.",
+    "loesungsschritt": "Erster Schritt: 18 cm² : 6 cm = 3 cm."
    },
    "einheit": "mm",
    "toleranz": 2,
@@ -158290,7 +158419,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst die Fläche in m² um."
+    "tipp": "Wandle zuerst die Fläche in m² um.",
+    "loesungsschritt": "Erster Schritt: 4 ha = 40 000 m²."
    },
    "einheit": "m",
    "nachweis": [
@@ -158316,7 +158446,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne beide Flächen in m² aus. Achte beim Teppich auf die Einheiten."
+    "tipp": "Rechne beide Flächen in m² aus. Achte beim Teppich auf die Einheiten.",
+    "loesungsschritt": "Erster Schritt: 6 m · 5 m = 30 m²."
    },
    "einheit": "m²",
    "nachweis": [
@@ -158347,7 +158478,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne bei beiden Figuren zuerst die fehlende Seite aus."
+    "tipp": "Rechne bei beiden Figuren zuerst die fehlende Seite aus.",
+    "loesungsschritt": "Erster Schritt: 40 cm : 4 = 10 cm."
    },
    "einheit": "cm²",
    "nachweis": [
@@ -158426,7 +158558,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Eine Runde ist der Umfang."
+    "tipp": "Eine Runde ist der Umfang.",
+    "loesungsschritt": "Erster Schritt: 2 · 105 m + 2 · 70 m = 350 m."
    },
    "einheit": "m",
    "nachweis": [
@@ -158452,7 +158585,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Der halbe Umfang ist Länge plus Breite, also drei Breiten."
+    "tipp": "Der halbe Umfang ist Länge plus Breite, also drei Breiten.",
+    "loesungsschritt": "Erster Schritt: 54 cm : 2 = 27 cm."
    },
    "einheit": "cm²",
    "nachweis": [
@@ -162374,7 +162508,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Vergleiche den Rand vorher und nachher. Welche Seiten kommen dazu, welche fallen weg?"
+    "tipp": "Vergleiche den Rand vorher und nachher. Welche Seiten kommen dazu, welche fallen weg?",
+    "loesungsschritt": "Erster Schritt: 2 · 12 cm + 2 · 10 cm = 44 cm."
    },
    "einheit": "cm",
    "nachweis": [
@@ -164576,7 +164711,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viele Kästchen das ganze Rechteck hat. Bestimme dann die Zahl der roten und der blauen Kästchen."
+    "tipp": "Rechne zuerst aus, wie viele Kästchen das ganze Rechteck hat. Bestimme dann die Zahl der roten und der blauen Kästchen.",
+    "loesungsschritt": "Erster Schritt: 5 · 4 = 20."
    },
    "einheit": "Kästchen",
    "nachweis": [
@@ -164644,7 +164780,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne für jeden Streifen aus, wie viele Kästchen gefärbt sind. Vergleiche dann die beiden Zahlen."
+    "tipp": "Rechne für jeden Streifen aus, wie viele Kästchen gefärbt sind. Vergleiche dann die beiden Zahlen.",
+    "loesungsschritt": "Erster Schritt: 2⁄3 von 12 = 8."
    },
    "einheit": "Kästchen",
    "nachweis": [
@@ -164717,7 +164854,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welcher Bruchteil des Streifens ist weiß? Von diesem Bruchteil kennst du die Zahl der Kästchen."
+    "tipp": "Welcher Bruchteil des Streifens ist weiß? Von diesem Bruchteil kennst du die Zahl der Kästchen.",
+    "loesungsschritt": "Erster Schritt: 1 − 3⁄10 = 7⁄10."
    },
    "einheit": "Kästchen",
    "nachweis": [
@@ -166728,7 +166866,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil."
+    "tipp": "Wandle 2 km zuerst in Meter um. Berechne dann den Bruchteil.",
+    "loesungsschritt": "Erster Schritt: 2 km = 2000 m."
    },
    "einheit": "m",
    "nachweis": [
@@ -166796,7 +166935,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle die Länge in Zentimeter um. Berechne den Bruchteil und ziehe ihn von der ganzen Länge ab."
+    "tipp": "Wandle die Länge in Zentimeter um. Berechne den Bruchteil und ziehe ihn von der ganzen Länge ab.",
+    "loesungsschritt": "Erster Schritt: 4 m = 400 cm."
    },
    "einheit": "cm",
    "nachweis": [
@@ -166904,7 +167044,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rechne in zwei Schritten: zuerst den ersten Bruchteil von der ganzen Länge, dann den zweiten Bruchteil von diesem Ergebnis."
+    "tipp": "Rechne in zwei Schritten: zuerst den ersten Bruchteil von der ganzen Länge, dann den zweiten Bruchteil von diesem Ergebnis.",
+    "loesungsschritt": "Erster Schritt: 3⁄5 von 300 m = 180 m."
    },
    "einheit": "m",
    "nachweis": [
@@ -167689,7 +167830,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen?"
+    "tipp": "Eine Stunde hat 60 min. Wie oft passt die Zeit in eine Stunde, oder in wie viele gleich große Teile kannst du die Stunde teilen?",
+    "loesungsschritt": "Erster Schritt: 1 h = 60 min."
    },
    "nachweis": [
     "1 h = 60 min",
@@ -167754,7 +167896,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Berechne zuerst einen einzelnen Teil: Teile durch den Zähler. Das Ganze hat so viele Teile, wie der Nenner sagt."
+    "tipp": "Berechne zuerst einen einzelnen Teil: Teile durch den Zähler. Das Ganze hat so viele Teile, wie der Nenner sagt.",
+    "loesungsschritt": "Erster Schritt: 1000 m : 10 = 100 m."
    },
    "einheit": "m",
    "nachweis": [
@@ -167780,7 +167923,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle zuerst in dieselbe Einheit um. Überlege dann: Wie oft passen 250 g in das Ganze?"
+    "tipp": "Wandle zuerst in dieselbe Einheit um. Überlege dann: Wie oft passen 250 g in das Ganze?",
+    "loesungsschritt": "Erster Schritt: 2 kg = 2000 g."
    },
    "nachweis": [
     "2 kg = 2000 g",
@@ -167813,7 +167957,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Beide Bruchteile beziehen sich auf die ganze Strecke. Rechne beide aus und ziehe sie von der ganzen Strecke ab."
+    "tipp": "Beide Bruchteile beziehen sich auf die ganze Strecke. Rechne beide aus und ziehe sie von der ganzen Strecke ab.",
+    "loesungsschritt": "Erster Schritt: 1⁄3 von 12 km = 4 km."
    },
    "einheit": "km",
    "nachweis": [
@@ -167844,7 +167989,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Welcher Bruchteil des Taschengelds ist noch übrig? Von diesem Bruchteil kennst du den Betrag."
+    "tipp": "Welcher Bruchteil des Taschengelds ist noch übrig? Von diesem Bruchteil kennst du den Betrag.",
+    "loesungsschritt": "Erster Schritt: 1 − 1⁄5 = 4⁄5."
    },
    "einheit": "€",
    "nachweis": [
@@ -169981,7 +170127,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Teile den Abstand zwischen den beiden Zahlen in zwei gleiche Hälften. Eine weitere Nachkommastelle hilft dir."
+    "tipp": "Teile den Abstand zwischen den beiden Zahlen in zwei gleiche Hälften. Eine weitere Nachkommastelle hilft dir.",
+    "loesungsschritt": "Erster Schritt: 0,63 + 0,64 = 1,27."
    },
    "nachweis": [
     "0,63 + 0,64 = 1,27",
@@ -171029,7 +171176,8 @@
     }
    ],
    "hilfen": {
-    "tipp": "Wandle alle Längen in Zentimeter um. Achtung: 0,4 m sind nicht 4 cm."
+    "tipp": "Wandle alle Längen in Zentimeter um. Achtung: 0,4 m sind nicht 4 cm.",
+    "loesungsschritt": "Erster Schritt: 1,1 m = 110 cm."
    },
    "einheit": "cm",
    "nachweis": [

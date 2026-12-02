@@ -32,7 +32,9 @@ function beschrifte(netz, orte, namen = false) {
   // Kein Name liegt auf einem Breitenkreis (waagerechte Linie); senkrechte Linien verdeckt der helle Rand der Schrift.
   const kreise = []; for (let b = netz.breite[0]; b <= netz.breite[1]; b += netz.schritt) kreise.push(Y(b));
   const frei = (q) => kreise.every((y) => y <= q[1] - 3 || y >= q[3] + 3) && q[0] >= 66 && q[2] <= 64 + 560 + 30 && q[1] >= 2 && q[3] <= Y(netz.breite[0]) + 2 && kaesten.every((p) => q[2] < p[0] || q[0] > p[2] || q[3] < p[1] || q[1] > p[3]) && orte.every((o) => { const x = X(o.l), y = Y(o.b); return x < q[0] - 5 || x > q[2] + 5 || y < q[1] - 5 || y > q[3] + 5; });
-  return orte.map((o) => { const pos = ['r', 'l', 'o', 'u'].find((p) => frei(kasten(o, p))); if (!pos) return null; kaesten.push(kasten(o, pos)); return { ...o, pos }; });
+  // Version 0.91 (Audit L054): Kein Name liegt quer über dem Nullmeridian, sonst sieht der Ort aus, als läge er dort.
+  const nullFrei = (q) => !(netz.laenge[0] < 0 && netz.laenge[1] > 0) || q[2] < X(0) - 2 || q[0] > X(0) + 2;
+  return orte.map((o) => { const pos = ['r', 'l', 'o', 'u'].find((p) => frei(kasten(o, p)) && nullFrei(kasten(o, p))); if (!pos) return null; kaesten.push(kasten(o, pos)); return { ...o, pos }; });
 }
 // Ein Gradnetz mit n Orten, die mindestens 6° auseinanderliegen. pflicht: Namen, die dabei sein müssen.
 function netzMit(name, n, { pflicht = [], passt = () => true, namen = false } = {}) {

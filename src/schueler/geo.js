@@ -128,16 +128,16 @@ export function koerperZellen(bed, punkte) {
 
 // Die Lösung in Worten, für Ergebniszeile, Tafelbild und Meldungen.
 export function gitterLoesung(aufgabe) {
-  if (aufgabe.eingabe === 'kreis') return aufgabe.gitter.achsen ? `Kreis um ${punktText(aufgabe.bedingung.m)} durch ${punktText(aufgabe.beispiel[1])}` : 'siehe Bild';
+  if (aufgabe.eingabe === 'kreis') return aufgabe.gitter.achsen ? `Kreis um ${punktText(aufgabe.bedingung.m)} durch ${punktText(aufgabe.beispiel[1])}` : 'der Kreis im Lösungsbild';
   const nachfrage = aufgabe.nachfrage ? `; ${aufgabe.nachfrage.optionen.find((o) => o.richtig).text}` : '';
   if (aufgabe.eingabe === 'linien') return `zum Beispiel die Geraden durch ${aufgabe.beispiel.map((l) => alsEingabe(l).replace(' ', ' und ')).join(' sowie durch ')}${nachfrage}`;
-  if (aufgabe.eingabe === 'linie') return !aufgabe.gitter.achsen ? 'siehe Bild' : `zum Beispiel die Linie durch ${alsEingabe(aufgabe.beispiel).replace(' ', ' und ')}${nachfrage}`;
+  if (aufgabe.eingabe === 'linie') return !aufgabe.gitter.achsen ? 'die Linie im Lösungsbild' : `zum Beispiel die Linie durch ${alsEingabe(aufgabe.beispiel).replace(' ', ' und ')}${nachfrage}`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'flaeche') return `zum Beispiel ${aufgabe.loesung.length} Kästchen wie im Bild`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'netz') return `zum Beispiel ${aufgabe.loesung.length === 1 ? 'das Kästchen' : `die ${aufgabe.loesung.length} Kästchen`} im Bild`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'form') return `${aufgabe.loesung.length} Kästchen wie im Bild, an jeder Stelle im Gitter`;
-  if (aufgabe.eingabe === 'zellen') return `${aufgabe.loesung.length} Kästchen, siehe Bild`;
+  if (aufgabe.eingabe === 'zellen') return `die ${aufgabe.loesung.length} Kästchen im Lösungsbild`;
   // Klasse 6, Kapitel 7 (ADR 0050): Im Schaubild stehen die Punkte mit den Werten der Achsen, dazu die Antwort auf die Nachfrage.
   if (aufgabe.gitter.skala) { const sk = aufgabe.gitter.skala, z = (a, n) => (n * a.schritt).toFixed(a.stellen ?? 0).replace('.', ',');
     return `${aufgabe.loesung.map((p) => `(${z(sk.x, p[0])}|${z(sk.y, p[1])})`).join(', ')}${aufgabe.nachfrage ? `; ${aufgabe.nachfrage.optionen.find((o) => o.richtig).text}` : ''}`; }
-  return aufgabe.gitter.achsen ? aufgabe.loesung.map(punktText).join(', ') : 'siehe Bild';
+  return aufgabe.gitter.achsen ? aufgabe.loesung.map(punktText).join(', ') : `${aufgabe.loesung.length === 1 ? 'der Punkt' : `die ${aufgabe.loesung.length} Punkte`} im Lösungsbild`;
 }
