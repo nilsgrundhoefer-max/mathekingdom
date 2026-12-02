@@ -25,6 +25,9 @@ import { modell8 } from './aufgaben/8-3-6-modell.mjs';
 import { zweiVariablen8 } from './aufgaben/8-4-1-zwei-variablen.mjs';
 import { verfahren8 } from './aufgaben/8-4-3-verfahren.mjs';
 import { vielfalt8 } from './aufgaben/8-4-6-vielfalt.mjs';
+import { prozent8, grundwert8 } from './aufgaben/8-5-1-prozent.mjs';
+import { zinsen8, zeit8 } from './aufgaben/8-5-3-zinsen.mjs';
+import { zinseszins8 } from './aufgaben/8-5-5-zinseszins.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
@@ -55,9 +58,13 @@ const ERZEUGER = [
   [83283281, gleichungen8],
   [83483481, linear8],
   [83683681, modell8],
+  // Kapitel 4 (ADR 0071)
   [84184181, zweiVariablen8],
   [84384381, verfahren8],
   [84684681, vielfalt8],
+  // Kapitel 5 (ADR 0072)
+  [85185181, prozent8],
+  [85285281, grundwert8], [85385381, zinsen8], [85485481, zeit8], [85585581, zinseszins8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 

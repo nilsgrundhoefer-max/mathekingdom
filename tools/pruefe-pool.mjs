@@ -18,6 +18,7 @@ import { pruefeTermAufgabe, tGleichungen, termHatBild } from './pruefe-terme.mjs
 import { pruefeGleichungAufgabe, glGleichungen, gleichungHatBild } from './pruefe-gleichungen.mjs';
 import { pruefeFunktion8Aufgabe, f8Gleichungen, funktion8HatBild } from './pruefe-funktionen8.mjs';
 import { pruefeLgs8Aufgabe, lgs8Gleichungen, lgs8HatBild } from './pruefe-lgs8.mjs';
+import { pruefeZins8Aufgabe, zins8Gleichungen, zins8HatBild } from './pruefe-zinsen8.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -116,6 +117,9 @@ let funktion8Modus = false;
 // Klasse 8 Kapitel 4 (ADR 0071): Lineare Gleichungssysteme.
 const istLgs8Lernziel = (id) => id.startsWith('8.4.');
 let lgs8Modus = false;
+// Klasse 8, Kapitel 5 (ADR 0072): Prozente und Zinsen. Sprache, Bankjahr und Zinseszinsen prüft tools/pruefe-zinsen8.mjs mit dem Prüfer der Klasse 7.
+const istZins8Lernziel = (id) => id.startsWith('8.5.');
+let zins8Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -168,6 +172,7 @@ function gleichungenIn(text) {
   if (bruchModus) return bGleichungen(text);
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
+  if (zins8Modus) return zins8Gleichungen(text);
   if (quaderModus || flaechen6Modus || flaechen8Modus) return qGleichungen(text);
   if (zuordnungModus) return zGleichungen(text);
   // Kapitel 8: Brüche, Prozent und Grad („3⁄20 = 15 %“, „50 · 3,6° = 180°“).
@@ -283,7 +288,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -2009,6 +2014,7 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (istTerm8Lernziel(a.lernziel) && term8HatBild(a))
   || (istFunktion8Lernziel(a.lernziel) && funktion8HatBild(a))
   || (istLgs8Lernziel(a.lernziel) && lgs8HatBild(a))
+  || (istZins8Lernziel(a.lernziel) && zins8HatBild(a))
   // Klasse 6 Kapitel 3: Bildkarten sind das Bild der Aufgabe.
   || (a.optionen ?? []).some((o) => o.bild);
 
@@ -2402,6 +2408,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (istFlaechen8Lernziel(a.lernziel) && istFlaechen8Term(a)) term8Modus = 'gleichung';
   funktion8Modus = istFunktion8Lernziel(a.lernziel);
   lgs8Modus = istLgs8Lernziel(a.lernziel);
+  zins8Modus = istZins8Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2441,6 +2448,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (lgs8Modus) {
     for (const x of pruefeLgs8Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     lgs8Modus = false;
+    if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
+    if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
+    continue;
+  }
+  if (zins8Modus) {
+    for (const x of pruefeZins8Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    zins8Modus = false;
     if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
     if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
     continue;
@@ -2566,6 +2580,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   flaechen8Modus = k.id === '8.2';
   funktion8Modus = k.id === '8.3';
   lgs8Modus = k.id === '8.4';
+  zins8Modus = k.id === '8.5';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2598,6 +2613,7 @@ term8Modus = null;
 flaechen8Modus = false;
 funktion8Modus = false;
 lgs8Modus = false;
+zins8Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

@@ -3,7 +3,7 @@
 // Die Nummern der Unterkapitel stehen wie im Buch. EXTRA-Einheiten mit Mathe-Inhalt sind Abstecher für alle (`extra`), die am Computer entfallen.
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044).
-// Gebaut sind Kapitel 1 (ADR 0068), Kapitel 2 (ADR 0069), Kapitel 3 (ADR 0070) und Kapitel 4 (ADR 0071). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
+// Gebaut sind Kapitel 1 (ADR 0068), Kapitel 2 (ADR 0069), Kapitel 3 (ADR 0070), Kapitel 4 (ADR 0071) und Kapitel 5 (ADR 0072). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
 // in der Fragerunde zum jeweiligen Kapitel.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
@@ -134,11 +134,26 @@ const roh = [
     }, null, M),
   ]],
   ['Prozente und Zinsen', [
-    uk(1, 'Prozentrechnen', ['Ich kann Prozentrechnungen durchführen.']),
-    uk(2, 'Vermehrter und verminderter Grundwert', ['Ich kann den vermehrten oder verminderten Grundwert berechnen.']),
-    uk(3, 'Zinsrechnen', ['Ich kann mit der Zinsformel rechnen.']),
-    uk(4, 'Monatszinsen. Tageszinsen', ['Ich kann Monats- und Tageszinsen berechnen.']),
-    uk(5, 'Zinseszinsen', ['Ich kann Zinseszinsen berechnen.']),
+    uk(1, 'Prozentrechnen', {
+      P1: 'Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.',
+      P2: 'Ich kann Sachaufgaben zu Rabatt, Mehrwertsteuer und Anteilen von Anteilen lösen.',
+    }),
+    uk(2, 'Vermehrter und verminderter Grundwert', {
+      V1: 'Ich kann den vermehrten oder verminderten Grundwert berechnen.',
+      V2: 'Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen.',
+    }),
+    uk(3, 'Zinsrechnen', {
+      Z1: 'Ich kann die Jahreszinsen berechnen.',
+      Z2: 'Ich kann das Kapital oder den Zinssatz berechnen.',
+    }),
+    uk(4, 'Monatszinsen. Tageszinsen', {
+      T1: 'Ich kann Monatszinsen berechnen.',
+      T2: 'Ich kann Tageszinsen berechnen.',
+    }),
+    uk(5, 'Zinseszinsen', {
+      J1: 'Ich kann Zinseszinsen Jahr für Jahr berechnen.',
+      J2: 'Ich kann Zinseszinsen mit dem Zinsfaktor berechnen und Angebote vergleichen.',
+    }),
   ]],
   ['Prismen', [
     uk(1, 'Prisma', ['Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen.']),
@@ -194,6 +209,11 @@ const heft = {
   '8.4.4': 'Setze den Term immer in Klammern ein. Schreibe dazu, welche Gleichung du in welche einsetzt, zum Beispiel „(1) in (2)“.',
   '8.4.5': 'Schreibe gleiche Variablen genau untereinander. Notiere „(1) + (2)“ oder „(1) − (2)“ und bei Bedarf „(1) · 3“.',
   '8.4.6': 'Stelle beide Gleichungen nach y um. Vergleiche dann die Steigungen und die y-Achsenabschnitte.',
+  '8.5.1': 'Schreibe zuerst auf, was gegeben und was gesucht ist: G, W oder p %. Schreibe dann den Dreisatz als Tabelle oder die Formel mit den eingesetzten Werten.',
+  '8.5.2': 'Schreibe über die Rechnung, zu wie viel Prozent der neue Wert gehört, zum Beispiel „100 % + 20 % = 120 %“.',
+  '8.5.3': 'Schreibe K, p % und Z untereinander und markiere, was gesucht ist. Schreibe erst die Formel, dann die Formel mit den eingesetzten Werten.',
+  '8.5.4': 'Schreibe die Zeit als Bruch vom Jahr auf: 5 Monate sind 5⁄12 Jahr, 90 Tage sind 90⁄360 Jahr.',
+  '8.5.5': 'Lege eine Tabelle an: Jahr, Kapital am Anfang, Zinsen, Kapital am Ende. Das Kapital am Ende ist das Kapital am Anfang vom nächsten Jahr.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -380,6 +400,49 @@ const wortspeicher = {
     w('identisch', 'M', 'Genau gleich: Zwei identische Geraden liegen aufeinander.'),
     w('wahre Aussage', 'M', 'Eine Gleichung ohne Variable, die stimmt, zum Beispiel 0 = 0. Die Gleichung 0 = 5 ist eine falsche Aussage.'),
   ],
+  // Kapitel 5 (ADR 0072): Auf F heißt es „das Ganze“, „der Teil“ und „Guthaben“; „Grundwert“ und „Kapital“ stehen ab G, die Faktoren ab M.
+  '8.5.1': [
+    w('Rabatt', 'F', 'Ein Preisnachlass in Prozent vom alten Preis.'),
+    w('Grundwert', 'G', 'Das Ganze. Es gehört zu 100 %.'),
+    w('Prozentwert', 'G', 'Der Teil vom Ganzen, in derselben Einheit wie der Grundwert.'),
+    w('Prozentsatz', 'G', 'Der Anteil in Prozent.'),
+    w('Mehrwertsteuer', 'M', 'Eine Steuer, die auf den Preis kommt: meist 19 %, bei Lebensmitteln und Büchern 7 %.'),
+    w('Nettopreis', 'M', 'Der Preis ohne Mehrwertsteuer.'),
+    w('Bruttopreis', 'M', 'Der Preis mit Mehrwertsteuer.'),
+    w('Skonto', 'M', 'Ein Nachlass für alle, die eine Rechnung schnell bezahlen.'),
+  ],
+  '8.5.2': [
+    w('Erhöhung', 'F', 'Etwas wird mehr oder teurer.'),
+    w('Senkung', 'F', 'Etwas wird weniger oder billiger.'),
+    w('vermehrter Grundwert', 'G', 'Der Grundwert plus die Erhöhung. Er gehört zu mehr als 100 %.'),
+    w('verminderter Grundwert', 'G', 'Der Grundwert minus die Senkung. Er gehört zu weniger als 100 %.'),
+    w('Wachstumsfaktor', 'M', 'Die Zahl, mit der du den alten Wert malnimmst, wenn er wächst. Bei plus 5 % ist q = 1,05.'),
+    w('Abnahmefaktor', 'M', 'Die Zahl, mit der du den alten Wert malnimmst, wenn er kleiner wird. Bei minus 5 % ist q = 0,95.'),
+  ],
+  '8.5.3': [
+    w('Zinsen', 'F', 'Geld, das die Bank für gespartes Geld zahlt. Für geliehenes Geld zahlt man Zinsen an die Bank.'),
+    w('Zinssatz', 'F', 'Die Prozente, mit denen die Zinsen berechnet werden. Der Zinssatz gilt für ein Jahr.'),
+    w('Guthaben', 'F', 'Das Geld auf einem Konto.'),
+    w('Kapital', 'G', 'Das Geld, das angelegt oder geliehen wird. Es ist der Grundwert beim Zinsrechnen.'),
+    w('Kredit', 'G', 'Geld, das man sich bei der Bank leiht.'),
+    w('Jahreszinsen', 'G', 'Die Zinsen für ein ganzes Jahr.'),
+    w('Zinsformel', 'M', 'Die Formel für die Jahreszinsen: Z = K · p : 100.'),
+  ],
+  '8.5.4': [
+    w('Vierteljahr', 'F', 'Der vierte Teil vom Jahr: 3 Monate.'),
+    w('Monatszinsen', 'G', 'Die Zinsen für einige Monate: ein Teil der Jahreszinsen.'),
+    w('Tageszinsen', 'G', 'Die Zinsen für einige Tage: ein Teil der Jahreszinsen.'),
+    w('Zinstage', 'G', 'Die Tage, für die es Zinsen gibt. Die Bank rechnet jeden Monat mit 30 Tagen.'),
+    w('Bankjahr', 'M', 'Das Jahr der Bank: 12 Monate mit je 30 Tagen, zusammen 360 Tage.'),
+    w('Dispokredit', 'E', 'Geld, um das man sein Konto überziehen darf. Dafür verlangt die Bank hohe Zinsen.'),
+  ],
+  '8.5.5': [
+    w('Zinseszinsen', 'F', 'Zinsen auf Zinsen: Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen.'),
+    w('Anfangskapital', 'G', 'Das Geld, das am Anfang angelegt wird. Es heißt K₀.'),
+    w('Endkapital', 'G', 'Das Geld am Ende, mit allen Zinsen.'),
+    w('Zinsfaktor', 'M', 'Die Zahl, mit der das Kapital jedes Jahr malgenommen wird. Bei 3 % ist q = 1,03.'),
+    w('Laufzeit', 'M', 'Die Zeit, für die das Geld angelegt ist.'),
+  ],
 };
 
 Object.assign(wortspeicher, {
@@ -494,6 +557,16 @@ const merkzettel = {
   '8.4.5-A1': { regel: 'Additionsverfahren: Addiere die beiden Gleichungen, wenn dabei eine Variable wegfällt. Stehen gleiche Glieder untereinander, subtrahierst du.', beispiel: '(1) 2x + y = 7 und (2) x − y = 2\n(1) + (2): 3x = 9, also x = 3\ny = 7 − 6 = 1, Lösung (3; 1)' },
   '8.4.5-A2': { regel: 'Fällt beim Addieren noch keine Variable weg, vervielfachst du erst eine Gleichung. Nimm dabei jedes Glied auf beiden Seiten mal.', beispiel: '(1) 2x + 3y = 12 und (2) x − y = 1\n(2) · 3: 3x − 3y = 3\n(1) + (2): 5x = 15' },
   '8.4.6-L1': { regel: 'Schneiden sich die Geraden, gibt es genau eine Lösung. Parallele Geraden bedeuten keine Lösung, aufeinanderliegende Geraden unendlich viele Lösungen.', beispiel: 'y = 2x + 1 und y = 2x − 3:\ngleiche Steigung, anderer Abschnitt\nparallel, also keine Lösung' },
+  '8.5.1-P1': { regel: 'Der Grundwert G gehört zu 100 %, der Prozentwert W zum Prozentsatz p %. Rechne mit dem Dreisatz über 1 % oder mit W = G · p : 100.', beispiel: '15 % von 240 €:\n240 € : 100 · 15 = 36 €' },
+  '8.5.1-P2': { regel: 'Rabatt und Skonto ziehst du vom Preis ab, die Mehrwertsteuer kommt dazu. Bei einem Anteil vom Anteil ist das erste Ergebnis der neue Grundwert.', beispiel: '100 € ohne Mehrwertsteuer:\n100 € : 100 · 19 = 19 €\nBruttopreis: 100 € + 19 € = 119 €' },
+  '8.5.2-V1': { regel: 'Steigt ein Wert um p %, gehört der neue Wert zu 100 % + p %. Sinkt er um p %, gehört der neue Wert zu 100 % − p %.', beispiel: '80 € steigen um 20 %:\n100 % + 20 % = 120 %\n80 € · 1,2 = 96 €' },
+  '8.5.2-V2': { regel: 'Der neue Wert gehört zu 100 % + p % oder zu 100 % − p %. Rechne von dort zurück auf 100 % oder teile durch den Faktor q.', beispiel: 'Nach plus 20 % sind es 96 €:\n96 € : 120 · 100 = 80 €\noder 96 € : 1,2 = 80 €' },
+  '8.5.3-Z1': { regel: 'Das Kapital K ist der Grundwert, der Zinssatz p % der Prozentsatz, die Zinsen Z sind der Prozentwert. Für ein Jahr gilt Z = K · p : 100.', beispiel: '800 € zu 3 %:\n800 € · 3 : 100 = 24 €' },
+  '8.5.3-Z2': { regel: 'Das Kapital berechnest du mit K = Z · 100 : p. Den Zinssatz berechnest du mit p = Z · 100 : K.', beispiel: '24 € Zinsen bei 3 %:\n24 € · 100 : 3 = 800 €\n24 € Zinsen für 800 €:\n24 · 100 : 800 = 3' },
+  '8.5.4-T1': { regel: 'Für m Monate gibt es m Zwölftel der Jahreszinsen: Z = K · p : 100 · m : 12.', beispiel: '1200 € zu 2 % für 5 Monate:\nJahreszinsen: 1200 € · 2 : 100 = 24 €\n24 € : 12 · 5 = 10 €' },
+  '8.5.4-T2': { regel: 'Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. Für t Tage gilt Z = K · p : 100 · t : 360.', beispiel: '1800 € zu 2 % für 90 Tage:\nJahreszinsen: 1800 € · 2 : 100 = 36 €\n36 € : 360 · 90 = 9 €' },
+  '8.5.5-J1': { regel: 'Bleiben die Zinsen auf dem Konto, bringen sie im nächsten Jahr selbst Zinsen. Rechne Jahr für Jahr mit dem neuen Guthaben.', beispiel: '1000 € zu 10 %:\nJahr 1: 1000 € + 100 € = 1100 €\nJahr 2: 1100 € + 110 € = 1210 €' },
+  '8.5.5-J2': { regel: 'Jedes Jahr wird das Kapital mit dem Zinsfaktor q = 1 + p : 100 malgenommen. Nach n Jahren gilt Kₙ = K₀ · qⁿ.', beispiel: '2000 € zu 5 % für 2 Jahre:\nq = 1,05\n2000 € · 1,05 · 1,05 = 2205 €' },
   '8.4.6-L2': { regel: 'Fallen beim Rechnen beide Variablen weg, entscheidet die Aussage: Eine falsche Aussage heißt keine Lösung, eine wahre Aussage unendlich viele Lösungen.', beispiel: '0 = 5 ist falsch: keine Lösung\n0 = 0 ist wahr: unendlich viele Lösungen' },
 };
 
@@ -559,6 +632,16 @@ const voraussetzungen = {
   '8.4.5-A2': ['8.4.5-A1', '8.4.3-K1', '8.4.4-N1'],
   '8.4.6-L1': ['8.4.2-S2', '8.3.5-S1'],
   '8.4.6-L2': ['8.4.6-L1', '8.4.5-A1'],
+  '8.5.1-P1': ['7.7.4-W1', '7.7.3-S1', '7.7.5-R1'],
+  '8.5.1-P2': ['8.5.1-P1', '7.7.X2-A1'],
+  '8.5.2-V1': ['8.5.1-P1', '7.7.4-W2'],
+  '8.5.2-V2': ['8.5.2-V1', '7.7.5-R1'],
+  '8.5.3-Z1': ['8.5.1-P1', '7.7.4-W1'],
+  '8.5.3-Z2': ['8.5.3-Z1', '7.7.5-R1', '7.7.3-S1'],
+  '8.5.4-T1': ['8.5.3-Z1', '7.6.1-P1'],
+  '8.5.4-T2': ['8.5.4-T1'],
+  '8.5.5-J1': ['8.5.3-Z1', '8.5.2-V1'],
+  '8.5.5-J2': ['8.5.5-J1', '8.5.2-V1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -623,6 +706,16 @@ const grundlagen = {
   '8.4.5-A2': 'An zwei Gleichungen erkennen, ob addieren oder subtrahieren eine Variable wegfallen lässt',
   '8.4.6-L1': 'Am Bild zweier Geraden wählen: genau eine Lösung, keine Lösung oder unendlich viele Lösungen',
   '8.4.6-L2': 'An zwei Wertetabellen erkennen, ob es ein gemeinsames Zahlenpaar gibt',
+  '8.5.1-P1': 'Am Prozentband oder in der Dreisatztabelle den Teil, das Ganze oder die Prozente bestimmen (10 %, 25 %, 50 %, 75 %)',
+  '8.5.1-P2': 'Am Prozentband den Rabatt in Euro und den neuen Preis bestimmen',
+  '8.5.2-V1': 'Mit „100 % + 25 % = 125 %“ am Prozentband oder in der Dreisatztabelle den neuen Wert bestimmen',
+  '8.5.2-V2': 'Am Prozentband oder in der Dreisatztabelle vom neuen Wert auf 100 % zurückrechnen',
+  '8.5.3-Z1': 'In der Dreisatztabelle die Zinsen für ein Jahr bestimmen (1 %, 2 %, 5 %, 10 %)',
+  '8.5.3-Z2': 'In der Dreisatztabelle das Guthaben oder den Zinssatz bestimmen',
+  '8.5.4-T1': 'In der Tabelle aus den Zinsen für ein Jahr die Zinsen für ein halbes Jahr oder ein Vierteljahr bestimmen',
+  '8.5.4-T2': 'In der Tabelle mit 360 Tagen für ein Jahr die Zinsen für 180, 90 oder 30 Tage bestimmen',
+  '8.5.5-J1': 'In einer Tabelle für zwei Jahre mit 10 % die Zinsen und das neue Guthaben eintragen',
+  '8.5.5-J2': 'Eine Tabelle mit dem Guthaben Jahr für Jahr fortsetzen und zwei Angebote vergleichen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
@@ -689,6 +782,16 @@ const bp = {
   '8.4.5-A2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
   '8.4.6-L1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
   '8.4.6-L2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.5.1-P1': '3.2.1 (4)',
+  '8.5.1-P2': '3.2.1 (4), 2.3 (12)',
+  '8.5.2-V1': '3.2.1 (4), Nummer nicht geprüft',
+  '8.5.2-V2': '3.2.1 (4), Nummer nicht geprüft',
+  '8.5.3-Z1': '3.2.1 Zinsrechnung, Nummer nicht geprüft',
+  '8.5.3-Z2': '3.2.1 Zinsrechnung, Nummer nicht geprüft',
+  '8.5.4-T1': '3.2.1 Zinsrechnung, Nummer nicht geprüft',
+  '8.5.4-T2': '3.2.1 Zinsrechnung, Nummer nicht geprüft',
+  '8.5.5-J1': '3.2.1 Zinseszins, Nummer nicht geprüft',
+  '8.5.5-J2': '3.2.1 Zinseszins, Nummer nicht geprüft',
 };
 
 // IDs: Kapitel "8.1", Unterkapitel "8.1.3", Abstecher "8.1.X2", Lernziel "8.1.3-B2". Unterkapitel ohne feine Lernziele haben "8.2.1-L1".

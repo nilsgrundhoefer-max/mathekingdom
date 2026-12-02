@@ -44,7 +44,7 @@ const schaubildText = (g) => [`Schaubild: nach rechts „${g.skala.x.name}“ bi
   g.zuege?.length && g.zuege.map((z) => zugText(g.skala, z)).join('; ')].filter(Boolean).join('; ');
 const wtabText = (b) => b.tabellen.map((t) => `${t.n ? `${t.n}: ` : ''}${t.zeilen.map((z) => `${z[0]}: ${z.slice(1).map((c) => (typeof c === 'object' ? '?' : c)).join(' | ')}`).join(' / ')}`).join('; ');
 const dsZelle = (c) => (typeof c === 'object' ? `? ${c.einheit ?? ''}`.trim() : c);
-const dsPfeil = (p) => (typeof p === 'object' ? `${p.zeichen} ▫` : p);
+const dsPfeil = (p) => (p && typeof p === 'object' ? `${p.zeichen} ▫` : p ?? '–');
 const dsText = (b) => `${b.kopf.join(' | ')}: ${b.zeilen.map((z) => z.map(dsZelle).join(' → ')).join(' / ')}${b.pfeile?.length ? `; Rechenpfeile ${b.pfeile.map((p) => (p.links === p.rechts || typeof p.links === 'object' ? dsPfeil(p.links) : `links ${p.links}, rechts ${p.rechts}`)).join(', dann ')}` : ''}`;
 const gitterText = (g) => g.skala ? schaubildText(g) : [`${g.achsen ? 'Koordinatensystem' : 'Karogitter'} ${g.b} × ${g.h}${g.ursprung ? ` mit vier Quadranten, Nullpunkt bei Kästchen ${g.ursprung.join('|')}` : ''}`,
   g.punkte?.length && `Punkte ${g.punkte.map((p) => `${p.n ?? ''}${pt([p.x, p.y])}`).join(', ')}`,

@@ -1802,6 +1802,36 @@
    "beschreibung": "Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein.",
    "hinweis": "Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y.",
    "kind": "Du setzt jetzt nur zwei Terme für dieselbe Variable gleich."
+  },
+  "zins-faktor-ohne-eins": {
+   "beschreibung": "Nimmt den Prozentsatz als Faktor und vergisst die 1 (rechnet bei plus 20 % mit 0,2 statt mit 1,2).",
+   "hinweis": "Der alte Wert gehört zu 100 %, also zum Faktor 1. Bei plus 20 % ist der Faktor 1,2, bei minus 20 % ist er 0,8.",
+   "kind": "Du weißt jetzt: Zum Faktor gehört die 1 für den alten Wert."
+  },
+  "zins-statt-endkapital": {
+   "beschreibung": "Verwechselt die Zinsen mit dem Kapital am Ende: nennt nur die Zinsen, wenn das neue Guthaben gefragt ist, oder umgekehrt.",
+   "hinweis": "Lies die Frage noch einmal: Sind die Zinsen gesucht oder das Kapital mit den Zinsen?",
+   "kind": "Du prüfst jetzt: Sind die Zinsen gesucht oder das Guthaben mit Zinsen?"
+  },
+  "zins-zeit-vergessen": {
+   "beschreibung": "Rechnet die Zinsen für das ganze Jahr, obwohl das Geld nur einige Monate oder Tage angelegt ist.",
+   "hinweis": "Der Zinssatz gilt für ein Jahr. Für einen Teil des Jahres gibt es nur den passenden Teil der Jahreszinsen.",
+   "kind": "Du achtest jetzt darauf: Der Zinssatz gilt für ein ganzes Jahr."
+  },
+  "zins-monate-ohne-zwoelf": {
+   "beschreibung": "Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen.",
+   "hinweis": "5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5.",
+   "kind": "Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate."
+  },
+  "zins-tage-365": {
+   "beschreibung": "Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr.",
+   "hinweis": "Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen.",
+   "kind": "Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr."
+  },
+  "zins-zinseszins-linear": {
+   "beschreibung": "Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.",
+   "hinweis": "Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.",
+   "kind": "Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus."
   }
  },
  "kompetenzen": {

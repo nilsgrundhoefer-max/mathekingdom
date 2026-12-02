@@ -1,10 +1,10 @@
 # Aufgaben Klasse 8: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1416 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1656 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1416).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1656).
 
 ## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
 
@@ -4574,6 +4574,1048 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne (1) · (−2) − (2). Links f
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Untersuche das Gleichungssystem rechnerisch. / (1) 3x + y = −2 / (2) ax + 2y = −3 / Bestimme a so, dass das Gleichungssystem keine Lösung hat. Zeige dann, dass beim Rechnen eine falsche Aussage entsteht. Lösung: **6**. Typische Fehler: 3 (lgs-eine-seite-vervielfacht), −6 (vorzeichen-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = 2x + 1 / (2) y = ax + 4 / Für einen einzigen Wert von a hat das Gleichungssystem nicht genau eine Lösung. Bestimme diesen Wert. Lösung: **2**. Typische Fehler: −2 (fkt-steigung-vorzeichen), 1 (fkt-m-b-vertauscht).
 
+## 8.5.1-P1: Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.
+
+Grundlage, die F übt: Am Prozentband oder in der Dreisatztabelle den Teil, das Ganze oder die Prozente bestimmen (10 %, 25 %, 50 %, 75 %)
+
+Baut auf: 7.7.4-W1 (Ich kann den Prozentwert berechnen.), 7.7.3-S1 (Ich kann den Prozentsatz berechnen.), 7.7.5-R1 (Ich kann den Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Ganze gehört zu 100 %. *Beispiel:* 25 % sind ein Viertel. Ein Viertel von 80 kg sind 20 kg. *Lösungsschritt:* Halbiere das Ganze zweimal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Familie hat im Monat 3200 €. / 25 % davon kostet die Miete. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 25 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Geld | 0 | **800** € | · | · | 3200 € |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bei der Wahl zum Schülerrat gibt es 400 Stimmen. / 300 Stimmen sind für Ole. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Stimmen | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 400 Stimmen | 100 % |  |
+  | : 4 | 100 Stimmen | **25** % | : 4 |
+  | · 3 | 300 Stimmen | **75** % | · 3 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · 75 % vom Geld einer Familie kostet die Miete. / Das sind 2250 €. / Berechne, wie viel Euro die Familie im Monat hat. _(Bild: Prozentband bis 100 % (unten: Geld), gefärbt bis 75 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ · | 75 % ↔ 2250 € | 100 % ↔ ?)_ Lösung: **3000 €**. Typische Fehler: 1687,50 (grundwert-prozentwert-vertauscht), 750 (dreisatz-zwischenwert), 2325 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 300 (prozent-dezimal-stelle).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schule sammelt 800 kg Müll. / 25 % davon sind Papier. / Berechne, wie viele Kilogramm Papier das sind. / Entscheide, was gesucht ist. / Rechne nicht. _(Bild: Prozentband bis 100 % (unten: Müll), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ ? | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 800 kg)_
+  - ☑ der Teil
+  - ☐ das Ganze
+  - ☐ die Prozente
+- `05` AFB II · _Argumentieren_ · Ben verdient beim Ferienjob 400 €. / Ben spart 25 % davon. / Berechne, wie viel Euro das sind. / Lena sagt: „Die Lösung ist 25 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Lohn), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ ? | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 400 €)_
+  - ☐ Stimmt.
+  - ☐ Falsch. / Die Lösung ist 200 €.
+  - ☑ Falsch. / Die Lösung ist 100 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10 % der Jugendlichen einer Schule kommen mit dem Rad. / Das sind 20 Jugendliche. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Jugendliche | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 % | 20 Jugendliche |  |
+  | · 5 | 50 % | **100** Jugendliche | · 5 |
+  | · 2 | 100 % | **200** Jugendliche | · 2 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Grundwert gehört zu 100 %. Rechne über einen Zwischenschritt. *Beispiel:* 30 % von 50 kg: 10 % sind 5 kg, 30 % sind 15 kg. *Lösungsschritt:* Rechne erst 10 % aus. Rechne dann auf 20 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bei der Wahl zum Schülerrat gibt es 500 Stimmen. / 20 % der Stimmen sind für Ida. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Stimmen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 500 Stimmen |  |
+  | : **10** | 10 % | **50** Stimmen | : **10** |
+  | · **2** | 20 % | **100** Stimmen | · **2** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schule sammelt 700 kg Müll. / 210 kg davon sind Papier. / Berechne, wie viel Prozent vom Müll Papier sind. _(Bild: Prozentband bis 100 % (unten: Müll), gefärbt bis 30 %: 0 % ↔ 0 | ? ↔ 210 kg | 100 % ↔ 700 kg)_ Lösung: **30 %**. Typische Fehler: 210 (prozentsatz-als-prozentwert), 3 (prozent-dezimal-stelle), 0,3 (prozent-dezimal-stelle), 70 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 40 % vom Speicher von einem Handy sind belegt. / Das sind 100 GB. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Speicher | Rechenpfeil |
+  |---|---|---|---|
+  |  | 40 % | 100 GB |  |
+  | : **2** | 20 % | **50** GB | : **2** |
+  | · **5** | 100 % | **250** GB | · **5** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 60 % der Karten für ein Konzert sind schon verkauft. / Das sind 300 Karten. / Berechne, wie viele Karten es gibt. / Entscheide, was gesucht ist. / Rechne nicht. _(Bild: Prozentband bis 100 % (unten: Karten), gefärbt bis 60 %: 0 % ↔ 0 | 60 % ↔ 300 Karten | 100 % ↔ ?)_
+  - ☐ der Prozentsatz
+  - ☐ der Prozentwert
+  - ☑ der Grundwert
+- `05` AFB II · _Argumentieren_ · An einer Schule sind 300 Jugendliche. / 120 Jugendliche kommen mit dem Rad. / Berechne, wie viel Prozent der Jugendlichen mit dem Rad kommen. / Emre sagt: „Die Lösung ist 4 %.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Jugendliche), gefärbt bis 40 %: 0 % ↔ 0 | ? ↔ 120 Jugendliche | 100 % ↔ 300 Jugendliche)_
+  - ☐ Falsch. / Die Lösung ist 60 %.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Die Lösung ist 40 %.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Für ein Konzert gibt es 300 Karten. / 1 % der Karten sind schon verkauft. / Berechne, wie viele Karten verkauft sind. / Kreuze die passende Rechnung an.
+  - ☐ 300 − 1
+  - ☐ 300 : 1 · 100
+  - ☑ 300 : 100 · 1
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit dem Dreisatz über 1 % oder mit der Formel W = G · p : 100. *Lösungsschritt:* Teile den Grundwert durch 100 und multipliziere mit dem Prozentsatz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas verdient beim Ferienjob 425 €. Jonas spart 48 % davon. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro das sind. Lösung: **204 €**. Typische Fehler: 48 (prozentsatz-als-prozentwert), 4,25 (dreisatz-zwischenwert), 2040 (prozent-dezimal-stelle), 20,40 (prozent-dezimal-stelle), 221 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Schule sammelt 360 kg Müll. 45 kg davon sind Papier. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Prozent vom Müll Papier sind. Lösung: **12,5 %**. Typische Fehler: 800 (grundwert-prozentwert-vertauscht), 45 (prozentsatz-als-prozentwert), 1,25 (prozent-dezimal-stelle), 0,125 (prozent-dezimal-stelle), 87,5 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sportverein hat 350 Mitglieder. 76 % der Mitglieder sind Jugendliche. / Du darfst den Taschenrechner nutzen. / Rechne mit der Dezimalzahl. / 76 % = ▢ / Prozentwert: ▢ Mitglieder Lösung: d = **0,76**, w = **266**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 28 % vom Geld einer Familie kostet die Miete. Das sind 1022 €. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro die Familie im Monat hat. Lösung: **3650 €**. Typische Fehler: 286,16 (grundwert-prozentwert-vertauscht), 36,50 (dreisatz-zwischenwert), 1050 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 365 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena spart 32 % vom Lohn aus dem Ferienjob. Das sind 179,20 €. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro Lena verdient. / Kreuze die passende Rechnung an.
+  - ☑ 179,2 : 32 · 100
+  - ☐ 179,2 + 32
+  - ☐ 179,2 : 100 · 32
+  - ☐ 32 : 179,2 · 100
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jonas verdient beim Ferienjob 250 €. Jonas spart 127,50 € davon. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Prozent vom Lohn das sind. / Ida rechnet: 250 : 127,5 · 100. / Beschreibe den Fehler.
+  - ☐ Ida hat die falsche Rechenart gewählt. Richtig ist 127,5 : 100 · 250.
+  - ☐ Ida hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 250 − 127,5.
+  - ☑ Ida hat den Grundwert durch den Prozentwert geteilt. Richtig ist 127,5 : 250 · 100.
+  - ☐ Ida hat richtig gerechnet.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre zuerst, welcher Wert zu 100 % gehört. Rechne dann den Prozentwert aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Familie hat im Monat 2850 €. 42,5 % davon kostet die Miete. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro die Miete kostet. Lösung: **1211,25 €**. Typische Fehler: 42,50 (prozentsatz-als-prozentwert), 28,50 (dreisatz-zwischenwert), 12112,50 (prozent-dezimal-stelle), 121,13 (prozent-dezimal-stelle), 1638,75 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bei der Wahl zum Schülerrat gibt es 130 Stimmen. 84 Stimmen sind für Noah. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Prozent der Stimmen Noah bekommt. Runde auf eine Stelle nach dem Komma. Lösung: **64,6 %**. Typische Fehler: 154,762 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 12,5 % vom Müll einer Schule sind Papier. Das sind 80 kg. / Du darfst den Taschenrechner nutzen. / Berechne, wie viele Kilogramm Müll die Schule sammelt. Lösung: **640 kg**. Typische Fehler: 10 (grundwert-prozentwert-vertauscht), 6,4 (dreisatz-zwischenwert), 92,5 (prozentsatz-als-prozentwert), 100 (prozentsatz-als-prozentwert), 64 (prozent-dezimal-stelle).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · In der Klasse 8a sind 13 von 25 Jugendlichen für eine Fahrt ans Meer. In der Klasse 8b sind es 12 von 20 Jugendlichen. / Du darfst den Taschenrechner nutzen. / Entscheide, in welcher Klasse der Anteil größer ist.
+  - ☐ Klasse 8a mit 60 %
+  - ☐ Beide Anteile sind gleich groß.
+  - ☑ Klasse 8b mit 60 %
+  - ☐ Klasse 8a mit 52 %
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Schulfest hatte im letzten Jahr 160 Gäste. In diesem Jahr sind es 180 Gäste. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Prozent vom letzten Jahr das sind. Lösung: **112,5 %**. Typische Fehler: 12,5 (sach-frage-verfehlt), 88,889 (grundwert-prozentwert-vertauscht), 20 (prozentsatz-als-prozentwert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jonas spart 36 % vom Lohn aus dem Ferienjob. Das sind 201,60 €. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro Jonas verdient. / Emre rechnet: 201,6 : 100 · 36. / Beschreibe den Fehler.
+  - ☐ Emre hat die falsche Rechenart gewählt. Richtig ist 201,6 · 36.
+  - ☑ Emre hat den Prozentwert wie einen Grundwert behandelt. Richtig ist 201,6 : 36 · 100.
+  - ☐ Emre hat richtig gerechnet.
+  - ☐ Emre hat die Zahlen in der falschen Reihenfolge eingesetzt. Richtig ist 201,6 + 36.
+
+## 8.5.1-P2: Ich kann Sachaufgaben zu Rabatt, Mehrwertsteuer und Anteilen von Anteilen lösen.
+
+Grundlage, die F übt: Am Prozentband den Rabatt in Euro und den neuen Preis bestimmen
+
+Baut auf: 8.5.1-P1 (Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.), 7.7.X2-A1 (Ich kann mit Rabatt, Skonto und Mehrwertsteuer rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Preis gehört zu 100 %. Der Rabatt ist ein Teil davon. *Beispiel:* 25 % Rabatt auf 60 €: Ein Viertel von 60 € sind 15 €. *Lösungsschritt:* Halbiere den Preis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Rucksack kostet 60 €. / Es gibt 50 % Rabatt. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 50 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 25 % | 50 % | 75 % | 100 % |
+  |---|---|---|---|---|---|
+  | Preis | 0 | · | **30** € | · | 60 € |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Skateboard kostet 40 €. / Es gibt 10 % Rabatt. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 40 € |  |
+  | : 2 | 50 % | **20** € | : 2 |
+  | : 5 | 10 % | **4** € | : 5 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Drucker kostet 200 €. / Es gibt 50 % Rabatt. / Berechne den neuen Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 200 €)_ Lösung: **100 €**. Typische Fehler: 150 (prozentsatz-als-prozentwert), 300 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Skateboard kostet 80 €. / Es gibt 50 % Rabatt. / Berechne den Rabatt und den neuen Preis. / Rabatt: ▢ € / Neuer Preis: ▢ € _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 80 €)_ Lösung: r = **40**, n = **40**
+- `05` AFB II · _Argumentieren_ · Eine Gitarre kostet 120 €. / Es gibt 25 % Rabatt. / Paul sagt: „Der neue Preis ist 30 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 25 %: 0 % ↔ 0 | 25 % ↔ 30 € | 50 % ↔ · | 75 % ↔ · | 100 % ↔ 120 €)_
+  - ☐ Falsch. / Der neue Preis ist 95 €.
+  - ☑ Falsch. / 30 € ist der Rabatt. / Der neue Preis ist 90 €.
+  - ☐ Stimmt.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Drucker kostet 120 €. / Es gibt 50 % Rabatt. / Berechne den Rabatt in Euro. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 50 %: 0 % ↔ 0 | 25 % ↔ · | 50 % ↔ ? | 75 % ↔ · | 100 % ↔ 120 €)_ Lösung: **60 €**. Typische Fehler: 50 (prozentsatz-als-prozentwert), 12 (dreisatz-zwischenwert).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Preis ist der Grundwert. Der Rabatt ist der Prozentwert. *Beispiel:* 25 % Rabatt auf 60 €: Ein Viertel von 60 € sind 15 €. *Lösungsschritt:* Rechne erst 10 % aus. Rechne dann auf 30 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Lautsprecher kostet 350 €. / Es gibt 30 % Rabatt. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 350 € |  |
+  | : **10** | 10 % | **35** € | : **10** |
+  | · **3** | 30 % | **105** € | · **3** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gitarre kostet 350 €. / Es gibt 40 % Rabatt. / Berechne den neuen Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 40 %: 0 % ↔ 0 | 40 % ↔ ? | 100 % ↔ 350 €)_ Lösung: **210 €**. Typische Fehler: 140 (sach-frage-verfehlt), 310 (prozentsatz-als-prozentwert), 490 (sach-falsche-rechnung).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Uhr kostet 350 €. / Der Preis ist auf 245 € reduziert. / Berechne den Rabatt in Prozent. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 30 %: 0 % ↔ 0 | ? ↔ · | 100 % ↔ 350 €)_ Lösung: **30 %**. Typische Fehler: 105 (prozentsatz-als-prozentwert), 70 (sach-frage-verfehlt), 42,857 (alter-grundwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Uhr kostet 70 €. / Es gibt 10 % Rabatt. / Berechne den Rabatt und den neuen Preis. / Rabatt: ▢ € / Neuer Preis: ▢ € Lösung: r = **7**, n = **63**
+- `05` AFB II · _Argumentieren_ · Ein Rucksack kostet 150 €. / Es gibt 30 % Rabatt. / Paul sagt: „Der neue Preis ist 45 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 30 %: 0 % ↔ 0 | 30 % ↔ 45 € | 100 % ↔ 150 €)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / 45 € ist der Rabatt. / Der neue Preis ist 105 €.
+  - ☐ Falsch. / Der neue Preis ist 120 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kopfhörer kostet im Laden am Markt 100 €. / Dort gibt es 40 % Rabatt. / Im Laden am Bahnhof kostet der Kopfhörer 70 €. / Dort gibt es 10 % Rabatt. / Entscheide, wo der neue Preis kleiner ist.
+  - ☐ Beide Preise sind gleich.
+  - ☑ Am Markt mit 60 €
+  - ☐ Am Bahnhof mit 63 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Mehrwertsteuer kommt auf den Nettopreis. Der Nettopreis gehört zu 100 %. *Lösungsschritt:* Berechne die Mehrwertsteuer in Euro und addiere sie zum Nettopreis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kopfhörer kostet ohne Mehrwertsteuer 120 €. Dazu kommen 19 % Mehrwertsteuer. / Du darfst den Taschenrechner nutzen. / Berechne den Bruttopreis. Lösung: **142,80 €**. Typische Fehler: 22,80 (sach-frage-verfehlt), 139 (prozentsatz-als-prozentwert), 97,20 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Einkauf mit Lebensmitteln kostet ohne Mehrwertsteuer 75 €. Dazu kommen 7 % Mehrwertsteuer. / Du darfst den Taschenrechner nutzen. / Berechne die Mehrwertsteuer und den Bruttopreis. / Mehrwertsteuer: ▢ € / Bruttopreis: ▢ € Lösung: m = **5,25**, b = **80,25**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Eine Rechnung für neue Fahrräder ist 1600 € hoch. Wer in 10 Tagen zahlt, bekommt 2 % Skonto. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den Betrag mit Skonto. Lösung: **1568 €**. Typische Fehler: 32 (sach-frage-verfehlt), 1598 (prozentsatz-als-prozentwert), 1632 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kopfhörer kostet 65 €. Der Preis ist auf 42,25 € reduziert. / Du darfst den Taschenrechner nutzen. / Berechne den Rabatt in Prozent. Lösung: **35 %**. Typische Fehler: 22,75 (prozentsatz-als-prozentwert), 65 (sach-frage-verfehlt), 53,846 (alter-grundwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für ein Konzert gibt es 800 Karten. 60 % davon sind Stehplätze. 20 % der Stehplätze sind schon verkauft. / Du darfst den Taschenrechner nutzen. / Berechne, wie viele Stehplätze verkauft sind. Lösung: **96 Karten**. Typische Fehler: 160 (alter-grundwert), 480 (sach-schritt-vergessen), 640 (prozentpunkte-prozent).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rucksack kostet ohne Mehrwertsteuer 80 €. Dazu kommen 19 % Mehrwertsteuer. Ole möchte den Bruttopreis wissen. / Elif rechnet: 80 + 19. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☑ Elif hat den Prozentsatz wie Euro addiert. Richtig ist 80 + 15,20.
+  - ☐ Elif hat richtig gerechnet.
+  - ☐ Elif hat die falsche Rechenart gewählt. Richtig ist 80 − 15,20.
+  - ☐ Elif hat die Mehrwertsteuer vergessen. Richtig ist 80 · 19.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruttopreis gehört zu 119 %. Der Nettopreis gehört zu 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Handy kostet mit 19 % Mehrwertsteuer 535,50 €. / Du darfst den Taschenrechner nutzen. / Berechne den Nettopreis. Lösung: **450 €**. Typische Fehler: 433,76 (alter-grundwert), 101,75 (sach-frage-verfehlt), 516,50 (prozentsatz-als-prozentwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ein Tor für den Verein kostet 500 €. Der Händler gibt 10 % Rabatt. Auf den neuen Preis gibt es noch 2 % Skonto. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den Endpreis. Lösung: **441 €**. Typische Fehler: 440 (prozentpunkte-prozent), 450 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für ein Konzert gibt es 800 Karten. 45 % davon sind Stehplätze. 20 % der Stehplätze sind schon verkauft. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Prozent aller Karten verkaufte Stehplätze sind. Lösung: **9 %**. Typische Fehler: 20 (alter-grundwert), 65 (prozentpunkte-prozent), 72 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren_ · Ein Fahrrad kostet ohne Mehrwertsteuer 300 €. Es gibt 20 % Rabatt, und es kommen 19 % Mehrwertsteuer dazu. Lena sagt: „Es ist egal, ob der Laden zuerst den Rabatt abzieht oder zuerst die Mehrwertsteuer aufschlägt.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Stimmt. Rabatt und Mehrwertsteuer heben sich auf: 300 €.
+  - ☑ Stimmt. Beide Wege führen zu 285,60 €.
+  - ☐ Falsch. Zuerst der Rabatt ist besser: 285,60 € statt 357 €.
+  - ☐ Falsch. Zuerst die Mehrwertsteuer ist besser, weil der Rabatt dann größer ist.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 60 % der Jugendlichen einer Schule haben ein eigenes Konto. 15 % davon sparen jeden Monat. Das sind 36 Jugendliche. / Du darfst den Taschenrechner nutzen. / Berechne, wie viele Jugendliche an der Schule sind. Lösung: **400 Jugendliche**. Typische Fehler: 240 (sach-schritt-vergessen), 60 (alter-grundwert), 48 (prozentpunkte-prozent).
+- `06` AFB III · _Argumentieren_ · Ein Laden wirbt: „3 T-Shirts zum Preis von 2“. Ein T-Shirt kostet 6 €. Ben sagt: „Dann spare ich 50 %.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☑ Falsch. Ben spart 6 € von 18 €. Das ist ein Drittel, also etwa 33,3 %.
+  - ☐ Falsch. Ben spart 2 von 3 T-Shirts, also etwa 66,7 %.
+  - ☐ Falsch. Ben spart 6 %.
+  - ☐ Stimmt. Ein T-Shirt ist halb so teuer wie zwei T-Shirts.
+
+## 8.5.2-V1: Ich kann den vermehrten oder verminderten Grundwert berechnen.
+
+Grundlage, die F übt: Mit „100 % + 25 % = 125 %“ am Prozentband oder in der Dreisatztabelle den neuen Wert bestimmen
+
+Baut auf: 8.5.1-P1 (Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.), 7.7.4-W2 (Ich kann Sachaufgaben zum Prozentwert lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Wert gehört zu 100 %. *Beispiel:* 40 € steigen um 25 %: 25 % von 40 € sind 10 €. Neu sind es 50 €. *Lösungsschritt:* Berechne erst die Erhöhung. Addiere sie zum alten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Sara verdient beim Ferienjob 400 € im Monat. / Der Lohn steigt um 20 %. / Der neue Lohn gehört zu 120 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Lohn | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 400 € |  |
+  | : 5 | 20 % | **80** € | : 5 |
+  | · 6 | 120 % | **480** € | · 6 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Freibad hat im Juli 400 Gäste. / Im August sinkt die Zahl der Gäste um 25 %. / Berechne die Zahl der Gäste im August. _(Bild: Prozentband bis 100 % (unten: Gäste), gefärbt bis 75 %: 0 % ↔ 0 | 75 % ↔ ? | 100 % ↔ 400 Gäste)_ Lösung: **300 Gäste**. Typische Fehler: 100 (sach-frage-verfehlt), 375 (prozentsatz-als-prozentwert), 500 (sach-falsche-rechnung).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Finn verdient beim Ferienjob 400 € im Monat. / Der Lohn steigt um 20 %. / Berechne die neuen Prozente und den neuen Wert. / Neue Prozente: 100 % + 20 % = ▢ % / Neuer Lohn: ▢ € _(Bild: Prozentband bis 125 % (unten: Lohn), gefärbt bis 120 %: 0 % ↔ 0 | 100 % ↔ 400 € | · ↔ ?)_ Lösung: q = **120**, n = **480**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gitarre kostet 400 €. / Der Preis sinkt um 25 %. / Der neue Preis gehört zu 75 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 400 € |  |
+  | : 4 | 25 % | **100** € | : 4 |
+  | · 3 | 75 % | **300** € | · 3 |
+
+- `05` AFB II · _Argumentieren_ · Ein Drucker kostet 200 €. / Der Preis steigt um 50 %. / Tom sagt: „Der neue Preis ist 100 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 150 % (unten: Preis), gefärbt bis 150 %: 0 % ↔ 0 | 100 % ↔ 200 € | 150 % ↔ ·)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / 100 € ist nur die Änderung. / Der neue Preis ist 300 €.
+  - ☐ Falsch. / Der neue Preis ist 250 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Freibad hat im Juli 800 Gäste. / Im August sinkt die Zahl der Gäste um 25 %. / Entscheide, zu wie viel Prozent die neue Zahl gehört. _(Bild: Prozentband bis 100 % (unten: Gäste), gefärbt bis 75 %: 0 % ↔ 0 | · ↔ · | 100 % ↔ 800 Gäste)_
+  - ☑ 75 %
+  - ☐ 125 %
+  - ☐ 25 %
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der alte Wert gehört zu 100 %. *Beispiel:* 40 € steigen um 25 %: 25 % von 40 € sind 10 €. Neu sind es 50 €. *Lösungsschritt:* Berechne erst die Erhöhung. Addiere sie zum alten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ida verdient beim Ferienjob 500 € im Monat. / Der Lohn steigt um 25 %. / Der neue Lohn gehört zu 125 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Lohn | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 500 € |  |
+  | : **4** | 25 % | **125** € | : **4** |
+  | · **5** | 125 % | **625** € | · **5** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Mia verdient beim Ferienjob 500 € im Monat. / Der Lohn steigt um 30 %. / Berechne die Änderung und den neuen Wert. / Erhöhung: ▢ € / Neuer Lohn: ▢ € Lösung: d = **150**, n = **650**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Freibad hat im Juli 2400 Gäste. / Im August sinkt die Zahl der Gäste um 25 %. / Berechne die Zahl der Gäste im August. _(Bild: Prozentband bis 100 % (unten: Gäste), gefärbt bis 75 %: 0 % ↔ 0 | 75 % ↔ ? | 100 % ↔ 2400 Gäste)_ Lösung: **1800 Gäste**. Typische Fehler: 600 (sach-frage-verfehlt), 2375 (prozentsatz-als-prozentwert), 3000 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Skateboard kostet 140 €. / Der Preis sinkt um 25 %. / Berechne den neuen Prozentsatz und den neuen Wert. / Neuer Prozentsatz: 100 % − 25 % = ▢ % / Neuer Preis: ▢ € _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 75 %: 0 % ↔ 0 | · ↔ ? | 100 % ↔ 140 €)_ Lösung: q = **75**, n = **105**
+- `05` AFB II · _Argumentieren_ · Ein Lautsprecher kostet 120 €. / Der Preis steigt um 40 %. / Ida sagt: „Der neue Preis ist 160 €.“ / Beurteile die Aussage.
+  - ☐ Falsch. / Der neue Preis ist 48 €.
+  - ☑ Falsch. / 40 % von 120 € sind 48 €. / Der neue Preis ist 168 €.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Rucksack kostet 120 €. / Der Preis steigt um 10 %. / Der Drucker kostet 140 €. / Der Preis sinkt um 10 %. / Entscheide, was jetzt mehr kostet.
+  - ☐ Beide kosten jetzt gleich viel.
+  - ☑ Der Rucksack mit 132 €
+  - ☐ Der Drucker mit 126 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100. *Lösungsschritt:* Multipliziere den alten Wert mit dem Faktor q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Drucker kostet 65 €. Der Preis steigt um 15 %. / Du darfst den Taschenrechner nutzen. / Berechne den Wachstumsfaktor und den neuen Wert. / Wachstumsfaktor: q = ▢ / Neuer Preis: ▢ € Lösung: q = **1,15**, w = **74,75**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Lautsprecher kostet 84 €. Der Preis sinkt um 12 %. / Du darfst den Taschenrechner nutzen. / Berechne den neuen Preis. Lösung: **73,92 €**. Typische Fehler: 10,08 (sach-frage-verfehlt), 72 (prozentsatz-als-prozentwert), 94,08 (sach-falsche-rechnung).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Preis sinkt um 35 %. / Du darfst den Taschenrechner nutzen. / Kreuze den passenden Faktor an.
+  - ☐ 0,965
+  - ☐ 0,35
+  - ☐ 1,35
+  - ☑ 0,65
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Preis wird mit dem Faktor 0,96 multipliziert. / Du darfst den Taschenrechner nutzen. / Berechne, um wie viel Prozent der Preis sinkt. Lösung: **4 %**. Typische Fehler: 96 (sach-frage-verfehlt), 0,4 (prozent-dezimal-stelle), 40 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Sara verdient beim Ferienjob 450 € im Monat. Der Lohn steigt um 12 %. / Du darfst den Taschenrechner nutzen. / Berechne den neuen Lohn. Lösung: **504 €**. Typische Fehler: 54 (sach-frage-verfehlt), 462 (prozentsatz-als-prozentwert), 396 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Lautsprecher kostet 84 €. Der Preis steigt um 35 %. / Finn sucht den neuen Wert. / Ben rechnet: 84 · 0,35. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Ben hat den falschen Faktor gewählt. Richtig ist 84 · 0,65.
+  - ☑ Ben hat nur die Erhöhung berechnet. Richtig ist 84 · 1,35.
+  - ☐ Ben hat richtig gerechnet.
+  - ☐ Ben hat den falschen Faktor gewählt. Richtig ist 84 · 35.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rucksack kostet 356 €. Der Preis steigt um 17,5 %. / Du darfst den Taschenrechner nutzen. / Berechne den neuen Preis. Lösung: **418,30 €**. Typische Fehler: 62,30 (sach-frage-verfehlt), 373,50 (prozentsatz-als-prozentwert), 293,70 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Laptop kostet 1200 €. Der Preis steigt um 10 %. Später sinkt der neue Preis um 40 %. / Du darfst den Taschenrechner nutzen. / Berechne den Endpreis. Lösung: **792 €**. Typische Fehler: 840 (prozentpunkte-prozent), 1320 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Preis steigt erst um 10 % und dann noch einmal um 30 %. / Du darfst den Taschenrechner nutzen. / Bestimme den Gesamtfaktor und die gesamte Änderung in Prozent. / Gesamtfaktor: ▢ / Änderung insgesamt: ▢ % Lösung: q = **1,43**, r = **43**
+- `04` AFB III · _Argumentieren_ · Eine Spielkonsole kostet 800 €. Der Preis steigt um 20 %. Später sinkt der neue Preis wieder um 20 %. Finn sagt: „Dann kostet die Spielkonsole wieder 800 €.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☑ Falsch. Der Preis ist am Ende 768 €, denn die zweiten 20 % beziehen sich auf 960 €.
+  - ☐ Stimmt. Plus 20 % und minus 20 % heben sich auf.
+  - ☐ Falsch. Der Preis ist am Ende 960 €.
+  - ☐ Falsch. Der Preis ist am Ende 760 €.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wert ändert sich von 250 auf 280. / Du darfst den Taschenrechner nutzen. / Bestimme den Faktor und die Änderung in Prozent. / Faktor: q = ▢ / Zunahme: ▢ % Lösung: q = **1,12**, r = **12**
+- `06` AFB III · _Argumentieren_ · Ein Preis von 500 € steigt zweimal nacheinander um 20 %. Ida sagt: „Dann ist der Preis insgesamt um 40 % gestiegen.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Stimmt. 2 · 20 % sind 40 %.
+  - ☐ Falsch. Der Preis ist am Ende 600 €.
+  - ☑ Falsch. Der Preis ist am Ende 720 €. Das sind 44 % mehr.
+  - ☐ Falsch. Der Preis ist am Ende 540 €.
+
+## 8.5.2-V2: Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen.
+
+Grundlage, die F übt: Am Prozentband oder in der Dreisatztabelle vom neuen Wert auf 100 % zurückrechnen
+
+Baut auf: 8.5.2-V1 (Ich kann den vermehrten oder verminderten Grundwert berechnen.), 7.7.5-R1 (Ich kann den Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gesucht ist der alte Wert. Er gehört zu 100 %. *Beispiel:* Nach 25 % Erhöhung sind es 50 €. Dann sind 125 % genau 50 € und 100 % sind 40 €. *Lösungsschritt:* Rechne erst auf einfache Prozente. Rechne dann auf 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Nach einer Lohnerhöhung um 25 % verdient Mara 250 € im Monat. / Der neue Lohn gehört zu 125 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Lohn | Rechenpfeil |
+  |---|---|---|---|
+  |  | 125 % | 250 € |  |
+  | : 5 | 25 % | **50** € | : 5 |
+  | · 4 | 100 % | **200** € | · 4 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 20 % kostet ein Skateboard 96 €. / Berechne den alten Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 80 %: 0 % ↔ 0 | 80 % ↔ 96 € | 100 % ↔ ?)_ Lösung: **120 €**. Typische Fehler: 115,20 (alter-grundwert), 116 (prozentsatz-als-prozentwert), 76,80 (sach-falsche-rechnung).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 20 % kostet eine Uhr 64 €. / Entscheide, zu wie viel Prozent der neue Preis gehört. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 80 %: 0 % ↔ 0 | · ↔ 64 € | 100 % ↔ ·)_
+  - ☐ 20 %
+  - ☐ 120 %
+  - ☑ 80 %
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Nach einer Preissenkung um 20 % kostet ein Drucker 320 €. / Der neue Preis gehört zu 80 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 80 % | 320 € |  |
+  | : 4 | 20 % | **80** € | : 4 |
+  | · 5 | 100 % | **400** € | · 5 |
+
+- `05` AFB II · _Argumentieren_ · Nach einer Preissenkung um 20 % kostet ein Drucker 320 €. / Sara sagt: „Der alte Preis war 384 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 80 %: 0 % ↔ 0 | 80 % ↔ 320 € | 100 % ↔ ·)_
+  - ☐ Stimmt.
+  - ☐ Falsch. / Der alte Preis war 340 €.
+  - ☑ Falsch. / Der neue Preis gehört zu 80 %. / Der alte Preis war 400 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einer Lohnerhöhung um 25 % verdient Mara 300 € im Monat. / Berechne den alten Lohn. _(Bild: Prozentband bis 125 % (unten: Lohn), gefärbt bis 125 %: 0 % ↔ 0 | 100 % ↔ ? | 125 % ↔ 300 €)_ Lösung: **240 €**. Typische Fehler: 225 (alter-grundwert), 275 (prozentsatz-als-prozentwert), 375 (sach-falsche-rechnung).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gesucht ist der alte Wert. Er gehört zu 100 %. *Beispiel:* Nach 25 % Senkung sind es 30 €. Dann sind 75 % genau 30 € und 100 % sind 40 €. *Lösungsschritt:* Rechne erst auf einfache Prozente. Rechne dann auf 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Freibad hat im August 1920 Gäste. / Das sind 20 % weniger als im Juli. / Ergänze das Prozentband.  _(Prozentband bis 100 %, gefärbt bis 80 %; fett = Eingabefeld, · = Teilstrich ohne Beschriftung)_
+
+  | Prozent | 0 % | 80 % | 100 % |
+  |---|---|---|---|
+  | Gäste | 0 | 1920 Gäste | **2400** Gäste |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Nach einem Zuwachs um 10 % hat ein Sportverein 1320 Mitglieder. / Die neue Zahl gehört zu 110 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Mitglieder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 110 % | 1320 Mitglieder |  |
+  | : **11** | 10 % | **120** Mitglieder | : **11** |
+  | · **10** | 100 % | **1200** Mitglieder | · **10** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Freibad hat im August 900 Gäste. / Das sind 25 % weniger als im Juli. / Berechne die Zahl der Gäste im Juli. _(Bild: Prozentband bis 100 % (unten: Gäste), gefärbt bis 75 %: 0 % ↔ 0 | 75 % ↔ 900 Gäste | 100 % ↔ ?)_ Lösung: **1200 Gäste**. Typische Fehler: 1125 (alter-grundwert), 925 (prozentsatz-als-prozentwert), 675 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Freibad hat im August 1440 Gäste. / Das sind 20 % weniger als im Juli. / Die neue Zahl gehört zu 80 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Gäste | Rechenpfeil |
+  |---|---|---|---|
+  |  | 80 % | 1440 Gäste |  |
+  | : **4** | 20 % | **360** Gäste | : **4** |
+  | · **5** | 100 % | **1800** Gäste | · **5** |
+
+- `05` AFB II · _Argumentieren_ · Nach einer Preissenkung um 20 % kostet ein Rucksack 240 €. / Mara sagt: „Der alte Preis war 288 €.“ / Beurteile die Aussage. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 80 %: 0 % ↔ 0 | 80 % ↔ 240 € | 100 % ↔ ·)_
+  - ☐ Falsch. / Der alte Preis war 260 €.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Der neue Preis gehört zu 80 %. / Der alte Preis war 300 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 20 % kostet eine Gitarre 48 €. / Berechne den alten Wert und die Änderung. / Alter Preis: ▢ € / Senkung: ▢ € _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 80 %: 0 % ↔ 0 | 80 % ↔ 48 € | 100 % ↔ ?)_ Lösung: a = **60**, d = **12**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der neue Wert ist der alte Wert mal Faktor q. *Lösungsschritt:* Teile den neuen Wert durch den Faktor q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einem Zuwachs um 35 % hat ein Sportverein 810 Mitglieder. / Du darfst den Taschenrechner nutzen. / Berechne den Wachstumsfaktor und den alten Wert. / Wachstumsfaktor: q = ▢ / Alte Zahl: ▢ Mitglieder Lösung: q = **1,35**, w = **600**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 3 % kostet ein Kopfhörer 63,05 €. / Du darfst den Taschenrechner nutzen. / Berechne den alten Preis. Lösung: **65 €**. Typische Fehler: 66,05 (prozentsatz-als-prozentwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nach einer Preiserhöhung um 25 % kostet ein Kopfhörer 306,25 €. / Du darfst den Taschenrechner nutzen. / Berechne den alten Preis. / Kreuze die passende Rechnung an.
+  - ☐ 306,25 − 25
+  - ☐ 306,25 · 0,75
+  - ☐ 306,25 · 1,25
+  - ☑ 306,25 : 1,25
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Skateboard kostet mit 19 % Mehrwertsteuer 142,80 €. / Du darfst den Taschenrechner nutzen. / Berechne den Preis ohne Mehrwertsteuer. Lösung: **120 €**. Typische Fehler: 115,67 (alter-grundwert), 27,13 (sach-frage-verfehlt), 123,80 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Nach einer Lohnerhöhung um 6 % verdient Ole 402,80 € im Monat. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den alten Lohn. Lösung: **380 €**. Typische Fehler: 378,63 (alter-grundwert), 396,80 (prozentsatz-als-prozentwert), 426,97 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Nach einer Preiserhöhung um 35 % kostet ein Drucker 330,75 €. / Lena sucht den alten Preis. / Ida rechnet: 330,75 · 0,65. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☑ Ida hat die 35 % vom neuen Preis abgezogen. Richtig ist 330,75 : 1,35.
+  - ☐ Ida hat den falschen Faktor gewählt. Richtig ist 330,75 : 0,35.
+  - ☐ Ida hat richtig gerechnet.
+  - ☐ Ida hat den falschen Faktor gewählt. Richtig ist 330,75 · 1,35.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der neue Wert ist der alte Wert mal Faktor q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Nach einer Preiserhöhung um 3,5 % kostet ein Drucker 273,24 €. / Du darfst den Taschenrechner nutzen. / Berechne den alten Preis. Lösung: **264 €**. Typische Fehler: 269,74 (prozentsatz-als-prozentwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Laptop wird erst um 50 % teurer. Später sinkt der neue Preis um 25 %. Am Ende ist der Preis 450 €. / Du darfst den Taschenrechner nutzen. / Berechne den Preis am Anfang. Lösung: **400 €**. Typische Fehler: 600 (sach-schritt-vergessen), 360 (prozentpunkte-prozent), 337,5 (alter-grundwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 35 % kostet ein Skateboard 234 €. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro die Preissenkung ausmacht. Lösung: **126 €**. Typische Fehler: 81,90 (alter-grundwert), 360 (sach-frage-verfehlt), 35 (prozentsatz-als-prozentwert).
+- `04` AFB III · _Argumentieren_ · Ein Fahrrad kostet mit 19 % Mehrwertsteuer 238 €. Lina sagt: „Die Mehrwertsteuer ist 19 % von 238 €, also 45,22 €.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Falsch. Die Mehrwertsteuer ist 19 €.
+  - ☐ Stimmt. Die Mehrwertsteuer ist immer 19 % vom Preis im Laden.
+  - ☑ Falsch. Die 19 % beziehen sich auf den Nettopreis 200 €. Die Mehrwertsteuer ist 38 €.
+  - ☐ Falsch. Die Mehrwertsteuer ist 200 €.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Nach einer Lohnerhöhung um 3,5 % verdient Noah 496,80 € im Monat. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den alten Lohn. Lösung: **480 €**. Typische Fehler: 479,41 (alter-grundwert), 493,30 (prozentsatz-als-prozentwert), 514,19 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Drucker wird um 60 % teurer. / Du darfst den Taschenrechner nutzen. / Berechne, um wie viel Prozent der neue Preis sinken muss, damit wieder der alte Preis gilt. Lösung: **37,5 %**. Typische Fehler: 60 (alter-grundwert), 160 (sach-frage-verfehlt).
+
+## 8.5.3-Z1: Ich kann die Jahreszinsen berechnen.
+
+Grundlage, die F übt: In der Dreisatztabelle die Zinsen für ein Jahr bestimmen (1 %, 2 %, 5 %, 10 %)
+
+Baut auf: 8.5.1-P1 (Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.), 7.7.4-W1 (Ich kann den Prozentwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Guthaben gehört zu 100 %. Die Zinsen sind ein Teil davon. *Beispiel:* 2 % Zinsen für 300 €: 1 % sind 3 €, 2 % sind 6 €. *Lösungsschritt:* Rechne erst 10 % aus. Rechne dann auf 1 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Emre hat 800 € auf dem Konto. / Die Bank zahlt 1 % Zinsen im Jahr. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 800 € |  |
+  | : 10 | 10 % | **80** € | : 10 |
+  | : 10 | 1 % | **8** € | : 10 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas hat 600 € auf dem Sparbuch. / Die Bank zahlt 2 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr. _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 600 € / 1 % → ? € / 2 % → ? €; Rechenpfeile : 100, dann · 2)_ Lösung: **12 €**. Typische Fehler: 2 (prozentsatz-als-prozentwert), 6 (dreisatz-zwischenwert), 612 (zins-statt-endkapital), 120 (prozent-dezimal-stelle).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Tom hat 300 € auf dem Sparbuch. / Die Bank zahlt 10 % Zinsen im Jahr. / Berechne die Zinsen und das Guthaben nach einem Jahr. / Zinsen: ▢ € / Guthaben nach einem Jahr: ▢ € _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 300 € / 50 % → ? € / 10 % → ? €; Rechenpfeile : 2, dann : 5)_ Lösung: z = **30**, n = **330**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ida hat 200 € auf dem Sparkonto. / Die Bank zahlt 5 % Zinsen im Jahr. / Nach einem Jahr gibt es 10 € Zinsen. / Entscheide, welche Angabe der Zinssatz ist. _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 200 € / 10 % → 20 € / 5 % → 10 €; Rechenpfeile : 10, dann : 2)_
+  - ☑ 5 %
+  - ☐ 10 €
+  - ☐ 200 €
+- `05` AFB II · _Argumentieren_ · Ben hat 1200 € auf dem Sparkonto. / Die Bank zahlt 1 % Zinsen im Jahr. / Ben sagt: „Ich bekomme 1 € Zinsen.“ / Beurteile die Aussage. _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 1200 € / 10 % → 120 € / 1 % → 12 €; Rechenpfeile : 10, dann : 10)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / Es sind 12 € Zinsen.
+  - ☐ Falsch. / Es sind 120 € Zinsen.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Bank zahlt 2 % Zinsen im Jahr. / Ergänze die Tabelle. 
+
+  | Guthaben in € | Zinsen für ein Jahr in € |
+  |---|---|
+  | 200 | **4** |
+  | 600 | **12** |
+  | 1000 | **20** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Guthaben gehört zu 100 %. Die Zinsen sind ein Teil davon. *Beispiel:* 2 % Zinsen für 300 €: 1 % sind 3 €, 2 % sind 6 €. *Lösungsschritt:* Rechne erst 1 % aus. Rechne dann auf 4 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Emre hat 2500 € auf dem Sparbuch. / Die Bank zahlt 4 % Zinsen im Jahr. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 2500 € |  |
+  | : **100** | 1 % | **25** € | : **100** |
+  | · **4** | 4 % | **100** € | · **4** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ida leiht sich 2500 € von der Bank. / Der Kredit kostet 2 % Zinsen im Jahr. / Berechne die Jahreszinsen. Lösung: **50 €**. Typische Fehler: 2 (prozentsatz-als-prozentwert), 25 (dreisatz-zwischenwert), 2550 (zins-statt-endkapital), 500 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jonas hat 3500 € auf dem Sparbuch. / Die Bank zahlt 6 % Zinsen im Jahr. / Berechne die Zinsen und das Guthaben nach einem Jahr. / Zinsen: ▢ € / Guthaben nach einem Jahr: ▢ € _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 3500 € / 1 % → ? € / 6 % → ? €; Rechenpfeile : 100, dann · 6)_ Lösung: z = **210**, n = **3710**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Finn leiht sich 1500 € von der Bank. / Der Kredit kostet 6 % Zinsen im Jahr. / Wähle die passende Rechnung für die Jahreszinsen.
+  - ☐ 1500 € : 6 · 100
+  - ☑ 1500 € : 100 · 6
+  - ☐ 1500 € · 6
+- `05` AFB II · _Argumentieren_ · Tom hat 700 € auf dem Konto. / Die Bank zahlt 4 % Zinsen im Jahr. / Tom sagt: „Nach einem Jahr habe ich 704 €.“ / Beurteile die Aussage. _(Bild: Dreisatztabelle Prozent | Geld: 100 % → 700 € / 1 % → 7 € / 4 % → 28 €; Rechenpfeile : 100, dann · 4)_
+  - ☑ Falsch. / Nach einem Jahr sind es 728 €.
+  - ☐ Stimmt.
+  - ☐ Falsch. / Nach einem Jahr sind es 28 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mara hat 1200 € zu 3 % Zinsen auf dem Konto. / Ida hat 500 € zu 4 % Zinsen auf dem Konto. / Entscheide, wer in einem Jahr mehr Zinsen bekommt.
+  - ☑ Mara mit 36 €
+  - ☐ Beide bekommen gleich viele Zinsen.
+  - ☐ Ida mit 20 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Jahreszinsen berechnest du mit Z = K · p : 100. *Lösungsschritt:* Setze das Kapital für K und den Zinssatz für p ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ida hat 2400 € auf dem Sparkonto. Die Bank zahlt 2,5 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Jahreszinsen. Lösung: **60 €**. Typische Fehler: 600 (prozent-dezimal-stelle), 2460 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ole leiht sich 4500 € von der Bank. Der Kredit kostet 2,5 % Zinsen im Jahr. Nach einem Jahr zahlt Ole alles zurück. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen und die Rückzahlung. / Zinsen: ▢ € / Rückzahlung: ▢ € Lösung: z = **112,50**, n = **4612,50**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali hat 1250 € auf dem Konto. Die Bank zahlt 1,5 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Ergänze die Zinsformel für die Jahreszinsen. / Z = ▢ € · ▢ : 100 / Z = ▢ € Lösung: k = **1250**, p = **1,5**, z = **18,75**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ali leiht sich 3600 € von der Bank. Der Kredit kostet 1,25 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Jahreszinsen. Lösung: **45 €**. Typische Fehler: 450 (prozent-dezimal-stelle), 3645 (zins-statt-endkapital).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ida hat 1200 € auf dem Sparkonto. Die Bank zahlt 1,5 % Zinsen im Jahr. Lina rechnet: 1200 € · 1,5 = 1800 €. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Lina hat richtig gerechnet.
+  - ☐ Lina muss das Kapital addieren. Richtig sind 1218 € Zinsen.
+  - ☑ Lina hat nicht durch 100 geteilt. Richtig sind 18 € Zinsen.
+  - ☐ Lina muss durch 1,5 teilen. Richtig sind 800 € Zinsen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Tom möchte 2400 € für ein Jahr anlegen. Angebot A: 2 % Zinsen. Angebot B: 1 % Zinsen und 15 € Prämie. / Du darfst den Taschenrechner nutzen. / Entscheide, welches Angebot mehr Geld bringt.
+  - ☐ Angebot B mit 24 €
+  - ☐ Beide Angebote bringen gleich viel.
+  - ☑ Angebot A mit 48 €
+  - ☐ Angebot B mit 39 €
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Jahreszinsen berechnest du mit Z = K · p : 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Tom hat 7260 € auf dem Sparkonto. Die Bank zahlt 0,85 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Jahreszinsen. Lösung: **61,71 €**. Typische Fehler: 617,10 (prozent-dezimal-stelle), 7321,71 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ben hat zwei Konten. Auf dem ersten Konto liegen 4800 € zu 2,25 % Zinsen im Jahr. Auf dem zweiten Konto liegen 1200 € zu 2,5 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Jahreszinsen für beide Konten zusammen. Lösung: **138 €**. Typische Fehler: 108 (sach-schritt-vergessen), 30 (sach-schritt-vergessen), 285 (prozentpunkte-prozent).
+- `03` AFB II · _Argumentieren_ · Mia leiht sich 1800 € für ein Jahr. Der Kredit kostet 5,25 % Zinsen im Jahr. Jonas sagt: „Nach einem Jahr zahlt Mia 94,50 € zurück.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☑ Falsch. 94,50 € sind nur die Zinsen. Zurück gehen 1894,50 €.
+  - ☐ Falsch. Zurück gehen 1805,25 €.
+  - ☐ Falsch. Die Zinsen sind 945 €.
+- `04` AFB III · _Argumentieren_ · Jonas hat 2400 € angelegt. Jonas sagt: „Bei 3 % bekomme ich doppelt so viele Jahreszinsen wie bei 1,5 %.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Falsch. Bei 3 % sind es 144 €.
+  - ☑ Stimmt. Bei 1,5 % sind es 36 €, bei 3 % sind es 72 €.
+  - ☐ Falsch. Bei 3 % sind es nur 1,5 € mehr.
+  - ☐ Falsch. Die Jahreszinsen hängen nur vom Kapital ab.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf einem Konto liegen 3600 €. Die Bank erhöht den Zinssatz von 2,25 % auf 2,75 %. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro Jahreszinsen es jetzt mehr gibt. Lösung: **18 €**. Typische Fehler: 99 (sach-frage-verfehlt), 0,50 (prozentsatz-als-prozentwert), 81 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Tom braucht für ein Jahr einen Kredit über 4000 €. Kredit A kostet 7 % Zinsen. Kredit B kostet 6,25 % Zinsen und einmal 20 € Gebühr. / Du darfst den Taschenrechner nutzen. / Entscheide, welcher Kredit weniger kostet.
+  - ☐ Beide Kredite kosten gleich viel.
+  - ☐ Kredit B mit 250 €
+  - ☑ Kredit B mit 270 €
+  - ☐ Kredit A mit 280 €
+
+## 8.5.3-Z2: Ich kann das Kapital oder den Zinssatz berechnen.
+
+Grundlage, die F übt: In der Dreisatztabelle das Guthaben oder den Zinssatz bestimmen
+
+Baut auf: 8.5.3-Z1 (Ich kann die Jahreszinsen berechnen.), 7.7.5-R1 (Ich kann den Grundwert berechnen.), 7.7.3-S1 (Ich kann den Prozentsatz berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gehören zum Zinssatz. Das Guthaben gehört zu 100 %. *Beispiel:* 6 € Zinsen bei 2 %: 1 % sind 3 €, 100 % sind 300 €. *Lösungsschritt:* Rechne erst auf 1 %. Rechne dann auf 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Elif bekommt in einem Jahr 10 € Zinsen. / Der Zinssatz ist 2 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 2 % | 10 € |  |
+  | : 2 | 1 % | **5** € | : 2 |
+  | · 100 | 100 % | **500** € | · 100 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Paul bekommt in einem Jahr 30 € Zinsen. / Der Zinssatz ist 5 %. / Berechne das Guthaben. _(Bild: Dreisatztabelle Prozent | Geld: 5 % → 30 € / 10 % → ? € / 100 % → ? €; Rechenpfeile · 2, dann · 10)_ Lösung: **600 €**. Typische Fehler: 60 (dreisatz-zwischenwert), 630 (zins-statt-endkapital), 1,50 (grundwert-prozentwert-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Emre hat 200 € auf dem Sparbuch. / Nach einem Jahr gibt es 4 € Zinsen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Geld | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 200 € | 100 % |  |
+  | : 100 | 2 € | 1 % | : 100 |
+  | · **2** | 4 € | **2** % | · **2** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ben bekommt in einem Jahr 30 € Zinsen. / Der Zinssatz ist 5 %. / Entscheide, welche Rechnung zum Guthaben führt. _(Bild: Dreisatztabelle Prozent | Geld: 5 % → 30 € / 10 % → ? € / 100 % → ? €; Rechenpfeile · 2, dann · 10)_
+  - ☑ 30 € : 5 · 100
+  - ☐ 30 € · 5
+  - ☐ 30 € : 100 · 5
+- `05` AFB II · _Argumentieren_ · Paul bekommt in einem Jahr 8 € Zinsen. / Der Zinssatz ist 2 %. / Tom sagt: „Dann sind 80 € auf dem Konto.“ / Beurteile die Aussage. _(Bild: Dreisatztabelle Prozent | Geld: 2 % → 8 € / 1 % → 4 € / 100 % → 400 €; Rechenpfeile : 2, dann · 100)_
+  - ☐ Falsch. / Auf dem Konto sind 408 €.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Auf dem Konto sind 400 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mara bekommt in einem Jahr 80 € Zinsen. / Der Zinssatz ist 10 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 10 % | 80 € |  |
+  | · 5 | 50 % | **400** € | · 5 |
+  | · 2 | 100 % | **800** € | · 2 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gehören zum Zinssatz. Das Kapital gehört zu 100 %. *Beispiel:* 6 € Zinsen bei 2 %: 1 % sind 3 €, 100 % sind 300 €. *Lösungsschritt:* Rechne erst auf 1 %. Rechne dann auf 100 %.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ali bekommt in einem Jahr 150 € Zinsen. / Der Zinssatz ist 6 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Geld | Rechenpfeil |
+  |---|---|---|---|
+  |  | 6 % | 150 € |  |
+  | : **6** | 1 % | **25** € | : **6** |
+  | · **100** | 100 % | **2500** € | · **100** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kredit kostet im Jahr 100 € Zinsen. / Der Zinssatz ist 4 %. / Berechne, wie hoch der Kredit ist. Lösung: **2500 €**. Typische Fehler: 25 (dreisatz-zwischenwert), 2600 (zins-statt-endkapital), 4 (grundwert-prozentwert-vertauscht), 250 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mia hat 900 € auf dem Konto. / Nach einem Jahr gibt es 54 € Zinsen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Geld | Prozent | Rechenpfeil |
+  |---|---|---|---|
+  |  | 900 € | 100 % |  |
+  | : **100** | 9 € | 1 % | : **100** |
+  | · **6** | 54 € | **6** % | · **6** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ida hat 1500 € auf dem Konto. / Nach einem Jahr gibt es 30 € Zinsen. / Berechne den Zinssatz. _(Bild: Dreisatztabelle Geld | Prozent: 1500 € → 100 % / 15 € → 1 % / 30 € → ? %; Rechenpfeile : 100, dann –)_ Lösung: **2 %**. Typische Fehler: 30 (prozentsatz-als-prozentwert), 5 (grundwert-prozentwert-vertauscht), 20 (prozent-dezimal-stelle).
+- `05` AFB II · _Argumentieren_ · Jonas bekommt in einem Jahr 24 € Zinsen. / Der Zinssatz ist 2 %. / Ida sagt: „Dann sind 240 € auf dem Konto.“ / Beurteile die Aussage. _(Bild: Dreisatztabelle Prozent | Geld: 2 % → 24 € / 1 % → 12 € / 100 % → 1200 €; Rechenpfeile : 2, dann · 100)_
+  - ☐ Falsch. / Auf dem Konto sind 1224 €.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Auf dem Konto sind 1200 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Elif bekommt bei 3 % im Jahr 18 € Zinsen. / Paul bekommt bei 4 % im Jahr 20 € Zinsen. / Entscheide, wer mehr Geld auf dem Konto hat.
+  - ☑ Elif mit 600 €
+  - ☐ Paul mit 500 €
+  - ☐ Beide haben gleich viel Geld.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus Z = K · p : 100 wird K = Z · 100 : p und p = Z · 100 : K. *Lösungsschritt:* Prüfe zuerst, ob das Kapital oder der Zinssatz gesucht ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Sparbuch bringt in einem Jahr 60 € Zinsen. Der Zinssatz ist 2,5 %. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital. Lösung: **2400 €**. Typische Fehler: 2460 (zins-statt-endkapital), 240 (prozent-dezimal-stelle), 1,50 (grundwert-prozentwert-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lina hat 1250 € angelegt und bekommt nach einem Jahr 43,75 € Zinsen. / Du darfst den Taschenrechner nutzen. / Berechne den Zinssatz. Lösung: **3,5 %**. Typische Fehler: 35 (prozent-dezimal-stelle), 43,75 (prozentsatz-als-prozentwert), 28,571 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Finn zahlt für einen Kredit nach einem Jahr 2600 € zurück. Darin stecken 4 % Zinsen. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie hoch der Kredit war. Lösung: **2500 €**. Typische Fehler: 2496 (alter-grundwert), 104 (sach-frage-verfehlt), 2596 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Konto bringt bei 2,5 % Zinsen im Jahr 80 € Zinsen. / Du darfst den Taschenrechner nutzen. / Ergänze die Rechnung für das Kapital. / K = ▢ € · 100 : ▢ / K = ▢ € Lösung: z = **80**, p = **2,5**, k = **3200**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt drei Sparkonten nach einem Jahr. / Du darfst den Taschenrechner nutzen. / Ergänze die Tabelle. 
+
+  | Kapital in € | Zinssatz in % | Jahreszinsen in € |
+  |---|---|---|
+  | 1800 | 2,5 | **45** |
+  | **4800** | 1,25 | 60 |
+  | 1600 | **3,5** | 56 |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Konto bringt bei 2,5 % Zinsen im Jahr 120 € Zinsen. Mara sucht das Kapital und rechnet: 120 € · 2,5 : 100 = 3 €. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Mara darf nicht durch 100 teilen. Das Kapital ist 300 €.
+  - ☐ Mara muss die Zinsen addieren. Das Kapital ist 123 €.
+  - ☐ Mara hat richtig gerechnet.
+  - ☑ Mara hat Prozent von den Zinsen berechnet. Richtig ist 120 € · 100 : 2,5 = 4800 €.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus Z = K · p : 100 wird K = Z · 100 : p und p = Z · 100 : K.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Elif bekommt für 2750 € nach einem Jahr 52 € Zinsen. / Du darfst den Taschenrechner nutzen. / Berechne den Zinssatz. Runde auf zwei Stellen nach dem Komma. Lösung: **1,89 %**. Typische Fehler: 18,9 (prozent-dezimal-stelle), 52,88 (grundwert-prozentwert-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ali möchte jedes Jahr 90 € Zinsen bekommen. Die Bank zahlt 2,4 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital für dieses Ziel. Lösung: **3750 €**. Typische Fehler: 375 (prozent-dezimal-stelle), 2,16 (grundwert-prozentwert-vertauscht), 3840 (zins-statt-endkapital).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Elif leiht sich 2400 € und zahlt nach einem Jahr 2556 € zurück. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne den Zinssatz. Lösung: **6,5 %**. Typische Fehler: 106,5 (sach-frage-verfehlt), 156 (prozentsatz-als-prozentwert), 65 (prozent-dezimal-stelle).
+- `04` AFB III · _Argumentieren_ · Mara möchte im Jahr 60 € Zinsen bekommen. Bei 2,5 % braucht Mara dafür 2400 €. Mara sagt: „Bei 5 % reicht die Hälfte vom Kapital.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Falsch. Bei 5 % braucht Mara 4800 €.
+  - ☐ Falsch. Das Kapital bleibt 2400 €.
+  - ☐ Falsch. Bei 5 % reichen 2340 €.
+  - ☑ Stimmt. Bei 5 % reichen 1200 €.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Angebot A: 1500 € bringen im Jahr 39 € Zinsen. Angebot B: 3000 € bringen im Jahr 45 € Zinsen. / Du darfst den Taschenrechner nutzen. / Entscheide, welches Angebot den höheren Zinssatz hat.
+  - ☑ Angebot A mit 2,6 %
+  - ☐ Angebot B mit 1,5 %
+  - ☐ Angebot B mit 2,6 %
+  - ☐ Beide Zinssätze sind gleich.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Von den Zinsen gehen 25 % als Steuer ab. Ali bekommt nach einem Jahr noch 45 € Zinsen. Der Zinssatz ist 1,5 %. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital. Lösung: **4000 €**. Typische Fehler: 3000 (sach-schritt-vergessen), 60 (sach-schritt-vergessen), 3750 (alter-grundwert).
+
+## 8.5.4-T1: Ich kann Monatszinsen berechnen.
+
+Grundlage, die F übt: In der Tabelle aus den Zinsen für ein Jahr die Zinsen für ein halbes Jahr oder ein Vierteljahr bestimmen
+
+Baut auf: 8.5.3-Z1 (Ich kann die Jahreszinsen berechnen.), 7.6.1-P1 (Ich kann an Tabelle, Text und Schaubild erkennen, ob eine Zuordnung proportional ist.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gelten für 12 Monate. Für weniger Monate gibt es weniger Zinsen. *Beispiel:* 24 € für 12 Monate: Für 6 Monate sind es 12 €. *Lösungsschritt:* Rechne erst auf 6 Monate. Rechne dann auf 3 Monate.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 60 € Zinsen. / Ein Jahr hat 12 Monate. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 12 Monate | 60 € |  |
+  | : 2 | 6 Monate | **30** € | : 2 |
+  | : 2 | 3 Monate | **15** € | : 2 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 24 € Zinsen. / Ein Jahr hat 12 Monate. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 12 Monate | 24 € |  |
+  | : 12 | 1 Monat | **2** € | : 12 |
+  | · 4 | 4 Monate | **8** € | · 4 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Jahr gibt es 40 € Zinsen. / Das Geld bleibt nur ein Vierteljahr auf dem Konto. / Berechne die Zinsen für das Vierteljahr. _(Bild: Dreisatztabelle Zeit | Zinsen: 12 Monate → 40 € / 6 Monate → ? € / 3 Monate → ? €; Rechenpfeile : 2, dann : 2)_ Lösung: **10 €**. Typische Fehler: 20 (dreisatz-zwischenwert), 40 (zins-zeit-vergessen), 120 (zins-monate-ohne-zwoelf).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für 12 Monate gibt es 60 € Zinsen. / Entscheide, welche Rechnung zu den Zinsen für 1 Monat führt. _(Bild: Dreisatztabelle Zeit | Zinsen: 12 Monate → 60 € / 6 Monate → 30 € / 1 Monat → ? €; Rechenpfeile : 2, dann : 6)_
+  - ☐ 60 € − 12 €
+  - ☐ 60 € · 12
+  - ☑ 60 € : 12
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ole hat 400 € auf dem Sparkonto. / Die Bank zahlt 10 % Zinsen im Jahr. / Das Geld bleibt 3 Monate auf dem Konto. / Berechne die Zinsen. / Zinsen für ein Jahr: ▢ € / Zinsen für 3 Monate: ▢ € _(Bild: Dreisatztabelle Zeit | Zinsen: 12 Monate → ? € / 6 Monate → ? € / 3 Monate → ? €; Rechenpfeile : 2, dann : 2)_ Lösung: j = **40**, z = **10**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 48 € Zinsen. / Ein Jahr hat 12 Monate. / Ergänze die Tabelle. 
+
+  | Zeit | Zinsen in € |
+  |---|---|
+  | 12 Monate | 48 |
+  | 6 Monate | **24** |
+  | 3 Monate | **12** |
+  | 1 Monat | **4** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gelten für 12 Monate. Für weniger Monate gibt es weniger Zinsen. *Beispiel:* 24 € für 12 Monate: Für 6 Monate sind es 12 €. *Lösungsschritt:* Rechne erst auf 1 Monat. Rechne dann auf 8 Monate.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 36 € Zinsen. / Ein Jahr hat 12 Monate. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 12 Monate | 36 € |  |
+  | : **12** | 1 Monat | **3** € | : **12** |
+  | · **8** | 8 Monate | **24** € | · **8** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kredit kostet im Jahr 120 € Zinsen. / Der Kredit läuft nur 5 Monate. / Berechne die Zinsen für 5 Monate. Lösung: **50 €**. Typische Fehler: 10 (dreisatz-zwischenwert), 120 (zins-zeit-vergessen), 600 (zins-monate-ohne-zwoelf).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Mia hat 2400 € auf dem Sparkonto. / Die Bank zahlt 2 % Zinsen im Jahr. / Das Geld bleibt 8 Monate auf dem Konto. / Berechne die Zinsen. / Zinsen für ein Jahr: ▢ € / Zinsen für 8 Monate: ▢ € _(Bild: Dreisatztabelle Zeit | Zinsen: 12 Monate → ? € / 1 Monat → ? € / 8 Monate → ? €; Rechenpfeile : 12, dann · 8)_ Lösung: j = **48**, z = **32**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Jahr gibt es 48 € Zinsen. / Das Geld bleibt nur 7 Monate auf dem Konto. / Berechne die Zinsen für 7 Monate. _(Bild: Dreisatztabelle Zeit | Zinsen: 12 Monate → 48 € / 1 Monat → ? € / 7 Monate → ? €; Rechenpfeile : 12, dann · 7)_ Lösung: **28 €**. Typische Fehler: 4 (dreisatz-zwischenwert), 48 (zins-zeit-vergessen), 336 (zins-monate-ohne-zwoelf).
+- `05` AFB II · _Argumentieren_ · Ein Konto bringt im Jahr 48 € Zinsen. / Ida lässt das Geld nur 5 Monate auf dem Konto. / Ida sagt: „Ich bekomme 48 € Zinsen.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☑ Falsch. / Für 5 Monate sind es 20 € Zinsen.
+  - ☐ Falsch. / Für 5 Monate sind es 240 € Zinsen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Lina legt 900 € für 4 Monate zu 4 % an. / Ben legt 600 € für 7 Monate zu 4 % an. / Entscheide, wer mehr Zinsen bekommt.
+  - ☑ Ben mit 14 €
+  - ☐ Lina mit 12 €
+  - ☐ Lina mit 36 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für einen Teil vom Jahr gilt Z = K · p : 100 · m : 12. *Lösungsschritt:* Berechne erst die Jahreszinsen. Teile sie durch 12 und rechne mal die Monate.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 1800 € für 4 Monate an. Der Zinssatz ist 2,5 % im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen. Lösung: **15 €**. Typische Fehler: 45 (zins-zeit-vergessen), 180 (zins-monate-ohne-zwoelf).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ole leiht sich 1800 € für 2 Monate. Der Kredit kostet 2,25 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen und die Rückzahlung. / Zinsen: ▢ € / Rückzahlung: ▢ € Lösung: z = **6,75**, n = **1806,75**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ben hat 2400 € zu 1,25 % Zinsen im Jahr angelegt. Ben bekommt 10 € Zinsen. / Du darfst den Taschenrechner nutzen. / Berechne, wie viele Monate das Geld angelegt war. Lösung: **4 Monate**. Typische Fehler: 12 (zins-zeit-vergessen), 120 (zins-tage-365).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Mia legt 2400 € für 5 Monate zu 1,25 % Zinsen im Jahr an. / Du darfst den Taschenrechner nutzen. / Ergänze die Zinsformel. / Z = ▢ € · ▢ : 100 · ▢ : 12 / Z = ▢ € Lösung: k = **2400**, p = **1,25**, x = **5**, z = **12,50**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Mia legt 1200 € für 7 Monate zu 2,5 % Zinsen im Jahr an. Ali rechnet: 1200 € · 2,5 : 100 · 7 = 210 €. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☑ Ali hat nicht durch 12 geteilt. Richtig sind 17,50 € Zinsen.
+  - ☐ Ali hat richtig gerechnet.
+  - ☐ Ali darf die Monate nicht beachten. Richtig sind 30 € Zinsen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Elif legt 2400 € für 4 Monate zu 2,25 % Zinsen im Jahr an. Mia legt 1500 € für 8 Monate zu 2,75 % Zinsen im Jahr an. / Du darfst den Taschenrechner nutzen. / Entscheide, wer mehr Zinsen bekommt.
+  - ☐ Elif mit 54 €
+  - ☐ Beide bekommen gleich viele Zinsen.
+  - ☑ Mia mit 27,50 €
+  - ☐ Elif mit 18 €
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne erst auf die Zinsen für ein ganzes Jahr. Rechne dann vom Prozentwert auf den Grundwert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für 5 Monate bekommt Paul 75 € Zinsen. Der Zinssatz ist 3,75 % im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital. Lösung: **4800 €**. Typische Fehler: 2000 (zins-zeit-vergessen), 480 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Mia legt 6000 € für 5 Monate an und bekommt 90 € Zinsen. / Du darfst den Taschenrechner nutzen. / Berechne den Zinssatz für ein Jahr. Lösung: **3,6 %**. Typische Fehler: 1,5 (zins-zeit-vergessen), 36 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Elif legt 4800 € an. In den ersten 5 Monaten ist der Zinssatz 2,5 % im Jahr, in den nächsten 7 Monaten 3 % im Jahr. Die Zinsen kommen erst am Ende dazu. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen für die ganze Zeit. Lösung: **134 €**. Typische Fehler: 50 (sach-schritt-vergessen), 84 (sach-schritt-vergessen), 264 (zins-zeit-vergessen).
+- `04` AFB III · _Argumentieren_ · Lina möchte 3600 € anlegen. Lina sagt: „10 Monate zu 3 % bringen gleich viele Zinsen wie 6 Monate zu 5 %.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☑ Stimmt. Beide Angebote bringen 90 € Zinsen.
+  - ☐ Falsch. Die Angebote bringen 108 € und 180 € Zinsen.
+  - ☐ Falsch. 5 % bringen immer mehr Zinsen.
+  - ☐ Falsch. 10 Monate bringen immer mehr Zinsen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Konto ist 5 Monate lang um 1200 € überzogen. Der Dispokredit kostet 10,5 % Zinsen im Jahr. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen. Lösung: **52,50 €**. Typische Fehler: 126 (zins-zeit-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mia leiht sich Geld für 6 Monate. Der Kredit kostet 5 % Zinsen im Jahr. Am Ende zahlt Mia 1640 € zurück. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Geld Mia geliehen hat. Lösung: **1600 €**. Typische Fehler: 1599 (alter-grundwert), 1561,90 (zins-zeit-vergessen).
+
+## 8.5.4-T2: Ich kann Tageszinsen berechnen.
+
+Grundlage, die F übt: In der Tabelle mit 360 Tagen für ein Jahr die Zinsen für 180, 90 oder 30 Tage bestimmen
+
+Baut auf: 8.5.4-T1 (Ich kann Monatszinsen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gelten für 360 Tage. Für weniger Tage gibt es weniger Zinsen. *Beispiel:* 24 € für 360 Tage: Für 180 Tage sind es 12 €. *Lösungsschritt:* Rechne erst auf 180 Tage. Rechne dann auf 90 Tage.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 120 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 360 Tage | 120 € |  |
+  | : 2 | 180 Tage | **60** € | : 2 |
+  | : 2 | 90 Tage | **30** € | : 2 |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 96 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, Rechenpfeile vorgegeben)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 360 Tage | 96 € |  |
+  | : 12 | 30 Tage | **8** € | : 12 |
+  | · 2 | 60 Tage | **16** € | · 2 |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Jahr gibt es 60 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Das Geld bleibt nur 60 Tage auf dem Konto. / Berechne die Zinsen für 60 Tage. _(Bild: Dreisatztabelle Zeit | Zinsen: 360 Tage → 60 € / 30 Tage → ? € / 60 Tage → ? €; Rechenpfeile : 12, dann · 2)_ Lösung: **10 €**. Typische Fehler: 5 (dreisatz-zwischenwert), 60 (zins-zeit-vergessen), 3600 (zins-monate-ohne-zwoelf).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für 360 Tage gibt es 60 € Zinsen. / Entscheide, welche Rechnung zu den Zinsen für 90 Tage führt. _(Bild: Dreisatztabelle Zeit | Zinsen: 360 Tage → 60 € / 180 Tage → ? € / 90 Tage → ? €; Rechenpfeile : 2, dann : 2)_
+  - ☐ 60 € · 4
+  - ☐ 60 € : 90
+  - ☑ 60 € : 4
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jonas hat 800 € auf dem Sparkonto. / Die Bank zahlt 5 % Zinsen im Jahr. / Die Bank rechnet ein Jahr mit 360 Tagen. / Das Geld bleibt 90 Tage auf dem Konto. / Berechne die Zinsen. / Zinsen für ein Jahr: ▢ € / Zinsen für 90 Tage: ▢ € _(Bild: Dreisatztabelle Zeit | Zinsen: 360 Tage → ? € / 180 Tage → ? € / 90 Tage → ? €; Rechenpfeile : 2, dann : 2)_ Lösung: j = **40**, z = **10**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 72 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Ergänze die Tabelle. 
+
+  | Zeit | Zinsen in € |
+  |---|---|
+  | 360 Tage | 72 |
+  | 180 Tage | **36** |
+  | 90 Tage | **18** |
+  | 30 Tage | **6** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen gelten für 360 Tage. Für weniger Tage gibt es weniger Zinsen. *Beispiel:* 24 € für 360 Tage: Für 180 Tage sind es 12 €. *Lösungsschritt:* Rechne erst auf 10 Tage. Rechne dann auf 50 Tage.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für ein Jahr gibt es 72 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Zeit | Zinsen | Rechenpfeil |
+  |---|---|---|---|
+  |  | 360 Tage | 72 € |  |
+  | : **36** | 10 Tage | **2** € | : **36** |
+  | · **5** | 50 Tage | **10** € | · **5** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kredit kostet im Jahr 36 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Der Kredit läuft nur 50 Tage. / Berechne die Zinsen für 50 Tage. Lösung: **5 €**. Typische Fehler: 1 (dreisatz-zwischenwert), 36 (zins-zeit-vergessen), 1800 (zins-monate-ohne-zwoelf).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Noah hat 1200 € auf dem Sparkonto. / Die Bank zahlt 6 % Zinsen im Jahr. / Die Bank rechnet ein Jahr mit 360 Tagen. / Das Geld bleibt 50 Tage auf dem Konto. / Berechne die Zinsen. / Zinsen für ein Jahr: ▢ € / Zinsen für 50 Tage: ▢ € _(Bild: Dreisatztabelle Zeit | Zinsen: 360 Tage → ? € / 10 Tage → ? € / 50 Tage → ? €; Rechenpfeile : 36, dann · 5)_ Lösung: j = **72**, z = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Jahr gibt es 144 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Das Geld bleibt nur 40 Tage auf dem Konto. / Berechne die Zinsen für 40 Tage. _(Bild: Dreisatztabelle Zeit | Zinsen: 360 Tage → 144 € / 10 Tage → ? € / 40 Tage → ? €; Rechenpfeile : 36, dann · 4)_ Lösung: **16 €**. Typische Fehler: 4 (dreisatz-zwischenwert), 144 (zins-zeit-vergessen), 5760 (zins-monate-ohne-zwoelf).
+- `05` AFB II · _Argumentieren_ · Ein Konto bringt im Jahr 72 € Zinsen. / Die Bank rechnet ein Jahr mit 360 Tagen. / Noah lässt das Geld nur 130 Tage auf dem Konto. / Noah sagt: „Ich bekomme 72 € Zinsen.“ / Beurteile die Aussage.
+  - ☐ Falsch. / Für 130 Tage sind es 9360 € Zinsen.
+  - ☑ Falsch. / Für 130 Tage sind es 26 € Zinsen.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mara legt 1200 € für 60 Tage zu 4 % an. / Emre legt 900 € für 90 Tage zu 4 % an. / Die Bank rechnet ein Jahr mit 360 Tagen. / Entscheide, wer mehr Zinsen bekommt.
+  - ☐ Mara mit 48 €
+  - ☑ Emre mit 9 €
+  - ☐ Mara mit 8 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für einen Teil vom Jahr gilt Z = K · p : 100 · t : 360. *Lösungsschritt:* Berechne erst die Jahreszinsen. Teile sie durch 360 und rechne mal die Tage.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Paul legt 3600 € für 45 Tage an. Der Zinssatz ist 1,25 % im Jahr. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen. Runde auf Cent. Lösung: **5,63 €**. Typische Fehler: 45 (zins-zeit-vergessen), 5,62 (runden-abschneiden), 2025 (zins-monate-ohne-zwoelf), 5,55 (zins-tage-365).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Emre leiht sich 2400 € für 72 Tage. Der Kredit kostet 1,25 % Zinsen im Jahr. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen und die Rückzahlung. / Zinsen: ▢ € / Rückzahlung: ▢ € Lösung: z = **6**, n = **2406**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Tom hat 6400 € zu 2,25 % Zinsen im Jahr angelegt. Tom bekommt 16 € Zinsen. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viele Tage das Geld angelegt war. Lösung: **40 Tage**. Typische Fehler: 360 (zins-zeit-vergessen), 1,333 (zins-monate-ohne-zwoelf).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lina legt 6400 € für 250 Tage zu 2,25 % Zinsen im Jahr an. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Ergänze die Zinsformel. / Z = ▢ € · ▢ : 100 · ▢ : 360 / Z = ▢ € Lösung: k = **6400**, p = **2,25**, x = **250**, z = **100**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Noah legt 3600 € für 146 Tage zu 2,5 % Zinsen im Jahr an. Emre rechnet: 3600 € · 2,5 : 100 · 146 : 365 = 36 €. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Emre hat richtig gerechnet.
+  - ☐ Emre muss mit 30 Tagen rechnen. Richtig sind 438 € Zinsen.
+  - ☑ Emre hat mit 365 Tagen gerechnet. Im Bankjahr mit 360 Tagen sind es 36,50 €.
+  - ☐ Emre darf die Tage nicht beachten. Richtig sind 90 € Zinsen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ida legt 3600 € für 80 Tage zu 2,5 % Zinsen im Jahr an. Lena legt 2700 € für 120 Tage zu 3,25 % Zinsen im Jahr an. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Entscheide, wer mehr Zinsen bekommt.
+  - ☑ Lena mit 29,25 €
+  - ☐ Beide bekommen gleich viele Zinsen.
+  - ☐ Ida mit 90 €
+  - ☐ Ida mit 20 €
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle erst die ganzen Monate mit je 30 Tagen. Gleiche dann die Tage im Monat aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Mara zahlt am 18. Juni Geld auf ein Konto ein. Am 9. September hebt Mara das Geld wieder ab. Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne die Zinstage. Lösung: **81 Tage**. Typische Fehler: 82 (zins-tage-365), 90 (sach-schritt-vergessen), 117 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lina legt vom 21. Juni bis zum 11. September 2400 € an. Der Zinssatz ist 3,5 % im Jahr. Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen. Runde auf Cent. Lösung: **18,67 €**. Typische Fehler: 84 (zins-zeit-vergessen), 18,66 (runden-abschneiden), 18,41 (zins-tage-365).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Das Konto von Mara ist vom 12. März bis zum 11. Mai um 500 € überzogen. Der Dispokredit kostet 9,5 % Zinsen im Jahr. Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne die Zinsen. Runde auf Cent. Lösung: **7,78 €**. Typische Fehler: 47,50 (zins-zeit-vergessen), 7,68 (zins-tage-365).
+- `04` AFB III · _Argumentieren_ · Jonas legt Geld vom 5. März bis zum 5. September an. Jonas sagt: „Für die Bank ist das genau ein halbes Jahr.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☐ Falsch. Die Bank zählt den ersten Tag nicht mit. Es sind 179 Zinstage.
+  - ☑ Stimmt. Es sind 6 Monate mit je 30 Tagen, also 180 Zinstage.
+  - ☐ Falsch. Ein halbes Jahr hat 182,5 Zinstage.
+  - ☐ Falsch. Manche Monate haben 31 Tage. Es sind mehr als 180 Zinstage.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für 60 Tage bekommt Noah 15 € Zinsen. Der Zinssatz ist 2,5 % im Jahr. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital. Lösung: **3600 €**. Typische Fehler: 600 (zins-zeit-vergessen), 360 (prozent-dezimal-stelle).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah leiht sich 7200 € und zahlt nach 40 Tagen 7272 € zurück. Es gilt das Bankjahr mit 360 Tagen. / Du darfst den Taschenrechner nutzen. / Berechne den Zinssatz für ein Jahr. Lösung: **9 %**. Typische Fehler: 1 (zins-zeit-vergessen), 90 (prozent-dezimal-stelle).
+
+## 8.5.5-J1: Ich kann Zinseszinsen Jahr für Jahr berechnen.
+
+Grundlage, die F übt: In einer Tabelle für zwei Jahre mit 10 % die Zinsen und das neue Guthaben eintragen
+
+Baut auf: 8.5.3-Z1 (Ich kann die Jahreszinsen berechnen.), 8.5.2-V1 (Ich kann den vermehrten oder verminderten Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen bleiben auf dem Konto. Im nächsten Jahr bringen sie selbst Zinsen. *Beispiel:* 1000 € zu 10 %: Das erste Jahr bringt 100 €. Das zweite Jahr bringt 110 €. *Lösungsschritt:* Berechne die Zinsen vom Guthaben am Anfang des Jahres. Addiere sie dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ben legt 500 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ergänze die Tabelle. 
+
+  | Jahr | Anfang in € | Zinsen in € | Ende in € |
+  |---|---|---|---|
+  | 1 | 500 | **50** | **550** |
+  | 2 | 550 | **55** | **605** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Paul legt 400 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Guthaben nach 2 Jahren. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 400 | 440 | ?)_ Lösung: **484 €**. Typische Fehler: 480 (zins-zinseszins-linear), 44 (zins-statt-endkapital), 440 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ida legt 100 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne die Zinsen für jedes Jahr. / Zinsen im ersten Jahr: ▢ € / Zinsen im zweiten Jahr: ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 100 | 110 | 121)_ Lösung: a = **10**, b = **11**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 2000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Entscheide, von welchem Guthaben die Bank die Zinsen im zweiten Jahr berechnet. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 2000 | 2200 | 2420)_
+  - ☑ 2200 €
+  - ☐ 2420 €
+  - ☐ 2000 €
+- `05` AFB II · _Argumentieren_ · Mia legt 300 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Mia sagt: „Nach 2 Jahren habe ich 360 €.“ / Beurteile die Aussage. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 300 | 330 | ?)_
+  - ☐ Stimmt.
+  - ☐ Falsch. / Es sind 330 €.
+  - ☑ Falsch. / Es sind 363 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jonas legt 400 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ergänze die Tabelle. 
+
+  | Jahr | Anfang in € | Zinsen in € | Ende in € |
+  |---|---|---|---|
+  | 1 | 400 | **40** | **440** |
+  | 2 | 440 | **44** | **484** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen bleiben auf dem Konto. Im nächsten Jahr bringen sie selbst Zinsen. *Beispiel:* 1000 € zu 10 %: Das erste Jahr bringt 100 €. Das zweite Jahr bringt 110 €. *Lösungsschritt:* Berechne die Zinsen vom Guthaben am Anfang des Jahres. Addiere sie dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Elif legt 2500 € an. / Die Bank zahlt 2 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ergänze die Tabelle. 
+
+  | Jahr | Anfang in € | Zinsen in € | Ende in € |
+  |---|---|---|---|
+  | 1 | 2500 | **50** | **2550** |
+  | 2 | **2550** | **51** | **2601** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas legt 2000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Endkapital nach 3 Jahren. Lösung: **2662 €**. Typische Fehler: 2600 (zins-zinseszins-linear), 242 (zins-statt-endkapital), 2200 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Lina legt 1000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ergänze die Tabelle. 
+
+  | Jahr | Zinsen in € | Ende in € |
+  |---|---|---|
+  | 1 | **100** | **1100** |
+  | 2 | **110** | **1210** |
+  | 3 | **121** | **1331** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 400 € an. / Die Bank zahlt 5 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne die Zinsen im zweiten Jahr. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 400 | 420 | 441)_ Lösung: **21 €**. Typische Fehler: 20 (zins-zinseszins-linear), 441 (zins-statt-endkapital), 41 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren_ · Paul legt 5000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Paul sagt: „Nach 3 Jahren habe ich 6500 €.“ / Beurteile die Aussage. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 / Guthaben in €: 5000 | 5500 | 6050 | ?)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / Es sind 6655 €.
+  - ☐ Falsch. / Es sind 5500 €.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jonas legt 3000 € für 3 Jahre an. / Angebot A zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben bei Angebot A auf dem Konto. / Angebot B zahlt jedes Jahr 345 € Zinsen aus. / Entscheide, welches Angebot mehr Zinsen bringt.
+  - ☐ Beide Angebote bringen gleich viel.
+  - ☑ Angebot B mit 1035 €
+  - ☐ Angebot A mit 993 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Jahr für Jahr: Die Zinsen kommen zum Kapital dazu und bringen im nächsten Jahr selbst Zinsen. *Lösungsschritt:* Berechne die Zinsen vom Kapital am Anfang des Jahres und addiere sie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas legt 2400 € an. Der Zinssatz ist 4 % im Jahr. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital nach 2 Jahren. Lösung: **2595,84 €**. Typische Fehler: 2592 (zins-zinseszins-linear), 2496 (sach-schritt-vergessen), 99,84 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lina legt 2400 € an. Der Zinssatz ist 4 % im Jahr. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen für jedes Jahr und das Kapital nach 2 Jahren. / Zinsen im ersten Jahr: ▢ € / Zinsen im zweiten Jahr: ▢ € / Kapital nach 2 Jahren: ▢ € Lösung: a = **96**, b = **99,84**, e = **2595,84**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ali legt 8000 € an. Die Bank zahlt 5 % Zinsen im Jahr. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Ergänze die Tabelle für die ersten 3 Jahre. 
+
+  | Jahr | Zinsen in € | Ende in € |
+  |---|---|---|
+  | 1 | **400** | **8400** |
+  | 2 | **420** | **8820** |
+  | 3 | **441** | **9261** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Sara leiht sich 2000 € für 2 Jahre. Der Kredit kostet 6 % Zinsen im Jahr. Die Zinsen kommen jedes Jahr zum Kredit dazu. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen für beide Jahre zusammen. Lösung: **247,20 €**. Typische Fehler: 240 (zins-zinseszins-linear), 2247,20 (zins-statt-endkapital), 120 (zins-zeit-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Mara legt 800 € für 3 Jahre zu 5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. Elif berechnet die Zinsen für 3 Jahre: 800 € · 5 : 100 · 3 = 120 €. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Elif darf die Jahre nicht beachten. Richtig sind 40 € Zinsen.
+  - ☐ Elif hat richtig gerechnet.
+  - ☐ Elif hat das Kapital vergessen. Richtig sind 926,10 € Zinsen.
+  - ☑ Elif hat jedes Jahr mit 800 € gerechnet. Mit Zinseszinsen sind es 126,10 € Zinsen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Finn legt 6250 € für 3 Jahre zu 4 % Zinsen im Jahr an. Bei Angebot A bleiben die Zinsen auf dem Konto. Bei Angebot B werden die Zinsen jedes Jahr ausgezahlt. / Du darfst den Taschenrechner nutzen. / Berechne, wie viel Euro Zinsen Angebot A mehr bringt. Lösung: **30,40 €**. Typische Fehler: 780,40 (sach-frage-verfehlt), 750 (zins-zinseszins-linear), 20,40 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Jahr hat seinen eigenen Zinssatz. Rechne Jahr für Jahr mit dem neuen Kapital.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Paul legt 5000 € für 3 Jahre an. Die Zinsen bleiben auf dem Konto. Im ersten Jahr ist der Zinssatz 2 %, im zweiten Jahr 3 % und im dritten Jahr 4,5 %. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital nach 3 Jahren. Runde auf Cent. Lösung: **5489,39 €**. Typische Fehler: 5475 (prozentpunkte-prozent), 5253 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ida zahlt am Anfang von jedem Jahr 500 € auf ein Konto ein. Die Bank zahlt 10 % Zinsen im Jahr. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne das Kapital am Ende vom zweiten Jahr. Lösung: **1155 €**. Typische Fehler: 1050 (sach-schritt-vergessen), 1100 (zins-zinseszins-linear), 605 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Mia leiht sich 8000 €. Der Kredit kostet 8 % Zinsen im Jahr. Am Ende von jedem Jahr kommen die Zinsen dazu, dann zahlt Mia 2500 € zurück. / Du darfst den Taschenrechner nutzen. / Berechne die Schulden nach 2 Jahren. Lösung: **4131,20 €**. Typische Fehler: 3000 (zins-zeit-vergessen), 6140 (sach-schritt-vergessen), 6631,20 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Mia legt 2000 € zu 8 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Bestimme durch Probieren, nach wie vielen vollen Jahren das Kapital zum ersten Mal mindestens 3000 € beträgt. Lösung: **6 Jahre**. Typische Fehler: 7 (zins-zinseszins-linear), 5 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ali legt 800 € an. Die Bank zahlt 5 % Zinsen im Jahr. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen im dritten Jahr. Lösung: **44,10 €**. Typische Fehler: 40 (zins-zinseszins-linear), 926,10 (zins-statt-endkapital), 126,10 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ben legt 2000 € für 2 Jahre an. Die Zinsen bleiben auf dem Konto. Angebot A zahlt erst 3 % und dann 5 % Zinsen. Angebot B zahlt erst 5 % und dann 3 % Zinsen. Ben sagt: „Angebot A ist besser, weil der hohe Zinssatz auf mehr Geld wirkt.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage.
+  - ☑ Falsch. Beide Angebote führen zu 2163 €.
+  - ☐ Falsch. Angebot B ist besser, weil die hohen Zinsen länger auf dem Konto bleiben.
+  - ☐ Falsch. Beide Angebote führen zu 2160 €.
+  - ☐ Stimmt. Am Ende ist mehr Geld da, deshalb bringen die hohen Zinsen mehr.
+
+## 8.5.5-J2: Ich kann Zinseszinsen mit dem Zinsfaktor berechnen und Angebote vergleichen.
+
+Grundlage, die F übt: Eine Tabelle mit dem Guthaben Jahr für Jahr fortsetzen und zwei Angebote vergleichen
+
+Baut auf: 8.5.5-J1 (Ich kann Zinseszinsen Jahr für Jahr berechnen.), 8.5.2-V1 (Ich kann den vermehrten oder verminderten Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Zinseszinsen wächst das Guthaben jedes Jahr um gleich viel Prozent. Der Zuwachs in Euro wird größer. *Beispiel:* 1000 € zu 10 %: 1000 €, 1100 €, 1210 €. *Lösungsschritt:* Berechne die Zinsen vom letzten Wert in der Tabelle. Addiere sie dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jonas legt 3000 € an. / Das Guthaben wächst jedes Jahr um 10 %. / Setze die Tabelle fort. 
+
+  | Jahr | Guthaben in € |
+  |---|---|
+  | 0 | 3000 |
+  | 1 | 3300 |
+  | 2 | **3630** |
+  | 3 | **3993** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein Guthaben mit Zinseszinsen. / Berechne, um wie viel Prozent das Guthaben jedes Jahr wächst. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 200 | 220 | 242)_ Lösung: **10 %**. Typische Fehler: 20 (prozentsatz-als-prozentwert), 110 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabellen zeigen zwei Angebote einer Bank. / Entscheide, welches Angebot nach 2 Jahren mehr Geld bringt. _(Bild: 2 Wertetabellen: A: Jahr: 0 | 1 | 2 / Guthaben in €: 400 | 440 | 484; B: Jahr: 0 | 1 | 2 / Guthaben in €: 400 | 450 | 500)_
+  - ☐ Beide Angebote bringen gleich viel.
+  - ☐ Angebot A mit 484 €
+  - ☑ Angebot B mit 500 €
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Entscheide, welche Tabelle dazu passt. _(Bild: 2 Wertetabellen: A: Jahr: 0 | 1 | 2 / Guthaben in €: 500 | 550 | 605; B: Jahr: 0 | 1 | 2 / Guthaben in €: 500 | 550 | 600)_
+  - ☑ Tabelle A
+  - ☐ Beide Tabellen
+  - ☐ Tabelle B
+- `05` AFB II · _Argumentieren_ · Die Tabelle zeigt ein Guthaben mit Zinseszinsen. / Noah sagt: „Das Guthaben wächst jedes Jahr um gleich viele Euro.“ / Beurteile die Aussage. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben in €: 500 | 550 | 605)_
+  - ☐ Stimmt.
+  - ☑ Falsch. / Erst sind es 50 €, dann 55 €.
+  - ☐ Falsch. / Erst sind es 55 €, dann 50 €.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ali legt 5000 € an. / Das Guthaben wächst jedes Jahr um 10 %. / Setze die Tabelle fort. 
+
+  | Jahr | Guthaben in € |
+  |---|---|
+  | 0 | 5000 |
+  | 1 | 5500 |
+  | 2 | **6050** |
+  | 3 | **6655** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Zinseszinsen wächst das Guthaben jedes Jahr um gleich viel Prozent. Der Zuwachs in Euro wird größer. *Beispiel:* 1000 € zu 10 %: 1000 €, 1100 €, 1210 €. *Lösungsschritt:* Berechne die Zinsen vom letzten Wert in der Tabelle. Addiere sie dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ida legt 1000 € an. / Das Kapital wächst jedes Jahr um 10 %. / Setze die Tabelle fort. 
+
+  | Jahr | Kapital in € |
+  |---|---|
+  | 0 | 1000 |
+  | 1 | **1100** |
+  | 2 | **1210** |
+  | 3 | **1331** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein Kapital mit Zinseszinsen. / Berechne, um wie viel Prozent das Kapital jedes Jahr wächst. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Kapital in €: 2000 | 2100 | 2205)_ Lösung: **5 %**. Typische Fehler: 100 (prozentsatz-als-prozentwert), 10 (zins-zinseszins-linear), 105 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ole legt 2000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Endkapital und die Zinsen für 3 Jahre. / Endkapital nach 3 Jahren: ▢ € / Zinsen für 3 Jahre: ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 / Kapital in €: 2000 | 2200 | 2420 | ?)_ Lösung: e = **2662**, z = **662**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Entscheide, welche Tabelle dazu passt. _(Bild: 2 Wertetabellen: A: Jahr: 0 | 1 | 2 | 3 / Guthaben in €: 1000 | 1100 | 1210 | 1331; B: Jahr: 0 | 1 | 2 | 3 / Guthaben in €: 1000 | 1100 | 1200 | 1300)_
+  - ☑ Tabelle A
+  - ☐ Tabelle B
+  - ☐ Beide Tabellen
+- `05` AFB II · _Argumentieren_ · Ole legt 3000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ole sagt: „Nach 3 Jahren habe ich 900 € Zinsen.“ / Beurteile die Aussage. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 / Kapital in €: 3000 | 3300 | 3630 | 3993)_
+  - ☑ Falsch. / Es sind 993 € Zinsen.
+  - ☐ Falsch. / Es sind 300 € Zinsen.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Noah legt 2500 € für 2 Jahre an. / Die Zinsen bleiben auf dem Konto. / Angebot A zahlt jedes Jahr 4 % Zinsen. / Angebot B zahlt erst 2 % und dann 6 % Zinsen. / Entscheide, welches Angebot mehr Geld bringt.
+  - ☐ Angebot B mit 2703 €
+  - ☑ Angebot A mit 2704 €
+  - ☐ Beide Angebote bringen gleich viel.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Zinsfaktor ist q = 1 + p : 100. Nach n Jahren gilt Kₙ = K₀ · qⁿ. *Lösungsschritt:* Berechne zuerst q. Multipliziere das Anfangskapital n-mal mit q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 2000 € für 4 Jahre zu 2 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne das Endkapital. Runde auf Cent. Lösung: **2164,86 €**. Typische Fehler: 2160 (zins-zinseszins-linear), 8160 (sach-falsche-rechnung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Sara legt 4000 € für 10 Jahre zu 2,5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne den Zinsfaktor und das Endkapital. Runde auf Cent. / Zinsfaktor: q = ▢ / Endkapital: ▢ € Lösung: q = **1,025**, e = **5120,34**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ida legt 2000 € für 4 Jahre zu 3,5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne die Zinsen für die ganze Laufzeit. Runde auf Cent. Lösung: **295,05 €**. Typische Fehler: 280 (zins-zinseszins-linear), 2295,05 (zins-statt-endkapital).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Emre legt 1500 € für 8 Jahre zu 2 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Wähle die passende Rechnung für das Endkapital.
+  - ☑ 1500 € · 1,02⁸
+  - ☐ 1500 € · 0,02⁸
+  - ☐ 1500 € · 1,02 · 8
+  - ☐ 1500 € · 1,2⁸
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Mia legt 2000 € für 10 Jahre zu 2 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. Bei einem anderen Angebot werden die Zinsen jedes Jahr ausgezahlt. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Berechne, wie viel Euro die Zinseszinsen mehr bringen. Runde auf Cent. Lösung: **37,99 €**. Typische Fehler: 437,99 (sach-frage-verfehlt), 400 (zins-zinseszins-linear).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Finn möchte 5000 € für 8 Jahre anlegen. Angebot A: 2,5 % Zinsen im Jahr, die Zinsen bleiben auf dem Konto. Angebot B: 2,8 % Zinsen im Jahr, die Zinsen werden jedes Jahr ausgezahlt. / Du darfst den Taschenrechner nutzen. / Entscheide, welches Angebot am Ende mehr Geld bringt.
+  - ☐ Beide Angebote bringen gleich viel.
+  - ☐ Angebot A mit 6092,01 €
+  - ☐ Angebot A mit 6000 €
+  - ☑ Angebot B mit 6120 €
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus Kₙ = K₀ · qⁿ wird K₀ = Kₙ : qⁿ. Teile das Endkapital n-mal durch den Zinsfaktor.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kapital liegt 6 Jahre lang zu 2 % Zinsen im Jahr auf dem Konto. Die Zinsen bleiben auf dem Konto. Am Ende sind es 5067,73 €. / Du darfst den Taschenrechner nutzen. / Berechne das Anfangskapital. Runde auf ganze Euro. Lösung: **4500 €**. Typische Fehler: 4460 (alter-grundwert), 4525 (zins-zinseszins-linear).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Paul legt 2000 € zu 9 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Im Heft: Schreibe deinen Rechenweg auf. / Bestimme durch Probieren, nach wie vielen vollen Jahren das Kapital zum ersten Mal mindestens 4000 € beträgt. Lösung: **9 Jahre**. Typische Fehler: 12 (zins-zinseszins-linear), 8 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · 2000 € wachsen mit Zinseszinsen in 6 Jahren auf 2680,19 €. / Du darfst den Taschenrechner nutzen. / Bestimme durch Probieren den Zinssatz.
+  - ☐ 6 %
+  - ☐ 5,67 %
+  - ☑ 5 %
+  - ☐ 4 %
+- `04` AFB III · _Argumentieren_ · Noah legt 5000 € für 4 Jahre an. Die Zinsen bleiben auf dem Konto. Angebot A zahlt jedes Jahr 3 %. Angebot B zahlt nacheinander 2 %, 2,5 %, 3,5 %, 4 %. Noah sagt: „Beide Angebote bringen gleich viel, weil die Zinssätze zusammen 12 % ergeben.“ / Du darfst den Taschenrechner nutzen. / Beurteile die Aussage. Die Beträge sind auf Cent gerundet.
+  - ☑ Falsch. Angebot A führt zu 5627,54 €, Angebot B zu 5626,88 €.
+  - ☐ Falsch. Angebot B bringt mehr, weil der höchste Zinssatz auf das meiste Geld wirkt.
+  - ☐ Stimmt. Beide Angebote führen zu 5627,54 €.
+  - ☐ Stimmt. Beide Angebote führen zu 5600 €.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kapital liegt 5 Jahre lang zu 6 % Zinsen im Jahr auf dem Konto. Die Zinsen bleiben auf dem Konto. / Du darfst den Taschenrechner nutzen. / Berechne, um wie viel Prozent das Kapital insgesamt wächst. Runde auf eine Stelle nach dem Komma. Lösung: **33,8 %**. Typische Fehler: 30 (zins-zinseszins-linear), 133,8 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Emre legt 5000 € für 4 Jahre zu 3 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. Ben schreibt für das Endkapital: 5000 € · 0,03⁴. / Du darfst den Taschenrechner nutzen. / Beschreibe den Fehler.
+  - ☐ Ben darf nicht potenzieren. Richtig ist 5000 € · 1,03 · 4.
+  - ☐ Ben hat richtig gerechnet.
+  - ☑ Ben hat die 1 im Zinsfaktor vergessen. Richtig ist 5000 € · 1,03⁴.
+  - ☐ Ben hat das Komma falsch gesetzt. Richtig ist 5000 € · 1,3⁴.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -4940,14 +5982,15 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `lgs-parallel-unendlich` | Verwechselt die Fälle der Lösungsvielfalt: hält parallele Geraden für unendlich viele Lösungen oder aufeinanderliegende Geraden für keine Lösung. | Parallele Geraden treffen sich nie: keine Lösung. Liegen die Geraden aufeinander, ist jeder Punkt eine Lösung. | Du weißt jetzt: Parallele Geraden treffen sich nie, also gibt es keine Lösung. |
 | `lgs-paar-vertauscht` | Vertauscht im Zahlenpaar oder im Schnittpunkt den x-Wert und den y-Wert. | Im Zahlenpaar (x; y) steht zuerst der x-Wert und dann der y-Wert. | Du schreibst im Zahlenpaar jetzt zuerst den x-Wert. |
 | `lgs-gleichsetzen-falsch` | Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein. | Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y. | Du setzt jetzt nur zwei Terme für dieselbe Variable gleich. |
+| `zins-faktor-ohne-eins` | Nimmt den Prozentsatz als Faktor und vergisst die 1 (rechnet bei plus 20 % mit 0,2 statt mit 1,2). | Der alte Wert gehört zu 100 %, also zum Faktor 1. Bei plus 20 % ist der Faktor 1,2, bei minus 20 % ist er 0,8. | Du weißt jetzt: Zum Faktor gehört die 1 für den alten Wert. |
+| `zins-statt-endkapital` | Verwechselt die Zinsen mit dem Kapital am Ende: nennt nur die Zinsen, wenn das neue Guthaben gefragt ist, oder umgekehrt. | Lies die Frage noch einmal: Sind die Zinsen gesucht oder das Kapital mit den Zinsen? | Du prüfst jetzt: Sind die Zinsen gesucht oder das Guthaben mit Zinsen? |
+| `zins-zeit-vergessen` | Rechnet die Zinsen für das ganze Jahr, obwohl das Geld nur einige Monate oder Tage angelegt ist. | Der Zinssatz gilt für ein Jahr. Für einen Teil des Jahres gibt es nur den passenden Teil der Jahreszinsen. | Du achtest jetzt darauf: Der Zinssatz gilt für ein ganzes Jahr. |
+| `zins-monate-ohne-zwoelf` | Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen. | 5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5. | Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate. |
+| `zins-tage-365` | Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr. | Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. | Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr. |
+| `zins-zinseszins-linear` | Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre. | Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital. | Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 8.5.1-L1 Ich kann Prozentrechnungen durchführen. Baut auf: nur Grundschulstoff
-- 8.5.2-L1 Ich kann den vermehrten oder verminderten Grundwert berechnen. Baut auf: nur Grundschulstoff
-- 8.5.3-L1 Ich kann mit der Zinsformel rechnen. Baut auf: nur Grundschulstoff
-- 8.5.4-L1 Ich kann Monats- und Tageszinsen berechnen. Baut auf: nur Grundschulstoff
-- 8.5.5-L1 Ich kann Zinseszinsen berechnen. Baut auf: nur Grundschulstoff
 - 8.6.1-L1 Ich kann Prismen von anderen Körpern unterscheiden und deren Eigenschaften erkennen und benennen. Baut auf: nur Grundschulstoff
 - 8.6.2-L1 Ich kann das Bandnetz und das Sternnetz eines Prismas vervollständigen und selbst zeichnen. Baut auf: nur Grundschulstoff
 - 8.6.3-L1 Ich kann den Oberflächeninhalt von Prismen berechnen. Baut auf: nur Grundschulstoff

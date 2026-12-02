@@ -429,8 +429,48 @@ Der Unterschied zwischen zwei Prozentsätzen: Von 20 % auf 25 % sind es 5 Prozen
 _Avoid_: Prozent (für den Unterschied zweier Prozentsätze)
 
 **Rabatt, Skonto, Mehrwertsteuer**:
-Sachbegriffe der Prozentrechnung im Abstecher von Klasse 7 Kapitel 7. Rabatt ist ein Preisnachlass in Prozent vom alten Preis (für alle Stufen). Skonto ist ein Nachlass für schnelles Bezahlen, die Mehrwertsteuer (19 % oder 7 %) kommt auf den Nettopreis und ergibt den Bruttopreis (beide ab M). Vom Bruttopreis zurück zum Nettopreis rechnet nur E. Zinsen gehören nicht in dieses Kapitel.
+Sachbegriffe der Prozentrechnung im Abstecher von Klasse 7 Kapitel 7. Rabatt ist ein Preisnachlass in Prozent vom alten Preis (für alle Stufen). Skonto ist ein Nachlass für schnelles Bezahlen, die Mehrwertsteuer (19 % oder 7 %) kommt auf den Nettopreis und ergibt den Bruttopreis (beide ab M). Vom Bruttopreis zurück zum Nettopreis rechnet nur E. Zinsen gehören nicht in dieses Kapitel; sie stehen in Klasse 8 Kapitel 5, das Rabatt, Skonto und Mehrwertsteuer wieder aufnimmt.
 _Avoid_: Nachlass (allein), Umsatzsteuer, Preisreduktion
+
+**Vermehrter Grundwert, verminderter Grundwert**:
+Der neue Wert nach einer Erhöhung oder Senkung um p % (Klasse 8 Kapitel 5). Er gehört zu 100 % + p % oder zu 100 % − p % vom alten Wert. F sagt „der neue Wert“ und rechnet am Prozentband oder in der Dreisatztabelle, die beiden Fachwörter stehen ab G.
+_Avoid_: erhöhter Grundwert, reduzierter Grundwert, Endwert
+
+**Wachstumsfaktor, Abnahmefaktor**:
+Die Zahl q, mit der der alte Wert malgenommen wird: q = 1 + p : 100 bei einer Erhöhung, q = 1 − p : 100 bei einer Senkung. Beide Wörter und der Buchstabe q stehen ab M.
+_Avoid_: Änderungsfaktor, Multiplikator, Prozentfaktor
+
+**Kapital, Guthaben**:
+Das Geld, für das es Zinsen gibt; in der Zinsrechnung der Grundwert (Buchstabe K). Auf F heißt es „Guthaben“, das Wort „Kapital“ steht ab G. Bei einem Kredit ist das geliehene Geld das Kapital.
+_Avoid_: Vermögen, Einlage, Sparbetrag
+
+**Zinsen**:
+Das Geld, das die Bank für ein Guthaben zahlt oder für einen Kredit verlangt; in der Zinsrechnung der Prozentwert (Buchstabe Z). Ohne Zeitangabe sind die Jahreszinsen gemeint (Wort ab G), für einen Teil des Jahres gibt es Monatszinsen und Tageszinsen. Das Wort steht immer in der Mehrzahl.
+_Avoid_: Zins, Rendite, Ertrag, Verzinsung
+
+**Zinssatz**:
+Der Prozentsatz, zu dem ein Kapital in einem Jahr Zinsen bringt (p %). Er gilt immer für ein ganzes Jahr.
+_Avoid_: Zinsfuß, Prozentfuß, Zins, p. a.
+
+**Zinsformel**:
+Z = K · p : 100 für ein Jahr, Z = K · p : 100 · m : 12 für m Monate und Z = K · p : 100 · t : 360 für t Tage. Die Formeln stehen ab M; F und G rechnen in der Dreisatztabelle.
+_Avoid_: Kip-Regel, Zinsgleichung
+
+**Bankjahr**:
+Die Zählweise der Bank: Jeder Monat hat 30 Tage, das Jahr 360 Tage. Die Tage, für die es Zinsen gibt, heißen Zinstage; zwischen zwei Daten zählt sie nur E.
+_Avoid_: Zinsjahr, kaufmännisches Jahr, 365 Tage
+
+**Zinseszinsen**:
+Zinsen, die auf dem Konto bleiben und im nächsten Jahr selbst Zinsen bringen. Das Kapital am Anfang heißt Anfangskapital (K₀), das Kapital nach n Jahren Endkapital (Kₙ); beide Wörter stehen ab G.
+_Avoid_: Zinseszins, Zins auf Zins, exponentielles Wachstum
+
+**Zinsfaktor**:
+Der Wachstumsfaktor der Zinsrechnung: q = 1 + p : 100. Nach n Jahren gilt Kₙ = K₀ · qⁿ. Wort und Formel stehen ab M; die Zahl der Jahre heißt dann Laufzeit.
+_Avoid_: Aufzinsungsfaktor, Wachstumsrate
+
+**Dispokredit**:
+Der Kredit, der entsteht, wenn ein Konto überzogen ist. Er kommt nur auf E vor, mit hohen Zinssätzen und kurzen Zeiten.
+_Avoid_: Dispo, Überziehungskredit, Kontoüberziehung
 
 **Zufallsexperiment, Zufallsgerät**:
 Ein Versuch, dessen Ausgang vorher nicht feststeht: Würfeln, eine Münze werfen, ein Glücksrad drehen, eine Kugel blind ziehen. Das Zufallsgerät ist das Ding dazu (Würfel, Münze, Glücksrad, Beutel mit Kugeln, Lostrommel). Am Bildschirm wird nicht gewürfelt: Eine **Versuchsreihe** ist immer als Tabelle vorgegeben. Beide Wörter stehen ab F.
