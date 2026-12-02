@@ -533,6 +533,12 @@ const KIND = {
   'lgs-parallel-unendlich': 'Du weißt jetzt: Parallele Geraden treffen sich nie, also gibt es keine Lösung.',
   'lgs-paar-vertauscht': 'Du schreibst im Zahlenpaar jetzt zuerst den x-Wert.',
   'lgs-gleichsetzen-falsch': 'Du setzt jetzt nur zwei Terme für dieselbe Variable gleich.',
+  'zins-faktor-ohne-eins': 'Du weißt jetzt: Zum Faktor gehört die 1 für den alten Wert.',
+  'zins-statt-endkapital': 'Du prüfst jetzt: Sind die Zinsen gesucht oder das Guthaben mit Zinsen?',
+  'zins-zeit-vergessen': 'Du achtest jetzt darauf: Der Zinssatz gilt für ein ganzes Jahr.',
+  'zins-monate-ohne-zwoelf': 'Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate.',
+  'zins-tage-365': 'Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr.',
+  'zins-zinseszins-linear': 'Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -922,6 +928,13 @@ export const fehlvorstellungen = {
   'lgs-parallel-unendlich': fv('Verwechselt die Fälle der Lösungsvielfalt: hält parallele Geraden für unendlich viele Lösungen oder aufeinanderliegende Geraden für keine Lösung.', 'Parallele Geraden treffen sich nie: keine Lösung. Liegen die Geraden aufeinander, ist jeder Punkt eine Lösung.'),
   'lgs-paar-vertauscht': fv('Vertauscht im Zahlenpaar oder im Schnittpunkt den x-Wert und den y-Wert.', 'Im Zahlenpaar (x; y) steht zuerst der x-Wert und dann der y-Wert.'),
   'lgs-gleichsetzen-falsch': fv('Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein.', 'Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y.'),
+  // Klasse 8, Kapitel 5 (ADR 0072): Prozente und Zinsen.
+  'zins-faktor-ohne-eins': fv('Nimmt den Prozentsatz als Faktor und vergisst die 1 (rechnet bei plus 20 % mit 0,2 statt mit 1,2).', 'Der alte Wert gehört zu 100 %, also zum Faktor 1. Bei plus 20 % ist der Faktor 1,2, bei minus 20 % ist er 0,8.'),
+  'zins-statt-endkapital': fv('Verwechselt die Zinsen mit dem Kapital am Ende: nennt nur die Zinsen, wenn das neue Guthaben gefragt ist, oder umgekehrt.', 'Lies die Frage noch einmal: Sind die Zinsen gesucht oder das Kapital mit den Zinsen?'),
+  'zins-zeit-vergessen': fv('Rechnet die Zinsen für das ganze Jahr, obwohl das Geld nur einige Monate oder Tage angelegt ist.', 'Der Zinssatz gilt für ein Jahr. Für einen Teil des Jahres gibt es nur den passenden Teil der Jahreszinsen.'),
+  'zins-monate-ohne-zwoelf': fv('Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen.', '5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5.'),
+  'zins-tage-365': fv('Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr.', 'Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen.'),
+  'zins-zinseszins-linear': fv('Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.', 'Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

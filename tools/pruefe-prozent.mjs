@@ -108,14 +108,14 @@ function dreisatzMaengel(a, tab, fehlerbild = false) {
     if (r && paare[j][1] && paare[j + 1][1] && !gleich(wende(paare[j][1], r), paare[j + 1][1])) m.push(`Rechenpfeil ${j + 1} rechts führt nicht zur nächsten Zeile`);
     if (l && r && (!gleich(l.zahl, r.zahl) || l.zeichen !== r.zeichen)) m.push(`Rechenpfeil ${j + 1}: links und rechts dieselbe Rechnung`);
   });
-  if (!/Prozent/.test(tab.kopf.join(' '))) m.push('Dreisatztabelle: Eine Spalte heißt „Prozent“');
+  if (!OPT.dreisatzFrei && !/Prozent/.test(tab.kopf.join(' '))) m.push('Dreisatztabelle: Eine Spalte heißt „Prozent“');
   return m;
 }
 // Prozentband (Aufgabe oder Bild): Teilstriche von links nach rechts, oben die Prozente der Stelle, unten überall derselbe Quotient.
 function bandMaengel(a, b, eingabe) {
   const m = [], bis = b.bis ?? 100, marken = b.marken ?? [];
   if (![100, 150, 200].includes(bis)) m.push(`Prozentband bis ${bis} % (100, 150 oder 200)`);
-  if (bis > 100 && ['F', 'G'].includes(a.niveau)) m.push('Prozentband über 100 % erst ab M');
+  if (bis > 100 && ['F', 'G'].includes(a.niveau) && !OPT.bandUeber100) m.push('Prozentband über 100 % erst ab M');
   if (!b.name?.trim()) m.push('Prozentband: Der Name der unteren Skala fehlt');
   if (marken.length < 2 || marken.length > 21) m.push(`Prozentband mit ${marken.length} Teilstrichen (2 bis 21)`);
   if (marken.some((x, i) => !(x.p >= 0 && x.p <= bis) || (i > 0 && x.p <= marken[i - 1].p))) m.push('Prozentband: Die Teilstriche stehen nicht von links nach rechts im Band');
@@ -171,7 +171,8 @@ function bildMaengel(a, b) {
     if (b.einheit !== '%') m.push('Balkendiagramm: Die Einheit ist %');
     if ((b.saeulen ?? []).length < 2 || b.saeulen.length > 6) m.push('Balkendiagramm mit 2 bis 6 Balken');
     if (b.saeulen.some((s) => typeof s.wert === 'number' && (s.wert < 0 || s.wert > b.max))) m.push('Balkendiagramm: Ein Balken ragt über die Achse hinaus');
-  } else if (b.art !== 'bruch') m.push(`Bild der Art ${b.art} gibt es in diesem Kapitel nicht`);
+  } else if (OPT.bilder?.[b.art]) m.push(...OPT.bilder[b.art](a, b));
+  else if (b.art !== 'bruch') m.push(`Bild der Art ${b.art} gibt es in diesem Kapitel nicht`);
   return m;
 }
 
@@ -249,7 +250,7 @@ function formatMaengel(a, fv) {
 const FEST = [1, 2, 3, 4, 10, 100, 1000, 360, 5, 20].map((x) => Q(x)).concat([Q(36, 10)]);
 // Alle Zahlen, die die Aufgabe zeigt: Text, Antworten, Tabelle, Bild, Karten.
 function gezeigt(a) {
-  const liste = [...alleZahlen(a.text), ...(a.optionen ?? []).flatMap((o) => alleZahlen(o.text)), ...FEST];
+  const liste = [...alleZahlen(a.text), ...(a.optionen ?? []).flatMap((o) => alleZahlen(o.text)), ...FEST, ...(OPT.fest ?? []).map((x) => Q(x))];
   const strings = (x) => (x == null ? [] : typeof x === 'string' ? [x] : typeof x === 'number' ? [String(x).replace('.', ',')] : Array.isArray(x) ? x.flatMap(strings) : typeof x === 'object' ? Object.entries(x).filter(([k]) => !['art', 'luecke', 'einheit'].includes(k)).flatMap(([, v]) => strings(v)) : []);
   for (const quelle of [a.tabelle, a.bild, a.daten, a.farben?.map((f) => f.name), a.paare, a.karten, a.streifen]) for (const s of strings(quelle)) liste.push(...alleZahlen(s));
   return new Set(liste.map(schl));
@@ -382,7 +383,7 @@ function nachweisMaengel(a) {
         for (const z of alleZahlen(n.rechnung)) if (!bekannt.has(schl(z)) && !bekannt.has(schl(mal(z, Q(100)))) && !roh.has(zeige(z))) M(`Nachweis runden: ${zeige(z)} steht nicht in der Aufgabe`);
         const f = 10 ** n.stellen, soll = Math.round((genau.z * f) / genau.n + 1e-9) / f;
         if (Math.abs(soll - w.z / w.n) > 1e-9) { M(`Nachweis runden: ${n.rechnung} ist gerundet ${String(soll).replace('.', ',')}, nicht ${n.wert}`); break; }
-        if (a.niveau !== 'E' && (genau.z * f) % genau.n !== 0) M('Nachweis runden: Gerundet wird erst auf E');
+        if (!(OPT.rundenAb ?? ['E']).includes(a.niveau) && (genau.z * f) % genau.n !== 0) M('Nachweis runden: Gerundet wird erst auf E');
         bekannt.add(schl(w));
         trifft(w, n, { text: n.wert, still: Boolean(n.still) }); break;
       }
@@ -404,7 +405,7 @@ function nachweisMaengel(a) {
         belegt = true; break;
       }
       case 'frei': if (!n.grund && !n.text) M('Nachweis frei: Grund fehlt'); belegt = true; break;
-      default: M(`Nachweis: unbekannte Art ${n?.art}`);
+      default: if (OPT.arten?.[n?.art]) OPT.arten[n.art](n, { a, M, trifft, bekannt, Q, schl, wertVon, alleZahlen, belege: () => { belegt = true; } }); else M(`Nachweis: unbekannte Art ${n?.art}`);
     }
   }
   if (a.format === 'luecken') for (const x of pGleichungen(a.text.replace(/\{\{(\w+)\}\}/g, (_, k) => String(a.luecken?.[k]?.loesung ?? '?')))) if (!x.ok) M(`Lückentext: Gleichung stimmt nicht: ${x.ganz}`);
@@ -415,12 +416,20 @@ function nachweisMaengel(a) {
   return m;
 }
 
-export function pruefeProzentAufgabe(a, fehlvorstellungen) {
+// opt (Klasse 8 Kapitel 5, tools/pruefe-zinsen8.mjs): sprache (eigene Sprachregeln), bandUeber100 (Prozentband über 100 % auf allen Stufen),
+// dreisatzFrei (Dreisatztabelle ohne Spalte „Prozent“), rundenAb (Stufen, auf denen gerundet wird), fest (weitere feste Zahlen),
+// bilder und arten (weitere Bildarten und Nachweisarten).
+let OPT = {};
+export function pruefeProzentAufgabe(a, fehlvorstellungen, opt = {}) {
+  OPT = opt;
+  try { return pruefe(a, fehlvorstellungen); } finally { OPT = {}; }
+}
+function pruefe(a, fehlvorstellungen) {
   const m = [];
   const f = formatMaengel(a, fehlvorstellungen);
   m.push(...f);
   if (f.some((x) => /^Format/.test(x))) return m;
-  m.push(...sprachMaengel(a));
+  m.push(...(OPT.sprache ?? sprachMaengel)(a));
   if (a.bild) m.push(...bildMaengel(a, a.bild).map((x) => `Bild: ${x}`));
   if (a.heftaufgabe && a.niveau === 'F') m.push('Heftaufgaben gibt es erst ab G');
   m.push(...nachweisMaengel(a));
