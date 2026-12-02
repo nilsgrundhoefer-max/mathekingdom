@@ -475,3 +475,30 @@ Nachweise in 8.6 (`tools/pruefe-prismen8.mjs`): Rechnungen als Text mit Einheite
 | `karten` | `{ was: "volumen", regel: "max" oder "min" }`: Die richtige Bildkarte hat das größte oder kleinste Volumen. |
 
 Regeln, die die Prüfung in 8.6 erzwingt: Es gelten die Regeln von Klasse 6 Kapitel 6 (Bild auf F, kein Anforderungsbereich III auf F, Einheiten in jeder Rechnung). Dazu: Auf F steht keine Formel mit Buchstaben. Im Text stehen höchstens zwei Stellen nach dem Komma. Der Taschenrechner, der Satz des Pythagoras und Wurzeln kommen nicht vor, schiefe Prismen nur in 6.1 auf E. Es heißt „Körperhöhe“, nicht „Höhe des Prismas“. Heftaufgaben stehen erst ab G. Die Ecken der Grundfläche laufen gegen den Uhrzeigersinn, Kästchen in der Grundfläche gibt es nur auf F und G bei ganzen Maßen. Eine Höhe in der Grundfläche steht senkrecht auf einer Seite oder auf einer Trennlinie zwischen zwei Ecken. Ein Karogitter ist höchstens 20 Kästchen breit und 16 hoch, und jede Ecke eines Schrägbilds liegt auf einem Gitterpunkt. Ein typischer Fehler beim Netz darf selbst kein Netz ergeben.
+
+## Klasse 8 Kapitel 7: Daten (ADR 0077)
+
+| Feld | Inhalt |
+|---|---|
+| `format: "boxplot"` | Boxplot zeichnen: `skala: { von, bis, schritt, fein }` (`schritt` beschriftet, `fein` ist der Abstand der Teilstriche zum Antippen), `einheit`, `loesung: [Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum]`, `typischeFehler: [{ werte: [5 Zahlen], fehlvorstellung }]`. Die Eingabe sind die fünf gesetzten Werte, mit Semikolon getrennt. |
+| `datensatz` | Wie in 6.8, dazu die Bedingungen `minimum`, `maximum`, `modalwert`, `unteresQuartil`, `oberesQuartil`. |
+| `bild.art: "liniendiagramm"` | `{ titel?, einheit, max, schritt, fein?, ab?, teilung?, punkte: [Namen], reihen: [{ name?, werte }] }`. Die Werte folgen den Punkten von links nach rechts. |
+| `bild.art: "boxplot"` | `{ einheit, skala: { von, bis, schritt, fein }, plots: [{ name?, werte: [5 Zahlen] }] }`. Mehrere Boxplots stehen übereinander an derselben Skala. |
+| `bild.art: "rangliste"` | `{ werte: [Texte], einheit?, plaetze?, mitte?, haelften? }`: Kärtchenreihe; `plaetze` schreibt Platznummern darunter, `mitte` hebt das mittlere Kärtchen hervor, `haelften` klammert die untere und die obere Hälfte. |
+| `bild.art: "symbolbild"` | `{ titel, einheit, teile: [{ name, wert, faktor }] }`: je Teil ein Symbol mit Namen und Zahl, um `faktor` breiter und höher. Nur in 8.7.2-V2. |
+| `bild.art: "bildpaar"` | `{ bilder: [{ name, bild }, { name, bild }] }`: zwei Diagramme untereinander, jedes mit seinem Namen als Überschrift. |
+| `bild.art: "saeulen"`, `"liniendiagramm"` | Dazu `ab` (die Achse beginnt nicht bei 0) und `teilung` (ungleiche Teilung der Achse). Beides nur in 8.7.2-V2. |
+
+Nachweise in 8.7 (`tools/pruefe-daten.mjs`): Gleichungen als Text, `kenngroesse` (dazu `was`: modalwert, unteresQuartil, oberesQuartil, quartilsabstand), `zaehlen`, `anteil`, `urteil` und `frei` wie in 6.8. Neu:
+
+| Art | Bedeutung |
+|---|---|
+| `haeufigkeit`, `klasse` | Die Häufigkeit eines Werts oder einer Klasse („von … bis unter …“) in der Urliste. |
+| `fuenf` | Die fünf Kenngrößen eines Boxplots: aus den Werten der Aufgabe berechnet, mit `gegeben: true` aus der Tabelle der Aufgabe gelesen, mit `plot` am Boxplot im Bild geprüft, mit `falsch: true` absichtlich abweichend. |
+| `boxlesen` | Ein am Boxplot abgelesener Wert oder ein Unterschied zweier Werte (Spannweite, Quartilsabstand). |
+| `saeule`, `linie` | Ein in einem Säulen- oder Liniendiagramm abgelesener Wert, auch der größte oder kleinste. |
+| `verlauf`, `anstieg`, `hoeher` | Der Verlauf zwischen zwei Punkten (steigt, fällt, gleich), die Größe eines Anstiegs und wie oft eine Reihe über der anderen liegt. |
+| `achse`, `teilung` | Wo die Achse beginnt und ob ihre Teilung gleichmäßig ist. |
+| `ordnung`, `rang` | Die richtige Reihenfolge der Kärtchen und der Wert auf einem Platz der Rangliste. |
+
+Sprachregeln, die die Prüfung erzwingt: kein „Schaubild“, „Kennwert“, „Median“ oder „Durchschnitt“; „Modalwert“ ab G, „Quartilsabstand“ und „Klasse“ ab M, „Ausreißer“ nur auf E; höchstens 9 Werte auf F, 15 auf G, 20 auf M und 30 auf E; Heftaufgaben nur auf M und E.

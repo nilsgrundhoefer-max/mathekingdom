@@ -1,10 +1,10 @@
 # Aufgaben Klasse 8: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1944 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (2160 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1944).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2160).
 
 ## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
 
@@ -6672,6 +6672,710 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst, ob die Seitenlänge pa
   - ☐ Stimmt. Gleiche Grundfläche und gleiche Körperhöhe ergeben denselben Mantel.
   - ☑ Falsch. Das Volumen ist gleich, aber die Umfänge sind 24 cm und 26 cm. Die Mäntel sind 216 cm² und 234 cm² groß.
 
+## 8.7.1-D1: Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.
+
+Grundlage, die F übt: Antwortkärtchen einer Umfrage auszählen und die Anzahlen in eine Häufigkeitstabelle eintragen
+
+Baut auf: 6.8.1-E1 (Ich kann Daten erheben und in einer Häufigkeitstabelle ordnen.), 6.8.4-H1 (Ich kann absolute und relative Häufigkeiten bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe die Kärtchen der Reihe nach durch. Mache für jede Zahl einen Strich. *Beispiel:* 3, 4, 3: Die 3 kommt 2-mal vor, die 4 kommt 1-mal vor. *Lösungsschritt:* Zähle zuerst nur die Kärtchen mit 2.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Jeder Knappe schießt fünf Pfeile auf die Scheibe und zählt seine Treffer. / Zähle, wie oft jede Zahl vorkommt. / Ergänze die Häufigkeitstabelle. _(Antwortkärtchen: 4, 3, 2, 3, 4, 2, 3, 3, 3, 3, 2, 3, 3, 2)_ 
+
+  | Treffer | Anzahl der Knappen |
+  |---|---|
+  | 2 | **4** |
+  | 3 | **8** |
+  | 4 | **2** |
+
+- `02` AFB I · _Modellieren_ · 18 Jugendliche nennen ihre liebste App. / Zähle, wie oft „Musik“ vorkommt. _(Antwortkärtchen: Musik, Spiele, Spiele, Musik, Chat, Musik, Spiele, Spiele, Musik, Spiele, Chat, Musik, Musik, Chat, Spiele, Musik, Spiele, Spiele)_ Lösung: **7**. Typische Fehler: 8 (liste-verzaehlt), 6 (liste-verzaehlt), 18 (haeufigkeit-falsche-gesamtzahl).
+- `03` AFB I · _Modellieren_ · Die Häufigkeitstabelle zeigt eine Umfrage. / Bestimme, wie viele Jugendliche gefragt wurden. _(Tabelle: Antwort | Anzahl / Englisch | 2 / Mathe | 7 / Sport | 11)_ Lösung: **20**. Typische Fehler: 11 (extrem-verwechselt), 3 (liste-verzaehlt).
+- `04` AFB I · _Modellieren_ · Die Häufigkeitstabelle zeigt eine Umfrage. / Kreuze die häufigste Antwort an. _(Tabelle: Antwort | Anzahl / Lesen | 6 / Sport | 3 / Musik | 10)_
+  - ☐ Lesen
+  - ☑ Musik
+  - ☐ Sport
+- `05` AFB II · _Modellieren_ · 16 Jugendliche nennen ihren Schulweg. / Bestimme, wie viele Jugendliche mehr „Bus“ als „Roller“ nennen. _(Antwortkärtchen: Bus, Roller, Auto, Roller, Roller, Roller, Bus, Bus, Bus, Auto, Bus, Auto, Auto, Bus, Bus, Auto)_ Lösung: **3**. Typische Fehler: 11 (unterschied-addiert), 7 (sach-schritt-vergessen).
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · 18 Jugendliche nennen ihr liebstes Hobby. / Zähle die Antworten. / Ergänze die Häufigkeitstabelle. _(Antwortkärtchen: Sport, Musik, Musik, Musik, Sport, Tanzen, Musik, Musik, Musik, Tanzen, Tanzen, Musik, Sport, Sport, Zocken, Tanzen, Sport, Zocken)_ 
+
+  | Antwort | Anzahl |
+  |---|---|
+  | Tanzen | **4** |
+  | Sport | **5** |
+  | Zocken | **2** |
+  | Musik | **7** |
+  | Gesamt | **18** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die relative Häufigkeit ist der Anteil an allen Antworten. *Beispiel:* 3 von 25 sind 12 %. *Lösungsschritt:* Bei 25 Antworten steht jede Antwort für 4 %.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · 25 Jugendliche nennen ihren Schulweg. / Zähle die Antworten. / Ergänze die absolute Häufigkeit und die relative Häufigkeit in Prozent. _(Antwortkärtchen: Fahrrad, Auto, Auto, Auto, Auto, Bus, Auto, Auto, Bus, Bus, Fahrrad, Bus, Bus, Auto, Bus, Bus, Auto, Bus, Fahrrad, Bus, Bus, Auto, Bus, Bus, Auto)_ 
+
+  | Antwort | absolute Häufigkeit | relative Häufigkeit in % |
+  |---|---|---|
+  | Auto | **10** | **40** |
+  | Fahrrad | **3** | **12** |
+  | Bus | **12** | **48** |
+
+- `02` AFB I · _Modellieren_ · Die Häufigkeitstabelle zeigt eine Umfrage unter 25 Jugendlichen. / Bestimme die relative Häufigkeit von „Videos“ in Prozent. _(Tabelle: Antwort | Anzahl / Musik | 6 / Chat | 3 / Videos | 7 / Fotos | 9)_ Lösung: **28 %**. Typische Fehler: 7 (relativ-absolut-verwechselt).
+- `03` AFB II · _Modellieren_ · Eine Stadt plant einen Skatepark. / Sie sucht die Meinung der Jugendlichen im Ort. / Kreuze die beste Stichprobe an.
+  - ☐ Sie fragt 200 Jugendliche im Skateverein.
+  - ☐ Sie fragt fünf Jugendliche vor dem Rathaus.
+  - ☑ Sie fragt 200 ausgeloste Jugendliche aus allen Stadtteilen.
+- `04` AFB I · _Modellieren_ · Bei einer Umfrage wurden 24 Jugendliche gefragt. / In der Häufigkeitstabelle fehlt eine Anzahl. / Bestimme die Anzahl für „Bus“. _(Tabelle: Antwort | Anzahl / Bus | ? / Roller | 5 / Auto | 4 / zu Fuß | 12)_ Lösung: **3**. Typische Fehler: 21 (sach-schritt-vergessen), 24 (haeufigkeit-falsche-gesamtzahl).
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Auf einem Fragebogen steht: / „Die Pausen sind doch viel zu kurz, oder?“ / Beurteile die Frage.
+  - ☑ Die Frage drängt zu einer Antwort.
+  - ☐ Die Frage ist zu kurz für einen Fragebogen.
+  - ☐ Die Frage ist gut. / Jeder versteht sie sofort.
+- `06` AFB III · _Modellieren_ · Die 8b plant eine Erhebung zur Handyzeit. / Ordne die Schritte. / Beginne mit dem ersten Schritt. _(Ordnen; die Karten liegen so da: Stichprobe befragen, Antworten auszählen, Frage festlegen, Ergebnis im Diagramm zeigen, Fragebogen schreiben)_ Lösung: **Frage festlegen, Fragebogen schreiben, Stichprobe befragen, Antworten auszählen, Ergebnis im Diagramm zeigen**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe die Werte der Reihe nach durch und mache in der passenden Klasse einen Strich. *Lösungsschritt:* 40 min gehört in die Klasse 40 bis 59 min.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Ordne die Werte in Klassen. / Ergänze die Häufigkeitstabelle. _(Antwortkärtchen: 82, 93, 69, 84, 86, 25, 33, 37, 31, 49, 77, 80, 49, 40, 77, 72)_ 
+
+  | Klasse | Anzahl |
+  |---|---|
+  | 20 bis 39 min | **4** |
+  | 40 bis 59 min | **3** |
+  | 60 bis 79 min | **4** |
+  | 80 bis 99 min | **5** |
+
+- `02` AFB II · _Modellieren_ · Knappen schießen beim Turnier mit dem Bogen. / Die Werte werden in die Klassen 10 bis 19 Punkte, 20 bis 29 Punkte, 30 bis 39 Punkte, 40 bis 49 Punkte geordnet. / Kreuze die Klasse an, in die der Wert 20 Punkte gehört.
+  - ☐ 10 bis 19 Punkte
+  - ☑ 20 bis 29 Punkte
+  - ☐ in beide Klassen: 10 bis 19 Punkte und 20 bis 29 Punkte
+- `03` AFB II · _Modellieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Häufigkeitstabelle zeigt die Werte von 25 Jugendlichen in Klassen. / Bestimme die relative Häufigkeit der Klasse 30 bis 39 € in Prozent. _(Tabelle: Klasse | Anzahl / 10 bis 19 € | 5 / 20 bis 29 € | 6 / 30 bis 39 € | 8 / 40 bis 49 € | 6)_ Lösung: **32 %**. Typische Fehler: 8 (relativ-absolut-verwechselt).
+- `04` AFB I · _Modellieren_ · Eine Klasse will herausfinden, welche Musik die Jugendlichen der Schule am liebsten hören. / Kreuze an, wie sie die Daten am besten erhebt.
+  - ☑ durch eine Befragung
+  - ☐ durch eine Beobachtung
+  - ☐ durch eine Messung
+- `05` AFB II · _Argumentieren (+ Modellieren)_ · Auf einem Fragebogen steht: „Wie lange bist du an einem Tag am Handy?“ / Zum Ankreuzen gibt es: „0 bis 1 Stunde“, „1 bis 2 Stunden“, „2 bis 3 Stunden“, „mehr als 3 Stunden“. / Beurteile die Antworten zum Ankreuzen.
+  - ☐ Die Antworten sind gut. Jede Zeit kommt vor.
+  - ☑ Die Antworten überschneiden sich. Bei genau 1 Stunde passen zwei Antworten.
+  - ☐ Es fehlt eine Antwort für 30 Minuten.
+- `06` AFB III · _Modellieren_ · **[Heftaufgabe]** Die Bauern der Burg wiegen die Ernte von jedem Feld. / Im Heft: Lege eine Häufigkeitstabelle mit den Klassen 20 bis 39 kg, 40 bis 59 kg, 60 bis 79 kg an. / Gib an, wie viele Werte in der häufigsten Klasse liegen. _(Antwortkärtchen: 61, 60, 24, 51, 71, 57, 40, 38, 77, 29, 31, 27, 57, 38, 65, 65, 27, 22)_ Lösung: **8**. Typische Fehler: 9 (klasse-grenze), 18 (haeufigkeit-falsche-gesamtzahl).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe die Werte der Reihe nach durch und mache in der passenden Klasse einen Strich.
+
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Knappen schießen beim Turnier mit dem Bogen. / Ordne die Werte in Klassen. / Ergänze die Häufigkeitstabelle. _(Antwortkärtchen: 19, 39, 44, 31, 13, 22, 11, 48, 32, 31, 44, 19, 10, 22, 15, 20, 11, 27, 11, 19, 45, 30, 49, 35)_ 
+
+  | Klasse | Anzahl |
+  |---|---|
+  | 10 bis 19 Punkte | **9** |
+  | 20 bis 29 Punkte | **4** |
+  | 30 bis 39 Punkte | **6** |
+  | 40 bis 49 Punkte | **5** |
+
+- `02` AFB II · _Modellieren_ · Eine Klasse hat 24 Werte zum Thema „Punkte beim Bogenschießen“ gesammelt. Sie liegen zwischen 10 Punkte und 48 Punkte. / Kreuze die passende Einteilung in Klassen an.
+  - ☐ nur eine Klasse: 10 bis 49 Punkte
+  - ☑ 10 bis 19 Punkte, 20 bis 29 Punkte, 30 bis 39 Punkte, 40 bis 49 Punkte
+  - ☐ 10 bis 20 Punkte, 20 bis 30 Punkte, 30 bis 40 Punkte, 40 bis 50 Punkte
+  - ☐ 10 bis 15 Punkte, 20 bis 25 Punkte, 30 bis 35 Punkte, 40 bis 45 Punkte
+- `03` AFB II · _Modellieren_ · Jugendliche messen ihre Körpergröße. / In der Klasse 170 bis 179 cm liegen 10 Werte. Das sind 50 % aller Werte. / Bestimme, wie viele Werte es insgesamt sind. Lösung: **20**. Typische Fehler: 5 (haeufigkeit-falsche-gesamtzahl), 60 (sach-falsche-rechnung), 50 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren (+ Modellieren)_ · Der Herold fragt zwölf Ritter am Turnierplatz: „Soll es mehr Turniere geben?“ Alle zwölf sagen Ja. / Danach heißt es: „Alle Bewohner der Burg wünschen sich mehr Turniere.“ / Beurteile die Aussage.
+  - ☐ Stimmt. So viele haben mit Ja geantwortet, also gilt es für alle.
+  - ☑ Falsch. Gefragt wurden nur Ritter, und nur die am Turnierplatz.
+  - ☐ Stimmt. Eine Umfrage ist immer genauer als eine Schätzung.
+  - ☐ Falsch. Prozente darf man bei Umfragen nie angeben.
+- `05` AFB II · _Modellieren_ · **[Heftaufgabe]** Jugendliche messen ihre Körpergröße. / Im Heft: Lege eine Häufigkeitstabelle mit den Klassen 150 bis 159 cm, 160 bis 169 cm, 170 bis 179 cm, 180 bis 189 cm an. Schreibe zu jeder Klasse die relative Häufigkeit in Prozent. / Gib die relative Häufigkeit der Klasse 160 bis 169 cm in Prozent an. _(Antwortkärtchen: 153, 188, 173, 159, 180, 172, 162, 150, 179, 169, 176, 155, 160, 166, 186, 186, 162, 160, 166, 188)_ Lösung: **35 %**. Typische Fehler: 7 (relativ-absolut-verwechselt), 25 (klasse-grenze).
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Häufigkeitstabelle zeigt 24 Werte in Klassen. / Tom sagt: „Mehr als die Hälfte der Werte ist kleiner als 30 €.“ / Beurteile die Aussage. _(Tabelle: Klasse | Anzahl / 10 bis 19 € | 6 / 20 bis 29 € | 4 / 30 bis 39 € | 6 / 40 bis 49 € | 8)_
+  - ☐ Stimmt. Es gibt genauso viele Klassen darüber wie darunter.
+  - ☑ Falsch. 6 + 4 = 10 Werte sind kleiner, die Hälfte sind 12.
+  - ☐ Das kann man nicht sagen. In Klassen sieht man die genauen Werte nicht.
+  - ☐ Stimmt. In der Klasse 40 bis 49 € liegen die meisten Werte.
+
+## 8.7.1-D2: Ich kann Kenngrößen bestimmen, auch den Modalwert, und die passende Kenngröße wählen.
+
+Grundlage, die F übt: An einer kurzen Tabelle Minimum, Maximum und Spannweite bestimmen und den Mittelwert in zwei Schritten rechnen
+
+Baut auf: 8.7.1-D1 (Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.), 6.8.2-K2 (Ich kann den Mittelwert und den Zentralwert bestimmen und deuten.), 6.8.2-K1 (Ich kann Minimum, Maximum und Spannweite bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Minimum ist der kleinste Wert, das Maximum der größte. Die Spannweite ist Maximum minus Minimum. *Beispiel:* Bei 4, 9 und 2: Minimum 2, Maximum 9, Spannweite 7. *Lösungsschritt:* Suche zuerst den kleinsten und den größten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Bestimme Minimum, Maximum und Spannweite. / Minimum: ▢ Punkte / Maximum: ▢ Punkte / Spannweite: ▢ Punkte _(Tabelle: Knappe | Punkte / Gunther | 15 / Anselm | 32 / Hagen | 14 / Eckhart | 12 / Konrad | 26 / Gernot | 22)_ Lösung: a = **12**, b = **32**, c = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Berechne den Mittelwert. _(Tabelle: Name | Taschengeld in € / Lina | 29 / Jonas | 16 / Emre | 40 / Ben | 27)_ Lösung: **28 €**. Typische Fehler: 29 (mittelwert-mitte), 37,3 (mittelwert-falsche-anzahl), 112 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Die 7 Werte stehen schon geordnet in einer Reihe (in kg). / Bestimme den Zentralwert. _(Bild: Rangliste als Kärtchenreihe: 34, 45, 48, 52, 61, 62, 74)_ Lösung: **52 kg**. Typische Fehler: 48 (liste-verzaehlt), 61 (liste-verzaehlt), 54 (mittelwert-mitte).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Bestimme die Spannweite. _(Tabelle: Name | Zeit in min / Finn | 91 / Sara | 25 / Mara | 47 / Lina | 76 / Jonas | 30 / Tom | 46 / Ida | 34)_ Lösung: **66 min**. Typische Fehler: 91 (spannweite-groesster-wert), 116 (unterschied-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Berechne den Mittelwert in zwei Schritten. / Summe: ▢ kg / Mittelwert: ▢ kg _(Tabelle: Feld | Ernte in kg / Feld 1 | 50 / Feld 2 | 24 / Feld 3 | 70 / Feld 4 | 61 / Feld 5 | 35)_ Lösung: a = **240**, b = **48**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die 5 Werte stehen schon geordnet in einer Reihe (in °C). / Bestimme den Zentralwert. _(Bild: Rangliste als Kärtchenreihe: 6, 8, 10, 16, 26)_ Lösung: **10 °C**. Typische Fehler: 8 (liste-verzaehlt), 16 (liste-verzaehlt), 13 (mittelwert-mitte).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Modalwert ist der Wert, der am häufigsten vorkommt. *Beispiel:* Bei 3, 4, 3, 5, 3 ist der Modalwert 3. *Lösungsschritt:* Zähle, wie oft jede Zahl vorkommt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Handballmannschaft notiert nach jedem Spiel ihre Tore in der ersten Halbzeit. / Bestimme den Modalwert. _(Antwortkärtchen: 9, 10, 9, 8, 10, 8, 11, 9, 9, 8, 9, 8, 11)_ Lösung: **9**. Typische Fehler: 5 (modalwert-haeufigkeit), 11 (extrem-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Bestimme Mittelwert, Zentralwert und Modalwert. / Mittelwert: ▢ Punkte / Zentralwert: ▢ Punkte / Modalwert: ▢ Punkte _(Tabelle: Knappe | Punkte / Rüdiger | 48 / Volker | 18 / Anselm | 31 / Dietrich | 35 / Hagen | 48 / Ortwin | 28 / Bertram | 16)_ Lösung: a = **32**, b = **31**, c = **48**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Tabelle zeigt Werte aus zwei Gruppen. / Bestimme, um wie viel € sich die Mittelwerte der beiden Gruppen unterscheiden. _(Tabelle:  | 8b | 8a / 1. Wert | 35 | 42 / 2. Wert | 39 | 36 / 3. Wert | 28 | 30 / 4. Wert | 36 | 39 / 5. Wert | 27 | 28)_ Lösung: **2 €**. Typische Fehler: 3 (sach-frage-verfehlt), 68 (unterschied-addiert), 35 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Beim Sportfest springen Jugendliche weit. / Bestimme die Spannweite. _(Tabelle: Name | Weite in m / Paul | 4,8 / Mia | 3,2 / Lena | 4,7 / Mara | 4,4 / Sara | 3,0 / Lina | 3,6 / Emre | 3,5)_ Lösung: **1,8 m**. Typische Fehler: 4,8 (spannweite-groesster-wert), 7,8 (unterschied-addiert).
+- `05` AFB II · _Argumentieren_ · Die Jugendlichen der 8b nennen ihre Schuhgröße. / Noah sagt: „Der Modalwert ist 6.“ / Beurteile die Aussage. _(Antwortkärtchen: 42, 39, 42, 39, 39, 39, 42, 40, 42, 42, 42, 40, 41, 39)_
+  - ☑ Falsch. / 6 ist die Anzahl. / Der Modalwert ist 42.
+  - ☐ Stimmt. / Ein Wert kommt 6-mal vor, öfter als jeder andere.
+  - ☐ Falsch. / Der Modalwert ist der größte Wert, also 42.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Burgvogt verteilt das Korn in Gedanken gleichmäßig auf alle Felder. / Kreuze die passende Kenngröße an.
+  - ☐ den Modalwert
+  - ☐ die Spannweite
+  - ☑ den Mittelwert
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere alle Werte. Teile die Summe durch die Anzahl der Werte. *Lösungsschritt:* Es sind 7 Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Berechne den Mittelwert. Runde auf eine Stelle nach dem Komma. _(Tabelle: Name | Größe in cm / Sara | 159 / Mia | 168 / Emre | 169 / Jonas | 174 / Lena | 165 / Tom | 163 / Finn | 179)_ Lösung: **168,1 cm**. Typische Fehler: 168 (mittelwert-mitte), 196,2 (mittelwert-falsche-anzahl), 1177 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche laufen 100 m. / Bestimme den Zentralwert. _(Tabelle: Name | Zeit in s / Noah | 13,2 / Ida | 14,6 / Finn | 16,8 / Jonas | 16,9 / Mara | 16,3 / Lena | 17,5 / Lina | 15,5 / Emre | 16,7)_ Lösung: **16,5 s**. Typische Fehler: 16,6 (zentralwert-unsortiert), 16,3 (zentralwert-unsortiert), 16,7 (zentralwert-unsortiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Mittelwert der fünf Werte ist 33 €. / Ein sechster Wert kommt dazu: 47 €. / Berechne den neuen Mittelwert. Runde auf eine Stelle nach dem Komma. _(Tabelle: Name | Taschengeld in € / Tom | 37 / Ida | 25 / Paul | 39 / Mara | 41 / Ben | 23)_ Lösung: **35,3 €**. Typische Fehler: 42,4 (mittelwert-falsche-anzahl), 40 (mittelwert-falsche-anzahl), 33 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jeder Knappe schießt fünf Pfeile auf die Scheibe und zählt seine Treffer. / Die Häufigkeitstabelle zeigt das Ergebnis. / Bestimme Modalwert und Spannweite. / Modalwert: ▢ / Spannweite: ▢ _(Tabelle: Treffer | Anzahl der Knappen / 0 | 4 / 1 | 6 / 2 | 7 / 3 | 2 / 4 | 1)_ Lösung: a = **2**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Handballmannschaft notiert nach jedem Spiel ihre Tore in der ersten Halbzeit. / Die Häufigkeitstabelle zeigt das Ergebnis. / Berechne den Mittelwert. _(Tabelle: Tore | Anzahl der Spiele / 8 | 7 / 9 | 8 / 10 | 3 / 11 | 2)_ Lösung: **9**. Typische Fehler: 9,5 (mittelwert-falsche-anzahl), 45 (mittelwert-falsche-anzahl), 180 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Mittelwert ist gerundet 31,4 €, der Zentralwert ist 19 €. / Kreuze an, welche Kenngröße das Taschengeld der meisten besser beschreibt, und begründe. _(Tabelle: Name | Taschengeld in € / Lina | 19 / Finn | 15 / Ole | 16 / Emre | 20 / Jonas | 14 / Elif | 22 / Lena | 114)_
+  - ☐ Beide gleich gut. Sie kommen aus denselben Daten und sagen dasselbe.
+  - ☐ Das Maximum mit 114 €. Es ist der wichtigste Wert der Tabelle.
+  - ☐ Der Mittelwert. Er rechnet mit allen Werten und ist deshalb immer genauer.
+  - ☑ Der Zentralwert. Ein einzelner sehr großer Wert zieht den Mittelwert nach oben.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Wert zählt so oft, wie er vorkommt: Multipliziere Wert und Anzahl, addiere und teile durch die Gesamtzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Handballmannschaft notiert nach jedem Spiel ihre Tore in der ersten Halbzeit. / Die Häufigkeitstabelle zeigt das Ergebnis. / Berechne den Mittelwert. Runde auf eine Stelle nach dem Komma. _(Tabelle: Tore | Anzahl der Spiele / 9 | 2 / 10 | 2 / 11 | 6 / 12 | 7 / 13 | 8)_ Lösung: **11,7**. Typische Fehler: 11 (mittelwert-falsche-anzahl), 58,4 (mittelwert-falsche-anzahl), 292 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Mittelwert ist gerundet 29,4 €, der Zentralwert ist 17 €. / Kreuze an, welche Kenngröße das Taschengeld der meisten besser beschreibt, und begründe. _(Tabelle: Name | Taschengeld in € / Tom | 19 / Lina | 22 / Ole | 13 / Mara | 17 / Ida | 12 / Mia | 14 / Emre | 109)_
+  - ☐ Das Maximum mit 109 €. Es ist der wichtigste Wert der Tabelle.
+  - ☑ Der Zentralwert. Der Ausreißer zieht den Mittelwert nach oben.
+  - ☐ Der Mittelwert. Er rechnet mit allen Werten und ist deshalb immer genauer.
+  - ☐ Beide gleich gut. Sie kommen aus denselben Daten und sagen dasselbe.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Ein Wert in der Tabelle fehlt. Der Mittelwert der sechs Werte ist 18 €. / Berechne den fehlenden Wert. _(Tabelle: Name | Taschengeld in € / Noah | 18 / Emre | 13 / Lena | 23 / Elif | 22 / Mia | 15 / Ole | ?)_ Lösung: **17 €**. Typische Fehler: 18 (mittelwert-mitte), 108 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Finde fünf natürliche Zahlen mit dem Modalwert 7 und dem Zentralwert 10. / Trage sie ein. / ▢ ▢ ▢ ▢ ▢ _(Datensatz erfinden: 5 natürliche Zahlen von 0 bis 50; Zentralwert 10, Modalwert 7; jede passende Reihe ist richtig)_ Lösung zum Beispiel: **7, 7, 10, 12, 14**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Der Wert 1 min ist ein Ausreißer: Hier wurde falsch aufgeschrieben. / Berechne den Mittelwert ohne den Ausreißer. _(Tabelle: Name | Zeit in min / Sara | 46 / Ali | 31 / Mia | 95 / Jonas | 1 / Paul | 36 / Ida | 22)_ Lösung: **46 min**. Typische Fehler: 38,5 (sach-schritt-vergessen), 38,3 (mittelwert-falsche-anzahl), 36 (mittelwert-mitte).
+- `06` AFB III · _Argumentieren_ · Ida sagt: „Der Modalwert kommt immer unter den Werten vor.“ / Beurteile die Aussage.
+  - ☐ Falsch. Bei 2 und 4 liegt er dazwischen bei 3.
+  - ☑ Stimmt. Er ist einer der Werte, nämlich der häufigste.
+  - ☐ Das hängt davon ab, wie viele Werte es sind.
+
+## 8.7.X1-S1: Ich kann Daten aus Diagrammen ablesen und beschreiben, auch aus Liniendiagrammen.
+
+Grundlage, die F übt: An einem Säulen- oder Liniendiagramm einen Wert ablesen und sagen, wo die Linie steigt oder fällt
+
+Baut auf: 8.7.1-D1 (Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.), 6.8.5-L1 (Ich kann Anteile aus Kreisdiagrammen ablesen.), 5.1.2-L1 (Ich kann Werte aus Säulen- und Balkendiagrammen ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule gerade nach links zur Achse. *Beispiel:* Endet die Säule auf der Linie bei 20, dann ist der Wert 20. *Lösungsschritt:* Suche zuerst „Brötchen“.
+
+- `01` AFB I · _Kommunizieren_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Lies den Wert für „Brötchen“ ab. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Äpfel 20, Brezeln 30, Brötchen 50, Müsli 40)_ Lösung: **50 Stück**. Typische Fehler: 40 (diagramm-vertauscht), 60 (skala-zwischenwert).
+- `02` AFB I · _Kommunizieren_ · Eine App misst jeden Tag die Handyzeit. / Das Liniendiagramm zeigt die Werte. / Lies den Wert für Mi ab. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20: Mo 120, Di 60, Mi 40, Do 160, Fr 100)_ Lösung: **40 min**. Typische Fehler: 60 (skala-zwischenwert), 20 (skala-zwischenwert), 160 (diagramm-vertauscht).
+- `03` AFB I · _Kommunizieren_ · Am Monatsende werden die Ersparnisse notiert. / Das Liniendiagramm zeigt die Werte. / Kreuze den Punkt mit dem höchsten Wert an. _(Bild: Liniendiagramm „Ersparnisse am Monatsende“ in €, Achse 0 bis 100, beschriftet alle 10: Jan 50, Feb 70, Mär 30, Apr 80, Mai 90, Jun 80)_
+  - ☐ Jan
+  - ☑ Mai
+  - ☐ Mär
+- `04` AFB I · _Kommunizieren_ · Die Bauern der Burg zählen ihre Säcke. / Das Balkendiagramm zeigt das Ergebnis. / Lies den Wert für „Rüben“ ab. _(Bild: Balkendiagramm „Ernte in Säcken“; Achse 0 bis 20, Linien alle 1, beschriftet alle 5; Rüben 3, Roggen 6, Gerste 16, Weizen 20)_ Lösung: **3 Säcke**. Typische Fehler: 6 (diagramm-vertauscht), 4 (skala-zwischenwert), 2 (skala-zwischenwert).
+- `05` AFB II · _Kommunizieren_ · Eine App misst jeden Tag die Handyzeit. / Das Liniendiagramm zeigt die Werte. / Bestimme den Unterschied zwischen Mo und Mi. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20: Mo 40, Di 120, Mi 100, Do 140, Fr 80)_ Lösung: **60 min**. Typische Fehler: 140 (unterschied-addiert), 100 (sach-schritt-vergessen).
+- `06` AFB I · _Kommunizieren_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt die Werte. / Kreuze den Abschnitt an, in dem die Linie fällt. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100: Mo 400, Di 500, Mi 700, Do 900, Fr 800)_
+  - ☑ von Do bis Fr
+  - ☐ von Mo bis Di
+  - ☐ von Di bis Mi
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt über dem Namen. Gehe von dort gerade nach links zur Achse. *Beispiel:* Liegt der Punkt auf der Linie bei 20, dann ist der Wert 20. *Lösungsschritt:* Zwischen zwei Linien liegen 50 Besucher.
+
+- `01` AFB I · _Kommunizieren_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt die Werte. / Lies den Wert für Fr ab. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100, Linien alle 50: Mo 650, Di 800, Mi 450, Do 700, Fr 500, Sa 850)_ Lösung: **500 Besucher**. Typische Fehler: 550 (skala-zwischenwert), 450 (skala-zwischenwert), 850 (diagramm-vertauscht).
+- `02` AFB I · _Kommunizieren_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt die Werte. / Kreuze den Punkt mit dem tiefsten Wert an. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100, Linien alle 50: Mo 200, Di 400, Mi 700, Do 750, Fr 500, Sa 450)_
+  - ☑ Mo
+  - ☐ Di
+  - ☐ Do
+- `03` AFB II · _Kommunizieren_ · Eine App misst jeden Tag die Handyzeit. / Das Liniendiagramm zeigt die Werte. / Bestimme den größten Anstieg von einem Punkt zum nächsten. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Mo 180, Di 120, Mi 190, Do 60, Fr 100, Sa 90)_ Lösung: **70 min**. Typische Fehler: 40 (sach-frage-verfehlt), 190 (extrem-verwechselt), 130 (sach-frage-verfehlt).
+- `04` AFB I · _Kommunizieren_ · 40 Jugendliche nennen ihr liebstes Hobby. / Das Kreisdiagramm zeigt das Ergebnis. / Bestimme, wie viele Jugendliche „Zocken“ nennen. _(Bild: Kreisdiagramm „Liebstes Hobby“: Sport 144° (beschriftet 40 %), Musik 72° (beschriftet 20 %), Lesen 108° (beschriftet 30 %), Zocken 36° (beschriftet 10 %))_ Lösung: **4**. Typische Fehler: 10 (relativ-absolut-verwechselt), 36 (sach-frage-verfehlt).
+- `05` AFB II · _Kommunizieren_ · Eine App misst jeden Tag die Handyzeit. / Das Liniendiagramm zeigt zwei Linien: Finn und Lina. / Bestimme den Unterschied der beiden Werte für Fr. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Finn: Mo 150, Di 60, Mi 130, Do 140, Fr 160; Lina: Mo 60, Di 130, Mi 170, Do 100, Fr 40)_ Lösung: **120 min**. Typische Fehler: 200 (unterschied-addiert), 160 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Der Brunnenmeister misst jeden Monat den Wasserstand im Brunnen. / Mara sagt: „Der Wert ist in jedem Monat gestiegen.“ / Beurteile die Aussage. _(Bild: Liniendiagramm „Wasserstand im Brunnen“ in cm, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Jan 80, Feb 190, Mär 50, Apr 80, Mai 100, Jun 180)_
+  - ☐ Stimmt. / Die Linie beginnt links unten und geht ohne Lücke bis nach rechts.
+  - ☑ Falsch. / Von Feb bis Mär fällt die Linie.
+  - ☐ Stimmt. / Der letzte Wert ist mit 180 cm größer als der erste mit 80 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt über dem Namen. Gehe von dort gerade nach links zur Achse. *Lösungsschritt:* Zwischen zwei Linien liegen 10 min.
+
+- `01` AFB I · _Kommunizieren_ · Eine App misst jeden Tag die Handyzeit. / Das Liniendiagramm zeigt zwei Linien: Finn und Lina. / Lies den Wert von Lina für Mo ab. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Finn: Mo 150, Di 160, Mi 120, Do 90, Fr 110, Sa 120; Lina: Mo 190, Di 30, Mi 140, Do 160, Fr 70, Sa 90)_ Lösung: **190 min**. Typische Fehler: 150 (diagramm-vertauscht), 200 (skala-zwischenwert), 180 (skala-zwischenwert), 160 (diagramm-vertauscht).
+- `02` AFB II · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Das Liniendiagramm zeigt die Werte. / Berechne den Mittelwert der fünf Werte. _(Bild: Liniendiagramm „Temperatur am Mittag“ in °C, Achse 0 bis 30, beschriftet alle 5, Linien alle 1: Mo 20, Di 9, Mi 20, Do 12, Fr 24)_ Lösung: **17 °C**. Typische Fehler: 20 (mittelwert-mitte), 85 (sach-schritt-vergessen), 16,5 (mittelwert-falsche-anzahl).
+- `03` AFB II · _Kommunizieren_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt die Werte. / Ordne jedem Abschnitt die passende Beschreibung zu. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100, Linien alle 50: Mo 400, Di 750, Mi 800, Do 800, Fr 650)_ Lösung: von Mo bis Di → Der Wert steigt stark., von Di bis Mi → Der Wert steigt leicht., von Mi bis Do → Der Wert bleibt gleich., von Do bis Fr → Der Wert fällt.
+- `04` AFB I · _Kommunizieren_ · Die Bauern der Burg zählen ihre Säcke. / Das Balkendiagramm zeigt das Ergebnis. / Lies den Wert für „Roggen“ ab. _(Bild: Balkendiagramm „Ernte in Säcken“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Roggen 8, Weizen 40, Rüben 30, Hafer 32, Gerste 24)_ Lösung: **8 Säcke**. Typische Fehler: 40 (diagramm-vertauscht), 10 (skala-zwischenwert), 6 (skala-zwischenwert).
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Der Brunnenmeister misst jeden Monat den Wasserstand im Brunnen. / Im Heft: Beschreibe das Liniendiagramm in drei Sätzen. Schreibe zu den Achsen, zum Verlauf und zum höchsten und tiefsten Wert. / Gib die Spannweite der Werte an. _(Bild: Liniendiagramm „Wasserstand im Brunnen“ in cm, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Jan 170, Feb 180, Mär 70, Apr 50, Mai 190, Jun 110, Jul 170)_ Lösung: **140 cm**. Typische Fehler: 190 (spannweite-groesster-wert), 0 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt zwei Linien: Burg Falkenstein und Burg Rabeneck. / Lena sagt: „Die Linie von Burg Falkenstein liegt immer über der Linie von Burg Rabeneck.“ / Beurteile die Aussage. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100, Linien alle 50: Burg Falkenstein: Mo 900, Di 750, Mi 200, Do 500, Fr 450; Burg Rabeneck: Mo 200, Di 650, Mi 500, Do 550, Fr 250)_
+  - ☐ Stimmt. Der höchste Wert im ganzen Diagramm gehört zur Linie von Burg Falkenstein.
+  - ☐ Stimmt. Die Linie von Burg Falkenstein beginnt links über der anderen Linie, das entscheidet.
+  - ☑ Falsch. Für Mi ist der Wert von Burg Rabeneck größer: 500 statt 200 Besucher.
+  - ☐ Das kann man nicht sagen. Zwei Linien in einem Diagramm darf man nicht vergleichen.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt über dem Namen. Gehe von dort gerade nach links zur Achse.
+
+- `01` AFB I · _Kommunizieren_ · Am Monatsende werden die Ersparnisse notiert. / Das Liniendiagramm zeigt zwei Linien: Mara und Jonas. / Lies den Wert von Mara für Mai ab. _(Bild: Liniendiagramm „Ersparnisse am Monatsende“ in €, Achse 0 bis 100, beschriftet alle 10, Linien alle 5: Mara: Jan 55, Feb 70, Mär 95, Apr 30, Mai 80, Jun 55, Jul 85; Jonas: Jan 30, Feb 35, Mär 15, Apr 90, Mai 65, Jun 25, Jul 55)_ Lösung: **80 €**. Typische Fehler: 65 (diagramm-vertauscht), 85 (skala-zwischenwert), 75 (skala-zwischenwert), 55 (diagramm-vertauscht).
+- `02` AFB II · _Kommunizieren_ · Die Burgwache zählt jeden Tag die Besucher beim Burgfest. / Das Liniendiagramm zeigt die Werte. / Bestimme, um wie viel Prozent der Wert von Di bis Mi steigt. _(Bild: Liniendiagramm „Besucher beim Burgfest“ in Besucher, Achse 0 bis 1000, beschriftet alle 100, Linien alle 50: Mo 900, Di 500, Mi 850, Do 600, Fr 750)_ Lösung: **70 %**. Typische Fehler: 350 (prozentpunkte-prozent), 170 (sach-schritt-vergessen).
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Am Monatsende werden die Ersparnisse notiert. / Im Heft: Zeichne zu der Tabelle ein Liniendiagramm. Wähle die Achse so, dass alle Werte gut ablesbar sind. / Gib den größten Anstieg von einem Punkt zum nächsten an. _(Tabelle: Monat | Ersparnisse am Monatsende in € / Jan | 15 / Feb | 95 / Mär | 70 / Apr | 65 / Mai | 55 / Jun | 75)_ Lösung: **80 €**. Typische Fehler: 25 (sach-frage-verfehlt), 95 (extrem-verwechselt).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Eine App misst jeden Tag die Handyzeit. / Ben sagt: „Der Wert steigt jedes Mal um 20 min. Für Fr sind es also sicher 130 min.“ / Beurteile die Aussage. _(Bild: Liniendiagramm „Handyzeit am Tag“ in min, Achse 0 bis 200, beschriftet alle 20, Linien alle 10: Mo 50, Di 70, Mi 90, Do 110)_
+  - ☐ Stimmt. 110 + 20 = 130, die Rechnung ist richtig und damit auch die Aussage.
+  - ☑ Falsch. Das Diagramm zeigt nur, was schon gemessen wurde. Wie es weitergeht, ist nur eine Vermutung.
+  - ☐ Stimmt. Die Linie ist gerade, also geht sie auch gerade weiter bis 130 min.
+  - ☐ Falsch. Der Wert steigt nicht jedes Mal um 20 min, sondern jedes Mal um mehr.
+- `05` AFB II · _Kommunizieren_ · Am Monatsende werden die Ersparnisse notiert. / Das Liniendiagramm zeigt zwei Linien: Mara und Jonas. / Bestimme, um wie viel sich die Mittelwerte der beiden Linien unterscheiden. _(Bild: Liniendiagramm „Ersparnisse am Monatsende“ in €, Achse 0 bis 100, beschriftet alle 10, Linien alle 5: Mara: Jan 40, Feb 25, Mär 15, Apr 35, Mai 60; Jonas: Jan 15, Feb 85, Mär 30, Apr 80, Mai 45)_ Lösung: **16 €**. Typische Fehler: 25 (sach-frage-verfehlt), 51 (sach-schritt-vergessen), 80 (mittelwert-falsche-anzahl).
+- `06` AFB III · _Kommunizieren_ · Am Monatsende werden die Ersparnisse notiert. / Das Liniendiagramm zeigt zwei Linien: Mara und Jonas. / Kreuze die Beschreibung an, die zum Diagramm passt. _(Bild: Liniendiagramm „Ersparnisse am Monatsende“ in €, Achse 0 bis 100, beschriftet alle 10, Linien alle 5: Mara: Jan 40, Feb 50, Mär 60, Apr 75, Mai 90; Jonas: Jan 85, Feb 60, Mär 45, Apr 30, Mai 20)_
+  - ☐ Beide Linien schneiden sich nie. Der Abstand zwischen ihnen bleibt an jedem Punkt gleich groß.
+  - ☑ Der Wert von Mara steigt, der von Jonas fällt. Ab Mär liegt Mara höher.
+  - ☐ Beide Werte steigen. Der Wert von Mara steigt schneller als der von Jonas.
+  - ☐ Der Wert von Mara steigt, der von Jonas fällt. Jonas liegt aber an jedem Punkt höher.
+  - ☐ Der Wert von Jonas steigt, der von Mara fällt. Ab Mär liegt Jonas höher.
+
+## 8.7.2-V1: Ich kann Diagramme vergleichen und das passende Diagramm für eine Frage wählen.
+
+Grundlage, die F übt: Zwei Säulendiagramme mit gleicher Achse vergleichen und zu einer Frage zwischen zwei Diagrammarten wählen
+
+Baut auf: 8.7.1-D1 (Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.), 6.8.5-L1 (Ich kann Anteile aus Kreisdiagrammen ablesen.), 5.1.2-L1 (Ich kann Werte aus Säulen- und Balkendiagrammen ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst das richtige Diagramm. Gehe dann vom Ende der Säule nach links zur Achse. *Beispiel:* Endet die Säule auf der Linie bei 20, dann ist der Wert 20. *Lösungsschritt:* Schau nur auf das Diagramm „Samstag“.
+
+- `01` AFB I · _Kommunizieren_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Lies den Wert für „Volker“ im Diagramm „Samstag“ ab. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Ortwin 20, Hagen 40, Konrad 30, Volker 50 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Ortwin 30, Hagen 20, Konrad 50, Volker 40)_ Lösung: **50 Punkte**. Typische Fehler: 40 (diagramm-vertauscht), 60 (skala-zwischenwert).
+- `02` AFB I · _Kommunizieren_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Kreuze das Diagramm mit dem größeren Wert für „Hagen“ an. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Ortwin 30, Hagen 20, Konrad 40, Gunther 50 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Ortwin 50, Hagen 30, Konrad 20, Gunther 40)_
+  - ☐ Beide Werte sind gleich groß.
+  - ☑ Sonntag
+  - ☐ Samstag
+- `03` AFB I · _Kommunizieren_ · Eine Wetterstation misst an fünf Tagen die Temperatur. / Kreuze das beste Diagramm für den Verlauf an. _(Tabelle: Tag | Temperatur in °C / Mo | 11 / Di | 10 / Mi | 15 / Do | 16 / Fr | 10)_
+  - ☐ ein Kreisdiagramm
+  - ☑ ein Liniendiagramm
+  - ☐ ein Säulendiagramm
+- `04` AFB I · _Kommunizieren_ · Die Bauern der Burg zählen ihre Säcke. / Die Tabelle zeigt das Ergebnis. / Kreuze das passende Diagramm zur Tabelle an. _(Bild: zwei Bilder untereinander: Diagramm A: Säulendiagramm „Ernte in Säcken“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Hafer 30, Gerste 50, Rüben 20, Weizen 40 / Diagramm B: Säulendiagramm „Ernte in Säcken“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Hafer 30, Gerste 40, Rüben 20, Weizen 50)_ _(Tabelle:  | Säcke / Hafer | 30 / Gerste | 50 / Rüben | 20 / Weizen | 40)_
+  - ☐ Beide Diagramme passen zur Tabelle.
+  - ☐ Diagramm B
+  - ☑ Diagramm A
+- `05` AFB II · _Kommunizieren_ · Jugendliche nennen ihren Lieblingssport. / Die zwei Diagramme zeigen: Nordschule und Südschule. / Bestimme den Wert für „Turnen“ aus beiden Diagrammen zusammen. _(Bild: zwei Bilder untereinander: Nordschule: Säulendiagramm „Lieblingssport“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Handball 30, Fußball 20, Schwimmen 50, Turnen 40 / Südschule: Säulendiagramm „Lieblingssport“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Handball 20, Fußball 30, Schwimmen 40, Turnen 50)_ Lösung: **90 Jugendliche**. Typische Fehler: 10 (sach-falsche-rechnung), 40 (sach-schritt-vergessen), 50 (sach-schritt-vergessen).
+- `06` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Lieblingsfach. / Kreuze das beste Diagramm für die Anteile am Ganzen an. _(Tabelle: Fach | Anteil in % / Mathe | 10 / Sport | 30 / Kunst | 40 / Englisch | 20)_
+  - ☐ ein Liniendiagramm
+  - ☐ ein Säulendiagramm
+  - ☑ ein Kreisdiagramm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst das richtige Diagramm. Gehe dann vom Ende der Säule nach links zur Achse. *Beispiel:* Endet die Säule auf der Linie bei 20, dann ist der Wert 20. *Lösungsschritt:* Die Achsen der zwei Diagramme sind verschieden. Lies die Zahlen an der Achse genau.
+
+- `01` AFB I · _Kommunizieren_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Lies den Wert für „Ortwin“ im Diagramm „Sonntag“ ab. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Gunther 50, Konrad 20, Ortwin 40, Volker 30 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 100, Linien alle 10, beschriftet alle 20; Gunther 70, Konrad 60, Ortwin 90, Volker 20)_ Lösung: **90 Punkte**. Typische Fehler: 40 (diagramm-vertauscht), 100 (skala-zwischenwert), 80 (skala-zwischenwert).
+- `02` AFB I · _Kommunizieren_ · Vier Knappen sammeln Punkte beim Turnier. / Kreuze das beste Diagramm für den Vergleich der Punkte an.
+  - ☐ ein Liniendiagramm
+  - ☐ ein Kreisdiagramm
+  - ☑ ein Säulendiagramm
+- `03` AFB II · _Kommunizieren_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Kreuze das Diagramm mit dem größeren Wert für „Konrad“ an. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Ortwin 20, Konrad 50, Volker 30, Hagen 40 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 100, Linien alle 10, beschriftet alle 20; Ortwin 70, Konrad 80, Volker 90, Hagen 60)_
+  - ☐ Beide Werte sind gleich groß.
+  - ☑ Sonntag
+  - ☐ Samstag
+- `04` AFB I · _Kommunizieren_ · Kreuze an, was ein Kreisdiagramm besonders gut zeigt.
+  - ☑ die Anteile am Ganzen
+  - ☐ den Verlauf über eine Woche
+  - ☐ die genaue Anzahl ohne Rechnen
+- `05` AFB II · _Kommunizieren_ · Jugendliche nennen ihren Schulweg. / Die Kreisdiagramme zeigen: Seedorf (20 Jugendliche) und Burgstadt (100 Jugendliche). / Bestimme, wie viele Jugendliche zusammen „Fahrrad“ nennen. _(Bild: zwei Bilder untereinander: Seedorf: Kreisdiagramm: Bus 36° (beschriftet 10 %), Fahrrad 54° (beschriftet 15 %), zu Fuß 126° (beschriftet 35 %), Auto 144° (beschriftet 40 %) / Burgstadt: Kreisdiagramm: Bus 144° (beschriftet 40 %), Fahrrad 36° (beschriftet 10 %), zu Fuß 72° (beschriftet 20 %), Auto 108° (beschriftet 30 %))_ Lösung: **13**. Typische Fehler: 25 (relativ-absolut-verwechselt), 3 (sach-schritt-vergessen), 10 (sach-schritt-vergessen), 7 (sach-falsche-rechnung).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Gäste nennen ihren liebsten Stand beim Burgfest. / Die Kreisdiagramme zeigen: Samstag (40 Gäste) und Sonntag (200 Gäste). / Finn sagt: „Am Samstag nennen mehr Gäste Schmied als am Sonntag.“ / Beurteile die Aussage. _(Bild: zwei Bilder untereinander: Samstag: Kreisdiagramm: Schmied 144° (beschriftet 40 %), Bäcker 72° (beschriftet 20 %), Gaukler 36° (beschriftet 10 %), Falkner 108° (beschriftet 30 %) / Sonntag: Kreisdiagramm: Schmied 72° (beschriftet 20 %), Bäcker 108° (beschriftet 30 %), Gaukler 36° (beschriftet 10 %), Falkner 144° (beschriftet 40 %))_
+  - ☐ Stimmt. / 40 % sind mehr als 20 %.
+  - ☑ Falsch. / Es sind 16 und 40 Gäste.
+  - ☐ Stimmt. / Der Ausschnitt für Schmied ist im oberen Kreis größer.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst das richtige Diagramm. Gehe dann vom Ende der Säule nach links zur Achse. *Lösungsschritt:* Die Achsen der zwei Diagramme sind verschieden. Lies die Zahlen an der Achse genau.
+
+- `01` AFB I · _Kommunizieren_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Lies den Wert für „Gunther“ im Diagramm „Sonntag“ ab. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 5, beschriftet alle 10; Ortwin 30, Volker 40, Gunther 35, Hagen 20 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 100, Linien alle 10, beschriftet alle 20; Ortwin 90, Volker 70, Gunther 40, Hagen 30)_ Lösung: **40 Punkte**. Typische Fehler: 35 (diagramm-vertauscht), 50 (skala-zwischenwert), 30 (skala-zwischenwert).
+- `02` AFB II · _Kommunizieren_ · Jugendliche nennen ihren Schulweg. / Die Kreisdiagramme zeigen: Seedorf (20 Jugendliche) und Burgstadt (100 Jugendliche). / Bestimme, wie viele Jugendliche in Burgstadt mehr „Fahrrad“ nennen als in Seedorf. _(Bild: zwei Bilder untereinander: Seedorf: Kreisdiagramm: Bus 90° (beschriftet 25 %), Fahrrad 162° (beschriftet 45 %), zu Fuß 72° (beschriftet 20 %), Auto 36° (beschriftet 10 %) / Burgstadt: Kreisdiagramm: Bus 144° (beschriftet 40 %), Fahrrad 108° (beschriftet 30 %), zu Fuß 36° (beschriftet 10 %), Auto 72° (beschriftet 20 %))_ Lösung: **21**. Typische Fehler: 15 (relativ-absolut-verwechselt), 9 (sach-schritt-vergessen), 30 (sach-schritt-vergessen), 39 (sach-falsche-rechnung).
+- `03` AFB II · _Kommunizieren_ · Ordne jeder Frage das passende Diagramm zu. Lösung: Welchen Anteil hat jede Partei an allen Stimmen? → Kreisdiagramm, Wie entwickelt sich der Wasserstand im Brunnen? → Liniendiagramm, Welcher Knappe hat die meisten Punkte? → Säulendiagramm, Wie verteilen sich die Werte um den Zentralwert? → Boxplot
+- `04` AFB I · _Kommunizieren_ · Eine Wetterstation misst an fünf Tagen die Temperatur. / Kreuze das beste Diagramm für den Verlauf an und begründe.
+  - ☐ Ein Kreisdiagramm. Es sieht am schönsten aus und passt deshalb zu allen Daten.
+  - ☐ Alle Diagramme passen gleich gut. Die Wahl ist nur Geschmack.
+  - ☑ Ein Liniendiagramm. Es zeigt, wie sich ein Wert mit der Zeit ändert.
+  - ☐ Ein Säulendiagramm. Damit kann man jede Zahl am genauesten ablesen.
+- `05` AFB II · _Kommunizieren_ · Die Bauern der Burg zählen ihre Säcke. / Die Tabelle zeigt das Ergebnis. / Kreuze das passende Diagramm zur Tabelle an. _(Bild: zwei Bilder untereinander: Diagramm A: Säulendiagramm „Ernte in Säcken“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Hafer 24, Gerste 16, Weizen 18, Rüben 38, Roggen 4 / Diagramm B: Säulendiagramm „Ernte in Säcken“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Hafer 24, Gerste 16, Weizen 18, Rüben 34, Roggen 4)_ _(Tabelle:  | Säcke / Hafer | 24 / Gerste | 16 / Weizen | 18 / Rüben | 38 / Roggen | 4)_
+  - ☐ Beide Diagramme passen zur Tabelle.
+  - ☑ Diagramm A
+  - ☐ Diagramm B
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Knappen sammeln Punkte beim Turnier. / Die zwei Diagramme zeigen: Samstag und Sonntag. / Finn sagt: „Der Wert für Volker ist im Diagramm Samstag größer. Dort ist die Säule höher.“ / Beurteile die Aussage. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 50, Linien alle 5, beschriftet alle 10; Hagen 35, Konrad 20, Gunther 30, Volker 40 / Sonntag: Säulendiagramm „Punkte beim Turnier“; Achse 0 bis 100, Linien alle 10, beschriftet alle 20; Hagen 30, Konrad 60, Gunther 50, Volker 70)_
+  - ☐ Falsch. Beide Säulen zeigen denselben Wert, nur die Achse ist anders beschriftet.
+  - ☑ Falsch. Die Achsen sind verschieden: Es sind 40 und 70 Punkte.
+  - ☐ Stimmt. Im Diagramm Samstag ist die Säule für Volker höher als im Diagramm Sonntag, mehr muss man nicht prüfen.
+  - ☐ Stimmt. Die Säule im Diagramm Samstag reicht weiter nach oben, also ist der Wert dort größer.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst das richtige Diagramm. Gehe dann vom Ende der Säule nach links zur Achse.
+
+- `01` AFB I · _Kommunizieren_ · Der Schulkiosk zählt seinen Verkauf. / Die zwei Diagramme zeigen: Montag und Freitag. / Lies den Wert für „Müsli“ im Diagramm „Montag“ ab. _(Bild: zwei Bilder untereinander: Montag: Säulendiagramm „Verkauf am Schulkiosk“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Müsli 32, Brezeln 12, Brötchen 26, Säfte 18, Äpfel 6 / Freitag: Säulendiagramm „Verkauf am Schulkiosk“; Achse 0 bis 100, Linien alle 5, beschriftet alle 10; Müsli 35, Brezeln 30, Brötchen 85, Säfte 55, Äpfel 20)_ Lösung: **32 Stück**. Typische Fehler: 35 (diagramm-vertauscht), 34 (skala-zwischenwert), 30 (skala-zwischenwert).
+- `02` AFB II · _Kommunizieren_ · Gäste nennen ihren liebsten Stand beim Burgfest. / Die Kreisdiagramme zeigen: Samstag (50 Gäste) und Sonntag (200 Gäste). / Bestimme, wie viele Gäste am Sonntag mehr „Schmied“ nennen als am Samstag. _(Bild: zwei Bilder untereinander: Samstag: Kreisdiagramm: Schmied 144° (beschriftet 40 %), Bäcker 72° (beschriftet 20 %), Gaukler 108° (beschriftet 30 %), Falkner 36° (beschriftet 10 %) / Sonntag: Kreisdiagramm: Schmied 126° (beschriftet 35 %), Bäcker 36° (beschriftet 10 %), Gaukler 54° (beschriftet 15 %), Falkner 144° (beschriftet 40 %))_ Lösung: **50**. Typische Fehler: 5 (relativ-absolut-verwechselt), 20 (sach-schritt-vergessen), 70 (sach-schritt-vergessen), 90 (sach-falsche-rechnung).
+- `03` AFB II · _Kommunizieren_ · Jugendliche nennen ihren Schulweg. / Das Säulendiagramm zeigt die Anzahlen in Seedorf, das Kreisdiagramm die Anteile in Burgstadt. / Bestimme die relative Häufigkeit von „Bus“ in Seedorf in Prozent. _(Bild: zwei Bilder untereinander: Seedorf: Säulendiagramm „Seedorf: Anzahl“; Achse 0 bis 15, Linien alle 1, beschriftet alle 5; Bus 4, Fahrrad 3, zu Fuß 7, Auto 11 / Burgstadt: Kreisdiagramm „Burgstadt: Anteile“: Bus 108° (beschriftet 30 %), Fahrrad 162° (beschriftet 45 %), zu Fuß 36° (beschriftet 10 %), Auto 54° (beschriftet 15 %))_ Lösung: **16 %**. Typische Fehler: 4 (relativ-absolut-verwechselt).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Gäste nennen ihren liebsten Stand beim Burgfest. / Das Säulendiagramm zeigt die Anzahlen am Samstag, das Kreisdiagramm die Anteile am Sonntag. / Ali sagt: „Der Anteil für Schmied ist am Sonntag größer als am Samstag.“ / Beurteile die Aussage. _(Bild: zwei Bilder untereinander: Samstag: Säulendiagramm „Samstag: Anzahl“; Achse 0 bis 20, Linien alle 1, beschriftet alle 5; Schmied 6, Bäcker 14, Gaukler 12, Falkner 18 / Sonntag: Kreisdiagramm „Sonntag: Anteile“: Schmied 90° (beschriftet 25 %), Bäcker 72° (beschriftet 20 %), Gaukler 36° (beschriftet 10 %), Falkner 162° (beschriftet 45 %))_
+  - ☐ Das kann man nicht sagen. Ein Säulendiagramm und ein Kreisdiagramm lassen sich grundsätzlich nicht miteinander vergleichen.
+  - ☐ Falsch. Am Samstag sind es 6, am Sonntag sind es 25. Diese zwei Zahlen muss man vergleichen.
+  - ☑ Stimmt. Am Samstag sind es 6 von 50, also 12 %. Am Sonntag sind es 25 %.
+  - ☐ Falsch. Die Säule für Schmied ist nicht die höchste im Diagramm, das entscheidet über den Anteil.
+- `05` AFB II · _Kommunizieren_ · Jugendliche nennen ihren Lieblingssport. / Die zwei Diagramme zeigen: Nordschule und Südschule. / Bestimme, um wie viel sich die Mittelwerte der beiden Diagramme unterscheiden. _(Bild: zwei Bilder untereinander: Nordschule: Säulendiagramm „Lieblingssport“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Handball 36, Tanzen 6, Fußball 20, Schwimmen 28, Turnen 10 / Südschule: Säulendiagramm „Lieblingssport“; Achse 0 bis 100, Linien alle 5, beschriftet alle 10; Handball 100, Tanzen 75, Fußball 80, Schwimmen 10, Turnen 85)_ Lösung: **50 Jugendliche**. Typische Fehler: 64 (sach-frage-verfehlt), 70 (sach-schritt-vergessen), 250 (mittelwert-falsche-anzahl).
+- `06` AFB III · _Kommunizieren_ · Die 8a hat 20 Jugendliche, die ganze Stufe 8 hat 100. / Beide Gruppen sollen zum Lieblingssport verglichen werden. / Kreuze an, wie der Vergleich fair wird, und begründe.
+  - ☐ Gar nicht. Gruppen mit verschiedener Größe darf man in der Statistik nie miteinander vergleichen.
+  - ☐ Mit absoluten Häufigkeiten in zwei Säulendiagrammen mit derselben Achse. Nur Anzahlen sind echte Daten, Anteile sind bloß gerechnet.
+  - ☑ Mit relativen Häufigkeiten, zum Beispiel in zwei Kreisdiagrammen. Die Gruppen sind verschieden groß.
+  - ☐ Mit einem einzigen Liniendiagramm für beide Gruppen. Linien lassen sich am leichtesten miteinander vergleichen.
+
+## 8.7.2-V2: Ich kann irreführende Diagramme erkennen und beurteilen.
+
+Grundlage, die F übt: An einem Säulendiagramm ablesen, bei welcher Zahl die Achse beginnt, und die wahren Werte vergleichen
+
+Baut auf: 8.7.2-V1 (Ich kann Diagramme vergleichen und das passende Diagramm für eine Frage wählen.), 5.1.4-V2 (Ich kann Aussagen über Daten prüfen und täuschende Diagramme erkennen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau ganz unten an die Achse. Dort steht die erste Zahl. *Beispiel:* Steht unten 20, dann beginnt die Achse bei 20. *Lösungsschritt:* Die Achse beginnt hier nicht bei 0.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Lies ab, bei welcher Zahl die Achse beginnt. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 100 bis 150, Linien alle 10, beschriftet alle 10; Säfte 130, Müsli 120, Äpfel 110)_ Lösung: **100**. Typische Fehler: 0 (achse-abgeschnitten), 110 (skala-falsch).
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Lies den Wert für „Brötchen“ ab. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 40 bis 60, Linien alle 5, beschriftet alle 5; Äpfel 60, Brötchen 50, Säfte 55)_ Lösung: **50 Stück**. Typische Fehler: 10 (achse-abgeschnitten), 55 (skala-zwischenwert).
+- `03` AFB I · _Argumentieren_ · Die Bauern der Burg zählen ihre Säcke. / Beide Diagramme zeigen dieselben Werte. / Kreuze das Diagramm an, bei dem die Achse bei 0 beginnt. _(Bild: zwei Bilder untereinander: Diagramm A: Säulendiagramm „Ernte in Säcken“; Achse 40 bis 60, Linien alle 5, beschriftet alle 5; Roggen 50, Gerste 60, Hafer 45 / Diagramm B: Säulendiagramm „Ernte in Säcken“; Achse 0 bis 60, Linien alle 10, beschriftet alle 10; Roggen 50, Gerste 60, Hafer 45)_
+  - ☑ Diagramm B
+  - ☐ Diagramm A
+  - ☐ bei beiden Diagrammen
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Knappen sammeln Punkte beim Turnier. / Das Säulendiagramm zeigt das Ergebnis. / Lies den Wert für „Hagen“ ab. _(Bild: Säulendiagramm „Punkte beim Turnier“; Achse 400 bis 500, Linien alle 20, beschriftet alle 20; Ortwin 420, Konrad 440, Hagen 500)_ Lösung: **500 Punkte**. Typische Fehler: 100 (achse-abgeschnitten), 520 (skala-zwischenwert), 420 (diagramm-vertauscht).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Bestimme den Unterschied zwischen „Äpfel“ und „Brezeln“. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 100 bis 150, Linien alle 10, beschriftet alle 10; Äpfel 140, Brezeln 110, Müsli 150)_ Lösung: **30 Stück**. Typische Fehler: 250 (unterschied-addiert), 40 (achse-abgeschnitten), 140 (sach-schritt-vergessen).
+- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Bauern der Burg zählen ihre Säcke. / Das Säulendiagramm lässt die Unterschiede zu groß wirken. / Kreuze den Grund an. _(Bild: Säulendiagramm „Ernte in Säcken“; Achse 40 bis 60, Linien alle 5, beschriftet alle 5; Gerste 55, Rüben 45, Hafer 60)_
+  - ☑ Die Achse beginnt nicht bei 0.
+  - ☐ Die Säulen haben verschiedene Namen.
+  - ☐ Das Diagramm hat einen Titel.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Zahlen an der Achse genau. Die Achse beginnt nicht bei 0. *Beispiel:* Beginnt die Achse bei 40 und endet die Säule zwei Fünferschritte höher, dann ist der Wert 50. *Lösungsschritt:* Die Achse beginnt bei 40.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Knappen sammeln Punkte beim Turnier. / Das Säulendiagramm zeigt das Ergebnis. / Lies den Wert für „Volker“ ab. _(Bild: Säulendiagramm „Punkte beim Turnier“; Achse 40 bis 60, Linien alle 1, beschriftet alle 5; Ortwin 43, Gunther 57, Volker 60)_ Lösung: **60 Punkte**. Typische Fehler: 20 (achse-abgeschnitten), 61 (skala-zwischenwert), 43 (diagramm-vertauscht).
+- `02` AFB I · _Argumentieren_ · Ein Kino zeigt seine verkauften Karten. / Das Liniendiagramm täuscht. / Kreuze den Grund an. _(Bild: Liniendiagramm „Verkaufte Karten“ in Karten, Achse mit ungleichen Schritten 0, 10, 20, 40, 80, 160: Jan 10, Feb 20, Mär 40, Apr 80, Mai 160)_
+  - ☐ Die Achse beginnt nicht bei 0.
+  - ☑ Die Schritte an der Achse sind verschieden groß.
+  - ☐ Die Punkte sind durch eine Linie verbunden.
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Bestimme den Unterschied zwischen „Brötchen“ und „Brezeln“. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 100 bis 150, Linien alle 5, beschriftet alle 10; Brezeln 115, Brötchen 135, Säfte 140)_ Lösung: **20 Stück**. Typische Fehler: 250 (unterschied-addiert), 35 (achse-abgeschnitten), 135 (sach-schritt-vergessen).
+- `04` AFB I · _Argumentieren_ · Die Burg zeigt ihre Einnahmen beim Burgfest. / Die Einnahmen steigen von 300 € auf 600 €. / Das Bild lässt den Anstieg zu groß wirken. / Kreuze den Grund an. _(Bild: Bildsymbole „Einnahmen beim Burgfest“: letztes Jahr 300 € (Symbol 1-mal so hoch und so breit), dieses Jahr 600 € (Symbol 2-mal so hoch und so breit))_
+  - ☐ Unter dem großen Symbol steht eine größere Zahl als unter dem kleinen.
+  - ☐ Beide Symbole haben dieselbe Form und dieselbe Farbe.
+  - ☑ Das große Symbol ist doppelt so hoch und auch doppelt so breit.
+- `05` AFB II · _Argumentieren_ · Eine Werbung sagt: „75 % der Gäste loben unseren Honig.“ / Befragt wurden nur 8 Gäste. / Bestimme, wie viele Gäste gelobt haben. Lösung: **6**. Typische Fehler: 75 (relativ-absolut-verwechselt), 2 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Bauern der Burg zählen ihre Säcke. / Eine Zeitung schreibt: „Roggen: doppelt so viel wie Gerste!“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Ernte in Säcken“; Achse 400 bis 500, Linien alle 10, beschriftet alle 20; Roggen 460, Gerste 430)_
+  - ☐ Stimmt. / Die Säule für Roggen ist doppelt so hoch wie die Säule für Gerste.
+  - ☐ Stimmt. / Der Wert 460 ist viel größer als der Wert 430.
+  - ☑ Falsch. / Die Achse beginnt bei 400. / Die Werte sind 430 und 460.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Zahl an der Achse genau ab. Zähle nicht einfach die Schritte. *Lösungsschritt:* Jeder Punkt liegt genau auf einer beschrifteten Linie.
+
+- `01` AFB I · _Argumentieren_ · Die Burgschenke zeigt die Zahl ihrer Gäste. / Die Achse des Liniendiagramms hat ungleiche Schritte. / Lies den Wert für Mai ab. _(Bild: Liniendiagramm „Gäste der Burgschenke“ in Gäste, Achse mit ungleichen Schritten 0, 10, 20, 40, 80, 160: Jan 10, Feb 20, Mär 40, Apr 80, Mai 160)_ Lösung: **160 Gäste**. Typische Fehler: 50 (achse-ungleichmaessig), 80 (diagramm-vertauscht).
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · **[Heftaufgabe]** Der Schulkiosk zählt seinen Verkauf. / Im Heft: Zeichne das Säulendiagramm neu. Die Achse beginnt bei 0, ein Kästchen steht für 10 Stück. / Gib an, wie viele Kästchen die Säule für „Müsli“ hoch wird. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 100 bis 150, Linien alle 10, beschriftet alle 10; Äpfel 120, Brezeln 130, Müsli 150)_ Lösung: **15 Kästchen**. Typische Fehler: 5 (achse-abgeschnitten), 150 (sach-schritt-vergessen).
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Bauern der Burg zählen ihre Säcke. / Das Säulendiagramm zeigt das Ergebnis. / Bestimme, um wie viel Prozent der Wert für „Gerste“ größer ist als der Wert für „Hafer“. _(Bild: Säulendiagramm „Ernte in Säcken“; Achse 100 bis 150, Linien alle 5, beschriftet alle 10; Hafer 125, Gerste 150, Roggen 135)_ Lösung: **20 %**. Typische Fehler: 25 (prozentpunkte-prozent), 100 (achse-abgeschnitten).
+- `04` AFB I · _Argumentieren_ · Ein Verein zeigt seine Spenden für den Sportplatz. / Das große Symbol ist 3-mal so hoch und 3-mal so breit wie das kleine. / Bestimme, wievielmal so groß die Fläche des großen Symbols ist. _(Bild: Bildsymbole „Spenden für den Sportplatz“: im Mai 400 € (Symbol 1-mal so hoch und so breit), im Juni 1200 € (Symbol 3-mal so hoch und so breit))_ Lösung: **9**. Typische Fehler: 3 (bildsymbol-flaeche), 6 (bildsymbol-flaeche).
+- `05` AFB II · _Argumentieren_ · **[Heftaufgabe]** Ein Bogenverein zeigt die Zahl seiner Mitglieder. / Im Heft: Schreibe auf, wodurch das Liniendiagramm täuscht. Zeichne es mit gleichen Schritten an der Achse neu. / Gib den größten Anstieg von einem Monat zum nächsten an. _(Bild: Liniendiagramm „Mitglieder im Bogenverein“ in Mitglieder, Achse mit ungleichen Schritten 0, 10, 20, 40, 80, 160: Jan 10, Feb 20, Mär 40, Apr 80, Mai 160)_ Lösung: **80 Mitglieder**. Typische Fehler: 10 (achse-ungleichmaessig), 160 (extrem-verwechselt), 150 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ein Kino zeigt seine verkauften Karten. / Sara sagt: „Die Linie ist gerade. Der Wert steigt also jeden Monat um gleich viel.“ / Beurteile die Aussage. _(Bild: Liniendiagramm „Verkaufte Karten“ in Karten, Achse mit ungleichen Schritten 0, 40, 70, 90, 100: Jan 40, Feb 70, Mär 90, Apr 100)_
+  - ☐ Falsch. Die Linie fällt in Wahrheit, nur die Achse ist auf den Kopf gestellt.
+  - ☐ Stimmt. Von Jan bis Apr steigt der Wert von 40 auf 100, das sind drei gleiche Schritte.
+  - ☐ Stimmt. Eine gerade Linie bedeutet in jedem Diagramm, dass der Anstieg immer gleich groß ist.
+  - ☑ Falsch. Die Schritte an der Achse sind ungleich. Die Anstiege sind 30, 20, 10.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die Zahlen an der Achse genau. Die Achse beginnt nicht bei 0.
+
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Bauern der Burg zählen ihre Säcke. / Das Balkendiagramm zeigt das Ergebnis. / Lies den Wert für „Roggen“ ab. _(Bild: Balkendiagramm „Ernte in Säcken“; Achse 40 bis 60, Linien alle 1, beschriftet alle 5; Rüben 44, Hafer 41, Roggen 49)_ Lösung: **49 Säcke**. Typische Fehler: 9 (achse-abgeschnitten), 50 (skala-zwischenwert), 44 (diagramm-vertauscht).
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · **[Heftaufgabe]** Die Bauern der Burg zählen ihre Säcke. / Im Heft: Zeichne das Säulendiagramm neu mit einer Achse, die bei 0 beginnt. Vergleiche die Wirkung beider Diagramme in einem Satz. / Gib an, wievielmal so hoch die Säule für „Hafer“ im abgebildeten Diagramm ist wie die Säule für „Roggen“. _(Bild: Säulendiagramm „Ernte in Säcken“; Achse 100 bis 150, Linien alle 5, beschriftet alle 10; Hafer 120, Roggen 105)_ Lösung: **4**. Typische Fehler: 1,1 (achse-abgeschnitten), 15 (sach-frage-verfehlt).
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Schulkiosk zählt seinen Verkauf. / Das Säulendiagramm zeigt das Ergebnis. / Bestimme, um wie viel Prozent der Wert für „Äpfel“ größer ist als der Wert für „Brezeln“. _(Bild: Säulendiagramm „Verkauf am Schulkiosk“; Achse 40 bis 60, Linien alle 1, beschriftet alle 5; Brezeln 50, Äpfel 51, Brötchen 49)_ Lösung: **2 %**. Typische Fehler: 1 (prozentpunkte-prozent), 10 (achse-abgeschnitten).
+- `04` AFB III · _Argumentieren_ · Die Burg zeigt ihre Einnahmen beim Burgfest. / Der Wert hat sich von 500 € auf 1500 € verdreifacht. / Lena sagt: „Das Bild zeigt das richtig. Das große Symbol ist 3-mal so hoch.“ / Beurteile die Aussage. _(Bild: Bildsymbole „Einnahmen beim Burgfest“: letztes Jahr 500 € (Symbol 1-mal so hoch und so breit), dieses Jahr 1500 € (Symbol 3-mal so hoch und so breit))_
+  - ☐ Stimmt. 500 · 3 = 1500, und das große Symbol ist genau 3-mal so hoch wie das kleine.
+  - ☐ Das kann man nicht sagen. Bildsymbole haben keine Achse, an der man etwas ablesen könnte.
+  - ☐ Falsch. Das große Symbol müsste 9-mal so hoch sein, damit das Bild zu den Zahlen passt.
+  - ☐ Stimmt. Bei Bildsymbolen zählt nur die Höhe, die Breite spielt für das Auge keine Rolle.
+  - ☑ Falsch. Das Symbol ist auch 3-mal so breit, seine Fläche ist also 9-mal so groß.
+- `05` AFB II · _Argumentieren_ · **[Heftaufgabe]** Der Schulkiosk zählt seinen Verkauf. / Im Heft: Zeichne zu der Tabelle zwei Säulendiagramme. Das erste hat eine Achse ab 0. Das zweite lässt die Unterschiede möglichst groß wirken. / Gib den Unterschied zwischen dem größten und dem kleinsten Wert an. _(Tabelle:  | Stück / Müsli | 140 / Äpfel | 135 / Brötchen | 110 / Säfte | 130)_ Lösung: **30 Stück**. Typische Fehler: 140 (spannweite-groesster-wert), 40 (achse-abgeschnitten).
+- `06` AFB III · _Argumentieren_ · Ein Betrieb wirbt: „Bei uns verdient man im Mittel 2900 € im Monat.“ / Die Tabelle zeigt alle fünf Löhne. / Beurteile die Werbung. _(Tabelle: Person | Lohn in € / Geselle 3 | 2400 / Geselle 2 | 2400 / Geselle 4 | 2400 / Geselle 1 | 2400 / Meister | 4900)_
+  - ☐ Die Werbung ist ehrlich. Der Mittelwert beschreibt immer, was die meisten Personen verdienen.
+  - ☐ Die Werbung ist falsch gerechnet. Der Mittelwert der fünf Löhne ist 2400 €, nicht 2900 €.
+  - ☐ Die Werbung untertreibt. Mit dem Zentralwert von 4900 € sähe der Betrieb noch besser aus.
+  - ☑ Die Rechnung ist richtig, die Werbung täuscht aber: Vier von fünf verdienen nur 2400 €.
+
+## 8.7.3-Q1: Ich kann eine Rangliste erstellen und den Zentralwert bestimmen.
+
+Grundlage, die F übt: Fünf bis sieben Kärtchen der Größe nach ordnen und das Kärtchen in der Mitte nennen
+
+Baut auf: 8.7.1-D2 (Ich kann Kenngrößen bestimmen, auch den Modalwert, und die passende Kenngröße wählen.), 6.8.2-K2 (Ich kann den Mittelwert und den Zentralwert bestimmen und deuten.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den kleinsten Wert. Dann den nächsten. *Beispiel:* 7, 3, 5 wird zu 3, 5, 7. *Lösungsschritt:* Vergleiche zuerst die vordere Ziffer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Ordne die Werte (in min) der Größe nach. / Beginne mit dem kleinsten Wert. _(Ordnen; die Karten liegen so da: 65, 89, 46, 25, 59)_ Lösung: **25, 46, 59, 65, 89**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Rangliste zeigt die 5 Werte in €. / Bestimme den Zentralwert. _(Bild: Rangliste als Kärtchenreihe in €: 28, 32, 34, 36, 40)_ Lösung: **34 €**. Typische Fehler: 32 (liste-verzaehlt), 36 (liste-verzaehlt), 3 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste hat 7 Plätze. / Bestimme den Platz, auf dem der Zentralwert steht. _(Bild: Rangliste als Kärtchenreihe in °C: 6, 7, 9, 12, 18, 20, 25)_ Lösung: **4**. Typische Fehler: 7 (sach-frage-verfehlt), 3 (liste-verzaehlt), 5 (liste-verzaehlt), 12 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Die Rangliste zeigt die 7 Werte in kg. / Bestimme den Zentralwert. _(Bild: Rangliste als Kärtchenreihe in kg: 26, 31, 40, 43, 51, 63, 78)_ Lösung: **43 kg**. Typische Fehler: 40 (liste-verzaehlt), 51 (liste-verzaehlt), 4 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Bestimme den Zentralwert. _(Tabelle: Name | Taschengeld in € / Tom | 25 / Elif | 40 / Ali | 32 / Mia | 17 / Mara | 18)_ Lösung: **25 €**. Typische Fehler: 32 (zentralwert-unsortiert), 18 (liste-verzaehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Ordne die Werte (in cm) der Größe nach. / Beginne mit dem kleinsten Wert. _(Ordnen; die Karten liegen so da: 161, 185, 155, 164, 170, 151)_ Lösung: **151, 155, 161, 164, 170, 185**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den kleinsten Wert. Dann den nächsten. *Beispiel:* 7, 3, 5 wird zu 3, 5, 7. *Lösungsschritt:* Vergleiche zuerst die vordere Ziffer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Beim Sportfest springen Jugendliche weit. / Ordne die Werte (in m) der Größe nach. / Beginne mit dem kleinsten Wert. _(Ordnen; die Karten liegen so da: 4,8, 3,3, 4,0, 4,5, 3,5, 4,4)_ Lösung: **3,3, 3,5, 4,0, 4,4, 4,5, 4,8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Bestimme den Zentralwert. _(Tabelle: Tag | Temperatur in °C / Montag | 16 / Dienstag | 28 / Mittwoch | 26 / Donnerstag | 9 / Freitag | 18 / Samstag | 23 / Sonntag | 6)_ Lösung: **18 °C**. Typische Fehler: 9 (zentralwert-unsortiert), 16 (liste-verzaehlt), 23 (liste-verzaehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Sportfest springen Jugendliche weit. / Bestimme den Zentralwert. _(Tabelle: Name | Weite in m / Lina | 3,4 / Ben | 4,1 / Mara | 3,1 / Jonas | 4,5 / Ali | 3,6 / Finn | 3,5 / Mia | 4,2 / Ole | 3,7 / Noah | 4,0)_ Lösung: **3,7 m**. Typische Fehler: 3,6 (zentralwert-unsortiert), 4 (liste-verzaehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Schreibe die Rangliste auf. / Beginne mit dem kleinsten Wert. / Rangliste: ▢, ▢, ▢, ▢, ▢ _(Tabelle: Knappe | Punkte / Anselm | 38 / Eckhart | 27 / Bertram | 16 / Dietrich | 41 / Volker | 33)_ Lösung: a = **16**, b = **27**, c = **33**, d = **38**, e = **41**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Kärtchen zeigen die 11 Werte in €. / Bestimme den Zentralwert. _(Antwortkärtchen: 17, 14, 18, 18, 10, 13, 14, 16, 17, 13, 12)_ Lösung: **14 €**. Typische Fehler: 13 (zentralwert-unsortiert), 16 (liste-verzaehlt).
+- `06` AFB III · _Argumentieren_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Jonas sagt: „Der Zentralwert ist 54 min.“ / Beurteile die Aussage. _(Tabelle: Name | Zeit in min / Lina | 81 / Lena | 93 / Finn | 54 / Ida | 77 / Ali | 91)_
+  - ☐ Falsch. / Der Zentralwert ist immer der größte Wert der Tabelle, also 93 min.
+  - ☑ Falsch. / Die Werte sind noch nicht geordnet. / Der Zentralwert ist 81 min.
+  - ☐ Stimmt. / Der Wert 54 steht in der Mitte der Tabelle, also ist er der Zentralwert.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei gerader Anzahl stehen zwei Werte in der Mitte. Der Zentralwert ist ihr Mittelwert. *Lösungsschritt:* Links und rechts vom Zentralwert stehen je 3 Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste zeigt die 6 Werte in °C. / Bestimme den Zentralwert. _(Bild: Rangliste als Kärtchenreihe in °C: 4, 5, 9, 16, 23, 25)_ Lösung: **12,5 °C**. Typische Fehler: 9 (zentralwert-unsortiert), 16 (zentralwert-unsortiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Sportfest springen Jugendliche weit. / Bestimme den Zentralwert. _(Tabelle: Name | Weite in m / Finn | 4,8 / Ole | 5,2 / Paul | 2,8 / Ida | 4,3 / Sara | 4,0 / Jonas | 3,9 / Elif | 5,1 / Ali | 4,5)_ Lösung: **4,4 m**. Typische Fehler: 4,3 (zentralwert-unsortiert), 4,5 (zentralwert-unsortiert), 4,15 (zentralwert-unsortiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Jugendlichen der 8b nennen ihre Schuhgröße. / Die Häufigkeitstabelle zeigt das Ergebnis. / Bestimme den Zentralwert. _(Tabelle: Schuhgröße | Anzahl / 37 | 3 / 38 | 4 / 39 | 1 / 40 | 6 / 41 | 1)_ Lösung: **39**. Typische Fehler: 40 (modalwert-haeufigkeit), 3 (modalwert-haeufigkeit).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Rangliste hat 11 Werte. / Bestimme den Platz, auf dem der Zentralwert steht. Lösung: **6**. Typische Fehler: 11 (sach-frage-verfehlt), 5 (liste-verzaehlt), 7 (liste-verzaehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Zentralwert der sieben Werte ist 22 °C. / Ein achter Wert kommt dazu: 33 °C. / Bestimme den neuen Zentralwert. _(Tabelle: Tag | Temperatur in °C / Montag | 28 / Dienstag | 5 / Mittwoch | 19 / Donnerstag | 22 / Freitag | 24 / Samstag | 23 / Sonntag | 20)_ Lösung: **22,5 °C**. Typische Fehler: 22 (sach-schritt-vergessen), 23 (zentralwert-unsortiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Der größte Wert wird geändert: aus 94 min wird 129 min. / Kreuze an, was mit Zentralwert und Mittelwert passiert, und begründe. _(Tabelle: Name | Zeit in min / Tom | 94 / Sara | 53 / Finn | 20 / Emre | 77 / Jonas | 85 / Ida | 75 / Lina | 30)_
+  - ☐ Der Mittelwert bleibt gleich, der Zentralwert wird größer, weil er vom größten Wert abhängt.
+  - ☑ Der Zentralwert bleibt 75 min, der Mittelwert wird größer.
+  - ☐ Beide bleiben gleich, denn es hat sich nur ein einziger von sieben Werten geändert.
+  - ☐ Beide werden größer, denn beide werden aus allen sieben Werten der Tabelle berechnet.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne die Werte. Bei gerader Anzahl ist der Zentralwert der Mittelwert der zwei mittleren Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche laufen 100 m. / Die Kärtchen zeigen die 10 Werte in s. / Bestimme den Zentralwert. _(Antwortkärtchen: 16,3, 16,7, 15,9, 14,4, 15,2, 14,2, 15,7, 12,6, 15,5, 17,5)_ Lösung: **15,6 s**. Typische Fehler: 15,5 (zentralwert-unsortiert), 15,7 (zentralwert-unsortiert), 14,7 (zentralwert-unsortiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Knappe schießt fünf Pfeile auf die Scheibe und zählt seine Treffer. / Die Häufigkeitstabelle zeigt das Ergebnis. / Bestimme den Zentralwert. _(Tabelle: Treffer | Anzahl der Knappen / 1 | 6 / 2 | 4 / 3 | 1 / 4 | 4 / 5 | 5)_ Lösung: **2,5**. Typische Fehler: 3 (zentralwert-unsortiert), 1 (modalwert-haeufigkeit), 4 (modalwert-haeufigkeit).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste hat sechs Werte, einer fehlt: 7, 10, ■, 17, 19, 22 / Der Zentralwert ist 15,5 °C. / Bestimme den fehlenden Wert. Lösung: **14 °C**. Typische Fehler: 31 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Finde sechs natürliche Zahlen mit dem Zentralwert 25 und der Spannweite 10. / Trage sie ein. / ▢ ▢ ▢ ▢ ▢ ▢ _(Datensatz erfinden: 6 natürliche Zahlen von 0 bis 60; Spannweite 10, Zentralwert 25; jede passende Reihe ist richtig)_ Lösung zum Beispiel: **19, 20, 24, 26, 28, 29**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Die Häufigkeitstabelle zeigt 25 Werte in Klassen. / Kreuze die Klasse an, in der der Zentralwert liegt, und begründe. _(Tabelle: Klasse | Anzahl / 150 bis 159 cm | 8 / 160 bis 169 cm | 1 / 170 bis 179 cm | 7 / 180 bis 189 cm | 9)_
+  - ☐ 180 bis 189 cm: Das ist die Klasse mit den meisten Werten.
+  - ☐ 150 bis 159 cm: Die Rangliste beginnt mit dieser Klasse.
+  - ☑ 170 bis 179 cm: Dort liegt der Wert auf Platz 13 der Rangliste.
+  - ☐ 160 bis 169 cm: Diese Klasse steht in der Mitte der Tabelle.
+- `06` AFB III · _Argumentieren_ · Finn sagt: „Wird der kleinste Wert noch kleiner, dann wird auch der Zentralwert kleiner.“ / Beurteile die Aussage.
+  - ☑ Falsch. Der kleinste Wert bleibt auf Platz 1, die Mitte der Rangliste ändert sich nicht.
+  - ☐ Stimmt. Alle Kenngrößen werden kleiner, sobald irgendein Wert kleiner wird.
+  - ☐ Das hängt davon ab, ob die Werte ganze Zahlen oder Dezimalzahlen sind.
+
+## 8.7.3-Q2: Ich kann das untere und das obere Quartil und den Quartilsabstand bestimmen.
+
+Grundlage, die F übt: An einer geordneten Kärtchenreihe mit markierten Hälften die Mitte jeder Hälfte ablesen
+
+Baut auf: 8.7.3-Q1 (Ich kann eine Rangliste erstellen und den Zentralwert bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das untere Quartil ist der Zentralwert der unteren Hälfte. Der Zentralwert selbst gehört zu keiner Hälfte. *Beispiel:* Rangliste 1, 3, 4, 6, 7, 8, 9: untere Hälfte 1, 3, 4, unteres Quartil 3. *Lösungsschritt:* Die untere Hälfte hat 3 Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Die Rangliste zeigt die 7 Werte in cm. / Bestimme das untere Quartil. _(Bild: Rangliste als Kärtchenreihe in cm: 157, 166, 167, 170, 174, 180, 183, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: **166 cm**. Typische Fehler: 180 (quartile-vertauscht), 166,5 (quartil-zentralwert-mitgezaehlt), 170 (quartile-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Die Rangliste zeigt die 7 Werte in cm. / Bestimme das obere Quartil. _(Bild: Rangliste als Kärtchenreihe in cm: 153, 157, 162, 169, 176, 180, 186, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: **180 cm**. Typische Fehler: 157 (quartile-vertauscht), 178 (quartil-zentralwert-mitgezaehlt), 169 (quartile-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste zeigt die 7 Werte in °C. / Kreuze die untere Hälfte der Rangliste an. _(Bild: Rangliste als Kärtchenreihe in °C: 9, 11, 12, 13, 14, 16, 18, Mitte hervorgehoben)_
+  - ☐ 14, 16, 18
+  - ☑ 9, 11, 12
+  - ☐ 9, 11, 12, 13
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Die Rangliste zeigt die 7 Werte in min. / Bestimme Zentralwert und Quartile. / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ _(Bild: Rangliste als Kärtchenreihe in min: 27, 46, 50, 69, 73, 89, 95, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: a = **46**, b = **69**, c = **89**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Bestimme das untere Quartil. _(Tabelle: Feld | Ernte in kg / Feld 1 | 45 / Feld 2 | 46 / Feld 3 | 75 / Feld 4 | 72 / Feld 5 | 64 / Feld 6 | 29 / Feld 7 | 62)_ Lösung: **45 kg**. Typische Fehler: 72 (quartile-vertauscht), 45,5 (quartil-zentralwert-mitgezaehlt), 62 (quartile-vertauscht), 46 (quartil-unsortiert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Die Rangliste zeigt die 7 Werte in kg. / Bestimme das obere Quartil. _(Bild: Rangliste als Kärtchenreihe in kg: 38, 45, 46, 47, 63, 69, 71, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: **69 kg**. Typische Fehler: 45 (quartile-vertauscht), 66 (quartil-zentralwert-mitgezaehlt), 47 (quartile-vertauscht).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne die Werte zuerst. Das untere Quartil ist der Zentralwert der unteren Hälfte. *Beispiel:* Rangliste 1, 3, 4, 6, 7, 8, 9: untere Hälfte 1, 3, 4, unteres Quartil 3. *Lösungsschritt:* Schreibe zuerst die Rangliste auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Bestimme das untere Quartil. _(Tabelle: Name | Zeit in min / Finn | 91 / Sara | 44 / Mia | 58 / Mara | 39 / Paul | 69 / Noah | 95 / Ben | 56)_ Lösung: **44 min**. Typische Fehler: 91 (quartile-vertauscht), 50 (quartil-zentralwert-mitgezaehlt), 58 (quartile-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Die Rangliste zeigt die 11 Werte in min. / Bestimme das obere Quartil. _(Bild: Rangliste als Kärtchenreihe in min: 20, 48, 56, 67, 76, 77, 79, 80, 86, 88, 89, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: **86 min**. Typische Fehler: 56 (quartile-vertauscht), 83 (quartil-zentralwert-mitgezaehlt), 77 (quartile-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 11 Werte in Treffer. / Bestimme Zentralwert und Quartile. / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ _(Antwortkärtchen: 2, 4, 8, 9, 12, 7, 16, 13, 11, 3, 6)_ Lösung: a = **4**, b = **8**, c = **12**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das obere Quartil teilt die Rangliste. / Kreuze die passende Aussage an.
+  - ☑ Etwa drei Viertel der Werte sind höchstens so groß.
+  - ☐ Etwa ein Viertel der Werte ist höchstens so groß.
+  - ☐ Etwa die Hälfte der Werte ist höchstens so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Sportfest springen Jugendliche weit. / Bestimme die beiden Quartile. / unteres Quartil: ▢ m / oberes Quartil: ▢ m _(Tabelle: Name | Weite in m / Jonas | 4,8 / Paul | 3,6 / Sara | 4,3 / Ben | 5,1 / Mia | 4,7 / Ali | 4,0 / Emre | 4,5)_ Lösung: a = **4**, b = **4,8**
+- `06` AFB III · _Argumentieren_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Die Rangliste zeigt die 7 Werte in min. / Ida sagt: „Das untere Quartil ist 44 min.“ / Beurteile die Aussage. _(Bild: Rangliste als Kärtchenreihe in min: 31, 39, 49, 57, 73, 80, 86, Mitte hervorgehoben)_
+  - ☐ Falsch. / Das untere Quartil ist immer der kleinste Wert, also 31 min.
+  - ☐ Stimmt. / Die untere Hälfte ist 31, 39, 49, 57, ihre Mitte liegt bei 44.
+  - ☑ Falsch. / Der Zentralwert gehört zu keiner Hälfte. / Das untere Quartil ist 39 min.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne die Werte. Bei gerader Anzahl teilt die Mitte die Rangliste genau in zwei Hälften. *Lösungsschritt:* Jede Hälfte hat 4 Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Die Rangliste zeigt die 8 Werte in kg. / Bestimme die beiden Quartile. / unteres Quartil: ▢ kg / oberes Quartil: ▢ kg _(Bild: Rangliste als Kärtchenreihe in kg: 30, 46, 48, 54, 59, 64, 72, 73, Hälften mit Klammern markiert)_ Lösung: a = **47**, b = **68**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Bestimme den Quartilsabstand. _(Tabelle: Tag | Temperatur in °C / Tag 1 | 11 / Tag 2 | 26 / Tag 3 | 25 / Tag 4 | 18 / Tag 5 | 22 / Tag 6 | 5 / Tag 7 | 28 / Tag 8 | 20)_ Lösung: **11 °C**. Typische Fehler: 23 (quartilsabstand-spannweite), 25,5 (sach-schritt-vergessen), 6,5 (quartile-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 10 Werte in Treffer. / Bestimme die Quartile und den Quartilsabstand. / unteres Quartil: ▢ Treffer / oberes Quartil: ▢ Treffer / Quartilsabstand: ▢ Treffer _(Antwortkärtchen: 10, 3, 11, 16, 4, 13, 9, 12, 7, 6)_ Lösung: a = **6**, b = **12**, c = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Die Tabelle zeigt die fünf Kenngrößen. / Berechne den Quartilsabstand. _(Tabelle: Kenngröße | Wert in Punkte / Minimum | 14 / unteres Quartil | 19 / Zentralwert | 37 / oberes Quartil | 43 / Maximum | 46)_ Lösung: **24 Punkte**. Typische Fehler: 32 (quartilsabstand-spannweite), 6 (quartile-vertauscht), 62 (unterschied-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 12 Werte in Treffer. / Im Heft: Schreibe die Rangliste auf. Markiere den Zentralwert und die beiden Quartile. / Gib den Quartilsabstand an. _(Antwortkärtchen: 7, 6, 2, 9, 16, 14, 13, 5, 11, 4, 12, 10)_ Lösung: **7 Treffer**. Typische Fehler: 14 (quartilsabstand-spannweite), 12,5 (sach-schritt-vergessen), 4 (quartile-vertauscht).
+- `06` AFB III · _Argumentieren_ · Jugendliche notieren, wie lange sie an einem Tag am Handy waren. / Die Tabelle zeigt Spannweite und Quartilsabstand von zwei Gruppen. / Tom sagt: „In der Mitte liegen die Werte bei 8a enger zusammen als bei 8b.“ / Beurteile die Aussage. _(Tabelle:  | 8a | 8b / Spannweite in min | 24 | 17 / Quartilsabstand in min | 7 | 12)_
+  - ☐ Falsch. 7 + 24 = 31 ist größer als 12 + 17 = 29.
+  - ☐ Das kann man nicht sagen. Dafür müsste man auch die Mittelwerte der beiden Gruppen kennen.
+  - ☑ Stimmt. Der Quartilsabstand ist bei 8a kleiner: 7 statt 12 min.
+  - ☐ Falsch. Die Spannweite ist bei 8a größer: 24 statt 17 min. Also liegen die Werte dort weiter auseinander.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne die Werte. Der Zentralwert gehört zu keiner Hälfte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Die Kärtchen zeigen die 9 Werte in kg. / Bestimme die beiden Quartile. / unteres Quartil: ▢ kg / oberes Quartil: ▢ kg _(Antwortkärtchen: 47, 64, 59, 35, 55, 54, 74, 44, 49)_ Lösung: a = **45,5**, b = **61,5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jeder Knappe schießt fünf Pfeile auf die Scheibe und zählt seine Treffer. / Die Häufigkeitstabelle zeigt das Ergebnis. / Bestimme die beiden Quartile. / unteres Quartil: ▢ / oberes Quartil: ▢ _(Tabelle: Treffer | Anzahl der Knappen / 0 | 1 / 1 | 2 / 2 | 3 / 3 | 5 / 4 | 4)_ Lösung: a = **2**, b = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Jugendliche laufen 100 m. / Die Kärtchen zeigen die 16 Werte in s. / Im Heft: Schreibe die Rangliste auf. Markiere den Zentralwert und die beiden Quartile. / Gib den Quartilsabstand an. _(Antwortkärtchen: 16,1, 12,9, 14,9, 15,4, 16,6, 16,5, 13,2, 13,4, 15,9, 14,2, 17,3, 16,7, 16,9, 15,2, 14,8, 13,7)_ Lösung: **2,6 s**. Typische Fehler: 4,4 (quartilsabstand-spannweite), 16,55 (sach-schritt-vergessen), 1,35 (quartile-vertauscht).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Finde sieben natürliche Zahlen mit dem unteren Quartil 10, dem Zentralwert 14 und dem oberen Quartil 17. / Trage sie ein. / ▢ ▢ ▢ ▢ ▢ ▢ ▢ _(Datensatz erfinden: 7 natürliche Zahlen von 0 bis 50; Zentralwert 14, unteres Quartil 10, oberes Quartil 17; jede passende Reihe ist richtig)_ Lösung zum Beispiel: **9, 10, 11, 14, 15, 17, 19**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Bauern der Burg wiegen die Ernte von jedem Feld. / Der Wert 99 kg ist ein Ausreißer und wird gestrichen. / Bestimme den Quartilsabstand der übrigen acht Werte. _(Antwortkärtchen: 30, 28, 24, 99, 52, 50, 31, 48, 26)_ Lösung: **22 kg**. Typische Fehler: 24 (sach-schritt-vergessen), 28 (quartilsabstand-spannweite), 49 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Noah sagt: „Ein Ausreißer nach oben ändert die Spannweite stärker als den Quartilsabstand.“ / Beurteile die Aussage.
+  - ☑ Stimmt. Er wird zum neuen Maximum, die Quartile verschieben sich dagegen kaum.
+  - ☐ Falsch. Beide Kenngrößen hängen in gleicher Weise von allen Werten der Rangliste ab.
+  - ☐ Das gilt nur bei einer ungeraden Anzahl von Werten, sonst gilt genau das Gegenteil.
+
+## 8.7.4-B1: Ich kann Kenngrößen aus Boxplots ablesen und Boxplots vergleichen.
+
+Grundlage, die F übt: An einem Boxplot über einer Skala mit ganzen Zahlen die fünf Striche ablesen
+
+Baut auf: 8.7.3-Q2 (Ich kann das untere und das obere Quartil und den Quartilsabstand bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. *Beispiel:* Die Box beginnt beim unteren Quartil. Der Strich in der Box ist der Zentralwert. *Lösungsschritt:* Der Zentralwert ist der Strich in der Box.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Boxplot zeigt die Werte. / Lies ab: Zentralwert. _(Bild: Boxplot über einer Skala von 19 bis 29 €: 20 | 22 | 24 | 26 | 28)_ Lösung: **24 €**. Typische Fehler: 22 (quartile-vertauscht), 25 (skala-zwischenwert), 23 (skala-zwischenwert).
+- `02` AFB I · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Boxplot zeigt die Werte. / Lies Minimum und Maximum ab. / Minimum: ▢ °C / Maximum: ▢ °C _(Bild: Boxplot über einer Skala von 5 bis 17 °C: 6 | 8 | 10 | 13 | 16)_ Lösung: a = **6**, b = **16**
+- `03` AFB I · _Kommunizieren_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Lies ab: unteres Quartil. _(Bild: Boxplot über einer Skala von 35 bis 48 Punkte: 36 | 39 | 41 | 43 | 47)_ Lösung: **39 Punkte**. Typische Fehler: 41 (quartile-vertauscht), 43 (quartile-vertauscht), 40 (skala-zwischenwert), 38 (skala-zwischenwert).
+- `04` AFB I · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Boxplot zeigt die Werte. / Lies ab: oberes Quartil. _(Bild: Boxplot über einer Skala von 3 bis 17 °C: 4 | 8 | 10 | 14 | 16)_ Lösung: **14 °C**. Typische Fehler: 10 (quartile-vertauscht), 8 (quartile-vertauscht), 15 (skala-zwischenwert), 13 (skala-zwischenwert).
+- `05` AFB II · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Bestimme die Spannweite. _(Bild: Boxplot über einer Skala von 172 bis 185 cm: 173 | 176 | 179 | 181 | 184)_ Lösung: **11 cm**. Typische Fehler: 184 (sach-schritt-vergessen), 5 (quartilsabstand-spannweite), 357 (unterschied-addiert).
+- `06` AFB I · _Kommunizieren_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Lies die fünf Kenngrößen ab (in Punkte). / Minimum: ▢ / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ / Maximum: ▢ _(Bild: Boxplot über einer Skala von 25 bis 38 Punkte: 26 | 30 | 33 | 35 | 37)_ Lösung: a = **26**, b = **30**, c = **33**, d = **35**, e = **37**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. *Beispiel:* Die Box beginnt beim unteren Quartil und endet beim oberen Quartil. *Lösungsschritt:* Beginne ganz links mit dem Minimum.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Lies die fünf Kenngrößen ab (in cm). / Minimum: ▢ / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ / Maximum: ▢ _(Bild: Boxplot über einer Skala von 164 bis 186 cm: 166 | 168 | 170 | 180 | 185)_ Lösung: a = **166**, b = **168**, c = **170**, d = **180**, e = **185**
+- `02` AFB I · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Der Boxplot zeigt die Werte. / Lies ab: oberes Quartil. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: 2 | 5 | 11 | 15 | 19)_ Lösung: **15 Treffer**. Typische Fehler: 11 (quartile-vertauscht), 5 (quartile-vertauscht), 16 (skala-zwischenwert), 14 (skala-zwischenwert).
+- `03` AFB II · _Kommunizieren_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Bestimme die Länge der Box. _(Bild: Boxplot über einer Skala von 24 bis 48 Punkte: 26 | 29 | 32 | 39 | 47)_ Lösung: **10 Punkte**. Typische Fehler: 39 (sach-schritt-vergessen), 21 (quartilsabstand-spannweite), 68 (unterschied-addiert).
+- `04` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Kreuze an, wie viele Werte an der linken Antenne liegen. _(Bild: Boxplot über einer Skala von 156 bis 180 cm: 157 | 159 | 164 | 166 | 179)_
+  - ☑ etwa ein Viertel der Werte
+  - ☐ etwa die Hälfte der Werte
+  - ☐ nur ein einziger Wert
+- `05` AFB II · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Boxplot zeigt die Werte. / Bestimme den Abstand vom Zentralwert zum Maximum. _(Bild: Boxplot über einer Skala von 10 bis 28 °C: 12 | 16 | 18 | 22 | 27)_ Lösung: **9 °C**. Typische Fehler: 27 (sach-schritt-vergessen), 15 (quartilsabstand-spannweite), 45 (unterschied-addiert).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Ali sagt: „Im längeren Teil der Box liegen mehr Werte.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 152 bis 176 cm: 154 | 158 | 171 | 173 | 175)_
+  - ☐ Stimmt. / Der linke Teil der Box ist länger und hat deshalb mehr Platz für Werte.
+  - ☐ Stimmt. / Der Strich in der Box steht nicht in der Mitte.
+  - ☑ Falsch. / In jedem Teil der Box liegt etwa ein Viertel der Werte.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den richtigen Boxplot. Lies dann von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. *Lösungsschritt:* Der Name der Gruppe steht links neben dem Boxplot.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Die Boxplots zeigen zwei Gruppen: 8a und 8b. / Lies für die Gruppe 8a ab: unteres Quartil. _(Bild: Boxplot über einer Skala von 150 bis 190 cm: 8a: 163 | 177 | 179 | 182 | 185; 8b: 151 | 155 | 165 | 180 | 186)_ Lösung: **177 cm**. Typische Fehler: 155 (diagramm-vertauscht), 182 (quartile-vertauscht), 179 (quartile-vertauscht).
+- `02` AFB II · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Bestimme den Quartilsabstand der Gruppe Rot. _(Bild: Boxplot über einer Skala von 2 bis 18 Treffer: Rot: 3 | 5 | 8 | 12 | 17; Blau: 5 | 8 | 11 | 14 | 16)_ Lösung: **7 Treffer**. Typische Fehler: 14 (quartilsabstand-spannweite), 6 (diagramm-vertauscht), 12 (sach-schritt-vergessen).
+- `03` AFB II · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Bestimme, um wie viel sich die Zentralwerte der beiden Gruppen unterscheiden. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: Rot: 3 | 7 | 10 | 13 | 17; Blau: 2 | 4 | 8 | 11 | 19)_ Lösung: **2 Treffer**. Typische Fehler: 18 (unterschied-addiert), 10 (sach-schritt-vergessen).
+- `04` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Die Boxplots zeigen zwei Gruppen: 8a und 8b. / Kreuze die Gruppe mit der größeren Spannweite an. _(Bild: Boxplot über einer Skala von 150 bis 185 cm: 8a: 155 | 160 | 166 | 170 | 172; 8b: 161 | 166 | 171 | 174 | 184)_
+  - ☑ 8b
+  - ☐ 8a
+  - ☐ Das kann man an Boxplots nicht ablesen.
+  - ☐ Beide Spannweiten sind gleich groß.
+- `05` AFB II · _Kommunizieren_ · Knappen schießen beim Turnier mit dem Bogen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Bestimme für die Gruppe Blau Spannweite und Quartilsabstand. / Spannweite: ▢ Punkte / Quartilsabstand: ▢ Punkte _(Bild: Boxplot über einer Skala von 10 bis 45 Punkte: Rot: 12 | 18 | 28 | 37 | 40; Blau: 21 | 25 | 27 | 39 | 42)_ Lösung: a = **21**, b = **14**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Knappen schießen beim Turnier mit dem Bogen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Tom sagt: „Die Gruppe Rot hat insgesamt die größeren Werte, denn ihr Maximum ist größer.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 10 bis 50 Punkte: Rot: 15 | 18 | 28 | 33 | 48; Blau: 14 | 26 | 31 | 36 | 42)_
+  - ☐ Das kann man nicht sagen. Zwei Boxplots darf man nur vergleichen, wenn beide Gruppen gleich viele Werte haben.
+  - ☐ Stimmt. Das Maximum von Rot ist 48, das von Blau nur 42. Das größte Maximum entscheidet über die ganze Gruppe.
+  - ☑ Falsch. Das Maximum ist nur ein einzelner Wert. Zentralwert und Box liegen bei Blau weiter rechts.
+  - ☐ Stimmt. Die rechte Antenne von Rot ist länger, dort liegen also besonders viele große Werte.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den richtigen Boxplot. Lies dann von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum.
+
+- `01` AFB I · _Kommunizieren_ · Beim Sportfest springen Jugendliche weit. / Die Boxplots zeigen zwei Gruppen: 8a und 8b. / Lies für die Gruppe 8b ab: oberes Quartil. _(Bild: Boxplot über einer Skala von 2,5 bis 5 m: 8a: 2,8 | 3,4 | 3,6 | 4,3 | 4,6; 8b: 3,3 | 3,8 | 4,1 | 4,4 | 4,8)_ Lösung: **4,4 m**. Typische Fehler: 4,3 (diagramm-vertauscht), 3,8 (quartile-vertauscht), 4,1 (quartile-vertauscht).
+- `02` AFB II · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Der Boxplot zeigt die Werte. / Kreuze die Aussage an, die sicher stimmt. _(Bild: Boxplot über einer Skala von 4 bis 18 Treffer: 5 | 7 | 10 | 12 | 17)_
+  - ☐ Kein Wert ist größer als 11 Treffer, denn dort endet die Mitte der Box.
+  - ☐ Genau ein Wert ist kleiner als 7 Treffer, denn links von der Box ist nur eine Linie.
+  - ☐ Zwischen 12 und 17 Treffer liegen mehr Werte als zwischen 5 und 7 Treffer, denn die Antenne ist länger.
+  - ☐ Der Mittelwert aller Werte ist genau 10 Treffer, das zeigt der Strich in der Box.
+  - ☑ Etwa die Hälfte der Werte liegt zwischen 7 und 12 Treffer.
+- `03` AFB II · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot gehört zu 24 verschiedenen Werten. / Bestimme, wie viele Werte etwa mindestens so groß wie das untere Quartil sind. _(Bild: Boxplot über einer Skala von 145 bis 185 cm: 150 | 156 | 158 | 180 | 184)_ Lösung: **18**. Typische Fehler: 6 (sach-frage-verfehlt), 12 (sach-frage-verfehlt), 24 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Jugendliche messen ihre Körpergröße. / Ali sagt: „An diesem Boxplot kann man den Mittelwert ablesen.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 150 bis 190 cm: 151 | 156 | 174 | 183 | 185)_
+  - ☑ Falsch. Der Strich in der Box ist der Zentralwert. Den Mittelwert zeigt ein Boxplot nicht.
+  - ☐ Stimmt. Der Strich in der Box zeigt die Mitte aller Werte, und das ist der Mittelwert.
+  - ☐ Das hängt von der Skala ab: Bei einer feinen Skala geht es, bei einer groben nicht.
+- `05` AFB II · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 9 Werte in Treffer. / Kreuze den Boxplot an, der zu den Werten passt. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: A: 2 | 4 | 8 | 17 | 19; B: 2 | 5 | 8 | 16 | 19)_ _(Antwortkärtchen: 5, 19, 2, 3, 7, 18, 14, 16, 8)_
+  - ☐ Boxplot B
+  - ☐ beide Boxplots
+  - ☐ keiner der beiden Boxplots
+  - ☑ Boxplot A
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Boxplots zeigen zwei Gruppen: 8a und 8b. / Sara sagt: „Die Box von 8b liegt ganz rechts von der Box von 8a. Also ist jeder Wert von 8b größer als jeder Wert von 8a.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 10 bis 45 €: 8a: 13 | 16 | 22 | 24 | 39; 8b: 19 | 31 | 33 | 40 | 43)_
+  - ☐ Falsch. Die beiden Boxen überschneiden sich zwischen 24 und 31 €.
+  - ☐ Stimmt. Der Zentralwert von 8b ist größer, und der Zentralwert steht für alle Werte seiner Gruppe.
+  - ☑ Falsch. Das Maximum von 8a ist 39, das Minimum von 8b nur 19 €.
+  - ☐ Stimmt. Das untere Quartil von 8b ist mit 31 größer als das obere Quartil von 8a mit 24 €, damit ist alles entschieden.
+
+## 8.7.4-B2: Ich kann einen Boxplot zeichnen.
+
+Grundlage, die F übt: Fünf gegebene Kenngrößen als Striche an eine Skala setzen
+
+Baut auf: 8.7.4-B1 (Ich kann Kenngrößen aus Boxplots ablesen und Boxplots vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wähle eine Kenngröße und tippe dann auf die passende Stelle der Skala. *Beispiel:* Das Minimum 4 gehört an den Strich bei 4. *Lösungsschritt:* Beginne mit dem Minimum ganz links.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in € / Minimum | 21 / unteres Quartil | 24 / Zentralwert | 26 / oberes Quartil | 29 / Maximum | 31)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 20 bis 32 € setzen, Teilstriche alle 1)_ Lösung: **Minimum 21, unteres Quartil 24, Zentralwert 26, oberes Quartil 29, Maximum 31** · typische Fehler: 21/29/26/24/31 (quartile-vertauscht), 31/29/26/24/21 (extrem-verwechselt)
+- `02` AFB I · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in Treffer / Minimum | 2 / unteres Quartil | 4 / Zentralwert | 6 / oberes Quartil | 8 / Maximum | 14)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 1 bis 15 Treffer setzen, Teilstriche alle 1)_ Lösung: **Minimum 2, unteres Quartil 4, Zentralwert 6, oberes Quartil 8, Maximum 14** · typische Fehler: 2/8/6/4/14 (quartile-vertauscht), 14/8/6/4/2 (extrem-verwechselt)
+- `03` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Ordne jedem Teil des Boxplots die passende Kenngröße zu. _(Bild: Boxplot über einer Skala von 172 bis 186 cm: 173 | 175 | 178 | 182 | 185)_ Lösung: linker Rand der Box → unteres Quartil, Strich in der Box → Zentralwert, rechter Rand der Box → oberes Quartil, Ende der rechten Antenne → Maximum
+- `04` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in € / Minimum | 34 / unteres Quartil | 36 / Zentralwert | 39 / oberes Quartil | 41 / Maximum | 43)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 33 bis 44 € setzen, Teilstriche alle 1)_ Lösung: **Minimum 34, unteres Quartil 36, Zentralwert 39, oberes Quartil 41, Maximum 43** · typische Fehler: 34/41/39/36/43 (quartile-vertauscht), 43/41/39/36/34 (extrem-verwechselt)
+- `05` AFB II · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Die Rangliste zeigt die 7 Werte in cm. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Bild: Rangliste als Kärtchenreihe in cm: 156, 158, 161, 162, 163, 164, 168, Mitte hervorgehoben, Hälften mit Klammern markiert)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 155 bis 169 cm setzen, Teilstriche alle 1)_ Lösung: **Minimum 156, unteres Quartil 158, Zentralwert 162, oberes Quartil 164, Maximum 168** · typische Fehler: 156/164/162/158/168 (quartile-vertauscht)
+- `06` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in € / Minimum | 28 / unteres Quartil | 33 / Zentralwert | 35 / oberes Quartil | 37 / Maximum | 39)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 27 bis 40 € setzen, Teilstriche alle 1)_ Lösung: **Minimum 28, unteres Quartil 33, Zentralwert 35, oberes Quartil 37, Maximum 39** · typische Fehler: 28/37/35/33/39 (quartile-vertauscht), 39/37/35/33/28 (extrem-verwechselt)
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wähle eine Kenngröße und tippe dann auf die passende Stelle der Skala. *Beispiel:* Das Minimum 4 gehört an den Strich bei 4. *Lösungsschritt:* Beginne mit dem Minimum ganz links.
+
+- `01` AFB I · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in °C / Minimum | 7 / unteres Quartil | 13 / Zentralwert | 16 / oberes Quartil | 19 / Maximum | 28)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 6 bis 30 °C setzen, Teilstriche alle 1)_ Lösung: **Minimum 7, unteres Quartil 13, Zentralwert 16, oberes Quartil 19, Maximum 28** · typische Fehler: 7/19/16/13/28 (quartile-vertauscht), 28/19/16/13/7 (extrem-verwechselt)
+- `02` AFB I · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste zeigt die 7 Werte in °C. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Bild: Rangliste als Kärtchenreihe in °C: 4, 12, 18, 21, 23, 26, 28, Mitte hervorgehoben, Hälften mit Klammern markiert)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 2 bis 30 °C setzen, Teilstriche alle 1)_ Lösung: **Minimum 4, unteres Quartil 12, Zentralwert 21, oberes Quartil 26, Maximum 28** · typische Fehler: 4/26/21/12/28 (quartile-vertauscht), 4/12/19/26/28 (boxplot-strich-mittelwert)
+- `03` AFB II · _Kommunizieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Tabelle zeigt die 7 Werte. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Tag | Temperatur in °C / Montag | 13 / Dienstag | 17 / Mittwoch | 10 / Donnerstag | 4 / Freitag | 21 / Samstag | 16 / Sonntag | 18)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 2 bis 22 °C setzen, Teilstriche alle 1)_ Lösung: **Minimum 4, unteres Quartil 10, Zentralwert 16, oberes Quartil 18, Maximum 21** · typische Fehler: 4/18/16/10/21 (quartile-vertauscht), 4/17/4/16/21 (quartil-unsortiert), 4/10/14/18/21 (boxplot-strich-mittelwert)
+- `04` AFB I · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Rangliste zeigt die 7 Werte in €. / Zu den Werten gehört ein Boxplot. / Ergänze die Sätze. / Die linke Antenne beginnt bei ▢. / Die Box beginnt bei ▢. / Die Box endet bei ▢. / Die rechte Antenne endet bei ▢. _(Bild: Rangliste als Kärtchenreihe in €: 18, 24, 25, 32, 34, 35, 37, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: a = **18**, b = **24**, c = **35**, d = **37**
+- `05` AFB II · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 11 Werte in Treffer. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Antwortkärtchen: 11, 12, 16, 18, 17, 7, 4, 10, 13, 19, 9)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 2 bis 20 Treffer setzen, Teilstriche alle 1)_ Lösung: **Minimum 4, unteres Quartil 9, Zentralwert 12, oberes Quartil 17, Maximum 19** · typische Fehler: 4/17/12/9/19 (quartile-vertauscht), 4/16/7/13/19 (quartil-unsortiert)
+- `06` AFB III · _Kommunizieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 7 Werte in Treffer. / Im Boxplot zu den Werten steckt ein Fehler. / Kreuze den Fehler an. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: 2 | 5 | 9 | 11 | 19)_ _(Antwortkärtchen: 2, 19, 5, 11, 9, 6, 8)_
+  - ☐ Das obere Quartil ist falsch.
+  - ☑ Der Zentralwert ist falsch.
+  - ☐ Das untere Quartil ist falsch.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst Zentralwert und Quartile. Der Zentralwert gehört zu keiner Hälfte. *Lösungsschritt:* Jede Hälfte der Rangliste hat 4 Werte.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Die Rangliste zeigt die 8 Werte in cm. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Bild: Rangliste als Kärtchenreihe in cm: 150, 154, 160, 166, 168, 170, 172, 184, Hälften mit Klammern markiert)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 145 bis 185 cm setzen, Teilstriche alle 1)_ Lösung: **Minimum 150, unteres Quartil 157, Zentralwert 167, oberes Quartil 171, Maximum 184** · typische Fehler: 150/171/167/157/184 (quartile-vertauscht), 150/160/168/170/184 (quartil-unsortiert), 150/157/166/171/184 (boxplot-strich-mittelwert)
+- `02` AFB II · _Kommunizieren_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Kärtchen zeigen die 10 Werte in €. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Antwortkärtchen: 11, 21, 25, 15, 14, 38, 23, 31, 36, 26)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 10 bis 40 € setzen, Teilstriche alle 1)_ Lösung: **Minimum 11, unteres Quartil 15, Zentralwert 24, oberes Quartil 31, Maximum 38** · typische Fehler: 11/31/24/15/38 (quartile-vertauscht), 11/25/38/31/38 (quartil-unsortiert)
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 12 Werte in Treffer. / Im Heft: Zeichne den Boxplot zu den Werten. Zeichne zuerst eine passende Skala. / Gib den Quartilsabstand an. _(Antwortkärtchen: 9, 8, 5, 12, 17, 2, 7, 11, 4, 13, 18, 19)_ Lösung: **9 Treffer**. Typische Fehler: 17 (quartilsabstand-spannweite), 15 (sach-schritt-vergessen), 4 (quartile-vertauscht).
+- `04` AFB I · _Kommunizieren_ · Beim Sportfest springen Jugendliche weit. / Die Tabelle zeigt die fünf Kenngrößen. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Kenngröße | Wert in m / Minimum | 2,9 / unteres Quartil | 3,5 / Zentralwert | 4,3 / oberes Quartil | 4,9 / Maximum | 5,2)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 2,5 bis 5,5 m setzen, Teilstriche alle 0,1)_ Lösung: **Minimum 2,9, unteres Quartil 3,5, Zentralwert 4,3, oberes Quartil 4,9, Maximum 5,2** · typische Fehler: 2,9/4,9/4,3/3,5/5,2 (quartile-vertauscht), 5,2/4,9/4,3/3,5/2,9 (extrem-verwechselt)
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Knappen schießen beim Turnier mit dem Bogen. / Die Tabelle zeigt je acht Werte von zwei Gruppen: Rot und Blau. / Im Heft: Zeichne zu beiden Gruppen je einen Boxplot über dieselbe Skala. Vergleiche die Gruppen in zwei Sätzen. / Gib an, um wie viel sich die Zentralwerte unterscheiden. _(Tabelle:  | Rot | Blau / 1. Wert | 19 | 23 / 2. Wert | 24 | 19 / 3. Wert | 46 | 39 / 4. Wert | 35 | 25 / 5. Wert | 31 | 12 / 6. Wert | 14 | 45 / 7. Wert | 28 | 33 / 8. Wert | 23 | 31)_ Lösung: **2 Punkte**. Typische Fehler: 1 (extrem-verwechselt), 28 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jugendliche nennen ihr Taschengeld im Monat. / Die Kärtchen zeigen die 9 Werte in €. / Elif zeichnet dazu diesen Boxplot und sagt: „Mein Boxplot passt zu den Werten.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 5 bis 45 €: 10 | 24 | 29 | 36 | 44)_ _(Antwortkärtchen: 24, 36, 29, 16, 10, 25, 42, 34, 44)_
+  - ☐ Stimmt. Die Box beginnt bei 24 und endet bei 36, das sind die Mitten der beiden Hälften mit je fünf Werten.
+  - ☑ Falsch. Der Zentralwert gehört zu keiner Hälfte. Die Quartile sind 20 und 39.
+  - ☐ Falsch. Der Strich in der Box muss beim Mittelwert der neun Werte stehen, nicht bei 29.
+  - ☐ Stimmt. Minimum, Zentralwert und Maximum sind richtig eingetragen, also stimmt der ganze Boxplot.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne die Werte zuerst. Bestimme dann Minimum, Quartile, Zentralwert und Maximum.
+
+- `01` AFB I · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Die Kärtchen zeigen die 9 Werte in cm. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Antwortkärtchen: 165, 184, 173, 182, 171, 167, 178, 186, 157)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 155 bis 190 cm setzen, Teilstriche alle 1)_ Lösung: **Minimum 157, unteres Quartil 166, Zentralwert 173, oberes Quartil 183, Maximum 186** · typische Fehler: 157/167/173/182/186 (quartil-zentralwert-mitgezaehlt), 157/183/173/166/186 (quartile-vertauscht), 157/173/171/178/186 (quartil-unsortiert), 157/166/174/183/186 (boxplot-strich-mittelwert)
+- `02` AFB II · _Kommunizieren_ · Eine Handballmannschaft notiert nach jedem Spiel ihre Tore in der ersten Halbzeit. / Die Häufigkeitstabelle zeigt das Ergebnis. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Tabelle: Tore | Anzahl der Spiele / 8 | 2 / 9 | 2 / 10 | 2 / 11 | 3 / 12 | 4 / 13 | 2)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 7 bis 14 Tore setzen, Teilstriche alle 1)_ Lösung: **Minimum 8, unteres Quartil 9, Zentralwert 11, oberes Quartil 12, Maximum 13** · typische Fehler: 8/9/10/12/13 (quartil-unsortiert), 8/12/11/9/13 (quartile-vertauscht)
+- `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Beim Sportfest springen Jugendliche weit. / Die Kärtchen zeigen die 16 Werte in m. / Im Heft: Zeichne den Boxplot zu den Werten. Zeichne zuerst eine passende Skala. / Gib den Quartilsabstand an. _(Antwortkärtchen: 4,3, 3,6, 3,4, 4,9, 2,8, 5,0, 4,7, 3,9, 5,1, 3,8, 3,1, 3,2, 3,7, 4,2, 5,2, 4,1)_ Lösung: **1,3 m**. Typische Fehler: 2,4 (quartilsabstand-spannweite), 4,8 (sach-schritt-vergessen), 0,5 (quartile-vertauscht).
+- `04` AFB III · _Kommunizieren_ · Der Boxplot gehört zu sieben natürlichen Zahlen. / Finde sieben Zahlen, die zu diesem Boxplot passen, und trage sie ein. / ▢ ▢ ▢ ▢ ▢ ▢ ▢ _(Bild: Boxplot über einer Skala von 10 bis 40 €: 11 | 20 | 22 | 27 | 39)_ _(Datensatz erfinden: 7 natürliche Zahlen von 0 bis 200; Zentralwert 22, Minimum 11, Maximum 39, unteres Quartil 20, oberes Quartil 27; jede passende Reihe ist richtig)_ Lösung zum Beispiel: **11, 20, 21, 22, 23, 27, 39**
+- `05` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Jugendliche messen ihre Körpergröße. / Die Tabelle zeigt je acht Werte von zwei Gruppen: 8a und 8b. / Im Heft: Zeichne zu beiden Gruppen je einen Boxplot über dieselbe Skala. Vergleiche die Gruppen in zwei Sätzen. / Gib an, um wie viel sich die Quartilsabstände unterscheiden. _(Tabelle:  | 8a | 8b / 1. Wert | 157 | 156 / 2. Wert | 176 | 181 / 3. Wert | 183 | 167 / 4. Wert | 161 | 157 / 5. Wert | 152 | 173 / 6. Wert | 181 | 179 / 7. Wert | 184 | 159 / 8. Wert | 166 | 161)_ Lösung: **5 cm**. Typische Fehler: 3 (extrem-verwechselt), 23 (sach-schritt-vergessen), 7 (quartilsabstand-spannweite).
+- `06` AFB III · _Kommunizieren_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Das Maximum 168 cm war falsch notiert. Richtig ist der Ausreißer 176 cm. / Kreuze an, was sich am Boxplot ändert, und begründe. _(Bild: Boxplot über einer Skala von 152 bis 170 cm: 153 | 158 | 162 | 164 | 168)_
+  - ☐ Nichts ändert sich, weil ein einzelner Wert in einem Boxplot nie zu sehen ist.
+  - ☐ Der Strich in der Box wandert nach rechts, weil der Zentralwert vom größten Wert abhängt.
+  - ☑ Nur die rechte Antenne wird länger. Die Box und der Zentralwert bleiben gleich.
+  - ☐ Die Box wird breiter, weil der Quartilsabstand so groß ist wie die Spannweite.
+  - ☐ Die ganze Box verschiebt sich nach rechts, weil alle fünf Kenngrößen größer werden.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -6960,6 +7664,17 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `prozent-als-grad` | Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°). | Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°. | Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°. |
 | `streifen-laenge-als-anteil` | Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist. | Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil. | Du teilst die Länge im Streifen jetzt durch die ganze Länge. |
 | `stichprobe-einseitig` | Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein). | Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht. | Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen. |
+| `quartil-zentralwert-mitgezaehlt` | Zählt bei ungerader Anzahl den Zentralwert zu beiden Hälften und bestimmt die Quartile aus zu großen Hälften. | Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Decke ihn ab und suche dann die Mitte links und die Mitte rechts. | Du lässt den Zentralwert jetzt weg und bildest dann die zwei Hälften. |
+| `quartil-unsortiert` | Bestimmt die Quartile in der ungeordneten Liste. | Schreibe zuerst die Rangliste auf: alle Werte vom kleinsten bis zum größten. Erst dann teilst du in zwei Hälften. | Du ordnest die Werte jetzt, bevor du die Quartile suchst. |
+| `quartile-vertauscht` | Verwechselt das untere mit dem oberen Quartil. | Das untere Quartil gehört zur Hälfte mit den kleinen Werten, das obere zur Hälfte mit den großen Werten. | Du hältst das untere und das obere Quartil jetzt auseinander. |
+| `quartilsabstand-spannweite` | Verwechselt den Quartilsabstand mit der Spannweite (Maximum minus Minimum statt oberes minus unteres Quartil). | Der Quartilsabstand ist oberes Quartil minus unteres Quartil. Im Boxplot ist das die Breite der Box, nicht die ganze Länge. | Du rechnest den Quartilsabstand jetzt mit den zwei Quartilen. |
+| `boxplot-laenge-anzahl` | Schließt im Boxplot von der Länge eines Abschnitts auf die Anzahl der Werte (langes Stück = viele Werte). | In jedem der vier Stücke vom Boxplot liegt etwa ein Viertel der Werte. Ein langes Stück heißt nur: Die Werte liegen dort weit auseinander. | Du weißt jetzt: In jedem Stück vom Boxplot liegen etwa gleich viele Werte. |
+| `boxplot-strich-mittelwert` | Hält den Strich in der Box für den Mittelwert. | Der Strich in der Box ist der Zentralwert: der Wert in der Mitte der Rangliste. Den Mittelwert zeigt ein Boxplot nicht. | Du weißt jetzt: Der Strich in der Box ist der Zentralwert. |
+| `modalwert-haeufigkeit` | Gibt als Modalwert die Häufigkeit an statt des Werts, der am häufigsten vorkommt. | Der Modalwert ist der Wert, der am häufigsten vorkommt. Gefragt ist der Wert selbst, nicht wie oft er vorkommt. | Du nennst beim Modalwert jetzt den Wert selbst und nicht seine Anzahl. |
+| `klasse-grenze` | Ordnet einen Wert an der Klassengrenze der falschen Klasse zu oder zählt ihn doppelt. | Lies die Grenzen der Klassen genau: Jeder Wert gehört in genau eine Klasse. Prüfe die Werte an den Grenzen einzeln. | Du ordnest einen Wert an der Grenze jetzt der richtigen Klasse zu. |
+| `bildsymbol-flaeche` | Lässt sich von Bildsymbolen täuschen, die in Höhe und Breite wachsen: Der Unterschied wirkt viel größer, als die Zahlen sagen. | Ein Bild, das doppelt so hoch und doppelt so breit ist, bedeckt die vierfache Fläche. Vergleiche die Zahlen unter den Bildern. | Du vergleichst bei Bildsymbolen jetzt die Zahlen und nicht die Größe der Bilder. |
+| `diagramm-unpassend` | Wählt eine Diagrammart, die nicht zur Frage passt (Kreisdiagramm für einen Verlauf, Liniendiagramm für Anteile oder für Namen ohne Reihenfolge). | Überlege, was gezeigt werden soll: Anteile an einem Ganzen im Kreisdiagramm, ein Verlauf über die Zeit im Liniendiagramm, ein Vergleich im Säulendiagramm. | Du wählst jetzt das Diagramm passend zur Frage. |
+| `skala-nicht-beachtet` | Vergleicht zwei Diagramme mit verschiedenen Achsen nur nach der Höhe der Säulen oder Linien. | Die beiden Diagramme haben verschiedene Achsen. Lies in jedem Diagramm die Zahl ab und vergleiche dann die Zahlen. | Du liest jetzt bei jedem Diagramm zuerst die Zahlen an der Achse. |
 | `hoehe-schraege-seite` | Rechnet mit der schrägen Seite statt mit der Höhe. | Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht. | Du nimmst jetzt die Höhe und nicht die schräge Seite. |
 | `halbieren-vergessen` | Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht). | Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2. | Du teilst im Dreieck und im Trapez jetzt am Ende durch 2. |
 | `formel-verwechselt` | Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2. | Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2. | Du nimmst jetzt für jede Figur die passende Formel. |
@@ -7061,8 +7776,3 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 8.7.1-L1 Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln. Baut auf: nur Grundschulstoff
-- 8.7.X1-L1 Ich kann in Schaubildern dargestellte Daten beschreiben. Baut auf: nur Grundschulstoff
-- 8.7.2-L1 Ich kann Schaubilder kritisch vergleichen und beurteilen. Baut auf: nur Grundschulstoff
-- 8.7.3-L1 Ich kann eine Rangliste erstellen und den Zentralwert sowie das obere und untere Quartil ermitteln. Baut auf: nur Grundschulstoff
-- 8.7.4-L1 Ich kann Kennwerte aus Boxplots ermitteln und Boxplots zeichnen. Baut auf: nur Grundschulstoff

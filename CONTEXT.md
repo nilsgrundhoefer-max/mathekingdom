@@ -398,7 +398,7 @@ _Avoid_: umgekehrt proportional, indirekt proportional
 
 **Schaubild**:
 Das Bild einer Zuordnung im ersten Quadranten eines Koordinatensystems. Beide Achsen tragen den Namen der Größe mit Einheit und eine gleichmäßige Einteilung. Bei Stückzahlen stehen nur Punkte, bei messbaren Größen eine durchgezogene Linie. Der Punkt (0|0) heißt „Nullpunkt“. Ab Klasse 8 Kapitel 3 heißt auch das Bild einer Funktion so. Eine Funktion ohne Sachzusammenhang steht dann im Koordinatensystem mit vier Quadranten und den Achsen x und y, ein Kästchen ist 1. Sachaufgaben bleiben im ersten Quadranten mit Größen an den Achsen.
-_Avoid_: Graph, Diagramm (das sind Säulen, Balken, Bilder), Ursprung (steht nur im Merkzettel)
+_Avoid_: Graph, Diagramm (das sind Säulen, Balken, Kreise, Linien über Zeitpunkten und Bilder für Daten; siehe **Diagramm**), Ursprung (steht nur im Merkzettel)
 
 **Dreisatz**:
 Rechenweg bei proportionalen Zuordnungen in drei Zeilen: gegebenes Wertepaar, Wert „für 1“ (ab M auch für einen gemeinsamen Teiler), gesuchter Wert. Die **Dreisatztabelle** zeigt die drei Zeilen; ein **Rechenpfeil** am Rand nennt, womit beide Seiten geteilt oder malgenommen werden.
@@ -417,7 +417,7 @@ Der Teil der Personen oder Dinge, die bei einer Umfrage oder Beobachtung wirklic
 _Avoid_: Auswahl, Umfragegruppe, repräsentativ
 
 **Kenngröße**:
-Eine Zahl, die eine Datenreihe zusammenfasst: Minimum, Maximum, Spannweite, Mittelwert, Zentralwert. Die **Spannweite** ist Maximum minus Minimum, nie der größte Wert selbst.
+Eine Zahl, die eine Datenreihe zusammenfasst: Minimum, Maximum, Spannweite, Mittelwert, Zentralwert, ab Klasse 8 auch Modalwert, unteres und oberes Quartil und Quartilsabstand. Die **Spannweite** ist Maximum minus Minimum, nie der größte Wert selbst. Das Schulbuch der Klasse 8 sagt „Kennwert“; in der App bleibt es bei „Kenngröße“.
 _Avoid_: Kennwert, Lageparameter, Streumaß
 
 **Mittelwert**:
@@ -427,6 +427,30 @@ _Avoid_: arithmetisches Mittel, Durchschnitt (in Aufgaben)
 **Zentralwert**:
 Der Wert in der Mitte der der Größe nach geordneten Datenreihe; bei gerader Anzahl (ab M) der Mittelwert der beiden mittleren Werte. Erst ab G. Ein **Ausreißer** (nur E) ist ein Wert, der weit weg von den anderen liegt und den Mittelwert stärker verschiebt als den Zentralwert.
 _Avoid_: Median
+
+**Modalwert**:
+Der Wert, der in einer Datenreihe am häufigsten vorkommt. Gibt es zwei gleich häufige Werte, hat die Reihe in der App keinen Modalwert; solche Reihen kommen in Aufgaben nicht vor. Ab Klasse 8, ab G. Er ist der Wert selbst, nicht seine Häufigkeit.
+_Avoid_: Modus, häufigster Wert (nur in der Worterklärung)
+
+**Rangliste**:
+Alle Werte einer Datenreihe der Größe nach geordnet, vom kleinsten zum größten; gleiche Werte stehen mehrfach da. Sie ist der erste Schritt zu Zentralwert und Quartilen. Im Bild steht sie als Reihe von Kärtchen mit Platznummern.
+_Avoid_: geordnete Urliste, Rangfolge, sortierte Liste
+
+**Quartil**:
+Der Zentralwert einer Hälfte der Rangliste: Das **untere Quartil** ist der Zentralwert der unteren Hälfte, das **obere Quartil** der der oberen Hälfte. Bei ungerader Anzahl gehört der Zentralwert der ganzen Reihe zu keiner Hälfte. Der **Quartilsabstand** (ab M) ist oberes Quartil minus unteres Quartil.
+_Avoid_: Viertelwert, Q1, Q3, erstes und drittes Quartil, Interquartilsabstand
+
+**Boxplot**:
+Ein Diagramm über einer Skala, das fünf Kenngrößen einer Datenreihe zeigt: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. Die **Box** reicht vom unteren bis zum oberen Quartil, der Strich in der Box ist der Zentralwert, die zwei **Antennen** reichen bis zum Minimum und zum Maximum, auch wenn ein Ausreißer dabei ist. In jedem der vier Stücke liegt etwa ein Viertel der Werte. „Boxplot zeichnen“ heißt in der App: die fünf Striche an die Skala setzen; frei gezeichnet wird im Heft.
+_Avoid_: Kastenschaubild, Kastendiagramm, Whisker, Fühler
+
+**Diagramm**:
+Ein Bild, das Daten zeigt: Säulen-, Balken-, Streifen-, Kreis-, Bild- und Liniendiagramm und der Boxplot. Das Schulbuch der Klasse 8 nennt das „Schaubild“; in der App ist **Schaubild** nur das Bild einer Zuordnung oder Funktion. Ein **Liniendiagramm** (ab Klasse 8) verbindet Werte zu aufeinander folgenden Zeitpunkten durch Strecken und zeigt einen Verlauf. Ein **irreführendes Diagramm** lässt Unterschiede größer oder kleiner wirken, als die Zahlen sind: durch eine Achse, die nicht bei 0 beginnt, durch eine ungleiche Teilung oder durch Symbole, die in Breite und Höhe zugleich wachsen.
+_Avoid_: Schaubild (für Daten), Grafik, Chart, manipuliertes Diagramm
+
+**Klasse (Daten)**:
+Ein Bereich, in dem Werte beim Auszählen zusammengefasst werden, zum Beispiel „150 cm bis unter 160 cm“. Die untere Grenze gehört dazu, die obere nicht. Ab Klasse 8, ab M. Das Wort für die Schulklasse steht in diesem Kapitel unter M nicht in Aufgaben; dort heißt es „8a“ und „8b“.
+_Avoid_: Intervall, Gruppe, Kategorie
 
 **Absolute und relative Häufigkeit**:
 Die absolute Häufigkeit ist die Anzahl, wie oft ein Ergebnis vorkommt. Die relative Häufigkeit ist ihr Anteil an der Gesamtzahl, als Bruch (vollständig gekürzt), Dezimalzahl oder in Prozent. Auf F heißt es nur „Anzahl“ und „Anteil“, die beiden Fachwörter stehen ab G.

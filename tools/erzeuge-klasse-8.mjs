@@ -37,6 +37,11 @@ import { schraegbild8 } from './aufgaben/8-6-4-schraegbild.mjs';
 import { volumen8 } from './aufgaben/8-6-5-volumen.mjs';
 import { groesstesPrisma8 } from './aufgaben/8-6-x2-groesstes-prisma.mjs';
 
+import { erfassen8 } from './aufgaben/8-7-1-erfassen.mjs';
+import { vergleichen8 } from './aufgaben/8-7-2-vergleichen.mjs';
+import { quartile8 } from './aufgaben/8-7-3-quartile.mjs';
+import { boxplots8 } from './aufgaben/8-7-4-boxplots.mjs';
+import { beschreiben8 } from './aufgaben/8-7-x1-beschreiben.mjs';
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
   [81181181, ausklammern8],
@@ -75,6 +80,8 @@ const ERZEUGER = [
   [85285281, grundwert8], [85385381, zinsen8], [85485481, zeit8], [85585581, zinseszins8],
   // Kapitel 6 (ADR 0076)
   [86186181, prisma8], [86286281, netz8], [86386381, oberflaeche8], [86986181, zusammengesetzt8], [86486481, schraegbild8], [86586581, volumen8], [86986281, groesstesPrisma8],
+  // Kapitel 7 (ADR 0077)
+  [87187181, erfassen8], [87987181, beschreiben8], [87287281, vergleichen8], [87387381, quartile8], [87487481, boxplots8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

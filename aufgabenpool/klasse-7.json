@@ -1413,6 +1413,61 @@
    "hinweis": "Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht.",
    "kind": "Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen."
   },
+  "quartil-zentralwert-mitgezaehlt": {
+   "beschreibung": "Zählt bei ungerader Anzahl den Zentralwert zu beiden Hälften und bestimmt die Quartile aus zu großen Hälften.",
+   "hinweis": "Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Decke ihn ab und suche dann die Mitte links und die Mitte rechts.",
+   "kind": "Du lässt den Zentralwert jetzt weg und bildest dann die zwei Hälften."
+  },
+  "quartil-unsortiert": {
+   "beschreibung": "Bestimmt die Quartile in der ungeordneten Liste.",
+   "hinweis": "Schreibe zuerst die Rangliste auf: alle Werte vom kleinsten bis zum größten. Erst dann teilst du in zwei Hälften.",
+   "kind": "Du ordnest die Werte jetzt, bevor du die Quartile suchst."
+  },
+  "quartile-vertauscht": {
+   "beschreibung": "Verwechselt das untere mit dem oberen Quartil.",
+   "hinweis": "Das untere Quartil gehört zur Hälfte mit den kleinen Werten, das obere zur Hälfte mit den großen Werten.",
+   "kind": "Du hältst das untere und das obere Quartil jetzt auseinander."
+  },
+  "quartilsabstand-spannweite": {
+   "beschreibung": "Verwechselt den Quartilsabstand mit der Spannweite (Maximum minus Minimum statt oberes minus unteres Quartil).",
+   "hinweis": "Der Quartilsabstand ist oberes Quartil minus unteres Quartil. Im Boxplot ist das die Breite der Box, nicht die ganze Länge.",
+   "kind": "Du rechnest den Quartilsabstand jetzt mit den zwei Quartilen."
+  },
+  "boxplot-laenge-anzahl": {
+   "beschreibung": "Schließt im Boxplot von der Länge eines Abschnitts auf die Anzahl der Werte (langes Stück = viele Werte).",
+   "hinweis": "In jedem der vier Stücke vom Boxplot liegt etwa ein Viertel der Werte. Ein langes Stück heißt nur: Die Werte liegen dort weit auseinander.",
+   "kind": "Du weißt jetzt: In jedem Stück vom Boxplot liegen etwa gleich viele Werte."
+  },
+  "boxplot-strich-mittelwert": {
+   "beschreibung": "Hält den Strich in der Box für den Mittelwert.",
+   "hinweis": "Der Strich in der Box ist der Zentralwert: der Wert in der Mitte der Rangliste. Den Mittelwert zeigt ein Boxplot nicht.",
+   "kind": "Du weißt jetzt: Der Strich in der Box ist der Zentralwert."
+  },
+  "modalwert-haeufigkeit": {
+   "beschreibung": "Gibt als Modalwert die Häufigkeit an statt des Werts, der am häufigsten vorkommt.",
+   "hinweis": "Der Modalwert ist der Wert, der am häufigsten vorkommt. Gefragt ist der Wert selbst, nicht wie oft er vorkommt.",
+   "kind": "Du nennst beim Modalwert jetzt den Wert selbst und nicht seine Anzahl."
+  },
+  "klasse-grenze": {
+   "beschreibung": "Ordnet einen Wert an der Klassengrenze der falschen Klasse zu oder zählt ihn doppelt.",
+   "hinweis": "Lies die Grenzen der Klassen genau: Jeder Wert gehört in genau eine Klasse. Prüfe die Werte an den Grenzen einzeln.",
+   "kind": "Du ordnest einen Wert an der Grenze jetzt der richtigen Klasse zu."
+  },
+  "bildsymbol-flaeche": {
+   "beschreibung": "Lässt sich von Bildsymbolen täuschen, die in Höhe und Breite wachsen: Der Unterschied wirkt viel größer, als die Zahlen sagen.",
+   "hinweis": "Ein Bild, das doppelt so hoch und doppelt so breit ist, bedeckt die vierfache Fläche. Vergleiche die Zahlen unter den Bildern.",
+   "kind": "Du vergleichst bei Bildsymbolen jetzt die Zahlen und nicht die Größe der Bilder."
+  },
+  "diagramm-unpassend": {
+   "beschreibung": "Wählt eine Diagrammart, die nicht zur Frage passt (Kreisdiagramm für einen Verlauf, Liniendiagramm für Anteile oder für Namen ohne Reihenfolge).",
+   "hinweis": "Überlege, was gezeigt werden soll: Anteile an einem Ganzen im Kreisdiagramm, ein Verlauf über die Zeit im Liniendiagramm, ein Vergleich im Säulendiagramm.",
+   "kind": "Du wählst jetzt das Diagramm passend zur Frage."
+  },
+  "skala-nicht-beachtet": {
+   "beschreibung": "Vergleicht zwei Diagramme mit verschiedenen Achsen nur nach der Höhe der Säulen oder Linien.",
+   "hinweis": "Die beiden Diagramme haben verschiedene Achsen. Lies in jedem Diagramm die Zahl ab und vergleiche dann die Zahlen.",
+   "kind": "Du liest jetzt bei jedem Diagramm zuerst die Zahlen an der Achse."
+  },
   "hoehe-schraege-seite": {
    "beschreibung": "Rechnet mit der schrägen Seite statt mit der Höhe.",
    "hinweis": "Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht.",

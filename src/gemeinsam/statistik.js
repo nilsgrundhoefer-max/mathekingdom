@@ -4,7 +4,7 @@
 // klassen: [{ klasse, namen: { code: name }, staende: [{ code, stand }], backups: [stempel] }]
 
 import { pruefeGroesse } from '../schueler/groessen.js';
-import { pruefeStreifenFaerben, pruefeDatensatz, streifenAnzahlen } from '../schueler/daten.js';
+import { pruefeStreifenFaerben, pruefeDatensatz, streifenAnzahlen, pruefeBoxplot, leseBoxplot } from '../schueler/daten.js';
 import { pruefeTerm } from '../schueler/term.js';
 import { pruefeGleichung, gleichungText } from '../schueler/gleichung.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseTeile, pruefePeriode } from '../schueler/bruch.js';
@@ -98,6 +98,8 @@ export function falscheTeile(a, eingabe) {
     case 'bruch': { const e = pruefeBruch(a, eingabe); return !String(eingabe ?? '').trim() || e.richtig ? [] : [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     case 'faerben': { const e = pruefeFaerben(a, eingabe); return eingabe == null || e.richtig ? [] : [{ text: `${leseTeile(eingabe).length} Teile gefärbt`, erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     case 'streifenfaerben': { const e = pruefeStreifenFaerben(a, eingabe); return eingabe == null || e.richtig ? [] : [{ text: a.farben.map((f, i) => `${f.name} ${streifenAnzahlen(a, eingabe)[i]}`).join(', '), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
+    // Klasse 8, Kapitel 7 (ADR 0077): die fünf gesetzten Striche des Boxplots.
+    case 'boxplot': { const e = pruefeBoxplot(a, eingabe), w = leseBoxplot(eingabe); return eingabe == null || e.richtig ? [] : [{ text: w.map((x) => (x == null ? '–' : String(x).replace('.', ','))).join(' | '), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Klasse 6, Kapitel 4 (ADR 0047): periodische Dezimalzahl aus zwei Feldern.
     case 'periode': { const e = pruefePeriode(a, eingabe); const t = eingabe ? `${eingabe.vor ?? ''}${eingabe.periode ? ` Periode ${eingabe.periode}` : ''}` : ''; return !t.trim() || e.richtig ? [] : [{ text: t, erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Klasse 7, Kapitel 3 (ADR 0061): ein frei getippter Term.

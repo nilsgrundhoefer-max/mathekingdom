@@ -449,6 +449,18 @@ const KIND = {
   'prozent-als-grad': 'Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°.',
   'streifen-laenge-als-anteil': 'Du teilst die Länge im Streifen jetzt durch die ganze Länge.',
   'stichprobe-einseitig': 'Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen.',
+  // Klasse 8, Kapitel 7 „Daten“ (ADR 0077)
+  'quartil-zentralwert-mitgezaehlt': 'Du lässt den Zentralwert jetzt weg und bildest dann die zwei Hälften.',
+  'quartil-unsortiert': 'Du ordnest die Werte jetzt, bevor du die Quartile suchst.',
+  'quartile-vertauscht': 'Du hältst das untere und das obere Quartil jetzt auseinander.',
+  'quartilsabstand-spannweite': 'Du rechnest den Quartilsabstand jetzt mit den zwei Quartilen.',
+  'boxplot-laenge-anzahl': 'Du weißt jetzt: In jedem Stück vom Boxplot liegen etwa gleich viele Werte.',
+  'boxplot-strich-mittelwert': 'Du weißt jetzt: Der Strich in der Box ist der Zentralwert.',
+  'modalwert-haeufigkeit': 'Du nennst beim Modalwert jetzt den Wert selbst und nicht seine Anzahl.',
+  'klasse-grenze': 'Du ordnest einen Wert an der Grenze jetzt der richtigen Klasse zu.',
+  'bildsymbol-flaeche': 'Du vergleichst bei Bildsymbolen jetzt die Zahlen und nicht die Größe der Bilder.',
+  'diagramm-unpassend': 'Du wählst jetzt das Diagramm passend zur Frage.',
+  'skala-nicht-beachtet': 'Du liest jetzt bei jedem Diagramm zuerst die Zahlen an der Achse.',
   // Klasse 6, Kapitel 10 (ADR 0060)
   'hoehe-schraege-seite': 'Du nimmst jetzt die Höhe und nicht die schräge Seite.',
   'halbieren-vergessen': 'Du teilst im Dreieck und im Trapez jetzt am Ende durch 2.',
@@ -860,6 +872,18 @@ export const fehlvorstellungen = {
   'prozent-als-grad': fv('Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°).', 'Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°.'),
   'streifen-laenge-als-anteil': fv('Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist.', 'Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil.'),
   'stichprobe-einseitig': fv('Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein).', 'Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht.'),
+  // Klasse 8, Kapitel 7 „Daten“ (ADR 0077)
+  'quartil-zentralwert-mitgezaehlt': fv('Zählt bei ungerader Anzahl den Zentralwert zu beiden Hälften und bestimmt die Quartile aus zu großen Hälften.', 'Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Decke ihn ab und suche dann die Mitte links und die Mitte rechts.'),
+  'quartil-unsortiert': fv('Bestimmt die Quartile in der ungeordneten Liste.', 'Schreibe zuerst die Rangliste auf: alle Werte vom kleinsten bis zum größten. Erst dann teilst du in zwei Hälften.'),
+  'quartile-vertauscht': fv('Verwechselt das untere mit dem oberen Quartil.', 'Das untere Quartil gehört zur Hälfte mit den kleinen Werten, das obere zur Hälfte mit den großen Werten.'),
+  'quartilsabstand-spannweite': fv('Verwechselt den Quartilsabstand mit der Spannweite (Maximum minus Minimum statt oberes minus unteres Quartil).', 'Der Quartilsabstand ist oberes Quartil minus unteres Quartil. Im Boxplot ist das die Breite der Box, nicht die ganze Länge.'),
+  'boxplot-laenge-anzahl': fv('Schließt im Boxplot von der Länge eines Abschnitts auf die Anzahl der Werte (langes Stück = viele Werte).', 'In jedem der vier Stücke vom Boxplot liegt etwa ein Viertel der Werte. Ein langes Stück heißt nur: Die Werte liegen dort weit auseinander.'),
+  'boxplot-strich-mittelwert': fv('Hält den Strich in der Box für den Mittelwert.', 'Der Strich in der Box ist der Zentralwert: der Wert in der Mitte der Rangliste. Den Mittelwert zeigt ein Boxplot nicht.'),
+  'modalwert-haeufigkeit': fv('Gibt als Modalwert die Häufigkeit an statt des Werts, der am häufigsten vorkommt.', 'Der Modalwert ist der Wert, der am häufigsten vorkommt. Gefragt ist der Wert selbst, nicht wie oft er vorkommt.'),
+  'klasse-grenze': fv('Ordnet einen Wert an der Klassengrenze der falschen Klasse zu oder zählt ihn doppelt.', 'Lies die Grenzen der Klassen genau: Jeder Wert gehört in genau eine Klasse. Prüfe die Werte an den Grenzen einzeln.'),
+  'bildsymbol-flaeche': fv('Lässt sich von Bildsymbolen täuschen, die in Höhe und Breite wachsen: Der Unterschied wirkt viel größer, als die Zahlen sagen.', 'Ein Bild, das doppelt so hoch und doppelt so breit ist, bedeckt die vierfache Fläche. Vergleiche die Zahlen unter den Bildern.'),
+  'diagramm-unpassend': fv('Wählt eine Diagrammart, die nicht zur Frage passt (Kreisdiagramm für einen Verlauf, Liniendiagramm für Anteile oder für Namen ohne Reihenfolge).', 'Überlege, was gezeigt werden soll: Anteile an einem Ganzen im Kreisdiagramm, ein Verlauf über die Zeit im Liniendiagramm, ein Vergleich im Säulendiagramm.'),
+  'skala-nicht-beachtet': fv('Vergleicht zwei Diagramme mit verschiedenen Achsen nur nach der Höhe der Säulen oder Linien.', 'Die beiden Diagramme haben verschiedene Achsen. Lies in jedem Diagramm die Zahl ab und vergleiche dann die Zahlen.'),
   // Klasse 6, Kapitel 10 (ADR 0060)
   'hoehe-schraege-seite': fv('Rechnet mit der schrägen Seite statt mit der Höhe.', 'Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht.'),
   'halbieren-vergessen': fv('Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht).', 'Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2.'),
@@ -1434,10 +1458,10 @@ export const KOMPETENZEN = {
 };
 // Lernziele, deren Aufgaben im Kern eine andere Kompetenz als das Rechnen verlangen.
 const KOMPETENZ_LERNZIEL = {
-  kommunizieren: ['8.6.1-P1', '8.6.1-P2', '8.6.2-N1', '8.6.2-N2', '8.6.4-S1', '8.6.4-S2', '7.8.1-Z1', '7.8.3-N1', '7.7.6-D1', '7.7.6-D2', '7.7.X1-B1', '7.6.5-D1', '6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
-  modellieren: ['8.6.3-O2', '8.6.5-V2', '7.8.1-Z2', '7.7.3-S2', '7.7.4-W2', '7.7.X2-A1', '7.6.2-R2', '7.6.X1-S1', '7.6.4-U1', '7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
+  kommunizieren: ['8.7.X1-S1', '8.7.2-V1', '8.7.4-B1', '8.7.4-B2', '8.6.1-P1', '8.6.1-P2', '8.6.2-N1', '8.6.2-N2', '8.6.4-S1', '8.6.4-S2', '7.8.1-Z1', '7.8.3-N1', '7.7.6-D1', '7.7.6-D2', '7.7.X1-B1', '7.6.5-D1', '6.7.1-D1', '6.7.1-D2', '6.7.5-S1', '6.7.5-S2', '6.6.2-W1', '6.3.1-Q1', '6.3.2-S1', '6.3.2-S2', '6.3.3-A1', '6.3.3-A2', '6.3.4-P1', '6.3.5-Y1', '6.3.6-R1', '7.1.1-Z1', '7.1.X1-K1', '7.1.X2-W1', '6.1.1-B1', '6.1.6-Z1', '6.1.6-Z2', '5.9.1-B1', '5.9.1-B2', '5.9.3-K1', '5.5.1-B1', '5.5.2-S1', '5.5.3-P1', '5.5.4-K1', '5.5.7-V1', '5.5.8-V2', '5.5.9-V3', '5.2.1-N1', '5.2.1-N3', '5.2.2-B1', '5.2.5-Z1', '5.2.5-Z2', '5.2.X1-X1', '5.2.X1-X2', '5.1.1-H1', '5.1.1-H2', '5.1.2-L1', '5.1.2-L2', '5.1.3-Z1', '5.1.3-Z2', '5.3.2-A1', '5.3.3-S1', '5.4.2-M1', '5.4.5-D1', '5.4.4-P1', '5.7.1-R1', '5.7.2-V1', '5.7.3-A1', '5.7.X1-N1', '5.7.X2-D1'],
+  modellieren: ['8.7.1-D1', '8.6.3-O2', '8.6.5-V2', '7.8.1-Z2', '7.7.3-S2', '7.7.4-W2', '7.7.X2-A1', '7.6.2-R2', '7.6.X1-S1', '7.6.4-U1', '7.4.4-S1', '7.4.4-S2', '7.3.1-V1', '6.7.6-R2', '6.7.8-U1', '6.6.1-O2', '6.6.4-V2', '7.1.X3-C1', '7.1.X4-B1', '6.2.3-V2', '6.2.4-T2', '6.2.5-P2', '6.2.6-D2', '6.1.5-T2', '5.9.2-T2', '5.6.1-S1', '5.6.1-S2', '5.6.7-A1', '5.6.7-A2', '5.6.X1-X1', '5.6.6-K1', '5.6.6-K2', '5.2.4-S1', '5.1.4-V1', '5.1.5-U1', '5.3.2-A5', '5.3.3-S5', '5.4.2-M5', '5.4.5-D6', '5.3.4-B2', '5.4.6-T3'],
   'probleme-loesen': ['8.6.X1-K1', '8.6.X2-G1', '7.8.X1-K1', '6.3.8-K1', '6.3.8-K2', '5.4.X1-Z1'],
-  argumentieren: ['7.8.2-L2', '7.8.3-N2', '7.7.2-V1', '7.7.5-R2', '7.6.1-P1', '7.6.3-A1', '7.6.4-U2', '7.6.5-D2', '6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
+  argumentieren: ['8.7.2-V2', '7.8.2-L2', '7.8.3-N2', '7.7.2-V1', '7.7.5-R2', '7.6.1-P1', '7.6.3-A1', '7.6.4-U2', '7.6.5-D2', '6.7.2-P1', '6.7.7-A1', '6.7.8-U2', '7.1.2-V1', '6.1.4-V2', '5.9.1-B3', '5.5.9-V4', '5.2.3-R2', '5.2.4-S2', '5.1.4-V2', '5.4.X1-Z2'],
 };
 // Nachweisarten, die eine echte Suche oder ein Knobeln verlangen (Ziffernrätsel, größte Zahl, Zahlen zwischen …).
 const KNOBELN = new Set(['alleQuader', 'extrem', 'extremzahlen', 'ziffern', 'kombination', 'paarsumme', 'gleichungen', 'zwischen', 'kleinsteDifferenz', 'ersteUnterschreitung',
