@@ -150091,6 +150091,3189 @@
      ]
     }
    ]
+  },
+  {
+   "id": "8.6.5-V1-F-01",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "In der Grundfläche ist jedes Kästchen 1 cm² groß.\nErgänze die Zahlen.\nGrundfläche: {{g}} cm²\nVolumen: {{g2}} cm² · 6 cm = {{v}} cm³",
+   "luecken": {
+    "g": {
+     "loesung": 10,
+     "typischeFehler": [
+      {
+       "wert": 14,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 10,
+     "typischeFehler": []
+    },
+    "v": {
+     "loesung": 60,
+     "typischeFehler": [
+      {
+       "wert": 16,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 104,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Zähle die Kästchen in der Grundfläche. Nimm die Zahl mal die Körperhöhe.",
+    "beispiel": "6 Kästchen und Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Zähle zuerst die Kästchen in einer Reihe und dann die Reihen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "karo": true,
+    "masse": [
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "bild",
+     "was": "grund",
+     "wert": "10 cm²"
+    },
+    "10 cm² · 6 cm = 60 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "60 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-F-02",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Das Dreieck ist halb so groß wie ein Rechteck.\nErgänze die Zahlen.\nGrundfläche: 6 cm · 8 cm : 2 = {{g}} cm²\nVolumen: {{g2}} cm² · 5 cm = {{v}} cm³",
+   "luecken": {
+    "g": {
+     "loesung": 24,
+     "typischeFehler": [
+      {
+       "wert": 48,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 24,
+     "typischeFehler": []
+    },
+    "v": {
+     "loesung": 120,
+     "typischeFehler": [
+      {
+       "wert": 240,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      },
+      {
+       "wert": 29,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "10 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 8 cm : 2 = 24 cm²",
+    "24 cm² · 5 cm = 120 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "120 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-F-03",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Die Grundfläche von dem Prisma ist 12 cm² groß.\nBerechne das Volumen.",
+   "groesse": "volumen",
+   "loesung": 84000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 19000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 12000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "12 cm² · 7 cm = 84 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "84 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-F-04",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche.\nKreuze die richtige Rechnung für das Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "4 cm + 3 cm + 7 cm = 14 cm",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "4 cm · 3 cm · 7 cm = 84 cm³",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "4 cm · 3 cm : 2 · 7 cm = 42 cm³",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "3 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "4 cm · 3 cm : 2 = 6 cm²",
+    "6 cm² · 7 cm = 42 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "42 cm³"
+    },
+    {
+     "art": "wert",
+     "wert": "42 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-F-05",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Ein Wassertrog hat die Form von einem Prisma.\nErgänze die Zahlen.\nGrundfläche: 3 dm · 2 dm = {{g}} dm²\nVolumen: {{g2}} dm² · 3 dm = {{v}} dm³",
+   "luecken": {
+    "g": {
+     "loesung": 6,
+     "typischeFehler": [
+      {
+       "wert": 10,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 6,
+     "typischeFehler": []
+    },
+    "v": {
+     "loesung": 18,
+     "typischeFehler": [
+      {
+       "wert": 9,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": 42,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 3,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "3 dm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "2 dm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "3 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "3 dm · 2 dm = 6 dm²",
+    "6 dm² · 3 dm = 18 dm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "18 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-F-06",
+   "lernziel": "8.6.5-V1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Alle drei Prismen sind gleich hoch.\nJedes Kästchen in der Grundfläche ist 1 cm² groß.\nKreuze das Prisma mit dem größten Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "E",
+        "t": "5 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "B",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "5 cm"
+       }
+      ]
+     }
+    },
+    {
+     "text": "C",
+     "richtig": true,
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "h": 5,
+      "einheit": "cm",
+      "karo": true,
+      "masse": [
+       {
+        "von": "B",
+        "bis": "F",
+        "t": "5 cm"
+       }
+      ]
+     }
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe entscheidet die Grundfläche.",
+    "beispiel": "Das Prisma mit den meisten Kästchen in der Grundfläche hat das größte Volumen.",
+    "loesungsschritt": "Zähle bei jedem Prisma die Kästchen in der Grundfläche."
+   },
+   "nachweis": [
+    {
+     "art": "karten",
+     "was": "volumen",
+     "regel": "max"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-01",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Das Prisma hat ein rechtwinkliges Dreieck als Grundfläche.\nBerechne das Volumen.\nWähle auch die passende Einheit.",
+   "groesse": "volumen",
+   "loesung": 1152000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 2304000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 768000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 96000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "beispiel": "G = 6 cm² und h_K = 5 cm: V = 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      0,
+      12
+     ]
+    ],
+    "h": 12,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "16 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "20 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "12 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "12 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "16 cm · 12 cm : 2 = 96 cm²",
+    "96 cm² · 12 cm = 1152 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "1152 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-02",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Die gestrichelte Linie ist die Höhe h im Dreieck.\nBerechne das Volumen von dem Prisma.\nWähle auch die passende Einheit.",
+   "groesse": "volumen",
+   "loesung": 120000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 240000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 48000,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "wert": 184000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 12000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "beispiel": "G = 6 cm² und h_K = 5 cm: V = 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 10,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "10 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 4 cm : 2 = 12 cm²",
+    "12 cm² · 10 cm = 120 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "120 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-03",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Eine Säule ist 4 dm hoch.\nIhre Grundfläche ist ein Rechteck mit 3 dm und 8 dm.\nBerechne ihr Volumen.\nWähle auch die passende Einheit.",
+   "groesse": "volumen",
+   "loesung": 96000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 136000000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 24000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "beispiel": "G = 6 cm² und h_K = 5 cm: V = 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "dm³"
+   ],
+   "nachweis": [
+    "3 dm · 8 dm = 24 dm²",
+    "24 dm² · 4 dm = 96 dm³",
+    {
+     "art": "prisma",
+     "grund": {
+      "form": "rechteck",
+      "a": "3 dm",
+      "b": "8 dm"
+     },
+     "h": "4 dm",
+     "was": "V",
+     "wert": "96 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-04",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Berechne Schritt für Schritt.\nGrundfläche: G = {{g}} cm²\nVolumen: V = G · h_K = {{v}} cm³",
+   "luecken": {
+    "g": {
+     "loesung": 24,
+     "typischeFehler": [
+      {
+       "wert": 48,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      }
+     ]
+    },
+    "v": {
+     "loesung": 144,
+     "typischeFehler": [
+      {
+       "wert": 288,
+       "fehlvorstellung": "prisma-dreieck-halb"
+      },
+      {
+       "wert": 192,
+       "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "beispiel": "G = 6 cm² und h_K = 5 cm: V = 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "10 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 8 cm : 2 = 24 cm²",
+    "24 cm² · 6 cm = 144 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "144 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-05",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Lena rechnet für das Volumen: 12 cm² · 3 cm = 36 cm³.\nBeurteile die Rechnung.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch.\nRichtig ist 12 cm² + 6 cm.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Stimmt.\nGrundfläche mal Höhe ergibt das Volumen.",
+     "richtig": false,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "text": "Falsch.\n3 cm ist die Höhe im Dreieck.\nRichtig ist 12 cm² · 6 cm = 72 cm³.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Im Bild gibt es zwei Höhen: die Höhe h im Dreieck und die Körperhöhe h_K.",
+    "beispiel": "Für das Volumen brauchst du die Körperhöhe h_K.",
+    "loesungsschritt": "Die Körperhöhe steht an einer Kante zwischen den Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "h": 6,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       4,
+       3
+      ],
+      "bis": [
+       4,
+       0
+      ],
+      "t": "3 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "6 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "8 cm · 3 cm : 2 = 12 cm²",
+    "12 cm² · 6 cm = 72 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "72 cm³"
+    },
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-G-06",
+   "lernziel": "8.6.5-V1",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Ole rechnet für das Volumen: 16 cm · 12 cm · 7 cm = 1344 cm³.\nKreuze die Erklärung für den Fehler an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Es fehlt die dritte Seite vom Dreieck.",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "text": "Die Rechnung stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "Die Grundfläche ist ein Dreieck.\nEs fehlt „: 2“.\nRichtig sind 672 cm³.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Welche Form hat die Grundfläche?",
+    "beispiel": "Dreieck: G = g · h : 2.",
+    "loesungsschritt": "Vergleiche die Rechnung mit der Formel für die Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      0,
+      12
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "16 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "20 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "12 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "7 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "16 cm · 12 cm : 2 = 96 cm²",
+    "96 cm² · 7 cm = 672 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "672 cm³"
+    },
+    {
+     "art": "frei",
+     "grund": "Die Grundfläche ist ein Dreieck"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-01",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Die Grundfläche von dem Prisma ist ein Trapez.\nBerechne das Volumen.",
+   "groesse": "volumen",
+   "loesung": 135000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 270000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 171000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 18000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 7.5,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "3 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "7,5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "(6 cm + 3 cm) · 4 cm : 2 = 18 cm²",
+    "18 cm² · 7,5 cm = 135 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "135 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-02",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Die Grundfläche von dem Prisma ist ein Parallelogramm.\nBerechne das Volumen.",
+   "groesse": "volumen",
+   "loesung": 90000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 80000,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "wert": 130000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 20000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 4.5,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm",
+      "innen": true
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "4,5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "5 cm · 4 cm = 20 cm²",
+    "20 cm² · 4,5 cm = 90 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "90 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-03",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Ein Keil hat ein rechtwinkliges Dreieck als Grundfläche.\nBerechne sein Volumen.",
+   "groesse": "volumen",
+   "loesung": 60000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 120000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 45000,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "wert": 135000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 7500,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      2.5,
+      0
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "h": 8,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "2,5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "6,5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "8 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "2,5 cm · 6 cm : 2 = 7,5 cm²",
+    "7,5 cm² · 8 cm = 60 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "60 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-04",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Ein Dachboden ist 8,5 m lang.\nSein Querschnitt ist ein Dreieck mit der Grundseite 8 m und der Höhe 3 m.\nBerechne das Volumen von dem Dachboden.",
+   "groesse": "volumen",
+   "loesung": 102000000000,
+   "einheit": "m³",
+   "typischeFehler": [
+    {
+     "wert": 204000000000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 36000000000,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "wert": 177000000000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 12000000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "loesungsschritt": "Berechne zuerst den Flächeninhalt G der Grundfläche."
+   },
+   "einheiten": [
+    "m",
+    "m²",
+    "m³"
+   ],
+   "nachweis": [
+    "8 m · 3 m : 2 = 12 m²",
+    "12 m² · 8,5 m = 102 m³"
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-05",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Ein Prisma hat als Grundfläche ein Rechteck mit den Seiten 5 cm und 4 cm.\nDie Körperhöhe ist 1,5 dm.\nBerechne das Volumen in Kubikzentimetern.",
+   "groesse": "volumen",
+   "loesung": 300000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 30000,
+     "fehlvorstellung": "einheiten-nicht-angeglichen"
+    },
+    {
+     "wert": 310000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 20000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Wandle zuerst alle Längen in dieselbe Einheit um.",
+    "loesungsschritt": "1,5 dm = 15 cm."
+   },
+   "einheiten": [
+    "cm³",
+    "dm³",
+    "cm²",
+    "dm²"
+   ],
+   "verlangt": true,
+   "nachweis": [
+    "1,5 dm = 15 cm",
+    "5 cm · 4 cm = 20 cm²",
+    "20 cm² · 15 cm = 300 cm³"
+   ]
+  },
+  {
+   "id": "8.6.5-V1-M-06",
+   "lernziel": "8.6.5-V1",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Prisma A hat als Grundfläche ein Dreieck mit der Grundseite 6 cm und der Höhe 4 cm.\nPrisma B hat als Grundfläche ein Rechteck mit den Seiten 6 cm und 3 cm.\nBeide Prismen haben die Körperhöhe 9 cm.\nKreuze an, welches Prisma das größere Volumen hat.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Prisma A",
+     "richtig": false
+    },
+    {
+     "text": "Beide haben dasselbe Volumen.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Das kann man nicht entscheiden.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "text": "Prisma B",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bei gleicher Körperhöhe entscheidet die Grundfläche.",
+    "loesungsschritt": "Berechne beide Grundflächen und vergleiche."
+   },
+   "nachweis": [
+    "6 cm · 4 cm : 2 = 12 cm²",
+    "12 cm² · 9 cm = 108 cm³",
+    "6 cm · 3 cm = 18 cm²",
+    "18 cm² · 9 cm = 162 cm³",
+    {
+     "art": "vergleich",
+     "links": "108 cm³",
+     "rechts": "162 cm³",
+     "wenn": {
+      "groesser": "Prisma A",
+      "kleiner": "Prisma B",
+      "gleich": "Beide haben dasselbe Volumen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-01",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat die Grundfläche 12 cm² und die Körperhöhe 3 cm.\nAli sagt: „Wenn ich die Körperhöhe verdopple, verdoppelt sich auch das Volumen.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch. Das Volumen wird viermal so groß: 144 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "text": "Stimmt. Aus 36 cm³ werden 72 cm³.",
+     "richtig": true
+    },
+    {
+     "text": "Falsch. Das Volumen hängt nur von der Grundfläche ab.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Falsch. Das Volumen wächst nur um 3 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne das Volumen vorher und nachher aus."
+   },
+   "nachweis": [
+    "12 cm² · 3 cm = 36 cm³",
+    "2 · 3 cm = 6 cm",
+    "12 cm² · 6 cm = 72 cm³",
+    {
+     "art": "urteil",
+     "stimmt": true
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-02",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat als Grundfläche ein Rechteck mit den Seiten 2 cm und 5 cm. Die Körperhöhe ist 5 cm.\nAli verdoppelt beide Seiten vom Rechteck und sagt: „Jetzt ist das Volumen doppelt so groß.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch. Das Volumen wird achtmal so groß: 400 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "text": "Falsch. Die Grundfläche wird viermal so groß. Aus 50 cm³ werden 200 cm³.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. Aus 50 cm³ werden 100 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
+     "text": "Falsch. Das Volumen bleibt gleich, weil die Körperhöhe gleich bleibt.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne die Grundfläche vorher und nachher aus."
+   },
+   "nachweis": [
+    "2 cm · 5 cm · 5 cm = 50 cm³",
+    "2 · 2 cm = 4 cm",
+    "2 · 5 cm = 10 cm",
+    "4 cm · 10 cm · 5 cm = 200 cm³",
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-03",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat als Grundfläche ein Dreieck mit der Grundseite 4 cm und der Höhe 3 cm. Die Körperhöhe ist 3 dm.\nPaul rechnet: 4 · 3 : 2 · 3 = 18. Paul schreibt: V = 18 cm³.\nKreuze die Erklärung für den Fehler an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Die Rechnung stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "einheiten-nicht-angeglichen"
+    },
+    {
+     "text": "Die Körperhöhe muss zuerst in Zentimeter umgewandelt werden. Richtig sind 180 cm³.",
+     "richtig": true
+    },
+    {
+     "text": "„: 2“ ist falsch. Richtig sind 36 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "Es fehlt nur die Einheit. Richtig sind 18 dm³.",
+     "richtig": false,
+     "fehlvorstellung": "einheiten-nicht-angeglichen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Prüfe die Einheiten: Stehen alle Längen in derselben Einheit?"
+   },
+   "nachweis": [
+    "3 dm = 30 cm",
+    "4 cm · 3 cm : 2 = 6 cm²",
+    "6 cm² · 30 cm = 180 cm³",
+    {
+     "art": "frei",
+     "grund": "Die Längen stehen in verschiedenen Einheiten"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-04",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat als Grundfläche ein rechtwinkliges Dreieck. Die zwei kurzen Seiten heißen a und b, die lange Seite heißt c.\nKreuze den Term für das Volumen an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "a · c : 2 · h_K",
+     "richtig": false,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    },
+    {
+     "text": "a · b : 2 + h_K",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "a · b : 2 · h_K",
+     "richtig": true
+    },
+    {
+     "text": "(a + b + c) · h_K",
+     "richtig": false,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "text": "a · b · h_K",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Schreibe zuerst den Term für die Grundfläche auf."
+   },
+   "nachweis": [
+    {
+     "art": "frei",
+     "grund": "V = G · h_K mit G = a · b : 2"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-05",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "groesse",
+   "text": "Ein Pflanzkasten hat ein Trapez als Grundfläche.\nBerechne, wie viel Erde hineinpasst.",
+   "groesse": "volumen",
+   "loesung": 192000000,
+   "einheit": "dm³",
+   "typischeFehler": [
+    {
+     "wert": 216000000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 384000000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 24000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für jedes Prisma gilt: V = G · h_K.",
+    "loesungsschritt": "Erster Schritt: (7,5 dm + 4,5 dm) · 4 dm : 2 = 24 dm²."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "dm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      7.5,
+      0
+     ],
+     [
+      4.5,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 8,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "7,5 dm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 dm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "4,5 dm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "4 dm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "8 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "(7,5 dm + 4,5 dm) · 4 dm : 2 = 24 dm²",
+    "24 dm² · 8 dm = 192 dm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "192 dm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V1-E-06",
+   "lernziel": "8.6.5-V1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Prisma A hat als Grundfläche ein Dreieck mit der Grundseite 12 cm und der Höhe 4 cm.\nPrisma B hat als Grundfläche ein Rechteck mit den Seiten 12 cm und 2 cm.\nBeide Prismen haben die Körperhöhe 5 cm.\nKreuze an, welches Prisma das größere Volumen hat.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Prisma A",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "Beide haben dasselbe Volumen.",
+     "richtig": true
+    },
+    {
+     "text": "Prisma B",
+     "richtig": false,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "text": "Das kann man ohne die Seiten vom Dreieck nicht entscheiden.",
+     "richtig": false,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Vergleiche die Grundflächen."
+   },
+   "nachweis": [
+    "12 cm · 4 cm : 2 = 24 cm²",
+    "24 cm² · 5 cm = 120 cm³",
+    "12 cm · 2 cm = 24 cm²",
+    "24 cm² · 5 cm = 120 cm³",
+    {
+     "art": "vergleich",
+     "links": "120 cm³",
+     "rechts": "120 cm³",
+     "wenn": {
+      "groesser": "Prisma A",
+      "kleiner": "Prisma B",
+      "gleich": "Beide haben dasselbe Volumen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-01",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Das Prisma hat das Volumen 42 cm³.\nSeine Grundfläche ist 6 cm² groß.\nBerechne die Körperhöhe.",
+   "groesse": "laenge",
+   "loesung": 70,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 360,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 2520,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Volumen ist Grundfläche mal Körperhöhe. Rückwärts teilst du.",
+    "beispiel": "60 cm³ und 12 cm²: 60 : 12 = 5. Die Körperhöhe ist 5 cm.",
+    "loesungsschritt": "Teile das Volumen durch die Grundfläche."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 7,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    "42 cm³ : 6 cm² = 7 cm",
+    {
+     "art": "bild",
+     "was": "koerperhoehe",
+     "wert": "7 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-02",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Eine Rampe aus Erde hat die Form von einem Prisma.\nDie Fläche vorn ist 24 m² groß.\nBerechne das Volumen von der Rampe.",
+   "groesse": "volumen",
+   "loesung": 96000000000,
+   "einheit": "m³",
+   "typischeFehler": [
+    {
+     "wert": 28000000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 192000000000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "h": 4,
+    "einheit": "m",
+    "masse": [
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "4 m"
+     }
+    ]
+   },
+   "nachweis": [
+    "24 m² · 4 m = 96 m³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "96 m³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-03",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "auswahl",
+   "text": "Das Prisma hat das Volumen 75 cm³ und die Grundfläche 15 cm².\nKreuze die richtige Rechnung für die Körperhöhe an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "75 − 15 = 60",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "75 cm³ : 15 cm² = 5 cm",
+     "richtig": true
+    },
+    {
+     "text": "75 · 15 = 1125",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rückwärts wird aus Malnehmen Teilen.",
+    "beispiel": "12 · 5 = 60, also 60 : 12 = 5.",
+    "loesungsschritt": "Suche die Rechnung mit dem Geteilt-Zeichen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    "75 cm³ : 15 cm² = 5 cm",
+    {
+     "art": "bild",
+     "was": "koerperhoehe",
+     "wert": "5 cm"
+    },
+    {
+     "art": "wert",
+     "wert": "5 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-04",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "luecken",
+   "text": "Das Prisma hat das Volumen 60 cm³.\nIn der Grundfläche ist jedes Kästchen 1 cm² groß.\nErgänze die Zahlen.\nGrundfläche: {{g}} cm²\nKörperhöhe: 60 cm³ : {{g2}} cm² = {{h}} cm",
+   "luecken": {
+    "g": {
+     "loesung": 20,
+     "typischeFehler": [
+      {
+       "wert": 18,
+       "fehlvorstellung": "umfang-flaeche-verwechselt"
+      }
+     ]
+    },
+    "g2": {
+     "loesung": 20,
+     "typischeFehler": []
+    },
+    "h": {
+     "loesung": 3,
+     "typischeFehler": [
+      {
+       "wert": 40,
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Zähle zuerst die Kästchen in der Grundfläche. Teile dann das Volumen durch diese Zahl.",
+    "beispiel": "60 cm³ und 12 Kästchen: 60 : 12 = 5.",
+    "loesungsschritt": "Zähle die Kästchen in einer Reihe und die Reihen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 3,
+    "einheit": "cm",
+    "karo": true
+   },
+   "nachweis": [
+    {
+     "art": "bild",
+     "was": "grund",
+     "wert": "20 cm²"
+    },
+    "60 cm³ : 20 cm² = 3 cm",
+    {
+     "art": "bild",
+     "was": "koerperhoehe",
+     "wert": "3 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-05",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Eine Schachtel hat die Form von einem Prisma.\nDie Grundfläche ist ein Rechteck.\nBerechne das Volumen von der Schachtel.",
+   "groesse": "volumen",
+   "loesung": 60000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 104000,
+     "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+    },
+    {
+     "wert": 30000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne zuerst die Grundfläche aus. Nimm sie dann mal die Körperhöhe.",
+    "beispiel": "Grundfläche 6 cm², Körperhöhe 5 cm: 6 cm² · 5 cm = 30 cm³.",
+    "loesungsschritt": "Die Körperhöhe ist die Kante zwischen den zwei Grundflächen."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "2 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 5 cm = 30 cm²",
+    "30 cm² · 2 cm = 60 cm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "60 cm³"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-F-06",
+   "lernziel": "8.6.5-V2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Das Prisma hat das Volumen 120 cm³.\nBerechne den Flächeninhalt von der Grundfläche.",
+   "groesse": "flaeche",
+   "loesung": 2400,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 11500,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 60000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Volumen ist Grundfläche mal Körperhöhe. Rückwärts teilst du.",
+    "beispiel": "30 cm³ und Körperhöhe 5 cm: 30 : 5 = 6. Die Grundfläche ist 6 cm² groß.",
+    "loesungsschritt": "Teile das Volumen durch die Körperhöhe."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "120 cm³ : 5 cm = 24 cm²",
+    {
+     "art": "bild",
+     "was": "grund",
+     "wert": "24 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-01",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Prisma hat das Volumen 150 cm³.\nSeine Grundfläche ist 30 cm² groß.\nBerechne die Körperhöhe.\nWähle auch die passende Einheit.",
+   "groesse": "laenge",
+   "loesung": 50,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 1200,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rückwärts teilst du: h_K = V : G und G = V : h_K.",
+    "beispiel": "V = 60 cm³ und G = 12 cm²: h_K = 60 cm³ : 12 cm² = 5 cm.",
+    "loesungsschritt": "Überlege zuerst, welche zwei Größen du kennst."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "150 cm³ : 30 cm² = 5 cm"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-02",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Das Prisma hat das Volumen 486 cm³.\nBerechne den Flächeninhalt G der Grundfläche.\nWähle auch die passende Einheit.",
+   "groesse": "flaeche",
+   "loesung": 5400,
+   "einheit": "cm²",
+   "typischeFehler": [
+    {
+     "wert": 47700,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 10800,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rückwärts teilst du: h_K = V : G und G = V : h_K.",
+    "beispiel": "V = 60 cm³ und G = 12 cm²: h_K = 60 cm³ : 12 cm² = 5 cm.",
+    "loesungsschritt": "Überlege zuerst, welche zwei Größen du kennst."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "h": 9,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "9 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "486 cm³ : 9 cm = 54 cm²",
+    {
+     "art": "bild",
+     "was": "grund",
+     "wert": "54 cm²"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-03",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Aquarium hat die Form von einem Prisma.\nBerechne, wie viele Liter Wasser hineinpassen.",
+   "groesse": "volumen",
+   "loesung": 20000000,
+   "einheit": "l",
+   "typischeFehler": [
+    {
+     "wert": 2000000,
+     "fehlvorstellung": "umrechnungszahl"
+    },
+    {
+     "wert": 10000000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für Liter rechnest du in Dezimetern: 1 dm³ = 1 l.",
+    "beispiel": "Ein Becken mit 4 dm · 3 dm · 2 dm = 24 dm³ fasst 24 l.",
+    "loesungsschritt": "Berechne zuerst das Volumen in Kubikdezimetern."
+   },
+   "einheiten": [
+    "l",
+    "dm²",
+    "dm"
+   ],
+   "verlangt": true,
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 2,
+    "einheit": "dm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 dm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "2 dm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "2 dm"
+     }
+    ]
+   },
+   "nachweis": [
+    "5 dm · 2 dm = 10 dm²",
+    "10 dm² · 2 dm = 20 dm³",
+    {
+     "art": "bild",
+     "was": "volumen",
+     "wert": "20 dm³"
+    },
+    "20 dm³ = 20 l"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-04",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "luecken",
+   "text": "1 dm³ ist genauso viel wie 1 l.\nErgänze die Zahlen.\n9 dm³ = {{a}} l\n37 l = {{b}} dm³\n2 l = {{c}} cm³",
+   "luecken": {
+    "a": {
+     "loesung": 9,
+     "typischeFehler": [
+      {
+       "wert": 9000,
+       "fehlvorstellung": "umrechnungszahl"
+      }
+     ]
+    },
+    "b": {
+     "loesung": 37,
+     "typischeFehler": [
+      {
+       "wert": 37000,
+       "fehlvorstellung": "umrechnungszahl"
+      }
+     ]
+    },
+    "c": {
+     "loesung": 2000,
+     "typischeFehler": [
+      {
+       "wert": 2,
+       "fehlvorstellung": "umrechnungszahl"
+      },
+      {
+       "wert": 200,
+       "fehlvorstellung": "umrechnungszahl"
+      },
+      {
+       "wert": 20,
+       "fehlvorstellung": "umrechnungszahl"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "1 dm³ = 1 l und 1 dm³ = 1000 cm³.",
+    "beispiel": "3 dm³ = 3 l. 3 l = 3000 cm³.",
+    "loesungsschritt": "Bei dm³ und l bleibt die Zahl gleich."
+   },
+   "nachweis": [
+    "9 dm³ = 9 l",
+    "37 l = 37 dm³",
+    "2 l = 2000 cm³"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-05",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Eine Kerze hat ein Dreieck als Grundfläche.\nFür die Kerze werden 120 cm³ Wachs gebraucht.\nBerechne die Körperhöhe von der Kerze.\nWähle auch die passende Einheit.",
+   "groesse": "laenge",
+   "loesung": 100,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 50,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 300,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rückwärts teilst du: h_K = V : G und G = V : h_K.",
+    "beispiel": "V = 60 cm³ und G = 12 cm²: h_K = 60 cm³ : 12 cm² = 5 cm.",
+    "loesungsschritt": "Überlege zuerst, welche zwei Größen du kennst."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 10,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "6 cm · 4 cm : 2 = 12 cm²",
+    "120 cm³ : 12 cm² = 10 cm",
+    {
+     "art": "bild",
+     "was": "koerperhoehe",
+     "wert": "10 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-G-06",
+   "lernziel": "8.6.5-V2",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "In eine Vase passen 12 l Wasser.\nDie Vase ist ein Prisma mit der Grundfläche 6 dm².\nBerechne die Körperhöhe von der Vase.\nWähle auch die passende Einheit.",
+   "groesse": "laenge",
+   "loesung": 200,
+   "einheit": "dm",
+   "typischeFehler": [
+    {
+     "wert": 600,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 7200,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für Liter rechnest du in Dezimetern: 1 dm³ = 1 l.",
+    "beispiel": "Ein Becken mit 4 dm · 3 dm · 2 dm = 24 dm³ fasst 24 l.",
+    "loesungsschritt": "Berechne zuerst das Volumen in Kubikdezimetern."
+   },
+   "einheiten": [
+    "dm",
+    "dm²",
+    "l"
+   ],
+   "nachweis": [
+    "12 l = 12 dm³",
+    "12 dm³ : 6 dm² = 2 dm"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-M-01",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Schwimmbecken wird von einer Seite zur anderen gleichmäßig tiefer.\nSein Querschnitt ist ein Trapez: Die parallelen Seiten sind 1,2 m und 2,2 m lang, die Höhe im Trapez ist 10 m.\nDas Becken ist 5 m breit. Das ist die Körperhöhe.\nBerechne, wie viele Liter Wasser in das Becken passen.\nIm Heft: Schreibe deinen Rechenweg auf.",
+   "groesse": "volumen",
+   "loesung": 85000000000,
+   "einheit": "l",
+   "typischeFehler": [
+    {
+     "wert": 85000000,
+     "fehlvorstellung": "umrechnungszahl"
+    },
+    {
+     "wert": 170000000000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 110000000000,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst das Volumen in Kubikmetern. 1 m³ = 1000 l.",
+    "loesungsschritt": "Trapez: G = (a + c) · h : 2."
+   },
+   "einheiten": [
+    "l",
+    "m³",
+    "m²",
+    "dm³"
+   ],
+   "verlangt": true,
+   "nachweis": [
+    "(1,2 m + 2,2 m) · 10 m : 2 = 17 m²",
+    "17 m² · 5 m = 85 m³",
+    "85 m³ = 85 000 l"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.5-V2-M-02",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Eine Dachrinne hat als Querschnitt ein Trapez: Die parallelen Seiten sind 12 cm und 8 cm lang, die Höhe ist 4 cm.\nDie Dachrinne ist 5 m lang.\nBerechne, wie viele Liter Wasser in die volle Dachrinne passen.",
+   "groesse": "volumen",
+   "loesung": 20000000,
+   "einheit": "l",
+   "typischeFehler": [
+    {
+     "wert": 200000,
+     "fehlvorstellung": "einheiten-nicht-angeglichen"
+    },
+    {
+     "wert": 40000000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 20000,
+     "fehlvorstellung": "umrechnungszahl"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Wandle die Länge in Zentimeter um. 1000 cm³ = 1 l.",
+    "loesungsschritt": "5 m = 500 cm."
+   },
+   "einheiten": [
+    "l",
+    "cm³",
+    "ml",
+    "cm²"
+   ],
+   "verlangt": true,
+   "nachweis": [
+    "5 m = 500 cm",
+    "(12 cm + 8 cm) · 4 cm : 2 = 40 cm²",
+    "40 cm² · 500 cm = 20000 cm³",
+    "20000 cm³ = 20 l"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-M-03",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Das Prisma hat das Volumen 288 cm³.\nSeine Grundfläche ist ein Trapez.\nBerechne die Körperhöhe.",
+   "groesse": "laenge",
+   "loesung": 120,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 60,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 72,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rückwärts teilst du: h_K = V : G und G = V : h_K.",
+    "loesungsschritt": "Überlege zuerst, welche zwei Größen du kennst."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 12,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "9 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "3 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    "(9 cm + 3 cm) · 4 cm : 2 = 24 cm²",
+    "288 cm³ : 24 cm² = 12 cm",
+    {
+     "art": "bild",
+     "was": "koerperhoehe",
+     "wert": "12 cm"
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-M-04",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "zahl",
+   "text": "Für einen Graben vor der Burg wird Erde ausgehoben. Der Querschnitt ist 4,5 m² groß, der Graben ist 12 m lang.\nEin Wagen kann 6 m³ Erde laden.\nBerechne, wie oft der Wagen fahren muss.",
+   "loesung": 9,
+   "typischeFehler": [
+    {
+     "wert": 54,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 324,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst das Volumen von dem Graben.",
+    "loesungsschritt": "Teile dann durch die Ladung von einem Wagen."
+   },
+   "nachweis": [
+    "4,5 m² · 12 m = 54 m³",
+    "54 m³ : 6 m³ = 9"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-M-05",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Eine Schachtel für Schokolade ist ein Prisma. Die Grundfläche ist ein Dreieck mit der Grundseite 6 cm und der Höhe 4 cm.\nDie Schachtel ist 20 cm lang.\nBerechne das Volumen in Millilitern.",
+   "groesse": "volumen",
+   "loesung": 240000,
+   "einheit": "ml",
+   "typischeFehler": [
+    {
+     "wert": 480000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 240000000,
+     "fehlvorstellung": "umrechnungszahl"
+    }
+   ],
+   "hilfen": {
+    "tipp": "1 cm³ = 1 ml.",
+    "loesungsschritt": "Berechne zuerst das Volumen in Kubikzentimetern."
+   },
+   "einheiten": [
+    "ml",
+    "l",
+    "cm²",
+    "cm"
+   ],
+   "verlangt": true,
+   "nachweis": [
+    "6 cm · 4 cm : 2 = 12 cm²",
+    "12 cm² · 20 cm = 240 cm³",
+    "240 cm³ = 240 ml"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-M-06",
+   "lernziel": "8.6.5-V2",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Prisma hat das Volumen 576 cm³ und die Körperhöhe 12 cm.\nSeine Grundfläche ist ein Rechteck. Eine Seite ist 6 cm lang.\nBerechne die andere Seite vom Rechteck.",
+   "groesse": "laenge",
+   "loesung": 80,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 480,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 420,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst die Grundfläche: G = V : h_K.",
+    "loesungsschritt": "Rechteck: Fläche durch eine Seite ergibt die andere Seite."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "576 cm³ : 12 cm = 48 cm²",
+    "48 cm² : 6 cm = 8 cm"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-E-01",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "zahl",
+   "text": "Der Querschnitt von einem Schwimmbecken ist ein Trapez: Die parallelen Seiten sind 1 m und 3 m lang, die Höhe im Trapez ist 20 m. Das Becken ist 4 m breit.\nEine Pumpe füllt in jeder Stunde 2000 l Wasser ein.\nBerechne, nach wie vielen Stunden das Becken voll ist.\nIm Heft: Schreibe deinen Rechenweg auf.",
+   "loesung": 80,
+   "typischeFehler": [
+    {
+     "wert": 160,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 80000,
+     "fehlvorstellung": "umrechnungszahl"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst das Volumen in Kubikmetern und wandle in Liter um: 1 m³ = 1000 l.",
+    "loesungsschritt": "Erster Schritt: (1 m + 3 m) · 20 m : 2 = 40 m²."
+   },
+   "nachweis": [
+    "(1 m + 3 m) · 20 m : 2 = 40 m²",
+    "40 m² · 4 m = 160 m³",
+    "160 m³ = 160000 l",
+    "160000 : 2000 = 80"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.5-V2-E-02",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Prisma hat das Volumen 128 cm³ und die Körperhöhe 8 cm.\nSeine Grundfläche ist ein Dreieck mit der Grundseite 8 cm.\nBerechne die Höhe h in diesem Dreieck.",
+   "groesse": "laenge",
+   "loesung": 40,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 20,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 160,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 80,
+     "fehlvorstellung": "prisma-hoehe-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst die Grundfläche: G = V : h_K.",
+    "loesungsschritt": "Erster Schritt: 128 cm³ : 8 cm = 16 cm²."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "128 cm³ : 8 cm = 16 cm²",
+    "2 · 16 cm² = 32 cm²",
+    "32 cm² : 8 cm = 4 cm"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-E-03",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Aquarium hat als Boden ein Rechteck mit den Seiten 7 dm und 5 dm.\nEs werden 87,5 l Wasser eingefüllt.\nBerechne, wie hoch das Wasser steht.",
+   "groesse": "laenge",
+   "loesung": 250,
+   "einheit": "dm",
+   "typischeFehler": [
+    {
+     "wert": 2500,
+     "fehlvorstellung": "umrechnungszahl"
+    },
+    {
+     "wert": 5250,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Für Liter rechnest du in Dezimetern: 1 dm³ = 1 l.",
+    "loesungsschritt": "Erster Schritt: 7 dm · 5 dm = 35 dm²."
+   },
+   "einheiten": [
+    "dm",
+    "cm",
+    "dm²",
+    "l"
+   ],
+   "nachweis": [
+    "7 dm · 5 dm = 35 dm²",
+    "87,5 l = 87,5 dm³",
+    "87,5 dm³ : 35 dm² = 2,5 dm"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-E-04",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Aquarium hat als Boden ein Rechteck mit den Seiten 30 cm und 25 cm.\nEin Stein wird ganz ins Wasser gelegt. Das Wasser steigt um 3 cm.\nBerechne das Volumen von dem Stein.",
+   "groesse": "volumen",
+   "loesung": 2250000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 750000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 165000,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Der Stein verdrängt so viel Wasser, wie er selbst Platz braucht.",
+    "loesungsschritt": "Erster Schritt: 30 cm · 25 cm = 750 cm²."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    "30 cm · 25 cm = 750 cm²",
+    "750 cm² · 3 cm = 2250 cm³"
+   ]
+  },
+  {
+   "id": "8.6.5-V2-E-05",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren",
+    "modellieren"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat die Grundfläche 12 cm² und die Körperhöhe 10 cm.\nNoah sagt: „Wenn ich die Grundfläche halbiere und die Körperhöhe verdopple, bleibt das Volumen gleich.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt. Vorher und nachher sind es 120 cm³.",
+     "richtig": true
+    },
+    {
+     "text": "Das kommt auf die Form der Grundfläche an.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "text": "Falsch. Das Volumen halbiert sich auf 60 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Falsch. Das Volumen verdoppelt sich auf 240 cm³.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne das Volumen vorher und nachher aus."
+   },
+   "nachweis": [
+    "12 cm² · 10 cm = 120 cm³",
+    "12 cm² : 2 = 6 cm²",
+    "2 · 10 cm = 20 cm",
+    "6 cm² · 20 cm = 120 cm³",
+    {
+     "art": "urteil",
+     "stimmt": true
+    }
+   ]
+  },
+  {
+   "id": "8.6.5-V2-E-06",
+   "lernziel": "8.6.5-V2",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "modellieren"
+   ],
+   "format": "groesse",
+   "text": "Für einen Wall vor der Burg sind 48 m³ Erde da.\nDer Querschnitt vom Wall ist ein Trapez: Die parallelen Seiten sind 5 m und 3 m lang, die Höhe ist 1,5 m.\nBerechne, wie lang der Wall wird.",
+   "groesse": "laenge",
+   "loesung": 8000,
+   "einheit": "m",
+   "typischeFehler": [
+    {
+     "wert": 4000,
+     "fehlvorstellung": "prisma-dreieck-halb"
+    },
+    {
+     "wert": 6400,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Berechne zuerst den Flächeninhalt vom Trapez.",
+    "loesungsschritt": "Erster Schritt: (5 m + 3 m) · 1,5 m : 2 = 6 m²."
+   },
+   "einheiten": [
+    "m",
+    "m²",
+    "m³"
+   ],
+   "nachweis": [
+    "(5 m + 3 m) · 1,5 m : 2 = 6 m²",
+    "48 m³ : 6 m² = 8 m"
+   ]
   }
  ],
  "vorstufe": {
@@ -150218,6 +153401,22 @@
     "merkzettel": {
      "regel": "Überlege zuerst, welche Flächen gebraucht werden. Eine offene Kiste hat keinen Deckel.",
      "beispiel": "Offene Kiste mit 5 dm, 4 dm und 2 dm Höhe:\nBoden: 5 · 4 = 20\nSeiten: 2 · 10 + 2 · 8 = 36\n20 dm² + 36 dm² = 56 dm²"
+    }
+   },
+   {
+    "id": "6.6.3-U2",
+    "text": "Ich kann Liter und Milliliter umwandeln und Volumen über mehrere Einheiten umrechnen.",
+    "merkzettel": {
+     "regel": "1 Liter ist 1 dm³. 1 Milliliter ist 1 cm³. Also 1 l = 1000 ml.",
+     "beispiel": "3,5 l = 3500 ml\n2 dm³ = 2 l"
+    }
+   },
+   {
+    "id": "6.6.4-V1",
+    "text": "Ich kann das Volumen von Quader und Würfel berechnen.",
+    "merkzettel": {
+     "regel": "Volumen des Quaders: Länge mal Breite mal Höhe. Alle Kanten brauchen dieselbe Einheit.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm:\n5 · 4 · 2 = 40\nDas Volumen ist 40 cm³."
     }
    },
    {
@@ -177632,6 +180831,2097 @@
        "kleiner": "Karton A",
        "gleich": "Für beide ist gleich viel Pappe nötig."
       }
+     }
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-01",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "luecken",
+    "text": "Die Tafel hilft dir.\nWandle um.\n3 l = {{a}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 3000,
+      "typischeFehler": [
+       {
+        "wert": 300,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 30,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1 l sind 1000 ml.",
+     "beispiel": "2 l = 2000 ml",
+     "loesungsschritt": "Rechne mal 1000: Hänge drei Nullen an."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "3 l = 3000 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-02",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Würfel fasst genau 1 Liter.\nWandle um.\n12 dm³ = {{a}} l",
+    "luecken": {
+     "a": {
+      "loesung": 12,
+      "typischeFehler": [
+       {
+        "wert": 12000,
+        "fehlvorstellung": "liter-nicht-dm3"
+       },
+       {
+        "wert": 120,
+        "fehlvorstellung": "liter-nicht-dm3"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1 dm³ ist genau 1 Liter.",
+     "beispiel": "3 dm³ = 3 l",
+     "loesungsschritt": "Die Zahl bleibt gleich. Nur die Einheit hat einen anderen Namen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 1,
+     "b": 1,
+     "c": 1,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "1 dm"
+      }
+     ],
+     "titel": "1 dm³ = 1 l"
+    },
+    "nachweis": [
+     "12 dm³ = 12 l"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-03",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "tabelle",
+    "text": "Trage 2 l in die Tafel ein.\nLies dann in ml ab.",
+    "tabelle": {
+     "kopf": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "zeilen": [
+      [
+       "",
+       "",
+       {
+        "luecke": "z2"
+       },
+       {
+        "luecke": "z3"
+       },
+       {
+        "luecke": "z4"
+       },
+       {
+        "luecke": "z5"
+       }
+      ]
+     ],
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "ablesen": {
+      "text": "Das sind",
+      "luecke": "x",
+      "einheit": "ml"
+     }
+    },
+    "luecken": {
+     "z2": {
+      "loesung": 2,
+      "typischeFehler": []
+     },
+     "z3": {
+      "loesung": 0,
+      "typischeFehler": []
+     },
+     "z4": {
+      "loesung": 0,
+      "typischeFehler": []
+     },
+     "z5": {
+      "loesung": 0,
+      "typischeFehler": []
+     },
+     "x": {
+      "loesung": 2000,
+      "typischeFehler": [
+       {
+        "wert": 200,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 20,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Jede Einheit hat drei Spalten. In jede Spalte kommt eine Ziffer.",
+     "beispiel": "Für 2 l steht die 2 in der rechten Spalte von l. Bei ml stehen drei Nullen.",
+     "loesungsschritt": "Schreibe die Ziffer bei l ganz rechts. Fülle die Spalten von ml mit Nullen."
+    },
+    "nachweis": [
+     {
+      "art": "einheitentafel",
+      "zeile": 0,
+      "groesse": "2 l"
+     }
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-04",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "luecken",
+    "text": "Die Tafel hilft dir.\nWandle um.\n8000 ml = {{a}} l",
+    "luecken": {
+     "a": {
+      "loesung": 8,
+      "typischeFehler": [
+       {
+        "wert": 80,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 800,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1000 ml sind 1 l.",
+     "beispiel": "3000 ml = 3 l",
+     "loesungsschritt": "Rechne durch 1000: Streiche drei Nullen."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      8,
+      0,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "8000 ml = 8 l"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-05",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "In einem Krug sind 4 l Saft.\nKreuze an, wie viele Milliliter das sind.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "400 ml",
+      "richtig": false,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "text": "4000 ml",
+      "richtig": true
+     },
+     {
+      "text": "40 ml",
+      "richtig": false,
+      "fehlvorstellung": "umrechnungszahl"
+     }
+    ],
+    "hilfen": {
+     "tipp": "1 l sind 1000 ml.",
+     "beispiel": "2 l = 2000 ml",
+     "loesungsschritt": "Rechne mal 1000: Hänge drei Nullen an."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "4 l = 4000 ml",
+     {
+      "art": "wert",
+      "wert": "4 l"
+     }
+    ]
+   },
+   {
+    "id": "6.6.3-U2-F-06",
+    "lernziel": "6.6.3-U2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der kleine Würfel fasst genau 1 Milliliter.\nWandle um.\n600 cm³ = {{a}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 600,
+      "typischeFehler": [
+       {
+        "wert": 600000,
+        "fehlvorstellung": "liter-nicht-dm3"
+       },
+       {
+        "wert": 6000,
+        "fehlvorstellung": "liter-nicht-dm3"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1 cm³ ist genau 1 Milliliter.",
+     "beispiel": "20 cm³ = 20 ml",
+     "loesungsschritt": "Die Zahl bleibt gleich. Nur die Einheit hat einen anderen Namen."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 1,
+     "b": 1,
+     "c": 1,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "1 cm"
+      }
+     ],
+     "titel": "1 cm³ = 1 ml"
+    },
+    "nachweis": [
+     "600 cm³ = 600 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-01",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "luecken",
+    "text": "Wandle um.\n4050 ml = {{a}} l {{b}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 4,
+      "typischeFehler": []
+     },
+     "b": {
+      "loesung": 50,
+      "typischeFehler": [
+       {
+        "wert": 500,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1000 ml sind 1 l.",
+     "beispiel": "2500 ml = 2 l 500 ml",
+     "loesungsschritt": "Die Tausender sind die Liter. Der Rest bleibt in Millilitern stehen."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      4,
+      0,
+      5,
+      0
+     ]
+    },
+    "nachweis": [
+     "4050 ml = 4 l 50 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-02",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "luecken",
+    "text": "Wandle um.\n6 l 800 ml = {{a}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 6800,
+      "typischeFehler": [
+       {
+        "wert": 1400,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 806,
+        "fehlvorstellung": "masszahlen-addiert"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Die Umrechnungszahl ist 1000: 1 l = 1000 ml.",
+     "beispiel": "2 l 500 ml = 2000 ml + 500 ml = 2500 ml",
+     "loesungsschritt": "Wandle zuerst die l um. Addiere dann den Rest."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      6,
+      8,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "6 l 800 ml = 6800 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-03",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Wandle in zwei Schritten um.\n3 dm³ = {{a}} l\n3 l = {{b}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 3,
+      "typischeFehler": [
+       {
+        "wert": 3000,
+        "fehlvorstellung": "liter-nicht-dm3"
+       }
+      ]
+     },
+     "b": {
+      "loesung": 3000,
+      "typischeFehler": [
+       {
+        "wert": 300,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 3,
+        "fehlvorstellung": "liter-nicht-dm3"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "1 dm³ ist 1 Liter. 1 Liter sind 1000 Milliliter.",
+     "beispiel": "2 dm³ = 2 l = 2000 ml",
+     "loesungsschritt": "Bei dm³ und l bleibt die Zahl gleich. Rechne dann mal 1000."
+    },
+    "tippBild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "l",
+       "spalten": 3
+      },
+      {
+       "name": "ml",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "3 dm³ = 3 l",
+     "3 l = 3000 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-04",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch",
+     "kommunizieren"
+    ],
+    "format": "luecken",
+    "text": "Wandle um.\nDenke daran: 1 dm³ ist 1 Liter.\n4000 cm³ = {{a}} l",
+    "luecken": {
+     "a": {
+      "loesung": 4,
+      "typischeFehler": [
+       {
+        "wert": 4000,
+        "fehlvorstellung": "liter-nicht-dm3"
+       },
+       {
+        "wert": 40,
+        "fehlvorstellung": "umrechnungszahl"
+       },
+       {
+        "wert": 400,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Wandle zuerst in dm³ um.",
+     "beispiel": "3000 cm³ = 3 dm³ = 3 l",
+     "loesungsschritt": "Teile durch die Umrechnungszahl 1000."
+    },
+    "bild": {
+     "art": "einheitentafel",
+     "gruppen": [
+      {
+       "name": "dm³",
+       "spalten": 3
+      },
+      {
+       "name": "cm³",
+       "spalten": 3
+      }
+     ],
+     "spalten": [
+      "H",
+      "Z",
+      "E",
+      "H",
+      "Z",
+      "E"
+     ],
+     "werte": [
+      null,
+      null,
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "nachweis": [
+     "4000 cm³ = 4 dm³",
+     "4 dm³ = 4 l"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-05",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Eine Flasche fasst 1 l.\nEine Kanne fasst 150 ml.\nKreuze an, was mehr fasst.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "die Flasche",
+      "richtig": true
+     },
+     {
+      "text": "die Kanne",
+      "richtig": false,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "text": "Beide fassen gleich viel.",
+      "richtig": false
+     }
+    ],
+    "hilfen": {
+     "tipp": "Wandle die Liter in Milliliter um.",
+     "beispiel": "2 l = 2000 ml",
+     "loesungsschritt": "Vergleiche dann die beiden Zahlen."
+    },
+    "nachweis": [
+     "1 l = 1000 ml",
+     {
+      "art": "vergleich",
+      "links": "1 l",
+      "rechts": "150 ml",
+      "wenn": {
+       "groesser": "die Flasche",
+       "kleiner": "die Kanne",
+       "gleich": "Beide fassen gleich viel."
+      }
+     }
+    ]
+   },
+   {
+    "id": "6.6.3-U2-G-06",
+    "lernziel": "6.6.3-U2",
+    "niveau": "G",
+    "afb": 3,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "zahl",
+    "text": "Ein Glas fasst 250 ml.\nIn einer Flasche sind 4 l Wasser.\nBestimme, wie viele Gläser voll werden.",
+    "loesung": 16,
+    "typischeFehler": [
+     {
+      "wert": 4000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Wandle zuerst die Liter in Milliliter um.",
+     "beispiel": "1 l = 1000 ml. Mit 250 ml je Glas: 1000 ml : 250 ml = 4 Gläser.",
+     "loesungsschritt": "Teile die Milliliter in der Flasche durch die Milliliter in einem Glas."
+    },
+    "nachweis": [
+     "4 l = 4000 ml",
+     "4000 ml : 250 ml = 16"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-01",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Wandle 45 ml in Liter um.",
+    "groesse": "volumen",
+    "loesung": 45000,
+    "einheit": "l",
+    "typischeFehler": [
+     {
+      "wert": 450000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 4500000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 45000000,
+      "fehlvorstellung": "umrechnungsrichtung"
+     }
+    ],
+    "hilfen": {
+     "tipp": "1000 ml sind 1 l. Die Einheit wird größer, also durch 1000.",
+     "loesungsschritt": "Verschiebe das Komma um drei Stellen nach links."
+    },
+    "einheiten": [
+     "l",
+     "ml",
+     "hl",
+     "dm²"
+    ],
+    "verlangt": true,
+    "nachweis": [
+     "45 ml = 0,045 l"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-02",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Wandle um.\n0,33 l = {{a}} ml",
+    "luecken": {
+     "a": {
+      "loesung": 330,
+      "typischeFehler": [
+       {
+        "wert": 33,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Die Einheit wird kleiner, also mal 1000.",
+     "loesungsschritt": "Verschiebe das Komma um drei Stellen nach rechts. Fülle leere Stellen mit Nullen."
+    },
+    "nachweis": [
+     "0,33 l = 330 ml"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-03",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Wandle 25 m³ in Liter um.",
+    "groesse": "volumen",
+    "loesung": 25000000000,
+    "einheit": "l",
+    "typischeFehler": [
+     {
+      "wert": 2500000000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 250000000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 25000000,
+      "fehlvorstellung": "liter-nicht-dm3"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Wandle zuerst in dm³ um. 1 dm³ ist 1 Liter.",
+     "loesungsschritt": "25 m³ = 25 000 dm³. Die Maßzahl in dm³ ist die Maßzahl in Litern."
+    },
+    "einheiten": [
+     "l",
+     "ml",
+     "hl",
+     "m³"
+    ],
+    "verlangt": true,
+    "nachweis": [
+     "25 m³ = 25 000 l"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-04",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Wandle um.\n600 l = {{a}} hl",
+    "luecken": {
+     "a": {
+      "loesung": 6,
+      "typischeFehler": [
+       {
+        "wert": 60,
+        "fehlvorstellung": "umrechnungszahl"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "100 Liter sind 1 Hektoliter.",
+     "loesungsschritt": "Teile durch 100."
+    },
+    "nachweis": [
+     "600 l = 6 hl"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-05",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Wandle 800 000 mm³ in Kubikdezimeter um.",
+    "groesse": "volumen",
+    "loesung": 800000,
+    "einheit": "dm³",
+    "typischeFehler": [
+     {
+      "wert": 800000000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 8000000,
+      "fehlvorstellung": "umrechnungszahl"
+     },
+     {
+      "wert": 80000000,
+      "fehlvorstellung": "umrechnungszahl"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Von mm³ nach dm³ sind es zwei Schritte: erst in cm³, dann in dm³.",
+     "loesungsschritt": "800 000 mm³ = 800 cm³. Teile noch einmal durch 1000."
+    },
+    "einheiten": [
+     "dm³",
+     "cm³",
+     "mm³",
+     "l"
+    ],
+    "verlangt": true,
+    "nachweis": [
+     "800 000 mm³ = 0,8 dm³"
+    ]
+   },
+   {
+    "id": "6.6.3-U2-M-06",
+    "lernziel": "6.6.3-U2",
+    "niveau": "M",
+    "afb": 3,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "ordnen",
+    "text": "Ordne die Angaben nach der Größe. Beginne mit dem kleinsten Volumen.",
+    "karten": [
+     "0,75 l",
+     "450 ml",
+     "650 cm³",
+     "0,5 l"
+    ],
+    "loesung": [
+     "450 ml",
+     "0,5 l",
+     "650 cm³",
+     "0,75 l"
+    ],
+    "hilfen": {
+     "tipp": "Wandle alle Angaben in Milliliter um. 1 cm³ ist 1 ml.",
+     "loesungsschritt": "Vergleiche dann die Maßzahlen."
+    },
+    "nachweis": [
+     {
+      "art": "ordnen",
+      "richtung": "auf"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-01",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Quader ist aus Würfeln mit 1 cm Kantenlänge gebaut.\nBerechne das Volumen von dem Quader.\n3 cm · 2 cm · 4 cm = {{v}} cm³",
+    "luecken": {
+     "v": {
+      "loesung": 24,
+      "typischeFehler": [
+       {
+        "wert": 9,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       },
+       {
+        "wert": 52,
+        "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+       },
+       {
+        "wert": 6,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quaderbau",
+     "einheit": "cm",
+     "teile": [
+      {
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "a": 3,
+       "b": 2,
+       "c": 4
+      }
+     ],
+     "raster": true,
+     "masse": [
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        3,
+        0,
+        0
+       ],
+       "t": "3 cm"
+      },
+      {
+       "von": [
+        3,
+        0,
+        0
+       ],
+       "bis": [
+        3,
+        2,
+        0
+       ],
+       "t": "2 cm"
+      },
+      {
+       "von": [
+        0,
+        0,
+        0
+       ],
+       "bis": [
+        0,
+        0,
+        4
+       ],
+       "t": "4 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     "3 cm · 2 cm · 4 cm = 24 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "24 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-02",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Der Quader ist 9 dm lang, 5 dm breit und 5 dm hoch.\nBerechne das Volumen.",
+    "groesse": "volumen",
+    "loesung": 225000000,
+    "einheit": "dm³",
+    "typischeFehler": [
+     {
+      "wert": 19000000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 230000000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 45000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 9,
+     "b": 5,
+     "c": 5,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "9 dm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "5 dm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "5 dm"
+      }
+     ]
+    },
+    "nachweis": [
+     "9 dm · 5 dm · 5 dm = 225 dm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "225 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-03",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Der Würfel hat die Kantenlänge 3 cm.\nBerechne das Volumen.\n3 cm · 3 cm · 3 cm = {{v}} cm³",
+    "luecken": {
+     "v": {
+      "loesung": 27,
+      "typischeFehler": [
+       {
+        "wert": 9,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       },
+       {
+        "wert": 54,
+        "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Beim Würfel sind alle Kanten gleich lang.",
+     "beispiel": "Würfel mit 2 cm Kantenlänge: 2 cm · 2 cm · 2 cm = 8 cm³.",
+     "loesungsschritt": "Rechne 3 · 3. Nimm das Ergebnis noch einmal mal 3."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 3,
+     "b": 3,
+     "c": 3,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "3 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     "3 cm · 3 cm · 3 cm = 27 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "27 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-04",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Berechne das Volumen in zwei Schritten.\nBoden: 7 m · 5 m = {{g}} m²\nVolumen: {{h}} m² · 5 m = {{v}} m³",
+    "luecken": {
+     "g": {
+      "loesung": 35,
+      "typischeFehler": [
+       {
+        "wert": 12,
+        "fehlvorstellung": "umfang-flaeche-verwechselt"
+       }
+      ]
+     },
+     "h": {
+      "loesung": 35,
+      "typischeFehler": []
+     },
+     "v": {
+      "loesung": 175,
+      "typischeFehler": [
+       {
+        "wert": 40,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       },
+       {
+        "wert": 35,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Rechne zuerst den Boden aus: Länge mal Breite.",
+     "beispiel": "Boden 5 m · 4 m = 20 m². Mit der Höhe 2 m: 20 m² · 2 m = 40 m³.",
+     "loesungsschritt": "Nimm den Boden mal die Höhe."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 7,
+     "b": 5,
+     "c": 5,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "7 m"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "5 m"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "5 m"
+      }
+     ]
+    },
+    "nachweis": [
+     "7 m · 5 m = 35 m²",
+     "35 m² · 5 m = 175 m³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "175 m³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-05",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Ole sucht das Volumen von dem Quader.\nKreuze die richtige Rechnung an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "5 cm · 4 cm · 2 cm = 40 cm³",
+      "richtig": true
+     },
+     {
+      "text": "2 · 20 cm² + 2 · 10 cm² + 2 · 8 cm² = 76 cm²",
+      "richtig": false,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "text": "5 cm + 4 cm + 2 cm = 11 cm",
+      "richtig": false,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Für das Volumen rechnest du Länge mal Breite mal Höhe.",
+     "beispiel": "Ein Volumen hat die Einheit cm³.",
+     "loesungsschritt": "Suche die Rechnung mit drei Kanten und dem Malpunkt."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 4,
+     "c": 2,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "5 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "4 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "2 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "40 cm³"
+     },
+     {
+      "art": "wert",
+      "wert": "40 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-F-06",
+    "lernziel": "6.6.4-V1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Paket ist 8 cm lang, 6 cm breit und 4 cm hoch.\nBerechne das Volumen von dem Paket.",
+    "groesse": "volumen",
+    "loesung": 192000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 18000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 208000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 48000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 8,
+     "b": 6,
+     "c": 4,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "8 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "6 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "4 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     "8 cm · 6 cm · 4 cm = 192 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "192 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-01",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Berechne das Volumen von dem Quader.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 224000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 19000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 232000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 56000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 8,
+     "b": 7,
+     "c": 4,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "8 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "7 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "4 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     "8 cm · 7 cm · 4 cm = 224 cm³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "224 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-02",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Die Kanten sind a = 19 cm, b = 14 cm und c = 9 cm.\nBerechne mit der Formel V = a · b · c.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 2394000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 42000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 1126000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 266000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "nachweis": [
+     "19 cm · 14 cm · 9 cm = 2394 cm³",
+     {
+      "art": "quader",
+      "kanten": [
+       "19 cm",
+       "14 cm",
+       "9 cm"
+      ],
+      "was": "volumen",
+      "wert": "2394 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-03",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Würfel hat die Kantenlänge 8 dm.\nBerechne das Volumen.\nWähle auch die passende Einheit.",
+    "groesse": "volumen",
+    "loesung": 512000000,
+    "einheit": "dm³",
+    "typischeFehler": [
+     {
+      "wert": 24000000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 64000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 384000000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Beim Würfel sind alle Kanten gleich lang: V = a · a · a.",
+     "beispiel": "Würfel mit 10 dm Kantenlänge: 10 dm · 10 dm · 10 dm = 1000 dm³.",
+     "loesungsschritt": "Rechne 8 · 8. Nimm das Ergebnis noch einmal mal 8."
+    },
+    "einheiten": [
+     "dm",
+     "dm²",
+     "dm³"
+    ],
+    "nachweis": [
+     "8 dm · 8 dm · 8 dm = 512 dm³",
+     {
+      "art": "quader",
+      "kanten": [
+       "8 dm",
+       "8 dm",
+       "8 dm"
+      ],
+      "was": "volumen",
+      "wert": "512 dm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-04",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "luecken",
+    "text": "Berechne das Volumen von dem Quader.\nV = 9 m · 8 m · 2 m = {{v}} m³",
+    "luecken": {
+     "v": {
+      "loesung": 144,
+      "typischeFehler": [
+       {
+        "wert": 19,
+        "fehlvorstellung": "volumen-kanten-addiert"
+       },
+       {
+        "wert": 212,
+        "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+       },
+       {
+        "wert": 72,
+        "fehlvorstellung": "sach-schritt-vergessen"
+       }
+      ]
+     }
+    },
+    "hilfen": {
+     "tipp": "Rechne Länge mal Breite mal Höhe.",
+     "beispiel": "Quader mit 5 cm, 4 cm und 2 cm: 5 cm · 4 cm · 2 cm = 40 cm³.",
+     "loesungsschritt": "Multipliziere zuerst zwei Kanten. Nimm das Ergebnis mal die dritte Kante."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 9,
+     "b": 8,
+     "c": 2,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "9 m"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "8 m"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "2 m"
+      }
+     ]
+    },
+    "nachweis": [
+     "9 m · 8 m · 2 m = 144 m³",
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "144 m³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-05",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Quader A hat die Kanten 6 cm, 5 cm und 3 cm.\nQuader B hat die Kanten 11 cm, 9 cm und 5 cm.\nKreuze den Quader mit dem größeren Volumen an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Beide haben dasselbe Volumen.",
+      "richtig": false
+     },
+     {
+      "text": "Quader B",
+      "richtig": true
+     },
+     {
+      "text": "Quader A",
+      "richtig": false
+     }
+    ],
+    "hilfen": {
+     "tipp": "Berechne beide Volumen.",
+     "beispiel": "Für jeden Quader: Länge mal Breite mal Höhe.",
+     "loesungsschritt": "Vergleiche dann die beiden Ergebnisse."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 6,
+     "b": 5,
+     "c": 3,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "6 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "5 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "3 cm"
+      }
+     ],
+     "titel": "Quader A"
+    },
+    "nachweis": [
+     {
+      "art": "quader",
+      "kanten": [
+       "6 cm",
+       "5 cm",
+       "3 cm"
+      ],
+      "was": "volumen",
+      "wert": "90 cm³"
+     },
+     {
+      "art": "quader",
+      "kanten": [
+       "11 cm",
+       "9 cm",
+       "5 cm"
+      ],
+      "was": "volumen",
+      "wert": "495 cm³"
+     },
+     {
+      "art": "vergleich",
+      "links": "90 cm³",
+      "rechts": "495 cm³",
+      "wenn": {
+       "groesser": "Quader A",
+       "kleiner": "Quader B",
+       "gleich": "Beide haben dasselbe Volumen."
+      }
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-G-06",
+    "lernziel": "6.6.4-V1",
+    "niveau": "G",
+    "afb": 3,
+    "kompetenz": [
+     "argumentieren"
+    ],
+    "format": "auswahl",
+    "text": "Ben berechnet das Volumen von dem Quader.\nBen schreibt: 6 cm · 4 cm · 4 cm = 96 cm².\nBeurteile das Ergebnis.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Falsch.\nDie Zahl stimmt, aber die Einheit ist falsch.\nRichtig sind 96 cm³.",
+      "richtig": true
+     },
+     {
+      "text": "Falsch.\nRichtig sind 128 cm².",
+      "richtig": false,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "text": "Stimmt.\nDie Zahl ist richtig gerechnet.\nDie Einheit passt zu cm.",
+      "richtig": false,
+      "fehlvorstellung": "einheit-art"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Prüfe die Zahl und die Einheit.",
+     "beispiel": "cm² ist eine Einheit für Flächen. cm³ ist eine Einheit für Volumen.",
+     "loesungsschritt": "Rechne nach. Achte dann auf die kleine Zahl an der Einheit."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 6,
+     "b": 4,
+     "c": 4,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "6 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "4 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "4 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "bild",
+      "was": "volumen",
+      "wert": "96 cm³"
+     },
+     {
+      "art": "urteil",
+      "stimmt": false
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-01",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Quader hat die Kanten a = 4,5 cm, b = 8 cm und c = 6 cm.\nBerechne das Volumen.",
+    "groesse": "volumen",
+    "loesung": 216000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 18500,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 222000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 36000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "V = a · b · c. Alle Kanten brauchen dieselbe Einheit.",
+     "loesungsschritt": "Achte auf die Einheit: Ein Volumen hat eine Volumeneinheit wie cm³."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "nachweis": [
+     "4,5 cm · 8 cm · 6 cm = 216 cm³",
+     {
+      "art": "quader",
+      "kanten": [
+       "4,5 cm",
+       "8 cm",
+       "6 cm"
+      ],
+      "was": "volumen",
+      "wert": "216 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-02",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Quader hat die Kanten a = 5 dm, b = 15 cm und c = 4 cm.\nBerechne das Volumen.",
+    "groesse": "volumen",
+    "loesung": 3000000,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 300000,
+      "fehlvorstellung": "einheiten-nicht-angeglichen"
+     },
+     {
+      "wert": 69000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Die Kanten haben verschiedene Einheiten. Wandle zuerst um.",
+     "loesungsschritt": "5 dm = 50 cm. Rechne dann alles in Zentimetern."
+    },
+    "einheiten": [
+     "cm³",
+     "dm³",
+     "cm²",
+     "l"
+    ],
+    "nachweis": [
+     "5 dm = 50 cm",
+     "50 cm · 15 cm · 4 cm = 3000 cm³",
+     {
+      "art": "quader",
+      "kanten": [
+       "50 cm",
+       "15 cm",
+       "4 cm"
+      ],
+      "was": "volumen",
+      "wert": "3000 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-03",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Würfel hat die Kantenlänge 3,5 cm.\nBerechne das Volumen.",
+    "groesse": "volumen",
+    "loesung": 42875,
+    "einheit": "cm³",
+    "typischeFehler": [
+     {
+      "wert": 10500,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 12250,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     },
+     {
+      "wert": 73500,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Beim Würfel gilt V = a · a · a.",
+     "loesungsschritt": "Rechne zuerst 3,5 cm · 3,5 cm = 12,25 cm². Multipliziere dann noch einmal mit 3,5 cm."
+    },
+    "einheiten": [
+     "cm",
+     "cm²",
+     "cm³"
+    ],
+    "nachweis": [
+     "3,5 cm · 3,5 cm · 3,5 cm = 42,875 cm³",
+     {
+      "art": "quader",
+      "kanten": [
+       "3,5 cm",
+       "3,5 cm",
+       "3,5 cm"
+      ],
+      "was": "volumen",
+      "wert": "42,875 cm³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-04",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "groesse",
+    "text": "Ein Klassenzimmer ist 4,5 m lang, 4 m breit und 2,5 m hoch.\nBerechne das Volumen des Raums.",
+    "groesse": "volumen",
+    "loesung": 45000000000,
+    "einheit": "m³",
+    "typischeFehler": [
+     {
+      "wert": 11000000000,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "wert": 78500000000,
+      "fehlvorstellung": "volumen-oberflaeche-verwechselt"
+     },
+     {
+      "wert": 18000000000,
+      "fehlvorstellung": "sach-schritt-vergessen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "V = a · b · c. Alle Kanten brauchen dieselbe Einheit.",
+     "loesungsschritt": "Achte auf die Einheit: Ein Volumen hat eine Volumeneinheit wie cm³."
+    },
+    "einheiten": [
+     "m",
+     "m²",
+     "m³"
+    ],
+    "nachweis": [
+     "4,5 m · 4 m · 2,5 m = 45 m³",
+     {
+      "art": "quader",
+      "kanten": [
+       "4,5 m",
+       "4 m",
+       "2,5 m"
+      ],
+      "was": "volumen",
+      "wert": "45 m³"
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-05",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Ein Quader hat die Kanten a = 6 cm, b = 3 cm und c = 3,5 cm.\nEin Würfel hat die Kantenlänge 3,5 cm.\nKreuze den Körper mit dem größeren Volumen an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "der Quader",
+      "richtig": true
+     },
+     {
+      "text": "der Würfel",
+      "richtig": false
+     },
+     {
+      "text": "Beide haben dasselbe Volumen.",
+      "richtig": false
+     }
+    ],
+    "hilfen": {
+     "tipp": "Berechne beide Volumen und vergleiche.",
+     "loesungsschritt": "Würfel: 3,5 cm · 3,5 cm · 3,5 cm = 42,875 cm³."
+    },
+    "nachweis": [
+     {
+      "art": "quader",
+      "kanten": [
+       "6 cm",
+       "3 cm",
+       "3,5 cm"
+      ],
+      "was": "volumen",
+      "wert": "63 cm³"
+     },
+     {
+      "art": "quader",
+      "kanten": [
+       "3,5 cm",
+       "3,5 cm",
+       "3,5 cm"
+      ],
+      "was": "volumen",
+      "wert": "42,875 cm³"
+     },
+     {
+      "art": "vergleich",
+      "links": "63 cm³",
+      "rechts": "42,875 cm³",
+      "wenn": {
+       "groesser": "der Quader",
+       "kleiner": "der Würfel",
+       "gleich": "Beide haben dasselbe Volumen."
+      }
+     }
+    ]
+   },
+   {
+    "id": "6.6.4-V1-M-06",
+    "lernziel": "6.6.4-V1",
+    "niveau": "M",
+    "afb": 3,
+    "kompetenz": [
+     "symbolisch"
+    ],
+    "format": "auswahl",
+    "text": "Noah rechnet für einen Quader mit 6 dm, 35 cm und 12 cm: 6 · 35 · 12 = 2520. Noah schreibt als Ergebnis 2520 cm³.\nKreuze die Erklärung für den Fehler an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Die drei Kanten müssen addiert werden.",
+      "richtig": false,
+      "fehlvorstellung": "volumen-kanten-addiert"
+     },
+     {
+      "text": "Die Kanten haben verschiedene Einheiten. Mit 60 cm statt 6 dm ergibt sich 25 200 cm³.",
+      "richtig": true
+     },
+     {
+      "text": "Die Rechnung stimmt. Es gibt keinen Fehler, denn man darf jede Einheit multiplizieren.",
+      "richtig": false,
+      "fehlvorstellung": "einheiten-nicht-angeglichen"
+     },
+     {
+      "text": "Die Einheit ist falsch. Richtig sind 2520 dm³.",
+      "richtig": false,
+      "fehlvorstellung": "einheiten-nicht-angeglichen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Prüfe die Einheiten der drei Kanten.",
+     "loesungsschritt": "Vor dem Multiplizieren müssen alle Kanten dieselbe Einheit haben."
+    },
+    "nachweis": [
+     "6 dm = 60 cm",
+     {
+      "art": "quader",
+      "kanten": [
+       "60 cm",
+       "35 cm",
+       "12 cm"
+      ],
+      "was": "volumen",
+      "wert": "25 200 cm³"
+     },
+     {
+      "art": "frei",
+      "grund": "Einheiten vor dem Rechnen angleichen"
      }
     ]
    },
