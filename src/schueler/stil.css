@@ -1160,6 +1160,10 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .kettenknoepfe { display: flex; gap: 10px; margin-top: 8px; }
 #mathekingdom .glteile .probe { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 #mathekingdom .glteile .probe .zahlfeld { margin-top: 0; }
+/* Klasse 8 Kapitel 4 (ADR 0071): Zahlenpaar (x; y) und Punktprobe in beiden Gleichungen. */
+#mathekingdom .glteile .zahlenpaar .zahlfeld { margin-top: 0; }
+#mathekingdom .glteile .punktprobe { margin-top: 6px; }
+#mathekingdom .glteile .punktprobe .probegleichung { flex-basis: 100%; font-weight: 600; font-variant-numeric: tabular-nums; }
 #mathekingdom .waagebild .staender { fill: #cdb98a; stroke: var(--nacht); stroke-width: 2; }
 #mathekingdom .waagebild .balken { fill: #8a6a3b; stroke: var(--nacht); stroke-width: 1.5; }
 #mathekingdom .waagebild .drehpunkt { fill: var(--gold); stroke: var(--nacht); stroke-width: 1.5; }

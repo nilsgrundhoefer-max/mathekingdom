@@ -23,6 +23,8 @@
 // Die Bildkarten mit kleinen Glücksrädern prüft tests/browser-klasse-7-zufall.mjs mit BREITE=690 und BREITE=560.
 // Klasse 8 Kapitel 3 (ADR 0070): Koordinatensysteme mit vier Quadranten, Steigungsdreiecke und Geraden mit Namen laufen durch die
 // allgemeinen Prüfungen der Beschriftungen. Die Bildkarten mit Koordinatensystem prüft tests/browser-klasse-8-funktionen.mjs mit BREITE=690 und 600.
+// Klasse 8 Kapitel 4 (ADR 0071): Zwei Geraden mit Schnittpunkt und Wertetabellen laufen durch die allgemeinen Prüfungen. Die Zahlen an den
+// Achsen halten Geradennamen fern. Die Bildkarten prüft tests/browser-klasse-8-lgs.mjs mit BREITE=690 und 600.
 // Aufruf: node tools/pruefe-layout.mjs [Kapitelanfang, z. B. 5.7.]
 import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';

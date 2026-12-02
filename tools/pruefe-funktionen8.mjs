@@ -90,7 +90,7 @@ function gitterMaengel(g, niveau) {
 }
 const aufLinie = (l, p) => (l.b[0] - l.a[0]) * (p[1] - l.a[1]) === (l.b[1] - l.a[1]) * (p[0] - l.a[0]);
 const aufGerade = (m, b, p) => gleich(fx(m, b, Q(p[0])), Q(p[1]));
-function bildMaengel(b, niveau) {
+export function bildMaengel(b, niveau) {
   if (b.art === 'gitter') return gitterMaengel(b, niveau);
   if (b.art === 'wertetabellen') return !b.tabellen?.length || b.tabellen.some((t) => t.zeilen?.length !== 2 || t.zeilen[0].length !== t.zeilen[1].length || t.zeilen[0].length < 3) ? ['Wertetabelle mit zwei gleich langen Zeilen und mindestens zwei Wertepaaren'] : [];
   return [`Bild der Art ${b.art} gibt es in diesem Kapitel nicht`];
@@ -108,7 +108,7 @@ function imSchaubild(g, cx, cy, zug = null) {
 // ---------- Format ----------
 const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const loesungOk = (x) => Number.isInteger(x) || (typeof x === 'string' && /^−?\d+,\d{1,2}$/.test(x));
-function fehlerMaengel(l, fv, was) {
+export function fehlerMaengel(l, fv, was) {
   const m = [];
   if (!loesungOk(l.loesung)) m.push(`${was}: Die Lösung ist keine ganze Zahl und keine Dezimalzahl`);
   const werte = (l.typischeFehler ?? []).map((f) => String(f.wert));
@@ -119,7 +119,7 @@ function fehlerMaengel(l, fv, was) {
   }
   return m;
 }
-function optionenMaengel(o, a, fv, mehrfach) {
+export function optionenMaengel(o, a, fv, mehrfach) {
   const m = [];
   if (!(o?.length >= 2)) return ['Format auswahl: mindestens zwei Antworten'];
   if (o.length > MAX_OPTIONEN[a.niveau]) m.push(`zu viele Antworten (${o.length}) für Niveaustufe ${a.niveau}`);

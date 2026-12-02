@@ -3,7 +3,7 @@
 // Die Nummern der Unterkapitel stehen wie im Buch. EXTRA-Einheiten mit Mathe-Inhalt sind Abstecher für alle (`extra`), die am Computer entfallen.
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044).
-// Gebaut sind Kapitel 1 (ADR 0068) und Kapitel 2 (ADR 0069). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
+// Gebaut sind Kapitel 1 (ADR 0068), Kapitel 2 (ADR 0069), Kapitel 3 (ADR 0070) und Kapitel 4 (ADR 0071). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
 // in der Fragerunde zum jeweiligen Kapitel.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
@@ -108,12 +108,30 @@ const roh = [
     ex('Erneuerbare Energien', { N1: 'Ich kann Alltagsaufgaben zu erneuerbaren Energien mithilfe von Modellierungen lösen.' }),
   ]],
   ['Lineare Gleichungssysteme', [
-    uk(1, 'Lineare Gleichungen mit zwei Variablen', ['Ich kann lineare Gleichungen mit zwei Variablen lösen.'], null, M),
-    uk(2, 'Lineare Gleichungssysteme', ['Ich kann lineare Gleichungssysteme lösen.'], null, M),
-    uk(3, 'Gleichsetzungsverfahren', ['Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen.'], null, M),
-    uk(4, 'Einsetzungsverfahren', ['Ich kann lineare Gleichungssysteme mithilfe des Einsetzungsverfahrens lösen.'], null, M),
-    uk(5, 'Additionsverfahren', ['Ich kann lineare Gleichungssysteme mithilfe des Additions- und Subtraktionsverfahrens lösen.'], null, M),
-    uk(6, 'Lösungsvielfalt', ['Ich kann die Anzahl der Lösungen eines linearen Gleichungssystems ablesen und bestimmen.'], null, M),
+    uk(1, 'Lineare Gleichungen mit zwei Variablen', {
+      V1: 'Ich kann Zahlenpaare prüfen und finden, die eine lineare Gleichung mit zwei Variablen lösen.',
+      V2: 'Ich kann eine lineare Gleichung mit zwei Variablen nach y umstellen und als Gerade zeichnen.',
+    }, null, M),
+    uk(2, 'Lineare Gleichungssysteme', {
+      S1: 'Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.',
+      S2: 'Ich kann ein lineares Gleichungssystem zeichnerisch lösen.',
+    }, null, M),
+    uk(3, 'Gleichsetzungsverfahren', {
+      K1: 'Ich kann ein lineares Gleichungssystem mit dem Gleichsetzungsverfahren lösen.',
+      K2: 'Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Gleichsetzungsverfahren lösen.',
+    }, null, M),
+    uk(4, 'Einsetzungsverfahren', {
+      N1: 'Ich kann ein lineares Gleichungssystem mit dem Einsetzungsverfahren lösen.',
+      N2: 'Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Einsetzungsverfahren lösen.',
+    }, null, M),
+    uk(5, 'Additionsverfahren', {
+      A1: 'Ich kann ein lineares Gleichungssystem mit dem Additions- und Subtraktionsverfahren lösen.',
+      A2: 'Ich kann Gleichungen passend vervielfachen, ein Verfahren wählen und Sachaufgaben lösen.',
+    }, null, M),
+    uk(6, 'Lösungsvielfalt', {
+      L1: 'Ich kann am Schaubild und an den Gleichungen ablesen, wie viele Lösungen ein lineares Gleichungssystem hat.',
+      L2: 'Ich kann rechnerisch bestimmen, wie viele Lösungen ein lineares Gleichungssystem hat.',
+    }, null, M),
   ]],
   ['Prozente und Zinsen', [
     uk(1, 'Prozentrechnen', ['Ich kann Prozentrechnungen durchführen.']),
@@ -170,6 +188,12 @@ const heft = {
   '8.3.6': 'Schreibe drei Zeilen: erst m, dann den Punkt einsetzen und b berechnen, zuletzt die fertige Gleichung.',
   '8.3.7': 'Schreibe auf, wofür x und y stehen, jeweils mit Einheit. Schreibe am Ende einen Antwortsatz.',
   '8.3.X3': 'Schreibe auf, wofür x und y stehen. Notiere, welche Annahme das Modell macht.',
+  '8.4.1': 'Lege eine Wertetabelle an. Stelle die Gleichung erst nach y um, dann zeichnest du die Gerade wie in Kapitel 3.',
+  '8.4.2': 'Schreibe (1) und (2) vor die Gleichungen. Mache am Ende die Punktprobe in beiden Gleichungen.',
+  '8.4.3': 'Schreibe die Gleichungen untereinander. Notiere „(1) = (2)“ und löse dann wie eine Gleichung mit einer Variable.',
+  '8.4.4': 'Setze den Term immer in Klammern ein. Schreibe dazu, welche Gleichung du in welche einsetzt, zum Beispiel „(1) in (2)“.',
+  '8.4.5': 'Schreibe gleiche Variablen genau untereinander. Notiere „(1) + (2)“ oder „(1) − (2)“ und bei Bedarf „(1) · 3“.',
+  '8.4.6': 'Stelle beide Gleichungen nach y um. Vergleiche dann die Steigungen und die y-Achsenabschnitte.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -315,6 +339,47 @@ const wortspeicher = {
     w('Ersparnis', 'G', 'Das Geld, das man weniger bezahlen muss.'),
     w('Anschaffung', 'M', 'Der Preis beim Kauf.'),
   ],
+  '8.4.1': [
+    w('Zahlenpaar', 'F', 'Zwei Zahlen, die zusammengehören: erst der x-Wert, dann der y-Wert, zum Beispiel (2; 5).'),
+    w('Variable', 'F', 'Ein Buchstabe, der für eine Zahl steht, zum Beispiel x oder y.'),
+    w('erfüllen', 'G', 'Ein Zahlenpaar erfüllt eine Gleichung, wenn nach dem Einsetzen auf beiden Seiten dasselbe steht.'),
+    w('umstellen', 'G', 'Eine Gleichung so umformen, dass eine Variable allein auf einer Seite steht.'),
+    w('linear', 'M', 'Eine Gleichung ist linear, wenn die Variablen nur mit Zahlen malgenommen werden, zum Beispiel 2x + y = 7.'),
+  ],
+  '8.4.2': [
+    w('Gleichungssystem', 'F', 'Zwei Gleichungen, die zusammengehören. Die Lösung muss zu beiden Gleichungen passen.'),
+    w('Schnittpunkt', 'F', 'Der Punkt, in dem sich zwei Geraden treffen. Er heißt S.'),
+    w('Lösung', 'F', 'Das Zahlenpaar, das zu beiden Gleichungen passt.'),
+    w('Punktprobe', 'G', 'Du setzt das Zahlenpaar in beide Gleichungen ein und prüfst, ob beide stimmen.'),
+    w('zeichnerisch', 'M', 'Mit einer Zeichnung: Du zeichnest beide Geraden und liest den Schnittpunkt ab.'),
+  ],
+  '8.4.3': [
+    w('gleichsetzen', 'F', 'Zwei Terme mit einem Gleichheitszeichen verbinden, weil beide gleich viel wert sind.'),
+    w('Gleichsetzungsverfahren', 'G', 'Ein Lösungsweg: Beide Gleichungen sind nach derselben Variable aufgelöst, die rechten Seiten werden gleichgesetzt.'),
+    w('auflösen', 'G', 'Eine Gleichung so umformen, dass eine Variable allein steht.'),
+    w('Tarif', 'M', 'Eine Regel für den Preis, zum Beispiel Grundgebühr und Preis je Stunde.'),
+  ],
+  '8.4.4': [
+    w('einsetzen', 'F', 'An die Stelle einer Variable eine Zahl oder einen Term schreiben.'),
+    w('Einsetzungsverfahren', 'G', 'Ein Lösungsweg: Der Term für eine Variable wird in die andere Gleichung eingesetzt.'),
+    w('Term', 'G', 'Ein Rechenausdruck aus Zahlen, Variablen und Rechenzeichen, zum Beispiel 2x + 1.'),
+    w('Klammer', 'G', 'Die Zeichen ( und ). Was in der Klammer steht, gehört zusammen.'),
+    w('Minusklammer', 'M', 'Eine Klammer, vor der ein Minus steht. Beim Auflösen wechselt jedes Glied in der Klammer das Vorzeichen.'),
+  ],
+  '8.4.5': [
+    w('addieren', 'F', 'Plus rechnen.'),
+    w('subtrahieren', 'F', 'Minus rechnen.'),
+    w('Additionsverfahren', 'G', 'Ein Lösungsweg: Die beiden Gleichungen werden addiert, sodass eine Variable wegfällt.'),
+    w('Subtraktionsverfahren', 'G', 'Ein Lösungsweg: Eine Gleichung wird von der anderen abgezogen, sodass eine Variable wegfällt.'),
+    w('vervielfachen', 'M', 'Jedes Glied einer Gleichung mit derselben Zahl malnehmen.'),
+  ],
+  '8.4.6': [
+    w('parallel', 'F', 'Zwei Geraden sind parallel, wenn sie überall denselben Abstand haben. Sie treffen sich nie.'),
+    w('unendlich viele', 'F', 'So viele, dass man sie nicht zählen kann.'),
+    w('Lösungsvielfalt', 'G', 'Ein Gleichungssystem hat keine Lösung, genau eine Lösung oder unendlich viele Lösungen.'),
+    w('identisch', 'M', 'Genau gleich: Zwei identische Geraden liegen aufeinander.'),
+    w('wahre Aussage', 'M', 'Eine Gleichung ohne Variable, die stimmt, zum Beispiel 0 = 0. Die Gleichung 0 = 5 ist eine falsche Aussage.'),
+  ],
 };
 
 Object.assign(wortspeicher, {
@@ -418,6 +483,18 @@ const merkzettel = {
   '8.3.7-K1': { regel: 'In y = mx + b ist b der Startwert für x = 0. Die Steigung m ist die Änderung, wenn x um 1 größer wird.', beispiel: 'Grundgebühr 5 €, je Stunde 3 €:\ny = 3x + 5' },
   '8.3.7-K2': { regel: 'Mit der Funktionsgleichung berechnest du Werte, die du nicht ablesen kannst. Prüfe am Ende, ob das Ergebnis zur Situation passt.', beispiel: 'y = 3x + 5 und x = 4:\ny = 3 · 4 + 5 = 17\nVier Stunden kosten 17 €.' },
   '8.3.X3-N1': { regel: 'Ändert sich eine Größe in gleichen Schritten, beschreibt eine lineare Funktion sie. So rechnest du Ertrag und Kosten voraus.', beispiel: 'Solaranlage: 4 kWh in jeder Sonnenstunde.\ny = 4x\n6 Sonnenstunden: 4 · 6 = 24' },
+  '8.4.1-V1': { regel: 'Eine Gleichung mit x und y hat viele Lösungen. Jede Lösung ist ein Zahlenpaar (x; y): Setze beide Zahlen ein und prüfe, ob die Gleichung stimmt.', beispiel: 'x + y = 7 und (2; 5):\n2 + 5 = 7\nDas Zahlenpaar ist eine Lösung.' },
+  '8.4.1-V2': { regel: 'Stelle die Gleichung nach y um und zeichne sie wie eine Funktionsgleichung als Gerade. Jeder Punkt der Geraden ist eine Lösung.', beispiel: '2x + y = 5 | − 2x\ny = −2x + 5\nStarte bei 5 auf der y-Achse.' },
+  '8.4.2-S1': { regel: 'Die Lösung von einem Gleichungssystem ist das Zahlenpaar, das beide Gleichungen erfüllt. Prüfe es mit der Punktprobe in (1) und in (2).', beispiel: '(1) y = x + 1 und (2) y = 2x − 1\n(2; 3) in (1): 3 = 2 + 1\n(2; 3) in (2): 3 = 2 · 2 − 1' },
+  '8.4.2-S2': { regel: 'Zeichne zu jeder Gleichung die Gerade. Der Schnittpunkt S der beiden Geraden gibt die Lösung an.', beispiel: 'Die Geraden schneiden sich in S(2|3).\nDie Lösung ist das Zahlenpaar (2; 3).' },
+  '8.4.3-K1': { regel: 'Gleichsetzungsverfahren: Sind beide Gleichungen nach y aufgelöst, setzt du die rechten Seiten gleich. Löse nach x und berechne dann y.', beispiel: '(1) y = 2x + 1 und (2) y = x + 4\n2x + 1 = x + 4, also x = 3\ny = 3 + 4 = 7, Lösung (3; 7)' },
+  '8.4.3-K2': { regel: 'Löse zuerst beide Gleichungen nach derselben Variable auf und setze dann gleich. In Sachaufgaben schreibst du erst auf, wofür x und y stehen.', beispiel: '(1) y − 2x = 1 wird zu y = 2x + 1\n(2) y = x + 4\nDann: 2x + 1 = x + 4' },
+  '8.4.4-N1': { regel: 'Einsetzungsverfahren: Ist eine Gleichung nach y aufgelöst, setzt du ihren Term für y in die andere Gleichung ein. Setze den Term in Klammern.', beispiel: '(1) y = x + 2 und (2) 3x + y = 14\n3x + (x + 2) = 14, also x = 3\ny = 3 + 2 = 5, Lösung (3; 5)' },
+  '8.4.4-N2': { regel: 'Löse zuerst eine Gleichung nach einer Variable auf. Steht vor der Klammer ein Minus oder eine Zahl, gilt das für jedes Glied in der Klammer.', beispiel: '(1) y = x + 2 und (2) 5x − 2y = 2\n5x − 2 · (x + 2) = 2\n5x − 2x − 4 = 2' },
+  '8.4.5-A1': { regel: 'Additionsverfahren: Addiere die beiden Gleichungen, wenn dabei eine Variable wegfällt. Stehen gleiche Glieder untereinander, subtrahierst du.', beispiel: '(1) 2x + y = 7 und (2) x − y = 2\n(1) + (2): 3x = 9, also x = 3\ny = 7 − 6 = 1, Lösung (3; 1)' },
+  '8.4.5-A2': { regel: 'Fällt beim Addieren noch keine Variable weg, vervielfachst du erst eine Gleichung. Nimm dabei jedes Glied auf beiden Seiten mal.', beispiel: '(1) 2x + 3y = 12 und (2) x − y = 1\n(2) · 3: 3x − 3y = 3\n(1) + (2): 5x = 15' },
+  '8.4.6-L1': { regel: 'Schneiden sich die Geraden, gibt es genau eine Lösung. Parallele Geraden bedeuten keine Lösung, aufeinanderliegende Geraden unendlich viele Lösungen.', beispiel: 'y = 2x + 1 und y = 2x − 3:\ngleiche Steigung, anderer Abschnitt\nparallel, also keine Lösung' },
+  '8.4.6-L2': { regel: 'Fallen beim Rechnen beide Variablen weg, entscheidet die Aussage: Eine falsche Aussage heißt keine Lösung, eine wahre Aussage unendlich viele Lösungen.', beispiel: '0 = 5 ist falsch: keine Lösung\n0 = 0 ist wahr: unendlich viele Lösungen' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -470,6 +547,18 @@ const voraussetzungen = {
   '8.3.7-K1': ['8.3.4-L1', '7.4.4-S2'],
   '8.3.7-K2': ['8.3.7-K1', '7.4.2-U1'],
   '8.3.X3-N1': ['8.3.7-K1'],
+  '8.4.1-V1': ['8.3.2-Q1', '7.3.1-V2'],
+  '8.4.1-V2': ['8.4.1-V1', '8.3.4-L1', '7.4.2-U1'],
+  '8.4.2-S1': ['8.4.1-V1', '8.3.2-Q2'],
+  '8.4.2-S2': ['8.4.2-S1', '8.4.1-V2'],
+  '8.4.3-K1': ['8.4.2-S1', '7.4.2-U2'],
+  '8.4.3-K2': ['8.4.3-K1', '8.4.1-V2', '8.3.7-K1'],
+  '8.4.4-N1': ['8.4.2-S1', '7.4.3-K1'],
+  '8.4.4-N2': ['8.4.4-N1', '8.1.5-K1'],
+  '8.4.5-A1': ['8.4.2-S1', '7.3.1-V2'],
+  '8.4.5-A2': ['8.4.5-A1', '8.4.3-K1', '8.4.4-N1'],
+  '8.4.6-L1': ['8.4.2-S2', '8.3.5-S1'],
+  '8.4.6-L2': ['8.4.6-L1', '8.4.5-A1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -522,6 +611,18 @@ const grundlagen = {
   '8.3.7-K1': 'Zu einer Situation mit Grundgebühr die passende Gleichung aus drei Gleichungen wählen, mit Wertetabelle',
   '8.3.7-K2': 'Am Schaubild einer Situation mit Grundgebühr einen Wert ablesen und mit der Gleichung nachrechnen',
   '8.3.X3-N1': 'Am Schaubild einer Solaranlage den Ertrag für eine Zahl von Sonnenstunden ablesen',
+  '8.4.1-V1': 'In einer Wertetabelle zu x + y = 7 fehlende Werte ergänzen und ein Zahlenpaar mit natürlichen Zahlen prüfen',
+  '8.4.1-V2': 'Punkte zu einer Gleichung y = mx + b aus der Wertetabelle eintragen und die Gerade zeichnen',
+  '8.4.2-S1': 'In zwei fertigen Wertetabellen das gemeinsame Zahlenpaar finden',
+  '8.4.2-S2': 'An zwei fertig gezeichneten Geraden den Schnittpunkt ablesen',
+  '8.4.3-K1': 'Zu zwei Gleichungen y = … den Ansatz aus drei Gleichungen wählen und mit dem Bild der Geraden die Lösung ergänzen',
+  '8.4.4-N1': 'Einen bekannten y-Wert oder einen kurzen Term in die zweite Gleichung einsetzen, mit Lücken',
+  '8.4.5-A1': 'Zwei Gleichungen addieren, bei denen y wegfällt, und die Lücken der neuen Gleichung ergänzen',
+  '8.4.3-K2': 'Zu zwei Tarifen mit Wertetabelle ablesen, wann beide gleich viel kosten',
+  '8.4.4-N2': 'Zu einem Bild mit zwei Strecken den passenden Term einsetzen und die Lücken ergänzen',
+  '8.4.5-A2': 'An zwei Gleichungen erkennen, ob addieren oder subtrahieren eine Variable wegfallen lässt',
+  '8.4.6-L1': 'Am Bild zweier Geraden wählen: genau eine Lösung, keine Lösung oder unendlich viele Lösungen',
+  '8.4.6-L2': 'An zwei Wertetabellen erkennen, ob es ein gemeinsames Zahlenpaar gibt',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
@@ -576,6 +677,18 @@ const bp = {
   '8.3.7-K1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
   '8.3.7-K2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
   '8.3.X3-N1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.4.1-V1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.1-V2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.2-S1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.2-S2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.3-K1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.3-K2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.4-N1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.4-N2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.5-A1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.5-A2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.6-L1': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
+  '8.4.6-L2': '3.2.1 Zahl – Variable – Operation (lineare Gleichungssysteme), Nummer nicht geprüft',
 };
 
 // IDs: Kapitel "8.1", Unterkapitel "8.1.3", Abstecher "8.1.X2", Lernziel "8.1.3-B2". Unterkapitel ohne feine Lernziele haben "8.2.1-L1".

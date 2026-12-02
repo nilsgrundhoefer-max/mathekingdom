@@ -67,12 +67,14 @@ Gebaut in Version 0.86 (ADR 0070): 17 Lernziele, zusammen 408 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 4.1 | Lineare Gleichungen mit zwei Variablen | Pflicht ab M | Ich kann lineare Gleichungen mit zwei Variablen lösen. |
-| 4.2 | Lineare Gleichungssysteme | Pflicht ab M | Ich kann lineare Gleichungssysteme lösen. |
-| 4.3 | Gleichsetzungsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen. |
-| 4.4 | Einsetzungsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Einsetzungsverfahrens lösen. |
-| 4.5 | Additionsverfahren | Pflicht ab M | Ich kann lineare Gleichungssysteme mithilfe des Additions- und Subtraktionsverfahrens lösen. |
-| 4.6 | Lösungsvielfalt | Pflicht ab M | Ich kann die Anzahl der Lösungen eines linearen Gleichungssystems ablesen und bestimmen. |
+| 4.1 | Lineare Gleichungen mit zwei Variablen | Pflicht ab M | Ich kann Zahlenpaare prüfen und finden, die eine lineare Gleichung mit zwei Variablen lösen.<br>Ich kann eine lineare Gleichung mit zwei Variablen nach y umstellen und als Gerade zeichnen. |
+| 4.2 | Lineare Gleichungssysteme | Pflicht ab M | Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.<br>Ich kann ein lineares Gleichungssystem zeichnerisch lösen. |
+| 4.3 | Gleichsetzungsverfahren | Pflicht ab M | Ich kann ein lineares Gleichungssystem mit dem Gleichsetzungsverfahren lösen.<br>Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Gleichsetzungsverfahren lösen. |
+| 4.4 | Einsetzungsverfahren | Pflicht ab M | Ich kann ein lineares Gleichungssystem mit dem Einsetzungsverfahren lösen.<br>Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Einsetzungsverfahren lösen. |
+| 4.5 | Additionsverfahren | Pflicht ab M | Ich kann ein lineares Gleichungssystem mit dem Additions- und Subtraktionsverfahren lösen.<br>Ich kann Gleichungen passend vervielfachen, ein Verfahren wählen und Sachaufgaben lösen. |
+| 4.6 | Lösungsvielfalt | Pflicht ab M | Ich kann am Schaubild und an den Gleichungen ablesen, wie viele Lösungen ein lineares Gleichungssystem hat.<br>Ich kann rechnerisch bestimmen, wie viele Lösungen ein lineares Gleichungssystem hat. |
+
+Gebaut in Version 0.87 (ADR 0071): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niveau und Lernziel. Die Gleichungen heißen (1) und (2), die Lösung ist das Zahlenpaar (x; y), der Schnittpunkt S(x|y); L = {…} kommt nicht vor. F arbeitet immer mit Bild oder Wertetabelle, mit natürlichen Zahlen und Gleichungen der Form y = … G rechnet mit ganzen Zahlen. M formt erst um und löst Sachaufgaben. E rechnet mit Brüchen, ordnet Gleichungen, arbeitet mit Parametern, sucht Fehler und begründet. Alle Unterkapitel sind Pflicht ab M, haben aber Aufgaben auf allen Stufen. Der geführte Weg besteht aus Ansatz, Umformungskette, zweiter Variable und Zahlenpaar; die Punktprobe ist ein eigener Teil. Das Subtraktionsverfahren gehört zum Lernziel des Additionsverfahrens. Bei der Lösungsvielfalt heißt es „keine Lösung“, „genau eine Lösung“ und „unendlich viele Lösungen“. 24 Heftaufgaben auf M und E tragen das Heftband.
 
 ## Kapitel 5: Prozente und Zinsen
 

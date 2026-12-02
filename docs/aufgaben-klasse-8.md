@@ -1,10 +1,10 @@
 # Aufgaben Klasse 8: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1128 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-8.json` (1416 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1128).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1416).
 
 ## 8.1.1-A1: Ich kann einen Faktor mit einer Summe multiplizieren, auch mit negativem Faktor, und eine Summe durch eine Zahl teilen.
 
@@ -2346,6 +2346,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Z
   | **y** | **2** | **1** | 0 | **−1** | **−2** |
 
 - `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. / Trage die drei Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −1 | 1 | 2 / y: 1 | −3 | −5)_ _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **(−1|1) (1|−3) (2|−5)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☑ Ja ☐ Nein
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
@@ -2358,6 +2359,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Z
   | **y** | **8** | **2** | −1 | **−7** | **−13** |
 
 - `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. Trage die vier Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −2 | 0 | 1 | 3 / y: −3 | 1 | 0 | 2)_ _(Gitterzeichnen, 4 Punkte antippen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **(−2|−3) (0|1) (1|0) (3|2)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☐ Ja ☑ Nein
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für eine Funktion gilt die Zuordnung x → 4x + 2. Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
 
   | **x** | −2 | 0 | 1 | 3 | **5** |
@@ -2390,6 +2392,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne für jede Zahl in der oberen Z
 
 - `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Schaubild zeigt den Wasserstand im Burgbrunnen. Emre liest vier Wertepaare ab: (2|10), (8|2), (14|8), (20|12). Ein Wertepaar ist falsch. Gib für dieses Wertepaar den richtigen zweiten Wert an. _(Bild: Schaubild: nach rechts „Zeit in Tagen“ bis 20 (ein Kästchen = 2), nach oben „Wasserstand in m“ bis 14 (ein Kästchen = 2); Linienzug (0|2) → (2|10) → (8|2) → (14|10) → (18|8) → (20|12))_ Lösung: **10 m**. Typische Fehler: 8 (sach-frage-verfehlt), 14 (schaubild-achsen-vertauscht).
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Wertetabelle gehört zu einer Funktion. Trage die fünf Wertepaare als Punkte ein. _(Bild: Wertetabelle: x: −3 | −2 | 0 | 2 | 3 / y: 2 | 3 | −1 | −3 | −4)_ _(Gitterzeichnen, 5 Punkte antippen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **(−3|2) (−2|3) (0|−1) (2|−3) (3|−4)**
+  - Nachfrage: Liegen die Punkte auf einer Geraden? ☐ Ja ☑ Nein
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die Zuordnung an, die zur Wertetabelle passt. _(Bild: Wertetabelle: x: −2 | −1 | 0 | 1 | 2 / y: −7 | −5 | −3 | −1 | 1)_
   - ☐ x → −3x + 2
   - ☐ x → 2x
@@ -3630,6 +3633,947 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Startwert ist negativ: Das ist di
   - c) Bestimme durch Probieren, bei wie vielen Kilowattstunden beide Tarife gleich viel kosten. **50 kWh**. Typische Fehler: 1 (sach-falsche-rechnung).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Balkonkraftwerk kostet in der Anschaffung 480 € und spart jeden Monat 8 € Stromkosten. Berechne den Gewinn nach 10 Jahren. Lösung: **480 €**. Typische Fehler: −400 (sach-falsche-rechnung), 960 (fkt-grundgebuehr-vergessen), 1440 (vorzeichen-vergessen).
 
+## 8.4.1-V1: Ich kann Zahlenpaare prüfen und finden, die eine lineare Gleichung mit zwei Variablen lösen.
+
+Grundlage, die F übt: In einer Wertetabelle zu x + y = 7 fehlende Werte ergänzen und ein Zahlenpaar mit natürlichen Zahlen prüfen
+
+Baut auf: 8.3.2-Q1 (Ich kann mit einer Funktionsgleichung Werte berechnen.), 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x in die Gleichung ein. Suche dann die Zahl für y, mit der die Gleichung stimmt. *Beispiel:* Beginne mit x = 1. *Lösungsschritt:* Für x = 1 ist y = 11.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gleichung x + y = 12 hat viele Lösungen. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 5 |
+  |---|---|---|---|---|
+  | **y** | **11** | 10 | **9** | **7** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle gehört zur Gleichung y = 2x + 4. / Nur ein Zahlenpaar löst die Gleichung. / Kreuze dieses Zahlenpaar an. _(Bild: Wertetabelle: x: 0 | 2 | 3 | 5 / y: 4 | 8 | 10 | 14)_
+  - ☐ (6; 14)
+  - ☐ (5; 15)
+  - ☑ (5; 14)
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (5; ▢) löst die Gleichung x + y = 8. / Bestimme die fehlende Zahl. _(Bild: Wertetabelle: x: 3 | 4 | 5 / y: 5 | 4 | ?)_ Lösung: **3**. Typische Fehler: 5 (lgs-nur-eine-variable), 13 (vorzeichen-vergessen), 8 (sach-frage-verfehlt).
+- `04` AFB I · _Modellieren_ · Eine Gleichung lautet x + y = 8. / Prüfe das Zahlenpaar (3; 5). _(Bild: Wertetabelle: x: 3 | 4 | 5 / y: 5 | 4 | 3)_
+  - a) Berechne die linke Seite: 3 + 5 **8**.
+  - b) Kreuze die richtige Antwort an. ☐ Das Zahlenpaar löst die Gleichung nicht. · ☑ Das Zahlenpaar löst die Gleichung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gleichung x + y = 9 hat viele Lösungen. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 0 | 1 | 4 | 5 |
+  |---|---|---|---|---|
+  | **y** | **9** | **8** | 5 | **4** |
+
+- `06` AFB I · _Modellieren_ · Eine Gleichung lautet 2x + y = 11. / Prüfe das Zahlenpaar (4; 5). _(Bild: Wertetabelle: x: 0 | 5 / y: 11 | 1)_
+  - a) Berechne die linke Seite: 2 · 4 + 5 **13**.
+  - b) Kreuze die richtige Antwort an. ☑ Das Zahlenpaar löst die Gleichung nicht. · ☐ Das Zahlenpaar löst die Gleichung.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die Zahl für x in die Gleichung ein. Suche dann die Zahl für y, mit der die Gleichung stimmt. *Beispiel:* Beginne mit x = 1. *Lösungsschritt:* Für x = 1 ist y = 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gleichung x + y = 11 hat viele Lösungen. / Ergänze die Wertetabelle.  _(Wertetabelle; fett = Eingabefeld)_
+
+  | **x** | 1 | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|---|
+  | **y** | **10** | **9** | 8 | **7** | **6** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gleichung lautet 2x + y = 9. / Prüfe das Zahlenpaar (−1; 11). / Kreuze die richtige Antwort an. _(Bild: Wertetabelle: x: −2 | −1 | 3 / y: 13 | 11 | 3)_
+  - ☐ Nein. / Das Zahlenpaar löst die Gleichung nicht.
+  - ☑ Ja. / Das Zahlenpaar löst die Gleichung.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (5; ▢) löst die Gleichung −2x + y = −1. / Bestimme die fehlende Zahl. _(Bild: Wertetabelle: x: −3 | −1 | 5 / y: −7 | −3 | ?)_ Lösung: **9**. Typische Fehler: 5 (lgs-nur-eine-variable), −11 (vorzeichen-vergessen), −1 (sach-frage-verfehlt).
+- `04` AFB I · _Modellieren_ · Eine Gleichung lautet −2x + y = 10. / Prüfe das Zahlenpaar (−4; 4). _(Bild: Wertetabelle: x: 2 | 5 / y: 14 | 20)_
+  - a) Berechne die linke Seite: −2 · (−4) + 4 **12**.
+  - b) Kreuze die richtige Antwort an. ☐ Das Zahlenpaar löst die Gleichung. · ☑ Das Zahlenpaar löst die Gleichung nicht.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gleichung lautet 2x + y = −1. / Nur ein Zahlenpaar löst die Gleichung. / Kreuze dieses Zahlenpaar an.
+  - ☐ (−7; 3)
+  - ☑ (3; −7)
+  - ☐ (5; −12)
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Gleichung lautet −2x + y = 7. / Prüfe das Zahlenpaar (1; 11). / Kreuze die richtige Antwort an.
+  - ☐ Ja. / Das Zahlenpaar löst die Gleichung.
+  - ☑ Nein. / Das Zahlenpaar löst die Gleichung nicht.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die erste Zahl für x ein und die zweite Zahl für y. *Lösungsschritt:* 5 · (−1) + 2 · 6 = 7
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze das Zahlenpaar an, das die Gleichung 5x + 2y = 7 löst.
+  - ☐ (3; −5)
+  - ☐ (−1; −6)
+  - ☑ (−1; 6)
+  - ☐ (6; −1)
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (▢; 0) löst die Gleichung 2x − 3y = 6. Bestimme die fehlende Zahl. Lösung: **3**. Typische Fehler: 0 (lgs-paar-vertauscht), −3 (vorzeichen-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Karte für Erwachsene kostet 8 €, eine Karte für Kinder 2 €. Eine Gruppe mit x Erwachsenen und y Kindern bezahlt zusammen 38 €. Kreuze die Gleichung an, die zur Situation passt.
+  - ☐ 2x + 8y = 38
+  - ☐ 8x − 2y = 38
+  - ☐ x + y = 38
+  - ☑ 8x + 2y = 38
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe mit einer Rechnung, ob das Zahlenpaar (−4; 9) die Gleichung −3x − 2y = −8 löst.
+  - ☐ Ja, denn −3 · (−4) − 2 · 9 = −6.
+  - ☑ Nein, denn −3 · (−4) − 2 · 9 = −6.
+  - ☐ Nein, denn −3 · 9 − 2 · (−4) = −19.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lege zur Gleichung 2x + y = 6 eine Wertetabelle für x = 0 bis x = 4 an. Gib den y-Wert für x = 4 an. Lösung: **−2**. Typische Fehler: 2 (vorzeichen-vergessen), 6 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Kasse liegen x Scheine zu 5 € und y Münzen zu 2 €. Zusammen sind es 14 €. Dazu gehört die Gleichung 5x + 2y = 14. Bestimme y für x = 2. Lösung: **2**. Typische Fehler: 4 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die erste Zahl für x ein und die zweite Zahl für y.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle Zahlenpaare an, die die Gleichung 4x + 2y = −18 lösen.
+  - ☐ (−3; −1)
+  - ☑ (2; −13)
+  - ☑ (4; −17)
+  - ☐ (−1; −4)
+  - ☑ (−4; −1)
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (−3; 4) löst die Gleichung ax + 2y = −1. Bestimme a. Lösung: **3**. Typische Fehler: −3 (vorzeichen-vergessen), −9 (sach-schritt-vergessen).
+- `03` AFB II · _Argumentieren_ · Jonas prüft das Zahlenpaar (2; 7) an der Gleichung 3x + y = 13 und rechnet: 3 · 7 + 2 = 23. Beurteile die Rechnung.
+  - ☐ Das stimmt nicht. Richtig ist 3 + 2 + 7 = 12.
+  - ☐ Das stimmt nicht. Richtig ist 3 · (2 + 7) = 27.
+  - ☐ Das stimmt. Das Zahlenpaar löst die Gleichung nicht.
+  - ☑ Das stimmt nicht. Die 2 gehört zu x und die 7 zu y: 3 · 2 + 7 = 13.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (−1; ▢) löst die Gleichung 3x + 2y = 14. Bestimme die fehlende Zahl als Dezimalzahl. Lösung: **8,5**. Typische Fehler: −1 (lgs-nur-eine-variable), 14 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme alle Zahlenpaare aus natürlichen Zahlen größer als 0, die die Gleichung 4x + 3y = 48 lösen. Gib an, wie viele es sind. Lösung: **3**. Typische Fehler: 4 (sach-frage-verfehlt), 5 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Kasse liegen x Scheine zu 5 € und y Münzen zu 2 €. Zusammen sind es 30 €. Beide Zahlen x und y sind natürliche Zahlen und größer als 0. Bestimme, wie viele Zahlenpaare zur Situation passen. Lösung: **2**. Typische Fehler: 1 (lgs-nur-eine-gleichung), 3 (sach-frage-verfehlt), 4 (sach-frage-verfehlt).
+
+## 8.4.1-V2: Ich kann eine lineare Gleichung mit zwei Variablen nach y umstellen und als Gerade zeichnen.
+
+Grundlage, die F übt: Punkte zu einer Gleichung y = mx + b aus der Wertetabelle eintragen und die Gerade zeichnen
+
+Baut auf: 8.4.1-V1 (Ich kann Zahlenpaare prüfen und finden, die eine lineare Gleichung mit zwei Variablen lösen.), 8.3.4-L1 (Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.), 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe das Glied mit x auf die andere Seite. Rechne dazu auf beiden Seiten gleich. *Beispiel:* Aus y − 3x = 2 wird y = 3x + 2. *Lösungsschritt:* Am Ende steht y = 3x + 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade im Bild gehört zur Gleichung y − 3x = 4. / Ergänze die Gleichung mit y am Anfang. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|4) und (2|10))_ Lösung: m = **3**, b = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gleichung y − 2x = 2 hat viele Lösungen. / Trage die Lösungen für x = 0, x = 1 und x = 2 als Punkte ein. _(Gitterzeichnen, 3 Punkte antippen; Koordinatensystem 8 × 10)_ Lösung: **(0|2) (1|4) (2|6)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zur Gleichung y − x = 4 gehört y = x + 4. / Zeichne die Gerade. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|4) und (6|10)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gerade gehört zur Gleichung y − 3x = 2. / Kreuze das passende Bild an.
+  - ☑ A _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (2|8))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|0) und (3|9))_
+  - ☐ C _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|2) und (2|10))_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade im Bild gehört zur Gleichung y − x = 4. / Das Zahlenpaar (2; ▢) ist eine Lösung. / Bestimme die fehlende Zahl. _(Bild: Koordinatensystem 8 × 10; Gerade durch (0|4) und (6|10))_ Lösung: **6**. Typische Fehler: 2 (lgs-nur-eine-variable), 4 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zur Gleichung y − x = 2 gehört y = x + 2. / Zeichne die Gerade. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 8 × 10)_ Lösung: **zum Beispiel durch (0|2) und (8|10)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe das Glied mit x auf die andere Seite. Rechne dazu auf beiden Seiten gleich. *Beispiel:* Aus y − 3x = 2 wird y = 3x + 2. *Lösungsschritt:* Am Ende steht y = −x − 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Stelle die Gleichung x + y = −2 nach y um. / Ergänze. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−5|3) und (3|−5))_ Lösung: m = **−1**, b = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Stelle die Gleichung y − 3x = −3 nach y um. / Zeichne dann die Gerade. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (0|−3) und (2|3)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade gehört zur Gleichung −2x + y = 4. / Kreuze das passende Bild an.
+  - ☐ A _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (0|4) und (4|−4))_
+  - ☐ B _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−3|−5) und (0|4))_
+  - ☑ C _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−4|−4) und (0|4))_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade im Bild gehört zur Gleichung y − 3x = −3. / Das Zahlenpaar (1; ▢) ist eine Lösung. / Bestimme die fehlende Zahl. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (0|−3) und (2|3))_ Lösung: **0**. Typische Fehler: 1 (lgs-nur-eine-variable), −3 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung x + y = 3 nach y um. / Ergänze. / y = ▢x + ▢ Lösung: m = **−1**, b = **3**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Stelle die Gleichung −3x + y = 1 nach y um. / Zeichne dann die Gerade. / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5)_ Lösung: **zum Beispiel durch (−2|−5) und (1|4)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe erst das Glied mit x auf die andere Seite. Teile dann jedes Glied durch die Zahl vor y. *Lösungsschritt:* Am Ende steht y = 2x − 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung 4x − 2y = 8 nach y um. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **2x − 4**. Typische Fehler: −2x − 4 (gl-gegenoperation), −4x + 8 (gl-eine-seite), 2x + 4 (vorzeichen-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zeichne die Gerade zur Gleichung −x + 2y = 2. Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **zum Beispiel durch (−6|−2) und (6|4)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade zur Gleichung −2x + 2y = −24 schneidet die x-Achse. Bestimme den x-Wert dieses Punktes. Lösung: **12**. Typische Fehler: −12 (fkt-b-x-achse).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung die passende Gleichung mit y am Anfang zu. Lösung: 3x + y = 4 → y = −3x + 4, −2x + y = −4 → y = 2x − 4, 3x − y = −5 → y = 3x + 5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Stelle die Gleichung −x + y = −3 nach y um und zeichne die Gerade. Gib an, bei welchem x-Wert die Gerade die x-Achse schneidet. Lösung: **3**. Typische Fehler: −3 (fkt-b-x-achse).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung x + 3y = 12 nach y um. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **−1⁄3x + 4**. Typische Fehler: 1⁄3x + 4 (gl-gegenoperation), −x + 12 (gl-eine-seite), −1⁄3x − 4 (vorzeichen-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle jede Gleichung nach y um und vergleiche mit der gegebenen Gleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungen an, die dieselbe Gerade beschreiben wie y = −3x + 5.
+  - ☑ −3x − y = −5
+  - ☐ 6x + 2y = 5
+  - ☑ 3x + y = 5
+  - ☐ −5x + y = −3
+  - ☐ 2y = −3x + 10
+- `02` AFB II · _Argumentieren_ · Noah stellt die Gleichung 3x + y = 5 nach y um und schreibt: y = 3x + 5. Beurteile die Umformung.
+  - ☐ Das stimmt nicht. Richtig ist y = −3x − 5.
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Richtig ist y = −3x + 5.
+  - ☐ Das stimmt nicht. Richtig ist y = 3x − 5.
+  - ☐ Das stimmt nicht. Richtig ist y = 5x − 3.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung −x + 4y + 8 = 0 nach y um. _(Term eintippen, Tasten x; jeder gleichwertige Term ist richtig)_ Lösung: **1⁄4x − 2**. Typische Fehler: −1⁄4x − 2 (gl-gegenoperation), x − 8 (gl-eine-seite), 1⁄4x + 2 (vorzeichen-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gerade zur Gleichung ax + 2y = −8 geht durch den Punkt P(−2|−2). Bestimme a. Lösung: **2**. Typische Fehler: −2 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Gerade zur Gleichung 2x − 3y = −6 mit ihren beiden Achsenpunkten. Die Gerade bildet mit den beiden Achsen ein Dreieck. Gib seinen Flächeninhalt in Kästchen an. Lösung: **3**. Typische Fehler: 6 (formel-verwechselt), 5 (sach-falsche-rechnung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung die passende Gleichung mit y am Anfang zu. Lösung: −x + 2y = 4 → y = 1⁄2x + 2, −3x + 2y = −4 → y = 3⁄2x − 2, 2x + y = 3 → y = −2x + 3
+
+## 8.4.2-S1: Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.
+
+Grundlage, die F übt: In zwei fertigen Wertetabellen das gemeinsame Zahlenpaar finden
+
+Baut auf: 8.4.1-V1 (Ich kann Zahlenpaare prüfen und finden, die eine lineare Gleichung mit zwei Variablen lösen.), 8.3.2-Q2 (Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und das Schaubild zu einer Funktionsgleichung zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in beiden Tabellen dieselbe Spalte: gleicher x-Wert und gleicher y-Wert. *Beispiel:* Dieses Zahlenpaar löst beide Gleichungen. *Lösungsschritt:* Bei x = 1 steht in beiden Tabellen y = 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = 3x + 1 / (2) y = x + 3 / Ein Zahlenpaar steht in beiden Tabellen. / Ergänze die Lösung. / Lösung: (▢; ▢) _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 | 4 / y: 1 | 4 | 7 | 10 | 13; (2): x: 0 | 1 | 2 | 3 | 4 / y: 3 | 4 | 5 | 6 | 7)_ Lösung: x = **1**, y = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zu Gleichung (2) hat zwei Lücken. / (1) y = x + 6 / (2) y = 3x + 4 / Ergänze die Werte und die Lösung. / Für x = 1: y = ▢ / Für x = 2: y = ▢ / Lösung: (▢; ▢) _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 / y: 6 | 7 | 8 | 9; (2): x: 0 | 1 | 2 | 3 / y: 4 | ? | ? | 13)_ Lösung: a = **7**, b = **10**, x = **1**, y = **7**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Nur ein Zahlenpaar löst beide Gleichungen. / (1) y = x + 2 / (2) y = 2x / Kreuze dieses Zahlenpaar an. _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 / y: 2 | 3 | 4 | 5; (2): x: 0 | 1 | 2 | 3 / y: 0 | 2 | 4 | 6)_
+  - ☐ (4; 8)
+  - ☐ (4; 6)
+  - ☑ (2; 4)
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Prüfe das Zahlenpaar (2; 4) an beiden Gleichungen. / (1) y = x + 2 / (2) y = 2x _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|0) und (5|10))_
+  - a) Berechne die rechte Seite von (1): 2 + 2 **4**.
+  - b) Berechne die rechte Seite von (2): 2 · 2 **4**.
+  - c) Kreuze die richtige Antwort an. ☑ Das Zahlenpaar löst beide Gleichungen. · ☐ Das Zahlenpaar löst nur Gleichung (1). · ☐ Das Zahlenpaar löst nur Gleichung (2).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = x + 4 / (2) y = 3x / Ein Zahlenpaar steht in beiden Tabellen. / Ergänze die Lösung. / Lösung: (▢; ▢) _(Bild: 2 Wertetabellen: (1): x: 1 | 2 | 3 | 4 | 5 / y: 5 | 6 | 7 | 8 | 9; (2): x: 1 | 2 | 3 | 4 | 5 / y: 3 | 6 | 9 | 12 | 15)_ Lösung: x = **2**, y = **6**
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Prüfe das Zahlenpaar (2; 6) an beiden Gleichungen. / (1) y = 3x / (2) y = x + 2 _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (3|9), Gerade h durch (0|2) und (8|10))_
+  - a) Berechne die rechte Seite von (1): 3 · 2 **6**.
+  - b) Berechne die rechte Seite von (2): 2 + 2 **4**.
+  - c) Kreuze die richtige Antwort an. ☐ Das Zahlenpaar löst nur Gleichung (2). · ☑ Das Zahlenpaar löst nur Gleichung (1). · ☐ Das Zahlenpaar löst beide Gleichungen.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in beiden Tabellen dieselbe Spalte: gleicher x-Wert und gleicher y-Wert. *Beispiel:* Dieses Zahlenpaar löst beide Gleichungen. *Lösungsschritt:* Bei x = −1 steht in beiden Tabellen y = 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = 4x + 4 / (2) y = 3x + 3 / Ein Zahlenpaar steht in beiden Tabellen. / Ergänze die Lösung. / Lösung: (▢; ▢) _(Bild: 2 Wertetabellen: (1): x: −2 | −1 | 0 | 1 | 2 / y: −4 | 0 | 4 | 8 | 12; (2): x: −2 | −1 | 0 | 1 | 2 / y: −3 | 0 | 3 | 6 | 9)_ Lösung: x = **−1**, y = **0**
+- `02` AFB I · _Modellieren_ · Prüfe das Zahlenpaar (−3; 0) an beiden Gleichungen. / (1) y = 4x + 12 / (2) y = 2x + 6
+  - a) Berechne die rechte Seite von (1): 4 · (−3) + 12 **0**.
+  - b) Berechne die rechte Seite von (2): 2 · (−3) + 6 **0**.
+  - c) Kreuze die richtige Antwort an. ☑ Das Zahlenpaar löst beide Gleichungen. · ☐ Das Zahlenpaar löst nur Gleichung (2). · ☐ Das Zahlenpaar löst nur Gleichung (1).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Zahlenpaar löst beide Gleichungen. / (1) y = x − 3 / (2) y = 2x − 4 / Kreuze dieses Zahlenpaar an.
+  - ☑ (1; −2)
+  - ☐ (3; 0)
+  - ☐ (3; 2)
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) x + y = 8 / (2) x − y = 2 / Löse das Gleichungssystem durch Probieren. _(Bild: 2 Wertetabellen: (1): x: 2 | 3 | 4 | 5 | 6 / y: 6 | 5 | 4 | 3 | 2; (2): x: 2 | 3 | 4 | 5 | 6 / y: 0 | 1 | 2 | 3 | 4)_ _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 5, Zahlenpaar (5; 3)**.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Wertetabelle zu Gleichung (2) hat zwei Lücken. / (1) y = −2x / (2) y = −x − 1 / Ergänze die Werte und die Lösung. / Für x = 1: y = ▢ / Für x = 2: y = ▢ / Lösung: (▢; ▢) _(Bild: 2 Wertetabellen: (1): x: −1 | 0 | 1 | 2 / y: 2 | 0 | −2 | −4; (2): x: −1 | 0 | 1 | 2 / y: 0 | −1 | ? | ?)_ Lösung: a = **−2**, b = **−3**, x = **1**, y = **−2**
+- `06` AFB III · _Modellieren_ · Prüfe das Zahlenpaar (3; −8) an beiden Gleichungen. / (1) y = −3x + 1 / (2) y = −x − 3
+  - a) Berechne die rechte Seite von (1): −3 · 3 + 1 **−8**.
+  - b) Berechne die rechte Seite von (2): −3 − 3 **−6**.
+  - c) Kreuze die richtige Antwort an. ☐ Das Zahlenpaar löst nur Gleichung (2). · ☑ Das Zahlenpaar löst nur Gleichung (1). · ☐ Das Zahlenpaar löst beide Gleichungen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche Zahlenpaare, die Gleichung (1) lösen. Prüfe jedes davon an Gleichung (2). *Lösungsschritt:* Die Lösung hat den x-Wert 8.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 2x + y = 21 / (2) x − y = 3 / Löse das Gleichungssystem durch Probieren. _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 8, Zahlenpaar (8; 5)**.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zahlenpaar löst das Gleichungssystem. / (1) y = x − 3 / (2) 2x − y = 2 / Kreuze dieses Zahlenpaar an. Prüfe mit der Punktprobe.
+  - ☑ (−1; −4)
+  - ☐ (1; 0)
+  - ☐ (−4; −1)
+  - ☐ (−2; −6)
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Summe von zwei Zahlen x und y ist 27. Die Zahl x ist um 7 größer als y. Stelle das Gleichungssystem auf und löse es durch Probieren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) x + y = 7 und (2) x − y = 27 / ☐ (1) x · y = 27 und (2) x − y = 7 / ☑ (1) x + y = 27 und (2) x − y = 7 / ☐ (1) x + y = 27 und (2) y − x = 7); nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen; Antwortsatz (Auswahl: ☐ Die Zahlen sind 24 und 10. / ☐ Die Zahlen sind 27 und 7. / ☑ Die Zahlen sind 17 und 10.))_ Lösung: **x = 17, Zahlenpaar (17; 10)**.
+- `04` AFB I · _Modellieren_ · Prüfe das Zahlenpaar (−3; −1) an beiden Gleichungen. / (1) y = 4x + 11 / (2) 2x + 2y = 2
+  - a) Berechne die rechte Seite von (1): 4 · (−3) + 11 **−1**.
+  - b) Berechne die linke Seite von (2): 2 · (−3) + 2 · (−1) **−8**.
+  - c) Kreuze die richtige Antwort an. ☑ Das Zahlenpaar löst nur Gleichung (1). · ☐ Das Zahlenpaar löst beide Gleichungen. · ☐ Das Zahlenpaar löst nur Gleichung (2).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lege zu beiden Gleichungen eine Wertetabelle für x = 0 bis x = 5 an. / (1) y = 2x + 1 / (2) x + y = 4 / Bestimme die Lösung und mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **3**. Typische Fehler: 1 (lgs-paar-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In der Burgküche stehen x große und y kleine Töpfe, zusammen 25 Töpfe. Es sind 7 große Töpfe mehr als kleine. Stelle das Gleichungssystem auf und löse es durch Probieren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) x + y = 7 und (2) x − y = 25 / ☑ (1) x + y = 25 und (2) x − y = 7 / ☐ (1) x + y = 25 und (2) y − x = 7 / ☐ (1) x · y = 25 und (2) x − y = 7); nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen; Antwortsatz (Auswahl: ☐ Es sind 25 große und 7 kleine Töpfe. / ☑ Es sind 16 große und 9 kleine Töpfe. / ☐ Es sind 9 große und 16 kleine Töpfe.))_ Lösung: **x = 16, Zahlenpaar (16; 9)**.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mache die Punktprobe in beiden Gleichungen. Eine Lösung muss beide Gleichungen erfüllen.
+
+- `01` AFB I · _Argumentieren_ · Lena behauptet: „Das Zahlenpaar (6; 4) ist die Lösung, denn es erfüllt Gleichung (1).“ Beurteile die Aussage. / (1) y = −x + 10 / (2) −2x + y = −2
+  - ☐ Das stimmt nicht. Das Zahlenpaar erfüllt auch Gleichung (1) nicht.
+  - ☐ Das stimmt. Das Zahlenpaar erfüllt auch Gleichung (2).
+  - ☐ Das stimmt. Eine erfüllte Gleichung reicht aus.
+  - ☑ Das stimmt nicht. Das Zahlenpaar erfüllt Gleichung (2) nicht.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Zahlenpaar (4; −1) ist die Lösung des Gleichungssystems. Bestimme a. / (1) x + y = 3 / (2) ax + y = 11 Lösung: **3**. Typische Fehler: −3 (vorzeichen-vergessen), 12 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungssysteme an, die das Zahlenpaar (−2; 1) als Lösung haben.
+  - ☐ 2x + 2y = −2 und 3x − y = −8
+  - ☐ −x − y = 1 und 3x + 2y = −3
+  - ☐ 3x + y = −5 und 2x + 2y = −3
+  - ☑ 2x − y = −5 und 3x − y = −7
+  - ☑ 3x + 2y = −4 und −x − y = 1
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) x + y = 9 / (2) x − y = 4 / Löse das Gleichungssystem durch Probieren. Die Lösung enthält Dezimalzahlen. _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 13⁄2, Zahlenpaar (13⁄2; 5⁄2)**.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lege zu beiden Gleichungen eine Wertetabelle für x = −3 bis x = 3 an. / (1) 2x + y = −7 / (2) −3x + y = −2 / Bestimme die Lösung und mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−5**. Typische Fehler: −1 (lgs-paar-vertauscht), 5 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zum Burgfest kommen x Kinder und y Erwachsene, zusammen 24 Gäste. Es sind 6 Kinder mehr als Erwachsene. Stelle das Gleichungssystem auf und löse es durch Probieren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) x + y = 24 und (2) y − x = 6 / ☐ (1) x · y = 24 und (2) x − y = 6 / ☑ (1) x + y = 24 und (2) x − y = 6 / ☐ (1) x + y = 6 und (2) x − y = 24); nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen; Antwortsatz (Auswahl: ☑ Es kommen 15 Kinder und 9 Erwachsene. / ☐ Es kommen 24 Kinder und 6 Erwachsene. / ☐ Es kommen 9 Kinder und 15 Erwachsene.))_ Lösung: **x = 15, Zahlenpaar (15; 9)**.
+
+## 8.4.2-S2: Ich kann ein lineares Gleichungssystem zeichnerisch lösen.
+
+Grundlage, die F übt: An zwei fertig gezeichneten Geraden den Schnittpunkt ablesen
+
+Baut auf: 8.4.2-S1 (Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.), 8.4.1-V2 (Ich kann eine lineare Gleichung mit zwei Variablen nach y umstellen und als Gerade zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt, in dem sich die beiden Geraden treffen. *Beispiel:* Lies erst den x-Wert an der Achse nach rechts ab und dann den y-Wert an der Achse nach oben. *Lösungsschritt:* Der Schnittpunkt ist S(1|6).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Lies den Schnittpunkt ab. / S(▢|▢) _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|5) und (5|10), Gerade h durch (0|4) und (3|10))_ Lösung: x = **1**, y = **6**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Geraden g und h gehören zu den Gleichungen (1) und (2). / (1) y = x + 6 / (2) y = 3x + 2 / Kreuze die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|6) und (4|10), Gerade h durch (0|2) und (2|8))_
+  - ☐ (8; 2)
+  - ☐ (0; 6)
+  - ☑ (2; 8)
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Gib den x-Wert vom Schnittpunkt an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|1) und (3|10), Gerade h durch (0|3) und (3|9))_ Lösung: **2**. Typische Fehler: 7 (lgs-paar-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bild zeigt die Geraden zu beiden Gleichungen. / (1) y = x + 3 / (2) y = 3x + 1 / Kreuze das passende Bild an.
+  - ☐ A _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|3) und (3|9), Gerade h durch (0|1) und (3|10))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|3) und (7|10), Gerade h durch (0|2) und (2|8))_
+  - ☑ C _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|3) und (7|10), Gerade h durch (0|1) und (3|10))_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Gib den y-Wert vom Schnittpunkt an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (4|10), Gerade h durch (0|0) und (3|9))_ Lösung: **6**. Typische Fehler: 2 (lgs-paar-vertauscht).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Geraden g und h gehören zu den Gleichungen (1) und (2). / (1) y = 3x + 2 / (2) y = x + 4 / Kreuze die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (2|8), Gerade h durch (0|4) und (6|10))_
+  - ☑ (1; 5)
+  - ☐ (5; 1)
+  - ☐ (0; 2)
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den Punkt, in dem sich die beiden Geraden treffen. *Beispiel:* Lies erst den x-Wert an der Achse nach rechts ab und dann den y-Wert an der Achse nach oben. *Lösungsschritt:* Der Schnittpunkt ist S(4|−3).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Lies den Schnittpunkt ab. / S(▢|▢) _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|5) und (5|−4), Gerade h durch (0|5) und (5|−5))_ Lösung: x = **4**, y = **−3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g zu Gleichung (1). / (1) y = 4x + 3 / (2) y = −x − 2 / Zeichne die Gerade h zu Gleichung (2). / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|−5) und (0|3))_ Lösung: **zum Beispiel durch (−5|3) und (3|−5)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☐ S(0|−1) ☑ S(−1|−1) ☐ S(0|3)
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Gib den y-Wert vom Schnittpunkt an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|4) und (4|−5), Gerade h durch (−2|3) und (0|−3))_ Lösung: **0**. Typische Fehler: −1 (lgs-paar-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Geraden g und h gehören zu den Gleichungen (1) und (2). / (1) y = x + 1 / (2) y = −2x + 4 / Kreuze die Lösung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|−4) und (4|5), Gerade h durch (0|4) und (4|−4))_
+  - ☑ (1; 2)
+  - ☐ (0; 1)
+  - ☐ (2; 1)
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze das passende Gleichungssystem an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (0|5) und (3|−4), Gerade h durch (−2|−5) und (5|2))_
+  - ☐ y = 5x − 3 und y = −3x + 1
+  - ☑ y = −3x + 5 und y = x − 3
+  - ☐ y = 3x + 5 und y = −x − 3
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g zu Gleichung (1). / (1) y = 2x + 3 / (2) y = 4x + 5 / Zeichne die Gerade h zu Gleichung (2). / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|−5) und (1|5))_ Lösung: **zum Beispiel durch (−2|−3) und (0|5)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☐ S(1|−1) ☑ S(−1|1) ☐ S(0|3)
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne jede Gerade mit ihrem y-Achsenabschnitt und einem Steigungsdreieck. Lies dann den Schnittpunkt ab. *Lösungsschritt:* Prüfe den Schnittpunkt mit der Punktprobe in beiden Gleichungen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Löse das Gleichungssystem zeichnerisch. / (1) y = −3x + 2 / (2) y = −x − 2 / Zeichne beide Geraden. Tippe dazu für jede Gerade zwei Punkte an. _(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **Gerade 1 zum Beispiel durch (−1|5) und (2|−4), Gerade 2 zum Beispiel durch (−6|4) und (4|−6)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☐ S(3|−4) ☑ S(2|−4) ☐ S(0|2) ☐ S(−4|2)
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. Kreuze das passende Gleichungssystem an. _(Bild: Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (0|−5) und (3|4), Gerade h durch (−6|−5) und (5|6))_
+  - ☐ y = −5x + 3 und y = x + 1
+  - ☐ y = 3x + 1 und y = x − 5
+  - ☐ y = −3x − 5 und y = −x + 1
+  - ☑ y = 3x − 5 und y = x + 1
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Bootsverleih hat zwei Angebote A und B. Das Schaubild zeigt die Preise. Bestimme, bei wie vielen Stunden beide Angebote gleich viel kosten. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 6 (ein Kästchen = 1), nach oben „Preis in €“ bis 22 (ein Kästchen = 2); Gerade durch den Nullpunkt A von (0|0) bis (5|20); Gerade B von (0|4) bis (5|14))_ Lösung: **2 h**. Typische Fehler: 8 (lgs-paar-vertauscht), 4 (fkt-b-x-achse).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Löse das Gleichungssystem zeichnerisch. Stelle die Gleichungen dazu nach y um. / (1) 2x − y = −4 / (2) 4x − y = −2 / Zeichne beide Geraden. Tippe dazu für jede Gerade zwei Punkte an. _(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **Gerade 1 zum Beispiel durch (−5|−6) und (1|6), Gerade 2 zum Beispiel durch (−2|−6) und (1|6)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☐ S(6|1) ☐ S(2|6) ☐ S(0|4) ☑ S(1|6)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem zeichnerisch. / (1) y = −x − 3 / (2) y = x − 5 / Prüfe den Schnittpunkt mit der Punktprobe. Gib den x-Wert vom Schnittpunkt an. Lösung: **1**. Typische Fehler: −4 (lgs-paar-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g zu Gleichung (1). / (1) −2x + y = 4 / (2) x + y = −5 / Zeichne die Gerade h zu Gleichung (2). / Tippe dazu zwei Punkte der Geraden an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6; Gerade g durch (−5|−6) und (1|6))_ Lösung: **zum Beispiel durch (−6|1) und (1|−6)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☑ S(−3|−2) ☐ S(−2|−3) ☐ S(0|4) ☐ S(−2|−2)
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Schaubild liest man nicht immer genau ab. Setze das Zahlenpaar in beide Gleichungen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Lina liest am Schaubild den Schnittpunkt S(2|2) ab. Prüfe mit der Punktprobe, ob (2; 2) die Lösung ist. / (1) y = 2x − 2 / (2) y = −2x + 7
+  - ☐ Das stimmt nicht. Das Zahlenpaar erfüllt nur Gleichung (2).
+  - ☐ Das stimmt nicht. Das Zahlenpaar erfüllt keine der beiden Gleichungen.
+  - ☐ Das stimmt. Das Zahlenpaar erfüllt beide Gleichungen.
+  - ☑ Das stimmt nicht. Das Zahlenpaar erfüllt nur Gleichung (1).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Löse das Gleichungssystem zeichnerisch. Stelle die Gleichungen dazu nach y um. / (1) x − y = −3 / (2) 2x − y = −1 / Zeichne beide Geraden. Tippe dazu für jede Gerade zwei Punkte an. _(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **Gerade 1 zum Beispiel durch (−6|−3) und (3|6), Gerade 2 zum Beispiel durch (−3|−5) und (2|5)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☑ S(2|5) ☐ S(3|5) ☐ S(5|2) ☐ S(0|3) ☐ S(0|1)
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Bootsverleih hat zwei Angebote A und B. Das Schaubild zeigt die Preise. Bestimme, wie viele Euro Angebot B bei 6 Stunden günstiger ist als Angebot A. _(Bild: Schaubild: nach rechts „Zeit in h“ bis 7 (ein Kästchen = 1), nach oben „Preis in €“ bis 26 (ein Kästchen = 2); Gerade durch den Nullpunkt A von (0|0) bis (6|24); Gerade B von (0|6) bis (6|18))_ Lösung: **6 €**. Typische Fehler: 12 (sach-frage-verfehlt), 3 (sach-frage-verfehlt), 18 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Geraden zu den Gleichungen (1) und (2) schneiden sich im Punkt S(1|−1). Bestimme b. / (1) y = x + b / (2) y = −3x + 2 Lösung: **−2**. Typische Fehler: 2 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem zeichnerisch. / (1) 3x − y = 0 / (2) −4x + y = −2 / Prüfe den Schnittpunkt mit der Punktprobe. Gib den y-Wert vom Schnittpunkt an. Lösung: **6**. Typische Fehler: 2 (lgs-paar-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Löse das Gleichungssystem zeichnerisch. / (1) y = −x − 6 / (2) y = 4x − 1 / Zeichne beide Geraden. Tippe dazu für jede Gerade zwei Punkte an. _(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; Koordinatensystem 12 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|6)_ Lösung: **Gerade 1 zum Beispiel durch (−6|0) und (0|−6), Gerade 2 zum Beispiel durch (−1|−5) und (1|3)**
+  - Nachfrage: Kreuze den Schnittpunkt der beiden Geraden an. ☐ S(0|−5) ☐ S(−5|−1) ☑ S(−1|−5) ☐ S(0|−1) ☐ S(0|−6)
+
+## 8.4.3-K1: Ich kann ein lineares Gleichungssystem mit dem Gleichsetzungsverfahren lösen.
+
+Grundlage, die F übt: Zu zwei Gleichungen y = … den Ansatz aus drei Gleichungen wählen und mit dem Bild der Geraden die Lösung ergänzen
+
+Baut auf: 8.4.2-S1 (Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.), 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durch Umformen lösen und die Probe machen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Gleichungen beginnen mit y. Die rechten Seiten sind also gleich viel wert. *Beispiel:* Aus y = 3x + 1 und y = x + 5 wird 3x + 1 = x + 5. *Lösungsschritt:* Die neue Gleichung ist x + 5 = 2x + 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 5 / (2) y = 2x + 4 / Setze die rechten Seiten gleich. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|5) und (5|10), Gerade h durch (0|4) und (3|10))_
+  - ☐ x + 5 = y
+  - ☐ 3x + 9 = 0
+  - ☑ x + 5 = 2x + 4
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x + 2 / (2) y = x + 6 / Setze gleich: 3x + 2 = x + 6 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (2|8), Gerade h durch (0|6) und (4|10))_ Lösung: x = **2**, y = **8**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x + 3 / (2) y = x + 5 / Setze gleich: 3x + 3 = x + 5 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|3) und (2|9), Gerade h durch (0|5) und (5|10))_ _(Gleichungssystem; nur x = … eintippen (aus 3x + 3 = x + 5); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; 6)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x / (2) y = 2x + 1 / Setze gleich: 3x = 2x + 1 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (3|9), Gerade h durch (0|1) und (4|9))_ Lösung: x = **1**, y = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 6 / (2) y = 3x + 4 / Setze die rechten Seiten gleich. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|6) und (4|10), Gerade h durch (0|4) und (2|10))_
+  - ☐ 4x + 10 = 0
+  - ☐ x + 6 = y
+  - ☑ x + 6 = 3x + 4
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 2 / (2) y = x + 3 / Setze gleich: 2x + 2 = x + 3 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (4|10), Gerade h durch (0|3) und (7|10))_ _(Gleichungssystem; nur x = … eintippen (aus 2x + 2 = x + 3); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; 4)**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Gleichungen sind nach derselben Variable aufgelöst. Setze die beiden rechten Seiten gleich. *Beispiel:* Aus y = 3x + 1 und y = x + 5 wird 3x + 1 = x + 5. *Lösungsschritt:* Die neue Gleichung ist 2x − 3 = x + 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x − 3 / (2) y = x + 1 / Setze die rechten Seiten gleich. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−1|−5) und (4|5), Gerade h durch (−5|−4) und (4|5))_
+  - ☑ 2x − 3 = x + 1
+  - ☐ 2x − 3 = y
+  - ☐ 3x − 2 = 0
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x − 5 / (2) y = −x − 2 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (0|−5) und (5|5), Gerade h durch (−5|3) und (3|−5))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2x − 5 = −x − 2, Auswahl der Umformung (+ 5, + x, − 5, − x, · 3, : 3); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; −3)**. Typische Fehler: x − 7 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x / (2) y = 3x − 2 / Beim Gleichsetzen kommt x = 2 heraus. / Berechne y. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|−4) und (2|4), Gerade h durch (−1|−5) und (2|4))_ Lösung: **4**. Typische Fehler: 2 (lgs-nur-eine-variable), −4 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = x + 6 / (2) y = −3x + 10 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + 6 = −3x + 10, Auswahl der Umformung (+ 3x, + 6, − 3x, − 6, · 4, : 4); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 1, Zahlenpaar (1; 7)**. Typische Fehler: −2x + 16 = 0 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x − 3 / (2) y = 2x − 4 / Setze gleich: x − 3 = 2x − 4 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|−5) und (5|2), Gerade h durch (0|−4) und (4|4))_ Lösung: x = **1**, y = **−2**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = x + 1 / (2) y = −x − 1 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + 1 = −x − 1, Auswahl der Umformung (+ 1, + x, − 1, − x, · 2, : 2); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −1, Zahlenpaar (−1; 0)**.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Gleichungen sind nach derselben Variable aufgelöst. Setze die beiden rechten Seiten gleich. *Lösungsschritt:* Die neue Gleichung ist −x − 9 = 4x + 11.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = −x − 9 / (2) y = 4x + 11 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −x − 9 = 4x + 11, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −4, Zahlenpaar (−4; −5)**. Typische Fehler: 3x + 2 = 0 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (1) x = 4y − 7 / (2) x = 3y − 4 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4y − 7 = 3y − 4, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **y = 3, Zahlenpaar (5; 3)**. Typische Fehler: 7y − 11 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) y = 3x / (2) y = 4x − 2 / Beim Gleichsetzen kommt x = 2 heraus. / Berechne y. Lösung: **6**. Typische Fehler: 2 (lgs-nur-eine-variable), −6 (vorzeichen-vergessen).
+- `04` AFB I · _Argumentieren_ · Noah löst das Gleichungssystem mit dem Gleichsetzungsverfahren und schreibt als erste Zeile: 4x − 12 = 0. Beurteile diese Zeile. / (1) y = x − 1 / (2) y = 3x − 11
+  - ☑ Das stimmt nicht. Richtig ist x − 1 = 3x − 11.
+  - ☐ Das stimmt nicht. Richtig ist x − 1 = −3x + 11.
+  - ☐ Das stimmt nicht. Richtig ist x = 3x.
+  - ☐ Das stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. / (1) y = 3x + 2 / (2) y = 2x + 3 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **5**. Typische Fehler: 1 (lgs-paar-vertauscht), −5 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = x + 3 / (2) y = 4x − 3 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + 3 = 4x − 3, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; 5)**. Typische Fehler: 5x = 0 (lgs-gleichsetzen-falsch).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beide Gleichungen sind nach derselben Variable aufgelöst. Setze die beiden rechten Seiten gleich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = 4x + 3 / (2) y = 2x + 10 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + 3 = 2x + 10, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = 7⁄2, Zahlenpaar (7⁄2; 17)**. Typische Fehler: 6x + 13 = 0 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Argumentieren_ · Sara löst das Gleichungssystem mit dem Gleichsetzungsverfahren und schreibt als erste Zeile: 5x − 9 = 0. Beurteile diese Zeile. / (1) y = x / (2) y = 4x − 9
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist x = −4x + 9.
+  - ☑ Das stimmt nicht. Richtig ist x = 4x − 9.
+  - ☐ Das stimmt nicht. Richtig ist x = 4x.
+  - ☐ Das stimmt nicht. Richtig ist x − 9 = 4x.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Gleichungssystem hat eine Lösung mit x = −1. Bestimme c. / (1) y = −2x + 2 / (2) y = −x + c Lösung: **3**. Typische Fehler: −3 (vorzeichen-vergessen), 4 (lgs-nur-eine-variable).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) x = −2y + 12 / (2) x = −y + 8 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −2y + 12 = −y + 8, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **y = 4, Zahlenpaar (4; 4)**. Typische Fehler: −3y + 20 = 0 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. / (1) x = −2y / (2) x = −y + 3 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−3**. Typische Fehler: 6 (lgs-paar-vertauscht), 3 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = 3x − 3 / (2) y = −x + 7 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x − 3 = −x + 7, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 5⁄2, Zahlenpaar (5⁄2; 9⁄2)**. Typische Fehler: 2x + 4 = 0 (lgs-gleichsetzen-falsch).
+
+## 8.4.3-K2: Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Gleichsetzungsverfahren lösen.
+
+Grundlage, die F übt: Zu zwei Tarifen mit Wertetabelle ablesen, wann beide gleich viel kosten
+
+Baut auf: 8.4.3-K1 (Ich kann ein lineares Gleichungssystem mit dem Gleichsetzungsverfahren lösen.), 8.4.1-V2 (Ich kann eine lineare Gleichung mit zwei Variablen nach y umstellen und als Gerade zeichnen.), 8.3.7-K1 (Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in beiden Tabellen dieselbe Spalte: gleiche Zahl oben und gleiche Zahl unten. *Beispiel:* Bei dieser Zahl haben beide gleich viel Geld. *Lösungsschritt:* In beiden Tabellen steht unten 26.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kinder sparen für das Burgfest. / Mara hat 8 € und spart jede Woche 6 € dazu. / Paul hat 14 € und spart jede Woche 4 € dazu. / Die Tabellen zeigen die Beträge. / Bestimme die Zahl der Wochen mit gleichem Betrag. _(Bild: 2 Wertetabellen: A: Wochen: 1 | 2 | 3 | 4 | 5 / €: 14 | 20 | 26 | 32 | 38; B: Wochen: 1 | 2 | 3 | 4 | 5 / €: 18 | 22 | 26 | 30 | 34)_ Lösung: **3**. Typische Fehler: 26 (lgs-paar-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kutscher fahren Gäste zur Burg. / Kutscher A nimmt 2 € Grundgebühr und 3 € je Kilometer. / Kutscher B nimmt 12 € Grundgebühr und 1 € je Kilometer. / Bei x Kilometer sind beide gleich teuer. / Kreuze die passende Gleichung an. _(Bild: 2 Wertetabellen: A: Kilometer: 3 | 4 | 5 | 6 / €: 11 | 14 | 17 | 20; B: Kilometer: 3 | 4 | 5 | 6 / €: 15 | 16 | 17 | 18)_
+  - ☐ 4x + 14 = 0
+  - ☑ 3x + 2 = x + 12
+  - ☐ 3x = x
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y − x = 2 / (2) y = 2x / Aus Gleichung (1) wird y = x + 2. / Setze gleich: x + 2 = 2x / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|0) und (5|10))_ _(Gleichungssystem; nur x = … eintippen (aus x + 2 = 2x); dann das Zahlenpaar (x; y))_ Lösung: **x = 2, Zahlenpaar (2; 4)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kutscher fahren Gäste zur Burg. / Kutscher A nimmt 8 € Grundgebühr und 6 € je Kilometer. / Kutscher B nimmt 18 € Grundgebühr und 4 € je Kilometer. / Die Tabellen zeigen die Preise. / Bestimme die Zahl der Kilometer mit gleichem Preis. _(Bild: 2 Wertetabellen: A: Kilometer: 4 | 5 | 6 | 7 | 8 / €: 32 | 38 | 44 | 50 | 56; B: Kilometer: 4 | 5 | 6 | 7 | 8 / €: 34 | 38 | 42 | 46 | 50)_ Lösung: **5 km**. Typische Fehler: 38 (lgs-paar-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. / Angebot A kostet 10 € Grundgebühr und 5 € je Stunde. / Angebot B kostet 14 € Grundgebühr und 3 € je Stunde. / Bei x Stunden sind beide gleich teuer. / Kreuze die passende Gleichung an. _(Bild: 2 Wertetabellen: A: Stunden: 0 | 1 | 2 | 3 / €: 10 | 15 | 20 | 25; B: Stunden: 0 | 1 | 2 | 3 / €: 14 | 17 | 20 | 23)_
+  - ☑ 5x + 10 = 3x + 14
+  - ☐ 5x = 3x
+  - ☐ 8x + 24 = 0
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y − x = 4 / (2) y = 3x / Aus Gleichung (1) wird y = x + 4. / Setze gleich: x + 4 = 3x / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (6|10), Gerade h durch (0|0) und (3|9))_ _(Gleichungssystem; nur x = … eintippen (aus x + 4 = 3x); dann das Zahlenpaar (x; y))_ Lösung: **x = 2, Zahlenpaar (2; 6)**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe das Glied mit x auf die andere Seite. Rechne dazu auf beiden Seiten gleich. *Beispiel:* Aus y − 3x = 2 wird y = 3x + 2. *Lösungsschritt:* Am Ende steht y = −x − 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gleichung (1) lautet x + y = −1. / Löse sie nach y auf. / Ergänze. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−5|4) und (4|−5))_ Lösung: m = **−1**, b = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y − x = 1 / (2) y = 3x − 5 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☐ y = −x + 1 / ☐ y = x − 1 / ☑ y = x + 1); Umformungskette, Zeile 1 ist der Ansatz x + 1 = 3x − 5, Auswahl der Umformung (+ 5, + x, − 5, − x, · 2, : 2); dann das Zahlenpaar (x; y))_ Lösung: **x = 3, Zahlenpaar (3; 4)**. Typische Fehler: 4x − 4 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. / Angebot A kostet 8 € Grundgebühr und 4 € je Stunde. / Angebot B kostet 14 € Grundgebühr und 3 € je Stunde. / Die Tabellen zeigen die Preise. / Bestimme die Zahl der Stunden mit gleichem Preis. _(Bild: 2 Wertetabellen: A: Stunden: 4 | 5 | 6 | 7 | 8 / €: 24 | 28 | 32 | 36 | 40; B: Stunden: 4 | 5 | 6 | 7 | 8 / €: 26 | 29 | 32 | 35 | 38)_ Lösung: **6 h**. Typische Fehler: 32 (lgs-paar-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) −3x + y = −1 / (2) y = 4x − 3 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☐ y = 3x + 1 / ☑ y = 3x − 1 / ☐ y = −3x − 1); Umformungskette, Zeile 1 ist der Ansatz 3x − 1 = 4x − 3, Auswahl der Umformung (+ 3, + 3x, − 3, − 3x); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; 5)**. Typische Fehler: 7x − 4 = 0 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. / Angebot A kostet 4 € Grundgebühr und 6 € je Stunde. / Angebot B kostet 14 € Grundgebühr und 4 € je Stunde. / Bei x Stunden sind beide gleich teuer. / Kreuze die passende Gleichung an. _(Bild: 2 Wertetabellen: A: Stunden: 3 | 4 | 5 | 6 / €: 22 | 28 | 34 | 40; B: Stunden: 3 | 4 | 5 | 6 / €: 26 | 30 | 34 | 38)_
+  - ☐ 4x + 6 = 14x + 4
+  - ☐ 10x + 18 = 0
+  - ☑ 6x + 4 = 4x + 14
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) −2x + y = 1 / (2) y = 3x + 3 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☐ y = 2x − 1 / ☑ y = 2x + 1 / ☐ y = −2x + 1); Umformungskette, Zeile 1 ist der Ansatz 2x + 1 = 3x + 3, Auswahl der Umformung (+ 2x, + 3, − 2x, − 3); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −2, Zahlenpaar (−2; −3)**. Typische Fehler: 5x + 4 = 0 (lgs-gleichsetzen-falsch).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich. *Lösungsschritt:* Aus Gleichung (1) wird y = 4x + 12. Die neue Gleichung ist 4x + 12 = 3x + 9.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y − 4x = 12 / (2) y = 3x + 9 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + 12 = 3x + 9, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; 0)**.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. Angebot A kostet 2 € Grundgebühr und 6 € je Stunde. Angebot B kostet 10 € Grundgebühr und 4 € je Stunde. Bestimme mit dem Gleichsetzungsverfahren die Zahl der Stunden mit gleichem Preis. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☑ (1) y = 6x + 2 und (2) y = 4x + 10 / ☐ (1) y = 6x und (2) y = 4x / ☐ (1) y = 2x + 6 und (2) y = 10x + 4 / ☐ (1) y = 6x + 10 und (2) y = 4x + 2); x und y stehen für (Auswahl: x für Angebot A, y für Angebot B / x für den Preis in €, y für die Zeit in Stunden / x für die Zeit in Stunden, y für den Preis in €); Umformungskette, Zeile 1 ist der Ansatz 6x + 2 = 4x + 10, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Bei 26 Stunden kosten beide Angebote 4 €. / ☑ Bei 4 Stunden kosten beide Angebote 26 €. / ☐ Bei 4 Stunden kosten beide Angebote 18 €.))_ Lösung: **x = 4, Zahlenpaar (4; 26)**. Typische Fehler: 10x + 12 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) −x − y = 3 / (2) y = 3x + 9 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −x − 3 = 3x + 9, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; 0)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kutscher fahren Gäste zur Burg. Kutscher A nimmt 8 € Grundgebühr und 4 € je Kilometer. Kutscher B nimmt 14 € Grundgebühr und 3 € je Kilometer. Bestimme mit dem Gleichsetzungsverfahren die Zahl der Kilometer mit gleichem Preis. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☑ (1) y = 4x + 8 und (2) y = 3x + 14 / ☐ (1) y = 4x + 14 und (2) y = 3x + 8 / ☐ (1) y = 8x + 4 und (2) y = 14x + 3 / ☐ (1) y = 4x und (2) y = 3x); x und y stehen für (Auswahl: x für Kutscher A, y für Kutscher B / x für den Preis in €, y für die Strecke in Kilometern / x für die Strecke in Kilometern, y für den Preis in €); Umformungskette, Zeile 1 ist der Ansatz 4x + 8 = 3x + 14, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Bei 32 Kilometern kosten beide Fahrten 6 €. / ☐ Bei 6 Kilometern kosten beide Fahrten 26 €. / ☑ Bei 6 Kilometern kosten beide Fahrten 32 €.))_ Lösung: **x = 6, Zahlenpaar (6; 32)**. Typische Fehler: 7x + 22 = 0 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. / (1) y − 2x = 1 / (2) y = x + 4 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **7**. Typische Fehler: 3 (lgs-paar-vertauscht), −7 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei Kinder sparen für das Burgfest. Emre hat 10 € und spart jede Woche 6 € dazu. Ole hat 16 € und spart jede Woche 5 € dazu. Bestimme mit dem Gleichsetzungsverfahren die Zahl der Wochen mit gleichem Betrag. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) y = 6x + 16 und (2) y = 5x + 10 / ☐ (1) y = 6x und (2) y = 5x / ☐ (1) y = 10x + 6 und (2) y = 16x + 5 / ☑ (1) y = 6x + 10 und (2) y = 5x + 16); x und y stehen für (Auswahl: x für die Zeit in Wochen, y für den Betrag in € / x für den Betrag in €, y für die Zeit in Wochen / x für das erste Kind, y für das zweite Kind); Umformungskette, Zeile 1 ist der Ansatz 6x + 10 = 5x + 16, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Nach 46 Wochen haben beide 6 €. / ☑ Nach 6 Wochen haben beide 46 €. / ☐ Nach 6 Wochen haben beide 40 €.))_ Lösung: **x = 6, Zahlenpaar (6; 46)**. Typische Fehler: 11x + 26 = 0 (lgs-gleichsetzen-falsch).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 2y = 4x + 4 / (2) 2y = −2x − 14 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2x + 2 = −x − 7, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; −4)**. Typische Fehler: x − 5 = 0 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. Angebot A kostet 4 € Grundgebühr und 3 € je Stunde. Angebot B kostet 16 € Grundgebühr und 1 € je Stunde. Bestimme mit dem Gleichsetzungsverfahren die Zahl der Stunden mit gleichem Preis. / (1) y = 3x + 4 _(Gleichungssystem; x und y stehen für (Auswahl: x für Angebot A, y für Angebot B / x für die Zeit in Stunden, y für den Preis in € / x für den Preis in €, y für die Zeit in Stunden); Gleichung aufstellen: (2) y = ▢ (Lösung x + 16); Umformungskette, Zeile 1 ist der Ansatz 3x + 4 = x + 16, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Bei 6 Stunden kosten beide Angebote 10 €. / ☐ Bei 22 Stunden kosten beide Angebote 6 €. / ☑ Bei 6 Stunden kosten beide Angebote 22 €.))_ Lösung: **x = 6, Zahlenpaar (6; 22)**. Typische Fehler: 4x + 20 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Argumentieren_ · Lina löst das Gleichungssystem mit dem Gleichsetzungsverfahren und schreibt als erste Zeile: 3x − 8 = −x + 12. Beurteile diese Zeile. / (1) y = 3x − 8 / (2) 2y = −x + 12
+  - ☐ Das stimmt nicht. Richtig ist 3x − 8 = −2x + 24.
+  - ☐ Das stimmt nicht. Richtig ist 6x − 8 = −x + 12.
+  - ☐ Das stimmt nicht. Richtig ist 3x − 8 = −x + 6.
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Richtig ist 6x − 16 = −x + 12.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 4x − y = −12 / (2) 2x + y = −6 / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + 12 = −2x − 6, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; 0)**.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. / (1) 2y = −4x + 22 / (2) 2y = −2x + 12 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **1**. Typische Fehler: 5 (lgs-paar-vertauscht), −1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ali wandert zur Burg und schafft 4 km in jeder Stunde. Noah fährt eine Stunde später mit dem Rad hinterher und schafft 8 km in jeder Stunde. Dabei ist x die Zeit in Stunden seit dem Start von Ali und y die Strecke in km. Bestimme mit dem Gleichsetzungsverfahren, wann Noah Ali einholt. / (1) y = 4x _(Gleichungssystem; Gleichung aufstellen: (2) y = ▢ (Lösung 8 · (x − 1)); Umformungskette, Zeile 1 ist der Ansatz 4x = 8x − 8, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Nach 1 Stunde und 8 km seit dem Start von Ali holt Noah Ali ein. / ☐ Noah holt Ali nie ein. / ☐ Nach 8 Stunden und 2 km holt Noah Ali ein. / ☑ Nach 2 Stunden und 8 km holt Noah Ali ein.))_ Lösung: **x = 2, Zahlenpaar (2; 8)**. Typische Fehler: 12x − 8 = 0 (lgs-gleichsetzen-falsch).
+
+## 8.4.4-N1: Ich kann ein lineares Gleichungssystem mit dem Einsetzungsverfahren lösen.
+
+Grundlage, die F übt: Einen bekannten y-Wert oder einen kurzen Term in die zweite Gleichung einsetzen, mit Lücken
+
+Baut auf: 8.4.2-S1 (Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.), 7.4.3-K1 (Ich kann Gleichungen mit einer Zahl vor der Klammer lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichung (1) nennt y schon. Schreibe diese Zahl für y in Gleichung (2). *Beispiel:* Löse dann die Gleichung mit x. *Lösungsschritt:* Die neue Gleichung ist x + 7 = 8.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 7 / (2) x + y = 8 / Setze 7 für y ein: x + 7 = 8 / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|7) und (8|7), Gerade h durch (0|8) und (8|0))_ Lösung: x = **1**, y = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x / (2) x + y = 4 / Setze Gleichung (1) für y in Gleichung (2) ein. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (3|9), Gerade h durch (0|4) und (4|0))_
+  - ☐ 3x = 4
+  - ☑ x + 3x = 4
+  - ☐ x + y = 3x
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x / (2) x + y = 4 / Setze für y ein: x + 3x = 4 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (3|9), Gerade h durch (0|4) und (4|0))_ Lösung: x = **1**, y = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x + 4 / (2) 2x + y = 9 / Setze für y ein: 2x + (3x + 4) = 9 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (2|10), Gerade h durch (0|9) und (4|1))_ _(Gleichungssystem; nur x = … eintippen (aus 2x + (3x + 4) = 9); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; 7)**.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 2 / (2) x + y = 8 / Setze Gleichung (1) für y in Gleichung (2) ein. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (4|10), Gerade h durch (0|8) und (8|0))_
+  - ☐ x + y = 2x + 2
+  - ☑ x + (2x + 2) = 8
+  - ☐ 2x + 2 = 8
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 2 / (2) x + y = 6 / Setze für y ein: x + (x + 2) = 6 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|6) und (6|0))_ Lösung: x = **2**, y = **4**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gleichung sagt, wie groß eine Variable ist. Setze diesen Term in die andere Gleichung ein. Setze ihn in Klammern. *Beispiel:* Aus y = x + 2 und 3x + y = 14 wird 3x + (x + 2) = 14. *Lösungsschritt:* Die neue Gleichung ist 5x + (2x + 4) = −10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 4 / (2) 5x + y = −10 / Setze den Term für y in Gleichung (2) ein. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|−4) und (0|4), Gerade h durch (−3|5) und (−1|−5))_
+  - ☐ 5x + y = 2x + 4
+  - ☐ 2x + 4 = −10
+  - ☑ 5x + (2x + 4) = −10
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −2x − 5 / (2) 3x + y = −2 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|5) und (0|−5), Gerade h durch (−2|4) und (1|−5))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x + (−2x − 5) = −2, Auswahl der Umformung (+ 5, − 5); dann das Zahlenpaar (x; y))_ Lösung: **x = 3, Zahlenpaar (3; −11)**. Typische Fehler: −2x − 5 = −2 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −2x − 5 / (2) x + y = −4 / Beim Einsetzen kommt x = −1 heraus. / Berechne y. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|5) und (0|−5), Gerade h durch (−5|1) und (1|−5))_ Lösung: **−3**. Typische Fehler: −1 (lgs-nur-eine-variable), 3 (vorzeichen-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = −x + 4 / (2) 5x + y = −4 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5x + (−x + 4) = −4, Auswahl der Umformung (+ 4, − 4, · 4, : 4); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −2, Zahlenpaar (−2; 6)**. Typische Fehler: −x + 4 = −4 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −x + 6 / (2) 3x + y = 10 / Setze den Term für y in Gleichung (2) ein: 3x + (−x + 6) = 10 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (1|5) und (5|1), Gerade h durch (2|4) und (5|−5))_ Lösung: x = **2**, y = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = −2x + 1 / (2) 4x + y = 11 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + (−2x + 1) = 11, Auswahl der Umformung (+ 1, − 1, · 2, : 2); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 5, Zahlenpaar (5; −9)**. Typische Fehler: −2x + 1 = 11 (lgs-gleichsetzen-falsch).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gleichung sagt, wie groß eine Variable ist. Setze diesen Term in die andere Gleichung ein. Setze ihn in Klammern. *Lösungsschritt:* Die neue Gleichung ist x + 2 · (−2x + 6) = 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = −2x + 6 / (2) x + 2y = 3 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + 2 · (−2x + 6) = 3, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = 3, Zahlenpaar (3; 0)**. Typische Fehler: −3x + 6 = 3 (lgs-einsetzen-ohne-klammer), −2x + 6 = 3 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (1) y = 3x + 4 / (2) 5x − y = −12 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5x − (3x + 4) = −12, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −4, Zahlenpaar (−4; −8)**. Typische Fehler: 2x + 4 = −12 (lgs-einsetzen-ohne-klammer), 3x + 4 = −12 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) x = 3y − 13 / (2) 3x + 5y = 17 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5y + 3 · (3y − 13) = 17, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **y = 4, Zahlenpaar (−1; 4)**. Typische Fehler: 14y − 13 = 17 (lgs-einsetzen-ohne-klammer), 3y − 13 = 17 (lgs-gleichsetzen-falsch).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Beim Einsetzen entsteht die Gleichung 2x + 3 · (2x + 2) = 38. Kreuze die Zeile an, in der die Klammer richtig aufgelöst ist. / (1) y = 2x + 2 / (2) 2x + 3y = 38
+  - ☐ 2x + 6x + 2 = 38
+  - ☑ 2x + 6x + 6 = 38
+  - ☐ 2x + 6x − 6 = 38
+  - ☐ 2x + 2x + 6 = 38
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Einsetzungsverfahren. / (1) y = −x − 4 / (2) 4x + 3y = −9 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−7**. Typische Fehler: 3 (lgs-paar-vertauscht), 7 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = −x − 2 / (2) 3x − 2y = −11 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x − 2 · (−x − 2) = −11, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; 1)**. Typische Fehler: 5x − 2 = −11 (lgs-einsetzen-ohne-klammer), −x − 2 = −11 (lgs-gleichsetzen-falsch).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Gleichung sagt, wie groß eine Variable ist. Setze diesen Term in die andere Gleichung ein. Setze ihn in Klammern.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = 3x − 1 / (2) x + y = 5 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + (3x − 1) = 5, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = 3⁄2, Zahlenpaar (3⁄2; 7⁄2)**. Typische Fehler: 3x − 1 = 5 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Argumentieren_ · Ben löst das Gleichungssystem mit dem Einsetzungsverfahren und schreibt als erste Zeile: −5x + 6 = −33. Beurteile diese Zeile. / (1) y = 2x + 6 / (2) x − 3y = −33
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Richtig ist x − 3 · (2x + 6) = −33.
+  - ☐ Das stimmt nicht. Richtig ist 2x + 6 = −33.
+  - ☐ Das stimmt nicht. Richtig ist x − 6x + 18 = −33.
+  - ☐ Das stimmt nicht. Richtig ist x + 2x − 18 = −33.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Gleichungssystem hat eine Lösung mit x = −4. Bestimme c. / (1) y = x − 5 / (2) 2x + 2y = c Lösung: **−26**. Typische Fehler: 26 (vorzeichen-vergessen), −9 (lgs-nur-eine-variable).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 2y = 2x + 4 / (2) 5x + 2y = 32 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5x + (2x + 4) = 32, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 4, Zahlenpaar (4; 6)**. Typische Fehler: 5x + 2 · (2x + 4) = 32 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Einsetzungsverfahren. / (1) x = 2y + 1 / (2) 3x − 3y = −6 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−3**. Typische Fehler: −5 (lgs-paar-vertauscht), 3 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) x = 3y + 18 / (2) −2x + 5y = −32 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5y − 2 · (3y + 18) = −32, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **y = −4, Zahlenpaar (6; −4)**. Typische Fehler: −y + 18 = −32 (lgs-einsetzen-ohne-klammer), 3y + 18 = −32 (lgs-gleichsetzen-falsch).
+
+## 8.4.4-N2: Ich kann Gleichungen passend umformen und Sachaufgaben mit dem Einsetzungsverfahren lösen.
+
+Grundlage, die F übt: Zu einem Bild mit zwei Strecken den passenden Term einsetzen und die Lücken ergänzen
+
+Baut auf: 8.4.4-N1 (Ich kann ein lineares Gleichungssystem mit dem Einsetzungsverfahren lösen.), 8.1.5-K1 (Ich kann Gleichungen mit Klammern und mit Produkten von Summen lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Spalte der Tabelle passt zur zweiten Angabe. *Beispiel:* Suche die Spalte, in der beide Zahlen zusammen die Summe ergeben. *Lösungsschritt:* 6 + 7 = 13
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Paul und Ole sind zusammen 13 Jahre alt. / Ole ist 1 Jahr älter als Paul. / Die Tabelle zeigt passende Paare zur zweiten Angabe. / Ergänze die Lösung. / Paul ist ▢ Jahre alt. / Ole ist ▢ Jahre alt. _(Bild: Wertetabelle: Paul: 5 | 6 | 7 | 8 | 9 / Ole: 6 | 7 | 8 | 9 | 10)_ Lösung: x = **6**, y = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y − x = 1 / (2) x + y = 3 / Aus Gleichung (1) wird y = x + 1. / Setze für y ein: x + (x + 1) = 3 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|1) und (8|9), Gerade h durch (0|3) und (3|0))_ _(Gleichungssystem; nur x = … eintippen (aus x + (x + 1) = 3); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; 2)**.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Helm und ein Schild aus Holz kosten zusammen 9 €. / Der Schild kostet 3 € mehr als der Helm. / Die Tabelle zeigt passende Paare zur zweiten Angabe. / Ergänze die Lösung. / Der Helm kostet ▢ €. / Der Schild kostet ▢ €. _(Bild: Wertetabelle: Helm: 2 | 3 | 4 | 5 | 6 / Schild: 5 | 6 | 7 | 8 | 9)_ Lösung: x = **3**, y = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y − x = 4 / (2) x + y = 8 / Aus Gleichung (1) wird y = x + 4. / Setze Gleichung (1) für y in Gleichung (2) ein. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (6|10), Gerade h durch (0|8) und (8|0))_
+  - ☐ x + y = x + 4
+  - ☑ x + (x + 4) = 8
+  - ☐ x + 4 = 8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Burggraben schwimmen Enten und Schwäne, zusammen 20 Tiere. / Es sind 2 Schwäne mehr als Enten. / Die Tabelle zeigt passende Paare zur zweiten Angabe. / Ergänze die Lösung. / Es sind ▢ Enten. / Es sind ▢ Schwäne. _(Bild: Wertetabelle: Enten: 6 | 7 | 8 | 9 | 10 / Schwäne: 8 | 9 | 10 | 11 | 12)_ Lösung: x = **9**, y = **11**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y − x = 4 / (2) x + y = 8 / Aus Gleichung (1) wird y = x + 4. / Setze für y ein: x + (x + 4) = 8 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (6|10), Gerade h durch (0|8) und (8|0))_ _(Gleichungssystem; nur x = … eintippen (aus x + (x + 4) = 8); dann das Zahlenpaar (x; y))_ Lösung: **x = 2, Zahlenpaar (2; 6)**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe das Glied mit x auf die andere Seite. Rechne dazu auf beiden Seiten gleich. *Beispiel:* Aus y − 3x = 2 wird y = 3x + 2. *Lösungsschritt:* Am Ende steht y = −x − 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gleichung (1) lautet y + x = −3. / Löse sie nach y auf. / Ergänze. / y = ▢x − ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade durch (−5|2) und (2|−5))_ Lösung: m = **−1**, b = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · (1) −2x + y = 1 / (2) 2x + y = −7 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☐ y = −2x + 1 / ☑ y = 2x + 1 / ☐ y = 2x − 1); Umformungskette, Zeile 1 ist der Ansatz 2x + (2x + 1) = −7, Auswahl der Umformung (+ 1, − 1, · 4, : 4); dann das Zahlenpaar (x; y))_ Lösung: **x = −2, Zahlenpaar (−2; −3)**. Typische Fehler: 2x + 1 = −7 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Tom und Ida sind zusammen 17 Jahre alt. / Ida ist 5 Jahre älter als Tom. / (1) y = x + 5 / (2) x + y = 17 / Setze den Term für y in Gleichung (2) ein: x + (x + 5) = 17 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Wertetabelle: Tom: 4 | 5 | 6 | 7 | 8 / Ida: 9 | 10 | 11 | 12 | 13)_ _(Gleichungssystem; nur x = … eintippen (aus x + (x + 5) = 17); dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Tom ist 6 Jahre alt und Ida ist 17 Jahre alt. / ☑ Tom ist 6 Jahre alt und Ida ist 11 Jahre alt. / ☐ Tom ist 11 Jahre alt und Ida ist 6 Jahre alt.))_ Lösung: **x = 6, Zahlenpaar (6; 11)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y + 2x = −1 / (2) 3x + y = −3 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☐ y = 2x − 1 / ☑ y = −2x − 1 / ☐ y = −2x + 1); Umformungskette, Zeile 1 ist der Ansatz 3x + (−2x − 1) = −3, Auswahl der Umformung (+ 1, − 1); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −2, Zahlenpaar (−2; 3)**. Typische Fehler: −2x − 1 = −3 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) −x + y = −3 / (2) 4x + y = −13 / Aus Gleichung (1) wird y = x − 3. / Setze den Term für y in Gleichung (2) ein. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|−5) und (5|2), Gerade h durch (−4|3) und (−2|−5))_
+  - ☐ x − 3 = −13
+  - ☐ 4x + y = x − 3
+  - ☑ 4x + (x − 3) = −13
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) −2x + y = 1 / (2) 2x + y = −15 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Löse Gleichung (1) nach y auf. Wähle. (Auswahl: ☑ y = 2x + 1 / ☐ y = 2x − 1 / ☐ y = −2x + 1); Umformungskette, Zeile 1 ist der Ansatz 2x + (2x + 1) = −15, Auswahl der Umformung (+ 1, − 1, · 4, : 4); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −4, Zahlenpaar (−4; −7)**. Typische Fehler: 2x + 1 = −15 (lgs-gleichsetzen-falsch).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein. *Lösungsschritt:* Aus Gleichung (1) wird y = −x + 5. Die neue Gleichung ist −2x + 2 · (−x + 5) = −10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y + x = 5 / (2) −2x + 2y = −10 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −2x + 2 · (−x + 5) = −10, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 5, Zahlenpaar (5; 0)**. Typische Fehler: −4x + 5 = −10 (lgs-einsetzen-ohne-klammer), −x + 5 = −10 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Stall der Burg leben Hasen und Hühner. Zusammen sind es 15 Tiere mit 48 Beinen. Bestimme die beiden Anzahlen mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) x + y = 48 und (2) 4x + 2y = 15 / ☐ (1) x + y = 15 und (2) 2x + 4y = 48 / ☐ (1) x · y = 15 und (2) 4x + 2y = 48 / ☑ (1) x + y = 15 und (2) 4x + 2y = 48); x und y stehen für (Auswahl: x für die Zahl der Tiere, y für die Zahl der Beine / x für die Zahl der Hasen, y für die Zahl der Hühner / x für die Beine der Hasen, y für die Beine der Hühner); Umformungskette, Zeile 1 ist der Ansatz 4x + 2 · (−x + 15) = 48, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Es sind 6 Hasen und 9 Hühner. / ☑ Es sind 9 Hasen und 6 Hühner. / ☐ Es sind 15 Hasen und 48 Hühner.))_ Lösung: **x = 9, Zahlenpaar (9; 6)**. Typische Fehler: 2x + 15 = 48 (lgs-einsetzen-ohne-klammer), −x + 15 = 48 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) −2x + y = −4 / (2) 4x + 2y = 8 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + 2 · (2x − 4) = 8, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; 0)**. Typische Fehler: 8x − 4 = 8 (lgs-einsetzen-ohne-klammer), 2x − 4 = 8 (lgs-gleichsetzen-falsch).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zum Ritterturnier kommen Erwachsene und Kinder, zusammen 12 Gäste. Eine Karte kostet für Erwachsene 8 € und für Kinder 5 €. Die Kasse nimmt 87 € ein. Bestimme die beiden Anzahlen mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☐ (1) x · y = 12 und (2) 8x + 5y = 87 / ☐ (1) x + y = 12 und (2) 5x + 8y = 87 / ☐ (1) x + y = 87 und (2) 8x + 5y = 12 / ☑ (1) x + y = 12 und (2) 8x + 5y = 87); x und y stehen für (Auswahl: x für den Preis für Erwachsene, y für den Preis für Kinder / x für die Zahl der Gäste, y für die Einnahmen in € / x für die Zahl der Erwachsenen, y für die Zahl der Kinder); Umformungskette, Zeile 1 ist der Ansatz 8x + 5 · (−x + 12) = 87, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Es kommen 3 Erwachsene und 9 Kinder. / ☐ Es kommen 12 Erwachsene und 87 Kinder. / ☑ Es kommen 9 Erwachsene und 3 Kinder.))_ Lösung: **x = 9, Zahlenpaar (9; 3)**. Typische Fehler: 3x + 12 = 87 (lgs-einsetzen-ohne-klammer), −x + 12 = 87 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Einsetzungsverfahren. / (1) y − x = 1 / (2) 3x + 2y = 27 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **6**. Typische Fehler: 5 (lgs-paar-vertauscht), −6 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Im Rittersaal stehen große Tische mit 8 Plätzen und kleine Tische mit 6 Plätzen. Es sind 8 Tische mit zusammen 58 Plätzen. Bestimme die beiden Anzahlen mit dem Einsetzungsverfahren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☑ (1) x + y = 8 und (2) 8x + 6y = 58 / ☐ (1) x + y = 8 und (2) 6x + 8y = 58 / ☐ (1) x · y = 8 und (2) 8x + 6y = 58 / ☐ (1) x + y = 58 und (2) 8x + 6y = 8); x und y stehen für (Auswahl: x für die Zahl der großen Tische, y für die Zahl der kleinen Tische / x für die Zahl der Tische, y für die Zahl der Plätze / x für die Plätze an großen Tischen, y für die Plätze an kleinen Tischen); Umformungskette, Zeile 1 ist der Ansatz 8x + 6 · (−x + 8) = 58, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Es sind 8 große und 58 kleine Tische. / ☑ Es sind 5 große und 3 kleine Tische. / ☐ Es sind 3 große und 5 kleine Tische.))_ Lösung: **x = 5, Zahlenpaar (5; 3)**. Typische Fehler: 2x + 8 = 58 (lgs-einsetzen-ohne-klammer), −x + 8 = 58 (lgs-gleichsetzen-falsch).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y − 3x = −4 / (2) −2x − y = −16 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −2x − (3x − 4) = −16, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 4, Zahlenpaar (4; 8)**. Typische Fehler: −5x − 4 = −16 (lgs-einsetzen-ohne-klammer), 3x − 4 = −16 (lgs-gleichsetzen-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Händler auf dem Burgmarkt mischt zwei Teesorten. Sorte A kostet 12 € je kg, Sorte B kostet 10 € je kg. Die 14 kg Mischung kosten zusammen 158 €. Bestimme die beiden Mengen mit dem Einsetzungsverfahren. / (1) x + y = 14 _(Gleichungssystem; x und y stehen für (Auswahl: x für die Menge der Mischung in kg, y für ihren Preis in € / x für die Menge von Sorte A in kg, y für die Menge von Sorte B in kg / x für den Preis von Sorte A, y für den Preis von Sorte B); Gleichung aufstellen: (2) ▢ = 158 (Lösung 12x + 10y); Umformungskette, Zeile 1 ist der Ansatz 12x + 10 · (−x + 14) = 158, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☐ Die Mischung enthält 5 kg von Sorte A und 9 kg von Sorte B. / ☑ Die Mischung enthält 9 kg von Sorte A und 5 kg von Sorte B. / ☐ Die Mischung enthält 14 kg von Sorte A und 158 kg von Sorte B.))_ Lösung: **x = 9, Zahlenpaar (9; 5)**. Typische Fehler: 2x + 14 = 158 (lgs-einsetzen-ohne-klammer), −x + 14 = 158 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Argumentieren_ · Jonas setzt ein und schreibt: 3x − 2 · (3x − 3) = 15. In der nächsten Zeile steht: 3x − 6x − 6 = 15. Beurteile diese Zeile. / (1) −3x + y = −3 / (2) 3x − 2y = 15
+  - ☐ Das stimmt nicht. Richtig ist 3x + 6x − 6 = 15.
+  - ☐ Das stimmt nicht. Richtig ist 3x + 3x + 6 = 15.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist 3x − 6x − 3 = 15.
+  - ☑ Das stimmt nicht. Richtig ist 3x − 6x + 6 = 15.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) −2x − y + 1 = 0 / (2) 2x − 2y = 22 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2x − 2 · (−2x + 1) = 22, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 4, Zahlenpaar (4; −7)**. Typische Fehler: 6x + 1 = 22 (lgs-einsetzen-ohne-klammer), −2x + 1 = 22 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Einsetzungsverfahren. / (1) −2x − 2y = 10 / (2) 2x − y = −7 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−1**. Typische Fehler: −4 (lgs-paar-vertauscht), 1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zum Ritterturnier kommen Erwachsene und Kinder, zusammen 14 Gäste. Eine Karte kostet für Erwachsene 8 € und für Kinder 3 €. Die Kasse nimmt 87 € ein. Bestimme die beiden Anzahlen mit dem Einsetzungsverfahren. / (1) x + y = 14 _(Gleichungssystem; x und y stehen für (Auswahl: x für die Zahl der Erwachsenen, y für die Zahl der Kinder / x für den Preis für Erwachsene, y für den Preis für Kinder / x für die Zahl der Gäste, y für die Einnahmen in €); Gleichung aufstellen: (2) ▢ = 87 (Lösung 8x + 3y); Umformungskette, Zeile 1 ist der Ansatz 8x + 3 · (−x + 14) = 87, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☑ Es kommen 9 Erwachsene und 5 Kinder. / ☐ Es kommen 5 Erwachsene und 9 Kinder. / ☐ Es kommen 14 Erwachsene und 87 Kinder.))_ Lösung: **x = 9, Zahlenpaar (9; 5)**. Typische Fehler: 5x + 14 = 87 (lgs-einsetzen-ohne-klammer), −x + 14 = 87 (lgs-gleichsetzen-falsch).
+
+## 8.4.5-A1: Ich kann ein lineares Gleichungssystem mit dem Additions- und Subtraktionsverfahren lösen.
+
+Grundlage, die F übt: Zwei Gleichungen addieren, bei denen y wegfällt, und die Lücken der neuen Gleichung ergänzen
+
+Baut auf: 8.4.2-S1 (Ich kann ein lineares Gleichungssystem mit Wertetabellen lösen und die Lösung mit der Punktprobe prüfen.), 7.3.1-V2 (Ich kann den Wert eines Terms durch Einsetzen berechnen, auch in einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere die linken Seiten und die rechten Seiten. Dabei fällt eine Variable weg. *Beispiel:* Aus 2x + y = 7 und x − y = 2 wird 3x = 9. *Lösungsschritt:* Die neue Gleichung ist 2x = 6.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) x + y = 4 / (2) x − y = 2 / Addiere die beiden Gleichungen. / Ergänze. / ▢x = ▢ / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (4|0), Gerade h durch (2|0) und (8|6))_ Lösung: k = **2**, c = **6**, x = **3**, y = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 2x + y = 7 / (2) 2x − y = 5 / Addiere die beiden Gleichungen. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|7) und (3|1), Gerade h durch (3|1) und (7|9))_
+  - ☐ 4x = 7
+  - ☑ 4x = 12
+  - ☐ 4x = 2
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 2x + 2y = 14 / (2) 2x − 2y = 10 / Addiere die Gleichungen: 4x = 24 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|7) und (7|0), Gerade h durch (5|0) und (8|3))_ _(Gleichungssystem; nur x = … eintippen (aus 4x = 24); dann das Zahlenpaar (x; y))_ Lösung: **x = 6, Zahlenpaar (6; 1)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) x + 2y = 7 / (2) 2x − 2y = 8 / Die Variable y soll wegfallen. / Kreuze die passende Rechnung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (1|3) und (7|0), Gerade h durch (4|0) und (8|4))_
+  - ☐ Multipliziere die beiden Gleichungen.
+  - ☑ Addiere die beiden Gleichungen.
+  - ☐ Subtrahiere die beiden Gleichungen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 4x + y = 13 / (2) 3x − y = 8 / Addiere die beiden Gleichungen. / Ergänze. / ▢x = ▢ / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (1|9) und (3|1), Gerade h durch (3|1) und (6|10))_ Lösung: k = **7**, c = **21**, x = **3**, y = **1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) x + y = 11 / (2) 3x − y = 13 / Addiere die Gleichungen: 4x = 24 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (1|10) und (8|3), Gerade h durch (5|2) und (7|8))_ _(Gleichungssystem; nur x = … eintippen (aus 4x = 24); dann das Zahlenpaar (x; y))_ Lösung: **x = 6, Zahlenpaar (6; 5)**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Addiere die linken Seiten und die rechten Seiten. Dabei fällt eine Variable weg. *Beispiel:* Aus 2x + y = 7 und x − y = 2 wird 3x = 9. *Lösungsschritt:* Die neue Gleichung ist 2x = 8.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 3x + y = 13 / (2) −x − y = −5 / Addiere die beiden Gleichungen. / Kreuze die neue Gleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (3|4) und (5|−2), Gerade h durch (0|5) und (5|0))_
+  - ☐ 2x = 18
+  - ☐ 2x = 13
+  - ☑ 2x = 8
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 3x + 2y = 2 / (2) −x − 2y = 2 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|4) und (4|−5), Gerade h durch (−4|1) und (4|−3))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2x = 4, Auswahl der Umformung (· 2, : 2); dann das Zahlenpaar (x; y))_ Lösung: **x = 2, Zahlenpaar (2; −2)**. Typische Fehler: 2x = 0 (sach-falsche-rechnung), 2x = 2 (gl-eine-seite).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) x + 3y = 8 / (2) 3x + 3y = 18 / Die Variable y soll wegfallen. / Kreuze die passende Rechnung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|4) und (5|1), Gerade h durch (1|5) und (5|1))_
+  - ☑ Subtrahiere die beiden Gleichungen.
+  - ☐ Addiere die beiden Gleichungen.
+  - ☐ Multipliziere die beiden Gleichungen.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 4x + 3y = −24 / (2) x + 3y = −15 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x = −9, Auswahl der Umformung (· 3, : 3); dann das Zahlenpaar (x; y))_ Lösung: **x = −3, Zahlenpaar (−3; −4)**. Typische Fehler: 3x = −39 (lgs-subtraktion-vorzeichen), 5x = −9 (lgs-subtraktion-vorzeichen), 3x = −24 (gl-eine-seite).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · (1) 4x + y = 5 / (2) −x − y = 1 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x = 6, Auswahl der Umformung (· 3, : 3); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; −3)**. Typische Fehler: 3x = 4 (sach-falsche-rechnung), 3x = 5 (gl-eine-seite).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 5x + 2y = 20 / (2) 2x + 2y = 14 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x = 6, Auswahl der Umformung (· 3, : 3); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; 5)**. Typische Fehler: 3x = 34 (lgs-subtraktion-vorzeichen), 7x = 6 (lgs-subtraktion-vorzeichen), 3x = 20 (gl-eine-seite).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Subtrahiere die linken Seiten und die rechten Seiten. Dabei fällt eine Variable weg. *Lösungsschritt:* Die neue Gleichung ist 5x = −5.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 4x − 3y = −22 / (2) −x − 3y = −17 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5x = −5, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −1, Zahlenpaar (−1; 6)**. Typische Fehler: 5x = −39 (lgs-subtraktion-vorzeichen), 3x = −5 (lgs-subtraktion-vorzeichen), 5x = −22 (gl-eine-seite).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (1) 2x + 5y = −12 / (2) −2x + 3y = −4 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 8y = −16, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **y = −2, Zahlenpaar (−1; −2)**. Typische Fehler: 8y = −8 (sach-falsche-rechnung), 8y = −12 (gl-eine-seite).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gleichung (2) wird von Gleichung (1) subtrahiert. Kreuze die Gleichung an, die dabei entsteht. / (1) 4x − 2y = −10 / (2) 2x − 2y = −2
+  - ☐ 2x = −12
+  - ☐ 2x = −10
+  - ☑ 2x = −8
+  - ☐ 6x = −8
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 4x + 5y = 13 / (2) −x − 5y = −22 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x = −9, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −3, Zahlenpaar (−3; 5)**. Typische Fehler: 3x = 35 (sach-falsche-rechnung), 3x = 13 (gl-eine-seite).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Additionsverfahren. / (1) 5x + 2y = −8 / (2) −x + 2y = 4 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **1**. Typische Fehler: −2 (lgs-paar-vertauscht), −1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 3x − 3y = −3 / (2) x − 3y = 5 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2x = −8, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −4, Zahlenpaar (−4; −3)**. Typische Fehler: 2x = 2 (lgs-subtraktion-vorzeichen), 4x = −8 (lgs-subtraktion-vorzeichen), 2x = −3 (gl-eine-seite).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Subtrahiere die linken Seiten und die rechten Seiten. Dabei fällt eine Variable weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 5x = −5 − 5y / (2) 2x + 5y = 1 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 3x = −6, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −2, Zahlenpaar (−2; 1)**. Typische Fehler: 3x = −4 (lgs-subtraktion-vorzeichen), 7x = −6 (lgs-subtraktion-vorzeichen), 3x = −5 (gl-eine-seite).
+- `02` AFB II · _Argumentieren_ · Ole löst das Gleichungssystem mit dem Subtraktionsverfahren und schreibt als erste Zeile: −4x = 8. Beurteile diese Zeile. / (1) −2x + 2y = 10 / (2) 2x + 2y = −2
+  - ☐ Das stimmt nicht. Richtig ist −4x = −12.
+  - ☐ Das stimmt nicht. Richtig ist −4x = 10.
+  - ☑ Das stimmt nicht. Richtig ist −4x = 12.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist 4x = 12.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Gleichungssystem hat eine Lösung mit x = 5. Bestimme c. / (1) 4x − 2y = 12 / (2) −x + 2y = c Lösung: **3**. Typische Fehler: −3 (vorzeichen-vergessen), 4 (lgs-nur-eine-variable).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 2x = −8 − 5y / (2) −2x − 3y = 4 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 2y = −4, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **y = −2, Zahlenpaar (1; −2)**. Typische Fehler: 2y = −12 (sach-falsche-rechnung), 2y = −8 (gl-eine-seite).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Additionsverfahren. / (1) 4x = −19 + 3y / (2) 2x − 3y = −11 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **1**. Typische Fehler: −4 (lgs-paar-vertauscht), −1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) −2x + 2y = −1 / (2) 2x + 2y = −3 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −4x = 2, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −1⁄2, Zahlenpaar (−1⁄2; −1)**. Typische Fehler: −4x = −4 (lgs-subtraktion-vorzeichen), −4x = −1 (gl-eine-seite).
+
+## 8.4.5-A2: Ich kann Gleichungen passend vervielfachen, ein Verfahren wählen und Sachaufgaben lösen.
+
+Grundlage, die F übt: An zwei Gleichungen erkennen, ob addieren oder subtrahieren eine Variable wegfallen lässt
+
+Baut auf: 8.4.5-A1 (Ich kann ein lineares Gleichungssystem mit dem Additions- und Subtraktionsverfahren lösen.), 8.4.3-K1 (Ich kann ein lineares Gleichungssystem mit dem Gleichsetzungsverfahren lösen.), 8.4.4-N1 (Ich kann ein lineares Gleichungssystem mit dem Einsetzungsverfahren lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sieh dir die Glieder mit y an. Stehen dort entgegengesetzte Zahlen, addierst du. *Beispiel:* Stehen dort gleiche Zahlen, subtrahierst du. *Lösungsschritt:* y minus y ergibt 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 4x + 2y = 18 / (2) x + 2y = 6 / Die Variable y soll wegfallen. / Kreuze die passende Rechnung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|9) und (4|1), Gerade h durch (0|3) und (6|0))_
+  - ☐ Multipliziere die beiden Gleichungen.
+  - ☑ Subtrahiere die beiden Gleichungen.
+  - ☐ Addiere die beiden Gleichungen.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 4x + y = 21 / (2) 2x + y = 13 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / ▢x = ▢ / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (3|9) und (5|1), Gerade h durch (2|9) und (6|1))_ Lösung: k = **2**, c = **8**, x = **4**, y = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 3x + 2y = 8 / (2) x + 2y = 4 / Subtrahiere die Gleichungen: 2x = 4 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (2|1), Gerade h durch (0|2) und (4|0))_ _(Gleichungssystem; nur x = … eintippen (aus 2x = 4); dann das Zahlenpaar (x; y))_ Lösung: **x = 2, Zahlenpaar (2; 1)**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 3x + 2y = 20 / (2) 3x − 2y = 16 / Die Variable y soll wegfallen. / Kreuze die passende Rechnung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|10) und (6|1), Gerade h durch (6|1) und (8|4))_
+  - ☐ Subtrahiere die beiden Gleichungen.
+  - ☐ Multipliziere die beiden Gleichungen.
+  - ☑ Addiere die beiden Gleichungen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 4x + y = 13 / (2) x + y = 4 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / ▢x = ▢ / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (1|9) und (3|1), Gerade h durch (0|4) und (4|0))_ Lösung: k = **3**, c = **9**, x = **3**, y = **1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 3x + y = 17 / (2) x + y = 9 / Subtrahiere die Gleichungen: 2x = 8 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (3|8) und (5|2), Gerade h durch (0|9) und (8|1))_ _(Gleichungssystem; nur x = … eintippen (aus 2x = 8); dann das Zahlenpaar (x; y))_ Lösung: **x = 4, Zahlenpaar (4; 5)**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm jede Zahl mal, auch die Zahl auf der rechten Seite. *Beispiel:* Steht vor x oder y keine Zahl, dann ist es 1 mal 2. *Lösungsschritt:* Auf der rechten Seite steht −14.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (2) x + 2y = −7 / Nimm jedes Glied von Gleichung (2) mal 2. / Ergänze die neue Gleichung. / ▢x + ▢y = −▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−3|−2) und (5|4), Gerade h durch (−5|−1) und (3|−5))_ Lösung: a = **2**, b = **4**, c = **14**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) −2x + 3y = −2 / (2) x + 3y = 10 / Löse das Gleichungssystem mit dem Subtraktionsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|−4) und (4|2), Gerade h durch (−5|5) und (4|2))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −3x = −12, Auswahl der Umformung (+ 12, + 3x, − 12, − 3x, · (−3), · 3, : (−3), : 3); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 4, Zahlenpaar (4; 2)**. Typische Fehler: −3x = 8 (lgs-subtraktion-vorzeichen), −x = −12 (lgs-subtraktion-vorzeichen), −3x = −2 (gl-eine-seite).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An der Burgkasse bezahlt Familie A für 3 Erwachsene und 2 Kinder 27 €. / Familie B bezahlt für 2 Erwachsene und 2 Kinder 20 €. / (1) 3x + 2y = 27 / (2) 2x + 2y = 20 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / Erwachsene zahlen ▢ €. / Kinder zahlen ▢ €. Lösung: x = **7**, y = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) x + 3y = 9 / (2) −3x − 3y = −3 / Die Variable y soll wegfallen. / Kreuze die passende Rechnung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−3|4) und (3|2), Gerade h durch (−4|5) und (5|−4))_
+  - ☐ Subtrahiere die beiden Gleichungen.
+  - ☑ Addiere die beiden Gleichungen.
+  - ☐ Multipliziere die beiden Gleichungen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · (1) 2x + 3y = 5 / (2) 3x − 3y = −15 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 5x = −10, Auswahl der Umformung (· 5, : 5); dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −2, Zahlenpaar (−2; 3)**. Typische Fehler: 5x = 20 (sach-falsche-rechnung), 5x = 5 (gl-eine-seite).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Auf dem Burgmarkt kosten 3 Holzschwerter und 1 Schild zusammen 14 €. / Dagegen kosten 1 Holzschwert und 1 Schild zusammen 6 €. / (1) 3x + y = 14 / (2) x + y = 6 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / Ein Holzschwert kostet ▢ €. / Ein Schild kostet ▢ €. Lösung: x = **4**, y = **2**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vervielfache so, dass vor y entgegengesetzte Zahlen stehen. Nimm dabei jedes Glied auf beiden Seiten mal. Addiere dann die Gleichungen. *Lösungsschritt:* Nach dem Vervielfachen steht da: 4x + 2y = 0 und −6x − 2y = 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 4x + 2y = 0 / (2) 3x + y = −1 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −2x = 2, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −1, Zahlenpaar (−1; 2)**. Typische Fehler: −2x = −1 (lgs-eine-seite-vervielfacht), −2x = −2 (sach-falsche-rechnung), 7x = −1 (lgs-eine-seite-vervielfacht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · An der Burgkasse bezahlt Familie A für 3 Erwachsene und 4 Kinder 20 €. Familie B bezahlt für 2 Erwachsene und 2 Kinder 12 €. Bestimme die beiden Preise mit dem Additionsverfahren. _(Gleichungssystem; vorab: Wähle das passende Gleichungssystem. (Auswahl: ☑ (1) 3x + 4y = 20 und (2) 2x + 2y = 12 / ☐ (1) 3x + 4y = 12 und (2) 2x + 2y = 20 / ☐ (1) 3x + 2y = 20 und (2) 4x + 2y = 12 / ☐ (1) x + y = 20 und (2) x + y = 12); x und y stehen für (Auswahl: x für Familie A, y für Familie B / x für die Zahl der Erwachsenen, y für die Zahl der Kinder / x für den Preis für Erwachsene in €, y für den Preis für Kinder in €); Umformungskette, Zeile 1 ist der Ansatz −x = −4, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☑ Erwachsene zahlen 4 € und Kinder zahlen 2 €. / ☐ Erwachsene zahlen 20 € und Kinder zahlen 12 €. / ☐ Erwachsene zahlen 2 € und Kinder zahlen 4 €.))_ Lösung: **x = 4, Zahlenpaar (4; 2)**. Typische Fehler: −x = 32 (lgs-eine-seite-vervielfacht), −x = 44 (sach-falsche-rechnung).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) 4x − 3y = −1 / (2) −2x + y = 1 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −2x = 2, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −1, Zahlenpaar (−1; −1)**. Typische Fehler: −2x = 0 (lgs-eine-seite-vervielfacht), −2x = −4 (sach-falsche-rechnung), 2x = 0 (lgs-eine-seite-vervielfacht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze das Verfahren an, das hier ohne weiteres Umformen zum Ziel führt. / (1) 2x − 3y = 5 / (2) x + 3y = 7
+  - ☐ Subtraktionsverfahren, denn beim Subtrahieren fällt eine Variable weg.
+  - ☐ Einsetzungsverfahren, denn eine Gleichung ist nach einer Variable aufgelöst.
+  - ☑ Additionsverfahren, denn beim Addieren fällt eine Variable weg.
+  - ☐ Gleichsetzungsverfahren, denn beide Gleichungen sind nach derselben Variable aufgelöst.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Additionsverfahren. / (1) 4x − 3y = −24 / (2) −2x − y = 2 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **4**. Typische Fehler: −3 (lgs-paar-vertauscht), −4 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = −2x − 5 / (2) 5x + 2y = −8 / Löse das Gleichungssystem mit einem Verfahren deiner Wahl. _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 2, Zahlenpaar (2; −9)**.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vervielfache so, dass vor y entgegengesetzte Zahlen stehen. Nimm dabei jedes Glied auf beiden Seiten mal. Addiere dann die Gleichungen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) 4x + 2y = −24 / (2) 3x − 3y = 0 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 18x = −72, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = −4, Zahlenpaar (−4; −4)**. Typische Fehler: 7x = −24 (lgs-eine-seite-vervielfacht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Burgmarkt kosten 4 Holzschwerter und 3 Schilde zusammen 69 €. Dagegen kosten 3 Holzschwerter und 2 Schilde zusammen 50 €. Bestimme die beiden Preise mit dem Additionsverfahren. / (1) 4x + 3y = 69 _(Gleichungssystem; x und y stehen für (Auswahl: x für den ersten Einkauf, y für den zweiten Einkauf / x für den Preis von einem Holzschwert in €, y für den Preis von einem Schild in € / x für die Zahl der Holzschwerter, y für die Zahl der Schilde); Gleichung aufstellen: (2) ▢ = 50 (Lösung 3x + 2y); Umformungskette, Zeile 1 ist der Ansatz −x = −12, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Antwortsatz (Auswahl: ☑ Ein Holzschwert kostet 12 € und ein Schild kostet 7 €. / ☐ Ein Holzschwert kostet 69 € und ein Schild kostet 50 €. / ☐ Ein Holzschwert kostet 7 € und ein Schild kostet 12 €.))_ Lösung: **x = 12, Zahlenpaar (12; 7)**. Typische Fehler: −x = 188 (lgs-eine-seite-vervielfacht), −x = 288 (sach-falsche-rechnung).
+- `03` AFB II · _Argumentieren_ · Sara vervielfacht Gleichung (2) mit 3 und schreibt: 9x + 6y = 14. Beurteile diese Zeile. / (1) 2x − 6y = −20 / (2) 3x + 2y = 14
+  - ☐ Das stimmt nicht. Richtig ist 9x + 2y = 42.
+  - ☐ Das stimmt nicht. Richtig ist 3x + 2y = 42.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Richtig ist 9x + 6y = −42.
+  - ☑ Das stimmt nicht. Richtig ist 9x + 6y = 42.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) −3x + 2y = −7 / (2) 2x − 3y = 3 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −5x = −15, Umformung selbst schreiben; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 3, Zahlenpaar (3; 1)**. Typische Fehler: −5x = −18 (lgs-eine-seite-vervielfacht), −5x = −27 (sach-falsche-rechnung), −x = −4 (lgs-eine-seite-vervielfacht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse das Gleichungssystem mit dem Additionsverfahren. / (1) 3x + 2y = −8 / (2) x + 3y = −5 / Mache die Punktprobe. Gib den y-Wert der Lösung an. Lösung: **−1**. Typische Fehler: −2 (lgs-paar-vertauscht), 1 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 5x + 3y − 21 = 0 / (2) x + 2y = 0 / Löse das Gleichungssystem mit einem Verfahren deiner Wahl. _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = 6, Zahlenpaar (6; −3)**.
+
+## 8.4.6-L1: Ich kann am Schaubild und an den Gleichungen ablesen, wie viele Lösungen ein lineares Gleichungssystem hat.
+
+Grundlage, die F übt: Am Bild zweier Geraden wählen: genau eine Lösung, keine Lösung oder unendlich viele Lösungen
+
+Baut auf: 8.4.2-S2 (Ich kann ein lineares Gleichungssystem zeichnerisch lösen.), 8.3.5-S1 (Ich kann zueinander parallele Geraden erkennen und bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder gemeinsame Punkt der beiden Geraden ist eine Lösung. *Beispiel:* Parallele Geraden treffen sich nie. Dann gibt es keine Lösung. *Lösungsschritt:* Die Geraden sind parallel. Sie haben keinen gemeinsamen Punkt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|3) und (7|10), Gerade h durch (0|5) und (5|10))_
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau eine Lösung.
+  - ☑ Es gibt keine Lösung.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|0) und (3|9))_
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☑ Es gibt genau eine Lösung.
+  - ☐ Es gibt keine Lösung.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Gleichungssystem hat keine Lösung. / Zwei Geraden auf derselben Stelle sehen aus wie eine Linie. / Kreuze das passende Bild an.
+  - ☑ A _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|5) und (5|10), Gerade h durch (0|2) und (8|10))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|1) und (4|9), Gerade h durch (0|2) und (8|10))_
+  - ☐ C _(Bild: Koordinatensystem 8 × 10; Gerade g, h durch (0|0) und (5|10))_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Beide Geraden liegen genau aufeinander. / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 8 × 10; Gerade g, h durch (0|4) und (3|10))_
+  - ☑ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt keine Lösung.
+  - ☐ Es gibt genau eine Lösung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Geraden g und h. / Die Geraden sind parallel. / Kreuze den passenden Satz an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (6|10), Gerade h durch (0|7) und (3|10))_
+  - ☑ Die Geraden haben keinen gemeinsamen Punkt.
+  - ☐ Die Geraden haben genau einen gemeinsamen Punkt.
+  - ☐ Die Geraden haben unendlich viele gemeinsame Punkte.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Gleichungssystem hat unendlich viele Lösungen. / Zwei Geraden auf derselben Stelle sehen aus wie eine Linie. / Kreuze das passende Bild an.
+  - ☑ A _(Bild: Koordinatensystem 8 × 10; Gerade g, h durch (0|2) und (8|10))_
+  - ☐ B _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|4) und (6|10))_
+  - ☐ C _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|1) und (4|9), Gerade h durch (0|2) und (8|10))_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder gemeinsame Punkt der beiden Geraden ist eine Lösung. *Beispiel:* Parallele Geraden treffen sich nie. Dann gibt es keine Lösung. *Lösungsschritt:* Die Geraden sind parallel. Sie haben keinen gemeinsamen Punkt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −2x + 2 / (2) y = −2x + 4 / Das Bild zeigt die Geraden g und h. / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−1|4) und (3|−4), Gerade h durch (0|4) und (4|−4))_
+  - ☑ Es gibt keine Lösung.
+  - ☐ Es gibt genau eine Lösung.
+  - ☐ Es gibt unendlich viele Lösungen.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Gerade g. / Sie gehört zur Gleichung y = x − 2. / Zeichne eine Gerade h dazu. / Das Gleichungssystem aus g und h soll keine Lösung haben. / Tippe dazu zwei Punkte an. _(Gitterzeichnen, Gerade durch zwei Punkte zeichnen; Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−3|−5) und (5|3))_ Lösung: **zum Beispiel durch (0|−5) und (5|0)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) y = 2x + 4 / (2) y = 2x + 2 / Vergleiche die Zahlen vor x. / Vergleiche dann die Zahlen ohne x. / Kreuze die Zahl der Lösungen an.
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☑ Es gibt keine Lösung.
+  - ☐ Es gibt genau eine Lösung.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −2x − 4 / (2) 2x + y = −4 / Das Bild zeigt die Geraden g und h. / Beide Geraden liegen genau aufeinander. / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g, h durch (−4|4) und (0|−4))_
+  - ☐ Es gibt genau eine Lösung.
+  - ☑ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt keine Lösung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bild zeigt die Geraden zu beiden Gleichungen. / (1) y = −x − 1 / (2) y = −x + 2 / Kreuze das passende Bild an.
+  - ☐ A _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|4) und (4|−5), Gerade h durch (−5|−3) und (3|5))_
+  - ☐ B _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|4) und (4|−5))_
+  - ☑ C _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|4) und (4|−5), Gerade h durch (−3|5) und (5|−3))_
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −2x + 2 / (2) y = ▢x + 4 / Das Gleichungssystem soll keine Lösung haben. / Ergänze die Zahl vor x. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−1|4) und (3|−4))_ Lösung: m = **−2**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die Steigungen und die y-Achsenabschnitte. Gleiche Steigung und verschiedene y-Achsenabschnitte: keine Lösung. Beides gleich: unendlich viele Lösungen. *Lösungsschritt:* Nach y umgestellt: y = −2x − 1 und y = −2x − 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = −2x − 1 / (2) −2x − y = 4 / Stelle beide Gleichungen nach y um. Bestimme dann die Zahl der Lösungen.
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau eine Lösung.
+  - ☐ Es gibt genau zwei Lösungen.
+  - ☑ Es gibt keine Lösung.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Gleichungssystem die Zahl der Lösungen zu. Lösung: y = −3x + 2 und −3x − y = 2 → keine Lösung, y = 4x + 4 und −x − y = 1 → genau eine Lösung, y = 3x − 4 und −6x + 2y = −8 → unendlich viele Lösungen
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) y = 3x + 4 / (2) −3x + y = 1 / Kreuze die richtige Aussage mit Begründung an.
+  - ☑ Es gibt keine Lösung, denn die Steigungen sind gleich und die y-Achsenabschnitte verschieden.
+  - ☐ Es gibt genau eine Lösung, denn die y-Achsenabschnitte sind verschieden.
+  - ☐ Es gibt unendlich viele Lösungen, denn die Steigungen sind gleich.
+  - ☐ Es gibt keine Lösung, denn die Steigungen sind verschieden.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) −3x − y = −4 / Die Gerade zu Gleichung (2) soll mit der Geraden zu Gleichung (1) identisch sein. Dann hat das Gleichungssystem unendlich viele Lösungen. Ergänze Gleichung (2). / y = ▢x + ▢ Lösung: m = **−3**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Stelle beide Gleichungen nach y um und zeichne die Geraden. / (1) −2x + y = 3 / (2) 2x − y = 1 / Die Geraden sind parallel, das Gleichungssystem hat keine Lösung. Gib die Steigung der beiden Geraden an. Lösung: **2**. Typische Fehler: −2 (fkt-steigung-vorzeichen), 3 (fkt-m-b-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungssysteme an, die keine Lösung haben.
+  - ☐ y = 2x − 2 und 4x − 2y = 4
+  - ☑ y = x und −2x + 2y = 8
+  - ☑ y = −x − 1 und −x − y = 5
+  - ☐ y = 2x − 1 und −4x + y = 1
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Unendlich viele Lösungen gibt es, wenn Gleichung (2) ein Vielfaches von Gleichung (1) ist. Vergleiche die Zahlen vor x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) −2x + y = −6 / (2) 4x − 2y = c / Bestimme c so, dass das Gleichungssystem unendlich viele Lösungen hat. Lösung: **12**. Typische Fehler: −6 (lgs-eine-seite-vervielfacht), −12 (vorzeichen-vergessen).
+- `02` AFB II · _Argumentieren_ · Tom sagt: „Beide Geraden haben die Steigung −1. Also hat das Gleichungssystem unendlich viele Lösungen.“ Beurteile die Aussage. / (1) y = −x + 1 / (2) −x − y = −5
+  - ☑ Das stimmt nicht. Die y-Achsenabschnitte sind verschieden, also gibt es keine Lösung.
+  - ☐ Das stimmt. Gleiche Steigung bedeutet immer dieselbe Gerade.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Gleiche Steigungen bedeuten immer genau eine Lösung.
+  - ☐ Das stimmt nicht. Die Steigungen sind verschieden, also gibt es genau eine Lösung.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle Gleichungssysteme an, die unendlich viele Lösungen haben.
+  - ☑ −3x + y = 2 und 6x − 2y = −4
+  - ☐ −3x + y = 3 und 3x − y = 0
+  - ☐ y = 3x + 6 und 2x − y = −5
+  - ☐ x + y = −3 und −x − y = 0
+  - ☑ −x + y = −2 und 2x − 2y = 4
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 3x + 3y = −2 / (2) ax + 9y = −3 / Bestimme a so, dass das Gleichungssystem keine Lösung hat. Lösung: **9**. Typische Fehler: 3 (lgs-eine-seite-vervielfacht), −9 (vorzeichen-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Stelle Gleichung (1) nach y um. / (1) 4x + 2y = 2 / (2) y = ax + 5 / Für einen einzigen Wert von a hat das Gleichungssystem keine Lösung. Bestimme diesen Wert und begründe mit der Steigung. Lösung: **−2**. Typische Fehler: 2 (fkt-steigung-vorzeichen), 1 (fkt-m-b-vertauscht).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne jedem Gleichungssystem die Zahl der Lösungen zu. Lösung: 2x − y = 1 und −4x + 2y = −2 → unendlich viele Lösungen, x + 2y = 2 und −x − 2y = 2 → keine Lösung, −3x + y = −3 und 4x − y = 6 → genau eine Lösung
+
+## 8.4.6-L2: Ich kann rechnerisch bestimmen, wie viele Lösungen ein lineares Gleichungssystem hat.
+
+Grundlage, die F übt: An zwei Wertetabellen erkennen, ob es ein gemeinsames Zahlenpaar gibt
+
+Baut auf: 8.4.6-L1 (Ich kann am Schaubild und an den Gleichungen ablesen, wie viele Lösungen ein lineares Gleichungssystem hat.), 8.4.5-A1 (Ich kann ein lineares Gleichungssystem mit dem Additions- und Subtraktionsverfahren lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Zahlenpaar in beiden Tabellen ist eine Lösung. *Beispiel:* Sind die y-Werte immer um dieselbe Zahl verschieden, gibt es keine Lösung. *Lösungsschritt:* Die y-Werte sind in jeder Spalte um 3 verschieden.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = x / (2) y = x + 3 / Vergleiche die Tabellen Spalte für Spalte. / Kreuze die Zahl der Lösungen an. _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 | 4 / y: 0 | 1 | 2 | 3 | 4; (2): x: 0 | 1 | 2 | 3 | 4 / y: 3 | 4 | 5 | 6 | 7)_
+  - ☑ Es gibt keine Lösung.
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau eine Lösung.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = 2x + 5 / (2) y = 3x + 3 / Vergleiche die Tabellen Spalte für Spalte. / Kreuze die Zahl der Lösungen an. _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 | 4 / y: 5 | 7 | 9 | 11 | 13; (2): x: 0 | 1 | 2 | 3 | 4 / y: 3 | 6 | 9 | 12 | 15)_
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☑ Es gibt genau eine Lösung.
+  - ☐ Es gibt keine Lösung.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = x + 4 / (2) y − x = 4 / Vergleiche die Tabellen Spalte für Spalte. / Kreuze die Zahl der Lösungen an. _(Bild: 2 Wertetabellen: (1): x: 0 | 1 | 2 | 3 | 4 / y: 4 | 5 | 6 | 7 | 8; (2): x: 0 | 1 | 2 | 3 | 4 / y: 4 | 5 | 6 | 7 | 8)_
+  - ☐ Es gibt genau eine Lösung.
+  - ☐ Es gibt keine Lösung.
+  - ☑ Es gibt unendlich viele Lösungen.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 5 / (2) y = 2x + 1 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / 0 = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|5) und (2|9), Gerade h durch (0|1) und (4|9))_ Lösung: d = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 4 / (2) y = 2x + 2 / Beim Subtrahieren entsteht 0 = 2. / Kreuze den passenden Satz an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|4) und (3|10), Gerade h durch (0|2) und (4|10))_
+  - ☑ Das stimmt für keine Zahl. / Es gibt keine Lösung.
+  - ☐ Das stimmt für jede Zahl. / Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau eine Lösung. / Sie heißt x = 0.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 2x + 6 / (2) y = 2x + 4 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / 0 = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|6) und (2|10), Gerade h durch (0|4) und (3|10))_ Lösung: d = **2**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Zahlenpaar in beiden Tabellen ist eine Lösung. *Beispiel:* Sind die y-Werte immer um dieselbe Zahl verschieden, gibt es keine Lösung. *Lösungsschritt:* Die y-Werte sind in jeder Spalte um 2 verschieden.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = 2x + 1 / (2) y = 2x + 3 / Vergleiche die Tabellen Spalte für Spalte. / Kreuze die Zahl der Lösungen an. _(Bild: 2 Wertetabellen: (1): x: −3 | −2 | −1 | 0 | 1 / y: −5 | −3 | −1 | 1 | 3; (2): x: −3 | −2 | −1 | 0 | 1 / y: −3 | −1 | 1 | 3 | 5)_
+  - ☐ Es gibt genau eine Lösung.
+  - ☑ Es gibt keine Lösung.
+  - ☐ Es gibt unendlich viele Lösungen.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 2 / (2) y = x − 2 / Subtrahiere Gleichung (2) von Gleichung (1). / Ergänze. / 0 = ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|−3) und (3|5), Gerade h durch (−3|−5) und (5|3))_ Lösung: d = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = −x + 3 / (2) y = −x − 1 / Beim Gleichsetzen entsteht −x + 3 = −x − 1. / Auf beiden Seiten steht dasselbe Glied mit x. / Kreuze den passenden Satz an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−2|5) und (5|−2), Gerade h durch (−5|4) und (4|−5))_
+  - ☑ Das stimmt für keine Zahl. / Es gibt keine Lösung.
+  - ☐ Das stimmt für jede Zahl. / Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau eine Lösung. / Sie heißt x = 0.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Wertetabellen gehören zu den Gleichungen (1) und (2). / (1) y = −2x + 4 / (2) 2x + y = 4 / Vergleiche die Tabellen Spalte für Spalte. / Kreuze die Zahl der Lösungen an. _(Bild: 2 Wertetabellen: (1): x: −1 | 0 | 1 | 2 | 3 / y: 6 | 4 | 2 | 0 | −2; (2): x: −1 | 0 | 1 | 2 | 3 / y: 6 | 4 | 2 | 0 | −2)_
+  - ☑ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt keine Lösung.
+  - ☐ Es gibt genau eine Lösung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Gleichungssystem hat keine Lösung. / Vergleiche in jedem Gleichungssystem die Zahlen vor x. / Kreuze das Gleichungssystem ohne Lösung an.
+  - ☑ y = x − 1 und y = x − 3
+  - ☐ y = −x + 5 und y = 4x − 5
+  - ☐ y = x − 2 und y = −2x − 5
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x − 1 / (2) 2y = 2x − 2 / Teile Gleichung (2) auf beiden Seiten durch 2. / Vergleiche dann mit Gleichung (1). / Kreuze die Zahl der Lösungen an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−4|−5) und (5|4))_
+  - ☐ Es gibt keine Lösung.
+  - ☐ Es gibt genau eine Lösung.
+  - ☑ Es gibt unendlich viele Lösungen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm jedes Glied von Gleichung (1) mal, auch die rechte Seite. Beim Subtrahieren fallen dann beide Variablen weg. *Lösungsschritt:* Rechts steht 6 · 2 − 14.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) x + 2y = 6 / (2) 2x + 4y = 14 / Vervielfache Gleichung (1) mit 2 und subtrahiere dann Gleichung (2). Ergänze die Zeile, die dabei entsteht. / 0 = ▢ Lösung: d = **−2**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · (1) −2x + 3y = −5 / (2) −4x + 6y = −10 / Beim Additionsverfahren entsteht die Zeile 0 = 0. Kreuze an, was das bedeutet.
+  - ☑ Das ist eine wahre Aussage. Es gibt unendlich viele Lösungen.
+  - ☐ Das ist eine wahre Aussage. Es gibt genau eine Lösung, nämlich (0; 0).
+  - ☐ Es gibt genau eine Lösung, nämlich x = 0.
+  - ☐ Das ist eine falsche Aussage. Es gibt keine Lösung.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) 3x − y = 6 / (2) −6x + 2y = −18 / Bestimme rechnerisch die Zahl der Lösungen.
+  - ☐ Es gibt genau eine Lösung.
+  - ☑ Es gibt keine Lösung.
+  - ☐ Es gibt genau zwei Lösungen.
+  - ☐ Es gibt unendlich viele Lösungen.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bootsverleih hat zwei Angebote. Angebot A kostet 6 € Grundgebühr und 3 € je Stunde. Angebot B kostet 10 € Grundgebühr und 3 € je Stunde. Dabei ist x die Zeit in Stunden und y der Preis in €. Kreuze die richtige Aussage an.
+  - ☐ Das Gleichungssystem hat genau eine Lösung. Am Anfang sind beide gleich teuer.
+  - ☑ Das Gleichungssystem hat keine Lösung. Die Angebote sind nie gleich teuer.
+  - ☐ Das Gleichungssystem hat unendlich viele Lösungen. Die Angebote sind immer gleich teuer.
+  - ☐ Das Gleichungssystem hat genau eine Lösung. Nach 4 Stunden sind beide gleich teuer.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Untersuche das Gleichungssystem mit dem Additionsverfahren. / (1) −2x + 2y = −2 / (2) −6x + 6y = −7 / Rechne dazu (1) · 3 − (2). Am Ende steht 0 = d. Gib d an und schreibe einen Antwortsatz zur Zahl der Lösungen. Lösung: **1**. Typische Fehler: 5 (lgs-eine-seite-vervielfacht), −1 (lgs-subtraktion-vorzeichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe rechnerisch. Kreuze alle Gleichungssysteme an, die unendlich viele Lösungen haben.
+  - ☐ y = −3x − 6 und −4x + y = 1
+  - ☐ y = −x und x + y = 4
+  - ☑ y = 3x − 1 und 6x − 2y = 2
+  - ☑ y = −3x − 3 und 6x + 2y = −6
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne (1) · (−2) − (2). Links fallen beide Variablen weg. Rechts muss dann auch 0 stehen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · (1) x + 3y = 1 / (2) −2x − 6y = c / Bestimme c so, dass beim Rechnen die wahre Aussage 0 = 0 entsteht. Lösung: **−2**. Typische Fehler: 1 (lgs-eine-seite-vervielfacht), 2 (vorzeichen-vergessen).
+- `02` AFB II · _Argumentieren_ · Ali löst das Gleichungssystem und erhält die Zeile 0 = 0. Ali sagt: „Die Lösung ist (0; 0).“ Beurteile die Aussage. / (1) x + y = 1 / (2) 3x + 3y = 3
+  - ☐ Das stimmt nicht. Die Lösung ist nur x = 0.
+  - ☑ Das stimmt nicht. 0 = 0 ist eine wahre Aussage, also gibt es unendlich viele Lösungen.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt. Aus 0 = 0 folgt x = 0 und y = 0.
+  - ☐ Das stimmt nicht. 0 = 0 bedeutet, dass es keine Lösung gibt.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · (1) y = 4x + 3 / (2) y = ax + b / Kreuze alle richtigen Aussagen an.
+  - ☑ Für a = 5 gibt es für jedes b genau eine Lösung.
+  - ☐ Für a = 4 gibt es für jedes b keine Lösung.
+  - ☑ Für a = 4 und b = 3 gibt es unendlich viele Lösungen.
+  - ☐ Für b = 3 gibt es für jedes a unendlich viele Lösungen.
+  - ☑ Für a = 4 und b = 6 gibt es keine Lösung.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · (1) 2x + y − 9 = 0 / (2) 4x + 2y = 21 / Bestimme rechnerisch die Zahl der Lösungen.
+  - ☐ Es gibt unendlich viele Lösungen.
+  - ☐ Es gibt genau zwei Lösungen.
+  - ☑ Es gibt keine Lösung.
+  - ☐ Das lässt sich ohne Zeichnung nicht entscheiden.
+  - ☐ Es gibt genau eine Lösung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Untersuche das Gleichungssystem rechnerisch. / (1) 3x + y = −2 / (2) ax + 2y = −3 / Bestimme a so, dass das Gleichungssystem keine Lösung hat. Zeige dann, dass beim Rechnen eine falsche Aussage entsteht. Lösung: **6**. Typische Fehler: 3 (lgs-eine-seite-vervielfacht), −6 (vorzeichen-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · (1) y = 2x + 1 / (2) y = ax + 4 / Für einen einzigen Wert von a hat das Gleichungssystem nicht genau eine Lösung. Bestimme diesen Wert. Lösung: **2**. Typische Fehler: −2 (fkt-steigung-vorzeichen), 1 (fkt-m-b-vertauscht).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -3988,15 +4932,17 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `fkt-m-b-vertauscht` | Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b. | Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b. | Du weißt jetzt: Die Zahl vor dem x ist die Steigung. |
 | `fkt-mehrere-werte` | Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt. | Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen. | Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln. |
 | `fkt-schaubild-als-bild` | Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab. | Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg. | Du liest am Schaubild jetzt zuerst die Größen an den Achsen. |
+| `lgs-nur-eine-variable` | Berechnet bei einem Gleichungssystem nur eine Variable und gibt die zweite nicht oder mit demselben Wert an. | Die Lösung ist ein Zahlenpaar. Setze den ersten Wert in eine Gleichung ein und berechne die zweite Variable. | Du berechnest jetzt beide Zahlen: erst die eine Variable, dann die andere. |
+| `lgs-nur-eine-gleichung` | Gibt ein Zahlenpaar an, das nur eine der beiden Gleichungen erfüllt. | Die Lösung muss zu beiden Gleichungen passen. Mache die Punktprobe in (1) und in (2). | Du prüfst dein Zahlenpaar jetzt in beiden Gleichungen. |
+| `lgs-einsetzen-ohne-klammer` | Setzt einen Term ohne Klammer ein: Die Zahl oder das Minus davor wirkt nur auf das erste Glied. | Setze den Term in Klammern. Die Zahl vor der Klammer gilt für jedes Glied in der Klammer. | Du setzt den Term jetzt in Klammern ein. |
+| `lgs-subtraktion-vorzeichen` | Macht beim Subtrahieren zweier Gleichungen Vorzeichenfehler: zieht nicht jedes Glied ab oder addiert die rechten Seiten. | Ziehe jedes Glied der zweiten Gleichung ab, auch auf der rechten Seite. Minus ein negatives Glied ergibt Plus. | Du ziehst beim Subtrahieren jetzt jedes Glied mit seinem Vorzeichen ab. |
+| `lgs-eine-seite-vervielfacht` | Vervielfacht nur einen Teil einer Gleichung, zum Beispiel nur die linke Seite oder nur ein Glied. | Nimm jedes Glied mal, links und rechts vom Gleichheitszeichen. | Du nimmst beim Vervielfachen jetzt jedes Glied auf beiden Seiten mal. |
+| `lgs-parallel-unendlich` | Verwechselt die Fälle der Lösungsvielfalt: hält parallele Geraden für unendlich viele Lösungen oder aufeinanderliegende Geraden für keine Lösung. | Parallele Geraden treffen sich nie: keine Lösung. Liegen die Geraden aufeinander, ist jeder Punkt eine Lösung. | Du weißt jetzt: Parallele Geraden treffen sich nie, also gibt es keine Lösung. |
+| `lgs-paar-vertauscht` | Vertauscht im Zahlenpaar oder im Schnittpunkt den x-Wert und den y-Wert. | Im Zahlenpaar (x; y) steht zuerst der x-Wert und dann der y-Wert. | Du schreibst im Zahlenpaar jetzt zuerst den x-Wert. |
+| `lgs-gleichsetzen-falsch` | Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein. | Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y. | Du setzt jetzt nur zwei Terme für dieselbe Variable gleich. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 8.4.1-L1 Ich kann lineare Gleichungen mit zwei Variablen lösen. Baut auf: nur Grundschulstoff
-- 8.4.2-L1 Ich kann lineare Gleichungssysteme lösen. Baut auf: nur Grundschulstoff
-- 8.4.3-L1 Ich kann lineare Gleichungssysteme mithilfe des Gleichsetzungsverfahrens lösen. Baut auf: nur Grundschulstoff
-- 8.4.4-L1 Ich kann lineare Gleichungssysteme mithilfe des Einsetzungsverfahrens lösen. Baut auf: nur Grundschulstoff
-- 8.4.5-L1 Ich kann lineare Gleichungssysteme mithilfe des Additions- und Subtraktionsverfahrens lösen. Baut auf: nur Grundschulstoff
-- 8.4.6-L1 Ich kann die Anzahl der Lösungen eines linearen Gleichungssystems ablesen und bestimmen. Baut auf: nur Grundschulstoff
 - 8.5.1-L1 Ich kann Prozentrechnungen durchführen. Baut auf: nur Grundschulstoff
 - 8.5.2-L1 Ich kann den vermehrten oder verminderten Grundwert berechnen. Baut auf: nur Grundschulstoff
 - 8.5.3-L1 Ich kann mit der Zinsformel rechnen. Baut auf: nur Grundschulstoff

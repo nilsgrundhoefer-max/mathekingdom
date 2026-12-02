@@ -22,6 +22,9 @@ import { funktionen8 } from './aufgaben/8-3-1-funktionen.mjs';
 import { gleichungen8 } from './aufgaben/8-3-2-gleichungen.mjs';
 import { linear8 } from './aufgaben/8-3-4-linear.mjs';
 import { modell8 } from './aufgaben/8-3-6-modell.mjs';
+import { zweiVariablen8 } from './aufgaben/8-4-1-zwei-variablen.mjs';
+import { verfahren8 } from './aufgaben/8-4-3-verfahren.mjs';
+import { vielfalt8 } from './aufgaben/8-4-6-vielfalt.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
@@ -52,6 +55,9 @@ const ERZEUGER = [
   [83283281, gleichungen8],
   [83483481, linear8],
   [83683681, modell8],
+  [84184181, zweiVariablen8],
+  [84384381, verfahren8],
+  [84684681, vielfalt8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 

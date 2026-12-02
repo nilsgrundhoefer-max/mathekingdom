@@ -105,6 +105,12 @@ function beschriftungsplan(g, m) {
   if (g.achsen || g.skala) strecken.push({ a: P([g.skala ? 0 : r.x0, 0]), b: P([r.x1, 0]) }, { a: P([0, g.skala ? 0 : r.y0]), b: P([0, r.y1]) });
   if (g.zentrum) { marken.push(P(g.zentrum)); belegt.push(kasten(X(g.zentrum[0] + 0.32), Y(g.zentrum[1] + 0.3), 'Z')); }
   for (const t of g.texte ?? []) belegt.push(kasten(X(t.x), Y(t.y), t.t));
+  // Klasse 8 Kapitel 4 (ADR 0071): Auch die Zahlen an den Achsen halten Namen fern, sonst steht ein Geradenname auf einer Zahl.
+  if (g.achsen && !g.skala) {
+    const jede = Math.max(g.b, g.h) > 16 ? 2 : 1, zahl = (n) => String(n).replace('-', '−');
+    for (let x = r.x0; x <= r.x1; x++) if (x % jede === 0 && x !== 0) belegt.push(kasten(X(x), Y(0) + 12, zahl(x)));
+    for (let y = r.y0; y <= r.y1; y++) if (y % jede === 0 && y !== 0) { const t = zahl(y); belegt.push(kasten(X(0) - 7 - (5 + 9.5 * t.length) / 2, Y(y), t)); }
+  }
   // Klasse 8 Kapitel 3 (ADR 0070): Die Maße am Steigungsdreieck und seine beiden Seiten halten Namen fern.
   for (const d of g.dreiecke ?? []) {
     const o = dreieckOrte(d);
@@ -247,6 +253,8 @@ export function gitterSvg(g, dazu = {}) {
   // Was das Kind gezeichnet hat (oder die Lösung): Vieleck, Linie, Punkte.
   if (dazu.vieleck?.length > 1) svg.append(s(dazu.vieleck.length > 2 ? 'polygon' : 'polyline', { points: eckenText(m, dazu.vieleck), class: 'figur gesetzt' }));
   if (dazu.linie) svg.append(...linieSvg(g, m, { a: dazu.linie.p, b: dazu.linie.q, art: dazu.linie.art }, 'gesetzt'));
+  // Klasse 8, Kapitel 4 (ADR 0071): zwei gezeichnete Geraden.
+  for (const l of dazu.linien ?? []) svg.append(...linieSvg(g, m, { a: l.p, b: l.q, art: l.art }, 'gesetzt'));
   if (dazu.kreis) {
     const [p, q] = dazu.kreis, r = Math.hypot(q[0] - p[0], q[1] - p[1]) * u;
     svg.append(s('circle', { cx: X(p[0]), cy: Y(p[1]), r, class: 'kreis gesetzt' }), s('line', { x1: X(p[0]), y1: Y(p[1]), x2: X(q[0]), y2: Y(q[1]), class: 'linie hilfs gesetzt' }));
@@ -264,8 +272,9 @@ export const gitterBild = (g) => h('figure', { class: 'datenbild geobild' }, git
 export function gitterEingabe(auf, letzte, gesperrt) {
   const g = auf.gitter, m = masse(g), art = auf.eingabe, zellen = art === 'zellen';
   // offen: Die Aufgabe verrät nicht, wie viele Punkte es sind („Markiere alle Punkte, die …“).
-  const soll = art === 'linie' || art === 'kreis' ? 2 : zellen || auf.offen ? Infinity : auf.loesung.length;
-  let gesetzt = lesePunkte(letzte);
+  const soll = art === 'linien' ? 4 : art === 'linie' || art === 'kreis' ? 2 : zellen || auf.offen ? Infinity : auf.loesung.length;
+  // Die Antwort auf die Nachfrage steht in eckigen Klammern hinter den Punkten und gehört nicht zu ihnen.
+  let gesetzt = lesePunkte(String(letzte ?? '').replace(/ ?\[.*\]$/s, ''));
   const r = bereich(g);
   let zeiger = zellen ? [r.x0 + Math.floor((g.b - 1) / 2), r.y0 + Math.floor((g.h - 1) / 2)] : [r.x0 + Math.round(g.b / 2), r.y0 + Math.round(g.h / 2)];
   let zeigerAn = false;
@@ -274,14 +283,18 @@ export function gitterEingabe(auf, letzte, gesperrt) {
   const rahmen = h('figure', { class: 'datenbild geobild' });
   const anweisung = { punkte: auf.offen ? 'Tippe alle passenden Gitterpunkte an. Ein zweiter Tipp auf einen Punkt nimmt ihn wieder weg.' : soll === 1 ? 'Tippe auf den Gitterpunkt, an dem der Punkt liegen soll.' : `Tippe ${soll} Gitterpunkte an. Ein zweiter Tipp auf einen Punkt nimmt ihn wieder weg.`,
     linie: 'Tippe zwei Gitterpunkte an. Das Programm zeichnet die Linie durch beide Punkte.',
+    linien: 'Tippe für jede Gerade zwei Gitterpunkte an. Das Programm zeichnet die Geraden.',
     kreis: 'Tippe zuerst den Mittelpunkt an und dann einen Punkt auf der Kreislinie. Das Programm zeichnet den Kreis.', zellen: 'Tippe die Kästchen an, die gefärbt sein sollen. Ein zweiter Tipp macht ein Kästchen wieder leer.' }[art];
   const stand = () => (zellen ? `${gesetzt.length} Kästchen gefärbt` : art === 'kreis' ? (gesetzt.length === 2 ? 'Der Kreis ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Der Mittelpunkt ist gesetzt. Tippe einen Punkt auf der Kreislinie an.' : '') : art === 'linie' ? (gesetzt.length === 2 ? 'Die Linie ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Ein Punkt ist gesetzt. Tippe den zweiten an.' : '')
+    : art === 'linien' ? ['', 'Ein Punkt ist gesetzt. Tippe den zweiten an.', 'Die erste Gerade ist gezeichnet. Tippe zwei Punkte für die zweite Gerade an.', 'Tippe den zweiten Punkt der zweiten Geraden an.', 'Beide Geraden sind gezeichnet. Ein neuer Tipp beginnt von vorn.'][gesetzt.length]
     : auf.offen ? `${gesetzt.length} ${gesetzt.length === 1 ? 'Punkt' : 'Punkte'} gesetzt` : soll > 1 ? `${gesetzt.length} von ${soll} Punkten gesetzt` : '');
   const tippe = (p) => {
     if (gesperrt) return;
     const i = gesetzt.findIndex((q) => gleich(p, q));
     let hinweis = null;
     if (art === 'linie' || art === 'kreis') { if (i >= 0) return; gesetzt = gesetzt.length >= 2 ? [p] : [...gesetzt, p]; }
+    // Zwei Geraden: Die Punkte 1 und 2 sind die erste Gerade, 3 und 4 die zweite. Der Schnittpunkt darf zu beiden gehören.
+    else if (art === 'linien') { if (gesetzt.length % 2 === 1 && gleich(gesetzt.at(-1), p)) return; gesetzt = gesetzt.length >= 4 ? [p] : [...gesetzt, p]; }
     else if (i >= 0) gesetzt = gesetzt.filter((_, k) => k !== i);
     else if (soll === 1) gesetzt = [p];
     else if (gesetzt.length >= soll) hinweis = `Du hast schon ${soll} Punkte gesetzt. Tippe einen davon an, dann ist er wieder weg.`;
@@ -291,6 +304,7 @@ export function gitterEingabe(auf, letzte, gesperrt) {
   };
   const zeichne = (hinweis = null) => {
     const dazu = zellen ? { zellen: gesetzt } : art === 'kreis' ? { punkte: gesetzt, kreis: gesetzt.length === 2 ? gesetzt : null } : art === 'linie' ? { punkte: gesetzt, linie: gesetzt.length === 2 ? { p: gesetzt[0], q: gesetzt[1], art: auf.linie ?? 'gerade' } : null }
+      : art === 'linien' ? { punkte: gesetzt, linien: [0, 2].filter((k) => gesetzt.length >= k + 2).map((k) => ({ p: gesetzt[k], q: gesetzt[k + 1], art: 'gerade' })) }
       : { punkte: gesetzt, vieleck: auf.verbinden ? gesetzt : null };
     const svg = gitterSvg(g, { ...dazu, klasse: `eingabe${gesperrt ? ' gesperrt' : ''}` });
     svg.setAttribute('role', 'application');
@@ -333,6 +347,7 @@ export function gitterLoesungBild(auf) {
   const dazu = auf.eingabe === 'zellen' ? { zellen: auf.loesung }
     : auf.eingabe === 'kreis' ? { punkte: auf.beispiel, kreis: auf.beispiel }
     : auf.eingabe === 'linie' ? { punkte: auf.beispiel, linie: { p: auf.beispiel[0], q: auf.beispiel[1], art: auf.linie ?? 'gerade' } }
+    : auf.eingabe === 'linien' ? { punkte: auf.beispiel.flat(), linien: auf.beispiel.map(([p, q]) => ({ p, q, art: 'gerade' })) }
       : { punkte: auf.loesung, vieleck: auf.verbinden ? auf.loesung : null };
   return h('figure', { class: 'datenbild geobild' }, gitterSvg(auf.gitter, { ...dazu, klasse: 'loesung' }));
 }

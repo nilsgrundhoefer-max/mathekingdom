@@ -130,6 +130,7 @@ const bild = (b) => {
 
 // Kapitel 1: die Antworten einer Umfrage und eine Tabelle zum Ablesen.
 const daten = (a) => [a.urliste && ` _(Antwortkärtchen: ${a.urliste.join(', ')})_`, a.daten && ` _(Tabelle: ${a.daten.kopf.join(' | ')} / ${a.daten.zeilen.map((z) => z.join(' | ')).join(' / ')})_`].filter(Boolean).join('');
+const nachfrageText = (a) => (a.nachfrage ? `\n  - Nachfrage: ${flach(a.nachfrage.text)} ${a.nachfrage.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${flach(o.text)}`).join(' ')}` : '');
 const loesung = (a) => {
   if (a.format === 'zahl') return `Lösung: ${zahl(a)}`;
   // Kapitel 6 (ADR 0033): Größe mit Einheit. Richtig ist jede Schreibweise mit demselben Wert.
@@ -145,6 +146,10 @@ const loesung = (a) => {
   // Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen.
   if (a.format === 'term') return `_(Term eintippen, Tasten ${[...(a.variablen ?? ['x']), ...(a.hoch ? ['²'] : [])].join(' ')}; ${a.form === 'frei' ? 'jeder gleichwertige Term ist richtig' : a.form === 'ausgeklammert' ? 'nur vollständig ausgeklammert richtig, sonst Hinweis „fast richtig“' : 'nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“'})_ Lösung: **${a.loesung}**.${fehler(a.typischeFehler)}`;
   // Klasse 7, Kapitel 4 (ADR 0062): Gleichung lösen, als Umformungskette oder nur „x = …“, mit Probe, „x steht für“ und Antwortsatz.
+  // Klasse 8 Kapitel 4 (ADR 0071): Gleichungssystem mit Ansatz in Zeile 1, Zahlenpaar und Punktprobe.
+  if (a.format === 'gleichung' && a.system) { const v = a.variable ?? 'x';
+    return `_(Gleichungssystem; ${[...(a.vorab ?? []).map((w) => `vorab: ${flach(w.text)} (Auswahl: ${w.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${flach(o.text)}`).join(' / ')})`), a.fuer && `x und y stehen für (Auswahl: ${a.fuer.optionen.map((o) => o.text).join(' / ')})`, a.aufstellen && `Gleichung aufstellen: ${a.aufstellen.vor ?? ''}▢${a.aufstellen.nach ?? ''} (Lösung ${a.aufstellen.loesung})`,
+      a.weg === 'kette' ? `Umformungskette, Zeile 1 ist der Ansatz ${a.gleichung}${a.schritte ? `, Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}` : a.weg === 'ergebnis' ? `nur ${v} = … eintippen (aus ${a.gleichung})` : 'nur das Zahlenpaar eintippen', 'dann das Zahlenpaar (x; y)', a.punktprobe && 'Punktprobe in beiden Gleichungen', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${o.text}`).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${v} = ${a.loesung}, Zahlenpaar (${a.paar.loesung.join('; ')})**.${fehler((a.ansatzFehler ?? []).map((f) => ({ wert: f.gleichung, fehlvorstellung: f.fehlvorstellung })))}`; }
   if (a.format === 'gleichung') return `_(${[a.fuer && `x steht für (Auswahl: ${a.fuer.optionen.map((o) => o.text).join(' / ')})`, a.aufstellen && `Gleichung aufstellen: ${a.aufstellen.vor ?? ''}▢${a.aufstellen.nach ?? ''}`, a.weg === 'kette' ? `Umformungskette${a.schritte ? ` mit Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}; jede Zeile wird gegen die Zeile davor geprüft` : 'nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“', a.probe && 'Probe: Wert der linken und der rechten Seite', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => o.text).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${gleichungLoesung(a)}**.${fehler(a.typischeFehler)}`;
   if (a.format === 'periode') return `_(Periodeneingabe: Ziffern vor der Periode und Periode in zwei Feldern)_ Lösung: ${zahl(a)}`;
   if (a.format === 'bruch') return `_(Brucheingabe${a.gemischt ? ' mit Feld für die Ganzen' : ''}; ${a.genau ? 'nur genau dieser Bruch ist richtig' : a.gekuerzt ? 'nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“' : a.form === 'gemischt' ? 'nur als gemischte Zahl richtig, sonst Hinweis „fast richtig“' : 'jeder gleichwertige Bruch ist richtig'})_ Lösung: ${zahl(a)}`;
@@ -191,7 +196,8 @@ const loesung = (a) => {
       const bd = a.bedingung, regel = [bd.n && `${bd.n} Kästchen`, bd.umfang && `einem Rand von ${bd.umfang} Kästchenseiten`].filter(Boolean).join(' und ');
       return `_(Gitterzeichnen, ${was}; ${gitterText(a.gitter)})_ Lösung: **${bd.rechteck ? 'jedes Rechteck' : 'jede zusammenhängende Figur'} mit ${regel}**, zum Beispiel ${a.loesung.map(pt).join(' ')}`;
     }
-    return `_(Gitterzeichnen, ${was}; ${gitterText(a.gitter)})_ Lösung: **${a.eingabe === 'linie' ? `zum Beispiel durch ${a.beispiel.map(pt).join(' und ')}` : a.loesung.map(pt).join(' ')}**`;
+    if (a.eingabe === 'linien') return `_(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; ${gitterText(a.gitter)})_ Lösung: **${a.beispiel.map((b, i) => `Gerade ${i + 1} zum Beispiel durch ${b.map(pt).join(' und ')}`).join(', ')}**${nachfrageText(a)}`;
+    return `_(Gitterzeichnen, ${was}; ${gitterText(a.gitter)})_ Lösung: **${a.eingabe === 'linie' ? `zum Beispiel durch ${a.beispiel.map(pt).join(' und ')}` : a.loesung.map(pt).join(' ')}**${nachfrageText(a)}`;
   }
   return a.teile.map((t, i) => (t.optionen ? `  - ${'abcdef'[i]}) ${flach(t.text)}${t.mehrfach ? ' _(mehrere antippen)_' : ''} ${t.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${flach(o.text)}`).join(' · ')}` : `  - ${'abcdef'[i]}) ${flach(t.text)} ${zahl(t)}`)).join('\n');
 };

@@ -8,7 +8,7 @@
 // - Sachaufgaben ab M: „x steht für …“ (Auswahl), die Seite der Gleichung als Term, dann x, dann der Antwortsatz (Auswahl).
 // Gerechnet wird wie in term.js genau mit Brüchen. Dieses Modul kennt kein DOM; der Prüfer (tools/pruefe-gleichungen.mjs) rechnet unabhängig.
 
-import { liesTerm, polynom, polyGleich, baumWert, bGleich, bZahl } from './term.js';
+import { liesTerm, polynom, polyGleich, baumWert, bGleich, bZahl, termWert } from './term.js';
 
 const ggt = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; };
 const Q = (z, n = 1) => { if (n < 0) { z = -z; n = -n; } const g = ggt(z, n); return { z: z / g, n: n / g }; };
@@ -184,26 +184,82 @@ function loestBruch(zeile, v, q) {
 //   probe:      true                               Wert der linken und der rechten Seite der Ausgangsgleichung
 //   antwort:    { optionen }                       Antwortsatz (Auswahl)
 // Die Eingabe: { fuer, aufstellen, kette: [{ op }, { links, rechts, op }, …], x, probe: [l, r], antwort }.
+// Klasse 8, Kapitel 4 (ADR 0071): lineare Gleichungssysteme. `system` nennt die beiden Gleichungen (1) und (2).
+//   ansatz: true            Die Kette beginnt ohne vorgegebene Gleichung: In Zeile 1 schreibt das Kind die Gleichung, die beim Gleichsetzen,
+//                           Einsetzen oder Addieren entsteht (`gleichung`, auch ein ganzes Vielfaches davon). `ansatzFehler: [{ gleichung,
+//                           fehlvorstellung }]` nennt typische falsche erste Zeilen.
+//   weg: 'paar'             keine Rechnung mit einer Variable, nur das Zahlenpaar
+//   paar: { loesung: [x, y], typischeFehler: [{ wert: [x, y], fehlvorstellung }] }   die Lösung als Zahlenpaar (x; y)
+//   punktprobe: true        Wert der linken und der rechten Seite beider Gleichungen des Systems
+// Die Eingabe dazu: { paar: [x, y], punktprobe: [l1, r1, l2, r2] }.
 export function pruefeGleichung(a, e = {}) {
   e = e ?? {};
   const v = a.variable ?? 'x';
   const soll = lieszahl(a.loesung)?.q;
+  // Bei einem Gleichungssystem steht die Festlegung von x und y vor der Wahl des Systems (ADR 0071).
+  if (a.fuer && a.system) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
   for (const [i, t] of (a.vorab ?? []).entries()) { const r = pruefeVorab(t, e.vorab?.[i]); if (!r.richtig) return { ...r, teil: 'vorab', nr: i + 1 }; }
-  if (a.fuer) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
+  if (a.fuer && !a.system) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
   if (a.aufstellen) {
     const r = pruefeAufstellen(a.aufstellen, e.aufstellen);
     if (!r.richtig) return { ...r, teil: 'aufstellen' };
   }
   if (a.weg === 'kette') { const r = pruefeKette(a, e.kette, v); if (!r.richtig) return r; }
   else if (a.weg === 'ergebnis') { const r = pruefeErgebnis(a, e.x, soll, e.zeichen); if (!r.richtig) return { ...r, teil: 'x' }; }
+  if (a.paar) { const r = pruefePaar(a, e.paar); if (!r.richtig) return { ...r, teil: 'paar' }; }
   if (a.probe) {
     const g = teileGleichung(a.gleichung), wert = (s) => { if (a.bruch) { const w = wertBei(s, v, bZahl(soll.z, soll.n)); return w && Q(Number(w.z), Number(w.n)); } const q = termWertBei(s, v, soll); return q; };
     const L = wert(g.links), ist = (e.probe ?? []).map((x) => lieszahl(x)?.q ?? null);
     if (!ist[0] || !ist[1]) return { richtig: false, fehlvorstellung: null, nachbessern: (e.probe ?? []).some((x) => String(x ?? '').trim() && !lieszahl(x)) ? 'gl-zahl-lesen' : null, teil: 'probe' };
     if (!(qGleich(ist[0], L) && qGleich(ist[1], L))) return { richtig: false, fehlvorstellung: qGleich(ist[0], ist[1]) ? 'probe-umgeformt' : null, teil: 'probe' };
   }
+  if (a.punktprobe) { const r = pruefePunktprobe(a, e.punktprobe); if (!r.richtig) return { ...r, teil: 'punktprobe' }; }
   if (a.antwort) { const r = pruefeWahl(a.antwort, e.antwort); if (!r.richtig) return { ...r, teil: 'antwort' }; }
   return { richtig: true, fehlvorstellung: null };
+}
+// ---------- Gleichungssysteme (Klasse 8, ADR 0071) ----------
+// Wert einer Seite für das Zahlenpaar (x; y), als Bruch oder null.
+const seiteBei = (seite, x, y) => termWert(seite, { x: zahlText(x), y: zahlText(y) });
+// Erfüllt das Zahlenpaar die Gleichung?
+export function erfuelltGleichung(gleichung, x, y) {
+  const g = teileGleichung(gleichung);
+  if (!g || !x || !y) return false;
+  return qGleich(seiteBei(g.links, x, y), seiteBei(g.rechts, x, y));
+}
+// Das Zahlenpaar: beide Zahlen stimmen. Vertauscht, nur eine Gleichung erfüllt und die typischen Fehler der Aufgabe werden erkannt.
+function pruefePaar(a, eingabe) {
+  const ist = [0, 1].map((i) => lieszahl(eingabe?.[i])), soll = a.paar.loesung.map((t) => lieszahl(t)?.q);
+  if (!ist[0] || !ist[1]) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-zahl-lesen' };
+  const [x, y] = ist.map((z) => z.q);
+  if (qGleich(x, soll[0]) && qGleich(y, soll[1])) return ist.every((z) => z.gekuerzt) ? { richtig: true, fehlvorstellung: null } : { richtig: false, fehlvorstellung: 'kuerzen-nicht-vollstaendig', nachbessern: 'kuerzen' };
+  const f = (a.paar.typischeFehler ?? []).find((t) => qGleich(lieszahl(t.wert[0])?.q, x) && qGleich(lieszahl(t.wert[1])?.q, y));
+  if (f) return { richtig: false, fehlvorstellung: f.fehlvorstellung };
+  if (qGleich(x, soll[1]) && qGleich(y, soll[0])) return { richtig: false, fehlvorstellung: 'lgs-paar-vertauscht' };
+  if ((a.system ?? []).filter((g) => erfuelltGleichung(g, x, y)).length === 1) return { richtig: false, fehlvorstellung: 'lgs-nur-eine-gleichung' };
+  return { richtig: false, fehlvorstellung: null };
+}
+// Die Punktprobe: Für jede Gleichung des Systems tippt das Kind den Wert der linken und der rechten Seite.
+function pruefePunktprobe(a, eingabe) {
+  const [x, y] = a.paar.loesung.map((t) => lieszahl(t)?.q), ist = [0, 1, 2, 3].map((i) => lieszahl(eingabe?.[i])?.q ?? null);
+  if (ist.some((q) => !q)) return { richtig: false, fehlvorstellung: null, nachbessern: (eingabe ?? []).some((t) => String(t ?? '').trim() && !lieszahl(t)) ? 'gl-zahl-lesen' : null };
+  const ok = a.system.every((g, i) => { const s = teileGleichung(g); return qGleich(ist[2 * i], seiteBei(s.links, x, y)) && qGleich(ist[2 * i + 1], seiteBei(s.rechts, x, y)); });
+  return { richtig: ok, fehlvorstellung: null };
+}
+// Ist die neue Gleichung ein ganzes Vielfaches der alten (links − rechts)? So zählt auch „12x = 36“ für „6x = 18“.
+function vielfaches(alt, neu) {
+  const d1 = minus(P(alt.links) ?? new Map(), P(alt.rechts) ?? new Map()), pl = P(neu.links), pr = P(neu.rechts);
+  if (!pl || !pr || !d1.size) return false;
+  const d2 = minus(pl, pr);
+  if (d2.size !== d1.size) return false;
+  let k = null;
+  for (const [key, q] of d1) {
+    const r = d2.get(key);
+    if (!r) return false;
+    const f = Q(r.z * q.n, r.n * q.z);
+    if (k && !qGleich(k, f)) return false;
+    k = f;
+  }
+  return k.n === 1 && k.z !== 0;
 }
 function termWertBei(text, v, q) {
   const p = P(text);
@@ -264,6 +320,16 @@ function pruefeKette(a, kette, v) {
     if (a.bruch ? !liesTerm(neu.links) || !liesTerm(neu.rechts) : !P(neu.links) || !P(neu.rechts)) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-lesen', zeile: nr };
     const u = String(op ?? '').replace(/^\s*\|?\s*/, '').trim() ? liesUmformung(op, Boolean(a.bruch)) : null;
     if (String(op ?? '').replace(/^\s*\|?\s*/, '').trim() && !u) return { richtig: false, fehlvorstellung: null, nachbessern: 'gl-umformung-lesen', zeile: nr };
+    // Klasse 8, Kapitel 4: Die erste Zeile ist der Ansatz. Sie ist die Gleichung der Aufgabe (auch vereinfacht oder als ganzes Vielfaches).
+    if (a.ansatz && i === 0) {
+      if (!folgt(alt, neu, null) && !vielfaches(alt, neu)) {
+        const f = (a.ansatzFehler ?? []).find((x) => { const g = teileGleichung(x.gleichung); return g && (folgt(g, neu, null) || vielfaches(g, neu)); });
+        if (f) return { richtig: false, fehlvorstellung: f.fehlvorstellung, zeile: nr };
+        if (gleicheMenge(loesungsmenge(neu.links, neu.rechts, v), start)) return { richtig: false, fehlvorstellung: null, nachbessern: 'lgs-ansatz', zeile: nr };
+        return { richtig: false, fehlvorstellung: null, zeile: nr };
+      }
+      alt = neu; op = zeilen[i].op; continue;
+    }
     if (a.bruch ? !folgtBruch(alt, neu, u, v) : !folgt(alt, neu, u)) {
       const gleich = a.bruch ? loestBruch(neu, v, sollZahl) : gleicheMenge(loesungsmenge(neu.links, neu.rechts, v), start);
       if (a.bruch && !gleich) return { richtig: false, fehlvorstellung: null, zeile: nr };
@@ -287,6 +353,7 @@ export const NACHBESSERN_GLEICHUNG = {
   'gl-umformung-lesen': 'Die Umformung kann ich nicht lesen. Beginne mit +, −, · oder : und schreibe dahinter, was du rechnest, zum Beispiel „−2x“. Das kostet dich keinen Versuch.',
   'gl-lesen': 'Eine Seite deiner Zeile kann ich nicht lesen. Prüfe die Klammern und die Rechenzeichen. Das kostet dich keinen Versuch.',
   'gl-ausrechnen': 'Fast richtig: Der Wert stimmt. Rechne die Zahl noch aus. Das kostet dich keinen Versuch.',
+  'lgs-ansatz': 'Fast richtig: Deine Zeile hat die richtige Lösung. In die erste Zeile gehört aber die Gleichung, die direkt aus den beiden Gleichungen entsteht. Das kostet dich keinen Versuch.',
   'gl-zahl-lesen': 'Das kann ich nicht als Zahl lesen. Schreibe eine Zahl, zum Beispiel 4, −2,5 oder 7/2. Das kostet dich keinen Versuch.',
 };
 // Die Eingabe als lesbarer Text (Lehrer-Dashboard, Auswertung).
@@ -297,12 +364,14 @@ export function gleichungText(a, e) {
   if (a.fuer && e.fuer) t.push(`x steht für: ${e.fuer}`);
   if (a.aufstellen && e.aufstellen) t.push(`${a.aufstellen.vor ?? ''}${e.aufstellen}${a.aufstellen.nach ?? ''}`.trim());
   if (a.weg === 'kette') {
-    const k = e.kette ?? [], z = [`${a.anzeige ?? a.gleichung}${k[0]?.op ? ` | ${k[0].op}` : ''}`];
+    const k = e.kette ?? [], z = a.ansatz ? [] : [`${a.anzeige ?? a.gleichung}${k[0]?.op ? ` | ${k[0].op}` : ''}`];
     for (const x of k.slice(1)) if (x?.links || x?.rechts) z.push(`${x.links ?? ''} = ${x.rechts ?? ''}${x.op ? ` | ${x.op}` : ''}`);
     t.push(z.join(' ⟶ '));
   }
   if (a.weg === 'ergebnis' && e.x) t.push(`${a.variable ?? 'x'} ${a.zeichen ? e.zeichen ?? '?' : '='} ${e.x}`);
+  if (a.paar && e.paar) t.push(`(${e.paar[0] ?? ''}; ${e.paar[1] ?? ''})`);
   if (a.probe && e.probe) t.push(`Probe: ${e.probe[0] ?? ''} und ${e.probe[1] ?? ''}`);
+  if (a.punktprobe && e.punktprobe) t.push(`Punktprobe: (1) ${e.punktprobe[0] ?? ''} und ${e.punktprobe[1] ?? ''}, (2) ${e.punktprobe[2] ?? ''} und ${e.punktprobe[3] ?? ''}`);
   if (a.antwort && e.antwort) t.push(e.antwort);
   return t.join('; ');
 }
@@ -312,8 +381,11 @@ export function gleichungLoesung(a) {
   for (const x of a.vorab ?? []) t.push(`${x.vor ?? ''} ${x.art === 'wahl' ? x.optionen.find((o) => o.richtig).text : x.loesung}`.trim());
   if (a.fuer) t.push(`${v} steht für ${a.fuer.optionen.find((o) => o.richtig).text}`);
   if (a.aufstellen) t.push(`${a.aufstellen.vor ?? ''}${a.aufstellen.loesung}${a.aufstellen.nach ?? ''}`.trim());
-  t.push(`${v} ${a.zeichen ?? '='} ${a.loesung}`);
+  if (a.ansatz) t.push(a.gleichung);
+  if (a.weg !== 'paar') t.push(`${v} ${a.zeichen ?? '='} ${a.loesung}`);
+  if (a.paar) t.push(`Lösung (${a.paar.loesung[0]}; ${a.paar.loesung[1]})`);
   if (a.probe) { const g = teileGleichung(a.gleichung), s = lieszahl(a.loesung).q, w = a.bruch ? wertBei(g.links, v, bZahl(s.z, s.n)) : null, q = a.bruch ? Q(Number(w.z), Number(w.n)) : termWertBei(g.links, v, s); t.push(`Probe: beide Seiten ${zahlText(q)}`); }
+  if (a.punktprobe) { const [x, y] = a.paar.loesung.map((z) => lieszahl(z).q); t.push(`Punktprobe: ${a.system.map((g, i) => `(${i + 1}) beide Seiten ${zahlText(seiteBei(teileGleichung(g).links, x, y))}`).join(', ')}`); }
   if (a.antwort) t.push(a.antwort.optionen.find((o) => o.richtig).text);
   return t.join('; ');
 }
