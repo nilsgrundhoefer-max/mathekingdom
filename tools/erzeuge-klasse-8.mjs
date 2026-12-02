@@ -18,6 +18,10 @@ import { drachen8 } from './aufgaben/8-2-x1-drachen.mjs';
 import { falten8 } from './aufgaben/8-2-x2-falten.mjs';
 import { vielecke8 } from './aufgaben/8-2-5-vielecke.mjs';
 import { berechnen8, fehlend8 } from './aufgaben/8-2-formen.mjs';
+import { funktionen8 } from './aufgaben/8-3-1-funktionen.mjs';
+import { gleichungen8 } from './aufgaben/8-3-2-gleichungen.mjs';
+import { linear8 } from './aufgaben/8-3-4-linear.mjs';
+import { modell8 } from './aufgaben/8-3-6-modell.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0068)
@@ -43,6 +47,11 @@ const ERZEUGER = [
   [82482482, () => fehlend8('8.2.4-T2', 'trapez')],
   [82982281, falten8],
   [82582581, vielecke8],
+  // Kapitel 3 (ADR 0070)
+  [83183181, funktionen8],
+  [83283281, gleichungen8],
+  [83483481, linear8],
+  [83683681, modell8],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 

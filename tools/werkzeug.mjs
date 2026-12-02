@@ -514,6 +514,17 @@ const KIND = {
   'diagonale-statt-seite': 'Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang.',
   'falten-lage-vergessen': 'Du verdoppelst das gefaltete Rechteck jetzt.',
   'koordinate-statt-laenge': 'Du zählst jetzt die Schritte zwischen zwei Ecken.',
+  // Klasse 8, Kapitel 3 (ADR 0070)
+  'fkt-steigung-kehrwert': 'Du teilst bei der Steigung jetzt die Schritte nach oben durch die Schritte nach rechts.',
+  'fkt-steigung-vorzeichen': 'Du schreibst bei einer fallenden Geraden jetzt ein Minus vor die Steigung.',
+  'fkt-b-x-achse': 'Du liest b jetzt an der y-Achse ab.',
+  'fkt-senkrecht-nur-vorzeichen': 'Du nimmst für die senkrechte Gerade jetzt den Kehrwert und das andere Vorzeichen.',
+  'fkt-grundgebuehr-vergessen': 'Du rechnest jetzt den festen Betrag vom Anfang mit ein.',
+  'fkt-steigung-kaestchen': 'Du liest die Steigung jetzt mit den Zahlen an den Achsen ab.',
+  'fkt-xy-vertauscht': 'Du setzt jetzt die erste Zahl vom Punkt für x ein.',
+  'fkt-m-b-vertauscht': 'Du weißt jetzt: Die Zahl vor dem x ist die Steigung.',
+  'fkt-mehrere-werte': 'Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln.',
+  'fkt-schaubild-als-bild': 'Du liest am Schaubild jetzt zuerst die Größen an den Achsen.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -884,6 +895,17 @@ export const fehlvorstellungen = {
   'diagonale-statt-seite': fv('Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt).', 'Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten.'),
   'falten-lage-vergessen': fv('Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur.', 'Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck.'),
   'koordinate-statt-laenge': fv('Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen.', 'Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab.'),
+  // Klasse 8, Kapitel 3 (ADR 0070)
+  'fkt-steigung-kehrwert': fv('Teilt bei der Steigung die Schritte nach rechts durch die Schritte nach oben und erhält den Kehrwert.', 'Steigung heißt: Schritte nach oben geteilt durch Schritte nach rechts.'),
+  'fkt-steigung-vorzeichen': fv('Übersieht bei einer fallenden Geraden das Minus der Steigung oder setzt es bei einer steigenden Geraden.', 'Geht es am Steigungsdreieck nach unten, ist die Steigung negativ. Geht es nach oben, ist sie positiv.'),
+  'fkt-b-x-achse': fv('Liest den y-Achsenabschnitt an der x-Achse ab: nimmt die Stelle, an der die Gerade die x-Achse schneidet.', 'Die Zahl b liest du an der y-Achse ab. Dort schneidet die Gerade die Achse nach oben.'),
+  'fkt-senkrecht-nur-vorzeichen': fv('Ändert für die senkrechte Gerade nur das Vorzeichen der Steigung oder bildet nur den Kehrwert.', 'Für die senkrechte Gerade brauchst du beides: den Kehrwert und das andere Vorzeichen.'),
+  'fkt-grundgebuehr-vergessen': fv('Lässt den festen Betrag (Grundgebühr, Startwert) weg und rechnet nur mit der Änderung je Einheit.', 'Am Anfang ist schon ein fester Wert da. Er kommt als b in die Gleichung.'),
+  'fkt-steigung-kaestchen': fv('Bestimmt die Steigung im Schaubild in Kästchen statt in den Einheiten der Achsen.', 'Lies am Steigungsdreieck die Werte an den Achsen ab. Zähle nicht nur die Kästchen.'),
+  'fkt-xy-vertauscht': fv('Vertauscht beim Einsetzen in die Funktionsgleichung den x-Wert und den y-Wert.', 'In P(x|y) steht zuerst der x-Wert. Ihn setzt du für x ein.'),
+  'fkt-m-b-vertauscht': fv('Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b.', 'Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b.'),
+  'fkt-mehrere-werte': fv('Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt.', 'Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen.'),
+  'fkt-schaubild-als-bild': fv('Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab.', 'Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

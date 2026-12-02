@@ -74,16 +74,38 @@ const roh = [
     }),
   ]],
   ['Lineare Funktionen', [
-    uk(1, 'Funktionen', ['Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen.']),
-    ex('Schaubilder erzählen Geschichten', ['Ich kann Schaubilder zu einer Situation beschreiben und zeichnen.']),
-    ex('Nicht alle Zuordnungen sind Funktionen', ['Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt.']),
-    uk(2, 'Funktionsgleichungen', ['Ich kann mit Funktionsgleichungen Werte berechnen und Schaubilder zeichnen.']),
-    uk(3, 'Steigung. Proportionale Funktionen', ['Ich kann Funktionsgleichungen proportionaler Funktionen bestimmen und Schaubilder zeichnen.'], null, M),
-    uk(4, 'Lineare Funktionen', ['Ich kann Funktionsgleichungen linearer Funktionen bestimmen.'], null, M),
-    uk(5, 'Parallele und senkrechte Geraden', ['Ich kann zueinander parallele oder senkrechte Geraden bestimmen.'], null, M),
-    uk(6, 'Geradengleichung berechnen', ['Ich kann eine Geradengleichung aufstellen.'], null, M),
-    uk(7, 'Modellieren', ['Ich kann Modellierungen entwickeln und Sachaufgaben lösen.']),
-    ex('Erneuerbare Energien', ['Ich kann Alltagsaufgaben mithilfe von Modellierungen lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-02, ADR 0070). Im Buch tragen 3.3 bis 3.6 ein Sternchen: Pflicht ab M.
+    uk(1, 'Funktionen', {
+      A1: 'Ich kann Schaubildern Informationen entnehmen.',
+      A2: 'Ich kann eine Wertetabelle anlegen und die Wertepaare als Punkte in ein Schaubild eintragen.',
+    }),
+    ex('Schaubilder erzählen Geschichten', { T1: 'Ich kann Schaubilder zu einer Situation beschreiben und zeichnen.' }),
+    ex('Nicht alle Zuordnungen sind Funktionen', { Z1: 'Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt.' }),
+    uk(2, 'Funktionsgleichungen', {
+      Q1: 'Ich kann mit einer Funktionsgleichung Werte berechnen.',
+      Q2: 'Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und das Schaubild zu einer Funktionsgleichung zeichnen.',
+    }),
+    uk(3, 'Steigung. Proportionale Funktionen', {
+      P1: 'Ich kann die Steigung einer Geraden am Steigungsdreieck bestimmen.',
+      P2: 'Ich kann die Funktionsgleichung einer proportionalen Funktion bestimmen und ihr Schaubild zeichnen.',
+    }, null, M),
+    uk(4, 'Lineare Funktionen', {
+      L1: 'Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.',
+      L2: 'Ich kann die Funktionsgleichung einer linearen Funktion am Schaubild bestimmen.',
+    }, null, M),
+    uk(5, 'Parallele und senkrechte Geraden', {
+      S1: 'Ich kann zueinander parallele Geraden erkennen und bestimmen.',
+      S2: 'Ich kann zueinander senkrechte Geraden erkennen und bestimmen.',
+    }, null, M),
+    uk(6, 'Geradengleichung berechnen', {
+      B1: 'Ich kann eine Geradengleichung aus einem Punkt und der Steigung aufstellen.',
+      B2: 'Ich kann eine Geradengleichung aus zwei Punkten aufstellen.',
+    }, null, M),
+    uk(7, 'Modellieren', {
+      K1: 'Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.',
+      K2: 'Ich kann mit einem linearen Modell Sachaufgaben lösen und das Modell beurteilen.',
+    }),
+    ex('Erneuerbare Energien', { N1: 'Ich kann Alltagsaufgaben zu erneuerbaren Energien mithilfe von Modellierungen lösen.' }),
   ]],
   ['Lineare Gleichungssysteme', [
     uk(1, 'Lineare Gleichungen mit zwei Variablen', ['Ich kann lineare Gleichungen mit zwei Variablen lösen.'], null, M),
@@ -138,6 +160,16 @@ const heft = {
   '8.2.4': 'Markiere die beiden parallelen Seiten farbig. Zeichne die Höhe als ihren Abstand ein.',
   '8.2.X2': 'Falte ein Dreieck aus Papier nach und klebe es ins Heft. Schreibe die Maße vom Rechteck daneben.',
   '8.2.5': 'Zeichne die Zerlegung in die Skizze ein und nummeriere die Teile. Rechne jede Teilfläche in einer eigenen Zeile.',
+  '8.3.1': 'Schreibe an beide Achsen die Größe mit Einheit. Teile jede Achse in gleichen Schritten ein.',
+  '8.3.X1': 'Zeichne unter das Schaubild einen Zeitstrahl und schreibe zu jedem Abschnitt einen Satz.',
+  '8.3.X2': 'Lege ein Lineal senkrecht an das Schaubild und schiebe es nach rechts. Trifft es die Linie nie zweimal, ist es eine Funktion.',
+  '8.3.2': 'Lege eine Wertetabelle an. Schreibe zu jedem Wert die Rechnung mit der eingesetzten Zahl.',
+  '8.3.3': 'Zeichne das Steigungsdreieck farbig ein. Schreibe „nach rechts“ und „nach oben“ an die beiden Seiten.',
+  '8.3.4': 'Markiere zuerst b auf der y-Achse. Zeichne von dort ein Steigungsdreieck und dann mit dem Lineal die Gerade.',
+  '8.3.5': 'Zeichne an beide Geraden ein Steigungsdreieck. Prüfe senkrechte Geraden mit dem Geodreieck.',
+  '8.3.6': 'Schreibe drei Zeilen: erst m, dann den Punkt einsetzen und b berechnen, zuletzt die fertige Gleichung.',
+  '8.3.7': 'Schreibe auf, wofür x und y stehen, jeweils mit Einheit. Schreibe am Ende einen Antwortsatz.',
+  '8.3.X3': 'Schreibe auf, wofür x und y stehen. Notiere, welche Annahme das Modell macht.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -214,6 +246,74 @@ const wortspeicher = {
     w('einsetzen', 'F', 'Statt des Buchstabens die gegebene Zahl schreiben und dann rechnen.'),
     w('gesucht', 'G', 'Die Größe, die du berechnen sollst.'),
     w('umstellen', 'M', 'Eine Formel so umformen, dass die gesuchte Größe allein auf einer Seite steht.'),
+  ],
+  // Kapitel 3 (ADR 0070): „Funktion“ ist die eindeutige Zuordnung. Es heißt „Schaubild“ (nicht Graph) und „Nullpunkt“ (nicht Ursprung).
+  '8.3.1': [
+    w('Funktion', 'F', 'Eine Zuordnung, bei der zu jedem ersten Wert genau ein zweiter Wert gehört.'),
+    w('Schaubild', 'F', 'Das Bild einer Funktion im Koordinatensystem. Jeder Punkt der Linie ist ein Wertepaar.'),
+    w('Wertetabelle', 'F', 'Eine Tabelle mit zwei Zeilen. Oben stehen die x-Werte, darunter die zugeordneten y-Werte.'),
+    w('Wertepaar', 'F', 'Ein x-Wert und der y-Wert, der zu ihm gehört.'),
+    w('Abschnitt', 'F', 'Ein Stück vom Schaubild zwischen zwei Stellen auf der x-Achse.'),
+    w('Zeitraum', 'G', 'Die Zeit von einem Zeitpunkt bis zu einem späteren Zeitpunkt.'),
+    w('Änderung', 'M', 'Der Unterschied zwischen dem Wert am Ende und dem Wert am Anfang.'),
+  ],
+  '8.3.X1': [
+    w('Verlauf', 'F', 'Wie sich ein Wert mit der Zeit ändert. Das Schaubild zeigt den Verlauf als Linie.'),
+    w('waagrecht', 'F', 'Gerade von links nach rechts, wie die x-Achse.'),
+    w('Zeitpunkt', 'G', 'Eine Stelle auf der Zeitachse, zum Beispiel „nach 4 Minuten“.'),
+    w('gleichmäßig', 'M', 'In gleichen Zeiten ändert sich der Wert immer um gleich viel. Die Linie ist dann gerade.'),
+  ],
+  '8.3.X2': [
+    w('Zuordnung', 'F', 'Eine Vorschrift, die einem Wert einen oder mehrere andere Werte zuweist.'),
+    w('eindeutig', 'F', 'Zu jedem x-Wert gehört nur ein y-Wert.'),
+    w('x-Wert', 'F', 'Der erste Wert in einem Wertepaar. Er steht an der Achse nach rechts.'),
+    w('mehrdeutig', 'G', 'Zu einem x-Wert gehören mehrere y-Werte. Das ist dann keine Funktion.'),
+    w('Umkehrung', 'M', 'Die Zuordnung in der anderen Richtung: Aus jedem y-Wert wird der erste Wert.'),
+  ],
+  '8.3.2': [
+    w('Funktionsgleichung', 'F', 'Eine Gleichung wie y = 2x + 1. Mit ihr berechnest du zu jedem x den Wert y.'),
+    w('einsetzen', 'F', 'Für x eine Zahl schreiben und dann ausrechnen.'),
+    w('Punktprobe', 'G', 'Du setzt x und y von einem Punkt in die Gleichung ein. Stimmt die Gleichung, liegt der Punkt auf dem Schaubild.'),
+    w('Koordinaten', 'G', 'Die zwei Zahlen von einem Punkt: P(3|5) hat den x-Wert 3 und den y-Wert 5.'),
+    w('Schnittpunkt', 'M', 'Der Punkt, in dem sich zwei Linien treffen.'),
+  ],
+  '8.3.3': [
+    w('Gerade', 'F', 'Eine gerade Linie ohne Anfang und Ende.'),
+    w('Steigung', 'F', 'Die Zahl m sagt, wie steil eine Gerade ist: so viel geht es nach oben, wenn du 1 nach rechts gehst.'),
+    w('Steigungsdreieck', 'F', 'Ein Dreieck an der Geraden: erst nach rechts, dann nach oben oder nach unten.'),
+    w('Nullpunkt', 'F', 'Der Punkt (0|0). Dort schneiden sich die beiden Achsen.'),
+    w('proportional', 'G', 'Eine proportionale Funktion hat die Gleichung y = mx. Ihr Schaubild ist eine Gerade durch den Nullpunkt.'),
+    w('Quotient', 'M', 'Das Ergebnis einer Division.'),
+  ],
+  '8.3.4': [
+    w('y-Achsenabschnitt', 'F', 'Die Zahl b in y = mx + b. Bei b schneidet die Gerade die y-Achse.'),
+    w('linear', 'G', 'Eine lineare Funktion hat die Gleichung y = mx + b. Ihr Schaubild ist eine Gerade.'),
+    w('umformen', 'M', 'Eine Gleichung so verändern, dass y allein auf einer Seite steht.'),
+  ],
+  '8.3.5': [
+    w('parallel', 'F', 'Zwei Geraden sind parallel, wenn sie überall denselben Abstand haben. Sie schneiden sich nie.'),
+    w('senkrecht', 'F', 'Zwei Geraden sind senkrecht zueinander, wenn sie sich im rechten Winkel schneiden.'),
+    w('Parallele', 'F', 'Eine Gerade, die zu einer anderen Geraden parallel ist.'),
+    w('Senkrechte', 'F', 'Eine Gerade, die auf einer anderen Geraden senkrecht steht.'),
+    w('Lage', 'G', 'Wie zwei Geraden zueinander liegen: parallel, senkrecht oder keins von beiden.'),
+    w('Kehrwert', 'M', 'Zähler und Nenner tauschen: Der Kehrwert von 2⁄3 ist 3⁄2.'),
+  ],
+  '8.3.6': [
+    w('Geradengleichung', 'F', 'Die Funktionsgleichung einer Geraden, zum Beispiel y = 2x + 1.'),
+    w('aufstellen', 'G', 'Eine Gleichung aus den Angaben der Aufgabe aufschreiben.'),
+    w('Differenz', 'M', 'Das Ergebnis einer Subtraktion.'),
+  ],
+  '8.3.7': [
+    w('Grundgebühr', 'F', 'Ein fester Betrag, der immer bezahlt wird, auch wenn nichts verbraucht wird.'),
+    w('Startwert', 'F', 'Der Wert am Anfang, also für x = 0.'),
+    w('Tarif', 'G', 'Eine Regel für den Preis, zum Beispiel Grundgebühr und Preis je Minute.'),
+    w('Modell', 'M', 'Eine Vereinfachung der Wirklichkeit, mit der man rechnen kann.'),
+  ],
+  '8.3.X3': [
+    w('Solaranlage', 'F', 'Eine Anlage auf dem Dach, die aus Sonnenlicht Strom macht.'),
+    w('Kilowattstunde', 'F', 'Eine Einheit für Energie, kurz kWh.'),
+    w('Ersparnis', 'G', 'Das Geld, das man weniger bezahlen muss.'),
+    w('Anschaffung', 'M', 'Der Preis beim Kauf.'),
   ],
 };
 
@@ -300,6 +400,24 @@ const merkzettel = {
   '8.2.X2-N1': { regel: 'Faltest du die drei Ecken eines Dreiecks auf die Grundseite, entsteht ein Rechteck in zwei Lagen. Es ist halb so breit und halb so hoch wie das Dreieck.', beispiel: 'Dreieck mit g = 8 cm und h = 6 cm:\nRechteck: 4 cm · 3 cm = 12 cm²\nzwei Lagen: 2 · 12 cm² = 24 cm²' },
   '8.2.5-V1': { regel: 'Zerlege ein Vieleck in Rechtecke, Dreiecke und Trapeze und addiere die Teilflächen. Oder ergänze es zu einem Rechteck und ziehe ab, was dazukam.', beispiel: 'Haus aus Rechteck und Dreieck:\n6 m · 4 m = 24 m²\n6 m · 3 m : 2 = 9 m²\n24 m² + 9 m² = 33 m²' },
   '8.2.5-V2': { regel: 'Im Koordinatensystem liest du Grundseite und Höhe an den Koordinaten ab. Eine Einheit ist so lang wie ein Kästchen.', beispiel: 'A(1|1), B(7|1), C(4|5):\nGrundseite: 7 − 1 = 6\nHöhe: 5 − 1 = 4\n6 · 4 : 2 = 12' },
+  // Kapitel 3 (ADR 0070)
+  '8.3.1-A1': { regel: 'Im Schaubild liest du Wertepaare ab: Gehe vom x-Wert nach oben bis zur Linie und von dort nach links zur y-Achse.', beispiel: 'Zeit 3 h: nach oben bis zur Linie,\ndann nach links zur y-Achse: 12 km.' },
+  '8.3.1-A2': { regel: 'Eine Wertetabelle ordnet die Wertepaare einer Funktion. Jedes Wertepaar ist ein Punkt im Schaubild: erst nach rechts, dann nach oben.', beispiel: 'x: 0, 1, 2\ny: 1, 3, 5\nPunkte: (0|1), (1|3), (2|5)' },
+  '8.3.X1-T1': { regel: 'Steigt die Linie, wird der Wert größer. Fällt sie, wird er kleiner, und verläuft sie waagrecht, bleibt er gleich.', beispiel: 'Wanne füllen: Die Linie steigt.\nBaden: Die Linie ist waagrecht.\nStöpsel ziehen: Die Linie fällt.' },
+  '8.3.X2-Z1': { regel: 'Eine Zuordnung ist eine Funktion, wenn zu jedem x-Wert genau ein y-Wert gehört. Liegen im Schaubild zwei Punkte übereinander, ist es keine Funktion.', beispiel: '(2|3) und (2|5): Zu x = 2 gehören zwei Werte.\nDas ist keine Funktion.' },
+  '8.3.2-Q1': { regel: 'Mit der Funktionsgleichung berechnest du zu jedem x den Wert y: Setze die Zahl für x ein und rechne aus.', beispiel: 'y = 2x + 1 und x = 3:\ny = 2 · 3 + 1 = 7' },
+  '8.3.2-Q2': { regel: 'Punktprobe: Setze x und y vom Punkt in die Gleichung ein. Stimmt die Gleichung, liegt der Punkt auf dem Schaubild.', beispiel: 'y = 2x + 1 und P(3|7):\n2 · 3 + 1 = 7\nP liegt auf dem Schaubild.' },
+  '8.3.3-P1': { regel: 'Die Steigung m sagt, wie steil eine Gerade ist. Am Steigungsdreieck teilst du die Schritte nach oben durch die Schritte nach rechts.', beispiel: '2 nach rechts und 6 nach oben:\nm = 6 : 2 = 3\nGeht es nach unten, ist m negativ.' },
+  '8.3.3-P2': { regel: 'Eine proportionale Funktion hat die Gleichung y = mx. Ihr Schaubild ist eine Gerade durch den Nullpunkt.', beispiel: 'y = 2x: Starte im Nullpunkt.\nGehe 1 nach rechts und 2 nach oben.\nDie Gerade geht durch (1|2).' },
+  '8.3.4-L1': { regel: 'Eine lineare Funktion hat die Gleichung y = mx + b. Die Gerade schneidet die y-Achse bei b und hat die Steigung m.', beispiel: 'y = 2x + 1: Starte bei 1 auf der y-Achse.\nGehe 1 nach rechts und 2 nach oben.' },
+  '8.3.4-L2': { regel: 'Lies zuerst b an der y-Achse ab. Bestimme dann m mit einem Steigungsdreieck.', beispiel: 'Die Gerade schneidet die y-Achse bei 3.\n1 nach rechts und 2 nach unten: m = −2\ny = −2x + 3' },
+  '8.3.5-S1': { regel: 'Zwei Geraden sind parallel, wenn sie dieselbe Steigung haben. Sie unterscheiden sich nur im y-Achsenabschnitt.', beispiel: 'y = 2x + 1 und y = 2x − 3 sind parallel.\nBeide haben die Steigung 2.' },
+  '8.3.5-S2': { regel: 'Zwei Geraden stehen senkrecht aufeinander, wenn das Produkt ihrer Steigungen −1 ist.', beispiel: 'Steigungen 2 und −1⁄2:\n2 · (−1⁄2) = −1\nDie Geraden sind senkrecht zueinander.' },
+  '8.3.6-B1': { regel: 'Kennst du die Steigung m und einen Punkt, setzt du m, x und y in y = mx + b ein. Dann berechnest du b.', beispiel: 'm = 2 und P(3|7):\n2 · 3 = 6 und 7 − 6 = 1\nAlso b = 1 und y = 2x + 1.' },
+  '8.3.6-B2': { regel: 'Aus zwei Punkten berechnest du zuerst die Steigung: Unterschied der y-Werte geteilt durch Unterschied der x-Werte. Dann berechnest du b mit einem Punkt.', beispiel: 'A(1|3) und B(3|7):\nm = (7 − 3) : (3 − 1) = 2\nb = 3 − 2 · 1 = 1\ny = 2x + 1' },
+  '8.3.7-K1': { regel: 'In y = mx + b ist b der Startwert für x = 0. Die Steigung m ist die Änderung, wenn x um 1 größer wird.', beispiel: 'Grundgebühr 5 €, je Stunde 3 €:\ny = 3x + 5' },
+  '8.3.7-K2': { regel: 'Mit der Funktionsgleichung berechnest du Werte, die du nicht ablesen kannst. Prüfe am Ende, ob das Ergebnis zur Situation passt.', beispiel: 'y = 3x + 5 und x = 4:\ny = 3 · 4 + 5 = 17\nVier Stunden kosten 17 €.' },
+  '8.3.X3-N1': { regel: 'Ändert sich eine Größe in gleichen Schritten, beschreibt eine lineare Funktion sie. So rechnest du Ertrag und Kosten voraus.', beispiel: 'Solaranlage: 4 kWh in jeder Sonnenstunde.\ny = 4x\n6 Sonnenstunden: 4 · 6 = 24' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -334,6 +452,24 @@ const voraussetzungen = {
   '8.2.X2-N1': ['8.2.2-D1', '5.5.6-A1'],
   '8.2.5-V1': ['8.2.2-D1', '8.2.4-T1', '5.8.4-S1'],
   '8.2.5-V2': ['8.2.5-V1', '5.5.4-K1'],
+  // Kapitel 3 (ADR 0070)
+  '8.3.1-A1': ['7.6.5-D1'],
+  '8.3.1-A2': ['8.3.1-A1', '7.1.X1-K1'],
+  '8.3.X1-T1': ['8.3.1-A1'],
+  '8.3.X2-Z1': ['8.3.1-A2'],
+  '8.3.2-Q1': ['8.3.1-A2', '7.3.1-V2'],
+  '8.3.2-Q2': ['8.3.2-Q1', '7.1.X1-K1'],
+  '8.3.3-P1': ['8.3.2-Q2', '7.6.1-P1'],
+  '8.3.3-P2': ['8.3.3-P1', '7.6.1-P2'],
+  '8.3.4-L1': ['8.3.3-P2'],
+  '8.3.4-L2': ['8.3.4-L1'],
+  '8.3.5-S1': ['8.3.4-L2'],
+  '8.3.5-S2': ['8.3.5-S1'],
+  '8.3.6-B1': ['8.3.4-L1', '7.4.2-U1'],
+  '8.3.6-B2': ['8.3.6-B1', '8.3.3-P1'],
+  '8.3.7-K1': ['8.3.4-L1', '7.4.4-S2'],
+  '8.3.7-K2': ['8.3.7-K1', '7.4.2-U1'],
+  '8.3.X3-N1': ['8.3.7-K1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -368,6 +504,24 @@ const grundlagen = {
   '8.2.X2-N1': 'Am Raster das gefaltete Rechteck ausmessen und seinen Flächeninhalt verdoppeln',
   '8.2.5-V1': 'Am Raster ein Haus aus Rechteck und Dreieck in zwei Teile zerlegen und die Teilflächen addieren',
   '8.2.5-V2': 'Im Koordinatensystem die Seiten von einem Rechteck oder Dreieck an den Achsen ablesen',
+  // Kapitel 3 (ADR 0070)
+  '8.3.1-A1': 'Am Schaubild mit Gitter zu einem Wert an der Achse nach rechts den Wert an der Achse nach oben ablesen',
+  '8.3.1-A2': 'Eine Wertetabelle mit drei Lücken am Schaubild ergänzen und zwei Wertepaare als Punkte eintragen',
+  '8.3.X1-T1': 'Zu einem Schaubild mit drei Abschnitten die passende Geschichte aus drei Geschichten wählen',
+  '8.3.X2-Z1': 'An einer Wertetabelle prüfen, ob ein Wert der oberen Zeile zweimal mit verschiedenen Werten vorkommt',
+  '8.3.2-Q1': 'In einer Wertetabelle zu y = 2x + 1 die fehlenden y-Werte für natürliche Zahlen berechnen',
+  '8.3.2-Q2': 'Die Wertepaare einer ausgefüllten Wertetabelle als Punkte eintragen und am Bild prüfen, ob ein Punkt auf der Geraden liegt',
+  '8.3.3-P1': 'Am beschrifteten Steigungsdreieck „1 nach rechts“ die Steigung ablesen',
+  '8.3.3-P2': 'Zu einer Geraden durch den Nullpunkt mit Steigungsdreieck die Zahl m in y = mx ergänzen',
+  '8.3.4-L1': 'Den y-Achsenabschnitt einer Geraden auf der y-Achse antippen und m und b an der Gleichung ablesen, mit Bild',
+  '8.3.4-L2': 'Am Bild mit markiertem y-Achsenabschnitt und Steigungsdreieck die Lücken in y = mx + b ergänzen',
+  '8.3.5-S1': 'Im Bild eine Gerade zeichnen, die parallel zu einer gegebenen Geraden durch einen Punkt geht',
+  '8.3.5-S2': 'Im Bild eine Gerade zeichnen, die senkrecht zu einer gegebenen Geraden durch einen Punkt geht',
+  '8.3.6-B1': 'Zu einem Punkt auf der y-Achse und einem Steigungsdreieck die Lücken in y = mx + b ergänzen',
+  '8.3.6-B2': 'Zu zwei Punkten im Bild, einer davon auf der y-Achse, die Steigung am Steigungsdreieck ablesen und die Gleichung ergänzen',
+  '8.3.7-K1': 'Zu einer Situation mit Grundgebühr die passende Gleichung aus drei Gleichungen wählen, mit Wertetabelle',
+  '8.3.7-K2': 'Am Schaubild einer Situation mit Grundgebühr einen Wert ablesen und mit der Gleichung nachrechnen',
+  '8.3.X3-N1': 'Am Schaubild einer Solaranlage den Ertrag für eine Zahl von Sonnenstunden ablesen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
@@ -404,6 +558,24 @@ const bp = {
   '8.2.X2-N1': '3.2.2 Messen, Formeln begründen, Nummer nicht geprüft',
   '8.2.5-V1': '3.2.2 Messen, Nummer nicht geprüft',
   '8.2.5-V2': '3.2.2 Messen, Nummer nicht geprüft',
+  // Kapitel 3 (ADR 0070)
+  '8.3.1-A1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.1-A2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.X1-T1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.X2-Z1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.2-Q1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.2-Q2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.3-P1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.3-P2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.4-L1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.4-L2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.5-S1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.5-S2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.6-B1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.6-B2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.7-K1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.7-K2': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
+  '8.3.X3-N1': '3.2.4 Funktionaler Zusammenhang, Nummer nicht geprüft',
 };
 
 // IDs: Kapitel "8.1", Unterkapitel "8.1.3", Abstecher "8.1.X2", Lernziel "8.1.3-B2". Unterkapitel ohne feine Lernziele haben "8.2.1-L1".

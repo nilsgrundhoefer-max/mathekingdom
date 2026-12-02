@@ -8,6 +8,31 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.86 vom 02.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein drittes Kapitel: „Lineare Funktionen“. Du liest Schaubilder, füllst Wertetabellen aus und rechnest mit Funktionsgleichungen.
+- Eine Gerade zeichnest du mit zwei Punkten: Tippe zwei Gitterpunkte an, das Programm zieht die Linie.
+- Am Steigungsdreieck liest du die Steigung ab: erst nach rechts, dann nach oben oder unten.
+- Neu ist das Koordinatensystem mit vier Feldern. Links und unten stehen die negativen Zahlen.
+- Ab der Stufe M tippst du die Gleichung selbst ein, zum Beispiel 2x + 3. Jede richtige Schreibweise zählt.
+- In drei Abstechern geht es um Geschichten zu Schaubildern, um Zuordnungen ohne Funktion und um Strom aus Sonne und Wind.
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 3 „Lineare Funktionen“ ist gebaut: 7 Meilensteine und 3 Abstecher (Schaubilder erzählen Geschichten, Nicht alle Zuordnungen sind Funktionen, Erneuerbare Energien), 17 Lernziele, 408 Aufgaben, 6 je Niveau.
+- Begriffe: „Funktion“ ist die eindeutige Zuordnung. Es heißt „Schaubild“ und „Nullpunkt“, geschrieben wird nur y = mx + b, nie f(x).
+- Stufen: F rechnet mit natürlichen Zahlen und immer am Bild, das Steigungsdreieck geht 1 nach rechts. G rechnet mit ganzen Zahlen in vier Quadranten. M bringt Bruch- und Dezimalsteigungen, Rückwärtsaufgaben und Sachaufgaben. E begründet, sucht Fehler und beurteilt die Grenzen eines Modells.
+- 3.3 bis 3.6 sind Pflicht ab M, haben aber Aufgaben auf allen vier Stufen.
+- Die Funktionsgleichung ist auf F und G eine Lücke (y = ☐x + ☐). Ab M tippt das Kind die rechte Seite, jede gleichwertige Form zählt, auch die ungekürzte Bruchsteigung.
+- Geraden werden durch zwei Gitterpunkte gezeichnet, jedes Paar auf der richtigen Geraden zählt. Senkrechte Geraden erkennen F und G am Bild, ab M gilt m₁ · m₂ = −1.
+- Den Schnittpunkt zweier Geraden liest man ab oder findet ihn durch Probieren. Gerechnet wird er erst in Kapitel 4.
+- Die Zahlen im Abstecher „Erneuerbare Energien“ sind plausibel, aber nicht amtlich.
+- 28 Heftaufgaben tragen das Heftband: je Meilenstein-Lernziel eine auf M und eine auf E, keine im Abstecher.
+- 10 neue Fehlvorstellungen, zum Beispiel „Steigung als Kehrwert“, „b auf der x-Achse gesucht“, „Grundgebühr vergessen“, „m und b vertauscht“ und „Schaubild als Bild der Situation gelesen“.
+- Bildkarten mit Koordinatensystem stehen jetzt zu zweit nebeneinander, damit jedes Bild ganz in seiner Karte bleibt.
+
 ## 0.85 vom 01.12.2026
 
 ### Schüler

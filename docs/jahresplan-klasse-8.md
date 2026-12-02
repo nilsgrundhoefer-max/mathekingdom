@@ -50,16 +50,18 @@ Gebaut in Version 0.85 (ADR 0069): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 3.1 | Funktionen |  | Ich kann Schaubilder zeichnen und Schaubildern Informationen entnehmen. |
+| 3.1 | Funktionen |  | Ich kann Schaubildern Informationen entnehmen.<br>Ich kann eine Wertetabelle anlegen und die Wertepaare als Punkte in ein Schaubild eintragen. |
 | 3.X1 | Schaubilder erzählen Geschichten | EXTRA | Ich kann Schaubilder zu einer Situation beschreiben und zeichnen. |
 | 3.X2 | Nicht alle Zuordnungen sind Funktionen | EXTRA | Ich kann anhand von Schaubildern und Wertetabellen entscheiden, ob eine Funktion vorliegt. |
-| 3.2 | Funktionsgleichungen |  | Ich kann mit Funktionsgleichungen Werte berechnen und Schaubilder zeichnen. |
-| 3.3 | Steigung. Proportionale Funktionen | Pflicht ab M | Ich kann Funktionsgleichungen proportionaler Funktionen bestimmen und Schaubilder zeichnen. |
-| 3.4 | Lineare Funktionen | Pflicht ab M | Ich kann Funktionsgleichungen linearer Funktionen bestimmen. |
-| 3.5 | Parallele und senkrechte Geraden | Pflicht ab M | Ich kann zueinander parallele oder senkrechte Geraden bestimmen. |
-| 3.6 | Geradengleichung berechnen | Pflicht ab M | Ich kann eine Geradengleichung aufstellen. |
-| 3.7 | Modellieren |  | Ich kann Modellierungen entwickeln und Sachaufgaben lösen. |
-| 3.X3 | Erneuerbare Energien | EXTRA | Ich kann Alltagsaufgaben mithilfe von Modellierungen lösen. |
+| 3.2 | Funktionsgleichungen |  | Ich kann mit einer Funktionsgleichung Werte berechnen.<br>Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und das Schaubild zu einer Funktionsgleichung zeichnen. |
+| 3.3 | Steigung. Proportionale Funktionen | Pflicht ab M | Ich kann die Steigung einer Geraden am Steigungsdreieck bestimmen.<br>Ich kann die Funktionsgleichung einer proportionalen Funktion bestimmen und ihr Schaubild zeichnen. |
+| 3.4 | Lineare Funktionen | Pflicht ab M | Ich kann Steigung und y-Achsenabschnitt an der Funktionsgleichung ablesen und die Gerade zeichnen.<br>Ich kann die Funktionsgleichung einer linearen Funktion am Schaubild bestimmen. |
+| 3.5 | Parallele und senkrechte Geraden | Pflicht ab M | Ich kann zueinander parallele Geraden erkennen und bestimmen.<br>Ich kann zueinander senkrechte Geraden erkennen und bestimmen. |
+| 3.6 | Geradengleichung berechnen | Pflicht ab M | Ich kann eine Geradengleichung aus einem Punkt und der Steigung aufstellen.<br>Ich kann eine Geradengleichung aus zwei Punkten aufstellen. |
+| 3.7 | Modellieren |  | Ich kann eine Sachsituation mit einer linearen Funktion beschreiben.<br>Ich kann mit einem linearen Modell Sachaufgaben lösen und das Modell beurteilen. |
+| 3.X3 | Erneuerbare Energien | EXTRA | Ich kann Alltagsaufgaben zu erneuerbaren Energien mithilfe von Modellierungen lösen. |
+
+Gebaut in Version 0.86 (ADR 0070): 17 Lernziele, zusammen 408 Aufgaben, 6 je Niveau und Lernziel. Es heißt „Funktion“ (eine eindeutige Zuordnung), „Schaubild“ und „Nullpunkt“; geschrieben wird nur y = mx + b, nie f(x). F rechnet mit natürlichen Zahlen und immer am Bild, das Steigungsdreieck geht 1 nach rechts. G rechnet mit ganzen Zahlen, auch negativen, im Koordinatensystem mit vier Quadranten. M bringt Bruch- und Dezimalsteigungen, Rückwärtsaufgaben und Sachaufgaben. E begründet, sucht Fehler und beurteilt die Grenzen eines Modells. 3.3 bis 3.6 sind Pflicht ab M, haben aber Aufgaben auf allen Stufen. Eine Gerade zeichnet das Kind durch zwei Gitterpunkte. Die Funktionsgleichung ist auf F und G eine Lücke, ab M tippt das Kind die rechte Seite. Senkrechte Geraden erkennen F und G am Bild, ab M gilt m₁ · m₂ = −1. Den Schnittpunkt zweier Geraden liest man ab oder findet ihn durch Probieren; gerechnet wird er in Kapitel 4. Die Zahlen im Abstecher „Erneuerbare Energien“ sind plausibel, aber nicht amtlich. 28 Heftaufgaben auf M und E tragen das Heftband.
 
 ## Kapitel 4: Lineare Gleichungssysteme
 
