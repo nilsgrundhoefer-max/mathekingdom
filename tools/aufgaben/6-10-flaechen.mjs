@@ -122,11 +122,11 @@ export function ausdruck(f, p = f.p) {
 export const rechnung = (f) => `${ausdruck(f)} = ${T(f.A, Q(f.e))}`;
 // Maße der Figur als Größentexte für den Nachweis NF.
 export const masseVon = (f) => Object.fromEntries(Object.entries(f.p).filter(([n]) => n !== 's').map(([n, x]) => [n, T(mm(x, f.e), f.e)]));
-// Typische Fehler beim Flächeninhalt: [[mm², fehlvorstellung]].
+// Typische Fehler beim Flächeninhalt: [[mm², fehlvorstellung]]. Der Umfang als Flächeninhalt eingetippt hat dieselbe Maßzahl wie der Umfang.
 export function inhaltFehler(f) {
   const q = LF[f.e] ** 2, { p, sl } = f, l = [];
-  if (f.form === 'dreieck') { l.push([p.g * p.h * q, 'halbieren-vergessen']); if (sl) l.push([(p.g * sl * q) / 2, 'hoehe-schraege-seite']); if (f.art === 'recht' && sl) l.push([(p.g + p.h + sl) * LF[f.e], 'umfang-flaeche-verwechselt']); }
-  if (f.form === 'parallelogramm') { if (sl) l.push([p.g * sl * q, 'hoehe-schraege-seite'], [2 * (p.g + sl) * LF[f.e], 'umfang-flaeche-verwechselt']); l.push([(p.g * p.h * q) / 2, 'formel-verwechselt']); }
+  if (f.form === 'dreieck') { l.push([p.g * p.h * q, 'halbieren-vergessen']); if (sl) l.push([(p.g * sl * q) / 2, 'hoehe-schraege-seite']); if (f.art === 'recht' && sl) l.push([(p.g + p.h + sl) * q, 'umfang-flaeche-verwechselt']); }
+  if (f.form === 'parallelogramm') { if (sl) l.push([p.g * sl * q, 'hoehe-schraege-seite'], [2 * (p.g + sl) * q, 'umfang-flaeche-verwechselt']); l.push([(p.g * p.h * q) / 2, 'formel-verwechselt']); }
   if (f.form === 'trapez') { l.push([(p.a + p.c) * p.h * q, 'halbieren-vergessen'], [(p.a * p.h * q) / 2, 'trapez-nur-eine-seite'], [p.a * p.h * q, 'trapez-nur-eine-seite']); if (sl) l.push([((p.a + p.c) * sl * q) / 2, 'hoehe-schraege-seite']); }
   return l.map(([w, fv]) => [rund1(w), fv]).filter(([w]) => ganz(w) && w !== f.A);
 }

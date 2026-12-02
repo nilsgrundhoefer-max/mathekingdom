@@ -105,3 +105,12 @@ test('Der Prüfer meldet falsche Ergebnisse, falsche Kreise und Skizzen ohne Ma�
   const skizze = kap10.find((a) => a.bild && a.bild.skizze && a.bild.masse?.length && a.format === 'groesse');
   gemeldet(skizze.id, (a) => { a.bild.masse = []; a.bild.hoehen = (a.bild.hoehen ?? []).map((h) => ({ ...h, text: undefined })); }, 'Skizze ohne Maße');
 });
+
+test('Umfang statt Flächeninhalt: Der typische Fehler hat die Maßzahl des Umfangs in der Flächeneinheit', () => {
+  // Parallelogramm mit g = 13 m, h = 12 m und der schrägen Seite 15 m: Umfang 56 m, als Fehler also 56 m² (früher 0,056 m²).
+  const a = finde(kap10, '6.10.2-P1-E-09');
+  assert.match(a.text, /g\s=\s13\sm und die Höhe h\s=\s12\sm/);
+  assert.equal(a.typischeFehler.find((f) => f.fehlvorstellung === 'umfang-flaeche-verwechselt').wert, 56_000_000);
+  // Kein solcher Fehlerwert liegt unter einem Hundertstel der Lösung.
+  for (const x of kap10.filter((y) => y.format === 'groesse' && y.groesse === 'flaeche')) for (const f of x.typischeFehler ?? []) if (f.fehlvorstellung === 'umfang-flaeche-verwechselt') assert.ok(f.wert > x.loesung / 100, x.id);
+});

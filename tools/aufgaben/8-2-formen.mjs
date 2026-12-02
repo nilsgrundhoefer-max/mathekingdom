@@ -51,8 +51,7 @@ const einBild = (f, o) => skizze([stueck(f, { zeige: ALLE(f.form), ...o })], f.e
 const massBild = (f, o) => skizze([stueck(f, { zeige: MASSE(f.form), ...o })], f.e);
 const frageBild = (f, n) => skizze([stueck(f, { zeige: MASSE(f.form), frage: n })], f.e);
 const rasterMit = (f, hoehe = true) => rasterBild([stueck(f, { hoehe })]);
-// Der Umfang als Flächeninhalt eingetippt: dieselbe Maßzahl, also der Umfang in mm mal dem Längenfaktor.
-const fehlerA = (f) => inhaltFehler(f).map(([w, fv]) => [fv === UF ? w * LF[f.e] : w, fv]).filter(([w]) => w !== f.A);
+const fehlerA = (f) => inhaltFehler(f).filter(([w]) => w !== f.A);
 const lkA = (f) => lk(mz(f.A, Q(f.e)), fehlerA(f).map(([w, fv]) => [mz(w, Q(f.e)), fv]));
 const wort = { g: 'die Grundseite g', h: 'die Höhe h', c: 'die Seite c', a: 'die Seite a' };
 const such = (form) => (form === 'trapez' ? 'c' : 'g');
