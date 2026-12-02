@@ -86,6 +86,7 @@ export function pruefeBruch(aufgabe, eingabe) {
 }
 // Hinweise zum Nachbessern. Sie kosten keinen Versuch (höchstens zweimal je Aufgabe, danach zählt die Eingabe als Fehlversuch).
 export const NACHBESSERN = {
+  'runden-knapp': 'Fast richtig: Du liegst nur in der letzten Stelle daneben. Prüfe noch einmal, ob du richtig gerundet hast. Das kostet dich keinen Versuch.',
   // Klasse 7, Kapitel 3 (ADR 0061): Der Term ist gleichwertig, aber noch nicht fertig, oder er lässt sich nicht lesen.
   ...NACHBESSERN_TERM,
   // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette und Lösung einer Gleichung.

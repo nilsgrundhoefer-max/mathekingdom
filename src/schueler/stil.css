@@ -408,6 +408,14 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .heftfeld { margin: 4px 0 6px; font-weight: 600; color: #23384f; }
 /* Klasse 6, Kapitel 4 (ADR 0047): periodische Dezimalzahlen, Zahlenstrahl mit Lupe, schriftliche Division. */
 #mathekingdom .periode { text-decoration: overline; text-decoration-thickness: 2px; text-underline-offset: 0; }
+/* Klasse 9 (ADR 0078): Wurzel mit Strich über dem Radikanden, wie im Heft. Der Wurzelexponent steht klein links oben. */
+#mathekingdom .wurzel { display: inline-flex; align-items: flex-end; white-space: nowrap; vertical-align: baseline; }
+#mathekingdom .wurzelzeichen { font-size: 1.15em; line-height: 1; margin-right: -0.04em; }
+#mathekingdom .radikand { border-top: 0.09em solid currentColor; padding: 0.06em 0.12em 0 0.06em; line-height: 1.15; }
+#mathekingdom .radikand .bruch { margin: 0 0.05em; }
+#mathekingdom .wurzelindex { font-size: 0.62em; align-self: flex-start; margin-right: -0.42em; margin-top: -0.1em; position: relative; z-index: 1; }
+#mathekingdom sup.hochluecke { vertical-align: 0.75em; font-size: 0.85em; line-height: 0; }
+#mathekingdom sup.hochluecke input { font-size: 0.95rem; width: 4.2ch; min-width: 4.2ch; padding: 1px 3px; }
 #mathekingdom .periodeeingabe { display: flex; gap: 14px; align-items: flex-end; flex-wrap: wrap; }
 #mathekingdom .periodefeld { display: flex; flex-direction: column; gap: 2px; }
 #mathekingdom .periodefeld input { font-size: 1.15rem; }

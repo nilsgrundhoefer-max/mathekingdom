@@ -185,8 +185,17 @@ export function endnullFehlt(aufgabe, eingabe) {
   return { nachbessern: 'endnull', stellen: paare.length === 1 ? nachkomma(fehlt[0][0]) : null };
 }
 export const mitGanzenFeld = (index, aufgabe) => aufgabe?.format === 'bruch' && Boolean(aufgabe.gemischt || (aufgabe.gekuerzt && index?.ganzeFeld?.has(aufgabe.lernziel)));
+// Klasse 9 (ADR 0078): Beim Runden einer Wurzel ist ein Wert, der genau eine Einheit der letzten Stelle daneben liegt, „fast richtig“
+// (`knapp`: der Abstand, zum Beispiel "0,01"). Das kostet keinen Versuch; das Kind prüft die letzte Stelle noch einmal.
+const alsZahl = (w) => { const d = leseDezimal(String(w ?? '').replace(/^−/, '-')); return d ? d.z / d.n : NaN; };
+const knappDaneben = (teil, ist) => Boolean(teil?.knapp) && Math.abs(Math.abs(alsZahl(ist) - alsZahl(teil.loesung)) - alsZahl(teil.knapp)) < 1e-9;
 export function pruefeAntwort(aufgabe, eingabe) {
   const e = pruefeRoh(aufgabe, eingabe);
+  if (!e.richtig && !e.fehlvorstellung) {
+    const knapp = aufgabe.format === 'zahl' ? knappDaneben(aufgabe, eingabe)
+      : aufgabe.format === 'luecken' && Object.entries(aufgabe.luecken).some(([n, l]) => knappDaneben(l, eingabe?.[n])) && Object.entries(aufgabe.luecken).every(([n, l]) => knappDaneben(l, eingabe?.[n]) || pruefeZahl(l, eingabe?.[n]).richtig);
+    if (knapp) return { ...e, nachbessern: 'runden-knapp' };
+  }
   const endnull = e.richtig ? endnullFehlt(aufgabe, eingabe) : null;
   return endnull ? { ...e, ...endnull } : e;
 }

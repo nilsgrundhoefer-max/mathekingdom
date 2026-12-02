@@ -22,8 +22,9 @@ export function termEingabe(auf, letzte, gesperrt) {
   const setze = (t) => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; feld.value = feld.value.slice(0, a) + t + feld.value.slice(b); const p = a + t.length; feld.focus(); feld.setSelectionRange?.(p, p); };
   const loesche = () => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; const von = a === b ? Math.max(0, a - 1) : a; feld.value = feld.value.slice(0, von) + feld.value.slice(b); feld.focus(); feld.setSelectionRange?.(von, von); };
   const knopf = (text, tue, label, klasse = '') => h('button', { type: 'button', class: `schlicht zeichentaste termtaste${klasse}`, disabled: gesperrt, 'aria-label': label, onclick: tue }, text);
-  const NAME = { '+': 'plus', '−': 'minus', '·': 'mal', ':': 'geteilt', '(': 'Klammer auf', ')': 'Klammer zu', '²': 'hoch zwei', '³': 'hoch drei' };
-  const zeichen = ['+', '−', '·', ':', '(', ')', ...(auf.hoch ? ['²'] : []), ...(auf.hoch === 3 ? ['³'] : [])];
+  const NAME = { '+': 'plus', '−': 'minus', '·': 'mal', ':': 'geteilt', '(': 'Klammer auf', ')': 'Klammer zu', '²': 'hoch zwei', '³': 'hoch drei', '√': 'Wurzel' };
+  // Klasse 9 (ADR 0078): `wurzel: true` gibt die Taste „√“. Sie gilt für das Zeichen direkt dahinter: 5√2, √(x + 1).
+  const zeichen = ['+', '−', '·', ':', '(', ')', ...(auf.hoch ? ['²'] : []), ...(auf.hoch === 3 ? ['³'] : []), ...(auf.wurzel ? ['√'] : [])];
   return h('div', { class: 'zeicheneingabe termeingabe' },
     h('span', { class: 'zahlfeld' }, auf.vor && h('span', { class: 'termvor' }, auf.vor), feld),
     h('div', { class: 'zeichentasten', role: 'group', 'aria-label': 'Zeichen eintippen' },
