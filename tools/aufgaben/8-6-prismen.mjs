@@ -229,7 +229,7 @@ export function kanteZeichnen8(text, F, hK, k, hilfen, { namen = false, fehler =
   const { o, gitter } = schraegGitter8(F, hK, { ohne: [k], namen, extraB: 1, extraH: 1 });
   const a = gp(F, hK, o, k[0]), b = gp(F, hK, o, k[1]), bed = { art: 'strecke', a, b };
   const fl = fehler.map(([d, fv]) => [{ art: 'strecke', a, b: plus(a, d) }, fv]).filter(([x]) => !(x.b[0] === b[0] && x.b[1] === b[1]) && x.b[0] >= 0 && x.b[1] >= 0 && x.b[0] <= gitter.b && x.b[1] <= gitter.h);
-  return gitterLinie(text, gitter, 'strecke', bed, [a, b], fl, hilfen, { nachweis: [{ art: 'linie' }, SG(F, hK, o, { kante: k })] });
+  return gitterLinie(text, gitter, 'strecke', bed, [a, b], fl, hilfen, { nachweis: [SG(F, hK, o, { kante: k })] });
 }
 // Ecken fehlen und werden angetippt. kanten: die gezeigten Kanten. fehler: [[(o) => Punkte, Fehlvorstellung]].
 export function eckenTippen8(text, F, hK, ecken, kanten, hilfen, { namen = false, fehler = [] } = {}) {

@@ -143424,6 +143424,6673 @@
     "2 · (40 cm² + 24 cm² + 15 cm²) = 158 cm²",
     "2 · 158 cm² − 2 · 40 cm² = 236 cm²"
    ]
+  },
+  {
+   "id": "8.6.4-S1-F-01",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Bild zeigt das Schrägbild von einem Quader.\nZähle die gestrichelten Kanten.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 12,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "beispiel": "Ein Quader hat im Schrägbild 3 gestrichelte Kanten.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 11,
+    "h": 9,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       10,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       7,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       10,
+       4
+      ],
+      "b": [
+       10,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       10,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       1,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       10,
+       8
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       10,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       8
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "verdeckt",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-F-02",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Bild zeigt das Schrägbild von einem Prisma.\nDie Kanten nach hinten laufen über Kästchendiagonalen.\nZähle die Kästchendiagonalen von einer Kante nach hinten.",
+   "loesung": 2,
+   "typischeFehler": [
+    {
+     "wert": 4,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 3,
+     "fehlvorstellung": "ecken-kanten-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "1 cm nach hinten ist im Schrägbild eine Kästchendiagonale.",
+    "beispiel": "Körperhöhe 3 cm: Die Kante läuft über 3 Kästchendiagonalen.",
+    "loesungsschritt": "Zähle die Kästchen, durch die eine schräge Kante läuft."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 10,
+    "h": 12,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       3
+      ],
+      "b": [
+       3,
+       11
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       11
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       3,
+       11
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "tiefe",
+     "wert": 2
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-F-03",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Eine Kante sieht man von vorn nicht.\nKreuze diese verdeckte Kante an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "BC",
+     "richtig": false,
+     "fehlvorstellung": "verdeckte-kante-durchgezogen"
+    },
+    {
+     "text": "EF",
+     "richtig": true
+    },
+    {
+     "text": "FG",
+     "richtig": false,
+     "fehlvorstellung": "verdeckte-kante-durchgezogen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "beispiel": "Ein Quader hat im Schrägbild 3 gestrichelte Kanten.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm",
+    "namen": true
+   },
+   "nachweis": [
+    {
+     "art": "kante",
+     "was": "verdeckt"
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-F-04",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Im Schrägbild sind einige Kanten gestrichelt.\nKreuze den Grund dafür an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Diese Kanten sind falsch gezeichnet.",
+     "richtig": false,
+     "fehlvorstellung": "verdeckte-kante-durchgezogen"
+    },
+    {
+     "text": "Man sieht diese Kanten von vorn nicht.",
+     "richtig": true
+    },
+    {
+     "text": "Diese Kanten sind kürzer als die anderen.",
+     "richtig": false,
+     "fehlvorstellung": "verdeckte-kante-durchgezogen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "beispiel": "Ein Quader hat im Schrägbild 3 gestrichelte Kanten.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       4
+      ],
+      "b": [
+       4,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       10
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       4,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ]
+    },
+    {
+     "art": "frei",
+     "grund": "Verdeckte Kanten werden gestrichelt gezeichnet"
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-F-05",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Bei einem Prisma liegt das Dreieck vorn.\nKreuze dieses Bild an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A",
+     "richtig": true,
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "h": 3,
+      "einheit": "cm"
+     }
+    },
+    {
+     "text": "B",
+     "richtig": false,
+     "fehlvorstellung": "prisma-grundflaeche-unten",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "h": 4,
+      "einheit": "cm",
+      "liegend": false
+     }
+    },
+    {
+     "text": "C",
+     "richtig": false,
+     "fehlvorstellung": "prisma-grundflaeche-unten",
+     "bild": {
+      "art": "koerper",
+      "form": "prisma",
+      "grund": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "h": 4,
+      "einheit": "cm",
+      "liegend": false
+     }
+    }
+   ],
+   "hilfen": {
+    "tipp": "Vorn ist die Fläche, die du ganz und unverzerrt siehst.",
+    "beispiel": "Liegt das Prisma, dann zeigt eine Grundfläche nach vorn.",
+    "loesungsschritt": "Suche das Bild mit einem Dreieck ganz vorn."
+   },
+   "nachweis": [
+    {
+     "art": "prismakarten",
+     "liegend": true
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-F-06",
+   "lernziel": "8.6.4-S1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Prisma hat ein Dreieck als Grundfläche.\nZähle die verdeckten Kanten im Schrägbild.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "beispiel": "Ein Quader hat im Schrägbild 3 gestrichelte Kanten.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       4
+      ],
+      "b": [
+       8,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       8,
+       10
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       8,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "verdeckt",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-01",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Im Schrägbild sind manche Kanten unverkürzt gezeichnet.\nKreuze eine solche Kante an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "AB",
+     "richtig": true
+    },
+    {
+     "text": "AD",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "CF",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Unverkürzt sind alle Kanten der vorderen und der hinteren Fläche.",
+    "beispiel": "Kanten nach hinten sind verkürzt gezeichnet.",
+    "loesungsschritt": "Suche eine Kante, die nicht schräg nach hinten läuft."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "namen": true
+   },
+   "nachweis": [
+    {
+     "art": "kante",
+     "was": "wahr"
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-02",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "groesse",
+   "text": "Das Bild zeigt das Schrägbild von einem Prisma.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib die Körperhöhe von dem Prisma an.",
+   "groesse": "laenge",
+   "loesung": 20,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 40,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 10,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "1 cm nach hinten ist im Schrägbild eine Kästchendiagonale.",
+    "beispiel": "Körperhöhe 3 cm: Die Kante läuft über 3 Kästchendiagonalen.",
+    "loesungsschritt": "Zähle die Kästchen, durch die eine schräge Kante läuft."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "gitter",
+    "b": 12,
+    "h": 10,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       3
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "tiefe",
+     "wert": 2
+    },
+    "2 · 1 cm = 2 cm"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-03",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Die Kante AB ist im Schrägbild 6 Kästchen lang.\n1 cm sind 2 Kästchen.\nGib an, wie viele Zentimeter die Kante AB lang ist.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "laenge-kaestchen"
+    },
+    {
+     "wert": 12,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die vordere Fläche ist unverkürzt gezeichnet: 2 Kästchen sind 1 cm.",
+    "beispiel": "8 Kästchen: 8 : 2 = 4. Das sind 4 cm.",
+    "loesungsschritt": "Teile die Zahl der Kästchen durch 2."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 10,
+    "h": 8,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       7,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       3
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       1,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       3,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       7
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       3,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ],
+    "punkte": [
+     {
+      "n": "A",
+      "x": 1,
+      "y": 1,
+      "pos": "lu"
+     },
+     {
+      "n": "B",
+      "x": 7,
+      "y": 1,
+      "pos": "ru"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ]
+    },
+    "6 : 2 = 3"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-04",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Paul hat das Schrägbild von einem Prisma gezeichnet.\nKreuze den Fehler an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Die verdeckten Kanten sind nicht gestrichelt.",
+     "richtig": true
+    },
+    {
+     "text": "Es fehlt eine Kante.",
+     "richtig": false,
+     "fehlvorstellung": "ecken-kanten-verwechselt"
+    },
+    {
+     "text": "Die Kanten nach hinten sind zu lang.",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Prüfe: Welche Kanten sieht man von vorn nicht?",
+    "beispiel": "Verdeckte Kanten werden gestrichelt gezeichnet.",
+    "loesungsschritt": "Zähle die Kanten und vergleiche ihre Länge. Achte dann auf die Art der Linien."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 15,
+    "h": 9,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       11,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       14,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       1
+      ],
+      "b": [
+       11,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       14,
+       4
+      ],
+      "b": [
+       14,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       1
+      ],
+      "b": [
+       14,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       5
+      ],
+      "b": [
+       1,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       14,
+       8
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       5
+      ],
+      "b": [
+       14,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       8
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "fehler": "durchgezogen"
+    },
+    {
+     "art": "frei",
+     "grund": "Im Bild ist keine Kante gestrichelt"
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-05",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Prisma hat ein Dreieck als Grundfläche.\nZähle die verdeckten Kanten.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "beispiel": "Ein Quader hat im Schrägbild 3 gestrichelte Kanten.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    {
+     "art": "verdeckt",
+     "was": "kanten",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-G-06",
+   "lernziel": "8.6.4-S1",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Schrägbild zeigt einen Quader.\nEinige Flächen sieht man von vorn nicht.\nZähle diese Flächen.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 2,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ein Quader hat 6 Flächen. Im Schrägbild siehst du nur einen Teil davon.",
+    "beispiel": "Du siehst die Fläche vorn, die Fläche oben und die Fläche rechts.",
+    "loesungsschritt": "Zähle zuerst die Flächen, die du siehst."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    {
+     "art": "verdeckt",
+     "was": "flaechen",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-01",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Ein Prisma hat als Grundfläche ein Rechteck mit 3 cm Breite und 4 cm Höhe. Die Körperhöhe ist 4 cm.\nIm Schrägbild steht das Rechteck vorn. 1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen das ganze Schrägbild breit ist.",
+   "loesung": 10,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 14,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 7,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die Breite besteht aus zwei Teilen: der vorderen Fläche und dem Stück nach hinten.",
+    "loesungsschritt": "Eine Kästchendiagonale geht ein Kästchen nach rechts und ein Kästchen nach oben."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "h": 4,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 10
+    },
+    "2 · 3 = 6",
+    "6 + 4 = 10"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-02",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Tiefenkanten laufen im Schrägbild nach hinten.\nKreuze alle Tiefenkanten an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "AE",
+     "richtig": true
+    },
+    {
+     "text": "HE",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "AB",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "CG",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Eine Tiefenkante verbindet eine Ecke vorn mit der Ecke dahinter.",
+    "loesungsschritt": "Alle Tiefenkanten sind gleich lang und laufen in dieselbe Richtung."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 3,
+    "einheit": "cm",
+    "namen": true
+   },
+   "nachweis": [
+    {
+     "art": "kante",
+     "was": "hoehe"
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-03",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Dieses Prisma steht auf seiner Grundfläche.\nGib an, wie viele Kanten verdeckt sind.",
+   "loesung": 1,
+   "typischeFehler": [
+    {
+     "wert": 8,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckt ist eine Kante, wenn du keine Fläche an ihr siehst.",
+    "loesungsschritt": "Gestrichelte Linien zeigen verdeckte Kanten."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "liegend": false
+   },
+   "nachweis": [
+    {
+     "art": "verdeckt",
+     "was": "kanten",
+     "wert": 1
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-04",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "argumentieren",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Ein Prisma hat die Körperhöhe 3 cm. Noah zeichnet jede Tiefenkante über 6 Kästchendiagonalen.\nNoah sagt: „Vorn sind 1 cm auch 2 Kästchen.“\nBeurteile die Zeichnung.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch. Richtig sind 12 Kästchendiagonalen.",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "Stimmt. Alle Kanten werden im selben Maßstab gezeichnet.",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "Falsch. Nach hinten ist 1 cm nur eine Kästchendiagonale. Richtig sind 3 Kästchendiagonalen.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Im Schrägbild werden Kanten nach hinten verkürzt gezeichnet.",
+    "loesungsschritt": "1 cm nach hinten ist eine Kästchendiagonale."
+   },
+   "nachweis": [
+    "3 · 1 = 3",
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-05",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Bild zeigt das Schrägbild von einem Prisma.\nGib an, wie viele Kanten verdeckt sind.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten sind gestrichelt. Kanten nach hinten laufen schräg über die Kästchendiagonalen.",
+    "loesungsschritt": "Suche zuerst alle gestrichelten Linien."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 12,
+    "h": 8,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       3
+      ],
+      "b": [
+       11,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       5
+      ],
+      "b": [
+       3,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       7
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       5
+      ],
+      "b": [
+       11,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "verdeckt",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-M-06",
+   "lernziel": "8.6.4-S1",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Im Schrägbild sind sichtbare Kanten durchgezogen.\nGib an, wie viele Kanten von diesem Prisma durchgezogen sind.",
+   "loesung": 6,
+   "typischeFehler": [
+    {
+     "wert": 3,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle alle Kanten und ziehe die verdeckten ab.",
+    "loesungsschritt": "Ein Prisma mit einem Dreieck als Grundfläche hat 9 Kanten."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "h": 3,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    {
+     "art": "prismazahl",
+     "n": 3,
+     "was": "kanten",
+     "wert": 9
+    },
+    {
+     "art": "verdeckt",
+     "was": "kanten",
+     "wert": 3
+    },
+    "9 − 3 = 6"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-01",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "groesse",
+   "text": "Das Schrägbild von einem Prisma ist 13 Kästchen breit. Vorn steht ein Rechteck mit 5 cm Breite.\n1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale.\nBerechne die Körperhöhe.",
+   "groesse": "laenge",
+   "loesung": 30,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 80,
+     "fehlvorstellung": "laenge-kaestchen"
+    },
+    {
+     "wert": 15,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 60,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ziehe von der ganzen Breite die Breite der vorderen Fläche in Kästchen ab.",
+    "loesungsschritt": "Erster Schritt: 2 · 5 = 10."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "h": 3,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 13
+    },
+    "2 · 5 = 10",
+    "13 − 10 = 3",
+    "3 · 1 cm = 3 cm"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-02",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Im Schrägbild von einem Quader sieht die rechte Seitenfläche wie ein Parallelogramm aus.\nNoah sagt: „Dann hat diese Fläche in Wirklichkeit keine rechten Winkel.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Falsch. Die Fläche ist ein Rechteck. Das Schrägbild verzerrt alle Flächen, die nach hinten laufen.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt. Das Schrägbild zeigt jede Fläche so, wie sie ist.",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "Stimmt. Nur die vordere Fläche hat rechte Winkel.",
+     "richtig": false,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "text": "Falsch. Die Fläche ist in Wirklichkeit ein Dreieck.",
+     "richtig": false,
+     "fehlvorstellung": "koerper-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Unverzerrt sind im Schrägbild nur die Flächen vorn und hinten."
+   },
+   "nachweis": [
+    {
+     "art": "frei",
+     "grund": "Die Seitenflächen von einem Quader sind Rechtecke"
+    },
+    {
+     "art": "urteil",
+     "stimmt": false
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-03",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Das Prisma hat ein Sechseck als Grundfläche.\nBestimme, wie viele Kanten verdeckt sind.",
+   "loesung": 5,
+   "typischeFehler": [
+    {
+     "wert": 13,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 3,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Gehe die Seitenflächen einzeln durch: Welche siehst du nicht?"
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      1.73
+     ],
+     [
+      3,
+      3.46
+     ],
+     [
+      1,
+      3.46
+     ],
+     [
+      0,
+      1.73
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm"
+   },
+   "nachweis": [
+    {
+     "art": "verdeckt",
+     "was": "kanten",
+     "wert": 5
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-04",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "groesse",
+   "text": "Das Schrägbild zeigt ein Prisma mit der Grundfläche 12 cm².\n1 cm nach hinten ist eine Kästchendiagonale.\nBerechne das Volumen von dem Prisma.",
+   "groesse": "volumen",
+   "loesung": 36000,
+   "einheit": "cm³",
+   "typischeFehler": [
+    {
+     "wert": 72000,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 12000,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Lies zuerst die Körperhöhe aus dem Schrägbild ab.",
+    "loesungsschritt": "Erster Schritt: 3 · 1 cm = 3 cm."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "bild": {
+    "art": "gitter",
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       4
+      ],
+      "b": [
+       4,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       10
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       4,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "tiefe",
+     "wert": 3
+    },
+    "3 · 1 cm = 3 cm",
+    "12 cm² · 3 cm = 36 cm³"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-05",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Ein Schrägbild ist 9 Kästchen breit und 9 Kästchen hoch. Vorn steht ein Rechteck mit 3 cm Breite.\n1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale.\nBestimme, wie viele Zentimeter das Rechteck vorn hoch ist.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Bestimme zuerst aus der Breite die Körperhöhe.",
+    "loesungsschritt": "Erster Schritt: 2 · 3 = 6."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 9
+    },
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "hoehe",
+     "wert": 9
+    },
+    "2 · 3 = 6",
+    "9 − 6 = 3",
+    "9 − 3 = 6",
+    "6 : 2 = 3"
+   ]
+  },
+  {
+   "id": "8.6.4-S1-E-06",
+   "lernziel": "8.6.4-S1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Dieses Prisma steht auf einem Trapez.\nBestimme, wie viele Kanten durchgezogen sind.",
+   "loesung": 7,
+   "typischeFehler": [
+    {
+     "wert": 5,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": 12,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle alle Kanten und ziehe die verdeckten ab."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 5,
+    "einheit": "cm",
+    "liegend": false
+   },
+   "nachweis": [
+    {
+     "art": "prismazahl",
+     "n": 4,
+     "was": "kanten",
+     "wert": 12
+    },
+    {
+     "art": "verdeckt",
+     "was": "kanten",
+     "wert": 5
+    },
+    "12 − 5 = 7"
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-01",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild von dem Quader fehlt eine Kante nach hinten.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       3
+      ],
+      "b": [
+       11,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       9
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       11,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     9,
+     1
+    ],
+    "b": [
+     11,
+     3
+    ]
+   },
+   "beispiel": [
+    [
+     9,
+     1
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       1
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-02",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Das Prisma hat ein Dreieck als Grundfläche.\nHinten fehlt eine Kante.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 11,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       11
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       3,
+       11
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     9,
+     3
+    ],
+    "b": [
+     3,
+     11
+    ]
+   },
+   "beispiel": [
+    [
+     9,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Die Fläche hinten sieht genauso aus wie die Fläche vorn.",
+    "beispiel": "Jede Kante vorn hat hinten eine gleich lange Kante.",
+    "loesungsschritt": "Verbinde die zwei Ecken hinten, zwischen denen noch keine Linie ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-03",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Im Schrägbild von dem Quader fehlt hinten eine Ecke.\nTippe die fehlende Ecke an.",
+   "gitter": {
+    "b": 15,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     11,
+     9
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       12,
+       10
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       11,
+       7
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      6
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       3,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-04",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild von dem Quader fehlt vorn eine Kante.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 14,
+    "h": 10,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       9,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       4
+      ],
+      "b": [
+       12,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       8
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       5
+      ],
+      "b": [
+       12,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       4,
+       8
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       4,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     1,
+     5
+    ]
+   },
+   "beispiel": [
+    [
+     9,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Die Fläche vorn ist ein Rechteck.",
+    "beispiel": "Ein Rechteck hat 4 Seiten.",
+    "loesungsschritt": "Suche vorn die zwei Ecken, zwischen denen noch keine Linie ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-05",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Vorn ist die Grundfläche von einem Prisma gezeichnet.\nDie Körperhöhe ist 3 cm.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, über wie viele Kästchendiagonalen jede Kante nach hinten läuft.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 6,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "1 cm nach hinten ist im Schrägbild eine Kästchendiagonale.",
+    "beispiel": "Körperhöhe 3 cm: Die Kante läuft über 3 Kästchendiagonalen.",
+    "loesungsschritt": "Zähle die Kästchen, durch die eine schräge Kante läuft."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "frage": "tiefe",
+     "wert": 3
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-F-06",
+   "lernziel": "8.6.4-S2",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Das Prisma hat ein Dreieck als Grundfläche.\nHinten fehlt eine Ecke.\nTippe die fehlende Ecke an.",
+   "gitter": {
+    "b": 15,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     11,
+     3
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       12,
+       4
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       11,
+       1
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      4
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-G-01",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen dein Schrägbild breit ist.",
+   "loesung": 12,
+   "typischeFehler": [
+    {
+     "wert": 10,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 14,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten.",
+    "beispiel": "Rechteck 4 cm breit, Körperhöhe 3 cm: 8 Kästchen und 3 Kästchen dazu, also 11 Kästchen breit.",
+    "loesungsschritt": "Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "5 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "2 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "h": 2,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 12
+    },
+    "2 · 5 = 10",
+    "10 + 2 = 12"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-G-02",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen dein Schrägbild hoch ist.",
+   "loesung": 10,
+   "typischeFehler": [
+    {
+     "wert": 8,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 12,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 5,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten.",
+    "beispiel": "Rechteck 4 cm breit, Körperhöhe 3 cm: 8 Kästchen und 3 Kästchen dazu, also 11 Kästchen breit.",
+    "loesungsschritt": "Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "3 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "2 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "h": 2,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "hoehe",
+     "wert": 10
+    },
+    "2 · 4 = 8",
+    "8 + 2 = 10"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-G-03",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild fehlt eine verdeckte Kante.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 14,
+    "h": 12,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       4
+      ],
+      "b": [
+       8,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       8,
+       10
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       8,
+       10
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     12,
+     4
+    ]
+   },
+   "beispiel": [
+    [
+     4,
+     4
+    ],
+    [
+     12,
+     4
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       8,
+       8
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       7,
+       4
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verdeckte Kanten liegen hinten oder unten.",
+    "beispiel": "Jede Ecke vorn ist mit der Ecke dahinter verbunden.",
+    "loesungsschritt": "Suche zwei Ecken, zwischen denen eine Linie fehlt."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-G-04",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Im Schrägbild von dem Quader fehlen hinten zwei Ecken.\nTippe die zwei fehlenden Ecken an.",
+   "gitter": {
+    "b": 17,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       11,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       11,
+       1
+      ],
+      "b": [
+       11,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       7
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     9
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       14,
+       4
+      ],
+      [
+       14,
+       10
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       13,
+       1
+      ],
+      [
+       13,
+       7
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      5,
+      6
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       3,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-G-05",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild fehlt die Kante CF.\nZeichne diese Kante.",
+   "gitter": {
+    "b": 13,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       3
+      ],
+      "b": [
+       3,
+       9
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     }
+    ],
+    "punkte": [
+     {
+      "n": "A",
+      "x": 1,
+      "y": 1,
+      "pos": "lu"
+     },
+     {
+      "n": "B",
+      "x": 9,
+      "y": 1,
+      "pos": "ru"
+     },
+     {
+      "n": "C",
+      "x": 1,
+      "y": 7,
+      "pos": "lo"
+     },
+     {
+      "n": "D",
+      "x": 3,
+      "y": 3,
+      "pos": "lu"
+     },
+     {
+      "n": "E",
+      "x": 11,
+      "y": 3,
+      "pos": "ru"
+     },
+     {
+      "n": "F",
+      "x": 3,
+      "y": 9,
+      "pos": "lo"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     1,
+     7
+    ],
+    "b": [
+     3,
+     9
+    ]
+   },
+   "beispiel": [
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       4,
+       10
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       3,
+       7
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      2,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-G-06",
+   "lernziel": "8.6.4-S2",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Vorn ist die Grundfläche von einem Prisma gezeichnet.\nDie Körperhöhe ist 2 cm.\n1 cm nach hinten ist eine Kästchendiagonale.\nTippe die drei hinteren Ecken an.",
+   "gitter": {
+    "b": 15,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     3,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       4,
+       4
+      ],
+      [
+       12,
+       4
+      ],
+      [
+       4,
+       10
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       3,
+       1
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "beispiel": "Körperhöhe 3 cm: von der Ecke 3 Kästchen nach rechts und 3 nach oben.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      3,
+      4,
+      5
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-M-01",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\nDie Grundfläche ist ein symmetrisches Trapez.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen dein Schrägbild breit ist.",
+   "loesung": 18,
+   "typischeFehler": [
+    {
+     "wert": 16,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 20,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten.",
+    "loesungsschritt": "Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 2,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "8 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "2 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "2 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "h": 2,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 18
+    },
+    "2 · 8 = 16",
+    "16 + 2 = 18"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-M-02",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\nDie Grundfläche ist ein Parallelogramm.\nDie obere Seite ist um 3 cm nach rechts verschoben.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen dein Schrägbild breit ist.",
+   "loesung": 18,
+   "typischeFehler": [
+    {
+     "wert": 14,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 22,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 9,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten.",
+    "loesungsschritt": "Verbinde zum Schluss die hinteren Ecken. Verdeckte Kanten strichelst du."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "4 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm",
+      "innen": true
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "4 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "h": 4,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 18
+    },
+    "4 + 3 = 7",
+    "2 · 7 = 14",
+    "14 + 4 = 18"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-M-03",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Vorn ist die Grundfläche von einem Prisma gezeichnet: ein Trapez.\nDie Körperhöhe ist 2 cm. 1 cm nach hinten ist eine Kästchendiagonale.\nTippe die vier hinteren Ecken an.",
+   "gitter": {
+    "b": 17,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       11,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       1
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       1,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     3,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       4,
+       4
+      ],
+      [
+       14,
+       4
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       4,
+       10
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       3,
+       1
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-M-04",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Die Grundfläche von dem Prisma ist ein Parallelogramm.\nIm Schrägbild fehlt eine verdeckte Kante.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 14,
+    "h": 10,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       7,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       9,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       10,
+       4
+      ],
+      "b": [
+       12,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       1
+      ],
+      "b": [
+       10,
+       4
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       5
+      ],
+      "b": [
+       3,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       12,
+       8
+      ],
+      "b": [
+       6,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       5
+      ],
+      "b": [
+       12,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       6,
+       8
+      ],
+      "b": [
+       4,
+       4
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       6,
+       8
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     10,
+     4
+    ]
+   },
+   "beispiel": [
+    [
+     4,
+     4
+    ],
+    [
+     10,
+     4
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       8,
+       8
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       4,
+       4
+      ],
+      "b": [
+       7,
+       4
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Jede Ecke vorn ist mit der Ecke dahinter verbunden. Hinten sieht die Fläche aus wie vorn.",
+    "loesungsschritt": "Suche zwei Ecken, zwischen denen eine Linie fehlt."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-M-05",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Vorn ist ein Dreieck gezeichnet. Es ist die Grundfläche von einem Prisma.\nDie Körperhöhe ist 3 cm. 1 cm nach hinten ist eine Kästchendiagonale.\nTippe die hinteren Ecken an.",
+   "gitter": {
+    "b": 17,
+    "h": 15,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     4,
+     4
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     8,
+     10
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "punkte": [
+      [
+       5,
+       5
+      ],
+      [
+       13,
+       5
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "punkte": [
+      [
+       4,
+       1
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "h": 3,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      3,
+      4,
+      5
+     ],
+     "kanten": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-M-06",
+   "lernziel": "8.6.4-S2",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild von dem Prisma fehlt die Tiefenkante BF.\nZeichne diese Kante.",
+   "gitter": {
+    "b": 13,
+    "h": 9,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       7,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       3
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       3,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ],
+    "punkte": [
+     {
+      "n": "A",
+      "x": 1,
+      "y": 1,
+      "pos": "lu"
+     },
+     {
+      "n": "B",
+      "x": 9,
+      "y": 1,
+      "pos": "ru"
+     },
+     {
+      "n": "C",
+      "x": 7,
+      "y": 5,
+      "pos": "ro"
+     },
+     {
+      "n": "D",
+      "x": 3,
+      "y": 5,
+      "pos": "lo"
+     },
+     {
+      "n": "E",
+      "x": 3,
+      "y": 3,
+      "pos": "lu"
+     },
+     {
+      "n": "F",
+      "x": 11,
+      "y": 3,
+      "pos": "ru"
+     },
+     {
+      "n": "G",
+      "x": 9,
+      "y": 7,
+      "pos": "ro"
+     },
+     {
+      "n": "H",
+      "x": 5,
+      "y": 7,
+      "pos": "lo"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     9,
+     1
+    ],
+    "b": [
+     11,
+     3
+    ]
+   },
+   "beispiel": [
+    [
+     9,
+     1
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       12,
+       4
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       1
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Alle Kanten nach hinten sind gleich lang und laufen in dieselbe Richtung.",
+    "loesungsschritt": "Vergleiche mit einer Kante nach hinten, die schon gezeichnet ist."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-E-01",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\nDie Grundfläche ist ein rechtwinkliges Dreieck.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kästchen dein Schrägbild breit ist.",
+   "loesung": 12,
+   "typischeFehler": [
+    {
+     "wert": 9,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 15,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "laenge-kaestchen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten.",
+    "loesungsschritt": "Erster Schritt: 2 · 4,5 = 9."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      4.5,
+      0
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "h": 3,
+    "einheit": "cm",
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "4,5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "7,5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "A",
+      "t": "6 cm"
+     },
+     {
+      "von": "B",
+      "bis": "E",
+      "t": "3 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4.5,
+       0
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "h": 3,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 12
+    },
+    "2 · 4,5 = 9",
+    "9 + 3 = 12"
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-E-02",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "Zeichne das Schrägbild von dem Prisma in dein Heft.\n1 cm nach rechts oder oben sind 2 Kästchen.\n1 cm nach hinten ist eine Kästchendiagonale.\nGib an, wie viele Kanten du gestrichelt hast.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 9,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    },
+    {
+     "wert": 4,
+     "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zeichne zuerst die Grundfläche vorn: 1 cm sind 2 Kästchen. Zeichne dann von jeder Ecke die Körperhöhe nach hinten."
+   },
+   "bild": {
+    "art": "koerper",
+    "form": "prisma",
+    "grund": [
+     [
+      0,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "h": 4,
+    "einheit": "cm",
+    "hoehen": [
+     {
+      "von": [
+       3,
+       4
+      ],
+      "bis": [
+       3,
+       0
+      ],
+      "t": "4 cm",
+      "seite": "rechts"
+     }
+    ],
+    "masse": [
+     {
+      "von": "A",
+      "bis": "B",
+      "t": "9 cm"
+     },
+     {
+      "von": "B",
+      "bis": "C",
+      "t": "5 cm"
+     },
+     {
+      "von": "C",
+      "bis": "D",
+      "t": "3 cm"
+     },
+     {
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
+     },
+     {
+      "von": "B",
+      "bis": "F",
+      "t": "4 cm"
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "h": 4,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "verdeckt",
+     "wert": 3
+    }
+   ],
+   "heftaufgabe": true
+  },
+  {
+   "id": "8.6.4-S2-E-03",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Hinten ist die Grundfläche von einem Prisma gezeichnet.\nDie Körperhöhe ist 2 cm. 1 cm nach hinten ist eine Kästchendiagonale.\nTippe die vier vorderen Ecken an.",
+   "gitter": {
+    "b": 15,
+    "h": 11,
+    "linien": [
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       9,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       3
+      ],
+      "b": [
+       11,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       7
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     1,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Gehe von jeder Ecke hinten die Körperhöhe über die Kästchendiagonalen nach vorn."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "kanten": [
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       7,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-E-04",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "linie",
+   "linie": "strecke",
+   "text": "Im Schrägbild von dem Prisma fehlt eine Kante.\nZeichne die fehlende Kante.",
+   "gitter": {
+    "b": 13,
+    "h": 9,
+    "linien": [
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       9,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       7,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       11,
+       3
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       1
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       3,
+       5
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       9,
+       7
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       7,
+       5
+      ],
+      "b": [
+       9,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     },
+     {
+      "a": [
+       5,
+       7
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       3,
+       5
+      ],
+      "b": [
+       5,
+       7
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "bedingung": {
+    "art": "strecke",
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     3,
+     3
+    ]
+   },
+   "beispiel": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "typischeFehler": [
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       4,
+       4
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    },
+    {
+     "bedingung": {
+      "art": "strecke",
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       1
+      ]
+     },
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle die Kanten an jeder Ecke: Es müssen immer drei sein."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "kante": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.6.4-S2-E-05",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "groesse",
+   "text": "Ein Schrägbild soll genau 13 Kästchen breit werden. Die Körperhöhe ist 5 cm.\n1 cm nach rechts oder oben sind 2 Kästchen. 1 cm nach hinten ist eine Kästchendiagonale.\nVorn steht ein Rechteck.\nBerechne, wie breit das Rechteck in Wirklichkeit sein muss.",
+   "groesse": "laenge",
+   "loesung": 40,
+   "einheit": "cm",
+   "typischeFehler": [
+    {
+     "wert": 80,
+     "fehlvorstellung": "laenge-kaestchen"
+    },
+    {
+     "wert": 15,
+     "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ziehe von der ganzen Breite die Kästchendiagonalen nach hinten ab.",
+    "loesungsschritt": "Erster Schritt: 13 − 5 = 8."
+   },
+   "einheiten": [
+    "cm",
+    "cm²",
+    "cm³"
+   ],
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 5,
+     "o": [
+      0,
+      0
+     ],
+     "frage": "breite",
+     "wert": 13
+    },
+    "13 − 5 = 8",
+    "8 : 2 = 4",
+    "4 · 1 cm = 4 cm"
+   ]
+  },
+  {
+   "id": "8.6.4-S2-E-06",
+   "lernziel": "8.6.4-S2",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "kommunizieren"
+   ],
+   "format": "gitter",
+   "eingabe": "punkte",
+   "text": "Im Schrägbild von dem Prisma fehlen zwei Ecken: eine vorn und eine hinten.\nTippe die zwei fehlenden Ecken an.",
+   "gitter": {
+    "b": 15,
+    "h": 13,
+    "linien": [
+     {
+      "a": [
+       3,
+       3
+      ],
+      "b": [
+       11,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       1
+      ],
+      "b": [
+       3,
+       3
+      ],
+      "art": "strecke",
+      "stil": "verdeckt"
+     },
+     {
+      "a": [
+       1,
+       7
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "art": "strecke",
+      "stil": "kante"
+     }
+    ]
+   },
+   "loesung": [
+    [
+     9,
+     1
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "typischeFehler": [],
+   "hilfen": {
+    "tipp": "Die Fläche hinten ist die Fläche vorn, verschoben um die Körperhöhe."
+   },
+   "nachweis": [
+    {
+     "art": "schraeg8",
+     "grund": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "h": 2,
+     "o": [
+      1,
+      1
+     ],
+     "ecken": [
+      1,
+      5
+     ],
+     "kanten": [
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    }
+   ]
   }
  ],
  "vorstufe": {
@@ -143495,6 +150162,22 @@
     "merkzettel": {
      "regel": "Erweitere den Bruch mit dem kleineren Nenner auf den größeren Nenner. Rechne dann mit den Zählern.",
      "beispiel": "1⁄2 + 1⁄4\n= 2⁄4 + 1⁄4\n= 3⁄4"
+    }
+   },
+   {
+    "id": "6.3.2-S1",
+    "text": "Ich kann Schrägbilder von Quadern lesen: sichtbare und verdeckte Kanten, Ecken und Maße.",
+    "merkzettel": {
+     "regel": "Im Schrägbild siehst du die Vorderfläche in wahrer Größe. Verdeckte Kanten sind gestrichelt.",
+     "beispiel": "Ein Quader hat 12 Kanten.\nIm Schrägbild sind 9 durchgezogen und 3 gestrichelt."
+    }
+   },
+   {
+    "id": "6.3.2-S2",
+    "text": "Ich kann Schrägbilder von Quadern im Gitter vervollständigen und zeichnen.",
+    "merkzettel": {
+     "regel": "Zeichne zuerst die Vorderfläche. Zeichne die Kanten nach hinten schräg: 1 cm Tiefe ist eine Kästchendiagonale.",
+     "beispiel": "Quader mit 4 cm Länge, 2 cm Tiefe, 3 cm Höhe:\nVorderfläche 8 Kästchen breit und 6 hoch. Nach hinten 2 Kästchendiagonalen."
     }
    },
    {
@@ -157385,6 +164068,4198 @@
      {
       "art": "aussagen"
      }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-01",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Das Bild zeigt einen Quader.\nZähle die gestrichelten Kanten.",
+    "loesung": 3,
+    "typischeFehler": [
+     {
+      "wert": 9,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 12,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "wert": 4,
+      "fehlvorstellung": "ecken-kanten-verwechselt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Gestrichelte Kanten liegen hinten. Man sieht sie nicht.",
+     "beispiel": "Beim Quader sind es die drei Kanten an der Ecke hinten links unten.",
+     "loesungsschritt": "Zähle nur die gestrichelten Linien."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 4,
+     "c": 3
+    },
+    "nachweis": [
+     {
+      "art": "sichtbar",
+      "was": "kanten",
+      "verdeckt": true,
+      "wert": 3
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-02",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Die Kante EF ist rot.\nKreuze an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Die Kante ist hinten verdeckt.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "text": "Man sieht die Kante.",
+      "richtig": true
+     }
+    ],
+    "hilfen": {
+     "tipp": "Schau, ob die rote Linie gestrichelt ist.",
+     "beispiel": "Gestrichelt heißt: Die Kante liegt hinten.",
+     "loesungsschritt": "Durchgezogen heißt: Man sieht sie."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 3,
+     "c": 2,
+     "namen": true,
+     "markiert": {
+      "kanten": [
+       [
+        "E",
+        "F"
+       ]
+      ]
+     }
+    },
+    "nachweis": [
+     {
+      "art": "kantensicht",
+      "kante": "EF"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-03",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Eine Ecke liegt hinten verdeckt.\nAn ihr treffen sich drei gestrichelte Kanten.\nKreuze sie an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "C",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "text": "D",
+      "richtig": true
+     },
+     {
+      "text": "A",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Suche die gestrichelten Linien.",
+     "beispiel": "Sie treffen sich in einem Punkt.",
+     "loesungsschritt": "Lies den Buchstaben an diesem Punkt."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 3,
+     "c": 2,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "eckensicht"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-04",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Am Quader stehen die Längen.\nLies die Länge der Kante BC ab.",
+    "loesung": 2,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     },
+     {
+      "wert": 3,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Suche die Kante BC.",
+     "beispiel": "Neben ihr steht eine Zahl mit cm.",
+     "loesungsschritt": "Das ist ihre Länge."
+    },
+    "einheit": "cm",
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 2,
+     "c": 3,
+     "namen": true,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "4 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "2 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "3 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "kantenlaenge",
+      "kante": "BC",
+      "wert": 2
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-05",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Manche Flächen des Quaders sieht man.\nZähle sie.",
+    "loesung": 3,
+    "typischeFehler": [
+     {
+      "wert": 6,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 2,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 1,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Man sieht die Fläche vorne.",
+     "beispiel": "Dazu die Fläche oben und die Fläche rechts.",
+     "loesungsschritt": "Zähle die Flächen mit Farbe."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 3,
+     "c": 2
+    },
+    "nachweis": [
+     {
+      "art": "sichtbar",
+      "was": "flaechen",
+      "verdeckt": false,
+      "wert": 3
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-F-06",
+    "lernziel": "6.3.2-S1",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Ein Bild ist richtig gezeichnet.\nDie Kanten hinten sind dort gestrichelt.\nKreuze es an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "A",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen",
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 3,
+       "b": 2,
+       "c": 4,
+       "verdeckt": "ohne"
+      }
+     },
+     {
+      "text": "B",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen",
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 3,
+       "b": 2,
+       "c": 4,
+       "verdeckt": "durchgezogen"
+      }
+     },
+     {
+      "text": "C",
+      "richtig": true,
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 3,
+       "b": 2,
+       "c": 4
+      }
+     }
+    ],
+    "hilfen": {
+     "tipp": "Suche die Kanten hinten links unten.",
+     "beispiel": "Sie müssen gestrichelt sein.",
+     "loesungsschritt": "Prüfe jedes Bild."
+    },
+    "nachweis": [
+     {
+      "art": "darstellung"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-01",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Das Schrägbild zeigt einen Quader.\nGib an, wie viele Kanten verdeckt sind.",
+    "loesung": 3,
+    "typischeFehler": [
+     {
+      "wert": 9,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 12,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "wert": 1,
+      "fehlvorstellung": "ecken-kanten-verwechselt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Gestrichelte Kanten liegen hinten. Man sieht sie nicht.",
+     "beispiel": "Beim Quader sind es die drei Kanten an der Ecke hinten links unten.",
+     "loesungsschritt": "Zähle nur die gestrichelten Linien."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 4,
+     "c": 3,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "sichtbar",
+      "was": "kanten",
+      "verdeckt": true,
+      "wert": 3
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-02",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Schau dir die Kante CD an.\nKreuze an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "CD ist eine verdeckte Kante.",
+      "richtig": true
+     },
+     {
+      "text": "CD ist sichtbar.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Verdeckte Kanten sind gestrichelt.",
+     "beispiel": "Beim Quader sind CD, DA und DH verdeckt.",
+     "loesungsschritt": "Suche die Kante CD im Bild."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 3,
+     "c": 2,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "kantensicht",
+      "kante": "CD"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-03",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Am Quader stehen drei Längen.\nGib an, wie lang die Kante BF ist.",
+    "loesung": 2,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     },
+     {
+      "wert": 3,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Gleich lange Kanten sind parallel.",
+     "beispiel": "BF ist parallel zu AE.",
+     "loesungsschritt": "Lies die Länge an AE ab."
+    },
+    "einheit": "cm",
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 3,
+     "c": 2,
+     "namen": true,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "4 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "3 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "2 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "kantenlaenge",
+      "kante": "BF",
+      "wert": 2
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-04",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Im Schrägbild ist eine Ecke verdeckt.\nKreuze sie an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "D",
+      "richtig": true
+     },
+     {
+      "text": "C",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "text": "H",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "An der verdeckten Ecke treffen sich nur gestrichelte Kanten.",
+     "beispiel": "Das ist die Ecke hinten links unten.",
+     "loesungsschritt": "Lies ihren Buchstaben ab."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 3,
+     "c": 2,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "eckensicht"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-05",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Nur ein Schrägbild ist richtig.\nKreuze es an.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "A",
+      "richtig": false,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt",
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 5,
+       "b": 2,
+       "c": 4,
+       "tiefe": 1,
+       "fehlerbild": true
+      }
+     },
+     {
+      "text": "B",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen",
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 5,
+       "b": 2,
+       "c": 4,
+       "verdeckt": "durchgezogen"
+      }
+     },
+     {
+      "text": "C",
+      "richtig": true,
+      "bild": {
+       "art": "koerper",
+       "form": "quader",
+       "a": 5,
+       "b": 2,
+       "c": 4
+      }
+     }
+    ],
+    "hilfen": {
+     "tipp": "Prüfe zwei Dinge: gestrichelte Kanten und Kanten nach hinten.",
+     "beispiel": "Kanten nach hinten sind kürzer als in Wirklichkeit.",
+     "loesungsschritt": "Streiche zuerst das Bild ohne gestrichelte Kanten."
+    },
+    "nachweis": [
+     {
+      "art": "darstellung"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-G-06",
+    "lernziel": "6.3.2-S1",
+    "niveau": "G",
+    "afb": 3,
+    "kompetenz": [
+     "argumentieren",
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Sara sagt: „Im Schrägbild sieht man 3 Flächen des Quaders.“\nPrüfe die Aussage.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Stimmt nicht.\nMan sieht nur die Vorderfläche.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "text": "Stimmt nicht.\nMan sieht alle 6 Flächen.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "text": "Stimmt.\nMan sieht vorne, oben und rechts.",
+      "richtig": true
+     }
+    ],
+    "hilfen": {
+     "tipp": "Schau dir ein Schrägbild genau an.",
+     "beispiel": "Die Vorderfläche hat ihre wahre Größe. Kanten nach hinten laufen schräg.",
+     "loesungsschritt": "Vergleiche die Aussage mit dem Bild."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 3,
+     "c": 2
+    },
+    "nachweis": [
+     {
+      "art": "urteil",
+      "stimmt": true
+     },
+     {
+      "art": "sichtbar",
+      "was": "flaechen",
+      "verdeckt": false,
+      "wert": 3
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-01",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Gib an, wie lang die verdeckte Kante DA ist.",
+    "loesung": 2,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     },
+     {
+      "wert": 3,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Suche die beschriftete Kante, die zu ihr parallel ist.",
+     "loesungsschritt": "DA ist so lang wie ihre parallele Kante."
+    },
+    "einheit": "cm",
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 4,
+     "b": 2,
+     "c": 3,
+     "namen": true,
+     "masse": [
+      {
+       "von": "A",
+       "bis": "B",
+       "t": "4 cm"
+      },
+      {
+       "von": "B",
+       "bis": "C",
+       "t": "2 cm"
+      },
+      {
+       "von": "A",
+       "bis": "E",
+       "t": "3 cm"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "kantenlaenge",
+      "kante": "DA",
+      "wert": 2
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-02",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Das Schrägbild zeigt ein fünfseitiges Prisma. Gib an, wie viele Kanten verdeckt sind.",
+    "loesung": 5,
+    "typischeFehler": [
+     {
+      "wert": 3,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 15,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Zähle die gestrichelten Linien. Denk auch an die Kanten der Grundfläche.",
+     "loesungsschritt": "Hinten liegen drei gestrichelte Kanten der Grundfläche und zwei Seitenkanten."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "prisma",
+     "n": 5,
+     "r": 1.5,
+     "h": 3
+    },
+    "nachweis": [
+     {
+      "art": "sichtbar",
+      "was": "kanten",
+      "verdeckt": true,
+      "wert": 5
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-03",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Das Schrägbild zeigt eine vierseitige Pyramide. Gib an, wie viele ihrer Flächen man nicht sieht.",
+    "loesung": 3,
+    "typischeFehler": [
+     {
+      "wert": 1,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 5,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "wert": 2,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Denk an die Grundfläche unten und an die Dreiecke hinten.",
+     "loesungsschritt": "Sichtbar sind nur die Dreiecke vorne und rechts."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "pyramide",
+     "n": 4,
+     "r": 1.6,
+     "h": 3,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "sichtbar",
+      "was": "flaechen",
+      "verdeckt": true,
+      "wert": 3
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-04",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Kreuze alle Flächen an, die im Schrägbild verdeckt sind.",
+    "mehrfach": true,
+    "optionen": [
+     {
+      "text": "DCGH",
+      "richtig": true
+     },
+     {
+      "text": "EFGH",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "text": "ABFE",
+      "richtig": false,
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "text": "ADHE",
+      "richtig": true
+     },
+     {
+      "text": "ABCD",
+      "richtig": true
+     }
+    ],
+    "hilfen": {
+     "tipp": "Verdeckte Flächen haben die verdeckte Ecke D.",
+     "loesungsschritt": "Es sind der Boden, die Rückseite und die linke Seite."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 3,
+     "b": 2,
+     "c": 4,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "quaderflaeche",
+      "zu": "ABCD",
+      "lage": "verdeckt"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-05",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Der Quader ist a = 5 cm lang, b = 2 cm tief und c = 3 cm hoch. Im Heft zeichnest du für einen Zentimeter Tiefe eine Kästchendiagonale. Gib an, wie viele Kästchendiagonalen die Kante BC lang ist.",
+    "loesung": 2,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 5,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     },
+     {
+      "wert": 3,
+      "fehlvorstellung": "kante-falsch-abgelesen"
+     }
+    ],
+    "hilfen": {
+     "tipp": "BC ist eine Kante nach hinten. Sie ist b cm lang.",
+     "loesungsschritt": "Für jeden Zentimeter Tiefe eine Kästchendiagonale."
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 2,
+     "c": 3,
+     "namen": true
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 3,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "tiefe",
+      "wert": 2
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S1-M-06",
+    "lernziel": "6.3.2-S1",
+    "niveau": "M",
+    "afb": 3,
+    "kompetenz": [
+     "argumentieren",
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Mia hat das Schrägbild eines Quaders gezeichnet. Beurteile die Zeichnung.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Sie ist falsch. Die verdeckten Kanten müssen gestrichelt sein.",
+      "richtig": true
+     },
+     {
+      "text": "Sie ist richtig. Ein Schrägbild zeigt alle Kanten gleich.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "text": "Sie ist richtig. Alle 12 Kanten sind zu sehen.",
+      "richtig": false,
+      "fehlvorstellung": "verdeckte-kante-durchgezogen"
+     },
+     {
+      "text": "Sie ist falsch. Die Kanten nach hinten müssen waagerecht sein.",
+      "richtig": false,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Prüfe die Kanten an der Ecke hinten links unten.",
+     "loesungsschritt": "Sieht man diese Kanten in Wirklichkeit?"
+    },
+    "bild": {
+     "art": "koerper",
+     "form": "quader",
+     "a": 5,
+     "b": 2,
+     "c": 3,
+     "verdeckt": "durchgezogen"
+    },
+    "nachweis": [
+     {
+      "art": "darstellung",
+      "stimmt": false
+     },
+     {
+      "art": "urteil",
+      "stimmt": false
+     },
+     {
+      "zahl": 12,
+      "grund": "Kanten des Quaders"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-01",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Würfel fehlt eine Kante.\nSie ist vorne rechts.\nZeichne sie ein.",
+    "gitter": {
+     "b": 8,
+     "h": 8,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        7
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      5,
+      1
+     ],
+     "b": [
+      5,
+      5
+     ]
+    },
+    "beispiel": [
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Die Kante geht senkrecht nach oben.",
+     "beispiel": "Sie ist so lang wie die Kante vorne links.",
+     "loesungsschritt": "Verbinde die beiden Ecken vorne rechts."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "BF"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-02",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Würfel fehlt eine Kante.\nSie liegt oben hinten.\nZeichne sie ein.",
+    "gitter": {
+     "b": 8,
+     "h": 8,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      7,
+      7
+     ],
+     "b": [
+      3,
+      7
+     ]
+    },
+    "beispiel": [
+     [
+      7,
+      7
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Die Kante liegt waagerecht.",
+     "beispiel": "Sie ist so lang wie die Kante vorne oben.",
+     "loesungsschritt": "Verbinde die beiden Ecken oben hinten."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "GH"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-03",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "punkte",
+    "text": "Am Würfel fehlt eine Ecke.\nSie liegt hinten rechts oben.\nTippe sie an.",
+    "gitter": {
+     "b": 9,
+     "h": 9,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "loesung": [
+     [
+      7,
+      7
+     ]
+    ],
+    "typischeFehler": [
+     {
+      "punkte": [
+       [
+        9,
+        9
+       ]
+      ],
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Geh von der Ecke vorne rechts oben schräg nach hinten.",
+     "beispiel": "Genauso weit wie unten.",
+     "loesungsschritt": "Gehe von C senkrecht nach oben."
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "ecke": "G",
+      "kanten": [
+       "AB",
+       "BC",
+       "CD",
+       "DA",
+       "EF",
+       "HE",
+       "AE",
+       "BF",
+       "DH"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-04",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Würfel fehlt eine Kante.\nSie geht oben rechts nach hinten.\nZeichne sie ein.",
+    "gitter": {
+     "b": 8,
+     "h": 8,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        7
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      5,
+      5
+     ],
+     "b": [
+      7,
+      7
+     ]
+    },
+    "beispiel": [
+     [
+      5,
+      5
+     ],
+     [
+      7,
+      7
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Kanten nach hinten gehen schräg nach rechts oben.",
+     "beispiel": "Für 1 cm Tiefe geht es 1 Kästchen nach rechts und 1 nach oben.",
+     "loesungsschritt": "Parallele Kanten haben im Bild dieselbe Richtung."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "FG"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-05",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Würfel fehlt die Kante von D nach H.\nSie ist verdeckt.\nZeichne sie ein.",
+    "gitter": {
+     "b": 8,
+     "h": 8,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        7
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 5,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 7,
+       "y": 3,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 3,
+       "y": 3,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 5,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 5,
+       "y": 5,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 7,
+       "y": 7,
+       "pos": "ro"
+      },
+      {
+       "n": "H",
+       "x": 3,
+       "y": 7,
+       "pos": "lo"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      3,
+      3
+     ],
+     "b": [
+      3,
+      7
+     ]
+    },
+    "beispiel": [
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "D liegt hinten unten, H liegt hinten oben.",
+     "beispiel": "Die Kante geht senkrecht nach oben.",
+     "loesungsschritt": "Verbinde D und H."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "DH"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-F-06",
+    "lernziel": "6.3.2-S2",
+    "niveau": "F",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "punkte",
+    "text": "Eine Ecke liegt hinten verdeckt.\nTippe sie an.",
+    "gitter": {
+     "b": 9,
+     "h": 9,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        5,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        7,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        7
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        7
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        1
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        7
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "loesung": [
+     [
+      3,
+      3
+     ]
+    ],
+    "typischeFehler": [
+     {
+      "punkte": [
+       [
+        3,
+        7
+       ]
+      ],
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     },
+     {
+      "punkte": [
+       [
+        7,
+        3
+       ]
+      ],
+      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "An der verdeckten Ecke treffen sich gestrichelte Kanten.",
+     "beispiel": "Sie liegt hinten links unten.",
+     "loesungsschritt": "Tippe den Punkt an, an dem die gestrichelten Linien zusammenkommen."
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 2,
+      "b": 2,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "ecke": "D",
+      "kanten": null
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-01",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Quader fehlt die Kante unten rechts.\nSie geht nach hinten.\nZeichne sie ein.",
+    "gitter": {
+     "b": 14,
+     "h": 10,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        11,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        7
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        7
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        9
+       ],
+       "b": [
+        3,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        9
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        9
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      11,
+      1
+     ],
+     "b": [
+      13,
+      3
+     ]
+    },
+    "beispiel": [
+     [
+      11,
+      1
+     ],
+     [
+      13,
+      3
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Kanten nach hinten gehen schräg nach rechts oben.",
+     "beispiel": "Für 1 cm Tiefe geht es 1 Kästchen nach rechts und 1 nach oben.",
+     "loesungsschritt": "Parallele Kanten haben im Bild dieselbe Richtung."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 3,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "BC"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-02",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Quader fehlt die Kante von C nach G.\nZeichne sie ein.",
+    "gitter": {
+     "b": 10,
+     "h": 12,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        7,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        9,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        9
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        9
+       ],
+       "b": [
+        9,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        11
+       ],
+       "b": [
+        3,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        11
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        11
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 7,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 9,
+       "y": 3,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 3,
+       "y": 3,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 9,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 7,
+       "y": 9,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 9,
+       "y": 11,
+       "pos": "ro"
+      },
+      {
+       "n": "H",
+       "x": 3,
+       "y": 11,
+       "pos": "lo"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      9,
+      3
+     ],
+     "b": [
+      9,
+      11
+     ]
+    },
+    "beispiel": [
+     [
+      9,
+      3
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Die Kante ist parallel zu BF.",
+     "beispiel": "Sie geht senkrecht nach oben.",
+     "loesungsschritt": "Verbinde C und G."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 3,
+      "b": 2,
+      "c": 4,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "CG"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-03",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "punkte",
+    "text": "Am Quader fehlt die Ecke H.\nTippe sie an.",
+    "gitter": {
+     "b": 15,
+     "h": 11,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        11,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        13,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        7
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        7
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 11,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 13,
+       "y": 3,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 3,
+       "y": 3,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 7,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 11,
+       "y": 7,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 13,
+       "y": 9,
+       "pos": "ro"
+      }
+     ]
+    },
+    "loesung": [
+     [
+      3,
+      9
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "H liegt über D.",
+     "beispiel": "Von E aus geht es genauso schräg nach hinten wie von A nach D.",
+     "loesungsschritt": "Gehe von D senkrecht nach oben, so weit wie von A nach E."
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 3,
+      "o": [
+       1,
+       1
+      ],
+      "ecke": "H",
+      "kanten": [
+       "AB",
+       "BC",
+       "CD",
+       "DA",
+       "EF",
+       "FG",
+       "AE",
+       "BF",
+       "CG"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-04",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Quader fehlt eine verdeckte Kante.\nSie geht von C nach D.\nZeichne sie ein.",
+    "gitter": {
+     "b": 13,
+     "h": 9,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        9,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        1
+       ],
+       "b": [
+        12,
+        4
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        4,
+        4
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        5
+       ],
+       "b": [
+        9,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        5
+       ],
+       "b": [
+        12,
+        8
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        12,
+        8
+       ],
+       "b": [
+        4,
+        8
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        4,
+        8
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        1
+       ],
+       "b": [
+        9,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        12,
+        4
+       ],
+       "b": [
+        12,
+        8
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        4,
+        4
+       ],
+       "b": [
+        4,
+        8
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 9,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 12,
+       "y": 4,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 4,
+       "y": 4,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 5,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 9,
+       "y": 5,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 12,
+       "y": 8,
+       "pos": "ro"
+      },
+      {
+       "n": "H",
+       "x": 4,
+       "y": 8,
+       "pos": "lo"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      12,
+      4
+     ],
+     "b": [
+      4,
+      4
+     ]
+    },
+    "beispiel": [
+     [
+      12,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Die Kante ist parallel zu AB.",
+     "beispiel": "Sie liegt hinten unten.",
+     "loesungsschritt": "Verbinde C und D."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "CD"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-05",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Der Quader ist 2 cm tief.\nDie Kante BC geht nach hinten.\nGib an, wie viele Kästchen sie nach rechts geht.",
+    "loesung": 2,
+    "typischeFehler": [
+     {
+      "wert": 4,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 3,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Für 1 cm Tiefe geht es 1 Kästchen nach rechts und 1 nach oben.",
+     "beispiel": "Bei 2 cm Tiefe sind es 2 Kästchen nach rechts.",
+     "loesungsschritt": "Zähle die Kästchen von B bis C."
+    },
+    "bild": {
+     "art": "gitter",
+     "b": 14,
+     "h": 10,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        11,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        13,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        7
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        7
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        9
+       ],
+       "b": [
+        3,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        9
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        13,
+        3
+       ],
+       "b": [
+        13,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        9
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 11,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 13,
+       "y": 3,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 3,
+       "y": 3,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 7,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 11,
+       "y": 7,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 13,
+       "y": 9,
+       "pos": "ro"
+      },
+      {
+       "n": "H",
+       "x": 3,
+       "y": 9,
+       "pos": "lo"
+      }
+     ]
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 3,
+      "o": [
+       1,
+       1
+      ],
+      "frage": "tiefe",
+      "wert": 2
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-G-06",
+    "lernziel": "6.3.2-S2",
+    "niveau": "G",
+    "afb": 3,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Am Quader fehlt noch eine Kante.\nSie ist verdeckt.\nSie geht von A nach hinten.\nZeichne sie ein.",
+    "gitter": {
+     "b": 10,
+     "h": 12,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        7,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        9,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        9
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        9
+       ],
+       "b": [
+        9,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        11
+       ],
+       "b": [
+        3,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        11
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        3
+       ],
+       "b": [
+        9,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        11
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      3,
+      3
+     ],
+     "b": [
+      1,
+      1
+     ]
+    },
+    "beispiel": [
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "typischeFehler": [
+     {
+      "bedingung": {
+       "art": "strecke",
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        7,
+        7
+       ]
+      },
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "bedingung": {
+       "art": "strecke",
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        7,
+        3
+       ]
+      },
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Kanten nach hinten gehen schräg nach rechts oben.",
+     "beispiel": "Für 1 cm Tiefe geht es 1 Kästchen nach rechts und 1 nach oben.",
+     "loesungsschritt": "Parallele Kanten haben im Bild dieselbe Richtung."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 3,
+      "b": 2,
+      "c": 4,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "DA"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-M-01",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Der Quader ist 5 cm lang, 4 cm tief und 3 cm hoch. Zeichne die fehlende Kante ein.",
+    "gitter": {
+     "b": 16,
+     "h": 12,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        11,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        15,
+        5
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        15,
+        5
+       ],
+       "b": [
+        5,
+        5
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        7
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        15,
+        11
+       ],
+       "b": [
+        5,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        11
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        15,
+        5
+       ],
+       "b": [
+        15,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        5,
+        5
+       ],
+       "b": [
+        5,
+        11
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      11,
+      7
+     ],
+     "b": [
+      15,
+      11
+     ]
+    },
+    "beispiel": [
+     [
+      11,
+      7
+     ],
+     [
+      15,
+      11
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "Die fehlende Kante läuft nach hinten. Sie ist im Bild verkürzt.",
+     "loesungsschritt": "Für 4 cm Tiefe 4 Kästchen nach rechts und 4 nach oben."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 4,
+      "c": 3,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "FG"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-M-02",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Zeichne das Schrägbild eines Quaders mit a = 4 cm, b = 3 cm und c = 2 cm in dein Heft. Gib an, wie viele Kästchen breit dein Schrägbild ist.",
+    "loesung": 11,
+    "typischeFehler": [
+     {
+      "wert": 14,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 8,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 7,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "1 cm sind 2 Kästchen. Für 1 cm Tiefe geht es 1 Kästchen nach rechts.",
+     "loesungsschritt": "2 · 4 + 3 = 11"
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "breite",
+      "wert": 11
+     },
+     "2 · 4 + 3 = 11"
+    ],
+    "heftaufgabe": true
+   },
+   {
+    "id": "6.3.2-S2-M-03",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "punkte",
+    "text": "Gezeichnet ist die Vorderfläche eines Quaders, der 4 cm tief ist. Tippe die Stelle an, an der die Ecke G liegt.",
+    "gitter": {
+     "b": 17,
+     "h": 13,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        11,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        11,
+        1
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        7
+       ],
+       "b": [
+        11,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        7
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 11,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 7,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 11,
+       "y": 7,
+       "pos": "lu"
+      }
+     ]
+    },
+    "loesung": [
+     [
+      15,
+      11
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "G liegt hinter F.",
+     "loesungsschritt": "Von F aus 4 Kästchen nach rechts und 4 nach oben."
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 4,
+      "c": 3,
+      "o": [
+       1,
+       1
+      ],
+      "ecke": "G",
+      "kanten": [
+       "AB",
+       "BF",
+       "EF",
+       "AE"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-M-04",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 1,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "gitter",
+    "eingabe": "linie",
+    "linie": "strecke",
+    "text": "Zeichne die Kante GH ein.",
+    "gitter": {
+     "b": 10,
+     "h": 12,
+     "linien": [
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        7,
+        1
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        9,
+        3
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        3
+       ],
+       "b": [
+        3,
+        3
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        1,
+        1
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      },
+      {
+       "a": [
+        1,
+        9
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        9
+       ],
+       "b": [
+        9,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        11
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        1,
+        1
+       ],
+       "b": [
+        1,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        7,
+        1
+       ],
+       "b": [
+        7,
+        9
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        9,
+        3
+       ],
+       "b": [
+        9,
+        11
+       ],
+       "art": "strecke",
+       "stil": "kante"
+      },
+      {
+       "a": [
+        3,
+        3
+       ],
+       "b": [
+        3,
+        11
+       ],
+       "art": "strecke",
+       "stil": "verdeckt"
+      }
+     ],
+     "punkte": [
+      {
+       "n": "A",
+       "x": 1,
+       "y": 1,
+       "pos": "lu"
+      },
+      {
+       "n": "B",
+       "x": 7,
+       "y": 1,
+       "pos": "ru"
+      },
+      {
+       "n": "C",
+       "x": 9,
+       "y": 3,
+       "pos": "r"
+      },
+      {
+       "n": "D",
+       "x": 3,
+       "y": 3,
+       "pos": "lo"
+      },
+      {
+       "n": "E",
+       "x": 1,
+       "y": 9,
+       "pos": "l"
+      },
+      {
+       "n": "F",
+       "x": 7,
+       "y": 9,
+       "pos": "lu"
+      },
+      {
+       "n": "G",
+       "x": 9,
+       "y": 11,
+       "pos": "ro"
+      },
+      {
+       "n": "H",
+       "x": 3,
+       "y": 11,
+       "pos": "lo"
+      }
+     ]
+    },
+    "bedingung": {
+     "art": "strecke",
+     "a": [
+      9,
+      11
+     ],
+     "b": [
+      3,
+      11
+     ]
+    },
+    "beispiel": [
+     [
+      9,
+      11
+     ],
+     [
+      3,
+      11
+     ]
+    ],
+    "typischeFehler": [],
+    "hilfen": {
+     "tipp": "GH ist parallel zu EF und genauso lang.",
+     "loesungsschritt": "Verbinde die Ecken G und H oben hinten."
+    },
+    "nachweis": [
+     {
+      "art": "linie"
+     },
+     {
+      "art": "schraegbild",
+      "a": 3,
+      "b": 2,
+      "c": 4,
+      "o": [
+       1,
+       1
+      ],
+      "kante": "GH"
+     }
+    ]
+   },
+   {
+    "id": "6.3.2-S2-M-05",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 2,
+    "kompetenz": [
+     "kommunizieren"
+    ],
+    "format": "zahl",
+    "text": "Zeichne das Schrägbild eines Quaders mit a = 5 cm, b = 2 cm und c = 4 cm in dein Heft. Gib an, wie viele Kästchen hoch dein Schrägbild ist.",
+    "loesung": 10,
+    "typischeFehler": [
+     {
+      "wert": 12,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 8,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "wert": 6,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Die Kanten nach hinten gehen auch nach oben: 1 Kästchen je cm.",
+     "loesungsschritt": "2 · 4 + 2 = 10"
+    },
+    "nachweis": [
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 4,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "hoehe",
+      "wert": 10
+     },
+     "2 · 4 + 2 = 10"
+    ],
+    "heftaufgabe": true
+   },
+   {
+    "id": "6.3.2-S2-M-06",
+    "lernziel": "6.3.2-S2",
+    "niveau": "M",
+    "afb": 3,
+    "kompetenz": [
+     "argumentieren",
+     "kommunizieren"
+    ],
+    "format": "auswahl",
+    "text": "Lena zeichnet einen Quader mit 5 cm Tiefe. Die Kanten nach hinten zeichnet Lena 10 Kästchen nach rechts und 10 Kästchen nach oben. Beurteile die Zeichnung.",
+    "mehrfach": false,
+    "optionen": [
+     {
+      "text": "Richtig. So wird der Quader schön groß.",
+      "richtig": false,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     },
+     {
+      "text": "Falsch. 5 cm Tiefe sind nur 5 Kästchendiagonalen.",
+      "richtig": true
+     },
+     {
+      "text": "Richtig. 1 cm sind immer 2 Kästchen.",
+      "richtig": false,
+      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     }
+    ],
+    "hilfen": {
+     "tipp": "Im Schrägbild wird die Tiefe verkürzt.",
+     "loesungsschritt": "Für 1 cm Tiefe zeichnest du eine Kästchendiagonale."
+    },
+    "nachweis": [
+     {
+      "art": "urteil",
+      "stimmt": false
+     },
+     {
+      "art": "schraegbild",
+      "a": 4,
+      "b": 5,
+      "c": 2,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "tiefe",
+      "wert": 5
+     },
+     "2 · 5 = 10"
     ]
    },
    {
