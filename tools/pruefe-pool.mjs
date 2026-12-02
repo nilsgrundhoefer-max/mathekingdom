@@ -290,7 +290,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.

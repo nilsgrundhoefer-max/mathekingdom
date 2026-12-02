@@ -230,7 +230,7 @@ Baut auf: 6.1.2-W1 (Ich kann einen Bruch mit einer gegebenen Zahl erweitern.), 5
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau auf die Nenner. Mit welcher Zahl wurde malgenommen? *Beispiel:* 1⁄2 = 3⁄6: Aus der 2 wurde 6. Das ist mal 3. Also auch 1 · 3 = 3. *Lösungsschritt:* Nimm den Zähler mit derselben Zahl mal wie den Nenner.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Beide Streifen sind gleich weit gefärbt. / Ergänze den fehlenden Zähler. / 4⁄5 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 5 Teilen, 4 gefärbt; B: Streifen mit 10 Teilen, 8 gefärbt)_ Lösung: a = **8**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Beide Streifen sind gleich weit gefärbt. / Trage den fehlenden Zähler ein. / 4⁄5 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 5 Teilen, 4 gefärbt; B: Streifen mit 10 Teilen, 8 gefärbt)_ Lösung: a = **8**
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze an, in welcher Figur genauso viel gefärbt wie 1⁄3 ist. _(Bild: Bruchbild: A: Kreis mit 9 Teilen, 1 gefärbt; B: Kreis mit 9 Teilen, 2 gefärbt; C: Kreis mit 9 Teilen, 3 gefärbt)_
   - ☐ Figur B
   - ☑ Figur C
@@ -239,13 +239,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau auf die Nenner. Mit welcher Zah
   - ☐ 1⁄6
   - ☑ 3⁄6
   - ☐ 2⁄3
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In beiden Kreisen ist gleich viel gefärbt. / Ergänze den fehlenden Zähler. / 1⁄4 = ▢⁄8 _(Bild: Bruchbild: A: Kreis mit 4 Teilen, 1 gefärbt; B: Kreis mit 8 Teilen, 2 gefärbt)_ Lösung: a = **2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In beiden Kreisen ist gleich viel gefärbt. / Trage den fehlenden Zähler ein. / 1⁄4 = ▢⁄8 _(Bild: Bruchbild: A: Kreis mit 4 Teilen, 1 gefärbt; B: Kreis mit 8 Teilen, 2 gefärbt)_ Lösung: a = **2**
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze an, welche Brüche genauso groß wie 1⁄3 sind. _(Bild: Bruchbild: Kreis mit 3 Teilen, 1 gefärbt)_
   - ☐ 1⁄6
   - ☐ 2⁄4
   - ☑ 2⁄6
   - ☑ 5⁄15
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Beide Streifen sind gleich weit gefärbt. / Ergänze den fehlenden Nenner. / 1⁄5 = 2⁄▢ _(Bild: Bruchbild: A: Streifen mit 5 Teilen, 1 gefärbt; B: Streifen mit 10 Teilen, 2 gefärbt)_ Lösung: a = **10**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Beide Streifen sind gleich weit gefärbt. / Trage den fehlenden Nenner ein. / 1⁄5 = 2⁄▢ _(Bild: Bruchbild: A: Streifen mit 5 Teilen, 1 gefärbt; B: Streifen mit 10 Teilen, 2 gefärbt)_ Lösung: a = **10**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -258,8 +258,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile den neuen Nenner durch den alte
   - ☐ 7⁄16
   - ☑ 3⁄6
   - ☐ 8⁄9
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Nenner. / 7⁄9 = 56⁄▢ Lösung: a = **72**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle drei Streifen sind gleich weit gefärbt. / Ergänze die fehlenden Zähler. / 1⁄2 = ▢⁄6 = ▢⁄12 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 6 Teilen, 3 gefärbt; C: Streifen mit 12 Teilen, 6 gefärbt)_ Lösung: a = **3**, b = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Trage den fehlenden Nenner ein. / 7⁄9 = 56⁄▢ Lösung: a = **72**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Alle drei Streifen sind gleich weit gefärbt. / Trage die fehlenden Zähler ein. / 1⁄2 = ▢⁄6 = ▢⁄12 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 6 Teilen, 3 gefärbt; C: Streifen mit 12 Teilen, 6 gefärbt)_ Lösung: a = **3**, b = **6**
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Im Kreis ist 5⁄6 gefärbt. / Noah sagt: 5⁄6 = 10⁄18 / Beurteile die Aussage. _(Bild: Bruchbild: Kreis mit 6 Teilen, 5 gefärbt)_
   - ☐ Falsch. / Es gilt 5⁄6 = 5⁄18.
   - ☐ Stimmt.
@@ -582,7 +582,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Teile sind gleich groß. Mehr Tei
   - ☑ 1⁄6
   - ☐ 3⁄6
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Streifen zeigen die Brüche. / Ordne die Brüche. / Beginne mit dem kleinsten. _(Bild: Bruchbild: A: Streifen mit 10 Teilen, 2 gefärbt; B: Streifen mit 10 Teilen, 4 gefärbt; C: Streifen mit 10 Teilen, 6 gefärbt)_ _(Ordnen; die Karten liegen so da: 6⁄10, 2⁄10, 4⁄10)_ Lösung: **2⁄10, 4⁄10, 6⁄10**
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Mia sagt: „1⁄6 ist größer als 1⁄3.“ / Beurteile die Aussage. / Schau auf die Streifen. _(Bild: Bruchbild: A: Streifen mit 6 Teilen, 1 gefärbt; B: Streifen mit 3 Teilen, 1 gefärbt)_
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Mia sagt: „1⁄6 ist größer als 1⁄3.“ / Prüfe das. / Schau auf die Streifen. _(Bild: Bruchbild: A: Streifen mit 6 Teilen, 1 gefärbt; B: Streifen mit 3 Teilen, 1 gefärbt)_
   - ☐ Falsch. / Es gilt 1⁄6 = 1⁄3.
   - ☑ Falsch. / Es gilt 1⁄6 < 1⁄3.
   - ☐ Stimmt.
@@ -871,7 +871,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Teil ist bekannt. Das Ganze hat s
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst einen Teil aus. Teile dazu durch den Zähler. *Beispiel:* 2⁄3 sind 8 km. Ein Teil: 8 km : 2 = 4 km. Das Ganze: 3 · 4 km = 12 km. *Lösungsschritt:* Teile durch den Zähler. Nimm das Ergebnis mit dem Nenner mal.
 
 - `01` AFB I · _Modellieren (+ Kommunizieren)_ · 5⁄8 der Strecke sind 35 km. / Berechne, wie lang die ganze Strecke ist. _(Bild: Bruchbild: Streifen mit 8 Teilen, 5 gefärbt)_ Lösung: **56 km**. Typische Fehler: 7 (sach-schritt-vergessen), 280 (sach-schritt-vergessen).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · 3⁄4 vom Gewicht sind 18 kg. / Ergänze die fehlenden Zahlen. / Ein Teil: 18 kg : 3 = ▢ kg / Das Ganze: ▢ kg _(Bild: Bruchbild: Streifen mit 4 Teilen, 3 gefärbt)_ Lösung: a = **6**, b = **24**
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · 3⁄4 vom Gewicht sind 18 kg. / Trage die fehlenden Zahlen ein. / Ein Teil: 18 kg : 3 = ▢ kg / Das Ganze: ▢ kg _(Bild: Bruchbild: Streifen mit 4 Teilen, 3 gefärbt)_ Lösung: a = **6**, b = **24**
 - `03` AFB II · _Modellieren_ · Von 20 Bällen sind 4 rot. / Gib an, welcher Anteil das ist. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 4⁄5 (sach-frage-verfehlt), 5⁄1 (bruch-vertauscht).
 - `04` AFB I · _Modellieren (+ Kommunizieren)_ · Der Kreis zeigt eine Stunde. / Gefärbt sind 35 min. / Gib das als Anteil von 1 h an. / Kürze vollständig. _(Bild: Bruchbild: Kreis mit 12 Teilen, 7 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄12**. Typische Fehler: 35⁄100 (zeit-zehnersystem).
 - `05` AFB II · _Modellieren_ · Jonas hat 5⁄6 eines Buches gelesen. / Das sind 75 Seiten. / Berechne, wie viele Seiten das Buch hat. Lösung: **90**. Typische Fehler: 15 (sach-schritt-vergessen), 450 (sach-schritt-vergessen).
@@ -923,7 +923,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Abstände von 0 bis 1. Das
   - ☐ 3⁄6
 - `04` AFB I · _Kommunizieren_ · Gib an, auf welche Zahl der Pfeil zeigt. / Schreibe die Zahl als Bruch. _(Bild: Zahlenstrahl 0 bis 1, Teilstriche alle 1⁄8, Pfeil auf 1⁄8)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄8**. Typische Fehler: 1⁄9 (bruchstrahl-striche), 7⁄8 (bruch-teil-zu-rest), 8⁄1 (bruch-vertauscht).
 - `05` AFB II · _Kommunizieren_ · Gib an, auf welche Zahl der Pfeil zeigt. / Schreibe die Zahl als Bruch. / Kürze so weit wie möglich. _(Bild: Zahlenstrahl 0 bis 1, Teilstriche alle 1⁄4, Pfeil auf 2⁄4)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 2⁄5 (bruchstrahl-striche), 4⁄2 (bruch-vertauscht).
-- `06` AFB I · _Kommunizieren_ · Der Pfeil zeigt auf einen Bruch. / Ergänze die fehlenden Zahlen. / Der Zähler heißt ▢. / Der Nenner heißt ▢. _(Bild: Zahlenstrahl 0 bis 1, Teilstriche alle 1⁄5, Pfeil auf 4⁄5)_ Lösung: a = **4**, b = **5**
+- `06` AFB I · _Kommunizieren_ · Der Pfeil zeigt auf einen Bruch. / Trage die fehlenden Zahlen ein. / Der Zähler heißt ▢. / Der Nenner heißt ▢. _(Bild: Zahlenstrahl 0 bis 1, Teilstriche alle 1⁄5, Pfeil auf 4⁄5)_ Lösung: a = **4**, b = **5**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -1030,7 +1030,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Teile sind gleich groß. Zähle n
   - ☐ 1⁄7
   - ☐ 3⁄14
   - ☑ 3⁄7
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 6⁄7 gefärbt. / Davon nimmst du 4⁄7 weg. / Ergänze die fehlende Zahl. / 6⁄7 − 4⁄7 = ▢⁄7 _(Bild: Bruchbild: Streifen mit 7 Teilen, 6 gefärbt)_ Lösung: a = **2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 6⁄7 gefärbt. / Davon nimmst du 4⁄7 weg. / Trage die fehlende Zahl ein. / 6⁄7 − 4⁄7 = ▢⁄7 _(Bild: Bruchbild: Streifen mit 7 Teilen, 6 gefärbt)_ Lösung: a = **2**
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Akku ist zu 8⁄10 voll. / Ali spielt und verbraucht 7⁄10 vom ganzen Akku. / Berechne, wie voll der Akku jetzt ist. _(Bild: Bruchbild: undefined mit 10 Teilen, 8 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄10**. Typische Fehler: 15⁄10 (sub-addiert), 7⁄10 (sach-frage-verfehlt), 2⁄10 (sach-frage-verfehlt).
 - `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreis A zeigt 1⁄6. / Kreis B zeigt 2⁄6. / Rechne 1⁄6 + 2⁄6. / Kürze das Ergebnis. _(Bild: Bruchbild: A: Kreis mit 6 Teilen, 1 gefärbt; B: Kreis mit 6 Teilen, 2 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 3⁄12 (bruch-add-zaehler-nenner), 1⁄6 (add-subtrahiert).
 
@@ -1040,7 +1040,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit den Zählern. Der Nenner b
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 9⁄14 + 3⁄14. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **6⁄7**. Typische Fehler: 12⁄28 (bruch-add-zaehler-nenner).
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 11⁄12 gefärbt. / Rechne 11⁄12 − 5⁄12. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: Streifen mit 12 Teilen, 11 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 16⁄12 (sub-addiert), 1⁄12 (bruch-teil-zu-rest).
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 7⁄8 gefärbt. / Ergänze den fehlenden Zähler. / 3⁄8 + ▢⁄8 = 7⁄8 _(Bild: Bruchbild: Streifen mit 8 Teilen, 7 gefärbt)_ Lösung: a = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 7⁄8 gefärbt. / Trage den fehlenden Zähler ein. / 3⁄8 + ▢⁄8 = 7⁄8 _(Bild: Bruchbild: Streifen mit 8 Teilen, 7 gefärbt)_ Lösung: a = **4**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 5⁄9 + 1⁄9 + 2⁄9. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄9**. Typische Fehler: 8⁄27 (bruch-add-zaehler-nenner), 6⁄9 (sach-schritt-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Akku ist zu 9⁄10 voll. / Tom hört Musik und verbraucht 7⁄10 vom ganzen Akku. / Berechne, wie voll der Akku jetzt ist. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: undefined mit 10 Teilen, 9 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 16⁄10 (sub-addiert), 7⁄10 (sach-frage-verfehlt), 1⁄10 (sach-frage-verfehlt).
 - `06` AFB III · _Argumentieren_ · Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6 / Beurteile die Rechnung.
@@ -1159,7 +1159,7 @@ Baut auf: 6.2.1-A1 (Ich kann gleichnamige Brüche addieren und subtrahieren.), 6
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Teile sind verschieden groß. Mache zuerst aus den großen Teilen kleine Teile. *Beispiel:* 1⁄2 + 1⁄4 = 2⁄4 + 1⁄4 = 3⁄4. Aus einem Halben werden zwei Viertel. *Lösungsschritt:* Erweitere den Bruch mit dem kleineren Nenner. Rechne dann mit den Zählern.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄8. / Erweitere zuerst den ersten Bruch. / 1⁄2 + 1⁄8 = ▢⁄8 + 1⁄8 = ▢⁄8 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 8 Teilen, 1 gefärbt)_ Lösung: a = **4**, b = **5**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 1⁄2 gefärbt. / Jedes Teil wird in 2 gleich große Teile geteilt. / Ergänze die fehlende Zahl. / 1⁄2 = ▢⁄4 _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 1⁄2 gefärbt. / Jedes Teil wird in 2 gleich große Teile geteilt. / Trage die fehlende Zahl ein. / 1⁄2 = ▢⁄4 _(Bild: Bruchbild: Streifen mit 2 Teilen, 1 gefärbt)_ Lösung: a = **2**
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄4. / Erweitere zuerst den ersten Bruch. / 1⁄2 − 1⁄4 = ▢⁄4 − 1⁄4 = ▢⁄4 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 4 Teilen, 1 gefärbt)_ Lösung: a = **2**, b = **1**
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreis A zeigt 1⁄2. / Kreis B zeigt 1⁄4. / Kreuze an, wie viel 1⁄2 + 1⁄4 ist. _(Bild: Bruchbild: A: Kreis mit 2 Teilen, 1 gefärbt; B: Kreis mit 4 Teilen, 1 gefärbt)_
   - ☐ 2⁄4
@@ -1222,13 +1222,13 @@ Baut auf: 6.2.2-U1 (Ich kann ungleichnamige Brüche addieren und subtrahieren, w
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Erweitern heißt: Zähler und Nenner mit derselben Zahl malnehmen. *Beispiel:* 1⁄2 = 3⁄6, denn 1 · 3 = 3 und 2 · 3 = 6. *Lösungsschritt:* Überlege bei jedem Bruch: Mit welcher Zahl wurde der Nenner malgenommen?
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Ergänze die fehlenden Zahlen. / 1⁄2 = ▢⁄10 / 1⁄5 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Ergänze die fehlenden Zahlen. / 1⁄2 + 1⁄5 = ▢⁄10 + ▢⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**, c = **7**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Trage die fehlenden Zahlen ein. / 1⁄2 = ▢⁄10 / 1⁄5 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Trage die fehlenden Zahlen ein. / 1⁄2 + 1⁄5 = ▢⁄10 + ▢⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**, c = **7**
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreis A zeigt 1⁄3. / Kreis B zeigt 1⁄4. / Der gemeinsame Nenner ist 12. / Kreuze an, wie viel 1⁄3 + 1⁄4 ist. _(Bild: Bruchbild: A: Kreis mit 3 Teilen, 1 gefärbt; B: Kreis mit 4 Teilen, 1 gefärbt)_
   - ☑ 7⁄12
   - ☐ 2⁄7
   - ☐ 2⁄12
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Ergänze die fehlenden Zahlen. / 1⁄2 − 1⁄5 = ▢⁄10 − ▢⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**, c = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Streifen A zeigt 1⁄2. / Streifen B zeigt 1⁄5. / Der gemeinsame Nenner ist 10. / Trage die fehlenden Zahlen ein. / 1⁄2 − 1⁄5 = ▢⁄10 − ▢⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_ Lösung: a = **5**, b = **2**, c = **3**
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jonas trinkt 1⁄2 l Tee. / Ali trinkt 1⁄3 l Tee. / Der gemeinsame Nenner ist 6. / Berechne, wie viel beide zusammen trinken. _(Bild: Bruchbild: A: Kreis mit 2 Teilen, 1 gefärbt; B: Kreis mit 3 Teilen, 1 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄6 l**. Typische Fehler: 2⁄5 (bruch-add-zaehler-nenner), 2⁄6 (bruch-add-ungleichnamig).
 - `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreis A zeigt 1⁄2. / Kreis B zeigt 1⁄3. / Der gemeinsame Nenner ist 6. / Rechne 1⁄2 − 1⁄3. _(Bild: Bruchbild: A: Kreis mit 2 Teilen, 1 gefärbt; B: Kreis mit 3 Teilen, 1 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 5⁄6 (sub-addiert).
 
@@ -1290,7 +1290,7 @@ Baut auf: 6.2.1-A1 (Ich kann gleichnamige Brüche addieren und subtrahieren.)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruch wird mehrmals genommen. Zähle alle gefärbten Teile. *Beispiel:* 3 · 2⁄7 = 6⁄7, denn 3 · 2 = 6. Der Nenner bleibt 7. *Lösungsschritt:* Nimm nur den Zähler mal. Schreibe den Nenner ab.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Streifen zeigt 1⁄10. / Es sind 2 Streifen. / Ergänze die fehlende Zahl. / 2 · 1⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 10 Teilen, 1 gefärbt; B: Streifen mit 10 Teilen, 1 gefärbt)_ Lösung: a = **2**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Streifen zeigt 1⁄10. / Es sind 2 Streifen. / Trage die fehlende Zahl ein. / 2 · 1⁄10 = ▢⁄10 _(Bild: Bruchbild: A: Streifen mit 10 Teilen, 1 gefärbt; B: Streifen mit 10 Teilen, 1 gefärbt)_ Lösung: a = **2**
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Kreis zeigt 2⁄7. / Rechne 2 · 2⁄7. _(Bild: Bruchbild: A: Kreis mit 7 Teilen, 2 gefärbt; B: Kreis mit 7 Teilen, 2 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄7**. Typische Fehler: 4⁄14 (bruch-mal-nenner-mit).
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Streifen zeigt 1⁄5. / Kreuze an, wie viel 2 · 1⁄5 ist. _(Bild: Bruchbild: A: Streifen mit 5 Teilen, 1 gefärbt; B: Streifen mit 5 Teilen, 1 gefärbt)_
   - ☑ 2⁄5
@@ -1305,8 +1305,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bruch wird mehrmals genommen. Zä
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Nimm nur den Zähler mal. Der Nenner bleibt. Kürze am Ende. *Beispiel:* 4 · 3⁄10 = 12⁄10 = 6⁄5 = 1 1⁄5. *Lösungsschritt:* Schreibe zuerst das Ergebnis mit dem alten Nenner. Kürze dann und schreibe als gemischte Zahl.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 3 · 4⁄15. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 12⁄45 (bruch-mal-nenner-mit), 7⁄15 (1x1-addiert).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Kreis zeigt 4⁄5. / Es sind 3 Kreise. / Ergänze die fehlende Zahl. / 3 · 4⁄5 = ▢⁄5 _(Bild: Bruchbild: A: Kreis mit 5 Teilen, 4 gefärbt; B: Kreis mit 5 Teilen, 4 gefärbt; C: Kreis mit 5 Teilen, 4 gefärbt)_ Lösung: a = **12**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 3⁄8 gefärbt. / Ergänze die fehlende Zahl. / ▢ · 1⁄8 = 3⁄8 _(Bild: Bruchbild: Streifen mit 8 Teilen, 3 gefärbt)_ Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jeder Kreis zeigt 4⁄5. / Es sind 3 Kreise. / Trage die fehlende Zahl ein. / 3 · 4⁄5 = ▢⁄5 _(Bild: Bruchbild: A: Kreis mit 5 Teilen, 4 gefärbt; B: Kreis mit 5 Teilen, 4 gefärbt; C: Kreis mit 5 Teilen, 4 gefärbt)_ Lösung: a = **12**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 3⁄8 gefärbt. / Trage die fehlende Zahl ein. / ▢ · 1⁄8 = 3⁄8 _(Bild: Bruchbild: Streifen mit 8 Teilen, 3 gefärbt)_ Lösung: a = **3**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 4 · 7⁄12. / Kürze das Ergebnis vollständig. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2 1⁄3**. Typische Fehler: 28⁄48 (bruch-mal-nenner-mit), 16⁄11 (gemischt-umwandeln).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne 11⁄12 · 6. / Kürze das Ergebnis vollständig. _(Brucheingabe mit Feld für die Ganzen; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5 1⁄2**. Typische Fehler: 66⁄72 (bruch-mal-nenner-mit), 11⁄72 (bruch-mal-nenner-mit).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jeder Kreis zeigt 2⁄9. / Sara rechnet: 2 · 2⁄9 = 4⁄9 / Beurteile die Rechnung. _(Bild: Bruchbild: A: Kreis mit 9 Teilen, 2 gefärbt; B: Kreis mit 9 Teilen, 2 gefärbt)_
@@ -1366,7 +1366,7 @@ Baut auf: 6.2.3-V1 (Ich kann einen Bruch mit einer natürlichen Zahl multiplizie
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle alle gefärbten Teile. Aus vollen Kreisen werden Ganze. *Beispiel:* 2 · 3⁄4 = 6⁄4. Das ist ein Ganzes und 2⁄4, also 1 1⁄2. *Lösungsschritt:* Nimm den Zähler mal. Schreibe das Ergebnis dann als gemischte Zahl.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Jeder Kreis zeigt 4⁄5. / Es sind 2 Kreise. / Ergänze die fehlende Zahl. / 2 · 4⁄5 = ▢⁄5 _(Bild: Bruchbild: A: Kreis mit 5 Teilen, 4 gefärbt; B: Kreis mit 5 Teilen, 4 gefärbt)_ Lösung: a = **8**
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Jeder Kreis zeigt 4⁄5. / Es sind 2 Kreise. / Trage die fehlende Zahl ein. / 2 · 4⁄5 = ▢⁄5 _(Bild: Bruchbild: A: Kreis mit 5 Teilen, 4 gefärbt; B: Kreis mit 5 Teilen, 4 gefärbt)_ Lösung: a = **8**
 - `02` AFB I · _Modellieren (+ Kommunizieren)_ · Ole trinkt 3 Gläser Wasser. / In jedem Glas ist 1⁄2 l. / Kreuze an, wie viel Wasser das zusammen ist. _(Bild: Bruchbild: A: Streifen mit 2 Teilen, 1 gefärbt; B: Streifen mit 2 Teilen, 1 gefärbt; C: Streifen mit 2 Teilen, 1 gefärbt)_
   - ☑ 1 1⁄2 l
   - ☐ 2 l
@@ -1515,7 +1515,7 @@ Baut auf: 6.2.4-T1 (Ich kann einen Bruch durch eine natürliche Zahl dividieren.
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gerecht verteilen heißt teilen. Teile den Bruch durch die Anzahl. *Beispiel:* 6⁄8 Pizza für 3 Kinder: 6⁄8 : 3 = 2⁄8. Jedes Kind bekommt 2⁄8 Pizza. *Lösungsschritt:* Teile den Zähler. Geht das nicht, dann nimm den Nenner mal.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Auf dem Teller liegt 6⁄7 Pizza. / 3 Kinder teilen gerecht. / Ergänze die fehlende Zahl. / 6⁄7 : 3 = ▢⁄7 _(Bild: Bruchbild: Kreis mit 7 Teilen, 6 gefärbt)_ Lösung: a = **2**
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Auf dem Teller liegt 6⁄7 Pizza. / 3 Kinder teilen gerecht. / Trage die fehlende Zahl ein. / 6⁄7 : 3 = ▢⁄7 _(Bild: Bruchbild: Kreis mit 7 Teilen, 6 gefärbt)_ Lösung: a = **2**
 - `02` AFB I · _Modellieren (+ Kommunizieren)_ · Auf dem Teller liegt 1⁄3 Torte. / 3 Kinder teilen gerecht. / Berechne, wie viel Torte jedes Kind bekommt. _(Bild: Bruchbild: Kreis mit 3 Teilen, 1 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄9**. Typische Fehler: 3⁄3 (bruch-teilen-nenner-geteilt), 1⁄6 (1x1-addiert).
 - `03` AFB I · _Modellieren (+ Kommunizieren)_ · Im Krug ist 3⁄10 l Saft. / Er wird auf 3 Gläser gleich verteilt. / Kreuze an, wie viel Saft in jedem Glas ist. _(Bild: Bruchbild: Streifen mit 10 Teilen, 3 gefärbt)_
   - ☐ 6⁄10 l
@@ -1598,8 +1598,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Rechteck hat so viele Felder wie 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähler mal Zähler und Nenner mal Nenner. Kürze am Ende. *Beispiel:* 3⁄4 · 2⁄5 = 6⁄20 = 3⁄10. *Lösungsschritt:* Schreibe zuerst das Ergebnis ohne Kürzen. Kürze dann so weit wie möglich.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gefärbt sind 2⁄3 vom Rechteck. / Kräftig gefärbt ist 1⁄4 davon. / Rechne 1⁄4 · 2⁄3. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: Rechteck 4 × 3 mit 12 Teilen, 2 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 3⁄7 (bruch-mal-wie-plus), 2⁄4 (bruch-mal-wie-plus).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gefärbt sind 3⁄4 vom Rechteck. / Kräftig gefärbt sind 4⁄5 davon. / Ergänze die fehlenden Zahlen. / 4⁄5 · 3⁄4 = ▢⁄▢ _(Bild: Bruchbild: Rechteck 5 × 4 mit 20 Teilen, 12 gefärbt)_ Lösung: a = **12**, b = **20**
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze den fehlenden Zähler. / 3⁄4 · ▢⁄5 = 9⁄20 Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gefärbt sind 3⁄4 vom Rechteck. / Kräftig gefärbt sind 4⁄5 davon. / Trage die fehlenden Zahlen ein. / 4⁄5 · 3⁄4 = ▢⁄▢ _(Bild: Bruchbild: Rechteck 5 × 4 mit 20 Teilen, 12 gefärbt)_ Lösung: a = **12**, b = **20**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Trage den fehlenden Zähler ein. / 3⁄4 · ▢⁄5 = 9⁄20 Lösung: a = **3**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 4⁄5 · 5⁄6. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 9⁄11 (bruch-mal-wie-plus), 20⁄6 (bruch-mal-wie-plus).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne 1⁄3 · 4⁄5 · 3⁄4. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 8⁄12 (bruch-mal-wie-plus), 4⁄15 (sach-schritt-vergessen).
 - `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Gefärbt ist 1⁄4 vom Rechteck. / Kräftig gefärbt ist 1⁄4 davon. / Mara rechnet: 1⁄4 · 1⁄4 = 1⁄4 / Beurteile die Rechnung. _(Bild: Bruchbild: Rechteck 4 × 4 mit 16 Teilen, 1 gefärbt)_
@@ -1674,7 +1674,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Wort „von“ bedeutet mal. *Bei
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Wort „davon“ bedeutet mal. Kürze am Ende. *Beispiel:* 2⁄3 von 3⁄4 l sind 2⁄3 · 3⁄4 l = 6⁄12 l = 1⁄2 l. *Lösungsschritt:* Schreibe die Malaufgabe auf. Kürze vor oder nach dem Malnehmen.
 
 - `01` AFB I · _Modellieren (+ Kommunizieren)_ · Im Krug ist 1⁄3 l Milch. / Jonas braucht 3⁄4 davon. / Berechne, wie viel Liter Jonas braucht. / Kürze das Ergebnis vollständig. _(Bild: Bruchbild: Rechteck 4 × 3 mit 12 Teilen, 3 gefärbt)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4 l**. Typische Fehler: 4⁄7 (bruch-mal-wie-plus), 1⁄3 (sach-frage-verfehlt).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Gefärbt sind 2⁄3 vom Rechteck. / Kräftig gefärbt sind 4⁄5 davon. / Ergänze die fehlenden Zahlen. / 4⁄5 von 2⁄3 ist ▢⁄▢. _(Bild: Bruchbild: Rechteck 5 × 3 mit 15 Teilen, 8 gefärbt)_ Lösung: a = **8**, b = **15**
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Gefärbt sind 2⁄3 vom Rechteck. / Kräftig gefärbt sind 4⁄5 davon. / Trage die fehlenden Zahlen ein. / 4⁄5 von 2⁄3 ist ▢⁄▢. _(Bild: Bruchbild: Rechteck 5 × 3 mit 15 Teilen, 8 gefärbt)_ Lösung: a = **8**, b = **15**
 - `03` AFB II · _Modellieren_ · Der Schulweg von Lena ist 3⁄4 km lang. / 2⁄3 davon fährt Lena mit dem Bus. / Berechne, wie viele Kilometer das sind. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2 km**. Typische Fehler: 5⁄7 (bruch-mal-wie-plus), 1⁄4 (sach-frage-verfehlt).
 - `04` AFB I · _Modellieren_ · Das Training dauert 3⁄4 h. / 2⁄5 davon ist Aufwärmen. / Berechne, wie lange das Aufwärmen dauert. / Gib das Ergebnis als Bruchteil einer Stunde an. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄10 h**. Typische Fehler: 5⁄9 (bruch-mal-wie-plus), 9⁄20 (sach-frage-verfehlt).
 - `05` AFB II · _Modellieren_ · Vom Kuchen ist noch 2⁄3 da. / Die Gäste essen 1⁄2 davon. / Gib an, welcher Bruchteil vom ganzen Kuchen übrig bleibt. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 1⁄2 (sach-falsche-rechnung).
@@ -1905,7 +1905,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Punkt vor Strich: Rechne zuerst die M
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne 1⁄2 · 1⁄5 + 7⁄10. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 9⁄20 (punkt-vor-strich), 1⁄10 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 5⁄6 gefärbt. / Rechne zuerst die Malaufgabe. / 5⁄6 − 1⁄2 · 1⁄3 = 5⁄6 − ▢⁄6 = ▢⁄6 _(Bild: Bruchbild: Streifen mit 6 Teilen, 5 gefärbt)_ Lösung: a = **1**, b = **4**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Kreis zeigt 1⁄4. / 3 Kinder essen je 1⁄4 Pizza. / Ein Kind isst 1⁄2 Pizza. / Kreuze an, welche Rechnung dazu passt. _(Bild: Bruchbild: Kreis mit 4 Teilen, 1 gefärbt)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Kreis zeigt 1⁄4. / 3 Kinder essen je 1⁄4 Pizza. / Ein Kind isst 1⁄2 Pizza. / Kreuze an, welche Rechnung dazupasst. _(Bild: Bruchbild: Kreis mit 4 Teilen, 1 gefärbt)_
   - ☐ 3 + 1⁄4 + 1⁄2
   - ☑ 3 · 1⁄4 + 1⁄2
   - ☐ 3 · (1⁄4 + 1⁄2)
@@ -1981,7 +1981,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Klammer kommt zuerst. Kürze am E
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne (2⁄3 + 1⁄12) · 1⁄3. / Kürze das Ergebnis vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 25⁄36 (klammer-ignoriert), 3⁄4 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Streifen ist 4⁄5 gefärbt. / Rechne zuerst die Klammer. / (4⁄5 − 3⁄5) · 1⁄2 = ▢⁄5 · 1⁄2 = ▢⁄10 _(Bild: Bruchbild: Streifen mit 5 Teilen, 4 gefärbt)_ Lösung: a = **1**, b = **1**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Kreis zeigt 1⁄8. / Jedes Kind isst 1⁄8 Pizza mit Salami und 1⁄4 Pizza mit Käse. / Es sind 3 Kinder. / Kreuze an, welche Rechnung dazu passt. _(Bild: Bruchbild: Kreis mit 8 Teilen, 1 gefärbt)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Kreis zeigt 1⁄8. / Jedes Kind isst 1⁄8 Pizza mit Salami und 1⁄4 Pizza mit Käse. / Es sind 3 Kinder. / Kreuze an, welche Rechnung dazupasst. _(Bild: Bruchbild: Kreis mit 8 Teilen, 1 gefärbt)_
   - ☐ 3 + 1⁄8 + 1⁄4
   - ☑ 3 · (1⁄8 + 1⁄4)
   - ☐ 3 · 1⁄8 + 1⁄4

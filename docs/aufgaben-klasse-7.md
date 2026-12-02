@@ -19,7 +19,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Unter der Null sind die Temperaturen 
 - `01` AFB I · _Kommunizieren_ · Schau auf das Thermometer. / Berechne, wie viel Grad Celsius es sind. _(Bild: Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: −5 °C)_ Lösung: **−5 °C**. Typische Fehler: 5 (vorzeichen-vergessen).
 - `02` AFB I · _Kommunizieren_ · Schau auf die Zahlengerade. / Gib an, auf welche Zahl der Pfeil zeigt. _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Pfeil auf −3)_ Lösung: **−3**. Typische Fehler: 3 (vorzeichen-vergessen).
 - `03` AFB I · _Kommunizieren_ · Markiere −3 an der Zahlengeraden. _(Zahlenstrahl −10 bis 10, Teilstriche alle 1; antippen)_ Lösung: **−3**. Typische Fehler: 3 (vorzeichen-vergessen).
-- `04` AFB I · _Kommunizieren_ · Es sind 8 Grad unter null. / Kreuze an, welche Zahl dazu passt. _(Bild: Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: −8 °C)_
+- `04` AFB I · _Kommunizieren_ · Es sind 8 Grad unter null. / Kreuze an, welche Zahl dazupasst. _(Bild: Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: −8 °C)_
   - ☑ −8 °C
   - ☐ 8 °C
   - ☐ 0 °C
@@ -434,7 +434,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Schritt nach rechts macht die Zah
   - ☑ Stimmt. / −20 − 25 = −45.
   - ☐ Falsch. / Richtig ist: −20 − 25 = 5.
   - ☐ Falsch. / Richtig ist: −20 − 25 = 45.
-- `06` AFB III · _Kommunizieren_ · Der Weg startet bei −1,4. / Erst geht er 1,2 nach rechts. / Ergänze die fehlenden Zahlen. / Dann ist er bei ▢. / Danach geht er 0,9 nach links. / Jetzt ist er bei ▢. _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,4)_ Lösung: a = **−0,2**, b = **−1,1**
+- `06` AFB III · _Kommunizieren_ · Der Weg startet bei −1,4. / Erst geht er 1,2 nach rechts. / Trage die fehlenden Zahlen ein. / Dann ist er bei ▢. / Danach geht er 0,9 nach links. / Jetzt ist er bei ▢. _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,4)_ Lösung: a = **−0,2**, b = **−1,1**
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
@@ -489,7 +489,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Vorzeichen: Abstände zur Nul
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne: (−38) + (−20) Lösung: **−58**. Typische Fehler: 58 (vorzeichen-vergessen), −18 (richtung-vertauscht).
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Fülle die Zahlenmauer aus. / Jeder Stein ist die Summe der beiden Steine darunter. _(Zahlenmauer, von oben nach unten; fett = Eingabefeld)_ **−4** / −11 · **7** / −39 · **28** · −21
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lena hat 48 € Schulden auf dem Konto. / Lena zahlt 38 € ein. / Berechne, wie hoch der Kontostand jetzt ist. Lösung: **−10 €**. Typische Fehler: 10 (vorzeichen-vergessen), 86 (betraege-addiert), −86 (betraege-addiert).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / −35 + ▢ = 30 _(Bild: Zahlengerade −50 bis 50, Teilstriche alle 5, Startpunkt −35, Sprünge −35 nach 30 (?))_ Lösung: a = **65**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / −35 + ▢ = 30 _(Bild: Zahlengerade −50 bis 50, Teilstriche alle 5, Startpunkt −35, Sprünge −35 nach 30 (?))_ Lösung: a = **65**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Summe von zwei Zahlen ist −24. / Die eine Zahl ist 23. / Gib an, wie die andere Zahl heißt. Lösung: **−47**. Typische Fehler: −1 (richtung-vertauscht), 47 (vorzeichen-vergessen).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -544,7 +544,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe einen Sprung nach dem anderen. *
   - ☐ 3 + 6 = −3
   - ☑ −7 + 4 = −3
   - ☐ 7 + 4 = −3
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / −5 + ▢ = 1 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −5, Sprünge −5 nach 1 (?))_ Lösung: a = **6**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / −5 + ▢ = 1 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −5, Sprünge −5 nach 1 (?))_ Lösung: a = **6**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -554,7 +554,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Dezimalzahlen addierst du wie ganze Z
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne: (−4,8) + (−2,3) Lösung: **−7,1**. Typische Fehler: 7,1 (vorzeichen-vergessen), −2,5 (richtung-vertauscht).
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Fülle die Zahlenmauer aus. / Jeder Stein ist die Summe der beiden Steine darunter. _(Zahlenmauer, von oben nach unten; fett = Eingabefeld)_ **0,3** / **0,1** · **0,2** / −1,2 · 1,3 · −1,1
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · In Oslo sind es morgens −1,7 °C. / Bis mittags steigt die Temperatur um 8,4 Grad. / Berechne, wie warm es mittags ist. Lösung: **6,7 °C**. Typische Fehler: −6,7 (vorzeichen-vergessen), 10,1 (betraege-addiert), −10,1 (betraege-addiert).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / −1,4 + ▢ = 0,2 _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,4, Sprünge −1,4 nach 0,2 (?))_ Lösung: a = **1,6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / −1,4 + ▢ = 0,2 _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,4, Sprünge −1,4 nach 0,2 (?))_ Lösung: a = **1,6**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Summe von zwei Zahlen ist −2,2. / Die eine Zahl ist 3,3. / Gib an, wie die andere Zahl heißt. Lösung: **−5,5**. Typische Fehler: 1,1 (richtung-vertauscht), 5,5 (vorzeichen-vergessen).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -669,7 +669,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe einen Sprung nach dem anderen na
   - ☐ −10 − 6 = −4
   - ☑ 4 − 8 = −4
   - ☐ 8 − 4 = −4
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / 1 − ▢ = −1 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 1, Sprünge 1 nach −1 (?))_ Lösung: a = **2**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / 1 − ▢ = −1 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 1, Sprünge 1 nach −1 (?))_ Lösung: a = **2**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -679,7 +679,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine positive Zahl subtrahieren heiß
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Rechne: (−1,3) − (−1,5) _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt −1,3, Sprünge −1,3 nach 0,2 (+1,5))_ Lösung: **0,2**. Typische Fehler: −2,8 (minus-minus-uebersehen), −0,2 (vorzeichen-vergessen).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Plusaufgabe und rechne. / (−1,5) − (−2,7) = (−1,5) + ▢ = ▢ Lösung: a = **2,7**, b = **1,2**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Abends sind es 3,8 °C. / In der Nacht fällt die Temperatur um 7,2 Grad. / Berechne, wie kalt es in der Nacht ist. Lösung: **−3,4 °C**. Typische Fehler: 11 (richtung-vertauscht), 3,4 (vorzeichen-vergessen), −11 (betraege-addiert).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / 0,9 − ▢ = −1,6 _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt 0,9, Sprünge 0,9 nach −1,6 (?))_ Lösung: a = **2,5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / 0,9 − ▢ = −1,6 _(Bild: Zahlengerade −2 bis 2, Teilstriche alle 0,1, Startpunkt 0,9, Sprünge 0,9 nach −1,6 (?))_ Lösung: a = **2,5**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Von einer Zahl werden 2,6 subtrahiert. / Das Ergebnis ist −3,3. / Gib an, wie die Zahl heißt. Lösung: **−0,7**. Typische Fehler: −5,9 (richtung-vertauscht), 0,7 (vorzeichen-vergessen).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -728,7 +728,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Plus und Minus wird Minus. Minus und 
   - ☐ 6 + (−12) = 6 + 12
   - ☐ 6 + (−12) = −6 − 12
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und rechne. / −4 − (−8) = −4 + ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −4, Sprünge −4 nach 4 (+8))_ Lösung: a = **8**, b = **4**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze das fehlende Rechenzeichen. / 1 − (−4) = 1 ▢ 4 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 1, Sprünge 1 nach 5 (+4))_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Trage das fehlende Rechenzeichen ein. / 1 − (−4) = 1 ▢ 4 _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 1, Sprünge 1 nach 5 (+4))_
   - ☑ +
   - ☐ −
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer und rechne. / −1 + (−3) = −1 − ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −1, Sprünge −1 nach −4 (−3))_ Lösung: a = **3**, b = **−4**
@@ -798,9 +798,9 @@ Baut auf: 7.1.5-R1 (Ich kann Klammern auflösen und Rechenzeichen und Vorzeichen
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zahlen dürfen die Plätze tauschen. Jede Zahl nimmt ihr Zeichen mit. *Beispiel:* −4 + 9 = 9 − 4 = 5. *Lösungsschritt:* Unterstreiche jede Zahl zusammen mit dem Zeichen davor. Tausche dann die Stücke.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlen dürfen die Plätze tauschen. / Ergänze die fehlenden Zahlen. / −7 + 9 = 9 − ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −7, Sprünge −7 nach 2 (+9))_ Lösung: a = **7**, b = **2**
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Zahl und ihre Gegenzahl ergeben zusammen null. / Ergänze die fehlende Zahl. / 6 + 2 − 6 = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 6, Sprünge 6 nach 8 (+2), 8 nach 2 (−6))_ Lösung: a = **2**
-- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Zahl und ihre Gegenzahl ergeben zusammen null. / Ergänze die fehlenden Zahlen. / −6 + 3 + 6 = 3 + ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −6, Sprünge −6 nach −3 (+3), −3 nach 3 (+6))_ Lösung: a = **0**, b = **3**
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlen dürfen die Plätze tauschen. / Trage die fehlenden Zahlen ein. / −7 + 9 = 9 − ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −7, Sprünge −7 nach 2 (+9))_ Lösung: a = **7**, b = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Zahl und ihre Gegenzahl ergeben zusammen null. / Trage die fehlende Zahl ein. / 6 + 2 − 6 = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 6, Sprünge 6 nach 8 (+2), 8 nach 2 (−6))_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Zahl und ihre Gegenzahl ergeben zusammen null. / Trage die fehlenden Zahlen ein. / −6 + 3 + 6 = 3 + ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −6, Sprünge −6 nach −3 (+3), −3 nach 3 (+6))_ Lösung: a = **0**, b = **3**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlen tauschen die Plätze. / Kreuze die richtige Zeile an. _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt −5, Sprünge −5 nach 3 (+8))_
   - ☐ −5 + 8 = −8 + 5
   - ☐ −5 + 8 = 5 − 8
@@ -956,7 +956,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Malnehmen heißt: mehrmals denselben 
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne: (−0,7) · 7 Lösung: **−4,9**. Typische Fehler: 4,9 (vorzeichen-vergessen), 6,3 (1x1-addiert).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne: (−2,5) · (−3) Lösung: **7,5**. Typische Fehler: −7,5 (minus-mal-minus), −5,5 (1x1-addiert).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jetzt sind es 0 °C. / Die Temperatur sinkt jede Stunde um 0,5 Grad. / Berechne, wie kalt es nach 6 Stunden ist. _(Bild: Thermometer von −10 °C bis 10 °C, Striche alle 1 Grad: jetzt 0 °C)_ Lösung: **−3 °C**. Typische Fehler: 3 (vorzeichen-vergessen).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / 5 · (▢) = −1,5 _(Bild: Zahlengerade −4 bis 0, Teilstriche alle 0,1, Startpunkt 0, Sprünge 0 nach −0,3 (?), −0,3 nach −0,6 (?), −0,6 nach −0,9 (?), −0,9 nach −1,2 (?), −1,2 nach −1,5 (?))_ Lösung: a = **−0,3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / 5 · (▢) = −1,5 _(Bild: Zahlengerade −4 bis 0, Teilstriche alle 0,1, Startpunkt 0, Sprünge 0 nach −0,3 (?), −0,3 nach −0,6 (?), −0,6 nach −0,9 (?), −0,9 nach −1,2 (?), −1,2 nach −1,5 (?))_ Lösung: a = **−0,3**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ich denke mir eine Zahl. / Ich nehme sie mit −3 mal und addiere 1,8. / Ich erhalte −16,2. / Gib an, wie meine Zahl heißt. Lösung: **6**. Typische Fehler: −6 (vorzeichen-division).
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -1002,7 +1002,7 @@ Baut auf: 7.1.6-P1 (Ich kann ganze Zahlen multiplizieren.), 5.4.1-K2 (Ich kann G
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Teilen heißt: Der Weg wird in gleich lange Sprünge aufgeteilt. *Beispiel:* (−12) : 3 = −4. Der Weg bis −12 besteht aus 3 Sprüngen von je 4 nach links. *Lösungsschritt:* Zähle die Striche unter einem Bogen. Der Sprung geht nach links, also ist er negativ.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Rechne: (−20) : 4 _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −5 (?), −5 nach −10 (?), −10 nach −15 (?), −15 nach −20 (?))_ Lösung: **−5**. Typische Fehler: 5 (vorzeichen-division), −80 (div-falsche-rechenart), −24 (div-falsche-rechenart).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Malaufgabe hilft dir. / Ergänze die fehlenden Zahlen. / 3 · (▢) = −9 / Also ist (−9) : 3 = ▢ _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −3 (?), −3 nach −6 (?), −6 nach −9 (?))_ Lösung: a = **−3**, b = **−3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Malaufgabe hilft dir. / Trage die fehlenden Zahlen ein. / 3 · (▢) = −9 / Also ist (−9) : 3 = ▢ _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −3 (?), −3 nach −6 (?), −6 nach −9 (?))_ Lösung: a = **−3**, b = **−3**
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · 2 Kinder haben zusammen 8 € Schulden. / Sie teilen die Schulden gerecht auf. / Berechne, wie hoch der Kontostand von jedem Kind ist. _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (?), −4 nach −8 (?))_ Lösung: **−4 €**. Typische Fehler: 4 (vorzeichen-division), −6 (div-falsche-rechenart).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Berechne, wie oft der Sprung −3 in den Weg bis −9 passt. / Rechne: (−9) : (−3) _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −3 (−3), −3 nach −6 (−3), −6 nach −9 (−3))_ Lösung: **3**. Typische Fehler: −3 (vorzeichen-division), 27 (div-falsche-rechenart), −6 (div-falsche-rechenart).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Kreuze an, welche Rechnung zum Bild passt. _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −3 (?), −3 nach −6 (?), −6 nach −9 (?), −9 nach −12 (?))_
@@ -1074,7 +1074,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die gleichen Sprünge bis zum 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Gib an, wie viele Sprünge es sind. / (−8) : ▢ = −4 _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (−4), −4 nach −8 (−4))_ Lösung: a = **2**
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Taucher sinkt in 3 Minuten auf −15 m. / Er sinkt in jeder Minute gleich viel. / Gib an, bei welcher Höhe er nach 1 Minute ist. _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −5 (?), −5 nach −10 (?), −10 nach −15 (?))_ Lösung: **−5 m**. Typische Fehler: 5 (vorzeichen-division), −12 (div-falsche-rechenart).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Rechne: (−18) : 2 _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −9 (?), −9 nach −18 (?))_ Lösung: **−9**. Typische Fehler: 9 (vorzeichen-division), −36 (div-falsche-rechenart), −20 (div-falsche-rechenart).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Ergänze die fehlende Zahl. / (▢) : 3 = −4 _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (−4), −4 nach −8 (−4), −8 nach −12 (−4))_ Lösung: a = **−12**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf die Zahlengerade. / Trage die fehlende Zahl ein. / (▢) : 3 = −4 _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (−4), −4 nach −8 (−4), −8 nach −12 (−4))_ Lösung: a = **−12**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schau auf die Punkte an der Zahlengeraden. / Kreuze die richtige Rechnung an. _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Punkte bei −4, 4)_
   - ☑ (−8) : (−2) = 4
   - ☐ (−8) : 2 = 4
@@ -1207,7 +1207,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Was in der Klammer steht, rechnest du
   - ☐ 2 · (−3 + 4) = −3 + 2 · 4
   - ☐ 2 · (−3 + 4) = 2 · (−3) + 4
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Nimm jede Zahl in der Klammer mal −3. / (−3) · (4 + 2) = (−3) · 4 + (−3) · 2 = ▢ + (▢) = ▢ _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt −12, Sprünge −12 nach −18 (−6))_ Lösung: a = **−12**, b = **−6**, c = **−18**
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die fehlenden Zahlen. / 2 · (−5 + 1) = 2 · (−5) + ▢ · 1 = ▢ _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (−4), −4 nach −8 (−4))_ Lösung: a = **2**, b = **−8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Trage die fehlenden Zahlen ein. / 2 · (−5 + 1) = 2 · (−5) + ▢ · 1 = ▢ _(Bild: Zahlengerade −20 bis 0, Teilstriche alle 1, Startpunkt 0, Sprünge 0 nach −4 (−4), −4 nach −8 (−4))_ Lösung: a = **2**, b = **−8**
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Nimm jede Zahl in der Klammer mal 2. / 2 · (5 − 7) = 2 · 5 − 2 · 7 = ▢ − ▢ = ▢ _(Bild: Zahlengerade −10 bis 10, Teilstriche alle 1, Startpunkt 10, Sprünge 10 nach −4 (−14))_ Lösung: a = **10**, b = **14**, c = **−4**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
@@ -1289,7 +1289,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Temperaturunterschied geht über 
 - `02` AFB I · _Modellieren_ · Morgens sind es −4,1 °C. / Bis mittags steigt die Temperatur um 8,9 Grad. / Berechne, wie warm es mittags ist. Lösung: **4,8 °C**. Typische Fehler: −13 (richtung-vertauscht), −4,8 (vorzeichen-vergessen), 13 (betraege-addiert).
 - `03` AFB II · _Modellieren_ · Die Temperatur ist um 9 Grad gestiegen. / Das Thermometer zeigt die Temperatur jetzt. / Berechne, wie kalt es vorher war. _(Bild: Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: jetzt 4 °C)_ Lösung: **−5 °C**. Typische Fehler: 13 (richtung-vertauscht), 5 (vorzeichen-vergessen).
 - `04` AFB I · _Modellieren_ · Der tiefste Wert des Tages war −4,8 °C. / Der höchste Wert war 5,3 °C. / Gib an, wie groß der Temperaturunterschied ist. Lösung: **10,1 °C**. Typische Fehler: 0,5 (abstand-ueber-null), −0,5 (abstand-ueber-null), −10,1 (vorzeichen-vergessen).
-- `05` AFB II · _Modellieren_ · Um 6 Uhr sind es −2 °C. / Bis 12 Uhr steigt die Temperatur um 9 Grad. / Ergänze die fehlenden Zahlen. / Um 12 Uhr sind es ▢ °C. / Bis 22 Uhr fällt sie um 8 Grad. / Um 22 Uhr sind es ▢ °C. _(Bild: Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: 6 Uhr −2 °C)_ Lösung: a = **7**, b = **−1**
+- `05` AFB II · _Modellieren_ · Um 6 Uhr sind es −2 °C. / Bis 12 Uhr steigt die Temperatur um 9 Grad. / Trage die fehlenden Zahlen ein. / Um 12 Uhr sind es ▢ °C. / Bis 22 Uhr fällt sie um 8 Grad. / Um 22 Uhr sind es ▢ °C. _(Bild: Thermometer von −20 °C bis 20 °C, Striche alle 1 Grad: 6 Uhr −2 °C)_ Lösung: a = **7**, b = **−1**
 - `06` AFB III · _Modellieren_ · Morgens sind es −10 °C, mittags sind es 16 °C. / Die Temperatur steigt gleichmäßig. / Gib an, welche Temperatur nach der halben Zeit erreicht ist. Lösung: **3 °C**. Typische Fehler: 13 (abstand-ueber-null), −3 (vorzeichen-vergessen), 6 (sach-schritt-vergessen).
 
 ### M · Mittleres Niveau (Realschulabschluss)
