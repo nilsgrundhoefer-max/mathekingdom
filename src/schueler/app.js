@@ -16,6 +16,8 @@ import { wappenBild, wappenVoll, regionMap, muenze, siegel, gabeSiegel, kroneBil
 import { aufgabenBild } from './aufgabenbilder.js';
 import { kartenBild } from './koerperbilder.js';
 import { streifenFaerbenEingabe, streifenFaerbenLoesungBild, streifenFaerbenLoesung } from './datenbilder6.js';
+import { boxplotEingabe, boxplotLoesungBild } from './datenbilder8.js';
+import { leseBoxplot, boxplotLoesung } from './daten.js';
 import { strichlisteEingabe, zeichnenEingabe, zeichnenLoesung, urlisteBild, datenTabelle, striche, buendle } from './datenbilder.js';
 import { ordnenEingabe, liesOrdnung, zeichenEingabe, gliedereEingabe, gliedere, tafelBild, mitVorzeichen, abKlasse7, vorzeichenKnopf } from './zahlenbilder.js';
 import { gitterEingabe, gitterLoesungBild } from './geobilder.js';
@@ -1400,6 +1402,8 @@ export function eingabefelder(auf, a, gesperrt) {
     case 'faerben': return faerbenEingabe(auf, letzte, gesperrt);
     // Klasse 6, Kapitel 8 (ADR 0058): Streifendiagramm durch Färben von Kästchen erstellen.
     case 'streifenfaerben': return streifenFaerbenEingabe(auf, letzte, gesperrt);
+    // Klasse 8, Kapitel 7 (ADR 0077): Boxplot an der Skala setzen.
+    case 'boxplot': return boxplotEingabe(auf, letzte, gesperrt);
     case 'periode': return periodeEingabe(auf, letzte, gesperrt);
     // Klasse 7, Kapitel 3 (ADR 0061): Term frei eintippen, mit Tastenleiste.
     case 'term': return termEingabe(auf, letzte, gesperrt);
@@ -1435,6 +1439,8 @@ function liesEingabe(auf, formular) {
     case 'bruch': return liesBruch(auf, formular);
     case 'faerben': { const v = feld('faerben'); return { eingabe: v, leer: v === '' }; }
     case 'streifenfaerben': { const v = feld('streifenfaerben'); return { eingabe: v, leer: !/\d/.test(v) }; }
+    // Boxplot: leer, solange noch nicht alle fünf Striche gesetzt sind.
+    case 'boxplot': { const v = feld('boxplot'); return { eingabe: v, leer: leseBoxplot(v).some((x) => x == null) }; }
     case 'periode': return liesPeriode(formular);
     case 'term': return liesTermEingabe(formular);
     case 'gleichung': return liesGleichungEingabe(auf, formular);
@@ -1447,7 +1453,7 @@ function liesEingabe(auf, formular) {
 function pruefe(formular, sicher = null) {
   const a = z.ansicht, auf = a.aufgabe;
   const { eingabe, leer } = liesEingabe(auf, formular);
-  if (leer) { a.hinweis = ['gitter', 'zeichnen', 'winkel', 'faerben', 'streifenfaerben', 'zahlenstrahl'].includes(auf.format) ? 'Da fehlt noch etwas. Tippe oder zeichne erst deine Lösung ins Bild, bevor du prüfst.' : auf.format === 'auswahl' ? 'Da fehlt noch etwas. Kreuze erst eine Antwort an, bevor du prüfst.' : 'Da fehlt noch etwas. Fülle alles aus, bevor du prüfst.'; return maleMitEntwurf(eingabe); }
+  if (leer) { a.hinweis = auf.format === 'boxplot' ? 'Da fehlt noch etwas. Setze erst alle fünf Striche, bevor du prüfst.' : ['gitter', 'zeichnen', 'winkel', 'faerben', 'streifenfaerben', 'zahlenstrahl'].includes(auf.format) ? 'Da fehlt noch etwas. Tippe oder zeichne erst deine Lösung ins Bild, bevor du prüfst.' : auf.format === 'auswahl' ? 'Da fehlt noch etwas. Kreuze erst eine Antwort an, bevor du prüfst.' : 'Da fehlt noch etwas. Fülle alles aus, bevor du prüfst.'; return maleMitEntwurf(eingabe); }
   if (a.versuch === 0 && sicher != null) a.sicher = sicher;
   const ergebnis = L.pruefeAntwort(auf, eingabe);
   // Klasse 6 (ADR 0037): Der Wert stimmt, aber der Bruch ist noch nicht gekürzt oder keine gemischte Zahl. Das ist „fast richtig“ und kostet keinen Versuch.
@@ -1575,6 +1581,7 @@ function loesungstext(auf) {
     case 'bruch': return `${bruchLoesung(auf)}${auf.einheit ? ` ${auf.einheit}` : ''}`;
     case 'faerben': return faerbenLoesung(auf);
     case 'streifenfaerben': return streifenFaerbenLoesung(auf);
+    case 'boxplot': return boxplotLoesung(auf);
     case 'periode': return String(auf.loesung);
     // Klasse 7, Kapitel 3 (ADR 0061): Beim Aufstellen zählt jeder gleichwertige Term, die Lösung ist dann ein Beispiel.
     case 'term': return `${auf.form === 'frei' ? 'zum Beispiel ' : ''}${auf.loesung}`;
@@ -1651,6 +1658,7 @@ export function loesungsbild(auf) {
   if (auf.format === 'winkel') return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, winkelLoesungBild(auf));
   if (auf.format === 'faerben') return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, faerbenLoesungBild(auf));
   if (auf.format === 'streifenfaerben') return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, streifenFaerbenLoesungBild(auf));
+  if (auf.format === 'boxplot') return h('div', { class: 'bildrahmen loesungsbild', id: 'loesungsbild' }, boxplotLoesungBild(auf));
   // Klasse 6, Kapitel 7 (ADR 0050): die ausgefüllte Wertetabelle oder Dreisatztabelle.
   if (auf.tabelle?.art === 'werte' || auf.tabelle?.art === 'dreisatz') {
     const voll = (c) => (typeof c === 'object' && c !== null ? `${gliedere(auf.luecken[c.luecke].loesung)}${c.einheit ? ` ${c.einheit}` : ''}` : c);

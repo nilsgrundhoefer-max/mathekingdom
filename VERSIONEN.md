@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.94 vom 02.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein neues Kapitel: Daten. Du zählst Daten aus, bestimmst Kenngrößen wie den Modalwert und liest Säulen-, Kreis- und Liniendiagramme.
+- Du lernst, woran man ein Diagramm erkennt, das täuscht. Schau zuerst auf die Achse.
+- Neu sind Rangliste, Quartile und Boxplots. Einen Boxplot zeichnest du, indem du fünf Striche an die Skala setzt.
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 7 „Daten“ mit 9 Lernzielen und 216 Aufgaben (ADR 0077). Damit ist Klasse 8 vollständig: 7 Kapitel, 90 Lernziele, 2160 Aufgaben.
+- Es heißt „Diagramm“ und „Kenngröße“ wie in Klasse 5 und 6, nicht „Schaubild“ und „Kennwert“ wie im Buch. Beim Quartil gehört der Zentralwert bei ungerader Anzahl zu keiner Hälfte.
+- 14 Heftaufgaben auf M und E: Diagramme und Boxplots zeichnen, Rangliste aufschreiben. Kein Taschenrechner.
+- Elf neue typische Fehler, zum Beispiel „Zentralwert bei den Hälften mitgezählt“, „Quartilsabstand mit Spannweite verwechselt“ und „lange Box heißt viele Werte“.
+
 ## 0.93 vom 02.12.2026
 
 ### Schüler

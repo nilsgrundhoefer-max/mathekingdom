@@ -106,8 +106,10 @@ Gebaut in Version 0.93 (ADR 0076): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 7.1 | Daten erfassen und darstellen |  | Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln. |
-| 7.X1 | Schaubilder beschreiben | EXTRA | Ich kann in Schaubildern dargestellte Daten beschreiben. |
-| 7.2 | Schaubilder vergleichen und beurteilen | Pflicht ab M | Ich kann Schaubilder kritisch vergleichen und beurteilen. |
-| 7.3 | Quartile | Pflicht ab M | Ich kann eine Rangliste erstellen und den Zentralwert sowie das obere und untere Quartil ermitteln. |
-| 7.4 | Boxplots | Pflicht ab M | Ich kann Kennwerte aus Boxplots ermitteln und Boxplots zeichnen. |
+| 7.1 | Daten erfassen und darstellen |  | Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.<br>Ich kann Kenngrößen bestimmen, auch den Modalwert, und die passende Kenngröße wählen. |
+| 7.X1 | Diagramme beschreiben | EXTRA | Ich kann Daten aus Diagrammen ablesen und beschreiben, auch aus Liniendiagrammen. |
+| 7.2 | Diagramme vergleichen und beurteilen | Pflicht ab M | Ich kann Diagramme vergleichen und das passende Diagramm für eine Frage wählen.<br>Ich kann irreführende Diagramme erkennen und beurteilen. |
+| 7.3 | Quartile | Pflicht ab M | Ich kann eine Rangliste erstellen und den Zentralwert bestimmen.<br>Ich kann das untere und das obere Quartil und den Quartilsabstand bestimmen. |
+| 7.4 | Boxplots | Pflicht ab M | Ich kann Kenngrößen aus Boxplots ablesen und Boxplots vergleichen.<br>Ich kann einen Boxplot zeichnen. |
+
+Gebaut in Version 0.94 (ADR 0077): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. Das Buch sagt „Schaubild“ und „Kennwert“; in der App heißt es wie in Klasse 5 und 6 „Diagramm“ und „Kenngröße“, weil „Schaubild“ seit Kapitel 3 das Bild einer Funktion ist. F arbeitet immer an einem Bild, einer Tabelle oder an Kärtchen, mit höchstens 9 ganzen Werten. G nimmt den Modalwert und bis zu 15 Werte. M bringt Klassen, den Quartilsabstand, Zehntel und bis zu 20 Werte, E Ausreißer, Rückwärtsaufgaben, Begründungen und bis zu 30 Werte. Beim Quartil gehört der Zentralwert bei ungerader Anzahl zu keiner Hälfte. Einen Boxplot zeichnet das Kind in der App, indem es die fünf Striche an eine Skala setzt; die Box erscheint dann von selbst. Neu sind das Liniendiagramm, der Boxplot, die Rangliste als Kärtchenreihe und Bilder, die mit Absicht täuschen (abgeschnittene Achse, ungleiche Teilung, Symbole mit doppelter Breite und Höhe). Es gibt keinen Taschenrechner; der Mittelwert wird ab M auf Zehntel gerundet. 14 Heftaufgaben auf M und E. Der Abstecher zur Tabellenkalkulation entfällt.

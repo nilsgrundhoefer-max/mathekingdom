@@ -40,12 +40,12 @@ const AFB_FOLGE = { F: [1, 1, 1, 1, 2, 1], G: [1, 1, 2, 1, 2, 3], M: [1, 2, 2, 1
 const KARTEN = { F: ['tipp', 'beispiel', 'loesungsschritt'], G: ['tipp', 'beispiel', 'loesungsschritt'], M: ['tipp', 'loesungsschritt'], E: ['tipp'] };
 const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
-const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung'];
+const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung', 'boxplot'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
 const SCHLUESSEL = ['id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
   'zeilen', 'buendeln', 'urliste', 'daten', 'auch',
-  'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts',
+  'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts', 'skala',
   'gitter', 'linie', 'bedingung', 'beispiel', 'verbinden', 'offen', 'toleranz',
   'groesse', 'einheiten', 'tippBild', 'winkelfeld',
   'faerben', 'genau', 'gemischt', 'gekuerzt', 'form', 'heftaufgabe', 'division', 'nenner', 'verlangt', 'reihenfolgeEgal', 'nachfrage',
@@ -91,7 +91,7 @@ let flaechen6Modus = false;
 const istZuordnungLernziel = (id) => id.startsWith('6.7.') || id.startsWith('7.6.');
 let zuordnungModus = false;
 // Klasse 6, Kapitel 8 (ADR 0058): Daten. Kenngrößen, Anteile, Diagramme und Nachweise prüft tools/pruefe-daten.mjs.
-const istDatenLernziel = (id) => id.startsWith('6.8.');
+const istDatenLernziel = (id) => id.startsWith('6.8.') || id.startsWith('8.7.');
 let datenModus = false;
 // Klasse 7, Kapitel 7 (ADR 0065): Prozente. Dreisatztabellen, Prozentbänder, Diagramme und Nachweise prüft tools/pruefe-prozent.mjs.
 const istProzentLernziel = (id) => id.startsWith('7.7.');
@@ -293,7 +293,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.')) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2588,7 +2588,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   quaderModus = k.id === '6.6';
   flaechen6Modus = k.id === '6.10';
   zuordnungModus = k.id === '6.7' || k.id === '7.6';
-  datenModus = k.id === '6.8';
+  datenModus = k.id === '6.8' || k.id === '8.7';
   prozentModus = k.id === '7.7';
   zufallModus = k.id === '7.8';
   termModus = k.id === '7.3';

@@ -1248,3 +1248,27 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .ungleichungsbild .bereichsspitze { fill: var(--siegel); }
 #mathekingdom .ungleichungsbild .grenzpunkt { fill: #fffdf6; stroke: var(--siegel); stroke-width: 3; }
 #mathekingdom .ungleichungsbild .grenzpunkt.voll { fill: var(--siegel); }
+
+/* Klasse 8, Kapitel 7 „Daten“ (ADR 0077): Liniendiagramm, Boxplot, Rangliste, Bildsymbole, Bildpaar und Boxplot zeichnen. */
+#mathekingdom .datendiagramm .linie { stroke-width: 3; stroke-linejoin: round; }
+#mathekingdom .datendiagramm .linienpunkt { stroke: #fff; stroke-width: 1.5; }
+#mathekingdom svg.datendiagramm.liniendiagramm, #mathekingdom svg.datendiagramm.rangliste, #mathekingdom svg.datendiagramm.symbolbild, #mathekingdom svg.datendiagramm.boxplot:not(.eingabe) { touch-action: auto; }
+#mathekingdom .datendiagramm .box-kasten { fill: rgba(59,111,181,.18); stroke: #2f4f7f; stroke-width: 2.5; }
+#mathekingdom .datendiagramm .box-antenne { stroke: #2f4f7f; stroke-width: 2.5; }
+#mathekingdom .datendiagramm .box-strich { stroke: #2f4f7f; stroke-width: 3; stroke-linecap: round; }
+#mathekingdom .datendiagramm .box-strich.mitte { stroke: #a3302a; stroke-width: 4; }
+#mathekingdom .datendiagramm .tippstelle { fill: transparent; cursor: pointer; outline: none; }
+#mathekingdom .datendiagramm .tippstelle:hover, #mathekingdom .datendiagramm .tippstelle:focus { fill: rgba(232,163,61,.22); }
+#mathekingdom .boxplotzeichnen .farbknoepfe { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+#mathekingdom .boxplotzeichnen .farbknopf { padding: 5px 10px; border: 2px solid var(--rand); border-radius: 8px; background: var(--karte); color: var(--tinte); font: inherit; font-size: .92rem; cursor: pointer; }
+#mathekingdom .boxplotzeichnen .farbknopf.aktiv { border-color: var(--nacht); box-shadow: 0 0 0 2px var(--gold); font-weight: 700; }
+#mathekingdom .datendiagramm .rangkarte { fill: #fffdf6; stroke: var(--tinte); stroke-width: 1.5; }
+#mathekingdom .datendiagramm .rangkarte.mitte { fill: #f6d7a7; stroke-width: 2.5; }
+#mathekingdom .datendiagramm .rangwert { font-size: 17px; font-weight: 700; fill: var(--tinte); font-variant-numeric: tabular-nums; }
+#mathekingdom .datendiagramm .rangplatz { font-size: 13px; fill: var(--grau); }
+#mathekingdom .datendiagramm .rangklammer { fill: none; stroke: var(--grau); stroke-width: 1.5; }
+#mathekingdom .datendiagramm .symbol { fill: #e8c98f; stroke: #8a5a3b; stroke-width: 2; }
+#mathekingdom .datendiagramm .symbolzeichen { font-weight: 700; fill: #8a5a3b; }
+#mathekingdom .bildpaar { display: flex; flex-direction: column; gap: 14px; }
+#mathekingdom .bildpaar-teil { margin: 0; }
+#mathekingdom .bildpaar-teil > figcaption { font-weight: 700; color: var(--nacht); margin-bottom: 4px; }

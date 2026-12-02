@@ -3,7 +3,7 @@
 // Die Nummern der Unterkapitel stehen wie im Buch. EXTRA-Einheiten mit Mathe-Inhalt sind Abstecher für alle (`extra`), die am Computer entfallen.
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044).
-// Gebaut sind Kapitel 1 (ADR 0068), Kapitel 2 (ADR 0069), Kapitel 3 (ADR 0070), Kapitel 4 (ADR 0071) und Kapitel 5 (ADR 0072). Für die übrigen Kapitel stehen die Sätze des Kompetenzrasters; die feineren Lernziele entstehen
+// Gebaut sind alle sieben Kapitel (ADR 0068 bis 0072, 0076 und 0077). Die feineren Lernziele entstanden
 // in der Fragerunde zum jeweiligen Kapitel.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
@@ -180,11 +180,25 @@ const roh = [
     ex('Wer findet das größte Prisma?', { G1: 'Ich kann Prismen mit gleichem Mantel vergleichen und das Prisma mit dem größten Volumen finden.' }),
   ]],
   ['Daten', [
-    uk(1, 'Daten erfassen und darstellen', ['Ich kann Daten durch statistische Erhebungen erfassen und Kennwerte ermitteln.']),
-    ex('Schaubilder beschreiben', ['Ich kann in Schaubildern dargestellte Daten beschreiben.']),
-    uk(2, 'Schaubilder vergleichen und beurteilen', ['Ich kann Schaubilder kritisch vergleichen und beurteilen.'], null, M),
-    uk(3, 'Quartile', ['Ich kann eine Rangliste erstellen und den Zentralwert sowie das obere und untere Quartil ermitteln.'], null, M),
-    uk(4, 'Boxplots', ['Ich kann Kennwerte aus Boxplots ermitteln und Boxplots zeichnen.'], null, M),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-02, ADR 0077). Im Buch heißen 7.X1 und 7.2 „Schaubilder …“; in der App heißt es
+    // „Diagramm“, weil das Schaubild zu Zuordnungen und Funktionen gehört. Statt „Kennwert“ steht wie in Klasse 6 „Kenngröße“.
+    uk(1, 'Daten erfassen und darstellen', {
+      D1: 'Ich kann eine Erhebung planen und Daten in einer Häufigkeitstabelle erfassen, auch in Klassen.',
+      D2: 'Ich kann Kenngrößen bestimmen, auch den Modalwert, und die passende Kenngröße wählen.',
+    }),
+    ex('Diagramme beschreiben', { S1: 'Ich kann Daten aus Diagrammen ablesen und beschreiben, auch aus Liniendiagrammen.' }),
+    uk(2, 'Diagramme vergleichen und beurteilen', {
+      V1: 'Ich kann Diagramme vergleichen und das passende Diagramm für eine Frage wählen.',
+      V2: 'Ich kann irreführende Diagramme erkennen und beurteilen.',
+    }, null, M),
+    uk(3, 'Quartile', {
+      Q1: 'Ich kann eine Rangliste erstellen und den Zentralwert bestimmen.',
+      Q2: 'Ich kann das untere und das obere Quartil und den Quartilsabstand bestimmen.',
+    }, null, M),
+    uk(4, 'Boxplots', {
+      B1: 'Ich kann Kenngrößen aus Boxplots ablesen und Boxplots vergleichen.',
+      B2: 'Ich kann einen Boxplot zeichnen.',
+    }, null, M),
   ]],
 ];
 
@@ -236,6 +250,11 @@ const heft = {
   '8.6.4': 'Zeichne zuerst die Grundfläche vorn in wahrer Größe. Zeichne dann alle Kanten nach hinten schräg über die Kästchendiagonalen. Verdeckte Kanten strichelst du.',
   '8.6.5': 'Schreibe zwei Zeilen: erst die Grundfläche G, dann V = G · h_K. Prüfe vor dem Rechnen, ob alle Längen dieselbe Einheit haben.',
   '8.6.X2': 'Lege eine Tabelle an: Form der Grundfläche, Seitenlängen, Grundfläche G, Volumen V. Markiere das größte Volumen.',
+  '8.7.1': 'Mache beim Auszählen hinter jeden Wert einen Haken. Prüfe am Ende: Die Summe der Häufigkeiten ist die Zahl aller Werte.',
+  '8.7.X1': 'Schreibe zuerst auf, was die Achsen zeigen. Beschreibe dann den Verlauf von links nach rechts und nenne den größten und den kleinsten Wert.',
+  '8.7.2': 'Schau bei jedem Diagramm zuerst auf die Achse: Wo beginnt sie, und sind die Schritte gleich groß? Vergleiche dann die Zahlen.',
+  '8.7.3': 'Schreibe die Rangliste in eine Zeile. Streiche von außen nach innen immer einen Wert links und einen rechts, bis die Mitte übrig bleibt.',
+  '8.7.4': 'Zeichne zuerst die Skala mit gleichen Schritten. Setze dann die fünf Striche und zeichne die Box vom unteren bis zum oberen Quartil.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -519,6 +538,49 @@ const wortspeicher = {
 };
 
 Object.assign(wortspeicher, {
+  // Kapitel 7 (ADR 0077): „Diagramm“ statt „Schaubild“, „Kenngröße“ statt „Kennwert“.
+  '8.7.1': [
+    w('Erhebung', 'F', 'Daten sammeln: andere befragen, beobachten oder messen.'),
+    w('Häufigkeitstabelle', 'F', 'Eine Tabelle, die zu jedem Wert angibt, wie oft er vorkommt.'),
+    w('Kenngröße', 'F', 'Eine Zahl, die viele Werte zusammenfasst, zum Beispiel der Mittelwert oder die Spannweite.'),
+    w('Modalwert', 'G', 'Der Wert, der am häufigsten vorkommt.'),
+    w('relative Häufigkeit', 'G', 'Der Anteil eines Werts an allen Werten, als Bruch oder in Prozent.'),
+    w('Klasse', 'M', 'Ein Bereich von Werten, zum Beispiel 150 cm bis 159 cm. Jeder Wert gehört in genau eine Klasse.'),
+    w('Klassenbreite', 'M', 'Wie groß der Bereich einer Klasse ist. Von 150 bis 159 cm sind es 10 cm.'),
+    w('Ausreißer', 'E', 'Ein Wert, der weit weg von allen anderen Werten liegt.'),
+  ],
+  '8.7.X1': [
+    w('Liniendiagramm', 'F', 'Ein Diagramm mit Punkten, die durch Linien verbunden sind. Es zeigt, wie sich ein Wert mit der Zeit ändert.'),
+    w('Verlauf', 'F', 'Wie sich ein Wert von Zeitpunkt zu Zeitpunkt ändert: Er steigt, fällt oder bleibt gleich.'),
+    w('Achse', 'F', 'Die Linie am Rand vom Diagramm mit den Zahlen oder Namen.'),
+    w('Legende', 'G', 'Die Erklärung, welche Farbe oder welche Linie wofür steht.'),
+    w('Anstieg', 'G', 'Um so viel wird ein Wert größer.'),
+    w('Zeitraum', 'M', 'Die Zeit von einem Zeitpunkt bis zu einem späteren Zeitpunkt.'),
+  ],
+  '8.7.2': [
+    w('Diagramm', 'F', 'Ein Bild, das Daten zeigt, zum Beispiel ein Säulendiagramm, ein Kreisdiagramm oder ein Liniendiagramm.'),
+    w('Skala', 'F', 'Die Einteilung einer Achse mit Teilstrichen und Zahlen.'),
+    w('irreführend', 'G', 'So dargestellt, dass man einen falschen Eindruck bekommt, obwohl die Zahlen stimmen.'),
+    w('abgeschnittene Achse', 'G', 'Eine Achse, die nicht bei 0 beginnt. Unterschiede wirken dann viel größer.'),
+    w('Bildsymbol', 'M', 'Ein kleines Bild, das für eine Anzahl steht. Wächst es in Höhe und Breite, wirkt es zu groß.'),
+    w('Achseneinteilung', 'M', 'Wie die Zahlen an einer Achse verteilt sind. Gleiche Abstände müssen für gleiche Schritte stehen.'),
+  ],
+  '8.7.3': [
+    w('Rangliste', 'F', 'Alle Werte der Größe nach geordnet, vom kleinsten bis zum größten.'),
+    w('Zentralwert', 'F', 'Der Wert in der Mitte der Rangliste.'),
+    w('unteres Quartil', 'F', 'Der Zentralwert der unteren Hälfte der Rangliste.'),
+    w('oberes Quartil', 'F', 'Der Zentralwert der oberen Hälfte der Rangliste.'),
+    w('Hälfte', 'F', 'Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Die Werte links von ihm sind die untere Hälfte.'),
+    w('Viertel', 'G', 'Die Quartile und der Zentralwert teilen die Rangliste in vier etwa gleich große Teile. Jeder Teil ist etwa ein Viertel.'),
+    w('Quartilsabstand', 'M', 'Oberes Quartil minus unteres Quartil. In diesem Bereich liegt etwa die Hälfte der Werte.'),
+  ],
+  '8.7.4': [
+    w('Boxplot', 'F', 'Ein Diagramm aus einer Box und zwei Antennen. Es zeigt Minimum, unteres Quartil, Zentralwert, oberes Quartil und Maximum.'),
+    w('Box', 'F', 'Der Kasten im Boxplot. Er reicht vom unteren bis zum oberen Quartil.'),
+    w('Antenne', 'F', 'Die Linie links oder rechts an der Box. Sie reicht bis zum Minimum oder bis zum Maximum.'),
+    w('Viertel', 'G', 'Zwischen zwei Strichen vom Boxplot liegt etwa ein Viertel der Werte, egal wie lang das Stück ist.'),
+    w('Quartilsabstand', 'M', 'So breit ist die Box: oberes Quartil minus unteres Quartil.'),
+  ],
   // Kapitel 2 (ADR 0069). Es zählt die früheste Stufe im ganzen Kapitel.
   '8.2.1': [
     w('Umfang', 'F', 'Die Länge einmal außen um die Figur herum. Du addierst alle Seiten.'),
@@ -571,6 +633,16 @@ Object.assign(wortspeicher, {
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
 const merkzettel = {
+  // Kapitel 7 (ADR 0077)
+  '8.7.1-D1': { regel: 'Eine Häufigkeitstabelle zeigt, wie oft jeder Wert vorkommt. Bei vielen verschiedenen Werten bildest du Klassen, die sich nicht überschneiden.', beispiel: '150 bis 159 cm: 4 Kinder\n160 bis 169 cm: 7 Kinder\n170 bis 179 cm: 5 Kinder\nzusammen: 16 Kinder' },
+  '8.7.1-D2': { regel: 'Der Modalwert ist der häufigste Wert, der Zentralwert steht in der Mitte der Rangliste. Der Mittelwert ist die Summe aller Werte geteilt durch ihre Anzahl.', beispiel: 'Werte: 2, 3, 3, 4, 8\nModalwert: 3\nZentralwert: 3\nMittelwert: 20 : 5 = 4' },
+  '8.7.X1-S1': { regel: 'Ein Liniendiagramm zeigt einen Verlauf: Steigt die Linie, wird der Wert größer, fällt sie, wird er kleiner. Lies jeden Wert an seinem Punkt ab.', beispiel: 'Montag 12 °C, Dienstag 15 °C:\nDie Linie steigt.\nAnstieg: 15 °C − 12 °C = 3 °C' },
+  '8.7.2-V1': { regel: 'Ein Kreisdiagramm zeigt Anteile, ein Liniendiagramm einen Verlauf, ein Säulendiagramm vergleicht Werte. Lies bei zwei Diagrammen zuerst beide Achsen.', beispiel: 'Temperatur in einer Woche:\nLiniendiagramm\nLieblingssport einer Klasse:\nKreisdiagramm' },
+  '8.7.2-V2': { regel: 'Ein Diagramm ist irreführend, wenn die Achse nicht bei 0 beginnt, die Schritte ungleich sind oder Bilder in der Fläche wachsen. Vergleiche immer die Zahlen.', beispiel: 'Die Achse beginnt bei 40.\n50 wirkt doppelt so hoch wie 45.\nUnterschied: 50 − 45 = 5' },
+  '8.7.3-Q1': { regel: 'Ordne alle Werte der Größe nach: Das ist die Rangliste. Der Zentralwert steht in der Mitte, bei gerader Anzahl ist er der Mittelwert der zwei mittleren Werte.', beispiel: 'Rangliste: 2, 4, 5, 7, 9\nZentralwert: 5\nRangliste: 2, 4, 6, 9\nZentralwert: (4 + 6) : 2 = 5' },
+  '8.7.3-Q2': { regel: 'Das untere Quartil ist der Zentralwert der unteren Hälfte, das obere Quartil der Zentralwert der oberen Hälfte. Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte.', beispiel: 'Rangliste: 1, 3, 4, 6, 7, 8, 9\nZentralwert: 6\nunteres Quartil: 3\noberes Quartil: 8' },
+  '8.7.4-B1': { regel: 'Im Boxplot liest du fünf Kenngrößen ab: Minimum, unteres Quartil, Zentralwert, oberes Quartil und Maximum. In der Box liegt etwa die Hälfte der Werte.', beispiel: 'Box von 4 bis 9, Strich bei 6:\nunteres Quartil 4, Zentralwert 6\noberes Quartil 9\nQuartilsabstand: 9 − 4 = 5' },
+  '8.7.4-B2': { regel: 'Zeichne eine Skala und setze fünf Striche für die fünf Kenngrößen. Die Box reicht vom unteren bis zum oberen Quartil, die Antennen bis zu Minimum und Maximum.', beispiel: 'Minimum 2 und Maximum 12\nQuartile 4 und 9, Zentralwert 6\nBox von 4 bis 9\nAntennen bis 2 und bis 12' },
   '8.1.1-A1': { regel: 'Beim Ausmultiplizieren nimmst du den Faktor mit jedem Glied in der Klammer mal. Ein Minus vor dem Faktor gehört zum Faktor.', beispiel: '3 · (2x + 5) = 6x + 15\n−2 · (x − 4) = −2x + 8\n(6x + 9) : 3 = 2x + 3' },
   '8.1.1-A2': { regel: 'Beim Ausklammern schreibst du einen gemeinsamen Faktor vor die Klammer und teilst jedes Glied durch ihn. Die Probe ist das Ausmultiplizieren.', beispiel: '6x + 9 = 3 · (2x + 3)\n4x² + 6x = 2x · (2x + 3)' },
   '8.1.2-S1': { regel: 'Multipliziere jedes Glied der ersten Klammer mit jedem Glied der zweiten Klammer. Bei zwei mal zwei Gliedern entstehen vier Teilprodukte.', beispiel: '(x + 2) · (x + 3)\n= x² + 3x + 2x + 6' },
@@ -657,6 +729,16 @@ const merkzettel = {
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
 const voraussetzungen = {
+  // Kapitel 7 (ADR 0077): Vorstufen sind Klasse 6 Kapitel 8 und Klasse 5 Kapitel 1.
+  '8.7.1-D1': ['6.8.1-E1', '6.8.4-H1'],
+  '8.7.1-D2': ['8.7.1-D1', '6.8.2-K2', '6.8.2-K1'],
+  '8.7.X1-S1': ['8.7.1-D1', '6.8.5-L1', '5.1.2-L1'],
+  '8.7.2-V1': ['8.7.1-D1', '6.8.5-L1', '5.1.2-L1'],
+  '8.7.2-V2': ['8.7.2-V1', '5.1.4-V2'],
+  '8.7.3-Q1': ['8.7.1-D2', '6.8.2-K2'],
+  '8.7.3-Q2': ['8.7.3-Q1'],
+  '8.7.4-B1': ['8.7.3-Q2'],
+  '8.7.4-B2': ['8.7.4-B1'],
   '8.1.1-A1': ['7.3.5-D1', '7.3.3-P1'],
   '8.1.1-A2': ['8.1.1-A1', '7.3.5-D2'],
   '8.1.2-S1': ['8.1.1-A1', '7.3.3-P1'],
@@ -743,6 +825,15 @@ const voraussetzungen = {
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
 const grundlagen = {
+  '8.7.1-D1': 'Antwortkärtchen einer Umfrage auszählen und die Anzahlen in eine Häufigkeitstabelle eintragen',
+  '8.7.1-D2': 'An einer kurzen Tabelle Minimum, Maximum und Spannweite bestimmen und den Mittelwert in zwei Schritten rechnen',
+  '8.7.X1-S1': 'An einem Säulen- oder Liniendiagramm einen Wert ablesen und sagen, wo die Linie steigt oder fällt',
+  '8.7.2-V1': 'Zwei Säulendiagramme mit gleicher Achse vergleichen und zu einer Frage zwischen zwei Diagrammarten wählen',
+  '8.7.2-V2': 'An einem Säulendiagramm ablesen, bei welcher Zahl die Achse beginnt, und die wahren Werte vergleichen',
+  '8.7.3-Q1': 'Fünf bis sieben Kärtchen der Größe nach ordnen und das Kärtchen in der Mitte nennen',
+  '8.7.3-Q2': 'An einer geordneten Kärtchenreihe mit markierten Hälften die Mitte jeder Hälfte ablesen',
+  '8.7.4-B1': 'An einem Boxplot über einer Skala mit ganzen Zahlen die fünf Striche ablesen',
+  '8.7.4-B2': 'Fünf gegebene Kenngrößen als Striche an eine Skala setzen',
   '8.1.1-A1': 'Am Rechteckbild eine Zahl mal eine Summe in zwei Malaufgaben zerlegen, mit Lücken',
   '8.1.1-A2': 'Am Rechteckbild zu zwei Teilflächen die gemeinsame Höhe finden und den Term mit Klammer ergänzen',
   '8.1.2-S1': 'Im Rechteck aus vier Feldern jedes Feld als Malaufgabe ausrechnen, mit Lücken',
@@ -830,6 +921,8 @@ const grundlagen = {
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 8 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0068):
 // Die Nummern folgen der Zuordnung, die in Klasse 7 für dieselben Inhalte gilt. Wo dort nichts steht, ist die Nummer nicht geprüft.
 const bp = {
+  // Kapitel 7 (ADR 0077): Leitidee Daten und Zufall. Die Nummern sind nicht geprüft.
+  ...Object.fromEntries(['8.7.1-D1', '8.7.1-D2', '8.7.X1-S1', '8.7.2-V1', '8.7.2-V2', '8.7.3-Q1', '8.7.3-Q2', '8.7.4-B1', '8.7.4-B2'].map((id) => [id, '3.2.5 Daten und Zufall, Nummer nicht geprüft'])),
   '8.1.1-A1': '3.2.1 (10), (11)',
   '8.1.1-A2': '3.2.1 (10), (11)',
   '8.1.2-S1': '3.2.1 (11), Nummer nicht geprüft',

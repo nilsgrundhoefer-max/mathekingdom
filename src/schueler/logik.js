@@ -2,7 +2,7 @@
 // Begriffe wie in CONTEXT.md.
 
 import { pruefeGitter } from './geo.js';
-import { pruefeStreifenFaerben, pruefeDatensatz } from './daten.js';
+import { pruefeStreifenFaerben, pruefeDatensatz, pruefeBoxplot } from './daten.js';
 import { pruefeWinkel } from './winkel.js';
 import { pruefeTerm } from './term.js';
 import { pruefeGleichung } from './gleichung.js';
@@ -229,6 +229,8 @@ function pruefeRoh(aufgabe, eingabe) {
     case 'bruch': return pruefeBruch(aufgabe, eingabe);
     case 'faerben': return pruefeFaerben(aufgabe, eingabe);
     case 'streifenfaerben': return pruefeStreifenFaerben(aufgabe, eingabe);
+    // Klasse 8, Kapitel 7 (ADR 0077): fünf Striche an der Skala.
+    case 'boxplot': return pruefeBoxplot(aufgabe, eingabe);
     case 'periode': return pruefePeriode(aufgabe, eingabe);
     // Klasse 7, Kapitel 3 (ADR 0061): ein frei getippter Term.
     case 'term': return pruefeTerm(aufgabe, eingabe);
@@ -1144,7 +1146,7 @@ export function heftWert(aufgabe) {
 // Version 0.65: Der Hinweis ohne erkannte Fehlvorstellung passt zur Art der Aufgabe. „Rechne noch einmal nach“ steht nur noch dort, wo gerechnet wird.
 const ALLGEMEIN = {
   gitter: 'Schau dir die Zeichnung und den Auftrag noch einmal genau an.', zeichnen: 'Schau dir die Zeichnung und den Auftrag noch einmal genau an.',
-  winkel: 'Schau dir die Zeichnung und den Auftrag noch einmal genau an.', faerben: 'Zähle die Teile noch einmal genau.', streifenfaerben: 'Zähle die Kästchen jeder Farbe noch einmal genau.', strichliste: 'Zähle noch einmal genau nach.',
+  winkel: 'Schau dir die Zeichnung und den Auftrag noch einmal genau an.', faerben: 'Zähle die Teile noch einmal genau.', streifenfaerben: 'Zähle die Kästchen jeder Farbe noch einmal genau.', boxplot: 'Prüfe jeden der fünf Striche noch einmal an der Skala.', strichliste: 'Zähle noch einmal genau nach.',
   ordnen: 'Vergleiche die Kärtchen noch einmal der Reihe nach.', zuordnen: 'Prüfe jedes Paar noch einmal einzeln.',
   auswahl: 'Lies die Frage und alle Antworten noch einmal genau.', zeichen: 'Vergleiche die beiden Zahlen noch einmal Stelle für Stelle.',
   zahlenstrahl: 'Schau noch einmal genau auf die Striche und ihre Zahlen.',
