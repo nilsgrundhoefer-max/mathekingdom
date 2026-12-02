@@ -3,6 +3,8 @@
 // Wie in Klasse 5: fester Zufall, jedes Unterkapitel mit eigenem Erzeuger in tools/aufgaben/ und eigener Saat.
 
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { stelleAufgabeUm } from './operator.mjs';
+import { teilbarkeit } from './aufgaben/6-1-x1-teilbarkeit.mjs';
 import { kapitel } from './jahresplan-klasse-6.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
@@ -69,6 +71,7 @@ const ERZEUGER = [
   [61161161, brueche],
   [61261261, erweitern],
   [61361361, kuerzen],
+  [61961361, teilbarkeit],
   [61461461, vergleichen],
   [61561561, bruecheUndGroessen],
   [61661661, bruecheAmZahlenstrahl],
@@ -134,6 +137,8 @@ const ERZEUGER = [
   [61056105, zusammengesetzt610],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+// Operator am Satzanfang auch in den Kapiteln, die vor der Regel entstanden (ADR 0073): Fragen werden zu Aufträgen, Kennungen bleiben.
+{ const offen = []; for (const a of aufgaben) if (/^6\.[12]\./.test(a.id)) stelleAufgabeUm(a, offen); if (offen.length) throw new Error(`Operator fehlt:\n${offen.join('\n')}`); }
 
 // Vorstufe (ADR 0037): Eine Brücke darf zu einem Lernziel aus Klasse 5 führen. Damit das auch ohne Netz und ohne den Pool der
 // Klasse 5 geht, liegen die Aufgaben dieser Lernziele (Niveaustufen F, G und M, denn eine Brücke liegt eine Stufe unter dem Zielniveau)

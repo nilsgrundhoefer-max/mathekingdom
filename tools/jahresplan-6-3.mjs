@@ -154,6 +154,7 @@ export const bp6 = {
   '6.1.2-W1': 'ZVO (16)',
   '6.1.2-W2': 'ZVO (16)',
   '6.1.3-K1': 'ZVO (16), Teilbarkeit ZVO (3)',
+  '6.1.X1-R1': 'ZVO (3)',
   '6.1.3-K2': 'ZVO (16), Teilbarkeit ZVO (3)',
   '6.1.4-V1': 'ZVO (7)',
   '6.1.4-V2': 'ZVO (7), (16)',

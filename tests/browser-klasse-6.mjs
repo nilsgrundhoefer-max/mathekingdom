@@ -124,6 +124,11 @@ if (bilder) {
   await seite.click('[data-kapitel="6.1"]');
   await seite.waitForSelector('svg.regionskarte');
   if (bilder) await seite.screenshot({ path: `${bilder}/regionskarte-klasse-6-420.png`, fullPage: true });
+  // Version 0.90 (ADR 0073): Kapitel 1 hat 6 Meilensteine und den Abstecher „Teiler und Teilbarkeit“.
+  if (await seite.locator('#einstieg-ueberspringen').count()) await seite.click('#einstieg-ueberspringen');
+  assert.equal(await seite.locator('svg.regionskarte .meilenstein').count(), 7);
+  assert.equal(await seite.locator('svg.regionskarte path.abstecher').count(), 1);
+  assert.deepEqual(await seite.locator('svg.regionskarte .steinnummer').allTextContents(), ['1', '2', '3', '4', '5', '6']);
   await seite.locator('.meilenstein .stein').nth(0).click();
   if (await seite.locator('#einstieg-ueberspringen').count()) await seite.click('#einstieg-ueberspringen');
   await seite.click('.kronenwahl button[data-krone="M"]');
@@ -251,4 +256,4 @@ if (bilder) {
   assert.deepEqual(fehlerW, []);
 }
 await browser.close();
-console.log(`Klasse 6 im Browser in Ordnung: ${neun.length} Aufgaben gelöst, ${falschGeprueft} typische Fehler als falsch erkannt, „Fast richtig“, eine Brücke in die Klasse 5, der Niveau-Meilenstein und der Wappenbereich geprüft.`);
+console.log(`Klasse 6 im Browser in Ordnung: ${neun.length} Aufgaben gelöst, ${falschGeprueft} typische Fehler als falsch erkannt, „Fast richtig“, eine Brücke in die Klasse 5, der Abstecher in Kapitel 1, der Niveau-Meilenstein und der Wappenbereich geprüft.`);

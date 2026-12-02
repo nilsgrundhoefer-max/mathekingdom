@@ -60,7 +60,8 @@ const SCHLUESSEL = ['id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 't
   'vorab', 'bruch', 'anzeige', 'zeichen', 'gedreht', 'zeichenwahl'];
 // Kapitel, in denen mit Brüchen gerechnet wird: Klasse 5 Kapitel 9 und Klasse 6 Kapitel 1 (ADR 0037).
 const BRUCHKAPITEL = ['5.9', '6.1', '6.2', '6.4', '6.5'];
-const istBruchLernziel = (id) => BRUCHKAPITEL.some((k) => id.startsWith(`${k}.`));
+// Der Abstecher 6.1.X1 „Teiler und Teilbarkeit“ (ADR 0073) rechnet nicht mit Brüchen und wird wie Klasse 5 Kapitel 4 geprüft.
+const istBruchLernziel = (id) => BRUCHKAPITEL.some((k) => id.startsWith(`${k}.`)) && !id.startsWith('6.1.X');
 // Kapitel 6 (ADR 0033): Dort wird mit Größen gerechnet. Solange eine Aufgabe aus Kapitel 6 geprüft wird, lesen die Gleichungsprüfungen auch Einheiten.
 let groessenModus = false;
 // Kapitel 9 (ADR 0036): Dort wird mit Brüchen und Dezimalzahlen gerechnet. Gleichungen, Format und Nachweis prüft tools/pruefe-brueche.mjs.
@@ -288,7 +289,9 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^6\.(?:[456789]|10)\./.test(a.lernziel) || a.lernziel.startsWith('7.6.') || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
+  for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
   if (stufe <= 1) for (const t of texte) for (const zeile of t.split('\n')) {
     const saetze = zeile.replace(/\{\{\w+\}\}/g, 'x').split(/(?<=[.?!])\s+(?=[A-ZÄÖÜ„])/).filter(Boolean);
@@ -1431,6 +1434,8 @@ const SONDER = {
       teilt: (x) => n.zahl % x === 0,
       einmaleins: (x) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].some((u) => x % u === 0 && x / u <= 10),
       rest: (x) => x < n.durch,
+      vielfaches: (x) => x % n.durch === 0,
+      prim: (x) => x > 1 && [...Array(x).keys()].slice(2).every((t) => x % t !== 0),
     };
     if (!TEST[n.eigenschaft]) return 'unbekannte Eigenschaft';
     for (const o of a.optionen ?? []) {
@@ -1664,7 +1669,7 @@ function pruefeNachweis(a) {
   // Kapitel 2: Die 0 ist dort Stoff („von 0 bis 1000“, „eine 0 an der Zehnerstelle“) und keine Rechenzahl.
   const nullFrei = a.lernziel.startsWith('5.2.');
   if (!mitUrteil) for (const z of textZahlen(a)) if (!benutzt.has(z) && !(z === 0 && nullFrei) && !(dreieckModus && [90, 180, 360].includes(z))) melde(a.id, `Zahl ${z} aus dem Text kommt im Nachweis nicht vor`);
-  const antwortenGeprueft = a.nachweis.some((n) => ['naechste', 'rundenwahl'].includes(n?.art)); // dort stuft der Prüfer jede Antwort selbst ein
+  const antwortenGeprueft = a.nachweis.some((n) => ['naechste', 'rundenwahl', 'zahlenwahl'].includes(n?.art)); // dort stuft der Prüfer jede Antwort selbst ein
   for (const o of antwortenGeprueft ? [] : (a.optionen ?? []).filter((x) => x.richtig && /^[\d\u00a0]+$/.test(x.text))) {
     if (!vorkommen.has(zahlAus(o.text))) melde(a.id, `richtige Antwort ${o.text} ergibt sich nicht aus dem Nachweis`);
   }

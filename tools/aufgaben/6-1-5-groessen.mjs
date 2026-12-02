@@ -4,7 +4,8 @@
 // ab G mit Umwandeln, auf M und E wählt das Kind die Einheit selbst. Ergebnisse sind natürliche Zahlen in der kleineren Einheit.
 // Ein Anteil als Bruch ist vollständig gekürzt (gekuerzt: true).
 
-import { sechs, auswahl, luecken, zahl, ordnen, bruch, faerben, groesse, Z, h1, h2, h3, fehlerliste, kind } from '../werkzeug.mjs';
+import { mitErsatz, sechs, auswahl, luecken, zahl, ordnen, bruch, faerben, groesse, Z, h1, h2, h3, fehlerliste, kind } from '../werkzeug.mjs';
+import { VERHAELTNIS } from './6-1-5-verhaeltnis.mjs';
 import { vorn, fig, leer, bild, NB, WERT, VGL, ZEICHEN, gekuerzt, streifen, ggt, br, opt, zz, wahl, mische } from './6-1-brueche.mjs';
 
 const T1 = '6.1.5-T1', T2 = '6.1.5-T2';
@@ -82,7 +83,7 @@ export function bruecheUndGroessen() {
       if (!Number.isInteger(x1) || !Number.isInteger(x2) || Math.abs(x1 - x2) > 800 || n1 === n2) return null;
       return auswahl(`Welches Zeichen passt? ${l} ▢ ${r}`, ZEICHEN([x1, 1], [x2, 1], 'bruch-nur-zaehler-verglichen'), h2('Rechne beide Seiten in Meter aus. Erst dann kannst du vergleichen.', `Die linke Seite sind ${br(z1, n1)} von ${G1 * 1000} m. Rechne beide Bruchteile aus.`), { nachweis: [`${G1} km = ${G1 * 1000} m`, `${br(z1, n1)} von ${G1 * 1000} m = ${x1} m`, `${r} = ${x2} m`, VGL(l, r)] }); },
   ]);
-  sechs(T1, 'E', [
+  sechs(T1, 'E', mitErsatz({ 2: VERHAELTNIS.klasse, 4: VERHAELTNIS.schorle }, [
     () => { const [gross, klein, mal, art, einheiten] = wahl(PAARE.slice(0, 3)), [z, n] = gekuerzt([40, 80, 125, 200], 7), G = zz(2, 9), x = (G * mal * z) / n;
       if (!Number.isInteger(x)) return null;
       return groesse(`Berechne ${br(z, n)} von ${G} ${gross}. Gib das Ergebnis in einer passenden Einheit an.`, art, x * MAL[klein], klein, [[((G * mal) / n) * MAL[klein], 'bruchteil-zaehler-vergessen'], [(G * mal - x) * MAL[klein], 'sach-frage-verfehlt']], h1('Wandle in die kleinere Einheit um, damit das Teilen durch den Nenner aufgeht.'), { einheiten, nachweis: [`${G} ${gross} = ${G * mal} ${klein}`, `${br(z, n)} von ${G * mal} ${klein} = ${x} ${klein}`] }); },
@@ -104,7 +105,7 @@ export function bruecheUndGroessen() {
       const karten = mische(roh).slice(0, 5).sort((a, c) => a[1] - c[1]);
       if (new Set(karten.map((k) => k[1])).size < 5 || karten.filter((k) => k[0].includes('⁄')).length < 2 || karten.filter((k) => !k[0].includes('⁄')).length < 2) return null;
       return ordnen('Ordne die Zeitspannen. Beginne mit der kürzesten.', karten.map((k) => k[0]), h1('Rechne alle Zeitspannen in Minuten um. Eine Stunde hat 60 Minuten, eine Minute hat 60 Sekunden.'), { nachweis: [{ art: 'ordnung', richtung: 'auf' }], umgekehrt: 'reihenfolge-umgekehrt', sonst: 'zeit-zehnersystem' }); },
-  ]);
+  ]));
 
   // ================= T2: zum Ganzen zurück, Anteile =================
   const tT2 = h3('Ein Teil ist bekannt. Das Ganze hat so viele Teile, wie der Nenner sagt.', '1⁄4 sind 5 kg. Das Ganze sind 4 Teile: 4 · 5 kg = 20 kg.', 'Nimm den einen Teil mit dem Nenner mal.');
@@ -168,7 +169,7 @@ export function bruecheUndGroessen() {
       return auswahl(`In der einen Klasse kommen ${z1} von ${n1} Kindern mit dem Rad, in der anderen sind es ${z2} von ${n2} Kindern. Vergleiche die Anteile. Welches Zeichen passt? ${br(...l)} ▢ ${br(...r)}`, ZEICHEN(l, r, 'bruch-nur-zaehler-verglichen'),
         h2('Mehr Kinder heißt nicht größerer Anteil. Vergleiche die Brüche.', 'Kürze beide Brüche vollständig und mache sie dann gleichnamig.'), { nachweis: [VGL(br(...l), br(...r))] }); },
   ]);
-  sechs(T2, 'E', [
+  sechs(T2, 'E', mitErsatz({ 1: VERHAELTNIS.gruppe, 4: VERHAELTNIS.kugeln }, [
     () => { const [z, n] = gekuerzt([16, 25, 40, 50], 7), e = wahl([200, 400, 600, 800]), T = z * e, km = Math.floor(T / 1000), m = T % 1000, G = n * e;
       if (km < 1 || m === 0) return null;
       return groesse(`${br(z, n)} einer Strecke sind ${km} km ${m} m. Wie lang ist die ganze Strecke? Gib das Ergebnis in einer passenden Einheit an.`, 'laenge', G * 1000, G % 1000 === 0 ? 'km' : 'm', [[e * 1000, 'sach-schritt-vergessen'], [T * n * 1000, 'sach-schritt-vergessen']],
@@ -192,5 +193,5 @@ export function bruecheUndGroessen() {
       if (n1 === n2 || !Number.isInteger(basis) || basis > 400) return null;
       return zahl(`${br(z1, n1)} einer Zahl sind genauso viel wie ${br(z2, n2)} von ${basis}. Wie heißt die Zahl?`, x, fehlerliste(x, [[T, 'sach-schritt-vergessen'], [(T * z1) / n1, 'bruch-ganzes-teil'], [basis, 'sach-frage-verfehlt']]),
         h1('Rechne zuerst die rechte Seite aus. Schließe dann vom Bruchteil auf das Ganze.'), { nachweis: [`${br(z2, n2)} von ${basis} = ${T}`, `${T} : ${z1} = ${T / z1}`, `${n1} · ${T / z1} = ${x}`] }); },
-  ]);
+  ]));
 }

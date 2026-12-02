@@ -8,6 +8,23 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.90 vom 02.12.2026
+
+### Schüler
+
+- In Klasse 6 Kapitel 1 und 2 und in Klasse 7 Kapitel 1 und 2 beginnt jeder Auftrag mit einem Verb wie „Berechne“, „Kreuze an“ oder „Beurteile“. Fragen wie „Stimmt das?“ gibt es dort nicht mehr.
+- Klasse 6 Kapitel 1 hat einen freiwilligen Abstecher: „Teiler und Teilbarkeit“. Er hängt hinter „Brüche kürzen“.
+- In Klasse 7 Kapitel 1 gibt es neue Aufgaben zu typischen Stolperfallen: Beim Minus und beim Teilen darfst du nicht tauschen, und „abheben“ heißt Minus.
+- In „Brüche und Größen“ gibt es auf Purpur Aufgaben zu Verhältnissen wie 2 : 3.
+
+### Lehrkraft
+
+- Operator am Satzanfang in 6.1, 6.2, 7.1 und 7.2 nachgezogen (ADR 0073). Die Kennungen der Aufgaben bleiben gleich, nur der Wortlaut ändert sich.
+- Abstecher 6.1.X1 „Teiler und Teilbarkeit“: ein Lernziel, 24 Aufgaben, 6 je Niveau. Teiler, Teilbarkeitsregeln, Primzahlen, ab M Primfaktorzerlegung und kleinstes gemeinsames Vielfaches.
+- Stolpersteine aus der Niveauübersicht Klasse 7 Kapitel 1: Rechengesetze auf Minus und Geteilt übertragen (4 Aufgaben) und Kontoaufgaben mit „abheben“ (3 Aufgaben, neue Fehlvorstellung „abheben addiert“). Sie ersetzen bestehende Aufgaben, das Kapitel hat weiter 480.
+- Klasse 6 Kapitel 1.5: Vier Aufgaben auf E prüfen, ob ein Verhältnis als Anteil gelesen wird.
+- Behoben: In einer Aufgabe zu Körpern stand „${k}“ statt eines Namens.
+
 ## 0.89 vom 02.12.2026
 
 ### Schüler

@@ -539,6 +539,13 @@ const KIND = {
   'zins-monate-ohne-zwoelf': 'Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate.',
   'zins-tage-365': 'Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr.',
   'zins-zinseszins-linear': 'Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus.',
+  // Stolpersteine der Niveauübersicht, nachgezogen in ADR 0073.
+  'konto-abheben-addiert': 'Du weißt jetzt: Abheben heißt Minus.',
+  'verhaeltnis-als-anteil': 'Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile.',
+  'teiler-vielfache-verwechselt': 'Du hältst Teiler und Vielfache jetzt auseinander.',
+  'teilbar-regel-verwechselt': 'Du nimmst jetzt für jeden Teiler die passende Regel.',
+  'kgv-produkt': 'Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt.',
+  'eins-ist-primzahl': 'Du weißt jetzt: 1 ist keine Primzahl.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -935,6 +942,12 @@ export const fehlvorstellungen = {
   'zins-monate-ohne-zwoelf': fv('Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen.', '5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5.'),
   'zins-tage-365': fv('Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr.', 'Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen.'),
   'zins-zinseszins-linear': fv('Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.', 'Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.'),
+  'konto-abheben-addiert': fv('Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt.', 'Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus.'),
+  'teiler-vielfache-verwechselt': fv('Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12.', 'Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl.'),
+  'teilbar-regel-verwechselt': fv('Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme.', 'Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe.'),
+  'kgv-produkt': fv('Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen.', 'Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf.'),
+  'eins-ist-primzahl': fv('Hält 1 für eine Primzahl.', 'Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler.'),
+  'verhaeltnis-als-anteil': fv('Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.', 'Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
@@ -943,6 +956,10 @@ for (const [id, f] of Object.entries(fehlvorstellungen)) {
 
 // ---------- Bausteine ----------
 // Einfache Sprache: jeder Satz in einer eigenen Zeile.
+// Ein Platz in sechs(), der eine feste Aufgabe zeigt (ADR 0073). Der alte Erzeuger läuft weiter, damit die Zufallszahlen der
+// folgenden Plätze gleich bleiben; sein Ergebnis wird verworfen. Was die feste Aufgabe zieht (Reihenfolge der Antworten), zählt nicht mit.
+export const ersetze = (alt, neu) => () => { if (!alt()) return null; const vorher = saat, a = neu(); saat = vorher; return a; };
+export const mitErsatz = (ersatz, plaetze) => plaetze.map((f, i) => (ersatz[i] ? ersetze(f, ersatz[i]) : f));
 export const Z = (...zeilen) => zeilen.filter((z) => z != null && z !== false).join('\n');
 export const h3 = (tipp, beispiel, loesungsschritt) => ({ tipp, beispiel, loesungsschritt });
 export const h2 = (tipp, loesungsschritt) => ({ tipp, loesungsschritt });

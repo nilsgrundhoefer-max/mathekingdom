@@ -14,6 +14,7 @@ Seit Kapitel 3 dient zusätzlich die Niveauübersicht der Lehrkraft als Quelle: 
 - **Pflicht ab M** (seit Kapitel 3, wie Klasse 7 nach ADR 0044): Aufgaben auf allen vier Stufen. Für ein Zielniveau unter M ist der Meilenstein ein freiwilliger Abstecher auf der eigenen Stufe. Das gilt für 3.2 Schrägbilder und 3.3 Grundriss und Aufriss, die der Bildungsplan erst auf M als Zeichnen verlangt.
 - **E**: Meilenstein mit Aufgaben nur auf E, 24 je Lernziel. Für alle anderen ein Abstecher; Schüler mit Zielniveau M dürfen ihn freiwillig versuchen.
 - Kapitel 10 trägt als Ganzes die Marke E: Aufgaben nur auf E. Das Tor öffnet die Lehrkraft für einzelne Schüler; nur mit Zielniveau E öffnet es sich beim Vorausarbeiten von selbst (ADR 0060).
+- **Abstecher** (seit Version 0.90, ADR 0073): ein freiwilliger Meilenstein mit der Kennung 1.X1, der abseits des Weges hängt, wie in Klasse 7. Er hat Aufgaben auf allen vier Stufen und ist für den Kapitelabschluss nicht nötig.
 - Alle übrigen Lernziele haben wie in Klasse 5 je sechs Aufgaben auf F, G, M und E.
 - Ab 1.3 „Brüche kürzen“ muss ein Bruch als Ergebnis vollständig gekürzt sein. Ein richtiger, aber ungekürzter Bruch gilt als fast richtig mit dem Hinweis „Kürze noch“ und kostet keinen Versuch. Davor zählt jeder gleichwertige Bruch.
 - Wo sich der Stoff mit Klasse 5 Kapitel 9 überschneidet (1.1, 1.5, 4.1), bleiben die Meilensteine und bekommen neue, anspruchsvollere Aufgaben. Die Lernziele aus Klasse 5 sind ihre Voraussetzungen; Brücken dürfen Aufgaben aus Klasse 5 zeigen.
@@ -25,6 +26,7 @@ Seit Kapitel 3 dient zusätzlich die Niveauübersicht der Lehrkraft als Quelle: 
 | 1.1 | Brüche | | Ich kann Bruchteile erkennen, darstellen und als Bruch oder gemischte Zahl schreiben. | ZVO (5), (6) |
 | 1.2 | Brüche erweitern | | Ich kann Brüche erweitern und gleichwertige Brüche erkennen. | ZVO (16) |
 | 1.3 | Brüche kürzen | | Ich kann Brüche kürzen, auch vollständig. | ZVO (16), Teilbarkeit ZVO (3) |
+| 1.X1 | Teiler und Teilbarkeit | Abstecher | Ich kann Teiler einer Zahl finden und mit Teilbarkeitsregeln prüfen, ob eine Zahl teilbar ist. | ZVO (3) |
 | 1.4 | Brüche vergleichen und ordnen | | Ich kann Brüche vergleichen und der Größe nach ordnen. | ZVO (7); ZVO (7), (16) |
 | 1.5 | Brüche und Größen | | Ich kann Bruchteile von Größen berechnen und auf das Ganze schließen. | ZVO (5), Bruch als Operator ab M; ZVO (5), Aspekt Verhältnis nur E |
 | 1.6 | Brüche am Zahlenstrahl | | Ich kann Brüche am Zahlenstrahl ablesen und eintragen. | ZVO (7); ZVO (7), Brüche zwischen Brüchen ZVO (9) ab M |

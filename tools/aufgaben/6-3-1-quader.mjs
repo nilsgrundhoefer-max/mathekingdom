@@ -31,7 +31,7 @@ function q1() {
         H('F', w ? 'Sind alle Kanten gleich lang?' : 'Sind alle Kanten gleich lang? Oder gibt es kurze und lange?', w ? 'Ein Würfel hat 6 gleich große Quadrate.' : 'Ein Quader hat 6 Rechtecke.', w ? 'Alle Kanten sind gleich lang.' : 'Die Kanten sind verschieden lang.'),
         { bild, nachweis: [KA(w ? 'wuerfel' : 'quader', { bild: true })] }); },
     () => { const k = kind();
-      return zahl(Z(`${k} bastelt einen Würfel aus Pappe.`, 'Jede Fläche ist ein Quadrat.', 'Gib an, wie viele Quadrate ${k} braucht.'), 6, [[4, 'verdeckt-nicht-gezaehlt'], [3, 'verdeckt-nicht-gezaehlt'], [8, 'ecken-kanten-verwechselt']], hZaehlen('F', 'Flächen'),
+      return zahl(Z(`${k} bastelt einen Würfel aus Pappe.`, 'Jede Fläche ist ein Quadrat.', `Gib an, wie viele Quadrate ${k} braucht.`), 6, [[4, 'verdeckt-nicht-gezaehlt'], [3, 'verdeckt-nicht-gezaehlt'], [8, 'ecken-kanten-verwechselt']], hZaehlen('F', 'Flächen'),
         { bild: wuerfelBild(2), nachweis: [KZ('wuerfel', 'flaechen', 6, { bild: true })] }); },
     () => { const w = zz(0, 1), [a, b, c] = dreiMasse(), f = wahl(['ABFE', 'ABCD', 'BCGF']), bild = w ? wuerfelBild(3, { markiert: { flaechen: [f.split('')] } }) : quader(a, b, c, { markiert: { flaechen: [f.split('')] } });
       return auswahl(Z('Eine Fläche ist gelb.', 'Kreuze ihre Form an.'), [opt(w ? 'Quadrat' : 'Rechteck', true), opt('Dreieck', false, 'koerper-verwechselt'), opt('Kreis', false, 'koerper-verwechselt')],

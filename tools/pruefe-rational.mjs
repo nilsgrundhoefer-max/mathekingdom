@@ -118,6 +118,9 @@ export function rationalSprachMaengel(a, texte) {
   if (stufe < 2 && /\|[−\d][^|(]*\|(?!\d)/.test(alle.replace(/\([−\d]+\|[−\d]+\)/g, ''))) m.push('Betragsstriche gibt es erst ab M');
   if (stufe < 2 && /[ℕℤℚ]/.test(alle)) m.push('die Zeichen ℕ, ℤ und ℚ gibt es erst ab M');
   if (stufe < 3 && new RegExp(`[\\d)][${HOCH}]`).test(alle)) m.push('Potenzen gibt es hier erst auf E');
+  // Niveauübersicht K01 (ADR 0073): Die Rechengesetze werden erst ab M angegeben und benannt; auf F und G genügt das vorteilhafte Rechnen.
+  const auftrag = [a.text, ...(a.optionen ?? []).map((o) => o.text), ...(a.teile ?? []).map((t) => t.text)].join(' ');
+  if (stufe < 2 && /(?:Vertauschungs|Verbindungs|Verteilungs)gesetz|Rechengesetz/.test(auftrag)) m.push('Rechengesetze werden erst ab M benannt');
   const ohneGeld = alle.replace(/\d+,\d{2}[  ]€/g, ' ');
   const stellen = [...ohneGeld.matchAll(/\d,(\d+)/g)].map((x) => x[1].length);
   if (stellen.some((s) => s > [0, 1, 2, 3][stufe])) m.push(stufe === 0 ? 'auf F gibt es keine Dezimalzahlen' : `zu viele Nachkommastellen für Niveaustufe ${a.niveau}`);

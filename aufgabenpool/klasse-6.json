@@ -1832,6 +1832,36 @@
    "beschreibung": "Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre.",
    "hinweis": "Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital.",
    "kind": "Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus."
+  },
+  "konto-abheben-addiert": {
+   "beschreibung": "Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt.",
+   "hinweis": "Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus.",
+   "kind": "Du weißt jetzt: Abheben heißt Minus."
+  },
+  "teiler-vielfache-verwechselt": {
+   "beschreibung": "Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12.",
+   "hinweis": "Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl.",
+   "kind": "Du hältst Teiler und Vielfache jetzt auseinander."
+  },
+  "teilbar-regel-verwechselt": {
+   "beschreibung": "Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme.",
+   "hinweis": "Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe.",
+   "kind": "Du nimmst jetzt für jeden Teiler die passende Regel."
+  },
+  "kgv-produkt": {
+   "beschreibung": "Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen.",
+   "hinweis": "Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf.",
+   "kind": "Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt."
+  },
+  "eins-ist-primzahl": {
+   "beschreibung": "Hält 1 für eine Primzahl.",
+   "hinweis": "Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler.",
+   "kind": "Du weißt jetzt: 1 ist keine Primzahl."
+  },
+  "verhaeltnis-als-anteil": {
+   "beschreibung": "Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.",
+   "hinweis": "Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.",
+   "kind": "Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile."
   }
  },
  "kompetenzen": {
@@ -2061,6 +2091,64 @@
        "wort": "ggT",
        "ab": "E",
        "erklaerung": "Der größte gemeinsame Teiler von zwei Zahlen. Kürzt du mit ihm, ist der Bruch in einem Schritt vollständig gekürzt."
+      }
+     ]
+    },
+    {
+     "id": "6.1.X1",
+     "titel": "Teiler und Teilbarkeit",
+     "extra": true,
+     "lernziele": [
+      {
+       "id": "6.1.X1-R1",
+       "text": "Ich kann Teiler einer Zahl finden und mit Teilbarkeitsregeln prüfen, ob eine Zahl teilbar ist.",
+       "merkzettel": {
+        "regel": "Bei 2, 5 und 10 entscheidet die letzte Ziffer, bei 3 und 9 die Quersumme. Durch 6 teilbar ist eine Zahl, die durch 2 und durch 3 teilbar ist.",
+        "beispiel": "135 hat die Quersumme 1 + 3 + 5 = 9.\n135 ist durch 3, 5 und 9 teilbar, aber nicht durch 2 und 10."
+       },
+       "voraussetzungen": [
+        "5.4.1-K2"
+       ],
+       "grundlage": "Plättchen in gleich lange Reihen legen: Geht es ohne Rest auf, ist die Reihenlänge ein Teiler",
+       "bp": "ZVO (3)"
+      }
+     ],
+     "heft": "Schreibe die Teilbarkeitsregeln für 2, 3, 5, 9 und 10 untereinander ins Heft, jede mit einem Beispiel.",
+     "wortspeicher": [
+      {
+       "wort": "Teiler",
+       "ab": "F",
+       "erklaerung": "Eine Zahl, durch die sich eine andere ohne Rest teilen lässt. 3 ist ein Teiler von 12."
+      },
+      {
+       "wort": "Vielfaches",
+       "ab": "F",
+       "erklaerung": "Das Ergebnis, wenn du eine Zahl mit 1, 2, 3 und so weiter malnimmst. 12 ist ein Vielfaches von 3."
+      },
+      {
+       "wort": "teilbar",
+       "ab": "F",
+       "erklaerung": "Eine Zahl ist durch eine andere teilbar, wenn beim Teilen kein Rest bleibt."
+      },
+      {
+       "wort": "Quersumme",
+       "ab": "G",
+       "erklaerung": "Die Summe aller Ziffern einer Zahl. Die Quersumme von 27 ist 2 + 7 = 9."
+      },
+      {
+       "wort": "Primzahl",
+       "ab": "G",
+       "erklaerung": "Eine Zahl mit genau zwei Teilern: 1 und sich selbst. 2, 3, 5 und 7 sind Primzahlen. 1 ist keine Primzahl."
+      },
+      {
+       "wort": "Primfaktorzerlegung",
+       "ab": "M",
+       "erklaerung": "Eine Zahl als Produkt von Primzahlen schreiben: 60 = 2 · 2 · 3 · 5."
+      },
+      {
+       "wort": "kgV",
+       "ab": "M",
+       "erklaerung": "Das kleinste gemeinsame Vielfache von zwei Zahlen. Das kgV von 4 und 6 ist 12."
       }
      ]
     },
@@ -5828,7 +5916,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Kreis ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?",
+   "text": "Der Kreis ist in gleich große Teile geteilt.\nKreuze an, welcher Bruchteil gefärbt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -5886,7 +5974,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Das Rechteck ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?\nSchreibe den Bruch.",
+   "text": "Das Rechteck ist in gleich große Teile geteilt.\nGib an, welcher Bruchteil gefärbt ist.\nSchreibe den Bruch.",
    "loesung": "2⁄8",
    "typischeFehler": [
     {
@@ -5971,7 +6059,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Im Kreis ist 2⁄6 gefärbt.\nWie viele Teile sind weiß?",
+   "text": "Im Kreis ist 2⁄6 gefärbt.\nGib an, wie viele Teile weiß sind.",
    "loesung": 4,
    "typischeFehler": [
     {
@@ -6018,7 +6106,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "In welcher Figur ist 2⁄6 gefärbt?\nAchte auf gleich große Teile.",
+   "text": "Kreuze an, in welcher Figur 2⁄6 gefärbt ist.\nAchte auf gleich große Teile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6124,7 +6212,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jeder Kreis ist ein Ganzes.\nWie viel ist gefärbt?\nSchreibe als Bruch.",
+   "text": "Jeder Kreis ist ein Ganzes.\nBerechne, wie viel gefärbt ist.\nSchreibe als Bruch.",
    "loesung": "5⁄4",
    "typischeFehler": [
     {
@@ -6175,7 +6263,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Streifen ist in gleich große Teile geteilt.\nWelcher Bruchteil ist gefärbt?",
+   "text": "Der Streifen ist in gleich große Teile geteilt.\nKreuze an, welcher Bruchteil gefärbt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6282,7 +6370,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Im Bild siehst du 12 Kugeln.\nWelcher Bruchteil der Kugeln ist nicht gefärbt?",
+   "text": "Im Bild siehst du 12 Kugeln.\nGib an, welcher Bruchteil der Kugeln nicht gefärbt ist.",
    "loesung": "8⁄12",
    "typischeFehler": [
     {
@@ -6336,7 +6424,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "In welchen Figuren ist 1⁄4 gefärbt?\nKreuze alle passenden Figuren an.",
+   "text": "Kreuze alle an, in welchen Figuren 1⁄4 gefärbt ist.\nKreuze alle passenden Figuren an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -6420,7 +6508,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis ist ein Ganzes.\nIda zählt 8⁄10.\nFinn zählt 8⁄5.\nWelcher Bruch stimmt?",
+   "text": "Jeder Kreis ist ein Ganzes.\nIda zählt 8⁄10.\nFinn zählt 8⁄5.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6489,7 +6577,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jedes Rechteck ist ein Ganzes. Wie viel ist gefärbt?\nSchreibe als Bruch.",
+   "text": "Jedes Rechteck ist ein Ganzes. Berechne, wie viel gefärbt ist.\nSchreibe als Bruch.",
    "loesung": "30⁄12",
    "typischeFehler": [
     {
@@ -6610,7 +6698,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Im Hunderterfeld sollen 13⁄25 gefärbt werden. Wie viele Kästchen sind das?",
+   "text": "Im Hunderterfeld sollen 13⁄25 gefärbt werden. Gib an, wie viele Kästchen das sind.",
    "loesung": 52,
    "typischeFehler": [
     {
@@ -6643,7 +6731,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jedes Rechteck ist ein Ganzes. Welcher Bruch gibt an, wie viel weiß geblieben ist?",
+   "text": "Jedes Rechteck ist ein Ganzes. Kreuze den Bruch an, der angibt, wie viel weiß geblieben ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -6734,7 +6822,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Kalender hat 40 gleich große Türchen. Ben öffnet zuerst 14 und dann noch 5 Türchen. Welcher Bruchteil ist das zusammen?",
+   "text": "Ein Kalender hat 40 gleich große Türchen. Ben öffnet zuerst 14 und dann noch 5 Türchen. Gib an, welcher Bruchteil das zusammen ist.",
    "loesung": "19⁄40",
    "typischeFehler": [
     {
@@ -6772,7 +6860,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "In welchen Bildern ist 4⁄3 gefärbt? Bei zwei gleichen Figuren ist jede ein Ganzes. Kreuze alle passenden an.",
+   "text": "Kreuze alle Bilder an, in denen 4⁄3 gefärbt ist. Bei zwei gleichen Figuren ist jede ein Ganzes.",
    "mehrfach": true,
    "optionen": [
     {
@@ -6868,7 +6956,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jedes Rechteck ist ein Ganzes. Welcher Bruchteil ist weiß geblieben? Schreibe als Bruch.",
+   "text": "Jedes Rechteck ist ein Ganzes. Gib an, welcher Bruchteil weiß geblieben ist. Schreibe als Bruch.",
    "loesung": "5⁄18",
    "typischeFehler": [
     {
@@ -6967,7 +7055,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Jedes Hunderterfeld ist ein Ganzes. Wie viele Kästchen musst du färben, um 34⁄25 darzustellen?",
+   "text": "Jedes Hunderterfeld ist ein Ganzes. Gib an, wie viele Kästchen du färben musst, um 34⁄25 darzustellen.",
    "loesung": 136,
    "typischeFehler": [
     {
@@ -6999,7 +7087,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Mosaik hat 120 gleich große Steine. Tom hat schon 75 Steine gelegt und legt heute noch 10 dazu. Welcher Bruchteil des Mosaiks fehlt dann noch?",
+   "text": "Ein Mosaik hat 120 gleich große Steine. Tom hat schon 75 Steine gelegt und legt heute noch 10 dazu. Gib an, welcher Bruchteil des Mosaiks dann noch fehlt.",
    "loesung": "35⁄120",
    "typischeFehler": [
     {
@@ -7033,7 +7121,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis ist ein Ganzes, gefärbt ist 4⁄3. Ben sagt: „Das ist genauso viel wie 4⁄6.“ Stimmt das?",
+   "text": "Jeder Kreis ist ein Ganzes, gefärbt ist 4⁄3. Ben sagt: „Das ist genauso viel wie 4⁄6.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7087,7 +7175,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Streifen hat 20 gleich große Teile. 1⁄2 des Streifens ist rot und 1⁄5 ist blau gefärbt, kein Teil hat zwei Farben. Wie viele Teile sind weiß?",
+   "text": "Ein Streifen hat 20 gleich große Teile. 1⁄2 des Streifens ist rot und 1⁄5 ist blau gefärbt, kein Teil hat zwei Farben. Gib an, wie viele Teile weiß sind.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -7121,7 +7209,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Jeder Kreis ist in 6 gleich große Teile geteilt. Du sollst 16⁄6 färben. Wie viele Kreise brauchst du mindestens?",
+   "text": "Jeder Kreis ist in 6 gleich große Teile geteilt. Du sollst 16⁄6 färben. Gib an, wie viele Kreise du mindestens brauchst.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -7159,7 +7247,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis ist ein Ganzes.\nWelche gemischte Zahl passt zum Bild?",
+   "text": "Jeder Kreis ist ein Ganzes.\nKreuze an, welche gemischte Zahl zum Bild passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7220,7 +7308,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jedes Rechteck ist ein Ganzes.\nWie viel ist gefärbt?\nSchreibe als gemischte Zahl.",
+   "text": "Jedes Rechteck ist ein Ganzes.\nBerechne, wie viel gefärbt ist.\nSchreibe als gemischte Zahl.",
    "loesung": "2 2⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -7334,7 +7422,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jeder Kreis ist ein Ganzes.\nWie viel ist gefärbt?\nSchreibe als Bruch.",
+   "text": "Jeder Kreis ist ein Ganzes.\nBerechne, wie viel gefärbt ist.\nSchreibe als Bruch.",
    "loesung": "3⁄2",
    "typischeFehler": [
     {
@@ -7424,7 +7512,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Jeder Kreis ist ein Ganzes.\nIm Bild sind 2 Ganze gefärbt.\nWie viele Viertel sind das?",
+   "text": "Jeder Kreis ist ein Ganzes.\nIm Bild sind 2 Ganze gefärbt.\nBerechne, wie viele Viertel das sind.",
    "loesung": 8,
    "typischeFehler": [
     {
@@ -7571,7 +7659,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis ist ein Ganzes.\nWelcher Bruch ist genauso groß wie 2 2⁄3?",
+   "text": "Jeder Kreis ist ein Ganzes.\nKreuze an, welcher Bruch genauso groß wie 2 2⁄3 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7698,7 +7786,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Jeder Kuchen hat 6 gleich große Stücke.\nDie Gäste essen 7 Stücke.\nWie viele Kuchen sind das?\nSchreibe als gemischte Zahl.",
+   "text": "Jeder Kuchen hat 6 gleich große Stücke.\nDie Gäste essen 7 Stücke.\nBerechne, wie viele Kuchen das sind.\nSchreibe als gemischte Zahl.",
    "loesung": "1 1⁄6",
    "gemischt": true,
    "typischeFehler": [
@@ -7730,7 +7818,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif rechnet: 1 3⁄6 = 9⁄6\nStimmt das?",
+   "text": "Elif rechnet: 1 3⁄6 = 9⁄6\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -7869,7 +7957,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zwischen welchen beiden natürlichen Zahlen liegt 185⁄20? Gib die kleinere der beiden Zahlen an.",
+   "text": "Gib an, zwischen welchen beiden natürlichen Zahlen 185⁄20 liegt. Gib die kleinere der beiden Zahlen an.",
    "loesung": 9,
    "typischeFehler": [
     {
@@ -7906,7 +7994,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Eine Pizza hat 8 gleich große Stücke. 9 Kinder essen je 2 Stücke. Wie viele Pizzen sind das zusammen? Schreibe als gemischte Zahl.",
+   "text": "Eine Pizza hat 8 gleich große Stücke. 9 Kinder essen je 2 Stücke. Berechne, wie viele Pizzen das zusammen sind. Schreibe als gemischte Zahl.",
    "loesung": "2 2⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -7938,7 +8026,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -8010,7 +8098,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Der Scheinbruch 168⁄12 ist eine natürliche Zahl. Welche?",
+   "text": "Der Scheinbruch 168⁄12 ist eine natürliche Zahl. Gib sie an.",
    "loesung": 14,
    "typischeFehler": [
     {
@@ -8042,7 +8130,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? {{a}}⁄30 = 9 15⁄30",
+   "text": "Ergänze den fehlenden Zähler. {{a}}⁄30 = 9 15⁄30",
    "luecken": {
     "a": {
      "loesung": 285,
@@ -8078,7 +8166,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Welche Zahl ist am größten?",
+   "text": "Kreuze an, welche Zahl am größten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8157,7 +8245,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch hat den Nenner 7 und liegt zwischen 5 und 6. Er ist keine natürliche Zahl. Wie viele solche Brüche gibt es?",
+   "text": "Ein Bruch hat den Nenner 7 und liegt zwischen 5 und 6. Er ist keine natürliche Zahl. Berechne, wie viele solche Brüche es gibt.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -8289,7 +8377,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Erweitere 1⁄5 mit 3.\nWelcher Bruch stimmt?",
+   "text": "Erweitere 1⁄5 mit 3.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8479,7 +8567,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 2⁄3 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nWelcher Bruch ist jetzt gefärbt?",
+   "text": "Im Streifen ist 2⁄3 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nKreuze an, welcher Bruch jetzt gefärbt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8540,7 +8628,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Du erweiterst 1⁄2 mit 10.\nWie heißt der neue Nenner?",
+   "text": "Du erweiterst 1⁄2 mit 10.\nGib an, wie der neue Nenner heißt.",
    "loesung": 20,
    "typischeFehler": [
     {
@@ -8705,7 +8793,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "2⁄7 wurde erweitert zu 12⁄42.\nWie heißt die Erweiterungszahl?",
+   "text": "2⁄7 wurde erweitert zu 12⁄42.\nGib an, wie die Erweiterungszahl heißt.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -8751,7 +8839,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 5⁄6 gefärbt.\nErweitere mit 6.\nWelcher Bruch stimmt?",
+   "text": "Im Streifen ist 5⁄6 gefärbt.\nErweitere mit 6.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8874,7 +8962,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Sara erweitert 7⁄8 mit 8.\nSara rechnet: 7⁄8 = 56⁄8\nStimmt das?",
+   "text": "Sara erweitert 7⁄8 mit 8.\nSara rechnet: 7⁄8 = 56⁄8\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -8954,7 +9042,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Erweitere 5⁄8 zuerst mit 2. Erweitere das Ergebnis dann mit 7. Wie heißt der Bruch am Ende?",
+   "text": "Erweitere 5⁄8 zuerst mit 2. Erweitere das Ergebnis dann mit 7. Gib an, wie der Bruch am Ende heißt.",
    "loesung": "70⁄112",
    "typischeFehler": [
     {
@@ -9001,7 +9089,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "5⁄16 wurde erweitert. Herausgekommen ist 30⁄96. Mit welcher Zahl wurde erweitert?",
+   "text": "5⁄16 wurde erweitert. Herausgekommen ist 30⁄96. Gib an, mit welcher Zahl erweitert wurde.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -9097,7 +9185,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Ein Blechkuchen ist in 10 gleich große Stücke geschnitten, 1 davon ist noch übrig. Jetzt wird jedes Stück in 2 gleich große Teile geteilt. Welcher Bruchteil ist übrig? Schreibe den Bruch mit dem neuen Nenner.",
+   "text": "Ein Blechkuchen ist in 10 gleich große Stücke geschnitten, 1 davon ist noch übrig. Jetzt wird jedes Stück in 2 gleich große Teile geteilt. Gib an, welcher Bruchteil übrig ist. Schreibe den Bruch mit dem neuen Nenner.",
    "loesung": "2⁄20",
    "typischeFehler": [
     {
@@ -9138,7 +9226,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Noah rechnet 3⁄7 = 7⁄11 und sagt: „Ich habe oben und unten 4 dazugezählt.“ Stimmt die Gleichung?",
+   "text": "Noah rechnet 3⁄7 = 7⁄11 und sagt: „Ich habe oben und unten 4 dazugezählt.“ Beurteile die Gleichung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9221,7 +9309,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch wird zuerst mit 5 und dann mit 7 erweitert. Mit welcher einen Zahl hättest du ihn gleich erweitern können?",
+   "text": "Ein Bruch wird zuerst mit 5 und dann mit 7 erweitert. Gib an, mit welcher einen Zahl du ihn gleich hättest erweitern können.",
    "loesung": 35,
    "typischeFehler": [
     {
@@ -9253,7 +9341,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Erweitere 3⁄4 nacheinander mit 4, mit 5 und mit 2. Wie heißt der Bruch am Ende?",
+   "text": "Erweitere 3⁄4 nacheinander mit 4, mit 5 und mit 2. Gib an, wie der Bruch am Ende heißt.",
    "loesung": "120⁄160",
    "typischeFehler": [
     {
@@ -9306,7 +9394,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Elif behauptet: „45⁄54 ist genauso groß wie 5⁄6, denn der Bruch wurde nur mit 9 erweitert.“ Stimmt das?",
+   "text": "Elif behauptet: „45⁄54 ist genauso groß wie 5⁄6, denn der Bruch wurde nur mit 9 erweitert.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9344,7 +9432,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In einem Mosaik ist 9⁄40 der Fläche blau. Die Fläche wird in ein Raster mit 600 gleich großen Feldern geteilt. Wie viele Felder sind blau?",
+   "text": "In einem Mosaik ist 9⁄40 der Fläche blau. Die Fläche wird in ein Raster mit 600 gleich großen Feldern geteilt. Gib an, wie viele Felder blau sind.",
    "loesung": 135,
    "typischeFehler": [
     {
@@ -9383,7 +9471,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch mit dem Nenner 7 wird erweitert. Der neue Bruch heißt 48⁄56. Wie hieß der Zähler vorher?",
+   "text": "Ein Bruch mit dem Nenner 7 wird erweitert. Der neue Bruch heißt 48⁄56. Gib an, wie der Zähler vorher hieß.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -9413,7 +9501,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Beide Streifen sind gleich weit gefärbt.\nWelcher Zähler fehlt?\n4⁄5 = {{a}}⁄10",
+   "text": "Beide Streifen sind gleich weit gefärbt.\nErgänze den fehlenden Zähler.\n4⁄5 = {{a}}⁄10",
    "luecken": {
     "a": {
      "loesung": 8,
@@ -9488,7 +9576,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "In welcher Figur ist genauso viel gefärbt wie 1⁄3?",
+   "text": "Kreuze an, in welcher Figur genauso viel gefärbt wie 1⁄3 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9559,7 +9647,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Kreis ist 1⁄2 gefärbt.\nWelcher Bruch ist genauso groß?",
+   "text": "Im Kreis ist 1⁄2 gefärbt.\nKreuze an, welcher Bruch genauso groß ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -9611,7 +9699,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "In beiden Kreisen ist gleich viel gefärbt.\nWelcher Zähler fehlt?\n1⁄4 = {{a}}⁄8",
+   "text": "In beiden Kreisen ist gleich viel gefärbt.\nErgänze den fehlenden Zähler.\n1⁄4 = {{a}}⁄8",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -9673,7 +9761,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche sind genauso groß wie 1⁄3?\nKreuze alle an.",
+   "text": "Kreuze an, welche Brüche genauso groß wie 1⁄3 sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9729,7 +9817,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Beide Streifen sind gleich weit gefärbt.\nWelcher Nenner fehlt?\n1⁄5 = 2⁄{{a}}",
+   "text": "Beide Streifen sind gleich weit gefärbt.\nErgänze den fehlenden Nenner.\n1⁄5 = 2⁄{{a}}",
    "luecken": {
     "a": {
      "loesung": 10,
@@ -9904,7 +9992,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Kreis ist 1⁄2 gefärbt.\nWelche Brüche sind dazu gleichwertig?\nKreuze alle an.",
+   "text": "Im Kreis ist 1⁄2 gefärbt.\nKreuze an, welche Brüche dazu gleichwertig sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -9959,7 +10047,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Nenner fehlt?\n7⁄9 = 56⁄{{a}}",
+   "text": "Ergänze den fehlenden Nenner.\n7⁄9 = 56⁄{{a}}",
    "luecken": {
     "a": {
      "loesung": 72,
@@ -10005,7 +10093,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Alle drei Streifen sind gleich weit gefärbt.\nWelche Zähler fehlen?\n1⁄2 = {{a}}⁄6 = {{b}}⁄12",
+   "text": "Alle drei Streifen sind gleich weit gefärbt.\nErgänze die fehlenden Zähler.\n1⁄2 = {{a}}⁄6 = {{b}}⁄12",
    "luecken": {
     "a": {
      "loesung": 3,
@@ -10104,7 +10192,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Kreis ist 5⁄6 gefärbt.\nNoah sagt: 5⁄6 = 10⁄18\nStimmt das?",
+   "text": "Im Kreis ist 5⁄6 gefärbt.\nNoah sagt: 5⁄6 = 10⁄18\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -10204,7 +10292,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Die drei Brüche sind gleichwertig. Welche Zahlen fehlen? 5⁄9 = {{a}}⁄36 = 45⁄{{b}}",
+   "text": "Die drei Brüche sind gleichwertig. Ergänze die fehlenden Zahlen. 5⁄9 = {{a}}⁄36 = 45⁄{{b}}",
    "luecken": {
     "a": {
      "loesung": 20,
@@ -10269,7 +10357,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche lassen sich auf den Nenner 48 erweitern? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die sich auf den Nenner 48 erweitern lassen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -10418,7 +10506,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Zwei Brüche haben die Nenner 6 und 8. Auf welchen gemeinsamen Nenner kannst du beide erweitern? Gib den kleinsten an.",
+   "text": "Zwei Brüche haben die Nenner 6 und 8. Gib an, auf welchen gemeinsamen Nenner du beide erweitern kannst. Gib den kleinsten an.",
    "loesung": 24,
    "typischeFehler": [
     {
@@ -10501,7 +10589,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? {{a}}⁄25 = 228⁄300",
+   "text": "Ergänze den fehlenden Zähler. {{a}}⁄25 = 228⁄300",
    "luecken": {
     "a": {
      "loesung": 19,
@@ -10534,7 +10622,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche sind gleichwertig zu 3⁄8? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die gleichwertig zu 3⁄8 sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -10579,7 +10667,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche lassen sich auf den Nenner 120 erweitern? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die sich auf den Nenner 120 erweitern lassen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -10630,7 +10718,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch ist gleichwertig zu 7⁄13 und hat den Zähler 91. Wie heißt sein Nenner?",
+   "text": "Ein Bruch ist gleichwertig zu 7⁄13 und hat den Zähler 91. Gib an, wie sein Nenner heißt.",
    "loesung": 169,
    "typischeFehler": [
     {
@@ -10665,7 +10753,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie viele Brüche mit einem Nenner von höchstens 81 sind gleichwertig zu 4⁄9? Zähle 4⁄9 selbst mit, und zähle nur Brüche, die durch Erweitern entstehen.",
+   "text": "Berechne, wie viele Brüche mit einem Nenner von höchstens 81 gleichwertig zu 4⁄9 sind. Zähle 4⁄9 selbst mit, und zähle nur Brüche, die durch Erweitern entstehen.",
    "loesung": 9,
    "typischeFehler": [
     {
@@ -10793,7 +10881,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Kürze 6⁄15 mit 3.\nWelcher Bruch stimmt?",
+   "text": "Kürze 6⁄15 mit 3.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -10981,7 +11069,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 4⁄6 gefärbt.\nImmer 2 Teile werden zu einem Teil zusammengefasst.\nWelcher Bruch ist jetzt gefärbt?",
+   "text": "Im Streifen ist 4⁄6 gefärbt.\nImmer 2 Teile werden zu einem Teil zusammengefasst.\nKreuze an, welcher Bruch jetzt gefärbt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11043,7 +11131,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Du kürzt 15⁄18 mit 3.\nWie heißt der neue Zähler?",
+   "text": "Du kürzt 15⁄18 mit 3.\nGib an, wie der neue Zähler heißt.",
    "loesung": 5,
    "typischeFehler": [
     {
@@ -11214,7 +11302,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "35⁄60 wurde gekürzt zu 7⁄12.\nWie heißt die Kürzungszahl?",
+   "text": "35⁄60 wurde gekürzt zu 7⁄12.\nGib an, wie die Kürzungszahl heißt.",
    "loesung": 5,
    "typischeFehler": [
     {
@@ -11260,7 +11348,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 6⁄15 gefärbt.\nKürze mit 3.\nWelcher Bruch stimmt?",
+   "text": "Im Streifen ist 6⁄15 gefärbt.\nKürze mit 3.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11324,7 +11412,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 4⁄12 gefärbt.\nMit welchen Zahlen kannst du den Bruch kürzen?\nKreuze alle an.",
+   "text": "Im Streifen ist 4⁄12 gefärbt.\nKreuze alle an, mit welchen Zahlen du den Bruch kürzen kannst.",
    "mehrfach": true,
    "optionen": [
     {
@@ -11382,7 +11470,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ole kürzt 30⁄48 mit 6.\nOle rechnet: 30⁄48 = 5⁄48\nStimmt das?",
+   "text": "Ole kürzt 30⁄48 mit 6.\nOle rechnet: 30⁄48 = 5⁄48\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11458,7 +11546,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Kürze 40⁄60 zuerst mit 5. Kürze das Ergebnis dann mit 4. Wie heißt der Bruch am Ende?",
+   "text": "Kürze 40⁄60 zuerst mit 5. Kürze das Ergebnis dann mit 4. Gib an, wie der Bruch am Ende heißt.",
    "loesung": "2⁄3",
    "typischeFehler": [
     {
@@ -11505,7 +11593,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "72⁄200 wurde gekürzt. Herausgekommen ist 9⁄25. Mit welcher Zahl wurde gekürzt?",
+   "text": "72⁄200 wurde gekürzt. Herausgekommen ist 9⁄25. Gib an, mit welcher Zahl gekürzt wurde.",
    "loesung": 8,
    "typischeFehler": [
     {
@@ -11601,7 +11689,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Mit welchen Zahlen lässt sich 40⁄60 kürzen? Kreuze alle an.",
+   "text": "Kreuze alle Zahlen an, mit denen sich 40⁄60 kürzen lässt.",
    "mehrfach": true,
    "optionen": [
     {
@@ -11647,7 +11735,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ida kürzt 50⁄60 so: Den Zähler teilt Ida durch 10, den Nenner durch 10. Das Ergebnis ist 5⁄6. Stimmt die Gleichung 50⁄60 = 5⁄6?",
+   "text": "Ida kürzt 50⁄60 so: Den Zähler teilt Ida durch 10, den Nenner durch 10. Das Ergebnis ist 5⁄6. Prüfe, ob die Gleichung 50⁄60 = 5⁄6 stimmt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -11691,7 +11779,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Kürze 288⁄336 nacheinander mit 2, mit 6 und mit 4. Wie heißt der Bruch am Ende?",
+   "text": "Kürze 288⁄336 nacheinander mit 2, mit 6 und mit 4. Gib an, wie der Bruch am Ende heißt.",
    "loesung": "6⁄7",
    "typischeFehler": [
     {
@@ -11744,7 +11832,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch wird zuerst mit 9 und dann mit 8 gekürzt. Mit welcher einen Zahl hättest du ihn gleich kürzen können?",
+   "text": "Ein Bruch wird zuerst mit 9 und dann mit 8 gekürzt. Gib an, mit welcher einen Zahl du ihn gleich hättest kürzen können.",
    "loesung": 72,
    "typischeFehler": [
     {
@@ -11776,7 +11864,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "299⁄345 wurde in einem Schritt zu 13⁄15 gekürzt. Mit welcher Zahl?",
+   "text": "299⁄345 wurde in einem Schritt zu 13⁄15 gekürzt. Gib die Zahl an.",
    "loesung": 23,
    "typischeFehler": [
     {
@@ -11819,7 +11907,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Mit welchen Zahlen lässt sich 108⁄180 kürzen? Kreuze alle an.",
+   "text": "Kreuze alle Zahlen an, mit denen sich 108⁄180 kürzen lässt.",
    "mehrfach": true,
    "optionen": [
     {
@@ -11868,7 +11956,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Ein Bruch wurde mit 7 gekürzt. Herausgekommen ist 3⁄8. Wie hieß der Bruch vorher?",
+   "text": "Ein Bruch wurde mit 7 gekürzt. Herausgekommen ist 3⁄8. Gib an, wie der Bruch vorher hieß.",
    "loesung": "21⁄56",
    "typischeFehler": [
     {
@@ -11907,7 +11995,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Mit wie vielen verschiedenen Zahlen kannst du 45⁄75 kürzen? Zähle nur Zahlen, die größer als 1 sind.",
+   "text": "Gib an, mit wie vielen verschiedenen Zahlen du 45⁄75 kürzen kannst. Zähle nur Zahlen, die größer als 1 sind.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -12005,7 +12093,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Kreis ist 6⁄12 gefärbt.\nAlle drei Brüche sind gleich groß.\nWelcher Bruch ist so weit wie möglich gekürzt?",
+   "text": "Im Kreis ist 6⁄12 gefärbt.\nAlle drei Brüche sind gleich groß.\nKreuze an, welcher Bruch so weit wie möglich gekürzt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -12061,7 +12149,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Welcher Bruchteil ist gefärbt?\nKürze so weit wie möglich.",
+   "text": "Gib an, welcher Bruchteil gefärbt ist.\nKürze so weit wie möglich.",
    "loesung": "1⁄6",
    "typischeFehler": [
     {
@@ -12575,7 +12663,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Im Bild siehst du 16 Kugeln.\nWelcher Bruchteil der Kugeln ist gefärbt?\nKürze vollständig.",
+   "text": "Im Bild siehst du 16 Kugeln.\nGib an, welcher Bruchteil der Kugeln gefärbt ist.\nKürze vollständig.",
    "loesung": "3⁄4",
    "typischeFehler": [
     {
@@ -12641,7 +12729,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche sind vollständig gekürzt?\nKreuze alle an.",
+   "text": "Kreuze an, welche Brüche vollständig gekürzt sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -12721,7 +12809,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Von 128 Fahrrädern sind 56 Mountainbikes. Welcher Anteil der Fahrräder ist das? Kürze vollständig.",
+   "text": "Von 128 Fahrrädern sind 56 Mountainbikes. Gib an, welcher Anteil der Fahrräder das ist. Kürze vollständig.",
    "loesung": "7⁄16",
    "typischeFehler": [
     {
@@ -12820,7 +12908,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche ergeben vollständig gekürzt 3⁄5? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die vollständig gekürzt 3⁄5 ergeben.",
    "mehrfach": true,
    "optionen": [
     {
@@ -12867,7 +12955,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Der Bruch ergibt vollständig gekürzt 4⁄9. Welcher Nenner fehlt? 40⁄{{a}} = 4⁄9",
+   "text": "Der Bruch ergibt vollständig gekürzt 4⁄9. Ergänze den fehlenden Nenner. 40⁄{{a}} = 4⁄9",
    "luecken": {
     "a": {
      "loesung": 90,
@@ -12947,7 +13035,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Mit welcher größten Zahl kannst du 54⁄72 kürzen?",
+   "text": "Gib an, mit welcher größten Zahl du 54⁄72 kürzen kannst.",
    "loesung": 18,
    "typischeFehler": [
     {
@@ -13017,7 +13105,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Hier wurde gekürzt. Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Hier wurde gekürzt. Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -13060,7 +13148,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Von 240 Aufgaben sind 100 schon gelöst. Welcher Anteil ist noch übrig? Kürze vollständig.",
+   "text": "Von 240 Aufgaben sind 100 schon gelöst. Gib an, welcher Anteil noch übrig ist. Kürze vollständig.",
    "loesung": "7⁄12",
    "typischeFehler": [
     {
@@ -13090,7 +13178,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch ergibt vollständig gekürzt 7⁄9. Sein Zähler und sein Nenner haben zusammen die Summe 128. Wie heißt der Zähler dieses Bruchs?",
+   "text": "Ein Bruch ergibt vollständig gekürzt 7⁄9. Sein Zähler und sein Nenner haben zusammen die Summe 128. Gib an, wie der Zähler dieses Bruchs heißt.",
    "loesung": 56,
    "typischeFehler": [
     {
@@ -13120,6 +13208,1699 @@
    ]
   },
   {
+   "id": "6.1.X1-R1-F-01",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "12 Plättchen liegen in Reihen.\nIn jeder Reihe liegen 4 Plättchen.\nGib an, wie viele Reihen es sind.",
+   "loesung": 3,
+   "typischeFehler": [
+    {
+     "wert": 4,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "wert": 48,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle die Reihen im Bild.",
+    "beispiel": "8 Plättchen, je 4 in einer Reihe: Das sind 2 Reihen.",
+    "loesungsschritt": "Rechne 12 : 4."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 6,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    "12 : 4 = 3"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-F-02",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "18 Plättchen liegen in 3 Reihen.\nJede Reihe ist gleich lang.\nGib an, wie viele Plättchen in einer Reihe liegen.",
+   "loesung": 6,
+   "typischeFehler": [
+    {
+     "wert": 3,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "wert": 54,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Zähle die Plättchen in einer Reihe.",
+    "beispiel": "10 Plättchen in 2 Reihen: In jeder Reihe liegen 5.",
+    "loesungsschritt": "Rechne 18 : 3."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 8,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    "18 : 3 = 6"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-F-03",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "15 Plättchen sollen in gleich lange Reihen.\nEs bleibt kein Plättchen übrig.\nKreuze die passende Reihenlänge an.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "5",
+     "richtig": true
+    },
+    {
+     "text": "4",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "2",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne 15 geteilt durch die Reihenlänge. Bleibt ein Rest, passt sie nicht.",
+    "beispiel": "15 : 3 = 5. Reihen mit 3 Plättchen passen.",
+    "loesungsschritt": "Rechne 15 : 5, 15 : 4 und 15 : 2."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 7,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 15,
+     "gilt": true
+    },
+    "15 : 5 = 3"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-F-04",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "20 Plättchen sollen in gleich lange Reihen.\nEs bleibt kein Plättchen übrig.\nKreuze alle passenden Reihenlängen an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "6",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "5",
+     "richtig": true
+    },
+    {
+     "text": "4",
+     "richtig": true
+    },
+    {
+     "text": "3",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Rechne 20 geteilt durch die Reihenlänge. Bleibt ein Rest, passt sie nicht.",
+    "beispiel": "20 : 2 = 10. Reihen mit 2 Plättchen passen.",
+    "loesungsschritt": "Rechne 20 : 4, 20 : 5, 20 : 3 und 20 : 6."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 7,
+    "h": 6,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 20,
+     "gilt": true
+    },
+    "20 : 4 = 5",
+    "20 : 5 = 4"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-F-05",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Im Bild liegen 15 Plättchen in 3 Reihen zu 5.\nKreuze alle Teiler von 15 an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "4",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "1",
+     "richtig": true
+    },
+    {
+     "text": "3",
+     "richtig": true
+    },
+    {
+     "text": "5",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ein Teiler geht ohne Rest in die Zahl.",
+    "beispiel": "2 ist ein Teiler von 8, denn 8 : 2 = 4.",
+    "loesungsschritt": "Rechne 15 : 1, 15 : 3, 15 : 5 und 15 : 4."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 7,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 15,
+     "gilt": true
+    },
+    "15 : 3 = 5",
+    "15 : 5 = 3",
+    "15 : 1 = 15"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-F-06",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "F",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "zahl",
+   "text": "24 Stühle stehen in 4 gleich langen Reihen.\nGib an, wie viele Stühle in einer Reihe stehen.",
+   "loesung": 6,
+   "typischeFehler": [
+    {
+     "wert": 4,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "wert": 96,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "wert": 20,
+     "fehlvorstellung": "sub-addiert"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Verteile die Stühle gerecht auf 4 Reihen.",
+    "beispiel": "12 Stühle in 4 Reihen: In jeder Reihe stehen 3.",
+    "loesungsschritt": "Rechne 24 : 4."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 8,
+    "h": 6,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   "nachweis": [
+    "24 : 4 = 6"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-01",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Prüfe die Zahl 135 mit den Teilbarkeitsregeln.\nKreuze alle passenden Teiler an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "2",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "10",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "3",
+     "richtig": true
+    },
+    {
+     "text": "5",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Durch 2: Die letzte Ziffer ist gerade. Durch 5: Die letzte Ziffer ist 0 oder 5. Durch 10: Die letzte Ziffer ist 0. Durch 3: Die Quersumme ist durch 3 teilbar.",
+    "beispiel": "135: Die Quersumme ist 1 + 3 + 5 = 9. 9 ist durch 3 teilbar. Also ist 135 durch 3 teilbar.",
+    "loesungsschritt": "Prüfe jede Regel einzeln."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 135,
+     "gilt": true
+    },
+    "135 : 3 = 45",
+    "135 : 5 = 27"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-02",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Prüfe die Zahl 240 mit den Teilbarkeitsregeln.\nKreuze alle passenden Teiler an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "2",
+     "richtig": true
+    },
+    {
+     "text": "7",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "5",
+     "richtig": true
+    },
+    {
+     "text": "3",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Durch 2: Die letzte Ziffer ist gerade. Durch 5: Die letzte Ziffer ist 0 oder 5. Durch 10: Die letzte Ziffer ist 0. Durch 3: Die Quersumme ist durch 3 teilbar.",
+    "beispiel": "135: Die Quersumme ist 1 + 3 + 5 = 9. 9 ist durch 3 teilbar. Also ist 135 durch 3 teilbar.",
+    "loesungsschritt": "Prüfe jede Regel einzeln."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 240,
+     "gilt": true
+    },
+    "240 : 2 = 120",
+    "240 : 3 = 80",
+    "240 : 5 = 48"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-03",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Im Bild liegen 18 Plättchen in 3 Reihen.\nKreuze alle Teiler von 18 an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "9",
+     "richtig": true
+    },
+    {
+     "text": "6",
+     "richtig": true
+    },
+    {
+     "text": "4",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "2",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Suche Paare: 1 · 18, 2 · 9, 3 · 6.",
+    "beispiel": "Die Teiler von 10 sind 1, 2, 5 und 10.",
+    "loesungsschritt": "Rechne 18 : 2, 18 : 4, 18 : 6 und 18 : 9."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 8,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 18,
+     "gilt": true
+    },
+    "18 : 2 = 9",
+    "18 : 6 = 3",
+    "18 : 9 = 2"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-04",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Die Zahl 4527 hat die Ziffern 4, 5, 2 und 7.\nDie Quersumme hilft beim Test auf Teilbarkeit durch 3.\nBerechne die Quersumme von 4527.",
+   "loesung": 18,
+   "typischeFehler": [
+    {
+     "wert": 27,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "wert": 7,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Die Quersumme ist die Summe aller Ziffern.",
+    "beispiel": "Die Quersumme von 312 ist 3 + 1 + 2 = 6.",
+    "loesungsschritt": "Rechne 4 + 5 + 2 + 7."
+   },
+   "nachweis": [
+    "4 + 5 + 2 + 7 = 18",
+    "4527 : 3 = 1509"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-05",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Eine Primzahl hat genau zwei Teiler: 1 und sich selbst.\nKreuze alle Primzahlen an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "7",
+     "richtig": true
+    },
+    {
+     "text": "2",
+     "richtig": true
+    },
+    {
+     "text": "9",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "1",
+     "richtig": false,
+     "fehlvorstellung": "eins-ist-primzahl"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Suche zu jeder Zahl alle Teiler.",
+    "beispiel": "5 ist eine Primzahl. Die Teiler von 5 sind nur 1 und 5.",
+    "loesungsschritt": "Die 9 hat die Teiler 1, 3 und 9."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 5,
+    "h": 5,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "prim",
+     "gilt": true
+    }
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-G-06",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "G",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen",
+    "kommunizieren"
+   ],
+   "format": "auswahl",
+   "text": "Lea sucht Teiler von 30.\nKreuze alle Teiler von 30 an.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "6",
+     "richtig": true
+    },
+    {
+     "text": "8",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "60",
+     "richtig": false,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "text": "3",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Ein Teiler ist nie größer als die Zahl selbst.",
+    "beispiel": "6 ist ein Teiler von 30, denn 30 : 6 = 5.",
+    "loesungsschritt": "Rechne 30 geteilt durch jede Zahl."
+   },
+   "bild": {
+    "art": "gitter",
+    "b": 8,
+    "h": 7,
+    "zellen": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "teilt",
+     "zahl": 30,
+     "gilt": true
+    },
+    "30 : 3 = 10",
+    "30 : 6 = 5"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-01",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Kreuze alle Zahlen an, die durch 9 teilbar sind.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "4321",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "8271",
+     "richtig": true
+    },
+    {
+     "text": "4554",
+     "richtig": true
+    },
+    {
+     "text": "918",
+     "richtig": true
+    },
+    {
+     "text": "1235",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Durch 9: Die Quersumme ist durch 9 teilbar.",
+    "loesungsschritt": "Die Quersumme von 918 ist 9 + 1 + 8 = 18. 18 ist durch 9 teilbar."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "vielfaches",
+     "durch": 9,
+     "gilt": true
+    },
+    "918 : 9 = 102",
+    "4554 : 9 = 506",
+    "8271 : 9 = 919"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-02",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Zerlege 60 in Primfaktoren.\nErgänze die fehlenden Zahlen.\n60 = 2 · 2 · {{a}} · {{b}}",
+   "luecken": {
+    "a": {
+     "loesung": 3,
+     "typischeFehler": []
+    },
+    "b": {
+     "loesung": 5,
+     "typischeFehler": [
+      {
+       "wert": 15,
+       "fehlvorstellung": "teilbar-regel-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Eine Primfaktorzerlegung schreibt eine Zahl als Produkt von Primzahlen.",
+    "loesungsschritt": "Zerlege Schritt für Schritt, zum Beispiel 36 = 2 · 18 = 2 · 2 · 9 = 2 · 2 · 3 · 3."
+   },
+   "nachweis": [
+    "2 · 2 · 3 · 5 = 60"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-03",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Zerlege 84 in Primfaktoren.\nErgänze die fehlenden Zahlen.\n84 = 2 · {{a}} · 3 · {{b}}",
+   "luecken": {
+    "a": {
+     "loesung": 2,
+     "typischeFehler": []
+    },
+    "b": {
+     "loesung": 7,
+     "typischeFehler": [
+      {
+       "wert": 14,
+       "fehlvorstellung": "teilbar-regel-verwechselt"
+      }
+     ]
+    }
+   },
+   "hilfen": {
+    "tipp": "Eine Primfaktorzerlegung schreibt eine Zahl als Produkt von Primzahlen.",
+    "loesungsschritt": "Zerlege Schritt für Schritt, zum Beispiel 90 = 2 · 45 = 2 · 3 · 15 = 2 · 3 · 3 · 5."
+   },
+   "nachweis": [
+    "2 · 2 · 3 · 7 = 84"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-04",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Die Nenner sind 6 und 8.\nBestimme das kleinste gemeinsame Vielfache von 6 und 8.",
+   "loesung": 24,
+   "typischeFehler": [
+    {
+     "wert": 48,
+     "fehlvorstellung": "kgv-produkt"
+    },
+    {
+     "wert": 2,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Schreibe die Vielfachen von 8 auf: 8, 16, 24 … Welches ist auch ein Vielfaches von 6?",
+    "loesungsschritt": "Prüfe 8, 16, 24 der Reihe nach."
+   },
+   "nachweis": [
+    "4 · 6 = 24",
+    "3 · 8 = 24"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-05",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Bestimme das kleinste gemeinsame Vielfache von 12 und 18.",
+   "loesung": 36,
+   "typischeFehler": [
+    {
+     "wert": 216,
+     "fehlvorstellung": "kgv-produkt"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Schreibe die Vielfachen von 18 auf und prüfe, ob sie durch 12 teilbar sind.",
+    "loesungsschritt": "18 ist nicht durch 12 teilbar. 36 ist durch 12 teilbar."
+   },
+   "nachweis": [
+    "3 · 12 = 36",
+    "2 · 18 = 36"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-M-06",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "M",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Die Einmaleins-Reihe hilft nicht mehr bei großen Zahlen.\nKreuze alle Zahlen an, die durch 3 teilbar sind.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "1236",
+     "richtig": true
+    },
+    {
+     "text": "7413",
+     "richtig": true
+    },
+    {
+     "text": "2501",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "5552",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Durch 3: Die Quersumme ist durch 3 teilbar.",
+    "loesungsschritt": "Die Quersumme von 1236 ist 1 + 2 + 3 + 6 = 12. 12 ist durch 3 teilbar."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "vielfaches",
+     "durch": 3,
+     "gilt": true
+    },
+    "1236 : 3 = 412",
+    "7413 : 3 = 2471"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-01",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 1,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "Kreuze alle Zahlen an, die durch 6 teilbar sind.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "236",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "114",
+     "richtig": true
+    },
+    {
+     "text": "1002",
+     "richtig": true
+    },
+    {
+     "text": "522",
+     "richtig": true
+    },
+    {
+     "text": "1040",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "333",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Durch 6 teilbar ist eine Zahl, wenn sie durch 2 und durch 3 teilbar ist."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "vielfaches",
+     "durch": 6,
+     "gilt": true
+    },
+    "114 : 6 = 19",
+    "522 : 6 = 87",
+    "1002 : 6 = 167"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-02",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Finn sagt: „Jede Zahl, die durch 2 und durch 4 teilbar ist, ist auch durch 8 teilbar.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt nicht. 12 ist durch 2 und durch 4 teilbar, aber nicht durch 8.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt, denn 2 · 4 = 8.",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "Stimmt nur für gerade Zahlen.",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Suche ein Gegenbeispiel unter den Vielfachen von 4."
+   },
+   "nachweis": [
+    {
+     "art": "urteil",
+     "stimmt": false,
+     "behauptung": "12 : 8 = 1,5"
+    },
+    "12 : 4 = 3",
+    "12 : 2 = 6",
+    "2 · 4 = 8"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-03",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "zahl",
+   "text": "Bestimme die kleinste Zahl über 100, die durch 6 und durch 9 teilbar ist.",
+   "loesung": 108,
+   "typischeFehler": [
+    {
+     "wert": 102,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "wert": 154,
+     "fehlvorstellung": "kgv-produkt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Eine Zahl, die durch 6 und 9 teilbar ist, ist ein Vielfaches des kgV von 6 und 9."
+   },
+   "nachweis": [
+    {
+     "art": "grenzVielfaches",
+     "durch": 18,
+     "grenze": 100,
+     "zahl": 108
+    },
+    "2 · 9 = 18",
+    "3 · 6 = 18",
+    "6 · 18 = 108"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-04",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "probleme-loesen"
+   ],
+   "format": "auswahl",
+   "text": "In der Zahl 4▢2 fehlt eine Ziffer.\nKreuze alle Zahlen an, die du so bilden kannst und die durch 6 teilbar sind.",
+   "mehrfach": true,
+   "optionen": [
+    {
+     "text": "412",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "452",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "402",
+     "richtig": true
+    },
+    {
+     "text": "432",
+     "richtig": true
+    },
+    {
+     "text": "492",
+     "richtig": true
+    },
+    {
+     "text": "462",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "4▢2 ist gerade. Es bleibt die Regel für 3: Die Quersumme muss durch 3 teilbar sein."
+   },
+   "nachweis": [
+    {
+     "art": "zahlenwahl",
+     "eigenschaft": "vielfaches",
+     "durch": 6,
+     "gilt": true
+    },
+    "4 + 2 = 6",
+    "402 : 6 = 67",
+    "432 : 6 = 72",
+    "462 : 6 = 77",
+    "492 : 6 = 82"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-05",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Mia sagt: „Ist die Quersumme einer Zahl durch 9 teilbar, dann ist die Zahl auch durch 3 teilbar.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt nicht. Für 3 gilt eine andere Regel.",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    },
+    {
+     "text": "Stimmt. Eine Zahl, die durch 9 teilbar ist, ist auch durch 3 teilbar, denn 9 = 3 · 3.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt nur, wenn die letzte Ziffer 3 ist.",
+     "richtig": false,
+     "fehlvorstellung": "teilbar-regel-verwechselt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Vergleiche die Regeln für 3 und für 9."
+   },
+   "nachweis": [
+    {
+     "art": "urteil",
+     "stimmt": true,
+     "behauptung": "9 : 3 = 3"
+    },
+    "3 · 3 = 9"
+   ]
+  },
+  {
+   "id": "6.1.X1-R1-E-06",
+   "lernziel": "6.1.X1-R1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Zwei Busse fahren gleichzeitig ab.\nBus A fährt alle 12 Minuten, Bus B alle 18 Minuten.\nBerechne, nach wie vielen Minuten beide wieder gleichzeitig abfahren.",
+   "loesung": 36,
+   "typischeFehler": [
+    {
+     "wert": 216,
+     "fehlvorstellung": "kgv-produkt"
+    },
+    {
+     "wert": 6,
+     "fehlvorstellung": "teiler-vielfache-verwechselt"
+    },
+    {
+     "wert": 30,
+     "fehlvorstellung": "sub-addiert"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Gesucht ist das kleinste gemeinsame Vielfache von 12 und 18."
+   },
+   "einheit": "min",
+   "nachweis": [
+    "3 · 12 = 36",
+    "2 · 18 = 36"
+   ]
+  },
+  {
    "id": "6.1.4-V1-F-01",
    "lernziel": "6.1.4-V1",
    "niveau": "F",
@@ -13129,7 +14910,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n7⁄9 ▢ 6⁄9",
+   "text": "Kreuze das passende Zeichen an.\n7⁄9 ▢ 6⁄9",
    "mehrfach": false,
    "optionen": [
     {
@@ -13213,7 +14994,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n3⁄8 ▢ 3⁄4",
+   "text": "Kreuze das passende Zeichen an.\n3⁄8 ▢ 3⁄4",
    "mehrfach": false,
    "optionen": [
     {
@@ -13290,7 +15071,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Streifen zeigen drei Brüche.\nWelcher Bruch ist am kleinsten?",
+   "text": "Die Streifen zeigen drei Brüche.\nKreuze an, welcher Bruch am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13434,7 +15215,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Mia sagt: „1⁄6 ist größer als 1⁄3.“\nStimmt das?\nSchau auf die Streifen.",
+   "text": "Mia sagt: „1⁄6 ist größer als 1⁄3.“\nBeurteile die Aussage.\nSchau auf die Streifen.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13496,7 +15277,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Alle Brüche haben denselben Zähler.\nWelcher Bruch ist am kleinsten?",
+   "text": "Alle Brüche haben denselben Zähler.\nKreuze an, welcher Bruch am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13564,7 +15345,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n1⁄12 ▢ 7⁄12",
+   "text": "Kreuze das passende Zeichen an.\n1⁄12 ▢ 7⁄12",
    "mehrfach": false,
    "optionen": [
     {
@@ -13604,7 +15385,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n4⁄13 ▢ 4⁄8",
+   "text": "Kreuze das passende Zeichen an.\n4⁄13 ▢ 4⁄8",
    "mehrfach": false,
    "optionen": [
     {
@@ -13759,7 +15540,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch ist am größten?",
+   "text": "Kreuze an, welcher Bruch am größten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13796,7 +15577,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler passt?\n8⁄19 < {{a}}⁄19 < 10⁄19",
+   "text": "Gib den passenden Zähler an.\n8⁄19 < {{a}}⁄19 < 10⁄19",
    "luecken": {
     "a": {
      "loesung": 9,
@@ -13839,7 +15620,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Noah sagt: „6⁄19 ist kleiner als 6⁄13.“\nStimmt das?",
+   "text": "Noah sagt: „6⁄19 ist kleiner als 6⁄13.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -13905,7 +15686,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 22⁄45 ▢ 22⁄50",
+   "text": "Kreuze das passende Zeichen an. 22⁄45 ▢ 22⁄50",
    "mehrfach": false,
    "optionen": [
     {
@@ -13980,7 +15761,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche liegen zwischen 8⁄30 und 8⁄24? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die zwischen 8⁄30 und 8⁄24 liegen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -14028,7 +15809,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch ist am kleinsten?",
+   "text": "Kreuze an, welcher Bruch am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14071,7 +15852,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Nenner passt? 3⁄40 < 3⁄{{a}} < 3⁄38",
+   "text": "Gib den passenden Nenner an. 3⁄40 < 3⁄{{a}} < 3⁄38",
    "luecken": {
     "a": {
      "loesung": 39,
@@ -14116,7 +15897,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Lena läuft 7⁄12 km, Mia läuft 7⁄25 km und Ben läuft 7⁄20 km. Welche Strecke ist am längsten?",
+   "text": "Lena läuft 7⁄12 km, Mia läuft 7⁄25 km und Ben läuft 7⁄20 km. Kreuze an, welche Strecke am längsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14154,7 +15935,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 61⁄112 ▢ 61⁄125",
+   "text": "Kreuze das passende Zeichen an. 61⁄112 ▢ 61⁄125",
    "mehrfach": false,
    "optionen": [
     {
@@ -14226,7 +16007,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Welche Zahlen liegen zwischen 5 und 6? Kreuze alle an.",
+   "text": "Kreuze alle Zahlen an, die zwischen 5 und 6 liegen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -14278,7 +16059,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Noah behauptet: „20⁄25 ist kleiner als 20⁄54, denn 54 ist größer als 25.“ Stimmt das?",
+   "text": "Noah behauptet: „20⁄25 ist kleiner als 20⁄54, denn 54 ist größer als 25.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14316,7 +16097,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Vergleiche stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Vergleiche an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -14360,7 +16141,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Bruch hat den Zähler 8. Er ist größer als 8⁄16, aber kleiner als 1. Wie viele solche Brüche gibt es?",
+   "text": "Ein Bruch hat den Zähler 8. Er ist größer als 8⁄16, aber kleiner als 1. Berechne, wie viele solche Brüche es gibt.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -14393,7 +16174,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n1⁄2 ▢ 1⁄4",
+   "text": "Kreuze das passende Zeichen an.\n1⁄2 ▢ 1⁄4",
    "mehrfach": false,
    "optionen": [
     {
@@ -14466,7 +16247,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Kreise sind gleich groß.\nWelches Zeichen passt?\n5⁄10 ▢ 3⁄5",
+   "text": "Die Kreise sind gleich groß.\nKreuze das passende Zeichen an.\n5⁄10 ▢ 3⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -14545,7 +16326,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die Streifen zeigen drei Brüche.\nWelcher Bruch ist am kleinsten?",
+   "text": "Die Streifen zeigen drei Brüche.\nKreuze an, welcher Bruch am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14616,7 +16397,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Streifen sind gleich lang.\nWelches Zeichen passt?\n1⁄3 ▢ 2⁄9",
+   "text": "Die Streifen sind gleich lang.\nKreuze das passende Zeichen an.\n1⁄3 ▢ 2⁄9",
    "mehrfach": false,
    "optionen": [
     {
@@ -14690,7 +16471,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Kreise sind gleich groß.\nIn welcher Figur ist am wenigsten gefärbt?",
+   "text": "Die Kreise sind gleich groß.\nKreuze an, in welcher Figur am wenigsten gefärbt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14826,7 +16607,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n14⁄20 ▢ 3⁄5",
+   "text": "Kreuze das passende Zeichen an.\n14⁄20 ▢ 3⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -14874,7 +16655,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Die Streifen sind gleich lang.\nWelches Zeichen passt?\n2⁄5 ▢ 3⁄10",
+   "text": "Die Streifen sind gleich lang.\nKreuze das passende Zeichen an.\n2⁄5 ▢ 3⁄10",
    "mehrfach": false,
    "optionen": [
     {
@@ -14950,7 +16731,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch ist am größten?",
+   "text": "Kreuze an, welcher Bruch am größten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -14990,7 +16771,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis ist ein Ganzes.\nWelches Zeichen passt?\n8⁄6 ▢ 17⁄12",
+   "text": "Jeder Kreis ist ein Ganzes.\nKreuze das passende Zeichen an.\n8⁄6 ▢ 17⁄12",
    "mehrfach": false,
    "optionen": [
     {
@@ -15151,7 +16932,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Jonas sagt: „4⁄5 ist kleiner als 15⁄20.“\nStimmt das?",
+   "text": "Jonas sagt: „4⁄5 ist kleiner als 15⁄20.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15191,7 +16972,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 7⁄9 ▢ 11⁄12",
+   "text": "Kreuze das passende Zeichen an. 7⁄9 ▢ 11⁄12",
    "mehrfach": false,
    "optionen": [
     {
@@ -15330,7 +17111,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch ist am größten?",
+   "text": "Kreuze an, welcher Bruch am größten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15374,7 +17155,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche liegen zwischen 1⁄2 und 2⁄3? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die zwischen 1⁄2 und 2⁄3 liegen.",
    "mehrfach": true,
    "optionen": [
     {
@@ -15422,7 +17203,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Mia hat schon 3⁄4 ihres Puzzles gelegt, Ben hat 5⁄6 und Lena hat 5⁄8. Welcher Anteil ist am kleinsten?",
+   "text": "Mia hat schon 3⁄4 ihres Puzzles gelegt, Ben hat 5⁄6 und Lena hat 5⁄8. Kreuze an, welcher Anteil am kleinsten ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15460,7 +17241,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? Vergleiche geschickt. 9⁄16 ▢ 12⁄25",
+   "text": "Kreuze das passende Zeichen an. Vergleiche geschickt. 9⁄16 ▢ 12⁄25",
    "mehrfach": false,
    "optionen": [
     {
@@ -15498,7 +17279,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch ist am größten? Vergleiche geschickt.",
+   "text": "Kreuze an, welcher Bruch am größten ist. Vergleiche geschickt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15581,7 +17362,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Vier Vergleiche stimmen, einer ist falsch. Welcher Vergleich ist falsch?",
+   "text": "Vier Vergleiche stimmen, einer ist falsch. Kreuze an, welcher Vergleich falsch ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15624,7 +17405,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Welche Brüche sind größer als 1⁄2? Kreuze alle an.",
+   "text": "Kreuze alle Brüche an, die größer als 1⁄2 sind.",
    "mehrfach": true,
    "optionen": [
     {
@@ -15676,7 +17457,7 @@
     "argumentieren"
    ],
    "format": "bruch",
-   "text": "Welcher Bruch liegt genau in der Mitte zwischen 3⁄4 und 4⁄5? Kürze vollständig.",
+   "text": "Gib an, welcher Bruch genau in der Mitte zwischen 3⁄4 und 4⁄5 liegt. Kürze vollständig.",
    "loesung": "31⁄40",
    "typischeFehler": [
     {
@@ -15761,7 +17542,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Wie viel sind 5⁄6 von 18 kg?",
+   "text": "Berechne, wie viel 5⁄6 von 18 kg sind.",
    "loesung": 15,
    "typischeFehler": [
     {
@@ -15809,7 +17590,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Wie viel sind 3⁄8 von 16 €?",
+   "text": "Kreuze an, wie viel 3⁄8 von 16 € sind.",
    "mehrfach": false,
    "optionen": [
     {
@@ -15907,7 +17688,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Eine Schnur ist 36 m lang.\nSara schneidet 5⁄6 davon ab.\nWie lang ist das Stück?",
+   "text": "Eine Schnur ist 36 m lang.\nSara schneidet 5⁄6 davon ab.\nBerechne, wie lang das Stück ist.",
    "loesung": 30,
    "typischeFehler": [
     {
@@ -15951,7 +17732,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Wie viel Cent sind 2⁄5 von 25 ct?",
+   "text": "Berechne, wie viel Cent 2⁄5 von 25 ct sind.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -15995,7 +17776,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie viele Minuten sind 3⁄4 h?",
+   "text": "Berechne, wie viele Minuten 3⁄4 h sind.",
    "loesung": 45,
    "typischeFehler": [
     {
@@ -16094,7 +17875,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie viele Zentimeter sind 4 2⁄5 m?",
+   "text": "Berechne, wie viele Zentimeter 4 2⁄5 m sind.",
    "loesung": 440,
    "typischeFehler": [
     {
@@ -16130,7 +17911,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ein Wanderweg ist 3 km lang.\nOle hat schon 3⁄10 davon geschafft.\nWie viele Meter sind das?",
+   "text": "Ein Wanderweg ist 3 km lang.\nOle hat schon 3⁄10 davon geschafft.\nBerechne, wie viele Meter das sind.",
    "loesung": 900,
    "typischeFehler": [
     {
@@ -16181,7 +17962,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Emre rechnet: 4⁄5 von 15 kg = 12 kg\nStimmt das?",
+   "text": "Emre rechnet: 4⁄5 von 15 kg = 12 kg\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16236,7 +18017,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt?\n3⁄4 von 16 € ▢ 2⁄3 von 6 €",
+   "text": "Kreuze das passende Zeichen an.\n3⁄4 von 16 € ▢ 2⁄3 von 6 €",
    "mehrfach": false,
    "optionen": [
     {
@@ -16356,7 +18137,7 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Von 3 1⁄2 kg Mehl werden 4⁄5 verbacken. Wie viel Mehl ist das? Gib das Ergebnis in einer passenden Einheit an.",
+   "text": "Von 3 1⁄2 kg Mehl werden 4⁄5 verbacken. Berechne, wie viel Mehl das ist. Gib das Ergebnis in einer passenden Einheit an.",
    "groesse": "gewicht",
    "loesung": 2800000,
    "einheit": "g",
@@ -16394,7 +18175,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Wie viele Cent sind 17⁄20 von 5 €?",
+   "text": "Berechne, wie viele Cent 17⁄20 von 5 € sind.",
    "loesung": 425,
    "typischeFehler": [
     {
@@ -16429,7 +18210,7 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Eine Zugfahrt dauert 1 h 40 min. 9⁄10 davon sind schon vorbei. Wie lange dauert der Rest? Gib das Ergebnis in einer passenden Einheit an.",
+   "text": "Eine Zugfahrt dauert 1 h 40 min. 9⁄10 davon sind schon vorbei. Berechne, wie lange der Rest dauert. Gib das Ergebnis in einer passenden Einheit an.",
    "groesse": "zeit",
    "loesung": 600,
    "einheit": "min",
@@ -16467,7 +18248,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 3⁄4 von 2 km ▢ 7⁄10 von 2000 m",
+   "text": "Kreuze das passende Zeichen an. 3⁄4 von 2 km ▢ 7⁄10 von 2000 m",
    "mehrfach": false,
    "optionen": [
     {
@@ -16545,7 +18326,7 @@
     "symbolisch"
    ],
    "format": "groesse",
-   "text": "Ein Wanderweg ist 2 km lang. 3⁄4 davon sind im Wald. Von diesem Stück sind wieder 2⁄5 steil. Wie lang ist das Stück, das steil ist? Gib das Ergebnis in einer passenden Einheit an.",
+   "text": "Ein Wanderweg ist 2 km lang. 3⁄4 davon sind im Wald. Von diesem Stück sind wieder 2⁄5 steil. Berechne, wie lang das steile Stück ist. Gib das Ergebnis in einer passenden Einheit an.",
    "groesse": "laenge",
    "loesung": 600000,
    "einheit": "m",
@@ -16582,37 +18363,29 @@
    "kompetenz": [
     "symbolisch"
    ],
-   "format": "groesse",
-   "text": "Ein Tag hat 24 h. Ali schläft 1⁄3 des Tages und ist 1⁄8 des Tages in der Schule. Wie viel Zeit bleibt Ali für alles andere? Gib das Ergebnis in einer passenden Einheit an.",
-   "groesse": "zeit",
-   "loesung": 46800,
-   "einheit": "h",
+   "format": "zahl",
+   "text": "In einer Klasse kommen auf 2 Jungen 3 Mädchen.\nIn der Klasse sind 30 Kinder.\nBerechne, wie viele Mädchen in der Klasse sind.",
+   "loesung": 18,
    "typischeFehler": [
     {
-     "wert": 39600,
+     "wert": 20,
+     "fehlvorstellung": "verhaeltnis-als-anteil"
+    },
+    {
+     "wert": 12,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 57600,
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "wert": 75600,
-     "fehlvorstellung": "sach-schritt-vergessen"
+     "wert": 45,
+     "fehlvorstellung": "verhaeltnis-als-anteil"
     }
    ],
    "hilfen": {
-    "tipp": "Rechne beide Bruchteile des Tages in Stunden aus. Ziehe beide von 24 h ab."
+    "tipp": "2 Jungen und 3 Mädchen sind zusammen 5 Kinder. Die Mädchen sind 3 von 5 Teilen."
    },
-   "einheiten": [
-    "s",
-    "min",
-    "h"
-   ],
    "nachweis": [
-    "1⁄3 von 24 h = 8 h",
-    "1⁄8 von 24 h = 3 h",
-    "24 h − 8 h − 3 h = 13 h"
+    "2 + 3 = 5",
+    "3⁄5 von 30 = 18"
    ]
   },
   {
@@ -16624,7 +18397,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Paul behauptet: „3⁄4 von 2 h sind genauso lang wie 2⁄4 von 3 h.“ Stimmt das?",
+   "text": "Paul behauptet: „3⁄4 von 2 h sind genauso lang wie 2⁄4 von 3 h.“ Beurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16662,26 +18435,30 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Fahrrad kostet 240 €. 3⁄4 des Preises werden sofort bezahlt, der Rest in 4 gleich großen Raten. Wie hoch ist eine Rate?",
-   "loesung": 15,
+   "text": "Mia mischt Apfelsaft und Wasser im Verhältnis 1 : 4.\nSie macht 2 l Schorle.\nBerechne, wie viel Milliliter Apfelsaft sie braucht.",
+   "loesung": 400,
    "typischeFehler": [
     {
-     "wert": 45,
+     "wert": 500,
+     "fehlvorstellung": "verhaeltnis-als-anteil"
+    },
+    {
+     "wert": 1600,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "wert": 60,
+     "wert": 200,
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst die Anzahlung aus. Was dann noch fehlt, wird gleichmäßig auf die Raten verteilt."
+    "tipp": "Im Verhältnis 1 : 4 sind 1 Teil Saft und 4 Teile Wasser zusammen 5 Teile."
    },
-   "einheit": "€",
+   "einheit": "ml",
    "nachweis": [
-    "3⁄4 von 240 € = 180 €",
-    "240 € − 180 € = 60 €",
-    "60 € : 4 = 15 €"
+    "2 l = 2000 ml",
+    "1 + 4 = 5",
+    "1⁄5 von 2000 ml = 400 ml"
    ]
   },
   {
@@ -16730,7 +18507,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "1⁄8 der Strecke sind 4 km.\nWie lang ist die ganze Strecke?",
+   "text": "1⁄8 der Strecke sind 4 km.\nBerechne, wie lang die ganze Strecke ist.",
    "loesung": 32,
    "typischeFehler": [
     {
@@ -16774,7 +18551,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Im Bild siehst du 9 Kugeln.\n6 Kugeln sind gefärbt.\nWelcher Anteil der Kugeln ist gefärbt?\nKürze so weit wie möglich.",
+   "text": "Im Bild siehst du 9 Kugeln.\n6 Kugeln sind gefärbt.\nGib an, welcher Anteil der Kugeln gefärbt ist.\nKürze so weit wie möglich.",
    "loesung": "2⁄3",
    "typischeFehler": [
     {
@@ -16824,7 +18601,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "1⁄3 des Preises sind 8 €.\nWie hoch ist der ganze Preis?",
+   "text": "1⁄3 des Preises sind 8 €.\nBerechne, wie hoch der ganze Preis ist.",
    "loesung": 24,
    "typischeFehler": [
     {
@@ -16868,7 +18645,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "1⁄3 der Kinder sind 7 Kinder.\nWie viele Kinder sind es zusammen?",
+   "text": "1⁄3 der Kinder sind 7 Kinder.\nKreuze an, wie viele Kinder es zusammen sind.",
    "mehrfach": false,
    "optionen": [
     {
@@ -16922,7 +18699,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "2⁄3 des Weges sind 6 km.\nWie lang ist der ganze Weg?",
+   "text": "2⁄3 des Weges sind 6 km.\nBerechne, wie lang der ganze Weg ist.",
    "loesung": 9,
    "typischeFehler": [
     {
@@ -16972,7 +18749,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Von 10 Feldern sind 6 gefärbt.\nWelcher Anteil ist das?\nKürze so weit wie möglich.",
+   "text": "Von 10 Feldern sind 6 gefärbt.\nGib an, welcher Anteil das ist.\nKürze so weit wie möglich.",
    "loesung": "3⁄5",
    "typischeFehler": [
     {
@@ -17023,7 +18800,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "5⁄8 der Strecke sind 35 km.\nWie lang ist die ganze Strecke?",
+   "text": "5⁄8 der Strecke sind 35 km.\nBerechne, wie lang die ganze Strecke ist.",
    "loesung": 56,
    "typischeFehler": [
     {
@@ -17072,7 +18849,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "3⁄4 vom Gewicht sind 18 kg.\nEin Teil: 18 kg : 3 = {{a}} kg\nDas Ganze: {{b}} kg",
+   "text": "3⁄4 vom Gewicht sind 18 kg.\nErgänze die fehlenden Zahlen.\nEin Teil: 18 kg : 3 = {{a}} kg\nDas Ganze: {{b}} kg",
    "luecken": {
     "a": {
      "loesung": 6,
@@ -17130,7 +18907,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Von 20 Bällen sind 4 rot.\nWelcher Anteil ist das?\nKürze vollständig.",
+   "text": "Von 20 Bällen sind 4 rot.\nGib an, welcher Anteil das ist.\nKürze vollständig.",
    "loesung": "1⁄5",
    "typischeFehler": [
     {
@@ -17162,7 +18939,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Kreis zeigt eine Stunde.\nGefärbt sind 35 min.\nWelcher Anteil von 1 h ist das?\nKürze vollständig.",
+   "text": "Der Kreis zeigt eine Stunde.\nGefärbt sind 35 min.\nGib das als Anteil von 1 h an.\nKürze vollständig.",
    "loesung": "7⁄12",
    "typischeFehler": [
     {
@@ -17212,7 +18989,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Jonas hat 5⁄6 eines Buches gelesen.\nDas sind 75 Seiten.\nWie viele Seiten hat das Buch?",
+   "text": "Jonas hat 5⁄6 eines Buches gelesen.\nDas sind 75 Seiten.\nBerechne, wie viele Seiten das Buch hat.",
    "loesung": 90,
    "typischeFehler": [
     {
@@ -17244,7 +19021,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "1⁄6 der Klasse sind 5 Kinder.\nMara sagt: „Die Klasse hat 11 Kinder.“\nStimmt das?",
+   "text": "1⁄6 der Klasse sind 5 Kinder.\nMara sagt: „Die Klasse hat 11 Kinder.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -17296,7 +19073,7 @@
     "modellieren"
    ],
    "format": "groesse",
-   "text": "5⁄8 einer Lieferung sind 2000 g. Wie schwer ist die ganze Lieferung? Gib das Ergebnis in einer passenden Einheit an.",
+   "text": "5⁄8 einer Lieferung sind 2000 g. Berechne, wie schwer die ganze Lieferung ist. Gib das Ergebnis in einer passenden Einheit an.",
    "groesse": "gewicht",
    "loesung": 3200000,
    "einheit": "g",
@@ -17338,7 +19115,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Welcher Anteil von 4 kg sind 1000 g? Kürze vollständig.",
+   "text": "Gib 1000 g als Anteil von 4 kg an. Kürze vollständig.",
    "loesung": "1⁄4",
    "typischeFehler": [
     {
@@ -17365,7 +19142,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Tom kauft ein und hat danach noch 3⁄4 des Geldes übrig. Das sind 27 €. Wie viel Euro hatte Tom vor dem Einkauf?",
+   "text": "Tom kauft ein und hat danach noch 3⁄4 des Geldes übrig. Das sind 27 €. Berechne, wie viel Euro Tom vor dem Einkauf hatte.",
    "loesung": 36,
    "typischeFehler": [
     {
@@ -17396,7 +19173,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Welcher Anteil von 1 h sind 16 min? Kürze vollständig.",
+   "text": "Gib 16 min als Anteil von 1 h an. Kürze vollständig.",
    "loesung": "4⁄15",
    "typischeFehler": [
     {
@@ -17422,7 +19199,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Jonas hat schon 3⁄4 eines Buches gelesen. Es fehlen noch 15 Seiten. Wie viele Seiten hat das Buch?",
+   "text": "Jonas hat schon 3⁄4 eines Buches gelesen. Es fehlen noch 15 Seiten. Berechne, wie viele Seiten das Buch hat.",
    "loesung": 60,
    "typischeFehler": [
     {
@@ -17457,7 +19234,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "In der einen Klasse kommen 11 von 24 Kindern mit dem Rad, in der anderen sind es 15 von 30 Kindern. Vergleiche die Anteile. Welches Zeichen passt? 11⁄24 ▢ 15⁄30",
+   "text": "In der einen Klasse kommen 11 von 24 Kindern mit dem Rad, in der anderen sind es 15 von 30 Kindern. Vergleiche die Anteile. Kreuze das passende Zeichen an. 11⁄24 ▢ 15⁄30",
    "mehrfach": false,
    "optionen": [
     {
@@ -17495,7 +19272,7 @@
     "modellieren"
    ],
    "format": "groesse",
-   "text": "43⁄50 einer Strecke sind 17 km 200 m. Wie lang ist die ganze Strecke? Gib das Ergebnis in einer passenden Einheit an.",
+   "text": "43⁄50 einer Strecke sind 17 km 200 m. Berechne, wie lang die ganze Strecke ist. Gib das Ergebnis in einer passenden Einheit an.",
    "groesse": "laenge",
    "loesung": 20000000,
    "einheit": "km",
@@ -17533,25 +19310,29 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Welcher Anteil von 2 h 45 min sind 110 min? Kürze vollständig.",
-   "loesung": "2⁄3",
+   "text": "In einer Gruppe kommen auf 2 Jungen 3 Mädchen.\nGib an, welcher Anteil der Gruppe Mädchen sind.",
+   "loesung": "3⁄5",
    "typischeFehler": [
     {
-     "wert": "110⁄245",
-     "fehlvorstellung": "zeit-zehnersystem"
+     "wert": "3⁄2",
+     "fehlvorstellung": "verhaeltnis-als-anteil"
     },
     {
-     "wert": "1⁄3",
+     "wert": "2⁄3",
+     "fehlvorstellung": "verhaeltnis-als-anteil"
+    },
+    {
+     "wert": "2⁄5",
      "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
    "hilfen": {
-    "tipp": "Wandle die ganze Zeitspanne in Minuten um. Der Anteil ist dann Teil durch Ganzes."
+    "tipp": "Zähle zuerst alle Teile zusammen: 2 Jungen und 3 Mädchen. Das ist das Ganze."
    },
    "gekuerzt": true,
    "nachweis": [
-    "2 h 45 min = 165 min",
-    "110 min : 165 min = 2⁄3"
+    "2 + 3 = 5",
+    "3 : 5 = 3⁄5"
    ]
   },
   {
@@ -17563,7 +19344,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "3⁄8 eines Betrags sind 54 €. Wie viel Euro sind 3⁄4 dieses Betrags?",
+   "text": "3⁄8 eines Betrags sind 54 €. Berechne, wie viel Euro 3⁄4 dieses Betrags sind.",
    "loesung": 108,
    "typischeFehler": [
     {
@@ -17594,7 +19375,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ein Sack ist zu 1⁄3 gefüllt. Es werden 7 kg nachgefüllt. Jetzt ist er zu 5⁄6 gefüllt. Wie viel Kilogramm passen insgesamt hinein?",
+   "text": "Ein Sack ist zu 1⁄3 gefüllt. Es werden 7 kg nachgefüllt. Jetzt ist er zu 5⁄6 gefüllt. Berechne, wie viel Kilogramm insgesamt hineinpassen.",
    "loesung": 14,
    "typischeFehler": [
     {
@@ -17629,21 +19410,29 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Jonas hat 270 € gespart. Davon gibt Jonas 30 € für ein Geschenk und 180 € für ein Spiel aus. Welcher Anteil des Geldes bleibt übrig? Kürze vollständig.",
-   "loesung": "2⁄9",
+   "text": "In einem Beutel liegen rote und blaue Kugeln im Verhältnis 3 : 5.\nGib an, welcher Anteil der Kugeln rot ist.",
+   "loesung": "3⁄8",
    "typischeFehler": [
     {
-     "wert": "7⁄9",
+     "wert": "3⁄5",
+     "fehlvorstellung": "verhaeltnis-als-anteil"
+    },
+    {
+     "wert": "5⁄8",
      "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "wert": "5⁄3",
+     "fehlvorstellung": "verhaeltnis-als-anteil"
     }
    ],
    "hilfen": {
-    "tipp": "Rechne zuerst aus, wie viel Geld übrig bleibt. Der Anteil ist dann Rest durch Erspartes."
+    "tipp": "Auf 3 rote kommen 5 blaue Kugeln. Wie viele Kugeln sind das zusammen?"
    },
    "gekuerzt": true,
    "nachweis": [
-    "270 € − 30 € − 180 € = 60 €",
-    "60 € : 270 € = 2⁄9"
+    "3 + 5 = 8",
+    "3 : 8 = 3⁄8"
    ]
   },
   {
@@ -17655,7 +19444,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "5⁄6 einer Zahl sind genauso viel wie 5⁄8 von 320. Wie heißt die Zahl?",
+   "text": "5⁄6 einer Zahl sind genauso viel wie 5⁄8 von 320. Gib an, wie die Zahl heißt.",
    "loesung": 240,
    "typischeFehler": [
     {
@@ -17685,7 +19474,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nSchreibe die Zahl als Bruch.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nSchreibe die Zahl als Bruch.",
    "loesung": "1⁄3",
    "typischeFehler": [
     {
@@ -17732,7 +19521,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf den Zahlenstrahl.\nWie viele Abstände sind es von 0 bis 1?",
+   "text": "Schau auf den Zahlenstrahl.\nGib an, wie viele Abstände es von 0 bis 1 sind.",
    "loesung": 5,
    "typischeFehler": [
     {
@@ -17786,7 +19575,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Welcher Bruch gehört zum Pfeil?",
+   "text": "Kreuze an, welcher Bruch zum Pfeil gehört.",
    "mehrfach": false,
    "optionen": [
     {
@@ -17839,7 +19628,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nSchreibe die Zahl als Bruch.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nSchreibe die Zahl als Bruch.",
    "loesung": "1⁄8",
    "typischeFehler": [
     {
@@ -17886,7 +19675,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nSchreibe die Zahl als Bruch.\nKürze so weit wie möglich.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nSchreibe die Zahl als Bruch.\nKürze so weit wie möglich.",
    "loesung": "1⁄2",
    "typischeFehler": [
     {
@@ -17929,7 +19718,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Der Pfeil zeigt auf einen Bruch.\nDer Zähler heißt {{a}}.\nDer Nenner heißt {{b}}.",
+   "text": "Der Pfeil zeigt auf einen Bruch.\nErgänze die fehlenden Zahlen.\nDer Zähler heißt {{a}}.\nDer Nenner heißt {{b}}.",
    "luecken": {
     "a": {
      "loesung": 4,
@@ -17998,7 +19787,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nSchreibe als gemischte Zahl.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nSchreibe als gemischte Zahl.",
    "loesung": "2 1⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -18043,7 +19832,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nSchreibe als Bruch.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nSchreibe als Bruch.",
    "loesung": "5⁄3",
    "typischeFehler": [
     {
@@ -18090,7 +19879,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil?\nKürze vollständig.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt.\nKürze vollständig.",
    "loesung": "1⁄2",
    "typischeFehler": [
     {
@@ -18129,7 +19918,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Schau auf den Zahlenstrahl.\nIn wie viele Abstände ist ein Ganzes geteilt?",
+   "text": "Schau auf den Zahlenstrahl.\nBerechne, in wie viele Abstände ein Ganzes geteilt ist.",
    "loesung": 12,
    "typischeFehler": [
     {
@@ -18175,7 +19964,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ben liest am Pfeil 4⁄6 ab.\nLena liest 4⁄3 ab.\nWelcher Bruch stimmt?",
+   "text": "Ben liest am Pfeil 4⁄6 ab.\nLena liest 4⁄3 ab.\nKreuze den richtigen Bruch an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18233,7 +20022,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Pfeil zeigt auf 5⁄3.\nIda sagt: „Das ist dasselbe wie 1 2⁄3.“\nStimmt das?",
+   "text": "Der Pfeil zeigt auf 5⁄3.\nIda sagt: „Das ist dasselbe wie 1 2⁄3.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
@@ -18282,7 +20071,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Zahlenstrahl zeigt einen Ausschnitt. Auf welche Zahl zeigt der Pfeil? Schreibe als gemischte Zahl.",
+   "text": "Der Zahlenstrahl zeigt einen Ausschnitt. Gib an, auf welche Zahl der Pfeil zeigt. Schreibe als gemischte Zahl.",
    "loesung": "8 1⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -18331,7 +20120,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil? Kürze vollständig.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt. Kürze vollständig.",
    "loesung": "2⁄3",
    "typischeFehler": [
     {
@@ -18426,7 +20215,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf welche Zahl zeigt der Pfeil? Schreibe als Bruch.",
+   "text": "Gib an, auf welche Zahl der Pfeil zeigt. Schreibe als Bruch.",
    "loesung": "14⁄5",
    "typischeFehler": [
     {
@@ -18472,7 +20261,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Pfeil zeigt auf eine Zahl. Wie weit ist es von dieser Zahl bis zur 2? Schreibe als Bruch oder gemischte Zahl und kürze vollständig.",
+   "text": "Der Pfeil zeigt auf eine Zahl. Berechne, wie weit es von dieser Zahl bis zur 2 ist. Schreibe als Bruch oder gemischte Zahl und kürze vollständig.",
    "loesung": "1 1⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -18512,7 +20301,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Zwischen 0 und 1 liegen an einem Zahlenstrahl 11 Teilstriche in gleichen Abständen. Auf welche Zahl zeigt der 11. Teilstrich nach der 0?",
+   "text": "Zwischen 0 und 1 liegen an einem Zahlenstrahl 11 Teilstriche in gleichen Abständen. Gib an, auf welche Zahl der 11. Teilstrich nach der 0 zeigt.",
    "loesung": "11⁄12",
    "typischeFehler": [
     {
@@ -18543,7 +20332,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Die Strecke von 0 bis 3 ist in 5 gleich große Abstände geteilt. Auf welche Zahl zeigt der Pfeil? Kürze vollständig.",
+   "text": "Die Strecke von 0 bis 3 ist in 5 gleich große Abstände geteilt. Gib an, auf welche Zahl der Pfeil zeigt. Kürze vollständig.",
    "loesung": "2 2⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -18593,7 +20382,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Zahlenstrahl zeigt einen Ausschnitt. Auf welche Zahl zeigt der Pfeil? Schreibe als vollständig gekürzte gemischte Zahl.",
+   "text": "Der Zahlenstrahl zeigt einen Ausschnitt. Gib an, auf welche Zahl der Pfeil zeigt. Schreibe als vollständig gekürzte gemischte Zahl.",
    "loesung": "4 5⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -18637,7 +20426,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Pfeil zeigt auf eine Zahl. Welche Zahl liegt genau in der Mitte zwischen dieser Zahl und 1? Kürze vollständig.",
+   "text": "Der Pfeil zeigt auf eine Zahl. Gib an, welche Zahl genau in der Mitte zwischen dieser Zahl und 1 liegt. Kürze vollständig.",
    "loesung": "4⁄5",
    "typischeFehler": [
     {
@@ -18675,7 +20464,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "An einem Zahlenstrahl liegen zwischen 8 und 9 genau 9 Teilstriche in gleichen Abständen. Auf welche Zahl zeigt der 7. Teilstrich nach der 8? Schreibe als gemischte Zahl.",
+   "text": "An einem Zahlenstrahl liegen zwischen 8 und 9 genau 9 Teilstriche in gleichen Abständen. Gib an, auf welche Zahl der 7. Teilstrich nach der 8 zeigt. Schreibe als gemischte Zahl.",
    "loesung": "8 7⁄10",
    "gemischt": true,
    "typischeFehler": [
@@ -18712,7 +20501,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Pfeil zeigt auf eine Zahl. Jetzt wird die Einteilung verfeinert: Jeder Abstand wird in 2 gleich große Abstände geteilt. Der wievielte Teilstrich nach der 0 ist dann der Strich am Pfeil?",
+   "text": "Der Pfeil zeigt auf eine Zahl. Jetzt wird die Einteilung verfeinert: Jeder Abstand wird in 2 gleich große Abstände geteilt. Gib an, beim wievielten Teilstrich nach der 0 dann der Pfeil steht.",
    "loesung": 22,
    "typischeFehler": [
     {
@@ -18767,7 +20556,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Der Pfeil zeigt auf eine Zahl. Wie viele Abstände weiter rechts liegt 1 1⁄2?",
+   "text": "Der Pfeil zeigt auf eine Zahl. Gib an, wie viele Abstände weiter rechts 1 1⁄2 liegt.",
    "loesung": 13,
    "typischeFehler": [
     {
@@ -19454,7 +21243,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 18 Kästchen lang sein. Trage 5⁄6 ein. Beim wievielten Kästchen nach der 0 liegt 5⁄6?",
+   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 18 Kästchen lang sein. Trage 5⁄6 ein. Gib an, beim wievielten Kästchen nach der 0 5⁄6 liegt.",
    "loesung": 15,
    "typischeFehler": [
     {
@@ -19533,7 +21322,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 10 Kästchen lang sein. Trage 1 2⁄5 ein. Beim wievielten Kästchen nach der 0 liegt 1 2⁄5?",
+   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 10 Kästchen lang sein. Trage 1 2⁄5 ein. Gib an, beim wievielten Kästchen nach der 0 1 2⁄5 liegt.",
    "loesung": 14,
    "typischeFehler": [
     {
@@ -19575,7 +21364,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Du willst 3⁄4 und 5⁄6 am selben Zahlenstrahl eintragen. Beide Brüche sollen genau auf einem Teilstrich liegen. In wie viele Abstände teilst du die Strecke von 0 bis 1 mindestens?",
+   "text": "Du willst 3⁄4 und 5⁄6 am selben Zahlenstrahl eintragen. Beide Brüche sollen genau auf einem Teilstrich liegen. Berechne, in wie viele Abstände du die Strecke von 0 bis 1 mindestens teilst.",
    "loesung": 12,
    "typischeFehler": [
     {
@@ -19719,7 +21508,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 24 Kästchen lang sein. Trage 1⁄3 und 5⁄8 ein. Wie viele Kästchen liegen zwischen den beiden Brüchen?",
+   "text": "Zeichne in dein Heft einen Zahlenstrahl. Die Strecke von 0 bis 1 soll 24 Kästchen lang sein. Trage 1⁄3 und 5⁄8 ein. Gib an, wie viele Kästchen zwischen den beiden Brüchen liegen.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -19766,7 +21555,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Zeichne in dein Heft einen Zahlenstrahl. Du sollst 3⁄4, 2⁄5 und 7⁄10 eintragen. Alle drei Brüche sollen genau auf einer Kästchenlinie liegen. Wie viele Kästchen lang zeichnest du die Strecke von 0 bis 1 mindestens?",
+   "text": "Zeichne in dein Heft einen Zahlenstrahl. Du sollst 3⁄4, 2⁄5 und 7⁄10 eintragen. Alle drei Brüche sollen genau auf einer Kästchenlinie liegen. Gib an, wie viele Kästchen lang du die Strecke von 0 bis 1 mindestens zeichnest.",
    "loesung": 20,
    "typischeFehler": [
     {
@@ -20044,7 +21833,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nWie viel ist 1⁄7 + 2⁄7?",
+   "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nKreuze an, wie viel 1⁄7 + 2⁄7 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20108,7 +21897,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Streifen ist 6⁄7 gefärbt.\nDavon nimmst du 4⁄7 weg.\n6⁄7 − 4⁄7 = {{a}}⁄7",
+   "text": "Im Streifen ist 6⁄7 gefärbt.\nDavon nimmst du 4⁄7 weg.\nErgänze die fehlende Zahl.\n6⁄7 − 4⁄7 = {{a}}⁄7",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -20160,7 +21949,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Akku ist zu 8⁄10 voll.\nAli spielt und verbraucht 7⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?",
+   "text": "Der Akku ist zu 8⁄10 voll.\nAli spielt und verbraucht 7⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.",
    "loesung": "1⁄10",
    "typischeFehler": [
     {
@@ -20350,7 +22139,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Streifen ist 7⁄8 gefärbt.\nWelcher Zähler fehlt?\n3⁄8 + {{a}}⁄8 = 7⁄8",
+   "text": "Im Streifen ist 7⁄8 gefärbt.\nErgänze den fehlenden Zähler.\n3⁄8 + {{a}}⁄8 = 7⁄8",
    "luecken": {
     "a": {
      "loesung": 4,
@@ -20438,7 +22227,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Akku ist zu 9⁄10 voll.\nTom hört Musik und verbraucht 7⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?\nKürze das Ergebnis vollständig.",
+   "text": "Der Akku ist zu 9⁄10 voll.\nTom hört Musik und verbraucht 7⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄5",
    "typischeFehler": [
     {
@@ -20493,7 +22282,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6\nStimmt das?",
+   "text": "Tom rechnet: 4⁄6 + 1⁄6 = 5⁄6\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20567,7 +22356,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welchen Bruch musst du zu 1⁄30 addieren, um 23⁄30 zu erhalten? Kürze vollständig.",
+   "text": "Gib an, welchen Bruch du zu 1⁄30 addieren musst, um 23⁄30 zu erhalten. Kürze vollständig.",
    "loesung": "11⁄15",
    "typischeFehler": [
     {
@@ -20597,7 +22386,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Ein Blechkuchen ist in 20 gleich große Stücke geschnitten. Ben nimmt 7⁄20 des Kuchens mit, Tom nimmt 3⁄20. Welcher Bruchteil des Kuchens bleibt übrig? Kürze vollständig.",
+   "text": "Ein Blechkuchen ist in 20 gleich große Stücke geschnitten. Ben nimmt 7⁄20 des Kuchens mit, Tom nimmt 3⁄20. Gib an, welcher Bruchteil des Kuchens übrig bleibt. Kürze vollständig.",
    "loesung": "1⁄2",
    "typischeFehler": [
     {
@@ -20664,7 +22453,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -20705,7 +22494,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Warum bleibt der Nenner gleich, wenn du gleichnamige Brüche addierst?",
+   "text": "Begründe, warum der Nenner gleich bleibt, wenn du gleichnamige Brüche addierst.",
    "mehrfach": false,
    "optionen": [
     {
@@ -20778,7 +22567,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Zu einem Bruch wird 23⁄45 addiert. Das Ergebnis ist 1 18⁄45. Wie heißt der Bruch? Kürze vollständig.",
+   "text": "Zu einem Bruch wird 23⁄45 addiert. Das Ergebnis ist 1 18⁄45. Gib an, wie der Bruch heißt. Kürze vollständig.",
    "loesung": "8⁄9",
    "typischeFehler": [
     {
@@ -20807,7 +22596,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? 8⁄24 + {{a}}⁄24 = 5⁄6",
+   "text": "Ergänze den fehlenden Zähler. 8⁄24 + {{a}}⁄24 = 5⁄6",
    "luecken": {
     "a": {
      "loesung": 12,
@@ -20843,7 +22632,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Zwei gleichnamige Brüche haben die Summe 12⁄25 und die Differenz 6⁄25. Wie heißt der größere der beiden Brüche?",
+   "text": "Zwei gleichnamige Brüche haben die Summe 12⁄25 und die Differenz 6⁄25. Gib an, wie der größere der beiden Brüche heißt.",
    "loesung": "9⁄25",
    "typischeFehler": [
     {
@@ -20876,7 +22665,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Ein Akku ist morgens zu 23⁄24 geladen. Am Vormittag werden 4⁄24 der ganzen Ladung verbraucht, am Nachmittag 2⁄24. Danach wird der Akku kurz um 5⁄24 nachgeladen. Wie voll ist er jetzt? Kürze vollständig.",
+   "text": "Ein Akku ist morgens zu 23⁄24 geladen. Am Vormittag werden 4⁄24 der ganzen Ladung verbraucht, am Nachmittag 2⁄24. Danach wird der Akku kurz um 5⁄24 nachgeladen. Berechne, wie voll er jetzt ist. Kürze vollständig.",
    "loesung": "11⁄12",
    "typischeFehler": [
     {
@@ -20909,7 +22698,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -20954,7 +22743,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Kreis ist 3⁄6 gefärbt.\nWie viel fehlt bis zum Ganzen?\n3⁄6 + {{a}}⁄6 = 1",
+   "text": "Im Kreis ist 3⁄6 gefärbt.\nBerechne, wie viel bis zum Ganzen fehlt.\n3⁄6 + {{a}}⁄6 = 1",
    "luecken": {
     "a": {
      "loesung": 3,
@@ -21103,7 +22892,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Bild A zeigt 2 2⁄5.\nBild B zeigt 1 2⁄5.\nWie viel ist 2 2⁄5 + 1 2⁄5?",
+   "text": "Bild A zeigt 2 2⁄5.\nBild B zeigt 1 2⁄5.\nKreuze an, wie viel 2 2⁄5 + 1 2⁄5 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -21185,7 +22974,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf dem Tisch stehen 1 2⁄5 Pizzen.\nDie Kinder essen davon 1⁄5 Pizzen.\nWie viel bleibt übrig?",
+   "text": "Auf dem Tisch stehen 1 2⁄5 Pizzen.\nDie Kinder essen davon 1⁄5 Pizzen.\nBerechne, wie viel übrig bleibt.",
    "loesung": "1 1⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -21237,7 +23026,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Das Bild zeigt 1 3⁄8.\nWie viel fehlt bis 2?\nKürze das Ergebnis.",
+   "text": "Das Bild zeigt 1 3⁄8.\nBerechne, wie viel bis 2 fehlt.\nKürze das Ergebnis.",
    "loesung": "5⁄8",
    "typischeFehler": [
     {
@@ -21489,7 +23278,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Ein Brett ist 2 4⁄8 m lang.\nMara sägt 1 7⁄8 m ab.\nWie lang ist der Rest?\nKürze das Ergebnis vollständig.",
+   "text": "Ein Brett ist 2 4⁄8 m lang.\nMara sägt 1 7⁄8 m ab.\nBerechne, wie lang der Rest ist.\nKürze das Ergebnis vollständig.",
    "loesung": "5⁄8",
    "typischeFehler": [
     {
@@ -21522,7 +23311,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Das Bild zeigt 2 3⁄6.\nSara rechnet: 2 3⁄6 − 5⁄6 = 2 2⁄6\nStimmt das?",
+   "text": "Das Bild zeigt 2 3⁄6.\nSara rechnet: 2 3⁄6 − 5⁄6 = 2 2⁄6\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -21655,7 +23444,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl musst du zu 3 7⁄8 addieren, um 5 zu erhalten?",
+   "text": "Gib an, welche Zahl du zu 3 7⁄8 addieren musst, um 5 zu erhalten.",
    "loesung": "1 1⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -21721,7 +23510,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Mara trainiert in dieser Woche 3 1⁄4 h, Lena trainiert 1 3⁄4 h. Wie viel länger trainiert Mara? Gib das Ergebnis als Bruchteil einer Stunde oder als gemischte Zahl an.",
+   "text": "Mara trainiert in dieser Woche 3 1⁄4 h, Lena trainiert 1 3⁄4 h. Berechne, wie viel länger Mara trainiert. Gib das Ergebnis als Bruchteil einer Stunde oder als gemischte Zahl an.",
    "loesung": "1 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -21749,7 +23538,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Mara rechnet 4 1⁄6 − 1 3⁄6 = 3 2⁄6. Welchen Fehler macht Mara?",
+   "text": "Mara rechnet 4 1⁄6 − 1 3⁄6 = 3 2⁄6. Kreuze an, welchen Fehler Mara macht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -21822,7 +23611,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Von einer Zahl wird 3 11⁄12 subtrahiert. Das Ergebnis ist 3 10⁄12. Wie heißt die Zahl? Kürze vollständig.",
+   "text": "Von einer Zahl wird 3 11⁄12 subtrahiert. Das Ergebnis ist 3 10⁄12. Gib an, wie die Zahl heißt. Kürze vollständig.",
    "loesung": "7 3⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -21852,7 +23641,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "In einem Kanister sind 4 5⁄8 l Farbe. Tom verbraucht 1 7⁄8 l für den Zaun, Ali verbraucht 5⁄8 l für die Tür. Wie viele Liter Farbe sind noch im Kanister? Kürze vollständig.",
+   "text": "In einem Kanister sind 4 5⁄8 l Farbe. Tom verbraucht 1 7⁄8 l für den Zaun, Ali verbraucht 5⁄8 l für die Tür. Berechne, wie viele Liter Farbe noch im Kanister sind. Kürze vollständig.",
    "loesung": "2 1⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -21883,7 +23672,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welche Zahl liegt genau in der Mitte zwischen 1 1⁄10 und 3 9⁄10? Kürze vollständig.",
+   "text": "Gib an, welche Zahl genau in der Mitte zwischen 1 1⁄10 und 3 9⁄10 liegt. Kürze vollständig.",
    "loesung": "2 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -21909,7 +23698,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Du beginnst bei 2 1⁄5 und addierst immer wieder 2⁄5. Nach wie vielen Schritten erreichst du die Zahl 5?",
+   "text": "Du beginnst bei 2 1⁄5 und addierst immer wieder 2⁄5. Berechne, nach wie vielen Schritten du die Zahl 5 erreichst.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -21941,7 +23730,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -22055,7 +23844,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\n1⁄2 = {{a}}⁄4",
+   "text": "Im Streifen ist 1⁄2 gefärbt.\nJedes Teil wird in 2 gleich große Teile geteilt.\nErgänze die fehlende Zahl.\n1⁄2 = {{a}}⁄4",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -22173,7 +23962,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nWie viel ist 1⁄2 + 1⁄4?",
+   "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 1⁄4.\nKreuze an, wie viel 1⁄2 + 1⁄4 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22236,7 +24025,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nWie viel Pizza essen beide zusammen?",
+   "text": "Ida isst 1⁄2 Pizza.\nTom isst 1⁄6 Pizza.\nBerechne, wie viel Pizza beide zusammen essen.",
    "loesung": "2⁄3",
    "typischeFehler": [
     {
@@ -22432,7 +24221,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nWie voll ist der Akku jetzt?\nKürze das Ergebnis vollständig.",
+   "text": "Der Akku ist zu 4⁄5 voll.\nOle verbraucht beim Spielen 3⁄10 vom ganzen Akku.\nBerechne, wie voll der Akku jetzt ist.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄2",
    "typischeFehler": [
     {
@@ -22565,7 +24354,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nStimmt das?",
+   "text": "Kreis A zeigt 2⁄3.\nKreis B zeigt 2⁄9.\nTom rechnet: 2⁄3 + 2⁄9 = 4⁄12\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -22694,7 +24483,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Wie viele Kilometer sind das zusammen? Kürze vollständig.",
+   "text": "Mia wandert zuerst 2 1⁄4 km zur Mühle und dann 3 3⁄8 km weiter zum Aussichtsturm. Berechne, wie viele Kilometer das zusammen sind. Kürze vollständig.",
    "loesung": "5 5⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -22760,7 +24549,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Welchen Bruch musst du von 3⁄5 subtrahieren, um 13⁄25 zu erhalten? Kürze vollständig.",
+   "text": "Gib an, welchen Bruch du von 3⁄5 subtrahieren musst, um 13⁄25 zu erhalten. Kürze vollständig.",
    "loesung": "2⁄25",
    "typischeFehler": [
     {
@@ -22790,7 +24579,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -22863,7 +24652,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Von einer Zahl wird 3 7⁄12 subtrahiert. Das Ergebnis ist 2 1⁄6. Wie heißt die Zahl? Kürze vollständig.",
+   "text": "Von einer Zahl wird 3 7⁄12 subtrahiert. Das Ergebnis ist 2 1⁄6. Gib an, wie die Zahl heißt. Kürze vollständig.",
    "loesung": "5 3⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -22893,7 +24682,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Vom Taschengeld sind 4⁄5 für ein Buch verplant und 3⁄20 für ein Geschenk. Der Rest ist noch frei. Welcher Bruchteil ist noch frei? Kürze vollständig.",
+   "text": "Vom Taschengeld sind 4⁄5 für ein Buch verplant und 3⁄20 für ein Geschenk. Der Rest ist noch frei. Gib an, welcher Bruchteil noch frei ist. Kürze vollständig.",
    "loesung": "1⁄20",
    "typischeFehler": [
     {
@@ -22926,7 +24715,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Berechne die Summe 1⁄2 + 1⁄4 + 1⁄8 + 1⁄16 + 1⁄32. Wie viel fehlt dann noch bis 1?",
+   "text": "Berechne die Summe 1⁄2 + 1⁄4 + 1⁄8 + 1⁄16 + 1⁄32. Berechne, wie viel dann noch bis 1 fehlt.",
    "loesung": "1⁄32",
    "typischeFehler": [
     {
@@ -22959,7 +24748,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? {{a}}⁄12 − 7⁄12 = 1⁄4",
+   "text": "Ergänze den fehlenden Zähler. {{a}}⁄12 − 7⁄12 = 1⁄4",
    "luecken": {
     "a": {
      "loesung": 10,
@@ -22991,7 +24780,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Emre rechnet 1⁄2 + 1⁄14 = 2⁄16. Woran erkennst du ohne Rechnung, dass das Ergebnis nicht stimmen kann?",
+   "text": "Emre rechnet 1⁄2 + 1⁄14 = 2⁄16. Kreuze an, woran du ohne Rechnung erkennst, dass das Ergebnis nicht stimmen kann.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23034,7 +24823,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\n1⁄2 = {{a}}⁄10\n1⁄5 = {{b}}⁄10",
+   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\nErgänze die fehlenden Zahlen.\n1⁄2 = {{a}}⁄10\n1⁄5 = {{b}}⁄10",
    "luecken": {
     "a": {
      "loesung": 5,
@@ -23112,7 +24901,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\n1⁄2 + 1⁄5 = {{a}}⁄10 + {{b}}⁄10 = {{c}}⁄10",
+   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\nErgänze die fehlenden Zahlen.\n1⁄2 + 1⁄5 = {{a}}⁄10 + {{b}}⁄10 = {{c}}⁄10",
    "luecken": {
     "a": {
      "loesung": 5,
@@ -23190,7 +24979,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Kreis A zeigt 1⁄3.\nKreis B zeigt 1⁄4.\nDer gemeinsame Nenner ist 12.\nWie viel ist 1⁄3 + 1⁄4?",
+   "text": "Kreis A zeigt 1⁄3.\nKreis B zeigt 1⁄4.\nDer gemeinsame Nenner ist 12.\nKreuze an, wie viel 1⁄3 + 1⁄4 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23261,7 +25050,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\n1⁄2 − 1⁄5 = {{a}}⁄10 − {{b}}⁄10 = {{c}}⁄10",
+   "text": "Streifen A zeigt 1⁄2.\nStreifen B zeigt 1⁄5.\nDer gemeinsame Nenner ist 10.\nErgänze die fehlenden Zahlen.\n1⁄2 − 1⁄5 = {{a}}⁄10 − {{b}}⁄10 = {{c}}⁄10",
    "luecken": {
     "a": {
      "loesung": 5,
@@ -23343,7 +25132,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jonas trinkt 1⁄2 l Tee.\nAli trinkt 1⁄3 l Tee.\nDer gemeinsame Nenner ist 6.\nWie viel trinken beide zusammen?",
+   "text": "Jonas trinkt 1⁄2 l Tee.\nAli trinkt 1⁄3 l Tee.\nDer gemeinsame Nenner ist 6.\nBerechne, wie viel beide zusammen trinken.",
    "loesung": "5⁄6",
    "typischeFehler": [
     {
@@ -23603,7 +25392,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Du willst 1⁄2 und 2⁄3 addieren.\nWie heißt der kleinste gemeinsame Nenner?",
+   "text": "Du willst 1⁄2 und 2⁄3 addieren.\nGib an, wie der kleinste gemeinsame Nenner heißt.",
    "loesung": 6,
    "typischeFehler": [
     {
@@ -23696,7 +25485,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Für einen Teig braucht man 2⁄3 l Milch.\nDazu kommen 1⁄8 l Wasser.\nWie viel Flüssigkeit ist das zusammen?\nKürze das Ergebnis vollständig.",
+   "text": "Für einen Teig braucht man 2⁄3 l Milch.\nDazu kommen 1⁄8 l Wasser.\nBerechne, wie viel Flüssigkeit das zusammen ist.\nKürze das Ergebnis vollständig.",
    "loesung": "19⁄24",
    "typischeFehler": [
     {
@@ -23759,7 +25548,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 2⁄7.\nMara rechnet: 1⁄2 + 2⁄7 = 11⁄14\nStimmt das?",
+   "text": "Kreis A zeigt 1⁄2.\nKreis B zeigt 2⁄7.\nMara rechnet: 1⁄2 + 2⁄7 = 11⁄14\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -23975,7 +25764,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Mara fährt vor der Pause 1 1⁄3 km mit dem Rad und nach der Pause 2 7⁄10 km. Wie viele Kilometer sind das zusammen? Kürze vollständig.",
+   "text": "Mara fährt vor der Pause 1 1⁄3 km mit dem Rad und nach der Pause 2 7⁄10 km. Berechne, wie viele Kilometer das zusammen sind. Kürze vollständig.",
    "loesung": "4 1⁄30",
    "gemischt": true,
    "typischeFehler": [
@@ -24007,7 +25796,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ben und Mara berechnen 1⁄10 + 13⁄15. Ben nimmt als gemeinsamen Nenner das Produkt 150, Mara nimmt den Hauptnenner 30. Wer rechnet richtig?",
+   "text": "Ben und Mara berechnen 1⁄10 + 13⁄15. Ben nimmt als gemeinsamen Nenner das Produkt 150, Mara nimmt den Hauptnenner 30. Kreuze an, wer richtig rechnet.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24083,7 +25872,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Zu welcher Zahl musst du 13⁄16 addieren, um 1 17⁄24 zu erhalten? Kürze vollständig.",
+   "text": "Gib an, zu welcher Zahl du 13⁄16 addieren musst, um 1 17⁄24 zu erhalten. Kürze vollständig.",
    "loesung": "43⁄48",
    "typischeFehler": [
     {
@@ -24112,7 +25901,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "1⁄3 eines Grundstücks sind Garten, 1⁄8 sind Haus und 5⁄12 sind Terrasse. Welcher Bruchteil bleibt für alles andere übrig? Kürze vollständig.",
+   "text": "1⁄3 eines Grundstücks sind Garten, 1⁄8 sind Haus und 5⁄12 sind Terrasse. Gib an, welcher Bruchteil für alles andere übrig bleibt. Kürze vollständig.",
    "loesung": "1⁄8",
    "typischeFehler": [
     {
@@ -24141,7 +25930,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Jeder Bruch lässt sich als Summe von Brüchen mit dem Zähler 1 schreiben. Welcher Nenner fehlt? 2⁄3 = 1⁄2 + 1⁄{{a}}",
+   "text": "Jeder Bruch lässt sich als Summe von Brüchen mit dem Zähler 1 schreiben. Ergänze den fehlenden Nenner. 2⁄3 = 1⁄2 + 1⁄{{a}}",
    "luecken": {
     "a": {
      "loesung": 6,
@@ -24183,7 +25972,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 11⁄15 + 11⁄20 ▢ 1 4⁄15",
+   "text": "Kreuze das passende Zeichen an. 11⁄15 + 11⁄20 ▢ 1 4⁄15",
    "mehrfach": false,
    "optionen": [
     {
@@ -24220,7 +26009,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -24265,7 +26054,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Jeder Streifen zeigt 1⁄10.\nEs sind 2 Streifen.\n2 · 1⁄10 = {{a}}⁄10",
+   "text": "Jeder Streifen zeigt 1⁄10.\nEs sind 2 Streifen.\nErgänze die fehlende Zahl.\n2 · 1⁄10 = {{a}}⁄10",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -24372,7 +26161,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Streifen zeigt 1⁄5.\nWie viel ist 2 · 1⁄5?",
+   "text": "Jeder Streifen zeigt 1⁄5.\nKreuze an, wie viel 2 · 1⁄5 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24512,7 +26301,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "In ein Glas passt 1⁄8 l Milch.\nOle füllt 3 Gläser.\nWie viel Milch ist das zusammen?",
+   "text": "In ein Glas passt 1⁄8 l Milch.\nOle füllt 3 Gläser.\nBerechne, wie viel Milch das zusammen ist.",
    "loesung": "3⁄8",
    "typischeFehler": [
     {
@@ -24658,7 +26447,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Jeder Kreis zeigt 4⁄5.\nEs sind 3 Kreise.\n3 · 4⁄5 = {{a}}⁄5",
+   "text": "Jeder Kreis zeigt 4⁄5.\nEs sind 3 Kreise.\nErgänze die fehlende Zahl.\n3 · 4⁄5 = {{a}}⁄5",
    "luecken": {
     "a": {
      "loesung": 12,
@@ -24731,7 +26520,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Im Streifen ist 3⁄8 gefärbt.\nWelche Zahl fehlt?\n{{a}} · 1⁄8 = 3⁄8",
+   "text": "Im Streifen ist 3⁄8 gefärbt.\nErgänze die fehlende Zahl.\n{{a}} · 1⁄8 = 3⁄8",
    "luecken": {
     "a": {
      "loesung": 3,
@@ -24844,7 +26633,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Jeder Kreis zeigt 2⁄9.\nSara rechnet: 2 · 2⁄9 = 4⁄9\nStimmt das?",
+   "text": "Jeder Kreis zeigt 2⁄9.\nSara rechnet: 2 · 2⁄9 = 4⁄9\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -24969,7 +26758,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Mit welcher Zahl musst du 7⁄9 multiplizieren, um 3 1⁄9 zu erhalten?",
+   "text": "Gib an, mit welcher Zahl du 7⁄9 multiplizieren musst, um 3 1⁄9 zu erhalten.",
    "loesung": 4,
    "typischeFehler": [
     {
@@ -25031,7 +26820,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 6 · 11⁄16 ▢ 4",
+   "text": "Kreuze das passende Zeichen an. 6 · 11⁄16 ▢ 4",
    "mehrfach": false,
    "optionen": [
     {
@@ -25069,7 +26858,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -25141,7 +26930,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Faktor fehlt? {{a}} · 33⁄40 = 11 11⁄20",
+   "text": "Ergänze den fehlenden Faktor. {{a}} · 33⁄40 = 11 11⁄20",
    "luecken": {
     "a": {
      "loesung": 14,
@@ -25177,7 +26966,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? 6 · {{a}}⁄45 = 3 1⁄15",
+   "text": "Ergänze den fehlenden Zähler. 6 · {{a}}⁄45 = 3 1⁄15",
    "luecken": {
     "a": {
      "loesung": 23,
@@ -25219,7 +27008,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein vollständig gekürzter Bruch wird mit einer natürlichen Zahl multipliziert. Wann ist das Ergebnis eine natürliche Zahl?",
+   "text": "Ein vollständig gekürzter Bruch wird mit einer natürlichen Zahl multipliziert. Kreuze an, wann das Ergebnis eine natürliche Zahl ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -25266,7 +27055,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 7 · 3⁄13 ▢ 3 · 6⁄13",
+   "text": "Kreuze das passende Zeichen an. 7 · 3⁄13 ▢ 3 · 6⁄13",
    "mehrfach": false,
    "optionen": [
     {
@@ -25303,7 +27092,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -25349,7 +27138,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Jeder Kreis zeigt 4⁄5.\nEs sind 2 Kreise.\n2 · 4⁄5 = {{a}}⁄5",
+   "text": "Jeder Kreis zeigt 4⁄5.\nEs sind 2 Kreise.\nErgänze die fehlende Zahl.\n2 · 4⁄5 = {{a}}⁄5",
    "luecken": {
     "a": {
      "loesung": 8,
@@ -25411,7 +27200,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Ole trinkt 3 Gläser Wasser.\nIn jedem Glas ist 1⁄2 l.\nWie viel Wasser ist das zusammen?",
+   "text": "Ole trinkt 3 Gläser Wasser.\nIn jedem Glas ist 1⁄2 l.\nKreuze an, wie viel Wasser das zusammen ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -25481,7 +27270,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Schritt von Finn ist 4⁄5 m lang.\nFinn macht 2 Schritte.\nWie weit kommt Finn?",
+   "text": "Ein Schritt von Finn ist 4⁄5 m lang.\nFinn macht 2 Schritte.\nBerechne, wie weit Finn kommt.",
    "loesung": "1 3⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -25610,7 +27399,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Jedes Kind isst 3⁄4 Pizza.\nEs sind 3 Kinder.\nWie viel Pizza essen sie zusammen?",
+   "text": "Jedes Kind isst 3⁄4 Pizza.\nEs sind 3 Kinder.\nBerechne, wie viel Pizza sie zusammen essen.",
    "loesung": "2 1⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -25726,7 +27515,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Eine Runde im Park ist 3⁄4 km lang.\nBen läuft 3 Runden.\nWie viele Kilometer sind das?\nKürze das Ergebnis vollständig.",
+   "text": "Eine Runde im Park ist 3⁄4 km lang.\nBen läuft 3 Runden.\nBerechne, wie viele Kilometer das sind.\nKürze das Ergebnis vollständig.",
    "loesung": "2 1⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -25864,7 +27653,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Stunde Videoschauen verbraucht 7⁄20 vom Akku.\nAli nutzt das Handy so 2 Stunden lang.\nWelcher Bruchteil vom Akku ist dann verbraucht?\nKürze das Ergebnis vollständig.",
+   "text": "Eine Stunde Videoschauen verbraucht 7⁄20 vom Akku.\nAli nutzt das Handy so 2 Stunden lang.\nGib an, welcher Bruchteil vom Akku dann verbraucht ist.\nKürze das Ergebnis vollständig.",
    "loesung": "7⁄10",
    "typischeFehler": [
     {
@@ -25895,7 +27684,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Für einen Kuchen braucht man 3⁄10 kg Mehl.\nLena macht davon die 6-fache Menge.\nWie viel Mehl braucht Lena?\nKürze das Ergebnis vollständig.",
+   "text": "Für einen Kuchen braucht man 3⁄10 kg Mehl.\nLena macht davon die 6-fache Menge.\nBerechne, wie viel Mehl Lena braucht.\nKürze das Ergebnis vollständig.",
    "loesung": "1 4⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -25928,7 +27717,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Für eine Schleife braucht Mara 3⁄10 m Band.\nMara bindet 6 Schleifen.\nDas Band ist 1 m lang.\nWelches Zeichen passt? 6 · 3⁄10 m ▢ 1 m",
+   "text": "Für eine Schleife braucht Mara 3⁄10 m Band.\nMara bindet 6 Schleifen.\nDas Band ist 1 m lang.\nKreuze das passende Zeichen an. 6 · 3⁄10 m ▢ 1 m",
    "mehrfach": false,
    "optionen": [
     {
@@ -25968,7 +27757,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Das Bild zeigt 1 2⁄3.\nPaul rechnet: 2 · 1 2⁄3 = 2 2⁄3\nStimmt das?",
+   "text": "Das Bild zeigt 1 2⁄3.\nPaul rechnet: 2 · 1 2⁄3 = 2 2⁄3\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -26056,7 +27845,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Lied dauert 3 2⁄3 min. Lena hört es 4-mal hintereinander. Wie viele Minuten sind das? Kürze vollständig.",
+   "text": "Ein Lied dauert 3 2⁄3 min. Lena hört es 4-mal hintereinander. Berechne, wie viele Minuten das sind. Kürze vollständig.",
    "loesung": "14 2⁄3",
    "gemischt": true,
    "typischeFehler": [
@@ -26088,7 +27877,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Für eine Portion Pfannkuchen braucht man 1⁄8 l Milch und 3⁄8 l Wasser. Wie viel Flüssigkeit braucht man für 3 Portionen? Kürze vollständig.",
+   "text": "Für eine Portion Pfannkuchen braucht man 1⁄8 l Milch und 3⁄8 l Wasser. Berechne, wie viel Flüssigkeit man für 3 Portionen braucht. Kürze vollständig.",
    "loesung": "1 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -26151,7 +27940,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Ein Kanister fasst 6 l. Es werden 3 Flaschen mit je 2 1⁄4 l hineingegossen. Welches Zeichen passt? 3 · 2 1⁄4 l ▢ 6 l",
+   "text": "Ein Kanister fasst 6 l. Es werden 3 Flaschen mit je 2 1⁄4 l hineingegossen. Kreuze das passende Zeichen an. 3 · 2 1⁄4 l ▢ 6 l",
    "mehrfach": false,
    "optionen": [
     {
@@ -26189,7 +27978,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Lina rechnet 4 · 3 1⁄8 = 12 1⁄8. Welchen Fehler macht Lina?",
+   "text": "Lina rechnet 4 · 3 1⁄8 = 12 1⁄8. Kreuze an, welchen Fehler Lina macht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -26262,7 +28051,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Radfahrer fährt in jeder Minute 7⁄16 km. Wie viele Kilometer sind das in einer Viertelstunde? Kürze vollständig.",
+   "text": "Ein Radfahrer fährt in jeder Minute 7⁄16 km. Berechne, wie viele Kilometer das in einer Viertelstunde sind. Kürze vollständig.",
    "loesung": "6 9⁄16",
    "gemischt": true,
    "typischeFehler": [
@@ -26297,7 +28086,7 @@
     "modellieren"
    ],
    "format": "luecken",
-   "text": "Welcher Faktor fehlt? {{a}} · 3 1⁄6 = 25 1⁄3",
+   "text": "Ergänze den fehlenden Faktor. {{a}} · 3 1⁄6 = 25 1⁄3",
    "luecken": {
     "a": {
      "loesung": 8,
@@ -26330,7 +28119,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Eine gemischte Zahl wird mit einer natürlichen Zahl multipliziert. Du multiplizierst die Ganzen und den Bruch einzeln und addierst die Ergebnisse. Warum ist das erlaubt?",
+   "text": "Eine gemischte Zahl wird mit einer natürlichen Zahl multipliziert. Du multiplizierst die Ganzen und den Bruch einzeln und addierst die Ergebnisse. Begründe, warum das erlaubt ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -26377,7 +28166,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Paket A enthält 6 Flaschen mit je 1⁄2 l. Paket B enthält 4 Flaschen mit je 1 3⁄5 l. Wie viele Liter enthält das vollere Paket mehr als das andere? Kürze vollständig.",
+   "text": "Paket A enthält 6 Flaschen mit je 1⁄2 l. Paket B enthält 4 Flaschen mit je 1 3⁄5 l. Berechne, wie viele Liter das vollere Paket mehr als das andere enthält. Kürze vollständig.",
    "loesung": "3 2⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -26410,7 +28199,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -26602,7 +28391,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 1⁄2 gefärbt.\nWie viel ist 1⁄2 : 3?",
+   "text": "Im Streifen ist 1⁄2 gefärbt.\nKreuze an, wie viel 1⁄2 : 3 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -26965,7 +28754,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 9⁄10 gefärbt.\nLina rechnet: 9⁄10 : 3 = 27⁄10\nStimmt das?",
+   "text": "Im Streifen ist 9⁄10 gefärbt.\nLina rechnet: 9⁄10 : 3 = 27⁄10\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27081,7 +28870,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Durch welche Zahl musst du 4⁄9 dividieren, um 4⁄63 zu erhalten?",
+   "text": "Gib an, durch welche Zahl du 4⁄9 dividieren musst, um 4⁄63 zu erhalten.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -27141,7 +28930,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 5⁄6 : 2 ▢ 5⁄6",
+   "text": "Kreuze das passende Zeichen an. 5⁄6 : 2 ▢ 5⁄6",
    "mehrfach": false,
    "optionen": [
     {
@@ -27179,7 +28968,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Bruch wird durch eine natürliche Zahl dividiert, die größer als 1 ist. Was gilt für das Ergebnis?",
+   "text": "Ein Bruch wird durch eine natürliche Zahl dividiert, die größer als 1 ist. Kreuze an, was für das Ergebnis gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27247,7 +29036,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Eine Zahl wird durch 5 dividiert. Das Ergebnis ist 2 7⁄9. Wie heißt die Zahl? Kürze vollständig.",
+   "text": "Eine Zahl wird durch 5 dividiert. Das Ergebnis ist 2 7⁄9. Gib an, wie die Zahl heißt. Kürze vollständig.",
    "loesung": "13 8⁄9",
    "gemischt": true,
    "typischeFehler": [
@@ -27277,7 +29066,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Divisor fehlt? 1 1⁄3 : {{a}} = 1⁄6",
+   "text": "Ergänze den fehlenden Divisor. 1 1⁄3 : {{a}} = 1⁄6",
    "luecken": {
     "a": {
      "loesung": 8,
@@ -27313,7 +29102,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Durch eine natürliche Zahl zu dividieren ist dasselbe wie …",
+   "text": "Kreuze an, wie der Satz weitergeht.\nDurch eine natürliche Zahl zu dividieren ist dasselbe wie …",
    "mehrfach": false,
    "optionen": [
     {
@@ -27360,7 +29149,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Halbiere die Zahl 5 1⁄3 zweimal nacheinander. Welche Zahl erhältst du? Kürze vollständig.",
+   "text": "Halbiere die Zahl 5 1⁄3 zweimal nacheinander. Gib an, welche Zahl du erhältst. Kürze vollständig.",
    "loesung": "1 1⁄3",
    "gemischt": true,
    "typischeFehler": [
@@ -27390,7 +29179,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -27435,7 +29224,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Auf dem Teller liegt 6⁄7 Pizza.\n3 Kinder teilen gerecht.\n6⁄7 : 3 = {{a}}⁄7",
+   "text": "Auf dem Teller liegt 6⁄7 Pizza.\n3 Kinder teilen gerecht.\nErgänze die fehlende Zahl.\n6⁄7 : 3 = {{a}}⁄7",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -27487,7 +29276,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Auf dem Teller liegt 1⁄3 Torte.\n3 Kinder teilen gerecht.\nWie viel Torte bekommt jedes Kind?",
+   "text": "Auf dem Teller liegt 1⁄3 Torte.\n3 Kinder teilen gerecht.\nBerechne, wie viel Torte jedes Kind bekommt.",
    "loesung": "1⁄9",
    "typischeFehler": [
     {
@@ -27531,7 +29320,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Krug ist 3⁄10 l Saft.\nEr wird auf 3 Gläser gleich verteilt.\nWie viel Saft ist in jedem Glas?",
+   "text": "Im Krug ist 3⁄10 l Saft.\nEr wird auf 3 Gläser gleich verteilt.\nKreuze an, wie viel Saft in jedem Glas ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27586,7 +29375,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Ein Seil ist 4⁄5 m lang.\nLena schneidet 4 gleich lange Stücke daraus.\nWie lang ist ein Stück?",
+   "text": "Ein Seil ist 4⁄5 m lang.\nLena schneidet 4 gleich lange Stücke daraus.\nBerechne, wie lang ein Stück ist.",
    "loesung": "1⁄5",
    "typischeFehler": [
     {
@@ -27630,7 +29419,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Akku ist zu 4⁄5 voll.\nDas reicht genau für 2 Stunden Musikhören.\nWelcher Bruchteil vom Akku wird in einer Stunde verbraucht?",
+   "text": "Der Akku ist zu 4⁄5 voll.\nDas reicht genau für 2 Stunden Musikhören.\nGib an, welcher Bruchteil vom Akku in einer Stunde verbraucht wird.",
    "loesung": "2⁄5",
    "typischeFehler": [
     {
@@ -27677,7 +29466,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Es ist noch 2⁄3 Kuchen da.\n4 Kinder teilen gerecht.\nWie viel Kuchen bekommt jedes Kind?\nKürze das Ergebnis.",
+   "text": "Es ist noch 2⁄3 Kuchen da.\n4 Kinder teilen gerecht.\nBerechne, wie viel Kuchen jedes Kind bekommt.\nKürze das Ergebnis.",
    "loesung": "1⁄6",
    "typischeFehler": [
     {
@@ -27721,7 +29510,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "3⁄10 kg Rosinen werden auf 6 Tüten gleich verteilt.\nWie viel Kilogramm sind in einer Tüte?\nKürze das Ergebnis vollständig.",
+   "text": "3⁄10 kg Rosinen werden auf 6 Tüten gleich verteilt.\nBerechne, wie viel Kilogramm in einer Tüte sind.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄20",
    "typischeFehler": [
     {
@@ -27754,7 +29543,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Im Krug ist 3⁄5 l Saft.\n2 Kinder teilen gerecht.\nWie viel bekommt jedes Kind?\nKürze das Ergebnis vollständig.",
+   "text": "Im Krug ist 3⁄5 l Saft.\n2 Kinder teilen gerecht.\nBerechne, wie viel jedes Kind bekommt.\nKürze das Ergebnis vollständig.",
    "loesung": "3⁄10",
    "typischeFehler": [
     {
@@ -27800,7 +29589,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Brett ist 3⁄10 m lang.\nAli sägt es in 6 gleich lange Teile.\nWie lang ist ein Teil?\nKürze das Ergebnis vollständig.",
+   "text": "Ein Brett ist 3⁄10 m lang.\nAli sägt es in 6 gleich lange Teile.\nBerechne, wie lang ein Teil ist.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄20",
    "typischeFehler": [
     {
@@ -27828,7 +29617,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Staffellauf ist 3⁄4 km lang.\n4 Kinder laufen gleich lange Stücke.\nWie viele Kilometer läuft jedes Kind?",
+   "text": "Ein Staffellauf ist 3⁄4 km lang.\n4 Kinder laufen gleich lange Stücke.\nBerechne, wie viele Kilometer jedes Kind läuft.",
    "loesung": "3⁄16",
    "typischeFehler": [
     {
@@ -27861,7 +29650,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Das Bild zeigt 2 1⁄2 Pizzen.\n3 Kinder teilen gerecht.\nWie viel Pizza bekommt jedes Kind?\nKürze das Ergebnis vollständig.",
+   "text": "Das Bild zeigt 2 1⁄2 Pizzen.\n3 Kinder teilen gerecht.\nBerechne, wie viel Pizza jedes Kind bekommt.\nKürze das Ergebnis vollständig.",
    "loesung": "5⁄6",
    "typischeFehler": [
     {
@@ -27906,7 +29695,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 5⁄8 gefärbt.\nMia verteilt 5⁄8 l Saft auf 2 Gläser.\nMia rechnet: 5⁄8 : 2 = 1 1⁄4\nStimmt das?",
+   "text": "Im Streifen ist 5⁄8 gefärbt.\nMia verteilt 5⁄8 l Saft auf 2 Gläser.\nMia rechnet: 5⁄8 : 2 = 1 1⁄4\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -27962,7 +29751,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "3 3⁄5 l Limonade werden gerecht an 8 Personen verteilt. Wie viel Liter bekommt jede Person? Kürze vollständig.",
+   "text": "3 3⁄5 l Limonade werden gerecht an 8 Personen verteilt. Berechne, wie viel Liter jede Person bekommt. Kürze vollständig.",
    "loesung": "9⁄20",
    "typischeFehler": [
     {
@@ -27989,7 +29778,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Seil ist 4 3⁄4 m lang. Emre schneidet es in 3 gleich lange Stücke. Wie lang ist ein Stück? Kürze vollständig.",
+   "text": "Ein Seil ist 4 3⁄4 m lang. Emre schneidet es in 3 gleich lange Stücke. Berechne, wie lang ein Stück ist. Kürze vollständig.",
    "loesung": "1 7⁄12",
    "gemischt": true,
    "typischeFehler": [
@@ -28017,7 +29806,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "In einem Eimer sind 8 l Farbe. Davon werden 2 1⁄4 l verbraucht. Der Rest wird gleichmäßig auf 5 Dosen verteilt. Wie viel Liter sind in jeder Dose? Kürze vollständig.",
+   "text": "In einem Eimer sind 8 l Farbe. Davon werden 2 1⁄4 l verbraucht. Der Rest wird gleichmäßig auf 5 Dosen verteilt. Berechne, wie viel Liter in jeder Dose sind. Kürze vollständig.",
    "loesung": "1 3⁄20",
    "gemischt": true,
    "typischeFehler": [
@@ -28053,7 +29842,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ein Film dauert 1 1⁄2 h. Er wird in 5 gleich lange Teile geschnitten. Welchen Bruchteil einer Stunde dauert jeder Teil? Kürze vollständig.",
+   "text": "Ein Film dauert 1 1⁄2 h. Er wird in 5 gleich lange Teile geschnitten. Gib an, welchen Bruchteil einer Stunde jeder Teil dauert. Kürze vollständig.",
    "loesung": "3⁄10",
    "typischeFehler": [
     {
@@ -28080,7 +29869,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "1⁄4 kg Kaffee werden gleichmäßig in Dosen gefüllt. In jeder Dose sind danach 1⁄12 kg. Wie viele Dosen sind es?",
+   "text": "1⁄4 kg Kaffee werden gleichmäßig in Dosen gefüllt. In jeder Dose sind danach 1⁄12 kg. Berechne, wie viele Dosen es sind.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -28109,7 +29898,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Emre verteilt 6 2⁄3 l Saft gerecht auf 3 Krüge und rechnet 6 2⁄3 : 3 = 2 2⁄3. Welchen Fehler macht Emre?",
+   "text": "Emre verteilt 6 2⁄3 l Saft gerecht auf 3 Krüge und rechnet 6 2⁄3 : 3 = 2 2⁄3. Kreuze an, welchen Fehler Emre macht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -28152,7 +29941,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Wanderung von 12 4⁄5 km wird in 12 gleich lange Etappen eingeteilt. Wie viele Kilometer hat eine Etappe? Kürze vollständig.",
+   "text": "Eine Wanderung von 12 4⁄5 km wird in 12 gleich lange Etappen eingeteilt. Berechne, wie viele Kilometer eine Etappe hat. Kürze vollständig.",
    "loesung": "1 1⁄15",
    "gemischt": true,
    "typischeFehler": [
@@ -28183,7 +29972,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "In einem Kanister sind 5 1⁄2 l Saft. 1⁄4 l bleiben im Kanister, der Rest wird gleichmäßig auf 3 Flaschen verteilt. Wie viel Liter sind in jeder Flasche? Kürze vollständig.",
+   "text": "In einem Kanister sind 5 1⁄2 l Saft. 1⁄4 l bleiben im Kanister, der Rest wird gleichmäßig auf 3 Flaschen verteilt. Berechne, wie viel Liter in jeder Flasche sind. Kürze vollständig.",
    "loesung": "1 3⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -28214,7 +30003,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Leiste wird in 4 gleich lange Stücke geschnitten. Jedes Stück ist 2 5⁄8 m lang. Wie lang war die Leiste vorher? Kürze vollständig.",
+   "text": "Eine Leiste wird in 4 gleich lange Stücke geschnitten. Jedes Stück ist 2 5⁄8 m lang. Berechne, wie lang die Leiste vorher war. Kürze vollständig.",
    "loesung": "10 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -28245,7 +30034,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Eine Menge wird zuerst gerecht auf einige Gruppen verteilt. Danach verteilt jede Gruppe ihren Anteil gerecht an ihre Kinder. Jede Gruppe hat gleich viele Kinder. Wie findest du den Anteil eines Kindes in einem Schritt?",
+   "text": "Eine Menge wird zuerst gerecht auf einige Gruppen verteilt. Danach verteilt jede Gruppe ihren Anteil gerecht an ihre Kinder. Jede Gruppe hat gleich viele Kinder. Kreuze an, wie du den Anteil eines Kindes in einem Schritt findest.",
    "mehrfach": false,
    "optionen": [
     {
@@ -28292,7 +30081,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Ole fährt an vier Tagen 3 1⁄2 km, 3 3⁄4 km, 1 1⁄2 km und 2 km. Wie viele Kilometer sind das im Durchschnitt pro Tag? Kürze vollständig.",
+   "text": "Ole fährt an vier Tagen 3 1⁄2 km, 3 3⁄4 km, 1 1⁄2 km und 2 km. Berechne, wie viele Kilometer das im Durchschnitt pro Tag sind. Kürze vollständig.",
    "loesung": "2 11⁄16",
    "gemischt": true,
    "typischeFehler": [
@@ -28327,7 +30116,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Bei Fest A teilen sich 3 Gäste 4 1⁄2 l Punsch, bei Fest B teilen sich 5 Gäste 7 1⁄4 l. Vergleiche, wie viel ein Gast bekommt. Welches Zeichen passt? 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5",
+   "text": "Bei Fest A teilen sich 3 Gäste 4 1⁄2 l Punsch, bei Fest B teilen sich 5 Gäste 7 1⁄4 l. Vergleiche, wie viel ein Gast bekommt. Kreuze das passende Zeichen an. 4 1⁄2 l : 3 ▢ 7 1⁄4 l : 5",
    "mehrfach": false,
    "optionen": [
     {
@@ -28480,7 +30269,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nWie viel ist 1⁄2 · 1⁄4?",
+   "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nKreuze an, wie viel 1⁄2 · 1⁄4 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -28801,7 +30590,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\n4⁄5 · 3⁄4 = {{a}}⁄{{b}}",
+   "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\nErgänze die fehlenden Zahlen.\n4⁄5 · 3⁄4 = {{a}}⁄{{b}}",
    "luecken": {
     "a": {
      "loesung": 12,
@@ -28890,7 +30679,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt?\n3⁄4 · {{a}}⁄5 = 9⁄20",
+   "text": "Ergänze den fehlenden Zähler.\n3⁄4 · {{a}}⁄5 = 9⁄20",
    "luecken": {
     "a": {
      "loesung": 3,
@@ -28993,7 +30782,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nMara rechnet: 1⁄4 · 1⁄4 = 1⁄4\nStimmt das?",
+   "text": "Gefärbt ist 1⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nMara rechnet: 1⁄4 · 1⁄4 = 1⁄4\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -29177,7 +30966,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 1⁄5 · 1⁄6 ▢ 1⁄5",
+   "text": "Kreuze das passende Zeichen an. 1⁄5 · 1⁄6 ▢ 1⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -29215,7 +31004,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Du multiplizierst eine Zahl mit einem Bruch, der kleiner als 1 ist. Was gilt für das Ergebnis?",
+   "text": "Du multiplizierst eine Zahl mit einem Bruch, der kleiner als 1 ist. Kreuze an, was für das Ergebnis gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -29288,7 +31077,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? {{a}}⁄6 · 8⁄15 = 4⁄9",
+   "text": "Ergänze den fehlenden Zähler. {{a}}⁄6 · 8⁄15 = 4⁄9",
    "luecken": {
     "a": {
      "loesung": 5,
@@ -29330,7 +31119,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 5⁄6 · 1 1⁄4 ▢ 1",
+   "text": "Kreuze das passende Zeichen an. 5⁄6 · 1 1⁄4 ▢ 1",
    "mehrfach": false,
    "optionen": [
     {
@@ -29367,7 +31156,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Zwei echte Brüche werden miteinander multipliziert. Was gilt immer für das Produkt?",
+   "text": "Zwei echte Brüche werden miteinander multipliziert. Kreuze an, was immer für das Produkt gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -29414,7 +31203,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Mit welcher Zahl musst du 5⁄6 multiplizieren, um genau 1 zu erhalten?",
+   "text": "Gib an, mit welcher Zahl du 5⁄6 multiplizieren musst, um genau 1 zu erhalten.",
    "loesung": "1 1⁄5",
    "gemischt": true,
    "typischeFehler": [
@@ -29444,7 +31233,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -29489,7 +31278,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt sind 2⁄5 davon.\nWie viel ist 2⁄5 von 2⁄3?\n2⁄5 · 2⁄3 = {{a}}⁄15",
+   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt sind 2⁄5 davon.\nBerechne, wie viel 2⁄5 von 2⁄3 ist.\n2⁄5 · 2⁄3 = {{a}}⁄15",
    "luecken": {
     "a": {
      "loesung": 4,
@@ -29549,7 +31338,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Vom Blechkuchen ist noch 1⁄4 da.\nAli isst 1⁄2 davon.\nWelchen Bruchteil vom ganzen Kuchen isst Ali?",
+   "text": "Vom Blechkuchen ist noch 1⁄4 da.\nAli isst 1⁄2 davon.\nGib an, welchen Bruchteil vom ganzen Kuchen Ali isst.",
    "loesung": "1⁄8",
    "typischeFehler": [
     {
@@ -29602,7 +31391,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Gefärbt ist 1⁄3 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nWie viel ist 1⁄4 von 1⁄3?",
+   "text": "Gefärbt ist 1⁄3 vom Rechteck.\nKräftig gefärbt ist 1⁄4 davon.\nKreuze an, wie viel 1⁄4 von 1⁄3 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -29667,7 +31456,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "2⁄3 vom Garten sind Beete.\nAuf 1⁄3 davon wachsen Tomaten.\nAuf welchem Bruchteil vom ganzen Garten wachsen Tomaten?",
+   "text": "2⁄3 vom Garten sind Beete.\nAuf 1⁄3 davon wachsen Tomaten.\nGib an, auf welchem Bruchteil vom ganzen Garten Tomaten wachsen.",
    "loesung": "2⁄9",
    "typischeFehler": [
     {
@@ -29724,7 +31513,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Der Akku ist zu 1⁄4 voll.\nEin Spiel verbraucht 1⁄2 davon.\nWelcher Bruchteil vom ganzen Akku ist das?",
+   "text": "Der Akku ist zu 1⁄4 voll.\nEin Spiel verbraucht 1⁄2 davon.\nGib an, welcher Bruchteil vom ganzen Akku das ist.",
    "loesung": "1⁄8",
    "typischeFehler": [
     {
@@ -29768,7 +31557,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nWie viel ist 1⁄2 von 2⁄3?\nKürze das Ergebnis.",
+   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nBerechne, wie viel 1⁄2 von 2⁄3 ist.\nKürze das Ergebnis.",
    "loesung": "1⁄3",
    "typischeFehler": [
     {
@@ -29823,7 +31612,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Im Krug ist 1⁄3 l Milch.\nJonas braucht 3⁄4 davon.\nWie viel Liter braucht Jonas?\nKürze das Ergebnis vollständig.",
+   "text": "Im Krug ist 1⁄3 l Milch.\nJonas braucht 3⁄4 davon.\nBerechne, wie viel Liter Jonas braucht.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄4",
    "typischeFehler": [
     {
@@ -29879,7 +31668,7 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\n4⁄5 von 2⁄3 ist {{a}}⁄{{b}}.",
+   "text": "Gefärbt sind 2⁄3 vom Rechteck.\nKräftig gefärbt sind 4⁄5 davon.\nErgänze die fehlenden Zahlen.\n4⁄5 von 2⁄3 ist {{a}}⁄{{b}}.",
    "luecken": {
     "a": {
      "loesung": 8,
@@ -29963,7 +31752,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Der Schulweg von Lena ist 3⁄4 km lang.\n2⁄3 davon fährt Lena mit dem Bus.\nWie viele Kilometer sind das?\nKürze das Ergebnis vollständig.",
+   "text": "Der Schulweg von Lena ist 3⁄4 km lang.\n2⁄3 davon fährt Lena mit dem Bus.\nBerechne, wie viele Kilometer das sind.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄2",
    "typischeFehler": [
     {
@@ -29995,7 +31784,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Das Training dauert 3⁄4 h.\n2⁄5 davon ist Aufwärmen.\nWie lange dauert das Aufwärmen?\nGib das Ergebnis als Bruchteil einer Stunde an.",
+   "text": "Das Training dauert 3⁄4 h.\n2⁄5 davon ist Aufwärmen.\nBerechne, wie lange das Aufwärmen dauert.\nGib das Ergebnis als Bruchteil einer Stunde an.",
    "loesung": "3⁄10",
    "typischeFehler": [
     {
@@ -30027,7 +31816,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Vom Kuchen ist noch 2⁄3 da.\nDie Gäste essen 1⁄2 davon.\nWelcher Bruchteil vom ganzen Kuchen bleibt übrig?\nKürze das Ergebnis vollständig.",
+   "text": "Vom Kuchen ist noch 2⁄3 da.\nDie Gäste essen 1⁄2 davon.\nGib an, welcher Bruchteil vom ganzen Kuchen übrig bleibt.\nKürze das Ergebnis vollständig.",
    "loesung": "1⁄3",
    "typischeFehler": [
     {
@@ -30056,7 +31845,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nMia rechnet: 1⁄2 · 3⁄4 = 4⁄6\nStimmt das?",
+   "text": "Gefärbt sind 3⁄4 vom Rechteck.\nKräftig gefärbt ist 1⁄2 davon.\nMia rechnet: 1⁄2 · 3⁄4 = 4⁄6\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30121,7 +31910,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "In einem Kanister sind 1 1⁄3 l Wasser. Jonas verbraucht 1⁄6 davon. Wie viel Liter verbraucht Jonas? Kürze vollständig.",
+   "text": "In einem Kanister sind 1 1⁄3 l Wasser. Jonas verbraucht 1⁄6 davon. Berechne, wie viel Liter Jonas verbraucht. Kürze vollständig.",
    "loesung": "2⁄9",
    "typischeFehler": [
     {
@@ -30152,7 +31941,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "5⁄6 der Kinder einer Schule sind in einem Verein. 4⁄5 davon sind in einem Sportverein, und 1⁄4 von diesen Kindern spielen Fußball. Welcher Bruchteil aller Kinder der Schule spielt im Verein Fußball? Kürze vollständig.",
+   "text": "5⁄6 der Kinder einer Schule sind in einem Verein. 4⁄5 davon sind in einem Sportverein, und 1⁄4 von diesen Kindern spielen Fußball. Gib an, welcher Bruchteil aller Kinder der Schule im Verein Fußball spielt. Kürze vollständig.",
    "loesung": "1⁄6",
    "typischeFehler": [
     {
@@ -30182,7 +31971,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "In einer Tüte sind 2 1⁄2 kg Reis. 1⁄4 des Inhalts werden verbraucht. Wie viel Kilogramm bleiben übrig? Kürze vollständig.",
+   "text": "In einer Tüte sind 2 1⁄2 kg Reis. 1⁄4 des Inhalts werden verbraucht. Berechne, wie viel Kilogramm übrig bleiben. Kürze vollständig.",
    "loesung": "1 7⁄8",
    "gemischt": true,
    "typischeFehler": [
@@ -30214,7 +32003,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Wie viel sind 1⁄3 von 3 1⁄2 km? Kürze vollständig.",
+   "text": "Berechne, wie viel 1⁄3 von 3 1⁄2 km sind. Kürze vollständig.",
    "loesung": "1 1⁄6",
    "gemischt": true,
    "typischeFehler": [
@@ -30242,7 +32031,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 1⁄2 · 1⁄3 ▢ 1⁄2",
+   "text": "Kreuze das passende Zeichen an. 1⁄2 · 1⁄3 ▢ 1⁄2",
    "mehrfach": false,
    "optionen": [
     {
@@ -30280,7 +32069,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Ben nimmt die Hälfte von einem Drittel einer Tafel Schokolade. Mia nimmt ein Drittel von der Hälfte einer gleich großen Tafel. Wer bekommt mehr?",
+   "text": "Ben nimmt die Hälfte von einem Drittel einer Tafel Schokolade. Mia nimmt ein Drittel von der Hälfte einer gleich großen Tafel. Kreuze an, wer mehr bekommt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30323,7 +32112,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "2⁄9 eines Grundstücks sind Garten. 1⁄4 des Gartens sind Rasen, und 4⁄5 des Rasens sind schon gemäht. Welcher Bruchteil des Grundstücks ist gemähter Rasen? Kürze vollständig.",
+   "text": "2⁄9 eines Grundstücks sind Garten. 1⁄4 des Gartens sind Rasen, und 4⁄5 des Rasens sind schon gemäht. Gib an, welcher Bruchteil des Grundstücks gemähter Rasen ist. Kürze vollständig.",
    "loesung": "2⁄45",
    "typischeFehler": [
     {
@@ -30352,7 +32141,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Elif gibt 4⁄5 des Taschengelds für ein Buch aus und 1⁄6 vom Rest für ein Geschenk. Welcher Bruchteil des Taschengelds ist danach noch übrig? Kürze vollständig.",
+   "text": "Elif gibt 4⁄5 des Taschengelds für ein Buch aus und 1⁄6 vom Rest für ein Geschenk. Gib an, welcher Bruchteil des Taschengelds danach noch übrig ist. Kürze vollständig.",
    "loesung": "1⁄6",
    "typischeFehler": [
     {
@@ -30377,7 +32166,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "In einer Kanne sind 3 2⁄3 l Milch. 5⁄6 davon werden in einen Krug gegossen, und 2⁄3 vom Inhalt des Krugs werden getrunken. Wie viel Liter werden getrunken? Kürze vollständig.",
+   "text": "In einer Kanne sind 3 2⁄3 l Milch. 5⁄6 davon werden in einen Krug gegossen, und 2⁄3 vom Inhalt des Krugs werden getrunken. Berechne, wie viel Liter getrunken werden. Kürze vollständig.",
    "loesung": "2 1⁄27",
    "gemischt": true,
    "typischeFehler": [
@@ -30408,7 +32197,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Von einer Menge nimmst du einen Bruchteil und davon wieder einen Bruchteil. Beide Brüche sind kleiner als 1. Was gilt für das Ergebnis?",
+   "text": "Von einer Menge nimmst du einen Bruchteil und davon wieder einen Bruchteil. Beide Brüche sind kleiner als 1. Kreuze an, was für das Ergebnis gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30455,7 +32244,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "In der Klasse A sind 2⁄3 der Kinder in einem Verein, 2⁄5 davon in einem Sportverein. In der Klasse B sind 1⁄5 in einem Verein, 1⁄4 davon in einem Sportverein. Vergleiche die Bruchteile der Kinder im Sportverein. Welches Zeichen passt? 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5",
+   "text": "In der Klasse A sind 2⁄3 der Kinder in einem Verein, 2⁄5 davon in einem Sportverein. In der Klasse B sind 1⁄5 in einem Verein, 1⁄4 davon in einem Sportverein. Vergleiche die Bruchteile der Kinder im Sportverein. Kreuze das passende Zeichen an. 2⁄5 · 2⁄3 ▢ 1⁄4 · 1⁄5",
    "mehrfach": false,
    "optionen": [
     {
@@ -30492,7 +32281,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -30539,7 +32328,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Im Streifen ist 3⁄5 gefärbt. Wie oft passt 1⁄5 in 3⁄5?",
+   "text": "Im Streifen ist 3⁄5 gefärbt. Berechne, wie oft 1⁄5 in 3⁄5 passt.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -30582,7 +32371,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Der Kehrwert von 5⁄6 ist {{a}}⁄{{b}}.",
+   "text": "Ergänze die fehlenden Zahlen.\nDer Kehrwert von 5⁄6 ist {{a}}⁄{{b}}.",
    "luecken": {
     "a": {
      "loesung": 6,
@@ -30779,7 +32568,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Du dividierst eine Zahl durch einen Bruch, der kleiner als 1 ist. Was gilt für das Ergebnis?",
+   "text": "Du dividierst eine Zahl durch einen Bruch, der kleiner als 1 ist. Kreuze an, was für das Ergebnis gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30853,7 +32642,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Paul rechnet: 3⁄5 : 1⁄2 = 1 1⁄5\nStimmt das?",
+   "text": "Paul rechnet: 3⁄5 : 1⁄2 = 1 1⁄5\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -30957,7 +32746,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 3⁄4 : 1 1⁄2 ▢ 3⁄4",
+   "text": "Kreuze das passende Zeichen an. 3⁄4 : 1 1⁄2 ▢ 3⁄4",
    "mehrfach": false,
    "optionen": [
     {
@@ -30995,7 +32784,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -31065,7 +32854,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? 1⁄6 : {{a}}⁄3 = 1⁄4",
+   "text": "Ergänze den fehlenden Zähler. 1⁄6 : {{a}}⁄3 = 1⁄4",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -31099,7 +32888,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Im Zähler eines Doppelbruchs steht 1⁄12, im Nenner steht 4⁄5. Welchen Wert hat der Doppelbruch? Kürze vollständig.",
+   "text": "Im Zähler eines Doppelbruchs steht 1⁄12, im Nenner steht 4⁄5. Berechne den Wert des Doppelbruchs. Kürze vollständig.",
    "loesung": "5⁄48",
    "typischeFehler": [
     {
@@ -31128,7 +32917,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Warum führt die Multiplikation mit dem Kehrwert zum selben Ergebnis wie die Division durch den Bruch?",
+   "text": "Begründe, warum die Multiplikation mit dem Kehrwert zum selben Ergebnis wie die Division durch den Bruch führt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31205,7 +32994,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -31280,7 +33069,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Eine Zahl wird mit 5⁄8 multipliziert. Das Ergebnis ist 1⁄3. Wie heißt die Zahl? Kürze vollständig.",
+   "text": "Eine Zahl wird mit 5⁄8 multipliziert. Das Ergebnis ist 1⁄3. Gib an, wie die Zahl heißt. Kürze vollständig.",
    "loesung": "8⁄15",
    "typischeFehler": [
     {
@@ -31309,7 +33098,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Durch welchen Bruch musst du 1⁄3 dividieren, um 8⁄21 zu erhalten? Kürze vollständig.",
+   "text": "Gib an, durch welchen Bruch du 1⁄3 dividieren musst, um 8⁄21 zu erhalten. Kürze vollständig.",
    "loesung": "7⁄8",
    "typischeFehler": [
     {
@@ -31338,7 +33127,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Lena rechnet 3⁄5 : 5⁄7 = 5⁄3 · 5⁄7 = 1 4⁄21. Welchen Fehler macht Lena?",
+   "text": "Lena rechnet 3⁄5 : 5⁄7 = 5⁄3 · 5⁄7 = 1 4⁄21. Kreuze an, welchen Fehler Lena macht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31385,7 +33174,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 4⁄5 : 7⁄8 ▢ 4⁄5 · 7⁄8",
+   "text": "Kreuze das passende Zeichen an. 4⁄5 : 7⁄8 ▢ 4⁄5 · 7⁄8",
    "mehrfach": false,
    "optionen": [
     {
@@ -31422,7 +33211,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Zwei Brüche werden dividiert. Wann ist das Ergebnis kleiner als 1?",
+   "text": "Zwei Brüche werden dividiert. Kreuze an, wann das Ergebnis kleiner als 1 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31469,7 +33258,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Wie viele Gläser mit je 1⁄8 l lassen sich aus 4 l Saft füllen?",
+   "text": "Berechne, wie viele Gläser mit je 1⁄8 l sich aus 4 l Saft füllen lassen.",
    "loesung": 32,
    "typischeFehler": [
     {
@@ -31529,7 +33318,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Eine Leiste ist 2 2⁄5 m lang. Mia schneidet Stücke von je 4⁄5 m Länge ab. Wie viele Stücke erhält Mia?",
+   "text": "Eine Leiste ist 2 2⁄5 m lang. Mia schneidet Stücke von je 4⁄5 m Länge ab. Berechne, wie viele Stücke Mia erhält.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -31588,7 +33377,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Der Akku ist zu 1⁄2 voll. Eine Stunde Musikhören verbraucht 1⁄4 vom ganzen Akku. Für wie viele Stunden reicht der Akku noch?",
+   "text": "Der Akku ist zu 1⁄2 voll. Eine Stunde Musikhören verbraucht 1⁄4 vom ganzen Akku. Berechne, für wie viele Stunden der Akku noch reicht.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -31617,7 +33406,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Ali rechnet 2 1⁄7 : 1⁄3 und dividiert dabei nur die 2 Ganzen durch 1⁄3. Den Bruch 1⁄7 schreibt Ali einfach dahinter. Was ist daran falsch?",
+   "text": "Ali rechnet 2 1⁄7 : 1⁄3 und dividiert dabei nur die 2 Ganzen durch 1⁄3. Den Bruch 1⁄7 schreibt Ali einfach dahinter. Beschreibe, was daran falsch ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31660,7 +33449,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Aus 3⁄5 l Milch werden Becher mit je 1⁄5 l gefüllt. Für wie viele Becher reicht das?",
+   "text": "Aus 3⁄5 l Milch werden Becher mit je 1⁄5 l gefüllt. Berechne, für wie viele Becher das reicht.",
    "loesung": 3,
    "typischeFehler": [
     {
@@ -31689,7 +33478,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Schnecke kommt in jeder Minute 4⁄5 m weit. Wie viele Minuten braucht das Tier für 3 m? Kürze vollständig.",
+   "text": "Eine Schnecke kommt in jeder Minute 4⁄5 m weit. Berechne, wie viele Minuten das Tier für 3 m braucht. Kürze vollständig.",
    "loesung": "3 3⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -31747,7 +33536,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Für einen Kuchen braucht man 3⁄10 kg Mehl. Im Schrank sind 2 1⁄10 kg Mehl. Für wie viele Kuchen reicht das?",
+   "text": "Für einen Kuchen braucht man 3⁄10 kg Mehl. Im Schrank sind 2 1⁄10 kg Mehl. Berechne, für wie viele Kuchen das reicht.",
    "loesung": 7,
    "typischeFehler": [
     {
@@ -31780,7 +33569,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 2 : 1⁄3 ▢ 2",
+   "text": "Kreuze das passende Zeichen an. 2 : 1⁄3 ▢ 2",
    "mehrfach": false,
    "optionen": [
     {
@@ -31818,7 +33607,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -31888,7 +33677,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Radfahrerin legt in 3⁄5 h eine Strecke von 6 1⁄2 km zurück. Wie viele Kilometer wären das bei gleichem Tempo in einer ganzen Stunde? Kürze vollständig.",
+   "text": "Eine Radfahrerin legt in 3⁄5 h eine Strecke von 6 1⁄2 km zurück. Berechne, wie viele Kilometer das bei gleichem Tempo in einer ganzen Stunde wären. Kürze vollständig.",
    "loesung": "10 5⁄6",
    "gemischt": true,
    "typischeFehler": [
@@ -31919,7 +33708,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "In einem Kanister sind 3 1⁄2 l Saft. Davon werden 1⁄2 l sofort verbraucht. Der Rest wird in Flaschen mit je 3⁄4 l gefüllt. Wie viele Flaschen werden voll?",
+   "text": "In einem Kanister sind 3 1⁄2 l Saft. Davon werden 1⁄2 l sofort verbraucht. Der Rest wird in Flaschen mit je 3⁄4 l gefüllt. Berechne, wie viele Flaschen voll werden.",
    "loesung": 4,
    "typischeFehler": [
     {
@@ -31947,7 +33736,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Eine Menge wird in gleich große Portionen abgefüllt. Die Portionen werden jetzt nur noch halb so groß gewählt. Was passiert mit der Anzahl der Portionen?",
+   "text": "Eine Menge wird in gleich große Portionen abgefüllt. Die Portionen werden jetzt nur noch halb so groß gewählt. Kreuze an, was mit der Anzahl der Portionen passiert.",
    "mehrfach": false,
    "optionen": [
     {
@@ -31994,7 +33783,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Eine Zahl wird durch 1 1⁄3 dividiert. Das Ergebnis ist 1 3⁄5. Wie heißt die Zahl? Kürze vollständig.",
+   "text": "Eine Zahl wird durch 1 1⁄3 dividiert. Das Ergebnis ist 1 3⁄5. Gib an, wie die Zahl heißt. Kürze vollständig.",
    "loesung": "2 2⁄15",
    "gemischt": true,
    "typischeFehler": [
@@ -32024,7 +33813,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -32097,7 +33886,7 @@
     "modellieren"
    ],
    "format": "zahl",
-   "text": "Ein Stapel aus gleich dicken Brettern ist 11 1⁄4 cm hoch. Jedes Teil ist 2 1⁄4 cm dick. Aus wie vielen Teilen besteht der Stapel?",
+   "text": "Ein Stapel aus gleich dicken Brettern ist 11 1⁄4 cm hoch. Jedes Teil ist 2 1⁄4 cm dick. Gib an, aus wie vielen Teilen der Stapel besteht.",
    "loesung": 5,
    "typischeFehler": [
     {
@@ -32129,7 +33918,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "4⁄5 einer Wanderstrecke sind 3 3⁄5 km. Wie lang ist die ganze Strecke? Kürze vollständig.",
+   "text": "4⁄5 einer Wanderstrecke sind 3 3⁄5 km. Berechne, wie lang die ganze Strecke ist. Kürze vollständig.",
    "loesung": "4 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -32160,7 +33949,7 @@
     "modellieren"
    ],
    "format": "auswahl",
-   "text": "Ohne zu rechnen: Was gilt für das Ergebnis von 4 3⁄4 : 1⁄3?",
+   "text": "Ohne zu rechnen: Kreuze an, was für das Ergebnis von 4 3⁄4 : 1⁄3 gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -32210,7 +33999,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "Im Zähler eines Doppelbruchs steht 3 1⁄2, im Nenner steht 1 5⁄8. Welchen Wert hat der Doppelbruch? Kürze vollständig.",
+   "text": "Im Zähler eines Doppelbruchs steht 3 1⁄2, im Nenner steht 1 5⁄8. Berechne den Wert des Doppelbruchs. Kürze vollständig.",
    "loesung": "2 2⁄13",
    "gemischt": true,
    "typischeFehler": [
@@ -32240,7 +34029,7 @@
     "modellieren"
    ],
    "format": "bruch",
-   "text": "3⁄5 einer Akkuladung reichen für 2 1⁄2 h Musik. Wie viele Stunden reicht ein voller Akku bei gleichem Verbrauch? Kürze vollständig.",
+   "text": "3⁄5 einer Akkuladung reichen für 2 1⁄2 h Musik. Berechne, wie viele Stunden ein voller Akku bei gleichem Verbrauch reicht. Kürze vollständig.",
    "loesung": "4 1⁄6",
    "gemischt": true,
    "typischeFehler": [
@@ -32375,7 +34164,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 4⁄11 gefärbt.\nWie viel ist 4⁄11 + 3 · 2⁄11?",
+   "text": "Im Streifen ist 4⁄11 gefärbt.\nKreuze an, wie viel 4⁄11 + 3 · 2⁄11 ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -32491,7 +34280,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "Lena trinkt 1⁄7 l Saft.\nBen trinkt 3 Gläser mit je 1⁄7 l.\nWie viel trinken beide zusammen?",
+   "text": "Lena trinkt 1⁄7 l Saft.\nBen trinkt 3 Gläser mit je 1⁄7 l.\nBerechne, wie viel beide zusammen trinken.",
    "loesung": "4⁄7",
    "typischeFehler": [
     {
@@ -32664,7 +34453,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Kreis zeigt 1⁄4.\n3 Kinder essen je 1⁄4 Pizza.\nEin Kind isst 1⁄2 Pizza.\nWelche Rechnung passt dazu?",
+   "text": "Der Kreis zeigt 1⁄4.\n3 Kinder essen je 1⁄4 Pizza.\nEin Kind isst 1⁄2 Pizza.\nKreuze an, welche Rechnung dazu passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -32743,7 +34532,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Noah kauft 1⁄2 kg Mehl.\nDazu kommen 3 Tüten Zucker mit je 1⁄8 kg.\nWie schwer ist der Einkauf zusammen?\nKürze das Ergebnis vollständig.",
+   "text": "Noah kauft 1⁄2 kg Mehl.\nDazu kommen 3 Tüten Zucker mit je 1⁄8 kg.\nBerechne, wie schwer der Einkauf zusammen ist.\nKürze das Ergebnis vollständig.",
    "loesung": "7⁄8",
    "typischeFehler": [
     {
@@ -32776,7 +34565,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 4⁄9 gefärbt.\nLina rechnet: 4⁄9 + 1⁄9 · 2 = 1 1⁄9\nStimmt das?",
+   "text": "Im Streifen ist 4⁄9 gefärbt.\nLina rechnet: 4⁄9 + 1⁄9 · 2 = 1 1⁄9\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -32953,7 +34742,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? 1⁄4 + 5⁄6 · 1⁄3 ▢ 5⁄18 + 1⁄4",
+   "text": "Kreuze das passende Zeichen an. 1⁄4 + 5⁄6 · 1⁄3 ▢ 5⁄18 + 1⁄4",
    "mehrfach": false,
    "optionen": [
     {
@@ -32992,7 +34781,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Lena rechnet 1⁄6 + 1⁄2 · 3⁄4 = 2⁄3 · 3⁄4 = 1⁄2. Welchen Fehler macht Lena?",
+   "text": "Lena rechnet 1⁄6 + 1⁄2 · 3⁄4 = 2⁄3 · 3⁄4 = 1⁄2. Kreuze an, welchen Fehler Lena macht.",
    "mehrfach": false,
    "optionen": [
     {
@@ -33095,7 +34884,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Welcher Zähler fehlt? 2⁄3 + 1⁄2 · {{a}}⁄5 = 13⁄15",
+   "text": "Ergänze den fehlenden Zähler. 2⁄3 + 1⁄2 · {{a}}⁄5 = 13⁄15",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -33133,7 +34922,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Rechenausdruck ohne Klammern enthält eine Addition und eine Multiplikation. Die Addition steht vorn. Was gilt?",
+   "text": "Ein Rechenausdruck ohne Klammern enthält eine Addition und eine Multiplikation. Die Addition steht vorn. Kreuze an, was gilt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -33180,7 +34969,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Für eine Soße werden 2 Becher Milch mit je 1⁄4 l und 2 Becher Sahne mit je 1⁄2 l verrührt. Wie viel Liter Soße sind das? Kürze vollständig.",
+   "text": "Für eine Soße werden 2 Becher Milch mit je 1⁄4 l und 2 Becher Sahne mit je 1⁄2 l verrührt. Berechne, wie viel Liter Soße das sind. Kürze vollständig.",
    "loesung": "1 1⁄2",
    "gemischt": true,
    "typischeFehler": [
@@ -33211,7 +35000,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -33368,7 +35157,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nWie viel ist 2 · (1⁄7 + 2⁄7)?",
+   "text": "Streifen A zeigt 1⁄7.\nStreifen B zeigt 2⁄7.\nKreuze an, wie viel 2 · (1⁄7 + 2⁄7) ist.",
    "mehrfach": false,
    "optionen": [
     {
@@ -33495,7 +35284,7 @@
     "kommunizieren"
    ],
    "format": "bruch",
-   "text": "In einer Tüte sind 1⁄7 kg Nüsse und 2⁄7 kg Rosinen.\nPaul kauft 2 Tüten.\nWie viel Kilogramm sind das zusammen?",
+   "text": "In einer Tüte sind 1⁄7 kg Nüsse und 2⁄7 kg Rosinen.\nPaul kauft 2 Tüten.\nBerechne, wie viel Kilogramm das zusammen sind.",
    "loesung": "6⁄7",
    "typischeFehler": [
     {
@@ -33693,7 +35482,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Der Kreis zeigt 1⁄8.\nJedes Kind isst 1⁄8 Pizza mit Salami und 1⁄4 Pizza mit Käse.\nEs sind 3 Kinder.\nWelche Rechnung passt dazu?",
+   "text": "Der Kreis zeigt 1⁄8.\nJedes Kind isst 1⁄8 Pizza mit Salami und 1⁄4 Pizza mit Käse.\nEs sind 3 Kinder.\nKreuze an, welche Rechnung dazu passt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -33842,7 +35631,7 @@
     "kommunizieren"
    ],
    "format": "auswahl",
-   "text": "Im Streifen ist 1⁄3 gefärbt.\nOle rechnet: (1⁄3 + 5⁄12) · 2 = 1 1⁄6\nStimmt das?",
+   "text": "Im Streifen ist 1⁄3 gefärbt.\nOle rechnet: (1⁄3 + 5⁄12) · 2 = 1 1⁄6\nBeurteile die Rechnung.",
    "mehrfach": false,
    "optionen": [
     {
@@ -34011,7 +35800,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welches Zeichen passt? (1⁄3 + 1⁄4) · 12 ▢ 1⁄3 + 1⁄4 · 12",
+   "text": "Kreuze das passende Zeichen an. (1⁄3 + 1⁄4) · 12 ▢ 1⁄3 + 1⁄4 · 12",
    "mehrfach": false,
    "optionen": [
     {
@@ -34049,7 +35838,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Du sollst das Produkt aus einer natürlichen Zahl und einer Summe von zwei Brüchen berechnen. Die Zahl ist ein Vielfaches beider Nenner. Welcher Weg ist geschickt?",
+   "text": "Du sollst das Produkt aus einer natürlichen Zahl und einer Summe von zwei Brüchen berechnen. Die Zahl ist ein Vielfaches beider Nenner. Kreuze den geschickten Weg an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -34152,7 +35941,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "In der Rechnung 1⁄3 + 1⁄4 · 1⁄3 − 1⁄6 fehlen Klammern. Mit welchen Klammern hat der Ausdruck den Wert 3⁄8?",
+   "text": "In der Rechnung 1⁄3 + 1⁄4 · 1⁄3 − 1⁄6 fehlen Klammern. Kreuze an, mit welchen Klammern der Ausdruck den Wert 3⁄8 hat.",
    "mehrfach": false,
    "optionen": [
     {
@@ -34195,7 +35984,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Ein Rechenausdruck hat die Form: Bruch mal erste Zahl plus derselbe Bruch mal zweite Zahl. Wann lohnt sich das Ausklammern besonders?",
+   "text": "Ein Rechenausdruck hat die Form: Bruch mal erste Zahl plus derselbe Bruch mal zweite Zahl. Kreuze an, wann sich das Ausklammern besonders lohnt.",
    "mehrfach": false,
    "optionen": [
     {
@@ -34242,7 +36031,7 @@
     "symbolisch"
    ],
    "format": "bruch",
-   "text": "Jonas wandert an 3 Tagen jeden Vormittag 1 1⁄2 km und jeden Nachmittag 2 1⁄4 km. Wie viele Kilometer sind das insgesamt? Kürze vollständig.",
+   "text": "Jonas wandert an 3 Tagen jeden Vormittag 1 1⁄2 km und jeden Nachmittag 2 1⁄4 km. Berechne, wie viele Kilometer das insgesamt sind. Kürze vollständig.",
    "loesung": "11 1⁄4",
    "gemischt": true,
    "typischeFehler": [
@@ -34273,7 +36062,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Welche Gleichungen stimmen? Kreuze alle an.",
+   "text": "Kreuze alle richtigen Gleichungen an.",
    "mehrfach": true,
    "optionen": [
     {
@@ -34505,7 +36294,7 @@
     "kommunizieren"
    ],
    "format": "zahl",
-   "text": "Ali bastelt einen Würfel aus Pappe.\nJede Fläche ist ein Quadrat.\nGib an, wie viele Quadrate ${k} braucht.",
+   "text": "Ali bastelt einen Würfel aus Pappe.\nJede Fläche ist ein Quadrat.\nGib an, wie viele Quadrate Ali braucht.",
    "loesung": 6,
    "typischeFehler": [
     {

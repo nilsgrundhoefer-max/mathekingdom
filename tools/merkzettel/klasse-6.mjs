@@ -8,6 +8,7 @@ export const merkzettel6 = {
   '6.1.2-W2': { regel: 'Überlege: Mit welcher Zahl musst du den alten Nenner malnehmen? Nimm den Zähler mit derselben Zahl mal.', beispiel: '2⁄3 auf den Nenner 12: 3 · 4 = 12.\nAlso auch 2 · 4 = 8. Das ergibt 8⁄12.' },
   '6.1.3-K1': { regel: 'Kürzen: Teile Zähler und Nenner durch dieselbe Zahl. Der Wert bleibt gleich.', beispiel: '6⁄8 mit 2 gekürzt ist 3⁄4.\nDenn 6 : 2 = 3 und 8 : 2 = 4.' },
   '6.1.3-K2': { regel: 'Kürze so lange, bis es keine Zahl mehr gibt, durch die du Zähler und Nenner teilen kannst.', beispiel: '12⁄18 mit 2 gekürzt ist 6⁄9.\n6⁄9 mit 3 gekürzt ist 2⁄3. Weiter geht es nicht.' },
+  '6.1.X1-R1': { regel: 'Bei 2, 5 und 10 entscheidet die letzte Ziffer, bei 3 und 9 die Quersumme. Durch 6 teilbar ist eine Zahl, die durch 2 und durch 3 teilbar ist.', beispiel: '135 hat die Quersumme 1 + 3 + 5 = 9.\n135 ist durch 3, 5 und 9 teilbar, aber nicht durch 2 und 10.' },
   '6.1.4-V1': { regel: 'Gleicher Nenner: Der Bruch mit dem größeren Zähler ist größer. Gleicher Zähler: Der Bruch mit dem kleineren Nenner ist größer.', beispiel: '5⁄8 ist größer als 3⁄8.\n3⁄4 ist größer als 3⁄8, denn Viertel sind größer als Achtel.' },
   '6.1.4-V2': { regel: 'Erweitere beide Brüche auf denselben Nenner. Vergleiche dann die Zähler.', beispiel: '2⁄3 oder 3⁄4? Mit dem Nenner 12 sind es 8⁄12 und 9⁄12.\nAlso ist 3⁄4 größer.' },
   '6.1.5-T1': { regel: 'Teile zuerst durch den Nenner. Nimm dann mit dem Zähler mal.', beispiel: '3⁄4 von 2000 m\n2000 m : 4 = 500 m\n3 · 500 m = 1500 m' },

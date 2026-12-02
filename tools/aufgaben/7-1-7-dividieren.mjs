@@ -4,7 +4,8 @@
 // F teilt einen Weg an der Zahlengeraden in gleiche Sprünge, G eine Nachkommastelle und die Probe, M zwei Stellen, Brüche und Kehrwert, E gemischte Zahlen und Rückwärtsaufgaben.
 // Typische Fehler: das Vorzeichen beim Dividieren vergessen, malgenommen statt geteilt, beim Bruch den Kehrwert nicht gebildet.
 
-import { sechs, auswahl, luecken, Z } from '../werkzeug.mjs';
+import { sechs, auswahl, luecken, Z, mitErsatz } from '../werkzeug.mjs';
+import { STOLPER } from './7-1-stolpersteine.mjs';
 import { Q, D, plus, minus, mal, durch, neg, T, zt, dt, bt, opt, zz, zn, wahl, antwort, lk, lkd, gerade, thermo, konto, H, X, kette, val, txt, rechne, pruefe, aussagen, fDiv, huepfer, AUSSAGEN, FREI, kind, istGanz, istDezimal, summe } from './7-1-rational.mjs';
 
 const D1 = '7.1.7-D1', D2 = '7.1.7-D2';
@@ -139,7 +140,7 @@ export function dividieren() {
       return antwort(Z(`An ${n} Tagen wurden diese Temperaturen gemessen:`, `${alle.map((x) => `${dt(x)} °C`).join(', ')}.`, 'Wie hoch ist der Durchschnitt?'), m, 'd', [[neg(m), 'vorzeichen-division'], [mal(m, n), 'sach-schritt-vergessen']],
         H(1, 'Durchschnitt: alle Werte addieren und durch ihre Anzahl teilen.', '−2 °C, 1 °C, −3 °C und 0 °C: Die Summe ist −4. Dann (−4) : 4 = −1.', 'Addiere erst alle Temperaturen mit ihren Vorzeichen. Teile die Summe durch die Anzahl der Tage.'), [`(${alle.map((x, i) => (i && x[0] < 0 ? `(${dt(x)})` : dt(x))).join(' + ')}) : ${n} = ${dt(m)}`], { einheit: '°C' }); },
   ]);
-  sechs(D2, 'M', [
+  sechs(D2, 'M', mitErsatz({ 3: STOLPER.tauschenGeteilt }, [
     () => { const q = D(-zz(105, 495), 2), d = zz(2, 9), e = X(':', mal(q, d), d);
       if (q[1] !== 100 || !istDezimal(mal(q, d), 2)) return null;
       return rechne(`Berechne: ${txt(e)}`, e, { stellen: 2 }, [[neg(q), 'vorzeichen-division']], H(2, 'Verschiedene Vorzeichen ergeben Minus.', 'Dividiere wie gewohnt und setze das Komma. Schreibe dann das Minus davor.')); },
@@ -157,8 +158,8 @@ export function dividieren() {
       return antwort(`Welche Zahl fehlt? ▢ : (${dt(d)}) = ${dt(q)}`, p, 'd', [[neg(p), 'vorzeichen-vergessen'], [durch(q, d), 'probe-falsche-umkehr']], H(2, 'Gesucht ist der Dividend. Löse mit der Umkehraufgabe.', 'Multipliziere den Quotienten mit dem Divisor. Achte auf das Vorzeichen.'), [`${dt(q)} · (${dt(d)}) = ${dt(p)}`]); },
     () => aussagen('Welche Rechnungen stimmen? Kreuze alle an.', 4, (stimmt, i) => { const [a, b] = [[Q(-1, 2), Q(1, 4)], [Q(-3, 4), Q(-3, 8)], [Q(2, 3), Q(-1, 3)], [Q(-4, 5), Q(2, 5)], [Q(-1, 3), Q(-1, 6)], [Q(3, 5), Q(-1, 10)]][zz(0, 5)], z = durch(a, b);
       return `${txt(X(':', a, b), B)} = ${bt(stimmt ? z : wahl([neg(z), mal(a, b)]))}`; }, 'vorzeichen-division', H(2, 'Mit dem Kehrwert multiplizieren. Für das Vorzeichen gelten die gewohnten Regeln.', 'Prüfe bei jeder Rechnung erst das Vorzeichen, dann den Wert.')),
-  ]);
-  sechs(D2, 'E', [
+  ]));
+  sechs(D2, 'E', mitErsatz({ 4: STOLPER.klammerGeteilt }, [
     () => { const [a, b] = wahl([[Q(-5, 2), Q(-5, 4)], [Q(-7, 2), Q(7, 4)], [Q(-4, 3), Q(-2, 9)], [Q(9, 4), Q(-3, 8)], [Q(-8, 3), Q(4, 9)], [Q(-5, 2), Q(-3, 4)], [Q(-7, 4), Q(3, 2)], [Q(-5, 3), Q(-5, 2)]]), e = X(':', a, b);
       return rechne(`Berechne: ${txt(e, B)}${istGanz(val(e)) ? '' : ' Kürze vollständig.'}`, e, B, [[neg(val(e)), 'vorzeichen-division'], [mal(a, b), 'bruch-kehrwert']], H(3, 'Wandle die gemischten Zahlen in Brüche um. Multipliziere dann mit dem Kehrwert.')); },
     () => { const [a, x] = wahl([[Q(-3, 5), D(4)], [Q(-3, 4), D(5)], [Q(-2, 3), D(8)], [Q(-5, 6), D(25, 2)], [Q(-7, 8), D(5)]]), z = durch(a, x);
@@ -173,5 +174,5 @@ export function dividieren() {
       if (letzte[0] === 0 || istGanz(letzte)) return null;
       return antwort(`Der Durchschnitt von ${n} Zahlen ist ${dt(m)}. Drei der Zahlen sind ${ws.map((x) => dt(x)).join('; ')}. Wie heißt die vierte Zahl?`, letzte, 'd', [[neg(letzte), 'vorzeichen-vergessen'], [minus(m, summe(ws)), 'sach-schritt-vergessen'], [mal(m, n), 'sach-schritt-vergessen']],
         H(3, 'Berechne zuerst die Summe aller Zahlen: Durchschnitt mal Anzahl. Ziehe dann die bekannten Zahlen ab.'), [`${n} · (${dt(m)}) − (${dt(ws[0])}) − ${dt(ws[1])} − (${dt(ws[2])}) = ${dt(letzte)}`]); },
-  ]);
+  ]));
 }

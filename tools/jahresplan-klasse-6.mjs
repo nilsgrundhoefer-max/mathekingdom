@@ -16,7 +16,9 @@ import { lernziele610, merkzettel610, wortspeicher610, voraussetzungen610, grund
 
 // `pflicht` (ADR 0044, 0045): Ein Meilenstein ist erst ab dieser Stufe verbindlich, hat aber Aufgaben auf allen Stufen.
 // `bp`: der Standard im Bildungsplan 2016 je Lernziel (ADR 0045, Quelle docs/quellen/niveaustufen-klasse-6.md).
-const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht });
+const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
+// Abstecher (ADR 0073, wie Klasse 7): freiwillig für alle, Kennung 6.k.X1 nach dem Unterkapitel, hinter dem er steht.
+const ex = (titel, lernziele) => ({ nr: null, titel, lernziele, ab: null, pflicht: null, extra: true });
 
 const roh = [
   ['Brüche', [
@@ -32,6 +34,9 @@ const roh = [
     uk(3, 'Brüche kürzen', {
       K1: 'Ich kann einen Bruch mit einer gegebenen Zahl kürzen.',
       K2: 'Ich kann einen Bruch vollständig kürzen.',
+    }),
+    ex('Teiler und Teilbarkeit', {
+      R1: 'Ich kann Teiler einer Zahl finden und mit Teilbarkeitsregeln prüfen, ob eine Zahl teilbar ist.',
     }),
     uk(4, 'Brüche vergleichen und ordnen', {
       V1: 'Ich kann Brüche mit gleichem Nenner oder gleichem Zähler vergleichen.',
@@ -155,6 +160,9 @@ export const merkzettel = {
   '6.1.3': {
     heft: 'Schreibe jeden Schritt hin. Ein Ergebnis ist erst fertig, wenn du nicht mehr kürzen kannst.',
   },
+  '6.1.X1': {
+    heft: 'Schreibe die Teilbarkeitsregeln für 2, 3, 5, 9 und 10 untereinander ins Heft, jede mit einem Beispiel.',
+  },
   '6.1.4': {
     heft: 'Schreibe die erweiterten Brüche unter die alten. Setze erst dann das Zeichen < oder >.',
   },
@@ -205,6 +213,15 @@ export const wortspeicher = {
     w('Teiler', 'M', 'Eine Zahl, durch die sich eine andere ohne Rest teilen lässt. 3 ist ein Teiler von 12.'),
     w('ggT', 'E', 'Der größte gemeinsame Teiler von zwei Zahlen. Kürzt du mit ihm, ist der Bruch in einem Schritt vollständig gekürzt.'),
   ],
+  '6.1.X1': [
+    w('Teiler', 'F', 'Eine Zahl, durch die sich eine andere ohne Rest teilen lässt. 3 ist ein Teiler von 12.'),
+    w('Vielfaches', 'F', 'Das Ergebnis, wenn du eine Zahl mit 1, 2, 3 und so weiter malnimmst. 12 ist ein Vielfaches von 3.'),
+    w('teilbar', 'F', 'Eine Zahl ist durch eine andere teilbar, wenn beim Teilen kein Rest bleibt.'),
+    w('Quersumme', 'G', 'Die Summe aller Ziffern einer Zahl. Die Quersumme von 27 ist 2 + 7 = 9.'),
+    w('Primzahl', 'G', 'Eine Zahl mit genau zwei Teilern: 1 und sich selbst. 2, 3, 5 und 7 sind Primzahlen. 1 ist keine Primzahl.'),
+    w('Primfaktorzerlegung', 'M', 'Eine Zahl als Produkt von Primzahlen schreiben: 60 = 2 · 2 · 3 · 5.'),
+    w('kgV', 'M', 'Das kleinste gemeinsame Vielfache von zwei Zahlen. Das kgV von 4 und 6 ist 12.'),
+  ],
   '6.1.4': [
     w('vergleichen', 'F', 'Herausfinden, welcher Bruch größer oder kleiner ist.'),
     w('ordnen', 'F', 'Brüche der Größe nach in eine Reihe bringen.'),
@@ -246,6 +263,7 @@ const voraussetzungen = {
   '6.1.2-W2': ['6.1.2-W1', '5.4.1-K2'],
   '6.1.3-K1': ['6.1.2-W1', '5.4.1-K2'],
   '6.1.3-K2': ['6.1.3-K1'],
+  '6.1.X1-R1': ['5.4.1-K2'],
   '6.1.4-V1': ['6.1.1-B1', '5.9.1-B3'],
   '6.1.4-V2': ['6.1.4-V1', '6.1.2-W2'],
   '6.1.5-T1': ['6.1.1-B1', '5.9.2-T1'],
@@ -271,6 +289,7 @@ const grundlagen = {
   '6.1.2-W2': 'Zwei Streifen untereinander vergleichen: Welche Brüche färben gleich viel?',
   '6.1.3-K1': 'Am Streifen je zwei Teile zusammenfassen: Aus zwei Vierteln wird ein Halbes',
   '6.1.3-K2': 'Zähler und Nenner durch 2 teilen, solange beide gerade sind',
+  '6.1.X1-R1': 'Plättchen in gleich lange Reihen legen: Geht es ohne Rest auf, ist die Reihenlänge ein Teiler',
   '6.1.4-V1': 'Zwei Streifen mit gleich vielen Teilen vergleichen: Wo ist mehr gefärbt?',
   '6.1.4-V2': 'Zwei Brüche an Streifen untereinander vergleichen, bei denen ein Nenner das Doppelte des anderen ist',
   '6.1.5-T1': 'Eine Größe gerecht teilen und mehrere Teile nehmen: drei Viertel von 8 kg',
@@ -289,13 +308,13 @@ const grundlagen = {
 };
 
 // IDs: Kapitel "6.1", Unterkapitel "6.1.3", Lernziel "6.1.3-K2". Unterkapitel ohne feine Lernziele haben "6.2.1-L1".
-export const kapitel = roh.map(([titel, unterkapitel], k) => ({
+export const kapitel = roh.map(([titel, unterkapitel], k) => { let extraNr = 0; return {
   id: `6.${k + 1}`,
   titel,
   unterkapitel: unterkapitel.map((u) => {
-    const id = `6.${k + 1}.${u.nr}`;
+    const id = u.extra ? `6.${k + 1}.X${++extraNr}` : `6.${k + 1}.${u.nr}`;
     const paare = Array.isArray(u.lernziele) ? u.lernziele.map((text, i) => [`L${i + 1}`, text]) : Object.entries(u.lernziele);
     const lernziele = paare.map(([kurz, text]) => ({ id: `${id}-${kurz}`, text, ...(merkzettel6[`${id}-${kurz}`] && { merkzettel: merkzettel6[`${id}-${kurz}`] }), voraussetzungen: voraussetzungen[`${id}-${kurz}`] ?? [], ...(grundlagen[`${id}-${kurz}`] && { grundlage: grundlagen[`${id}-${kurz}`] }), ...((bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`] ?? bp610[`${id}-${kurz}`]) && { bp: bp6[`${id}-${kurz}`] ?? bp4[`${id}-${kurz}`] ?? bp5[`${id}-${kurz}`] ?? bp66[`${id}-${kurz}`] ?? bp67[`${id}-${kurz}`] ?? bp68[`${id}-${kurz}`] ?? bp69[`${id}-${kurz}`] ?? bp610[`${id}-${kurz}`] }) }));
-    return { id, titel: u.titel, extra: false, ...(u.ab && { ab: u.ab }), ...(u.pflicht && { pflicht: u.pflicht }), lernziele, ...(merkzettel[id]?.heft && { heft: merkzettel[id].heft }), ...(wortspeicher[id] && { wortspeicher: wortspeicher[id] }) };
+    return { id, titel: u.titel, extra: u.extra, ...(u.ab && { ab: u.ab }), ...(u.pflicht && { pflicht: u.pflicht }), lernziele, ...(merkzettel[id]?.heft && { heft: merkzettel[id].heft }), ...(wortspeicher[id] && { wortspeicher: wortspeicher[id] }) };
   }),
-}));
+}; });
