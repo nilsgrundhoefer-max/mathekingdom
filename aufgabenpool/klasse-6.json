@@ -172170,10 +172170,6 @@
       {
        "wert": "7,5",
        "fehlvorstellung": "hoehe-schraege-seite"
-      },
-      {
-       "wert": "1,2",
-       "fehlvorstellung": "umfang-flaeche-verwechselt"
       }
      ]
     }
@@ -174230,7 +174226,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 340,
+     "wert": 3400,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -174371,7 +174367,7 @@
        "fehlvorstellung": "hoehe-schraege-seite"
       },
       {
-       "wert": "4,2",
+       "wert": 42,
        "fehlvorstellung": "umfang-flaeche-verwechselt"
       },
       {
@@ -174495,7 +174491,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 56000,
+     "wert": 56000000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -174540,7 +174536,7 @@
      "richtig": true
     },
     {
-     "text": "Die Rechnung stimmt nicht. Richtig sind 2 cm².",
+     "text": "Die Rechnung stimmt nicht. Richtig sind 10 cm².",
      "richtig": false
     },
     {
@@ -174664,7 +174660,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 36000,
+     "wert": 36000000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -174829,7 +174825,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 210,
+     "wert": 2100,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -174952,7 +174948,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 9900,
+     "wert": 990000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -175079,7 +175075,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 2200,
+     "wert": 22000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -175212,7 +175208,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 2200,
+     "wert": 22000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -175503,7 +175499,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 2000,
+     "wert": 20000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -175587,7 +175583,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 500,
+     "wert": 5000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -175975,10 +175971,6 @@
       {
        "wert": 25,
        "fehlvorstellung": "hoehe-schraege-seite"
-      },
-      {
-       "wert": 2,
-       "fehlvorstellung": "umfang-flaeche-verwechselt"
       },
       {
        "wert": 10,
@@ -177406,7 +177398,7 @@
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": 4480,
+     "wert": 44800,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -183198,6 +183190,10 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
+     "wert": 1884,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
+    },
+    {
      "wert": 5652,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
@@ -183448,6 +183444,10 @@
     {
      "wert": 1570,
      "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": 628,
+     "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
    "hilfen": {
@@ -183648,7 +183648,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 6280,
+     "wert": 628000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -183739,7 +183739,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 314,
+     "wert": 3140,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -183832,7 +183832,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 628,
+     "wert": 6280,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -183929,7 +183929,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 628,
+     "wert": 6280,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -184037,7 +184037,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 1884,
+     "wert": 188400,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {
@@ -184560,7 +184560,7 @@
      "fehlvorstellung": "pi-vergessen"
     },
     {
-     "wert": 25120,
+     "wert": 25120000,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
     {

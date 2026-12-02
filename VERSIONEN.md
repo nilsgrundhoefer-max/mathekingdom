@@ -8,6 +8,16 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.88 vom 02.12.2026
+
+### Schüler
+
+- Klasse 6, Flächenberechnungen: Tippst du beim Flächeninhalt aus Versehen den Umfang ein, bekommst du jetzt den passenden Hinweis.
+
+### Lehrkraft
+
+- Klasse 6 Kapitel 10: Der typische Fehler „Umfang statt Flächeninhalt“ bei Dreieck, Parallelogramm und Kreis war mit einer falschen Maßzahl hinterlegt (zum Beispiel 0,056 m² statt 56 m²). Er wird jetzt erkannt und der Fehlvorstellung zugeordnet. Betroffen sind 22 Aufgaben; Lösungen und Aufgabentexte sind unverändert, eine falsche Antwort in einer Fehlersuche nennt jetzt eine andere Zahl.
+
 ## 0.87 vom 02.12.2026
 
 ### Schüler
