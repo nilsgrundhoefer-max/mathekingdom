@@ -8,6 +8,20 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.93 vom 02.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein neues Kapitel: Prismen. Du erkennst Prismen, prüfst und ergänzt Netze und Schrägbilder und berechnest Oberflächeninhalt und Volumen.
+- Netze und Schrägbilder ergänzt du im Karogitter. Ganze Zeichnungen gehören ins Heft, das steht dann im Heftband.
+- Zwei Abstecher: zusammengesetzte Körper und „Wer findet das größte Prisma?“.
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 6 „Prismen“ mit 12 Lernzielen und 288 Aufgaben (ADR 0076). Nur gerade Prismen, schräge Seiten sind gegeben, alle Ergebnisse gehen ohne Taschenrechner auf.
+- 16 Heftaufgaben: Netz und Schrägbild zeichnen (G, M, E), dazu je zwei Sachaufgaben zu Oberflächeninhalt und Volumen (M, E).
+- Acht neue typische Fehler, zum Beispiel „Höhe im Dreieck statt Körperhöhe“ und „Grundflächen vergessen“.
+
 ## 0.92 vom 02.12.2026
 
 ### Schüler

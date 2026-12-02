@@ -55,7 +55,7 @@ export const FORM = {
     { p: { a, c, h, seiten: [a, b, c, d] }, hoehen: x > 0 ? [{ von: [x, h], bis: [x, 0], l: h, seite: 'rechts' }] : [], gZeilen: [`(${TL(a, e)} + ${TL(c, e)}) · ${TL(h, e)} : 2 = ${TF(((a + c) * h) / 2, e)}`], gWort: `(${TL(a, e)} + ${TL(c, e)}) · ${TL(h, e)} : 2` }),
   // Parallelogramm: a unten, Höhe h, um x nach rechts verschoben, schräge Seite b.
   parallelogramm: (a, h, x, b, e = 'cm') => fertig('parallelogramm', 'Parallelogramm', e, [[0, 0], [a, 0], [a + x, h], [x, h]], [a, b, a, b], a * h,
-    { p: { g: a, h, b }, zeigen: [0, 1], innen: [1], hoehen: [{ von: [x, h], bis: [x, 0], l: h, seite: 'rechts' }], gZeilen: [`${TL(a, e)} · ${TL(h, e)} = ${TF(a * h, e)}`], gWort: `${TL(a, e)} · ${TL(h, e)}` }),
+    { p: { g: a, h, b }, zeigen: [0, 3], hoehen: [{ von: [x, h], bis: [x, 0], l: h, seite: 'rechts' }], gZeilen: [`${TL(a, e)} · ${TL(h, e)} = ${TF(a * h, e)}`], gWort: `${TL(a, e)} · ${TL(h, e)}` }),
   // L-Form: unten a breit und c1 hoch, links darauf a2 breit bis zur Höhe c.
   lform: (a, c, a2, c1, e = 'cm') => fertig('vieleck', 'L-Form', e, [[0, 0], [a, 0], [a, c1], [a2, c1], [a2, c], [0, c]], [a, c1, R3(a - a2), R3(c - c1), a2, c], a * c1 + a2 * (c - c1),
     { p: { a, c, a2, c1 }, zeigen: [0, 1, 4, 5], innen: [1], uVor: [`${TL(a, e)} − ${TL(a2, e)} = ${TL(a - a2, e)}`, `${TL(c, e)} − ${TL(c1, e)} = ${TL(c - c1, e)}`], gZeilen: [`${TL(a, e)} · ${TL(c1, e)} = ${TF(a * c1, e)}`, `${TL(c, e)} − ${TL(c1, e)} = ${TL(c - c1, e)}`, `${TL(a2, e)} · ${TL(c - c1, e)} = ${TF(a2 * (c - c1), e)}`, `${TF(a * c1, e)} + ${TF(a2 * (c - c1), e)} = ${TF(a * c1 + a2 * (c - c1), e)}`],
@@ -66,7 +66,7 @@ export const FORM = {
       teile: [[[0, c1], [a, c1], [a, c], [0, c]], [[x, 0], [x + s, 0], [x + s, c1], [x, c1]]], schnitt: [[[x, c1], [x + s, c1]]] }); },
   // Hausform: Rechteck a breit und b hoch, darauf ein gleichschenkliges Dreieck mit der Höhe hd und den Seiten s.
   haus: (a, b, hd, s, e = 'cm') => fertig('vieleck', 'Fünfeck', e, [[0, 0], [a, 0], [a, b], [a / 2, b + hd], [0, b]], [a, b, s, s, b], a * b + (a * hd) / 2,
-    { p: { a, b, hd, s }, zeigen: [0, 1, 2], innen: [1], hoehen: [{ von: [a / 2, b + hd], bis: [a / 2, b], l: hd, seite: 'rechts' }], gZeilen: [`${TL(a, e)} · ${TL(b, e)} = ${TF(a * b, e)}`, `${TL(a, e)} · ${TL(hd, e)} : 2 = ${TF((a * hd) / 2, e)}`, `${TF(a * b, e)} + ${TF((a * hd) / 2, e)} = ${TF(a * b + (a * hd) / 2, e)}`],
+    { p: { a, b, hd, s }, zeigen: [0, 1, 3], innen: [1], hoehen: [{ von: [a / 2, b + hd], bis: [a / 2, b], l: hd, seite: 'rechts' }], gZeilen: [`${TL(a, e)} · ${TL(b, e)} = ${TF(a * b, e)}`, `${TL(a, e)} · ${TL(hd, e)} : 2 = ${TF((a * hd) / 2, e)}`, `${TF(a * b, e)} + ${TF((a * hd) / 2, e)} = ${TF(a * b + (a * hd) / 2, e)}`],
       teile: [[[0, 0], [a, 0], [a, b], [0, b]], [[0, b], [a, b], [a / 2, b + hd]]], schnitt: [[[0, b], [a, b]]] }),
   // U-Form: a breit, c hoch, Wände w dick, Boden t dick. Die Aussparung ist oben offen.
   uform: (a, c, w, t, e = 'cm') => fertig('vieleck', 'U-Form', e, [[0, 0], [a, 0], [a, c], [a - w, c], [a - w, t], [w, t], [w, c], [0, c]], [a, c, w, R3(c - t), R3(a - 2 * w), R3(c - t), w, c], a * c - (a - 2 * w) * (c - t),

@@ -448,3 +448,30 @@ Nachweise in 8.5 (`tools/pruefe-zinsen8.mjs`, aufbauend auf `tools/pruefe-prozen
 | `tage` | `{ von: [Tag, Monat], bis: [Tag, Monat], tage }`: Zinstage nach der Bankregel (jeder Monat 30 Tage). Beide Daten stehen als „12. März“ im Text. |
 
 Regeln, die die Prüfung in 8.5 erzwingt: Auf F hat jede Aufgabe ein Bild oder eine Tabelle, nur bequeme Prozentsätze, ganze Zahlen und Geld mit ,50, keinen Anforderungsbereich III. Auf F und G gibt es keine Prozentsätze mit Komma, kein Runden, keinen Faktor und keine Formel mit Buchstaben; Zinseszinsen gehen dort auf Cent auf. Prozentpunkte, der Dispokredit und zwei Daten stehen nur auf E. Wer 365 Tage nennt, nennt auch 360. Es heißt „Zinsen“ und „Zinssatz“; „Zins“, „Zinsfuß“, „Rendite“, „Verzinsung“, „Promille“ und „p. a.“ kommen nicht vor. Muss gerundet werden, nennt der Auftrag die Stelle. Eine Heftaufgabe steht nur auf M oder E.
+
+
+## Klasse 8 Kapitel 6: Prismen (ADR 0076)
+
+Das Kapitel bringt kein neues Format. Es nutzt `auswahl` (auch mit Bildkarten), `zahl`, `luecken`, `tabelle`, `groesse` und `gitter`. Erweitert sind zwei Bildtypen:
+
+| Bild | Neu |
+|---|---|
+| `bild.art: "koerper"`, `form: "prisma"` | `grund: [[x, y]]` ist die Grundfläche als Vieleck gegen den Uhrzeigersinn in der Einheit `einheit`, `h` die Körperhöhe. Die Grundfläche liegt vorn, die Körperhöhe läuft nach hinten; mit `liegend: true` wird das so gezeigt, sonst steht das Prisma auf der Grundfläche. Die Ecken heißen vorn A, B, C … und hinten weiter im Alphabet. `masse: [{ von, bis, t, innen }]` beschriftet eine Kante zwischen zwei Ecken, außen an der Kante oder mit `innen` in der Fläche. `hoehen: [{ von, bis, t, seite }]` zeichnet eine gestrichelte Strecke in der Grundfläche: mit `t` als Höhe mit rechtem Winkel und Maß, ohne `t` als Trennlinie. `karo: true` legt Kästchen von 1 Einheit in die Grundfläche. Das alte Prisma mit `n` und `r` (regelmäßiges Vieleck) bleibt. |
+| `bild.art: "netz"` | `flaechen: [[[x, y]]]` sind die Flächen des Netzes als Vielecke in der Einheit `einheit`, dazu `masse: [{ von, bis, t }]` zwischen zwei Punkten. |
+
+Nachweise in 8.6 (`tools/pruefe-prismen8.mjs`): Rechnungen als Text mit Einheiten, `wert`, `urteil`, `vergleich` und `frei` wie in den Kapiteln davor. Die Grundfläche eines Nachweises ist immer das Vieleck `grund` mit der Körperhöhe `h`; der Prüfer rechnet aus den Ecken selbst.
+
+| Art | Bedeutung |
+|---|---|
+| `prisma` | `{ grund, h, was, wert }`: `was` ist `grundflaeche`, `umfang`, `mantel`, `oberflaeche` oder `volumen`. |
+| `bild` | Dasselbe für das Prisma im Bild der Aufgabe. |
+| `prismazahl` | `{ n, was, wert }`: Zahl der Ecken, Kanten, Flächen oder Seitenflächen eines Prismas mit einem n-Eck als Grundfläche. |
+| `istprisma`, `bildist`, `grundform` | Der Körper im Bild ist ein Prisma (oder nicht); die richtige Antwort nennt die Form der Grundfläche. |
+| `prismakarten` | Unter den Bildkarten ist genau die richtige ein Prisma (`nicht: true`: genau die richtige ist keins), auf Wunsch mit `ecken` der Grundfläche und `liegend`. |
+| `kante`, `flaeche` | Die markierte Kante oder Fläche im Bild ist die Körperhöhe, eine Kante der Grundfläche, eine Grundfläche oder eine Seitenfläche. |
+| `netzteil`, `netzkarten`, `netzfaltet`, `netzfehlt`, `netzzahl` | Das Netz im Bild oder auf den Karten gehört zum Prisma `grund`, `h`: Es lässt sich falten (oder nicht), eine Fläche fehlt, Zahl und Maße der Flächen stimmen. |
+| `schraeg8` | `{ grund, h, o, frage, wert }`: Schrägbild im Karogitter mit dem Ursprung `o`. `frage` ist `tiefe`, `breite`, `hoehe` oder `verdeckt`. Mit `ecken` oder `kanten` prüft der Prüfer die Punkte und Linien, die das Kind im Gitter ergänzt; `fehler: "durchgezogen"` gehört zu Aufgaben mit einem falschen Schrägbild. |
+| `verdeckt` | `{ was, wert }`: Zahl der verdeckten Kanten oder Flächen des Prismas im Bild. |
+| `karten` | `{ was: "volumen", regel: "max" oder "min" }`: Die richtige Bildkarte hat das größte oder kleinste Volumen. |
+
+Regeln, die die Prüfung in 8.6 erzwingt: Es gelten die Regeln von Klasse 6 Kapitel 6 (Bild auf F, kein Anforderungsbereich III auf F, Einheiten in jeder Rechnung). Dazu: Auf F steht keine Formel mit Buchstaben. Im Text stehen höchstens zwei Stellen nach dem Komma. Der Taschenrechner, der Satz des Pythagoras und Wurzeln kommen nicht vor, schiefe Prismen nur in 6.1 auf E. Es heißt „Körperhöhe“, nicht „Höhe des Prismas“. Heftaufgaben stehen erst ab G. Die Ecken der Grundfläche laufen gegen den Uhrzeigersinn, Kästchen in der Grundfläche gibt es nur auf F und G bei ganzen Maßen. Eine Höhe in der Grundfläche steht senkrecht auf einer Seite oder auf einer Trennlinie zwischen zwei Ecken. Ein Karogitter ist höchstens 20 Kästchen breit und 16 hoch, und jede Ecke eines Schrägbilds liegt auf einem Gitterpunkt. Ein typischer Fehler beim Netz darf selbst kein Netz ergeben.

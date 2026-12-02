@@ -1118,6 +1118,41 @@
    "hinweis": "Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma.",
    "kind": "Du hältst Prisma und Pyramide jetzt auseinander."
   },
+  "prisma-grundflaeche-vergessen": {
+   "beschreibung": "Vergisst beim Oberflächeninhalt des Prismas eine oder beide Grundflächen (rechnet G + M oder nur M).",
+   "hinweis": "Ein Prisma hat zwei Grundflächen. Zum Mantel kommen beide dazu: O = 2 · G + M.",
+   "kind": "Du denkst beim Oberflächeninhalt jetzt an beide Grundflächen."
+  },
+  "prisma-mantel-teil": {
+   "beschreibung": "Nimmt für den Mantel nur eine Seitenfläche oder nicht alle Seitenflächen.",
+   "hinweis": "Der Mantel besteht aus allen Seitenflächen. Zusammen sind sie ein Rechteck: so lang wie der Umfang der Grundfläche, so hoch wie das Prisma.",
+   "kind": "Du nimmst für den Mantel jetzt alle Seitenflächen."
+  },
+  "prisma-hoehe-verwechselt": {
+   "beschreibung": "Verwechselt die Körperhöhe des Prismas mit der Höhe in der Grundfläche.",
+   "hinweis": "Die Höhe h gehört zur Grundfläche, zum Beispiel zum Dreieck. Die Körperhöhe ist der Abstand der beiden Grundflächen.",
+   "kind": "Du hältst die Körperhöhe und die Höhe in der Grundfläche jetzt auseinander."
+  },
+  "prisma-grundflaeche-unten": {
+   "beschreibung": "Hält bei einem liegenden Prisma die Fläche, auf der es liegt, für die Grundfläche.",
+   "hinweis": "Die Grundflächen sind die zwei gleichen Flächen, die sich gegenüberliegen. Ein Prisma kann auch auf einer Seitenfläche liegen.",
+   "kind": "Du erkennst die Grundfläche jetzt auch bei einem liegenden Prisma."
+  },
+  "prisma-dreieck-halb": {
+   "beschreibung": "Vergisst bei der Grundfläche das Halbieren (Dreieck, Trapez) oder halbiert an der falschen Stelle.",
+   "hinweis": "Ein Dreieck ist ein halbes Rechteck: Grundseite mal Höhe, dann durch 2. Erst danach kommt die Körperhöhe.",
+   "kind": "Du denkst beim Dreieck jetzt an das Halbieren."
+  },
+  "prisma-netz-gespiegelt": {
+   "beschreibung": "Erkennt nicht, dass eine Grundfläche im Netz falsch herum oder an der falschen Stelle liegt.",
+   "hinweis": "Falte das Netz in Gedanken. Jede Seite der Grundfläche muss auf die Seitenfläche mit derselben Breite treffen.",
+   "kind": "Du prüfst jetzt die Lage der Grundfläche im Netz."
+  },
+  "prisma-klebeflaeche": {
+   "beschreibung": "Zählt bei zusammengesetzten Körpern die Klebefläche zur Oberfläche oder zieht sie nur einmal ab.",
+   "hinweis": "Wo zwei Körper aneinanderstoßen, liegt keine Fläche außen. Zur Oberfläche gehört nur, was du von außen anfassen kannst.",
+   "kind": "Du lässt bei zusammengesetzten Körpern jetzt die Klebefläche weg."
+  },
   "name-nach-seitenflaeche": {
    "beschreibung": "Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche.",
    "hinweis": "Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken.",

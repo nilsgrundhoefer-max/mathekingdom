@@ -123426,11 +123426,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Die zwei Grundflächen sind gleich groß und liegen sich gegenüber.",
+     "text": "Die zwei Grundflächen sind gleich und liegen sich gegenüber.",
      "richtig": true
     },
     {
-     "text": "Alle Seitenflächen treffen sich in einer Spitze.",
+     "text": "Alle Seitenflächen treffen sich oben in einer Spitze.",
      "richtig": false,
      "fehlvorstellung": "prisma-pyramide"
     },
@@ -123819,7 +123819,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Er hat zu wenige Ecken, ein Prisma braucht mindestens acht.",
+     "text": "Er hat zu wenige Ecken, denn ein Prisma braucht mindestens acht.",
      "richtig": false,
      "fehlvorstellung": "koerper-unvollstaendig-gezaehlt"
     },
@@ -124028,7 +124028,7 @@
      "fehlvorstellung": "koerper-verwechselt"
     },
     {
-     "text": "Falsch. Die Grundfläche kann jedes Vieleck sein. Wichtig sind zwei gleiche Grundflächen und Rechtecke als Seitenflächen.",
+     "text": "Falsch. Die Grundfläche kann jedes Vieleck sein, zum Beispiel ein Fünfeck.",
      "richtig": true
     }
    ],
@@ -124157,7 +124157,7 @@
      "fehlvorstellung": "prisma-grundflaeche-unten"
     },
     {
-     "text": "Es sind die zwei gleichen Flächen, die parallel zueinander liegen. Alle anderen Flächen sind Rechtecke.",
+     "text": "Es sind die zwei gleichen Flächen, die parallel zueinander liegen.",
      "richtig": true
     },
     {
@@ -124190,7 +124190,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt. Jedes Paar besteht aus zwei gleichen Rechtecken, und die vier anderen Flächen sind dann Rechtecke.",
+     "text": "Stimmt. Zu jedem Paar sind die vier anderen Flächen Rechtecke.",
      "richtig": true
     },
     {
@@ -124379,7 +124379,7 @@
      "fehlvorstellung": "prisma-pyramide"
     },
     {
-     "text": "Sie hat nur eine Grundfläche. Die Seitenflächen sind Dreiecke und treffen sich in der Spitze.",
+     "text": "Sie hat nur eine Grundfläche und Dreiecke als Seitenflächen.",
      "richtig": true
     },
     {
@@ -125557,7 +125557,7 @@
      "fehlvorstellung": "verdeckt-nicht-gezaehlt"
     },
     {
-     "text": "Falsch. Ein Prisma hat vorn und hinten gleich viele Ecken. Die Zahl der Ecken ist immer gerade.",
+     "text": "Falsch. Die Zahl der Ecken ist immer gerade.",
      "richtig": true
     },
     {
@@ -125749,7 +125749,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "An jeder Seite der Grundfläche hängt eine Seitenfläche. Dazu kommen die zwei Grundflächen.",
+     "text": "An jeder Seite der Grundfläche hängt eine Seitenfläche, dazu 2 Grundflächen.",
      "richtig": true
     },
     {
@@ -125825,11 +125825,11 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Nur die Zahl der Seitenflächen verdoppelt sich. Es bleiben immer 2 Grundflächen.",
+     "text": "Falsch. Nur die Seitenflächen verdoppeln sich, nicht die 2 Grundflächen.",
      "richtig": true
     },
     {
-     "text": "Stimmt. Ecken, Kanten und Flächen verdoppeln sich alle.",
+     "text": "Stimmt. Ecken, Kanten und Flächen verdoppeln sich alle zusammen.",
      "richtig": false,
      "fehlvorstellung": "koerper-unvollstaendig-gezaehlt"
     },
@@ -129742,7 +129742,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Eine Grundfläche liegt falsch herum. Ihre Seiten passen beim Falten nicht auf die Seitenflächen.",
+     "text": "Falsch. Eine Grundfläche liegt falsch herum und passt beim Falten nicht.",
      "richtig": true
     },
     {
@@ -130968,7 +130968,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Die Grundflächen liegen beide auf derselben Seite.",
+     "text": "Die Grundflächen liegen beide auf derselben Seite vom Papierstreifen.",
      "richtig": false,
      "fehlvorstellung": "prisma-netz-gespiegelt"
     },
@@ -131275,7 +131275,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt. Eine hängt oben und eine unten an derselben Seitenfläche. Beim Falten liegen sie sich gegenüber.",
+     "text": "Stimmt. Beim Falten liegen sich die Grundflächen dann gegenüber.",
      "richtig": true
     },
     {
@@ -134082,10 +134082,9 @@
       "t": "3 cm"
      },
      {
-      "von": "B",
-      "bis": "C",
-      "t": "5 cm",
-      "innen": true
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
      },
      {
       "von": "B",
@@ -134606,7 +134605,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Eine Grundfläche ist gespiegelt. Ihre Seiten treffen beim Falten auf Seitenflächen mit anderer Breite.",
+     "text": "Eine Grundfläche ist gespiegelt und passt beim Falten nicht.",
      "richtig": true
     },
     {
@@ -135753,7 +135752,7 @@
      "fehlvorstellung": "netz-nur-gezaehlt"
     },
     {
-     "text": "Falsch. Die Grundflächen können an verschiedenen Seitenflächen hängen, und es gibt Bandnetz und Sternnetz.",
+     "text": "Falsch. Die Grundflächen können an verschiedenen Seitenflächen hängen.",
      "richtig": true
     },
     {
@@ -136684,7 +136683,7 @@
    ],
    "hilfen": {
     "tipp": "Ein Prisma hat zwei Grundflächen.",
-    "beispiel": "Grundfläche 6 cm², Mantel 60 cm²: 2 · 6 cm² + 60 cm² = 72 cm².",
+    "beispiel": "Grundfläche 10 cm², Mantel 50 cm²: 2 · 10 cm² + 50 cm² = 70 cm².",
     "loesungsschritt": "Suche die Rechnung mit zwei Grundflächen und dem Mantel."
    },
    "bild": {
@@ -137700,10 +137699,9 @@
       "t": "5 cm"
      },
      {
-      "von": "B",
-      "bis": "C",
-      "t": "5 cm",
-      "innen": true
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
      },
      {
       "von": "B",
@@ -138293,7 +138291,7 @@
      "fehlvorstellung": "prisma-grundflaeche-vergessen"
     },
     {
-     "text": "Der Mantel verdoppelt sich. Der Oberflächeninhalt wächst, aber er verdoppelt sich nicht.",
+     "text": "Der Mantel verdoppelt sich, der Oberflächeninhalt aber nicht.",
      "richtig": true
     }
    ],
@@ -138413,7 +138411,7 @@
      "fehlvorstellung": "gleicher-umfang-gleiche-flaeche"
     },
     {
-     "text": "Falsch. Der Mantel hängt vom Umfang der Grundfläche ab. Gleich große Flächen können verschiedene Umfänge haben.",
+     "text": "Falsch. Der Mantel hängt vom Umfang der Grundfläche ab.",
      "richtig": true
     }
    ],
@@ -140222,7 +140220,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Die Rechnung stimmt, ein Zelt hat immer einen Boden.",
+     "text": "Die Rechnung stimmt, denn ein Zelt hat immer einen festen Boden.",
      "richtig": false,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
@@ -140390,7 +140388,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Jede Fläche wird doppelt so lang und doppelt so breit. Der Oberflächeninhalt wird viermal so groß.",
+     "text": "Falsch. Der Oberflächeninhalt wird viermal so groß.",
      "richtig": true
     },
     {
@@ -140700,8 +140698,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -140960,8 +140958,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 dm"
      },
      {
@@ -141072,8 +141070,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -141262,8 +141260,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -141532,8 +141530,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -141683,8 +141681,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -142115,8 +142113,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -142227,8 +142225,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -142522,8 +142520,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 m"
      },
      {
@@ -142666,8 +142664,8 @@
       "innen": true
      },
      {
-      "von": "C",
-      "bis": "D",
+      "von": "D",
+      "bis": "E",
       "t": "5 cm"
      },
      {
@@ -145670,7 +145668,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch. Die Fläche ist ein Rechteck. Das Schrägbild verzerrt alle Flächen, die nach hinten laufen.",
+     "text": "Falsch. Die Fläche ist ein Rechteck und nur im Schrägbild verzerrt.",
      "richtig": true
     },
     {
@@ -148409,10 +148407,9 @@
       "t": "4 cm"
      },
      {
-      "von": "B",
-      "bis": "C",
-      "t": "5 cm",
-      "innen": true
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
      },
      {
       "von": "B",
@@ -151361,10 +151358,9 @@
       "t": "5 cm"
      },
      {
-      "von": "B",
-      "bis": "C",
-      "t": "5 cm",
-      "innen": true
+      "von": "D",
+      "bis": "A",
+      "t": "5 cm"
      },
      {
       "von": "B",

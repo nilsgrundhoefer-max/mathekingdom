@@ -1008,6 +1008,9 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .gitterbild .linie.zug.zweite { stroke: #b3541e; }
 #mathekingdom .gitterbild .linie.zug.duenn { stroke-width: 1.8; stroke-dasharray: 5 5; }
 #mathekingdom .bildkarten:has(.schaubild) { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+/* Klasse 8, Kapitel 6: Prismen mit Maßen brauchen breite Karten, sonst sind die Maße nicht zu lesen. */
+#mathekingdom .bildkarten:has(.form-prisma .masszahl) { grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
+#mathekingdom .bildkarte .form-prisma .masszahl { font-size: 20px; }
 #mathekingdom .kartenbild svg.schaubild { min-width: 0; max-height: 320px; }
 /* Klasse 8, Kapitel 3 (ADR 0070): Bildkarten mit Koordinatensystem. Zwei Karten stehen nebeneinander, das Bild wird nicht breiter als die Karte. */
 #mathekingdom .bildkarten:has(.gitterbild.mit-achsen) { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }

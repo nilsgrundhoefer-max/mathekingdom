@@ -321,8 +321,32 @@ Ein Bauwerk aus gleich großen Würfeln. Jeder Turm steht auf dem Boden; bei Zä
 _Avoid_: Würfelgebäude, Würfelturm
 
 **Zusammengesetzter Körper**:
-Ein Körper aus mehreren Quadern, im Schrägbild mit Maßen. **Zerlegt** gezeigt hat er zwei Farben und eine gestrichelte Schnittlinie (F und G); ab M zerlegt oder ergänzt das Kind selbst. Die **Klebefläche**, an der zwei Teile aneinanderstoßen, gehört nicht zum Oberflächeninhalt.
+Ein Körper aus mehreren Quadern, im Schrägbild mit Maßen. In Klasse 8 auch ein Prisma, dessen Grundfläche aus mehreren Figuren besteht (Haus, L-Form, T-Form). **Zerlegt** gezeigt hat er zwei Farben und eine gestrichelte Schnittlinie (F und G); ab M zerlegt oder ergänzt das Kind selbst. Die **Klebefläche**, an der zwei Teile aneinanderstoßen, gehört nicht zum Oberflächeninhalt.
 _Avoid_: Quaderbau (so heißt nur die Bildform im Pool), Verbundkörper
+
+**Prisma**:
+Ein Körper mit zwei gleichen, parallelen Vielecken als Grundflächen und Rechtecken als Seitenflächen. Gemeint ist immer das gerade Prisma; es kann stehen oder liegen. Auch Würfel und Quader sind Prismen.
+_Avoid_: Säule (nur als Gegenstand in Sachaufgaben), schiefes Prisma (nur als Gegenbeispiel)
+
+**Grundfläche** (Prisma):
+Eines der zwei gleichen Vielecke eines Prismas, egal ob das Prisma darauf steht. G ist ihr Flächeninhalt, u ihr Umfang.
+_Avoid_: Deckfläche, Boden, Fläche unten
+
+**Mantel**:
+Alle Seitenflächen eines Prismas zusammen. Abgewickelt ist der Mantel ein Rechteck, so lang wie der Umfang der Grundfläche und so breit wie die Körperhöhe: M = u · h_K.
+_Avoid_: Mantelfläche, Seitenfläche (meint nur ein Rechteck)
+
+**Körperhöhe**:
+Der Abstand der zwei Grundflächen eines Prismas, geschrieben h_K. Die Höhe h gehört dagegen zur Grundfläche, zum Beispiel zum Dreieck.
+_Avoid_: Höhe (allein, beim Prisma), Länge, Tiefe
+
+**Bandnetz**:
+Netz eines Prismas, bei dem die Seitenflächen als Streifen nebeneinander liegen. Die zwei Grundflächen hängen auf verschiedenen Seiten am Streifen.
+_Avoid_: Streifennetz, Mantelnetz
+
+**Sternnetz**:
+Netz eines Prismas, bei dem die Seitenflächen rund um eine Grundfläche hängen. Die zweite Grundfläche hängt an einer der Seitenflächen.
+_Avoid_: Blumennetz, Kreuznetz
 
 **Einheitswürfel**:
 Ein Würfel mit der Kantenlänge 1 in der Einheit der Aufgabe (1 cm³, 1 dm³). Das Volumen eines Körpers ist die Anzahl der Einheitswürfel, die hineinpassen.
