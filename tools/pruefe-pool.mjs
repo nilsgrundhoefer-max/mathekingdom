@@ -1713,7 +1713,8 @@ function pruefeAblesefrage(a) {
   const fragen = a.format === 'zahl' ? [{ text: a.text.split('\n').at(-1), loesung: a.loesung }] : a.format === 'sachaufgabe' ? a.teile : [];
   const kommtVor = (text, n) => new RegExp(`(^|[^${B_}\\d])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^${B_}\\d])`).test(text) || (TAGNAMEN[n] && text.includes(TAGNAMEN[n]));
   for (const f of fragen) {
-    if (!/^Wie viele/.test(f.text) || VERGLEICH.test(f.text)) continue;
+    // Seit Version 0.92 beginnt die Frage mit einem Operator („Berechne, wie viele …“).
+    if (!/^(Wie viele|[A-ZÄÖÜ][a-zäöüß]+(?: an)?, wie viele)/.test(f.text) || VERGLEICH.test(f.text)) continue;
     const namen = [...m.keys()].filter((n) => kommtVor(f.text, n));
     if (namen.length !== 1 || typeof m.get(namen[0]) !== 'number') continue;
     if (m.get(namen[0]) !== f.loesung) melde(a.id, `„${f.text}“: abgelesen ist ${m.get(namen[0])}, nicht ${f.loesung}`);
