@@ -106,22 +106,29 @@ export function gleichungEingabe(auf, letzte, gesperrt, zahlfeld) {
     const start = h('li', { class: 'kettenzeile start' }, h('span', { class: 'kettennr' }, ''), h('span', { class: 'startgleichung' }, auf.anzeige ?? auf.gleichung), h('span', { class: 'strich' }, '|'), umformungsfeld(auf, 0, e.kette?.[0]?.op, gesperrt));
     const vorhanden = (e.kette ?? []).slice(1);
     const anzahl = Math.max(auf.zeilen ?? 1, vorhanden.length, 1);
-    zeilen.append(start, ...Array.from({ length: anzahl }, (_, k) => zeile(k + 1, vorhanden[k])));
+    // Klasse 8, Kapitel 4 (ADR 0071): Mit `ansatz` steht keine Gleichung am Anfang. Zeile 1 ist die Gleichung, die das Kind selbst aufstellt.
+    zeilen.append(...(auf.ansatz ? [] : [start]), ...Array.from({ length: anzahl }, (_, k) => zeile(k + 1, vorhanden[k])));
     const zaehler = h('input', { type: 'hidden', name: 'gl-zeilen', value: String(anzahl) });
     const dazu = h('button', { type: 'button', class: 'schlicht', disabled: gesperrt, onclick: () => { const n = Number(zaehler.value) + 1; if (n > 8) return; zaehler.value = String(n); zeilen.append(zeile(n)); zeilen.querySelector(`[name="gl-l-${n}"]`)?.focus(); } }, '+ Zeile');
     const weg = h('button', { type: 'button', class: 'schlicht', disabled: gesperrt, onclick: () => { const n = Number(zaehler.value); if (n <= 1) return; zeilen.lastElementChild.remove(); zaehler.value = String(n - 1); } }, '− Zeile');
-    teile.push(h('li', { class: 'kettenteil' }, kopf(auf.kettentext ?? `Löse die Gleichung. Schreibe hinter jede Zeile die Umformung. Am Ende steht ${v} = …`), zeilen, zaehler, h('div', { class: 'kettenknoepfe' }, dazu, weg)));
+    teile.push(h('li', { class: 'kettenteil' }, kopf(auf.kettentext ?? (auf.ansatz ? `Schreibe in Zeile 1 die neue Gleichung. Löse sie dann. Schreibe hinter jede Zeile die Umformung. Am Ende steht ${v} = …` : `Löse die Gleichung. Schreibe hinter jede Zeile die Umformung. Am Ende steht ${v} = …`)), zeilen, zaehler, h('div', { class: 'kettenknoepfe' }, dazu, weg)));
   } else if (auf.weg === 'ergebnis') {
     teile.push(h('li', {}, kopf(auf.ergebnistext ?? `Gib die Lösung an.`), h('span', { class: 'zahlfeld glzeile' }, auf.zeichen
       ? [h('span', { class: 'termvor' }, v), h('select', { name: 'gl-zeichen', class: 'umformungswahl zeichenwahl', disabled: gesperrt, 'aria-label': 'Zeichen der Ungleichung' }, h('option', { value: '' }, '?'), (auf.zeichenwahl ?? ['<', '>', '≤', '≥']).map((z) => h('option', { value: z, selected: e.zeichen === z }, z)))]
       : h('span', { class: 'termvor' }, `${v} =`), zahlfeld('gl-x', null, e.x))));
   }
+  // Klasse 8, Kapitel 4 (ADR 0071): das Zahlenpaar (x; y) und die Punktprobe in beiden Gleichungen des Systems.
+  const paarfeld = (name, wert, label) => { const f = zahlfeld(name, null, wert); f.querySelector('input')?.setAttribute('aria-label', label); return f; };
+  if (auf.paar) teile.push(h('li', {}, kopf(auf.paar.text ?? 'Gib die Lösung als Zahlenpaar (x; y) an.'),
+    h('span', { class: 'zahlfeld glzeile zahlenpaar' }, h('span', { class: 'termvor' }, '('), paarfeld('gl-paar-x', e.paar?.[0], 'x-Wert der Lösung'), h('span', { class: 'termvor' }, ';'), paarfeld('gl-paar-y', e.paar?.[1], 'y-Wert der Lösung'), h('span', { class: 'termvor' }, ')'))));
+  if (auf.punktprobe) teile.push(h('li', {}, kopf('Mache die Punktprobe: Setze dein Zahlenpaar in beide Gleichungen ein.'),
+    auf.system.map((g, i) => h('span', { class: 'probe punktprobe' }, h('span', { class: 'probegleichung' }, `(${i + 1}) ${g}`), h('span', {}, 'linke Seite: '), paarfeld(`gl-pp-${2 * i}`, e.punktprobe?.[2 * i], `Gleichung ${i + 1}, linke Seite`), h('span', {}, ' rechte Seite: '), paarfeld(`gl-pp-${2 * i + 1}`, e.punktprobe?.[2 * i + 1], `Gleichung ${i + 1}, rechte Seite`)))));
   if (auf.probe) teile.push(h('li', {}, kopf(`Mache die Probe: Setze ${v} = ${auf.loesung} in die Ausgangsgleichung `, auf.anzeige ?? auf.gleichung, ' ein.'),
     h('span', { class: 'probe' }, h('span', {}, 'linke Seite: '), zahlfeld('gl-probe-l', null, e.probe?.[0]), h('span', {}, ' rechte Seite: '), zahlfeld('gl-probe-r', null, e.probe?.[1]))));
   if (auf.antwort) teile.push(h('li', { class: 'teil-auswahl' }, kopf(auf.antwort.text ?? 'Wähle den passenden Antwortsatz.'), wahl('gl-antwort', auf.antwort, e.antwort, gesperrt)));
   const wurzel = h('div', { class: 'gleichungseingabe' }, h('ol', { class: `teile glteile${teile.length === 1 ? ' einzeln' : ''}` }, teile));
   const vorabTerm = (auf.vorab ?? []).find((t) => t.art === 'term');
-  if (auf.weg === 'kette' || auf.aufstellen || vorabTerm) wurzel.append(tastenleiste(wurzel, auf.aufstellen?.variablen ?? vorabTerm?.variablen ?? [v], gesperrt, /²/.test(`${auf.gleichung} ${auf.aufstellen?.loesung ?? ''}`)));
+  if (auf.weg === 'kette' || auf.aufstellen || vorabTerm) wurzel.append(tastenleiste(wurzel, auf.tasten ?? auf.aufstellen?.variablen ?? vorabTerm?.variablen ?? [v], gesperrt, /²/.test(`${auf.gleichung} ${auf.aufstellen?.loesung ?? ''}`)));
   return wurzel;
 }
 export function liesGleichungEingabe(auf, formular) {
@@ -138,6 +145,8 @@ export function liesGleichungEingabe(auf, formular) {
     while (e.kette.length > 1 && !e.kette.at(-1).links && !e.kette.at(-1).rechts && !e.kette.at(-1).op) e.kette.pop();
     leer.push(e.kette.length < 2 || e.kette.slice(1).some((z) => !z.links || !z.rechts));
   } else if (auf.weg === 'ergebnis') { e.x = feld('gl-x'); leer.push(!e.x); if (auf.zeichen) { e.zeichen = feld('gl-zeichen'); leer.push(!e.zeichen); } }
+  if (auf.paar) { e.paar = [feld('gl-paar-x'), feld('gl-paar-y')]; leer.push(!e.paar[0] || !e.paar[1]); }
+  if (auf.punktprobe) { e.punktprobe = [0, 1, 2, 3].map((i) => feld(`gl-pp-${i}`)); leer.push(e.punktprobe.some((x) => !x)); }
   if (auf.probe) { e.probe = [feld('gl-probe-l'), feld('gl-probe-r')]; leer.push(!e.probe[0] || !e.probe[1]); }
   if (auf.antwort) { e.antwort = gewaehlt('gl-antwort'); leer.push(!e.antwort); }
   return { eingabe: e, leer: leer.some(Boolean) };

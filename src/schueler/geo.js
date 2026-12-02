@@ -59,6 +59,12 @@ export function pruefeGitter(aufgabe, eingabe) {
     if (kreisPasst(aufgabe.bedingung, punkte)) return { richtig: true, fehlvorstellung: null };
     return { richtig: false, fehlvorstellung: (aufgabe.typischeFehler ?? []).find((f) => kreisPasst({ m: aufgabe.bedingung.m, ...f.bedingung }, punkte))?.fehlvorstellung ?? null };
   }
+  // Klasse 8, Kapitel 4 (ADR 0071): zwei Geraden. Die Punkte 1 und 2 sind die eine, 3 und 4 die andere; die Reihenfolge der Geraden ist gleichgültig.
+  if (aufgabe.eingabe === 'linien') {
+    const l = [punkte.slice(0, 2), punkte.slice(2, 4)], [b1, b2] = aufgabe.bedingungen;
+    if (punkte.length === 4 && ((erfuellt(b1, l[0]) && erfuellt(b2, l[1])) || (erfuellt(b1, l[1]) && erfuellt(b2, l[0])))) return { richtig: true, fehlvorstellung: null };
+    return { richtig: false, fehlvorstellung: (aufgabe.typischeFehler ?? []).find((f) => l.some((x) => erfuellt(f.bedingung, x)))?.fehlvorstellung ?? null };
+  }
   if (aufgabe.eingabe === 'linie') {
     if (erfuellt(aufgabe.bedingung, punkte)) return { richtig: true, fehlvorstellung: null };
     return { richtig: false, fehlvorstellung: (aufgabe.typischeFehler ?? []).find((f) => erfuellt(f.bedingung, punkte))?.fehlvorstellung ?? null };
@@ -123,7 +129,9 @@ export function koerperZellen(bed, punkte) {
 // Die Lösung in Worten, für Ergebniszeile, Tafelbild und Meldungen.
 export function gitterLoesung(aufgabe) {
   if (aufgabe.eingabe === 'kreis') return aufgabe.gitter.achsen ? `Kreis um ${punktText(aufgabe.bedingung.m)} durch ${punktText(aufgabe.beispiel[1])}` : 'siehe Bild';
-  if (aufgabe.eingabe === 'linie') return !aufgabe.gitter.achsen ? 'siehe Bild' : `zum Beispiel die Linie durch ${alsEingabe(aufgabe.beispiel).replace(' ', ' und ')}`;
+  const nachfrage = aufgabe.nachfrage ? `; ${aufgabe.nachfrage.optionen.find((o) => o.richtig).text}` : '';
+  if (aufgabe.eingabe === 'linien') return `zum Beispiel die Geraden durch ${aufgabe.beispiel.map((l) => alsEingabe(l).replace(' ', ' und ')).join(' sowie durch ')}${nachfrage}`;
+  if (aufgabe.eingabe === 'linie') return !aufgabe.gitter.achsen ? 'siehe Bild' : `zum Beispiel die Linie durch ${alsEingabe(aufgabe.beispiel).replace(' ', ' und ')}${nachfrage}`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'flaeche') return `zum Beispiel ${aufgabe.loesung.length} Kästchen wie im Bild`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'netz') return `zum Beispiel ${aufgabe.loesung.length === 1 ? 'das Kästchen' : `die ${aufgabe.loesung.length} Kästchen`} im Bild`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'form') return `${aufgabe.loesung.length} Kästchen wie im Bild, an jeder Stelle im Gitter`;

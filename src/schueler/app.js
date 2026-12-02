@@ -1434,7 +1434,7 @@ function liesEingabe(auf, formular) {
     case 'term': return liesTermEingabe(formular);
     case 'gleichung': return liesGleichungEingabe(auf, formular);
     case 'gitter': { const frage = auf.nachfrage ? formular.querySelector('input[name=nachfrage]:checked')?.value ?? null : null;
-      const v = `${feld('gitter')}${frage != null ? ` [${frage}]` : ''}`, n = (feld('gitter').match(/\(/g) ?? []).length; return { eingabe: v, leer: (auf.nachfrage && frage == null) || n < (auf.eingabe === 'linie' || auf.eingabe === 'kreis' ? 2 : auf.eingabe === 'zellen' || auf.offen ? 1 : auf.loesung.length) }; }
+      const v = `${feld('gitter')}${frage != null ? ` [${frage}]` : ''}`, n = (feld('gitter').match(/\(/g) ?? []).length; return { eingabe: v, leer: (auf.nachfrage && frage == null) || n < (auf.eingabe === 'linien' ? 4 : auf.eingabe === 'linie' || auf.eingabe === 'kreis' ? 2 : auf.eingabe === 'zellen' || auf.offen ? 1 : auf.loesung.length) }; }
     default: return { eingabe: null, leer: true };
   }
 }
@@ -1470,7 +1470,7 @@ function pruefe(formular, sicher = null) {
     // Nach dem ersten Fehlversuch geht der Tipp von selbst auf. Er kostet nichts (ADR 0010). Auf E bleibt er zu (ADR 0015).
     const tippNeu = a.hilfen === 0 && L.tippVonSelbst(auf);
     if (tippNeu) { a.hilfen = 1; a.tippVonSelbst = true; }
-    a.hinweis = `Das stimmt noch nicht. ${ergebnis.zeile ? `Der Fehler steckt in Zeile ${ergebnis.zeile}. ` : ergebnis.teil === 'probe' ? 'Die Probe stimmt nicht. ' : ''}${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
+    a.hinweis = `Das stimmt noch nicht. ${ergebnis.zeile ? `Der Fehler steckt in Zeile ${ergebnis.zeile}. ` : ergebnis.teil === 'probe' ? 'Die Probe stimmt nicht. ' : ergebnis.teil === 'punktprobe' ? 'Die Punktprobe stimmt nicht. ' : ergebnis.teil === 'paar' ? 'Das Zahlenpaar stimmt nicht. ' : ''}${gezielt || L.allgemeinerHinweis(auf)}${tippNeu ? ' Unten liegt jetzt ein Tipp für dich.' : ''} Du hast noch einen Versuch, und er kostet dich nichts.`;
     // Sicher, aber falsch: Hier lohnt genaues Hinschauen besonders (Hyperkorrektur, ADR 0014).
     if (a.sicher === true) {
       // Version 0.81 (ADR 0067): Die Beschreibung der Fehlvorstellung ist Diagnosetext für die Lehrkraft. Das Kind bekommt nur den Hinweis oben.
