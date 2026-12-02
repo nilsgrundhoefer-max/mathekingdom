@@ -114,7 +114,7 @@ function dreisatzMaengel(a, tab, fehlerbild = false) {
 // Prozentband (Aufgabe oder Bild): Teilstriche von links nach rechts, oben die Prozente der Stelle, unten überall derselbe Quotient.
 function bandMaengel(a, b, eingabe) {
   const m = [], bis = b.bis ?? 100, marken = b.marken ?? [];
-  if (![100, 150, 200].includes(bis)) m.push(`Prozentband bis ${bis} % (100, 150 oder 200)`);
+  if (![100, 125, 150, 200].includes(bis)) m.push(`Prozentband bis ${bis} % (100, 125, 150 oder 200)`);
   if (bis > 100 && ['F', 'G'].includes(a.niveau) && !OPT.bandUeber100) m.push('Prozentband über 100 % erst ab M');
   if (!b.name?.trim()) m.push('Prozentband: Der Name der unteren Skala fehlt');
   if (marken.length < 2 || marken.length > 21) m.push(`Prozentband mit ${marken.length} Teilstrichen (2 bis 21)`);

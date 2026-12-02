@@ -432,3 +432,19 @@ Im Format `gitter` zeichnet `eingabe: "linien"` zwei Geraden: Das Kind tippt fü
 Nachweise in 8.4 (`tools/pruefe-lgs8.mjs`): Der Prüfer liest die Gleichungen als Text, bestimmt ihre Vorzahlen durch Einsetzen, löst das System selbst mit Brüchen und vergleicht. Arten: `system` (Lösung als Zahlenpaar, Lücke, Wert oder Option), `ansatz` und `ansatzoption`, `erfuellt` und `auswert` (Zahlenpaar einsetzen), `wertetab` und `tabellen`, `anzahlpaare`, `lueckengl`, `termgl`, `gleichegleichung`, `gleicheoption`, `punktegl`, `zeichnen`, `linien`, `bildsystem`, `bildkarte`, `optionsysteme`, `wegfall` (welche Variable beim Addieren oder Subtrahieren wegfällt), `anzahl`, `bildanzahl`, `kartenanzahl`, `zuordnunganzahl`, `keineloesung`, `parallelzu`, dazu `urteil` und `frei`.
 
 Regeln, die die Prüfung in 8.4 erzwingt: Zahlenpaar (x; y), Schnittpunkt S(x|y), kein L = {…}. Auf F hat jede Aufgabe ein Bild oder eine Wertetabelle, rechnet mit natürlichen Zahlen und hat keine Umformungskette. Auf G gibt es keine Brüche, mindestens 3 von 6 Aufgaben haben ein Bild. In 4.3 bis 4.5 haben ab G mindestens 2 von 6 Aufgaben je Stufe eine Punktprobe. Höchstens 3 Antworten auf F und G, 4 auf M, 5 auf E. Eine Heftaufgabe beginnt mit „Im Heft:“ und steht nur auf M oder E.
+
+## Klasse 8 Kapitel 5: Prozente und Zinsen (ADR 0072)
+
+Das Kapitel bringt kein neues Format und keinen neuen Bildtyp. Es nutzt `zahl`, `luecken`, `auswahl` und `tabelle` (Dreisatztabelle, Prozentband, schlichte Tabelle) aus Klasse 7 Kapitel 7, als Bilder die Dreisatztabelle, das Prozentband und die Wertetabelle (`wertetabellen`). Das Prozentband darf hier auf allen Stufen über 100 % hinausgehen, die Dreisatztabelle braucht keine Spalte „Prozent“ (Zeit und Zinsen).
+
+Der Hinweis auf den Taschenrechner ist eine eigene Textzeile vor dem Auftrag: „Du darfst den Taschenrechner nutzen.“ Er steht ab M in jeder Aufgabe und auf F und G nie.
+
+Nachweise in 8.5 (`tools/pruefe-zinsen8.mjs`, aufbauend auf `tools/pruefe-prozent.mjs`): Rechnungen als Text, `runden`, `max`, `wert`, `urteil`, `frei`, `tabelle` und `band` wie in Klasse 7 Kapitel 7; gerundet wird hier ab M. Neu sind drei Arten, die der Prüfer mit ganzen Zahlen beliebiger Länge nachrechnet:
+
+| Art | Bedeutung |
+|---|---|
+| `zinseszins` | `{ k, p, n, wert }` oder `{ k, ps, wert }`: Das Kapital `k` wächst `n` Jahre lang mit `p` % (oder mit den Zinssätzen `ps`, ein Jahr je Satz) auf `wert`, gerundet auf Cent. `rueck: true`: `wert` steht in der Aufgabe, `k` ist gesucht. `zwischen: true`: Zwischenergebnis. `still: true`: belegt die Lösung nur, wenn es passt. |
+| `schwelle` | `{ k, p, ziel, n }`: Nach `n` Jahren ist das Kapital zum ersten Mal mindestens `ziel`. |
+| `tage` | `{ von: [Tag, Monat], bis: [Tag, Monat], tage }`: Zinstage nach der Bankregel (jeder Monat 30 Tage). Beide Daten stehen als „12. März“ im Text. |
+
+Regeln, die die Prüfung in 8.5 erzwingt: Auf F hat jede Aufgabe ein Bild oder eine Tabelle, nur bequeme Prozentsätze, ganze Zahlen und Geld mit ,50, keinen Anforderungsbereich III. Auf F und G gibt es keine Prozentsätze mit Komma, kein Runden, keinen Faktor und keine Formel mit Buchstaben; Zinseszinsen gehen dort auf Cent auf. Prozentpunkte, der Dispokredit und zwei Daten stehen nur auf E. Wer 365 Tage nennt, nennt auch 360. Es heißt „Zinsen“ und „Zinssatz“; „Zins“, „Zinsfuß“, „Rendite“, „Verzinsung“, „Promille“ und „p. a.“ kommen nicht vor. Muss gerundet werden, nennt der Auftrag die Stelle. Eine Heftaufgabe steht nur auf M oder E.

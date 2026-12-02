@@ -8,6 +8,30 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.89 vom 02.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein fünftes Kapitel: „Prozente und Zinsen“.
+- Zuerst rechnest du mit Prozenten in neuen Zusammenhängen: Rabatt, Mehrwertsteuer, Skonto und Anteile von Anteilen.
+- Du berechnest neue Werte, wenn etwas um einige Prozent steigt oder sinkt, und rechnest auch zurück auf den alten Wert.
+- Du lernst, wie eine Bank Zinsen berechnet: für ein Jahr, für Monate und für Tage. Die Bank rechnet mit 30 Tagen im Monat und 360 Tagen im Jahr.
+- Am Ende rechnest du mit Zinseszinsen: Zinsen, die auf dem Konto bleiben, bringen im nächsten Jahr selbst Zinsen.
+- Ab dem Spiel um Gold steht in jeder Aufgabe, dass du den Taschenrechner nutzen darfst.
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 5 „Prozente und Zinsen“ ist gebaut: 5 Meilensteine (5.1 bis 5.5), 10 Lernziele, 240 Aufgaben, 6 je Niveau. Das Kapitel setzt Klasse 7 Kapitel 7 voraus und nutzt neue Zusammenhänge und Zahlen.
+- Stufen: F rechnet immer am Prozentband, in der Dreisatztabelle oder in einer Tabelle, mit bequemen Prozentsätzen und ganzen Euro. G rechnet mit ganzen Prozentsätzen über den Dreisatz. M rechnet mit dem Faktor q, der Zinsformel und Dezimalzahlen. E rechnet rückwärts und mehrstufig, sucht Fehler und begründet.
+- Taschenrechner: Ab M steht der Satz „Du darfst den Taschenrechner nutzen.“ in jeder Aufgabe, auf F und G nie. F und G sind ohne Taschenrechner lösbar.
+- Geld wird auf Cent gerundet. Muss gerundet werden, sagt es der Auftrag („Runde auf Cent.“). „12,5“ und „12,50“ zählen beide.
+- Vermehrter und verminderter Grundwert: F und G schreiben „100 % + 20 % = 120 %“, ab M steht der Wachstums- oder Abnahmefaktor q. Zurück auf den alten Wert rechnen F und G am Prozentband oder in der Dreisatztabelle, ab M durch q.
+- Zinsrechnung: K, Z und p % mit Z = K · p : 100, für Monate · m : 12, für Tage · t : 360. Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. F und G rechnen mit ganzen Monaten, einem halben Jahr und einem Vierteljahr oder mit runden Tageszahlen in der Dreisatztabelle, M mit einer vorgegebenen Zahl von Tagen. Nur E zählt die Zinstage zwischen zwei Daten und rechnet mit dem Dispokredit.
+- Zinseszinsen: F rechnet zwei Jahre mit 10 % in einer Tabelle, G bis drei Jahre mit Ergebnissen, die auf Cent aufgehen, M mit Kₙ = K₀ · qⁿ bis 10 Jahre. E sucht das Anfangskapital, rechnet mit wechselnden Zinssätzen und bestimmt Laufzeiten durch Probieren. Einen Logarithmus gibt es nicht.
+- Wortspeicher: „Zinsen“, „Zinssatz“ und „Guthaben“ stehen für alle Stufen, „Kapital“, „Kredit“ und „Jahreszinsen“ ab G, „Zinsformel“, „Bankjahr“ und „Zinsfaktor“ ab M, „Dispokredit“ auf E.
+- 10 Heftaufgaben: in jedem zweiten Lernziel eine auf M und eine auf E. Der Auftrag beginnt mit „Im Heft:“, eingetippt wird das Ergebnis.
+- Sechs neue Fehlvorstellungen beginnen mit `zins-`, zum Beispiel „Zinsen für das ganze Jahr statt für die Monate“, „mit 365 Tagen gerechnet“ und „Zinseszinsen wie einfache Zinsen gerechnet“.
+
 ## 0.88 vom 02.12.2026
 
 ### Schüler

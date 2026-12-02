@@ -80,11 +80,13 @@ Gebaut in Version 0.87 (ADR 0071): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 5.1 | Prozentrechnen |  | Ich kann Prozentrechnungen durchführen. |
-| 5.2 | Vermehrter und verminderter Grundwert |  | Ich kann den vermehrten oder verminderten Grundwert berechnen. |
-| 5.3 | Zinsrechnen |  | Ich kann mit der Zinsformel rechnen. |
-| 5.4 | Monatszinsen. Tageszinsen |  | Ich kann Monats- und Tageszinsen berechnen. |
-| 5.5 | Zinseszinsen |  | Ich kann Zinseszinsen berechnen. |
+| 5.1 | Prozentrechnen |  | Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.<br>Ich kann Sachaufgaben zu Rabatt, Mehrwertsteuer und Anteilen von Anteilen lösen. |
+| 5.2 | Vermehrter und verminderter Grundwert |  | Ich kann den vermehrten oder verminderten Grundwert berechnen.<br>Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen. |
+| 5.3 | Zinsrechnen |  | Ich kann die Jahreszinsen berechnen.<br>Ich kann das Kapital oder den Zinssatz berechnen. |
+| 5.4 | Monatszinsen. Tageszinsen |  | Ich kann Monatszinsen berechnen.<br>Ich kann Tageszinsen berechnen. |
+| 5.5 | Zinseszinsen |  | Ich kann Zinseszinsen Jahr für Jahr berechnen.<br>Ich kann Zinseszinsen mit dem Zinsfaktor berechnen und Angebote vergleichen. |
+
+Gebaut in Version 0.89 (ADR 0072): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niveau und Lernziel. Das Kapitel setzt Klasse 7 Kapitel 7 voraus und bringt neue Zusammenhänge statt einer Wiederholung. F rechnet immer am Prozentband, in der Dreisatztabelle oder in einer Tabelle, mit bequemen Prozentsätzen und ganzen Euro. G rechnet mit ganzen Prozentsätzen über den Dreisatz. Ab M darf das Kind den Taschenrechner nutzen; der Satz „Du darfst den Taschenrechner nutzen.“ steht dann in jeder Aufgabe. M rechnet mit dem Wachstums- oder Abnahmefaktor q und mit der Zinsformel Z = K · p : 100. E rechnet rückwärts und mehrstufig, sucht Fehler und begründet. Geld wird auf Cent gerundet, der Auftrag nennt die Stelle. Für Monate gilt Z = K · p : 100 · m : 12, für Tage Z = K · p : 100 · t : 360: Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. Nur E zählt die Zinstage zwischen zwei Daten und rechnet mit dem Dispokredit. Zinseszinsen rechnet F zwei Jahre lang mit 10 % in einer Tabelle, G bis drei Jahre mit Ergebnissen, die auf Cent aufgehen, M mit Kₙ = K₀ · qⁿ bis 10 Jahre. E sucht das Anfangskapital, vergleicht Angebote mit wechselnden Zinssätzen und bestimmt Laufzeiten durch Probieren; einen Logarithmus gibt es nicht. 10 Heftaufgaben: in jedem zweiten Lernziel eine auf M und eine auf E. Der Abstecher zur Tabellenkalkulation entfällt.
 
 ## Kapitel 6: Prismen
 

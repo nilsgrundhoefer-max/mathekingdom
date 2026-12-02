@@ -123,7 +123,7 @@ export function grundwert8() {
   const lage = (n, namen, ps, As) => { const c = LAGEN[wahl(namen)](), x = aenderung(n, c.auf, { ps: ps ?? PS[n], As: As ?? (c.As ?? (c.k.stueck ? AS_STUECK : AS))[n], stueck: Boolean(c.k.stueck) }), f = fk(c.k); return { c, x, f, text: S(n, ...c.s(f(x.A), pt(x.p))), rtext: S(n, ...c.rs(f(x.B), pt(x.p))) }; };
   const rechne = (c) => (c.auf ? '+' : '−');
   // Prozentband: Erhöhung bis 150 % mit den Teilstrichen 0, 100 und 100 + p; Senkung mit 0, 100 − p und 100.
-  const band = (L, offenU, o = {}) => bandDaten(L.c.k, L.x.A, L.c.auf ? [0, 100, L.x.q] : [0, L.x.q, 100], { bis: L.c.auf ? 150 : 100, gefuellt: L.x.q, offenU, ...o });
+  const band = (L, offenU, o = {}) => bandDaten(L.c.k, L.x.A, L.c.auf ? [0, 100, L.x.q] : [0, L.x.q, 100], { bis: !L.c.auf ? 100 : L.x.q <= 125 ? 125 : 150, gefuellt: L.x.q, offenU, ...o });
   const hNeu = (n, c) => (n === 'M' || n === 'E' ? H(n, c.auf ? 'Bei einer Erhöhung um p % ist der Wachstumsfaktor q = 1 + p : 100.' : 'Bei einer Senkung um p % ist der Abnahmefaktor q = 1 − p : 100.', 'Multipliziere den alten Wert mit dem Faktor q.')
     : H(n, 'Der alte Wert gehört zu 100 %.', c.auf ? '40 € steigen um 25 %: 25 % von 40 € sind 10 €. Neu sind es 50 €.' : '40 € sinken um 25 %: 25 % von 40 € sind 10 €. Neu sind es 30 €.', c.auf ? 'Berechne erst die Erhöhung. Addiere sie zum alten Wert.' : 'Berechne erst die Senkung. Ziehe sie vom alten Wert ab.'));
   const hAlt = (n, c) => (n === 'M' || n === 'E' ? H(n, 'Der neue Wert ist der alte Wert mal Faktor q.', 'Teile den neuen Wert durch den Faktor q.')

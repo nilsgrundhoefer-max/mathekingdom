@@ -111322,7 +111322,7 @@
    },
    "bild": {
     "art": "prozentband",
-    "bis": 150,
+    "bis": 125,
     "name": "Lohn",
     "gefuellt": 120,
     "marken": [
@@ -112843,7 +112843,7 @@
    },
    "bild": {
     "art": "prozentband",
-    "bis": 150,
+    "bis": 125,
     "name": "Lohn",
     "gefuellt": 125,
     "marken": [
@@ -116970,7 +116970,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Ole hat 400 € auf dem Sparkonto.\nDie Bank zahlt 10 % Zinsen im Jahr.\nDas Geld bleibt 6 Monate auf dem Konto.\nBerechne die Zinsen.\nZinsen für ein Jahr: {{j}} €\nZinsen für 6 Monate: {{z}} €",
+   "text": "Ole hat 400 € auf dem Sparkonto.\nDie Bank zahlt 10 % Zinsen im Jahr.\nDas Geld bleibt 3 Monate auf dem Konto.\nBerechne die Zinsen.\nZinsen für ein Jahr: {{j}} €\nZinsen für 3 Monate: {{z}} €",
    "luecken": {
     "j": {
      "loesung": 40,
@@ -116982,14 +116982,14 @@
      ]
     },
     "z": {
-     "loesung": 20,
+     "loesung": 10,
      "typischeFehler": [
       {
        "wert": 40,
        "fehlvorstellung": "zins-zeit-vergessen"
       },
       {
-       "wert": 240,
+       "wert": 120,
        "fehlvorstellung": "zins-monate-ohne-zwoelf"
       }
      ]
@@ -116998,7 +116998,7 @@
    "hilfen": {
     "tipp": "Berechne erst die Zinsen für ein Jahr. Rechne dann auf die kürzere Zeit.",
     "beispiel": "24 € für 12 Monate: Für 6 Monate sind es 12 €.",
-    "loesungsschritt": "Teile die Zinsen für ein Jahr durch 12. Rechne dann mal 6."
+    "loesungsschritt": "Teile die Zinsen für ein Jahr durch 12. Rechne dann mal 3."
    },
    "bild": {
     "art": "dreisatz",
@@ -117042,7 +117042,7 @@
    },
    "nachweis": [
     "400 : 100 · 10 = 40",
-    "40 : 12 · 6 = 20"
+    "40 : 12 · 3 = 10"
    ]
   },
   {
@@ -118309,7 +118309,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Jonas hat 800 € auf dem Sparkonto.\nDie Bank zahlt 5 % Zinsen im Jahr.\nDie Bank rechnet ein Jahr mit 360 Tagen.\nDas Geld bleibt 180 Tage auf dem Konto.\nBerechne die Zinsen.\nZinsen für ein Jahr: {{j}} €\nZinsen für 180 Tage: {{z}} €",
+   "text": "Jonas hat 800 € auf dem Sparkonto.\nDie Bank zahlt 5 % Zinsen im Jahr.\nDie Bank rechnet ein Jahr mit 360 Tagen.\nDas Geld bleibt 90 Tage auf dem Konto.\nBerechne die Zinsen.\nZinsen für ein Jahr: {{j}} €\nZinsen für 90 Tage: {{z}} €",
    "luecken": {
     "j": {
      "loesung": 40,
@@ -118321,14 +118321,14 @@
      ]
     },
     "z": {
-     "loesung": 20,
+     "loesung": 10,
      "typischeFehler": [
       {
        "wert": 40,
        "fehlvorstellung": "zins-zeit-vergessen"
       },
       {
-       "wert": 7200,
+       "wert": 3600,
        "fehlvorstellung": "zins-monate-ohne-zwoelf"
       }
      ]
@@ -118337,7 +118337,7 @@
    "hilfen": {
     "tipp": "Berechne erst die Zinsen für ein Jahr. Rechne dann auf die kürzere Zeit.",
     "beispiel": "24 € für 360 Tage: Für 180 Tage sind es 12 €.",
-    "loesungsschritt": "Teile die Zinsen für ein Jahr durch 360. Rechne dann mal 180."
+    "loesungsschritt": "Teile die Zinsen für ein Jahr durch 360. Rechne dann mal 90."
    },
    "bild": {
     "art": "dreisatz",
@@ -118381,7 +118381,7 @@
    },
    "nachweis": [
     "800 : 100 · 5 = 40",
-    "40 : 360 · 180 = 20"
+    "40 : 360 · 90 = 10"
    ]
   },
   {
