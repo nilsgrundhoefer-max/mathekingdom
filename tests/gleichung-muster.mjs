@@ -81,3 +81,21 @@ function quadratWeg(gleichung) {
   zeilen.push({ links: lin(l), rechts: lin(r), op: '' });
   return zeilen;
 }
+
+// Klasse 8, Kapitel 4 (ADR 0071): Gleichungssysteme. In Zeile 1 der Kette steht der Ansatz (die Gleichung, die beim Gleichsetzen,
+// Einsetzen oder Addieren entsteht), danach wird sie gelöst. Am Ende stehen das Zahlenpaar und bei Bedarf die Punktprobe.
+export function musterEingabeLgs(a, bleib = false) {
+  const v = a.variable ?? 'x', e = {};
+  if (a.vorab) e.vorab = a.vorab.map((t) => (t.art === 'wahl' ? t.optionen.find((o) => o.richtig).text : String(t.loesung)));
+  if (a.fuer) e.fuer = a.fuer.optionen.find((o) => o.richtig).text;
+  if (a.aufstellen) e.aufstellen = a.aufstellen.loesung;
+  if (a.weg === 'kette') {
+    const [l, r] = a.gleichung.split(' = '), k = musterKette({ gleichung: mitX(a.gleichung, v) }, { bleib }).map((z) => ({ ...z, ...(z.links != null ? { links: mitV(z.links, v), rechts: mitV(z.rechts, v) } : {}), op: mitV(z.op, v) }));
+    e.kette = [{ op: '' }, { links: l, rechts: r, op: k[0].op }, ...k.slice(1)];
+    if (!bleib && a.schritte && e.kette.some((z) => z.op && !a.schritte.includes(z.op))) return musterEingabeLgs(a, true);
+  } else if (a.weg === 'ergebnis') e.x = a.loesung;
+  e.paar = [...a.paar.loesung];
+  if (a.punktprobe) { const [x, y] = a.paar.loesung; e.punktprobe = a.system.flatMap((g) => g.split(' = ').map((s) => zahlText(termWert(s, { x, y })))); }
+  if (a.antwort) e.antwort = a.antwort.optionen.find((o) => o.richtig).text;
+  return e;
+}

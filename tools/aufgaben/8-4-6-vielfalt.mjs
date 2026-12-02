@@ -31,7 +31,8 @@ export function vielfalt8() {
     (s) => gitterpunkte(s.m1, s.b1, r).length >= 3 && gitterpunkte(s.m2, s.b2, r).length >= 3 && Math.abs(s.b2.z) <= (n === 'F' ? 8 : 5) && (n !== 'F' || s.b2.z >= 0)
       && (o.ohneNull ? s.b1.z !== 0 && s.b2.z !== 0 : true) && s.g1.text !== s.g2.text);
   };
-  const bild = (s) => (s.art === 'unendlich' ? sysBild(s.r, s.y1, null) : sysBild(s.r, s.y1, s.y2));
+  // Liegen beide Geraden aufeinander, zeigt das Bild eine Linie mit beiden Namen.
+  const bild = (s) => { if (s.art !== 'unendlich') return sysBild(s.r, s.y1, s.y2); const b = sysBild(s.r, s.y1, null); if (b) b.linien[0].n = 'g, h'; return b; };
   // Gleichung (2) ist das f-Fache von Gleichung (1), bis auf die rechte Seite: (1) · f − (2) ergibt 0 = d.
   const sysF = (n, art, o = {}) => suche(() => { const a = wahl([1, 2, 3, -2]), b = wahl([1, -1, 2, 3]), c1 = suche(() => zz(-6, 9), (v) => v !== 0), f = wahl([2, 3, -2]), d = art === 'unendlich' ? 0 : suche(() => zz(-5, 6), (v) => v !== 0);
     const c2 = c1 * f - d, nullform = (x, y, c) => G([[x, 'x'], [y, 'y'], [-c, '']], [[0, '']]);

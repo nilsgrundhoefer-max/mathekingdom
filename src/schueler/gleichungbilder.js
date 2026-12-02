@@ -89,12 +89,15 @@ export function gleichungEingabe(auf, letzte, gesperrt, zahlfeld) {
   const e = letzte ?? {}, v = auf.variable ?? 'x', teile = [];
   // „x = …“ bleibt in einer Zeile.
   const kopf = (text, ...rest) => h('span', { class: 'glteil-kopf' }, String(text).replace(/ ([a-z]) = …/g, ' $1\u00a0=\u00a0…'), ...rest);
+  // Klasse 8, Kapitel 4 (ADR 0071): Bei einem Gleichungssystem legt das Kind zuerst fest, wofür x und y stehen. Danach wählt es das System.
+  const fuerTeil = () => h('li', { class: 'teil-auswahl' }, kopf(auf.fuer.text ?? `Wofür steht ${v}?`), wahl('gl-fuer', auf.fuer, e.fuer, gesperrt));
+  if (auf.fuer && auf.system) teile.push(fuerTeil());
   // Klasse 8 (ADR 0068): Teile vor allen anderen, zum Beispiel „x darf nicht … sein“ und der Hauptnenner.
   for (const [i, t] of (auf.vorab ?? []).entries()) teile.push(t.art === 'wahl'
     ? h('li', { class: 'teil-auswahl' }, kopf(t.text), wahl(`gl-vorab-${i}`, t, e.vorab?.[i], gesperrt))
     : h('li', {}, kopf(t.text), h('span', { class: 'zahlfeld glzeile' }, t.vor && h('span', { class: 'termvor' }, t.vor),
       t.art === 'term' ? termfeld(`gl-vorab-${i}`, e.vorab?.[i], gesperrt, t.text) : zahlfeld(`gl-vorab-${i}`, null, e.vorab?.[i]))));
-  if (auf.fuer) teile.push(h('li', { class: 'teil-auswahl' }, kopf(auf.fuer.text ?? `Wofür steht ${v}?`), wahl('gl-fuer', auf.fuer, e.fuer, gesperrt)));
+  if (auf.fuer && !auf.system) teile.push(fuerTeil());
   if (auf.aufstellen) teile.push(h('li', {}, kopf(auf.aufstellen.text ?? 'Stelle die Gleichung auf.'),
     h('span', { class: 'zahlfeld glzeile' }, auf.aufstellen.vor && h('span', { class: 'termvor' }, auf.aufstellen.vor), termfeld('gl-aufstellen', e.aufstellen, gesperrt, 'Deine Seite der Gleichung'), auf.aufstellen.nach && h('span', { class: 'termvor nach' }, auf.aufstellen.nach))));
   if (auf.weg === 'kette') {

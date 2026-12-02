@@ -412,3 +412,23 @@ Das Bildmodell `gitter` bekommt zwei Zusätze. `dreiecke: [{ a: [x, y], dx, dy, 
 Nachweise in 8.3 (`tools/pruefe-funktionen8.mjs`), nachgerechnet mit Brüchen: `wert` (ein Wertepaar zu `m` und `b`, gesucht `y`, `x` oder `b`), `liegt` (Punktprobe), `lueckengl` und `termgl` (die Gleichung passt zu `m` und `b`), `zeichnen` und `bildgerade` (die gezeichnete Gerade), `steigung` (am Steigungsdreieck oder aus zwei Punkten), `durch` (Gerade durch zwei Punkte), `parallel`, `senkrecht` und `lage`, `punkte` und `tabelle` (Wertepaare), `ablesen` (ein Wert am Schaubild, mit `einteilung`), `eindeutig` (Funktion oder nicht), `verlauf`, `abschnitt` und `rate` (Schaubilder mit Abschnitten), dazu `urteil` und `frei`.
 
 Regeln, die die Prüfung in 8.3 erzwingt: Auf F hat jede Aufgabe ein Bild, eine Tabelle oder Bildkarten und rechnet mit natürlichen Zahlen. Auf G haben mindestens 3 von 6 Aufgaben ein Bild. Höchstens 3 Antworten auf F und G, 4 auf M, 5 auf E. Auf F und G hat jede Zeile einen Satz mit höchstens 14 Wörtern ohne Nebensatz. Kein f(x), kein „Graph“, kein „Ursprung“. Eine Heftaufgabe beginnt ihren Auftrag mit „Im Heft:“, steht nur auf M oder E und nie in einem Abstecher.
+
+## Klasse 8 Kapitel 4: Lineare Gleichungssysteme (ADR 0071)
+
+Das Format `gleichung` trägt mit `system: [Gleichung (1), Gleichung (2)]` ein Gleichungssystem. `gleichung` ist dann die Gleichung mit einer Variablen nach dem Ansatz, `loesung` ihr Wert. Die Teile stehen in dieser Reihenfolge: `fuer`, `vorab`, Kette oder Lösung, `paar`, `punktprobe`, `antwort`.
+
+| Feld | Bedeutung |
+|---|---|
+| `ansatz: true` | Die erste Zeile der Kette tippt das Kind selbst. Jede Gleichung zählt, die zu `gleichung` gleichwertig ist, auch ein Vielfaches. `ansatzFehler: [{ gleichung, fehlvorstellung }]` nennt typische falsche Ansätze. |
+| `weg` | `"kette"` (Ansatz und Umformungskette), `"ergebnis"` (nur der Wert) oder `"paar"` (nur das Zahlenpaar, zum Beispiel beim Probieren). |
+| `paar` | `{ loesung: [x, y], text, typischeFehler: [{ wert: [x, y], fehlvorstellung }] }`: das Zahlenpaar in zwei Feldern. |
+| `punktprobe: true` | Das Kind setzt das Zahlenpaar in beide Gleichungen ein und tippt vier Werte (links und rechts von (1), links und rechts von (2)). |
+| `vorab` | Auswahlteile vor der Rechnung, bei Sachaufgaben „Wähle das passende Gleichungssystem“. |
+| `fuer`, `antwort` | Wie in Klasse 7 Kapitel 4. Bei einem System steht `fuer` („wofür x und y stehen“) vor `vorab`. |
+| `tasten` | Die Variablen auf der Tastenleiste, hier `["x", "y"]`. |
+
+Im Format `gitter` zeichnet `eingabe: "linien"` zwei Geraden: Das Kind tippt für jede Gerade zwei Gitterpunkte an. `bedingungen` nennt beide Geraden, die Reihenfolge der Eingabe ist frei. `nachfrage: { text, optionen }` ist eine Auswahl nach dem Zeichnen (der Schnittpunkt oder die Zahl der Lösungen); erst beides zusammen ist die Antwort. Zeigt ein Bild zwei gleiche Geraden, trägt die eine Linie den Namen „g, h“.
+
+Nachweise in 8.4 (`tools/pruefe-lgs8.mjs`): Der Prüfer liest die Gleichungen als Text, bestimmt ihre Vorzahlen durch Einsetzen, löst das System selbst mit Brüchen und vergleicht. Arten: `system` (Lösung als Zahlenpaar, Lücke, Wert oder Option), `ansatz` und `ansatzoption`, `erfuellt` und `auswert` (Zahlenpaar einsetzen), `wertetab` und `tabellen`, `anzahlpaare`, `lueckengl`, `termgl`, `gleichegleichung`, `gleicheoption`, `punktegl`, `zeichnen`, `linien`, `bildsystem`, `bildkarte`, `optionsysteme`, `wegfall` (welche Variable beim Addieren oder Subtrahieren wegfällt), `anzahl`, `bildanzahl`, `kartenanzahl`, `zuordnunganzahl`, `keineloesung`, `parallelzu`, dazu `urteil` und `frei`.
+
+Regeln, die die Prüfung in 8.4 erzwingt: Zahlenpaar (x; y), Schnittpunkt S(x|y), kein L = {…}. Auf F hat jede Aufgabe ein Bild oder eine Wertetabelle, rechnet mit natürlichen Zahlen und hat keine Umformungskette. Auf G gibt es keine Brüche, mindestens 3 von 6 Aufgaben haben ein Bild. In 4.3 bis 4.5 haben ab G mindestens 2 von 6 Aufgaben je Stufe eine Punktprobe. Höchstens 3 Antworten auf F und G, 4 auf M, 5 auf E. Eine Heftaufgabe beginnt mit „Im Heft:“ und steht nur auf M oder E.

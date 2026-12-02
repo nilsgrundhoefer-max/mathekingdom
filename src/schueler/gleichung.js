@@ -196,8 +196,10 @@ export function pruefeGleichung(a, e = {}) {
   e = e ?? {};
   const v = a.variable ?? 'x';
   const soll = lieszahl(a.loesung)?.q;
+  // Bei einem Gleichungssystem steht die Festlegung von x und y vor der Wahl des Systems (ADR 0071).
+  if (a.fuer && a.system) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
   for (const [i, t] of (a.vorab ?? []).entries()) { const r = pruefeVorab(t, e.vorab?.[i]); if (!r.richtig) return { ...r, teil: 'vorab', nr: i + 1 }; }
-  if (a.fuer) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
+  if (a.fuer && !a.system) { const r = pruefeWahl(a.fuer, e.fuer); if (!r.richtig) return { ...r, teil: 'fuer' }; }
   if (a.aufstellen) {
     const r = pruefeAufstellen(a.aufstellen, e.aufstellen);
     if (!r.richtig) return { ...r, teil: 'aufstellen' };

@@ -128,7 +128,7 @@ export function verfahren8() {
     const um = (m, b) => (n === 'F' ? G([[1, 'y'], [neg(m), 'x']], [[b, '']]) : n === 'E' && o.zwei ? G([[2, 'y']], [[mal(m, 2), 'x'], [mal(b, 2), '']]) : wahl([GS(neg(m), 1, b), G([[1, 'y'], [neg(m), 'x']], [[b, '']]), ...(n === 'G' ? [] : [GS(m, -1, neg(b))])]));
     const g1 = um(m1, b1), g2 = n === 'E' ? um(m2, b2) : y2;
     return { ...s, g1, g2, y1, y2, m1, b1, ans: ansK(y1, y2) }; };
-  const HK2 = (n, s) => H(n, n === 'F' ? 'Beide Gleichungen müssen mit y beginnen. Dann sind die rechten Seiten gleich viel wert.' : 'Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.', `Aus Gleichung (1) wird ${s.y1.text}.`, `Die neue Gleichung ist ${s.ans.ansatz}.`);
+  const HK2 = (n, s) => H(n, n === 'F' ? 'Beide Gleichungen müssen mit y beginnen. Dann sind die rechten Seiten gleich viel wert.' : 'Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.', n === 'F' ? 'Aus y − 3x = 2 wird y = 3x + 2.' : 'Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.', `Aus Gleichung (1) wird ${s.y1.text}. Die neue Gleichung ist ${s.ans.ansatz}.`);
   const kUmErgebnis = (n) => () => { const s = sysK2(n); return ergebnis(n, s, [`Aus Gleichung (1) wird ${s.y1.text}.`, `Setze gleich: ${s.ans.ansatz}`], HK2(n, s)); };
   const kUmLuecke = (n, bild) => () => { const s = sysK2(n);
     return lueckenGl(Z(`Gleichung (1) lautet ${s.g1.text}.`, 'Löse sie nach y auf.', 'Ergänze.'), s.m1, s.b1, [[-s.m1.z, 'gl-gegenoperation'], [s.b1.z, 'fkt-m-b-vertauscht']], [[s.m1.z, 'fkt-m-b-vertauscht']], H(n, 'Bringe das Glied mit x auf die andere Seite. Rechne dazu auf beiden Seiten gleich.', 'Aus y − 3x = 2 wird y = 3x + 2.', `Am Ende steht ${s.y1.text}.`), { ...(bild ? { bild: lbild(R(n), s.m1, s.b1) } : {}), nachweis: [GLEICHE(s.g1, s.y1)] }); };
@@ -201,7 +201,7 @@ export function verfahren8() {
   const sysN2 = (n, o = {}) => { const s = sysN(n === 'E' ? 'M' : n, { kv: n === 'M' || n === 'E' ? o.kv ?? [2, 3, -1, -2] : [1], b0: true }), y1 = s.g1, m = Q(s.m), b = Q(s.b);
     const g1 = n === 'F' ? G([[1, 'y'], [neg(m), 'x']], [[b, '']]) : wahl([GS(neg(m), 1, b), G([[1, 'y'], [neg(m), 'x']], [[b, '']]), ...(n === 'E' ? [GS(mal(m, 2), -2, mal(neg(b), 2)), G([[m, 'x'], [-1, 'y'], [b, '']], [[0, '']])] : [])]);
     return { ...s, g1, y1, m1: m, b1: b }; };
-  const HN2 = (n, s) => H(n, n === 'F' ? 'Gleichung (1) muss mit y beginnen. Schreibe dann ihre rechte Seite für y in Gleichung (2).' : 'Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.', `Aus Gleichung (1) wird ${s.y1.text}.`, `Die neue Gleichung ist ${s.ans.ansatz}.`);
+  const HN2 = (n, s) => H(n, n === 'F' ? 'Gleichung (1) muss mit y beginnen. Schreibe dann ihre rechte Seite für y in Gleichung (2).' : 'Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.', n === 'F' ? 'Aus y − 3x = 2 wird y = 3x + 2.' : 'Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.', `Aus Gleichung (1) wird ${s.y1.text}. Die neue Gleichung ist ${s.ans.ansatz}.`);
   const nUmErgebnis = (n) => () => { const s = sysN2(n); return ergebnis(n, s, [`Aus Gleichung (1) wird ${s.y1.text}.`, `Setze für y ein: ${s.ans.ansatz}`], HN2(n, s)); };
   const nAnsatz2 = (n, o = {}) => () => { const s = sysN2(n); return ansatzWahl(n, s, [`Aus Gleichung (1) wird ${s.y1.text}.`, nSatz(n), 'Kreuze die neue Gleichung an.'], HN2(n, s), { bild: o.bild ?? true }); };
   const nUmLuecke = (n, bild) => () => { const s = sysN2(n);

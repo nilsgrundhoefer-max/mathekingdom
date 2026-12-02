@@ -8,6 +8,31 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.87 vom 02.12.2026
+
+### Schüler
+
+- Klasse 8 hat ein viertes Kapitel: „Lineare Gleichungssysteme“. Du suchst das Zahlenpaar, das zwei Gleichungen zugleich löst.
+- Zuerst löst du mit Wertetabellen und am Bild: Die Lösung ist der Schnittpunkt der beiden Geraden.
+- Dann lernst du drei Rechenwege: das Gleichsetzungsverfahren, das Einsetzungsverfahren und das Additionsverfahren.
+- Die Lösung schreibst du als Zahlenpaar (x; y). Mit der Punktprobe prüfst du sie in beiden Gleichungen.
+- Du zeichnest jetzt auch zwei Geraden in ein Koordinatensystem und liest den Schnittpunkt ab.
+- Am Ende findest du heraus, ob ein Gleichungssystem keine Lösung, genau eine Lösung oder unendlich viele Lösungen hat.
+
+### Lehrkraft
+
+- Klasse 8 Kapitel 4 „Lineare Gleichungssysteme“ ist gebaut: 6 Meilensteine (4.1 bis 4.6), 12 Lernziele, 288 Aufgaben, 6 je Niveau. Alle Unterkapitel sind Pflicht ab M, haben aber Aufgaben auf allen vier Stufen.
+- Schreibweise: Die Gleichungen heißen (1) und (2), die Lösung ist das Zahlenpaar (x; y), der Schnittpunkt S(x|y). Die Mengenschreibweise L = {…} kommt nicht vor.
+- Stufen: F arbeitet immer mit Bild oder Wertetabelle, mit natürlichen Zahlen und fertigen Gleichungen der Form y = … G rechnet mit ganzen Zahlen. M formt erst um und löst Sachaufgaben. E rechnet mit Brüchen, ordnet Gleichungen wie 8x + 3y − 47 = 0, arbeitet mit Parametern, sucht Fehler und begründet.
+- Der geführte Weg hat vier Teile: Ansatz (die neue Gleichung mit einer Variablen), Umformungskette, zweite Variable, Zahlenpaar. Auf F entfällt die Kette, auf G wählt das Kind die Umformung aus einer Liste.
+- Die Punktprobe ist ein eigener Teil: fest in 4.2, in den drei Verfahren ab G bei mindestens 2 von 6 Aufgaben je Stufe.
+- Additionsverfahren: F und G addieren oder subtrahieren passende Gleichungen, M vervielfacht eine Gleichung, E beide oder ordnet erst. Ab M wählt das Kind in 4.5 auch selbst ein Verfahren.
+- Lösungsvielfalt: F und G entscheiden am Bild, M an Steigung und y-Achsenabschnitt (ab M heißen zwei gleiche Geraden „identisch“), E rechnet bis 0 = 5 oder 0 = 0 und bestimmt Parameter.
+- Sachaufgaben gibt es ab M: Das Kind wählt, wofür x und y stehen, dann das passende Gleichungssystem, und am Ende den Antwortsatz.
+- 24 Heftaufgaben, je Lernziel eine auf M und eine auf E. Der Auftrag beginnt mit „Im Heft:“, eingetippt wird ein Kontrollwert.
+- Acht neue Fehlvorstellungen beginnen mit `lgs-`, zum Beispiel „Zahlenpaar vertauscht“, „nur eine Variable berechnet“ und „ohne Klammer eingesetzt“.
+- In Koordinatensystemen weicht ein Geradenname jetzt auch den Zahlen an den Achsen aus.
+
 ## 0.86 vom 02.12.2026
 
 ### Schüler

@@ -94271,8 +94271,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Beide Gleichungen müssen mit y beginnen. Dann sind die rechten Seiten gleich viel wert.",
-    "beispiel": "Aus Gleichung (1) wird y = x + 2.",
-    "loesungsschritt": "Die neue Gleichung ist x + 2 = 2x."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 2. Die neue Gleichung ist x + 2 = 2x."
    },
    "bild": {
     "art": "gitter",
@@ -94551,8 +94551,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Beide Gleichungen müssen mit y beginnen. Dann sind die rechten Seiten gleich viel wert.",
-    "beispiel": "Aus Gleichung (1) wird y = x + 4.",
-    "loesungsschritt": "Die neue Gleichung ist x + 4 = 3x."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 4. Die neue Gleichung ist x + 4 = 3x."
    },
    "bild": {
     "art": "gitter",
@@ -94773,8 +94773,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.",
-    "beispiel": "Aus Gleichung (1) wird y = x + 1.",
-    "loesungsschritt": "Die neue Gleichung ist x + 1 = 3x − 5."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 1. Die neue Gleichung ist x + 1 = 3x − 5."
    },
    "nachweis": [
     {
@@ -94960,8 +94960,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.",
-    "beispiel": "Aus Gleichung (1) wird y = 3x − 1.",
-    "loesungsschritt": "Die neue Gleichung ist 3x − 1 = 4x − 3."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = 3x − 1. Die neue Gleichung ist 3x − 1 = 4x − 3."
    },
    "nachweis": [
     {
@@ -95165,8 +95165,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.",
-    "beispiel": "Aus Gleichung (1) wird y = 2x + 1.",
-    "loesungsschritt": "Die neue Gleichung ist 2x + 1 = 3x + 3."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = 2x + 1. Die neue Gleichung ist 2x + 1 = 3x + 3."
    },
    "nachweis": [
     {
@@ -95244,7 +95244,7 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.",
-    "loesungsschritt": "Die neue Gleichung ist 4x + 12 = 3x + 9."
+    "loesungsschritt": "Aus Gleichung (1) wird y = 4x + 12. Die neue Gleichung ist 4x + 12 = 3x + 9."
    },
    "nachweis": [
     {
@@ -95464,7 +95464,7 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst jede Gleichung nach y auf. Setze dann die rechten Seiten gleich.",
-    "loesungsschritt": "Die neue Gleichung ist −x − 3 = 3x + 9."
+    "loesungsschritt": "Aus Gleichung (1) wird y = −x − 3. Die neue Gleichung ist −x − 3 = 3x + 9."
    },
    "nachweis": [
     {
@@ -98394,8 +98394,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Gleichung (1) muss mit y beginnen. Schreibe dann ihre rechte Seite für y in Gleichung (2).",
-    "beispiel": "Aus Gleichung (1) wird y = x + 1.",
-    "loesungsschritt": "Die neue Gleichung ist x + (x + 1) = 3."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 1. Die neue Gleichung ist x + (x + 1) = 3."
    },
    "bild": {
     "art": "gitter",
@@ -98571,8 +98571,8 @@
    ],
    "hilfen": {
     "tipp": "Gleichung (1) muss mit y beginnen. Schreibe dann ihre rechte Seite für y in Gleichung (2).",
-    "beispiel": "Aus Gleichung (1) wird y = x + 4.",
-    "loesungsschritt": "Die neue Gleichung ist x + (x + 4) = 8."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 4. Die neue Gleichung ist x + (x + 4) = 8."
    },
    "bild": {
     "art": "gitter",
@@ -98765,8 +98765,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Gleichung (1) muss mit y beginnen. Schreibe dann ihre rechte Seite für y in Gleichung (2).",
-    "beispiel": "Aus Gleichung (1) wird y = x + 4.",
-    "loesungsschritt": "Die neue Gleichung ist x + (x + 4) = 8."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x + 4. Die neue Gleichung ist x + (x + 4) = 8."
    },
    "bild": {
     "art": "gitter",
@@ -98989,8 +98989,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "beispiel": "Aus Gleichung (1) wird y = 2x + 1.",
-    "loesungsschritt": "Die neue Gleichung ist 2x + (2x + 1) = −7."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = 2x + 1. Die neue Gleichung ist 2x + (2x + 1) = −7."
    },
    "nachweis": [
     {
@@ -99213,8 +99213,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "beispiel": "Aus Gleichung (1) wird y = −2x − 1.",
-    "loesungsschritt": "Die neue Gleichung ist 3x + (−2x − 1) = −3."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = −2x − 1. Die neue Gleichung ist 3x + (−2x − 1) = −3."
    },
    "nachweis": [
     {
@@ -99270,8 +99270,8 @@
    ],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "beispiel": "Aus Gleichung (1) wird y = x − 3.",
-    "loesungsschritt": "Die neue Gleichung ist 4x + (x − 3) = −13."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = x − 3. Die neue Gleichung ist 4x + (x − 3) = −13."
    },
    "bild": {
     "art": "gitter",
@@ -99420,8 +99420,8 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "beispiel": "Aus Gleichung (1) wird y = 2x + 1.",
-    "loesungsschritt": "Die neue Gleichung ist 2x + (2x + 1) = −15."
+    "beispiel": "Aus y − 3x = 2 wird y = 3x + 2. Aus x + y = 5 wird y = −x + 5.",
+    "loesungsschritt": "Aus Gleichung (1) wird y = 2x + 1. Die neue Gleichung ist 2x + (2x + 1) = −15."
    },
    "nachweis": [
     {
@@ -99508,7 +99508,7 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "loesungsschritt": "Die neue Gleichung ist −2x + 2 · (−x + 5) = −10."
+    "loesungsschritt": "Aus Gleichung (1) wird y = −x + 5. Die neue Gleichung ist −2x + 2 · (−x + 5) = −10."
    },
    "nachweis": [
     {
@@ -99741,7 +99741,7 @@
    "typischeFehler": [],
    "hilfen": {
     "tipp": "Löse zuerst Gleichung (1) nach y auf. Setze den Term dann in Klammern in Gleichung (2) ein.",
-    "loesungsschritt": "Die neue Gleichung ist 4x + 2 · (2x − 4) = 8."
+    "loesungsschritt": "Aus Gleichung (1) wird y = 2x − 4. Die neue Gleichung ist 4x + 2 · (2x − 4) = 8."
    },
    "nachweis": [
     {
@@ -105101,7 +105101,7 @@
       "achsen": true,
       "linien": [
        {
-        "n": "g",
+        "n": "g, h",
         "a": [
          0,
          0
@@ -105168,7 +105168,7 @@
     "achsen": true,
     "linien": [
      {
-      "n": "g",
+      "n": "g, h",
       "a": [
        0,
        4
@@ -105297,7 +105297,7 @@
       "achsen": true,
       "linien": [
        {
-        "n": "g",
+        "n": "g, h",
         "a": [
          0,
          2
@@ -105664,7 +105664,7 @@
     ],
     "linien": [
      {
-      "n": "g",
+      "n": "g, h",
       "a": [
        -4,
        4

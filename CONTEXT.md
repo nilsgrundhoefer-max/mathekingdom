@@ -540,6 +540,25 @@ _Avoid_: Lösungsweg (allgemein), Äquivalenzkette
 Der Teil einer Gleichungsaufgabe, in dem der Schüler die Lösung in die linke und die rechte Seite der **Ausgangsgleichung** einsetzt und beide Werte angibt. Die Probe in einer umgeformten Zeile zählt nicht.
 _Avoid_: Kontrolle, Gegenprobe
 
+**Lineares Gleichungssystem**:
+Zwei lineare Gleichungen mit den Variablen x und y, die zugleich gelten sollen (Klasse 8 Kapitel 4). Sie heißen (1) und (2) und stehen untereinander. Die Lösung ist ein **Zahlenpaar**. Kurz: Gleichungssystem.
+_Avoid_: LGS (vor Kindern), Gleichungspaar
+
+**Zahlenpaar**:
+Die Lösung einer Gleichung mit zwei Variablen oder eines **linearen Gleichungssystems**, geschrieben (x; y) mit Strichpunkt, erst x, dann y. Im Bild ist es der Schnittpunkt S(x|y) der beiden Geraden. Die Mengenschreibweise L = {…} kommt nicht vor.
+_Avoid_: Lösungsmenge, Lösungstupel, Wertepaar (das ist eine Spalte der Wertetabelle)
+
+**Ansatz**:
+Der erste Teil des geführten Wegs bei einem Gleichungssystem: die neue Gleichung mit nur noch einer Variablen, die nach dem Gleichsetzen, Einsetzen oder Addieren entsteht. Sie ist die erste Zeile der **Umformungskette**. Jede gleichwertige Gleichung zählt, auch ein Vielfaches.
+_Avoid_: Startgleichung
+
+**Punktprobe (Gleichungssystem)**:
+Der Teil einer Aufgabe zum Gleichungssystem, in dem der Schüler das **Zahlenpaar** in beide Gleichungen einsetzt und je zwei Werte angibt. Sie ist ein eigener Teil neben dem Zahlenpaar. Die **Probe** aus Klasse 7 prüft dagegen eine Gleichung mit einer Variablen.
+
+**Lösungsvielfalt**:
+Die Frage, wie viele Lösungen ein Gleichungssystem hat. Es heißt immer „keine Lösung“ (parallele Geraden, beim Rechnen 0 = 5), „genau eine Lösung“ (ein Schnittpunkt) und „unendlich viele Lösungen“ (dieselbe Gerade, beim Rechnen 0 = 0). Zwei gleiche Geraden heißen ab M „identisch“, auf F und G „dieselbe Gerade“.
+_Avoid_: unlösbar, eindeutig lösbar, Lösbarkeit, deckungsgleich
+
 **Antwortsatz**:
 Ein Satz, der die Frage einer Sachaufgabe beantwortet. Er nennt die Lösung oder eine Zahl, die aus ihr folgt, mit ihrer Bedeutung und Einheit. In Klasse 7 Kapitel 4 wählt der Schüler ihn aus mehreren Sätzen.
 _Avoid_: Ergebnissatz

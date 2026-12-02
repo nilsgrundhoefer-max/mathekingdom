@@ -105,6 +105,12 @@ function beschriftungsplan(g, m) {
   if (g.achsen || g.skala) strecken.push({ a: P([g.skala ? 0 : r.x0, 0]), b: P([r.x1, 0]) }, { a: P([0, g.skala ? 0 : r.y0]), b: P([0, r.y1]) });
   if (g.zentrum) { marken.push(P(g.zentrum)); belegt.push(kasten(X(g.zentrum[0] + 0.32), Y(g.zentrum[1] + 0.3), 'Z')); }
   for (const t of g.texte ?? []) belegt.push(kasten(X(t.x), Y(t.y), t.t));
+  // Klasse 8 Kapitel 4 (ADR 0071): Auch die Zahlen an den Achsen halten Namen fern, sonst steht ein Geradenname auf einer Zahl.
+  if (g.achsen && !g.skala) {
+    const jede = Math.max(g.b, g.h) > 16 ? 2 : 1, zahl = (n) => String(n).replace('-', '−');
+    for (let x = r.x0; x <= r.x1; x++) if (x % jede === 0 && x !== 0) belegt.push(kasten(X(x), Y(0) + 12, zahl(x)));
+    for (let y = r.y0; y <= r.y1; y++) if (y % jede === 0 && y !== 0) { const t = zahl(y); belegt.push(kasten(X(0) - 7 - (5 + 9.5 * t.length) / 2, Y(y), t)); }
+  }
   // Klasse 8 Kapitel 3 (ADR 0070): Die Maße am Steigungsdreieck und seine beiden Seiten halten Namen fern.
   for (const d of g.dreiecke ?? []) {
     const o = dreieckOrte(d);
