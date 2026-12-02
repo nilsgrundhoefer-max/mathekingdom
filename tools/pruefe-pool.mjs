@@ -19,6 +19,7 @@ import { pruefeGleichungAufgabe, glGleichungen, gleichungHatBild } from './pruef
 import { pruefeFunktion8Aufgabe, f8Gleichungen, funktion8HatBild } from './pruefe-funktionen8.mjs';
 import { pruefeLgs8Aufgabe, lgs8Gleichungen, lgs8HatBild } from './pruefe-lgs8.mjs';
 import { pruefeZins8Aufgabe, zins8Gleichungen, zins8HatBild } from './pruefe-zinsen8.mjs';
+import { pruefePrisma8Aufgabe, istPrisma8Lernziel } from './pruefe-prismen8.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -121,6 +122,8 @@ let lgs8Modus = false;
 // Klasse 8, Kapitel 5 (ADR 0072): Prozente und Zinsen. Sprache, Bankjahr und Zinseszinsen prüft tools/pruefe-zinsen8.mjs mit dem Prüfer der Klasse 7.
 const istZins8Lernziel = (id) => id.startsWith('8.5.');
 let zins8Modus = false;
+// Klasse 8, Kapitel 6 (ADR 0076): Prismen. tools/pruefe-prismen8.mjs faltet jedes Netz nach und rechnet Bilder und Formeln selbst aus.
+let prisma8Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -174,7 +177,7 @@ function gleichungenIn(text) {
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
   if (zins8Modus) return zins8Gleichungen(text);
-  if (quaderModus || flaechen6Modus || flaechen8Modus) return qGleichungen(text);
+  if (quaderModus || flaechen6Modus || flaechen8Modus || prisma8Modus) return qGleichungen(text);
   if (zuordnungModus) return zGleichungen(text);
   // Kapitel 8: Brüche, Prozent und Grad („3⁄20 = 15 %“, „50 · 3,6° = 180°“).
   if (datenModus) return bGleichungen(String(text).replace(/°/g, ''));
@@ -290,7 +293,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2415,6 +2418,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   funktion8Modus = istFunktion8Lernziel(a.lernziel);
   lgs8Modus = istLgs8Lernziel(a.lernziel);
   zins8Modus = istZins8Lernziel(a.lernziel);
+  prisma8Modus = istPrisma8Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2454,6 +2458,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (lgs8Modus) {
     for (const x of pruefeLgs8Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     lgs8Modus = false;
+    if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
+    if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
+    continue;
+  }
+  if (prisma8Modus) {
+    for (const x of pruefePrisma8Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    prisma8Modus = false;
     if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
     if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
     continue;
@@ -2587,6 +2598,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   funktion8Modus = k.id === '8.3';
   lgs8Modus = k.id === '8.4';
   zins8Modus = k.id === '8.5';
+  prisma8Modus = k.id === '8.6';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2620,6 +2632,7 @@ flaechen8Modus = false;
 funktion8Modus = false;
 lgs8Modus = false;
 zins8Modus = false;
+prisma8Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

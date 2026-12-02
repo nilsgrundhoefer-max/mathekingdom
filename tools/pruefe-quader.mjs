@@ -15,6 +15,12 @@ const faktorVon = (e) => EINHEITEN[e][1];
 const NAMEN = { mm: 'Millimeter', cm: 'Zentimeter', dm: 'Dezimeter', m: 'Meter', 'mm²': 'Quadratmillimeter', 'cm²': 'Quadratzentimeter', 'dm²': 'Quadratdezimeter', 'm²': 'Quadratmeter',
   'mm³': 'Kubikmillimeter', 'cm³': 'Kubikzentimeter', 'dm³': 'Kubikdezimeter', 'm³': 'Kubikmeter', ml: 'Milliliter', l: 'Liter', hl: 'Hektoliter' };
 
+// Erweiterung für Kapitel, die auf diesem Prüfer aufbauen (Klasse 8, Kapitel 6 „Prismen“, tools/pruefe-prismen8.mjs):
+// { bildWert(b, was), bildMaengel(b, niveau), bildAtome(b), format(a, fv), nachweis(e, hilfe), wahlArten: [], ohneBild(a) }.
+let ERW = null;
+const bildM = (b, niveau) => ERW?.bildMaengel?.(b, niveau) ?? quaderBildMaengel(b, niveau);
+const bildW = (b, was) => ERW?.bildWert?.(b, was) ?? bildWert(b, was);
+
 // ---------- Rechnen mit Brüchen und Dimension ----------
 const ggT = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; };
 const W = (z, n = 1, dim = 0) => { if (n < 0) { z = -z; n = -n; } const g = ggT(z, n); return { z: z / g, n: n / g, dim }; };
@@ -36,6 +42,7 @@ const zahlWert = (t) => { const [g, k = ''] = t.replace(/ /g, '').split(','); r
 const groesseWert = (zahl, einheit) => (einheit ? mal(zahlWert(zahl), W(faktorVon(einheit), 1, dimVon(einheit))) : zahlWert(zahl));
 
 // Rechnet einen Ausdruck wie „2 · (20 cm² + 10 cm²)“ oder „2 dm³ 500 cm³“ aus. null, wenn er sich nicht lesen lässt.
+export { W, gleich, kleiner, mal, plus, durch, zehntel, atome, dimVon, faktorVon, lies, glatt };
 export function qRechne(text) {
   const t = lies(text).trim().match(new RegExp(`${NUM}|${UNIT}|[+−·:()]|\\S+`, 'g')) ?? [];
   let i = 0;
@@ -175,6 +182,7 @@ function bildAtome(b) {
   for (const x of b.masse ?? []) liste.push(...atome(x.t));
   for (const f of b.flaechen ?? []) if (f.n != null) liste.push(...atome(String(f.n)));
   if (b.titel) liste.push(...atome(b.titel));
+  liste.push(...(ERW?.bildAtome?.(b) ?? []));
   if (b.art === 'einheitentafel') { const n = Number(b.werte.map((x) => x ?? 0).join('')); liste.push(W(n), W(n * faktorVon(b.gruppen[1].name), 1, 3)); }
   return liste;
 }
@@ -244,7 +252,7 @@ function formatMaengel(a, fv) {
       if (o.fehlvorstellung && !(o.fehlvorstellung in fv)) m.push(`unbekannte Fehlvorstellung ${o.fehlvorstellung}`);
       if (o.richtig && o.fehlvorstellung) m.push('richtige Antwort mit Fehlvorstellung');
       if (o.richtig) for (const g of qGleichungen(o.text)) if (!g.ok) m.push(`Gleichung in der richtigen Antwort stimmt nicht: ${g.ganz}`);
-      if (o.bild) m.push(...quaderBildMaengel(o.bild, a.niveau).map((x) => `Bildkarte ${o.text}: ${x}`));
+      if (o.bild) m.push(...bildM(o.bild, a.niveau).map((x) => `Bildkarte ${o.text}: ${x}`));
     }
     if (a.optionen.some((o) => o.bild) && (!a.optionen.every((o) => o.bild) || a.optionen.some((o, i) => o.text !== 'ABCDE'[i]))) m.push('Bildkarten: jede Antwort hat ein Bild und heißt A, B, C …');
   } else if (a.format === 'luecken' || a.format === 'tabelle') {
@@ -261,7 +269,7 @@ function formatMaengel(a, fv) {
     if (!Array.isArray(a.karten) || !Array.isArray(a.loesung) || [...a.karten].sort().join('|') !== [...a.loesung].sort().join('|')) m.push('Ordnen: Karten und Lösung passen nicht zusammen');
     else if (a.karten.join('|') === a.loesung.join('|')) m.push('Ordnen: Die Karten liegen schon richtig');
     if ((a.loesung?.length ?? 0) < 3 || a.loesung.length > 5) m.push('Ordnen: drei bis fünf Karten');
-  } else m.push(`Format ${a.format} gibt es in diesem Kapitel nicht`);
+  } else { const x = ERW?.format?.(a, fv); if (x) m.push(...x); else m.push(`Format ${a.format} gibt es in diesem Kapitel nicht`); }
   return m;
 }
 // Einheitentafel zum Eintragen (F, G): zwei benachbarte Volumeneinheiten mit je drei Spalten, eine Ziffer je Feld.
@@ -337,7 +345,7 @@ function nachweisMaengel(a) {
         break;
       }
       case 'bild': {
-        const soll = bildWert(a.bild, e.was), w = wertAus(e.wert);
+        const soll = bildW(e.karte != null ? a.optionen?.[e.karte]?.bild : a.bild, e.was), w = wertAus(e.wert);
         if (!soll) m.push(`Nachweis Bild: Das Bild zeigt kein(e) ${e.was}`);
         else if (!gleich(soll, w)) m.push(`Nachweis Bild: ${e.was} im Bild ist nicht ${e.wert}`);
         ergebnis(w); for (const x of atome(String(e.wert))) merke(x); for (const z of zahlenIn(String(e.wert))) zahlen.add(z);
@@ -354,7 +362,7 @@ function nachweisMaengel(a) {
         for (const z of [e.anzahl, ...(e.kanten ?? []), e.min, e.max]) if (z != null) { zahlen.add(z); ergebnis(W(z)); }
         break;
       }
-      default: m.push(`Nachweis: unbekannte Art ${e.art}`);
+      default: if (!ERW?.nachweis?.(e, { a, m, ergebnis, merke, kennt, zahlen, bekannt })) m.push(`Nachweis: unbekannte Art ${e.art}`);
     }
   }
   const von = (art) => n.filter((e) => e?.art === art);
@@ -380,7 +388,7 @@ function nachweisMaengel(a) {
     else for (let i = 1; i < werte.length; i++) if (!(o.richtung === 'ab' ? kleiner(werte[i], werte[i - 1]) : kleiner(werte[i - 1], werte[i]))) m.push(`Ordnen: ${a.loesung[i - 1]} und ${a.loesung[i]} stehen falsch herum oder sind gleich`);
     if (o && !new RegExp(o.richtung === 'ab' ? 'größten' : 'kleinsten').test(a.text)) m.push('Ordnen: Der Text nennt die Richtung nicht');
   } else if (a.format === 'auswahl') {
-    const wahlArten = ['wert', 'urteil', 'vergleich', 'extrem', 'einheitenart', 'karten', 'frei'].filter((x) => arten.has(x));
+    const wahlArten = ['wert', 'urteil', 'vergleich', 'extrem', 'einheitenart', 'karten', 'frei', ...(ERW?.wahlArten ?? [])].filter((x) => arten.has(x));
     if (!wahlArten.length) m.push('Nachweis: Für die Auswahl fehlt ein Nachweis (Wert, Urteil, Vergleich, Extrem, Einheitenart, Karten oder frei)');
     const soll = (regel, name) => a.optionen.forEach((o) => { const r = regel(o); if (r == null) m.push(`${name}: Antwort „${glatt(o.text)}“ lässt sich nicht prüfen`); else if (r !== o.richtig) m.push(`${name}: Antwort „${glatt(o.text)}“ ist falsch eingestuft`); });
     for (const e of von('wert')) { const w = wertAus(e.wert); if (!w) { m.push('Nachweis Wert: nicht lesbar'); continue; } if (!kennt(w)) m.push(`Nachweis Wert: ${e.wert} ergibt sich nicht aus der Aufgabe`);
@@ -400,7 +408,7 @@ function nachweisMaengel(a) {
     }
     for (const e of von('einheitenart')) soll((o) => { const d = dimVon(glatt(o.text)); return d == null ? null : d === DIM[e.groesse]; }, 'Einheitenart');
     for (const e of von('karten')) {
-      const werte = a.optionen.map((o) => bildWert(o.bild, e.was));
+      const werte = a.optionen.map((o) => bildW(o.bild, e.was));
       if (werte.some((w) => !w)) { m.push(`Karten: Ein Bild zeigt kein(e) ${e.was}`); continue; }
       const ziel = e.regel === 'gleich' ? W(e.wert) : werte.reduce((p, w) => (p == null || (e.regel === 'min' ? kleiner(w, p) : kleiner(p, w)) ? w : p), null);
       if (werte.filter((w) => gleich(w, ziel)).length !== 1) { m.push('Karten: nicht eindeutig'); continue; }
@@ -414,20 +422,24 @@ function nachweisMaengel(a) {
       if (!/Beurteile|Kreuze die Erklärung/.test(a.text)) m.push('Urteil: Der Auftrag heißt „Beurteile …“');
     }
     // Die richtige Antwort nennt nur Werte, die sich aus der Aufgabe ergeben (außer wenn die Antworten selbst die Werte sind).
-    if (!['wert', 'extrem', 'einheitenart', 'karten'].some((x) => arten.has(x))) for (const o of a.optionen.filter((x) => x.richtig)) for (const w of operanden(o.text)) if (!kennt(w, false)) { m.push(`richtige Antwort nennt einen Wert, der sich nicht aus dem Nachweis ergibt („${glatt(o.text).slice(0, 60)}“)`); break; }
+    if (!['wert', 'extrem', 'einheitenart', 'karten', ...(ERW?.wahlArten ?? [])].some((x) => arten.has(x))) for (const o of a.optionen.filter((x) => x.richtig)) for (const w of operanden(o.text)) if (!kennt(w, false)) { m.push(`richtige Antwort nennt einen Wert, der sich nicht aus dem Nachweis ergibt („${glatt(o.text).slice(0, 60)}“)`); break; }
   }
   return m;
 }
 
 // ---------- Eine Aufgabe ----------
-export function pruefeQuaderAufgabe(a, fehlvorstellungen) {
+export function pruefeQuaderAufgabe(a, fehlvorstellungen, erweiterung = null) {
+  ERW = erweiterung;
+  try { return pruefe(a, fehlvorstellungen); } finally { ERW = null; }
+}
+function pruefe(a, fehlvorstellungen) {
   const m = [];
   const f = formatMaengel(a, fehlvorstellungen);
   m.push(...f);
   if (f.some((x) => /^Format|Größenart/.test(x))) return m;
   m.push(...sprachMaengel(a));
-  if (a.bild) m.push(...quaderBildMaengel(a.bild, a.niveau).map((x) => `Bild: ${x}`));
-  if (a.tippBild && (a.tippBild.art !== 'einheitentafel' || a.niveau !== 'G' || quaderBildMaengel(a.tippBild, a.niveau).length)) m.push('Bild im Tipp: nur die Einheitentafel auf G');
+  if (a.bild) m.push(...bildM(a.bild, a.niveau).map((x) => `Bild: ${x}`));
+  if (a.tippBild && !ERW?.tippBild?.(a) && (a.tippBild.art !== 'einheitentafel' || a.niveau !== 'G' || quaderBildMaengel(a.tippBild, a.niveau).length)) m.push('Bild im Tipp: nur die Einheitentafel auf G');
   if (a.bild && a.optionen?.some((o) => o.bild)) m.push('Bildkarten brauchen kein weiteres Bild');
   m.push(...nachweisMaengel(a));
   return m;

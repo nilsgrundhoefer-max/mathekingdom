@@ -15,6 +15,12 @@
 //      masse?: [{ von: [x, y, z], bis: [x, y, z], t, seite?: 'oben' | 'unten' | 'links' | 'rechts' | 'schraeg' | 'schraeg-links' }] }
 // b: { art: 'netz', flaechen: [{ ecken: [[x, y]], n?, farbe? }], kreise?: [{ m, r, n? }], sektoren?: [{ m, r, von, bis, n? }], titel? }  (Einheit Kästchen)
 // b: { art: 'risse', risse: [{ n, b, h, zellen: [[x, y]], zahlen?: [[x, y, z]] }] }  (Kästchen, x nach rechts, y nach oben)
+// Klasse 8, Kapitel 6 (ADR 0076): Prisma mit beliebiger Grundfläche.
+// b: { art: 'koerper', form: 'prisma', grund: [[u, v]] (Ecken der Grundfläche gegen den Uhrzeigersinn), h (Körperhöhe), liegend?: false,
+//      karo?: true (Kästchen auf der Grundfläche vorn), hoehen?: [{ von: [u, v], bis: [u, v], t?, seite?: 'links' | 'rechts' }] (gestrichelt, rechter Winkel bei `bis`),
+//      masse?: [{ von, bis, t, innen?: true }] }
+// Liegend (Standard) steht die Grundfläche vorn in wahrer Größe, die Körperhöhe läuft nach hinten. Stehend liegt sie unten.
+// Die Ecken heißen an der ersten Grundfläche A, B, C …, an der zweiten geht das Alphabet weiter.
 import { gluecksradSvg } from './zufallsbilder.js';
 import { h, s } from './dom.js';
 import { gitterSvg } from './geobilder.js';
@@ -36,12 +42,18 @@ function ring(n, r, dreh, ebene, verschoben) {
   return p;
 }
 export function eckigerKoerper(b) {
-  const punkte = new Map(), flaechen = [];
+  const punkte = new Map(), flaechen = [], aussen = [];
   const setze = (liste, start) => liste.map((p, i) => { const n = BUCHSTABEN[start + i]; punkte.set(n, p); return n; });
   if (b.form === 'quader') {
     const { a, b: t, c } = b;
     const unten = setze([[0, 0, 0], [a, 0, 0], [a, t, 0], [0, t, 0]], 0), oben = setze([[0, 0, c], [a, 0, c], [a, t, c], [0, t, c]], 4);
     flaechen.push(unten, oben, ...unten.map((x, i) => [x, unten[(i + 1) % 4], oben[(i + 1) % 4], oben[i]]));
+  } else if (b.form === 'prisma' && b.grund) {
+    const n = b.grund.length, liegend = b.liegend !== false, P3 = ([u, v], t) => (liegend ? [u, t, v] : [u, v, t]);
+    const unten = setze(b.grund.map((p) => P3(p, 0)), 0), oben = setze(b.grund.map((p) => P3(p, b.h)), n);
+    flaechen.push(unten, oben, ...unten.map((x, i) => [x, unten[(i + 1) % n], oben[(i + 1) % n], oben[i]]));
+    // Die Grundfläche darf eine Einbuchtung haben: Die Richtung nach außen folgt aus dem Umlaufsinn, nicht aus dem Mittelpunkt.
+    aussen.push(liegend ? [0, -1, 0] : [0, 0, -1], liegend ? [0, 1, 0] : [0, 0, 1], ...b.grund.map((p, i) => { const r = b.grund[(i + 1) % n], du = r[0] - p[0], dv = r[1] - p[1]; return liegend ? [dv, 0, -du] : [dv, -du, 0]; }));
   } else if (b.form === 'prisma') {
     const liegend = Boolean(b.liegend), e = liegend ? 'xz' : 'xy';
     const unten = setze(ring(b.n, b.r, b.dreh ?? 0, e, 0), 0), oben = setze(ring(b.n, b.r, b.dreh ?? 0, e, b.h), b.n);
@@ -53,7 +65,7 @@ export function eckigerKoerper(b) {
   } else return null;
   const kanten = [];
   for (const f of flaechen) f.forEach((x, i) => { const y = f[(i + 1) % f.length]; if (!kanten.some(([p, q]) => (p === x && q === y) || (p === y && q === x))) kanten.push([x, y]); });
-  return { punkte, flaechen, kanten };
+  return { punkte, flaechen, kanten, ...(aussen.length ? { aussen } : {}) };
 }
 const minus = (p, q) => [p[0] - q[0], p[1] - q[1], p[2] - q[2]];
 const kreuz = (u, v) => [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
@@ -61,14 +73,17 @@ const skal = (u, v) => u[0] * v[0] + u[1] * v[1] + u[2] * v[2];
 const mitte3 = (liste) => liste.reduce((s, p) => [s[0] + p[0] / liste.length, s[1] + p[1] / liste.length, s[2] + p[2] / liste.length], [0, 0, 0]);
 // Blickrichtung des Schrägbilds: Ein Punkt weiter hinten (größeres y) liegt im Bild weiter rechts und oben.
 const blick = (q) => [-q, 1, -q];
+// Normale der Fläche i nach außen.
+function normale(k, i, m = mitte3([...k.punkte.values()])) {
+  if (k.aussen) return k.aussen[i];
+  const p = k.flaechen[i].map((n) => k.punkte.get(n));
+  let nv = kreuz(minus(p[1], p[0]), minus(p[2], p[0]));
+  if (skal(nv, minus(mitte3(p), m)) < 0) nv = nv.map((x) => -x);
+  return nv;
+}
 export function sichtbarkeit(k, q = TIEFE) {
   const m = mitte3([...k.punkte.values()]);
-  const sicht = k.flaechen.map((f) => {
-    const p = f.map((n) => k.punkte.get(n));
-    let nv = kreuz(minus(p[1], p[0]), minus(p[2], p[0]));
-    if (skal(nv, minus(mitte3(p), m)) < 0) nv = nv.map((x) => -x);
-    return skal(nv, blick(q)) < -1e-9;
-  });
+  const sicht = k.flaechen.map((f, i) => skal(normale(k, i, m), blick(q)) < -1e-9);
   const verdeckt = k.kanten.map(([x, y]) => !k.flaechen.some((f, i) => sicht[i] && f.includes(x) && f.includes(y) && Math.abs(f.indexOf(x) - f.indexOf(y)) % (f.length - 1) <= 1 && (Math.abs(f.indexOf(x) - f.indexOf(y)) === 1 || Math.abs(f.indexOf(x) - f.indexOf(y)) === f.length - 1)));
   const sichtbarePunkte = new Set(k.kanten.filter((_, i) => !verdeckt[i]).flat());
   return { flaechen: sicht, kanten: verdeckt, verdeckteEcken: [...k.punkte.keys()].filter((n) => !sichtbarePunkte.has(n)) };
@@ -103,7 +118,7 @@ function eckigBild(b) {
   k.flaechen.forEach((f, i) => {
     if (!sicht.flaechen[i] && !markFl(f)) return;
     const p = f.map((n) => k.punkte.get(n));
-    let nv = kreuz(minus(p[1], p[0]), minus(p[2], p[0])); if (skal(nv, minus(mitte3(p), mc)) < 0) nv = nv.map((x) => -x);
+    const nv = normale(k, i, mc);
     const l = Math.hypot(...nv);
     svg.append(s('path', { d: pfad(m, p.map(P)), class: `flaeche ton-${TON(nv.map((x) => x / l))}${markFl(f) ? ' markiert' : ''}${sicht.flaechen[i] ? '' : ' hinten'}` }));
   });
@@ -154,10 +169,44 @@ function festerName(m, p, n) {
   const w = rad(QUADERNAMEN[n]), x = m.X(p[0]) + 14 * Math.cos(w), y = m.Y(p[1]) - 14 * Math.sin(w);
   return s('text', { x: Z(x), y: Z(y + 5.5), 'text-anchor': 'middle', class: 'punktname' }, n);
 }
-function massText(m, p, r, c2, t) {
+// Klasse 8, Kapitel 6: Ein Maß an einer Kante der Grundfläche steht außen an dieser Fläche (nicht außen am ganzen Körper),
+// sonst rutscht es bei einer schrägen Seite auf die falsche Seite der Kante.
+function flaechenMitte(k, P, ms) {
+  const n = k.punkte.size / 2, namen = [...k.punkte.keys()], i = namen.indexOf(ms.von), j = namen.indexOf(ms.bis);
+  const gruppe = i < n && j < n ? namen.slice(0, n) : i >= n && j >= n ? namen.slice(n) : [ms.von, ms.bis, namen[(i + n) % (2 * n)], namen[(j + n) % (2 * n)]];
+  // Eine Kante nach hinten: außen ist, was vom ganzen Körper wegzeigt.
+  const punkte = (i < n) === (j < n) ? gruppe.map((x) => k.punkte.get(x)) : [...k.punkte.values()];
+  const p2 = punkte.map(P);
+  return [p2.reduce((a, p) => a + p[0], 0) / p2.length, p2.reduce((a, p) => a + p[1], 0) / p2.length];
+}
+let karoNr = 0;
+function karoVorn(m, b) {
+  const us = b.grund.map((p) => p[0]), vs = b.grund.map((p) => p[1]), id = `karo-${++karoNr}`;
+  const clip = s('clipPath', { id }, s('path', { d: pfad(m, b.grund) }));
+  const g = s('g', { 'clip-path': `url(#${id})` });
+  for (let u = Math.ceil(Math.min(...us)); u <= Math.max(...us); u++) g.append(s('line', { x1: m.X(u), y1: m.Y(Math.min(...vs)), x2: m.X(u), y2: m.Y(Math.max(...vs)), class: 'karo vorn' }));
+  for (let v = Math.ceil(Math.min(...vs)); v <= Math.max(...vs); v++) g.append(s('line', { x1: m.X(Math.min(...us)), y1: m.Y(v), x2: m.X(Math.max(...us)), y2: m.Y(v), class: 'karo vorn' }));
+  return [clip, g];
+}
+// Höhe in der Grundfläche: gestrichelt, mit dem Zeichen für den rechten Winkel am Fußpunkt.
+function hoeheImBild(m, b, P, hh) {
+  const liegend = b.liegend !== false, P2 = (p) => P(liegend ? [p[0], 0, p[1]] : [p[0], p[1], b.h]);
+  const a = P2(hh.von), f = P2(hh.bis), linien = [s('line', { x1: m.X(a[0]), y1: m.Y(a[1]), x2: m.X(f[0]), y2: m.Y(f[1]), class: 'hoehe' })];
+  if (hh.winkel !== false) {
+    // Zwei kurze Schenkel am Fußpunkt: einer zur Höhe hin, einer quer dazu (in der Grundfläche gedreht).
+    const d = [hh.von[0] - hh.bis[0], hh.von[1] - hh.bis[1]], l = Math.hypot(...d) || 1, e = [d[0] / l, d[1] / l], vz = hh.seite === 'links' ? -1 : 1, qv = [vz * e[1], -vz * e[0]], k = Math.min(0.35, l / 3);
+    const p1 = P2([hh.bis[0] + k * e[0], hh.bis[1] + k * e[1]]), p2 = P2([hh.bis[0] + k * e[0] + k * qv[0], hh.bis[1] + k * e[1] + k * qv[1]]), p3 = P2([hh.bis[0] + k * qv[0], hh.bis[1] + k * qv[1]]);
+    linien.push(s('path', { d: `M${m.X(p1[0])} ${m.Y(p1[1])} L${m.X(p2[0])} ${m.Y(p2[1])} L${m.X(p3[0])} ${m.Y(p3[1])}`, class: 'rechterwinkel' }));
+  }
+  if (!hh.t) return [linien, null];
+  const mx = (a[0] + f[0]) / 2, my = (a[1] + f[1]) / 2, breit = 6 + 4.3 * hh.t.length, vz = hh.seite === 'links' ? -1 : 1;
+  const senkrecht = Math.abs(a[0] - f[0]) < 1e-9;
+  return [linien, s('text', { x: Z(m.X(mx) + (senkrecht ? vz * (7 + breit / 2) : 0)), y: Z(m.Y(my) + (senkrecht ? 5 : vz * -9)), 'text-anchor': 'middle', class: 'masszahl' }, hh.t)];
+}
+function massText(m, p, r, c2, t, innen = false) {
   const mx = (p[0] + r[0]) / 2, my = (p[1] + r[1]) / 2, d = [r[0] - p[0], r[1] - p[1]], l = Math.hypot(...d) || 1;
   let nv = [-d[1] / l, d[0] / l];
-  if (nv[0] * (mx - c2[0]) + nv[1] * (my - c2[1]) < 0) nv = [-nv[0], -nv[1]];
+  if ((nv[0] * (mx - c2[0]) + nv[1] * (my - c2[1]) < 0) !== Boolean(innen)) nv = [-nv[0], -nv[1]];
   const breit = 6 + 4.3 * t.length, abst = 10 + Math.abs(nv[0]) * breit / 2 + Math.abs(nv[1]) * 7;
   return s('text', { x: Z(m.X(mx) + abst * nv[0]), y: Z(m.Y(my) - abst * nv[1] + 5), 'text-anchor': 'middle', class: 'masszahl' }, t);
 }
@@ -170,6 +219,81 @@ function vornePfeil(m, k, P) {
   const u = P([(x0 + x1) / 2, 0, 0]);
   const x = m.X(u[0]), y = m.Y(u[1]) + 8;
   return [s('path', { d: `M${x} ${y + 16} L${x} ${y + 2} M${x - 5} ${y + 8} L${x} ${y + 2} L${x + 5} ${y + 8}`, class: 'pfeil' }), s('text', { x: x + 8, y: y + 18, class: 'bildtext' }, 'vorne')];
+}
+
+// ---------- Prisma mit beliebiger Grundfläche (Klasse 8, Kapitel 6) ----------
+// Die Grundfläche darf Einbuchtungen haben (L- und T-Form). Deshalb wird jede Kante in Stücke geteilt und für jedes Stück geprüft,
+// ob eine Fläche davor liegt: Ein Sehstrahl vom Stück zum Betrachter trifft dann eine Fläche des Körpers.
+const EPS = 1e-7;
+function inVieleck(p, ecken) {
+  let innen = false;
+  for (let i = 0, j = ecken.length - 1; i < ecken.length; j = i++) {
+    const [xi, yi] = ecken[i], [xj, yj] = ecken[j];
+    if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) innen = !innen;
+  }
+  return innen;
+}
+// Liegt vor dem Punkt p (auf dem Weg zum Betrachter) eine Fläche des Körpers?
+export function verdecktImPrisma(k, p, q = TIEFE) {
+  const d = blick(q).map((x) => -x);
+  return k.flaechen.some((f, i) => {
+    const ecken = f.map((n) => k.punkte.get(n)), nv = k.aussen[i], nd = skal(nv, d);
+    if (Math.abs(nd) < EPS) return false;
+    const t = skal(nv, minus(ecken[0], p)) / nd;
+    if (t < 1e-4) return false;
+    const treffer = [p[0] + t * d[0], p[1] + t * d[1], p[2] + t * d[2]], weg = [0, 1, 2].reduce((a, j) => (Math.abs(nv[j]) > Math.abs(nv[a]) ? j : a), 0), zwei = (x) => x.filter((_, j) => j !== weg);
+    return inVieleck(zwei(treffer), ecken.map(zwei));
+  });
+}
+// Stücke jeder Kante mit dem Kennzeichen verdeckt: [{ kante: [x, y], von, bis (Anteile 0 bis 1), verdeckt }].
+export function kantenstuecke(k, q = TIEFE) {
+  const P = (p) => [p[0] + q * p[1], p[2] + q * p[1]], zwei = k.kanten.map(([x, y]) => [P(k.punkte.get(x)), P(k.punkte.get(y))]);
+  const schnitt = ([a, b], [c, e]) => { const r = [b[0] - a[0], b[1] - a[1]], s2 = [e[0] - c[0], e[1] - c[1]], n = r[0] * s2[1] - r[1] * s2[0]; if (Math.abs(n) < EPS) return null;
+    const t = ((c[0] - a[0]) * s2[1] - (c[1] - a[1]) * s2[0]) / n, u = ((c[0] - a[0]) * r[1] - (c[1] - a[1]) * r[0]) / n; return t > 1e-4 && t < 1 - 1e-4 && u > -1e-4 && u < 1 + 1e-4 ? t : null; };
+  const liste = [];
+  k.kanten.forEach(([x, y], i) => {
+    const teile = [0, 1, ...zwei.map((z, j) => (j === i ? null : schnitt(zwei[i], z))).filter((t) => t != null)].sort((a, b) => a - b).filter((t, j, l) => j === 0 || t - l[j - 1] > 1e-4);
+    const a = k.punkte.get(x), b = k.punkte.get(y);
+    for (let j = 0; j < teile.length - 1; j++) {
+      const t = (teile[j] + teile[j + 1]) / 2, verdeckt = verdecktImPrisma(k, [0, 1, 2].map((c) => a[c] + t * (b[c] - a[c])), q), letzt = liste.at(-1);
+      if (letzt && letzt.kante[0] === x && letzt.kante[1] === y && letzt.verdeckt === verdeckt) letzt.bis = teile[j + 1]; else liste.push({ kante: [x, y], von: teile[j], bis: teile[j + 1], verdeckt });
+    }
+  });
+  return liste;
+}
+function grundBild(b) {
+  const k = eckigerKoerper(b), q = b.tiefe ?? TIEFE, P = (p) => [p[0] + q * p[1], p[2] + q * p[1]], liegend = b.liegend !== false, n = b.grund.length;
+  const m = rahmen([...k.punkte.values()].map(P), b.masse?.length || b.namen ? { rand: 46 } : {});
+  const svg = svgVon(m, 'form-prisma', beschreibung(b)), mark = b.markiert ?? {};
+  const markFl = (f) => (mark.flaechen ?? []).some((g) => g.length === f.length && g.every((x) => f.includes(x)));
+  // Flächen von hinten nach vorn: zuerst die Seitenflächen, zuletzt die Fläche, vor der nichts liegen kann (liegend vorn, stehend oben).
+  const nah = (i) => { const p = b.grund[i - 2], r = b.grund[(i - 1) % n]; return liegend ? (p[0] + r[0] + p[1] + r[1]) / 2 : (p[0] + r[0] - p[1] - r[1]) / 2; };
+  const seiten = k.flaechen.map((_, i) => i).filter((i) => i >= 2 && (skal(k.aussen[i], blick(q)) < -1e-9 || markFl(k.flaechen[i]))).sort((i, j) => nah(i) - nah(j));
+  const zuletzt = liegend ? 0 : 1, hinten = liegend ? 1 : 0;
+  for (const i of [...(markFl(k.flaechen[hinten]) ? [hinten] : []), ...seiten, zuletzt]) {
+    const f = k.flaechen[i], nv = k.aussen[i], l = Math.hypot(...nv), sichtbar = skal(nv, blick(q)) < -1e-9;
+    svg.append(s('path', { d: pfad(m, f.map((x) => P(k.punkte.get(x)))), class: `flaeche ton-${TON(nv.map((x) => x / l))}${markFl(f) ? ' markiert' : ''}${sichtbar ? '' : ' hinten'}` }));
+  }
+  if (b.karo && liegend) svg.append(...karoVorn(m, b));
+  const markK = (x, y) => (mark.kanten ?? []).some(([p, r]) => (p === x && r === y) || (p === y && r === x));
+  const linien = [];
+  for (const st of kantenstuecke(k, q)) {
+    if (st.verdeckt && b.verdeckt === 'ohne') continue;
+    const [x, y] = st.kante, a = P(k.punkte.get(x)), e = P(k.punkte.get(y)), auf = (t) => [a[0] + t * (e[0] - a[0]), a[1] + t * (e[1] - a[1])], p = auf(st.von), r = auf(st.bis);
+    linien.push(s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(r[0]), y2: m.Y(r[1]), class: `kante${st.verdeckt && b.verdeckt !== 'durchgezogen' ? ' verdeckt' : ''}${markK(x, y) ? ' markiert' : ''}`, 'data-kante': `${x}${y}` }));
+  }
+  linien.sort((u, v) => (u.getAttribute('class').includes('verdeckt') ? 0 : 1) - (v.getAttribute('class').includes('verdeckt') ? 0 : 1));
+  svg.append(...linien);
+  const c2 = P(mitte3([...k.punkte.values()])), texte = [];
+  for (const hh of b.hoehen ?? []) { const [striche, text] = hoeheImBild(m, b, P, hh); svg.append(...striche); if (text) texte.push(text); }
+  for (const [name, p3] of k.punkte) {
+    const p = P(p3);
+    if ((mark.ecken ?? []).includes(name)) svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 4.2, class: 'ecke markiert' }));
+    if (b.namen === true || (Array.isArray(b.namen) && b.namen.includes(name))) texte.push(namenText(m, p, c2, name, k, P));
+  }
+  for (const ms of b.masse ?? []) texte.push(massText(m, P(k.punkte.get(ms.von)), P(k.punkte.get(ms.bis)), flaechenMitte(k, P, ms), ms.t, ms.innen));
+  svg.append(...texte);
+  return svg;
 }
 
 // ---------- Würfelbau ----------
@@ -306,7 +430,12 @@ export function netzSvg(b, { klein = false } = {}) {
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
   for (const ms of b.masse ?? []) {
     const mx = (ms.von[0] + ms.bis[0]) / 2, my = (ms.von[1] + ms.bis[1]) / 2, waag = ms.von[1] === ms.bis[1], breit = 6 + 4.3 * ms.t.length;
-    const [dx, dy] = waag ? [0, my >= cy ? -8 : 18] : [mx <= cx ? -(10 + breit / 2) : 10 + breit / 2, 5];
+    // Klasse 8, Kapitel 6: Ein Maß kann seine Seite selbst nennen (innen in einem Netz mit vielen Flächen), an einer schrägen Strecke steht es quer dazu.
+    const schraeg = !waag && ms.von[0] !== ms.bis[0], l = Math.hypot(ms.bis[0] - ms.von[0], ms.bis[1] - ms.von[1]) || 1;
+    let nv = [-(ms.bis[1] - ms.von[1]) / l, (ms.bis[0] - ms.von[0]) / l];
+    if ((nv[0] * (mx - cx) + nv[1] * (my - cy) < 0) !== (ms.seite === 'innen')) nv = [-nv[0], -nv[1]];
+    const [dx, dy] = schraeg ? [nv[0] * (10 + breit / 2), -nv[1] * 14 + 5] : ms.seite ? (waag ? [0, nv[1] > 0 ? -8 : 18] : [nv[0] < 0 ? -(10 + breit / 2) : 10 + breit / 2, 5])
+      : waag ? [0, my >= cy ? -8 : 18] : [mx <= cx ? -(10 + breit / 2) : 10 + breit / 2, 5];
     namen.push(s('text', { x: Z(m.X(mx) + dx), y: Z(m.Y(my) + dy), 'text-anchor': 'middle', class: 'masszahl' }, ms.t));
   }
   svg.append(...namen);
@@ -351,6 +480,7 @@ export function koerperSvg(b, o = {}) {
   if (b.form === 'wuerfelbau') return wuerfelbauBild(b, o);
   if (b.form === 'quaderbau') return quaderbauBild(b);
   if (['zylinder', 'kegel', 'kugel'].includes(b.form)) return rundBild(b);
+  if (b.form === 'prisma' && b.grund) return grundBild(b);
   return eckigBild(b);
 }
 const mitTitel = (svg, b) => h('figure', { class: 'datenbild koerperfigur' }, svg, b.titel && h('figcaption', { class: 'klein' }, b.titel));
