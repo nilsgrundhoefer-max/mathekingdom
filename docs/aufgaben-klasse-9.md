@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (384 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (624 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 384).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 624).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -271,11 +271,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Teilen durch 10 wandert das Komm
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine negative Hochzahl bei 10 heißt: so oft durch 10 teilen. 10⁻² = 1 : 100 = 0,01. *Beispiel:* 10⁻¹ = 0,1. *Lösungsschritt:* Die Hochzahl ohne Minus sagt, an welcher Stelle nach dem Komma die 1 steht.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Dezimalzahl: 10⁻⁵ = ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 0 1)_ Lösung: a = **0,00001**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Dezimalzahl: 10⁻⁵ = ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt ht: 0 0 0 0 0 1)_ Lösung: a = **0,00001**
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Zehnerpotenz: 0,0001 = 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 1)_ Lösung: hoch = **−4**
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Zelle ist 0,0007 m groß. / Schreibe die Zahl in wissenschaftlicher Schreibweise. / 0,0007 = 7 · 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 7)_ Lösung: hoch = **−4**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Vorsatz die Zehnerpotenz zu. Lösung: Kilo → 10³, Mikro → 10⁻⁶, Milli → 10⁻³
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 0,00042 = ▢ · 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 4 2)_ Lösung: a = **4,2**, hoch = **−4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 0,00042 = ▢ · 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt ht: 0 0 0 0 4 2)_ Lösung: a = **4,2**, hoch = **−4**
 - `06` AFB III · _Argumentieren_ · Elif rechnet: 10⁻⁴ = −10 000. / Beurteile die Rechnung.
   - ☐ Stimmt nicht. / Richtig ist 0,00001.
   - ☑ Stimmt nicht. / Richtig ist 0,0001.
@@ -1261,6 +1261,759 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die n-te Wurzel macht die n-te Potenz
   - ☑ Stimmt nicht. Richtig ist 7.
   - ☐ Stimmt nicht. Richtig ist 25.
 
+## 9.2.1-R1: Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.
+
+Grundlage, die F übt: Zu einem Quadrat aus Kästchen und mit der Quadratzahltafel die Zahlen finden, die quadriert eine Quadratzahl ergeben
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.), 7.4.2-U1 (Ich kann Gleichungen durch Umformen lösen, wenn die Variable auf einer Seite steht.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Zahl, die mit sich selbst malgenommen die Zahl rechts ergibt. Auch ihre Gegenzahl ist eine Lösung. *Beispiel:* x² = 9 hat die Lösungen 3 und −3. Prüfe: 3 · 3 = 9 und (−3) · (−3) = 9. *Lösungsschritt:* Suche die Zahl rechts in der Tafel der Quadratzahlen. Schreibe die Zahl davor und ihre Gegenzahl auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat 16 Kästchen. / Eine Seite ist x Kästchen lang. / Es gilt: x · x = 16 / Ergänze die Seitenlänge: x = ▢ _(Bild: rechtecke)_ Lösung: a = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² = 81 _(Bild: quadrattafel)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 9; x₂ = −9
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Lösungen der Gleichung an. / x² = 16 _(Bild: quadrattafel)_
+  - ☐ x = 4
+  - ☐ x₁ = 8 und x₂ = −8
+  - ☑ x₁ = 4 und x₂ = −4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe die Lösungen von x² = 25. / Ergänze: 5 · 5 = ▢ / Ergänze: (−5) · (−5) = ▢ _(Bild: quadrattafel)_ Lösung: a = **25**, b = **25**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung ihre Lösungen zu. _(Bild: quadrattafel)_ Lösung: x² = 49 → 7 und −7, x² = 81 → 9 und −9, x² = 64 → 8 und −8
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gleichung hat die Lösungen 7 und −7. / Ergänze die Gleichung: x² = ▢ _(Bild: quadrattafel)_ Lösung: a = **49**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe x² allein auf eine Seite. Steht rechts eine positive Zahl, gibt es zwei Lösungen. Steht rechts eine negative Zahl, gibt es keine Lösung. *Beispiel:* 2x² = 18 wird zu x² = 9. Die Lösungen sind 3 und −3. *Lösungsschritt:* Rechne zuerst die Zahl ohne x auf die andere Seite. Teile dann durch die Zahl vor x².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² − 36 = 0 _(Bild: quadrattafel)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 6; x₂ = −6
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 3x² = 12 _(Bild: quadrattafel)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² = −9 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: keine Lösung
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Anzahl der Lösungen an. / 2x² = 0
+  - ☑ Genau eine Lösung
+  - ☐ Zwei Lösungen
+  - ☐ Keine Lösung
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse 5x² − 125 = 0 Schritt für Schritt. / 5x² = ▢ / x² = ▢ / x₁ = ▢ und x₂ = ▢ Lösung: a = **125**, b = **25**, c = **5**, d = **−5**
+- `06` AFB III · _Argumentieren_ · Lena löst die Gleichung x² = 64. / Sie schreibt: x = 8. / Beurteile die Lösung. _(Bild: quadrattafel)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist: x₁ = 32 und x₂ = −32.
+  - ☑ Stimmt nicht. / Richtig ist: x₁ = 8 und x₂ = −8.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe x² allein auf eine Seite und ziehe die Wurzel. Bei einem Bruch ziehst du die Wurzel aus Zähler und Nenner, bei 0,49 hilft 49. *Lösungsschritt:* Forme so um, dass x² = … dasteht. Schreibe dann die Wurzel und ihre Gegenzahl als Lösungen auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² = 0,36 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 0,6; x₂ = −0,6
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² = 25⁄64 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5⁄8; x₂ = −5⁄8
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 4x² − 81 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4,5; x₂ = −4,5
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 6x² − 12 = 2x² + 24 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 3; x₂ = −3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung 2x² − c = 0 hat die Lösungen 7 und −7. / Bestimme die Zahl c. / c = ▢ Lösung: c = **98**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ −5 ist eine Lösung von x² = 25
+  - ☐ x² = −64 hat die Lösung −8
+  - ☑ x² = −64 hat keine Lösung
+  - ☑ x² = 0,25 hat zwei Lösungen
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe x² allein auf eine Seite. Ist die Zahl rechts positiv, sind die Wurzel und ihre Gegenzahl die Lösungen; eine Wurzel wie √12 ziehst du teilweise: √12 = 2√3. Bei 0 gibt es eine Lösung, bei einer negativen Zahl keine.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / Ziehe die Wurzel so weit wie möglich. / x² = 54 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 3√6; x₂ = −3√6
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 0,5x² − 8 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = −4
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² = a − 10 hat genau eine Lösung. / Bestimme a. Lösung: **10**. Typische Fehler: −10 (vorzeichen-vergessen), 0 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bestimme alle Zahlen a, für die x² = a − 7 keine Lösung hat.
+  - ☐ a ≤ 7
+  - ☐ a = 7
+  - ☑ a < 7
+  - ☐ a < −7
+  - ☐ a > 7
+- `05` AFB II · _Argumentieren_ · Jonas löst die Gleichung 4x² + 36 = 0. / Er schreibt: x₁ = 3 und x₂ = −3. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist: x = −3.
+  - ☐ Stimmt nicht. Richtig ist: x = 3.
+  - ☑ Stimmt nicht. Richtig ist: Es gibt keine Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 9 und x₂ = −9.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x + 5) · (x − 5) = 24 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 7; x₂ = −7
+
+## 9.2.1-R2: Ich kann zu Flächen und Zahlenrätseln eine rein quadratische Gleichung aufstellen und lösen.
+
+Grundlage, die F übt: Zu einem Quadrat mit gegebenem Flächeninhalt die Gleichung x² = A wählen und die Seitenlänge angeben
+
+Baut auf: 9.2.1-R1 (Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.), 9.1.3-W2 (Ich kann mit Quadratwurzeln Seitenlängen von Quadraten bestimmen, auch aus Dezimalzahlen und Brüchen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Quadrat gilt: Seite mal Seite ist der Flächeninhalt. Eine Länge ist nie negativ. *Beispiel:* Ein Quadrat hat 25 m² Fläche. x² = 25, also ist die Seite 5 m lang. *Lösungsschritt:* Suche die Zahl, die mit sich selbst malgenommen den Flächeninhalt ergibt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet ist 25 m² groß. / Die Seite ist x Meter lang. / Kreuze die passende Gleichung an. _(Bild: rechtecke)_
+  - ☑ x² = 25
+  - ☐ 4 · x = 25
+  - ☐ 2 · x = 25
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet ist 16 m² groß. / Berechne die Seitenlänge. _(Bild: rechtecke)_ Lösung: **4 m**. Typische Fehler: 8 (wurzel-halbiert).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Boden hat 81 Fliesen. / In jeder Reihe liegen gleich viele Fliesen. / Bestimme die Anzahl der Fliesen in einer Reihe. _(Bild: rechtecke)_ Lösung: **9**. Typische Fehler: 40,5 (wurzel-halbiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Teppich hat die Seitenlänge x. / Die Gleichung x² = 100 hat die Lösungen 10 und −10. / Kreuze die Seitenlänge des Teppichs an. _(Bild: rechtecke)_
+  - ☑ 10 m
+  - ☐ −10 m
+  - ☐ 50 m
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lina denkt sich eine Zahl. / Sie nimmt die Zahl mit sich selbst mal. / Das Ergebnis ist 16. / Ergänze: Die Zahl ist ▢ oder ▢. _(Bild: quadrattafel)_ Lösung: a = **4**, b = **−4**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle zeigt drei quadratische Teppiche. / Ergänze die Tabelle. 
+
+  | Teppich | A | B | C |
+  |---|---|---|---|
+  | Seitenlänge in m | 7 | 9 | **5** |
+  | Flächeninhalt in m² | **49** | **81** | 25 |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe für die gesuchte Länge ein x und stelle die Gleichung auf. Nimm am Ende nur die Lösung, die zur Frage passt. *Beispiel:* Ein Beet ist doppelt so lang wie breit und 50 m² groß. 2x² = 50, also x² = 25. Die Breite ist 5 m. *Lösungsschritt:* Bringe x² allein auf eine Seite. Ziehe dann die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechteckiges Beet ist doppelt so lang wie breit. / Es ist 18 m² groß. / Berechne die Breite. _(Bild: rechtecke)_ Lösung: **3 m**. Typische Fehler: 9 (sach-schritt-vergessen), 6 (sach-frage-verfehlt), 4,5 (wurzel-halbiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist dreimal so lang wie breit. / Es ist 48 cm² groß. / Die Breite ist x. / Kreuze die passende Gleichung an. _(Bild: rechtecke)_
+  - ☐ x² + 3 = 48
+  - ☐ 8x = 48
+  - ☑ 3x² = 48
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali quadriert eine Zahl. / Dann verdoppelt er das Ergebnis. / Er erhält 128. / Ergänze: Die Zahl ist ▢ oder ▢. Lösung: a = **8**, b = **−8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stein fällt in einen Brunnen. / In x Sekunden fällt er etwa 5 · x² Meter tief. / Der Brunnen ist 45 m tief. / Berechne die Fallzeit. Lösung: **3 s**. Typische Fehler: 9 (sach-schritt-vergessen), −3 (sach-negative-loesung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Breite eines Beets ist x Meter. / Die Gleichung 4x² = 144 hat die Lösungen 6 und −6. / Kreuze den passenden Antwortsatz an.
+  - ☐ Das Beet ist 36 m breit.
+  - ☐ Das Beet ist 6 m oder −6 m breit.
+  - ☑ Das Beet ist 6 m breit.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Vier gleich große quadratische Fliesen liegen nebeneinander. / Zusammen bedecken sie 256 cm². / Berechne die Seitenlänge einer Fliese. _(Bild: rechtecke)_ Lösung: **8 cm**. Typische Fehler: 64 (sach-frage-verfehlt), 16 (sach-schritt-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür die Variable steht, und stelle die Gleichung auf. Prüfe am Ende, welche Lösung zur Frage passt: Eine Länge oder eine Zeit ist nie negativ. *Lösungsschritt:* Bringe das Quadrat der Variable allein auf eine Seite. Ziehe dann die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Bremsweg s in Metern gilt die Faustformel s = ({v⁄10})². / Dabei ist v die Geschwindigkeit in Kilometern pro Stunde. / Ein Auto hat einen Bremsweg von 49 m. / Berechne die Geschwindigkeit des Autos in Kilometern pro Stunde. Lösung: **70**. Typische Fehler: 7 (sach-schritt-vergessen), 24,5 (wurzel-halbiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Stein fällt in t Sekunden etwa 5 · t² Meter tief. / Er fällt von einem 1,25 m hohen Turm. / Berechne die Fallzeit. Lösung: **0,5 s**. Typische Fehler: 0,25 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein rechteckiges Beet ist 2,5-mal so lang wie breit und 10 m² groß. / Stelle eine Gleichung für die Breite x auf und löse sie. / Gib die Breite hier ein. Lösung: **2 m**. Typische Fehler: 4 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat einen Oberflächeninhalt von 54 dm². / Berechne die Kantenlänge des Würfels. Lösung: **3 dm**. Typische Fehler: 9 (sach-schritt-vergessen), 4,5 (wurzel-halbiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziert man das Quadrat einer Zahl mit 3 und subtrahiert 5, so erhält man 142. / Kreuze die passende Gleichung an.
+  - ☐ (3x)² − 5 = 142
+  - ☐ 3 · (x² − 5) = 142
+  - ☑ 3x² − 5 = 142
+  - ☐ 3 · 2x − 5 = 142
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Vermindert man das Quadrat einer Zahl um 2,25, so erhält man 4. / Bestimme beide Zahlen: ▢ und ▢ Lösung: a = **2,5**, b = **−2,5**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Gleichung mit einer Variable auf und vereinfache sie, bis das Quadrat allein steht. Entscheide am Ende, welche Lösung zur Situation passt, und beantworte genau die gestellte Frage.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bei einem Rechteck verhalten sich Länge und Breite wie 3 : 2. Sein Flächeninhalt beträgt 150 cm². / Berechne die Länge und die Breite. / Gib den Umfang des Rechtecks hier ein. Lösung: **50 cm**. Typische Fehler: 25 (umfang-halb), 5 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge x cm. / Ein Rechteck ist 5 cm länger und 5 cm schmaler als das Quadrat. / Das Rechteck hat einen Flächeninhalt von 24 cm². / Berechne x. Lösung: **7**. Typische Fehler: 2 (sach-frage-verfehlt), 12 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat den Flächeninhalt 16a². Dabei ist a eine positive Zahl. / Gib die Seitenlänge mit der Variable a an: ▢a Lösung: k = **4**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Für die Breite x eines Beets in Metern gilt 3x² = 27. / Kreuze die richtige Aussage an.
+  - ☐ Keine Lösung ist sinnvoll, denn die Gleichung hat zwei Lösungen.
+  - ☑ Nur 3 ist sinnvoll, denn eine Länge ist positiv.
+  - ☐ Nur 9 ist sinnvoll, denn x² ist die Breite.
+  - ☐ 3 und −3 sind beide sinnvoll, denn beide lösen die Gleichung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für den Bremsweg s in Metern gilt die Faustformel s = ({v⁄10})². Dabei ist v die Geschwindigkeit in Kilometern pro Stunde. / Ein Auto hat einen Bremsweg von 100 m. / Berechne den Bremsweg bei halber Geschwindigkeit. Lösung: **25 m**. Typische Fehler: 50 (je-mehr-proportional).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Zahl wird um 6 vergrößert und um 6 verkleinert. Das Produkt der beiden Ergebnisse ist 64. / Bestimme alle Zahlen, für die das stimmt. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 10; x₂ = −10
+
+## 9.2.2-A1: Ich kann quadratische Gleichungen durch Ausklammern und mit dem Satz vom Nullprodukt lösen.
+
+Grundlage, die F übt: In einer Wertetabelle ablesen, für welche Zahlen ein Produkt wie x · (x − 4) den Wert 0 hat
+
+Baut auf: 9.2.1-R1 (Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.), 8.1.1-A2 (Ich kann einen gemeinsamen Faktor ausklammern.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Produkt ist 0, wenn ein Faktor 0 ist. Suche in der Tabelle die Stellen mit dem Wert 0. *Beispiel:* x · (x − 2) ist 0 für x = 0 und für x = 2. Prüfe: 2 · (2 − 2) = 0. *Lösungsschritt:* Suche in der unteren Zeile jede 0. Lies darüber die Zahl für x ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von x · (x − 3). / Lies ab. / Das Produkt ist 0 für x = ▢ und für x = ▢. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 / x · (x − 3) | 0 | −2 | −2 | 0 | 4)_ Lösung: a = **0**, b = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. 
+
+  | x | 0 | 3 | 4 | 5 |
+  |---|---|---|---|---|
+  | x · (x − 3) | **0** | **0** | 4 | **10** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 / x · (x − 4) | 0 | −3 | −4 | −3 | 0 | 5)_
+  - ☑ 4 ist eine Lösung von x · (x − 4) = 0
+  - ☐ 1 ist eine Lösung von x · (x − 4) = 0
+  - ☐ 5 ist eine Lösung von x · (x − 4) = 0
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Lösungen der Gleichung an. / x · (x − 5) = 0 _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x · (x − 5) | 0 | −4 | −6 | −6 | −4 | 0 | 6)_
+  - ☑ x₁ = 5 und x₂ = 0
+  - ☐ x₁ = 0 und x₂ = −5
+  - ☐ x = 5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt x · (x − 5) = 0. / Ergänze: Der Faktor x ist 0 für x = ▢. / Ergänze: Der Faktor (x − 5) ist 0 für x = ▢. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x · (x − 5) | 0 | −4 | −6 | −6 | −4 | 0 | 6)_ Lösung: a = **0**, b = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Lösungen der Gleichung in der Tabelle ab. / x · (x − 2) = 0 _(Tabelle: x | 0 | 1 | 2 | 3 / x · (x − 2) | 0 | −1 | 0 | 3)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = 0
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht rechts 0, dann klammere x aus. Nach dem Satz vom Nullprodukt setzt du jeden Faktor einzeln gleich 0. *Beispiel:* x² + 4x = 0 wird zu x · (x + 4) = 0. Die Lösungen sind 0 und −4. *Lösungsschritt:* Schreibe die linke Seite als Produkt. Frage bei jedem Faktor: Für welche Zahl wird er 0?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² + 3x = 0 _(Bild: termfeld)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 0; x₂ = −3
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 1) · (x + 8) = 0 _(Tabelle: x | −9 | −8 | 0 | 1 | 2 / (x − 1) · (x + 8) | 10 | 0 | −8 | 0 | 10)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 1; x₂ = −8
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse x² − 10x = 0 mit dem Satz vom Nullprodukt. / x · (x − ▢) = 0 / x₁ = 0 und x₂ = ▢ Lösung: a = **10**, b = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 3x² − 12x = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = 0
+- `05` AFB II · _Argumentieren_ · Emre löst die Gleichung x² = 6x. / Er teilt beide Seiten durch x. / Er schreibt: x = 6. / Beurteile die Lösung.
+  - ☑ Stimmt nicht. / Richtig ist: x₁ = 6 und x₂ = 0.
+  - ☐ Stimmt nicht. / Richtig ist: x₁ = 0 und x₂ = −6.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Tabelle: x | −4 | −3 | 0 | 8 | 9 / (x − 8) · (x + 3) | 12 | 0 | −24 | 0 | 12)_
+  - ☑ (x − 8) · (x + 3) = 0 hat die Lösungen 8 und −3
+  - ☐ (x − 8) · (x + 3) = 0 hat die Lösungen −8 und 3
+  - ☐ (x − 8) · (x + 3) = 0 hat nur die Lösung 8
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe alles auf eine Seite, sodass auf der anderen Seite 0 steht. Klammere dann aus und setze jeden Faktor gleich 0. Teile nie durch x. *Lösungsschritt:* Prüfe zuerst, ob auf einer Seite 0 steht. Wenn nicht, forme um und klammere dann x aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 3x² = 6x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = 0
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (2x − 5) · (x + 3,5) = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2,5; x₂ = −3,5
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 5x² + 4x = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 0; x₂ = −0,8
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 3) · (x + 1) = −3 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = 0
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gleichung hat die Lösungen 0 und 5. / Ergänze die Gleichung: x² − ▢x = 0 Lösung: a = **5**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ x · (x − 5) = 0 hat die Lösungen 0 und 5
+  - ☐ x² + 5x = 0 hat die Lösungen 0 und 5
+  - ☐ x² = 2x hat nur die Lösung 2
+  - ☐ (x − 1) · (x + 1) = 3 hat die Lösungen 1 und −1
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Satz vom Nullprodukt gilt nur, wenn auf einer Seite 0 steht: Multipliziere aus, bringe alles auf eine Seite und klammere neu aus. Durch einen Term mit x darfst du nicht teilen, denn er kann 0 sein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x + 3)² = 9 + 4x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 0; x₂ = −2
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x · (x − 6) = 2x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 8; x₂ = 0
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² + ax = 0 hat die Lösungen 0 und 3. / Bestimme a. Lösung: **−3**. Typische Fehler: 3 (quad-loesung-vorzeichen), 0 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren_ · Ole löst die Gleichung (x − 4) · (x + 2) = 7. / Er schreibt: x₁ = 4 und x₂ = −2. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 3 und x₂ = −5.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 5 und x₂ = −3.
+  - ☐ Stimmt nicht. Richtig ist: x = 5.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 2 und x₂ = 0.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 4) · (x + 3) = (x − 4) · 9 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 6; x₂ = 4
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Jonas teilt die Gleichung x² = 2x auf beiden Seiten durch x. / Kreuze die richtige Begründung an, warum das nicht erlaubt ist.
+  - ☐ Der Term x² lässt sich nicht durch x teilen.
+  - ☐ Es bleibt nur x = 2 übrig, und das ist keine Lösung.
+  - ☑ Die Zahl x kann 0 sein, und durch 0 darf man nicht teilen. Die Lösung 0 geht verloren.
+  - ☐ Eine Gleichung darf man nie auf beiden Seiten teilen.
+
+## 9.2.2-A2: Ich kann quadratische Gleichungen mit einer binomischen Formel und mit der quadratischen Ergänzung lösen.
+
+Grundlage, die F übt: An einem Quadrat aus Feldern ein Binom wie (x + 3)² ablesen und Gleichungen wie (x + 1)² = 16 mit der Tabelle lösen
+
+Baut auf: 9.2.1-R1 (Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.), 8.1.3-B1 (Ich kann die erste und die zweite binomische Formel anwenden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht eine Klammer hoch 2 da, dann suche zuerst die Zahl für die Klammer. Es gibt zwei: eine Zahl und ihre Gegenzahl. *Beispiel:* (x + 1)² = 9: Die Klammer ist 3 oder −3. Also ist x = 2 oder x = −4. *Lösungsschritt:* Suche in der unteren Zeile der Tabelle die Zahl rechts vom Gleichheitszeichen. Lies darüber x ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das große Quadrat hat die Seitenlänge x + 5. / Kreuze den Term für seinen Flächeninhalt an. _(Bild: termfeld)_
+  - ☐ x² + 25
+  - ☑ (x + 5)²
+  - ☐ 2 · (x + 5)
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Lösungen der Gleichung in der Tabelle ab. / (x + 2)² = 16 _(Tabelle: x | −6 | −5 | −2 | 1 | 2 | 3 / (x + 2)² | 16 | 9 | 0 | 9 | 16 | 25)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −6
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt (x + 1)² = 25. / Ergänze: x + 1 = 5 oder x + 1 = ▢ / Ergänze die Lösungen: x₁ = ▢ und x₂ = ▢ _(Tabelle: x | −6 | −5 | −1 | 3 | 4 | 5 / (x + 1)² | 25 | 16 | 0 | 16 | 25 | 36)_ Lösung: a = **−5**, b = **4**, c = **−6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Quadrat aus vier Feldern. / Ergänze das fehlende Feld: (x + 6)² = x² + 12x + ▢ _(Bild: termfeld)_ Lösung: a = **36**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die Lösungen der Gleichung an. / (x + 3)² = 25 _(Tabelle: x | −8 | −7 | −3 | 1 | 2 | 3 / (x + 3)² | 25 | 16 | 0 | 16 | 25 | 36)_
+  - ☑ x₁ = 2 und x₂ = −8
+  - ☐ x₁ = 5 und x₂ = −5
+  - ☐ x = 2
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe x = 3 in der Gleichung (x + 4)² = 49. / Ergänze: 3 + 4 = ▢ / Ergänze: 7 · 7 = ▢ _(Tabelle: x | −11 | −10 | −4 | 2 | 3 | 4 / (x + 4)² | 49 | 36 | 0 | 36 | 49 | 64)_ Lösung: a = **7**, e = **49**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht links eine Klammer hoch 2, dann ziehe auf beiden Seiten die Wurzel. Die Klammer ist die Wurzel oder ihre Gegenzahl. *Beispiel:* (x + 2)² = 9: x + 2 = 3 oder x + 2 = −3. Die Lösungen sind 1 und −5. *Lösungsschritt:* Schreibe zwei Gleichungen ohne Quadrat auf: einmal mit der Wurzel, einmal mit ihrer Gegenzahl. Löse beide.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x + 6)² = 49 _(Tabelle: x | −13 | −12 | −6 | 0 | 1 | 2 / (x + 6)² | 49 | 36 | 0 | 36 | 49 | 64)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 1; x₂ = −13
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 7)² = 16 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 11; x₂ = 3
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Lücke. / x² + 6x + 9 = (x + ▢)² _(Bild: termfeld)_ Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse x² + 12x + 36 = 9 Schritt für Schritt. / (x + 6)² = 9 / x + 6 = 3 oder x + 6 = ▢ / x₁ = ▢ und x₂ = ▢ _(Bild: termfeld)_ Lösung: a = **−3**, b = **−3**, c = **−9**
+- `05` AFB II · _Argumentieren_ · Finn löst die Gleichung (x − 6)² = 36. / Er schreibt: x = 12. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist: x₁ = 0 und x₂ = −12.
+  - ☑ Stimmt nicht. / Richtig ist: x₁ = 12 und x₂ = 0.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die Anzahl der Lösungen an. / (x + 8)² = −16
+  - ☑ Keine Lösung
+  - ☐ Zwei Lösungen
+  - ☐ Genau eine Lösung
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die quadratische Ergänzung ist das Quadrat der halben Zahl vor x: Aus x² + 6x wird mit + 9 das Binom (x + 3)². Was du links ergänzt, addierst du auch rechts. *Lösungsschritt:* Halbiere die Zahl vor x und quadriere sie. Addiere diese Zahl auf beiden Seiten und schreibe links das Binom.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze quadratisch. / x² + 12x + ▢ = (x + ▢)² Lösung: a = **36**, b = **6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse x² + 8x = 20 mit der quadratischen Ergänzung. / x² + 8x + ▢ = 20 + ▢ / (x + 4)² = ▢ / x₁ = ▢ und x₂ = ▢ Lösung: a = **16**, b = **16**, c = **36**, d = **2**, e = **−10**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² − 4x + 4 = 6,25 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4,5; x₂ = −0,5
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse x² + 8x − 20 = 0 mit der quadratischen Ergänzung. / Schreibe jeden Schritt in eine eigene Zeile. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −10
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 2,5)² = 2,25 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = 1
+- `06` AFB III · _Argumentieren_ · Lena löst die Gleichung x² + 12x = 64 und rechnet: / x² + 12x + 36 = 64 / (x + 6)² = 64 / x₁ = 2 und x₂ = −14 / Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 16 und x₂ = −4.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x = 4.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 4 und x₂ = −16.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ergänze mit dem Quadrat der halben Zahl vor x auf beiden Seiten und schreibe links das Binom. Steht vor x² eine andere Zahl als 1, teilst du zuerst durch sie. Ist die Zahl rechts keine Quadratzahl, bleibt die Wurzel stehen: (x + 2)² = 3 hat die Lösungen −2 + √3 und −2 − √3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 1)² = 5 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 1 + √5; x₂ = 1 − √5
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der quadratischen Ergänzung. / x² − 10x + 18 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 5 + √7; x₂ = 5 − √7
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse x² − 14x + 31 = 0 mit der quadratischen Ergänzung. / Ziehe die Wurzel so weit wie möglich. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 7 + 3√2; x₂ = 7 − 3√2
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² + 22x + c = 0 hat genau eine Lösung. / Bestimme c. Lösung: **121**. Typische Fehler: 22 (quad-ergaenzung-falsch), 484 (quad-ergaenzung-falsch), 11 (quad-ergaenzung-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (x + 7)² = 9 hat die Lösungen −4 und −10
+  - ☐ (x − 7)² = x² − 49
+  - ☐ (x + 7)² = 9 hat nur die Lösung −4
+  - ☑ x² − 14x + 49 = (x − 7)²
+  - ☑ (x + 7)² = x² + 14x + 49
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der quadratischen Ergänzung. / 2x² − 12x + 4 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 3 + √7; x₂ = 3 − √7
+
+## 9.2.3-L1: Ich kann quadratische Gleichungen mit der Lösungsformel lösen.
+
+Grundlage, die F übt: Mit fertig eingesetzten Zahlen die Lösungsformel Schritt für Schritt ausrechnen
+
+Baut auf: 9.2.2-A2 (Ich kann quadratische Gleichungen mit einer binomischen Formel und mit der quadratischen Ergänzung lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Schritt für Schritt: zuerst die Zahl unter der Wurzel, dann die Wurzel, dann einmal plus und einmal minus. *Beispiel:* x = 4 ± √(4² − 7): 4² − 7 = 9 und √9 = 3. Die Lösungen sind 4 + 3 = 7 und 4 − 3 = 1. *Lösungsschritt:* Schau in die Tabelle. Rechne zuerst das Quadrat aus und ziehe dann die zweite Zahl ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne die Zahl unter der Wurzel aus. / Ergänze: 6² − 27 = ▢ _(Tabelle: Gleichung | x² − 12x + 27 = 0 / Lösungsformel | x = 6 ± √(6² − 27))_ Lösung: a = **9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Unter der Wurzel steht 1. / Ergänze: √1 = ▢ / Ergänze: 4 + √1 = ▢ _(Tabelle: Gleichung | x² − 8x + 15 = 0 / Lösungsformel | x = 4 ± √(4² − 15))_ Lösung: a = **1**, b = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Lösungsformel liefert x = 5 ± 2. / Ergänze: x₁ = 5 + 2 = ▢ / Ergänze: x₂ = 5 − 2 = ▢ _(Tabelle: Gleichung | x² − 10x + 21 = 0 / Lösungsformel | x = 5 ± √(5² − 21))_ Lösung: a = **7**, b = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit der Lösungsformel. / 6² − 20 = ▢ / x₁ = 6 + 4 = ▢ / x₂ = 6 − 4 = ▢ _(Tabelle: Gleichung | x² − 12x + 20 = 0 / Lösungsformel | x = 6 ± √(6² − 20))_ Lösung: a = **16**, b = **10**, c = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe x = 9 in der Gleichung x² − 10x + 9 = 0. / Ergänze: 9² − 10 · 9 + 9 = ▢ _(Tabelle: Gleichung | x² − 10x + 9 = 0 / Lösungsformel | x = 5 ± √(5² − 9))_ Lösung: a = **0**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Lösungsformel liefert x = 4 ± 1. / Kreuze die Lösungen der Gleichung an. _(Tabelle: Gleichung | x² − 8x + 15 = 0 / Lösungsformel | x = 4 ± √(4² − 15))_
+  - ☐ x₁ = 4 und x₂ = 1
+  - ☐ x = 5
+  - ☑ x₁ = 5 und x₂ = 3
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies p und q mit ihren Vorzeichen ab. Die Lösungsformel beginnt mit −{p⁄2}. Unter der Wurzel steht ({p⁄2})² − q. *Beispiel:* x² − 4x + 3 = 0: p = −4 und q = 3. Unter der Wurzel steht 4 − 3 = 1. Also ist x = 2 ± 1. Die Lösungen sind 3 und 1. *Lösungsschritt:* Schreibe p und q neben die Gleichung. Halbiere p und wechsle das Vorzeichen. Rechne dann die Zahl unter der Wurzel aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Lies p und q mit ihren Vorzeichen ab. / x² + 4x − 21 = 0 / p = ▢ und q = ▢ _(Tabelle: Form | x² + px + q = 0 / Gleichung | x² + 4x − 21 = 0)_ Lösung: p = **4**, q = **−21**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In x² + 2x − 15 = 0 ist p = 2 und q = −15. / Ergänze: −{p⁄2} = ▢ / Ergänze: ({p⁄2})² − q = ▢ _(Tabelle: Gleichung | x² + 2x − 15 = 0 / Lösungsformel | x = −{p⁄2} ± √(({p⁄2})² − q))_ Lösung: a = **−1**, b = **16**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / x² + 2x − 15 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 3; x₂ = −5
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / x² + 4x + 3 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = −1; x₂ = −3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse x² − 2x − 8 = 0 mit der Lösungsformel. / x = 1 ± √▢ / x₁ = ▢ und x₂ = ▢ _(Tabelle: Gleichung | x² − 2x − 8 = 0 / Lösungsformel | x = −{p⁄2} ± √(({p⁄2})² − q))_ Lösung: a = **9**, b = **4**, c = **−2**
+- `06` AFB III · _Argumentieren_ · Noah löst die Gleichung x² − 10x + 24 = 0. / Er schreibt: x₁ = −4 und x₂ = −6. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. / Richtig ist: x = 6.
+  - ☑ Stimmt nicht. / Richtig ist: x₁ = 6 und x₂ = 4.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Lösungsformel gilt nur für die Normalform x² + px + q = 0: Teile zuerst durch die Zahl vor x² und bringe alles auf eine Seite. Dann gilt x = −{p⁄2} ± √(({p⁄2})² − q). *Lösungsschritt:* Bringe die Gleichung in die Normalform. Schreibe p und q mit Vorzeichen auf und setze sie in die Lösungsformel ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / x² − 7x + 10 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5; x₂ = 2
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / 5x² + 30x + 25 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = −1; x₂ = −5
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 4x² − 40x + 36 = 0 mit der Lösungsformel. / Bringe die Gleichung zuerst in die Normalform. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 9; x₂ = 1
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / x² + 2,5x + 1 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = −0,5; x₂ = −2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bringe die Gleichung in die Normalform. / 6x² + 42x − 42 = 0 / x² + ▢x − ▢ = 0 Lösung: p = **7**, q = **7**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / x² + 11x = 5x − 5 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = −1; x₂ = −5
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe die Gleichung in die Normalform x² + px + q = 0 und setze p und q mit Vorzeichen in x = −{p⁄2} ± √(({p⁄2})² − q) ein. Ist die Zahl unter der Wurzel keine Quadratzahl, bleibt die Wurzel stehen; ziehe sie so weit wie möglich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung mit der Lösungsformel. / x² + 4x − 1 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = −2 + √5; x₂ = −2 − √5
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse 3x² − 24x − 6 = 0 mit der Lösungsformel. / Ziehe die Wurzel so weit wie möglich. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 4 + 3√2; x₂ = 4 − 3√2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / (x − 1) · (x + 2) = 5x − 5 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 3; x₂ = 1
+- `04` AFB III · _Argumentieren_ · Noah löst 2x² − 16x − 18 = 0 mit der Lösungsformel. / Er setzt p = −16 und q = −18 ein. / Er schreibt: x₁ = 8 + √82 und x₂ = 8 − √82. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x = 9.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 9 und x₂ = −1.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 1 und x₂ = −9.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² − 7x + q = 0 hat die Lösung 2. / Bestimme q und die zweite Lösung. / q = ▢ / x₂ = ▢ Lösung: q = **10**, z = **5**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / 2x² = 8x + 6 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“; Taste √)_ Lösung: x₁ = 2 + √7; x₂ = 2 − √7
+
+## 9.2.3-L2: Ich kann die Anzahl der Lösungen bestimmen und Textaufgaben mit der Lösungsformel lösen.
+
+Grundlage, die F übt: In einer Wertetabelle zählen, für wie viele Zahlen eine quadratische Gleichung stimmt
+
+Baut auf: 9.2.3-L1 (Ich kann quadratische Gleichungen mit der Lösungsformel lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Lösung ist eine Zahl, für die in der Tabelle der Wert 0 steht. Zähle diese Stellen. *Beispiel:* Steht die 0 bei x = 1 und bei x = 4, dann gibt es zwei Lösungen: 1 und 4. *Lösungsschritt:* Suche in der unteren Zeile jede 0. Lies darüber die Zahl für x ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von x² − 6x + 5. / Die Gleichung heißt x² − 6x + 5 = 0. / Kreuze die Anzahl der Lösungen an. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x² − 6x + 5 | 5 | 0 | −3 | −4 | −3 | 0 | 5)_
+  - ☑ Zwei Lösungen
+  - ☐ Genau eine Lösung
+  - ☐ Keine Lösung
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von x² − 6x + 10. / Die Gleichung heißt x² − 6x + 10 = 0. / Kreuze die Anzahl der Lösungen an. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x² − 6x + 10 | 10 | 5 | 2 | 1 | 2 | 5 | 10)_
+  - ☑ Keine Lösung
+  - ☐ Genau eine Lösung
+  - ☐ Zwei Lösungen
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Lösungen der Gleichung in der Tabelle ab. / x² − 8x + 15 = 0 _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x² − 8x + 15 | 15 | 8 | 3 | 0 | −1 | 0 | 3)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5; x₂ = 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von x² − 10x + 25. / Die Gleichung heißt x² − 10x + 25 = 0. / Ergänze: Die Gleichung stimmt nur für x = ▢. _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 5 | 6 / x² − 10x + 25 | 25 | 16 | 9 | 4 | 1 | 0 | 1)_ Lösung: a = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet ist x Meter breit. / Es ist 1 m länger als breit. / Das Beet ist 20 m² groß. / Lies die Breite in der Tabelle ab. _(Tabelle: x | 1 | 2 | 3 | 4 | 5 | 6 / x · (x + 1) | 2 | 6 | 12 | 20 | 30 | 42)_ Lösung: **4 m**. Typische Fehler: 5 (sach-frage-verfehlt), 20 (tabelle-falsche-zeile).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas denkt sich eine natürliche Zahl x. / Er rechnet x · (x + 1). / Das Ergebnis ist 30. / Lies die Zahl in der Tabelle ab. _(Tabelle: x | 1 | 2 | 3 | 4 | 5 | 6 | 7 / x · (x + 1) | 2 | 6 | 12 | 20 | 30 | 42 | 56)_ Lösung: **5**. Typische Fehler: 6 (sach-frage-verfehlt), 30 (tabelle-falsche-zeile).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zahl unter der Wurzel entscheidet. Ist sie positiv, gibt es zwei Lösungen. Ist sie 0, gibt es genau eine Lösung. Ist sie negativ, gibt es keine Lösung. *Beispiel:* x² − 6x + 9 = 0: Unter der Wurzel steht 9 − 9 = 0. Es gibt genau eine Lösung. *Lösungsschritt:* Halbiere p und quadriere das Ergebnis. Ziehe dann q ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne die Zahl unter der Wurzel aus. / x² − 12x + 36 = 0 / Ergänze: 6² − 36 = ▢ _(Tabelle: Gleichung | x² − 12x + 36 = 0 / p | −12 / q | 36)_ Lösung: a = **0**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt x² + 4x + 4 = 0. / Unter der Wurzel steht 0. / Kreuze die Anzahl der Lösungen an.
+  - ☑ Genau eine Lösung
+  - ☐ Keine Lösung
+  - ☐ Zwei Lösungen
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung die Anzahl ihrer Lösungen zu. Lösung: x² − 2x − 8 = 0 → Zwei Lösungen, x² + 4x + 4 = 0 → Genau eine Lösung, x² − 2x + 4 = 0 → Keine Lösung
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Beet ist x Meter breit. / Es ist 3 m länger als breit. / Das Beet ist 70 m² groß. / Dazu gehört die Gleichung x² + 3x − 70 = 0. / Berechne die Breite. _(Bild: rechtecke)_ Lösung: **7 m**. Typische Fehler: −10 (sach-negative-loesung), 10 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Zahl wird mit der um 4 größeren Zahl malgenommen. / Das Ergebnis ist 117. / Dazu gehört die Gleichung x² + 4x − 117 = 0. / Ergänze: Die Zahl ist ▢ oder ▢. _(Tabelle: Gleichung | x² + 4x − 117 = 0 / Lösungsformel | x = −{p⁄2} ± √(({p⁄2})² − q))_ Lösung: a = **9**, b = **−13**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist x Zentimeter breit. / Es ist 4 cm länger als breit. / Sein Flächeninhalt ist 77 cm². / Kreuze die passende Gleichung an. _(Bild: rechtecke)_
+  - ☐ x + (x + 4) = 77
+  - ☑ x · (x + 4) = 77
+  - ☐ x² + 4 = 77
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Diskriminante D = ({p⁄2})² − q ist die Zahl unter der Wurzel der Lösungsformel. D > 0 heißt zwei Lösungen, D = 0 genau eine Lösung, D < 0 keine Lösung. *Lösungsschritt:* Bringe die Gleichung in die Normalform und berechne zuerst die Diskriminante. Prüfe bei einer Textaufgabe am Ende, welche Lösung zur Frage passt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Diskriminante D = ({p⁄2})² − q. / x² − 7x + 4 = 0 Lösung: **8,25**. Typische Fehler: 45 (pq-halbieren-vergessen), 16,25 (pq-q-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme die Anzahl der Lösungen mit der Diskriminante. / x² − 7x + 14 = 0
+  - ☐ Zwei Lösungen
+  - ☐ Genau eine Lösung
+  - ☑ Keine Lösung
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ x² + 36 = 0 hat genau eine Lösung
+  - ☐ x² − 6x + 9 = 0 hat zwei Lösungen
+  - ☑ x² + 6x + 12 = 0 hat keine Lösung
+  - ☑ x² − 3x − 4 = 0 hat zwei Lösungen
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Rechteck ist 4 cm länger als breit. Sein Flächeninhalt beträgt 32 cm². / Stelle eine Gleichung für die Breite x auf und löse sie mit der Lösungsformel. / Gib die Breite hier ein. Lösung: **4 cm**. Typische Fehler: 8 (sach-frage-verfehlt), −8 (sach-negative-loesung).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei aufeinanderfolgende ganze Zahlen haben das Produkt 132. / Bestimme beide Möglichkeiten für die kleinere Zahl: ▢ oder ▢ Lösung: a = **11**, b = **−12**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Ball wird von einer 15 m hohen Burgmauer nach oben geworfen. / Für seine Höhe h in Metern nach t Sekunden gilt h = 15 + 10t − 5t². / Berechne, nach wie vielen Sekunden der Ball am Boden aufkommt. Lösung: **3 s**. Typische Fehler: −1 (sach-negative-loesung), 2 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Diskriminante D = ({p⁄2})² − q entscheidet über die Anzahl der Lösungen: D > 0 zwei, D = 0 genau eine, D < 0 keine. Bei einem Parameter setzt du D passend an. Bei Textaufgaben stellst du die Gleichung auf, bringst sie in die Normalform und prüfst, welche Lösung zur Situation passt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² − 24x + q = 0 hat genau eine Lösung. / Bestimme q. Lösung: **144**. Typische Fehler: 24 (quad-ergaenzung-falsch), 576 (pq-halbieren-vergessen), 12 (quad-ergaenzung-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Zahlen q, für die x² + 8x + q = 0 zwei Lösungen hat.
+  - ☑ q < 16
+  - ☐ q = 16
+  - ☐ q < 64
+  - ☐ q < −16
+  - ☐ q > 16
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein rechteckiges Grundstück hat den Umfang 34 m und den Flächeninhalt 60 m². / Stelle eine Gleichung auf und berechne beide Seitenlängen. / Gib die längere Seite hier ein. Lösung: **12 m**. Typische Fehler: 5 (sach-frage-verfehlt), 17 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bild ist 20 cm breit und 30 cm hoch. / Es bekommt einen Rahmen, der überall gleich breit ist. / Mit Rahmen bedeckt es 1200 cm². / Berechne die Breite des Rahmens. Lösung: **5 cm**. Typische Fehler: 10 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² + 10x + 29 = 0 hat keine Lösung. / Kreuze die richtige Begründung an.
+  - ☐ In der Gleichung stehen nur Pluszeichen.
+  - ☐ Die Diskriminante ist 100 − 29 = 71, also positiv.
+  - ☑ Die Diskriminante ist 25 − 29 = −4, also negativ.
+  - ☐ Die Diskriminante ist 25 + 29 = 54, also positiv.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Von zwei natürlichen Zahlen ist die eine um 4 größer als die andere. / Die Summe ihrer Quadrate ist 170. / Bestimme die kleinere Zahl. Lösung: **7**. Typische Fehler: 11 (sach-frage-verfehlt), −11 (sach-negative-loesung).
+
+## 9.2.X1-V1: Ich kann mit dem Satz von Vieta Lösungen überprüfen und Gleichungen aufstellen.
+
+Grundlage, die F übt: In einer Tabelle zwei Zahlen mit gegebener Summe und gegebenem Produkt finden
+
+Baut auf: 9.2.3-L1 (Ich kann quadratische Gleichungen mit der Lösungsformel lösen.), 8.1.2-S1 (Ich kann zwei Summen miteinander multiplizieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Summe ist das Ergebnis der Plusaufgabe. Das Produkt ist das Ergebnis der Malaufgabe. *Beispiel:* Die Zahlen 2 und 5 haben die Summe 2 + 5 = 7 und das Produkt 2 · 5 = 10. *Lösungsschritt:* Schau in die Tabelle. Suche das Zahlenpaar, bei dem Summe und Produkt beide passen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Zahlen haben die Summe 9 und das Produkt 18. / Kreuze das Zahlenpaar an. _(Tabelle: Zahlenpaar | 1 und 18 | 2 und 9 | 3 und 6 / Summe | 19 | 11 | 9 / Produkt | 18 | 18 | 18)_
+  - ☐ 1 und 18
+  - ☐ 2 und 9
+  - ☑ 3 und 6
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. 
+
+  | Zahlenpaar | 5 und 7 | 2 und 6 |
+  |---|---|---|
+  | Summe | **12** | **8** |
+  | Produkt | **35** | **12** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² − 6x + 5 = 0 hat die Lösungen 1 und 5. / Ergänze die Summe: 1 + 5 = ▢ / Ergänze das Produkt: 1 · 5 = ▢ _(Tabelle: Gleichung | x² − 6x + 5 = 0 / Lösungen | 1 und 5)_ Lösung: a = **6**, b = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Zahlen haben die Summe 12 und das Produkt 20. / Lies die Zahlen in der Tabelle ab. / Die Zahlen sind ▢ und ▢. _(Tabelle: Zahlenpaar | 1 und 20 | 2 und 10 | 4 und 5 / Summe | 21 | 12 | 9 / Produkt | 20 | 20 | 20)_ Lösung: a = **2**, b = **10**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Zahlen haben die Summe 12. / Ergänze die Tabelle. 
+
+  | Erste Zahl | 3 | 4 | 5 |
+  |---|---|---|---|
+  | Zweite Zahl | **9** | **8** | **7** |
+  | Summe | 12 | 12 | 12 |
+  | Produkt | 27 | 32 | 35 |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt x² − 12x + 20 = 0. / Ihre Lösungen haben die Summe 12 und das Produkt 20. / Kreuze die Lösungen an. _(Tabelle: Zahlenpaar | 1 und 20 | 2 und 10 | 4 und 5 / Summe | 21 | 12 | 9 / Produkt | 20 | 20 | 20)_
+  - ☐ x₁ = 20 und x₂ = 1
+  - ☑ x₁ = 10 und x₂ = 2
+  - ☐ x₁ = 5 und x₂ = 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nach dem Satz von Vieta gilt für x² + px + q = 0: Die Summe der Lösungen ist −p. Das Produkt der Lösungen ist q. *Beispiel:* x² − 5x + 6 = 0: Die Summe ist 5, das Produkt ist 6. Die Lösungen sind 2 und 3. *Lösungsschritt:* Suche zuerst alle Zahlenpaare mit dem Produkt q. Prüfe dann, welches Paar die Summe −p hat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² − 5x − 36 = 0 hat die Lösungen 9 und −4. / Prüfe mit dem Satz von Vieta. / Summe: 9 + (−4) = ▢ / Produkt: 9 · (−4) = ▢ Lösung: a = **5**, b = **−36**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösungen mit dem Satz von Vieta. / x² − 14x + 24 = 0 _(Tabelle: Zahlenpaar | 1 und 24 | 2 und 12 | 3 und 8 | 4 und 6 / Summe | 25 | 14 | 11 | 10 / Produkt | 24 | 24 | 24 | 24)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 12; x₂ = 2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Lösungen von x² + 5x + 6 = 0 gilt der Satz von Vieta. / Ergänze: x₁ + x₂ = ▢ / Ergänze: x₁ · x₂ = ▢ Lösung: a = **−5**, b = **6**
+- `04` AFB I · _Argumentieren_ · Tom löst die Gleichung x² − 11x + 28 = 0. / Er nennt die Lösungen −4 und −7. / Beurteile die Lösung mit dem Satz von Vieta. _(Tabelle: Zahlenpaar | Summe | Produkt / −4 und −7 | −11 | 28 / 4 und 7 | 11 | 28)_
+  - ☑ Stimmt nicht. / Richtig ist: x₁ = 7 und x₂ = 4.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist: x₁ = 28 und x₂ = 1.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösungen mit dem Satz von Vieta. / x² − 3x − 10 = 0 _(Tabelle: Zahlenpaar | 1 und −10 | −1 und 10 | 2 und −5 | −2 und 5 / Summe | −9 | 9 | −3 | 3 / Produkt | −10 | −10 | −10 | −10)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5; x₂ = −2
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung ihre Lösungen zu. Lösung: x² + 8x + 7 = 0 → −1 und −7, x² − 8x + 7 = 0 → 1 und 7, x² − 6x − 7 = 0 → −1 und 7
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für x² + px + q = 0 gilt x₁ + x₂ = −p und x₁ · x₂ = q. Aus den Lösungen 3 und 5 werden die Linearfaktoren (x − 3) · (x − 5) = 0, ausmultipliziert x² − 8x + 15 = 0. *Lösungsschritt:* Berechne die Summe und das Produkt der Lösungen. Die Summe steht mit umgekehrtem Vorzeichen vor x, das Produkt steht ohne x.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung mit den Lösungen −6 und −8 auf. / x² + ▢x + ▢ = 0 Lösung: p = **14**, q = **48**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (x − 6) · (x + 8) = 0 hat die Lösungen 6 und −8
+  - ☑ x² + 2x − 48 = 0 hat die Lösungen 6 und −8
+  - ☐ (x + 6) · (x − 8) = 0 hat die Lösungen 6 und −8
+  - ☐ x² − 2x − 48 = 0 hat die Lösungen 6 und −8
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² − 2,2x + 0,4 = 0 hat die Lösung 2. / Bestimme die zweite Lösung mit dem Satz von Vieta. / x₂ = ▢ Lösung: a = **0,2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Stelle die Gleichung mit den Lösungen 5 und 9 auf. / x² − ▢x + ▢ = 0 Lösung: p = **14**, q = **45**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bringe die Gleichung in die Normalform. / Bestimme dann die Lösungen mit dem Satz von Vieta. / 3x² − 30x + 63 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 7; x₂ = 3
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Multipliziere die Linearfaktoren aus. / (x − 2) · (x + 6) = x² + ▢x − ▢ Lösung: a = **4**, b = **12**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für x² + px + q = 0 gilt x₁ + x₂ = −p und x₁ · x₂ = q. Damit findest du eine zweite Lösung, einen Parameter oder Terme wie x₁² + x₂² = (x₁ + x₂)² − 2 · x₁ · x₂, ohne die Gleichung zu lösen. Bringe die Gleichung vorher in die Normalform.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung x² + px + 12 = 0 hat die Lösung 2. / Bestimme die zweite Lösung und p mit dem Satz von Vieta. / x₂ = ▢ / p = ▢ Lösung: a = **6**, p = **−8**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Lösungen von x² − 10x + q = 0 unterscheiden sich um 2. / Bestimme q. Lösung: **24**. Typische Fehler: 25 (sach-schritt-vergessen), 36 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gleichung hat die Lösungen 3 + √2 und 3 − √2. / Stelle die Gleichung auf. / x² − ▢x + ▢ = 0 Lösung: p = **6**, q = **7**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahlen x₁ und x₂ sind die Lösungen von x² − 8x + 3 = 0. / Berechne x₁² + x₂² mit dem Satz von Vieta. Lösung: **58**. Typische Fehler: 64 (binom-mittelglied), 70 (vorzeichen-vergessen), 61 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 3x² − 18x + 15 = 0 hat die Lösungen 1 und 5
+  - ☑ (x − 1) · (x − 5) = 0 hat die Lösungen 1 und 5
+  - ☐ x² + 6x + 5 = 0 hat die Lösungen 1 und 5
+  - ☑ x² − 6x + 5 = 0 hat die Lösungen 1 und 5
+  - ☐ x² − 5x + 6 = 0 hat die Lösungen 1 und 5
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Bestimme die Lösungen mit dem Satz von Vieta. / x² − x − 182 = 0 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 14; x₂ = −13
+
+## 9.2.4-B1: Ich kann Bruchgleichungen lösen, die auf eine quadratische Gleichung führen, und beachte, welche Zahlen nicht erlaubt sind.
+
+Grundlage, die F übt: In einer Wertetabelle sehen, für welche Zahl ein Bruchterm nicht berechnet werden kann, und die Lösung ablesen
+
+Baut auf: 9.2.3-L1 (Ich kann quadratische Gleichungen mit der Lösungsformel lösen.), 8.1.6-Q1 (Ich kann angeben, welche Zahlen für x nicht erlaubt sind, und Bruchgleichungen mit einem Nenner lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Durch 0 kannst du nicht teilen. Darum darf der Nenner eines Bruchs nie 0 sein. *Beispiel:* Bei 12 : x darfst du für x nicht 0 einsetzen. Für x = 3 ist 12 : 3 = 4. *Lösungsschritt:* Schau in die Tabelle. Bei „geht nicht“ ist der Nenner 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von {12⁄x−1}. / Eine Zahl darfst du für x nicht einsetzen. / Kreuze diese Zahl an. _(Tabelle: x | 1 | 2 | 3 | 4 | 5 / {12⁄x−1} | geht nicht | 12 | 6 | 4 | 3)_
+  - ☑ 1
+  - ☐ 12
+  - ☐ 0
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {12⁄x} = 3. / Lies die Lösung in der Tabelle ab. / x = ▢ _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 6 / {12⁄x} | geht nicht | 12 | 6 | 4 | 3 | 2)_ Lösung: a = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Bruchterm heißt {12⁄x−4}. / Ergänze: Der Nenner x − 4 wird 0 für x = ▢. _(Tabelle: x | 4 | 5 | 6 | 7 | 8 / {12⁄x−4} | geht nicht | 12 | 6 | 4 | 3)_ Lösung: a = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. 
+
+  | x | 1 | 2 | 3 | 4 | 6 |
+  |---|---|---|---|---|---|
+  | 12 : x | 12 | **6** | **4** | 3 | **2** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {20⁄x} = x − 1. / Vergleiche die beiden Zeilen der Tabelle. / Ergänze: Beide Seiten sind gleich für x = ▢. _(Tabelle: x | 1 | 2 | 4 | 5 | 10 / {20⁄x} | 20 | 10 | 5 | 4 | 2 / x − 1 | 0 | 1 | 3 | 4 | 9)_ Lösung: a = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Tabelle: x | 0 | 1 | 2 | 3 | 6 | 9 / {18⁄x} | geht nicht | 18 | 9 | 6 | 3 | 2)_
+  - ☐ 0 ist eine Lösung von {18⁄x} = 6
+  - ☐ 6 ist eine Lösung von {18⁄x} = 6
+  - ☑ 3 ist eine Lösung von {18⁄x} = 6
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe zuerst auf, welche Zahl du nicht einsetzen darfst. Multipliziere dann beide Seiten mit dem Nenner und löse die neue Gleichung. *Beispiel:* {6⁄x} = x + 1: Die Zahl 0 ist verboten. Mal x ergibt 6 = x² + x. Die Lösungen sind 2 und −3. *Lösungsschritt:* Multipliziere jedes Glied mit dem Nenner. Bringe dann alles auf eine Seite und nimm die Lösungsformel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {12⁄x+1} = 6. / Eine Zahl darfst du für x nicht einsetzen. / Kreuze diese Zahl an. _(Tabelle: x | −2 | −1 | 0 | 1 | 2 / {12⁄x+1} | −12 | geht nicht | 12 | 6 | 4)_
+  - ☐ 1
+  - ☐ 0
+  - ☑ −1
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt eine der Lösungen. / Löse die Gleichung. / {18⁄x} = x + 3 _(Tabelle: x | 1 | 2 | 3 | 6 | 9 / {18⁄x} | 18 | 9 | 6 | 3 | 2 / x + 3 | 4 | 5 | 6 | 9 | 12)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 3; x₂ = −6
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse {12⁄x} = x − 4 Schritt für Schritt. / Multipliziere beide Seiten mit x. / 12 = x² − ▢x / x² − 4x − 12 = 0 / x₁ = ▢ und x₂ = ▢ Lösung: a = **4**, b = **6**, c = **−2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {x+12⁄x} = x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = −3
+- `05` AFB II · _Argumentieren_ · Lena löst die Gleichung {32⁄x} = x − 4. / Sie schreibt: x₁ = 8 und x₂ = −4. / Beurteile die Lösung.
+  - ☑ Stimmt. / {32⁄x} = x − 4 hat die Lösungen 8 und −4.
+  - ☐ Stimmt nicht. / Richtig ist: x₁ = 4 und x₂ = −8.
+  - ☐ Stimmt nicht. / Richtig ist: x = 8.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {12⁄x−2} = 3. / Ergänze: Nicht einsetzen darfst du x = ▢. / Ergänze die Lösung: x = ▢ _(Tabelle: x | 2 | 3 | 4 | 5 | 6 | 8 / {12⁄x−2} | geht nicht | 12 | 6 | 4 | 3 | 2)_ Lösung: a = **2**, b = **6**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Definitionsmenge: Alle Zahlen, für die ein Nenner 0 wird, sind ausgeschlossen. Multipliziere dann jedes Glied mit dem Hauptnenner und vergleiche die Lösungen am Ende mit der Definitionsmenge. *Lösungsschritt:* Setze jeden Nenner gleich 0 und schließe diese Zahlen aus. Multipliziere dann beide Seiten mit dem Hauptnenner.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Definitionsmenge der Gleichung. / {8⁄x−8} + {6⁄x} = 4
+  - ☐ D = ℚ \ {8}
+  - ☐ D = ℚ \ {−8}
+  - ☑ D = ℚ \ {0; 8}
+  - ☐ D = ℚ \ {0; −8}
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {12⁄x} + 1 = x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = −3
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme die Definitionsmenge von {50⁄x−5} = x und löse die Gleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 10; x₂ = −5
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. Beachte die Definitionsmenge. / {x²⁄x−8} = {64⁄x−8} _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = −8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {3⁄x} + {3⁄x+8} = 1 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = −6
+- `06` AFB III · _Argumentieren_ · Emre löst die Gleichung {x²−7x⁄x−1} = {−6⁄x−1}. / Er schreibt: x₁ = 1 und x₂ = 6. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist: Es gibt keine Lösung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist: x = 6.
+  - ☐ Stimmt nicht. Richtig ist: x = 1.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schließe zuerst alle Zahlen aus, für die ein Nenner 0 wird: D = ℝ \ {…}. Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner. Eine Zahl, die nicht in der Definitionsmenge liegt, ist keine Lösung, auch wenn sie die neue Gleichung löst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Definitionsmenge der Gleichung. / {8⁄x²−16} = {1⁄x}
+  - ☐ D = ℝ \ {16}
+  - ☐ D = ℝ \ {0; 4}
+  - ☐ D = ℝ \ {−4; 4}
+  - ☑ D = ℝ \ {−4; 0; 4}
+  - ☐ D = ℝ \ {0; 16}
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme die Definitionsmenge von {x⁄x−1} + {2⁄x} = 3 und löse die Gleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = 0,5
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {6⁄x} = 2x − 11 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 6; x₂ = −0,5
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {x²−6x⁄x−1} = {−5⁄x−1} _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung {a⁄x} = x − 1 hat die Lösung 4. / Bestimme a und die zweite Lösung. / a = ▢ / x₂ = ▢ Lösung: a = **12**, z = **−3**
+- `06` AFB III · _Argumentieren_ · Lena löst die Gleichung {6⁄x} + 5 = x und rechnet: / 6 + 5 = x² / x₁ = √11 und x₂ = −√11 / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 6 und x₂ = −1.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 1 und x₂ = −6.
+  - ☐ Stimmt nicht. Richtig ist: x = 6.
+
+## 9.2.4-B2: Ich kann Textaufgaben mit Bruchgleichungen lösen.
+
+Grundlage, die F übt: Zu einer Situation mit gleichmäßigem Teilen den passenden Bruchterm wählen und Werte in der Tabelle ablesen
+
+Baut auf: 9.2.4-B1 (Ich kann Bruchgleichungen lösen, die auf eine quadratische Gleichung führen, und beachte, welche Zahlen nicht erlaubt sind.), 8.1.6-Q2 (Ich kann Bruchgleichungen mit dem Hauptnenner lösen, auch mit einer Summe im Nenner.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim gerechten Teilen rechnest du geteilt: Kosten geteilt durch die Anzahl der Personen. *Beispiel:* 4 Personen teilen sich 80 €. Jede zahlt 20 €, denn 80 : 4 = 20. *Lösungsschritt:* Schau in die Tabelle. Suche oben die Anzahl und lies darunter die Kosten ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 24 Kekse werden gerecht an x Kinder verteilt. / Kreuze den Term für die Kekse pro Kind an. _(Tabelle: Kinder | 2 | 3 | 4 | 6 / Kekse pro Kind | 12 | 8 | 6 | 4)_
+  - ☐ x : 24
+  - ☐ 24 · x
+  - ☑ 24 : x
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gruppe mietet eine Hütte für 180 €. / Alle zahlen gleich viel. / Lies ab, wie viel Euro jede von 5 Personen zahlt. _(Tabelle: Personen | 2 | 3 | 4 | 5 | 6 / Kosten pro Person in € | 90 | 60 | 45 | 36 | 30)_ Lösung: **36 €**. Typische Fehler: 30 (tabelle-falsche-zeile), 900 (bruchgl-mal-statt-geteilt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gruppe mietet eine Hütte für 240 €. / Jede Person zahlt 80 €. / Lies die Anzahl der Personen in der Tabelle ab. / Es sind ▢ Personen. _(Tabelle: Personen | 2 | 3 | 4 | 5 | 6 / Kosten pro Person in € | 120 | 80 | 60 | 48 | 40)_ Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Gruppe teilt sich 60 € gerecht. / Ergänze die Kosten pro Person in Euro. 
+
+  | Personen | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|
+  | Kosten pro Person in € | **30** | **20** | 15 | **12** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gruppe mietet eine Hütte für 240 €. / Erst wollen 4 Personen mitfahren. / Dann sind es 5 Personen. / Berechne, wie viel Euro jede Person jetzt weniger zahlt. _(Tabelle: Personen | 2 | 3 | 4 | 5 | 6 / Kosten pro Person in € | 120 | 80 | 60 | 48 | 40)_ Lösung: **12 €**. Typische Fehler: 48 (sach-schritt-vergessen), 60 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · x Personen teilen sich 180 € gerecht. / Jede Person zahlt 30 €. / Kreuze die passende Gleichung an. _(Tabelle: Personen | 2 | 3 | 4 | 5 | 6 / Kosten pro Person in € | 90 | 60 | 45 | 36 | 30)_
+  - ☐ 180 · x = 30
+  - ☑ 180 : x = 30
+  - ☐ x : 180 = 30
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kosten pro Person sind Gesamtkosten geteilt durch die Anzahl. Nimm am Ende nur die Lösung, die zur Frage passt. Eine Anzahl ist nie negativ. *Beispiel:* Die Gleichung x² + 2x − 24 = 0 hat die Lösungen 4 und −6. Es sind 4 Personen. *Lösungsschritt:* Löse die Gleichung mit der Lösungsformel. Streiche die Lösung, die nicht zur Frage passt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Gruppe mietet einen Bus für 240 €. / Mit 2 Personen mehr zahlt jede Person 4 € weniger. / Für die Anzahl x der Personen gilt x² + 2x − 120 = 0. / Berechne die Anzahl der Personen. _(Tabelle: Personen | x | x + 2 / Kosten pro Person in € | 240 : x | 240 : (x + 2))_ Lösung: **10**. Typische Fehler: −12 (sach-negative-loesung), 12 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · x Personen teilen sich 360 € gerecht. / Dann kommen 4 Personen dazu. / Kreuze den Term für die neuen Kosten pro Person an.
+  - ☑ 360 : (x + 4)
+  - ☐ 360 · (x + 4)
+  - ☐ 360 : x + 4
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Mia teilt 48 durch eine Zahl. / Das Ergebnis ist um 2 größer als die Zahl. / Dazu gehört die Gleichung {48⁄x} = x + 2. / Ergänze: Die Zahl ist ▢ oder ▢. Lösung: a = **6**, b = **−8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · x Personen teilen sich 60 € gerecht. / Jede Person zahlt 60 : x Euro. / Eine Anzahl ist nicht möglich. / Kreuze diese Anzahl an. _(Tabelle: Personen x | 0 | 1 | 2 | 3 | 4 / 60 : x | geht nicht | 60 | 30 | 20 | 15)_
+  - ☐ 1
+  - ☐ 60
+  - ☑ 0
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Radfahrer fährt 60 km weit. / In jeder Stunde fährt er x Kilometer. / Für die Strecke braucht er 4 Stunden. / Dazu gehört die Gleichung {60⁄x} = 4. / Berechne x. _(Tabelle: Kilometer in einer Stunde | 10 | 12 | 15 | 20 / Stunden für 60 km | 6 | 5 | 4 | 3)_ Lösung: **15**. Typische Fehler: 240 (bruchgl-mal-statt-geteilt), 56 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahl x ist die Anzahl der Personen in einem Boot. / Die Gleichung x² + 2x − 24 = 0 hat die Lösungen 4 und −6. / Kreuze den passenden Antwortsatz an.
+  - ☐ Im Boot sitzen 4 oder −6 Personen.
+  - ☐ Im Boot sitzen 6 Personen.
+  - ☑ Im Boot sitzen 4 Personen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür x steht, und schreibe beide Anteile als Bruchterme. Der Unterschied der Anteile ergibt die Gleichung. Multipliziere mit dem Hauptnenner und prüfe, welche Lösung zur Frage passt. *Lösungsschritt:* Schreibe den Anteil vorher und den Anteil nachher auf. Stelle daraus die Gleichung auf und multipliziere mit dem Hauptnenner.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Klasse mietet einen Bus für 400 €. / Weil 4 Kinder krank sind, zahlt jedes der übrigen Kinder 5 € mehr als geplant. / Berechne, wie viele Kinder mitfahren wollten. Lösung: **20**. Typische Fehler: 16 (sach-frage-verfehlt), −16 (sach-negative-loesung).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Freunde kaufen zusammen ein Geschenk für 120 €. / Machen 2 weitere Freunde mit, zahlt jeder 5 € weniger. / Berechne, wie viele Freunde es am Anfang sind. Lösung: **6**. Typische Fehler: 8 (sach-frage-verfehlt), −8 (sach-negative-loesung).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fahrzeug braucht für 240 km eine bestimmte Zeit. / Fährt es in jeder Stunde 20 km mehr, dann ist es eine Stunde früher am Ziel. / Berechne, wie viele Kilometer es in einer Stunde fährt. Lösung: **60**. Typische Fehler: 80 (sach-frage-verfehlt), −80 (sach-negative-loesung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Summe aus einer Zahl und ihrem Kehrwert ist 5,2. / Bestimme alle Zahlen, für die das stimmt. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5; x₂ = 0,2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat den Flächeninhalt 32 cm² und die Breite x. / Seine Länge {32⁄x} ist um 4 cm größer als die Breite. / Berechne die Breite. Lösung: **4 cm**. Typische Fehler: 8 (sach-frage-verfehlt), −8 (sach-negative-loesung).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Klasse mietet einen Bus für 480 €. Geplant sind x Kinder. / Weil 4 Kinder krank sind, zahlt jedes der übrigen Kinder 4 € mehr als geplant. / Kreuze die passende Gleichung an.
+  - ☑ {480⁄x−4} − {480⁄x} = 4
+  - ☐ {476⁄x} − {480⁄x} = 4
+  - ☐ {480⁄x} − {480⁄x−4} = 4
+  - ☐ {480⁄x−4} = 4
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege fest, wofür x steht, und drücke jede Größe als Bruchterm aus: Anteil gleich Kosten durch Anzahl, Zeit gleich Strecke durch Geschwindigkeit, Anteil pro Stunde gleich 1 durch Zeit. Multipliziere mit dem Hauptnenner und prüfe, welche Lösung zur Situation passt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Zuflüsse füllen ein Becken zusammen in 8 Stunden. / Allein braucht der eine Zufluss 12 Stunden länger als der andere. / Berechne, wie viele Stunden der schnellere Zufluss allein braucht. Lösung: **12 h**. Typische Fehler: 24 (sach-frage-verfehlt), 16 (je-mehr-proportional).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Boot fährt 24 km flussaufwärts und dieselbe Strecke zurück. Dafür braucht es zusammen 10 Stunden. / Der Fluss fließt in jeder Stunde 1 km weit. / Berechne, wie viele Kilometer das Boot in stehendem Wasser in einer Stunde fährt. Lösung: **5**. Typische Fehler: 6 (sach-frage-verfehlt), 4 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für die geplante Anzahl x der Kinder gilt {120⁄x−2} − {120⁄x} = 2. / Die Rechnung liefert x₁ = 12 und x₂ = −10. / Kreuze die richtige Aussage an.
+  - ☑ Nur 12 passt, denn eine Anzahl ist positiv.
+  - ☐ Keine Zahl passt, denn eine Bruchgleichung hat nur eine Lösung.
+  - ☐ Beide Zahlen passen, denn beide lösen die Gleichung.
+  - ☐ Nur 10 passt, denn 2 Kinder fehlen.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Addiert man zu einer Zahl das 9-Fache ihres Kehrwerts, so erhält man 10. / Bestimme alle Zahlen, für die das stimmt. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 9; x₂ = 1
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gruppe plant eine Fahrt für 120 €. Weil 2 Personen absagen, zahlt jede der übrigen Personen 2 € mehr als geplant. / Berechne, wie viel Euro jede Person am Ende zahlt. Lösung: **12 €**. Typische Fehler: 10 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ida löst die Gleichung {120⁄x} − {120⁄x+2} = 2. / Sie schreibt: x₁ = −10 und x₂ = 12. / Beurteile die Lösung.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 10 und x₂ = −12.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 12 und x₂ = 10.
+  - ☐ Stimmt nicht. Richtig ist: x = 10.
+
+## 9.2.X2-W1: Ich kann Wurzelgleichungen durch Quadrieren lösen und die Lösungen mit der Probe prüfen.
+
+Grundlage, die F übt: Gleichungen wie √x = 5 durch Quadrieren lösen und mit der Quadratzahltafel prüfen
+
+Baut auf: 9.2.3-L1 (Ich kann quadratische Gleichungen mit der Lösungsformel lösen.), 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Steht die Wurzel allein, dann quadriere beide Seiten. Quadrieren heißt: mit sich selbst malnehmen. *Beispiel:* √x = 3: Quadriere beide Seiten. Dann ist x = 3 · 3 = 9. *Lösungsschritt:* Nimm die Zahl rechts mit sich selbst mal. Die Tafel der Quadratzahlen hilft dir.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme x. / √x = 9 _(Bild: quadrattafel)_ Lösung: **81**. Typische Fehler: 18 (quadrat-verdoppelt), 9 (wurzelgl-eine-seite).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse √x = 6 durch Quadrieren. / Ergänze: x = 6 · 6 = ▢ _(Bild: quadrattafel)_ Lösung: a = **36**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe x = 100 in der Gleichung √x = 10. / Ergänze: √100 = ▢ _(Bild: quadrattafel)_ Lösung: a = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Lösung der Gleichung an. / √x = 4 _(Bild: quadrattafel)_
+  - ☐ 2
+  - ☑ 16
+  - ☐ 8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jeder Gleichung ihre Lösung zu. _(Bild: quadrattafel)_ Lösung: √x = 5 → x = 25, √x = 3 → x = 9, √x = 6 → x = 36
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat den Flächeninhalt x. / Seine Seite √x ist 4 cm lang. / Bestimme x. _(Bild: rechtecke)_ Lösung: **16 cm²**. Typische Fehler: 8 (quadrat-verdoppelt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe die Wurzel allein auf eine Seite. Quadriere dann beide Seiten und löse die neue Gleichung. Mache am Ende die Probe. *Beispiel:* √(x + 1) = 3: Quadrieren ergibt x + 1 = 9. Also ist x = 8. Probe: √9 = 3. *Lösungsschritt:* Quadriere beide Seiten. Links fällt dann das Wurzelzeichen weg, rechts steht die Quadratzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme x. / √(x + 2) = 6 _(Bild: quadrattafel)_ Lösung: **34**. Typische Fehler: 4 (wurzelgl-eine-seite), 10 (quadrat-verdoppelt), 38 (vorzeichen-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Löse √(2x + 3) = 9 Schritt für Schritt. / Quadriere beide Seiten. / 2x + 3 = ▢ / x = ▢ _(Bild: quadrattafel)_ Lösung: a = **81**, b = **39**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Mache die Probe für x = 39 in √(2x + 3) = 9. / Ergänze: 2 · 39 + 3 = ▢ / Ergänze: √81 = ▢ Lösung: a = **81**, b = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Bringe zuerst die Wurzel allein auf eine Seite. / Bestimme dann x. / √x + 3 = 10 _(Bild: quadrattafel)_ Lösung: **49**. Typische Fehler: 100 (wurzelgl-eine-seite), 97 (wurzelgl-eine-seite), 7 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Tom löst die Gleichung √(x − 8) = 9. / Er schreibt: x − 8 = 9, also x = 17. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist: x = 73.
+  - ☑ Stimmt nicht. / Richtig ist: x = 89.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Bestimme x. / 3 · √x = 27 Lösung: **81**. Typische Fehler: 729 (sach-schritt-vergessen), 9 (wurzelgl-eine-seite).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe die Wurzel allein auf eine Seite und quadriere beide Seiten. Beim Quadrieren können Scheinlösungen entstehen: Setze darum jede Zahl in die Ausgangsgleichung ein. Eine Wurzel ist nie negativ. *Lösungsschritt:* Löse die quadrierte Gleichung mit der Lösungsformel. Mache dann für jede Zahl die Probe in der Ausgangsgleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. Mache die Probe. / √(3x + 4) = x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 4
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung √(4x + 5) = x führt nach dem Quadrieren auf die Zahlen 5 und −1. / Mache die Probe für x = −1. / Linke Seite: ▢ / Rechte Seite: ▢ Lösung: a = **1**, b = **−1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse √(x + 6) = x. / Mache für jede Zahl die Probe in der Ausgangsgleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 3
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung √(x + 12) = x führt nach dem Quadrieren auf die Zahlen 4 und −3. / Kreuze die Scheinlösung an.
+  - ☑ −3
+  - ☐ 4
+  - ☐ Es gibt keine Scheinlösung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. Mache die Probe. / √(x + 13) = x + 1 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 3
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / √(x + 3) = −5 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: keine Lösung
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe die Wurzel allein auf eine Seite und quadriere beide Seiten; rechts entsteht oft ein Binom. Quadrieren ist keine Äquivalenzumformung: Jede Zahl muss die Probe in der Ausgangsgleichung bestehen. Es können beide, eine oder keine der Zahlen Lösungen sein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. Mache die Probe. / √(x + 1) = x − 1 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 3
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Löse √(5 − x) = x + 1. / Mache für jede Zahl die Probe in der Ausgangsgleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = 1
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. Mache die Probe. / √(5x − 4) = x _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = 1
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gleichung √(x + a) = x hat die Lösung 4. / Bestimme a. Lösung: **12**. Typische Fehler: 16 (sach-schritt-vergessen), 20 (vorzeichen-vergessen).
+- `05` AFB II · _Argumentieren_ · Emre löst die Gleichung √(3x + 10) = x. / Er quadriert und schreibt: x₁ = 5 und x₂ = −2. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x = −2.
+  - ☐ Stimmt nicht. Richtig ist: Es gibt keine Lösung.
+  - ☑ Stimmt nicht. Richtig ist: x = 5.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Eine Wurzelgleichung kann zwei Lösungen haben.
+  - ☐ Bei Wurzelgleichungen ist die Probe freiwillig.
+  - ☐ Jede Wurzelgleichung hat eine Scheinlösung.
+  - ☑ Eine Quadratwurzel ist nie negativ.
+  - ☐ Quadrieren ändert die Lösungen einer Gleichung nie.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -1678,15 +2431,26 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `wurzel-nicht-fertig` | Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18). | Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken. | Du suchst jetzt die größte Quadratzahl als Faktor. |
 | `wurzel-teilweise-rest` | Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10). | Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5. | Du teilst beim Zerlegen jetzt durch die Quadratzahl. |
 | `verhaeltnis-als-anteil` | Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5. | Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen. | Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile. |
+| `quad-loesung-vergessen` | Gibt bei einer quadratischen Gleichung nur eine von zwei Lösungen an, meist nur die positive (x² = 25, also x = 5). | Eine quadratische Gleichung kann zwei Lösungen haben. Auch die Gegenzahl ergibt quadriert dieselbe Zahl: (−5)² = 25. | Du denkst jetzt an beide Lösungen einer quadratischen Gleichung. |
+| `quad-loesung-vorzeichen` | Gibt die Lösungen mit vertauschtem Vorzeichen an, zum Beispiel liest aus (x − 3) · (x + 5) = 0 die Lösungen −3 und 5. | Prüfe die Vorzeichen mit der Probe: Setze jede Lösung in die Gleichung ein. Die Klammer (x − 3) wird für x = 3 zu 0. | Du achtest jetzt auf die Vorzeichen der beiden Lösungen. |
+| `quad-negativ-geloest` | Gibt für x² = a mit negativem a eine Lösung an, zum Beispiel x = −3 für x² = −9. | Ein Quadrat ist nie negativ: Auch (−3)² ist 9. Steht rechts eine negative Zahl, gibt es keine Lösung. | Du weißt jetzt: Ein Quadrat ist nie negativ. |
+| `quad-durch-x-geteilt` | Teilt eine Gleichung wie x² = 5x durch x und verliert so die Lösung 0. | Teile nicht durch x, denn x kann 0 sein. Bringe alles auf eine Seite und klammere x aus. | Du klammerst x jetzt aus und teilst nicht mehr durch x. |
+| `nullprodukt-nicht-null` | Wendet den Satz vom Nullprodukt an, obwohl auf der anderen Seite nicht 0 steht, oder setzt nur einen Faktor gleich 0. | Der Satz vom Nullprodukt gilt nur, wenn auf der anderen Seite 0 steht. Dann wird jeder Faktor einzeln gleich 0 gesetzt. | Du nutzt den Satz vom Nullprodukt jetzt nur bei einer 0 auf der anderen Seite. |
+| `quad-ergaenzung-falsch` | Ergänzt mit der Zahl vor x oder ihrem Quadrat statt mit dem Quadrat der Hälfte (x² + 6x mit 6 oder 36 statt 9). | Die quadratische Ergänzung ist das Quadrat der halben Zahl vor x: Die Hälfte von 6 ist 3, und 3² ist 9. | Du halbierst jetzt die Zahl vor x und quadrierst sie dann. |
+| `quad-ergaenzung-einseitig` | Addiert die quadratische Ergänzung nur auf einer Seite der Gleichung. | Was du links ergänzt, musst du auch rechts addieren. Sonst ändert sich die Gleichung. | Du ergänzt jetzt auf beiden Seiten der Gleichung dieselbe Zahl. |
+| `pq-vorzeichen` | Liest p oder q ohne Vorzeichen ab oder rechnet in der Lösungsformel mit +p⁄2 statt −p⁄2. | Das Vorzeichen gehört zur Zahl: Bei x² − 6x + 8 = 0 ist p = −6. Die Formel beginnt mit −p⁄2, hier also mit 3. | Du liest p und q jetzt mit ihren Vorzeichen ab. |
+| `pq-nicht-normalform` | Setzt in die Lösungsformel ein, ohne die Gleichung vorher in die Normalform zu bringen (durch die Zahl vor x² teilen, rechts 0). | Die Lösungsformel gilt nur für die Normalform x² + px + q = 0. Teile zuerst jedes Glied durch die Zahl vor x². | Du bringst die Gleichung jetzt zuerst in die Normalform. |
+| `pq-halbieren-vergessen` | Rechnet in der Lösungsformel mit p statt mit p⁄2. | In der Lösungsformel steht die Hälfte von p: vorne −p⁄2 und unter der Wurzel (p⁄2)². | Du halbierst p jetzt in der Lösungsformel. |
+| `pq-q-addiert` | Addiert q unter der Wurzel, statt es abzuziehen, oder übersieht ein negatives q. | Unter der Wurzel steht (p⁄2)² − q. Ist q negativ, ziehst du eine negative Zahl ab. Das ist dasselbe wie Addieren. | Du ziehst q unter der Wurzel jetzt ab. |
+| `diskriminante-anzahl` | Schließt von der Diskriminante falsch auf die Anzahl der Lösungen, zum Beispiel „0 heißt keine Lösung“. | Ist die Zahl unter der Wurzel positiv, gibt es zwei Lösungen. Bei 0 gibt es genau eine, bei einer negativen Zahl keine. | Du liest die Anzahl der Lösungen jetzt an der Zahl unter der Wurzel ab. |
+| `vieta-vorzeichen` | Setzt beim Satz von Vieta die Summe der Lösungen gleich p statt gleich −p. | Die Summe der Lösungen ist −p. Bei x² − 7x + 12 = 0 ist p = −7, die Summe ist also 7. | Du weißt jetzt: Die Summe der Lösungen ist −p. |
+| `vieta-verwechselt` | Verwechselt beim Satz von Vieta Summe und Produkt der Lösungen. | Die Summe der Lösungen gehört zur Zahl vor x, das Produkt zur Zahl ohne x. | Du hältst Summe und Produkt beim Satz von Vieta jetzt auseinander. |
+| `wurzelgl-probe-fehlt` | Nennt bei einer Wurzelgleichung eine Scheinlösung als Lösung, weil die Probe fehlt. | Beim Quadrieren können Zahlen dazukommen, die die Gleichung gar nicht lösen. Setze jede Zahl in die Ausgangsgleichung ein. | Du machst bei Wurzelgleichungen jetzt immer die Probe. |
+| `wurzelgl-eine-seite` | Quadriert nur eine Seite der Wurzelgleichung oder lässt nur das Wurzelzeichen weg. | Quadriere beide Seiten. Aus √x = 5 wird x = 25, denn 5² = 25. | Du quadrierst jetzt beide Seiten der Gleichung. |
+| `sach-negative-loesung` | Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge. | Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ. | Du prüfst jetzt jede Lösung an der Frage der Aufgabe. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.2.1-L1 Ich kann rein quadratische Gleichungen und Textaufgaben dazu lösen. Baut auf: nur Grundschulstoff
-- 9.2.2-L1 Ich kann mithilfe von Algorithmen gemischt quadratische Gleichungen lösen. Baut auf: nur Grundschulstoff
-- 9.2.3-L1 Ich kann mittels der Lösungsformel Gleichungen lösen und die Anzahl der Lösungen bestimmen. Baut auf: nur Grundschulstoff
-- 9.2.X1-L1 Ich kann mit dem Satz von Vieta Lösungen von Gleichungen überprüfen und Gleichungen aufstellen. Baut auf: nur Grundschulstoff
-- 9.2.4-L1 Ich kann Bruchgleichungen und Textaufgaben dazu lösen. Baut auf: nur Grundschulstoff
-- 9.2.X2-L1 Ich kann Wurzelgleichungen durch einmaliges Quadrieren und Äquivalenzumformung lösen. Baut auf: nur Grundschulstoff
 - 9.3.1-L1 Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen. Baut auf: nur Grundschulstoff
 - 9.3.X1-L1 Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen. Baut auf: nur Grundschulstoff
 - 9.3.2-L1 Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen. Baut auf: nur Grundschulstoff

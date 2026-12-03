@@ -216,7 +216,7 @@ export function potenzen9() {
   // ================= Z2: kleine Zahlen =================
   const hYF = H('F', 'Beim Teilen durch 10 wandert das Komma eine Stelle nach links. Durch 1000 heißt: drei Stellen nach links.',
     ['1 : 10 = 0,1.', '1 : 100 = 0,01.'], 'Schau in die Stellenwerttafel. Schiebe die 1 so viele Stellen nach rechts, wie die Zahl Nullen hat.');
-  const kt = (wert, stellen) => { const s = String(wert).padStart(stellen + 1, '0'); return B.kommaTafel(['E', 'z', 'h', 't', 'zt'].slice(0, stellen + 1), s.split('').map(Number)); };
+  const kt = (wert, stellen) => { const s = String(wert).padStart(stellen + 1, '0'); return B.kommaTafel(['E', 'z', 'h', 't', 'zt', 'ht'].slice(0, stellen + 1), s.split('').map(Number)); };
   S(Z2, 'F', [
     () => { const k = zz(2, 3), t = 10 ** k;
       return luecken(`Ergänze: 1 : ${fz(t)} = {{a}}`, { a: lk(dz(1, k), [[dz(1, k + 1), 'potenz-nullen'], [dz(1, k - 1), 'potenz-nullen']]) }, hYF, { bild: kt(1, k), nachweis: RG(`1 : ${fz(t)} = {{a}}`) }); },

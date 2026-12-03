@@ -3,9 +3,9 @@
 Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 9, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744391-2), und das Kompetenzraster des Verlags zu Klasse 9 (Klett 2019), beide von der Lehrkraft am 02.12.2026 geliefert. Dazu Kopiervorlagen zu den Kapiteln 4 (KV 54 bis 56), 5 (KV 68 und 69) und 7 (KV 95 bis 98) als Beispiele für die Schwierigkeitsstufen. Zu Kapitel 1 gibt es keine Kopiervorlagen.
 
 Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 8.
-Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 02.12.2026 (ADR 0078). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut ist bisher nur Kapitel 1.
+Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 02.12.2026 (ADR 0078), und von Kapitel 2, abgestimmt in der Fragerunde am 03.12.2026 (ADR 0079). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut sind bisher die Kapitel 1 und 2.
 
-Eine Niveauübersicht der Lehrkraft gibt es für Klasse 9 noch nicht. Die Stufen von Kapitel 1 stehen in ADR 0078. Die Nummern im Bildungsplan 2016 sind noch nicht eingetragen.
+Eine Niveauübersicht der Lehrkraft gibt es für Klasse 9 noch nicht. Die Stufen von Kapitel 1 stehen in ADR 0078, die von Kapitel 2 in ADR 0079. Die Nummern im Bildungsplan 2016 sind noch nicht eingetragen.
 
 ## Regeln für die Marken im Buch
 
@@ -35,12 +35,14 @@ Gebaut in Version 0.95 (ADR 0078): 16 Lernziele, zusammen 384 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 2.1 | Rein quadratische Gleichungen | Pflicht ab M | Ich kann rein quadratische Gleichungen und Textaufgaben dazu lösen. |
-| 2.2 | Gemischt quadratische Gleichungen | Pflicht ab M | Ich kann mithilfe von Algorithmen gemischt quadratische Gleichungen lösen. |
-| 2.3 | Lösungsformel | Pflicht ab M | Ich kann mittels der Lösungsformel Gleichungen lösen und die Anzahl der Lösungen bestimmen. |
-| 2.X1 | Satz von Vieta | EXTRA | Ich kann mit dem Satz von Vieta Lösungen von Gleichungen überprüfen und Gleichungen aufstellen. |
-| 2.4 | Bruchgleichungen | Pflicht ab M | Ich kann Bruchgleichungen und Textaufgaben dazu lösen. |
-| 2.X2 | Wurzelgleichungen | EXTRA | Ich kann Wurzelgleichungen durch einmaliges Quadrieren und Äquivalenzumformung lösen. |
+| 2.1 | Rein quadratische Gleichungen | Pflicht ab M | Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.<br>Ich kann zu Flächen und Zahlenrätseln eine rein quadratische Gleichung aufstellen und lösen. |
+| 2.2 | Gemischt quadratische Gleichungen | Pflicht ab M | Ich kann quadratische Gleichungen durch Ausklammern und mit dem Satz vom Nullprodukt lösen.<br>Ich kann quadratische Gleichungen mit einer binomischen Formel und mit der quadratischen Ergänzung lösen. |
+| 2.3 | Lösungsformel | Pflicht ab M | Ich kann quadratische Gleichungen mit der Lösungsformel lösen.<br>Ich kann die Anzahl der Lösungen bestimmen und Textaufgaben mit der Lösungsformel lösen. |
+| 2.X1 | Satz von Vieta | EXTRA | Ich kann mit dem Satz von Vieta Lösungen überprüfen und Gleichungen aufstellen. |
+| 2.4 | Bruchgleichungen | Pflicht ab M | Ich kann Bruchgleichungen lösen, die auf eine quadratische Gleichung führen, und beachte, welche Zahlen nicht erlaubt sind.<br>Ich kann Textaufgaben mit Bruchgleichungen lösen. |
+| 2.X2 | Wurzelgleichungen | EXTRA | Ich kann Wurzelgleichungen durch Quadrieren lösen und die Lösungen mit der Probe prüfen. |
+
+Gebaut in Version 0.96 (ADR 0079): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niveau und Lernziel. Es gilt nur die Lösungsformel für x² + px + q = 0. F hat immer ein Bild oder eine Tabelle und rechnet mit natürlichen Zahlen; die Lösungsformel steht dort mit fertig eingesetzten Zahlen als Lückentext. G rechnet mit ganzen Zahlen und nutzt den Satz vom Nullprodukt. M nimmt Brüche, Dezimalzahlen, Normalform, Diskriminante und das Aufstellen dazu. E rechnet mit Parametern, sucht Fehler und hat Lösungen mit Wurzeln. Kein Taschenrechner, keine Mengenschreibweise für die Lösungen. Die Eingabe „Lösungen“ hat zwei Felder für x₁ und x₂ und die Schalter „Nur eine Lösung“ und „Keine Lösung“. Heftaufgaben in R2, A2, L1, L2, B1 und W1 je eine auf M und E, zusammen 12. Parabeln kommen erst in Kapitel 5.
 
 ## Kapitel 3: Ähnlichkeit
 

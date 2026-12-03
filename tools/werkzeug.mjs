@@ -590,6 +590,24 @@ const KIND = {
   'wurzelexponent-ignoriert': 'Du achtest jetzt auf die kleine Zahl vor dem Wurzelzeichen.',
   'wurzel-nicht-fertig': 'Du suchst jetzt die größte Quadratzahl als Faktor.',
   'wurzel-teilweise-rest': 'Du teilst beim Zerlegen jetzt durch die Quadratzahl.',
+  // Klasse 9, Kapitel 2 (ADR 0079)
+  'quad-loesung-vergessen': 'Du denkst jetzt an beide Lösungen einer quadratischen Gleichung.',
+  'quad-loesung-vorzeichen': 'Du achtest jetzt auf die Vorzeichen der beiden Lösungen.',
+  'quad-negativ-geloest': 'Du weißt jetzt: Ein Quadrat ist nie negativ.',
+  'quad-durch-x-geteilt': 'Du klammerst x jetzt aus und teilst nicht mehr durch x.',
+  'nullprodukt-nicht-null': 'Du nutzt den Satz vom Nullprodukt jetzt nur bei einer 0 auf der anderen Seite.',
+  'quad-ergaenzung-falsch': 'Du halbierst jetzt die Zahl vor x und quadrierst sie dann.',
+  'quad-ergaenzung-einseitig': 'Du ergänzt jetzt auf beiden Seiten der Gleichung dieselbe Zahl.',
+  'pq-vorzeichen': 'Du liest p und q jetzt mit ihren Vorzeichen ab.',
+  'pq-nicht-normalform': 'Du bringst die Gleichung jetzt zuerst in die Normalform.',
+  'pq-halbieren-vergessen': 'Du halbierst p jetzt in der Lösungsformel.',
+  'pq-q-addiert': 'Du ziehst q unter der Wurzel jetzt ab.',
+  'diskriminante-anzahl': 'Du liest die Anzahl der Lösungen jetzt an der Zahl unter der Wurzel ab.',
+  'vieta-vorzeichen': 'Du weißt jetzt: Die Summe der Lösungen ist −p.',
+  'vieta-verwechselt': 'Du hältst Summe und Produkt beim Satz von Vieta jetzt auseinander.',
+  'wurzelgl-probe-fehlt': 'Du machst bei Wurzelgleichungen jetzt immer die Probe.',
+  'wurzelgl-eine-seite': 'Du quadrierst jetzt beide Seiten der Gleichung.',
+  'sach-negative-loesung': 'Du prüfst jetzt jede Lösung an der Frage der Aufgabe.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1034,6 +1052,24 @@ export const fehlvorstellungen = {
   'wurzel-nicht-fertig': fv('Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18).', 'Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken.'),
   'wurzel-teilweise-rest': fv('Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10).', 'Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5.'),
   'verhaeltnis-als-anteil': fv('Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5.', 'Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen.'),
+  // Klasse 9, Kapitel 2 (ADR 0079)
+  'quad-loesung-vergessen': fv('Gibt bei einer quadratischen Gleichung nur eine von zwei Lösungen an, meist nur die positive (x² = 25, also x = 5).', 'Eine quadratische Gleichung kann zwei Lösungen haben. Auch die Gegenzahl ergibt quadriert dieselbe Zahl: (−5)² = 25.'),
+  'quad-loesung-vorzeichen': fv('Gibt die Lösungen mit vertauschtem Vorzeichen an, zum Beispiel liest aus (x − 3) · (x + 5) = 0 die Lösungen −3 und 5.', 'Prüfe die Vorzeichen mit der Probe: Setze jede Lösung in die Gleichung ein. Die Klammer (x − 3) wird für x = 3 zu 0.'),
+  'quad-negativ-geloest': fv('Gibt für x² = a mit negativem a eine Lösung an, zum Beispiel x = −3 für x² = −9.', 'Ein Quadrat ist nie negativ: Auch (−3)² ist 9. Steht rechts eine negative Zahl, gibt es keine Lösung.'),
+  'quad-durch-x-geteilt': fv('Teilt eine Gleichung wie x² = 5x durch x und verliert so die Lösung 0.', 'Teile nicht durch x, denn x kann 0 sein. Bringe alles auf eine Seite und klammere x aus.'),
+  'nullprodukt-nicht-null': fv('Wendet den Satz vom Nullprodukt an, obwohl auf der anderen Seite nicht 0 steht, oder setzt nur einen Faktor gleich 0.', 'Der Satz vom Nullprodukt gilt nur, wenn auf der anderen Seite 0 steht. Dann wird jeder Faktor einzeln gleich 0 gesetzt.'),
+  'quad-ergaenzung-falsch': fv('Ergänzt mit der Zahl vor x oder ihrem Quadrat statt mit dem Quadrat der Hälfte (x² + 6x mit 6 oder 36 statt 9).', 'Die quadratische Ergänzung ist das Quadrat der halben Zahl vor x: Die Hälfte von 6 ist 3, und 3² ist 9.'),
+  'quad-ergaenzung-einseitig': fv('Addiert die quadratische Ergänzung nur auf einer Seite der Gleichung.', 'Was du links ergänzt, musst du auch rechts addieren. Sonst ändert sich die Gleichung.'),
+  'pq-vorzeichen': fv('Liest p oder q ohne Vorzeichen ab oder rechnet in der Lösungsformel mit +p⁄2 statt −p⁄2.', 'Das Vorzeichen gehört zur Zahl: Bei x² − 6x + 8 = 0 ist p = −6. Die Formel beginnt mit −p⁄2, hier also mit 3.'),
+  'pq-nicht-normalform': fv('Setzt in die Lösungsformel ein, ohne die Gleichung vorher in die Normalform zu bringen (durch die Zahl vor x² teilen, rechts 0).', 'Die Lösungsformel gilt nur für die Normalform x² + px + q = 0. Teile zuerst jedes Glied durch die Zahl vor x².'),
+  'pq-halbieren-vergessen': fv('Rechnet in der Lösungsformel mit p statt mit p⁄2.', 'In der Lösungsformel steht die Hälfte von p: vorne −p⁄2 und unter der Wurzel (p⁄2)².'),
+  'pq-q-addiert': fv('Addiert q unter der Wurzel, statt es abzuziehen, oder übersieht ein negatives q.', 'Unter der Wurzel steht (p⁄2)² − q. Ist q negativ, ziehst du eine negative Zahl ab. Das ist dasselbe wie Addieren.'),
+  'diskriminante-anzahl': fv('Schließt von der Diskriminante falsch auf die Anzahl der Lösungen, zum Beispiel „0 heißt keine Lösung“.', 'Ist die Zahl unter der Wurzel positiv, gibt es zwei Lösungen. Bei 0 gibt es genau eine, bei einer negativen Zahl keine.'),
+  'vieta-vorzeichen': fv('Setzt beim Satz von Vieta die Summe der Lösungen gleich p statt gleich −p.', 'Die Summe der Lösungen ist −p. Bei x² − 7x + 12 = 0 ist p = −7, die Summe ist also 7.'),
+  'vieta-verwechselt': fv('Verwechselt beim Satz von Vieta Summe und Produkt der Lösungen.', 'Die Summe der Lösungen gehört zur Zahl vor x, das Produkt zur Zahl ohne x.'),
+  'wurzelgl-probe-fehlt': fv('Nennt bei einer Wurzelgleichung eine Scheinlösung als Lösung, weil die Probe fehlt.', 'Beim Quadrieren können Zahlen dazukommen, die die Gleichung gar nicht lösen. Setze jede Zahl in die Ausgangsgleichung ein.'),
+  'wurzelgl-eine-seite': fv('Quadriert nur eine Seite der Wurzelgleichung oder lässt nur das Wurzelzeichen weg.', 'Quadriere beide Seiten. Aus √x = 5 wird x = 25, denn 5² = 25.'),
+  'sach-negative-loesung': fv('Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge.', 'Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
@@ -1078,6 +1114,13 @@ export function gleichung(text, gl, loesung, weg, fehler, hilfen, extra) {
   // Nachweis: Der Prüfer rechnet die Lösung der Gleichung ohnehin selbst nach (tools/pruefe-gleichungen.mjs).
   const nachweis = [...(extra?.nachweis ?? []), { art: 'frei', grund: `${gl} hat die Lösung ${loesung}` }];
   return { format: 'gleichung', text, gleichung: gl, loesung: String(loesung), weg, typischeFehler, hilfen, ...mit(extra), nachweis };
+}
+// Klasse 9, Kapitel 2 (ADR 0079): die Lösungen einer quadratischen Gleichung, keine, eine oder zwei. `lsg` als Texte („−5“, „7⁄2“, „−2 + √3“),
+// `fehler` als [[[Werte], Fehlvorstellung]]; eine Fehlerliste, die der Lösung gleicht oder doppelt vorkommt, entfällt.
+export function loesungen(text, lsg, fehler, hilfen, extra) {
+  const k = (w) => [...w].map(String).sort().join('|'), gesehen = new Set([k(lsg)]);
+  const typischeFehler = (fehler ?? []).filter(([w, f]) => w && f && !gesehen.has(k(w)) && gesehen.add(k(w))).map(([werte, fehlvorstellung]) => ({ werte: werte.map(String), fehlvorstellung }));
+  return { format: 'loesungen', text, loesungen: lsg.map(String), typischeFehler, hilfen, ...mit(extra) };
 }
 export const L = (name) => ({ luecke: name });
 export const tabelle = (text, kopf, zeilen, werte, hilfen, extra) => ({

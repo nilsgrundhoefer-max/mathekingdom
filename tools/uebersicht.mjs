@@ -5,6 +5,7 @@ import { vieleckText } from '../src/schueler/vieleckbilder.js';
 import { termBildText } from '../src/schueler/termbilder.js';
 import { waageText } from '../src/schueler/gleichungbilder.js';
 import { gleichungLoesung } from '../src/schueler/gleichung.js';
+import { loesungenLoesung } from '../src/schueler/quadrat.js';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { zustand } from '../src/gemeinsam/kontrolle.js';
 import { schreibe } from '../src/schueler/groessen.js';
@@ -157,6 +158,8 @@ const loesung = (a) => {
     return `_(Gleichungssystem; ${[...(a.vorab ?? []).map((w) => `vorab: ${flach(w.text)} (Auswahl: ${w.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${flach(o.text)}`).join(' / ')})`), a.fuer && `x und y stehen für (Auswahl: ${a.fuer.optionen.map((o) => o.text).join(' / ')})`, a.aufstellen && `Gleichung aufstellen: ${a.aufstellen.vor ?? ''}▢${a.aufstellen.nach ?? ''} (Lösung ${a.aufstellen.loesung})`,
       a.weg === 'kette' ? `Umformungskette, Zeile 1 ist der Ansatz ${a.gleichung}${a.schritte ? `, Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}` : a.weg === 'ergebnis' ? `nur ${v} = … eintippen (aus ${a.gleichung})` : 'nur das Zahlenpaar eintippen', 'dann das Zahlenpaar (x; y)', a.punktprobe && 'Punktprobe in beiden Gleichungen', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${o.text}`).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${v} = ${a.loesung}, Zahlenpaar (${a.paar.loesung.join('; ')})**.${fehler((a.ansatzFehler ?? []).map((f) => ({ wert: f.gleichung, fehlvorstellung: f.fehlvorstellung })))}`; }
   if (a.format === 'gleichung') return `_(${[a.fuer && `x steht für (Auswahl: ${a.fuer.optionen.map((o) => o.text).join(' / ')})`, a.aufstellen && `Gleichung aufstellen: ${a.aufstellen.vor ?? ''}▢${a.aufstellen.nach ?? ''}`, a.weg === 'kette' ? `Umformungskette${a.schritte ? ` mit Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}; jede Zeile wird gegen die Zeile davor geprüft` : 'nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“', a.probe && 'Probe: Wert der linken und der rechten Seite', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => o.text).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${gleichungLoesung(a)}**.${fehler(a.typischeFehler)}`;
+  // Klasse 9, Kapitel 2 (ADR 0079): keine, eine oder zwei Lösungen in zwei Feldern, die Reihenfolge ist gleichgültig.
+  if (a.format === 'loesungen') return `_(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“${a.wurzel ? '; Taste √' : ''})_ Lösung: ${loesungenLoesung(a)}`;
   if (a.format === 'periode') return `_(Periodeneingabe: Ziffern vor der Periode und Periode in zwei Feldern)_ Lösung: ${zahl(a)}`;
   if (a.format === 'bruch') return `_(Brucheingabe${a.gemischt ? ' mit Feld für die Ganzen' : ''}; ${a.genau ? 'nur genau dieser Bruch ist richtig' : a.gekuerzt ? 'nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“' : a.form === 'gemischt' ? 'nur als gemischte Zahl richtig, sonst Hinweis „fast richtig“' : 'jeder gleichwertige Bruch ist richtig'})_ Lösung: ${zahl(a)}`;
   // Klasse 6 Kapitel 8 (ADR 0058): Streifen mit 20 Kästchen färben; nur die Anzahl je Farbe zählt.
