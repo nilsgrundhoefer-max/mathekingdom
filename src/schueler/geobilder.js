@@ -5,7 +5,7 @@
 // - Echte Zentimeter gibt es am Bildschirm nicht. Längen stehen in Kästchen (2 Kästchen = 1 cm) oder werden am gezeichneten Lineal abgelesen.
 // - Beim Ergänzen symmetrischer Figuren tippt das Kind auf F und G Kästchen an, ab M setzt es Eckpunkte.
 import { h, s } from './dom.js';
-import { lesePunkte, alsEingabe, gleich } from './geo.js';
+import { lesePunkte, alsEingabe, gleich, parabelDurch } from './geo.js';
 
 // ---------- Karogitter ----------
 // g: { b, h, achsen?, punkte?: [{ n, x, y, pos? }], linien?: [{ n?, a, b, art, stil? }], figuren?: [{ n?, ecken, stil? }],
@@ -19,6 +19,24 @@ const mz = (n) => (n < 0 ? `−${-n}` : String(n));
 // Klasse 6, Kapitel 7 (ADR 0050): Schaubild einer Zuordnung. Mit `skala: { x: { name, schritt, jede?, stellen? }, y: { … } }` tragen die Achsen
 // den Namen der Größe mit Einheit, und ein Kästchen ist `schritt` wert. Punkte und Lösungen stehen weiter in Kästchen.
 // `zuege: [{ punkte: [[x, y]], n?, stil? }]` sind Linienzüge durch die Punkte (Gerade durch den Nullpunkt, Kurve, Temperaturverlauf).
+// Klasse 9 Kapitel 5 (ADR 0082): `parabeln: [{ n?, a, d, e, stil? }]` sind Parabeln y = a(x − d)² + e, glatt gezeichnet und am Rand
+// des Gitters abgeschnitten. Ihr Name steht wie bei einem Linienzug nahe am Ende des sichtbaren Bogens.
+export const parabelY = (p, x) => p.a * (x - p.d) ** 2 + p.e;
+// Die sichtbaren Bögen einer Parabel als Linienzüge (in Einheiten), mit `rand` Kästchen Zugabe über den Rand des Gitters.
+export function parabelBoegen(g, p, rand = 0) {
+  const r = bereich(g), boegen = [];
+  let bogen = [];
+  for (let i = 0, n = Math.ceil((r.x1 - r.x0 + 2 * rand) / 0.05); i <= n; i++) {
+    const x = r.x0 - rand + i * 0.05, y = parabelY(p, x);
+    if (y >= r.y0 - rand && y <= r.y1 + rand) bogen.push([Math.round(x * 1000) / 1000, Math.round(y * 1000) / 1000]);
+    else if (bogen.length) { boegen.push(bogen); bogen = []; }
+  }
+  if (bogen.length) boegen.push(bogen);
+  return boegen.filter((b) => b.length > 1);
+}
+// Die Parabeln als benannte Linienzüge für den Beschriftungsplan: Ein Name steht am längsten sichtbaren Bogen.
+// Wie gezeichnet: mit einem Kästchen Rand (der Clip schneidet ihn ab, die Layoutprüfung sieht ihn).
+const parabelZuege = (g) => (g.parabeln ?? []).map((p) => { const b = parabelBoegen(g, p, 1); const l = b.sort((u, v) => v.length - u.length)[0] ?? [[p.d, p.e], [p.d, p.e]]; return { punkte: l.at(-1)[1] >= l[0][1] ? l : [...l].reverse(), n: p.n, stil: p.stil, parabel: true, scheitel: [p.d, p.e], oben: p.a > 0 }; });
 export const skalaZahl = (sk, kaestchen) => (kaestchen * sk.schritt).toFixed(sk.stellen ?? 0).replace('.', ',');
 function masse(g) {
   const sk = g.skala, [rl, rr, ro, ru] = sk ? [2.3, 1.3, 1.7, 2.2] : [RAND, RAND, RAND, RAND];
@@ -99,9 +117,12 @@ function beschriftungsplan(g, m) {
   const { X, Y, B, H } = m, P = ([x, y]) => [X(x), Y(y)];
   const strecken = [], belegt = [], marken = (g.punkte ?? []).map((p) => P([p.x, p.y]));
   const plan = { punkte: [], linien: [], figuren: [], zuege: [] };
+  const zuegeAlle = [...(g.zuege ?? []), ...parabelZuege(g)];
   (g.linien ?? []).forEach((l, i) => { const [p, q] = l.art === 'strecke' ? [l.a, l.b] : bisZumRand(g, l.a, l.b, l.art === 'strahl'); strecken.push({ a: P(p), b: P(q), linie: i }); });
   (g.figuren ?? []).forEach((f, i) => f.ecken.forEach((e, j) => strecken.push({ a: P(e), b: P(f.ecken[(j + 1) % f.ecken.length]), figur: i })));
-  (g.zuege ?? []).forEach((z, i) => z.punkte.slice(1).forEach((e, j) => strecken.push({ a: P(z.punkte[j]), b: P(e), zug: i })));
+  zuegeAlle.forEach((z, i) => z.punkte.slice(1).forEach((e, j) => strecken.push({ a: P(z.punkte[j]), b: P(e), zug: i })));
+  // Klasse 9 Kapitel 5: Auch Bögen einer Parabel außerhalb des längsten halten Namen fern.
+  (g.parabeln ?? []).forEach((p) => parabelBoegen(g, p, 1).forEach((b) => b.slice(1).forEach((e, j) => strecken.push({ a: P(b[j]), b: P(e), zug: -1 }))));
   const r = bereich(g);
   if (g.achsen || g.skala) strecken.push({ a: P([g.skala ? 0 : r.x0, 0]), b: P([r.x1, 0]) }, { a: P([0, g.skala ? 0 : r.y0]), b: P([0, r.y1]) });
   if (g.zentrum) { marken.push(P(g.zentrum)); belegt.push(kasten(X(g.zentrum[0] + 0.32), Y(g.zentrum[1] + 0.3), 'Z')); }
@@ -155,18 +176,22 @@ function beschriftungsplan(g, m) {
     plan.linien[i] = waehle(linienOrte(g, m, l, buendel), l.n, (st) => st.linie === i, -1, 13);
   });
   // 4. Namen der Linienzüge im Schaubild: am Ende des Zugs, sonst neben dem Zug weiter innen.
-  (g.zuege ?? []).forEach((z, i) => {
+  zuegeAlle.forEach((z, i) => {
     if (!z.n) return;
     // Enden zwei Züge im selben Punkt, wäre ein Name am Ende nicht zuzuordnen: Dann steht er gleich neben dem Zug.
-    const gemeinsam = g.zuege.some((x, j) => j !== i && gleich(x.punkte.at(-1), z.punkte.at(-1)));
+    const gemeinsam = zuegeAlle.some((x, j) => j !== i && gleich(x.punkte.at(-1), z.punkte.at(-1)));
     const e = P(z.punkte.at(-1)), orte = gemeinsam ? [] : [[e[0] + 4 - (5 + 9.5 * z.n.length) / 2, e[1] - 13]];
     const laengen = z.punkte.slice(1).map((q, j) => Math.hypot(X(q[0]) - X(z.punkte[j][0]), Y(q[1]) - Y(z.punkte[j][1]))), gesamt = laengen.reduce((a, b) => a + b, 0);
-    for (const t of [0.85, 0.7, 0.55, 0.4, 0.25]) {
+    // Klasse 9 Kapitel 5: Liegen Parabeln dicht beieinander, darf der Name auch weiter weg und näher am Scheitel stehen.
+    const anteile = z.parabel ? [0.85, 0.7, 0.55, 0.4, 0.25, 0.95, 0.15, 0.05] : [0.85, 0.7, 0.55, 0.4, 0.25];
+    for (const abstand of z.parabel ? [15, 24, 34] : [15]) for (const t of anteile) {
       let rest = gesamt * t, j = 0;
       while (j < laengen.length - 1 && rest > laengen[j]) rest -= laengen[j++];
       const a = P(z.punkte[j]), b = P(z.punkte[j + 1]), len = laengen[j] || 1, d = [(b[0] - a[0]) / len, (b[1] - a[1]) / len];
-      for (const seite of [1, -1]) orte.push([a[0] + d[0] * rest + d[1] * 15 * seite, a[1] + d[1] * rest - d[0] * 15 * seite]);
+      for (const seite of [1, -1]) orte.push([a[0] + d[0] * rest + d[1] * abstand * seite, a[1] + d[1] * rest - d[0] * abstand * seite]);
     }
+    // Zuletzt: direkt unter dem tiefsten (über dem höchsten) Punkt, wo bei ineinander liegenden Parabeln Platz bleibt.
+    if (z.parabel) { const sp = P(z.scheitel), v = z.oben ? 1 : -1; for (const dx of [0, -14, 14]) for (const dy of [15, 22]) orte.push([sp[0] + dx, sp[1] + v * dy]); }
     plan.zuege[i] = waehle(orte, z.n, (st) => st.zug === i);
   });
   return plan;
@@ -178,6 +203,7 @@ const beschreibung = (g) => [g.skala ? `Schaubild: nach rechts ${g.skala.x.name}
   !g.skala && g.punkte?.length && `Punkte ${g.punkte.map((p) => (g.achsen ? `${p.n ?? ''}(${mz(p.x)}|${mz(p.y)})` : p.n)).filter(Boolean).join(', ')}`,
   g.linien?.some((l) => l.n) && `Linien ${g.linien.filter((l) => l.n).map((l) => l.n).join(', ')}`,
   g.figuren?.length && `${g.figuren.length === 1 ? 'eine Figur' : `${g.figuren.length} Figuren`}`,
+  g.parabeln?.length && (g.parabeln.length === 1 ? 'eine Parabel' : `${g.parabeln.length} Parabeln`),
   g.dreiecke?.length && (g.dreiecke.length === 1 ? 'ein Steigungsdreieck' : `${g.dreiecke.length} Steigungsdreiecke`),
   g.zellen?.length && `${g.zellen.length} gefärbte Kästchen`].filter(Boolean).join(', ');
 
@@ -231,6 +257,20 @@ export function gitterSvg(g, dazu = {}) {
     svg.append(s('polyline', { points: eckenText(m, z.punkte), class: `linie zug${z.stil ? ` ${z.stil}` : ''}` }));
     if (z.n) svg.append(s('text', { x: ZL(plan.zuege[i][0]), y: ZL(plan.zuege[i][1] + 5), 'text-anchor': 'middle', class: 'linienname' }, z.n));
   });
+  if (g.parabeln?.length || dazu.parabel) {
+    const id = `mk-parabel-${++gitterId}`, nz = (g.zuege ?? []).length;
+    svg.append(s('clipPath', { id }, s('rect', { x: X(r.x0) - 2, y: Y(r.y1) - 2, width: g.b * u + 4, height: g.h * u + 4 })));
+    (g.parabeln ?? []).forEach((p, i) => {
+      for (const b of parabelBoegen(g, p, 1)) svg.append(s('polyline', { points: eckenText(m, b), class: `linie zug parabel${p.stil ? ` ${p.stil}` : ''}`, 'clip-path': `url(#${id})` }));
+      if (p.n) svg.append(s('text', { x: ZL(plan.zuege[nz + i][0]), y: ZL(plan.zuege[nz + i][1] + 5), 'text-anchor': 'middle', class: 'linienname' }, p.n));
+    });
+    // Was das Kind gezeichnet hat: eine Parabel durch die getippten Punkte, sonst ein Zug durch sie (ein Knick bleibt sichtbar).
+    if (dazu.parabel) {
+      const f = dazu.parabel;
+      if (f.a != null) for (const b of parabelBoegen(g, f, 1)) svg.append(s('polyline', { points: eckenText(m, b), class: 'linie zug parabel gesetzt', 'clip-path': `url(#${id})` }));
+      else if (f.punkte?.length > 1) svg.append(s('polyline', { points: eckenText(m, f.punkte), class: 'linie zug gesetzt' }));
+    }
+  }
   for (const d of g.dreiecke ?? []) {
     const o = dreieckOrte(d), [ex, ey] = o.ecke, [zx, zy] = o.ende, v = d.dy > 0 ? 1 : -1;
     svg.append(s('path', { d: `M${X(d.a[0])} ${Y(d.a[1])} L${X(ex)} ${Y(ey)} L${X(zx)} ${Y(zy)}`, class: 'steigungsdreieck' }),
@@ -273,7 +313,7 @@ export const gitterBild = (g) => h('figure', { class: 'datenbild geobild' }, git
 export function gitterEingabe(auf, letzte, gesperrt) {
   const g = auf.gitter, m = masse(g), art = auf.eingabe, zellen = art === 'zellen';
   // offen: Die Aufgabe verrät nicht, wie viele Punkte es sind („Markiere alle Punkte, die …“).
-  const soll = art === 'linien' ? 4 : art === 'linie' || art === 'kreis' ? 2 : zellen || auf.offen ? Infinity : auf.loesung.length;
+  const soll = art === 'linien' ? 4 : art === 'linie' || art === 'kreis' ? 2 : zellen || auf.offen || art === 'parabel' ? Infinity : auf.loesung.length;
   // Die Antwort auf die Nachfrage steht in eckigen Klammern hinter den Punkten und gehört nicht zu ihnen.
   let gesetzt = lesePunkte(String(letzte ?? '').replace(/ ?\[.*\]$/s, ''));
   const r = bereich(g);
@@ -285,8 +325,9 @@ export function gitterEingabe(auf, letzte, gesperrt) {
   const anweisung = { punkte: auf.offen ? 'Tippe alle passenden Gitterpunkte an. Ein zweiter Tipp auf einen Punkt nimmt ihn wieder weg.' : soll === 1 ? 'Tippe auf den Gitterpunkt, an dem der Punkt liegen soll.' : `Tippe ${soll} Gitterpunkte an. Ein zweiter Tipp auf einen Punkt nimmt ihn wieder weg.`,
     linie: 'Tippe zwei Gitterpunkte an. Das Programm zeichnet die Linie durch beide Punkte.',
     linien: 'Tippe für jede Gerade zwei Gitterpunkte an. Das Programm zeichnet die Geraden.',
+    parabel: 'Tippe den Scheitelpunkt und links und rechts davon je zwei Punkte der Parabel an. Das Programm zeichnet die Parabel durch die Punkte. Ein zweiter Tipp auf einen Punkt nimmt ihn wieder weg.',
     kreis: 'Tippe zuerst den Mittelpunkt an und dann einen Punkt auf der Kreislinie. Das Programm zeichnet den Kreis.', zellen: 'Tippe die Kästchen an, die gefärbt sein sollen. Ein zweiter Tipp macht ein Kästchen wieder leer.' }[art];
-  const stand = () => (zellen ? `${gesetzt.length} Kästchen gefärbt` : art === 'kreis' ? (gesetzt.length === 2 ? 'Der Kreis ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Der Mittelpunkt ist gesetzt. Tippe einen Punkt auf der Kreislinie an.' : '') : art === 'linie' ? (gesetzt.length === 2 ? 'Die Linie ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Ein Punkt ist gesetzt. Tippe den zweiten an.' : '')
+  const stand = () => (zellen ? `${gesetzt.length} Kästchen gefärbt` : art === 'parabel' ? `${gesetzt.length} ${gesetzt.length === 1 ? 'Punkt' : 'Punkte'} gesetzt${gesetzt.length && gesetzt.length < 5 ? ' (mindestens 5)' : ''}` : art === 'kreis' ? (gesetzt.length === 2 ? 'Der Kreis ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Der Mittelpunkt ist gesetzt. Tippe einen Punkt auf der Kreislinie an.' : '') : art === 'linie' ? (gesetzt.length === 2 ? 'Die Linie ist gezeichnet. Ein neuer Tipp beginnt von vorn.' : gesetzt.length === 1 ? 'Ein Punkt ist gesetzt. Tippe den zweiten an.' : '')
     : art === 'linien' ? ['', 'Ein Punkt ist gesetzt. Tippe den zweiten an.', 'Die erste Gerade ist gezeichnet. Tippe zwei Punkte für die zweite Gerade an.', 'Tippe den zweiten Punkt der zweiten Geraden an.', 'Beide Geraden sind gezeichnet. Ein neuer Tipp beginnt von vorn.'][gesetzt.length]
     : auf.offen ? `${gesetzt.length} ${gesetzt.length === 1 ? 'Punkt' : 'Punkte'} gesetzt` : soll > 1 ? `${gesetzt.length} von ${soll} Punkten gesetzt` : '');
   const tippe = (p) => {
@@ -306,6 +347,7 @@ export function gitterEingabe(auf, letzte, gesperrt) {
   const zeichne = (hinweis = null) => {
     const dazu = zellen ? { zellen: gesetzt } : art === 'kreis' ? { punkte: gesetzt, kreis: gesetzt.length === 2 ? gesetzt : null } : art === 'linie' ? { punkte: gesetzt, linie: gesetzt.length === 2 ? { p: gesetzt[0], q: gesetzt[1], art: auf.linie ?? 'gerade' } : null }
       : art === 'linien' ? { punkte: gesetzt, linien: [0, 2].filter((k) => gesetzt.length >= k + 2).map((k) => ({ p: gesetzt[k], q: gesetzt[k + 1], art: 'gerade' })) }
+      : art === 'parabel' ? { punkte: gesetzt, parabel: gezeichneteParabel(gesetzt) }
       : { punkte: gesetzt, vieleck: auf.verbinden ? gesetzt : null };
     const svg = gitterSvg(g, { ...dazu, klasse: `eingabe${gesperrt ? ' gesperrt' : ''}` });
     svg.setAttribute('role', 'application');
@@ -343,9 +385,17 @@ export function gitterEingabe(auf, letzte, gesperrt) {
   return h('div', { class: 'mitbild gitter-eingabe' }, h('div', { class: 'bildrahmen' }, rahmen), feld,
     !gesperrt && h('div', { class: 'zeichnen-leiste' }, h('p', { class: 'klein' }, anweisung), neu), meldung, nachfrage);
 }
+// Klasse 9 Kapitel 5 (ADR 0082): Liegen die getippten Punkte (mindestens drei) genau auf einer Parabel, zeichnet das Programm sie;
+// sonst verbindet ein Zug die Punkte von links nach rechts, damit ein Knick oder ein Ausreißer sichtbar bleibt.
+function gezeichneteParabel(punkte) {
+  if (punkte.length < 2) return null;
+  const p = parabelDurch(punkte);
+  return p ?? { punkte: [...punkte].sort((u, v) => u[0] - v[0]) };
+}
 // Das Gitter mit eingezeichneter Lösung.
 export function gitterLoesungBild(auf) {
-  const dazu = auf.eingabe === 'zellen' ? { zellen: auf.loesung }
+  const dazu = auf.eingabe === 'parabel' ? { punkte: auf.beispiel, parabel: auf.bedingung }
+    : auf.eingabe === 'zellen' ? { zellen: auf.loesung }
     : auf.eingabe === 'kreis' ? { punkte: auf.beispiel, kreis: auf.beispiel }
     : auf.eingabe === 'linie' ? { punkte: auf.beispiel, linie: { p: auf.beispiel[0], q: auf.beispiel[1], art: auf.linie ?? 'gerade' } }
     : auf.eingabe === 'linien' ? { punkte: auf.beispiel.flat(), linien: auf.beispiel.map(([p, q]) => ({ p, q, art: 'gerade' })) }

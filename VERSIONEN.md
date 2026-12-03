@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.99 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Quadratische Funktionen. Du zeichnest Parabeln, liest den Scheitelpunkt ab und erkennst, wie eine Parabel verschoben, gestreckt oder gestaucht ist.
+- Du wandelst die Normalform in die Scheitelform um, berechnest Nullstellen und Schnittpunkte und beschreibst Brückenbögen, Würfe und Springbrunnen mit einer Parabel.
+- Eine Parabel zeichnest du selbst: Tippe den Scheitel und auf jeder Seite zwei Punkte an. Schnittpunkte trägst du mit x und y in zwei Felder ein.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 5 „Quadratische Funktionen“ mit 15 Lernzielen und 360 Aufgaben (ADR 0082). Das ganze Kapitel ist Pflicht ab M, die allgemeine Form y = a(x − d)² + e ist ein Abstecher.
+- F hat immer ein Bild und rechnet mit a = 1 und ganzen Zahlen, G mit negativen Zahlen und a = −1, 2 oder ½, M mit quadratischer Ergänzung und Lösungsformel, E mit Parametern, Diskriminante und Fehlersuche. Die Normalform heißt y = x² + px + q, f(x) kommt nicht vor. Den Taschenrechner gibt es nur in 5.7 auf M und E.
+- Neue Eingaben: Parabel zeichnen im Koordinatensystem, Nullstellen mit „Nur eine Nullstelle“ und „Keine Nullstelle“, Schnittpunkte als Punkte mit x und y.
+- 14 Heftaufgaben auf M und E, jede mit Kontrollwert.
+- Zehn neue typische Fehler, zum Beispiel „Scheitel mit falschem Vorzeichen abgelesen“, „−x² wie (−x)² gerechnet“, „quadratische Ergänzung nicht wieder abgezogen“ und „nur die x-Werte der Schnittpunkte“.
+
 ## 0.98 vom 03.12.2026
 
 ### Schüler

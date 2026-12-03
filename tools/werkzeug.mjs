@@ -627,6 +627,17 @@ const KIND = {
   'pyth-flaechendiagonale': 'Du rechnest für die Raumdiagonale jetzt zwei Schritte.',
   'pyth-koord-addiert': 'Du nimmst jetzt die Unterschiede der Koordinaten.',
   'pyth-satz-umkehrung': 'Du unterscheidest jetzt den Satz und seine Umkehrung.',
+  // Klasse 9, Kapitel 5 „Quadratische Funktionen“ (ADR 0082)
+  'par-scheitel-vorzeichen': 'Du achtest jetzt auf das Vorzeichen in der Klammer: (x − 3)² gehört zu d = 3.',
+  'par-d-e-vertauscht': 'Du weißt jetzt: Die Zahl in der Klammer ist der x-Wert des Scheitels.',
+  'par-a-breiter': 'Du weißt jetzt: Ein großes a macht die Parabel enger.',
+  'par-minus-quadrat': 'Du rechnest jetzt zuerst x² und setzt dann das Minus davor.',
+  'par-ergaenzung-abziehen': 'Du ziehst die Ergänzung jetzt gleich wieder ab.',
+  'par-q-scheitel': 'Du bestimmst den Scheitel jetzt mit der Scheitelform.',
+  'par-nullstelle-y': 'Du suchst die Nullstellen jetzt auf der x-Achse.',
+  'par-schnitt-nur-x': 'Du gibst beim Schnittpunkt jetzt beide Koordinaten an.',
+  'par-schnitt-einer': 'Du suchst jetzt alle Schnittpunkte.',
+  'par-spitze': 'Du zeichnest die Parabel jetzt als runden Bogen.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1111,6 +1122,18 @@ export const fehlvorstellungen = {
   'pyth-flaechendiagonale': fv('Hält die Flächendiagonale für die Raumdiagonale oder rechnet für die Raumdiagonale nur mit zwei der drei Kanten.', 'Die Raumdiagonale geht quer durch den Körper. Berechne zuerst die Diagonale der Grundfläche und rechne dann mit der Höhe weiter.'),
   'pyth-koord-addiert': fv('Addiert im Koordinatensystem die Koordinaten oder nimmt die Koordinaten selbst als Katheten, statt die Unterschiede zu bilden.', 'Die Katheten des Hilfsdreiecks sind die Unterschiede: x-Wert minus x-Wert und y-Wert minus y-Wert.'),
   'pyth-satz-umkehrung': fv('Verwechselt den Satz des Pythagoras mit seiner Umkehrung: schließt vom rechten Winkel auf die Gleichung, wo von der Gleichung auf den rechten Winkel geschlossen werden muss, oder setzt den rechten Winkel schon voraus.', 'Der Satz geht vom rechten Winkel zur Gleichung a² + b² = c². Die Umkehrung geht den anderen Weg: von der Gleichung zum rechten Winkel.'),
+  // Klasse 9, Kapitel 5 „Quadratische Funktionen“ (ADR 0082). Dazu aus früheren Kapiteln: fkt-xy-vertauscht, koord-vorzeichen,
+  // binom-mittelglied, quad-loesung-vergessen, quad-loesung-vorzeichen, sach-frage-verfehlt.
+  'par-scheitel-vorzeichen': fv('Liest aus der Scheitelform den x-Wert des Scheitels mit falschem Vorzeichen ab: Aus y = (x + 3)² wird S(3|0) statt S(−3|0), oder schreibt zu S(2|1) die Gleichung y = (x + 2)² + 1.', 'In der Klammer steht x minus d. Steht dort ein Minus, liegt der Scheitel rechts, steht dort ein Plus, liegt er links: (x + 3)² = (x − (−3))², also d = −3.'),
+  'par-d-e-vertauscht': fv('Vertauscht in der Scheitelform die beiden Koordinaten des Scheitels: nimmt die Zahl in der Klammer als y-Wert und die Zahl dahinter als x-Wert.', 'Die Zahl in der Klammer verschiebt nach links oder rechts, sie gehört zum x-Wert. Die Zahl hinter der Klammer verschiebt nach oben oder unten, sie ist der y-Wert.'),
+  'par-a-breiter': fv('Verwechselt gestreckt und gestaucht: hält die Parabel zu y = 2x² für weiter als die Normalparabel und die zu y = 0,5x² für enger.', 'Bei y = 2x² sind alle y-Werte doppelt so groß wie bei der Normalparabel. Die Parabel steigt schneller und wird dadurch enger.'),
+  'par-minus-quadrat': fv('Rechnet −x² wie (−x)²: Bei y = −x² und x = −3 kommt +9 statt −9 heraus.', 'Ohne Klammer gehört das Quadrat nur zu x: −x² heißt minus (x²). Rechne zuerst x², dann setze das Minus davor.'),
+  'par-ergaenzung-abziehen': fv('Ergänzt bei der quadratischen Ergänzung (p : 2)², zieht es aber nicht wieder ab und verändert so die Funktion.', 'Was du ergänzt, musst du gleich wieder abziehen. Sonst ist es eine andere Parabel: x² − 6x + 5 = x² − 6x + 9 − 9 + 5.'),
+  'par-q-scheitel': fv('Hält in der Normalform y = x² + px + q die Zahl q für den y-Wert des Scheitels oder −p für seinen x-Wert.', 'q ist der Schnittpunkt mit der y-Achse, nicht der Scheitel. Den Scheitel findest du mit der quadratischen Ergänzung: d = −p : 2.'),
+  'par-nullstelle-y': fv('Sucht die Nullstellen auf der y-Achse oder nennt den Schnittpunkt mit der y-Achse (x = 0) als Nullstelle.', 'An einer Nullstelle ist y = 0. Die Parabel trifft dort die x-Achse, die waagrechte Achse.'),
+  'par-schnitt-nur-x': fv('Gibt beim Schnittpunkt nur die x-Werte an, die beim Gleichsetzen herauskommen, oder nimmt den x-Wert auch als y-Wert.', 'Beim Gleichsetzen bekommst du nur x. Setze x in eine der beiden Gleichungen ein, dann hast du auch y.'),
+  'par-schnitt-einer': fv('Gibt von zwei Schnittpunkten nur einen an, meist den, der im Bild zu sehen ist oder bei dem x positiv ist.', 'Eine quadratische Gleichung hat oft zwei Lösungen. Zu jeder Lösung gehört ein Schnittpunkt.'),
+  'par-spitze': fv('Zeichnet die Parabel mit einer Spitze im Scheitel wie ein V, also mit geraden Strecken statt eines Bogens.', 'Eine Parabel ist rund. Rechne mehrere Punkte aus, auch x = 2 und x = 3: Der Abstand nach oben wächst immer schneller (1, 4, 9).'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

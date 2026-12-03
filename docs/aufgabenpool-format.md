@@ -613,3 +613,28 @@ Nachweise in 9.4 (`tools/pruefe-pythagoras9.mjs`; der Prüfer rechnet mit `tools
 | `urteil`, `aussagen`, `paare`, `frei` | „Stimmt.“ genau dann, wenn der behauptete Wert der Term ist; Aussagen und Paare einzeln; `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
 
 Regeln, die die Prüfung in 9.4 erzwingt: Jede Aufgabe auf F hat ein Bild, keinen Anforderungsbereich III und keine Kommazahlen; auf F und G sind alle Lösungen ganz oder enden auf ,5, und es steht kein Wurzelzeichen; `taschenrechner` nur auf M und E; „Runde …“ nur mit Taschenrechner; `toleranz` genau dann, wenn „Runde erst am Ende“ im Text steht; „Kathetenquadrat“, „Hypotenusenquadrat“, „Umkehrung“, „pythagoreisch“, „Raumdiagonale“, „Seitenhöhe“, „spitzwinklig“ und „stumpfwinklig“ erst ab M; nie „Kathetensatz“, „Höhensatz“, „Kegel“ oder „Volumen“; Heftaufgaben nur auf M und E; jede angeschriebene Länge in Figur und Körper stimmt, jedes Zeichen für den rechten Winkel steht an einem rechten Winkel; ein Gitterbild hat Breite und Höhe.
+
+## Klasse 9 Kapitel 5: Quadratische Funktionen (ADR 0082)
+
+| Feld | Inhalt |
+|---|---|
+| `gitter.parabeln`, `bild.parabeln` | `[{ n?, a, d, e, stil? }]`: Parabeln y = a(x − d)² + e im Koordinatensystem (`achsen: true`, `ursprung`), glatt gezeichnet und am Rand abgeschnitten. Mehrere heißen p₁, p₂, p₃, eine Gerade dazu g. Der Name steht nahe am Ende des längsten sichtbaren Bogens, sonst unter oder über dem Scheitel. Eine Bildkarte (`optionen[].bild`) ist ein solches Gitter. |
+| `format: "gitter"`, `eingabe: "parabel"` | Parabel zeichnen: Das Kind tippt den Scheitel und auf jeder Seite zwei Punkte, das Dashboard zieht die Parabel durch die fünf Punkte. `bedingung: { art: "parabel", a, d, e }`; richtig, wenn alle fünf Punkte darauf liegen. `beispiel` sind fünf solche Punkte für das Lösungsbild. Typische Fehler sind andere Parabeln oder `{ art: "knick", d, e, k }` (spitz statt rund durch den Scheitel). |
+| `format: "loesungen"`, `was: "nullstelle"` | Nullstellen wie Lösungen einer quadratischen Gleichung; die Schalter heißen „Nur eine Nullstelle“ und „Keine Nullstelle“. |
+| `format: "loesungen"`, `was: "schnittpunkt"` | Jede Lösung ist ein Punkt `"x|y"` (zum Beispiel `"2|−3"`). Das Kind tippt je Punkt x und y in zwei Felder (S₁(▢|▢), S₂(▢|▢)); die Schalter heißen „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“. Vertauschte Koordinaten erkennt das Dashboard als `fkt-xy-vertauscht`, nur einen von zwei Punkten als `par-schnitt-einer`. |
+| `taschenrechner: true`, `toleranz: 0.1` | Wie in 9.4, aber nur in 9.5.7 auf M und E. |
+
+Nachweise in 9.5 (`tools/pruefe-parabeln9.mjs`; der Prüfer liest jede Funktion als Term in x, rechnet ihre Vorzahlen genau aus und prüft unabhängig vom Erzeuger):
+
+| Art | Bedeutung |
+|---|---|
+| `wert`, `liegt` | Der y-Wert zu x (oder alle x zu einem y, `was: "x"`); ein Punkt liegt (nicht) auf der Parabel, „Ja“ oder „Nein“ passt dazu. |
+| `scheitel`, `form`, `parameter` | Der Scheitelpunkt (auch als Lücken `lx`, `ly`); Öffnung, Streckung und Stauchung; a, d, e, p oder q aus der Lösung. |
+| `gl`, `gleich`, `pq` | Die gesuchte Gleichung ist dieselbe Funktion wie die im Nachweis (als Zeile, Term oder Option); zwei Gleichungen beschreiben dieselbe Parabel; p und q der Normalform. |
+| `nullst`, `stellen`, `anzahl`, `diskriminante`, `beruehrt` | Nullstellen als Menge, ihre Anzahl, das Vorzeichen unter der Wurzel, ob die Parabel die x-Achse oder die Gerade berührt. |
+| `schnitt` | Die Schnittpunkte zweier Schaubilder als Menge von Punkten, auch als Lücken, Gitterpunkte oder Anzahl der Kreuzungen. |
+| `bild`, `karte`, `zeichnen` | Jede Parabel im Bild ist die aus dem Nachweis; eine Bildkarte zeigt genau einmal die richtige Parabel; beim Zeichnen liegen die fünf Punkte des Beispiels darauf, einer davon im Scheitel. |
+| `runden`, `rechnung` | Wie in 9.4. |
+| `aussagen`, `paare`, `frei` | Aussagen mit Zahlen werden nachgerechnet, allgemeine nur mit `frei`; `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
+
+Regeln, die die Prüfung in 9.5 erzwingt: Jede Aufgabe auf F hat ein Bild (oder Bildkarten oder eine Wertetabelle), keinen Anforderungsbereich III, keine Kommazahlen und keine negativen Lösungen außer bei Nullstellen, Kreuzungen und Scheiteln; auf F und G sind alle Lösungen ganz; auf G haben mindestens drei Aufgaben je Lernziel ein Bild; `taschenrechner` nur in 9.5.7 auf M und E; nie „f(x)“ oder „g(x)“, Minus als „−“, nie „1x“; „Formel“, „verschoben“, „Symmetrieachse“ und „Modell“ ab G; „Scheitelform“, „Normalform“, „Ergänzung“, „Schnittpunkt“, „Punktprobe“, „Lösungsformel“ und „berühren“ ab M; „Berührpunkt“ und „Modellgrenzen“ nur auf E; Heftaufgaben nur auf M und E; jede Gleichung im Text und in richtigen Antworten stimmt; jede Parabel im Gitter hat ihren Scheitel im Bild und einen Namen p₁ bis p₃; jeder markierte Punkt hat einen Nachweis.

@@ -149,8 +149,11 @@ test('Die Bilder zeigen genau die Anzahlen aus der Aufgabe', () => {
       assert.equal(svg.klasse('punkt').length, g.punkte?.length ?? 0, a.id);
       assert.equal(svg.klasse('figur').length, g.figuren?.length ?? 0, a.id);
       // Klasse 6 Kapitel 7 (ADR 0050): Im Schaubild kommen die Linienzüge dazu, und beide Achsennamen stehen im Bild.
-      assert.equal(svg.klasse('linie').length, (g.linien?.length ?? 0) + (g.zuege?.length ?? 0), a.id);
-      assert.equal(svg.klasse('zug').length, g.zuege?.length ?? 0, a.id);
+      // Klasse 9 Kapitel 5 (ADR 0082): Jede Parabel ist mindestens ein Bogen (Linienzug der Klasse parabel).
+      const boegen = svg.klasse('parabel').length;
+      assert.ok(boegen >= (g.parabeln?.length ?? 0) && (boegen === 0) === !g.parabeln?.length, `${a.id}: Parabeln`);
+      assert.equal(svg.klasse('linie').length, (g.linien?.length ?? 0) + (g.zuege?.length ?? 0) + boegen, a.id);
+      assert.equal(svg.klasse('zug').length, (g.zuege?.length ?? 0) + boegen, a.id);
       if (g.skala) for (const n of [g.skala.x.name, g.skala.y.name]) assert.ok(svg.texte().includes(n), `${a.id}: Achsenname ${n} fehlt`);
       assert.equal(svg.klasse('zelle').length, g.zellen?.length ?? 0, a.id);
       assert.equal(svg.klasse('zentrum').length, g.zentrum ? 1 : 0, a.id);

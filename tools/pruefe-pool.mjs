@@ -24,6 +24,7 @@ import { pruefeWurzel9Aufgabe, istWurzel9Lernziel, wurzel9Gleichungen } from './
 import { pruefeQuadrat9Aufgabe, istQuadrat9Lernziel, quadrat9Gleichungen } from './pruefe-quadrat9.mjs';
 import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } from './pruefe-aehnlich9.mjs';
 import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichungen } from './pruefe-pythagoras9.mjs';
+import { pruefeParabel9Aufgabe, istParabel9Lernziel, parabel9Gleichungen } from './pruefe-parabeln9.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -46,7 +47,7 @@ const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
 const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung', 'boxplot', 'loesungen'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
-const SCHLUESSEL = ['taschenrechner', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
+const SCHLUESSEL = ['taschenrechner', 'was', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
   'zeilen', 'buendeln', 'urliste', 'daten', 'auch',
   'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts', 'skala',
@@ -133,6 +134,7 @@ let wurzel9Modus = false;
 let quad9Modus = false;
 let aehnlich9Modus = false;
 let pyth9Modus = false;
+let parabel9Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -186,6 +188,7 @@ function gleichungenIn(text) {
   if (quad9Modus) return quadrat9Gleichungen(text);
   if (aehnlich9Modus) return aehnlich9Gleichungen(text);
   if (pyth9Modus) return pythagoras9Gleichungen(text);
+  if (parabel9Modus) return parabel9Gleichungen(text);
   if (bruchModus) return bGleichungen(text);
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
@@ -306,7 +309,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2028,6 +2031,8 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (Boolean(a.daten) && (a.lernziel.startsWith('5.6.') || a.lernziel.startsWith('5.8.')))
   // Klasse 9, Kapitel 2 (ADR 0079): Die Wertetabelle ist das Bild der Aufgabe.
   || (istQuadrat9Lernziel(a.lernziel) && (Boolean(a.daten) || a.format === 'tabelle'))
+  // Klasse 9, Kapitel 5 (ADR 0082): Wertetabelle und Bildkarten mit Parabeln sind das Bild der Aufgabe.
+  || (istParabel9Lernziel(a.lernziel) && (a.format === 'tabelle' || (a.optionen ?? []).some((o) => o.bild)))
   || (istBruchLernziel(a.lernziel) && bruchHatBild(a))
   || (istRationalLernziel(a.lernziel) && rationalHatBild(a))
   || (istZuordnungLernziel(a.lernziel) && zuordnungHatBild(a))
@@ -2094,7 +2099,7 @@ function pruefeFormat(a) {
       if (new Set(a.paare.map((p) => rechne(p.rechts))).size !== a.paare.length) melde(a.id, 'zwei Paare haben denselben Wert');
     }
     // Mit Nachweis: Zu jedem Paar gehört eine Rechnung, in der seine Zahlen vorkommen.
-    if (a.nachweis && !groessenModus) for (const p of a.paare) {
+    if (a.nachweis && !groessenModus && !parabel9Modus) for (const p of a.paare) {
       const z = zahlenIn(`${p.links} ${p.rechts}`);
       // Ein Nachweis mit eigener Art (Zahlwort, römisch, Zweiersystem) prüft das Paar selbst.
       if (z.length && !a.nachweis.some((n) => (typeof n === 'string' ? z.every((x) => zahlenIn(n).includes(x)) : n?.art && z.every((x) => zahlenImObjekt(n).includes(x))))) melde(a.id, `Paar „${p.links}“ und „${p.rechts}“ steht nicht im Nachweis`);
@@ -2439,6 +2444,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   quad9Modus = istQuadrat9Lernziel(a.lernziel);
   aehnlich9Modus = istAehnlich9Lernziel(a.lernziel);
   pyth9Modus = istPythagoras9Lernziel(a.lernziel);
+  parabel9Modus = istParabel9Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2469,6 +2475,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefePythagoras9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     pyth9Modus = false;
+    continue;
+  }
+  // Klasse 9, Kapitel 5 (ADR 0082): Der eigene Prüfer rechnet jede Parabel nach (tools/pruefe-parabeln9.mjs).
+  if (parabel9Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeParabel9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    parabel9Modus = false;
     continue;
   }
   if (bruchModus) {
@@ -2622,7 +2635,7 @@ for (const l of mitAufgaben) for (const n of NIVEAUS) {
   // Keine zwei Aufgaben einer Gruppe mit demselben Text und denselben Antworten.
   const gesehen = new Set();
   for (const a of gruppe) {
-    const k = JSON.stringify([a.text, (a.optionen ?? []).map((o) => o.text).sort(), a.tabelle, a.strahl, a.bild, a.daten, a.farben, a.urliste]);
+    const k = JSON.stringify([a.text, (a.optionen ?? []).map((o) => o.text).sort(), a.tabelle, a.strahl, a.bild, a.daten, a.farben, a.urliste, a.gitter]);
     if (gesehen.has(k)) melde(a.id, 'Aufgabe kommt in der Gruppe doppelt vor');
     gesehen.add(k);
   }
@@ -2652,6 +2665,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   quad9Modus = k.id === '9.2';
   aehnlich9Modus = k.id === '9.3';
   pyth9Modus = k.id === '9.4';
+  parabel9Modus = k.id === '9.5';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2690,6 +2704,7 @@ wurzel9Modus = false;
 quad9Modus = false;
 aehnlich9Modus = false;
 pyth9Modus = false;
+parabel9Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

@@ -47,13 +47,17 @@ const wtabText = (b) => b.tabellen.map((t) => `${t.n ? `${t.n}: ` : ''}${t.zeile
 const dsZelle = (c) => (typeof c === 'object' ? `? ${c.einheit ?? ''}`.trim() : c);
 const dsPfeil = (p) => (p && typeof p === 'object' ? `${p.zeichen} ▫` : p ?? '–');
 const dsText = (b) => `${b.kopf.join(' | ')}: ${b.zeilen.map((z) => z.map(dsZelle).join(' → ')).join(' / ')}${b.pfeile?.length ? `; Rechenpfeile ${b.pfeile.map((p) => (p.links === p.rechts || typeof p.links === 'object' ? dsPfeil(p.links) : `links ${p.links}, rechts ${p.rechts}`)).join(', dann ')}` : ''}`;
+// Klasse 9 Kapitel 5 (ADR 0082): Parabel y = a(x − d)² + e als Text.
+const zt = (z) => String(z).replace('-', '−').replace('.', ',');
+const parabelText = ({ a, d, e }) => `${a === 1 ? '' : a === -1 ? '−' : zt(a)}${d ? `(x ${d > 0 ? '−' : '+'} ${zt(Math.abs(d))})²` : 'x²'}${e ? ` ${e > 0 ? '+' : '−'} ${zt(Math.abs(e))}` : ''}`;
 const gitterText = (g) => g.skala ? schaubildText(g) : [`${g.achsen ? 'Koordinatensystem' : 'Karogitter'} ${g.b} × ${g.h}${g.ursprung ? ` mit vier Quadranten, Nullpunkt bei Kästchen ${g.ursprung.join('|')}` : ''}`,
   g.punkte?.length && `Punkte ${g.punkte.map((p) => `${p.n ?? ''}${pt([p.x, p.y])}`).join(', ')}`,
   g.linien?.length && g.linien.map((l) => `${l.stil === 'achse' ? 'Symmetrieachse' : LINIE[l.art]}${l.n ? ` ${l.n}` : ''} durch ${pt(l.a)} und ${pt(l.b)}`).join(', '),
   g.figuren?.length && g.figuren.map((f) => `Figur${f.n ? ` ${f.n}` : ''} mit den Ecken ${f.ecken.map(pt).join(' ')}`).join(', '),
   g.zellen?.length && `${g.zellen.length} gefärbte Kästchen ${g.zellen.map(pt).join(' ')}`,
   g.zentrum && `Symmetriezentrum Z${pt(g.zentrum)}`,
-  g.kreise?.length && g.kreise.map((k) => `Kreis um ${pt(k.m)} mit Radius ${k.r} Kästchen`).join(', ')].filter(Boolean).join('; ');
+  g.kreise?.length && g.kreise.map((k) => `Kreis um ${pt(k.m)} mit Radius ${k.r} Kästchen`).join(', '),
+  g.parabeln?.length && g.parabeln.map((p) => `Parabel${p.n ? ` ${p.n}` : ''} y = ${parabelText(p)}`).join(', ')].filter(Boolean).join('; ');
 const bild = (b) => {
   if (!b) return '';
   const text = {
@@ -159,6 +163,8 @@ const loesung = (a) => {
       a.weg === 'kette' ? `Umformungskette, Zeile 1 ist der Ansatz ${a.gleichung}${a.schritte ? `, Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}` : a.weg === 'ergebnis' ? `nur ${v} = … eintippen (aus ${a.gleichung})` : 'nur das Zahlenpaar eintippen', 'dann das Zahlenpaar (x; y)', a.punktprobe && 'Punktprobe in beiden Gleichungen', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => `${o.richtig ? '☑' : '☐'} ${o.text}`).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${v} = ${a.loesung}, Zahlenpaar (${a.paar.loesung.join('; ')})**.${fehler((a.ansatzFehler ?? []).map((f) => ({ wert: f.gleichung, fehlvorstellung: f.fehlvorstellung })))}`; }
   if (a.format === 'gleichung') return `_(${[a.fuer && `x steht für (Auswahl: ${a.fuer.optionen.map((o) => o.text).join(' / ')})`, a.aufstellen && `Gleichung aufstellen: ${a.aufstellen.vor ?? ''}▢${a.aufstellen.nach ?? ''}`, a.weg === 'kette' ? `Umformungskette${a.schritte ? ` mit Auswahl der Umformung (${a.schritte.join(', ')})` : ', Umformung selbst schreiben'}; jede Zeile wird gegen die Zeile davor geprüft` : 'nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“', a.probe && 'Probe: Wert der linken und der rechten Seite', a.antwort && `Antwortsatz (Auswahl: ${a.antwort.optionen.map((o) => o.text).join(' / ')})`].filter(Boolean).join('; ')})_ Lösung: **${gleichungLoesung(a)}**.${fehler(a.typischeFehler)}`;
   // Klasse 9, Kapitel 2 (ADR 0079): keine, eine oder zwei Lösungen in zwei Feldern, die Reihenfolge ist gleichgültig.
+  if (a.format === 'loesungen' && a.was === 'nullstelle') return `_(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: ${loesungenLoesung(a)}`;
+  if (a.format === 'loesungen' && a.was === 'schnittpunkt') return `_(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: ${loesungenLoesung(a)}`;
   if (a.format === 'loesungen') return `_(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“${a.wurzel ? '; Taste √' : ''})_ Lösung: ${loesungenLoesung(a)}`;
   if (a.format === 'periode') return `_(Periodeneingabe: Ziffern vor der Periode und Periode in zwei Feldern)_ Lösung: ${zahl(a)}`;
   if (a.format === 'bruch') return `_(Brucheingabe${a.gemischt ? ' mit Feld für die Ganzen' : ''}; ${a.genau ? 'nur genau dieser Bruch ist richtig' : a.gekuerzt ? 'nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“' : a.form === 'gemischt' ? 'nur als gemischte Zahl richtig, sonst Hinweis „fast richtig“' : 'jeder gleichwertige Bruch ist richtig'})_ Lösung: ${zahl(a)}`;
@@ -206,6 +212,7 @@ const loesung = (a) => {
       const bd = a.bedingung, regel = [bd.n && `${bd.n} Kästchen`, bd.umfang && `einem Rand von ${bd.umfang} Kästchenseiten`].filter(Boolean).join(' und ');
       return `_(Gitterzeichnen, ${was}; ${gitterText(a.gitter)})_ Lösung: **${bd.rechteck ? 'jedes Rechteck' : 'jede zusammenhängende Figur'} mit ${regel}**, zum Beispiel ${a.loesung.map(pt).join(' ')}`;
     }
+    if (a.eingabe === 'parabel') return `_(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; ${gitterText(a.gitter)})_ Lösung: **Parabel y = ${parabelText(a.bedingung)}**, zum Beispiel durch ${a.beispiel.map(pt).join(' ')}`;
     if (a.eingabe === 'linien') return `_(Gitterzeichnen, zwei Geraden durch je zwei Punkte zeichnen; ${gitterText(a.gitter)})_ Lösung: **${a.beispiel.map((b, i) => `Gerade ${i + 1} zum Beispiel durch ${b.map(pt).join(' und ')}`).join(', ')}**${nachfrageText(a)}`;
     return `_(Gitterzeichnen, ${was}; ${gitterText(a.gitter)})_ Lösung: **${a.eingabe === 'linie' ? `zum Beispiel durch ${a.beispiel.map(pt).join(' und ')}` : a.loesung.map(pt).join(' ')}**${nachfrageText(a)}`;
   }

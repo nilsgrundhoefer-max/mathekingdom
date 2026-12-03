@@ -77,11 +77,13 @@ Gebaut in Version 0.98 (ADR 0081): 11 Lernziele, zusammen 264 Aufgaben, 6 je Niv
 | 5.1 | Die quadratische Funktion y = x² + c | Pflicht ab M | Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen. |
 | 5.2 | Die quadratische Funktion y = ax² + c | Pflicht ab M | Ich kann Funktionen ihren Funktionsgleichungen zuordnen, die Veränderung der Normalparabel beschreiben und die Punktprobe anwenden. |
 | 5.3 | Die Scheitelform y = (x − d)² + e | Pflicht ab M | Ich kann die Scheitelform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. |
-| 5.4 | Die Normalform y = x² + bx + c | Pflicht ab M | Ich kann die Normalform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. |
+| 5.4 | Die Normalform y = x² + px + q | Pflicht ab M | Ich kann die Normalform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. |
 | 5.X1 | Die allgemeine quadratische Funktion y = a(x − d)² + e | EXTRA | Ich kann den Scheitelpunkt bestimmen und Normalform und Scheitelform ineinander umwandeln. |
 | 5.5 | Nullstellen | Pflicht ab M | Ich kann Nullstellen, ihre Anzahl und die zugehörige Funktionsgleichung bestimmen. |
 | 5.6 | Schnittpunkte | Pflicht ab M | Ich kann Koordinaten von Schnittpunkten ermitteln und Funktionsgleichungen angeben. |
 | 5.7 | Modellieren | Pflicht ab M | Ich kann Parabelgleichungen bestimmen und Modellierungsaufgaben lösen. |
+
+Gebaut in Version 0.99 (ADR 0082): 15 Lernziele, zusammen 360 Aufgaben, 6 je Niveau und Lernziel. 5.1 P1 Normalparabel und y = x² + c zeichnen und zuordnen, P2 Punktprobe und fehlende Koordinaten; 5.2 A1 Streckung, Stauchung und Öffnung nach unten, A2 Punktprobe bei y = ax² + c und a aus einem Punkt; 5.3 S1 Scheitel ablesen und Parabel zeichnen, S2 Scheitelform aufstellen; 5.4 N1 Normalform in Scheitelform (quadratische Ergänzung), N2 Normalform aufstellen; X1 V1 y = a(x − d)² + e; 5.5 Z1 Nullstellen ablesen und berechnen, Z2 Anzahl der Nullstellen und Gleichung aus Nullstellen; 5.6 K1 Parabel und Gerade, K2 zwei Parabeln; 5.7 D1 Parabelgleichung zu einer Sachsituation, D2 Höhen, Weiten und größte Werte im Modell. Die Normalform heißt wie in den Kopiervorlagen y = x² + px + q. F hat immer ein Bild und rechnet mit a = 1 und ganzen Zahlen, G mit negativen Zahlen und a = −1, 2 oder ½, M mit Dezimalzahlen, quadratischer Ergänzung und Lösungsformel, E mit Parametern und Fehlersuche. Den Taschenrechner gibt es nur in 5.7 auf M und E. Nie „f(x)“. 14 Heftaufgaben auf M und E.
 
 ## Kapitel 6: Kreis
 
