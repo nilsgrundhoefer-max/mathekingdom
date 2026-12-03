@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.101 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Zylinder. Pyramide. Du erkennst Zylinder und Pyramiden im Schrägbild und findest Fehler in Zeichnungen.
+- Du berechnest Oberflächeninhalt und Volumen von Zylindern und Pyramiden, auch rückwärts und in Litern. Die Seitenhöhe einer Pyramide findest du mit dem Satz des Pythagoras.
+- Zum Schluss rechnest du mit Körpern, die aus mehreren Teilen bestehen, zum Beispiel einem Turm mit Dach oder einem Rohr.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 7 „Zylinder. Pyramide“ mit 12 Lernzielen und 288 Aufgaben (ADR 0084), alle Pflicht.
+- π und Taschenrechner wie in Kapitel 6: F und G mit π ≈ 3,14 ohne Taschenrechner, M und E mit der π-Taste und Runden auf eine Stelle; das Ergebnis mit 3,14 gilt auch.
+- Pyramiden auf F quadratisch, ab G auch rechteckig, ab M auch dreieckig, auf E auch sechseckig. Es heißt Mantel und Körperhöhe h_K, die Seitenkante steht erst ab M. Kein Kegel, keine Kugel.
+- Neue Bilder: Zylinder im echten Schrägbild mit Ellipsen, Pyramiden mit beliebiger Grundfläche, zusammengesetzte Körper aus Zylinder, Quader und Pyramide (auch Rohr, Bohrung, ausgefräste Pyramide), Umfüllversuch. Maße, die neben ihrer Strecke keinen Platz finden, stehen außen mit einem Zeiger.
+- 12 Heftaufgaben (Schrägbild und Netz auf G und M, zusammengesetzte Körper auf M und E), jede mit Kontrollwert. 9 neue Fehlvorstellungen zu Zylinder und Pyramide.
+
 ## 0.100 vom 03.12.2026
 
 ### Schüler

@@ -2327,6 +2327,51 @@
    "beschreibung": "Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand.",
    "hinweis": "Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf.",
    "kind": "Du zählst beim Umfang jetzt nur den Rand außen."
+  },
+  "zyl-eine-grundflaeche": {
+   "beschreibung": "Nimmt beim Oberflächeninhalt des Zylinders nur eine Grundfläche (O = G + M).",
+   "hinweis": "Ein Zylinder hat zwei Kreise, oben und unten. O = 2 · G + M.",
+   "kind": "Du nimmst beim Zylinder jetzt beide Grundflächen."
+  },
+  "zyl-r-nicht-quadriert": {
+   "beschreibung": "Rechnet für die Grundfläche π · r statt π · r² oder nimmt 2 · π · r · h_K als Volumen.",
+   "hinweis": "Die Grundfläche ist ein Kreis: G = π · r · r. Das Volumen ist G · h_K.",
+   "kind": "Du nimmst für die Grundfläche jetzt r · r."
+  },
+  "zyl-mantel-durchmesser": {
+   "beschreibung": "Nimmt als Länge des Mantelrechtecks den Durchmesser oder den Radius statt des Umfangs.",
+   "hinweis": "Rolle den Mantel um den Kreis: Das Rechteck reicht einmal ganz herum. Es ist so lang wie der Umfang u = π · d.",
+   "kind": "Du machst das Mantelrechteck jetzt so lang wie den Umfang."
+  },
+  "pyr-drittel-vergessen": {
+   "beschreibung": "Rechnet beim Volumen der Pyramide G · h_K wie beim Prisma und teilt nicht durch 3.",
+   "hinweis": "Dreimal die Pyramide füllt das Prisma mit gleicher Grundfläche und Körperhöhe. V = 1⁄3 · G · h_K.",
+   "kind": "Du teilst beim Volumen der Pyramide jetzt durch 3."
+  },
+  "pyr-seitenhoehe-im-volumen": {
+   "beschreibung": "Nimmt beim Volumen der Pyramide die Seitenhöhe h_s statt der Körperhöhe h_K.",
+   "hinweis": "Das Volumen braucht den Abstand der Spitze von der Grundfläche, also h_K. Die Seitenhöhe liegt schräg auf dem Seitendreieck.",
+   "kind": "Du nimmst für das Volumen jetzt die Körperhöhe."
+  },
+  "pyr-koerperhoehe-im-mantel": {
+   "beschreibung": "Nimmt für den Flächeninhalt eines Seitendreiecks die Körperhöhe h_K statt der Seitenhöhe h_s.",
+   "hinweis": "Ein Seitendreieck hat seine eigene Höhe, die Seitenhöhe h_s. Sie ist länger als die Körperhöhe.",
+   "kind": "Du nimmst für die Seitendreiecke jetzt die Seitenhöhe."
+  },
+  "pyr-dreieck-ganz": {
+   "beschreibung": "Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2.",
+   "hinweis": "Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2.",
+   "kind": "Du teilst beim Seitendreieck jetzt durch 2."
+  },
+  "pyr-ein-dreieck": {
+   "beschreibung": "Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle.",
+   "hinweis": "Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon.",
+   "kind": "Du nimmst jetzt alle Seitendreiecke."
+  },
+  "schraegbild-ellipse-kreis": {
+   "beschreibung": "Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse.",
+   "hinweis": "Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch.",
+   "kind": "Du zeichnest den Kreis im Schrägbild jetzt als Ellipse."
   }
  },
  "kompetenzen": {

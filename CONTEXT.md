@@ -123,7 +123,7 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
 _Avoid_: TR-Aufgabe, Rechnerhinweis
 
 **Rundungstoleranz**:
@@ -357,7 +357,7 @@ Eine Antwort einer Auswahlaufgabe, die ein kleines Bild ist (Körper, Netz oder 
 _Avoid_: Bildauswahl, Bildoption
 
 **Schrägbild**:
-Zeichnung eines Körpers in Kavalierperspektive: Die Vorderfläche hat ihre wahre Größe, die Tiefe wird halb so lang unter 45° gezeichnet, im Karogitter eine Kästchendiagonale je Zentimeter. Verdeckte Kanten sind gestrichelt.
+Zeichnung eines Körpers in Kavalierperspektive: Die Vorderfläche hat ihre wahre Größe, die Tiefe wird halb so lang unter 45° gezeichnet, im Karogitter eine Kästchendiagonale je Zentimeter. Verdeckte Kanten sind gestrichelt. Beim Zylinder (Klasse 9 Kapitel 7) werden die Kreise zu **Ellipsen**, so breit wie der Durchmesser und halb so hoch; die hintere Hälfte der unteren Ellipse ist gestrichelt.
 _Avoid_: 3D-Bild, Raumbild
 
 **Ansicht**:
@@ -369,7 +369,7 @@ Ein Bauwerk aus gleich großen Würfeln. Jeder Turm steht auf dem Boden; bei Zä
 _Avoid_: Würfelgebäude, Würfelturm
 
 **Zusammengesetzter Körper**:
-Ein Körper aus mehreren Quadern, im Schrägbild mit Maßen. In Klasse 8 auch ein Prisma, dessen Grundfläche aus mehreren Figuren besteht (Haus, L-Form, T-Form). **Zerlegt** gezeigt hat er zwei Farben und eine gestrichelte Schnittlinie (F und G); ab M zerlegt oder ergänzt das Kind selbst. Die **Klebefläche**, an der zwei Teile aneinanderstoßen, gehört nicht zum Oberflächeninhalt.
+Ein Körper aus mehreren Quadern, im Schrägbild mit Maßen. In Klasse 8 auch ein Prisma, dessen Grundfläche aus mehreren Figuren besteht (Haus, L-Form, T-Form). **Zerlegt** gezeigt hat er zwei Farben und eine gestrichelte Schnittlinie (F und G); ab M zerlegt oder ergänzt das Kind selbst. Die **Klebefläche**, an der zwei Teile aneinanderstoßen, gehört nicht zum Oberflächeninhalt. In Klasse 9 Kapitel 7 kommen Zylinder und Pyramiden dazu (Turm mit Dach, Würfel mit Zylinder, Rohr) und Körper mit **Bohrung** oder ausgefräster Pyramide: Der Hohlraum wird vom Volumen abgezogen, seine Wände gehören zum Oberflächeninhalt.
 _Avoid_: Quaderbau (so heißt nur die Bildform im Pool), Verbundkörper
 
 **Prisma**:
@@ -381,12 +381,20 @@ Eines der zwei gleichen Vielecke eines Prismas, egal ob das Prisma darauf steht.
 _Avoid_: Deckfläche, Boden, Fläche unten
 
 **Mantel**:
-Alle Seitenflächen eines Prismas zusammen. Abgewickelt ist der Mantel ein Rechteck, so lang wie der Umfang der Grundfläche und so breit wie die Körperhöhe: M = u · h_K.
+Alle Seitenflächen eines Prismas zusammen. Abgewickelt ist der Mantel ein Rechteck, so lang wie der Umfang der Grundfläche und so breit wie die Körperhöhe: M = u · h_K. Beim Zylinder ist es die gewölbte Fläche, abgewickelt ebenfalls ein Rechteck (M = 2 · π · r · h_K); bei der Pyramide alle Seitendreiecke zusammen.
 _Avoid_: Mantelfläche, Seitenfläche (meint nur ein Rechteck)
 
 **Körperhöhe**:
-Der Abstand der zwei Grundflächen eines Prismas, geschrieben h_K. Die Höhe h gehört dagegen zur Grundfläche, zum Beispiel zum Dreieck.
+Der Abstand der zwei Grundflächen eines Prismas oder Zylinders, bei der Pyramide der Abstand der Spitze von der Grundfläche, geschrieben h_K. Die Höhe h gehört dagegen zur Grundfläche, zum Beispiel zum Dreieck. In zusammengesetzten Körpern aus Klasse 9 Kapitel 7 heißt die Höhe eines Teilzylinders kurz h.
 _Avoid_: Höhe (allein, beim Prisma), Länge, Tiefe
+
+**Seitenhöhe**:
+Die Höhe eines Seitendreiecks einer Pyramide, von der Spitze senkrecht auf die Grundkante, geschrieben h_s. Mit der Körperhöhe und der halben Grundkante bildet sie ein rechtwinkliges Dreieck; h_s ist darin die Hypotenuse. Sie steht ab F, dort immer mit Bild. Die **Seitenkante** (Kante von einer Ecke der Grundfläche zur Spitze) steht erst ab M.
+_Avoid_: Höhe des Dreiecks (ohne Zusatz), Pyramidenhöhe, schräge Höhe
+
+**Umfüllversuch**:
+Eine Pyramide wird mit Wasser gefüllt und in ein Prisma mit gleicher Grundfläche und Körperhöhe geschüttet: Nach drei Füllungen ist es voll. So begründet Klasse 9 Kapitel 7, dass V = G · h_K : 3.
+_Avoid_: Schüttversuch, Drittelregel
 
 **Bandnetz**:
 Netz eines Prismas, bei dem die Seitenflächen als Streifen nebeneinander liegen. Die zwei Grundflächen hängen auf verschiedenen Seiten am Streifen.
@@ -665,7 +673,7 @@ Eine Figur auf dem Raster mit zwei Achsen (Klasse 8 Kapitel 2). Die Ecken haben 
 _Avoid_: Gitterfigur, Achsenkreuz-Figur
 
 **Wert der π-Taste**:
-Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch. In Klasse 9 Kapitel 6 ist es auf M und E umgekehrt: Die Lösung ist der Wert der π-Taste, auf eine Stelle nach dem Komma gerundet, und das Ergebnis mit 3,14 gilt auch. Auf F und G bleibt π ≈ 3,14 die Lösung.
+Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch. In Klasse 9 Kapitel 6 und 7 ist es auf M und E umgekehrt: Die Lösung ist der Wert der π-Taste, auf eine Stelle nach dem Komma gerundet, und das Ergebnis mit 3,14 gilt auch. Auf F und G bleibt π ≈ 3,14 die Lösung.
 _Avoid_: Rundungsfehler, ungefähr richtig
 
 **Kreisteil**:

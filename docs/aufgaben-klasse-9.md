@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1680 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1968 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1680).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1968).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -5568,6 +5568,1009 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Manche Flächen berechnest du nur als
   - ☐ Das hängt von der Seitenlänge a ab.
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Über den Seiten eines rechtwinkligen Dreiecks (Katheten 5 cm und 12 cm) stehen Halbkreise, wie im Bild. / Der rote Bogen ist der Halbkreis über der längsten Seite. / Die zwei Möndchen liegen außerhalb dieses Halbkreises. / Berechne den Flächeninhalt beider Möndchen zusammen und vergleiche mit dem Dreieck. / Kontrollwert: ▢ cm² _(Bild: Figur mit Maßen; Dreieck und Halbkreis und Halbkreis)_ Lösung: A = **30**
 
+## 9.7.1-S1: Ich kann das Schrägbild eines Zylinders lesen, prüfen und zeichnen.
+
+Grundlage, die F übt: Am Schrägbild eines Zylinders die Ellipse, die verdeckte Hälfte und die Körperhöhe zeigen
+
+Baut auf: 6.3.6-R1 (Ich kann Zylinder, Kegel und Kugel erkennen, auch an Gegenständen aus dem Alltag.), 8.6.4-S1 (Ich kann Schrägbilder von Prismen lesen und vervollständigen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Schrägbild wird der Kreis zur Ellipse: so breit wie der Durchmesser und halb so hoch. Die hintere Hälfte des Bodens ist verdeckt und wird gestrichelt. *Beispiel:* r = 2 cm: d = 4 cm. Die Ellipse ist 4 cm breit und 2 cm hoch. *Lösungsschritt:* Zeichne zuerst die untere Ellipse, dann die obere genau darüber.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist ein richtiges Schrägbild eines Zylinders? / Kreuze es an.
+  - ☑ A _(Bild: Zylinder)_
+  - ☐ B _(Bild: Zylinder, Fehlerbild: verdeckte Kanten durchgezogen)_
+  - ☐ C _(Bild: Zylinder, Fehlerbild: Kreis statt Ellipse)_
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder wird im Schrägbild gezeichnet. / Wie zeichnest du die Kreise? _(Bild: Zylinder)_
+  - ☐ Als Quadrat, so breit wie der Durchmesser.
+  - ☑ Als Ellipse, so breit wie der Durchmesser und halb so hoch.
+  - ☐ Als Kreis mit dem Durchmesser.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Durchmesser d = 10 cm. / Im Schrägbild ist der Kreis eine Ellipse. / Sie ist ▢ cm breit. / Sie ist ▢ cm hoch. _(Bild: Zylinder, Maße d = 10 cm)_ Lösung: b = **10**, t = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Linie zeichnest du im Schrägbild eines Zylinders gestrichelt? _(Bild: Zylinder)_
+  - ☑ Die hintere Hälfte der unteren Ellipse.
+  - ☐ Die beiden senkrechten Linien.
+  - ☐ Die vordere Hälfte der unteren Ellipse.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 4 cm und h_K = 5 cm. / Wie lang zeichnest du die beiden senkrechten Linien im Schrägbild? _(Bild: Zylinder, Maße r = 4 cm, h_K = 5 cm)_
+  - ☑ 5 cm
+  - ☐ 8 cm
+  - ☐ 2,5 cm
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Teilen besteht die Oberfläche eines Zylinders? _(Bild: Zylinder)_
+  - ☐ Aus einem Kreis und einem Mantel.
+  - ☐ Aus zwei Kreisen und vier Rechtecken.
+  - ☑ Aus zwei Kreisen und einem Mantel.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ellipse: Breite = d, Höhe = d : 2. Die senkrechten Linien sind h_K lang. Das ganze Bild ist h_K + d : 2 hoch (oben und unten je eine halbe Ellipse). *Beispiel:* r = 3 cm, h_K = 5 cm: Ellipse 6 cm breit, 3 cm hoch. Bild insgesamt 5 cm + 3 cm = 8 cm hoch. *Lösungsschritt:* Zeichne zuerst die Mittelpunkte der beiden Ellipsen im Abstand h_K übereinander.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 2 cm. / Wie groß zeichnest du die Ellipse im Schrägbild? / Breite: ▢ cm / Höhe: ▢ cm _(Bild: Zylinder, Maße r = 2 cm)_ Lösung: b = **4**, t = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 1 cm und h_K = 4 cm. / Welches Schrägbild passt?
+  - ☑ A _(Bild: Zylinder)_
+  - ☐ B _(Bild: Zylinder, Fehlerbild: Kreis statt Ellipse)_
+  - ☐ C _(Bild: Zylinder)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne einen Zylinder im Schrägbild. / Er hat r = 2 cm und h_K = 4 cm. / Zeichne die Ellipsen so breit wie der Durchmesser und halb so hoch. / Stricheln nicht vergessen. / Kontrollwert: Die Ellipsen sind ▢ cm breit und ▢ cm hoch. / Kontrollwert: Das ganze Bild ist ▢ cm hoch. Lösung: b = **4**, t = **2**, g = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Die hintere Hälfte der unteren Ellipse wird gestrichelt.
+  - ☑ Die obere Ellipse wird ganz durchgezogen.
+  - ☐ Die senkrechten Linien zeichnet man halb so lang.
+  - ☐ Die Ellipse ist so hoch wie der Durchmesser.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Schrägbild ist richtig gezeichnet. / Kreuze es an.
+  - ☐ A _(Bild: Zylinder, Fehlerbild: Kreis statt Ellipse)_
+  - ☑ B _(Bild: Zylinder)_
+  - ☐ C _(Bild: Zylinder, Fehlerbild: verdeckte Kanten durchgezogen)_
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Schrägbild eines Zylinders ist insgesamt 8 cm hoch. / Die Ellipsen sind 6 cm breit. / Wie groß ist die Körperhöhe?
+  - ☑ 5 cm
+  - ☐ 8 cm
+  - ☐ 2 cm
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ellipse: Breite = d, Höhe = d : 2 = r. Bildhöhe = h_K + r. Bei einem Rohr ist oben eine zweite, kleinere Ellipse für das Loch. *Lösungsschritt:* Rechne alle Maße zuerst in dieselbe Einheit um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Durchmesser d = 55 mm. / Wie groß zeichnest du die Ellipse im Schrägbild in Zentimetern? / Breite: ▢ cm / Höhe: ▢ cm Lösung: b = **5,5**, t = **2,75**
+- `02` AFB II · _Argumentieren_ · Ein Zylinder hat d = 6 cm und h_K = 3 cm. / Ida zeichnet im Schrägbild die Ellipse 6 cm breit und 6 cm hoch. / Beurteile. _(Bild: Zylinder, Fehlerbild: Kreis statt Ellipse)_
+  - ☐ Richtig. Der Kreis ist überall gleich breit.
+  - ☐ Falsch. Die Ellipse ist nur 3 cm breit.
+  - ☑ Falsch. Die Ellipse ist nur 3 cm hoch.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Schrägbild eines Zylinders mit d = 3 cm und h_K = 5,5 cm. / Zeichne die Ellipsen in ein Rechteck aus Breite und Höhe der Ellipse. / Kontrollwert: Das Rechteck um die Ellipse ist ▢ cm breit und ▢ cm hoch. / Kontrollwert: Das ganze Bild ist ▢ cm hoch. Lösung: b = **3**, t = **1,5**, g = **7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Die obere Ellipse ist teilweise gestrichelt.
+  - ☑ Die Ellipse ist so breit wie der Durchmesser.
+  - ☐ Die Körperhöhe zeichnet man halb so lang.
+  - ☑ Der Mantel hat im Schrägbild zwei senkrechte Randlinien.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welches Bild zeigt ein Rohr? / Kreuze es an.
+  - ☑ A _(Bild: Rohr)_
+  - ☐ B _(Bild: Rohr, Fehlerbild: Kreis statt Ellipse)_
+  - ☐ C _(Bild: Zylinder)_
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 3 cm und h_K = 6 cm. / Wie hoch wird sein Schrägbild insgesamt, vom tiefsten bis zum höchsten Punkt? _(Bild: Zylinder, Maße r = 3 cm, h_K = 6 cm)_ Lösung: **9 cm**. Typische Fehler: 6 (sach-schritt-vergessen), 12 (schraegbild-ellipse-kreis), 7,5 (tiefe-nicht-verkuerzt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ellipse: Breite d, Höhe d : 2. Bildhöhe = h_K + d : 2. Nur Strecken nach hinten werden verkürzt.
+
+- `01` AFB I · _Argumentieren_ · Warum wird der Kreis im Schrägbild als Ellipse gezeichnet?
+  - ☐ Weil Kreise im Heft schwer zu zeichnen sind.
+  - ☐ Weil ein Zylinder oben und unten Ellipsen hat.
+  - ☑ Man sieht ihn schräg von oben; dabei erscheint er nach hinten verkürzt.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Schrägbild eines Zylinders ist 12 cm hoch und 10 cm breit. / Wie groß ist die Körperhöhe des Zylinders? Lösung: **7 cm**. Typische Fehler: 12 (sach-frage-verfehlt), 2 (schraegbild-ellipse-kreis), 9,5 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Schrägbild ist richtig gezeichnet. / Kreuze es an.
+  - ☐ A _(Bild: Zylinder, Fehlerbild: verdeckte Kanten fehlen)_
+  - ☑ B _(Bild: Zylinder)_
+  - ☐ C _(Bild: Zylinder, Fehlerbild: verdeckte Kanten durchgezogen)_
+  - ☐ D _(Bild: Zylinder, Fehlerbild: Kreis statt Ellipse)_
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Zylinder A hat r = 4 cm und h_K = 5 cm. / Zylinder B hat r = 1 cm und h_K = 7 cm. / Welches Schrägbild ist insgesamt höher?
+  - ☑ Das von A: 9 cm gegen 8 cm.
+  - ☐ Das von B, weil seine Körperhöhe größer ist.
+  - ☐ Beide sind gleich hoch.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rohr hat außen den Durchmesser 8 cm und innen 4 cm. / Wie groß zeichnest du die innere Ellipse oben im Schrägbild? / Breite: ▢ cm / Höhe: ▢ cm _(Bild: Rohr)_ Lösung: b = **4**, t = **2**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Die Ellipse eines Zylinders mit d = 6 cm ist 3 cm hoch.
+  - ☐ Ein doppelt so hoher Zylinder hat ein doppelt so hohes Schrägbild.
+  - ☑ Zwei Zylinder mit gleichem Radius haben gleich breite Schrägbilder.
+  - ☐ Bei einem liegenden Zylinder werden die Kreise zu senkrechten Ellipsen.
+
+## 9.7.1-S2: Ich kann das Schrägbild einer Pyramide lesen, prüfen und zeichnen.
+
+Grundlage, die F übt: Am Schrägbild einer quadratischen Pyramide Spitze, Grundkanten und verdeckte Kanten finden
+
+Baut auf: 6.3.5-Y1 (Ich kann Pyramiden erkennen und benennen und ihre Ecken, Kanten und Flächen zählen.), 8.6.4-S1 (Ich kann Schrägbilder von Prismen lesen und vervollständigen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kanten nach hinten zeichnest du im Winkel von 45° und halb so lang. Breiten und Höhen bleiben gleich lang. Die Spitze steht über dem Mittelpunkt der Grundfläche. *Beispiel:* Grundkante nach hinten 4 cm: im Bild 2 cm lang, schräg im Winkel von 45°. *Lösungsschritt:* Zeichne zuerst die Grundfläche als Schrägbild, dann die Diagonalen. Über ihrem Schnittpunkt liegt die Spitze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist ein richtiges Schrägbild einer quadratischen Pyramide? / Kreuze es an.
+  - ☑ A _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ B _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ C _(Bild: Pyramide mit viereckiger Grundfläche)_
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat / ▢ Ecken, / ▢ Kanten und / ▢ Flächen. _(Bild: Pyramide mit viereckiger Grundfläche)_ Lösung: e = **5**, k = **8**, f = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kante der Grundfläche läuft nach hinten und ist 4 cm lang. / Im Schrägbild zeichnest du sie ▢ cm lang, / im Winkel von ▢°. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm)_ Lösung: l = **2**, w = **45**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wo steht die Spitze einer geraden quadratischen Pyramide? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 5 cm)_
+  - ☐ Genau über der Mitte der vorderen Kante.
+  - ☐ Genau über einer Ecke der Grundfläche.
+  - ☑ Genau über dem Mittelpunkt der Grundfläche.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_K = 7 cm. / Wie lang zeichnest du die Körperhöhe im Schrägbild? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 7 cm)_
+  - ☐ 6 cm
+  - ☑ 7 cm
+  - ☐ 3,5 cm
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Kanten der Pyramide sind im Bild verdeckt? _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ AS, BS, CS und DS
+  - ☑ AD, CD und DS
+  - ☐ AB, BC und BS
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Strecken nach hinten: halb so lang, im Winkel von 45°. Breiten und Höhen: in wahrer Länge. Den Fußpunkt der Höhe findest du als Schnittpunkt der Diagonalen. *Beispiel:* Quadrat a = 4 cm: Kanten nach hinten im Bild 2 cm. *Lösungsschritt:* Zeichne die Grundfläche, dann die Diagonalen, dann die Körperhöhe senkrecht nach oben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat h_K = 5 cm. / Die Kante a = 6 cm läuft nach rechts, b = 4 cm nach hinten. / Wie lang zeichnest du die Strecken im Schrägbild? / a: ▢ cm / b: ▢ cm / h_K: ▢ cm Lösung: a = **6**, b = **2**, h = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 4 cm, b = 3 cm und h_K = 5 cm. / Welches Schrägbild ist richtig?
+  - ☐ A _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☑ B _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ C _(Bild: Pyramide mit viereckiger Grundfläche)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne eine quadratische Pyramide im Schrägbild. / Sie hat a = 4 cm und h_K = 7 cm. / Zeichne die Diagonalen der Grundfläche dünn ein. / Kontrollwert: Die Kanten nach hinten sind im Bild ▢ cm lang. / Kontrollwert: Die Spitze liegt ▢ cm über dem Schnittpunkt der Diagonalen. / Kontrollwert: Du hast ▢ Kanten gestrichelt. Lösung: t = **2**, s = **7**, v = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wie findest du im Schrägbild den Punkt, über dem die Spitze steht? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 5 cm)_
+  - ☑ Als Schnittpunkt der beiden Diagonalen der Grundfläche.
+  - ☐ Als hintere rechte Ecke der Grundfläche.
+  - ☐ Als Mitte der vorderen Grundkante.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Schrägbild einer quadratischen Pyramide ist richtig. / Kreuze es an.
+  - ☑ A _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ B _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ C _(Bild: Pyramide mit viereckiger Grundfläche)_
+- `06` AFB III · _Argumentieren_ · Emre sagt: „Im Schrägbild einer Pyramide hat jede Kante zur Spitze ihre wahre Länge.“ / Beurteile. _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ Falsch. / Jede Strecke wird im Schrägbild halb so lang.
+  - ☑ Falsch. / Nur Breiten und Höhen behalten ihre wahre Länge.
+  - ☐ Richtig. / Nur die Grundfläche wird verkürzt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kanten nach hinten: halb so lang, 45°. Eine Pyramide mit n Ecken unten hat n + 1 Ecken, 2 · n Kanten und n + 1 Flächen. *Lösungsschritt:* Lege fest, welche Kante nach rechts und welche nach hinten läuft. Nur die nach hinten wird halbiert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. _(Bild: Pyramide mit dreieckiger Grundfläche)_ 
+
+  | Pyramide | Ecken | Kanten | Flächen |
+  |---|---|---|---|
+  | dreieckig | **4** | **6** | **4** |
+  | quadratisch | 5 | 8 | 5 |
+  | sechseckig | **7** | **12** | **7** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 10 cm (nach rechts), b = 6 cm (nach hinten) und h_K = 5 cm. / Wie lang zeichnest du a, b und h_K im Schrägbild?
+  - ☐ 10 cm, 3 cm und 2,5 cm
+  - ☐ 5 cm, 3 cm und 5 cm
+  - ☑ 10 cm, 3 cm und 5 cm
+  - ☐ 10 cm, 6 cm und 5 cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Schrägbild einer rechteckigen Pyramide mit a = 8 cm (nach rechts), b = 6 cm (nach hinten) und h_K = 5 cm. / Beschrifte die Ecken mit A, B, C, D und S. / Kontrollwert: b ist im Bild ▢ cm lang. / Kontrollwert: Die Spitze liegt ▢ cm über dem Schnittpunkt der Diagonalen. / Kontrollwert: Du hast ▢ Kanten gestrichelt. Lösung: b = **3**, s = **5**, v = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Verdeckte Kanten werden gestrichelt.
+  - ☐ Die Körperhöhe wird im Schrägbild halb so lang.
+  - ☐ Alle Seitenkanten sind im Schrägbild gleich lang.
+  - ☑ Kanten nach hinten werden im Winkel von 45° gezeichnet.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Schrägbild zeigt eine gerade quadratische Pyramide richtig. / Kreuze es an.
+  - ☑ A _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ B _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ C _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ D _(Bild: Pyramide mit viereckiger Grundfläche)_
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Im Schrägbild einer quadratischen Pyramide ist die Kante nach hinten 3 cm lang gezeichnet. / Wie lang ist die Grundkante wirklich? / a = ▢ cm / G = ▢ cm² Lösung: a = **6**, g = **36**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wahre Länge haben nur Strecken parallel zur Zeichenebene: Breiten und Höhen. Nach hinten: halb so lang, 45°. Die Spitze liegt h_K über dem Fußpunkt der Höhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Strecke an einer quadratischen Pyramide hat im Schrägbild ihre wahre Länge? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 5 cm)_
+  - ☐ Die Diagonale der Grundfläche.
+  - ☐ Die Seitenkante s.
+  - ☑ Die Körperhöhe h_K.
+  - ☐ Die Grundkante, die nach hinten läuft.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Nur ein Schrägbild einer Sechseckpyramide ist richtig. / Kreuze es an.
+  - ☐ A _(Bild: Pyramide mit sechseckiger Grundfläche)_
+  - ☐ B _(Bild: Pyramide mit sechseckiger Grundfläche)_
+  - ☐ C _(Bild: Pyramide mit sechseckiger Grundfläche)_
+  - ☑ D _(Bild: Pyramide mit sechseckiger Grundfläche)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat 14 Kanten. / Ihre Grundfläche hat ▢ Ecken. / Die Pyramide hat ▢ Ecken und ▢ Flächen. Lösung: n = **7**, e = **8**, f = **8**
+- `04` AFB III · _Argumentieren_ · Lina zeichnet eine gerade quadratische Pyramide und setzt die Spitze über die Mitte der vorderen Grundkante. / Beurteile. _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ Falsch. Die Spitze gehört über eine Ecke.
+  - ☐ Richtig. So sieht man die Spitze am besten.
+  - ☑ Falsch. Die Spitze gehört über den Schnittpunkt der Diagonalen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_K = 6 cm. / Im Schrägbild: Wie hoch liegt die Spitze über der vorderen Grundkante? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 6 cm)_ Lösung: **7,5 cm**. Typische Fehler: 6 (sach-schritt-vergessen), 9 (tiefe-nicht-verkuerzt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Im Schrägbild sind alle vier Seitendreiecke gleich groß.
+  - ☐ Eine doppelt so hohe Pyramide hat ein doppelt so hohes Schrägbild.
+  - ☑ Die Ecke hinten links ist im Schrägbild einer quadratischen Pyramide verdeckt.
+  - ☑ Eine quadratische Grundfläche erscheint im Schrägbild als Parallelogramm.
+
+## 9.7.2-O1: Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.
+
+Grundlage, die F übt: Am Netz eines Zylinders sehen, dass das Rechteck so lang ist wie der Kreisumfang, und Flächen addieren
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 8.6.3-O1 (Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel ist abgewickelt ein Rechteck. Es ist so lang wie der Umfang u = 2 · π · r und so breit wie die Körperhöhe h_K. O = 2 · G + M. *Beispiel:* r = 3 cm, h_K = 4 cm: u = 2 · 3,14 · 3 cm = 18,84 cm. M = 18,84 cm · 4 cm = 75,36 cm². *Lösungsschritt:* Rechne zuerst den Umfang des Kreises aus. Nimm ihn dann mit der Körperhöhe mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Es ist r = 1 cm und h_K = 5 cm. / Rechne mit π ≈ 3,14. / Länge des Rechtecks: u = 2 · 3,14 · 1 cm = ▢ cm / Mantel: M = u · 5 cm = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße h_K = 5 cm)_ Lösung: u = **6,28**, M = **31,4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Wie lang ist das Rechteck in der Mitte? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+  - ☐ So lang wie die Körperhöhe.
+  - ☐ So lang wie der Durchmesser des Kreises.
+  - ☑ So lang wie der Umfang des Kreises.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Zylinders. / Rechne mit π ≈ 3,14. / Grundfläche: G = 3,14 · 2 cm · 2 cm = ▢ cm² / Mantel: M = 2 · 3,14 · 2 cm · 3 cm = ▢ cm² / O = 2 · G + M = ▢ cm² _(Bild: Zylinder, Maße r = 2 cm, h_K = 3 cm)_ Lösung: G = **12,56**, M = **37,68**, O = **62,8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist das Netz eines Zylinders? / Kreuze es an.
+  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Zylinder sind beide h_K = 2 cm hoch. / Im Bild siehst du Zylinder A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 1 cm, h_K = 2 cm)_ 
+
+  | Zylinder | Radius | Umfang | Mantel |
+  |---|---|---|---|
+  | A | 1 cm | **6,28** | **12,56** |
+  | B | 5 cm | **31,4** | **62,8** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Dose hat den Radius 5 cm und ist 15 cm hoch. / Das Etikett geht einmal ganz herum und ist so hoch wie die Dose. / Wie groß ist das Etikett? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 5 cm, h_K = 15 cm)_ Lösung: **471 cm²**. Typische Fehler: 628 (volumen-oberflaeche-verwechselt), 235,5 (radius-durchmesser), 1177,5 (volumen-oberflaeche-verwechselt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* M = u · h_K = 2 · π · r · h_K. O = 2 · G + M. Ist der Durchmesser gegeben, halbierst du ihn für den Radius. *Beispiel:* d = 6 cm, h_K = 2 cm: r = 3 cm. G = 28,26 cm², M = 37,68 cm². O = 2 · 28,26 cm² + 37,68 cm² = 94,2 cm². *Lösungsschritt:* Schreibe G, M und O in drei eigene Zeilen. Denk an beide Grundflächen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne den Mantel des Zylinders. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße d = 6 cm, h_K = 0,5 cm)_ Lösung: **9,42 cm²**. Typische Fehler: 18,84 (radius-durchmesser), 3 (zyl-mantel-durchmesser), 28,26 (umfang-flaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Durchmesser d = 10 cm und die Körperhöhe h_K = 10 cm. / Berechne den Oberflächeninhalt. / Rechne mit π ≈ 3,14. / r = ▢ cm / G = ▢ cm² / M = ▢ cm² / O = ▢ cm² Lösung: r = **5**, G = **78,5**, M = **314**, O = **471**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Netz eines Zylinders. / Es ist r = 2 cm und h_K = 6 cm. / Das Rechteck ist so lang wie der Umfang. / Rechne mit π ≈ 3,14. / Kontrollwert: Das Rechteck ist ▢ cm lang. Lösung: u = **12,56**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 10 cm und die Körperhöhe h_K = 4 cm. / Berechne den Oberflächeninhalt. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 10 cm, h_K = 4 cm)_ Lösung: **879,2 cm²**. Typische Fehler: 565,2 (zyl-eine-grundflaeche), 251,2 (sach-schritt-vergessen), 3014,4 (radius-durchmesser).
+- `05` AFB II · _Argumentieren_ · Ein Zylinder hat r = 3 cm und h_K = 4 cm. / Tom rechnet: O = G + M = 28,26 cm² + 75,36 cm² = 103,62 cm² / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 131,88 cm².
+  - ☐ Stimmt nicht. / Richtig ist 75,36 cm².
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Dose A hat r = 4 cm und h_K = 5 cm. / Dose B hat r = 5 cm und h_K = 4 cm. / Vergleiche die Mäntel. _(Bild: Zylinder, Maße r = 4 cm, h_K = 5 cm)_
+  - ☐ Der Mantel von B ist größer.
+  - ☑ Beide Mäntel sind gleich groß.
+  - ☐ Der Mantel von A ist größer.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* M = 2 · π · r · h_K, O = 2 · π · r² + 2 · π · r · h_K. Rechne alle Längen in dieselbe Einheit um. *Lösungsschritt:* Rechne G und M einzeln und runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 4 cm und die Körperhöhe h_K = 9,1 cm. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **329,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 279 (zyl-eine-grundflaeche), 228,7 (sach-schritt-vergessen), 457,4 (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rohr hat außen den Durchmesser 8 cm und ist 4 m lang. / Es wird außen gestrichen. Wie groß ist die Fläche in Quadratmetern? / Runde auf eine Stelle nach dem Komma. Lösung: **1 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 100,5 (einheit-verlangt), 2 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Netz eines Zylinders. / Es ist r = 3,5 cm und h_K = 6 cm. / Berechne zuerst, wie lang das Rechteck sein muss. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: Das Rechteck ist ▢ cm lang. Lösung: u = **22**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 1,9 cm und h_K = 4,5 cm. / Berechne den Mantel. / Runde auf eine Stelle nach dem Komma. Lösung: **53,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 26,9 (radius-durchmesser), 76,4 (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Litfaßsäule hat den Durchmesser 1,2 m. / Die Werbefläche ist 2,5 m hoch und geht einmal ganz herum. / Wie groß ist die Werbefläche? / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße d = 1,2 m, h_K = 2,5 m)_ Lösung: **9,4 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 18,8 (radius-durchmesser), 11,7 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Regentonne ist oben offen. Sie hat den Durchmesser 30 cm und ist 80 cm hoch. / Wie viel Blech braucht man für die Tonne in Quadratzentimetern? / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße d = 30 cm, h_K = 80 cm)_ Lösung: **8246,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 8953,5 (sach-frage-verfehlt), 7539,8 (sach-schritt-vergessen), 10367,3 (radius-durchmesser).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = 2 · π · r² + 2 · π · r · h_K = 2 · π · r · (r + h_K). Bei Flächeneinheiten ist die Umrechnungszahl 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 8 cm und h_K = 1,9 cm. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **497,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 296,6 (zyl-eine-grundflaeche), 1799,5 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Formeln ergeben den Oberflächeninhalt eines Zylinders? / Kreuze alle richtigen Aussagen an.
+  - ☑ O = π · d · (r + h_K)
+  - ☑ O = 2 · π · r · (r + h_K)
+  - ☐ O = π · r² + 2 · π · r · h_K
+  - ☐ O = 2 · π · r² · h_K
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder ist so hoch wie sein Radius: h_K = r = 6 cm. / Gib den Oberflächeninhalt genau als Vielfaches von π an.
+  - ☐ 432π cm²
+  - ☐ 108π cm²
+  - ☐ 72π cm²
+  - ☑ 144π cm²
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Wird nur die Körperhöhe verdoppelt, verdoppelt sich der Oberflächeninhalt.
+  - ☐ Wird der Radius verdoppelt, verdoppelt sich die Grundfläche.
+  - ☑ Wird nur die Körperhöhe verdoppelt, verdoppelt sich der Mantel.
+  - ☑ Wird der Radius verdoppelt, wird die Grundfläche viermal so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius 20 cm und ist 1,8 m hoch. / Berechne den Oberflächeninhalt in Quadratmetern. / Runde auf eine Stelle nach dem Komma. Lösung: **2,5 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 25132,7 (einheit-verlangt), 47,8 (einheit-verlangt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Konservendose hat d = 10 cm und h_K = 11 cm. / Wie viel Blech braucht man für 1000 Dosen in Quadratmetern? / Runde auf eine Stelle nach dem Komma. Lösung: **50,3 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 5026,5 (einheit-verlangt), 131,9 (radius-durchmesser), 502,7 (sach-schritt-vergessen).
+
+## 9.7.2-O2: Ich kann aus dem Mantel oder dem Oberflächeninhalt eines Zylinders fehlende Größen berechnen und Sachaufgaben lösen.
+
+Grundlage, die F übt: Vom Oberflächeninhalt die zwei Kreise abziehen und den Mantel durch den Umfang teilen
+
+Baut auf: 9.7.2-O1 (Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.), 8.6.3-O2 (Ich kann Sachaufgaben zum Oberflächeninhalt von Prismen lösen und rückwärts rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel ist Umfang mal Körperhöhe. Rückwärts: h_K = M : u. *Beispiel:* u = 12,56 cm, M = 50,24 cm²: h_K = 50,24 cm² : 12,56 cm = 4 cm. *Lösungsschritt:* Teile den Mantel durch den Umfang.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel eines Zylinders ist M = 94,2 cm² groß. / Der Umfang ist u = 31,4 cm. / Berechne die Körperhöhe. / h_K = 94,2 cm² : 31,4 cm = ▢ cm _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 31,4 cm)_ Lösung: h = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild siehst du das Netz eines Zylinders. / Das Rechteck ist 12,56 cm lang. / Wie lang ist der Durchmesser der Kreise? / Rechne mit π ≈ 3,14. / d = 12,56 cm : 3,14 = ▢ cm / r = ▢ cm _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 12,6 cm)_ Lösung: d = **4**, r = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Oberflächeninhalt O = 251,2 cm². / Eine Grundfläche ist G = 78,5 cm² groß. / Berechne den Mantel. / M = 251,2 cm² − 2 · 78,5 cm² = ▢ cm² _(Bild: Zylinder)_ Lösung: M = **94,2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Umfang u = 6,28 cm und den Mantel M = 25,12 cm². / Wie hoch ist der Zylinder? _(Bild: Zylinder, Maße h_K = ?)_ Lösung: **4 cm**. Typische Fehler: 18,84 (umfang-flaeche-verwechselt), 8 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Etikett ist 502,4 cm² groß und geht genau einmal um eine Dose. / Die Dose hat den Radius 10 cm. / Wie hoch ist das Etikett? / Rechne mit π ≈ 3,14. / u = ▢ cm / h_K = ▢ cm _(Bild: Zylinder, Maße r = 10 cm)_ Lösung: u = **62,8**, h = **8**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel ist M = 12,56 cm² groß. / Der Umfang ist u = 6,28 cm. / Welche Rechnung ergibt die Körperhöhe? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 6,3 cm)_
+  - ☑ 12,56 : 6,28
+  - ☐ 12,56 · 6,28
+  - ☐ 12,56 − 6,28
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: h_K = M : u. Für den Mantel ziehst du vom Oberflächeninhalt beide Grundflächen ab: M = O − 2 · G. *Beispiel:* O = 125,6 cm², G = 12,56 cm²: M = 125,6 cm² − 25,12 cm² = 100,48 cm². *Lösungsschritt:* Schreibe zuerst auf, was gegeben ist: u, M, G oder O. Rechne dann Schritt für Schritt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Durchmesser 10 cm und den Mantel 188,4 cm². / Berechne die Körperhöhe. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße d = 10 cm, h_K = ?)_ Lösung: **6 cm**. Typische Fehler: 12 (radius-durchmesser), 157 (umfang-flaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 5 cm und den Oberflächeninhalt O = 219,8 cm². / Berechne die Körperhöhe. / Rechne mit π ≈ 3,14. / G = ▢ cm² / M = O − 2 · G = ▢ cm² / u = ▢ cm / h_K = M : u = ▢ cm _(Bild: Zylinder, Maße r = 5 cm, h_K = ?)_ Lösung: G = **78,5**, M = **62,8**, u = **31,4**, h = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Baumstamm hat den Umfang 94,2 cm. / Wie dick ist er? / Gib den Durchmesser an. / Rechne mit π ≈ 3,14. Lösung: **30 cm**. Typische Fehler: 15 (radius-durchmesser), 60 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 2 cm und den Mantel M = 37,68 cm². / Berechne die Körperhöhe. / Rechne mit π ≈ 3,14. / u = ▢ cm / h_K = ▢ cm _(Bild: Zylinder, Maße r = 2 cm, h_K = ?)_ Lösung: u = **12,56**, h = **3**
+- `05` AFB II · _Argumentieren_ · Ein Zylinder hat O = 75,36 cm² und G = 12,56 cm². / Finn rechnet für den Mantel: M = 75,36 cm² − 12,56 cm² = 62,8 cm² / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 50,24 cm².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 87,92 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Etikett mit 628 cm² passt genau um eine Dose. / Eine Rolle Etikettenpapier hat 2512 cm². / Für wie viele Dosen reicht die Rolle?
+  - ☐ Für 8 Dosen.
+  - ☐ Für 5 Dosen.
+  - ☑ Für 4 Dosen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = M : (2 · π · r). Aus dem Umfang: r = u : (2 · π). Aus dem Oberflächeninhalt zuerst M = O − 2 · G. *Lösungsschritt:* Stelle die Formel nach der gesuchten Größe um, bevor du Zahlen einsetzt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 3,2 cm und den Mantel M = 364 cm². / Berechne die Körperhöhe. / Runde auf eine Stelle nach dem Komma. Lösung: **18,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 36,2 (radius-durchmesser), 11,3 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Umfang u = 67 cm. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **10,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 21,3 (radius-durchmesser), 33,5 (pi-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 6 cm und O = 357 cm². / Berechne die Körperhöhe. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **3,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 6,5 (zyl-eine-grundflaeche), 9,5 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Litfaßsäule hat den Durchmesser 1,5 m. / Ein Plakat mit 9 m² soll genau einmal herum reichen. / Wie hoch muss es sein? / Runde auf eine Stelle nach dem Komma. Lösung: **1,9 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 1 (radius-durchmesser), 6 (pi-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Baumstamm hat den Umfang 88 cm und ist 25 cm hoch abgesägt. / Berechne Radius und Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. / r ≈ ▢ cm / G ≈ ▢ cm² Lösung: r = **14**, G = **616,2**
+- `06` AFB III · _Argumentieren_ · Ein Zylinder hat r = 2,6 cm und M = 122,5 cm². / Finn rechnet: h_K = 122,5 : (π · 2,6) ≈ 15 cm / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 5,8 cm.
+  - ☑ Stimmt nicht. Richtig ist 7,5 cm.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* M = 2 · π · r · h_K und O = 2 · π · r · (r + h_K). Stelle nach der gesuchten Größe um, bevor du Zahlen einsetzt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 5,2 cm und M = 284 cm². / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **453,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 368,9 (zyl-eine-grundflaeche), 284 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Mantel eines Zylinders ist M = 48π cm², der Radius r = 4 cm. / Wie hoch ist der Zylinder?
+  - ☐ 12π cm
+  - ☐ 44 cm
+  - ☑ 6 cm
+  - ☐ 12 cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für eine Dose (d = 12 cm, h_K = 15 cm) wird ein Bogen Blech mit 3954 cm² geschnitten. / Wie viel Blech bleibt übrig, wenn eine Dose mit Deckel und Boden daraus wird? / Runde auf eine Stelle nach dem Komma. Lösung: **3162,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 3388,5 (sach-schritt-vergessen), 3275,4 (zyl-eine-grundflaeche).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Aus dem Umfang bekommt man den Durchmesser mit d = u : π.
+  - ☐ Aus dem Umfang bekommt man den Radius mit r = u : π.
+  - ☐ Aus O und r bekommt man h_K mit h_K = O : (2 · π · r).
+  - ☑ Aus M und r bekommt man h_K mit h_K = M : (2 · π · r).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Röhre hat den Umfang 45 cm und den Mantel 479 cm². / Berechne Länge und Radius. / Runde erst am Ende auf eine Stelle nach dem Komma. / h_K ≈ ▢ cm / r ≈ ▢ cm Lösung: h = **10,6**, r = **7,2**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Zylinder soll den Radius 5,5 cm und den Oberflächeninhalt 515 cm² haben. / Stelle O = 2 · π · r² + 2 · π · r · h_K nach h_K um und berechne h_K. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **9,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12,2 (zyl-eine-grundflaeche).
+
+## 9.7.3-V1: Ich kann das Volumen eines Zylinders berechnen.
+
+Grundlage, die F übt: Am Bild r und h_K ablesen, die Kreisfläche mit 3,14 rechnen und mit der Körperhöhe malnehmen
+
+Baut auf: 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Volumen ist Grundfläche mal Körperhöhe: V = G · h_K. Die Grundfläche ist ein Kreis: G = π · r · r. *Beispiel:* r = 3 cm, h_K = 2 cm: G = 3,14 · 9 cm² = 28,26 cm². V = 28,26 cm² · 2 cm = 56,52 cm³. *Lösungsschritt:* Rechne zuerst die Grundfläche aus. Nimm sie dann mit der Körperhöhe mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Zylinders. / Rechne mit π ≈ 3,14. / G = 3,14 · 5 cm · 5 cm = ▢ cm² / V = G · 3 cm = ▢ cm³ _(Bild: Zylinder, Maße r = 5 cm, h_K = 3 cm)_ Lösung: G = **78,5**, V = **235,5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen. / Rechne mit π ≈ 3,14. / r = ▢ cm / G = ▢ cm² / V = ▢ cm³ _(Bild: Zylinder, Maße d = 2 cm, h_K = 10 cm)_ Lösung: r = **1**, G = **3,14**, V = **31,4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Rechnung ergibt das Volumen des Zylinders? _(Bild: Zylinder, Maße r = 5 cm, h_K = 10 cm)_
+  - ☐ 3,14 · 10 cm · 10 cm · 10 cm
+  - ☑ 3,14 · 5 cm · 5 cm · 10 cm
+  - ☐ 2 · 3,14 · 5 cm · 10 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Zylinders. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 10 cm, h_K = 10 cm)_ Lösung: **3140 cm³**. Typische Fehler: 628 (zyl-r-nicht-quadriert), 12560 (radius-durchmesser), 1000 (pi-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Beide Zylinder sind h_K = 3 cm hoch. / Im Bild siehst du Zylinder A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 1 cm, h_K = 3 cm)_ 
+
+  | Zylinder | Radius | Grundfläche | Volumen |
+  |---|---|---|---|
+  | A | 1 cm | **3,14** | **9,42** |
+  | B | 2 cm | **12,56** | **37,68** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Regentonne ist ein Zylinder mit r = 2 m und h_K = 3 m. / Wie viel Wasser passt hinein? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 2 m, h_K = 3 m)_ Lösung: **37,68 m³**. Typische Fehler: 62,8 (volumen-oberflaeche-verwechselt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Ist der Durchmesser gegeben, halbierst du ihn zuerst. *Beispiel:* d = 6 cm, h_K = 10 cm: r = 3 cm, G = 28,26 cm², V = 282,6 cm³. *Lösungsschritt:* Suche den Radius, rechne die Grundfläche und nimm sie mit der Körperhöhe mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße d = 4 cm, h_K = 10 cm)_ Lösung: **125,6 cm³**. Typische Fehler: 502,4 (radius-durchmesser).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 6 cm und h_K = 2.5 cm. / Berechne das Volumen. / Rechne mit π ≈ 3,14. / G = ▢ cm² / V = ▢ cm³ _(Bild: Zylinder, Maße r = 6 cm, h_K = 2,5 cm)_ Lösung: G = **113,04**, V = **282,6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Zylinder sein Volumen zu. / Rechne mit π ≈ 3,14. Lösung: r = 2 cm, h_K = 5 cm → V = 62,8 cm³, r = 1 cm, h_K = 10 cm → V = 31,4 cm³, d = 2 cm, h_K = 5 cm → V = 15,7 cm³, r = 10 cm, h_K = 1 cm → V = 314 cm³
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 5 cm und h_K = 4 cm. / Berechne das Volumen. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 5 cm, h_K = 4 cm)_ Lösung: **314 cm³**. Typische Fehler: 125,6 (zyl-r-nicht-quadriert), 1256 (radius-durchmesser).
+- `05` AFB II · _Argumentieren_ · Ein Zylinder hat r = 3 cm und h_K = 10 cm. / Ali rechnet: V = 2 · 3,14 · 3 cm · 10 cm = 188,4 cm³ / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 282,6 cm³.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 1130,4 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zylinder B hat einen dreimal so großen Radius wie Zylinder A. / Beide sind gleich hoch. / Vergleiche die Volumen.
+  - ☐ B hat das 3-fache Volumen.
+  - ☑ B hat das 9-fache Volumen.
+  - ☐ B hat das 27-fache Volumen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Rechne alle Längen in dieselbe Einheit um. Tippe r², dann mal π und mal h_K. *Lösungsschritt:* Rechne zuerst die Grundfläche und runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 4,3 cm und h_K = 11,7 cm. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. Lösung: **679,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 316,1 (zyl-r-nicht-quadriert), 2718,5 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße d = 17,4 cm, h_K = 22 cm)_ Lösung: **5231,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 20925,3 (radius-durchmesser), 1202,6 (zyl-r-nicht-quadriert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wasserrohr hat innen den Durchmesser 2 cm und ist 3 m lang. / Wie viel Wasser ist darin in Kubikzentimetern? / Runde auf eine Stelle nach dem Komma. Lösung: **942,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 9,4 (einheit-verlangt), 3769,9 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 3,8 cm und h_K = 13 cm. / Berechne Grundfläche und Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / G ≈ ▢ cm² / V ≈ ▢ cm³ Lösung: G = **45,4**, V = **589,7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rundballen Heu hat den Durchmesser 2,4 m und ist 1,8 m breit. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße d = 2,4 m, h_K = 1,8 m)_ Lösung: **8,1 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 32,6 (radius-durchmesser), 22,6 (volumen-oberflaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Glas A: r = 4 cm, h_K = 12 cm. Glas B: r = 8 cm, h_K = 3 cm. / Emre sagt: „Glas A ist höher, also passt mehr hinein.“ / Beurteile die Aussage.
+  - ☐ Richtig. Glas A ist 9 cm höher.
+  - ☑ Falsch. In beide Gläser passt gleich viel.
+  - ☐ Falsch. In Glas B passt doppelt so viel.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Bei Volumeneinheiten ist die Umrechnungszahl 1000. Bleibt π stehen, ist das Ergebnis genau.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 5,2 cm und h_K = 5 cm. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. Lösung: **424,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 163,4 (zyl-r-nicht-quadriert), 333,3 (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 4 cm und h_K = 7 cm. / Gib das Volumen genau als Vielfaches von π an.
+  - ☑ 112π cm³
+  - ☐ 56π cm³
+  - ☐ 448π cm³
+  - ☐ 88π cm³
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius 20 cm und ist 1,2 m hoch. / Berechne das Volumen in Kubikdezimetern. / Runde auf eine Stelle nach dem Komma. Lösung: **150,8 dm³** (bis 0.1 dm³ daneben gilt als richtig). Typische Fehler: 150796,4 (einheit-verlangt), 15,1 (einheit-verlangt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Verdoppelt man Radius und Körperhöhe, wird das Volumen achtmal so groß.
+  - ☐ Halbiert man den Radius, wird das Volumen halb so groß.
+  - ☑ Verdoppelt man den Radius, wird das Volumen viermal so groß.
+  - ☑ Ein Zylinder hat mehr Volumen als ein Quader mit derselben Höhe, wenn sein Kreis größer ist als die Grundfläche des Quaders.
+- `05` AFB II · _Argumentieren_ · In einen Würfel mit 12 cm Kante passt genau ein Zylinder: d = h_K = 12 cm. / Ben rechnet: V = π · 12² · 12 ≈ 5428,7 cm³ / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 1728 cm³.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 1357,2 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einen Würfel mit 10 cm Kante passt genau ein Zylinder: d = h_K = 10 cm. / Wie viel Prozent des Würfels füllt der Zylinder? / Runde auf eine Stelle nach dem Komma. Lösung: **78,5 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 50 (sach-frage-verfehlt), 157,1 (radius-durchmesser).
+
+## 9.7.3-V2: Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.
+
+Grundlage, die F übt: Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 ℓ nutzen
+
+Baut auf: 9.7.3-V1 (Ich kann das Volumen eines Zylinders berechnen.), 9.6.2-K2 (Ich kann aus dem Flächeninhalt den Radius berechnen und den Flächeninhalt von Kreisringen bestimmen.), 6.6.3-U2 (Ich kann Liter und Milliliter umwandeln und Volumen über mehrere Einheiten umrechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: h_K = V : G. Und 1 dm³ ist 1 Liter, 1000 cm³ sind 1 Liter. *Beispiel:* V = 125,6 cm³, G = 12,56 cm²: h_K = 125,6 cm³ : 12,56 cm² = 10 cm. *Lösungsschritt:* Teile das Volumen durch die Grundfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat das Volumen V = 37,68 cm³. / Die Grundfläche ist G = 12,56 cm² groß. / Berechne die Körperhöhe. / h_K = 37,68 cm³ : 12,56 cm² = ▢ cm _(Bild: Zylinder, Maße h_K = ?)_ Lösung: h = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Topf ist ein Zylinder mit r = 10 cm und h_K = 20 cm. / Rechne mit π ≈ 3,14. / V = ▢ cm³ / Das sind ▢ Liter. _(Bild: Zylinder, Maße r = 10 cm, h_K = 20 cm)_ Lösung: V = **6280**, l = **6,28**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Zylinder sind 3000 cm³ Wasser. / Wie viele Liter sind das? _(Bild: Zylinder)_
+  - ☑ 3 Liter
+  - ☐ 3000 Liter
+  - ☐ 300 Liter
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat V = 50,24 cm³ und G = 12,56 cm². / Wie hoch ist er? _(Bild: Zylinder, Maße h_K = ?)_ Lösung: **4 cm**. Typische Fehler: 37,68 (umfang-flaeche-verwechselt), 8 (zyl-r-nicht-quadriert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du Zylinder A. / Ergänze die Tabelle. _(Bild: Zylinder, Maße h_K = ?)_ 
+
+  | Zylinder | Grundfläche | Volumen | Körperhöhe |
+  |---|---|---|---|
+  | A | 12,56 cm² | 62,8 cm³ | **5** |
+  | B | 12,56 cm² | 125,6 cm³ | **10** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Eimer ist ein Zylinder mit r = 10 cm und h_K = 10 cm. / Wie viele Liter passen hinein? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 10 cm, h_K = 10 cm)_ Lösung: **3,14 ℓ**. Typische Fehler: 3140 (liter-nicht-dm3), 0,628 (zyl-r-nicht-quadriert).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml. *Beispiel:* V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm. *Lösungsschritt:* Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 2 cm und V = 25,12 cm³. / Berechne die Körperhöhe. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 2 cm, h_K = ?)_ Lösung: **2 cm**. Typische Fehler: 0,5 (radius-durchmesser).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat d = 4 dm und V = 25,12 dm³. / Rechne mit π ≈ 3,14. / G = ▢ dm² / h_K = ▢ dm / In den Zylinder passen ▢ Liter. _(Bild: Zylinder, Maße d = 4 dm, h_K = ?)_ Lösung: G = **12,56**, h = **2**, l = **25,12**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Volumen dieselbe Menge in Litern oder Millilitern zu. Lösung: 1,5 dm³ → 1500 ml, 250 cm³ → 250 ml, 3 dm³ → 3 ℓ, 500 cm³ → 0,5 ℓ
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einen zylinderförmigen Topf mit r = 5 cm werden 0,628 Liter Wasser gegossen. / Wie hoch steht das Wasser? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 5 cm, h_K = ?)_ Lösung: **8 cm**. Typische Fehler: 0,008 (liter-nicht-dm3).
+- `05` AFB II · _Argumentieren_ · Ein Glas hat V = 6280 cm³. / Ben sagt: „Das sind 6280 Liter.“ / Beurteile die Aussage.
+  - ☐ Richtig. / 1 cm³ ist 1 Liter.
+  - ☐ Falsch. / Es sind 62,8 Liter.
+  - ☑ Falsch. / Es sind 6,28 Liter.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zylinder A hat r = 5 cm und h_K = 2 cm. / Zylinder B hat denselben Radius und das doppelte Volumen 314 cm³. / Wie hoch ist Zylinder B?
+  - ☑ 4 cm
+  - ☐ 8 cm
+  - ☐ 2 cm
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ. *Lösungsschritt:* Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 3 cm und V = 831 cm³. / Berechne die Körperhöhe. / Runde auf eine Stelle nach dem Komma. Lösung: **29,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 44,1 (zyl-r-nicht-quadriert), 7,3 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder ist h_K = 7 cm hoch und hat V = 1163 cm³. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **7,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 52,9 (kreis-wurzel-vergessen), 14,5 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Heizöltank ist ein liegender Zylinder mit dem Durchmesser 1,4 m. / Er fasst 5000 Liter. / Wie lang ist er? / Runde auf eine Stelle nach dem Komma. Lösung: **3,2 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 3248,1 (liter-nicht-dm3), 0,8 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Trinkflasche (Zylinder) hat innen r = 4 cm und h_K = 10 cm. / Wie viele Milliliter passen hinein? / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 4 cm, h_K = 10 cm)_ Lösung: **502,7 ml** (bis 0.1 ml daneben gilt als richtig). Typische Fehler: 0,5 (liter-nicht-dm3), 251,3 (zyl-r-nicht-quadriert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein runder Pool hat den Durchmesser 4 m und ist 2,5 m tief. / Er wird mit 1 m³ pro Stunde gefüllt. / Wie viele Stunden dauert es, bis er voll ist? / Runde auf eine Stelle nach dem Komma. Lösung: **31,4 h** (bis 0.1 h daneben gilt als richtig). Typische Fehler: 125,7 (radius-durchmesser).
+- `06` AFB III · _Argumentieren_ · Ein Zylinder hat r = 5,2 cm und V = 679,6 cm³. / Paul rechnet: h_K = 679,6 : (2 · π · 5,2) ≈ 20,8 cm / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 8 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 41,6 cm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein zylinderförmiger Behälter ist 12 cm hoch und soll 1 Liter fassen. / Wie groß muss der Radius sein? / Runde auf eine Stelle nach dem Komma. Lösung: **5,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 26,5 (kreis-wurzel-vergessen), 0,2 (liter-nicht-dm3).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat V = 96π cm³ und h_K = 6 cm. / Wie groß ist der Radius?
+  - ☑ 4 cm
+  - ☐ 96 cm
+  - ☐ 8 cm
+  - ☐ 16 cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einen Messzylinder mit d = 30 mm steht Wasser. / Ein Stein wird hineingelegt, und das Wasser steigt um 15 mm. / Wie groß ist das Volumen des Steins in Kubikzentimetern? / Runde auf eine Stelle nach dem Komma. Lösung: **10,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 10602,9 (einheit-verlangt), 42,4 (radius-durchmesser).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Bei halbem Radius braucht ein Zylinder die vierfache Höhe für dasselbe Volumen.
+  - ☐ Ein Zylinder mit 10 cm Durchmesser und 10 cm Höhe fasst etwa 3,14 Liter.
+  - ☑ Ein Zylinder mit 1 dm Radius und 1 dm Höhe fasst etwa 3,14 Liter.
+  - ☐ 1000 cm³ sind 1000 Liter.
+- `05` AFB II · _Argumentieren_ · Ein Zylinder hat h_K = 15 cm und V = 831,3 cm³. / Elif rechnet für den Radius: r = 831,3 : (π · 15) ≈ 17,6 cm / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 8,4 cm.
+  - ☑ Stimmt nicht. Richtig ist 4,2 cm.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Wasser aus einer vollen Tonne (d = 100 cm, h_K = 50 cm) wird in Eimer gefüllt (d = 20 cm, h_K = 20 cm). / Wie viele Eimer kann man damit füllen? / Runde auf eine Stelle nach dem Komma. Lösung: **62,5** (bis 0.1  daneben gilt als richtig). Typische Fehler: 12,5 (zyl-r-nicht-quadriert), 1250 (sach-schritt-vergessen).
+
+## 9.7.4-P1: Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.
+
+Grundlage, die F übt: Am Netz einer quadratischen Pyramide ein Seitendreieck ausrechnen und viermal nehmen
+
+Baut auf: 6.3.5-Y2 (Ich kann Netze von Pyramiden erkennen und prüfen.), 8.6.3-O1 (Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Netz einer quadratischen Pyramide besteht aus einem Quadrat und vier gleichen Dreiecken. Ein Dreieck: a · h_s : 2. Mantel M = 4 Dreiecke. O = G + M. *Beispiel:* a = 6 cm, h_s = 5 cm: Dreieck 6 · 5 : 2 = 15 cm². M = 4 · 15 cm² = 60 cm². G = 36 cm². O = 96 cm². *Lösungsschritt:* Rechne zuerst ein Seitendreieck aus. Nimm es dann mal 4.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz einer quadratischen Pyramide. / Ein Seitendreieck: 6 cm · 7 cm : 2 = ▢ cm² / Mantel: M = 4 · Seitendreieck = ▢ cm² / Grundfläche: G = 6 cm · 6 cm = ▢ cm² / O = G + M = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße a = 6 cm, h_s = 7 cm)_ Lösung: d = **21**, m = **84**, g = **36**, o = **120**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Flächen besteht das Netz einer quadratischen Pyramide? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+  - ☐ Aus zwei Quadraten und vier Dreiecken.
+  - ☑ Aus einem Quadrat und vier Dreiecken.
+  - ☐ Aus einem Quadrat und einem Dreieck.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel der Pyramide. / M = 4 · 12 cm · 10 cm : 2 = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_s = 10 cm)_ Lösung: m = **240**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist das Netz einer quadratischen Pyramide? / Kreuze es an.
+  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_K = 8 cm, h_s = 10 cm)_ Lösung: **384 cm²**. Typische Fehler: 336 (pyr-koerperhoehe-im-mantel), 204 (pyr-ein-dreieck), 624 (pyr-dreieck-ganz), 240 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Pyramidenzelt hat eine quadratische Grundfläche mit a = 6 m. / Die Seitenhöhe ist h_s = 5 m. / Wie viel Stoff braucht man für die vier Seitenwände? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 m, h_s = 5 m)_ Lösung: **60 m²**. Typische Fehler: 120 (pyr-dreieck-ganz), 15 (pyr-ein-dreieck), 96 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Quadratische Pyramide: M = 4 · a · h_s : 2 = 2 · a · h_s. Rechteckige Pyramide: zwei Paare gleicher Dreiecke mit verschiedenen Seitenhöhen. O = G + M. *Beispiel:* a = 2,5 cm, h_s = 4 cm: M = 2 · 2,5 · 4 = 20 cm², G = 6,25 cm², O = 26,25 cm². *Lösungsschritt:* Bei der rechteckigen Pyramide gehört zu jeder Grundkante ihre eigene Seitenhöhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der rechteckigen Pyramide. / Zwei Dreiecke an a: 2 · 20 cm · 25 cm : 2 = ▢ cm² / Zwei Dreiecke an b: 2 · 14 cm · 26 cm : 2 = ▢ cm² / G = ▢ cm² / O = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 20 cm, b = 14 cm, h_s = 25 cm, h_s = 26 cm)_ Lösung: x = **500**, y = **364**, g = **280**, o = **1144**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 4,5 cm und h_s = 4 cm. / Berechne den Oberflächeninhalt. Lösung: **56,25 cm²**. Typische Fehler: 92,25 (pyr-dreieck-ganz), 29,25 (pyr-ein-dreieck), 36 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Netz einer quadratischen Pyramide. / Es ist a = 4 cm und h_s = 4 cm. / Zeichne das Quadrat und an jede Seite ein Dreieck mit der Höhe h_s. / Kontrollwert: M = ▢ cm² / Kontrollwert: O = ▢ cm² Lösung: m = **32**, o = **48**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Formel ergibt den Mantel einer quadratischen Pyramide? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 4 cm, h_s = 5 cm)_
+  - ☑ M = 2 · a · h_s
+  - ☐ M = a · h_s : 2
+  - ☐ M = 4 · a · h_s
+- `05` AFB II · _Argumentieren_ · Ali berechnet den Mantel der Pyramide im Bild: / M = 2 · 6 cm · 4 cm = 48 cm² / Beurteile die Rechnung. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 4 cm, h_s = 5 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 120 cm².
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 60 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Pyramide A hat a = 8 cm und h_s = 3 cm. / Pyramide B hat a = 3 cm und h_s = 8 cm. / Welche hat den größeren Oberflächeninhalt?
+  - ☐ B: Ihre Seitenhöhe ist größer.
+  - ☐ Beide sind gleich groß: Es kommen dieselben Zahlen vor.
+  - ☑ A: Beide Mäntel sind 48 cm², aber die Grundfläche von A ist größer.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = G + M. Dreieckige Grundfläche: G = a · h_g : 2 (h_g ist die Dreieckshöhe). Fehlt h_s, rechne sie mit dem Satz des Pythagoras: h_s² = h_K² + (a : 2)². *Lösungsschritt:* Rechne mit ungerundeten Zwischenergebnissen weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine dreieckige Pyramide hat als Grundfläche ein gleichseitiges Dreieck mit a = 6 cm und der Dreieckshöhe h_g = 5,2 cm. / Ihre Seitenhöhe ist h_s = 5 cm. / G = ▢ cm² / M = ▢ cm² / O = ▢ cm² _(Bild: Pyramide mit dreieckiger Grundfläche, Maße a = 6 cm)_ Lösung: g = **15,6**, m = **45**, o = **60,6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Netz einer quadratischen Pyramide mit a = 9 cm und h_K = 6 cm. / Berechne zuerst die Seitenhöhe h_s. Sie ist die Höhe der Dreiecke im Netz. / Kontrollwert: h_s = ▢ cm / Kontrollwert: M = ▢ cm² Lösung: s = **7,5**, m = **135**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 9 cm und h_K = 12 cm. / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 9 cm, h_K = 12 cm)_ Lösung: **311,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 297 (pyr-koerperhoehe-im-mantel), 351 (pyth-ganze-grundseite), 230,7 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Eine dreieckige Pyramide hat einen Mantel aus drei Dreiecken.
+  - ☐ Für den Mantel braucht man die Körperhöhe.
+  - ☑ Bei einer rechteckigen Pyramide gibt es zwei verschiedene Seitenhöhen.
+  - ☑ Die Seitenhöhe steht senkrecht auf einer Grundkante.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 6 cm, b = 4 cm und h_K = 6 cm. / Runde erst am Ende auf eine Stelle nach dem Komma. / h_s zur Kante a: ▢ cm / h_s zur Kante b: ▢ cm / O = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, b = 4 cm, h_K = 6 cm)_ Lösung: x = **6,3**, y = **6,7**, o = **88,8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Glaspyramide hat eine quadratische Grundfläche mit a = 35 m und ist 22 m hoch. / Die vier Seiten sind aus Glas. Wie viel Glas ist das? / Runde auf eine Stelle nach dem Komma. Lösung: **1967,8 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 1540 (pyr-koerperhoehe-im-mantel), 3192,8 (sach-frage-verfehlt), 3935,6 (pyr-dreieck-ganz).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = G + M. Sechseck: G = 6 gleichseitige Dreiecke, G = 3 · √3 · a² : 2; M = 6 · a · h_s : 2. Quadrat: O = a² + 2 · a · h_s.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein regelmäßiges Sechseck mit a = 4 cm als Grundfläche und die Seitenhöhe h_s = 9 cm. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit sechseckiger Grundfläche, Maße a = 4 cm)_ Lösung: **149,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 108 (sach-schritt-vergessen), 257,6 (pyr-dreieck-ganz), 59,6 (pyr-ein-dreieck).
+- `02` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 18 cm und h_s = 15 cm. / Elif rechnet: O = 18² + 18 · 15 : 2 = 459 cm² / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 864 cm².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 1404 cm².
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a und die Seitenhöhe h_s. / Welcher Term gibt den Oberflächeninhalt an?
+  - ☐ 4 · a · h_s
+  - ☑ a² + 2 · a · h_s
+  - ☐ a² + 4 · a · h_s
+  - ☐ a² + a · h_s : 2
+  - ☐ 2 · a² + 2 · a · h_s
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Cheopspyramide hatte eine quadratische Grundfläche mit a = 230 m und war 147 m hoch. / Wie groß war ihr Mantel in Quadratmetern? / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 230 m, h_K = 147 m)_ Lösung: **85853,8 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 67620 (pyr-koerperhoehe-im-mantel), 125563,1 (pyth-ganze-grundseite), 138753,8 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turmdach ist eine rechteckige Pyramide mit a = 12 m, b = 6 m und h_K = 7 m. / Wie viele Quadratmeter Dachfläche hat es? / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 m, b = 6 m, h_K = 7 m)_ Lösung: **146,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 156,3 (sach-frage-verfehlt), 126 (pyr-koerperhoehe-im-mantel), 182,8 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Verdoppelt man nur h_s, verdoppelt sich der Oberflächeninhalt.
+  - ☑ Verdoppelt man a und h_s, wird der Mantel viermal so groß.
+  - ☑ Eine Pyramide mit größerer Körperhöhe hat bei gleicher Grundfläche den größeren Mantel.
+  - ☑ Verdoppelt man nur h_s, verdoppelt sich der Mantel.
+
+## 9.7.4-P2: Ich kann die Seitenhöhe einer Pyramide berechnen und aus dem Mantel fehlende Größen bestimmen.
+
+Grundlage, die F übt: Im Bild das rechtwinklige Dreieck aus Körperhöhe, halber Grundkante und Seitenhöhe finden
+
+Baut auf: 9.7.4-P1 (Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.), 9.4.4-K2 (Ich kann Strecken in Pyramiden berechnen und Sachaufgaben zu Körpern lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K, die halbe Grundkante a : 2 und h_s bilden ein rechtwinkliges Dreieck. h_s ist die längste Seite: h_s² = h_K² + (a : 2)². *Beispiel:* a = 16 cm, h_K = 6 cm: a : 2 = 8 cm. h_s² = 36 + 64 = 100, h_s = 10 cm. *Lösungsschritt:* Halbiere zuerst die Grundkante.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Seitenhöhe h_s. / a : 2 = ▢ cm / h_s² = 3² + (a : 2)² = ▢ / h_s = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = 3 cm, h_s = ?)_ Lösung: h = **4**, q = **25**, s = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild ist ein rechtwinkliges Dreieck gefärbt. / Welche Seite ist die längste Seite (Hypotenuse)? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 4 cm, h_s = 5 cm)_
+  - ☑ Die Seitenhöhe h_s
+  - ☐ Die Körperhöhe h_K
+  - ☐ Die halbe Grundkante
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Strecken besteht das gefärbte Dreieck? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 3 cm, h_s = 5 cm)_
+  - ☑ h_K, h_s und a : 2
+  - ☐ h_K, h_s und a
+  - ☐ a, a : 2 und h_s
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 4 cm und den Mantel M = 40 cm². / h_s = M : (2 · a) = 40 : 8 = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm)_ Lösung: s = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 12 cm und h_K = 8 cm. / Wie lang ist die Seitenhöhe h_s? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_K = 8 cm, h_s = ?)_ Lösung: **10 cm**. Typische Fehler: 14 (pyth-kathete-addiert), 14,4 (pyth-ganze-grundseite), 100 (pyth-wurzel-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K. / h_K² = 10² − (12 : 2)² = ▢ / h_K = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_K = ?, h_s = 10 cm)_ Lösung: q = **64**, h = **8**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_s² = h_K² + (a : 2)². Umgekehrt: h_K² = h_s² − (a : 2)². Rückwärts aus dem Mantel: h_s = M : (2 · a). *Beispiel:* a = 12 cm, h_K = 8 cm: h_s² = 64 + 36 = 100, h_s = 10 cm. *Lösungsschritt:* Zeichne das Dreieck aus h_K, a : 2 und h_s heraus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 30 cm und h_K = 8 cm. / Berechne die Seitenhöhe. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 30 cm, h_K = 8 cm, h_s = ?)_ Lösung: **17 cm**. Typische Fehler: 23 (pyth-kathete-addiert), 31 (pyth-ganze-grundseite).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_s = 5 cm. / Berechne die Körperhöhe. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = ?, h_s = 5 cm)_ Lösung: **4 cm**. Typische Fehler: 5,8 (pyth-hypotenuse-falsch), 2 (pyth-kathete-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 30 cm, b = 12 cm und h_K = 8 cm. / Seitenhöhe zur Kante a: ▢ cm / Seitenhöhe zur Kante b: ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 30 cm, b = 12 cm, h_K = 8 cm, h_s = ?, h_s = 17 cm)_ Lösung: x = **10**, y = **17**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 8 cm und O = 208 cm². / M = O − G = ▢ cm² / h_s = M : (2 · a) = ▢ cm Lösung: m = **144**, s = **9**
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 16 cm und h_K = 6 cm. / Mia rechnet: h_s² = 6² + 16², also h_s ≈ 17,1 cm / Beurteile die Rechnung. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_K = 6 cm)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 10 cm.
+  - ☐ Stimmt nicht. / Richtig ist 14 cm.
+- `06` AFB III · _Argumentieren_ · Lina sagt: „Bei einer flachen Pyramide kann die Seitenhöhe kürzer sein als die Körperhöhe.“ / Beurteile. _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 3 cm, h_s = 5 cm)_
+  - ☐ Falsch. h_s und h_K sind immer gleich lang.
+  - ☑ Falsch. h_s ist die Hypotenuse im Dreieck mit h_K, also immer länger als h_K.
+  - ☐ Richtig. / Bei flachen Pyramiden ist h_K länger.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_s² = h_K² + (a : 2)². Seitenkante: s² = h_s² + (a : 2)². Rückwärts: h_s = M : (2 · a), a = M : (2 · h_s). *Lösungsschritt:* Rechne mit dem Taschenrechner und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 8 cm und h_K = 11 cm. / Berechne die Seitenhöhe. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = 11 cm, h_s = ?)_ Lösung: **11,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,6 (pyth-ganze-grundseite), 15 (pyth-kathete-addiert), 137 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 5 cm und h_s = 16 cm. / Berechne die Körperhöhe. / Runde auf eine Stelle nach dem Komma. Lösung: **15,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 16,2 (pyth-hypotenuse-falsch), 15,2 (pyth-ganze-grundseite), 13,5 (pyth-kathete-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 10 cm und M = 220 cm². / h_s = ▢ cm / h_K ≈ ▢ cm / Runde auf eine Stelle nach dem Komma. Lösung: s = **11**, h = **9,8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 9 cm und h_s = 6 cm. / Berechne die Seitenkante s. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 9 cm, h_s = 6 cm, s = ?)_ Lösung: **7,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 10,8 (pyth-ganze-grundseite), 10,5 (pyth-kathete-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat h_s = 8 cm und den Mantel M = 80 cm². / Wie lang ist die Grundkante a? Lösung: **5 cm**. Typische Fehler: 10 (pyr-dreieck-ganz), 2,5 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Turmdach ist eine quadratische Pyramide mit a = 7 m und h_K = 8 m. / Für den Verschnitt kommen 15 % mehr Schieferplatten dazu. / Wie viele Quadratmeter Schiefer braucht man? / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 7 m, h_K = 8 m)_ Lösung: **140,6 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 122,2 (sach-schritt-vergessen), 128,8 (pyr-koerperhoehe-im-mantel), 196,9 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_s² = h_K² + (a : 2)², s² = h_K² + (d : 2)² mit der Diagonale d = a · √2. Sechseck: Abstand Mitte–Kante a · √3 : 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_K = 11 cm. / Berechne die Seitenkante s. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 11 cm, s = ?)_ Lösung: **11,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 11,4 (pyth-flaechendiagonale), 12,5 (pyth-ganze-grundseite), 13,9 (pyth-flaechendiagonale).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 8 cm, b = 7 cm und h_K = 6 cm. / Berechne beide Seitenhöhen. / Runde auf eine Stelle nach dem Komma. / h_s zur Kante a: ▢ cm / h_s zur Kante b: ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, b = 7 cm, h_K = 6 cm)_ Lösung: x = **6,9**, y = **7,2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein regelmäßiges Sechseck mit a = 5 cm als Grundfläche und h_K = 9 cm. / Berechne die Seitenhöhe. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit sechseckiger Grundfläche, Maße a = 5 cm, h_K = 9 cm)_ Lösung: **10 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9,3 (pyth-ganze-grundseite), 10,3 (pyth-flaechendiagonale).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 10 cm und M = 220 cm². / Berechne ihr Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / h_s = ▢ cm / h_K ≈ ▢ cm / V ≈ ▢ cm³ Lösung: s = **11**, h = **9,8**, v = **326,6**
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 14 cm und h_s = 25 cm. / Tom rechnet: h_K = 25 cm − 7 cm = 18 cm / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 26 cm.
+  - ☑ Stimmt nicht. Richtig ist 24 cm.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a und die Körperhöhe h_K. / Welcher Term gibt die Seitenhöhe an?
+  - ☑ h_s = √(h_K² + (a : 2)²)
+  - ☐ h_s = √(h_K² + a²)
+  - ☐ h_s = h_K + a : 2
+  - ☐ h_s = √(h_K² − (a : 2)²)
+
+## 9.7.5-R1: Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.
+
+Grundlage, die F übt: Am Umfüllversuch sehen: dreimal die Pyramide füllt das Prisma; G · h_K rechnen und durch 3 teilen
+
+Baut auf: 9.7.4-P1 (Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.), 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und gleicher Höhe: V = G · h_K : 3. *Beispiel:* a = 3 cm, h_K = 4 cm: G = 9 cm². V = 9 cm² · 4 cm : 3 = 12 cm³. *Lösungsschritt:* Rechne zuerst die Grundfläche aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Pyramide wird mit Wasser gefüllt und in das Prisma geschüttet. / Beide haben dieselbe Grundfläche und dieselbe Höhe. / Nach ▢ Füllungen ist das Prisma voll. / Das Prisma fasst 54 cm³. / Die Pyramide fasst ▢ cm³. _(Bild: Körper aus Quader, Pyramide, Maße a = 3 cm, h = 6 cm)_ Lösung: n = **3**, v = **18**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Pyramide. / G = 3 cm · 3 cm = ▢ cm² / V = G · 7 cm : 3 = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 3 cm, h_K = 7 cm)_ Lösung: g = **9**, v = **21**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Formel gilt für das Volumen einer Pyramide? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 4 cm, h_s = 5 cm)_
+  - ☐ V = G · h_s : 3
+  - ☑ V = G · h_K : 3
+  - ☐ V = G · h_K
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat das Volumen 30 cm³. / Eine Pyramide hat dieselbe Grundfläche und dieselbe Höhe. / Wie groß ist ihr Volumen? _(Bild: Körper aus Quader, Pyramide)_ Lösung: **10 cm³**. Typische Fehler: 30 (pyr-drittel-vergessen), 90 (prisma-pyramide), 15 (pyr-drittel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_K = 8 cm, h_s = 10 cm)_ Lösung: **384 cm³**. Typische Fehler: 1152 (pyr-drittel-vergessen), 480 (pyr-seitenhoehe-im-volumen), 1440 (pyr-drittel-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Turmdach ist eine quadratische Pyramide mit a = 6 m und h_K = 8 m. / Wie groß ist der Raum unter dem Dach? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 m, h_K = 8 m)_ Lösung: **96 m³**. Typische Fehler: 288 (pyr-drittel-vergessen), 48 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Rechteck: G = a · b. Nimm immer die Körperhöhe h_K, nie die Seitenhöhe h_s. *Beispiel:* a = 6 cm, b = 4 cm, h_K = 5 cm: G = 24 cm², V = 24 · 5 : 3 = 40 cm³. *Lösungsschritt:* Prüfe zuerst, welche Höhe die Körperhöhe ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der rechteckigen Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, b = 3 cm, h_K = 4 cm)_ Lösung: **32 cm³**. Typische Fehler: 96 (pyr-drittel-vergessen), 85,333333 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 3,5 cm und h_K = 6 cm. / G = ▢ cm² / V = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 3,5 cm, h_K = 6 cm)_ Lösung: g = **12,25**, v = **24,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm, h_K = 12 cm, h_s = 15 cm)_ Lösung: **1296 cm³**. Typische Fehler: 1620 (pyr-seitenhoehe-im-volumen), 3888 (pyr-drittel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Prisma und Pyramide haben jeweils dieselbe Grundfläche und dieselbe Höhe. / Ergänze die Tabelle. 
+
+  | G | h | V Prisma | V Pyramide |
+  |---|---|---|---|
+  | 24 cm² | 5 cm | 120 cm³ | **40** |
+  | 45 cm² | 2 cm | 90 cm³ | **30** |
+  | 30 cm² | 4 cm | **120** | **40** |
+
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 9 cm und h_K = 5 cm. / Lina rechnet: V = 9 · 9 · 5 = 405 cm³ / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 1215 cm³.
+  - ☑ Stimmt nicht. / Richtig ist 135 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Quader und eine Pyramide haben dieselbe Grundfläche und dasselbe Volumen. / Was gilt für die Höhen?
+  - ☐ Der Quader ist dreimal so hoch wie die Pyramide.
+  - ☑ Die Pyramide ist dreimal so hoch wie der Quader.
+  - ☐ Beide sind gleich hoch.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml. *Lösungsschritt:* Kläre zuerst, welche Höhen gegeben sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine dreieckige Pyramide hat als Grundfläche ein gleichseitiges Dreieck mit a = 8 cm und h_g = 6,9 cm. / Sie ist h_K = 12 cm hoch. / Berechne das Volumen. _(Bild: Pyramide mit dreieckiger Grundfläche, Maße a = 8 cm)_ Lösung: **110,4 cm³**. Typische Fehler: 331,2 (pyr-drittel-vergessen), 220,8 (pyr-dreieck-ganz).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 4 cm und h_s = 8 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, h_s = 8 cm)_ Lösung: **41,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 42,7 (pyr-seitenhoehe-im-volumen), 123,9 (pyr-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parfümflakon ist eine quadratische Glaspyramide mit innen a = 6 cm und h_K = 20 cm. / Wie viele Liter passen hinein? Lösung: **0,24 ℓ**. Typische Fehler: 240 (liter-nicht-dm3), 0,72 (pyr-drittel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Verdoppelt man die Körperhöhe, verdoppelt sich das Volumen.
+  - ☑ Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und Höhe.
+  - ☐ Zwei Pyramiden mit gleicher Grundfläche haben immer gleiches Volumen.
+  - ☐ Für das Volumen braucht man die Seitenhöhe.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Pyramidenzelt hat eine quadratische Grundfläche mit a = 2 m und ist 1,5 m hoch. / Wie viel Luft ist darin? Lösung: **2 m³**. Typische Fehler: 6 (pyr-drittel-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_K = 9 cm. / Ein Würfel hat die Kante 6 cm. / Vergleiche die Volumen.
+  - ☑ Pyramide 108 cm³, Würfel 216 cm³: Der Würfel hat mehr.
+  - ☐ Pyramide 324 cm³, Würfel 216 cm³: Die Pyramide hat mehr.
+  - ☐ Der Würfel hat immer das dreifache Volumen.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Sechseck: G = 3 · √3 · a² : 2. Aus h_s: h_K² = h_s² − (Abstand Mitte–Kante)².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein regelmäßiges Sechseck mit a = 5 cm als Grundfläche und h_K = 7 cm. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit sechseckiger Grundfläche, Maße a = 5 cm, h_K = 7 cm)_ Lösung: **151,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 454,7 (pyr-drittel-vergessen), 350 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Cheopspyramide hatte eine quadratische Grundfläche mit a = 230 m und war 147 m hoch. / Wie groß war ihr Volumen? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 230 m, h_K = 147 m)_ Lösung: **2592100 m³**. Typische Fehler: 7776300 (pyr-drittel-vergessen), 52900 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 30 cm, b = 12 cm und zur Kante a die Seitenhöhe 10 cm. / h_K = ▢ cm / V = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 30 cm, b = 12 cm, h_s = 10 cm)_ Lösung: h = **8**, v = **960**
+- `04` AFB III · _Argumentieren_ · Warum hat eine Pyramide ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und gleicher Höhe? _(Bild: Körper aus Quader, Pyramide)_
+  - ☐ Weil eine Pyramide drei Ecken mehr hat.
+  - ☐ Weil eine Pyramide die halbe Grundfläche hat.
+  - ☑ Beim Umfüllen füllt der Inhalt von drei Pyramiden genau das Prisma.
+  - ☐ Weil die Seitenhöhe ein Drittel der Körperhöhe ist.
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 5 cm und h_s = 14 cm. / Sara rechnet: V = 5² · 14 : 3 = 116,7 cm³ / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 344,4 cm³.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 114,8 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Halbiert man a, wird das Volumen halb so groß.
+  - ☑ Verdoppelt man a, wird das Volumen viermal so groß.
+  - ☑ Verdoppelt man h_K, verdoppelt sich das Volumen.
+  - ☐ Verdoppelt man a und h_K, wird das Volumen sechsmal so groß.
+
+## 9.7.5-R2: Ich kann aus dem Volumen einer Pyramide fehlende Größen berechnen und Pyramiden mit Prismen vergleichen.
+
+Grundlage, die F übt: Das Volumen mal 3 nehmen und durch die Grundfläche teilen
+
+Baut auf: 9.7.5-R1 (Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.), 9.7.4-P2 (Ich kann die Seitenhöhe einer Pyramide berechnen und aus dem Mantel fehlende Größen bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Rückwärts: h_K = 3 · V : G und G = 3 · V : h_K. *Beispiel:* V = 20 cm³, G = 12 cm²: h_K = 3 · 20 : 12 = 5 cm. *Lösungsschritt:* Nimm das Volumen zuerst mal 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat V = 16 cm³ und G = 12 cm². / h_K = 3 · 16 : 12 = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = ?)_ Lösung: h = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Prisma hat V = 60 cm³. / Eine Pyramide hat dieselbe Grundfläche und Höhe. / Welches Volumen hat sie? _(Bild: Körper aus Quader, Pyramide)_
+  - ☑ 20 cm³
+  - ☐ 180 cm³
+  - ☐ 60 cm³
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat V = 20 cm³ und h_K = 3 cm. / G = 3 · 20 : 3 = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = 3 cm)_ Lösung: g = **20**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Von einer Pyramide kennt man V und G. / Welche Rechnung ergibt h_K? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = ?)_
+  - ☐ h_K = 3 · V · G
+  - ☐ h_K = V : G
+  - ☑ h_K = 3 · V : G
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 4 cm und V = 48 cm³. / Wie hoch ist sie? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, h_K = ?)_ Lösung: **9 cm**. Typische Fehler: 3 (pyr-drittel-vergessen), 36 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader und eine Pyramide haben beide G = 20 cm² und V = 40 cm³. / Der Quader ist ▢ cm hoch. / Die Pyramide ist ▢ cm hoch. _(Bild: Körper aus Quader, Pyramide)_ Lösung: q = **2**, p = **6**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = 3 · V : G. Quadrat: G = a², Rechteck: G = a · b. Gleiche Grundfläche und gleiches Volumen: Die Pyramide ist dreimal so hoch wie das Prisma. *Beispiel:* V = 48 cm³, a = 4 cm: G = 16 cm², h_K = 3 · 48 : 16 = 9 cm. *Lösungsschritt:* Rechne zuerst G aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat V = 10 cm³ und G = 2,5 cm². / Wie hoch ist sie? _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = ?)_ Lösung: **12 cm**. Typische Fehler: 4 (pyr-drittel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine rechteckige Pyramide hat a = 4 cm, b = 3 cm und V = 12 cm³. / Berechne die Körperhöhe. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, b = 3 cm, h_K = ?)_ Lösung: **3 cm**. Typische Fehler: 1 (pyr-drittel-vergessen), 2,25 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Prisma ist 4 cm hoch und hat G = 20 cm². / Eine Pyramide mit derselben Grundfläche hat dasselbe Volumen. / V = ▢ cm³ / Die Pyramide ist ▢ cm hoch. Lösung: v = **80**, h = **12**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle für drei Pyramiden. 
+
+  | G | h_K | V |
+  |---|---|---|
+  | 9 cm² | 4 cm | **12** |
+  | 15 cm² | **2** | 10 cm³ |
+  | **18** | 6 cm | 36 cm³ |
+
+- `05` AFB II · _Argumentieren_ · Eine Pyramide hat V = 8 cm³ und G = 4 cm². / Mia rechnet: h_K = 8 : 4 = 2 cm / Beurteile die Rechnung. _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_K = ?)_
+  - ☑ Stimmt nicht. / Richtig ist 6 cm.
+  - ☐ Stimmt nicht. / Richtig ist 96 cm.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Pyramide ist doppelt so hoch wie ein Prisma mit derselben Grundfläche. / Vergleiche die Volumen.
+  - ☑ Die Pyramide hat zwei Drittel des Prismavolumens.
+  - ☐ Beide haben dasselbe Volumen.
+  - ☐ Die Pyramide hat das doppelte Volumen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³. *Lösungsschritt:* Stelle die Formel zuerst um, dann rechne die Einheiten passend um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide ist h_K = 8 cm hoch und hat V = 329 cm³. / Wie lang ist die Grundkante? / Runde auf eine Stelle nach dem Komma. Lösung: **11,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 123,4 (pyth-wurzel-vergessen), 6,4 (pyr-drittel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Gefäß hat die Form einer Pyramide (Spitze nach unten) mit G = 200 cm². / Es fasst 3 Liter. / Wie tief ist es? Lösung: **45 cm**. Typische Fehler: 0,045 (liter-nicht-dm3), 15 (pyr-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine dreieckige Pyramide hat V = 14 cm³. / Ihre Grundfläche ist ein gleichseitiges Dreieck mit a = 4 cm und h_g = 3,5 cm. / Wie hoch ist sie? Lösung: **6 cm**. Typische Fehler: 2 (pyr-drittel-vergessen), 3 (pyr-dreieck-ganz).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Aus V und h_K erhält man a mit a = 3 · V : h_K.
+  - ☐ Aus V und G erhält man h_K mit h_K = V : G.
+  - ☑ Aus V und h_K erhält man a mit a = √(3 · V : h_K).
+  - ☑ Aus V und G erhält man h_K mit h_K = 3 · V : G.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat eine quadratische Grundfläche mit a = 5 cm und ist 4 cm hoch. / Eine gleich hohe quadratische Pyramide hat dasselbe Volumen. / Wie lang ist ihre Grundkante? / Runde auf eine Stelle nach dem Komma. Lösung: **8,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 15 (pyth-wurzel-vergessen), 5 (pyr-drittel-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Sand wird zu einer Pyramide mit quadratischer Grundfläche aufgeschüttet: a = 6 m. / Es sind 24 m³ Sand. / Wie hoch wird die Pyramide? Lösung: **2 m**. Typische Fehler: 0,667 (pyr-drittel-vergessen), 12 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = G + M, M = 2 · a · h_s, h_K² = h_s² − (a : 2)², V = G · h_K : 3. Umgestellt: h_K = 3 · V : a², a = √(3 · V : h_K).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat O = 864 cm² und G = 324 cm². / a = ▢ cm / M = ▢ cm² / h_s = ▢ cm / h_K = ▢ cm / V = ▢ cm³ Lösung: a = **18**, m = **540**, s = **15**, h = **12**, v = **1296**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide ist 6 m hoch und hat V = 13 m³. / Wie lang ist die Grundkante in Zentimetern? / Runde auf eine Stelle nach dem Komma. Lösung: **255 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 2,5 (einheit-verlangt), 147,2 (pyr-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a und das Volumen V. / Welcher Term gibt die Körperhöhe an?
+  - ☑ h_K = 3 · V : a²
+  - ☐ h_K = V : (3 · a²)
+  - ☐ h_K = V : a²
+  - ☐ h_K = 3 · V : a
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Würfel lässt sich in drei gleiche Pyramiden zerlegen. Jede hat eine Würfelfläche als Grundfläche und die Spitze in derselben Würfelecke. / Was folgt daraus?
+  - ☐ Die Pyramiden sind verschieden groß.
+  - ☐ Jede Pyramide hat das Volumen a³.
+  - ☑ Jede Pyramide hat a² · a : 3 Volumen, passend zu V = G · h_K : 3.
+  - ☐ Jede Pyramide hat das Volumen a² · a : 6.
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat h_K = 9 cm und V = 120 cm³. / Ben rechnet für die Grundkante: a = 3 · 120 : 9 ≈ 40 cm / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 6,3 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 3,7 cm.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide und ein Würfel mit der Kante 5 cm haben dieselbe Grundfläche und dasselbe Volumen. / Wie hoch ist die Pyramide?
+  - ☑ 15 cm
+  - ☐ 1,7 cm
+  - ☐ 5 cm
+  - ☐ 125 cm
+
+## 9.7.6-K1: Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen.
+
+Grundlage, die F übt: Einen Turm aus zwei Teilkörpern zerlegen und die beiden Volumen addieren
+
+Baut auf: 9.7.3-V1 (Ich kann das Volumen eines Zylinders berechnen.), 9.7.5-R1 (Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.), 8.6.X1-K1 (Ich kann Volumen und Oberflächeninhalt von Körpern berechnen, die aus Prismen zusammengesetzt sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in Teilkörper. Berechne jedes Volumen einzeln und addiere: V = V₁ + V₂. Zylinder: V = π · r² · h. *Beispiel:* Unten r = 2 cm, h = 3 cm: V₁ = 3,14 · 4 · 3 = 37,68 cm³. Oben r = 1 cm, h = 2 cm: V₂ = 6,28 cm³. V = 43,96 cm³. *Lösungsschritt:* Schreibe für jeden Teilkörper eine eigene Zeile.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus zwei Zylindern. / Rechne mit π ≈ 3,14. / Unten: V₁ = 3,14 · 5 cm · 5 cm · 4 cm = ▢ cm³ / Oben: V₂ = 3,14 · 2 cm · 2 cm · 3 cm = ▢ cm³ / V = V₁ + V₂ = ▢ cm³ _(Bild: Körper aus Zylinder, Zylinder, Maße r = 5 cm, h = 4 cm, r = 2 cm, h = 3 cm)_ Lösung: a = **314**, b = **37,68**, v = **351,68**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In welche Teilkörper zerlegst du den Körper im Bild? _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☑ In zwei Zylinder.
+  - ☐ Man kann ihn nicht zerlegen.
+  - ☐ In einen Zylinder und einen Quader.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei gleich dicke Zylinder stehen aufeinander. / Rechne mit π ≈ 3,14. / Zusammen sind sie 4 cm hoch. / V = 3,14 · 1 cm · 1 cm · 4 cm = ▢ cm³ _(Bild: Körper aus Zylinder, Zylinder, Maße r = 1 cm, h = 3 cm, r = 1 cm, h = 1 cm)_ Lösung: v = **12,56**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wie berechnest du das Volumen des Körpers im Bild? _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☐ V = V₁ − V₂
+  - ☑ V = V₁ + V₂
+  - ☐ V = V₁ · V₂
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Körpers. / Rechne mit π ≈ 3,14. _(Bild: Körper aus Zylinder, Zylinder, Maße r = 2 cm, h = 5 cm, r = 1 cm, h = 2 cm)_ Lösung: **69,08 cm³**. Typische Fehler: 62,8 (sach-schritt-vergessen), 87,92 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Torte hat zwei Stufen. / Unten ist r = 10 cm und h = 5 cm. / Oben ist r = 5 cm und h = 10 cm. / Wie groß ist ihr Volumen? / Rechne mit π ≈ 3,14. _(Bild: Körper aus Zylinder, Zylinder, Maße r = 10 cm, h = 5 cm, r = 5 cm, h = 10 cm)_ Lösung: **2355 cm³**. Typische Fehler: 1570 (sach-schritt-vergessen), 4710 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege: Quader V = a · b · c, Würfel V = a³, Pyramide V = G · h_K : 3, Zylinder V = π · r² · h. Addiere die Teilvolumen. *Beispiel:* Quader 4 · 3 · 5 = 60 cm³, Pyramide 4 · 3 · 3 : 3 = 12 cm³: V = 72 cm³. *Lösungsschritt:* Denk bei der Pyramide an das Drittel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Haus besteht aus einem Quader und einer Pyramide. / Quader: V₁ = ▢ cm³ / Pyramide: V₂ = ▢ cm³ / Haus: V = ▢ cm³ _(Bild: Körper aus Quader, Pyramide, Maße a = 6 cm, b = 5 cm, c = 4 cm, h_K = 3 cm)_ Lösung: q = **120**, p = **30**, v = **150**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Würfel steht ein Zylinder. / Rechne mit π ≈ 3,14. / Würfel: V₁ = ▢ cm³ / Zylinder: V₂ = ▢ cm³ / V = ▢ cm³ _(Bild: Körper aus Würfel, Zylinder, Maße a = 4 cm, r = 1 cm, h = 2 cm)_ Lösung: w = **64**, z = **6,28**, v = **70,28**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Körpers. _(Bild: Körper aus Quader, Pyramide, Maße a = 6 cm, b = 2 cm, c = 4 cm, h_K = 5 cm)_ Lösung: **68 cm³**. Typische Fehler: 108 (pyr-drittel-vergessen), 48 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Teilkörpern besteht der Körper? _(Bild: Körper aus Würfel, Zylinder, Maße a = 4 cm, r = 1,5 cm, h = 2 cm)_
+  - ☐ Aus zwei Zylindern.
+  - ☑ Aus einem Würfel und einem Zylinder.
+  - ☐ Aus einem Würfel und einer Pyramide.
+- `05` AFB II · _Argumentieren_ · Lina berechnet das Volumen des Körpers: / V = 3 · 3 · 4 + 3 · 3 · 3 = 63 cm³ / Beurteile die Rechnung. _(Bild: Körper aus Quader, Pyramide, Maße a = 3 cm, b = 3 cm, c = 4 cm, h_K = 3 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 36 cm³.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 45 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Körper A: Würfel mit a = 3 cm und einer Pyramide (h_K = 9 cm) darauf. / Körper B: Quader mit derselben Grundfläche, 6 cm hoch. / Vergleiche die Volumen.
+  - ☐ B hat mehr: B hat keine Spitze.
+  - ☑ Beide haben 54 cm³.
+  - ☐ A hat mehr: A ist höher.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ. *Lösungsschritt:* Skizziere die Teilkörper und schreibe zu jedem + oder −.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rohr ist 15 cm lang, außen R = 4 cm und innen r = 3,5 cm. / Wie viel Material hat es? / Runde auf eine Stelle nach dem Komma. _(Bild: Rohr, Maße R = 4 cm, r = 3,5 cm, h = 15 cm)_ Lösung: **176,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 754 (sach-schritt-vergessen), 11,8 (kreisring-differenz).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einer quadratischen Pyramide als Dach. / Das Dach hat a = 3 cm und h_K = 5 cm. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße h = 8 cm, r = 4 cm)_ Lösung: **417,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 447,1 (pyr-drittel-vergessen), 402,1 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Quader (a = 8 cm, b = 6 cm, c = 5 cm) hat eine Bohrung mit r = 1,5 cm von oben bis unten. / Skizziere den Körper und rechne Quader minus Zylinder. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: V ≈ ▢ cm³ _(Bild: Körper aus Quader, Bohrung, Maße a = 8 cm, b = 6 cm, c = 5 cm, r = 1,5 cm)_ Lösung: v = **204,7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Ein Pyramidendach wird mit einem Drittel von G · h_K addiert.
+  - ☐ Bei einem Rohr rechnet man π · (R − r)² · h.
+  - ☑ Eine Bohrung wird vom Volumen abgezogen.
+  - ☐ Aufeinandergestellte Körper haben zusammen weniger Volumen als einzeln.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Spielzeugturm ist ein Würfel mit a = 3 dm und darauf ein Zylinder mit r = 0,5 dm und h = 1 dm. / Er ist hohl. Wie viele Liter Sand passen hinein? / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Zylinder, Maße a = 3 dm, r = 0,5 dm, h = 1 dm)_ Lösung: **27,8 ℓ** (bis 0.1 ℓ daneben gilt als richtig). Typische Fehler: 27785,4 (liter-nicht-dm3), 27 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Burgturm ist ein Quader mit quadratischer Grundfläche a = 8 m, 12 m hoch, mit einem Pyramidendach (h_K = 5 m). / Das Dach ist innen offen. Wie groß ist der umbaute Raum? _(Bild: Körper aus Quader, Pyramide, Maße a = 8 m, b = 8 m, c = 12 m, h_K = 5 m)_ Lösung: **874,667 m³**. Typische Fehler: 1088 (pyr-drittel-vergessen), 768 (sach-schritt-vergessen), 362,667 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = Summe der Teilkörper minus Hohlräume. Ausgefräste Pyramide: V = π · r² · h − a² · h_K : 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder wurde von oben eine quadratische Pyramide ausgefräst. / Die Pyramide hat a = 4 cm und ist h_K = 3 cm tief. / Berechne das Restvolumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße h = 8 cm, r = 5 cm)_ Lösung: **612,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 580,3 (pyr-drittel-vergessen), 644,3 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rohr hat außen den Radius R, innen den Radius r und die Länge h. / Welche Formel ergibt sein Volumen? _(Bild: Rohr, Maße R = 3 cm, r = 2 cm, h = 6 cm)_
+  - ☐ V = π · R² · h − π · r²
+  - ☑ V = π · (R² − r²) · h
+  - ☐ V = 2 · π · (R − r) · h
+  - ☐ V = π · (R − r)² · h
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Würfel (a = 6 cm) hat ein Pyramidendach mit h_K = 3 cm und eine Bohrung mit r = 1,5 cm senkrecht durch den Würfel. / Skizziere den Körper und berechne das Volumen. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: V ≈ ▢ cm³ _(Bild: Körper aus Würfel, Pyramide, Bohrung, Maße a = 6 cm, h_K = 3 cm, r = 1,5 cm)_ Lösung: v = **209,6**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Auf einem Würfel mit der Kante a sitzt eine Pyramide mit derselben Grundfläche und der Höhe a. / Welcher Term gibt das Volumen des Körpers an? _(Bild: Körper aus Würfel, Pyramide, Maße a = 4 cm, b = 4 cm, c = 4 cm, h_K = 4 cm)_
+  - ☐ V = 4 · a³
+  - ☐ V = 2 · a³
+  - ☑ V = 4 · a³ : 3
+  - ☐ V = a³ : 3
+- `05` AFB II · _Argumentieren_ · Aus einem Zylinder wurde von oben eine quadratische Pyramide ausgefräst. / Sie hat a = 4 cm und ist 4,5 cm tief. / Ali rechnet: V = π · 4² · 6 − 4² · 4,5 ≈ 229,6 cm³ / Beurteile die Rechnung. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße h = 6 cm, r = 4 cm)_
+  - ☑ Stimmt nicht. Richtig ist 277,6 cm³.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 325,6 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einen Würfel mit a = 10 cm ist ein Zylinder mit d = h = 10 cm eingepasst. / Wie viel Prozent des Würfels füllt der Zylinder nicht aus? / Runde auf eine Stelle nach dem Komma. Lösung: **21,5 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 78,5 (sach-frage-verfehlt).
+
+## 9.7.6-K2: Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen.
+
+Grundlage, die F übt: An zwei aufeinandergestellten Körpern die Klebefläche finden und bei beiden abziehen
+
+Baut auf: 9.7.6-K1 (Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen.), 9.7.2-O1 (Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.), 9.7.4-P1 (Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wo zwei Körper aneinanderkleben, ist die Klebefläche verdeckt. Sie gehört nicht zur Oberfläche und wird bei beiden Körpern abgezogen. *Beispiel:* Kleiner Zylinder (r = 1 cm) auf großem: Klebefläche 3,14 · 1 · 1 = 3,14 cm². *Lösungsschritt:* Suche zuerst die Klebefläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein kleiner Zylinder steht auf einem großen. / Rechne mit π ≈ 3,14. / Die Klebefläche ist ein Kreis mit r = 2 cm. / Klebefläche: ▢ cm² _(Bild: Körper aus Zylinder, Zylinder, Maße r = 3 cm, h = 2 cm, r = 2 cm, h = 3 cm)_ Lösung: k = **12,56**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Fläche gehört nicht zur Oberfläche des Körpers? _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☐ Der Deckel des oberen Zylinders.
+  - ☐ Der Boden des unteren Zylinders.
+  - ☑ Die Klebefläche zwischen den beiden Zylindern.
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei gleich dicke Zylinder werden aufeinandergeklebt. / Rechne mit π ≈ 3,14. / O₁ = 18,84 cm², O₂ = 12,56 cm², Klebefläche 3,14 cm² / O = O₁ + O₂ − 2 · Klebefläche = ▢ cm² _(Bild: Körper aus Zylinder, Zylinder, Maße r = 1 cm, h = 2 cm, r = 1 cm, h = 1 cm)_ Lösung: o = **25,12**
+- `04` AFB I · _Argumentieren_ · Warum wird die Klebefläche zweimal abgezogen? _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☑ Sie ist beim unteren und beim oberen Körper verdeckt.
+  - ☐ Man zieht sie nur einmal ab.
+  - ☐ Weil sie doppelt so groß ist.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gleich dicke Zylinder werden aufeinandergeklebt. / Berechne den Oberflächeninhalt. / Rechne mit π ≈ 3,14. _(Bild: Körper aus Zylinder, Zylinder, Maße r = 2 cm, h = 2 cm, r = 2 cm, h = 1 cm)_ Lösung: **62,8 cm²**. Typische Fehler: 87,92 (klebeflaeche-mitgezaehlt), 37,68 (zyl-eine-grundflaeche).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Torte aus zwei Stufen wird außen mit Zuckerguss überzogen, aber nicht unten. / Was wird überzogen? _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☐ Nur die beiden Mäntel.
+  - ☑ Beide Mäntel, oben der Deckel und unten der freie Ring.
+  - ☐ Beide Mäntel und beide Deckel ganz.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = Summe der freien Flächen. Pyramide auf Quader: Grundfläche der Pyramide und Deckfläche des Quaders fallen weg. Zylinder auf Würfel: Der Kreis fällt oben weg, kommt als Deckel aber wieder dazu. *Beispiel:* Würfel a = 4 cm mit Pyramide (h_s = 3 cm): 5 · 16 + 2 · 4 · 3 = 104 cm². *Lösungsschritt:* Zähle die freien Flächen einzeln auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Würfel (a = 6 cm) sitzt eine Pyramide. / Sie hat dieselbe Grundfläche und h_s = 5 cm. / Freie Würfelflächen: 5 · ▢ cm² = ▢ cm² / Mantel der Pyramide: ▢ cm² / O = ▢ cm² _(Bild: Körper aus Würfel, Pyramide, Maße a = 6 cm, b = 6 cm, c = 6 cm, h_s = 5 cm)_ Lösung: w = **36**, f = **180**, m = **60**, o = **240**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Würfel steht ein Zylinder. / Rechne mit π ≈ 3,14. / Würfel ohne Klebefläche: ▢ cm² / Zylinder ohne Boden: ▢ cm² / O = ▢ cm² _(Bild: Körper aus Würfel, Zylinder, Maße a = 4 cm, r = 1 cm, h = 3 cm)_ Lösung: w = **92,86**, z = **21,98**, o = **114,84**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat eine quadratische Grundfläche mit a = 6 cm. / Er ist c = 5 cm hoch. / Auf ihm sitzt eine Pyramide mit h_s = 5 cm. / Berechne den Oberflächeninhalt. _(Bild: Körper aus Quader, Pyramide, Maße a = 6 cm, b = 6 cm, c = 5 cm, h_s = 5 cm)_ Lösung: **216 cm²**. Typische Fehler: 252 (klebeflaeche-mitgezaehlt), 204 (pyr-koerperhoehe-im-mantel), 276 (pyr-dreieck-ganz).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder steht auf einem Würfel. / Wie ändert sich der Oberflächeninhalt gegenüber dem Würfel allein? _(Bild: Körper aus Würfel, Zylinder, Maße a = 4 cm, r = 1 cm, h = 2 cm)_
+  - ☐ Er wächst um die ganze Oberfläche des Zylinders.
+  - ☑ Er wächst um den Mantel des Zylinders.
+  - ☐ Er bleibt gleich.
+- `05` AFB II · _Argumentieren_ · Auf einem Würfel (a = 4 cm) steht ein Zylinder. / Der Zylinder hat r = 1 cm und h = 4 cm. / Sara rechnet: O = 96 cm² + 31,4 cm² = 127,4 cm² / Beurteile die Rechnung. _(Bild: Körper aus Würfel, Zylinder, Maße a = 4 cm, r = 1 cm, h = 4 cm)_
+  - ☑ Stimmt nicht. / Richtig ist 121,12 cm².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 96 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Würfel mit a = 2 cm werden aufeinandergeklebt. / Welche Aussage stimmt?
+  - ☑ O = 10 · 4 cm² = 40 cm²: Zwei Flächen sind verdeckt.
+  - ☐ O = 12 · 4 cm² = 48 cm²: Jeder Würfel hat 6 Flächen.
+  - ☐ O = 11 · 4 cm² = 44 cm².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rohr: O = 2 · π · R · h + 2 · π · r · h + 2 · π · (R² − r²). Bohrung: Kreise oben und unten fallen weg, der Mantel der Bohrung kommt dazu. *Lösungsschritt:* Liste jede Fläche auf: Kommt sie dazu oder fällt sie weg?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rohr ist 10 cm lang, außen R = 4 cm und innen r = 3 cm. / Berechne den Oberflächeninhalt (außen, innen und die beiden Ringe). / Runde auf eine Stelle nach dem Komma. _(Bild: Rohr, Maße R = 4 cm, r = 3 cm, h = 10 cm)_ Lösung: **483,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 351,9 (sach-schritt-vergessen), 439,8 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf einem Zylinder sitzt eine quadratische Pyramide. / Sie hat a = 4 cm und die Seitenhöhe h_s = 2,5 cm. / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße h = 6 cm, r = 4 cm)_ Lösung: **255,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 287,3 (klebeflaeche-mitgezaehlt), 247,3 (pyr-koerperhoehe-im-mantel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Auf einem Würfel (a = 6 cm) steht ein Zylinder mit r = 1,5 cm und h = 3 cm. / Skizziere den Körper und markiere die Klebefläche. Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: O ≈ ▢ cm² _(Bild: Körper aus Würfel, Zylinder, Maße a = 6 cm, r = 1,5 cm, h = 3 cm)_ Lösung: o = **244,3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Die Grundfläche einer aufgesetzten Pyramide gehört zur Oberfläche.
+  - ☑ Bei einem Rohr gehört der innere Mantel zur Oberfläche.
+  - ☐ Eine Bohrung verkleinert immer den Oberflächeninhalt.
+  - ☑ Eine Klebefläche wird bei beiden Teilkörpern abgezogen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader (a = 8 cm, b = 8 cm, c = 4 cm) hat eine Bohrung mit r = 1,5 cm von oben bis unten. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Quader, Bohrung, Maße a = 8 cm, b = 8 cm, c = 4 cm, r = 1,5 cm)_ Lösung: **279,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 241,9 (sach-schritt-vergessen), 256 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Spielzeugturm ist ein Würfel mit a = 2 dm und darauf ein Zylinder mit r = 0,8 dm und h = 2 dm. / Er wird überall außer unten lackiert. Wie viele Quadratdezimeter sind das? / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Zylinder, Maße a = 2 dm, r = 0,8 dm, h = 2 dm)_ Lösung: **30,1 dm²** (bis 0.1 dm² daneben gilt als richtig). Typische Fehler: 34,1 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = alle freien Flächen. Ausgefräste Pyramide: Das Quadrat oben fällt weg, der Mantel der Pyramide kommt innen dazu. Rohr: zwei Mäntel und zwei Kreisringe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder wurde von oben eine quadratische Pyramide ausgefräst. / Sie hat a = 4 cm und die Seitenhöhe h_s = 2,5 cm; sie ist 1,5 cm tief. / Berechne den Oberflächeninhalt des Restkörpers. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße h = 8 cm, r = 4 cm)_ Lösung: **305,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 321,6 (klebeflaeche-mitgezaehlt), 285,6 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rohr hat außen den Radius R, innen den Radius r und die Länge h. / Welche Formel ergibt seinen Oberflächeninhalt? _(Bild: Rohr, Maße R = 3 cm, r = 2 cm, h = 6 cm)_
+  - ☐ O = 2 · π · R · h + 2 · π · R²
+  - ☐ O = 2 · π · (R + r) · h + 2 · π · (R − r)²
+  - ☐ O = 2 · π · (R − r) · h + 2 · π · (R² − r²)
+  - ☑ O = 2 · π · (R + r) · h + 2 · π · (R² − r²)
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Würfel (a = 6 cm) hat ein Pyramidendach (h_K = 4 cm) und eine Bohrung mit r = 1 cm senkrecht durch den Würfel. / Skizziere den Körper. Berechne h_s und dann den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: h_s = ▢ cm / Kontrollwert: O ≈ ▢ cm² _(Bild: Körper aus Würfel, Pyramide, Bohrung, Maße a = 6 cm, h_K = 4 cm, r = 1 cm)_ Lösung: s = **5**, o = **277,7**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Eine Bohrung durch einen Würfel verkleinert immer das Volumen.
+  - ☐ Eine ausgefräste Pyramide verkleinert den Oberflächeninhalt immer.
+  - ☑ Eine Bohrung durch einen Würfel kann den Oberflächeninhalt vergrößern.
+  - ☐ Klebt man zwei Körper zusammen, wird der Oberflächeninhalt größer.
+- `05` AFB II · _Argumentieren_ · Zwei Zylinder mit r = 1 cm und den Höhen 4 cm und 5 cm werden aufeinandergeklebt. / Jonas rechnet: O = O₁ + O₂ ≈ 69,1 cm² / Beurteile die Rechnung. _(Bild: Körper aus Zylinder, Zylinder, Maße r = 1 cm, h = 4 cm, r = 1 cm, h = 5 cm)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 66 cm².
+  - ☑ Stimmt nicht. Richtig ist 62,8 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Würfel mit a = 2 cm werden aufeinandergeklebt. / Um wie viel Prozent ist der Oberflächeninhalt kleiner als bei den beiden Würfeln einzeln? / Runde auf eine Stelle nach dem Komma. Lösung: **16,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 8,3 (klebeflaeche-mitgezaehlt), 20 (sach-frage-verfehlt).
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -6039,15 +7042,18 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `kreis-wurzel-vergessen` | Teilt den Flächeninhalt durch π und nennt das Ergebnis schon den Radius (nennt r² statt r). | A : π ist erst r². Ziehe noch die Wurzel, dann hast du den Radius. | Du ziehst für den Radius am Ende jetzt noch die Wurzel. |
 | `kreis-u-durch-pi` | Hält den Umfang geteilt durch π für den Radius. | u : π ist der Durchmesser. Für den Radius teilst du noch durch 2. | Du weißt jetzt: Umfang durch π ist der Durchmesser. |
 | `kreis-innere-linien` | Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand. | Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf. | Du zählst beim Umfang jetzt nur den Rand außen. |
+| `zyl-eine-grundflaeche` | Nimmt beim Oberflächeninhalt des Zylinders nur eine Grundfläche (O = G + M). | Ein Zylinder hat zwei Kreise, oben und unten. O = 2 · G + M. | Du nimmst beim Zylinder jetzt beide Grundflächen. |
+| `zyl-r-nicht-quadriert` | Rechnet für die Grundfläche π · r statt π · r² oder nimmt 2 · π · r · h_K als Volumen. | Die Grundfläche ist ein Kreis: G = π · r · r. Das Volumen ist G · h_K. | Du nimmst für die Grundfläche jetzt r · r. |
+| `zyl-mantel-durchmesser` | Nimmt als Länge des Mantelrechtecks den Durchmesser oder den Radius statt des Umfangs. | Rolle den Mantel um den Kreis: Das Rechteck reicht einmal ganz herum. Es ist so lang wie der Umfang u = π · d. | Du machst das Mantelrechteck jetzt so lang wie den Umfang. |
+| `pyr-drittel-vergessen` | Rechnet beim Volumen der Pyramide G · h_K wie beim Prisma und teilt nicht durch 3. | Dreimal die Pyramide füllt das Prisma mit gleicher Grundfläche und Körperhöhe. V = 1⁄3 · G · h_K. | Du teilst beim Volumen der Pyramide jetzt durch 3. |
+| `pyr-seitenhoehe-im-volumen` | Nimmt beim Volumen der Pyramide die Seitenhöhe h_s statt der Körperhöhe h_K. | Das Volumen braucht den Abstand der Spitze von der Grundfläche, also h_K. Die Seitenhöhe liegt schräg auf dem Seitendreieck. | Du nimmst für das Volumen jetzt die Körperhöhe. |
+| `pyr-koerperhoehe-im-mantel` | Nimmt für den Flächeninhalt eines Seitendreiecks die Körperhöhe h_K statt der Seitenhöhe h_s. | Ein Seitendreieck hat seine eigene Höhe, die Seitenhöhe h_s. Sie ist länger als die Körperhöhe. | Du nimmst für die Seitendreiecke jetzt die Seitenhöhe. |
+| `pyr-dreieck-ganz` | Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2. | Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2. | Du teilst beim Seitendreieck jetzt durch 2. |
+| `pyr-ein-dreieck` | Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle. | Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon. | Du nimmst jetzt alle Seitendreiecke. |
+| `schraegbild-ellipse-kreis` | Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse. | Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch. | Du zeichnest den Kreis im Schrägbild jetzt als Ellipse. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.7.1-L1 Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen. Baut auf: nur Grundschulstoff
-- 9.7.2-L1 Ich kann zur Berechnung des Oberflächeninhaltes eines Zylinders sein Netz zeichnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
-- 9.7.3-L1 Ich kann das Volumen eines Zylinders berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
-- 9.7.4-L1 Ich kann den Oberflächeninhalt von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
-- 9.7.5-L1 Ich kann das Volumen von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
-- 9.7.6-L1 Ich kann Teilkörper zusammengesetzter Figuren benennen und die Oberfläche und das Volumen berechnen. Baut auf: nur Grundschulstoff
 - 9.8.1-L1 Ich kann die Anzahl der Kombinationsmöglichkeiten mittels Tabelle oder Baumdiagramm bestimmen. Baut auf: nur Grundschulstoff
 - 9.8.2-L1 Ich kann Ergebnisse von Zufallsexperimenten angeben, deren Wahrscheinlichkeiten und die Wahrscheinlichkeiten von Ereignissen berechnen und Zufallsexperimente darstellen. Baut auf: nur Grundschulstoff
 - 9.8.3-L1 Ich kann Gegenereignisse formulieren und mit ihrer Hilfe die Wahrscheinlichkeit von Ereignissen berechnen. Baut auf: nur Grundschulstoff
