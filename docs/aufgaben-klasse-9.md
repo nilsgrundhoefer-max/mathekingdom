@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1968 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (2160 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1968).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2160).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -6571,6 +6571,606 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* O = alle freien Flächen. Ausgefräst
   - ☑ Stimmt nicht. Richtig ist 62,8 cm².
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei gleiche Würfel mit a = 2 cm werden aufeinandergeklebt. / Um wie viel Prozent ist der Oberflächeninhalt kleiner als bei den beiden Würfeln einzeln? / Runde auf eine Stelle nach dem Komma. Lösung: **16,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 8,3 (klebeflaeche-mitgezaehlt), 20 (sach-frage-verfehlt).
 
+## 9.8.1-Z1: Ich kann die Anzahl der Möglichkeiten mit einer Tabelle oder einem Baumdiagramm bestimmen.
+
+Grundlage, die F übt: Am fertigen Baumdiagramm die Pfade zählen und mit Anzahl mal Anzahl vergleichen
+
+Baut auf: 7.8.1-Z1 (Ich kann erkennen, ob ein Vorgang ein Zufallsexperiment ist, und alle möglichen Ergebnisse angeben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Pfade im Baumdiagramm. Jeder Pfad ist eine Möglichkeit. *Beispiel:* Bei 2 Ästen und je 2 weiteren Ästen gibt es 2 · 2 = 4 Pfade. *Lösungsschritt:* Zähle die Enden ganz rechts.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Burgfest gibt es Suppe, Braten oder Fisch. / Als Nachtisch gibt es Pudding oder Obst. / Das Baumdiagramm zeigt alle Möglichkeiten. / Wie viele Menüs gibt es? _(Bild: Baumdiagramm: Suppe → [Pudding, Obst], Braten → [Pudding, Obst], Fisch → [Pudding, Obst], Ergebnisse am Ende)_ Lösung: **6**. Typische Fehler: 5 (zaehlprinzip-addiert), 2 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Das Baumdiagramm zeigt alle Ergebnisse. / Wie viele Ergebnisse gibt es? _(Bild: Baumdiagramm: Kopf → [Kopf, Zahl], Zahl → [Kopf, Zahl], Ergebnisse am Ende)_ Lösung: **4**. Typische Fehler: 3 (reihenfolge-ein-ergebnis), 2 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Burgfest gibt es Suppe, Braten oder Fisch. / Als Nachtisch gibt es Pudding oder Obst. / Lies am Baumdiagramm ab. / Auf der ersten Stufe gibt es ▢ Äste. / An jedem Ast hängen ▢ weitere Äste. / Es gibt ▢ · ▢ = ▢ Pfade. _(Bild: Baumdiagramm: Suppe → [Pudding, Obst], Braten → [Pudding, Obst], Fisch → [Pudding, Obst], Ergebnisse am Ende)_ Lösung: a = **3**, b = **2**, a2 = **3**, b2 = **2**, c = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Burgfest gibt es Suppe, Braten oder Fisch. / Als Nachtisch gibt es Pudding oder Obst. / Ein Pfad im Baumdiagramm ist rot markiert. / Welche Möglichkeit zeigt er? _(Bild: Baumdiagramm: Suppe → [Pudding, Obst], Braten → [Pudding, Obst], Fisch → [Pudding, Obst], Ergebnisse am Ende, markiert Suppe-Pudding)_
+  - ☑ Suppe und Pudding
+  - ☐ Suppe und Obst
+  - ☐ Braten und Pudding
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird dreimal geworfen. / Das Baumdiagramm hat 3 Stufen. / Wie viele Ergebnisse gibt es? _(Bild: Baumdiagramm: K → [K → [K, Z], Z → [K, Z]], Z → [K → [K, Z], Z → [K, Z]], Ergebnisse am Ende)_ Lösung: **8**. Typische Fehler: 6 (zaehlprinzip-addiert), 4 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat die Farben rot, blau und grün. / Es wird zweimal gedreht. / Wie viele Ergebnisse gibt es? _(Bild: Baumdiagramm: rot → [rot, blau, grün], blau → [rot, blau, grün], grün → [rot, blau, grün], Ergebnisse am Ende)_ Lösung: **9**. Typische Fehler: 6 (zaehlprinzip-addiert), 3 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von jedem Ast der ersten Stufe gehen gleich viele Äste weiter. Dann gibt es Anzahl mal Anzahl Pfade. *Beispiel:* 2 Becher und 5 Sorten: 2 · 5 = 10 Möglichkeiten. *Lösungsschritt:* Nimm die Anzahl der ersten Stufe mal die Anzahl der zweiten Stufe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pizza gibt es in 3 Größen. / Es gibt 4 Beläge. / Wie viele Möglichkeiten gibt es? _(Bild: Baumdiagramm: klein → [Salami, Pilze, Thunfisch, Gemüse], mittel → [Salami, Pilze, Thunfisch, Gemüse], groß → [Salami, Pilze, Thunfisch, Gemüse], Ergebnisse am Ende)_ Lösung: **12**. Typische Fehler: 7 (zaehlprinzip-addiert), 4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Rad A hat die Zahlen 1, 2 und 3. / Rad B hat die Zahlen 1, 2, 3 und 4. / Beide Räder werden gedreht. / Die Tabelle zeigt die Summe der beiden Zahlen. / Ergänze die Tabelle. _(Bild: zwei Bilder untereinander: A: Glücksrad mit 3 gleich großen Feldern: 1, 2, 3 / B: Glücksrad mit 4 gleich großen Feldern: 1, 2, 3, 4)_ 
+
+  | A \ B | 1 | 2 | 3 | 4 |
+  |---|---|---|---|---|
+  | 1 | 2 | 3 | 4 | 5 |
+  | 2 | **3** | 4 | 5 | **6** |
+  | 3 | 4 | 5 | 6 | **7** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Menü hat 3 Vorspeisen, 4 Hauptgerichte und 2 Nachtische. / Das Baumdiagramm hätte 3 Stufen. / Ergänze die Rechnung. / Anzahl der Menüs: ▢ · ▢ · ▢ = ▢ Lösung: a = **3**, b = **4**, c = **2**, d = **24**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / K steht für Kopf, Z steht für Zahl. / Welche Liste enthält alle Ergebnisse? _(Bild: Münzen: Kopf, Zahl)_
+  - ☐ KK, KZ, ZZ
+  - ☑ KK, KZ, ZK, ZZ
+  - ☐ KZ, ZK
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Tom hat 4 Hosen und einige T-Shirts. / Damit gibt es 20 Outfits. / Wie viele T-Shirts sind es? Lösung: **5**. Typische Fehler: 16 (zaehlprinzip-addiert), 80 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ida hat 2 Hosen und 6 T-Shirts. / Ida sagt: „Ich habe 8 Outfits.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. / Richtig ist 4.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 12.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Stufe im Baum ist eine Wahl. Die Anzahlen der Stufen werden malgenommen. Ohne Zurücklegen hat jede Stufe eine Möglichkeit weniger. *Lösungsschritt:* Zeichne die erste Stufe und einen Ast der zweiten Stufe. Zähle dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Code hat 3 Stellen. / Jede Stelle ist eine der Ziffern 1 bis 5. / Ziffern dürfen sich wiederholen. / Wie viele Codes gibt es? Lösung: **125**. Typische Fehler: 15 (zaehlprinzip-addiert), 60 (ohne-zuruecklegen-gleich).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 7 Kinder wollen Klassensprecher werden. / Gewählt werden ein Klassensprecher und ein Stellvertreter. / Wie viele Möglichkeiten gibt es? Lösung: **42**. Typische Fehler: 49 (ohne-zuruecklegen-gleich), 21 (reihenfolge-ein-ergebnis), 13 (zaehlprinzip-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird dreimal geworfen. / Wie viele Pfade gehören zum Ereignis „genau einmal Zahl“? _(Bild: Baumdiagramm: K → [K → [K, Z], Z → [K, Z]], Z → [K → [K, Z], Z → [K, Z]], Ergebnisse am Ende)_ Lösung: **3**. Typische Fehler: 1 (sach-schritt-vergessen), 2 (sach-schritt-vergessen), 8 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Baumdiagramm. / Ein Eis gibt es im Becher oder in der Waffel, in 3 Sorten und mit oder ohne Sahne. / Kontrollwert: Dein Baum hat ▢ Pfade. Lösung: a = **12**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 5 Läuferinnen laufen ein Rennen. / Es gibt keine gleichen Plätze. / Wie viele Reihenfolgen im Ziel gibt es? Lösung: **120**. Typische Fehler: 15 (zaehlprinzip-addiert), 25 (ohne-zuruecklegen-gleich), 3125 (ohne-zuruecklegen-gleich).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen: ein roter und ein blauer. / Es gibt 6 · 6 = 36 Ergebnisse, nicht nur 21. / Wähle die richtige Begründung.
+  - ☐ Man darf nur verschiedene Zahlen zählen.
+  - ☑ (1|6) und (6|1) sind zwei verschiedene Ergebnisse.
+  - ☐ Es gibt 6 + 6 + 6 + … Ergebnisse.
+  - ☐ Ein Pasch zählt doppelt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege für jede Stelle, wie viele Möglichkeiten es dort gibt. Achte auf Bedingungen und darauf, ob die Reihenfolge zählt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine PIN hat 4 Ziffern von 0 bis 9. / Die erste Ziffer darf nicht 0 sein. / Wie viele PINs gibt es? Lösung: **9000**. Typische Fehler: 10000 (sach-schritt-vergessen), 5040 (ohne-zuruecklegen-gleich), 36 (zaehlprinzip-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 5 Personen treffen sich. / Jede gibt jeder anderen genau einmal die Hand. / Wie viele Handschläge gibt es? Lösung: **10**. Typische Fehler: 20 (reihenfolge-ein-ergebnis), 25 (ohne-zuruecklegen-gleich), 4 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Code hat 3 Ziffern von 0 bis 9. / Alle 3 Ziffern sind verschieden. / Wie viele Codes gibt es? Lösung: **720**. Typische Fehler: 1000 (ohne-zuruecklegen-gleich), 27 (zaehlprinzip-addiert), 120 (reihenfolge-ein-ergebnis).
+- `04` AFB III · _Argumentieren_ · 6 Personen setzen sich auf 6 Stühle in einer Reihe. / Ben rechnet: 6 + 5 + 4 + 3 + 2 + 1 = 21 Sitzordnungen. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 720.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 36.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für drei Münzwürfe. / Markiere alle Pfade mit mindestens zweimal Zahl. / Kontrollwert: Es sind ▢ Pfade. Lösung: a = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Bei 3 Ziffern von 0 bis 9 gibt es 1000 Codes.
+  - ☐ Mit Wiederholung gibt es weniger Codes als ohne.
+  - ☐ Bei 4 Personen und 4 Plätzen gibt es 16 Reihenfolgen.
+  - ☐ Bei 2 Buchstaben von A bis Z gibt es 52 Möglichkeiten.
+  - ☑ Ohne Wiederholung gibt es bei 3 Ziffern 720 Codes.
+
+## 9.8.1-Z2: Ich kann Anzahlen mit dem Zählprinzip berechnen, auch ohne Wiederholung und mit Bedingungen.
+
+Grundlage, die F übt: Bei zwei Glücksrädern die Felder zählen und die Anzahlen malnehmen
+
+Baut auf: 9.8.1-Z1 (Ich kann die Anzahl der Möglichkeiten mit einer Tabelle oder einem Baumdiagramm bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jedes Ergebnis des ersten Geräts passt zu jedem Ergebnis des zweiten. Nimm die Anzahlen mal. *Beispiel:* Eine Münze und ein Rad mit 3 Feldern: 2 · 3 = 6 Ergebnisse. *Lösungsschritt:* Zähle bei jedem Gerät die Möglichkeiten. Nimm sie dann mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rad A und Rad B werden einmal gedreht. / Rad A hat ▢ Felder. / Rad B hat ▢ Felder. / Es gibt ▢ Ergebnisse. _(Bild: zwei Bilder untereinander: A: Glücksrad mit 3 gleich großen Feldern: 1, 2, 3 / B: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: a = **3**, b = **5**, c = **15**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel und eine Münze werden geworfen. / Wie viele Ergebnisse gibt es? _(Bild: zwei Bilder untereinander: A: Würfel mit den Flächen 1, 2, 3, 4, 5, 6 / B: Münzen: Kopf, Zahl)_ Lösung: **12**. Typische Fehler: 8 (zaehlprinzip-addiert), 6 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein roter und ein blauer Würfel werden geworfen. / Wie viele Ergebnisse gibt es? _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: **36**. Typische Fehler: 12 (zaehlprinzip-addiert), 21 (reihenfolge-ein-ergebnis), 6 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Rad A und Rad B werden einmal gedreht. / Mit welcher Rechnung zählst du alle Ergebnisse? _(Bild: zwei Bilder untereinander: A: Glücksrad mit 3 gleich großen Feldern: 1, 2, 3 / B: Glücksrad mit 4 gleich großen Feldern: 1, 2, 3, 4)_
+  - ☑ 3 · 4
+  - ☐ 3 + 4
+  - ☐ 3 · 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Drei Münzen werden geworfen. / Wie viele Ergebnisse gibt es? _(Bild: Münzen: Kopf, Zahl, Kopf)_ Lösung: **8**. Typische Fehler: 6 (zaehlprinzip-addiert), 4 (reihenfolge-ein-ergebnis), 3 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 Kugeln mit den Zahlen 1 bis 4. / Ein Rad hat 5 Felder. / Eine Kugel wird gezogen und das Rad gedreht. / Wie viele Ergebnisse gibt es? _(Bild: zwei Bilder untereinander: A: Beutel mit 4 Kugeln: 1, 2, 3, 4 / B: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: **20**. Typische Fehler: 9 (zaehlprinzip-addiert), 4 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zählprinzip: Nimm die Anzahlen der Möglichkeiten jeder Stufe mal. *Beispiel:* 3 Brote, 2 Beläge und 2 Soßen: 3 · 2 · 2 = 12. *Lösungsschritt:* Schreibe für jede Stufe die Anzahl auf. Nimm sie mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bäcker hat 3 Brotsorten. / Es gibt 3 Beläge und 2 Soßen. / Ein Brot hat eine Sorte, einen Belag und eine Soße. / Wie viele Möglichkeiten gibt es? Lösung: **18**. Typische Fehler: 8 (zaehlprinzip-addiert), 9 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Glücksräder haben je 6 gleich große Felder. / Beide Räder werden gedreht. / Wie viele Ergebnisse gibt es? _(Bild: zwei Bilder untereinander: A: Glücksrad mit 6 gleich großen Feldern: 1, 2, 3, 4, 5, 6 / B: Glücksrad mit 6 gleich großen Feldern: 1, 2, 3, 4, 5, 6)_ Lösung: **36**. Typische Fehler: 12 (zaehlprinzip-addiert), 30 (ohne-zuruecklegen-gleich).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze und ein Würfel werden geworfen. / Ein Glücksrad mit 5 Feldern wird gedreht. / Ergänze die Rechnung. / Ergebnisse: ▢ · ▢ · ▢ = ▢ _(Bild: drei Bilder untereinander: A: Münzen: Kopf, Zahl / B: Würfel mit den Flächen 1, 2, 3, 4, 5, 6 / C: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: a = **2**, b = **6**, c = **5**, d = **60**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Ein Glücksrad mit 5 Feldern wird gedreht. / Wie viele Ergebnisse gibt es? _(Bild: zwei Bilder untereinander: A: Würfel mit den Flächen 1, 2, 3, 4, 5, 6 / B: Glücksrad mit 5 gleich großen Feldern: 1, 2, 3, 4, 5)_ Lösung: **30**. Typische Fehler: 11 (zaehlprinzip-addiert), 5 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Gasthaus bietet 27 Menüs an. / Es gibt 3 Hauptgerichte. / Zu jedem Hauptgericht gibt es jeden Nachtisch. / Wie viele Nachtische gibt es? Lösung: **9**. Typische Fehler: 24 (zaehlprinzip-addiert), 81 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ein Menü hat 2 Vorspeisen, 4 Hauptgerichte und 4 Nachtische. / Paul sagt: „Es gibt 10 Menüs.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 8.
+  - ☑ Stimmt nicht. / Richtig ist 32.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Wiederholung hat jede Stelle gleich viele Möglichkeiten. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger. *Lösungsschritt:* Schreibe für jede Stelle die Anzahl auf und nimm alle mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kürzel besteht aus 2 Buchstaben von A bis Z. / Buchstaben dürfen sich wiederholen. / Wie viele Kürzel gibt es? Lösung: **676**. Typische Fehler: 52 (zaehlprinzip-addiert), 650 (ohne-zuruecklegen-gleich), 26 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · 8 Kinder laufen um die Wette. / Auf dem Treppchen stehen Platz 1, 2 und 3. / Wie viele Möglichkeiten gibt es für das Treppchen? Lösung: **336**. Typische Fehler: 512 (ohne-zuruecklegen-gleich), 21 (zaehlprinzip-addiert), 56 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zahlenschloss hat 4 Rädchen. / Jedes Rädchen hat die Ziffern 0 bis 9. / Wie viele Einstellungen gibt es? Lösung: **10000**. Typische Fehler: 40 (zaehlprinzip-addiert), 5040 (ohne-zuruecklegen-gleich), 6561 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 5 Freunde setzen sich auf 5 Stühle in einer Reihe. / Wie viele Sitzordnungen gibt es? Lösung: **120**. Typische Fehler: 15 (zaehlprinzip-addiert), 25 (ohne-zuruecklegen-gleich), 3125 (ohne-zuruecklegen-gleich).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus 12 Bildern hängt Lena 3 Bilder nebeneinander auf. / Ergänze. / Für den ersten Platz gibt es ▢ Bilder. / Für den zweiten Platz gibt es ▢ Bilder. / Für den dritten Platz gibt es ▢ Bilder. / Zusammen: ▢ Möglichkeiten Lösung: a = **12**, b = **11**, c = **10**, d = **1320**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Ohne Wiederholung gibt es mehr Möglichkeiten als mit.
+  - ☐ Bei 4 Hosen und 5 Shirts gibt es 9 Outfits.
+  - ☑ Bei einem Code mit 3 Ziffern von 0 bis 9 gibt es 1000 Möglichkeiten.
+  - ☑ Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe für jede Stelle auf, wie viele Möglichkeiten es dort gibt. Eine Bedingung verkleinert die Anzahl an ihrer Stelle.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine PIN hat 4 Ziffern von 0 bis 9. / Alle Ziffern sind verschieden. / Wie viele PINs gibt es? Lösung: **5040**. Typische Fehler: 10000 (ohne-zuruecklegen-gleich), 34 (zaehlprinzip-addiert), 9000 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kennzeichen endet mit 2 Buchstaben von A bis Z und 2 Ziffern. / Die erste Ziffer ist 1 bis 9, die zweite 0 bis 9. / Wie viele Enden gibt es? Lösung: **60840**. Typische Fehler: 67600 (sach-schritt-vergessen), 71 (zaehlprinzip-addiert), 52650 (ohne-zuruecklegen-gleich).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einem Turnier spielen 11 Teams. / Jedes Team spielt genau einmal gegen jedes andere. / Wie viele Spiele gibt es? Lösung: **55**. Typische Fehler: 110 (reihenfolge-ein-ergebnis), 121 (ohne-zuruecklegen-gleich).
+- `04` AFB III · _Argumentieren_ · Ein Code hat 4 verschiedene Ziffern von 0 bis 9. / Ida rechnet: 10 · 10 · 10 · 10 = 10000 Codes. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 5040.
+  - ☐ Stimmt nicht. Richtig ist 34.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Farbcode besteht aus Steckern in 6 Farben. / Farben dürfen sich wiederholen. / Es gibt 1296 Codes. / Wie viele Stecker hat ein Code? Lösung: **4**. Typische Fehler: 216 (sach-frage-verfehlt), 5 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Was ergibt mehr Möglichkeiten? / Ein Code mit 3 Ziffern von 0 bis 9 oder ein Kürzel mit 2 Buchstaben von A bis Z?
+  - ☐ Beide gleich viele.
+  - ☐ Das Kürzel: Es gibt mehr Buchstaben als Ziffern.
+  - ☐ Das Kürzel: 52 sind mehr als 30.
+  - ☑ Der Code: 1000 sind mehr als 676.
+
+## 9.8.2-P1: Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.
+
+Grundlage, die F übt: Am fertigen Baum mit gleich wahrscheinlichen Ästen einen Pfad entlanggehen und die Brüche malnehmen
+
+Baut auf: 9.8.1-Z1 (Ich kann die Anzahl der Möglichkeiten mit einer Tabelle oder einem Baumdiagramm bestimmen.), 7.8.2-L1 (Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.), 6.2.5-P1 (Ich kann Brüche miteinander multiplizieren und dabei vorher kürzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe den Pfad im Baum entlang. Nimm die Zahlen an den Ästen mal. *Beispiel:* Glücksrad mit 3 gleichen Feldern, zweimal Rot: 1⁄3 · 1⁄3 = 1⁄9. *Lösungsschritt:* Suche den Pfad. Schreibe die Brüche an seinen Ästen auf und nimm sie mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / K steht für Kopf, Z steht für Zahl. / Bestimme die Wahrscheinlichkeit für zweimal Kopf. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 1 (pfad-addiert), 1⁄2 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 3 gleich große Felder: rot, blau und grün. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für zweimal Rot. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], B 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], G 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄9**. Typische Fehler: 2⁄3 (pfad-addiert), 1⁄3 (sach-schritt-vergessen), 1⁄6 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad mit 3 gleich großen Feldern wird zweimal gedreht. / Rechne die Wahrscheinlichkeit für einen Pfad aus. / 1⁄3 · 1⁄3 = ▢⁄▢ _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], B 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], G 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], Ergebnisse am Ende)_ Lösung: a = **1**, b = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Ein Pfad ist rot markiert: erst Kopf, dann Zahl. / Welche Rechnung gehört zu diesem Pfad? _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende, markiert K-Z)_
+  - ☐ 2 · 2
+  - ☐ 1⁄2 + 1⁄2
+  - ☑ 1⁄2 · 1⁄2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird geworfen. / Dann wird ein Glücksrad mit den Zahlen 1 bis 4 gedreht. / Bestimme die Wahrscheinlichkeit für Kopf und dann die 1. _(Bild: Baumdiagramm: K 1⁄2 → [1 1⁄4, 2 1⁄4, 3 1⁄4, 4 1⁄4], Z 1⁄2 → [1 1⁄4, 2 1⁄4, 3 1⁄4, 4 1⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄8**. Typische Fehler: 3⁄4 (pfad-addiert), 1⁄4 (sach-schritt-vergessen), 1⁄2 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 2 gleich große Felder: rot und blau. / Es wird dreimal gedreht. / Bestimme die Wahrscheinlichkeit für dreimal Rot. _(Bild: Baumdiagramm: R 1⁄2 → [R 1⁄2 → [R 1⁄2, B 1⁄2], B 1⁄2 → [R 1⁄2, B 1⁄2]], B 1⁄2 → [R 1⁄2 → [R 1⁄2, B 1⁄2], B 1⁄2 → [R 1⁄2, B 1⁄2]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄8**. Typische Fehler: 3⁄2 (pfad-addiert), 1⁄6 (sach-frage-verfehlt), 1⁄4 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten an seinen Ästen. *Beispiel:* Rot 2⁄5, dann Blau 3⁄5: P = 2⁄5 · 3⁄5 = 6⁄25. *Lösungsschritt:* Schreibe die Brüche an den Ästen des Pfades auf. Nimm sie mal und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(RR). / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 2⁄5, B 3⁄5], B 3⁄5 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 4⁄5 (pfad-addiert), 2⁄5 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 7 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Zwei Äste im Baum sind leer. / Ergänze sie. / (a) = ▢⁄8 / (b) = ▢⁄8 _(Bild: Baumdiagramm: R 1⁄8 → [R (a), B 7⁄8], B 7⁄8 → [R 1⁄8, B (b)], Ergebnisse am Ende)_ Lösung: a = **1**, b = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 1 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(BR): erst Blau, dann Rot. / Kürze vollständig. _(Bild: Beutel mit 5 Kugeln: rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 1 (pfad-addiert), 4⁄5 (sach-frage-verfehlt), 8⁄25 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Rechne mit der Produktregel. / P(BB) = ▢⁄5 · ▢⁄5 = ▢⁄25 _(Bild: Baumdiagramm: R 1⁄5 → [R 1⁄5, B 4⁄5], B 4⁄5 → [R 1⁄5, B 4⁄5], Ergebnisse am Ende)_ Lösung: a = **4**, b = **4**, c = **16**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder. / 1 Feld ist rot, 3 Felder sind blau. / Es wird zweimal gedreht. / Bestimme P(BB). _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄16**. Typische Fehler: 3⁄2 (pfad-addiert), 3⁄4 (sach-schritt-vergessen), 1⁄4 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · In einem Kiste liegen 6 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Jonas rechnet: P(BB) = 2⁄8 + 2⁄8 = 4⁄8 / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 1⁄4.
+  - ☑ Stimmt nicht. / Richtig ist 1⁄16.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Multipliziere entlang des Pfades. Ohne Zurücklegen ändern sich auf der zweiten Stufe die Anzahlen. *Lösungsschritt:* Zeichne den Baum. Schreibe an jeden Ast, wie viele Kugeln noch da sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 7 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Baumdiagramm: R 7⁄9 → [R 3⁄4, B 1⁄4], B 2⁄9 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄36**. Typische Fehler: 4⁄81 (ohne-zuruecklegen-gleich), 1⁄3 (pfad-addiert), 2⁄9 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die leeren Äste. / (a) = ▢⁄7 / (b) = ▢⁄7 _(Bild: Baumdiagramm: R 3⁄8 → [R (a), B 5⁄7], B 5⁄8 → [R 3⁄7, B (b)], Ergebnisse am Ende)_ Lösung: a = **2**, b = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Sara trifft beim Elfmeter mit der Wahrscheinlichkeit 0,8. / Sara schießt zweimal. / Wie groß ist die Wahrscheinlichkeit, dass Sara beide Male trifft? / Gib das Ergebnis als Dezimalzahl an. _(Bild: Baumdiagramm: T 0,8 → [T 0,8, D 0,2], D 0,2 → [T 0,8, D 0,2], Ergebnisse am Ende)_ Lösung: **0,64**. Typische Fehler: 1,6 (pfad-addiert), 0,8 (sach-schritt-vergessen), 0,04 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad zeigt Rot mit der Wahrscheinlichkeit 3⁄4. / Es wird dreimal gedreht. / Bestimme P(RRR). / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄4 → [R 3⁄4 → [R 3⁄4, N 1⁄4], N 1⁄4 → [R 3⁄4, N 1⁄4]], N 1⁄4 → [R 3⁄4 → [R 3⁄4, N 1⁄4], N 1⁄4 → [R 3⁄4, N 1⁄4]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **27⁄64**. Typische Fehler: 9⁄16 (sach-schritt-vergessen), 9⁄4 (pfad-addiert), 3⁄4 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Ampel ist es mit 40 % Wahrscheinlichkeit grün. / Auf dem Schulweg kommen zwei solche Ampeln. / Wie groß ist die Wahrscheinlichkeit, dass beide grün sind? / Gib das Ergebnis in Prozent an. Lösung: **16 %**. Typische Fehler: 80 (pfad-addiert), 40 (sach-schritt-vergessen), 0,16 (prozent-dezimal-stelle).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm mit allen Ästen. / In einem Schale liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Kontrollwert: P(RR) = ▢⁄56 Lösung: a = **6**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe im Baum rückwärts: Die Wahrscheinlichkeit eines Pfades ist das Produkt seiner Äste. Ohne Zurücklegen ändert sich jede Stufe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad wird zweimal gedreht. / Die Wahrscheinlichkeit für zweimal Rot ist 16⁄25. / Bestimme die Wahrscheinlichkeit für Rot bei einem Dreh. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 8⁄25 (sach-frage-verfehlt), 16⁄25 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Der verkürzte Baum unterscheidet nur „6“ und „keine 6“. / Bestimme die Wahrscheinlichkeit, dass erst beim zweiten Wurf eine 6 fällt. _(Bild: Baumdiagramm: 6 1⁄6 → [6 1⁄6, keine 6 5⁄6], keine 6 5⁄6 → [6 1⁄6, keine 6 5⁄6], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄36**. Typische Fehler: 1⁄36 (sach-frage-verfehlt), 1⁄6 (sach-schritt-vergessen), 1 (pfad-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 10 Lose, davon 3 Gewinne. / Drei Lose werden ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für drei Gewinne. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄120**. Typische Fehler: 27⁄1000 (ohne-zuruecklegen-gleich), 3⁄5 (pfad-addiert).
+- `04` AFB III · _Argumentieren_ · In einem Kiste liegen 4 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Lina rechnet: P(RR) = 4⁄5 · 4⁄5 = 16⁄25 / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 3⁄5.
+  - ☐ Stimmt nicht. Richtig ist 7⁄5.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und einige blaue Kugeln. / Zwei Kugeln werden ohne Zurücklegen gezogen. / Die Wahrscheinlichkeit für zweimal Rot ist 1⁄6. / Wie viele blaue Kugeln liegen im Beutel? Lösung: **2**. Typische Fehler: 4 (sach-schritt-vergessen), 3 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für drei Elfmeter. / Ein Treffer gelingt mit der Wahrscheinlichkeit 0,6. / Kontrollwert: P(drei Treffer) = ▢ Lösung: a = **0,216**
+
+## 9.8.2-P2: Ich kann die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden mit der Summenregel berechnen.
+
+Grundlage, die F übt: Am fertigen Baum die markierten Pfade finden und ihre Wahrscheinlichkeiten addieren
+
+Baut auf: 9.8.2-P1 (Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.), 7.8.3-N1 (Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.), 6.2.2-U2 (Ich kann zu ungleichnamigen Brüchen einen gemeinsamen Nenner finden und sie dann addieren und subtrahieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu einem Ereignis gehören oft mehrere Pfade. Rechne jeden Pfad aus. Addiere dann. *Beispiel:* Glücksrad mit Rot, Blau und Gelb. Einmal Rot und einmal Blau: RB und BR. 1⁄9 + 1⁄9 = 2⁄9. *Lösungsschritt:* Suche alle passenden Pfade. Addiere ihre Wahrscheinlichkeiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Die Pfade für „genau einmal Kopf“ sind markiert. / Bestimme die Wahrscheinlichkeit für genau einmal Kopf. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende, Werte K-K 1⁄4, K-Z 1⁄4, Z-K 1⁄4, Z-Z 1⁄4, markiert K-Z, Z-K)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄4 (sach-schritt-vergessen), 1⁄16 (pfade-multipliziert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Zu „genau einmal Kopf“ gehören zwei Pfade. / Rechne. / 1⁄4 + 1⁄4 = ▢⁄4 / Gekürzt ist das ▢⁄2. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende, Werte K-K 1⁄4, K-Z 1⁄4, Z-K 1⁄4, Z-Z 1⁄4, markiert K-Z, Z-K)_ Lösung: a = **2**, b = **1**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat die Farben rot, blau und grün. / Es wird zweimal gedreht. / Wie viele Pfade gehören zu „zweimal die gleiche Farbe“? _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], B 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], G 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], Ergebnisse am Ende)_ Lösung: **3**. Typische Fehler: 1 (sach-schritt-vergessen), 9 (sach-frage-verfehlt), 6 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Das Ereignis heißt „mindestens einmal Kopf“. / Welcher Pfad gehört nicht dazu? _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_
+  - ☐ KK
+  - ☐ KZ
+  - ☑ ZZ
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 3 gleich große Felder: rot, blau und grün. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], B 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], G 1⁄3 → [R 1⁄3, B 1⁄3, G 1⁄3], Ergebnisse am Ende, markiert R-R, B-B, G-G)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 1⁄9 (sach-schritt-vergessen), 1⁄729 (pfade-multipliziert), 1 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 2 gleich große Felder mit den Zahlen 1 und 2. / Es wird zweimal gedreht. / Die beiden Zahlen werden addiert. / Bestimme die Wahrscheinlichkeit für die Summe 3. _(Bild: Baumdiagramm: 1 1⁄2 → [1 1⁄2, 2 1⁄2], 2 1⁄2 → [1 1⁄2, 2 1⁄2], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄4 (sach-schritt-vergessen), 1⁄16 (pfade-multipliziert), 3⁄4 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Summenregel: Gehören mehrere Pfade zu einem Ereignis, addiere ihre Wahrscheinlichkeiten. *Beispiel:* P(RB) = 6⁄25 und P(BR) = 6⁄25. Verschiedene Farben: 6⁄25 + 6⁄25 = 12⁄25. *Lösungsschritt:* Rechne jeden Pfad mit der Produktregel aus. Addiere dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄7 → [R 1⁄7, B 6⁄7], B 6⁄7 → [R 1⁄7, B 6⁄7], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **37⁄49**. Typische Fehler: 1⁄49 (sach-schritt-vergessen), 36⁄2401 (pfade-multipliziert), 1⁄7 (pfad-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Schale liegen 7 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Rechne die Wahrscheinlichkeit für verschiedene Farben. / P(RB) + P(BR) = ▢⁄64 + ▢⁄64 = ▢⁄64 _(Bild: Baumdiagramm: R 7⁄8 → [R 7⁄8, B 1⁄8], B 1⁄8 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ Lösung: a = **7**, b = **7**, c = **14**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄16 (sach-schritt-vergessen), 9⁄256 (pfade-multipliziert), 1 (pfad-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder: 3 rote und 1 blaues. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für genau einmal Blau. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄4 → [R 3⁄4, B 1⁄4], B 1⁄4 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄16 (sach-schritt-vergessen), 9⁄256 (pfade-multipliziert), 1⁄2 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Schale liegen 5 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Welche Rechnung gehört zu „zwei verschiedene Farben“? _(Bild: Baumdiagramm: R 5⁄6 → [R 5⁄6, B 1⁄6], B 1⁄6 → [R 5⁄6, B 1⁄6], Ergebnisse am Ende)_
+  - ☑ 5⁄6 · 1⁄6 + 1⁄6 · 5⁄6
+  - ☐ 5⁄6 + 1⁄6
+  - ☐ 5⁄6 · 1⁄6
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 2 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Jonas rechnet für zweimal die gleiche Farbe: 4⁄64 · 36⁄64 = 144⁄4096 / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 1⁄16.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 5⁄8.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche alle Pfade des Ereignisses. Rechne jeden Pfad mit der Produktregel und addiere sie mit der Summenregel. *Lösungsschritt:* Schreibe die Pfade untereinander, daneben ihre Wahrscheinlichkeit.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄5, B 4⁄5], B 2⁄3 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 5⁄9 (ohne-zuruecklegen-gleich), 1⁄15 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird dreimal geworfen. / Bestimme die Wahrscheinlichkeit für genau zweimal Zahl. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2]], Z 1⁄2 → [K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 1⁄8 (sach-schritt-vergessen), 1⁄4 (sach-frage-verfehlt), 1⁄2 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali trifft beim Freiwurf mit der Wahrscheinlichkeit 0,6. / Ali wirft zweimal. / Wie groß ist die Wahrscheinlichkeit für genau einen Treffer? / Gib das Ergebnis als Dezimalzahl an. _(Bild: Baumdiagramm: T 0,6 → [T 0,6, D 0,4], D 0,4 → [T 0,6, D 0,4], Ergebnisse am Ende)_ Lösung: **0,48**. Typische Fehler: 0,24 (sach-schritt-vergessen), 0,058 (pfade-multipliziert), 1 (pfad-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · An einer Ampel ist es mit 70 % Wahrscheinlichkeit grün. / Auf dem Weg kommen zwei solche Ampeln. / Wie groß ist die Wahrscheinlichkeit, dass genau eine grün ist? / Gib das Ergebnis in Prozent an. Lösung: **42 %**. Typische Fehler: 21 (sach-schritt-vergessen), 0,42 (prozent-dezimal-stelle), 100 (pfad-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Glücksrad zeigt Rot mit der Wahrscheinlichkeit 0,8. / Es wird zweimal gedreht. / Ergänze die Tabelle. _(Bild: Baumdiagramm: R 0,8 → [R 0,8, B 0,2], B 0,2 → [R 0,8, B 0,2], Ergebnisse am Ende)_ 
+
+  | Pfad | Wahrscheinlichkeit |
+  |---|---|
+  | RR | **0,64** |
+  | RB | **0,16** |
+  | BR | **0,16** |
+  | BB | **0,04** |
+  | verschiedene Farben | **0,32** |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm mit allen Pfaden. / Ein Glücksrad zeigt Rot mit der Wahrscheinlichkeit 1⁄4, sonst Blau. / Es wird zweimal gedreht. / Kontrollwert: P(verschiedene Farben) = ▢⁄16 Lösung: a = **6**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Ereignis besteht aus allen passenden Pfaden. Produktregel für jeden Pfad, Summenregel für das Ereignis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Drei Kugeln werden ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für genau zwei rote Kugeln. _(Bild: Baumdiagramm: R 3⁄5 → [R 1⁄2 → [R 1⁄3, B 2⁄3], B 1⁄2 → [R 2⁄3, B 1⁄3]], B 2⁄5 → [R 3⁄4 → [R 2⁄3, B 1⁄3], B 1⁄4 → [R 1]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 1⁄5 (sach-schritt-vergessen), 54⁄125 (ohne-zuruecklegen-gleich).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad wird zweimal gedreht. / Die Wahrscheinlichkeit für zweimal Rot ist 0,49. / Es gibt nur Rot und Blau. / Wie groß ist die Wahrscheinlichkeit für zwei verschiedene Farben? Lösung: **0,42**. Typische Fehler: 0,21 (sach-schritt-vergessen), 0,51 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird dreimal geworfen. / Wie groß ist die Wahrscheinlichkeit für genau eine 6? / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **34,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 11,6 (sach-schritt-vergessen), 50 (pfad-addiert), 0,5 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad zeigt Rot mit der Wahrscheinlichkeit 3⁄4, sonst Blau. / Es wird zweimal gedreht. / Anna gewinnt bei zweimal der gleichen Farbe, Ben bei zwei verschiedenen Farben. / Ist das Spiel fair?
+  - ☐ Fair. Es gibt für jeden zwei Pfade.
+  - ☐ Fair. Beide haben die Wahrscheinlichkeit 1⁄2.
+  - ☐ Nicht fair. Ben ist im Vorteil.
+  - ☑ Nicht fair. Anna ist im Vorteil.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Der verkürzte Baum unterscheidet nur „6“ und „keine 6“. / Bestimme die Wahrscheinlichkeit für höchstens eine 6. _(Bild: Baumdiagramm: 6 1⁄6 → [6 1⁄6, keine 6 5⁄6], keine 6 5⁄6 → [6 1⁄6, keine 6 5⁄6], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **35⁄36**. Typische Fehler: 25⁄36 (sach-schritt-vergessen), 5⁄18 (sach-schritt-vergessen), 1⁄36 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne den verkürzten Baum für drei Würfe mit einem Würfel. / Unterscheide nur „6“ und „keine 6“. / Kontrollwert: P(genau zwei Sechsen) = ▢⁄216 Lösung: a = **15**
+
+## 9.8.3-N1: Ich kann das Gegenereignis formulieren und seine Wahrscheinlichkeit mit 1 − P(A) berechnen.
+
+Grundlage, die F übt: Beim Würfel oder Glücksrad die übrigen Ergebnisse nennen und 1 minus den Bruch rechnen
+
+Baut auf: 7.8.3-N1 (Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.), 9.8.2-P1 (Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Gegenereignis sind alle anderen Ergebnisse. Seine Wahrscheinlichkeit ist 1 minus die Wahrscheinlichkeit des Ereignisses. *Beispiel:* Eine 6: 1⁄6. Keine 6: 1 − 1⁄6 = 5⁄6. *Lösungsschritt:* Schreibe 1 als Bruch mit demselben Nenner. Ziehe dann ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Das Ereignis heißt „eine 6“. / Was ist das Gegenereignis? _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☑ keine 6
+  - ☐ eine 1
+  - ☐ eine gerade Zahl
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 8 gleich große Felder. / 1 Feld ist rot. / Die Wahrscheinlichkeit für Rot ist 1⁄8. / Bestimme die Wahrscheinlichkeit für „nicht Rot“. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, blau, blau, blau, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄8**. Typische Fehler: 1⁄8 (sach-frage-verfehlt), 7 (guenstig-durch-unguenstig).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Die Wahrscheinlichkeit für eine 6 ist 1⁄6. / Ergänze. / Die Wahrscheinlichkeit für keine 6 ist 1 − 1⁄6 = ▢⁄6. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: a = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote, 4 blaue und 3 grüne Kugeln. / Eine Kugel wird gezogen. / Bestimme die Wahrscheinlichkeit für „nicht Blau“. _(Bild: Beutel mit 9 Kugeln: rot, rot, blau, blau, blau, blau, grün, grün, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄9**. Typische Fehler: 4⁄9 (sach-frage-verfehlt), 5⁄4 (guenstig-durch-unguenstig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Ordne jedem Ereignis sein Gegenereignis zu. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: gerade Zahl → ungerade Zahl, eine 6 → keine 6, kleiner als 3 → mindestens 3
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 8 gleich große Felder mit den Zahlen 1 bis 8. / Bestimme die Wahrscheinlichkeit für „keine Zahl größer als 7“. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄8**. Typische Fehler: 1⁄8 (sach-frage-verfehlt), 7 (guenstig-durch-unguenstig).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ereignis und Gegenereignis zusammen sind sicher: P(A) + P(Gegenereignis) = 1. *Beispiel:* P(A) = 3⁄10. Gegenereignis: 1 − 3⁄10 = 7⁄10. *Lösungsschritt:* Formuliere zuerst, welche Ergebnisse übrig bleiben. Rechne dann 1 minus P(A).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Das Ereignis A heißt „mindestens 3“. / Was ist das Gegenereignis? _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☐ genau 3
+  - ☑ höchstens 2
+  - ☐ höchstens 3
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Ereignis A gilt P(A) = 3⁄10. / Bestimme die Wahrscheinlichkeit des Gegenereignisses. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄10**. Typische Fehler: 3⁄10 (sach-frage-verfehlt), 7⁄3 (guenstig-durch-unguenstig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 300 Lose. / 45 Lose sind Gewinne. / Die anderen Lose sind Nieten. / Bestimme die Wahrscheinlichkeit für eine Niete. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **17⁄20**. Typische Fehler: 3⁄20 (sach-frage-verfehlt), 17⁄3 (guenstig-durch-unguenstig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 7 gleich große Felder, davon 4 rote. / P(Rot) = 4⁄7 / P(nicht Rot) = 1 − 4⁄7 = ▢⁄7 _(Bild: Glücksrad mit 7 gleich großen Feldern: rot, rot, rot, rot, blau, blau, blau)_ Lösung: a = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Ordne jedem Ereignis sein Gegenereignis zu. Lösung: zweimal Kopf → mindestens einmal Zahl, keinmal Kopf → mindestens einmal Kopf, genau einmal Kopf → zweimal das Gleiche
+- `06` AFB III · _Argumentieren_ · Ein Würfel wird geworfen. / Lena sagt: „Das Gegenereignis zu ‚gerade Zahl‘ ist ‚eine 1‘.“ / Beurteile die Aussage. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☐ Stimmt nicht. / Das Gegenereignis ist „keine 2“.
+  - ☑ Stimmt nicht. / Das Gegenereignis ist „ungerade Zahl“.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ā ist das Gegenereignis von A: alle Ergebnisse, die nicht zu A gehören. P(Ā) = 1 − P(A). *Lösungsschritt:* Prüfe: Jedes Ergebnis gehört entweder zu A oder zu Ā.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Für ein Ereignis A gilt P(A) = 0,62. / Bestimme P(Ā). Lösung: **0,38**. Typische Fehler: 0,62 (sach-frage-verfehlt), 1,62 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Wetterbericht sagt für morgen 45 % Regen voraus. / Wie groß ist die Wahrscheinlichkeit, dass es nicht regnet? Lösung: **55 %**. Typische Fehler: 45 (sach-frage-verfehlt), 0,55 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / A heißt „mindestens einmal Kopf“. / Was ist Ā?
+  - ☐ genau einmal Zahl
+  - ☐ zweimal Kopf
+  - ☑ zweimal Zahl
+  - ☐ höchstens einmal Kopf
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Ein Pasch heißt: Beide Würfel zeigen dieselbe Zahl. / Bestimme die Wahrscheinlichkeit für „kein Pasch“. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄6**. Typische Fehler: 1⁄6 (sach-frage-verfehlt), 5⁄36 (sach-frage-verfehlt), 5 (guenstig-durch-unguenstig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Ist P(A) = 0,3, dann ist P(Ā) = 0,7.
+  - ☐ Das Gegenereignis von „höchstens 2“ ist „mindestens 2“.
+  - ☑ P(A) + P(Ā) = 1
+  - ☐ P(Ā) ist immer kleiner als P(A).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes Feld mit 90°. / Der Rest ist blau. / Bestimme P(nicht Rot) als Dezimalzahl. _(Bild: Glücksrad mit 2 verschieden großen Feldern: rot (90°), blau (270°))_ Lösung: **0,75**. Typische Fehler: 0,25 (sach-frage-verfehlt), 2,7 (prozent-dezimal-stelle).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wenn das Ereignis viele Ergebnisse hat, ist das Gegenereignis oft kürzer. Rechne P(A) = 1 − P(Ā).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Bestimme die Wahrscheinlichkeit für die Augensumme mindestens 4. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **11⁄12**. Typische Fehler: 1⁄12 (sach-frage-verfehlt), 11 (guenstig-durch-unguenstig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Würfeln ist A = {2; 3; 5}. / Wähle Ā.
+  - ☑ {1; 4; 6}
+  - ☐ {1; 4}
+  - ☐ {4; 6}
+  - ☐ {1; 2; 3; 4; 5; 6}
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes Feld mit 45°, ein blaues mit 135° und ein grünes mit 180°. / Bestimme P(nicht Grün). _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (45°), blau (135°), grün (180°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1 (guenstig-durch-unguenstig).
+- `04` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Gesucht ist P(Augensumme mindestens 3). / Warum rechnet man hier mit dem Gegenereignis?
+  - ☐ Weil die Wahrscheinlichkeit immer 1⁄2 ist.
+  - ☑ Nur ein Ergebnis gehört nicht dazu: (1|1). Also 1 − 1⁄36.
+  - ☐ Weil man das Ereignis nicht ausrechnen kann.
+  - ☐ Das Gegenereignis ist „Augensumme höchstens 3“.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Burgfest hat eine Losbude 500 Lose. / Die Wahrscheinlichkeit für eine Niete ist 96 %. / Wie viele Gewinne gibt es? Lösung: **20**. Typische Fehler: 480 (sach-frage-verfehlt), 4 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Basketballer wirft dreimal auf den Korb. / A heißt „höchstens zwei Treffer“. / Was ist Ā?
+  - ☐ mindestens zwei Treffer
+  - ☑ genau drei Treffer
+  - ☐ höchstens ein Treffer
+  - ☐ keinen Treffer
+
+## 9.8.3-N2: Ich kann die Wahrscheinlichkeit für „mindestens einmal“ über das Gegenereignis „keinmal“ berechnen.
+
+Grundlage, die F übt: Im fertigen Baum den Pfad „keinmal“ finden und seine Wahrscheinlichkeit von 1 abziehen
+
+Baut auf: 9.8.3-N1 (Ich kann das Gegenereignis formulieren und seine Wahrscheinlichkeit mit 1 − P(A) berechnen.), 9.8.2-P2 (Ich kann die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden mit der Summenregel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* „Mindestens einmal“ ist das Gegenteil von „keinmal“. Rechne 1 minus die Wahrscheinlichkeit für keinmal. *Beispiel:* Glücksrad mit 3 gleichen Feldern, mindestens einmal Rot: Keinmal Rot hat 4⁄9. 1 − 4⁄9 = 5⁄9. *Lösungsschritt:* Suche den Pfad für „keinmal“. Ziehe seine Wahrscheinlichkeit von 1 ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Der Pfad ZZ ist markiert. / Bestimme die Wahrscheinlichkeit für mindestens einmal Kopf. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende, Werte K-K 1⁄4, K-Z 1⁄4, Z-K 1⁄4, Z-Z 1⁄4, markiert Z-Z)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄4**. Typische Fehler: 1⁄4 (sach-frage-verfehlt), 1 (mindestens-n-mal-p), 1⁄2 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Keinmal Kopf heißt: zweimal Zahl. / Rechne. / Mindestens einmal Kopf: 1 − 1⁄4 = ▢⁄4 _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_ Lösung: a = **3**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Das Ereignis heißt „mindestens einmal Kopf“. / Was ist das Gegenereignis? _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_
+  - ☑ zweimal Zahl
+  - ☐ genau einmal Kopf
+  - ☐ zweimal Kopf
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 3 gleich große Felder: 1 rotes und 2 blaue. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für mindestens einmal Rot. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 2⁄3], B 2⁄3 → [R 1⁄3, B 2⁄3], Ergebnisse am Ende, markiert B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄9**. Typische Fehler: 4⁄9 (sach-frage-verfehlt), 2⁄3 (mindestens-n-mal-p), 1⁄9 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Wie viele Pfade gehören zu „mindestens einmal Kopf“? _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_ Lösung: **3**. Typische Fehler: 1 (sach-frage-verfehlt), 2 (sach-schritt-vergessen), 4 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder: 1 blaues und 3 rote. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für mindestens einmal Blau. _(Bild: Baumdiagramm: B 1⁄4 → [B 1⁄4, R 3⁄4], R 3⁄4 → [B 1⁄4, R 3⁄4], Ergebnisse am Ende, markiert R-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄16**. Typische Fehler: 9⁄16 (sach-frage-verfehlt), 1⁄2 (mindestens-n-mal-p), 1⁄16 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* P(mindestens einmal) = 1 − P(keinmal). „Keinmal“ ist ein einziger Pfad. *Beispiel:* Mindestens eine 6 bei zwei Würfen: 1 − 5⁄6 · 5⁄6 = 1 − 25⁄36 = 11⁄36. *Lösungsschritt:* Rechne zuerst P(keinmal) mit der Produktregel. Ziehe es von 1 ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote Kugel und 3 blaue Kugeln. / Zwei Kugeln werden mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für mindestens einmal Rot. _(Bild: Beutel mit 4 Kugeln: rot, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄16**. Typische Fehler: 9⁄16 (sach-frage-verfehlt), 1⁄2 (mindestens-n-mal-p), 1⁄16 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder: 1 rote und 3 blaue. / Es wird zweimal gedreht. / P(keinmal Rot) = 3⁄4 · 3⁄4 = ▢⁄16 / P(mindestens einmal Rot) = 1 − ▢⁄16 = ▢⁄16 _(Bild: Glücksrad mit 4 gleich großen Feldern: blau, blau, blau, rot)_ Lösung: a = **9**, b = **9**, c = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Bestimme die Wahrscheinlichkeit für mindestens eine 6. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **11⁄36**. Typische Fehler: 1⁄3 (mindestens-n-mal-p), 25⁄36 (sach-frage-verfehlt), 1⁄36 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Welche Rechnung gehört zu „mindestens eine 6“?
+  - ☐ 1⁄6 · 1⁄6
+  - ☑ 1 − 5⁄6 · 5⁄6
+  - ☐ 1⁄6 + 1⁄6
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Test hat 2 Fragen mit je 3 Antworten. / Genau eine Antwort ist jeweils richtig. / Elif rät bei beiden Fragen. / Bestimme die Wahrscheinlichkeit für mindestens eine richtige Antwort. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄9**. Typische Fehler: 2⁄3 (mindestens-n-mal-p), 4⁄9 (sach-frage-verfehlt), 1⁄9 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Würfel wird zweimal geworfen. / Ali rechnet: P(mindestens eine 6) = 1⁄6 + 1⁄6 = 1⁄3 / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 25⁄36.
+  - ☑ Stimmt nicht. / Richtig ist 11⁄36.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* P(mindestens einmal) = 1 − P(keinmal). P(keinmal) ist das Produkt der Wahrscheinlichkeiten für „nicht“ auf jeder Stufe. *Lösungsschritt:* Schreibe zuerst P(keinmal) als Produkt auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird dreimal geworfen. / Bestimme die Wahrscheinlichkeit für mindestens eine 6. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **91⁄216**. Typische Fehler: 1⁄2 (mindestens-n-mal-p), 125⁄216 (sach-frage-verfehlt), 1⁄216 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Mia trifft beim Elfmeter mit der Wahrscheinlichkeit 0,8. / Mia schießt dreimal. / Wie groß ist die Wahrscheinlichkeit für mindestens einen Treffer? / Gib das Ergebnis als Dezimalzahl an. Lösung: **0,992**. Typische Fehler: 0,008 (sach-frage-verfehlt), 2,4 (mindestens-n-mal-p), 0,512 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Ampel ist es mit 30 % Wahrscheinlichkeit rot. / Auf dem Weg kommen zwei solche Ampeln. / Wie groß ist die Wahrscheinlichkeit für mindestens eine rote Ampel? / Gib das Ergebnis in Prozent an. Lösung: **51 %**. Typische Fehler: 60 (mindestens-n-mal-p), 49 (sach-frage-verfehlt), 9 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad zeigt Gold mit der Wahrscheinlichkeit 0,8. / Es wird dreimal gedreht. / P(keinmal Gold) = 0,2 · 0,2 · 0,2 = ▢ / P(mindestens einmal Gold) = ▢ Lösung: a = **0,008**, b = **0,992**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Maschine stellt mit 10 % Wahrscheinlichkeit ein fehlerhaftes Teil her. / Zwei Teile werden geprüft. / Wie groß ist die Wahrscheinlichkeit für mindestens ein fehlerhaftes Teil? / Gib das Ergebnis in Prozent an. Lösung: **19 %**. Typische Fehler: 20 (mindestens-n-mal-p), 1 (sach-schritt-vergessen), 81 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne den verkürzten Baum für zwei Würfe mit einem Würfel. / Unterscheide „6“ und „keine 6“. / Kontrollwert: P(mindestens eine 6) = ▢⁄36 Lösung: a = **11**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* P(mindestens einmal) = 1 − P(keinmal). Die Summe n · p ist keine Wahrscheinlichkeit: Sie kann größer als 1 werden.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird viermal geworfen. / Wie groß ist die Wahrscheinlichkeit für mindestens eine 6? / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **51,8 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 66,7 (mindestens-n-mal-p), 48,2 (sach-frage-verfehlt), 0,1 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Test hat 5 Fragen mit je 4 Antworten. / Ida rät bei allen Fragen. / Wie groß ist die Wahrscheinlichkeit für mindestens eine richtige Antwort? / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **76,3 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 125 (mindestens-n-mal-p), 23,7 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Nach fünf Würfen ohne 6 kommt bestimmt eine 6.
+  - ☐ Bei 6 Würfen fällt sicher eine 6.
+  - ☑ P(mindestens eine 6 bei 6 Würfen) ist kleiner als 1.
+  - ☐ P(mindestens eine 6 bei 2 Würfen) = 2⁄6
+  - ☑ Bei 7 Würfen wäre n · p = 7⁄6, also mehr als 1.
+- `04` AFB III · _Argumentieren_ · Ein Würfel wird sechsmal geworfen. / Noah sagt: „Bei 6 Würfen fällt sicher eine 6, denn 6 · 1⁄6 = 1.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Die Wahrscheinlichkeit ist 1⁄6.
+  - ☐ Stimmt nicht. Die Wahrscheinlichkeit ist 6⁄36.
+  - ☑ Stimmt nicht. Die Wahrscheinlichkeit ist nur etwa 66,5 %.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ali trifft beim Elfmeter mit der Wahrscheinlichkeit 0,85. / Ali schießt 3-mal. / Wie groß ist die Wahrscheinlichkeit, dass Ali mindestens einmal nicht trifft? / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **38,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 45 (mindestens-n-mal-p), 61,4 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne den verkürzten Baum für vier Würfe mit einem Würfel. / Rechne P(keine 6) und P(mindestens eine 6). / Kontrollwert: P(keine 6) = ▢⁄1296 Lösung: a = **625**
+
+## 9.8.4-S1: Ich kann Wahrscheinlichkeiten aus relativen Häufigkeiten schätzen und Versuchsreihen beurteilen.
+
+Grundlage, die F übt: Aus einer Tabelle Anzahl und Gesamtzahl ablesen und als Bruch schreiben
+
+Baut auf: 7.8.1-Z2 (Ich kann Versuchsreihen auswerten und die relative Häufigkeit als Schätzwert für die Wahrscheinlichkeit nutzen.), 6.8.4-H2 (Ich kann relative Häufigkeiten als Bruch, Dezimalzahl und in Prozent angeben und vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die relative Häufigkeit ist Anzahl durch alle Versuche. Sie ist ein Schätzwert für die Wahrscheinlichkeit. *Beispiel:* 15-mal Kopf bei 60 Würfen: 15⁄60 = 1⁄4. *Lösungsschritt:* Suche die Anzahl in der Tabelle. Teile durch die Zahl aller Versuche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Reißzwecke wird 30-mal geworfen. / Die Tabelle zeigt das Ergebnis. / Schätze die Wahrscheinlichkeit für „Kopf“. / Gib einen gekürzten Bruch an. _(Tabelle: Ergebnis | Anzahl / Kopf | 12 / Seite | 18)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄5**. Typische Fehler: 2⁄3 (guenstig-durch-unguenstig), 3⁄5 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kronkorken wird 40-mal geworfen. / Er liegt 12-mal auf dem Rücken. / Ergänze die relative Häufigkeit. / 12⁄40 = ▢⁄10 _(Tabelle: Ergebnis | Anzahl / Rücken | 12 / Seite | 28)_ Lösung: a = **3**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Würfel wird 60-mal geworfen. / Das Diagramm zeigt, wie oft jede Zahl fällt. / Bestimme die relative Häufigkeit der 6. / Gib einen gekürzten Bruch an. _(Bild: Säulendiagramm „60 Würfe“; Achse 0 bis 15, Linien alle 5, beschriftet alle 5; 1 9, 2 11, 3 10, 4 8, 5 10, 6 12)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 2 (sach-frage-verfehlt), 1⁄6 (haeufigkeit-gleich-wahrscheinlichkeit).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Drei Kinder werfen denselben Kronkorken. / Wer hat den besten Schätzwert für „Rücken“? _(Tabelle: Kind | Würfe | Rücken / Ali | 200 | 80 / Tom | 20 | 8 / Mia | 50 | 20)_
+  - ☑ Ali
+  - ☐ Tom
+  - ☐ Mia
+- `05` AFB II · _Argumentieren_ · Eine Münze wird 10-mal geworfen. / Sie zeigt 7-mal Kopf. / Mia sagt: „Die Wahrscheinlichkeit für Kopf ist genau 7⁄10.“ / Stimmt das? _(Tabelle: Ergebnis | Anzahl / Kopf | 7 / Zahl | 3)_
+  - ☑ Nein. / 7⁄10 ist nur ein Schätzwert.
+  - ☐ Nein. / Sie ist 7⁄3.
+  - ☐ Ja. / Das sagt die Tabelle.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad wird 100-mal gedreht. / Welches Feld ist vermutlich am größten? _(Tabelle: Feld | Anzahl / rot | 50 / gelb | 25 / blau | 25)_
+  - ☑ rot
+  - ☐ blau
+  - ☐ gelb
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Je mehr Versuche, desto besser schätzt die relative Häufigkeit die Wahrscheinlichkeit. Das ist das Gesetz der großen Zahlen. *Beispiel:* 120-mal Seite bei 300 Würfen: 120⁄300 = 2⁄5 = 0,4. *Lösungsschritt:* Teile die Anzahl durch alle Versuche. Kürze danach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Legostein wird 200-mal geworfen. / Er kann auf drei Arten landen. / Schätze die Wahrscheinlichkeit für „Seite“. / Kürze vollständig. _(Tabelle: Lage | Anzahl / Noppen oben | 60 / Seite | 100 / Noppen unten | 40)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1 (guenstig-durch-unguenstig), 3⁄10 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kreisel wird 50-mal gedreht. / Ergänze die relativen Häufigkeiten als Dezimalzahl. _(Tabelle: Feld | Anzahl / A | 15 / B | 20 / C | 15)_ 
+
+  | Feld | Anzahl | relative Häufigkeit |
+  |---|---|---|
+  | A | 15 | **0,3** |
+  | B | 20 | **0,4** |
+  | C | 15 | **0,3** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird oft geworfen. / Die Tabelle zeigt die relative Häufigkeit der 6. / Welcher Wert ist der beste Schätzwert für P(6)? _(Tabelle: Würfe | relative Häufigkeit der 6 / 10 | 0,1 / 100 | 0,3 / 1000 | 0,17)_
+  - ☑ 0,17
+  - ☐ 0,1
+  - ☐ 0,3
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Glücksrad wird 120-mal gedreht. / Schätze die Wahrscheinlichkeit für Grün. / Kürze vollständig. _(Bild: Säulendiagramm „120 Drehungen“; Achse 0 bis 50, Linien alle 10, beschriftet alle 10; Rot 18, Blau 30, Gelb 24, Grün 48)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄5**. Typische Fehler: 2⁄3 (guenstig-durch-unguenstig), 1⁄4 (haeufigkeit-gleich-wahrscheinlichkeit).
+- `05` AFB II · _Argumentieren_ · Eine Münze zeigt 4-mal hintereinander Zahl. / Tom sagt: „Jetzt kommt sicher Kopf.“ / Beurteile die Aussage. _(Tabelle: Wurf | 1 | 2 | 3 | 4 / Ergebnis | Zahl | Zahl | Zahl | Zahl)_
+  - ☑ Stimmt nicht. / P(Kopf) bleibt 1⁄2.
+  - ☐ Stimmt nicht. / Jetzt kommt sicher wieder Zahl.
+  - ☐ Stimmt. / Kopf ist jetzt dran.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mia und Tom werfen denselben Kronkorken. / Fasse beide Versuchsreihen zusammen. / Schätze damit die Wahrscheinlichkeit für „Rücken“. / Kürze vollständig. _(Tabelle: Kind | Würfe | Rücken / Mia | 20 | 12 / Tom | 180 | 108)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Relative Häufigkeit = Anzahl : Anzahl aller Versuche. Bei vielen Versuchen ist sie ein guter Schätzwert für die Wahrscheinlichkeit. *Lösungsschritt:* Erwartete Anzahl = geschätzte Wahrscheinlichkeit · Anzahl der Versuche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Reißzwecke wird 300-mal geworfen. / Sie landet 87-mal auf dem Kopf. / Schätze P(Kopf) in Prozent. _(Tabelle: Ergebnis | Anzahl / Kopf | 87 / Seite | 213)_ Lösung: **29 %**. Typische Fehler: 0,29 (prozent-dezimal-stelle), 40,845 (guenstig-durch-unguenstig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel A und B werden je 600-mal geworfen. / Die Tabelle zeigt, wie oft die 6 fällt. / Welcher Würfel ist vermutlich gezinkt? _(Tabelle: Würfel | Würfe | Sechsen / A | 600 | 130 / B | 600 | 98)_
+  - ☐ Würfel B: Die 6 fällt weniger als 100-mal.
+  - ☐ Beide: Keiner zeigt genau 100-mal die 6.
+  - ☑ Würfel A: Die 6 fällt deutlich öfter als 100-mal.
+  - ☐ Keiner: 600 Würfe sagen nichts.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Nach drei Nieten kommt bestimmt ein Gewinn.
+  - ☑ Je mehr Würfe, desto verlässlicher ist der Schätzwert.
+  - ☑ Eine relative Häufigkeit von 0,2 heißt: 20 % der Versuche.
+  - ☐ Nach 1000 Würfen ist die relative Häufigkeit genau die Wahrscheinlichkeit.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Würfel wird 300-mal geworfen. / Bestimme die relative Häufigkeit der 6 als Dezimalzahl. _(Bild: Säulendiagramm „300 Würfe“; Achse 0 bis 60, Linien alle 10, beschriftet alle 10; 1 50, 2 46, 3 54, 4 48, 5 57, 6 45)_ Lösung: **0,15**. Typische Fehler: 0,45 (prozent-dezimal-stelle), 0,167 (haeufigkeit-gleich-wahrscheinlichkeit).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für einen Kronkorken schätzt man P(Rücken) = 0,15. / Er wird 600-mal geworfen. / Wie oft landet er ungefähr auf dem Rücken? Lösung: **90**. Typische Fehler: 4000 (hochrechnen-vertauscht), 510 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Lea wirft eine Münze 20-mal und erhält 7-mal Kopf. / Tim wirft dieselbe Münze 500-mal und erhält 245-mal Kopf. / Lea sagt: „Die Münze zeigt mit 35 % Kopf.“ / Beurteile die Aussage. _(Tabelle: Kind | Würfe | Kopf / Lea | 20 | 7 / Tim | 500 | 245)_
+  - ☐ Stimmt nicht. Es sind 7 %.
+  - ☐ Stimmt nicht. Nach 20 Würfen muss es genau 50 % sein.
+  - ☐ Stimmt. 35 % ist genau gerechnet.
+  - ☑ Stimmt nicht sicher. 20 Würfe sind wenige. Tims 500 Würfe ergeben 49 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei langen Versuchsreihen nähert sich die relative Häufigkeit der Wahrscheinlichkeit. Kurze Reihen streuen stark.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel wird 380-mal geworfen. / Er bleibt 61-mal auf der Spitze stehen. / Schätze P(Spitze) in Prozent. / Runde auf eine Stelle nach dem Komma. _(Tabelle: Lage | Anzahl / Spitze | 61 / Seite | 319)_ Lösung: **16,1 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 19,1 (guenstig-durch-unguenstig), 0,2 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad wird 250-mal gedreht. / Rot hat die relative Häufigkeit 0,24. / Wie oft kam Rot? Lösung: **60**. Typische Fehler: 1042 (hochrechnen-vertauscht), 24 (relativ-absolut-verwechselt), 190 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Drei Gruppen werfen dieselbe Reißzwecke. / Fasse alle Würfe zusammen. / Schätze P(Kopf) in Prozent. / Runde auf eine Stelle nach dem Komma. _(Tabelle: Gruppe | Würfe | Kopf / 1 | 60 | 15 / 2 | 180 | 44 / 3 | 210 | 51)_ Lösung: **24,4 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 25 (haeufigkeit-gleich-wahrscheinlichkeit).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Was lange nicht kam, kommt jetzt eher.
+  - ☐ Eine relative Häufigkeit von 0 heißt: Das Ereignis ist unmöglich.
+  - ☐ Bei 6000 Würfen fällt die 6 genau 1000-mal.
+  - ☑ Bei 20 Würfen kann die relative Häufigkeit weit von der Wahrscheinlichkeit abweichen.
+  - ☑ Nach fünfmal Rot ist Blau beim Glücksrad nicht wahrscheinlicher.
+- `05` AFB II · _Argumentieren_ · Bei 90 Würfen landet ein Kronkorken 27-mal auf dem Rücken. / Tom rechnet: relative Häufigkeit = 27 : 90 = 0,27 / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 30.
+  - ☐ Stimmt nicht. Richtig ist 3,333.
+  - ☑ Stimmt nicht. Richtig ist 0,3.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Würfel zeigt bei 1200 Würfen 245-mal die 6. / Ist der Würfel vermutlich fair? _(Tabelle: Würfe | Sechsen / 1200 | 245)_
+  - ☐ Ja: Die 6 kommt oft vor, das ist bei jedem Würfel so.
+  - ☐ Das kann man nie sagen, auch nicht nach vielen Würfen.
+  - ☑ Eher nicht: Erwartet sind etwa 200 Sechsen, 245 ist deutlich mehr.
+  - ☐ Nein: Fair wäre genau 200-mal.
+  - ☐ Ja: Fair heißt, die 6 kommt mindestens 200-mal.
+
+## 9.8.4-S2: Ich kann das Ergebnis einer Stichprobe hochrechnen und beurteilen, ob die Stichprobe passt.
+
+Grundlage, die F übt: In einer kleinen Umfrage den Anteil als Bruch ablesen und mit einem Faktor hochrechnen
+
+Baut auf: 9.8.4-S1 (Ich kann Wahrscheinlichkeiten aus relativen Häufigkeiten schätzen und Versuchsreihen beurteilen.), 6.8.1-E2 (Ich kann beurteilen, ob eine Stichprobe passt.), 7.7.4-W1 (Ich kann den Prozentwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Stichprobe ist ein Teil einer Gruppe. Der Anteil ist Anzahl durch alle Befragten. *Beispiel:* 6 von 30 Kindern: 6⁄30 = 1⁄5. *Lösungsschritt:* Zähle alle Befragten. Teile dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Stichprobe werden 25 Kinder befragt. / Welchen Anteil hat „Bus“? / Gib einen gekürzten Bruch an. _(Tabelle: Schulweg | Anzahl / Bus | 12 / Rad | 6 / zu Fuß | 7)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **12⁄25**. Typische Fehler: 12⁄13 (guenstig-durch-unguenstig), 6⁄25 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kinder wurden nach ihrer Pause gefragt. / Wie viele Kinder wurden befragt? _(Bild: Säulendiagramm „Was machst du in der Pause?“; Achse 0 bis 10, Linien alle 2, beschriftet alle 2; Fußball 6, Lesen 9, Spiele 5)_ Lösung: **20**. Typische Fehler: 9 (sach-frage-verfehlt), 3 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · In einer Stichprobe wurden 20 Kinder befragt. / Welcher Anteil spielt Fußball? / Gib einen gekürzten Bruch an. _(Bild: Säulendiagramm „Was machst du in der Pause?“; Achse 0 bis 10, Linien alle 2, beschriftet alle 2; Fußball 10, Lesen 4, Spiele 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1 (guenstig-durch-unguenstig), 1⁄5 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schule hat 600 Kinder. / Nur 40 Kinder werden befragt. / Wie nennt man diese 40 Kinder? _(Tabelle: Kinder an der Schule | befragt / 600 | 40)_
+  - ☐ ein Gegenereignis
+  - ☑ eine Stichprobe
+  - ☐ die ganze Schule
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 20 Kinder werden befragt. / 3 davon essen in der Mensa. / Die Schule hat 200 Kinder. / 200 ist 10-mal so viel wie 20. / Also essen etwa 3 · 10 = ▢ Kinder in der Mensa. _(Tabelle: Mensa | Anzahl / ja | 3 / nein | 17)_ Lösung: a = **30**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Firma prüft 100 Glühbirnen. / 5 Glühbirnen sind kaputt. / Welcher Anteil ist kaputt? / Gib einen gekürzten Bruch an. _(Tabelle: Glühbirne | Anzahl / kaputt | 5 / gut | 95)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄20**. Typische Fehler: 1⁄19 (guenstig-durch-unguenstig), 19⁄20 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hochrechnen: Der Anteil in der Stichprobe gilt ungefähr für die ganze Gruppe. *Beispiel:* 6 von 30 Kindern. Schule mit 900 Kindern: 900 : 30 · 6 = 180. *Lösungsschritt:* Bestimme zuerst den Anteil. Nimm ihn dann von der ganzen Gruppe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 30 Kinder einer Schule werden befragt. / 9 fahren mit dem Rad. / Die Schule hat 450 Kinder. / Rechne hoch: Wie viele fahren etwa mit dem Rad? _(Tabelle: Schulweg | Anzahl / Rad | 9 / anders | 21)_ Lösung: **135**. Typische Fehler: 1500 (hochrechnen-vertauscht), 9 (sach-schritt-vergessen), 315 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Umfrage antworten 75 Jugendliche. / 45 lesen jeden Tag. / Bestimme den Anteil. / Kürze vollständig. _(Tabelle: Antwort | Anzahl / liest täglich | 45 / liest nicht täglich | 30)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄2 (guenstig-durch-unguenstig), 2⁄5 (sach-frage-verfehlt).
+- `03` AFB II · _Argumentieren_ · 12 von 40 befragten Kindern fahren Rad. / Die Schule hat 600 Kinder. / Mia rechnet: 600 · 40 : 12 = 2000 / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 12.
+  - ☑ Stimmt nicht. / Richtig ist 180.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 2 von 40 geprüften Äpfeln sind faul. / Die Lieferung hat 800 Äpfel. / 800 : 40 = ▢ / 2 · ▢ = ▢ faule Äpfel Lösung: a = **20**, b = **20**, c = **40**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ben will wissen, wie Kinder seiner Schule zur Schule kommen. / Welche Stichprobe passt am besten?
+  - ☐ die 20 Kinder im Radfahrclub
+  - ☐ 20 Kinder an der Bushaltestelle
+  - ☑ 20 zufällig gewählte Kinder aus allen Klassen
+- `06` AFB III · _Argumentieren_ · Paul befragt 4 Freunde. / 3 davon mögen Mathe. / Paul sagt: „75 % aller Kinder mögen Mathe.“ / Beurteile die Aussage. _(Tabelle: mag Mathe | Anzahl / ja | 3 / nein | 1)_
+  - ☐ Stimmt nicht. / Es sind 3 %.
+  - ☐ Stimmt. / Die Rechnung ist richtig.
+  - ☑ Stimmt so nicht. / Die Stichprobe ist zu klein und nur aus Freunden.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Anteil in der Stichprobe = Anzahl : Stichprobengröße. Hochrechnen: Anteil · Größe der ganzen Gruppe. Das gilt nur bei einer repräsentativen Stichprobe. *Lösungsschritt:* Prüfe, ob alle Teile der Gruppe in der Stichprobe vorkommen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bei einer Umfrage antworten 900 Personen. / 171 davon treiben täglich Sport. / Gib den Anteil in Prozent an. _(Tabelle: Antwort | Anzahl / täglich Sport | 171 / nicht täglich | 729)_ Lösung: **19 %**. Typische Fehler: 0,19 (prozent-dezimal-stelle), 23,457 (guenstig-durch-unguenstig).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einer repräsentativen Umfrage nutzen 42 % der Jugendlichen täglich ein Tablet. / In der Stadt leben 8500 Jugendliche. / Rechne hoch: Wie viele nutzen etwa täglich ein Tablet? Lösung: **3570**. Typische Fehler: 20238 (hochrechnen-vertauscht), 4930 (sach-frage-verfehlt), 357000 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein will wissen, wie oft Jugendliche der Stadt Sport treiben. / Welche Befragung ist am ehesten repräsentativ?
+  - ☐ Wer auf der Vereinsseite im Internet antwortet
+  - ☐ Alle Mitglieder des Sportvereins
+  - ☑ Zufällig gewählte Jugendliche aus allen Schulen der Stadt
+  - ☐ Besucher im Fitnessstudio
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Firma prüft 300 Schrauben. / 9 sind fehlerhaft. / Gib den Anteil fehlerhafter Schrauben in Prozent an. _(Tabelle: Schraube | Anzahl / fehlerhaft | 9 / in Ordnung | 291)_ Lösung: **3 %**. Typische Fehler: 0,03 (prozent-dezimal-stelle), 9 (relativ-absolut-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Klassen werden befragt, wer ein Haustier hat. / In welcher Klasse ist der Anteil größer? _(Tabelle: Klasse | befragt | Haustier / A | 40 | 18 / B | 50 | 21)_
+  - ☐ Klasse B: Dort wurden mehr Kinder befragt.
+  - ☐ Klasse B: Dort haben mehr Kinder ein Haustier.
+  - ☑ Klasse A: 45 % gegen 42 %
+  - ☐ Beide gleich: Man kann die Klassen nicht vergleichen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: 24 von 80 zufällig befragten Kindern kommen mit dem Bus. / Die Kinder kommen aus allen Klassen. / Rechne für die ganze Schule mit 1120 Kindern hoch. / Schreibe einen Antwortsatz und beurteile die Stichprobe. / Kontrollwert: etwa ▢ Kinder fahren Bus. Lösung: a = **336**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückfangmethode: Der Anteil markierter Tiere im zweiten Fang entspricht dem Anteil im ganzen Teich. Also N ≈ markiert · Fang : markiert im Fang.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bei einer Umfrage antworten 340 Personen. / 53 davon haben kein Smartphone. / Gib den Anteil in Prozent an. / Runde auf eine Stelle nach dem Komma. _(Tabelle: Antwort | Anzahl / kein Smartphone | 53 / Smartphone | 287)_ Lösung: **15,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 18,5 (guenstig-durch-unguenstig), 0,2 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Burgteich werden 50 Fische gefangen, markiert und wieder freigelassen. / Später fängt man 60 Fische, 5 davon sind markiert. / Schätze die Anzahl der Fische im Teich. Lösung: **600**. Typische Fehler: 110 (sach-frage-verfehlt), 3000 (sach-schritt-vergessen), 6 (hochrechnen-vertauscht).
+- `03` AFB II · _Argumentieren_ · Eine Spieleseite fragt im Internet: „Wie viele Stunden spielst du pro Tag?“ / Das Ergebnis: Jugendliche spielen im Schnitt 4 Stunden. / Beurteile die Umfrage.
+  - ☑ Nicht repräsentativ: Auf einer Spieleseite antworten vor allem Vielspieler.
+  - ☐ Repräsentativ: Der Schnitt ist genau gerechnet.
+  - ☐ Repräsentativ: Es haben sicher sehr viele geantwortet.
+  - ☐ Repräsentativ: Im Internet sind alle Jugendlichen.
+  - ☐ Nicht repräsentativ: Eine Umfrage im Internet ist immer falsch.
+- `04` AFB III · _Argumentieren_ · 40 Fische wurden markiert. / Im zweiten Fang sind 4 von 30 Fischen markiert. / Ida rechnet: 4 · 30 : 40 = 3 Fische im Teich. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 70.
+  - ☐ Stimmt nicht. Richtig ist 1200.
+  - ☑ Stimmt nicht. Richtig ist 300.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 72 von 240 befragten Schülerinnen und Schülern fahren mit dem Rad. / Die Stichprobe ist repräsentativ für die 6000 Schülerinnen und Schüler der Stadt. / Wie viele fahren in der Stadt etwa mit dem Rad? Lösung: **1800**. Typische Fehler: 20000 (hochrechnen-vertauscht), 4200 (sach-frage-verfehlt), 72 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: In einem Wald werden 150 Käfer markiert und freigelassen. / Eine Woche später fängt man 60 Käfer, 10 davon sind markiert. / Schätze die Anzahl der Käfer mit der Rückfangmethode. / Nenne zwei Bedingungen, damit die Schätzung gut ist. / Kontrollwert: etwa ▢ Käfer Lösung: a = **900**
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -7051,10 +7651,15 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pyr-dreieck-ganz` | Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2. | Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2. | Du teilst beim Seitendreieck jetzt durch 2. |
 | `pyr-ein-dreieck` | Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle. | Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon. | Du nimmst jetzt alle Seitendreiecke. |
 | `schraegbild-ellipse-kreis` | Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse. | Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch. | Du zeichnest den Kreis im Schrägbild jetzt als Ellipse. |
+| `pfad-addiert` | Addiert die Wahrscheinlichkeiten entlang eines Pfades, statt sie zu multiplizieren (zweimal Rot bei 2⁄5: 2⁄5 + 2⁄5 = 4⁄5). | Entlang eines Pfades wird malgenommen (Produktregel). Das Ergebnis ist kleiner als jeder Ast, denn beide Stufen müssen klappen. | Du nimmst entlang eines Pfades jetzt die Wahrscheinlichkeiten mal. |
+| `pfade-multipliziert` | Multipliziert die Wahrscheinlichkeiten verschiedener Pfade eines Ereignisses, statt sie zu addieren. | Verschiedene Pfade eines Ereignisses werden addiert (Summenregel). Jeder Pfad ist ein eigener Weg zum Ereignis. | Du addierst jetzt die Wahrscheinlichkeiten verschiedener Pfade. |
+| `aeste-nicht-eins` | Ergänzt einen Ast im Baumdiagramm so, dass die Äste an einem Knoten nicht zusammen 1 ergeben. | Von jedem Punkt im Baum gehen alle Möglichkeiten aus. Ihre Wahrscheinlichkeiten ergeben zusammen 1. | Du weißt jetzt: Die Äste an einer Stelle ergeben zusammen 1. |
+| `ohne-zuruecklegen-gleich` | Rechnet beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit denselben Anzahlen wie auf der ersten (oder zählt bei Codes ohne Wiederholung wie mit Wiederholung). | Nach dem ersten Zug fehlt eine Kugel: Zähler und Nenner werden kleiner. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger. | Du zählst jetzt nach jedem Ziehen ohne Zurücklegen eine Kugel weniger. |
+| `zaehlprinzip-addiert` | Addiert die Anzahlen der Möglichkeiten der Stufen, statt sie zu multiplizieren (3 Hosen und 4 T-Shirts gäben 7 Outfits). | Zu jeder Hose passt jedes T-Shirt. Zeichne den Baum: An jedem der 3 Äste hängen 4 Äste, das sind 3 · 4 = 12 Pfade. | Du nimmst die Anzahlen der Stufen jetzt mal und addierst sie nicht. |
+| `mindestens-n-mal-p` | Rechnet „mindestens einmal“ als n · p (bei zwei Würfen 1⁄6 + 1⁄6 = 1⁄3; bei sechs Würfen sei eine 6 sicher). | Die Summe n · p zählt Pfade doppelt und kann größer als 1 werden. Rechne 1 − P(keinmal). | Du rechnest „mindestens einmal“ jetzt mit 1 minus „keinmal“. |
+| `gegenereignis-falsch` | Nennt als Gegenereignis nicht alle übrigen Ergebnisse (zu „mindestens 3“ sei „höchstens 3“ oder „eine 1“ das Gegenereignis). | Ereignis und Gegenereignis teilen alle Ergebnisse auf: Jedes Ergebnis gehört zu genau einem von beiden. | Du nimmst für das Gegenereignis jetzt alle anderen Ergebnisse. |
+| `stichprobe-unpassend` | Hält eine kleine oder einseitig ausgewählte Stichprobe für aussagekräftig (nur Freunde, nur Vereinsmitglieder, wer sich selbst meldet). | Eine Stichprobe soll die ganze Gruppe abbilden: zufällig ausgewählt, aus allen Teilen der Gruppe und nicht zu klein. | Du achtest jetzt darauf: Eine Stichprobe muss zur ganzen Gruppe passen. |
+| `hochrechnen-vertauscht` | Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe). | Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe. | Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.8.1-L1 Ich kann die Anzahl der Kombinationsmöglichkeiten mittels Tabelle oder Baumdiagramm bestimmen. Baut auf: nur Grundschulstoff
-- 9.8.2-L1 Ich kann Ergebnisse von Zufallsexperimenten angeben, deren Wahrscheinlichkeiten und die Wahrscheinlichkeiten von Ereignissen berechnen und Zufallsexperimente darstellen. Baut auf: nur Grundschulstoff
-- 9.8.3-L1 Ich kann Gegenereignisse formulieren und mit ihrer Hilfe die Wahrscheinlichkeit von Ereignissen berechnen. Baut auf: nur Grundschulstoff
-- 9.8.4-L1 Ich kann Wahrscheinlichkeiten auf der Basis von Datenmaterial bestimmen, Zufallsexperimente selbst durchführen, Wahrscheinlichkeiten schätzen und statistische Aussagen nach Stichproben machen. Baut auf: nur Grundschulstoff

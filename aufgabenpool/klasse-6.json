@@ -2372,6 +2372,51 @@
    "beschreibung": "Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse.",
    "hinweis": "Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch.",
    "kind": "Du zeichnest den Kreis im Schrägbild jetzt als Ellipse."
+  },
+  "pfad-addiert": {
+   "beschreibung": "Addiert die Wahrscheinlichkeiten entlang eines Pfades, statt sie zu multiplizieren (zweimal Rot bei 2⁄5: 2⁄5 + 2⁄5 = 4⁄5).",
+   "hinweis": "Entlang eines Pfades wird malgenommen (Produktregel). Das Ergebnis ist kleiner als jeder Ast, denn beide Stufen müssen klappen.",
+   "kind": "Du nimmst entlang eines Pfades jetzt die Wahrscheinlichkeiten mal."
+  },
+  "pfade-multipliziert": {
+   "beschreibung": "Multipliziert die Wahrscheinlichkeiten verschiedener Pfade eines Ereignisses, statt sie zu addieren.",
+   "hinweis": "Verschiedene Pfade eines Ereignisses werden addiert (Summenregel). Jeder Pfad ist ein eigener Weg zum Ereignis.",
+   "kind": "Du addierst jetzt die Wahrscheinlichkeiten verschiedener Pfade."
+  },
+  "aeste-nicht-eins": {
+   "beschreibung": "Ergänzt einen Ast im Baumdiagramm so, dass die Äste an einem Knoten nicht zusammen 1 ergeben.",
+   "hinweis": "Von jedem Punkt im Baum gehen alle Möglichkeiten aus. Ihre Wahrscheinlichkeiten ergeben zusammen 1.",
+   "kind": "Du weißt jetzt: Die Äste an einer Stelle ergeben zusammen 1."
+  },
+  "ohne-zuruecklegen-gleich": {
+   "beschreibung": "Rechnet beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit denselben Anzahlen wie auf der ersten (oder zählt bei Codes ohne Wiederholung wie mit Wiederholung).",
+   "hinweis": "Nach dem ersten Zug fehlt eine Kugel: Zähler und Nenner werden kleiner. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger.",
+   "kind": "Du zählst jetzt nach jedem Ziehen ohne Zurücklegen eine Kugel weniger."
+  },
+  "zaehlprinzip-addiert": {
+   "beschreibung": "Addiert die Anzahlen der Möglichkeiten der Stufen, statt sie zu multiplizieren (3 Hosen und 4 T-Shirts gäben 7 Outfits).",
+   "hinweis": "Zu jeder Hose passt jedes T-Shirt. Zeichne den Baum: An jedem der 3 Äste hängen 4 Äste, das sind 3 · 4 = 12 Pfade.",
+   "kind": "Du nimmst die Anzahlen der Stufen jetzt mal und addierst sie nicht."
+  },
+  "mindestens-n-mal-p": {
+   "beschreibung": "Rechnet „mindestens einmal“ als n · p (bei zwei Würfen 1⁄6 + 1⁄6 = 1⁄3; bei sechs Würfen sei eine 6 sicher).",
+   "hinweis": "Die Summe n · p zählt Pfade doppelt und kann größer als 1 werden. Rechne 1 − P(keinmal).",
+   "kind": "Du rechnest „mindestens einmal“ jetzt mit 1 minus „keinmal“."
+  },
+  "gegenereignis-falsch": {
+   "beschreibung": "Nennt als Gegenereignis nicht alle übrigen Ergebnisse (zu „mindestens 3“ sei „höchstens 3“ oder „eine 1“ das Gegenereignis).",
+   "hinweis": "Ereignis und Gegenereignis teilen alle Ergebnisse auf: Jedes Ergebnis gehört zu genau einem von beiden.",
+   "kind": "Du nimmst für das Gegenereignis jetzt alle anderen Ergebnisse."
+  },
+  "stichprobe-unpassend": {
+   "beschreibung": "Hält eine kleine oder einseitig ausgewählte Stichprobe für aussagekräftig (nur Freunde, nur Vereinsmitglieder, wer sich selbst meldet).",
+   "hinweis": "Eine Stichprobe soll die ganze Gruppe abbilden: zufällig ausgewählt, aus allen Teilen der Gruppe und nicht zu klein.",
+   "kind": "Du achtest jetzt darauf: Eine Stichprobe muss zur ganzen Gruppe passen."
+  },
+  "hochrechnen-vertauscht": {
+   "beschreibung": "Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe).",
+   "hinweis": "Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe.",
+   "kind": "Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe."
   }
  },
  "kompetenzen": {

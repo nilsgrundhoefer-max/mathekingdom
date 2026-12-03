@@ -1281,6 +1281,18 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .zufallsbild .muenzrand { fill: #e3b655; stroke: #8a6a1f; stroke-width: 2; }
 #mathekingdom .zufallsbild .muenzinnen { fill: #f0cd7c; stroke: #8a6a1f; stroke-width: 1; }
 #mathekingdom .zufallsbild .muenztext { font-size: 15px; font-weight: 700; fill: #4a3a12; }
+/* Klasse 9, Kapitel 8 (ADR 0085): Baumdiagramm von links nach rechts. */
+#mathekingdom .baumfigur { margin: 0; overflow-x: auto; }
+#mathekingdom svg.baumbild { display: block; width: 100%; height: auto; }
+#mathekingdom .baumbild .baumast { stroke: var(--tinte); stroke-width: 2; }
+#mathekingdom .baumbild .baumast.markiert { stroke: #b4483c; stroke-width: 4; }
+#mathekingdom .baumbild .baumwurzel { fill: var(--tinte); }
+#mathekingdom .baumbild text { font-size: 15px; fill: var(--tinte); }
+#mathekingdom .baumbild .knotenname { font-weight: 700; }
+#mathekingdom .baumbild .knotenname.markiert, #mathekingdom .baumbild .baumende.markiert, #mathekingdom .baumbild .baumwert.markiert { fill: #b4483c; font-weight: 700; }
+#mathekingdom .baumbild .astwert { font-size: 14px; paint-order: stroke; stroke: var(--karte); stroke-width: 4px; stroke-linejoin: round; }
+#mathekingdom .baumbild .astluecke { font-weight: 700; fill: #3b6fb5; }
+#mathekingdom .baumbild .baumkopf { font-size: 12px; font-style: italic; }
 /* Tabelle mit 7 oder mehr Spalten (Klasse 7 Kapitel 8, zwei Würfel): schmale, mittige Zellen, damit sie auch im kleinen Notebookfenster in die Karte passt. */
 #mathekingdom .aufgabentabelle.breit th, #mathekingdom .aufgabentabelle.breit td { padding: 6px 4px; text-align: center; min-width: 2.9rem; }
 #mathekingdom .aufgabentabelle.breit td .zahlfeld input, #mathekingdom .aufgabentabelle.breit td input { width: 4ch; padding-left: 2px; padding-right: 2px; text-align: center; }

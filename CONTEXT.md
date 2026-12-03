@@ -617,12 +617,36 @@ Das, was bei einem Zufallsexperiment herauskommt: beim Würfeln 1, 2, 3, 4, 5 od
 _Avoid_: Ausgang, Ausfall, Elementarereignis
 
 **Ereignis (Zufallsexperiment)**:
-Mehrere Ergebnisse unter einer Beschreibung: „gerade Zahl“ ist beim Würfeln das Ereignis mit den Ergebnissen 2, 4 und 6. Das Wort steht ab G; auf F heißt es „Beschreibung“ oder „gewinnt bei …“. Das **Gegenereignis** (alle anderen Ergebnisse) und die Schreibweise P(…) stehen ab M, die Mengenschreibweise {2; 4; 6} nur auf E. Nicht zu verwechseln mit den technischen Ereignissen im Logbuch.
+Mehrere Ergebnisse unter einer Beschreibung: „gerade Zahl“ ist beim Würfeln das Ereignis mit den Ergebnissen 2, 4 und 6. Das Wort steht ab G; auf F heißt es „Beschreibung“ oder „gewinnt bei …“. Das **Gegenereignis** (alle anderen Ergebnisse) und die Schreibweise P(…) stehen ab M, die Mengenschreibweise {2; 4; 6} nur auf E. In Klasse 9 Kapitel 8 (ADR 0085) stehen „Ereignis“ und „Gegenereignis“ ab F, P(…) ab G und die Schreibweise Ā für das Gegenereignis von A ab M; Ereignisse heißen dort A und B, nie E (das ist eine Niveaustufe). Nicht zu verwechseln mit den technischen Ereignissen im Logbuch.
 _Avoid_: Ergebnismenge, Ergebnisraum, Komplement
 
 **Wahrscheinlichkeit, Laplace-Experiment**:
 Die Wahrscheinlichkeit ist eine Zahl von 0 (unmöglich) bis 1 (sicher). Bei einem Laplace-Experiment sind alle Ergebnisse gleich wahrscheinlich; dann gilt Anzahl der günstigen durch Anzahl der möglichen Ergebnisse. Auf F und G steht sie als vollständig gekürzter Bruch, ab M auch als Dezimalzahl und in Prozent, gerundet nur auf E. „Laplace-Experiment“ steht ab G. Die relative Häufigkeit einer langen Versuchsreihe ist nur ein Schätzwert für die Wahrscheinlichkeit.
-_Avoid_: Chance (als Fachwort ab G; auf F ist „Chance“ das Alltagswort), Erwartungswert, Baumdiagramm, Pfadregel (kommen in Klasse 7 nicht vor)
+_Avoid_: Chance (als Fachwort ab G; auf F ist „Chance“ das Alltagswort), Erwartungswert (kommt nicht vor), Baumdiagramm und Pfadregeln (kommen in Klasse 7 nicht vor, erst in Klasse 9 Kapitel 8)
+
+**Baumdiagramm, Stufe, Ast, Pfad**:
+Ein Bild für mehrstufige Zufallsexperimente und Auswahlen (Klasse 9 Kapitel 8, ADR 0085). Der Baum wächst von links nach rechts; jede **Stufe** ist ein Schritt (erster Wurf, zweiter Zug), jeder **Ast** eine Möglichkeit, an ihm steht seine Wahrscheinlichkeit. Ein **Pfad** führt vom Anfang zu einem Ende und ist ein Ergebnis; Pfade heißen nach ihren Ästen („RB“: erst Rot, dann Blau). Ein leerer Ast trägt einen Buchstaben in Klammern, „(a)“, und das Kind ergänzt ihn in der Lücke (a). Der **verkürzte Baum** unterscheidet nur das Wichtige („6“ und „keine 6“) und steht ab M. Alle vier Wörter stehen ab F.
+_Avoid_: Wahrscheinlichkeitsbaum, Ergebnisbaum, Zweig, Knoten (für die Kinder), Urne
+
+**Produktregel, Summenregel**:
+Die beiden Pfadregeln. Produktregel: Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten an seinen Ästen. Summenregel: Gehören mehrere Pfade zu einem Ereignis, werden ihre Wahrscheinlichkeiten addiert. Beide Wörter stehen ab G; F geht den Pfad entlang und nimmt mal, ohne das Wort.
+_Avoid_: 1. Pfadregel, 2. Pfadregel, Pfadmultiplikationsregel, Pfadadditionsregel
+
+**Mit Zurücklegen, ohne Zurücklegen**:
+Beim Ziehen aus einem Beutel kommt die Kugel zurück (jede Stufe ist wie die erste) oder bleibt draußen (auf der nächsten Stufe ist eine Kugel weniger da, Zähler und Nenner werden kleiner). „Ohne Zurücklegen“ steht ab M, „mit Zurücklegen“ ab G.
+_Avoid_: mit/ohne Wiederholung (das heißt es nur beim Zählen von Codes), Urne
+
+**Zählprinzip**:
+Die Anzahl aller Möglichkeiten ist das Produkt der Anzahlen jeder Stufe (3 Hosen und 4 T-Shirts geben 3 · 4 = 12 Outfits). Ohne **Wiederholung** hat jede weitere Stelle eine Möglichkeit weniger (Code mit 3 verschiedenen Ziffern: 10 · 9 · 8). Das Wort steht ab G, „Wiederholung“ ab M. Fakultät, Binomialkoeffizient und Lotto kommen nicht vor.
+_Avoid_: Produktregel (beim Zählen), Kombinatorik, Permutation, Fakultät, n!
+
+**Mindestens einmal**:
+Das Gegenereignis von „keinmal“: P(mindestens einmal) = 1 − P(keinmal). „Keinmal“ ist ein einziger Pfad. Die falsche Rechnung n · p wird auf E ausdrücklich widerlegt; nach der nötigen Anzahl Versuche wird nicht gefragt (kein Logarithmus).
+_Avoid_: wenigstens einmal
+
+**Stichprobe, hochrechnen, Rückfangmethode**:
+Eine **Stichprobe** ist ein Teil einer Gruppe, der befragt oder geprüft wird (ab F). **Hochrechnen** heißt, den Anteil der Stichprobe auf die ganze Gruppe zu übertragen (ab G); das gilt nur, wenn die Stichprobe **repräsentativ** ist: zufällig gewählt, aus allen Teilen der Gruppe und groß genug (ab M). Die **Rückfangmethode** schätzt einen Tierbestand: markiert · Fang : markiert im Fang (nur E).
+_Avoid_: Sample, Erhebung (für die Stichprobe), Capture-Recapture, Vierfeldertafel (kommt nicht vor)
 
 **Glücksrad**:
 Ein Zufallsgerät als Bild: ein Kreis mit Feldern und einem Zeiger oben. Jedes Feld trägt eine Zahl oder eine Farbe mit ihrem Anfangsbuchstaben. Ohne Angabe sind alle Felder gleich groß; mit verschieden großen Feldern wird erst ab M gerechnet (Winkel durch 360°), F und G erkennen nur, welche Farbe mehr Platz hat.

@@ -32,6 +32,10 @@ import { schraegbild9 } from './aufgaben/9-7-schraegbild.mjs';
 import { zylinder9 } from './aufgaben/9-7-zylinder.mjs';
 import { pyramide9 } from './aufgaben/9-7-pyramide.mjs';
 import { koerper9 as zusammengesetzt9 } from './aufgaben/9-7-koerper.mjs';
+import { zaehlen9 } from './aufgaben/9-8-zaehlen.mjs';
+import { pfade9 } from './aufgaben/9-8-pfade.mjs';
+import { gegen9 } from './aufgaben/9-8-gegen.mjs';
+import { schaetzen9 } from './aufgaben/9-8-schaetzen.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
@@ -66,6 +70,11 @@ const ERZEUGER = [
   [97297297, zylinder9],
   [97497497, pyramide9],
   [97697697, zusammengesetzt9],
+  // Kapitel 8 Zufall und Wahrscheinlichkeit (ADR 0085)
+  [98198198, zaehlen9],
+  [98298298, pfade9],
+  [98398398, gegen9],
+  [98498498, schaetzen9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

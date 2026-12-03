@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.102 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ihr letztes Kapitel: Zufall und Wahrscheinlichkeit. Du zählst Möglichkeiten mit Baumdiagramm und Zählprinzip, zum Beispiel Outfits, Menüs und Codes.
+- Im Baumdiagramm rechnest du Wahrscheinlichkeiten mit der Produktregel und der Summenregel, auch beim Ziehen ohne Zurücklegen. Mit dem Gegenereignis rechnest du „mindestens einmal“ geschickt aus.
+- Zum Schluss schätzt du Wahrscheinlichkeiten aus Versuchsreihen und rechnest Umfragen auf eine ganze Schule oder Stadt hoch.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 8 „Zufall und Wahrscheinlichkeit“ mit 8 Lernzielen und 192 Aufgaben (ADR 0085). 8.1, 8.2 und 8.4 sind Pflicht, 8.3 „Gegenereignis“ ist Pflicht ab M und hat Aufgaben auf allen Stufen. Das EXTRA am Computer entfällt.
+- F und G schreiben Wahrscheinlichkeiten als gekürzten Bruch ohne Taschenrechner (ungekürzt ist „fast richtig“), ab M auch Dezimalzahl und Prozent mit Taschenrechner, gerundet nur auf E. Ohne Zurücklegen und Ā ab M. Keine Fakultät, kein Lotto, keine Vierfeldertafel.
+- Neues Bild: das Baumdiagramm von links nach rechts, mit Wahrscheinlichkeiten an den Ästen, leeren Ästen zum Ergänzen und markierten Pfaden. Versuchsreihen und Umfragen stehen als Tabelle da.
+- 10 Heftaufgaben (Z1, P1, P2, N2 und S2 auf M und E), jede mit Kontrollwert. 9 neue Fehlvorstellungen, zum Beispiel „addiert entlang des Pfades“, „n · p bei mindestens einmal“ und „hochrechnen vertauscht“.
+
 ## 0.101 vom 03.12.2026
 
 ### Schüler
