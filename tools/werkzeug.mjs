@@ -638,6 +638,15 @@ const KIND = {
   'par-schnitt-nur-x': 'Du gibst beim Schnittpunkt jetzt beide Koordinaten an.',
   'par-schnitt-einer': 'Du suchst jetzt alle Schnittpunkte.',
   'par-spitze': 'Du zeichnest die Parabel jetzt als runden Bogen.',
+  'kreis-quadrat-doppelt': 'Du rechnest bei r² jetzt den Radius mal sich selbst.',
+  'kreis-pi-quadriert': 'Du quadrierst jetzt nur den Radius und nicht π.',
+  'kreis-anteil-vergessen': 'Du nimmst beim Kreisausschnitt jetzt nur den Anteil vom Kreis.',
+  'kreis-anteil-180': 'Du teilst den Winkel jetzt durch 360°.',
+  'kreis-radien-vergessen': 'Du zählst beim Umfang eines Kreisausschnitts jetzt die zwei Radien mit.',
+  'kreisring-differenz': 'Du ziehst beim Kreisring jetzt die Flächen voneinander ab, nicht die Radien.',
+  'kreis-wurzel-vergessen': 'Du ziehst für den Radius am Ende jetzt noch die Wurzel.',
+  'kreis-u-durch-pi': 'Du weißt jetzt: Umfang durch π ist der Durchmesser.',
+  'kreis-innere-linien': 'Du zählst beim Umfang jetzt nur den Rand außen.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1134,6 +1143,17 @@ export const fehlvorstellungen = {
   'par-schnitt-nur-x': fv('Gibt beim Schnittpunkt nur die x-Werte an, die beim Gleichsetzen herauskommen, oder nimmt den x-Wert auch als y-Wert.', 'Beim Gleichsetzen bekommst du nur x. Setze x in eine der beiden Gleichungen ein, dann hast du auch y.'),
   'par-schnitt-einer': fv('Gibt von zwei Schnittpunkten nur einen an, meist den, der im Bild zu sehen ist oder bei dem x positiv ist.', 'Eine quadratische Gleichung hat oft zwei Lösungen. Zu jeder Lösung gehört ein Schnittpunkt.'),
   'par-spitze': fv('Zeichnet die Parabel mit einer Spitze im Scheitel wie ein V, also mit geraden Strecken statt eines Bogens.', 'Eine Parabel ist rund. Rechne mehrere Punkte aus, auch x = 2 und x = 3: Der Abstand nach oben wächst immer schneller (1, 4, 9).'),
+  // Klasse 9, Kapitel 6 „Kreis“ (ADR 0083). Dazu aus früheren Kapiteln: radius-durchmesser, pi-vergessen, umfang-flaeche-verwechselt,
+  // halbkreis-ganz, sach-schritt-vergessen, sach-frage-verfehlt, runden-abschneiden, einheit-verlangt.
+  'kreis-quadrat-doppelt': fv('Verdoppelt den Radius, statt ihn zu quadrieren (r² als 2 · r).', 'r² heißt r · r. Bei r = 5 cm ist r² = 25 cm², nicht 10 cm.'),
+  'kreis-pi-quadriert': fv('Quadriert das ganze Produkt π · r, statt nur den Radius zu quadrieren.', 'In A = π · r² steht die Hochzahl nur am Radius. Rechne zuerst r · r und nimm dann mit π mal.'),
+  'kreis-anteil-vergessen': fv('Rechnet beim Kreisbogen oder Kreisausschnitt den ganzen Umfang oder die ganze Kreisfläche und lässt den Anteil weg.', 'Ein Kreisausschnitt ist nur ein Teil vom Kreis. Nimm den ganzen Kreis mit dem Anteil mal: Winkel durch 360°.'),
+  'kreis-anteil-180': fv('Teilt den Mittelpunktswinkel durch 180° statt durch 360°.', 'Der ganze Kreis hat 360°. Der Anteil ist deshalb der Winkel durch 360°.'),
+  'kreis-radien-vergessen': fv('Nennt beim Umfang eines Kreisausschnitts nur die Bogenlänge und vergisst die beiden Radien.', 'Fahre den Rand mit dem Finger nach: Zum Bogen kommen noch zwei Radien dazu.'),
+  'kreisring-differenz': fv('Zieht beim Kreisring die Radien voneinander ab und quadriert dann, rechnet also π · (R − r)².', 'Rechne beide Kreisflächen einzeln aus und ziehe dann die kleine von der großen ab: A = π · R² − π · r².'),
+  'kreis-wurzel-vergessen': fv('Teilt den Flächeninhalt durch π und nennt das Ergebnis schon den Radius (nennt r² statt r).', 'A : π ist erst r². Ziehe noch die Wurzel, dann hast du den Radius.'),
+  'kreis-u-durch-pi': fv('Hält den Umfang geteilt durch π für den Radius.', 'u : π ist der Durchmesser. Für den Radius teilst du noch durch 2.'),
+  'kreis-innere-linien': fv('Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand.', 'Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

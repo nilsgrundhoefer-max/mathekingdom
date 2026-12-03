@@ -24,6 +24,10 @@ import { parabeln9 } from './aufgaben/9-5-parabeln.mjs';
 import { formen9 } from './aufgaben/9-5-formen.mjs';
 import { nullstellen9 } from './aufgaben/9-5-nullstellen.mjs';
 import { modell9 } from './aufgaben/9-5-modell.mjs';
+import { umfang9 } from './aufgaben/9-6-umfang.mjs';
+import { flaeche9 } from './aufgaben/9-6-flaeche.mjs';
+import { ausschnitt9 } from './aufgaben/9-6-ausschnitt.mjs';
+import { kreisfiguren9 } from './aufgaben/9-6-figuren.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
@@ -48,6 +52,11 @@ const ERZEUGER = [
   [95395395, formen9],
   [95595595, nullstellen9],
   [95795795, modell9],
+  // Kapitel 6 Kreis (ADR 0083)
+  [96196196, umfang9],
+  [96296296, flaeche9],
+  [96396396, ausschnitt9],
+  [96496496, kreisfiguren9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

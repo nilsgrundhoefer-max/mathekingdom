@@ -123,7 +123,7 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
 _Avoid_: TR-Aufgabe, Rechnerhinweis
 
 **Rundungstoleranz**:
@@ -665,12 +665,24 @@ Eine Figur auf dem Raster mit zwei Achsen (Klasse 8 Kapitel 2). Die Ecken haben 
 _Avoid_: Gitterfigur, Achsenkreuz-Figur
 
 **Wert der π-Taste**:
-Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch.
+Ein Ergebnis, das mit dem genauen π statt mit π ≈ 3,14 gerechnet und sinnvoll gerundet ist. Es liegt knapp über der Lösung und gilt als richtig. Ein Wert darunter oder deutlich darüber gilt als falsch. In Klasse 9 Kapitel 6 ist es auf M und E umgekehrt: Die Lösung ist der Wert der π-Taste, auf eine Stelle nach dem Komma gerundet, und das Ergebnis mit 3,14 gilt auch. Auf F und G bleibt π ≈ 3,14 die Lösung.
 _Avoid_: Rundungsfehler, ungefähr richtig
 
 **Kreisteil**:
 Ein Halbkreis oder Viertelkreis als Teil einer zusammengesetzten Figur, auch ein ausgeschnittener Kreis (Loch).
 _Avoid_: Kreissektor, Bogen (für die Fläche)
+
+**Kreisausschnitt**:
+Die Fläche zwischen zwei Radien und dem Kreisbogen dazwischen (Klasse 9 Kapitel 6). Sein Anteil am Kreis ist der Mittelpunktswinkel durch 360°. Zu seinem Umfang gehören der Bogen und beide Radien. Im Kreisdiagramm heißt dieselbe Form ebenfalls Kreisausschnitt.
+_Avoid_: Kreissektor, Sektor, Tortenstück
+
+**Kreisbogen**:
+Ein Stück der Kreislinie zwischen zwei Radien. Seine Länge heißt ab M **Bogenlänge** und trägt den Buchstaben b.
+_Avoid_: Bogen (für die Fläche), Kreisabschnitt
+
+**Kreisring**:
+Die Fläche zwischen zwei Kreisen mit demselben Mittelpunkt, dem großen mit Radius R und dem kleinen mit Radius r. Das Wort steht ab G.
+_Avoid_: Ring, Reifen
 
 **Term-Eingabe**:
 Die Eingabe eines Terms in Klasse 7 Kapitel 3: ein Textfeld mit Tasten für die Variablen der Aufgabe, für ·, :, Klammern und Hochzahlen. Richtig ist jeder Term, der gleichwertig zur Lösung und **fertig vereinfacht** ist; die Reihenfolge der Glieder und der Malpunkt sind frei. Beim Aufstellen eines Terms zählt jeder gleichwertige Term. Auf F gibt es keine Term-Eingabe.
@@ -693,7 +705,7 @@ Ein quadratisches Beet mit einem Rand aus Platten. Die Zahl der Platten lässt s
 _Avoid_: Fliesenmuster
 
 **Mittelpunktswinkel**:
-Der Winkel am Mittelpunkt eines regelmäßigen Vielecks zwischen zwei Radien zu benachbarten Ecken: 360° geteilt durch die Zahl der Ecken. Er ist nicht der Innenwinkel an einer Ecke.
+Der Winkel am Mittelpunkt eines regelmäßigen Vielecks zwischen zwei Radien zu benachbarten Ecken: 360° geteilt durch die Zahl der Ecken. Er ist nicht der Innenwinkel an einer Ecke. In Klasse 9 Kapitel 6 auch der Winkel α zwischen den zwei Radien eines Kreisausschnitts; auf F heißt er dort „Winkel am Mittelpunkt“.
 _Avoid_: Zentriwinkel
 
 **Gleichungswaage**:

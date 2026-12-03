@@ -638,3 +638,28 @@ Nachweise in 9.5 (`tools/pruefe-parabeln9.mjs`; der Prüfer liest jede Funktion 
 | `aussagen`, `paare`, `frei` | Aussagen mit Zahlen werden nachgerechnet, allgemeine nur mit `frei`; `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
 
 Regeln, die die Prüfung in 9.5 erzwingt: Jede Aufgabe auf F hat ein Bild (oder Bildkarten oder eine Wertetabelle), keinen Anforderungsbereich III, keine Kommazahlen und keine negativen Lösungen außer bei Nullstellen, Kreuzungen und Scheiteln; auf F und G sind alle Lösungen ganz; auf G haben mindestens drei Aufgaben je Lernziel ein Bild; `taschenrechner` nur in 9.5.7 auf M und E; nie „f(x)“ oder „g(x)“, Minus als „−“, nie „1x“; „Formel“, „verschoben“, „Symmetrieachse“ und „Modell“ ab G; „Scheitelform“, „Normalform“, „Ergänzung“, „Schnittpunkt“, „Punktprobe“, „Lösungsformel“ und „berühren“ ab M; „Berührpunkt“ und „Modellgrenzen“ nur auf E; Heftaufgaben nur auf M und E; jede Gleichung im Text und in richtigen Antworten stimmt; jede Parabel im Gitter hat ihren Scheitel im Bild und einen Namen p₁ bis p₃; jeder markierte Punkt hat einen Nachweis.
+
+## Klasse 9 Kapitel 6: Kreis (ADR 0083)
+
+| Feld | Inhalt |
+|---|---|
+| `bild.boegen` (Bild `vieleck`) | `[{ m, r, von, bis, text? }]`: ein Stück der Kreislinie um `m` mit Radius `r` von `von`° bis `bis`°, farbig hervorgehoben. `text` ist die Bogenlänge („b = 6,3 cm“) und steht außen am Bogen. |
+| `bild.winkel` (Bild `vieleck`) | `[{ m, von, bis, r, text? }]`: ein Winkelbogen am Mittelpunkt `m` zwischen den Radien bei `von`° und `bis`°; `r` ist der Radius des Kreisteils, `text` die Größe („90°“). |
+| `bild.skizze` | Fehlt es, ist das Bild maßstäblich und heißt für Vorleseprogramme „Figur mit Maßen“. In 9.6 ist jedes Bild maßstäblich. |
+| `figuren[].umriss`, `figuren[].trenn` | Wie in 6.10: der Rand einer zusammengesetzten Figur aus Strecken `[p, q]` und Bögen `{ m, r, von, bis }`, dazu gestrichelte Zerlegungslinien. Koordinaten haben höchstens eine Stelle nach dem Komma. |
+| `taschenrechner: true`, `toleranz: 0.1` | Wie in 9.4, nur auf M und E. Die Lösung ist mit dem genauen π gerechnet und auf eine Stelle nach dem Komma gerundet. |
+| `auch` | Liste weiterer richtiger Zahlen, an der Aufgabe oder an einer Lücke. In 9.6 genau das Ergebnis mit π = 3,14, und nur, wenn es außerhalb der Toleranz liegt. |
+
+Nachweise in 9.6 (`tools/pruefe-kreis9.mjs`; auf F und G rechnet der Prüfer mit π = 3,14, auf M und E mit dem genauen π und rundet selbst):
+
+| Art | Bedeutung |
+|---|---|
+| `kreis` | Eine Größe am Kreis aus den Angaben: `was` ist `umfang`, `inhalt`, `d-aus-u`, `r-aus-u`, `r-aus-A`, `d-aus-A`, `ring`, `bogen`, `ausschnitt`, `ausschnittumfang`, `alpha-aus-b`, `alpha-aus-As`, `r-aus-b` oder `r-aus-As`; dazu `r` oder `d`, `u`, `A`, `b`, `R`, `alpha`, optional `mal`. Mit `luecke` gilt er für eine Lücke. |
+| `figur` | Umfang (`was: "umfang"`, aus dem Umriss) oder Flächeninhalt (`was: "inhalt"`, aus den Teilen) der Figur im Bild, optional `mal`. |
+| `wert` | Ein Term (`term`, mit π, Wurzel und Klammern), den der Prüfer ausrechnet. |
+| `rechnung` | Zeilen mit Rechnungen, auch mit Lücken `{{name}}`; jede Zeile wird nachgerechnet. |
+| `urteil` | Eine Behauptung mit Zahl: „Stimmt.“ oder die Antwort mit dem richtigen Wert ist richtig. |
+| `anteil` | Der Mittelpunktswinkel `alpha` gehört zu einem Anteil („ein Viertel vom Kreis“). |
+| `paare`, `aussagen`, `frei` | Paare mit Größen werden nachgerechnet; allgemeine Aussagen nur mit `frei` und `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
+
+Regeln, die die Prüfung in 9.6 erzwingt: Jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; auf F und G nennt jede Rechenaufgabe π ≈ 3,14, hat keine π-Taste, keinen Taschenrechner, und die Lösungen haben höchstens zwei Stellen nach dem Komma; `toleranz` und der Auftrag „Runde …“ gehören zusammen und stehen nur mit `taschenrechner`; das Ergebnis mit 3,14 gilt (über die Toleranz oder über `auch`), `auch` steht nie unnötig; kein typischer Fehler ist negativ, gleich der Lösung oder in ihrer Toleranz; „Kreisring“, „Mittelpunktswinkel“, „Kreisteil“, „Loch“, „Näherungswert“ und „Umdrehung“ ab G, auf F „Winkel am Mittelpunkt“; „Bogenlänge“, „Teilfläche“, „einbeschrieben“, „umbeschrieben“ und „irrational“ ab M; Vielfache von π nur auf E; nie „Kreissektor“, „Sektor“ oder „Tortenstück“; Minus als „−“; Heftaufgaben nur auf M und E, mit Kontrollwert als Lücke; jede Gleichung im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben (Fehlersuche); im Bild stimmt jedes Maß, jeder Winkel und jede Bogenlänge mit der Zeichnung, der Umriss liegt auf dem Rand der Teile und ist so lang wie der abgetastete Rand, die Figur berührt den Rasterrand nicht.

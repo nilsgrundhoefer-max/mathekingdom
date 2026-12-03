@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081) und Kapitel 5 (ADR 0082). Die Kapitel 6 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081), Kapitel 5 (ADR 0082) und Kapitel 6 (ADR 0083). Die Kapitel 7 und 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -143,11 +143,25 @@ const roh = [
     }, null, M),
   ]],
   ['Kreis', [
-    uk(1, 'Kreisumfang', ['Ich kann den Umfang, Radius und Durchmesser von Kreisen berechnen.']),
-    uk(2, 'Kreisfläche', ['Ich kann die Formel zur Kreisflächenberechnung anwenden, umstellen und damit Sachaufgaben lösen.']),
-    ex('Wir nähern uns π', ['Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren.']),
-    uk(3, 'Kreisausschnitt', ['Ich kann die Formel zur Flächenberechnung von Kreisausschnitten und die Formel zur Längenberechnung von Kreisbögen anwenden.'], null, M),
-    uk(4, 'Zusammengesetzte Figuren', ['Ich kann Figuren in Teilflächen zerlegen und so Umfang und Flächeninhalt bestimmen und Anwendungsaufgaben lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0083). 6.3 trägt im Buch ein Sternchen: Pflicht ab M.
+    // Die Kürzel meiden F, G, M und E.
+    uk(1, 'Kreisumfang', {
+      U1: 'Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.',
+      U2: 'Ich kann aus dem Umfang den Durchmesser und den Radius berechnen und Aufgaben zu Rädern und Umdrehungen lösen.',
+    }),
+    uk(2, 'Kreisfläche', {
+      K1: 'Ich kann den Flächeninhalt eines Kreises berechnen.',
+      K2: 'Ich kann aus dem Flächeninhalt den Radius berechnen und den Flächeninhalt von Kreisringen bestimmen.',
+    }),
+    ex('Wir nähern uns π', { N1: 'Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren.' }),
+    uk(3, 'Kreisausschnitt', {
+      B1: 'Ich kann die Länge eines Kreisbogens berechnen.',
+      B2: 'Ich kann den Flächeninhalt eines Kreisausschnitts berechnen und fehlende Größen bestimmen.',
+    }, null, M),
+    uk(4, 'Zusammengesetzte Figuren', {
+      Z1: 'Ich kann den Umfang von Figuren mit Kreisteilen bestimmen.',
+      Z2: 'Ich kann den Flächeninhalt von Figuren mit Kreisteilen durch Zerlegen und Ergänzen bestimmen und Anwendungsaufgaben lösen.',
+    }),
   ]],
   ['Zylinder. Pyramide', [
     uk(1, 'Zylinder und Pyramide im Schrägbild', ['Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen.']),
@@ -202,6 +216,11 @@ const heft = {
   '9.5.5': 'Setze y = 0 und schreibe die Gleichung in Normalform. Schreibe p und q mit Vorzeichen daneben, bevor du die Lösungsformel nutzt.',
   '9.5.6': 'Setze die beiden rechten Seiten gleich und bringe alles auf eine Seite. Setze jede Lösung für x in eine der Gleichungen ein, um y zu bekommen.',
   '9.5.7': 'Zeichne eine Skizze mit Koordinatensystem und schreibe jeden bekannten Punkt mit Koordinaten dazu. Prüfe am Ende, ob das Ergebnis zur Wirklichkeit passt.',
+  '9.6.1': 'Schreibe zuerst auf, ob der Radius oder der Durchmesser gegeben ist. Schreibe dann die Formel mit Buchstaben und setze erst danach die Zahlen ein.',
+  '9.6.2': 'Skizziere den Kreis und trage den Radius ein. Rechne zuerst r² aus und nimm das Ergebnis dann mit π mal.',
+  '9.6.X1': 'Lege eine Tabelle an mit den Spalten Gegenstand, Umfang, Durchmesser und Umfang : Durchmesser. Miss mit Faden und Lineal.',
+  '9.6.3': 'Schreibe zuerst den Anteil auf: Mittelpunktswinkel durch 360°. Rechne dann den ganzen Kreis aus und nimm ihn mit dem Anteil mal.',
+  '9.6.4': 'Skizziere die Figur und zerlege sie mit gestrichelten Linien. Gib jedem Teil eine Nummer und rechne jedes Teil in einer eigenen Zeile.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -480,6 +499,54 @@ const wortspeicher = {
     w('Wurfweite', 'M', 'Wie weit ein Ball fliegt. Sie ist die positive Nullstelle der Wurfbahn.'),
     w('Modellgrenzen', 'E', 'Wo das Modell nicht mehr zur Wirklichkeit passt, zum Beispiel unter dem Boden.'),
   ],
+  // Kapitel 6 (ADR 0083): „Radius“, „Durchmesser“, „Umfang“, „Flächeninhalt“ und „Kreiszahl“ auf allen Stufen. „Kreisring“ und
+  // „Mittelpunktswinkel“ ab G (auf F „Winkel am Mittelpunkt“). „Kreisausschnitt“ und „Kreisbogen“ braucht 6.3 auf allen Stufen.
+  '9.6.1': [
+    w('Radius', 'F', 'Die Strecke vom Mittelpunkt bis zur Kreislinie. Sie ist halb so lang wie der Durchmesser.'),
+    w('Durchmesser', 'F', 'Die Strecke quer durch den Kreis, die durch den Mittelpunkt geht. Sie ist doppelt so lang wie der Radius.'),
+    w('Umfang', 'F', 'Die Länge der Kreislinie einmal ganz herum.'),
+    w('Kreiszahl', 'F', 'Die Zahl π (sprich: Pi). Sie ist ungefähr 3,14. Jeder Umfang ist π-mal so lang wie der Durchmesser.'),
+    w('Umdrehung', 'G', 'Ein Rad dreht sich einmal ganz herum. Dabei rollt es genau seinen Umfang weit.'),
+    w('gerundet', 'M', 'Durch eine einfachere Zahl in der Nähe ersetzt, zum Beispiel 31,416 durch 31,4.'),
+    w('umstellen', 'M', 'Eine Formel so umformen, dass die gesuchte Größe allein auf einer Seite steht.'),
+  ],
+  '9.6.2': [
+    w('Flächeninhalt', 'F', 'Wie viel Platz eine Fläche hat. Beim Kreis ist das die Fläche innerhalb der Kreislinie.'),
+    w('Radius', 'F', 'Die Strecke vom Mittelpunkt bis zur Kreislinie.'),
+    w('Quadrat', 'F', 'Eine Zahl mal sich selbst: r² heißt r · r.'),
+    w('Kreisring', 'G', 'Die Fläche zwischen zwei Kreisen mit demselben Mittelpunkt, wie eine Unterlegscheibe.'),
+    w('Wurzel ziehen', 'G', 'Die Zahl suchen, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt: √25 = 5.'),
+    w('gerundet', 'M', 'Durch eine einfachere Zahl in der Nähe ersetzt, zum Beispiel 78,54 durch 78,5.'),
+    w('Vielfaches von π', 'E', 'Ein genaues Ergebnis, in dem π stehen bleibt, zum Beispiel 25π cm².'),
+  ],
+  '9.6.X1': [
+    w('Kreiszahl', 'F', 'Die Zahl π (sprich: Pi). Sie ist ungefähr 3,14.'),
+    w('Verhältnis', 'F', 'Ein Vergleich durch Teilen. Das Verhältnis von Umfang zu Durchmesser ist bei jedem Kreis π.'),
+    w('Näherungswert', 'G', 'Eine Zahl, die fast genau stimmt. 3,14 ist ein Näherungswert für π.'),
+    w('Sechseck', 'G', 'Ein Vieleck mit sechs Ecken. Im regelmäßigen Sechseck sind alle Seiten gleich lang.'),
+    w('einbeschrieben', 'M', 'Ein Vieleck liegt im Kreis, und alle seine Ecken liegen auf der Kreislinie.'),
+    w('umbeschrieben', 'M', 'Ein Vieleck liegt um den Kreis, und jede seiner Seiten berührt die Kreislinie.'),
+    w('irrational', 'M', 'Eine Zahl, die du nicht als Bruch schreiben kannst. Ihre Dezimalzahl hört nie auf und wiederholt sich nie, zum Beispiel π.'),
+  ],
+  '9.6.3': [
+    w('Kreisausschnitt', 'F', 'Ein Teil der Kreisfläche zwischen zwei Radien und dem Bogen dazwischen, wie ein Stück Pizza.'),
+    w('Kreisbogen', 'F', 'Ein Stück der Kreislinie.'),
+    w('Anteil', 'F', 'Ein Teil vom Ganzen als Bruch. Ein Viertelkreis hat den Anteil 1⁄4 am ganzen Kreis.'),
+    w('Halbkreis', 'F', 'Die Hälfte eines Kreises. Sein Winkel am Mittelpunkt ist 180° groß.'),
+    w('Viertelkreis', 'F', 'Ein Viertel eines Kreises. Sein Winkel am Mittelpunkt ist ein rechter Winkel.'),
+    w('Mittelpunktswinkel', 'G', 'Der Winkel am Mittelpunkt zwischen den beiden Radien eines Kreisausschnitts. Er heißt oft α.'),
+    w('Bogenlänge', 'M', 'Die Länge eines Kreisbogens. Sie heißt oft b.'),
+  ],
+  '9.6.4': [
+    w('zusammengesetzte Figur', 'F', 'Eine Figur, die aus mehreren einfachen Teilen besteht, zum Beispiel aus einem Rechteck und einem Halbkreis.'),
+    w('Halbkreis', 'F', 'Die Hälfte eines Kreises.'),
+    w('zerlegen', 'F', 'Eine Figur in einfache Teile aufteilen.'),
+    w('Viertelkreis', 'F', 'Ein Viertel eines Kreises. Sein Winkel am Mittelpunkt ist ein rechter Winkel.'),
+    w('Rand', 'F', 'Die Linie außen um eine Figur. Ihre Länge ist der Umfang.'),
+    w('Kreisteil', 'G', 'Ein Halbkreis oder Viertelkreis als Teil einer zusammengesetzten Figur.'),
+    w('Loch', 'G', 'Eine ausgeschnittene Fläche in einer Figur. Ihren Flächeninhalt ziehst du ab.'),
+    w('Teilfläche', 'M', 'Eine der Flächen, in die eine Figur zerlegt wird.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -549,6 +616,16 @@ const merkzettel = {
   '9.5.7-D1': { regel: 'Lege das Koordinatensystem so, dass der Scheitel auf der y-Achse liegt. Setze einen bekannten Punkt in y = ax² + e ein und rechne a aus.', beispiel: 'Bogen: Höhe 4 m, Breite 8 m\nS(0|4), Fuß bei (4|0)\n0 = a · 16 + 4, also a = −0,25' },
   '9.5.7-D2': { regel: 'Der Scheitel gibt die größte Höhe an, die Nullstellen geben die Weite. Prüfe, ob das Ergebnis zur Wirklichkeit passt.', beispiel: 'y = −0,5x² + 2x\nS(2|2): höchstens 2 m hoch\nNullstellen 0 und 4: 4 m weit' },
   '9.4.X3-V1': { regel: 'Für häufige Strecken gibt es Formeln: die Diagonale im Quadrat und die Höhe im gleichseitigen Dreieck. Mit einer Variablen rechnest du wie mit einer Zahl.', beispiel: 'Quadrat mit der Seite a: d = a · √2\nKatheten 3e und 4e: √(9 + 16) = 5, also 5e' },
+  // Kapitel 6 (ADR 0083)
+  '9.6.1-U1': { regel: 'Der Umfang ist π-mal so lang wie der Durchmesser: u = π · d. Mit dem Radius gilt u = 2 · π · r.', beispiel: 'd = 10 cm\nu = 3,14 · 10 cm = 31,4 cm\nr = 5 cm: u = 2 · 3,14 · 5 cm = 31,4 cm' },
+  '9.6.1-U2': { regel: 'Aus dem Umfang bekommst du den Durchmesser, wenn du durch π teilst: d = u : π. Ein Rad rollt bei einer Umdrehung genau seinen Umfang weit.', beispiel: 'u = 62,8 cm\nd = 62,8 cm : 3,14 = 20 cm\nr = 20 cm : 2 = 10 cm' },
+  '9.6.2-K1': { regel: 'Der Flächeninhalt eines Kreises ist A = π · r². Rechne zuerst r · r und nimm dann mit π mal.', beispiel: 'r = 10 cm\nr² = 100 cm²\nA = 3,14 · 100 cm² = 314 cm²' },
+  '9.6.2-K2': { regel: 'Aus dem Flächeninhalt bekommst du den Radius: erst durch π teilen, dann die Wurzel ziehen. Beim Kreisring ziehst du den inneren Kreis vom äußeren ab.', beispiel: 'A = 314 cm²\nr² = 314 cm² : 3,14 = 100 cm²\nr = 10 cm' },
+  '9.6.X1-N1': { regel: 'Bei jedem Kreis ist der Umfang geteilt durch den Durchmesser dieselbe Zahl: die Kreiszahl π ≈ 3,14. Mit Vielecken innen und außen lässt sich π eingrenzen.', beispiel: 'u = 44 cm, d = 14 cm\n44 : 14 ≈ 3,14' },
+  '9.6.3-B1': { regel: 'Ein Kreisbogen ist ein Anteil vom Umfang. Der Anteil ist der Mittelpunktswinkel durch 360°: b = 2 · π · r · α : 360°.', beispiel: 'r = 10 cm, α = 90°\n90° : 360° = 1⁄4\nb = 62,8 cm : 4 = 15,7 cm' },
+  '9.6.3-B2': { regel: 'Ein Kreisausschnitt ist ein Anteil von der Kreisfläche. Der Anteil ist der Mittelpunktswinkel durch 360°: Aₛ = π · r² · α : 360°.', beispiel: 'r = 10 cm, α = 90°\nA = 314 cm²\nAₛ = 314 cm² : 4 = 78,5 cm²' },
+  '9.6.4-Z1': { regel: 'Der Umfang ist der Rand außen herum. Linien im Inneren der Figur zählen nicht mit.', beispiel: 'Rechteck 10 cm · 4 cm mit Halbkreis an der langen Seite\nHalbkreisbogen: 31,4 cm : 2 = 15,7 cm\nu = 10 cm + 4 cm + 4 cm + 15,7 cm = 33,7 cm' },
+  '9.6.4-Z2': { regel: 'Zerlege die Figur in einfache Teile und addiere die Flächeninhalte. Ein Loch oder einen Ausschnitt ziehst du ab.', beispiel: 'Quadrat 20 cm · 20 cm mit Kreisloch, r = 10 cm\n400 cm² − 314 cm² = 86 cm²' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -617,6 +694,16 @@ const voraussetzungen = {
   '9.5.6-K2': ['9.5.6-K1', '8.4.3-K1'],
   '9.5.7-D1': ['9.5.2-A2', '9.5.3-S2'],
   '9.5.7-D2': ['9.5.7-D1', '9.5.5-Z1'],
+  // Kapitel 6 (ADR 0083)
+  '9.6.1-U1': ['5.7.1-R1', '8.1.7-W1'],
+  '9.6.1-U2': ['9.6.1-U1', '8.1.7-W2'],
+  '9.6.2-K1': ['9.6.1-U1', '9.1.1-P1'],
+  '9.6.2-K2': ['9.6.2-K1', '9.1.3-W2', '8.1.7-W2'],
+  '9.6.X1-N1': ['9.6.1-U1', '7.5.X2-R1'],
+  '9.6.3-B1': ['9.6.1-U1', '7.7.6-D2'],
+  '9.6.3-B2': ['9.6.2-K1', '9.6.3-B1'],
+  '9.6.4-Z1': ['9.6.1-U1', '8.2.5-V1'],
+  '9.6.4-Z2': ['9.6.2-K1', '9.6.4-Z1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -685,10 +772,20 @@ const grundlagen = {
   '9.5.6-K2': 'Am Bild die Kreuzung von zwei Parabeln ablesen und in beide Gleichungen einsetzen',
   '9.5.7-D1': 'An einem Bogen im Koordinatensystem Scheitel und Fußpunkte ablesen und die passende Gleichung auswählen',
   '9.5.7-D2': 'Am Schaubild eines Wurfs die größte Höhe und die Weite ablesen',
+  // Kapitel 6 (ADR 0083)
+  '9.6.1-U1': 'Am Kreis im Bild Radius und Durchmesser ablesen und in die Lücken der Formel u = π · d einsetzen',
+  '9.6.1-U2': 'Am Bild erkennen, dass der Umfang durch π geteilt den Durchmesser ergibt, und mit glatten Zahlen rückwärts rechnen',
+  '9.6.2-K1': 'Am Kreis im Bild den Radius ablesen, r · r rechnen und mit 3,14 malnehmen',
+  '9.6.2-K2': 'Aus r² die Zahl r finden (Quadratzahlen) und am Bild den Radius vom Durchmesser unterscheiden',
+  '9.6.X1-N1': 'In einer Tabelle Umfang durch Durchmesser teilen und sehen, dass immer etwa 3 herauskommt',
+  '9.6.3-B1': 'Am Bild Halbkreis und Viertelkreis als Anteil erkennen und den Umfang durch 2 oder 4 teilen',
+  '9.6.3-B2': 'Am Bild Halbkreis und Viertelkreis als Anteil erkennen und die Kreisfläche durch 2 oder 4 teilen',
+  '9.6.4-Z1': 'An einer Figur aus Rechteck und Halbkreis den Rand mit dem Finger nachfahren und die Stücke aufschreiben',
+  '9.6.4-Z2': 'Eine Figur aus Rechteck und Halbkreis in zwei Teile zerlegen und die beiden Flächeninhalte addieren',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.6.') ? '3.3.2 Messen (Kreis: Umfang, Flächeninhalt, Kreisausschnitt), Nummer nicht geprüft' : id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

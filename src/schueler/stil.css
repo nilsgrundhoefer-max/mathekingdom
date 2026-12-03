@@ -783,6 +783,10 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .vieleckbild .rechterwinkel { fill: none; stroke: #a8690a; stroke-width: 1.6; }
 #mathekingdom .vieleckbild .radius { stroke: #a8690a; stroke-width: 2.2; }
 #mathekingdom .vieleckbild .mittelpunkt { fill: var(--nacht); }
+#mathekingdom .vieleckbild .kreisbogen { fill: none; stroke: var(--siegel); stroke-width: 5; stroke-linecap: round; }
+#mathekingdom .vieleckbild .winkelbogen { fill: none; stroke: #2f6f4f; stroke-width: 2.2; }
+#mathekingdom .vieleckbild .masszahl.winkelmass { fill: #2f6f4f; font-weight: 700; }
+#mathekingdom .vieleckbild .masszahl.bogenmass { fill: var(--siegel); font-weight: 700; }
 #mathekingdom .vieleckbild .diagonale { stroke: #a8690a; stroke-width: 2.2; stroke-dasharray: 3 4; }
 #mathekingdom .vieleckbild .achse { stroke: var(--nacht); stroke-width: 1.8; }
 #mathekingdom .vieleckbild .achsenspitze { fill: var(--nacht); }
