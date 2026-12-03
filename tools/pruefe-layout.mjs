@@ -155,14 +155,14 @@ window.pruefe = (soll, pc) => {
       const zuSehen = (x, y, l) => { if (!l || !svg.matches('.form-quaderbau')) return true;
         if (!schub) { const r0 = svg.getBoundingClientRect(); svg.scrollIntoView({ block: 'center' }); const r1 = svg.getBoundingClientRect(); schub = [r1.left - r0.left, r1.top - r0.top]; }
         const e = document.elementsFromPoint(x + schub[0], y + schub[1]).find((k) => k.tagName !== 'text'); return e === l; };
-      const linien = [...svg.querySelectorAll('line.schenkel, line.strecke, line.linie, line.radius, line.gradlinie, line.aequator, line.kante, line.masslinie')].filter(breitenkreis).map((l) => [P(+l.getAttribute('x1'), +l.getAttribute('y1')), P(+l.getAttribute('x2'), +l.getAttribute('y2')), l]);
+      const linien = [...svg.querySelectorAll('line.schenkel, line.strecke, line.linie, line.radius, line.gradlinie, line.aequator, line.kante, line.masslinie, line.innenstrecke')].filter(breitenkreis).map((l) => [P(+l.getAttribute('x1'), +l.getAttribute('y1')), P(+l.getAttribute('x2'), +l.getAttribute('y2')), l]);
       // Linienzüge im Schaubild (ADR 0050) zählen Stück für Stück mit.
       for (const z of svg.querySelectorAll('polyline.zug')) { const pts = [...z.points].map((q) => P(q.x, q.y)); for (let i = 1; i < pts.length; i++) linien.push([pts[i - 1], pts[i], z]); }
       const schneidet = (b, [p, q, l]) => { // Strecke gegen Rechteck (etwas verkleinert)
         const x0 = b.x0 + 2, x1 = b.x1 - 2, y0 = b.y0 + 3, y1 = b.y1 - 3;
         for (let s = 0; s <= 40; s++) { const x = p[0] + (q[0] - p[0]) * s / 40, y = p[1] + (q[1] - p[1]) * s / 40; if (x > x0 && x < x1 && y > y0 && y < y1 && zuSehen(x, y, l)) return true; }
         return false; };
-      for (const x of k.filter((y) => /punktname|linienname|winkelname|ortsname|masszahl|figurname|teilnummer/.test(y.k))) if (linien.some((l) => schneidet(x, l))) maengel.push(id + ': „' + x.t.textContent + '“ liegt auf einer Linie');
+      for (const x of k.filter((y) => /punktname|linienname|winkelname|ortsname|masszahl|figurname|teilnummer/.test(y.k))) if (linien.some((l) => !(x.t.classList.contains('innen') && l[2].classList.contains('verdeckt')) && schneidet(x, l))) maengel.push(id + ': „' + x.t.textContent + '“ liegt auf einer Linie');
       // Kapitel 8: Ein Maß steht außen an der Figur, nie auf einer Fläche (außer im weißen Loch).
       const flaechen = [...svg.querySelectorAll('path.flaechenfuell')].map(kasten), loecher = [...svg.querySelectorAll('path.loch')].map(kasten);
       const in_ = (b, x, y) => x > b.x0 + 1 && x < b.x1 - 1 && y > b.y0 + 1 && y < b.y1 - 1;

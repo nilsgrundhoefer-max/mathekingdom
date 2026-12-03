@@ -149,9 +149,10 @@ function pruefeZahl(teil, eingabe) {
   if (typeof teil.loesung === 'string') return pruefeDezimal(teil, eingabe);
   let wert = leseZahl(eingabe);
   // Eine ganze Zahl mit Komma geschrieben („−4,0“) hat denselben Wert.
-  if (Number.isNaN(wert)) { const d = leseDezimal(eingabe); if (d && d.z % d.n === 0) wert = d.z / d.n; }
+  // Klasse 9, Kapitel 4 (ADR 0081): Mit Toleranz zählt auch eine Dezimalzahl nahe an der ganzen Lösung (12,9 statt 13).
+  if (Number.isNaN(wert)) { const d = leseDezimal(eingabe); if (d && (d.z % d.n === 0 || teil.toleranz)) wert = d.z / d.n; }
   // Heftaufgaben mit Geodreieck (Kapitel 5): Ein gemessener Kontrollwert darf um die Toleranz abweichen.
-  if (wert === teil.loesung || (teil.toleranz && Math.abs(wert - teil.loesung) <= teil.toleranz)) return { richtig: true, fehlvorstellung: null };
+  if (wert === teil.loesung || (teil.toleranz && Math.abs(wert - teil.loesung) <= teil.toleranz + 1e-9)) return { richtig: true, fehlvorstellung: null };
   // Ein typischer Fehler kann eine Dezimalzahl sein, auch wenn die Lösung eine natürliche Zahl ist (Überschlag statt genau gerechnet).
   const alsWert = (x) => { if (typeof x === 'number') return x; const d = leseDezimal(String(x ?? '')); return d ? d.z / d.n : NaN; };
   const ein = Number.isNaN(wert) ? alsWert(eingabe) : wert;

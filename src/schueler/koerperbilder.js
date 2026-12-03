@@ -19,6 +19,10 @@
 // b: { art: 'koerper', form: 'prisma', grund: [[u, v]] (Ecken der Grundfläche gegen den Uhrzeigersinn), h (Körperhöhe), liegend?: false,
 //      karo?: true (Kästchen auf der Grundfläche vorn), hoehen?: [{ von: [u, v], bis: [u, v], t?, seite?: 'links' | 'rechts' }] (gestrichelt, rechter Winkel bei `bis`),
 //      masse?: [{ von, bis, t, innen?: true }] }
+// Klasse 9, Kapitel 4 (ADR 0081): Strecken im Körper für den Satz des Pythagoras (Quader und Pyramide).
+// b: { …, hilfspunkte?: { M: ['A', 'C'] } (Mittelpunkt der genannten Punkte; ein Name zeigt den Punkt mit Namen, mit „_“ davor bleibt er unsichtbar),
+//      dreiecke?: [['A', 'C', 'G']] (gefärbtes Hilfsdreieck), strecken?: [{ von, bis, t?, frage?, stil?: 'hilfs', seite?: 1 | −1 }],
+//      rechte?: [{ s, a, b }] (Zeichen für den rechten Winkel bei s zwischen s→a und s→b, im Schrägbild verzerrt wie der Körper) }
 // Liegend (Standard) steht die Grundfläche vorn in wahrer Größe, die Körperhöhe läuft nach hinten. Stehend liegt sie unten.
 // Die Ecken heißen an der ersten Grundfläche A, B, C …, an der zweiten geht das Alphabet weiter.
 import { gluecksradSvg } from './zufallsbilder.js';
@@ -135,18 +139,87 @@ function eckigBild(b) {
   linien.sort((u, v) => (u.getAttribute('class').includes('verdeckt') ? 0 : 1) - (v.getAttribute('class').includes('verdeckt') ? 0 : 1));
   svg.append(...linien);
   const c2 = P(mc);
-  const texte = [];
+  const texte = [], namen = [], streckenTexte = [], innen = [];
   for (const [n, p3] of k.punkte) {
     const p = P(p3);
     if ((mark.ecken ?? []).includes(n) || b.alleEcken) svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 4.2, class: `ecke markiert${sicht.verdeckteEcken.includes(n) ? ' hinten' : ''}` }));
     if (!b.namen) continue;
-    texte.push(b.form === 'quader' ? festerName(m, p, n) : namenText(m, p, c2, n, k, P));
+    const name = b.form === 'quader' ? festerName(m, p, n) : namenText(m, p, c2, n, k, P);
+    namen.push({ el: name, x: m.X(p[0]), y: m.Y(p[1]) });
+    texte.push(name);
   }
-  for (const ms of b.masse ?? []) texte.push(massText(m, P(k.punkte.get(ms.von)), P(k.punkte.get(ms.bis)), c2, ms.t));
+  // Klasse 9, Kapitel 4 (ADR 0081): Hilfspunkte, Hilfsdreiecke und Strecken im Körper.
+  const hp = new Map(k.punkte);
+  for (const [n, von] of Object.entries(b.hilfspunkte ?? {})) hp.set(n, mitte3(von.map((x) => hp.get(x))));
+  const P3 = (n) => hp.get(n), P2 = (n) => P(P3(n)), XY = (p) => `${m.X(p[0])} ${m.Y(p[1])}`;
+  for (const d of b.dreiecke ?? []) svg.append(s('path', { d: pfad(m, d.map(P2)), class: 'hilfsdreieck' }));
+  for (const st of b.strecken ?? []) {
+    const p = P2(st.von), r = P2(st.bis);
+    const strich = s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(r[0]), y2: m.Y(r[1]), class: `innenstrecke${st.stil ? ` ${st.stil}` : ''}`, 'data-strecke': `${st.von}${st.bis}` });
+    innen.push(strich); svg.append(strich);
+    if (st.t) { const t = massText(m, p, r, c2, st.t, st.seite === -1); t.setAttribute('class', `masszahl innen${st.frage ? ' frage' : ''}`); texte.push(t); streckenTexte.push({ el: t, p: [m.X(p[0]), m.Y(p[1])], r: [m.X(r[0]), m.Y(r[1])] }); }
+  }
+  for (const w of b.rechte ?? []) {
+    const S0 = P3(w.s), e = (n) => { const v = minus(P3(n), S0), l = Math.hypot(...v) || 1; return v.map((x) => (x / l) * (w.k ?? 0.42)); };
+    const u = e(w.a), v = e(w.b), pl = (x, y = [0, 0, 0]) => P([S0[0] + x[0] + y[0], S0[1] + x[1] + y[1], S0[2] + x[2] + y[2]]);
+    svg.append(s('path', { d: `M${XY(pl(u))} L${XY(pl(u, v))} L${XY(pl(v))}`, class: 'rechterwinkel innen' }));
+  }
+  for (const n of Object.keys(b.hilfspunkte ?? {})) {
+    if (n.startsWith('_')) continue;
+    const p = P2(n);
+    svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 3, class: 'hilfspunkt' }));
+    const w = rad(b.hilfsnamen?.[n] ?? 270);
+    const name = s('text', { x: Z(m.X(p[0]) + 14 * Math.cos(w)), y: Z(m.Y(p[1]) - 14 * Math.sin(w) + 5.5), 'text-anchor': 'middle', class: 'punktname' }, n);
+    namen.push({ el: name, x: m.X(p[0]), y: m.Y(p[1]) });
+    texte.push(name);
+  }
+  const kantenMasse = (b.masse ?? []).map((ms) => massText(m, P2(ms.von), P2(ms.bis), c2, ms.t, ms.innen));
+  texte.push(...kantenMasse);
+  if (b.strecken?.length) entzerre(m, [...linien, ...innen], namen, streckenTexte, kantenMasse);
   if (b.augen) texte.push(...augenTexte(m, k, P, b.augen));
   if (b.vorne) texte.push(...vornePfeil(m, k, P));
   svg.append(...texte.flat());
   return svg;
+}
+// Klasse 9, Kapitel 4 (ADR 0081): Laufen Strecken durch den Körper, weichen die Namen der Punkte und die Maße an den Strecken allen
+// Linien und einander aus. Maße an Kanten bleiben, wo sie sind. Jeder Text probiert seine Plätze der Reihe nach und nimmt den ersten freien.
+// Ein Maß bleibt dabei dicht an seiner Strecke, sonst liest man es an der falschen Linie. Findet es dort keinen ganz freien Platz, darf es
+// über einer verdeckten (gestrichelten) Kante stehen: Der helle Rand um die Schrift hält es lesbar.
+function entzerre(m, striche, namen, streckenTexte, kantenMasse) {
+  const zahl = (e, x) => Number(e.getAttribute(x));
+  const linie = (l) => [zahl(l, 'x1'), zahl(l, 'y1'), zahl(l, 'x2'), zahl(l, 'y2')];
+  const linien = striche.map(linie), feste = striche.filter((l) => !l.getAttribute('class').includes('verdeckt')).map(linie);
+  const kasten = (x, y, el) => { const w = (el.getAttribute('class').includes('punktname') ? 5.6 : 4.1) * el.textContent.length + 2; return [x - w, y - 12, x + w, y + 3]; };
+  const schneidet = ([x1, y1, x2, y2], k) => {
+    let t0 = 0, t1 = 1;
+    for (const [p, q] of [[x1 - x2, x1 - k[0]], [x2 - x1, k[2] - x1], [y1 - y2, y1 - k[1]], [y2 - y1, k[3] - y1]]) {
+      if (p === 0) { if (q < 0) return false; continue; }
+      const t = q / p;
+      if (p < 0) { if (t > t1) return false; if (t > t0) t0 = t; } else { if (t < t0) return false; if (t < t1) t1 = t; }
+    }
+    return true;
+  };
+  const belegt = kantenMasse.map((el) => kasten(zahl(el, 'x'), zahl(el, 'y'), el));
+  const frei = (k, welche = linien) => k[0] >= 1 && k[1] >= 1 && k[2] <= m.B - 1 && k[3] <= m.H - 1 && !welche.some((l) => schneidet(l, k)) && !belegt.some((o) => k[0] < o[2] + 5 && o[0] < k[2] + 5 && k[1] < o[3] + 4 && o[1] < k[3] + 4);
+  const setze = (el, orte) => {
+    const ort = orte.find((o) => frei(kasten(o[0], o[1], el))) ?? orte.find((o) => frei(kasten(o[0], o[1], el), feste)) ?? orte[0];
+    el.setAttribute('x', Z(ort[0])); el.setAttribute('y', Z(ort[1]));
+    belegt.push(kasten(ort[0], ort[1], el));
+  };
+  for (const n of namen) {
+    const x0 = zahl(n.el, 'x'), y0 = zahl(n.el, 'y'), w0 = Math.atan2(n.y - (y0 - 5.5), x0 - n.x), orte = [[x0, y0]];
+    for (const weit of [15, 20]) for (const d of [0, 35, -35, 70, -70, 105, -105, 140, -140, 180]) orte.push([n.x + weit * Math.cos(w0 + rad(d)), n.y - weit * Math.sin(w0 + rad(d)) + 5.5]);
+    setze(n.el, orte);
+  }
+  for (const st of streckenTexte) {
+    const x0 = zahl(st.el, 'x'), y0 = zahl(st.el, 'y') - 5, d = [st.r[0] - st.p[0], st.r[1] - st.p[1]], l = Math.hypot(...d) || 1;
+    let nv = [-d[1] / l, d[0] / l];
+    const mx = (st.p[0] + st.r[0]) / 2, my = (st.p[1] + st.r[1]) / 2;
+    if (nv[0] * (x0 - mx) + nv[1] * (y0 - my) < 0) nv = [-nv[0], -nv[1]];
+    const breit = 6 + 4.3 * st.el.textContent.length, abst = 10 + Math.abs(nv[0]) * breit / 2 + Math.abs(nv[1]) * 7, orte = [[x0, y0 + 5]];
+    for (const mal of [1, 1.3]) for (const t of [0.5, 0.38, 0.62, 0.27, 0.73]) for (const seite of [1, -1]) orte.push([st.p[0] + t * d[0] + seite * mal * abst * nv[0], st.p[1] + t * d[1] + seite * mal * abst * nv[1] + 5]);
+    setze(st.el, orte);
+  }
 }
 // Der Name einer Ecke steht außen: in der Richtung vom Mittelpunkt des Körpers weg, um die Kanten an dieser Ecke herum gedreht.
 function namenText(m, p, c2, n, k, P) {

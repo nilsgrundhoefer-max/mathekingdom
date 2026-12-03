@@ -3,13 +3,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-// Kleiner Ersatz für das DOM: Die Zeichner brauchen nur createElementNS, setAttribute und append.
+// Kleiner Ersatz für das DOM: Die Zeichner brauchen nur createElementNS, setAttribute, append und textContent.
 class Knoten {
   constructor(tag) { this.tag = tag; this.attribute = {}; this.kinder = []; this.style = {}; }
   setAttribute(name, wert) { this.attribute[name] = String(wert); }
   getAttribute(name) { return this.attribute[name] ?? null; }
   addEventListener() {}
   append(...kinder) { this.kinder.push(...kinder); }
+  get textContent() { return this.kinder.map((k) => (k instanceof Knoten ? k.textContent : String(k))).join(''); }
   replaceChildren(...kinder) { this.kinder = kinder; }
   alle() { return [this, ...this.kinder.flatMap((k) => (k instanceof Knoten ? k.alle() : []))]; }
   klasse(name) { return this.alle().filter((k) => (k.attribute.class ?? '').split(' ').includes(name)); }
