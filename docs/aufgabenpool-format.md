@@ -588,3 +588,28 @@ Nachweise in 9.3 (`tools/pruefe-aehnlich9.mjs`; der Prüfer misst Längen und Wi
 | `aussagen`, `paare`, `frei` | Werden in 9.3 nicht nachgerechnet (Aussagen über Ähnlichkeit in Worten); `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
 
 Regeln, die die Prüfung in 9.3 erzwingt: Jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; auf F nur ganze Zahlen (auch im Text), auf G ganz oder mit ,5, auf M höchstens eine Nachkommastelle; „Strahlensatz“, „Ähnlichkeitsfaktor“, „Ähnlichkeitssatz“, „Streckzentrum“ und „X-Figur“ erst ab M, „Umkehrung“ nur auf E; nie „Taschenrechner“ und nie „Pythagoras“; Heftaufgaben nur auf M und E; jede Gleichung im Text und in richtigen Antworten stimmt (außer in Zeilen, die eine Rechnung eines Kindes zitieren); jede getippte Lösung erkennt das Dashboard als richtig.
+
+## Klasse 9 Kapitel 4: Satz des Pythagoras (ADR 0081)
+
+| Feld | Inhalt |
+|---|---|
+| `taschenrechner: true` | Das Dashboard zeigt über der Aufgabe das Band „Taschenrechner erlaubt“. In 9.4 nur auf M und E. |
+| `toleranz: 0.1` | Rundungstoleranz bei `zahl` und an einer Lücke: Ein Ergebnis, das 0,1 daneben liegt, gilt als richtig. Nur bei Aufgaben mit mehreren Rechenschritten; im Text steht dann „Runde erst am Ende auf eine Stelle nach dem Komma.“ |
+| `bild.art: "figur"`, `flaechen` | Gefärbte Vielecke in der maßstabsgetreuen Figur: `flaechen: [{ ecken, t?, frage?, farbe? }]`. So entstehen die Quadrate über den Seiten; `t` steht in der Mitte („9 cm²“ oder ein gesuchtes „?“). |
+| `bild.art: "koerper"`, `hilfspunkte` | `{ M: ["A", "C"] }`: Mittelpunkt der genannten Punkte. Ein Name zeigt den Punkt mit Namen (Richtung in `hilfsnamen`), mit „_“ davor bleibt er unsichtbar. |
+| `bild.art: "koerper"`, `dreiecke`, `strecken`, `rechte` | `dreiecke: [["A", "C", "G"]]` färbt ein Hilfsdreieck im Körper. `strecken: [{ von, bis, t?, frage?, stil?: "hilfs", seite?: 1 \| −1 }]` zeichnet Strecken im Körper (Diagonalen, Höhe, Seitenhöhe). `rechte: [{ s, a, b }]` setzt das Zeichen für den rechten Winkel bei s, im Schrägbild verzerrt wie der Körper. |
+
+Nachweise in 9.4 (`tools/pruefe-pythagoras9.mjs`; der Prüfer rechnet mit `tools/wurzel9.mjs` genau, misst Figuren im Maßstab ihrer angeschriebenen Längen und Flächen und rechnet Strecken im Körper aus dessen Maßen):
+
+| Art | Bedeutung |
+|---|---|
+| `rechnung`, `wert` | Jede Zeile stimmt mit den Lösungen der Lücken (auch mit „≈“ für gerundete Werte); die Lösung hat genau den Wert des Terms, auch mit Wurzel. |
+| `runden` | `{ term, stellen, luecke? }`: Die Lösung ist der Term, auf so viele Stellen nach dem Komma gerundet. |
+| `dreieck`, `mass` | Das Dreieck der Figur hat seinen rechten Winkel bei `recht` (oder keinen); die Strecke ab der Figur ist so lang wie die Lösung. |
+| `quadrat`, `umfang`, `inhalt` | Flächeninhalt und Umfang eines Vielecks der Figur. |
+| `abstand`, `gitterquadrat` | Entfernung zweier Punkte im Koordinatensystem; Flächeninhalt einer Gitterfigur in Kästchen. |
+| `koerper` | `{ von, bis, luecke? }`: Länge der Strecke im Körper, aus seinen Maßen gerechnet. |
+| `tripel`, `art` | a² + b² = c² gilt (nicht) für die drei Zahlen, „Ja“ oder „Nein“ in der richtigen Antwort passt dazu; das Dreieck mit diesen Seiten ist rechtwinklig, spitzwinklig oder stumpfwinklig. |
+| `urteil`, `aussagen`, `paare`, `frei` | „Stimmt.“ genau dann, wenn der behauptete Wert der Term ist; Aussagen und Paare einzeln; `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
+
+Regeln, die die Prüfung in 9.4 erzwingt: Jede Aufgabe auf F hat ein Bild, keinen Anforderungsbereich III und keine Kommazahlen; auf F und G sind alle Lösungen ganz oder enden auf ,5, und es steht kein Wurzelzeichen; `taschenrechner` nur auf M und E; „Runde …“ nur mit Taschenrechner; `toleranz` genau dann, wenn „Runde erst am Ende“ im Text steht; „Kathetenquadrat“, „Hypotenusenquadrat“, „Umkehrung“, „pythagoreisch“, „Raumdiagonale“, „Seitenhöhe“, „spitzwinklig“ und „stumpfwinklig“ erst ab M; nie „Kathetensatz“, „Höhensatz“, „Kegel“ oder „Volumen“; Heftaufgaben nur auf M und E; jede angeschriebene Länge in Figur und Körper stimmt, jedes Zeichen für den rechten Winkel steht an einem rechten Winkel; ein Gitterbild hat Breite und Höhe.

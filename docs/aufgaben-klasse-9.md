@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (840 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1104 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 840).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1104).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -2743,6 +2743,863 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* 2. Strahlensatz: BD : AC = SB : SA, a
   - ☐ Beim 2. Strahlensatz gilt BD : AC = AB : SA.
   - ☐ Aus BD : AC = SB : SA folgt immer, dass AC und BD parallel sind.
 
+## 9.4.1-S1: Ich kann im rechtwinkligen Dreieck Katheten und Hypotenuse erkennen und den Satz des Pythagoras aufstellen.
+
+Grundlage, die F übt: Im rechtwinkligen Dreieck mit dem rechten Winkel bei C die Seite gegenüber als Hypotenuse erkennen und a² + b² = c² aufschreiben
+
+Baut auf: 7.2.3-D1 (Ich kann Dreiecke nach Seiten und Winkeln einteilen und richtig beschriften.), 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Hypotenuse liegt dem rechten Winkel gegenüber. Die beiden Katheten bilden den rechten Winkel. *Beispiel:* Der rechte Winkel liegt bei C. Die Seite c liegt gegenüber. Also ist c die Hypotenuse. *Lösungsschritt:* Suche das Zeichen für den rechten Winkel. Die Seite gegenüber ist die Hypotenuse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Seite ist die Hypotenuse? _(Bild: figur)_
+  - ☐ Seite a
+  - ☐ Seite b
+  - ☑ Seite c
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Seiten sind die Katheten? _(Bild: figur)_
+  - ☑ a und b
+  - ☐ a und c
+  - ☐ b und c
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Gleichung gilt in diesem Dreieck? _(Bild: figur)_
+  - ☐ a² + c² = b²
+  - ☑ a² + b² = c²
+  - ☐ a + b = c
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Längen im Bild ab. / Die Hypotenuse ist ▢ cm lang. / Die Katheten sind ▢ cm und ▢ cm lang. _(Bild: figur)_ Lösung: h = **10**, k = **8**, l = **6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Setze die Längen aus dem Bild in den Satz des Pythagoras ein. / a² + b² = c² / ▢² + ▢² = ▢² _(Bild: figur)_ Lösung: a = **4**, b = **3**, c = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Wo liegt die Hypotenuse? _(Bild: figur)_
+  - ☐ am rechten Winkel
+  - ☐ immer unten
+  - ☑ gegenüber vom rechten Winkel
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse. Sie muss nicht c heißen und nicht unten liegen. *Beispiel:* Der rechte Winkel liegt bei A. Gegenüber liegt die Seite a. Also gilt b² + c² = a². *Lösungsschritt:* Die Hypotenuse steht in der Gleichung allein. Die Quadrate der beiden Katheten werden addiert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Seite ist die Hypotenuse? _(Bild: figur)_
+  - ☐ Seite a
+  - ☑ Seite c
+  - ☐ Seite b
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Seiten sind die Katheten? _(Bild: figur)_
+  - ☐ b und c
+  - ☑ a und c
+  - ☐ b und a
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Gleichung gilt in diesem Dreieck? _(Bild: figur)_
+  - ☑ a² + c² = b²
+  - ☐ a² + b² = c²
+  - ☐ b² + c² = a²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lies ab. / Wie lang ist die Hypotenuse? _(Bild: figur)_ Lösung: **15 cm**. Typische Fehler: 9 (pyth-hypotenuse-falsch), 12 (pyth-hypotenuse-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Setze die Längen aus dem Bild ein. / Die Hypotenuse steht allein. / ▢² + ▢² = ▢² _(Bild: figur)_ Lösung: a = **6**, b = **8**, c = **10**
+- `06` AFB III · _Argumentieren_ · Mia sagt: „Die Hypotenuse heißt immer c.“ / Beurteile mit dem Bild. _(Bild: figur)_
+  - ☐ Richtig. / Die Seite c ist in jedem Dreieck die Hypotenuse.
+  - ☑ Falsch. / Die Hypotenuse liegt dem rechten Winkel gegenüber. / Hier ist es die Seite b.
+  - ☐ Falsch. / Die Hypotenuse liegt am rechten Winkel. / Hier ist es die Seite a.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Hypotenuse liegt dem rechten Winkel gegenüber, die Katheten schließen ihn ein. Der Satz des Pythagoras: Kathetenquadrat plus Kathetenquadrat ist gleich Hypotenusenquadrat. *Lösungsschritt:* Markiere den rechten Winkel. Schreibe die Seite gegenüber allein auf eine Seite der Gleichung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Strecke ist im Dreieck KLM die Hypotenuse? _(Bild: figur)_
+  - ☐ LM
+  - ☐ KL
+  - ☑ KM
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Gleichung gilt in diesem Dreieck? _(Bild: figur)_
+  - ☐ w² + v² = u²
+  - ☑ u² + w² = v²
+  - ☐ u² + v² = w²
+  - ☐ u + w = v
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck RST liegt der rechte Winkel jedes Mal an einer anderen Ecke. / Ordne die passende Gleichung zu. Lösung: rechter Winkel bei R → RS² + RT² = ST², rechter Winkel bei S → RS² + ST² = RT², rechter Winkel bei T → RT² + ST² = RS²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist γ = 90°. / Welche Seite ist die Hypotenuse?
+  - ☐ a
+  - ☐ b
+  - ☑ c
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe h teilt das Dreieck ABC in zwei rechtwinklige Dreiecke. / Welche Seite ist im Dreieck ADC die Hypotenuse? _(Bild: figur)_
+  - ☐ q
+  - ☑ b
+  - ☐ h
+  - ☐ c
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Die Katheten schließen den rechten Winkel ein.
+  - ☐ Die Hypotenuse liegt am rechten Winkel.
+  - ☑ Die Hypotenuse ist die längste Seite im rechtwinkligen Dreieck.
+  - ☑ Der Satz des Pythagoras gilt nur im rechtwinkligen Dreieck.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in der Figur jedes rechtwinklige Teildreieck einzeln. In jedem steht die Seite gegenüber vom rechten Winkel allein. Die Gleichung lässt sich nach jedem Quadrat auflösen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h steht senkrecht auf c. / Welche Gleichung gilt im Dreieck ADC? _(Bild: figur)_
+  - ☐ p² + h² = b²
+  - ☐ q² + b² = h²
+  - ☐ a² + b² = c²
+  - ☑ q² + h² = b²
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC gilt a² + b² = c². / Löse die Gleichung nach a² auf.
+  - ☐ a = c − b
+  - ☑ a² = c² − b²
+  - ☐ a² = c² + b²
+  - ☐ a² = b² − c²
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Raute hat die Seite a und die Diagonalen e und f. / Die Diagonalen halbieren sich und stehen senkrecht aufeinander. / Welche Gleichung gilt für die Seite a? _(Bild: figur)_
+  - ☐ e² + f² = a²
+  - ☐ (e : 2)² + a² = (f : 2)²
+  - ☐ e : 2 + f : 2 = a
+  - ☑ (e : 2)² + (f : 2)² = a²
+- `04` AFB III · _Argumentieren_ · Mara schreibt zu diesem Dreieck: t² + s² = r². / Beurteile. _(Bild: figur)_
+  - ☑ Falsch. Richtig ist t² + r² = s².
+  - ☐ Falsch. Richtig ist r² + s² = t².
+  - ☐ Richtig. r liegt dem rechten Winkel gegenüber.
+  - ☐ Falsch. Richtig ist t + r = s.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe h steht senkrecht auf c. Der rechte Winkel des großen Dreiecks liegt bei C. / Ordne jedem Dreieck seine Gleichung zu. _(Bild: figur)_ Lösung: Dreieck ADC → q² + h² = b², Dreieck DBC → p² + h² = a², Dreieck ABC → a² + b² = c²
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Dreieck ABC hat den rechten Winkel bei C. / Kreuze alle richtigen Aussagen an.
+  - ☑ Die Hypotenuse ist kürzer als beide Katheten zusammen.
+  - ☑ Aus a² + b² = c² folgt b² = c² − a².
+  - ☐ Die Hypotenuse kann so lang sein wie eine Kathete.
+  - ☑ Verdoppelt man alle drei Seiten, gilt der Satz weiter.
+
+## 9.4.1-S2: Ich kann die Quadrate über den Seiten berechnen und prüfen, ob ein Dreieck rechtwinklig ist.
+
+Grundlage, die F übt: Zu einem Dreieck mit den Seiten 3, 4 und 5 die drei Quadrate berechnen und sehen, dass 9 + 16 = 25 ist
+
+Baut auf: 9.4.1-S1 (Ich kann im rechtwinkligen Dreieck Katheten und Hypotenuse erkennen und den Satz des Pythagoras aufstellen.), 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Über jeder Seite liegt ein Quadrat. Die beiden kleinen Quadrate über den Katheten sind zusammen so groß wie das große Quadrat über der Hypotenuse. *Beispiel:* Die kleinen Quadrate haben 4 cm² und 9 cm². Zusammen sind das 13 cm². So groß ist das große Quadrat. *Lösungsschritt:* Das Quadrat über einer Seite berechnest du mit Seite mal Seite. Addiere die beiden kleinen Quadrate.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie groß ist das Quadrat über der Hypotenuse? _(Bild: figur)_ Lösung: **100 cm²**. Typische Fehler: 28 (pyth-kathete-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die drei Quadrate. / Quadrat über a: 12 · 12 = ▢ cm² / Quadrat über b: 9 · 9 = ▢ cm² / Quadrat über c: beide zusammen, also ▢ cm² _(Bild: figur)_ Lösung: a = **144**, b = **81**, c = **225**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Wie groß ist das Quadrat über der Kathete a? _(Bild: figur)_ Lösung: **64 cm²**. Typische Fehler: 136 (pyth-kathete-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | Seite | Länge in cm | Quadrat in cm² |
+  |---|---|---|
+  | a | 12 | **144** |
+  | b | 9 | **81** |
+  | c | 15 | **225** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die beiden kleinen Quadrate sind zusammen so groß wie das große Quadrat. / Wie lang ist die Hypotenuse c? _(Bild: figur)_ Lösung: **15 cm**. Typische Fehler: 225 (pyth-wurzel-vergessen), 21 (pyth-wurzel-einzeln).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Rechnung passt zum Bild? _(Bild: figur)_
+  - ☑ 12² + 5² = 13²
+  - ☐ 12 + 5 = 13
+  - ☐ 12 · 2 + 5 · 2 = 13 · 2
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Quadrate über den Katheten sind zusammen so groß wie das Quadrat über der Hypotenuse. Suchst du das Quadrat über einer Kathete, ziehst du ab. *Beispiel:* Katheten 6 cm und 8 cm: 36 + 64 = 100. Das Quadrat über der Hypotenuse hat 100 cm², die Hypotenuse ist 10 cm lang. *Lösungsschritt:* Quadriere die bekannten Seiten. Addiere für die Hypotenuse, ziehe ab für eine Kathete.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie groß ist das Quadrat über der Kathete b? _(Bild: figur)_ Lösung: **25 cm²**. Typische Fehler: 313 (pyth-kathete-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. / 6² + 8² = ▢ / Das Quadrat über der Hypotenuse hat ▢ cm². / Die Hypotenuse ist ▢ cm lang. _(Bild: figur)_ Lösung: s = **100**, q = **100**, c = **10**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle für das rechtwinklige Dreieck. 
+
+  |  | Kathete | Kathete | Hypotenuse |
+  |---|---|---|---|
+  | Länge in cm | 3 | 4 | **5** |
+  | Quadrat in cm² | **9** | **16** | **25** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Quadrate über den Katheten haben 64 cm² und 225 cm². / Wie lang ist die Hypotenuse? _(Bild: figur)_ Lösung: **17 cm**. Typische Fehler: 289 (pyth-wurzel-vergessen), 23 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Quadrat über der Hypotenuse hat 169 cm². / Eine Kathete ist 5 cm lang. / Quadrat über der anderen Kathete: ▢ cm² / Länge der anderen Kathete: ▢ cm Lösung: q = **144**, k = **12**
+- `06` AFB III · _Argumentieren_ · Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. / Tom rechnet für die Hypotenuse: 6 + 8 = 14. / Er sagt: „Das Quadrat über der Hypotenuse hat 196 cm².“ / Beurteile.
+  - ☐ Stimmt nicht. / Richtig ist 28 cm².
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 100 cm².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kathetenquadrat plus Kathetenquadrat ist gleich Hypotenusenquadrat. Für die Seitenlänge ziehst du am Ende die Wurzel. *Lösungsschritt:* Schreibe auf, welche Quadrate bekannt sind. Addiere für das Hypotenusenquadrat, ziehe ab für ein Kathetenquadrat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Kathetenquadrate sind 0,81 cm² und 1,44 cm² groß. / Wie groß ist das Hypotenusenquadrat? Lösung: **2,25 cm²**. Typische Fehler: 0,63 (pyth-kathete-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat die Katheten 0,3 cm und 0,4 cm. / Kathetenquadrate: ▢ cm² und ▢ cm² / Hypotenusenquadrat: ▢ cm² / Hypotenuse: ▢ cm Lösung: a = **0,09**, b = **0,16**, q = **0,25**, c = **0,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Drei quadratische Beete liegen an den Seiten eines rechtwinkligen Dreiecks. / Die beiden kleineren sind 25 m² und 144 m² groß. / Wie lang ist eine Seite des größten Quadrats? _(Bild: figur)_ Lösung: **13 m**. Typische Fehler: 169 (pyth-wurzel-vergessen), 17 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 15 cm, 20 cm und 24 cm. / Passen die Quadrate zum Satz des Pythagoras?
+  - ☑ Nein. 225 + 400 = 625, aber 24² = 576.
+  - ☐ Ja. 15 und 20 sind kleiner als 24.
+  - ☐ Ja. 225 + 400 ist ungefähr 576.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Hypotenusenquadrat ist 1369 cm² groß, ein Kathetenquadrat 144 cm². / Das andere Kathetenquadrat: ▢ cm² / Die Kathete dazu: ▢ cm Lösung: q = **1225**, k = **35**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem rechtwinkligen Dreieck werden beide Katheten verdoppelt. / Wie ändert sich das Hypotenusenquadrat?
+  - ☐ Es wird um 4 größer.
+  - ☐ Es bleibt gleich.
+  - ☐ Es wird doppelt so groß.
+  - ☑ Es wird 4-mal so groß.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit den Quadraten wie mit Größen: Kathetenquadrat plus Kathetenquadrat ist gleich Hypotenusenquadrat. Das gilt auch, wenn nur Summen oder Verhältnisse bekannt sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat zwei gleich lange Katheten. / Das Hypotenusenquadrat ist 72 cm² groß. / Wie groß ist jedes Kathetenquadrat? Lösung: **36 cm²**. Typische Fehler: 144 (pyth-kathete-addiert), 72 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im rechtwinkligen Dreieck ist das Hypotenusenquadrat 841 cm² groß. Eine Kathete ist 20 cm lang. / Wie lang ist die andere Kathete? Lösung: **21 cm**. Typische Fehler: 441 (pyth-wurzel-vergessen), 9 (pyth-wurzel-einzeln), 821 (pyth-verdoppelt).
+- `03` AFB II · _Argumentieren_ · Die Katheten sind 5 cm und 12 cm lang. / Elif rechnet für das Hypotenusenquadrat: 5² + 12² = 10 + 24 = 34. / Beurteile.
+  - ☐ Stimmt nicht. Richtig ist 289 cm².
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 169 cm².
+  - ☐ Stimmt nicht. Richtig ist 13 cm².
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat zwei gleich lange Katheten a und die Hypotenuse c. / Welche Gleichung gilt?
+  - ☑ c² = 2 · a²
+  - ☐ c² = a²
+  - ☐ c² = 4 · a²
+  - ☐ c = 2 · a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Über den drei Seiten eines rechtwinkligen Dreiecks liegen Quadrate. / Alle drei Quadrate sind zusammen 1250 cm² groß. / Hypotenusenquadrat: ▢ cm² / Hypotenuse: ▢ cm _(Bild: figur)_ Lösung: q = **625**, c = **25**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Halbiert man beide Katheten, halbiert sich das Hypotenusenquadrat.
+  - ☐ Die Hypotenuse ist so lang wie beide Katheten zusammen.
+  - ☑ Die drei Quadrate sind zusammen doppelt so groß wie das Hypotenusenquadrat.
+  - ☑ Sind die Katheten gleich lang, ist das Hypotenusenquadrat doppelt so groß wie ein Kathetenquadrat.
+
+## 9.4.X1-B1: Ich kann den Satz des Pythagoras an Figuren nachprüfen und einen Beweis nachvollziehen.
+
+Grundlage, die F übt: Am Karogitter die Kästchen der Quadrate über den Katheten und über der Hypotenuse zählen und vergleichen
+
+Baut auf: 9.4.1-S2 (Ich kann die Quadrate über den Seiten berechnen und prüfen, ob ein Dreieck rechtwinklig ist.), 8.2.2-D1 (Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen in jedem Quadrat. Ein schräges Quadrat zählst du mit einem Trick: Zähle das große Quadrat außen herum und ziehe die vier Ecken ab. *Beispiel:* Quadrat 1 hat 4 Kästchen, Quadrat 2 hat 9 Kästchen. Zusammen sind das 13 Kästchen. *Lösungsschritt:* Zähle zuerst die geraden Quadrate. Vergleiche dann mit dem schrägen Quadrat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle die Kästchen. / Quadrat 1: ▢ Kästchen / Quadrat 2: ▢ Kästchen / Quadrat 1 und Quadrat 2 zusammen: ▢ Kästchen _(Bild: Karogitter 8 × 10; Figur mit den Ecken (2|4) (6|4) (2|6), Figur 1 mit den Ecken (2|4) (2|6) (0|6) (0|4), Figur 2 mit den Ecken (2|4) (6|4) (6|0) (2|0), Figur 3 mit den Ecken (6|4) (8|8) (4|10) (2|6))_ Lösung: a = **4**, b = **16**, s = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das schräge Quadrat Q liegt in einem großen Quadrat. / Großes Quadrat: ▢ Kästchen / In jeder Ecke liegt ein Dreieck mit 2 Kästchen. / Vier Dreiecke zusammen: ▢ Kästchen / Quadrat Q: ▢ Kästchen _(Bild: Karogitter 4 × 4; Figur mit den Ecken (0|0) (4|0) (4|4) (0|4), Figur Q mit den Ecken (2|0) (4|2) (2|4) (0|2))_ Lösung: g = **16**, v = **8**, q = **8**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Quadrat 1 hat 4 Kästchen, Quadrat 2 hat 16 Kästchen. / Quadrat 3 ist so groß wie beide zusammen. / Wie viele Kästchen hat Quadrat 3? _(Bild: Karogitter 8 × 10; Figur mit den Ecken (2|4) (6|4) (2|6), Figur 1 mit den Ecken (2|4) (2|6) (0|6) (0|4), Figur 2 mit den Ecken (2|4) (6|4) (6|0) (2|0), Figur 3 mit den Ecken (6|4) (8|8) (4|10) (2|6))_ Lösung: **20 Kästchen**. Typische Fehler: 12 (pyth-kathete-addiert), 36 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle und ergänze die Tabelle. _(Bild: Karogitter 7 × 8; Figur mit den Ecken (2|3) (5|3) (2|5), Figur 1 mit den Ecken (2|3) (2|5) (0|5) (0|3), Figur 2 mit den Ecken (2|3) (5|3) (5|0) (2|0), Figur 3 mit den Ecken (5|3) (7|6) (4|8) (2|5))_ 
+
+  | Quadrat | 1 | 2 | 1 und 2 zusammen | 3 |
+  |---|---|---|---|---|
+  | Kästchen | **4** | **9** | **13** | 13 |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Was zeigt das Bild? _(Bild: Karogitter 4 × 5; Figur mit den Ecken (1|2) (3|2) (1|3), Figur 1 mit den Ecken (1|2) (1|3) (0|3) (0|2), Figur 2 mit den Ecken (1|2) (3|2) (3|0) (1|0), Figur 3 mit den Ecken (3|2) (4|4) (2|5) (1|3))_
+  - ☐ Alle drei Quadrate sind gleich groß.
+  - ☐ Quadrat 3 ist so groß wie Quadrat 2.
+  - ☑ Quadrat 1 und Quadrat 2 sind zusammen so groß wie Quadrat 3.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das große Quadrat ist in zwei Quadrate und vier gleiche Dreiecke zerlegt. / Das große Quadrat hat 49 Kästchen. / Quadrat 1: ▢ Kästchen / Quadrat 2: ▢ Kästchen / Die vier Dreiecke zusammen: ▢ Kästchen _(Bild: Karogitter 7 × 7; Strecke durch (2|0) und (7|2), Strecke durch (0|2) und (2|7); Figur mit den Ecken (0|0) (7|0) (7|7) (0|7), Figur 1 mit den Ecken (0|0) (2|0) (2|2) (0|2), Figur 2 mit den Ecken (2|2) (7|2) (7|7) (2|7))_ Lösung: a = **4**, b = **25**, v = **20**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei gleich große Quadrate werden verschieden zerlegt. In beiden stecken dieselben vier Dreiecke. Was übrig bleibt, ist deshalb gleich groß: einmal das schräge Quadrat, einmal die zwei geraden Quadrate. *Beispiel:* Großes Quadrat 49 Kästchen, vier Dreiecke zusammen 24 Kästchen: Das schräge Quadrat hat 49 − 24 = 25 Kästchen. *Lösungsschritt:* Berechne das große Quadrat. Ziehe die vier Dreiecke ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das schräge Quadrat Q liegt in einem großen Quadrat. / Großes Quadrat: ▢ Kästchen / Ein Dreieck in der Ecke: ▢ Kästchen / Quadrat Q: ▢ Kästchen _(Bild: Karogitter 6 × 6; Figur mit den Ecken (0|0) (6|0) (6|6) (0|6), Figur Q mit den Ecken (3|0) (6|3) (3|6) (0|3))_ Lösung: g = **36**, d = **4,5**, q = **18**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie viele Kästchen hat das schräge Quadrat Q? _(Bild: Karogitter 7 × 7; Figur mit den Ecken (0|0) (7|0) (7|7) (0|7), Figur Q mit den Ecken (4|0) (7|4) (3|7) (0|3))_ Lösung: **25 Kästchen**. Typische Fehler: 49 (pyth-wurzel-einzeln), 43 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das große Quadrat hat 64 Kästchen. / Die vier Dreiecke haben zusammen 30 Kästchen. / Rest im Bild: Quadrat 1 mit ▢ Kästchen und Quadrat 2 mit ▢ Kästchen / Mit den Dreiecken in den Ecken bleibt ein schräges Quadrat übrig. / Es hat ▢ Kästchen. _(Bild: Karogitter 8 × 8; Strecke durch (3|0) und (8|3), Strecke durch (0|3) und (3|8); Figur mit den Ecken (0|0) (8|0) (8|8) (0|8), Figur 1 mit den Ecken (0|0) (3|0) (3|3) (0|3), Figur 2 mit den Ecken (3|3) (8|3) (8|8) (3|8))_ Lösung: a = **9**, b = **25**, q = **34**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle die Quadrate 1 und 2 aus. / Wie viele Kästchen hat das Quadrat 3 über der Hypotenuse? _(Bild: Karogitter 8 × 10; Figur mit den Ecken (2|4) (6|4) (2|6), Figur 1 mit den Ecken (2|4) (2|6) (0|6) (0|4), Figur 2 mit den Ecken (2|4) (6|4) (6|0) (2|0), Figur 3 mit den Ecken (6|4) (8|8) (4|10) (2|6))_ Lösung: **20 Kästchen**. Typische Fehler: 36 (pyth-wurzel-einzeln), 12 (pyth-kathete-addiert).
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Zwei gleich große Quadrate enthalten dieselben vier Dreiecke. / Im ersten bleibt das schräge Quadrat übrig. / Im zweiten bleiben die Quadrate 1 und 2 übrig. / Warum sind die Reste gleich groß? _(Bild: Karogitter 8 × 8; Strecke durch (3|0) und (8|3), Strecke durch (0|3) und (3|8); Figur mit den Ecken (0|0) (8|0) (8|8) (0|8), Figur 1 mit den Ecken (0|0) (3|0) (3|3) (0|3), Figur 2 mit den Ecken (3|3) (8|3) (8|8) (3|8))_
+  - ☐ Alle Quadrate in der Zeichnung sind gleich groß.
+  - ☑ Von gleich großen Flächen wird gleich viel weggenommen. / Die Reste sind gleich groß.
+  - ☐ Die Seite des schrägen Quadrats ist so lang wie beide anderen Seiten zusammen.
+- `06` AFB III · _Argumentieren_ · Sara zählt bei einem Dreieck: 1 + 4 = 5 / Sara sagt: „Damit ist der Satz für alle rechtwinkligen Dreiecke bewiesen.“ / Beurteile.
+  - ☑ Falsch. / Das Zählen zeigt den Satz nur für dieses eine Dreieck.
+  - ☐ Richtig. / Ein Beispiel reicht als Beweis.
+  - ☐ Richtig. / Der Satz gilt sogar in jedem Dreieck.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ergänzungsbeweis: Ein Quadrat mit der Seite a + b enthält vier gleiche rechtwinklige Dreiecke und das Quadrat über c. Jedes Dreieck hat den Flächeninhalt a · b : 2. *Lösungsschritt:* Berechne den Flächeninhalt des großen Quadrats auf zwei Arten und vergleiche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das große Quadrat enthält vier gleiche rechtwinklige Dreiecke mit den Katheten a und b. / Wie lang ist eine Seite des großen Quadrats? _(Bild: figur)_
+  - ☐ a · b
+  - ☑ a + b
+  - ☐ c
+  - ☐ 2 · c
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die vier Dreiecke in den Ecken sind gleich groß. / Welchen Flächeninhalt hat eines davon? _(Bild: figur)_
+  - ☐ c²
+  - ☐ a · b
+  - ☐ a + b
+  - ☑ a · b : 2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In der Beweisfigur ist a = 2 cm und b = 3 cm. / Großes Quadrat: ▢ cm² / Vier Dreiecke zusammen: ▢ cm² / Quadrat über c: ▢ cm² _(Bild: figur)_ Lösung: g = **25**, v = **12**, q = **13**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Gleichung beschreibt die Zerlegung des großen Quadrats? _(Bild: figur)_
+  - ☐ a² + b² = 4 · c²
+  - ☑ (a + b)² = 4 · a · b : 2 + c²
+  - ☐ (a + b)² = c²
+  - ☐ (a + b)² = a · b : 2 + c²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Quadrat mit der Seitenlänge 8 cm. / Markiere auf jeder Seite einen Punkt, immer 2 cm von der Ecke entfernt und immer im Uhrzeigersinn weiter. Verbinde die vier Punkte. / Berechne den Flächeninhalt des inneren Vierecks aus der Zerlegung. / Kontrollwerte: vier Dreiecke zusammen ▢ cm², inneres Viereck ▢ cm² Lösung: v = **24**, q = **40**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Beweis endet mit diesen Zeilen: / (a + b)² = 2ab + c² / a² + 2ab + b² = 2ab + c² / Welcher Schritt fehlt noch?
+  - ☐ Die Klammer weglassen: a² + b² = 2ab + c²
+  - ☑ Auf beiden Seiten 2ab abziehen: a² + b² = c²
+  - ☐ Auf beiden Seiten durch 2ab teilen: a² + b² = c²
+  - ☐ Auf beiden Seiten die Wurzel ziehen: a + b = c
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Flächenbeweis: (a + b)² ist der Flächeninhalt des großen Quadrats. Es besteht aus vier Dreiecken mit zusammen 2ab und dem Quadrat c². Mit der binomischen Formel folgt a² + b² = c².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welcher Term ist gleich (a + b)²?
+  - ☐ 2a + 2b
+  - ☐ a² + ab + b²
+  - ☐ a² + b²
+  - ☑ a² + 2ab + b²
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die vier Dreiecke der Beweisfigur haben die Katheten a und b. / Welchen Flächeninhalt haben sie zusammen? _(Bild: figur)_
+  - ☑ 2ab
+  - ☐ ab : 2
+  - ☐ ab
+  - ☐ 4ab
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Term seine Bedeutung in der Beweisfigur zu. _(Bild: figur)_ Lösung: (a + b)² → das große Quadrat, c² → das innere Quadrat, 2ab → die vier Dreiecke zusammen, a · b : 2 → ein Dreieck
+- `04` AFB III · _Argumentieren_ · Das innere Viereck hat vier Seiten der Länge c. / Warum sind auch seine Winkel rechte Winkel? _(Bild: figur)_
+  - ☐ Vier gleich lange Seiten ergeben immer ein Quadrat.
+  - ☑ Die beiden spitzen Winkel eines Dreiecks sind zusammen 90° groß. An jeder Ecke bleiben 180° − 90° = 90°.
+  - ☐ Das große Quadrat hat rechte Winkel, also auch das innere.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Beweisfigur mit a = 2 cm und b = 5 cm. Schreibe den Beweis mit den Buchstaben a, b und c in vier Zeilen auf. / Prüfe ihn an deiner Figur. / Kontrollwerte: großes Quadrat ▢ cm², c² = ▢ cm² Lösung: g = **49**, q = **29**
+- `06` AFB III · _Argumentieren_ · Tom schreibt den Beweis so auf: / Zeile 1: (a + b)² = 2ab + c² / Zeile 2: a² + b² = 2ab + c² / Zeile 3: a² + b² − 2ab = c² / Beurteile.
+  - ☐ Alles ist richtig. So lautet der Satz des Pythagoras.
+  - ☐ Zeile 1 ist falsch. Die vier Dreiecke haben zusammen 4ab.
+  - ☑ Zeile 2 ist falsch. Es fehlt das mittlere Glied 2ab.
+  - ☐ Zeile 3 ist falsch. Man muss die Wurzel ziehen.
+
+## 9.4.X2-U1: Ich kann mit der Umkehrung des Satzes des Pythagoras rechte Winkel herstellen und Dreiecke nach ihren Winkeln einordnen.
+
+Grundlage, die F übt: Mit der Knotenschnur ein Dreieck mit 3, 4 und 5 Abständen legen und an Zahlen prüfen, ob a² + b² = c² gilt
+
+Baut auf: 9.4.1-S2 (Ich kann die Quadrate über den Seiten berechnen und prüfen, ob ein Dreieck rechtwinklig ist.), 7.2.3-D1 (Ich kann Dreiecke nach Seiten und Winkeln einteilen und richtig beschriften.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gilt für drei Seiten a² + b² = c², dann ist das Dreieck rechtwinklig. Nimm für c immer die längste Seite. *Beispiel:* 3, 4 und 5: 9 + 16 = 25 und 5² = 25. Das Dreieck ist rechtwinklig. *Lösungsschritt:* Quadriere die beiden kürzeren Seiten und addiere. Vergleiche mit dem Quadrat der längsten Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Knotenschnur hat 12 gleiche Abstände. / Sie wird zu einem Dreieck mit den Seiten 3, 4 und 5 gespannt. / Was für ein Dreieck entsteht? _(Bild: figur)_
+  - ☐ ein Dreieck ohne rechten Winkel
+  - ☑ ein rechtwinkliges Dreieck
+  - ☐ ein Dreieck mit drei gleich langen Seiten
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ist das Dreieck rechtwinklig? / Rechne nach. / 6² + 8² = ▢ / 10² = ▢ _(Bild: figur)_ Lösung: s = **100**, q = **100**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ist das Dreieck rechtwinklig? _(Bild: figur)_
+  - ☐ Ja. / Es sieht so aus.
+  - ☐ Ja. / 5 + 6 ist größer als 8.
+  - ☑ Nein. / 25 + 36 = 61, aber 8² = 64.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. / Nur bei gleichen Ergebnissen ist das Dreieck rechtwinklig. _(Bild: figur)_ 
+
+  | Seiten in cm | Quadrate der kürzeren Seiten zusammen | Quadrat der längsten Seite |
+  |---|---|---|
+  | 3, 4, 5 | **25** | **25** |
+  | 6, 7, 9 | **85** | **81** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus drei Stäben soll ein rechtwinkliges Dreieck werden. / Zwei Stäbe sind 9 cm und 12 cm lang. / Welcher dritte Stab passt als längste Seite? _(Bild: figur)_
+  - ☑ 15 cm
+  - ☐ 16 cm
+  - ☐ 21 cm
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Knotenschnur hat 24 gleiche Abstände. / Zwei Seiten des Dreiecks sind 6 und 8 Abstände lang. / Wie viele Abstände bleiben für die dritte Seite? _(Bild: figur)_ Lösung: **10**. Typische Fehler: 14 (pyth-wurzel-einzeln), 24 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gilt für drei Seiten a² + b² = c², dann ist das Dreieck rechtwinklig. Für c nimmst du die längste Seite, auch wenn sie zuerst genannt wird. *Beispiel:* 13, 5 und 12: Die längste Seite ist 13. 25 + 144 = 169 und 13² = 169. Das Dreieck ist rechtwinklig. *Lösungsschritt:* Suche die längste Seite. Vergleiche ihr Quadrat mit der Summe der beiden anderen Quadrate.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 6 cm, 8 cm und 10 cm. / Ist es rechtwinklig? _(Bild: figur)_
+  - ☐ Nein. / 6 + 8 ist nicht 10.
+  - ☑ Ja. / 36 + 64 = 100
+  - ☐ Nein. / 12 + 16 ist nicht 20.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 5 cm, 12 cm und 13 cm. / 5² + 12² = ▢ / 13² = ▢ / Beide Ergebnisse sind gleich. / Also ist das Dreieck rechtwinklig. _(Bild: figur)_ Lösung: s = **169**, q = **169**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 17 cm, 8 cm und 15 cm. / Ist es rechtwinklig? _(Bild: figur)_
+  - ☐ Nein. / 17² + 8² ist nicht 15².
+  - ☐ Nein. / 17 + 8 ist nicht 15.
+  - ☑ Ja. / 8² + 15² = 17²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Seiten eines Dreiecks sind 9 cm und 12 cm lang. / Das Dreieck soll rechtwinklig sein. / Wie lang ist dann die dritte, längste Seite? Lösung: **15 cm**. Typische Fehler: 21 (pyth-wurzel-einzeln), 225 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fliesenleger prüft eine Ecke: Ist sie rechtwinklig? / Von der Ecke aus werden 30 cm und 40 cm markiert. / Wie weit sind die Marken bei einem rechten Winkel voneinander entfernt? Lösung: **50 cm**. Typische Fehler: 70 (pyth-wurzel-einzeln).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Dreieck mit den Seiten 3 cm, 4 cm und 5 cm ist rechtwinklig. / Jonas verdoppelt jede Seite: 6 cm, 8 cm und 10 cm. / Ist das neue Dreieck auch rechtwinklig?
+  - ☐ Nein. / Nur 3, 4 und 5 ergeben einen rechten Winkel.
+  - ☐ Nein. / 6 + 8 ist nicht 10.
+  - ☑ Ja. / 36 + 64 = 100
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Umkehrung: Gilt a² + b² = c², ist das Dreieck rechtwinklig. Ist c² größer als a² + b², ist es stumpfwinklig. Ist c² kleiner, ist es spitzwinklig. Dabei ist c die längste Seite. *Lösungsschritt:* Berechne a² + b² und c² mit der längsten Seite c. Vergleiche die beiden Zahlen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 6 cm, 7 cm und 8 cm. / Welche Art von Dreieck ist es?
+  - ☐ rechtwinklig
+  - ☐ stumpfwinklig
+  - ☑ spitzwinklig
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Dreieck die passende Art zu. Lösung: 9 cm, 12 cm, 15 cm → rechtwinklig, 8 cm, 9 cm, 11 cm → spitzwinklig, 6 cm, 8 cm, 11 cm → stumpfwinklig
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Welche drei Zahlen sind pythagoreische Zahlen?
+  - ☐ 10, 41 und 42
+  - ☑ 9, 40 und 41
+  - ☐ 9, 40 und 43
+  - ☐ 9, 40 und 49
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 1,6 cm, 3 cm und 3,4 cm. / Ist es rechtwinklig?
+  - ☐ Nein. 1,6 + 3 ist nicht 3,4.
+  - ☐ Nein. Mit Kommazahlen gibt es keinen rechten Winkel.
+  - ☑ Ja. 2,56 + 9 = 11,56
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fensterrahmen ist 50 cm breit und 120 cm hoch. Die Diagonale ist 133 cm lang. / Sind die Ecken des Rahmens rechtwinklig?
+  - ☑ Nein. Bei rechten Winkeln wäre die Diagonale 130 cm lang.
+  - ☐ Ja. 133 cm ist länger als beide Seiten.
+  - ☐ Ja. Ein Rahmen mit vier Seiten hat immer rechte Winkel.
+  - ☐ Nein. Die Diagonale müsste 170 cm lang sein.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 6 cm und 7 cm. Die dritte Seite x ist die längste. / Für welche Länge x ist das Dreieck stumpfwinklig?
+  - ☐ x = 13 cm
+  - ☑ x = 10 cm
+  - ☐ x = 15 cm
+  - ☐ x = 8 cm
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Satz: Wenn das Dreieck rechtwinklig ist, gilt a² + b² = c². Umkehrung: Wenn a² + b² = c² gilt, ist das Dreieck rechtwinklig. Für c² > a² + b² ist der Winkel gegenüber von c stumpf, für c² < a² + b² sind alle Winkel spitz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 12 cm, 35 cm und 36 cm. / Welche Art von Dreieck ist es?
+  - ☐ stumpfwinklig
+  - ☑ spitzwinklig
+  - ☐ rechtwinklig
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 28 cm und 45 cm. / Wie lang muss die dritte Seite als Hypotenuse sein, damit es rechtwinklig ist? Lösung: **53 cm**. Typische Fehler: 73 (pyth-wurzel-einzeln), 2809 (pyth-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Satz des Pythagoras: „Wenn ein Dreieck bei C rechtwinklig ist, dann gilt a² + b² = c².“ / Wie lautet die Umkehrung?
+  - ☐ Wenn ein Dreieck bei C nicht rechtwinklig ist, dann gilt a² + b² = c².
+  - ☑ Wenn a² + b² = c² gilt, dann ist das Dreieck bei C rechtwinklig.
+  - ☐ Wenn ein Dreieck bei C rechtwinklig ist, dann gilt c² = a² + b².
+  - ☐ Wenn a + b = c gilt, dann ist das Dreieck bei C rechtwinklig.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Jonas soll begründen, dass das Dreieck mit den Seiten 12 cm, 16 cm und 20 cm rechtwinklig ist. / Welche Begründung ist vollständig?
+  - ☑ Es gilt 12² + 16² = 20². Nach der Umkehrung des Satzes des Pythagoras ist das Dreieck rechtwinklig.
+  - ☐ 12 + 16 ist größer als 20. Also gibt es einen rechten Winkel.
+  - ☐ Im Dreieck gilt der Satz des Pythagoras. Er gilt in jedem Dreieck.
+  - ☐ Die Seite mit 20 cm ist die längste. Also ist sie die Hypotenuse.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Pythagoreische Zahlen lassen sich aus zwei natürlichen Zahlen m und n bauen: / a = m² − n², b = 2 · m · n und c = m² + n² / Für m = 3 und n = 2: / a = ▢, b = ▢, c = ▢ / Probe: a² + b² = ▢ Lösung: a = **5**, b = **12**, c = **13**, q = **169**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Dreieck ist c die längste Seite. / Kreuze die richtige Aussage an.
+  - ☐ Es gibt nur wenige pythagoreische Zahlen.
+  - ☐ Ist c² kleiner als a² + b², dann ist das Dreieck stumpfwinklig.
+  - ☑ Ist c² größer als a² + b², dann liegt der Seite c ein stumpfer Winkel gegenüber.
+  - ☐ Addiert man zu drei pythagoreischen Zahlen dieselbe Zahl, bleiben es pythagoreische Zahlen.
+
+## 9.4.2-L1: Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.
+
+Grundlage, die F übt: Mit Lückentext aus zwei Katheten mit pythagoreischen Zahlen die Hypotenuse berechnen
+
+Baut auf: 9.4.1-S2 (Ich kann die Quadrate über den Seiten berechnen und prüfen, ob ein Dreieck rechtwinklig ist.), 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hypotenuse gesucht: Quadriere beide Katheten und addiere. Ziehe dann die Wurzel. *Beispiel:* Katheten 3 cm und 4 cm: 9 + 16 = 25. Die Wurzel aus 25 ist 5. Die Hypotenuse ist 5 cm lang. *Lösungsschritt:* Rechne Kathete mal Kathete für beide Katheten. Addiere. Welche Zahl mal sich selbst ergibt die Summe?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Hypotenuse c. / c² = 12² + 9² / c² = ▢ / c = ▢ cm _(Bild: figur)_ Lösung: s = **225**, c = **15**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Hypotenuse c? _(Bild: figur)_ Lösung: **15 cm**. Typische Fehler: 21 (pyth-wurzel-einzeln), 225 (pyth-wurzel-vergessen), 42 (pyth-verdoppelt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Hypotenuse c. / 9² = ▢ / 12² = ▢ / Summe: ▢ / c = ▢ cm _(Bild: figur)_ Lösung: a = **81**, b = **144**, s = **225**, c = **15**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Katheten sind bekannt. / Berechne die Hypotenuse c. _(Bild: figur)_ Lösung: **13 m**. Typische Fehler: 17 (pyth-wurzel-einzeln), 169 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Hier ist die Kathete a gesucht. / Deshalb ziehst du ab. / a² = 13² − 5² / a² = ▢ / a = ▢ cm _(Bild: figur)_ Lösung: d = **144**, a = **12**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du das erste Dreieck. / Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | Dreieck | Kathete | Kathete | Summe der Quadrate | Hypotenuse |
+  |---|---|---|---|---|
+  | 1 | 9 cm | 12 cm | **225** | **15** |
+  | 2 | 5 cm | 12 cm | **169** | **13** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hypotenuse gesucht: Quadrate der Katheten addieren, dann die Wurzel ziehen. Kathete gesucht: vom Quadrat der Hypotenuse das Quadrat der anderen Kathete abziehen, dann die Wurzel ziehen. *Beispiel:* Hypotenuse 13 cm, Kathete 5 cm: 169 − 25 = 144. Die Wurzel aus 144 ist 12. Die andere Kathete ist 12 cm lang. *Lösungsschritt:* Suche zuerst die Hypotenuse. Ist sie gesucht, addierst du. Ist sie bekannt, ziehst du ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Kathete b? _(Bild: figur)_ Lösung: **12 cm**. Typische Fehler: 4 (pyth-wurzel-einzeln), 144 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Kathete a. / a² = 15² − 9² / a² = ▢ / a = ▢ cm _(Bild: figur)_ Lösung: d = **144**, a = **12**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 10 m lang. / Sie steht unten 6 m von der Wand entfernt. / Wie hoch reicht die Leiter an der Wand? _(Bild: figur)_ Lösung: **8 m**. Typische Fehler: 4 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Hypotenuse c? _(Bild: figur)_ Lösung: **12,5 cm**. Typische Fehler: 17,5 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sportplatz ist 120 m lang und 90 m breit. / Emre läuft quer über den Platz von Ecke zu Ecke. / Länge der Abkürzung: ▢ m / Am Rand entlang wären es ▢ m. / Die Abkürzung spart ▢ m. _(Bild: figur)_ Lösung: d = **150**, r = **210**, s = **60**
+- `06` AFB III · _Argumentieren_ · Die Hypotenuse ist 17 cm lang, eine Kathete 8 cm. / Lina rechnet für die andere Kathete: 17² + 8² = 353 / Beurteile. _(Bild: figur)_
+  - ☑ Falsch. / Eine Kathete ist kürzer als die Hypotenuse. / Richtig ist 289 − 64 = 225, also 15 cm.
+  - ☐ Falsch. / Richtig ist 17 − 8 = 9 cm.
+  - ☐ Richtig. / Jetzt fehlt nur noch die Wurzel aus 353.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hypotenuse: c = √(a² + b²). Kathete: a = √(c² − b²). Mit dem Taschenrechner tippst du zuerst die Summe oder die Differenz der Quadrate und ziehst dann die Wurzel. *Lösungsschritt:* Entscheide zuerst, ob die Hypotenuse oder eine Kathete gesucht ist. Runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke RS. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,3 cm**. Typische Fehler: 6 (pyth-wurzel-einzeln), 18,5 (pyth-wurzel-vergessen), 2,4 (pyth-kathete-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke QR. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **10,4 cm**. Typische Fehler: 13,4 (pyth-kathete-addiert), 6 (pyth-wurzel-einzeln), 108 (pyth-wurzel-vergessen), 10,3 (runden-abschneiden).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 8 m breit. Die Dachspitze liegt in der Mitte, 2,5 m über der Dachkante. / Wie lang ist ein Dachbalken von der Dachkante bis zur Spitze? / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,7 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 8,4 (pyth-ganze-grundseite), 6,5 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im rechtwinkligen Dreieck ist die Hypotenuse c = 9 cm und die Kathete a = 6 cm. / b² = c² − a² / b² = ▢ / b ≈ ▢ cm (gerundet auf eine Stelle nach dem Komma) Lösung: d = **45**, b = **6,7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bildschirm ist 48 cm breit und 27 cm hoch. / Die Größe eines Bildschirms ist die Länge seiner Diagonale in Zoll. 1 Zoll sind 2,54 cm. / Runde erst am Ende auf eine Stelle nach dem Komma. / Diagonale: ▢ Zoll Lösung: z = **21,7**
+- `06` AFB III · _Argumentieren_ · Die Katheten sind 5 cm und 4 cm lang. / Jonas rechnet für die Hypotenuse: √(5² + 4²) = 5 + 4 = 9 / Beurteile. Die Antworten sind auf eine Stelle nach dem Komma gerundet.
+  - ☐ Stimmt nicht. Richtig ist 3 cm.
+  - ☑ Stimmt nicht. Richtig ist 6,4 cm.
+  - ☐ Stimmt nicht. Richtig ist 41 cm.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke und rechne Schritt für Schritt. Genaue Längen bleiben als Wurzel stehen: √50 = 5√2. Mit einer Variablen stellst du zuerst die Gleichung a² + b² = c² auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 2 cm. / Gib die Länge der Hypotenuse in cm genau an. / Ziehe die Wurzel so weit wie möglich. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2√10**. Typische Fehler: 8 (pyth-wurzel-einzeln), 40 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Länge der Strecke AD. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,2 (sach-schritt-vergessen), 8 (pyth-wurzel-einzeln), 3,6 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat zwei gleich lange Katheten. Die Hypotenuse ist 6 cm lang. / Wie lang ist eine Kathete? / Runde auf eine Stelle nach dem Komma. Lösung: **4,2 cm**. Typische Fehler: 3 (pyth-wurzel-einzeln), 18 (pyth-wurzel-vergessen), 8,5 (pyth-kathete-addiert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · In einem rechtwinkligen Dreieck werden beide Katheten verdoppelt. / Wie ändert sich die Länge der Hypotenuse?
+  - ☐ Sie wird √2-mal so lang.
+  - ☐ Sie wird um 2 länger.
+  - ☑ Sie wird doppelt so lang, denn √(4a² + 4b²) = 2 · √(a² + b²).
+  - ☐ Sie wird 4-mal so lang, denn die Quadrate werden 4-mal so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem rechtwinkligen Dreieck ist eine Kathete 8 cm lang. / Die Hypotenuse ist 2 cm länger als die andere Kathete a. / Berechne a. Lösung: **15 cm**. Typische Fehler: 6 (pyth-wurzel-einzeln), 17 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Die Hypotenuse ist 7 cm lang, eine Kathete 3 cm. / Ali rechnet für die andere Kathete: √(7² + 3²) ≈ 7,6 / Beurteile. Die Antworten sind auf eine Stelle nach dem Komma gerundet.
+  - ☐ Stimmt nicht. Richtig ist 40 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 4 cm.
+  - ☑ Stimmt nicht. Richtig ist 6,3 cm.
+
+## 9.4.2-L2: Ich kann Entfernungen im Koordinatensystem und in Sachaufgaben mit dem Satz des Pythagoras bestimmen.
+
+Grundlage, die F übt: Im Koordinatensystem am eingezeichneten Hilfsdreieck die Kästchen der Katheten zählen und die Entfernung berechnen
+
+Baut auf: 9.4.2-L1 (Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.), 5.5.4-K1 (Ich kann Punkte im Koordinatensystem ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Entfernung von zwei Punkten ist die Hypotenuse im Hilfsdreieck. Die Katheten liest du am Gitter ab: so viele Kästchen nach rechts und so viele nach oben. *Beispiel:* 3 Kästchen nach rechts und 4 nach oben: 9 + 16 = 25. Die Entfernung ist 5. *Lösungsschritt:* Zähle die Kästchen an beiden Katheten. Rechne dann wie im rechtwinkligen Dreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle am Hilfsdreieck. / Die waagrechte Kathete ist ▢ Kästchen lang. / Die senkrechte Kathete ist ▢ Kästchen lang. _(Bild: Koordinatensystem 15 × 8; Punkte P(2|7), Q(14|2); Strecke durch (2|7) und (14|2), Strecke durch (2|7) und (14|7), Strecke durch (14|7) und (14|2))_ Lösung: x = **12**, y = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · An den Katheten steht ihre Länge in Kästchen. / Wie weit ist P von Q entfernt? _(Bild: Koordinatensystem 10 × 9; Punkte P(1|2), Q(9|8); Strecke durch (1|2) und (9|8), Strecke durch (1|2) und (9|2), Strecke durch (9|2) und (9|8))_ Lösung: **10 Kästchen**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne die Entfernung von P und Q. / 8² + 6² = ▢ / Entfernung: ▢ Kästchen _(Bild: Koordinatensystem 11 × 9; Punkte P(2|2), Q(10|8); Strecke durch (2|2) und (10|8), Strecke durch (2|2) und (10|2), Strecke durch (10|2) und (10|8))_ Lösung: s = **100**, d = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Wie lang ist die Strecke PQ? _(Bild: Koordinatensystem 14 × 7; Punkte P(1|6), Q(13|1); Strecke durch (1|6) und (13|1), Strecke durch (1|6) und (13|6), Strecke durch (13|6) und (13|1))_ Lösung: **13 Kästchen**. Typische Fehler: 17 (pyth-wurzel-einzeln), 169 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zähle zuerst die Kästchen an den Katheten. / Wie weit ist P von Q entfernt? _(Bild: Koordinatensystem 10 × 9; Punkte P(1|2), Q(9|8); Strecke durch (1|2) und (9|8), Strecke durch (1|2) und (9|2), Strecke durch (9|2) und (9|8))_ Lösung: **10 Kästchen**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen), 8 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Auf der Schatzkarte ist ein Kästchen 1 m lang. / Der Baum steht bei P. / Der Schatz liegt bei Q. / Wie weit ist der Schatz vom Baum entfernt? _(Bild: Koordinatensystem 11 × 8; Punkte P(2|1), Q(10|7); Strecke durch (2|1) und (10|7), Strecke durch (2|1) und (10|1), Strecke durch (10|1) und (10|7))_ Lösung: **10 m**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Katheten des Hilfsdreiecks sind die Unterschiede der Koordinaten: x-Wert minus x-Wert und y-Wert minus y-Wert. Die Entfernung ist die Hypotenuse. *Beispiel:* P(2|1) und Q(8|9): 8 − 2 = 6 und 9 − 1 = 8. Dann 36 + 64 = 100. Die Entfernung ist 10. *Lösungsschritt:* Berechne zuerst die beiden Unterschiede. Quadriere sie, addiere und ziehe die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte sind P(2|5) und Q(6|2). / Berechne die Entfernung von P und Q. _(Bild: Koordinatensystem 7 × 6; Punkte P(2|5), Q(6|2); Strecke durch (2|5) und (6|2), Strecke durch (2|5) und (6|5), Strecke durch (6|5) und (6|2))_ Lösung: **5 Kästchen**. Typische Fehler: 7 (pyth-wurzel-einzeln), 25 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte sind P(1|2) und Q(4|6). / Unterschied der x-Werte: ▢ / Unterschied der y-Werte: ▢ / Entfernung: ▢ Kästchen _(Bild: Koordinatensystem 5 × 7; Punkte P(1|2), Q(4|6); Strecke durch (1|2) und (4|6), Strecke durch (1|2) und (4|2), Strecke durch (4|2) und (4|6))_ Lösung: x = **3**, y = **4**, d = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Punkte sind 15 Kästchen voneinander entfernt. / Der Unterschied ihrer x-Werte ist 9. / Wie groß ist der Unterschied ihrer y-Werte? Lösung: **12 Kästchen**. Typische Fehler: 6 (pyth-wurzel-einzeln), 144 (pyth-wurzel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Punkte sind P(1|2) und Q(13|7). / Wie lang ist die Strecke PQ? _(Bild: Koordinatensystem 14 × 8; Punkte P(1|2), Q(13|7); Strecke durch (1|2) und (13|7), Strecke durch (1|2) und (13|2), Strecke durch (13|2) und (13|7))_ Lösung: **13 Kästchen**. Typische Fehler: 17 (pyth-wurzel-einzeln), 169 (pyth-wurzel-vergessen), 14 (pyth-koord-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Auf einer Karte ist ein Kästchen 10 m lang. / Die Schule liegt bei P. / Das Schwimmbad liegt bei Q. / Entfernung auf der Karte: ▢ Kästchen / Entfernung in Wirklichkeit: ▢ m _(Bild: Koordinatensystem 7 × 6; Punkte P(2|2), Q(6|5); Strecke durch (2|2) und (6|5), Strecke durch (2|2) und (6|2), Strecke durch (6|2) und (6|5))_ Lösung: k = **5**, w = **50**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Punkte sind P(1|1) und Q(5|4). / Elif sagt: „Die Entfernung ist 4 + 3 = 7 Kästchen.“ / Beurteile. _(Bild: Koordinatensystem 6 × 5; Punkte P(1|1), Q(5|4); Strecke durch (1|1) und (5|4), Strecke durch (1|1) und (5|1), Strecke durch (5|1) und (5|4))_
+  - ☑ Stimmt nicht. / Richtig ist 5 Kästchen.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 25 Kästchen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Entfernung von zwei Punkten: Bilde die Unterschiede der x-Werte und der y-Werte. Sie sind die Katheten eines Hilfsdreiecks. Achte bei negativen Koordinaten auf das Vorzeichen: Von −2 bis 3 sind es 5. *Lösungsschritt:* Skizziere das Hilfsdreieck. Rechne Entfernung = √(Unterschied x² + Unterschied y²).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne die Entfernung der Punkte A und B. / Runde auf eine Stelle nach dem Komma. _(Bild: Koordinatensystem 9 × 5 mit vier Quadranten, Nullpunkt bei Kästchen 5|3; Punkte A(−4|1), B(3|−2); Strecke durch (−4|1) und (3|−2))_ Lösung: **7,6**. Typische Fehler: 10 (pyth-wurzel-einzeln), 1,4 (pyth-koord-addiert), 58 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gegeben sind A(−3|−3) und B(4|3). / Unterschied der x-Werte: ▢ / Unterschied der y-Werte: ▢ / Entfernung: ▢ (gerundet auf eine Stelle nach dem Komma) _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Punkte A(−3|−3), B(4|3); Strecke durch (−3|−3) und (4|3))_ Lösung: x = **7**, y = **6**, d = **9,2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Koordinatensystem mit der Einheit 1 cm und trage A(−2|−2) und B(3|4) ein. / Zeichne das Hilfsdreieck ein und berechne die Länge der Strecke AB. Miss zur Kontrolle nach. / Kontrollwert: AB ≈ ▢ cm (gerundet auf eine Stelle nach dem Komma) Lösung: d = **7,8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Gegeben sind P(−2|−2) und Q(3|3). / Berechne die Länge der Strecke PQ. / Runde auf eine Stelle nach dem Komma. Lösung: **7,1**. Typische Fehler: 10 (pyth-wurzel-einzeln), 1,4 (pyth-koord-addiert), 50 (pyth-wurzel-vergessen), 7 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Mast wird mit einem Seil abgespannt. Das Seil ist in 5 m Höhe am Mast befestigt und 2,5 m vom Mast entfernt im Boden verankert. / Für die Knoten kommen 1 m dazu. / Wie lang muss das Seil sein? / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,6 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 5,6 (sach-schritt-vergessen), 8,5 (pyth-wurzel-einzeln).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Gegeben sind A(−4|3) und B(5|−1). / Welcher Punkt liegt näher am Nullpunkt? _(Bild: Koordinatensystem 11 × 6 mit vier Quadranten, Nullpunkt bei Kästchen 5|2; Punkte A(−4|3), B(5|−1))_
+  - ☐ B, denn A ist 7 und B nur 5,1 entfernt.
+  - ☐ B, denn 5 und −1 sind kleiner als −4 und 3.
+  - ☑ A, denn A ist 5 und B etwa 5,1 vom Nullpunkt entfernt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Seite eines Vielecks im Koordinatensystem ist die Hypotenuse eines Hilfsdreiecks. Für den Umfang berechnest du jede Seite einzeln. Ob ein Dreieck gleichschenklig oder rechtwinklig ist, zeigen die Quadrate der Seitenlängen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Entfernung der Punkte A(−2|1) und B(1|3). / Runde auf eine Stelle nach dem Komma. Lösung: **3,6**. Typische Fehler: 5 (pyth-wurzel-einzeln), 2,2 (pyth-koord-addiert), 13 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne den Umfang des Dreiecks ABC. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Koordinatensystem 7 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 3|2; Punkte A(−2|−1), B(3|0), C(0|4); Strecke durch (−2|−1) und (3|0), Strecke durch (3|0) und (0|4), Strecke durch (0|4) und (−2|−1))_ Lösung: **15,5** (bis 0.1  daneben gilt als richtig). Typische Fehler: 10,1 (sach-schritt-vergessen), 20 (pyth-wurzel-einzeln).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Dreieck ABC ist gleichschenklig. / Welche beiden Seiten sind gleich lang? _(Bild: Koordinatensystem 7 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 2|3; Punkte A(−1|−2), B(4|−1), C(0|3); Strecke durch (−1|−2) und (4|−1), Strecke durch (4|−1) und (0|3), Strecke durch (0|3) und (−1|−2))_
+  - ☐ AC und BC
+  - ☐ AB und BC
+  - ☑ AB und AC
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Ist das Dreieck ABC rechtwinklig? Begründe mit den Quadraten der Seitenlängen. _(Bild: Koordinatensystem 8 × 6 mit vier Quadranten, Nullpunkt bei Kästchen 2|3; Punkte A(1|−2), B(5|−1), C(0|2); Strecke durch (1|−2) und (5|−1), Strecke durch (5|−1) und (0|2), Strecke durch (0|2) und (1|−2))_
+  - ☐ Nein. 17 + 34 ist nicht 17.
+  - ☐ Nein. Keine Seite liegt auf einer Gitterlinie.
+  - ☑ Ja, bei A. Es gilt AB² + AC² = BC², denn 17 + 17 = 34.
+  - ☐ Ja, bei B. Es gilt AB² + BC² = AC², denn 17 + 34 = 17.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Dreieck mit A(−3|−2), B(3|−1) und C(−1|3) in ein Koordinatensystem mit der Einheit 1 cm. / Berechne die drei Seitenlängen und den Umfang. Miss zur Kontrolle nach. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: u ≈ ▢ cm Lösung: u = **17,1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Punkt P(1|−3) ist vom Punkt Q(x|5) genau 10 Einheiten entfernt. / Q liegt rechts von P. / Bestimme x. Lösung: **7**. Typische Fehler: −5 (sach-frage-verfehlt), 6 (sach-schritt-vergessen), 3 (pyth-wurzel-einzeln).
+
+## 9.4.3-P1: Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.
+
+Grundlage, die F übt: Im Rechteck das Dreieck aus Länge, Breite und Diagonale sehen und die Diagonale mit pythagoreischen Zahlen berechnen
+
+Baut auf: 9.4.2-L1 (Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.), 7.2.3-D2 (Ich kann Eigenschaften gleichschenkliger und gleichseitiger Dreiecke nutzen, auch den Basiswinkelsatz.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Diagonale teilt das Rechteck in zwei rechtwinklige Dreiecke. Die Diagonale ist die Hypotenuse, die Seiten des Rechtecks sind die Katheten. *Beispiel:* Rechteck mit 4 cm und 3 cm: 16 + 9 = 25. Die Diagonale ist 5 cm lang. *Lösungsschritt:* Suche das rechtwinklige Dreieck im Bild. Welche Seite liegt dem rechten Winkel gegenüber?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Diagonale d im Rechteck? _(Bild: figur)_ Lösung: **13 cm**. Typische Fehler: 17 (pyth-wurzel-einzeln), 169 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Diagonale d im Rechteck. / d² = 12² + 9² / d² = ▢ / d = ▢ cm _(Bild: figur)_ Lösung: q = **225**, d = **15**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h teilt das Dreieck in zwei rechtwinklige Dreiecke. / Wie lang ist die Höhe h? _(Bild: figur)_ Lösung: **8 cm**. Typische Fehler: 4 (pyth-wurzel-einzeln), 64 (pyth-wurzel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h halbiert die Grundseite. / Halbe Grundseite: 12 : 2 = ▢ cm / h² = 10² − 6² = ▢ / h = ▢ cm _(Bild: figur)_ Lösung: k = **6**, q = **64**, h = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Diagonale und eine Seite sind bekannt. / Wie lang ist die Seite b? _(Bild: figur)_ Lösung: **9 cm**. Typische Fehler: 3 (pyth-wurzel-einzeln), 81 (pyth-wurzel-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Holzrahmen ist 4 m breit und 3 m hoch. / Eine schräge Latte von Ecke zu Ecke macht es stabil. / Wie lang ist die Latte? _(Bild: figur)_ Lösung: **5 m**. Typische Fehler: 7 (pyth-wurzel-einzeln), 25 (pyth-wurzel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechteck: Die Diagonale ist die Hypotenuse. Gleichschenkliges Dreieck: Die Höhe halbiert die Grundseite. Im Hilfsdreieck sind die Höhe und die halbe Grundseite die Katheten, der Schenkel ist die Hypotenuse. *Beispiel:* Grundseite 6 cm, Schenkel 5 cm: Die halbe Grundseite ist 3 cm. 25 − 9 = 16. Die Höhe ist 4 cm lang. *Lösungsschritt:* Halbiere zuerst die Grundseite. Rechne dann im rechtwinkligen Hilfsdreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h im gleichschenkligen Dreieck. _(Bild: figur)_ Lösung: **4 cm**. Typische Fehler: 2 (pyth-wurzel-einzeln), 16 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Seite a im Rechteck. / a² = 20² − 12² = ▢ / a = ▢ cm _(Bild: figur)_ Lösung: q = **256**, a = **16**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im gleichschenkligen Dreieck sind die Grundseite und die Höhe bekannt. / Wie lang ist ein Schenkel s? _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 7 (pyth-wurzel-einzeln), 11 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Diagonale d im Rechteck? _(Bild: figur)_ Lösung: **7,5 cm**. Typische Fehler: 10,5 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zelt ist vorne 16 m breit. / Jede schräge Zeltwand ist 10 m lang. / Wie hoch ist das Zelt in der Mitte? _(Bild: figur)_ Lösung: **6 m**. Typische Fehler: 2 (pyth-wurzel-einzeln).
+- `06` AFB III · _Argumentieren_ · Ein gleichschenkliges Dreieck hat die Grundseite 10 cm und die Schenkel 13 cm. / Finn rechnet für die Höhe: 13² − 10² = 69 / Beurteile.
+  - ☑ Falsch. / Die Höhe halbiert die Grundseite. / Richtig ist 169 − 25 = 144, also 12 cm.
+  - ☐ Richtig. / Jetzt fehlt nur noch die Wurzel aus 69.
+  - ☐ Falsch. / Richtig ist 13 − 5 = 8 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in der Figur ein rechtwinkliges Hilfsdreieck: Die Diagonale im Rechteck und im Quadrat ist eine Hypotenuse. Die Höhe im gleichschenkligen und im gleichseitigen Dreieck halbiert die Grundseite. In der Raute halbieren sich die Diagonalen und stehen senkrecht aufeinander. *Lösungsschritt:* Skizziere das Hilfsdreieck mit seinen drei Seiten. Halbiere, wo nötig, und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge 3 cm. / Berechne die Länge der Diagonale d. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,2 cm**. Typische Fehler: 6 (pyth-wurzel-einzeln), 18 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seitenlänge 8 cm. / Berechne die Höhe h. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4 (sach-schritt-vergessen), 8,9 (pyth-kathete-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Raute hat die Diagonalen e = 10 cm und f = 9 cm. / Berechne die Seitenlänge a. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,5 (pyth-ganze-grundseite), 9,5 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 6,4 cm lang und 2,8 cm breit. / Berechne die Länge der Diagonale. / Runde auf eine Stelle nach dem Komma. Lösung: **7 cm**. Typische Fehler: 9,2 (pyth-wurzel-einzeln), 5,8 (pyth-kathete-addiert), 6,9 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein gleichschenkliges Dreieck mit der Grundseite 5 cm und den Schenkeln 5,5 cm. / Zeichne die Höhe auf die Grundseite ein. Berechne sie und miss nach. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: h ≈ ▢ cm Lösung: h = **4,9**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Trapez hat die parallelen Seiten a = 10 cm und c = 4 cm. Die Schenkel sind 5 cm lang. / Berechne die Höhe h des Trapezes. _(Bild: figur)_ Lösung: **4 cm**. Typische Fehler: 2 (pyth-wurzel-einzeln), 3 (sach-schritt-vergessen), 16 (pyth-wurzel-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke: Diagonalen und Höhen sind Hypotenusen oder Katheten. Genaue Ergebnisse bleiben als Wurzel stehen, zum Beispiel 6√2. Ist die Diagonale oder die Höhe gegeben, stellst du eine Gleichung für die Seite auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge 6 cm. / Gib die Länge der Diagonale in cm genau an. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6√2**. Typische Fehler: 12 (pyth-wurzel-einzeln), 72 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat eine 6 cm lange Diagonale. / Berechne die Seitenlänge. / Runde auf eine Stelle nach dem Komma. Lösung: **4,2 cm**. Typische Fehler: 3 (pyth-wurzel-einzeln), 8,5 (pyth-kathete-addiert), 18 (pyth-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Drachenviereck hat eine Symmetrieachse. / Die andere Diagonale ist 8 cm lang und teilt die Symmetrieachse in 7 cm und 3 cm. / Kurze Seite: ▢ cm, lange Seite: ▢ cm (gerundet auf eine Stelle nach dem Komma) _(Bild: figur)_ Lösung: a = **5**, b = **8,1**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Höhe 6 cm. / Berechne die Seitenlänge a. / Runde auf eine Stelle nach dem Komma. Lösung: **6,9 cm**. Typische Fehler: 12 (pyth-wurzel-einzeln), 5,2 (pyth-kathete-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seitenlänge 12 cm. / Gib die Höhe in cm genau an. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6√3**. Typische Fehler: 12√3 (pyth-ganze-grundseite), 6 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein gleichschenkliges Trapez hat die parallelen Seiten 14 cm und 6 cm und die Schenkel 9 cm. / Paul rechnet für die Höhe: √(9² − 8²) ≈ 4,1 / Beurteile. Die Antworten sind auf eine Stelle nach dem Komma gerundet. _(Bild: figur)_
+  - ☐ Stimmt nicht. Richtig ist 9,8 cm.
+  - ☐ Stimmt nicht. Richtig ist 5 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 8,1 cm.
+
+## 9.4.3-P2: Ich kann Umfang und Flächeninhalt von Figuren berechnen, in denen eine Strecke fehlt, auch in Sachaufgaben.
+
+Grundlage, die F übt: Die fehlende Seite eines rechtwinkligen Dreiecks berechnen und danach die drei Seiten zum Umfang addieren
+
+Baut auf: 9.4.3-P1 (Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.), 8.2.2-D1 (Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Oft fehlt für den Umfang noch eine Seite. Berechne sie zuerst mit dem Satz des Pythagoras. Addiere dann alle Seiten. *Beispiel:* Katheten 3 cm und 4 cm: Die Hypotenuse ist 5 cm lang. Umfang: 3 + 4 + 5 = 12 cm. *Lösungsschritt:* Berechne zuerst die fehlende Seite. Für den Umfang zählst du alle Seiten zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Hypotenuse, dann den Umfang. / Hypotenuse: ▢ cm / Umfang: ▢ cm _(Bild: figur)_ Lösung: c = **13**, u = **30**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Wie groß ist der Umfang des Dreiecks? _(Bild: figur)_ Lösung: **24 cm**. Typische Fehler: 14 (sach-schritt-vergessen), 28 (pyth-wurzel-einzeln).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Vom Rechteck sind eine Seite und die Diagonale bekannt. / Andere Seite: ▢ cm / Umfang des Rechtecks: ▢ cm _(Bild: figur)_ Lösung: b = **5**, u = **34**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe halbiert die Grundseite. / Halbe Grundseite: ▢ cm / Ganze Grundseite: ▢ cm / Umfang des Dreiecks: ▢ cm _(Bild: figur)_ Lösung: k = **5**, g = **10**, u = **36**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Höhe, dann den Flächeninhalt. / Höhe: ▢ cm / Flächeninhalt: 12 · Höhe : 2 = ▢ cm² _(Bild: figur)_ Lösung: h = **8**, A = **48**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form eines rechtwinkligen Dreiecks. / Rundherum kommt ein Zaun. / Wie lang ist der Zaun? _(Bild: figur)_ Lösung: **36 m**. Typische Fehler: 21 (sach-schritt-vergessen), 15 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für Umfang und Flächeninhalt brauchst du alle nötigen Strecken. Berechne die fehlende Seite oder die Höhe mit dem Satz des Pythagoras. Rechne erst dann den Umfang oder den Flächeninhalt. *Beispiel:* Rechteck mit Diagonale 10 cm und Seite 6 cm: Die andere Seite ist 8 cm lang. Flächeninhalt: 6 · 8 = 48 cm². *Lösungsschritt:* Schreibe auf, welche Strecke fehlt. Berechne sie im rechtwinkligen Hilfsdreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Umfang des Dreiecks. _(Bild: figur)_ Lösung: **12 cm**. Typische Fehler: 8 (sach-schritt-vergessen), 16 (pyth-kathete-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Vom Rechteck sind eine Seite und die Diagonale bekannt. / Andere Seite: ▢ cm / Flächeninhalt: ▢ cm² _(Bild: figur)_ Lösung: b = **9**, A = **108**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe und den Flächeninhalt des gleichschenkligen Dreiecks. / Höhe: ▢ cm / Flächeninhalt: ▢ cm² _(Bild: figur)_ Lösung: h = **5**, A = **60**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat eine 20 cm lange Diagonale. / Eine Seite ist 12 cm lang. / Berechne den Umfang. Lösung: **56 cm**. Typische Fehler: 28 (sach-schritt-vergessen), 48 (sach-frage-verfehlt), 192 (umfang-flaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sonnensegel hat die Form eines rechtwinkligen Dreiecks. / Die beiden kurzen Seiten sind 6 m und 8 m lang. / Der Rand bekommt einen Saum. / Länge des Saums: ▢ m / Fläche des Segels: ▢ m² Lösung: u = **24**, A = **24**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Viereck hat zwei rechte Winkel. / Berechne seinen Umfang. _(Bild: figur)_ Lösung: **30 cm**. Typische Fehler: 20 (sach-schritt-vergessen), 26 (sach-frage-verfehlt), 42 (umfang-flaeche-verwechselt).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst alle fehlenden Strecken mit einem Hilfsdreieck. Rechne mit den ungerundeten Werten weiter. Umfang: alle Randstrecken addieren. Flächeninhalt: mit der passenden Formel und der Höhe. *Lösungsschritt:* Skizziere die Figur mit dem Hilfsdreieck. Runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Umfang des rechtwinkligen Dreiecks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **15,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9 (sach-schritt-vergessen), 6,4 (sach-frage-verfehlt), 10 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seitenlänge 4 cm. / Berechne seinen Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 13,9 (formel-verwechselt), 3,5 (sach-frage-verfehlt), 8 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Trapez hat zwei rechte Winkel. / Berechne seinen Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **19,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 14,5 (sach-schritt-vergessen), 17,5 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat eine 12 cm lange Diagonale. Eine Seite ist 5 cm lang. / Berechne den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **54,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 10,9 (sach-schritt-vergessen), 60 (sach-frage-verfehlt), 27,3 (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Drachen hat einen 120 cm langen Längsstab und einen 80 cm langen Querstab. Der Querstab kreuzt den Längsstab senkrecht, 40 cm unter der Spitze, und wird von ihm halbiert. / Skizziere den Drachen. Um die vier Stabenden wird eine Schnur gespannt. Berechne ihre Länge. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: ▢ cm Lösung: u = **292**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Hauswand ist 8 m breit und bis zur Dachkante 5 m hoch. Darüber liegt ein Giebel mit 5 m langen Dachkanten. / Höhe des Giebels: ▢ m / Höhe des Hauses bis zur Spitze: ▢ m / Fläche der ganzen Wand: ▢ m² _(Bild: figur)_ Lösung: h = **3**, H = **8**, A = **52**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege zusammengesetzte Figuren in Dreiecke und Rechtecke. Fehlende Höhen und Seiten liefert der Satz des Pythagoras. Ist der Flächeninhalt gegeben, rechnest du rückwärts zur Höhe und dann weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Raute hat die Diagonalen 10 cm und 11 cm. / Berechne ihren Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **29,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,4 (sach-schritt-vergessen), 59,5 (pyth-ganze-grundseite), 55 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des gleichschenkligen Trapezes. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **44,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 6,3 (sach-schritt-vergessen), 49 (sach-frage-verfehlt), 25,2 (pyth-ganze-grundseite).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Sechseck besteht aus sechs gleichseitigen Dreiecken mit der Seitenlänge 2 cm. / Berechne den Flächeninhalt des Sechsecks. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **10,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 1,7 (sach-schritt-vergessen), 20,8 (formel-verwechselt), 12 (umfang-flaeche-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Dreieck hat den Flächeninhalt 60 cm² und die Grundseite 10 cm. / Berechne die Länge eines Schenkels. Lösung: **13 cm**. Typische Fehler: 12 (sach-schritt-vergessen), 17 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Sonnensegel hat die Form eines gleichschenkligen Dreiecks mit der Grundseite 3,6 m und den Schenkeln 4,5 m. / Skizziere das Segel mit seiner Höhe. Berechne die Höhe und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h ≈ ▢ m, A ≈ ▢ m² Lösung: h = **4,1**, A = **7,4**
+- `06` AFB III · _Argumentieren_ · Ein rechtwinkliges Dreieck hat die Katheten 5 cm und 12 cm. / Mara rechnet für den Umfang: 5 + 12 + 17 = 34 / Beurteile.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 17 cm.
+  - ☑ Stimmt nicht. Richtig ist 30 cm.
+
+## 9.4.4-K1: Ich kann Diagonalen in Würfeln und Quadern berechnen.
+
+Grundlage, die F übt: Im Quader das farbige Dreieck in einer Fläche erkennen und die Flächendiagonale berechnen
+
+Baut auf: 9.4.2-L1 (Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.), 6.3.1-Q1 (Ich kann Quader und Würfel beschreiben: Ecken, Kanten und Flächen zählen und ihre Lage angeben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Flächendiagonale teilt eine Fläche des Quaders in zwei rechtwinklige Dreiecke. Die Flächendiagonale ist die Hypotenuse, zwei Kanten sind die Katheten. *Beispiel:* Fläche mit 4 cm und 3 cm: 16 + 9 = 25. Die Flächendiagonale ist 5 cm lang. *Lösungsschritt:* Sieh dir das farbige Dreieck an. Welche zwei Kanten bilden den rechten Winkel?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Flächendiagonale d? _(Bild: Quader im Schrägbild, Maße 8 cm, 6 cm)_ Lösung: **10 cm**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das farbige Dreieck liegt im Boden des Quaders. / d² = 12² + 5² / d² = ▢ / d = ▢ cm _(Bild: Quader im Schrägbild, Maße 12 cm, 5 cm)_ Lösung: q = **169**, d = **13**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Rechnung passt zur Flächendiagonale d? _(Bild: Quader im Schrägbild, Maße 12 cm, 9 cm, 7 cm)_
+  - ☐ d = 12 + 9
+  - ☐ d² = 12² + 7²
+  - ☑ d² = 12² + 9²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das farbige Dreieck liegt in der rechten Fläche. / Wie lang ist die Flächendiagonale d? _(Bild: Quader im Schrägbild, Maße 6 cm, 8 cm)_ Lösung: **10 cm**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Flächendiagonale und eine Kante sind bekannt. / Wie hoch ist der Quader? _(Bild: Quader im Schrägbild, Maße 4 cm, ?)_ Lösung: **3 cm**. Typische Fehler: 1 (pyth-wurzel-einzeln).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kiste ist 4 dm lang und 3 dm hoch. / Vorne klebt ein Band von Ecke zu Ecke. / Wie lang ist das Band? _(Bild: Quader im Schrägbild, Maße 4 dm, 3 dm)_ Lösung: **5 dm**. Typische Fehler: 7 (pyth-wurzel-einzeln), 25 (pyth-wurzel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für die Strecke von A nach G rechnest du zweimal. Erst im Boden: Die Strecke von A nach C ist die Hypotenuse. Dann im farbigen Dreieck: Jetzt ist die Strecke von A nach C eine Kathete. *Beispiel:* Quader mit 3 cm, 4 cm und 12 cm: Im Boden ist 9 + 16 = 25, also 5 cm. Dann 25 + 144 = 169, also 13 cm. *Lösungsschritt:* Rechne zuerst die Strecke von A nach C im Boden aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Flächendiagonale ist 17 cm lang. / Berechne die Länge der Kante a. _(Bild: Quader im Schrägbild, Maße a, 8 cm)_ Lösung: **15 cm**. Typische Fehler: 9 (pyth-wurzel-einzeln).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecke von A nach G geht quer durch den Quader. / Im Boden: 12² + 16² = ▢ / Strecke von A nach C: ▢ cm / Im farbigen Dreieck: AC² + 15² = ▢ / Strecke von A nach G: ▢ cm _(Bild: Quader im Schrägbild, Maße 12 cm, 16 cm, 15 cm)_ Lösung: q = **400**, f = **20**, p = **625**, r = **25**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke von A nach G. / Rechne zuerst die Strecke von A nach C aus. _(Bild: Quader im Schrägbild, Maße 12 cm, 9 cm, 8 cm)_ Lösung: **17 cm**. Typische Fehler: 15 (pyth-flaechendiagonale), 29 (pyth-wurzel-einzeln), 23 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Wie lang ist die Flächendiagonale d im Boden? _(Bild: Quader im Schrägbild, Maße 6 cm, 4,5 cm)_ Lösung: **7,5 cm**. Typische Fehler: 10,5 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kiste ist 12 dm lang, 16 dm breit und 15 dm hoch. / Ein Stab reicht von der Ecke A bis zur Ecke G. / Diagonale im Boden: ▢ dm / Länge des Stabs: ▢ dm _(Bild: Quader im Schrägbild, Maße 12 dm, 16 dm, 15 dm)_ Lösung: f = **20**, r = **25**
+- `06` AFB III · _Argumentieren_ · Tom rechnet für die Strecke von A nach G: / 12² + 9² = 225, also 15 cm. / Beurteile. _(Bild: Quader im Schrägbild, Maße 12 cm, 9 cm, 8 cm)_
+  - ☑ Falsch. / Das ist erst die Strecke von A nach C. / Mit der Höhe sind es 17 cm.
+  - ☐ Richtig. / Die Rechnung ist fertig.
+  - ☐ Falsch. / Richtig ist 12 + 9 + 8 = 29 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Flächendiagonale liegt in einer Fläche, die Raumdiagonale geht quer durch den Körper. Für die Raumdiagonale rechnest du zweimal: erst die Diagonale im Boden, dann das Dreieck mit der Höhe. Kurz: d² = a² + b² + c². *Lösungsschritt:* Skizziere das Hilfsdreieck flach. Bei der Raumdiagonale sind die Katheten die Diagonale im Boden und die Höhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat die Kantenlänge 4 cm. / Berechne die Länge einer Flächendiagonale. / Runde auf eine Stelle nach dem Komma. _(Bild: Würfel im Schrägbild, Maße 4 cm, 4 cm)_ Lösung: **5,7 cm**. Typische Fehler: 8 (pyth-wurzel-einzeln), 6,9 (pyth-flaechendiagonale), 5,6 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Raumdiagonale d des Quaders. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 6 cm, 4 cm, 2 cm)_ Lösung: **7,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,2 (pyth-flaechendiagonale), 12 (pyth-wurzel-einzeln).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat die Kantenlänge 8 cm. / Berechne die Raumdiagonale. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **13,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 11,3 (pyth-flaechendiagonale), 24 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader ist 6,5 cm lang, 5 cm breit und 5 cm hoch. / Berechne die Flächendiagonale der vorderen Fläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 6,5 cm, 5 cm, 5 cm)_ Lösung: **8,2 cm**. Typische Fehler: 11,5 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Schrägbild eines Quaders mit a = 6 cm, b = 5 cm und c = 4 cm. / Zeichne die Raumdiagonale und ihr Hilfsdreieck ein. Berechne die Raumdiagonale. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: d ≈ ▢ cm Lösung: d = **8,8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kiste ist innen 80 cm lang, 60 cm breit und 50 cm hoch. / Passt ein 106 cm langer gerader Stab hinein? / Die Längen sind auf eine Stelle nach dem Komma gerundet.
+  - ☑ Ja. Die Raumdiagonale ist 111,8 cm lang.
+  - ☐ Nein. Die längste Kante ist nur 80 cm lang.
+  - ☐ Nein. Die längste Strecke ist die Diagonale im Boden mit 100 cm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche das rechtwinklige Dreieck im Körper und zeichne es flach. Bei Mittelpunkten von Kanten sind die Katheten halbe Kanten oder Strecken in einer Fläche. Genaue Ergebnisse bleiben als Wurzel stehen: Im Würfel mit der Kante a ist die Raumdiagonale a√3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat die Kantenlänge 7 cm. / Gib die Länge der Raumdiagonale in cm genau an. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7√3**. Typische Fehler: 7√2 (pyth-flaechendiagonale), 21 (pyth-wurzel-einzeln).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader ist 8 cm lang und 5 cm breit. Seine Raumdiagonale ist 12 cm lang. / Berechne die Höhe des Quaders. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **7,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8,9 (sach-schritt-vergessen), 15,3 (pyth-kathete-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Würfel mit der Kantenlänge 4 cm bilden die Ecken A, C und F ein Dreieck. / Berechne den Umfang dieses Dreiecks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Würfel im Schrägbild, Maße 4 cm)_ Lösung: **17 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12 (formel-verwechselt), 5,7 (sach-frage-verfehlt), 15,3 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · M ist der Mittelpunkt der Kante AB, N der Mittelpunkt der Kante CG. / Berechne die Länge der Strecke MN. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 10 cm, 6 cm, 6 cm)_ Lösung: **8,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,1 (sach-schritt-vergessen), 7,8 (pyth-flaechendiagonale).
+- `05` AFB II · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Ein Quader hat die Kanten a = 9 cm, b = 6 cm und c = 4 cm. / Berechne die drei verschiedenen Flächendiagonalen und die Raumdiagonale. Begründe: Die Raumdiagonale ist länger als jede Flächendiagonale. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: längste Flächendiagonale ≈ ▢ cm, Raumdiagonale ≈ ▢ cm Lösung: f = **10,8**, r = **11,5**
+- `06` AFB III · _Argumentieren_ · Ein Würfel hat die Kantenlänge 7 cm. / Mara rechnet für die Raumdiagonale: √(7² + 7²) ≈ 9,9 / Beurteile. Die Antworten sind auf eine Stelle nach dem Komma gerundet.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 12,1 cm.
+  - ☐ Stimmt nicht. Richtig ist 21 cm.
+  - ☐ Stimmt nicht. Richtig ist 14 cm.
+
+## 9.4.4-K2: Ich kann Strecken in Pyramiden berechnen und Sachaufgaben zu Körpern lösen.
+
+Grundlage, die F übt: Am Bild eines Körpers das farbige rechtwinklige Dreieck erkennen und seine dritte Seite berechnen
+
+Baut auf: 9.4.4-K1 (Ich kann Diagonalen in Würfeln und Quadern berechnen.), 9.4.3-P1 (Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Körper steckt ein rechtwinkliges Dreieck. Es ist farbig. Die Seite gegenüber vom rechten Winkel ist die Hypotenuse. *Beispiel:* Katheten 3 cm und 4 cm: 9 + 16 = 25. Die Hypotenuse ist 5 cm lang. *Lösungsschritt:* Suche den rechten Winkel im farbigen Dreieck. Welche Seite liegt gegenüber?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild siehst du eine Pyramide. / Das farbige Dreieck ist rechtwinklig. / Wie lang ist die Strecke s? _(Bild: koerper)_ Lösung: **10 cm**. Typische Fehler: 14 (pyth-wurzel-einzeln), 100 (pyth-wurzel-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Strecke s in der Pyramide. / s² = 6² + 8² / s² = ▢ / s = ▢ cm _(Bild: koerper)_ Lösung: q = **100**, s = **10**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das farbige Dreieck in der Pyramide ist rechtwinklig. / Welche Seite ist die Hypotenuse? _(Bild: koerper)_
+  - ☐ die Strecke von M nach N
+  - ☐ die Strecke von M nach S
+  - ☑ die Strecke von N nach S
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zelt hat die Form einer Pyramide. / Die Stange in der Mitte ist 4 m hoch. / Vom Fuß der Stange bis zum Rand sind es 3 m. / Wie lang ist die Strecke s auf der Zeltwand? _(Bild: koerper)_ Lösung: **5 m**. Typische Fehler: 7 (pyth-wurzel-einzeln), 25 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe h ist eine Kathete im farbigen Dreieck. / Wie hoch ist die Pyramide? _(Bild: koerper)_ Lösung: **12 cm**. Typische Fehler: 6 (pyth-wurzel-einzeln).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Schrank ist 12 dm tief und 9 dm hoch. / An der rechten Seite läuft ein Kabel von Ecke zu Ecke. / Wie lang ist das Kabel? _(Bild: Quader im Schrägbild, Maße 12 dm, 9 dm)_ Lösung: **15 dm**. Typische Fehler: 21 (pyth-wurzel-einzeln), 225 (pyth-wurzel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In der Pyramide bilden die Höhe und die halbe Grundkante den rechten Winkel. Die Strecke s auf der Seitenfläche ist die Hypotenuse. *Beispiel:* Grundkante 6 cm, Höhe 4 cm: Die halbe Grundkante ist 3 cm. 9 + 16 = 25, also s = 5 cm. *Lösungsschritt:* Halbiere zuerst die Grundkante.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat die Grundkante 12 cm und die Höhe 8 cm. / Halbe Grundkante: ▢ cm / Strecke s: ▢ cm _(Bild: koerper)_ Lösung: k = **6**, s = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecke s und die halbe Grundkante sind bekannt. / Wie hoch ist die Pyramide? _(Bild: koerper)_ Lösung: **8 cm**. Typische Fehler: 4 (pyth-wurzel-einzeln).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat die Grundkante 30 cm. / Die Strecke s ist 25 cm lang. / Berechne die Höhe h der Pyramide. _(Bild: koerper)_ Lösung: **20 cm**. Typische Fehler: 10 (pyth-wurzel-einzeln).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Aquarium ist 12 dm lang und 5 dm breit. / Ein Stab liegt am Boden von Ecke zu Ecke. / Wie lang ist der Stab? Lösung: **13 dm**. Typische Fehler: 17 (pyth-wurzel-einzeln), 169 (pyth-wurzel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dach hat die Form einer Pyramide. / Die Grundkante ist 12 m lang. / Das Dach ist 8 m hoch. / Strecke s auf der Dachfläche: ▢ m / Unterschied zwischen s und der Höhe: ▢ m _(Bild: koerper)_ Lösung: s = **10**, u = **2**
+- `06` AFB III · _Argumentieren_ · Die Pyramide hat die Grundkante 10 cm und die Höhe 12 cm. / Sara rechnet für die Strecke s: 10² + 12² = 244 / Beurteile. _(Bild: koerper)_
+  - ☐ Falsch. / Richtig ist 5 + 12 = 17 cm.
+  - ☐ Richtig. / Jetzt fehlt nur noch die Wurzel aus 244.
+  - ☑ Falsch. / Im Dreieck steht die halbe Grundkante. / Richtig ist 25 + 144 = 169, also 13 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In der quadratischen Pyramide bilden die Höhe h, die halbe Grundkante und die Seitenhöhe ein rechtwinkliges Dreieck. Der rechte Winkel liegt in der Mitte der Grundfläche, die Seitenhöhe ist die Hypotenuse. *Lösungsschritt:* Skizziere das Hilfsdreieck flach. Trage die Höhe, die halbe Grundkante und die Seitenhöhe ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante 8 cm und die Höhe 7 cm. / Berechne die Seitenhöhe s. / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **8,1 cm**. Typische Fehler: 10,6 (pyth-ganze-grundseite), 11 (pyth-wurzel-einzeln), 8 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante 8 cm und die Seitenhöhe 9 cm. / Berechne die Höhe h der Pyramide. / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **8,1 cm**. Typische Fehler: 4,1 (pyth-ganze-grundseite), 9,8 (pyth-kathete-addiert), 5 (pyth-wurzel-einzeln), 8 (runden-abschneiden).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turmdach ist eine quadratische Pyramide mit der Grundkante 8 m und der Höhe 5 m. / Jede der vier Dachflächen ist ein Dreieck. Berechne den Flächeninhalt einer Dachfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **25,6 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 6,4 (sach-schritt-vergessen), 20 (formel-verwechselt), 51,2 (formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Schrank ist 2,2 m hoch und 0,6 m tief. / Beim Aufstellen wird er über eine Kante gekippt. Dann zählt die Diagonale der Seitenwand. / Berechne ihre Länge. / Runde auf eine Stelle nach dem Komma. Lösung: **2,3 m**. Typische Fehler: 2,8 (pyth-wurzel-einzeln), 2,2 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide ist 7 cm hoch. Ihre Seitenhöhe ist 10 cm lang. / Berechne die Grundkante. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **14,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,1 (sach-schritt-vergessen), 24,4 (pyth-kathete-addiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Glaspyramide vor einem Museum ist quadratisch. / Ihre Grundkante ist 34 m lang, ihre Höhe 21 m. / Ein Fensterputzer steigt von der Mitte einer Grundkante gerade zur Spitze und wieder zurück. / Wie lang ist sein Weg? / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **54 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 27 (sach-frage-verfehlt), 79,9 (pyth-ganze-grundseite).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Seitenhöhe und Seitenkante gehören zu verschiedenen Dreiecken: Die Seitenhöhe bildet mit der Höhe und der halben Grundkante ein Dreieck, die Seitenkante mit der Höhe und der halben Diagonale der Grundfläche. Die halbe Diagonale im Quadrat mit der Seite a ist (a : 2) · √2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante 9 cm und die Höhe 6,5 cm. / Berechne die Seitenhöhe. / Runde auf eine Stelle nach dem Komma. Lösung: **7,9 cm**. Typische Fehler: 11,1 (pyth-ganze-grundseite), 11 (pyth-wurzel-einzeln).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Seitenkante s der Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **10,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9,8 (sach-frage-verfehlt), 12 (pyth-ganze-grundseite).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante 6 cm und die Seitenkante 9 cm. / Berechne die Höhe der Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **7,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8,5 (sach-frage-verfehlt), 6,7 (pyth-ganze-grundseite).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Alle acht Kanten einer quadratischen Pyramide sind 10 cm lang. / Gib die Höhe der Pyramide in cm genau an. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5√2**. Typische Fehler: 5√3 (sach-frage-verfehlt), 10√2 (pyth-ganze-grundseite).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Zelt hat die Form einer quadratischen Pyramide mit der Grundkante 4 m. Die vier Zeltstangen liegen an den Seitenkanten und sind je 4,5 m lang. / Skizziere das Zelt mit beiden Hilfsdreiecken. Berechne die Höhe des Zelts und die Seitenhöhe einer Zeltwand. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Höhe ≈ ▢ m, Seitenhöhe ≈ ▢ m Lösung: h = **3,5**, s = **4**
+- `06` AFB III · _Argumentieren_ · Eine quadratische Pyramide hat die Grundkante 6 cm und die Höhe 7 cm. / Ole rechnet für die Seitenkante: √(7² + 3²) ≈ 7,6 / Beurteile. Die Antworten sind auf eine Stelle nach dem Komma gerundet.
+  - ☐ Stimmt nicht. Richtig ist 10 cm.
+  - ☐ Stimmt nicht. Richtig ist 9,2 cm.
+  - ☑ Stimmt nicht. Richtig ist 8,2 cm.
+  - ☐ Stimmt.
+
+## 9.4.X3-V1: Ich kann Formeln für Diagonalen und Höhen nutzen und Strecken in Abhängigkeit von einer Variablen angeben.
+
+Grundlage, die F übt: Zu einer Figur die passende Formel auswählen und Zahlen einsetzen
+
+Baut auf: 9.4.3-P1 (Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.), 9.1.6-V1 (Ich kann teilweise die Wurzel ziehen und so Quadratwurzeln vereinfachen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Formel ist der Satz des Pythagoras mit den Buchstaben der Figur. Die Hypotenuse steht allein. Für die Buchstaben setzt du die Zahlen ein. *Beispiel:* Rechteck mit a = 4 cm und b = 3 cm: d² = 4² + 3² = 25. Also ist d = 5 cm. *Lösungsschritt:* Suche das rechtwinklige Dreieck. Die Seite gegenüber vom rechten Winkel steht in der Formel allein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Formel passt zur Diagonale d im Rechteck? _(Bild: figur)_
+  - ☑ d² = a² + b²
+  - ☐ d² = a² − b²
+  - ☐ d = a + b
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für die Diagonale im Rechteck gilt d² = a² + b². / Setze a = 4 cm und b = 3 cm ein. / d² = ▢ / d = ▢ cm _(Bild: figur)_ Lösung: q = **25**, d = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Im Dreieck sind zwei Seiten gleich lang. / Sie heißen s. / Die halbe Grundseite heißt k. / Welche Formel passt zur Höhe h? _(Bild: figur)_
+  - ☐ h² = s² + k²
+  - ☑ h² = s² − k²
+  - ☐ h = s − k
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für die Höhe h im Dreieck gilt h² = s² − k². / Setze s = 13 cm und k = 5 cm ein. / h² = ▢ / h = ▢ cm _(Bild: figur)_ Lösung: q = **144**, h = **12**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für die Diagonale im Rechteck gilt d² = a² + b². / Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | a in cm | b in cm | d in cm |
+  |---|---|---|
+  | 3 | 4 | **5** |
+  | 6 | 8 | **10** |
+  | 12 | 5 | **13** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Leiter mit der Länge s steht im Abstand a an der Wand. / Für die Höhe h gilt h² = s² − a². / Wie groß ist h für s = 15 m und a = 9 m? _(Bild: figur)_ Lösung: **12 m**. Typische Fehler: 6 (pyth-wurzel-einzeln), 144 (pyth-wurzel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Formel mit den Buchstaben der Figur auf: Die Hypotenuse steht allein. Suchst du eine Kathete, stellst du um: Kathete² = Hypotenuse² − andere Kathete². *Beispiel:* Rechteck mit Diagonale d = 10 cm und Seite a = 6 cm: b² = d² − a² = 100 − 36 = 64. Also ist b = 8 cm. *Lösungsschritt:* Schreibe zuerst die Formel mit Buchstaben auf. Setze danach die Zahlen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Rechteck sind die Diagonale d und die Seite a bekannt. / Welche Formel passt zur Seite b? _(Bild: figur)_
+  - ☐ b = d − a
+  - ☐ b² = d² + a²
+  - ☑ b² = d² − a²
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Für die Seite b im Rechteck gilt b² = d² − a². / Ergänze die Tabelle. 
+
+  | d in cm | a in cm | b² in cm² | b in cm |
+  |---|---|---|---|
+  | 13 | 12 | **25** | **5** |
+  | 17 | 15 | **64** | **8** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jeder Strecke ihre Formel zu. Lösung: Diagonale d im Rechteck mit den Seiten a und b → d² = a² + b², Diagonale d im Quadrat mit der Seite a → d² = a² + a², Höhe h im gleichschenkligen Dreieck mit Schenkel s und halber Grundseite k → h² = s² − k²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Quadrat gilt für die Diagonale d² = a² + a². / Wie groß ist d² für a = 5 cm? _(Bild: figur)_ Lösung: **50 cm²**. Typische Fehler: 20 (pyth-verdoppelt), 25 (sach-schritt-vergessen), 10 (pyth-wurzel-einzeln).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiger Platz hat die Länge a und die Breite b. / Für den Weg d quer über den Platz gilt: d² = a² + b² / Für a = 12 m und b = 9 m ist d = ▢ m. / Der Weg am Rand entlang ist ▢ m lang. _(Bild: figur)_ Lösung: d = **15**, r = **21**
+- `06` AFB III · _Argumentieren_ · Im gleichschenkligen Dreieck ist s = 13 cm und die ganze Grundseite 10 cm lang. / Ole setzt in h² = s² − k² ein: h² = 13² − 10² / Beurteile. _(Bild: figur)_
+  - ☐ Falsch. / Richtig ist h = 13 − 5 = 8 cm.
+  - ☑ Falsch. k ist die halbe Grundseite. / Richtig ist h² = 13² − 5² = 144, also h = 12 cm.
+  - ☐ Richtig. / Die Grundseite wird ganz eingesetzt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Formeln aus dem Satz des Pythagoras: Im Quadrat mit der Seite a ist die Diagonale d = a · √2. Im gleichseitigen Dreieck mit der Seite a ist die Höhe h = (a : 2) · √3. *Lösungsschritt:* Wähle die passende Formel und setze die Seitenlänge für die Variable ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Quadrat gilt d = a · √2. / Berechne die Diagonale für a = 3 cm. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,2 cm**. Typische Fehler: 6 (pyth-wurzel-einzeln), 18 (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im gleichseitigen Dreieck gilt h = (a : 2) · √3. / Berechne die Höhe für a = 5 cm. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,3 cm**. Typische Fehler: 8,7 (pyth-ganze-grundseite), 2,5 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Quadrat mit der Seite a gilt d² = a² + a² = 2 · a². / Welche Formel folgt daraus für die Diagonale d?
+  - ☐ d = 2 · a
+  - ☐ d = a² · √2
+  - ☑ d = a · √2
+  - ☐ d = a + √2
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Quadrat gilt d = a · √2. / Die Diagonale ist 10 cm lang. Berechne die Seitenlänge a. / Runde auf eine Stelle nach dem Komma. Lösung: **7,1 cm**. Typische Fehler: 14,1 (pyth-kathete-addiert), 5 (pyth-wurzel-einzeln), 7 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Leite die Formel h = (a : 2) · √3 für die Höhe im gleichseitigen Dreieck her. Beginne mit h² = a² − (a : 2)². / Zeichne dann ein gleichseitiges Dreieck mit a = 8 cm und miss die Höhe. / Kontrollwert: h ≈ ▢ cm (gerundet auf eine Stelle nach dem Komma) Lösung: h = **6,9**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seite a und die Höhe h = (a : 2) · √3. / Welche Formel gilt für seinen Flächeninhalt A?
+  - ☐ A = 3 · a
+  - ☐ A = (a : 2) · √3
+  - ☐ A = (a² : 2) · √3
+  - ☑ A = (a² : 4) · √3
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In Abhängigkeit von e heißt: Das Ergebnis ist ein Term mit e. Rechne mit e wie mit einer Zahl: (3e)² = 9e². Ziehe die Wurzel so weit wie möglich: √(25e²) = 5e und √(2e²) = e√2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat die Katheten 8e und 15e. / Die Variable e steht für eine positive Zahl. / Gib die Länge der Hypotenuse in Abhängigkeit von e an. _(Term eintippen, Tasten e; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **17e**. Typische Fehler: 23e (pyth-wurzel-einzeln), 289e (pyth-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge 3e. / Die Variable e steht für eine positive Zahl. / Gib die Länge der Diagonale in Abhängigkeit von e an. _(Term eintippen, Tasten e; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3e√2**. Typische Fehler: 6e (pyth-wurzel-einzeln), 18e (pyth-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat die Seitenlängen e und 4e. / Die Variable e steht für eine positive Zahl. / Gib die Länge der Diagonale in Abhängigkeit von e an. _(Bild: figur)_ _(Term eintippen, Tasten e; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **e√17**. Typische Fehler: 5e (pyth-wurzel-einzeln), 17e (pyth-wurzel-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seitenlänge 4e. / Die Variable e steht für eine positive Zahl. / Gib die Höhe in Abhängigkeit von e an. _(Bild: figur)_ _(Term eintippen, Tasten e; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2e√3**. Typische Fehler: 4e√3 (pyth-ganze-grundseite), 2e (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Würfel hat die Kantenlänge e. Stelle Formeln für die Diagonale einer Fläche und für die Raumdiagonale auf. / Prüfe deine Formeln für e = 6 cm. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Diagonale der Fläche ≈ ▢ cm, Raumdiagonale ≈ ▢ cm Lösung: f = **8,5**, r = **10,4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein gleichseitiges Dreieck hat die Seitenlänge 2e. / Welcher Term gibt seinen Flächeninhalt an?
+  - ☐ 6e
+  - ☐ 4e²
+  - ☐ 2e² · √3
+  - ☑ e² · √3
+  - ☐ e · √3
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -3185,16 +4042,19 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `strahlensatz-abschnitt` | Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S. | Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen. | Du nimmst bei den Parallelen jetzt die ganze Strecke ab S. |
 | `strahlensatz-ohne-parallele` | Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind. | Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln. | Du prüfst jetzt zuerst die Parallelen. |
 | `ecken-falsch-zugeordnet` | Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln. | Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören. | Du ordnest die Ecken jetzt nach gleichen Winkeln zu. |
+| `pyth-wurzel-einzeln` | Zieht die Wurzel aus jedem Summanden einzeln und rechnet √(a² + b²) = a + b, addiert also nur die Seiten. | Die Wurzel aus einer Summe ist nicht die Summe der Wurzeln. Addiere zuerst die beiden Quadrate und ziehe dann die Wurzel. | Du addierst jetzt erst die Quadrate und ziehst dann die Wurzel. |
+| `pyth-hypotenuse-falsch` | Erkennt die Hypotenuse nicht: hält immer die Seite c oder die unten liegende Seite dafür, statt die Seite gegenüber vom rechten Winkel. | Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse, sie ist immer die längste Seite. | Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel. |
+| `pyth-kathete-addiert` | Addiert die Quadrate auch dann, wenn eine Kathete gesucht ist, statt das Kathetenquadrat vom Hypotenusenquadrat abzuziehen. | Hier ist eine Kathete gesucht. Sie ist kürzer als die Hypotenuse: Ziehe das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse ab. | Du ziehst bei einer gesuchten Kathete jetzt die Quadrate voneinander ab. |
+| `pyth-verdoppelt` | Verdoppelt die Seitenlänge, statt sie zu quadrieren (5² = 10). | Quadrieren heißt: die Zahl mit sich selbst malnehmen. 5² ist 5 · 5 = 25, nicht 2 · 5. | Du nimmst beim Quadrieren die Zahl jetzt mit sich selbst mal. |
+| `pyth-wurzel-vergessen` | Gibt das Quadrat der Seite an und zieht am Ende die Wurzel nicht (nennt c² statt c). | Du hast das Quadrat der Seite berechnet. Ziehe noch die Wurzel, dann hast du die Seitenlänge. | Du ziehst am Ende jetzt noch die Wurzel. |
+| `pyth-ohne-rechten-winkel` | Wendet den Satz des Pythagoras in einem Dreieck ohne rechten Winkel an. | Der Satz des Pythagoras gilt nur im rechtwinkligen Dreieck. Prüfe zuerst, ob es einen rechten Winkel gibt. | Du prüfst jetzt zuerst den rechten Winkel. |
+| `pyth-ganze-grundseite` | Rechnet bei der Höhe im gleichschenkligen Dreieck oder bei der Pyramide mit der ganzen statt der halben Grundseite. | Die Höhe teilt die Grundseite in zwei gleiche Hälften. Im Hilfsdreieck ist eine Kathete nur die halbe Grundseite. | Du rechnest bei der Höhe jetzt mit der halben Grundseite. |
+| `pyth-flaechendiagonale` | Hält die Flächendiagonale für die Raumdiagonale oder rechnet für die Raumdiagonale nur mit zwei der drei Kanten. | Die Raumdiagonale geht quer durch den Körper. Berechne zuerst die Diagonale der Grundfläche und rechne dann mit der Höhe weiter. | Du rechnest für die Raumdiagonale jetzt zwei Schritte. |
+| `pyth-koord-addiert` | Addiert im Koordinatensystem die Koordinaten oder nimmt die Koordinaten selbst als Katheten, statt die Unterschiede zu bilden. | Die Katheten des Hilfsdreiecks sind die Unterschiede: x-Wert minus x-Wert und y-Wert minus y-Wert. | Du nimmst jetzt die Unterschiede der Koordinaten. |
+| `pyth-satz-umkehrung` | Verwechselt den Satz des Pythagoras mit seiner Umkehrung: schließt vom rechten Winkel auf die Gleichung, wo von der Gleichung auf den rechten Winkel geschlossen werden muss, oder setzt den rechten Winkel schon voraus. | Der Satz geht vom rechten Winkel zur Gleichung a² + b² = c². Die Umkehrung geht den anderen Weg: von der Gleichung zum rechten Winkel. | Du unterscheidest jetzt den Satz und seine Umkehrung. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.4.1-L1 Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen. Baut auf: nur Grundschulstoff
-- 9.4.X1-L1 Ich kann den Satz des Pythagoras beweisen. Baut auf: nur Grundschulstoff
-- 9.4.X2-L1 Ich kann die Umkehrung des Satzes des Pythagoras beweisen. Baut auf: nur Grundschulstoff
-- 9.4.2-L1 Ich kann mit dem Satz des Pythagoras Hypotenusen und Katheten im rechtwinkligen Dreieck berechnen und so Entfernungen im Koordinatensystem bestimmen. Baut auf: nur Grundschulstoff
-- 9.4.3-L1 Ich kann Streckenlängen in Flächen, Umfang und Flächeninhalt einer Figur berechnen, um Anwendungsaufgaben zu lösen. Baut auf: nur Grundschulstoff
-- 9.4.4-L1 Ich kann Strecken, Umfang und Flächeninhalte in Körpern berechnen, um Anwendungsaufgaben zu lösen. Baut auf: nur Grundschulstoff
-- 9.4.X3-L1 Ich kann Strecken in ebenen Flächen bestimmen und Aufgaben in Abhängigkeit von Formvariablen lösen. Baut auf: nur Grundschulstoff
 - 9.5.1-L1 Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen. Baut auf: nur Grundschulstoff
 - 9.5.2-L1 Ich kann Funktionen ihren Funktionsgleichungen zuordnen, die Veränderung der Normalparabel beschreiben und die Punktprobe anwenden. Baut auf: nur Grundschulstoff
 - 9.5.3-L1 Ich kann die Scheitelform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. Baut auf: nur Grundschulstoff

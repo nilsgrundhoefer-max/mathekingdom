@@ -616,7 +616,17 @@ const KIND = {
   'aehnlich-gleiche-form': 'Du prüfst jetzt die Seitenverhältnisse und nicht nur die Form.',
   'strahlensatz-abschnitt': 'Du nimmst bei den Parallelen jetzt die ganze Strecke ab S.',
   'strahlensatz-ohne-parallele': 'Du prüfst jetzt zuerst die Parallelen.',
-  'ecken-falsch-zugeordnet': 'Du ordnest die Ecken jetzt nach gleichen Winkeln zu.',
+  'ecken-falsch-zugeordnet': 'Du ordnest die Ecken jetzt nach gleichen Winkeln zu.',  // Klasse 9, Kapitel 4 „Satz des Pythagoras“ (ADR 0081)
+  'pyth-wurzel-einzeln': 'Du addierst jetzt erst die Quadrate und ziehst dann die Wurzel.',
+  'pyth-hypotenuse-falsch': 'Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel.',
+  'pyth-kathete-addiert': 'Du ziehst bei einer gesuchten Kathete jetzt die Quadrate voneinander ab.',
+  'pyth-verdoppelt': 'Du nimmst beim Quadrieren die Zahl jetzt mit sich selbst mal.',
+  'pyth-wurzel-vergessen': 'Du ziehst am Ende jetzt noch die Wurzel.',
+  'pyth-ohne-rechten-winkel': 'Du prüfst jetzt zuerst den rechten Winkel.',
+  'pyth-ganze-grundseite': 'Du rechnest bei der Höhe jetzt mit der halben Grundseite.',
+  'pyth-flaechendiagonale': 'Du rechnest für die Raumdiagonale jetzt zwei Schritte.',
+  'pyth-koord-addiert': 'Du nimmst jetzt die Unterschiede der Koordinaten.',
+  'pyth-satz-umkehrung': 'Du unterscheidest jetzt den Satz und seine Umkehrung.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1089,6 +1099,18 @@ export const fehlvorstellungen = {
   'strahlensatz-abschnitt': fv('Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S.', 'Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen.'),
   'strahlensatz-ohne-parallele': fv('Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind.', 'Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln.'),
   'ecken-falsch-zugeordnet': fv('Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln.', 'Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören.'),
+  // Klasse 9, Kapitel 4 „Satz des Pythagoras“ (ADR 0081). Dazu aus früheren Kapiteln: sach-schritt-vergessen, umfang-flaeche-verwechselt,
+  // runden-abschneiden, falsch-gerundet, sach-frage-verfehlt, formel-verwechselt, koord-vertauscht.
+  'pyth-wurzel-einzeln': fv('Zieht die Wurzel aus jedem Summanden einzeln und rechnet √(a² + b²) = a + b, addiert also nur die Seiten.', 'Die Wurzel aus einer Summe ist nicht die Summe der Wurzeln. Addiere zuerst die beiden Quadrate und ziehe dann die Wurzel.'),
+  'pyth-hypotenuse-falsch': fv('Erkennt die Hypotenuse nicht: hält immer die Seite c oder die unten liegende Seite dafür, statt die Seite gegenüber vom rechten Winkel.', 'Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse, sie ist immer die längste Seite.'),
+  'pyth-kathete-addiert': fv('Addiert die Quadrate auch dann, wenn eine Kathete gesucht ist, statt das Kathetenquadrat vom Hypotenusenquadrat abzuziehen.', 'Hier ist eine Kathete gesucht. Sie ist kürzer als die Hypotenuse: Ziehe das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse ab.'),
+  'pyth-verdoppelt': fv('Verdoppelt die Seitenlänge, statt sie zu quadrieren (5² = 10).', 'Quadrieren heißt: die Zahl mit sich selbst malnehmen. 5² ist 5 · 5 = 25, nicht 2 · 5.'),
+  'pyth-wurzel-vergessen': fv('Gibt das Quadrat der Seite an und zieht am Ende die Wurzel nicht (nennt c² statt c).', 'Du hast das Quadrat der Seite berechnet. Ziehe noch die Wurzel, dann hast du die Seitenlänge.'),
+  'pyth-ohne-rechten-winkel': fv('Wendet den Satz des Pythagoras in einem Dreieck ohne rechten Winkel an.', 'Der Satz des Pythagoras gilt nur im rechtwinkligen Dreieck. Prüfe zuerst, ob es einen rechten Winkel gibt.'),
+  'pyth-ganze-grundseite': fv('Rechnet bei der Höhe im gleichschenkligen Dreieck oder bei der Pyramide mit der ganzen statt der halben Grundseite.', 'Die Höhe teilt die Grundseite in zwei gleiche Hälften. Im Hilfsdreieck ist eine Kathete nur die halbe Grundseite.'),
+  'pyth-flaechendiagonale': fv('Hält die Flächendiagonale für die Raumdiagonale oder rechnet für die Raumdiagonale nur mit zwei der drei Kanten.', 'Die Raumdiagonale geht quer durch den Körper. Berechne zuerst die Diagonale der Grundfläche und rechne dann mit der Höhe weiter.'),
+  'pyth-koord-addiert': fv('Addiert im Koordinatensystem die Koordinaten oder nimmt die Koordinaten selbst als Katheten, statt die Unterschiede zu bilden.', 'Die Katheten des Hilfsdreiecks sind die Unterschiede: x-Wert minus x-Wert und y-Wert minus y-Wert.'),
+  'pyth-satz-umkehrung': fv('Verwechselt den Satz des Pythagoras mit seiner Umkehrung: schließt vom rechten Winkel auf die Gleichung, wo von der Gleichung auf den rechten Winkel geschlossen werden muss, oder setzt den rechten Winkel schon voraus.', 'Der Satz geht vom rechten Winkel zur Gleichung a² + b² = c². Die Umkehrung geht den anderen Weg: von der Gleichung zum rechten Winkel.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

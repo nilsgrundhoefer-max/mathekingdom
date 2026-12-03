@@ -40,7 +40,8 @@ export const seiteVon = (E, x) => ({ a: abstand(E.B, E.C), b: abstand(E.A, E.C),
 
 // ---------- Figur ----------
 // f: { punkte: { A: [x, y], … }, versteckt?: [namen], ohneName?: [namen], pos?: { A: grad }, linien: [[a, b, { n, stil, gleich }]],
-//      winkel: [[s, a, b, { n, wert, frage, gleich, farbe }]], masse: [[a, b, text, { frage }]], kreise: [[m, r]], titel }
+//      winkel: [[s, a, b, { n, wert, frage, gleich, farbe }]], masse: [[a, b, text, { frage }]], kreise: [[m, r]], titel,
+//      flaechen: [{ ecken, t, farbe, frage }] (Klasse 9 Kapitel 4) }
 export function figur(f) {
   const versteckt = new Set(f.versteckt ?? []), ohne = new Set(f.ohneName ?? []);
   return {
@@ -50,6 +51,7 @@ export function figur(f) {
     ...(f.winkel?.length ? { winkel: f.winkel.map(([s, a, b, o = {}]) => ({ s, a, b, ...o })) } : {}),
     ...(f.masse?.length ? { masse: f.masse.map(([a, b, t, o = {}]) => ({ a, b, t, ...o })) } : {}),
     ...(f.kreise?.length ? { kreise: f.kreise.map(([m, r, stil]) => ({ m, r: RZ(r), ...(stil ? { stil } : {}) })) } : {}),
+    ...(f.flaechen?.length ? { flaechen: f.flaechen } : {}),
     ...(f.titel ? { titel: f.titel } : {}),
   };
 }

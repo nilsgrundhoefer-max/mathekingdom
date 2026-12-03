@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079) und Kapitel 3 (ADR 0080). Die Kapitel 4 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080) und Kapitel 4 (ADR 0081). Die Kapitel 5 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -88,13 +88,26 @@ const roh = [
     }, null, M),
   ]],
   ['Satz des Pythagoras', [
-    uk(1, 'Satz des Pythagoras', ['Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen.']),
-    ex('Den Satz des Pythagoras beweisen', ['Ich kann den Satz des Pythagoras beweisen.']),
-    ex('Die Umkehrung des Satzes des Pythagoras', ['Ich kann die Umkehrung des Satzes des Pythagoras beweisen.']),
-    uk(2, 'Länge von Hypotenuse und Kathete berechnen', ['Ich kann mit dem Satz des Pythagoras Hypotenusen und Katheten im rechtwinkligen Dreieck berechnen und so Entfernungen im Koordinatensystem bestimmen.']),
-    uk(3, 'Der Satz des Pythagoras in ebenen Figuren', ['Ich kann Streckenlängen in Flächen, Umfang und Flächeninhalt einer Figur berechnen, um Anwendungsaufgaben zu lösen.']),
-    uk(4, 'Der Satz des Pythagoras in Körpern', ['Ich kann Strecken, Umfang und Flächeninhalte in Körpern berechnen, um Anwendungsaufgaben zu lösen.']),
-    ex('Formeln mit dem Satz des Pythagoras aufstellen', ['Ich kann Strecken in ebenen Flächen bestimmen und Aufgaben in Abhängigkeit von Formvariablen lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0081). Das Kapitel hat kein Sternchen: Pflicht für alle Stufen, dazu drei Abstecher.
+    uk(1, 'Satz des Pythagoras', {
+      S1: 'Ich kann im rechtwinkligen Dreieck Katheten und Hypotenuse erkennen und den Satz des Pythagoras aufstellen.',
+      S2: 'Ich kann die Quadrate über den Seiten berechnen und prüfen, ob ein Dreieck rechtwinklig ist.',
+    }),
+    ex('Den Satz des Pythagoras beweisen', { B1: 'Ich kann den Satz des Pythagoras an Figuren nachprüfen und einen Beweis nachvollziehen.' }),
+    ex('Die Umkehrung des Satzes des Pythagoras', { U1: 'Ich kann mit der Umkehrung des Satzes des Pythagoras rechte Winkel herstellen und Dreiecke nach ihren Winkeln einordnen.' }),
+    uk(2, 'Länge von Hypotenuse und Kathete berechnen', {
+      L1: 'Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.',
+      L2: 'Ich kann Entfernungen im Koordinatensystem und in Sachaufgaben mit dem Satz des Pythagoras bestimmen.',
+    }),
+    uk(3, 'Der Satz des Pythagoras in ebenen Figuren', {
+      P1: 'Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.',
+      P2: 'Ich kann Umfang und Flächeninhalt von Figuren berechnen, in denen eine Strecke fehlt, auch in Sachaufgaben.',
+    }),
+    uk(4, 'Der Satz des Pythagoras in Körpern', {
+      K1: 'Ich kann Diagonalen in Würfeln und Quadern berechnen.',
+      K2: 'Ich kann Strecken in Pyramiden berechnen und Sachaufgaben zu Körpern lösen.',
+    }),
+    ex('Formeln mit dem Satz des Pythagoras aufstellen', { V1: 'Ich kann Formeln für Diagonalen und Höhen nutzen und Strecken in Abhängigkeit von einer Variablen angeben.' }),
   ]],
   ['Quadratische Funktionen', [
     uk(1, 'Die quadratische Funktion y = x² + c', ['Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen.'], null, M),
@@ -151,7 +164,13 @@ const heft = {
   '9.3.X1': 'Zeichne von Z aus einen Strahl durch jede Ecke. Miss die Strecke von Z bis zur Ecke und nimm sie mal k.',
   '9.3.2': 'Schreibe die entsprechenden Seiten nebeneinander und teile jeweils die Seite der großen Figur durch die Seite der kleinen.',
   '9.3.3': 'Markiere gleich große Winkel in beiden Dreiecken mit derselben Farbe. Schreibe dann die entsprechenden Ecken nebeneinander: A gehört zu A′.',
-  '9.3.4': 'Zeichne die beiden Strahlen in zwei Farben nach. Schreibe die Verhältnisgleichung zuerst mit Buchstaben auf, dann mit Zahlen.',
+  '9.3.4': 'Zeichne die beiden Strahlen in zwei Farben nach. Schreibe die Verhältnisgleichung zuerst mit Buchstaben auf, dann mit Zahlen.',  '9.4.1': 'Skizziere das Dreieck und markiere den rechten Winkel. Färbe die Hypotenuse und schreibe den Satz mit den Namen der Seiten auf.',
+  '9.4.X1': 'Zeichne die Figur auf Karopapier und schneide die Teile aus. Lege sie um und schreibe auf, welche Flächen gleich groß sind.',
+  '9.4.X2': 'Schreibe die drei Seitenlängen der Größe nach auf. Vergleiche das Quadrat der längsten Seite mit der Summe der beiden anderen Quadrate.',
+  '9.4.2': 'Schreibe zuerst die Gleichung mit Buchstaben auf, setze dann die Zahlen ein. Ziehe die Wurzel erst im letzten Schritt.',
+  '9.4.3': 'Skizziere die Figur und zeichne das rechtwinklige Hilfsdreieck farbig ein. Beschrifte seine drei Seiten.',
+  '9.4.4': 'Zeichne das Hilfsdreieck aus dem Körper noch einmal einzeln und flach ins Heft. Trage die bekannten Längen ein.',
+  '9.4.X3': 'Skizziere die Figur und trage die Variable an jeder Strecke ein. Schreibe jeden Umformungsschritt in eine eigene Zeile.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -304,6 +323,69 @@ const wortspeicher = {
     w('Abschnitt', 'G', 'Ein Stück einer Strecke zwischen zwei Punkten.'),
     w('Strahlensatz', 'M', 'Eine Regel für zwei Strahlen, die von zwei Parallelen geschnitten werden: Entsprechende Strecken stehen im selben Verhältnis.'),
     w('Umkehrung', 'E', 'Der Satz rückwärts: Stehen die Abschnitte im selben Verhältnis, sind die Geraden parallel.'),
+  ],  // Kapitel 4 (ADR 0081): „Kathete“, „Hypotenuse“ und „Satz des Pythagoras“ auf allen Stufen. „Kathetenquadrat“, „Hypotenusenquadrat“,
+  // „Umkehrung“, „pythagoreische Zahlen“ und „Raumdiagonale“ ab M. Auf F und G heißt es „Quadrat über der Seite“.
+  '9.4.1': [
+    w('rechtwinkliges Dreieck', 'F', 'Ein Dreieck mit einem rechten Winkel, also einem Winkel von 90°.'),
+    w('Hypotenuse', 'F', 'Die längste Seite im rechtwinkligen Dreieck. Sie liegt dem rechten Winkel gegenüber.'),
+    w('Kathete', 'F', 'Eine der beiden Seiten, die den rechten Winkel bilden. Jedes rechtwinklige Dreieck hat zwei Katheten.'),
+    w('Satz des Pythagoras', 'F', 'Im rechtwinkligen Dreieck sind die Quadrate über den beiden Katheten zusammen so groß wie das Quadrat über der Hypotenuse.'),
+    w('Quadrat über der Seite', 'F', 'Ein Quadrat, dessen Seite so lang ist wie die Dreiecksseite. Sein Flächeninhalt ist Seite mal Seite.'),
+    w('beurteilen', 'G', 'Entscheiden, ob eine Aussage stimmt, und den Grund nennen.'),
+    w('Kathetenquadrat', 'M', 'Das Quadrat über einer Kathete.'),
+    w('Hypotenusenquadrat', 'M', 'Das Quadrat über der Hypotenuse.'),
+  ],
+  '9.4.X1': [
+    w('Beweis', 'F', 'Eine Begründung, die zeigt, dass ein Satz immer stimmt und nicht nur bei einem Beispiel.'),
+    w('zerlegen', 'F', 'Eine Fläche in Teile schneiden. Zusammen sind die Teile so groß wie die ganze Fläche.'),
+    w('Flächeninhalt', 'F', 'Wie viel Platz eine Fläche hat. Am Karogitter zählst du die Kästchen.'),
+    w('übrig bleiben', 'G', 'Was von einer Fläche noch da ist, wenn du Teile wegnimmst.'),
+    w('Ergänzungsbeweis', 'M', 'Ein Beweis, bei dem Flächen zu einer größeren Figur ergänzt und dann verglichen werden.'),
+    w('binomische Formel', 'E', '(a + b)² = a² + 2ab + b².'),
+  ],
+  '9.4.X2': [
+    w('Knotenschnur', 'F', 'Eine Schnur mit Knoten in gleichen Abständen. Mit 12 Abständen lässt sich ein Dreieck mit 3, 4 und 5 Abständen spannen.'),
+    w('rechter Winkel', 'F', 'Ein Winkel von 90°, wie an der Ecke eines Blattes.'),
+    w('längste Seite', 'G', 'Die Seite mit der größten Länge. Nur sie kann die Hypotenuse sein.'),
+    w('spitzwinklig', 'M', 'Ein Dreieck, in dem alle Winkel kleiner als 90° sind.'),
+    w('stumpfwinklig', 'M', 'Ein Dreieck mit einem Winkel größer als 90°.'),
+    w('Umkehrung', 'M', 'Der Satz rückwärts: Gilt a² + b² = c², dann ist das Dreieck rechtwinklig.'),
+    w('pythagoreisch', 'M', 'Drei natürliche Zahlen heißen pythagoreische Zahlen, wenn a² + b² = c² gilt. Ein Beispiel ist 3, 4 und 5.'),
+  ],
+  '9.4.2': [
+    w('Hypotenuse', 'F', 'Die längste Seite im rechtwinkligen Dreieck. Sie liegt dem rechten Winkel gegenüber.'),
+    w('Kathete', 'F', 'Eine der beiden Seiten, die den rechten Winkel bilden.'),
+    w('Wurzel ziehen', 'F', 'Die Zahl suchen, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt: √25 = 5.'),
+    w('Entfernung', 'F', 'Die Länge der geraden Strecke zwischen zwei Punkten.'),
+    w('Koordinatensystem', 'F', 'Zwei Zahlengeraden, die im Nullpunkt senkrecht aufeinander stehen. Jeder Punkt hat zwei Koordinaten.'),
+    w('Hilfsdreieck', 'F', 'Ein rechtwinkliges Dreieck, das in eine Figur eingezeichnet wird, um den Satz des Pythagoras zu nutzen.'),
+    w('Unterschied', 'G', 'Wie weit zwei Zahlen auseinanderliegen: die größere Zahl minus die kleinere.'),
+    w('gerundet', 'M', 'Durch eine einfachere Zahl in der Nähe ersetzt, zum Beispiel 6,403 durch 6,4.'),
+  ],
+  '9.4.3': [
+    w('Diagonale', 'F', 'Eine Strecke zwischen zwei Ecken, die nicht nebeneinander liegen.'),
+    w('Höhe', 'F', 'Eine Strecke, die von einer Ecke senkrecht zur gegenüberliegenden Seite führt.'),
+    w('gleichschenklig', 'G', 'Ein Dreieck mit zwei gleich langen Seiten. Die Höhe halbiert die dritte Seite.'),
+    w('gleichseitig', 'G', 'Ein Dreieck mit drei gleich langen Seiten.'),
+    w('Raute', 'M', 'Ein Viereck mit vier gleich langen Seiten. Die Diagonalen halbieren sich und stehen senkrecht aufeinander.'),
+    w('Trapez', 'M', 'Ein Viereck mit zwei parallelen Seiten.'),
+  ],
+  '9.4.4': [
+    w('Quader', 'F', 'Ein Körper mit sechs Rechtecken als Flächen, wie ein Schuhkarton.'),
+    w('Flächendiagonale', 'F', 'Eine Diagonale in einer Fläche des Körpers.'),
+    w('Kante', 'F', 'Eine Linie, an der zwei Flächen eines Körpers zusammenstoßen.'),
+    w('Pyramide', 'F', 'Ein Körper mit einem Vieleck als Grundfläche und Dreiecken als Seitenflächen, die sich in der Spitze treffen.'),
+    w('Grundkante', 'G', 'Eine Kante der Grundfläche.'),
+    w('Raumdiagonale', 'M', 'Eine Strecke quer durch den Körper, von einer Ecke zur gegenüberliegenden Ecke.'),
+    w('Seitenhöhe', 'M', 'Die Höhe einer Seitenfläche der Pyramide, von der Spitze senkrecht zur Grundkante.'),
+    w('Seitenkante', 'E', 'Eine Kante der Pyramide, die von einer Ecke der Grundfläche zur Spitze führt.'),
+  ],
+  '9.4.X3': [
+    w('Formel', 'F', 'Eine Rechenvorschrift mit Buchstaben. Für die Buchstaben setzt du Zahlen ein.'),
+    w('einsetzen', 'F', 'Einen Buchstaben durch eine Zahl ersetzen.'),
+    w('Diagonale', 'G', 'Eine Strecke zwischen zwei Ecken, die nicht nebeneinander liegen.'),
+    w('Variable', 'M', 'Ein Buchstabe, der für eine Zahl steht.'),
+    w('in Abhängigkeit von e', 'E', 'Das Ergebnis ist ein Term mit e und keine Zahl, zum Beispiel 3e oder e√2.'),
   ],
 };
 
@@ -346,6 +428,18 @@ const merkzettel = {
   '9.3.3-D2': { regel: 'Ordne zuerst die Ecken zu: Gleich große Winkel gehören zusammen. Stelle dann eine Verhältnisgleichung mit entsprechenden Seiten auf.', beispiel: 'x : 6 = 10 : 4\nx = 6 · 10 : 4 = 15' },
   '9.3.4-S1': { regel: 'Werden zwei Strahlen von zwei Parallelen geschnitten, stehen die Strecken ab S auf dem einen Strahl im selben Verhältnis wie auf dem anderen.', beispiel: 'SA : SB = SC : SD\n2 : 6 = 3 : 9' },
   '9.3.4-S2': { regel: 'Die Strecken auf den Parallelen stehen im selben Verhältnis wie die Strecken ab S. Nimm immer die ganze Strecke ab S, nicht nur den Abschnitt.', beispiel: 'AC : BD = SA : SB\n4 : 10 = 2 : 5' },
+  // Kapitel 4 (ADR 0081)
+  '9.4.1-S1': { regel: 'Die Hypotenuse liegt dem rechten Winkel gegenüber und ist die längste Seite. Die beiden Katheten bilden den rechten Winkel.', beispiel: 'Rechter Winkel bei C\nKatheten a und b, Hypotenuse c\na² + b² = c²' },
+  '9.4.1-S2': { regel: 'Die Quadrate über den Katheten sind zusammen so groß wie das Quadrat über der Hypotenuse. Gilt das für drei Seiten, ist das Dreieck rechtwinklig.', beispiel: '3² + 4² = 9 + 16 = 25\n5² = 25\nDas Dreieck mit 3, 4 und 5 ist rechtwinklig.' },
+  '9.4.X1-B1': { regel: 'Ein Beweis zeigt, dass der Satz in jedem rechtwinkligen Dreieck gilt. Dazu werden Flächen zerlegt oder ergänzt und verglichen.', beispiel: 'Großes Quadrat mit der Seite a + b\n4 Dreiecke und das Quadrat c²\nOder: 4 Dreiecke, a² und b²' },
+  '9.4.X2-U1': { regel: 'Gilt a² + b² = c², dann ist das Dreieck rechtwinklig. Ist c² größer, ist es stumpfwinklig, ist c² kleiner, ist es spitzwinklig.', beispiel: '6² + 8² = 36 + 64 = 100\n10² = 100\nrechtwinklig' },
+  '9.4.2-L1': { regel: 'Hypotenuse gesucht: Addiere die Kathetenquadrate und ziehe die Wurzel. Kathete gesucht: Ziehe das Kathetenquadrat vom Hypotenusenquadrat ab und ziehe die Wurzel.', beispiel: 'c² = 6² + 8² = 100, also c = 10\na² = 13² − 12² = 25, also a = 5' },
+  '9.4.2-L2': { regel: 'Zeichne zu zwei Punkten ein rechtwinkliges Hilfsdreieck. Seine Katheten sind die Unterschiede der x-Werte und der y-Werte.', beispiel: 'A(1|2) und B(4|6)\n4 − 1 = 3 und 6 − 2 = 4\n√(3² + 4²) = 5' },
+  '9.4.3-P1': { regel: 'Die Diagonale teilt ein Rechteck in zwei rechtwinklige Dreiecke. Die Höhe im gleichschenkligen Dreieck halbiert die Grundseite.', beispiel: 'Rechteck 8 cm und 6 cm: d² = 8² + 6² = 100, d = 10\nSchenkel 5 cm, Grundseite 6 cm: h² = 5² − 3² = 16, h = 4' },
+  '9.4.3-P2': { regel: 'Berechne zuerst die fehlende Strecke mit einem rechtwinkligen Hilfsdreieck. Rechne dann Umfang oder Flächeninhalt wie gewohnt.', beispiel: 'Katheten 3 cm und 4 cm: Hypotenuse 5 cm\nu = 3 + 4 + 5 = 12\nA = 3 · 4 : 2 = 6' },
+  '9.4.4-K1': { regel: 'Die Flächendiagonale ist die Hypotenuse in einer Fläche. Für die Raumdiagonale rechnest du zweimal: erst die Diagonale im Boden, dann mit der Höhe.', beispiel: 'Quader 3 cm, 4 cm, 12 cm\nBoden: √(3² + 4²) = 5\nRaum: √(5² + 12²) = 13' },
+  '9.4.4-K2': { regel: 'In der Pyramide bilden die Höhe, die halbe Grundkante und die Seitenhöhe ein rechtwinkliges Dreieck. Der rechte Winkel liegt in der Mitte der Grundfläche.', beispiel: 'Grundkante 6 cm, Höhe 4 cm\nhalbe Grundkante: 6 : 2 = 3\nSeitenhöhe: √(3² + 4²) = 5' },
+  '9.4.X3-V1': { regel: 'Für häufige Strecken gibt es Formeln: die Diagonale im Quadrat und die Höhe im gleichseitigen Dreieck. Mit einer Variablen rechnest du wie mit einer Zahl.', beispiel: 'Quadrat mit der Seite a: d = a · √2\nKatheten 3e und 4e: √(9 + 16) = 5, also 5e' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -386,7 +480,18 @@ const voraussetzungen = {
   '9.3.3-D1': ['9.3.2-H1', '7.2.4-K1'],
   '9.3.3-D2': ['9.3.3-D1', '9.3.2-H2'],
   '9.3.4-S1': ['9.3.2-H2', '7.2.1-W2'],
-  '9.3.4-S2': ['9.3.4-S1'],
+  '9.3.4-S2': ['9.3.4-S1'],  // Kapitel 4 (ADR 0081)
+  '9.4.1-S1': ['7.2.3-D1', '9.1.1-P1'],
+  '9.4.1-S2': ['9.4.1-S1', '9.1.3-W1'],
+  '9.4.X1-B1': ['9.4.1-S2', '8.2.2-D1'],
+  '9.4.X2-U1': ['9.4.1-S2', '7.2.3-D1'],
+  '9.4.2-L1': ['9.4.1-S2', '9.1.3-W1'],
+  '9.4.2-L2': ['9.4.2-L1', '5.5.4-K1'],
+  '9.4.3-P1': ['9.4.2-L1', '7.2.3-D2'],
+  '9.4.3-P2': ['9.4.3-P1', '8.2.2-D1'],
+  '9.4.4-K1': ['9.4.2-L1', '6.3.1-Q1'],
+  '9.4.4-K2': ['9.4.4-K1', '9.4.3-P1'],
+  '9.4.X3-V1': ['9.4.3-P1', '9.1.6-V1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -427,11 +532,22 @@ const grundlagen = {
   '9.3.3-D1': 'In zwei Dreiecken mit angeschriebenen Winkeln die gleich großen Winkel finden und die dritten Winkel mit der Winkelsumme ergänzen',
   '9.3.3-D2': 'In zwei ähnlichen Dreiecken in gleicher Lage den Faktor aus zwei passenden Seiten bestimmen und eine Seite ausrechnen',
   '9.3.4-S1': 'In einer Figur aus zwei Strahlen und zwei Parallelen am Karogitter die Strecken ab S zählen und den Faktor ablesen',
-  '9.3.4-S2': 'In derselben Figur die Länge der beiden Parallelen zählen und mit dem Faktor der Strahlen vergleichen',
+  '9.3.4-S2': 'In derselben Figur die Länge der beiden Parallelen zählen und mit dem Faktor der Strahlen vergleichen',  // Kapitel 4 (ADR 0081)
+  '9.4.1-S1': 'Im rechtwinkligen Dreieck mit dem rechten Winkel bei C die Seite gegenüber als Hypotenuse erkennen und a² + b² = c² aufschreiben',
+  '9.4.1-S2': 'Zu einem Dreieck mit den Seiten 3, 4 und 5 die drei Quadrate berechnen und sehen, dass 9 + 16 = 25 ist',
+  '9.4.X1-B1': 'Am Karogitter die Kästchen der Quadrate über den Katheten und über der Hypotenuse zählen und vergleichen',
+  '9.4.X2-U1': 'Mit der Knotenschnur ein Dreieck mit 3, 4 und 5 Abständen legen und an Zahlen prüfen, ob a² + b² = c² gilt',
+  '9.4.2-L1': 'Mit Lückentext aus zwei Katheten mit pythagoreischen Zahlen die Hypotenuse berechnen',
+  '9.4.2-L2': 'Im Koordinatensystem am eingezeichneten Hilfsdreieck die Kästchen der Katheten zählen und die Entfernung berechnen',
+  '9.4.3-P1': 'Im Rechteck das Dreieck aus Länge, Breite und Diagonale sehen und die Diagonale mit pythagoreischen Zahlen berechnen',
+  '9.4.3-P2': 'Die fehlende Seite eines rechtwinkligen Dreiecks berechnen und danach die drei Seiten zum Umfang addieren',
+  '9.4.4-K1': 'Im Quader das farbige Dreieck in einer Fläche erkennen und die Flächendiagonale berechnen',
+  '9.4.4-K2': 'Am Bild eines Körpers das farbige rechtwinklige Dreieck erkennen und seine dritte Seite berechnen',
+  '9.4.X3-V1': 'Zu einer Figur die passende Formel auswählen und Zahlen einsetzen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

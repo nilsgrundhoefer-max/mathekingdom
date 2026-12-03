@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.98 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Satz des Pythagoras. Du berechnest im rechtwinkligen Dreieck die Hypotenuse und die Katheten, prüfst mit drei Seitenlängen den rechten Winkel und bestimmst Entfernungen im Koordinatensystem.
+- Du findest das rechtwinklige Dreieck auch in Rechteck, Raute und Trapez, im Quader und in der Pyramide. Als Abstecher gibt es den Beweis, die Umkehrung und Formeln mit Variablen.
+- Steht über einer Aufgabe das grüne Band „Taschenrechner erlaubt“, darfst du ihn benutzen. Dann rundest du auf eine Stelle nach dem Komma. Ohne das Band gehen alle Wurzeln im Kopf auf.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 4 „Satz des Pythagoras“ mit 11 Lernzielen und 264 Aufgaben (ADR 0081). 4.1 bis 4.4 sind Pflicht für alle Niveaus, Beweis, Umkehrung und Formeln sind Abstecher.
+- F und G rechnen ohne Taschenrechner, nur mit pythagoreischen Zahlen (auf G auch 1,5-2-2,5). M und E haben das Band „Taschenrechner erlaubt“ und runden auf eine Stelle nach dem Komma; E gibt auch genaue Wurzeln ein. Nach einem Rechenschritt zählt nur der genau gerundete Wert. Nach mehreren Schritten steht „Runde erst am Ende“, und 0,1 daneben gilt als richtig.
+- F hat immer ein Bild mit farbigem Dreieck. Die Raumdiagonale rechnet G gelenkt in zwei Schritten als „Strecke von A nach G“, M frei; Pyramide mit Höhe und Seitenhöhe ab M, die Seitenkante auf E. Kein Kathetensatz, kein Höhensatz, kein Kegel, kein Volumen. Alle Figuren und Körper sind maßstabsgetreu.
+- 12 Heftaufgaben auf M und E, jede mit Kontrollwert.
+- Zehn neue typische Fehler, zum Beispiel „√(a² + b²) = a + b“, „Quadrate addiert, obwohl eine Kathete gesucht ist“, „ganze statt halbe Grundseite“ und „Flächendiagonale statt Raumdiagonale“.
+
 ## 0.97 vom 03.12.2026
 
 ### Schüler

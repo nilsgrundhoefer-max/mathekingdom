@@ -4,7 +4,7 @@ import { versionsHinweis, versionstext, versionsnummer, VERSION_STIL } from '../
 import * as P from '../gemeinsam/protokoll.js';
 import * as M from '../gemeinsam/meldungen.js';
 import stil from './stil.css';
-import { h, mische } from './dom.js';
+import { h, s, mische } from './dom.js';
 import { wortVerzeichnis, findeWoerter } from '../gemeinsam/woerter.js';
 import * as L from './logik.js';
 import * as S from './speicher.js';
@@ -1175,6 +1175,8 @@ function aufgabenAnsicht() {
       a.heuteAlles && h('p', { class: 'klein heute-geloest', id: 'heute-geloest', role: 'note' }, 'Hier hast du heute alles gelöst. Morgen zählt es wieder.'),
       // Heftaufgabe (Nils, 2026-11-25, ADR 0047): Das Band sagt vor dem Text, dass im Heft gearbeitet wird.
       auf.heftaufgabe && heftband(auf),
+      // Klasse 9, Kapitel 4 (ADR 0081): Bei dieser Aufgabe ist der Taschenrechner erlaubt.
+      auf.taschenrechner && rechnerband(),
       formular,
       a.ueberraschung && !fertig && h('p', { class: 'hinweis ueberraschung', id: 'ueberraschung' }, a.ueberraschung),
       a.hinweis && !fertig && h('p', { class: 'hinweis', role: 'alert' }, a.hinweis),
@@ -1966,6 +1968,14 @@ const heftHinweis = (e) => e.heft && h('p', { class: 'heftcode', id: 'heftcode' 
 // Das Band wiederholt es nicht, es sagt nur, was danach eingegeben wird.
 export const heftband = () => h('p', { class: 'heftband', id: 'heftband', role: 'note' },
   h('span', { class: 'heftsymbol', 'aria-hidden': 'true' }, '✎'), h('b', {}, 'Heftaufgabe: '), 'Gib danach nur dein Ergebnis ein.');
+
+// Klasse 9, Kapitel 4 (ADR 0081, Nils 2026-12-03): Auf M und E darf beim Satz des Pythagoras der Taschenrechner benutzt werden.
+// Das Band sagt es über der Aufgabe; wie gerundet wird, steht im Auftrag.
+export const rechnerband = () => h('p', { class: 'rechnerband', id: 'rechnerband', role: 'note' },
+  s('svg', { class: 'rechnersymbol', viewBox: '0 0 20 26', width: 20, height: 26, 'aria-hidden': 'true' },
+    s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: '#4c6b34', 'stroke-width': 2 }), s('rect', { x: 4.5, y: 4.5, width: 11, height: 5, fill: '#b9d3a2' }),
+    ...[0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => s('rect', { x: 4.5 + c * 4, y: 12 + r * 4, width: 3, height: 3, fill: '#4c6b34' })))),
+  h('b', {}, 'Taschenrechner erlaubt.'));
 
 // ---------- Heftcheck (ADR 0014) ----------
 function heftcheckAnsicht() {

@@ -16,6 +16,10 @@ import { bruch9 } from './aufgaben/9-2-bruch.mjs';
 import { vergroessern9 } from './aufgaben/9-3-vergroessern.mjs';
 import { aehnlich9 } from './aufgaben/9-3-aehnlich.mjs';
 import { strahlen9 } from './aufgaben/9-3-strahlen.mjs';
+import { satz9 } from './aufgaben/9-4-satz.mjs';
+import { laengen9 } from './aufgaben/9-4-laengen.mjs';
+import { figuren9 } from './aufgaben/9-4-figuren.mjs';
+import { koerper9 } from './aufgaben/9-4-koerper.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
@@ -30,6 +34,11 @@ const ERZEUGER = [
   [93193193, vergroessern9],
   [93293293, aehnlich9],
   [93493493, strahlen9],
+  // Kapitel 4 Satz des Pythagoras (ADR 0081)
+  [94194194, satz9],
+  [94294294, laengen9],
+  [94394394, figuren9],
+  [94494494, koerper9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

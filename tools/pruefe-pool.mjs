@@ -23,6 +23,7 @@ import { pruefePrisma8Aufgabe, istPrisma8Lernziel } from './pruefe-prismen8.mjs'
 import { pruefeWurzel9Aufgabe, istWurzel9Lernziel, wurzel9Gleichungen } from './pruefe-wurzeln9.mjs';
 import { pruefeQuadrat9Aufgabe, istQuadrat9Lernziel, quadrat9Gleichungen } from './pruefe-quadrat9.mjs';
 import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } from './pruefe-aehnlich9.mjs';
+import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichungen } from './pruefe-pythagoras9.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -45,7 +46,7 @@ const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
 const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung', 'boxplot', 'loesungen'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
-const SCHLUESSEL = ['wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
+const SCHLUESSEL = ['taschenrechner', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
   'zeilen', 'buendeln', 'urliste', 'daten', 'auch',
   'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts', 'skala',
@@ -131,6 +132,7 @@ let prisma8Modus = false;
 let wurzel9Modus = false;
 let quad9Modus = false;
 let aehnlich9Modus = false;
+let pyth9Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -183,6 +185,7 @@ function gleichungenIn(text) {
   if (wurzel9Modus) return wurzel9Gleichungen(text);
   if (quad9Modus) return quadrat9Gleichungen(text);
   if (aehnlich9Modus) return aehnlich9Gleichungen(text);
+  if (pyth9Modus) return pythagoras9Gleichungen(text);
   if (bruchModus) return bGleichungen(text);
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
@@ -2435,6 +2438,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   wurzel9Modus = istWurzel9Lernziel(a.lernziel);
   quad9Modus = istQuadrat9Lernziel(a.lernziel);
   aehnlich9Modus = istAehnlich9Lernziel(a.lernziel);
+  pyth9Modus = istPythagoras9Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2458,6 +2462,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeAehnlich9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     aehnlich9Modus = false;
+    continue;
+  }
+  // Klasse 9, Kapitel 4 (ADR 0081): Der eigene Prüfer misst Figuren und Körper nach und rechnet genau (tools/pruefe-pythagoras9.mjs).
+  if (pyth9Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefePythagoras9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    pyth9Modus = false;
     continue;
   }
   if (bruchModus) {
@@ -2640,6 +2651,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   wurzel9Modus = k.id === '9.1';
   quad9Modus = k.id === '9.2';
   aehnlich9Modus = k.id === '9.3';
+  pyth9Modus = k.id === '9.4';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2677,6 +2689,7 @@ prisma8Modus = false;
 wurzel9Modus = false;
 quad9Modus = false;
 aehnlich9Modus = false;
+pyth9Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

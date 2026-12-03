@@ -122,9 +122,25 @@ _Avoid_: Konstruktionsaufgabe, Messaufgabe
 Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es nur das Ergebnis ein. Sie trägt im Pool `heftaufgabe: true` und im Dashboard das **Heftband** („Heftaufgabe: Rechne im Heft. Gib danach nur dein Ergebnis ein.“, bei Zeichenaufgaben „Zeichne im Heft“). Nicht zu verwechseln mit dem Heftcode, den das Kind ab Gold nach jeder gelösten Aufgabe notiert.
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
+**Taschenrechner-Band**:
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
+_Avoid_: TR-Aufgabe, Rechnerhinweis
+
+**Rundungstoleranz**:
+Der Spielraum von 0,1 bei einem gerundeten Ergebnis, das in mehreren Schritten entsteht: Wer zwischendurch rundet, landet oft ein Zehntel daneben und bekommt trotzdem recht. Im Auftrag steht dann „Runde erst am Ende“. Nach nur einem Rechenschritt gibt es keinen Spielraum.
+_Avoid_: Messtoleranz (die gehört zur Heftaufgabe mit Geodreieck), Kulanz
+
 **Maßlinie**:
 Eine dünne Linie mit Endstrichen neben einer Strecke in einer Figur; an ihr steht die Länge. Sie zeigt, von wo bis wo eine Länge gemeint ist, vor allem in der V-Figur des Strahlensatzes: Die ganze Strecke SB steht eine Maßlinie weiter außen als SA und der Abschnitt AB.
 _Avoid_: Maßpfeil, Bemaßung
+
+**Quadrat über der Seite**:
+Das Quadrat, das an eine Dreiecksseite gezeichnet ist und dessen Seitenlänge diese Seite ist. Über einer Kathete heißt es **Kathetenquadrat**, über der Hypotenuse **Hypotenusenquadrat** (beide Wörter ab M).
+_Avoid_: Seitenquadrat, Pythagoras-Quadrat
+
+**Pythagoreische Zahlen**:
+Drei natürliche Zahlen, für die a² + b² = c² gilt, zum Beispiel 3, 4 und 5. Mit ihnen gehen alle Wurzeln im Kopf auf; F und G rechnen in Klasse 9 Kapitel 4 nur mit ihnen und ihren Vielfachen.
+_Avoid_: Pythagoras-Tripel, glatte Dreiecke
 
 **Periodische Dezimalzahl**:
 Eine Dezimalzahl, bei der sich ab einer Stelle Ziffern endlos wiederholen; die wiederholten Ziffern heißen **Periode** und bekommen einen Strich darüber (0,16̅). Eine Dezimalzahl, die endet, heißt **abbrechend**.

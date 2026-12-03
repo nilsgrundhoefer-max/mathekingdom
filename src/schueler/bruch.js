@@ -40,6 +40,9 @@ export const bruchText = (z, n, g = 0) => `${g ? `${g}${SCHMAL}` : ''}${z}${STRI
 export function pruefeDezimal(teil, eingabe) {
   const wert = leseDezimal(eingabe), soll = leseDezimal(teil.loesung);
   if (wert && wertGleich(wert, soll)) return { richtig: true, fehlvorstellung: null };
+  // Klasse 9, Kapitel 4 (ADR 0081): Nach mehreren Schritten mit dem Taschenrechner darf das gerundete Ergebnis um die Toleranz abweichen
+  // (wer Zwischenergebnisse rundet, landet oft eine Einheit der letzten Stelle daneben).
+  if (wert && soll && teil.toleranz && Math.abs(wert.z / wert.n - soll.z / soll.n) <= teil.toleranz + 1e-9) return { richtig: true, fehlvorstellung: null };
   const treffer = wert && (teil.typischeFehler ?? []).find((f) => wertGleich(leseDezimal(f.wert), wert));
   return { richtig: false, fehlvorstellung: treffer?.fehlvorstellung ?? null };
 }

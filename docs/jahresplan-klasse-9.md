@@ -68,6 +68,8 @@ Gebaut in Version 0.97 (ADR 0080): 9 Lernziele, zusammen 216 Aufgaben, 6 je Nive
 | 4.4 | Der Satz des Pythagoras in Körpern |  | Ich kann Strecken, Umfang und Flächeninhalte in Körpern berechnen, um Anwendungsaufgaben zu lösen. |
 | 4.X3 | Formeln mit dem Satz des Pythagoras aufstellen | EXTRA | Ich kann Strecken in ebenen Flächen bestimmen und Aufgaben in Abhängigkeit von Formvariablen lösen. |
 
+Gebaut in Version 0.98 (ADR 0081): 11 Lernziele, zusammen 264 Aufgaben, 6 je Niveau und Lernziel. 4.1 S1 Katheten, Hypotenuse und die Quadrate über den Seiten, S2 mit drei Seitenlängen auf den rechten Winkel prüfen; X1 B1 Beweis (Karogitter, Ergänzungsbeweis); X2 U1 Umkehrung; 4.2 L1 Hypotenuse und Kathete berechnen, L2 Entfernungen im Koordinatensystem und Sachaufgaben; 4.3 P1 Diagonalen und Höhen, P2 Umfang und Flächeninhalt; 4.4 K1 Diagonalen in Würfel und Quader, K2 Strecken in der Pyramide; X3 V1 Formeln. F und G rechnen ohne Taschenrechner mit pythagoreischen Zahlen, M und E mit Taschenrechner und einer Stelle nach dem Komma, E auch genau mit Wurzeln. Kein Kathetensatz, kein Höhensatz, kein Kegel, kein Volumen. 12 Heftaufgaben auf M und E.
+
 ## Kapitel 5: Quadratische Funktionen
 
 | Nr. | Unterkapitel | Marke | Lernziel |

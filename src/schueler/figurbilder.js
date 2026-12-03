@@ -8,7 +8,9 @@
 // b: { art: 'figur', punkte: [{ n, p: [x, y], zeigen?: false, pos?: Richtung des Namens in Grad, rand?: true (Punkt auf einem Kreis) }],
 //      linien: [{ a, b, n?, stil?: 'hilfs' | 'hoehe' | 'ort' | 'dick', gleich?: 1 | 2, par?: 1 | 2 (Pfeilspitzen für parallele Seiten) }],
 //      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true }], masse: [{ a, b, t, seite?: 1 | −1, ebene?: 1 | 2 (eigene Maßlinie) }],
-//      kreise: [{ m, r, stil? }], titel? }
+//      kreise: [{ m, r, stil? }], titel?,
+//      flaechen?: [{ ecken: [n, …], t?, farbe?, frage? }] (Klasse 9 Kapitel 4, ADR 0081: gefärbte Vielecke mit Beschriftung in der Mitte,
+//      zum Beispiel die Quadrate über den Seiten eines rechtwinkligen Dreiecks) }
 // Koordinaten in Einheiten (meist Zentimeter), y nach oben. Ein Winkel liegt zwischen den Strahlen s→a und s→b, und zwar der kleinere.
 import { h, s } from './dom.js';
 
@@ -108,8 +110,20 @@ export function figurSvg(b, dazu = {}) {
     const q = P(p.n), g = p.pos ?? freieRichtung(b, P, p.n, belegt);
     punktorte.set(p.n, setze([[0, 16], [25, 17], [-25, 17], [50, 18], [-50, 18], [0, 24]].map(([dg, weit]) => plus(q, richtung(g + dg), weit)), p.n, 16));
   }
+  for (const f of b.flaechen ?? []) f.ecken.forEach((n, i) => strecken.push([P(n), P(f.ecken[(i + 1) % f.ecken.length])]));
+  for (const f of b.flaechen ?? []) {
+    if (!f.t) continue;
+    const c = f.ecken.reduce((a, n) => [a[0] + P(n)[0] / f.ecken.length, a[1] + P(n)[1] / f.ecken.length], [0, 0]);
+    const ort = setze([[0, 0], [0, 12], [0, -12], [12, 0], [-12, 0]].map(([dx, dy]) => [c[0] + dx, c[1] + dy]), f.t, 16);
+    namen.push(s('text', { x: Z(ort[0]), y: Z(SY(ort[1]) + 6), 'text-anchor': 'middle', class: `flaechentext${f.frage ? ' frage' : ''}` }, f.t));
+  }
   const linie = (p, q, klasse, extra = {}) => s('line', { x1: Z(p[0]), y1: Z(SY(p[1])), x2: Z(q[0]), y2: Z(SY(q[1])), class: klasse, ...extra });
   const text = (p, t, klasse, farbe) => s('text', { x: Z(p[0]), y: Z(SY(p[1]) + 6), 'text-anchor': 'middle', class: klasse, ...(farbe ? { fill: farbe } : {}) }, t);
+  // Klasse 9 Kapitel 4 (ADR 0081): Flächen liegen unter allem anderen. Ihre Ränder halten Beschriftungen fern.
+  (b.flaechen ?? []).forEach((f, i) => {
+    const farbe = FIGURFARBEN[f.farbe ?? i % FIGURFARBEN.length];
+    svg.append(s('polygon', { points: f.ecken.map((n) => `${Z(P(n)[0])},${Z(SY(P(n)[1]))}`).join(' '), class: 'figurflaeche', fill: farbe, stroke: farbe }));
+  });
   for (const k of b.kreise ?? []) { const c = P(k.m); svg.append(s('circle', { cx: Z(c[0]), cy: Z(SY(c[1])), r: Z(k.r * m.k), class: `kreis${k.stil ? ` ${k.stil}` : ''}` })); }
   // Winkelbögen liegen unter den Linien.
   (b.winkel ?? []).forEach((w, i) => {
@@ -189,7 +203,7 @@ export function figurSvg(b, dazu = {}) {
 function beschreibung(b) {
   const sichtbar = b.punkte.filter((p) => p.zeigen !== false && p.name !== false).map((p) => p.n);
   return [`Figur mit den Punkten ${sichtbar.join(', ')}`, (b.winkel ?? []).length && `Winkel ${(b.winkel ?? []).map(winkelText).join(', ')}`,
-    (b.masse ?? []).length && `Maße ${(b.masse ?? []).map((x) => x.t).join(', ')}`].filter(Boolean).join('. ');
+    (b.masse ?? []).length && `Maße ${(b.masse ?? []).map((x) => x.t).join(', ')}`, (b.flaechen ?? []).some((x) => x.t) && `Flächen ${(b.flaechen ?? []).filter((x) => x.t).map((x) => x.t).join(', ')}`].filter(Boolean).join('. ');
 }
 const figurBild = (b) => h('figure', { class: 'datenbild geobild' }, figurSvg(b), b.titel && h('figcaption', { class: 'klein' }, b.titel));
 export const FIGURBILDER = { figur: figurBild };

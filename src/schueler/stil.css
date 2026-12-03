@@ -405,6 +405,9 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .heftband { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 10px 14px; background: #e4ecf6; border: 2px solid #4a6c94; border-left-width: 8px; border-radius: 10px; color: #23384f; font-size: 1rem; }
 #mathekingdom .heftband b { color: #1d3048; }
 #mathekingdom .heftsymbol { font-size: 1.5rem; line-height: 1; color: #4a6c94; }
+#mathekingdom .rechnerband { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 8px 14px; background: #eef4e6; border: 2px solid #6b8f4e; border-left-width: 8px; border-radius: 10px; color: #2c4020; font-size: 1rem; }
+#mathekingdom .rechnerband b { color: #23361a; }
+#mathekingdom .rechnersymbol { font-size: 1.3rem; line-height: 1; }
 #mathekingdom .heftfeld { margin: 4px 0 6px; font-weight: 600; color: #23384f; }
 /* Klasse 6, Kapitel 4 (ADR 0047): periodische Dezimalzahlen, Zahlenstrahl mit Lupe, schriftliche Division. */
 #mathekingdom .periode { text-decoration: overline; text-decoration-thickness: 2px; text-underline-offset: 0; }
@@ -932,6 +935,9 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .figurbild .kreis.hilfs { stroke: #6b7c93; stroke-dasharray: 6 5; }
 #mathekingdom .figurbild .gleichstrich { stroke: var(--nacht); stroke-width: 2; }
 #mathekingdom .figurbild .masslinie { stroke: var(--nacht); stroke-width: 1.2; }
+#mathekingdom .figurbild .figurflaeche { fill-opacity: .14; stroke-width: 1.6; stroke-linejoin: round; }
+#mathekingdom .figurbild .flaechentext { font-size: 16px; font-weight: 700; fill: var(--tinte); paint-order: stroke; stroke: #fffdf6; stroke-width: 4px; font-variant-numeric: tabular-nums; }
+#mathekingdom .figurbild .flaechentext.frage { fill: var(--siegel); }
 #mathekingdom .figurbild .parpfeil { fill: none; stroke: var(--nacht); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #mathekingdom .figurbild .winkelflaeche { fill-opacity: .16; stroke: none; }
 #mathekingdom .figurbild .winkelbogen { fill: none; stroke-width: 2.2; }
@@ -975,6 +981,12 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .koerperbild .flaeche.teil-b.ton-rechts { fill: #ecd092; }
 /* Die Flächen der Zellen stoßen ohne Naht aneinander: scharfe Kanten statt Kantenglättung, die Ränder liegen unter den Kanten. */
 #mathekingdom .koerperbild.form-quaderbau .flaeche { stroke: none; shape-rendering: crispEdges; }
+#mathekingdom .koerperbild .hilfsdreieck { fill: #f6d79a; fill-opacity: .6; stroke: none; }
+#mathekingdom .koerperbild .innenstrecke { stroke: #c0392b; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+#mathekingdom .koerperbild .innenstrecke.hilfs { stroke: #0072b2; stroke-width: 2; stroke-dasharray: 6 4; }
+#mathekingdom .koerperbild .rechterwinkel.innen { stroke: var(--nacht); stroke-width: 1.4; fill: none; }
+#mathekingdom .koerperbild .hilfspunkt { fill: var(--nacht); }
+#mathekingdom .koerperbild .masszahl.frage { fill: var(--siegel); font-weight: 700; }
 #mathekingdom .koerperbild .kante.schnitt { stroke: #c0392b; stroke-width: 2; stroke-dasharray: 5 4; }
 #mathekingdom .koerperbild .rasterlinie { stroke: var(--nacht); stroke-width: .9; stroke-opacity: .55; }
 /* Klasse 8 Kapitel 6: Höhe in der Grundfläche, Kästchen auf der Grundfläche, markierte Netzkante */
