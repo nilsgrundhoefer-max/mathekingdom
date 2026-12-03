@@ -24,6 +24,7 @@ import { pruefeWurzel9Aufgabe, istWurzel9Lernziel, wurzel9Gleichungen } from './
 import { pruefeQuadrat9Aufgabe, istQuadrat9Lernziel, quadrat9Gleichungen } from './pruefe-quadrat9.mjs';
 import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } from './pruefe-aehnlich9.mjs';
 import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichungen } from './pruefe-pythagoras9.mjs';
+import { pruefeTrig10Aufgabe, istTrig10Lernziel, trig10Gleichungen } from './pruefe-trig10.mjs';
 import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pruefe-kreis9.mjs';
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
@@ -137,6 +138,7 @@ let wurzel9Modus = false;
 let quad9Modus = false;
 let aehnlich9Modus = false;
 let pyth9Modus = false;
+let trig10Modus = false;
 let kreis9Modus = false;
 let zylinder9Modus = false;
 let zufall9Modus = false;
@@ -194,6 +196,7 @@ function gleichungenIn(text) {
   if (quad9Modus) return quadrat9Gleichungen(text);
   if (aehnlich9Modus) return aehnlich9Gleichungen(text);
   if (pyth9Modus) return pythagoras9Gleichungen(text);
+  if (trig10Modus) return trig10Gleichungen(text);
   if (parabel9Modus) return parabel9Gleichungen(text);
   if (kreis9Modus) return kreis9Gleichungen(text);
   if (zylinder9Modus) return zylinder9Gleichungen(text);
@@ -318,7 +321,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2455,6 +2458,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   quad9Modus = istQuadrat9Lernziel(a.lernziel);
   aehnlich9Modus = istAehnlich9Lernziel(a.lernziel);
   pyth9Modus = istPythagoras9Lernziel(a.lernziel);
+  trig10Modus = istTrig10Lernziel(a.lernziel);
   parabel9Modus = istParabel9Lernziel(a.lernziel);
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
@@ -2489,6 +2493,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefePythagoras9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     pyth9Modus = false;
+    continue;
+  }
+  // Klasse 10, Kapitel 1 (ADR 0086): Der eigene Prüfer misst Figuren, Körper, Einheitskreis und Sinuskurve nach (tools/pruefe-trig10.mjs).
+  if (trig10Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeTrig10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    trig10Modus = false;
     continue;
   }
   // Klasse 9, Kapitel 5 (ADR 0082): Der eigene Prüfer rechnet jede Parabel nach (tools/pruefe-parabeln9.mjs).
@@ -2700,6 +2711,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   quad9Modus = k.id === '9.2';
   aehnlich9Modus = k.id === '9.3';
   pyth9Modus = k.id === '9.4';
+  trig10Modus = k.id === '10.1';
   parabel9Modus = k.id === '9.5';
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
@@ -2742,6 +2754,7 @@ wurzel9Modus = false;
 quad9Modus = false;
 aehnlich9Modus = false;
 pyth9Modus = false;
+trig10Modus = false;
 parabel9Modus = false;
 kreis9Modus = false;
 zylinder9Modus = false;

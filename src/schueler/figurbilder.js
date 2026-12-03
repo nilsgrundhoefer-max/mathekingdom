@@ -29,7 +29,7 @@ export function winkelLage(P, w) {
   if ((g > 180 && !w.ueber) || (g < 180 && w.ueber)) { von = db; g = 360 - g; }
   return { von: norm(von), groesse: g };
 }
-export const winkelText = (w) => (w.wert != null && !w.frage ? `${w.wert}°` : w.n ?? '?');
+export const winkelText = (w) => (w.wert != null && !w.frage ? `${String(w.wert).replace('.', ',')}°` : w.n ?? '?');
 
 export function figurMasse(b) {
   const P0 = new Map(b.punkte.map((p) => [p.n, p.p]));
