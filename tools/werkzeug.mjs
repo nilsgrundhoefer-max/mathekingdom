@@ -608,6 +608,15 @@ const KIND = {
   'wurzelgl-probe-fehlt': 'Du machst bei Wurzelgleichungen jetzt immer die Probe.',
   'wurzelgl-eine-seite': 'Du quadrierst jetzt beide Seiten der Gleichung.',
   'sach-negative-loesung': 'Du prüfst jetzt jede Lösung an der Frage der Aufgabe.',
+  // Klasse 9, Kapitel 3 „Ähnlichkeit“ (ADR 0080)
+  'aehnlich-addiert': 'Du nimmst beim Vergrößern jede Länge mal.',
+  'flaeche-faktor-k': 'Du weißt jetzt: Beim Faktor 2 wird die Fläche viermal so groß.',
+  'faktor-kehrwert': 'Du achtest jetzt auf die Richtung vom Original zum Bild.',
+  'winkel-mitvergroessert': 'Du weißt jetzt: Beim Vergrößern bleiben die Winkel gleich.',
+  'aehnlich-gleiche-form': 'Du prüfst jetzt die Seitenverhältnisse und nicht nur die Form.',
+  'strahlensatz-abschnitt': 'Du nimmst bei den Parallelen jetzt die ganze Strecke ab S.',
+  'strahlensatz-ohne-parallele': 'Du prüfst jetzt zuerst die Parallelen.',
+  'ecken-falsch-zugeordnet': 'Du ordnest die Ecken jetzt nach gleichen Winkeln zu.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1070,6 +1079,16 @@ export const fehlvorstellungen = {
   'wurzelgl-probe-fehlt': fv('Nennt bei einer Wurzelgleichung eine Scheinlösung als Lösung, weil die Probe fehlt.', 'Beim Quadrieren können Zahlen dazukommen, die die Gleichung gar nicht lösen. Setze jede Zahl in die Ausgangsgleichung ein.'),
   'wurzelgl-eine-seite': fv('Quadriert nur eine Seite der Wurzelgleichung oder lässt nur das Wurzelzeichen weg.', 'Quadriere beide Seiten. Aus √x = 5 wird x = 25, denn 5² = 25.'),
   'sach-negative-loesung': fv('Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge.', 'Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ.'),
+  // Klasse 9, Kapitel 3 „Ähnlichkeit“ (ADR 0080). Dazu aus früheren Kapiteln: verhaeltnis-additiv, verhaeltnis-vertauscht, massstab-verkehrt,
+  // massstab-einheit, umfang-flaeche-verwechselt, kongruenz-verwechselt, drei-winkel-eindeutig, koord-vertauscht, sach-schritt-vergessen.
+  'aehnlich-addiert': fv('Vergrößert, indem zu jeder Länge dieselbe Zahl addiert wird, statt jede Länge mit dem Faktor malzunehmen.', 'Beim Vergrößern wird jede Länge malgenommen. Aus 2 und 4 werden mit dem Faktor 2 die Längen 4 und 8, nicht 4 und 6.'),
+  'flaeche-faktor-k': fv('Nimmt an, der Flächeninhalt wachse mit demselben Faktor k wie die Längen, statt mit k · k.', 'Länge und Breite werden beide mit k malgenommen. Der Flächeninhalt wird deshalb k · k-mal so groß, beim Faktor 2 also viermal so groß.'),
+  'faktor-kehrwert': fv('Vertauscht Originalfigur und Bildfigur: rechnet mit k statt mit 1⁄k oder nimmt mal, wo geteilt werden muss.', 'Der Faktor k führt von der Originalfigur zur Bildfigur. Rechnest du von der Bildfigur zurück, teilst du durch k.'),
+  'winkel-mitvergroessert': fv('Meint, beim Vergrößern würden auch die Winkel größer, und nimmt Winkel mit dem Faktor mal.', 'Beim Vergrößern ändern sich nur die Längen. Die Winkel bleiben gleich groß, sonst ändert sich die Form.'),
+  'aehnlich-gleiche-form': fv('Hält zwei Figuren derselben Art für ähnlich, ohne die Seitenverhältnisse zu prüfen („alle Rechtecke sind ähnlich“).', 'Zwei Rechtecke sind nur ähnlich, wenn beide Seiten mit demselben Faktor malgenommen sind. Prüfe die Verhältnisse der Seiten.'),
+  'strahlensatz-abschnitt': fv('Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S.', 'Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen.'),
+  'strahlensatz-ohne-parallele': fv('Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind.', 'Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln.'),
+  'ecken-falsch-zugeordnet': fv('Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln.', 'Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

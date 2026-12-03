@@ -7,7 +7,7 @@
 // - Beschriftungen überdecken keine Linie und keine andere Beschriftung (geprüft von tools/pruefe-layout.mjs).
 // b: { art: 'figur', punkte: [{ n, p: [x, y], zeigen?: false, pos?: Richtung des Namens in Grad, rand?: true (Punkt auf einem Kreis) }],
 //      linien: [{ a, b, n?, stil?: 'hilfs' | 'hoehe' | 'ort' | 'dick', gleich?: 1 | 2, par?: 1 | 2 (Pfeilspitzen für parallele Seiten) }],
-//      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true }], masse: [{ a, b, t, seite?: 1 | −1 }],
+//      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true }], masse: [{ a, b, t, seite?: 1 | −1, ebene?: 1 | 2 (eigene Maßlinie) }],
 //      kreise: [{ m, r, stil? }], titel? }
 // Koordinaten in Einheiten (meist Zentimeter), y nach oben. Ein Winkel liegt zwischen den Strahlen s→a und s→b, und zwar der kleinere.
 import { h, s } from './dom.js';
@@ -82,6 +82,25 @@ export function figurSvg(b, dazu = {}) {
   const trifft = (k) => strecken.some(([p, q]) => { for (let i = 0; i <= 60; i++) { const x = p[0] + ((q[0] - p[0]) * i) / 60, y = p[1] + ((q[1] - p[1]) * i) / 60; if (Math.abs(x - k.x) < k.w - 1 && Math.abs(y - k.y) < k.h - 2) return true; } return false; })
     || eckpunkte.some((p) => Math.abs(p[0] - k.x) < k.w && Math.abs(p[1] - k.y) < k.h) || kaesten.some((z) => Math.abs(z.x - k.x) < z.w + k.w + 5 && Math.abs(z.y - k.y) < z.h + k.h + 5);
   const setze = (orte, t, gr) => { const ort = orte.find((o) => !trifft(kasten(o, t, gr))) ?? orte[0]; kaesten.push(kasten(ort, t, gr)); return ort; };
+  // Maße stehen außen an der Seite: auf der Seite, die vom Schwerpunkt der Figur weg zeigt.
+  const sichtbar = b.punkte.filter((p) => p.zeigen !== false).map((p) => P(p.n));
+  const sp = sichtbar.reduce((a, p) => [a[0] + p[0] / sichtbar.length, a[1] + p[1] / sichtbar.length], [0, 0]);
+  const massLage = (ms) => {
+    const a = P(ms.a), q = P(ms.b), d = [q[0] - a[0], q[1] - a[1]], len = Math.hypot(...d), mp = plus(a, d, 0.5);
+    let nrm = [-d[1] / len, d[0] / len];
+    const aussen = (nrm[0] * (mp[0] - sp[0]) + nrm[1] * (mp[1] - sp[1])) >= 0 ? 1 : -1;
+    nrm = [nrm[0] * (ms.seite ?? aussen), nrm[1] * (ms.seite ?? aussen)];
+    // Klasse 9 Kapitel 3 (ADR 0080): Ein Maß mit `ebene` steht an einer eigenen Maßlinie mit Endstrichen neben der Strecke, Ebene 2 weiter
+    // außen als Ebene 1. So bleibt sichtbar, dass SB die ganze Strecke ab S meint und nicht nur den Abschnitt AB.
+    if (!ms.ebene) return { a, q, d, nrm };
+    // Zwischen zwei Ebenen passt das Maß der inneren Ebene (bis 6 Zeichen) mit Abstand zu beiden Linien, auch an einer schrägen Strecke.
+    const weg = 11 + (ms.ebene - 1) * (2 * (9 + Math.abs(nrm[0]) * 16 + Math.abs(nrm[1]) * 8) + 4);
+    return { a: plus(a, nrm, weg), q: plus(q, nrm, weg), d, nrm, weg };
+  };
+  const masslagen = (b.masse ?? []).map(massLage);
+  // Die Maßlinie belegt an beiden Enden die Richtung nach außen: Der Punktname weicht ihr aus.
+  (b.masse ?? []).forEach((ms, i) => { if (masslagen[i].weg) { merke(ms.a, grad(masslagen[i].nrm)); merke(ms.b, grad(masslagen[i].nrm)); } });
+  for (const l of masslagen) if (l.weg) strecken.push([l.a, l.q], [plus(l.a, l.nrm, -5), plus(l.a, l.nrm, 5)], [plus(l.q, l.nrm, -5), plus(l.q, l.nrm, 5)]);
   // Punktnamen zuerst: Sie stehen dicht an ihrer Ecke und können am wenigsten ausweichen.
   for (const w of b.winkel ?? []) { const { von, groesse } = winkelLage(P, w); merke(w.s, von + groesse / 2); }
   const punktorte = new Map();
@@ -143,19 +162,14 @@ export function figurSvg(b, dazu = {}) {
       namen.push(text(setze([erst, ...orte.filter(frei), ...mehr], l.n, 16), l.n, 'linienname'));
     }
   }
-  // Maße stehen außen an der Seite: auf der Seite, die vom Schwerpunkt der Figur weg zeigt.
-  const sichtbar = b.punkte.filter((p) => p.zeigen !== false).map((p) => P(p.n));
-  const sp = sichtbar.reduce((a, p) => [a[0] + p[0] / sichtbar.length, a[1] + p[1] / sichtbar.length], [0, 0]);
-  for (const ms of b.masse ?? []) {
-    const a = P(ms.a), q = P(ms.b), d = [q[0] - a[0], q[1] - a[1]], len = Math.hypot(...d), mp = plus(a, d, 0.5);
-    let nrm = [-d[1] / len, d[0] / len];
-    const aussen = (nrm[0] * (mp[0] - sp[0]) + nrm[1] * (mp[1] - sp[1])) >= 0 ? 1 : -1;
-    nrm = [nrm[0] * (ms.seite ?? aussen), nrm[1] * (ms.seite ?? aussen)];
+  (b.masse ?? []).forEach((ms, i) => {
+    const { a, q, d, nrm, weg } = masslagen[i];
+    if (weg) svg.append(linie(a, q, 'masslinie'), linie(plus(a, nrm, -5), plus(a, nrm, 5), 'masslinie'), linie(plus(q, nrm, -5), plus(q, nrm, 5), 'masslinie'));
     const breit = 6 + 4.3 * ms.t.length, abstand = 9 + Math.abs(nrm[0]) * breit / 2 + Math.abs(nrm[1]) * 8;
     // Ausweichorte: an einer anderen Stelle der Strecke, dann auf der anderen Seite (Maß an einer Diagonale).
     const orte = [[0.5, 1], [0.3, 1], [0.7, 1], [0.5, -1], [0.3, -1], [0.7, -1], [0.2, 1], [0.8, 1], [0.2, -1], [0.8, -1]].map(([teil, seite], i) => plus(plus(a, d, teil), nrm, seite * (i ? Math.max(abstand, Math.abs(nrm[0]) * (ms.t.length * 3.9 + 9) + Math.abs(nrm[1]) * 17) : abstand)));
     namen.push(text(setze(orte, ms.t, 15), ms.t, `masszahl${ms.frage ? ' frage' : ''}`));
-  }
+  });
   for (const p of b.punkte.filter((x) => x.zeigen !== false)) {
     const q = P(p.n);
     svg.append(s('circle', { cx: Z(q[0]), cy: Z(SY(q[1])), r: 3, class: 'ecke' }));

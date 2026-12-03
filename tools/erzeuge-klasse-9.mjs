@@ -13,6 +13,9 @@ import { rechnen9 } from './aufgaben/9-1-rechnen.mjs';
 import { quadratisch9 } from './aufgaben/9-2-quadratisch.mjs';
 import { formel9 } from './aufgaben/9-2-formel.mjs';
 import { bruch9 } from './aufgaben/9-2-bruch.mjs';
+import { vergroessern9 } from './aufgaben/9-3-vergroessern.mjs';
+import { aehnlich9 } from './aufgaben/9-3-aehnlich.mjs';
+import { strahlen9 } from './aufgaben/9-3-strahlen.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
@@ -23,6 +26,10 @@ const ERZEUGER = [
   [92192192, quadratisch9],
   [92392392, formel9],
   [92492492, bruch9],
+  // Kapitel 3 Ähnlichkeit (ADR 0080)
+  [93193193, vergroessern9],
+  [93293293, aehnlich9],
+  [93493493, strahlen9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

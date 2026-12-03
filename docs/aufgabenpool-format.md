@@ -566,3 +566,25 @@ Nachweise in 9.2 (`tools/pruefe-quadrat9.mjs`, genau gerechnet mit `tools/wurzel
 | `aussagen`, `paare`, `frei` | Jede Aussage einzeln; jedes Paar beim Zuordnen (`was`: `loesungen`, `anzahl`, `gleichung`, `wert`, `identisch`, `einsetzen`); `frei` nur mit `grund`. |
 
 Regeln, die die Prüfung in 9.2 erzwingt: F mit Bild oder Tabelle und ohne Anforderungsbereich III; auf F und G nur ganzzahlige Lösungen; Wurzeln in Lösungen nur auf E; Heftaufgaben nur auf M und E; nie „L = {…}“ und nie „Taschenrechner“; ℚ ab M, ℝ nur auf E; bei Bruch- und Wurzelgleichungen sucht der Prüfer alle ganzen und halben Zahlen von −60 bis 60 ab, ob eine Lösung fehlt; jede getippte Lösung erkennt das Dashboard als richtig.
+
+## Klasse 9 Kapitel 3: Ähnlichkeit (ADR 0080)
+
+| Feld | Inhalt |
+|---|---|
+| `bild.art: "figur"` | Die maßstabsgetreue Figur aus Klasse 7 (ADR 0044). Neu ist an einem Maß `ebene: 1 \| 2`: Das Maß steht an einer eigenen Maßlinie mit Endstrichen neben der Strecke, Ebene 2 weiter außen. In der V-Figur des Strahlensatzes steht so SB außen neben SA und AB. Mit unsichtbaren Punkten (`zeigen: false`) steht ein Maß auch neben der Figur, zum Beispiel die Höhe eines kleinen Dreiecks. |
+| `format: "gitter"`, `eingabe: "punkte"` | Wie in Klasse 5. Ein typischer Fehler hat lauter verschiedene Punkte auf dem Blatt; einen doppelten Punkt könnte das Kind gar nicht setzen. |
+
+Nachweise in 9.3 (`tools/pruefe-aehnlich9.mjs`; der Prüfer misst Längen und Winkel in der Figur im Maßstab der angeschriebenen Längen nach, mm bis km, höchstens 1,5 % Abweichung):
+
+| Art | Bedeutung |
+|---|---|
+| `mass`, `winkel` | `{ a, b, luecke? }` und `{ s, a, b, luecke? }`: Die Lösung ist die Länge ab oder der Winkel bei s, in der Figur gemessen. |
+| `streckung`, `bildpunkt`, `zentrum` | Gitterpunkte sind die Bilder der Ecken bei der Streckung mit k (von `zentrum` aus oder an einem gesetzten Punkt `anker`); die Koordinaten des Bildpunkts; der gesetzte Punkt ist das Streckzentrum. |
+| `faktor`, `gittermass`, `gitterflaeche` | Die Gitterfigur `nach` ist `von` mit dem Faktor k; Breite, Höhe oder Flächeninhalt einer Gitterfigur in Kästchen. |
+| `aehnlich`, `figurwahl`, `rechteckwahl` | Zwei Vielecke der Figur sind (nicht) ähnlich, die Antwort beginnt mit „Ja“ oder „Nein“; genau ein Kandidat ist ähnlich. |
+| `satz`, `satzpaare`, `winkelwahl`, `ecken` | Welcher Ähnlichkeitssatz (WW, sss, sws oder keiner) zu den Angaben im Bild passt; dasselbe für jede Zeile beim Zuordnen; welches Dreieck dieselben Winkel hat; welche Ecken einander entsprechen. |
+| `strahlen` | `{ s, a, c, parallel }`: S, A, B und S, C, D liegen je auf einer Linie, AC und BD sind (nicht) parallel; eine Antwort „Ja“ oder „Nein“ passt dazu. |
+| `rechnung`, `wert`, `urteil`, `menge` | Jede Zeile stimmt mit den Lösungen der Lücken; die Lösung hat den Wert des Terms; „Stimmt.“ genau dann, wenn der behauptete Wert stimmt; die Lücken enthalten genau die Werte der Terme. |
+| `aussagen`, `paare`, `frei` | Werden in 9.3 nicht nachgerechnet (Aussagen über Ähnlichkeit in Worten); `frei` nur mit `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
+
+Regeln, die die Prüfung in 9.3 erzwingt: Jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; auf F nur ganze Zahlen (auch im Text), auf G ganz oder mit ,5, auf M höchstens eine Nachkommastelle; „Strahlensatz“, „Ähnlichkeitsfaktor“, „Ähnlichkeitssatz“, „Streckzentrum“ und „X-Figur“ erst ab M, „Umkehrung“ nur auf E; nie „Taschenrechner“ und nie „Pythagoras“; Heftaufgaben nur auf M und E; jede Gleichung im Text und in richtigen Antworten stimmt (außer in Zeilen, die eine Rechnung eines Kindes zitieren); jede getippte Lösung erkennt das Dashboard als richtig.

@@ -2142,6 +2142,46 @@
    "beschreibung": "Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge.",
    "hinweis": "Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ.",
    "kind": "Du prüfst jetzt jede Lösung an der Frage der Aufgabe."
+  },
+  "aehnlich-addiert": {
+   "beschreibung": "Vergrößert, indem zu jeder Länge dieselbe Zahl addiert wird, statt jede Länge mit dem Faktor malzunehmen.",
+   "hinweis": "Beim Vergrößern wird jede Länge malgenommen. Aus 2 und 4 werden mit dem Faktor 2 die Längen 4 und 8, nicht 4 und 6.",
+   "kind": "Du nimmst beim Vergrößern jede Länge mal."
+  },
+  "flaeche-faktor-k": {
+   "beschreibung": "Nimmt an, der Flächeninhalt wachse mit demselben Faktor k wie die Längen, statt mit k · k.",
+   "hinweis": "Länge und Breite werden beide mit k malgenommen. Der Flächeninhalt wird deshalb k · k-mal so groß, beim Faktor 2 also viermal so groß.",
+   "kind": "Du weißt jetzt: Beim Faktor 2 wird die Fläche viermal so groß."
+  },
+  "faktor-kehrwert": {
+   "beschreibung": "Vertauscht Originalfigur und Bildfigur: rechnet mit k statt mit 1⁄k oder nimmt mal, wo geteilt werden muss.",
+   "hinweis": "Der Faktor k führt von der Originalfigur zur Bildfigur. Rechnest du von der Bildfigur zurück, teilst du durch k.",
+   "kind": "Du achtest jetzt auf die Richtung vom Original zum Bild."
+  },
+  "winkel-mitvergroessert": {
+   "beschreibung": "Meint, beim Vergrößern würden auch die Winkel größer, und nimmt Winkel mit dem Faktor mal.",
+   "hinweis": "Beim Vergrößern ändern sich nur die Längen. Die Winkel bleiben gleich groß, sonst ändert sich die Form.",
+   "kind": "Du weißt jetzt: Beim Vergrößern bleiben die Winkel gleich."
+  },
+  "aehnlich-gleiche-form": {
+   "beschreibung": "Hält zwei Figuren derselben Art für ähnlich, ohne die Seitenverhältnisse zu prüfen („alle Rechtecke sind ähnlich“).",
+   "hinweis": "Zwei Rechtecke sind nur ähnlich, wenn beide Seiten mit demselben Faktor malgenommen sind. Prüfe die Verhältnisse der Seiten.",
+   "kind": "Du prüfst jetzt die Seitenverhältnisse und nicht nur die Form."
+  },
+  "strahlensatz-abschnitt": {
+   "beschreibung": "Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S.",
+   "hinweis": "Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen.",
+   "kind": "Du nimmst bei den Parallelen jetzt die ganze Strecke ab S."
+  },
+  "strahlensatz-ohne-parallele": {
+   "beschreibung": "Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind.",
+   "hinweis": "Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln.",
+   "kind": "Du prüfst jetzt zuerst die Parallelen."
+  },
+  "ecken-falsch-zugeordnet": {
+   "beschreibung": "Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln.",
+   "hinweis": "Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören.",
+   "kind": "Du ordnest die Ecken jetzt nach gleichen Winkeln zu."
   }
  },
  "kompetenzen": {

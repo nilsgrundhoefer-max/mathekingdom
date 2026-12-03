@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.97 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Ähnlichkeit. Du vergrößerst und verkleinerst Figuren am Karogitter, rechnest mit dem Maßstab und erkennst ähnliche Figuren.
+- Dazu kommen die Ähnlichkeitssätze für Dreiecke, die Strahlensätze und als Abstecher die zentrische Streckung. Bei Schatten, Lochkamera und Flussbreite rechnest du mit ähnlichen Dreiecken.
+- An Strahlensatzfiguren stehen die Längen an Maßlinien neben den Strahlen. So siehst du, ob eine Länge ab S gemeint ist oder nur ein Abschnitt.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 3 „Ähnlichkeit“ mit 9 Lernzielen und 216 Aufgaben (ADR 0080). 3.1 bis 3.4 sind Pflicht ab M, die zentrische Streckung ist ein Abstecher.
+- F arbeitet am Karogitter mit den Faktoren 2, 3 und ½, G mit 1,5 und 0,5, M mit höchstens einer Nachkommastelle, E auch mit Brüchen. Strahlensätze auf F und G nur in der V-Figur, die X-Figur ab M, die Umkehrung nur auf E. Kein Taschenrechner, kein Pythagoras. Alle Figuren sind maßstabsgetreu.
+- 10 Heftaufgaben auf M und E, jede mit Kontrollwert.
+- Acht neue typische Fehler, zum Beispiel „zu jeder Seite dieselbe Zahl addiert“, „Fläche wächst mit k statt mit k · k“, „Abschnitt statt ganzer Strecke beim 2. Strahlensatz“ und „Strahlensatz ohne Parallelen“.
+
 ## 0.96 vom 03.12.2026
 
 ### Schüler
