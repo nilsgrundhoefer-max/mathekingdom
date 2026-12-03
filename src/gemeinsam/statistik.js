@@ -7,6 +7,7 @@ import { pruefeGroesse } from '../schueler/groessen.js';
 import { pruefeStreifenFaerben, pruefeDatensatz, streifenAnzahlen, pruefeBoxplot, leseBoxplot } from '../schueler/daten.js';
 import { pruefeTerm } from '../schueler/term.js';
 import { pruefeGleichung, gleichungText } from '../schueler/gleichung.js';
+import { pruefeLoesungen, loesungenText } from '../schueler/quadrat.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseTeile, pruefePeriode } from '../schueler/bruch.js';
 
 const TAG = 86400000;
@@ -106,6 +107,8 @@ export function falscheTeile(a, eingabe) {
     case 'term': { const e = pruefeTerm(a, eingabe); return !String(eingabe ?? '').trim() || e.richtig ? [] : [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Klasse 7, Kapitel 4 (ADR 0062): Gleichung mit Kette, Lösung, Probe und Antwortsatz.
     case 'gleichung': { const e = pruefeGleichung(a, eingabe); return !eingabe || e.richtig ? [] : [{ text: gleichungText(a, eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
+    // Klasse 9, Kapitel 2 (ADR 0079): die getippten Lösungen einer quadratischen Gleichung.
+    case 'loesungen': { const e = pruefeLoesungen(a, eingabe); return !eingabe || e.richtig ? [] : [{ text: loesungenText(a, eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     case 'zuordnen': return a.paare.filter((p) => eingabe?.[p.links] && eingabe[p.links] !== p.rechts).map((p) => ({ text: `${p.links} → ${eingabe[p.links]}`, erwartet: false }));
     default: return [];
   }

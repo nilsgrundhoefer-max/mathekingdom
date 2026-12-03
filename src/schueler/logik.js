@@ -6,6 +6,7 @@ import { pruefeStreifenFaerben, pruefeDatensatz, pruefeBoxplot } from './daten.j
 import { pruefeWinkel } from './winkel.js';
 import { pruefeTerm } from './term.js';
 import { pruefeGleichung } from './gleichung.js';
+import { pruefeLoesungen } from './quadrat.js';
 import { pruefeGroesse } from './groessen.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseDezimal, pruefePeriode } from './bruch.js';
 
@@ -245,6 +246,8 @@ function pruefeRoh(aufgabe, eingabe) {
     case 'term': return pruefeTerm(aufgabe, eingabe);
     // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette, Lösung, Probe, Antwortsatz.
     case 'gleichung': return pruefeGleichung(aufgabe, eingabe);
+    // Klasse 9, Kapitel 2 (ADR 0079): keine, eine oder zwei Lösungen, die Reihenfolge ist gleichgültig.
+    case 'loesungen': return pruefeLoesungen(aufgabe, eingabe);
     default: throw new Error(`Unbekanntes Aufgabenformat: ${aufgabe.format}`);
   }
 }
@@ -1159,6 +1162,7 @@ const ALLGEMEIN = {
   ordnen: 'Vergleiche die Kärtchen noch einmal der Reihe nach.', zuordnen: 'Prüfe jedes Paar noch einmal einzeln.',
   auswahl: 'Lies die Frage und alle Antworten noch einmal genau.', zeichen: 'Vergleiche die beiden Zahlen noch einmal Stelle für Stelle.',
   zahlenstrahl: 'Schau noch einmal genau auf die Striche und ihre Zahlen.',
+  loesungen: 'Prüfe jede Lösung mit der Probe: Setze sie in die Gleichung ein. Überlege auch, wie viele Lösungen es gibt.',
 };
 export const allgemeinerHinweis = (aufgabe) => ALLGEMEIN[aufgabe?.format] ?? 'Rechne noch einmal in Ruhe nach.';
 // Zahl in deutscher Schreibweise: Komma, echtes Minuszeichen, ab 10 000 mit Lücke.

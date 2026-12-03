@@ -538,3 +538,31 @@ Nachweise in 9.1 (`tools/pruefe-wurzeln9.mjs`, genau gerechnet mit `tools/wurzel
 | `frei` | Nur mit `grund`, wo sich nichts nachrechnen lässt. |
 
 Regeln, die die Prüfung in 9.1 erzwingt: auf F keine negativen Zahlen; Heftaufgaben nur auf M und E; Variablen unter der Wurzel und „wurzelfrei“ nur auf E, dort mit „Alle Variablen stehen für positive Zahlen.“; nie „Taschenrechner“; jede getippte Lösung erkennt das Dashboard als richtig.
+
+## Klasse 9 Kapitel 2: Quadratische Gleichungen (ADR 0079)
+
+| Feld | Inhalt |
+|---|---|
+| `format: "loesungen"` | Die Lösungen einer Gleichung in zwei Feldern (x₁ und x₂) mit den Schaltern „Nur eine Lösung“ und „Keine Lösung“. `loesungen` ist eine Liste aus keinem, einem oder zwei Texten wie im Heft: `"3"`, `"−2,5"`, `"7⁄2"`, `"−2 + √5"`. Die Reihenfolge ist gleichgültig. |
+| `typischeFehler` bei `loesungen` | `[{ werte: [...], fehlvorstellung }]`: eine Menge falscher Lösungen statt eines einzelnen Werts. Ohne Eintrag erkennt das Dashboard selbst „nur eine von zwei Lösungen“ (`quad-loesung-vergessen`) und „alle Vorzeichen vertauscht“ (`quad-loesung-vorzeichen`). |
+| `wurzel: true` | Die Eingabe bekommt die Taste √ (nur auf E). Die Lösung ist fertig vereinfacht; `4 + √18` statt `4 + 3√2` gibt `nachbessern: 'term-wurzel'`. |
+| `variable` | Der Name der Variable vor den Feldern, Standard `x`. |
+| Eingabe | `{ anzahl: 0 \| 1 \| 2, werte: [Text, Text] }`. Ein leeres oder unlesbares Feld (`lsg-lesen`) und dieselbe Zahl in beiden Feldern bei genau einer Lösung (`lsg-doppelt`) kosten keinen Versuch. |
+| Text | Ein Bruchterm steht als `{12⁄x−2}` (Zähler⁄Nenner in geschweiften Klammern, ohne Leerzeichen) und wird gestapelt gezeichnet. Unter einer Wurzel darf eine Klammerebene stehen: `√(({p⁄2})² − q)`. |
+| `daten` | In 9.2 zählt eine Tabelle (`daten` oder Format `tabelle`) auf F und G als Bild. |
+
+Nachweise in 9.2 (`tools/pruefe-quadrat9.mjs`, genau gerechnet mit `tools/wurzel9.mjs`; der Prüfer löst jede Gleichung selbst):
+
+| Art | Bedeutung |
+|---|---|
+| `quad` | `{ gleichung, loesungen }`: Die Gleichung (höchstens zweiten Grades) hat genau diese Lösungen. |
+| `bruchgl` | `{ gleichung, mal, bruchfrei, verboten, loesungen }`: Die Bruchgleichung, mit `mal` multipliziert, ergibt `bruchfrei`; die verbotenen Zahlen fallen weg. |
+| `wurzelgl` | `{ gleichung, quadriert, loesungen, schein }`: Jede Lösung der quadrierten Gleichung wird in die Ausgangsgleichung eingesetzt. |
+| Zusätze zu diesen dreien | `luecken`, `welche` (`positiv`, `negativ`, `gross`, `klein`, `einzige`), `ausdruck` (Term in x für eine Zahl, die aus einer Lösung folgt), `luecke` oder `teil`. |
+| `anzahl`, `urteil` | Die Antwort ist die Anzahl der Lösungen; „Stimmt.“ ist genau dann richtig, wenn die behaupteten Lösungen stimmen. |
+| `probe`, `seiten` | Die Zahl löst die Gleichung (oder nicht); die Werte beider Seiten stehen in den Lücken. |
+| `wert`, `rechnung` | Die Lösung hat den Wert des Terms; jede Zeile stimmt mit den Lösungen der Lücken, mit Variablen für jede Zahl. |
+| `wtab`, `verboten`, `vieta` | Die Tabelle zeigt die Werte des Terms; genau diese Zahlen machen einen Nenner zu 0; Summe und Produkt der Lösungen. |
+| `aussagen`, `paare`, `frei` | Jede Aussage einzeln; jedes Paar beim Zuordnen (`was`: `loesungen`, `anzahl`, `gleichung`, `wert`, `identisch`, `einsetzen`); `frei` nur mit `grund`. |
+
+Regeln, die die Prüfung in 9.2 erzwingt: F mit Bild oder Tabelle und ohne Anforderungsbereich III; auf F und G nur ganzzahlige Lösungen; Wurzeln in Lösungen nur auf E; Heftaufgaben nur auf M und E; nie „L = {…}“ und nie „Taschenrechner“; ℚ ab M, ℝ nur auf E; bei Bruch- und Wurzelgleichungen sucht der Prüfer alle ganzen und halben Zahlen von −60 bis 60 ab, ob eine Lösung fehlt; jede getippte Lösung erkennt das Dashboard als richtig.

@@ -35,6 +35,8 @@ import { periodeEingabe, liesPeriode, divisionBild } from './dezimalbilder.js';
 import { termEingabe, liesTermEingabe } from './termbilder.js';
 import { gleichungEingabe, liesGleichungEingabe } from './gleichungbilder.js';
 import { gleichungLoesung } from './gleichung.js';
+import { loesungenEingabe, liesLoesungenEingabe } from './quadratbilder.js';
+import { loesungenLoesung } from './quadrat.js';
 import { klinge } from './ton.js';
 import { starteSpiel } from './spiele.js';
 
@@ -1410,6 +1412,8 @@ export function eingabefelder(auf, a, gesperrt) {
     case 'term': return termEingabe(auf, letzte, gesperrt);
     // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette oder „x = …“, mit Probe und Antwortsatz.
     case 'gleichung': return gleichungEingabe(auf, letzte, gesperrt, (name, einheit, wert) => zahlfeld(name, einheit, wert));
+    // Klasse 9, Kapitel 2 (ADR 0079): x₁ und x₂, dazu „Nur eine Lösung“ und „Keine Lösung“.
+    case 'loesungen': return loesungenEingabe(auf, letzte, gesperrt);
     default: return null;
   }
 }
@@ -1445,6 +1449,7 @@ function liesEingabe(auf, formular) {
     case 'periode': return liesPeriode(formular);
     case 'term': return liesTermEingabe(formular);
     case 'gleichung': return liesGleichungEingabe(auf, formular);
+    case 'loesungen': return liesLoesungenEingabe(formular);
     case 'gitter': { const frage = auf.nachfrage ? formular.querySelector('input[name=nachfrage]:checked')?.value ?? null : null;
       const v = `${feld('gitter')}${frage != null ? ` [${frage}]` : ''}`, n = (feld('gitter').match(/\(/g) ?? []).length; return { eingabe: v, leer: (auf.nachfrage && frage == null) || n < (auf.eingabe === 'linien' ? 4 : auf.eingabe === 'linie' || auf.eingabe === 'kreis' ? 2 : auf.eingabe === 'zellen' || auf.offen ? 1 : auf.loesung.length) }; }
     default: return { eingabe: null, leer: true };
@@ -1588,6 +1593,7 @@ function loesungstext(auf) {
     case 'term': return `${auf.form === 'frei' ? 'zum Beispiel ' : ''}${auf.loesung}`;
     // Klasse 7, Kapitel 4 (ADR 0062)
     case 'gleichung': return gleichungLoesung(auf);
+    case 'loesungen': return loesungenLoesung(auf);
     default: return '';
   }
 }

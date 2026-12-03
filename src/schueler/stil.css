@@ -1172,6 +1172,16 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .kette { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 #mathekingdom .kettenzeile { display: grid; grid-template-columns: 1.6em minmax(0, 12ch) auto minmax(0, 12ch) auto minmax(0, 9ch); align-items: center; gap: 6px; }
 #mathekingdom .kettenzeile.start .startgleichung { grid-column: 2 / 5; font-size: 1.3rem; font-weight: 600; letter-spacing: .03em; font-variant-numeric: tabular-nums; }
+/* Klasse 9, Kapitel 2 (ADR 0079): zwei Felder für x₁ und x₂ und die Schalter für die Anzahl der Lösungen. */
+#mathekingdom .loesungseingabe { display: grid; gap: 12px; justify-items: start; }
+#mathekingdom .lsgzeilen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; min-height: 48px; }
+#mathekingdom .lsgzeile { display: flex; align-items: center; gap: 8px; }
+#mathekingdom .lsgzeile[hidden], #mathekingdom .lsgkeine[hidden] { display: none; }
+#mathekingdom .lsgzeile .termvor { font-size: 1.25rem; font-weight: 600; white-space: nowrap; }
+#mathekingdom .zahlfeld input.termfeld.lsgfeld { width: 11ch; text-align: center; }
+#mathekingdom .lsgkeine { margin: 0; font-weight: 600; }
+#mathekingdom .lsgknoepfe { display: flex; flex-wrap: wrap; gap: 8px; }
+#mathekingdom .lsgknopf[aria-pressed="true"] { background: var(--nacht); color: #fff; border-color: var(--nacht); }
 #mathekingdom .kettenzeile input.termfeld { width: 100%; font-size: 1.2rem; }
 #mathekingdom .kettennr { color: var(--grau); font-size: .95rem; text-align: right; }
 #mathekingdom .kettenzeile .gleich { font-size: 1.3rem; font-weight: 600; }

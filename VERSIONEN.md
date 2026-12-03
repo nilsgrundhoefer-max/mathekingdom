@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.96 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Quadratische Gleichungen. Du löst Gleichungen wie x² = 49, klammerst aus, ergänzt quadratisch und rechnest mit der Lösungsformel.
+- Für die Lösungen gibt es zwei Felder: x₁ und x₂. Die Reihenfolge ist egal. Hat die Gleichung nur eine oder keine Lösung, tippst du auf „Nur eine Lösung“ oder „Keine Lösung“.
+- Dazu kommen Bruchgleichungen und zwei Abstecher: der Satz von Vieta und Wurzelgleichungen. Bei Wurzelgleichungen gehört die Probe immer dazu.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 2 „Quadratische Gleichungen“ mit 10 Lernzielen und 240 Aufgaben (ADR 0079). 2.1 bis 2.4 sind Pflicht ab M, der Satz von Vieta und Wurzelgleichungen sind Abstecher.
+- Es gilt nur die Lösungsformel für x² + px + q = 0. F arbeitet mit Bild oder Tabelle und natürlichen Zahlen, G mit ganzen Zahlen, M mit Brüchen, Dezimalzahlen und der Diskriminante, E mit Parametern, Fehlersuche und Lösungen wie −2 + √5. Kein Taschenrechner, keine Lösungsmenge in Mengenschreibweise.
+- Neue Eingabe „Lösungen“ mit zwei Feldern. Nur eine von zwei Lösungen oder vertauschte Vorzeichen werden als typischer Fehler erkannt. 12 Heftaufgaben auf M und E.
+- Siebzehn neue typische Fehler, zum Beispiel „nur die positive Lösung“, „durch x geteilt“, „p ohne Vorzeichen abgelesen“, „Summe und Produkt bei Vieta verwechselt“ und „Scheinlösung nicht bemerkt“.
+- Behoben in Kapitel 1: In der Stellenwerttafel zu 10⁻⁵ und 0,00042 fehlte die Überschrift der letzten Spalte.
+
 ## 0.95 vom 02.12.2026
 
 ### Schüler

@@ -73,7 +73,8 @@ export function mitIndex(text) {
 // Klasse 9 (ADR 0078): Eine Wurzel im Text („√50“, „√0,49“, „√(9⁄16)“, „∛27“, „⁵√32“) bekommt einen Strich über dem Radikanden,
 // wie im Heft. Der Radikand ist eine Zahl, ein Bruch, eine Variable oder eine Klammer; die Klammer wird durch den Strich ersetzt.
 // Die Hochzahl vor „√“ (oder ∛, ∜) ist der Wurzelexponent und steht klein links oben. In Auswahllisten und Zeichnungen bleibt sie Text.
-const WURZEL = /([⁰¹²³⁴⁵⁶⁷⁸⁹]*)([√∛∜])(\d+⁄\d+|\d+(?:,\d+)?|\([^()]*\)|[a-z])/g;
+// Klasse 9, Kapitel 2 (ADR 0079): Im Radikanden darf eine Klammer stehen, wie in der Lösungsformel „√(({p⁄2})² − q)“.
+const WURZEL = /([⁰¹²³⁴⁵⁶⁷⁸⁹]*)([√∛∜])(\d+⁄\d+|\d+(?:,\d+)?|\((?:[^()]|\([^()]*\))*\)|[a-z])/g;
 const HOCHZIFFERN = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 export function mitWurzel(text) {
   const teile = [];

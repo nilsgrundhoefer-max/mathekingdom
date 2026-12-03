@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut ist Kapitel 1 (ADR 0078). Die Kapitel 2 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078) und Kapitel 2 (ADR 0079). Die Kapitel 3 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -47,12 +47,25 @@ const roh = [
     }),
   ]],
   ['Quadratische Gleichungen', [
-    uk(1, 'Rein quadratische Gleichungen', ['Ich kann rein quadratische Gleichungen und Textaufgaben dazu lösen.'], null, M),
-    uk(2, 'Gemischt quadratische Gleichungen', ['Ich kann mithilfe von Algorithmen gemischt quadratische Gleichungen lösen.'], null, M),
-    uk(3, 'Lösungsformel', ['Ich kann mittels der Lösungsformel Gleichungen lösen und die Anzahl der Lösungen bestimmen.'], null, M),
-    ex('Satz von Vieta', ['Ich kann mit dem Satz von Vieta Lösungen von Gleichungen überprüfen und Gleichungen aufstellen.']),
-    uk(4, 'Bruchgleichungen', ['Ich kann Bruchgleichungen und Textaufgaben dazu lösen.'], null, M),
-    ex('Wurzelgleichungen', ['Ich kann Wurzelgleichungen durch einmaliges Quadrieren und Äquivalenzumformung lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0079). Das ganze Kapitel trägt im Buch ein Sternchen: Pflicht ab M.
+    uk(1, 'Rein quadratische Gleichungen', {
+      R1: 'Ich kann rein quadratische Gleichungen lösen und weiß, wie viele Lösungen es gibt.',
+      R2: 'Ich kann zu Flächen und Zahlenrätseln eine rein quadratische Gleichung aufstellen und lösen.',
+    }, null, M),
+    uk(2, 'Gemischt quadratische Gleichungen', {
+      A1: 'Ich kann quadratische Gleichungen durch Ausklammern und mit dem Satz vom Nullprodukt lösen.',
+      A2: 'Ich kann quadratische Gleichungen mit einer binomischen Formel und mit der quadratischen Ergänzung lösen.',
+    }, null, M),
+    uk(3, 'Lösungsformel', {
+      L1: 'Ich kann quadratische Gleichungen mit der Lösungsformel lösen.',
+      L2: 'Ich kann die Anzahl der Lösungen bestimmen und Textaufgaben mit der Lösungsformel lösen.',
+    }, null, M),
+    ex('Satz von Vieta', { V1: 'Ich kann mit dem Satz von Vieta Lösungen überprüfen und Gleichungen aufstellen.' }),
+    uk(4, 'Bruchgleichungen', {
+      B1: 'Ich kann Bruchgleichungen lösen, die auf eine quadratische Gleichung führen, und beachte, welche Zahlen nicht erlaubt sind.',
+      B2: 'Ich kann Textaufgaben mit Bruchgleichungen lösen.',
+    }, null, M),
+    ex('Wurzelgleichungen', { W1: 'Ich kann Wurzelgleichungen durch Quadrieren lösen und die Lösungen mit der Probe prüfen.' }),
   ]],
   ['Ähnlichkeit', [
     uk(1, 'Vergrößern. Verkleinern', ['Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen.'], null, M),
@@ -115,6 +128,12 @@ const heft = {
   '9.1.5': 'Schreibe beide Zahlen unter eine gemeinsame Wurzel. Suche dann eine Quadratzahl darin.',
   '9.1.6': 'Zerlege die Zahl unter der Wurzel in eine möglichst große Quadratzahl mal eine andere Zahl. Schreibe jeden Schritt in eine eigene Zeile.',
   '9.1.7': 'Schreibe die Probe als Potenz dazu: ∛27 = 3, denn 3³ = 27.',
+  '9.2.1': 'Bringe zuerst x² allein auf eine Seite. Schreibe dann beide Lösungen auf: x₁ und x₂.',
+  '9.2.2': 'Schreibe die Gleichung so, dass rechts 0 steht. Klammere x aus und setze jeden Faktor einzeln gleich 0.',
+  '9.2.3': 'Schreibe p und q mit ihren Vorzeichen neben die Gleichung. Setze sie dann Schritt für Schritt in die Lösungsformel ein.',
+  '9.2.X1': 'Schreibe die Summe und das Produkt der beiden Lösungen auf. Vergleiche sie mit den Zahlen in der Gleichung.',
+  '9.2.4': 'Schreibe zuerst auf, welche Zahlen x nicht sein darf. Vergleiche deine Lösungen am Ende damit.',
+  '9.2.X2': 'Schreibe zu jeder Lösung die Probe in die Ausgangsgleichung dazu. Nur was dort stimmt, ist eine Lösung.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -183,6 +202,51 @@ const wortspeicher = {
     w('n-te Wurzel', 'G', 'Die Zahl, die n-mal mit sich selbst malgenommen die Zahl unter der Wurzel ergibt. ⁴√16 = 2, denn 2⁴ = 16.'),
     w('Wurzelexponent', 'M', 'Die kleine Zahl vor dem Wurzelzeichen. In ⁴√16 ist 4 der Wurzelexponent.'),
   ],
+  // Kapitel 2 (ADR 0079): „Satz vom Nullprodukt“ ab G, „Diskriminante“, „Normalform“, „Definitionsmenge“ und „Scheinlösung“ ab M, „reell“ nur auf E.
+  '9.2.1': [
+    w('quadratische Gleichung', 'F', 'Eine Gleichung, in der die Variable hoch 2 vorkommt, zum Beispiel x² = 49.'),
+    w('Lösung', 'F', 'Eine Zahl, für die die Gleichung stimmt. Für x² = 49 sind das 7 und −7.'),
+    w('Gegenzahl', 'F', 'Die Zahl mit dem anderen Vorzeichen. Die Gegenzahl von 7 ist −7.'),
+    w('rein quadratisch', 'G', 'In der Gleichung kommt x nur als x² vor, zum Beispiel 2x² − 18 = 0.'),
+    w('Probe', 'G', 'Du setzt deine Lösung in die Gleichung ein und prüfst, ob beide Seiten gleich sind.'),
+    w('Betrag', 'M', 'Der Abstand einer Zahl von 0. Die Zahlen 7 und −7 haben beide den Betrag 7.'),
+  ],
+  '9.2.2': [
+    w('Produkt', 'F', 'Das Ergebnis einer Malaufgabe. Auch x · (x − 5) ist ein Produkt.'),
+    w('Faktor', 'F', 'Eine Zahl oder Klammer, mit der malgenommen wird. In x · (x − 5) sind x und (x − 5) Faktoren.'),
+    w('Satz vom Nullprodukt', 'G', 'Ein Produkt ist genau dann 0, wenn mindestens ein Faktor 0 ist.'),
+    w('ausklammern', 'G', 'Einen gemeinsamen Faktor vor eine Klammer schreiben: x² + 5x = x · (x + 5).'),
+    w('gemischt quadratisch', 'G', 'In der Gleichung kommen x² und x vor, zum Beispiel x² + 5x = 0.'),
+    w('quadratische Ergänzung', 'M', 'Die Zahl, die eine Summe zu einem Binom ergänzt: Aus x² + 6x wird mit + 9 das Binom (x + 3)².'),
+    w('Binom', 'M', 'Eine Klammer mit zwei Gliedern hoch 2, zum Beispiel (x + 3)².'),
+  ],
+  '9.2.3': [
+    w('Lösungsformel', 'F', 'Eine Formel, die aus den Zahlen der Gleichung die Lösungen berechnet.'),
+    w('einsetzen', 'F', 'Für einen Buchstaben eine Zahl schreiben und dann ausrechnen.'),
+    w('Vorzeichen', 'G', 'Das Plus oder Minus vor einer Zahl. Bei x² − 6x + 8 = 0 ist p = −6.'),
+    w('Normalform', 'M', 'Die Form x² + px + q = 0: Vor x² steht nur die 1, und rechts steht 0.'),
+    w('Diskriminante', 'M', 'Die Zahl unter der Wurzel in der Lösungsformel. Sie zeigt, wie viele Lösungen es gibt.'),
+  ],
+  '9.2.X1': [
+    w('Summe', 'F', 'Das Ergebnis einer Plusaufgabe.'),
+    w('Zahlenpaar', 'F', 'Zwei Zahlen, die zusammengehören.'),
+    w('Satz von Vieta', 'G', 'Für x² + px + q = 0 gilt: Die Lösungen haben die Summe −p und das Produkt q.'),
+    w('Linearfaktor', 'M', 'Eine Klammer wie (x − 3). Aus den Lösungen 3 und 5 wird (x − 3) · (x − 5) = 0.'),
+  ],
+  '9.2.4': [
+    w('Bruchgleichung', 'F', 'Eine Gleichung, in der x unter einem Bruchstrich steht.'),
+    w('Nenner', 'F', 'Die Zahl oder der Term unter dem Bruchstrich. Der Nenner darf nie 0 sein.'),
+    w('Hauptnenner', 'G', 'Ein gemeinsamer Nenner für alle Brüche der Gleichung.'),
+    w('Kehrwert', 'G', 'Zähler und Nenner tauschen die Plätze. Der Kehrwert von 4 ist 1⁄4.'),
+    w('Definitionsmenge', 'M', 'Alle Zahlen, die du für x einsetzen darfst. Zahlen, für die ein Nenner 0 wird, gehören nicht dazu.'),
+    w('reell', 'E', 'Reelle Zahlen sind alle rationalen und irrationalen Zahlen zusammen. Das Zeichen dafür ist ℝ.'),
+  ],
+  '9.2.X2': [
+    w('Wurzelgleichung', 'F', 'Eine Gleichung, in der x unter einer Wurzel steht, zum Beispiel √x = 5.'),
+    w('quadrieren', 'F', 'Mit sich selbst malnehmen, also hoch 2 rechnen.'),
+    w('Radikand', 'G', 'Der Term unter dem Wurzelzeichen. In √(x + 3) ist x + 3 der Radikand.'),
+    w('Scheinlösung', 'M', 'Eine Zahl, die nach dem Quadrieren herauskommt, aber die Ausgangsgleichung nicht löst.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -203,6 +267,17 @@ const merkzettel = {
   '9.1.6-V2': { regel: 'Nur gleiche Wurzeln kannst du zusammenfassen, so wie gleiche Variablen. Vereinfache dazu vorher jede Wurzel.', beispiel: '3√2 + 4√2 = 7√2\n√12 + √27 = 2√3 + 3√3 = 5√3' },
   '9.1.7-K1': { regel: 'Die Kubikwurzel ∛a ist die Zahl, die dreimal mit sich selbst malgenommen a ergibt. Beim Würfel mit dem Volumen V ist ∛V die Kantenlänge.', beispiel: '∛27 = 3, denn 3³ = 27\n∛1000 = 10' },
   '9.1.7-K2': { regel: 'Die n-te Wurzel ist die Zahl, die n-mal mit sich selbst malgenommen den Radikanden ergibt. Die Probe ist die Potenz mit der Hochzahl n.', beispiel: '⁴√16 = 2, denn 2⁴ = 16\n⁵√32 = 2, denn 2⁵ = 32' },
+  // Kapitel 2 (ADR 0079)
+  '9.2.1-R1': { regel: 'Bringe x² allein auf eine Seite und ziehe die Wurzel. Ist die Zahl positiv, gibt es zwei Lösungen: die Wurzel und ihre Gegenzahl.', beispiel: 'x² = 49\nx₁ = 7 und x₂ = −7\nx² = −4 hat keine Lösung.' },
+  '9.2.1-R2': { regel: 'Schreibe für die gesuchte Länge oder Zahl ein x und stelle die Gleichung auf. Prüfe am Ende, welche Lösung zur Frage passt.', beispiel: 'Quadrat mit 81 m²\nx² = 81\nx = 9, denn eine Länge ist positiv.' },
+  '9.2.2-A1': { regel: 'Steht rechts 0, klammere x aus. Ein Produkt ist 0, wenn ein Faktor 0 ist.', beispiel: 'x² + 5x = 0\nx · (x + 5) = 0\nx₁ = 0 und x₂ = −5' },
+  '9.2.2-A2': { regel: 'Steht links ein Binom, ziehe auf beiden Seiten die Wurzel und denke an beide Vorzeichen. Sonst ergänze zuerst zum Binom.', beispiel: '(x + 3)² = 16\nx + 3 = 4 oder x + 3 = −4\nx₁ = 1 und x₂ = −7' },
+  '9.2.3-L1': { regel: 'Für x² + px + q = 0 gilt die Lösungsformel: x = −{p⁄2} ± √(({p⁄2})² − q). Lies p und q mit ihren Vorzeichen ab.', beispiel: 'x² − 6x + 8 = 0, p = −6, q = 8\n3² − 8 = 1 und √1 = 1\nx₁ = 3 + 1 = 4 und x₂ = 3 − 1 = 2' },
+  '9.2.3-L2': { regel: 'Die Zahl unter der Wurzel entscheidet: positiv heißt zwei Lösungen, 0 heißt eine Lösung, negativ heißt keine Lösung.', beispiel: 'x² − 6x + 8 = 0: 9 − 8 = 1, zwei Lösungen\nx² − 6x + 9 = 0: 9 − 9 = 0, eine Lösung\nx² − 6x + 10 = 0: 9 − 10 = −1, keine Lösung' },
+  '9.2.X1-V1': { regel: 'Für x² + px + q = 0 gilt der Satz von Vieta: Die Summe der Lösungen ist −p, ihr Produkt ist q.', beispiel: 'x² − 7x + 12 = 0\n3 + 4 = 7 und 3 · 4 = 12\nx₁ = 3 und x₂ = 4' },
+  '9.2.4-B1': { regel: 'Notiere zuerst, für welche Zahlen ein Nenner 0 wird. Nimm dann beide Seiten mal den Nenner und löse die neue Gleichung.', beispiel: '{12⁄x} = x + 1, x darf nicht 0 sein\n12 = x² + x\nx₁ = 3 und x₂ = −4' },
+  '9.2.4-B2': { regel: 'Lege fest, wofür x steht, und stelle die Bruchgleichung auf. Prüfe am Ende, welche Lösung zur Frage passt.', beispiel: '120 € für x Personen\nJede Person zahlt 120 € : x.\nEine Anzahl ist nie negativ.' },
+  '9.2.X2-W1': { regel: 'Bringe die Wurzel allein auf eine Seite und quadriere beide Seiten. Mache immer die Probe in der Ausgangsgleichung.', beispiel: '√(x + 3) = 4\nx + 3 = 16, also x = 13\nProbe: √16 = 4' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -223,6 +298,17 @@ const voraussetzungen = {
   '9.1.6-V2': ['9.1.6-V1', '8.1.1-A2'],
   '9.1.7-K1': ['9.1.1-P1', '6.6.4-V1'],
   '9.1.7-K2': ['9.1.7-K1'],
+  // Kapitel 2 (ADR 0079)
+  '9.2.1-R1': ['9.1.3-W1', '7.4.2-U1'],
+  '9.2.1-R2': ['9.2.1-R1', '9.1.3-W2'],
+  '9.2.2-A1': ['9.2.1-R1', '8.1.1-A2'],
+  '9.2.2-A2': ['9.2.1-R1', '8.1.3-B1'],
+  '9.2.3-L1': ['9.2.2-A2'],
+  '9.2.3-L2': ['9.2.3-L1'],
+  '9.2.X1-V1': ['9.2.3-L1', '8.1.2-S1'],
+  '9.2.4-B1': ['9.2.3-L1', '8.1.6-Q1'],
+  '9.2.4-B2': ['9.2.4-B1', '8.1.6-Q2'],
+  '9.2.X2-W1': ['9.2.3-L1', '9.1.3-W1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -243,10 +329,21 @@ const grundlagen = {
   '9.1.6-V2': 'Gleiche Wurzeln wie gleiche Gegenstände zählen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2',
   '9.1.7-K1': 'Zum Volumen eines Würfels aus kleinen Würfeln die Kantenlänge finden, mit der Kubikzahltafel bis 5³',
   '9.1.7-K2': 'Die Verdopplung 2, 4, 8, 16, 32 als Potenzen von 2 schreiben und rückwärts lesen',
+  // Kapitel 2 (ADR 0079)
+  '9.2.1-R1': 'Zu einem Quadrat aus Kästchen und mit der Quadratzahltafel die Zahlen finden, die quadriert eine Quadratzahl ergeben',
+  '9.2.1-R2': 'Zu einem Quadrat mit gegebenem Flächeninhalt die Gleichung x² = A wählen und die Seitenlänge angeben',
+  '9.2.2-A1': 'In einer Wertetabelle ablesen, für welche Zahlen ein Produkt wie x · (x − 4) den Wert 0 hat',
+  '9.2.2-A2': 'An einem Quadrat aus Feldern ein Binom wie (x + 3)² ablesen und Gleichungen wie (x + 1)² = 16 mit der Tabelle lösen',
+  '9.2.3-L1': 'Mit fertig eingesetzten Zahlen die Lösungsformel Schritt für Schritt ausrechnen',
+  '9.2.3-L2': 'In einer Wertetabelle zählen, für wie viele Zahlen eine quadratische Gleichung stimmt',
+  '9.2.X1-V1': 'In einer Tabelle zwei Zahlen mit gegebener Summe und gegebenem Produkt finden',
+  '9.2.4-B1': 'In einer Wertetabelle sehen, für welche Zahl ein Bruchterm nicht berechnet werden kann, und die Lösung ablesen',
+  '9.2.4-B2': 'Zu einer Situation mit gleichmäßigem Teilen den passenden Bruchterm wählen und Werte in der Tabelle ablesen',
+  '9.2.X2-W1': 'Gleichungen wie √x = 5 durch Quadrieren lösen und mit der Quadratzahltafel prüfen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

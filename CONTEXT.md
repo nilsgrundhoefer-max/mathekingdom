@@ -460,6 +460,22 @@ _Avoid_: Gleitkommadarstellung, Exponentialschreibweise, E-Notation
 Eine Zahl, die sich nicht als Bruch schreiben lässt, etwa √2; ihre Dezimalzahl bricht nicht ab und ist nicht periodisch. Das Wort steht ab G. Rationale und irrationale Zahlen zusammen heißen **reell**; das Wort und ℝ stehen nur auf E.
 _Avoid_: unendliche Zahl, krumme Zahl
 
+**Lösungsformel**:
+Die Formel für die Lösungen von x² + px + q = 0: x = −p⁄2 ± √((p⁄2)² − q). Ab Klasse 9 Kapitel 2. Sie gilt nur für die **Normalform** (vor x² steht 1, rechts steht 0); das Wort Normalform steht ab M. Die Zahl unter der Wurzel heißt ab M **Diskriminante**; davor heißt sie „die Zahl unter der Wurzel“. Eine zweite Formel mit a, b und c gibt es nicht.
+_Avoid_: p-q-Formel (im Schülertext), abc-Formel, Mitternachtsformel, Diskriminante auf F und G
+
+**Lösungen (Eingabe)**:
+Die Eingabe für eine Gleichung mit keiner, einer oder zwei Lösungen: zwei Felder für x₁ und x₂ und die Schalter „Nur eine Lösung“ und „Keine Lösung“. Die Reihenfolge der Lösungen ist gleichgültig. Eine Lösungsmenge in Mengenschreibweise gibt es nicht.
+_Avoid_: Lösungsmenge, L = {…}, Doppellösung, „x₁ = x₂“
+
+**Scheinlösung**:
+Eine Zahl, die die quadrierte Gleichung löst, aber nicht die Wurzelgleichung selbst. Die **Probe** in der Ausgangsgleichung deckt sie auf und ist bei Wurzelgleichungen Pflicht. Das Wort steht ab M.
+_Avoid_: falsche Lösung, Zusatzlösung
+
+**Satz vom Nullprodukt**:
+Ein Produkt ist genau dann 0, wenn ein Faktor 0 ist. Ab G in Klasse 9 Kapitel 2; auf F steht nur der Satz ohne seinen Namen: „Ein Produkt ist 0, wenn ein Faktor 0 ist.“
+_Avoid_: Nullproduktregel, Produkt-Null-Satz
+
 **Diagramm**:
 Ein Bild, das Daten zeigt: Säulen-, Balken-, Streifen-, Kreis-, Bild- und Liniendiagramm und der Boxplot. Das Schulbuch der Klasse 8 nennt das „Schaubild“; in der App ist **Schaubild** nur das Bild einer Zuordnung oder Funktion. Ein **Liniendiagramm** (ab Klasse 8) verbindet Werte zu aufeinander folgenden Zeitpunkten durch Strecken und zeigt einen Verlauf. Ein **irreführendes Diagramm** lässt Unterschiede größer oder kleiner wirken, als die Zahlen sind: durch eine Achse, die nicht bei 0 beginnt, durch eine ungleiche Teilung oder durch Symbole, die in Breite und Höhe zugleich wachsen.
 _Avoid_: Schaubild (für Daten), Grafik, Chart, manipuliertes Diagramm

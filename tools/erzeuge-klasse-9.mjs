@@ -10,12 +10,19 @@ import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
 import { potenzen9 } from './aufgaben/9-1-potenzen.mjs';
 import { wurzeln9 } from './aufgaben/9-1-wurzeln.mjs';
 import { rechnen9 } from './aufgaben/9-1-rechnen.mjs';
+import { quadratisch9 } from './aufgaben/9-2-quadratisch.mjs';
+import { formel9 } from './aufgaben/9-2-formel.mjs';
+import { bruch9 } from './aufgaben/9-2-bruch.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
   [91191191, potenzen9],
   [91391391, wurzeln9],
   [91591591, rechnen9],
+  // Kapitel 2 (ADR 0079)
+  [92192192, quadratisch9],
+  [92392392, formel9],
+  [92492492, bruch9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

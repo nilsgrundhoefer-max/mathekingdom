@@ -5,6 +5,7 @@
 
 import { NACHBESSERN_TERM } from './term.js';
 import { NACHBESSERN_GLEICHUNG } from './gleichung.js';
+import { NACHBESSERN_LOESUNGEN } from './quadrat.js';
 
 export const STRICH = '⁄';
 export const SCHMAL = ' ';
@@ -91,6 +92,7 @@ export const NACHBESSERN = {
   ...NACHBESSERN_TERM,
   // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette und Lösung einer Gleichung.
   ...NACHBESSERN_GLEICHUNG,
+  ...NACHBESSERN_LOESUNGEN,
   kuerzen: 'Fast richtig: Dein Bruch hat den richtigen Wert. Kürze ihn noch so weit wie möglich. Das kostet dich keinen Versuch.',
   gemischt: 'Fast richtig: Der Wert stimmt. Schreibe die Zahl noch als gemischte Zahl: erst die Ganzen, dahinter einen Bruch, der kleiner als 1 ist. Das kostet dich keinen Versuch.',
   // Klasse 6, Kapitel 6 (ADR 0049): richtiger Wert, aber nicht in der verlangten Einheit.
