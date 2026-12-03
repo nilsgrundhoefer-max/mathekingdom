@@ -53,8 +53,33 @@ export function erfuellt(bed, linie) {
 // bedingung { art: 'kreis', m, r } mit r in Kästchen. Ein typischer Fehler nennt einen anderen Mittelpunkt oder Radius.
 const d2 = (p, q) => (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2;
 export const kreisPasst = (bed, punkte) => punkte.length === 2 && gleich(punkte[0], bed.m) && d2(punkte[0], punkte[1]) === bed.r ** 2;
+// Klasse 9 Kapitel 5 (ADR 0082): Parabel zeichnen. bedingung { art: 'parabel', a, d, e } für y = a(x − d)² + e.
+// Richtig: mindestens fünf getippte Gitterpunkte, alle auf der Parabel, darunter der Scheitelpunkt und je zwei Punkte links und rechts davon.
+// Ein typischer Fehler nennt eine andere Parabel oder einen Knick { art: 'knick', d, e, k } (y = k · |x − d| + e); er zählt, wenn mindestens
+// drei Punkte gesetzt sind und alle auf ihm liegen.
+const aufKurve = (b, [x, y]) => Math.abs((b.art === 'knick' ? b.k * Math.abs(x - b.d) + b.e : b.a * (x - b.d) ** 2 + b.e) - y) < 1e-9;
+export function parabelPasst(b, punkte, streng = true) {
+  if (!punkte.length || !punkte.every((p) => aufKurve(b, p))) return false;
+  if (!streng) return punkte.length >= 3;
+  const scheitelImGitter = Number.isInteger(b.d) && Number.isInteger(b.e);
+  return punkte.length >= 5 && (!scheitelImGitter || punkte.some((p) => p[0] === b.d)) && punkte.filter((p) => p[0] < b.d).length >= 2 && punkte.filter((p) => p[0] > b.d).length >= 2;
+}
+// Die Parabel y = a(x − d)² + e genau durch alle Punkte (mindestens drei, verschiedene x), sonst null.
+export function parabelDurch(punkte) {
+  const xs = new Set(punkte.map((p) => p[0]));
+  if (punkte.length < 3 || xs.size !== punkte.length) return null;
+  const [[x1, y1], [x2, y2], [x3, y3]] = punkte, n = (x1 - x2) * (x1 - x3) * (x2 - x3);
+  const A = (x3 * (y2 - y1) + x2 * (y1 - y3) + x1 * (y3 - y2)) / n, B = (x3 * x3 * (y1 - y2) + x2 * x2 * (y3 - y1) + x1 * x1 * (y2 - y3)) / n, C = y1 - A * x1 * x1 - B * x1;
+  if (Math.abs(A) < 1e-9 || punkte.some(([x, y]) => Math.abs(A * x * x + B * x + C - y) > 1e-9)) return null;
+  const d = -B / (2 * A);
+  return { a: A, d, e: C - A * d * d };
+}
 export function pruefeGitter(aufgabe, eingabe) {
   const punkte = lesePunkte(eingabe);
+  if (aufgabe.eingabe === 'parabel') {
+    if (parabelPasst(aufgabe.bedingung, punkte)) return { richtig: true, fehlvorstellung: null };
+    return { richtig: false, fehlvorstellung: (aufgabe.typischeFehler ?? []).find((f) => parabelPasst(f.bedingung, punkte, false))?.fehlvorstellung ?? null };
+  }
   if (aufgabe.eingabe === 'kreis') {
     if (kreisPasst(aufgabe.bedingung, punkte)) return { richtig: true, fehlvorstellung: null };
     return { richtig: false, fehlvorstellung: (aufgabe.typischeFehler ?? []).find((f) => kreisPasst({ m: aufgabe.bedingung.m, ...f.bedingung }, punkte))?.fehlvorstellung ?? null };
@@ -128,6 +153,7 @@ export function koerperZellen(bed, punkte) {
 
 // Die Lösung in Worten, für Ergebniszeile, Tafelbild und Meldungen.
 export function gitterLoesung(aufgabe) {
+  if (aufgabe.eingabe === 'parabel') return `zum Beispiel die Parabel durch ${aufgabe.beispiel.map(punktText).join(', ')}`;
   if (aufgabe.eingabe === 'kreis') return aufgabe.gitter.achsen ? `Kreis um ${punktText(aufgabe.bedingung.m)} durch ${punktText(aufgabe.beispiel[1])}` : 'der Kreis im Lösungsbild';
   const nachfrage = aufgabe.nachfrage ? `; ${aufgabe.nachfrage.optionen.find((o) => o.richtig).text}` : '';
   if (aufgabe.eingabe === 'linien') return `zum Beispiel die Geraden durch ${aufgabe.beispiel.map((l) => alsEingabe(l).replace(' ', ' und ')).join(' sowie durch ')}${nachfrage}`;

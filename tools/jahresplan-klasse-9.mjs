@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080) und Kapitel 4 (ADR 0081). Die Kapitel 5 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081) und Kapitel 5 (ADR 0082). Die Kapitel 6 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -110,14 +110,37 @@ const roh = [
     ex('Formeln mit dem Satz des Pythagoras aufstellen', { V1: 'Ich kann Formeln für Diagonalen und Höhen nutzen und Strecken in Abhängigkeit von einer Variablen angeben.' }),
   ]],
   ['Quadratische Funktionen', [
-    uk(1, 'Die quadratische Funktion y = x² + c', ['Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen.'], null, M),
-    uk(2, 'Die quadratische Funktion y = ax² + c', ['Ich kann Funktionen ihren Funktionsgleichungen zuordnen, die Veränderung der Normalparabel beschreiben und die Punktprobe anwenden.'], null, M),
-    uk(3, 'Die Scheitelform y = (x − d)² + e', ['Ich kann die Scheitelform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen.'], null, M),
-    uk(4, 'Die Normalform y = x² + bx + c', ['Ich kann die Normalform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen.'], null, M),
-    ex('Die allgemeine quadratische Funktion y = a(x − d)² + e', ['Ich kann den Scheitelpunkt bestimmen und Normalform und Scheitelform ineinander umwandeln.']),
-    uk(5, 'Nullstellen', ['Ich kann Nullstellen, ihre Anzahl und die zugehörige Funktionsgleichung bestimmen.'], null, M),
-    uk(6, 'Schnittpunkte', ['Ich kann Koordinaten von Schnittpunkten ermitteln und Funktionsgleichungen angeben.'], null, M),
-    uk(7, 'Modellieren', ['Ich kann Parabelgleichungen bestimmen und Modellierungsaufgaben lösen.'], null, M),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0082). Das ganze Kapitel hat ein Sternchen: Pflicht ab M, Aufgaben auf allen Stufen.
+    // Die Kürzel meiden F, G, M und E. Die Normalform heißt wie in den Kopiervorlagen y = x² + px + q (im Buch y = x² + bx + c).
+    uk(1, 'Die quadratische Funktion y = x² + c', {
+      P1: 'Ich kann die Normalparabel und Parabeln mit y = x² + c zeichnen und Funktionsgleichungen zuordnen.',
+      P2: 'Ich kann mit der Punktprobe prüfen, ob ein Punkt auf einer Parabel liegt, und fehlende Koordinaten berechnen.',
+    }, null, M),
+    uk(2, 'Die quadratische Funktion y = ax² + c', {
+      A1: 'Ich kann beschreiben, wie a die Normalparabel streckt, staucht oder nach unten öffnet, und Parabeln zuordnen.',
+      A2: 'Ich kann die Punktprobe bei y = ax² + c anwenden und a aus einem Punkt bestimmen.',
+    }, null, M),
+    uk(3, 'Die Scheitelform y = (x − d)² + e', {
+      S1: 'Ich kann den Scheitelpunkt aus der Scheitelform ablesen und die Parabel zeichnen.',
+      S2: 'Ich kann die Scheitelform aus dem Schaubild oder aus dem Scheitelpunkt aufstellen.',
+    }, null, M),
+    uk(4, 'Die Normalform y = x² + px + q', {
+      N1: 'Ich kann die Normalform in die Scheitelform umwandeln und so den Scheitelpunkt bestimmen.',
+      N2: 'Ich kann die Normalform aus der Scheitelform oder aus Punkten aufstellen.',
+    }, null, M),
+    ex('Die allgemeine quadratische Funktion y = a(x − d)² + e', { V1: 'Ich kann bei y = a(x − d)² + e Scheitelpunkt und Form ablesen, die Parabel zeichnen und a aus einem Punkt bestimmen.' }),
+    uk(5, 'Nullstellen', {
+      Z1: 'Ich kann die Nullstellen einer Parabel ablesen und berechnen.',
+      Z2: 'Ich kann die Anzahl der Nullstellen bestimmen und aus den Nullstellen die Funktionsgleichung aufstellen.',
+    }, null, M),
+    uk(6, 'Schnittpunkte', {
+      K1: 'Ich kann die Schnittpunkte einer Parabel mit einer Geraden bestimmen.',
+      K2: 'Ich kann die Schnittpunkte zweier Parabeln bestimmen.',
+    }, null, M),
+    uk(7, 'Modellieren', {
+      D1: 'Ich kann zu einer Sachsituation eine Parabelgleichung aufstellen.',
+      D2: 'Ich kann mit einer Parabel als Modell Höhen, Weiten und größte Werte bestimmen und das Modell beurteilen.',
+    }, null, M),
   ]],
   ['Kreis', [
     uk(1, 'Kreisumfang', ['Ich kann den Umfang, Radius und Durchmesser von Kreisen berechnen.']),
@@ -171,6 +194,14 @@ const heft = {
   '9.4.3': 'Skizziere die Figur und zeichne das rechtwinklige Hilfsdreieck farbig ein. Beschrifte seine drei Seiten.',
   '9.4.4': 'Zeichne das Hilfsdreieck aus dem Körper noch einmal einzeln und flach ins Heft. Trage die bekannten Längen ein.',
   '9.4.X3': 'Skizziere die Figur und trage die Variable an jeder Strecke ein. Schreibe jeden Umformungsschritt in eine eigene Zeile.',
+  '9.5.1': 'Lege zuerst eine Wertetabelle von x = −3 bis x = 3 an. Trage die Punkte ein und verbinde sie mit einem runden Bogen, nie mit einer Spitze.',
+  '9.5.2': 'Schreibe in die Wertetabelle eine Zeile für x² und eine für a · x². So siehst du, wie a jeden Wert verändert.',
+  '9.5.3': 'Schreibe den Scheitelpunkt neben die Gleichung, bevor du zeichnest. Achte auf das Vorzeichen: Aus (x − 2)² wird d = 2, aus (x + 2)² wird d = −2.',
+  '9.5.4': 'Schreibe die quadratische Ergänzung in drei Zeilen: ergänzen und abziehen, Klammer bilden, zusammenfassen.',
+  '9.5.X1': 'Lies zuerst den Scheitelpunkt ab. Gehe dann vom Scheitel aus 1 nach rechts und a nach oben oder unten.',
+  '9.5.5': 'Setze y = 0 und schreibe die Gleichung in Normalform. Schreibe p und q mit Vorzeichen daneben, bevor du die Lösungsformel nutzt.',
+  '9.5.6': 'Setze die beiden rechten Seiten gleich und bringe alles auf eine Seite. Setze jede Lösung für x in eine der Gleichungen ein, um y zu bekommen.',
+  '9.5.7': 'Zeichne eine Skizze mit Koordinatensystem und schreibe jeden bekannten Punkt mit Koordinaten dazu. Prüfe am Ende, ob das Ergebnis zur Wirklichkeit passt.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -387,6 +418,68 @@ const wortspeicher = {
     w('Variable', 'M', 'Ein Buchstabe, der für eine Zahl steht.'),
     w('in Abhängigkeit von e', 'E', 'Das Ergebnis ist ein Term mit e und keine Zahl, zum Beispiel 3e oder e√2.'),
   ],
+  // Kapitel 5 (ADR 0082): „Parabel“, „Normalparabel“, „Scheitelpunkt“ und „Nullstelle“ auf allen Stufen. „nach oben/unten geöffnet“,
+  // „gestreckt“, „gestaucht“ und „Symmetrieachse“ ab G. „Scheitelform“, „Normalform“, „quadratische Ergänzung“ und „Schnittpunkt“ ab M;
+  // auf F und G heißt der Schnittpunkt „Kreuzung“.
+  '9.5.1': [
+    w('Parabel', 'F', 'Das Schaubild einer quadratischen Funktion. Es ist ein runder Bogen ohne Spitze.'),
+    w('Normalparabel', 'F', 'Die Parabel zu y = x². Ihr tiefster Punkt ist der Nullpunkt.'),
+    w('Scheitelpunkt', 'F', 'Der tiefste Punkt einer Parabel, die nach oben geöffnet ist, oder ihr höchster Punkt, wenn sie nach unten geöffnet ist. Kurz: Scheitel.'),
+    w('Wertetabelle', 'F', 'Eine Tabelle mit x-Werten in der oberen Zeile und den passenden y-Werten darunter.'),
+    w('verschoben', 'G', 'An eine andere Stelle gerückt, ohne die Form zu ändern. y = x² + 3 ist die Normalparabel, 3 nach oben verschoben.'),
+    w('Symmetrieachse', 'G', 'Die senkrechte Gerade durch den Scheitelpunkt. Links und rechts davon sieht die Parabel gleich aus.'),
+    w('Punktprobe', 'M', 'Du setzt die Koordinaten eines Punkts in die Gleichung ein. Stimmt die Gleichung, liegt der Punkt auf der Parabel.'),
+  ],
+  '9.5.2': [
+    w('enger', 'F', 'Eine Parabel ist enger als die Normalparabel, wenn sie schneller steigt.'),
+    w('weiter', 'F', 'Eine Parabel ist weiter als die Normalparabel, wenn sie langsamer steigt.'),
+    w('nach oben geöffnet', 'G', 'Die Parabel hat unten einen Scheitel und geht links und rechts nach oben. Das ist so, wenn a positiv ist.'),
+    w('nach unten geöffnet', 'G', 'Die Parabel hat oben einen Scheitel und geht links und rechts nach unten. Das ist so, wenn a negativ ist.'),
+    w('gestreckt', 'G', 'Enger als die Normalparabel. Das ist so, wenn a größer als 1 oder kleiner als −1 ist.'),
+    w('gestaucht', 'G', 'Weiter als die Normalparabel. Das ist so, wenn a zwischen −1 und 1 liegt.'),
+    w('Streckfaktor', 'M', 'Die Zahl a in y = ax² + c. Sie sagt, wie viel steiler oder flacher die Parabel ist als die Normalparabel.'),
+  ],
+  '9.5.3': [
+    w('Scheitelpunkt', 'F', 'Der tiefste oder höchste Punkt einer Parabel.'),
+    w('nach rechts verschoben', 'G', 'Bei y = (x − 2)² ist die Normalparabel 2 nach rechts gerückt.'),
+    w('nach links verschoben', 'G', 'Bei y = (x + 2)² ist die Normalparabel 2 nach links gerückt.'),
+    w('Scheitelform', 'M', 'Die Gleichung y = (x − d)² + e. Aus ihr liest du den Scheitelpunkt S(d|e) direkt ab.'),
+  ],
+  '9.5.4': [
+    w('ausmultiplizieren', 'F', 'Eine Klammer auflösen: (x + 3)² = x² + 6x + 9.'),
+    w('binomische Formel', 'G', '(x + a)² = x² + 2ax + a² und (x − a)² = x² − 2ax + a².'),
+    w('Normalform', 'M', 'Die Gleichung y = x² + px + q. Vor x² steht 1, die Klammer ist aufgelöst.'),
+    w('quadratische Ergänzung', 'M', 'Du ergänzt (p : 2)² und ziehst es gleich wieder ab. So entsteht eine binomische Formel und daraus die Scheitelform.'),
+  ],
+  '9.5.X1': [
+    w('Scheitelpunkt', 'F', 'Der tiefste oder höchste Punkt einer Parabel.'),
+    w('gestreckt', 'G', 'Enger als die Normalparabel.'),
+    w('gestaucht', 'G', 'Weiter als die Normalparabel.'),
+    w('Streckfaktor', 'M', 'Die Zahl a vor der Klammer. Sie sagt, wie steil die Parabel ist und ob sie nach oben oder unten geöffnet ist.'),
+    w('ausklammern', 'E', 'Einen gemeinsamen Faktor vor eine Klammer schreiben: 2x² + 8x = 2(x² + 4x).'),
+  ],
+  '9.5.5': [
+    w('Nullstelle', 'F', 'Eine Stelle x, an der die Parabel die x-Achse trifft. Dort ist y = 0.'),
+    w('x-Achse', 'F', 'Die waagrechte Achse im Koordinatensystem.'),
+    w('Wurzel ziehen', 'G', 'Die Zahl suchen, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt: √16 = 4, denn 4 · 4 = 16.'),
+    w('Lösungsformel', 'M', 'Die Formel für die Lösungen von x² + px + q = 0.'),
+    w('Diskriminante', 'M', 'Die Zahl unter der Wurzel in der Lösungsformel. Sie sagt, wie viele Nullstellen es gibt.'),
+    w('berühren', 'M', 'Die Parabel trifft die x-Achse nur in einem Punkt, dem Scheitelpunkt, und geht nicht hindurch.'),
+  ],
+  '9.5.6': [
+    w('Kreuzung', 'F', 'Ein Punkt, an dem sich zwei Linien treffen.'),
+    w('gleichsetzen', 'G', 'Zwei Terme, die beide gleich y sind, miteinander gleich setzen.'),
+    w('Schnittpunkt', 'M', 'Ein Punkt, an dem sich zwei Schaubilder treffen. Er liegt auf beiden.'),
+    w('Berührpunkt', 'E', 'Ein Punkt, in dem eine Gerade eine Parabel nur berührt. Es gibt dann genau einen gemeinsamen Punkt.'),
+  ],
+  '9.5.7': [
+    w('Bogen', 'F', 'Eine runde Form wie bei einer Brücke oder einem Tor.'),
+    w('höchster Punkt', 'F', 'Der Scheitelpunkt einer nach unten geöffneten Parabel.'),
+    w('Modell', 'G', 'Eine Gleichung, die eine Sache aus der Wirklichkeit ungefähr beschreibt.'),
+    w('Spannweite', 'G', 'Die Breite eines Bogens am Boden, von Fuß zu Fuß.'),
+    w('Wurfweite', 'M', 'Wie weit ein Ball fliegt. Sie ist die positive Nullstelle der Wurfbahn.'),
+    w('Modellgrenzen', 'E', 'Wo das Modell nicht mehr zur Wirklichkeit passt, zum Beispiel unter dem Boden.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -439,6 +532,22 @@ const merkzettel = {
   '9.4.3-P2': { regel: 'Berechne zuerst die fehlende Strecke mit einem rechtwinkligen Hilfsdreieck. Rechne dann Umfang oder Flächeninhalt wie gewohnt.', beispiel: 'Katheten 3 cm und 4 cm: Hypotenuse 5 cm\nu = 3 + 4 + 5 = 12\nA = 3 · 4 : 2 = 6' },
   '9.4.4-K1': { regel: 'Die Flächendiagonale ist die Hypotenuse in einer Fläche. Für die Raumdiagonale rechnest du zweimal: erst die Diagonale im Boden, dann mit der Höhe.', beispiel: 'Quader 3 cm, 4 cm, 12 cm\nBoden: √(3² + 4²) = 5\nRaum: √(5² + 12²) = 13' },
   '9.4.4-K2': { regel: 'In der Pyramide bilden die Höhe, die halbe Grundkante und die Seitenhöhe ein rechtwinkliges Dreieck. Der rechte Winkel liegt in der Mitte der Grundfläche.', beispiel: 'Grundkante 6 cm, Höhe 4 cm\nhalbe Grundkante: 6 : 2 = 3\nSeitenhöhe: √(3² + 4²) = 5' },
+  // Kapitel 5 (ADR 0082)
+  '9.5.1-P1': { regel: 'Die Normalparabel y = x² hat ihren Scheitel im Nullpunkt. Bei y = x² + c ist sie um c nach oben verschoben, bei negativem c nach unten.', beispiel: 'y = x² + 2: Scheitel S(0|2)\ny = x² − 3: Scheitel S(0|−3)\nx = 2: 2² + 2 = 6' },
+  '9.5.1-P2': { regel: 'Setze x und y des Punkts in die Gleichung ein. Stimmt die Gleichung, liegt der Punkt auf der Parabel.', beispiel: 'y = x² − 1, Punkt P(3|8)\n3² − 1 = 8\nP liegt auf der Parabel.' },
+  '9.5.2-A1': { regel: 'Ist a negativ, ist die Parabel nach unten geöffnet. Ist a größer als 1 oder kleiner als −1, ist sie gestreckt, liegt a zwischen −1 und 1, ist sie gestaucht.', beispiel: 'y = 2x²: gestreckt, nach oben\ny = −0,5x²: gestaucht, nach unten' },
+  '9.5.2-A2': { regel: 'Bei y = ax² + c setzt du x ein, rechnest x², nimmst mit a mal und addierst c. Ist a gesucht, setzt du einen Punkt ein und löst nach a auf.', beispiel: 'y = 2x² + 1, x = 3\n2 · 9 + 1 = 19\nP(2|12) auf y = ax²: 12 : 4 = 3, also a = 3' },
+  '9.5.3-S1': { regel: 'Aus y = (x − d)² + e liest du den Scheitel S(d|e) ab. Achte auf das Vorzeichen: Minus in der Klammer heißt nach rechts.', beispiel: 'y = (x − 3)² + 1: S(3|1)\ny = (x + 2)² − 4: S(−2|−4)' },
+  '9.5.3-S2': { regel: 'Lies den Scheitel S(d|e) ab und setze ihn in y = (x − d)² + e ein. Ein negatives d macht aus dem Minus ein Plus.', beispiel: 'S(2|−1): y = (x − 2)² − 1\nS(−3|4): y = (x + 3)² + 4' },
+  '9.5.4-N1': { regel: 'Ergänze die Hälfte von p zum Quadrat und ziehe sie gleich wieder ab. Dann bildest du die Klammer und liest den Scheitel ab.', beispiel: 'y = x² − 6x + 5\ny = x² − 6x + 9 − 9 + 5\ny = (x − 3)² − 4, also S(3|−4)' },
+  '9.5.4-N2': { regel: 'Aus der Scheitelform bekommst du die Normalform mit der binomischen Formel. Liegt ein Punkt auf der Parabel, setzt du ihn ein und rechnest q aus.', beispiel: 'y = (x + 2)² − 1\ny = x² + 4x + 4 − 1\ny = x² + 4x + 3' },
+  '9.5.X1-V1': { regel: 'Bei y = a(x − d)² + e ist S(d|e) der Scheitel, a sagt, wie die Parabel geöffnet und gestreckt ist. Vom Scheitel aus gehst du 1 nach rechts und a nach oben.', beispiel: 'y = 2(x − 1)² + 3: S(1|3)\nx = 2: 2 · 1 + 3 = 5' },
+  '9.5.5-Z1': { regel: 'An einer Nullstelle ist y = 0. Setze den Term gleich 0 und löse die quadratische Gleichung.', beispiel: 'y = x² − 4x + 3\nx² − 4x + 3 = 0\nx₁ = 3 und x₂ = 1' },
+  '9.5.5-Z2': { regel: 'Liegt der Scheitel einer nach oben geöffneten Parabel unter der x-Achse, gibt es zwei Nullstellen, auf ihr eine, darüber keine. Aus den Nullstellen x₁ und x₂ wird y = (x − x₁)(x − x₂).', beispiel: 'S(1|−4): zwei Nullstellen\nS(1|0): eine Nullstelle\nS(1|2): keine Nullstelle' },
+  '9.5.6-K1': { regel: 'Setze die Parabel und die Gerade gleich und löse die quadratische Gleichung. Die Lösungen sind die x-Werte, die y-Werte rechnest du mit der Geraden aus.', beispiel: 'x² = x + 2\nx² − x − 2 = 0\nx₁ = 2 und x₂ = −1\nS₁(2|4) und S₂(−1|1)' },
+  '9.5.6-K2': { regel: 'Setze die beiden Parabeln gleich. Haben beide x², fällt x² weg und es bleibt eine lineare Gleichung.', beispiel: 'x² + 2 = x² − 2x + 4\n2x = 2, also x = 1\ny = 1² + 2 = 3, also S(1|3)' },
+  '9.5.7-D1': { regel: 'Lege das Koordinatensystem so, dass der Scheitel auf der y-Achse liegt. Setze einen bekannten Punkt in y = ax² + e ein und rechne a aus.', beispiel: 'Bogen: Höhe 4 m, Breite 8 m\nS(0|4), Fuß bei (4|0)\n0 = a · 16 + 4, also a = −0,25' },
+  '9.5.7-D2': { regel: 'Der Scheitel gibt die größte Höhe an, die Nullstellen geben die Weite. Prüfe, ob das Ergebnis zur Wirklichkeit passt.', beispiel: 'y = −0,5x² + 2x\nS(2|2): höchstens 2 m hoch\nNullstellen 0 und 4: 4 m weit' },
   '9.4.X3-V1': { regel: 'Für häufige Strecken gibt es Formeln: die Diagonale im Quadrat und die Höhe im gleichseitigen Dreieck. Mit einer Variablen rechnest du wie mit einer Zahl.', beispiel: 'Quadrat mit der Seite a: d = a · √2\nKatheten 3e und 4e: √(9 + 16) = 5, also 5e' },
 };
 
@@ -492,6 +601,22 @@ const voraussetzungen = {
   '9.4.4-K1': ['9.4.2-L1', '6.3.1-Q1'],
   '9.4.4-K2': ['9.4.4-K1', '9.4.3-P1'],
   '9.4.X3-V1': ['9.4.3-P1', '9.1.6-V1'],
+  // Kapitel 5 (ADR 0082)
+  '9.5.1-P1': ['8.3.2-Q2', '7.1.X1-K1', '9.1.1-P2'],
+  '9.5.1-P2': ['9.5.1-P1', '8.3.2-Q2', '9.2.1-R1'],
+  '9.5.2-A1': ['9.5.1-P1'],
+  '9.5.2-A2': ['9.5.2-A1', '9.5.1-P2'],
+  '9.5.3-S1': ['9.5.1-P1', '7.1.X1-K1'],
+  '9.5.3-S2': ['9.5.3-S1'],
+  '9.5.4-N1': ['9.5.3-S1', '9.2.2-A2'],
+  '9.5.4-N2': ['9.5.3-S2', '8.1.3-B1', '9.5.1-P2'],
+  '9.5.X1-V1': ['9.5.2-A1', '9.5.3-S1'],
+  '9.5.5-Z1': ['9.5.4-N1', '9.2.3-L1', '9.2.2-A1'],
+  '9.5.5-Z2': ['9.5.5-Z1', '9.2.3-L2'],
+  '9.5.6-K1': ['9.5.5-Z1', '8.3.4-L1'],
+  '9.5.6-K2': ['9.5.6-K1', '8.4.3-K1'],
+  '9.5.7-D1': ['9.5.2-A2', '9.5.3-S2'],
+  '9.5.7-D2': ['9.5.7-D1', '9.5.5-Z1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -544,10 +669,26 @@ const grundlagen = {
   '9.4.4-K1': 'Im Quader das farbige Dreieck in einer Fläche erkennen und die Flächendiagonale berechnen',
   '9.4.4-K2': 'Am Bild eines Körpers das farbige rechtwinklige Dreieck erkennen und seine dritte Seite berechnen',
   '9.4.X3-V1': 'Zu einer Figur die passende Formel auswählen und Zahlen einsetzen',
+  // Kapitel 5 (ADR 0082)
+  '9.5.1-P1': 'Zu y = x² + c eine Wertetabelle mit ganzen Zahlen ausfüllen, die Punkte im Koordinatensystem eintragen und den Scheitel ablesen',
+  '9.5.1-P2': 'Einen x-Wert in y = x² + c einsetzen und den y-Wert ausrechnen, dann mit dem Punkt im Bild vergleichen',
+  '9.5.2-A1': 'Die Normalparabel und eine Parabel mit a = 2 oder a = −1 im selben Bild vergleichen: enger, weiter, nach unten',
+  '9.5.2-A2': 'Zu y = 2x² oder y = −x² mit der Wertetabelle y-Werte für kleine ganze x ausrechnen',
+  '9.5.3-S1': 'Am Bild einer verschobenen Normalparabel den Scheitel ablesen und mit den Zahlen in der Gleichung vergleichen',
+  '9.5.3-S2': 'Zum abgelesenen Scheitel die Zahlen in die Lücken von y = (x − ▢)² + ▢ eintragen',
+  '9.5.4-N1': 'Mit der binomischen Formel als Lückentext (x + 3)² = x² + 6x + 9 erkennen und den Scheitel ablesen',
+  '9.5.4-N2': 'Eine Scheitelform mit der binomischen Formel ausmultiplizieren und zusammenfassen',
+  '9.5.X1-V1': 'Am Bild von y = 2(x − 1)² + 3 den Scheitel ablesen und vom Scheitel aus 1 nach rechts und 2 nach oben gehen',
+  '9.5.5-Z1': 'Am Bild ablesen, wo die Parabel die x-Achse trifft, und die Werte in die Gleichung einsetzen',
+  '9.5.5-Z2': 'Am Bild zählen, wie oft die Parabel die x-Achse trifft, und mit der Lage des Scheitels vergleichen',
+  '9.5.6-K1': 'Am Bild die Kreuzungen einer Parabel mit einer Geraden ablesen und mit der Punktprobe prüfen',
+  '9.5.6-K2': 'Am Bild die Kreuzung von zwei Parabeln ablesen und in beide Gleichungen einsetzen',
+  '9.5.7-D1': 'An einem Bogen im Koordinatensystem Scheitel und Fußpunkte ablesen und die passende Gleichung auswählen',
+  '9.5.7-D2': 'Am Schaubild eines Wurfs die größte Höhe und die Weite ablesen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

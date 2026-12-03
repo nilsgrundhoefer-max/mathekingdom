@@ -20,6 +20,10 @@ import { satz9 } from './aufgaben/9-4-satz.mjs';
 import { laengen9 } from './aufgaben/9-4-laengen.mjs';
 import { figuren9 } from './aufgaben/9-4-figuren.mjs';
 import { koerper9 } from './aufgaben/9-4-koerper.mjs';
+import { parabeln9 } from './aufgaben/9-5-parabeln.mjs';
+import { formen9 } from './aufgaben/9-5-formen.mjs';
+import { nullstellen9 } from './aufgaben/9-5-nullstellen.mjs';
+import { modell9 } from './aufgaben/9-5-modell.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 (ADR 0078)
@@ -39,6 +43,11 @@ const ERZEUGER = [
   [94294294, laengen9],
   [94394394, figuren9],
   [94494494, koerper9],
+  // Kapitel 5 Quadratische Funktionen (ADR 0082)
+  [95195195, parabeln9],
+  [95395395, formen9],
+  [95595595, nullstellen9],
+  [95795795, modell9],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

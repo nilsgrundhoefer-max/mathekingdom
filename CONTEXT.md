@@ -123,7 +123,7 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
 _Avoid_: TR-Aufgabe, Rechnerhinweis
 
 **Rundungstoleranz**:
@@ -141,6 +141,34 @@ _Avoid_: Seitenquadrat, Pythagoras-Quadrat
 **Pythagoreische Zahlen**:
 Drei natürliche Zahlen, für die a² + b² = c² gilt, zum Beispiel 3, 4 und 5. Mit ihnen gehen alle Wurzeln im Kopf auf; F und G rechnen in Klasse 9 Kapitel 4 nur mit ihnen und ihren Vielfachen.
 _Avoid_: Pythagoras-Tripel, glatte Dreiecke
+
+**Parabel**:
+Das Schaubild einer quadratischen Funktion. Die Parabel zu y = x² heißt **Normalparabel**. Im Koordinatensystem heißen Parabeln p₁, p₂, p₃ und eine Gerade g; die Schreibweise f(x) kommt im Dashboard nicht vor (Klasse 9 Kapitel 5).
+_Avoid_: Kurve, Bogen, f(x)
+
+**Scheitelpunkt**:
+Der tiefste Punkt einer nach oben geöffneten Parabel oder der höchste einer nach unten geöffneten, kurz **Scheitel**. Durch ihn geht die **Symmetrieachse** (ab G).
+_Avoid_: Spitze, Wendepunkt
+
+**Scheitelform**:
+Die Gleichung y = a(x − d)² + e, an der man den Scheitelpunkt S(d|e) abliest (Wort ab M; F und G sagen „die Parabel ist verschoben“, auf F „geschoben“).
+_Avoid_: Scheitelpunktform
+
+**Normalform**:
+Die Gleichung y = x² + px + q. Wie in den Kopiervorlagen heißen die Zahlen p und q (im Schulbuch b und c). Aus ihr wird die Scheitelform mit der **quadratischen Ergänzung** (ab M).
+_Avoid_: allgemeine Form (die ist y = ax² + bx + c)
+
+**Nullstelle**:
+Ein x-Wert, an dem die Parabel die x-Achse schneidet oder berührt. Eine Parabel hat zwei, eine oder keine Nullstelle. Eingegeben wird sie wie eine Lösung einer quadratischen Gleichung, die Schalter heißen „Nur eine Nullstelle“ und „Keine Nullstelle“. Gefragt ist der x-Wert, nicht der Punkt.
+_Avoid_: Schnittpunkt mit der x-Achse (als Antwortform), Wurzel
+
+**Schnittpunkt**:
+Ein Punkt, den zwei Schaubilder gemeinsam haben. F und G sagen dazu **Kreuzung**, das Wort Schnittpunkt kommt ab M. Eingegeben wird jeder Schnittpunkt mit x und y in zwei Feldern; berühren sich die Schaubilder nur, heißt der Punkt auf E **Berührpunkt**.
+_Avoid_: Treffpunkt, Lösung (für den Punkt)
+
+**Parabel zeichnen**:
+Eine Eingabe im Koordinatensystem: Das Kind tippt den Scheitel und auf jeder Seite zwei Punkte an, das Dashboard zieht die Parabel durch die fünf Punkte. Richtig ist sie, wenn alle fünf Punkte auf der gesuchten Parabel liegen.
+_Avoid_: Parabel skizzieren, Schablone
 
 **Periodische Dezimalzahl**:
 Eine Dezimalzahl, bei der sich ab einer Stelle Ziffern endlos wiederholen; die wiederholten Ziffern heißen **Periode** und bekommen einen Strich darüber (0,16̅). Eine Dezimalzahl, die endet, heißt **abbrechend**.
