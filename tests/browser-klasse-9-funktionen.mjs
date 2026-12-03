@@ -97,7 +97,8 @@ for (const auf of aufgaben) {
   }
   if (auf.format === 'gitter' && auf.eingabe === 'punkte') punkte++;
   const f = auf.format === 'loesungen' ? auf.typischeFehler?.[0]?.werte : ['zahl', 'term'].includes(auf.format) ? auf.typischeFehler?.[0]?.wert
-    : auf.format === 'gitter' && auf.eingabe === 'punkte' ? auf.typischeFehler?.[0]?.punkte : null;
+    : auf.format === 'gitter' && auf.eingabe === 'punkte' ? auf.typischeFehler?.find((t) => t.punkte.length === auf.loesung.length)?.punkte : null;
+  // Beim Punkte-Antippen prüft das Dashboard erst, wenn so viele Punkte gesetzt sind wie gesucht; ein Fehler mit weniger Punkten bleibt ungeprüft.
   if (f != null) { await zeige(auf.id); assert.equal(await antworte(auf, f), false, `${auf.id}: Der typische Fehler ${JSON.stringify(f)} gilt als richtig`); falschGeprueft++; }
 }
 assert.deepEqual(fehler, []);
