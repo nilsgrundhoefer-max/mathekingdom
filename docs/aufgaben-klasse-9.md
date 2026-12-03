@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1464 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (1680 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1464).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1680).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -4826,6 +4826,748 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Seil hat die Gleichung y = ax². 
   - ☑ Eine negative Lösung für die Weite passt nicht zur Wirklichkeit.
   - ☐ Eine Wurfbahn ist für alle x-Werte ein gutes Modell.
 
+## 9.6.1-U1: Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.
+
+Grundlage, die F übt: Am Kreis im Bild Radius und Durchmesser ablesen und in die Lücken der Formel u = π · d einsetzen
+
+Baut auf: 5.7.1-R1 (Ich kann Mittelpunkt, Radius und Durchmesser eines Kreises erkennen und bestimmen.), 8.1.7-W1 (Ich kann Werte in Formeln einsetzen und eine fehlende Größe berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang ist π-mal so lang wie der Durchmesser: u = π · d. Der Durchmesser ist doppelt so lang wie der Radius. *Beispiel:* d = 4 cm: u = 3,14 · 4 cm = 12,56 cm. *Lösungsschritt:* Suche zuerst den Durchmesser. Nimm ihn dann mit 3,14 mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Umfang des Kreises. / Rechne mit π ≈ 3,14. / u = π · d / u = 3,14 · ▢ cm / u = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße 20 cm)_ Lösung: d = **20**, u = **62,8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Radius. / Berechne den Umfang. / Rechne mit π ≈ 3,14. / d = 2 · r = ▢ cm / u = 3,14 · d = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße 25 cm)_ Lösung: d = **50**, u = **157**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Radius. / Welche Rechnung ergibt den Umfang? _(Bild: Figur mit Maßen; Kreis; Maße 5 cm)_
+  - ☐ 3,14 · 5 cm
+  - ☑ 3,14 · 10 cm
+  - ☐ 5 cm · 5 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis liegt auf dem Raster. / Ein Feld ist 1 cm breit. / Lies ab und rechne. / Rechne mit π ≈ 3,14. / r = ▢ cm / d = ▢ cm / u = ▢ cm _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_ Lösung: r = **2**, d = **4**, u = **12,56**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du Kreis A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 50 cm)_ 
+
+  | Kreis | Radius | Durchmesser | Umfang |
+  |---|---|---|---|
+  | A | 50 cm | **100** | **314** |
+  | B | **15** | 30 cm | **94,2** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein runder Teppich hat den Durchmesser 1 m. / Wie lang ist der Rand vom Teppich außen herum? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 1 m)_ Lösung: **3,14 m**. Typische Fehler: 1,57 (radius-durchmesser), 6,28 (radius-durchmesser), 1 (pi-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit dem Durchmesser: u = π · d. Mit dem Radius: u = 2 · π · r. *Beispiel:* r = 2 cm: u = 2 · 3,14 · 2 cm = 12,56 cm. *Lösungsschritt:* Prüfe zuerst: Ist der Radius oder der Durchmesser gegeben? Beim Radius rechnest du zuerst mal 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Radius. / Berechne den Umfang. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 3,5 cm)_ Lösung: **21,98 cm**. Typische Fehler: 10,99 (radius-durchmesser), 38,465 (umfang-flaeche-verwechselt), 7 (pi-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Durchmesser d = 4,5 m. / Berechne den Umfang. / Rechne mit π ≈ 3,14. / u = 3,14 · 4,5 m / u = ▢ m Lösung: u = **14,13**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Kreis seinen Umfang zu. / Rechne mit π ≈ 3,14. Lösung: d = 10 cm → u = 31,4 cm, d = 3 cm → u = 9,42 cm, d = 5 cm → u = 15,7 cm, d = 30 cm → u = 94,2 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Riesenrad hat den Durchmesser 50 m. / Eine Gondel fährt einmal ganz herum. / Wie lang ist ihr Weg? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 50 m)_ Lösung: **157 m**. Typische Fehler: 78,5 (radius-durchmesser), 314 (radius-durchmesser), 50 (pi-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 10 cm. / Elif rechnet: u = 3,14 · 10 cm = 31,4 cm / Beurteile die Rechnung.
+  - ☐ Falsch. / Der Radius gehört ins Quadrat. / Richtig ist u = 314 cm.
+  - ☑ Falsch. / Elif hat nur den Radius genommen. / Richtig ist u = 62,8 cm.
+  - ☐ Richtig. / Der Umfang ist π mal Radius.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreis B hat einen doppelt so langen Durchmesser wie Kreis A. / Vergleiche die Umfänge. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 3 cm, 6 cm)_
+  - ☑ Der Umfang von B ist doppelt so lang.
+  - ☐ Der Umfang von B ist viermal so lang.
+  - ☐ Beide Umfänge sind gleich lang.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* u = π · d oder u = 2 · π · r. Nimm die π-Taste und runde erst das Endergebnis. *Lösungsschritt:* Prüfe, ob der Radius oder der Durchmesser gegeben ist. Achte auf die Einheit, in der das Ergebnis stehen soll.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r = 3,1 cm. / Berechne den Umfang. / Runde auf eine Stelle nach dem Komma. Lösung: **19,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9,7 (radius-durchmesser), 30,2 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rad hat den Durchmesser d = 35 cm. / Berechne den Umfang in Metern. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis; Maße 35 cm)_ Lösung: **1,1 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 110 (einheit-verlangt), 2,2 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Seil wird 5-mal um einen Baumstamm gewickelt. / Der Stamm hat den Durchmesser 0,6 m. / Wie lang muss das Seil mindestens sein? / Runde auf eine Stelle nach dem Komma. Lösung: **9,4 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 1,9 (sach-schritt-vergessen), 4,7 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. / Runde die Umfänge auf eine Stelle nach dem Komma. 
+
+  | Kreis | Radius | Durchmesser | Umfang |
+  |---|---|---|---|
+  | A | 3,3 cm | **6,6** | **20,7** |
+  | B | **5,6** | 11,2 cm | **35,2** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Sekundenzeiger einer Wanduhr ist 14 cm lang. / Welchen Weg legt seine Spitze in 10 Minuten zurück? / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis; Maße 14 cm)_ Lösung: **879,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 88 (sach-schritt-vergessen), 439,8 (radius-durchmesser).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Wird der Radius verdoppelt, dann verdoppelt sich auch der Umfang.
+  - ☐ Der Umfang ist π-mal so lang wie der Radius.
+  - ☑ Der Umfang ist etwas mehr als sechsmal so lang wie der Radius.
+  - ☐ Bei doppeltem Durchmesser ist der Umfang viermal so lang.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* u = 2 · π · r. Bleibt π im Ergebnis stehen, ist das Ergebnis genau.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mars hat am Äquator etwa den Radius 3390 km. / Berechne die Länge des Äquators. / Runde auf eine Stelle nach dem Komma. Lösung: **21300 km** (bis 0.1 km daneben gilt als richtig). Typische Fehler: 10650 (radius-durchmesser), 42600 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r = 13 cm. / Gib den Umfang genau an, als Vielfaches von π.
+  - ☐ 52π cm
+  - ☐ 169π cm
+  - ☐ 13π cm
+  - ☑ 26π cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Durchmesser d = 22 cm. / Gib den Umfang genau als Vielfaches von π an und als gerundete Zahl. / Runde auf eine Stelle nach dem Komma. / u = ▢ · π cm / u ≈ ▢ cm Lösung: k = **22**, u = **69,1**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Seil liegt straff um den Äquator der Erde (r = 6371 km). / Es wird um 2 m verlängert und überall gleich weit vom Boden abgehoben. / Wie hoch liegt es dann über dem Boden? / Gib das Ergebnis in Zentimetern an. / Runde auf eine Stelle nach dem Komma. Lösung: **31,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 63,7 (radius-durchmesser), 200 (pi-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 3,2 cm. / Tom rechnet für den Umfang: π · 3,2² ≈ 32,2 cm / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 10,1 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 40,2 cm.
+  - ☑ Stimmt nicht. Richtig ist 20,1 cm.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r. / Der Radius wird um 1 m verlängert. / Um wie viel wächst der Umfang?
+  - ☐ Immer um π m, also um etwa 3,14 m.
+  - ☑ Immer um 2π m, also um etwa 6,28 m.
+  - ☐ Das hängt vom Radius r ab.
+  - ☐ Immer um 1 m.
+
+## 9.6.1-U2: Ich kann aus dem Umfang den Durchmesser und den Radius berechnen und Aufgaben zu Rädern und Umdrehungen lösen.
+
+Grundlage, die F übt: Am Bild erkennen, dass der Umfang durch π geteilt den Durchmesser ergibt, und mit glatten Zahlen rückwärts rechnen
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 8.1.7-W2 (Ich kann Formeln nach einer gesuchten Größe umstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang durch π ergibt den Durchmesser: d = u : π. Der Radius ist die Hälfte davon. *Beispiel:* u = 12,56 cm: d = 12,56 cm : 3,14 = 4 cm. *Lösungsschritt:* Teile den Umfang durch 3,14. Du bekommst den Durchmesser.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Umfang u = 15,7 cm. / Berechne den Durchmesser. / Rechne mit π ≈ 3,14. / d = u : π / d = 15,7 cm : 3,14 / d = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: d = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Umfang u = 6,28 cm. / Berechne Durchmesser und Radius. / Rechne mit π ≈ 3,14. / d = 6,28 cm : 3,14 = ▢ cm / r = d : 2 = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: d = **2**, r = **1**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Umfang u = 157 cm. / Welche Rechnung ergibt den Durchmesser? _(Bild: Figur mit Maßen; Kreis; Maße ?)_
+  - ☐ 157 cm : 3,14 : 2
+  - ☐ 157 cm · 3,14
+  - ☑ 157 cm : 3,14
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rad hat den Durchmesser 30 cm. / Es dreht sich einmal ganz herum. / Wie weit rollt es dabei? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 30 cm)_ Lösung: **94,2 cm**. Typische Fehler: 47,1 (radius-durchmesser), 30 (pi-vergessen), 188,4 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du Kreis A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ 
+
+  | Kreis | Umfang | Durchmesser | Radius |
+  |---|---|---|---|
+  | A | 6,28 cm | **2** | **1** |
+  | B | 314 cm | **100** | **50** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Baumstamm hat den Umfang 314 cm. / Wie dick ist der Stamm? / Gesucht ist der Durchmesser. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: **100 cm**. Typische Fehler: 50 (radius-durchmesser), 200 (radius-durchmesser).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus dem Umfang: d = u : π und r = d : 2. Bei einer Umdrehung rollt ein Rad genau seinen Umfang weit. *Beispiel:* u = 15,7 cm: d = 15,7 cm : 3,14 = 5 cm. Der Radius ist 2,5 cm. *Lösungsschritt:* Teile zuerst durch 3,14. Für den Radius teilst du danach durch 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Umfang u = 9,42 cm. / Berechne Durchmesser und Radius. / Rechne mit π ≈ 3,14. / d = ▢ cm / r = ▢ cm Lösung: d = **3**, r = **1,5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Umfang u = 12,56 cm. / Berechne den Radius. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: **2 cm**. Typische Fehler: 4 (kreis-u-durch-pi), 8 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rad hat den Durchmesser 0,5 m. / Rechne mit π ≈ 3,14. / Umfang: u = ▢ m / Bei 10 Umdrehungen rollt es ▢ m weit. _(Bild: Figur mit Maßen; Kreis; Maße 0,5 m)_ Lösung: u = **1,57**, s = **15,7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rad hat den Umfang 2 m. / Es rollt 600 m weit. / Wie viele Umdrehungen macht es? Lösung: **300**. Typische Fehler: 1200 (sach-frage-verfehlt), 600 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Umfang u = 94,2 cm. / Mara rechnet: r = 94,2 cm : 3,14 = 30 cm / Beurteile die Rechnung.
+  - ☐ Richtig. / Umfang durch π ergibt den Radius.
+  - ☐ Falsch. / Das ist erst die Hälfte. / Der Radius ist 60 cm.
+  - ☑ Falsch. / Das ist der Durchmesser. / Der Radius ist 15 cm.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Rad A hat den Durchmesser 40 cm, Rad B hat 80 cm. / Beide Räder rollen 200 m weit. / Vergleiche die Umdrehungen. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 40 cm, 80 cm)_
+  - ☑ Rad A macht doppelt so viele Umdrehungen wie Rad B.
+  - ☐ Rad B macht doppelt so viele Umdrehungen wie Rad A.
+  - ☐ Beide Räder machen gleich viele Umdrehungen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle u = π · d nach d um: d = u : π. Bei n Umdrehungen ist die Strecke n · u. *Lösungsschritt:* Rechne zuerst alle Längen in dieselbe Einheit um. Runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Umfang u = 27,5 cm. / Berechne den Durchmesser. / Runde auf eine Stelle nach dem Komma. Lösung: **8,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,4 (radius-durchmesser), 17,5 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein kreisrunder Teich hat den Umfang 107 m. / Skizziere den Teich und stelle die Formel nach dem Radius um. / Berechne, wie weit es vom Ufer bis zur Mitte ist. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ m Lösung: r = **17**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fahrrad hat Räder mit dem Durchmesser 60 cm. / Wie viele Umdrehungen macht ein Rad auf 2000 m? / Runde auf eine Stelle nach dem Komma. Lösung: **1061** (bis 0.1  daneben gilt als richtig). Typische Fehler: 2122,1 (radius-durchmesser), 1,9 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. / Runde auf eine Stelle nach dem Komma. 
+
+  | Kreis | Umfang | Durchmesser | Radius |
+  |---|---|---|---|
+  | A | 27 cm | **8,6** | **4,3** |
+  | B | 76 cm | **24,2** | **12,1** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Messrad hat den Durchmesser 28 cm. / Auf dem Weg dreht es sich 400-mal. / Wie lang ist der Weg in Metern? / Runde auf eine Stelle nach dem Komma. Lösung: **351,9 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 35185,8 (einheit-verlangt), 0,9 (sach-schritt-vergessen), 703,7 (radius-durchmesser).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Vorderrad eines Traktors hat einen ein Drittel so großen Durchmesser wie das Hinterrad. / Das Hinterrad macht 60 Umdrehungen. / Wie viele Umdrehungen macht das Vorderrad auf derselben Strecke? Lösung: **180**. Typische Fehler: 60 (sach-frage-verfehlt), 20 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Überlege, wie Umfang, Durchmesser und Strecke zusammenhängen. Stelle die Formel erst mit Buchstaben um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Äquator des Mondes ist etwa 10921 km lang. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **1738,1 km** (bis 0.1 km daneben gilt als richtig). Typische Fehler: 3476,3 (kreis-u-durch-pi).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Einrad hat ein Rad mit dem Durchmesser 41 cm. / Berechne, wie viele Umdrehungen das Rad auf 400 m macht. / Schreibe jeden Schritt mit Einheit auf. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: ▢ Umdrehungen Lösung: n = **310,5**
+- `03` AFB II · _Argumentieren_ · Ein Kreis hat den Umfang u = 82,9 cm. / Ida rechnet für den Radius: 82,9 : π ≈ 26,4 cm / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 52,8 cm.
+  - ☑ Stimmt nicht. Richtig ist 13,2 cm.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Fahrradcomputer zählt die Umdrehungen und rechnet mit dem Umfang 2,2 m. / Das Rad hat aber den Durchmesser 72 cm. / Der Computer zeigt 10 km an. / Wie lang ist die Strecke wirklich? / Runde auf eine Stelle nach dem Komma. Lösung: **10,3 km** (bis 0.1 km daneben gilt als richtig). Typische Fehler: 9,7 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Umfang u = 30π cm. / Bestimme Durchmesser und Radius ohne Taschenrechner. / d = ▢ cm / r = ▢ cm Lösung: d = **30**, r = **15**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Umfang eines Kreises wird um 20 % größer. / Wie ändert sich der Durchmesser?
+  - ☐ Er wird um 40 % größer.
+  - ☐ Er wird um 10 % größer.
+  - ☐ Er wird um 44 % größer.
+  - ☑ Er wird auch um 20 % größer.
+
+## 9.6.2-K1: Ich kann den Flächeninhalt eines Kreises berechnen.
+
+Grundlage, die F übt: Am Kreis im Bild den Radius ablesen, r · r rechnen und mit 3,14 malnehmen
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Flächeninhalt ist A = π · r². Das heißt: Radius mal Radius und dann mal π. *Beispiel:* r = 4 cm: 4 · 4 = 16. A = 3,14 · 16 cm² = 50,24 cm². *Lösungsschritt:* Rechne zuerst Radius mal Radius. Nimm das Ergebnis dann mit 3,14 mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des Kreises. / Rechne mit π ≈ 3,14. / A = π · r · r / r · r = ▢ cm² / A = ▢ cm² _(Bild: Figur mit Maßen; Kreis; Maße 2 cm)_ Lösung: q = **4**, A = **12,56**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne den Flächeninhalt. / Rechne mit π ≈ 3,14. / r = ▢ cm / r · r = ▢ cm² / A = ▢ cm² _(Bild: Figur mit Maßen; Kreis; Maße 4 cm)_ Lösung: r = **2**, q = **4**, A = **12,56**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Radius. / Welche Rechnung ergibt den Flächeninhalt? _(Bild: Figur mit Maßen; Kreis; Maße 10 cm)_
+  - ☑ 3,14 · 10 cm · 10 cm
+  - ☐ 3,14 · 2 · 10 cm
+  - ☐ 3,14 · 20 cm · 20 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis liegt auf dem Raster. / Ein Feld ist 1 cm breit. / Lies den Radius ab und rechne. / Rechne mit π ≈ 3,14. / r = ▢ cm / A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_ Lösung: r = **5**, A = **78,5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du Kreis A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 20 cm)_ 
+
+  | Kreis | Radius | r · r | Flächeninhalt |
+  |---|---|---|---|
+  | A | 20 cm | **400** | **1256** |
+  | B | 2 cm | **4** | **12,56** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rundes Beet hat den Radius 2 m. / Wie groß ist die Fläche? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 2 m)_ Lösung: **12,56 m²**. Typische Fehler: 50,24 (radius-durchmesser), 4 (pi-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Ist der Durchmesser gegeben, halbierst du ihn zuerst. *Beispiel:* d = 14 cm: Der Radius ist 7 cm. A = 3,14 · 49 cm² = 153,86 cm². *Lösungsschritt:* Suche den Radius. Rechne r · r und nimm das Ergebnis mit 3,14 mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne den Flächeninhalt. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 40 cm)_ Lösung: **1256 cm²**. Typische Fehler: 5024 (radius-durchmesser), 125,6 (umfang-flaeche-verwechselt), 400 (pi-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r = 7 cm. / Berechne den Flächeninhalt. / Rechne mit π ≈ 3,14. / r² = ▢ cm² / A = ▢ cm² Lösung: q = **49**, A = **153,86**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Kreis seinen Flächeninhalt zu. / Rechne mit π ≈ 3,14. Lösung: r = 10 cm → A = 314 cm², r = 20 cm → A = 1256 cm², d = 10 cm → A = 78,5 cm², r = 2 cm → A = 12,56 cm²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rasensprenger steht mitten auf der Wiese. / Er spritzt 6 m weit in alle Richtungen. / Wie groß ist die nasse Fläche? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 6 m)_ Lösung: **113,04 m²**. Typische Fehler: 37,68 (umfang-flaeche-verwechselt), 452,16 (radius-durchmesser), 36 (pi-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 3 cm. / Tom rechnet für den Flächeninhalt: 3,14 · 2 · 3 = 18,84 / Beurteile die Rechnung.
+  - ☐ Richtig. / Der Flächeninhalt ist 2 · π · r.
+  - ☑ Falsch. / Das ist der Umfang. / Richtig ist A = 28,26 cm².
+  - ☐ Falsch. / Gerechnet wird mit dem Durchmesser. / Richtig ist A = 113,04 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreis B hat einen doppelt so langen Radius wie Kreis A. / Vergleiche die Flächeninhalte. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 3 cm, 6 cm)_
+  - ☐ Der Flächeninhalt von B ist doppelt so groß.
+  - ☐ Der Flächeninhalt von B ist achtmal so groß.
+  - ☑ Der Flächeninhalt von B ist viermal so groß.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Tippe erst r², dann mal π. Aus dem Durchmesser wird zuerst der Radius. *Lösungsschritt:* Rechne alle Längen in dieselbe Einheit um, bevor du quadrierst. Runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r = 7,6 cm. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **181,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 47,8 (umfang-flaeche-verwechselt), 725,8 (radius-durchmesser), 570,1 (kreis-pi-quadriert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis; Maße 4,8 cm)_ Lösung: **18,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 72,4 (radius-durchmesser), 15,1 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein runder Tisch hat den Durchmesser 120 cm. / Berechne die Fläche der Tischplatte in Quadratmetern. / Rechne zuerst den Radius in Meter um. / Runde auf eine Stelle nach dem Komma. Lösung: **1,1 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 11309,7 (einheit-verlangt), 4,5 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. / Runde die Flächeninhalte auf eine Stelle nach dem Komma. 
+
+  | Kreis | Radius | Durchmesser | Flächeninhalt |
+  |---|---|---|---|
+  | A | 4,8 cm | **9,6** | **72,4** |
+  | B | **3,8** | 7,6 cm | **45,4** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine kleine Pizza hat den Durchmesser 26 cm, eine große 40 cm. / Um wie viel ist die Fläche der großen Pizza größer? / Runde auf eine Stelle nach dem Komma. Lösung: **725,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 153,9 (kreisring-differenz), 2902,8 (radius-durchmesser), 1256,6 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Bei doppeltem Radius ist der Flächeninhalt doppelt so groß.
+  - ☑ Ein Kreis mit dem Radius 1 m ist etwa 3,14 m² groß.
+  - ☑ Bei dreifachem Radius ist der Flächeninhalt neunmal so groß.
+  - ☐ Der Flächeninhalt ist π · d².
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Bleibt π im Ergebnis stehen, ist das Ergebnis genau. Bei Flächeneinheiten ist die Umrechnungszahl 100.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Sender reicht 45 m weit in alle Richtungen. / Wie groß ist die kreisförmige Fläche, die er erreicht? / Runde auf eine Stelle nach dem Komma. Lösung: **6361,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 282,7 (umfang-flaeche-verwechselt), 25446,9 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Durchmesser d = 22 cm. / Gib den Flächeninhalt genau an, als Vielfaches von π.
+  - ☐ 22π cm²
+  - ☐ 11π cm²
+  - ☑ 121π cm²
+  - ☐ 484π cm²
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius r = 12 cm. / Gib den Flächeninhalt genau als Vielfaches von π an und als gerundete Zahl. / Runde auf eine Stelle nach dem Komma. / A = ▢ · π cm² / A ≈ ▢ cm² Lösung: k = **144**, A = **452,4**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Münze hat den Durchmesser 44 mm. / Berechne den Flächeninhalt einer Seite in Quadratzentimetern. / Runde auf eine Stelle nach dem Komma. Lösung: **15,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 152,1 (einheit-verlangt), 1520,5 (einheit-verlangt), 60,8 (radius-durchmesser).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 4,2 cm. / Tom rechnet für den Flächeninhalt: (π · 4,2)² ≈ 174,1 cm² / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 221,7 cm².
+  - ☑ Stimmt nicht. Richtig ist 55,4 cm².
+  - ☐ Stimmt nicht. Richtig ist 26,4 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Radius eines Kreises wird um 20 % vergrößert. / Um wie viel Prozent wächst der Flächeninhalt?
+  - ☐ Um 20 %.
+  - ☑ Um 44 %.
+  - ☐ Um 400 %.
+  - ☐ Um 40 %.
+
+## 9.6.2-K2: Ich kann aus dem Flächeninhalt den Radius berechnen und den Flächeninhalt von Kreisringen bestimmen.
+
+Grundlage, die F übt: Aus r² die Zahl r finden (Quadratzahlen) und am Bild den Radius vom Durchmesser unterscheiden
+
+Baut auf: 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 9.1.3-W2 (Ich kann mit Quadratwurzeln Seitenlängen von Quadraten bestimmen, auch aus Dezimalzahlen und Brüchen.), 8.1.7-W2 (Ich kann Formeln nach einer gesuchten Größe umstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus dem Flächeninhalt: Teile durch π. Du bekommst r · r. Suche dann die Zahl, die mal sich selbst dieses Ergebnis ergibt. *Beispiel:* A = 50,24 cm²: 50,24 : 3,14 = 16. Es ist 4 · 4 = 16, also r = 4 cm. *Lösungsschritt:* Teile den Flächeninhalt durch 3,14. Welche Zahl mal sich selbst ergibt das Ergebnis?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Flächeninhalt A = 314 cm². / Berechne den Radius. / Rechne mit π ≈ 3,14. / r · r = 314 cm² : 3,14 = ▢ cm² / r = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: q = **100**, r = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Kreis gilt r · r = 36 cm². / Bestimme Radius und Durchmesser. / r = ▢ cm / d = ▢ cm _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: r = **6**, d = **12**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Kreis gilt r · r = 100 cm². / Wie lang ist der Radius? _(Bild: Figur mit Maßen; Kreis; Maße ?)_
+  - ☑ 10 cm
+  - ☐ 100 cm
+  - ☐ 50 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Flächeninhalt A = 1256 cm². / Teile durch 3,14 und bestimme den Radius. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: **20 cm**. Typische Fehler: 400 (kreis-wurzel-vergessen), 40 (radius-durchmesser), 200 (kreis-quadrat-doppelt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du Kreis A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ 
+
+  | Kreis | Flächeninhalt | r · r | Radius |
+  |---|---|---|---|
+  | A | 78,5 cm² | **25** | **5** |
+  | B | 314 cm² | **100** | **10** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine runde Wiese ist 314 m² groß. / Wie lang ist der Radius? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: **10 m**. Typische Fehler: 100 (kreis-wurzel-vergessen), 20 (radius-durchmesser).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Radius aus dem Flächeninhalt: erst durch π teilen, dann die Wurzel ziehen. Kreisring: großer Kreis minus kleiner Kreis. *Beispiel:* A = 50,24 cm²: 50,24 : 3,14 = 16. Die Wurzel aus 16 ist 4, also r = 4 cm. *Lösungsschritt:* Teile durch 3,14 und ziehe die Wurzel. Beim Kreisring rechnest du beide Kreisflächen einzeln.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Flächeninhalt A = 153,86 cm². / Berechne den Radius. / Rechne mit π ≈ 3,14. / r² = ▢ cm² / r = ▢ cm Lösung: q = **49**, r = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Flächeninhalt A = 78,5 cm². / Berechne den Durchmesser. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße ?)_ Lösung: **10 cm**. Typische Fehler: 5 (radius-durchmesser), 25 (kreis-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kreisring. / Rechne mit π ≈ 3,14. / Großer Kreis: 3,14 · 4 cm² = ▢ cm² / Kleiner Kreis: 3,14 · 1 cm² = ▢ cm² / Kreisring: ▢ cm² _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße R = 2 cm, r = 1 cm)_ Lösung: a = **12,56**, b = **3,14**, c = **9,42**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rundes Beet hat den Radius 2 m. / Um das Beet führt ein Weg. / Beet und Weg haben zusammen den Radius 3 m. / Wie groß ist die Fläche vom Weg? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße R = 3 m, r = 2 m)_ Lösung: **15,7 m²**. Typische Fehler: 3,14 (kreisring-differenz), 28,26 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kreis hat den Flächeninhalt A = 314 cm². / Ida rechnet: 314 : 3,14 = 100 / Ida sagt: Der Radius ist 100 cm. / Beurteile.
+  - ☑ Falsch. / 100 ist erst r². / Der Radius ist 10 cm.
+  - ☐ Richtig. / Flächeninhalt durch π ergibt den Radius.
+  - ☐ Falsch. / Der Radius ist 50 cm.
+- `06` AFB III · _Argumentieren_ · Ein Kreisring hat außen den Radius 3 cm und innen 2 cm. / Mia rechnet: 3,14 · 1² = 3,14 / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße R = 3 cm, r = 2 cm)_
+  - ☑ Falsch. / Richtig ist 28,26 cm² − 12,56 cm² = 15,7 cm².
+  - ☐ Richtig. / Der Ring ist 1 cm breit.
+  - ☐ Falsch. / Richtig ist 40,82 cm².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Radius aus dem Flächeninhalt: r = √(A : π). Kreisring: A = π · R² − π · r². *Lösungsschritt:* Teile zuerst durch π und ziehe erst dann die Wurzel. Beim Kreisring brauchst du beide Radien.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Flächeninhalt A = 164 cm². / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **7,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 52,2 (kreis-wurzel-vergessen), 26,1 (umfang-flaeche-verwechselt), 14,5 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein kreisrunder Platz soll 800 m² groß werden. / Stelle die Formel A = π · r² nach r um. / Berechne den Radius und den Durchmesser. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: d ≈ ▢ m Lösung: d = **31,9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kreisring. / Berechne seinen Flächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße R = 4,7 cm, r = 2,4 cm)_ Lösung: **51,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 16,6 (kreisring-differenz), 69,4 (sach-schritt-vergessen), 87,5 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle. / Runde auf eine Stelle nach dem Komma. 
+
+  | Kreis | Flächeninhalt | Radius | Durchmesser |
+  |---|---|---|---|
+  | A | 77 cm² | **5** | **9,9** |
+  | B | 127 cm² | **6,4** | **12,7** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Unterlegscheibe hat außen den Durchmesser 24 mm. / Das Loch hat den Durchmesser 13 mm. / Berechne den Flächeninhalt der Scheibe. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße 12 mm, 6,5 mm)_ Lösung: **319,7 mm²** (bis 0.1 mm² daneben gilt als richtig). Typische Fehler: 1278,6 (radius-durchmesser), 95 (kreisring-differenz), 452,4 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreis soll so groß sein wie ein Quadrat mit der Seitenlänge 5 cm. / Berechne den Radius des Kreises. / Runde auf eine Stelle nach dem Komma. Lösung: **2,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8 (kreis-wurzel-vergessen), 2,5 (pi-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Formel zuerst mit Buchstaben um. Beim Kreisring gilt A = π · (R² − r²).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein kreisrunder See ist 2 ha groß. / Wie weit ist es vom Ufer bis zur Mitte? / Gib das Ergebnis in Metern an. / Runde auf eine Stelle nach dem Komma. Lösung: **79,8 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 8 (einheit-verlangt), 159,6 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Kreisring hat außen den Radius R = 7 cm. / Sein Flächeninhalt ist 100 cm². / Stelle eine Gleichung auf und berechne den inneren Radius. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ cm Lösung: r = **4,1**
+- `03` AFB II · _Argumentieren_ · Ein Kreisring hat die Radien R = 5 cm und r = 2,6 cm. / Lena rechnet: π · (5 − 2,6)² ≈ 18,1 cm² / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreis und Loch Kreis; Maße R = 5 cm, r = 2,6 cm)_
+  - ☐ Stimmt nicht. Richtig ist 78,5 cm².
+  - ☐ Stimmt nicht. Richtig ist 99,8 cm².
+  - ☑ Stimmt nicht. Richtig ist 57,3 cm².
+  - ☐ Stimmt.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Flächeninhalt A = 49π cm². / Gib seinen Umfang genau an.
+  - ☐ 98π cm
+  - ☐ 7π cm
+  - ☑ 14π cm
+  - ☐ 49π cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisring hat die Radien R = 6 cm und r = 4 cm. / Gib den Flächeninhalt genau als Vielfaches von π an und als gerundete Zahl. / Runde auf eine Stelle nach dem Komma. / A = ▢ · π cm² / A ≈ ▢ cm² Lösung: k = **20**, A = **62,8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Flächeninhalt eines Kreises wird verdoppelt. / Wie ändert sich der Radius?
+  - ☑ Er wird √2-mal so lang.
+  - ☐ Er wird viermal so lang.
+  - ☐ Er wird halb so lang.
+  - ☐ Er wird doppelt so lang.
+
+## 9.6.X1-N1: Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren.
+
+Grundlage, die F übt: In einer Tabelle Umfang durch Durchmesser teilen und sehen, dass immer etwa 3 herauskommt
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 7.5.X2-R1 (Ich kann regelmäßige Vielecke erkennen, ihre Winkel berechnen und sie im Kreis zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile den Umfang durch den Durchmesser. Bei jedem Kreis kommt etwa 3,14 heraus. Diese Zahl heißt π. *Beispiel:* Umfang 314 cm, Durchmesser 100 cm: 314 : 100 = 3,14. *Lösungsschritt:* Rechne Umfang geteilt durch Durchmesser.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Elif misst an einem Teller. / Umfang: 63 cm / Durchmesser: 20 cm / Teile den Umfang durch den Durchmesser. / 63 : 20 = ▢ _(Bild: Figur mit Maßen; Kreis; Maße 20 cm)_ Lösung: q = **3,15**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lege den Durchmesser auf der Kreislinie ab. / Wie oft passt er in den Umfang? _(Bild: Figur mit Maßen; Kreis; Maße 10 cm)_
+  - ☐ genau 2-mal
+  - ☐ etwas mehr als 6-mal
+  - ☑ etwas mehr als 3-mal
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis liegt auf dem Raster. / Zähle ganze und halbe Felder im Kreis. / Wie viele Felder bedeckt der Kreis ungefähr? _(Bild: Raster, 1 Feld = 1 cm²; Kreis)_
+  - ☐ 36 Felder
+  - ☑ etwa 28 Felder
+  - ☐ etwa 19 Felder
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Im Bild siehst du den Teller. / Teile jeden Umfang durch den Durchmesser. _(Bild: Figur mit Maßen; Kreis; Maße 10 cm)_ 
+
+  | Gegenstand | Umfang | Durchmesser | Umfang : Durchmesser |
+  |---|---|---|---|
+  | Teller | 32 cm | 10 cm | **3,2** |
+  | Dose | 31 cm | 10 cm | **3,1** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Kreis liegt genau im Quadrat. / Das Quadrat hat den Umfang 80 cm. / Was gilt für den Umfang vom Kreis? _(Bild: Figur mit Maßen; Viereck und Kreis; Maße 10 cm, 20 cm)_
+  - ☐ Er ist länger als 80 cm.
+  - ☐ Er ist genau 80 cm lang.
+  - ☑ Er ist kürzer als 80 cm.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreis hat den Durchmesser 20 cm. / Überschlage den Umfang mit π ≈ 3. _(Bild: Figur mit Maßen; Kreis; Maße 20 cm)_ Lösung: **60 cm**. Typische Fehler: 120 (radius-durchmesser), 30 (radius-durchmesser).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* π ist das Verhältnis von Umfang zu Durchmesser. 3,14 ist ein Näherungswert dafür. *Beispiel:* u = 15,7 cm und d = 5 cm: 15,7 : 5 = 3,14. *Lösungsschritt:* Rechne Umfang durch Durchmesser und vergleiche mit 3,14.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Gegenstände wurden gemessen. / Teile jeden Umfang durch den Durchmesser. 
+
+  | Gegenstand | Umfang | Durchmesser | Umfang : Durchmesser |
+  |---|---|---|---|
+  | Glas | 9,3 cm | 3 cm | **3,1** |
+  | Dose | 12,6 cm | 4 cm | **3,15** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Kreis liegt ein regelmäßiges Sechseck. / Jede Seite vom Sechseck ist so lang wie der Radius: 3 cm. / Was folgt für den Umfang u vom Kreis? _(Bild: Figur mit Maßen; Kreis und Vieleck; Maße 3 cm)_
+  - ☐ u ist kürzer als 18 cm.
+  - ☑ u ist länger als 18 cm.
+  - ☐ u ist genau 18 cm lang.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Kreis liegt ein Sechseck, um den Kreis ein Quadrat. / Der Radius ist 5 cm. / Umfang Sechseck: 6 · 5 cm = ▢ cm / Umfang Quadrat: 4 · 10 cm = ▢ cm / Der Umfang vom Kreis liegt dazwischen. _(Bild: Figur mit Maßen; Viereck und Kreis und Vieleck; Maße 5 cm)_ Lösung: a = **30**, b = **40**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Archimedes rechnete mit dem Bruch 22⁄7 für π. / Berechne damit den Umfang für d = 14 cm. _(Bild: Figur mit Maßen; Kreis; Maße 14 cm)_ Lösung: **44 cm**. Typische Fehler: 88 (radius-durchmesser), 22 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · π ist ungefähr 3,1416. / Welche alte Näherung liegt am nächsten an π?
+  - ☑ Archimedes: 22⁄7 ≈ 3,1429
+  - ☐ Babylon: 3,125
+  - ☐ Ägypten: etwa 3,1605
+- `06` AFB III · _Argumentieren_ · Jonas misst den Umfang 62 cm und den Durchmesser 20 cm. / Jonas sagt: π ist genau 3,1. / Beurteile.
+  - ☐ Falsch. π ist genau 3.
+  - ☑ Falsch. / Messen ist nie ganz genau. π ist ungefähr 3,14.
+  - ☐ Richtig. / Es ist 62 : 20 = 3,1.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein einbeschriebenes Vieleck hat einen kleineren Umfang als der Kreis, ein umbeschriebenes einen größeren. So lässt sich π eingrenzen. *Lösungsschritt:* Rechne den Umfang des Vielecks aus und teile ihn durch den Durchmesser.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Kreis mit r = 8 cm liegt ein regelmäßiges Sechseck, um den Kreis ein Quadrat. / Teile jeden Umfang durch den Durchmesser. / Sechseck: 48 cm : 16 cm = ▢ / Quadrat: 64 cm : 16 cm = ▢ / π liegt zwischen diesen beiden Zahlen. _(Bild: Figur mit Maßen; Viereck und Kreis und Vieleck; Maße 8 cm)_ Lösung: a = **3**, b = **4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gruppe misst an drei Dosen und teilt jeweils den Umfang durch den Durchmesser. / Ergebnisse: 3,09; 3,19; 3,2 / Berechne den Mittelwert als Näherungswert für π. Lösung: **3,16**. Typische Fehler: 9,48 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kreis mit r = 5 cm liegt ein regelmäßiges Zwölfeck. / Jede Seite ist 2,59 cm lang. / Teile den Umfang des Zwölfecks durch den Durchmesser. Lösung: **3,108**. Typische Fehler: 6,216 (radius-durchmesser), 31,08 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Näherung für π zu, woher sie stammt. Lösung: 3 1⁄8 → Babylon, (16⁄9)² → Ägypten, zwischen 3 10⁄71 und 3 1⁄7 → Archimedes, 3,14159… → heute, mit dem Computer
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · π ist eine irrationale Zahl. / Was bedeutet das?
+  - ☐ π hört nach sehr vielen Stellen auf.
+  - ☑ π lässt sich nicht als Bruch schreiben. Die Dezimalzahl hört nie auf und wiederholt sich nie.
+  - ☐ π ist genau der Bruch 22⁄7.
+  - ☐ π ist genau 3,14.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Viertelkreis mit dem Radius 10 Kästchen zählt Elif 79 Kästchen. / Welcher Näherungswert für π ergibt sich daraus? Lösung: **3,16**. Typische Fehler: 0,79 (halbkreis-ganz), 1,58 (halbkreis-ganz).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Grenze π von unten und von oben ein. Überlege, wie genau ein Verfahren ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Archimedes rechnete mit einem 96-Eck im Kreis und einem 96-Eck um den Kreis. / Was zeigte er damit?
+  - ☐ Ein 96-Eck ist schon ein Kreis.
+  - ☑ π liegt zwischen den Umfängen der beiden Vielecke, jeweils geteilt durch den Durchmesser.
+  - ☐ π ist genau der Umfang des inneren Vielecks geteilt durch den Durchmesser.
+  - ☐ π ist der Mittelwert von 3 und 4.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jemand rechnet den Umfang eines Kreises mit d = 400 cm mit π ≈ 3 statt mit π. / Um wie viel ist sein Ergebnis zu klein? / Runde auf eine Stelle nach dem Komma. Lösung: **56,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 1256,6 (sach-frage-verfehlt), 1200 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kreis mit dem Radius 1 liegt ein Quadrat. Seine Seite ist √2 lang. / Welche untere Grenze für π ergibt sein Umfang?
+  - ☑ 2√2 ≈ 2,83
+  - ☐ 4√2 ≈ 5,66
+  - ☐ 8√2 ≈ 11,31
+  - ☐ √2 ≈ 1,41
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Radius 5 cm. / Ein regelmäßiges Zwölfeck im Kreis hat Seiten von 2,59 cm, eines um den Kreis hat Seiten von 2,68 cm. / Grenze π ein: Teile beide Umfänge durch den Durchmesser. / ▢ < π < ▢ Lösung: a = **3,108**, b = **3,216**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ π hängt von der Größe des Kreises ab.
+  - ☑ π ist eine irrationale Zahl.
+  - ☑ 3,14 ist ein gerundeter Wert für π.
+  - ☑ Der Umfang jedes Kreises geteilt durch seinen Durchmesser ergibt π.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Vieleck liegt im Kreis. / Die Zahl seiner Ecken wird immer weiter verdoppelt. / Was passiert mit seinem Umfang?
+  - ☐ Er verdoppelt sich jedes Mal.
+  - ☐ Er wird irgendwann größer als der Kreisumfang.
+  - ☑ Er kommt dem Kreisumfang immer näher, bleibt aber kleiner.
+  - ☐ Er wird immer kleiner.
+
+## 9.6.3-B1: Ich kann die Länge eines Kreisbogens berechnen.
+
+Grundlage, die F übt: Am Bild Halbkreis und Viertelkreis als Anteil erkennen und den Umfang durch 2 oder 4 teilen
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 7.7.6-D2 (Ich kann Kreisdiagramme lesen, die Winkel berechnen und ein Kreisdiagramm zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Kreisbogen ist ein Stück vom Kreis. Zum Halbkreis gehört die Hälfte vom Umfang, zum Viertelkreis ein Viertel. *Beispiel:* Umfang 40 cm, Halbkreis: b = 40 cm : 2 = 20 cm. *Lösungsschritt:* Suche zuerst den Anteil: Hälfte, Viertel oder Achtel? Teile dann den Umfang durch 2, 4 oder 8.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der ganze Kreis hat den Umfang 12,56 cm. / Der farbige Kreisbogen ist ein Viertel vom Kreis. / Wie lang ist der Kreisbogen? / b = 12,56 cm : ▢ / b = ▢ cm _(Bild: Figur mit Maßen; Viertelkreis; Maße 2 cm, 90°)_ Lösung: n = **4**, b = **3,14**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Winkel am Mittelpunkt ist 180°. / Welcher Anteil vom Kreis ist der farbige Kreisbogen? _(Bild: Figur mit Maßen; Halbkreis; Maße 180°)_
+  - ☑ die Hälfte
+  - ☐ ein Viertel
+  - ☐ der ganze Kreis
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Viertelkreis. / Berechne die Länge von dem Kreisbogen. / Rechne mit π ≈ 3,14. / ganzer Kreis: u = 2 · 3,14 · 2 cm = ▢ cm / Viertelkreis: b = u : 4 = ▢ cm _(Bild: Figur mit Maßen; Viertelkreis; Maße 2 cm, ?, 90°)_ Lösung: u = **12,56**, b = **3,14**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Winkel am Mittelpunkt zeigt den Anteil vom Kreis. / Ordne zu. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 45°)_ Lösung: 180° → die Hälfte vom Kreis, 90° → ein Viertel vom Kreis, 45° → ein Achtel vom Kreis, 360° → der ganze Kreis
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine runde Pizza hat den Umfang 125,6 cm. / Sie wird in 4 gleich große Stücke geschnitten. / Wie lang ist der runde Rand von einem Stück? _(Bild: Figur mit Maßen; Viertelkreis; Maße ?, 90°)_ Lösung: **31,4 cm**. Typische Fehler: 125,6 (kreis-anteil-vergessen), 62,8 (kreis-anteil-180).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kreis hat den Umfang 62,8 cm. / Ergänze die Tabelle. _(Bild: Figur mit Maßen; Halbkreis; Maße 10 cm, 180°)_ 
+
+  | Anteil vom Kreis | Winkel am Mittelpunkt | Länge vom Kreisbogen |
+  |---|---|---|
+  | die Hälfte | 180° | **31,4** |
+  | ein Viertel | **90** | **15,7** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mittelpunktswinkel zeigt den Anteil vom Kreis: 360° : α sagt, durch welche Zahl du den Umfang teilst. *Beispiel:* r = 6 cm, α = 60°: 360° : 60° = 6. u = 2 · 3,14 · 6 cm = 37,68 cm. b = 37,68 cm : 6 = 6,28 cm. *Lösungsschritt:* Rechne in drei Schritten: Anteil suchen, ganzen Umfang berechnen, teilen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen hat den Radius r = 18 cm und den Mittelpunktswinkel α = 45°. / Berechne seine Länge. / Rechne mit π ≈ 3,14. / 360° : 45° = ▢ / u = 2 · 3,14 · 18 cm = ▢ cm / b = ▢ cm Lösung: n = **8**, u = **113,04**, b = **14,13**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild stehen der Radius und der Mittelpunktswinkel. / Berechne die Länge von dem farbigen Kreisbogen. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 30 cm, ?, 120°)_ Lösung: **62,8 cm**. Typische Fehler: 188,4 (kreis-anteil-vergessen), 125,6 (kreis-anteil-180), 942 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen hat den Radius r = 8 cm und den Mittelpunktswinkel α = 90°. / Welche Rechnung ergibt seine Länge? _(Bild: Figur mit Maßen; Viertelkreis; Maße 8 cm, 90°)_
+  - ☑ 2 · 3,14 · 8 cm : 4
+  - ☐ 2 · 3,14 · 8 cm
+  - ☐ 3,14 · 8 cm · 8 cm : 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mittelpunktswinkel zeigt den Anteil vom Kreis. / Ordne zu. Lösung: α = 120° → ein Drittel vom Kreis, α = 270° → drei Viertel vom Kreis, α = 45° → ein Achtel vom Kreis, α = 30° → ein Zwölftel vom Kreis
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der große Zeiger einer Uhr ist 6 cm lang. / In 15 Minuten dreht er sich um 90°. / Welchen Weg legt seine Spitze in dieser Zeit zurück? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viertelkreis; Maße 6 cm, ?, 90°)_ Lösung: **9,42 cm**. Typische Fehler: 37,68 (kreis-anteil-vergessen), 18,84 (kreis-anteil-180).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen ist 5 cm lang. / Der Mittelpunktswinkel ist α = 45°. / Wie lang ist der ganze Umfang? / 360° : 45° = ▢ / u = ▢ cm Lösung: n = **8**, u = **40**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bogenlänge: b = 2 · π · r · α : 360°. Der Bruch α : 360° ist der Anteil vom ganzen Kreis. *Lösungsschritt:* Suchst du α oder r? Dann setze die bekannten Werte ein und löse die Gleichung nach der gesuchten Größe auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen hat den Radius r = 8,9 cm und den Mittelpunktswinkel α = 200°. / Berechne die Bogenlänge. / Runde auf eine Stelle nach dem Komma. Lösung: **31,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 55,9 (kreis-anteil-vergessen), 62,1 (kreis-anteil-180), 138,2 (umfang-flaeche-verwechselt), 15,5 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Länge des farbigen Kreisbogens. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 10 cm, ?, 105°)_ Lösung: **18,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 62,8 (kreis-anteil-vergessen), 36,7 (kreis-anteil-180), 91,6 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen mit dem Radius r = 6 cm ist 13,1 cm lang. / Berechne den Mittelpunktswinkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 6 cm, 13,1 cm, ?)_ Lösung: **125,1 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 250,2 (radius-durchmesser), 62,5 (kreis-anteil-180).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen ist 11,4 cm lang. / Sein Mittelpunktswinkel ist α = 120°. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **5,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 10,9 (radius-durchmesser), 1,8 (kreis-anteil-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form eines Kreisausschnitts mit r = 4,2 m und α = 120°. / Es bekommt ringsum eine Kante aus Steinen. / Wie lang wird die Kante? / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 4,2 m, 120°)_ Lösung: **17,2 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 8,8 (kreis-radien-vergessen), 34,8 (kreis-anteil-vergessen), 13 (kreis-radien-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Scheibenwischer ist 50 cm lang und schwenkt um 115° hin und her. / Zeichne eine Skizze mit Radius und Mittelpunktswinkel. / Berechne die Bogenlänge, die seine Spitze bei einem Schwenk zurücklegt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: b ≈ ▢ cm Lösung: b = **100,4**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* b = 2 · π · r · α : 360°. Die Bogenlänge wächst gleichmäßig mit dem Radius und mit dem Winkel.
+
+- `01` AFB I · _Argumentieren_ · Ein Kreisbogen hat r = 10 cm und α = 70°. / Ben rechnet: b = 2 · π · 10 · 70 : 180 ≈ 24,4 cm / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 10 cm, 70°)_
+  - ☑ Stimmt nicht. Richtig ist 12,2 cm.
+  - ☐ Stimmt nicht. Richtig ist 62,8 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 61,1 cm.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen hat den Radius r = 6 cm und den Mittelpunktswinkel α = 60°. / Gib die Bogenlänge genau an, als Vielfaches von π.
+  - ☐ 4π cm
+  - ☐ 12π cm
+  - ☐ 6π cm
+  - ☑ 2π cm
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bogen A hat den Radius 4 cm und den Mittelpunktswinkel 120°. / Bogen B hat den Radius 8 cm und den Mittelpunktswinkel 60°. / Vergleiche die Bogenlängen.
+  - ☐ Bogen B ist doppelt so lang, denn der Radius zählt im Quadrat.
+  - ☐ Bogen A ist länger, denn sein Winkel ist doppelt so groß.
+  - ☑ Beide Bögen sind gleich lang: doppelter Radius und halber Winkel gleichen sich aus.
+  - ☐ Bogen B ist länger, denn sein Radius ist doppelt so groß.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreisbogen hat den Radius r = 12 cm und die Bogenlänge b = 10π cm. / Berechne den Mittelpunktswinkel α. Lösung: **150 °**. Typische Fehler: 300 (radius-durchmesser), 75 (kreis-anteil-180).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Orte liegen auf dem Äquator der Erde (r = 6371 km). / Ihre Längengrade unterscheiden sich um 40°. / Berechne ihre Entfernung entlang des Äquators. / Runde auf eine Stelle nach dem Komma. Lösung: **4447,8 km** (bis 0.1 km daneben gilt als richtig). Typische Fehler: 40030,2 (kreis-anteil-vergessen), 8895,6 (kreis-anteil-180).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Pendel ist 150 cm lang. / Es schwingt aus der Mitte um 20° nach links und um 20° nach rechts. / Skizziere das Pendel und berechne den Weg der Pendelspitze von ganz links nach ganz rechts. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: b ≈ ▢ cm Lösung: b = **104,7**
+
+## 9.6.3-B2: Ich kann den Flächeninhalt eines Kreisausschnitts berechnen und fehlende Größen bestimmen.
+
+Grundlage, die F übt: Am Bild Halbkreis und Viertelkreis als Anteil erkennen und die Kreisfläche durch 2 oder 4 teilen
+
+Baut auf: 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 9.6.3-B1 (Ich kann die Länge eines Kreisbogens berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Kreisausschnitt ist ein Stück von der Kreisfläche. Der Halbkreis hat die Hälfte der Fläche, der Viertelkreis ein Viertel. *Beispiel:* Kreis 80 cm², Halbkreis: 80 cm² : 2 = 40 cm². *Lösungsschritt:* Suche zuerst den Anteil: Hälfte, Viertel oder Achtel? Teile dann die Kreisfläche durch 2, 4 oder 8.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der ganze Kreis hat den Flächeninhalt 314 cm². / Der Kreisausschnitt ist die Hälfte vom Kreis. / Wie groß ist der Kreisausschnitt? / Aₛ = 314 cm² : ▢ / Aₛ = ▢ cm² _(Bild: Figur mit Maßen; Halbkreis; Maße 10 cm, 180°)_ Lösung: n = **2**, a = **157**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Winkel am Mittelpunkt ist 45°. / Welcher Anteil von der Kreisfläche ist gefärbt? _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 45°)_
+  - ☐ ein Viertel
+  - ☑ ein Achtel
+  - ☐ die Hälfte
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Halbkreis. / Berechne seinen Flächeninhalt. / Rechne mit π ≈ 3,14. / ganzer Kreis: A = 3,14 · 10 · 10 cm² = ▢ cm² / Halbkreis: Aₛ = A : 2 = ▢ cm² _(Bild: Figur mit Maßen; Halbkreis; Maße 10 cm, 180°)_ Lösung: A = **314**, a = **157**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine runde Pizza hat den Flächeninhalt 314 cm². / Sie wird in 8 gleich große Stücke geschnitten. / Wie groß ist ein Stück? _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 45°)_ Lösung: **39,25 cm²**. Typische Fehler: 314 (kreis-anteil-vergessen), 78,5 (kreis-anteil-180).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kreis hat den Flächeninhalt 1256 cm². / Ergänze die Tabelle. _(Bild: Figur mit Maßen; Viertelkreis; Maße 20 cm, 90°)_ 
+
+  | Anteil vom Kreis | Winkel am Mittelpunkt | Flächeninhalt |
+  |---|---|---|
+  | die Hälfte | **180** | **628** |
+  | ein Viertel | 90° | **314** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rasensprenger bewässert einen Halbkreis. / Der ganze Kreis wäre 50,24 m² groß. / Wie groß ist die nasse Fläche? _(Bild: Figur mit Maßen; Halbkreis; Maße 4 m, 180°)_ Lösung: **25,12 m²**. Typische Fehler: 50,24 (halbkreis-ganz), 12,56 (kreis-anteil-180).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mittelpunktswinkel zeigt den Anteil vom Kreis: 360° : α sagt, durch welche Zahl du die Kreisfläche teilst. *Beispiel:* r = 10 cm, α = 90°: 360° : 90° = 4. A = 3,14 · 10² cm² = 314 cm². Aₛ = 314 cm² : 4 = 78,5 cm². *Lösungsschritt:* Rechne in drei Schritten: Anteil suchen, ganze Kreisfläche berechnen, teilen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt hat den Radius r = 2 cm und den Mittelpunktswinkel α = 45°. / Berechne seinen Flächeninhalt. / Rechne mit π ≈ 3,14. / 360° : 45° = ▢ / A = 3,14 · 2² cm² = ▢ cm² / Aₛ = ▢ cm² Lösung: n = **8**, A = **12,56**, a = **1,57**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild stehen der Radius und der Mittelpunktswinkel. / Berechne den Flächeninhalt von dem Kreisausschnitt. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 4 cm, 270°)_ Lösung: **37,68 cm²**. Typische Fehler: 50,24 (kreis-anteil-vergessen), 75,36 (kreis-anteil-180), 18,84 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt hat den Radius r = 8 cm und den Mittelpunktswinkel α = 90°. / Welche Rechnung ergibt seinen Flächeninhalt? _(Bild: Figur mit Maßen; Viertelkreis; Maße 8 cm, 90°)_
+  - ☐ 3,14 · 8² cm²
+  - ☐ 2 · 3,14 · 8 cm : 4
+  - ☑ 3,14 · 8² cm² : 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rasensprenger dreht sich um 60°. / Er spritzt 12 m weit. / Wie groß ist die nasse Fläche? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 12 m, 60°)_ Lösung: **75,36 m²**. Typische Fehler: 452,16 (kreis-anteil-vergessen), 150,72 (kreis-anteil-180), 12,56 (umfang-flaeche-verwechselt).
+- `05` AFB II · _Argumentieren_ · Ein Kreisausschnitt hat r = 12 cm und α = 45°. / Jonas rechnet: Aₛ = 3,14 · 12² cm² = 452,16 cm² / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 12 cm, 45°)_
+  - ☐ Richtig. / So groß ist der Kreisausschnitt.
+  - ☐ Falsch. / Geteilt wird durch 180°. / Richtig ist Aₛ = 113,04 cm².
+  - ☑ Falsch. / Das ist der ganze Kreis. / Richtig ist Aₛ = 56,52 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt ist 12,5 cm² groß. / Der Mittelpunktswinkel ist α = 90°. / Wie groß ist die ganze Kreisfläche? / 360° : 90° = ▢ / A = ▢ cm² Lösung: n = **4**, A = **50**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kreisausschnitt: Aₛ = π · r² · α : 360°. Der Bruch α : 360° ist der Anteil vom ganzen Kreis. *Lösungsschritt:* Suchst du α oder r? Dann setze die bekannten Werte ein und löse nach der gesuchten Größe auf. Beim Radius ziehst du zuletzt die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt hat den Radius r = 9,2 cm und den Mittelpunktswinkel α = 70°. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **51,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 265,9 (kreis-anteil-vergessen), 103,4 (kreis-anteil-180), 11,2 (umfang-flaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt des Kreisausschnitts. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 9 cm, 105°)_ Lösung: **74,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 254,5 (kreis-anteil-vergessen), 148,4 (kreis-anteil-180), 16,5 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt mit dem Radius r = 5 cm hat den Flächeninhalt 15,7 cm². / Berechne den Mittelpunktswinkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 5 cm, ?)_ Lösung: **72 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 179,9 (umfang-flaeche-verwechselt), 36 (kreis-anteil-180).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt ist 25 cm² groß. / Sein Mittelpunktswinkel ist α = 75°. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **6,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 38,2 (kreis-wurzel-vergessen), 2,8 (kreis-anteil-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Pizza hat den Durchmesser 40 cm. / Sie wird in 8 gleich große Stücke geschnitten. / Berechne den Flächeninhalt von einem Stück. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreisausschnitt)_ Lösung: **157,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 628,3 (radius-durchmesser), 1256,6 (kreis-anteil-vergessen), 15,7 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Rasensprenger spritzt 9,5 m weit und dreht sich um 150°. / Skizziere die bewässerte Fläche mit Radius und Mittelpunktswinkel. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: Aₛ ≈ ▢ m² Lösung: a = **118,1**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aₛ = π · r² · α : 360°. Mit der Bogenlänge geht es auch: Aₛ = b · r : 2.
+
+- `01` AFB I · _Argumentieren_ · Ein Kreisausschnitt hat r = 11 cm und α = 100°. / Sara rechnet für den Flächeninhalt: 2 · π · 11 · 100 : 360 ≈ 19,2 cm² / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße r = 11 cm, 100°)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 380,1 cm².
+  - ☐ Stimmt nicht. Richtig ist 211,2 cm².
+  - ☑ Stimmt nicht. Richtig ist 105,6 cm².
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt hat den Radius r = 6 cm und den Mittelpunktswinkel α = 60°. / Gib den Flächeninhalt genau an, als Vielfaches von π.
+  - ☐ 36π cm²
+  - ☐ 12π cm²
+  - ☐ 2π cm²
+  - ☑ 6π cm²
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt hat den Radius r = 14 cm und die Bogenlänge b = 11 cm. / Berechne den Flächeninhalt ohne den Mittelpunktswinkel. Lösung: **77 cm²**. Typische Fehler: 154 (sach-schritt-vergessen), 1078 (umfang-flaeche-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einem Kreisausschnitt wird der Radius verdoppelt und der Mittelpunktswinkel halbiert. / Wie ändert sich der Flächeninhalt?
+  - ☑ Er verdoppelt sich: Der Radius zählt im Quadrat (· 4), der Winkel einfach (: 2).
+  - ☐ Er vervierfacht sich: Nur der Radius zählt.
+  - ☐ Er halbiert sich: Nur der Winkel zählt.
+  - ☐ Er bleibt gleich: Verdoppeln und Halbieren gleichen sich aus.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Scheibenwischer schwenkt um 90°. / Sein Wischblatt ist 55 cm lang und beginnt 10 cm vom Drehpunkt entfernt. / Berechne die gewischte Fläche in Quadratdezimetern. / Runde auf eine Stelle nach dem Komma. Lösung: **32,4 dm²** (bis 0.1 dm² daneben gilt als richtig). Typische Fehler: 3239,8 (einheit-verlangt), 33,2 (sach-schritt-vergessen), 23,8 (kreisring-differenz).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Kreisausschnitt hat den Flächeninhalt 60 cm² und den Mittelpunktswinkel α = 40°. / Stelle die Formel nach r um und berechne den Radius. / Berechne dann den Umfang des Kreisausschnitts. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: u ≈ ▢ cm Lösung: u = **35,4**
+
+## 9.6.4-Z1: Ich kann den Umfang von Figuren mit Kreisteilen bestimmen.
+
+Grundlage, die F übt: An einer Figur aus Rechteck und Halbkreis den Rand mit dem Finger nachfahren und die Stücke aufschreiben
+
+Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Durchmesser berechnen.), 8.2.5-V1 (Ich kann Vielecke zerlegen oder ergänzen und ihren Umfang und Flächeninhalt berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zum Umfang gehört nur der Rand außen. Die gestrichelte Linie liegt innen, sie zählt nicht mit. *Beispiel:* Rechteck 6 cm und 4 cm mit Halbkreis: Bogen = 3,14 · 4 cm : 2 = 6,28 cm. *Lösungsschritt:* Fahre den Rand mit dem Finger nach. Schreibe jedes Stück auf und zähle zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus einem Rechteck und einem Halbkreis. / Berechne den Umfang. / Rechne mit π ≈ 3,14. / Kreisbogen: 3,14 · 4 cm : 2 = ▢ cm / drei Strecken: 6 cm + 4 cm + 6 cm = ▢ cm / Umfang: u = ▢ cm _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 6 cm, 4 cm)_ Lösung: b = **6,28**, s = **16**, u = **22,28**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreisbogen ist 15,7 cm lang. / Welche Rechnung ergibt den Umfang der Figur? _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 20 cm, 10 cm)_
+  - ☐ 20 cm + 10 cm + 20 cm + 31,4 cm
+  - ☑ 20 cm + 10 cm + 20 cm + 15,7 cm
+  - ☐ 20 cm + 10 cm + 20 cm + 10 cm + 15,7 cm
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Halbkreis. / Sein Rand besteht aus dem Kreisbogen und dem Durchmesser. / Rechne mit π ≈ 3,14. / Kreisbogen: 3,14 · 20 cm : 2 = ▢ cm / Umfang: Kreisbogen + 20 cm = ▢ cm _(Bild: Figur mit Maßen; Halbkreis; Maße 20 cm)_ Lösung: b = **31,4**, u = **51,4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Beet besteht aus einem Rechteck und einem Halbkreis. / Der Kreisbogen ist 6,28 m lang. / Wie lang ist der Rand vom ganzen Beet? _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 9 m, 4 m)_ Lösung: **28,28 m**. Typische Fehler: 32,28 (kreis-innere-linien), 22 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Tor einer Burg ist ein Rechteck mit einem Halbkreis. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 4 m, 6 m)_ 
+
+  | Stück vom Rand | Länge |
+  |---|---|
+  | Kreisbogen | **6,28** |
+  | drei Strecken zusammen | **16** |
+  | ganzer Rand | **22,28** |
+
+- `06` AFB I · _Argumentieren_ · Ali berechnet den Umfang der Figur. / Ali zählt die gestrichelte Linie mit. / Beurteile das. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 6 cm, 4 cm)_
+  - ☐ Richtig. / Jede Linie im Bild gehört zum Umfang.
+  - ☐ Falsch. / Zum Rand gehören nur die geraden Strecken.
+  - ☑ Falsch. / Die gestrichelte Linie liegt innen und gehört nicht zum Rand.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zum Umfang gehört nur der Rand außen. Bei einem Kreisteil rechnest du den Anteil vom Kreisumfang: Halbkreis die Hälfte, Viertelkreis ein Viertel. *Beispiel:* Viertelkreis mit r = 2 cm: Bogen = 2 · 3,14 · 2 cm : 4 = 3,14 cm. *Lösungsschritt:* Zähle zuerst die Stücke vom Rand: Wie viele Strecken, wie viele Bögen? Berechne dann jedes Stück.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Viertelkreis. / Berechne seinen Umfang. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viertelkreis; Maße 20 cm)_ Lösung: **71,4 cm**. Typische Fehler: 31,4 (kreis-radien-vergessen), 165,6 (halbkreis-ganz), 51,4 (kreis-radien-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Rechteck ist ein Halbkreis ausgeschnitten. / Berechne den Umfang der Figur. / Rechne mit π ≈ 3,14. / Kreisbogen: 3,14 · 4 cm : 2 = ▢ cm / drei Strecken: 8,5 cm + 4 cm + 8,5 cm = ▢ cm / u = ▢ cm _(Bild: Figur mit Maßen; Viereck und Loch Halbkreis; Maße 8,5 cm, 4 cm)_ Lösung: b = **6,28**, s = **21**, u = **27,28**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus einem Quadrat und einem Viertelkreis. / Berechne den Umfang. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Viertelkreis; Maße 20 cm, 20 cm)_ Lösung: **111,4 cm**. Typische Fehler: 131,4 (kreis-innere-linien), 205,6 (halbkreis-ganz), 80 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Rechteck ist ein Halbkreis ausgeschnitten. / Der Kreisbogen ist 31,4 cm lang. / Welche Rechnung ergibt den Umfang? _(Bild: Figur mit Maßen; Viereck und Loch Halbkreis; Maße 25 cm, 20 cm)_
+  - ☐ 25 cm + 20 cm + 25 cm + 20 cm − 31,4 cm
+  - ☐ 25 cm + 20 cm + 25 cm + 20 cm + 31,4 cm
+  - ☑ 25 cm + 20 cm + 25 cm + 31,4 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fenster ist ein Rechteck mit einem Halbkreis oben. / Das Fenster ist 4 m breit. / Das Rechteck ist 2,5 m hoch. / Wie lang ist der Rahmen außen herum? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 4 m, 2,5 m)_ Lösung: **15,28 m**. Typische Fehler: 19,28 (kreis-innere-linien), 21,56 (halbkreis-ganz), 9 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Halbkreis hat einen 15,7 cm langen Kreisbogen. / Wie lang ist sein Durchmesser? / Rechne mit π ≈ 3,14. / ganzer Kreis: u = 2 · 15,7 cm = ▢ cm / d = u : 3,14 = ▢ cm _(Bild: Figur mit Maßen; Halbkreis; Maße ?, 15,7 cm)_ Lösung: u = **31,4**, d = **10**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Rand in Strecken und Kreisbögen. Zwei Halbkreise mit gleichem Durchmesser ergeben zusammen einen ganzen Kreis. *Lösungsschritt:* Markiere den Rand außen. Linien im Inneren der Figur gehören nicht zum Umfang.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Tischplatte besteht aus einem Rechteck und zwei Halbkreisen. / Um die Platte kommt ein Kantenband. / Berechne die Länge des Bandes in Metern. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Halbkreis und Viereck und Halbkreis; Maße 160 cm, 100 cm)_ Lösung: **6,3 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 634,2 (einheit-verlangt), 8,3 (kreis-innere-linien), 4,8 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rundbogenfenster besteht aus einem Rechteck und einem Halbkreis. / Es ist 90 cm breit, das Rechteck ist 1,2 m hoch. / Berechne den Umfang in Metern. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 90 cm, 1,2 m)_ Lösung: **4,7 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 5,6 (kreis-innere-linien), 6,1 (halbkreis-ganz), 233,8 (einheit-verlangt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einer Ecke eines Quadrats ist ein Viertelkreis ausgeschnitten. / Berechne den Umfang der Figur. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Loch Viertelkreis; Maße 10 cm, 4 cm)_ Lösung: **38,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 46,3 (sach-schritt-vergessen), 57,1 (halbkreis-ganz), 32 (pi-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus einem großen Halbkreis und zwei kleinen Halbkreisen. / Berechne ihren Umfang. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Halbkreis und Halbkreis und Halbkreis; Maße 8 cm, 8 cm)_ Lösung: **50,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 25,1 (sach-schritt-vergessen), 66,3 (kreis-innere-linien), 100,5 (halbkreis-ganz).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Runde auf der Laufbahn ist 400 m lang. / Die Bahn besteht aus zwei Geraden von je 100 m und zwei Halbkreisen. / Berechne den Durchmesser der Halbkreise. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Halbkreis und Viereck und Halbkreis; Maße 100 m, ?)_ Lösung: **63,7 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 31,8 (radius-durchmesser), 127,3 (sach-schritt-vergessen), 95,5 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Die Innenbahn einer Laufbahn besteht aus zwei Geraden (je 84,4 m) und zwei Halbkreisen (r = 36,8 m). / Skizziere die Bahn und markiere den Rand. / Berechne die Länge einer Runde. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: u ≈ ▢ m Lösung: u = **400**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Umfang ist die Länge der Randlinie. Kreisbögen mit gleichem Radius darfst du zu einem ganzen Kreis zusammensetzen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Drei gleich große Dosen (r = 4 cm) stehen in einer Reihe und berühren sich. / Ein Band wird straff um alle drei gespannt. / Berechne die Länge des Bandes. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis und Kreis und Kreis; Maße 4 cm)_ Lösung: **57,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 75,4 (kreis-innere-linien), 73,1 (sach-schritt-vergessen), 44,6 (radius-durchmesser).
+- `02` AFB II · _Argumentieren_ · Die Figur besteht aus einem Rechteck und einem Halbkreis. / Lina rechnet für den Umfang: 2 · 11 + 2 · 4 + π · 4 : 2 ≈ 36,3 cm / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 11 cm, 4 cm)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 38,6 cm.
+  - ☐ Stimmt nicht. Richtig ist 26 cm.
+  - ☑ Stimmt nicht. Richtig ist 32,3 cm.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seitenlänge a. / An jede Seite wird außen ein Halbkreis gesetzt. / Welcher Term gibt den Umfang der ganzen Figur an? _(Bild: Figur mit Maßen; Viereck und Halbkreis und Halbkreis und Halbkreis und Halbkreis; Maße a)_
+  - ☐ 4 · π · a
+  - ☐ 2 · π · a + 4 · a
+  - ☐ π · a
+  - ☑ 2 · π · a
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Aus einem großen Halbkreis sind zwei kleine Halbkreise ausgeschnitten. / Berechne den Umfang der farbigen Figur. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Halbkreis und Loch Halbkreis und Loch Halbkreis; Maße 6 cm, 2 cm)_ Lösung: **25,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12,6 (sach-schritt-vergessen), 33,1 (kreis-innere-linien), 50,3 (halbkreis-ganz).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Von A nach B sind es 10 m Luftlinie. / Weg 1 führt über einen Halbkreis mit diesem Durchmesser. / Weg 2 führt über zwei gleich große kleine Halbkreise hintereinander. / Vergleiche die Wege.
+  - ☐ Weg 2 ist länger, denn er hat zwei Bögen.
+  - ☑ Beide Wege sind gleich lang: Jeder kleine Bogen ist halb so lang wie der große.
+  - ☐ Weg 2 ist kürzer, denn er bleibt näher an der Luftlinie.
+  - ☐ Weg 1 ist doppelt so lang wie Weg 2.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Aus jeder Ecke eines Quadrats (a = 10 cm) ist ein Viertelkreis mit r = 3 cm ausgeschnitten, wie im Bild. / Übertrage die Figur als Skizze und markiere den Rand. / Stelle einen Term für den Umfang auf und berechne ihn. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: u ≈ ▢ cm _(Bild: Figur mit Maßen; Viereck und Loch Viertelkreis und Loch Viertelkreis und Loch Viertelkreis und Loch Viertelkreis)_ Lösung: u = **34,8**
+
+## 9.6.4-Z2: Ich kann den Flächeninhalt von Figuren mit Kreisteilen durch Zerlegen und Ergänzen bestimmen und Anwendungsaufgaben lösen.
+
+Grundlage, die F übt: Eine Figur aus Rechteck und Halbkreis in zwei Teile zerlegen und die beiden Flächeninhalte addieren
+
+Baut auf: 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 9.6.4-Z1 (Ich kann den Umfang von Figuren mit Kreisteilen bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in Rechteck und Halbkreis. Berechne beide Flächen und zähle sie zusammen. *Beispiel:* Rechteck 6 cm und 4 cm: 6 · 4 = 24 cm². *Lösungsschritt:* Die gestrichelte Linie zeigt dir die Teile. Rechne zuerst jedes Teil für sich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus einem Rechteck und einem Halbkreis. / Der Halbkreis hat den Radius 4 cm. / Rechne mit π ≈ 3,14. / Rechteck: 11 · 8 = ▢ cm² / Halbkreis: 3,14 · 4 · 4 : 2 = ▢ cm² / A = ▢ cm² _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 11 cm, 8 cm)_ Lösung: R = **88**, H = **25,12**, A = **113,12**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Halbkreis ist 25,12 cm² groß. / Welche Rechnung ergibt den Flächeninhalt der ganzen Figur? _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 13 cm, 8 cm)_
+  - ☐ 13 cm + 8 cm + 25,12 cm²
+  - ☐ 13 cm · 8 cm + 50,24 cm²
+  - ☑ 13 cm · 8 cm + 25,12 cm²
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck ist 44 cm² groß. / Der Halbkreis ist 6,28 cm² groß. / Wie groß ist die ganze Figur? _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 11 cm, 4 cm)_ Lösung: **50,28 cm²**. Typische Fehler: 37,72 (sach-frage-verfehlt), 56,56 (halbkreis-ganz).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Du willst den Flächeninhalt der Figur berechnen. / In welche Teile zerlegst du sie? _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 6 cm, 8 cm)_
+  - ☐ in zwei Rechtecke
+  - ☑ in ein Rechteck und einen Halbkreis
+  - ☐ in ein Rechteck und einen ganzen Kreis
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur liegt auf dem Raster. / Ein Feld ist 1 cm breit. / Der Halbkreis ist 6,28 cm² groß. / Rechteck: ▢ cm · ▢ cm = ▢ cm² / ganze Figur: A = ▢ cm² _(Bild: Raster, 1 Feld = 1 cm²; Viereck und Halbkreis)_ Lösung: a = **6**, d = **4**, R = **24**, A = **30,28**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Beet besteht aus einem Rechteck und einem Halbkreis. / Der Halbkreis hat den Radius 1 m. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 7 m, 2 m)_ 
+
+  | Teil | Flächeninhalt |
+  |---|---|
+  | Rechteck | **14** |
+  | Halbkreis | **1,57** |
+  | ganzes Beet | **15,57** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Angesetzte Teile zählst du dazu. Ein Loch oder einen Ausschnitt ziehst du ab. *Beispiel:* Rechteck 10 cm und 5 cm mit rundem Loch (r = 1 cm): 50 cm² − 3,14 cm² = 46,86 cm². *Lösungsschritt:* Überlege zuerst: Welche Teile kommen dazu, welche fallen weg? Schreibe für jedes Teil eine Rechnung auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat ein rundes Loch. / Berechne den Flächeninhalt der farbigen Figur. / Rechne mit π ≈ 3,14. / Rechteck: 35 · 30 = ▢ cm² / Kreis: 3,14 · 10² = ▢ cm² / A = ▢ cm² _(Bild: Figur mit Maßen; Viereck und Loch Kreis; Maße 35 cm, 30 cm, 10 cm)_ Lösung: R = **1050**, K = **314**, A = **736**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Quadrat ist ein Viertelkreis ausgeschnitten. / Berechne den Flächeninhalt der farbigen Restfläche. / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Loch Viertelkreis; Maße 20 cm)_ Lösung: **86 cm²**. Typische Fehler: 314 (sach-frage-verfehlt), 714 (sach-frage-verfehlt), 400 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus einem Quadrat und einem Viertelkreis. / Berechne den Flächeninhalt. / Rechne mit π ≈ 3,14. / Quadrat: 10² = ▢ cm² / Viertelkreis: 3,14 · 10² : 4 = ▢ cm² / A = ▢ cm² _(Bild: Figur mit Maßen; Viereck und Viertelkreis; Maße 10 cm, 10 cm)_ Lösung: Q = **100**, V = **78,5**, A = **178,5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat ein rundes Loch. / Der Kreis ist 314 cm² groß. / Welche Rechnung ergibt den Flächeninhalt der farbigen Figur? _(Bild: Figur mit Maßen; Viereck und Loch Kreis; Maße 40 cm, 30 cm)_
+  - ☐ 40 cm · 30 cm
+  - ☐ 40 cm · 30 cm + 314 cm²
+  - ☑ 40 cm · 30 cm − 314 cm²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Mauer der Burg ist 6 m breit und 3,5 m hoch. / Das Tor ist ein Halbkreis mit dem Radius 2 m. / Wie groß ist die Mauerfläche ohne das Tor? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Viereck und Loch Halbkreis; Maße 6 m, 3,5 m)_ Lösung: **14,72 m²**. Typische Fehler: 27,28 (sach-frage-verfehlt), 8,44 (halbkreis-ganz), 21 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Figur besteht aus einem Quadrat und einem Halbkreis. / Die Figur ist 139,25 cm² groß. / Der Halbkreis ist 39,25 cm² groß. / Wie lang ist die Seite vom Quadrat? / Quadrat: 139,25 cm² − 39,25 cm² = ▢ cm² / a = ▢ cm _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße ?)_ Lösung: Q = **100**, a = **10**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in bekannte Teilflächen oder ergänze sie zu einer einfachen Figur und ziehe ab. Zwei gleiche Halbkreise sind zusammen ein Kreis. *Lösungsschritt:* Schreibe zuerst einen Plan auf: Welche Teilflächen addierst du, welche ziehst du ab? Rechne alle Längen in dieselbe Einheit um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rundbogenfenster besteht aus einem Rechteck und einem Halbkreis. / Es ist 120 cm breit, das Rechteck ist 1,8 m hoch. / Berechne die Glasfläche in Quadratmetern. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 120 cm, 1,8 m)_ Lösung: **2,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 3,3 (halbkreis-ganz), 4,4 (radius-durchmesser), 5870,9 (einheit-verlangt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Tischplatte besteht aus einem Rechteck und zwei Halbkreisen. / Berechne ihren Flächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Halbkreis und Viereck und Halbkreis; Maße 1,4 m, 0,6 m)_ Lösung: **1,1 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 2 (radius-durchmesser), 4,7 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem quadratischen Blech wird der größte mögliche Kreis ausgeschnitten. / Berechne den Flächeninhalt des Abfalls. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Loch Kreis; Maße 10 cm)_ Lösung: **21,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 78,5 (sach-frage-verfehlt), 214,2 (radius-durchmesser), 8,6 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Rechteck sind links und rechts zwei Halbkreise ausgeschnitten. / Berechne den Flächeninhalt der farbigen Figur. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Loch Halbkreis und Loch Halbkreis; Maße 12 cm, 6 cm)_ Lösung: **43,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 57,9 (sach-schritt-vergessen), 100,3 (sach-frage-verfehlt), 41,1 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiger Garten ist 18 m lang und 8 m breit. / In der Mitte steht ein runder Brunnen mit dem Durchmesser 4 m. / Der Rest wird Rasen. / Berechne die Rasenfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck und Loch Kreis; Maße 18 m, 8 m, 4 m)_ Lösung: **131,4 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 93,7 (radius-durchmesser), 156,6 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Sportplatz besteht aus einem Rechteck (90 m lang, 64 m breit) und zwei Halbkreisen an den kurzen Seiten. / Skizziere den Platz und zerlege ihn in Teilflächen. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: A ≈ ▢ m² Lösung: A = **8977**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Manche Flächen berechnest du nur als Differenz: Ergänze zu einer bekannten Figur und ziehe ab. Bleibt π stehen, ist das Ergebnis genau.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Quadrat (a = 6 cm) liegen zwei Viertelkreise um gegenüberliegende Ecken. / Ihre Bögen schließen eine Linse ein. / Berechne den Flächeninhalt der Linse. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Viereck; Maße 6 cm)_ Lösung: **20,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 56,5 (sach-schritt-vergessen), 7,7 (sach-frage-verfehlt), 10,3 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vier gleich große Kreise (r = 5 cm) berühren sich. / Ihre Mittelpunkte bilden ein Quadrat. / Berechne den Flächeninhalt der Lücke zwischen den Kreisen. / Runde auf eine Stelle nach dem Komma. _(Bild: Figur mit Maßen; Kreis und Kreis und Kreis und Kreis; Maße 5 cm)_ Lösung: **21,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 85,8 (sach-schritt-vergessen), 78,5 (sach-frage-verfehlt), 5,4 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Quadrat (a = 8 cm) wird der größte mögliche Kreis ausgeschnitten. / Gib den Flächeninhalt der Restfläche genau an. _(Bild: Figur mit Maßen; Viereck und Loch Kreis; Maße 8 cm)_
+  - ☐ (32 − 16π) cm²
+  - ☐ (64 − 8π) cm²
+  - ☐ (64 − 64π) cm²
+  - ☑ (64 − 16π) cm²
+- `04` AFB III · _Argumentieren_ · Die Figur besteht aus einem Rechteck und einem Halbkreis. / Mara rechnet für den Flächeninhalt: 8 · 9 + π · 4² ≈ 122,3 cm² / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Viereck und Halbkreis; Maße 8 cm, 9 cm)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 72 cm².
+  - ☑ Stimmt nicht. Richtig ist 97,1 cm².
+  - ☐ Stimmt nicht. Richtig ist 172,5 cm².
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Quadrat mit der Seitenlänge a liegt der größte mögliche Kreis. / Welchen Anteil der Quadratfläche bedeckt der Kreis? _(Bild: Figur mit Maßen; Kreis; Maße a)_
+  - ☐ Immer 3 : 4, also genau 75 %.
+  - ☑ Immer π : 4, also etwa 78,5 %.
+  - ☐ Immer π : 2, also mehr als die ganze Fläche.
+  - ☐ Das hängt von der Seitenlänge a ab.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Über den Seiten eines rechtwinkligen Dreiecks (Katheten 5 cm und 12 cm) stehen Halbkreise, wie im Bild. / Der rote Bogen ist der Halbkreis über der längsten Seite. / Die zwei Möndchen liegen außerhalb dieses Halbkreises. / Berechne den Flächeninhalt beider Möndchen zusammen und vergleiche mit dem Dreieck. / Kontrollwert: ▢ cm² _(Bild: Figur mit Maßen; Dreieck und Halbkreis und Halbkreis)_ Lösung: A = **30**
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -5288,14 +6030,18 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `par-schnitt-nur-x` | Gibt beim Schnittpunkt nur die x-Werte an, die beim Gleichsetzen herauskommen, oder nimmt den x-Wert auch als y-Wert. | Beim Gleichsetzen bekommst du nur x. Setze x in eine der beiden Gleichungen ein, dann hast du auch y. | Du gibst beim Schnittpunkt jetzt beide Koordinaten an. |
 | `par-schnitt-einer` | Gibt von zwei Schnittpunkten nur einen an, meist den, der im Bild zu sehen ist oder bei dem x positiv ist. | Eine quadratische Gleichung hat oft zwei Lösungen. Zu jeder Lösung gehört ein Schnittpunkt. | Du suchst jetzt alle Schnittpunkte. |
 | `par-spitze` | Zeichnet die Parabel mit einer Spitze im Scheitel wie ein V, also mit geraden Strecken statt eines Bogens. | Eine Parabel ist rund. Rechne mehrere Punkte aus, auch x = 2 und x = 3: Der Abstand nach oben wächst immer schneller (1, 4, 9). | Du zeichnest die Parabel jetzt als runden Bogen. |
+| `kreis-quadrat-doppelt` | Verdoppelt den Radius, statt ihn zu quadrieren (r² als 2 · r). | r² heißt r · r. Bei r = 5 cm ist r² = 25 cm², nicht 10 cm. | Du rechnest bei r² jetzt den Radius mal sich selbst. |
+| `kreis-pi-quadriert` | Quadriert das ganze Produkt π · r, statt nur den Radius zu quadrieren. | In A = π · r² steht die Hochzahl nur am Radius. Rechne zuerst r · r und nimm dann mit π mal. | Du quadrierst jetzt nur den Radius und nicht π. |
+| `kreis-anteil-vergessen` | Rechnet beim Kreisbogen oder Kreisausschnitt den ganzen Umfang oder die ganze Kreisfläche und lässt den Anteil weg. | Ein Kreisausschnitt ist nur ein Teil vom Kreis. Nimm den ganzen Kreis mit dem Anteil mal: Winkel durch 360°. | Du nimmst beim Kreisausschnitt jetzt nur den Anteil vom Kreis. |
+| `kreis-anteil-180` | Teilt den Mittelpunktswinkel durch 180° statt durch 360°. | Der ganze Kreis hat 360°. Der Anteil ist deshalb der Winkel durch 360°. | Du teilst den Winkel jetzt durch 360°. |
+| `kreis-radien-vergessen` | Nennt beim Umfang eines Kreisausschnitts nur die Bogenlänge und vergisst die beiden Radien. | Fahre den Rand mit dem Finger nach: Zum Bogen kommen noch zwei Radien dazu. | Du zählst beim Umfang eines Kreisausschnitts jetzt die zwei Radien mit. |
+| `kreisring-differenz` | Zieht beim Kreisring die Radien voneinander ab und quadriert dann, rechnet also π · (R − r)². | Rechne beide Kreisflächen einzeln aus und ziehe dann die kleine von der großen ab: A = π · R² − π · r². | Du ziehst beim Kreisring jetzt die Flächen voneinander ab, nicht die Radien. |
+| `kreis-wurzel-vergessen` | Teilt den Flächeninhalt durch π und nennt das Ergebnis schon den Radius (nennt r² statt r). | A : π ist erst r². Ziehe noch die Wurzel, dann hast du den Radius. | Du ziehst für den Radius am Ende jetzt noch die Wurzel. |
+| `kreis-u-durch-pi` | Hält den Umfang geteilt durch π für den Radius. | u : π ist der Durchmesser. Für den Radius teilst du noch durch 2. | Du weißt jetzt: Umfang durch π ist der Durchmesser. |
+| `kreis-innere-linien` | Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand. | Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf. | Du zählst beim Umfang jetzt nur den Rand außen. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.6.1-L1 Ich kann den Umfang, Radius und Durchmesser von Kreisen berechnen. Baut auf: nur Grundschulstoff
-- 9.6.2-L1 Ich kann die Formel zur Kreisflächenberechnung anwenden, umstellen und damit Sachaufgaben lösen. Baut auf: nur Grundschulstoff
-- 9.6.X1-L1 Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren. Baut auf: nur Grundschulstoff
-- 9.6.3-L1 Ich kann die Formel zur Flächenberechnung von Kreisausschnitten und die Formel zur Längenberechnung von Kreisbögen anwenden. Baut auf: nur Grundschulstoff
-- 9.6.4-L1 Ich kann Figuren in Teilflächen zerlegen und so Umfang und Flächeninhalt bestimmen und Anwendungsaufgaben lösen. Baut auf: nur Grundschulstoff
 - 9.7.1-L1 Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen. Baut auf: nur Grundschulstoff
 - 9.7.2-L1 Ich kann zur Berechnung des Oberflächeninhaltes eines Zylinders sein Netz zeichnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
 - 9.7.3-L1 Ich kann das Volumen eines Zylinders berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff

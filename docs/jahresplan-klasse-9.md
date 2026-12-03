@@ -95,6 +95,8 @@ Gebaut in Version 0.99 (ADR 0082): 15 Lernziele, zusammen 360 Aufgaben, 6 je Niv
 | 6.3 | Kreisausschnitt | Pflicht ab M | Ich kann die Formel zur Flächenberechnung von Kreisausschnitten und die Formel zur Längenberechnung von Kreisbögen anwenden. |
 | 6.4 | Zusammengesetzte Figuren |  | Ich kann Figuren in Teilflächen zerlegen und so Umfang und Flächeninhalt bestimmen und Anwendungsaufgaben lösen. |
 
+Gebaut in Version 0.100 (ADR 0083): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. 6.1 U1 Umfang aus Radius oder Durchmesser, U2 Radius und Durchmesser aus dem Umfang, Wege mit Umdrehungen; 6.2 K1 Flächeninhalt, K2 Radius aus dem Flächeninhalt und Kreisring; X1 N1 π näherungsweise bestimmen; 6.3 B1 Länge eines Kreisbogens, B2 Flächeninhalt und Umfang eines Kreisausschnitts; 6.4 Z1 Umfang, Z2 Flächeninhalt zusammengesetzter Figuren. 6.1, 6.2 und 6.4 sind Pflicht für alle, 6.3 ist Pflicht ab M, „Wir nähern uns π“ ist ein Abstecher. F und G rechnen ohne Taschenrechner mit π ≈ 3,14 und genauen Ergebnissen, F immer mit Bild. M und E rechnen mit der π-Taste und runden auf eine Stelle nach dem Komma; das Ergebnis mit 3,14 gilt auch. Vielfache von π gibt es nur auf E. Es heißt Kreisausschnitt, nie Kreissektor. 12 Heftaufgaben auf M und E.
+
 ## Kapitel 7: Zylinder. Pyramide
 
 | Nr. | Unterkapitel | Marke | Lernziel |

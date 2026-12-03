@@ -8,6 +8,8 @@
 // Bild: { einheit, raster?, b?, h?, skizze?, figuren: [{ n?, teile, umriss?, trenn?, nummern? }], hoehen?, masse?, pfeile?, punkte? }; Höhe mit winkel: false kommt ohne Zeichen für den rechten Winkel (wenn die Grundseite nicht gezeichnet ist)
 // Klasse 8, Kapitel 2 (ADR 0069): `achsen` macht aus dem Raster ein Koordinatensystem (Zahlen an beiden Achsen, keine Legende),
 // ein Maß mit linie: 'diagonale' zeichnet seine Strecke gestrichelt, ein Punkt mit ecke: true trägt seinen Namen außen an der Figur.
+// Klasse 9, Kapitel 6 (ADR 0083): `boegen: [{ m, r, von, bis, text?, frage? }]` hebt einen Kreisbogen farbig hervor,
+// `winkel: [{ m, von, bis, text?, frage?, r? }]` zeichnet den Mittelpunktswinkel mit kleinem Bogen und Größe.
 // Teil: { ecken, farbe?, stil? } oder Kreisteil { m, r, von?, bis?, farbe?, stil? }; stil 'geist' (nur gestrichelter Rand) oder 'loch' (weiß).
 import { s } from './dom.js';
 
@@ -100,8 +102,8 @@ function hoehenSeite(h, ziel) {
 const formName = (t) => (istKreisteil(t) ? (voll(t) ? 'Kreis' : t.bis - t.von === 180 ? 'Halbkreis' : t.bis - t.von === 90 ? 'Viertelkreis' : 'Kreisausschnitt') : { 3: 'Dreieck', 4: 'Viereck' }[t.ecken.length] ?? 'Vieleck');
 export function vieleckText(b) {
   const figur = (f) => `${f.n ? `${f.n}: ` : ''}${f.teile.filter((t) => t.stil !== 'geist').map((t) => `${t.stil === 'loch' ? 'Loch ' : ''}${formName(t)}`).join(' und ')}`;
-  const masse = [...(b.masse ?? []), ...(b.hoehen ?? [])].filter((h) => h.text || h.frage).map((x) => (x.frage ? '?' : x.text));
-  return `${b.achsen ? `Koordinatensystem, 1 Einheit = 1 ${b.einheit}` : b.raster ? `Raster, 1 Feld = 1 ${b.einheit}²` : 'Skizze, nicht maßstäblich'}; ${b.figuren.map(figur).join('; ')}${(b.hoehen ?? []).length ? '; Höhe gestrichelt mit rechtem Winkel' : ''}${masse.length ? `; Maße ${masse.join(', ')}` : ''}`;
+  const masse = [...(b.masse ?? []), ...(b.hoehen ?? []), ...(b.boegen ?? []), ...(b.winkel ?? [])].filter((h) => h.text || h.frage).map((x) => (x.frage ? '?' : x.text));
+  return `${b.achsen ? `Koordinatensystem, 1 Einheit = 1 ${b.einheit}` : b.raster ? `Raster, 1 Feld = 1 ${b.einheit}²` : b.skizze ? 'Skizze, nicht maßstäblich' : 'Figur mit Maßen'}; ${b.figuren.map(figur).join('; ')}${(b.hoehen ?? []).length ? '; Höhe gestrichelt mit rechtem Winkel' : ''}${masse.length ? `; Maße ${masse.join(', ')}` : ''}`;
 }
 
 export function vieleckBild(b) {
@@ -153,6 +155,21 @@ export function vieleckBild(b) {
     if (x.linie) svg.append(s('line', { x1: m.X(x.p[0]), y1: m.Y(x.p[1]), x2: m.X(x.q[0]), y2: m.Y(x.q[1]), class: x.linie === 'diagonale' ? 'diagonale' : 'radius' }));
     if (x.linie && !x.text && !x.frage) continue;
     svg.append(massText(b, m, x.linie ? { ...x, seite: x.seite ?? 1 } : x, zentrum));
+  }
+  // Klasse 9, Kapitel 6 (ADR 0083): hervorgehobener Kreisbogen mit Maß außen und Mittelpunktswinkel mit kleinem Bogen und Größe.
+  for (const k of b.boegen ?? []) {
+    svg.append(s('path', { d: `M${P(m, kreisPunkt(k.m, k.r, k.von))} ${bogen(m, k, k.von, k.bis)}`, class: 'kreisbogen' }));
+    if (k.text || k.frage) {
+      const w = rad((k.von + k.bis) / 2), text = k.frage ? '?' : k.text, d = k.r * m.u + 13 + text.length * 4.3 * Math.abs(Math.cos(w));
+      svg.append(s('text', { x: Z(m.X(k.m[0]) + d * Math.cos(w)), y: Z(m.Y(k.m[1]) - d * Math.sin(w) + 5), 'text-anchor': 'middle', class: `masszahl bogenmass${k.frage ? ' frage' : ''}` }, text));
+    }
+  }
+  for (const k of b.winkel ?? []) {
+    const rr = 24 / m.u, text = k.frage ? '?' : k.text, w = rad((k.von + k.bis) / 2);
+    svg.append(s('path', { d: `M${P(m, kreisPunkt(k.m, rr, k.von))} ${bogen(m, { r: rr, m: k.m }, k.von, k.bis)}`, class: 'winkelbogen' }));
+    // Die Größe steht im Winkelfeld; bei einem schmalen Winkel weiter außen, damit sie zwischen die Radien passt.
+    if (text) { const d = Math.max(42, Math.min(k.r ? k.r * m.u * 0.62 : 42, (text.length * 5.6 + 10) / Math.max(0.18, Math.sin(rad(Math.min(k.bis - k.von, 180) / 2)))));
+      svg.append(s('text', { x: Z(m.X(k.m[0]) + d * Math.cos(w)), y: Z(m.Y(k.m[1]) - d * Math.sin(w) + 5), 'text-anchor': 'middle', class: `masszahl winkelmass${k.frage ? ' frage' : ''}` }, text)); }
   }
   for (const [p, q] of b.pfeile ?? []) {
     const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, e = [(q[0] - p[0]) / l, (q[1] - p[1]) / l], X = m.X(q[0]), Y = m.Y(q[1]);

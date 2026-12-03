@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.100 vom 03.12.2026
+
+### Schüler
+
+- Klasse 9 hat ein neues Kapitel: Kreis. Du berechnest den Umfang und den Flächeninhalt von Kreisen und findest den Radius, wenn du den Umfang oder den Flächeninhalt kennst.
+- Du rechnest mit Kreisbögen und Kreisausschnitten und mit Figuren, die aus Rechtecken und Kreisteilen zusammengesetzt sind, zum Beispiel einer Laufbahn oder einem Rundbogenfenster.
+- Im Abstecher „Wir nähern uns π“ findest du selbst heraus, wie groß π ungefähr ist.
+
+### Lehrkraft
+
+- Klasse 9 Kapitel 6 „Kreis“ mit 9 Lernzielen und 216 Aufgaben (ADR 0083). 6.1, 6.2 und 6.4 sind Pflicht für alle, 6.3 Kreisausschnitt ist Pflicht ab M, „Wir nähern uns π“ ist ein Abstecher.
+- F und G rechnen ohne Taschenrechner mit π ≈ 3,14 und genauen Ergebnissen, F immer mit Bild. M und E rechnen mit der π-Taste und runden auf eine Stelle nach dem Komma (Band „Taschenrechner erlaubt“); wer mit 3,14 rechnet, bekommt das Ergebnis auch als richtig. Vielfache von π gibt es nur auf E.
+- Es heißt durchgehend Kreisausschnitt. Auf F steht „Winkel am Mittelpunkt“, ab G „Mittelpunktswinkel“, ab M „Bogenlänge“.
+- Neue Bilder: farbiger Kreisbogen und Winkelbogen am Mittelpunkt, alle Bilder maßstäblich.
+- 12 Heftaufgaben auf M und E, jede mit Kontrollwert. 9 neue Fehlvorstellungen zum Kreis.
+
 ## 0.99 vom 03.12.2026
 
 ### Schüler
