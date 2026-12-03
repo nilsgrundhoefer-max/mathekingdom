@@ -647,6 +647,15 @@ const KIND = {
   'kreis-wurzel-vergessen': 'Du ziehst für den Radius am Ende jetzt noch die Wurzel.',
   'kreis-u-durch-pi': 'Du weißt jetzt: Umfang durch π ist der Durchmesser.',
   'kreis-innere-linien': 'Du zählst beim Umfang jetzt nur den Rand außen.',
+  'zyl-eine-grundflaeche': 'Du nimmst beim Zylinder jetzt beide Grundflächen.',
+  'zyl-r-nicht-quadriert': 'Du nimmst für die Grundfläche jetzt r · r.',
+  'zyl-mantel-durchmesser': 'Du machst das Mantelrechteck jetzt so lang wie den Umfang.',
+  'pyr-drittel-vergessen': 'Du teilst beim Volumen der Pyramide jetzt durch 3.',
+  'pyr-seitenhoehe-im-volumen': 'Du nimmst für das Volumen jetzt die Körperhöhe.',
+  'pyr-koerperhoehe-im-mantel': 'Du nimmst für die Seitendreiecke jetzt die Seitenhöhe.',
+  'pyr-dreieck-ganz': 'Du teilst beim Seitendreieck jetzt durch 2.',
+  'pyr-ein-dreieck': 'Du nimmst jetzt alle Seitendreiecke.',
+  'schraegbild-ellipse-kreis': 'Du zeichnest den Kreis im Schrägbild jetzt als Ellipse.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1154,6 +1163,18 @@ export const fehlvorstellungen = {
   'kreis-wurzel-vergessen': fv('Teilt den Flächeninhalt durch π und nennt das Ergebnis schon den Radius (nennt r² statt r).', 'A : π ist erst r². Ziehe noch die Wurzel, dann hast du den Radius.'),
   'kreis-u-durch-pi': fv('Hält den Umfang geteilt durch π für den Radius.', 'u : π ist der Durchmesser. Für den Radius teilst du noch durch 2.'),
   'kreis-innere-linien': fv('Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand.', 'Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf.'),
+  // Klasse 9, Kapitel 7 „Zylinder. Pyramide“ (ADR 0084). Dazu aus früheren Kapiteln: radius-durchmesser, pi-vergessen, umfang-flaeche-verwechselt,
+  // halbkreis-ganz, klebeflaeche-mitgezaehlt, liter-nicht-dm3, volumen-oberflaeche-verwechselt, tiefe-nicht-verkuerzt, verdeckte-kante-durchgezogen,
+  // pyth-ganze-grundseite, kreis-wurzel-vergessen, sach-schritt-vergessen, einheit-verlangt, runden-abschneiden.
+  'zyl-eine-grundflaeche': fv('Nimmt beim Oberflächeninhalt des Zylinders nur eine Grundfläche (O = G + M).', 'Ein Zylinder hat zwei Kreise, oben und unten. O = 2 · G + M.'),
+  'zyl-r-nicht-quadriert': fv('Rechnet für die Grundfläche π · r statt π · r² oder nimmt 2 · π · r · h_K als Volumen.', 'Die Grundfläche ist ein Kreis: G = π · r · r. Das Volumen ist G · h_K.'),
+  'zyl-mantel-durchmesser': fv('Nimmt als Länge des Mantelrechtecks den Durchmesser oder den Radius statt des Umfangs.', 'Rolle den Mantel um den Kreis: Das Rechteck reicht einmal ganz herum. Es ist so lang wie der Umfang u = π · d.'),
+  'pyr-drittel-vergessen': fv('Rechnet beim Volumen der Pyramide G · h_K wie beim Prisma und teilt nicht durch 3.', 'Dreimal die Pyramide füllt das Prisma mit gleicher Grundfläche und Körperhöhe. V = 1⁄3 · G · h_K.'),
+  'pyr-seitenhoehe-im-volumen': fv('Nimmt beim Volumen der Pyramide die Seitenhöhe h_s statt der Körperhöhe h_K.', 'Das Volumen braucht den Abstand der Spitze von der Grundfläche, also h_K. Die Seitenhöhe liegt schräg auf dem Seitendreieck.'),
+  'pyr-koerperhoehe-im-mantel': fv('Nimmt für den Flächeninhalt eines Seitendreiecks die Körperhöhe h_K statt der Seitenhöhe h_s.', 'Ein Seitendreieck hat seine eigene Höhe, die Seitenhöhe h_s. Sie ist länger als die Körperhöhe.'),
+  'pyr-dreieck-ganz': fv('Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2.', 'Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2.'),
+  'pyr-ein-dreieck': fv('Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle.', 'Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon.'),
+  'schraegbild-ellipse-kreis': fv('Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse.', 'Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

@@ -663,3 +663,23 @@ Nachweise in 9.6 (`tools/pruefe-kreis9.mjs`; auf F und G rechnet der Prüfer mit
 | `paare`, `aussagen`, `frei` | Paare mit Größen werden nachgerechnet; allgemeine Aussagen nur mit `frei` und `grund`. Diese Aufgaben wurden von Hand gegengelesen. |
 
 Regeln, die die Prüfung in 9.6 erzwingt: Jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; auf F und G nennt jede Rechenaufgabe π ≈ 3,14, hat keine π-Taste, keinen Taschenrechner, und die Lösungen haben höchstens zwei Stellen nach dem Komma; `toleranz` und der Auftrag „Runde …“ gehören zusammen und stehen nur mit `taschenrechner`; das Ergebnis mit 3,14 gilt (über die Toleranz oder über `auch`), `auch` steht nie unnötig; kein typischer Fehler ist negativ, gleich der Lösung oder in ihrer Toleranz; „Kreisring“, „Mittelpunktswinkel“, „Kreisteil“, „Loch“, „Näherungswert“ und „Umdrehung“ ab G, auf F „Winkel am Mittelpunkt“; „Bogenlänge“, „Teilfläche“, „einbeschrieben“, „umbeschrieben“ und „irrational“ ab M; Vielfache von π nur auf E; nie „Kreissektor“, „Sektor“ oder „Tortenstück“; Minus als „−“; Heftaufgaben nur auf M und E, mit Kontrollwert als Lücke; jede Gleichung im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben (Fehlersuche); im Bild stimmt jedes Maß, jeder Winkel und jede Bogenlänge mit der Zeichnung, der Umriss liegt auf dem Rand der Teile und ist so lang wie der abgetastete Rand, die Figur berührt den Rasterrand nicht.
+
+## Klasse 9 Kapitel 7: Zylinder. Pyramide (ADR 0084)
+
+| Feld | Inhalt |
+|---|---|
+| `bild` (Form `bau`) | `{ art: "koerper", form: "bau", teile, masse?, namen?, deckel?, verdeckt? }`: ein Körper aus Teilen. Ein Teil ist ein Zylinder `{ form: "zylinder", m: [x, y], z, r, h, innen?, loch? }` (`innen` macht ein Rohr, `loch` eine verdeckte Bohrung), ein Quader `{ form: "quader", x, y, z, a, b, c }` oder eine Pyramide `{ form: "pyramide", grund, z, h, spitze?, innen? }` (`innen`: von oben ausgefräst). Maße `{ von: [x, y, z], bis: [x, y, z], t, linie?, frage? }` liegen im Raum, `namen` beschriften Teile. Mit einem Zylinder wird von vorn oben gezeichnet, sonst im Schrägbild. `deckel: "kreis"` und `verdeckt` erzeugen Fehlerbilder. |
+| `bild` (Form `pyramide`) | Wie in 9.4, jetzt mit beliebiger Grundfläche `grund` (Quadrat, Rechteck, Dreieck, Sechseck), `spitze` (außermittig nur als Fehlerbild), `tiefe: 1` (Fehlerbild ohne Verkürzung) und `verdeckt`. |
+| `bild` (Art `netz`) | Wie in 6.3; das Netz eines Zylinders hat zwei `kreise` und ein Rechteck, so lang wie der Umfang (Maßstab `massstab`). |
+| `taschenrechner`, `toleranz`, `auch` | Wie in 9.6. |
+
+Nachweise in 9.7 (`tools/pruefe-zylinder9.mjs`; auf F und G rechnet der Prüfer mit π = 3,14, auf M und E mit dem genauen π und rundet selbst):
+
+| Art | Bedeutung |
+|---|---|
+| `zylinder` | Eine Größe am Zylinder: `was` ist `u`, `G`, `M`, `O`, `V`, `h-aus-M`, `h-aus-O`, `h-aus-V`, `r-aus-u`, `d-aus-u`, `G-aus-u` oder `r-aus-V`; dazu `r` oder `d`, `h`, `innen` (Rohr), `u`, `M`, `O`, `V`, optional `mal` (zum Beispiel 0,001 für Liter). Mit `luecke` gilt er für eine Lücke. |
+| `pyramide` | Eine Größe an der Pyramide: `was` ist `G`, `M`, `O`, `V`, `hs`, `hK`, `s`, `hs-aus-M`, `hs-aus-O`, `a-aus-M`, `a-aus-V`, `hK-aus-V` oder `G-aus-V`; `grund` ist `quadrat`, `rechteck`, `dreieck` (mit `hg`) oder `sechseck`, dazu `a`, `b`, `hK`, `hs`, `hsA`, `hsB`, `seite`, `G`, `M`, `O`, `V`. |
+| `koerper` | Volumen (`was: "V"`) oder Oberflächeninhalt (`was: "O"`) des Baus im Bild, aus den Teilen: Klebeflächen zählen nicht, Bohrungen und ausgefräste Pyramiden werden abgezogen und ihre Wände addiert; `ohneBoden` lässt die Standfläche weg. |
+| `wert`, `rechnung`, `urteil`, `paare`, `aussagen`, `frei` | Wie in 9.6. |
+
+Regeln, die die Prüfung in 9.7 erzwingt: Jede Aufgabe auf F hat ein Bild (oder Bildkarten) und keinen Anforderungsbereich III; auf G haben mindestens drei Aufgaben je Lernziel ein Bild; auf F und G nennt jede Rechenaufgabe mit π „Rechne mit π ≈ 3,14.“ oder 3,14 in der Rechnung, ohne Taschenrechner und ohne Runden; `toleranz` und „Runde …“ gehören zusammen und stehen nur mit `taschenrechner`; nie „Mantelfläche“, „Kegel“ oder „Kugel“; „Seitenkante“ erst ab M; Heftaufgaben genau in S1, S2, O1, P1 auf G und M und in K1, K2 auf M und E, jede mit Kontrollwert; im Bild stimmt jedes Maß mit der Zeichnung (beim Bau im Raum gemessen), das Mantelrechteck im Netz ist so lang wie der Umfang des Kreises, ein einzelner Zylinder und eine quadratische Pyramide passen zu den Zahlen ihres Nachweises; auch die Bilder der Bildkarten werden gemessen; auf F und G haben die Lösungen höchstens zwei Stellen nach dem Komma; Minus als „−“; jede Gleichung im Auftrag, in Hilfen und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben.

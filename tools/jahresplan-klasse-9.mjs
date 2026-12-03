@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081), Kapitel 5 (ADR 0082) und Kapitel 6 (ADR 0083). Die Kapitel 7 und 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081), Kapitel 5 (ADR 0082), Kapitel 6 (ADR 0083) und Kapitel 7 (ADR 0084). Kapitel 8 hat vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -164,12 +164,31 @@ const roh = [
     }),
   ]],
   ['Zylinder. Pyramide', [
-    uk(1, 'Zylinder und Pyramide im Schrägbild', ['Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen.']),
-    uk(2, 'Zylinder. Oberflächeninhalt', ['Ich kann zur Berechnung des Oberflächeninhaltes eines Zylinders sein Netz zeichnen und fehlende Größen durch Formelumstellung bestimmen.']),
-    uk(3, 'Zylinder. Volumen', ['Ich kann das Volumen eines Zylinders berechnen und fehlende Größen durch Formelumstellung bestimmen.']),
-    uk(4, 'Pyramide. Oberflächeninhalt', ['Ich kann den Oberflächeninhalt von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen.']),
-    uk(5, 'Pyramide. Volumen', ['Ich kann das Volumen von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen.']),
-    uk(6, 'Zusammengesetzte Körper', ['Ich kann Teilkörper zusammengesetzter Figuren benennen und die Oberfläche und das Volumen berechnen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0084). Alle Unterkapitel sind Pflicht für alle. Die Kürzel meiden F, G, M und E.
+    uk(1, 'Zylinder und Pyramide im Schrägbild', {
+      S1: 'Ich kann das Schrägbild eines Zylinders lesen, prüfen und zeichnen.',
+      S2: 'Ich kann das Schrägbild einer Pyramide lesen, prüfen und zeichnen.',
+    }),
+    uk(2, 'Zylinder. Oberflächeninhalt', {
+      O1: 'Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.',
+      O2: 'Ich kann aus dem Mantel oder dem Oberflächeninhalt eines Zylinders fehlende Größen berechnen und Sachaufgaben lösen.',
+    }),
+    uk(3, 'Zylinder. Volumen', {
+      V1: 'Ich kann das Volumen eines Zylinders berechnen.',
+      V2: 'Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.',
+    }),
+    uk(4, 'Pyramide. Oberflächeninhalt', {
+      P1: 'Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.',
+      P2: 'Ich kann die Seitenhöhe einer Pyramide berechnen und aus dem Mantel fehlende Größen bestimmen.',
+    }),
+    uk(5, 'Pyramide. Volumen', {
+      R1: 'Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.',
+      R2: 'Ich kann aus dem Volumen einer Pyramide fehlende Größen berechnen und Pyramiden mit Prismen vergleichen.',
+    }),
+    uk(6, 'Zusammengesetzte Körper', {
+      K1: 'Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen.',
+      K2: 'Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen.',
+    }),
   ]],
   ['Zufall und Wahrscheinlichkeit', [
     // Das EXTRA „Zufallsexperimente am Computer“ entfällt (ADR 0078).
@@ -221,6 +240,12 @@ const heft = {
   '9.6.X1': 'Lege eine Tabelle an mit den Spalten Gegenstand, Umfang, Durchmesser und Umfang : Durchmesser. Miss mit Faden und Lineal.',
   '9.6.3': 'Schreibe zuerst den Anteil auf: Mittelpunktswinkel durch 360°. Rechne dann den ganzen Kreis aus und nimm ihn mit dem Anteil mal.',
   '9.6.4': 'Skizziere die Figur und zerlege sie mit gestrichelten Linien. Gib jedem Teil eine Nummer und rechne jedes Teil in einer eigenen Zeile.',
+  '9.7.1': 'Zeichne die Grundfläche zuerst. Beim Zylinder ist sie eine Ellipse, halb so hoch wie breit; die Kanten, die man nicht sieht, zeichnest du gestrichelt.',
+  '9.7.2': 'Zeichne das Netz als Skizze: ein Rechteck und zwei Kreise. Schreibe an das Rechteck, dass es so lang ist wie der Umfang der Grundfläche.',
+  '9.7.3': 'Schreibe zuerst die Formel V = G · h_K auf. Rechne G als eigene Zeile aus und setze das Ergebnis dann ein.',
+  '9.7.4': 'Skizziere ein Seitendreieck mit der Seitenhöhe h_s. Rechne zuerst ein Dreieck aus und nimm es dann mit der Zahl der Dreiecke mal.',
+  '9.7.5': 'Schreibe V = 1⁄3 · G · h_K auf. Prüfe vor dem Einsetzen, ob die Körperhöhe h_K gegeben ist oder nur die Seitenhöhe h_s.',
+  '9.7.6': 'Skizziere den Körper und gib jedem Teilkörper eine Nummer. Rechne jeden Teil in einer eigenen Zeile und streiche die Klebeflächen durch.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -547,6 +572,70 @@ const wortspeicher = {
     w('Loch', 'G', 'Eine ausgeschnittene Fläche in einer Figur. Ihren Flächeninhalt ziehst du ab.'),
     w('Teilfläche', 'M', 'Eine der Flächen, in die eine Figur zerlegt wird.'),
   ],
+  // Kapitel 7 (ADR 0084): „Mantel“ (nie „Mantelfläche“) und „Körperhöhe h_K“ für Zylinder und Pyramide, „Seitenhöhe h_s“ ab F mit Bild,
+  // „Grundkante“ auf allen Stufen, „Seitenkante“ ab M.
+  '9.7.1': [
+    w('Zylinder', 'F', 'Ein Körper mit zwei gleichen Kreisen als Grundflächen und einer gewölbten Fläche dazwischen, wie eine Dose.'),
+    w('Pyramide', 'F', 'Ein Körper mit einem Vieleck als Grundfläche und Dreiecken als Seitenflächen, die sich in der Spitze treffen.'),
+    w('Schrägbild', 'F', 'Eine Zeichnung, in der man einen Körper räumlich sieht. Was hinten liegt, ist gestrichelt.'),
+    w('Ellipse', 'F', 'Ein gestauchter Kreis. So sieht ein Kreis aus, wenn man schräg von oben auf ihn blickt.'),
+    w('Spitze', 'F', 'Die Ecke der Pyramide, in der sich alle Seitendreiecke treffen.'),
+    w('Grundkante', 'F', 'Eine Kante der Grundfläche.'),
+    w('verdeckt', 'F', 'Von vorn nicht zu sehen. Verdeckte Kanten sind im Schrägbild gestrichelt.'),
+    w('wahre Länge', 'F', 'Die Länge, die eine Strecke am echten Körper hat. Im Schrägbild haben Breiten und Höhen ihre wahre Länge.'),
+    w('Verkürzung', 'G', 'Im Schrägbild werden Strecken nach hinten halb so lang gezeichnet.'),
+    w('Seitenkante', 'M', 'Eine Kante der Pyramide von einer Ecke der Grundfläche zur Spitze.'),
+  ],
+  '9.7.2': [
+    w('Netz', 'F', 'Alle Flächen eines Körpers, aufgeklappt und flach nebeneinander.'),
+    w('Mantel', 'F', 'Die gewölbte Fläche des Zylinders. Abgewickelt ist sie ein Rechteck, so lang wie der Umfang der Grundfläche.'),
+    w('Grundfläche', 'F', 'Einer der beiden Kreise des Zylinders. G ist ihr Flächeninhalt.'),
+    w('Oberflächeninhalt', 'F', 'Alle Flächen außen zusammen: O = 2 · G + M.'),
+    w('Körperhöhe', 'F', 'Der Abstand der beiden Grundflächen des Zylinders, geschrieben h_K.'),
+    w('Radius', 'F', 'Die Strecke vom Mittelpunkt bis zum Rand des Kreises.'),
+    w('Durchmesser', 'F', 'Die Strecke quer durch den Kreis über den Mittelpunkt, doppelt so lang wie der Radius.'),
+    w('Kontrollwert', 'G', 'Ein Wert, mit dem du deine Zeichnung im Heft überprüfst.'),
+    w('umstellen', 'M', 'Eine Formel so umformen, dass die gesuchte Größe allein auf einer Seite steht.'),
+  ],
+  '9.7.3': [
+    w('Volumen', 'F', 'Wie viel in einen Körper hineinpasst. Es wird in cm³ oder in Litern gemessen.'),
+    w('Grundfläche', 'F', 'Einer der beiden Kreise des Zylinders. G ist ihr Flächeninhalt.'),
+    w('Körperhöhe', 'F', 'Der Abstand der beiden Grundflächen des Zylinders, geschrieben h_K.'),
+    w('Liter', 'F', 'Ein Hohlmaß: 1 ℓ ist 1 dm³, ein Würfel mit 10 cm Kante.'),
+    w('Milliliter', 'G', 'Ein Tausendstel Liter: 1 ml ist 1 cm³.'),
+    w('Fassungsvermögen', 'M', 'Wie viel in einen Behälter hineinpasst, meist in Litern.'),
+    w('gerundet', 'M', 'Durch eine einfachere Zahl in der Nähe ersetzt, zum Beispiel 141,37 durch 141,4.'),
+  ],
+  '9.7.4': [
+    w('Seitenfläche', 'F', 'Eines der Dreiecke der Pyramide, die sich in der Spitze treffen.'),
+    w('Seitenhöhe', 'F', 'Die Höhe eines Seitendreiecks, von der Spitze senkrecht zur Grundkante, geschrieben h_s.'),
+    w('Mantel', 'F', 'Alle Seitendreiecke der Pyramide zusammen.'),
+    w('Oberflächeninhalt', 'F', 'Grundfläche und Mantel zusammen: O = G + M.'),
+    w('Grundkante', 'F', 'Eine Kante der Grundfläche, oft a genannt.'),
+    w('Körperhöhe', 'F', 'Der Abstand der Spitze von der Grundfläche, geschrieben h_K.'),
+    w('Hypotenuse', 'F', 'Die längste Seite im rechtwinkligen Dreieck. Im Dreieck aus h_K, a : 2 und h_s ist es h_s.'),
+    w('Kontrollwert', 'G', 'Ein Wert, mit dem du deine Zeichnung im Heft überprüfst.'),
+    w('Seitenkante', 'M', 'Eine Kante der Pyramide von einer Ecke der Grundfläche zur Spitze.'),
+    w('regelmäßig', 'E', 'Alle Seiten der Grundfläche sind gleich lang und alle Winkel gleich groß, wie beim Sechseck aus sechs gleichseitigen Dreiecken.'),
+  ],
+  '9.7.5': [
+    w('Volumen', 'F', 'Wie viel in einen Körper hineinpasst.'),
+    w('Körperhöhe', 'F', 'Der Abstand der Spitze von der Grundfläche, geschrieben h_K.'),
+    w('Drittel', 'F', 'Ein Teil von drei gleich großen Teilen. Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und Höhe.'),
+    w('Prisma', 'F', 'Ein Körper mit zwei gleichen Vielecken als Grundflächen, zum Beispiel ein Quader.'),
+    w('umfüllen', 'F', 'Den Inhalt von einem Gefäß in ein anderes schütten.'),
+    w('Seitenhöhe', 'G', 'Die Höhe eines Seitendreiecks. Für das Volumen brauchst du sie nicht, sondern die Körperhöhe.'),
+    w('Dreieckshöhe', 'M', 'Die Höhe des Dreiecks, das bei einer dreieckigen Pyramide die Grundfläche ist, geschrieben h_g.'),
+  ],
+  '9.7.6': [
+    w('zusammengesetzter Körper', 'F', 'Ein Körper aus mehreren einfachen Körpern, zum Beispiel ein Turm aus Würfel und Pyramide.'),
+    w('Teilkörper', 'F', 'Einer der einfachen Körper, aus denen ein zusammengesetzter Körper besteht.'),
+    w('zerlegen', 'F', 'Einen Körper in einfache Teile aufteilen.'),
+    w('Klebefläche', 'F', 'Die Fläche, an der zwei Teilkörper aneinanderstoßen. Sie liegt innen und gehört nicht zur Oberfläche.'),
+    w('Bohrung', 'G', 'Ein runder Kanal, der durch einen Körper hindurchgeht. Er ist innen hohl.'),
+    w('ausgehöhlt', 'M', 'Aus dem Körper ist ein Teil herausgenommen, zum Beispiel eine Bohrung in einem Rohr.'),
+    w('Kreisring', 'M', 'Die Fläche zwischen zwei Kreisen mit demselben Mittelpunkt, wie bei einem Rohr von oben.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -626,6 +715,19 @@ const merkzettel = {
   '9.6.3-B2': { regel: 'Ein Kreisausschnitt ist ein Anteil von der Kreisfläche. Der Anteil ist der Mittelpunktswinkel durch 360°: Aₛ = π · r² · α : 360°.', beispiel: 'r = 10 cm, α = 90°\nA = 314 cm²\nAₛ = 314 cm² : 4 = 78,5 cm²' },
   '9.6.4-Z1': { regel: 'Der Umfang ist der Rand außen herum. Linien im Inneren der Figur zählen nicht mit.', beispiel: 'Rechteck 10 cm · 4 cm mit Halbkreis an der langen Seite\nHalbkreisbogen: 31,4 cm : 2 = 15,7 cm\nu = 10 cm + 4 cm + 4 cm + 15,7 cm = 33,7 cm' },
   '9.6.4-Z2': { regel: 'Zerlege die Figur in einfache Teile und addiere die Flächeninhalte. Ein Loch oder einen Ausschnitt ziehst du ab.', beispiel: 'Quadrat 20 cm · 20 cm mit Kreisloch, r = 10 cm\n400 cm² − 314 cm² = 86 cm²' },
+  // Kapitel 7 (ADR 0084)
+  '9.7.1-S1': { regel: 'Im Schrägbild ist die Grundfläche des Zylinders eine Ellipse, so breit wie der Durchmesser und halb so hoch. Die hintere Hälfte der unteren Ellipse ist verdeckt und gestrichelt.', beispiel: 'd = 6 cm\nEllipse 6 cm breit und 3 cm hoch\nKörperhöhe senkrecht nach oben' },
+  '9.7.1-S2': { regel: 'Zeichne zuerst die Grundfläche im Schrägbild und ihren Mittelpunkt. Die Spitze liegt senkrecht über dem Mittelpunkt, so hoch wie die Körperhöhe.', beispiel: 'a = 4 cm, h_K = 5 cm\nKanten nach hinten: 2 cm, schräg\nSpitze 5 cm über dem Mittelpunkt' },
+  '9.7.2-O1': { regel: 'Der Mantel ist abgewickelt ein Rechteck: so lang wie der Umfang u und so breit wie die Körperhöhe. O = 2 · G + M.', beispiel: 'r = 10 cm, h_K = 5 cm\nM = 62,8 cm · 5 cm = 314 cm²\nO = 2 · 314 cm² + 314 cm² = 942 cm²' },
+  '9.7.2-O2': { regel: 'Aus dem Mantel bekommst du die Körperhöhe: h_K = M : u. Ziehe vom Oberflächeninhalt zuerst die zwei Grundflächen ab, dann bleibt der Mantel.', beispiel: 'M = 314 cm², u = 62,8 cm\nh_K = 314 cm² : 62,8 cm = 5 cm' },
+  '9.7.3-V1': { regel: 'Das Volumen ist Grundfläche mal Körperhöhe: V = G · h_K = π · r² · h_K.', beispiel: 'r = 10 cm, h_K = 5 cm\nG = 3,14 · 100 cm² = 314 cm²\nV = 314 cm² · 5 cm = 1570 cm³' },
+  '9.7.3-V2': { regel: 'Aus dem Volumen bekommst du die Körperhöhe: h_K = V : G. 1 dm³ ist 1 Liter, 1 cm³ ist 1 Milliliter.', beispiel: 'V = 1570 cm³, G = 314 cm²\nh_K = 1570 cm³ : 314 cm² = 5 cm\n1570 cm³ sind 1,57 ℓ' },
+  '9.7.4-P1': { regel: 'Der Mantel besteht aus allen Seitendreiecken, jedes mit Grundkante mal Seitenhöhe durch 2. Es gilt O = G + M.', beispiel: 'quadratisch, a = 6 cm, h_s = 5 cm\nein Dreieck: 6 cm · 5 cm : 2 = 15 cm²\nO = 36 cm² + 4 · 15 cm² = 96 cm²' },
+  '9.7.4-P2': { regel: 'Körperhöhe, halbe Grundkante und Seitenhöhe bilden ein rechtwinkliges Dreieck: h_s² = h_K² + (a : 2)².', beispiel: 'a = 6 cm, h_K = 4 cm\nh_s² = 16 + 9 = 25\nh_s = 5 cm' },
+  '9.7.5-R1': { regel: 'Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und Körperhöhe: V = 1⁄3 · G · h_K.', beispiel: 'G = 36 cm², h_K = 5 cm\nV = 36 cm² · 5 cm : 3 = 60 cm³' },
+  '9.7.5-R2': { regel: 'Aus dem Volumen bekommst du die Körperhöhe: h_K = 3 · V : G. Für das Volumen brauchst du die Körperhöhe, nicht die Seitenhöhe.', beispiel: 'V = 60 cm³, G = 36 cm²\nh_K = 3 · 60 cm³ : 36 cm² = 5 cm' },
+  '9.7.6-K1': { regel: 'Zerlege den Körper in Teilkörper und addiere ihre Volumen. Was herausgebohrt oder ausgefräst ist, ziehst du ab.', beispiel: 'Würfel 4 cm mit Pyramide obendrauf, h_K = 3 cm\n64 cm³ + 16 cm² · 3 cm : 3 = 80 cm³' },
+  '9.7.6-K2': { regel: 'Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teilkörper aneinanderstoßen, fällt die Klebefläche bei beiden weg.', beispiel: 'zwei Würfel 2 cm übereinander\n2 · 24 cm² − 2 · 4 cm² = 40 cm²' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -704,6 +806,19 @@ const voraussetzungen = {
   '9.6.3-B2': ['9.6.2-K1', '9.6.3-B1'],
   '9.6.4-Z1': ['9.6.1-U1', '8.2.5-V1'],
   '9.6.4-Z2': ['9.6.2-K1', '9.6.4-Z1'],
+  // Kapitel 7 (ADR 0084)
+  '9.7.1-S1': ['6.3.6-R1', '8.6.4-S1'],
+  '9.7.1-S2': ['6.3.5-Y1', '8.6.4-S1'],
+  '9.7.2-O1': ['9.6.1-U1', '9.6.2-K1', '8.6.3-O1'],
+  '9.7.2-O2': ['9.7.2-O1', '8.6.3-O2'],
+  '9.7.3-V1': ['9.6.2-K1', '8.6.5-V1'],
+  '9.7.3-V2': ['9.7.3-V1', '9.6.2-K2', '6.6.3-U2'],
+  '9.7.4-P1': ['6.3.5-Y2', '8.6.3-O1'],
+  '9.7.4-P2': ['9.7.4-P1', '9.4.4-K2'],
+  '9.7.5-R1': ['9.7.4-P1', '8.6.5-V1'],
+  '9.7.5-R2': ['9.7.5-R1', '9.7.4-P2'],
+  '9.7.6-K1': ['9.7.3-V1', '9.7.5-R1', '8.6.X1-K1'],
+  '9.7.6-K2': ['9.7.6-K1', '9.7.2-O1', '9.7.4-P1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -782,10 +897,23 @@ const grundlagen = {
   '9.6.3-B2': 'Am Bild Halbkreis und Viertelkreis als Anteil erkennen und die Kreisfläche durch 2 oder 4 teilen',
   '9.6.4-Z1': 'An einer Figur aus Rechteck und Halbkreis den Rand mit dem Finger nachfahren und die Stücke aufschreiben',
   '9.6.4-Z2': 'Eine Figur aus Rechteck und Halbkreis in zwei Teile zerlegen und die beiden Flächeninhalte addieren',
+  // Kapitel 7 (ADR 0084)
+  '9.7.1-S1': 'Am Schrägbild eines Zylinders die Ellipse, die verdeckte Hälfte und die Körperhöhe zeigen',
+  '9.7.1-S2': 'Am Schrägbild einer quadratischen Pyramide Spitze, Grundkanten und verdeckte Kanten finden',
+  '9.7.2-O1': 'Am Netz eines Zylinders sehen, dass das Rechteck so lang ist wie der Kreisumfang, und Flächen addieren',
+  '9.7.2-O2': 'Vom Oberflächeninhalt die zwei Kreise abziehen und den Mantel durch den Umfang teilen',
+  '9.7.3-V1': 'Am Bild r und h_K ablesen, die Kreisfläche mit 3,14 rechnen und mit der Körperhöhe malnehmen',
+  '9.7.3-V2': 'Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 ℓ nutzen',
+  '9.7.4-P1': 'Am Netz einer quadratischen Pyramide ein Seitendreieck ausrechnen und viermal nehmen',
+  '9.7.4-P2': 'Im Bild das rechtwinklige Dreieck aus Körperhöhe, halber Grundkante und Seitenhöhe finden',
+  '9.7.5-R1': 'Am Umfüllversuch sehen: dreimal die Pyramide füllt das Prisma; G · h_K rechnen und durch 3 teilen',
+  '9.7.5-R2': 'Das Volumen mal 3 nehmen und durch die Grundfläche teilen',
+  '9.7.6-K1': 'Einen Turm aus zwei Teilkörpern zerlegen und die beiden Volumen addieren',
+  '9.7.6-K2': 'An zwei aufeinandergestellten Körpern die Klebefläche finden und bei beiden abziehen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.6.') ? '3.3.2 Messen (Kreis: Umfang, Flächeninhalt, Kreisausschnitt), Nummer nicht geprüft' : id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.7.') ? '3.3.2 Messen (Zylinder und Pyramide: Oberflächeninhalt und Volumen), Nummer nicht geprüft' : id.startsWith('9.6.') ? '3.3.2 Messen (Kreis: Umfang, Flächeninhalt, Kreisausschnitt), Nummer nicht geprüft' : id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

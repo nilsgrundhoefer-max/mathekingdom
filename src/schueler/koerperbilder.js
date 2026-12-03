@@ -25,6 +25,15 @@
 //      rechte?: [{ s, a, b }] (Zeichen für den rechten Winkel bei s zwischen s→a und s→b, im Schrägbild verzerrt wie der Körper) }
 // Liegend (Standard) steht die Grundfläche vorn in wahrer Größe, die Körperhöhe läuft nach hinten. Stehend liegt sie unten.
 // Die Ecken heißen an der ersten Grundfläche A, B, C …, an der zweiten geht das Alphabet weiter.
+// Klasse 9, Kapitel 7 (ADR 0084): Pyramide mit beliebiger Grundfläche, zusammengesetzte Körper und Fehlerbilder.
+// b: { art: 'koerper', form: 'pyramide', grund: [[u, v]], h, spitze?: [u, v] (sonst über der Mitte), tiefe?: 1 (Fehlerbild: Tiefe unverkürzt),
+//      verdeckt?: 'durchgezogen' | 'ohne' (Fehlerbilder), dazu hilfspunkte, dreiecke, strecken und masse wie oben }
+// b: { art: 'koerper', form: 'bau', teile: [{ form: 'zylinder', m: [x, y], z, r, h, innen? (Rohr), loch? (Bohrung, gestrichelt) }
+//      | { form: 'quader', x, y, z, a, b, c } | { form: 'pyramide', grund, z, h, spitze?, innen? (ausgefräst, nach unten) }],
+//      masse?: [{ von: [x, y, z], bis: [x, y, z], t, linie?, frage?, seite?: -1 }], namen?: [{ p: [x, y, z], t }],
+//      deckel?: 'kreis', verdeckt?: 'durchgezogen' | 'ohne' (Fehlerbilder) }
+// Mit einem Zylinder wird der Bau von vorn oben gezeichnet (Tiefe halb so hoch nach oben, Kreise als Ellipsen), sonst im Schrägbild.
+// Maße weichen Kanten, Ellipsen, Namen und einander aus; findet ein Maß neben seiner Strecke keinen Platz, steht es außen mit einem Zeiger.
 import { gluecksradSvg } from './zufallsbilder.js';
 import { h, s } from './dom.js';
 import { gitterSvg } from './geobilder.js';
@@ -62,6 +71,13 @@ export function eckigerKoerper(b) {
     const liegend = Boolean(b.liegend), e = liegend ? 'xz' : 'xy';
     const unten = setze(ring(b.n, b.r, b.dreh ?? 0, e, 0), 0), oben = setze(ring(b.n, b.r, b.dreh ?? 0, e, b.h), b.n);
     flaechen.push(unten, oben, ...unten.map((x, i) => [x, unten[(i + 1) % b.n], oben[(i + 1) % b.n], oben[i]]));
+  } else if (b.form === 'pyramide' && b.grund) {
+    // Klasse 9, Kapitel 7 (ADR 0084): Pyramide mit beliebiger konvexer Grundfläche (Ecken gegen den Uhrzeigersinn, Grundfläche unten).
+    // Die Spitze steht über `spitze` (Standard: Mitte der Ecken), in der Höhe h.
+    const n = b.grund.length, unten = setze(b.grund.map(([u, v]) => [u, v, 0]), 0);
+    const sp = b.spitze ?? [b.grund.reduce((s, p) => s + p[0], 0) / n, b.grund.reduce((s, p) => s + p[1], 0) / n];
+    punkte.set('S', [sp[0], sp[1], b.h]);
+    flaechen.push(unten, ...unten.map((x, i) => [x, unten[(i + 1) % n], 'S']));
   } else if (b.form === 'pyramide') {
     const unten = setze(ring(b.n, b.r, b.dreh ?? 0, 'xy', 0), 0);
     punkte.set('S', [b.r, b.r, b.h]);
@@ -176,6 +192,7 @@ function eckigBild(b) {
   const kantenMasse = (b.masse ?? []).map((ms) => massText(m, P2(ms.von), P2(ms.bis), c2, ms.t, ms.innen));
   texte.push(...kantenMasse);
   if (b.strecken?.length) entzerre(m, [...linien, ...innen], namen, streckenTexte, kantenMasse);
+  svg.append(...streckenTexte.filter((x) => x.zeiger).map((x) => x.zeiger));
   if (b.augen) texte.push(...augenTexte(m, k, P, b.augen));
   if (b.vorne) texte.push(...vornePfeil(m, k, P));
   svg.append(...texte.flat());
@@ -185,7 +202,7 @@ function eckigBild(b) {
 // Linien und einander aus. Maße an Kanten bleiben, wo sie sind. Jeder Text probiert seine Plätze der Reihe nach und nimmt den ersten freien.
 // Ein Maß bleibt dabei dicht an seiner Strecke, sonst liest man es an der falschen Linie. Findet es dort keinen ganz freien Platz, darf es
 // über einer verdeckten (gestrichelten) Kante stehen: Der helle Rand um die Schrift hält es lesbar.
-function entzerre(m, striche, namen, streckenTexte, kantenMasse) {
+function entzerre(m, striche, namen, streckenTexte, kantenMasse, { aussenZuerst = false } = {}) {
   const zahl = (e, x) => Number(e.getAttribute(x));
   const linie = (l) => [zahl(l, 'x1'), zahl(l, 'y1'), zahl(l, 'x2'), zahl(l, 'y2')];
   const linien = striche.map(linie), feste = striche.filter((l) => !l.getAttribute('class').includes('verdeckt')).map(linie);
@@ -217,10 +234,27 @@ function entzerre(m, striche, namen, streckenTexte, kantenMasse) {
     const mx = (st.p[0] + st.r[0]) / 2, my = (st.p[1] + st.r[1]) / 2;
     if (nv[0] * (x0 - mx) + nv[1] * (y0 - my) < 0) nv = [-nv[0], -nv[1]];
     const breit = 6 + 4.3 * st.el.textContent.length, abst = 10 + Math.abs(nv[0]) * breit / 2 + Math.abs(nv[1]) * 7, orte = [[x0, y0 + 5]];
-    for (const mal of [1, 1.3]) for (const t of [0.5, 0.38, 0.62, 0.27, 0.73]) for (const seite of [1, -1]) orte.push([st.p[0] + t * d[0] + seite * mal * abst * nv[0], st.p[1] + t * d[1] + seite * mal * abst * nv[1] + 5]);
-    setze(st.el, orte);
+    const platz = (t, seite, mal) => [st.p[0] + t * d[0] + seite * mal * abst * nv[0], st.p[1] + t * d[1] + seite * mal * abst * nv[1] + 5];
+    // Maße an zusammengesetzten Körpern bleiben lieber außen, auch etwas weiter weg, bevor sie in den Körper rücken.
+    if (aussenZuerst) for (const seite of [1, -1]) for (const mal of seite === 1 ? [1, 1.3, 1.6, 2] : [1, 1.3]) for (const t of [0.5, 0.38, 0.62, 0.27, 0.73]) orte.push(platz(t, seite, mal));
+    else for (const mal of [1, 1.3]) for (const t of [0.5, 0.38, 0.62, 0.27, 0.73]) for (const seite of [1, -1]) orte.push(platz(t, seite, mal));
+    // Kapitel 7 (ADR 0084): In schmalen Pyramiden ist neben der Strecke kein Platz. Dann steht das Maß weiter außen, waagerecht
+    // neben dem Körper, und ein feiner Zeiger führt zur Mitte der Strecke.
+    if (orte.some((o) => frei(kasten(o[0], o[1], st.el)) || (!aussenZuerst && frei(kasten(o[0], o[1], st.el), feste)))) { setze(st.el, orte); continue; }
+    const aussen = [];
+    for (const t of [0.5, 0.38, 0.62, 0.27, 0.73]) for (const weit of [1.6, 2, 2.5, 3, 3.6, 4.3]) for (const seite of [1, -1]) {
+      const fx = st.p[0] + t * d[0], fy = st.p[1] + t * d[1];
+      aussen.push([fx + seite * weit * abst, fy + 5, fx, fy]);
+    }
+    const ort = aussen.find((o) => frei(kasten(o[0], o[1], st.el)));
+    if (!ort) { setze(st.el, orte); continue; }
+    st.el.setAttribute('x', Z(ort[0])); st.el.setAttribute('y', Z(ort[1]));
+    belegt.push(kasten(ort[0], ort[1], st.el));
+    const rand = ort[0] - Math.sign(ort[0] - ort[2]) * (breit / 2);
+    st.zeiger = s('line', { x1: Z(rand), y1: Z(ort[1] - 5), x2: Z(ort[2]), y2: Z(ort[3]), class: 'zeiger' });
   }
 }
+
 // Der Name einer Ecke steht außen: in der Richtung vom Mittelpunkt des Körpers weg, um die Kanten an dieser Ecke herum gedreht.
 function namenText(m, p, c2, n, k, P) {
   const richt = (u) => Math.atan2(u[1], u[0]);
@@ -276,11 +310,11 @@ function hoeheImBild(m, b, P, hh) {
   const senkrecht = Math.abs(a[0] - f[0]) < 1e-9;
   return [linien, s('text', { x: Z(m.X(mx) + (senkrecht ? vz * (7 + breit / 2) : 0)), y: Z(m.Y(my) + (senkrecht ? 5 : vz * -9)), 'text-anchor': 'middle', class: 'masszahl' }, hh.t)];
 }
-function massText(m, p, r, c2, t, innen = false) {
+function massText(m, p, r, c2, t, innen = false, zeichen = 4.3) {
   const mx = (p[0] + r[0]) / 2, my = (p[1] + r[1]) / 2, d = [r[0] - p[0], r[1] - p[1]], l = Math.hypot(...d) || 1;
   let nv = [-d[1] / l, d[0] / l];
   if ((nv[0] * (mx - c2[0]) + nv[1] * (my - c2[1]) < 0) !== Boolean(innen)) nv = [-nv[0], -nv[1]];
-  const breit = 6 + 4.3 * t.length, abst = 10 + Math.abs(nv[0]) * breit / 2 + Math.abs(nv[1]) * 7;
+  const breit = 6 + zeichen * t.length, abst = 10 + Math.abs(nv[0]) * breit / 2 + Math.abs(nv[1]) * 7;
   return s('text', { x: Z(m.X(mx) + abst * nv[0]), y: Z(m.Y(my) - abst * nv[1] + 5), 'text-anchor': 'middle', class: 'masszahl' }, t);
 }
 function augenTexte(m, k, P, augen) {
@@ -499,13 +533,134 @@ function rundBild(b) {
   return svg;
 }
 
+// ---------- Klasse 9, Kapitel 7 (ADR 0084): Zylinder im Schrägbild und Körper aus Zylindern, Quadern und Pyramiden ----------
+// Wie im Buch: Die Grundfläche des Zylinders ist eine Ellipse, so breit wie der Durchmesser und halb so hoch (halbe Tiefe). Die hintere
+// Hälfte der unteren Ellipse ist gestrichelt. Quader und Pyramiden stehen im Schrägbild wie oben (1 cm Tiefe ist eine halbe Kästchendiagonale).
+// Die Teile werden der Reihe nach gezeichnet, ein späteres Teil liegt über einem früheren: zuerst das untere, dann das aufgesetzte.
+// b: { art: 'koerper', form: 'bau', teile: [
+//        { form: 'zylinder', m: [x, y], z, r, h, innen?: r (Bohrung von oben bis unten, wie ein Rohr), loch?: true (verdeckte Bohrung), farbe? },
+//        { form: 'quader', x, y, z, a, b, c, farbe? } (x nach rechts, y nach hinten, z nach oben; a, b, c Länge, Tiefe, Höhe),
+//        { form: 'pyramide', grund: [[x, y]], z, h, spitze?: [x, y], innen?: true (von oben ausgefräst, die Spitze zeigt nach unten), farbe? } ],
+//      masse?: [{ von: [x, y, z], bis: [x, y, z], t, linie?: true, seite?: 1 | −1, frage? }], namen?: [{ p: [x, y, z], t }],
+//      deckel?: 'kreis' (Fehlerbild: Ellipse als Kreis), verdeckt?: 'gestrichelt' | 'ohne' | 'durchgezogen', einheit? }
+const ELL = 0.5; // Höhe der Ellipse im Verhältnis zur Breite
+function bauEcken(t) {
+  if (t.form === 'zylinder') return [[t.m[0] - t.r, t.m[1], t.z], [t.m[0] + t.r, t.m[1], t.z], [t.m[0], t.m[1] - t.r, t.z], [t.m[0], t.m[1] + t.r, t.z + t.h], [t.m[0] - t.r, t.m[1], t.z + t.h], [t.m[0] + t.r, t.m[1], t.z + t.h]];
+  if (t.form === 'quader') return [[t.x, t.y, t.z], [t.x + t.a, t.y + t.b, t.z + t.c]];
+  return [...t.grund.map(([x, y]) => [x, y, t.z]), [t.grund.reduce((s, p) => s + p[0], 0) / t.grund.length, t.grund.reduce((s, p) => s + p[1], 0) / t.grund.length, t.z + (t.innen ? -t.h : t.h)]];
+}
+export function bauKoerper(t) {
+  // Quader und Pyramiden eines Baus als eckiger Körper (Punkte im Raum, Flächen, Kanten).
+  if (t.form === 'quader') {
+    const k = eckigerKoerper({ form: 'quader', a: t.a, b: t.b, c: t.c });
+    for (const [n, p] of k.punkte) k.punkte.set(n, [p[0] + t.x, p[1] + t.y, p[2] + t.z]);
+    return k;
+  }
+  const n = t.grund.length, sp = t.spitze ?? [t.grund.reduce((s, p) => s + p[0], 0) / n, t.grund.reduce((s, p) => s + p[1], 0) / n];
+  const k = eckigerKoerper({ form: 'pyramide', grund: t.grund, spitze: sp, h: t.innen ? -t.h : t.h });
+  for (const [x, p] of k.punkte) k.punkte.set(x, [p[0], p[1], p[2] + t.z]);
+  return k;
+}
+// Mit einem Zylinder im Bau wird von vorn oben geblickt: Die Tiefe wird nur halb so hoch nach oben gezeichnet, nicht schräg. Dann ist jeder
+// Kreis genau die Ellipse des Zylinders, und ein Quader zeigt Vorderfläche und Deckfläche. Ohne Zylinder gilt das Schrägbild wie oben.
+let OEFFNUNGEN = 0;
+export const bauVonVorn = (b) => b.teile.some((t) => t.form === 'zylinder');
+function bauBild(b) {
+  const vorn = bauVonVorn(b), q = TIEFE, P = vorn ? (p) => [p[0], p[2] + ELL * p[1]] : (p) => [p[0] + q * p[1], p[2] + q * p[1]];
+  const richtung = vorn ? [0, 1, -ELL] : [-q, 1, -q];
+  const alle = [...b.teile.flatMap((t) => bauEcken(t)), ...(b.masse ?? []).flatMap((x) => [x.von, x.bis]), ...(b.namen ?? []).map((x) => x.p)].map(P);
+  // Fehlerbild „Kreis statt Ellipse“: Deckel und Boden ragen um r über und unter den Körper hinaus.
+  if (b.deckel === 'kreis') for (const t of b.teile.filter((x) => x.form === 'zylinder')) for (const z of [t.z, t.z + t.h]) { const c = P([t.m[0], t.m[1], z]); alle.push([c[0], c[1] - t.r], [c[0], c[1] + t.r]); }
+  const m = rahmen(alle, { rand: b.masse?.length ? Math.max(46, 18 + 7.5 * Math.max(...b.masse.map((x) => String(x.t).replace('_', '').length))) : 30, kmax: 48 });
+  const svg = svgVon(m, 'form-bau', beschreibung(b));
+  const striche = [], XY = (p) => `${m.X(p[0])} ${m.Y(p[1])}`, linie = (p, r, kl) => { const l = s('line', { x1: m.X(p[0]), y1: m.Y(p[1]), x2: m.X(r[0]), y2: m.Y(r[1]), class: kl }); striche.push(l); return l; };
+  const versteckt = b.verdeckt === 'durchgezogen' ? 'kante' : 'kante verdeckt';
+  const ellipse = (c, r, kl, ganz = b.deckel === 'kreis') => s('ellipse', { cx: m.X(c[0]), cy: m.Y(c[1]), rx: Z(r * m.k), ry: Z(r * (ganz ? 1 : ELL) * m.k), class: kl });
+  const halbe = (c, r, vorn, kl) => { const ry = r * (b.deckel === 'kreis' ? 1 : ELL); return s('path', { d: `M${m.X(c[0] + r)} ${m.Y(c[1])} A${Z(r * m.k)} ${Z(ry * m.k)} 0 0 ${vorn ? 1 : 0} ${m.X(c[0] - r)} ${m.Y(c[1])}`, class: kl }); };
+  for (const t of b.teile) {
+    const ton = t.farbe ? ` teil-${t.farbe}` : '';
+    if (t.form === 'zylinder') {
+      const c0 = P([t.m[0], t.m[1], t.z]), c1 = P([t.m[0], t.m[1], t.z + t.h]), r = t.r, ry = r * (b.deckel === 'kreis' ? 1 : ELL);
+      if (t.loch) { // verdeckte Bohrung: alles gestrichelt
+        svg.append(ellipse(c0, r, 'kante verdeckt'), ellipse(c1, r, 'kante verdeckt'), linie([c0[0] - r, c0[1]], [c1[0] - r, c1[1]], 'kante verdeckt'), linie([c0[0] + r, c0[1]], [c1[0] + r, c1[1]], 'kante verdeckt'));
+        continue;
+      }
+      svg.append(s('path', { d: `M${m.X(c0[0] - r)} ${m.Y(c0[1])} L${m.X(c1[0] - r)} ${m.Y(c1[1])} L${m.X(c1[0] + r)} ${m.Y(c1[1])} L${m.X(c0[0] + r)} ${m.Y(c0[1])} A${Z(r * m.k)} ${Z(ry * m.k)} 0 0 1 ${m.X(c0[0] - r)} ${m.Y(c0[1])} Z`, class: `flaeche ton-vorne${ton}` }));
+      svg.append(ellipse(c1, r, `flaeche ton-oben${ton}`));
+      if (b.verdeckt !== 'ohne') svg.append(halbe(c0, r, false, versteckt));
+      svg.append(halbe(c0, r, true, 'kante'), linie([c0[0] - r, c0[1]], [c1[0] - r, c1[1]], 'kante'), linie([c0[0] + r, c0[1]], [c1[0] + r, c1[1]], 'kante'), ellipse(c1, r, 'kante rund'));
+      if (t.innen) {
+        const ri = t.innen;
+        svg.append(ellipse(c1, ri, 'flaeche loch'), ellipse(c1, ri, 'kante rund'));
+        if (b.verdeckt !== 'ohne') svg.append(halbe(c0, ri, true, 'kante verdeckt'), linie([c0[0] - ri, c0[1]], [c1[0] - ri, c1[1]], 'kante verdeckt duenn'), linie([c0[0] + ri, c0[1]], [c1[0] + ri, c1[1]], 'kante verdeckt duenn'));
+      }
+      continue;
+    }
+    const k = bauKoerper(t);
+    if (t.innen) { // ausgefräste Pyramide: Öffnung oben dunkel, die Wände dahinter sichtbar, die vorderen Kanten gestrichelt
+      const mc = mitte3([...k.punkte.values()]), offen = k.flaechen.map((f, i) => i > 0 && skal(normale(k, i, mc), richtung) > 1e-9);
+      // Durch die Öffnung sieht man nur, was im Bild innerhalb der Öffnung liegt: Wände und Kanten werden darauf beschnitten,
+      // außerhalb sind die Kanten verdeckt (gestrichelt).
+      const oeffnung = pfad(m, k.flaechen[0].map((n) => P(k.punkte.get(n)))), id = `oeffnung-${++OEFFNUNGEN}`;
+      svg.append(s('clipPath', { id }, s('path', { d: oeffnung })), s('path', { d: oeffnung, class: 'flaeche loch' }));
+      const innen = s('g', { 'clip-path': `url(#${id})` });
+      k.flaechen.forEach((f, i) => { if (offen[i]) innen.append(s('path', { d: pfad(m, f.map((n) => P(k.punkte.get(n)))), class: 'flaeche lochwand' })); });
+      k.kanten.forEach(([x, y]) => {
+        const rand = k.flaechen[0].includes(x) && k.flaechen[0].includes(y), l = () => linie(P(k.punkte.get(x)), P(k.punkte.get(y)), 'kante');
+        if (rand) return;
+        if (b.verdeckt !== 'ohne') svg.append(linie(P(k.punkte.get(x)), P(k.punkte.get(y)), versteckt));
+        if (k.flaechen.some((f, i) => offen[i] && f.includes(x) && f.includes(y))) innen.append(l());
+      });
+      svg.append(innen, ...k.kanten.filter(([x, y]) => k.flaechen[0].includes(x) && k.flaechen[0].includes(y)).map(([x, y]) => linie(P(k.punkte.get(x)), P(k.punkte.get(y)), 'kante')));
+      continue;
+    }
+    const mc = mitte3([...k.punkte.values()]), vis = k.flaechen.map((f, i) => skal(normale(k, i, mc), richtung) < -1e-9);
+    const sicht = { flaechen: vis, kanten: k.kanten.map(([x, y]) => !k.flaechen.some((f, i) => vis[i] && f.includes(x) && f.includes(y))) };
+    k.flaechen.forEach((f, i) => {
+      if (!sicht.flaechen[i]) return;
+      const nv = normale(k, i, mc), l = Math.hypot(...nv);
+      svg.append(s('path', { d: pfad(m, f.map((n) => P(k.punkte.get(n)))), class: `flaeche ton-${TON(nv.map((x) => x / l))}${ton}` }));
+    });
+    const kantenStriche = k.kanten.map(([x, y], i) => [linie(P(k.punkte.get(x)), P(k.punkte.get(y)), sicht.kanten[i] ? versteckt : 'kante'), sicht.kanten[i]]).filter(([, h]) => !(h && b.verdeckt === 'ohne'));
+    kantenStriche.sort((u, v) => Number(!u[1]) - Number(!v[1]));
+    svg.append(...kantenStriche.map(([l]) => l));
+  }
+  const c2 = [(Math.min(...alle.map((p) => p[0])) + Math.max(...alle.map((p) => p[0]))) / 2, (Math.min(...alle.map((p) => p[1])) + Math.max(...alle.map((p) => p[1]))) / 2];
+  const texte = [], massTexte = [];
+  for (const ms of b.masse ?? []) {
+    const p = P(ms.von), r = P(ms.bis);
+    if (ms.linie) svg.append(linie(p, r, 'masslinie'));
+    const t = massText(m, p, r, c2, ms.t, ms.seite === -1, 6.6);
+    if (ms.frage) t.setAttribute('class', 'masszahl frage');
+    texte.push(t);
+    massTexte.push({ el: t, p: [m.X(p[0]), m.Y(p[1])], r: [m.X(r[0]), m.Y(r[1])] });
+  }
+  const namen = (b.namen ?? []).map((x) => { const p = P(x.p); return s('text', { x: m.X(p[0]), y: Z(m.Y(p[1]) + 5), 'text-anchor': 'middle', class: 'bildtext' }, x.t); });
+  texte.push(...namen);
+  // Kapitel 7 (ADR 0084): Maße an zusammengesetzten Körpern weichen den Kanten, Namen und einander aus wie die Strecken in eckigen Körpern.
+  if (massTexte.length) {
+    // Die Ellipsen der Zylinder zählen als Linienzüge mit, die hintere Hälfte des Bodens als verdeckt.
+    for (const t of b.teile.filter((x) => x.form === 'zylinder')) for (const [z, rr] of [[t.z, t.r], [t.z + t.h, t.r], ...(t.innen ? [[t.z + t.h, t.innen]] : [])]) {
+      const c = P([t.m[0], t.m[1], z]), ry = rr * (b.deckel === 'kreis' ? 1 : ELL), unten = z === t.z;
+      for (let i = 0; i < 24; i++) {
+        const w0 = (i * Math.PI) / 12, w1 = ((i + 1) * Math.PI) / 12, hinten = unten && i < 12;
+        linie([c[0] + rr * Math.cos(w0), c[1] + ry * Math.sin(w0)], [c[0] + rr * Math.cos(w1), c[1] + ry * Math.sin(w1)], hinten || t.loch ? 'kante verdeckt' : 'kante');
+      }
+    }
+    entzerre(m, striche, [], massTexte, namen, { aussenZuerst: true });
+    svg.append(...massTexte.filter((x) => x.zeiger).map((x) => x.zeiger));
+  }
+  svg.append(...texte);
+  return svg;
+}
+
 // ---------- Netz ----------
 export function netzSvg(b, { klein = false } = {}) {
   const punkte = [...(b.flaechen ?? []).flatMap((f) => f.ecken), ...(b.kreise ?? []).flatMap((k) => [[k.m[0] - k.r, k.m[1] - k.r], [k.m[0] + k.r, k.m[1] + k.r]]),
     ...(b.sektoren ?? []).flatMap((k) => { const p = [k.m]; for (let i = 0; i <= 24; i++) { const w = rad(k.von + ((k.bis - k.von) * i) / 24); p.push([k.m[0] + k.r * Math.cos(w), k.m[1] + k.r * Math.sin(w)]); } return p; })];
   // Kleine Netze mit Namen oder Zahlen (Bildkarten in Kapitel 3.8) bekommen größere Kästchen, damit die Zahlen lesbar bleiben.
   const mitNamen = (b.flaechen ?? []).some((f) => f.n != null);
-  const m = rahmen(punkte, klein ? (mitNamen ? { breite: 180, hoehe: 140, kmax: 36, rand: 10 } : { breite: 150, hoehe: 120, kmax: 28, rand: 10 }) : { breite: 320, hoehe: 240, kmax: 42, rand: b.masse?.length ? 44 : 16 });
+  const m = rahmen(punkte, klein ? (mitNamen ? { breite: 180, hoehe: 140, kmax: 36, rand: 10 } : { breite: 150, hoehe: 120, kmax: 28, rand: 10 }) : { breite: 320, hoehe: 240, kmax: 42, rand: b.masse?.length ? Math.max(44, 18 + 7.5 * Math.max(...b.masse.map((x) => String(x.t).replace('_', '').length))) : 16 });
   const svg = svgVon(m, `netzbild${klein ? ' klein' : ''}`, beschreibung(b));
   // Karolinien unter dem Netz, eine Linie je Kästchen.
   const xs = punkte.map((p) => p[0]), ys = punkte.map((p) => p[1]);
@@ -525,6 +680,8 @@ export function netzSvg(b, { klein = false } = {}) {
     const a = [k.m[0] + k.r * Math.cos(rad(k.von)), k.m[1] + k.r * Math.sin(rad(k.von))], e = [k.m[0] + k.r * Math.cos(rad(k.bis)), k.m[1] + k.r * Math.sin(rad(k.bis))];
     svg.append(s('path', { d: `M${m.X(k.m[0])} ${m.Y(k.m[1])} L${m.X(a[0])} ${m.Y(a[1])} A${Z(k.r * m.k)} ${Z(k.r * m.k)} 0 ${k.bis - k.von > 180 ? 1 : 0} 0 ${m.X(e[0])} ${m.Y(e[1])} Z`, class: 'netzflaeche' }));
   }
+  // Klasse 9, Kapitel 7 (ADR 0084): Hilfslinien im Netz, zum Beispiel die Seitenhöhe eines Seitendreiecks (gestrichelt).
+  for (const l of b.linien ?? []) svg.append(s('line', { x1: m.X(l.von[0]), y1: m.Y(l.von[1]), x2: m.X(l.bis[0]), y2: m.Y(l.bis[1]), class: 'masslinie' }));
   // Klasse 6, Kapitel 6: Maße am Netz (Kästchen), der Text steht außen neben der Strecke.
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
   for (const ms of b.masse ?? []) {
@@ -573,6 +730,7 @@ function beschreibung(b) {
   if (b.art === 'risse') return b.risse.map((r) => `${r.n ?? 'Ansicht'} mit ${r.zellen.length} Kästchen`).join(', ');
   if (b.form === 'wuerfelbau') return `Würfelbau aus ${b.wuerfel.length} Würfeln`;
   if (b.form === 'quaderbau') return b.teile.length === 1 ? 'Körperbild: Quader' : `Körperbild: Körper aus ${b.teile.length} Quadern`;
+  if (b.form === 'bau') return b.teile.length === 1 ? `Körperbild: ${NAMEN[b.teile[0].form]}` : `Körperbild: Körper aus ${b.teile.filter((t) => !t.loch && !t.innen).map((t) => NAMEN[t.form]).join(', ')}`;
   return `Körperbild: ${b.form === 'quader' && b.a === b.b && b.b === b.c ? 'Würfel' : NAMEN[b.form]}${b.titel ? `, ${b.titel}` : ''}`;
 }
 export function koerperSvg(b, o = {}) {
@@ -580,6 +738,7 @@ export function koerperSvg(b, o = {}) {
   if (b.form === 'quaderbau') return quaderbauBild(b);
   if (['zylinder', 'kegel', 'kugel'].includes(b.form)) return rundBild(b);
   if (b.form === 'prisma' && b.grund) return grundBild(b);
+  if (b.form === 'bau') return bauBild(b);
   return eckigBild(b);
 }
 const mitTitel = (svg, b) => h('figure', { class: 'datenbild koerperfigur' }, svg, b.titel && h('figcaption', { class: 'klein' }, b.titel));

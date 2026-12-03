@@ -988,6 +988,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .koerperbild .hilfsdreieck { fill: #f6d79a; fill-opacity: .6; stroke: none; }
 #mathekingdom .koerperbild .innenstrecke { stroke: #c0392b; stroke-width: 2.6; stroke-linecap: round; fill: none; }
 #mathekingdom .koerperbild .innenstrecke.hilfs { stroke: #0072b2; stroke-width: 2; stroke-dasharray: 6 4; }
+#mathekingdom .koerperbild .zeiger { stroke: #555; stroke-width: 1; fill: none; }
 #mathekingdom .koerperbild .rechterwinkel.innen { stroke: var(--nacht); stroke-width: 1.4; fill: none; }
 #mathekingdom .koerperbild .hilfspunkt { fill: var(--nacht); }
 #mathekingdom .koerperbild .masszahl.frage { fill: var(--siegel); font-weight: 700; }
@@ -1008,6 +1009,11 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .rissebild:not(.klein) .risszahl { font-size: 19px; }
 #mathekingdom .koerperbild .rissname { font-size: 14px; }
 #mathekingdom .koerperfigur { max-width: 360px; }
+/* Klasse 9 Kapitel 7 (ADR 0084): Zylinder und zusammengesetzte Körper. Bohrungen und Öffnungen dunkel, Maßlinien dünn gestrichelt. */
+#mathekingdom .koerperbild .flaeche.loch { fill: #7d8fa6; }
+#mathekingdom .koerperbild .flaeche.lochwand { fill: #a9bad0; }
+#mathekingdom .koerperbild .masslinie { stroke: var(--siegel); stroke-width: 1.6; stroke-dasharray: 5 4; stroke-linecap: round; }
+#mathekingdom .koerperbild .kante.rund { fill: none; }
 /* Bildkarten: Antworten als kleine Bilder, am Handy zwei je Reihe, sonst bis zu drei. */
 #mathekingdom .bildkarten { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; align-self: stretch; }
 #mathekingdom .option.bildkarte { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px; }

@@ -108,6 +108,8 @@ Gebaut in Version 0.100 (ADR 0083): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niv
 | 7.5 | Pyramide. Volumen |  | Ich kann das Volumen von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. |
 | 7.6 | Zusammengesetzte Körper |  | Ich kann Teilkörper zusammengesetzter Figuren benennen und die Oberfläche und das Volumen berechnen. |
 
+Gebaut in Version 0.101 (ADR 0084): 12 Lernziele, zusammen 288 Aufgaben, 6 je Niveau und Lernziel, alle Pflicht. 7.1 S1 Schrägbild des Zylinders, S2 Schrägbild der Pyramide; 7.2 O1 Netz und Oberflächeninhalt des Zylinders, O2 rückwärts; 7.3 V1 Volumen des Zylinders, V2 rückwärts und in Litern; 7.4 P1 Netz und Oberflächeninhalt der Pyramide, P2 Seitenhöhe mit dem Satz des Pythagoras und rückwärts; 7.5 R1 Volumen der Pyramide mit dem Umfüllversuch, R2 rückwärts und Vergleich mit dem Prisma; 7.6 K1 Volumen, K2 Oberflächeninhalt zusammengesetzter Körper. π und Taschenrechner wie in Kapitel 6. Pyramiden auf F quadratisch, ab G auch rechteckig, ab M auch dreieckig, auf E auch sechseckig. Es heißt Mantel und Körperhöhe h_K, die Seitenkante erst ab M. 12 Heftaufgaben (S1, S2, O1, P1 auf G und M, K1 und K2 auf M und E). Kein Kegel, keine Kugel.
+
 ## Kapitel 8: Zufall und Wahrscheinlichkeit
 
 | Nr. | Unterkapitel | Marke | Lernziel |
