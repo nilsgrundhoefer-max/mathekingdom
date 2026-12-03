@@ -4861,7 +4861,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit dem Durchmesser: u = π · d. Mit
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Kreis seinen Umfang zu. / Rechne mit π ≈ 3,14. Lösung: d = 10 cm → u = 31,4 cm, d = 3 cm → u = 9,42 cm, d = 5 cm → u = 15,7 cm, d = 30 cm → u = 94,2 cm
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Riesenrad hat den Durchmesser 50 m. / Eine Gondel fährt einmal ganz herum. / Wie lang ist ihr Weg? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreis; Maße 50 m)_ Lösung: **157 m**. Typische Fehler: 78,5 (radius-durchmesser), 314 (radius-durchmesser), 50 (pi-vergessen).
 - `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 10 cm. / Elif rechnet: u = 3,14 · 10 cm = 31,4 cm / Beurteile die Rechnung.
-  - ☐ Falsch. / Richtig ist u = 314 cm.
+  - ☐ Falsch. / Der Radius gehört ins Quadrat. / Richtig ist u = 314 cm.
   - ☑ Falsch. / Elif hat nur den Radius genommen. / Richtig ist u = 62,8 cm.
   - ☐ Richtig. / Der Umfang ist π mal Radius.
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreis B hat einen doppelt so langen Durchmesser wie Kreis A. / Vergleiche die Umfänge. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 3 cm, 6 cm)_
@@ -4949,7 +4949,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus dem Umfang: d = u : π und r = d 
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rad hat den Umfang 2 m. / Es rollt 600 m weit. / Wie viele Umdrehungen macht es? Lösung: **300**. Typische Fehler: 1200 (sach-frage-verfehlt), 600 (sach-schritt-vergessen).
 - `05` AFB II · _Argumentieren_ · Ein Kreis hat den Umfang u = 94,2 cm. / Mara rechnet: r = 94,2 cm : 3,14 = 30 cm / Beurteile die Rechnung.
   - ☐ Richtig. / Umfang durch π ergibt den Radius.
-  - ☐ Falsch. / Der Radius ist 60 cm.
+  - ☐ Falsch. / Das ist erst die Hälfte. / Der Radius ist 60 cm.
   - ☑ Falsch. / Das ist der Durchmesser. / Der Radius ist 15 cm.
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Rad A hat den Durchmesser 40 cm, Rad B hat 80 cm. / Beide Räder rollen 200 m weit. / Vergleiche die Umdrehungen. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 40 cm, 80 cm)_
   - ☑ Rad A macht doppelt so viele Umdrehungen wie Rad B.
@@ -5028,7 +5028,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Ist der Durchmesser ge
 - `05` AFB II · _Argumentieren_ · Ein Kreis hat den Radius r = 3 cm. / Tom rechnet für den Flächeninhalt: 3,14 · 2 · 3 = 18,84 / Beurteile die Rechnung.
   - ☐ Richtig. / Der Flächeninhalt ist 2 · π · r.
   - ☑ Falsch. / Das ist der Umfang. / Richtig ist A = 28,26 cm².
-  - ☐ Falsch. / Richtig ist A = 113,04 cm².
+  - ☐ Falsch. / Gerechnet wird mit dem Durchmesser. / Richtig ist A = 113,04 cm².
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreis B hat einen doppelt so langen Radius wie Kreis A. / Vergleiche die Flächeninhalte. _(Bild: Figur mit Maßen; A: Kreis; B: Kreis; Maße 3 cm, 6 cm)_
   - ☐ Der Flächeninhalt von B ist doppelt so groß.
   - ☐ Der Flächeninhalt von B ist achtmal so groß.
@@ -5059,7 +5059,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Tippe erst r², dann m
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* A = π · r². Bleibt π im Ergebnis stehen, ist das Ergebnis genau. Bei Flächeneinheiten ist die Umrechnungszahl 100.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Sender reicht 45 m weit in alle Richtungen. / Wie groß ist die Fläche, die er erreicht? / Runde auf eine Stelle nach dem Komma. Lösung: **6361,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 282,7 (umfang-flaeche-verwechselt), 25446,9 (radius-durchmesser).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Sender reicht 45 m weit in alle Richtungen. / Wie groß ist die kreisförmige Fläche, die er erreicht? / Runde auf eine Stelle nach dem Komma. Lösung: **6361,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 282,7 (umfang-flaeche-verwechselt), 25446,9 (radius-durchmesser).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreis hat den Durchmesser d = 22 cm. / Gib den Flächeninhalt genau an, als Vielfaches von π.
   - ☐ 22π cm²
   - ☐ 11π cm²
@@ -5156,7 +5156,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Formel zuerst mit Buchstab
   - ☐ 49π cm
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisring hat die Radien R = 6 cm und r = 4 cm. / Gib den Flächeninhalt genau als Vielfaches von π an und als gerundete Zahl. / Runde auf eine Stelle nach dem Komma. / A = ▢ · π cm² / A ≈ ▢ cm² Lösung: k = **20**, A = **62,8**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Der Flächeninhalt eines Kreises wird verdoppelt. / Wie ändert sich der Radius?
-  - ☑ Er wird √2-mal so lang, also etwa 1,41-mal.
+  - ☑ Er wird √2-mal so lang.
   - ☐ Er wird viermal so lang.
   - ☐ Er wird halb so lang.
   - ☐ Er wird doppelt so lang.
@@ -5374,7 +5374,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mittelpunktswinkel zeigt den Ante
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rasensprenger dreht sich um 60°. / Er spritzt 12 m weit. / Wie groß ist die nasse Fläche? / Rechne mit π ≈ 3,14. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 12 m, 60°)_ Lösung: **75,36 m²**. Typische Fehler: 452,16 (kreis-anteil-vergessen), 150,72 (kreis-anteil-180), 12,56 (umfang-flaeche-verwechselt).
 - `05` AFB II · _Argumentieren_ · Ein Kreisausschnitt hat r = 12 cm und α = 45°. / Jonas rechnet: Aₛ = 3,14 · 12² cm² = 452,16 cm² / Beurteile die Rechnung. _(Bild: Figur mit Maßen; Kreisausschnitt; Maße 12 cm, 45°)_
   - ☐ Richtig. / So groß ist der Kreisausschnitt.
-  - ☐ Falsch. / Richtig ist Aₛ = 113,04 cm².
+  - ☐ Falsch. / Geteilt wird durch 180°. / Richtig ist Aₛ = 113,04 cm².
   - ☑ Falsch. / Das ist der ganze Kreis. / Richtig ist Aₛ = 56,52 cm².
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kreisausschnitt ist 12,5 cm² groß. / Der Mittelpunktswinkel ist α = 90°. / Wie groß ist die ganze Kreisfläche? / 360° : 90° = ▢ / A = ▢ cm² Lösung: n = **4**, A = **50**
 

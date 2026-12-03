@@ -46,7 +46,7 @@ export function umfang9() {
         { einheit: 'm', bild: kreisBild(d / 2, 'm', { zeige: 'd' }), nachweis: [KR('umfang', { d })] }); },
     () => { const r = wahl([5, 10, 15, 20, 2.5]), kk = kind();
       return aw(Z(`Ein Kreis hat den Radius r = ${n2t(r)} cm.`, `${kk} rechnet: u = 3,14 · ${n2t(r)} cm = ${n2t(p3(r))} cm`, 'Beurteile die Rechnung.'),
-        [opt(`Falsch. ${kk} hat nur den Radius genommen. Richtig ist u = ${n2t(p3(2 * r))} cm.`, true), opt('Richtig. Der Umfang ist π mal Radius.', false, RD), opt(`Falsch. Richtig ist u = ${n2t(p3(r * r))} cm.`, false, UF)], hU1G,
+        [opt(`Falsch. ${kk} hat nur den Radius genommen. Richtig ist u = ${n2t(p3(2 * r))} cm.`, true), opt('Richtig. Der Umfang ist π mal Radius.', false, RD), opt(`Falsch. Der Radius gehört ins Quadrat. Richtig ist u = ${n2t(p3(r * r))} cm.`, false, UF)], hU1G,
         { nachweis: [KR('umfang', { r })] }); },
     () => { const d = wahl([2, 3, 4]), k = wahl([2, 3]), wort = k === 2 ? 'doppelt' : 'dreimal';
       return aw(Z(`Kreis B hat einen ${wort} so langen Durchmesser wie Kreis A.`, 'Vergleiche die Umfänge.'),
@@ -134,7 +134,7 @@ export function umfang9() {
       return zl(Z(`Ein Rad hat den Umfang ${n2t(u)} m.`, `Es rollt ${s} m weit.`, 'Wie viele Umdrehungen macht es?'), n, [[s * u, SF], [s, SS]], hU2G, { nachweis: [RG(`${s} : ${n2t(u)} = ${n}`)] }); },
     () => { const d = wahl([10, 20, 30, 40]), kk = kind(), u = n2t(p3(d));
       return aw(Z(`Ein Kreis hat den Umfang u = ${u} cm.`, `${kk} rechnet: r = ${u} cm : 3,14 = ${d} cm`, 'Beurteile die Rechnung.'),
-        [opt(`Falsch. Das ist der Durchmesser. Der Radius ist ${d / 2} cm.`, true), opt('Richtig. Umfang durch π ergibt den Radius.', false, UP), opt(`Falsch. Der Radius ist ${2 * d} cm.`, false, RD)], hU2G,
+        [opt(`Falsch. Das ist der Durchmesser. Der Radius ist ${d / 2} cm.`, true), opt('Richtig. Umfang durch π ergibt den Radius.', false, UP), opt(`Falsch. Das ist erst die Hälfte. Der Radius ist ${2 * d} cm.`, false, RD)], hU2G,
         { nachweis: [KR('r-aus-u', { u: p3(d) })] }); },
     () => { const d = wahl([20, 30, 40]), s = wahl([100, 200, 500]);
       return aw(Z(`Rad A hat den Durchmesser ${d} cm, Rad B hat ${2 * d} cm.`, `Beide Räder rollen ${s} m weit.`, 'Vergleiche die Umdrehungen.'),

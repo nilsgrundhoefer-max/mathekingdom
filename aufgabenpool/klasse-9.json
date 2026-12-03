@@ -104150,7 +104150,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Falsch.\nRichtig ist u = 314 cm.",
+     "text": "Falsch.\nDer Radius gehört ins Quadrat.\nRichtig ist u = 314 cm.",
      "richtig": false,
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     },
@@ -105780,7 +105780,7 @@
      "fehlvorstellung": "kreis-u-durch-pi"
     },
     {
-     "text": "Falsch.\nDer Radius ist 60 cm.",
+     "text": "Falsch.\nDas ist erst die Hälfte.\nDer Radius ist 60 cm.",
      "richtig": false,
      "fehlvorstellung": "radius-durchmesser"
     },
@@ -107324,7 +107324,7 @@
      "richtig": true
     },
     {
-     "text": "Falsch.\nRichtig ist A = 113,04 cm².",
+     "text": "Falsch.\nGerechnet wird mit dem Durchmesser.\nRichtig ist A = 113,04 cm².",
      "richtig": false,
      "fehlvorstellung": "radius-durchmesser"
     }
@@ -107803,7 +107803,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Sender reicht 45 m weit in alle Richtungen.\nWie groß ist die Fläche, die er erreicht?\nRunde auf eine Stelle nach dem Komma.",
+   "text": "Ein Sender reicht 45 m weit in alle Richtungen.\nWie groß ist die kreisförmige Fläche, die er erreicht?\nRunde auf eine Stelle nach dem Komma.",
    "loesung": "6361,7",
    "typischeFehler": [
     {
@@ -109882,7 +109882,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Er wird √2-mal so lang, also etwa 1,41-mal.",
+     "text": "Er wird √2-mal so lang.",
      "richtig": true
     },
     {
@@ -114375,7 +114375,7 @@
      "fehlvorstellung": "kreis-anteil-vergessen"
     },
     {
-     "text": "Falsch.\nRichtig ist Aₛ = 113,04 cm².",
+     "text": "Falsch.\nGeteilt wird durch 180°.\nRichtig ist Aₛ = 113,04 cm².",
      "richtig": false,
      "fehlvorstellung": "kreis-anteil-180"
     },

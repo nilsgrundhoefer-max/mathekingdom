@@ -60,7 +60,7 @@ export function flaeche9() {
         { einheit: 'm²', bild: kreisBild(r, 'm', { zeige: 'r' }), nachweis: [KR('inhalt', { r })] }); },
     () => { const r = wahl([5, 10, 3, 4, 6]), kk = kind();
       return aw(Z(`Ein Kreis hat den Radius r = ${r} cm.`, `${kk} rechnet für den Flächeninhalt: 3,14 · 2 · ${r} = ${n2t(p3(2 * r))}`, 'Beurteile die Rechnung.'),
-        [opt(`Falsch. Das ist der Umfang. Richtig ist A = ${n2t(p3(r * r))} cm².`, true), opt('Richtig. Der Flächeninhalt ist 2 · π · r.', false, UF), opt(`Falsch. Richtig ist A = ${n2t(p3(4 * r * r))} cm².`, false, RD)], hK1G,
+        [opt(`Falsch. Das ist der Umfang. Richtig ist A = ${n2t(p3(r * r))} cm².`, true), opt('Richtig. Der Flächeninhalt ist 2 · π · r.', false, UF), opt(`Falsch. Gerechnet wird mit dem Durchmesser. Richtig ist A = ${n2t(p3(4 * r * r))} cm².`, false, RD)], hK1G,
         { nachweis: [KR('inhalt', { r })] }); },
     () => { const r = wahl([1, 2, 3]), k = wahl([2, 3]), wort = k === 2 ? 'doppelt' : 'dreimal';
       return aw(Z(`Kreis B hat einen ${wort} so langen Radius wie Kreis A.`, 'Vergleiche die Flächeninhalte.'),
@@ -90,7 +90,7 @@ export function flaeche9() {
   const hK1E = H('E', 'A = π · r². Bleibt π im Ergebnis stehen, ist das Ergebnis genau. Bei Flächeneinheiten ist die Umrechnungszahl 100.');
   S(K1, 'E', [
     () => { const r = wahl([25, 35, 45, 60]), was = wahl(['Ein Funkmast', 'Ein Leuchtfeuer', 'Ein Sender']);
-      return zp(Z(`${was} reicht ${r} m weit in alle Richtungen.`, 'Wie groß ist die Fläche, die er erreicht?', RUNDE), (p) => p * r * r, [[(p) => 2 * p * r, UF], [(p) => 4 * p * r * r, RD]], hK1E, { einheit: 'm²', nachweis: [KR('inhalt', { r })] }); },
+      return zp(Z(`${was} reicht ${r} m weit in alle Richtungen.`, 'Wie groß ist die kreisförmige Fläche, die er erreicht?', RUNDE), (p) => p * r * r, [[(p) => 2 * p * r, UF], [(p) => 4 * p * r * r, RD]], hK1E, { einheit: 'm²', nachweis: [KR('inhalt', { r })] }); },
     () => { const d = wahl([6, 8, 10, 14, 18, 22]), r = d / 2;
       return wahl1(Z(`Ein Kreis hat den Durchmesser d = ${d} cm.`, 'Gib den Flächeninhalt genau an, als Vielfaches von π.'), `${r * r}π cm²`, [[`${d * d}π cm²`, RD], [`${d}π cm²`, UF], [`${r}π cm²`, QD]], hK1E, { nachweis: [KR('inhalt', { d })] }); },
     () => { const r = zz(3, 13);
@@ -193,7 +193,7 @@ export function flaeche9() {
       return lueckenP(Z(`Ein Kreisring hat die Radien R = ${R} cm und r = ${r} cm.`, 'Gib den Flächeninhalt genau als Vielfaches von π an und als gerundete Zahl.', RUNDE, 'A = {{k}} · π cm²', 'A ≈ {{A}} cm²'), { k: lk(R * R - r * r, [[(R - r) ** 2, RDF], [R * R + r * r, SS]]), A: LP((p) => p * (R * R - r * r), [[(p) => p * (R - r) ** 2, RDF]]) }, hK2E,
         { nachweis: [RG('{{k}} · π ≈ {{A}}'), KR('ring', { R, r }, 'A')] }); },
     () => aw(Z('Der Flächeninhalt eines Kreises wird verdoppelt.', 'Wie ändert sich der Radius?'),
-      [opt('Er wird √2-mal so lang, also etwa 1,41-mal.', true), opt('Er wird doppelt so lang.', false, QD), opt('Er wird viermal so lang.', false, UF), opt('Er wird halb so lang.', false, SF)], hK2E,
+      [opt('Er wird √2-mal so lang.', true), opt('Er wird doppelt so lang.', false, QD), opt('Er wird viermal so lang.', false, UF), opt('Er wird halb so lang.', false, SF)], hK2E,
       { nachweis: [RG('√2 ≈ 1,41'), FREI('A = π · r²: Doppelter Flächeninhalt heißt doppeltes r², also r · √2.')] }),
   ]);
 

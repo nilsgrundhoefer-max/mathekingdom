@@ -184,7 +184,7 @@ const PASST_NUR_ZU = {
   umrechnungsrichtung: EINHEIT, umrechnungszahl: EINHEIT, 'einheiten-nicht-angeglichen': EINHEIT,
   'gestreckt-kein-winkel': /180|360|gestreckt|Vollwinkel/i,
   'falsch-gerundet': /rund|überschl|ungefähr|schätz/i, 'runden-fuenf-ab': /rund|überschl/i,
-  'radius-durchmesser': /Radius|Durchmesser|Kreis|\br\b|\bd\b/,
+  'radius-durchmesser': /Radius|Durchmesser|[Kk]reis|\br\b|\bd\b/,
   'massstab-verkehrt': /Maßstab|Karte|Plan|Wirklichkeit|Modell|vergrößert|verkleinert/,
 };
 test('Fehlvorstellung: nur in Kapiteln, für die ihr Text geprüft ist', () => {

@@ -156,7 +156,7 @@ export function ausschnitt9() {
         { einheit: 'm²', bild: ausschnittBild(r, w, 'm'), nachweis: [KR('ausschnitt', { r, alpha: w })] }); },
     () => { const [r, w] = paarA([90, 60, 45], [6, 10, 20, 12]), kk = kind(), A = p3(r * r);
       return aw(Z(`Ein Kreisausschnitt hat r = ${r} cm und α = ${w}°.`, `${kk} rechnet: Aₛ = 3,14 · ${r}² cm² = ${n2t(A)} cm²`, 'Beurteile die Rechnung.'),
-        [opt(`Falsch. Das ist der ganze Kreis. Richtig ist Aₛ = ${n2t(aus(r, w))} cm².`, true), opt('Richtig. So groß ist der Kreisausschnitt.', false, AV), opt(`Falsch. Richtig ist Aₛ = ${n2t(aus(r, 2 * w))} cm².`, false, A180)], hB2G,
+        [opt(`Falsch. Das ist der ganze Kreis. Richtig ist Aₛ = ${n2t(aus(r, w))} cm².`, true), opt('Richtig. So groß ist der Kreisausschnitt.', false, AV), opt(`Falsch. Geteilt wird durch 180°. Richtig ist Aₛ = ${n2t(aus(r, 2 * w))} cm².`, false, A180)], hB2G,
         { bild: ausschnittBild(r, w, 'cm'), nachweis: [KR('ausschnitt', { r, alpha: w })] }); },
     () => { const w = wahl([90, 60, 180, 45, 120]), n = 360 / w, a = wahl([78.5, 12.5, 31.4, 20, 15.7]);
       return luecken(Z(`Ein Kreisausschnitt ist ${n2t(a)} cm² groß.`, `Der Mittelpunktswinkel ist α = ${w}°.`, 'Wie groß ist die ganze Kreisfläche?', `360° : ${w}° = {{n}}`, 'A = {{A}} cm²'),
