@@ -12,13 +12,13 @@ const ggt = (a, b) => (b ? ggt(b, a % b) : Math.abs(a));
 export const kuerze = ({ z, n }) => { const g = ggt(z, n) || 1; return { z: z / g, n: n / g }; };
 export const wertGleich = (a, b) => Boolean(a && b) && a.z * b.n === b.z * a.n;
 
-// „2,5“, „2.5“ oder „12“ als Bruch: 2,5 ist 25 Zehntel. Höchstens vier Nachkommastellen.
+// „2,5“, „2.5“ oder „12“ als Bruch: 2,5 ist 25 Zehntel. Höchstens sechs Nachkommastellen (Klasse 9, ADR 0078: 10⁻⁵ = 0,00001; vorher vier).
 // Klasse 7 (ADR 0043): Ein Vorzeichen davor zählt mit („−2,5“, „-2,5“, „+3“). Der Zähler trägt es.
 const VORZEICHEN = '[+\\-−–]';
 const minus = (zeichen) => Boolean(zeichen) && zeichen !== '+';
 export function leseDezimal(text) {
   const s = String(text ?? '').replace(/[\s\u00a0\u202f']/g, '').replace('.', ',');
-  const m = s.match(new RegExp(`^(${VORZEICHEN}?)(\\d+)(?:,(\\d{1,4}))?$`));
+  const m = s.match(new RegExp(`^(${VORZEICHEN}?)(\\d+)(?:,(\\d{1,6}))?$`));
   return m ? { z: (minus(m[1]) ? -1 : 1) * Number(m[2] + (m[3] ?? '')), n: 10 ** (m[3]?.length ?? 0), stellen: m[3]?.length ?? 0 } : null;
 }
 // „3⁄4“, „3/4“, „1 3⁄4“ oder eine ganze Zahl als { g, z, n }: Ganze, Zähler, Nenner. null, wenn es kein Bruch ist.
@@ -86,6 +86,7 @@ export function pruefeBruch(aufgabe, eingabe) {
 }
 // Hinweise zum Nachbessern. Sie kosten keinen Versuch (höchstens zweimal je Aufgabe, danach zählt die Eingabe als Fehlversuch).
 export const NACHBESSERN = {
+  'runden-knapp': 'Fast richtig: Du liegst nur in der letzten Stelle daneben. Prüfe noch einmal, ob du richtig gerundet hast. Das kostet dich keinen Versuch.',
   // Klasse 7, Kapitel 3 (ADR 0061): Der Term ist gleichwertig, aber noch nicht fertig, oder er lässt sich nicht lesen.
   ...NACHBESSERN_TERM,
   // Klasse 7, Kapitel 4 (ADR 0062): Umformungskette und Lösung einer Gleichung.

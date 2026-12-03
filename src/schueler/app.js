@@ -1274,10 +1274,11 @@ export function eingabefelder(auf, a, gesperrt) {
       // Der Knopf „±“ fehlt dort, damit nicht zwei Zeichen hintereinander stehen. Eine negative Zahl stünde in Klammern.
       const nachZeichen = new Set([...auf.text.matchAll(/[+−] \{\{(\w+)\}\}/g)].map((m) => m[1]));
       const luecke = (name) => (auf.ziffernfelder ? ziffernfeld(`luecke-${name}`, letzte?.[name]) : zahlfeld(`luecke-${name}`, null, letzte?.[name], nachZeichen.has(name)));
-      const einfach = (text) => text.split(/(\{\{\w+\}\})/).map((stueck) => { const m = stueck.match(/^\{\{(\w+)\}\}$/); return m ? luecke(m[1]) : stueck; });
+      // Klasse 9 (ADR 0078): Eine Lücke, deren Name mit „hoch“ beginnt, ist eine Hochzahl („3,2 · 10{{hoch}}“) und steht hochgestellt.
+      const einfach = (text) => text.split(/(\{\{\w+\}\})/).map((stueck) => { const m = stueck.match(/^\{\{(\w+)\}\}$/); return m ? (m[1].startsWith('hoch') ? h('sup', { class: 'hochluecke' }, luecke(m[1])) : luecke(m[1])) : stueck; });
       // Klasse 7 (ADR 0043), seit Version 0.66 in allen Klassen: Rechenzeichen, Klammer, Lücke, Einheit und Satzzeichen bleiben beim Umbruch zusammen.
       // Eine Zeile endet so nie mit „=“ oder „(“ und beginnt nie mit einem Punkt (Audit L051).
-      const mitLuecken = (text) => text.split(/((?:[=+−·:<>] )?\(?\{\{\w+\}\}\)?(?: (?:€|°C|°F|K|Grad|mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s)(?![\wäöü]))?[.,;!?]?)/).map((stueck, i) => (i % 2 ? h('span', { class: 'lueckensatz' }, einfach(stueck)) : stueck));
+      const mitLuecken = (text) => text.split(/((?:[=+−·:<>] )?(?:\d+(?=\{\{hoch))?\(?\{\{\w+\}\}\)?(?: (?:€|°C|°F|K|Grad|mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s)(?![\wäöü]))?[.,;!?]?)/).map((stueck, i) => (i % 2 ? h('span', { class: 'lueckensatz' }, einfach(stueck)) : stueck));
       // Klasse 6 (ADR 0037): Steht eine Lücke im Zähler oder im Nenner, wird der Bruch gestapelt gezeichnet, mit dem Feld an seinem Platz.
       const BRUCH = /(?<!\{[^{}]*)((?:\d+\u202f)?(?:\{\{\w+\}\}|\d+)\u2044(?:\{\{\w+\}\}|\d+))/;
       const setze = (text) => text.split(BRUCH).map((stueck, i) => {
@@ -1569,7 +1570,7 @@ function loesungstext(auf) {
       // Klasse 6, Kapitel 8 (ADR 0058): Beim erfundenen Datensatz ist die Lösung nur ein Beispiel.
       if (auf.datensatz) return `zum Beispiel ${Object.values(auf.luecken).map((l) => gliedere(l.loesung)).join(', ')}`;
       const saetze = auf.text.split(/(?<=[.?!:])\s+(?=\S)/), mit = saetze.filter((t) => t.includes('{{'));
-      return (mit.length ? mit : saetze).join(' ').replace(/\{\{(\w+)\}\}/g, (_, n) => gliedere(auf.luecken[n].loesung)).replace(/[\s.]+$/, '');
+      return (mit.length ? mit : saetze).join(' ').replace(/\{\{(\w+)\}\}/g, (_, n) => (n.startsWith('hoch') ? M.hochzahl(auf.luecken[n].loesung) : gliedere(auf.luecken[n].loesung))).replace(/[\s.]+$/, '');
     }
     case 'zuordnen': return auf.paare.map((p) => `${p.links} ist ${p.rechts}`).join(', ');
     case 'sachaufgabe': return auf.teile.map((t, i) => `${'abcdef'[i]}) ${t.optionen ? t.optionen.filter((o) => o.richtig).map((o) => o.text).join(' · ') : zahl(t)}`).join('  ');

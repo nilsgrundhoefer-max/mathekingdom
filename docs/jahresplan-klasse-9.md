@@ -1,0 +1,108 @@
+# Jahresplan Klasse 9
+
+Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 9, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744391-2), und das Kompetenzraster des Verlags zu Klasse 9 (Klett 2019), beide von der Lehrkraft am 02.12.2026 geliefert. Dazu Kopiervorlagen zu den Kapiteln 4 (KV 54 bis 56), 5 (KV 68 und 69) und 7 (KV 95 bis 98) als Beispiele für die Schwierigkeitsstufen. Zu Kapitel 1 gibt es keine Kopiervorlagen.
+
+Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 8.
+Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 02.12.2026 (ADR 0078). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut ist bisher nur Kapitel 1.
+
+Eine Niveauübersicht der Lehrkraft gibt es für Klasse 9 noch nicht. Die Stufen von Kapitel 1 stehen in ADR 0078. Die Nummern im Bildungsplan 2016 sind noch nicht eingetragen.
+
+## Regeln für die Marken im Buch
+
+- **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
+- **EXTRA am Computer** (Kapitel 8): lässt sich nicht automatisch auswerten und entfällt.
+- **Sternchen** (nicht verbindlich für den Hauptschulabschluss): Marke „Pflicht ab M“. Die Einheit hat Aufgaben auf allen vier Stufen. Wer ein Zielniveau unter M hat, erlebt sie als freiwilligen Abstecher auf seiner eigenen Stufe (ADR 0044).
+- **Ganze Kapitel mit Sternchen** (2 Quadratische Gleichungen, 3 Ähnlichkeit, 5 Quadratische Funktionen): Jede Einheit außer den EXTRA-Abstechern ist Pflicht ab M.
+- Alle Lernziele haben je sechs Aufgaben auf F, G, M und E.
+
+## Kapitel 1: Potenzen. Wurzeln
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 1.1 | Potenzen |  | Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.<br>Ich kann Potenzen vergleichen und dabei auf Vorzeichen und Klammern achten. |
+| 1.2 | Zehnerpotenzen |  | Ich kann große Zahlen mit Zehnerpotenzen schreiben, auch in wissenschaftlicher Schreibweise.<br>Ich kann kleine Zahlen mit Zehnerpotenzen schreiben und Vorsätze wie Kilo, Milli und Mikro nutzen. |
+| 1.3 | Quadratwurzeln |  | Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.<br>Ich kann mit Quadratwurzeln Seitenlängen von Quadraten bestimmen, auch aus Dezimalzahlen und Brüchen. |
+| 1.4 | Bestimmen von Quadratwurzeln |  | Ich kann angeben, zwischen welchen ganzen Zahlen eine Quadratwurzel liegt.<br>Ich kann Quadratwurzeln durch Probieren auf eine vorgegebene Stelle genau bestimmen. |
+| 1.X1 | Quadratwurzeln ziehen wie Heron | EXTRA | Ich kann mit dem Heron-Verfahren Quadratwurzeln näherungsweise bestimmen. |
+| 1.X2 | Rational, nicht rational | EXTRA | Ich kann rationale und irrationale Zahlen unterscheiden. |
+| 1.5 | Quadratwurzeln multiplizieren und dividieren | Pflicht ab M | Ich kann Quadratwurzeln multiplizieren und so geschickt rechnen.<br>Ich kann Quadratwurzeln dividieren, auch Quadratwurzeln aus Brüchen. |
+| 1.6 | Rechnen mit Quadratwurzeln | Pflicht ab M | Ich kann teilweise die Wurzel ziehen und so Quadratwurzeln vereinfachen.<br>Ich kann Quadratwurzelterme zusammenfassen, ausklammern und Klammern auflösen. |
+| 1.7 | Kubikwurzeln und n-te Wurzeln |  | Ich kann Kubikwurzeln berechnen, auch an Würfeln.<br>Ich kann n-te Wurzeln berechnen und mit Potenzen prüfen. |
+
+Gebaut in Version 0.95 (ADR 0078): 16 Lernziele, zusammen 384 Aufgaben, 6 je Niveau und Lernziel. F hat immer ein Bild und rechnet mit natürlichen Zahlen (Quadratzahlen bis 15², Kubikzahlen bis 5³, Zehnerpotenzen bis 10⁶). G nimmt ganze Zahlen und negative Basen dazu, Quadratzahlen bis 20², negative Hochzahlen nur bei 10. M nimmt Dezimalzahlen und Brüche dazu und rechnet rückwärts. E rechnet mit Variablen, mehrschrittig, sucht Fehler und begründet. Kein Taschenrechner. Die Term-Eingabe hat eine Taste √. Heftaufgaben in 1.2, 1.4, 1.6 und im Heron-Abstecher auf M und E, zusammen 12.
+
+## Kapitel 2: Quadratische Gleichungen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 2.1 | Rein quadratische Gleichungen | Pflicht ab M | Ich kann rein quadratische Gleichungen und Textaufgaben dazu lösen. |
+| 2.2 | Gemischt quadratische Gleichungen | Pflicht ab M | Ich kann mithilfe von Algorithmen gemischt quadratische Gleichungen lösen. |
+| 2.3 | Lösungsformel | Pflicht ab M | Ich kann mittels der Lösungsformel Gleichungen lösen und die Anzahl der Lösungen bestimmen. |
+| 2.X1 | Satz von Vieta | EXTRA | Ich kann mit dem Satz von Vieta Lösungen von Gleichungen überprüfen und Gleichungen aufstellen. |
+| 2.4 | Bruchgleichungen | Pflicht ab M | Ich kann Bruchgleichungen und Textaufgaben dazu lösen. |
+| 2.X2 | Wurzelgleichungen | EXTRA | Ich kann Wurzelgleichungen durch einmaliges Quadrieren und Äquivalenzumformung lösen. |
+
+## Kapitel 3: Ähnlichkeit
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 3.1 | Vergrößern. Verkleinern | Pflicht ab M | Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen. |
+| 3.X1 | Zentrische Streckung | EXTRA | Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen. |
+| 3.2 | Ähnliche Figuren | Pflicht ab M | Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen. |
+| 3.3 | Ähnlichkeitssätze für Dreiecke | Pflicht ab M | Ich kann die Ähnlichkeitssätze für Dreiecke anwenden. |
+| 3.4 | Strahlensätze | Pflicht ab M | Ich kann Strahlensatzfiguren erkennen und Strahlensätze anwenden. |
+
+## Kapitel 4: Satz des Pythagoras
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 4.1 | Satz des Pythagoras |  | Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen. |
+| 4.X1 | Den Satz des Pythagoras beweisen | EXTRA | Ich kann den Satz des Pythagoras beweisen. |
+| 4.X2 | Die Umkehrung des Satzes des Pythagoras | EXTRA | Ich kann die Umkehrung des Satzes des Pythagoras beweisen. |
+| 4.2 | Länge von Hypotenuse und Kathete berechnen |  | Ich kann mit dem Satz des Pythagoras Hypotenusen und Katheten im rechtwinkligen Dreieck berechnen und so Entfernungen im Koordinatensystem bestimmen. |
+| 4.3 | Der Satz des Pythagoras in ebenen Figuren |  | Ich kann Streckenlängen in Flächen, Umfang und Flächeninhalt einer Figur berechnen, um Anwendungsaufgaben zu lösen. |
+| 4.4 | Der Satz des Pythagoras in Körpern |  | Ich kann Strecken, Umfang und Flächeninhalte in Körpern berechnen, um Anwendungsaufgaben zu lösen. |
+| 4.X3 | Formeln mit dem Satz des Pythagoras aufstellen | EXTRA | Ich kann Strecken in ebenen Flächen bestimmen und Aufgaben in Abhängigkeit von Formvariablen lösen. |
+
+## Kapitel 5: Quadratische Funktionen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 5.1 | Die quadratische Funktion y = x² + c | Pflicht ab M | Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen. |
+| 5.2 | Die quadratische Funktion y = ax² + c | Pflicht ab M | Ich kann Funktionen ihren Funktionsgleichungen zuordnen, die Veränderung der Normalparabel beschreiben und die Punktprobe anwenden. |
+| 5.3 | Die Scheitelform y = (x − d)² + e | Pflicht ab M | Ich kann die Scheitelform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. |
+| 5.4 | Die Normalform y = x² + bx + c | Pflicht ab M | Ich kann die Normalform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. |
+| 5.X1 | Die allgemeine quadratische Funktion y = a(x − d)² + e | EXTRA | Ich kann den Scheitelpunkt bestimmen und Normalform und Scheitelform ineinander umwandeln. |
+| 5.5 | Nullstellen | Pflicht ab M | Ich kann Nullstellen, ihre Anzahl und die zugehörige Funktionsgleichung bestimmen. |
+| 5.6 | Schnittpunkte | Pflicht ab M | Ich kann Koordinaten von Schnittpunkten ermitteln und Funktionsgleichungen angeben. |
+| 5.7 | Modellieren | Pflicht ab M | Ich kann Parabelgleichungen bestimmen und Modellierungsaufgaben lösen. |
+
+## Kapitel 6: Kreis
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 6.1 | Kreisumfang |  | Ich kann den Umfang, Radius und Durchmesser von Kreisen berechnen. |
+| 6.2 | Kreisfläche |  | Ich kann die Formel zur Kreisflächenberechnung anwenden, umstellen und damit Sachaufgaben lösen. |
+| 6.X1 | Wir nähern uns π | EXTRA | Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren. |
+| 6.3 | Kreisausschnitt | Pflicht ab M | Ich kann die Formel zur Flächenberechnung von Kreisausschnitten und die Formel zur Längenberechnung von Kreisbögen anwenden. |
+| 6.4 | Zusammengesetzte Figuren |  | Ich kann Figuren in Teilflächen zerlegen und so Umfang und Flächeninhalt bestimmen und Anwendungsaufgaben lösen. |
+
+## Kapitel 7: Zylinder. Pyramide
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 7.1 | Zylinder und Pyramide im Schrägbild |  | Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen. |
+| 7.2 | Zylinder. Oberflächeninhalt |  | Ich kann zur Berechnung des Oberflächeninhaltes eines Zylinders sein Netz zeichnen und fehlende Größen durch Formelumstellung bestimmen. |
+| 7.3 | Zylinder. Volumen |  | Ich kann das Volumen eines Zylinders berechnen und fehlende Größen durch Formelumstellung bestimmen. |
+| 7.4 | Pyramide. Oberflächeninhalt |  | Ich kann den Oberflächeninhalt von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. |
+| 7.5 | Pyramide. Volumen |  | Ich kann das Volumen von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. |
+| 7.6 | Zusammengesetzte Körper |  | Ich kann Teilkörper zusammengesetzter Figuren benennen und die Oberfläche und das Volumen berechnen. |
+
+## Kapitel 8: Zufall und Wahrscheinlichkeit
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 8.1 | Richtig zählen |  | Ich kann die Anzahl der Kombinationsmöglichkeiten mittels Tabelle oder Baumdiagramm bestimmen. |
+| 8.2 | Wahrscheinlichkeiten bei Zufallsexperimenten |  | Ich kann Ergebnisse von Zufallsexperimenten angeben, deren Wahrscheinlichkeiten und die Wahrscheinlichkeiten von Ereignissen berechnen und Zufallsexperimente darstellen. |
+| 8.3 | Gegenereignis | Pflicht ab M | Ich kann Gegenereignisse formulieren und mit ihrer Hilfe die Wahrscheinlichkeit von Ereignissen berechnen. |
+| 8.4 | Wahrscheinlichkeiten schätzen |  | Ich kann Wahrscheinlichkeiten auf der Basis von Datenmaterial bestimmen, Zufallsexperimente selbst durchführen, Wahrscheinlichkeiten schätzen und statistische Aussagen nach Stichproben machen. |

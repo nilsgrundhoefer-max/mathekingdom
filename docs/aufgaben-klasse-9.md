@@ -1,0 +1,1724 @@
+# Aufgaben Klasse 9: Übersicht zur Durchsicht
+
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (384 Aufgaben). Nicht von Hand bearbeiten.
+
+Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
+
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 384).
+
+## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
+
+Grundlage, die F übt: Zu einem Bild aus Quadraten oder Würfeln das Produkt gleicher Faktoren als Potenz schreiben und mit natürlichen Zahlen ausrechnen
+
+Baut auf: 5.4.4-P1 (Ich kann ein Produkt aus gleichen Faktoren als Potenz schreiben und Basis und Exponent benennen.), 5.4.4-P2 (Ich kann Potenzen berechnen, auch Quadratzahlen und Zehnerpotenzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Potenz ist eine kurze Malaufgabe mit gleichen Faktoren. Die Hochzahl sagt, wie oft der Faktor vorkommt. *Beispiel:* 2 · 2 · 2 = 2³ = 8. Die 2 kommt dreimal vor. *Lösungsschritt:* Schau ins Bild. Zähle, wie oft du malnehmen musst. Rechne dann Schritt für Schritt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zähle die Kästchen im Quadrat. / Ergänze: 3 · 3 = 3² = ▢ _(Bild: Quadrat aus 3 · 3 Kästchen)_ Lösung: a = **9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der große Würfel besteht aus kleinen Würfeln. / Ergänze: 4 · 4 · 4 = 4³ = ▢ _(Bild: wurzelwuerfel)_ Lösung: a = **64**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte verdoppeln sich bei jeder Stufe. / Ergänze: 2 · 2 · 2 · 2 = 2▢ = ▢ _(Bild: potenzreihe)_ Lösung: hoch = **4**, a = **16**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Potenz zum Bild an. _(Bild: Quadrat aus 8 · 8 Kästchen)_
+  - ☐ 8³
+  - ☐ 2⁸
+  - ☑ 8²
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 10 · 10 · 10 = 10▢ / Ergänze die Zahl: 10▢ = ▢ _(Bild: Stellenwerttafel, Spalten T H Z E: 1 0 0 0)_ Lösung: hoch = **3**, hoch2 = **3**, a = **1000**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Patchworkdecke hat 8 Reihen. / In jeder Reihe sind 8 Stoffquadrate. / Berechne die Anzahl der Stoffquadrate: 8² = ▢ _(Bild: rechtecke)_ Lösung: a = **64**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Potenz nimmst du die Basis so oft mit sich selbst mal, wie der Exponent sagt. *Beispiel:* 3⁴ = 3 · 3 · 3 · 3 = 81. *Lösungsschritt:* Schreibe die Potenz als Malaufgabe aus. Rechne dann von links nach rechts.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 2⁶. Lösung: **64**. Typische Fehler: 12 (potenz-mal-exponent), 36 (potenz-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz. / 2 · 2 · 2 · 2 = ▢▢ _(Bild: potenzreihe)_ Lösung: b = **2**, hoch = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kiste hat die Form eines Würfels mit der Kante 5 dm. / Berechne das Volumen der Kiste in dm³. _(Bild: wurzelwuerfel)_ Lösung: **125 dm³**. Typische Fehler: 15 (potenz-mal-exponent), 150 (volumen-oberflaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 13². _(Bild: quadrattafel)_ Lösung: **169**. Typische Fehler: 26 (potenz-mal-exponent).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Vergleiche 4³ und 3⁴. / Kreuze die richtige Aussage an. _(Bild: potenzreihe)_
+  - ☑ 4³ < 3⁴
+  - ☐ 4³ = 3⁴
+  - ☐ 4³ > 3⁴
+- `06` AFB III · _Argumentieren_ · Jonas rechnet: 6³ = 18. / Beurteile die Rechnung. _(Bild: wurzelwuerfel)_
+  - ☑ Stimmt nicht. / Richtig ist 216.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 729.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Potenz mit Dezimalzahl oder Bruch nimmst du die Basis so oft mal, wie der Exponent sagt. Beim Bruch potenzierst du Zähler und Nenner. *Lösungsschritt:* Schreibe die Potenz als Produkt aus. Zähle am Ende die Stellen nach dem Komma.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 0,2³. Lösung: **0,008**. Typische Fehler: 0,6 (potenz-mal-exponent), 0,08 (mal-komma-wie-plus).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne: (3⁄4)³ = ▢⁄▢ Lösung: z = **27**, n = **64**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Hochzahl: 3▢ = 243 Lösung: hoch = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz und berechne. / 0,1 · 0,1 · 0,1 · 0,1 · 0,1 = 0,1▢ = ▢ Lösung: hoch = **5**, a = **0,00001**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Nährlösung verdoppelt sich die Zahl der Bakterien jede Stunde. / Am Anfang ist es 1 Bakterium. Berechne die Anzahl nach 9 Stunden. / 2▢ = ▢ Lösung: hoch = **9**, a = **512**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ 2³ = 3²
+  - ☑ 2⁴ = 4²
+  - ☑ 0,1³ = 0,001
+  - ☐ 1¹⁰ = 10
+  - ☑ 0,5² < 0,5
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Potenz ist ein Produkt aus gleichen Faktoren. Setze Zahlen für Variablen in Klammern ein und rechne die Potenz vor dem Malnehmen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 3x³ für x = 4. Lösung: **192**. Typische Fehler: 1728 (klammer-ignoriert), 36 (potenz-mal-exponent).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (−0,5)³. Lösung: **−0,125**. Typische Fehler: 0,125 (potenz-vorzeichen), −1,5 (potenz-mal-exponent).
+- `03` AFB II · _Probleme lösen_ · Bestimme die Zahl x mit x³ = 216. Lösung: **6**. Typische Fehler: −6 (potenz-vorzeichen), 72 (kubikwurzel-geteilt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (−1)¹⁰⁰ = 1
+  - ☑ 2¹⁰ > 10³
+  - ☐ 3⁴ = 4³
+  - ☐ (−1)⁹⁹ = 1
+  - ☐ (1⁄2)³ = 1⁄6
+  - ☑ 0,1⁴ = 0,0001
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat aus Stoff wird in 4 gleiche Quadrate geschnitten. / Jedes neue Quadrat wird wieder in 4 Quadrate geschnitten. / Berechne die Anzahl der Quadrate nach 6 Schritten. / 4▢ = ▢ Lösung: hoch = **6**, a = **4096**
+- `06` AFB III · _Argumentieren_ · Mara behauptet: 2³ = 3². / Beurteile die Behauptung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 8.
+  - ☐ Stimmt nicht. Richtig ist 9.
+  - ☐ Stimmt nicht. Richtig ist 6.
+
+## 9.1.1-P2: Ich kann Potenzen vergleichen und dabei auf Vorzeichen und Klammern achten.
+
+Grundlage, die F übt: Zwei Potenzen mit kleinen natürlichen Zahlen ausrechnen und vergleichen, auch 2 · 3² und (2 · 3)²
+
+Baut auf: 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.), 7.1.6-P2 (Ich kann rationale Zahlen multiplizieren, auch mit mehreren Faktoren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Was in der Klammer steht, rechnest du zuerst. Ohne Klammer gehört die Hochzahl nur zur Zahl davor. *Beispiel:* (2 · 4)² = 8² = 64. Erst die Klammer. *Lösungsschritt:* Schau ins Bild. Zähle die Kästchen. Rechne dann die Potenz aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Quadrat A hat 5² Kästchen. / Quadrat B hat 6² Kästchen. / Kreuze die richtige Aussage an. _(Bild: rechtecke)_
+  - ☑ 5² < 6²
+  - ☐ 5² = 6²
+  - ☐ 5² > 6²
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild links sind 2 Quadrate mit 3² Kästchen. / Ergänze: 2 · 3² = 2 · ▢ = ▢ _(Bild: rechtecke)_ Lösung: a = **9**, b = **18**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat die Seite 2 · 4. / Ergänze: (2 · 4)² = 8² = ▢ _(Bild: rechtecke)_ Lösung: a = **64**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte verdoppeln sich bei jeder Stufe. / Ergänze die letzte Stufe: 2⁵ = ▢ _(Bild: potenzreihe)_ Lösung: a = **32**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Links sind 4² Kästchen. / Rechts sind 2⁴ Kästchen. / Kreuze die richtige Aussage an. _(Bild: rechtecke)_
+  - ☐ 4² < 2⁴
+  - ☐ 4² > 2⁴
+  - ☑ 4² = 2⁴
+- `06` AFB I · _Probleme lösen_ · Vergleiche 3², 2², 1⁵. / Kreuze die größte Zahl an. _(Bild: quadrattafel)_
+  - ☐ 2²
+  - ☐ 1⁵
+  - ☑ 3²
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Klammer wird das Minus mitgenommen: (−3)² = 9. Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −9. *Beispiel:* (−2)² = (−2) · (−2) = 4. *Lösungsschritt:* Prüfe zuerst: Steht das Minus in der Klammer? Rechne dann die Potenz aus und setze das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−7)². _(Bild: rechtecke)_ Lösung: **49**. Typische Fehler: −49 (potenz-vorzeichen), −14 (potenz-mal-exponent).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne −3². _(Bild: rechtecke)_ Lösung: **−9**. Typische Fehler: 9 (potenz-vorzeichen), −6 (potenz-mal-exponent).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (−2)³. _(Bild: wurzelwuerfel)_ Lösung: **−8**. Typische Fehler: 8 (potenz-vorzeichen), −6 (potenz-mal-exponent).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ (3 · 3)² = 3 · 3²
+  - ☐ 3 · 3² = 81
+  - ☑ (3 · 3)² = 81
+  - ☑ 3 · 3² = 27
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 5 Schachteln. / In jeder Schachtel sind 5 Beutel. / In jedem Beutel sind 5 Murmeln. / Berechne die Anzahl der Murmeln: 5▢ = ▢ Lösung: hoch = **3**, a = **125**
+- `06` AFB III · _Argumentieren_ · Paul rechnet: −6² = 36. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 12.
+  - ☑ Stimmt nicht. / Richtig ist −36.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine negative Basis mit gerader Hochzahl gibt ein positives Ergebnis, mit ungerader Hochzahl ein negatives. Ohne Klammer gehört das Minus nicht zur Basis. *Lösungsschritt:* Bestimme zuerst das Vorzeichen. Rechne dann den Betrag der Potenz aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−0,3)². Lösung: **0,09**. Typische Fehler: −0,09 (potenz-vorzeichen), −0,6 (potenz-mal-exponent).
+- `02` AFB II · _Probleme lösen_ · Vergleiche (−2)⁴, −2⁴, (−2)³, 2³. / Kreuze die größte Zahl an.
+  - ☐ −2⁴
+  - ☐ (−2)³
+  - ☐ 2³
+  - ☑ (−2)⁴
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (−0,3)³. Lösung: **−0,027**. Typische Fehler: 0,027 (potenz-vorzeichen), −0,9 (potenz-mal-exponent).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (−1)⁴ = 1
+  - ☐ −1⁴ = 1
+  - ☐ −4² = (−4)²
+  - ☑ (−4)³ = −4³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Ball fällt aus 16 m Höhe. / Nach jedem Aufprall springt er halb so hoch wie vorher. / Berechne die Höhe nach dem 2. Aufprall: 16 · 0,5² Lösung: **4 m**.
+- `06` AFB III · _Argumentieren_ · Ole rechnet: (−2)⁶ = −64. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 64.
+  - ☐ Stimmt nicht. Richtig ist −12.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Achte auf Klammern: −a² ist −(a · a), (−a)² ist (−a) · (−a). Eine gerade Hochzahl macht jede Basis außer 0 positiv.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−1)²⁰²⁶ + (−1)²⁰²⁵ + (−1)². Lösung: **1**. Typische Fehler: 3 (potenz-vorzeichen), −1 (potenz-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (1⁄2)² = 1⁄4
+  - ☐ 1,1² < 1,1
+  - ☑ (2⁄3)² < 2⁄3
+  - ☑ 0,9² < 0,9
+  - ☐ (3⁄2)² < 3⁄2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Setze a = −3 ein. / −a² = ▢ / (−a)² = ▢ / a³ = ▢ Lösung: a = **−9**, b = **9**, c = **−27**
+- `04` AFB III · _Argumentieren_ · Die Variable a steht für eine Zahl, die nicht 0 ist. / Kreuze alle Aussagen an, die für jede solche Zahl stimmen.
+  - ☑ −a² < 0
+  - ☐ a³ > 0
+  - ☑ (−a)² = a²
+  - ☑ a² > 0
+  - ☐ (−a)³ = a³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena erzählt ein Geheimnis an 3 Personen weiter. / Jede dieser Personen erzählt es an 3 neue Personen. / Berechne, wie viele Personen es in der 5. Runde neu hören. Lösung: **243**. Typische Fehler: 15 (potenz-mal-exponent), 125 (potenz-vertauscht).
+- `06` AFB III · _Probleme lösen_ · Vergleiche −2⁴, (−1)⁹⁹, −(−3)², (−2)³. / Kreuze die kleinste Zahl an.
+  - ☐ −(−3)²
+  - ☐ (−2)³
+  - ☐ (−1)⁹⁹
+  - ☑ −2⁴
+
+## 9.1.2-Z1: Ich kann große Zahlen mit Zehnerpotenzen schreiben, auch in wissenschaftlicher Schreibweise.
+
+Grundlage, die F übt: In der Stellenwerttafel die Nullen einer Stufenzahl zählen und als Hochzahl von 10 schreiben
+
+Baut auf: 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.), 5.2.2-B1 (Ich kann große Zahlen lesen und in Ziffern schreiben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei 10 hoch einer Zahl schreibst du eine 1 und so viele Nullen, wie die Hochzahl sagt. *Beispiel:* 10³ = 1000. Das sind 3 Nullen. *Lösungsschritt:* Schau in die Stellenwerttafel. Zähle die Nullen hinter der ersten Ziffer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 10⁵ = ▢ _(Bild: Stellenwerttafel, Spalten HT ZT T H Z E: 1 0 0 0 0 0)_ Lösung: a = **100000**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Zehnerpotenz: 10 000 = 10▢ _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 1 0 0 0 0)_ Lösung: hoch = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 7 · 10³ = 7 · ▢ = ▢ _(Bild: Stellenwerttafel, Spalten T H Z E: 7 0 0 0)_ Lösung: a = **1000**, b = **7000**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze die Zahl zu 2 · 10³ an. _(Bild: Stellenwerttafel, Spalten T H Z E: 2 0 0 0)_
+  - ☑ 2000
+  - ☐ 20 000
+  - ☐ 200
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Stadion hat 40 000 Plätze. / Ergänze: 40 000 = 4 · 10▢ _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 4 0 0 0 0)_ Lösung: hoch = **4**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ordne jeder Zehnerpotenz die Zahl zu. _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 1 0 0 0 0 0 0)_ Lösung: 10⁶ → 1 000 000, 10³ → 1000, 10⁴ → 10 000
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wissenschaftliche Schreibweise: eine Zahl von 1 bis unter 10 mal eine Zehnerpotenz. Die Hochzahl zählt, um wie viele Stellen das Komma wandert. *Beispiel:* 48 000 = 4,8 · 10⁴. Das Komma wandert 4 Stellen. *Lösungsschritt:* Setze das Komma hinter die erste Ziffer. Zähle die Stellen bis zum Ende der Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 830 000 = ▢ · 10▢ _(Bild: Stellenwerttafel, Spalten HT ZT T H Z E: 8 3 0 0 0 0)_ Lösung: a = **8,3**, hoch = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 4,5 · 10⁶ als Zahl. Lösung: **4500000**. Typische Fehler: 45000000 (potenz-nullen), 450000 (potenz-nullen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Jupiter ist von der Sonne etwa 778 000 000 km entfernt. / Schreibe die Zahl in wissenschaftlicher Schreibweise. / 778 000 000 = ▢ · 10▢ _(Bild: Stellenwerttafel, Spalten HM ZM M HT ZT T H Z E: 7 7 8 0 0 0 0 0 0)_ Lösung: a = **7,78**, hoch = **8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 420 000 in wissenschaftlicher Schreibweise. / Kreuze die richtige Schreibweise an.
+  - ☐ 42 · 10⁴
+  - ☑ 4,2 · 10⁵
+  - ☐ 4,2 · 10⁴
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Vergleiche 3 · 10⁶ und 7 · 10⁵. / Kreuze die richtige Aussage an. _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 3 0 0 0 0 0 0 / · 7 0 0 0 0 0)_
+  - ☐ 3 · 10⁶ = 7 · 10⁵
+  - ☑ 3 · 10⁶ > 7 · 10⁵
+  - ☐ 3 · 10⁶ < 7 · 10⁵
+- `06` AFB III · _Argumentieren_ · Ida rechnet: 2,8 · 10³ = 28 000. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 2800.
+  - ☐ Stimmt nicht. / Richtig ist 280.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In der wissenschaftlichen Schreibweise steht vor der Zehnerpotenz eine Zahl von 1 bis unter 10. Bei 10³ · 10⁴ addierst du die Hochzahlen: 10³ · 10⁴ = 10⁷. *Lösungsschritt:* Schreibe zuerst die Vorzahl mit dem Komma hinter der ersten Ziffer. Zähle dann, um wie viele Stellen das Komma gewandert ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 663 000 000 = ▢ · 10▢ Lösung: a = **6,63**, hoch = **8**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne: (4 · 10³) · (2 · 10³) = ▢ · 10▢ Lösung: a = **8**, hoch = **6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Licht legt in einer Sekunde etwa 300 000 km zurück. / Im Heft: Berechne die Strecke in 100 Sekunden mit Zehnerpotenzen. / Gib sie in wissenschaftlicher Schreibweise an: ▢ · 10▢ km Lösung: a = **3**, hoch = **7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 8,06 · 10⁶ als Zahl. Lösung: **8060000**. Typische Fehler: 806000000 (potenz-nullen), 80600000 (potenz-nullen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Lichtjahr ist etwa 9,5 · 10¹² km lang. / Ein Stern ist 2 Lichtjahre entfernt. / Berechne die Entfernung in wissenschaftlicher Schreibweise: ▢ · 10▢ km Lösung: a = **1,9**, hoch = **13**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ 1,5 · 10⁸ < 9 · 10⁷
+  - ☑ 4,2 · 10⁶ > 9,8 · 10⁵
+  - ☐ 2,5 · 10³ = 250
+  - ☑ 6 · 10⁴ = 0,6 · 10⁵
+  - ☐ 10³ · 10⁴ = 10¹²
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe jede Zahl in die Form a · 10ⁿ mit 1 ≤ a < 10. Wird a zehnmal kleiner, wird die Hochzahl um 1 größer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,7 · 10⁵ = ▢ · 10▢ Lösung: a = **7**, hoch = **4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 880 · 10⁵ = ▢ · 10▢ Lösung: a = **8,8**, hoch = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne und schreibe wissenschaftlich: (9 · 10⁶) · (7 · 10⁶) = ▢ · 10▢ Lösung: a = **6,3**, hoch = **13**
+- `04` AFB III · _Argumentieren_ · Emre rechnet: (2 · 10⁴) · (4 · 10⁵) = 8 · 10²⁰. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 0,8 · 10²¹.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 8 · 10¹⁰.
+  - ☑ Stimmt nicht. Richtig ist 0,8 · 10¹⁰.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Die Sonne ist etwa 1,5 · 10⁸ km von der Erde entfernt. / Licht legt in einer Sekunde etwa 3 · 10⁵ km zurück. / Im Heft: Berechne mit Zehnerpotenzen, wie viele Sekunden das Licht von der Sonne zur Erde braucht. Lösung: **500 s**. Typische Fehler: 50 (potenz-nullen), 5000 (potenz-nullen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Schreibweisen an, die denselben Wert haben wie 3,6 · 10⁵.
+  - ☐ 36 · 10⁶
+  - ☑ 360 000
+  - ☑ 36 · 10⁴
+  - ☐ 360 · 10²
+  - ☑ 0,36 · 10⁶
+
+## 9.1.2-Z2: Ich kann kleine Zahlen mit Zehnerpotenzen schreiben und Vorsätze wie Kilo, Milli und Mikro nutzen.
+
+Grundlage, die F übt: Am Lineal und in der Stellenwerttafel ablesen, wie oft durch 10 geteilt wird
+
+Baut auf: 9.1.2-Z1 (Ich kann große Zahlen mit Zehnerpotenzen schreiben, auch in wissenschaftlicher Schreibweise.), 6.5.2-S1 (Ich kann Dezimalzahlen mit 10, 100 und 1000 multiplizieren und durch sie dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Teilen durch 10 wandert das Komma eine Stelle nach links. Durch 1000 heißt: drei Stellen nach links. *Beispiel:* 1 : 10 = 0,1. *Lösungsschritt:* Schau in die Stellenwerttafel. Schiebe die 1 so viele Stellen nach rechts, wie die Zahl Nullen hat.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 1 : 100 = ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h: 0 0 1)_ Lösung: a = **0,01**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Strecke von A bis B ist 1 mm lang. / Ein Millimeter ist der tausendste Teil von einem Meter. / Ergänze: 1 mm = ▢ m _(Bild: Lineal, 3 cm lang; die Strecke AB beginnt bei 0 mm und endet bei 1 mm)_ Lösung: a = **0,001**
+- `03` AFB I · _Probleme lösen (+ Kommunizieren)_ · Vergleiche 0,1 und 0,01 und 0,001. / Kreuze die kleinste Zahl an. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 0 1 · · / 0 0 1 · / 0 0 0 1)_
+  - ☑ 0,001
+  - ☐ 0,1
+  - ☐ 0,01
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kilo heißt: mal 1000. / Milli heißt: durch 1000. / Ergänze: 1 km = ▢ m _(Bild: Stellenwerttafel, Spalten T H Z E: 1 0 0 0)_ Lösung: a = **1000**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Haar ist 0,07 mm dick. / Unter dem Mikroskop sieht es 100-mal so dick aus. / Berechne: 0,07 · 100 = ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h: 0 0 7)_ Lösung: a = **7**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 0,0001 = 1 : ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 1)_ Lösung: a = **10000**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine negative Hochzahl bei 10 heißt: so oft durch 10 teilen. 10⁻² = 1 : 100 = 0,01. *Beispiel:* 10⁻¹ = 0,1. *Lösungsschritt:* Die Hochzahl ohne Minus sagt, an welcher Stelle nach dem Komma die 1 steht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Dezimalzahl: 10⁻⁵ = ▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 0 1)_ Lösung: a = **0,00001**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Zehnerpotenz: 0,0001 = 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 1)_ Lösung: hoch = **−4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Zelle ist 0,0007 m groß. / Schreibe die Zahl in wissenschaftlicher Schreibweise. / 0,0007 = 7 · 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 7)_ Lösung: hoch = **−4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Vorsatz die Zehnerpotenz zu. Lösung: Kilo → 10³, Mikro → 10⁻⁶, Milli → 10⁻³
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 0,00042 = ▢ · 10▢ _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t zt: 0 0 0 0 4 2)_ Lösung: a = **4,2**, hoch = **−4**
+- `06` AFB III · _Argumentieren_ · Elif rechnet: 10⁻⁴ = −10 000. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 0,00001.
+  - ☑ Stimmt nicht. / Richtig ist 0,0001.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Technische Schreibweise: Die Hochzahl ist durch 3 teilbar und passt zu einem Vorsatz. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹. *Lösungsschritt:* Verschiebe das Komma in Dreierschritten, bis vor dem Komma eine Zahl von 1 bis 999 steht. Zähle die Schritte für die Hochzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in technischer Schreibweise. / 0,013 m = ▢ · 10▢ m Lösung: a = **13**, hoch = **−3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Lichtblitz dauert 0,0000069 s. / Gib die Zeit in technischer Schreibweise an. / ▢ · 10▢ s Lösung: a = **6,9**, hoch = **−6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Festplatte speichert 3 · 10¹² Byte. / Ein Foto braucht 6 · 10⁶ Byte. / Berechne, wie viele Fotos auf die Festplatte passen. Lösung: **500000**. Typische Fehler: 50 (potenz-mal-exponent), 500000000000000000 (potenz-mal-exponent).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 3,7 · 10⁻³ als Dezimalzahl. Lösung: **0,0037**. Typische Fehler: 0,037 (potenz-nullen), 3700 (hochzahl-negativ-minus).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sandkorn ist 411 µm groß. / Rechne in Meter um und schreibe technisch. / 411 µm = ▢ · 10▢ m Lösung: a = **411**, hoch = **−6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 1 mm = 10⁻³ m
+  - ☑ 1 µm = 10⁻⁶ m
+  - ☑ 1 ms = 10⁻³ s
+  - ☐ 1 km = 10⁻³ m
+  - ☐ 1 nm = 10⁻⁶ m
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe jede Zahl als a · 10ⁿ. Beim Malnehmen nimmst du die Vorzahlen mal und addierst die Hochzahlen, auch wenn sie negativ sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,03 · 10⁻⁵ = ▢ · 10▢ Lösung: a = **3**, hoch = **−7**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne: (3 · 10⁻³) · (2 · 10⁻⁵) = ▢ · 10▢ Lösung: a = **6**, hoch = **−8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Virus ist 1,2 · 10⁻⁷ m groß. / Ein Mikroskop zeigt es 5000-mal so groß. / Berechne die Größe im Bild in Millimeter. Lösung: **0,6 mm**. Typische Fehler: 0,0006 (umrechnungszahl), 6 (potenz-nullen).
+- `04` AFB III · _Argumentieren_ · Emre rechnet: 10⁻³ · 10⁻³ = 10⁹. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 10⁻⁶.
+  - ☐ Stimmt nicht. Richtig ist 10⁻⁹.
+  - ☐ Stimmt nicht. Richtig ist 10⁶.
+  - ☐ Stimmt.
+- `05` AFB II · _Probleme lösen_ · Vergleiche 2 · 10⁻⁴, 3,2 · 10⁻⁵, 4 · 10⁻⁶, 0,5 · 10⁻⁵. / Kreuze die kleinste Zahl an.
+  - ☑ 4 · 10⁻⁶
+  - ☐ 2 · 10⁻⁴
+  - ☐ 3,2 · 10⁻⁵
+  - ☐ 0,5 · 10⁻⁵
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Angaben an, die 0,25 mm bedeuten.
+  - ☐ 0,25 · 10⁻³ km
+  - ☐ 25 · 10⁻³ m
+  - ☑ 2,5 · 10⁻² cm
+  - ☑ 2,5 · 10⁻⁴ m
+  - ☑ 250 µm
+
+## 9.1.3-W1: Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.
+
+Grundlage, die F übt: Zum Flächeninhalt eines Quadrats aus Kästchen die Seitenlänge finden, mit der Quadratzahltafel bis 15²
+
+Baut auf: 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Wurzel aus einer Zahl ist die Zahl, die mit sich selbst malgenommen die Zahl ergibt. *Beispiel:* √9 = 3, denn 3 · 3 = 9. *Lösungsschritt:* Schau ins Bild. Zähle die Kästchen an einer Seite des Quadrats.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Quadrat hat 25 Kästchen. / Ergänze die Seitenlänge: √25 = ▢ _(Bild: rechtecke)_ Lösung: a = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies in der Tafel ab. / Ergänze: √36 = ▢ _(Bild: quadrattafel)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von √36 an. _(Bild: rechtecke)_
+  - ☑ 6
+  - ☐ 7
+  - ☐ 18
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe √16 = 4 mit einer Malaufgabe. / Ergänze: 4 · 4 = ▢ _(Bild: Quadrat aus 4 · 4 Kästchen)_ Lösung: a = **16**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Terrasse hat 100 Fliesen. / In jeder Reihe liegen gleich viele Fliesen. / Berechne die Anzahl der Fliesen in einer Reihe. _(Bild: rechtecke)_ Lösung: **10**. Typische Fehler: 50 (wurzel-halbiert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Wurzel ihren Wert zu. _(Bild: quadrattafel)_ Lösung: √81 → 9, √36 → 6, √16 → 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Quadratwurzel √a ist die positive Zahl, deren Quadrat a ist. Prüfe mit dem Quadrieren. *Beispiel:* √121 = 11, denn 11² = 121. *Lösungsschritt:* Suche die Zahl in der Tafel der Quadratzahlen. Prüfe dann: Zahl mal Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √169. _(Bild: quadrattafel)_ Lösung: **13**. Typische Fehler: 84,5 (wurzel-halbiert), −13 (wurzel-negativ).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √▢ = 19, denn 19² = ▢. Lösung: a = **361**, b = **361**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Bild: rechtecke)_
+  - ☐ √36 = 18
+  - ☑ √36 = 6
+  - ☐ √36 = −6
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe √196 = 14 mit dem Quadrieren. / Ergänze: 14 · 14 = ▢ Lösung: a = **196**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Patchworkdecke hat 289 Stoffquadrate. / Berechne die Anzahl der Stoffquadrate in einer Reihe. _(Bild: rechtecke)_ Lösung: **17**. Typische Fehler: 144,5 (wurzel-halbiert), 72,25 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Ali rechnet: √256 = 128. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 65536.
+  - ☐ Stimmt nicht. / Richtig ist −16.
+  - ☑ Stimmt nicht. / Richtig ist 16.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Quadratwurzel ist nie negativ, und aus einer negativen Zahl gibt es keine Quadratwurzel. Bei Zahlen mit Nullen hilft: √1600 = √16 · √100. *Lösungsschritt:* Suche eine Quadratzahl, die du kennst. Prüfe dein Ergebnis mit dem Quadrieren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √3600. Lösung: **60**. Typische Fehler: 1800 (wurzel-halbiert), 6 (potenz-nullen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √36 = 6
+  - ☐ √(−36) = −6
+  - ☐ √36 = −6
+  - ☑ √(−36) gibt es nicht.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme die Zahl unter der Wurzel: √▢ = 27 Lösung: a = **729**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √2500 − √900. Lösung: **20**. Typische Fehler: 800 (wurzel-halbiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Raum hat 16 m² Fläche. / Eine quadratische Fliese ist 25 cm lang. / Berechne die Anzahl der Fliesen an einer Wand. Lösung: **16**. Typische Fehler: 64 (wurzel-quadriert), 4 (einheiten-nicht-angeglichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √16 · √9 = √144
+  - ☑ √1 = 1
+  - ☐ √0,4 = 0,2
+  - ☐ √16 + √9 = √25
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Quadratwurzel ist die positive Zahl, deren Quadrat unter der Wurzel steht. Für eine positive Zahl a gilt √(a²) = a, eine Summe darfst du nicht gliedweise ziehen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache: √(9x²) = ▢x Lösung: a = **3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne √0,0196. Lösung: **0,14**. Typische Fehler: 0,014 (wurzel-komma), 0,0098 (wurzel-halbiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Zahl x ist positiv. / Bestimme x mit x² = 225. Lösung: **15**. Typische Fehler: −15 (wurzel-negativ), 112,5 (wurzel-halbiert).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √(a² + 9) = a + 3
+  - ☑ √(a²) = a
+  - ☑ (√a)² = a
+  - ☐ √(4a²) = 4a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Burghof hat 1521 m² Fläche. / Berechne den Umfang des Hofs. Lösung: **156 m**. Typische Fehler: 39 (sach-schritt-vergessen), 3042 (wurzel-halbiert).
+- `06` AFB III · _Argumentieren_ · Sara rechnet: √(36 + 64) = 6 + 8 = 14. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 10.
+  - ☐ Stimmt nicht. Richtig ist 50.
+  - ☐ Stimmt.
+
+## 9.1.3-W2: Ich kann mit Quadratwurzeln Seitenlängen von Quadraten bestimmen, auch aus Dezimalzahlen und Brüchen.
+
+Grundlage, die F übt: Zu einem Quadrat mit gegebenem Flächeninhalt die Seitenlänge bestimmen und den Umfang ausrechnen
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.), 5.8.3-R1 (Ich kann Flächeninhalt und Umfang von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Quadrat ist der Flächeninhalt Seite mal Seite. Die Seite ist die Wurzel aus dem Flächeninhalt. *Beispiel:* Flächeninhalt 9 cm²: Die Seite ist 3 cm lang, denn 3 · 3 = 9. *Lösungsschritt:* Suche die Zahl, die mit sich selbst malgenommen den Flächeninhalt ergibt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat den Flächeninhalt 64 cm². / Berechne die Seitenlänge. _(Bild: rechtecke)_ Lösung: **8 cm**. Typische Fehler: 32 (wurzel-halbiert), 16 (umfang-flaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Beet ist quadratisch. / Es hat 64 m² Fläche. / Ergänze: √64 = ▢ / Die Seite ist ▢ m lang. _(Bild: rechtecke)_ Lösung: a = **8**, b = **8**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat 100 cm² Fläche. / Kreuze die Seitenlänge an. _(Bild: rechtecke)_
+  - ☐ 25 cm
+  - ☐ 50 cm
+  - ☑ 10 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Seitenlängen der Quadrate. _(Bild: rechtecke)_ 
+
+  | Flächeninhalt in cm² | 9 | 16 | 36 |
+  |---|---|---|---|
+  | Seitenlänge in cm | **3** | **4** | **6** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 25 m² Fläche. / Es bekommt rundherum einen Zaun. / Berechne die Länge vom Zaun. _(Bild: rechtecke)_ Lösung: **20 m**. Typische Fehler: 5 (sach-schritt-vergessen), 25 (umfang-flaeche-verwechselt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Flächeninhalt die Seitenlänge des Quadrats zu. _(Bild: rechtecke)_ Lösung: 25 cm² → 5 cm, 49 cm² → 7 cm, 9 cm² → 3 cm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Seitenlänge eines Quadrats ist die Quadratwurzel aus dem Flächeninhalt. Für den Umfang nimmst du die Seite mal 4. *Beispiel:* A = 169 cm²: Die Seite ist √169 cm = 13 cm. *Lösungsschritt:* Ziehe zuerst die Wurzel aus dem Flächeninhalt. Lies die Aufgabe dann noch einmal: Was ist gesucht?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat den Flächeninhalt 289 cm². / Berechne die Seitenlänge. _(Bild: rechtecke)_ Lösung: **17 cm**. Typische Fehler: 144,5 (wurzel-halbiert), 72,25 (umfang-flaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Raum ist mit 289 Fliesen ausgelegt. / Berechne die Anzahl der Fliesen an einer Wand. _(Bild: rechtecke)_ Lösung: **17**. Typische Fehler: 144,5 (wurzel-halbiert), 72,25 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 256 m² Fläche. / Berechne den Umfang des Beets. _(Bild: rechtecke)_ Lösung: **64 m**. Typische Fehler: 16 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat die Seite 16 cm. / Ergänze: A = 16² cm² = ▢ cm² / Also ist √▢ = 16. Lösung: a = **256**, b = **256**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Quadrat A hat 196 cm² Fläche. / Quadrat B hat die Seite 15 cm. / Kreuze die richtige Aussage an.
+  - ☑ √196 < 15
+  - ☐ √196 = 15
+  - ☐ √196 > 15
+- `06` AFB III · _Argumentieren_ · Ein Quadrat hat 144 cm² Fläche. / Paul rechnet die Seite so: 144 : 4 = 36. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 12.
+  - ☐ Stimmt nicht. / Richtig ist 72.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus einer Dezimalzahl ziehst du die Wurzel wie aus einer ganzen Zahl und setzt das Komma: Die Wurzel hat halb so viele Nachkommastellen. Aus einem Bruch ziehst du die Wurzel aus Zähler und Nenner. *Lösungsschritt:* Mache die Probe mit dem Quadrieren. Zähle dabei die Stellen nach dem Komma.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √0,49. Lösung: **0,7**. Typische Fehler: 0,07 (wurzel-komma), 0,245 (wurzel-halbiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne: √(1⁄64) = ▢⁄▢ Lösung: z = **1**, n = **8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 1,44 m² Fläche. / Berechne den Umfang. Lösung: **4,8 m**. Typische Fehler: 1,2 (sach-schritt-vergessen), 0,48 (wurzel-komma).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von √2,89 an.
+  - ☐ 1,445
+  - ☑ 1,7
+  - ☐ 0,17
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Raum hat 42,25 m² Fläche. / Eine quadratische Fliese ist 0,5 m lang. / Berechne die Anzahl der Fliesen an einer Wand. Lösung: **13**. Typische Fehler: 6,5 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √(1⁄4) = 1⁄2
+  - ☑ √1,21 = 1,1
+  - ☑ √0,09 = 0,3
+  - ☐ √(4⁄9) = 2⁄9
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ziehe die Wurzel aus Zähler und Nenner oder schreibe die Dezimalzahl als Bruch. Bei Sachaufgaben bestimmst du zuerst die Seite und rechnest dann weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √(121⁄4). / Gib das Ergebnis als Dezimalzahl an. Lösung: **5,5**. Typische Fehler: 2,75 (wurzel-bruch-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 4 cm breit und 25 cm lang. / Ein Quadrat hat denselben Flächeninhalt. / Berechne die Seitenlänge des Quadrats. Lösung: **10 cm**. Typische Fehler: 50 (wurzel-halbiert), 100 (wurzel-quadriert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat den Umfang 3,6 m. / Berechne den Flächeninhalt. Lösung: **0,81 m²**. Typische Fehler: 0,9 (sach-schritt-vergessen), 8,1 (mal-komma-wie-plus).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √(a² + 16) = a + 4
+  - ☐ √(25a²) = 12,5a
+  - ☑ √(a⁴) = a²
+  - ☑ √(4a²) = 2a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus 4 gleichen quadratischen Stoffstücken wird ein großes Quadrat genäht. / Das große Quadrat hat 2,56 m² Fläche. / Berechne die Seitenlänge eines kleinen Stücks. Lösung: **0,8 m**. Typische Fehler: 1,6 (sach-schritt-vergessen), 0,64 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Jonas rechnet: √0,25 = 0,05. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 0,5.
+  - ☐ Stimmt nicht. Richtig ist 0,125.
+  - ☐ Stimmt.
+
+## 9.1.4-N1: Ich kann angeben, zwischen welchen ganzen Zahlen eine Quadratwurzel liegt.
+
+Grundlage, die F übt: An der Leiter der Quadratzahlen ablesen, zwischen welchen zwei Quadratzahlen eine Zahl liegt
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.), 6.4.2-V2 (Ich kann Dezimalzahlen am Zahlenstrahl ablesen und eintragen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Quadratzahlen links und rechts von der Zahl. Ihre Wurzeln sind die ganzen Zahlen links und rechts von der Wurzel. *Beispiel:* 16 < 20 < 25. Also liegt √20 zwischen 4 und 5. *Lösungsschritt:* Schau auf den Zahlenstrahl. Lies unten die Zahlen links und rechts von der Marke ab.
+
+- `01` AFB I · _Probleme lösen_ · Ergänze: √38 liegt zwischen ▢ und ▢. _(Bild: leiter)_ Lösung: a = **6**, b = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Quadratzahlen: ▢ < 87 < ▢ _(Bild: quadrattafel)_ Lösung: a = **81**, b = **100**
+- `03` AFB I · _Probleme lösen_ · Kreuze an, zwischen welchen Zahlen √26 liegt. _(Bild: leiter)_
+  - ☐ 25 und 27
+  - ☐ 4 und 5
+  - ☑ 5 und 6
+- `04` AFB I · _Probleme lösen_ · Es gilt 64 < 76 < 81. / Ergänze: √76 liegt zwischen ▢ und ▢. _(Bild: quadrattafel)_ Lösung: a = **8**, b = **9**
+- `05` AFB II · _Probleme lösen_ · Ein quadratisches Beet hat 76 m² Fläche. / Ergänze: Die Seite ist zwischen ▢ m und ▢ m lang. _(Bild: rechtecke)_ Lösung: a = **8**, b = **9**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Bild: leiter)_
+  - ☐ √30 liegt zwischen 29 und 31.
+  - ☐ √30 liegt zwischen 6 und 7.
+  - ☑ √30 liegt zwischen 5 und 6.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Quadratzahlen direkt unter und über der Zahl. Die Wurzel liegt zwischen den Wurzeln dieser Quadratzahlen. *Beispiel:* 144 < 150 < 169. Also liegt √150 zwischen 12 und 13. *Lösungsschritt:* Schreibe die Quadratzahlen von 11² bis 20² auf. Suche die Stelle, an der die Zahl dazwischenpasst.
+
+- `01` AFB I · _Probleme lösen_ · Ergänze: √116 liegt zwischen ▢ und ▢. _(Bild: leiter)_ Lösung: a = **10**, b = **11**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Quadratzahlen: ▢ < 266 < ▢ _(Bild: quadrattafel)_ Lösung: a = **256**, b = **289**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für eine quadratische Terrasse liegen 303 Fliesen bereit. / Die Terrasse soll so groß wie möglich und ganz ausgelegt werden. / Berechne die Anzahl der Fliesen an einer Seite. _(Bild: rechtecke)_ Lösung: **17**. Typische Fehler: 18 (wurzel-zwischen-falsch), 151 (wurzel-halbiert).
+- `04` AFB I · _Probleme lösen_ · Kreuze an, zwischen welchen Zahlen √306 liegt.
+  - ☐ 305 und 307
+  - ☑ 17 und 18
+  - ☐ 18 und 19
+- `05` AFB II · _Probleme lösen_ · Vergleiche 6, √35, √37. / Kreuze die größte Zahl an. _(Bild: leiter)_
+  - ☐ 6
+  - ☑ √37
+  - ☐ √35
+- `06` AFB III · _Argumentieren_ · Ole sagt: √87 liegt zwischen 43 und 44. / Kreuze die richtige Aussage an.
+  - ☐ √87 liegt zwischen 43 und 44.
+  - ☐ √87 liegt zwischen 86 und 88.
+  - ☑ √87 liegt zwischen 9 und 10.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Quadratzahlen direkt unter und über der Zahl. Bei Dezimalzahlen und großen Zahlen hilft die Tafel der Quadratzahlen bis 30². *Lösungsschritt:* Schreibe die passende Ungleichung mit Quadratzahlen auf. Ziehe dann aus beiden Quadratzahlen die Wurzel.
+
+- `01` AFB I · _Probleme lösen_ · Ergänze: √463 liegt zwischen ▢ und ▢. Lösung: a = **21**, b = **22**
+- `02` AFB II · _Probleme lösen_ · Gib alle natürlichen Zahlen an, deren Wurzel zwischen 5 und 6 liegt: von ▢ bis ▢. Lösung: a = **26**, b = **35**
+- `03` AFB II · _Probleme lösen_ · Ergänze: √66,5 liegt zwischen ▢ und ▢. Lösung: a = **8**, b = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die ganze Zahl an, die am nächsten an √94 liegt.
+  - ☑ 10
+  - ☐ 9
+  - ☐ 47
+- `05` AFB II · _Probleme lösen_ · Ein quadratischer Burghof hat 1949 m² Fläche. / Ergänze: Die Seite ist zwischen ▢ m und ▢ m lang. Lösung: a = **44**, b = **45**
+- `06` AFB III · _Argumentieren_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √44 < 7
+  - ☑ 6 < √44 < 7
+  - ☐ √(−44) liegt zwischen −7 und −6.
+  - ☐ √44 > 22
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Grenze die Wurzel mit Quadratzahlen ein: Aus k² < n < (k + 1)² folgt k < √n < k + 1.
+
+- `01` AFB I · _Probleme lösen_ · Ergänze: √5714 liegt zwischen ▢ und ▢. Lösung: a = **75**, b = **76**
+- `02` AFB II · _Probleme lösen_ · Bestimme die kleinste natürliche Zahl n mit √n > 21. Lösung: **442**. Typische Fehler: 441 (wurzel-zwischen-falsch), 43 (wurzel-halbiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Zahl √a liegt zwischen 8 und 9. Kreuze alle Zahlen an, die für a möglich sind.
+  - ☑ 67
+  - ☑ 80
+  - ☐ 81
+  - ☐ 63
+  - ☐ 8,5
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √(n² + 1) = n + 1
+  - ☑ √(n² + 1) > n
+  - ☑ √(n² + 2n + 1) = n + 1
+  - ☐ √(4n²) = 4n
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lina hat 528 quadratische Fliesen. / Sie legt damit das größte Quadrat, das ganz voll ist. / Berechne, wie viele Fliesen übrig bleiben. Lösung: **44**. Typische Fehler: −1 (wurzel-zwischen-falsch), 22 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Die Seite eines Quadrats mit 6533 m² Fläche ist √6533 m. / Kreuze alle richtigen Aussagen an.
+  - ☑ √6533 liegt zwischen 80 und 81.
+  - ☐ √6533 liegt zwischen 32 und 33.
+  - ☑ 80² < 6533
+  - ☑ 81² > 6533
+
+## 9.1.4-N2: Ich kann Quadratwurzeln durch Probieren auf eine vorgegebene Stelle genau bestimmen.
+
+Grundlage, die F übt: Zwei vorgegebene Zehntel quadrieren und entscheiden, welches näher an der Zahl liegt
+
+Baut auf: 9.1.4-N1 (Ich kann angeben, zwischen welchen ganzen Zahlen eine Quadratwurzel liegt.), 6.4.3-R1 (Ich kann Dezimalzahlen auf eine vorgegebene Stelle runden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Runde auf Zehntel: Schau auf die Ziffer nach den Zehnteln. Bei 0 bis 4 rundest du ab, bei 5 bis 9 auf. *Beispiel:* √2 = 1,414… Auf Zehntel gerundet: 1,4. *Lösungsschritt:* Markiere die Zehntelstelle. Schau dann auf die Ziffer rechts daneben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 3,4² = 11,56 / 3,5² = 12,25 / Eine der beiden Zahlen liegt näher an √12. / Kreuze sie an. _(Bild: leiter)_
+  - ☐ 6
+  - ☑ 3,5
+  - ☐ 3,4
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · √20 liegt zwischen 4,4 und 4,5. / Ergänze: 4,4 · 4,4 = ▢ _(Bild: leiter)_ Lösung: a = **19,36**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · √5 = 2,236… / Runde auf Zehntel. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 2 2 3 6)_ Lösung: **2,2**.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 2,6² = 6,76 / 2,7² = 7,29 / Eine der beiden Zahlen liegt näher an √7. / Kreuze sie an. _(Bild: leiter)_
+  - ☐ 3,5
+  - ☑ 2,6
+  - ☐ 2,7
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 5 m² Fläche. / Die Seite ist etwa 2,2 m lang. / Prüfe mit einer Malaufgabe: 2,2 · 2,2 = ▢ _(Bild: rechtecke)_ Lösung: a = **4,84**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · √11 = 3,3166… / Runde auf Zehntel. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 3 3 1 6)_ Lösung: **3,3**.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Quadriere zwei Zehntel. Die Wurzel liegt zwischen ihnen, wenn die Zahl zwischen den Quadraten liegt. *Beispiel:* 1,4² = 1,96 und 1,5² = 2,25. Also liegt √2 zwischen 1,4 und 1,5. *Lösungsschritt:* Rechne die Quadrate der Zehntel aus. Vergleiche sie mit der Zahl unter der Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · √19 = 4,3588… / Runde auf Zehntel. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 4 3 5 8)_ Lösung: **4,4**. Typische Fehler: 4,3 (runden-abschneiden), 4,35 (falsch-gerundet).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · 8,3² = 68,89 / 8,4² = 70,56 / Eine der Zahlen liegt am nächsten an √70. / Kreuze sie an. _(Bild: leiter)_
+  - ☐ 35
+  - ☑ 8,4
+  - ☐ 8,3
+- `03` AFB II · _Probleme lösen_ · 4,3² = 18,49 und 4,4² = 19,36 / Ergänze: √19 liegt zwischen ▢ und ▢. _(Bild: leiter)_ Lösung: a = **4,3**, b = **4,4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 2,5² = ▢ Lösung: a = **6,25**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Teppich hat 3 m² Fläche. / Die Seite ist √3 m = 1,732… m lang. / Runde die Seitenlänge auf Zehntel. _(Bild: rechtecke)_ Lösung: **1,7 m**. Typische Fehler: 1,5 (wurzel-halbiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an.
+  - ☐ √8 ≈ 4
+  - ☑ √8 ≈ 2,8
+  - ☐ √8 ≈ 2,9
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Intervallschachtelung: Grenze die Wurzel erst zwischen zwei ganzen Zahlen ein, dann zwischen zwei Zehnteln. Quadriere dazu die Zehntel. *Lösungsschritt:* Schreibe eine Tabelle mit Zehnteln und ihren Quadraten. Höre auf, sobald das Quadrat größer als die Zahl ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme √58 auf Zehntel genau. Lösung: **7,6**. Typische Fehler: 29 (wurzel-halbiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Grenze √30 zwischen zwei Zehnteln ein. / Ergänze die Quadrate. 
+
+  | Zahl | 5,4 | 5,5 |
+  |---|---|---|
+  | Quadrat | **29,16** | **30,25** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme √13 mit einer Intervallschachtelung auf Zehntel genau. Lösung: **3,6**. Typische Fehler: 6,5 (wurzel-halbiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · √26 = 5,099… / Runde auf Zehntel. Lösung: **5,1**. Typische Fehler: 5 (runden-abschneiden), 5,09 (falsch-gerundet).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Burgmauer umschließt 776 m². / Bestimme die Seitenlänge auf Zehntel genau. Lösung: **27,9 m**. Typische Fehler: 388 (wurzel-halbiert), 194 (umfang-flaeche-verwechselt).
+- `06` AFB III · _Argumentieren_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √70 ≈ 8,4
+  - ☑ 8,3² < 70
+  - ☐ 8,4² < 70
+  - ☐ √70 ≈ 35
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Grenze die Wurzel Stelle für Stelle ein: erst Ganze, dann Zehntel, dann Hundertstel. Für die Rundung brauchst du auch die nächste Stelle.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme √11 auf Hundertstel genau. Lösung: **3,32**. Typische Fehler: 3,3 (falsch-gerundet), 5,5 (wurzel-halbiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme √0,3 auf Hundertstel genau. Lösung: **0,55**. Typische Fehler: 0,173 (wurzel-komma), 0,15 (wurzel-halbiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme √60 mit einer Intervallschachtelung auf Hundertstel genau. Lösung: **7,75**. Typische Fehler: 7,7 (falsch-gerundet).
+- `04` AFB III · _Argumentieren_ · Lena sagt: √10 ≈ 3,16. / Kreuze alle richtigen Aussagen an.
+  - ☐ √10 = 3,16
+  - ☐ 3,16² = 10
+  - ☑ 3,16² = 9,9856
+  - ☑ √10 ≈ 3,16
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Fenster hat 1,2 m² Fläche. / Bestimme die Seitenlänge auf Zentimeter genau. Lösung: **1,1 m**. Typische Fehler: 0,6 (wurzel-halbiert).
+- `06` AFB III · _Probleme lösen_ · Ergänze die Hundertstel: √3 liegt zwischen ▢ und ▢. Lösung: a = **1,73**, b = **1,74**
+
+## 9.1.X1-H1: Ich kann mit dem Heron-Verfahren Quadratwurzeln näherungsweise bestimmen.
+
+Grundlage, die F übt: In einer Tabelle zu Rechtecken mit gleichem Flächeninhalt den Mittelwert von Länge und Breite ausrechnen
+
+Baut auf: 9.1.4-N1 (Ich kann angeben, zwischen welchen ganzen Zahlen eine Quadratwurzel liegt.), 6.5.3-M2 (Ich kann zwei Dezimalzahlen multiplizieren und das Ergebnis mit einem Überschlag prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Heron-Verfahren wird aus einem Rechteck Schritt für Schritt fast ein Quadrat. Die neue Länge ist die Mitte von Länge und Breite. *Beispiel:* Länge 10, Breite 4: Die Mitte ist (10 + 4) : 2 = 7. *Lösungsschritt:* Zähle Länge und Breite zusammen. Teile das Ergebnis durch 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat 36 Kästchen. / Es ist 18 lang und 2 breit. / Ergänze die neue Länge: (18 + 2) : 2 = ▢ _(Bild: rechtecke)_ Lösung: a = **10**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Rechteck hat 40 Kästchen. / Es ist 10 lang. / Ergänze die Breite: 40 : 10 = ▢ _(Bild: rechtecke)_ Lösung: a = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Rechtecke haben alle 36 Kästchen. / Eines davon ist ein Quadrat. / Kreuze die Seitenlänge des Quadrats an. _(Bild: rechtecke)_
+  - ☐ 18
+  - ☑ 6
+  - ☐ 36
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat 36 Kästchen. / Es ist 2 breit. / Ergänze die Länge: 36 : 2 = ▢ _(Bild: rechtecke)_ Lösung: a = **18**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet ist 16 m lang und 4 m breit. / Es soll fast quadratisch werden. / Ergänze die neue Länge: (16 + 4) : 2 = ▢ _(Bild: rechtecke)_ Lösung: a = **10**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Mitte von 20 und 2: (20 + 2) : 2 = ▢ _(Bild: rechtecke)_ Lösung: a = **11**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Heron-Verfahren: Die neue Länge ist der Mittelwert aus Länge und Breite. Die neue Breite ist der Flächeninhalt geteilt durch die neue Länge. *Beispiel:* Fläche 20, Länge 10, Breite 2: neue Länge (10 + 2) : 2 = 6. *Lösungsschritt:* Rechne zuerst die neue Länge aus. Teile dann den Flächeninhalt durch diese Länge.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mittelwert: (4 + 2,5) : 2 = ▢ _(Bild: rechtecke)_ Lösung: a = **3,25**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die neue Breite: 10 : 4 = ▢ _(Bild: rechtecke)_ Lösung: a = **2,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme √9 mit dem Heron-Verfahren. / Ergänze die Tabelle. _(Bild: rechtecke)_ 
+
+  | Schritt | Länge | Breite |
+  |---|---|---|
+  | 0 | 9 | 1 |
+  | 1 | **5** | **1,8** |
+  | 2 | **3,4** | – |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 10 lang und 3 breit. / Kreuze die neue Länge im Heron-Verfahren an.
+  - ☐ 30
+  - ☐ 13
+  - ☑ 6,5
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet soll quadratisch werden und 20 m² haben. / Lina beginnt mit einem Rechteck: 5 m lang, 4 m breit. / Berechne die neue Länge im Heron-Verfahren. _(Bild: rechtecke)_ Lösung: **4,5 m**. Typische Fehler: 9 (heron-mittelwert-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Rechteck ist 12 lang und 4 breit. / Sara rechnet die neue Länge: 12 + 4 = 16. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 8.
+  - ☐ Stimmt nicht. / Richtig ist 48.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Startwert: Länge a und Breite 1 oder ein passendes Rechteck mit dem Flächeninhalt a. Dann wiederholst du: neue Länge = Mittelwert, neue Breite = a : neue Länge. *Lösungsschritt:* Lege eine Tabelle an mit den Spalten Länge und Breite. Runde jeden Wert auf die verlangte Stelle, bevor du weiterrechnest.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme √10 mit dem Heron-Verfahren. / Runde jeden Wert auf zwei Stellen nach dem Komma. 
+
+  | Schritt | Länge | Breite |
+  |---|---|---|
+  | 0 | 5 | 2 |
+  | 1 | **3,5** | **2,86** |
+  | 2 | **3,18** | **3,14** |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Führe das Heron-Verfahren für √7 durch. / Beginne mit Länge 7 und Breite 1. / Runde jeden Wert auf zwei Stellen nach dem Komma. / Gib die Länge nach zwei Schritten an. Lösung: **2,88**. Typische Fehler: 4 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme √14 mit dem Heron-Verfahren. / Beginne mit Länge 7 und Breite 2. / Runde jeden Wert auf zwei Stellen nach dem Komma. / Gib die Länge nach zwei Schritten an. Lösung: **3,81**. Typische Fehler: 4,5 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die neue Länge: (7 + 4,6) : 2 = ▢ Lösung: a = **5,8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Platz soll 63 m² groß werden. / Beginne mit einem Rechteck: 9 m lang, 7 m breit. / Berechne die Länge nach einem Schritt im Heron-Verfahren. Lösung: **8 m**. Typische Fehler: 16 (heron-mittelwert-vergessen).
+- `06` AFB III · _Argumentieren_ · Ole bestimmt √10 mit dem Heron-Verfahren. / Er beginnt mit Länge 5 und Breite 2. / Kreuze alle richtigen Aussagen an.
+  - ☑ √10 < 3,5
+  - ☑ (5 + 2) : 2 = 3,5
+  - ☐ 10 : 3,5 > 3
+  - ☑ 3,5² > 10
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Heron-Verfahren liegt √a immer zwischen Länge und Breite. Jeder Schritt bringt beide Werte näher an √a.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme √3 mit dem Heron-Verfahren. / Runde jeden Wert auf zwei Stellen nach dem Komma. 
+
+  | Schritt | Länge | Breite |
+  |---|---|---|
+  | 0 | 3 | 1 |
+  | 1 | **2** | **1,5** |
+  | 2 | **1,75** | **1,71** |
+  | 3 | **1,73** | – |
+
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme √40 mit dem Heron-Verfahren. / Beginne mit Länge 8 und Breite 5. / Runde jeden Wert auf zwei Stellen nach dem Komma. / Gib die Länge nach zwei Schritten an. Lösung: **6,33**. Typische Fehler: 6,5 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme √0,5 mit dem Heron-Verfahren. / Beginne mit Länge 1 und Breite 0,5. / Runde jeden Wert auf zwei Stellen nach dem Komma. / Gib die Länge nach zwei Schritten an. Lösung: **0,71**. Typische Fehler: 0,75 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Paul bestimmt √2 und rechnet Quadrate aus. / Kreuze alle richtigen Aussagen an.
+  - ☐ 1,41² > 2
+  - ☑ 1,5² > 2
+  - ☑ 1,41 < √2 < 1,42
+  - ☐ 1,4² > 2
+  - ☑ 1,42² > 2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Burgturm hat 30 m² Grundfläche. / Bestimme die Seite mit dem Heron-Verfahren. Beginne mit 6 m und 5 m. / Runde jeden Wert auf zwei Stellen und gib die Länge nach zwei Schritten an. Lösung: **5,48 m**. Typische Fehler: 5,5 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ben rechnet die neue Länge: 4 + 2,5 = 6,5. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 10.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 3,25.
+
+## 9.1.X2-R1: Ich kann rationale und irrationale Zahlen unterscheiden.
+
+Grundlage, die F übt: Abbrechende und periodische Dezimalzahlen als Bruch erkennen und Quadratzahlen unter der Wurzel finden
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.), 6.4.5-U2 (Ich kann eine Dezimalzahl in einen vollständig gekürzten Bruch umwandeln.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Viele Zahlen kannst du als Bruch schreiben. Abbrechende Dezimalzahlen wie 0,5 und periodische wie 0,3̅ gehören dazu. *Beispiel:* 0,25 = 1⁄4, denn 1 : 4 = 0,25. *Lösungsschritt:* Schau ins Bild. Zähle die gefärbten Teile und alle Teile.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Bruch: 0,5 = ▢⁄2 _(Bild: Bruchbild: Kreis mit 2 Teilen, 1 gefärbt)_ Lösung: z = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe als Bruch: 0,75 = 3⁄▢ _(Bild: Bruchbild: Rechteck 1 × 4 mit 4 Teilen, 3 gefärbt)_ Lösung: n = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze die periodische Zahl an. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h t: 0 2 2 2)_
+  - ☐ 0,2
+  - ☑ 0,2̅
+  - ☐ 0,22
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze die abbrechende Zahl an. _(Bild: Stellenwerttafel mit Komma nach E, Spalten E z h: 0 4 4)_
+  - ☑ 0,44
+  - ☐ 0,44̅
+  - ☐ 0,4̅
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 16 m² Fläche. / Ergänze: √16 = ▢ / Die Seite ist eine natürliche Zahl. _(Bild: rechtecke)_ Lösung: a = **4**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ordne jeder Dezimalzahl den Bruch zu. _(Bild: Bruchbild: Rechteck 1 × 4 mit 4 Teilen, 3 gefärbt)_ Lösung: 0,75 → 3⁄4, 0,2 → 1⁄5, 0,25 → 1⁄4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rational heißt: als Bruch schreibbar. Die Wurzel aus einer Quadratzahl ist rational, die Wurzel aus einer anderen natürlichen Zahl ist irrational. *Beispiel:* √49 = 7 ist rational. *Lösungsschritt:* Prüfe zuerst: Steht unter der Wurzel eine Quadratzahl? Dann ist die Wurzel eine natürliche Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die irrationale Zahl an. _(Bild: quadrattafel)_
+  - ☐ √64
+  - ☐ 0,7
+  - ☑ √3
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die rationale Zahl an. _(Bild: quadrattafel)_
+  - ☐ √3
+  - ☐ √11
+  - ☑ √64
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an. _(Bild: quadrattafel)_
+  - ☐ √20 ist rational.
+  - ☑ √20 ist irrational.
+  - ☑ √9 ist rational.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Bruch: 0,125 = ▢⁄8 Lösung: z = **1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Beet hat 2 m² Fläche. / Die Seite ist √2 m lang. / Kreuze alle richtigen Aussagen an. _(Bild: rechtecke)_
+  - ☐ √2 ist rational.
+  - ☑ √2 ist irrational.
+  - ☐ √2 = 1,4
+- `06` AFB III · _Argumentieren_ · Ali sagt: 0,4̅ ist irrational, denn die Zahl hört nie auf. / Kreuze die richtige Aussage an.
+  - ☐ 0,4̅ ist irrational.
+  - ☑ 0,4̅ ist rational.
+  - ☐ 0,4̅ ist eine natürliche Zahl.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rational sind alle Zahlen, die du als Bruch schreiben kannst, auch abbrechende und periodische Dezimalzahlen. Irrational sind zum Beispiel √2, √0,4 und π. *Lösungsschritt:* Vereinfache die Zahl zuerst so weit wie möglich. Prüfe dann, ob ein Bruch herauskommt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle rationalen Zahlen an.
+  - ☑ 0,7̅
+  - ☑ √49
+  - ☐ √0,9
+  - ☑ √0,09
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe √0,09 als vollständig gekürzten Bruch: ▢⁄▢ Lösung: z = **3**, n = **10**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √2 + √2 ist rational.
+  - ☑ √(8 · 2) ist rational.
+  - ☑ √2 · √2 ist rational.
+  - ☐ √3 ist rational.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die irrationale Zahl an.
+  - ☐ 22⁄7
+  - ☑ π
+  - ☐ 3,14
+  - ☐ 0,3̅
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quadrat hat 50 cm² Fläche. / Kreuze alle Aussagen an, die für die Seitenlänge stimmen.
+  - ☑ √50 liegt zwischen 7 und 8.
+  - ☐ √50 = 7,07
+  - ☑ √50 ist irrational.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle Zahlen an, die zwischen 1 und 2 liegen und irrational sind.
+  - ☑ √3
+  - ☐ 1,5
+  - ☐ √5
+  - ☐ √4
+  - ☑ √2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine periodische Zahl schreibst du als Bruch: Die Periode steht im Zähler, im Nenner so viele Neunen, wie die Periode Ziffern hat. Rationale und irrationale Zahlen bilden zusammen die reellen Zahlen ℝ.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 0,5̅ als vollständig gekürzten Bruch: ▢⁄▢ Lösung: z = **5**, n = **9**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe 0,1̅8̅ als vollständig gekürzten Bruch: ▢⁄▢ Lösung: z = **2**, n = **11**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle irrationalen Zahlen an.
+  - ☑ √0,4
+  - ☑ π
+  - ☐ √(9⁄4)
+  - ☑ √12
+  - ☐ 0,1̅
+- `04` AFB III · _Argumentieren_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √2 · √8 ist rational.
+  - ☐ √3 + √3 ist rational.
+  - ☑ √0,04 ist rational.
+  - ☐ √0,4 ist rational.
+  - ☑ (√5)² ist rational.
+- `05` AFB II · _Argumentieren_ · Ein quadratisches Stoffstück hat 2 dm² Fläche. / Lena sagt: Die Seite ist genau 1,41 dm lang. / Kreuze alle richtigen Aussagen an.
+  - ☐ √2 = 1,41
+  - ☑ 1,41² < 2
+  - ☐ 1,41² = 2
+  - ☑ √2 ist irrational.
+- `06` AFB III · _Argumentieren_ · Mia sagt: π ist dasselbe wie 22⁄7. / Kreuze alle richtigen Aussagen an.
+  - ☑ π ist irrational.
+  - ☐ 22⁄7 ist irrational.
+  - ☑ 22⁄7 ist rational.
+  - ☐ π ist rational.
+
+## 9.1.5-Q1: Ich kann Quadratwurzeln multiplizieren und so geschickt rechnen.
+
+Grundlage, die F übt: Zwei Wurzeln aus Quadratzahlen einzeln ziehen und malnehmen, dann mit der gemeinsamen Wurzel vergleichen
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Wurzeln darfst du unter eine Wurzel schreiben. Dann nimmst du die Zahlen darunter mal. *Beispiel:* √2 · √8 = √16 = 4 *Lösungsschritt:* Nimm die Zahlen unter der Wurzel mal. Suche das Ergebnis in der Tafel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ziehe zuerst jede Wurzel einzeln. / Ergänze: √16 · √25 = ▢ · ▢ = ▢ _(Bild: rechtecke)_ Lösung: a = **4**, b = **5**, c = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne zuerst unter der Wurzel. / Ergänze: √(4 · 9) = √▢ = ▢ _(Bild: rechtecke)_ Lösung: a = **36**, b = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von √2 · √18 an. _(Bild: quadrattafel)_
+  - ☐ 36
+  - ☐ √20
+  - ☑ 6
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe beide Zahlen unter eine Wurzel. / Ergänze: √3 · √27 = √▢ = ▢ _(Bild: quadrattafel)_ Lösung: a = **81**, b = **9**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 5 Kästchen breit und 20 Kästchen lang. / Ein Quadrat hat gleich viele Kästchen. / Berechne die Seitenlänge des Quadrats. _(Bild: rechtecke)_ Lösung: **10**. Typische Fehler: 50 (wurzel-halbiert), 25 (umfang-flaeche-verwechselt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Produkt seinen Wert zu. _(Bild: quadrattafel)_ Lösung: √2 · √32 → 8, √3 · √27 → 9, √2 · √8 → 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Es gilt √a · √b = √(a · b). Nimm die Radikanden mal und ziehe dann die Wurzel. *Beispiel:* √2 · √50 = √100 = 10 *Lösungsschritt:* Schreibe beide Radikanden unter eine Wurzel. Suche dann die Quadratzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √5 · √45. _(Bild: quadrattafel)_ Lösung: **15**. Typische Fehler: 225 (wurzel-quadriert), 112,5 (wurzel-halbiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √6 · √6 = √▢ = ▢ Lösung: a = **36**, b = **6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist √20 cm lang und √5 cm breit. / Berechne den Flächeninhalt. _(Bild: rechtecke)_ Lösung: **10 cm²**. Typische Fehler: 100 (wurzel-quadriert), 25 (wurzel-mal-plus).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √5 · √5 = ▢ / √11 · √11 = ▢ _(Bild: rechtecke)_ Lösung: a = **5**, b = **11**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √4 · √25 = 100
+  - ☐ √3 · √27 = √30
+  - ☑ √3 · √27 = 9
+- `06` AFB III · _Argumentieren_ · Lina rechnet: √4 · √25 = √29. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 100.
+  - ☑ Stimmt nicht. / Richtig ist 10.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Es gilt √a · √b = √(a · b), auch für Dezimalzahlen und Brüche. Suche im Produkt eine Quadratzahl. *Lösungsschritt:* Schreibe alles unter eine Wurzel und rechne dort aus. Prüfe das Ergebnis mit dem Quadrieren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √1,6 · √0,1. Lösung: **0,4**. Typische Fehler: 0,16 (wurzel-quadriert), 0,04 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze: √(3⁄5) · √(5⁄12) = ▢⁄▢ Lösung: z = **1**, n = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Zahl unter der Wurzel: √7 · √▢ = 14 Lösung: a = **28**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √3 · √5 · √15. Lösung: **15**. Typische Fehler: 225 (wurzel-quadriert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Boden einer Kiste ist ein Rechteck. / Er ist √18 dm lang und √2 dm breit. / Berechne den Flächeninhalt des Bodens. _(Bild: rechtecke)_ Lösung: **6 dm²**. Typische Fehler: 36 (wurzel-quadriert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √2 · √3 = √6
+  - ☐ √2 · √3 = √5
+  - ☐ √0,4 · √0,1 = 0,02
+  - ☑ √(1⁄2) · √(1⁄8) = 1⁄4
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Gesetz √a · √b = √(a · b) gilt für alle positiven Zahlen, auch für Terme mit Variablen. Bei Klammern hilft eine binomische Formel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache √(3x) · √(27x). _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9x**. Typische Fehler: 81x² (wurzel-quadriert), 81x (wurzel-quadriert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne √0,7 · √2,8. Lösung: **1,4**. Typische Fehler: 1,96 (wurzel-quadriert), 0,14 (wurzel-komma).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (√10 + √3) · (√10 − √3). Lösung: **7**. Typische Fehler: 13 (binom-vorzeichen).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √a · √b = √(a + b)
+  - ☑ √a · √b = √(ab)
+  - ☑ √(2a) · √(8a) = 4a
+  - ☑ √a · √a = a
+  - ☐ √(3a) · √(3a) = 9a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiges Stoffstück ist √12 dm lang und √75 dm breit. / Berechne den Flächeninhalt. Lösung: **30 dm²**. Typische Fehler: 900 (wurzel-quadriert), 87 (wurzel-mal-plus).
+- `06` AFB III · _Argumentieren_ · Ida rechnet: √3 · √5 · √15 = √23. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 225.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 15.
+
+## 9.1.5-Q2: Ich kann Quadratwurzeln dividieren, auch Quadratwurzeln aus Brüchen.
+
+Grundlage, die F übt: Zwei Wurzeln aus Quadratzahlen einzeln ziehen und teilen, dann mit der gemeinsamen Wurzel vergleichen
+
+Baut auf: 9.1.5-Q1 (Ich kann Quadratwurzeln multiplizieren und so geschickt rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Wurzeln darfst du unter eine Wurzel schreiben. Dann teilst du die Zahlen darunter. *Beispiel:* √50 : √2 = √25 = 5 *Lösungsschritt:* Teile die Zahlen unter der Wurzel. Suche das Ergebnis in der Tafel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ziehe zuerst jede Wurzel einzeln. / Ergänze: √81 : √9 = ▢ : ▢ = ▢ _(Bild: quadrattafel)_ Lösung: a = **9**, b = **3**, c = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne zuerst unter der Wurzel. / Ergänze: √(100 : 4) = √▢ = ▢ _(Bild: quadrattafel)_ Lösung: a = **25**, b = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von √48 : √3 an. _(Bild: quadrattafel)_
+  - ☐ 8
+  - ☐ 16
+  - ☑ 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe beide Zahlen unter eine Wurzel. / Ergänze: √45 : √5 = √▢ = ▢ _(Bild: quadrattafel)_ Lösung: a = **9**, b = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Decke hat 36 Flicken. / Sie wird in 4 gleiche Quadrate geschnitten. / Berechne die Anzahl der Flicken an einer Seite eines kleinen Quadrats. _(Bild: rechtecke)_ Lösung: **3**. Typische Fehler: 9 (sach-frage-verfehlt), 6 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Aufgabe ihren Wert zu. _(Bild: quadrattafel)_ Lösung: √8 : √2 → 2, √18 : √2 → 3, √98 : √2 → 7
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Es gilt √a : √b = √(a : b). Teile die Radikanden und ziehe dann die Wurzel. *Beispiel:* √72 : √2 = √36 = 6 *Lösungsschritt:* Schreibe beide Radikanden unter eine Wurzel. Teile und suche die Quadratzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √245 : √5. _(Bild: quadrattafel)_ Lösung: **7**. Typische Fehler: 49 (wurzel-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √175 : √7 = √▢ = ▢ _(Bild: quadrattafel)_ Lösung: a = **25**, b = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist √50 cm lang und √2 cm breit. / Berechne den Quotienten aus Länge und Breite. _(Bild: rechtecke)_ Lösung: **5**. Typische Fehler: 25 (wurzel-quadriert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √108 : √3 = ▢ / √(108 : 3) = ▢ Lösung: x = **6**, y = **6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √27 : √3 = 9
+  - ☑ √27 : √3 = 3
+  - ☑ √(100 : 25) = 2
+- `06` AFB III · _Argumentieren_ · Emre rechnet: √48 : √3 = 16. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 4.
+  - ☐ Stimmt nicht. / Richtig ist 8.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Es gilt √a : √b = √(a : b) und √(a⁄b) = √a ⁄ √b. Kürze einen Bruch unter der Wurzel zuerst. *Lösungsschritt:* Schreibe alles unter eine Wurzel und kürze oder teile dort. Ziehe dann die Wurzel aus Zähler und Nenner.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √1,44 : √0,16. Lösung: **3**. Typische Fehler: 9 (wurzel-quadriert), 30 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kürze zuerst unter der Wurzel. / Ergänze: √(75⁄12) = ▢⁄▢ Lösung: z = **5**, n = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze die Zahl unter der Wurzel: √▢ : √2 = 6 Lösung: a = **72**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne √1,8 : √0,2. Lösung: **3**. Typische Fehler: 9 (wurzel-quadriert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiges Beet hat 147 m² Fläche. / Es ist dreimal so lang wie breit. / Berechne die Breite. _(Bild: rechtecke)_ Lösung: **7 m**. Typische Fehler: 49 (wurzel-quadriert), 21 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ √(9⁄25) = 3⁄5
+  - ☐ √(9⁄25) = 3⁄25
+  - ☐ √8 : √2 = 4
+  - ☑ √8 : √2 = 2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Es gilt √a : √b = √(a : b) für alle positiven Zahlen. Den Nenner machst du wurzelfrei, indem du mit der Wurzel erweiterst: 6 : √3 = 6√3 : 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache √(32x³) : √(2x). _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4x**. Typische Fehler: 16x² (wurzel-quadriert), 16x (wurzel-quadriert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne √(5⁄2) : √(5⁄18). Lösung: **3**. Typische Fehler: 9 (wurzel-quadriert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Mache den Nenner wurzelfrei. / Vereinfache 12 : √3. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4√3**. Typische Fehler: 4 (wurzel-quadriert), 12√3 (wurzel-bruch-halb).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √(8a) : √(2a) = 4
+  - ☑ √(9a) : √a = 3
+  - ☐ √(16a) : √(4a) = 4
+  - ☑ √(a⁴) : √(a²) = a
+  - ☑ √(a : 4) = √a : 2
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat 20 cm² Flächeninhalt. / Es ist √50 cm lang. / Berechne die Breite in cm genau. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2√2**.
+- `06` AFB III · _Argumentieren_ · Ida rechnet: √(12⁄75) = 2⁄25. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 2⁄5.
+  - ☐ Stimmt nicht. Richtig ist 4⁄25.
+  - ☐ Stimmt.
+
+## 9.1.6-V1: Ich kann teilweise die Wurzel ziehen und so Quadratwurzeln vereinfachen.
+
+Grundlage, die F übt: Zu einer Zahl wie 50 aus der Quadratzahltafel die passende Quadratzahl als Faktor finden
+
+Baut auf: 9.1.5-Q1 (Ich kann Quadratwurzeln multiplizieren und so geschickt rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Zahl unter der Wurzel. Ein Teil ist eine Quadratzahl. Ihre Wurzel kommt vor die Wurzel. *Beispiel:* √12 = √(4 · 3) = 2 · √3 *Lösungsschritt:* Suche in der Tafel eine Quadratzahl. Die Zahl muss durch sie teilbar sein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zerlege die Zahl in eine Quadratzahl mal eine Zahl. / Ergänze: 50 = 25 · ▢ _(Bild: quadrattafel)_ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Es gilt 20 = 4 · 5. / Ergänze: √(4 · 5) = ▢ · √5 _(Bild: quadrattafel)_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahl 108 ist durch mehrere Quadratzahlen teilbar. / Kreuze die größte davon an. _(Bild: quadrattafel)_
+  - ☐ 9
+  - ☑ 36
+  - ☐ 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Quadratzahl und ihre Wurzel. / √50 = √(▢ · 2) = ▢ · √2 _(Bild: quadrattafel)_ Lösung: q = **25**, a = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein großes Quadrat besteht aus 4 kleinen Quadraten. / Jedes kleine Quadrat hat 5 m² Fläche. / Die Seite des großen Quadrats ist √20 m lang. / Ergänze: √20 = ▢ · √5 _(Bild: rechtecke)_ Lösung: a = **2**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Wurzel die vereinfachte Form zu. _(Bild: quadrattafel)_ Lösung: √32 → 4√2, √45 → 3√5, √20 → 2√5
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teilweise Wurzelziehen: Zerlege den Radikanden in eine möglichst große Quadratzahl mal eine Zahl. Die Wurzel der Quadratzahl kommt vor die Wurzel. *Beispiel:* √75 = √(25 · 3) = 5√3 *Lösungsschritt:* Suche die größte Quadratzahl, durch die der Radikand teilbar ist. Tippe √ für die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache √32. _(Bild: quadrattafel)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4√2**. Typische Fehler: 16√2 (wurzel-teilweise-quadrat).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √80 = √(▢ · 5) = ▢√5 Lösung: q = **16**, a = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Terrasse hat 12 m² Fläche. / Gib die Seitenlänge in m genau an. / Vereinfache dazu die Wurzel. _(Bild: rechtecke)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2√3**. Typische Fehler: 4√3 (wurzel-teilweise-quadrat), 3 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache √108. _(Bild: quadrattafel)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **6√3**. Typische Fehler: 36√3 (wurzel-teilweise-quadrat).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die fertig vereinfachte Form von √80 an.
+  - ☐ 16√5
+  - ☐ 2√20
+  - ☑ 4√5
+- `06` AFB III · _Argumentieren_ · Mara rechnet: √50 = 25√2. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 5√2.
+  - ☐ Stimmt nicht. / Richtig ist 2√25.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Radikanden mit der größten Quadratzahl. Steht schon eine Zahl vor der Wurzel, nimmst du sie mit der herausgezogenen Wurzel mal. *Lösungsschritt:* Suche die größte Quadratzahl als Faktor. Prüfe am Ende: Unter der Wurzel steckt keine Quadratzahl mehr.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache √500. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10√5**. Typische Fehler: 100√5 (wurzel-teilweise-quadrat).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache 5√8. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10√2**. Typische Fehler: 7√2 (wurzel-mal-plus), 20√2 (wurzel-teilweise-quadrat).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache √245. / Schreibe jeden Schritt in eine eigene Zeile. / Gib das Ergebnis hier ein. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7√5**. Typische Fehler: 49√5 (wurzel-teilweise-quadrat).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √0,18 = ▢√2 Lösung: a = **0,3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratischer Burgturm hat 75 m² Grundfläche. / Berechne den Umfang in m genau. _(Bild: rechtecke)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **20√3**. Typische Fehler: 100√3 (wurzel-teilweise-quadrat), 5√3 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √20 = 2√10
+  - ☑ √72 = 6√2
+  - ☐ √0,08 = 0,02√2
+  - ☑ √50 = 5√2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ziehe aus jeder Quadratzahl und jeder Potenz mit gerader Hochzahl die Wurzel: √(50x²) = √(25x² · 2) = 5x√2. Bei Zehnerpotenzen halbiert sich die Hochzahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache √(20x²). _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2x√5**. Typische Fehler: 4x√5 (wurzel-teilweise-quadrat).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache √2 · √24. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **4√3**. Typische Fehler: √26 (wurzel-mal-plus).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache √(50 · 10⁴). / Schreibe jeden Schritt in eine eigene Zeile. / Gib das Ergebnis hier ein. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **500√2**. Typische Fehler: 2500√2 (wurzel-teilweise-quadrat), 50 000√2 (potenz-nullen).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √(9a²) = 9a
+  - ☐ √(a² + 4) = a + 2
+  - ☑ √(8a²) = 2a√2
+  - ☑ √(a³) = a√a
+  - ☑ √(4a) = 2√a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein quadratisches Stoffstück hat 0,98 m² Fläche. / Gib die Seitenlänge in m genau an. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **0,7√2**. Typische Fehler: 0,49√2 (wurzel-teilweise-quadrat).
+- `06` AFB III · _Argumentieren_ · Lena rechnet: √75 = 5√15. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 5√3.
+  - ☐ Stimmt nicht. Richtig ist 25√3.
+  - ☐ Stimmt.
+
+## 9.1.6-V2: Ich kann Quadratwurzelterme zusammenfassen, ausklammern und Klammern auflösen.
+
+Grundlage, die F übt: Gleiche Wurzeln wie gleiche Gegenstände zählen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2
+
+Baut auf: 9.1.6-V1 (Ich kann teilweise die Wurzel ziehen und so Quadratwurzeln vereinfachen.), 8.1.1-A2 (Ich kann einen gemeinsamen Faktor ausklammern.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Wurzeln zählst du wie gleiche Dinge. 3 Wurzeln aus 2 und 4 Wurzeln aus 2 sind 7 Wurzeln aus 2. *Beispiel:* 2√5 + 4√5 = 6√5 *Lösungsschritt:* Zähle die Karten im Bild. Die Zahl unter der Wurzel bleibt gleich.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 4√3 + 4√3 = ▢√3 _(Bild: wurzelkarten)_ Lösung: a = **8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 4√2 − 2√2 = ▢√2 _(Bild: wurzelkarten)_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze das Ergebnis von 2√5 + 3√5 an. _(Bild: wurzelkarten)_
+  - ☐ 5√25
+  - ☑ 5√5
+  - ☐ 5√10
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: √2 + √2 + √2 + √2 + √2 = ▢√2 _(Bild: wurzelkarten)_ Lösung: a = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet ist 3√2 m lang und √2 m breit. / Ergänze den Umfang in m: / 3√2 + √2 + 3√2 + √2 = ▢√2 _(Bild: rechtecke)_ Lösung: a = **8**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Summe ihr Ergebnis zu. _(Bild: wurzelkarten)_ Lösung: 2√3 + 3√3 → 5√3, √3 + 2√3 → 3√3, 3√3 + 4√3 → 7√3
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Wurzeln fasst du zusammen wie gleiche Variablen: 3√2 + 4√2 = 7√2. Verschiedene Wurzeln kannst du erst nach dem teilweisen Wurzelziehen zusammenfassen. *Beispiel:* 2√7 + 5√7 = 7√7 *Lösungsschritt:* Ziehe zuerst jede Wurzel teilweise. Fasse dann die gleichen Wurzeln zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 8√2 + 7√2 _(Bild: wurzelkarten)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **15√2**. Typische Fehler: 15√4 (wurzel-radikand-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Fasse zusammen: 7√2 − 5√2 + √2 _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3√2**. Typische Fehler: 3√4 (wurzel-radikand-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache √12 + √3. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3√3**. Typische Fehler: √15 (wurzel-summe).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 4√7 + 3√7 = 7√7
+  - ☐ √2 + √3 = √5
+  - ☐ 4√7 + 3√7 = 7√14
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 4√5 cm lang und √5 cm breit. / Berechne den Umfang in cm genau. _(Bild: rechtecke)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10√5**. Typische Fehler: 5√5 (sach-schritt-vergessen), 10√20 (wurzel-radikand-addiert).
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 3√3 + 4√3 = 7√6. / Beurteile die Rechnung. _(Bild: wurzelkarten)_
+  - ☑ Stimmt nicht. / Richtig ist 7√3.
+  - ☐ Stimmt nicht. / Richtig ist 12√3.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vereinfache zuerst jede Wurzel. Fasse dann gleiche Wurzeln zusammen. Beim Ausmultiplizieren gilt √a · √a = a. *Lösungsschritt:* Ziehe jede Wurzel teilweise. Schreibe die Zwischenschritte auf und fasse am Ende zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache √12 + √27. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5√3**. Typische Fehler: √39 (wurzel-summe).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: √3 · (5 + √3) _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5√3 + 3**. Typische Fehler: 5√3 + 9 (wurzel-quadriert), 5√3 + √3 (verteilung-halb).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache √98 − √50 + √2. / Schreibe jeden Schritt in eine eigene Zeile. / Gib das Ergebnis hier ein. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3√2**. Typische Fehler: √50 (wurzel-summe).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Klammere √3 aus. / Ergänze: √6 + √15 = √3 · (√2 + √▢) Lösung: a = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei quadratische Beete liegen nebeneinander. / Sie haben 20 m² und 45 m² Fläche. / Berechne die gesamte Länge in m genau. _(Bild: rechtecke)_ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **5√5**. Typische Fehler: √65 (wurzel-summe).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √2 · (√2 + 1) = 3
+  - ☑ √12 + √27 = 5√3
+  - ☐ √12 + √27 = √39
+  - ☑ √50 − √8 = 3√2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vereinfache jede Wurzel, bevor du zusammenfasst. Bei Klammern mit Wurzeln helfen die binomischen Formeln: (√a + b)² = a + 2b√a + b².
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (√2 + 3)² _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **11 + 6√2**. Typische Fehler: 11 (binom-mittelglied), 11 + 3√2 (binom-mittelglied-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Multipliziere aus: (√7 − √2)² _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **9 − 2√14**. Typische Fehler: 5 (binom-vorzeichen), 9 (binom-mittelglied).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache 3√75 − 3√12 + √27. / Schreibe jeden Schritt in eine eigene Zeile. / Gib das Ergebnis hier ein. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **12√3**. Typische Fehler: 12√9 (wurzel-radikand-addiert).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ √a + √b = √(a + b)
+  - ☑ 3√a + 2√a = 5√a
+  - ☑ √a · (√a + 1) = a + √a
+  - ☐ 2√a + 3√a = 5√(2a)
+  - ☑ √(4a) + √(9a) = 5√a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist √32 cm lang und √18 cm breit. / Berechne den Umfang in cm genau. _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **14√2**. Typische Fehler: 2√50 (wurzel-summe), 7√2 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Tom rechnet: (√5 + √3)² = 8. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 8 + 2√15.
+  - ☐ Stimmt nicht. Richtig ist 8 + √15.
+  - ☐ Stimmt.
+
+## 9.1.7-K1: Ich kann Kubikwurzeln berechnen, auch an Würfeln.
+
+Grundlage, die F übt: Zum Volumen eines Würfels aus kleinen Würfeln die Kantenlänge finden, mit der Kubikzahltafel bis 5³
+
+Baut auf: 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.), 6.6.4-V1 (Ich kann das Volumen von Quader und Würfel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Kubikwurzel ∛27 ist die Zahl, die dreimal mit sich selbst malgenommen 27 ergibt. *Beispiel:* ∛8 = 2, denn 2 · 2 · 2 = 8. *Lösungsschritt:* Zähle die kleinen Würfel an einer Kante. Oder lies in der Tafel nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Würfel besteht aus 27 kleinen Würfeln. / Ergänze die Anzahl an einer Kante: ∛27 = ▢ _(Bild: wurzelwuerfel)_ Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies in der Tafel ab. / Ergänze: ∛64 = ▢ _(Bild: quadrattafel)_ Lösung: a = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von ∛64 an. _(Bild: wurzelwuerfel)_
+  - ☐ 8
+  - ☐ 32
+  - ☑ 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe ∛125 = 5 mit einer Malaufgabe. / Ergänze: 5 · 5 · 5 = ▢ _(Bild: wurzelwuerfel)_ Lösung: a = **125**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kiste hat die Form eines Würfels. / Sie hat 27 dm³ Volumen. / Berechne die Kantenlänge. _(Bild: wurzelwuerfel)_ Lösung: **3 dm**. Typische Fehler: 9 (kubikwurzel-geteilt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Kubikwurzel ihren Wert zu. _(Bild: quadrattafel)_ Lösung: ∛27 → 3, ∛125 → 5, ∛8 → 2
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Kubikwurzel ∛a ist die Zahl, deren dritte Potenz a ist. Beim Würfel ist ∛V die Kantenlänge. *Beispiel:* ∛216 = 6, denn 6³ = 216. *Lösungsschritt:* Rechne die Kubikzahlen von 1 bis 10 aus. Suche die passende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ∛1000. _(Bild: wurzelwuerfel)_ Lösung: **10**.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: ∛1000 = ▢ / ∛▢ = 7 Lösung: a = **10**, b = **343**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Holzwürfel hat 729 cm³ Volumen. / Berechne die Kantenlänge. _(Bild: wurzelwuerfel)_ Lösung: **9 cm**. Typische Fehler: 243 (kubikwurzel-geteilt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 9³ = ▢ / Also ist ∛▢ = 9. _(Bild: wurzelwuerfel)_ Lösung: a = **729**, b = **729**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ ∛512 = 8
+  - ☐ ∛27 = 9
+  - ☐ ∛64 = 8
+- `06` AFB III · _Argumentieren_ · Mara rechnet: ∛216 = 72. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 6.
+  - ☐ Stimmt nicht. / Richtig ist 108.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Kubikwurzel aus einer Dezimalzahl hat ein Drittel so viele Nachkommastellen. Bei Brüchen ziehst du die Kubikwurzel aus Zähler und Nenner. 1 l = 1 dm³ = 1000 cm³. *Lösungsschritt:* Mache die Probe mit der dritten Potenz. Achte auf die Einheiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ∛0,064. Lösung: **0,4**. Typische Fehler: 0,04 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze: ∛(27⁄125) = ▢⁄▢ Lösung: z = **3**, n = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein würfelförmiger Behälter fasst genau 27 l. / Berechne die Kantenlänge in cm. _(Bild: wurzelwuerfel)_ Lösung: **30 cm**. Typische Fehler: 3 (einheiten-nicht-angeglichen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ∛(64 · 1000). Lösung: **40**. Typische Fehler: 4 (potenz-nullen), 400 (potenz-nullen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein würfelförmiges Aquarium fasst 216 l. / Berechne die Kantenlänge in dm. _(Bild: wurzelwuerfel)_ Lösung: **6 dm**. Typische Fehler: 72 (kubikwurzel-geteilt), 60 (einheiten-nicht-angeglichen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ ∛(1⁄8) = 1⁄2
+  - ☑ ∛0,001 = 0,1
+  - ☐ ∛0,027 = 0,03
+  - ☐ ∛(8⁄27) = 2⁄27
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Kubikwurzel macht die dritte Potenz rückgängig: ∛(a³) = a. Es gilt ∛(a · b) = ∛a · ∛b. Bei Dezimalzahlen drittelt sich die Zahl der Nachkommastellen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ∛0,000064. Lösung: **0,04**. Typische Fehler: 0,4 (wurzel-komma), 0,004 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat 96 cm² Oberfläche. / Berechne sein Volumen. Lösung: **64 cm³**. Typische Fehler: 16 (sach-schritt-vergessen), 4 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ∛(64 · 125). Lösung: **20**.
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☑ ∛(a³) = a
+  - ☑ ∛(a⁶) = a²
+  - ☐ ∛(a⁶) = a³
+  - ☐ ∛(27a³) = 9a
+  - ☑ ∛(8a³) = 2a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ∛15,625. Lösung: **2,5**. Typische Fehler: 0,25 (wurzel-komma).
+- `06` AFB III · _Argumentieren_ · Sara rechnet: ∛(27 · 64) = 3 · 4 = 12. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 576.
+  - ☐ Stimmt nicht. Richtig ist 7.
+  - ☑ Stimmt. ∛(27 · 64) = 12.
+
+## 9.1.7-K2: Ich kann n-te Wurzeln berechnen und mit Potenzen prüfen.
+
+Grundlage, die F übt: Die Verdopplung 2, 4, 8, 16, 32 als Potenzen von 2 schreiben und rückwärts lesen
+
+Baut auf: 9.1.7-K1 (Ich kann Kubikwurzeln berechnen, auch an Würfeln.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die kleine Zahl vor dem Wurzelzeichen sagt, wie oft die Lösung malgenommen wird. ⁴√16 = 2, denn 2 · 2 · 2 · 2 = 16. *Beispiel:* ⁵√32 = 2, denn 2 · 2 · 2 · 2 · 2 = 32. *Lösungsschritt:* Nimm eine kleine Zahl so oft mal, wie die kleine Zahl sagt. Vergleiche mit der Zahl unter der Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte verdoppeln sich bei jeder Stufe. / Ergänze: 2⁴ = ▢ / Also ist ⁴√▢ = 2. _(Bild: potenzreihe)_ Lösung: a = **16**, b = **16**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte verdoppeln sich bei jeder Stufe. / Ergänze: ⁴√16 = ▢ _(Bild: potenzreihe)_ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von ⁴√16 an. _(Bild: potenzreihe)_
+  - ☐ 8
+  - ☐ 4
+  - ☑ 2
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze: 10⁵ = ▢ / Also ist ⁵√▢ = 10. _(Bild: Stellenwerttafel, Spalten HT ZT T H Z E: 1 0 0 0 0 0)_ Lösung: a = **100000**, b = **100000**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Blatt wird immer wieder in der Mitte gefaltet. / Bei jedem Falten verdoppeln sich die Lagen. / Am Ende liegen 64 Lagen übereinander. / Ergänze die Anzahl der Faltungen: 2▢ = 64 _(Bild: potenzreihe)_ Lösung: hoch = **6**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Wurzel ihren Wert zu. _(Bild: potenzreihe)_ Lösung: ⁴√16 → 2, ⁴√10 000 → 10, ∛64 → 4
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die n-te Wurzel ist die Zahl, deren n-te Potenz unter der Wurzel steht. Die Probe ist die Potenz. *Beispiel:* ⁶√64 = 2, denn 2⁶ = 64. *Lösungsschritt:* Probiere kleine Zahlen: 2, 3, 4 … Rechne die Potenz aus und vergleiche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ⁵√32. _(Bild: potenzreihe)_ Lösung: **2**.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 3⁵ = ▢ / Also ist ⁵√▢ = 3. Lösung: a = **243**, b = **243**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Zahlenschloss hat Ringe mit den Ziffern 0 bis 9. / Es gibt genau 1000 Codes. / Ergänze die Anzahl der Ringe: 10▢ = 1000 _(Bild: Stellenwerttafel, Spalten T H Z E: 1 0 0 0)_ Lösung: hoch = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ∛216. Lösung: **6**. Typische Fehler: 72 (kubikwurzel-geteilt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an. _(Bild: potenzreihe)_
+  - ☑ ⁴√16 = 2
+  - ☐ ⁴√16 = 4
+  - ☐ ∛27 = 9
+- `06` AFB III · _Argumentieren_ · Lena rechnet: ⁴√256 = 16. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 4.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 128.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die n-te Wurzel macht die n-te Potenz rückgängig. Bei Dezimalzahlen hat die Wurzel ein n-tel so viele Nachkommastellen. Der Wurzelexponent sagt, wie oft der Faktor vorkommt. *Lösungsschritt:* Schreibe die Probe als Potenz auf und rechne sie aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ⁴√0,0256. Lösung: **0,4**. Typische Fehler: 0,16 (wurzelexponent-ignoriert), 0,04 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ⁴√(1⁄625). / Gib das Ergebnis als Dezimalzahl an. Lösung: **0,2**. Typische Fehler: 0,02 (wurzel-komma).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Bakterienkultur wächst in 3 Stunden auf das 64-Fache. / Sie wächst jede Stunde um denselben Faktor. / Berechne diesen Faktor. Lösung: **4**. Typische Fehler: 8 (wurzelexponent-ignoriert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze die Zahl unter der Wurzel: ⁶√▢ = 2 Lösung: a = **64**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Speicher hat 4096 Zellen. / Die Zahl ist eine Potenz von 2. / Ergänze: 4096 = 2▢ Lösung: hoch = **12**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ √(√16) = 4
+  - ☐ ⁴√16 = 4
+  - ☑ ⁵√32 = 2
+  - ☑ √(√16) = 2
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die n-te Wurzel macht die n-te Potenz rückgängig: ⁿ√(aⁿ) = a. Zwei Quadratwurzeln hintereinander sind eine vierte Wurzel: √(√a) = ⁴√a.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne ⁵√0,00001. Lösung: **0,1**. Typische Fehler: 0,01 (wurzel-komma).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne √(√16). Lösung: **2**. Typische Fehler: 4 (wurzelexponent-ignoriert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Guthaben wächst mit Zinseszins in 3 Jahren auf das 1,331-Fache. / Berechne den Zinsfaktor für ein Jahr. Lösung: **1,1**.
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ ⁴√(a⁸) = a⁴
+  - ☑ √(√a) = ⁴√a
+  - ☐ ⁴√(16a⁴) = 4a
+  - ☑ ⁴√(a⁴) = a
+  - ☑ ⁴√(16a⁴) = 2a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Zahl x ist positiv. / Bestimme x mit x³ = 1331. Lösung: **11**.
+- `06` AFB III · _Argumentieren_ · Emre rechnet: ⁴√81 + ⁴√256 = ⁴√337. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 7.
+  - ☐ Stimmt nicht. Richtig ist 25.
+
+## Typische Fehler und Aha-Momente
+
+Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
+
+| Kürzel | Für die Lehrkraft | Hinweis an den Schüler | Aha-Moment |
+|---|---|---|---|
+| `begriffe-verwechselt` | Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden). | Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort? | Du hältst die Fachbegriffe jetzt auseinander. |
+| `sub-kleiner-von-groesser` | Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen. | Achte auf die Reihenfolge: Es wird immer die untere von der oberen Ziffer abgezogen. Geht das nicht, musst du tauschen. | Du tauschst jetzt richtig beim schriftlichen Minus. |
+| `sub-uebertrag-vergessen` | Tauscht richtig, berücksichtigt den Übertrag in der nächsten Stelle aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `sub-addiert` | Addiert, statt zu subtrahieren. | Schau auf das Rechenzeichen: Hier wird abgezogen. | Du achtest jetzt auf das Minuszeichen. |
+| `sub-klammerfehler` | Rechnet a − (b − c) statt a − b − c: Der zweite Subtrahend wird addiert. | Jede Zahl hinter einem Minus wird abgezogen. Prüfe, ob du eine davon addiert hast. | Du ziehst jetzt jede Zahl hinter einem Minus ab. |
+| `add-uebertrag-vergessen` | Addiert stellenweise, berücksichtigt den Übertrag aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `add-subtrahiert` | Subtrahiert, statt zu addieren. | Schau auf das Rechenzeichen: Hier wird addiert. | Du achtest jetzt auf das Pluszeichen. |
+| `stellenwert` | Verwechselt Stellenwerte (Einer, Zehner, Hunderter). | Prüfe die Stellen: Welche Ziffer steht bei den Einern, welche bei den Zehnern? | Du hältst jetzt Einer, Zehner und Hunderter auseinander. |
+| `kopf-stellenwert` | Verrechnet sich beim Kopfrechnen um eine Stelle. | Prüfe die Stellen: Rechnest du mit Einern, Zehnern oder Hundertern? | Du rechnest im Kopf jetzt an der richtigen Stelle. |
+| `ergaenzen-zu-viel` | Ergänzt jede Stelle einzeln bis zur vollen Zehn und erhält dadurch zu viel. | Nur die Einer werden bis 10 ergänzt. Alle anderen Stellen ergänzt du bis 9. | Du ergänzt jetzt richtig: die Einer bis 10, alle anderen Stellen bis 9. |
+| `geschickt-nicht-ausgeglichen` | Rechnet mit der glatten Nachbarzahl, gleicht danach aber nicht aus. | Du hast mit einer glatten Zahl gerechnet. Jetzt musst du noch ausgleichen. | Du gleichst jetzt nach dem Rechnen mit der glatten Zahl aus. |
+| `geschickt-falsch-ausgeglichen` | Gleicht nach dem Rechnen mit der glatten Nachbarzahl in die falsche Richtung aus. | Überlege: Hast du zu viel oder zu wenig gerechnet? In welche Richtung musst du ausgleichen? | Du gleichst jetzt in die richtige Richtung aus. |
+| `ueberschlag-nicht-gerundet` | Rechnet genau, statt mit gerundeten Zahlen zu überschlagen. | Du hast genau gerechnet. Beim Überschlag rundest du zuerst und rechnest dann. | Du rundest jetzt zuerst und überschlägst dann. |
+| `falsch-gerundet` | Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. | Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf. |
+| `probe-falsche-umkehr` | Wählt für die Probe nicht die Umkehraufgabe. | Die Probe macht die Rechnung rückgängig. Sie muss wieder zur ersten Zahl der Aufgabe führen. | Du findest jetzt die richtige Umkehraufgabe für die Probe. |
+| `klammer-ignoriert` | Rechnet von links nach rechts und beachtet die Klammer nicht. | Was in der Klammer steht, wird zuerst berechnet. | Du rechnest jetzt die Klammer zuerst. |
+| `klammer-falsch-gesetzt` | Setzt die Klammer an die falsche Stelle. | Lies genau: Was soll zuerst zusammengefasst werden? Das gehört in die Klammer. | Du setzt die Klammer jetzt an die richtige Stelle. |
+| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
+| `div-null-vergessen` | Lässt eine Null im Quotienten aus. | Passt der Divisor einmal nicht hinein, gehört an diese Stelle eine 0 ins Ergebnis. | Du denkst jetzt an die Null im Ergebnis. |
+| `div-stellenwert` | Irrt sich beim Stellenwert des Quotienten (eine Null zu viel oder zu wenig). | Prüfe mit einem Überschlag, wie viele Stellen dein Ergebnis haben muss. | Du prüfst jetzt mit dem Überschlag, wie viele Stellen das Ergebnis hat. |
+| `div-rest-nicht-gedeutet` | Berechnet den Quotienten richtig, deutet den Rest aber nicht im Sachzusammenhang. | Deine Rechnung stimmt. Überlege jetzt, was mit dem Rest in dieser Situation passiert. | Du überlegst jetzt, was der Rest in der Geschichte bedeutet. |
+| `div-rest-vergessen` | Gibt den Rest nicht oder falsch an. | Prüfe den Rest: Was bleibt übrig, wenn du Ergebnis mal Divisor vom Dividenden abziehst? | Du gibst den Rest jetzt richtig an. |
+| `div-vertauscht` | Vertauscht bei der Division die beiden Zahlen. | Beim Teilen darfst du die Zahlen nicht tauschen. Die erste Zahl wird geteilt. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen. |
+| `div-falsche-rechenart` | Wählt statt der Division eine andere Rechenart. | Überlege: Wird hier gerecht verteilt oder in gleiche Gruppen aufgeteilt? Dann wird geteilt. | Du erkennst jetzt, wann geteilt wird. |
+| `div-rest-zu-gross` | Lässt einen Rest stehen, der so groß wie der Divisor oder größer ist. | Der Rest muss kleiner sein als die Zahl, durch die du teilst. Passt sie noch einmal hinein? | Du weißt jetzt: Der Rest ist immer kleiner als die Zahl hinter dem Geteiltzeichen. |
+| `div-einmaleins` | Irrt sich im kleinen Einmaleins. | Prüfe mit der Mal-Aufgabe: Ergebnis mal die zweite Zahl muss die erste Zahl ergeben. | Du prüfst Geteilt-Aufgaben jetzt mit dem Einmaleins. |
+| `teilbar-summe` | Erkennt nicht, dass die Summe zweier Vielfacher wieder ein Vielfaches ist. | Zerlege in Päckchen: Was passiert, wenn du zu vollen Päckchen weitere volle Päckchen legst? | Du weißt jetzt: Volle Päckchen und volle Päckchen ergeben wieder volle Päckchen. |
+| `1x1-nachbar` | Irrt sich im Einmaleins um eine Reihe (Ergebnis der Nachbaraufgabe). | Geh von einer Kernaufgabe aus, zum Beispiel 5 mal. Rechne dann eine Reihe weiter. | Du triffst im Einmaleins jetzt die richtige Reihe. |
+| `1x1-addiert` | Addiert, statt zu multiplizieren. | Schau auf das Zeichen ·. Hier wird mal gerechnet, nicht plus. | Du achtest jetzt auf das Malzeichen. |
+| `1x1-null` | Meint, eine Zahl mal 0 ergibt die Zahl selbst. | Stell dir 0 Päckchen vor. Wie viel ist dann darin? | Du weißt jetzt: Mal 0 ergibt immer 0. |
+| `div-durch-sich-selbst` | Meint, eine Zahl geteilt durch sich selbst ergibt 0. | Verteile 4 Äpfel an 4 Kinder. Wie viele bekommt jedes Kind? | Du weißt jetzt: Eine Zahl geteilt durch sich selbst ergibt 1. |
+| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu? | Du findest jetzt die passende Rechnung zur Geschichte. |
+| `sach-unnoetige-angabe` | Verrechnet eine Angabe, die für die Frage nicht gebraucht wird. | Nicht jede Zahl im Text wird gebraucht. Welche Angaben gehören wirklich zur Frage? | Du erkennst jetzt, welche Zahlen du wirklich brauchst. |
+| `mal-uebertrag-vergessen` | Multipliziert stellenweise, nimmt den Übertrag aber nicht in die nächste Stelle mit. | Schau dir deine Überträge an: Den Zehner aus einer Stelle musst du bei der nächsten Stelle dazurechnen. | Du nimmst den Übertrag jetzt in die nächste Stelle mit. |
+| `mal-null-vergessen` | Übersieht eine Null im Faktor und lässt die Stelle im Ergebnis aus. | Auch die Null wird malgenommen. 0 mal eine Zahl ist 0, und die Stelle bleibt im Ergebnis stehen. | Du denkst jetzt auch an die Null im Faktor. |
+| `mal-nicht-eingerueckt` | Schreibt die Teilprodukte nicht stellengerecht untereinander. | Jedes Teilprodukt endet unter der Ziffer, mit der du gerade malnimmst. Prüfe mit einem Überschlag. | Du schreibst die Teilergebnisse jetzt an die richtige Stelle. |
+| `mal-stellenwert` | Irrt sich bei der Zahl der Nullen (Stellenwert) im Produkt. | Zähle die Nullen der Faktoren. Prüfe dann mit einer leichten Aufgabe ohne Nullen. | Du zählst die Nullen jetzt richtig. |
+| `mal-zerlegung-halb` | Multipliziert beim Zerlegen nur einen Teil und addiert den anderen Teil einfach dazu. | Beide Teile müssen malgenommen werden. Schau dir das Malkreuz an. | Du nimmst jetzt beide Teile mal. |
+| `punkt-vor-strich` | Rechnet von links nach rechts und beachtet „Punkt vor Strich“ nicht. | Mal und geteilt kommen vor plus und minus. Unterstreiche zuerst die Punktrechnung. | Du rechnest jetzt Punkt vor Strich. |
+| `klammer-innen-aussen` | Löst eine Klammer in der Klammer in der falschen Reihenfolge auf. | Bei einer Klammer in der Klammer beginnst du ganz innen. | Du beginnst jetzt bei der innersten Klammer. |
+| `potenz-mal-exponent` | Rechnet bei einer Potenz Basis mal Exponent (2³ = 6). | Der Exponent sagt, wie oft die Basis malgenommen wird. 2³ ist 2 · 2 · 2. | Du weißt jetzt: 2³ heißt 2 · 2 · 2. |
+| `potenz-vertauscht` | Vertauscht bei einer Potenz Basis und Exponent. | Die große Zahl ist die Basis. Die kleine Zahl oben sagt, wie oft sie vorkommt. | Du hältst Basis und Exponent jetzt auseinander. |
+| `potenz-nullen` | Zählt bei einer Zehnerpotenz die Nullen falsch. | Der Exponent sagt, wie viele Nullen die Zehnerpotenz hat. 10³ = 1000 hat 3 Nullen. | Du zählst die Nullen bei Zehnerpotenzen jetzt richtig. |
+| `verteilung-halb` | Multipliziert beim Ausmultiplizieren nur den ersten Summanden in der Klammer. | Jeder Teil in der Klammer wird mit der Zahl vor der Klammer malgenommen. | Du nimmst jetzt jeden Teil in der Klammer mal. |
+| `gesetz-auf-division` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Division. | Beim Dividieren darfst du die Zahlen nicht tauschen und die Klammern nicht verschieben. Rechne beide Seiten aus. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen und keine Klammern verschieben. |
+| `muster-falsche-regel` | Setzt ein Zahlenmuster mit einer falschen Regel fort (zum Beispiel immer gleich viel dazu statt immer mal gleich viel). | Prüfe deine Regel an allen Zahlen des Musters, nicht nur an den ersten beiden. | Du prüfst deine Regel jetzt an allen Zahlen des Musters. |
+| `sach-schritt-vergessen` | Führt nur einen von mehreren nötigen Rechenschritten aus. | Du bist noch nicht fertig: Es fehlt noch ein Rechenschritt. | Du denkst jetzt an alle Rechenschritte. |
+| `strich-buendel-falsch` | Bündelt die Strichliste falsch: Der Querstrich steht nicht als fünfter Strich. | Schau dir deine Bündel an: Vier Striche stehen gerade, der fünfte geht quer darüber. | Du bündelst jetzt richtig: Der fünfte Strich geht quer. |
+| `strich-buendel-als-vier` | Zählt ein Bündel der Strichliste als 4 statt als 5. | Zähle in einem Bündel auch den Querstrich mit. Ein Bündel sind 5 Striche. | Du weißt jetzt: Ein Bündel sind 5 Striche. |
+| `liste-verzaehlt` | Verzählt sich beim Auszählen einer Liste um eins oder zwei. | Zähle noch einmal und streiche dabei jede Antwort ab, die du schon gezählt hast. | Du zählst jetzt sorgfältig und streichst ab, was du schon gezählt hast. |
+| `skala-einerschritte` | Zählt die Linien des Diagramms, statt die Zahlen an der Achse zu beachten. | Schau auf die Zahlen an der Achse: In welchen Schritten geht es von Linie zu Linie? | Du schaust jetzt auf die Zahlen an der Achse. |
+| `skala-zwischenwert` | Liest bei einem Wert zwischen zwei beschrifteten Linien die nächste beschriftete Zahl ab. | Das Ende liegt zwischen zwei Zahlen. Zähle die feinen Linien in den richtigen Schritten weiter. | Du liest jetzt auch Werte zwischen zwei Zahlen genau ab. |
+| `bild-symbole-gezaehlt` | Zählt im Bilddiagramm die Bilder, ohne den Schlüssel zu beachten. | Lies den Schlüssel: Ein Bild steht nicht für 1, sondern für mehrere. | Du denkst jetzt an den Schlüssel: Ein Bild steht für mehrere. |
+| `bild-halbes-symbol` | Wertet ein halbes Bild im Bilddiagramm als ganzes oder lässt es weg. | Schau genau hin: Ein halbes Bild zählt die Hälfte des Schlüssels. | Du weißt jetzt: Ein halbes Bild ist die Hälfte wert. |
+| `diagramm-vertauscht` | Trägt Werte bei der falschen Säule ein (zwei Werte vertauscht). | Prüfe Säule für Säule: Gehört der Wert aus der Tabelle wirklich zu diesem Namen? | Du ordnest jetzt jeden Wert der richtigen Säule zu. |
+| `extrem-verwechselt` | Verwechselt den größten mit dem kleinsten Wert. | Lies die Frage noch einmal: Wird nach am meisten oder nach am wenigsten gefragt? | Du unterscheidest jetzt sicher zwischen am meisten und am wenigsten. |
+| `achse-abgeschnitten` | Lässt sich von einer Achse täuschen, die nicht bei 0 beginnt, und vergleicht nur die Höhe der Säulen. | Schau, bei welcher Zahl die Achse beginnt. Vergleiche die Zahlen, nicht nur die Höhe der Säulen. | Du schaust jetzt zuerst auf die unterste Zahl an der Achse. |
+| `einteilung-zu-fein` | Wählt eine Achseneinteilung mit viel zu kleinen Schritten. | Mit so kleinen Schritten wird die Achse sehr lang. Nimm größere Schritte. | Du wählst jetzt nicht zu kleine Schritte für die Achse. |
+| `einteilung-zu-grob` | Wählt eine Achseneinteilung, bei der Werte zwischen die Linien fallen. | Prüfe jeden Wert: Liegt er genau auf einer Linie? | Du wählst jetzt Schritte, bei denen jeder Wert auf einer Linie liegt. |
+| `einteilung-zu-kurz` | Wählt eine Achse, die vor dem größten Wert endet. | Prüfe den größten Wert: Passt seine Säule noch auf die Achse? | Du achtest jetzt darauf: Auch die größte Säule muss auf die Achse passen. |
+| `umfrage-unpassend` | Wählt eine Umfragefrage, deren Antworten sich nicht eindeutig zählen lassen. | Überlege: Kann jedes Kind genau eine von wenigen Antworten geben? | Du stellst jetzt Fragen mit klaren Antworten zum Zählen. |
+| `anteil-nicht-beachtet` | Vergleicht Anzahlen aus unterschiedlich großen Gruppen, ohne die Gruppengröße zu beachten. | Die Gruppen sind verschieden groß. Vergleiche, welcher Teil der Gruppe es jeweils ist. | Du vergleichst jetzt auch, wie viele insgesamt gefragt wurden. |
+| `null-platzhalter` | Lässt die Null als Platzhalter weg (dreitausendfünf wird 35 oder 305). | Prüfe jede Stelle: Wo nichts steht, gehört eine 0 hin. | Du schreibst jetzt eine 0 an jede leere Stelle. |
+| `zahl-nach-gehoer` | Schreibt eine Zahl so, wie sie gesprochen wird (dreihundertfünf wird 3005). | Schreibe die Zahl in die Stellenwerttafel: Jede Stelle bekommt genau eine Ziffer. | Du schreibst Zahlen jetzt Stelle für Stelle und nicht so, wie du sie hörst. |
+| `tafel-verrutscht` | Trägt Ziffern in die falsche Spalte der Stellenwerttafel ein. | Beginne ganz rechts bei den Einern und gehe Spalte für Spalte nach links. | Du trägst jetzt jede Ziffer in die richtige Spalte ein. |
+| `vergleich-erste-ziffer` | Hält die Zahl mit der größeren ersten Ziffer für größer, ohne auf die Zahl der Stellen zu achten. | Zähle zuerst die Stellen. Die Zahl mit mehr Stellen ist größer. | Du schaust beim Vergleichen jetzt zuerst auf die Zahl der Stellen. |
+| `zeichen-verwechselt` | Verwechselt die Zeichen < und >. | Die Spitze des Zeichens zeigt immer zur kleineren Zahl. | Du weißt jetzt: Die Spitze zeigt immer zur kleineren Zahl. |
+| `reihenfolge-umgekehrt` | Ordnet richtig, aber in umgekehrter Reihenfolge. | Lies den Auftrag noch einmal: Womit sollst du beginnen? | Du schaust jetzt genau, womit du beim Ordnen beginnen sollst. |
+| `strahl-gespiegelt` | Zählt am Zahlenstrahl in die falsche Richtung und trifft den gespiegelten Strich. | Schau, bei welchem beschrifteten Strich du anfängst und in welche Richtung du zählst. | Du zählst am Zahlenstrahl jetzt in die richtige Richtung. |
+| `strahl-zu-grob` | Liest am Zahlenstrahl nur den beschrifteten Strich ab und lässt die feinen Schritte weg. | Der Pfeil steht nicht auf einem beschrifteten Strich. Zähle die kleinen Schritte dazu. | Du zählst am Zahlenstrahl jetzt auch die kleinen Schritte mit. |
+| `kuerzen-subtrahiert` | Zieht beim Kürzen ab oder zählt dazu, statt Zähler und Nenner zu teilen. | Beim Kürzen teilst du Zähler und Nenner durch dieselbe Zahl. Abziehen ändert den Wert. | Du weißt jetzt: Kürzen heißt teilen, nicht abziehen. |
+| `ergaenzen-addiert` | Addiert die beiden Zahlen, statt zu bestimmen, was bis zum Ziel fehlt. | Gesucht ist, was noch fehlt. Rechne vom kleineren Bruch zum größeren. | Du rechnest jetzt aus, was bis zum Ziel noch fehlt. |
+| `strahl-ganzes` | Zählt am Zahlenstrahl alle Abstände des ganzen Strahls statt nur die von 0 bis 1. | Der Nenner zählt nur die Abstände von 0 bis 1. | Du zählst für den Nenner jetzt nur die Abstände von 0 bis 1. |
+| `ganzes-mehrere-figuren` | Nimmt mehrere Figuren zusammen als ein Ganzes. | Ein Ganzes ist eine Figur. Zähle die Teile von einer Figur: Das ist der Nenner. | Du weißt jetzt: Ein Ganzes ist eine Figur, nicht alle zusammen. |
+| `koerper-unvollstaendig-gezaehlt` | Zählt Ecken, Kanten oder Flächen eines Körpers nicht vollständig oder doppelt. | Zähle der Reihe nach: erst unten, dann oben, dann dazwischen. Hake jedes Teil in Gedanken ab. | Du zählst Ecken, Kanten und Flächen jetzt der Reihe nach. |
+| `mantel-streifen` | Bestimmt die Länge der Mantelfläche im Netz falsch. | Der Streifen der Mantelfläche ist so lang wie alle Grundkanten zusammen. | Du weißt jetzt: Der Mantelstreifen ist so lang wie alle Grundkanten zusammen. |
+| `netz-kleben` | Zählt beim Zusammenkleben eines Netzes die falschen Kanten. | Zähle alle Kanten des Körpers. Ziehe die Faltkanten ab, die im Netz schon zusammenhängen. | Du weißt jetzt, welche Kanten beim Falten eines Netzes noch offen sind. |
+| `netz-ansicht-verwechselt` | Verwechselt das Netz eines Körpers mit seiner Ansicht. | Ein Netz entsteht, wenn du den Körper aufschneidest und flach hinlegst. Eine Ansicht ist nur der Blick von einer Seite. | Du unterscheidest jetzt Netz und Ansicht eines Körpers. |
+| `zahlbereich-falsch` | Ordnet eine Zahl einem falschen Zahlbereich zu. | Natürliche Zahlen sind 0, 1, 2, 3 und so weiter. Ganze Zahlen haben kein Komma und keinen Bruch, dürfen aber negativ sein. | Du weißt jetzt, welche Zahlen natürlich, ganz oder rational sind. |
+| `unterschied-addiert` | Addiert zwei Werte, obwohl nach dem Unterschied gefragt ist. | Gefragt ist der Unterschied. Rechne: größerer Wert minus kleinerer Wert. | Du rechnest beim Unterschied jetzt: größerer Wert minus kleinerer Wert. |
+| `nachbar-verwechselt` | Verwechselt Vorgänger und Nachfolger. | Der Vorgänger kommt direkt vor der Zahl, der Nachfolger direkt danach. | Du hältst Vorgänger und Nachfolger jetzt auseinander. |
+| `strahl-einerschritte` | Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
+| `million-milliarde` | Verwechselt Tausender, Millionen und Milliarden. | Zähle die Dreierblöcke von rechts: Einer, Tausender, Millionen, Milliarden. | Du hältst Tausender, Millionen und Milliarden jetzt auseinander. |
+| `dreierblock-vergessen` | Lässt einen Dreierblock aus oder füllt ihn nicht mit Nullen auf. | Jeder Block hat drei Ziffern. Fehlt etwas, kommen Nullen hinein. | Du gibst jetzt jedem Dreierblock seine drei Ziffern. |
+| `runden-fuenf-ab` | Rundet bei der Ziffer 5 ab statt auf. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 5 wird schon aufgerundet. | Du weißt jetzt: Bei 5 wird aufgerundet. |
+| `runden-falsche-stelle` | Rundet auf eine andere Stelle als verlangt. | Lies noch einmal: Auf welche Stelle soll gerundet werden? | Du rundest jetzt auf die Stelle aus der Aufgabe. |
+| `runden-ziffern-stehen` | Lässt die Ziffern rechts von der Rundungsstelle stehen, statt Nullen zu schreiben. | Rechts von der Rundungsstelle stehen nach dem Runden nur Nullen. | Du schreibst nach dem Runden jetzt Nullen hinter die Rundungsstelle. |
+| `runden-kette` | Rundet in mehreren Schritten nacheinander (1449 erst auf 1450, dann auf 1500). | Runde in einem Schritt. Es zählt nur die Ziffer direkt rechts neben der Rundungsstelle. | Du rundest jetzt in einem Schritt. |
+| `runden-uebertrag` | Vergisst beim Aufrunden den Übertrag, wenn an der Rundungsstelle eine 9 steht. | An der Rundungsstelle steht eine 9. Wird sie um 1 größer, ändert sich auch die Stelle links davon. | Du denkst beim Aufrunden jetzt daran: Aus 9 wird 10. |
+| `schaetzen-nicht-hochgerechnet` | Zählt beim Schätzen nur ein Feld und rechnet nicht auf alle Felder hoch. | Du hast ein Feld gezählt. Wie viele Felder hat das ganze Bild? | Du rechnest jetzt von einem Feld auf alle Felder hoch. |
+| `schaetzen-addiert` | Addiert beim Schätzen die Anzahl im Feld und die Zahl der Felder, statt zu multiplizieren. | In jedem Feld sind ungefähr gleich viele. Nimm die Anzahl im Feld mal die Zahl der Felder. | Du nimmst die Anzahl im Feld jetzt mal die Zahl der Felder. |
+| `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
+| `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
+| `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
+| `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
+| `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
+| `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
+| `roemisch-falsch-abgezogen` | Zieht bei römischen Zahlzeichen ein Zeichen ab, das man nicht abziehen darf (IC für 99, VX für 5). | Abgezogen wird nur I vor V und X, X vor L und C, C vor D und M. | Du weißt jetzt, welche Zeichen man abziehen darf. |
+| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen. | Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen. | Du rechnest jetzt mit dem Wert jedes römischen Zeichens. |
+| `gerade-begrenzt` | Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt. | Eine Strecke hat zwei Endpunkte, ein Strahl einen Anfangspunkt, eine Gerade hat kein Ende. | Du hältst Strecke, Strahl und Gerade jetzt auseinander. |
+| `laenge-kaestchen` | Zählt Kästchen und gibt sie als Zentimeter an (oder umgekehrt). | Im Heft sind 2 Kästchen 1 cm lang. Ein Kästchen ist 5 mm lang. | Du weißt jetzt: Zwei Kästchen im Heft sind ein Zentimeter. |
+| `lineal-nicht-null` | Liest am Lineal nur das Ende der Strecke ab, obwohl sie nicht bei 0 beginnt. | Schau auf den Anfang der Strecke: Bei welcher Zahl liegt er am Lineal? | Du schaust jetzt zuerst nach: Beginnt die Strecke am Lineal bei 0? |
+| `einheit-mm-cm` | Rechnet Zentimeter und Millimeter falsch um. | Ein Zentimeter sind 10 Millimeter. Rechne zuerst alles in Millimeter um. | Du weißt jetzt: Ein Zentimeter hat 10 Millimeter. |
+| `senkrecht-lotrecht` | Meint, „senkrecht“ heißt von oben nach unten, und erkennt rechte Winkel in schräger Lage nicht. | Senkrecht zueinander heißt: Die Linien bilden einen rechten Winkel. Dreh das Blatt in Gedanken. | Du weißt jetzt: Senkrecht zueinander heißt im rechten Winkel, egal in welcher Richtung. |
+| `parallel-gleichlang` | Hält Linien nur für parallel, wenn sie gleich lang sind oder genau untereinander liegen, oder hält Linien für parallel, die sich im Bild nur nicht treffen. | Parallele Linien haben überall den gleichen Abstand. Verlängere sie in Gedanken. | Du weißt jetzt: Parallel heißt überall gleicher Abstand, egal wie lang die Linien sind. |
+| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand. | Du hältst senkrecht und parallel jetzt auseinander. |
+| `koord-vertauscht` | Vertauscht im Koordinatensystem die beiden Koordinaten (erst nach oben, dann nach rechts). | Die erste Zahl sagt, wie weit es nach rechts geht. Die zweite Zahl sagt, wie weit es nach oben geht. | Du gehst im Koordinatensystem jetzt erst nach rechts und dann nach oben. |
+| `koord-ab-eins` | Beginnt im Koordinatensystem bei 1 statt bei 0 zu zählen und landet ein Kästchen daneben. | Die Achsen beginnen bei 0. Zähle die Schritte, nicht die Linien. | Du beginnst im Koordinatensystem jetzt bei 0 zu zählen. |
+| `abstand-schraeg` | Misst den Abstand zu einer Geraden schräg statt auf der Senkrechten. | Der Abstand ist der kürzeste Weg. Er steht immer senkrecht auf der Geraden. | Du misst den Abstand jetzt auf dem kürzesten Weg, im rechten Winkel zur Linie. |
+| `spiegel-verschoben` | Verschiebt die Figur auf die andere Seite der Achse, statt sie zu spiegeln. | Beim Spiegeln wird die Figur umgeklappt. Was nah an der Achse liegt, bleibt nah an der Achse. | Du spiegelst jetzt und verschiebst die Figur nicht mehr nur. |
+| `spiegel-abstand` | Setzt den Bildpunkt in einem anderen Abstand zur Symmetrieachse als den Punkt. | Zähle die Kästchen vom Punkt bis zur Achse. Genauso weit geht es auf der anderen Seite. | Du zählst beim Spiegeln jetzt den Abstand zur Symmetrieachse. |
+| `diagonale-als-achse` | Hält die Diagonale eines Rechtecks oder eine Linie durch ein Parallelogramm für eine Symmetrieachse. | Falte in Gedanken an der Linie. Liegen beide Hälften genau aufeinander? | Du prüfst eine Symmetrieachse jetzt durch Falten in Gedanken. |
+| `punkt-achsen-verwechselt` | Verwechselt Achsensymmetrie (umklappen) und Punktsymmetrie (halbe Drehung). | Achsensymmetrisch: umklappen an einer Linie. Punktsymmetrisch: eine halbe Drehung um einen Punkt. | Du hältst Spiegeln an einer Achse und Drehen um einen Punkt jetzt auseinander. |
+| `sonderfall-uebersehen` | Sieht nicht, dass ein Quadrat auch ein Rechteck ist (oder eine Raute auch ein Parallelogramm). | Prüfe die Eigenschaften: Hat die Figur alles, was die andere Figur braucht? | Du weißt jetzt: Ein Quadrat ist auch ein besonderes Rechteck. |
+| `lage-prototyp` | Erkennt eine Figur nur in der gewohnten Lage (ein gedrehtes Quadrat gilt als Raute). | Dreh das Blatt in Gedanken. Die Figur bleibt dieselbe. | Du erkennst eine Figur jetzt auch in gedrehter Lage. |
+| `viereck-eigenschaft` | Ordnet einem Viereck Eigenschaften zu, die es nicht hat, oder verwechselt die Namen der Vierecke. | Prüfe der Reihe nach: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? | Du prüfst bei einem Viereck jetzt Seiten und rechte Winkel einzeln nach. |
+| `umrechnungszahl` | Wandelt mit der falschen Umrechnungszahl um (100 statt 1000, 100 statt 60). | Welche Umrechnungszahl gehört zu diesen beiden Einheiten? Schau auf den Merkzettel. | Du nimmst beim Umwandeln jetzt die richtige Umrechnungszahl. |
+| `umrechnungsrichtung` | Rechnet beim Umwandeln in die falsche Richtung (teilt, statt malzunehmen, oder umgekehrt). | Ist die neue Einheit kleiner? Dann wird die Zahl davor größer. | Du weißt jetzt: Bei der kleineren Einheit steht die größere Zahl. |
+| `zeit-zehnersystem` | Rechnet bei der Zeit wie im Zehnersystem (1 h als 100 min, 50 min und 20 min als 70 min ohne neue Stunde). | Eine Stunde hat 60 Minuten, nicht 100. Rechne bis zur vollen Stunde und dann weiter. | Du rechnest bei der Zeit jetzt mit 60 Minuten für eine Stunde. |
+| `zeitpunkt-zeitspanne` | Verwechselt Zeitpunkt und Zeitspanne oder rechnet in die falsche Richtung auf der Zeitleiste. | Ein Zeitpunkt sagt wann, eine Zeitspanne sagt wie lange. Was ist hier gefragt? | Du unterscheidest jetzt Zeitpunkt und Zeitspanne. |
+| `komma-falsch-gelesen` | Liest die Stellen nach dem Komma falsch (3,5 € als 3 € 5 ct, 1,5 km als 1 km 5 m). | Was bedeuten die Ziffern nach dem Komma? Schreibe die Größe mit zwei Einheiten. | Du liest die Ziffern nach dem Komma jetzt richtig. |
+| `masszahlen-addiert` | Verrechnet die Zahlen verschiedener Einheiten, ohne umzuwandeln (2 m und 50 cm als 52). | Die Einheiten sind verschieden. Wandle zuerst in dieselbe Einheit um. | Du wandelst jetzt erst in dieselbe Einheit um und rechnest dann. |
+| `einheit-fehlt` | Gibt die Einheit nicht an oder wählt eine Einheit, die nicht zur Größe passt. | Zu einer Größe gehört eine Einheit. Welche passt hier? | Du schreibst jetzt zu jeder Größe die passende Einheit. |
+| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt). | Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu? | Du rechnest beim Maßstab jetzt in die richtige Richtung. |
+| `massstab-einheit` | Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um. | Dein Ergebnis steht noch in der Einheit der Karte. Wandle es in die gefragte Einheit um. | Du wandelst beim Maßstab das Ergebnis jetzt in die passende Einheit um. |
+| `groesse-ohne-vorstellung` | Hat keine tragfähige Vorstellung von der Größe und wählt eine unpassende Einheit oder Zahl. | Vergleiche mit etwas, das du kennst: Eine Tür ist 2 m hoch, eine Tafel Schokolade wiegt 100 g. | Du vergleichst eine Größe jetzt mit Dingen aus dem Alltag. |
+| `vergleich-nicht-genutzt` | Nennt beim Schätzen nur die Vergleichsgröße oder nur, wie oft sie hineinpasst. | Wie oft passt die Vergleichsgröße hinein? Rechne dann mal. | Du rechnest beim Schätzen jetzt mit der Vergleichsgröße weiter. |
+| `sach-frage-verfehlt` | Rechnet richtig, beantwortet aber nicht die gestellte Frage (nennt ein Zwischenergebnis oder eine andere Größe). | Lies die Frage noch einmal. Was genau ist gesucht? | Du liest am Ende jetzt noch einmal die Frage und prüfst deine Antwort. |
+| `rueckgeld-preis` | Nennt beim Rückgeld den Preis oder zählt zusammen, statt abzuziehen. | Rückgeld ist das, was übrig bleibt: der gegebene Betrag minus der Preis. | Du rechnest das Rückgeld jetzt als Unterschied aus. |
+| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie. | Du hältst Radius und Durchmesser jetzt auseinander. |
+| `kreis-mittelpunkt` | Zeichnet den Kreis nicht um den verlangten Mittelpunkt oder misst den Radius nicht vom Mittelpunkt aus. | Die Zirkelspitze gehört in den Mittelpunkt. Jeder Punkt der Kreislinie ist gleich weit davon entfernt. | Du setzt den Zirkel jetzt im Mittelpunkt ein. |
+| `winkel-schenkellaenge` | Hält einen Winkel für größer, weil seine Schenkel länger sind oder sein Bogen größer gezeichnet ist. | Die Größe eines Winkels hängt nicht von der Länge der Schenkel ab. Schau, wie weit sich die Schenkel öffnen. | Du weißt jetzt: Lange Schenkel machen einen Winkel nicht größer. |
+| `winkel-bezeichnung` | Liest die Bezeichnung eines Winkels falsch (Scheitel nicht in der Mitte von ∢ASB, Scheitel und Schenkel verwechselt). | Der Scheitel ist der Punkt, in dem beide Schenkel beginnen. In einem Winkelnamen aus drei Buchstaben steht er in der Mitte. | Du liest Namen von Winkeln jetzt richtig. |
+| `winkelart-grenze` | Ordnet einen Winkel der falschen Winkelart zu, vor allem an den Grenzen 90° und 180°. | Vergleiche mit 90° und 180°. Spitz ist kleiner als 90°, stumpf liegt zwischen 90° und 180°. | Du ordnest Winkel jetzt sicher der richtigen Art zu. |
+| `gestreckt-kein-winkel` | Hält einen gestreckten Winkel oder einen Vollwinkel nicht für einen Winkel. | Auch 180° und 360° sind Winkel. Die Schenkel bilden dann eine Gerade oder liegen aufeinander. | Du weißt jetzt: Auch 180° und 360° sind Winkel. |
+| `rechter-winkel-lage` | Erkennt einen rechten Winkel nur, wenn ein Schenkel waagerecht liegt. | Dreh das Bild in Gedanken. Ein rechter Winkel bleibt ein rechter Winkel. | Du erkennst rechte Winkel jetzt in jeder Lage. |
+| `winkel-ohne-stuetze` | Schätzt einen Winkel deutlich daneben, ohne mit dem rechten Winkel zu vergleichen. | Vergleiche mit einem rechten Winkel: Ist der Winkel kleiner oder größer als 90°? Um wie viel ungefähr? | Du vergleichst beim Schätzen jetzt mit dem rechten Winkel. |
+| `skala-falsch` | Liest am Geodreieck die falsche Skala ab und erhält 180° minus den Winkel. | Lies auf der Skala ab, die auf dem einen Schenkel bei 0 beginnt. Passt die Zahl zu spitz oder stumpf? | Du liest am Geodreieck jetzt auf der richtigen Skala ab. |
+| `geodreieck-angelegt` | Legt das Geodreieck falsch an: Der Nullpunkt liegt nicht auf dem Scheitel, oder die lange Seite liegt nicht auf einem Schenkel. | Der Nullpunkt gehört genau auf den Scheitel. Die lange Seite liegt genau auf einem Schenkel. | Du legst das Geodreieck jetzt richtig an. |
+| `ueberstumpf-klein` | Gibt bei einem überstumpfen Winkel den kleinen Winkel an und rechnet nicht 360° minus. | Der Bogen zeigt den großen Winkel. Miss den kleinen Winkel und rechne 360° minus. | Du rechnest bei überstumpfen Winkeln jetzt 360° minus. |
+| `gradnetz-vertauscht` | Vertauscht im Gradnetz Breite und Länge. | Zuerst kommt die Breite: Wie weit nördlich oder südlich vom Äquator? Dann kommt die Länge. | Du nennst im Gradnetz jetzt zuerst die Breite und dann die Länge. |
+| `gradnetz-richtung` | Verwechselt im Gradnetz Nord und Süd oder Ost und West. | Nördlich vom Äquator heißt N, südlich heißt S. Östlich vom Längengrad 0° heißt O, westlich heißt W. | Du hältst Nord, Süd, Ost und West im Gradnetz jetzt auseinander. |
+| `dreieck-sonderfall` | Sieht nicht, dass ein gleichseitiges Dreieck auch gleichschenklig ist. | Prüfe die Eigenschaft: Hat das Dreieck mindestens zwei gleich lange Seiten? | Du weißt jetzt: Ein gleichseitiges Dreieck ist auch gleichschenklig. |
+| `dreieck-art` | Teilt ein Dreieck falsch ein oder verwechselt die Einteilung nach Seiten mit der nach Winkeln. | Prüfe der Reihe nach: Welche Seiten sind gleich lang? Gibt es einen rechten oder einen stumpfen Winkel? | Du teilst Dreiecke jetzt richtig nach Seiten und Winkeln ein. |
+| `winkelsumme` | Rechnet im Dreieck mit einer falschen Winkelsumme (zum Beispiel 360°). | In jedem Dreieck ergeben die drei Winkel zusammen 180°. | Du weißt jetzt: Die drei Winkel im Dreieck ergeben zusammen 180°. |
+| `umfang-flaeche-verwechselt` | Verwechselt Umfang und Flächeninhalt: rechnet den einen, wenn der andere gefragt ist. | Der Flächeninhalt sagt, wie viel Platz die Fläche hat. Der Umfang ist die Länge des Randes einmal ganz herum. | Du hältst Flächeninhalt und Umfang jetzt auseinander. |
+| `gleicher-umfang-gleiche-flaeche` | Meint, dass Figuren mit gleichem Umfang auch gleich großen Flächeninhalt haben (oder umgekehrt). | Zähle bei beiden Figuren nach. Ein langes, schmales Rechteck kann denselben Umfang haben wie ein Quadrat und trotzdem viel kleiner sein. | Du weißt jetzt: Gleicher Umfang heißt nicht gleich große Fläche. |
+| `umfang-halb` | Rechnet beim Umfang nur a + b statt 2 · a + 2 · b und vergisst die beiden anderen Seiten. | Ein Rechteck hat vier Seiten. Zwei sind a lang, zwei sind b lang. | Du zählst beim Umfang jetzt alle vier Seiten. |
+| `randkaestchen-gezaehlt` | Zählt beim Umfang die Kästchen am Rand statt der Kästchenseiten auf dem Rand. | Fahre mit dem Finger auf dem Rand entlang und zähle die Kästchenseiten. An einer Ecke zählen zwei Seiten. | Du zählst beim Umfang jetzt die Kästchenseiten am Rand. |
+| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
+| `umrechnungszahl-flaeche` | Wandelt Flächeneinheiten mit der Umrechnungszahl 10 oder 1000 um statt mit 100. | Bei Flächen ist die Umrechnungszahl 100: 1 cm² sind 100 mm², 1 m² sind 100 dm². | Du nimmst bei Flächen jetzt die Umrechnungszahl 100. |
+| `einheiten-gemischt-multipliziert` | Multipliziert Seiten in verschiedenen Einheiten, ohne umzuwandeln (2 m · 50 cm = 100). | Die Seiten haben verschiedene Einheiten. Wandle zuerst beide in dieselbe Einheit um. | Du wandelst die Seiten jetzt erst in dieselbe Einheit um. |
+| `innere-linie-im-umfang` | Zählt bei zusammengesetzten Figuren Linien im Inneren zum Umfang. | Der Umfang ist nur der äußere Rand. Die Linien, mit denen du zerlegt hast, gehören nicht dazu. | Du zählst beim Umfang jetzt nur den äußeren Rand. |
+| `teilflaeche-doppelt` | Zählt beim Zerlegen eine Teilfläche doppelt oder lässt eine weg. | Färbe oder nummeriere jede Teilfläche. Jede wird genau einmal gezählt. | Du zählst jede Teilfläche jetzt genau einmal. |
+| `loch-nicht-abgezogen` | Zieht bei einer Figur mit Loch das Loch nicht vom Flächeninhalt ab. | Rechne zuerst die ganze Fläche aus. Ziehe dann das Loch ab. | Du ziehst das Loch jetzt vom Flächeninhalt ab. |
+| `bruch-vertauscht` | Vertauscht Zähler und Nenner. | Der Nenner steht unten und nennt alle Teile. Der Zähler steht oben und zählt die gemeinten Teile. | Du schreibst den Zähler jetzt oben und den Nenner unten. |
+| `bruch-teil-zu-rest` | Vergleicht die gefärbten Teile mit den ungefärbten statt mit allen Teilen (3 von 8 gefärbt als drei Fünftel). | Zähle für den Nenner alle Teile des Ganzen, die gefärbten und die weißen. | Du zählst beim Nenner jetzt alle Teile des Ganzen. |
+| `bruch-ungleiche-teile` | Zählt ungleich große Teile als Bruchteil. | Ein Bruch braucht gleich große Teile. Schau genau hin: Sind alle Teile gleich groß? | Du achtest jetzt auf gleich große Teile. |
+| `bruch-nenner-groesse` | Hält den Bruch mit dem größeren Nenner für größer (ein Achtel größer als ein Viertel). | Bei mehr Teilen wird jedes Teil kleiner. Stell dir eine Pizza für 4 und eine für 8 Kinder vor. | Du weißt jetzt: Ein größerer Nenner macht die Teile kleiner. |
+| `bruchteil-zaehler-vergessen` | Teilt beim Bruchteil einer Größe nur durch den Nenner und nimmt nicht mit dem Zähler mal. | Du hast erst einen Teil. Wie viele Teile sind gemeint? Nimm mit dem Zähler mal. | Du nimmst nach dem Teilen jetzt noch mit dem Zähler mal. |
+| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist. | Du hältst das Ganze und den Teil jetzt auseinander. |
+| `dezimal-wie-natuerlich` | Liest die Nachkommastellen wie eine natürliche Zahl (0,15 größer als 0,5, weil 15 größer als 5 ist). | Vergleiche Stelle für Stelle: zuerst die Zehntel, dann die Hundertstel. | Du vergleichst Dezimalzahlen jetzt Stelle für Stelle. |
+| `dezimal-stelle` | Verwechselt die Stellen nach dem Komma (0,5 als fünf Hundertstel, 0,05 als fünf Zehntel). | Die erste Stelle nach dem Komma sind die Zehntel, die zweite die Hundertstel. | Du hältst Zehntel und Hundertstel jetzt auseinander. |
+| `dezimal-endnull` | Meint, eine Null am Ende ändere den Wert der Dezimalzahl (0,50 größer als 0,5). | 0,5 und 0,50 sind gleich viel: 5 Zehntel sind 50 Hundertstel. | Du weißt jetzt: Eine Null am Ende ändert die Dezimalzahl nicht. |
+| `bruch-als-komma` | Schreibt Zähler und Nenner einfach mit Komma hintereinander (ein Viertel als 0,4 oder 1,4). | Wie viele Zehntel oder Hundertstel sind es? Erst dann kannst du die Dezimalzahl schreiben. | Du schreibst einen Bruch jetzt über Zehntel oder Hundertstel als Dezimalzahl. |
+| `erweitern-nur-ein-teil` | Erweitert oder kürzt nur den Zähler oder nur den Nenner. | Zähler und Nenner gehören zusammen. Rechne bei beiden mit derselben Zahl. | Du rechnest beim Erweitern und Kürzen jetzt mit Zähler und Nenner. |
+| `erweitern-addiert` | Zählt beim Erweitern dieselbe Zahl zu Zähler und Nenner dazu, statt malzunehmen (aus drei Vierteln werden fünf Sechstel). | Beim Erweitern nimmst du Zähler und Nenner mit derselben Zahl mal. Dazuzählen ändert den Wert. | Du nimmst beim Erweitern jetzt mal und zählst nichts dazu. |
+| `erweitern-kuerzen-verwechselt` | Verwechselt Erweitern und Kürzen oder rechnet in die falsche Richtung. | Erweitern heißt malnehmen: Die Zahlen werden größer. Kürzen heißt teilen: Die Zahlen werden kleiner. | Du weißt jetzt: Erweitern heißt malnehmen und Kürzen heißt teilen. |
+| `kuerzen-nicht-vollstaendig` | Kürzt nicht vollständig: Zähler und Nenner haben noch einen gemeinsamen Teiler. | Prüfe noch einmal: Lassen sich Zähler und Nenner noch durch dieselbe Zahl teilen? | Du kürzt jetzt so weit wie möglich. |
+| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
+| `gemischt-umwandeln` | Wandelt gemischte Zahl und Bruch falsch um: schreibt die Ziffern nebeneinander oder zählt die Ganzen nur zum Zähler dazu. | Ein Ganzes hat so viele Teile, wie der Nenner sagt. Rechne die Ganzen zuerst in solche Teile um. | Du rechnest die Ganzen jetzt erst in Bruchteile um. |
+| `bruchstrahl-striche` | Zählt am Zahlenstrahl die Teilstriche statt der Abstände und nennt deshalb einen falschen Nenner. | Zähle die Abstände von 0 bis 1, nicht die Striche. So viele Teile hat das Ganze. | Du zählst am Zahlenstrahl jetzt die Abstände bis zur 1. |
+| `bruch-add-zaehler-nenner` | Addiert oder subtrahiert Zähler und Nenner getrennt (ein Halbes plus ein Drittel als zwei Fünftel). | Der Nenner sagt nur, wie groß die Teile sind. Er wird nicht mitgerechnet. Sind die Brüche gleichnamig? | Du lässt beim Addieren jetzt den Nenner stehen und rechnest nur mit den Zählern. |
+| `bruch-add-ungleichnamig` | Addiert oder subtrahiert die Zähler, ohne die Brüche vorher gleichnamig zu machen, oder erweitert dabei nur den Nenner. | Die Teile sind verschieden groß. Erweitere zuerst so, dass beide Brüche denselben Nenner haben. | Du machst Brüche jetzt erst gleichnamig und addierst dann. |
+| `bruch-mal-nenner-mit` | Nimmt beim Vervielfachen auch den Nenner mit der Zahl mal (dreimal zwei Fünftel als sechs Fünfzehntel). | Die Teile bleiben gleich groß, es werden nur mehr. Nimm nur den Zähler mal. | Du nimmst beim Vervielfachen jetzt nur den Zähler mal. |
+| `bruch-mal-wie-plus` | Überträgt die Regel vom Addieren auf das Multiplizieren: macht gleichnamig und multipliziert nur die Zähler, oder addiert statt zu multiplizieren. | Beim Malnehmen brauchst du keinen gemeinsamen Nenner: Zähler mal Zähler und Nenner mal Nenner. | Du rechnest beim Malnehmen jetzt Zähler mal Zähler und Nenner mal Nenner. |
+| `bruch-teilen-nenner-geteilt` | Teilt beim Dividieren durch eine Zahl den Nenner oder nimmt den Zähler mal, statt den Zähler zu teilen oder den Nenner malzunehmen. | Beim Teilen wird jeder Anteil kleiner. Teile den Zähler, oder nimm den Nenner mal. | Du weißt jetzt: Beim Teilen wird der Nenner größer oder der Zähler kleiner. |
+| `bruch-kehrwert` | Bildet beim Dividieren keinen Kehrwert, den Kehrwert vom falschen Bruch oder von beiden Brüchen. | Nur der Bruch hinter dem Geteiltzeichen wird umgedreht. Dann wird malgenommen. | Du drehst beim Teilen jetzt den zweiten Bruch um. |
+| `gemischt-getrennt-mal` | Multipliziert oder dividiert bei gemischten Zahlen die Ganzen und die Bruchteile getrennt. | Wandle die gemischte Zahl zuerst in einen Bruch um. Rechne erst dann. | Du wandelst gemischte Zahlen vor dem Malnehmen jetzt in Brüche um. |
+| `gemischt-kleiner-von-groesser` | Zieht bei gemischten Zahlen den kleineren Bruchteil vom größeren ab, statt ein Ganzes umzuwandeln. | Der Bruch reicht nicht zum Abziehen. Wandle ein Ganzes in Bruchteile um. | Du wandelst beim Abziehen jetzt ein Ganzes um. |
+| `mal-macht-groesser` | Meint, Multiplizieren vergrößert immer und Dividieren verkleinert immer. | Die Hälfte von etwas ist weniger. Malnehmen mit einem Bruch unter 1 macht kleiner, Teilen durch ihn macht größer. | Du weißt jetzt: Malnehmen mit einem Bruch unter 1 macht kleiner. |
+| `negativ-groesser` | Hält bei negativen Zahlen die mit dem größeren Betrag für größer (−8 > −3). | Schau auf die Zahlengerade: Die Zahl weiter links ist kleiner. Bei −8 ist es kälter als bei −3. | Du weißt jetzt: Links auf der Zahlengeraden steht die kleinere Zahl. |
+| `betrag-gegenzahl` | Verwechselt Betrag und Gegenzahl oder gibt einen negativen Betrag an. | Der Betrag ist der Abstand zur Null, er ist nie negativ. Die Gegenzahl liegt auf der anderen Seite der Null. | Du unterscheidest jetzt den Abstand zur Null und die Gegenzahl. |
+| `betraege-addiert` | Addiert bei verschiedenen Vorzeichen die Beträge (−5 + 3 wird zu 8 oder −8). | Starte auf der Zahlengeraden bei der ersten Zahl. Plus geht nach rechts. Wo landest du? | Du schaust beim Addieren jetzt auf die Vorzeichen. |
+| `minus-minus-uebersehen` | Übersieht beim Subtrahieren einer negativen Zahl das doppelte Minus (3 − (−5) wird zu −2). | Eine negative Zahl abziehen heißt: ihre Gegenzahl addieren. Aus − (−5) wird + 5. | Du machst aus Minus und Minus jetzt ein Plus. |
+| `minus-mal-minus` | Rechnet Minus mal Minus zu Minus. | Bestimme zuerst das Vorzeichen: Zwei gleiche Vorzeichen ergeben Plus, zwei verschiedene ergeben Minus. | Du weißt jetzt: Minus mal Minus ergibt Plus. |
+| `vorzeichen-division` | Teilt nur die Beträge und setzt beim Dividieren das falsche oder kein Vorzeichen. | Beim Dividieren gilt dieselbe Regel wie beim Multiplizieren: gleiche Vorzeichen Plus, verschiedene Vorzeichen Minus. | Du bestimmst beim Teilen jetzt zuerst das Vorzeichen. |
+| `minusklammer` | Lässt beim Auflösen einer Minusklammer die Zeichen in der Klammer stehen. | Steht ein Minus vor der Klammer, drehen sich alle Zeichen in der Klammer um. | Du drehst nach einem Minus vor der Klammer jetzt jedes Zeichen um. |
+| `vorzeichen-vergessen` | Rechnet mit den Beträgen richtig, gibt das Ergebnis aber ohne oder mit falschem Vorzeichen an. | Der Betrag stimmt. Prüfe noch das Vorzeichen: Liegt das Ergebnis links oder rechts von der Null? | Du schreibst jetzt das Vorzeichen zum Ergebnis. |
+| `richtung-vertauscht` | Geht an der Zahlengeraden in die falsche Richtung (Plus nach links, Minus nach rechts) oder verwechselt Zunahme und Abnahme. | Plus heißt: nach rechts, es wird mehr. Minus heißt: nach links, es wird weniger. | Du gehst bei Plus jetzt nach rechts und bei Minus nach links. |
+| `abstand-ueber-null` | Zieht beim Abstand zweier Zahlen mit verschiedenen Vorzeichen die Beträge voneinander ab, statt über die Null zu zählen. | Zähle die Schritte auf der Zahlengeraden: erst bis zur Null, dann weiter bis zur zweiten Zahl. | Du zählst den Abstand jetzt über die Null hinweg. |
+| `koord-vorzeichen` | Achtet im Koordinatensystem nicht auf das Vorzeichen einer Koordinate (links und rechts oder oben und unten verwechselt). | Eine negative x-Koordinate liegt links vom Nullpunkt. Eine negative y-Koordinate liegt unter dem Nullpunkt. | Du achtest bei jedem Punkt jetzt auf das Vorzeichen der Koordinaten. |
+| `nebenwinkel-gleich` | Hält Nebenwinkel für gleich groß oder übernimmt den bekannten Winkel, statt ihn zu 180° zu ergänzen. | Liegen die beiden Winkel nebeneinander an einer Geraden? Dann ergeben sie zusammen 180°. | Du weißt jetzt: Nebenwinkel ergeben zusammen 180°. |
+| `scheitel-neben-verwechselt` | Verwechselt Scheitelwinkel (gegenüber, gleich groß) und Nebenwinkel (nebeneinander, zusammen 180°). | Schau, wo die beiden Winkel liegen: gegenüber oder nebeneinander? | Du hältst Scheitelwinkel und Nebenwinkel jetzt auseinander. |
+| `stufen-wechsel-verwechselt` | Verwechselt Stufenwinkel und Wechselwinkel oder nimmt einen Winkel in der falschen Lage an der zweiten Geraden. | Stufenwinkel liegen an beiden Geraden an derselben Stelle. Wechselwinkel liegen auf verschiedenen Seiten der schneidenden Geraden. | Du hältst Stufenwinkel und Wechselwinkel jetzt auseinander. |
+| `ohne-parallele` | Wendet die Sätze über Stufen- und Wechselwinkel an, obwohl die Geraden nicht parallel sind, oder schließt aus fast gleichen Winkeln auf Parallelität. | Stufen- und Wechselwinkel sind nur an parallelen Geraden gleich groß. Prüfe zuerst, ob die Geraden parallel sind. | Du prüfst jetzt zuerst: Sind die Geraden parallel? |
+| `gestreckt-voll` | Verwechselt den gestreckten Winkel (180°) mit dem Vollwinkel (360°). | Winkel nebeneinander an einer Geraden ergeben 180°. Erst rundherum um einen Punkt sind es 360°. | Du weißt jetzt: An einer Geraden sind es 180° und rundherum 360°. |
+| `basiswinkel-falsch` | Hält im gleichschenkligen Dreieck die falschen Winkel für gleich groß (zum Beispiel den Winkel an der Spitze und einen Basiswinkel). | Die gleich großen Winkel liegen an der Basis, also an der Seite, die nicht Schenkel ist. | Du findest die Basiswinkel jetzt an der Basis. |
+| `seite-ecke-vertauscht` | Verwechselt die Bezeichnungen im Dreieck: Die Seite a liegt nicht der Ecke A gegenüber oder der Winkel α nicht bei A. | Die Seite a liegt der Ecke A gegenüber. Der Winkel α liegt bei der Ecke A. | Du weißt jetzt: Die Seite a liegt der Ecke A gegenüber. |
+| `kongruenz-verwechselt` | Wählt den falschen Kongruenzsatz, weil die Lage des Winkels zu den Seiten nicht beachtet wird (sws und wsw, sws und SsW). | Schau genau: Liegt der Winkel zwischen den beiden Seiten, oder liegt die Seite zwischen den beiden Winkeln? | Du erkennst jetzt, welcher Kongruenzsatz passt. |
+| `drei-winkel-eindeutig` | Meint, drei Winkel legen ein Dreieck eindeutig fest. | Zeichne zwei Dreiecke mit denselben Winkeln, eins klein und eins groß. Sind sie deckungsgleich? | Du weißt jetzt: Drei Winkel legen die Größe eines Dreiecks nicht fest. |
+| `dreiecksungleichung` | Hält ein Dreieck für konstruierbar, obwohl zwei Seiten zusammen nicht länger als die dritte sind. | Lege die beiden kürzeren Seiten an die längste. Treffen sie sich, wenn sie zusammen nur so lang sind? | Du prüfst jetzt: Zwei Seiten zusammen müssen länger als die dritte sein. |
+| `hoehe-nicht-senkrecht` | Zeichnet die Höhe nicht senkrecht zur Seite (zum Beispiel senkrecht zum Heftrand oder zur Seitenmitte). | Die Höhe steht senkrecht auf der Seite. Lege das Geodreieck mit der Mittellinie auf die Seite. | Du zeichnest die Höhe jetzt senkrecht zur Seite. |
+| `hoehe-falsche-seite` | Zeichnet die Höhe von der falschen Ecke oder auf die falsche Seite, oder verlängert die Seite beim stumpfwinkligen Dreieck nicht. | Die Höhe h_c geht von der Ecke C aus und steht senkrecht auf der Seite c. Liegt ihr Fußpunkt außerhalb, verlängere die Seite. | Du zeichnest die Höhe jetzt von der richtigen Ecke aus. |
+| `mittelsenkrechte-nicht-mittig` | Zeichnet eine Senkrechte zur Strecke, die nicht durch die Mitte geht, oder eine Gerade durch die Mitte, die nicht senkrecht ist. | Die Mittelsenkrechte geht durch die Mitte der Strecke und steht senkrecht auf ihr. | Du zeichnest die Mittelsenkrechte jetzt genau durch die Mitte. |
+| `winkelhalbierende-seitenmitte` | Zeichnet statt der Winkelhalbierenden die Linie von der Ecke zur Mitte der gegenüberliegenden Seite. | Die Winkelhalbierende teilt den Winkel in zwei gleich große Winkel. Sie trifft die Gegenseite meist nicht in der Mitte. | Du weißt jetzt: Die Winkelhalbierende teilt den Winkel und nicht die Seite. |
+| `thales-durchmesser` | Sucht den rechten Winkel an der falschen Ecke oder nimmt eine Sehne, die nicht durch den Mittelpunkt geht, als Durchmesser des Thaleskreises. | Der rechte Winkel liegt an der Ecke auf dem Halbkreis. Die beiden anderen Ecken sind die Enden des Durchmessers. | Du findest den rechten Winkel jetzt gegenüber vom Durchmesser. |
+| `ortslinie-verwechselt` | Verwechselt die Ortslinien: Kreis (fester Abstand zu einem Punkt), Mittelsenkrechte (gleicher Abstand zu zwei Punkten), Winkelhalbierende (gleicher Abstand zu zwei Geraden), Parallele (fester Abstand zu einer Geraden). | Lies die Bedingung genau: Abstand zu einem Punkt, zu zwei Punkten oder zu Geraden? | Du weißt jetzt, welche Ortslinie zu welcher Bedingung gehört. |
+| `tangente-nicht-senkrecht` | Zeichnet die Tangente nicht senkrecht zum Radius im Berührpunkt. | Die Tangente berührt den Kreis in einem Punkt. Dort steht sie senkrecht auf dem Radius. | Du weißt jetzt: Die Tangente steht senkrecht auf dem Radius. |
+| `umkreis-inkreis-verwechselt` | Verwechselt Umkreis (Schnittpunkt der Mittelsenkrechten, durch die Ecken) und Inkreis (Schnittpunkt der Winkelhalbierenden, berührt die Seiten). | Der Umkreis geht durch alle Ecken. Der Inkreis berührt alle Seiten von innen. | Du hältst Umkreis und Inkreis jetzt auseinander. |
+| `innen-aussen-verwechselt` | Achtet nicht darauf, ob ein Punkt innerhalb oder außerhalb liegen soll (Kreis, Dreieck, Bereich). | Überlege genau: innen, außen oder genau auf der Linie? Eine Skizze hilft dir. | Du achtest jetzt darauf: Liegt der Punkt innen oder außen? |
+| `konstruktion-reihenfolge` | Bringt die Schritte einer Konstruktion oder einer Begründung in eine Reihenfolge, in der ein Schritt etwas benutzt, das es noch nicht gibt. | Prüfe jeden Schritt: Gibt es schon alles, was du dafür brauchst? | Du ordnest die Schritte einer Konstruktion jetzt richtig. |
+| `ecken-kanten-verwechselt` | Verwechselt Ecken, Kanten und Flächen eines Körpers (zählt zum Beispiel Kanten statt Ecken). | Ecken sind Punkte, Kanten sind Linien, Flächen sind die Seiten. Zeige beim Zählen auf jedes Teil. | Du hältst Ecken, Kanten und Flächen jetzt auseinander. |
+| `verdeckt-nicht-gezaehlt` | Zählt nur die Ecken, Kanten oder Flächen, die im Bild sichtbar sind. | Denk an die Rückseite: Was ist hinten verdeckt? Die gestrichelten Linien helfen dir. | Du zählst jetzt auch, was hinten verdeckt ist. |
+| `verdeckte-kante-durchgezogen` | Zeichnet verdeckte Kanten im Schrägbild durchgezogen oder lässt sie weg. | Kanten, die man von vorne nicht sieht, werden gestrichelt gezeichnet. Sie gehören trotzdem zum Bild. | Du zeichnest verdeckte Kanten jetzt gestrichelt. |
+| `tiefe-nicht-verkuerzt` | Zeichnet die Kanten nach hinten im Schrägbild nicht verkürzt oder nicht im Winkel von 45°. | 1 cm nach hinten ist eine Kästchendiagonale: ein Kästchen nach rechts und eins nach oben. | Du zeichnest Kanten nach hinten jetzt schräg und verkürzt. |
+| `netz-nur-gezaehlt` | Prüft beim Netz nur, ob die Zahl der Flächen stimmt, nicht, wie sie liegen. | Falte das Netz in Gedanken. Liegen zwei Flächen aufeinander, fehlt eine andere. | Du prüfst jetzt beim Netz auch die Lage der Flächen. |
+| `riss-verwechselt` | Verwechselt die Ansichten: Grundriss (von oben), Aufriss (von vorne) und Seitenriss (von links). | Stell dir vor, du schaust genau von oben, von vorne oder von links auf den Körper. | Du hältst die Ansichten von vorne, oben und der Seite jetzt auseinander. |
+| `riss-gespiegelt` | Zeichnet eine Ansicht spiegelverkehrt oder von der falschen Seite (zum Beispiel von hinten statt von vorne). | Was links vorne steht, steht in der Ansicht von vorne auch links. | Du zeichnest die Ansicht jetzt nicht mehr spiegelverkehrt. |
+| `wuerfel-verdeckt` | Zählt bei Würfelbauten nur die sichtbaren Würfel und vergisst verdeckte Würfel darunter oder dahinter. | Zähle Schicht für Schicht. Ein Würfel oben braucht einen Würfel darunter. | Du zählst jetzt auch verdeckte Würfel mit. |
+| `netz-ecken-gezaehlt` | Zählt Ecken oder Kanten im Netz statt am gefalteten Körper. | Beim Falten treffen sich mehrere Ecken des Netzes in einer Ecke des Körpers. | Du zählst Ecken jetzt am fertigen Körper und nicht im Netz. |
+| `prisma-pyramide` | Verwechselt Prisma (zwei gleiche Vielecke, Rechtecke an den Seiten) und Pyramide (ein Vieleck, Dreiecke bis zur Spitze). | Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma. | Du hältst Prisma und Pyramide jetzt auseinander. |
+| `prisma-grundflaeche-vergessen` | Vergisst beim Oberflächeninhalt des Prismas eine oder beide Grundflächen (rechnet G + M oder nur M). | Ein Prisma hat zwei Grundflächen. Zum Mantel kommen beide dazu: O = 2 · G + M. | Du denkst beim Oberflächeninhalt jetzt an beide Grundflächen. |
+| `prisma-mantel-teil` | Nimmt für den Mantel nur eine Seitenfläche oder nicht alle Seitenflächen. | Der Mantel besteht aus allen Seitenflächen. Zusammen sind sie ein Rechteck: so lang wie der Umfang der Grundfläche, so hoch wie das Prisma. | Du nimmst für den Mantel jetzt alle Seitenflächen. |
+| `prisma-hoehe-verwechselt` | Verwechselt die Körperhöhe des Prismas mit der Höhe in der Grundfläche. | Die Höhe h gehört zur Grundfläche, zum Beispiel zum Dreieck. Die Körperhöhe ist der Abstand der beiden Grundflächen. | Du hältst die Körperhöhe und die Höhe in der Grundfläche jetzt auseinander. |
+| `prisma-grundflaeche-unten` | Hält bei einem liegenden Prisma die Fläche, auf der es liegt, für die Grundfläche. | Die Grundflächen sind die zwei gleichen Flächen, die sich gegenüberliegen. Ein Prisma kann auch auf einer Seitenfläche liegen. | Du erkennst die Grundfläche jetzt auch bei einem liegenden Prisma. |
+| `prisma-dreieck-halb` | Vergisst bei der Grundfläche das Halbieren (Dreieck, Trapez) oder halbiert an der falschen Stelle. | Ein Dreieck ist ein halbes Rechteck: Grundseite mal Höhe, dann durch 2. Erst danach kommt die Körperhöhe. | Du denkst beim Dreieck jetzt an das Halbieren. |
+| `prisma-netz-gespiegelt` | Erkennt nicht, dass eine Grundfläche im Netz falsch herum oder an der falschen Stelle liegt. | Falte das Netz in Gedanken. Jede Seite der Grundfläche muss auf die Seitenfläche mit derselben Breite treffen. | Du prüfst jetzt die Lage der Grundfläche im Netz. |
+| `prisma-klebeflaeche` | Zählt bei zusammengesetzten Körpern die Klebefläche zur Oberfläche oder zieht sie nur einmal ab. | Wo zwei Körper aneinanderstoßen, liegt keine Fläche außen. Zur Oberfläche gehört nur, was du von außen anfassen kannst. | Du lässt bei zusammengesetzten Körpern jetzt die Klebefläche weg. |
+| `name-nach-seitenflaeche` | Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche. | Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken. | Du benennst den Körper jetzt nach seiner Grundfläche. |
+| `gegenueber-benachbart` | Hält im Würfelnetz benachbarte Flächen für gegenüberliegend. | Zwei Flächen, die eine Kante gemeinsam haben, liegen nebeneinander. Gegenüber liegt die Fläche, die die andere nicht berührt. | Du findest gegenüberliegende Flächen jetzt sicher. |
+| `runde-koerper-zaehlen` | Zählt bei Zylinder und Kegel die gekrümmte Fläche oder die Kreislinien nicht mit oder hält die Spitze für eine Kante. | Eine gekrümmte Fläche ist auch eine Fläche. Eine Kante ist dort, wo zwei Flächen zusammenstoßen. | Du zählst Flächen und Kanten an runden Körpern jetzt richtig. |
+| `koerper-verwechselt` | Verwechselt Körperformen (zum Beispiel Zylinder und Kegel oder Quader und Prisma). | Schau auf die Flächen: Wie viele sind es, sind sie eben oder gekrümmt? | Du erkennst die Körper jetzt an ihren Flächen. |
+| `wuerfel-kein-quader` | Meint, ein Würfel sei kein Quader. | Ein Quader hat sechs Rechtecke als Flächen. Ein Quadrat ist ein besonderes Rechteck. Also ist jeder Würfel ein Quader. | Du weißt jetzt: Jeder Würfel ist auch ein Quader. |
+| `kanten-teilweise` | Nimmt bei der Kantenlänge eines Quaders nur die sichtbaren oder nur drei Kanten statt aller zwölf. | Ein Quader hat 12 Kanten, je 4 gleich lange. Rechne jede Länge viermal. | Du nimmst jetzt alle 12 Kanten mit. |
+| `kante-falsch-abgelesen` | Liest die Länge an einer Kante ab, die nicht parallel zur gesuchten Kante ist. | Gleich lange Kanten eines Quaders sind parallel. Suche die beschriftete Kante, die in dieselbe Richtung zeigt. | Du findest jetzt die gleich lange Kante. |
+| `kippen-richtung` | Kippt einen Körper in Gedanken in die falsche Richtung. | Lege einen Gegenstand vor dich und kippe ihn wirklich. Welche Fläche liegt danach unten? | Du kippst den Körper jetzt in die richtige Richtung. |
+| `dezimal-mehr-ziffern` | Hält die Dezimalzahl mit mehr Nachkommastellen für größer (0,705 viel größer als 0,7, 0,45 größer als 0,5). | Schreibe beide Zahlen mit gleich vielen Stellen nach dem Komma. Vergleiche dann Stelle für Stelle. | Du weißt jetzt: Mehr Ziffern machen eine Dezimalzahl nicht größer. |
+| `drittel-als-zehntel` | Schreibt ein Drittel als 0,3 oder zwei Drittel als 0,6, als ob der Nenner 10 wäre. | Rechne 1 : 3. Die Division geht nicht auf: Die 3 wiederholt sich immer weiter. | Du weißt jetzt: Ein Drittel ist nicht 0,3. |
+| `runden-abschneiden` | Schneidet die Stellen hinter der Rundungsstelle einfach ab, statt zu runden (4,38 auf Zehntel wird 4,3). | Schau auf die Ziffer rechts neben der Rundungsstelle. Ist sie 5 oder mehr, rundest du auf. | Du rundest jetzt, statt nur abzuschneiden. |
+| `prozent-als-zaehler` | Nimmt den Zähler des Bruchs als Prozentzahl (3⁄5 als 3 %). | Prozent heißt Hundertstel. Erweitere den Bruch zuerst auf den Nenner 100. | Du rechnest einen Anteil jetzt erst in Hundertstel um. |
+| `periode-zu-frueh` | Setzt den Periodenstrich auch über Ziffern, die sich nicht wiederholen (1⁄6 als 0,1̅6̅ statt 0,16̅). | Schau genau: Welche Ziffern wiederholen sich immer wieder? Nur über sie kommt der Strich. | Du setzt den Strich jetzt nur über die sich wiederholenden Ziffern. |
+| `komma-nicht-untereinander` | Schreibt die Zahlen beim schriftlichen Addieren und Subtrahieren rechtsbündig statt Komma unter Komma. | Schreibe Komma unter Komma. Dann stehen Zehntel unter Zehnteln und Hundertstel unter Hundertsteln. | Du schreibst jetzt Komma unter Komma. |
+| `mal-komma-wie-plus` | Setzt das Komma beim Multiplizieren wie beim Addieren (0,4 · 0,2 = 0,8). | Zähle die Stellen nach dem Komma in beiden Faktoren zusammen. So viele Stellen hat das Ergebnis. | Du zählst jetzt die Stellen nach dem Komma in beiden Faktoren zusammen. |
+| `stufe-null-angehaengt` | Hängt beim Multiplizieren mit 10, 100, 1000 eine Null an, statt das Komma zu verschieben (3,45 · 10 = 3,450). | Eine Null am Ende ändert eine Dezimalzahl nicht. Verschiebe das Komma um so viele Stellen, wie die Stufenzahl Nullen hat. | Du verschiebst jetzt das Komma, statt eine Null anzuhängen. |
+| `komma-falsche-richtung` | Verschiebt das Komma in die falsche Richtung (mal 10 nach links, durch 10 nach rechts). | Mal 10 macht die Zahl größer: Das Komma wandert nach rechts. Durch 10 macht sie kleiner: Es wandert nach links. | Du verschiebst das Komma jetzt in die richtige Richtung. |
+| `div-ein-komma-verschoben` | Verschiebt beim Dividieren durch eine Dezimalzahl das Komma nur im Divisor. | Verschiebe das Komma im Dividenden und im Divisor um gleich viele Stellen. Dann bleibt das Ergebnis gleich. | Du verschiebst das Komma jetzt in beiden Zahlen gleich weit. |
+| `div-komma-vergessen` | Setzt beim Dividieren das Komma im Ergebnis nicht oder an der falschen Stelle. | Setze im Ergebnis das Komma, sobald du beim Dividenden das Komma überschreitest. Prüfe mit einem Überschlag. | Du setzt jetzt das Komma im Ergebnis an der richtigen Stelle. |
+| `endnull-nicht-ergaenzt` | Ergänzt beim Subtrahieren keine Endnullen und schreibt die Ziffern der unteren Zahl einfach ab (5 − 2,35 = 3,35). | Ergänze oben Endnullen, bis beide Zahlen gleich viele Stellen nach dem Komma haben. Dann ziehe Stelle für Stelle ab. | Du ergänzt jetzt Endnullen, bevor du abziehst. |
+| `div-macht-kleiner` | Meint, Dividieren macht immer kleiner, auch beim Teilen durch eine Zahl kleiner als 1. | Überlege, wie oft der Divisor in die Zahl passt. 0,5 passt in 3 sechsmal hinein. | Du weißt jetzt: Teilen durch eine Zahl unter 1 macht größer. |
+| `periode-abgebrochen` | Bricht eine periodische Dezimalzahl ab und schreibt sie ohne Periode (2⁄3 als 0,6 oder 0,66). | Rechne weiter: Kommt derselbe Rest wieder, wiederholen sich die Ziffern ohne Ende. Dann setzt du den Strich. | Du erkennst jetzt endlos wiederholte Ziffern und schreibst sie als Periode. |
+| `oberflaeche-drei-flaechen` | Addiert beim Oberflächeninhalt nur drei Flächen statt sechs (vergisst die gegenüberliegenden Flächen). | Ein Quader hat sechs Flächen. Je zwei liegen sich gegenüber und sind gleich groß. Hast du jede Fläche zweimal genommen? | Du nimmst beim Oberflächeninhalt jetzt alle sechs Flächen mit. |
+| `volumen-oberflaeche-verwechselt` | Verwechselt Volumen und Oberflächeninhalt: berechnet das eine, wenn das andere gefragt ist. | Das Volumen sagt, wie viel hineinpasst. Der Oberflächeninhalt sagt, wie groß alle Flächen außen zusammen sind. Was ist gefragt? | Du hältst Volumen und Oberflächeninhalt jetzt auseinander. |
+| `einheit-art` | Wählt eine Einheit der falschen Art: cm² für ein Volumen, cm³ oder cm für eine Fläche. | Eine Länge misst du in cm, eine Fläche in cm², ein Volumen in cm³ oder in Litern. Welche Einheit passt hier? | Du nimmst jetzt cm² für Flächen und cm³ für Volumen. |
+| `einheit-verlangt` | Gibt das richtige Ergebnis in einer anderen Einheit an als verlangt. | Der Wert stimmt. Lies noch einmal, in welcher Einheit das Ergebnis stehen soll. | Du gibst das Ergebnis jetzt in der verlangten Einheit an. |
+| `volumen-kanten-addiert` | Addiert beim Volumen die drei Kantenlängen, statt sie zu multiplizieren. | Beim Volumen nimmst du mal: Länge mal Breite mal Höhe. | Du nimmst die drei Kanten beim Volumen jetzt mal. |
+| `einheiten-nicht-angeglichen` | Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg). | Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um. | Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest. |
+| `klebeflaeche-mitgezaehlt` | Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen. | Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teile sich berühren, ist keine Oberfläche. | Du zählst beim Oberflächeninhalt jetzt nur die Flächen außen. |
+| `liter-nicht-dm3` | Weiß nicht, dass 1 Liter 1 dm³ ist, oder setzt 1 Liter mit 1 cm³ oder 1 m³ gleich. | 1 Liter ist 1 dm³: ein Würfel mit 10 cm Kante. 1 Milliliter ist 1 cm³. | Du weißt jetzt: 1 Liter ist 1 dm³. |
+| `deckel-mitgerechnet` | Rechnet bei einem offenen Körper (ohne Deckel) alle sechs Flächen. | Lies noch einmal: Welche Fläche fehlt? Sie gehört nicht dazu. | Du lässt die offene Fläche jetzt weg. |
+| `volumen-waechst-wie-kante` | Meint, bei doppelter Kantenlänge verdoppeln sich auch Volumen und Oberflächeninhalt. | Probiere es an einem Würfel mit 1 cm und mit 2 cm Kante aus. Zähle die kleinen Würfel im großen. | Du weißt jetzt: Doppelte Kanten geben das achtfache Volumen. |
+| `je-mehr-proportional` | Hält jede Zuordnung „je mehr, desto mehr“ für proportional (auch mit Grundgebühr, Rabatt oder Alter und Größe). | Prüfe mit Zahlen: Gehört zum Doppelten genau das Doppelte? Nur dann ist die Zuordnung proportional. | Du prüfst jetzt: Gehört zum Doppelten wirklich das Doppelte? |
+| `prop-addiert` | Ergänzt eine proportionale Tabelle durch Addieren derselben Zahl statt durch Vervielfachen (2 → 5, also 4 → 7). | Wird der erste Wert doppelt so groß, wird auch der zweite doppelt so groß. Rechne mal, nicht plus. | Du rechnest in der Tabelle jetzt oben und unten mal dieselbe Zahl. |
+| `dreisatz-falsch-herum` | Rechnet im Dreisatz falsch herum: multipliziert, wo dividiert werden muss, oder umgekehrt. | Erst auf 1 zurück: Dafür teilst du. Dann auf den gesuchten Wert hoch: Dafür nimmst du mal. | Du teilst im Dreisatz jetzt zuerst und nimmst dann mal. |
+| `dreisatz-zwischenwert` | Gibt den Wert für 1 (den Zwischenschritt) als Ergebnis an. | Das ist erst der Wert für 1. Lies noch einmal, für wie viele gefragt ist, und rechne die dritte Zeile. | Du rechnest im Dreisatz jetzt bis zur dritten Zeile. |
+| `schaubild-achsen-vertauscht` | Vertauscht im Schaubild die beiden Achsen: liest den Wert an der falschen Achse ab oder trägt Punkte vertauscht ein. | Der erste Wert steht an der Achse nach rechts, der zugeordnete Wert an der Achse nach oben. | Du liest im Schaubild jetzt an der richtigen Achse ab. |
+| `achse-ungleichmaessig` | Teilt eine Achse ungleichmäßig ein oder trägt die Tabellenwerte in gleichen Abständen an die Achse. | An einer Achse ist jeder Schritt gleich viel wert. Zähle in gleichen Schritten: 0, 2, 4, 6. | Du teilst eine Achse jetzt in gleich große Schritte ein. |
+| `einteilung-uebersehen` | Beachtet die Einteilung der Achse nicht und zählt jedes Kästchen als 1. | Lies die Zahlen an der Achse: Wie viel ist ein Kästchen wert? | Du schaust jetzt zuerst nach: Wie viel ist ein Kästchen wert? |
+| `tabelle-falsche-zeile` | Liest in der Tabelle oder im Schaubild den Wert einer benachbarten Spalte oder Stelle ab. | Fahre mit dem Finger von dem gegebenen Wert genau nach unten oder nach oben. | Du liest in der Tabelle jetzt genau in der richtigen Spalte ab. |
+| `grundgebuehr-uebersehen` | Übersieht einen festen Betrag (Grundgebühr) und rechnet, als wäre die Zuordnung proportional. | Im Preis steckt ein fester Betrag, der nicht mitwächst. Rechne ihn getrennt. | Du achtest jetzt auf feste Beträge wie eine Grundgebühr. |
+| `anti-proportional-gerechnet` | Rechnet eine antiproportionale Zuordnung proportional (mehr Pumpen brauchen angeblich mehr Zeit). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Pumpen brauchen weniger Zeit. | Du erkennst jetzt: Mehr Helfer brauchen weniger Zeit. |
+| `prop-antiproportional-gerechnet` | Rechnet eine proportionale Zuordnung antiproportional (mehr Ware kostet angeblich weniger). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Ware kostet mehr. | Du prüfst jetzt zuerst: Wird der zweite Wert größer oder kleiner? |
+| `mittelwert-mitte` | Hält den Wert in der Mitte der Liste für den Mittelwert. | Der Mittelwert ist nicht der Wert in der Mitte. Zähle alle Werte zusammen und teile durch ihre Anzahl. | Du rechnest den Mittelwert jetzt aus allen Werten aus. |
+| `mittelwert-falsche-anzahl` | Teilt beim Mittelwert die Summe durch eine falsche Anzahl (einen Wert vergessen oder den neuen Wert nicht mitgezählt). | Zähle, wie viele Werte es sind. Durch genau diese Anzahl teilst du die Summe. | Du teilst jetzt durch die Anzahl aller Werte. |
+| `spannweite-groesster-wert` | Gibt als Spannweite den größten Wert an statt Maximum minus Minimum. | Die Spannweite sagt, wie weit die Werte auseinanderliegen. Rechne größter Wert minus kleinster Wert. | Du rechnest bei der Spannweite jetzt Maximum minus Minimum. |
+| `zentralwert-unsortiert` | Nimmt als Zentralwert den mittleren Wert der ungeordneten Liste. | Ordne die Werte zuerst der Größe nach. Erst dann suchst du den Wert in der Mitte. | Du ordnest die Werte jetzt, bevor du die Mitte suchst. |
+| `haeufigkeit-falsche-gesamtzahl` | Bezieht die relative Häufigkeit auf eine falsche Gesamtzahl (eine andere Anzahl aus der Tabelle oder nur einen Teil der Befragten). | Unten im Bruch steht immer die Gesamtzahl: alle, die gefragt wurden. | Du teilst jetzt durch die richtige Gesamtzahl. |
+| `relativ-absolut-verwechselt` | Vergleicht bei verschieden großen Gruppen die Anzahlen statt der Anteile. | Sind die Gruppen verschieden groß, vergleichst du die Anteile. Rechne für jede Gruppe Anzahl geteilt durch Gesamtzahl. | Du vergleichst jetzt Anteile, nicht nur Anzahlen. |
+| `prozent-als-grad` | Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°). | Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°. | Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°. |
+| `streifen-laenge-als-anteil` | Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist. | Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil. | Du teilst die Länge im Streifen jetzt durch die ganze Länge. |
+| `stichprobe-einseitig` | Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein). | Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht. | Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen. |
+| `quartil-zentralwert-mitgezaehlt` | Zählt bei ungerader Anzahl den Zentralwert zu beiden Hälften und bestimmt die Quartile aus zu großen Hälften. | Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Decke ihn ab und suche dann die Mitte links und die Mitte rechts. | Du lässt den Zentralwert jetzt weg und bildest dann die zwei Hälften. |
+| `quartil-unsortiert` | Bestimmt die Quartile in der ungeordneten Liste. | Schreibe zuerst die Rangliste auf: alle Werte vom kleinsten bis zum größten. Erst dann teilst du in zwei Hälften. | Du ordnest die Werte jetzt, bevor du die Quartile suchst. |
+| `quartile-vertauscht` | Verwechselt das untere mit dem oberen Quartil. | Das untere Quartil gehört zur Hälfte mit den kleinen Werten, das obere zur Hälfte mit den großen Werten. | Du hältst das untere und das obere Quartil jetzt auseinander. |
+| `quartilsabstand-spannweite` | Verwechselt den Quartilsabstand mit der Spannweite (Maximum minus Minimum statt oberes minus unteres Quartil). | Der Quartilsabstand ist oberes Quartil minus unteres Quartil. Im Boxplot ist das die Breite der Box, nicht die ganze Länge. | Du rechnest den Quartilsabstand jetzt mit den zwei Quartilen. |
+| `boxplot-laenge-anzahl` | Schließt im Boxplot von der Länge eines Abschnitts auf die Anzahl der Werte (langes Stück = viele Werte). | In jedem der vier Stücke vom Boxplot liegt etwa ein Viertel der Werte. Ein langes Stück heißt nur: Die Werte liegen dort weit auseinander. | Du weißt jetzt: In jedem Stück vom Boxplot liegen etwa gleich viele Werte. |
+| `boxplot-strich-mittelwert` | Hält den Strich in der Box für den Mittelwert. | Der Strich in der Box ist der Zentralwert: der Wert in der Mitte der Rangliste. Den Mittelwert zeigt ein Boxplot nicht. | Du weißt jetzt: Der Strich in der Box ist der Zentralwert. |
+| `modalwert-haeufigkeit` | Gibt als Modalwert die Häufigkeit an statt des Werts, der am häufigsten vorkommt. | Der Modalwert ist der Wert, der am häufigsten vorkommt. Gefragt ist der Wert selbst, nicht wie oft er vorkommt. | Du nennst beim Modalwert jetzt den Wert selbst und nicht seine Anzahl. |
+| `klasse-grenze` | Ordnet einen Wert an der Klassengrenze der falschen Klasse zu oder zählt ihn doppelt. | Lies die Grenzen der Klassen genau: Jeder Wert gehört in genau eine Klasse. Prüfe die Werte an den Grenzen einzeln. | Du ordnest einen Wert an der Grenze jetzt der richtigen Klasse zu. |
+| `bildsymbol-flaeche` | Lässt sich von Bildsymbolen täuschen, die in Höhe und Breite wachsen: Der Unterschied wirkt viel größer, als die Zahlen sagen. | Ein Bild, das doppelt so hoch und doppelt so breit ist, bedeckt die vierfache Fläche. Vergleiche die Zahlen unter den Bildern. | Du vergleichst bei Bildsymbolen jetzt die Zahlen und nicht die Größe der Bilder. |
+| `diagramm-unpassend` | Wählt eine Diagrammart, die nicht zur Frage passt (Kreisdiagramm für einen Verlauf, Liniendiagramm für Anteile oder für Namen ohne Reihenfolge). | Überlege, was gezeigt werden soll: Anteile an einem Ganzen im Kreisdiagramm, ein Verlauf über die Zeit im Liniendiagramm, ein Vergleich im Säulendiagramm. | Du wählst jetzt das Diagramm passend zur Frage. |
+| `skala-nicht-beachtet` | Vergleicht zwei Diagramme mit verschiedenen Achsen nur nach der Höhe der Säulen oder Linien. | Die beiden Diagramme haben verschiedene Achsen. Lies in jedem Diagramm die Zahl ab und vergleiche dann die Zahlen. | Du liest jetzt bei jedem Diagramm zuerst die Zahlen an der Achse. |
+| `hoehe-schraege-seite` | Rechnet mit der schrägen Seite statt mit der Höhe. | Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht. | Du nimmst jetzt die Höhe und nicht die schräge Seite. |
+| `halbieren-vergessen` | Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht). | Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2. | Du teilst im Dreieck und im Trapez jetzt am Ende durch 2. |
+| `formel-verwechselt` | Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2. | Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2. | Du nimmst jetzt für jede Figur die passende Formel. |
+| `trapez-nur-eine-seite` | Rechnet im Trapez nur mit einer der beiden parallelen Seiten. | Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2. | Du addierst im Trapez jetzt zuerst beide parallelen Seiten. |
+| `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
+| `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
+| `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
+| `term-ungleichartig` | Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x). | Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x. | Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen. |
+| `minusklammer-halb` | Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer. | Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +. | Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um. |
+| `einsetzen-ohne-klammer` | Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen. | Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts. | Du setzt eine negative Zahl jetzt mit Klammer ein. |
+| `quadrat-verdoppelt` | Verwechselt x · x = x² mit x + x = 2x. | Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x². | Du unterscheidest jetzt x + x = 2x und x · x = x². |
+| `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
+| `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
+| `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `je-weniger-antiproportional` | Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze). | Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte? | Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst. |
+| `annahme-unpassend` | Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang). | Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel? | Du wählst beim Schätzen jetzt eine passende Annahme. |
+| `modell-ungeprueft` | Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist. | Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du. | Du prüfst jetzt zuerst die Art der Zuordnung. |
+| `grundwert-prozentwert-vertauscht` | Vertauscht Grundwert und Prozentwert (teilt das Ganze durch den Teil oder nimmt den Teil als 100 %). | Frage zuerst: Was ist das Ganze? Das Ganze gehört zu 100 %, der Teil zum Prozentsatz. | Du fragst jetzt zuerst: Was ist das Ganze? |
+| `prozentsatz-als-prozentwert` | Liest den Prozentsatz als Prozentwert (20 % von 80 € sind angeblich 20 €). | Die Prozentzahl ist ein Anteil. Rechne aus, wie groß dieser Anteil vom Ganzen ist. | Du weißt jetzt: Die Prozentzahl ist ein Anteil und nicht der Teil selbst. |
+| `prozentpunkte-prozent` | Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr). | Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert. | Du hältst jetzt Prozent und Prozentpunkte auseinander. |
+| `alter-grundwert` | Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis). | Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes. | Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen. |
+| `prozent-dezimal-stelle` | Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %). | Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07. | Du weißt jetzt: 7 % sind 0,07 und nicht 0,7. |
+| `spielerfehlschluss` | Glaubt, dass nach vielen Nicht-Treffern ein Treffer wahrscheinlicher wird (nach fünfmal keine 6 komme jetzt bestimmt eine 6). | Der Würfel merkt sich frühere Würfe nicht. Die Wahrscheinlichkeit ist bei jedem Wurf wieder gleich. | Du weißt jetzt: Der Würfel merkt sich nichts. Jeder Wurf fängt neu an. |
+| `reihenfolge-ein-ergebnis` | Zählt bei zwei Würfeln oder zwei Münzen (1|6) und (6|1) als ein Ergebnis. | Stell dir einen roten und einen blauen Würfel vor: Rot 1 und Blau 6 ist ein anderes Ergebnis als Rot 6 und Blau 1. | Du zählst jetzt (1|6) und (6|1) als zwei verschiedene Ergebnisse. |
+| `haeufigkeit-gleich-wahrscheinlichkeit` | Setzt die relative Häufigkeit einer Versuchsreihe mit der Wahrscheinlichkeit gleich (7 von 10 Würfen Kopf, also 70 %). | Die relative Häufigkeit ist nur ein Schätzwert. Er wird erst bei sehr vielen Versuchen verlässlich. | Du weißt jetzt: Eine Versuchsreihe liefert nur einen Schätzwert für die Wahrscheinlichkeit. |
+| `guenstig-durch-unguenstig` | Teilt die günstigen durch die ungünstigen statt durch alle möglichen Ergebnisse (2 von 6 als 2⁄4). | In den Nenner gehören alle möglichen Ergebnisse, auch die günstigen. | Du teilst jetzt die günstigen Ergebnisse durch alle möglichen Ergebnisse. |
+| `farben-statt-kugeln` | Zählt die Farben statt der Kugeln (bei 3 Farben habe jede die Wahrscheinlichkeit 1⁄3). | Jede Kugel ist ein mögliches Ergebnis. Zähle alle Kugeln und die Kugeln der gesuchten Farbe. | Du zählst jetzt die Kugeln und nicht die Farben. |
+| `felder-statt-groesse` | Zählt am Glücksrad die Felder, obwohl sie verschieden groß sind. | Ein großes Feld wird öfter getroffen als ein kleines. Vergleiche die Winkel der Felder mit 360°. | Du achtest jetzt am Glücksrad auf die Größe der Felder. |
+| `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
+| `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
+| `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
+| `winkel-gegenueber-benachbart` | Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich). | Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. | Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°. |
+| `drachen-winkelpaar` | Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen). | Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen. | Du findest im Drachenviereck jetzt die zwei gleich großen Winkel. |
+| `mittelpunkt-innenwinkel` | Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel. | Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°. | Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander. |
+| `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
+| `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
+| `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
+| `probe-umgeformt` | Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung. | Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen. | Du machst die Probe jetzt immer mit der ersten Gleichung. |
+| `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
+| `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
+| `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
+| `grenzen-mitgezaehlt` | Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben. | Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann. | Du zählst jetzt genau ab, welche Zahlen dazugehören. |
+| `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
+| `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
+| `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
+| `term-nicht-faktorisiert` | Gibt beim Faktorisieren wieder eine Summe an oder multipliziert aus, statt ein Produkt zu schreiben. | Faktorisieren heißt: aus der Summe ein Produkt machen. Am Ende steht eine Klammer mal eine Klammer oder eine Klammer hoch 2. | Du schreibst beim Faktorisieren jetzt ein Produkt und keine Summe. |
+| `binom-mittelglied` | Quadriert bei (a + b)² nur die beiden Glieder und lässt das mittlere Glied 2ab weg. | Schreibe das Quadrat als Produkt: (a + b) · (a + b). Dann siehst du vier Teilprodukte. Zwei davon sind ab. | Du denkst beim Quadrat einer Summe jetzt an das mittlere Glied 2ab. |
+| `binom-mittelglied-halb` | Schreibt bei einer binomischen Formel das mittlere Glied nur einmal (ab statt 2ab) oder rechnet es falsch aus. | Das mittlere Glied kommt zweimal vor: a · b und b · a. Zusammen sind das 2ab. | Du nimmst das mittlere Glied jetzt doppelt: 2ab. |
+| `binom-vorzeichen` | Setzt bei der zweiten oder dritten binomischen Formel ein falsches Vorzeichen (schreibt − b² bei (a − b)² oder + b² bei (a + b) · (a − b)). | Prüfe die Vorzeichen: (a − b)² = a² − 2ab + b². Und (a + b) · (a − b) = a² − b². | Du setzt bei den binomischen Formeln jetzt die richtigen Vorzeichen. |
+| `binom-vorzahl-quadrat` | Quadriert bei (3x)² nur die Variable und nicht die Vorzahl. | Die Klammer wird als Ganzes quadriert: (3x)² = 3x · 3x = 9x². | Du quadrierst jetzt auch die Zahl vor der Variable: (3x)² = 9x². |
+| `binom-formel-verwechselt` | Wendet eine unpassende binomische Formel an oder hält einen Term für ein Binom, der keines ist. | Zähle die Glieder: Drei Glieder passen zur ersten oder zweiten Formel, eine Differenz von zwei Quadraten zur dritten. | Du erkennst jetzt, welche binomische Formel passt. |
+| `summen-teilprodukt-vergessen` | Multipliziert bei Summe mal Summe nur die ersten und die letzten Glieder miteinander. | Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer multipliziert. Bei zwei mal zwei Gliedern sind das vier Teilprodukte. | Du multiplizierst jetzt jedes Glied der ersten Klammer mit jedem Glied der zweiten. |
+| `ausklammern-eins-vergessen` | Lässt beim Ausklammern das Glied weg, das ganz im ausgeklammerten Faktor aufgeht (3x + 3 wird zu 3 · x). | Teile jedes Glied durch den Faktor vor der Klammer. Aus 3 : 3 wird 1, und diese 1 bleibt in der Klammer stehen. | Du schreibst beim Ausklammern jetzt die 1 in die Klammer. |
+| `bruchgl-nicht-alle-glieder` | Multipliziert beim Lösen einer Bruchgleichung nur die Brüche und nicht jedes Glied mit dem Hauptnenner. | Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner, auch die Zahlen ohne Bruch. | Du multiplizierst jetzt jedes Glied der Gleichung mit dem Hauptnenner. |
+| `bruchgl-definitionsmenge` | Beachtet nicht, welche Zahlen für x ausgeschlossen sind, oder schließt die falsche Zahl aus. | Der Nenner darf nicht null werden. Setze jeden Nenner gleich null und schließe diese Zahlen aus. | Du prüfst jetzt zuerst, welche Zahl den Nenner zu null macht. |
+| `bruchgl-hauptnenner` | Wählt einen falschen Hauptnenner (addiert die Nenner oder nimmt nur einen davon). | Der Hauptnenner ist das kleinste gemeinsame Vielfache aller Nenner. Jeder Nenner muss in ihm aufgehen. | Du findest jetzt den Hauptnenner einer Bruchgleichung. |
+| `bruchgl-mal-statt-geteilt` | Verwechselt bei einer Gleichung mit x im Nenner Malnehmen und Teilen (macht aus 12 durch x gleich 3 die Lösung 36). | Multipliziere zuerst beide Seiten mit x. Dann steht x nicht mehr im Nenner, und du teilst durch die Zahl vor dem x. | Du weißt jetzt: Steht x im Nenner, teilst du am Ende durch die Zahl vor dem x. |
+| `ungl-nicht-gedreht` | Dreht das Ungleichheitszeichen nicht um, wenn beide Seiten mit einer negativen Zahl multipliziert oder durch sie geteilt werden. | Bei mal oder geteilt mit einer negativen Zahl dreht sich das Zeichen um: Aus < wird >. Prüfe mit einer Zahl aus deiner Lösung. | Du drehst das Zeichen jetzt um, sobald du mit einer negativen Zahl malnimmst oder teilst. |
+| `ungl-zeichen-verwechselt` | Verwechselt die Zeichen < und > oder liest die Zahlengerade in der falschen Richtung. | Die Spitze zeigt immer zur kleineren Zahl. Setze zur Kontrolle eine Zahl aus deiner Lösung ein. | Du liest die Zeichen < und > jetzt richtig herum. |
+| `ungl-grenze-verwechselt` | Achtet nicht darauf, ob die Grenze zur Lösung gehört (verwechselt < mit ≤ oder > mit ≥). | Bei ≤ und ≥ gehört die Grenze dazu, bei < und > nicht. An der Zahlengeraden ist das der volle Punkt oder der leere Kreis. | Du prüfst jetzt bei jeder Ungleichung: Gehört die Grenze selbst dazu? |
+| `formel-gegenoperation` | Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge). | Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten. | Du stellst eine Formel jetzt mit der passenden Gegenrechnung um. |
+| `verhaeltnis-vertauscht` | Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3). | Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn. | Du achtest beim Verhältnis jetzt auf die Reihenfolge. |
+| `verhaeltnis-additiv` | Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich). | Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6. | Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren. |
+| `umfang-seite-vergessen` | Lässt beim Umfang eine Seite weg oder zählt eine Seite doppelt. | Fahre den Rand der Figur mit dem Finger ab. Hake jede Seite ab, die du addiert hast. | Du addierst beim Umfang jetzt jede Seite genau einmal. |
+| `hoehe-im-umfang` | Addiert beim Umfang die Höhe mit oder nimmt sie statt der schrägen Seite. | Der Umfang ist der Rand der Figur. Die Höhe liegt innen und gehört nicht zum Rand. | Du lässt die Höhe beim Umfang jetzt weg. |
+| `diagonale-statt-seite` | Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt). | Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten. | Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang. |
+| `falten-lage-vergessen` | Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur. | Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck. | Du verdoppelst das gefaltete Rechteck jetzt. |
+| `koordinate-statt-laenge` | Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen. | Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab. | Du zählst jetzt die Schritte zwischen zwei Ecken. |
+| `fkt-steigung-kehrwert` | Teilt bei der Steigung die Schritte nach rechts durch die Schritte nach oben und erhält den Kehrwert. | Steigung heißt: Schritte nach oben geteilt durch Schritte nach rechts. | Du teilst bei der Steigung jetzt die Schritte nach oben durch die Schritte nach rechts. |
+| `fkt-steigung-vorzeichen` | Übersieht bei einer fallenden Geraden das Minus der Steigung oder setzt es bei einer steigenden Geraden. | Geht es am Steigungsdreieck nach unten, ist die Steigung negativ. Geht es nach oben, ist sie positiv. | Du schreibst bei einer fallenden Geraden jetzt ein Minus vor die Steigung. |
+| `fkt-b-x-achse` | Liest den y-Achsenabschnitt an der x-Achse ab: nimmt die Stelle, an der die Gerade die x-Achse schneidet. | Die Zahl b liest du an der y-Achse ab. Dort schneidet die Gerade die Achse nach oben. | Du liest b jetzt an der y-Achse ab. |
+| `fkt-senkrecht-nur-vorzeichen` | Ändert für die senkrechte Gerade nur das Vorzeichen der Steigung oder bildet nur den Kehrwert. | Für die senkrechte Gerade brauchst du beides: den Kehrwert und das andere Vorzeichen. | Du nimmst für die senkrechte Gerade jetzt den Kehrwert und das andere Vorzeichen. |
+| `fkt-grundgebuehr-vergessen` | Lässt den festen Betrag (Grundgebühr, Startwert) weg und rechnet nur mit der Änderung je Einheit. | Am Anfang ist schon ein fester Wert da. Er kommt als b in die Gleichung. | Du rechnest jetzt den festen Betrag vom Anfang mit ein. |
+| `fkt-steigung-kaestchen` | Bestimmt die Steigung im Schaubild in Kästchen statt in den Einheiten der Achsen. | Lies am Steigungsdreieck die Werte an den Achsen ab. Zähle nicht nur die Kästchen. | Du liest die Steigung jetzt mit den Zahlen an den Achsen ab. |
+| `fkt-xy-vertauscht` | Vertauscht beim Einsetzen in die Funktionsgleichung den x-Wert und den y-Wert. | In P(x|y) steht zuerst der x-Wert. Ihn setzt du für x ein. | Du setzt jetzt die erste Zahl vom Punkt für x ein. |
+| `fkt-m-b-vertauscht` | Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b. | Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b. | Du weißt jetzt: Die Zahl vor dem x ist die Steigung. |
+| `fkt-mehrere-werte` | Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt. | Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen. | Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln. |
+| `fkt-schaubild-als-bild` | Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab. | Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg. | Du liest am Schaubild jetzt zuerst die Größen an den Achsen. |
+| `lgs-nur-eine-variable` | Berechnet bei einem Gleichungssystem nur eine Variable und gibt die zweite nicht oder mit demselben Wert an. | Die Lösung ist ein Zahlenpaar. Setze den ersten Wert in eine Gleichung ein und berechne die zweite Variable. | Du berechnest jetzt beide Zahlen: erst die eine Variable, dann die andere. |
+| `lgs-nur-eine-gleichung` | Gibt ein Zahlenpaar an, das nur eine der beiden Gleichungen erfüllt. | Die Lösung muss zu beiden Gleichungen passen. Mache die Punktprobe in (1) und in (2). | Du prüfst dein Zahlenpaar jetzt in beiden Gleichungen. |
+| `lgs-einsetzen-ohne-klammer` | Setzt einen Term ohne Klammer ein: Die Zahl oder das Minus davor wirkt nur auf das erste Glied. | Setze den Term in Klammern. Die Zahl vor der Klammer gilt für jedes Glied in der Klammer. | Du setzt den Term jetzt in Klammern ein. |
+| `lgs-subtraktion-vorzeichen` | Macht beim Subtrahieren zweier Gleichungen Vorzeichenfehler: zieht nicht jedes Glied ab oder addiert die rechten Seiten. | Ziehe jedes Glied der zweiten Gleichung ab, auch auf der rechten Seite. Minus ein negatives Glied ergibt Plus. | Du ziehst beim Subtrahieren jetzt jedes Glied mit seinem Vorzeichen ab. |
+| `lgs-eine-seite-vervielfacht` | Vervielfacht nur einen Teil einer Gleichung, zum Beispiel nur die linke Seite oder nur ein Glied. | Nimm jedes Glied mal, links und rechts vom Gleichheitszeichen. | Du nimmst beim Vervielfachen jetzt jedes Glied auf beiden Seiten mal. |
+| `lgs-parallel-unendlich` | Verwechselt die Fälle der Lösungsvielfalt: hält parallele Geraden für unendlich viele Lösungen oder aufeinanderliegende Geraden für keine Lösung. | Parallele Geraden treffen sich nie: keine Lösung. Liegen die Geraden aufeinander, ist jeder Punkt eine Lösung. | Du weißt jetzt: Parallele Geraden treffen sich nie, also gibt es keine Lösung. |
+| `lgs-paar-vertauscht` | Vertauscht im Zahlenpaar oder im Schnittpunkt den x-Wert und den y-Wert. | Im Zahlenpaar (x; y) steht zuerst der x-Wert und dann der y-Wert. | Du schreibst im Zahlenpaar jetzt zuerst den x-Wert. |
+| `lgs-gleichsetzen-falsch` | Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein. | Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y. | Du setzt jetzt nur zwei Terme für dieselbe Variable gleich. |
+| `zins-faktor-ohne-eins` | Nimmt den Prozentsatz als Faktor und vergisst die 1 (rechnet bei plus 20 % mit 0,2 statt mit 1,2). | Der alte Wert gehört zu 100 %, also zum Faktor 1. Bei plus 20 % ist der Faktor 1,2, bei minus 20 % ist er 0,8. | Du weißt jetzt: Zum Faktor gehört die 1 für den alten Wert. |
+| `zins-statt-endkapital` | Verwechselt die Zinsen mit dem Kapital am Ende: nennt nur die Zinsen, wenn das neue Guthaben gefragt ist, oder umgekehrt. | Lies die Frage noch einmal: Sind die Zinsen gesucht oder das Kapital mit den Zinsen? | Du prüfst jetzt: Sind die Zinsen gesucht oder das Guthaben mit Zinsen? |
+| `zins-zeit-vergessen` | Rechnet die Zinsen für das ganze Jahr, obwohl das Geld nur einige Monate oder Tage angelegt ist. | Der Zinssatz gilt für ein Jahr. Für einen Teil des Jahres gibt es nur den passenden Teil der Jahreszinsen. | Du achtest jetzt darauf: Der Zinssatz gilt für ein ganzes Jahr. |
+| `zins-monate-ohne-zwoelf` | Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen. | 5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5. | Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate. |
+| `zins-tage-365` | Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr. | Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. | Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr. |
+| `zins-zinseszins-linear` | Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre. | Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital. | Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus. |
+| `konto-abheben-addiert` | Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt. | Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus. | Du weißt jetzt: Abheben heißt Minus. |
+| `teiler-vielfache-verwechselt` | Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12. | Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl. | Du hältst Teiler und Vielfache jetzt auseinander. |
+| `teilbar-regel-verwechselt` | Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme. | Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe. | Du nimmst jetzt für jeden Teiler die passende Regel. |
+| `kgv-produkt` | Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen. | Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf. | Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt. |
+| `eins-ist-primzahl` | Hält 1 für eine Primzahl. | Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler. | Du weißt jetzt: 1 ist keine Primzahl. |
+| `potenz-vorzeichen` | Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis. | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9. | Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus. |
+| `hochzahl-negativ-minus` | Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000). | Eine negative Hochzahl heißt: durch 10 teilen. 10⁻³ = 1 : 1000 = 0,001. Die Zahl bleibt positiv. | Du weißt jetzt: Eine negative Hochzahl bei 10 macht die Zahl klein und nicht negativ. |
+| `wissenschaftlich-vorzahl` | Schreibt in der wissenschaftlichen Schreibweise eine Vorzahl, die nicht zwischen 1 und 10 liegt (32 · 10⁴ statt 3,2 · 10⁵). | Vor der Zehnerpotenz steht genau eine Ziffer vor dem Komma, und sie ist nicht 0. Verschiebe das Komma und passe die Hochzahl an. | Du schreibst vor die Zehnerpotenz jetzt eine Zahl von 1 bis unter 10. |
+| `vorsatz-verwechselt` | Verwechselt die Vorsätze Kilo, Mega, Giga, Milli, Mikro und Nano oder ihre Zehnerpotenzen. | Kilo ist 10³, Mega 10⁶, Giga 10⁹. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹. | Du hältst Kilo, Mega, Milli und Mikro jetzt auseinander. |
+| `wurzel-halbiert` | Teilt die Zahl unter der Wurzel durch 2, statt die Wurzel zu ziehen (√16 = 8). | Die Wurzel ist die Zahl, die mit sich selbst malgenommen die Zahl ergibt. 8 · 8 = 64, aber 4 · 4 = 16. | Du weißt jetzt: Die Wurzel aus 16 ist 4 und nicht die Hälfte 8. |
+| `wurzel-quadriert` | Quadriert die Zahl, statt die Wurzel zu ziehen, oder verwechselt Wurzel und Quadrat. | Wurzelziehen macht das Quadrieren rückgängig. Suche die Zahl, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt. | Du ziehst jetzt die Wurzel und quadrierst nicht. |
+| `wurzel-komma` | Setzt beim Wurzelziehen aus einer Dezimalzahl das Komma falsch (√0,49 = 0,07, √0,9 = 0,3). | Mache die Probe: 0,07 · 0,07 = 0,0049. Das Ergebnis hat doppelt so viele Nachkommastellen wie die Wurzel. | Du prüfst die Wurzel aus einer Dezimalzahl jetzt mit dem Quadrat. |
+| `wurzel-bruch-halb` | Zieht bei einem Bruch die Wurzel nur aus dem Zähler oder nur aus dem Nenner. | Ziehe die Wurzel aus dem Zähler und aus dem Nenner: √(9⁄16) = 3⁄4, denn 3⁄4 · 3⁄4 = 9⁄16. | Du ziehst die Wurzel jetzt aus Zähler und Nenner. |
+| `wurzel-negativ` | Gibt als Quadratwurzel eine negative Zahl an oder zieht die Wurzel aus einer negativen Zahl (√(−9) = −3). | Die Quadratwurzel ist nie negativ. Aus einer negativen Zahl gibt es keine Quadratwurzel, denn jede Zahl mal sich selbst ist positiv oder 0. | Du weißt jetzt: Die Wurzel ist nie negativ, und aus einer negativen Zahl gibt es keine. |
+| `wurzel-summe` | Zieht die Wurzel aus einer Summe gliedweise oder fasst eine Summe von Wurzeln unter einer Wurzel zusammen (√9 + √16 = √25). | Für Plus gibt es kein Wurzelgesetz: √9 + √16 = 3 + 4 = 7, aber √25 = 5. | Du weißt jetzt: Bei Plus darfst du nicht unter eine Wurzel zusammenziehen. |
+| `wurzel-zwischen-falsch` | Grenzt eine Wurzel mit den Nachbarzahlen des Radikanden oder mit falschen Quadratzahlen ein. | Suche die Quadratzahlen direkt unter und über der Zahl. Die Wurzel liegt zwischen den Wurzeln dieser Quadratzahlen. | Du suchst jetzt die Quadratzahlen rechts und links von der Zahl. |
+| `heron-mittelwert-vergessen` | Nimmt beim Heron-Verfahren die Summe von Länge und Breite statt ihres Mittelwerts. | Die neue Länge liegt zwischen der alten Länge und der alten Breite. Teile ihre Summe durch 2. | Du teilst die Summe von Länge und Breite jetzt durch 2. |
+| `rational-verwechselt` | Hält abbrechende oder periodische Dezimalzahlen oder Wurzeln aus Quadratzahlen für irrational, oder Wurzeln aus anderen Zahlen für rational. | Rational ist jede Zahl, die du als Bruch schreiben kannst. Abbrechende und periodische Dezimalzahlen und √9 = 3 sind rational, √2 ist es nicht. | Du erkennst jetzt: Abbrechende und periodische Zahlen sind rational. |
+| `wurzel-mal-plus` | Addiert beim Multiplizieren oder Dividieren von Wurzeln die Radikanden (√2 · √8 = √10). | Unter der gemeinsamen Wurzel steht dieselbe Rechenart: √2 · √8 = √(2 · 8) = √16 = 4. | Du nimmst unter der Wurzel jetzt mal und rechnest nicht plus. |
+| `wurzel-radikand-addiert` | Addiert beim Zusammenfassen gleicher Wurzeln auch die Radikanden (3√2 + 4√2 = 7√4). | Fasse Wurzeln wie gleiche Gegenstände zusammen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2 sind 7 Wurzeln aus 2. | Du lässt beim Zusammenfassen die Zahl unter der Wurzel jetzt gleich. |
+| `wurzel-teilweise-quadrat` | Schreibt beim teilweisen Wurzelziehen die Quadratzahl selbst vor die Wurzel (√50 = 25√2). | Vor die Wurzel kommt die Wurzel der Quadratzahl: √50 = √(25 · 2) = √25 · √2 = 5√2. | Du ziehst beim teilweisen Wurzelziehen jetzt die Wurzel aus der Quadratzahl. |
+| `kubikwurzel-geteilt` | Teilt die Zahl durch 3, statt die Kubikwurzel zu ziehen (∛27 = 9). | Die Kubikwurzel ist die Zahl, die dreimal mit sich selbst malgenommen die Zahl ergibt: 3 · 3 · 3 = 27. | Du weißt jetzt: Die Kubikwurzel aus 27 ist 3 und nicht 27 : 3. |
+| `wurzelexponent-ignoriert` | Übersieht den Wurzelexponenten und zieht die Quadratwurzel oder verwechselt die Hochzahl (⁴√16 = 4). | Die kleine Zahl vor dem Wurzelzeichen sagt, wie oft die Lösung als Faktor vorkommt: ⁴√16 = 2, denn 2 · 2 · 2 · 2 = 16. | Du achtest jetzt auf die kleine Zahl vor dem Wurzelzeichen. |
+| `wurzel-nicht-fertig` | Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18). | Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken. | Du suchst jetzt die größte Quadratzahl als Faktor. |
+| `wurzel-teilweise-rest` | Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10). | Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5. | Du teilst beim Zerlegen jetzt durch die Quadratzahl. |
+| `verhaeltnis-als-anteil` | Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5. | Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen. | Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile. |
+
+## Voraussetzungen der Lernziele ohne Aufgaben
+
+- 9.2.1-L1 Ich kann rein quadratische Gleichungen und Textaufgaben dazu lösen. Baut auf: nur Grundschulstoff
+- 9.2.2-L1 Ich kann mithilfe von Algorithmen gemischt quadratische Gleichungen lösen. Baut auf: nur Grundschulstoff
+- 9.2.3-L1 Ich kann mittels der Lösungsformel Gleichungen lösen und die Anzahl der Lösungen bestimmen. Baut auf: nur Grundschulstoff
+- 9.2.X1-L1 Ich kann mit dem Satz von Vieta Lösungen von Gleichungen überprüfen und Gleichungen aufstellen. Baut auf: nur Grundschulstoff
+- 9.2.4-L1 Ich kann Bruchgleichungen und Textaufgaben dazu lösen. Baut auf: nur Grundschulstoff
+- 9.2.X2-L1 Ich kann Wurzelgleichungen durch einmaliges Quadrieren und Äquivalenzumformung lösen. Baut auf: nur Grundschulstoff
+- 9.3.1-L1 Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen. Baut auf: nur Grundschulstoff
+- 9.3.X1-L1 Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen. Baut auf: nur Grundschulstoff
+- 9.3.2-L1 Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen. Baut auf: nur Grundschulstoff
+- 9.3.3-L1 Ich kann die Ähnlichkeitssätze für Dreiecke anwenden. Baut auf: nur Grundschulstoff
+- 9.3.4-L1 Ich kann Strahlensatzfiguren erkennen und Strahlensätze anwenden. Baut auf: nur Grundschulstoff
+- 9.4.1-L1 Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen. Baut auf: nur Grundschulstoff
+- 9.4.X1-L1 Ich kann den Satz des Pythagoras beweisen. Baut auf: nur Grundschulstoff
+- 9.4.X2-L1 Ich kann die Umkehrung des Satzes des Pythagoras beweisen. Baut auf: nur Grundschulstoff
+- 9.4.2-L1 Ich kann mit dem Satz des Pythagoras Hypotenusen und Katheten im rechtwinkligen Dreieck berechnen und so Entfernungen im Koordinatensystem bestimmen. Baut auf: nur Grundschulstoff
+- 9.4.3-L1 Ich kann Streckenlängen in Flächen, Umfang und Flächeninhalt einer Figur berechnen, um Anwendungsaufgaben zu lösen. Baut auf: nur Grundschulstoff
+- 9.4.4-L1 Ich kann Strecken, Umfang und Flächeninhalte in Körpern berechnen, um Anwendungsaufgaben zu lösen. Baut auf: nur Grundschulstoff
+- 9.4.X3-L1 Ich kann Strecken in ebenen Flächen bestimmen und Aufgaben in Abhängigkeit von Formvariablen lösen. Baut auf: nur Grundschulstoff
+- 9.5.1-L1 Ich kann Funktionen ihren Funktionsgleichungen zuordnen und mittels der Punktprobe Koordinaten bestimmen. Baut auf: nur Grundschulstoff
+- 9.5.2-L1 Ich kann Funktionen ihren Funktionsgleichungen zuordnen, die Veränderung der Normalparabel beschreiben und die Punktprobe anwenden. Baut auf: nur Grundschulstoff
+- 9.5.3-L1 Ich kann die Scheitelform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. Baut auf: nur Grundschulstoff
+- 9.5.4-L1 Ich kann die Normalform bestimmen, das zugehörige Schaubild abbilden und die Funktionsgleichung aufstellen. Baut auf: nur Grundschulstoff
+- 9.5.X1-L1 Ich kann den Scheitelpunkt bestimmen und Normalform und Scheitelform ineinander umwandeln. Baut auf: nur Grundschulstoff
+- 9.5.5-L1 Ich kann Nullstellen, ihre Anzahl und die zugehörige Funktionsgleichung bestimmen. Baut auf: nur Grundschulstoff
+- 9.5.6-L1 Ich kann Koordinaten von Schnittpunkten ermitteln und Funktionsgleichungen angeben. Baut auf: nur Grundschulstoff
+- 9.5.7-L1 Ich kann Parabelgleichungen bestimmen und Modellierungsaufgaben lösen. Baut auf: nur Grundschulstoff
+- 9.6.1-L1 Ich kann den Umfang, Radius und Durchmesser von Kreisen berechnen. Baut auf: nur Grundschulstoff
+- 9.6.2-L1 Ich kann die Formel zur Kreisflächenberechnung anwenden, umstellen und damit Sachaufgaben lösen. Baut auf: nur Grundschulstoff
+- 9.6.X1-L1 Ich kann die Kreiszahl π näherungsweise bestimmen und kenne historische Bestimmungsverfahren. Baut auf: nur Grundschulstoff
+- 9.6.3-L1 Ich kann die Formel zur Flächenberechnung von Kreisausschnitten und die Formel zur Längenberechnung von Kreisbögen anwenden. Baut auf: nur Grundschulstoff
+- 9.6.4-L1 Ich kann Figuren in Teilflächen zerlegen und so Umfang und Flächeninhalt bestimmen und Anwendungsaufgaben lösen. Baut auf: nur Grundschulstoff
+- 9.7.1-L1 Ich kann das Schrägbild eines Zylinders und einer Pyramide zeichnen. Baut auf: nur Grundschulstoff
+- 9.7.2-L1 Ich kann zur Berechnung des Oberflächeninhaltes eines Zylinders sein Netz zeichnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
+- 9.7.3-L1 Ich kann das Volumen eines Zylinders berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
+- 9.7.4-L1 Ich kann den Oberflächeninhalt von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
+- 9.7.5-L1 Ich kann das Volumen von Pyramiden berechnen und fehlende Größen durch Formelumstellung bestimmen. Baut auf: nur Grundschulstoff
+- 9.7.6-L1 Ich kann Teilkörper zusammengesetzter Figuren benennen und die Oberfläche und das Volumen berechnen. Baut auf: nur Grundschulstoff
+- 9.8.1-L1 Ich kann die Anzahl der Kombinationsmöglichkeiten mittels Tabelle oder Baumdiagramm bestimmen. Baut auf: nur Grundschulstoff
+- 9.8.2-L1 Ich kann Ergebnisse von Zufallsexperimenten angeben, deren Wahrscheinlichkeiten und die Wahrscheinlichkeiten von Ereignissen berechnen und Zufallsexperimente darstellen. Baut auf: nur Grundschulstoff
+- 9.8.3-L1 Ich kann Gegenereignisse formulieren und mit ihrer Hilfe die Wahrscheinlichkeit von Ereignissen berechnen. Baut auf: nur Grundschulstoff
+- 9.8.4-L1 Ich kann Wahrscheinlichkeiten auf der Basis von Datenmaterial bestimmen, Zufallsexperimente selbst durchführen, Wahrscheinlichkeiten schätzen und statistische Aussagen nach Stichproben machen. Baut auf: nur Grundschulstoff

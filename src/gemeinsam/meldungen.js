@@ -57,7 +57,7 @@ export function loesungVon(a) {
     case 'zahl': case 'zahlenstrahl': return zahlMitEinheit(a);
     case 'sachaufgabe': case 'diagramm': return a.teile.map((t, i) => `${'abcdef'[i]}) ${t.optionen ? t.optionen.filter((o) => o.richtig).map((o) => o.text).join(' · ') : zahlMitEinheit(t)}`).join('   ');
     case 'groesse': return loesungGroesse(a);
-    case 'luecken': return a.text.replace(/\{\{(\w+)\}\}/g, (_, n) => a.luecken[n].loesung);
+    case 'luecken': return a.text.replace(/\{\{(\w+)\}\}/g, (_, n) => (n.startsWith('hoch') ? hochzahl(a.luecken[n].loesung) : a.luecken[n].loesung));
     case 'tabelle': return Object.values(a.luecken).map((l) => l.loesung).join(', ');
     case 'auswahl': return a.optionen.filter((o) => o.richtig).map((o) => o.text).join(' · ');
     case 'zuordnen': return a.paare.map((p) => `${p.links} → ${p.rechts}`).join(', ');
@@ -118,3 +118,5 @@ export function beachteSperren(stand, gesperrt) {
   if (stand.aktiv && sperre.has(stand.aktiv.aufgabe)) { stand.aktiv = null; geaendert = true; }
   return geaendert;
 }
+// Klasse 9 (ADR 0078): Eine Hochzahl-Lücke („10{{hoch}}“) wird in der Lösung hochgestellt geschrieben: 10⁻³.
+export const hochzahl = (w) => String(w).replace(/^-/, '−').split('').map((c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c] ?? (c === '−' ? '⁻' : c)).join('');

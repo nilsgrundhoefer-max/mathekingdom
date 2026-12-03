@@ -44,6 +44,13 @@ export const grundwoerter = {
     { wort: 'Tarif', erklaerung: 'Eine Preisregel, zum Beispiel beim Handy: eine Grundgebühr und ein Preis für jede Minute.' },
     { wort: 'Restfläche', erklaerung: 'Die Fläche, die übrig bleibt, wenn ein Teil weggenommen wird.' },
   ],
+  9: [
+    { wort: 'Patchwork', erklaerung: 'Eine Decke aus vielen kleinen Stoffstücken, die zusammengenäht sind.' },
+    { wort: 'Fliese', erklaerung: 'Eine flache Platte für Boden oder Wand, oft quadratisch.' },
+    { wort: 'Lichtjahr', erklaerung: 'Die Strecke, die das Licht in einem Jahr zurücklegt: etwa 9,5 · 10¹² km.' },
+    { wort: 'Bakterienkultur', erklaerung: 'Viele Bakterien, die in einer Schale wachsen und sich dabei vermehren.' },
+    { wort: 'Aquarium', erklaerung: 'Ein Glasbehälter mit Wasser für Fische.' },
+  ],
 };
 
 // Die Wörter früherer Klassenstufen für die Vorstufe eines Pools: jedes Wort einmal, die erste Erklärung gilt.

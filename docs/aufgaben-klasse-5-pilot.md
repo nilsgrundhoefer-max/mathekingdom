@@ -280,17 +280,17 @@ Baut auf: nur Grundschulstoff
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waagerecht nach links zur Achse. *Beispiel:* Die Säule endet bei der Linie 6. Die Antwort ist 6. *Lösungsschritt:* Die Linien gehen in 1er-Schritten. Zähle von der letzten Zahl unter dem Ende weiter.
 
-- `01` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Welches Tier magst du am liebsten?“ / Berechne, wie viele Kinder „Hund“ gewählt haben. _(Bild: saeulen)_ Lösung: **10**.
-- `02` AFB I · _Kommunizieren_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Berechne, wie viele Hühner auf dem Burghof sind. _(Bild: saeulen)_ Lösung: **6**.
-- `03` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: saeulen)_
+- `01` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Welches Tier magst du am liebsten?“ / Berechne, wie viele Kinder „Hund“ gewählt haben. _(Bild: Säulendiagramm „Lieblingstiere der 5b“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Hund 10, Katze 6, Pferd 3)_ Lösung: **10**.
+- `02` AFB I · _Kommunizieren_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Berechne, wie viele Hühner auf dem Burghof sind. _(Bild: Balkendiagramm „Tiere auf dem Burghof“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Ziegen 7, Hühner 6, Gänse 9)_ Lösung: **6**.
+- `03` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: Säulendiagramm „Lieblingsobst der 5b“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Apfel 2, Banane 5, Traube 9)_
   - ☐ „Apfel“
   - ☑ „Traube“
   - ☐ „Banane“
-- `04` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Berechne, wie viele Kinder „Lila“ gewählt haben. _(Bild: saeulen)_ Lösung: **14**. Typische Fehler: 7 (skala-einerschritte).
-- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Die Kinder der 5c wurden gefragt: „Welchen Sport machst du am liebsten?“ / Lies ab und rechne. _(Bild: saeulen)_
+- `04` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Berechne, wie viele Kinder „Lila“ gewählt haben. _(Bild: Säulendiagramm „Lieblingsfarben der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Blau 6, Gelb 20, Lila 14)_ Lösung: **14**. Typische Fehler: 7 (skala-einerschritte).
+- `05` AFB II · _Kommunizieren (+ Modellieren)_ · Die Kinder der 5c wurden gefragt: „Welchen Sport machst du am liebsten?“ / Lies ab und rechne. _(Bild: Säulendiagramm „Lieblingssport der 5c“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Schwimmen 10, Turnen 2, Reiten 1)_
   - a) Berechne, wie viele Kinder „Schwimmen“ gewählt haben. **10 Kinder**.
   - b) Berechne, wie viele Kinder „Schwimmen“ oder „Turnen“ gewählt haben. **12 Kinder**. Typische Fehler: 2 (sach-schritt-vergessen).
-- `06` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Kreuze an, was am seltensten gewählt wurde. _(Bild: saeulen)_
+- `06` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Kreuze an, was am seltensten gewählt wurde. _(Bild: Balkendiagramm „Lieblingseis der 5c“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Vanille 2, Erdbeere 3, Nuss 10)_
   - ☐ „Nuss“
   - ☑ „Vanille“
   - ☐ „Erdbeere“
@@ -299,17 +299,17 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waage
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waagerecht nach links zur Achse. *Beispiel:* Die Linien gehen in 2er-Schritten. Eine Linie über 10 ist 12. *Lösungsschritt:* Die Linien gehen in 2er-Schritten. Zähle von der letzten Zahl unter dem Ende weiter.
 
-- `01` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder „Nuss“ gewählt haben. _(Bild: saeulen)_ Lösung: **8**. Typische Fehler: 4 (skala-einerschritte).
-- `02` AFB I · _Kommunizieren_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder „Schoko“ gewählt haben. _(Bild: saeulen)_ Lösung: **95**. Typische Fehler: 19 (skala-einerschritte), 80 (skala-zwischenwert).
-- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Lies die Werte ab und rechne. _(Bild: saeulen)_
+- `01` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder „Nuss“ gewählt haben. _(Bild: Säulendiagramm „Lieblingseis der 5c“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Vanille 10, Schoko 38, Erdbeere 24, Nuss 8)_ Lösung: **8**. Typische Fehler: 4 (skala-einerschritte).
+- `02` AFB I · _Kommunizieren_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder „Schoko“ gewählt haben. _(Bild: Balkendiagramm „Lieblingseis der 5a“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Vanille 55, Schoko 95, Zitrone 70, Nuss 20)_ Lösung: **95**. Typische Fehler: 19 (skala-einerschritte), 80 (skala-zwischenwert).
+- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Lies die Werte ab und rechne. _(Bild: Säulendiagramm „Tiere auf dem Burghof“; Achse 0 bis 50, Linien alle 5, beschriftet alle 10; Ziegen 25, Hühner 15, Kühe 50)_
   - a) Berechne, wie viele Hühner und Kühe es zusammen sind. **65 Tiere**. Typische Fehler: 35 (sach-falsche-rechnung).
   - b) Berechne, wie viele Kühe mehr als Hühner auf dem Burghof sind. **35 Tiere**. Typische Fehler: 65 (unterschied-addiert).
-- `04` AFB I · _Kommunizieren_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Kreuze an, bei welcher Säule es genau 28 Kinder sind. _(Bild: saeulen)_
+- `04` AFB I · _Kommunizieren_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Kreuze an, bei welcher Säule es genau 28 Kinder sind. _(Bild: Säulendiagramm „Lieblingseis der 5a“; Achse 0 bis 30, Linien alle 2, beschriftet alle 10; Schoko 28, Erdbeere 16, Nuss 10)_
   - ☑ „Schoko“
   - ☐ „Nuss“
   - ☐ „Erdbeere“
-- `05` AFB II · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Berechne, wie viele Kinder insgesamt befragt wurden. _(Bild: saeulen)_ Lösung: **86**. Typische Fehler: 62 (sach-schritt-vergessen), 43 (skala-einerschritte).
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Elif liest bei „Schoko“ 13 ab. / Ole liest 26 ab. / Kreuze an, wer recht hat. _(Bild: saeulen)_
+- `05` AFB II · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Berechne, wie viele Kinder insgesamt befragt wurden. _(Bild: Balkendiagramm „Lieblingsobst der 5c“; Achse 0 bis 30, Linien alle 2, beschriftet alle 10; Apfel 26, Erdbeere 6, Kirsche 30, Traube 24)_ Lösung: **86**. Typische Fehler: 62 (sach-schritt-vergessen), 43 (skala-einerschritte).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Elif liest bei „Schoko“ 13 ab. / Ole liest 26 ab. / Kreuze an, wer recht hat. _(Bild: Säulendiagramm „Lieblingseis der 5c“; Achse 0 bis 30, Linien alle 2, beschriftet alle 10; Schoko 26, Zitrone 14, Nuss 18)_
   - ☑ Ole, denn von Linie zu Linie sind es 2.
   - ☐ Elif, denn jede Linie zählt 1.
   - ☐ Beide haben recht.
@@ -318,19 +318,19 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waage
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waagerecht nach links zur Achse. *Lösungsschritt:* Die Linien gehen in 25er-Schritten. Zähle von der letzten Zahl unter dem Ende weiter.
 
-- `01` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Museum. / Berechne, wie viele Besucher am Mittwoch kamen. _(Bild: saeulen)_ Lösung: **450**. Typische Fehler: 18 (skala-einerschritte), 400 (skala-zwischenwert).
-- `02` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Lies die Werte ab und rechne. _(Bild: saeulen)_
+- `01` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Museum. / Berechne, wie viele Besucher am Mittwoch kamen. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; Mo 275, Di 400, Mi 450, Do 150)_ Lösung: **450**. Typische Fehler: 18 (skala-einerschritte), 400 (skala-zwischenwert).
+- `02` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Lies die Werte ab und rechne. _(Bild: Balkendiagramm „Besucher im Zoo“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Di 190, Mi 90, Do 110, Fr 150)_
   - a) Berechne, wie viele Besucher am Dienstag und am Freitag zusammen kamen. **340 Besucher**. Typische Fehler: 40 (sach-falsche-rechnung).
   - b) Berechne, wie viele Besucher am Dienstag mehr als am Freitag kamen. **40 Besucher**. Typische Fehler: 340 (unterschied-addiert).
-- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Lies die Werte ab und rechne. _(Bild: saeulen)_
+- `03` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Lies die Werte ab und rechne. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Do 150, Fr 200, Sa 90, So 80)_
   - a) Berechne, wie viele Besucher an allen Tagen zusammen kamen. **520 Besucher**. Typische Fehler: 440 (sach-schritt-vergessen).
   - b) Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. **120 Besucher**. Typische Fehler: 280 (unterschied-addiert).
-- `04` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Kreuze an, bei welchem Balken es genau 175 Besucher sind. _(Bild: saeulen)_
+- `04` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Kreuze an, bei welchem Balken es genau 175 Besucher sind. _(Bild: Balkendiagramm „Besucher im Freibad“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; Mo 175, Di 475, Mi 150, Do 100)_
   - ☐ Dienstag
   - ☑ Montag
   - ☐ Donnerstag
   - ☐ Mittwoch
-- `05` AFB II · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Lies alle Werte ab und trage sie in die Tabelle ein. _(Bild: saeulen)_ 
+- `05` AFB II · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Lies alle Werte ab und trage sie in die Tabelle ein. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; Do 200, Fr 225, Sa 475, So 325)_ 
 
   | Tag | Besucher |
   |---|---|
@@ -339,18 +339,18 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom oberen Ende der Säule waage
   | Samstag | **475** |
   | Sonntag | **325** |
 
-- `06` AFB III · _Kommunizieren_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Insgesamt waren es 1080 Körbe. / Ein Wert fehlt. / Berechne, wie viele Körbe der Talhof geerntet hat. _(Bild: saeulen)_ Lösung: **200**. Typische Fehler: 580 (sach-schritt-vergessen).
+- `06` AFB III · _Kommunizieren_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Insgesamt waren es 1080 Körbe. / Ein Wert fehlt. / Berechne, wie viele Körbe der Talhof geerntet hat. _(Bild: Säulendiagramm „Apfelernte im Königreich“; Achse 0 bis 400, Linien alle 20, beschriftet alle 100; Mühlhof 340, Steinhof 160, Rosenhof 380, Talhof ?)_ Lösung: **200**. Typische Fehler: 580 (sach-schritt-vergessen).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom Ende des Balkens senkrecht nach unten zur Achse.
 
-- `01` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, wie viele Besucher am Donnerstag kamen. _(Bild: saeulen)_ Lösung: **1100**. Typische Fehler: 22 (skala-einerschritte), 1000 (skala-zwischenwert).
-- `02` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Lies die Werte ab und rechne. _(Bild: saeulen)_
+- `01` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, wie viele Besucher am Donnerstag kamen. _(Bild: Balkendiagramm „Besucher im Freibad“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Mo 550, Di 800, Mi 900, Do 1100)_ Lösung: **1100**. Typische Fehler: 22 (skala-einerschritte), 1000 (skala-zwischenwert).
+- `02` AFB II · _Kommunizieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Lies die Werte ab und rechne. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 2000, Linien alle 100, beschriftet alle 500; Di 1000, Mi 1900, Do 2000, Fr 600, Sa 1400)_
   - a) Berechne, wie viele Besucher an allen Tagen zusammen kamen. **6900 Besucher**. Typische Fehler: 5500 (sach-schritt-vergessen).
   - b) Berechne, wie viele Besucher am Samstag mehr als am Dienstag kamen. **400 Besucher**.
   - c) Berechne, wie viele Besucher es ohne Samstag waren. **5500 Besucher**. Typische Fehler: 6900 (sach-schritt-vergessen).
-- `03` AFB II · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Zoo. / Lies alle Werte ab und trage sie in die Tabelle ein. _(Bild: saeulen)_ 
+- `03` AFB II · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Zoo. / Lies alle Werte ab und trage sie in die Tabelle ein. _(Bild: Balkendiagramm „Besucher im Zoo“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; Mi 700, Do 100, Fr 200, Sa 850, So 900)_ 
 
   | Tag | Besucher |
   |---|---|
@@ -360,12 +360,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe vom Ende des Balkens senkrecht n
   | Samstag | **850** |
   | Sonntag | **900** |
 
-- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Paul sagt: „Am Samstag waren es doppelt so viele Besucher wie am Donnerstag.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Paul sagt: „Am Samstag waren es doppelt so viele Besucher wie am Donnerstag.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Zoo“; Achse 0 bis 2000, Linien alle 100, beschriftet alle 500; Do 300, Fr 1400, Sa 600, So 2000)_
   - ☐ Das kann man nicht ablesen.
   - ☑ Stimmt: 2 · 300 = 600.
   - ☐ Falsch: Die Säule ist nicht doppelt so hoch.
-- `05` AFB II · _Kommunizieren_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Insgesamt waren es 2600 Körbe. / Ein Wert fehlt. / Berechne, wie viele Körbe der Rosenhof geerntet hat. _(Bild: saeulen)_ Lösung: **250**. Typische Fehler: 1350 (sach-schritt-vergessen).
-- `06` AFB III · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Am Donnerstag fehlt der Wert. / Es waren 3-mal so viele Besucher wie am Montag. / Berechne, wie viele Besucher es waren. _(Bild: saeulen)_ Lösung: **900**. Typische Fehler: 303 (sach-falsche-rechnung).
+- `05` AFB II · _Kommunizieren_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Insgesamt waren es 2600 Körbe. / Ein Wert fehlt. / Berechne, wie viele Körbe der Rosenhof geerntet hat. _(Bild: Balkendiagramm „Apfelernte im Königreich“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Eichenhof 550, Mühlhof 700, Steinhof 1100, Rosenhof ?)_ Lösung: **250**. Typische Fehler: 1350 (sach-schritt-vergessen).
+- `06` AFB III · _Kommunizieren_ · Das Diagramm zeigt die Besucher im Freibad. / Am Donnerstag fehlt der Wert. / Es waren 3-mal so viele Besucher wie am Montag. / Berechne, wie viele Besucher es waren. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; Mo 300, Di 100, Mi 600, Do ?)_ Lösung: **900**. Typische Fehler: 303 (sach-falsche-rechnung).
 
 ## 5.1.2-L2: Ich kann Bilddiagramme mit Schlüssel ablesen.
 
@@ -519,7 +519,7 @@ Baut auf: 5.1.3-Z1 (Ich kann ein Säulendiagramm zu einer Tabelle zeichnen.)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe jede Säule mit ihrer Zahl in der Tabelle. *Beispiel:* In der Tabelle steht 6, die Säule endet bei 7: Sie ist falsch. *Lösungsschritt:* Die Linien gehen in 1er-Schritten.
 
-- `01` AFB I · _Kommunizieren_ · Noah hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: saeulen)_ _(Tabelle: Farbe | Kinder / Rot | 1 / Gelb | 8 / Lila | 3)_
+- `01` AFB I · _Kommunizieren_ · Noah hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: Säulendiagramm „Lieblingsfarben der 5b“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Rot 1, Gelb 8, Lila 4)_ _(Tabelle: Farbe | Kinder / Rot | 1 / Gelb | 8 / Lila | 3)_
   - ☐ „Gelb“
   - ☑ „Lila“
   - ☐ „Rot“
@@ -527,11 +527,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe jede Säule mit ihrer Zahl in 
   - ☐ In 1er-Schritten bis 9
   - ☑ In 1er-Schritten bis 12
   - ☐ In 2er-Schritten bis 12
-- `03` AFB I · _Kommunizieren_ · Elif hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: saeulen)_ _(Tabelle: Eissorte | Kinder / Vanille | 8 / Erdbeere | 5 / Zitrone | 2 / Nuss | 7)_
+- `03` AFB I · _Kommunizieren_ · Elif hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: Säulendiagramm ohne Titel; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Vanille 8, Erdbeere 5, Zitrone 2, Nuss 7)_ _(Tabelle: Eissorte | Kinder / Vanille | 8 / Erdbeere | 5 / Zitrone | 2 / Nuss | 7)_
   - ☐ Eine Säule fehlt.
   - ☑ Der Titel fehlt.
-- `04` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: saeulen)_ Lösung: **2**. Typische Fehler: 1 (skala-einerschritte).
-- `05` AFB II · _Kommunizieren_ · Tom hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: saeulen)_ _(Tabelle: Schulweg | Kinder / Bus | 6 / Auto | 2 / Roller | 9)_
+- `04` AFB I · _Kommunizieren_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: Säulendiagramm „Lieblingsobst der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Banane 12, Erdbeere 8, Traube 20)_ Lösung: **2**. Typische Fehler: 1 (skala-einerschritte).
+- `05` AFB II · _Kommunizieren_ · Tom hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: Säulendiagramm „Schulweg der 5c“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Bus 7, Auto 2, Roller 9)_ _(Tabelle: Schulweg | Kinder / Bus | 6 / Auto | 2 / Roller | 9)_
   - ☐ „Auto“
   - ☑ „Bus“
   - ☐ „Roller“
@@ -548,15 +548,15 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zwei Dinge: Liegt jeder Wert a
   - ☐ In 1er-Schritten bis 65
   - ☐ In 10er-Schritten bis 70
   - ☑ In 5er-Schritten bis 65
-- `02` AFB I · _Kommunizieren_ · Finn hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: saeulen)_ _(Tabelle: Obst | Kinder / Apfel | 36 / Banane | 20 / Erdbeere | 16 / Traube | 28)_
+- `02` AFB I · _Kommunizieren_ · Finn hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule passt nicht zur Tabelle. / Kreuze an, welche Säule falsch ist. _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 38, Banane 20, Erdbeere 16, Traube 28)_ _(Tabelle: Obst | Kinder / Apfel | 36 / Banane | 20 / Erdbeere | 16 / Traube | 28)_
   - ☐ „Banane“
   - ☐ „Traube“
   - ☑ „Apfel“
-- `03` AFB II · _Kommunizieren_ · Paul hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: saeulen)_ _(Tabelle: Tier | Kinder / Hund | 90 / Katze | 15 / Pferd | 45 / Hamster | 20)_
+- `03` AFB II · _Kommunizieren_ · Paul hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: Säulendiagramm „Lieblingstiere der 5b“, ohne Einheit; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Hund 90, Katze 15, Pferd 45, Hamster 20)_ _(Tabelle: Tier | Kinder / Hund | 90 / Katze | 15 / Pferd | 45 / Hamster | 20)_
   - ☑ Die Einheit fehlt.
   - ☐ Der Titel fehlt.
   - ☐ Eine Säule fehlt.
-- `04` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Wie kommst du zur Schule?“ / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: saeulen)_ Lösung: **5**. Typische Fehler: 1 (skala-einerschritte), 10 (skala-zwischenwert).
+- `04` AFB I · _Kommunizieren_ · Die Kinder der 5b wurden gefragt: „Wie kommst du zur Schule?“ / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: Säulendiagramm „Schulweg der 5b“; Achse 0 bis 50, Linien alle 5, beschriftet alle 10; zu Fuß 35, Bus 30, Roller 45)_ Lösung: **5**. Typische Fehler: 1 (skala-einerschritte), 10 (skala-zwischenwert).
 - `05` AFB II · _Kommunizieren_ · Sara hat ein Säulendiagramm zur Tabelle gezeichnet. / Eine Säule ist falsch. / Ziehe sie auf die richtige Höhe. _(Tabelle: Eissorte | Kinder / Vanille | 40 / Schoko | 32 / Erdbeere | 6 / Zitrone | 22)_ _(Säulen zeichnen „Lieblingseis der 5c“, Achse 0 bis 40, Linien alle 2, beschriftet alle 10)_ Lösung: Vanille **40** (steht bei 40), Schoko **32** (steht bei 36), Erdbeere **6** (steht bei 6), Zitrone **22** (steht bei 22)
 - `06` AFB III · _Kommunizieren_ · Ole will ein Säulendiagramm zur Tabelle zeichnen. / Kreuze an, welche Achse am besten passt. _(Tabelle: Obst | Kinder / Apfel | 60 / Erdbeere | 160 / Kirsche | 90 / Traube | 110)_
   - ☐ In 20er-Schritten bis 180, denn mit großen Schritten wird es übersichtlich.
@@ -573,13 +573,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zwei Dinge: Liegt jeder Wert a
   - ☐ In 5er-Schritten bis 425
   - ☑ In 25er-Schritten bis 425
 - `02` AFB II · _Kommunizieren_ · Lina hat ein Säulendiagramm zur Tabelle gezeichnet. / Zwei Säulen sind falsch. / Ziehe sie auf die richtige Höhe. _(Tabelle: Klasse | Bücher / 5a | 200 / 5b | 120 / 5c | 140 / 5d | 160)_ _(Säulen zeichnen „Ausgeliehene Bücher im Schuljahr“, Achse 0 bis 200, Linien alle 10, beschriftet alle 50)_ Lösung: 5a **200** (steht bei 200), 5b **120** (steht bei 140), 5c **140** (steht bei 160), 5d **160** (steht bei 160)
-- `03` AFB II · _Kommunizieren_ · Sara hat ein Säulendiagramm zur Tabelle gezeichnet. / Zwei Säulen passen nicht zur Tabelle. / Gib sie an. _(Bild: saeulen)_ _(Tabelle: Klasse | Bücher / 5a | 500 / 5b | 150 / 5d | 125 / 5e | 425)_
+- `03` AFB II · _Kommunizieren_ · Sara hat ein Säulendiagramm zur Tabelle gezeichnet. / Zwei Säulen passen nicht zur Tabelle. / Gib sie an. _(Bild: Säulendiagramm „Ausgeliehene Bücher im Schuljahr“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; 5a 475, 5b 175, 5d 125, 5e 425)_ _(Tabelle: Klasse | Bücher / 5a | 500 / 5b | 150 / 5d | 125 / 5e | 425)_
   - ☐ 5e
   - ☐ 5d
   - ☑ 5a
   - ☑ 5b
-- `04` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher auf der Burg. / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: saeulen)_ Lösung: **25**. Typische Fehler: 1 (skala-einerschritte), 100 (skala-zwischenwert).
-- `05` AFB II · _Kommunizieren_ · Mia hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: saeulen)_ _(Tabelle: Klasse | Bücher / 5a | 160 / 5b | 240 / 5c | 400 / 5d | 340)_
+- `04` AFB I · _Kommunizieren_ · Das Diagramm zeigt die Besucher auf der Burg. / Schau dir die Linien an der Achse an. / Berechne, um wie viel es von einer Linie zur nächsten weiter geht. _(Bild: Säulendiagramm „Besucher auf der Burg“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; Mo 125, Di 450, Mi 250)_ Lösung: **25**. Typische Fehler: 1 (skala-einerschritte), 100 (skala-zwischenwert).
+- `05` AFB II · _Kommunizieren_ · Mia hat ein Säulendiagramm zur Tabelle gezeichnet. / Etwas ist nicht in Ordnung. / Kreuze an, was es ist. _(Bild: Säulendiagramm „Ausgeliehene Bücher im Schuljahr“; Achse 0 bis 400, Linien alle 20, beschriftet alle 100; 5a 160, 5b 240, 5d 340)_ _(Tabelle: Klasse | Bücher / 5a | 160 / 5b | 240 / 5c | 400 / 5d | 340)_
   - ☑ Eine Säule fehlt.
   - ☐ Die Einheit fehlt.
   - ☐ Der Titel fehlt.
@@ -595,7 +595,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zwei Dinge: Liegt jeder Wert a
   - ☐ In 10er-Schritten bis 850
   - ☐ In 100er-Schritten bis 900
 - `02` AFB II · _Kommunizieren_ · Elif hat ein Säulendiagramm zur Tabelle gezeichnet. / Drei Säulen sind falsch. / Ziehe sie auf die richtige Höhe. _(Tabelle: Tag | Besucher / Mo | 950 / Di | 750 / Mi | 900 / Do | 300 / Fr | 650)_ _(Säulen zeichnen „Besucher im Museum“, Achse 0 bis 1000, Linien alle 50, beschriftet alle 250)_ Lösung: Mo **950** (steht bei 850), Di **750** (steht bei 750), Mi **900** (steht bei 1000), Do **300** (steht bei 300), Fr **650** (steht bei 750)
-- `03` AFB II · _Kommunizieren_ · Sara hat ein Säulendiagramm zur Tabelle gezeichnet. / Zwei Säulen passen nicht zur Tabelle. / Gib sie an. _(Bild: saeulen)_ _(Tabelle: Klasse | Bücher / 5a | 1900 / 5b | 1500 / 5c | 1800 / 5e | 900)_
+- `03` AFB II · _Kommunizieren_ · Sara hat ein Säulendiagramm zur Tabelle gezeichnet. / Zwei Säulen passen nicht zur Tabelle. / Gib sie an. _(Bild: Säulendiagramm „Ausgeliehene Bücher im Schuljahr“; Achse 0 bis 2000, Linien alle 100, beschriftet alle 500; 5a 2000, 5b 1500, 5c 1700, 5e 900)_ _(Tabelle: Klasse | Bücher / 5a | 1900 / 5b | 1500 / 5c | 1800 / 5e | 900)_
   - ☑ 5a
   - ☐ 5b
   - ☐ 5e
@@ -618,17 +618,17 @@ Baut auf: 5.1.2-L1 (Ich kann Werte aus Säulen- und Balkendiagrammen ablesen.)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleineren vom größeren ab. *Beispiel:* 8 und 5: 8 − 5 = 3. Es sind 3 mehr. *Lösungsschritt:* Die Werte sind 4 und 1.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder mehr „Vanille“ als „Erdbeere“ gewählt haben. _(Bild: saeulen)_ Lösung: **3**. Typische Fehler: 5 (unterschied-addiert).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: saeulen)_
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder mehr „Vanille“ als „Erdbeere“ gewählt haben. _(Bild: Säulendiagramm „Lieblingseis der 5c“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Vanille 4, Schoko 10, Erdbeere 1)_ Lösung: **3**. Typische Fehler: 5 (unterschied-addiert).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: Balkendiagramm „Lieblingsobst der 5c“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Apfel 1, Banane 7, Traube 8)_
   - ☐ „Apfel“
   - ☐ „Banane“
   - ☑ „Traube“
-- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Kreuze an, was am seltensten gewählt wurde. _(Bild: saeulen)_
+- `03` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Kreuze an, was am seltensten gewählt wurde. _(Bild: Säulendiagramm „Lieblingsfarben der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Grün 6, Gelb 20, Lila 2)_
   - ☐ „Gelb“
   - ☑ „Lila“
   - ☐ „Grün“
 - `04` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Berechne, wie viele Kinder mehr „Kirsche“ als „Traube“ gewählt haben. _(Bild: Strichliste „Lieblingsobst der 5b“: Apfel 7, Kirsche 14, Traube 8)_ Lösung: **6**. Typische Fehler: 22 (unterschied-addiert).
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Ordne vom größten zum kleinsten Wert. / Kreuze die richtige Reihe an. _(Bild: saeulen)_
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Farbe magst du am liebsten?“ / Ordne vom größten zum kleinsten Wert. / Kreuze die richtige Reihe an. _(Bild: Säulendiagramm „Lieblingsfarben der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Rot 4, Blau 6, Gelb 18)_
   - ☐ „Gelb“, „Rot“, „Blau“
   - ☐ „Rot“, „Blau“, „Gelb“
   - ☑ „Gelb“, „Blau“, „Rot“
@@ -638,20 +638,20 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleine
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleineren vom größeren ab. *Beispiel:* 8 und 5: 8 − 5 = 3. Es sind 3 mehr. *Lösungsschritt:* Die Werte sind 30 und 6.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder mehr „Schoko“ als „Nuss“ gewählt haben. _(Bild: saeulen)_ Lösung: **24**. Typische Fehler: 36 (unterschied-addiert).
-- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Tier magst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: saeulen)_
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Berechne, wie viele Kinder mehr „Schoko“ als „Nuss“ gewählt haben. _(Bild: Säulendiagramm „Lieblingseis der 5a“; Achse 0 bis 30, Linien alle 2, beschriftet alle 10; Schoko 30, Erdbeere 20, Zitrone 26, Nuss 6)_ Lösung: **24**. Typische Fehler: 36 (unterschied-addiert).
+- `02` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Tier magst du am liebsten?“ / Kreuze an, was am häufigsten gewählt wurde. _(Bild: Balkendiagramm „Lieblingstiere der 5b“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Katze 95, Pferd 20, Hase 70, Hamster 40)_
   - ☑ „Katze“
   - ☐ „Hase“
   - ☐ „Pferd“
-- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Ordne vom größten zum kleinsten Wert. / Kreuze die richtige Reihe an. _(Bild: saeulen)_
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Ordne vom größten zum kleinsten Wert. / Kreuze die richtige Reihe an. _(Bild: Säulendiagramm „Tiere auf dem Burghof“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Schafe 38, Ziegen 14, Kühe 16, Gänse 32)_
   - ☐ Schafe, Gänse, Ziegen, Kühe
   - ☐ Ziegen, Kühe, Gänse, Schafe
   - ☑ Schafe, Gänse, Kühe, Ziegen
-- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welche Farbe magst du am liebsten?“ / Berechne, wie viele Kinder mehr „Lila“ als „Rot“ gewählt haben. _(Bild: saeulen)_ Lösung: **24**. Typische Fehler: 52 (unterschied-addiert).
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welche Farbe magst du am liebsten?“ / Berechne, wie viele Kinder mehr „Lila“ als „Rot“ gewählt haben. _(Bild: Balkendiagramm „Lieblingsfarben der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Rot 14, Blau 32, Gelb 22, Lila 38)_ Lösung: **24**. Typische Fehler: 52 (unterschied-addiert).
 - `05` AFB II · _Modellieren_ · Bei der Umfrage „Lieblingstiere“ wurden Jungen und Mädchen getrennt gezählt. / Vergleiche. _(Tabelle: Tier | Jungen | Mädchen / Hund | 6 | 7 / Hase | 4 | 2 / Hamster | 8 | 6)_
   - a) Berechne, wie viele Kinder „Hund“ gewählt haben. **13 Kinder**. Typische Fehler: 6 (sach-schritt-vergessen).
   - b) Berechne, wie viele Jungen mehr als Mädchen „Hamster“ gewählt haben. **2 Kinder**. Typische Fehler: 14 (unterschied-addiert).
-- `06` AFB III · _Argumentieren (+ Modellieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Elif sagt: „Bei ‚Apfel‘ sind es doppelt so viele Kinder wie bei ‚Erdbeere‘.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Elif sagt: „Bei ‚Apfel‘ sind es doppelt so viele Kinder wie bei ‚Erdbeere‘.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 30, Linien alle 2, beschriftet alle 10; Apfel 8, Erdbeere 6, Kirsche 30)_
   - ☐ Stimmt: Die Säule ist höher.
   - ☑ Falsch: 2 · 6 = 12, es sind aber 8.
   - ☐ Das sieht man nicht.
@@ -660,8 +660,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleine
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleineren vom größeren ab. *Lösungsschritt:* Die Werte sind 200 und 70.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. _(Bild: saeulen)_ Lösung: **130**. Typische Fehler: 270 (unterschied-addiert).
-- `02` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Kreuze die richtige Rangfolge vom größten zum kleinsten Wert an. _(Bild: saeulen)_
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Di 90, Mi 70, Do 200, Fr 150)_ Lösung: **130**. Typische Fehler: 270 (unterschied-addiert).
+- `02` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Kreuze die richtige Rangfolge vom größten zum kleinsten Wert an. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 500, Linien alle 25, beschriftet alle 100; Mo 475, Di 175, Mi 150, Do 250, Fr 350)_
   - ☐ Freitag, Montag, Donnerstag, Dienstag, Mittwoch
   - ☐ Montag, Freitag, Donnerstag, Mittwoch, Dienstag
   - ☐ Mittwoch, Dienstag, Donnerstag, Freitag, Montag
@@ -671,7 +671,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleine
   - b) Berechne, wie viele Jungen mehr als Mädchen „Grün“ gewählt haben. **1 Kinder**. Typische Fehler: 27 (unterschied-addiert).
   - c) Berechne, wie viele Mädchen befragt wurden. **32 Kinder**. Typische Fehler: 63 (sach-unnoetige-angabe).
 - `04` AFB I · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. _(Bild: Bilddiagramm „Besucher im Museum“, ein Bild (kind) = 20 Besucher; Mo 100, Di 110, Mi 40, Do 80)_ Lösung: **70**. Typische Fehler: 150 (unterschied-addiert).
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, um wie viele Besucher der größte Wert vor dem zweitgrößten liegt. _(Bild: saeulen)_ Lösung: **20**. Typische Fehler: 260 (extrem-verwechselt).
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Berechne, um wie viele Besucher der größte Wert vor dem zweitgrößten liegt. _(Bild: Balkendiagramm „Besucher im Freibad“; Achse 0 bis 400, Linien alle 20, beschriftet alle 100; Mi 240, Do 340, Fr 360, Sa 100)_ Lösung: **20**. Typische Fehler: 260 (extrem-verwechselt).
 - `06` AFB III · _Modellieren_ · In der 5a mögen 11 von 22 Kindern „Auto“ am liebsten. / In der 5b sind es 15 von 30 Kindern. / Finn sagt: „In der 5b ist ‚Auto‘ beliebter.“ / Beurteile die Aussage.
   - ☐ Die 5a, denn die Klasse ist kleiner.
   - ☐ Die 5b, denn 15 ist mehr als 11.
@@ -682,18 +682,18 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleine
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies beide Werte ab. Ziehe den kleineren vom größeren ab.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. _(Bild: saeulen)_ Lösung: **1400**. Typische Fehler: 2600 (unterschied-addiert).
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Berechne, um wie viele Besucher sich der größte und der kleinste Wert unterscheiden. _(Bild: Balkendiagramm „Besucher im Zoo“; Achse 0 bis 2000, Linien alle 100, beschriftet alle 500; Mi 1200, Do 600, Fr 2000, Sa 1500)_ Lösung: **1400**. Typische Fehler: 2600 (unterschied-addiert).
 - `02` AFB II · _Modellieren_ · Bei der Umfrage „Lieblingseis“ wurden Jungen und Mädchen getrennt gezählt. / Vergleiche. _(Tabelle: Eissorte | Jungen | Mädchen / Vanille | 14 | 7 / Schoko | 9 | 11 / Erdbeere | 4 | 10 / Zitrone | 10 | 4)_
   - a) Berechne, wie viele Kinder „Zitrone“ gewählt haben. **14 Kinder**. Typische Fehler: 10 (sach-schritt-vergessen).
   - b) Berechne, wie viele Mädchen mehr als Jungen „Erdbeere“ gewählt haben. **6 Kinder**. Typische Fehler: 14 (unterschied-addiert).
   - c) Berechne, wie viele Mädchen befragt wurden. **32 Kinder**. Typische Fehler: 69 (sach-unnoetige-angabe).
-- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher auf der Burg. / Berechne, wie viele Besucher am Samstag und Sonntag zusammen mehr als am Montag und Dienstag zusammen kamen. _(Bild: saeulen)_ Lösung: **600**. Typische Fehler: 2900 (sach-schritt-vergessen), 5200 (sach-falsche-rechnung).
+- `03` AFB II · _Modellieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher auf der Burg. / Berechne, wie viele Besucher am Samstag und Sonntag zusammen mehr als am Montag und Dienstag zusammen kamen. _(Bild: Säulendiagramm „Besucher auf der Burg“; Achse 0 bis 2000, Linien alle 100, beschriftet alle 500; Mo 1900, Di 400, Sa 1100, So 1800)_ Lösung: **600**. Typische Fehler: 2900 (sach-schritt-vergessen), 5200 (sach-falsche-rechnung).
 - `04` AFB III · _Modellieren_ · In der 5a mögen 9 von 27 Kindern „Hamster“ am liebsten. / In der 5b sind es 12 von 24 Kindern. / Kreuze an, in welcher Klasse „Hamster“ beliebter ist.
   - ☐ Das kann man nicht vergleichen.
   - ☑ In der 5b: Dort ist es die Hälfte der Klasse, in der 5a nur ein Drittel.
   - ☐ In beiden gleich.
   - ☐ In der 5b, denn 12 ist mehr als 9.
-- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Kreuze an, welcher Wert in der Rangfolge genau in der Mitte steht. _(Bild: saeulen)_
+- `05` AFB II · _Modellieren (+ Kommunizieren)_ · Der Kundschafter notiert für den König die Apfelernte der Höfe. / Kreuze an, welcher Wert in der Rangfolge genau in der Mitte steht. _(Bild: Balkendiagramm „Apfelernte im Königreich“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Eichenhof 500, Mühlhof 550, Steinhof 750, Rosenhof 1200, Talhof 1000)_
   - ☐ Talhof
   - ☑ Steinhof
   - ☐ Rosenhof
@@ -711,22 +711,22 @@ Baut auf: 5.1.4-V1 (Ich kann Daten vergleichen: Unterschiede, größter und klei
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die höchsten Säulen. *Beispiel:* Säulen 6 und 4: 6 ist mehr als 4. *Lösungsschritt:* Lies die Werte ab: „Hund“ 20.
 
-- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Noah sagt: / „‚Hund‘ wurde am häufigsten gewählt.“ / Prüfe das. _(Bild: saeulen)_
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Noah sagt: / „‚Hund‘ wurde am häufigsten gewählt.“ / Prüfe das. _(Bild: Säulendiagramm „Lieblingstiere der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Hund 20, Pferd 18, Hamster 16)_
   - ☐ Falsch. / Im Diagramm: Hund 20.
   - ☑ Stimmt. / Im Diagramm: Hund 20.
-- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welchen Sport machst du am liebsten?“ / Lena sagt: / „Bei ‚Schwimmen‘ sind es mehr Kinder als bei ‚Fußball‘.“ / Prüfe das. _(Bild: saeulen)_
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welchen Sport machst du am liebsten?“ / Lena sagt: / „Bei ‚Schwimmen‘ sind es mehr Kinder als bei ‚Fußball‘.“ / Prüfe das. _(Bild: Säulendiagramm „Lieblingssport der 5b“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Fußball 16, Schwimmen 10, Tanzen 14)_
   - ☑ Falsch. / Im Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.
   - ☐ Stimmt. / Im Diagramm: Schwimmen 10, Fußball 16, Tanzen 14.
-- `03` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Mara sagt: / „Bei ‚Erdbeere‘ sind es 9 Kinder.“ / Prüfe das. _(Bild: saeulen)_
+- `03` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Mara sagt: / „Bei ‚Erdbeere‘ sind es 9 Kinder.“ / Prüfe das. _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Apfel 6, Erdbeere 9, Kirsche 1)_
   - ☐ Falsch. / Im Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.
   - ☑ Stimmt. / Im Diagramm: Erdbeere 9, Kirsche 1, Apfel 6.
-- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Mia sagt: / „Bei den Schafen sind es mehr Tiere als bei den Ziegen.“ / Prüfe das. _(Bild: saeulen)_
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Mia sagt: / „Bei den Schafen sind es mehr Tiere als bei den Ziegen.“ / Prüfe das. _(Bild: Balkendiagramm „Tiere auf dem Burghof“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Schafe 1, Ziegen 10, Hühner 2)_
   - ☐ Stimmt. / Im Diagramm: Schafe 1, Ziegen 10, Hühner 2.
   - ☑ Falsch. / Im Diagramm: Schafe 1, Ziegen 10, Hühner 2.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Wie kommst du zur Schule?“ / Ali sagt: / „Bei ‚Roller‘ und bei ‚zu Fuß‘ sind es zusammen mehr Kinder als bei ‚Fahrrad‘.“ / Prüfe das. _(Bild: saeulen)_
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Wie kommst du zur Schule?“ / Ali sagt: / „Bei ‚Roller‘ und bei ‚zu Fuß‘ sind es zusammen mehr Kinder als bei ‚Fahrrad‘.“ / Prüfe das. _(Bild: Säulendiagramm „Schulweg der 5a“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; zu Fuß 3, Fahrrad 5, Roller 9)_
   - ☐ Falsch. / Im Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.
   - ☑ Stimmt. / Im Diagramm: Roller 9, zu Fuß 3, Fahrrad 5.
-- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welchen Sport machst du am liebsten?“ / Elif sagt: / „‚Tanzen‘ wurde am häufigsten gewählt.“ / Prüfe das. _(Bild: saeulen)_
+- `06` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welchen Sport machst du am liebsten?“ / Elif sagt: / „‚Tanzen‘ wurde am häufigsten gewählt.“ / Prüfe das. _(Bild: Balkendiagramm „Lieblingssport der 5c“; Achse 0 bis 20, Linien alle 2, beschriftet alle 2; Fußball 18, Turnen 12, Tanzen 16)_
   - ☑ Falsch. / Im Diagramm: Tanzen 16.
   - ☐ Stimmt. / Im Diagramm: Tanzen 16.
 
@@ -734,22 +734,22 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die höchsten Säulen. *Be
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Beispiel:* Säulen 6 und 4: 6 ist mehr als 4. *Lösungsschritt:* Lies die Werte ab: „Banane“ 40, „Kirsche“ 26, „Traube“ 28.
 
-- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Sara sagt: / „Bei ‚Banane‘ sind es mehr Kinder als bei ‚Kirsche‘.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Sara sagt: / „Bei ‚Banane‘ sind es mehr Kinder als bei ‚Kirsche‘.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 6, Banane 40, Kirsche 26, Traube 28)_
   - ☑ Stimmt. / Im Diagramm: Banane 40, Kirsche 26, Traube 28.
   - ☐ Falsch. / Im Diagramm: Banane 40, Kirsche 26, Traube 28.
-- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Lena sagt: / „Bei ‚Erdbeere‘ sind es 40 Kinder.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welche Eissorte isst du am liebsten?“ / Lena sagt: / „Bei ‚Erdbeere‘ sind es 40 Kinder.“ / Beurteile die Aussage. _(Bild: Balkendiagramm „Lieblingseis der 5c“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Vanille 12, Schoko 38, Erdbeere 40, Zitrone 20)_
   - ☑ Stimmt. / Im Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.
   - ☐ Falsch. / Im Diagramm: Erdbeere 40, Zitrone 20, Schoko 38.
-- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Emre sagt: / „Bei ‚Hund‘ und bei ‚Pferd‘ sind es zusammen mehr Kinder als bei ‚Hamster‘.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5c wurden gefragt: „Welches Tier magst du am liebsten?“ / Emre sagt: / „Bei ‚Hund‘ und bei ‚Pferd‘ sind es zusammen mehr Kinder als bei ‚Hamster‘.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Lieblingstiere der 5c“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Hund 65, Katze 35, Pferd 40, Hamster 95)_
   - ☐ Falsch. / Im Diagramm: Hund 65, Pferd 40, Hamster 95.
   - ☑ Stimmt. / Im Diagramm: Hund 65, Pferd 40, Hamster 95.
-- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Lena sagt: / „Bei ‚Traube‘ und bei ‚Erdbeere‘ sind es gleich viele Kinder.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5a wurden gefragt: „Welches Obst isst du am liebsten?“ / Lena sagt: / „Bei ‚Traube‘ und bei ‚Erdbeere‘ sind es gleich viele Kinder.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Lieblingsobst der 5a“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 34, Erdbeere 36, Kirsche 6, Traube 36)_
   - ☑ Stimmt. / Im Diagramm: Traube 36, Erdbeere 36, Apfel 34.
   - ☐ Falsch. / Im Diagramm: Traube 36, Erdbeere 36, Apfel 34.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Ole sagt: / „Bei den Gänsen sind es doppelt so viele Tiere wie bei den Kühen.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Der Kundschafter zählt die Tiere auf dem Burghof. / Ole sagt: / „Bei den Gänsen sind es doppelt so viele Tiere wie bei den Kühen.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Tiere auf dem Burghof“; Achse 0 bis 100, Linien alle 5, beschriftet alle 20; Schafe 95, Hühner 25, Kühe 10, Gänse 60)_
   - ☑ Falsch. / Im Diagramm: Gänse 60, Kühe 10, Schafe 95.
   - ☐ Stimmt. / Im Diagramm: Gänse 60, Kühe 10, Schafe 95.
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze die richtige Aussage an. _(Bild: saeulen)_
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Die Kinder der 5b wurden gefragt: „Welches Obst isst du am liebsten?“ / Kreuze die richtige Aussage an. _(Bild: Säulendiagramm „Lieblingsobst der 5b“; Achse 0 bis 40, Linien alle 2, beschriftet alle 10; Apfel 8, Banane 16, Erdbeere 36, Traube 18)_
   - ☐ Bei „Apfel“ sind es doppelt so viele Kinder wie bei „Banane“.
   - ☑ „Erdbeere“ wurde am häufigsten gewählt.
   - ☐ „Apfel“ wurde am häufigsten gewählt.
@@ -761,21 +761,21 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Lösung
 - `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Jonas sagt: / „Am Samstag sind es mehr Besucher als am Mittwoch.“ / Beurteile die Aussage. _(Bild: Bilddiagramm „Besucher im Zoo“, ein Bild (kind) = 10 Besucher; Mi 30, Do 55, Fr 70, Sa 75)_
   - ☐ Falsch. Im Diagramm: Sa 75, Mi 30, Do 55.
   - ☑ Stimmt. Im Diagramm: Sa 75, Mi 30, Do 55.
-- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Mara sagt: / „Am Dienstag sind es doppelt so viele Besucher wie am Mittwoch.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Mara sagt: / „Am Dienstag sind es doppelt so viele Besucher wie am Mittwoch.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Di 80, Mi 170, Do 180, Fr 200)_
   - ☑ Falsch. Im Diagramm: Di 80, Mi 170, Do 180.
   - ☐ Stimmt. Im Diagramm: Di 80, Mi 170, Do 180.
-- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Kreuze die richtige Aussage an. _(Bild: saeulen)_
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Kreuze die richtige Aussage an. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Mo 190, Di 140, Mi 150, Do 160)_
   - ☐ Am Mittwoch sind es doppelt so viele Besucher wie am Dienstag.
   - ☑ Am Mittwoch und am Donnerstag sind es zusammen mehr Besucher als am Montag.
   - ☐ Am Montag sind es doppelt so viele Besucher wie am Donnerstag.
   - ☐ Am Donnerstag sind es die meisten Besucher.
-- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Montag sind es 160 Besucher.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `04` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Montag sind es 160 Besucher.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 400, Linien alle 20, beschriftet alle 100; Mo 160, Di 360, Mi 200, Do 80)_
   - ☐ Falsch. Im Diagramm: Mo 160, Di 360, Do 80.
   - ☑ Stimmt. Im Diagramm: Mo 160, Di 360, Do 80.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Mittwoch sind es mehr als die Hälfte aller Besucher.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Mia sagt: / „Am Mittwoch sind es mehr als die Hälfte aller Besucher.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 0 bis 200, Linien alle 10, beschriftet alle 50; Mo 20, Di 140, Mi 160, Do 200)_
   - ☑ Falsch. Im Diagramm: Mi 160, Mo 20, Di 140.
   - ☐ Stimmt. Im Diagramm: Mi 160, Mo 20, Di 140.
-- `06` AFB III · _Argumentieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Tom sagt: „Am Sonntag kamen mehr als doppelt so viele Besucher wie am Freitag.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Museum“, Achse beginnt bei 100 (bis 220): Fr 110, Sa 130, So 200)_
+- `06` AFB III · _Argumentieren (+ Modellieren)_ · Das Diagramm zeigt die Besucher im Museum. / Tom sagt: „Am Sonntag kamen mehr als doppelt so viele Besucher wie am Freitag.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 100 bis 220, Linien alle 10, beschriftet alle 40; Fr 110, Sa 130, So 200)_
   - ☐ Das kann man nicht ablesen.
   - ☑ Falsch: Die Achse beginnt bei 100. Es waren 200 und 110 Besucher, und 2 · 110 = 220.
   - ☐ Stimmt: 200 ist mehr als 110.
@@ -785,28 +785,28 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche die beiden Werte. *Lösung
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne die beiden Werte zusammen.
 
-- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Tom sagt: / „Am Donnerstag und am Sonntag sind es zusammen mehr Besucher als am Freitag.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `01` AFB I · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Tom sagt: / „Am Donnerstag und am Sonntag sind es zusammen mehr Besucher als am Freitag.“ / Beurteile die Aussage. _(Bild: Balkendiagramm „Besucher im Freibad“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Do 1050, Fr 850, Sa 1150, So 700)_
   - ☑ Stimmt. Im Diagramm: Do 1050, So 700, Fr 850.
   - ☐ Falsch. Im Diagramm: Do 1050, So 700, Fr 850.
-- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Emre sagt: / „Am Dienstag sind es mehr als die Hälfte aller Besucher.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `02` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Zoo. / Emre sagt: / „Am Dienstag sind es mehr als die Hälfte aller Besucher.“ / Beurteile die Aussage. _(Bild: Säulendiagramm „Besucher im Zoo“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; Mo 550, Di 650, Mi 500, Do 1000)_
   - ☐ Stimmt. Im Diagramm: Di 650, Do 1000, Mi 500.
   - ☑ Falsch. Im Diagramm: Di 650, Do 1000, Mi 500.
-- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Bücherei zählt die ausgeliehenen Bücher der Klassen. / Kreuze die richtige Aussage an. _(Bild: saeulen)_
+- `03` AFB II · _Argumentieren (+ Kommunizieren)_ · Die Bücherei zählt die ausgeliehenen Bücher der Klassen. / Kreuze die richtige Aussage an. _(Bild: Säulendiagramm „Ausgeliehene Bücher im Schuljahr“; Achse 0 bis 1000, Linien alle 50, beschriftet alle 250; 5a 900, 5c 200, 5d 650, 5e 300)_
   - ☑ Bei der 5a und bei der 5d sind es zusammen mehr Bücher als bei der 5e.
   - ☐ Bei der 5c sind es mehr Bücher als bei der 5d.
   - ☐ Bei der 5e sind es die meisten Bücher.
   - ☐ Bei der 5a sind es doppelt so viele Bücher wie bei der 5c.
   - ☐ Bei der 5d sind es doppelt so viele Bücher wie bei der 5e.
-- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Die Säule für Mittwoch sieht mehr als dreimal so hoch aus wie die für Donnerstag. / Kreuze an, was an diesem Diagramm irreführend ist. _(Bild: Säulendiagramm „Besucher im Freibad“, Achse beginnt bei 400 (bis 640): Mi 520, Do 420, Fr 500)_
+- `04` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Freibad. / Die Säule für Mittwoch sieht mehr als dreimal so hoch aus wie die für Donnerstag. / Kreuze an, was an diesem Diagramm irreführend ist. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 400 bis 640, Linien alle 20, beschriftet alle 80; Mi 520, Do 420, Fr 500)_
   - ☐ Die Einheit fehlt.
   - ☑ Die Achse beginnt nicht bei 0.
   - ☐ Der Titel fehlt.
   - ☐ Eine Säule fehlt.
   - ☐ Nichts, das Diagramm ist in Ordnung.
-- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher auf der Burg. / Tom sagt: / „Am Freitag sind es doppelt so viele Besucher wie am Mittwoch.“ / Beurteile die Aussage. _(Bild: saeulen)_
+- `05` AFB II · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher auf der Burg. / Tom sagt: / „Am Freitag sind es doppelt so viele Besucher wie am Mittwoch.“ / Beurteile die Aussage. _(Bild: Balkendiagramm „Besucher auf der Burg“; Achse 0 bis 1200, Linien alle 50, beschriftet alle 200; Di 350, Mi 600, Do 1100, Fr 1200)_
   - ☑ Stimmt. Im Diagramm: Fr 1200, Mi 600, Di 350.
   - ☐ Falsch. Im Diagramm: Fr 1200, Mi 600, Di 350.
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Die Säule für Samstag sieht viel höher aus als die für Freitag. / Berechne, wie viele Besucher am Samstag wirklich mehr kamen. _(Bild: Säulendiagramm „Besucher im Museum“, Achse beginnt bei 400 (bis 640): Fr 460, Sa 600, So 500)_ Lösung: **140**. Typische Fehler: 200 (achse-abgeschnitten).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Das Diagramm zeigt die Besucher im Museum. / Die Säule für Samstag sieht viel höher aus als die für Freitag. / Berechne, wie viele Besucher am Samstag wirklich mehr kamen. _(Bild: Säulendiagramm „Besucher im Museum“; Achse 400 bis 640, Linien alle 20, beschriftet alle 80; Fr 460, Sa 600, So 500)_ Lösung: **140**. Typische Fehler: 200 (achse-abgeschnitten).
 
 ## 5.1.5-U1: Ich kann eine Umfrage planen und auswerten.
 
@@ -824,7 +824,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welche
   - ☐ Wie heißt du?
 - `02` AFB I · _Modellieren (+ Kommunizieren)_ · Sara fragt die Kinder: / „Welches Tier magst du am liebsten?“ / Mache für jede Antwort einen Strich. _(Antwortkärtchen: Hund, Hase, Hund, Katze, Hund, Hund, Hase, Katze, Hund, Katze, Hund)_ _(Strichliste anlegen, der fünfte Strich wird von selbst quer gesetzt)_ Lösung: Hund **6**, Katze **3**, Hase **2**
 - `03` AFB I · _Modellieren_ · Mia hat die Kinder gefragt: / „Welches Obst isst du am liebsten?“ / Berechne, wie viele Kinder „Banane“ gesagt haben. _(Antwortkärtchen: Traube, Kirsche, Kirsche, Traube, Traube, Banane, Banane, Kirsche, Kirsche, Kirsche)_ Lösung: **2**. Typische Fehler: 3 (liste-verzaehlt).
-- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Finn hat gefragt: / „Welche Farbe magst du am liebsten?“ / Kreuze an, welche Antwort am häufigsten kam. _(Bild: saeulen)_
+- `04` AFB I · _Modellieren (+ Kommunizieren)_ · Finn hat gefragt: / „Welche Farbe magst du am liebsten?“ / Kreuze an, welche Antwort am häufigsten kam. _(Bild: Säulendiagramm „Lieblingsfarben“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Rot 2, Grün 5, Lila 7)_
   - ☑ „Lila“
   - ☐ „Grün“
   - ☐ „Rot“
@@ -832,7 +832,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welche
   - ☑ Es fehlen 2 Antworten.
   - ☐ Es sind 2 Striche zu viel.
   - ☐ Alles ist richtig.
-- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Lena hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage sie gestellt hat. _(Bild: saeulen)_
+- `06` AFB I · _Modellieren (+ Kommunizieren)_ · Lena hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage sie gestellt hat. _(Bild: Säulendiagramm „Ergebnis der Umfrage“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Schoko 9, Erdbeere 7, Nuss 5)_
   - ☐ Wie spät ist es?
   - ☑ Welche Eissorte isst du am liebsten?
   - ☐ Welches Obst isst du am liebsten?
@@ -841,7 +841,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welche
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welcher Frage passen sie? *Beispiel:* Antworten „Rot“ und „Blau“ passen zur Frage nach der Lieblingsfarbe. *Lösungsschritt:* Die Antworten sind „Vanille“, „Schoko“, „Nuss“.
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Ali hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage er gestellt hat. _(Bild: saeulen)_
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Ali hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage er gestellt hat. _(Bild: Säulendiagramm „Ergebnis der Umfrage“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Vanille 8, Schoko 5, Nuss 9)_
   - ☐ Wie alt bist du?
   - ☐ Welches Tier magst du am liebsten?
   - ☑ Welche Eissorte isst du am liebsten?
@@ -909,7 +909,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welche
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Schau dir die Antworten an. Zu welcher Frage passen sie?
 
-- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Lena hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage sie gestellt hat. _(Bild: saeulen)_
+- `01` AFB I · _Modellieren (+ Kommunizieren)_ · Lena hat eine Umfrage gemacht. / Das ist das Diagramm dazu. / Kreuze an, welche Frage sie gestellt hat. _(Bild: Säulendiagramm „Ergebnis der Umfrage“; Achse 0 bis 10, Linien alle 1, beschriftet alle 1; Turnen 2, Tanzen 7, Reiten 6)_
   - ☐ Wie alt bist du?
   - ☑ Welchen Sport machst du am liebsten?
   - ☐ Was hast du gestern gemacht?
@@ -11023,6 +11023,26 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `teilbar-regel-verwechselt` | Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme. | Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe. | Du nimmst jetzt für jeden Teiler die passende Regel. |
 | `kgv-produkt` | Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen. | Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf. | Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt. |
 | `eins-ist-primzahl` | Hält 1 für eine Primzahl. | Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler. | Du weißt jetzt: 1 ist keine Primzahl. |
+| `potenz-vorzeichen` | Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis. | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9. | Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus. |
+| `hochzahl-negativ-minus` | Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000). | Eine negative Hochzahl heißt: durch 10 teilen. 10⁻³ = 1 : 1000 = 0,001. Die Zahl bleibt positiv. | Du weißt jetzt: Eine negative Hochzahl bei 10 macht die Zahl klein und nicht negativ. |
+| `wissenschaftlich-vorzahl` | Schreibt in der wissenschaftlichen Schreibweise eine Vorzahl, die nicht zwischen 1 und 10 liegt (32 · 10⁴ statt 3,2 · 10⁵). | Vor der Zehnerpotenz steht genau eine Ziffer vor dem Komma, und sie ist nicht 0. Verschiebe das Komma und passe die Hochzahl an. | Du schreibst vor die Zehnerpotenz jetzt eine Zahl von 1 bis unter 10. |
+| `vorsatz-verwechselt` | Verwechselt die Vorsätze Kilo, Mega, Giga, Milli, Mikro und Nano oder ihre Zehnerpotenzen. | Kilo ist 10³, Mega 10⁶, Giga 10⁹. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹. | Du hältst Kilo, Mega, Milli und Mikro jetzt auseinander. |
+| `wurzel-halbiert` | Teilt die Zahl unter der Wurzel durch 2, statt die Wurzel zu ziehen (√16 = 8). | Die Wurzel ist die Zahl, die mit sich selbst malgenommen die Zahl ergibt. 8 · 8 = 64, aber 4 · 4 = 16. | Du weißt jetzt: Die Wurzel aus 16 ist 4 und nicht die Hälfte 8. |
+| `wurzel-quadriert` | Quadriert die Zahl, statt die Wurzel zu ziehen, oder verwechselt Wurzel und Quadrat. | Wurzelziehen macht das Quadrieren rückgängig. Suche die Zahl, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt. | Du ziehst jetzt die Wurzel und quadrierst nicht. |
+| `wurzel-komma` | Setzt beim Wurzelziehen aus einer Dezimalzahl das Komma falsch (√0,49 = 0,07, √0,9 = 0,3). | Mache die Probe: 0,07 · 0,07 = 0,0049. Das Ergebnis hat doppelt so viele Nachkommastellen wie die Wurzel. | Du prüfst die Wurzel aus einer Dezimalzahl jetzt mit dem Quadrat. |
+| `wurzel-bruch-halb` | Zieht bei einem Bruch die Wurzel nur aus dem Zähler oder nur aus dem Nenner. | Ziehe die Wurzel aus dem Zähler und aus dem Nenner: √(9⁄16) = 3⁄4, denn 3⁄4 · 3⁄4 = 9⁄16. | Du ziehst die Wurzel jetzt aus Zähler und Nenner. |
+| `wurzel-negativ` | Gibt als Quadratwurzel eine negative Zahl an oder zieht die Wurzel aus einer negativen Zahl (√(−9) = −3). | Die Quadratwurzel ist nie negativ. Aus einer negativen Zahl gibt es keine Quadratwurzel, denn jede Zahl mal sich selbst ist positiv oder 0. | Du weißt jetzt: Die Wurzel ist nie negativ, und aus einer negativen Zahl gibt es keine. |
+| `wurzel-summe` | Zieht die Wurzel aus einer Summe gliedweise oder fasst eine Summe von Wurzeln unter einer Wurzel zusammen (√9 + √16 = √25). | Für Plus gibt es kein Wurzelgesetz: √9 + √16 = 3 + 4 = 7, aber √25 = 5. | Du weißt jetzt: Bei Plus darfst du nicht unter eine Wurzel zusammenziehen. |
+| `wurzel-zwischen-falsch` | Grenzt eine Wurzel mit den Nachbarzahlen des Radikanden oder mit falschen Quadratzahlen ein. | Suche die Quadratzahlen direkt unter und über der Zahl. Die Wurzel liegt zwischen den Wurzeln dieser Quadratzahlen. | Du suchst jetzt die Quadratzahlen rechts und links von der Zahl. |
+| `heron-mittelwert-vergessen` | Nimmt beim Heron-Verfahren die Summe von Länge und Breite statt ihres Mittelwerts. | Die neue Länge liegt zwischen der alten Länge und der alten Breite. Teile ihre Summe durch 2. | Du teilst die Summe von Länge und Breite jetzt durch 2. |
+| `rational-verwechselt` | Hält abbrechende oder periodische Dezimalzahlen oder Wurzeln aus Quadratzahlen für irrational, oder Wurzeln aus anderen Zahlen für rational. | Rational ist jede Zahl, die du als Bruch schreiben kannst. Abbrechende und periodische Dezimalzahlen und √9 = 3 sind rational, √2 ist es nicht. | Du erkennst jetzt: Abbrechende und periodische Zahlen sind rational. |
+| `wurzel-mal-plus` | Addiert beim Multiplizieren oder Dividieren von Wurzeln die Radikanden (√2 · √8 = √10). | Unter der gemeinsamen Wurzel steht dieselbe Rechenart: √2 · √8 = √(2 · 8) = √16 = 4. | Du nimmst unter der Wurzel jetzt mal und rechnest nicht plus. |
+| `wurzel-radikand-addiert` | Addiert beim Zusammenfassen gleicher Wurzeln auch die Radikanden (3√2 + 4√2 = 7√4). | Fasse Wurzeln wie gleiche Gegenstände zusammen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2 sind 7 Wurzeln aus 2. | Du lässt beim Zusammenfassen die Zahl unter der Wurzel jetzt gleich. |
+| `wurzel-teilweise-quadrat` | Schreibt beim teilweisen Wurzelziehen die Quadratzahl selbst vor die Wurzel (√50 = 25√2). | Vor die Wurzel kommt die Wurzel der Quadratzahl: √50 = √(25 · 2) = √25 · √2 = 5√2. | Du ziehst beim teilweisen Wurzelziehen jetzt die Wurzel aus der Quadratzahl. |
+| `kubikwurzel-geteilt` | Teilt die Zahl durch 3, statt die Kubikwurzel zu ziehen (∛27 = 9). | Die Kubikwurzel ist die Zahl, die dreimal mit sich selbst malgenommen die Zahl ergibt: 3 · 3 · 3 = 27. | Du weißt jetzt: Die Kubikwurzel aus 27 ist 3 und nicht 27 : 3. |
+| `wurzelexponent-ignoriert` | Übersieht den Wurzelexponenten und zieht die Quadratwurzel oder verwechselt die Hochzahl (⁴√16 = 4). | Die kleine Zahl vor dem Wurzelzeichen sagt, wie oft die Lösung als Faktor vorkommt: ⁴√16 = 2, denn 2 · 2 · 2 · 2 = 16. | Du achtest jetzt auf die kleine Zahl vor dem Wurzelzeichen. |
+| `wurzel-nicht-fertig` | Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18). | Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken. | Du suchst jetzt die größte Quadratzahl als Faktor. |
+| `wurzel-teilweise-rest` | Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10). | Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5. | Du teilst beim Zerlegen jetzt durch die Quadratzahl. |
 | `verhaeltnis-als-anteil` | Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5. | Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen. | Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben

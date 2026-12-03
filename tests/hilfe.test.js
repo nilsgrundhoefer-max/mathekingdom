@@ -6,7 +6,7 @@ import * as L from '../src/schueler/logik.js';
 import * as A from '../src/lehrer/auswertung.js';
 
 const lade = (k) => JSON.parse(readFileSync(new URL(`../aufgabenpool/klasse-${k}.json`, import.meta.url), 'utf8'));
-const pools = [5, 6, 7, 8].map(lade);
+const pools = [5, 6, 7, 8, 9].map(lade);
 const pool = pools[0], index = L.indexiere(pool);
 const GESTERN = '2026-11-26T09:00:00Z', HEUTE = '2026-11-27T09:00:00Z', SPAETER = '2026-11-27T09:30:00Z';
 const neu = (code = '5A-K4M2') => L.neuerSpeicherstand(code, '5a', '2026-11-19T10:00:00Z');

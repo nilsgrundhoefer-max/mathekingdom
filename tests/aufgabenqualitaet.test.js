@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { beispielVerraet } from '../tools/werkzeug.mjs';
 
 const lies = (n) => JSON.parse(readFileSync(new URL(`../aufgabenpool/klasse-${n}.json`, import.meta.url), 'utf8'));
-const pools = [5, 6, 7, 8].map(lies);
+const pools = [5, 6, 7, 8, 9].map(lies);
 const aufgaben = pools.flatMap((p) => p.aufgaben);
 
 // Alle Texte einer Aufgabe, die ein Kind lesen kann (ohne Bilddaten und Nachweise).

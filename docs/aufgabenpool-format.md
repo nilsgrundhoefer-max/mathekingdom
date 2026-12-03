@@ -502,3 +502,39 @@ Nachweise in 8.7 (`tools/pruefe-daten.mjs`): Gleichungen als Text, `kenngroesse`
 | `ordnung`, `rang` | Die richtige Reihenfolge der Kärtchen und der Wert auf einem Platz der Rangliste. |
 
 Sprachregeln, die die Prüfung erzwingt: kein „Schaubild“, „Kennwert“, „Median“ oder „Durchschnitt“; „Modalwert“ ab G, „Quartilsabstand“ und „Klasse“ ab M, „Ausreißer“ nur auf E; höchstens 9 Werte auf F, 15 auf G, 20 auf M und 30 auf E; Heftaufgaben nur auf M und E.
+
+## Klasse 9 Kapitel 1: Potenzen. Wurzeln (ADR 0078)
+
+| Feld | Inhalt |
+|---|---|
+| `format: "term"`, `wurzel: true` | Die Term-Eingabe bekommt die Taste √. Die Lösung ist fertig vereinfacht (kein Quadratfaktor unter einer Wurzel). Ein gleichwertiger, aber nicht fertiger Term gibt `nachbessern: 'term-wurzel'`. |
+| Lücke `hoch` | Eine Lücke direkt hinter einer Zahl, deren Name mit `hoch` beginnt, steht klein oben als Hochzahl (`10{{hoch}}`). |
+| `knapp` | An einer Zahl- oder Lückenlösung beim Runden: Ein Wert genau `knapp` daneben (zum Beispiel `"0,01"`) ist „fast richtig“ und kostet keinen Versuch. |
+| Dezimalzahl | Höchstens sechs Nachkommastellen (vorher vier). |
+| Text | Wurzeln stehen als „√50“, „√(9⁄16)“, „∛27“, „⁴√16“; das Dashboard zeichnet den Strich über dem Radikanden und den Wurzelexponenten klein links oben. |
+| `bild.art: "rechtecke"` | `{ figuren: [{ b, h, raster?, oben?, links?, innen?, name? }] }`: Quadrate und Rechtecke nebeneinander; `b` und `h` sind Kästchen zum Zeichnen, die Texte stehen daran. |
+| `bild.art: "wurzelwuerfel"` | `{ teile?, kante?, volumen? }`: ein Würfel im Schrägbild, mit `teile` aus so vielen kleinen Würfeln je Kante (bis 6). |
+| `bild.art: "leiter"` | `{ von, bis, striche: [{ x, oben, unten }], marke?: { x, text } }`: Zahlenstrahl mit Quadratzahlen oben und ihren Wurzeln unten. |
+| `bild.art: "quadrattafel"` | `{ von, bis, hoch: 2 \| 3, markiert?, offen? }`: Tafel n und n² (oder n³), höchstens zwölf Spalten; offene Spalten zeigen „?“. |
+| `bild.art: "wurzelkarten"` | `{ gruppen: [{ anzahl, text }], zeichen? }`: Gruppen gleicher Karten mit einer Wurzel, dazwischen + oder −. |
+| `bild.art: "potenzreihe"` | `{ basis, bis, offen? }`: Stufe k zeigt basis^k Punkte (höchstens 64), darunter der Wert oder „?“. |
+
+Nachweise in 9.1 (`tools/pruefe-wurzeln9.mjs`, genau gerechnet mit `tools/wurzel9.mjs`): Gleichungen als Text (auch mit Wurzeln, Zehnerpotenzen und Einheiten mit Vorsatz), dazu:
+
+| Art | Bedeutung |
+|---|---|
+| `wert` | Die Lösung (Zahl, Term oder richtige Antwort) hat den Wert von `term`. |
+| `rechnung` | Jede Zeile in `zeilen` ist eine Gleichung, die mit den Lösungen der Lücken stimmt. |
+| `zwischen`, `quadratnachbarn`, `zwischenwahl` | Die Lücken sind die ganzen Zahlen direkt unter und über `term`, oder die Quadratzahlen darum. |
+| `ganz`, `naechste` | Eine Lösung ist ganzzahlig, oder die ganze Zahl, die am nächsten an `term` liegt. |
+| `runden` | Die Lösung ist `term` auf `stellen` Nachkommastellen gerundet. |
+| `heron` | Die Tabelle folgt dem Heron-Verfahren für die Wurzel aus `a`. |
+| `form` | Die Lücken `a` (Vorzahl) und `hoch` (Hochzahl) sind wissenschaftlich oder technisch. |
+| `urteil` | „Stimmt.“ ist genau dann richtig, wenn `von` = `behauptet`; sonst nennt die richtige Antwort den Wert von `von`. |
+| `aussagen`, `paare` | Jede angekreuzte Aussage stimmt, jede andere nicht; jedes Paar beim Zuordnen hat links und rechts denselben Wert. |
+| `extrem`, `gleichwertig` | Die größte oder kleinste Zahl; zwei Terme haben für alle positiven Werte denselben Wert. |
+| `rational`, `periodisch`, `abbrechend`, `periodebruch` | Rational oder irrational, die Art der Dezimalzahl und die periodische Dezimalzahl als Bruch. |
+| `quadratfaktor`, `fertig` | Die größte Quadratzahl als Faktor; der Term ist fertig vereinfacht. |
+| `frei` | Nur mit `grund`, wo sich nichts nachrechnen lässt. |
+
+Regeln, die die Prüfung in 9.1 erzwingt: auf F keine negativen Zahlen; Heftaufgaben nur auf M und E; Variablen unter der Wurzel und „wurzelfrei“ nur auf E, dort mit „Alle Variablen stehen für positive Zahlen.“; nie „Taschenrechner“; jede getippte Lösung erkennt das Dashboard als richtig.

@@ -23,14 +23,15 @@ const abbilden = (text, gross = false) => { const t = String(text ?? '')
 // Ein „/“ direkt hinter einer ganzen Zahl ist ein Bruchstrich (ADR 0068): „1/4x²“ wird zu „1⁄4x²“ und heißt ein Viertel mal x².
 // Überall sonst ist „/“ ein Geteiltzeichen („x/2“ wird zu „x:2“). Ein Bruchstrich, hinter dem keine Ziffer folgt, wird wieder zu „:“.
 export const saeubereTerm = (text, gross = false) => abbilden(String(text ?? '').replace(/(?<=(?<![\d,⁄\/])\d+)\/(?=\d|$)/g, '⁄'), gross)
-  .replace(gross ? /[^0-9a-zA-Z,+−·:()²³⁄ ]/g : /[^0-9a-z,+−·:()²³⁄ ]/g, '').replace(/(?<!(?<![\d,⁄])\d+)⁄|⁄(?=[^\d])/g, ':');
+  .replace(gross ? /[^0-9a-zA-Z,+−·:()²³⁄√ ]/g : /[^0-9a-z,+−·:()²³⁄√ ]/g, '').replace(/(?<!(?<![\d,⁄])\d+)⁄|⁄(?=[^\d])/g, ':');
 function zerlege(text, gross) {
   const t = abbilden(text, gross).replace(/[\s\u00a0\u202f]/g, '');
-  const zeichen = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-zA-Z]|[+−·:()²³]/g) ?? [];
+  const zeichen = t.match(/\d+⁄\d+|\d+(?:,\d+)?|[a-zA-Z]|[+−·:()²³√]/g) ?? [];
   return zeichen.join('') === t && zeichen.length ? zeichen : null;
 }
 const schaele = (r) => { if (r?.t !== 'mul' || !r.impl) return null; if (r.l.t === 'num') return [r.l, r.r]; const s = schaele(r.l); return s && [s[0], { t: 'mul', l: s[1], r: r.r, impl: true }]; };
-// Baum: num { z, n }, var { v }, pow { b, e }, neg { a }, kl { a } (Klammer), mul { l, r, impl }, div { l, r }, add { l, r }, sub { l, r }.
+// Baum: num { z, n }, var { v }, pow { b, e }, neg { a }, kl { a } (Klammer), mul { l, r, impl }, div { l, r }, add { l, r }, sub { l, r },
+// wurzel { a } (Klasse 9, ADR 0078): „√“ gilt für das Zeichen direkt dahinter, eine Zahl, eine Variable oder eine Klammer. √2x ist √2 · x.
 export function liesTerm(text, { gross = false } = {}) {
   const z = zerlege(text, gross);
   if (!z) return null;
@@ -41,6 +42,7 @@ export function liesTerm(text, { gross = false } = {}) {
     if (/^\d+⁄/.test(c ?? '')) { i++; const [o, u] = c.split('⁄').map(Number); return u ? { t: 'num', ...Q(o, u), bruch: true } : null; }
     if (/^\d/.test(c ?? '')) { i++; const [g, k = ''] = c.split(','); return { t: 'num', ...Q(Number(g + k), 10 ** k.length) }; }
     if (/^[a-zA-Z]$/.test(c ?? '')) { i++; return { t: 'var', v: c }; }
+    if (c === '√') { i++; const a = basis(); return a && { t: 'wurzel', a }; }
     return null;
   };
   const potenz = () => {
@@ -51,7 +53,7 @@ export function liesTerm(text, { gross = false } = {}) {
   // Nebeneinander geschrieben (3x, 2(x + 1), ab) bindet stärker als · und : (12ab : 4a ist (12ab) : (4a)).
   const neben = () => {
     let l = potenz();
-    while (l && (/^[a-zA-Z(]$/.test(z[i] ?? ''))) { const r = potenz(); if (!r) return null; l = { t: 'mul', l, r, impl: true }; }
+    while (l && (/^[a-zA-Z(√]$/.test(z[i] ?? ''))) { const r = potenz(); if (!r) return null; l = { t: 'mul', l, r, impl: true }; }
     // Eine Zahl direkt hinter einer Variable oder Klammer („x3“) ist kein Term.
     if (l && /^\d/.test(z[i] ?? '')) return null;
     return l;
@@ -91,7 +93,24 @@ export function liesTerm(text, { gross = false } = {}) {
 // ---------- Rechnen ----------
 // Polynom: Map von Schlüssel („a.b.b“, die Variablen eines Glieds in alphabetischer Folge, „“ für die Zahl) auf die Vorzahl als Bruch.
 const P = (paare) => { const m = new Map(); for (const [k, q] of paare) { const s = m.has(k) ? qPlus(m.get(k), q) : q; if (s.z === 0) m.delete(k); else m.set(k, s); } return m; };
-const pMal = (a, b) => P([...a].flatMap(([ka, qa]) => [...b].map(([kb, qb]) => [[...ka.split('.'), ...kb.split('.')].filter(Boolean).sort().join('.'), qMal(qa, qb)])));
+// Klasse 9 (ADR 0078): Eine Quadratwurzel aus einer Zahl ist ein eigener Faktor im Schlüssel („√2“). Mehrere Wurzeln in einem Glied werden
+// zu einer zusammengefasst, und Quadratfaktoren kommen vor die Wurzel: √2 · √6 = √12 = 2√3. So hat jeder Wert genau eine Schreibweise.
+const quadratfrei = (n) => { let vor = 1, rest = n; for (let k = 2; k * k <= rest; k++) while (rest % (k * k) === 0) { rest /= k * k; vor *= k; } return [vor, rest]; };
+const istWurzel = (f) => f.startsWith('√');
+function normiere(teile, q) {
+  const r = teile.filter(istWurzel).reduce((p, f) => p * Number(f.slice(1)), 1), [vor, rest] = quadratfrei(r);
+  return [[...teile.filter((f) => !istWurzel(f)), ...(rest > 1 ? [`√${rest}`] : [])].sort().join('.'), qMal(q, Q(vor))];
+}
+const pMal = (a, b) => P([...a].flatMap(([ka, qa]) => [...b].map(([kb, qb]) => normiere([...ka.split('.'), ...kb.split('.')].filter(Boolean), qMal(qa, qb)))));
+// Quadratwurzel aus einer Zahl z⁄n ≥ 0: √(z⁄n) = √(z · n) ⁄ n.
+function wurzelPoly(p) {
+  if (!p || [...p.keys()].some((k) => k !== '')) return null;
+  const q = p.get('') ?? Q(0);
+  if (q.z < 0) return null;
+  if (q.z === 0) return P([]);
+  const [k, f] = normiere([`√${q.z * q.n}`], Q(1, q.n));
+  return P([[k, f]]);
+}
 export function polynom(baum) {
   if (!baum) return null;
   switch (baum.t) {
@@ -102,11 +121,17 @@ export function polynom(baum) {
     case 'pow': { const b = polynom(baum.b); if (!b) return null; let p = b; for (let n = 1; n < baum.e; n++) p = pMal(p, b); return p; }
     case 'add': case 'sub': { const l = polynom(baum.l), r = polynom(baum.r); return l && r && P([...l, ...[...r].map(([k, q]) => [k, baum.t === 'sub' ? Q(-q.z, q.n) : q])]); }
     case 'mul': { const l = polynom(baum.l), r = polynom(baum.r); return l && r && pMal(l, r); }
+    case 'wurzel': return wurzelPoly(polynom(baum.a));
     case 'div': {
       // Geteilt wird nur durch ein einzelnes Glied (eine Zahl oder ein Produkt wie 4a), und es muss aufgehen.
-      const l = polynom(baum.l), r = polynom(baum.r);
+      // Klasse 9: Steht im Teiler eine Wurzel √t, wird mit √t erweitert (der Nenner wird wurzelfrei).
+      let l = polynom(baum.l), r = polynom(baum.r);
       if (!l || !r || r.size !== 1) return null;
-      const [[kr, qr]] = [...r], durch = kr.split('.').filter(Boolean), paare = [];
+      let [[kr, qr]] = [...r];
+      const wurzel = kr.split('.').find(istWurzel);
+      if (wurzel) { l = pMal(l, P([[wurzel, Q(1)]])); qr = qMal(qr, Q(Number(wurzel.slice(1)))); kr = kr.split('.').filter((f) => f !== wurzel).join('.'); }
+      if (qr.z === 0) return null;
+      const durch = kr.split('.').filter(Boolean), paare = [];
       for (const [k, q] of l) {
         const rest = k.split('.').filter(Boolean);
         for (const v of durch) { const j = rest.indexOf(v); if (j < 0) return null; rest.splice(j, 1); }
@@ -137,7 +162,7 @@ export function termWert(text, einsetzung = {}) {
   }
   return s;
 }
-export const variablenVon = (text) => [...new Set([...(polynom(liesTerm(text)) ?? new Map()).keys()].flatMap((k) => k.split('.').filter(Boolean)))].sort();
+export const variablenVon = (text) => [...new Set([...(polynom(liesTerm(text)) ?? new Map()).keys()].flatMap((k) => k.split('.').filter((f) => f && !istWurzel(f))))].sort();
 
 // ---------- Form ----------
 // Die Glieder einer Summe mit ihrem Vorzeichen. Ein Vorzeichen direkt nach einem Rechenzeichen („+ −2“) merkt sich `doppelt`.
@@ -157,12 +182,14 @@ function gliedMangel(baum, allein) {
     else if (b.t === 'div') { gruende.push('produkt'); sammle(b.l); sammle(b.r); }
     else if (b.t === 'neg') gruende.push('schreibweise');
     else if (b.t === 'pow') { if (b.b.t !== 'var') gruende.push(b.b.t === 'kl' ? 'klammer' : 'produkt'); else blaetter.push({ t: 'var', v: b.b.v }); }
+    // Klasse 9 (ADR 0078): Unter einer fertigen Wurzel steht eine natürliche Zahl ohne Quadratfaktor, also √2, √3, √5, √6 … und nicht √50 oder √49.
+    else if (b.t === 'wurzel') { const r = b.a.t === 'num' && b.a.n === 1 && b.a.z > 1 ? b.a.z : null; if (!r || quadratfrei(r)[0] !== 1) gruende.push('wurzel'); blaetter.push({ t: 'wurzel', v: `√${r}` }); }
     else blaetter.push(b);
   };
   sammle(baum);
-  for (const art of ['klammer', 'produkt', 'schreibweise']) if (gruende.includes(art)) return art;
+  for (const art of ['klammer', 'produkt', 'wurzel', 'schreibweise']) if (gruende.includes(art)) return art;
   const zahlen = blaetter.filter((b) => b.t === 'num'), vars = blaetter.filter((b) => b.t === 'var').map((b) => b.v);
-  if (zahlen.length > 1 || new Set(vars).size !== vars.length) return 'produkt';
+  if (zahlen.length > 1 || new Set(vars).size !== vars.length || blaetter.filter((b) => b.t === 'wurzel').length > 1) return 'produkt';
   if (zahlen.length && blaetter[0].t !== 'num') return 'schreibweise';
   if (zahlen.length && zahlen[0].z === 0 && !allein) return 'schreibweise';
   if (zahlen.length && vars.length && zahlen[0].z === zahlen[0].n) return 'schreibweise';
@@ -173,7 +200,7 @@ export function vereinfachtMangel(baum) {
   const g = glieder(baum), p = polynom(baum);
   if (!p) return 'klammer';
   const maengel = g.map((x) => gliedMangel(x.baum, g.length === 1));
-  for (const art of ['klammer', 'produkt']) if (maengel.includes(art)) return art;
+  for (const art of ['klammer', 'produkt', 'wurzel']) if (maengel.includes(art)) return art;
   if (g.length > Math.max(p.size, 1)) return 'zusammenfassen';
   if (maengel.includes('schreibweise') || g.some((x) => x.doppelt)) return 'schreibweise';
   return null;
@@ -303,6 +330,7 @@ export const NACHBESSERN_TERM = {
   'term-schreibweise': 'Fast richtig: Dein Term hat den richtigen Wert. Schreibe ihn noch kürzer: die Zahl vor die Variable, x statt 1x, − 2 statt + −2. Das kostet dich keinen Versuch.',
   'term-variable': 'In deinem Term steht ein Buchstabe, der nicht zur Formel gehört. Achte auf große und kleine Buchstaben. Das kostet dich keinen Versuch.',
   'term-ausklammern': 'Fast richtig: Dein Term hat den richtigen Wert. Klammere noch so weit wie möglich aus. Das kostet dich keinen Versuch.',
+  'term-wurzel': 'Fast richtig: Dein Term hat den richtigen Wert. Vereinfache noch die Wurzel: Unter der Wurzel darf keine Quadratzahl mehr als Faktor stecken. Das kostet dich keinen Versuch.',
 };
 
 // ---------- Schreiben ----------

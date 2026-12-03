@@ -70,9 +70,30 @@ export function mitIndex(text) {
   if (ende < text.length) teile.push(text.slice(ende));
   return teile.filter((t) => t !== '');
 }
+// Klasse 9 (ADR 0078): Eine Wurzel im Text („√50“, „√0,49“, „√(9⁄16)“, „∛27“, „⁵√32“) bekommt einen Strich über dem Radikanden,
+// wie im Heft. Der Radikand ist eine Zahl, ein Bruch, eine Variable oder eine Klammer; die Klammer wird durch den Strich ersetzt.
+// Die Hochzahl vor „√“ (oder ∛, ∜) ist der Wurzelexponent und steht klein links oben. In Auswahllisten und Zeichnungen bleibt sie Text.
+const WURZEL = /([⁰¹²³⁴⁵⁶⁷⁸⁹]*)([√∛∜])(\d+⁄\d+|\d+(?:,\d+)?|\([^()]*\)|[a-z])/g;
+const HOCHZIFFERN = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+export function mitWurzel(text) {
+  const teile = [];
+  let ende = 0;
+  for (const m of text.matchAll(WURZEL)) {
+    if (m.index > ende) teile.push(text.slice(ende, m.index));
+    const index = m[2] === '∛' ? '3' : m[2] === '∜' ? '4' : [...m[1]].map((c) => HOCHZIFFERN.indexOf(c)).join('');
+    const innen = m[3].startsWith('(') ? m[3].slice(1, -1) : m[3];
+    const w = h('span', { class: 'wurzel', role: 'img', 'aria-label': `${index ? `${index}-te ` : ''}Wurzel aus ${innen}` },
+      index && h('span', { class: 'wurzelindex' }, index), h('span', { class: 'wurzelzeichen' }, '√'), h('span', { class: 'radikand' }, innen));
+    teile.push(w);
+    ende = m.index + m[0].length;
+  }
+  if (ende < text.length) teile.push(text.slice(ende));
+  return teile;
+}
 function fuelle(el, kinder) {
   const stapeln = !(el instanceof SVGElement) && el.tagName !== 'OPTION';
   for (let k of kinder.flat(Infinity)) if (k != null && k !== false) {
+    if (stapeln && typeof k === 'string' && /[√∛∜]/.test(k) && k.match(WURZEL)) { for (const x of mitWurzel(k)) fuelle(el, [x]); continue; }
     if (!stapeln && typeof k === 'string' && k.includes('{') && k.includes('\u2044')) k = ohneTermbruch(k);
     if (!stapeln && typeof k === 'string' && k.includes('_')) { el.append(k.replace(INDEX, '$1$2')); continue; }
     const stuecke = stapeln && typeof k === 'string' && k.includes('\u2044') ? mitBruch(k) : [k];
