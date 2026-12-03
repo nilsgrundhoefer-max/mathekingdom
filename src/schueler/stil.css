@@ -931,6 +931,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .figurbild .kreis { fill: none; stroke: #2f4f7f; stroke-width: 2; }
 #mathekingdom .figurbild .kreis.hilfs { stroke: #6b7c93; stroke-dasharray: 6 5; }
 #mathekingdom .figurbild .gleichstrich { stroke: var(--nacht); stroke-width: 2; }
+#mathekingdom .figurbild .masslinie { stroke: var(--nacht); stroke-width: 1.2; }
 #mathekingdom .figurbild .parpfeil { fill: none; stroke: var(--nacht); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #mathekingdom .figurbild .winkelflaeche { fill-opacity: .16; stroke: none; }
 #mathekingdom .figurbild .winkelbogen { fill: none; stroke-width: 2.2; }

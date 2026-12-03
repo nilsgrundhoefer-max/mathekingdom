@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078) und Kapitel 2 (ADR 0079). Die Kapitel 3 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079) und Kapitel 3 (ADR 0080). Die Kapitel 4 bis 8 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -68,11 +68,24 @@ const roh = [
     ex('Wurzelgleichungen', { W1: 'Ich kann Wurzelgleichungen durch Quadrieren lösen und die Lösungen mit der Probe prüfen.' }),
   ]],
   ['Ähnlichkeit', [
-    uk(1, 'Vergrößern. Verkleinern', ['Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen.'], null, M),
-    ex('Zentrische Streckung', ['Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen.']),
-    uk(2, 'Ähnliche Figuren', ['Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen.'], null, M),
-    uk(3, 'Ähnlichkeitssätze für Dreiecke', ['Ich kann die Ähnlichkeitssätze für Dreiecke anwenden.'], null, M),
-    uk(4, 'Strahlensätze', ['Ich kann Strahlensatzfiguren erkennen und Strahlensätze anwenden.'], null, M),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0080). Das ganze Kapitel trägt im Buch ein Sternchen: Pflicht ab M.
+    uk(1, 'Vergrößern. Verkleinern', {
+      V1: 'Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.',
+      V2: 'Ich kann beim Vergrößern und Verkleinern Längen und Flächeninhalte berechnen und mit dem Maßstab rechnen.',
+    }, null, M),
+    ex('Zentrische Streckung', { Z1: 'Ich kann Figuren von einem Zentrum aus strecken, den Faktor k bestimmen und mit negativen Faktoren umgehen.' }),
+    uk(2, 'Ähnliche Figuren', {
+      H1: 'Ich kann ähnliche Figuren erkennen und die Ähnlichkeit mit Winkeln und Seitenverhältnissen begründen.',
+      H2: 'Ich kann fehlende Seitenlängen in ähnlichen Figuren berechnen.',
+    }, null, M),
+    uk(3, 'Ähnlichkeitssätze für Dreiecke', {
+      D1: 'Ich kann mit den Ähnlichkeitssätzen entscheiden, ob zwei Dreiecke ähnlich sind.',
+      D2: 'Ich kann Seiten in ähnlichen Dreiecken berechnen, auch in Sachaufgaben.',
+    }, null, M),
+    uk(4, 'Strahlensätze', {
+      S1: 'Ich kann Strahlensatzfiguren erkennen und mit dem 1. Strahlensatz Strecken auf den Strahlen berechnen.',
+      S2: 'Ich kann mit dem 2. Strahlensatz Strecken auf den Parallelen berechnen und Sachaufgaben lösen.',
+    }, null, M),
   ]],
   ['Satz des Pythagoras', [
     uk(1, 'Satz des Pythagoras', ['Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen.']),
@@ -134,6 +147,11 @@ const heft = {
   '9.2.X1': 'Schreibe die Summe und das Produkt der beiden Lösungen auf. Vergleiche sie mit den Zahlen in der Gleichung.',
   '9.2.4': 'Schreibe zuerst auf, welche Zahlen x nicht sein darf. Vergleiche deine Lösungen am Ende damit.',
   '9.2.X2': 'Schreibe zu jeder Lösung die Probe in die Ausgangsgleichung dazu. Nur was dort stimmt, ist eine Lösung.',
+  '9.3.1': 'Schreibe zu jeder Länge die Rechnung mit dem Faktor dazu: alte Länge · k = neue Länge.',
+  '9.3.X1': 'Zeichne von Z aus einen Strahl durch jede Ecke. Miss die Strecke von Z bis zur Ecke und nimm sie mal k.',
+  '9.3.2': 'Schreibe die entsprechenden Seiten nebeneinander und teile jeweils die Seite der großen Figur durch die Seite der kleinen.',
+  '9.3.3': 'Markiere gleich große Winkel in beiden Dreiecken mit derselben Farbe. Schreibe dann die entsprechenden Ecken nebeneinander: A gehört zu A′.',
+  '9.3.4': 'Zeichne die beiden Strahlen in zwei Farben nach. Schreibe die Verhältnisgleichung zuerst mit Buchstaben auf, dann mit Zahlen.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -247,6 +265,46 @@ const wortspeicher = {
     w('Radikand', 'G', 'Der Term unter dem Wurzelzeichen. In √(x + 3) ist x + 3 der Radikand.'),
     w('Scheinlösung', 'M', 'Eine Zahl, die nach dem Quadrieren herauskommt, aber die Ausgangsgleichung nicht löst.'),
   ],
+  // Kapitel 3 (ADR 0080): „Ähnlichkeitsfaktor“, „Streckzentrum“, „Streckfaktor“, „zentrische Streckung“, „Ähnlichkeitssatz“ und „Strahlensatz“ ab M,
+  // „Umkehrung“ nur auf E. Auf F und G heißt es „Faktor k“, „Zentrum Z“ und „Punkt S“.
+  '9.3.1': [
+    w('vergrößern', 'F', 'Eine Figur größer zeichnen. Jede Länge wird mit derselben Zahl malgenommen, die Form bleibt gleich.'),
+    w('verkleinern', 'F', 'Eine Figur kleiner zeichnen. Jede Länge wird mit derselben Zahl kleiner als 1 malgenommen.'),
+    w('Faktor', 'F', 'Die Zahl, mit der jede Länge malgenommen wird. Beim Faktor 2 wird jede Strecke doppelt so lang.'),
+    w('Maßstab', 'F', 'Das Verhältnis von Bild und Wirklichkeit. 1 : 100 heißt: 1 cm im Bild sind 100 cm in Wirklichkeit.'),
+    w('Originalfigur', 'G', 'Die Figur, mit der du anfängst.'),
+    w('Bildfigur', 'G', 'Die Figur, die beim Vergrößern oder Verkleinern entsteht.'),
+    w('Ähnlichkeitsfaktor', 'M', 'Der Faktor k, mit dem jede Länge der Originalfigur malgenommen wird.'),
+  ],
+  '9.3.X1': [
+    w('Zentrum', 'F', 'Der feste Punkt Z. Von ihm aus gehen die Strahlen durch die Ecken der Figur.'),
+    w('Strahl', 'F', 'Eine Linie, die in einem Punkt beginnt und in eine Richtung ohne Ende weitergeht.'),
+    w('Bildpunkt', 'G', 'Der Punkt, der aus einer Ecke entsteht. Zu A gehört der Bildpunkt A′.'),
+    w('Streckzentrum', 'M', 'Der Punkt Z, von dem aus gestreckt wird.'),
+    w('Streckfaktor', 'M', 'Der Faktor k der Streckung. Ist k negativ, liegt der Bildpunkt auf der anderen Seite von Z.'),
+    w('zentrische Streckung', 'M', 'Eine Abbildung, bei der jeder Punkt von Z aus k-mal so weit weg rückt.'),
+  ],
+  '9.3.2': [
+    w('ähnlich', 'F', 'Zwei Figuren sind ähnlich, wenn die eine eine Vergrößerung oder Verkleinerung der anderen ist.'),
+    w('Verhältnis', 'F', 'Ein Vergleich durch Teilen. Das Verhältnis von 6 cm zu 3 cm ist 6 : 3 = 2.'),
+    w('entsprechende Seiten', 'F', 'Seiten, die in beiden Figuren an derselben Stelle liegen. Sie gehören zusammen.'),
+    w('Seitenverhältnis', 'G', 'Das Verhältnis von zwei Seiten einer Figur, zum Beispiel Länge : Breite.'),
+    w('Ähnlichkeitsfaktor', 'M', 'Der Faktor k, mit dem jede Seite der einen Figur malgenommen wird.'),
+  ],
+  '9.3.3': [
+    w('Dreieck', 'F', 'Eine Figur mit drei Ecken und drei Seiten.'),
+    w('Winkel', 'F', 'Wie weit zwei Seiten an einer Ecke auseinandergehen. Er wird in Grad gemessen.'),
+    w('Innenwinkel', 'G', 'Die drei Winkel im Dreieck. Zusammen sind sie 180° groß.'),
+    w('Ähnlichkeitssatz', 'M', 'Eine Regel, mit der du an wenigen Angaben erkennst, dass zwei Dreiecke ähnlich sind.'),
+  ],
+  '9.3.4': [
+    w('Strahlen', 'F', 'Zwei Linien, die im selben Punkt S beginnen und ohne Ende weitergehen.'),
+    w('parallel', 'F', 'Zwei Geraden sind parallel, wenn sie überall gleich weit voneinander entfernt sind.'),
+    w('Scheitel', 'G', 'Der Punkt S, in dem die beiden Strahlen beginnen.'),
+    w('Abschnitt', 'G', 'Ein Stück einer Strecke zwischen zwei Punkten.'),
+    w('Strahlensatz', 'M', 'Eine Regel für zwei Strahlen, die von zwei Parallelen geschnitten werden: Entsprechende Strecken stehen im selben Verhältnis.'),
+    w('Umkehrung', 'E', 'Der Satz rückwärts: Stehen die Abschnitte im selben Verhältnis, sind die Geraden parallel.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -278,6 +336,16 @@ const merkzettel = {
   '9.2.4-B1': { regel: 'Notiere zuerst, für welche Zahlen ein Nenner 0 wird. Nimm dann beide Seiten mal den Nenner und löse die neue Gleichung.', beispiel: '{12⁄x} = x + 1, x darf nicht 0 sein\n12 = x² + x\nx₁ = 3 und x₂ = −4' },
   '9.2.4-B2': { regel: 'Lege fest, wofür x steht, und stelle die Bruchgleichung auf. Prüfe am Ende, welche Lösung zur Frage passt.', beispiel: '120 € für x Personen\nJede Person zahlt 120 € : x.\nEine Anzahl ist nie negativ.' },
   '9.2.X2-W1': { regel: 'Bringe die Wurzel allein auf eine Seite und quadriere beide Seiten. Mache immer die Probe in der Ausgangsgleichung.', beispiel: '√(x + 3) = 4\nx + 3 = 16, also x = 13\nProbe: √16 = 4' },
+  // Kapitel 3 (ADR 0080)
+  '9.3.1-V1': { regel: 'Beim Vergrößern und Verkleinern nimmst du jede Länge mit demselben Faktor k mal. Ist k größer als 1, wird die Figur größer, sonst kleiner.', beispiel: 'mal 2 vergrößert: 3 · 2 = 6\nmal 0,5 verkleinert: 4 · 0,5 = 2\nFaktor aus zwei Längen: 6 : 3 = 2' },
+  '9.3.1-V2': { regel: 'Jede Länge wird mit k malgenommen, der Flächeninhalt mit k · k. Beim Maßstab 1 : 100 ist jede Länge in Wirklichkeit 100-mal so lang.', beispiel: 'Faktor 3: Länge 2 cm wird 6 cm.\nFläche: 3 · 3 = 9, also 9-mal so groß\nMaßstab 1 : 100: 4 cm auf dem Plan sind 400 cm in echt.' },
+  '9.3.X1-Z1': { regel: 'Zeichne von Z aus einen Strahl durch jede Ecke. Der Bildpunkt ist k-mal so weit von Z entfernt, bei negativem k auf der anderen Seite von Z.', beispiel: 'Z bis A: 2 Kästchen, k = 3\nZ bis A′: 2 · 3 = 6 Kästchen\nk = −1: A′ liegt gegenüber.' },
+  '9.3.2-H1': { regel: 'Ähnliche Figuren haben gleich große Winkel, und alle entsprechenden Seiten haben dasselbe Verhältnis. Gleiche Form allein reicht nicht.', beispiel: 'Rechteck 3 cm und 4 cm, Rechteck 6 cm und 8 cm\n6 : 3 = 2 und 8 : 4 = 2\nGleiches Verhältnis: ähnlich' },
+  '9.3.2-H2': { regel: 'Bestimme k aus zwei entsprechenden Seiten. Nimm dann die bekannte Seite mal k oder teile durch k.', beispiel: 'k = 9 : 6 = 1,5\n4 · 1,5 = 6' },
+  '9.3.3-D1': { regel: 'Zwei Dreiecke sind ähnlich, wenn sie in zwei Winkeln übereinstimmen. Auch drei Seiten oder zwei Seiten mit dem Winkel dazwischen im selben Verhältnis reichen.', beispiel: 'Dreieck 1: 40° und 70°\nDreieck 2: 40° und 70°\nZwei gleiche Winkel: ähnlich' },
+  '9.3.3-D2': { regel: 'Ordne zuerst die Ecken zu: Gleich große Winkel gehören zusammen. Stelle dann eine Verhältnisgleichung mit entsprechenden Seiten auf.', beispiel: 'x : 6 = 10 : 4\nx = 6 · 10 : 4 = 15' },
+  '9.3.4-S1': { regel: 'Werden zwei Strahlen von zwei Parallelen geschnitten, stehen die Strecken ab S auf dem einen Strahl im selben Verhältnis wie auf dem anderen.', beispiel: 'SA : SB = SC : SD\n2 : 6 = 3 : 9' },
+  '9.3.4-S2': { regel: 'Die Strecken auf den Parallelen stehen im selben Verhältnis wie die Strecken ab S. Nimm immer die ganze Strecke ab S, nicht nur den Abschnitt.', beispiel: 'AC : BD = SA : SB\n4 : 10 = 2 : 5' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -309,6 +377,16 @@ const voraussetzungen = {
   '9.2.4-B1': ['9.2.3-L1', '8.1.6-Q1'],
   '9.2.4-B2': ['9.2.4-B1', '8.1.6-Q2'],
   '9.2.X2-W1': ['9.2.3-L1', '9.1.3-W1'],
+  // Kapitel 3 (ADR 0080)
+  '9.3.1-V1': ['5.5.4-K2', '7.6.2-R1'],
+  '9.3.1-V2': ['9.3.1-V1', '5.6.6-K1', '8.2.1-R1'],
+  '9.3.X1-Z1': ['9.3.1-V1', '5.5.4-K2'],
+  '9.3.2-H1': ['9.3.1-V1', '8.1.X4-V1'],
+  '9.3.2-H2': ['9.3.2-H1', '8.1.X4-V1'],
+  '9.3.3-D1': ['9.3.2-H1', '7.2.4-K1'],
+  '9.3.3-D2': ['9.3.3-D1', '9.3.2-H2'],
+  '9.3.4-S1': ['9.3.2-H2', '7.2.1-W2'],
+  '9.3.4-S2': ['9.3.4-S1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -340,10 +418,20 @@ const grundlagen = {
   '9.2.4-B1': 'In einer Wertetabelle sehen, für welche Zahl ein Bruchterm nicht berechnet werden kann, und die Lösung ablesen',
   '9.2.4-B2': 'Zu einer Situation mit gleichmäßigem Teilen den passenden Bruchterm wählen und Werte in der Tabelle ablesen',
   '9.2.X2-W1': 'Gleichungen wie √x = 5 durch Quadrieren lösen und mit der Quadratzahltafel prüfen',
+  // Kapitel 3 (ADR 0080)
+  '9.3.1-V1': 'Eine Figur am Karogitter mit dem Faktor 2, 3 oder 1⁄2 vergrößern oder verkleinern, indem die Kästchen jeder Seite gezählt und malgenommen werden',
+  '9.3.1-V2': 'Zu einer vergrößerten Figur aus Kästchen die neuen Seitenlängen und durch Zählen den Flächeninhalt bestimmen',
+  '9.3.X1-Z1': 'Am Karogitter von Z aus die Kästchen bis zu einer Ecke zählen und den Bildpunkt doppelt oder dreimal so weit entfernt setzen',
+  '9.3.2-H1': 'Zwei Rechtecke oder Dreiecke am Karogitter vergleichen: Ist jede Seite mit derselben Zahl malgenommen?',
+  '9.3.2-H2': 'Aus zwei passenden Seiten den Faktor bestimmen und eine dritte Seite damit malnehmen',
+  '9.3.3-D1': 'In zwei Dreiecken mit angeschriebenen Winkeln die gleich großen Winkel finden und die dritten Winkel mit der Winkelsumme ergänzen',
+  '9.3.3-D2': 'In zwei ähnlichen Dreiecken in gleicher Lage den Faktor aus zwei passenden Seiten bestimmen und eine Seite ausrechnen',
+  '9.3.4-S1': 'In einer Figur aus zwei Strahlen und zwei Parallelen am Karogitter die Strecken ab S zählen und den Faktor ablesen',
+  '9.3.4-S2': 'In derselben Figur die Länge der beiden Parallelen zählen und mit dem Faktor der Strahlen vergleichen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

@@ -3,9 +3,9 @@
 Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 9, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744391-2), und das Kompetenzraster des Verlags zu Klasse 9 (Klett 2019), beide von der Lehrkraft am 02.12.2026 geliefert. Dazu Kopiervorlagen zu den Kapiteln 4 (KV 54 bis 56), 5 (KV 68 und 69) und 7 (KV 95 bis 98) als Beispiele für die Schwierigkeitsstufen. Zu Kapitel 1 gibt es keine Kopiervorlagen.
 
 Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 8.
-Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 02.12.2026 (ADR 0078), und von Kapitel 2, abgestimmt in der Fragerunde am 03.12.2026 (ADR 0079). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut sind bisher die Kapitel 1 und 2.
+Was von mir stammt: die feineren Lernziele von Kapitel 1 (zwei je Meilenstein, eines je Abstecher), abgestimmt in der Fragerunde am 02.12.2026 (ADR 0078), von Kapitel 2, abgestimmt in der Fragerunde am 03.12.2026 (ADR 0079), und von Kapitel 3, abgestimmt in der Fragerunde am 03.12.2026 (ADR 0080). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut sind bisher die Kapitel 1 bis 3.
 
-Eine Niveauübersicht der Lehrkraft gibt es für Klasse 9 noch nicht. Die Stufen von Kapitel 1 stehen in ADR 0078, die von Kapitel 2 in ADR 0079. Die Nummern im Bildungsplan 2016 sind noch nicht eingetragen.
+Eine Niveauübersicht der Lehrkraft gibt es für Klasse 9 noch nicht. Die Stufen von Kapitel 1 stehen in ADR 0078, die von Kapitel 2 in ADR 0079, die von Kapitel 3 in ADR 0080. Die Nummern im Bildungsplan 2016 sind noch nicht eingetragen.
 
 ## Regeln für die Marken im Buch
 
@@ -48,11 +48,13 @@ Gebaut in Version 0.96 (ADR 0079): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niv
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 3.1 | Vergrößern. Verkleinern | Pflicht ab M | Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen. |
-| 3.X1 | Zentrische Streckung | EXTRA | Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen. |
-| 3.2 | Ähnliche Figuren | Pflicht ab M | Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen. |
-| 3.3 | Ähnlichkeitssätze für Dreiecke | Pflicht ab M | Ich kann die Ähnlichkeitssätze für Dreiecke anwenden. |
-| 3.4 | Strahlensätze | Pflicht ab M | Ich kann Strahlensatzfiguren erkennen und Strahlensätze anwenden. |
+| 3.1 | Vergrößern. Verkleinern | Pflicht ab M | Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.<br>Ich kann beim Vergrößern und Verkleinern Längen und Flächeninhalte berechnen und mit dem Maßstab rechnen. |
+| 3.X1 | Zentrische Streckung | EXTRA | Ich kann Figuren von einem Zentrum aus strecken, den Faktor k bestimmen und mit negativen Faktoren umgehen. |
+| 3.2 | Ähnliche Figuren | Pflicht ab M | Ich kann ähnliche Figuren erkennen und die Ähnlichkeit mit Winkeln und Seitenverhältnissen begründen.<br>Ich kann fehlende Seitenlängen in ähnlichen Figuren berechnen. |
+| 3.3 | Ähnlichkeitssätze für Dreiecke | Pflicht ab M | Ich kann mit den Ähnlichkeitssätzen entscheiden, ob zwei Dreiecke ähnlich sind.<br>Ich kann Seiten in ähnlichen Dreiecken berechnen, auch in Sachaufgaben. |
+| 3.4 | Strahlensätze | Pflicht ab M | Ich kann Strahlensatzfiguren erkennen und mit dem 1. Strahlensatz Strecken auf den Strahlen berechnen.<br>Ich kann mit dem 2. Strahlensatz Strecken auf den Parallelen berechnen und Sachaufgaben lösen. |
+
+Gebaut in Version 0.97 (ADR 0080): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. F arbeitet am Karogitter mit den Faktoren 2, 3 und ½ und mit ganzen Zahlen, G mit 1,5 und 0,5 und Ergebnissen, die ganz sind oder auf ,5 enden. M rechnet mit höchstens einer Nachkommastelle, E auch mit Brüchen. Kein Taschenrechner, kein Satz des Pythagoras (der kommt in Kapitel 4). Strahlensätze auf F und G nur in der V-Figur, die X-Figur ab M; der 2. Strahlensatz ab G, die Namen „1. und 2. Strahlensatz“ ab M, die Umkehrung nur auf E. Die Bilder sind maßstabsgetreu; auf F und G liegen beide Figuren gleich, auf M ist eine gedreht, auf E gespiegelt. Heftaufgaben in Z1, H2, D2, S1 und S2 je eine auf M und E, zusammen 10, jede mit Kontrollwert.
 
 ## Kapitel 4: Satz des Pythagoras
 

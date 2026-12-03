@@ -155,7 +155,7 @@ window.pruefe = (soll, pc) => {
       const zuSehen = (x, y, l) => { if (!l || !svg.matches('.form-quaderbau')) return true;
         if (!schub) { const r0 = svg.getBoundingClientRect(); svg.scrollIntoView({ block: 'center' }); const r1 = svg.getBoundingClientRect(); schub = [r1.left - r0.left, r1.top - r0.top]; }
         const e = document.elementsFromPoint(x + schub[0], y + schub[1]).find((k) => k.tagName !== 'text'); return e === l; };
-      const linien = [...svg.querySelectorAll('line.schenkel, line.strecke, line.linie, line.radius, line.gradlinie, line.aequator, line.kante')].filter(breitenkreis).map((l) => [P(+l.getAttribute('x1'), +l.getAttribute('y1')), P(+l.getAttribute('x2'), +l.getAttribute('y2')), l]);
+      const linien = [...svg.querySelectorAll('line.schenkel, line.strecke, line.linie, line.radius, line.gradlinie, line.aequator, line.kante, line.masslinie')].filter(breitenkreis).map((l) => [P(+l.getAttribute('x1'), +l.getAttribute('y1')), P(+l.getAttribute('x2'), +l.getAttribute('y2')), l]);
       // Linienzüge im Schaubild (ADR 0050) zählen Stück für Stück mit.
       for (const z of svg.querySelectorAll('polyline.zug')) { const pts = [...z.points].map((q) => P(q.x, q.y)); for (let i = 1; i < pts.length; i++) linien.push([pts[i - 1], pts[i], z]); }
       const schneidet = (b, [p, q, l]) => { // Strecke gegen Rechteck (etwas verkleinert)

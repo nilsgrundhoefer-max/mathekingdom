@@ -122,6 +122,10 @@ _Avoid_: Konstruktionsaufgabe, Messaufgabe
 Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es nur das Ergebnis ein. Sie trägt im Pool `heftaufgabe: true` und im Dashboard das **Heftband** („Heftaufgabe: Rechne im Heft. Gib danach nur dein Ergebnis ein.“, bei Zeichenaufgaben „Zeichne im Heft“). Nicht zu verwechseln mit dem Heftcode, den das Kind ab Gold nach jeder gelösten Aufgabe notiert.
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
+**Maßlinie**:
+Eine dünne Linie mit Endstrichen neben einer Strecke in einer Figur; an ihr steht die Länge. Sie zeigt, von wo bis wo eine Länge gemeint ist, vor allem in der V-Figur des Strahlensatzes: Die ganze Strecke SB steht eine Maßlinie weiter außen als SA und der Abschnitt AB.
+_Avoid_: Maßpfeil, Bemaßung
+
 **Periodische Dezimalzahl**:
 Eine Dezimalzahl, bei der sich ab einer Stelle Ziffern endlos wiederholen; die wiederholten Ziffern heißen **Periode** und bekommen einen Strich darüber (0,16̅). Eine Dezimalzahl, die endet, heißt **abbrechend**.
 _Avoid_: unendliche Kommazahl, Kommazahl mit Punkten

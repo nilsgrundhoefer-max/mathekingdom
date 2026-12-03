@@ -22,6 +22,7 @@ import { pruefeZins8Aufgabe, zins8Gleichungen, zins8HatBild } from './pruefe-zin
 import { pruefePrisma8Aufgabe, istPrisma8Lernziel } from './pruefe-prismen8.mjs';
 import { pruefeWurzel9Aufgabe, istWurzel9Lernziel, wurzel9Gleichungen } from './pruefe-wurzeln9.mjs';
 import { pruefeQuadrat9Aufgabe, istQuadrat9Lernziel, quadrat9Gleichungen } from './pruefe-quadrat9.mjs';
+import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } from './pruefe-aehnlich9.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -129,6 +130,7 @@ let prisma8Modus = false;
 // Klasse 9 Kapitel 1 (ADR 0078): genau gerechnet mit Wurzeln und Zehnerpotenzen (tools/wurzel9.mjs).
 let wurzel9Modus = false;
 let quad9Modus = false;
+let aehnlich9Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -180,6 +182,7 @@ const GLEICHUNG = new RegExp(`(?<! [+−·:=≈] )(?<![\\d▢_(\\[A-Za-zÄÖÜä
 function gleichungenIn(text) {
   if (wurzel9Modus) return wurzel9Gleichungen(text);
   if (quad9Modus) return quadrat9Gleichungen(text);
+  if (aehnlich9Modus) return aehnlich9Gleichungen(text);
   if (bruchModus) return bGleichungen(text);
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
@@ -2431,6 +2434,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   prisma8Modus = istPrisma8Lernziel(a.lernziel);
   wurzel9Modus = istWurzel9Lernziel(a.lernziel);
   quad9Modus = istQuadrat9Lernziel(a.lernziel);
+  aehnlich9Modus = istAehnlich9Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2447,6 +2451,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeQuadrat9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     quad9Modus = false;
+    continue;
+  }
+  // Klasse 9, Kapitel 3 (ADR 0080): Der eigene Prüfer misst die Figuren nach (tools/pruefe-aehnlich9.mjs).
+  if (aehnlich9Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeAehnlich9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    aehnlich9Modus = false;
     continue;
   }
   if (bruchModus) {
@@ -2628,6 +2639,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   prisma8Modus = k.id === '8.6';
   wurzel9Modus = k.id === '9.1';
   quad9Modus = k.id === '9.2';
+  aehnlich9Modus = k.id === '9.3';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2664,6 +2676,7 @@ zins8Modus = false;
 prisma8Modus = false;
 wurzel9Modus = false;
 quad9Modus = false;
+aehnlich9Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);

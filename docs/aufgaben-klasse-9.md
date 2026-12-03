@@ -1,10 +1,10 @@
 # Aufgaben Klasse 9: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (624 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-9.json` (840 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 624).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 840).
 
 ## 9.1.1-P1: Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.
 
@@ -2014,6 +2014,735 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bringe die Wurzel allein auf eine Sei
   - ☑ Eine Quadratwurzel ist nie negativ.
   - ☐ Quadrieren ändert die Lösungen einer Gleichung nie.
 
+## 9.3.1-V1: Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.
+
+Grundlage, die F übt: Eine Figur am Karogitter mit dem Faktor 2, 3 oder 1⁄2 vergrößern oder verkleinern, indem die Kästchen jeder Seite gezählt und malgenommen werden
+
+Baut auf: 5.5.4-K2 (Ich kann Punkte ins Koordinatensystem eintragen und Figuren daraus zeichnen.), 7.6.2-R1 (Ich kann mit dem Dreisatz rechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen jeder Seite. Nimm jede Zahl mit dem Faktor mal. *Beispiel:* Faktor 2: Eine Seite mit 3 Kästchen wird 6 Kästchen lang. *Lösungsschritt:* Zähle von der gesetzten Ecke aus nach rechts und nach oben. Gehe jeweils so viele Kästchen, wie die neue Seite lang ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck soll mit dem Faktor 2 vergrößert werden. / Die Ecke A′ ist schon gesetzt. / Setze die drei anderen Ecken. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 10; Punkte A(1|1), A′(6|1); Figur mit den Ecken (1|1) (4|1) (4|2) (1|2))_ Lösung: **(12|1) (12|3) (6|3)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das große Rechteck ist eine Vergrößerung des kleinen. / Bestimme den Faktor. _(Bild: Karogitter 18 × 5; Figur F mit den Ecken (1|1) (3|1) (3|2) (1|2), Figur G mit den Ecken (5|1) (9|1) (9|3) (5|3))_ Lösung: **2**. Typische Fehler: 1 (aehnlich-addiert).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck wird mit dem Faktor 3 vergrößert. / Ergänze die Seiten des neuen Rechtecks. / Breite: ▢ Kästchen / Höhe: ▢ Kästchen _(Bild: Karogitter 10 × 6; Figur mit den Ecken (1|1) (3|1) (3|4) (1|4))_ Lösung: a = **6**, b = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck soll mit dem Faktor 1⁄2 verkleinert werden. / Jede Seite wird halb so lang. / Die Ecke A′ ist schon gesetzt. / Setze die drei anderen Ecken. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 10; Punkte A(1|1), A′(9|1); Figur mit den Ecken (1|1) (7|1) (7|3) (1|3))_ Lösung: **(12|1) (12|2) (9|2)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welche Figur ist eine Vergrößerung von F mit dem Faktor 2? / Kreuze an. _(Bild: Karogitter 18 × 11; Figur F mit den Ecken (1|9) (3|9) (3|10) (1|10), Figur 1 mit den Ecken (1|2) (5|2) (5|4) (1|4), Figur 2 mit den Ecken (7|2) (11|2) (11|5) (7|5), Figur 3 mit den Ecken (13|2) (17|2) (17|3) (13|3))_
+  - ☐ Figur 3
+  - ☐ Figur 2
+  - ☑ Figur 1
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Dreieck wird mit dem Faktor 3 vergrößert. / Ergänze die Tabelle. _(Bild: Karogitter 8 × 6; Figur mit den Ecken (1|1) (5|1) (1|4))_ 
+
+  | Seite | a | b | c |
+  |---|---|---|---|
+  | vorher in Kästchen | 2 | 1 | 4 |
+  | nachher in Kästchen | **6** | **3** | **12** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Vergrößerung oder Verkleinerung wird jede Seite mit demselben Faktor malgenommen. Den Faktor findest du so: neue Länge geteilt durch alte Länge. *Beispiel:* Faktor 1,5: Eine Seite mit 4 Kästchen wird 6 Kästchen lang. *Lösungsschritt:* Teile eine Seite der Bildfigur durch die passende Seite der Originalfigur. Prüfe mit einer zweiten Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Vergrößere das Rechteck mit dem Faktor 1,5. / Die Ecke A′ ist schon gesetzt. / Setze die drei anderen Ecken. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 10; Punkte A(1|1), A′(9|1); Figur mit den Ecken (1|1) (7|1) (7|5) (1|5))_ Lösung: **(18|1) (18|7) (9|7)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Figur G ist eine Vergrößerung oder Verkleinerung der Figur F. / Bestimme den Faktor. _(Bild: Karogitter 18 × 12; Figur F mit den Ecken (1|1) (5|1) (5|3) (1|3), Figur G mit den Ecken (7|1) (13|1) (13|4) (7|4))_ Lösung: **1,5**. Typische Fehler: 2 (aehnlich-addiert), 0,666667 (faktor-kehrwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 6 cm lang und 2 cm breit. / Es wird vergrößert. / Das neue Rechteck ist 9 cm lang. / Bestimme den Faktor und die neue Breite. / Faktor: ▢ / neue Breite: ▢ cm _(Bild: figur)_ Lösung: k = **1,5**, b = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Verkleinere das Dreieck mit dem Faktor 0,5. / Die Ecke A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 10; Punkte A(1|1), B(5|1), C(1|5), A′(11|1); Figur mit den Ecken (1|1) (5|1) (1|5))_ Lösung: **(13|1) (11|3)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Figur G ist eine Verkleinerung der Figur F. / Mit welchem Faktor wurde verkleinert? _(Bild: Karogitter 18 × 9; Figur F mit den Ecken (1|1) (7|1) (7|3) (1|3), Figur G mit den Ecken (10|1) (13|1) (13|2) (10|2))_
+  - ☐ 3
+  - ☑ 0,5
+  - ☐ 2
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Noah soll ein Rechteck mit 4 und 2 Kästchen mit dem Faktor 2 vergrößern. / Er macht jede Seite um 2 Kästchen länger. / Beurteile. _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (5|1) (5|3) (1|3), Figur G mit den Ecken (7|1) (13|1) (13|5) (7|5))_
+  - ☑ Falsch. / Richtig sind 8 und 4 Kästchen.
+  - ☐ Richtig. / Jede Seite ist länger geworden.
+  - ☐ Falsch. / Richtig sind 8 und 2 Kästchen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Ähnlichkeitsfaktor k ist Länge der Bildfigur geteilt durch die entsprechende Länge der Originalfigur. Von der Bildfigur zurück teilst du durch k. *Lösungsschritt:* Schreibe zu jeder Seite eine Malaufgabe mit k auf. Prüfe, ob alle Seiten denselben Faktor haben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Vergrößere das Dreieck mit dem Ähnlichkeitsfaktor k = 2,5. / Die Ecke A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 12; Punkte A(1|1), B(3|1), C(1|3), A′(7|1); Figur mit den Ecken (1|1) (3|1) (1|3))_ Lösung: **(12|1) (7|6)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Seite der Originalfigur ist 2 cm lang. / Die entsprechende Seite der Bildfigur ist 5 cm lang. / Bestimme den Ähnlichkeitsfaktor k. Lösung: **2,5**. Typische Fehler: 0,4 (faktor-kehrwert), 3 (aehnlich-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Dreieck wird mit dem Ähnlichkeitsfaktor k = 1,5 abgebildet. / Ergänze die Tabelle. 
+
+  | Seite | a | b | c |
+  |---|---|---|---|
+  | Originalfigur in cm | 2 | 8 | **6** |
+  | Bildfigur in cm | **3** | **12** | 9 |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 20 cm breit und 30 cm hoch. / Es wird mit dem Faktor 1,5 vergrößert. / Bestimme die neuen Maße. / Breite: ▢ cm / Höhe: ▢ cm Lösung: a = **30**, b = **45**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Verkleinere das Dreieck mit dem Faktor k = 2⁄3. / Die Ecke A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 10; Punkte A(1|1), B(7|1), C(1|4), A′(10|1); Figur mit den Ecken (1|1) (7|1) (1|4))_ Lösung: **(14|1) (10|3)**
+- `06` AFB III · _Argumentieren_ · Lena vergrößert ein Rechteck mit 6 cm und 10 cm. / Das neue Rechteck hat 8 cm und 12 cm. / Sie sagt: „Das ist eine Vergrößerung.“ / Beurteile die Aussage.
+  - ☐ Richtig. Beide Seiten sind um 2 cm länger.
+  - ☐ Richtig. Beide Figuren sind Rechtecke.
+  - ☐ Falsch. Bei einer Vergrößerung ändern sich die Winkel.
+  - ☑ Falsch. 8 : 6 und 12 : 10 sind verschieden.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Länge wird mit demselben Faktor k malgenommen. Zwei Vergrößerungen nacheinander ergeben das Produkt der Faktoren. Von der Bildfigur zur Originalfigur teilst du durch k.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bilde das Dreieck mit dem Faktor k = 1⁄3 ab. / Die Ecke A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 12; Punkte A(1|1), B(7|1), C(1|4), A′(9|1); Figur mit den Ecken (1|1) (7|1) (1|4))_ Lösung: **(11|1) (9|2)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck hat die Seiten a und 2a mit a = 5 cm. / Es wird mit dem Faktor k vergrößert. Die lange Seite des neuen Rechtecks ist 20 cm. / Bestimme k. Lösung: **2**. Typische Fehler: 4 (ecken-falsch-zugeordnet), 10 (aehnlich-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Figur wird zuerst mit dem Faktor 0,5 und danach mit dem Faktor 4 vergrößert oder verkleinert. / Bestimme den Faktor, der beide Schritte zusammenfasst. / k = ▢ Lösung: k = **2**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Wer jede Seite um 3 cm verlängert, vergrößert mit einem festen Faktor.
+  - ☑ Mit k = 1 entsteht eine gleich große Figur.
+  - ☑ Für k zwischen 0 und 1 wird die Figur kleiner.
+  - ☐ Beim Vergrößern werden auch die Winkel mit k malgenommen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Seite der Bildfigur ist 6 cm lang. / Die Figur ist mit dem Faktor k = 1,5 entstanden. / Berechne die Länge der Seite in der Originalfigur. Lösung: **4 cm**. Typische Fehler: 9 (faktor-kehrwert), 4,5 (aehnlich-addiert).
+- `06` AFB III · _Argumentieren_ · Lena vergrößert ein Dreieck mit den Seiten 2 cm, 4 cm und 5 cm mit k = 1,5. / Die erste Seite wird 3 cm lang, also 1 cm länger. / Sie macht deshalb auch die dritte Seite 1 cm länger: 6 cm. / Beurteile die dritte Seite.
+  - ☑ Stimmt nicht. Richtig ist 7,5 cm.
+  - ☐ Stimmt nicht. Richtig ist 3,333 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 11,25 cm.
+
+## 9.3.1-V2: Ich kann beim Vergrößern und Verkleinern Längen und Flächeninhalte berechnen und mit dem Maßstab rechnen.
+
+Grundlage, die F übt: Zu einer vergrößerten Figur aus Kästchen die neuen Seitenlängen und durch Zählen den Flächeninhalt bestimmen
+
+Baut auf: 9.3.1-V1 (Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.), 5.6.6-K1 (Ich kann mit dem Maßstab aus einer Länge auf der Karte die Länge in Wirklichkeit bestimmen.), 8.2.1-R1 (Ich kann den Umfang und den Flächeninhalt von Rechtecken und Quadraten berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen in beiden Figuren. Beim Faktor 2 passt die kleine Figur viermal in die große. *Beispiel:* Ein Quadrat mit 1 Kästchen wird mit dem Faktor 2 zu einem Quadrat mit 4 Kästchen. *Lösungsschritt:* Zähle zuerst die Kästchen der kleinen Figur. Zähle dann die Kästchen der großen Figur.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Figur G ist eine Vergrößerung von F mit dem Faktor 2. / Zähle die Kästchen. / F hat ▢ Kästchen. / G hat ▢ Kästchen. / G ist ▢-mal so groß wie F. _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (2|1) (2|3) (1|3), Figur G mit den Ecken (4|1) (6|1) (6|5) (4|5))_ Lösung: a = **2**, b = **8**, c = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Spielzeugauto ist im Maßstab 1 : 10 gebaut. / Das Modell ist 40 cm lang. / Berechne die Länge des echten Autos in cm. _(Bild: figur)_ Lösung: **400 cm**. Typische Fehler: 40 (massstab-verkehrt), 50 (aehnlich-addiert).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Quadrat wird mit dem Faktor 2 vergrößert. / Eine Seite des neuen Quadrats hat ▢ Kästchen. / Das neue Quadrat hat ▢ Kästchen. _(Bild: Karogitter 10 × 6; Figur F mit den Ecken (1|1) (4|1) (4|4) (1|4))_ Lösung: a = **6**, b = **36**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck F wird mit dem Faktor 2 vergrößert. / Wie oft passt F in das neue Rechteck? _(Bild: Karogitter 12 × 6; Figur F mit den Ecken (1|1) (2|1) (2|2) (1|2), Figur G mit den Ecken (5|1) (7|1) (7|3) (5|3))_
+  - ☐ 2-mal
+  - ☑ 4-mal
+  - ☐ 3-mal
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Plan hat den Maßstab 1 : 100. / Ein Zimmer ist auf dem Plan 7 cm lang. / Berechne die Länge des Zimmers in Wirklichkeit in Metern. _(Bild: figur)_ Lösung: **7 m**. Typische Fehler: 700 (massstab-einheit), 0,07 (massstab-verkehrt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Quadrat wird mit dem Faktor 2 vergrößert. / Zähle und ergänze. _(Bild: Karogitter 12 × 8; Figur F mit den Ecken (1|1) (3|1) (3|3) (1|3))_ 
+
+  |  | vorher | nachher |
+  |---|---|---|
+  | Seite in Kästchen | 2 | **4** |
+  | Fläche in Kästchen | **4** | **16** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jede Länge wird mit dem Faktor malgenommen. Die Fläche findest du durch Zählen: Beim Faktor 2 passt die kleine Figur viermal hinein, beim Faktor 3 neunmal. *Beispiel:* Maßstab 1 : 50: 4 cm im Modell sind 200 cm = 2 m. *Lösungsschritt:* Berechne zuerst die neuen Längen. Berechne dann aus den neuen Längen den Flächeninhalt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 2 cm lang und 6 cm breit. / Es wird mit dem Faktor 2 vergrößert. / neue Länge: ▢ cm / neue Breite: ▢ cm / Flächeninhalt vorher: ▢ cm² / Flächeninhalt nachher: ▢ cm² Lösung: a = **4**, b = **12**, c = **12**, d = **48**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Modellschiff ist im Maßstab 1 : 50 gebaut. / Das Modell ist 24 cm lang. / Berechne die Länge des echten Schiffs in Metern. Lösung: **12 m**. Typische Fehler: 1200 (massstab-einheit), 74 (aehnlich-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck F hat 3 Kästchen. / Es wird mit dem Faktor 3 vergrößert. / Bestimme die Anzahl der Kästchen im neuen Rechteck. _(Bild: Karogitter 18 × 9; Figur F mit den Ecken (1|1) (4|1) (4|2) (1|2), Figur G mit den Ecken (6|1) (15|1) (15|4) (6|4))_ Lösung: **27**. Typische Fehler: 9 (flaeche-faktor-k), 24 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wanderkarte hat den Maßstab 1 : 25 000. / Ein Weg ist auf der Karte 8 cm lang. / Berechne die Länge des Wegs in Wirklichkeit in Kilometern. Lösung: **2 km**. Typische Fehler: 200000 (massstab-einheit), 3125 (massstab-verkehrt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Rechteck wird mit dem Faktor 3 vergrößert. / Wie ändert sich der Umfang? _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (3|1) (3|2) (1|2), Figur G mit den Ecken (5|1) (11|1) (11|4) (5|4))_
+  - ☐ Er wird 9-mal so groß.
+  - ☑ Er wird 3-mal so groß.
+  - ☐ Er wird um 3 cm größer.
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Lina vergrößert ein Rechteck mit dem Faktor 3. / Sie sagt: „Das neue Rechteck hat dreimal so viel Fläche.“ / Beurteile die Aussage. _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (3|1) (3|2) (1|2), Figur G mit den Ecken (5|1) (11|1) (11|4) (5|4))_
+  - ☑ Falsch. / Es hat 9-mal so viel Fläche.
+  - ☐ Richtig. / Der Faktor ist 3.
+  - ☐ Falsch. / Es hat 6-mal so viel Fläche.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Längen werden mit k malgenommen, Flächeninhalte mit k². Beim Maßstab 1 : n ist jede Länge in Wirklichkeit n-mal so lang wie im Modell. *Lösungsschritt:* Rechne zuerst mit k oder k². Wandle dann in die gefragte Einheit um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Figur hat den Flächeninhalt 8 cm². / Sie wird mit dem Ähnlichkeitsfaktor k = 1,5 abgebildet. / Berechne den Flächeninhalt der Bildfigur. Lösung: **18 cm²**. Typische Fehler: 12 (flaeche-faktor-k).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Figur wird vergrößert. Ihr Flächeninhalt wird 36-mal so groß. / Bestimme den Ähnlichkeitsfaktor k. Lösung: **6**. Typische Fehler: 36 (flaeche-faktor-k), 18 (wurzel-halbiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Modelleisenbahn hat den Maßstab 1 : 87. / Eine Lok ist in Wirklichkeit 21,75 m lang. / Berechne die Länge des Modells. / Modell: ▢ cm Lösung: a = **25**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Karte hat den Maßstab 1 : 50 000. / Eine Strecke ist auf der Karte 4,6 cm lang. / Berechne ihre Länge in Wirklichkeit in Kilometern. Lösung: **2,3 km**. Typische Fehler: 230000 (massstab-einheit), 23 (massstab-einheit).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ergänze die Tabelle für ähnliche Figuren. 
+
+  | Figur | 1 | 2 | 3 | 4 |
+  |---|---|---|---|---|
+  | Faktor für Längen | 2 | 5 | 3 | **9** |
+  | Faktor für Flächen | **4** | **25** | **9** | 81 |
+
+- `06` AFB III · _Argumentieren_ · Ein Quadrat wird so vergrößert, dass sein Umfang 2-mal so groß wird. / Wie ändert sich sein Flächeninhalt? Begründe.
+  - ☐ Er wird 4-mal so groß, denn zwei Seiten werden länger.
+  - ☐ Er bleibt gleich, denn die Form bleibt gleich.
+  - ☐ Er wird 2-mal so groß, denn der Faktor ist 2.
+  - ☑ Er wird 4-mal so groß, denn jede Seite wird 2-mal so lang.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Längen wachsen mit k, Flächeninhalte mit k², Rauminhalte mit k³. Soll die Fläche n-mal so groß werden, ist k = √n.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat die Kantenlänge 4 cm. / Er wird mit dem Faktor 2 vergrößert. / Berechne das Volumen des neuen Würfels. Lösung: **512 cm³**. Typische Fehler: 128 (volumen-waechst-wie-kante), 256 (flaeche-faktor-k).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Figur soll so vergrößert werden, dass ihr Flächeninhalt 5-mal so groß wird. / Bestimme den Ähnlichkeitsfaktor k.
+  - ☑ k = √5
+  - ☐ k = 25
+  - ☐ k = 5
+  - ☐ k = 2,5
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 20 cm breit und 25 cm hoch. / Ein Poster davon soll 4-mal so viel Fläche haben. / Berechne die Breite des Posters. Lösung: **40 cm**. Typische Fehler: 80 (flaeche-faktor-k), 24 (aehnlich-addiert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Bei k = 3 wird der Flächeninhalt 6-mal so groß.
+  - ☑ Im Maßstab 1 : 100 ist eine Fläche in Wirklichkeit 10 000-mal so groß wie auf dem Plan.
+  - ☑ Bei k = 0,5 wird der Flächeninhalt ein Viertel so groß.
+  - ☐ Bei k = 2 wird das Volumen eines Würfels 4-mal so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Plan hat den Maßstab 1 : 200. / Ein Zimmer ist auf dem Plan 4 cm lang und 2,5 cm breit. / Länge in Wirklichkeit: ▢ m / Breite in Wirklichkeit: ▢ m / Flächeninhalt in Wirklichkeit: ▢ m² Lösung: a = **8**, b = **5**, c = **40**
+- `06` AFB III · _Argumentieren_ · Mara baut ein Modell im Maßstab 1 : 50. / Sie sagt: „Die Grundfläche des Modells ist der 50. Teil der echten Grundfläche.“ / Beurteile die Aussage.
+  - ☐ Falsch. Sie ist der 100. Teil.
+  - ☑ Falsch. Sie ist der 2500. Teil.
+  - ☐ Richtig. Das sagt der Maßstab.
+  - ☐ Falsch. Sie ist 50-mal so groß.
+
+## 9.3.X1-Z1: Ich kann Figuren von einem Zentrum aus strecken, den Faktor k bestimmen und mit negativen Faktoren umgehen.
+
+Grundlage, die F übt: Am Karogitter von Z aus die Kästchen bis zu einer Ecke zählen und den Bildpunkt doppelt oder dreimal so weit entfernt setzen
+
+Baut auf: 9.3.1-V1 (Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.), 5.5.4-K2 (Ich kann Punkte ins Koordinatensystem eintragen und Figuren daraus zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen von Z bis zur Ecke, nach rechts und nach oben. Beim Faktor 2 gehst du von Z aus doppelt so weit. *Beispiel:* Z bis A: 2 nach rechts und 1 nach oben. Faktor 2: A′ liegt 4 nach rechts und 2 nach oben. *Lösungsschritt:* Gehe von Z aus. Zähle die Kästchen bis zur Ecke. Nimm beide Zahlen mal und setze den neuen Punkt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 2. / A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 14; Punkte A(3|3), B(5|4), C(4|5), Z(2|3), A′(4|3); Strecke durch (2|3) und (4|3), Strecke durch (2|3) und (8|5), Strecke durch (2|3) und (6|7); Figur mit den Ecken (3|3) (5|4) (4|5))_ Lösung: **(8|5) (6|7)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 2. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(4|2), B(5|2), C(4|4), Z(3|2); Strecke durch (3|2) und (5|2), Strecke durch (3|2) und (7|2), Strecke durch (3|2) und (5|6); Figur mit den Ecken (4|2) (5|2) (4|4))_ Lösung: **(5|2) (7|2) (5|6)**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 3. / B′ und C′ sind schon gesetzt. / Setze A′. _(Gitterzeichnen, einen Punkt antippen; Karogitter 18 × 14; Punkte A(3|1), B(4|3), C(2|3), Z(1|1), B′(10|7), C′(4|7); Strecke durch (1|1) und (7|1), Strecke durch (1|1) und (10|7), Strecke durch (1|1) und (4|7); Figur mit den Ecken (3|1) (4|3) (2|3))_ Lösung: **(7|1)**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A′ entsteht aus A durch Strecken von Z aus. / Von Z bis A sind es ▢ Kästchen. / Von Z bis A′ sind es ▢ Kästchen. / Der Faktor ist ▢. _(Bild: Karogitter 18 × 4; Punkte Z(1|2), A(5|2), A′(9|2); Strecke durch (1|2) und (9|2))_ Lösung: a = **4**, b = **8**, c = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 1⁄2. / Die neuen Punkte liegen halb so weit von Z weg. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(5|3), B(7|7), C(3|7), Z(1|3); Strecke durch (1|3) und (5|3), Strecke durch (1|3) und (7|7), Strecke durch (1|3) und (3|7); Figur mit den Ecken (5|3) (7|7) (3|7))_ Lösung: **(3|3) (4|5) (2|5)**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A wird vom Zentrum Z aus mit dem Faktor 2 gestreckt. / Welcher Punkt ist A′? _(Bild: Karogitter 12 × 9; Punkte Z(1|1), A(2|3), P(4|5), Q(3|5), R(4|7); Strecke durch (1|1) und (4|7))_
+  - ☐ Punkt P
+  - ☐ Punkt R
+  - ☑ Punkt Q
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Bildpunkt liegt auf dem Strahl von Z durch die Ecke. Er ist k-mal so weit von Z entfernt wie die Ecke. *Beispiel:* Z bis A: 4 nach rechts, 2 nach oben. Faktor 1,5: 6 nach rechts, 3 nach oben. *Lösungsschritt:* Zähle von Z aus die Kästchen bis zur Ecke. Nimm beide Zahlen mit dem Faktor mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 3. / A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 14; Punkte A(3|3), B(4|5), C(2|5), Z(1|3), A′(7|3); Strecke durch (1|3) und (7|3), Strecke durch (1|3) und (10|9), Strecke durch (1|3) und (4|9); Figur mit den Ecken (3|3) (4|5) (2|5))_ Lösung: **(10|9) (4|9)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 1,5. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 12 × 9; Punkte A(3|1), B(3|5), C(1|3), Z(1|1); Figur mit den Ecken (3|1) (3|5) (1|3))_ Lösung: **(4|1) (4|7) (1|4)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A′ entsteht aus A durch Strecken vom Zentrum Z aus. / Bestimme den Faktor. _(Bild: Karogitter 18 × 4; Punkte Z(1|2), A(5|2), A′(3|2); Strecke durch (1|2) und (5|2))_ Lösung: **0,5**. Typische Fehler: 2 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Zentrum Z aus mit dem Faktor 0,5. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(5|4), B(7|4), C(5|8), Z(1|2); Strecke durch (1|2) und (5|4), Strecke durch (1|2) und (7|4), Strecke durch (1|2) und (5|8); Figur mit den Ecken (5|4) (7|4) (5|8))_ Lösung: **(3|3) (4|3) (3|5)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Punkt A ist 6 Kästchen vom Zentrum Z entfernt. / Er wird mit dem Faktor 0,5 gestreckt. / Ergänze: A′ ist ▢ Kästchen von Z entfernt. / Der Abstand zwischen A und A′ beträgt ▢ Kästchen. _(Bild: Karogitter 18 × 4; Punkte Z(1|2), A(7|2); Strahl durch (1|2) und (17|2))_ Lösung: a = **3**, b = **3**
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Paul soll A vom Zentrum Z aus mit dem Faktor 2 strecken. / Er setzt A′ zwei Kästchen hinter A. / Beurteile. _(Bild: Karogitter 12 × 4; Punkte Z(1|1), A(4|1), A′(6|1); Strahl durch (1|1) und (11|1))_
+  - ☐ Richtig. / A′ liegt auf dem Strahl von Z durch A.
+  - ☐ Falsch. / A′ muss 5 Kästchen hinter A liegen.
+  - ☑ Falsch. / A′ muss 6 Kästchen von Z entfernt sein.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei der zentrischen Streckung liegt der Bildpunkt auf der Geraden durch das Streckzentrum Z und die Ecke. Bei negativem Streckfaktor liegt er auf der anderen Seite von Z. *Lösungsschritt:* Bestimme den Weg von Z zur Ecke in Kästchen. Nimm beide Zahlen mit dem Streckfaktor mal, auch mit seinem Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Streckzentrum Z aus mit dem Streckfaktor k = −1. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(10|7), B(11|7), C(10|9), Z(8|6); Figur mit den Ecken (10|7) (11|7) (10|9))_ Lösung: **(6|5) (5|5) (6|3)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Streckzentrum Z aus mit dem Streckfaktor k = −2. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(9|5), B(10|5), C(9|7), Z(8|5); Figur mit den Ecken (9|5) (10|5) (9|7))_ Lösung: **(6|5) (4|5) (6|1)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · A′ entsteht aus A durch eine zentrische Streckung mit dem Streckzentrum Z. / Bestimme den Streckfaktor k. _(Bild: Karogitter 18 × 4; Punkte Z(9|2), A(11|2), A′(6|2); Strecke durch (6|2) und (11|2))_ Lösung: **−1,5**. Typische Fehler: 1,5 (vorzeichen-vergessen), −0,667 (faktor-kehrwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Streckzentrum Z aus mit dem Streckfaktor k = 2,5. / A′ ist schon gesetzt. / Setze B′ und C′. _(Gitterzeichnen, 2 Punkte antippen; Karogitter 18 × 14; Punkte A(3|1), B(7|3), C(5|5), Z(1|1), A′(6|1); Strecke durch (1|1) und (6|1), Strecke durch (1|1) und (16|6), Strecke durch (1|1) und (11|11); Figur mit den Ecken (3|1) (7|3) (5|5))_ Lösung: **(16|6) (11|11)**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Koordinatensystem. Zeichne das Dreieck mit A(5|2), B(4|4), C(4|3) und das Streckzentrum Z(3|2). / Strecke das Dreieck mit k = 2. / Gib die Koordinaten von C′ an: C′(▢|▢) Lösung: x = **5**, y = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Bei k = 2 wird auch der Flächeninhalt doppelt so groß.
+  - ☐ Bei negativem Streckfaktor wird die Figur immer kleiner.
+  - ☑ Bildfigur und Originalfigur sind ähnlich.
+  - ☑ Bei k = −1 liegt A′ auf der anderen Seite von Z, gleich weit entfernt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für Z und das Bild A′ von A gilt: Der Weg von Z nach A′ ist k-mal der Weg von Z nach A. Ein negatives k dreht die Richtung um, zwei Streckungen nacheinander ergeben das Produkt der Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Strecke das Dreieck vom Streckzentrum Z aus mit k = −0,5. / Setze A′, B′ und C′. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 18 × 14; Punkte A(11|6), B(13|6), C(11|10), Z(9|6); Figur mit den Ecken (11|6) (13|6) (11|10))_ Lösung: **(8|6) (7|6) (8|4)**
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Figur G ist das Bild von F bei einer zentrischen Streckung mit k = 2. / Setze das Streckzentrum Z. _(Gitterzeichnen, einen Punkt antippen; Karogitter 18 × 12; Figur F mit den Ecken (4|3) (5|3) (4|5), Figur G mit den Ecken (5|3) (7|3) (5|7))_ Lösung: **(3|3)**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Koordinatensystem mit dem Punkt B(−2|4) und dem Streckzentrum Z(0|0). / Strecke B mit k = −1,5. / Gib die Koordinaten von B′ an: B′(▢|▢) Lösung: x = **3**, y = **−6**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einer zentrischen Streckung mit Z(0|0) wird A(4|2) auf A′(−2|−1) abgebildet. / Bestimme den Streckfaktor k. Lösung: **−0,5**. Typische Fehler: 0,5 (vorzeichen-vergessen), −2 (faktor-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt 3 cm². / Es wird mit k = −2 zentrisch gestreckt. / Flächeninhalt der Bildfigur: ▢ cm² Lösung: a = **12**
+- `06` AFB III · _Argumentieren_ · Sara streckt eine Figur zweimal vom selben Zentrum Z aus: erst mit k = 4, dann mit k = −0,25. / Sie sagt: „Danach liegt die Figur wieder genau an ihrem alten Platz.“ / Beurteile die Aussage.
+  - ☐ Richtig. Die beiden Streckungen heben sich auf.
+  - ☑ Falsch. Zusammen ist k = −1, die Figur liegt gespiegelt auf der anderen Seite von Z.
+  - ☐ Falsch. Zusammen ist k = 3,75.
+  - ☐ Falsch. Die Figur ist danach doppelt so groß.
+
+## 9.3.2-H1: Ich kann ähnliche Figuren erkennen und die Ähnlichkeit mit Winkeln und Seitenverhältnissen begründen.
+
+Grundlage, die F übt: Zwei Rechtecke oder Dreiecke am Karogitter vergleichen: Ist jede Seite mit derselben Zahl malgenommen?
+
+Baut auf: 9.3.1-V1 (Ich kann Figuren am Karogitter vergrößern und verkleinern und den Faktor dazu bestimmen.), 8.1.X4-V1 (Ich kann Verhältnisse angeben und Verhältnisgleichungen lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ähnliche Figuren haben dieselbe Form. Jede Seite der großen Figur ist gleich oft so lang wie die entsprechende Seite der kleinen Figur. *Beispiel:* Rechteck 2 Kästchen breit und 1 Kästchen hoch, Rechteck 4 Kästchen breit und 2 Kästchen hoch: Beide Seiten sind doppelt so lang. Die Rechtecke sind ähnlich. *Lösungsschritt:* Zähle die Breite und die Höhe in beiden Figuren. Prüfe, ob beide Seiten gleich oft so lang sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Rechtecke F und G sind ähnlich. / F ist ▢ Kästchen breit und ▢ Kästchen hoch. / G ist ▢ Kästchen breit und ▢ Kästchen hoch. / Jede Seite von G ist ▢-mal so lang wie die entsprechende Seite von F. _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (2|1) (2|4) (1|4), Figur G mit den Ecken (4|1) (6|1) (6|7) (4|7))_ Lösung: a = **1**, b = **3**, c = **2**, d = **6**, e = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welches Dreieck ist ähnlich zum Dreieck F? / Kreuze an. _(Bild: Karogitter 18 × 11; Figur F mit den Ecken (1|8) (2|8) (1|10), Figur 1 mit den Ecken (1|1) (3|1) (1|5), Figur 2 mit den Ecken (7|1) (9|1) (7|3), Figur 3 mit den Ecken (13|1) (16|1) (13|5))_
+  - ☐ Dreieck 2
+  - ☐ Dreieck 3
+  - ☑ Dreieck 1
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Sind die Rechtecke F und G ähnlich? / Kreuze an. _(Bild: Karogitter 18 × 8; Figur F mit den Ecken (1|1) (4|1) (4|2) (1|2), Figur G mit den Ecken (6|1) (12|1) (12|3) (6|3))_
+  - ☐ Nein. / G ist breiter als F.
+  - ☑ Ja. / Breite und Höhe sind beide doppelt so lang.
+  - ☐ Nein. / Ähnliche Figuren sind gleich groß.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist eine Vergrößerung von ABC mit dem Faktor 2. / Wie groß ist der Winkel α′? _(Bild: figur)_ Lösung: **45 °**. Typische Fehler: 90 (winkel-mitvergroessert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Rechteck G ist ähnlich zum Rechteck F. / G ist 3 Kästchen breit. / Wie viele Kästchen ist G hoch? _(Bild: Karogitter 12 × 6; Figur F mit den Ecken (1|1) (2|1) (2|4) (1|4))_ Lösung: **9**. Typische Fehler: 5 (aehnlich-addiert), 3 (aehnlich-gleiche-form).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Welches Rechteck ist ähnlich zum Rechteck F? _(Bild: Karogitter 10 × 6; Figur F mit den Ecken (1|1) (2|1) (2|3) (1|3))_
+  - ☐ 3 Kästchen breit und 4 Kästchen hoch
+  - ☑ 2 Kästchen breit und 4 Kästchen hoch
+  - ☐ 2 Kästchen breit und 2 Kästchen hoch
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ähnliche Figuren haben gleich große Winkel, und alle Seiten sind mit demselben Faktor malgenommen. Die Seitenverhältnisse sind dann gleich. *Beispiel:* Rechteck 4 cm und 6 cm, Rechteck 6 cm und 9 cm: 6 : 4 = 1,5 und 9 : 6 = 1,5. Die Rechtecke sind ähnlich. *Lösungsschritt:* Teile jede Seite der zweiten Figur durch die entsprechende Seite der ersten. Vergleiche die Ergebnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Sind die beiden Rechtecke ähnlich? / Kreuze an. _(Bild: figur)_
+  - ☑ Nein. / Die Seiten sind nicht mit demselben Faktor malgenommen.
+  - ☐ Ja. / Alle Winkel sind 90°.
+  - ☐ Ja. / Beide Seiten sind 2 cm länger.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne für beide Rechtecke das Seitenverhältnis lange Seite : kurze Seite. / ABCD: ▢ / A′B′C′D′: ▢ / Die Seitenverhältnisse sind gleich. / Die Rechtecke sind ähnlich. _(Bild: figur)_ Lösung: a = **2,5**, b = **2,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ABC und A′B′C′ ähnlich? / Berechne zuerst die fehlenden Innenwinkel. _(Bild: figur)_
+  - ☑ Ja. / Auch bei ABC ist der Winkel bei C 70° groß. / Alle Winkel sind gleich.
+  - ☐ Nein. / Die gleichen Winkel liegen an verschiedenen Ecken.
+  - ☐ Nein. / A′B′C′ ist größer als ABC.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Berechne den Winkel γ′. _(Bild: figur)_ Lösung: **80 °**. Typische Fehler: 140 (sach-schritt-vergessen), 40 (winkel-mitvergroessert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 8 cm lang und 4 cm breit. / Welches Rechteck ist ähnlich dazu?
+  - ☐ 14 cm lang und 10 cm breit
+  - ☑ 20 cm lang und 10 cm breit
+  - ☐ 20 cm lang und 4 cm breit
+- `06` AFB III · _Argumentieren_ · Sara sagt: „Alle Rechtecke sind ähnlich, denn alle Winkel sind 90°.“ / Beurteile die Aussage.
+  - ☑ Falsch. / Auch die Seiten müssen das gleiche Verhältnis haben. / Gegenbeispiel: 2 cm und 1 cm gegen 2 cm und 2 cm.
+  - ☐ Falsch. / Rechtecke sind nie ähnlich.
+  - ☐ Richtig. / Gleiche Winkel reichen immer.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Figuren sind ähnlich, wenn entsprechende Winkel gleich groß sind und alle entsprechenden Seiten dasselbe Verhältnis haben. Dieses Verhältnis ist der Ähnlichkeitsfaktor k. *Lösungsschritt:* Ordne die Seiten nach der Länge. Teile jede Seite der Bildfigur durch die entsprechende Seite der Originalfigur.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist ähnlich zu ABC. / Bestimme den Ähnlichkeitsfaktor k von ABC nach A′B′C′. _(Bild: figur)_ Lösung: **1,5**. Typische Fehler: 2,5 (aehnlich-addiert).
+- `02` AFB II · _Argumentieren_ · Sind die beiden Rechtecke ähnlich? Begründe. _(Bild: figur)_
+  - ☐ Ja. Beide Seiten sind 3 cm länger.
+  - ☐ Ja. Alle Winkel sind 90°.
+  - ☑ Nein. 9 : 6 und 11 : 8 sind verschieden.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Beim Vergrößern mit k werden auch die Winkel k-mal so groß.
+  - ☑ Alle Quadrate sind ähnlich.
+  - ☑ Ähnliche Figuren haben gleich große Winkel.
+  - ☐ Alle Rauten sind ähnlich.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Verhältnisse der entsprechenden Seiten. / A′B′ : AB = ▢ / B′C′ : BC = ▢ / C′A′ : CA = ▢ / Alle drei sind gleich, also sind die Dreiecke ähnlich. _(Bild: figur)_ Lösung: a = **1,2**, b = **1,2**, c = **1,2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist ähnlich zu ABC. / Bestimme den Winkel bei C′. _(Bild: figur)_ Lösung: **70 °**. Typische Fehler: 35 (winkel-mitvergroessert), 115 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Rechteck ist 4 cm lang und 5 cm breit. Ein zweites ist 8 cm lang und 9 cm breit. / Lina sagt: „Die Rechtecke sind ähnlich, denn jede Seite ist um 4 cm länger.“ / Beurteile.
+  - ☑ Falsch. 8 : 4 = 2, aber 9 : 5 = 1,8. Die Verhältnisse sind verschieden.
+  - ☐ Richtig. Beide Figuren sind Rechtecke.
+  - ☐ Falsch. Ähnliche Figuren sind immer gleich groß.
+  - ☐ Richtig. Jede Seite ist um 4 cm länger.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ähnliche Figuren: entsprechende Winkel gleich groß, alle Seitenverhältnisse gleich. Bei gespiegelten Figuren ordnest du die Ecken über die gleich großen Winkel zu, nicht über die Lage im Bild.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und DEF sind ähnlich. Das zweite ist gespiegelt. / Ordne jeder Ecke von ABC die entsprechende Ecke von DEF zu. _(Bild: figur)_ Lösung: Ecke A → Ecke D, Ecke B → Ecke F, Ecke C → Ecke E
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 4 cm lang und 6 cm breit. / Ein ähnliches Rechteck hat eine Seite mit 12 cm. / Gib beide Möglichkeiten für die andere Seite an. / ▢ cm oder ▢ cm Lösung: a = **18**, b = **8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Rechtecke mit den Seiten x und 4 cm sowie 4 cm und 2 cm sind ähnlich. / Die Seite x entspricht der Seite mit 4 cm. / Berechne x. Lösung: **8 cm**. Typische Fehler: 2 (faktor-kehrwert), 6 (aehnlich-addiert).
+- `04` AFB III · _Argumentieren_ · Paul sagt: „Die Dreiecke sind ähnlich, denn zwei Seiten sind doppelt so lang.“ / Beurteile die Aussage. _(Bild: figur)_
+  - ☑ Falsch. Der Winkel zwischen den beiden Seiten ist verschieden groß.
+  - ☐ Falsch. Gespiegelte Dreiecke sind nie ähnlich.
+  - ☐ Richtig. Zwei gleiche Seitenverhältnisse reichen immer.
+  - ☐ Richtig. Das zweite Dreieck ist eine Vergrößerung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Zwei gleichschenklige Dreiecke mit gleich großem Winkel an der Spitze sind ähnlich.
+  - ☐ Zwei rechtwinklige Dreiecke sind immer ähnlich.
+  - ☑ Bei ähnlichen Rechtecken haben auch die Diagonalen das gleiche Verhältnis wie die Seiten.
+  - ☐ Zwei Rauten mit gleichen Seitenverhältnissen sind immer ähnlich.
+- `06` AFB III · _Argumentieren_ · Sind die Dreiecke ABC und DEF ähnlich? Begründe. _(Bild: figur)_
+  - ☑ Nein. 4,5 : 3 und 11,5 : 7 sind verschieden.
+  - ☐ Ja. Alle Seiten sind ungefähr 1,5-mal so lang.
+  - ☐ Nein. Gespiegelte Dreiecke sind nie ähnlich.
+  - ☐ Ja. Das zweite Dreieck ist gespiegelt, das ändert nichts.
+
+## 9.3.2-H2: Ich kann fehlende Seitenlängen in ähnlichen Figuren berechnen.
+
+Grundlage, die F übt: Aus zwei passenden Seiten den Faktor bestimmen und eine dritte Seite damit malnehmen
+
+Baut auf: 9.3.2-H1 (Ich kann ähnliche Figuren erkennen und die Ähnlichkeit mit Winkeln und Seitenverhältnissen begründen.), 8.1.X4-V1 (Ich kann Verhältnisse angeben und Verhältnisgleichungen lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei ähnlichen Figuren ist jede Seite gleich oft so lang wie die entsprechende Seite. Finde zuerst heraus, wie oft. Nimm dann die anderen Seiten genauso oft. *Beispiel:* Seite 2 cm wird 4 cm, also doppelt so lang. Seite 3 cm wird dann 6 cm. *Lösungsschritt:* Vergleiche zwei entsprechende Seiten. Nimm die gesuchte Seite genauso oft.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Wie lang ist die Seite B′C′? _(Bild: figur)_ Lösung: **9 cm**. Typische Fehler: 13 (aehnlich-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Rechtecke sind ähnlich. / A′B′ ist ▢-mal so lang wie AB. / Also ist B′C′ = ▢ cm. _(Bild: figur)_ Lösung: a = **2**, b = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist ähnlich zu ABC. / Es ist halb so groß. / Wie lang ist die Seite C′A′? _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 4 (aehnlich-addiert), 20 (faktor-kehrwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Dreieck ABC wird mit dem Faktor 3 vergrößert. / Das neue Dreieck ist ähnlich. / Ergänze die Seiten des neuen Dreiecks. _(Bild: figur)_ 
+
+  | Seite | AB | BC | CA |
+  |---|---|---|---|
+  | ABC in cm | 6 | 4 | 5 |
+  | neues Dreieck in cm | 18 | **12** | **15** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 10 cm breit und 13 cm hoch. / Ein Poster ist ähnlich zum Foto und 20 cm breit. / Wie hoch ist das Poster? _(Bild: figur)_ Lösung: **26 cm**. Typische Fehler: 23 (aehnlich-addiert), 20 (aehnlich-gleiche-form).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Rechtecke sind ähnlich. / Wie lang ist x? _(Bild: figur)_
+  - ☐ 7 cm
+  - ☐ 4 cm
+  - ☑ 8 cm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei ähnlichen Figuren haben entsprechende Seiten das gleiche Verhältnis. Den Faktor findest du so: Seite der neuen Figur geteilt durch die entsprechende Seite der alten Figur. *Beispiel:* Seite 4 cm wird 6 cm: 6 : 4 = 1,5. Seite 6 cm wird 6 · 1,5 = 9 cm. *Lösungsschritt:* Teile die bekannte neue Seite durch die entsprechende alte Seite. Nimm die gesuchte alte Seite mit diesem Faktor mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Berechne die Länge der Seite C′A′. _(Bild: figur)_ Lösung: **12,5 cm**. Typische Fehler: 14 (aehnlich-addiert), 2 (faktor-kehrwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Rechtecke sind ähnlich. / Faktor: ▢ / B′C′ = ▢ cm _(Bild: figur)_ Lösung: a = **1,5**, b = **6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist ähnlich zu ABC. / B′C′ = ▢ cm / C′A′ = ▢ cm _(Bild: figur)_ Lösung: a = **5**, b = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 4 cm breit und 6 cm hoch. / Es wird ähnlich vergrößert auf 10 cm Breite. / Berechne die neue Höhe. Lösung: **15 cm**. Typische Fehler: 12 (aehnlich-addiert), 2,4 (faktor-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Dreiecke 1 und 2 sind ähnlich. / Ergänze die Tabelle. 
+
+  | Seite | a | b | c |
+  |---|---|---|---|
+  | Dreieck 1 in cm | 3 | **4** | 5 |
+  | Dreieck 2 in cm | 4,5 | 6 | **7,5** |
+
+- `06` AFB III · _Argumentieren_ · Ein Rechteck ist 2 cm lang und 6 cm breit. / Ein ähnliches Rechteck ist 3 cm lang. / Mara sagt: „Es ist 7 cm breit.“ / Sie rechnet: 2 + 1 = 3 und 6 + 1 = 7. / Beurteile.
+  - ☐ Stimmt nicht. / Richtig ist 4 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 9 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei ähnlichen Figuren gilt: Bildseite = k · Originalseite. Stelle mit entsprechenden Seiten eine Verhältnisgleichung auf und löse sie. *Lösungsschritt:* Bestimme k aus zwei entsprechenden Seiten. Rechne dann die gesuchte Seite mit k aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Berechne x. _(Bild: figur)_ Lösung: **2,5 cm**. Typische Fehler: 1,5 (aehnlich-addiert), 10 (faktor-kehrwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Modellzelt ist vorne 60 cm breit und 45 cm hoch. / Das echte Zelt ist ähnlich und 2,4 m breit. / Berechne die Höhe des echten Zelts in Metern. Lösung: **1,8 m**. Typische Fehler: 180 (massstab-einheit).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Dreieck ABC mit a = 3 cm, b = 4 cm und c = 5 cm. / Zeichne ein ähnliches Dreieck A′B′C′ mit dem Ähnlichkeitsfaktor k = 2,5. / Kontrollwert: c′ = ▢ cm Lösung: a = **12,5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Foto ist 9 cm breit und 13 cm hoch. / Ein ähnliches Poster ist 22,5 cm breit. / Berechne die Höhe des Posters. Lösung: **32,5 cm**. Typische Fehler: 26,5 (aehnlich-addiert), 5,2 (faktor-kehrwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten 3 cm, 4 cm und 5 cm. / Ein ähnliches Dreieck hat als längste Seite 7,5 cm. / Berechne den Umfang des ähnlichen Dreiecks. Lösung: **18 cm**. Typische Fehler: 19,5 (aehnlich-addiert), 12 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Rechteck ist 9 cm lang und 6 cm breit. Es wird ähnlich verkleinert, die neue Länge ist 6 cm. / Tom rechnet: 9 : 6 = 1,5, also neue Breite 6 · 1,5 = 9 cm. / Beurteile.
+  - ☑ Stimmt nicht. Richtig ist 4 cm.
+  - ☐ Stimmt nicht. Richtig ist 3 cm.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ordne entsprechende Seiten über die Länge oder die gleich großen Winkel zu. Dann gilt a′ : a = b′ : b = c′ : c = k. Rechne mit Brüchen, wenn k nicht glatt aufgeht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und DEF sind ähnlich. DEF ist gespiegelt. / FE = ▢ cm / ED = ▢ cm _(Bild: figur)_ Lösung: a = **20**, b = **25**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Rechteck, das 8 cm lang und 6 cm breit ist. / Zeichne daneben ein ähnliches Rechteck, dessen lange Seite 10 cm lang ist. / Kontrollwert: Die kurze Seite ist ▢ cm lang. Lösung: a = **7,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Dreieck 1 hat die Seiten 3 cm, 5 cm und x. / Dreieck 2 hat die Seiten 7,5 cm, 12,5 cm und 15 cm. / Die Dreiecke sind ähnlich, die Seiten entsprechen sich in dieser Reihenfolge. Berechne x. Lösung: **6 cm**. Typische Fehler: 37,5 (faktor-kehrwert), 10,5 (aehnlich-addiert).
+- `04` AFB III · _Argumentieren_ · Die Dreiecke ABC und DEF sind ähnlich. A entspricht F, B entspricht E und C entspricht D. / Es gilt AB = 7 cm, BC = 5 cm, CA = 6 cm und FE = 10,5 cm. / Ole sagt: „DF = 7,5 cm.“ / Beurteile.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 9,5 cm.
+  - ☑ Stimmt nicht. Richtig ist 9 cm.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Dreiecke sind ähnlich. Ihre Umfänge sind 8 cm und 20 cm. / Das kleine Dreieck hat den Flächeninhalt 4 cm². / Berechne den Flächeninhalt des großen Dreiecks. Lösung: **25 cm²**. Typische Fehler: 10 (flaeche-faktor-k), 16 (aehnlich-addiert).
+- `06` AFB III · _Argumentieren_ · Ein Foto ist 9 cm breit und 13 cm hoch. / Es soll ohne Rand und ohne Abschneiden auf ein Poster mit 45 cm Breite und 65 cm Höhe. / Geht das? Begründe.
+  - ☑ Ja. 45 : 9 = 5 und 65 : 13 = 5. Das Poster ist ähnlich zum Foto.
+  - ☐ Nein. Ein Poster ist viel größer als ein Foto.
+  - ☐ Nein. 45 − 9 und 65 − 13 sind verschieden.
+
+## 9.3.3-D1: Ich kann mit den Ähnlichkeitssätzen entscheiden, ob zwei Dreiecke ähnlich sind.
+
+Grundlage, die F übt: In zwei Dreiecken mit angeschriebenen Winkeln die gleich großen Winkel finden und die dritten Winkel mit der Winkelsumme ergänzen
+
+Baut auf: 9.3.2-H1 (Ich kann ähnliche Figuren erkennen und die Ähnlichkeit mit Winkeln und Seitenverhältnissen begründen.), 7.2.4-K1 (Ich kann erkennen, welcher Kongruenzsatz passt, und eine Planfigur skizzieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Dreiecke sind ähnlich, wenn zwei Winkel gleich groß sind. Dann ist auch der dritte Winkel gleich groß. *Beispiel:* Dreieck 1 hat 50° und 60°. Dreieck 2 hat auch 50° und 60°. Die Dreiecke sind ähnlich. *Lösungsschritt:* Vergleiche die Winkel der beiden Dreiecke. Prüfe, ob zwei Winkel gleich groß sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ABC und A′B′C′ ähnlich? _(Bild: figur)_
+  - ☐ Nein. / Die Dreiecke sind verschieden groß.
+  - ☑ Ja. / Zwei Winkel sind gleich groß.
+  - ☐ Nein. / Alle Seiten müssen gleich lang sein.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den dritten Winkel in beiden Dreiecken. / γ = ▢° / γ′ = ▢° / Alle drei Winkel sind gleich. / Die Dreiecke sind ähnlich. _(Bild: figur)_ Lösung: a = **70**, b = **70**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ABC und A′B′C′ ähnlich? _(Bild: figur)_
+  - ☑ Nein. / Nur ein Winkel ist gleich groß.
+  - ☐ Ja. / Ein gleicher Winkel reicht.
+  - ☐ Ja. / Beide Dreiecke haben drei Ecken.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Dreieck ist ähnlich zum Dreieck ABC? _(Bild: figur)_
+  - ☐ ein Dreieck mit 50° und 70°
+  - ☑ ein Dreieck mit 40° und 60°
+  - ☐ ein Dreieck mit 40° und 70°
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Wie groß ist der Winkel β′? _(Bild: figur)_ Lösung: **40 °**. Typische Fehler: 80 (winkel-mitvergroessert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck A′B′C′ ist 2-mal so groß wie ABC und ähnlich dazu. / Wie groß ist der Winkel α′? _(Bild: figur)_
+  - ☐ 80°
+  - ☐ 140°
+  - ☑ 40°
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stimmen zwei Dreiecke in zwei Winkeln überein, sind sie ähnlich. Den dritten Winkel berechnest du mit der Winkelsumme 180°. *Beispiel:* Dreieck 1: 40° und 60°, also 80°. Dreieck 2: 60° und 80°. Beide haben 40°, 60° und 80°. Sie sind ähnlich. *Lösungsschritt:* Berechne in jedem Dreieck den dritten Winkel. Vergleiche dann alle drei Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ABC und A′B′C′ ähnlich? / Berechne die fehlenden Winkel. _(Bild: figur)_
+  - ☑ Ja. / Alle drei Innenwinkel stimmen überein.
+  - ☐ Nein. / Die Dreiecke sind verschieden groß.
+  - ☐ Nein. / Die Winkel stehen an verschiedenen Ecken.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Dreieck ist ähnlich zum Dreieck ABC? _(Bild: figur)_
+  - ☐ ein Dreieck mit 40° und 85°
+  - ☑ ein Dreieck mit 75° und 65°
+  - ☐ ein Dreieck mit 65° und 65°
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / γ = ▢° / β′ = ▢° _(Bild: figur)_ Lösung: a = **60**, b = **70**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind ähnlich. / Berechne den Winkel β′. _(Bild: figur)_ Lösung: **75 °**. Typische Fehler: 140 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Die Strecke DE ist parallel zu AB. / Warum sind die Dreiecke ABC und DEC ähnlich? _(Bild: figur)_
+  - ☑ Beide haben den Winkel bei C. / Die Winkel bei A und bei D sind Stufenwinkel an Parallelen, also gleich groß.
+  - ☐ DE ist kürzer als AB.
+  - ☐ Alle Dreiecke mit einer gemeinsamen Ecke sind ähnlich.
+- `06` AFB III · _Argumentieren_ · Ida sagt: „Zwei stumpfwinklige Dreiecke mit 120° sind immer ähnlich.“ / Beurteile die Aussage.
+  - ☐ Richtig. / Solche Dreiecke haben immer dieselbe Form.
+  - ☐ Richtig. / Ein gleicher Winkel reicht.
+  - ☑ Falsch. / Es müssen zwei Winkel übereinstimmen. / Gegenbeispiel: 120° und 40° gegen 120° und 20°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ähnlichkeitssätze: WW heißt zwei gleich große Winkel. sss heißt alle drei Seitenverhältnisse gleich. sws heißt zwei Seitenverhältnisse gleich und der Winkel dazwischen gleich groß. *Lösungsschritt:* Schau, welche Angaben in beiden Dreiecken stehen: Winkel oder Seiten. Prüfe dann die Winkel oder die Verhältnisse.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke sind ähnlich. / Mit welchem Ähnlichkeitssatz kannst du das begründen? _(Bild: figur)_
+  - ☐ Die Dreiecke sind nicht ähnlich.
+  - ☑ Ähnlichkeitssatz WW: zwei gleich große Winkel
+  - ☐ Ähnlichkeitssatz sws: zwei Seitenverhältnisse und der Winkel dazwischen gleich
+  - ☐ Ähnlichkeitssatz sss: alle drei Seitenverhältnisse gleich
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ähnlich? Wähle die passende Begründung. _(Bild: figur)_
+  - ☐ Die Dreiecke sind nicht ähnlich.
+  - ☐ Ähnlichkeitssatz sss: alle drei Seitenverhältnisse gleich
+  - ☐ Ähnlichkeitssatz sws: zwei Seitenverhältnisse und der Winkel dazwischen gleich
+  - ☑ Ähnlichkeitssatz WW: zwei gleich große Winkel
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Dreiecke ABC und A′B′C′ sind nach dem Ähnlichkeitssatz WW ähnlich. / Ähnlichkeitsfaktor von ABC nach A′B′C′: k = ▢ / β′ = ▢° _(Bild: figur)_ Lösung: a = **0,5**, b = **65**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Prüfe den Ähnlichkeitssatz sws. / A′B′ : AB = ▢ / C′A′ : CA = ▢ / Der Winkel dazwischen ist in beiden Dreiecken ▢° groß. _(Bild: figur)_ Lösung: a = **0,5**, b = **0,5**, c = **70**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · DE ist parallel zu AB. / Die Dreiecke DEC und ABC sind ähnlich. Bestimme den Ähnlichkeitsfaktor k von DEC nach ABC. _(Bild: figur)_ Lösung: **2**. Typische Fehler: 0,5 (faktor-kehrwert), 3 (aehnlich-addiert).
+- `06` AFB III · _Argumentieren_ · Warum reichen bei Dreiecken schon zwei gleich große Winkel für die Ähnlichkeit?
+  - ☐ Weil alle Dreiecke ähnlich sind.
+  - ☐ Weil dann auch zwei Seiten gleich lang sind.
+  - ☐ Weil drei gleiche Winkel ein Dreieck eindeutig festlegen.
+  - ☑ Wegen der Winkelsumme 180° ist dann auch der dritte Winkel gleich groß.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* WW: zwei Winkel gleich. sss: a′ : a = b′ : b = c′ : c. sws: zwei Seitenverhältnisse gleich und der eingeschlossene Winkel gleich. Bei gespiegelten Dreiecken ordnest du über Winkel oder Seitenlängen zu.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Sind die Dreiecke ABC und DEF ähnlich? Wähle die passende Begründung. _(Bild: figur)_
+  - ☐ Ähnlichkeitssatz sss: alle drei Seitenverhältnisse gleich
+  - ☐ Ähnlichkeitssatz WW: zwei gleich große Winkel
+  - ☐ Die Dreiecke sind nicht ähnlich.
+  - ☑ Ähnlichkeitssatz sws: zwei Seitenverhältnisse und der Winkel dazwischen gleich
+- `02` AFB II · _Argumentieren_ · Dreieck ABC: b = 6 cm, c = 8 cm, α = 45°. / Dreieck DEF: e = 3 cm, f = 4 cm, δ = 45°. / Begründe mit dem Ähnlichkeitssatz sws, dass die Dreiecke ähnlich sind. / e : b = ▢ / f : c = ▢ / Beide Verhältnisse sind gleich, und der Winkel zwischen den Seiten ist gleich groß. Lösung: a = **0,5**, b = **0,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Paar von Dreiecken den passenden Ähnlichkeitssatz zu. Lösung: 4 cm, 5 cm, 6 cm und 6 cm, 7,5 cm, 9 cm → sss, 50° und 70° sowie 70° und 60° → WW, b = 3 cm, c = 4 cm, α = 50° sowie e = 4,5 cm, f = 6 cm, δ = 50° → sws
+- `04` AFB III · _Argumentieren_ · Dreieck ABC: b = 4 cm, c = 6 cm, β = 30°. / Dreieck DEF: e = 8 cm, f = 12 cm, ε = 30°. / Lena sagt: „Die Dreiecke sind nach sws ähnlich.“ / Beurteile.
+  - ☑ Falsch. β liegt nicht zwischen b und c. sws passt hier nicht.
+  - ☐ Falsch. Bei sws müssen alle drei Seiten gleich lang sein.
+  - ☐ Richtig. Die Seiten sind alle mit demselben Faktor malgenommen.
+  - ☐ Richtig. Zwei Seitenverhältnisse und ein Winkel reichen immer.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Dreiecke mit den Seiten 6 cm, 7,5 cm, 10,5 cm und 4 cm, 5 cm, x sind nach sss ähnlich. / Die Seiten entsprechen sich in dieser Reihenfolge. Berechne x. Lösung: **7 cm**. Typische Fehler: 8,5 (aehnlich-addiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an.
+  - ☑ Bei sws muss der gleiche Winkel zwischen den beiden Seiten liegen.
+  - ☐ Drei gleiche Winkel legen ein Dreieck eindeutig fest.
+  - ☐ Zwei gleichschenklige Dreiecke sind immer ähnlich.
+  - ☐ Zwei gleichseitige Dreiecke sind nur ähnlich, wenn sie gleich groß sind.
+
+## 9.3.3-D2: Ich kann Seiten in ähnlichen Dreiecken berechnen, auch in Sachaufgaben.
+
+Grundlage, die F übt: In zwei ähnlichen Dreiecken in gleicher Lage den Faktor aus zwei passenden Seiten bestimmen und eine Seite ausrechnen
+
+Baut auf: 9.3.3-D1 (Ich kann mit den Ähnlichkeitssätzen entscheiden, ob zwei Dreiecke ähnlich sind.), 9.3.2-H2 (Ich kann fehlende Seitenlängen in ähnlichen Figuren berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ähnliche Dreiecke: Ist eine Seite doppelt so lang, sind alle Seiten doppelt so lang. *Beispiel:* Stab 1 m, Schatten 2 m: Der Schatten ist doppelt so lang wie der Stab. *Lösungsschritt:* Finde heraus, wie oft die bekannte Seite in die große Seite passt. Nimm die gesuchte Seite genauso oft.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stab und ein Baum werfen zur selben Zeit Schatten. / Die beiden Dreiecke sind ähnlich. / Der Schatten des Baums ist 2-mal so lang wie der Schatten des Stabs. / Wie hoch ist der Baum? _(Bild: figur)_ Lösung: **2 m**. Typische Fehler: 4 (aehnlich-addiert), 6 (aehnlich-gleiche-form).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die rechtwinkligen Dreiecke sind ähnlich. / Wie lang ist x? _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 7 (aehnlich-addiert).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das kleine Dreieck ist ähnlich zum großen und halb so groß. / A′B′ = ▢ cm / A′C′ = ▢ cm _(Bild: figur)_ Lösung: a = **3**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Stab ist 1 m hoch und wirft 3 m Schatten. / Zur selben Zeit werfen andere Stäbe Schatten. / Die Dreiecke sind ähnlich. / Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | Höhe in m | 1 | 4 | 2 |
+  |---|---|---|---|
+  | Schatten in m | 3 | **12** | **6** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Modell eines Zelts und das echte Zelt sind vorne ähnliche Dreiecke. / Das echte Zelt ist 2-mal so groß. / Wie hoch ist das echte Zelt? _(Bild: figur)_ Lösung: **8 dm**. Typische Fehler: 10 (aehnlich-addiert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die rechtwinkligen Dreiecke sind ähnlich. / Wie lang ist die Seite A′C′? _(Bild: figur)_
+  - ☐ 9 cm
+  - ☐ 5 cm
+  - ☑ 15 cm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei ähnlichen Dreiecken haben entsprechende Seiten das gleiche Verhältnis. Bestimme den Faktor aus zwei entsprechenden Seiten. *Beispiel:* Stab 2 m, Schatten 4 m. Baumschatten 9 m: 9 : 4 = 2,25. Der Baum ist 2 · 2,25 = 4,5 m hoch. *Lösungsschritt:* Teile den Schatten des Baums durch den Schatten des Stabs. Nimm die Höhe des Stabs mit diesem Faktor mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stab ist 2 m hoch und wirft einen 3 m langen Schatten. / Ein Baum wirft zur selben Zeit einen 7,5 m langen Schatten. / Berechne die Höhe des Baums. _(Bild: figur)_ Lösung: **5 m**. Typische Fehler: 6,5 (aehnlich-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die rechtwinkligen Dreiecke sind ähnlich. / Berechne x. _(Bild: figur)_ Lösung: **9 cm**. Typische Fehler: 8 (aehnlich-addiert), 4 (faktor-kehrwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · DE ist parallel zu AB. / Die Dreiecke DEC und ABC sind ähnlich. / Faktor von DEC nach ABC: ▢ / AB = ▢ cm _(Bild: figur)_ Lösung: a = **2**, b = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Modellzelt ist vorne 60 cm breit und 45 cm hoch. / Das echte Zelt ist ähnlich und 2 m breit. / Berechne die Höhe des echten Zelts in Metern. Lösung: **1,5 m**. Typische Fehler: 150 (massstab-einheit).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Leiter lehnt an einer Wand. / Ihr Fuß steht 3 m von der Wand entfernt. / Oben berührt sie die Wand in 6 m Höhe. / Ein Kind steht auf der Leiter in 2 m Höhe. / Wie weit ist das Kind waagerecht von der Wand entfernt? _(Bild: figur)_ Lösung: **2 m**. Typische Fehler: 1 (faktor-kehrwert).
+- `06` AFB III · _Argumentieren_ · Ein Stab ist 1 m hoch und wirft 2 m Schatten. / Ein Baum wirft zur selben Zeit 7 m Schatten. / Paul sagt: „Der Baum ist 6 m hoch.“ / Er sagt: „Sein Schatten ist ja 5 m länger.“ / Beurteile.
+  - ☑ Stimmt nicht. / Richtig ist 3,5 m.
+  - ☐ Stimmt nicht. / Richtig ist 14 m.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche in der Situation zwei ähnliche Dreiecke. Stelle mit entsprechenden Seiten eine Verhältnisgleichung auf. *Lösungsschritt:* Schreibe: gesuchte Seite : bekannte Seite = entsprechende Seite : entsprechende Seite. Löse nach der gesuchten Seite auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Person ist 1,5 m groß und wirft einen 2,5 m langen Schatten. / Ein Turm wirft zur selben Zeit einen 8 m langen Schatten. / Berechne die Höhe des Turms. Lösung: **4,8 m**. Typische Fehler: 7 (aehnlich-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Daumensprung schaust du mit ausgestrecktem Arm abwechselnd mit dem linken und dem rechten Auge über den Daumen. / Der Arm ist 60 cm lang, die Augen sind 6 cm voneinander entfernt. / Am Ziel springt der Daumen um 40 m. / Berechne die Entfernung zum Ziel. Lösung: **400 m**. Typische Fehler: 4 (faktor-kehrwert), 94 (aehnlich-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Situation im Maßstab 1 cm für 1 m. Ein Stab ist 2 m hoch und wirft 4 m Schatten. Ein Baum wirft zur selben Zeit 9 m Schatten. / Miss die Höhe des Baums und rechne nach. / Kontrollwert: Der Baum ist ▢ m hoch. Lösung: a = **4,5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Dreiecke sind ähnlich. / Berechne x. _(Bild: figur)_ Lösung: **8,4 cm**. Typische Fehler: 8,6 (aehnlich-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zelt ist vorne ein Dreieck: 2 m breit und 1,5 m hoch. / Ein Kinderzelt ist ähnlich und 1,6 m breit. / Höhe des Kinderzelts: ▢ m / Es ist ▢ m niedriger als das große Zelt. Lösung: a = **1,2**, b = **0,3**
+- `06` AFB III · _Argumentieren_ · Eine Leiter lehnt an einer Wand. Ihr Fuß steht 2 m von der Wand entfernt, oben berührt sie die Wand in 5 m Höhe. / Auf der Leiter ist in 2 m Höhe eine Sprosse. / Paul rechnet den waagerechten Abstand der Sprosse von der Wand: 2 · 2 : 5 = 0,8 m. / Beurteile.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 1,2 m.
+  - ☐ Stimmt nicht. Richtig ist 0 m.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ähnliche Dreiecke: gleiche Winkel durch Parallelen, rechte Winkel oder einen gemeinsamen Winkel. Stelle dann eine Verhältnisgleichung auf, auch mit Variablen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine 1,5 m große Person wirft einen 2 m langen Schatten. / Ein Mast wirft zur selben Zeit einen 5 m langen Schatten. / Berechne die Höhe des Masts. Lösung: **3,75 m**. Typische Fehler: 4,5 (aehnlich-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Leiter lehnt an einer Wand. Ihr Fuß steht 3 m von der Wand entfernt, oben berührt sie die Wand in 9 m Höhe. / Ein Ball liegt unter der Leiter, 1 m vom Fuß der Leiter entfernt. / Zeichne die Situation im Maßstab 1 cm für 1 m und berechne, wie hoch die Leiter über dem Ball ist. / Kontrollwert: ▢ m Lösung: a = **3**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Noah ist 1,8 m groß und steht 4 m von einer Straßenlaterne entfernt. / Er wirft einen 2 m langen Schatten. / Berechne die Höhe der Laterne. Lösung: **5,4 m**. Typische Fehler: 3,6 (sach-schritt-vergessen), 5,8 (aehnlich-addiert).
+- `04` AFB III · _Argumentieren_ · Ein Stab und ein Baum werfen zur selben Zeit Schatten. / Warum sind die beiden Schattendreiecke ähnlich? _(Bild: figur)_
+  - ☐ Die Schatten sind um gleich viel länger als die Höhen.
+  - ☐ Stab und Baum sind gleich hoch.
+  - ☑ Stab und Baum stehen senkrecht, und die Sonnenstrahlen sind parallel. Zwei Winkel stimmen überein (WW).
+  - ☐ Alle rechtwinkligen Dreiecke sind ähnlich.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dachgiebel ist ein Dreieck: 8 m breit und 5 m hoch. / Ein ähnlicher Giebel ist um 2 m breiter. / Berechne seine Höhe. Lösung: **6,25 m**. Typische Fehler: 7 (aehnlich-addiert), 4 (faktor-kehrwert).
+- `06` AFB III · _Argumentieren_ · Eine Person ist 1,8 m groß und steht 4 m von einer Laterne entfernt. Ihr Schatten ist 2 m lang. / Ida rechnet die Höhe der Laterne: 1,8 · 4 : 2 = 3,6 m. / Beurteile.
+  - ☑ Stimmt nicht. Richtig ist 5,4 m.
+  - ☐ Stimmt nicht. Richtig ist 5,8 m.
+  - ☐ Stimmt.
+
+## 9.3.4-S1: Ich kann Strahlensatzfiguren erkennen und mit dem 1. Strahlensatz Strecken auf den Strahlen berechnen.
+
+Grundlage, die F übt: In einer Figur aus zwei Strahlen und zwei Parallelen am Karogitter die Strecken ab S zählen und den Faktor ablesen
+
+Baut auf: 9.3.2-H2 (Ich kann fehlende Seitenlängen in ähnlichen Figuren berechnen.), 7.2.1-W2 (Ich kann Stufenwinkel und Wechselwinkel an geschnittenen Parallelen erkennen und berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Strahlen beginnen in S. Sind AC und BD parallel, gilt: Ist SB doppelt so lang wie SA, dann ist auch SD doppelt so lang wie SC. *Beispiel:* SA = 2 cm, SB = 4 cm: SB ist doppelt so lang. SC = 3 cm, also SD = 6 cm. *Lösungsschritt:* Vergleiche SA und SB auf dem einen Strahl. Nimm SC auf dem anderen Strahl genauso oft.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecken AC und BD sind parallel. / Wie lang ist SD? _(Bild: figur)_ Lösung: **8 cm**. Typische Fehler: 6 (aehnlich-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecken AC und BD sind parallel. / SB = ▢ cm / SB ist ▢-mal so lang wie SA. / Also ist SD = ▢ cm. _(Bild: figur)_ Lösung: a = **4**, b = **2**, c = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecken AC und BD sind parallel. / SA ist halb so lang wie SB. / Wie lang ist SC? _(Bild: figur)_ Lösung: **5 cm**. Typische Fehler: 20 (faktor-kehrwert), 7 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Strecken AC und BD sind parallel. / Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | Strecke in cm | bis A oder C | bis B oder D |
+  |---|---|---|
+  | unterer Strahl | 3 | 9 |
+  | oberer Strahl | 2 | **6** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Strecken AC und BD sind parallel. / Welche Länge hat SD? _(Bild: figur)_
+  - ☐ 4 cm
+  - ☑ 6 cm
+  - ☐ 7 cm
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecken AC und BD sind parallel. / Wie lang ist SB? _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 10 (aehnlich-addiert).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sind AC und BD parallel, haben die Strecken auf beiden Strahlen das gleiche Verhältnis: SB : SA = SD : SC. Das gilt auch für die Abschnitte: AB : SA = CD : SC. *Beispiel:* SA ist 4 cm lang, SB ist 6 cm lang. Es gilt 6 : 4 = 1,5. SC ist 3 cm lang, also ist SD 3 · 1,5 = 4,5 cm lang. *Lösungsschritt:* Berechne den Faktor auf dem Strahl, auf dem beide Strecken bekannt sind. Nimm die bekannte Strecke auf dem anderen Strahl damit mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Berechne SD. _(Bild: figur)_ Lösung: **7,5 cm**. Typische Fehler: 9 (aehnlich-addiert), 1,2 (faktor-kehrwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / SB : SA = ▢ / SD = ▢ cm _(Bild: figur)_ Lösung: a = **2,5**, b = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Berechne den Abschnitt CD. _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 5 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Berechne SC. _(Bild: figur)_ Lösung: **6 cm**. Typische Fehler: 24 (faktor-kehrwert), 8 (aehnlich-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In der Figur sind AC und BD nicht parallel. / Ben rechnet trotzdem: SB : SA = SD : SC. / Darf man das? _(Bild: figur)_
+  - ☑ Nein. / Gleiche Verhältnisse gibt es nur bei parallelen Strecken AC und BD.
+  - ☐ Ja. / Zwei Strahlen beginnen in S.
+  - ☐ Ja. / Die Strecken sehen fast parallel aus.
+- `06` AFB III · _Argumentieren_ · AC und BD sind parallel. / SA = 4 cm, SB = 6 cm und SC = 6 cm. / Jonas sagt: „SD = 8 cm, denn SB ist 2 cm länger als SA.“ / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / Richtig ist 9 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 4 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* 1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur. *Lösungsschritt:* Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Geraden AC und BD sind parallel. / Berechne SD mit dem 1. Strahlensatz. _(Bild: figur)_ Lösung: **10 cm**. Typische Fehler: 11,5 (aehnlich-addiert), 1,6 (faktor-kehrwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / SB = ▢ cm / Nach dem 1. Strahlensatz ist SD = ▢ cm. _(Bild: figur)_ Lösung: a = **5**, b = **7,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne zwei Strahlen, die in S beginnen. Trage auf dem ersten SA = 3 cm und SB = 4,5 cm ab, auf dem zweiten SC = 4 cm. / Zeichne durch A und C eine Gerade und durch B die Parallele dazu. Sie schneidet den zweiten Strahl in D. / Kontrollwert: SD = ▢ cm Lösung: a = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Berechne den Abschnitt CD. _(Bild: figur)_ Lösung: **1,5 cm**. Typische Fehler: 0,5 (aehnlich-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gerade Straßen beginnen an der Kreuzung S. Zwei Querwege zwischen den Straßen sind parallel. / Auf der ersten Straße sind es 400 m bis zum ersten und 600 m bis zum zweiten Querweg. / Auf der zweiten Straße sind es 500 m bis zum ersten Querweg. / Entfernung auf der zweiten Straße bis zum zweiten Querweg: ▢ m / Länge der zweiten Straße zwischen den Querwegen: ▢ m _(Bild: figur)_ Lösung: a = **750**, b = **250**
+- `06` AFB III · _Argumentieren_ · In der X-Figur sind AC und BD parallel. / SA = 2 cm, SB = 5 cm und SC = 3 cm. / Ben rechnet: SD = 3 · 2 : 5 = 1,2 cm. / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 6 cm.
+  - ☑ Stimmt nicht. Richtig ist 7,5 cm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* 1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst.
+
+- `01` AFB I · _Argumentieren_ · SA = 2 cm, SB = 3 cm, SC = 5 cm und SD = 7,5 cm. / Sind AC und BD parallel? Begründe. _(Bild: figur)_
+  - ☑ Ja. 3 : 2 = 7,5 : 5, nach der Umkehrung des 1. Strahlensatzes sind sie parallel.
+  - ☐ Nein. 3 − 2 ist nicht 7,5 − 5.
+  - ☐ Nein. Ohne Pfeile in der Zeichnung weiß man das nie.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne eine X-Figur mit Kreuzungspunkt S: SA = 6 cm, SC = 3 cm, auf der anderen Seite von S liegt B mit SB = 4 cm. / Zeichne durch B die Parallele zu AC. Sie schneidet die Gerade durch C und S in D. / Kontrollwert: SD = ▢ cm Lösung: a = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. Es gilt SA = x, AB = 3 cm, SC = 4 cm und CD = 6 cm. / Berechne x. Lösung: **2 cm**. Typische Fehler: 4,5 (faktor-kehrwert), 1 (aehnlich-addiert).
+- `04` AFB III · _Argumentieren_ · SA = 2 cm, SB = 4 cm, SC = 3 cm. Die Geraden AC und BD sind nicht parallel. / Ole rechnet mit dem 1. Strahlensatz: SD = 3 · 4 : 2 = 6 cm. / Beurteile. _(Bild: figur)_
+  - ☐ Richtig. Der Strahlensatz gilt für alle Strahlen.
+  - ☐ Falsch. Richtig ist SD = 3 · 2 : 4 cm.
+  - ☑ Falsch. Ohne Parallelen gilt der Strahlensatz nicht. SD lässt sich so nicht berechnen.
+  - ☐ Falsch. Richtig ist SD = 3 + 2 = 5 cm.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In der X-Figur sind AC und BD parallel. / SA = 4 cm, SB = 5 cm, SC = 2,4 cm. / SD = ▢ cm / CD = ▢ cm _(Bild: figur)_ Lösung: a = **3**, b = **5,4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Der 1. Strahlensatz gilt auch für die Abschnitte: SA : AB = SC : CD.
+  - ☑ Gilt SA : SB = SC : SD, dann sind AC und BD parallel.
+  - ☑ Bei der X-Figur liegen A und B auf verschiedenen Seiten von S.
+  - ☐ Der 1. Strahlensatz gilt auch, wenn AC und BD nicht parallel sind.
+
+## 9.3.4-S2: Ich kann mit dem 2. Strahlensatz Strecken auf den Parallelen berechnen und Sachaufgaben lösen.
+
+Grundlage, die F übt: In derselben Figur die Länge der beiden Parallelen zählen und mit dem Faktor der Strahlen vergleichen
+
+Baut auf: 9.3.4-S1 (Ich kann Strahlensatzfiguren erkennen und mit dem 1. Strahlensatz Strecken auf den Strahlen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei gerade Wege beginnen in S. Die Querwege sind parallel. Ist der Weg bis B doppelt so lang wie der Weg bis A, ist auch der Weg bis D doppelt so lang wie der Weg bis C. *Beispiel:* S bis A 20 m, S bis B 40 m: doppelt so weit. S bis C 30 m, also S bis D 60 m. *Lösungsschritt:* Vergleiche die beiden Wege auf der einen Seite. Nimm den Weg auf der anderen Seite genauso oft.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei gerade Wege beginnen am Brunnen S. / Die Zäune AC und BD sind parallel. / Wie weit ist es von S bis D? _(Bild: figur)_ Lösung: **120 m**. Typische Fehler: 100 (aehnlich-addiert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei gerade Wege beginnen am Brunnen S. / Die Zäune AC und BD sind parallel. / Der Weg bis B ist ▢-mal so lang wie der Weg bis A. / Von S bis D sind es ▢ m. _(Bild: figur)_ Lösung: a = **3**, b = **90**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei gerade Rohre beginnen im Punkt S. / Die Stützen AC und BD sind parallel. / S bis A ist halb so lang wie S bis B. / Wie lang ist das Rohr von S bis C? _(Bild: figur)_ Lösung: **60 cm**. Typische Fehler: 240 (faktor-kehrwert), 90 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei gerade Wege beginnen am Brunnen S. / Die Zäune sind parallel. / Ergänze die Tabelle. _(Bild: figur)_ 
+
+  | Weg in m | bis zum ersten Zaun | bis zum zweiten Zaun | bis zum dritten Zaun |
+  |---|---|---|---|
+  | unterer Weg | 20 | 40 | 60 |
+  | oberer Weg | 40 | **80** | **120** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei gerade Wege beginnen am Brunnen S. / Die Zäune AC und BD sind parallel. / Wie weit ist es auf dem oberen Weg von C bis D? _(Bild: figur)_ Lösung: **40 m**. Typische Fehler: 80 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schaukel hat zwei Stangen. / Sie stoßen oben in S zusammen. / Die Querstangen AC und BD sind parallel. / Wie lang ist die Stange von S bis D? _(Bild: figur)_
+  - ☐ 9 dm
+  - ☑ 12 dm
+  - ☐ 6 dm
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sind AC und BD parallel, gilt auch: BD : AC = SB : SA. Rechne immer mit den ganzen Strecken ab S, nicht mit dem Abschnitt AB. *Beispiel:* SA ist 2 cm lang, SB ist 3 cm lang, AC ist 4 cm lang. Es gilt 3 : 2 = 1,5. BD ist 4 · 1,5 = 6 cm lang. *Lösungsschritt:* Berechne SB : SA. Nimm AC mit diesem Faktor mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Berechne BD. _(Bild: figur)_ Lösung: **7,5 cm**. Typische Fehler: 9 (aehnlich-addiert), 1,2 (faktor-kehrwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / SB : SA = ▢ / BD = ▢ cm _(Bild: figur)_ Lösung: a = **1,5**, b = **4,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Stab AC und ein Baum BD stehen senkrecht. / Ihre Schatten enden im selben Punkt S. / Der Stab ist 1 m hoch. / Berechne die Höhe des Baums. _(Bild: figur)_ Lösung: **3 m**. Typische Fehler: 2 (strahlensatz-abschnitt), 7 (aehnlich-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / SA ist halb so lang wie SB. / Berechne AC. _(Bild: figur)_ Lösung: **2,5 cm**. Typische Fehler: 10 (faktor-kehrwert), 2 (aehnlich-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / Wie lang ist BD? _(Bild: figur)_
+  - ☐ 5 cm
+  - ☐ 1,5 cm
+  - ☑ 6 cm
+- `06` AFB III · _Argumentieren_ · AC und BD sind parallel. / SA = 4 cm, AB = 6 cm und AC = 2 cm. / Mia rechnet: BD = 2 · 6 : 4 = 3 cm. / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt nicht. / Richtig ist 8 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 5 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* 2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur. *Lösungsschritt:* Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In der X-Figur sind AC und BD parallel. / Berechne BD mit dem 2. Strahlensatz. _(Bild: figur)_ Lösung: **2,4 cm**. Typische Fehler: 2 (aehnlich-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Um die Breite AB eines Flusses zu bestimmen, steckt Lena am Ufer Stäbe ab. AC und BD sind parallel. / Sie misst SA = 20 m, AC = 16 m und BD = 36 m. / Berechne die Breite AB des Flusses. _(Bild: figur)_ Lösung: **25 m**. Typische Fehler: 45 (sach-schritt-vergessen), 20 (aehnlich-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Skizziere eine Lochkamera. Ein Baum ist 8 m hoch und 40 m vom Loch entfernt. Die Kamera ist 15 cm tief. / Berechne mit dem 2. Strahlensatz, wie hoch das Bild des Baums auf der Rückwand ist. / Kontrollwert: ▢ cm Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In der X-Figur sind AC und BD parallel. / Berechne AC. _(Bild: figur)_ Lösung: **1,6 cm**. Typische Fehler: 10 (faktor-kehrwert), 1 (aehnlich-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein 1,8 m hoher Stab steht 6 m vor einem Baum. Die Schattenspitzen von Stab und Baum fallen im Punkt S zusammen, 4 m hinter dem Stab. / Entfernung von S bis zum Baum: ▢ m / Höhe des Baums: ▢ m Lösung: a = **10**, b = **4,5**
+- `06` AFB III · _Argumentieren_ · AC und BD sind parallel. / SA = 4 cm, AB = 2 cm und AC = 3 cm. / Tom rechnet mit dem 2. Strahlensatz: BD : AC = AB : SA, also BD = 1,5 cm. / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt nicht. Richtig ist 5 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 4,5 cm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* 2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In der X-Figur sind AC und BD parallel. / SA = 4 cm, SB = 3 cm und AC = 6 cm. / BD = ▢ cm / AB = ▢ cm _(Bild: figur)_ Lösung: a = **4,5**, b = **7**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Um die Breite AB eines Flusses zu bestimmen, misst Ole am Ufer SA = 20 m, AC = 8 m und BD = 18 m. AC und BD sind parallel. / Zeichne eine Skizze im Maßstab 1 cm für 2 m und berechne die Breite des Flusses. / Kontrollwert: AB = ▢ m Lösung: a = **25**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. Es gilt AC = 5 cm, BD = 8 cm, AB = 6 cm und SA = x. / Berechne x. Lösung: **10 cm**. Typische Fehler: 3,75 (strahlensatz-abschnitt), 9,6 (faktor-kehrwert).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · AC und BD sind parallel. / SA = 3 cm, AB = 3 cm, AC = 2 cm. / Tom rechnet: BD : AC = AB : SA, also BD = 2 cm. / Finde den Fehler. _(Bild: figur)_
+  - ☐ BD ist AC + AB = 5 cm.
+  - ☐ Es fehlt nichts, die Rechnung stimmt.
+  - ☑ Beim 2. Strahlensatz gehören die Parallelen zu den ganzen Strecken ab S: BD : AC = SB : SA.
+  - ☐ Der 2. Strahlensatz gilt nur bei der X-Figur.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Mit einer Lochkamera wird ein Turm abgebildet. Die Kamera ist 8 cm tief, das Bild des Turms ist 2,5 cm hoch. / Der Turm ist 50 m hoch. Wie weit ist er vom Loch entfernt? Lösung: **160 m**. Typische Fehler: 1,6 (massstab-einheit).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Beim 2. Strahlensatz gilt BD : AC = SB : SA.
+  - ☑ Der 2. Strahlensatz gilt auch bei der X-Figur.
+  - ☐ Beim 2. Strahlensatz gilt BD : AC = AB : SA.
+  - ☐ Aus BD : AC = SB : SA folgt immer, dass AC und BD parallel sind.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -2448,14 +3177,17 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `wurzelgl-probe-fehlt` | Nennt bei einer Wurzelgleichung eine Scheinlösung als Lösung, weil die Probe fehlt. | Beim Quadrieren können Zahlen dazukommen, die die Gleichung gar nicht lösen. Setze jede Zahl in die Ausgangsgleichung ein. | Du machst bei Wurzelgleichungen jetzt immer die Probe. |
 | `wurzelgl-eine-seite` | Quadriert nur eine Seite der Wurzelgleichung oder lässt nur das Wurzelzeichen weg. | Quadriere beide Seiten. Aus √x = 5 wird x = 25, denn 5² = 25. | Du quadrierst jetzt beide Seiten der Gleichung. |
 | `sach-negative-loesung` | Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge. | Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ. | Du prüfst jetzt jede Lösung an der Frage der Aufgabe. |
+| `aehnlich-addiert` | Vergrößert, indem zu jeder Länge dieselbe Zahl addiert wird, statt jede Länge mit dem Faktor malzunehmen. | Beim Vergrößern wird jede Länge malgenommen. Aus 2 und 4 werden mit dem Faktor 2 die Längen 4 und 8, nicht 4 und 6. | Du nimmst beim Vergrößern jede Länge mal. |
+| `flaeche-faktor-k` | Nimmt an, der Flächeninhalt wachse mit demselben Faktor k wie die Längen, statt mit k · k. | Länge und Breite werden beide mit k malgenommen. Der Flächeninhalt wird deshalb k · k-mal so groß, beim Faktor 2 also viermal so groß. | Du weißt jetzt: Beim Faktor 2 wird die Fläche viermal so groß. |
+| `faktor-kehrwert` | Vertauscht Originalfigur und Bildfigur: rechnet mit k statt mit 1⁄k oder nimmt mal, wo geteilt werden muss. | Der Faktor k führt von der Originalfigur zur Bildfigur. Rechnest du von der Bildfigur zurück, teilst du durch k. | Du achtest jetzt auf die Richtung vom Original zum Bild. |
+| `winkel-mitvergroessert` | Meint, beim Vergrößern würden auch die Winkel größer, und nimmt Winkel mit dem Faktor mal. | Beim Vergrößern ändern sich nur die Längen. Die Winkel bleiben gleich groß, sonst ändert sich die Form. | Du weißt jetzt: Beim Vergrößern bleiben die Winkel gleich. |
+| `aehnlich-gleiche-form` | Hält zwei Figuren derselben Art für ähnlich, ohne die Seitenverhältnisse zu prüfen („alle Rechtecke sind ähnlich“). | Zwei Rechtecke sind nur ähnlich, wenn beide Seiten mit demselben Faktor malgenommen sind. Prüfe die Verhältnisse der Seiten. | Du prüfst jetzt die Seitenverhältnisse und nicht nur die Form. |
+| `strahlensatz-abschnitt` | Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S. | Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen. | Du nimmst bei den Parallelen jetzt die ganze Strecke ab S. |
+| `strahlensatz-ohne-parallele` | Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind. | Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln. | Du prüfst jetzt zuerst die Parallelen. |
+| `ecken-falsch-zugeordnet` | Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln. | Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören. | Du ordnest die Ecken jetzt nach gleichen Winkeln zu. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 9.3.1-L1 Ich kann Figuren verkleinern, vergrößern und den entsprechenden Faktor dazu bestimmen. Baut auf: nur Grundschulstoff
-- 9.3.X1-L1 Ich kann Figuren verkleinern und vergrößern, den Faktor k bestimmen und mit negativen Faktoren umgehen. Baut auf: nur Grundschulstoff
-- 9.3.2-L1 Ich kann ähnliche Figuren erkennen und die Ähnlichkeit begründen. Baut auf: nur Grundschulstoff
-- 9.3.3-L1 Ich kann die Ähnlichkeitssätze für Dreiecke anwenden. Baut auf: nur Grundschulstoff
-- 9.3.4-L1 Ich kann Strahlensatzfiguren erkennen und Strahlensätze anwenden. Baut auf: nur Grundschulstoff
 - 9.4.1-L1 Ich kann mit dem Satz des Pythagoras Hypotenusen- und Kathetenquadrate berechnen und die Rechtwinkligkeit von Dreiecken überprüfen. Baut auf: nur Grundschulstoff
 - 9.4.X1-L1 Ich kann den Satz des Pythagoras beweisen. Baut auf: nur Grundschulstoff
 - 9.4.X2-L1 Ich kann die Umkehrung des Satzes des Pythagoras beweisen. Baut auf: nur Grundschulstoff
