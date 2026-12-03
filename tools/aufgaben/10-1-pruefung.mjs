@@ -115,7 +115,7 @@ export function pruefung10() {
         { bild: sach(d, hu, { ank: d, geg: hu, hyp: 's', wp: 'α', e: 'm' }), nachweis: [RU(`tan⁻¹(${hu} : ${d})`, 'al'), RU(`√(${d}² + ${hu}²)`, 's'), RU(`${hu} : ${d} · 100`, 'p'), WMASS('A', 'B', 'C', 'al')] }), ['al', 's', 'p']); },
     () => OHNE(aw(Z('Begründe für einen spitzen Winkel α im rechtwinkligen Dreieck: tan α = sin α : cos α.'),
       [opt('sin α : cos α = (Gegenkathete : Hypotenuse) : (Ankathete : Hypotenuse). Die Hypotenuse kürzt sich, es bleibt Gegenkathete : Ankathete, also tan α.', true),
-        opt('Weil sin α und cos α zusammen 1 ergeben.', false, null), opt('Das gilt nur für α = 45°.', false, null), opt('tan α ist sin α · cos α, das ist dasselbe.', false, BU)], hP1E,
+        opt('Weil sin α und cos α zusammen 1 ergeben.', false, null), opt('Das gilt nur für α = 45°.', false, null), opt('Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.', false, BU)], hP1E,
       { nachweis: [FREI('Hypotenuse kürzt sich')] })),
     () => { const r = wahl([4, 5, 6, 8]), s = 2 * r * sinG(30), A = 6 * 0.5 * r * r * sinG(60);
       return TOL(luecken(Z(`Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius ${r} m.`, 'Berechne den Flächeninhalt und den Umfang des Beets.', ENDE, 'A ≈ {{A}} m²', 'u ≈ {{u}} m'),

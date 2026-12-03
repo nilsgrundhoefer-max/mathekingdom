@@ -18,7 +18,7 @@ const KW = (s, a, b, w) => ({ s, a, b, ...(typeof w === 'number' ? { wert: w } :
 const pyr4 = (a, h, o = {}) => ({ art: 'koerper', form: 'pyramide', grund: [[0, 0], [a, 0], [a, a], [0, a]], h, namen: true, ...o });
 // Pyramide mit dem Dreieck MNS (M Mitte der Grundfläche, N Mitte der Kante BC, rechter Winkel bei M). Neigungswinkel der Seitenfläche bei N.
 const pyrF = (a, h, { k, hh, hs, kante, w, e = 'cm' } = {}) => pyr4(a, h, { hilfspunkte: { M: ['A', 'C'], N: ['B', 'C'] }, hilfsnamen: { M: 200, N: 0 }, dreiecke: [['M', 'N', 'S']],
-  strecken: [KS('M', 'N', k ?? null, e, { stil: 'hilfs', seite: -1 }), KS('M', 'S', hh ?? null, e, { stil: 'hilfs' }), KS('N', 'S', hs ?? null, e)], rechte: [{ s: 'M', a: 'N', b: 'S' }],
+  strecken: [KS('M', 'N', k ?? null, e, { stil: 'hilfs' }), KS('M', 'S', hh ?? null, e, { stil: 'hilfs' }), KS('N', 'S', hs ?? null, e)], rechte: [{ s: 'M', a: 'N', b: 'S' }],
   masse: kante != null ? [KM('A', 'B', kante, e)] : [], ...(w != null ? { winkel: [KW('N', 'M', 'S', w)] } : {}) });
 // Pyramide mit dem Dreieck MCS (halbe Diagonale, Höhe, Seitenkante). Winkel der Seitenkante bei C.
 const pyrK = (a, h, { mc, hh, s, kante, w, e = 'cm' } = {}) => pyr4(a, h, { hilfspunkte: { M: ['A', 'C'] }, hilfsnamen: { M: 200 }, dreiecke: [['M', 'C', 'S']],
@@ -34,14 +34,14 @@ const qSchnitt = (a, b, c, { masse = [], w, bg, e = 'cm' } = {}) => quader(a, b,
 // Prismen liegend: Die Grundfläche steht vorn in wahrer Größe, die Länge l läuft nach hinten.
 const prisma = (grund, l, o = {}) => ({ art: 'koerper', form: 'prisma', grund: grund.map(([u, v]) => [RZ(u), RZ(v)]), h: l, namen: true, ...o });
 // Dach: Dreieck ABC vorn (A, B unten, C oben), M Mitte von AB.
-const dach = (b, hd, l, o = {}) => prisma([[0, 0], [b, 0], [b / 2, hd]], l, { hilfspunkte: { M: ['A', 'B'] }, hilfsnamen: { M: 270 }, dreiecke: [['A', 'M', 'C']], rechte: [{ s: 'M', a: 'B', b: 'C' }], ...o });
+const dach = (b, hd, l, o = {}) => prisma([[0, 0], [b, 0], [b / 2, hd]], l, { namen: ['A', 'B'], hilfspunkte: { M: ['A', 'B'] }, hilfsnamen: { M: 270 }, dreiecke: [['A', 'M', 'C']], rechte: [{ s: 'M', a: 'B', b: 'C' }], ...o });
 // Keil: rechtwinkliges Dreieck ABC vorn, rechter Winkel bei A, Winkel bei B.
-const keil = (l, h, t, o = {}) => prisma([[0, 0], [l, 0], [0, h]], t, o);
+const keil = (l, h, t, o = {}) => prisma([[0, 0], [l, 0], [0, h]], t, { namen: ['A', 'B', 'C'], ...o });
 // Haus: Fünfeck ABCDE vorn (Wand bis C und E, First D), N Mitte von CE.
-const haus = (b, w, hd, l, o = {}) => prisma([[0, 0], [b, 0], [b, w], [b / 2, w + hd], [0, w]], l, { hilfspunkte: { N: ['C', 'E'] }, hilfsnamen: { N: 270 }, dreiecke: [['C', 'N', 'D']], rechte: [{ s: 'N', a: 'C', b: 'D' }], ...o });
+const haus = (b, w, hd, l, o = {}) => prisma([[0, 0], [b, 0], [b, w], [b / 2, w + hd], [0, w]], l, { namen: false, hilfspunkte: { _N: ['C', 'E'] }, dreiecke: [['C', '_N', 'D']], rechte: [{ s: '_N', a: 'C', b: 'D' }], ...o });
 // Kegel als Schnitt durch die Spitze: Dreieck ABS mit der Höhe MS.
 const kegel = (r, h, { masse = [], winkel = [] } = {}) => figur({ punkte: { A: [-r, 0], B: [r, 0], S: [0, h], M: [0, 0] },
-  linien: [['A', 'B'], ['B', 'S'], ['S', 'A'], ['M', 'S', { stil: 'hilfs' }]], masse, winkel: [RECHT('M', 'B', 'S'), ...winkel] });
+  linien: [['A', 'B'], ['B', 'S'], ['S', 'A'], ['M', 'S', { stil: 'hilfs' }]], masse, winkel: [RECHT('M', 'B', 'S'), ...winkel], ohneName: ['M'] });
 // Graben im Querschnitt: Sohle AB (u), oben DC, Tiefe t, jede Böschung x breit. Q liegt über B.
 const graben = (u, t, x, { masse = [], winkel = [] } = {}) => figur({ punkte: { D: [0, t], A: [x, 0], B: [x + u, 0], C: [2 * x + u, t], Q: [x + u, t] },
   linien: [['D', 'A'], ['A', 'B'], ['B', 'C'], ['D', 'C'], ['B', 'Q', { stil: 'hilfs' }]], masse, winkel: [RECHT('Q', 'B', 'C'), ...winkel] });
@@ -95,9 +95,9 @@ export function raum10() {
     () => { const a = wahl([6, 8, 10]), h = wahl([5, 6, 7, 9]), mc = (a * W2) / 2, al = atanG(h / mc);
       return zrm(Z('Die Pyramide hat eine quadratische Grundfläche.', 'Berechne den Winkel α zwischen der Kante CS und der Grundfläche.', ENDE), al, [[atanG(h / (a / 2)), SS], [atanG(mc / h), KV]], hK1G,
         { einheit: '°', bild: pyrK(a, h, { hh: h, kante: a, w: 'α' }), nachweis: [RU(`tan⁻¹(${h} : (${a} · √2 : 2))`), KWI('C', 'M', 'S')] }); },
-    () => { const r = wahl([3, 4, 5, 6]), h = wahl([7, 8, 9, 10]), al = atanG(h / r);
+    () => { const r = wahl([4, 5, 6]), h = wahl([6, 7, 8]), al = atanG(h / r);
       return zr(Z('Das Bild zeigt einen Schnitt durch die Spitze eines Kegels.', 'Berechne den Winkel α zwischen Grundfläche und schräger Seite.', RUNDE), al, [[atanG(r / h), KV], [atanG(h / (2 * r)), HV]], hK1G,
-        { einheit: '°', bild: kegel(r, h, { masse: [FM('M', 'B', 'r', r), FM('M', 'S', 'h', h)], winkel: [WI('B', 'S', 'A', 'α')] }), nachweis: [RU(`tan⁻¹(${h} : ${r})`), WMASS('B', 'S', 'A')] }); },
+        { einheit: '°', bild: kegel(r, h, { masse: [FM('A', 'M', 'r', r), FM('M', 'S', 'h', h)], winkel: [WI('B', 'S', 'A', 'α')] }), nachweis: [RU(`tan⁻¹(${h} : ${r})`), WMASS('B', 'S', 'A')] }); },
     () => { const a = wahl([6, 8, 10]), al = wahl(GRAD_G.filter((x) => x > 40)), h = (a / 2) * tanG(al), V = (a * a * h) / 3;
       return TOL(luecken(Z(`Eine quadratische Pyramide hat die Grundkante a = ${a} cm.`, `Der Neigungswinkel der Seitenfläche ist ${g(al)}.`, 'Berechne die Höhe h und das Volumen V.', ENDE, 'h ≈ {{h}} cm', 'V ≈ {{V}} cm³'),
         { h: lr(h, [[a * tanG(al), HV], [(a / 2) * sinG(al), KV]]), V: lr(V, [[a * a * h, SF], [a * a * runde(h, 0) / 3, ZR]]) }, hK1G,
@@ -129,7 +129,7 @@ export function raum10() {
         { einheit: 'm²', bild: pyrF(a, RZ((a / 2) * tanG(al)), { kante: a, hs: 'hₛ', w: al, e: 'm' }), nachweis: [RU(`4 · ${a} · (${a} : 2 : cos ${g(al)}) : 2`)] }); },
     () => OHNE(aw(Z('Bei einer quadratischen Pyramide vergleicht man zwei Winkel mit der Grundfläche.', 'Beurteile: Die Seitenkante ist immer flacher geneigt als die Seitenfläche.'),
       [opt('Stimmt. Beide Hilfsdreiecke haben die Höhe h. Die halbe Diagonale ist länger als die halbe Kante. Also ist der Tangens bei der Seitenkante kleiner.', true),
-        opt('Stimmt nicht. Die Seitenkante ist länger, also ist sie steiler.', false, HS), opt('Stimmt nicht. Beide Winkel sind immer gleich groß.', false, null), opt('Das hängt nur von der Grundkante ab.', false, SF)], hK1M,
+        opt('Stimmt nicht. Die Seitenkante ist länger als die Seitenhöhe. Eine längere Strecke bei gleicher Höhe ist immer steiler, also ist die Kante steiler.', false, HS), opt('Stimmt nicht. Beide Winkel sind immer gleich groß.', false, null), opt('Das hängt nur von der Grundkante ab.', false, SF)], hK1M,
       { nachweis: [FREI('tan β = h : (a · √2 : 2) < tan α = h : (a : 2)')] })),
   ]);
 
@@ -185,8 +185,8 @@ export function raum10() {
         { einheit: 'cm', bild: keil(l, h, t, { strecken: [KS('B', 'C', 's')], masse: [KM('A', 'C', h), KM('B', 'E', t)], rechte: [{ s: 'A', a: 'B', b: 'C' }], dreiecke: [['A', 'B', 'C']], winkel: [KW('B', 'A', 'C', al)] }),
           nachweis: [RU(`${h} : sin ${g(al)}`), KOE('B', 'C')] }); },
     () => { const b = wahl([6, 8, 10]), al = wahl([30, 35, 40]), l = wahl([8, 10]);
-      return OHNE(aw(Z('Das Prisma hat die Form eines Dachs.', 'Kreuze die Ankathete zum Winkel α im farbigen Dreieck an.'), [opt('Die Strecke von A bis M', true), opt('Die Strecke von M bis C', false, KV), opt('Die Kante von A bis C', false, HF)], hK2F,
-        { bild: dach(b, (b / 2) * tanG(al), l, { strecken: [KS('M', 'C', null, 'm', { stil: 'hilfs' })], winkel: [KW('A', 'B', 'C', { n: 'α' })] }), nachweis: [FREI('Im Dreieck AMC liegt der rechte Winkel bei M, an α liegt AM')] })); },
+      return OHNE(aw(Z('Das Prisma hat die Form eines Dachs.', 'Kreuze die Ankathete zum Winkel α im farbigen Dreieck an.'), [opt('Die Strecke von A bis M', true), opt('Die Strecke von M bis zur Spitze', false, KV), opt('Die schräge Kante von A zur Spitze', false, HF)], hK2F,
+        { bild: dach(b, (b / 2) * tanG(al), l, { strecken: [KS('M', 'C', null, 'm', { stil: 'hilfs' })], winkel: [KW('A', 'B', 'C', { n: 'α' })] }), nachweis: [FREI('Im Dreieck aus A, M und der Spitze liegt der rechte Winkel bei M, an α liegt AM')] })); },
   ]);
 
   const hK2G = H('G', 'Zerlege den Körper in Teile. Suche das rechtwinklige Dreieck mit dem Winkel. Rechne mit dem Ergebnis weiter.',
@@ -203,14 +203,14 @@ export function raum10() {
         { bild: keil(l, h, t, { strecken: [KS('A', 'C', 'h')], masse: [KM('A', 'B', l), KM('B', 'E', t)], rechte: [{ s: 'A', a: 'B', b: 'C' }], dreiecke: [['A', 'B', 'C']], winkel: [KW('B', 'A', 'C', al)] }),
           nachweis: [RU(`${l} · tan ${g(al)}`, 'h'), RU(`${l} · ${l} · tan ${g(al)} : 2 · ${t}`, 'V'), KOE('A', 'C', 'h')] }), ['h', 'V']); },
     () => { const a = wahl([6, 8, 10]), b = wahl([4, 5, 6]), al = wahl(GRAD_G.filter((x) => x > 30 && x < 60)), c = b * tanG(al), A = (a * b) / cosG(al);
-      return zrm(Z('Die farbige Fläche geht schräg durch den Quader.', 'Berechne ihren Flächeninhalt.', ENDE), A, [[a * b, HS], [a * b * cosG(al), FU], [a * c, KV]], hK2G,
-        { einheit: 'cm²', bild: qSchnitt(a, b, RZ(c), { masse: [KM('A', 'B', a), KM('B', 'C', b)], w: al }), nachweis: [RU(`${a} · ${b} : cos ${g(al)}`)] }); },
+      return zrm(Z(`Der Quader ist ${a} cm lang und ${b} cm tief.`, 'Die farbige Fläche geht schräg durch den Quader.', 'Berechne ihren Flächeninhalt.', ENDE), A, [[a * b, HS], [a * b * cosG(al), FU], [a * c, KV]], hK2G,
+        { einheit: 'cm²', bild: qSchnitt(a, b, RZ(c), { masse: [KM('A', 'B', a)], w: al }), nachweis: [RU(`${a} · ${b} : cos ${g(al)}`)] }); },
     () => { const u = wahl([2, 3, 4]), t = wahl([1.5, 2, 2.5]), al = wahl([35, 40, 50, 55]), x = t / tanG(al);
       return zr(Z('Das Bild zeigt den Querschnitt eines Grabens.', 'Berechne das Stück x.', RUNDE), x, [[t * tanG(al), FU], [t / sinG(al), KV]], hK2G,
         { einheit: 'm', bild: graben(u, t, x, { masse: [FZ('A', 'B', u, 'm'), FM('B', 'Q', 't', t, 'm'), FQ('Q', 'C', 'x')], winkel: [WI('C', 'B', 'Q', al)] }), nachweis: [RU(`${n2t(t)} : tan ${g(al)}`), MASS('Q', 'C')] }); },
     () => { const b = wahl([8, 9, 10, 11]), w = wahl([5, 5.5, 6]), al = wahl(GRAD_G.filter((x) => x < 50)), l = wahl([10, 12]), hd = (b / 2) * tanG(al), H0 = w + hd;
       return zrm(Z(`Ein Haus ist ${b} m breit.`, `Die Wände sind ${n2t(w)} m hoch.`, `Das Dach ist um ${g(al)} geneigt.`, 'Berechne die Höhe des ganzen Hauses.', ENDE), H0, [[hd, SS], [w + b * tanG(al), HV]], hK2G,
-        { einheit: 'm', bild: haus(b, w, hd, l, { strecken: [KS('N', 'D', null, 'm', { stil: 'hilfs' })], masse: [KM('A', 'B', b, 'm'), KM('B', 'C', w, 'm'), KM('B', 'G', l, 'm')], winkel: [KW('C', 'E', 'D', al)] }),
+        { einheit: 'm', bild: haus(b, w, hd, l, { strecken: [KS('_N', 'D', null, 'm', { stil: 'hilfs' })], masse: [KM('A', 'B', b, 'm'), KM('B', 'C', w, 'm'), KM('B', 'G', l, 'm')], winkel: [KW('C', 'E', 'D', al)] }),
           nachweis: [RU(`${n2t(w)} + ${b} : 2 · tan ${g(al)}`)] }); },
     () => { const kk = kind(), b = wahl([8, 10, 12]), al = wahl([25, 30, 35]), falsch = b * tanG(al), richtig = (b / 2) * tanG(al);
       return TR(ur(Z(`Ein Dach ist ${b} m breit und um ${g(al)} geneigt.`, `${kk} rechnet für die Höhe: h = ${b} · tan ${g(al)} ≈ ${n2t(runde(falsch, 1))}`, 'Beurteile.'), runde(falsch, 1), runde(richtig, 1), HV,
@@ -267,7 +267,7 @@ export function raum10() {
     () => { const b = wahl([8, 9, 10, 12]), w = wahl([5, 6]), H0 = w + wahl([2.5, 3, 3.5, 4]), l = wahl([10, 12]), al = atanG((H0 - w) / (b / 2)), s = Math.hypot(b / 2, H0 - w), A = 2 * s * l;
       return TOL(luecken(Z(`Ein Haus ist ${b} m breit, ${l} m lang und ${n2t(H0)} m hoch.`, `Die Wände sind ${w} m hoch.`, 'Berechne die Dachneigung und den Inhalt beider Dachflächen.', ENDE, 'α ≈ {{al}}°', 'A ≈ {{A}} m²'),
         { al: lr(al, [[atanG((H0 - w) / b), HV], [atanG(H0 / (b / 2)), SS]]), A: lr(A, [[s * l, SF], [b * l, HS]]) }, hK2E,
-        { bild: haus(b, w, H0 - w, l, { strecken: [KS('N', 'D', null, 'm', { stil: 'hilfs' })], masse: [KM('A', 'B', b, 'm'), KM('B', 'C', w, 'm'), KM('B', 'G', l, 'm')], winkel: [KW('C', 'E', 'D', 'α')] }),
+        { bild: haus(b, w, H0 - w, l, { strecken: [KS('_N', 'D', null, 'm', { stil: 'hilfs' })], masse: [KM('A', 'B', b, 'm'), KM('B', 'C', w, 'm'), KM('B', 'G', l, 'm')], winkel: [KW('C', 'E', 'D', 'α')] }),
           nachweis: [RU(`tan⁻¹((${n2t(H0)} − ${w}) : ${b / 2})`, 'al'), RU(`2 · √(${b / 2}² + (${n2t(H0)} − ${w})²) · ${l}`, 'A'), KWI('C', 'E', 'D', 'al')] }), ['al', 'A']); },
     () => { const kk = kind(), u = wahl([4, 5, 6]), o = wahl([10, 11, 13]), al = wahl([32, 36, 38, 42]), t = ((o - u) / 2) * tanG(al), A = ((u + o) / 2) * t, falsch = ((u + o) / 2) * runde(t, 0), rA = runde(A, 1), rF = runde(falsch, 1);
       if (Math.abs(rA - rF) < 0.3) return null;

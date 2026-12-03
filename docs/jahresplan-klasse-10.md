@@ -1,0 +1,123 @@
+# Jahresplan Klasse 10
+
+Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 10, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744301-1), und das Kompetenzraster des Verlags zu Klasse 10 (Klett 2020), dazu die Kopiervorlagen „Was kann ich?“ zu den Kapiteln 1, 2, 3, 5 und 6. Maßstab für das Niveau ist die Abschlussprüfung zum Realschulabschluss in Baden-Württemberg, Haupttermin 2023 (Pflichtteil A1 ohne Taschenrechner, A2 und Wahlteil B). Alles hat die Lehrkraft am 03.12.2026 geliefert.
+
+Klasse 10 dient ganz der Vorbereitung auf die Abschlussprüfung. Die Prüfung liegt Anfang Mai; bis dahin läuft das ganze Jahr auf sie zu.
+
+Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel 1 bis 6, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 6.
+Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut ist bisher Kapitel 1.
+
+## Regeln
+
+- **Niveaustufen**: F, G, M und E bleiben. M entspricht dem Realschulabschluss (Pflichtteil A1 und A2), E dem Wahlteil B. F und G fangen Kinder auf, die den Hauptschulabschluss nach Klasse 10 anstreben oder Lücken haben.
+- **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
+- **EXTRA am Computer** (Tabellenkalkulation, Alternative Anlageformen): lässt sich nicht automatisch auswerten und entfällt.
+- **Sternchen** (nicht verbindlich für den Hauptschulabschluss): Marke „Pflicht ab M“ mit Aufgaben auf allen vier Stufen (ADR 0044). Das gilt für 2.5, 4.3 und 4.4, dazu für 1.6, obwohl das Buch dort kein Sternchen setzt (die Prüfung fragt den Einheitskreis kaum ab).
+- **Prüfungsaufgaben**: Jedes Kapitel endet mit einem Meilenstein „Prüfungsaufgaben“. Auf M und E sind die Aufgaben lang und mehrteilig wie in A2 und B, auf F und G kurz wie in A1.
+- **Taschenrechner**: Jede Aufgabe sagt, ob sie mit oder ohne Taschenrechner gerechnet wird. Gerundet wird auf eine Stelle nach dem Komma (Längen, Flächen, Winkel).
+- **Wiederholter Stoff** (Kapitel 3, 4.2, 5.1 bis 5.5 und 6) wird auf Prüfungsniveau gehoben. Die Lernziele aus Klasse 7 bis 9 stehen als Voraussetzung davor.
+- **Merkzettel** sind die Formelsammlung der Kinder.
+- Zwei Lernziele je Meilenstein, eines je Abstecher, je sechs Aufgaben auf F, G, M und E.
+- **Kapitel 7\*** des Buchs („Vorbereitung auf die Oberstufe“) liegt nach der Prüfung und wird nicht gebaut. An seine Stelle tritt „Fit für die Prüfung“.
+
+## Richtwerte
+
+| Kapitel | Wochen |
+|---|---|
+| 1 Trigonometrie | 6 |
+| 2 Potenzen | 3 |
+| 3 Körper | 5 |
+| 4 Exponentialrechnung | 3 |
+| 5 Lineare und quadratische Funktionen | 4 |
+| 6 Zufall und Wahrscheinlichkeit | 2 |
+| 7 Fit für die Prüfung | 3 |
+
+## Kapitel 1: Trigonometrie
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 1.1 | Sinus. Kosinus. Tangens |  | **S1** Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.<br>**S2** Ich kann mit dem Taschenrechner Sinus, Kosinus und Tangens eines Winkels und den Winkel zu einem Wert bestimmen. |
+| 1.2 | Berechnungen am rechtwinkligen Dreieck |  | **R1** Ich kann im rechtwinkligen Dreieck fehlende Seitenlängen mit Sinus, Kosinus und Tangens berechnen.<br>**R2** Ich kann im rechtwinkligen Dreieck fehlende Winkel berechnen und Sachaufgaben lösen. |
+| 1.3 | Berechnungen am allgemeinen Dreieck |  | **A1** Ich kann ein allgemeines Dreieck mit einer Höhe in rechtwinklige Teildreiecke zerlegen und Seiten und Winkel berechnen.<br>**A2** Ich kann Umfang und Flächeninhalt allgemeiner Dreiecke berechnen. |
+| 1.4 | Trigonometrie in der Ebene |  | **V1** Ich kann in gleichschenkligen Dreiecken, Rechtecken, Rauten, Trapezen und regelmäßigen Vielecken Strecken und Winkel berechnen.<br>**V2** Ich kann in zusammengesetzten Figuren Strecken, Winkel und Flächeninhalte über mehrere Teildreiecke berechnen. |
+| 1.5 | Trigonometrie im Raum |  | **K1** Ich kann in Quader, Pyramide und Kegel Strecken und Winkel berechnen, zum Beispiel Höhen und Neigungswinkel.<br>**K2** Ich kann in Prismen und zusammengesetzten Körpern Strecken, Winkel und Schnittflächen berechnen. |
+| 1.6 | Einheitskreis und Sinusfunktion | Pflicht ab M | **U1** Ich kann Sinus und Kosinus am Einheitskreis ablesen, auch für Winkel über 90°.<br>**U2** Ich kann den Graphen der Sinusfunktion lesen und Werte und Winkel bestimmen. |
+| 1.7 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zur Trigonometrie lösen, auch wenn sie mehrere Schritte und Teilfiguren verbinden. |
+
+Gebaut in Version 0.103 (ADR 0086): 13 Lernziele, zusammen 312 Aufgaben, 6 je Niveau und Lernziel. Kein Sinussatz und kein Kosinussatz; allgemeine Dreiecke werden über eine Höhe zerlegt, die Flächenformel mit sin gibt es ab M. Der Taschenrechner ist ab F erlaubt, 76 Aufgaben (Benennen, Aufstellen, Ablesen) gehen ausdrücklich ohne. Strecken mit Überstrich erst ab M. Heftaufgaben in R2, A2, V2, K1, K2 und P1 je eine auf M und E, zusammen 12, jede mit Kontrollwert.
+
+## Kapitel 2: Potenzen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 2.1 | Potenzen mit einer ganzen Zahl als Exponent |  | Ich kann Potenzen mit einer ganzen Zahl im Exponenten berechnen. |
+| 2.2 | Potenzen mit gleicher Basis |  | Ich kann die Rechenregeln für Potenzen mit gleicher Basis anwenden. |
+| 2.3 | Potenzen mit gleichem Exponenten |  | Ich kann die Rechenregeln für Potenzen mit gleichem Exponenten anwenden. |
+| 2.4 | Wissenschaftliche Schreibweise |  | Ich kenne die wissenschaftliche Schreibweise und kann Potenzen in verschiedene Schreibweisen umwandeln. |
+| 2.5 | Potenzen mit einer rationalen Zahl als Exponent | Pflicht ab M | Ich kann die Rechenregeln für Potenzen mit einer rationalen Zahl im Exponenten anwenden. |
+| 2.6 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner. |
+
+## Kapitel 3: Körper
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 3.1 | Prisma. Zylinder |  | Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen. |
+| 3.2 | Pyramide |  | Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen. |
+| 3.3 | Kegel. Oberflächeninhalt |  | Ich kenne die geometrischen Besonderheiten des Kegels und kann dessen Oberflächeninhalt berechnen. |
+| 3.4 | Kegel. Volumen |  | Ich kann das Volumen eines Kegels berechnen. |
+| 3.X1 | Satz von Cavalieri | EXTRA | Ich kann den Satz von Cavalieri formulieren und ihn anwenden. |
+| 3.5 | Kugel. Volumen |  | Ich kann das Volumen einer Kugel berechnen. |
+| 3.6 | Kugel. Oberflächeninhalt |  | Ich kann den Oberflächeninhalt einer Kugel berechnen. |
+| 3.7 | Zusammengesetzte Körper |  | Ich kann Berechnungen an zusammengesetzten Körpern durchführen. |
+| 3.8 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. |
+
+## Kapitel 4: Exponentialrechnung
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 4.1 | Zinsen |  | Ich kann Jahreszinsen und Tageszinsen berechnen. |
+| 4.2 | Zinseszinsen |  | Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen. |
+| 4.3 | Exponentielles Wachstum. Exponentielle Abnahme | Pflicht ab M | Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen. |
+| 4.4 | Exponentialgleichung. Logarithmus | Pflicht ab M | Ich kann Exponentialgleichungen aufstellen und mithilfe des Logarithmus Berechnungen anstellen. |
+| 4.X1 | Verdopplungszeit und Halbwertzeit | EXTRA | Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen. |
+| 4.5 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen. |
+
+Entfällt: EXTRA „Tabellenkalkulation“ und EXTRA „Alternative Anlageformen“ (am Computer).
+
+## Kapitel 5: Lineare und quadratische Funktionen
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 5.1 | Lineare Funktionen |  | Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist. |
+| 5.2 | Die quadratische Funktion y = ax² + c |  | Ich kann quadratische Funktionen der Form y = ax² + c aufstellen und das entsprechende Schaubild zuordnen. |
+| 5.3 | Scheitelform. Normalform |  | Ich kenne die Normal- und die Scheitelform einer quadratischen Funktion und kann die Gleichungen ineinander umwandeln. |
+| 5.4 | Lineare Gleichungssysteme |  | Ich kann lineare Gleichungssysteme aufstellen und lösen. |
+| 5.5 | Schnittpunkte. Nullstellen |  | Ich kann die Nullstellen und die Schnittpunkte verschiedener Funktionen berechnen. |
+| 5.X1 | Quadratische Gleichungen grafisch lösen | EXTRA | Ich kann quadratische Gleichungen grafisch lösen. |
+| 5.X2 | Quadratische Ungleichungen | EXTRA | Ich kann quadratische Ungleichungen lösen. |
+| 5.6 | Funktionsgleichungen aufstellen |  | Ich kann Funktionsgleichungen mithilfe gegebener Punkte oder Symmetrieeigenschaften aufstellen. |
+| 5.7 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen. |
+
+## Kapitel 6: Zufall und Wahrscheinlichkeit
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 6.1 | Einstufige Zufallsexperimente |  | Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen. |
+| 6.2 | Zufallsexperimente mit Zurücklegen |  | Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente mit Zurücklegen berechnen. |
+| 6.3 | Zufallsexperimente ohne Zurücklegen |  | Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen berechnen. |
+| 6.4 | Erwartungswert |  | Ich kann den Erwartungswert von Ereignissen berechnen. |
+| 6.5 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. |
+
+## Kapitel 7: Fit für die Prüfung
+
+Kein Kapitel des Buchs. Es sammelt den Prüfungsstoff aus Klasse 7 bis 9, der in den Kapiteln 1 bis 6 nicht vorkommt, und übt die Prüfung in gemischten Runden. Die Sätze sind vorläufig; die Lernziele entstehen in einer eigenen Fragerunde.
+
+| Nr. | Unterkapitel | Marke | Lernziel |
+|---|---|---|---|
+| 7.1 | Prüfungsstoff aus Klasse 7 bis 9 |  | Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen. |
+| 7.2 | Pflichtteil ohne Taschenrechner |  | Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen. |
+| 7.3 | Gemischte Prüfungsaufgaben |  | Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden. |
+
+## Spätere Ideen
+
+- Eine Probeprüfung als Ganzes (Pflichtteil und Wahlteil am Stück, mit Zeit) ist vorerst nicht geplant.

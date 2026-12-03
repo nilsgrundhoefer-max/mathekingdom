@@ -130,7 +130,8 @@ const TON = (nv) => (nv[2] > 0.5 ? 'oben' : nv[1] < -0.5 ? 'vorne' : nv[0] > 0.3
 
 function eckigBild(b) {
   const k = eckigerKoerper(b), q = b.tiefe ?? TIEFE, P = (p) => [p[0] + q * p[1], p[2] + q * p[1]];
-  const alle = [...k.punkte.values()].map(P), m = rahmen(alle, b.masse?.length ? { rand: 46 } : {});
+  // Klasse 10 (ADR 0086): Längere Maße wie „4,5 cm“ bekommen mehr Rand, damit sie neben der Kante im Bild bleiben.
+  const alle = [...k.punkte.values()].map(P), m = rahmen(alle, b.masse?.length ? { rand: 46 + 7 * Math.max(0, ...b.masse.map((x) => String(x.t ?? '').length - 4)) } : {});
   const sicht = sichtbarkeit(k, q), mark = b.markiert ?? {};
   const svg = svgVon(m, `form-${b.form}`, beschreibung(b));
   const markFl = (f) => (mark.flaechen ?? []).some((g) => g.length === f.length && g.every((n) => f.includes(n)));
@@ -159,7 +160,7 @@ function eckigBild(b) {
   for (const [n, p3] of k.punkte) {
     const p = P(p3);
     if ((mark.ecken ?? []).includes(n) || b.alleEcken) svg.append(s('circle', { cx: m.X(p[0]), cy: m.Y(p[1]), r: 4.2, class: `ecke markiert${sicht.verdeckteEcken.includes(n) ? ' hinten' : ''}` }));
-    if (!b.namen) continue;
+    if (!b.namen || (Array.isArray(b.namen) && !b.namen.includes(n))) continue;
     const name = b.form === 'quader' ? festerName(m, p, n) : namenText(m, p, c2, n, k, P);
     namen.push({ el: name, x: m.X(p[0]), y: m.Y(p[1]) });
     texte.push(name);
@@ -180,6 +181,19 @@ function eckigBild(b) {
     const u = e(w.a), v = e(w.b), pl = (x, y = [0, 0, 0]) => P([S0[0] + x[0] + y[0], S0[1] + x[1] + y[1], S0[2] + x[2] + y[2]]);
     svg.append(s('path', { d: `M${XY(pl(u))} L${XY(pl(u, v))} L${XY(pl(v))}`, class: 'rechterwinkel innen' }));
   }
+  const winkelTexte = [];
+  // Klasse 10, Kapitel 1 (ADR 0086): Winkel im Körper als Bogen bei s zwischen s→a und s→b, beschriftet mit Größe oder Namen.
+  for (const w of b.winkel ?? []) {
+    const S0 = P2(w.s), sx = m.X(S0[0]), sy = m.Y(S0[1]), richtung = (n) => { const p = P2(n); return Math.atan2(m.Y(p[1]) - sy, m.X(p[0]) - sx); };
+    let w1 = richtung(w.a), w2 = richtung(w.b), d = w2 - w1;
+    while (d > Math.PI) d -= 2 * Math.PI;
+    while (d < -Math.PI) d += 2 * Math.PI;
+    const r = 26, e1 = [sx + r * Math.cos(w1), sy + r * Math.sin(w1)], e2 = [sx + r * Math.cos(w1 + d), sy + r * Math.sin(w1 + d)];
+    svg.append(s('path', { d: `M${Z(e1[0])} ${Z(e1[1])} A${r} ${r} 0 0 ${d > 0 ? 1 : 0} ${Z(e2[0])} ${Z(e2[1])}`, class: `winkelbogen${w.frage ? ' frage' : ''}` }));
+    const mitte = w1 + d / 2, t = w.wert != null && !w.frage ? `${String(w.wert).replace('.', ',')}°` : w.n ?? '?', rt = r + 8 + 3.6 * t.length;
+    const el = s('text', { x: Z(sx + rt * Math.cos(mitte)), y: Z(sy + rt * Math.sin(mitte) + 5), 'text-anchor': 'middle', class: `winkeltext${w.frage ? ' frage' : ''}${w.wert != null && !w.frage ? ' wert' : ''}` }, t);
+    texte.push(el); winkelTexte.push(el);
+  }
   for (const n of Object.keys(b.hilfspunkte ?? {})) {
     if (n.startsWith('_')) continue;
     const p = P2(n);
@@ -191,7 +205,7 @@ function eckigBild(b) {
   }
   const kantenMasse = (b.masse ?? []).map((ms) => massText(m, P2(ms.von), P2(ms.bis), c2, ms.t, ms.innen));
   texte.push(...kantenMasse);
-  if (b.strecken?.length) entzerre(m, [...linien, ...innen], namen, streckenTexte, kantenMasse);
+  if (b.strecken?.length) entzerre(m, [...linien, ...innen], namen, streckenTexte, [...kantenMasse, ...winkelTexte]);
   svg.append(...streckenTexte.filter((x) => x.zeiger).map((x) => x.zeiger));
   if (b.augen) texte.push(...augenTexte(m, k, P, b.augen));
   if (b.vorne) texte.push(...vornePfeil(m, k, P));
@@ -737,7 +751,8 @@ export function koerperSvg(b, o = {}) {
   if (b.form === 'wuerfelbau') return wuerfelbauBild(b, o);
   if (b.form === 'quaderbau') return quaderbauBild(b);
   if (['zylinder', 'kegel', 'kugel'].includes(b.form)) return rundBild(b);
-  if (b.form === 'prisma' && b.grund) return grundBild(b);
+  // Klasse 10, Kapitel 1 (ADR 0086): Ein Prisma mit Hilfsdreieck, Strecken oder Winkeln zeichnet das Schrägbild der eckigen Körper.
+  if (b.form === 'prisma' && b.grund && !(b.dreiecke || b.strecken || b.winkel || b.hilfspunkte)) return grundBild(b);
   if (b.form === 'bau') return bauBild(b);
   return eckigBild(b);
 }

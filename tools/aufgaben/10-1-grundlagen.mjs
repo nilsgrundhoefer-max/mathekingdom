@@ -66,7 +66,7 @@ export function grundlagen10() {
       // Der rechte Winkel liegt hier nicht bei C: Die Hypotenuse ist die Seite gegenüber.
       const E = rw(wahl([5, 6, 7]), wahl([3, 4]), [p, q, r], { dreh: drehG() });
       return OHNE(aw(Z(`${kk} sagt: Die Seite c ist immer die Hypotenuse.`, 'Beurteile.'),
-        [opt(`Stimmt nicht.\nHier liegt der rechte Winkel bei ${r}.\nDie Hypotenuse ist ${hypName}.`, true), opt('Stimmt.\nDie Seite c heißt immer Hypotenuse.', false, HF), opt(`Stimmt nicht.\nDie Hypotenuse ist die kürzeste Seite.`, false, HF)], hS1G,
+        [opt(`Stimmt nicht.\nHier liegt der rechte Winkel bei ${r}.\nDie Hypotenuse ist ${hypName}.`, true), opt('Stimmt.\nDie Seite c heißt in jedem Dreieck Hypotenuse.\nDas gilt immer.', false, HF), opt(`Stimmt nicht.\nDie Hypotenuse ist die kürzeste Seite.`, false, HF)], hS1G,
         { bild: dreieck(E, { ecken: ['A', 'B', 'C'], recht: r, seiten: { BC: 'a', CA: 'b', AB: 'c' } }), nachweis: [SEITE(p, r, 'hypotenuse', p, q, hypName)] })); },
   ]);
   const hS1M = H('M', 'Bestimme zuerst die Hypotenuse gegenüber vom rechten Winkel. Vom betrachteten Winkel aus: Ankathete liegt an, Gegenkathete liegt gegenüber.',
@@ -96,7 +96,7 @@ export function grundlagen10() {
     () => wahl([
       () => OHNE(aw(Z('Im rechtwinkligen Dreieck ist α ein spitzer Winkel.', 'Begründe: sin α ist immer kleiner als 1.'), [opt('Die Gegenkathete ist immer kürzer als die Hypotenuse.', true), opt('Die Hypotenuse ist kürzer als die Gegenkathete.', false, HF), opt('Die Gegenkathete ist immer kürzer als die Ankathete.', false, KV), opt('sin α ist ein Winkel, und Winkel sind kleiner als 1.', false, null)], hS1M, { nachweis: [FREI('Die Hypotenuse ist die längste Seite im rechtwinkligen Dreieck')] })),
       () => OHNE(aw(Z('Im rechtwinkligen Dreieck ist α ein spitzer Winkel.', 'Beurteile: tan α ist immer kleiner als 1.'), [opt('Stimmt nicht. Ist α größer als 45°, ist die Gegenkathete länger als die Ankathete. Dann ist tan α größer als 1.', true), opt('Stimmt. Die Hypotenuse ist die längste Seite.', false, HF), opt('Stimmt. Jedes Seitenverhältnis ist kleiner als 1.', false, BU)], hS1M, { nachweis: [FREI('tan 60° = √3 ist größer als 1')] })),
-      () => OHNE(aw(Z('Im rechtwinkligen Dreieck sind α und β die spitzen Winkel.', 'Begründe: sin α = cos β.'), [opt('Die Gegenkathete von α ist die Ankathete von β. Die Hypotenuse ist dieselbe.', true), opt('α und β sind gleich groß.', false, KV), opt('Sinus und Kosinus sind immer gleich.', false, KV)], hS1M, { nachweis: [FREI('Die Kathete gegenüber α liegt an β an')] })),
+      () => OHNE(aw(Z('Im rechtwinkligen Dreieck sind α und β die spitzen Winkel.', 'Begründe: sin α = cos β.'), [opt('Die Gegenkathete von α ist die Ankathete von β. Die Hypotenuse ist dieselbe.', true), opt('α und β sind gleich groß.', false, KV), opt('Sinus und Kosinus sind in jedem rechtwinkligen Dreieck gleich groß, also auch hier.', false, KV)], hS1M, { nachweis: [FREI('Die Kathete gegenüber α liegt an β an')] })),
     ])(),
   ]);
   const hS1E = H('E', 'Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Suche das Teildreieck mit dem rechten Winkel, in dem der Winkel liegt.');
@@ -119,7 +119,7 @@ export function grundlagen10() {
     () => { const c = wahl([10, 20, 5, 15]), [s, co] = [0.6, 0.8];
       return OHNE(luecken(Z(`Im Dreieck ABC liegt der rechte Winkel bei C. Es gilt sin α = ${n2t(s)} und c = ${c} cm.`, 'Berechne ohne Taschenrechner:', 'a = {{a}} cm', 'b = {{b}} cm', 'tan α = {{t}}'), { a: lk(L1(runde(c * s, 3)), [[L1(runde(c * co, 3)), KV], [L1(runde(c / s, 3)), FU]]), b: lk(L1(runde(c * co, 3)), [[L1(runde(c * s, 3)), KV]]), t: lk(L1(runde(s / co, 3)), [[L1(runde(co / s, 3)), BU]]) }, hS1E,
         { nachweis: [RG(`${c} · ${n2t(s)} = {{a}}`, `{{a}}² + {{b}}² = ${c}²`, '{{a}} : {{b}} = {{t}}')] })); },
-    () => OHNE(aw('Begründe: Für jeden spitzen Winkel α im rechtwinkligen Dreieck gilt (sin α)² + (cos α)² = 1.', [opt('(a : c)² + (b : c)² = (a² + b²) : c². Nach dem Satz des Pythagoras ist a² + b² = c², also ergibt sich 1.', true), opt('sin α + cos α = 1, also gilt das auch für die Quadrate.', false, null), opt('Es gilt sin α = cos α, also ist jeder Summand 1 : 2.', false, KV), opt('Der Taschenrechner zeigt für 30° genau 1 an, also gilt es immer.', false, null)], hS1E, { nachweis: [RG('(sin 30°)² + (cos 30°)² = 1', '(sin 50°)² + (cos 50°)² = 1')] })),
+    () => OHNE(aw('Begründe: Für jeden spitzen Winkel α im rechtwinkligen Dreieck gilt (sin α)² + (cos α)² = 1.', [opt('(a : c)² + (b : c)² = (a² + b²) : c². Nach dem Satz des Pythagoras ist a² + b² = c², also ergibt sich 1.', true), opt('sin α + cos α = 1, also gilt das auch für die Quadrate.', false, null), opt('Es gilt sin α = cos α, also ist jeder Summand 1 : 2.', false, KV), opt('Der Taschenrechner zeigt für 30° genau 1 an. Ein Beispiel reicht als Begründung, also gilt es für jeden Winkel.', false, null)], hS1E, { nachweis: [RG('(sin 30°)² + (cos 30°)² = 1', '(sin 50°)² + (cos 50°)² = 1')] })),
   ]);
 
   // ================= S2: Werte und Winkel mit dem Taschenrechner =================
@@ -153,7 +153,7 @@ export function grundlagen10() {
         { nachweis: ws.map((w, i) => RU(`tan ${g(w)}`, `t${i}`, 2)) })); },
     () => winkelF('tan', wahl([1.8, 2.5, 0.6, 0.4, 3.2, 1.2]), hS2G, rd(4, 4, { wp: 'α', dreh: drehG() })),
     () => { const kk = kind(), w = wahl([40, 50, 70, 20, 35]), rad = runde(sinR(w), 4);
-      return TR(aw(Z(`${kk} tippt sin ${w} und erhält ${n2t(rad)}.`, 'Beurteile.'), [opt(`Stimmt nicht.\nDer Rechner steht nicht auf DEG.\nRichtig ist sin ${g(w)} ≈ ${n2t(runde(sinG(w), 2))}.`, true), opt('Stimmt.\nDer Rechner rechnet immer richtig.', false, BM), opt(`Stimmt nicht.\nRichtig ist sin ${g(w)} ≈ ${n2t(runde(cosG(w), 2))}.`, false, KV)], hS2G,
+      return TR(aw(Z(`${kk} tippt sin ${w} und erhält ${n2t(rad)}.`, 'Beurteile.'), [opt(`Stimmt nicht.\nDer Rechner steht nicht auf DEG.\nRichtig ist sin ${g(w)} ≈ ${n2t(runde(sinG(w), 2))}.`, true), opt('Stimmt.\nDer Rechner rechnet immer richtig.\nDie Einstellung spielt keine Rolle.', false, BM), opt(`Stimmt nicht.\nRichtig ist sin ${g(w)} ≈ ${n2t(runde(cosG(w), 2))}.`, false, KV)], hS2G,
         { nachweis: [RU(`sin ${g(w)}`, null, 2), FREI(`sin ${w} im Bogenmaß ist ${n2t(rad)}`)] })); },
   ]);
   const hS2M = H('M', 'Wert: Funktion und Winkel tippen. Winkel: Umkehrtaste (SHIFT sin, cos oder tan) auf das Seitenverhältnis anwenden. Achte auf DEG für das Gradmaß.',
@@ -189,7 +189,7 @@ export function grundlagen10() {
       return TR(tabelle(Z('Berechne die Winkel α und β.', RUNDE), ['Wert', 'sin α = Wert', 'cos β = Wert'], xs.map((x, i) => [n2t(x), L(`s${i}`), L(`c${i}`)]),
         Object.fromEntries(xs.flatMap((x, i) => [[`s${i}`, lr(asinG(x), [[asinR(x), BM]])], [`c${i}`, lr(acosG(x), [[asinG(x), KV]])]])), hS2E, { nachweis: xs.flatMap((x, i) => [RU(`sin⁻¹(${n2t(x)})`, `s${i}`), RU(`cos⁻¹(${n2t(x)})`, `c${i}`)]) })); },
     () => { const kk = kind(), x = wahl([1.2, 1.5, 2]);
-      return TR(aw(Z(`${kk} soll α mit sin α = ${n2t(x)} berechnen.`, 'Der Taschenrechner zeigt eine Fehlermeldung.', 'Beurteile.'), [opt('Der Rechner hat recht. Im rechtwinkligen Dreieck ist der Sinus nie größer als 1, denn die Gegenkathete ist kürzer als die Hypotenuse.', true), opt('Der Rechner steht falsch. Auf DEG klappt es.', false, BM), opt(`Es gibt den Winkel. Man muss ${n2t(x)} : 100 tippen.`, false, null), opt('Es gibt den Winkel. Man muss cos⁻¹ nehmen.', false, KV)], hS2E, { nachweis: [FREI('Der Sinus eines Winkels liegt zwischen −1 und 1')] })); },
+      return TR(aw(Z(`${kk} soll α mit sin α = ${n2t(x)} berechnen.`, 'Der Taschenrechner zeigt eine Fehlermeldung.', 'Beurteile.'), [opt('Der Rechner hat recht. Im rechtwinkligen Dreieck ist der Sinus nie größer als 1, denn die Gegenkathete ist kürzer als die Hypotenuse.', true), opt('Der Rechner steht falsch. Auf DEG klappt es, denn im Gradmaß gibt es zu jedem Wert einen Winkel mit diesem Sinus.', false, BM), opt(`Es gibt den Winkel. Man muss ${n2t(x)} : 100 tippen.`, false, null), opt('Es gibt den Winkel. Man muss cos⁻¹ nehmen.', false, KV)], hS2E, { nachweis: [FREI('Der Sinus eines Winkels liegt zwischen −1 und 1')] })); },
   ]);
 
   // ================= R1: Seiten berechnen =================
@@ -326,7 +326,7 @@ export function grundlagen10() {
     () => { const l = wahl([6, 8, 5, 4]), h = wahl([0.5, 0.6, 0.4, 0.8]), w = asinG(h / l);
       return zr(Z(`Eine Rampe ist ${l} m lang.`, `Sie überwindet einen Höhenunterschied von ${n2t(h)} m.`, 'Berechne den Steigungswinkel.', RUNDE), w, [[atanG(h / l), HF], [h / l, UV], [acosG(h / l), KV]], hR2G, { einheit: '°', nachweis: [RU(`sin⁻¹(${n2t(h)} : ${l})`)] }); },
     () => { const kk = kind(), [x, w] = wahl([[0.6, asinG(0.6)], [0.8, asinG(0.8)], [0.3, asinG(0.3)]]), f = runde(sinG(x), 2);
-      return TR(aw(Z(`${kk} rechnet: sin α = ${n2t(x)}, also α = sin ${n2t(x)} ≈ ${n2t(f)}°`, 'Beurteile.'), [opt(`Stimmt nicht.\nFür den Winkel braucht man die Umkehrtaste.\nRichtig ist α = sin⁻¹(${n2t(x)}) ≈ ${n2t(runde(w, 1))}°.`, true), opt('Stimmt.\nDer Winkel ist sehr klein.', false, UV), opt(`Stimmt nicht.\nRichtig ist α = ${n2t(x)}°.`, false, UV)], hR2G,
+      return TR(aw(Z(`${kk} rechnet: sin α = ${n2t(x)}, also α = sin ${n2t(x)} ≈ ${n2t(f)}°`, 'Beurteile.'), [opt(`Stimmt nicht.\nFür den Winkel braucht man die Umkehrtaste.\nRichtig ist α = sin⁻¹(${n2t(x)}) ≈ ${n2t(runde(w, 1))}°.`, true), opt('Stimmt.\nDer Sinuswert ist 0,3.\nBei kleinen Winkeln ist der Winkel genauso groß.\nAlso ist α = 0,3°.', false, UV), opt(`Stimmt nicht.\nRichtig ist α = ${n2t(x)}°.`, false, UV)], hR2G,
         { nachweis: [RU(`sin⁻¹(${n2t(x)})`)] })); },
   ]);
   const hR2M = H('M', 'Verhältnis der beiden bekannten Strecken bilden, Umkehrtaste anwenden. Steigung in Prozent ist Höhenunterschied durch waagrechte Strecke, also der Tangens des Steigungswinkels.',
@@ -346,7 +346,7 @@ export function grundlagen10() {
       return TOL(luecken(Z(`Im Heft: Eine Seilbahn überwindet auf ${n2t(d)} km waagrechter Strecke ${h} m Höhenunterschied.`, 'Skizziere die Seilbahn als rechtwinkliges Dreieck.', 'Berechne den Steigungswinkel und die Länge des Seils.', ENDE, 'Kontrollwerte: α ≈ {{w}}°, Seil ≈ {{s}} m'),
         { w: lr(w, [[atanG(h / d), SF], [asinG(h / (d * 1000)), HF]]), s: lr(s, [[d * 1000 + h, null]]) }, hR2M, { nachweis: [RU(`tan⁻¹(${h} : ${d * 1000})`, 'w'), RU(`√(${h}² + ${d * 1000}²)`, 's')] }), ['w', 's']); },
     () => { const kk = kind();
-      return TR(aw(Z('Ein Schild zeigt 100 % Steigung.', `${kk} sagt: Dann geht die Straße senkrecht nach oben.`, 'Beurteile.'), [opt('Stimmt nicht. 100 % heißt: Höhenunterschied und waagrechte Strecke sind gleich lang. tan α = 1, also α = 45°.', true), opt('Stimmt. 100 % ist das Höchste, also 90°.', false, null), opt('Stimmt nicht. 100 % heißt sin α = 1, also α = 30°.', false, HF)], hR2M, { nachweis: [WERT('tan⁻¹(1)'), FREI('tan 45° = 1')] })); },
+      return TR(aw(Z('Ein Schild zeigt 100 % Steigung.', `${kk} sagt: Dann geht die Straße senkrecht nach oben.`, 'Beurteile.'), [opt('Stimmt nicht. 100 % heißt: Höhenunterschied und waagrechte Strecke sind gleich lang. tan α = 1, also α = 45°.', true), opt('Stimmt. 100 % ist die größte Steigung, die es gibt. Dann steht die Straße senkrecht, also ist α = 90°.', false, null), opt('Stimmt nicht. 100 % heißt sin α = 1, also α = 30°.', false, HF)], hR2M, { nachweis: [WERT('tan⁻¹(1)'), FREI('tan 45° = 1')] })); },
   ]);
   const hR2E = H('E', 'Übersetze die Situation in ein rechtwinkliges Dreieck. Steigung in Prozent ist der Tangens des Steigungswinkels. Rechne mit ungerundeten Zwischenergebnissen.');
   S(R2, 'E', [
@@ -359,11 +359,11 @@ export function grundlagen10() {
       return TOL(luecken(Z(`Eine Bergstraße hat ${pr} % Steigung.`, 'Berechne den Steigungswinkel.', `Berechne dann den Höhenunterschied auf ${n2t(km)} km Fahrstrecke.`, ENDE, 'α ≈ {{w}}°', 'Höhenunterschied ≈ {{h}} m'), { w: lr(w, [[pr / 100, UV]]), h: lr(h, [[km * 1000 * pr / 100, HF]]) }, hR2E,
         { nachweis: [RU(`tan⁻¹(${pr} : 100)`, 'w'), RU(`${km * 1000} · sin(tan⁻¹(${pr} : 100))`, 'h')] }), ['w', 'h']); },
     () => { const [pr, w] = wahl([[50, 30], [100, 50], [20, 15]]);
-      return TR(aw(`Begründe: Eine Straße mit ${pr} % Steigung hat einen Steigungswinkel unter ${g(w)}.`, [opt(`tan ${g(w)} ≈ ${n2t(runde(tanG(w), 2))} ist größer als ${n2t(pr / 100)}. Der Tangens wächst mit dem Winkel, also ist der Winkel kleiner als ${g(w)}.`, true), opt(`${pr} % von 90° sind ${n2t(pr * 0.9)}°.`, false, null), opt(`sin ${g(w)} ≈ ${n2t(runde(sinG(w), 2))}, also passt es.`, false, HF), opt('Der Winkel ist immer kleiner als die Prozentzahl.', false, null)], hR2E, { nachweis: [RU(`tan ${g(w)}`, null, 2)] })); },
+      return TR(aw(`Begründe: Eine Straße mit ${pr} % Steigung hat einen Steigungswinkel unter ${g(w)}.`, [opt(`tan ${g(w)} ≈ ${n2t(runde(tanG(w), 2))} ist größer als ${n2t(pr / 100)}. Der Tangens wächst mit dem Winkel, also ist der Winkel kleiner als ${g(w)}.`, true), opt(`${pr} % von 90° sind ${n2t(pr * 0.9)}°.`, false, null), opt(`sin ${g(w)} ≈ ${n2t(runde(sinG(w), 2))}, also passt es.`, false, HF), opt('sin 30° = 0,5 und 50 % sind 0,5. Also ist der Steigungswinkel genau 30° und weder kleiner noch größer.', false, null)], hR2E, { nachweis: [RU(`tan ${g(w)}`, null, 2)] })); },
     () => { const [x, y] = wahl([[4, 3], [5, 2], [6, 5], [3, 7], [8, 3]]), w = atanG(y / x);
       return zr(Z(`Eine Gerade geht durch die Punkte (0|0) und (${x}|${y}).`, 'Berechne den Winkel zwischen der Geraden und der x-Achse.', RUNDE), w, [[atanG(x / y), BU], [y / x, UV]], hR2E, { einheit: '°', nachweis: [RU(`tan⁻¹(${y} : ${x})`)] }); },
     () => { const kk = kind();
       return OHNE(aw(Z(`${kk} berechnet beide spitzen Winkel im Dreieck ABC (rechter Winkel bei C) mit sin α = a : c und sin β = a : c.`, 'Beurteile.'),
-        [opt('Stimmt nicht. Für β ist a die Ankathete, also cos β = a : c. Einfacher ist β = 90° − α.', true), opt('Stimmt. Beide Winkel liegen an der Hypotenuse.', false, KV), opt('Stimmt nicht. Für β gilt sin β = c : a.', false, BU)], hR2E, { nachweis: [FREI('a liegt an β an')] })); },
+        [opt('Stimmt nicht. Für β ist a die Ankathete, also cos β = a : c. Einfacher ist β = 90° − α.', true), opt('Stimmt. Beide Winkel liegen an der Hypotenuse, also gilt für β dieselbe Gleichung wie für α.', false, KV), opt('Stimmt nicht. Für β gilt sin β = c : a.', false, BU)], hR2E, { nachweis: [FREI('a liegt an β an')] })); },
   ]);
 }

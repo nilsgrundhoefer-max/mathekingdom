@@ -123,8 +123,20 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar. Ab Klasse 10 trägt jede Aufgabe `taschenrechner: true` oder `false`; bei `false` steht das rötliche Band „Ohne Taschenrechner.“, wie im Pflichtteil A1 der Abschlussprüfung.
 _Avoid_: TR-Aufgabe, Rechnerhinweis
+
+**Sinus, Kosinus, Tangens**:
+Seitenverhältnisse im rechtwinkligen Dreieck zu einem spitzen Winkel α: sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete (Klasse 10 Kapitel 1). Die **Gegenkathete** liegt dem Winkel gegenüber, die **Ankathete** liegt an ihm an. Den Winkel zu einem Wert liefert die **Umkehrtaste** sin⁻¹, cos⁻¹ oder tan⁻¹ (ab G); der Rechner steht auf Grad (DEG). Sinussatz und Kosinussatz kommen nicht vor; allgemeine Dreiecke werden über eine Höhe in rechtwinklige **Teildreiecke** zerlegt.
+_Avoid_: Sinussatz, Kosinussatz, Bogenmaß, arcsin
+
+**Einheitskreis, Sinusfunktion**:
+Der **Einheitskreis** hat den Radius 1 um den Nullpunkt; ein Punkt auf ihm zum Winkel α hat die Koordinaten (cos α | sin α), auch für Winkel über 90°. Die **Sinusfunktion** ordnet jedem Winkel seinen Sinus zu; ihr Graph wird von 0° bis 360° gezeigt. Beide stehen in 10.1.6, Pflicht ab M. Die **Periode** (360°) steht ab M.
+_Avoid_: Bogenmaß, Amplitude, Sinuskurve mit Parametern (gehört zu Kapitel 7* des Buchs, das entfällt)
+
+**Prüfungsaufgaben**:
+Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1.
+_Avoid_: Probeprüfung (ein ganzer Prüfungsdurchgang ist eine spätere Idee)
 
 **Rundungstoleranz**:
 Der Spielraum von 0,1 bei einem gerundeten Ergebnis, das in mehreren Schritten entsteht: Wer zwischendurch rundet, landet oft ein Zehntel daneben und bekommt trotzdem recht. Im Auftrag steht dann „Runde erst am Ende“. Nach nur einem Rechenschritt gibt es keinen Spielraum.

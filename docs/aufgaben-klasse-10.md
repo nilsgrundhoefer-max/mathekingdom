@@ -1,0 +1,1492 @@
+# Aufgaben Klasse 10: Übersicht zur Durchsicht
+
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (312 Aufgaben). Nicht von Hand bearbeiten.
+
+Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
+
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 312).
+
+## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
+
+Grundlage, die F übt: Im rechtwinkligen Dreieck mit dem rechten Winkel bei C zu einem farbig markierten Winkel Hypotenuse, Gegenkathete und Ankathete zeigen
+
+Baut auf: 9.4.1-S1 (Ich kann im rechtwinkligen Dreieck Katheten und Hypotenuse erkennen und den Satz des Pythagoras aufstellen.), 9.3.3-D1 (Ich kann mit den Ähnlichkeitssätzen entscheiden, ob zwei Dreiecke ähnlich sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse. Die Ankathete liegt am Winkel an. Die Gegenkathete liegt ihm gegenüber. *Beispiel:* Rechter Winkel bei C: Die Hypotenuse ist c. Zu α ist a die Gegenkathete und b die Ankathete. *Lösungsschritt:* Zeige mit dem Finger auf den Winkel. Welche Seiten berühren ihn?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Hypotenuse an. _(Bild: figur)_
+  - ☑ Seite c
+  - ☐ Seite a
+  - ☐ Seite b
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Gegenkathete zu α an. _(Bild: figur)_
+  - ☐ Seite b
+  - ☑ Seite a
+  - ☐ Seite c
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Ankathete zu α an. _(Bild: figur)_
+  - ☑ Seite b
+  - ☐ Seite c
+  - ☐ Seite a
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel α markiert. / Ordne jeder Seite ihren Namen zu. _(Bild: figur)_ Lösung: Seite a → Gegenkathete zu α, Seite b → Ankathete zu α, Seite c → Hypotenuse
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel α markiert. / Kreuze an: cos α = … _(Bild: figur)_
+  - ☐ c : b
+  - ☑ b : c
+  - ☐ a : c
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Ankathete zu β an. _(Bild: figur)_
+  - ☐ Seite c
+  - ☐ Seite b
+  - ☑ Seite a
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* sin = Gegenkathete : Hypotenuse. cos = Ankathete : Hypotenuse. tan = Gegenkathete : Ankathete. Geh immer vom Winkel aus, den du betrachtest. *Beispiel:* Rechter Winkel bei C, Winkel β bei B: sin β = b : c, cos β = a : c, tan β = b : a. *Lösungsschritt:* Markiere den Winkel. Schreibe an jede Seite H, G oder A.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Ankathete zu β an. _(Bild: figur)_
+  - ☐ Seite c
+  - ☑ Seite a
+  - ☐ Seite b
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: cos β = … _(Bild: figur)_
+  - ☐ b : c
+  - ☐ b : a
+  - ☑ a : c
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel β markiert. / Ordne zu. _(Bild: figur)_ Lösung: tan β → b : a, cos β → a : c, sin β → b : c
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: tan α = … _(Bild: figur)_
+  - ☐ b : c
+  - ☐ a : c
+  - ☑ a : b
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild sind α und β markiert. / Kreuze alle richtigen Aussagen an. _(Bild: figur)_
+  - ☐ sin β = a : c
+  - ☑ sin α = a : c
+  - ☑ cos β = a : c
+  - ☐ tan β = a : b
+- `06` AFB III · _Argumentieren_ · Mara sagt: Die Seite c ist immer die Hypotenuse. / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / Hier liegt der rechte Winkel bei B. / Die Hypotenuse ist b.
+  - ☐ Stimmt. / Die Seite c heißt immer Hypotenuse.
+  - ☐ Stimmt nicht. / Die Hypotenuse ist die kürzeste Seite.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Hypotenuse gegenüber vom rechten Winkel. Vom betrachteten Winkel aus: Ankathete liegt an, Gegenkathete liegt gegenüber. *Lösungsschritt:* Schreibe an jede Seite H, G oder A. Stelle dann das Verhältnis auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: cos β = … _(Bild: figur)_
+  - ☐ A̅C̅ : A̅B̅
+  - ☑ A̅B̅ : B̅C̅
+  - ☐ A̅C̅ : B̅C̅
+  - ☐ B̅C̅ : A̅B̅
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ohne Taschenrechner die Werte für den Winkel δ. / sin δ = ▢ / cos δ = ▢ / tan δ = ▢ _(Bild: figur)_ Lösung: s = **0,6**, c = **0,8**, t = **0,75**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die richtige Aussage an. _(Bild: figur)_
+  - ☑ cos ε = E̅F̅ : D̅E̅
+  - ☐ cos δ = E̅F̅ : D̅E̅
+  - ☐ tan δ = D̅F̅ : E̅F̅
+  - ☐ sin ε = E̅F̅ : D̅E̅
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Dreieck ist der Winkel φ markiert. / Ordne jeder Strecke ihre Rolle zu. _(Bild: figur)_ Lösung: P̅Q̅ → Hypotenuse, P̅R̅ → Ankathete zu φ, Q̅R̅ → Gegenkathete zu φ
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die passende Gleichung für x an. _(Bild: figur)_
+  - ☐ cos 36° = x : 12
+  - ☐ sin 36° = 12 : x
+  - ☑ sin 36° = x : 12
+  - ☐ tan 36° = x : 12
+- `06` AFB III · _Argumentieren_ · Im rechtwinkligen Dreieck sind α und β die spitzen Winkel. / Begründe: sin α = cos β.
+  - ☑ Die Gegenkathete von α ist die Ankathete von β. Die Hypotenuse ist dieselbe.
+  - ☐ Sinus und Kosinus sind immer gleich.
+  - ☐ α und β sind gleich groß.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Suche das Teildreieck mit dem rechten Winkel, in dem der Winkel liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: sin α = … _(Bild: figur)_
+  - ☐ C̅D̅ : A̅B̅
+  - ☐ A̅D̅ : A̅C̅
+  - ☑ C̅D̅ : A̅C̅
+  - ☐ B̅C̅ : A̅B̅
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme sin α im großen Dreieck ABC. / Berechne damit ohne Taschenrechner die Länge der Höhe C̅D̅. / sin α = ▢ / C̅D̅ = ▢ cm _(Bild: figur)_ Lösung: s = **0,6**, h = **2,4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im rechtwinkligen Dreieck ABC liegt der rechte Winkel bei C. / Kreuze alle richtigen Aussagen an. _(Bild: figur)_
+  - ☑ tan α · tan β = 1
+  - ☐ sin α = sin β
+  - ☑ tan α = sin α : cos α
+  - ☐ sin α + cos α = 1
+  - ☑ sin α = cos β
+- `04` AFB III · _Argumentieren_ · Lina stellt für das Dreieck auf: tan ε = S̅U̅ : T̅U̅ / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. Richtig ist tan ε = T̅U̅ : S̅U̅.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist tan ε = T̅U̅ : S̅T̅.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC liegt der rechte Winkel bei C. Es gilt sin α = 0,6 und c = 5 cm. / Berechne ohne Taschenrechner: / a = ▢ cm / b = ▢ cm / tan α = ▢ Lösung: a = **3**, b = **4**, t = **0,75**
+- `06` AFB III · _Argumentieren_ · Begründe: Für jeden spitzen Winkel α im rechtwinkligen Dreieck gilt (sin α)² + (cos α)² = 1.
+  - ☑ (a : c)² + (b : c)² = (a² + b²) : c². Nach dem Satz des Pythagoras ist a² + b² = c², also ergibt sich 1.
+  - ☐ Es gilt sin α = cos α, also ist jeder Summand 1 : 2.
+  - ☐ sin α + cos α = 1, also gilt das auch für die Quadrate.
+  - ☐ Der Taschenrechner zeigt für 30° genau 1 an, also gilt es immer.
+
+## 10.1.1-S2: Ich kann mit dem Taschenrechner Sinus, Kosinus und Tangens eines Winkels und den Winkel zu einem Wert bestimmen.
+
+Grundlage, die F übt: Mit dem Taschenrechner sin, cos und tan eines ganzen Winkels berechnen und auf zwei Stellen runden
+
+Baut auf: 10.1.1-S1 (Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Taschenrechner muss auf DEG stehen. Tippe sin, cos oder tan und dann den Winkel. Für einen Winkel tippst du SHIFT und dann sin, cos oder tan. *Beispiel:* sin 30° = 0,5 *Lösungsschritt:* Prüfe zuerst, ob oben im Display D oder DEG steht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 65° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: figur)_ Lösung: **0,91**. Typische Fehler: 0,83 (trig-bogenmass), 0,42 (trig-kathete-vertauscht), 0,9 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne cos 55° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: figur)_ Lösung: **0,57**. Typische Fehler: 0,02 (trig-bogenmass), 0,82 (trig-kathete-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne tan 55° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: figur)_ Lösung: **1,43**. Typische Fehler: 0,7 (trig-bruch-umgedreht), 1,42 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: figur)_ 
+
+  | Winkel | sin | cos |
+  |---|---|---|
+  | 25° | **0,42** | **0,91** |
+  | 35° | **0,57** | **0,82** |
+  | 65° | **0,91** | **0,42** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Es gilt cos α = 0,3. / Berechne den Winkel α. / Tippe dazu SHIFT und dann cos. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **72,5 °**. Typische Fehler: 0,3 (trig-umkehr-vergessen), 1,3 (trig-bogenmass), 17,5 (trig-kathete-vertauscht).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den richtigen Wert für sin 30° an. _(Bild: figur)_
+  - ☐ −0,99
+  - ☑ 0,5
+  - ☐ 0,87
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wert berechnen: sin, cos oder tan und dann den Winkel tippen. Winkel berechnen: die Umkehrtaste sin⁻¹, cos⁻¹ oder tan⁻¹ nehmen. Der Rechner steht auf DEG. *Beispiel:* tan 45° = 1 *Lösungsschritt:* Für einen Winkel brauchst du SHIFT vor sin, cos oder tan.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 36° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. Lösung: **0,59**. Typische Fehler: 0,81 (trig-kathete-vertauscht), 0,58 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne cos 48° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: figur)_ Lösung: **0,67**. Typische Fehler: 0,74 (trig-kathete-vertauscht), 0,66 (runden-abschneiden).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Es gilt cos α = 0,45. / Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **63,3 °**. Typische Fehler: 0,5 (trig-umkehr-vergessen), 1,1 (trig-bogenmass), 26,7 (trig-kathete-vertauscht), 63,2 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. 
+
+  | Winkel | tan |
+  |---|---|
+  | 28° | **0,53** |
+  | 36° | **0,73** |
+  | 52° | **1,28** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Es gilt tan α = 2,5. / Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **68,2 °**. Typische Fehler: 2,5 (trig-umkehr-vergessen), 1,2 (trig-bogenmass), 21,8 (trig-kathete-vertauscht), 68,1 (runden-abschneiden).
+- `06` AFB III · _Argumentieren_ · Noah tippt sin 20 und erhält 0,913. / Beurteile.
+  - ☐ Stimmt nicht. / Richtig ist sin 20° ≈ 0,94.
+  - ☑ Stimmt nicht. / Der Rechner steht nicht auf DEG. / Richtig ist sin 20° ≈ 0,34.
+  - ☐ Stimmt. / Der Rechner rechnet immer richtig.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wert: Funktion und Winkel tippen. Winkel: Umkehrtaste (SHIFT sin, cos oder tan) auf das Seitenverhältnis anwenden. Achte auf DEG für das Gradmaß. *Lösungsschritt:* Tippe den Bruch in Klammern hinter die Umkehrtaste, zum Beispiel sin⁻¹(5 : 8).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne tan 46,3° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. Lösung: **1,05**. Typische Fehler: 0,96 (trig-bruch-umgedreht), 1,04 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem rechtwinkligen Dreieck gilt cos α = 5 : 8. / Berechne α. / Runde auf eine Stelle nach dem Komma. Lösung: **51,3 °**. Typische Fehler: 0,6 (trig-umkehr-vergessen), 38,7 (trig-kathete-vertauscht), 60 (trig-bruch-umgedreht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne die Winkel. / Runde auf eine Stelle nach dem Komma. 
+
+  | Gleichung | Winkel |
+  |---|---|
+  | sin α = 0,45 | **26,7** |
+  | cos β = 0,9 | **25,8** |
+  | tan γ = 1,6 | **58** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne. / Runde auf eine Stelle nach dem Komma. / 7 · cos 34,2° ≈ ▢ / 11 : tan 58° ≈ ▢ Lösung: p = **5,8**, q = **6,9**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für einen spitzen Winkel α gilt sin α = 0,28. / Berechne zuerst α mit der Umkehrtaste. Berechne dann cos α und tan α. / Runde auf zwei Stellen nach dem Komma. / cos α ≈ ▢ / tan α ≈ ▢ Lösung: c = **0,96**, t = **0,29**
+- `06` AFB III · _Argumentieren_ · Ole behauptet: sin 70° = 2 · sin 35°. / Beurteile mit dem Taschenrechner.
+  - ☐ Stimmt. Der doppelte Winkel hat den doppelten Sinus.
+  - ☐ Stimmt nicht. Es gilt sin 70° = sin 35° + 2.
+  - ☑ Stimmt nicht. sin 70° ≈ 0,94, aber 2 · sin 35° ≈ 1,15.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Werte mit sin, cos, tan; Winkel mit der Umkehrtaste. Ohne Taschenrechner hilft das Bild: Bei gleicher Hypotenuse wird die Gegenkathete mit dem Winkel länger.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Es gilt tan α = 11,4 : 5,7. / Berechne α. / Runde auf eine Stelle nach dem Komma. Lösung: **63,4 °**. Typische Fehler: 26,6 (trig-bruch-umgedreht), 2 (trig-umkehr-vergessen), 1,1 (trig-bogenmass).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (sin 52°)² + (cos 52°)². / Probiere es auch mit anderen Winkeln. Lösung: **1**.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme den spitzen Winkel α mit sin α = cos 25°. / Nutze den Taschenrechner. Lösung: **65 °**. Typische Fehler: 25 (trig-kathete-vertauscht), 155 (winkelsumme).
+- `04` AFB III · _Argumentieren_ · Begründe ohne Taschenrechner: sin 70° ist größer als sin 20°.
+  - ☐ Beim größeren Winkel ist die Ankathete länger.
+  - ☐ Der Sinus ist bei allen spitzen Winkeln gleich.
+  - ☐ sin 70° = sin 20° + sin 50°.
+  - ☑ Zeichne zwei rechtwinklige Dreiecke mit gleicher Hypotenuse. Beim größeren Winkel ist die Gegenkathete länger, also ist der Sinus größer.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Berechne die Winkel α und β. / Runde auf eine Stelle nach dem Komma. 
+
+  | Wert | sin α = Wert | cos β = Wert |
+  |---|---|---|
+  | 0,2 | **11,5** | **78,5** |
+  | 0,75 | **48,6** | **41,4** |
+  | 0,9 | **64,2** | **25,8** |
+
+- `06` AFB III · _Argumentieren_ · Tom soll α mit sin α = 1,5 berechnen. / Der Taschenrechner zeigt eine Fehlermeldung. / Beurteile.
+  - ☐ Es gibt den Winkel. Man muss 1,5 : 100 tippen.
+  - ☐ Es gibt den Winkel. Man muss cos⁻¹ nehmen.
+  - ☐ Der Rechner steht falsch. Auf DEG klappt es.
+  - ☑ Der Rechner hat recht. Im rechtwinkligen Dreieck ist der Sinus nie größer als 1, denn die Gegenkathete ist kürzer als die Hypotenuse.
+
+## 10.1.2-R1: Ich kann im rechtwinkligen Dreieck fehlende Seitenlängen mit Sinus, Kosinus und Tangens berechnen.
+
+Grundlage, die F übt: Im Standarddreieck mit vorgegebener Gleichung eine Seite mit dem Taschenrechner berechnen
+
+Baut auf: 10.1.1-S1 (Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.), 10.1.1-S2 (Ich kann mit dem Taschenrechner Sinus, Kosinus und Tangens eines Winkels und den Winkel zu einem Wert bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche die Gleichung mit der gesuchten und einer bekannten Seite. Gegenkathete = Hypotenuse · sin α. Ankathete = Hypotenuse · cos α. *Beispiel:* c = 8 cm, α = 30°: a = 8 · sin 30° = 4. Die Gegenkathete ist 4 cm lang. *Lösungsschritt:* Tippe die Rechnung so in den Taschenrechner, wie sie dasteht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Gegenkathete a. / Rechne: a = 12 · sin 50° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **9,2 cm**. Typische Fehler: 7,7 (trig-kathete-vertauscht), 15,7 (trig-falsch-umgestellt), 9,1 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Ankathete b. / Rechne: b = 8 · cos 55° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm**. Typische Fehler: 6,6 (trig-kathete-vertauscht), 13,9 (trig-falsch-umgestellt), 0,2 (trig-bogenmass), 4,5 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Gegenkathete a. / Rechne: a = 8 · tan 30° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm**. Typische Fehler: 13,9 (trig-falsch-umgestellt), 4 (trig-hypotenuse-falsch).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Ankathete b. / Ergänze zuerst die Rechnung. / b = ▢ · cos 25° / Runde auf eine Stelle nach dem Komma. / b ≈ ▢ cm _(Bild: figur)_ Lösung: c = **10**, b = **9,1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 5 m lang. / Sie steht im Winkel von 65° zum Boden. / Berechne die Höhe an der Wand. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,5 m**. Typische Fehler: 2,1 (trig-kathete-vertauscht), 5,5 (trig-falsch-umgestellt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Hypotenuse c. / Rechne: c = 5 : sin 55° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,1 cm**. Typische Fehler: 4,1 (trig-falsch-umgestellt), 8,7 (trig-kathete-vertauscht).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete. Steht die gesuchte Seite unten im Bruch, teilst du. *Beispiel:* Ankathete 5 cm und Winkel 60°. Gesucht ist die Hypotenuse c. Rechne c = 5 : cos 60° = 10. Die Hypotenuse ist 10 cm lang. *Lösungsschritt:* Schreibe die Gleichung zuerst mit Buchstaben auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Gegenkathete a. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,5 cm**. Typische Fehler: 4,3 (trig-kathete-vertauscht), 8,9 (trig-falsch-umgestellt), 6,9 (trig-bogenmass).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Hypotenuse c. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,5 cm**. Typische Fehler: 1,9 (trig-falsch-umgestellt), 4,5 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Ankathete b. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,7 cm**. Typische Fehler: 4,7 (trig-falsch-umgestellt), 7,6 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Seite a. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **10,2 cm**. Typische Fehler: 6,4 (trig-kathete-vertauscht), 14,2 (trig-falsch-umgestellt), 10,1 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Rampe ist 5 m lang. / Ihr Steigungswinkel ist 8°. / Berechne den Höhenunterschied. / Runde auf eine Stelle nach dem Komma. Lösung: **0,7 m**. Typische Fehler: 5 (trig-kathete-vertauscht), 0,6 (runden-abschneiden).
+- `06` AFB III · _Argumentieren_ · Emre rechnet: a = 8 : sin 22° ≈ 21,4 / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 7,4 cm.
+  - ☑ Stimmt nicht. / Richtig ist 3 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme die Rolle der bekannten und der gesuchten Strecke zum gegebenen Winkel. Wähle die Funktion, in der beide vorkommen, und stelle nach der gesuchten Strecke um. *Lösungsschritt:* Gleichung mit Buchstaben, dann umstellen, dann einsetzen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke A̅C̅. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,2 cm**. Typische Fehler: 7,8 (trig-kathete-vertauscht), 15,6 (trig-falsch-umgestellt), 8,1 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke B̅C̅. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,3 cm**. Typische Fehler: 3,8 (trig-falsch-umgestellt), 8,6 (trig-kathete-vertauscht), 5,2 (runden-abschneiden).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Längen der beiden Katheten. / Runde auf eine Stelle nach dem Komma. / E̅F̅ ≈ ▢ cm / D̅F̅ ≈ ▢ cm _(Bild: figur)_ Lösung: x = **10,9**, y = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke B̅C̅. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,4 cm**. Typische Fehler: 8,9 (trig-falsch-umgestellt), 2,9 (trig-hypotenuse-falsch), 3,3 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Drachenschnur ist 45 m lang und straff gespannt. / Sie bildet mit dem Boden einen Winkel von 62°. / Die Hand hält die Schnur 1,4 m über dem Boden. / Berechne, wie hoch der Drachen fliegt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **41,1 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 39,7 (sach-schritt-vergessen), 22,5 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ein Turm wirft einen 15 m langen Schatten. Die Sonnenstrahlen treffen unter 38° auf den Boden. / Tom behauptet: Der Turm ist höher als 10 m. / Beurteile.
+  - ☑ Stimmt. Der Turm ist etwa 11,7 m hoch.
+  - ☐ Stimmt nicht. Der Turm ist etwa 19,2 m hoch.
+  - ☐ Stimmt nicht. Der Turm ist etwa 9,2 m hoch.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne eine Skizze mit dem rechtwinkligen Dreieck und ordne die Größen zu. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Seilbahn überwindet eine waagrechte Entfernung von 1200 m. / Das Seil steigt gleichmäßig unter 26° an. / Berechne die Länge des Seils. / Runde auf eine Stelle nach dem Komma. Lösung: **1335,1 m**. Typische Fehler: 1078,6 (trig-falsch-umgestellt), 2737,4 (trig-kathete-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Diagonale eines Rechtecks ist 12 cm lang. / Sie bildet mit der längeren Seite einen Winkel von 28°. / Berechne den Umfang des Rechtecks. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **32,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 16,2 (trig-hypotenuse-falsch), 59,7 (umfang-flaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild ist die Hypotenuse e lang, der Winkel heißt φ. / Kreuze den Term für die Ankathete x an. _(Bild: figur)_
+  - ☐ e · tan φ
+  - ☐ e : cos φ
+  - ☐ e · sin φ
+  - ☑ e · cos φ
+- `04` AFB III · _Argumentieren_ · Sara soll a = 10 · sin 47° berechnen. / Sara rundet zuerst sin 47° auf 0,7 und erhält a = 7 cm. / Beurteile.
+  - ☐ Alles richtig. Man darf jederzeit runden.
+  - ☐ Falsch gerechnet. Richtig ist a = 10 : sin 47° ≈ 13,7 cm.
+  - ☑ Zu früh gerundet. Mit dem ganzen Wert im Rechner ist a ≈ 7,3 cm.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Flugzeug steigt nach dem Start gerade unter 14° an. / Es hat am Boden gemessen 2,5 km zurückgelegt. / Berechne seine Höhe in Metern. / Runde auf eine Stelle nach dem Komma. Lösung: **623,3 m**. Typische Fehler: 0,6 (sach-frage-verfehlt), 604,8 (trig-hypotenuse-falsch).
+- `06` AFB III · _Argumentieren_ · Die Hypotenuse bleibt 10 cm lang. Der Winkel α wird von 30° auf 60° verdoppelt. / Beurteile: Die Gegenkathete wird doppelt so lang.
+  - ☐ Stimmt. Doppelter Winkel heißt doppelte Seite.
+  - ☑ Stimmt nicht. Sie wächst von 5 cm auf 8,7 cm, also weniger als doppelt.
+  - ☐ Stimmt nicht. Sie bleibt gleich lang, denn c bleibt gleich.
+
+## 10.1.2-R2: Ich kann im rechtwinkligen Dreieck fehlende Winkel berechnen und Sachaufgaben lösen.
+
+Grundlage, die F übt: Aus zwei Seiten das Verhältnis bilden und mit der Umkehrtaste den Winkel berechnen
+
+Baut auf: 10.1.2-R1 (Ich kann im rechtwinkligen Dreieck fehlende Seitenlängen mit Sinus, Kosinus und Tangens berechnen.), 7.2.2-S1 (Ich kann mit dem Winkelsummensatz fehlende Winkel im Dreieck berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde das Verhältnis der beiden bekannten Seiten. Tippe dann SHIFT und sin, cos oder tan. *Beispiel:* a = 4 cm, c = 8 cm: sin α = 4 : 8 = 0,5. sin⁻¹(0,5) = 30. Also ist α = 30°. *Lösungsschritt:* Welche zwei Seiten sind bekannt? Gegenkathete und Hypotenuse gehören zu sin.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Rechne: sin α = 5 : 8 / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **38,7 °**. Typische Fehler: 0,6 (trig-umkehr-vergessen), 51,3 (trig-kathete-vertauscht), 0,7 (trig-bogenmass), 38,6 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Rechne: cos α = 4 : 10 / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **66,4 °**. Typische Fehler: 0,4 (trig-umkehr-vergessen), 23,6 (trig-kathete-vertauscht), 1,2 (trig-bogenmass).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Rechne: tan α = 3 : 8 / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **20,6 °**. Typische Fehler: 0,4 (trig-umkehr-vergessen), 69,4 (trig-kathete-vertauscht), 20,5 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Winkel α ist 65° groß. / Berechne den Winkel β. _(Bild: figur)_ Lösung: **25 °**. Typische Fehler: 115 (winkelsumme).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 5 m lang. / Unten steht sie 1,5 m von der Wand entfernt. / Berechne den Winkel zwischen Leiter und Boden. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **72,5 °**. Typische Fehler: 17,5 (trig-kathete-vertauscht), 0,3 (trig-umkehr-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / sin α = 3 : 6 = ▢ / α = ▢° _(Bild: figur)_ Lösung: q = **0,5**, w = **30**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Seiten bekannt: Verhältnis bilden und die Umkehrtaste nehmen. Den zweiten spitzen Winkel bekommst du mit 90° minus dem ersten. *Beispiel:* a = 3 cm, b = 4 cm: tan α = 3 : 4. Also α = tan⁻¹(0,75) ≈ 36,9°. β ≈ 90° − 36,9° = 53,1°. *Lösungsschritt:* Schreibe an die bekannten Seiten H, G oder A.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **21,3 °**. Typische Fehler: 0,4 (trig-umkehr-vergessen), 68,7 (trig-kathete-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel β. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **68,7 °**. Typische Fehler: 21,3 (trig-kathete-vertauscht), 0,4 (trig-umkehr-vergessen), 68,6 (runden-abschneiden).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne beide spitzen Winkel. / Runde auf eine Stelle nach dem Komma. / α ≈ ▢° / β ≈ ▢° _(Bild: figur)_ Lösung: a = **24**, b = **66**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **45 °**. Typische Fehler: 1 (trig-umkehr-vergessen), 0,8 (trig-bogenmass).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Rampe ist 6 m lang. / Sie überwindet einen Höhenunterschied von 0,6 m. / Berechne den Steigungswinkel. / Runde auf eine Stelle nach dem Komma. Lösung: **5,7 °**. Typische Fehler: 0,1 (trig-umkehr-vergessen), 84,3 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Sara rechnet: sin α = 0,3, also α = sin 0,3 ≈ 0,01° / Beurteile.
+  - ☐ Stimmt. / Der Winkel ist sehr klein.
+  - ☐ Stimmt nicht. / Richtig ist α = 0,3°.
+  - ☑ Stimmt nicht. / Für den Winkel braucht man die Umkehrtaste. / Richtig ist α = sin⁻¹(0,3) ≈ 17,5°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verhältnis der beiden bekannten Strecken bilden, Umkehrtaste anwenden. Steigung in Prozent ist Höhenunterschied durch waagrechte Strecke, also der Tangens des Steigungswinkels. *Lösungsschritt:* Skizziere das rechtwinklige Dreieck und trage die bekannten Längen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Größe des Winkels bei B. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **21,1 °**. Typische Fehler: 68,9 (trig-bruch-umgedreht), 0,4 (trig-umkehr-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verkehrsschild zeigt eine Steigung von 12 % an. / Berechne den Steigungswinkel der Straße. / Runde auf eine Stelle nach dem Komma. Lösung: **6,8 °**. Typische Fehler: 0,1 (trig-umkehr-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein 1,6 m großer Mensch wirft einen 2,5 m langen Schatten. / Berechne den Winkel, unter dem die Sonnenstrahlen auf den Boden treffen. / Runde auf eine Stelle nach dem Komma. Lösung: **32,6 °**. Typische Fehler: 57,4 (trig-bruch-umgedreht), 39,8 (trig-hypotenuse-falsch).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die beiden spitzen Winkel. / Runde auf eine Stelle nach dem Komma. / Winkel bei D: ▢° / Winkel bei E: ▢° _(Bild: figur)_ Lösung: a = **45,9**, b = **44,1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Seilbahn überwindet auf 1,2 km waagrechter Strecke 450 m Höhenunterschied. / Skizziere die Seilbahn als rechtwinkliges Dreieck. / Berechne den Steigungswinkel und die Länge des Seils. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: α ≈ ▢°, Seil ≈ ▢ m Lösung: w = **20,6**, s = **1281,6**
+- `06` AFB III · _Argumentieren_ · Ein Schild zeigt 100 % Steigung. / Jonas sagt: Dann geht die Straße senkrecht nach oben. / Beurteile.
+  - ☑ Stimmt nicht. 100 % heißt: Höhenunterschied und waagrechte Strecke sind gleich lang. tan α = 1, also α = 45°.
+  - ☐ Stimmt nicht. 100 % heißt sin α = 1, also α = 30°.
+  - ☐ Stimmt. 100 % ist das Höchste, also 90°.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Übersetze die Situation in ein rechtwinkliges Dreieck. Steigung in Prozent ist der Tangens des Steigungswinkels. Rechne mit ungerundeten Zwischenergebnissen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 18 cm lang und 4 cm breit. / Berechne den Winkel zwischen der Diagonale und der längeren Seite. / Runde auf eine Stelle nach dem Komma. Lösung: **12,5 °**. Typische Fehler: 77,5 (trig-bruch-umgedreht), 0,2 (trig-umkehr-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Satteldach ist 12 m breit, die Spitze liegt 4,5 m über der Dachkante in der Mitte. / Skizziere den Querschnitt des Dachs. / Berechne den Neigungswinkel des Dachs und die Länge eines Dachbalkens bis zur Spitze. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: α ≈ ▢°, Balken ≈ ▢ m Lösung: w = **36,9**, s = **7,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Bergstraße hat 12 % Steigung. / Berechne den Steigungswinkel. / Berechne dann den Höhenunterschied auf 3 km Fahrstrecke. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / Höhenunterschied ≈ ▢ m Lösung: w = **6,8**, h = **357,4**
+- `04` AFB III · _Argumentieren_ · Begründe: Eine Straße mit 50 % Steigung hat einen Steigungswinkel unter 30°.
+  - ☑ tan 30° ≈ 0,58 ist größer als 0,5. Der Tangens wächst mit dem Winkel, also ist der Winkel kleiner als 30°.
+  - ☐ 50 % von 90° sind 45°.
+  - ☐ sin 30° ≈ 0,5, also passt es.
+  - ☐ Der Winkel ist immer kleiner als die Prozentzahl.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte (0|0) und (5|2). / Berechne den Winkel zwischen der Geraden und der x-Achse. / Runde auf eine Stelle nach dem Komma. Lösung: **21,8 °**. Typische Fehler: 68,2 (trig-bruch-umgedreht), 0,4 (trig-umkehr-vergessen).
+- `06` AFB III · _Argumentieren_ · Ida berechnet beide spitzen Winkel im Dreieck ABC (rechter Winkel bei C) mit sin α = a : c und sin β = a : c. / Beurteile.
+  - ☐ Stimmt nicht. Für β gilt sin β = c : a.
+  - ☐ Stimmt. Beide Winkel liegen an der Hypotenuse.
+  - ☑ Stimmt nicht. Für β ist a die Ankathete, also cos β = a : c. Einfacher ist β = 90° − α.
+
+## 10.1.3-A1: Ich kann ein allgemeines Dreieck mit einer Höhe in rechtwinklige Teildreiecke zerlegen und Seiten und Winkel berechnen.
+
+Grundlage, die F übt: Die eingezeichnete Höhe als Seite zweier rechtwinkliger Teildreiecke erkennen und in einem davon rechnen
+
+Baut auf: 10.1.2-R1 (Ich kann im rechtwinkligen Dreieck fehlende Seitenlängen mit Sinus, Kosinus und Tangens berechnen.), 7.2.6-H1 (Ich kann zu den Seiten eines Dreiecks die Höhen einzeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe h steht senkrecht auf der Seite c. So entstehen zwei rechtwinklige Teildreiecke. Rechne im Teildreieck, in dem der Winkel liegt. *Beispiel:* b = 6 cm, α = 30°: h = 6 · sin 30° = 3. Die Höhe ist 3 cm lang. *Lösungsschritt:* Fahre mit dem Finger das Teildreieck mit dem Winkel nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h teilt das Dreieck in zwei Teildreiecke. / Berechne die Höhe h. / Rechne: h = 9 · sin 50° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,9 cm**. Typische Fehler: 5,8 (trig-kathete-vertauscht), 11,7 (trig-falsch-umgestellt), 6,8 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe teilt die Seite c in zwei Stücke. / Berechne das Stück x. / Rechne: x = 6 · cos 50° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,9 cm**. Typische Fehler: 4,6 (trig-kathete-vertauscht), 9,3 (trig-falsch-umgestellt), 3,8 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe teilt das Dreieck in zwei Teildreiecke. / Kreuze das Teildreieck an, in dem der Winkel α liegt. _(Bild: figur)_
+  - ☐ Dreieck DBC
+  - ☐ Dreieck ABC
+  - ☑ Dreieck ADC
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h ist bekannt. / Berechne die Seite a. / Rechne: a = 4 : sin 45° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,7 cm**. Typische Fehler: 2,8 (trig-falsch-umgestellt), 5,6 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe h ist bekannt. / Berechne das Stück y der Seite c. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **1,9 cm**. Typische Fehler: 8,6 (trig-falsch-umgestellt), 4,4 (trig-hypotenuse-falsch), 1,8 (runden-abschneiden).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h. / Rechne: h = 7 · sin 50° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,4 cm**. Typische Fehler: 4,5 (trig-kathete-vertauscht), 9,1 (trig-falsch-umgestellt), 5,3 (runden-abschneiden).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in zwei Schritten: Im ersten Teildreieck berechnest du die Höhe h. Im zweiten Teildreieck ist h dann eine bekannte Seite. *Beispiel:* b = 8 cm, α = 30°, β = 45°: h = 8 · sin 30° = 4. Dann a = 4 : sin 45° ≈ 5,7. Die Seite a ist etwa 5,7 cm lang. *Lösungsschritt:* Berechne zuerst h im Teildreieck mit der bekannten Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Höhe h. / Berechne dann die Seite a. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / a ≈ ▢ cm _(Bild: figur)_ Lösung: h = **3,5**, a = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Stück y ist bekannt. / Berechne die Länge der Seite c. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,9 (sach-schritt-vergessen), 6,5 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Höhe h. / Berechne dann den Winkel β. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **52,6 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 37,4 (trig-kathete-vertauscht), 0,8 (trig-umkehr-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,3 cm**. Typische Fehler: 2,8 (trig-kathete-vertauscht), 6,8 (trig-falsch-umgestellt), 5,2 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Seile halten einen senkrechten Mast. / Das erste Seil ist 18 m lang und bildet mit dem Boden 52°. / Das zweite Seil bildet mit dem Boden 62°. / Berechne die Höhe des Mastes und die Länge des zweiten Seils. / Runde erst am Ende auf eine Stelle nach dem Komma. / Mast ≈ ▢ m / zweites Seil ≈ ▢ m _(Bild: figur)_ Lösung: h = **14,2**, s = **16,1**
+- `06` AFB III · _Argumentieren_ · Elif rechnet im Dreieck ohne rechten Winkel: sin α = a : c. / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt nicht. / Richtig ist sin α = c : a.
+  - ☐ Stimmt. / a liegt dem Winkel α gegenüber.
+  - ☑ Stimmt nicht. / Das Dreieck hat keinen rechten Winkel. / Sinus gilt nur im rechtwinkligen Teildreieck: sin α = h : b.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Dreieck mit einer Höhe so, dass ein bekannter Winkel und eine bekannte Seite im selben rechtwinkligen Teildreieck liegen. Nutze die Ergebnisse im zweiten Teildreieck. *Lösungsschritt:* Zuerst die Höhe, dann die Abschnitte der Grundseite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Höhe C̅D̅. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm**. Typische Fehler: 8,9 (trig-falsch-umgestellt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Seite A̅B̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,8 (sach-schritt-vergessen), 12,5 (trig-falsch-umgestellt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gegeben sind A̅C̅ = 7 cm, A̅B̅ = 11 cm und α = 52°. / Berechne die Länge der Seite B̅C̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12,3 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Länge der Strecke A̅D̅. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,6 cm**. Typische Fehler: 3,4 (trig-kathete-vertauscht), 8,3 (trig-falsch-umgestellt), 6,5 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Gegeben sind A̅C̅ = 8 cm, A̅B̅ = 11 cm und α = 46°. / Berechne den Winkel β. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **46,6 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 27,6 (sach-schritt-vergessen), 43,4 (trig-bruch-umgedreht).
+- `06` AFB III · _Argumentieren_ · Beurteile: In jedem Dreieck liegt die Höhe auf die Seite c innerhalb des Dreiecks. _(Bild: figur)_
+  - ☐ Stimmt. Eine Höhe liegt immer im Dreieck.
+  - ☑ Stimmt nicht. Ist α oder β stumpf, trifft die Höhe die Verlängerung von c. Sie liegt dann außerhalb.
+  - ☐ Stimmt nicht. Nur im rechtwinkligen Dreieck liegt sie innen.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege die Höhe so, dass rechtwinklige Teildreiecke mit bekannten Größen entstehen. Bei einem stumpfen Winkel liegt sie außerhalb, dann hilft der Nebenwinkel 180° − α.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist α = 115° stumpf, A̅C̅ = 7 cm. / Berechne die Länge der Höhe C̅D̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3 (trig-kathete-vertauscht), 7,7 (trig-falsch-umgestellt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC ist A̅B̅ = 12 cm, α = 50° und β = 55°. / Berechne die Höhe C̅D̅ und die Seite B̅C̅. / Tipp: A̅D̅ = C̅D̅ : tan α und B̅D̅ = C̅D̅ : tan β. / Runde erst am Ende auf eine Stelle nach dem Komma. / C̅D̅ ≈ ▢ cm / B̅C̅ ≈ ▢ cm Lösung: h = **7,8**, a = **9,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Von einem Punkt P sieht man die Spitze eines Turms unter 28° gegen die Waagrechte. / Geht man 40 m auf den Turm zu, sind es 45°. / Berechne die Höhe des Turms (Augenhöhe vernachlässigt). / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **45,4 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 21,3 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Im Dreieck ABC ist CD die Höhe auf die Seite c. / Begründe: b · sin α = a · sin β. _(Bild: figur)_
+  - ☐ Weil sin α = cos β ist.
+  - ☐ Die Gleichung gilt nur, wenn das Dreieck rechtwinklig ist.
+  - ☑ Beide Seiten der Gleichung sind die Höhe: Im Teildreieck ADC ist h = b · sin α, im Teildreieck DBC ist h = a · sin β.
+  - ☐ Weil a = b ist, sind auch die Winkel gleich.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im spitzwinkligen Dreieck ABC sind A̅C̅ = 7 cm, B̅C̅ = 7,5 cm und α = 38°. / Berechne β und γ. / Runde erst am Ende auf eine Stelle nach dem Komma. / β ≈ ▢° / γ ≈ ▢° Lösung: b = **35,1**, g = **106,9**
+- `06` AFB III · _Argumentieren_ · Finn kennt die Höhe h und den Winkel β. / Finn rechnet für die Seite a: a = h : cos β. / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt nicht. Richtig ist a = h · sin β.
+  - ☑ Stimmt nicht. Im Teildreieck DBC liegt h dem Winkel β gegenüber und a ist die Hypotenuse. Also a = h : sin β.
+  - ☐ Stimmt. h liegt am Winkel β an.
+
+## 10.1.3-A2: Ich kann Umfang und Flächeninhalt allgemeiner Dreiecke berechnen.
+
+Grundlage, die F übt: Mit der eingezeichneten Höhe den Flächeninhalt Grundseite mal Höhe durch 2 ausrechnen
+
+Baut auf: 10.1.3-A1 (Ich kann ein allgemeines Dreieck mit einer Höhe in rechtwinklige Teildreiecke zerlegen und Seiten und Winkel berechnen.), 8.2.2-D1 (Ich kann den Umfang und den Flächeninhalt von Dreiecken berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Flächeninhalt eines Dreiecks: Grundseite mal Höhe durch 2. Die Höhe berechnest du vorher im rechtwinkligen Teildreieck. *Beispiel:* c = 8 cm, h = 3 cm: A = 8 · 3 : 2 = 12. Der Flächeninhalt ist 12 cm². *Lösungsschritt:* Suche zuerst die Höhe, die senkrecht auf der Grundseite steht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe h ist bekannt. / Berechne den Flächeninhalt des Dreiecks. _(Bild: figur)_ Lösung: **27 cm²**. Typische Fehler: 54 (halbieren-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Flächeninhalt brauchst du die Höhe h. / Berechne die Höhe h. / Rechne: h = 5 · sin 55° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,1 cm**. Typische Fehler: 2,9 (trig-kathete-vertauscht), 6,1 (trig-falsch-umgestellt), 4 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Alle drei Seiten sind bekannt. / Berechne den Umfang des Dreiecks. _(Bild: figur)_ Lösung: **21 cm**. Typische Fehler: 12 (sach-schritt-vergessen), 315 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h. / Rechne: h = 6 · sin 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,9 cm**. Typische Fehler: 4,6 (trig-kathete-vertauscht), 9,3 (trig-falsch-umgestellt), 3,8 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Höhe h. / Berechne dann den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: h = **4,6**, A = **22,9**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Höhe zur Grundseite c an. _(Bild: figur)_
+  - ☐ die Seite b
+  - ☐ die Seite a
+  - ☑ die gestrichelte Strecke h
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Flächeninhalt: A = c · h : 2. Die Höhe h berechnest du mit sin im Teildreieck. Umfang: alle drei Seiten addieren. *Beispiel:* b = 6 cm, c = 10 cm, α = 30°: h = 6 · sin 30° = 3. A = 10 · 3 : 2 = 15. Der Flächeninhalt ist 15 cm². *Lösungsschritt:* Berechne zuerst die Höhe auf die Seite c.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Gegeben sind b = 7 cm, c = 11 cm und α = 32°. / Berechne den Flächeninhalt des Dreiecks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **20,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 40,8 (halbieren-vergessen), 38,5 (hoehe-schraege-seite).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: h = **3,3**, A = **14,8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck hat die Hypotenuse c = 12 cm und α = 32°. / Berechne den Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **28,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 16,5 (sach-schritt-vergessen), 32,4 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h auf die Seite c. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,7 cm**. Typische Fehler: 5,2 (trig-kathete-vertauscht), 10,5 (trig-falsch-umgestellt), 4,6 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat die Form eines Dreiecks. / Zwei Seiten sind 30 m und 40 m lang. / Sie schließen einen Winkel von 70° ein. / Berechne den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **563,8 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 600 (hoehe-schraege-seite), 1127,6 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Emre rechnet: A = 9 · 5 : 2 = 22,5 / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / 5 cm ist nicht die Höhe. / Richtig ist A ≈ 18,7 cm².
+  - ☐ Stimmt. / Grundseite mal Seite durch 2.
+  - ☐ Stimmt nicht. / Richtig ist A = 9 · 5 = 45 cm².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Flächeninhalt mit zwei Seiten und dem eingeschlossenen Winkel: A = ½ · b · c · sin α. Für den Umfang fehlende Seiten über die Teildreiecke berechnen. *Lösungsschritt:* Prüfe, ob der Winkel zwischen den beiden bekannten Seiten liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Flächeninhalt mit A = ½ · b · c · sin α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **19,4 cm²**. Typische Fehler: 31,2 (hoehe-schraege-seite), 38,8 (halbieren-vergessen), 24,4 (trig-kathete-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Dreieck ABC mit A̅B̅ = 9 cm, A̅C̅ = 6 cm und α = 60°. / Zeichne die Höhe C̅D̅ ein und miss sie. / Berechne die Höhe und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: C̅D̅ ≈ ▢ cm, A ≈ ▢ cm² Lösung: h = **5,2**, A = **23,4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gegeben sind A̅C̅ = 8 cm, A̅B̅ = 9 cm und α = 48°. / Berechne den Umfang des Dreiecks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **24 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 22,9 (hoehe-schraege-seite), 15 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat die Seiten A̅B̅ = 9 cm und A̅C̅ = 7 cm. / Sie schließen den Winkel α = 52,7° ein. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **25,1 cm²**. Typische Fehler: 31,5 (hoehe-schraege-seite), 50,1 (halbieren-vergessen), 25 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein spitzwinkliges Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 9 cm und den Flächeninhalt 18 cm². / Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. Lösung: **30 °**. Typische Fehler: 14,5 (halbieren-vergessen), 0,5 (trig-umkehr-vergessen), 60 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Zwei Seiten eines Dreiecks sind fest: b = 6 cm und c = 8 cm. / Begründe, für welchen Winkel α der Flächeninhalt am größten ist.
+  - ☑ Für α = 90°, denn dann ist sin α = 1 und die Höhe ist die ganze Seite b.
+  - ☐ Für α = 180°, denn dann ist das Dreieck am breitesten.
+  - ☐ Für α = 45°, denn das ist die Mitte.
+  - ☐ Der Flächeninhalt ist für jeden Winkel gleich.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* A = ½ · b · c · sin α gilt auch für stumpfe Winkel. Rückwärts: Stelle die Formel nach der gesuchten Größe um. Für den Umfang fehlende Seiten über die Höhe berechnen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat A̅C̅ = 5 cm, A̅B̅ = 7 cm und den stumpfen Winkel α = 115°. / Berechne den Flächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **15,9 cm²**. Typische Fehler: 17,5 (hoehe-schraege-seite), 7,4 (trig-kathete-vertauscht), 15,8 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein dreieckiges Feld hat zwei Seiten von 60 m und 75 m, die einen Winkel von 56° einschließen. / Skizziere das Feld mit einer passenden Höhe. / Berechne den Flächeninhalt und den Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: A ≈ ▢ m², u ≈ ▢ m Lösung: A = **1865,3**, u = **199,7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt 24 cm², die Seite A̅C̅ = 6 cm und α = 35°. / Berechne die Länge der Seite A̅B̅. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **13,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7 (halbieren-vergessen), 165,2 (trig-falsch-umgestellt).
+- `04` AFB III · _Argumentieren_ · Begründe die Formel A = ½ · b · c · sin α für ein spitzwinkliges Dreieck. _(Bild: figur)_
+  - ☐ Die Höhe auf c ist h = b · cos α, also A = ½ · b · c · cos α.
+  - ☐ sin α ist der Anteil des Rechtecks, den das Dreieck bedeckt.
+  - ☐ Ein Dreieck ist ein halbes Rechteck mit den Seiten b und c.
+  - ☑ Die Höhe auf c ist h = b · sin α. Mit A = c · h : 2 folgt A = ½ · b · c · sin α.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 11 cm und α = 52°. / Berechne den Flächeninhalt und den Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. / A ≈ ▢ cm² / u ≈ ▢ cm Lösung: A = **34,7**, u = **27,8**
+- `06` AFB III · _Argumentieren_ · Jonas behauptet: Verdoppelt man den Winkel α von 25° auf 50°, verdoppelt sich der Flächeninhalt. / Die Seiten b und c bleiben gleich. / Beurteile.
+  - ☐ Stimmt nicht. Der Flächeninhalt bleibt gleich, weil b und c gleich bleiben.
+  - ☑ Stimmt nicht. Der Flächeninhalt wächst mit sin α. sin 50° ≈ 0,77 ist weniger als 2 · sin 25° ≈ 0,85.
+  - ☐ Stimmt. Der Flächeninhalt ist proportional zum Winkel.
+
+## 10.1.4-V1: Ich kann in gleichschenkligen Dreiecken, Rechtecken, Rauten, Trapezen und regelmäßigen Vielecken Strecken und Winkel berechnen.
+
+Grundlage, die F übt: Im gleichschenkligen Dreieck mit eingezeichneter Höhe die halbe Basis berechnen
+
+Baut auf: 10.1.2-R2 (Ich kann im rechtwinkligen Dreieck fehlende Winkel berechnen und Sachaufgaben lösen.), 7.2.3-D2 (Ich kann Eigenschaften gleichschenkliger und gleichseitiger Dreiecke nutzen, auch den Basiswinkelsatz.), 9.4.3-P1 (Ich kann Diagonalen und Höhen in Rechtecken, Quadraten und Dreiecken berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe im gleichschenkligen Dreieck halbiert die Basis. So entstehen zwei gleiche rechtwinklige Dreiecke. Rechne in einem davon. *Beispiel:* Schenkel 10 cm, Basiswinkel 60°: halbe Basis = 10 · cos 60° = 5. Die halbe Basis ist 5 cm lang. *Lösungsschritt:* Sieh dir nur die eine Hälfte des Dreiecks an.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die halbe Basis x. / Rechne: x = 7 · cos 60° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,5 cm**. Typische Fehler: 6,1 (trig-kathete-vertauscht), 14 (trig-falsch-umgestellt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die Höhe h. / Rechne: h = 9 · sin 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,8 cm**. Typische Fehler: 6,9 (trig-kathete-vertauscht), 14 (trig-falsch-umgestellt), 5,7 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Im Rechteck ist die Diagonale eingezeichnet. / Berechne die Seite a. / Rechne: a = 10 · cos 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,7 cm**. Typische Fehler: 6,4 (trig-kathete-vertauscht), 13,1 (trig-falsch-umgestellt), 7,6 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die Höhe h. / Rechne: h = 4 · tan 25° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **1,9 cm**. Typische Fehler: 8,6 (trig-falsch-umgestellt), 1,8 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne zuerst die halbe Basis. / Berechne dann die ganze Basis. / Runde erst am Ende auf eine Stelle nach dem Komma. / halbe Basis ≈ ▢ cm / Basis ≈ ▢ cm _(Bild: figur)_ Lösung: x = **6,9**, g = **13,9**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Im Rechteck ist die Diagonale eingezeichnet. / Berechne die Seite b. / Rechne: b = 8 · tan 30° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm**. Typische Fehler: 13,9 (trig-falsch-umgestellt), 4 (trig-hypotenuse-falsch).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ein rechtwinkliges Dreieck in der Figur. In der Raute halbieren die Diagonalen die Winkel und stehen senkrecht. Im Trapez hilft die Höhe. *Beispiel:* Raute mit a = 10 cm und α = 60°: Die halbe Diagonale ist 10 · cos 30° ≈ 8,7. Die ganze Diagonale ist etwa 17,3 cm lang. *Lösungsschritt:* Zeichne das rechtwinklige Dreieck farbig nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Diagonalen der Raute halbieren die Winkel. / Berechne die Strecke von A bis M. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,1 cm**. Typische Fehler: 1,4 (halbieren-vergessen), 5,1 (trig-kathete-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Trapez ist gleichschenklig. / Berechne die Höhe h. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,8 cm**. Typische Fehler: 3,2 (trig-kathete-vertauscht), 6,5 (trig-falsch-umgestellt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Diagonalen der Raute halbieren sich und die Winkel. / Berechne die Länge der Diagonale e von A nach C. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **14,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,3 (halbieren-vergessen), 10,3 (halbieren-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die Länge eines Schenkels. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,7 cm**. Typische Fehler: 4,4 (trig-falsch-umgestellt), 10,7 (trig-kathete-vertauscht), 5,6 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Trapez ist gleichschenklig. / Berechne die Länge der oberen Seite. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 11,4 (halbieren-vergessen), 7,9 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ein gleichschenkliges Dreieck hat die Basis 10 cm und die Schenkel 6 cm. / Noah rechnet für den Basiswinkel: cos α = 10 : 6 / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt. / Die Basis liegt am Winkel an.
+  - ☐ Stimmt nicht. / Richtig ist sin α = 5 : 6.
+  - ☑ Stimmt nicht. / Die Ankathete ist die halbe Basis. / Richtig ist cos α = 5 : 6, also α ≈ 33,6°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Regelmäßiges n-Eck: Verbinde den Mittelpunkt mit zwei Nachbarecken. Der Mittelpunktswinkel ist 360° : n; die Höhe halbiert ihn und die Seite. *Lösungsschritt:* Zeichne ein Bestimmungsdreieck und halbiere es.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Sechseck hat die Seitenlänge 3,5 cm. / Berechne den Abstand einer Ecke vom Mittelpunkt (Umkreisradius). / Runde auf eine Stelle nach dem Komma. Lösung: **3,5 cm**. Typische Fehler: 7 (halbieren-vergessen), 2 (halbieren-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Fünfeck hat die Seitenlänge 5 cm. / Berechne seinen Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **43 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 8,6 (sach-schritt-vergessen), 86 (halbieren-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Dreieck hat die Basis A̅B̅ = 7,2 cm und die Schenkel 6 cm. / Berechne den Basiswinkel. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **53,1 °**. Typische Fehler: 0 (pyth-ganze-grundseite), 36,9 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Raute hat die Diagonalen e = 14 cm und f = 5 cm. / Berechne den Innenwinkel an der Ecke, an der die Diagonale e beginnt. / Runde auf eine Stelle nach dem Komma. Lösung: **39,3 °**. Typische Fehler: 19,7 (halbieren-vergessen), 140,7 (trig-bruch-umgedreht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Trapez hat die Grundseite 14 cm und die Schenkel 4 cm. / Die Winkel an der Grundseite sind 60° groß. / Berechne den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **41,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 48,5 (sach-schritt-vergessen), 83,1 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein regelmäßiges Fünfeck hat den Mittelpunktswinkel 360° : 5 = 72°. / Tom meint: Im rechtwinkligen Hilfsdreieck rechnet man mit 72°. / Beurteile.
+  - ☑ Stimmt nicht. Die Höhe halbiert den Mittelpunktswinkel. Im Hilfsdreieck liegt 36°.
+  - ☐ Stimmt. Der Mittelpunktswinkel liegt im Hilfsdreieck.
+  - ☐ Stimmt nicht. Man rechnet mit 180° − 72° = 108°.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke mit bekannten Größen. Im regelmäßigen n-Eck: halber Mittelpunktswinkel 180° : n und halbe Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Zehneck hat den Umkreisradius 5 cm. / Berechne seine Seitenlänge. / Runde auf eine Stelle nach dem Komma. Lösung: **3,1 cm**. Typische Fehler: 1,5 (halbieren-vergessen), 5,9 (halbieren-vergessen), 9,5 (trig-kathete-vertauscht), 3 (runden-abschneiden).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Grundseite 12 cm und die Höhe 5 cm. / Die Winkel an der Grundseite sind 50° und 45°. / Berechne die Länge der oberen Seite. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 1 (trig-falsch-umgestellt), 3,6 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Raute hat die Seitenlänge 6 cm und den Innenwinkel 40°. / Berechne ihren Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **23,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 36 (sach-schritt-vergessen), 11,6 (halbieren-vergessen), 27,6 (trig-kathete-vertauscht).
+- `04` AFB III · _Argumentieren_ · Begründe: Im regelmäßigen n-Eck mit dem Umkreisradius r ist jede Seite s = 2 · r · sin(180° : n).
+  - ☐ Im Hilfsdreieck ist r die Gegenkathete zu 180° : n.
+  - ☐ Weil der Mittelpunktswinkel 180° : n ist.
+  - ☐ Der Umfang ist 2 · r · π, also ist jede Seite ein Teil davon.
+  - ☑ Das Dreieck aus Mittelpunkt und zwei Nachbarecken ist gleichschenklig mit dem Winkel 360° : n. Die Höhe halbiert Winkel und Seite: s : 2 = r · sin(180° : n).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Dreieck hat den Flächeninhalt 30 cm² und die Basiswinkel 40°. / Berechne die Länge der Basis. / Tipp: Nenne die halbe Basis x. Dann ist die Höhe x · tan α. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **12 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 6 (halbieren-vergessen), 10 (trig-falsch-umgestellt).
+- `06` AFB III · _Argumentieren_ · Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich. / Ida behauptet: Der Flächeninhalt ist bei α = 45° am größten. / Beurteile.
+  - ☐ Stimmt nicht. Der Flächeninhalt hängt nur von der Diagonale ab.
+  - ☑ Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².
+  - ☐ Stimmt nicht. Bei 30° ist das Rechteck länger und hat mehr Fläche.
+
+## 10.1.4-V2: Ich kann in zusammengesetzten Figuren Strecken, Winkel und Flächeninhalte über mehrere Teildreiecke berechnen.
+
+Grundlage, die F übt: In einer Figur aus zwei rechtwinkligen Dreiecken die gemeinsame Seite im ersten Dreieck ausrechnen
+
+Baut auf: 10.1.4-V1 (Ich kann in gleichschenkligen Dreiecken, Rechtecken, Rauten, Trapezen und regelmäßigen Vielecken Strecken und Winkel berechnen.), 10.1.3-A2 (Ich kann Umfang und Flächeninhalt allgemeiner Dreiecke berechnen.), 8.2.5-V1 (Ich kann Vielecke zerlegen oder ergänzen und ihren Umfang und Flächeninhalt berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Figur besteht aus zwei rechtwinkligen Dreiecken. Rechne zuerst in dem Dreieck, in dem zwei Größen bekannt sind. *Beispiel:* Erstes Dreieck: Hypotenuse 8 cm, Winkel 30°. Die gemeinsame Seite ist 8 · sin 30° = 4. Sie ist 4 cm lang. *Lösungsschritt:* Welches Dreieck hat eine bekannte Seite und einen bekannten Winkel?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Berechne die gemeinsame Seite h. / Rechne: h = 7 · sin 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,5 cm**. Typische Fehler: 5,4 (trig-kathete-vertauscht), 10,9 (trig-falsch-umgestellt), 4,4 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die gemeinsame Seite h ist schon bekannt. / Berechne im rechten Dreieck die Strecke x. / Rechne: x = 4 : tan 50° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,4 cm**. Typische Fehler: 4,8 (trig-falsch-umgestellt), 5,2 (trig-hypotenuse-falsch), 3,3 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Haus hat ein Dach mit zwei gleich langen Seiten. / Berechne die Höhe des Dachs. / Rechne: h = 5,222 · sin 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,4 m**. Typische Fehler: 4 (trig-kathete-vertauscht), 3,3 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Diagonale d. / Rechne: d = 7 : cos 30° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,1 cm**. Typische Fehler: 6,1 (trig-falsch-umgestellt), 14 (trig-kathete-vertauscht), 8 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst im linken Dreieck die Seite h. / Berechne dann im rechten Dreieck die Strecke x. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / x ≈ ▢ cm _(Bild: figur)_ Lösung: h = **4,2**, x = **2,4**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Gesucht ist die Strecke x. / Kreuze an: Wo rechnest du zuerst _(Bild: figur)_
+  - ☐ im rechten Dreieck
+  - ☑ im linken Dreieck
+  - ☐ im ganzen Dreieck
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Schritt für Schritt: Was du im ersten Dreieck berechnest, ist im zweiten Dreieck bekannt. Runde erst ganz am Ende. *Beispiel:* Erstes Dreieck: h = 8 · sin 30° = 4. Zweites Dreieck mit 45°: x = 4 : tan 45° = 4. Die Strecke x ist 4 cm lang. *Lösungsschritt:* Markiere die gemeinsame Seite der beiden Dreiecke.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Länge der Strecke t. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3,7 (trig-falsch-umgestellt), 5,6 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Länge der Strecke von A nach D. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,1 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 8 m breit. / Die Wände sind 6 m hoch. / Das Dach ist um 35° geneigt. / Berechne die Höhe des ganzen Hauses. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,8 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 2,8 (sach-schritt-vergessen), 11,6 (pyth-ganze-grundseite).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die gemeinsame Seite h ist bekannt. / Berechne die Strecke t. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,6 cm**. Typische Fehler: 4,7 (trig-falsch-umgestellt), 9,7 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Drachen hat oben zwei kurze und unten zwei lange Seiten. / Die Querstange steht senkrecht auf der Längsstange. / Berechne die Länge der Querstange. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **9,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,9 (halbieren-vergessen), 6,9 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Lina rechnet für x: x = 8 : tan 60° ≈ 4,6 / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 2,6 cm.
+  - ☐ Stimmt nicht. / Richtig ist 7,9 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche eine Kette von rechtwinkligen Dreiecken: vom Bekannten zum Gesuchten. Notiere Zwischenergebnisse genauer, als das Endergebnis verlangt. *Lösungsschritt:* Beschrifte die Teildreiecke mit Nummern und rechne in der Reihenfolge.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck ABCD hat bei B und C rechte Winkel. / Berechne die Länge von C̅D̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,3 (sach-schritt-vergessen), 4,2 (trig-hypotenuse-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Grundstück hat die Form eines Trapezes. Die parallelen Seiten haben den Abstand 40 m, die längere ist 70 m lang. / Die Winkel an der längeren Seite sind 65° und 50°. / Skizziere das Grundstück und berechne die kürzere parallele Seite und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: kürzere Seite ≈ ▢ m, A ≈ ▢ m² Lösung: c = **17,8**, A = **1755,7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Drachenviereck ABCD hat die Symmetrieachse AC. / Berechne den Winkel ∢BCA. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **29,7 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 48 (sach-schritt-vergessen), 60,3 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Vorderseite eines Hauses besteht aus einem Rechteck (10 m breit, 6 m hoch) und einem gleichschenkligen Giebeldreieck. / Die Dachneigung ist 32°. / Berechne den Flächeninhalt der Vorderseite. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **75,6 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 60 (sach-schritt-vergessen), 91,2 (halbieren-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Grundseite 12 cm und die Höhe 4 cm. / Die Winkel an der Grundseite sind 65° und 50°. / Berechne den Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **28,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 26,8 (hoehe-schraege-seite), 21,6 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · In einer Figur aus zwei rechtwinkligen Dreiecken ist die Strecke x gesucht. / Emre rundet das Zwischenergebnis h auf eine ganze Zahl und rechnet damit weiter. / Beurteile.
+  - ☐ Richtig. So wird die Rechnung einfacher und das Ergebnis bleibt gleich.
+  - ☑ Ungünstig. Das Runden des Zwischenergebnisses verfälscht x. Man rechnet mit dem ungerundeten Wert weiter und rundet erst am Ende.
+  - ☐ Richtig. Zwischenergebnisse muss man immer runden.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke und verknüpfe sie über gemeinsame Seiten. Stelle bei zwei Unbekannten eine Gleichung auf. Runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kirchturm wird vermessen. Von Punkt P sieht man die Spitze unter 28°, 40 m näher am Turm unter 46°. / Das Messgerät steht 1,5 m über dem Boden. / Berechne die Höhe des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **45,2 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 43,7 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Um die Breite eines Sees zu bestimmen, misst man am Ufer die Strecke A̅B̅ = 150 m. / Ein Punkt C am anderen Ufer erscheint von A unter 42° und von B unter 68° zur Strecke A̅B̅. / Skizziere die Lage mit der Höhe von C auf A̅B̅. Berechne die Höhe und die Entfernung A̅C̅. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Höhe ≈ ▢ m, A̅C̅ ≈ ▢ m Lösung: h = **99**, a = **148**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 8 cm lang und 6 cm breit. Von der Ecke A geht eine Strecke zur gegenüberliegenden langen Seite. / Sie trifft diese Seite 3 cm vor der Ecke C. / Berechne den Winkel zwischen dieser Strecke und der Diagonale AC. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **13,3 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 20,6 (sach-schritt-vergessen), 36,9 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Eine Figur besteht aus zwei rechtwinkligen Dreiecken mit der gemeinsamen Seite h. / Bekannt sind nur die Winkel α und β an den Enden der Grundseite c und die Länge von c. Die Höhe h teilt c in zwei Stücke. / Begründe, wie man h trotzdem berechnen kann.
+  - ☐ Man teilt die Summe einfach in zwei gleiche Hälften.
+  - ☑ Man drückt beide Grundseiten durch h aus (h : tan α und h : tan β). Ihre Summe ist bekannt, daraus ergibt sich eine Gleichung für h.
+  - ☐ Man rechnet h = Summe · tan α.
+  - ☐ Gar nicht. Man braucht in einem Dreieck immer zwei Seiten.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Viereck wird durch eine Diagonale in zwei Dreiecke geteilt. / Im ersten Dreieck schließen die Seiten 8 cm und 9 cm den Winkel 70° ein. / Im zweiten Dreieck schließen die Seiten 5 cm und 8 cm den Winkel 105° ein. / Berechne den Flächeninhalt des Vierecks. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **53,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 33,8 (sach-schritt-vergessen), 106,3 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Mia berechnet zuerst h = 9 · sin 40° und rundet auf 6 cm. / Dann erhält Mia x = 6 : tan 60° ≈ 3,5 cm. / Beurteile.
+  - ☑ Stimmt nicht. Richtig ist 3,3 cm.
+  - ☐ Stimmt nicht. Richtig ist 10 cm.
+  - ☐ Stimmt.
+
+## 10.1.5-K1: Ich kann in Quader, Pyramide und Kegel Strecken und Winkel berechnen, zum Beispiel Höhen und Neigungswinkel.
+
+Grundlage, die F übt: Im Quader und in der Pyramide das farbige rechtwinklige Hilfsdreieck erkennen und eine Seite darin berechnen
+
+Baut auf: 10.1.2-R2 (Ich kann im rechtwinkligen Dreieck fehlende Winkel berechnen und Sachaufgaben lösen.), 9.4.4-K2 (Ich kann Strecken in Pyramiden berechnen und Sachaufgaben zu Körpern lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche im Körper das farbige rechtwinklige Dreieck. Bestimme darin Ankathete, Gegenkathete und Hypotenuse zum Winkel. *Beispiel:* Am rechten Winkel liegen 3 cm und 4 cm. α = tan⁻¹(4 : 3) ≈ 53,1°. Der Winkel ist etwa 53,1° groß. *Lösungsschritt:* Fahre mit dem Finger das farbige Dreieck nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das farbige Dreieck hat bei M einen rechten Winkel. / Berechne den Winkel α. / Rechne: α = tan⁻¹(5 : 4) / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 4 cm, 5 cm)_ Lösung: **51,3 °**. Typische Fehler: 38,7 (trig-kathete-vertauscht), 32 (halbieren-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das farbige Dreieck hat bei C einen rechten Winkel. / Berechne den Winkel α. / Rechne: α = tan⁻¹(9 : 10) / Runde auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 9 cm)_ Lösung: **42 °**. Typische Fehler: 48 (trig-kathete-vertauscht), 56,3 (sach-schritt-vergessen), 41,9 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Höhe der Pyramide ist bekannt. / Berechne die Strecke s. / Rechne: s = 5,2 : sin 60° / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 5,2 cm, s)_ Lösung: **6 cm**. Typische Fehler: 4,5 (trig-falsch-umgestellt), 10,4 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Strecke von A bis C ist bekannt. / Berechne die Höhe c des Quaders. / Rechne: c = 13 · tan 35° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **9,1 cm**. Typische Fehler: 7,5 (trig-kathete-vertauscht), 18,6 (trig-falsch-umgestellt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Schnitt durch die Spitze eines Kegels. / Berechne die Höhe h des Kegels. / Rechne: h = 10 · sin 70° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **9,4 cm**. Typische Fehler: 3,4 (trig-kathete-vertauscht), 10,6 (trig-falsch-umgestellt), 9,3 (runden-abschneiden).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Im Quader ist ein Dreieck gefärbt. / Kreuze die Gegenkathete zum Winkel α an. _(Bild: Quader im Schrägbild, Maße 7 cm)_
+  - ☐ Die Strecke von A bis G
+  - ☐ Die Strecke von A bis C
+  - ☑ Die Kante von C bis G
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ein rechtwinkliges Dreieck im Körper. Oft fehlt eine Seite. Berechne sie zuerst. Das geht als halbe Kante oder mit dem Satz des Pythagoras. *Beispiel:* Pyramide mit a = 6 cm und h = 4 cm: Die halbe Kante ist 3 cm. α = tan⁻¹(4 : 3) ≈ 53,1°. Der Neigungswinkel ist etwa 53,1° groß. *Lösungsschritt:* Schreibe zuerst auf, welche zwei Seiten im Dreieck bekannt sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat eine quadratische Grundfläche. / Berechne den Neigungswinkel α der Seitenfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 8 cm, 11 cm)_ Lösung: **70 °**. Typische Fehler: 20 (trig-kathete-vertauscht), 54 (halbieren-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α zwischen der Raumdiagonale und der Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 3 cm, 4 cm, 5 cm)_ Lösung: **45 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 59 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat eine quadratische Grundfläche. / Berechne den Winkel α zwischen der Kante CS und der Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, 5 cm)_ Lösung: **35,3 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 45 (sach-schritt-vergessen), 54,7 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Schnitt durch die Spitze eines Kegels. / Berechne den Winkel α zwischen Grundfläche und schräger Seite. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **73,3 °**. Typische Fehler: 16,7 (trig-kathete-vertauscht), 59 (halbieren-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a = 10 cm. / Der Neigungswinkel der Seitenfläche ist 62°. / Berechne die Höhe h und das Volumen V. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / V ≈ ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, h)_ Lösung: h = **9,4**, V = **313,5**
+- `06` AFB III · _Argumentieren_ · Paul rechnet für den Neigungswinkel der Seitenfläche: α = tan⁻¹(7 : 10) ≈ 35° / Beurteile. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, 7 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 35,5°.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 54,5°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne das rechtwinklige Hilfsdreieck heraus. Berechne fehlende Seiten zuerst als halbe Kante, halbe Diagonale oder mit dem Satz des Pythagoras. Rechne mit ungerundeten Zwischenergebnissen weiter. *Lösungsschritt:* Markiere im Hilfsdreieck den rechten Winkel und den gesuchten Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader hat die Kanten A̅B̅ = 5 cm, B̅C̅ = 12 cm und C̅G̅ = 4,5 cm. / Berechne den Winkel zwischen der Raumdiagonale A̅G̅ und der Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 5 cm, 12 cm, 4,5 cm)_ Lösung: **19,1 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 42 (sach-schritt-vergessen), 70,9 (trig-kathete-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne ein Schrägbild der quadratischen Pyramide mit a = 10 cm und h = 8 cm. / Zeichne das Hilfsdreieck für den Neigungswinkel der Seitenfläche ein. / Berechne die Seitenhöhe und den Neigungswinkel. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Seitenhöhe ≈ ▢ cm, Neigungswinkel ≈ ▢° Lösung: hs = **9,4**, al = **58**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 10 cm und Seitenkanten C̅S̅ = 9 cm. / Berechne die Höhe h und den Winkel α zwischen Seitenkante und Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / α ≈ ▢° _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, h, 9 cm)_ Lösung: h = **5,6**, al = **38,2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Mantellinie s = 13 cm und den Öffnungswinkel γ = 50°. / Berechne den Radius r der Grundfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,5 cm**. Typische Fehler: 10 (halbieren-vergessen), 11,8 (trig-kathete-vertauscht), 5,4 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turmdach hat die Form einer quadratischen Pyramide mit a = 8 m. / Die Dachflächen sind um 48° gegen die Waagrechte geneigt. / Berechne den Inhalt aller vier Dachflächen zusammen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 8 m, hₛ)_ Lösung: **95,6 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 23,9 (sach-frage-verfehlt), 71,1 (hoehe-schraege-seite), 191,3 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Bei einer quadratischen Pyramide vergleicht man zwei Winkel mit der Grundfläche. / Beurteile: Die Seitenkante ist immer flacher geneigt als die Seitenfläche.
+  - ☑ Stimmt. Beide Hilfsdreiecke haben die Höhe h. Die halbe Diagonale ist länger als die halbe Kante. Also ist der Tangens bei der Seitenkante kleiner.
+  - ☐ Das hängt nur von der Grundkante ab.
+  - ☐ Stimmt nicht. Die Seitenkante ist länger, also ist sie steiler.
+  - ☐ Stimmt nicht. Beide Winkel sind immer gleich groß.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege Hilfsdreiecke so in den Körper, dass bekannte Größen im selben rechtwinkligen Dreieck liegen. Verknüpfe mehrere Hilfsdreiecke über gemeinsame Seiten. Runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Quader mit A̅B̅ = 3 cm, B̅C̅ = 4 cm und A̅E̅ = 7 cm ist die Raumdiagonale A̅G̅ gezogen. / Berechne den Winkel zwischen A̅G̅ und der senkrechten Kante A̅E̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 3 cm, 4 cm, 7 cm)_ Lösung: **35,5 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 54,5 (trig-kathete-vertauscht), 23,2 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine quadratische Pyramide hat a = 6 cm und Seitenkanten von 9 cm. / Skizziere die Pyramide mit beiden Hilfsdreiecken. / Berechne die Höhe, den Neigungswinkel α der Seitenfläche und den Neigungswinkel β der Seitenkante. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h ≈ ▢ cm, α ≈ ▢°, β ≈ ▢° Lösung: h = **7,9**, al = **69,3**, be = **61,9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Mantellinie s = 12 cm. / Die Mantellinie ist um 52,7° gegen die Grundfläche geneigt. / Berechne das Volumen des Kegels. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **528,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1585,8 (sach-frage-verfehlt), 693,9 (trig-kathete-vertauscht), 513,1 (trig-zu-frueh-gerundet).
+- `04` AFB III · _Argumentieren_ · Bei einer quadratischen Pyramide ist α der Neigungswinkel der Seitenflächen. / Begründe: Zwei gegenüberliegende Seitenflächen bilden an der Spitze den Winkel 180° − 2 · α. _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ Der Winkel an der Spitze ist 90° − α, wie im rechtwinkligen Hilfsdreieck.
+  - ☑ Der Schnitt durch die Spitze und zwei gegenüberliegende Kantenmitten ist ein gleichschenkliges Dreieck. Seine Basiswinkel sind beide α. Mit der Winkelsumme bleibt für die Spitze 180° − 2 · α.
+  - ☐ Die Seitenflächen sind gleichseitige Dreiecke, also ist der Winkel immer 60°.
+  - ☐ Der Winkel an der Spitze ist 2 · α.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turmdach ist eine quadratische Pyramide mit a = 6 m. / Die Seitenkanten sind um 42° gegen die Waagrechte geneigt. / Berechne den Inhalt aller vier Dachflächen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **58,3 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 48,4 (sach-schritt-vergessen), 45,8 (hoehe-schraege-seite).
+- `06` AFB III · _Argumentieren_ · Eine quadratische Pyramide hat a = 6 cm und h = 3 cm. / Ihr Neigungswinkel der Seitenflächen ist 45°. / Mara behauptet: Mit der doppelten Höhe ist der Neigungswinkel doppelt so groß, also 90°. / Beurteile.
+  - ☑ Stimmt nicht. Richtig ist 63,4°.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 45°.
+
+## 10.1.5-K2: Ich kann in Prismen und zusammengesetzten Körpern Strecken, Winkel und Schnittflächen berechnen.
+
+Grundlage, die F übt: Im Prisma das farbige Hilfsdreieck finden und eine Strecke darin berechnen
+
+Baut auf: 10.1.5-K1 (Ich kann in Quader, Pyramide und Kegel Strecken und Winkel berechnen, zum Beispiel Höhen und Neigungswinkel.), 8.6.1-P1 (Ich kann Prismen von anderen Körpern unterscheiden und ihre Grundfläche erkennen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche im Körper ein rechtwinkliges Dreieck. Beim Dach teilt die Höhe die Vorderseite in zwei gleiche Hälften. *Beispiel:* Ein Dach ist 8 m breit. Der Winkel ist 45°. Die halbe Breite ist 4 m. h = 4 · tan 45° = 4. Das Dach ist 4 m hoch. *Lösungsschritt:* Fahre mit dem Finger das farbige Dreieck nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat die Form eines Dachs. / Berechne die Höhe h des Dachs. / Rechne: h = 4 · tan 40° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **3,4 m**. Typische Fehler: 6,7 (halbieren-vergessen), 2,6 (trig-kathete-vertauscht), 3,3 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat die Form eines Dachs. / Berechne die Länge s der schrägen Kante. / Rechne: s = 3 : cos 30° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **3,5 m**. Typische Fehler: 2,6 (trig-falsch-umgestellt), 6,9 (halbieren-vergessen), 3,4 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Keil hat die Form eines Prismas. / Berechne die Höhe h des Keils. / Rechne: h = 12 · tan 30° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **6,9 cm**. Typische Fehler: 6 (trig-kathete-vertauscht), 20,8 (trig-falsch-umgestellt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat die Form eines Dachs. / Berechne den Winkel α. / Rechne: α = tan⁻¹(2 : 6) / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **18,4 °**. Typische Fehler: 71,6 (trig-kathete-vertauscht), 9,5 (halbieren-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Keil hat die Form eines Prismas. / Berechne die Länge s der schrägen Kante. / Rechne: s = 4 : sin 25° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **9,5 cm**. Typische Fehler: 1,7 (trig-falsch-umgestellt), 4,4 (trig-kathete-vertauscht), 9,4 (runden-abschneiden).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat die Form eines Dachs. / Kreuze die Ankathete zum Winkel α im farbigen Dreieck an. _(Bild: koerper)_
+  - ☑ Die Strecke von A bis M
+  - ☐ Die Kante von A bis C
+  - ☐ Die Strecke von M bis C
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in Teile. Suche das rechtwinklige Dreieck mit dem Winkel. Rechne mit dem Ergebnis weiter. *Beispiel:* Ein Dach ist 8 m breit und 10 m lang. Der Winkel ist 45°. s = 4 : cos 45° ≈ 5,66. Eine Dachfläche ist etwa 5,66 · 10 ≈ 56,6 m² groß. *Lösungsschritt:* Berechne zuerst die fehlende Seite im Dreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dach hat zwei schräge Rechtecke als Dachflächen. / Berechne den Inhalt beider Dachflächen zusammen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **66,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 33,4 (sach-frage-verfehlt), 54 (hoehe-schraege-seite), 133,5 (halbieren-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Keil ist ein Prisma mit einem rechtwinkligen Dreieck vorn. / Berechne die Höhe h und das Volumen V. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / V ≈ ▢ cm³ _(Bild: koerper)_ Lösung: h = **4,3**, V = **85,1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die farbige Fläche geht schräg durch den Quader. / Berechne ihren Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 8 cm, 6 cm)_ Lösung: **59,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 48 (hoehe-schraege-seite), 38,8 (trig-falsch-umgestellt), 34,9 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Querschnitt eines Grabens. / Berechne das Stück x. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **2,4 m**. Typische Fehler: 1,7 (trig-falsch-umgestellt), 3,1 (trig-kathete-vertauscht), 2,3 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 9 m breit. / Die Wände sind 6 m hoch. / Das Dach ist um 42° geneigt. / Berechne die Höhe des ganzen Hauses. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **10,1 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 4,1 (sach-schritt-vergessen), 14,1 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Dach ist 8 m breit und um 30° geneigt. / Ole rechnet für die Höhe: h = 8 · tan 30° ≈ 4,6 / Beurteile. _(Bild: koerper)_
+  - ☐ Stimmt nicht. / Richtig ist 2 m.
+  - ☑ Stimmt nicht. / Richtig ist 2,3 m.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper oder die Schnittfläche in Rechtecke und rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende. *Lösungsschritt:* Skizziere das Hilfsdreieck mit den bekannten Größen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Satteldach ist 8 m breit und 9 m lang. / Die Dachneigung ist 38,5°. / Berechne das Volumen des Dachraums. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **114,5 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 229,1 (halbieren-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Haus ist 10 m breit und 12 m lang. / Die Wände sind 6 m hoch, das Satteldach hat die Neigung 45°. / Skizziere die Vorderseite mit dem Hilfsdreieck. / Berechne die Dachhöhe, die Dachfläche und das Volumen des Hauses. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Dachhöhe ≈ ▢ m, Dachfläche ≈ ▢ m², Volumen ≈ ▢ m³ Lösung: h = **5**, A = **169,7**, V = **1020**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat die Länge A̅B̅ = 10 cm und die Höhe C̅G̅ = 3 cm. / Die Schnittfläche ABGH ist um 31,6° gegen die Grundfläche geneigt. / Berechne den Inhalt der Schnittfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 10 cm, 3 cm)_ Lösung: **57,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 30 (hoehe-schraege-seite), 35,2 (trig-kathete-vertauscht), 15,7 (trig-falsch-umgestellt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Graben ist unten 3 m breit und 1,5 m tief. / Beide Böschungen sind um 41,8° geneigt. / Berechne die Breite des Grabens oben. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,4 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 4,7 (halbieren-vergessen), 5,7 (trig-falsch-umgestellt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Rampe aus Beton ist 0,8 m hoch und 2 m breit. / Der Steigungswinkel ist 15°. / Berechne die Länge s der schrägen Fläche und das Volumen der Rampe. / Runde erst am Ende auf eine Stelle nach dem Komma. / s ≈ ▢ m / V ≈ ▢ m³ _(Bild: koerper)_ Lösung: s = **3,1**, V = **2,4**
+- `06` AFB III · _Argumentieren_ · Lena meint: Bei gleicher Breite wird ein Dach doppelt so hoch, wenn man den Dachwinkel von 30° auf 60° verdoppelt. / Beurteile.
+  - ☐ Stimmt. Doppelter Winkel heißt doppelte Höhe.
+  - ☑ Stimmt nicht. Die Höhe wächst mit tan α. tan 60° ≈ 1,73 ist etwa dreimal so groß wie tan 30° ≈ 0,58.
+  - ☐ Stimmt nicht. Die Höhe bleibt gleich, nur die Dachfläche ändert sich.
+  - ☐ Stimmt nicht. Die Höhe wird halb so groß.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege Hilfsdreiecke in den Körper und in Schnittflächen. Verknüpfe sie über gemeinsame Seiten. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zelt hat die Form eines Dachs mit der Länge 4 m. / Die schrägen Zeltwände sind 3 m breit und um 52,7° gegen den Boden geneigt. / Berechne das Volumen des Zelts. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **17,4 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 36 (hoehe-schraege-seite), 8,7 (halbieren-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Kanal ist unten 4 m und oben 10 m breit. / Beide Böschungen sind um 30° geneigt. / Skizziere den Querschnitt mit den Hilfsdreiecken. / Berechne die Tiefe, den Inhalt des Querschnitts und das Wasser in 1 km Kanal. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Tiefe ≈ ▢ m, Querschnitt ≈ ▢ m², Wasser ≈ ▢ m³ Lösung: t = **1,7**, A = **12,1**, W = **12124,4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Quader hat A̅B̅ = 9 cm, B̅C̅ = 7 cm und C̅G̅ = 3 cm. / Die Schnittfläche ABGH geht schräg durch den Quader. / Berechne ihren Neigungswinkel gegen die Grundfläche und ihren Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / A ≈ ▢ cm² _(Bild: Quader im Schrägbild, Maße 9 cm, 7 cm, 3 cm)_ Lösung: al = **23,2**, A = **68,5**
+- `04` AFB III · _Argumentieren_ · Ein Satteldach ist b breit und l lang, die Dachneigung ist α. / Begründe: Beide Dachflächen zusammen haben den Inhalt b · l : cos α.
+  - ☐ Eine Dachfläche hat den Inhalt b · l : cos α, beide also das Doppelte.
+  - ☐ Es gilt s = b · cos α, also ist die Fläche b · l · cos α.
+  - ☑ Jede Dachfläche ist ein Rechteck mit der Länge l und der Breite s. Im Hilfsdreieck gilt cos α = (b : 2) : s, also s = b : 2 : cos α. Zwei Rechtecke ergeben 2 · l · s = b · l : cos α.
+  - ☐ Die Dachfläche ist so groß wie die Grundfläche b · l. Das cos α ist nur eine Korrektur für das Runden.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 8 m breit, 10 m lang und 7,5 m hoch. / Die Wände sind 5 m hoch. / Berechne die Dachneigung und den Inhalt beider Dachflächen. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / A ≈ ▢ m² _(Bild: koerper)_ Lösung: al = **32**, A = **94,3**
+- `06` AFB III · _Argumentieren_ · Ein Graben ist unten 6 m und oben 10 m breit, die Böschungen sind um 32° geneigt. / Finn rundet die Tiefe auf 1 m und erhält für den Querschnitt 8 m². / Beurteile.
+  - ☐ Stimmt nicht. Richtig ist 20 m².
+  - ☑ Stimmt nicht. Richtig ist 10 m².
+  - ☐ Stimmt.
+
+## 10.1.6-U1: Ich kann Sinus und Kosinus am Einheitskreis ablesen, auch für Winkel über 90°.
+
+Grundlage, die F übt: Am Einheitskreis mit Kästchen die Koordinaten eines Punktes ablesen und dem Sinus und Kosinus zuordnen
+
+Baut auf: 10.1.1-S2 (Ich kann mit dem Taschenrechner Sinus, Kosinus und Tangens eines Winkels und den Winkel zu einem Wert bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Punkt P liegt auf dem Einheitskreis. Sein x-Wert ist cos α. Sein y-Wert ist sin α. Ein Kästchen ist 0,1 lang. *Beispiel:* P liegt bei (0,6 | 0,8). Dann ist cos α = 0,6 und sin α = 0,8. *Lösungsschritt:* Gehe von P senkrecht nach unten zur x-Achse und lies ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Einheitskreis ab. / Gib sin α an. _(Bild: einheitskreis)_ Lösung: **0,6**. Typische Fehler: 0,8 (trig-kathete-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Einheitskreis ab. / Gib cos α an. _(Bild: einheitskreis)_ Lösung: **0,8**. Typische Fehler: 0,6 (trig-kathete-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Punkt P gehört zum Winkel 270°. / Gib sin 270° an. _(Bild: einheitskreis)_ Lösung: **−1**. Typische Fehler: 0 (trig-kathete-vertauscht), 1 (trig-vorzeichen-quadrant).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Koordinaten von P ab. / cos α = ▢ / sin α = ▢ _(Bild: einheitskreis)_ Lösung: c = **0,8**, s = **0,6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Punkt P liegt links von der y-Achse. / Gib cos α an. _(Bild: einheitskreis)_ Lösung: **−0,6**. Typische Fehler: 0,6 (trig-vorzeichen-quadrant), 0,8 (trig-kathete-vertauscht).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Punkte A, B, C und D liegen auf dem Einheitskreis. / Kreuze den Punkt an, bei dem sin α = 1 ist. _(Bild: einheitskreis)_
+  - ☐ A bei 0°
+  - ☐ C bei 180°
+  - ☑ B bei 90°
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Einheitskreis hat P die Koordinaten (cos α | sin α). Im zweiten Quadranten ist cos α negativ. Im dritten Quadranten sind beide negativ. *Beispiel:* sin 150° = 0,5, denn P liegt bei 150° auf der Höhe 0,5. *Lösungsschritt:* Bestimme zuerst den Quadranten. Er sagt dir das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 125° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: einheitskreis)_ Lösung: **0,82**. Typische Fehler: 0,81 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne cos 155° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: einheitskreis)_ Lösung: **−0,91**. Typische Fehler: 0,91 (trig-vorzeichen-quadrant), 0,42 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Lies die Koordinaten von P ab. / cos α = ▢ / sin α = ▢ _(Bild: einheitskreis)_ Lösung: c = **−0,8**, s = **−0,6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Gib einen zweiten Winkel zwischen 0° und 180° an. / Er soll denselben Sinuswert wie 35° haben. _(Bild: einheitskreis)_ Lösung: **145 °**. Typische Fehler: 55 (trig-zweiter-winkel), 215 (trig-vorzeichen-quadrant), 325 (trig-vorzeichen-quadrant).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den Winkel an, für den cos α negativ ist. _(Bild: einheitskreis)_
+  - ☐ 35°
+  - ☑ 125°
+  - ☐ 305°
+- `06` AFB III · _Argumentieren_ · Ben rechnet: cos 120° = 0,5 / Beurteile. _(Bild: einheitskreis)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 0,87.
+  - ☑ Stimmt nicht. / Richtig ist −0,5.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Einheitskreis gilt P(cos α | sin α). Es gilt sin(180° − α) = sin α und cos(180° − α) = −cos α. Das Vorzeichen ergibt sich aus dem Quadranten. *Lösungsschritt:* Skizziere den Einheitskreis und markiere den Punkt zum Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 215° und cos 215°. / Runde auf zwei Stellen nach dem Komma. / sin 215° ≈ ▢ / cos 215° ≈ ▢ _(Bild: einheitskreis)_ Lösung: s = **−0,57**, c = **−0,82**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Für einen stumpfen Winkel α gilt sin α = 0,55. / Bestimme α. / Runde auf eine Stelle nach dem Komma. Lösung: **146,6 °**. Typische Fehler: 33,4 (trig-zweiter-winkel), 213,4 (trig-vorzeichen-quadrant).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Winkel zwischen 0° und 360° mit cos α = 0,5. / α₁ = ▢° / α₂ = ▢° _(Bild: einheitskreis)_ Lösung: a = **60**, b = **300**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lies die Werte am Einheitskreis ab. / sin α = ▢ / cos α = ▢ _(Bild: einheitskreis)_ Lösung: s = **−0,8**, c = **0,6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze die Gleichung an, die stimmt.
+  - ☐ sin 220° = sin 40°
+  - ☑ sin 140° = sin 40°
+  - ☐ cos 320° = −cos 40°
+  - ☐ cos 140° = cos 40°
+- `06` AFB III · _Argumentieren_ · Jonas sagt: Zu sin α = 0,5 gibt es zwischen 0° und 360° nur den Winkel 30°. / Beurteile. _(Bild: einheitskreis)_
+  - ☐ Stimmt. Der Taschenrechner zeigt nur 30°.
+  - ☐ Stimmt nicht. Auch 210° hat den Sinuswert 0,5.
+  - ☑ Stimmt nicht. Auch 150° hat den Sinuswert 0,5, denn sin(180° − 30°) = sin 30°.
+  - ☐ Stimmt nicht. Auch 60° hat den Sinuswert 0,5.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze P(cos α | sin α), die Symmetrie am Einheitskreis und sin²α + cos²α = 1. Zu jedem Wert zwischen −1 und 1 gibt es zwischen 0° und 360° meist zwei Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 290° und cos 290°. / Runde auf zwei Stellen nach dem Komma. / sin 290° ≈ ▢ / cos 290° ≈ ▢ Lösung: s = **−0,94**, c = **0,34**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme beide Winkel zwischen 0° und 360° mit cos α = −0,65. / Runde auf eine Stelle nach dem Komma. / α₁ ≈ ▢° / α₂ ≈ ▢° Lösung: a = **130,5**, b = **229,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Punkt P im dritten Quadranten liegt auf dem Einheitskreis, sein x-Wert ist −0,96. / Bestimme den y-Wert und den Winkel α. / Runde auf zwei Stellen nach dem Komma. / y = ▢ / α ≈ ▢° Lösung: y = **−0,28**, a = **196,26**
+- `04` AFB III · _Argumentieren_ · Begründe: Für jeden Winkel α gilt sin²α + cos²α = 1. _(Bild: einheitskreis)_
+  - ☐ Weil der Kreis den Umfang 1 hat.
+  - ☐ Das gilt nur für α = 45°, sonst nicht.
+  - ☐ Weil sin α und cos α zusammen immer 1 ergeben.
+  - ☑ P(cos α | sin α), der Ursprung und der Lotfußpunkt bilden ein rechtwinkliges Dreieck mit der Hypotenuse 1. Nach dem Satz des Pythagoras gilt sin²α + cos²α = 1².
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Punkt P liegt auf einem Kreis mit dem Radius 6 cm um den Ursprung. / Der Winkel zur x-Achse ist 150°. / Berechne die Koordinaten von P. / Runde auf zwei Stellen nach dem Komma. / x ≈ ▢ / y ≈ ▢ Lösung: x = **−5,2**, y = **3**
+- `06` AFB III · _Argumentieren_ · Ben rechnet: cos 215° = −cos 35° ≈ −0,82 / Beurteile.
+  - ☐ Stimmt nicht. Richtig ist 0,82.
+  - ☑ Stimmt. cos 215° ≈ −0,82.
+  - ☐ Stimmt nicht. Richtig ist −0,57.
+
+## 10.1.6-U2: Ich kann den Graphen der Sinusfunktion lesen und Werte und Winkel bestimmen.
+
+Grundlage, die F übt: Am Graphen der Sinusfunktion den Wert zu einem Winkel ablesen
+
+Baut auf: 10.1.6-U1 (Ich kann Sinus und Kosinus am Einheitskreis ablesen, auch für Winkel über 90°.), 8.3.1-A1 (Ich kann Schaubildern Informationen entnehmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Graph zeigt sin x für Winkel von 0° bis 360°. Gehe beim Winkel senkrecht zum Graphen. Lies dann den Wert links an der Achse ab. *Beispiel:* Bei 90° ist der Graph am höchsten. sin 90° = 1. *Lösungsschritt:* Lege ein Lineal senkrecht an den Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Graphen ab. / Gib sin 90° an. _(Bild: sinuskurve)_ Lösung: **1**. Typische Fehler: −1 (trig-vorzeichen-quadrant).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Graphen ab. / Gib sin 0° an. _(Bild: sinuskurve)_ Lösung: **0**. Typische Fehler: −1 (trig-vorzeichen-quadrant).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Graphen ab. / Gib sin 30° an. _(Bild: sinuskurve)_ Lösung: **0,5**. Typische Fehler: −0,5 (trig-vorzeichen-quadrant), 0,87 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Graph schneidet die x-Achse dreimal. / Gib die drei Winkel an. / ▢°, ▢° und ▢° _(Bild: sinuskurve)_ Lösung: a = **0**, b = **180**, c = **360**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die waagrechte Linie liegt bei 0,5. / Lies die zwei Winkel ab. / ▢° und ▢° _(Bild: sinuskurve)_ Lösung: a = **30**, b = **150**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Winkel an, bei dem der Graph am höchsten ist. _(Bild: sinuskurve)_
+  - ☑ 90°
+  - ☐ 180°
+  - ☐ 270°
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Graph steigt von 0 bis 1 bei 90°. Dann fällt er bis −1 bei 270°. Bei 360° ist er wieder 0. Zu einem Wert gibt es meist zwei Winkel. *Beispiel:* sin x = 0,5 gilt für x = 30° und x = 150°. *Lösungsschritt:* Zeichne eine waagrechte Linie beim gesuchten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 200° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: sinuskurve)_ Lösung: **−0,34**. Typische Fehler: 0,34 (trig-vorzeichen-quadrant), −0,94 (trig-kathete-vertauscht), −0,35 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lies am Graphen ab. / Gib den Winkel an, bei dem der Graph am tiefsten ist. _(Bild: sinuskurve)_ Lösung: **270 °**. Typische Fehler: 90 (trig-vorzeichen-quadrant).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme beide Winkel zwischen 0° und 360° mit sin x = 0,6. / Runde auf eine Stelle nach dem Komma. / x₁ ≈ ▢° / x₂ ≈ ▢° _(Bild: sinuskurve)_ Lösung: a = **36,9**, b = **143,1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 165° mit dem Taschenrechner. / Runde auf zwei Stellen nach dem Komma. _(Bild: sinuskurve)_ Lösung: **0,26**. Typische Fehler: 0,25 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bereich von 0° bis 360° ist sin x negativ. / Gib an, von welchem bis zu welchem Winkel. / Von ▢° bis ▢° _(Bild: sinuskurve)_ Lösung: a = **180**, b = **360**
+- `06` AFB III · _Argumentieren_ · Jonas sagt: Der Wert 0,5 gehört nur zu x = 30°. / Beurteile. _(Bild: sinuskurve)_
+  - ☐ Stimmt nicht. / Auch bei 60° hat der Graph den Wert 0,5.
+  - ☑ Stimmt nicht. / Auch bei 150° hat der Graph den Wert 0,5.
+  - ☐ Stimmt. / Der Graph steigt nur einmal.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Graph der Sinusfunktion hat die Periode 360°. Zu sin x = s gibt es zwischen 0° und 360° die Winkel sin⁻¹(s) und 180° − sin⁻¹(s). Bei negativem s kommen 360° dazu. *Lösungsschritt:* Zeichne eine waagrechte Linie beim Wert s und suche beide Schnittpunkte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme beide Winkel zwischen 0° und 360° mit sin x = −0,6. / Runde auf eine Stelle nach dem Komma. / x₁ ≈ ▢° / x₂ ≈ ▢° _(Bild: sinuskurve)_ Lösung: a = **216,9**, b = **323,1**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Graph der Sinusfunktion wiederholt sich. / Gib die Periode an und berechne damit den Wert. / Runde auf zwei Stellen nach dem Komma. / Periode: ▢° / sin 430° ≈ ▢ Lösung: p = **360**, s = **0,94**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den größten Wert an. _(Bild: sinuskurve)_
+  - ☐ sin 250°
+  - ☑ sin 100°
+  - ☐ sin 170°
+  - ☐ sin 60°
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne sin 300°. / Runde auf zwei Stellen nach dem Komma. Lösung: **−0,87**. Typische Fehler: 0,87 (trig-vorzeichen-quadrant), 0,5 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Es gilt sin 40° ≈ 0,64. / Bestimme sin 220° ohne Taschenrechner. _(Bild: sinuskurve)_ Lösung: **−0,64**. Typische Fehler: 0,64 (trig-vorzeichen-quadrant), 0,77 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ali behauptet: Der Graph von sin x hat zwischen 0° und 360° genau zwei Nullstellen. / Beurteile. _(Bild: sinuskurve)_
+  - ☐ Stimmt. Die Nullstellen sind 0° und 180°.
+  - ☐ Stimmt nicht. Er hat nur die Nullstelle 180°.
+  - ☐ Stimmt nicht. Er hat vier Nullstellen: 0°, 90°, 180° und 270°.
+  - ☑ Stimmt nicht. Er hat drei Nullstellen: 0°, 180° und 360°.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze die Symmetrie des Graphen: sin(180° − x) = sin x und sin(180° + x) = −sin x. Werte von sin x liegen immer zwischen −1 und 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme alle Winkel zwischen 0° und 360° mit sin x = 0,35. / Runde auf eine Stelle nach dem Komma. / x₁ ≈ ▢° / x₂ ≈ ▢° Lösung: a = **20,5**, b = **159,5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Winkel zwischen 0° und 360° mit sin x = −0,55. / Runde auf eine Stelle nach dem Komma. / x₁ ≈ ▢° / x₂ ≈ ▢° Lösung: a = **213,4**, b = **326,6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe einer Gondel im Riesenrad ist h = 14 + 11 · sin α (in m). / Berechne die Höhe bei α = 330°. / Gib die Winkel zwischen 0° und 360° an, bei denen die Gondel 19,5 m hoch ist. / h = ▢ m / α₁ = ▢°, α₂ = ▢° _(Bild: sinuskurve)_ Lösung: h = **8,5**, a = **30**, b = **150**
+- `04` AFB III · _Argumentieren_ · Begründe, warum die Gleichung sin x = 1,2 keine Lösung hat. _(Bild: sinuskurve)_
+  - ☐ Sie hat eine Lösung, der Taschenrechner rechnet nur ungenau.
+  - ☑ Am Einheitskreis ist sin x der y-Wert eines Punktes auf dem Kreis mit Radius 1. Er liegt immer zwischen −1 und 1.
+  - ☐ Weil 1,2 keine ganze Zahl ist.
+  - ☐ Weil der Sinus nur für Winkel bis 90° geht.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme den Winkel x zwischen 90° und 270° mit sin x = sin 40°. _(Bild: sinuskurve)_ Lösung: **140 °**. Typische Fehler: 220 (trig-vorzeichen-quadrant).
+- `06` AFB III · _Argumentieren_ · Ole rechnet für sin x = −0,5: Der Rechner zeigt −30°. Also gibt es zwischen 0° und 360° keine Lösung. / Beurteile. _(Bild: sinuskurve)_
+  - ☑ Stimmt nicht. −30° entspricht 330°. Dazu kommt 180° + 30° = 210°.
+  - ☐ Stimmt nicht. Die Lösungen sind 30° und 150°.
+  - ☐ Stimmt nicht. Die einzige Lösung ist 330°.
+  - ☐ Stimmt. Negative Winkel liegen nicht zwischen 0° und 360°.
+
+## 10.1.7-P1: Ich kann Prüfungsaufgaben zur Trigonometrie lösen, auch wenn sie mehrere Schritte und Teilfiguren verbinden.
+
+Grundlage, die F übt: Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen
+
+Baut auf: 10.1.4-V2 (Ich kann in zusammengesetzten Figuren Strecken, Winkel und Flächeninhalte über mehrere Teildreiecke berechnen.), 10.1.5-K2 (Ich kann in Prismen und zusammengesetzten Körpern Strecken, Winkel und Schnittflächen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche das rechtwinklige Dreieck. Bestimme die Seiten zum Winkel: Ankathete, Gegenkathete, Hypotenuse. Wähle dann sin, cos oder tan. *Beispiel:* Eine Leiter ist 4 m lang und steht im Winkel 30° zum Boden. h = 4 · sin 30° = 2. Die Leiter reicht 2 m hoch. *Lösungsschritt:* Markiere den rechten Winkel und den bekannten Winkel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 6 m lang. / Sie steht im Winkel 70° zum Boden. / Berechne die Höhe h an der Wand. / Rechne: h = 6 · sin 70° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,6 m**. Typische Fehler: 2,1 (trig-kathete-vertauscht), 6,4 (trig-falsch-umgestellt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Rampe ist 1 m hoch. / Am Boden ist sie 8 m lang. / Berechne den Winkel α der Rampe. / Rechne: α = tan⁻¹(1 : 8) / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,1 °**. Typische Fehler: 82,9 (trig-bruch-umgedreht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Baum wirft einen 12 m langen Schatten. / Die Sonne steht 35° hoch. / Berechne die Höhe h des Baums. / Rechne: h = 12 · tan 35° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,4 m**. Typische Fehler: 6,9 (trig-kathete-vertauscht), 17,1 (trig-falsch-umgestellt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Schnur eines Drachens ist 50 m lang. / Sie bildet mit dem Boden den Winkel 40°. / Berechne den Abstand d am Boden. / Rechne: d = 50 · cos 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **38,3 m**. Typische Fehler: 32,1 (trig-kathete-vertauscht), 65,3 (trig-falsch-umgestellt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Straße ist 400 m lang. / Sie steigt im Winkel 5° an. / Berechne die Höhe h am Ende der Straße. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **34,9 m**. Typische Fehler: 398,5 (trig-kathete-vertauscht), 34,8 (runden-abschneiden).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 6 m lang. / Sie steht im Winkel 65° zum Boden. / Kreuze die richtige Rechnung für die Höhe h an. _(Bild: figur)_
+  - ☐ h = 6 : sin 65°
+  - ☐ h = 6 · cos 65°
+  - ☑ h = 6 · sin 65°
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne das rechtwinklige Dreieck heraus. Schreibe Gegebenes und Gesuchtes daran. Rechne Schritt für Schritt und runde erst am Ende. *Beispiel:* Eine Leiter ist 5 m lang. Ihr Fuß steht 3 m von der Wand. α = cos⁻¹(3 : 5) ≈ 53,1°. h = √(5² − 3²) = 4. Sie reicht 4 m hoch. *Lösungsschritt:* Schreibe zuerst auf, welche Seiten und Winkel bekannt sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 6 m lang. / Ihr Fuß steht 1,5 m von der Wand entfernt. / Berechne den Winkel α zum Boden und die Höhe h an der Wand. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / h ≈ ▢ m _(Bild: figur)_ Lösung: al = **75,5**, h = **5,8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Turm wird aus 60 m Entfernung angepeilt. / Der Winkel zur Turmspitze ist 62°. / Das Messgerät steht 1,6 m über dem Boden. / Berechne die Höhe des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **114,4 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 112,8 (sach-schritt-vergessen), 54,6 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiger Garten ist 20 m lang und 10 m breit. / Ein Weg führt diagonal hindurch. / Berechne den Winkel α zwischen Weg und langer Seite und die Länge des Wegs. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / Weg ≈ ▢ m _(Bild: figur)_ Lösung: al = **26,6**, d = **22,4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Flugzeug steigt im Winkel 15°. / Es fliegt dabei 4 km weit. / Berechne die Höhe in Metern. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **1035,3 m**. Typische Fehler: 1 (sach-frage-verfehlt), 1071,8 (hoehe-schraege-seite), 1035,2 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Giebel ist ein gleichschenkliges Dreieck mit der Grundseite 10 m. / Die Dachschrägen sind um 38° geneigt. / Berechne den Flächeninhalt des Giebels. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **19,5 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 39,1 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Mast wirft einen 15 m langen Schatten bei 40° Sonnenhöhe. / Paul rechnet: h = 15 : tan 40° ≈ 17,9 / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / Richtig ist 12,6 m.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 9,6 m.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende. *Lösungsschritt:* Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Diagonale A̅C̅ teilt das Viereck ABCD in zwei rechtwinklige Dreiecke. / Die rechten Winkel liegen bei B und bei C. / Gegeben sind A̅B̅ = 8 cm, ∢BAC = 31,6° und ∢CAD = 35°. / Berechne die Strecken und den Flächeninhalt des Vierecks. / Runde erst am Ende auf eine Stelle nach dem Komma. / A̅C̅ ≈ ▢ cm / C̅D̅ ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: ac = **9,4**, cd = **6,6**, A = **50,6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Um die Breite eines Flusses zu messen, steckt man am Ufer die Strecke A̅B̅ = 80 m ab. / Ein Baum C am anderen Ufer liegt genau gegenüber von A. Von B aus sieht man ihn unter dem Winkel 67° zu A̅B̅. / Skizziere die Lage und berechne die Breite des Flusses und den Abstand von B zum Baum. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Breite ≈ ▢ m, B̅C̅ ≈ ▢ m Lösung: w = **188,5**, bc = **204,7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat die Form eines Trapezes ABCD mit A̅B̅ = 16 m und A̅D̅ = 6 m. / Die Winkel an der Grundseite sind α = 55° und β = 50°. / Berechne die Höhe, die Seite c und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ m / c ≈ ▢ m / A ≈ ▢ m² _(Bild: figur)_ Lösung: h = **4,9**, c = **8,4**, A = **60**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Hochhaus ist 24 m hoch. / Die Sonne steht 41,8° über dem Horizont. / Berechne die Länge des Schattens. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **26,8 m**. Typische Fehler: 21,5 (trig-falsch-umgestellt), 36 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein dreieckiges Beet hat zwei Seiten von 7 m und 12 m. / Sie schließen den Winkel 41,8° ein. / Berechne die Höhe auf die 12 m lange Seite und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ m / A ≈ ▢ m² Lösung: h = **4,7**, A = **28**
+- `06` AFB III · _Argumentieren_ · In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 9 : cos 48° und C̅D̅ = A̅C̅ · tan 32°. / Mia rundet A̅C̅ auf 13 cm und erhält C̅D̅ ≈ 8,1 cm. / Beurteile.
+  - ☐ Stimmt nicht. Richtig ist 7,1 cm.
+  - ☑ Stimmt nicht. Richtig ist 8,4 cm.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Von einem Punkt P sieht man die Spitze eines Turms unter 28°. / Geht man 50 m auf den Turm zu, sieht man sie unter 48°. / Berechne die Höhe des Turms (Augenhöhe vernachlässigt). / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **51 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 26,6 (sach-schritt-vergessen), 55,5 (sach-schritt-vergessen), 28,9 (trig-falsch-umgestellt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 55 m. / Der Winkel bei A ist α = 72°. / Skizziere das Dreieck mit der Höhe von D auf A̅B̅. / Berechne die Höhe, den Flächeninhalt und die Länge von B̅D̅. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h ≈ ▢ m, A ≈ ▢ m², B̅D̅ ≈ ▢ m Lösung: h = **52,3**, A = **1830,8**, bd = **74,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Seilbahn überwindet 300 m Höhenunterschied auf 1200 m waagrechter Entfernung. / Berechne den Steigungswinkel, die Länge des Seils und die Steigung in Prozent. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / s ≈ ▢ m / Steigung ≈ ▢ % _(Bild: figur)_ Lösung: al = **14**, s = **1236,9**, p = **25**
+- `04` AFB III · _Argumentieren_ · Begründe für einen spitzen Winkel α im rechtwinkligen Dreieck: tan α = sin α : cos α.
+  - ☐ Weil sin α und cos α zusammen 1 ergeben.
+  - ☑ sin α : cos α = (Gegenkathete : Hypotenuse) : (Ankathete : Hypotenuse). Die Hypotenuse kürzt sich, es bleibt Gegenkathete : Ankathete, also tan α.
+  - ☐ tan α ist sin α · cos α, das ist dasselbe.
+  - ☐ Das gilt nur für α = 45°.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 6 m. / Berechne den Flächeninhalt und den Umfang des Beets. / Runde erst am Ende auf eine Stelle nach dem Komma. / A ≈ ▢ m² / u ≈ ▢ m Lösung: A = **93,5**, u = **36**
+- `06` AFB III · _Argumentieren_ · Ben behauptet: Eine Steigung von 50 % bedeutet einen Steigungswinkel von 45°. / Beurteile.
+  - ☑ Stimmt nicht. Richtig ist 26,6°.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 63,4°.
+
+## Typische Fehler und Aha-Momente
+
+Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
+
+| Kürzel | Für die Lehrkraft | Hinweis an den Schüler | Aha-Moment |
+|---|---|---|---|
+| `begriffe-verwechselt` | Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden). | Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort? | Du hältst die Fachbegriffe jetzt auseinander. |
+| `sub-kleiner-von-groesser` | Zieht in jeder Stelle die kleinere von der größeren Ziffer ab, statt zu tauschen. | Achte auf die Reihenfolge: Es wird immer die untere von der oberen Ziffer abgezogen. Geht das nicht, musst du tauschen. | Du tauschst jetzt richtig beim schriftlichen Minus. |
+| `sub-uebertrag-vergessen` | Tauscht richtig, berücksichtigt den Übertrag in der nächsten Stelle aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `sub-addiert` | Addiert, statt zu subtrahieren. | Schau auf das Rechenzeichen: Hier wird abgezogen. | Du achtest jetzt auf das Minuszeichen. |
+| `sub-klammerfehler` | Rechnet a − (b − c) statt a − b − c: Der zweite Subtrahend wird addiert. | Jede Zahl hinter einem Minus wird abgezogen. Prüfe, ob du eine davon addiert hast. | Du ziehst jetzt jede Zahl hinter einem Minus ab. |
+| `add-uebertrag-vergessen` | Addiert stellenweise, berücksichtigt den Übertrag aber nicht. | Schau dir deine Überträge noch einmal an. Hast du sie in der nächsten Stelle mitgerechnet? | Du denkst jetzt an den Übertrag in der nächsten Stelle. |
+| `add-subtrahiert` | Subtrahiert, statt zu addieren. | Schau auf das Rechenzeichen: Hier wird addiert. | Du achtest jetzt auf das Pluszeichen. |
+| `stellenwert` | Verwechselt Stellenwerte (Einer, Zehner, Hunderter). | Prüfe die Stellen: Welche Ziffer steht bei den Einern, welche bei den Zehnern? | Du hältst jetzt Einer, Zehner und Hunderter auseinander. |
+| `kopf-stellenwert` | Verrechnet sich beim Kopfrechnen um eine Stelle. | Prüfe die Stellen: Rechnest du mit Einern, Zehnern oder Hundertern? | Du rechnest im Kopf jetzt an der richtigen Stelle. |
+| `ergaenzen-zu-viel` | Ergänzt jede Stelle einzeln bis zur vollen Zehn und erhält dadurch zu viel. | Nur die Einer werden bis 10 ergänzt. Alle anderen Stellen ergänzt du bis 9. | Du ergänzt jetzt richtig: die Einer bis 10, alle anderen Stellen bis 9. |
+| `geschickt-nicht-ausgeglichen` | Rechnet mit der glatten Nachbarzahl, gleicht danach aber nicht aus. | Du hast mit einer glatten Zahl gerechnet. Jetzt musst du noch ausgleichen. | Du gleichst jetzt nach dem Rechnen mit der glatten Zahl aus. |
+| `geschickt-falsch-ausgeglichen` | Gleicht nach dem Rechnen mit der glatten Nachbarzahl in die falsche Richtung aus. | Überlege: Hast du zu viel oder zu wenig gerechnet? In welche Richtung musst du ausgleichen? | Du gleichst jetzt in die richtige Richtung aus. |
+| `ueberschlag-nicht-gerundet` | Rechnet genau, statt mit gerundeten Zahlen zu überschlagen. | Du hast genau gerechnet. Beim Überschlag rundest du zuerst und rechnest dann. | Du rundest jetzt zuerst und überschlägst dann. |
+| `falsch-gerundet` | Rundet in die falsche Richtung, statt nach der Rundungsregel zu runden. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. | Du rundest jetzt richtig: Bei 0 bis 4 ab, bei 5 bis 9 auf. |
+| `probe-falsche-umkehr` | Wählt für die Probe nicht die Umkehraufgabe. | Die Probe macht die Rechnung rückgängig. Sie muss wieder zur ersten Zahl der Aufgabe führen. | Du findest jetzt die richtige Umkehraufgabe für die Probe. |
+| `klammer-ignoriert` | Rechnet von links nach rechts und beachtet die Klammer nicht. | Was in der Klammer steht, wird zuerst berechnet. | Du rechnest jetzt die Klammer zuerst. |
+| `klammer-falsch-gesetzt` | Setzt die Klammer an die falsche Stelle. | Lies genau: Was soll zuerst zusammengefasst werden? Das gehört in die Klammer. | Du setzt die Klammer jetzt an die richtige Stelle. |
+| `gesetz-auf-subtraktion` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Subtraktion. | Die beiden Gesetze gelten für Plus und Mal, nicht für Minus und Geteilt. Rechne beide Seiten aus. | Du weißt jetzt: Beim Minus darfst du nicht tauschen. |
+| `div-null-vergessen` | Lässt eine Null im Quotienten aus. | Passt der Divisor einmal nicht hinein, gehört an diese Stelle eine 0 ins Ergebnis. | Du denkst jetzt an die Null im Ergebnis. |
+| `div-stellenwert` | Irrt sich beim Stellenwert des Quotienten (eine Null zu viel oder zu wenig). | Prüfe mit einem Überschlag, wie viele Stellen dein Ergebnis haben muss. | Du prüfst jetzt mit dem Überschlag, wie viele Stellen das Ergebnis hat. |
+| `div-rest-nicht-gedeutet` | Berechnet den Quotienten richtig, deutet den Rest aber nicht im Sachzusammenhang. | Deine Rechnung stimmt. Überlege jetzt, was mit dem Rest in dieser Situation passiert. | Du überlegst jetzt, was der Rest in der Geschichte bedeutet. |
+| `div-rest-vergessen` | Gibt den Rest nicht oder falsch an. | Prüfe den Rest: Was bleibt übrig, wenn du Ergebnis mal Divisor vom Dividenden abziehst? | Du gibst den Rest jetzt richtig an. |
+| `div-vertauscht` | Vertauscht bei der Division die beiden Zahlen. | Beim Teilen darfst du die Zahlen nicht tauschen. Die erste Zahl wird geteilt. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen. |
+| `div-falsche-rechenart` | Wählt statt der Division eine andere Rechenart. | Überlege: Wird hier gerecht verteilt oder in gleiche Gruppen aufgeteilt? Dann wird geteilt. | Du erkennst jetzt, wann geteilt wird. |
+| `div-rest-zu-gross` | Lässt einen Rest stehen, der so groß wie der Divisor oder größer ist. | Der Rest muss kleiner sein als die Zahl, durch die du teilst. Passt sie noch einmal hinein? | Du weißt jetzt: Der Rest ist immer kleiner als die Zahl hinter dem Geteiltzeichen. |
+| `div-einmaleins` | Irrt sich im kleinen Einmaleins. | Prüfe mit der Mal-Aufgabe: Ergebnis mal die zweite Zahl muss die erste Zahl ergeben. | Du prüfst Geteilt-Aufgaben jetzt mit dem Einmaleins. |
+| `teilbar-summe` | Erkennt nicht, dass die Summe zweier Vielfacher wieder ein Vielfaches ist. | Zerlege in Päckchen: Was passiert, wenn du zu vollen Päckchen weitere volle Päckchen legst? | Du weißt jetzt: Volle Päckchen und volle Päckchen ergeben wieder volle Päckchen. |
+| `1x1-nachbar` | Irrt sich im Einmaleins um eine Reihe (Ergebnis der Nachbaraufgabe). | Geh von einer Kernaufgabe aus, zum Beispiel 5 mal. Rechne dann eine Reihe weiter. | Du triffst im Einmaleins jetzt die richtige Reihe. |
+| `1x1-addiert` | Addiert, statt zu multiplizieren. | Schau auf das Zeichen ·. Hier wird mal gerechnet, nicht plus. | Du achtest jetzt auf das Malzeichen. |
+| `1x1-null` | Meint, eine Zahl mal 0 ergibt die Zahl selbst. | Stell dir 0 Päckchen vor. Wie viel ist dann darin? | Du weißt jetzt: Mal 0 ergibt immer 0. |
+| `div-durch-sich-selbst` | Meint, eine Zahl geteilt durch sich selbst ergibt 0. | Verteile 4 Äpfel an 4 Kinder. Wie viele bekommt jedes Kind? | Du weißt jetzt: Eine Zahl geteilt durch sich selbst ergibt 1. |
+| `sach-falsche-rechnung` | Wählt eine Rechnung, die nicht zur Situation passt. | Lies die Frage noch einmal: Was ist gesucht, und welche Rechnung passt dazu? | Du findest jetzt die passende Rechnung zur Geschichte. |
+| `sach-unnoetige-angabe` | Verrechnet eine Angabe, die für die Frage nicht gebraucht wird. | Nicht jede Zahl im Text wird gebraucht. Welche Angaben gehören wirklich zur Frage? | Du erkennst jetzt, welche Zahlen du wirklich brauchst. |
+| `mal-uebertrag-vergessen` | Multipliziert stellenweise, nimmt den Übertrag aber nicht in die nächste Stelle mit. | Schau dir deine Überträge an: Den Zehner aus einer Stelle musst du bei der nächsten Stelle dazurechnen. | Du nimmst den Übertrag jetzt in die nächste Stelle mit. |
+| `mal-null-vergessen` | Übersieht eine Null im Faktor und lässt die Stelle im Ergebnis aus. | Auch die Null wird malgenommen. 0 mal eine Zahl ist 0, und die Stelle bleibt im Ergebnis stehen. | Du denkst jetzt auch an die Null im Faktor. |
+| `mal-nicht-eingerueckt` | Schreibt die Teilprodukte nicht stellengerecht untereinander. | Jedes Teilprodukt endet unter der Ziffer, mit der du gerade malnimmst. Prüfe mit einem Überschlag. | Du schreibst die Teilergebnisse jetzt an die richtige Stelle. |
+| `mal-stellenwert` | Irrt sich bei der Zahl der Nullen (Stellenwert) im Produkt. | Zähle die Nullen der Faktoren. Prüfe dann mit einer leichten Aufgabe ohne Nullen. | Du zählst die Nullen jetzt richtig. |
+| `mal-zerlegung-halb` | Multipliziert beim Zerlegen nur einen Teil und addiert den anderen Teil einfach dazu. | Beide Teile müssen malgenommen werden. Schau dir das Malkreuz an. | Du nimmst jetzt beide Teile mal. |
+| `punkt-vor-strich` | Rechnet von links nach rechts und beachtet „Punkt vor Strich“ nicht. | Mal und geteilt kommen vor plus und minus. Unterstreiche zuerst die Punktrechnung. | Du rechnest jetzt Punkt vor Strich. |
+| `klammer-innen-aussen` | Löst eine Klammer in der Klammer in der falschen Reihenfolge auf. | Bei einer Klammer in der Klammer beginnst du ganz innen. | Du beginnst jetzt bei der innersten Klammer. |
+| `potenz-mal-exponent` | Rechnet bei einer Potenz Basis mal Exponent (2³ = 6). | Der Exponent sagt, wie oft die Basis malgenommen wird. 2³ ist 2 · 2 · 2. | Du weißt jetzt: 2³ heißt 2 · 2 · 2. |
+| `potenz-vertauscht` | Vertauscht bei einer Potenz Basis und Exponent. | Die große Zahl ist die Basis. Die kleine Zahl oben sagt, wie oft sie vorkommt. | Du hältst Basis und Exponent jetzt auseinander. |
+| `potenz-nullen` | Zählt bei einer Zehnerpotenz die Nullen falsch. | Der Exponent sagt, wie viele Nullen die Zehnerpotenz hat. 10³ = 1000 hat 3 Nullen. | Du zählst die Nullen bei Zehnerpotenzen jetzt richtig. |
+| `verteilung-halb` | Multipliziert beim Ausmultiplizieren nur den ersten Summanden in der Klammer. | Jeder Teil in der Klammer wird mit der Zahl vor der Klammer malgenommen. | Du nimmst jetzt jeden Teil in der Klammer mal. |
+| `gesetz-auf-division` | Überträgt das Vertauschungs- oder Verbindungsgesetz auf die Division. | Beim Dividieren darfst du die Zahlen nicht tauschen und die Klammern nicht verschieben. Rechne beide Seiten aus. | Du weißt jetzt: Beim Teilen darfst du nicht tauschen und keine Klammern verschieben. |
+| `muster-falsche-regel` | Setzt ein Zahlenmuster mit einer falschen Regel fort (zum Beispiel immer gleich viel dazu statt immer mal gleich viel). | Prüfe deine Regel an allen Zahlen des Musters, nicht nur an den ersten beiden. | Du prüfst deine Regel jetzt an allen Zahlen des Musters. |
+| `sach-schritt-vergessen` | Führt nur einen von mehreren nötigen Rechenschritten aus. | Du bist noch nicht fertig: Es fehlt noch ein Rechenschritt. | Du denkst jetzt an alle Rechenschritte. |
+| `strich-buendel-falsch` | Bündelt die Strichliste falsch: Der Querstrich steht nicht als fünfter Strich. | Schau dir deine Bündel an: Vier Striche stehen gerade, der fünfte geht quer darüber. | Du bündelst jetzt richtig: Der fünfte Strich geht quer. |
+| `strich-buendel-als-vier` | Zählt ein Bündel der Strichliste als 4 statt als 5. | Zähle in einem Bündel auch den Querstrich mit. Ein Bündel sind 5 Striche. | Du weißt jetzt: Ein Bündel sind 5 Striche. |
+| `liste-verzaehlt` | Verzählt sich beim Auszählen einer Liste um eins oder zwei. | Zähle noch einmal und streiche dabei jede Antwort ab, die du schon gezählt hast. | Du zählst jetzt sorgfältig und streichst ab, was du schon gezählt hast. |
+| `skala-einerschritte` | Zählt die Linien des Diagramms, statt die Zahlen an der Achse zu beachten. | Schau auf die Zahlen an der Achse: In welchen Schritten geht es von Linie zu Linie? | Du schaust jetzt auf die Zahlen an der Achse. |
+| `skala-zwischenwert` | Liest bei einem Wert zwischen zwei beschrifteten Linien die nächste beschriftete Zahl ab. | Das Ende liegt zwischen zwei Zahlen. Zähle die feinen Linien in den richtigen Schritten weiter. | Du liest jetzt auch Werte zwischen zwei Zahlen genau ab. |
+| `bild-symbole-gezaehlt` | Zählt im Bilddiagramm die Bilder, ohne den Schlüssel zu beachten. | Lies den Schlüssel: Ein Bild steht nicht für 1, sondern für mehrere. | Du denkst jetzt an den Schlüssel: Ein Bild steht für mehrere. |
+| `bild-halbes-symbol` | Wertet ein halbes Bild im Bilddiagramm als ganzes oder lässt es weg. | Schau genau hin: Ein halbes Bild zählt die Hälfte des Schlüssels. | Du weißt jetzt: Ein halbes Bild ist die Hälfte wert. |
+| `diagramm-vertauscht` | Trägt Werte bei der falschen Säule ein (zwei Werte vertauscht). | Prüfe Säule für Säule: Gehört der Wert aus der Tabelle wirklich zu diesem Namen? | Du ordnest jetzt jeden Wert der richtigen Säule zu. |
+| `extrem-verwechselt` | Verwechselt den größten mit dem kleinsten Wert. | Lies die Frage noch einmal: Wird nach am meisten oder nach am wenigsten gefragt? | Du unterscheidest jetzt sicher zwischen am meisten und am wenigsten. |
+| `achse-abgeschnitten` | Lässt sich von einer Achse täuschen, die nicht bei 0 beginnt, und vergleicht nur die Höhe der Säulen. | Schau, bei welcher Zahl die Achse beginnt. Vergleiche die Zahlen, nicht nur die Höhe der Säulen. | Du schaust jetzt zuerst auf die unterste Zahl an der Achse. |
+| `einteilung-zu-fein` | Wählt eine Achseneinteilung mit viel zu kleinen Schritten. | Mit so kleinen Schritten wird die Achse sehr lang. Nimm größere Schritte. | Du wählst jetzt nicht zu kleine Schritte für die Achse. |
+| `einteilung-zu-grob` | Wählt eine Achseneinteilung, bei der Werte zwischen die Linien fallen. | Prüfe jeden Wert: Liegt er genau auf einer Linie? | Du wählst jetzt Schritte, bei denen jeder Wert auf einer Linie liegt. |
+| `einteilung-zu-kurz` | Wählt eine Achse, die vor dem größten Wert endet. | Prüfe den größten Wert: Passt seine Säule noch auf die Achse? | Du achtest jetzt darauf: Auch die größte Säule muss auf die Achse passen. |
+| `umfrage-unpassend` | Wählt eine Umfragefrage, deren Antworten sich nicht eindeutig zählen lassen. | Überlege: Kann jedes Kind genau eine von wenigen Antworten geben? | Du stellst jetzt Fragen mit klaren Antworten zum Zählen. |
+| `anteil-nicht-beachtet` | Vergleicht Anzahlen aus unterschiedlich großen Gruppen, ohne die Gruppengröße zu beachten. | Die Gruppen sind verschieden groß. Vergleiche, welcher Teil der Gruppe es jeweils ist. | Du vergleichst jetzt auch, wie viele insgesamt gefragt wurden. |
+| `null-platzhalter` | Lässt die Null als Platzhalter weg (dreitausendfünf wird 35 oder 305). | Prüfe jede Stelle: Wo nichts steht, gehört eine 0 hin. | Du schreibst jetzt eine 0 an jede leere Stelle. |
+| `zahl-nach-gehoer` | Schreibt eine Zahl so, wie sie gesprochen wird (dreihundertfünf wird 3005). | Schreibe die Zahl in die Stellenwerttafel: Jede Stelle bekommt genau eine Ziffer. | Du schreibst Zahlen jetzt Stelle für Stelle und nicht so, wie du sie hörst. |
+| `tafel-verrutscht` | Trägt Ziffern in die falsche Spalte der Stellenwerttafel ein. | Beginne ganz rechts bei den Einern und gehe Spalte für Spalte nach links. | Du trägst jetzt jede Ziffer in die richtige Spalte ein. |
+| `vergleich-erste-ziffer` | Hält die Zahl mit der größeren ersten Ziffer für größer, ohne auf die Zahl der Stellen zu achten. | Zähle zuerst die Stellen. Die Zahl mit mehr Stellen ist größer. | Du schaust beim Vergleichen jetzt zuerst auf die Zahl der Stellen. |
+| `zeichen-verwechselt` | Verwechselt die Zeichen < und >. | Die Spitze des Zeichens zeigt immer zur kleineren Zahl. | Du weißt jetzt: Die Spitze zeigt immer zur kleineren Zahl. |
+| `reihenfolge-umgekehrt` | Ordnet richtig, aber in umgekehrter Reihenfolge. | Lies den Auftrag noch einmal: Womit sollst du beginnen? | Du schaust jetzt genau, womit du beim Ordnen beginnen sollst. |
+| `strahl-gespiegelt` | Zählt am Zahlenstrahl in die falsche Richtung und trifft den gespiegelten Strich. | Schau, bei welchem beschrifteten Strich du anfängst und in welche Richtung du zählst. | Du zählst am Zahlenstrahl jetzt in die richtige Richtung. |
+| `strahl-zu-grob` | Liest am Zahlenstrahl nur den beschrifteten Strich ab und lässt die feinen Schritte weg. | Der Pfeil steht nicht auf einem beschrifteten Strich. Zähle die kleinen Schritte dazu. | Du zählst am Zahlenstrahl jetzt auch die kleinen Schritte mit. |
+| `kuerzen-subtrahiert` | Zieht beim Kürzen ab oder zählt dazu, statt Zähler und Nenner zu teilen. | Beim Kürzen teilst du Zähler und Nenner durch dieselbe Zahl. Abziehen ändert den Wert. | Du weißt jetzt: Kürzen heißt teilen, nicht abziehen. |
+| `ergaenzen-addiert` | Addiert die beiden Zahlen, statt zu bestimmen, was bis zum Ziel fehlt. | Gesucht ist, was noch fehlt. Rechne vom kleineren Bruch zum größeren. | Du rechnest jetzt aus, was bis zum Ziel noch fehlt. |
+| `strahl-ganzes` | Zählt am Zahlenstrahl alle Abstände des ganzen Strahls statt nur die von 0 bis 1. | Der Nenner zählt nur die Abstände von 0 bis 1. | Du zählst für den Nenner jetzt nur die Abstände von 0 bis 1. |
+| `ganzes-mehrere-figuren` | Nimmt mehrere Figuren zusammen als ein Ganzes. | Ein Ganzes ist eine Figur. Zähle die Teile von einer Figur: Das ist der Nenner. | Du weißt jetzt: Ein Ganzes ist eine Figur, nicht alle zusammen. |
+| `koerper-unvollstaendig-gezaehlt` | Zählt Ecken, Kanten oder Flächen eines Körpers nicht vollständig oder doppelt. | Zähle der Reihe nach: erst unten, dann oben, dann dazwischen. Hake jedes Teil in Gedanken ab. | Du zählst Ecken, Kanten und Flächen jetzt der Reihe nach. |
+| `mantel-streifen` | Bestimmt die Länge der Mantelfläche im Netz falsch. | Der Streifen der Mantelfläche ist so lang wie alle Grundkanten zusammen. | Du weißt jetzt: Der Mantelstreifen ist so lang wie alle Grundkanten zusammen. |
+| `netz-kleben` | Zählt beim Zusammenkleben eines Netzes die falschen Kanten. | Zähle alle Kanten des Körpers. Ziehe die Faltkanten ab, die im Netz schon zusammenhängen. | Du weißt jetzt, welche Kanten beim Falten eines Netzes noch offen sind. |
+| `netz-ansicht-verwechselt` | Verwechselt das Netz eines Körpers mit seiner Ansicht. | Ein Netz entsteht, wenn du den Körper aufschneidest und flach hinlegst. Eine Ansicht ist nur der Blick von einer Seite. | Du unterscheidest jetzt Netz und Ansicht eines Körpers. |
+| `zahlbereich-falsch` | Ordnet eine Zahl einem falschen Zahlbereich zu. | Natürliche Zahlen sind 0, 1, 2, 3 und so weiter. Ganze Zahlen haben kein Komma und keinen Bruch, dürfen aber negativ sein. | Du weißt jetzt, welche Zahlen natürlich, ganz oder rational sind. |
+| `unterschied-addiert` | Addiert zwei Werte, obwohl nach dem Unterschied gefragt ist. | Gefragt ist der Unterschied. Rechne: größerer Wert minus kleinerer Wert. | Du rechnest beim Unterschied jetzt: größerer Wert minus kleinerer Wert. |
+| `nachbar-verwechselt` | Verwechselt Vorgänger und Nachfolger. | Der Vorgänger kommt direkt vor der Zahl, der Nachfolger direkt danach. | Du hältst Vorgänger und Nachfolger jetzt auseinander. |
+| `strahl-einerschritte` | Bestimmt die Schrittweite am Zahlenstrahl nicht richtig: zählt jeden Strich als 1 oder zählt die Teilstriche statt der Schritte dazwischen. | Schau auf zwei beschriftete Striche: Wie viele Schritte liegen dazwischen, und wie groß ist dann ein Schritt? | Du findest jetzt zuerst heraus, wie groß ein Schritt am Zahlenstrahl ist. |
+| `million-milliarde` | Verwechselt Tausender, Millionen und Milliarden. | Zähle die Dreierblöcke von rechts: Einer, Tausender, Millionen, Milliarden. | Du hältst Tausender, Millionen und Milliarden jetzt auseinander. |
+| `dreierblock-vergessen` | Lässt einen Dreierblock aus oder füllt ihn nicht mit Nullen auf. | Jeder Block hat drei Ziffern. Fehlt etwas, kommen Nullen hinein. | Du gibst jetzt jedem Dreierblock seine drei Ziffern. |
+| `runden-fuenf-ab` | Rundet bei der Ziffer 5 ab statt auf. | Schau auf die Ziffer rechts neben der Rundungsstelle: Bei 5 wird schon aufgerundet. | Du weißt jetzt: Bei 5 wird aufgerundet. |
+| `runden-falsche-stelle` | Rundet auf eine andere Stelle als verlangt. | Lies noch einmal: Auf welche Stelle soll gerundet werden? | Du rundest jetzt auf die Stelle aus der Aufgabe. |
+| `runden-ziffern-stehen` | Lässt die Ziffern rechts von der Rundungsstelle stehen, statt Nullen zu schreiben. | Rechts von der Rundungsstelle stehen nach dem Runden nur Nullen. | Du schreibst nach dem Runden jetzt Nullen hinter die Rundungsstelle. |
+| `runden-kette` | Rundet in mehreren Schritten nacheinander (1449 erst auf 1450, dann auf 1500). | Runde in einem Schritt. Es zählt nur die Ziffer direkt rechts neben der Rundungsstelle. | Du rundest jetzt in einem Schritt. |
+| `runden-uebertrag` | Vergisst beim Aufrunden den Übertrag, wenn an der Rundungsstelle eine 9 steht. | An der Rundungsstelle steht eine 9. Wird sie um 1 größer, ändert sich auch die Stelle links davon. | Du denkst beim Aufrunden jetzt daran: Aus 9 wird 10. |
+| `schaetzen-nicht-hochgerechnet` | Zählt beim Schätzen nur ein Feld und rechnet nicht auf alle Felder hoch. | Du hast ein Feld gezählt. Wie viele Felder hat das ganze Bild? | Du rechnest jetzt von einem Feld auf alle Felder hoch. |
+| `schaetzen-addiert` | Addiert beim Schätzen die Anzahl im Feld und die Zahl der Felder, statt zu multiplizieren. | In jedem Feld sind ungefähr gleich viele. Nimm die Anzahl im Feld mal die Zahl der Felder. | Du nimmst die Anzahl im Feld jetzt mal die Zahl der Felder. |
+| `gezaehlt-geschaetzt` | Unterscheidet nicht zwischen gezählten, gerundeten und geschätzten Angaben. | Überlege: Hat hier jemand alles einzeln gezählt, oder ist die Zahl nur ungefähr? | Du unterscheidest jetzt zwischen gezählt, gerundet und geschätzt. |
+| `dual-zehnerwerte` | Liest eine Zahl im Zweiersystem mit den Stellenwerten 1, 10, 100 des Zehnersystems. | Im Zweiersystem sind die Stellen von rechts 1, 2, 4, 8 und 16 wert. | Du weißt jetzt: Im Zweiersystem sind die Stellen 1, 2, 4, 8 und 16 wert. |
+| `dual-gerade-werte` | Nimmt im Zweiersystem die Stellenwerte 2, 4, 6, 8 statt zu verdoppeln. | Die Stellenwerte verdoppeln sich: 1, 2, 4, 8, 16. | Du verdoppelst die Stellenwerte im Zweiersystem jetzt richtig: 1, 2, 4, 8, 16. |
+| `dual-ziffer` | Schreibt im Zweiersystem eine Ziffer größer als 1. | Im Zweiersystem gibt es nur 0 und 1. Passt ein Stellenwert, schreibst du 1, sonst 0. | Du weißt jetzt: Im Zweiersystem gibt es nur die Ziffern 0 und 1. |
+| `dual-umgedreht` | Liest oder schreibt die Stellen im Zweiersystem in umgekehrter Reihenfolge. | Die Stelle mit dem Wert 1 steht ganz rechts, wie die Einer im Zehnersystem. | Du weißt jetzt: Im Zweiersystem steht die Einerstelle ganz rechts. |
+| `roemisch-nur-addiert` | Zählt bei römischen Zahlzeichen alle Zeichen zusammen und beachtet nicht, dass ein kleineres Zeichen links abgezogen wird (IX wird 11). | Steht ein kleineres Zeichen links vor einem größeren, wird es abgezogen. | Du weißt jetzt: Ein kleineres Zeichen links wird abgezogen. |
+| `roemisch-vier-gleiche` | Schreibt vier gleiche römische Zeichen hintereinander (IIII statt IV). | Höchstens drei gleiche Zeichen stehen hintereinander. Für 4 und 9 ziehst du ab. | Du schreibst höchstens drei gleiche Zeichen hintereinander. |
+| `roemisch-falsch-abgezogen` | Zieht bei römischen Zahlzeichen ein Zeichen ab, das man nicht abziehen darf (IC für 99, VX für 5). | Abgezogen wird nur I vor V und X, X vor L und C, C vor D und M. | Du weißt jetzt, welche Zeichen man abziehen darf. |
+| `roemisch-zeichen-verwechselt` | Verwechselt die Werte der römischen Zeichen (L und C, D und M, V und X) oder zählt die Zeichen, statt ihre Werte zusammenzurechnen. | Jedes Zeichen hat einen Wert. Schau im Merkzettel nach und rechne die Werte zusammen. | Du rechnest jetzt mit dem Wert jedes römischen Zeichens. |
+| `gerade-begrenzt` | Verwechselt Strecke, Strahl und Gerade oder hält eine Gerade für begrenzt. | Eine Strecke hat zwei Endpunkte, ein Strahl einen Anfangspunkt, eine Gerade hat kein Ende. | Du hältst Strecke, Strahl und Gerade jetzt auseinander. |
+| `laenge-kaestchen` | Zählt Kästchen und gibt sie als Zentimeter an (oder umgekehrt). | Im Heft sind 2 Kästchen 1 cm lang. Ein Kästchen ist 5 mm lang. | Du weißt jetzt: Zwei Kästchen im Heft sind ein Zentimeter. |
+| `lineal-nicht-null` | Liest am Lineal nur das Ende der Strecke ab, obwohl sie nicht bei 0 beginnt. | Schau auf den Anfang der Strecke: Bei welcher Zahl liegt er am Lineal? | Du schaust jetzt zuerst nach: Beginnt die Strecke am Lineal bei 0? |
+| `einheit-mm-cm` | Rechnet Zentimeter und Millimeter falsch um. | Ein Zentimeter sind 10 Millimeter. Rechne zuerst alles in Millimeter um. | Du weißt jetzt: Ein Zentimeter hat 10 Millimeter. |
+| `senkrecht-lotrecht` | Meint, „senkrecht“ heißt von oben nach unten, und erkennt rechte Winkel in schräger Lage nicht. | Senkrecht zueinander heißt: Die Linien bilden einen rechten Winkel. Dreh das Blatt in Gedanken. | Du weißt jetzt: Senkrecht zueinander heißt im rechten Winkel, egal in welcher Richtung. |
+| `parallel-gleichlang` | Hält Linien nur für parallel, wenn sie gleich lang sind oder genau untereinander liegen, oder hält Linien für parallel, die sich im Bild nur nicht treffen. | Parallele Linien haben überall den gleichen Abstand. Verlängere sie in Gedanken. | Du weißt jetzt: Parallel heißt überall gleicher Abstand, egal wie lang die Linien sind. |
+| `senkrecht-parallel-verwechselt` | Verwechselt die Begriffe senkrecht und parallel. | Senkrecht: Die Linien bilden einen rechten Winkel. Parallel: Die Linien haben überall den gleichen Abstand. | Du hältst senkrecht und parallel jetzt auseinander. |
+| `koord-vertauscht` | Vertauscht im Koordinatensystem die beiden Koordinaten (erst nach oben, dann nach rechts). | Die erste Zahl sagt, wie weit es nach rechts geht. Die zweite Zahl sagt, wie weit es nach oben geht. | Du gehst im Koordinatensystem jetzt erst nach rechts und dann nach oben. |
+| `koord-ab-eins` | Beginnt im Koordinatensystem bei 1 statt bei 0 zu zählen und landet ein Kästchen daneben. | Die Achsen beginnen bei 0. Zähle die Schritte, nicht die Linien. | Du beginnst im Koordinatensystem jetzt bei 0 zu zählen. |
+| `abstand-schraeg` | Misst den Abstand zu einer Geraden schräg statt auf der Senkrechten. | Der Abstand ist der kürzeste Weg. Er steht immer senkrecht auf der Geraden. | Du misst den Abstand jetzt auf dem kürzesten Weg, im rechten Winkel zur Linie. |
+| `spiegel-verschoben` | Verschiebt die Figur auf die andere Seite der Achse, statt sie zu spiegeln. | Beim Spiegeln wird die Figur umgeklappt. Was nah an der Achse liegt, bleibt nah an der Achse. | Du spiegelst jetzt und verschiebst die Figur nicht mehr nur. |
+| `spiegel-abstand` | Setzt den Bildpunkt in einem anderen Abstand zur Symmetrieachse als den Punkt. | Zähle die Kästchen vom Punkt bis zur Achse. Genauso weit geht es auf der anderen Seite. | Du zählst beim Spiegeln jetzt den Abstand zur Symmetrieachse. |
+| `diagonale-als-achse` | Hält die Diagonale eines Rechtecks oder eine Linie durch ein Parallelogramm für eine Symmetrieachse. | Falte in Gedanken an der Linie. Liegen beide Hälften genau aufeinander? | Du prüfst eine Symmetrieachse jetzt durch Falten in Gedanken. |
+| `punkt-achsen-verwechselt` | Verwechselt Achsensymmetrie (umklappen) und Punktsymmetrie (halbe Drehung). | Achsensymmetrisch: umklappen an einer Linie. Punktsymmetrisch: eine halbe Drehung um einen Punkt. | Du hältst Spiegeln an einer Achse und Drehen um einen Punkt jetzt auseinander. |
+| `sonderfall-uebersehen` | Sieht nicht, dass ein Quadrat auch ein Rechteck ist (oder eine Raute auch ein Parallelogramm). | Prüfe die Eigenschaften: Hat die Figur alles, was die andere Figur braucht? | Du weißt jetzt: Ein Quadrat ist auch ein besonderes Rechteck. |
+| `lage-prototyp` | Erkennt eine Figur nur in der gewohnten Lage (ein gedrehtes Quadrat gilt als Raute). | Dreh das Blatt in Gedanken. Die Figur bleibt dieselbe. | Du erkennst eine Figur jetzt auch in gedrehter Lage. |
+| `viereck-eigenschaft` | Ordnet einem Viereck Eigenschaften zu, die es nicht hat, oder verwechselt die Namen der Vierecke. | Prüfe der Reihe nach: Welche Seiten sind parallel? Welche sind gleich lang? Gibt es rechte Winkel? | Du prüfst bei einem Viereck jetzt Seiten und rechte Winkel einzeln nach. |
+| `umrechnungszahl` | Wandelt mit der falschen Umrechnungszahl um (100 statt 1000, 100 statt 60). | Welche Umrechnungszahl gehört zu diesen beiden Einheiten? Schau auf den Merkzettel. | Du nimmst beim Umwandeln jetzt die richtige Umrechnungszahl. |
+| `umrechnungsrichtung` | Rechnet beim Umwandeln in die falsche Richtung (teilt, statt malzunehmen, oder umgekehrt). | Ist die neue Einheit kleiner? Dann wird die Zahl davor größer. | Du weißt jetzt: Bei der kleineren Einheit steht die größere Zahl. |
+| `zeit-zehnersystem` | Rechnet bei der Zeit wie im Zehnersystem (1 h als 100 min, 50 min und 20 min als 70 min ohne neue Stunde). | Eine Stunde hat 60 Minuten, nicht 100. Rechne bis zur vollen Stunde und dann weiter. | Du rechnest bei der Zeit jetzt mit 60 Minuten für eine Stunde. |
+| `zeitpunkt-zeitspanne` | Verwechselt Zeitpunkt und Zeitspanne oder rechnet in die falsche Richtung auf der Zeitleiste. | Ein Zeitpunkt sagt wann, eine Zeitspanne sagt wie lange. Was ist hier gefragt? | Du unterscheidest jetzt Zeitpunkt und Zeitspanne. |
+| `komma-falsch-gelesen` | Liest die Stellen nach dem Komma falsch (3,5 € als 3 € 5 ct, 1,5 km als 1 km 5 m). | Was bedeuten die Ziffern nach dem Komma? Schreibe die Größe mit zwei Einheiten. | Du liest die Ziffern nach dem Komma jetzt richtig. |
+| `masszahlen-addiert` | Verrechnet die Zahlen verschiedener Einheiten, ohne umzuwandeln (2 m und 50 cm als 52). | Die Einheiten sind verschieden. Wandle zuerst in dieselbe Einheit um. | Du wandelst jetzt erst in dieselbe Einheit um und rechnest dann. |
+| `einheit-fehlt` | Gibt die Einheit nicht an oder wählt eine Einheit, die nicht zur Größe passt. | Zu einer Größe gehört eine Einheit. Welche passt hier? | Du schreibst jetzt zu jeder Größe die passende Einheit. |
+| `massstab-verkehrt` | Rechnet beim Maßstab in die falsche Richtung (teilt, wo malgenommen wird, oder umgekehrt). | Schau auf den Maßstab: Welche Zahl steht für das Bild, welche für die Wirklichkeit? Passt dein Ergebnis dazu? | Du rechnest beim Maßstab jetzt in die richtige Richtung. |
+| `massstab-einheit` | Rechnet mit dem Maßstab richtig, wandelt das Ergebnis aber nicht oder falsch um. | Dein Ergebnis steht noch in der Einheit der Karte. Wandle es in die gefragte Einheit um. | Du wandelst beim Maßstab das Ergebnis jetzt in die passende Einheit um. |
+| `groesse-ohne-vorstellung` | Hat keine tragfähige Vorstellung von der Größe und wählt eine unpassende Einheit oder Zahl. | Vergleiche mit etwas, das du kennst: Eine Tür ist 2 m hoch, eine Tafel Schokolade wiegt 100 g. | Du vergleichst eine Größe jetzt mit Dingen aus dem Alltag. |
+| `vergleich-nicht-genutzt` | Nennt beim Schätzen nur die Vergleichsgröße oder nur, wie oft sie hineinpasst. | Wie oft passt die Vergleichsgröße hinein? Rechne dann mal. | Du rechnest beim Schätzen jetzt mit der Vergleichsgröße weiter. |
+| `sach-frage-verfehlt` | Rechnet richtig, beantwortet aber nicht die gestellte Frage (nennt ein Zwischenergebnis oder eine andere Größe). | Lies die Frage noch einmal. Was genau ist gesucht? | Du liest am Ende jetzt noch einmal die Frage und prüfst deine Antwort. |
+| `rueckgeld-preis` | Nennt beim Rückgeld den Preis oder zählt zusammen, statt abzuziehen. | Rückgeld ist das, was übrig bleibt: der gegebene Betrag minus der Preis. | Du rechnest das Rückgeld jetzt als Unterschied aus. |
+| `radius-durchmesser` | Verwechselt Radius und Durchmesser und nimmt das Doppelte oder die Hälfte. | Der Radius geht vom Mittelpunkt bis zur Kreislinie. Der Durchmesser geht durch den Mittelpunkt von Kreislinie zu Kreislinie. | Du hältst Radius und Durchmesser jetzt auseinander. |
+| `kreis-mittelpunkt` | Zeichnet den Kreis nicht um den verlangten Mittelpunkt oder misst den Radius nicht vom Mittelpunkt aus. | Die Zirkelspitze gehört in den Mittelpunkt. Jeder Punkt der Kreislinie ist gleich weit davon entfernt. | Du setzt den Zirkel jetzt im Mittelpunkt ein. |
+| `winkel-schenkellaenge` | Hält einen Winkel für größer, weil seine Schenkel länger sind oder sein Bogen größer gezeichnet ist. | Die Größe eines Winkels hängt nicht von der Länge der Schenkel ab. Schau, wie weit sich die Schenkel öffnen. | Du weißt jetzt: Lange Schenkel machen einen Winkel nicht größer. |
+| `winkel-bezeichnung` | Liest die Bezeichnung eines Winkels falsch (Scheitel nicht in der Mitte von ∢ASB, Scheitel und Schenkel verwechselt). | Der Scheitel ist der Punkt, in dem beide Schenkel beginnen. In einem Winkelnamen aus drei Buchstaben steht er in der Mitte. | Du liest Namen von Winkeln jetzt richtig. |
+| `winkelart-grenze` | Ordnet einen Winkel der falschen Winkelart zu, vor allem an den Grenzen 90° und 180°. | Vergleiche mit 90° und 180°. Spitz ist kleiner als 90°, stumpf liegt zwischen 90° und 180°. | Du ordnest Winkel jetzt sicher der richtigen Art zu. |
+| `gestreckt-kein-winkel` | Hält einen gestreckten Winkel oder einen Vollwinkel nicht für einen Winkel. | Auch 180° und 360° sind Winkel. Die Schenkel bilden dann eine Gerade oder liegen aufeinander. | Du weißt jetzt: Auch 180° und 360° sind Winkel. |
+| `rechter-winkel-lage` | Erkennt einen rechten Winkel nur, wenn ein Schenkel waagerecht liegt. | Dreh das Bild in Gedanken. Ein rechter Winkel bleibt ein rechter Winkel. | Du erkennst rechte Winkel jetzt in jeder Lage. |
+| `winkel-ohne-stuetze` | Schätzt einen Winkel deutlich daneben, ohne mit dem rechten Winkel zu vergleichen. | Vergleiche mit einem rechten Winkel: Ist der Winkel kleiner oder größer als 90°? Um wie viel ungefähr? | Du vergleichst beim Schätzen jetzt mit dem rechten Winkel. |
+| `skala-falsch` | Liest am Geodreieck die falsche Skala ab und erhält 180° minus den Winkel. | Lies auf der Skala ab, die auf dem einen Schenkel bei 0 beginnt. Passt die Zahl zu spitz oder stumpf? | Du liest am Geodreieck jetzt auf der richtigen Skala ab. |
+| `geodreieck-angelegt` | Legt das Geodreieck falsch an: Der Nullpunkt liegt nicht auf dem Scheitel, oder die lange Seite liegt nicht auf einem Schenkel. | Der Nullpunkt gehört genau auf den Scheitel. Die lange Seite liegt genau auf einem Schenkel. | Du legst das Geodreieck jetzt richtig an. |
+| `ueberstumpf-klein` | Gibt bei einem überstumpfen Winkel den kleinen Winkel an und rechnet nicht 360° minus. | Der Bogen zeigt den großen Winkel. Miss den kleinen Winkel und rechne 360° minus. | Du rechnest bei überstumpfen Winkeln jetzt 360° minus. |
+| `gradnetz-vertauscht` | Vertauscht im Gradnetz Breite und Länge. | Zuerst kommt die Breite: Wie weit nördlich oder südlich vom Äquator? Dann kommt die Länge. | Du nennst im Gradnetz jetzt zuerst die Breite und dann die Länge. |
+| `gradnetz-richtung` | Verwechselt im Gradnetz Nord und Süd oder Ost und West. | Nördlich vom Äquator heißt N, südlich heißt S. Östlich vom Längengrad 0° heißt O, westlich heißt W. | Du hältst Nord, Süd, Ost und West im Gradnetz jetzt auseinander. |
+| `dreieck-sonderfall` | Sieht nicht, dass ein gleichseitiges Dreieck auch gleichschenklig ist. | Prüfe die Eigenschaft: Hat das Dreieck mindestens zwei gleich lange Seiten? | Du weißt jetzt: Ein gleichseitiges Dreieck ist auch gleichschenklig. |
+| `dreieck-art` | Teilt ein Dreieck falsch ein oder verwechselt die Einteilung nach Seiten mit der nach Winkeln. | Prüfe der Reihe nach: Welche Seiten sind gleich lang? Gibt es einen rechten oder einen stumpfen Winkel? | Du teilst Dreiecke jetzt richtig nach Seiten und Winkeln ein. |
+| `winkelsumme` | Rechnet im Dreieck mit einer falschen Winkelsumme (zum Beispiel 360°). | In jedem Dreieck ergeben die drei Winkel zusammen 180°. | Du weißt jetzt: Die drei Winkel im Dreieck ergeben zusammen 180°. |
+| `umfang-flaeche-verwechselt` | Verwechselt Umfang und Flächeninhalt: rechnet den einen, wenn der andere gefragt ist. | Der Flächeninhalt sagt, wie viel Platz die Fläche hat. Der Umfang ist die Länge des Randes einmal ganz herum. | Du hältst Flächeninhalt und Umfang jetzt auseinander. |
+| `gleicher-umfang-gleiche-flaeche` | Meint, dass Figuren mit gleichem Umfang auch gleich großen Flächeninhalt haben (oder umgekehrt). | Zähle bei beiden Figuren nach. Ein langes, schmales Rechteck kann denselben Umfang haben wie ein Quadrat und trotzdem viel kleiner sein. | Du weißt jetzt: Gleicher Umfang heißt nicht gleich große Fläche. |
+| `umfang-halb` | Rechnet beim Umfang nur a + b statt 2 · a + 2 · b und vergisst die beiden anderen Seiten. | Ein Rechteck hat vier Seiten. Zwei sind a lang, zwei sind b lang. | Du zählst beim Umfang jetzt alle vier Seiten. |
+| `randkaestchen-gezaehlt` | Zählt beim Umfang die Kästchen am Rand statt der Kästchenseiten auf dem Rand. | Fahre mit dem Finger auf dem Rand entlang und zähle die Kästchenseiten. An einer Ecke zählen zwei Seiten. | Du zählst beim Umfang jetzt die Kästchenseiten am Rand. |
+| `flaecheneinheit-laenge` | Verwechselt Längen- und Flächeneinheiten: cm beim Flächeninhalt oder cm² beim Umfang. | Ein Flächeninhalt hat eine Flächeneinheit, zum Beispiel cm², m² oder ha. Ein Umfang ist eine Länge, zum Beispiel cm. | Du schreibst bei Flächen jetzt cm² und bei Längen cm. |
+| `umrechnungszahl-flaeche` | Wandelt Flächeneinheiten mit der Umrechnungszahl 10 oder 1000 um statt mit 100. | Bei Flächen ist die Umrechnungszahl 100: 1 cm² sind 100 mm², 1 m² sind 100 dm². | Du nimmst bei Flächen jetzt die Umrechnungszahl 100. |
+| `einheiten-gemischt-multipliziert` | Multipliziert Seiten in verschiedenen Einheiten, ohne umzuwandeln (2 m · 50 cm = 100). | Die Seiten haben verschiedene Einheiten. Wandle zuerst beide in dieselbe Einheit um. | Du wandelst die Seiten jetzt erst in dieselbe Einheit um. |
+| `innere-linie-im-umfang` | Zählt bei zusammengesetzten Figuren Linien im Inneren zum Umfang. | Der Umfang ist nur der äußere Rand. Die Linien, mit denen du zerlegt hast, gehören nicht dazu. | Du zählst beim Umfang jetzt nur den äußeren Rand. |
+| `teilflaeche-doppelt` | Zählt beim Zerlegen eine Teilfläche doppelt oder lässt eine weg. | Färbe oder nummeriere jede Teilfläche. Jede wird genau einmal gezählt. | Du zählst jede Teilfläche jetzt genau einmal. |
+| `loch-nicht-abgezogen` | Zieht bei einer Figur mit Loch das Loch nicht vom Flächeninhalt ab. | Rechne zuerst die ganze Fläche aus. Ziehe dann das Loch ab. | Du ziehst das Loch jetzt vom Flächeninhalt ab. |
+| `bruch-vertauscht` | Vertauscht Zähler und Nenner. | Der Nenner steht unten und nennt alle Teile. Der Zähler steht oben und zählt die gemeinten Teile. | Du schreibst den Zähler jetzt oben und den Nenner unten. |
+| `bruch-teil-zu-rest` | Vergleicht die gefärbten Teile mit den ungefärbten statt mit allen Teilen (3 von 8 gefärbt als drei Fünftel). | Zähle für den Nenner alle Teile des Ganzen, die gefärbten und die weißen. | Du zählst beim Nenner jetzt alle Teile des Ganzen. |
+| `bruch-ungleiche-teile` | Zählt ungleich große Teile als Bruchteil. | Ein Bruch braucht gleich große Teile. Schau genau hin: Sind alle Teile gleich groß? | Du achtest jetzt auf gleich große Teile. |
+| `bruch-nenner-groesse` | Hält den Bruch mit dem größeren Nenner für größer (ein Achtel größer als ein Viertel). | Bei mehr Teilen wird jedes Teil kleiner. Stell dir eine Pizza für 4 und eine für 8 Kinder vor. | Du weißt jetzt: Ein größerer Nenner macht die Teile kleiner. |
+| `bruchteil-zaehler-vergessen` | Teilt beim Bruchteil einer Größe nur durch den Nenner und nimmt nicht mit dem Zähler mal. | Du hast erst einen Teil. Wie viele Teile sind gemeint? Nimm mit dem Zähler mal. | Du nimmst nach dem Teilen jetzt noch mit dem Zähler mal. |
+| `bruch-ganzes-teil` | Verwechselt das Ganze mit dem Teil oder rechnet in die falsche Richtung. | Was ist gegeben: das Ganze oder ein Anteil davon? Lies noch einmal, wonach gefragt ist. | Du hältst das Ganze und den Teil jetzt auseinander. |
+| `dezimal-wie-natuerlich` | Liest die Nachkommastellen wie eine natürliche Zahl (0,15 größer als 0,5, weil 15 größer als 5 ist). | Vergleiche Stelle für Stelle: zuerst die Zehntel, dann die Hundertstel. | Du vergleichst Dezimalzahlen jetzt Stelle für Stelle. |
+| `dezimal-stelle` | Verwechselt die Stellen nach dem Komma (0,5 als fünf Hundertstel, 0,05 als fünf Zehntel). | Die erste Stelle nach dem Komma sind die Zehntel, die zweite die Hundertstel. | Du hältst Zehntel und Hundertstel jetzt auseinander. |
+| `dezimal-endnull` | Meint, eine Null am Ende ändere den Wert der Dezimalzahl (0,50 größer als 0,5). | 0,5 und 0,50 sind gleich viel: 5 Zehntel sind 50 Hundertstel. | Du weißt jetzt: Eine Null am Ende ändert die Dezimalzahl nicht. |
+| `bruch-als-komma` | Schreibt Zähler und Nenner einfach mit Komma hintereinander (ein Viertel als 0,4 oder 1,4). | Wie viele Zehntel oder Hundertstel sind es? Erst dann kannst du die Dezimalzahl schreiben. | Du schreibst einen Bruch jetzt über Zehntel oder Hundertstel als Dezimalzahl. |
+| `erweitern-nur-ein-teil` | Erweitert oder kürzt nur den Zähler oder nur den Nenner. | Zähler und Nenner gehören zusammen. Rechne bei beiden mit derselben Zahl. | Du rechnest beim Erweitern und Kürzen jetzt mit Zähler und Nenner. |
+| `erweitern-addiert` | Zählt beim Erweitern dieselbe Zahl zu Zähler und Nenner dazu, statt malzunehmen (aus drei Vierteln werden fünf Sechstel). | Beim Erweitern nimmst du Zähler und Nenner mit derselben Zahl mal. Dazuzählen ändert den Wert. | Du nimmst beim Erweitern jetzt mal und zählst nichts dazu. |
+| `erweitern-kuerzen-verwechselt` | Verwechselt Erweitern und Kürzen oder rechnet in die falsche Richtung. | Erweitern heißt malnehmen: Die Zahlen werden größer. Kürzen heißt teilen: Die Zahlen werden kleiner. | Du weißt jetzt: Erweitern heißt malnehmen und Kürzen heißt teilen. |
+| `kuerzen-nicht-vollstaendig` | Kürzt nicht vollständig: Zähler und Nenner haben noch einen gemeinsamen Teiler. | Prüfe noch einmal: Lassen sich Zähler und Nenner noch durch dieselbe Zahl teilen? | Du kürzt jetzt so weit wie möglich. |
+| `bruch-nur-zaehler-verglichen` | Vergleicht Brüche über einzelne Zahlen (nur die Zähler oder nur die Nenner), statt auf die Größe der Teile und ihre Anzahl zu achten. | Schau auf beide Zahlen: Der Nenner sagt, wie groß die Teile sind. Der Zähler sagt, wie viele es sind. | Du schaust beim Vergleichen jetzt auf Zähler und Nenner. |
+| `gemischt-umwandeln` | Wandelt gemischte Zahl und Bruch falsch um: schreibt die Ziffern nebeneinander oder zählt die Ganzen nur zum Zähler dazu. | Ein Ganzes hat so viele Teile, wie der Nenner sagt. Rechne die Ganzen zuerst in solche Teile um. | Du rechnest die Ganzen jetzt erst in Bruchteile um. |
+| `bruchstrahl-striche` | Zählt am Zahlenstrahl die Teilstriche statt der Abstände und nennt deshalb einen falschen Nenner. | Zähle die Abstände von 0 bis 1, nicht die Striche. So viele Teile hat das Ganze. | Du zählst am Zahlenstrahl jetzt die Abstände bis zur 1. |
+| `bruch-add-zaehler-nenner` | Addiert oder subtrahiert Zähler und Nenner getrennt (ein Halbes plus ein Drittel als zwei Fünftel). | Der Nenner sagt nur, wie groß die Teile sind. Er wird nicht mitgerechnet. Sind die Brüche gleichnamig? | Du lässt beim Addieren jetzt den Nenner stehen und rechnest nur mit den Zählern. |
+| `bruch-add-ungleichnamig` | Addiert oder subtrahiert die Zähler, ohne die Brüche vorher gleichnamig zu machen, oder erweitert dabei nur den Nenner. | Die Teile sind verschieden groß. Erweitere zuerst so, dass beide Brüche denselben Nenner haben. | Du machst Brüche jetzt erst gleichnamig und addierst dann. |
+| `bruch-mal-nenner-mit` | Nimmt beim Vervielfachen auch den Nenner mit der Zahl mal (dreimal zwei Fünftel als sechs Fünfzehntel). | Die Teile bleiben gleich groß, es werden nur mehr. Nimm nur den Zähler mal. | Du nimmst beim Vervielfachen jetzt nur den Zähler mal. |
+| `bruch-mal-wie-plus` | Überträgt die Regel vom Addieren auf das Multiplizieren: macht gleichnamig und multipliziert nur die Zähler, oder addiert statt zu multiplizieren. | Beim Malnehmen brauchst du keinen gemeinsamen Nenner: Zähler mal Zähler und Nenner mal Nenner. | Du rechnest beim Malnehmen jetzt Zähler mal Zähler und Nenner mal Nenner. |
+| `bruch-teilen-nenner-geteilt` | Teilt beim Dividieren durch eine Zahl den Nenner oder nimmt den Zähler mal, statt den Zähler zu teilen oder den Nenner malzunehmen. | Beim Teilen wird jeder Anteil kleiner. Teile den Zähler, oder nimm den Nenner mal. | Du weißt jetzt: Beim Teilen wird der Nenner größer oder der Zähler kleiner. |
+| `bruch-kehrwert` | Bildet beim Dividieren keinen Kehrwert, den Kehrwert vom falschen Bruch oder von beiden Brüchen. | Nur der Bruch hinter dem Geteiltzeichen wird umgedreht. Dann wird malgenommen. | Du drehst beim Teilen jetzt den zweiten Bruch um. |
+| `gemischt-getrennt-mal` | Multipliziert oder dividiert bei gemischten Zahlen die Ganzen und die Bruchteile getrennt. | Wandle die gemischte Zahl zuerst in einen Bruch um. Rechne erst dann. | Du wandelst gemischte Zahlen vor dem Malnehmen jetzt in Brüche um. |
+| `gemischt-kleiner-von-groesser` | Zieht bei gemischten Zahlen den kleineren Bruchteil vom größeren ab, statt ein Ganzes umzuwandeln. | Der Bruch reicht nicht zum Abziehen. Wandle ein Ganzes in Bruchteile um. | Du wandelst beim Abziehen jetzt ein Ganzes um. |
+| `mal-macht-groesser` | Meint, Multiplizieren vergrößert immer und Dividieren verkleinert immer. | Die Hälfte von etwas ist weniger. Malnehmen mit einem Bruch unter 1 macht kleiner, Teilen durch ihn macht größer. | Du weißt jetzt: Malnehmen mit einem Bruch unter 1 macht kleiner. |
+| `negativ-groesser` | Hält bei negativen Zahlen die mit dem größeren Betrag für größer (−8 > −3). | Schau auf die Zahlengerade: Die Zahl weiter links ist kleiner. Bei −8 ist es kälter als bei −3. | Du weißt jetzt: Links auf der Zahlengeraden steht die kleinere Zahl. |
+| `betrag-gegenzahl` | Verwechselt Betrag und Gegenzahl oder gibt einen negativen Betrag an. | Der Betrag ist der Abstand zur Null, er ist nie negativ. Die Gegenzahl liegt auf der anderen Seite der Null. | Du unterscheidest jetzt den Abstand zur Null und die Gegenzahl. |
+| `betraege-addiert` | Addiert bei verschiedenen Vorzeichen die Beträge (−5 + 3 wird zu 8 oder −8). | Starte auf der Zahlengeraden bei der ersten Zahl. Plus geht nach rechts. Wo landest du? | Du schaust beim Addieren jetzt auf die Vorzeichen. |
+| `minus-minus-uebersehen` | Übersieht beim Subtrahieren einer negativen Zahl das doppelte Minus (3 − (−5) wird zu −2). | Eine negative Zahl abziehen heißt: ihre Gegenzahl addieren. Aus − (−5) wird + 5. | Du machst aus Minus und Minus jetzt ein Plus. |
+| `minus-mal-minus` | Rechnet Minus mal Minus zu Minus. | Bestimme zuerst das Vorzeichen: Zwei gleiche Vorzeichen ergeben Plus, zwei verschiedene ergeben Minus. | Du weißt jetzt: Minus mal Minus ergibt Plus. |
+| `vorzeichen-division` | Teilt nur die Beträge und setzt beim Dividieren das falsche oder kein Vorzeichen. | Beim Dividieren gilt dieselbe Regel wie beim Multiplizieren: gleiche Vorzeichen Plus, verschiedene Vorzeichen Minus. | Du bestimmst beim Teilen jetzt zuerst das Vorzeichen. |
+| `minusklammer` | Lässt beim Auflösen einer Minusklammer die Zeichen in der Klammer stehen. | Steht ein Minus vor der Klammer, drehen sich alle Zeichen in der Klammer um. | Du drehst nach einem Minus vor der Klammer jetzt jedes Zeichen um. |
+| `vorzeichen-vergessen` | Rechnet mit den Beträgen richtig, gibt das Ergebnis aber ohne oder mit falschem Vorzeichen an. | Der Betrag stimmt. Prüfe noch das Vorzeichen: Liegt das Ergebnis links oder rechts von der Null? | Du schreibst jetzt das Vorzeichen zum Ergebnis. |
+| `richtung-vertauscht` | Geht an der Zahlengeraden in die falsche Richtung (Plus nach links, Minus nach rechts) oder verwechselt Zunahme und Abnahme. | Plus heißt: nach rechts, es wird mehr. Minus heißt: nach links, es wird weniger. | Du gehst bei Plus jetzt nach rechts und bei Minus nach links. |
+| `abstand-ueber-null` | Zieht beim Abstand zweier Zahlen mit verschiedenen Vorzeichen die Beträge voneinander ab, statt über die Null zu zählen. | Zähle die Schritte auf der Zahlengeraden: erst bis zur Null, dann weiter bis zur zweiten Zahl. | Du zählst den Abstand jetzt über die Null hinweg. |
+| `koord-vorzeichen` | Achtet im Koordinatensystem nicht auf das Vorzeichen einer Koordinate (links und rechts oder oben und unten verwechselt). | Eine negative x-Koordinate liegt links vom Nullpunkt. Eine negative y-Koordinate liegt unter dem Nullpunkt. | Du achtest bei jedem Punkt jetzt auf das Vorzeichen der Koordinaten. |
+| `nebenwinkel-gleich` | Hält Nebenwinkel für gleich groß oder übernimmt den bekannten Winkel, statt ihn zu 180° zu ergänzen. | Liegen die beiden Winkel nebeneinander an einer Geraden? Dann ergeben sie zusammen 180°. | Du weißt jetzt: Nebenwinkel ergeben zusammen 180°. |
+| `scheitel-neben-verwechselt` | Verwechselt Scheitelwinkel (gegenüber, gleich groß) und Nebenwinkel (nebeneinander, zusammen 180°). | Schau, wo die beiden Winkel liegen: gegenüber oder nebeneinander? | Du hältst Scheitelwinkel und Nebenwinkel jetzt auseinander. |
+| `stufen-wechsel-verwechselt` | Verwechselt Stufenwinkel und Wechselwinkel oder nimmt einen Winkel in der falschen Lage an der zweiten Geraden. | Stufenwinkel liegen an beiden Geraden an derselben Stelle. Wechselwinkel liegen auf verschiedenen Seiten der schneidenden Geraden. | Du hältst Stufenwinkel und Wechselwinkel jetzt auseinander. |
+| `ohne-parallele` | Wendet die Sätze über Stufen- und Wechselwinkel an, obwohl die Geraden nicht parallel sind, oder schließt aus fast gleichen Winkeln auf Parallelität. | Stufen- und Wechselwinkel sind nur an parallelen Geraden gleich groß. Prüfe zuerst, ob die Geraden parallel sind. | Du prüfst jetzt zuerst: Sind die Geraden parallel? |
+| `gestreckt-voll` | Verwechselt den gestreckten Winkel (180°) mit dem Vollwinkel (360°). | Winkel nebeneinander an einer Geraden ergeben 180°. Erst rundherum um einen Punkt sind es 360°. | Du weißt jetzt: An einer Geraden sind es 180° und rundherum 360°. |
+| `basiswinkel-falsch` | Hält im gleichschenkligen Dreieck die falschen Winkel für gleich groß (zum Beispiel den Winkel an der Spitze und einen Basiswinkel). | Die gleich großen Winkel liegen an der Basis, also an der Seite, die nicht Schenkel ist. | Du findest die Basiswinkel jetzt an der Basis. |
+| `seite-ecke-vertauscht` | Verwechselt die Bezeichnungen im Dreieck: Die Seite a liegt nicht der Ecke A gegenüber oder der Winkel α nicht bei A. | Die Seite a liegt der Ecke A gegenüber. Der Winkel α liegt bei der Ecke A. | Du weißt jetzt: Die Seite a liegt der Ecke A gegenüber. |
+| `kongruenz-verwechselt` | Wählt den falschen Kongruenzsatz, weil die Lage des Winkels zu den Seiten nicht beachtet wird (sws und wsw, sws und SsW). | Schau genau: Liegt der Winkel zwischen den beiden Seiten, oder liegt die Seite zwischen den beiden Winkeln? | Du erkennst jetzt, welcher Kongruenzsatz passt. |
+| `drei-winkel-eindeutig` | Meint, drei Winkel legen ein Dreieck eindeutig fest. | Zeichne zwei Dreiecke mit denselben Winkeln, eins klein und eins groß. Sind sie deckungsgleich? | Du weißt jetzt: Drei Winkel legen die Größe eines Dreiecks nicht fest. |
+| `dreiecksungleichung` | Hält ein Dreieck für konstruierbar, obwohl zwei Seiten zusammen nicht länger als die dritte sind. | Lege die beiden kürzeren Seiten an die längste. Treffen sie sich, wenn sie zusammen nur so lang sind? | Du prüfst jetzt: Zwei Seiten zusammen müssen länger als die dritte sein. |
+| `hoehe-nicht-senkrecht` | Zeichnet die Höhe nicht senkrecht zur Seite (zum Beispiel senkrecht zum Heftrand oder zur Seitenmitte). | Die Höhe steht senkrecht auf der Seite. Lege das Geodreieck mit der Mittellinie auf die Seite. | Du zeichnest die Höhe jetzt senkrecht zur Seite. |
+| `hoehe-falsche-seite` | Zeichnet die Höhe von der falschen Ecke oder auf die falsche Seite, oder verlängert die Seite beim stumpfwinkligen Dreieck nicht. | Die Höhe h_c geht von der Ecke C aus und steht senkrecht auf der Seite c. Liegt ihr Fußpunkt außerhalb, verlängere die Seite. | Du zeichnest die Höhe jetzt von der richtigen Ecke aus. |
+| `mittelsenkrechte-nicht-mittig` | Zeichnet eine Senkrechte zur Strecke, die nicht durch die Mitte geht, oder eine Gerade durch die Mitte, die nicht senkrecht ist. | Die Mittelsenkrechte geht durch die Mitte der Strecke und steht senkrecht auf ihr. | Du zeichnest die Mittelsenkrechte jetzt genau durch die Mitte. |
+| `winkelhalbierende-seitenmitte` | Zeichnet statt der Winkelhalbierenden die Linie von der Ecke zur Mitte der gegenüberliegenden Seite. | Die Winkelhalbierende teilt den Winkel in zwei gleich große Winkel. Sie trifft die Gegenseite meist nicht in der Mitte. | Du weißt jetzt: Die Winkelhalbierende teilt den Winkel und nicht die Seite. |
+| `thales-durchmesser` | Sucht den rechten Winkel an der falschen Ecke oder nimmt eine Sehne, die nicht durch den Mittelpunkt geht, als Durchmesser des Thaleskreises. | Der rechte Winkel liegt an der Ecke auf dem Halbkreis. Die beiden anderen Ecken sind die Enden des Durchmessers. | Du findest den rechten Winkel jetzt gegenüber vom Durchmesser. |
+| `ortslinie-verwechselt` | Verwechselt die Ortslinien: Kreis (fester Abstand zu einem Punkt), Mittelsenkrechte (gleicher Abstand zu zwei Punkten), Winkelhalbierende (gleicher Abstand zu zwei Geraden), Parallele (fester Abstand zu einer Geraden). | Lies die Bedingung genau: Abstand zu einem Punkt, zu zwei Punkten oder zu Geraden? | Du weißt jetzt, welche Ortslinie zu welcher Bedingung gehört. |
+| `tangente-nicht-senkrecht` | Zeichnet die Tangente nicht senkrecht zum Radius im Berührpunkt. | Die Tangente berührt den Kreis in einem Punkt. Dort steht sie senkrecht auf dem Radius. | Du weißt jetzt: Die Tangente steht senkrecht auf dem Radius. |
+| `umkreis-inkreis-verwechselt` | Verwechselt Umkreis (Schnittpunkt der Mittelsenkrechten, durch die Ecken) und Inkreis (Schnittpunkt der Winkelhalbierenden, berührt die Seiten). | Der Umkreis geht durch alle Ecken. Der Inkreis berührt alle Seiten von innen. | Du hältst Umkreis und Inkreis jetzt auseinander. |
+| `innen-aussen-verwechselt` | Achtet nicht darauf, ob ein Punkt innerhalb oder außerhalb liegen soll (Kreis, Dreieck, Bereich). | Überlege genau: innen, außen oder genau auf der Linie? Eine Skizze hilft dir. | Du achtest jetzt darauf: Liegt der Punkt innen oder außen? |
+| `konstruktion-reihenfolge` | Bringt die Schritte einer Konstruktion oder einer Begründung in eine Reihenfolge, in der ein Schritt etwas benutzt, das es noch nicht gibt. | Prüfe jeden Schritt: Gibt es schon alles, was du dafür brauchst? | Du ordnest die Schritte einer Konstruktion jetzt richtig. |
+| `ecken-kanten-verwechselt` | Verwechselt Ecken, Kanten und Flächen eines Körpers (zählt zum Beispiel Kanten statt Ecken). | Ecken sind Punkte, Kanten sind Linien, Flächen sind die Seiten. Zeige beim Zählen auf jedes Teil. | Du hältst Ecken, Kanten und Flächen jetzt auseinander. |
+| `verdeckt-nicht-gezaehlt` | Zählt nur die Ecken, Kanten oder Flächen, die im Bild sichtbar sind. | Denk an die Rückseite: Was ist hinten verdeckt? Die gestrichelten Linien helfen dir. | Du zählst jetzt auch, was hinten verdeckt ist. |
+| `verdeckte-kante-durchgezogen` | Zeichnet verdeckte Kanten im Schrägbild durchgezogen oder lässt sie weg. | Kanten, die man von vorne nicht sieht, werden gestrichelt gezeichnet. Sie gehören trotzdem zum Bild. | Du zeichnest verdeckte Kanten jetzt gestrichelt. |
+| `tiefe-nicht-verkuerzt` | Zeichnet die Kanten nach hinten im Schrägbild nicht verkürzt oder nicht im Winkel von 45°. | 1 cm nach hinten ist eine Kästchendiagonale: ein Kästchen nach rechts und eins nach oben. | Du zeichnest Kanten nach hinten jetzt schräg und verkürzt. |
+| `netz-nur-gezaehlt` | Prüft beim Netz nur, ob die Zahl der Flächen stimmt, nicht, wie sie liegen. | Falte das Netz in Gedanken. Liegen zwei Flächen aufeinander, fehlt eine andere. | Du prüfst jetzt beim Netz auch die Lage der Flächen. |
+| `riss-verwechselt` | Verwechselt die Ansichten: Grundriss (von oben), Aufriss (von vorne) und Seitenriss (von links). | Stell dir vor, du schaust genau von oben, von vorne oder von links auf den Körper. | Du hältst die Ansichten von vorne, oben und der Seite jetzt auseinander. |
+| `riss-gespiegelt` | Zeichnet eine Ansicht spiegelverkehrt oder von der falschen Seite (zum Beispiel von hinten statt von vorne). | Was links vorne steht, steht in der Ansicht von vorne auch links. | Du zeichnest die Ansicht jetzt nicht mehr spiegelverkehrt. |
+| `wuerfel-verdeckt` | Zählt bei Würfelbauten nur die sichtbaren Würfel und vergisst verdeckte Würfel darunter oder dahinter. | Zähle Schicht für Schicht. Ein Würfel oben braucht einen Würfel darunter. | Du zählst jetzt auch verdeckte Würfel mit. |
+| `netz-ecken-gezaehlt` | Zählt Ecken oder Kanten im Netz statt am gefalteten Körper. | Beim Falten treffen sich mehrere Ecken des Netzes in einer Ecke des Körpers. | Du zählst Ecken jetzt am fertigen Körper und nicht im Netz. |
+| `prisma-pyramide` | Verwechselt Prisma (zwei gleiche Vielecke, Rechtecke an den Seiten) und Pyramide (ein Vieleck, Dreiecke bis zur Spitze). | Hat der Körper oben eine Spitze? Dann ist es eine Pyramide. Hat er oben und unten dieselbe Fläche, ist es ein Prisma. | Du hältst Prisma und Pyramide jetzt auseinander. |
+| `prisma-grundflaeche-vergessen` | Vergisst beim Oberflächeninhalt des Prismas eine oder beide Grundflächen (rechnet G + M oder nur M). | Ein Prisma hat zwei Grundflächen. Zum Mantel kommen beide dazu: O = 2 · G + M. | Du denkst beim Oberflächeninhalt jetzt an beide Grundflächen. |
+| `prisma-mantel-teil` | Nimmt für den Mantel nur eine Seitenfläche oder nicht alle Seitenflächen. | Der Mantel besteht aus allen Seitenflächen. Zusammen sind sie ein Rechteck: so lang wie der Umfang der Grundfläche, so hoch wie das Prisma. | Du nimmst für den Mantel jetzt alle Seitenflächen. |
+| `prisma-hoehe-verwechselt` | Verwechselt die Körperhöhe des Prismas mit der Höhe in der Grundfläche. | Die Höhe h gehört zur Grundfläche, zum Beispiel zum Dreieck. Die Körperhöhe ist der Abstand der beiden Grundflächen. | Du hältst die Körperhöhe und die Höhe in der Grundfläche jetzt auseinander. |
+| `prisma-grundflaeche-unten` | Hält bei einem liegenden Prisma die Fläche, auf der es liegt, für die Grundfläche. | Die Grundflächen sind die zwei gleichen Flächen, die sich gegenüberliegen. Ein Prisma kann auch auf einer Seitenfläche liegen. | Du erkennst die Grundfläche jetzt auch bei einem liegenden Prisma. |
+| `prisma-dreieck-halb` | Vergisst bei der Grundfläche das Halbieren (Dreieck, Trapez) oder halbiert an der falschen Stelle. | Ein Dreieck ist ein halbes Rechteck: Grundseite mal Höhe, dann durch 2. Erst danach kommt die Körperhöhe. | Du denkst beim Dreieck jetzt an das Halbieren. |
+| `prisma-netz-gespiegelt` | Erkennt nicht, dass eine Grundfläche im Netz falsch herum oder an der falschen Stelle liegt. | Falte das Netz in Gedanken. Jede Seite der Grundfläche muss auf die Seitenfläche mit derselben Breite treffen. | Du prüfst jetzt die Lage der Grundfläche im Netz. |
+| `prisma-klebeflaeche` | Zählt bei zusammengesetzten Körpern die Klebefläche zur Oberfläche oder zieht sie nur einmal ab. | Wo zwei Körper aneinanderstoßen, liegt keine Fläche außen. Zur Oberfläche gehört nur, was du von außen anfassen kannst. | Du lässt bei zusammengesetzten Körpern jetzt die Klebefläche weg. |
+| `name-nach-seitenflaeche` | Benennt ein Prisma oder eine Pyramide nach der Form der Seitenflächen statt nach der Grundfläche. | Der Name richtet sich nach der Grundfläche: Zähle ihre Ecken. | Du benennst den Körper jetzt nach seiner Grundfläche. |
+| `gegenueber-benachbart` | Hält im Würfelnetz benachbarte Flächen für gegenüberliegend. | Zwei Flächen, die eine Kante gemeinsam haben, liegen nebeneinander. Gegenüber liegt die Fläche, die die andere nicht berührt. | Du findest gegenüberliegende Flächen jetzt sicher. |
+| `runde-koerper-zaehlen` | Zählt bei Zylinder und Kegel die gekrümmte Fläche oder die Kreislinien nicht mit oder hält die Spitze für eine Kante. | Eine gekrümmte Fläche ist auch eine Fläche. Eine Kante ist dort, wo zwei Flächen zusammenstoßen. | Du zählst Flächen und Kanten an runden Körpern jetzt richtig. |
+| `koerper-verwechselt` | Verwechselt Körperformen (zum Beispiel Zylinder und Kegel oder Quader und Prisma). | Schau auf die Flächen: Wie viele sind es, sind sie eben oder gekrümmt? | Du erkennst die Körper jetzt an ihren Flächen. |
+| `wuerfel-kein-quader` | Meint, ein Würfel sei kein Quader. | Ein Quader hat sechs Rechtecke als Flächen. Ein Quadrat ist ein besonderes Rechteck. Also ist jeder Würfel ein Quader. | Du weißt jetzt: Jeder Würfel ist auch ein Quader. |
+| `kanten-teilweise` | Nimmt bei der Kantenlänge eines Quaders nur die sichtbaren oder nur drei Kanten statt aller zwölf. | Ein Quader hat 12 Kanten, je 4 gleich lange. Rechne jede Länge viermal. | Du nimmst jetzt alle 12 Kanten mit. |
+| `kante-falsch-abgelesen` | Liest die Länge an einer Kante ab, die nicht parallel zur gesuchten Kante ist. | Gleich lange Kanten eines Quaders sind parallel. Suche die beschriftete Kante, die in dieselbe Richtung zeigt. | Du findest jetzt die gleich lange Kante. |
+| `kippen-richtung` | Kippt einen Körper in Gedanken in die falsche Richtung. | Lege einen Gegenstand vor dich und kippe ihn wirklich. Welche Fläche liegt danach unten? | Du kippst den Körper jetzt in die richtige Richtung. |
+| `dezimal-mehr-ziffern` | Hält die Dezimalzahl mit mehr Nachkommastellen für größer (0,705 viel größer als 0,7, 0,45 größer als 0,5). | Schreibe beide Zahlen mit gleich vielen Stellen nach dem Komma. Vergleiche dann Stelle für Stelle. | Du weißt jetzt: Mehr Ziffern machen eine Dezimalzahl nicht größer. |
+| `drittel-als-zehntel` | Schreibt ein Drittel als 0,3 oder zwei Drittel als 0,6, als ob der Nenner 10 wäre. | Rechne 1 : 3. Die Division geht nicht auf: Die 3 wiederholt sich immer weiter. | Du weißt jetzt: Ein Drittel ist nicht 0,3. |
+| `runden-abschneiden` | Schneidet die Stellen hinter der Rundungsstelle einfach ab, statt zu runden (4,38 auf Zehntel wird 4,3). | Schau auf die Ziffer rechts neben der Rundungsstelle. Ist sie 5 oder mehr, rundest du auf. | Du rundest jetzt, statt nur abzuschneiden. |
+| `prozent-als-zaehler` | Nimmt den Zähler des Bruchs als Prozentzahl (3⁄5 als 3 %). | Prozent heißt Hundertstel. Erweitere den Bruch zuerst auf den Nenner 100. | Du rechnest einen Anteil jetzt erst in Hundertstel um. |
+| `periode-zu-frueh` | Setzt den Periodenstrich auch über Ziffern, die sich nicht wiederholen (1⁄6 als 0,1̅6̅ statt 0,16̅). | Schau genau: Welche Ziffern wiederholen sich immer wieder? Nur über sie kommt der Strich. | Du setzt den Strich jetzt nur über die sich wiederholenden Ziffern. |
+| `komma-nicht-untereinander` | Schreibt die Zahlen beim schriftlichen Addieren und Subtrahieren rechtsbündig statt Komma unter Komma. | Schreibe Komma unter Komma. Dann stehen Zehntel unter Zehnteln und Hundertstel unter Hundertsteln. | Du schreibst jetzt Komma unter Komma. |
+| `mal-komma-wie-plus` | Setzt das Komma beim Multiplizieren wie beim Addieren (0,4 · 0,2 = 0,8). | Zähle die Stellen nach dem Komma in beiden Faktoren zusammen. So viele Stellen hat das Ergebnis. | Du zählst jetzt die Stellen nach dem Komma in beiden Faktoren zusammen. |
+| `stufe-null-angehaengt` | Hängt beim Multiplizieren mit 10, 100, 1000 eine Null an, statt das Komma zu verschieben (3,45 · 10 = 3,450). | Eine Null am Ende ändert eine Dezimalzahl nicht. Verschiebe das Komma um so viele Stellen, wie die Stufenzahl Nullen hat. | Du verschiebst jetzt das Komma, statt eine Null anzuhängen. |
+| `komma-falsche-richtung` | Verschiebt das Komma in die falsche Richtung (mal 10 nach links, durch 10 nach rechts). | Mal 10 macht die Zahl größer: Das Komma wandert nach rechts. Durch 10 macht sie kleiner: Es wandert nach links. | Du verschiebst das Komma jetzt in die richtige Richtung. |
+| `div-ein-komma-verschoben` | Verschiebt beim Dividieren durch eine Dezimalzahl das Komma nur im Divisor. | Verschiebe das Komma im Dividenden und im Divisor um gleich viele Stellen. Dann bleibt das Ergebnis gleich. | Du verschiebst das Komma jetzt in beiden Zahlen gleich weit. |
+| `div-komma-vergessen` | Setzt beim Dividieren das Komma im Ergebnis nicht oder an der falschen Stelle. | Setze im Ergebnis das Komma, sobald du beim Dividenden das Komma überschreitest. Prüfe mit einem Überschlag. | Du setzt jetzt das Komma im Ergebnis an der richtigen Stelle. |
+| `endnull-nicht-ergaenzt` | Ergänzt beim Subtrahieren keine Endnullen und schreibt die Ziffern der unteren Zahl einfach ab (5 − 2,35 = 3,35). | Ergänze oben Endnullen, bis beide Zahlen gleich viele Stellen nach dem Komma haben. Dann ziehe Stelle für Stelle ab. | Du ergänzt jetzt Endnullen, bevor du abziehst. |
+| `div-macht-kleiner` | Meint, Dividieren macht immer kleiner, auch beim Teilen durch eine Zahl kleiner als 1. | Überlege, wie oft der Divisor in die Zahl passt. 0,5 passt in 3 sechsmal hinein. | Du weißt jetzt: Teilen durch eine Zahl unter 1 macht größer. |
+| `periode-abgebrochen` | Bricht eine periodische Dezimalzahl ab und schreibt sie ohne Periode (2⁄3 als 0,6 oder 0,66). | Rechne weiter: Kommt derselbe Rest wieder, wiederholen sich die Ziffern ohne Ende. Dann setzt du den Strich. | Du erkennst jetzt endlos wiederholte Ziffern und schreibst sie als Periode. |
+| `oberflaeche-drei-flaechen` | Addiert beim Oberflächeninhalt nur drei Flächen statt sechs (vergisst die gegenüberliegenden Flächen). | Ein Quader hat sechs Flächen. Je zwei liegen sich gegenüber und sind gleich groß. Hast du jede Fläche zweimal genommen? | Du nimmst beim Oberflächeninhalt jetzt alle sechs Flächen mit. |
+| `volumen-oberflaeche-verwechselt` | Verwechselt Volumen und Oberflächeninhalt: berechnet das eine, wenn das andere gefragt ist. | Das Volumen sagt, wie viel hineinpasst. Der Oberflächeninhalt sagt, wie groß alle Flächen außen zusammen sind. Was ist gefragt? | Du hältst Volumen und Oberflächeninhalt jetzt auseinander. |
+| `einheit-art` | Wählt eine Einheit der falschen Art: cm² für ein Volumen, cm³ oder cm für eine Fläche. | Eine Länge misst du in cm, eine Fläche in cm², ein Volumen in cm³ oder in Litern. Welche Einheit passt hier? | Du nimmst jetzt cm² für Flächen und cm³ für Volumen. |
+| `einheit-verlangt` | Gibt das richtige Ergebnis in einer anderen Einheit an als verlangt. | Der Wert stimmt. Lies noch einmal, in welcher Einheit das Ergebnis stehen soll. | Du gibst das Ergebnis jetzt in der verlangten Einheit an. |
+| `volumen-kanten-addiert` | Addiert beim Volumen die drei Kantenlängen, statt sie zu multiplizieren. | Beim Volumen nimmst du mal: Länge mal Breite mal Höhe. | Du nimmst die drei Kanten beim Volumen jetzt mal. |
+| `einheiten-nicht-angeglichen` | Rechnet mit Größen in verschiedenen Einheiten, ohne sie vorher umzuwandeln (cm mal dm, min und h, g und kg). | Schau auf die Einheiten. Wandle zuerst alles in dieselbe Einheit um. | Du bringst jetzt alles auf dieselbe Einheit, bevor du rechnest. |
+| `klebeflaeche-mitgezaehlt` | Zählt bei zusammengesetzten Körpern die Flächen mit, an denen die Teile aneinanderstoßen. | Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teile sich berühren, ist keine Oberfläche. | Du zählst beim Oberflächeninhalt jetzt nur die Flächen außen. |
+| `liter-nicht-dm3` | Weiß nicht, dass 1 Liter 1 dm³ ist, oder setzt 1 Liter mit 1 cm³ oder 1 m³ gleich. | 1 Liter ist 1 dm³: ein Würfel mit 10 cm Kante. 1 Milliliter ist 1 cm³. | Du weißt jetzt: 1 Liter ist 1 dm³. |
+| `deckel-mitgerechnet` | Rechnet bei einem offenen Körper (ohne Deckel) alle sechs Flächen. | Lies noch einmal: Welche Fläche fehlt? Sie gehört nicht dazu. | Du lässt die offene Fläche jetzt weg. |
+| `volumen-waechst-wie-kante` | Meint, bei doppelter Kantenlänge verdoppeln sich auch Volumen und Oberflächeninhalt. | Probiere es an einem Würfel mit 1 cm und mit 2 cm Kante aus. Zähle die kleinen Würfel im großen. | Du weißt jetzt: Doppelte Kanten geben das achtfache Volumen. |
+| `je-mehr-proportional` | Hält jede Zuordnung „je mehr, desto mehr“ für proportional (auch mit Grundgebühr, Rabatt oder Alter und Größe). | Prüfe mit Zahlen: Gehört zum Doppelten genau das Doppelte? Nur dann ist die Zuordnung proportional. | Du prüfst jetzt: Gehört zum Doppelten wirklich das Doppelte? |
+| `prop-addiert` | Ergänzt eine proportionale Tabelle durch Addieren derselben Zahl statt durch Vervielfachen (2 → 5, also 4 → 7). | Wird der erste Wert doppelt so groß, wird auch der zweite doppelt so groß. Rechne mal, nicht plus. | Du rechnest in der Tabelle jetzt oben und unten mal dieselbe Zahl. |
+| `dreisatz-falsch-herum` | Rechnet im Dreisatz falsch herum: multipliziert, wo dividiert werden muss, oder umgekehrt. | Erst auf 1 zurück: Dafür teilst du. Dann auf den gesuchten Wert hoch: Dafür nimmst du mal. | Du teilst im Dreisatz jetzt zuerst und nimmst dann mal. |
+| `dreisatz-zwischenwert` | Gibt den Wert für 1 (den Zwischenschritt) als Ergebnis an. | Das ist erst der Wert für 1. Lies noch einmal, für wie viele gefragt ist, und rechne die dritte Zeile. | Du rechnest im Dreisatz jetzt bis zur dritten Zeile. |
+| `schaubild-achsen-vertauscht` | Vertauscht im Schaubild die beiden Achsen: liest den Wert an der falschen Achse ab oder trägt Punkte vertauscht ein. | Der erste Wert steht an der Achse nach rechts, der zugeordnete Wert an der Achse nach oben. | Du liest im Schaubild jetzt an der richtigen Achse ab. |
+| `achse-ungleichmaessig` | Teilt eine Achse ungleichmäßig ein oder trägt die Tabellenwerte in gleichen Abständen an die Achse. | An einer Achse ist jeder Schritt gleich viel wert. Zähle in gleichen Schritten: 0, 2, 4, 6. | Du teilst eine Achse jetzt in gleich große Schritte ein. |
+| `einteilung-uebersehen` | Beachtet die Einteilung der Achse nicht und zählt jedes Kästchen als 1. | Lies die Zahlen an der Achse: Wie viel ist ein Kästchen wert? | Du schaust jetzt zuerst nach: Wie viel ist ein Kästchen wert? |
+| `tabelle-falsche-zeile` | Liest in der Tabelle oder im Schaubild den Wert einer benachbarten Spalte oder Stelle ab. | Fahre mit dem Finger von dem gegebenen Wert genau nach unten oder nach oben. | Du liest in der Tabelle jetzt genau in der richtigen Spalte ab. |
+| `grundgebuehr-uebersehen` | Übersieht einen festen Betrag (Grundgebühr) und rechnet, als wäre die Zuordnung proportional. | Im Preis steckt ein fester Betrag, der nicht mitwächst. Rechne ihn getrennt. | Du achtest jetzt auf feste Beträge wie eine Grundgebühr. |
+| `anti-proportional-gerechnet` | Rechnet eine antiproportionale Zuordnung proportional (mehr Pumpen brauchen angeblich mehr Zeit). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Pumpen brauchen weniger Zeit. | Du erkennst jetzt: Mehr Helfer brauchen weniger Zeit. |
+| `prop-antiproportional-gerechnet` | Rechnet eine proportionale Zuordnung antiproportional (mehr Ware kostet angeblich weniger). | Überlege zuerst: Wird der zweite Wert größer oder kleiner? Mehr Ware kostet mehr. | Du prüfst jetzt zuerst: Wird der zweite Wert größer oder kleiner? |
+| `mittelwert-mitte` | Hält den Wert in der Mitte der Liste für den Mittelwert. | Der Mittelwert ist nicht der Wert in der Mitte. Zähle alle Werte zusammen und teile durch ihre Anzahl. | Du rechnest den Mittelwert jetzt aus allen Werten aus. |
+| `mittelwert-falsche-anzahl` | Teilt beim Mittelwert die Summe durch eine falsche Anzahl (einen Wert vergessen oder den neuen Wert nicht mitgezählt). | Zähle, wie viele Werte es sind. Durch genau diese Anzahl teilst du die Summe. | Du teilst jetzt durch die Anzahl aller Werte. |
+| `spannweite-groesster-wert` | Gibt als Spannweite den größten Wert an statt Maximum minus Minimum. | Die Spannweite sagt, wie weit die Werte auseinanderliegen. Rechne größter Wert minus kleinster Wert. | Du rechnest bei der Spannweite jetzt Maximum minus Minimum. |
+| `zentralwert-unsortiert` | Nimmt als Zentralwert den mittleren Wert der ungeordneten Liste. | Ordne die Werte zuerst der Größe nach. Erst dann suchst du den Wert in der Mitte. | Du ordnest die Werte jetzt, bevor du die Mitte suchst. |
+| `haeufigkeit-falsche-gesamtzahl` | Bezieht die relative Häufigkeit auf eine falsche Gesamtzahl (eine andere Anzahl aus der Tabelle oder nur einen Teil der Befragten). | Unten im Bruch steht immer die Gesamtzahl: alle, die gefragt wurden. | Du teilst jetzt durch die richtige Gesamtzahl. |
+| `relativ-absolut-verwechselt` | Vergleicht bei verschieden großen Gruppen die Anzahlen statt der Anteile. | Sind die Gruppen verschieden groß, vergleichst du die Anteile. Rechne für jede Gruppe Anzahl geteilt durch Gesamtzahl. | Du vergleichst jetzt Anteile, nicht nur Anzahlen. |
+| `prozent-als-grad` | Trägt im Kreisdiagramm die Prozentzahl direkt als Winkel ein (25 % als 25°). | Der ganze Kreis hat 360°, nicht 100°. 25 % sind ein Viertel von 360°, also 90°. | Du rechnest Prozent jetzt in Grad um: 1 % sind 3,6°. |
+| `streifen-laenge-als-anteil` | Liest die Länge eines Abschnitts im Streifendiagramm direkt als Prozent ab, auch wenn der Streifen nicht 100 Einheiten lang ist. | Teile die Länge des Abschnitts durch die Länge des ganzen Streifens. Erst dann hast du den Anteil. | Du teilst die Länge im Streifen jetzt durch die ganze Länge. |
+| `stichprobe-einseitig` | Hält eine zu kleine oder einseitige Stichprobe für geeignet (nur Freunde, nur eine Klasse, nur ein Verein). | Frage dich: Haben alle, um die es geht, eine Chance, gefragt zu werden? Wenn nur eine Gruppe gefragt wird, passt die Stichprobe nicht. | Du fragst jetzt nicht nur eine Gruppe, sondern Kinder aus allen Gruppen. |
+| `quartil-zentralwert-mitgezaehlt` | Zählt bei ungerader Anzahl den Zentralwert zu beiden Hälften und bestimmt die Quartile aus zu großen Hälften. | Bei ungerader Anzahl gehört der Zentralwert zu keiner Hälfte. Decke ihn ab und suche dann die Mitte links und die Mitte rechts. | Du lässt den Zentralwert jetzt weg und bildest dann die zwei Hälften. |
+| `quartil-unsortiert` | Bestimmt die Quartile in der ungeordneten Liste. | Schreibe zuerst die Rangliste auf: alle Werte vom kleinsten bis zum größten. Erst dann teilst du in zwei Hälften. | Du ordnest die Werte jetzt, bevor du die Quartile suchst. |
+| `quartile-vertauscht` | Verwechselt das untere mit dem oberen Quartil. | Das untere Quartil gehört zur Hälfte mit den kleinen Werten, das obere zur Hälfte mit den großen Werten. | Du hältst das untere und das obere Quartil jetzt auseinander. |
+| `quartilsabstand-spannweite` | Verwechselt den Quartilsabstand mit der Spannweite (Maximum minus Minimum statt oberes minus unteres Quartil). | Der Quartilsabstand ist oberes Quartil minus unteres Quartil. Im Boxplot ist das die Breite der Box, nicht die ganze Länge. | Du rechnest den Quartilsabstand jetzt mit den zwei Quartilen. |
+| `boxplot-laenge-anzahl` | Schließt im Boxplot von der Länge eines Abschnitts auf die Anzahl der Werte (langes Stück = viele Werte). | In jedem der vier Stücke vom Boxplot liegt etwa ein Viertel der Werte. Ein langes Stück heißt nur: Die Werte liegen dort weit auseinander. | Du weißt jetzt: In jedem Stück vom Boxplot liegen etwa gleich viele Werte. |
+| `boxplot-strich-mittelwert` | Hält den Strich in der Box für den Mittelwert. | Der Strich in der Box ist der Zentralwert: der Wert in der Mitte der Rangliste. Den Mittelwert zeigt ein Boxplot nicht. | Du weißt jetzt: Der Strich in der Box ist der Zentralwert. |
+| `modalwert-haeufigkeit` | Gibt als Modalwert die Häufigkeit an statt des Werts, der am häufigsten vorkommt. | Der Modalwert ist der Wert, der am häufigsten vorkommt. Gefragt ist der Wert selbst, nicht wie oft er vorkommt. | Du nennst beim Modalwert jetzt den Wert selbst und nicht seine Anzahl. |
+| `klasse-grenze` | Ordnet einen Wert an der Klassengrenze der falschen Klasse zu oder zählt ihn doppelt. | Lies die Grenzen der Klassen genau: Jeder Wert gehört in genau eine Klasse. Prüfe die Werte an den Grenzen einzeln. | Du ordnest einen Wert an der Grenze jetzt der richtigen Klasse zu. |
+| `bildsymbol-flaeche` | Lässt sich von Bildsymbolen täuschen, die in Höhe und Breite wachsen: Der Unterschied wirkt viel größer, als die Zahlen sagen. | Ein Bild, das doppelt so hoch und doppelt so breit ist, bedeckt die vierfache Fläche. Vergleiche die Zahlen unter den Bildern. | Du vergleichst bei Bildsymbolen jetzt die Zahlen und nicht die Größe der Bilder. |
+| `diagramm-unpassend` | Wählt eine Diagrammart, die nicht zur Frage passt (Kreisdiagramm für einen Verlauf, Liniendiagramm für Anteile oder für Namen ohne Reihenfolge). | Überlege, was gezeigt werden soll: Anteile an einem Ganzen im Kreisdiagramm, ein Verlauf über die Zeit im Liniendiagramm, ein Vergleich im Säulendiagramm. | Du wählst jetzt das Diagramm passend zur Frage. |
+| `skala-nicht-beachtet` | Vergleicht zwei Diagramme mit verschiedenen Achsen nur nach der Höhe der Säulen oder Linien. | Die beiden Diagramme haben verschiedene Achsen. Lies in jedem Diagramm die Zahl ab und vergleiche dann die Zahlen. | Du liest jetzt bei jedem Diagramm zuerst die Zahlen an der Achse. |
+| `hoehe-schraege-seite` | Rechnet mit der schrägen Seite statt mit der Höhe. | Die Höhe steht senkrecht auf der Grundseite. Im Bild ist sie gestrichelt. Die schräge Seite brauchst du für den Flächeninhalt nicht. | Du nimmst jetzt die Höhe und nicht die schräge Seite. |
+| `halbieren-vergessen` | Teilt im Dreieck oder im Trapez nicht durch 2 (oder verdoppelt beim Rückwärtsrechnen nicht). | Ein Dreieck ist nur halb so groß wie das Parallelogramm mit gleicher Grundseite und Höhe. Teile am Ende durch 2. | Du teilst im Dreieck und im Trapez jetzt am Ende durch 2. |
+| `formel-verwechselt` | Nimmt die Formel einer anderen Figur, zum Beispiel teilt im Parallelogramm durch 2. | Schau, welche Figur es ist. Parallelogramm: A = g · h. Dreieck: A = g · h : 2. Trapez: A = (a + c) · h : 2. | Du nimmst jetzt für jede Figur die passende Formel. |
+| `trapez-nur-eine-seite` | Rechnet im Trapez nur mit einer der beiden parallelen Seiten. | Im Trapez addierst du zuerst die beiden parallelen Seiten a und c. Erst dann rechnest du mal h und durch 2. | Du addierst im Trapez jetzt zuerst beide parallelen Seiten. |
+| `pi-vergessen` | Rechnet beim Kreis ohne π (nur r · r oder nur den Durchmesser). | Beim Kreis gehört π ≈ 3,14 dazu: u = π · d und A = π · r · r. | Du rechnest beim Kreis jetzt mit π. |
+| `teilflaeche-vergessen` | Lässt bei einer zusammengesetzten Figur eine Teilfläche weg. | Nummeriere die Teilflächen. Rechne jede aus und addiere alle. | Du rechnest jetzt jede Teilfläche mit. |
+| `halbkreis-ganz` | Rechnet bei einem Halbkreis oder Viertelkreis mit dem ganzen Kreis. | Ein Halbkreis ist die Hälfte vom Kreis. Teile die Kreisfläche durch 2, beim Viertelkreis durch 4. | Du nimmst beim Halbkreis jetzt die Hälfte vom Kreis. |
+| `term-ungleichartig` | Fasst ungleichartige Glieder zusammen (3x + 2 wird zu 5x). | Zusammenfassen darfst du nur Gleiches: x mit x und Zahlen mit Zahlen. Aus 3x + 2 wird nicht 5x. | Du fasst jetzt nur Gleiches zusammen: x mit x und Zahlen mit Zahlen. |
+| `minusklammer-halb` | Ändert bei einer Minusklammer nur das erste Zeichen in der Klammer. | Steht ein Minus vor der Klammer, dreht sich jedes Zeichen in der Klammer um: aus + wird − und aus − wird +. | Du drehst bei einer Minusklammer jetzt jedes Zeichen in der Klammer um. |
+| `einsetzen-ohne-klammer` | Setzt eine negative Zahl ohne Klammer ein und verliert dabei das Vorzeichen. | Setze eine negative Zahl immer in Klammern ein: 3 · (−4). Bestimme dann zuerst das Vorzeichen des Produkts. | Du setzt eine negative Zahl jetzt mit Klammer ein. |
+| `quadrat-verdoppelt` | Verwechselt x · x = x² mit x + x = 2x. | Plus und mal sind verschieden: x + x sind zwei x, also 2x. x · x ist x². | Du unterscheidest jetzt x + x = 2x und x · x = x². |
+| `term-aneinandergereiht` | Liest 3x als 3 + x oder als Ziffernfolge (für x = 4 wird 3x zu 34). | Zwischen Zahl und Variable steht ein Malpunkt, den man weglassen darf: 3x heißt 3 · x. | Du weißt jetzt: 3x heißt 3 mal x. |
+| `variable-als-gegenstand` | Deutet die Variable als Abkürzung für einen Gegenstand statt als Zahl. | Eine Variable steht für eine Zahl, zum Beispiel für eine Anzahl oder einen Preis. Sie ist keine Abkürzung für ein Ding. | Du weißt jetzt: Eine Variable steht für eine Zahl und nicht für ein Ding. |
+| `term-nicht-fertig` | Gibt einen gleichwertigen Term an, der noch nicht fertig vereinfacht ist. | Dein Term hat den richtigen Wert. Schreibe ihn noch so kurz wie möglich. | Du schreibst einen Term jetzt so kurz wie möglich. |
+| `je-weniger-antiproportional` | Hält jede Zuordnung „je mehr, desto weniger“ für antiproportional (auch die abbrennende Kerze). | Prüfe das Produkt der Wertepaare: Gehört zum Doppelten wirklich die Hälfte? | Du prüfst jetzt das Produkt, bevor du eine Zuordnung antiproportional nennst. |
+| `annahme-unpassend` | Wählt beim Schätzen eine Annahme, die nicht zur Wirklichkeit passt (ein Schritt ist 3 m lang). | Stell dir die Größe vor oder miss sie an dir selbst: Wie lang ist ein Schritt, wie schwer ist ein Apfel? | Du wählst beim Schätzen jetzt eine passende Annahme. |
+| `modell-ungeprueft` | Rechnet mit dem Dreisatz, ohne zu prüfen, ob die Zuordnung proportional oder antiproportional ist. | Frage zuerst: Gehört zum Doppelten das Doppelte, die Hälfte oder keines von beiden? Erst dann rechnest du. | Du prüfst jetzt zuerst die Art der Zuordnung. |
+| `grundwert-prozentwert-vertauscht` | Vertauscht Grundwert und Prozentwert (teilt das Ganze durch den Teil oder nimmt den Teil als 100 %). | Frage zuerst: Was ist das Ganze? Das Ganze gehört zu 100 %, der Teil zum Prozentsatz. | Du fragst jetzt zuerst: Was ist das Ganze? |
+| `prozentsatz-als-prozentwert` | Liest den Prozentsatz als Prozentwert (20 % von 80 € sind angeblich 20 €). | Die Prozentzahl ist ein Anteil. Rechne aus, wie groß dieser Anteil vom Ganzen ist. | Du weißt jetzt: Die Prozentzahl ist ein Anteil und nicht der Teil selbst. |
+| `prozentpunkte-prozent` | Verwechselt Prozent und Prozentpunkte (von 20 % auf 25 % seien 5 % mehr). | Der Unterschied zwischen zwei Prozentsätzen heißt Prozentpunkte. Für Prozent teilst du die Änderung durch den alten Wert. | Du hältst jetzt Prozent und Prozentpunkte auseinander. |
+| `alter-grundwert` | Bezieht die Prozente auf den falschen Wert: rechnet eine Änderung vom neuen statt vom alten Wert aus oder bei zwei Änderungen nacheinander beide vom alten Grundwert (erst plus 20 %, dann minus 20 % ergebe wieder den alten Preis). | Frage bei jeder Änderung: Von welchem Wert gehen die Prozente aus? Eine Änderung bezieht sich auf den Wert davor. Nach der ersten Änderung gibt es ein neues Ganzes. | Du prüfst jetzt bei jeder Änderung, von welchem Wert die Prozente ausgehen. |
+| `prozent-dezimal-stelle` | Setzt beim Umwandeln zwischen Prozent und Dezimalzahl das Komma falsch (7 % als 0,7 oder 0,4 als 4 %). | Prozent heißt Hundertstel: Teile die Prozentzahl durch 100. 7 % sind 7 Hundertstel, also 0,07. | Du weißt jetzt: 7 % sind 0,07 und nicht 0,7. |
+| `spielerfehlschluss` | Glaubt, dass nach vielen Nicht-Treffern ein Treffer wahrscheinlicher wird (nach fünfmal keine 6 komme jetzt bestimmt eine 6). | Der Würfel merkt sich frühere Würfe nicht. Die Wahrscheinlichkeit ist bei jedem Wurf wieder gleich. | Du weißt jetzt: Der Würfel merkt sich nichts. Jeder Wurf fängt neu an. |
+| `reihenfolge-ein-ergebnis` | Zählt bei zwei Würfeln oder zwei Münzen (1|6) und (6|1) als ein Ergebnis. | Stell dir einen roten und einen blauen Würfel vor: Rot 1 und Blau 6 ist ein anderes Ergebnis als Rot 6 und Blau 1. | Du zählst jetzt (1|6) und (6|1) als zwei verschiedene Ergebnisse. |
+| `haeufigkeit-gleich-wahrscheinlichkeit` | Setzt die relative Häufigkeit einer Versuchsreihe mit der Wahrscheinlichkeit gleich (7 von 10 Würfen Kopf, also 70 %). | Die relative Häufigkeit ist nur ein Schätzwert. Er wird erst bei sehr vielen Versuchen verlässlich. | Du weißt jetzt: Eine Versuchsreihe liefert nur einen Schätzwert für die Wahrscheinlichkeit. |
+| `guenstig-durch-unguenstig` | Teilt die günstigen durch die ungünstigen statt durch alle möglichen Ergebnisse (2 von 6 als 2⁄4). | In den Nenner gehören alle möglichen Ergebnisse, auch die günstigen. | Du teilst jetzt die günstigen Ergebnisse durch alle möglichen Ergebnisse. |
+| `farben-statt-kugeln` | Zählt die Farben statt der Kugeln (bei 3 Farben habe jede die Wahrscheinlichkeit 1⁄3). | Jede Kugel ist ein mögliches Ergebnis. Zähle alle Kugeln und die Kugeln der gesuchten Farbe. | Du zählst jetzt die Kugeln und nicht die Farben. |
+| `felder-statt-groesse` | Zählt am Glücksrad die Felder, obwohl sie verschieden groß sind. | Ein großes Feld wird öfter getroffen als ein kleines. Vergleiche die Winkel der Felder mit 360°. | Du achtest jetzt am Glücksrad auf die Größe der Felder. |
+| `seite-diagonale-verwechselt` | Verwechselt Eigenschaften der Seiten mit Eigenschaften der Diagonalen (hält im Rechteck die Diagonalen für senkrecht, weil die Seiten senkrecht stehen). | Schau genau hin: Geht es um die Seiten oder um die Diagonalen? Zeichne die Diagonalen ein und prüfe sie. | Du hältst jetzt Seiten und Diagonalen auseinander. |
+| `wenn-dann-umgekehrt` | Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“). | Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel. | Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung. |
+| `viereck-winkelsumme` | Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck). | Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°. | Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°. |
+| `winkel-gegenueber-benachbart` | Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich). | Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°. | Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°. |
+| `drachen-winkelpaar` | Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen). | Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen. | Du findest im Drachenviereck jetzt die zwei gleich großen Winkel. |
+| `mittelpunkt-innenwinkel` | Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel. | Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°. | Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander. |
+| `gl-eine-seite` | Formt nur eine Seite der Gleichung um. | Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen. | Du rechnest jetzt auf beiden Seiten dasselbe. |
+| `gl-gegenoperation` | Wählt auf einer Seite die falsche Gegenrechnung (rechnet + 7, wo − 7 nötig ist, oder · statt :). | Mach rückgängig, was am x steht: Aus + 7 wird − 7, aus · 3 wird : 3. Rechne es auf beiden Seiten. | Du machst jetzt das Gegenteil von dem, was am x steht. |
+| `gl-teilen-statt` | Zieht die Zahl vor dem x ab, statt durch sie zu teilen (3x = 15 wird zu x = 12). | 3x heißt 3 mal x. Das Gegenteil von mal 3 ist geteilt durch 3. | Du teilst jetzt durch die Zahl vor dem x. |
+| `probe-umgeformt` | Macht die Probe mit einer umgeformten Gleichung statt mit der Ausgangsgleichung. | Setze für die Probe in die erste Gleichung ein, so wie sie in der Aufgabe steht. Nur so findest du einen Fehler beim Umformen. | Du machst die Probe jetzt immer mit der ersten Gleichung. |
+| `gl-x-falsch-festgelegt` | Legt nicht oder falsch fest, wofür die Variable steht, und stellt deshalb eine unpassende Gleichung auf. | Schreib zuerst auf: x steht für … Was ist in der Frage gesucht? | Du schreibst jetzt zuerst auf, wofür x steht. |
+| `gl-keine-loesung-null` | Verwechselt „keine Lösung“ mit der Lösung x = 0. | x = 0 ist eine Lösung: Setze 0 ein, dann stimmt die Gleichung. Keine Lösung heißt: Für keine Zahl stimmt die Gleichung. | Du weißt jetzt: x = 0 ist eine Lösung, keine Lösung heißt etwas anderes. |
+| `gl-seitenwert-statt-x` | Gibt den Wert einer Seite der Gleichung statt der Lösung für x an. | Gesucht ist die Zahl, die du für x einsetzt. Der Wert der Seiten ist nur die Probe. | Du gibst jetzt die Zahl für x an und nicht den Wert einer Seite. |
+| `grenzen-mitgezaehlt` | Zählt beim Abzählen eine Grenze mit oder lässt eine Zahl aus und liegt deshalb um 1 daneben. | Schreibe die erste und die letzte Zahl auf, die dazugehört. Zähle dann. | Du zählst jetzt genau ab, welche Zahlen dazugehören. |
+| `angaben-vertauscht` | Vertauscht zwei Angaben der Aufgabe (zum Beispiel den festen Betrag und den Preis je Stück). | Lies noch einmal: Welche Zahl gehört zu welcher Angabe? | Du ordnest jetzt jede Zahl der richtigen Angabe zu. |
+| `vorzahlen-multipliziert` | Multipliziert beim Zusammenfassen die Vorzahlen, statt sie zu addieren (2x + 3x wird zu 6x). | Beim Zusammenfassen addierst du die Vorzahlen: 2x + 3x = (2 + 3) · x. | Du addierst beim Zusammenfassen jetzt die Vorzahlen. |
+| `ergebnis-nicht-gerundet` | Rechnet richtig, rundet das Ergebnis aber nicht wie verlangt. | Du hast richtig gerechnet. Runde das Ergebnis jetzt noch so, wie es die Aufgabe verlangt. | Du rundest dein Ergebnis jetzt so, wie es die Aufgabe verlangt. |
+| `term-nicht-faktorisiert` | Gibt beim Faktorisieren wieder eine Summe an oder multipliziert aus, statt ein Produkt zu schreiben. | Faktorisieren heißt: aus der Summe ein Produkt machen. Am Ende steht eine Klammer mal eine Klammer oder eine Klammer hoch 2. | Du schreibst beim Faktorisieren jetzt ein Produkt und keine Summe. |
+| `binom-mittelglied` | Quadriert bei (a + b)² nur die beiden Glieder und lässt das mittlere Glied 2ab weg. | Schreibe das Quadrat als Produkt: (a + b) · (a + b). Dann siehst du vier Teilprodukte. Zwei davon sind ab. | Du denkst beim Quadrat einer Summe jetzt an das mittlere Glied 2ab. |
+| `binom-mittelglied-halb` | Schreibt bei einer binomischen Formel das mittlere Glied nur einmal (ab statt 2ab) oder rechnet es falsch aus. | Das mittlere Glied kommt zweimal vor: a · b und b · a. Zusammen sind das 2ab. | Du nimmst das mittlere Glied jetzt doppelt: 2ab. |
+| `binom-vorzeichen` | Setzt bei der zweiten oder dritten binomischen Formel ein falsches Vorzeichen (schreibt − b² bei (a − b)² oder + b² bei (a + b) · (a − b)). | Prüfe die Vorzeichen: (a − b)² = a² − 2ab + b². Und (a + b) · (a − b) = a² − b². | Du setzt bei den binomischen Formeln jetzt die richtigen Vorzeichen. |
+| `binom-vorzahl-quadrat` | Quadriert bei (3x)² nur die Variable und nicht die Vorzahl. | Die Klammer wird als Ganzes quadriert: (3x)² = 3x · 3x = 9x². | Du quadrierst jetzt auch die Zahl vor der Variable: (3x)² = 9x². |
+| `binom-formel-verwechselt` | Wendet eine unpassende binomische Formel an oder hält einen Term für ein Binom, der keines ist. | Zähle die Glieder: Drei Glieder passen zur ersten oder zweiten Formel, eine Differenz von zwei Quadraten zur dritten. | Du erkennst jetzt, welche binomische Formel passt. |
+| `summen-teilprodukt-vergessen` | Multipliziert bei Summe mal Summe nur die ersten und die letzten Glieder miteinander. | Jedes Glied der ersten Klammer wird mit jedem Glied der zweiten Klammer multipliziert. Bei zwei mal zwei Gliedern sind das vier Teilprodukte. | Du multiplizierst jetzt jedes Glied der ersten Klammer mit jedem Glied der zweiten. |
+| `ausklammern-eins-vergessen` | Lässt beim Ausklammern das Glied weg, das ganz im ausgeklammerten Faktor aufgeht (3x + 3 wird zu 3 · x). | Teile jedes Glied durch den Faktor vor der Klammer. Aus 3 : 3 wird 1, und diese 1 bleibt in der Klammer stehen. | Du schreibst beim Ausklammern jetzt die 1 in die Klammer. |
+| `bruchgl-nicht-alle-glieder` | Multipliziert beim Lösen einer Bruchgleichung nur die Brüche und nicht jedes Glied mit dem Hauptnenner. | Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner, auch die Zahlen ohne Bruch. | Du multiplizierst jetzt jedes Glied der Gleichung mit dem Hauptnenner. |
+| `bruchgl-definitionsmenge` | Beachtet nicht, welche Zahlen für x ausgeschlossen sind, oder schließt die falsche Zahl aus. | Der Nenner darf nicht null werden. Setze jeden Nenner gleich null und schließe diese Zahlen aus. | Du prüfst jetzt zuerst, welche Zahl den Nenner zu null macht. |
+| `bruchgl-hauptnenner` | Wählt einen falschen Hauptnenner (addiert die Nenner oder nimmt nur einen davon). | Der Hauptnenner ist das kleinste gemeinsame Vielfache aller Nenner. Jeder Nenner muss in ihm aufgehen. | Du findest jetzt den Hauptnenner einer Bruchgleichung. |
+| `bruchgl-mal-statt-geteilt` | Verwechselt bei einer Gleichung mit x im Nenner Malnehmen und Teilen (macht aus 12 durch x gleich 3 die Lösung 36). | Multipliziere zuerst beide Seiten mit x. Dann steht x nicht mehr im Nenner, und du teilst durch die Zahl vor dem x. | Du weißt jetzt: Steht x im Nenner, teilst du am Ende durch die Zahl vor dem x. |
+| `ungl-nicht-gedreht` | Dreht das Ungleichheitszeichen nicht um, wenn beide Seiten mit einer negativen Zahl multipliziert oder durch sie geteilt werden. | Bei mal oder geteilt mit einer negativen Zahl dreht sich das Zeichen um: Aus < wird >. Prüfe mit einer Zahl aus deiner Lösung. | Du drehst das Zeichen jetzt um, sobald du mit einer negativen Zahl malnimmst oder teilst. |
+| `ungl-zeichen-verwechselt` | Verwechselt die Zeichen < und > oder liest die Zahlengerade in der falschen Richtung. | Die Spitze zeigt immer zur kleineren Zahl. Setze zur Kontrolle eine Zahl aus deiner Lösung ein. | Du liest die Zeichen < und > jetzt richtig herum. |
+| `ungl-grenze-verwechselt` | Achtet nicht darauf, ob die Grenze zur Lösung gehört (verwechselt < mit ≤ oder > mit ≥). | Bei ≤ und ≥ gehört die Grenze dazu, bei < und > nicht. An der Zahlengeraden ist das der volle Punkt oder der leere Kreis. | Du prüfst jetzt bei jeder Ungleichung: Gehört die Grenze selbst dazu? |
+| `formel-gegenoperation` | Wählt beim Umstellen einer Formel die falsche Gegenrechnung (subtrahiert, wo geteilt werden muss, oder teilt in der falschen Reihenfolge). | Behandle die Formel wie eine Gleichung: Mach rückgängig, was an der gesuchten Größe steht, und rechne es auf beiden Seiten. | Du stellst eine Formel jetzt mit der passenden Gegenrechnung um. |
+| `verhaeltnis-vertauscht` | Vertauscht die Reihenfolge in einem Verhältnis (schreibt 3 : 4 statt 4 : 3). | Die Reihenfolge im Text gilt auch im Verhältnis: Was zuerst genannt wird, steht vorn. | Du achtest beim Verhältnis jetzt auf die Reihenfolge. |
+| `verhaeltnis-additiv` | Vergleicht Verhältnisse über Unterschiede statt über Vielfache (hält 2 : 3 und 4 : 5 für gleich). | Gleiche Verhältnisse entstehen, wenn du beide Zahlen mit derselben Zahl multiplizierst: 2 : 3 = 4 : 6. | Du weißt jetzt: Gleiche Verhältnisse entstehen durch Malnehmen, nicht durch Addieren. |
+| `umfang-seite-vergessen` | Lässt beim Umfang eine Seite weg oder zählt eine Seite doppelt. | Fahre den Rand der Figur mit dem Finger ab. Hake jede Seite ab, die du addiert hast. | Du addierst beim Umfang jetzt jede Seite genau einmal. |
+| `hoehe-im-umfang` | Addiert beim Umfang die Höhe mit oder nimmt sie statt der schrägen Seite. | Der Umfang ist der Rand der Figur. Die Höhe liegt innen und gehört nicht zum Rand. | Du lässt die Höhe beim Umfang jetzt weg. |
+| `diagonale-statt-seite` | Rechnet im Drachenviereck oder in der Raute mit den Seiten statt mit den Diagonalen (oder umgekehrt). | Für den Flächeninhalt brauchst du die beiden Diagonalen e und f. Für den Umfang brauchst du die Seiten. | Du nimmst jetzt die Diagonalen für den Flächeninhalt und die Seiten für den Umfang. |
+| `falten-lage-vergessen` | Nimmt den Flächeninhalt vom gefalteten Rechteck als Flächeninhalt der ganzen Figur. | Das gefaltete Papier liegt in zwei Lagen. Die Figur ist doppelt so groß wie das Rechteck. | Du verdoppelst das gefaltete Rechteck jetzt. |
+| `koordinate-statt-laenge` | Nimmt im Koordinatensystem eine Koordinate als Länge, statt den Abstand zwischen zwei Ecken zu bestimmen. | Eine Länge ist der Abstand von zwei Ecken. Zähle die Kästchen dazwischen oder ziehe die Koordinaten voneinander ab. | Du zählst jetzt die Schritte zwischen zwei Ecken. |
+| `fkt-steigung-kehrwert` | Teilt bei der Steigung die Schritte nach rechts durch die Schritte nach oben und erhält den Kehrwert. | Steigung heißt: Schritte nach oben geteilt durch Schritte nach rechts. | Du teilst bei der Steigung jetzt die Schritte nach oben durch die Schritte nach rechts. |
+| `fkt-steigung-vorzeichen` | Übersieht bei einer fallenden Geraden das Minus der Steigung oder setzt es bei einer steigenden Geraden. | Geht es am Steigungsdreieck nach unten, ist die Steigung negativ. Geht es nach oben, ist sie positiv. | Du schreibst bei einer fallenden Geraden jetzt ein Minus vor die Steigung. |
+| `fkt-b-x-achse` | Liest den y-Achsenabschnitt an der x-Achse ab: nimmt die Stelle, an der die Gerade die x-Achse schneidet. | Die Zahl b liest du an der y-Achse ab. Dort schneidet die Gerade die Achse nach oben. | Du liest b jetzt an der y-Achse ab. |
+| `fkt-senkrecht-nur-vorzeichen` | Ändert für die senkrechte Gerade nur das Vorzeichen der Steigung oder bildet nur den Kehrwert. | Für die senkrechte Gerade brauchst du beides: den Kehrwert und das andere Vorzeichen. | Du nimmst für die senkrechte Gerade jetzt den Kehrwert und das andere Vorzeichen. |
+| `fkt-grundgebuehr-vergessen` | Lässt den festen Betrag (Grundgebühr, Startwert) weg und rechnet nur mit der Änderung je Einheit. | Am Anfang ist schon ein fester Wert da. Er kommt als b in die Gleichung. | Du rechnest jetzt den festen Betrag vom Anfang mit ein. |
+| `fkt-steigung-kaestchen` | Bestimmt die Steigung im Schaubild in Kästchen statt in den Einheiten der Achsen. | Lies am Steigungsdreieck die Werte an den Achsen ab. Zähle nicht nur die Kästchen. | Du liest die Steigung jetzt mit den Zahlen an den Achsen ab. |
+| `fkt-xy-vertauscht` | Vertauscht beim Einsetzen in die Funktionsgleichung den x-Wert und den y-Wert. | In P(x|y) steht zuerst der x-Wert. Ihn setzt du für x ein. | Du setzt jetzt die erste Zahl vom Punkt für x ein. |
+| `fkt-m-b-vertauscht` | Verwechselt in y = mx + b die Steigung m mit dem y-Achsenabschnitt b. | Die Zahl vor dem x ist die Steigung m. Die Zahl ohne x ist der y-Achsenabschnitt b. | Du weißt jetzt: Die Zahl vor dem x ist die Steigung. |
+| `fkt-mehrere-werte` | Hält eine Zuordnung für eine Funktion, obwohl zu einem x-Wert mehrere y-Werte gehören, oder lehnt sie ab, weil ein y-Wert mehrfach vorkommt. | Prüfe jeden x-Wert: Gehört zu ihm nur ein y-Wert? Derselbe y-Wert darf mehrfach vorkommen. | Du prüfst bei einer Funktion jetzt jeden x-Wert einzeln. |
+| `fkt-schaubild-als-bild` | Liest das Schaubild wie ein Bild der Situation, zum Beispiel eine fallende Linie als Weg bergab. | Die Linie zeigt, wie sich der Wert an der y-Achse ändert. Sie ist kein Bild vom Weg. | Du liest am Schaubild jetzt zuerst die Größen an den Achsen. |
+| `lgs-nur-eine-variable` | Berechnet bei einem Gleichungssystem nur eine Variable und gibt die zweite nicht oder mit demselben Wert an. | Die Lösung ist ein Zahlenpaar. Setze den ersten Wert in eine Gleichung ein und berechne die zweite Variable. | Du berechnest jetzt beide Zahlen: erst die eine Variable, dann die andere. |
+| `lgs-nur-eine-gleichung` | Gibt ein Zahlenpaar an, das nur eine der beiden Gleichungen erfüllt. | Die Lösung muss zu beiden Gleichungen passen. Mache die Punktprobe in (1) und in (2). | Du prüfst dein Zahlenpaar jetzt in beiden Gleichungen. |
+| `lgs-einsetzen-ohne-klammer` | Setzt einen Term ohne Klammer ein: Die Zahl oder das Minus davor wirkt nur auf das erste Glied. | Setze den Term in Klammern. Die Zahl vor der Klammer gilt für jedes Glied in der Klammer. | Du setzt den Term jetzt in Klammern ein. |
+| `lgs-subtraktion-vorzeichen` | Macht beim Subtrahieren zweier Gleichungen Vorzeichenfehler: zieht nicht jedes Glied ab oder addiert die rechten Seiten. | Ziehe jedes Glied der zweiten Gleichung ab, auch auf der rechten Seite. Minus ein negatives Glied ergibt Plus. | Du ziehst beim Subtrahieren jetzt jedes Glied mit seinem Vorzeichen ab. |
+| `lgs-eine-seite-vervielfacht` | Vervielfacht nur einen Teil einer Gleichung, zum Beispiel nur die linke Seite oder nur ein Glied. | Nimm jedes Glied mal, links und rechts vom Gleichheitszeichen. | Du nimmst beim Vervielfachen jetzt jedes Glied auf beiden Seiten mal. |
+| `lgs-parallel-unendlich` | Verwechselt die Fälle der Lösungsvielfalt: hält parallele Geraden für unendlich viele Lösungen oder aufeinanderliegende Geraden für keine Lösung. | Parallele Geraden treffen sich nie: keine Lösung. Liegen die Geraden aufeinander, ist jeder Punkt eine Lösung. | Du weißt jetzt: Parallele Geraden treffen sich nie, also gibt es keine Lösung. |
+| `lgs-paar-vertauscht` | Vertauscht im Zahlenpaar oder im Schnittpunkt den x-Wert und den y-Wert. | Im Zahlenpaar (x; y) steht zuerst der x-Wert und dann der y-Wert. | Du schreibst im Zahlenpaar jetzt zuerst den x-Wert. |
+| `lgs-gleichsetzen-falsch` | Setzt Terme gleich, die nicht für dieselbe Variable stehen, oder setzt eine ganze Gleichung ein. | Gleichsetzen darfst du nur zwei Terme, die beide für dieselbe Variable stehen, zum Beispiel beide für y. | Du setzt jetzt nur zwei Terme für dieselbe Variable gleich. |
+| `zins-faktor-ohne-eins` | Nimmt den Prozentsatz als Faktor und vergisst die 1 (rechnet bei plus 20 % mit 0,2 statt mit 1,2). | Der alte Wert gehört zu 100 %, also zum Faktor 1. Bei plus 20 % ist der Faktor 1,2, bei minus 20 % ist er 0,8. | Du weißt jetzt: Zum Faktor gehört die 1 für den alten Wert. |
+| `zins-statt-endkapital` | Verwechselt die Zinsen mit dem Kapital am Ende: nennt nur die Zinsen, wenn das neue Guthaben gefragt ist, oder umgekehrt. | Lies die Frage noch einmal: Sind die Zinsen gesucht oder das Kapital mit den Zinsen? | Du prüfst jetzt: Sind die Zinsen gesucht oder das Guthaben mit Zinsen? |
+| `zins-zeit-vergessen` | Rechnet die Zinsen für das ganze Jahr, obwohl das Geld nur einige Monate oder Tage angelegt ist. | Der Zinssatz gilt für ein Jahr. Für einen Teil des Jahres gibt es nur den passenden Teil der Jahreszinsen. | Du achtest jetzt darauf: Der Zinssatz gilt für ein ganzes Jahr. |
+| `zins-monate-ohne-zwoelf` | Multipliziert die Jahreszinsen mit der Zahl der Monate oder Tage, ohne durch 12 oder 360 zu teilen. | 5 Monate sind 5 Zwölftel vom Jahr. Teile die Jahreszinsen erst durch 12 und nimm dann mal 5. | Du teilst die Jahreszinsen jetzt erst durch 12 und rechnest dann mal die Monate. |
+| `zins-tage-365` | Rechnet bei Tageszinsen mit 365 Tagen im Jahr oder mit den Kalendertagen der Monate statt mit dem Bankjahr. | Die Bank rechnet jeden Monat mit 30 Tagen und das Jahr mit 360 Tagen. | Du rechnest bei der Bank jetzt mit 30 Tagen im Monat und 360 Tagen im Jahr. |
+| `zins-zinseszins-linear` | Rechnet Zinseszinsen wie einfache Zinsen: nimmt die Zinsen des ersten Jahres mal die Zahl der Jahre. | Die Zinsen bleiben auf dem Konto und bringen im nächsten Jahr selbst Zinsen. Rechne jedes Jahr mit dem neuen Kapital. | Du rechnest die Zinsen jetzt jedes Jahr vom neuen Guthaben aus. |
+| `konto-abheben-addiert` | Rechnet eine Abhebung als Plus: Das Wort „abheben“ wird nicht in eine Minusrechnung übersetzt. | Abheben heißt: Das Geld geht vom Konto weg. Dafür rechnest du Minus. | Du weißt jetzt: Abheben heißt Minus. |
+| `teiler-vielfache-verwechselt` | Verwechselt Teiler und Vielfache: nennt zum Beispiel 36 als Teiler von 18 oder 3 als Vielfaches von 12. | Ein Teiler ist nie größer als die Zahl. Ein Vielfaches ist nie kleiner als die Zahl. | Du hältst Teiler und Vielfache jetzt auseinander. |
+| `teilbar-regel-verwechselt` | Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme. | Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe. | Du nimmst jetzt für jeden Teiler die passende Regel. |
+| `kgv-produkt` | Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen. | Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf. | Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt. |
+| `eins-ist-primzahl` | Hält 1 für eine Primzahl. | Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler. | Du weißt jetzt: 1 ist keine Primzahl. |
+| `potenz-vorzeichen` | Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis. | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9. | Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus. |
+| `hochzahl-negativ-minus` | Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000). | Eine negative Hochzahl heißt: durch 10 teilen. 10⁻³ = 1 : 1000 = 0,001. Die Zahl bleibt positiv. | Du weißt jetzt: Eine negative Hochzahl bei 10 macht die Zahl klein und nicht negativ. |
+| `wissenschaftlich-vorzahl` | Schreibt in der wissenschaftlichen Schreibweise eine Vorzahl, die nicht zwischen 1 und 10 liegt (32 · 10⁴ statt 3,2 · 10⁵). | Vor der Zehnerpotenz steht genau eine Ziffer vor dem Komma, und sie ist nicht 0. Verschiebe das Komma und passe die Hochzahl an. | Du schreibst vor die Zehnerpotenz jetzt eine Zahl von 1 bis unter 10. |
+| `vorsatz-verwechselt` | Verwechselt die Vorsätze Kilo, Mega, Giga, Milli, Mikro und Nano oder ihre Zehnerpotenzen. | Kilo ist 10³, Mega 10⁶, Giga 10⁹. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹. | Du hältst Kilo, Mega, Milli und Mikro jetzt auseinander. |
+| `wurzel-halbiert` | Teilt die Zahl unter der Wurzel durch 2, statt die Wurzel zu ziehen (√16 = 8). | Die Wurzel ist die Zahl, die mit sich selbst malgenommen die Zahl ergibt. 8 · 8 = 64, aber 4 · 4 = 16. | Du weißt jetzt: Die Wurzel aus 16 ist 4 und nicht die Hälfte 8. |
+| `wurzel-quadriert` | Quadriert die Zahl, statt die Wurzel zu ziehen, oder verwechselt Wurzel und Quadrat. | Wurzelziehen macht das Quadrieren rückgängig. Suche die Zahl, die mit sich selbst malgenommen die Zahl unter der Wurzel ergibt. | Du ziehst jetzt die Wurzel und quadrierst nicht. |
+| `wurzel-komma` | Setzt beim Wurzelziehen aus einer Dezimalzahl das Komma falsch (√0,49 = 0,07, √0,9 = 0,3). | Mache die Probe: 0,07 · 0,07 = 0,0049. Das Ergebnis hat doppelt so viele Nachkommastellen wie die Wurzel. | Du prüfst die Wurzel aus einer Dezimalzahl jetzt mit dem Quadrat. |
+| `wurzel-bruch-halb` | Zieht bei einem Bruch die Wurzel nur aus dem Zähler oder nur aus dem Nenner. | Ziehe die Wurzel aus dem Zähler und aus dem Nenner: √(9⁄16) = 3⁄4, denn 3⁄4 · 3⁄4 = 9⁄16. | Du ziehst die Wurzel jetzt aus Zähler und Nenner. |
+| `wurzel-negativ` | Gibt als Quadratwurzel eine negative Zahl an oder zieht die Wurzel aus einer negativen Zahl (√(−9) = −3). | Die Quadratwurzel ist nie negativ. Aus einer negativen Zahl gibt es keine Quadratwurzel, denn jede Zahl mal sich selbst ist positiv oder 0. | Du weißt jetzt: Die Wurzel ist nie negativ, und aus einer negativen Zahl gibt es keine. |
+| `wurzel-summe` | Zieht die Wurzel aus einer Summe gliedweise oder fasst eine Summe von Wurzeln unter einer Wurzel zusammen (√9 + √16 = √25). | Für Plus gibt es kein Wurzelgesetz: √9 + √16 = 3 + 4 = 7, aber √25 = 5. | Du weißt jetzt: Bei Plus darfst du nicht unter eine Wurzel zusammenziehen. |
+| `wurzel-zwischen-falsch` | Grenzt eine Wurzel mit den Nachbarzahlen des Radikanden oder mit falschen Quadratzahlen ein. | Suche die Quadratzahlen direkt unter und über der Zahl. Die Wurzel liegt zwischen den Wurzeln dieser Quadratzahlen. | Du suchst jetzt die Quadratzahlen rechts und links von der Zahl. |
+| `heron-mittelwert-vergessen` | Nimmt beim Heron-Verfahren die Summe von Länge und Breite statt ihres Mittelwerts. | Die neue Länge liegt zwischen der alten Länge und der alten Breite. Teile ihre Summe durch 2. | Du teilst die Summe von Länge und Breite jetzt durch 2. |
+| `rational-verwechselt` | Hält abbrechende oder periodische Dezimalzahlen oder Wurzeln aus Quadratzahlen für irrational, oder Wurzeln aus anderen Zahlen für rational. | Rational ist jede Zahl, die du als Bruch schreiben kannst. Abbrechende und periodische Dezimalzahlen und √9 = 3 sind rational, √2 ist es nicht. | Du erkennst jetzt: Abbrechende und periodische Zahlen sind rational. |
+| `wurzel-mal-plus` | Addiert beim Multiplizieren oder Dividieren von Wurzeln die Radikanden (√2 · √8 = √10). | Unter der gemeinsamen Wurzel steht dieselbe Rechenart: √2 · √8 = √(2 · 8) = √16 = 4. | Du nimmst unter der Wurzel jetzt mal und rechnest nicht plus. |
+| `wurzel-radikand-addiert` | Addiert beim Zusammenfassen gleicher Wurzeln auch die Radikanden (3√2 + 4√2 = 7√4). | Fasse Wurzeln wie gleiche Gegenstände zusammen: 3 Wurzeln aus 2 und 4 Wurzeln aus 2 sind 7 Wurzeln aus 2. | Du lässt beim Zusammenfassen die Zahl unter der Wurzel jetzt gleich. |
+| `wurzel-teilweise-quadrat` | Schreibt beim teilweisen Wurzelziehen die Quadratzahl selbst vor die Wurzel (√50 = 25√2). | Vor die Wurzel kommt die Wurzel der Quadratzahl: √50 = √(25 · 2) = √25 · √2 = 5√2. | Du ziehst beim teilweisen Wurzelziehen jetzt die Wurzel aus der Quadratzahl. |
+| `kubikwurzel-geteilt` | Teilt die Zahl durch 3, statt die Kubikwurzel zu ziehen (∛27 = 9). | Die Kubikwurzel ist die Zahl, die dreimal mit sich selbst malgenommen die Zahl ergibt: 3 · 3 · 3 = 27. | Du weißt jetzt: Die Kubikwurzel aus 27 ist 3 und nicht 27 : 3. |
+| `wurzelexponent-ignoriert` | Übersieht den Wurzelexponenten und zieht die Quadratwurzel oder verwechselt die Hochzahl (⁴√16 = 4). | Die kleine Zahl vor dem Wurzelzeichen sagt, wie oft die Lösung als Faktor vorkommt: ⁴√16 = 2, denn 2 · 2 · 2 · 2 = 16. | Du achtest jetzt auf die kleine Zahl vor dem Wurzelzeichen. |
+| `wurzel-nicht-fertig` | Zieht beim teilweisen Wurzelziehen nur eine kleine Quadratzahl heraus und hört zu früh auf (√72 = 2√18). | Suche die größte Quadratzahl, die in der Zahl steckt: 72 = 36 · 2, also √72 = 6√2. Unter der Wurzel darf keine Quadratzahl mehr stecken. | Du suchst jetzt die größte Quadratzahl als Faktor. |
+| `wurzel-teilweise-rest` | Teilt beim teilweisen Wurzelziehen durch die Wurzel statt durch die Quadratzahl (√20 = 2√10). | Zerlege in Quadratzahl mal Rest: 20 = 4 · 5. Die Wurzel aus 4 kommt vor die Wurzel, die 5 bleibt darunter: √20 = 2√5. | Du teilst beim Zerlegen jetzt durch die Quadratzahl. |
+| `verhaeltnis-als-anteil` | Liest ein Verhältnis als Anteil: Aus „2 Jungen auf 3 Mädchen“ wird der Anteil 3⁄2 oder 2⁄3 statt 3⁄5. | Ein Verhältnis vergleicht zwei Gruppen. Für den Anteil brauchst du das Ganze: Zähle beide Gruppen zusammen. | Du weißt jetzt: Beim Verhältnis 2 : 3 sind es zusammen 5 Teile. |
+| `quad-loesung-vergessen` | Gibt bei einer quadratischen Gleichung nur eine von zwei Lösungen an, meist nur die positive (x² = 25, also x = 5). | Eine quadratische Gleichung kann zwei Lösungen haben. Auch die Gegenzahl ergibt quadriert dieselbe Zahl: (−5)² = 25. | Du denkst jetzt an beide Lösungen einer quadratischen Gleichung. |
+| `quad-loesung-vorzeichen` | Gibt die Lösungen mit vertauschtem Vorzeichen an, zum Beispiel liest aus (x − 3) · (x + 5) = 0 die Lösungen −3 und 5. | Prüfe die Vorzeichen mit der Probe: Setze jede Lösung in die Gleichung ein. Die Klammer (x − 3) wird für x = 3 zu 0. | Du achtest jetzt auf die Vorzeichen der beiden Lösungen. |
+| `quad-negativ-geloest` | Gibt für x² = a mit negativem a eine Lösung an, zum Beispiel x = −3 für x² = −9. | Ein Quadrat ist nie negativ: Auch (−3)² ist 9. Steht rechts eine negative Zahl, gibt es keine Lösung. | Du weißt jetzt: Ein Quadrat ist nie negativ. |
+| `quad-durch-x-geteilt` | Teilt eine Gleichung wie x² = 5x durch x und verliert so die Lösung 0. | Teile nicht durch x, denn x kann 0 sein. Bringe alles auf eine Seite und klammere x aus. | Du klammerst x jetzt aus und teilst nicht mehr durch x. |
+| `nullprodukt-nicht-null` | Wendet den Satz vom Nullprodukt an, obwohl auf der anderen Seite nicht 0 steht, oder setzt nur einen Faktor gleich 0. | Der Satz vom Nullprodukt gilt nur, wenn auf der anderen Seite 0 steht. Dann wird jeder Faktor einzeln gleich 0 gesetzt. | Du nutzt den Satz vom Nullprodukt jetzt nur bei einer 0 auf der anderen Seite. |
+| `quad-ergaenzung-falsch` | Ergänzt mit der Zahl vor x oder ihrem Quadrat statt mit dem Quadrat der Hälfte (x² + 6x mit 6 oder 36 statt 9). | Die quadratische Ergänzung ist das Quadrat der halben Zahl vor x: Die Hälfte von 6 ist 3, und 3² ist 9. | Du halbierst jetzt die Zahl vor x und quadrierst sie dann. |
+| `quad-ergaenzung-einseitig` | Addiert die quadratische Ergänzung nur auf einer Seite der Gleichung. | Was du links ergänzt, musst du auch rechts addieren. Sonst ändert sich die Gleichung. | Du ergänzt jetzt auf beiden Seiten der Gleichung dieselbe Zahl. |
+| `pq-vorzeichen` | Liest p oder q ohne Vorzeichen ab oder rechnet in der Lösungsformel mit +p⁄2 statt −p⁄2. | Das Vorzeichen gehört zur Zahl: Bei x² − 6x + 8 = 0 ist p = −6. Die Formel beginnt mit −p⁄2, hier also mit 3. | Du liest p und q jetzt mit ihren Vorzeichen ab. |
+| `pq-nicht-normalform` | Setzt in die Lösungsformel ein, ohne die Gleichung vorher in die Normalform zu bringen (durch die Zahl vor x² teilen, rechts 0). | Die Lösungsformel gilt nur für die Normalform x² + px + q = 0. Teile zuerst jedes Glied durch die Zahl vor x². | Du bringst die Gleichung jetzt zuerst in die Normalform. |
+| `pq-halbieren-vergessen` | Rechnet in der Lösungsformel mit p statt mit p⁄2. | In der Lösungsformel steht die Hälfte von p: vorne −p⁄2 und unter der Wurzel (p⁄2)². | Du halbierst p jetzt in der Lösungsformel. |
+| `pq-q-addiert` | Addiert q unter der Wurzel, statt es abzuziehen, oder übersieht ein negatives q. | Unter der Wurzel steht (p⁄2)² − q. Ist q negativ, ziehst du eine negative Zahl ab. Das ist dasselbe wie Addieren. | Du ziehst q unter der Wurzel jetzt ab. |
+| `diskriminante-anzahl` | Schließt von der Diskriminante falsch auf die Anzahl der Lösungen, zum Beispiel „0 heißt keine Lösung“. | Ist die Zahl unter der Wurzel positiv, gibt es zwei Lösungen. Bei 0 gibt es genau eine, bei einer negativen Zahl keine. | Du liest die Anzahl der Lösungen jetzt an der Zahl unter der Wurzel ab. |
+| `vieta-vorzeichen` | Setzt beim Satz von Vieta die Summe der Lösungen gleich p statt gleich −p. | Die Summe der Lösungen ist −p. Bei x² − 7x + 12 = 0 ist p = −7, die Summe ist also 7. | Du weißt jetzt: Die Summe der Lösungen ist −p. |
+| `vieta-verwechselt` | Verwechselt beim Satz von Vieta Summe und Produkt der Lösungen. | Die Summe der Lösungen gehört zur Zahl vor x, das Produkt zur Zahl ohne x. | Du hältst Summe und Produkt beim Satz von Vieta jetzt auseinander. |
+| `wurzelgl-probe-fehlt` | Nennt bei einer Wurzelgleichung eine Scheinlösung als Lösung, weil die Probe fehlt. | Beim Quadrieren können Zahlen dazukommen, die die Gleichung gar nicht lösen. Setze jede Zahl in die Ausgangsgleichung ein. | Du machst bei Wurzelgleichungen jetzt immer die Probe. |
+| `wurzelgl-eine-seite` | Quadriert nur eine Seite der Wurzelgleichung oder lässt nur das Wurzelzeichen weg. | Quadriere beide Seiten. Aus √x = 5 wird x = 25, denn 5² = 25. | Du quadrierst jetzt beide Seiten der Gleichung. |
+| `sach-negative-loesung` | Nennt in einer Sachaufgabe eine Lösung, die nicht zur Situation passt, zum Beispiel eine negative Länge. | Lies die Frage noch einmal: Eine Länge, eine Anzahl oder ein Alter ist nie negativ. | Du prüfst jetzt jede Lösung an der Frage der Aufgabe. |
+| `aehnlich-addiert` | Vergrößert, indem zu jeder Länge dieselbe Zahl addiert wird, statt jede Länge mit dem Faktor malzunehmen. | Beim Vergrößern wird jede Länge malgenommen. Aus 2 und 4 werden mit dem Faktor 2 die Längen 4 und 8, nicht 4 und 6. | Du nimmst beim Vergrößern jede Länge mal. |
+| `flaeche-faktor-k` | Nimmt an, der Flächeninhalt wachse mit demselben Faktor k wie die Längen, statt mit k · k. | Länge und Breite werden beide mit k malgenommen. Der Flächeninhalt wird deshalb k · k-mal so groß, beim Faktor 2 also viermal so groß. | Du weißt jetzt: Beim Faktor 2 wird die Fläche viermal so groß. |
+| `faktor-kehrwert` | Vertauscht Originalfigur und Bildfigur: rechnet mit k statt mit 1⁄k oder nimmt mal, wo geteilt werden muss. | Der Faktor k führt von der Originalfigur zur Bildfigur. Rechnest du von der Bildfigur zurück, teilst du durch k. | Du achtest jetzt auf die Richtung vom Original zum Bild. |
+| `winkel-mitvergroessert` | Meint, beim Vergrößern würden auch die Winkel größer, und nimmt Winkel mit dem Faktor mal. | Beim Vergrößern ändern sich nur die Längen. Die Winkel bleiben gleich groß, sonst ändert sich die Form. | Du weißt jetzt: Beim Vergrößern bleiben die Winkel gleich. |
+| `aehnlich-gleiche-form` | Hält zwei Figuren derselben Art für ähnlich, ohne die Seitenverhältnisse zu prüfen („alle Rechtecke sind ähnlich“). | Zwei Rechtecke sind nur ähnlich, wenn beide Seiten mit demselben Faktor malgenommen sind. Prüfe die Verhältnisse der Seiten. | Du prüfst jetzt die Seitenverhältnisse und nicht nur die Form. |
+| `strahlensatz-abschnitt` | Nimmt bei den Parallelen den Abschnitt zwischen den Parallelen statt der ganzen Strecke ab dem Scheitel S. | Die Parallelen gehören zu den ganzen Strecken ab S. Rechne mit SA und SB, nicht mit dem Stück AB dazwischen. | Du nimmst bei den Parallelen jetzt die ganze Strecke ab S. |
+| `strahlensatz-ohne-parallele` | Rechnet mit gleichen Verhältnissen, obwohl die beiden Geraden nicht parallel sind. | Gleiche Verhältnisse gibt es nur, wenn die beiden Geraden parallel sind. Prüfe das zuerst an den Pfeilen oder den Winkeln. | Du prüfst jetzt zuerst die Parallelen. |
+| `ecken-falsch-zugeordnet` | Ordnet bei ähnlichen Figuren die Ecken oder Seiten falsch einander zu, meist nach der Lage im Bild statt nach den Winkeln. | Entsprechende Ecken haben gleich große Winkel. Suche zuerst die gleichen Winkel, dann weißt du, welche Seiten zusammengehören. | Du ordnest die Ecken jetzt nach gleichen Winkeln zu. |
+| `pyth-wurzel-einzeln` | Zieht die Wurzel aus jedem Summanden einzeln und rechnet √(a² + b²) = a + b, addiert also nur die Seiten. | Die Wurzel aus einer Summe ist nicht die Summe der Wurzeln. Addiere zuerst die beiden Quadrate und ziehe dann die Wurzel. | Du addierst jetzt erst die Quadrate und ziehst dann die Wurzel. |
+| `pyth-hypotenuse-falsch` | Erkennt die Hypotenuse nicht: hält immer die Seite c oder die unten liegende Seite dafür, statt die Seite gegenüber vom rechten Winkel. | Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse, sie ist immer die längste Seite. | Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel. |
+| `pyth-kathete-addiert` | Addiert die Quadrate auch dann, wenn eine Kathete gesucht ist, statt das Kathetenquadrat vom Hypotenusenquadrat abzuziehen. | Hier ist eine Kathete gesucht. Sie ist kürzer als die Hypotenuse: Ziehe das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse ab. | Du ziehst bei einer gesuchten Kathete jetzt die Quadrate voneinander ab. |
+| `pyth-verdoppelt` | Verdoppelt die Seitenlänge, statt sie zu quadrieren (5² = 10). | Quadrieren heißt: die Zahl mit sich selbst malnehmen. 5² ist 5 · 5 = 25, nicht 2 · 5. | Du nimmst beim Quadrieren die Zahl jetzt mit sich selbst mal. |
+| `pyth-wurzel-vergessen` | Gibt das Quadrat der Seite an und zieht am Ende die Wurzel nicht (nennt c² statt c). | Du hast das Quadrat der Seite berechnet. Ziehe noch die Wurzel, dann hast du die Seitenlänge. | Du ziehst am Ende jetzt noch die Wurzel. |
+| `pyth-ohne-rechten-winkel` | Wendet den Satz des Pythagoras in einem Dreieck ohne rechten Winkel an. | Der Satz des Pythagoras gilt nur im rechtwinkligen Dreieck. Prüfe zuerst, ob es einen rechten Winkel gibt. | Du prüfst jetzt zuerst den rechten Winkel. |
+| `pyth-ganze-grundseite` | Rechnet bei der Höhe im gleichschenkligen Dreieck oder bei der Pyramide mit der ganzen statt der halben Grundseite. | Die Höhe teilt die Grundseite in zwei gleiche Hälften. Im Hilfsdreieck ist eine Kathete nur die halbe Grundseite. | Du rechnest bei der Höhe jetzt mit der halben Grundseite. |
+| `pyth-flaechendiagonale` | Hält die Flächendiagonale für die Raumdiagonale oder rechnet für die Raumdiagonale nur mit zwei der drei Kanten. | Die Raumdiagonale geht quer durch den Körper. Berechne zuerst die Diagonale der Grundfläche und rechne dann mit der Höhe weiter. | Du rechnest für die Raumdiagonale jetzt zwei Schritte. |
+| `pyth-koord-addiert` | Addiert im Koordinatensystem die Koordinaten oder nimmt die Koordinaten selbst als Katheten, statt die Unterschiede zu bilden. | Die Katheten des Hilfsdreiecks sind die Unterschiede: x-Wert minus x-Wert und y-Wert minus y-Wert. | Du nimmst jetzt die Unterschiede der Koordinaten. |
+| `pyth-satz-umkehrung` | Verwechselt den Satz des Pythagoras mit seiner Umkehrung: schließt vom rechten Winkel auf die Gleichung, wo von der Gleichung auf den rechten Winkel geschlossen werden muss, oder setzt den rechten Winkel schon voraus. | Der Satz geht vom rechten Winkel zur Gleichung a² + b² = c². Die Umkehrung geht den anderen Weg: von der Gleichung zum rechten Winkel. | Du unterscheidest jetzt den Satz und seine Umkehrung. |
+| `par-scheitel-vorzeichen` | Liest aus der Scheitelform den x-Wert des Scheitels mit falschem Vorzeichen ab: Aus y = (x + 3)² wird S(3|0) statt S(−3|0), oder schreibt zu S(2|1) die Gleichung y = (x + 2)² + 1. | In der Klammer steht x minus d. Steht dort ein Minus, liegt der Scheitel rechts, steht dort ein Plus, liegt er links: (x + 3)² = (x − (−3))², also d = −3. | Du achtest jetzt auf das Vorzeichen in der Klammer: (x − 3)² gehört zu d = 3. |
+| `par-d-e-vertauscht` | Vertauscht in der Scheitelform die beiden Koordinaten des Scheitels: nimmt die Zahl in der Klammer als y-Wert und die Zahl dahinter als x-Wert. | Die Zahl in der Klammer verschiebt nach links oder rechts, sie gehört zum x-Wert. Die Zahl hinter der Klammer verschiebt nach oben oder unten, sie ist der y-Wert. | Du weißt jetzt: Die Zahl in der Klammer ist der x-Wert des Scheitels. |
+| `par-a-breiter` | Verwechselt gestreckt und gestaucht: hält die Parabel zu y = 2x² für weiter als die Normalparabel und die zu y = 0,5x² für enger. | Bei y = 2x² sind alle y-Werte doppelt so groß wie bei der Normalparabel. Die Parabel steigt schneller und wird dadurch enger. | Du weißt jetzt: Ein großes a macht die Parabel enger. |
+| `par-minus-quadrat` | Rechnet −x² wie (−x)²: Bei y = −x² und x = −3 kommt +9 statt −9 heraus. | Ohne Klammer gehört das Quadrat nur zu x: −x² heißt minus (x²). Rechne zuerst x², dann setze das Minus davor. | Du rechnest jetzt zuerst x² und setzt dann das Minus davor. |
+| `par-ergaenzung-abziehen` | Ergänzt bei der quadratischen Ergänzung (p : 2)², zieht es aber nicht wieder ab und verändert so die Funktion. | Was du ergänzt, musst du gleich wieder abziehen. Sonst ist es eine andere Parabel: x² − 6x + 5 = x² − 6x + 9 − 9 + 5. | Du ziehst die Ergänzung jetzt gleich wieder ab. |
+| `par-q-scheitel` | Hält in der Normalform y = x² + px + q die Zahl q für den y-Wert des Scheitels oder −p für seinen x-Wert. | q ist der Schnittpunkt mit der y-Achse, nicht der Scheitel. Den Scheitel findest du mit der quadratischen Ergänzung: d = −p : 2. | Du bestimmst den Scheitel jetzt mit der Scheitelform. |
+| `par-nullstelle-y` | Sucht die Nullstellen auf der y-Achse oder nennt den Schnittpunkt mit der y-Achse (x = 0) als Nullstelle. | An einer Nullstelle ist y = 0. Die Parabel trifft dort die x-Achse, die waagrechte Achse. | Du suchst die Nullstellen jetzt auf der x-Achse. |
+| `par-schnitt-nur-x` | Gibt beim Schnittpunkt nur die x-Werte an, die beim Gleichsetzen herauskommen, oder nimmt den x-Wert auch als y-Wert. | Beim Gleichsetzen bekommst du nur x. Setze x in eine der beiden Gleichungen ein, dann hast du auch y. | Du gibst beim Schnittpunkt jetzt beide Koordinaten an. |
+| `par-schnitt-einer` | Gibt von zwei Schnittpunkten nur einen an, meist den, der im Bild zu sehen ist oder bei dem x positiv ist. | Eine quadratische Gleichung hat oft zwei Lösungen. Zu jeder Lösung gehört ein Schnittpunkt. | Du suchst jetzt alle Schnittpunkte. |
+| `par-spitze` | Zeichnet die Parabel mit einer Spitze im Scheitel wie ein V, also mit geraden Strecken statt eines Bogens. | Eine Parabel ist rund. Rechne mehrere Punkte aus, auch x = 2 und x = 3: Der Abstand nach oben wächst immer schneller (1, 4, 9). | Du zeichnest die Parabel jetzt als runden Bogen. |
+| `kreis-quadrat-doppelt` | Verdoppelt den Radius, statt ihn zu quadrieren (r² als 2 · r). | r² heißt r · r. Bei r = 5 cm ist r² = 25 cm², nicht 10 cm. | Du rechnest bei r² jetzt den Radius mal sich selbst. |
+| `kreis-pi-quadriert` | Quadriert das ganze Produkt π · r, statt nur den Radius zu quadrieren. | In A = π · r² steht die Hochzahl nur am Radius. Rechne zuerst r · r und nimm dann mit π mal. | Du quadrierst jetzt nur den Radius und nicht π. |
+| `kreis-anteil-vergessen` | Rechnet beim Kreisbogen oder Kreisausschnitt den ganzen Umfang oder die ganze Kreisfläche und lässt den Anteil weg. | Ein Kreisausschnitt ist nur ein Teil vom Kreis. Nimm den ganzen Kreis mit dem Anteil mal: Winkel durch 360°. | Du nimmst beim Kreisausschnitt jetzt nur den Anteil vom Kreis. |
+| `kreis-anteil-180` | Teilt den Mittelpunktswinkel durch 180° statt durch 360°. | Der ganze Kreis hat 360°. Der Anteil ist deshalb der Winkel durch 360°. | Du teilst den Winkel jetzt durch 360°. |
+| `kreis-radien-vergessen` | Nennt beim Umfang eines Kreisausschnitts nur die Bogenlänge und vergisst die beiden Radien. | Fahre den Rand mit dem Finger nach: Zum Bogen kommen noch zwei Radien dazu. | Du zählst beim Umfang eines Kreisausschnitts jetzt die zwei Radien mit. |
+| `kreisring-differenz` | Zieht beim Kreisring die Radien voneinander ab und quadriert dann, rechnet also π · (R − r)². | Rechne beide Kreisflächen einzeln aus und ziehe dann die kleine von der großen ab: A = π · R² − π · r². | Du ziehst beim Kreisring jetzt die Flächen voneinander ab, nicht die Radien. |
+| `kreis-wurzel-vergessen` | Teilt den Flächeninhalt durch π und nennt das Ergebnis schon den Radius (nennt r² statt r). | A : π ist erst r². Ziehe noch die Wurzel, dann hast du den Radius. | Du ziehst für den Radius am Ende jetzt noch die Wurzel. |
+| `kreis-u-durch-pi` | Hält den Umfang geteilt durch π für den Radius. | u : π ist der Durchmesser. Für den Radius teilst du noch durch 2. | Du weißt jetzt: Umfang durch π ist der Durchmesser. |
+| `kreis-innere-linien` | Zählt bei einer zusammengesetzten Figur Linien im Inneren zum Umfang oder nimmt den ganzen Kreis statt nur des Bogens am Rand. | Zum Umfang gehört nur der Rand außen. Fahre ihn mit dem Finger nach und schreibe jedes Stück auf. | Du zählst beim Umfang jetzt nur den Rand außen. |
+| `zyl-eine-grundflaeche` | Nimmt beim Oberflächeninhalt des Zylinders nur eine Grundfläche (O = G + M). | Ein Zylinder hat zwei Kreise, oben und unten. O = 2 · G + M. | Du nimmst beim Zylinder jetzt beide Grundflächen. |
+| `zyl-r-nicht-quadriert` | Rechnet für die Grundfläche π · r statt π · r² oder nimmt 2 · π · r · h_K als Volumen. | Die Grundfläche ist ein Kreis: G = π · r · r. Das Volumen ist G · h_K. | Du nimmst für die Grundfläche jetzt r · r. |
+| `zyl-mantel-durchmesser` | Nimmt als Länge des Mantelrechtecks den Durchmesser oder den Radius statt des Umfangs. | Rolle den Mantel um den Kreis: Das Rechteck reicht einmal ganz herum. Es ist so lang wie der Umfang u = π · d. | Du machst das Mantelrechteck jetzt so lang wie den Umfang. |
+| `pyr-drittel-vergessen` | Rechnet beim Volumen der Pyramide G · h_K wie beim Prisma und teilt nicht durch 3. | Dreimal die Pyramide füllt das Prisma mit gleicher Grundfläche und Körperhöhe. V = 1⁄3 · G · h_K. | Du teilst beim Volumen der Pyramide jetzt durch 3. |
+| `pyr-seitenhoehe-im-volumen` | Nimmt beim Volumen der Pyramide die Seitenhöhe h_s statt der Körperhöhe h_K. | Das Volumen braucht den Abstand der Spitze von der Grundfläche, also h_K. Die Seitenhöhe liegt schräg auf dem Seitendreieck. | Du nimmst für das Volumen jetzt die Körperhöhe. |
+| `pyr-koerperhoehe-im-mantel` | Nimmt für den Flächeninhalt eines Seitendreiecks die Körperhöhe h_K statt der Seitenhöhe h_s. | Ein Seitendreieck hat seine eigene Höhe, die Seitenhöhe h_s. Sie ist länger als die Körperhöhe. | Du nimmst für die Seitendreiecke jetzt die Seitenhöhe. |
+| `pyr-dreieck-ganz` | Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2. | Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2. | Du teilst beim Seitendreieck jetzt durch 2. |
+| `pyr-ein-dreieck` | Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle. | Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon. | Du nimmst jetzt alle Seitendreiecke. |
+| `schraegbild-ellipse-kreis` | Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse. | Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch. | Du zeichnest den Kreis im Schrägbild jetzt als Ellipse. |
+| `pfad-addiert` | Addiert die Wahrscheinlichkeiten entlang eines Pfades, statt sie zu multiplizieren (zweimal Rot bei 2⁄5: 2⁄5 + 2⁄5 = 4⁄5). | Entlang eines Pfades wird malgenommen (Produktregel). Das Ergebnis ist kleiner als jeder Ast, denn beide Stufen müssen klappen. | Du nimmst entlang eines Pfades jetzt die Wahrscheinlichkeiten mal. |
+| `pfade-multipliziert` | Multipliziert die Wahrscheinlichkeiten verschiedener Pfade eines Ereignisses, statt sie zu addieren. | Verschiedene Pfade eines Ereignisses werden addiert (Summenregel). Jeder Pfad ist ein eigener Weg zum Ereignis. | Du addierst jetzt die Wahrscheinlichkeiten verschiedener Pfade. |
+| `aeste-nicht-eins` | Ergänzt einen Ast im Baumdiagramm so, dass die Äste an einem Knoten nicht zusammen 1 ergeben. | Von jedem Punkt im Baum gehen alle Möglichkeiten aus. Ihre Wahrscheinlichkeiten ergeben zusammen 1. | Du weißt jetzt: Die Äste an einer Stelle ergeben zusammen 1. |
+| `ohne-zuruecklegen-gleich` | Rechnet beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit denselben Anzahlen wie auf der ersten (oder zählt bei Codes ohne Wiederholung wie mit Wiederholung). | Nach dem ersten Zug fehlt eine Kugel: Zähler und Nenner werden kleiner. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger. | Du zählst jetzt nach jedem Ziehen ohne Zurücklegen eine Kugel weniger. |
+| `zaehlprinzip-addiert` | Addiert die Anzahlen der Möglichkeiten der Stufen, statt sie zu multiplizieren (3 Hosen und 4 T-Shirts gäben 7 Outfits). | Zu jeder Hose passt jedes T-Shirt. Zeichne den Baum: An jedem der 3 Äste hängen 4 Äste, das sind 3 · 4 = 12 Pfade. | Du nimmst die Anzahlen der Stufen jetzt mal und addierst sie nicht. |
+| `mindestens-n-mal-p` | Rechnet „mindestens einmal“ als n · p (bei zwei Würfen 1⁄6 + 1⁄6 = 1⁄3; bei sechs Würfen sei eine 6 sicher). | Die Summe n · p zählt Pfade doppelt und kann größer als 1 werden. Rechne 1 − P(keinmal). | Du rechnest „mindestens einmal“ jetzt mit 1 minus „keinmal“. |
+| `gegenereignis-falsch` | Nennt als Gegenereignis nicht alle übrigen Ergebnisse (zu „mindestens 3“ sei „höchstens 3“ oder „eine 1“ das Gegenereignis). | Ereignis und Gegenereignis teilen alle Ergebnisse auf: Jedes Ergebnis gehört zu genau einem von beiden. | Du nimmst für das Gegenereignis jetzt alle anderen Ergebnisse. |
+| `stichprobe-unpassend` | Hält eine kleine oder einseitig ausgewählte Stichprobe für aussagekräftig (nur Freunde, nur Vereinsmitglieder, wer sich selbst meldet). | Eine Stichprobe soll die ganze Gruppe abbilden: zufällig ausgewählt, aus allen Teilen der Gruppe und nicht zu klein. | Du achtest jetzt darauf: Eine Stichprobe muss zur ganzen Gruppe passen. |
+| `hochrechnen-vertauscht` | Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe). | Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe. | Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe. |
+| `trig-kathete-vertauscht` | Verwechselt Gegenkathete und Ankathete (nimmt sin statt cos oder rechnet mit der falschen Kathete). | Geh vom Winkel aus: Die Ankathete liegt am Winkel an, die Gegenkathete liegt ihm gegenüber. | Du unterscheidest jetzt Gegenkathete und Ankathete vom Winkel aus. |
+| `trig-bruch-umgedreht` | Stellt das Seitenverhältnis verkehrt herum auf (Hypotenuse : Gegenkathete statt Gegenkathete : Hypotenuse). | Bei Sinus und Kosinus steht die Hypotenuse immer unten. Sinus und Kosinus sind nie größer als 1. | Du schreibst jetzt die richtige Seite oben in den Bruch. |
+| `trig-falsch-umgestellt` | Stellt die Gleichung falsch um: teilt statt malzunehmen oder umgekehrt (a = c : sin α statt a = c · sin α). | Setze erst ein und stelle dann um: Aus sin α = a : c wird a = c · sin α. Steht die gesuchte Seite unten, teilst du. | Du stellst die Gleichung jetzt richtig um, bevor du rechnest. |
+| `trig-umkehr-vergessen` | Nimmt für einen gesuchten Winkel sin, cos oder tan des Seitenverhältnisses statt der Umkehrtaste (sin 0,5 statt sin⁻¹ 0,5). | Für einen Winkel brauchst du die Umkehrtaste: SHIFT und dann sin, cos oder tan. Das Ergebnis ist ein Winkel in Grad. | Du nimmst für den Winkel jetzt die Umkehrtaste. |
+| `trig-bogenmass` | Rechnet mit dem Taschenrechner im Bogenmaß (RAD) statt im Gradmaß (DEG). | Sieh oben im Display nach: Dort muss D oder DEG stehen. sin 30° ist 0,5. | Du stellst den Taschenrechner jetzt auf DEG. |
+| `trig-ohne-rechten-winkel` | Wendet Sinus, Kosinus oder Tangens in einem Dreieck ohne rechten Winkel an. | Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Zeichne eine Höhe ein, dann entstehen rechtwinklige Teildreiecke. | Du suchst jetzt zuerst ein Dreieck mit rechtem Winkel. |
+| `trig-hypotenuse-falsch` | Hält eine Kathete für die Hypotenuse, oft die waagrechte oder die mit c bezeichnete Seite. | Die Hypotenuse liegt dem rechten Winkel gegenüber und ist die längste Seite. | Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel. |
+| `trig-zu-frueh-gerundet` | Rundet Zwischenergebnisse (oder den Wert von sin, cos, tan) früh und erhält dadurch ein ungenaues Endergebnis. | Rechne mit dem ganzen Wert im Taschenrechner weiter. Runde erst das Endergebnis. | Du rechnest jetzt mit genauen Zwischenergebnissen und rundest erst am Ende. |
+| `trig-vorzeichen-quadrant` | Gibt am Einheitskreis für Winkel über 90° das Vorzeichen von Sinus oder Kosinus falsch an. | Links von der y-Achse ist der Kosinus negativ, unter der x-Achse ist der Sinus negativ. | Du achtest am Einheitskreis jetzt auf das Vorzeichen. |
+| `trig-zweiter-winkel` | Findet zu einem Sinuswert zwischen 0° und 360° nur einen Winkel und übersieht den zweiten. | Die Welle trifft fast jede Höhe zweimal. Der zweite Winkel ist 180° minus der erste (bei negativen Werten liegen beide über 180°). | Du suchst bei der Sinusfunktion jetzt auch den zweiten Winkel. |
+
+## Voraussetzungen der Lernziele ohne Aufgaben
+
+- 10.2.1-L1 Ich kann Potenzen mit einer ganzen Zahl im Exponenten berechnen. Baut auf: nur Grundschulstoff
+- 10.2.2-L1 Ich kann die Rechenregeln für Potenzen mit gleicher Basis anwenden. Baut auf: nur Grundschulstoff
+- 10.2.3-L1 Ich kann die Rechenregeln für Potenzen mit gleichem Exponenten anwenden. Baut auf: nur Grundschulstoff
+- 10.2.4-L1 Ich kenne die wissenschaftliche Schreibweise und kann Potenzen in verschiedene Schreibweisen umwandeln. Baut auf: nur Grundschulstoff
+- 10.2.5-L1 Ich kann die Rechenregeln für Potenzen mit einer rationalen Zahl im Exponenten anwenden. Baut auf: nur Grundschulstoff
+- 10.2.6-L1 Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner. Baut auf: nur Grundschulstoff
+- 10.3.1-L1 Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen. Baut auf: nur Grundschulstoff
+- 10.3.2-L1 Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen. Baut auf: nur Grundschulstoff
+- 10.3.3-L1 Ich kenne die geometrischen Besonderheiten des Kegels und kann dessen Oberflächeninhalt berechnen. Baut auf: nur Grundschulstoff
+- 10.3.4-L1 Ich kann das Volumen eines Kegels berechnen. Baut auf: nur Grundschulstoff
+- 10.3.X1-L1 Ich kann den Satz von Cavalieri formulieren und ihn anwenden. Baut auf: nur Grundschulstoff
+- 10.3.5-L1 Ich kann das Volumen einer Kugel berechnen. Baut auf: nur Grundschulstoff
+- 10.3.6-L1 Ich kann den Oberflächeninhalt einer Kugel berechnen. Baut auf: nur Grundschulstoff
+- 10.3.7-L1 Ich kann Berechnungen an zusammengesetzten Körpern durchführen. Baut auf: nur Grundschulstoff
+- 10.3.8-L1 Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. Baut auf: nur Grundschulstoff
+- 10.4.1-L1 Ich kann Jahreszinsen und Tageszinsen berechnen. Baut auf: nur Grundschulstoff
+- 10.4.2-L1 Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff
+- 10.4.3-L1 Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff
+- 10.4.4-L1 Ich kann Exponentialgleichungen aufstellen und mithilfe des Logarithmus Berechnungen anstellen. Baut auf: nur Grundschulstoff
+- 10.4.X1-L1 Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen. Baut auf: nur Grundschulstoff
+- 10.4.5-L1 Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen. Baut auf: nur Grundschulstoff
+- 10.5.1-L1 Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist. Baut auf: nur Grundschulstoff
+- 10.5.2-L1 Ich kann quadratische Funktionen der Form y = ax² + c aufstellen und das entsprechende Schaubild zuordnen. Baut auf: nur Grundschulstoff
+- 10.5.3-L1 Ich kenne die Normal- und die Scheitelform einer quadratischen Funktion und kann die Gleichungen ineinander umwandeln. Baut auf: nur Grundschulstoff
+- 10.5.4-L1 Ich kann lineare Gleichungssysteme aufstellen und lösen. Baut auf: nur Grundschulstoff
+- 10.5.5-L1 Ich kann die Nullstellen und die Schnittpunkte verschiedener Funktionen berechnen. Baut auf: nur Grundschulstoff
+- 10.5.X1-L1 Ich kann quadratische Gleichungen grafisch lösen. Baut auf: nur Grundschulstoff
+- 10.5.X2-L1 Ich kann quadratische Ungleichungen lösen. Baut auf: nur Grundschulstoff
+- 10.5.6-L1 Ich kann Funktionsgleichungen mithilfe gegebener Punkte oder Symmetrieeigenschaften aufstellen. Baut auf: nur Grundschulstoff
+- 10.5.7-L1 Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen. Baut auf: nur Grundschulstoff
+- 10.6.1-L1 Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen. Baut auf: nur Grundschulstoff
+- 10.6.2-L1 Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente mit Zurücklegen berechnen. Baut auf: nur Grundschulstoff
+- 10.6.3-L1 Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen berechnen. Baut auf: nur Grundschulstoff
+- 10.6.4-L1 Ich kann den Erwartungswert von Ereignissen berechnen. Baut auf: nur Grundschulstoff
+- 10.6.5-L1 Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. Baut auf: nur Grundschulstoff
+- 10.7.1-L1 Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen. Baut auf: nur Grundschulstoff
+- 10.7.2-L1 Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen. Baut auf: nur Grundschulstoff
+- 10.7.3-L1 Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden. Baut auf: nur Grundschulstoff

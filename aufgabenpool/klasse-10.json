@@ -4827,7 +4827,7 @@
      "richtig": true
     },
     {
-     "text": "Stimmt.\nDie Seite c heißt immer Hypotenuse.",
+     "text": "Stimmt.\nDie Seite c heißt in jedem Dreieck Hypotenuse.\nDas gilt immer.",
      "richtig": false,
      "fehlvorstellung": "trig-hypotenuse-falsch"
     },
@@ -5532,7 +5532,7 @@
      "richtig": true
     },
     {
-     "text": "Sinus und Kosinus sind immer gleich.",
+     "text": "Sinus und Kosinus sind in jedem rechtwinkligen Dreieck gleich groß, also auch hier.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
@@ -6123,7 +6123,7 @@
      "richtig": false
     },
     {
-     "text": "Der Taschenrechner zeigt für 30° genau 1 an, also gilt es immer.",
+     "text": "Der Taschenrechner zeigt für 30° genau 1 an. Ein Beispiel reicht als Begründung, also gilt es für jeden Winkel.",
      "richtig": false
     }
    ],
@@ -7406,7 +7406,7 @@
      "richtig": true
     },
     {
-     "text": "Stimmt.\nDer Rechner rechnet immer richtig.",
+     "text": "Stimmt.\nDer Rechner rechnet immer richtig.\nDie Einstellung spielt keine Rolle.",
      "richtig": false,
      "fehlvorstellung": "trig-bogenmass"
     }
@@ -8043,7 +8043,7 @@
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
     {
-     "text": "Der Rechner steht falsch. Auf DEG klappt es.",
+     "text": "Der Rechner steht falsch. Auf DEG klappt es, denn im Gradmaß gibt es zu jedem Wert einen Winkel mit diesem Sinus.",
      "richtig": false,
      "fehlvorstellung": "trig-bogenmass"
     },
@@ -11460,7 +11460,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.\nDer Winkel ist sehr klein.",
+     "text": "Stimmt.\nDer Sinuswert ist 0,3.\nBei kleinen Winkeln ist der Winkel genauso groß.\nAlso ist α = 0,3°.",
      "richtig": false,
      "fehlvorstellung": "trig-umkehr-vergessen"
     },
@@ -11864,7 +11864,7 @@
      "fehlvorstellung": "trig-hypotenuse-falsch"
     },
     {
-     "text": "Stimmt. 100 % ist das Höchste, also 90°.",
+     "text": "Stimmt. 100 % ist die größte Steigung, die es gibt. Dann steht die Straße senkrecht, also ist α = 90°.",
      "richtig": false
     }
    ],
@@ -12047,7 +12047,7 @@
      "fehlvorstellung": "trig-hypotenuse-falsch"
     },
     {
-     "text": "Der Winkel ist immer kleiner als die Prozentzahl.",
+     "text": "sin 30° = 0,5 und 50 % sind 0,5. Also ist der Steigungswinkel genau 30° und weder kleiner noch größer.",
      "richtig": false
     }
    ],
@@ -12115,7 +12115,7 @@
      "fehlvorstellung": "trig-bruch-umgedreht"
     },
     {
-     "text": "Stimmt. Beide Winkel liegen an der Hypotenuse.",
+     "text": "Stimmt. Beide Winkel liegen an der Hypotenuse, also gilt für β dieselbe Gleichung wie für α.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
@@ -13642,7 +13642,7 @@
      "fehlvorstellung": "trig-bruch-umgedreht"
     },
     {
-     "text": "Stimmt.\na liegt dem Winkel α gegenüber.",
+     "text": "Stimmt.\na liegt dem Winkel α gegenüber.\nc ist die längste Seite.\nAlso gilt sin α = a : c auch hier.",
      "richtig": false,
      "fehlvorstellung": "trig-ohne-rechten-winkel"
     },
@@ -14383,7 +14383,7 @@
      "richtig": true
     },
     {
-     "text": "Stimmt nicht. Nur im rechtwinkligen Dreieck liegt sie innen.",
+     "text": "Stimmt nicht. Nur im rechtwinkligen Dreieck liegt die Höhe auf c innen, in allen anderen Dreiecken außen.",
      "richtig": false,
      "fehlvorstellung": "trig-ohne-rechten-winkel"
     }
@@ -14884,7 +14884,7 @@
      "richtig": true
     },
     {
-     "text": "Stimmt. h liegt am Winkel β an.",
+     "text": "Stimmt. Im Teildreieck DBC liegt h am Winkel β an und a ist die Hypotenuse. Also gilt a = h : cos β.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
     }
@@ -18655,7 +18655,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt.\nDie Basis liegt am Winkel an.",
+     "text": "Stimmt.\nDie Basis liegt am Basiswinkel an.\nDer Schenkel ist die Hypotenuse.\nAlso ist cos α richtig.",
      "richtig": false,
      "fehlvorstellung": "pyth-ganze-grundseite"
     },
@@ -21335,7 +21335,7 @@
      "richtig": true
     },
     {
-     "text": "Richtig. Zwischenergebnisse muss man immer runden.",
+     "text": "Richtig. Zwischenergebnisse muss man immer auf ganze Zahlen runden, sonst wird die Rechnung zu ungenau und das Ergebnis falsch.",
      "richtig": false,
      "fehlvorstellung": "trig-zu-frueh-gerundet"
     }
@@ -21500,7 +21500,7 @@
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "text": "Gar nicht. Man braucht in einem Dreieck immer zwei Seiten.",
+     "text": "Gar nicht. Man braucht in jedem rechtwinkligen Dreieck mindestens zwei Seiten. Hier ist in keinem Teildreieck eine Seite bekannt.",
      "richtig": false
     }
    ],
@@ -21666,8 +21666,7 @@
       "von": "M",
       "bis": "N",
       "t": "4 cm",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -22079,7 +22078,8 @@
       "p": [
        0,
        0
-      ]
+      ],
+      "name": false
      }
     ],
     "linien": [
@@ -22306,8 +22306,7 @@
      {
       "von": "M",
       "bis": "N",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -22590,14 +22589,14 @@
    ],
    "format": "zahl",
    "text": "Das Bild zeigt einen Schnitt durch die Spitze eines Kegels.\nBerechne den Winkel α zwischen Grundfläche und schräger Seite.\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "73,3",
+   "loesung": "63,4",
    "typischeFehler": [
     {
-     "wert": "16,7",
+     "wert": "26,6",
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
     {
-     "wert": "59",
+     "wert": "45",
      "fehlvorstellung": "halbieren-vergessen"
     }
    ],
@@ -22613,14 +22612,14 @@
      {
       "n": "A",
       "p": [
-       -3,
+       -4,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       3,
+       4,
        0
       ]
      },
@@ -22628,7 +22627,7 @@
       "n": "S",
       "p": [
        0,
-       10
+       8
       ]
      },
      {
@@ -22636,7 +22635,8 @@
       "p": [
        0,
        0
-      ]
+      ],
+      "name": false
      }
     ],
     "linien": [
@@ -22675,21 +22675,21 @@
     ],
     "masse": [
      {
-      "a": "M",
-      "b": "B",
-      "t": "r = 3 cm"
+      "a": "A",
+      "b": "M",
+      "t": "r = 4 cm"
      },
      {
       "a": "M",
       "b": "S",
-      "t": "h = 10 cm"
+      "t": "h = 8 cm"
      }
     ]
    },
    "nachweis": [
     {
      "art": "runden",
-     "term": "tan⁻¹(10 : 3)",
+     "term": "tan⁻¹(8 : 4)",
      "stellen": 1
     },
     {
@@ -22794,8 +22794,7 @@
      {
       "von": "M",
       "bis": "N",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -22934,8 +22933,7 @@
      {
       "von": "M",
       "bis": "N",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -23349,7 +23347,8 @@
       "p": [
        0,
        0
-      ]
+      ],
+      "name": false
      }
     ],
     "linien": [
@@ -23491,8 +23490,7 @@
      {
       "von": "M",
       "bis": "N",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -23561,7 +23559,7 @@
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "text": "Stimmt nicht. Die Seitenkante ist länger, also ist sie steiler.",
+     "text": "Stimmt nicht. Die Seitenkante ist länger als die Seitenhöhe. Eine längere Strecke bei gleicher Höhe ist immer steiler, also ist die Kante steiler.",
      "richtig": false,
      "fehlvorstellung": "hoehe-schraege-seite"
     },
@@ -23808,7 +23806,8 @@
       "p": [
        0,
        0
-      ]
+      ],
+      "name": false
      }
     ],
     "linien": [
@@ -23944,8 +23943,7 @@
      {
       "von": "M",
       "bis": "N",
-      "stil": "hilfs",
-      "seite": -1
+      "stil": "hilfs"
      },
      {
       "von": "M",
@@ -24106,7 +24104,10 @@
      ]
     ],
     "h": 10,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -24224,7 +24225,10 @@
      ]
     ],
     "h": 12,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -24342,7 +24346,11 @@
      ]
     ],
     "h": 5,
-    "namen": true,
+    "namen": [
+     "A",
+     "B",
+     "C"
+    ],
     "strecken": [
      {
       "von": "A",
@@ -24445,7 +24453,10 @@
      ]
     ],
     "h": 10,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -24564,7 +24575,11 @@
      ]
     ],
     "h": 5,
-    "namen": true,
+    "namen": [
+     "A",
+     "B",
+     "C"
+    ],
     "strecken": [
      {
       "von": "B",
@@ -24639,12 +24654,12 @@
      "richtig": true
     },
     {
-     "text": "Die Kante von A bis C",
+     "text": "Die schräge Kante von A zur Spitze",
      "richtig": false,
      "fehlvorstellung": "trig-hypotenuse-falsch"
     },
     {
-     "text": "Die Strecke von M bis C",
+     "text": "Die Strecke von M bis zur Spitze",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
     }
@@ -24672,7 +24687,10 @@
      ]
     ],
     "h": 8,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -24715,7 +24733,7 @@
    "nachweis": [
     {
      "art": "frei",
-     "grund": "Im Dreieck AMC liegt der rechte Winkel bei M, an α liegt AM"
+     "grund": "Im Dreieck aus A, M und der Spitze liegt der rechte Winkel bei M, an α liegt AM"
     }
    ],
    "taschenrechner": false
@@ -24769,7 +24787,10 @@
      ]
     ],
     "h": 9,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -24886,7 +24907,11 @@
      ]
     ],
     "h": 5,
-    "namen": true,
+    "namen": [
+     "A",
+     "B",
+     "C"
+    ],
     "strecken": [
      {
       "von": "A",
@@ -24961,7 +24986,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die farbige Fläche geht schräg durch den Quader.\nBerechne ihren Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "text": "Der Quader ist 8 cm lang und 6 cm tief.\nDie farbige Fläche geht schräg durch den Quader.\nBerechne ihren Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
    "loesung": "59,3",
    "typischeFehler": [
     {
@@ -25020,11 +25045,6 @@
       "von": "A",
       "bis": "B",
       "t": "8 cm"
-     },
-     {
-      "von": "B",
-      "bis": "C",
-      "t": "6 cm"
      }
     ],
     "winkel": [
@@ -25239,33 +25259,30 @@
      ]
     ],
     "h": 10,
-    "namen": true,
+    "namen": false,
     "hilfspunkte": {
-     "N": [
+     "_N": [
       "C",
       "E"
      ]
     },
-    "hilfsnamen": {
-     "N": 270
-    },
     "dreiecke": [
      [
       "C",
-      "N",
+      "_N",
       "D"
      ]
     ],
     "rechte": [
      {
-      "s": "N",
+      "s": "_N",
       "a": "C",
       "b": "D"
      }
     ],
     "strecken": [
      {
-      "von": "N",
+      "von": "_N",
       "bis": "D",
       "stil": "hilfs"
      }
@@ -25356,7 +25373,10 @@
      ]
     ],
     "h": 10,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -25455,7 +25475,10 @@
      ]
     ],
     "h": 9,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -25881,7 +25904,11 @@
      ]
     ],
     "h": 2,
-    "namen": true,
+    "namen": [
+     "A",
+     "B",
+     "C"
+    ],
     "strecken": [
      {
       "von": "B",
@@ -26034,7 +26061,10 @@
      ]
     ],
     "h": 4,
-    "namen": true,
+    "namen": [
+     "A",
+     "B"
+    ],
     "hilfspunkte": {
      "M": [
       "A",
@@ -26393,33 +26423,30 @@
      ]
     ],
     "h": 10,
-    "namen": true,
+    "namen": false,
     "hilfspunkte": {
-     "N": [
+     "_N": [
       "C",
       "E"
      ]
     },
-    "hilfsnamen": {
-     "N": 270
-    },
     "dreiecke": [
      [
       "C",
-      "N",
+      "_N",
       "D"
      ]
     ],
     "rechte": [
      {
-      "s": "N",
+      "s": "_N",
       "a": "C",
       "b": "D"
      }
     ],
     "strecken": [
      {
-      "von": "N",
+      "von": "_N",
       "bis": "D",
       "stil": "hilfs"
      }
@@ -27693,7 +27720,7 @@
      "richtig": false
     },
     {
-     "text": "Weil sin α und cos α zusammen immer 1 ergeben.",
+     "text": "Am Einheitskreis gilt sin α + cos α = 1, weil P auf dem Kreis mit Radius 1 liegt. Quadriert man beide Seiten der Gleichung, bleibt das Ergebnis weiterhin genau 1.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
@@ -28383,7 +28410,7 @@
    ],
    "hilfen": {
     "tipp": "Der Graph steigt von 0 bis 1 bei 90°. Dann fällt er bis −1 bei 270°. Bei 360° ist er wieder 0. Zu einem Wert gibt es meist zwei Winkel.",
-    "beispiel": "sin x = 0,5 gilt für x = 30° und x = 150°.",
+    "beispiel": "sin x = 1 gilt nur für x = 90°.",
     "loesungsschritt": "Zeichne eine waagrechte Linie beim gesuchten Wert."
    },
    "bild": {
@@ -28877,7 +28904,7 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Sie hat eine Lösung, der Taschenrechner rechnet nur ungenau.",
+     "text": "Sie hat eine Lösung. Der Taschenrechner zeigt nur einen Fehler, weil er auf DEG steht. Auf RAD klappt es.",
      "richtig": false
     },
     {
@@ -31201,7 +31228,7 @@
      "richtig": true
     },
     {
-     "text": "tan α ist sin α · cos α, das ist dasselbe.",
+     "text": "Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.",
      "richtig": false,
      "fehlvorstellung": "trig-bruch-umgedreht"
     },

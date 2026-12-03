@@ -13,7 +13,7 @@ const BREITE = 1366, HOEHE = 650;
 const [anfang = ''] = process.argv.slice(2);
 const { chromium } = createRequire(import.meta.url)('playwright');
 const wurzel = new URL('../', import.meta.url);
-const kennungen = [5, 6, 7, 8, 9].flatMap((n) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${n}.json`, wurzel), 'utf8')).aufgaben.map((a) => a.id)).filter((id) => id.startsWith(anfang));
+const kennungen = [5, 6, 7, 8, 9, 10].flatMap((n) => JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${n}.json`, wurzel), 'utf8')).aufgaben.map((a) => a.id)).filter((id) => id.startsWith(anfang));
 
 const browser = await chromium.launch();
 const seite = await browser.newPage({ viewport: { width: BREITE, height: HOEHE } });

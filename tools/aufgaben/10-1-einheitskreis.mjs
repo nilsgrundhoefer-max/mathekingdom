@@ -95,7 +95,7 @@ export function einheitskreis10() {
       return TR(luecken(Z(`Ein Punkt P im dritten Quadranten liegt auf dem Einheitskreis, sein x-Wert ist ${n2t(x)}.`, 'Bestimme den y-Wert und den Winkel α.', RUNDE2, 'y = {{y}}', 'α ≈ {{a}}°'),
         { y: lr(y, [[-y, VQ]], 2), a: lr(w, [[atanG(y / x), VQ], [180 - atanG(y / x), VQ]], 2) }, hU1E, { nachweis: [RU(`−√(1 − ${n2t(Math.abs(x))}²)`, 'y', 2), RU(`180 + tan⁻¹(${n2t(Math.abs(y))} : ${n2t(Math.abs(x))})`, 'a', 2)] })); },
     () => OHNE(aw(Z('Begründe: Für jeden Winkel α gilt sin²α + cos²α = 1.'), [opt('P(cos α | sin α), der Ursprung und der Lotfußpunkt bilden ein rechtwinkliges Dreieck mit der Hypotenuse 1. Nach dem Satz des Pythagoras gilt sin²α + cos²α = 1².', true),
-      opt('Weil sin α und cos α zusammen immer 1 ergeben.', false, KV), opt('Das gilt nur für α = 45°, sonst nicht.', false, null), opt('Weil der Kreis den Umfang 1 hat.', false, null)], hU1E,
+      opt('Am Einheitskreis gilt sin α + cos α = 1, weil P auf dem Kreis mit Radius 1 liegt. Quadriert man beide Seiten der Gleichung, bleibt das Ergebnis weiterhin genau 1.', false, KV), opt('Das gilt nur für α = 45°, sonst nicht.', false, null), opt('Weil der Kreis den Umfang 1 hat.', false, null)], hU1E,
       { bild: kreis1(W86 + 10, { zeige: 'α' }), nachweis: [FREI('Pythagoras im Dreieck aus Ursprung, P und Lotfußpunkt')] })),
     () => { const r = wahl([4, 5, 6]), w = wahl([130, 140, 150, 160]);
       return TR(luecken(Z(`Ein Punkt P liegt auf einem Kreis mit dem Radius ${r} cm um den Ursprung.`, `Der Winkel zur x-Achse ist ${g(w)}.`, 'Berechne die Koordinaten von P.', RUNDE2, 'x ≈ {{x}}', 'y ≈ {{y}}'),
@@ -124,7 +124,7 @@ export function einheitskreis10() {
   ]);
 
   const hU2G = H('G', 'Der Graph steigt von 0 bis 1 bei 90°. Dann fällt er bis −1 bei 270°. Bei 360° ist er wieder 0. Zu einem Wert gibt es meist zwei Winkel.',
-    ['sin x = 0,5 gilt für x = 30° und x = 150°.'],
+    ['sin x = 0,5 gilt für x = 30° und x = 150°.', 'sin x = 1 gilt nur für x = 90°.'],
     'Zeichne eine waagrechte Linie beim gesuchten Wert.');
   S(U2, 'G', [
     () => { const w = wahl([200, 220, 250, 290, 320]);
@@ -178,7 +178,7 @@ export function einheitskreis10() {
         { h: le(h, [[m - r * sinG(w), VQ], [m + r, null]]), a: le(30, [[60, KV]]), b: le(150, [[210, VQ], [120, KV]]) }, hU2E,
         { bild: sinuskurve({ punkte: [[w, 'P']], gerade: 0.5 }), nachweis: [RG(`${m} + ${r} · sin ${g(w)} = ${n2t(h)}`, 'sin 30° = 0,5', 'sin 150° = 0,5')] })); },
     () => OHNE(aw(Z('Begründe, warum die Gleichung sin x = 1,2 keine Lösung hat.'), [opt('Am Einheitskreis ist sin x der y-Wert eines Punktes auf dem Kreis mit Radius 1. Er liegt immer zwischen −1 und 1.', true),
-      opt('Sie hat eine Lösung, der Taschenrechner rechnet nur ungenau.', false, null), opt('Weil 1,2 keine ganze Zahl ist.', false, null), opt('Weil der Sinus nur für Winkel bis 90° geht.', false, ZW)], hU2E,
+      opt('Sie hat eine Lösung. Der Taschenrechner zeigt nur einen Fehler, weil er auf DEG steht. Auf RAD klappt es.', false, null), opt('Weil 1,2 keine ganze Zahl ist.', false, null), opt('Weil der Sinus nur für Winkel bis 90° geht.', false, ZW)], hU2E,
       { bild: sinuskurve({}), nachweis: [FREI('−1 ≤ sin x ≤ 1')] })),
     () => { const w = wahl([40, 50, 65, 75]);
       return OHNE(zg(Z(`Bestimme den Winkel x zwischen 90° und 270° mit sin x = sin ${g(w)}.`), 180 - w, [[180 + w, VQ], [90 + w, null]], hU2E,

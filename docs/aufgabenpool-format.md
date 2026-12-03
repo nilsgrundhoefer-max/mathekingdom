@@ -713,3 +713,31 @@ Nachweise in 9.8 (`tools/pruefe-zufall9.mjs`; der Prüfer rechnet genau mit Brü
 | `rechnung`, `urteil`, `aussagen`, `paare`, `frei` | Wie in 9.6; Werte in „Richtig ist …“ dürfen Brüche sein. |
 
 Regeln, die die Prüfung in 9.8 erzwingt: Jede Aufgabe auf F hat ein Bild oder eine Tabelle und keinen Anforderungsbereich III; an jedem Knoten eines Baums ergeben die Äste zusammen 1 (leere Äste mit der Lösung ihrer Lücke), Werte am Ende sind die Produkte, markierte Pfade gibt es; Brüche sind vollständig gekürzt und gelten ungekürzt als „fast richtig“; Taschenrechner nur ab M, „Runde …“ mit Toleranz 0,1 nur auf E; auf F kein P(…), keine Produkt- oder Summenregel; Ā und „ohne Zurücklegen“ erst ab M; nie Urne, Fakultät, Binomialkoeffizient, Lotto, Geld, „Pfadmultiplikationsregel“ oder ein Ereignis E; Heftaufgaben nur bei Z1, P1, P2, N2 und S2 auf M und E, mit „Im Heft:“ und Kontrollwert als Lücke; Minus als „−“; jede Gleichung im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben.
+
+## Klasse 10 Kapitel 1: Trigonometrie (ADR 0086)
+
+| Feld | Inhalt |
+|---|---|
+| `taschenrechner` | In 10.1 bei jeder Aufgabe gesetzt, `true` oder `false`. `false` zeigt das rötliche Band „Ohne Taschenrechner.“, `true` das grüne Band „Taschenrechner erlaubt“. Fehlt das Feld (frühere Kapitel), zeigt die Aufgabe kein Band. |
+| `toleranz: 0.1` | Genau dann, wenn „Runde erst am Ende“ im Text steht (nach mehreren Schritten). Einstufige Aufgaben mit „Runde auf eine Stelle …“ haben keine Toleranz. |
+| `bild` (Art `einheitskreis`) | `{ art: "einheitskreis", punkte: [{ n, winkel, zeige?, frage? }], kaestchen?, lot?, bogen? }`: Einheitskreis mit Raster in Zehnteln (`kaestchen: false` schaltet es aus), Loten von jedem Punkt auf die Achsen (`lot: false`) und einem roten Winkelbogen am ersten Punkt, beschriftet mit `zeige` (`bogen: false`). Ein Punkt mit `frage: true` ist gesucht: rot und ohne Lote. |
+| `bild` (Art `sinuskurve`) | `{ art: "sinuskurve", bis: 360, punkte: [{ x, n?, frage? }], gerade? }`: Graph von sin x von 0° bis `bis`, Raster alle 30° und 0,1, Winkel unter dem Raster. Punkte liegen auf der Kurve, mit gestricheltem Lot auf die x-Achse; `gerade` ist eine rote waagrechte Linie bei diesem Wert. |
+| `bild` (Art `koerper`) mit `winkel` | Bei eckigen Körpern (Quader, Pyramide, Prisma) zusätzlich `winkel: [{ s, a, b, text? }]`: ein Winkelbogen am Scheitel `s` zwischen den Ecken `a` und `b`, beschriftet mit `text`. Die Beschriftung weicht anderen Beschriftungen aus. |
+| `bild` (Art `koerper`, Form `prisma`) | Ein Prisma mit `grund` wird als eckiger Körper gezeichnet, sobald es `dreiecke`, `strecken`, `winkel` oder `hilfspunkte` hat; sonst wie in 8.6. `namen` darf eine Liste von Eckennamen sein; `namen: false` zeigt keine. Hilfspunkte, deren Name mit `_` beginnt, sind unsichtbar und dienen nur als Ende von Strecken und Winkeln. |
+| Überstrich | Strecken stehen ab M mit Überstrich (U+0305 hinter jedem Buchstaben, auch hinter Großbuchstaben), auf F und G nie. |
+
+Nachweise in 10.1 (`tools/pruefe-trig10.mjs`; der Prüfer rechnet mit `tools/trig10.mjs` im Gradmaß):
+
+| Art | Bedeutung |
+|---|---|
+| `wert` | Die Lösung (oder die Lücke `luecke`) hat den Wert des Terms `term`; `{{name}}` setzt die Lösung einer Lücke ein. |
+| `runden` | Die Lösung ist der Wert von `term`, auf `stellen` Stellen gerundet. |
+| `mass`, `winkel` | In der Figur gemessen: die Länge der Strecke `a`–`b` im Maßstab der Figur; der Winkel am Scheitel `s` zwischen `a` und `b`. |
+| `inhalt`, `umfang` | Flächeninhalt oder Umfang des Vielecks mit den `ecken` der Figur. |
+| `seite`, `verhaeltnis` | Die Seite `t` hat zum Winkel bei `s` die Rolle `rolle` (Hypotenuse, Gegenkathete, Ankathete), der rechte Winkel liegt bei `r`; das Seitenverhältnis `t` ist sin, cos oder tan (`fkt`) des Winkels bei `s` im Dreieck `s`, `r`, `q`. |
+| `koerper`, `koerperwinkel` | Aus den Ecken des Körpers gerechnet: die Länge `von`–`bis`; der Winkel am Scheitel `s` zwischen `a` und `b`. |
+| `kreis` | `was` (sin oder cos) von `winkel`, auf `stellen` Stellen gerundet; der Punkt zu diesem Winkel ist im Einheitskreis eingezeichnet. |
+| `urteil` | Die Behauptung `behauptet` stimmt genau dann, wenn sie der gerundete Wert von `term` ist; „Stimmt.“ und „Richtig ist …“ sind passend eingestuft. |
+| `rechnung`, `aussagen`, `paare`, `frei` | Wie in 9.6. |
+
+Regeln, die die Prüfung in 10.1 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ nur mit Taschenrechner; `toleranz` genau dann, wenn „Runde erst am Ende“ im Text steht, und kein typischer Fehler liegt in der Toleranz; jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; nie „Sinussatz“ oder „Kosinussatz“; Überstrich erst ab M; kein „?“ im Auftrag; Heftaufgaben nur auf M und E, mit Kontrollwert; jede Gleichung mit sin, cos, tan oder ihren Umkehrungen im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben; in Figuren stimmt jede Länge mit Einheit zu einem Maßstab, jeder angeschriebene Winkel hat seine Größe, und ein Zeichen für den rechten Winkel steht nur an 90°; Punkte im Einheitskreis und auf der Sinuskurve haben Winkel und Namen und liegen im Bild.
