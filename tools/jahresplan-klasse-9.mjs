@@ -4,7 +4,7 @@
 // `pflicht`: Einheiten mit Sternchen sind für den Hauptschulabschluss nicht verbindlich. Sie haben Aufgaben auf allen Stufen und sind
 // ab dieser Stufe Pflicht, darunter ein freiwilliger Abstecher (Pflicht-ab-Marke, ADR 0044). Ganze Kapitel mit Sternchen (2, 3 und 5)
 // sind in jedem Unterkapitel Pflicht ab M.
-// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081), Kapitel 5 (ADR 0082), Kapitel 6 (ADR 0083) und Kapitel 7 (ADR 0084). Kapitel 8 hat vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0078), Kapitel 2 (ADR 0079), Kapitel 3 (ADR 0080), Kapitel 4 (ADR 0081), Kapitel 5 (ADR 0082), Kapitel 6 (ADR 0083) Kapitel 7 (ADR 0084) und Kapitel 8 (ADR 0085).
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -191,11 +191,24 @@ const roh = [
     }),
   ]],
   ['Zufall und Wahrscheinlichkeit', [
-    // Das EXTRA „Zufallsexperimente am Computer“ entfällt (ADR 0078).
-    uk(1, 'Richtig zählen', ['Ich kann die Anzahl der Kombinationsmöglichkeiten mittels Tabelle oder Baumdiagramm bestimmen.']),
-    uk(2, 'Wahrscheinlichkeiten bei Zufallsexperimenten', ['Ich kann Ergebnisse von Zufallsexperimenten angeben, deren Wahrscheinlichkeiten und die Wahrscheinlichkeiten von Ereignissen berechnen und Zufallsexperimente darstellen.']),
-    uk(3, 'Gegenereignis', ['Ich kann Gegenereignisse formulieren und mit ihrer Hilfe die Wahrscheinlichkeit von Ereignissen berechnen.'], null, M),
-    uk(4, 'Wahrscheinlichkeiten schätzen', ['Ich kann Wahrscheinlichkeiten auf der Basis von Datenmaterial bestimmen, Zufallsexperimente selbst durchführen, Wahrscheinlichkeiten schätzen und statistische Aussagen nach Stichproben machen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-03, ADR 0085). 8.1, 8.2 und 8.4 sind Pflicht für alle, 8.3 (Sternchen im Buch) ist
+    // Pflicht ab M und hat Aufgaben auf allen Stufen. Das EXTRA „Zufallsexperimente am Computer“ entfällt (ADR 0078): kein Simulator.
+    uk(1, 'Richtig zählen', {
+      Z1: 'Ich kann die Anzahl der Möglichkeiten mit einer Tabelle oder einem Baumdiagramm bestimmen.',
+      Z2: 'Ich kann Anzahlen mit dem Zählprinzip berechnen, auch ohne Wiederholung und mit Bedingungen.',
+    }),
+    uk(2, 'Wahrscheinlichkeiten bei Zufallsexperimenten', {
+      P1: 'Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.',
+      P2: 'Ich kann die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden mit der Summenregel berechnen.',
+    }),
+    uk(3, 'Gegenereignis', {
+      N1: 'Ich kann das Gegenereignis formulieren und seine Wahrscheinlichkeit mit 1 − P(A) berechnen.',
+      N2: 'Ich kann die Wahrscheinlichkeit für „mindestens einmal“ über das Gegenereignis „keinmal“ berechnen.',
+    }, null, M),
+    uk(4, 'Wahrscheinlichkeiten schätzen', {
+      S1: 'Ich kann Wahrscheinlichkeiten aus relativen Häufigkeiten schätzen und Versuchsreihen beurteilen.',
+      S2: 'Ich kann das Ergebnis einer Stichprobe hochrechnen und beurteilen, ob die Stichprobe passt.',
+    }),
   ]],
 ];
 
@@ -246,6 +259,10 @@ const heft = {
   '9.7.4': 'Skizziere ein Seitendreieck mit der Seitenhöhe h_s. Rechne zuerst ein Dreieck aus und nimm es dann mit der Zahl der Dreiecke mal.',
   '9.7.5': 'Schreibe V = 1⁄3 · G · h_K auf. Prüfe vor dem Einsetzen, ob die Körperhöhe h_K gegeben ist oder nur die Seitenhöhe h_s.',
   '9.7.6': 'Skizziere den Körper und gib jedem Teilkörper eine Nummer. Rechne jeden Teil in einer eigenen Zeile und streiche die Klebeflächen durch.',
+  '9.8.1': 'Zeichne den Baum von links nach rechts und schreibe an jedes Ende den ganzen Pfad. Schreibe die Rechnung mit dem Malpunkt daneben.',
+  '9.8.2': 'Schreibe an jeden Ast seine Wahrscheinlichkeit, auch ungekürzt. Markiere die Pfade des Ereignisses farbig und schreibe ihre Produkte untereinander.',
+  '9.8.3': 'Schreibe zuerst auf, was das Gegenereignis ist. Rechne seine Wahrscheinlichkeit und ziehe sie von 1 ab.',
+  '9.8.4': 'Lege eine Tabelle an mit Anzahl, Gesamtzahl und Anteil. Schreibe beim Hochrechnen dazu, ob die Stichprobe zur ganzen Gruppe passt.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -636,6 +653,52 @@ const wortspeicher = {
     w('ausgehöhlt', 'M', 'Aus dem Körper ist ein Teil herausgenommen, zum Beispiel eine Bohrung in einem Rohr.'),
     w('Kreisring', 'M', 'Die Fläche zwischen zwei Kreisen mit demselben Mittelpunkt, wie bei einem Rohr von oben.'),
   ],
+  // Kapitel 8 (ADR 0085): „Baumdiagramm“, „Stufe“, „Pfad“ und „Ast“ ab F; „Produktregel“, „Summenregel“ und P(…) ab G; „Gegenereignis“ ab F,
+  // die Schreibweise Ā ab M; „ohne Zurücklegen“ ab M. Ereignisse heißen A und B, nie E.
+  '9.8.1': [
+    w('Baumdiagramm', 'F', 'Ein Bild, das alle Möglichkeiten zeigt. Jede Stufe ist ein Schritt, jeder Ast eine Möglichkeit.'),
+    w('Stufe', 'F', 'Ein Schritt im Baumdiagramm, zum Beispiel der erste Wurf oder die zweite Wahl.'),
+    w('Pfad', 'F', 'Ein Weg im Baumdiagramm vom Anfang bis zu einem Ende. Jeder Pfad ist ein Ergebnis.'),
+    w('Möglichkeit', 'F', 'Eine Art, wie etwas ausgehen oder gewählt werden kann.'),
+    w('Zählprinzip', 'G', 'Die Anzahlen der Möglichkeiten jeder Stufe werden malgenommen: 3 Hosen und 4 T-Shirts geben 3 · 4 = 12 Outfits.'),
+    w('Reihenfolge', 'M', 'Welches zuerst kommt und welches danach. Zählt die Reihenfolge, sind AB und BA verschieden.'),
+    w('Wiederholung', 'M', 'Dasselbe Zeichen darf noch einmal vorkommen. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger.'),
+    w('Kontrollwert', 'M', 'Ein Wert, mit dem du deine Lösung im Heft überprüfst.'),
+    w('Bedingung', 'E', 'Eine Regel, die nicht alle Möglichkeiten erlaubt, zum Beispiel: Die erste Ziffer ist nicht 0.'),
+  ],
+  '9.8.2': [
+    w('Baumdiagramm', 'F', 'Ein Bild, das alle Möglichkeiten zeigt. Am Ast steht die Wahrscheinlichkeit.'),
+    w('Ast', 'F', 'Eine Linie im Baumdiagramm. An ihr steht die Wahrscheinlichkeit für diesen Schritt.'),
+    w('Pfad', 'F', 'Ein Weg im Baumdiagramm vom Anfang bis zu einem Ende, zum Beispiel erst Rot, dann Blau.'),
+    w('Wahrscheinlichkeit', 'F', 'Eine Zahl von 0 bis 1, die sagt, wie sicher etwas eintritt.'),
+    w('Produktregel', 'G', 'Entlang eines Pfades werden die Wahrscheinlichkeiten malgenommen: 1⁄2 · 1⁄2 = 1⁄4.'),
+    w('Summenregel', 'G', 'Gehören mehrere Pfade zu einem Ereignis, werden ihre Wahrscheinlichkeiten addiert: 1⁄4 + 1⁄4 = 1⁄2.'),
+    w('mit Zurücklegen', 'G', 'Die gezogene Kugel kommt zurück in den Beutel. Auf jeder Stufe ist alles wie am Anfang.'),
+    w('ohne Zurücklegen', 'M', 'Die gezogene Kugel bleibt draußen. Auf der nächsten Stufe ist eine Kugel weniger im Beutel.'),
+    w('verkürztes Baumdiagramm', 'M', 'Ein Baum, der nur die wichtigen Ergebnisse unterscheidet, zum Beispiel „6“ und „keine 6“.'),
+    w('fair', 'E', 'Ein Spiel ist fair, wenn alle die gleiche Gewinnwahrscheinlichkeit haben.'),
+  ],
+  '9.8.3': [
+    w('Ereignis', 'F', 'Eine Sammlung von Ergebnissen, zum Beispiel „gerade Zahl“ beim Würfeln.'),
+    w('Gegenereignis', 'F', 'Alle Ergebnisse, die nicht zum Ereignis gehören. Gegenereignis von „eine 6“ ist „keine 6“.'),
+    w('mindestens', 'F', 'Diese Anzahl oder mehr: „mindestens einmal“ heißt einmal oder öfter.'),
+    w('keinmal', 'F', 'Gar nicht. „Keinmal Kopf“ heißt: immer Zahl.'),
+    w('höchstens', 'G', 'Diese Anzahl oder weniger: „höchstens 2“ heißt 1 oder 2.'),
+    w('Ā', 'M', 'Die Schreibweise für das Gegenereignis von A. Es gilt P(Ā) = 1 − P(A).'),
+    w('Kontrollwert', 'M', 'Ein Wert, mit dem du deine Lösung im Heft überprüfst.'),
+  ],
+  '9.8.4': [
+    w('relative Häufigkeit', 'F', 'Wie oft etwas eingetreten ist, geteilt durch die Zahl aller Versuche: 15 von 60 sind 15⁄60 = 1⁄4.'),
+    w('Schätzwert', 'F', 'Ein Wert, der nur ungefähr stimmt. Die relative Häufigkeit ist ein Schätzwert für die Wahrscheinlichkeit.'),
+    w('Stichprobe', 'F', 'Ein Teil einer Gruppe, der befragt oder geprüft wird.'),
+    w('Anteil', 'F', 'Ein Teil vom Ganzen, als Bruch, Dezimalzahl oder in Prozent.'),
+    w('Versuchsreihe', 'G', 'Ein Zufallsexperiment, das oft hintereinander durchgeführt und notiert wird.'),
+    w('hochrechnen', 'G', 'Vom Anteil in der Stichprobe auf die ganze Gruppe schließen.'),
+    w('Umfrage', 'G', 'Eine Befragung von Personen zu einer Frage.'),
+    w('repräsentativ', 'M', 'Eine Stichprobe ist repräsentativ, wenn sie die ganze Gruppe gut abbildet: zufällig gewählt und groß genug.'),
+    w('gezinkt', 'M', 'Absichtlich verändert, sodass ein Ergebnis öfter kommt, zum Beispiel ein Würfel mit zu vielen Sechsen.'),
+    w('Rückfangmethode', 'E', 'Man markiert Tiere, lässt sie frei und fängt später wieder welche. Der Anteil markierter Tiere im Fang gilt für den ganzen Bestand.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -728,6 +791,15 @@ const merkzettel = {
   '9.7.5-R2': { regel: 'Aus dem Volumen bekommst du die Körperhöhe: h_K = 3 · V : G. Für das Volumen brauchst du die Körperhöhe, nicht die Seitenhöhe.', beispiel: 'V = 60 cm³, G = 36 cm²\nh_K = 3 · 60 cm³ : 36 cm² = 5 cm' },
   '9.7.6-K1': { regel: 'Zerlege den Körper in Teilkörper und addiere ihre Volumen. Was herausgebohrt oder ausgefräst ist, ziehst du ab.', beispiel: 'Würfel 4 cm mit Pyramide obendrauf, h_K = 3 cm\n64 cm³ + 16 cm² · 3 cm : 3 = 80 cm³' },
   '9.7.6-K2': { regel: 'Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teilkörper aneinanderstoßen, fällt die Klebefläche bei beiden weg.', beispiel: 'zwei Würfel 2 cm übereinander\n2 · 24 cm² − 2 · 4 cm² = 40 cm²' },
+  // Kapitel 8 (ADR 0085)
+  '9.8.1-Z1': { regel: 'Im Baumdiagramm ist jeder Pfad eine Möglichkeit. Hat jede Stufe gleich viele Äste, nimmst du die Anzahlen mal.', beispiel: '2 Hosen und 3 T-Shirts\n2 · 3 = 6 Outfits\nMünze zweimal: KK, KZ, ZK, ZZ' },
+  '9.8.1-Z2': { regel: 'Zählprinzip: Nimm die Anzahlen der Möglichkeiten jeder Stelle mal. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger.', beispiel: 'Code mit 3 Ziffern: 10 · 10 · 10 = 1000\nohne Wiederholung: 10 · 9 · 8 = 720' },
+  '9.8.2-P1': { regel: 'Produktregel: Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten an seinen Ästen. Ohne Zurücklegen ändern sich die Anzahlen.', beispiel: '3 rote und 2 blaue Kugeln\nmit Zurücklegen: 3⁄5 · 3⁄5 = 9⁄25\nohne Zurücklegen: 3⁄5 · 2⁄4 = 3⁄10' },
+  '9.8.2-P2': { regel: 'Summenregel: Gehören mehrere Pfade zu einem Ereignis, addierst du ihre Wahrscheinlichkeiten.', beispiel: 'Münze zweimal, genau einmal Kopf\nPfade KZ und ZK\n1⁄4 + 1⁄4 = 1⁄2' },
+  '9.8.3-N1': { regel: 'Das Gegenereignis besteht aus allen anderen Ergebnissen. Seine Wahrscheinlichkeit ist 1 minus die Wahrscheinlichkeit des Ereignisses.', beispiel: 'Ereignis: eine 6, also 1⁄6\nGegenereignis: keine 6\n1 − 1⁄6 = 5⁄6' },
+  '9.8.3-N2': { regel: '„Mindestens einmal“ ist das Gegenereignis von „keinmal“. Rechne 1 minus die Wahrscheinlichkeit für keinmal.', beispiel: 'zwei Würfe, mindestens eine 6\nkeine 6: 5⁄6 · 5⁄6 = 25⁄36\n1 − 25⁄36 = 11⁄36' },
+  '9.8.4-S1': { regel: 'Die relative Häufigkeit ist die Anzahl geteilt durch alle Versuche. Bei vielen Versuchen ist sie ein guter Schätzwert für die Wahrscheinlichkeit.', beispiel: '300 Würfe, 120-mal Seite\n120⁄300 = 2⁄5 = 0,4' },
+  '9.8.4-S2': { regel: 'Hochrechnen: Der Anteil in der Stichprobe gilt ungefähr für die ganze Gruppe. Die Stichprobe muss zufällig gewählt und groß genug sein.', beispiel: '12 von 40 Befragten fahren Rad\nSchule mit 600 Kindern\n600 · 12 : 40 = 180' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -819,6 +891,15 @@ const voraussetzungen = {
   '9.7.5-R2': ['9.7.5-R1', '9.7.4-P2'],
   '9.7.6-K1': ['9.7.3-V1', '9.7.5-R1', '8.6.X1-K1'],
   '9.7.6-K2': ['9.7.6-K1', '9.7.2-O1', '9.7.4-P1'],
+  // Kapitel 8 (ADR 0085)
+  '9.8.1-Z1': ['7.8.1-Z1'],
+  '9.8.1-Z2': ['9.8.1-Z1'],
+  '9.8.2-P1': ['9.8.1-Z1', '7.8.2-L1', '6.2.5-P1'],
+  '9.8.2-P2': ['9.8.2-P1', '7.8.3-N1', '6.2.2-U2'],
+  '9.8.3-N1': ['7.8.3-N1', '9.8.2-P1'],
+  '9.8.3-N2': ['9.8.3-N1', '9.8.2-P2'],
+  '9.8.4-S1': ['7.8.1-Z2', '6.8.4-H2'],
+  '9.8.4-S2': ['9.8.4-S1', '6.8.1-E2', '7.7.4-W1'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -910,10 +991,19 @@ const grundlagen = {
   '9.7.5-R2': 'Das Volumen mal 3 nehmen und durch die Grundfläche teilen',
   '9.7.6-K1': 'Einen Turm aus zwei Teilkörpern zerlegen und die beiden Volumen addieren',
   '9.7.6-K2': 'An zwei aufeinandergestellten Körpern die Klebefläche finden und bei beiden abziehen',
+  // Kapitel 8 (ADR 0085)
+  '9.8.1-Z1': 'Am fertigen Baumdiagramm die Pfade zählen und mit Anzahl mal Anzahl vergleichen',
+  '9.8.1-Z2': 'Bei zwei Glücksrädern die Felder zählen und die Anzahlen malnehmen',
+  '9.8.2-P1': 'Am fertigen Baum mit gleich wahrscheinlichen Ästen einen Pfad entlanggehen und die Brüche malnehmen',
+  '9.8.2-P2': 'Am fertigen Baum die markierten Pfade finden und ihre Wahrscheinlichkeiten addieren',
+  '9.8.3-N1': 'Beim Würfel oder Glücksrad die übrigen Ergebnisse nennen und 1 minus den Bruch rechnen',
+  '9.8.3-N2': 'Im fertigen Baum den Pfad „keinmal“ finden und seine Wahrscheinlichkeit von 1 abziehen',
+  '9.8.4-S1': 'Aus einer Tabelle Anzahl und Gesamtzahl ablesen und als Bruch schreiben',
+  '9.8.4-S2': 'In einer kleinen Umfrage den Anteil als Bruch ablesen und mit einem Faktor hochrechnen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 7/8/9 (ADR 0044). Für Klasse 9 liegt keine Niveauübersicht der Lehrkraft vor (ADR 0078).
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.7.') ? '3.3.2 Messen (Zylinder und Pyramide: Oberflächeninhalt und Volumen), Nummer nicht geprüft' : id.startsWith('9.6.') ? '3.3.2 Messen (Kreis: Umfang, Flächeninhalt, Kreisausschnitt), Nummer nicht geprüft' : id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('9.8.') ? '3.3.5 Daten und Zufall (mehrstufige Zufallsexperimente, Baumdiagramm, Stichproben), Nummer nicht geprüft' : id.startsWith('9.7.') ? '3.3.2 Messen (Zylinder und Pyramide: Oberflächeninhalt und Volumen), Nummer nicht geprüft' : id.startsWith('9.6.') ? '3.3.2 Messen (Kreis: Umfang, Flächeninhalt, Kreisausschnitt), Nummer nicht geprüft' : id.startsWith('9.5.') ? '3.3.4 Funktionaler Zusammenhang (quadratische Funktionen), Nummer nicht geprüft' : id.startsWith('9.4.') ? '3.3.2 Messen (Satz des Pythagoras), Nummer nicht geprüft' : id.startsWith('9.3.') ? '3.3.3 Raum und Form (Ähnlichkeit, Strahlensätze), Nummer nicht geprüft' : id.startsWith('9.2.') ? '3.3.1 Zahl – Variable – Operation (quadratische Gleichungen, Bruchgleichungen), Nummer nicht geprüft' : '3.2.1 Zahl – Variable – Operation (Potenzen und Wurzeln), Nummer nicht geprüft']));
 
 // IDs: Kapitel "9.1", Unterkapitel "9.1.3", Abstecher "9.1.X2", Lernziel "9.1.3-W2". Unterkapitel ohne feine Lernziele haben "9.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

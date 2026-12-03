@@ -683,3 +683,33 @@ Nachweise in 9.7 (`tools/pruefe-zylinder9.mjs`; auf F und G rechnet der Prüfer 
 | `wert`, `rechnung`, `urteil`, `paare`, `aussagen`, `frei` | Wie in 9.6. |
 
 Regeln, die die Prüfung in 9.7 erzwingt: Jede Aufgabe auf F hat ein Bild (oder Bildkarten) und keinen Anforderungsbereich III; auf G haben mindestens drei Aufgaben je Lernziel ein Bild; auf F und G nennt jede Rechenaufgabe mit π „Rechne mit π ≈ 3,14.“ oder 3,14 in der Rechnung, ohne Taschenrechner und ohne Runden; `toleranz` und „Runde …“ gehören zusammen und stehen nur mit `taschenrechner`; nie „Mantelfläche“, „Kegel“ oder „Kugel“; „Seitenkante“ erst ab M; Heftaufgaben genau in S1, S2, O1, P1 auf G und M und in K1, K2 auf M und E, jede mit Kontrollwert; im Bild stimmt jedes Maß mit der Zeichnung (beim Bau im Raum gemessen), das Mantelrechteck im Netz ist so lang wie der Umfang des Kreises, ein einzelner Zylinder und eine quadratische Pyramide passen zu den Zahlen ihres Nachweises; auch die Bilder der Bildkarten werden gemessen; auf F und G haben die Lösungen höchstens zwei Stellen nach dem Komma; Minus als „−“; jede Gleichung im Auftrag, in Hilfen und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben.
+
+## Klasse 9 Kapitel 8: Zufall und Wahrscheinlichkeit (ADR 0085)
+
+| Feld | Inhalt |
+|---|---|
+| `bild` (Art `baum`) | `{ art: "baum", aeste: [{ n, p?, kinder? }], ende?, werte?, markiert? }`: ein Baumdiagramm von links nach rechts. `n` ist der Name am Ende des Astes, `p` die Wahrscheinlichkeit am Ast (Text wie „2⁄5“ oder „0,4“, oder `{ luecke, nenner? }`: im Bild „(a)“, die Lücke (a) nimmt den Zähler über `nenner`). `ende: true` schreibt den Pfad als Ergebnis ans Ende, `werte` (`{ "R-B": "6⁄25" }`) einen Wert. `markiert` nennt Pfade (Namen mit „-“ verbunden), die rot und dick gezeichnet werden. |
+| `bild` (Art `bildpaar`) | Wie in 8.7, jetzt auch mit drei Bildern (Münze, Würfel, Glücksrad). |
+| `daten` | Versuchsreihe oder Umfrage als Tabelle; sie zählt in diesem Kapitel als Bild der Aufgabe. |
+| `format: "bruch"` mit `gekuerzt` | Wahrscheinlichkeit als vollständig gekürzter Bruch; ungekürzt ist „fast richtig“. |
+| `taschenrechner`, `toleranz` | Taschenrechner ab M, Toleranz 0,1 nur auf E mit „Runde …“. |
+
+Nachweise in 9.8 (`tools/pruefe-zufall9.mjs`; der Prüfer rechnet genau mit Brüchen, „x %“ ist x⁄100):
+
+| Art | Bedeutung |
+|---|---|
+| `wert` | Die Lösung hat den Wert des Terms `term`; `als: "prozent"` oder `"dezimal"`, `rund` (Stellen), `nenner` (die Lücke ist der Zähler), `option: true` (die richtige Antwort nennt den Wert). |
+| `pfad` | Die Lösung ist die Summe der Produkte entlang der `pfade` im Baum des Bildes, mit denselben Zusätzen wie `wert`. |
+| `anzahl` | Die Lösung ist das Produkt der `faktoren`; `blaetter`: der Baum hat so viele Pfade; `tabelle`: die Ergebnistabelle hat so viele Felder; `rueckwaerts`: das Produkt ist diese Zahl und die Lösung die Zahl der Faktoren. |
+| `pfadzahl` | Die Lösung ist die Zahl der `pfade`, und jeden gibt es im Baum. |
+| `stufe`, `astwert`, `ast`, `markiert` | Am Baum abgelesen: die Zahl der Äste je Knoten auf einer Stufe; der Zähler am Ast; der leere Ast mit der Lücke; der markierte Pfad ist die richtige Antwort. |
+| `geraet` | Die Zahl der Ergebnisse des Geräts `welches` im Bildpaar (Felder, Flächen, Kugeln, Münze 2), für eine Lücke oder als Faktor eines Nachweises `anzahl`. |
+| `folgen` | Folgen aus `namen` über `stufen`: die vollständige `liste`, die Zahl der Folgen mit `mindestens` (Name, Anzahl) oder die einzige Folge `ohne`. |
+| `gegen`, `gegenpaare` | Gegenereignis als Menge: aus Wörtern wie „höchstens 2“, „keine 6“, „ungerade Zahl“, „{1; 4; 6}“, „mindestens einmal Kopf“ oder aus `{ genau | mindestens | hoechstens: [Name, Anzahl] }`. |
+| `fair` | Die beiden Gewinnwahrscheinlichkeiten `a` und `b` ergeben 1; die richtige Antwort sagt „Fair.“ oder nennt den Spieler im Vorteil. |
+| `quadrat` | Das Quadrat der Lösung ist `von` (rückwärts aus P(RR)). |
+| `haeufigkeit`, `gesamt`, `meiste` | Aus Tabelle oder Säulendiagramm: Anzahl von `name` durch die Summe; die Summe; die Zeile mit dem größten Wert in `spalte` (oder ihr Eintrag in `wert`) ist die richtige Antwort. |
+| `anteil`, `rueckfang` | Hochrechnen: `teil` von `ganz` auf `von`; Rückfangmethode: `markiert` · `fang` : `darin`. |
+| `rechnung`, `urteil`, `aussagen`, `paare`, `frei` | Wie in 9.6; Werte in „Richtig ist …“ dürfen Brüche sein. |
+
+Regeln, die die Prüfung in 9.8 erzwingt: Jede Aufgabe auf F hat ein Bild oder eine Tabelle und keinen Anforderungsbereich III; an jedem Knoten eines Baums ergeben die Äste zusammen 1 (leere Äste mit der Lösung ihrer Lücke), Werte am Ende sind die Produkte, markierte Pfade gibt es; Brüche sind vollständig gekürzt und gelten ungekürzt als „fast richtig“; Taschenrechner nur ab M, „Runde …“ mit Toleranz 0,1 nur auf E; auf F kein P(…), keine Produkt- oder Summenregel; Ā und „ohne Zurücklegen“ erst ab M; nie Urne, Fakultät, Binomialkoeffizient, Lotto, Geld, „Pfadmultiplikationsregel“ oder ein Ereignis E; Heftaufgaben nur bei Z1, P1, P2, N2 und S2 auf M und E, mit „Im Heft:“ und Kontrollwert als Lücke; Minus als „−“; jede Gleichung im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben.

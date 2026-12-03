@@ -656,6 +656,16 @@ const KIND = {
   'pyr-dreieck-ganz': 'Du teilst beim Seitendreieck jetzt durch 2.',
   'pyr-ein-dreieck': 'Du nimmst jetzt alle Seitendreiecke.',
   'schraegbild-ellipse-kreis': 'Du zeichnest den Kreis im Schrägbild jetzt als Ellipse.',
+  // Klasse 9, Kapitel 8 (ADR 0085)
+  'pfad-addiert': 'Du nimmst entlang eines Pfades jetzt die Wahrscheinlichkeiten mal.',
+  'pfade-multipliziert': 'Du addierst jetzt die Wahrscheinlichkeiten verschiedener Pfade.',
+  'aeste-nicht-eins': 'Du weißt jetzt: Die Äste an einer Stelle ergeben zusammen 1.',
+  'ohne-zuruecklegen-gleich': 'Du zählst jetzt nach jedem Ziehen ohne Zurücklegen eine Kugel weniger.',
+  'zaehlprinzip-addiert': 'Du nimmst die Anzahlen der Stufen jetzt mal und addierst sie nicht.',
+  'mindestens-n-mal-p': 'Du rechnest „mindestens einmal“ jetzt mit 1 minus „keinmal“.',
+  'gegenereignis-falsch': 'Du nimmst für das Gegenereignis jetzt alle anderen Ergebnisse.',
+  'stichprobe-unpassend': 'Du achtest jetzt darauf: Eine Stichprobe muss zur ganzen Gruppe passen.',
+  'hochrechnen-vertauscht': 'Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1175,6 +1185,16 @@ export const fehlvorstellungen = {
   'pyr-dreieck-ganz': fv('Rechnet beim Seitendreieck Grundkante mal Seitenhöhe und teilt nicht durch 2.', 'Ein Dreieck ist halb so groß wie das Rechteck darum: a · h_s : 2.'),
   'pyr-ein-dreieck': fv('Nimmt für den Mantel der Pyramide nur ein Seitendreieck oder nicht alle.', 'Der Mantel besteht aus allen Seitendreiecken. Eine quadratische Pyramide hat vier davon.'),
   'schraegbild-ellipse-kreis': fv('Zeichnet die Grundfläche des Zylinders im Schrägbild als Kreis statt als Ellipse.', 'Von schräg oben sieht ein Kreis flach aus. Zeichne eine Ellipse, so breit wie der Durchmesser und halb so hoch.'),
+  // Klasse 9, Kapitel 8 (ADR 0085)
+  'pfad-addiert': fv('Addiert die Wahrscheinlichkeiten entlang eines Pfades, statt sie zu multiplizieren (zweimal Rot bei 2⁄5: 2⁄5 + 2⁄5 = 4⁄5).', 'Entlang eines Pfades wird malgenommen (Produktregel). Das Ergebnis ist kleiner als jeder Ast, denn beide Stufen müssen klappen.'),
+  'pfade-multipliziert': fv('Multipliziert die Wahrscheinlichkeiten verschiedener Pfade eines Ereignisses, statt sie zu addieren.', 'Verschiedene Pfade eines Ereignisses werden addiert (Summenregel). Jeder Pfad ist ein eigener Weg zum Ereignis.'),
+  'aeste-nicht-eins': fv('Ergänzt einen Ast im Baumdiagramm so, dass die Äste an einem Knoten nicht zusammen 1 ergeben.', 'Von jedem Punkt im Baum gehen alle Möglichkeiten aus. Ihre Wahrscheinlichkeiten ergeben zusammen 1.'),
+  'ohne-zuruecklegen-gleich': fv('Rechnet beim Ziehen ohne Zurücklegen auf der zweiten Stufe mit denselben Anzahlen wie auf der ersten (oder zählt bei Codes ohne Wiederholung wie mit Wiederholung).', 'Nach dem ersten Zug fehlt eine Kugel: Zähler und Nenner werden kleiner. Ohne Wiederholung hat jede weitere Stelle eine Möglichkeit weniger.'),
+  'zaehlprinzip-addiert': fv('Addiert die Anzahlen der Möglichkeiten der Stufen, statt sie zu multiplizieren (3 Hosen und 4 T-Shirts gäben 7 Outfits).', 'Zu jeder Hose passt jedes T-Shirt. Zeichne den Baum: An jedem der 3 Äste hängen 4 Äste, das sind 3 · 4 = 12 Pfade.'),
+  'mindestens-n-mal-p': fv('Rechnet „mindestens einmal“ als n · p (bei zwei Würfen 1⁄6 + 1⁄6 = 1⁄3; bei sechs Würfen sei eine 6 sicher).', 'Die Summe n · p zählt Pfade doppelt und kann größer als 1 werden. Rechne 1 − P(keinmal).'),
+  'gegenereignis-falsch': fv('Nennt als Gegenereignis nicht alle übrigen Ergebnisse (zu „mindestens 3“ sei „höchstens 3“ oder „eine 1“ das Gegenereignis).', 'Ereignis und Gegenereignis teilen alle Ergebnisse auf: Jedes Ergebnis gehört zu genau einem von beiden.'),
+  'stichprobe-unpassend': fv('Hält eine kleine oder einseitig ausgewählte Stichprobe für aussagekräftig (nur Freunde, nur Vereinsmitglieder, wer sich selbst meldet).', 'Eine Stichprobe soll die ganze Gruppe abbilden: zufällig ausgewählt, aus allen Teilen der Gruppe und nicht zu klein.'),
+  'hochrechnen-vertauscht': fv('Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe).', 'Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

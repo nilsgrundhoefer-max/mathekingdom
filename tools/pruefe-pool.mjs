@@ -26,6 +26,7 @@ import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } fr
 import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichungen } from './pruefe-pythagoras9.mjs';
 import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pruefe-kreis9.mjs';
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
+import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
 import { pruefeParabel9Aufgabe, istParabel9Lernziel, parabel9Gleichungen } from './pruefe-parabeln9.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
@@ -138,6 +139,7 @@ let aehnlich9Modus = false;
 let pyth9Modus = false;
 let kreis9Modus = false;
 let zylinder9Modus = false;
+let zufall9Modus = false;
 let parabel9Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
@@ -195,6 +197,7 @@ function gleichungenIn(text) {
   if (parabel9Modus) return parabel9Gleichungen(text);
   if (kreis9Modus) return kreis9Gleichungen(text);
   if (zylinder9Modus) return zylinder9Gleichungen(text);
+  if (zufall9Modus) return zufall9Gleichungen(text);
   if (bruchModus) return bGleichungen(text);
   if (funktion8Modus) return f8Gleichungen(text);
   if (lgs8Modus) return lgs8Gleichungen(text);
@@ -2037,6 +2040,8 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (Boolean(a.daten) && (a.lernziel.startsWith('5.6.') || a.lernziel.startsWith('5.8.')))
   // Klasse 9, Kapitel 2 (ADR 0079): Die Wertetabelle ist das Bild der Aufgabe.
   || (istQuadrat9Lernziel(a.lernziel) && (Boolean(a.daten) || a.format === 'tabelle'))
+  // Klasse 9, Kapitel 8 (ADR 0085): Versuchsreihen und Umfragen stehen als Tabelle da (kein Simulator); die Tabelle ist das Bild der Aufgabe.
+  || (istZufall9Lernziel(a.lernziel) && Boolean(a.daten))
   // Klasse 9, Kapitel 5 (ADR 0082): Wertetabelle und Bildkarten mit Parabeln sind das Bild der Aufgabe.
   || (istParabel9Lernziel(a.lernziel) && (a.format === 'tabelle' || (a.optionen ?? []).some((o) => o.bild)))
   || (istBruchLernziel(a.lernziel) && bruchHatBild(a))
@@ -2453,6 +2458,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   parabel9Modus = istParabel9Lernziel(a.lernziel);
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
+  zufall9Modus = istZufall9Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2504,6 +2510,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeZylinder9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     zylinder9Modus = false;
+    continue;
+  }
+  // Klasse 9, Kapitel 8 (ADR 0085): Der eigene Prüfer rechnet jede Wahrscheinlichkeit genau mit Brüchen nach und prüft die Baumdiagramme (tools/pruefe-zufall9.mjs).
+  if (zufall9Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeZufall9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    zufall9Modus = false;
     continue;
   }
   if (bruchModus) {
@@ -2690,6 +2703,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   parabel9Modus = k.id === '9.5';
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
+  zufall9Modus = k.id === '9.8';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);
@@ -2731,6 +2745,7 @@ pyth9Modus = false;
 parabel9Modus = false;
 kreis9Modus = false;
 zylinder9Modus = false;
+zufall9Modus = false;
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (!f.beschreibung || !f.hinweis || !f.kind) melde(id, 'Fehlvorstellung ohne Beschreibung, Hinweis oder Kindersatz');
 // Kindersätze für Aha-Momente (ADR 0017): einfache Sprache, ein Satz, ohne Fachsprache der Lehrkraft.
 for (const [id, f] of Object.entries(pool.fehlvorstellungen)) if (f.kind && (!/^Du /.test(f.kind) || /, (der|die|das|den|dem|wenn|weil|dass|ob|obwohl|durch|mit|in|wo)\b|;/.test(f.kind) || f.kind.length > 110)) melde(id, `Kindersatz nicht in einfacher Sprache: ${f.kind}`);
