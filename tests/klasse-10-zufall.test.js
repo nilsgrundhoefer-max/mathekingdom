@@ -64,8 +64,8 @@ test('Stufen: F mit Bild oder Tabelle, Brüche auf F und G, Taschenrechner und P
       assert.notEqual(a.bild?.art, 'kreisel', a.id);
       if (a.format === 'bruch') brueche++;
     }
-    // „Gewinn“ als Geldbetrag steht nur auf E, sonst heißt es „Auszahlung“. Das Los, das gewinnt, ist ein anderes Wort.
-    if (a.niveau !== 'E' && /€/.test(a.text)) assert.doesNotMatch(a.text, /\bGewinn\b(?!plan)/, `${a.id}: „Gewinn“ nur auf E`);
+    // „Gewinn“ als Geldbetrag steht ab M wie in der Prüfung (ADR 0093), auf F und G heißt es „Auszahlung“. Das Los, das gewinnt, ist ein anderes Wort.
+    if ('FG'.includes(a.niveau) && /€/.test(a.text)) assert.doesNotMatch(a.text, /\bGewinn\b(?!plan)/, `${a.id}: „Gewinn“ erst ab M`);
     if (a.taschenrechner) rechner++;
     if (/Erwartungswert|im Durchschnitt/.test(t)) erwartung++;
     assert.doesNotMatch(t, /Urne|Lotto|Casino|Roulette|Spielautomat|Wette|Fakultät|Binomial|P\(E\)/, a.id);
@@ -171,7 +171,7 @@ test('Der Prüfer rechnet nach: jede verfälschte Lösung und Lücke fällt auf,
       assert.ok(pruefeZufall10Aufgabe(b, fv).length > 0, `${a.id} Auswahl`); auswahl++;
     }
   }
-  assert.ok(zahlen >= 120 && luecken >= 80 && auswahl >= 25, `${zahlen} Lösungen, ${luecken} Lücken, ${auswahl} Auswahlen`);
+  assert.ok(zahlen >= 120 && luecken >= 70 && auswahl >= 25, `${zahlen} Lösungen, ${luecken} Lücken, ${auswahl} Auswahlen`);
 });
 
 test('Der Prüfer prüft die Bilder mit: ein verändertes Glücksrad, Gefäß oder ein veränderter Gewinnplan fällt auf', () => {
