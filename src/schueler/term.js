@@ -6,6 +6,8 @@
 // Gerechnet wird genau: Ein Term wird zu einer Summe von Gliedern (Polynom) mit Brüchen als Vorzahlen.
 // Dieses Modul kennt kein DOM. Der Prüfer des Aufgabenpools (tools/pruefe-terme.mjs) nutzt dieselbe Lesart.
 
+import { pruefePotenz } from './potenz.js';
+
 const ggt = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; };
 const Q = (z, n = 1) => { if (n < 0) { z = -z; n = -n; } const g = ggt(z, n); return { z: z / g, n: n / g }; };
 const qPlus = (a, b) => Q(a.z * b.n + b.z * a.n, a.n * b.n);
@@ -298,6 +300,8 @@ const ohneName = (text) => String(text ?? '').replace(/^\s*[A-Za-z]\s*=\s*/, '')
 // `form: 'formel'` (Formel umstellen): Groß- und Kleinbuchstaben sind verschiedene Variablen, verglichen wird durch Einsetzen,
 // jeder gleichwertige Term zählt (b = A : a oder b = A · 1 : a).
 export function pruefeTerm(aufgabe, eingabe) {
+  // Klasse 10 Kapitel 2 (ADR 0087): Potenzterme mit beliebigen Exponenten liest und prüft src/schueler/potenz.js.
+  if (aufgabe.form === 'potenz') return pruefePotenz(aufgabe, eingabe);
   if (aufgabe.form === 'formel') {
     const g = { gross: true }, text = ohneName(eingabe), b = liesTerm(text, g);
     if (!b) return { richtig: false, fehlvorstellung: null, nachbessern: 'term-lesen' };
@@ -330,6 +334,7 @@ export const NACHBESSERN_TERM = {
   'term-schreibweise': 'Fast richtig: Dein Term hat den richtigen Wert. Schreibe ihn noch kürzer: die Zahl vor die Variable, x statt 1x, − 2 statt + −2. Das kostet dich keinen Versuch.',
   'term-variable': 'In deinem Term steht ein Buchstabe, der nicht zur Formel gehört. Achte auf große und kleine Buchstaben. Das kostet dich keinen Versuch.',
   'term-ausklammern': 'Fast richtig: Dein Term hat den richtigen Wert. Klammere noch so weit wie möglich aus. Das kostet dich keinen Versuch.',
+  'term-potenz': 'Fast richtig: Dein Term hat den richtigen Wert. Fasse noch zusammen: Jede Basis steht nur einmal da, mit einem einzigen Exponenten. Das kostet dich keinen Versuch.',
   'term-wurzel': 'Fast richtig: Dein Term hat den richtigen Wert. Vereinfache noch die Wurzel: Unter der Wurzel darf keine Quadratzahl mehr als Faktor stecken. Das kostet dich keinen Versuch.',
 };
 

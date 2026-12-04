@@ -12,6 +12,11 @@ import { dreiecke10 } from './aufgaben/10-1-dreiecke.mjs';
 import { raum10 } from './aufgaben/10-1-raum.mjs';
 import { einheitskreis10 } from './aufgaben/10-1-einheitskreis.mjs';
 import { pruefung10 } from './aufgaben/10-1-pruefung.mjs';
+import { exponenten10 } from './aufgaben/10-2-exponenten.mjs';
+import { regeln10 } from './aufgaben/10-2-regeln.mjs';
+import { schreibweise10 } from './aufgaben/10-2-schreibweise.mjs';
+import { rational10 } from './aufgaben/10-2-rational.mjs';
+import { pruefung10Potenzen } from './aufgaben/10-2-pruefung.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 Trigonometrie (ADR 0086)
@@ -20,6 +25,12 @@ const ERZEUGER = [
   [101501501, raum10],
   [101601601, einheitskreis10],
   [101701701, pruefung10],
+  // Kapitel 2 Potenzen (ADR 0087)
+  [102101101, exponenten10],
+  [102201201, regeln10],
+  [102401401, schreibweise10],
+  [102501501, rational10],
+  [102601601, pruefung10Potenzen],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

@@ -1284,12 +1284,15 @@ export function eingabefelder(auf, a, gesperrt) {
       const einfach = (text) => text.split(/(\{\{\w+\}\})/).map((stueck) => { const m = stueck.match(/^\{\{(\w+)\}\}$/); return m ? (m[1].startsWith('hoch') ? h('sup', { class: 'hochluecke' }, luecke(m[1])) : luecke(m[1])) : stueck; });
       // Klasse 7 (ADR 0043), seit Version 0.66 in allen Klassen: Rechenzeichen, Klammer, Lücke, Einheit und Satzzeichen bleiben beim Umbruch zusammen.
       // Eine Zeile endet so nie mit „=“ oder „(“ und beginnt nie mit einem Punkt (Audit L051).
-      const mitLuecken = (text) => text.split(/((?:[=+−·:<>] )?(?:\d+(?=\{\{hoch))?\(?\{\{\w+\}\}\)?(?: (?:€|°C|°F|K|Grad|mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s)(?![\wäöü]))?[.,;!?]?)/).map((stueck, i) => (i % 2 ? h('span', { class: 'lueckensatz' }, einfach(stueck)) : stueck));
+      const mitLuecken = (text) => text.split(/((?:[=+−·:<>] )?(?:(?:\(−?[\d,]+\)|[\d,]+|[a-z]|\))(?=\{\{hoch))?\(?\{\{\w+\}\}\)?(?: (?:€|°C|°F|K|Grad|mm|cm|dm|m|km|g|kg|t|ml|l|min|h|s)(?![\wäöü]))?[.,;!?]?)/).map((stueck, i) => (i % 2 ? h('span', { class: 'lueckensatz' }, einfach(stueck)) : stueck));
       // Klasse 6 (ADR 0037): Steht eine Lücke im Zähler oder im Nenner, wird der Bruch gestapelt gezeichnet, mit dem Feld an seinem Platz.
       const BRUCH = /(?<!\{[^{}]*)((?:\d+\u202f)?(?:\{\{\w+\}\}|\d+)\u2044(?:\{\{\w+\}\}|\d+))/;
       const setze = (text) => text.split(BRUCH).map((stueck, i) => {
         if (i % 2 === 0 || !stueck.includes('{{')) return mitLuecken(stueck);
         const [, ganze, oben, unten] = stueck.match(/^(?:(\d+)\u202f)?(.+)\u2044(.+)$/);
+        // Klasse 10 Kapitel 2 (ADR 0087): Ein Bruch aus zwei Hochzahl-Lücken („7{{hochz}}⁄{{hochn}}“) ist ein Bruch als Exponent und steht oben.
+        if (/^\{\{hoch\w*\}\}$/.test(oben) && /^\{\{hoch\w*\}\}$/.test(unten)) return h('sup', { class: 'hochluecke hochbruchluecke' },
+          h('span', { class: 'bruch lueckenbruch' }, h('span', { class: 'bz' }, luecke(oben.slice(2, -2))), h('span', { class: 'bn' }, luecke(unten.slice(2, -2)))));
         const bruch = h('span', { class: 'bruch lueckenbruch' }, h('span', { class: 'bz' }, mitLuecken(oben)), h('span', { class: 'bn' }, mitLuecken(unten)));
         return ganze ? h('span', { class: 'gemischt' }, ganze, bruch) : bruch;
       });

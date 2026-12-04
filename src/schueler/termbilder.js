@@ -7,6 +7,7 @@
 // Jede Strecke mit derselben Variable ist gleich lang gezeichnet. Wie lang x wirklich ist, verrät das Bild nicht.
 import { h, s } from './dom.js';
 import { saeubereTerm } from './term.js';
+import { saeuberePotenz } from './potenz.js';
 
 const Z = (x) => Math.round(x * 100) / 100;
 const FARBE = { var: '#f6d7a7', var2: '#d6ecd2', zahl: '#cfe3f5' };
@@ -17,20 +18,27 @@ const breit = (t) => 8.6 * String(t ?? '').length;
 // Ein Textfeld und eine Tastenleiste mit den Variablen der Aufgabe und den Zeichen, die auf der Tastatur schwer zu finden sind.
 // Getippt gilt auch „-“ für „−“, „*“ für „·“, „/“ für „:“ und „^2“ für „²“.
 export function termEingabe(auf, letzte, gesperrt) {
+  // Klasse 10 Kapitel 2 (ADR 0087): `form: 'potenz'` gibt die Taste „xʸ“. Sie schreibt „^“; die Ziffern danach stehen als Exponent oben.
+  const potenz = auf.form === 'potenz';
   const feld = h('input', { name: 'term', class: 'termfeld', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, size: 20, disabled: gesperrt, value: letzte ?? '', 'aria-label': 'Dein Term',
-    oninput: (e) => { const f = e.target, neu = saeubereTerm(f.value, auf.form === 'formel'); if (neu !== f.value) { const ende = f.value.length - (f.selectionStart ?? f.value.length); f.value = neu; const p = Math.max(0, neu.length - ende); f.setSelectionRange?.(p, p); } } });
+    oninput: (e) => { const f = e.target, neu = potenz ? saeuberePotenz(f.value) : saeubereTerm(f.value, auf.form === 'formel'); if (neu !== f.value) { const ende = f.value.length - (f.selectionStart ?? f.value.length); f.value = neu; const p = Math.max(0, neu.length - ende); f.setSelectionRange?.(p, p); } } });
   const setze = (t) => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; feld.value = feld.value.slice(0, a) + t + feld.value.slice(b); const p = a + t.length; feld.focus(); feld.setSelectionRange?.(p, p); };
   const loesche = () => { const a = feld.selectionStart ?? feld.value.length, b = feld.selectionEnd ?? a; const von = a === b ? Math.max(0, a - 1) : a; feld.value = feld.value.slice(0, von) + feld.value.slice(b); feld.focus(); feld.setSelectionRange?.(von, von); };
   const knopf = (text, tue, label, klasse = '') => h('button', { type: 'button', class: `schlicht zeichentaste termtaste${klasse}`, disabled: gesperrt, 'aria-label': label, onclick: tue }, text);
   const NAME = { '+': 'plus', '−': 'minus', '·': 'mal', ':': 'geteilt', '(': 'Klammer auf', ')': 'Klammer zu', '²': 'hoch zwei', '³': 'hoch drei', '√': 'Wurzel' };
   // Klasse 9 (ADR 0078): `wurzel: true` gibt die Taste „√“. Sie gilt für das Zeichen direkt dahinter: 5√2, √(x + 1).
-  const zeichen = ['+', '−', '·', ':', '(', ')', ...(auf.hoch ? ['²'] : []), ...(auf.hoch === 3 ? ['³'] : []), ...(auf.wurzel ? ['√'] : [])];
+  const zeichen = potenz ? ['·', ':', '(', ')', '−', ...(auf.wurzel ? ['√'] : [])] : ['+', '−', '·', ':', '(', ')', ...(auf.hoch ? ['²'] : []), ...(auf.hoch === 3 ? ['³'] : []), ...(auf.wurzel ? ['√'] : [])];
+  const tippe = (t) => { setze(t); feld.dispatchEvent(new Event('input', { bubbles: true })); };
   return h('div', { class: 'zeicheneingabe termeingabe' },
     h('span', { class: 'zahlfeld' }, auf.vor && h('span', { class: 'termvor' }, auf.vor), feld),
     h('div', { class: 'zeichentasten', role: 'group', 'aria-label': 'Zeichen eintippen' },
       (auf.variablen ?? ['x']).map((v) => knopf(v, () => setze(v), `Variable ${v}`, ' variable')),
       zeichen.map((t) => knopf(t, () => setze(t), `Zeichen ${NAME[t]}`)),
-      knopf('⌫', loesche, 'Letztes Zeichen löschen')));
+      potenz && knopf('xʸ', () => tippe('^'), 'Exponent: Die nächsten Ziffern stehen oben', ' hochtaste'),
+      knopf('⌫', loesche, 'Letztes Zeichen löschen')),
+    potenz && h('p', { class: 'klein termhinweis' }, auf.hochbruch
+      ? 'Exponent: Tippe xʸ und dann die Zahl, zum Beispiel xʸ −3. Ein Bruch als Exponent steht in Klammern: xʸ (1/2).'
+      : 'Exponent: Tippe xʸ und dann die Zahl, zum Beispiel xʸ 7 oder xʸ −3.'));
 }
 export const liesTermEingabe = (formular) => { const v = formular.elements.term?.value.trim() ?? ''; return { eingabe: v, leer: !v }; };
 

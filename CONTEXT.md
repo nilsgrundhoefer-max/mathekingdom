@@ -134,8 +134,20 @@ _Avoid_: Sinussatz, Kosinussatz, Bogenmaß, arcsin
 Der **Einheitskreis** hat den Radius 1 um den Nullpunkt; ein Punkt auf ihm zum Winkel α hat die Koordinaten (cos α | sin α), auch für Winkel über 90°. Die **Sinusfunktion** ordnet jedem Winkel seinen Sinus zu; ihr Graph wird von 0° bis 360° gezeigt. Beide stehen in 10.1.6, Pflicht ab M. Die **Periode** (360°) steht ab M.
 _Avoid_: Bogenmaß, Amplitude, Sinuskurve mit Parametern (gehört zu Kapitel 7* des Buchs, das entfällt)
 
+**Basis, Exponent**:
+Ab Klasse 10 die Wörter für die Teile einer Potenz: Bei 2⁵ ist 2 die **Basis** und 5 der **Exponent**. Der Wortspeicher erklärt sie mit Grundzahl und Hochzahl, den Wörtern aus Klasse 5 bis 9; dort bleiben die alten Wörter stehen. Ein **negativer Exponent** heißt Kehrwert (2⁻³ = 1⁄8), ein **Bruch als Exponent** heißt Wurzel (8¹⁄³ = ∛8, Klasse 10 Kapitel 2.5, Pflicht ab M).
+_Avoid_: Hochzahl, Grundzahl (ab Klasse 10), Potenzwert als Name der Basis
+
+**Potenzgesetze**:
+Die Regeln für das Rechnen mit Potenzen (Klasse 10 Kapitel 2): Bei **gleicher Basis** werden die Exponenten beim Multiplizieren addiert und beim Dividieren subtrahiert; beim Potenzieren einer Potenz werden sie multipliziert; bei **gleichem Exponenten** werden die Basen multipliziert oder dividiert. Sie gelten nur für Mal und Geteilt, nie für Plus und Minus.
+_Avoid_: Potenzregeln für Summen, Hochzahlregeln
+
+**Potenz-Eingabe**:
+Die Term-Eingabe für Potenzen ab Niveaustufe M in Klasse 10 Kapitel 2, mit der Taste xʸ für beliebige ganze Exponenten und Brüche als Exponenten. Ein Term ist **fertig**, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben. „Schreibe ohne negativen Exponenten“ ist eine eigene Aufgabenart mit Bruch. F und G tragen nur den Exponenten in eine Lücke ein.
+_Avoid_: Hochzahl-Taste, Caret-Eingabe
+
 **Prüfungsaufgaben**:
-Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1.
+Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“).
 _Avoid_: Probeprüfung (ein ganzer Prüfungsdurchgang ist eine spätere Idee)
 
 **Rundungstoleranz**:

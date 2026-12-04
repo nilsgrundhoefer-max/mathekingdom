@@ -5,7 +5,7 @@ Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 10, Differenzierende A
 Klasse 10 dient ganz der Vorbereitung auf die Abschlussprüfung. Die Prüfung liegt Anfang Mai; bis dahin läuft das ganze Jahr auf sie zu.
 
 Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel 1 bis 6, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 6.
-Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Gebaut ist bisher Kapitel 1.
+Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Die Lernziele von Kapitel 2 stammen aus der Fragerunde am 04.12.2026 (ADR 0087). Gebaut sind bisher Kapitel 1 und 2.
 
 ## Regeln
 
@@ -13,7 +13,7 @@ Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels,
 - **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
 - **EXTRA am Computer** (Tabellenkalkulation, Alternative Anlageformen): lässt sich nicht automatisch auswerten und entfällt.
 - **Sternchen** (nicht verbindlich für den Hauptschulabschluss): Marke „Pflicht ab M“ mit Aufgaben auf allen vier Stufen (ADR 0044). Das gilt für 2.5, 4.3 und 4.4, dazu für 1.6, obwohl das Buch dort kein Sternchen setzt (die Prüfung fragt den Einheitskreis kaum ab).
-- **Prüfungsaufgaben**: Jedes Kapitel endet mit einem Meilenstein „Prüfungsaufgaben“. Auf M und E sind die Aufgaben lang und mehrteilig wie in A2 und B, auf F und G kurz wie in A1.
+- **Prüfungsaufgaben**: Jedes Kapitel endet mit einem Meilenstein „Prüfungsaufgaben“. Auf M und E sind die Aufgaben lang und mehrteilig wie in A2 und B, auf F und G kurz wie in A1. Ausnahme ist Kapitel 2 „Potenzen“: Dort sind die Prüfungsaufgaben auf allen Stufen kurz und ohne Taschenrechner wie in A1.
 - **Taschenrechner**: Jede Aufgabe sagt, ob sie mit oder ohne Taschenrechner gerechnet wird. Gerundet wird auf eine Stelle nach dem Komma (Längen, Flächen, Winkel).
 - **Wiederholter Stoff** (Kapitel 3, 4.2, 5.1 bis 5.5 und 6) wird auf Prüfungsniveau gehoben. Die Lernziele aus Klasse 7 bis 9 stehen als Voraussetzung davor.
 - **Merkzettel** sind die Formelsammlung der Kinder.
@@ -50,12 +50,16 @@ Gebaut in Version 0.103 (ADR 0086): 13 Lernziele, zusammen 312 Aufgaben, 6 je Ni
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 2.1 | Potenzen mit einer ganzen Zahl als Exponent |  | Ich kann Potenzen mit einer ganzen Zahl im Exponenten berechnen. |
-| 2.2 | Potenzen mit gleicher Basis |  | Ich kann die Rechenregeln für Potenzen mit gleicher Basis anwenden. |
-| 2.3 | Potenzen mit gleichem Exponenten |  | Ich kann die Rechenregeln für Potenzen mit gleichem Exponenten anwenden. |
-| 2.4 | Wissenschaftliche Schreibweise |  | Ich kenne die wissenschaftliche Schreibweise und kann Potenzen in verschiedene Schreibweisen umwandeln. |
-| 2.5 | Potenzen mit einer rationalen Zahl als Exponent | Pflicht ab M | Ich kann die Rechenregeln für Potenzen mit einer rationalen Zahl im Exponenten anwenden. |
-| 2.6 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner. |
+| 2.1 | Potenzen mit einer ganzen Zahl als Exponent |  | **N1** Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.<br>**N2** Ich kann Potenzen mit ganzem Exponenten vergleichen und ordnen und dabei auf Vorzeichen, Klammern und Brüche als Basis achten. |
+| 2.2 | Potenzen mit gleicher Basis |  | **B1** Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.<br>**B2** Ich kann Potenzen potenzieren und die Regeln für Potenzen mit gleicher Basis verbinden. |
+| 2.3 | Potenzen mit gleichem Exponenten |  | **H1** Ich kann Potenzen mit gleichem Exponenten multiplizieren und dividieren.<br>**H2** Ich kann die Potenzgesetze rückwärts nutzen, geschickt rechnen und die passende Regel wählen. |
+| 2.4 | Wissenschaftliche Schreibweise |  | **W1** Ich kann Zahlen in die wissenschaftliche Schreibweise und zurück umwandeln, auch mit Vorsätzen wie Kilo, Mega, Milli und Mikro.<br>**W2** Ich kann mit Zahlen in wissenschaftlicher Schreibweise rechnen und Sachaufgaben lösen. |
+| 2.5 | Potenzen mit einer rationalen Zahl als Exponent | Pflicht ab M | **R1** Ich kann Potenzen mit einem Bruch als Exponenten und Wurzeln ineinander umwandeln und berechnen.<br>**R2** Ich kann die Potenzgesetze auf Potenzen mit einem Bruch als Exponenten anwenden. |
+| 2.6 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner. |
+
+Gebaut in Version 0.104 (ADR 0087): 11 Lernziele, zusammen 264 Aufgaben, 6 je Niveau und Lernziel. Das Kapitel läuft ohne Taschenrechner; nur zehn Sachaufgaben auf M und E in W2 und P1 erlauben ihn. F und G tragen nur Exponenten in Lücken ein, ab M gibt es die Term-Eingabe mit der Taste xʸ. Ein Term ist fertig, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben. 2.4 wiederholt auf F und G den Stoff aus Klasse 9 (9.1.2) und rechnet auf M und E. Ab Klasse 10 heißen die Wörter „Basis“ und „Exponent“. Heftaufgaben in B2, H2, W2 und P1 je eine auf M und E, zusammen 8, jede mit Kontrollwert.
+
+Die Prüfungsaufgaben in 2.6 weichen von der Regel oben ab: Sie sind auf allen Stufen kurz und ohne Taschenrechner wie im Pflichtteil A1 („Welche Zahl muss eingesetzt werden?“, auch mit Wurzeln), weil die Prüfung Potenzen fast nur dort abfragt. Auf M und E kommen eine Fehlersuche und je zwei Sachaufgaben mit wissenschaftlicher Schreibweise dazu.
 
 ## Kapitel 3: Körper
 

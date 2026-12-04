@@ -25,6 +25,7 @@ import { pruefeQuadrat9Aufgabe, istQuadrat9Lernziel, quadrat9Gleichungen } from 
 import { pruefeAehnlich9Aufgabe, istAehnlich9Lernziel, aehnlich9Gleichungen } from './pruefe-aehnlich9.mjs';
 import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichungen } from './pruefe-pythagoras9.mjs';
 import { pruefeTrig10Aufgabe, istTrig10Lernziel, trig10Gleichungen } from './pruefe-trig10.mjs';
+import { pruefePotenz10Aufgabe, istPotenz10Lernziel, potenz10Gleichungen } from './pruefe-potenzen10.mjs';
 import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pruefe-kreis9.mjs';
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
@@ -51,7 +52,7 @@ const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
 const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung', 'boxplot', 'loesungen'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
-const SCHLUESSEL = ['taschenrechner', 'was', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
+const SCHLUESSEL = ['hochbruch', 'taschenrechner', 'was', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
   'zeilen', 'buendeln', 'urliste', 'daten', 'auch',
   'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts', 'skala',
@@ -139,6 +140,8 @@ let quad9Modus = false;
 let aehnlich9Modus = false;
 let pyth9Modus = false;
 let trig10Modus = false;
+// Klasse 10 Kapitel 2 (ADR 0087): Potenzterme mit ganzen und gebrochenen Exponenten (tools/pruefe-potenzen10.mjs).
+let potenz10Modus = false;
 let kreis9Modus = false;
 let zylinder9Modus = false;
 let zufall9Modus = false;
@@ -197,6 +200,7 @@ function gleichungenIn(text) {
   if (aehnlich9Modus) return aehnlich9Gleichungen(text);
   if (pyth9Modus) return pythagoras9Gleichungen(text);
   if (trig10Modus) return trig10Gleichungen(text);
+  if (potenz10Modus) return potenz10Gleichungen(text);
   if (parabel9Modus) return parabel9Gleichungen(text);
   if (kreis9Modus) return kreis9Gleichungen(text);
   if (zylinder9Modus) return zylinder9Gleichungen(text);
@@ -2459,6 +2463,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   aehnlich9Modus = istAehnlich9Lernziel(a.lernziel);
   pyth9Modus = istPythagoras9Lernziel(a.lernziel);
   trig10Modus = istTrig10Lernziel(a.lernziel);
+  potenz10Modus = istPotenz10Lernziel(a.lernziel);
   parabel9Modus = istParabel9Lernziel(a.lernziel);
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
@@ -2500,6 +2505,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeTrig10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     trig10Modus = false;
+    continue;
+  }
+  // Klasse 10, Kapitel 2 (ADR 0087): Der eigene Prüfer rechnet jeden Potenzterm nach (tools/pruefe-potenzen10.mjs).
+  if (potenz10Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefePotenz10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    potenz10Modus = false;
     continue;
   }
   // Klasse 9, Kapitel 5 (ADR 0082): Der eigene Prüfer rechnet jede Parabel nach (tools/pruefe-parabeln9.mjs).
@@ -2677,7 +2689,8 @@ for (const l of mitAufgaben) for (const n of NIVEAUS) {
   const folge = gruppe.map((a) => a.afb), sollFolge = Array.from({ length: soll }, (_, i) => AFB_FOLGE[n][i % PRO_GRUPPE]);
   if (folge.join() !== sollFolge.join()) melde(`${l} ${n}`, `Anforderungsbereiche ${folge.join(', ')} statt ${sollFolge.join(', ')}`);
   const bilder = gruppe.filter(hatBild).length;
-  if (bilder < (BILDER_JE_GRUPPE[n] ?? 0)) melde(`${l} ${n}`, `nur ${bilder} Aufgaben mit Bild, nötig sind ${BILDER_JE_GRUPPE[n]}`);
+  // Klasse 10 Kapitel 2 (ADR 0087, Fragerunde Frage 10): Potenzen sind rechnerisch. Bilder nur, wo sie tragen; auf F steht die Rechnung ausgeschrieben.
+  if (!istPotenz10Lernziel(l) && bilder < (BILDER_JE_GRUPPE[n] ?? 0)) melde(`${l} ${n}`, `nur ${bilder} Aufgaben mit Bild, nötig sind ${BILDER_JE_GRUPPE[n]}`);
   // Keine zwei Aufgaben einer Gruppe mit demselben Text und denselben Antworten.
   const gesehen = new Set();
   for (const a of gruppe) {
@@ -2712,6 +2725,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   aehnlich9Modus = k.id === '9.3';
   pyth9Modus = k.id === '9.4';
   trig10Modus = k.id === '10.1';
+  potenz10Modus = k.id === '10.2';
   parabel9Modus = k.id === '9.5';
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
@@ -2755,6 +2769,7 @@ quad9Modus = false;
 aehnlich9Modus = false;
 pyth9Modus = false;
 trig10Modus = false;
+potenz10Modus = false;
 parabel9Modus = false;
 kreis9Modus = false;
 zylinder9Modus = false;

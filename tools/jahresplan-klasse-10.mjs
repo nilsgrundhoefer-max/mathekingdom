@@ -6,7 +6,7 @@
 // Hauptschulabschluss nicht verbindlich; sie haben Aufgaben auf allen Stufen und sind ab M Pflicht (ADR 0044).
 // Jedes Kapitel endet mit dem Meilenstein „Prüfungsaufgaben“. Kapitel 7* des Buchs („Vorbereitung auf die Oberstufe“) entfällt; an seine
 // Stelle tritt das Kapitel „Fit für die Prüfung“ mit dem Prüfungsstoff aus Klasse 7 bis 9.
-// Gebaut ist Kapitel 1 (ADR 0086). Die Kapitel 2 bis 7 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0086) und Kapitel 2 (ADR 0087). Die Kapitel 3 bis 7 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -47,12 +47,31 @@ const roh = [
     }),
   ]],
   ['Potenzen', [
-    uk(1, 'Potenzen mit einer ganzen Zahl als Exponent', ['Ich kann Potenzen mit einer ganzen Zahl im Exponenten berechnen.']),
-    uk(2, 'Potenzen mit gleicher Basis', ['Ich kann die Rechenregeln für Potenzen mit gleicher Basis anwenden.']),
-    uk(3, 'Potenzen mit gleichem Exponenten', ['Ich kann die Rechenregeln für Potenzen mit gleichem Exponenten anwenden.']),
-    uk(4, 'Wissenschaftliche Schreibweise', ['Ich kenne die wissenschaftliche Schreibweise und kann Potenzen in verschiedene Schreibweisen umwandeln.']),
-    uk(5, 'Potenzen mit einer rationalen Zahl als Exponent', ['Ich kann die Rechenregeln für Potenzen mit einer rationalen Zahl im Exponenten anwenden.'], null, M),
-    uk(6, PRUEFUNG, ['Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-04, ADR 0087). Die Kürzel meiden F, G, M und E: N (negativ), B (Basis),
+    // H (hoch, gleicher Exponent), W (wissenschaftlich), R (rational), P (Prüfung).
+    uk(1, 'Potenzen mit einer ganzen Zahl als Exponent', {
+      N1: 'Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.',
+      N2: 'Ich kann Potenzen mit ganzem Exponenten vergleichen und ordnen und dabei auf Vorzeichen, Klammern und Brüche als Basis achten.',
+    }),
+    uk(2, 'Potenzen mit gleicher Basis', {
+      B1: 'Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.',
+      B2: 'Ich kann Potenzen potenzieren und die Regeln für Potenzen mit gleicher Basis verbinden.',
+    }),
+    uk(3, 'Potenzen mit gleichem Exponenten', {
+      H1: 'Ich kann Potenzen mit gleichem Exponenten multiplizieren und dividieren.',
+      H2: 'Ich kann die Potenzgesetze rückwärts nutzen, geschickt rechnen und die passende Regel wählen.',
+    }),
+    uk(4, 'Wissenschaftliche Schreibweise', {
+      W1: 'Ich kann Zahlen in die wissenschaftliche Schreibweise und zurück umwandeln, auch mit Vorsätzen wie Kilo, Mega, Milli und Mikro.',
+      W2: 'Ich kann mit Zahlen in wissenschaftlicher Schreibweise rechnen und Sachaufgaben lösen.',
+    }),
+    uk(5, 'Potenzen mit einer rationalen Zahl als Exponent', {
+      R1: 'Ich kann Potenzen mit einem Bruch als Exponenten und Wurzeln ineinander umwandeln und berechnen.',
+      R2: 'Ich kann die Potenzgesetze auf Potenzen mit einem Bruch als Exponenten anwenden.',
+    }, null, M),
+    uk(6, PRUEFUNG, {
+      P1: 'Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner.',
+    }),
   ]],
   ['Körper', [
     uk(1, 'Prisma. Zylinder', ['Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen.']),
@@ -109,6 +128,12 @@ const heft = {
   '10.1.5': 'Zeichne das Hilfsdreieck aus dem Körper noch einmal flach ins Heft. Trage den rechten Winkel und die bekannten Längen ein.',
   '10.1.6': 'Zeichne einen Einheitskreis mit dem Radius 10 cm, dann ist 1 cm ein Zehntel. Lies den Sinus an der y-Achse und den Kosinus an der x-Achse ab.',
   '10.1.7': 'Schreibe zu jeder Teilaufgabe auf, in welchem Dreieck du rechnest. Runde erst das Endergebnis und notiere Zwischenergebnisse genauer.',
+  '10.2.1': 'Schreibe eine Potenz mit negativem Exponenten zuerst als Bruch mit 1 im Zähler. Rechne dann den Nenner aus.',
+  '10.2.2': 'Schreibe über jede Rechnung die Regel mit Buchstaben, zum Beispiel aᵐ · aⁿ. Unterstreiche die gleiche Basis farbig.',
+  '10.2.3': 'Unterstreiche den gleichen Exponenten farbig. Schreibe das Produkt der Basen in eine Klammer und den Exponenten dahinter.',
+  '10.2.4': 'Zeichne unter die Zahl einen Bogen für jede Stelle, um die das Komma springt. Die Zahl der Bögen ist der Exponent.',
+  '10.2.5': 'Schreibe jede Wurzel zuerst als Potenz mit einem Bruch als Exponenten. Rechne dann mit den Brüchen wie gewohnt.',
+  '10.2.6': 'Schreibe bei jedem Schritt die Regel dazu, die du benutzt. So findest du Fehler schneller.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -175,6 +200,52 @@ const wortspeicher = {
     w('Lösungsweg', 'G', 'Die Rechenschritte, die zum Ergebnis führen. In der Prüfung zählt der Weg mit.'),
     w('Zwischenergebnis', 'M', 'Ein Ergebnis, das du für einen späteren Schritt brauchst. Runde es nicht zu früh.'),
   ],
+  '10.2.1': [
+    w('Basis', 'F', 'Die Zahl, die mit sich selbst malgenommen wird. Bei 2⁵ ist die Basis 2. Ein anderes Wort dafür ist Grundzahl.'),
+    w('Exponent', 'F', 'Die kleine Zahl oben rechts. Sie sagt, wie oft die Basis als Faktor vorkommt. Ein anderes Wort dafür ist Hochzahl.'),
+    w('Potenz', 'F', 'Eine kurze Schreibweise für ein Produkt aus gleichen Faktoren: 2 · 2 · 2 = 2³.'),
+    w('negativer Exponent', 'F', 'Ein Exponent mit Minus. Er heißt: 1 geteilt durch die Potenz. 2⁻³ ist 1 geteilt durch 2³.'),
+    w('Kehrwert', 'G', 'Bei einem Bruch tauschen Zähler und Nenner die Plätze. Der Kehrwert von 5 ist ein Fünftel.'),
+    w('Betrag', 'M', 'Der Abstand einer Zahl von der Null, ohne Vorzeichen. Der Betrag von −8 ist 8.'),
+  ],
+  '10.2.2': [
+    w('gleiche Basis', 'F', 'Zwei Potenzen haben dieselbe Zahl oder Variable unten, zum Beispiel 5³ und 5⁴.'),
+    w('multiplizieren', 'F', 'Malnehmen.'),
+    w('dividieren', 'F', 'Teilen.'),
+    w('Potenzgesetz', 'G', 'Eine Regel für das Rechnen mit Potenzen, zum Beispiel: Bei gleicher Basis werden die Exponenten addiert.'),
+    w('potenzieren', 'F', 'Eine Zahl oder eine Potenz hoch einen Exponenten nehmen. Beim Potenzieren einer Potenz werden die Exponenten multipliziert.'),
+    w('vereinfachen', 'M', 'Einen Term kürzer schreiben, ohne seinen Wert zu ändern. Aus x² · x³ wird x⁵.'),
+    w('Vorzahl', 'F', 'Die Zahl vor einer Variablen oder Potenz. Bei 3x² ist die Vorzahl 3, bei 4 · 10⁵ ist die Vorzahl 4.'),
+  ],
+  '10.2.3': [
+    w('gleicher Exponent', 'F', 'Zwei Potenzen haben dieselbe kleine Zahl oben, zum Beispiel 2³ und 5³.'),
+    w('Produkt', 'F', 'Das Ergebnis einer Malaufgabe.'),
+    w('Quotient', 'G', 'Das Ergebnis einer Geteiltaufgabe.'),
+    w('geschickt rechnen', 'G', 'So umformen, dass die Rechnung leicht wird. 2⁵ · 5⁵ ist 10⁵.'),
+    w('zerlegen', 'M', 'Eine Zahl als Produkt schreiben, zum Beispiel 12 = 3 · 4. Dann gilt 12² = 3² · 4².'),
+  ],
+  '10.2.4': [
+    w('Zehnerpotenz', 'F', 'Eine Potenz mit der Basis 10, zum Beispiel 10³ = 1000 oder 10⁻² = 0,01.'),
+    w('wissenschaftliche Schreibweise', 'F', 'Eine Zahl von 1 bis unter 10 mal eine Zehnerpotenz, zum Beispiel 3,2 · 10⁵.'),
+    w('Vorsatz', 'G', 'Ein Wortteil vor der Einheit, der für eine Zehnerpotenz steht: Kilo für 10³, Milli für 10⁻³.'),
+    w('Taschenrechneranzeige', 'G', 'Viele Taschenrechner zeigen 3,2 · 10⁵ als 3.2E5 oder mit ×10 und einer kleinen Zahl.'),
+    w('Größenordnung', 'M', 'Die Zehnerpotenz einer Zahl. Sie sagt grob, wie groß die Zahl ist.'),
+  ],
+  '10.2.5': [
+    w('Bruch als Exponent', 'F', 'Ein Exponent wie ½ oder ⅓. Hoch ½ heißt Quadratwurzel, hoch ⅓ heißt Kubikwurzel.'),
+    w('Wurzel', 'F', 'Die Umkehrung des Potenzierens. √25 = 5, denn 5 · 5 = 25.'),
+    w('Quadratwurzel', 'F', 'Die positive Zahl, die mit sich selbst malgenommen die Zahl ergibt. √25 = 5.'),
+    w('Kubikwurzel', 'F', 'Die Zahl, die dreimal mit sich selbst malgenommen die Zahl ergibt. ∛8 = 2.'),
+    w('n-te Wurzel', 'G', 'Die positive Zahl, die n-mal mit sich selbst malgenommen die Zahl ergibt. Die vierte Wurzel aus 16 ist 2.'),
+    w('Wurzelexponent', 'G', 'Die kleine Zahl links oben am Wurzelzeichen. Sie wird zum Nenner im Exponenten.'),
+    w('rational', 'M', 'Eine Zahl heißt rational, wenn sie sich als Bruch schreiben lässt, zum Beispiel ½, −¾ oder 0,5.'),
+  ],
+  '10.2.6': [
+    w('Prüfungsaufgabe', 'F', 'Eine Aufgabe wie in der Abschlussprüfung.'),
+    w('Pflichtteil', 'F', 'Der Teil der Prüfung, den alle bearbeiten. Im ersten Teil ist kein Taschenrechner erlaubt.'),
+    w('einsetzen', 'G', 'Eine Zahl an die Stelle einer Lücke oder Variablen schreiben und nachrechnen.'),
+    w('Probe', 'M', 'Die Lösung einsetzen und prüfen, ob die Rechnung stimmt.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -192,6 +263,17 @@ const merkzettel = {
   '10.1.6-U1': { regel: 'Ein Punkt auf dem Einheitskreis hat die Koordinaten (cos α | sin α). Es gilt sin(180° − α) = sin α und cos(180° − α) = −cos α.', beispiel: 'sin 150° = sin 30° = 0,5\ncos 150° ≈ −0,87\nsin 210° = −0,5' },
   '10.1.6-U2': { regel: 'Der Graph der Sinusfunktion steigt von 0 bis 1 bei 90°, fällt bis −1 bei 270° und ist bei 360° wieder 0. Zu einem Wert zwischen −1 und 1 gibt es von 0° bis 360° meist zwei Winkel.', beispiel: 'sin x = 0,5\nx = 30° oder\nx = 180° − 30° = 150°' },
   '10.1.7-P1': { regel: 'Lies die ganze Aufgabe und markiere, was gegeben und was gesucht ist. Suche die rechtwinkligen Dreiecke und rechne mit ungerundeten Zwischenergebnissen.', beispiel: '1. Skizze und Hilfsdreiecke\n2. Gleichung mit Buchstaben\n3. Zahlen einsetzen\n4. Ergebnis runden' },
+  '10.2.1-N1': { regel: 'Ein negativer Exponent heißt Kehrwert: a⁻ⁿ ist 1 geteilt durch aⁿ. Jede Zahl außer 0 hoch 0 ist 1.', beispiel: '2⁻³ = {1⁄2³} = 1⁄8\n10⁻² = 1⁄100 = 0,01\n7⁰ = 1' },
+  '10.2.1-N2': { regel: 'Mit Klammer gehört das Minus zur Basis, ohne Klammer nicht. Ein Bruch als Basis mit negativem Exponenten wird umgedreht.', beispiel: '(−3)² = 9\n−3² = −9\n(2⁄3)⁻² = (3⁄2)² = 9⁄4' },
+  '10.2.2-B1': { regel: 'Gleiche Basis: Beim Multiplizieren werden die Exponenten addiert, beim Dividieren subtrahiert. Die Basis bleibt.', beispiel: '5³ · 5⁴ = 5⁷\n5⁶ : 5² = 5⁴\nx² · x⁻⁵ = x⁻³' },
+  '10.2.2-B2': { regel: 'Eine Potenz wird potenziert, indem die Exponenten multipliziert werden. Eine Vorzahl in der Klammer wird mitpotenziert.', beispiel: '(5²)³ = 5⁶\n(x⁴)⁻² = x⁻⁸\n(3x²)² = 9x⁴' },
+  '10.2.3-H1': { regel: 'Gleicher Exponent: Beim Multiplizieren werden die Basen multipliziert, beim Dividieren dividiert. Der Exponent bleibt.', beispiel: '2³ · 5³ = 10³\n12⁴ : 4⁴ = 3⁴\n(3x)² = 9x²' },
+  '10.2.3-H2': { regel: 'Die Potenzgesetze gelten in beide Richtungen und nur für Mal und Geteilt. Prüfe zuerst: gleiche Basis oder gleicher Exponent?', beispiel: '2⁵ · 5⁵ = 10⁵ = 100 000\n6³ = 2³ · 3³\n2³ + 2³ = 2 · 2³ = 2⁴' },
+  '10.2.4-W1': { regel: 'Vor der Zehnerpotenz steht eine Zahl von 1 bis unter 10. Der Exponent zählt, um wie viele Stellen das Komma springt: nach links positiv, nach rechts negativ.', beispiel: '320 000 = 3,2 · 10⁵\n0,0045 = 4,5 · 10⁻³\n1 µm = 10⁻⁶ m' },
+  '10.2.4-W2': { regel: 'Multipliziere die Vorzahlen und addiere die Exponenten der Zehnerpotenzen. Beim Dividieren teilst du die Vorzahlen und subtrahierst die Exponenten.', beispiel: '(2 · 10³) · (4 · 10⁵) = 8 · 10⁸\n(6 · 10⁸) : (3 · 10²) = 2 · 10⁶\n(5 · 10⁴) · (4 · 10³) = 20 · 10⁷ = 2 · 10⁸' },
+  '10.2.5-R1': { regel: 'Der Nenner im Exponenten ist der Wurzelexponent, der Zähler ist der Exponent der Potenz. Hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel.', beispiel: '9¹⁄² = √9 = 3\n8¹⁄³ = ∛8 = 2\n8²⁄³ = (∛8)² = 4' },
+  '10.2.5-R2': { regel: 'Die Potenzgesetze gelten auch für Brüche als Exponenten: addieren, subtrahieren oder multiplizieren wie bei ganzen Exponenten.', beispiel: 'x¹⁄² · x¹⁄³ = x⁵⁄⁶\n(x¹⁄²)⁴ = x²\nx¹⁄² : x¹⁄⁴ = x¹⁄⁴' },
+  '10.2.6-P1': { regel: 'Rechne Potenzen und Wurzeln zuerst aus und forme dann um. Setze deine Zahl am Ende ein und mache die Probe.', beispiel: '√(32 · ▢) − √25 = 3\n√(32 · ▢) = 8\n32 · ▢ = 64\n▢ = 2' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -209,6 +291,17 @@ const voraussetzungen = {
   '10.1.6-U1': ['10.1.1-S2'],
   '10.1.6-U2': ['10.1.6-U1', '8.3.1-A1'],
   '10.1.7-P1': ['10.1.4-V2', '10.1.5-K2'],
+  '10.2.1-N1': ['9.1.1-P1', '9.1.2-Z2'],
+  '10.2.1-N2': ['10.2.1-N1', '9.1.1-P2'],
+  '10.2.2-B1': ['10.2.1-N1'],
+  '10.2.2-B2': ['10.2.2-B1'],
+  '10.2.3-H1': ['10.2.2-B1'],
+  '10.2.3-H2': ['10.2.3-H1', '10.2.2-B2'],
+  '10.2.4-W1': ['9.1.2-Z1', '9.1.2-Z2', '10.2.1-N1'],
+  '10.2.4-W2': ['10.2.4-W1', '10.2.2-B1'],
+  '10.2.5-R1': ['9.1.3-W1', '9.1.7-K2', '10.2.1-N1'],
+  '10.2.5-R2': ['10.2.5-R1', '10.2.2-B2'],
+  '10.2.6-P1': ['10.2.3-H2', '10.2.4-W2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -226,10 +319,21 @@ const grundlagen = {
   '10.1.6-U1': 'Am Einheitskreis mit Kästchen die Koordinaten eines Punktes ablesen und dem Sinus und Kosinus zuordnen',
   '10.1.6-U2': 'Am Graphen der Sinusfunktion den Wert zu einem Winkel ablesen',
   '10.1.7-P1': 'Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen',
+  '10.2.1-N1': 'Eine Potenz mit negativem Exponenten und kleiner Basis als Bruch mit 1 im Zähler schreiben und den Nenner ausrechnen',
+  '10.2.1-N2': 'Eine Potenz mit negativer Basis als Malaufgabe ausschreiben und auf die Klammer achten',
+  '10.2.2-B1': 'Zwei Potenzen mit gleicher Basis ausschreiben, die Faktoren zählen und den Exponenten eintragen',
+  '10.2.2-B2': 'Eine Potenz einer Potenz ausschreiben, die Faktoren zählen und den Exponenten eintragen',
+  '10.2.3-H1': 'Zwei Potenzen mit gleichem Exponenten ausschreiben, paarweise malnehmen und die neue Basis eintragen',
+  '10.2.3-H2': 'Mit 2 · 5 = 10 ein Produkt aus Potenzen geschickt zu einer Zehnerpotenz zusammenfassen',
+  '10.2.4-W1': 'In der Stellenwerttafel eine Zehnerpotenz als Zahl schreiben und umgekehrt',
+  '10.2.4-W2': 'Zwei Zehnerpotenzen multiplizieren, indem die Exponenten addiert werden',
+  '10.2.5-R1': 'Hoch ½ als Quadratwurzel und hoch ⅓ als Kubikwurzel lesen und bei Quadrat- und Kubikzahlen berechnen',
+  '10.2.5-R2': 'Zwei Potenzen mit gleicher Basis und den Exponenten ½ multiplizieren',
+  '10.2.6-P1': 'Kurze Aufgaben ohne Taschenrechner lösen, in denen eine Zahl in eine Lücke eingesetzt wird',
 };
 
 // Bildungsplan 2016, Standards der Klassen 10 (Leitidee Raum und Form, Messen, Funktionaler Zusammenhang). Nummern nicht geprüft.
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
 
 // IDs: Kapitel "10.1", Unterkapitel "10.1.3", Abstecher "10.3.X1", Lernziel "10.1.3-A2". Unterkapitel ohne feine Lernziele haben "10.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

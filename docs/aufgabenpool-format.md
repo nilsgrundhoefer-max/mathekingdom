@@ -741,3 +741,31 @@ Nachweise in 10.1 (`tools/pruefe-trig10.mjs`; der Prüfer rechnet mit `tools/tri
 | `rechnung`, `aussagen`, `paare`, `frei` | Wie in 9.6. |
 
 Regeln, die die Prüfung in 10.1 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ nur mit Taschenrechner; `toleranz` genau dann, wenn „Runde erst am Ende“ im Text steht, und kein typischer Fehler liegt in der Toleranz; jede Aufgabe auf F hat ein Bild und keinen Anforderungsbereich III; nie „Sinussatz“ oder „Kosinussatz“; Überstrich erst ab M; kein „?“ im Auftrag; Heftaufgaben nur auf M und E, mit Kontrollwert; jede Gleichung mit sin, cos, tan oder ihren Umkehrungen im Auftrag und in richtigen Antworten stimmt, außer sie wird jemandem zugeschrieben; in Figuren stimmt jede Länge mit Einheit zu einem Maßstab, jeder angeschriebene Winkel hat seine Größe, und ein Zeichen für den rechten Winkel steht nur an 90°; Punkte im Einheitskreis und auf der Sinuskurve haben Winkel und Namen und liegen im Bild.
+
+## Klasse 10 Kapitel 2: Potenzen (ADR 0087)
+
+Schreibweise im Text: Exponenten stehen in Hochschrift („5⁻³“, „x¹²“, auf E auch „5³ⁿ“). Ein Bruch als Exponent steht in Hochschrift mit Bruchstrich („8¹⁄³“, „x⁻²⁄³“); das Dashboard zeichnet ihn als kleinen gestapelten Bruch oben. Ein Bruch mit einer Potenz oder Wurzel in Zähler oder Nenner ist ein Bruchterm in geschweiften Klammern („{1⁄5³}“, „{x⁄√x}“). Wurzeln stehen wie in 9.1 („√25“, „∛(x²)“, „⁴√16“).
+
+| Feld | Inhalt |
+|---|---|
+| `format: "term"` mit `form: "potenz"` | Term-Eingabe für Potenzen (ab M). Tasten: die Variablen aus `variablen`, ·, :, Klammern, − und xʸ. Die Taste xʸ setzt „^“; die Zeichen danach werden beim Tippen zur Hochschrift („x^-3“ wird „x⁻³“, „x^(1/2)“ wird „x¹⁄²“). Richtig ist jeder Term, der für alle positiven Zahlen denselben Wert hat wie `loesung` und fertig ist: Jede Basis kommt einmal vor, mit einem einzigen Exponenten; ein negativer Exponent darf stehen bleiben. Ein gleichwertiger, nicht fertiger Term wird nachgebessert (`term-nicht-fertig`, Nachbessern `term-potenz`) und kostet keinen Versuch. `typischeFehler` sind Terme; erkannt wird, was ihnen gleichwertig ist. |
+| `hochbruch: true` | Nur bei `form: "potenz"`: Der Hinweis unter den Tasten erklärt auch den Bruch als Exponenten („xʸ (1/2)“). Pflicht, sobald Auftrag oder Lösung einen Bruch als Exponenten enthalten. |
+| Lücke `{{hoch…}}` | Eine Lücke, deren Name mit `hoch` beginnt, steht oben als Exponent hinter Zahl, Variable oder Klammer („5{{hoch}}“, „(x²){{hoch}}“). |
+| `{{hochz}}⁄{{hochn}}` | Zwei Exponent-Lücken mit Bruchstrich dazwischen sind ein Bruch als Exponent: Zähler-Lücke über Nenner-Lücke, oben hinter der Basis. |
+| `taschenrechner` | Bei jeder Aufgabe gesetzt. `true` nur ab M in 10.2.4-W2 und 10.2.6-P1. |
+
+Nachweise in 10.2 (`tools/pruefe-potenzen10.mjs`; der Prüfer rechnet mit `src/schueler/potenz.js`, mit Variablen für mehrere positive Belegungen):
+
+| Art | Bedeutung |
+|---|---|
+| `rechnung` | Jede Zeile in `zeilen` ist eine Gleichung, auch eine Kette und auch mit „≈“; mit den Lösungen der Lücken eingesetzt stimmt sie. Bei „≈“ gilt die Genauigkeit der rechten Seite („≈ 4,4 · 10⁸“ ist auf 0,05 · 10⁸ genau). |
+| `wert` | Die Lösung (Zahl, Term oder richtige Antwort) hat den Wert von `term`; keine falsche Antwort hat ihn. |
+| `urteil` | „Stimmt.“ ist genau dann richtig, wenn `von` = `behauptet`; sonst nennt die richtige Antwort den Wert von `von`. |
+| `aussagen` | Jede Antwort ist eine Aussage mit =, <, >, ≠ (auch als Kette „a < b < c“); sie ist genau dann richtig, wenn sie stimmt. |
+| `paare` | Links und rechts hat jedes Paar denselben Wert, und kein Wert passt zu zwei linken Seiten. |
+| `form` | Die Lücke `a` ist die Vorzahl der wissenschaftlichen Schreibweise (1 ≤ a < 10); dazu Zeilen wie bei `rechnung`. |
+| `extrem` | Die richtige Antwort ist die größte (`was: "groesste"`) oder kleinste der Antworten. |
+| `runden`, `ordnung` | Die Lösung ist der Term, gerundet; die Lücken stehen der Größe nach. |
+| `frei` | Nur, wo sich nichts nachrechnen lässt (Begründungen, Vorsätze, Anzeige des Taschenrechners), mit `grund`. |
+
+Regeln, die die Prüfung in 10.2 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist, und `true` gibt es nur ab M in W2 und P1; „Runde …“ nur mit Taschenrechner; die Term-Eingabe erst ab M und nur mit `form: "potenz"`; Variablen im Exponenten (ⁿ, ᵐ, ᵏ) nur auf E und nie in der Lösung einer Term-Eingabe; Brüche als Exponent nur in 2.5 und 2.6, auf F nur ½ und ⅓; in 2.5 steht bei Variablen der Satz „Alle Variablen stehen für positive Zahlen.“; nie „Hochzahl“ oder „Grundzahl“; auf F kein Anforderungsbereich III; Heftaufgaben nur auf M und E, mit Kontrollwert; das Minus ist „−“ (U+2212); jede Gleichung im Auftrag, in der richtigen Antwort und in den Hilfen stimmt, außer sie wird jemandem zugeschrieben (Fehlersuche) oder hat ein Kästchen „▢“. Die Regel „auf F immer ein Bild“ gilt in 10.2 nicht: Auf F steht stattdessen das ausgeschriebene Produkt neben der Potenz.

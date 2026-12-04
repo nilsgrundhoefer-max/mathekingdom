@@ -92,9 +92,55 @@ export function mitWurzel(text) {
   if (ende < text.length) teile.push(text.slice(ende));
   return teile;
 }
+// Klasse 10, Kapitel 2 (ADR 0087): Ein Bruch als Exponent steht im Text in Hochschrift mit Bruchstrich („8¹⁄³“, „x⁻²⁄³“).
+// Gezeichnet wird er als kleiner gestapelter Bruch oben. In Auswahllisten (option) und in Zeichnungen bleibt er Text.
+const HOCHBRUCH = /(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐᵏ]+)⁄([⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐᵏ]+)/g;
+const TIEFZEICHEN = { 'ⁿ': 'n', 'ᵐ': 'm', 'ᵏ': 'k' };
+const tief = (t) => [...t].map((c) => TIEFZEICHEN[c] ?? String(HOCHZIFFERN.indexOf(c))).join('');
+export function mitHochbruch(text) {
+  const teile = [];
+  let ende = 0;
+  for (const m of text.matchAll(HOCHBRUCH)) {
+    if (m.index > ende) teile.push(text.slice(ende, m.index));
+    const bruch = document.createElement('span');
+    bruch.className = 'bruch';
+    const z = document.createElement('span'); z.className = 'bz'; z.textContent = tief(m[2]);
+    const n = document.createElement('span'); n.className = 'bn'; n.textContent = tief(m[3]);
+    bruch.append(z, n);
+    const sup = document.createElement('sup');
+    sup.className = 'hochbruch'; sup.setAttribute('role', 'img'); sup.setAttribute('aria-label', `hoch ${m[1] ? 'minus ' : ''}${tief(m[2])} durch ${tief(m[3])}`);
+    sup.append(m[1] ? '−' : '', bruch);
+    teile.push(sup);
+    ende = m.index + m[0].length;
+  }
+  if (ende < text.length) teile.push(text.slice(ende));
+  return teile;
+}
+// Klasse 10, Kapitel 2 (ADR 0087): Ein Bruchterm mit einer Wurzel im Zähler oder Nenner („{1⁄∛(x²)}“, „{x⁄√x}“) wird zuerst als Bruch
+// gezeichnet und die Wurzel darin. Sonst würde die Wurzel den Bruchterm zerschneiden.
+const TERMBRUCH_WURZEL = /\{([^{}\u2044]+)\u2044([^{}\u2044]+)\}/g;
+function termbruchMitWurzel(text) {
+  for (const m of text.matchAll(TERMBRUCH_WURZEL)) if (/[√∛∜]/.test(m[0])) return m;
+  return null;
+}
 function fuelle(el, kinder) {
   const stapeln = !(el instanceof SVGElement) && el.tagName !== 'OPTION';
   for (let k of kinder.flat(Infinity)) if (k != null && k !== false) {
+    if (stapeln && typeof k === 'string' && k.includes('{') && /[√∛∜]/.test(k)) {
+      const m = termbruchMitWurzel(k);
+      if (m) {
+        const bruch = document.createElement('span');
+        bruch.className = 'bruch termbruch'; bruch.setAttribute('role', 'img'); bruch.setAttribute('aria-label', `Bruch: ${m[1]} durch ${m[2]}`);
+        const z = document.createElement('span'); z.className = 'bz'; fuelle(z, [luft(m[1])]);
+        const n = document.createElement('span'); n.className = 'bn'; fuelle(n, [luft(m[2])]);
+        bruch.append(z, n);
+        if (m.index > 0) fuelle(el, [k.slice(0, m.index)]);
+        el.append(bruch);
+        if (m.index + m[0].length < k.length) fuelle(el, [k.slice(m.index + m[0].length)]);
+        continue;
+      }
+    }
+    if (stapeln && typeof k === 'string' && k.includes('\u2044') && k.match(HOCHBRUCH)) { for (const x of mitHochbruch(k)) fuelle(el, [x]); continue; }
     if (stapeln && typeof k === 'string' && /[√∛∜]/.test(k) && k.match(WURZEL)) { for (const x of mitWurzel(k)) fuelle(el, [x]); continue; }
     if (!stapeln && typeof k === 'string' && k.includes('{') && k.includes('\u2044')) k = ohneTermbruch(k);
     if (!stapeln && typeof k === 'string' && k.includes('_')) { el.append(k.replace(INDEX, '$1$2')); continue; }

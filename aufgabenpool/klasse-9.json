@@ -2417,6 +2417,126 @@
    "beschreibung": "Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe).",
    "hinweis": "Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe.",
    "kind": "Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe."
+  },
+  "trig-kathete-vertauscht": {
+   "beschreibung": "Verwechselt Gegenkathete und Ankathete (nimmt sin statt cos oder rechnet mit der falschen Kathete).",
+   "hinweis": "Geh vom Winkel aus: Die Ankathete liegt am Winkel an, die Gegenkathete liegt ihm gegenüber.",
+   "kind": "Du unterscheidest jetzt Gegenkathete und Ankathete vom Winkel aus."
+  },
+  "trig-bruch-umgedreht": {
+   "beschreibung": "Stellt das Seitenverhältnis verkehrt herum auf (Hypotenuse : Gegenkathete statt Gegenkathete : Hypotenuse).",
+   "hinweis": "Bei Sinus und Kosinus steht die Hypotenuse immer unten. Sinus und Kosinus sind nie größer als 1.",
+   "kind": "Du schreibst jetzt die richtige Seite oben in den Bruch."
+  },
+  "trig-falsch-umgestellt": {
+   "beschreibung": "Stellt die Gleichung falsch um: teilt statt malzunehmen oder umgekehrt (a = c : sin α statt a = c · sin α).",
+   "hinweis": "Setze erst ein und stelle dann um: Aus sin α = a : c wird a = c · sin α. Steht die gesuchte Seite unten, teilst du.",
+   "kind": "Du stellst die Gleichung jetzt richtig um, bevor du rechnest."
+  },
+  "trig-umkehr-vergessen": {
+   "beschreibung": "Nimmt für einen gesuchten Winkel sin, cos oder tan des Seitenverhältnisses statt der Umkehrtaste (sin 0,5 statt sin⁻¹ 0,5).",
+   "hinweis": "Für einen Winkel brauchst du die Umkehrtaste: SHIFT und dann sin, cos oder tan. Das Ergebnis ist ein Winkel in Grad.",
+   "kind": "Du nimmst für den Winkel jetzt die Umkehrtaste."
+  },
+  "trig-bogenmass": {
+   "beschreibung": "Rechnet mit dem Taschenrechner im Bogenmaß (RAD) statt im Gradmaß (DEG).",
+   "hinweis": "Sieh oben im Display nach: Dort muss D oder DEG stehen. sin 30° ist 0,5.",
+   "kind": "Du stellst den Taschenrechner jetzt auf DEG."
+  },
+  "trig-ohne-rechten-winkel": {
+   "beschreibung": "Wendet Sinus, Kosinus oder Tangens in einem Dreieck ohne rechten Winkel an.",
+   "hinweis": "Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Zeichne eine Höhe ein, dann entstehen rechtwinklige Teildreiecke.",
+   "kind": "Du suchst jetzt zuerst ein Dreieck mit rechtem Winkel."
+  },
+  "trig-hypotenuse-falsch": {
+   "beschreibung": "Hält eine Kathete für die Hypotenuse, oft die waagrechte oder die mit c bezeichnete Seite.",
+   "hinweis": "Die Hypotenuse liegt dem rechten Winkel gegenüber und ist die längste Seite.",
+   "kind": "Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel."
+  },
+  "trig-zu-frueh-gerundet": {
+   "beschreibung": "Rundet Zwischenergebnisse (oder den Wert von sin, cos, tan) früh und erhält dadurch ein ungenaues Endergebnis.",
+   "hinweis": "Rechne mit dem ganzen Wert im Taschenrechner weiter. Runde erst das Endergebnis.",
+   "kind": "Du rechnest jetzt mit genauen Zwischenergebnissen und rundest erst am Ende."
+  },
+  "trig-vorzeichen-quadrant": {
+   "beschreibung": "Gibt am Einheitskreis für Winkel über 90° das Vorzeichen von Sinus oder Kosinus falsch an.",
+   "hinweis": "Links von der y-Achse ist der Kosinus negativ, unter der x-Achse ist der Sinus negativ.",
+   "kind": "Du achtest am Einheitskreis jetzt auf das Vorzeichen."
+  },
+  "trig-zweiter-winkel": {
+   "beschreibung": "Findet zu einem Sinuswert zwischen 0° und 360° nur einen Winkel und übersieht den zweiten.",
+   "hinweis": "Die Welle trifft fast jede Höhe zweimal. Der zweite Winkel ist 180° minus der erste (bei negativen Werten liegen beide über 180°).",
+   "kind": "Du suchst bei der Sinusfunktion jetzt auch den zweiten Winkel."
+  },
+  "pot-negativ-vorzeichen": {
+   "beschreibung": "Hält eine Potenz mit negativem Exponenten für eine negative Zahl (2⁻³ = −8).",
+   "hinweis": "Der negative Exponent heißt Kehrwert, nicht Minus: 2⁻³ = 1 geteilt durch 2³ = 1⁄8.",
+   "kind": "Du weißt jetzt: Ein negativer Exponent macht die Zahl nicht negativ."
+  },
+  "pot-kehrwert-vergessen": {
+   "beschreibung": "Beachtet den negativen Exponenten nicht oder bildet den Kehrwert nicht (2⁻³ = 8).",
+   "hinweis": "Ein negativer Exponent heißt: 1 geteilt durch die Potenz. 2⁻³ = 1⁄8, und 1⁄8 ist kleiner als 1⁄2.",
+   "kind": "Du bildest bei einem negativen Exponenten jetzt den Kehrwert."
+  },
+  "pot-null": {
+   "beschreibung": "Rechnet mit dem Exponenten 0 falsch (5⁰ = 0 oder 5⁰ = 5).",
+   "hinweis": "Jede Zahl außer 0 hoch 0 ist 1. Das passt zur Reihe 5² = 25, 5¹ = 5, 5⁰ = 1: Immer wird durch 5 geteilt.",
+   "kind": "Du weißt jetzt: Hoch 0 ist 1."
+  },
+  "pot-exponenten-multipliziert": {
+   "beschreibung": "Multipliziert die Exponenten beim Multiplizieren von Potenzen mit gleicher Basis (a² · a³ = a⁶).",
+   "hinweis": "Schreibe aus: a² · a³ = a · a · a · a · a = a⁵. Beim Multiplizieren werden die Exponenten addiert.",
+   "kind": "Du addierst die Exponenten jetzt beim Multiplizieren gleicher Basen."
+  },
+  "pot-exponenten-addiert": {
+   "beschreibung": "Addiert die Exponenten beim Potenzieren einer Potenz ((a²)³ = a⁵).",
+   "hinweis": "Schreibe aus: (a²)³ = a² · a² · a² = a⁶. Beim Potenzieren werden die Exponenten multipliziert.",
+   "kind": "Du multiplizierst die Exponenten jetzt beim Potenzieren einer Potenz."
+  },
+  "pot-exponenten-dividiert": {
+   "beschreibung": "Dividiert die Exponenten beim Dividieren von Potenzen mit gleicher Basis (a⁶ : a² = a³) oder addiert sie.",
+   "hinweis": "Beim Dividieren werden die Exponenten subtrahiert: a⁶ : a² = a⁴. Zwei der sechs Faktoren kürzen sich weg.",
+   "kind": "Du subtrahierst die Exponenten jetzt beim Dividieren gleicher Basen."
+  },
+  "pot-basen-multipliziert": {
+   "beschreibung": "Verändert bei gleicher Basis auch die Basis (2³ · 2⁴ = 4⁷ oder 4¹²).",
+   "hinweis": "Bei gleicher Basis bleibt die Basis stehen. Nur die Exponenten werden addiert: 2³ · 2⁴ = 2⁷.",
+   "kind": "Du lässt die gleiche Basis jetzt stehen."
+  },
+  "pot-ungleiche-basis": {
+   "beschreibung": "Wendet ein Potenzgesetz an, obwohl weder die Basis noch der Exponent gleich ist (2³ · 3⁴ = 6⁷).",
+   "hinweis": "Ein Potenzgesetz passt nur bei gleicher Basis oder bei gleichem Exponenten. Sonst rechnest du jede Potenz einzeln aus.",
+   "kind": "Du prüfst jetzt zuerst: gleiche Basis oder gleicher Exponent?"
+  },
+  "pot-exponent-auch": {
+   "beschreibung": "Verändert bei gleichem Exponenten auch den Exponenten (2³ · 5³ = 10⁶ oder 10⁹).",
+   "hinweis": "Bei gleichem Exponenten bleibt der Exponent stehen. Nur die Basen werden multipliziert: 2³ · 5³ = 10³.",
+   "kind": "Du lässt den gleichen Exponenten jetzt stehen."
+  },
+  "pot-vorzahl-nicht-potenziert": {
+   "beschreibung": "Potenziert in einer Klammer nicht jeden Faktor ((3x)² = 3x²) oder bezieht einen Exponenten auf eine Vorzahl, zu der er nicht gehört.",
+   "hinweis": "Der Exponent hinter der Klammer gilt für jeden Faktor in der Klammer: (3x)² = 3² · x² = 9x². Ohne Klammer gehört er nur zur Variablen.",
+   "kind": "Du potenzierst jetzt jeden Faktor in der Klammer."
+  },
+  "pot-komma-richtung": {
+   "beschreibung": "Verschiebt das Komma bei einer Zehnerpotenz in die falsche Richtung oder um die falsche Zahl von Stellen.",
+   "hinweis": "Ein positiver Exponent macht die Zahl groß, ein negativer macht sie klein. Der Exponent sagt, um wie viele Stellen das Komma springt.",
+   "kind": "Du verschiebst das Komma jetzt in die richtige Richtung."
+  },
+  "pot-bruch-exponent": {
+   "beschreibung": "Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5).",
+   "hinweis": "Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2.",
+   "kind": "Du liest einen Bruch als Exponent jetzt als Wurzel."
+  },
+  "pot-wurzel-vertauscht": {
+   "beschreibung": "Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³).",
+   "hinweis": "Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x².",
+   "kind": "Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent."
+  },
+  "pot-summe": {
+   "beschreibung": "Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²).",
+   "hinweis": "Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24.",
+   "kind": "Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an."
   }
  },
  "kompetenzen": {
