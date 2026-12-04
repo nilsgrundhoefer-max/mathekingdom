@@ -27,6 +27,7 @@ import { pruefePythagoras9Aufgabe, istPythagoras9Lernziel, pythagoras9Gleichunge
 import { pruefeTrig10Aufgabe, istTrig10Lernziel, trig10Gleichungen } from './pruefe-trig10.mjs';
 import { pruefePotenz10Aufgabe, istPotenz10Lernziel, potenz10Gleichungen } from './pruefe-potenzen10.mjs';
 import { pruefeKoerper10Aufgabe, istKoerper10Lernziel, koerper10Gleichungen } from './pruefe-koerper10.mjs';
+import { pruefeExp10Aufgabe, istExp10Lernziel, exp10Gleichungen, exp10HatBild } from './pruefe-exponential10.mjs';
 import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pruefe-kreis9.mjs';
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
@@ -144,6 +145,7 @@ let trig10Modus = false;
 // Klasse 10 Kapitel 2 (ADR 0087): Potenzterme mit ganzen und gebrochenen Exponenten (tools/pruefe-potenzen10.mjs).
 let potenz10Modus = false;
 let koerper10Modus = false;
+let exp10Modus = false;
 let kreis9Modus = false;
 let zylinder9Modus = false;
 let zufall9Modus = false;
@@ -204,6 +206,7 @@ function gleichungenIn(text) {
   if (trig10Modus) return trig10Gleichungen(text);
   if (potenz10Modus) return potenz10Gleichungen(text);
   if (koerper10Modus) return koerper10Gleichungen(text);
+  if (exp10Modus) return exp10Gleichungen(text);
   if (parabel9Modus) return parabel9Gleichungen(text);
   if (kreis9Modus) return kreis9Gleichungen(text);
   if (zylinder9Modus) return zylinder9Gleichungen(text);
@@ -328,7 +331,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel) || istExp10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2066,6 +2069,8 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (istFunktion8Lernziel(a.lernziel) && funktion8HatBild(a))
   || (istLgs8Lernziel(a.lernziel) && lgs8HatBild(a))
   || (istZins8Lernziel(a.lernziel) && zins8HatBild(a))
+  // Klasse 10, Kapitel 4 (ADR 0089): Die Tabelle zum Ausfüllen ist das Bild der Aufgabe.
+  || (istExp10Lernziel(a.lernziel) && exp10HatBild(a))
   // Klasse 6 Kapitel 3: Bildkarten sind das Bild der Aufgabe.
   || (a.optionen ?? []).some((o) => o.bild);
 
@@ -2468,6 +2473,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   trig10Modus = istTrig10Lernziel(a.lernziel);
   potenz10Modus = istPotenz10Lernziel(a.lernziel);
   koerper10Modus = istKoerper10Lernziel(a.lernziel);
+  exp10Modus = istExp10Lernziel(a.lernziel);
   parabel9Modus = istParabel9Lernziel(a.lernziel);
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
@@ -2523,6 +2529,13 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeKoerper10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     koerper10Modus = false;
+    continue;
+  }
+  // Klasse 10, Kapitel 4 (ADR 0089): Der eigene Prüfer rechnet Zinsen, Wachstum und Logarithmen nach (tools/pruefe-exponential10.mjs).
+  if (exp10Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeExp10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    exp10Modus = false;
     continue;
   }
   // Klasse 9, Kapitel 5 (ADR 0082): Der eigene Prüfer rechnet jede Parabel nach (tools/pruefe-parabeln9.mjs).
@@ -2738,6 +2751,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   trig10Modus = k.id === '10.1';
   potenz10Modus = k.id === '10.2';
   koerper10Modus = k.id === '10.3';
+  exp10Modus = k.id === '10.4';
   parabel9Modus = k.id === '9.5';
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
@@ -2783,6 +2797,7 @@ pyth9Modus = false;
 trig10Modus = false;
 potenz10Modus = false;
 koerper10Modus = false;
+exp10Modus = false;
 parabel9Modus = false;
 kreis9Modus = false;
 zylinder9Modus = false;

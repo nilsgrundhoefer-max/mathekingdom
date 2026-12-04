@@ -6,8 +6,8 @@
 // Hauptschulabschluss nicht verbindlich; sie haben Aufgaben auf allen Stufen und sind ab M Pflicht (ADR 0044).
 // Jedes Kapitel endet mit dem Meilenstein „Prüfungsaufgaben“. Kapitel 7* des Buchs („Vorbereitung auf die Oberstufe“) entfällt; an seine
 // Stelle tritt das Kapitel „Fit für die Prüfung“ mit dem Prüfungsstoff aus Klasse 7 bis 9.
-// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087) und Kapitel 3 (ADR 0088). Die Kapitel 4 bis 7 haben vorerst nur die „Ich kann“-Sätze
-// des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088) und Kapitel 4 (ADR 0089). Die Kapitel 5 bis 7 haben vorerst nur
+// die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -109,12 +109,25 @@ const roh = [
     uk(8, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie.' }),
   ]],
   ['Exponentialrechnung', [
-    uk(1, 'Zinsen', ['Ich kann Jahreszinsen und Tageszinsen berechnen.']),
-    uk(2, 'Zinseszinsen', ['Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen.']),
-    uk(3, 'Exponentielles Wachstum. Exponentielle Abnahme', ['Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen.'], null, M),
-    uk(4, 'Exponentialgleichung. Logarithmus', ['Ich kann Exponentialgleichungen aufstellen und mithilfe des Logarithmus Berechnungen anstellen.'], null, M),
-    ex('Verdopplungszeit und Halbwertzeit', ['Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen.']),
-    uk(5, PRUEFUNG, ['Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-04, ADR 0089).
+    uk(1, 'Zinsen', {
+      Z1: 'Ich kann Jahreszinsen, Kapital und Zinssatz berechnen.',
+      Z2: 'Ich kann Monatszinsen und Tageszinsen berechnen und Kredite vergleichen.',
+    }),
+    uk(2, 'Zinseszinsen', {
+      J1: 'Ich kann das Endkapital bei Zinseszinsen mit dem Zinsfaktor berechnen.',
+      J2: 'Ich kann bei Zinseszinsen das Anfangskapital und den Zinssatz berechnen und Angebote vergleichen.',
+    }),
+    uk(3, 'Exponentielles Wachstum. Exponentielle Abnahme', {
+      W1: 'Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.',
+      W2: 'Ich kann die Formel für ein exponentielles Wachstum aufstellen und lineares von exponentiellem Wachstum unterscheiden.',
+    }, null, M),
+    uk(4, 'Exponentialgleichung. Logarithmus', {
+      L1: 'Ich kann einfache Exponentialgleichungen lösen und kenne den Logarithmus als gesuchten Exponenten.',
+      L2: 'Ich kann berechnen, wann ein Bestand einen bestimmten Wert erreicht.',
+    }, null, M),
+    ex('Verdopplungszeit und Halbwertzeit', { H1: 'Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen.' }),
+    uk(5, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.' }),
   ]],
   ['Lineare und quadratische Funktionen', [
     uk(1, 'Lineare Funktionen', ['Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist.']),
@@ -167,6 +180,12 @@ const heft = {
   '10.3.6': 'Schreibe V und O der Kugel untereinander und markiere die Hochzahl: r³ beim Volumen, r² bei der Oberfläche.',
   '10.3.7': 'Skizziere die Teilkörper einzeln nebeneinander und schreibe an jeden seine Maße. Markiere Klebeflächen und Hohlräume farbig.',
   '10.3.8': 'Lies die ganze Aufgabe und schreibe Gegeben und Gesucht auf. Skizziere die Teildreiecke flach und rechne Schritt für Schritt.',
+  '10.4.1': 'Schreibe K, p und die Zeit untereinander. Schreibe die Zeit als Bruch vom Jahr, zum Beispiel 5 Monate als 5⁄12.',
+  '10.4.2': 'Schreibe zuerst den Zinsfaktor q auf, zum Beispiel q = 1,03 bei 3 %. Setze dann in Kₙ = K₀ · qⁿ ein.',
+  '10.4.3': 'Lege eine Tabelle mit den Zeitschritten an und schreibe an jeden Pfeil den Faktor „· q“. Schreibe die Formel Bₙ = B₀ · qⁿ darunter.',
+  '10.4.4': 'Schreibe die Gleichung so auf, dass die Potenz allein steht, zum Beispiel 1,05ⁿ = 2. Notiere dann n = log(2) : log(1,05).',
+  '10.4.X1': 'Schreibe in eine Tabelle, wie viel nach 1, 2 und 3 Halbwertzeiten noch da ist: die Hälfte, ein Viertel, ein Achtel.',
+  '10.4.5': 'Schreibe zu jeder Teilaufgabe Grundwert, Prozentsatz oder Wachstumsfaktor auf. Prüfe am Ende, ob das Ergebnis zur Frage passt.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -343,6 +362,60 @@ const wortspeicher = {
     w('Teildreieck', 'G', 'Ein Dreieck, das beim Zerlegen einer Figur oder eines Körpers entsteht.'),
     w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
   ],
+  '10.4.1': [
+    w('Zinsen', 'F', 'Das Geld, das die Bank für ein Guthaben zahlt oder für einen Kredit verlangt.'),
+    w('Zinssatz', 'F', 'Der Prozentsatz, mit dem die Zinsen für ein Jahr berechnet werden. Kurz: p %.'),
+    w('Guthaben', 'F', 'Das Geld, das auf einem Konto liegt.'),
+    w('Kredit', 'F', 'Geld, das man sich von der Bank leiht. Man zahlt es mit Zinsen zurück.'),
+    w('Kapital', 'G', 'Das Geld, das angelegt oder geliehen wird. Kurz: K.'),
+    w('Jahreszinsen', 'F', 'Die Zinsen für ein ganzes Jahr.'),
+    w('Monatszinsen', 'G', 'Die Zinsen für einige Monate. Ein Monat ist ein Zwölftel vom Jahr.'),
+    w('Tageszinsen', 'G', 'Die Zinsen für einige Tage. Die Bank rechnet mit 360 Tagen im Jahr.'),
+    w('Bankjahr', 'G', 'Das Jahr der Bank: Jeder Monat hat 30 Tage, das Jahr hat 360 Tage.'),
+    w('Zinsformel', 'M', 'Z = K · p : 100 für ein Jahr. Für t Tage: Z = K · p : 100 · t : 360.'),
+    w('Überziehungszinsen', 'M', 'Zinsen, die die Bank verlangt, wenn das Konto im Minus ist.'),
+  ],
+  '10.4.2': [
+    w('Zinseszinsen', 'F', 'Die Zinsen bleiben auf dem Konto. Im nächsten Jahr gibt es auch auf diese Zinsen wieder Zinsen.'),
+    w('Zinsfaktor', 'F', 'Die Zahl, mit der das Guthaben jedes Jahr malgenommen wird. Bei 10 % Zinsen ist der Zinsfaktor 1,1. Kurz: q.'),
+    w('Anfangskapital', 'G', 'Das Geld, das am Anfang angelegt wird. Kurz: K₀.'),
+    w('Endkapital', 'G', 'Das Geld, das nach n Jahren auf dem Konto ist. Kurz: Kₙ.'),
+    w('Laufzeit', 'G', 'Die Zeit, für die das Geld angelegt oder geliehen wird.'),
+    w('n-te Wurzel', 'M', 'Die Zahl, die n-mal mit sich selbst malgenommen den Wert ergibt. ⁴√16 ist 2, denn 2 · 2 · 2 · 2 = 16.'),
+  ],
+  '10.4.3': [
+    w('exponentielles Wachstum', 'F', 'Ein Bestand wird in gleichen Zeitschritten immer mit der gleichen Zahl malgenommen. Er wächst immer schneller.'),
+    w('exponentielle Abnahme', 'F', 'Ein Bestand wird in gleichen Zeitschritten immer mit der gleichen Zahl unter 1 malgenommen. Er sinkt immer langsamer.'),
+    w('Wachstumsfaktor', 'F', 'Die Zahl, mit der der Bestand in jedem Zeitschritt malgenommen wird. Kurz: q.'),
+    w('Bestand', 'F', 'Wie viel von einer Sache gerade da ist, zum Beispiel die Zahl der Bakterien.'),
+    w('Graph', 'F', 'Die Linie im Koordinatensystem, die zeigt, wie sich der Bestand entwickelt.'),
+    w('Abnahmefaktor', 'G', 'Der Wachstumsfaktor bei einer Abnahme. Er ist kleiner als 1. Bei einer Abnahme um 20 % ist er 0,8.'),
+    w('Anfangsbestand', 'G', 'Der Bestand am Anfang. Kurz: B₀.'),
+    w('lineares Wachstum', 'G', 'Ein Bestand wächst in gleichen Zeitschritten immer um den gleichen Betrag. Der Graph ist eine Gerade.'),
+    w('Zeitschritt', 'G', 'Die Zeit, nach der der Bestand einmal mit q malgenommen wird, zum Beispiel ein Jahr oder eine Stunde.'),
+    w('Differenz', 'M', 'Das Ergebnis einer Minus-Aufgabe. Bei linearem Wachstum ist die Differenz zweier Nachbarwerte immer gleich.'),
+    w('Quotient', 'M', 'Das Ergebnis einer Geteilt-Aufgabe. Bei exponentiellem Wachstum ist der Quotient zweier Nachbarwerte immer gleich.'),
+  ],
+  '10.4.4': [
+    w('Exponent', 'F', 'Die Hochzahl einer Potenz. Bei 2⁵ ist der Exponent 5.'),
+    w('Exponentialgleichung', 'G', 'Eine Gleichung, bei der die gesuchte Zahl im Exponenten steht, zum Beispiel 2ⁿ = 32.'),
+    w('Logarithmus', 'M', 'Der Exponent, mit dem man die Basis potenzieren muss, um eine Zahl zu erhalten. log₂(8) = 3, denn 2³ = 8.'),
+    w('Basis', 'G', 'Die Zahl, die bei einer Potenz mehrmals mit sich selbst malgenommen wird. Bei 2⁵ ist die Basis 2.'),
+  ],
+  '10.4.X1': [
+    w('Verdopplungszeit', 'F', 'Die Zeit, in der sich ein Bestand verdoppelt. Sie ist bei exponentiellem Wachstum immer gleich lang.'),
+    w('Halbwertzeit', 'F', 'Die Zeit, in der sich ein Bestand halbiert. Sie ist bei exponentieller Abnahme immer gleich lang.'),
+    w('radioaktiv', 'G', 'Ein radioaktiver Stoff zerfällt von selbst. Nach jeder Halbwertzeit ist nur noch die Hälfte da.'),
+    w('Zerfall', 'G', 'Ein Stoff wird von selbst weniger, weil er sich in einen anderen Stoff umwandelt.'),
+    w('Kohlenstoff C-14', 'M', 'Ein radioaktiver Stoff in Pflanzen, Tieren und Menschen. Mit seiner Halbwertzeit von 5730 Jahren bestimmt man das Alter von Funden.'),
+  ],
+  '10.4.5': [
+    w('Diagramm', 'F', 'Ein Bild, das Zahlen zeigt, zum Beispiel mit Säulen.'),
+    w('Zuwachs', 'F', 'Wie viel etwas mehr geworden ist.'),
+    w('Prognose', 'G', 'Eine begründete Vorhersage, wie sich etwas weiter entwickelt.'),
+    w('Grundwert', 'G', 'Das Ganze, also 100 %.'),
+    w('Inflation', 'M', 'Die Preise steigen von Jahr zu Jahr. Für das gleiche Geld bekommt man weniger.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -388,6 +461,16 @@ const merkzettel = {
   '10.3.7-T1': { regel: 'Zerlege den Körper in Teilkörper und rechne jedes Volumen einzeln. Teile addierst du, Hohlräume ziehst du ab.', beispiel: 'Zylinder r = 2 cm, h_K = 5 cm mit Kegel h_K = 3 cm\nV = π · 2² · 5 + 1⁄3 · π · 2² · 3\nV ≈ 75,4 cm³' },
   '10.3.7-T2': { regel: 'Zur Oberfläche gehört nur, was außen liegt oder was man in einem Hohlraum berühren kann. Klebeflächen zählen nicht.', beispiel: 'Zylinder mit Halbkugel, r = 2 cm, h_K = 5 cm\nO = π · 2² + 2 · π · 2 · 5 + 2 · π · 2²\nO ≈ 100,5 cm²' },
   '10.3.8-P1': { regel: 'Skizziere, trage Gegeben und Gesucht ein und suche rechtwinklige Teildreiecke. Rechne mit dem genauen Wert weiter und runde erst am Ende.', beispiel: 'Kegel V = 66 cm³, r = 3 cm\nh_K = 3 · 66 : (π · 3²) ≈ 7,0 cm\ns = √(3² + 7²) ≈ 7,6 cm' },
+  '10.4.1-Z1': { regel: 'Jahreszinsen: Z = K · p : 100. Rückwärts: p = Z · 100 : K und K = Z · 100 : p.', beispiel: 'K = 800 €, p % = 3 %\nZ = 800 · 3 : 100 = 24 €' },
+  '10.4.1-Z2': { regel: 'Für einen Teil vom Jahr gibt es nur einen Teil der Jahreszinsen: m Monate sind m⁄12, t Tage sind t⁄360. Im Bankjahr hat jeder Monat 30 Tage.', beispiel: 'K = 1200 €, p % = 3 %, 5 Monate\nZ = 1200 · 3 : 100 · 5 : 12 = 15 €' },
+  '10.4.2-J1': { regel: 'Zinseszinsen: Kₙ = K₀ · qⁿ. Der Zinsfaktor ist q = 1 + p : 100, zum Beispiel 1,03 bei 3 %.', beispiel: 'K₀ = 2000 €, p % = 3 %, n = 5\nK₅ = 2000 · 1,03⁵ ≈ 2318,55 €' },
+  '10.4.2-J2': { regel: 'Rückwärts: K₀ = Kₙ : qⁿ. Den Zinsfaktor bekommst du mit der n-ten Wurzel aus Kₙ : K₀.', beispiel: 'K₀ = 2000 €, K₄ = 2431,01 €\nq = ⁴√(2431,01 : 2000) ≈ 1,05\nZinssatz 5 %' },
+  '10.4.3-W1': { regel: 'Exponentielles Wachstum: In jedem Zeitschritt wird der Bestand mit dem Wachstumsfaktor q malgenommen. Bei Zunahme um p % ist q = 1 + p : 100, bei Abnahme q = 1 − p : 100.', beispiel: 'B₀ = 500, Zunahme um 20 % je Stunde\nq = 1,2\nB₃ = 500 · 1,2³ = 864' },
+  '10.4.3-W2': { regel: 'Linear: immer der gleiche Betrag dazu. Exponentiell: immer mal den gleichen Faktor q, also Bₙ = B₀ · qⁿ.', beispiel: '200, 300, 450, 675\n300 : 200 = 1,5 und 450 : 300 = 1,5\nBₙ = 200 · 1,5ⁿ' },
+  '10.4.4-L1': { regel: 'Bei einer Exponentialgleichung steht die gesuchte Zahl im Exponenten. Der Logarithmus log₂(8) ist der Exponent, mit dem man 2 potenzieren muss, um 8 zu erhalten.', beispiel: '2ⁿ = 32\nn = log₂(32) = 5\ndenn 2⁵ = 32' },
+  '10.4.4-L2': { regel: 'Stelle B₀ · qⁿ = Bₙ auf und rechne n = log(Bₙ : B₀) : log(q). „Zum ersten Mal“ heißt: auf volle Zeitschritte aufrunden.', beispiel: '1000 · 1,05ⁿ = 1500\n1,05ⁿ = 1,5\nn = log(1,5) : log(1,05) ≈ 8,3\nnach 9 Jahren' },
+  '10.4.X1-H1': { regel: 'Nach jeder Halbwertzeit ist noch die Hälfte da, nach k Halbwertzeiten der Anteil (1⁄2)ᵏ. Die Verdopplungszeit ist n = log(2) : log(q).', beispiel: 'Halbwertzeit 8 Tage, B₀ = 80 mg\nnach 24 Tagen: 3 Halbwertzeiten\n80 · 0,5³ = 10 mg' },
+  '10.4.5-P1': { regel: 'Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch den Faktor q, für eine Prognose rechnest du G · qⁿ.', beispiel: '614 Mio. €, jedes Jahr 12,25 % mehr\nnach 5 Jahren:\n614 · 1,1225⁵ ≈ 1094,2 Mio. €' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -432,6 +515,16 @@ const voraussetzungen = {
   '10.3.7-T1': ['10.3.4-V1', '10.3.5-U1', '9.7.6-K1'],
   '10.3.7-T2': ['10.3.7-T1', '10.3.3-K2', '10.3.6-O1', '9.7.6-K2'],
   '10.3.8-P1': ['10.3.7-T2', '10.3.2-Y2', '10.1.5-K2'],
+  '10.4.1-Z1': ['8.5.3-Z1', '8.5.3-Z2', '7.7.5-R1'],
+  '10.4.1-Z2': ['10.4.1-Z1', '8.5.4-T1', '8.5.4-T2'],
+  '10.4.2-J1': ['10.4.1-Z1', '8.5.5-J2', '8.5.2-V1'],
+  '10.4.2-J2': ['10.4.2-J1', '8.5.2-V2', '10.2.5-R1'],
+  '10.4.3-W1': ['10.4.2-J1', '8.5.2-V1', '10.2.1-N1'],
+  '10.4.3-W2': ['10.4.3-W1', '8.3.1-A1'],
+  '10.4.4-L1': ['10.4.3-W1', '10.2.1-N1', '9.1.1-P1'],
+  '10.4.4-L2': ['10.4.4-L1', '10.4.3-W2'],
+  '10.4.X1-H1': ['10.4.3-W1', '10.4.4-L1'],
+  '10.4.5-P1': ['10.4.2-J2', '10.4.3-W2', '8.5.2-V2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -476,10 +569,20 @@ const grundlagen = {
   '10.3.7-T1': 'Einen Körper aus Zylinder und Kegel in zwei Teilkörper zerlegen und die gegebenen Volumen addieren',
   '10.3.7-T2': 'An einem Körper aus zwei Teilen die Flächen zeigen, die außen liegen',
   '10.3.8-P1': 'Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen',
+  '10.4.1-Z1': 'Mit der Tabelle 100 %, 1 %, p % die Zinsen für ein Jahr ausrechnen',
+  '10.4.1-Z2': 'Aus den Jahreszinsen die Zinsen für ein halbes Jahr, ein Vierteljahr und einen Monat ausrechnen',
+  '10.4.2-J1': 'Mit dem Zinsfaktor 1,1 in einer Tabelle das Guthaben Jahr für Jahr ausrechnen',
+  '10.4.2-J2': 'In der Tabelle der Guthaben ein Jahr zurückgehen: durch den Zinsfaktor teilen',
+  '10.4.3-W1': 'In einer Tabelle einen Bestand Schritt für Schritt verdoppeln, halbieren oder mit dem genannten Faktor malnehmen',
+  '10.4.3-W2': 'An einer Tabelle erkennen, ob immer der gleiche Betrag dazukommt oder immer mit der gleichen Zahl malgenommen wird',
+  '10.4.4-L1': 'Mit einer Tabelle der Potenzen von 2, 3 oder 10 den gesuchten Exponenten finden',
+  '10.4.4-L2': 'In einer Tabelle ablesen, nach wie vielen Zeitschritten ein Wert zum ersten Mal erreicht ist',
+  '10.4.X1-H1': 'An Tabelle und Graph die Zeit ablesen, in der sich ein Bestand verdoppelt oder halbiert',
+  '10.4.5-P1': 'Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 10 (Leitidee Raum und Form, Messen, Funktionaler Zusammenhang). Nummern nicht geprüft.
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
 
 // IDs: Kapitel "10.1", Unterkapitel "10.1.3", Abstecher "10.3.X1", Lernziel "10.1.3-A2". Unterkapitel ohne feine Lernziele haben "10.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {
