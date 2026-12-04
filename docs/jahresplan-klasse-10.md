@@ -5,7 +5,7 @@ Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 10, Differenzierende A
 Klasse 10 dient ganz der Vorbereitung auf die Abschlussprüfung. Die Prüfung liegt Anfang Mai; bis dahin läuft das ganze Jahr auf sie zu.
 
 Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel 1 bis 6, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 6.
-Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Die Lernziele von Kapitel 2 stammen aus der Fragerunde am 04.12.2026 (ADR 0087). Gebaut sind bisher Kapitel 1 und 2.
+Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Die Lernziele von Kapitel 2 stammen aus der Fragerunde am 04.12.2026 (ADR 0087). Die Lernziele von Kapitel 3 und 4 stammen aus den Fragerunden am 04.12.2026 (ADR 0088 und 0089). Gebaut sind bisher Kapitel 1 bis 4.
 
 ## Regeln
 
@@ -81,12 +81,14 @@ Gebaut in Version 0.105 (ADR 0088): 16 Lernziele, zusammen 384 Aufgaben, 6 je Ni
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 4.1 | Zinsen |  | Ich kann Jahreszinsen und Tageszinsen berechnen. |
-| 4.2 | Zinseszinsen |  | Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen. |
-| 4.3 | Exponentielles Wachstum. Exponentielle Abnahme | Pflicht ab M | Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen. |
-| 4.4 | Exponentialgleichung. Logarithmus | Pflicht ab M | Ich kann Exponentialgleichungen aufstellen und mithilfe des Logarithmus Berechnungen anstellen. |
-| 4.X1 | Verdopplungszeit und Halbwertzeit | EXTRA | Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen. |
-| 4.5 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen. |
+| 4.1 | Zinsen |  | **Z1** Ich kann Jahreszinsen, Kapital und Zinssatz berechnen.<br>**Z2** Ich kann Monatszinsen und Tageszinsen berechnen und Kredite vergleichen. |
+| 4.2 | Zinseszinsen |  | **J1** Ich kann das Endkapital bei Zinseszinsen mit dem Zinsfaktor berechnen.<br>**J2** Ich kann bei Zinseszinsen das Anfangskapital und den Zinssatz berechnen und Angebote vergleichen. |
+| 4.3 | Exponentielles Wachstum. Exponentielle Abnahme | Pflicht ab M | **W1** Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.<br>**W2** Ich kann die Formel für ein exponentielles Wachstum aufstellen und lineares von exponentiellem Wachstum unterscheiden. |
+| 4.4 | Exponentialgleichung. Logarithmus | Pflicht ab M | **L1** Ich kann einfache Exponentialgleichungen lösen und kenne den Logarithmus als gesuchten Exponenten.<br>**L2** Ich kann berechnen, wann ein Bestand einen bestimmten Wert erreicht. |
+| 4.X1 | Verdopplungszeit und Halbwertzeit | EXTRA | **H1** Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen. |
+| 4.5 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen. |
+
+Gebaut in Version 0.106 (ADR 0089): 10 Lernziele, zusammen 240 Aufgaben, 6 je Niveau und Lernziel. F arbeitet immer an Tabelle oder Bild und bekommt den Faktor genannt, G bildet den Wachstumsfaktor selbst und rechnet bis zu 5 Schritte, M rechnet frei und rückwärts, E vergleicht, sucht Fehler und begründet. Den Logarithmus gibt es erst ab M (n = log(c) : log(q), keine Logarithmengesetze); F und G lösen Exponentialgleichungen durch Probieren, mit der Tabelle und am Graphen. Geschrieben wird Kₙ = K₀ · qⁿ und Bₙ = B₀ · qⁿ, ohne Funktionsschreibweise. Der Taschenrechner ist ab F bei Potenzen und Logarithmus erlaubt (126 Aufgaben), 114 gehen ohne. Geld wird auf Cent gerundet, sonst auf eine Stelle, Anzahlen auf ganze Zahlen. Es gibt 10 Heftaufgaben, je eine auf M und E bei Z2, J2, W2, L2 und P1. Die Prüfungsaufgaben in 4.5 sind auf F und G kurz, auf M und E lang mit Teilen a, b, c und Säulendiagramm wie in der Prüfung 2023.
 
 Entfällt: EXTRA „Tabellenkalkulation“ und EXTRA „Alternative Anlageformen“ (am Computer).
 

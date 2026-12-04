@@ -2612,6 +2612,66 @@
    "beschreibung": "Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird).",
    "hinweis": "„Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A.",
    "kind": "Du teilst jetzt durch den Vergleichswert."
+  },
+  "exp-linear-gerechnet": {
+   "beschreibung": "Rechnet exponentielles Wachstum linear: addiert in jedem Zeitschritt den gleichen Betrag oder nimmt den Prozentsatz mal die Zahl der Schritte.",
+   "hinweis": "Der Bestand wird in jedem Zeitschritt mit dem Wachstumsfaktor malgenommen. Der Zuwachs wird dabei jedes Mal größer.",
+   "kind": "Du nimmst jetzt in jedem Zeitschritt mal den Wachstumsfaktor."
+  },
+  "exp-abnahme-faktor": {
+   "beschreibung": "Nimmt bei einer Abnahme um p % den Faktor 1 + p : 100 oder nur p : 100 statt 1 − p : 100.",
+   "hinweis": "Bei einer Abnahme bleibt weniger als 100 % übrig. Bei 20 % weniger bleiben 80 %, der Faktor ist 0,8.",
+   "kind": "Du rechnest bei einer Abnahme jetzt mit einem Faktor unter 1."
+  },
+  "exp-mal-n": {
+   "beschreibung": "Rechnet q · n statt qⁿ.",
+   "hinweis": "Der Faktor q wird n-mal hintereinander malgenommen. Das ist q hoch n, nicht q mal n.",
+   "kind": "Du rechnest jetzt q hoch n und nicht q mal n."
+  },
+  "exp-rueckwaerts-mal": {
+   "beschreibung": "Nimmt beim Zurückrechnen auf einen früheren Wert mit dem Faktor mal, statt durch ihn zu teilen.",
+   "hinweis": "Zurück in der Zeit geht es mit der Umkehrung: Teile durch den Faktor.",
+   "kind": "Du teilst beim Zurückrechnen jetzt durch den Faktor."
+  },
+  "exp-wurzel-geteilt": {
+   "beschreibung": "Teilt den Gesamtfaktor oder den gesamten Zuwachs durch die Zahl der Schritte, statt die n-te Wurzel zu ziehen.",
+   "hinweis": "Gesucht ist die Zahl, die n-mal mit sich selbst malgenommen den Gesamtfaktor ergibt. Das ist die n-te Wurzel.",
+   "kind": "Du ziehst für den Faktor jetzt die n-te Wurzel."
+  },
+  "exp-schwelle-abgerundet": {
+   "beschreibung": "Rundet bei „zum ersten Mal erreicht“ ab oder kaufmännisch, statt auf den nächsten vollen Zeitschritt aufzurunden.",
+   "hinweis": "Nach dem abgerundeten Zeitschritt ist der Wert noch nicht erreicht. Erst der nächste volle Zeitschritt reicht.",
+   "kind": "Du rundest bei „zum ersten Mal“ jetzt auf den vollen Zeitschritt auf."
+  },
+  "log-vertauscht": {
+   "beschreibung": "Vertauscht beim Logarithmus Basis, Exponent und Potenzwert (liest log₂(8) als 2⁸ oder als 8²).",
+   "hinweis": "log₂(8) fragt: 2 hoch wie viel ist 8? Die Antwort ist der Exponent.",
+   "kind": "Du weißt jetzt: Der Logarithmus ist der Exponent."
+  },
+  "log-geteilt": {
+   "beschreibung": "Teilt beim Logarithmus den Wert durch die Basis (log₂(8) = 4) oder teilt in der Exponentialgleichung durch die Basis.",
+   "hinweis": "Die gesuchte Zahl steht im Exponenten. Frage: Wie oft muss ich die Basis mit sich selbst malnehmen?",
+   "kind": "Du suchst beim Logarithmus jetzt den Exponenten und teilst nicht."
+  },
+  "log-basis-wert": {
+   "beschreibung": "Vertauscht bei n = log(c) : log(q) Zähler und Nenner oder teilt nur c durch q.",
+   "hinweis": "Oben steht der Logarithmus des Werts, unten der Logarithmus des Faktors: n = log(c) : log(q).",
+   "kind": "Du teilst jetzt den Logarithmus des Werts durch den Logarithmus der Basis."
+  },
+  "halbwert-linear": {
+   "beschreibung": "Meint, nach zwei Halbwertzeiten sei nichts mehr da (oder nach zwei Verdopplungszeiten das Dreifache).",
+   "hinweis": "Nach jeder Halbwertzeit halbiert sich der Rest: erst die Hälfte, dann ein Viertel, dann ein Achtel.",
+   "kind": "Du halbierst jetzt nach jeder Halbwertzeit den Rest."
+  },
+  "verdopplung-hundert-durch-p": {
+   "beschreibung": "Rechnet die Verdopplungszeit als 100 : p, als würde der Zuwachs immer gleich bleiben.",
+   "hinweis": "Der Zuwachs wird jedes Mal größer. Deshalb verdoppelt sich der Bestand früher. Rechne mit qⁿ = 2.",
+   "kind": "Du weißt jetzt: Die Verdopplung kommt früher als nach 100 : p Schritten."
+  },
+  "linear-exponentiell-verwechselt": {
+   "beschreibung": "Verwechselt lineares und exponentielles Wachstum.",
+   "hinweis": "Bilde die Unterschiede und die Quotienten der Werte. Gleicher Unterschied heißt linear, gleicher Quotient heißt exponentiell.",
+   "kind": "Du prüfst jetzt: Kommt immer gleich viel dazu, oder wird immer mit der gleichen Zahl malgenommen?"
   }
  },
  "kompetenzen": {

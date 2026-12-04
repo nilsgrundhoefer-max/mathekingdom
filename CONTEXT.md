@@ -617,8 +617,8 @@ Der neue Wert nach einer Erhöhung oder Senkung um p % (Klasse 8 Kapitel 5). Er 
 _Avoid_: erhöhter Grundwert, reduzierter Grundwert, Endwert
 
 **Wachstumsfaktor, Abnahmefaktor**:
-Die Zahl q, mit der der alte Wert malgenommen wird: q = 1 + p : 100 bei einer Erhöhung, q = 1 − p : 100 bei einer Senkung. Beide Wörter und der Buchstabe q stehen ab M.
-_Avoid_: Änderungsfaktor, Multiplikator, Prozentfaktor
+Die Zahl q, mit der der alte Wert malgenommen wird: q = 1 + p : 100 bei einer Erhöhung, q = 1 − p : 100 bei einer Senkung. In Klasse 8 stehen beide Wörter und der Buchstabe q ab M. In Klasse 10 Kapitel 4 steht „Wachstumsfaktor“ ab F (dort wird der Faktor im Auftrag genannt) und „Abnahmefaktor“ ab G.
+_Avoid_: Änderungsfaktor, Multiplikator, Prozentfaktor, Wachstumsrate, Zerfallsrate
 
 **Kapital, Guthaben**:
 Das Geld, für das es Zinsen gibt; in der Zinsrechnung der Grundwert (Buchstabe K). Auf F heißt es „Guthaben“, das Wort „Kapital“ steht ab G. Bei einem Kredit ist das geliehene Geld das Kapital.
@@ -642,15 +642,47 @@ _Avoid_: Zinsjahr, kaufmännisches Jahr, 365 Tage
 
 **Zinseszinsen**:
 Zinsen, die auf dem Konto bleiben und im nächsten Jahr selbst Zinsen bringen. Das Kapital am Anfang heißt Anfangskapital (K₀), das Kapital nach n Jahren Endkapital (Kₙ); beide Wörter stehen ab G.
-_Avoid_: Zinseszins, Zins auf Zins, exponentielles Wachstum
+_Avoid_: Zinseszins, Zins auf Zins
 
 **Zinsfaktor**:
-Der Wachstumsfaktor der Zinsrechnung: q = 1 + p : 100. Nach n Jahren gilt Kₙ = K₀ · qⁿ. Wort und Formel stehen ab M; die Zahl der Jahre heißt dann Laufzeit.
+Der Wachstumsfaktor der Zinsrechnung: q = 1 + p : 100. Nach n Jahren gilt Kₙ = K₀ · qⁿ. In Klasse 8 stehen Wort und Formel ab M; die Zahl der Jahre heißt dann Laufzeit. In Klasse 10 Kapitel 4 steht „Zinsfaktor“ ab F (mit 10 % und dem Faktor 1,1 im Auftrag), die Formel ab G.
 _Avoid_: Aufzinsungsfaktor, Wachstumsrate
 
 **Dispokredit**:
 Der Kredit, der entsteht, wenn ein Konto überzogen ist. Er kommt nur auf E vor, mit hohen Zinssätzen und kurzen Zeiten.
 _Avoid_: Dispo, Überziehungskredit, Kontoüberziehung
+
+**Exponentielles Wachstum, exponentielle Abnahme**:
+Ein Bestand wird in gleichen Zeitschritten immer mit derselben Zahl q malgenommen (Klasse 10 Kapitel 4). Bei q > 1 wächst er immer schneller, bei q < 1 sinkt er immer langsamer und wird nie 0. Zinseszinsen sind ein exponentielles Wachstum mit Geld. Die Formel heißt Bₙ = B₀ · qⁿ, bei Geld Kₙ = K₀ · qⁿ; es gibt keine Funktionsschreibweise. Statt einer „Rate“ heißt es „Zunahme um p %“ oder „Abnahme um p %“. Beide Wörter stehen ab F.
+_Avoid_: Wachstumsrate, Zerfall (als Oberbegriff), exponentieller Zerfall, f(x) = a · bˣ, Exponentialfunktion
+
+**Bestand, Anfangsbestand**:
+Wie viel von einer Sache gerade da ist (Bₙ nach n Zeitschritten). Der Anfangsbestand B₀ ist der Bestand am Anfang. „Bestand“ steht ab F, „Anfangsbestand“ ab G; bei Geld bleibt es bei Kapital, Anfangskapital und Endkapital.
+_Avoid_: Startwert, Anfangswert (als Fachwort), Population
+
+**Lineares Wachstum**:
+Ein Bestand wächst in gleichen Zeitschritten immer um denselben Betrag: Bₙ = B₀ + d · n. Es ist der Gegenbegriff zum exponentiellen Wachstum: gleiche Differenz statt gleicher Quotient. Das Wort steht ab G; F sagt „es kommt immer gleich viel dazu“.
+_Avoid_: gleichmäßiges Wachstum, proportionales Wachstum, arithmetisches Wachstum
+
+**Wachstumskurve**:
+Das Bild von Klasse 10 Kapitel 4: ein Koordinatensystem mit der Zeit nach rechts und dem Bestand nach oben, darin ein bis drei Graphen (exponentiell durchgezogen, linear gestrichelt). Die Kinder lesen nur ab; gezeichnet wird im Heft. Im Aufgabentext heißt die Linie „Graph“.
+_Avoid_: Schaubild, Funktionsgraph, Exponentialkurve (im Aufgabentext)
+
+**Exponentialgleichung**:
+Eine Gleichung, bei der die gesuchte Zahl im Exponenten steht, zum Beispiel 2ⁿ = 32 oder 1000 · 1,05ⁿ = 1500. F und G lösen sie durch Probieren, mit einer Tabelle oder am Graphen, M und E mit dem Logarithmus. Gleichungen mit zwei Potenzen (zwei Entwicklungen gleichsetzen) löst auch E nur mit einer Tabelle. Das Wort steht ab G.
+_Avoid_: Potenzgleichung, Exponentengleichung
+
+**Logarithmus**:
+Der gesuchte Exponent: log₂(8) = 3, denn 2³ = 8. „log(…)“ ohne Basis ist der Logarithmus zur Basis 10, wie auf dem Taschenrechner. Gerechnet wird n = log(c) : log(q); Logarithmengesetze gibt es nicht. Das Wort steht ab M.
+_Avoid_: Hochzahl (ab Klasse 10 heißt es Exponent), lg, ln, Logarithmus naturalis, Logarithmengesetz
+
+**Verdopplungszeit, Halbwertzeit**:
+Die Zeit, in der sich ein Bestand verdoppelt oder halbiert. Sie hängt nur vom Faktor q ab, nicht vom Anfangsbestand. Es heißt „Halbwertzeit“ wie im Buch und im Kompetenzraster. Beide Wörter stehen ab F; berechnet wird ab M mit dem Logarithmus.
+_Avoid_: Halbwertszeit, Verdoppelungszeit, 70er-Regel
+
+**„Zum ersten Mal“**:
+Fragt eine Aufgabe, wann ein Bestand einen Wert „zum ersten Mal“ erreicht oder überschreitet, dann ist der erste volle Zeitschritt gemeint: Es wird aufgerundet, nie kaufmännisch gerundet.
+_Avoid_: erstmals (im Aufgabentext), ungefähr nach
 
 **Zufallsexperiment, Zufallsgerät**:
 Ein Versuch, dessen Ausgang vorher nicht feststeht: Würfeln, eine Münze werfen, ein Glücksrad drehen, eine Kugel blind ziehen. Das Zufallsgerät ist das Ding dazu (Würfel, Münze, Glücksrad, Beutel mit Kugeln, Lostrommel). Am Bildschirm wird nicht gewürfelt: Eine **Versuchsreihe** ist immer als Tabelle vorgegeben. Beide Wörter stehen ab F.
