@@ -407,6 +407,8 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .heftsymbol { font-size: 1.5rem; line-height: 1; color: #4a6c94; }
 #mathekingdom .rechnerband { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 8px 14px; background: #eef4e6; border: 2px solid #6b8f4e; border-left-width: 8px; border-radius: 10px; color: #2c4020; font-size: 1rem; }
 #mathekingdom .rechnerband b { color: #23361a; }
+#mathekingdom .rechnerband.ohne { background: #f6ece9; border-color: #a3302a; color: #4a1c18; }
+#mathekingdom .rechnerband.ohne b { color: #4a1c18; }
 #mathekingdom .rechnersymbol { font-size: 1.3rem; line-height: 1; }
 #mathekingdom .heftfeld { margin: 4px 0 6px; font-weight: 600; color: #23384f; }
 /* Klasse 6, Kapitel 4 (ADR 0047): periodische Dezimalzahlen, Zahlenstrahl mit Lupe, schriftliche Division. */
@@ -992,6 +994,12 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .koerperbild .rechterwinkel.innen { stroke: var(--nacht); stroke-width: 1.4; fill: none; }
 #mathekingdom .koerperbild .hilfspunkt { fill: var(--nacht); }
 #mathekingdom .koerperbild .masszahl.frage { fill: var(--siegel); font-weight: 700; }
+/* Klasse 10 Kapitel 1 (ADR 0086): Winkel im Körper, Einheitskreis, Sinuskurve, Band „Ohne Taschenrechner“. */
+#mathekingdom .koerperbild .winkelbogen { fill: none; stroke: #a3302a; stroke-width: 2; }
+#mathekingdom .koerperbild .winkeltext { font-size: 16px; font-weight: 700; font-style: italic; fill: #a3302a; paint-order: stroke; stroke: #fffdf6; stroke-width: 4px; }
+#mathekingdom .koerperbild .winkeltext.wert { font-style: normal; font-size: 14px; font-variant-numeric: tabular-nums; }
+#mathekingdom svg.trigbild { display: block; max-width: 100%; height: auto; background: #fffdf6; border-radius: 8px; }
+#mathekingdom .trigbild .trigtext { paint-order: stroke; stroke: #fffdf6; stroke-width: 3px; font-variant-numeric: tabular-nums; }
 #mathekingdom .koerperbild .kante.schnitt { stroke: #c0392b; stroke-width: 2; stroke-dasharray: 5 4; }
 #mathekingdom .koerperbild .rasterlinie { stroke: var(--nacht); stroke-width: .9; stroke-opacity: .55; }
 /* Klasse 8 Kapitel 6: Höhe in der Grundfläche, Kästchen auf der Grundfläche, markierte Netzkante */

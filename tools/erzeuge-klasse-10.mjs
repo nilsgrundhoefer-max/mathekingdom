@@ -1,0 +1,54 @@
+// Erzeugt aufgabenpool/klasse-10.json.
+// Aufruf: node tools/erzeuge-klasse-10.mjs
+// Wie in den Klassen 5 bis 9: fester Zufall, jedes Unterkapitel mit eigenem Erzeuger in tools/aufgaben/ und eigener Saat.
+
+import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { kapitel } from './jahresplan-klasse-10.mjs';
+import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
+import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
+import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
+import { grundlagen10 } from './aufgaben/10-1-grundlagen.mjs';
+import { dreiecke10 } from './aufgaben/10-1-dreiecke.mjs';
+import { raum10 } from './aufgaben/10-1-raum.mjs';
+import { einheitskreis10 } from './aufgaben/10-1-einheitskreis.mjs';
+import { pruefung10 } from './aufgaben/10-1-pruefung.mjs';
+
+const ERZEUGER = [
+  // Kapitel 1 Trigonometrie (ADR 0086)
+  [101101101, grundlagen10],
+  [101301301, dreiecke10],
+  [101501501, raum10],
+  [101601601, einheitskreis10],
+  [101701701, pruefung10],
+];
+for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
+{ const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
+
+// Vorstufe (ADR 0037): Eine Brücke darf zu einem Lernziel aus einer früheren Klassenstufe führen. Die Aufgaben dieser Lernziele
+// (Niveaustufen F, G und M) liegen als Kopie im Pool. Zuerst müssen deshalb die Pools der Klassen 5 bis 9 erzeugt sein (npm run pool).
+const mitAufgaben = new Set(aufgaben.map((a) => a.lernziel));
+const fremd = [...new Set(kapitel.flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).filter((l) => mitAufgaben.has(l.id)).flatMap((l) => l.voraussetzungen).filter((id) => !id.startsWith('10.')))].sort();
+const frueher = [5, 6, 7, 8, 9].map((k) => JSON.parse(readFileSync(new URL(`../aufgabenpool/klasse-${k}.json`, import.meta.url), 'utf8')));
+const lernzieleFrueher = new Map(frueher.flatMap((p) => p.kapitel).flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).map((l) => [l.id, l]));
+const vorstufe = {
+  klassenstufen: [5, 6, 7, 8, 9],
+  lernziele: fremd.map((id) => ({ id, text: lernzieleFrueher.get(id).text, ...(lernzieleFrueher.get(id).merkzettel && { merkzettel: lernzieleFrueher.get(id).merkzettel }) })),
+  // Worterklärung am Wort (ADR 0056): die Wortspeicher und Grundwörter der früheren Klassen, jedes Wort einmal (die jüngste Klasse zuerst).
+  woerter: fruehereWoerter([frueher[4], frueher[3], frueher[2], frueher[1], frueher[0]]),
+  aufgaben: frueher.flatMap((p) => p.aufgaben).filter((a) => fremd.includes(a.lernziel) && a.niveau !== 'E'),
+};
+
+const pool = {
+  version: 3,
+  klassenstufe: 10,
+  quelle: 'Bildungsplan 2016 Baden-Württemberg, Kapitelfolge nach Schnittpunkt Mathematik 10, Differenzierende Ausgabe (Klett)',
+  fehlvorstellungen,
+  kompetenzen: KOMPETENZEN,
+  kapitel,
+  grundwoerter: grundwoerter[10] ?? [],
+  aufgaben,
+  vorstufe,
+};
+mkdirSync(new URL('../aufgabenpool/', import.meta.url), { recursive: true });
+writeFileSync(new URL('../aufgabenpool/klasse-10.json', import.meta.url), JSON.stringify(pool, null, 1) + '\n');
+console.log(`${aufgaben.length} Aufgaben geschrieben, dazu ${vorstufe.aufgaben.length} Aufgaben aus Klasse 5 bis 9 für Brücken (${fremd.length} Lernziele).`);

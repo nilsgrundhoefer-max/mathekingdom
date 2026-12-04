@@ -1177,6 +1177,8 @@ function aufgabenAnsicht() {
       auf.heftaufgabe && heftband(auf),
       // Klasse 9, Kapitel 4 (ADR 0081): Bei dieser Aufgabe ist der Taschenrechner erlaubt.
       auf.taschenrechner && rechnerband(),
+      // Klasse 10, Kapitel 1 (ADR 0086): Jede Aufgabe sagt, ob der Taschenrechner erlaubt ist; false heißt ausdrücklich ohne.
+      auf.taschenrechner === false && ohneRechnerband(),
       formular,
       a.ueberraschung && !fertig && h('p', { class: 'hinweis ueberraschung', id: 'ueberraschung' }, a.ueberraschung),
       a.hinweis && !fertig && h('p', { class: 'hinweis', role: 'alert' }, a.hinweis),
@@ -1976,6 +1978,11 @@ export const rechnerband = () => h('p', { class: 'rechnerband', id: 'rechnerband
     s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: '#4c6b34', 'stroke-width': 2 }), s('rect', { x: 4.5, y: 4.5, width: 11, height: 5, fill: '#b9d3a2' }),
     ...[0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => s('rect', { x: 4.5 + c * 4, y: 12 + r * 4, width: 3, height: 3, fill: '#4c6b34' })))),
   h('b', {}, 'Taschenrechner erlaubt.'));
+// Klasse 10, Kapitel 1 (ADR 0086): Wie in Teil A1 der Prüfung wird hier ohne Taschenrechner gearbeitet.
+export const ohneRechnerband = () => h('p', { class: 'rechnerband ohne', id: 'rechnerband', role: 'note' },
+  s('svg', { class: 'rechnersymbol', viewBox: '0 0 20 26', width: 20, height: 26, 'aria-hidden': 'true' },
+    s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: '#a3302a', 'stroke-width': 2 }), s('line', { x1: 2, y1: 24, x2: 18, y2: 2, stroke: '#a3302a', 'stroke-width': 2.4 })),
+  h('b', {}, 'Ohne Taschenrechner.'));
 
 // ---------- Heftcheck (ADR 0014) ----------
 function heftcheckAnsicht() {

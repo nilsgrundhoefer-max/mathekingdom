@@ -8,6 +8,23 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.103 vom 03.12.2026
+
+### Schüler
+
+- Klasse 10 ist da. Sie bereitet dich auf die Abschlussprüfung vor, und jedes Kapitel endet mit Prüfungsaufgaben.
+- Das erste Kapitel ist Trigonometrie. Du berechnest mit Sinus, Kosinus und Tangens Seiten und Winkel in Dreiecken, Figuren und Körpern, zum Beispiel Leitern, Rampen, Dächer und Pyramiden.
+- Am Einheitskreis und am Graphen der Sinusfunktion liest du Werte auch für Winkel über 90° ab.
+- Über jeder Aufgabe steht jetzt, ob du mit oder ohne Taschenrechner rechnest.
+
+### Lehrkraft
+
+- Klasse 10 mit Jahresplan nach Schnittpunkt 10 BW und der Abschlussprüfung 2023 als Maßstab (ADR 0086, `docs/jahresplan-klasse-10.md`). Kapitel 7* des Buchs entfällt, dafür kommt „Fit für die Prüfung“. Jedes Kapitel endet mit „Prüfungsaufgaben“.
+- Kapitel 1 „Trigonometrie“ mit 13 Lernzielen und 312 Aufgaben. 1.6 „Einheitskreis und Sinusfunktion“ ist Pflicht ab M. Kein Sinussatz und kein Kosinussatz, allgemeine Dreiecke werden über die Höhe zerlegt. Strecken mit Überstrich erst ab M.
+- Jede Aufgabe zeigt „Taschenrechner erlaubt“ oder „Ohne Taschenrechner.“. Gerundet wird auf eine Stelle; nach „Runde erst am Ende“ gilt 0,1 daneben als richtig.
+- Neue Bilder: Einheitskreis mit Zehntelraster, Graph der Sinusfunktion, Winkelbögen in Quader, Prisma und Pyramide.
+- 12 Heftaufgaben (R2, A2, V2, K1, K2 und P1 auf M und E), jede mit Kontrollwert. 10 neue Fehlvorstellungen, zum Beispiel „Ankathete und Gegenkathete vertauscht“, „sin statt sin⁻¹“ und „Rechner im Bogenmaß“.
+
 ## 0.102 vom 03.12.2026
 
 ### Schüler

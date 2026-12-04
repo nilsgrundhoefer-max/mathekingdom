@@ -666,6 +666,17 @@ const KIND = {
   'gegenereignis-falsch': 'Du nimmst für das Gegenereignis jetzt alle anderen Ergebnisse.',
   'stichprobe-unpassend': 'Du achtest jetzt darauf: Eine Stichprobe muss zur ganzen Gruppe passen.',
   'hochrechnen-vertauscht': 'Du nimmst beim Hochrechnen jetzt den Anteil der Stichprobe von der ganzen Gruppe.',
+  // Klasse 10, Kapitel 1 „Trigonometrie“ (ADR 0086)
+  'trig-kathete-vertauscht': 'Du unterscheidest jetzt Gegenkathete und Ankathete vom Winkel aus.',
+  'trig-bruch-umgedreht': 'Du schreibst jetzt die richtige Seite oben in den Bruch.',
+  'trig-falsch-umgestellt': 'Du stellst die Gleichung jetzt richtig um, bevor du rechnest.',
+  'trig-umkehr-vergessen': 'Du nimmst für den Winkel jetzt die Umkehrtaste.',
+  'trig-bogenmass': 'Du stellst den Taschenrechner jetzt auf DEG.',
+  'trig-ohne-rechten-winkel': 'Du suchst jetzt zuerst ein Dreieck mit rechtem Winkel.',
+  'trig-hypotenuse-falsch': 'Du suchst die Hypotenuse jetzt gegenüber vom rechten Winkel.',
+  'trig-zu-frueh-gerundet': 'Du rechnest jetzt mit genauen Zwischenergebnissen und rundest erst am Ende.',
+  'trig-vorzeichen-quadrant': 'Du achtest am Einheitskreis jetzt auf das Vorzeichen.',
+  'trig-zweiter-winkel': 'Du suchst bei der Sinusfunktion jetzt auch den zweiten Winkel.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1195,6 +1206,18 @@ export const fehlvorstellungen = {
   'gegenereignis-falsch': fv('Nennt als Gegenereignis nicht alle übrigen Ergebnisse (zu „mindestens 3“ sei „höchstens 3“ oder „eine 1“ das Gegenereignis).', 'Ereignis und Gegenereignis teilen alle Ergebnisse auf: Jedes Ergebnis gehört zu genau einem von beiden.'),
   'stichprobe-unpassend': fv('Hält eine kleine oder einseitig ausgewählte Stichprobe für aussagekräftig (nur Freunde, nur Vereinsmitglieder, wer sich selbst meldet).', 'Eine Stichprobe soll die ganze Gruppe abbilden: zufällig ausgewählt, aus allen Teilen der Gruppe und nicht zu klein.'),
   'hochrechnen-vertauscht': fv('Rechnet beim Hochrechnen oder bei der Rückfangmethode mit vertauschten Größen (teilt durch den Teil statt durch die Stichprobe).', 'Bestimme zuerst den Anteil in der Stichprobe: Teil durch Stichprobengröße. Nimm diesen Anteil dann von der ganzen Gruppe.'),
+  // Klasse 10, Kapitel 1 „Trigonometrie“ (ADR 0086). Dazu aus früheren Kapiteln: winkelsumme, halbieren-vergessen, hoehe-schraege-seite,
+  // pyth-ganze-grundseite, runden-abschneiden, sach-schritt-vergessen, umfang-flaeche-verwechselt, sach-frage-verfehlt.
+  'trig-kathete-vertauscht': fv('Verwechselt Gegenkathete und Ankathete (nimmt sin statt cos oder rechnet mit der falschen Kathete).', 'Geh vom Winkel aus: Die Ankathete liegt am Winkel an, die Gegenkathete liegt ihm gegenüber.'),
+  'trig-bruch-umgedreht': fv('Stellt das Seitenverhältnis verkehrt herum auf (Hypotenuse : Gegenkathete statt Gegenkathete : Hypotenuse).', 'Bei Sinus und Kosinus steht die Hypotenuse immer unten. Sinus und Kosinus sind nie größer als 1.'),
+  'trig-falsch-umgestellt': fv('Stellt die Gleichung falsch um: teilt statt malzunehmen oder umgekehrt (a = c : sin α statt a = c · sin α).', 'Setze erst ein und stelle dann um: Aus sin α = a : c wird a = c · sin α. Steht die gesuchte Seite unten, teilst du.'),
+  'trig-umkehr-vergessen': fv('Nimmt für einen gesuchten Winkel sin, cos oder tan des Seitenverhältnisses statt der Umkehrtaste (sin 0,5 statt sin⁻¹ 0,5).', 'Für einen Winkel brauchst du die Umkehrtaste: SHIFT und dann sin, cos oder tan. Das Ergebnis ist ein Winkel in Grad.'),
+  'trig-bogenmass': fv('Rechnet mit dem Taschenrechner im Bogenmaß (RAD) statt im Gradmaß (DEG).', 'Sieh oben im Display nach: Dort muss D oder DEG stehen. sin 30° ist 0,5.'),
+  'trig-ohne-rechten-winkel': fv('Wendet Sinus, Kosinus oder Tangens in einem Dreieck ohne rechten Winkel an.', 'Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Zeichne eine Höhe ein, dann entstehen rechtwinklige Teildreiecke.'),
+  'trig-hypotenuse-falsch': fv('Hält eine Kathete für die Hypotenuse, oft die waagrechte oder die mit c bezeichnete Seite.', 'Die Hypotenuse liegt dem rechten Winkel gegenüber und ist die längste Seite.'),
+  'trig-zu-frueh-gerundet': fv('Rundet Zwischenergebnisse (oder den Wert von sin, cos, tan) früh und erhält dadurch ein ungenaues Endergebnis.', 'Rechne mit dem ganzen Wert im Taschenrechner weiter. Runde erst das Endergebnis.'),
+  'trig-vorzeichen-quadrant': fv('Gibt am Einheitskreis für Winkel über 90° das Vorzeichen von Sinus oder Kosinus falsch an.', 'Links von der y-Achse ist der Kosinus negativ, unter der x-Achse ist der Sinus negativ.'),
+  'trig-zweiter-winkel': fv('Findet zu einem Sinuswert zwischen 0° und 360° nur einen Winkel und übersieht den zweiten.', 'Die Welle trifft fast jede Höhe zweimal. Der zweite Winkel ist 180° minus der erste (bei negativen Werten liegen beide über 180°).'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

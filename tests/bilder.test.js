@@ -29,7 +29,7 @@ const pool = lies(5);
 // Klasse 7 Kapitel 4 (ADR 0062) bringt die Gleichungswaage mit, Kapitel 5 (ADR 0063) das Haus der Vierecke.
 // Klasse 8 Kapitel 1 (ADR 0068) bringt das Termfeld und die Ungleichung an der Zahlengeraden mit.
 // Klasse 9 (ADR 0078, 0079) bringt Rechtecke, Würfel, Leiter, Quadrattafel, Wurzelkarten und Potenzreihe mit.
-const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben, ...lies(8).aufgaben, ...lies(9).aufgaben].filter((a) => a.bild);
+const mitBild = [...pool.aufgaben, ...lies(6).aufgaben.filter((a) => a.id.startsWith('6.3.') || a.id.startsWith('6.4.') || a.id.startsWith('6.5.') || a.id.startsWith('6.6.') || a.id.startsWith('6.7.') || a.id.startsWith('6.8.') || a.id.startsWith('6.10.')), ...lies(7).aufgaben, ...lies(8).aufgaben, ...lies(9).aufgaben, ...lies(10).aufgaben].filter((a) => a.bild);
 const zahl = (x) => (typeof x === 'object' ? x.wert : x);
 const lesbar = (x) => (typeof x === 'object' ? (x.frage ? '?' : String(x.text ?? x.wert).replace(/\s/g, '')) : String(x));
 
