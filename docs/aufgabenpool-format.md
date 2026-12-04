@@ -769,3 +769,27 @@ Nachweise in 10.2 (`tools/pruefe-potenzen10.mjs`; der Prüfer rechnet mit `src/s
 | `frei` | Nur, wo sich nichts nachrechnen lässt (Begründungen, Vorsätze, Anzeige des Taschenrechners), mit `grund`. |
 
 Regeln, die die Prüfung in 10.2 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist, und `true` gibt es nur ab M in W2 und P1; „Runde …“ nur mit Taschenrechner; die Term-Eingabe erst ab M und nur mit `form: "potenz"`; Variablen im Exponenten (ⁿ, ᵐ, ᵏ) nur auf E und nie in der Lösung einer Term-Eingabe; Brüche als Exponent nur in 2.5 und 2.6, auf F nur ½ und ⅓; in 2.5 steht bei Variablen der Satz „Alle Variablen stehen für positive Zahlen.“; nie „Hochzahl“ oder „Grundzahl“; auf F kein Anforderungsbereich III; Heftaufgaben nur auf M und E, mit Kontrollwert; das Minus ist „−“ (U+2212); jede Gleichung im Auftrag, in der richtigen Antwort und in den Hilfen stimmt, außer sie wird jemandem zugeschrieben (Fehlersuche) oder hat ein Kästchen „▢“. Die Regel „auf F immer ein Bild“ gilt in 10.2 nicht: Auf F steht stattdessen das ausgeschriebene Produkt neben der Potenz.
+
+## Klasse 10 Kapitel 3: Körper (ADR 0088)
+
+| Feld | Inhalt |
+|---|---|
+| `taschenrechner` | Bei jeder Aufgabe gesetzt. `true` ab F, sobald gerechnet wird (π-Taste); `false` beim Erkennen, Zuordnen, Wählen einer Formel, Schätzen und Begründen. |
+| `toleranz: 0.1`, `auch` | Genau dann, wenn „Runde …“ im Text steht. `auch: [Wert]` nennt das Ergebnis mit π ≈ 3,14, wenn es weiter als 0,1 vom genauen Ergebnis liegt; es gilt dann ebenfalls. In Lücken steht beides in der Lücke. |
+| `bild` (Art `koerper`, Form `bau`) | Neue Teile: `{ form: "kegel", m, z, r, h, spitze?, kopf?, innen? }`, `{ form: "halbkugel", m, z, r, kopf?, innen? }`, `{ form: "kugel", m, z, r }`. `kopf` stellt den Kegel auf die Spitze und dreht die Wölbung der Halbkugel nach unten; `innen` fräst das Teil von oben aus einem anderen aus; `spitze: [x, y]` macht Kegel und Pyramide schief. Zylinder und Quader mit `versatz: [dx, dy]` sind schief. Dazu `dreiecke: [[p, q, r]]` (gefärbtes Teildreieck, Punkte im Raum), `rechte: [{ s, a, b }]` und `winkel: [{ s, a, b, t, frage? }]`. |
+| `bild` (Art `netz`) | Neu: `sektoren: [{ m, r, von, bis }]` (Kreisausschnitt, Winkel in Grad), `texte: [{ p, t }]` und `linien: [{ von, bis, weg? }]`; mit `weg: true` ist die Linie ein rot gezeichneter Streckenzug. `massstab` sagt, wie viele Einheiten ein Kästchen hat. |
+| `bild` (Art `koerper`, Form `prisma`) | Mit `grund` (Ecken der Grundfläche) und `masse: [{ von, bis, t }]` an Kanten mit Eckennamen (A, B, … an der ersten Grundfläche, dann weiter im Alphabet), `hoehen` in der Grundfläche. |
+| `heftaufgabe` | Nur bei Z2, Y2, K1, V2, O2, T2 und P1 auf M und E; Format `luecken`, der Text beginnt mit „Im Heft:“ und nennt Kontrollwerte. |
+
+Nachweise in 10.3 (`tools/pruefe-koerper10.mjs`; der Prüfer rechnet mit `tools/trig10.mjs`, das jetzt „∛“ kennt):
+
+| Art | Bedeutung |
+|---|---|
+| `kegel` | `{ was, r \| d, h?, s?, V?, M?, O?, u?, alpha?, mal?, luecke?, anders? }`: Größe am Kegel. `was` ist `r`, `d`, `h`, `s`, `G`, `u`, `M`, `O`, `V`, `alpha` (Mittelpunktswinkel des Mantels), `oeffnung`, `neigung` oder `zylinder` (Volumen des Zylinders mit gleichem r und h). Fehlende Größen rechnet der Prüfer aus den gegebenen. `anders: true` sagt, dass der gezeichnete Kegel ein anderer ist. |
+| `kugel` | `{ was, r \| d \| V \| O \| u, halb?, kreis?, innen?, mal?, luecke? }`: `was` ist `r`, `d`, `V`, `O` oder `u`. `halb` rechnet die Halbkugel (bei `O` nur die Wölbung, mit `kreis` auch die ebene Fläche), `innen` den Innenradius einer Hohlkugel. |
+| `prisma` | `{ was, grund \| G und u, h \| V \| M, mal?, luecke? }`: `was` ist `G`, `u`, `M`, `O`, `V` oder `h`. |
+| `zylinder`, `pyramide` | Wie in 9.7. |
+| `koerper` | `{ was: "V" \| "O", mal?, ohneBoden?, luecke? }`: Volumen oder Oberflächeninhalt des Baus im Bild, aus den Teilen gerechnet. Hohlräume werden abgezogen, ihre Wand zählt zur Oberfläche; Klebeflächen zählen bei beiden Teilen nicht. |
+| `wert`, `rechnung`, `urteil`, `aussagen`, `paare`, `frei` | Wie in 10.1. `wert` und `rechnung` werden mit π und mit 3,14 gerechnet. |
+
+Regeln, die die Prüfung in 10.3 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ und `toleranz` gehören zusammen und brauchen den Taschenrechner; mit π wird nur mit Taschenrechner gerechnet; auf F hat jede Aufgabe ein Bild, keinen Anforderungsbereich III und bei Kegel und Kugel die Formel im Auftrag; nie „Mantelfläche“; „Achsenschnitt“ ab G; „Kreisausschnitt“, „Mittelpunktswinkel“, „Öffnungswinkel“ und „Dichte“ ab M; Heftaufgaben nur an den genannten Stellen; jede Zahl und jede Lücke ist durch einen Nachweis gedeckt; jedes Maß im Bild passt zur gezeichneten Länge; im Netz des Kegels ist der Bogen so lang wie der Umfang des Grundkreises.

@@ -691,6 +691,22 @@ const KIND = {
   'pot-bruch-exponent': 'Du liest einen Bruch als Exponent jetzt als Wurzel.',
   'pot-wurzel-vertauscht': 'Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent.',
   'pot-summe': 'Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an.',
+  // Klasse 10, Kapitel 3 (ADR 0088)
+  'keg-hoehe-mantellinie': 'Du nimmst jetzt h_K für das Volumen und s für den Mantel.',
+  'keg-drittel-vergessen': 'Du teilst beim Volumen des Kegels jetzt durch 3.',
+  'keg-mantel-zwei-pi': 'Du rechnest den Mantel des Kegels jetzt mit π · r · s.',
+  'keg-netz-winkel': 'Du rechnest den Winkel im Netz jetzt mit r geteilt durch s.',
+  'keg-oeffnung-halb': 'Du verdoppelst jetzt den halben Winkel an der Spitze.',
+  'kug-hochzahl': 'Du nimmst jetzt r³ für das Volumen und r² für die Oberfläche.',
+  'kug-vier-drittel': 'Du rechnest das Volumen der Kugel jetzt mit 4⁄3.',
+  'kug-wurzel-falsch': 'Du ziehst bei r³ jetzt die dritte Wurzel.',
+  'kug-halbkugel-kreis': 'Du achtest bei der Halbkugel jetzt auf die Kreisfläche.',
+  'kug-ein-kreis': 'Du rechnest die Oberfläche der Kugel jetzt mit 4 · π · r².',
+  'dichte-vergessen': 'Du nimmst das Volumen jetzt mit der Dichte mal.',
+  'cav-schief-anders': 'Du weißt jetzt: Schief gestapelt bleibt das Volumen gleich.',
+  'hohlraum-addiert': 'Du ziehst den Hohlraum jetzt ab.',
+  'streckenzug-netz': 'Du verfolgst den Streckenzug jetzt Fläche für Fläche im Netz.',
+  'prozent-vergleich-grundwert': 'Du teilst jetzt durch den Vergleichswert.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1247,6 +1263,23 @@ export const fehlvorstellungen = {
   'pot-bruch-exponent': fv('Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5).', 'Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2.'),
   'pot-wurzel-vertauscht': fv('Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³).', 'Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x².'),
   'pot-summe': fv('Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²).', 'Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24.'),
+  // Klasse 10, Kapitel 3 „Körper“ (ADR 0088). Dazu aus früheren Kapiteln: radius-durchmesser, pi-vergessen, zyl-…, pyr-…, pyth-…, trig-…,
+  // klebeflaeche-mitgezaehlt, volumen-oberflaeche-verwechselt, sach-schritt-vergessen, sach-frage-verfehlt, runden-abschneiden.
+  'keg-hoehe-mantellinie': fv('Verwechselt beim Kegel die Körperhöhe h_K und die Mantellinie s (rechnet das Volumen mit s oder den Mantel mit h_K).', 'Die Körperhöhe steht senkrecht auf der Grundfläche, die Mantellinie liegt schräg auf dem Mantel. V braucht h_K, M braucht s.'),
+  'keg-drittel-vergessen': fv('Rechnet beim Volumen des Kegels π · r² · h_K wie beim Zylinder und teilt nicht durch 3.', 'Dreimal der Kegel füllt den Zylinder mit gleichem Radius und gleicher Körperhöhe. V = 1⁄3 · π · r² · h_K.'),
+  'keg-mantel-zwei-pi': fv('Rechnet den Mantel des Kegels mit 2 · π · r · s wie beim Zylinder.', 'Der Mantel des Kegels ist ein Kreisausschnitt, kein Rechteck: M = π · r · s.'),
+  'keg-netz-winkel': fv('Rechnet den Mittelpunktswinkel des Mantels verkehrt (360° · s : r) oder hält den Mantel für einen Halbkreis.', 'Der Bogen des Mantels ist so lang wie der Umfang des Grundkreises: α = 360° · r : s.'),
+  'keg-oeffnung-halb': fv('Gibt als Öffnungswinkel nur den halben Winkel an der Spitze an (den Winkel im rechtwinkligen Teildreieck).', 'Das Teildreieck aus r, h_K und s hat an der Spitze den halben Öffnungswinkel. Verdopple ihn.'),
+  'kug-hochzahl': fv('Vertauscht bei der Kugel die Hochzahlen: rechnet das Volumen mit r² oder den Oberflächeninhalt mit r³.', 'Ein Volumen hat drei Längen als Faktoren (r³), eine Fläche zwei (r²). V = 4⁄3 · π · r³, O = 4 · π · r².'),
+  'kug-vier-drittel': fv('Lässt beim Volumen der Kugel den Faktor 4⁄3 weg oder rechnet mit 3⁄4 oder 4.', 'V = 4⁄3 · π · r³. Tippe 4 : 3 · π · r³ in den Taschenrechner.'),
+  'kug-wurzel-falsch': fv('Zieht beim Rückwärtsrechnen die falsche Wurzel (√ statt ∛ beim Volumen) oder vergisst die Wurzel.', 'Steht r³ da, brauchst du die dritte Wurzel. Steht r² da, die Quadratwurzel.'),
+  'kug-halbkugel-kreis': fv('Vergisst bei der Oberfläche der Halbkugel die ebene Kreisfläche oder zählt sie mit, obwohl sie offen oder verklebt ist.', 'Die Wölbung der Halbkugel ist 2 · π · r². Die Kreisfläche π · r² kommt nur dazu, wenn sie außen liegt.'),
+  'kug-ein-kreis': fv('Rechnet den Oberflächeninhalt der Kugel mit π · r² (ein Kreis) oder 2 · π · r².', 'Die Kugel hat eine Oberfläche so groß wie vier Kreise mit ihrem Radius: O = 4 · π · r².'),
+  'dichte-vergessen': fv('Gibt das Volumen als Masse an oder teilt durch die Dichte, statt malzunehmen.', 'Die Dichte sagt, wie viel Gramm ein Kubikzentimeter wiegt: Masse = Volumen · Dichte.'),
+  'cav-schief-anders': fv('Meint, ein schiefer Körper habe ein anderes Volumen als der gerade Körper mit gleicher Grundfläche und gleicher Körperhöhe.', 'Verschiebe einen Stapel Münzen: Jede Schicht bleibt gleich groß. Gleiche Grundfläche und gleiche Höhe heißt gleiches Volumen (Satz von Cavalieri).'),
+  'hohlraum-addiert': fv('Addiert den Hohlraum oder die Bohrung zum Volumen, statt sie abzuziehen (oder zieht bei der Oberfläche die Innenfläche ab).', 'Was herausgenommen wird, fehlt im Volumen: abziehen. Die Wand des Hohlraums kommt aber zur Oberfläche dazu.'),
+  'streckenzug-netz': fv('Überträgt einen Streckenzug auf dem Körper falsch ins Netz (falsche Fläche, falsche Richtung) oder rechnet die Luftlinie.', 'Geh den Weg Fläche für Fläche nach. Im Netz liegen die Seitenflächen nebeneinander, der Weg geht dort geradeaus weiter.'),
+  'prozent-vergleich-grundwert': fv('Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird).', '„Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

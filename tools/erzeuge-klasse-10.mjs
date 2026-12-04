@@ -17,6 +17,10 @@ import { regeln10 } from './aufgaben/10-2-regeln.mjs';
 import { schreibweise10 } from './aufgaben/10-2-schreibweise.mjs';
 import { rational10 } from './aufgaben/10-2-rational.mjs';
 import { pruefung10Potenzen } from './aufgaben/10-2-pruefung.mjs';
+import { kegel10 } from './aufgaben/10-3-kegel.mjs';
+import { kugel10 } from './aufgaben/10-3-kugel.mjs';
+import { prisma10 } from './aufgaben/10-3-prisma.mjs';
+import { koerper10 } from './aufgaben/10-3-koerper.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 Trigonometrie (ADR 0086)
@@ -31,6 +35,11 @@ const ERZEUGER = [
   [102401401, schreibweise10],
   [102501501, rational10],
   [102601601, pruefung10Potenzen],
+  // Kapitel 3 Körper (ADR 0088)
+  [103101101, prisma10],
+  [103301301, kegel10],
+  [103501501, kugel10],
+  [103701701, koerper10],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

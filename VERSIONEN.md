@@ -8,6 +8,25 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.105 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Körper“ da. Du berechnest Oberfläche und Volumen von Prisma, Zylinder, Pyramide, Kegel und Kugel, auch bei zusammengesetzten Körpern wie Eistüte, Silo oder Turm.
+- Kegel und Kugel sind neu. Im Bild siehst du Radius, Körperhöhe und Mantellinie; das farbige Dreieck zeigt dir, wo der Satz des Pythagoras hilft.
+- Du rechnest mit dem Taschenrechner und der π-Taste und rundest auf eine Stelle nach dem Komma. Hast du mit 3,14 gerechnet, gilt dein Ergebnis auch.
+- Im Abstecher „Satz von Cavalieri“ siehst du am Münzstapel, warum ein schiefer Körper so viel Volumen hat wie ein gerader.
+- Am Ende des Kapitels üben Prüfungsaufgaben mit mehreren Teilen, zum Beispiel zum Tipi, zum Burgturm und zur Goldkugel.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 3 „Körper“ mit 8 Unterkapiteln und dem Abstecher „Satz von Cavalieri“, 16 Lernzielen und 384 Aufgaben (ADR 0088).
+- Staffel: 3.1 und 3.2 wiederholen auf F und G Prisma, Zylinder und Pyramide und arbeiten auf M und E auf Prüfungsniveau. Kegel und Kugel gibt es auf allen Stufen: F mit Bild und Formel im Auftrag, G mit der Formel vom Merkzettel, M frei und rückwärts, E mehrschrittig und mit Begründungen.
+- Taschenrechner und π-Taste ab F (290 Aufgaben), gerundet auf eine Stelle; 0,1 daneben und das Ergebnis mit π ≈ 3,14 gelten. 94 Aufgaben sind ohne Taschenrechner: Körper und Netze erkennen, Formel wählen, Netz zum Streckenzug, Schätzen, Begründen.
+- 14 Heftaufgaben, je eine auf M und E bei Z2, Y2, K1, V2, O2, T2 und P1, jede mit Kontrollwerten.
+- Neue Bilder: Kegel, Kugel, Halbkugel und zusammengesetzte Körper mit Maßen, ausgefräste Körper, schiefe Körper, das Netz des Kegels als Kreisausschnitt auf Karopapier, ein Streckenzug im Netz. Jedes Maß im Bild wird nachgemessen.
+- 15 neue Fehlvorstellungen, zum Beispiel „Körperhöhe statt Mantellinie“, „Drittel vergessen“, „r² statt r³“, „ganze Kugel statt Halbkugel“, „Klebefläche mitgezählt“ und „Hohlraum addiert“.
+
 ## 0.104 vom 04.12.2026
 
 ### Schüler

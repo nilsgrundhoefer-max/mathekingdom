@@ -33,7 +33,7 @@ const piVon = (a) => (FG(a) ? 3.14 : Math.PI);
 const zahlenIn = (t) => [...String(t).matchAll(/\d+(?:,\d+)?/g)].map((x) => Number(x[0].replace(',', '.')));
 
 // ---------- Zylinder und Pyramide rechnen ----------
-function zylinderWert(n, pi) {
+export function zylinderWert(n, pi) {
   const r = n.r ?? (n.d != null ? n.d / 2 : null), h = n.h, ri = n.innen ?? 0, mal = n.mal ?? 1;
   const w = {
     u: () => 2 * pi * r, M: () => 2 * pi * r * h, G: () => pi * r * r,
@@ -54,7 +54,7 @@ function pyrInnen(n) {
     default: return NaN;
   }
 }
-function pyramideWert(n) {
+export function pyramideWert(n) {
   const mal = n.mal ?? 1, rechteck = n.grund === 'rechteck';
   const G = n.G ?? { quadrat: () => n.a * n.a, rechteck: () => n.a * n.b, dreieck: () => (n.a * n.hg) / 2, sechseck: () => (3 * W3 * n.a * n.a) / 2 }[n.grund]?.() ?? NaN;
   let hK = n.hK;

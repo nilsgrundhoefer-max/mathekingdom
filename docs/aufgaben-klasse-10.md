@@ -1,10 +1,10 @@
 # Aufgaben Klasse 10: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (576 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (960 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 576).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 960).
 
 ## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
 
@@ -1809,6 +1809,1156 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe Wurzeln als Potenzen und Zah
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √(▢ · 10⁻²) = 2 · 10⁻¹ Lösung: a = **4**
 - `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Ein Würfel hat das Volumen 1,25 · 10⁸ cm³. / Berechne die Kantenlänge ohne Taschenrechner. / Berechne dann die Oberfläche des Würfels. / Begründe jeden Schritt mit einer Regel. / Kontrollwert für die Oberfläche: ▢ · 10▢ cm² Lösung: a = **1,5**, hoch = **6**
 
+## 10.3.1-Z1: Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen und die Grundfläche dafür selbst bestimmen.
+
+Grundlage, die F übt: Am Zylinder und am Prisma mit Bild die Grundfläche ausrechnen und mit der Körperhöhe malnehmen
+
+Baut auf: 8.6.3-O1 (Ich kann den Mantel und den Oberflächeninhalt von Prismen berechnen.), 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas berechnen.), 9.7.2-O1 (Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.), 9.7.3-V1 (Ich kann das Volumen eines Zylinders berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die Grundfläche G aus. Dann gilt für Prisma und Zylinder: V = G · h_K und O = 2 · G + M. *Beispiel:* Zylinder r = 2 cm, h_K = 5 cm: V = π · 2² · 5 ≈ 62,8 cm³. *Lösungsschritt:* Suche die beiden gleichen Flächen, die sich gegenüberliegen. Das sind die Grundflächen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Zylinders. / V = π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 4 cm, h_K = 6 cm)_ Lösung: **301,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 75,4 (zyl-r-nicht-quadriert), 1206,4 (radius-durchmesser), 150,8 (volumen-oberflaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche des Prismas ist ein rechtwinkliges Dreieck. / Berechne das Volumen des Prismas. / G = 8 · 3 : 2 = ▢ cm² / V = G · h_K = ▢ cm³ _(Bild: koerper)_ Lösung: G = **12**, V = **144**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma liegt auf einer Seitenfläche. / Gib die Form seiner Grundfläche an. _(Bild: koerper)_
+  - ☑ ein Dreieck
+  - ☐ ein Rechteck
+  - ☐ ein Kreis
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel des Zylinders. / M = 2 · π · r · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 3 cm, h_K = 7 cm)_ Lösung: **131,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 66 (formel-verwechselt), 263,9 (radius-durchmesser), 197,9 (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Zylinder hat G ≈ 50,3 cm² und M ≈ 226,2 cm². / Berechne den Oberflächeninhalt mit O = 2 · G + M. _(Bild: Zylinder, Maße r = 4 cm, h_K = 9 cm)_ Lösung: **326,8 cm²**. Typische Fehler: 276,5 (zyl-eine-grundflaeche), 553 (formel-verwechselt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche hat G = 6 cm² und den Umfang u = 12 cm. / Berechne den Oberflächeninhalt des Prismas. / M = 12 · 10 = ▢ cm² / O = 2 · G + M = ▢ cm² _(Bild: koerper)_ Lösung: M = **120**, O = **132**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K und O = 2 · G + M. Der Mantel ist der Umfang der Grundfläche mal die Körperhöhe. *Beispiel:* Dreieck 6 cm und 4 cm, h_K = 10 cm: G = 6 · 4 : 2 = 12 cm². V = 12 · 10 = 120 cm³. *Lösungsschritt:* Zeichne die Grundfläche flach ins Heft. Rechne sie aus, bevor du weitermachst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen des Zylinders. / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße d = 16,6 cm, h_K = 7,4 cm)_ Lösung: **1601,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 6406,2 (radius-durchmesser), 193 (zyl-r-nicht-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche des Prismas ist ein Trapez. / Berechne das Volumen des Prismas. _(Bild: koerper)_ Lösung: **350 cm³**. Typische Fehler: 700 (prisma-dreieck-halb), 500 (formel-verwechselt), 35 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Dose ist ein Zylinder mit r = 3,2 cm und h_K = 11,1 cm. / Berechne den Oberflächeninhalt der Dose. / Runde auf eine Stelle nach dem Komma. Lösung: **287,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 255,3 (zyl-eine-grundflaeche), 223,2 (prisma-grundflaeche-vergessen), 357,1 (volumen-oberflaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dach hat die Form eines Prismas. / Die Grundfläche ist ein Dreieck. / Berechne das Volumen des Dachs. _(Bild: koerper)_ Lösung: **120 m³**. Typische Fehler: 240 (prisma-dreieck-halb), 12 (sach-schritt-vergessen).
+- `05` AFB II · _Argumentieren_ · Die Grundfläche des Prismas ist ein rechtwinkliges Dreieck. / Ida rechnet: V = 3 · 4 · 10 = 120 cm³ / Beurteile die Rechnung. _(Bild: koerper)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 60 cm³.
+  - ☐ Stimmt nicht. / Richtig ist 22 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Zylinder und ein Prisma haben gleich große Grundflächen. / Beide Körper sind gleich hoch. / Vergleiche die Volumen.
+  - ☑ Beide Volumen sind gleich groß.
+  - ☐ Der Zylinder hat das größere Volumen.
+  - ☐ Das Prisma hat das größere Volumen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Grundfläche: Zerlege sie in Dreiecke oder nutze A = 1⁄2 · a · b · sin γ. Dann gilt V = G · h_K und O = 2 · G + u · h_K. *Lösungsschritt:* Skizziere die Grundfläche flach und trage alle Längen ein. Fehlt eine Seite für den Umfang, hilft der Satz des Pythagoras.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche eines Prismas ist ein regelmäßiges Sechseck mit a = 6 cm. Das Prisma ist 13 cm hoch. / Berechne das Volumen. Zerlege dazu das Sechseck in sechs gleichseitige Dreiecke. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **1215,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1404 (prisma-hoehe-verwechselt), 202,6 (sach-schritt-vergessen), 2808 (prisma-dreieck-halb).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Quader ABCDEFGH läuft ein Streckenzug von A über F nach C: erst über die vordere, dann über die rechte Seitenfläche. / Kreuze das Netz an, in dem der Streckenzug richtig eingezeichnet ist. _(Bild: koerper)_
+  - ☑ A _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☐ B _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☐ C _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☐ D _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche eines Prismas ist ein Dreieck mit den Seiten a = 8 cm und b = 8 cm. Sie schließen den Winkel γ = 40° ein. Das Prisma ist 10 cm hoch. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **205,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 320 (sach-schritt-vergessen), 245,1 (trig-kathete-vertauscht), 411,4 (prisma-dreieck-halb).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Litfaßsäule hat die Form eines Zylinders. Ihr Umfang ist u = 4,2 m, sie ist 3,2 m hoch. / Berechne zuerst den Radius und dann das Volumen der Säule. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **4,5 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 13,4 (umfang-flaeche-verwechselt), 18 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche des Prismas ist ein gleichschenkliges Trapez. / Berechne den Oberflächeninhalt des Prismas. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **518,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 472 (pyth-hypotenuse-falsch), 478,4 (zyl-eine-grundflaeche), 438,4 (prisma-grundflaeche-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Prismen und Zylinder. / Kreuze die richtige Aussage an.
+  - ☐ Ein Zylinder mit doppeltem Radius hat das doppelte Volumen, wenn die Höhe gleich bleibt.
+  - ☐ Bei einem liegenden Prisma ist die Grundfläche die Fläche, auf der es liegt.
+  - ☐ Verdoppelt man die Körperhöhe eines Zylinders, dann verdoppelt sich sein Oberflächeninhalt.
+  - ☑ Der Mantel eines Prismas ist der Umfang der Grundfläche mal die Körperhöhe.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper oder seine Grundfläche in bekannte Teile. Schreibe für den Oberflächeninhalt jede Fläche einzeln auf, damit keine fehlt und keine doppelt zählt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Folientunnel hat die Form eines halben Zylinders. Er ist 6 m breit und 23 m lang. / Berechne, wie viel Folie für die Wölbung und die beiden Halbkreise an den Enden nötig ist. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **245 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 490,1 (sach-schritt-vergessen), 216,8 (prisma-grundflaeche-vergessen), 546,6 (radius-durchmesser).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Quader wird längs der Diagonalen AC und EG in zwei gleiche Prismen zerschnitten. / Berechne den Oberflächeninhalt eines dieser Prismen. _(Bild: koerper)_ Lösung: **432 cm²**. Typische Fehler: 297 (sach-schritt-vergessen), 486 (pyth-hypotenuse-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Säule hat ein regelmäßiges Sechseck mit a = 3 cm als Grundfläche und ist 10 cm hoch. / Berechne ihren Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **226,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 203,4 (zyl-eine-grundflaeche), 180 (prisma-grundflaeche-vergessen), 234 (prisma-hoehe-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Im Prisma ABCDEF liegt der rechte Winkel der Grundfläche bei A. Ein Streckenzug läuft von A über B nach F. / Berechne die Länge des Streckenzugs. / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **13,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 17 (streckenzug-netz), 12,8 (pyth-hypotenuse-falsch), 10,3 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche eines Prismas ist ein gleichschenkliges Dreieck mit den Schenkeln s = 7 cm und den Basiswinkeln β = 40°. Das Prisma ist 14 cm hoch. / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **394,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 370,3 (zyl-eine-grundflaeche), 346,1 (prisma-grundflaeche-vergessen), 342,3 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Bei einem Zylinder wird der Radius verdoppelt und die Körperhöhe halbiert. / Begründe, wie sich das Volumen ändert.
+  - ☐ Es vervierfacht sich, denn r steht im Quadrat.
+  - ☐ Es halbiert sich, denn die Körperhöhe wird halbiert.
+  - ☑ Es verdoppelt sich, denn r² wird viermal so groß und h_K halb so groß.
+  - ☐ Es bleibt gleich, denn das Doppelte und die Hälfte heben sich auf.
+
+## 10.3.1-Z2: Ich kann bei Prisma und Zylinder rückwärts rechnen, Körper vergleichen und Unterschiede in Prozent angeben.
+
+Grundlage, die F übt: In der eingesetzten Formel V = G · h_K die fehlende Größe als Lücke bestimmen
+
+Baut auf: 10.3.1-Z1 (Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen und die Grundfläche dafür selbst bestimmen.), 9.7.3-V2 (Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.), 8.5.1-P1 (Ich kann Prozentwert, Prozentsatz und Grundwert sicher berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze in V = G · h_K ein, was du kennst. Die fehlende Zahl findest du, indem du teilst. *Beispiel:* V = 120 cm³, G = 24 cm²: 120 = 24 · h_K. h_K = 120 : 24 = 5 cm. *Lösungsschritt:* Decke die Lücke mit dem Finger zu. Überlege: Welche Zahl mal die andere ergibt das Volumen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat das Volumen V = 60 cm³. / Seine Grundfläche ist G = 12 cm² groß. / Ergänze die Körperhöhe. / 60 = 12 · ▢ _(Bild: koerper)_ Lösung: h = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Zylinder hat das Volumen V = 90 cm³. / Seine Grundfläche ist G = 10 cm² groß. / Ergänze die Körperhöhe. / 90 = 10 · ▢ _(Bild: Zylinder)_ Lösung: h = **9**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Dosen sind gleich hoch. / Die linke Dose hat den größeren Radius. / Vergleiche die Volumen. _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☑ In die linke Dose passt mehr.
+  - ☐ In beide Dosen passt gleich viel.
+  - ☐ In die rechte Dose passt mehr.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat das Volumen V = 80 cm³. / Es ist 10 cm hoch. / Ergänze die Grundfläche. / 80 = ▢ · 10 _(Bild: koerper)_ Lösung: G = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die linke Dose fasst 200 cm³. / Die rechte Dose fasst 300 cm³. / Vergleiche die beiden Dosen. / Die rechte Dose fasst ▢ cm³ mehr. / Das sind ▢ % von 200 cm³. _(Bild: Körper aus Zylinder, Zylinder)_ Lösung: d = **100**, p = **50**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel des Zylinders ist M = 80 cm² groß. / Der Umfang der Grundfläche ist u = 20 cm. / Ergänze die Körperhöhe. / 80 = 20 · ▢ _(Bild: Zylinder)_ Lösung: h = **4**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: Schreibe die Formel auf, setze ein und teile durch das, was neben der gesuchten Größe steht. *Beispiel:* Zylinder r = 3 cm, V = 141,4 cm³: h_K = 141,4 : (π · 3²) ≈ 5 cm. *Lösungsschritt:* Rechne bei Prozent zuerst den Unterschied aus. Teile ihn dann durch den Wert, mit dem du vergleichst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 6 cm und das Volumen V = 1357 cm³. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **12 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 72 (zyl-r-nicht-quadriert), 36 (formel-verwechselt), 3 (radius-durchmesser).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat das Volumen V = 72 cm³. / Seine Grundfläche ist ein rechtwinkliges Dreieck. / Berechne die Körperhöhe h_K. _(Bild: koerper)_ Lösung: **12 cm**. Typische Fehler: 6 (prisma-dreieck-halb), 66 (formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Packung A fasst 500 cm³, Packung B fasst 600 cm³. / Berechne, um wie viel Prozent Packung B mehr fasst als Packung A. Lösung: **20 %**. Typische Fehler: 16,7 (prozent-vergleich-grundwert), 100 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 4 cm und den Mantel M = 276 cm². / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 4 cm, h_K = ?)_ Lösung: **11 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 22 (formel-verwechselt), 5,5 (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Argumentieren_ · Ein Prisma hat V = 96 cm³ und G = 12 cm². / Jonas rechnet: h_K = 96 − 12 = 84 cm / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 1152 cm.
+  - ☑ Stimmt nicht. / Richtig ist 8 cm.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die rechte Dose hat den doppelten Radius der linken Dose. / Beide Dosen sind gleich hoch. / Gib an, wie viel mehr in die rechte Dose passt. _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☑ viermal so viel
+  - ☐ achtmal so viel
+  - ☐ doppelt so viel
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Formel nach der gesuchten Größe um, bevor du Zahlen einsetzt. Unterschied in Prozent: Unterschied geteilt durch den Vergleichswert. *Lösungsschritt:* Schreibe Gegeben und Gesucht auf. Achte bei „mehr als A“ darauf, dass du durch den Wert von A teilst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder ist 7 cm hoch und hat das Volumen V = 500 cm³. / Berechne den Radius r. / Runde auf eine Stelle nach dem Komma. Lösung: **4,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 22,7 (pyth-wurzel-vergessen), 9,5 (radius-durchmesser), 11,4 (formel-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Prisma hat ein rechtwinkliges Dreieck mit den Katheten 6 cm und 8 cm als Grundfläche und ist 14 cm hoch. Ein Zylinder mit der Körperhöhe 6 cm hat dasselbe Volumen. / Skizziere beide Körper, berechne das Volumen und den Radius des Zylinders. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ cm Lösung: r = **4,2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zylinder A (r = 3 cm, h_K = 8 cm) und Zylinder B (r = 4 cm, h_K = 4,5 cm) haben dasselbe Volumen. / Berechne, um wie viel Prozent der Oberflächeninhalt von B größer ist als der von A. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **3 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 2 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Säule mit quadratischer Grundfläche ist 8 cm hoch und hat das Volumen V = 1090 cm³. / Berechne die Länge der Grundkante a. / Runde auf eine Stelle nach dem Komma. Lösung: **11,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 136,3 (pyth-wurzel-vergessen), 34,1 (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Radius r = 3 cm und den Oberflächeninhalt O = 188 cm². / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 10 (prisma-grundflaeche-vergessen), 8,5 (zyl-eine-grundflaeche).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Regentonne hat die Form eines Zylinders mit dem Durchmesser d = 70 cm. Sie fasst 250 Liter. / Berechne, wie hoch die Tonne innen ist. Gib das Ergebnis in cm an. / Runde auf eine Stelle nach dem Komma. Lösung: **65 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 0,1 (liter-nicht-dm3), 16,2 (radius-durchmesser), 6,5 (liter-nicht-dm3).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Drücke beide Körper mit derselben Größe aus und setze gleich. Bei Änderungen in Prozent hilft der Faktor: 10 % mehr heißt mal 1,1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Prisma hat ein rechtwinkliges Dreieck mit den Katheten 6 cm und 8 cm als Grundfläche und ist 10 cm hoch. Ein Zylinder mit der Körperhöhe 6 cm hat dasselbe Volumen. / Berechne den Radius des Zylinders und beide Oberflächeninhalte. Gib an, um wie viel Prozent der Oberflächeninhalt des Prismas größer ist als der des Zylinders. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: r ≈ ▢ cm, Unterschied ≈ ▢ % Lösung: r = **3,6**, p = **34,3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einer Dose ist die Körperhöhe genauso groß wie der Durchmesser. Die Dose hat das Volumen V = 530 cm³. / Berechne den Radius r. / Runde auf eine Stelle nach dem Komma. Lösung: **4,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9,2 (pyth-wurzel-vergessen), 5,5 (radius-durchmesser), 84,4 (pyth-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Radius eines Zylinders wird um 30 % vergrößert. Die Körperhöhe bleibt gleich. / Berechne, um wie viel Prozent das Volumen wächst. Lösung: **69 %**. Typische Fehler: 30 (zyl-r-nicht-quadriert), 60 (formel-verwechselt), 169 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Rohr hat außen den Durchmesser 16 cm. Seine Wand ist 1,5 cm dick, das Rohr ist 31 cm lang. / Berechne das Volumen des Materials. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2118,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 219,1 (formel-verwechselt), 6232,9 (sach-schritt-vergessen), 3798,2 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Prismen und Zylinder. / Kreuze alle richtigen Aussagen an.
+  - ☑ Halbiert man bei gleichem Volumen die Körperhöhe eines Prismas, dann verdoppelt sich die Grundfläche.
+  - ☑ Wird der Radius eines Zylinders um 10 % größer, dann wächst das Volumen um 21 %.
+  - ☑ Zwei Zylinder mit gleichem Volumen können verschiedene Oberflächeninhalte haben.
+  - ☐ Halbiert man bei gleichem Volumen die Körperhöhe eines Zylinders, dann verdoppelt sich der Radius.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Graben ist 42 m lang. Sein Querschnitt ist ein Trapez: oben 9 m breit, unten 4 m breit. Beim Ausheben fallen 819 m³ Erde an. / Berechne, wie tief der Graben ist. Lösung: **3 m**. Typische Fehler: 1,5 (prisma-dreieck-halb), 2,2 (formel-verwechselt).
+
+## 10.3.2-Y1: Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen, auch über die Seitenhöhe, die Körperhöhe oder die Seitenkante.
+
+Grundlage, die F übt: An der quadratischen Pyramide mit Bild Grundfläche und Volumen ausrechnen
+
+Baut auf: 9.7.4-P1 (Ich kann das Netz einer Pyramide zeichnen und ihren Mantel und Oberflächeninhalt berechnen.), 9.7.5-R1 (Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.), 9.4.4-K2 (Ich kann Strecken in Pyramiden berechnen und Sachaufgaben zu Körpern lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Pyramide: V = G · h_K : 3 und O = G + M. Der Mantel besteht aus den Dreiecken an der Seite. Für sie brauchst du die Seitenhöhe h_s. *Beispiel:* a = 6 cm, h_K = 4 cm: G = 6 · 6 = 36 cm². V = 36 · 4 : 3 = 48 cm³. *Lösungsschritt:* Die Körperhöhe h_K steht innen senkrecht. Die Seitenhöhe h_s liegt außen schräg auf einem Dreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne das Volumen der Pyramide. / G = 16 · 16 = ▢ cm² / V = G · h_K : 3 = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_K = 15 cm)_ Lösung: G = **256**, V = **1280**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Seitenhöhe h_s der Pyramide. / Nutze das farbige Dreieck. / h_s² = 4² + 3² = ▢ / h_s = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 4 cm, h_s = ?)_ Lösung: q = **25**, hs = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel der Pyramide. / Ein Dreieck: 16 · 10 : 2 = ▢ cm² / M = 4 · Dreieck = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_s = 10 cm)_ Lösung: D = **80**, M = **320**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Netz gehört zu einer Pyramide. / Kreuze dieses Netz an.
+  - ☐ A _(Bild: Netz auf Karopapier: 2 Kreise, ein Rechteck)_
+  - ☐ B _(Bild: Netz auf Karopapier: ein Kreisausschnitt, ein Kreis)_
+  - ☑ C _(Bild: Netz einer Pyramide, Maße )_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat die Grundfläche G = 100 cm². / Ihr Mantel ist M = 260 cm² groß. / Berechne den Oberflächeninhalt. / O = G + M = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 10 cm, h_s = 13 cm)_ Lösung: O = **360**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild hat eine Strecke ein Fragezeichen. / Gib den Namen dieser Strecke an. _(Bild: Pyramide mit viereckiger Grundfläche, Maße h_s = ?)_
+  - ☑ Seitenhöhe h_s
+  - ☐ Grundkante a
+  - ☐ Körperhöhe h_K
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Pyramide: V = 1⁄3 · G · h_K und O = G + M. Die Seitenhöhe h_s bekommst du aus h_K und der halben Grundkante: h_s² = h_K² + (a : 2)². *Beispiel:* a = 10 cm, h_K = 12 cm: h_s = √(12² + 5²) = 13 cm. *Lösungsschritt:* Schreibe auf, welche Höhe gegeben ist. Für das Volumen brauchst du h_K, für den Mantel h_s.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne das Volumen der Pyramide. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 5,7 cm, h_K = 11,8 cm)_ Lösung: **127,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 383,4 (pyr-drittel-vergessen), 191,7 (pyr-drittel-vergessen), 89,7 (formel-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne zuerst die Seitenhöhe h_s. / Berechne dann den Mantel. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm, h_K = 12 cm)_ Lösung: **540 cm²**. Typische Fehler: 432 (pyr-koerperhoehe-im-mantel), 1080 (pyr-dreieck-ganz), 135 (pyr-ein-dreieck).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 7,1 cm und h_s = 9,4 cm. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **183,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 234,3 (prisma-pyramide), 133,5 (prisma-grundflaeche-vergessen), 317,4 (pyr-dreieck-ganz).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Rechteck. / Berechne das Volumen der Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, b = 6 cm, h_K = 12 cm)_ Lösung: **192 cm³**. Typische Fehler: 576 (pyr-drittel-vergessen), 288 (pyr-drittel-vergessen).
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 10 cm und h_K = 12 cm. / Ida rechnet: V = 10 · 10 · 12 = 1200 cm³ / Beurteile die Rechnung. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 10 cm, h_K = 12 cm)_
+  - ☑ Stimmt nicht. / Richtig ist 400 cm³.
+  - ☐ Stimmt nicht. / Richtig ist 600 cm³.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Pyramide und ein Prisma haben die gleiche Grundfläche. / Beide Körper sind gleich hoch. / Vergleiche die Volumen.
+  - ☑ Die Pyramide hat ein Drittel vom Volumen des Prismas.
+  - ☐ Beide Volumen sind gleich groß.
+  - ☐ Die Pyramide hat die Hälfte vom Volumen des Prismas.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Grundfläche und die passende Höhe. Seitenhöhe, Körperhöhe und Seitenkante hängen über rechtwinklige Teildreiecke zusammen. *Lösungsschritt:* Skizziere das Teildreieck mit der Körperhöhe. Am Boden liegt entweder die halbe Grundkante (zur Seitenhöhe) oder die halbe Diagonale (zur Seitenkante).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein regelmäßiges Sechseck mit a = 6 cm als Grundfläche und die Körperhöhe h_K = 13,4 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit sechseckiger Grundfläche, Maße a = 6 cm, h_K = 13,4 cm)_ Lösung: **417,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1253,3 (pyr-drittel-vergessen), 482,4 (prisma-hoehe-verwechselt), 69,6 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a = 5 cm und die Seitenkante s = 12 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 5 cm, s = 12 cm)_ Lösung: **95,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 97,8 (pyr-seitenhoehe-im-volumen), 100 (pyr-seitenhoehe-im-volumen), 286,7 (pyr-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein Rechteck mit a = 32 cm und b = 10 cm als Grundfläche und die Körperhöhe h_K = 12 cm. / Berechne den Oberflächeninhalt. Beachte: Die Seitenflächen haben zwei verschiedene Seitenhöhen. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 32 cm, b = 10 cm, h_K = 12 cm)_ Lösung: **936 cm²**. Typische Fehler: 866 (sach-schritt-vergessen), 1552 (pyr-dreieck-ganz), 824 (pyr-koerperhoehe-im-mantel).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein gleichseitiges Dreieck mit a = 5 cm als Grundfläche und die Körperhöhe h_K = 6 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **21,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 65 (pyr-drittel-vergessen), 25 (prisma-hoehe-verwechselt), 50 (prisma-dreieck-halb).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zelt hat die Form einer quadratischen Pyramide mit a = 3,6 m und h_K = 2,8 m. / Berechne, wie viel Stoff für die vier Seitenflächen nötig ist. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **24 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 20,2 (pyr-koerperhoehe-im-mantel), 36,9 (sach-frage-verfehlt), 32,8 (pyth-ganze-grundseite).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über gerade Pyramiden. / Kreuze alle richtigen Aussagen an.
+  - ☐ Verdoppelt man die Körperhöhe, dann verdoppelt sich der Mantel der Pyramide.
+  - ☑ Die Seitenkante einer quadratischen Pyramide ist länger als ihre Seitenhöhe.
+  - ☑ Die Seitenhöhe einer Pyramide ist immer länger als ihre Körperhöhe.
+  - ☐ Für den Mantel einer Pyramide rechnet man mit der Körperhöhe.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in Pyramiden oder ergänze ihn zu einer ganzen Pyramide. Suche für jede fehlende Strecke das rechtwinklige Teildreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Oktaeder besteht aus zwei gleichen quadratischen Pyramiden, die an ihren Grundflächen zusammengesetzt sind. Alle zwölf Kanten sind 9 cm lang. / Berechne das Volumen des Oktaeders. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **343,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 171,8 (sach-schritt-vergessen), 420,9 (pyr-seitenhoehe-im-volumen), 486 (pyr-seitenhoehe-im-volumen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 6 cm und h_K = 6 cm. Auf halber Höhe wird die Spitze parallel zur Grundfläche abgeschnitten. / Berechne das Volumen des Körpers, der übrig bleibt. Lösung: **63 cm³**. Typische Fehler: 36 (sach-schritt-vergessen), 9 (sach-frage-verfehlt), 54 (formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein regelmäßiges Sechseck mit a = 4 cm als Grundfläche und die Körperhöhe h_K = 8 cm. / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **146,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 137,6 (pyr-koerperhoehe-im-mantel), 104,6 (prisma-grundflaeche-vergessen), 140,5 (pyth-ganze-grundseite).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein Rechteck mit a = 8 cm und b = 15 cm als Grundfläche. Alle Seitenkanten sind s = 16 cm lang. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **542,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 640 (pyr-seitenhoehe-im-volumen), 1626,7 (pyr-drittel-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Briefbeschwerer aus Glas hat die Form einer quadratischen Pyramide mit a = 6 cm und h_K = 7 cm. Glas hat die Dichte 2,6 g pro cm³. / Berechne die Masse des Briefbeschwerers in Gramm. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **218,4 g** (bis 0.1 g daneben gilt als richtig). Typische Fehler: 84 (dichte-vergessen), 655,2 (pyr-drittel-vergessen), 32,3 (trig-falsch-umgestellt).
+- `06` AFB III · _Argumentieren_ · Bei einer quadratischen Pyramide werden die Grundkante und die Körperhöhe verdoppelt. / Begründe, wie sich das Volumen ändert.
+  - ☐ Es wird viermal so groß, denn zwei Längen werden verdoppelt.
+  - ☑ Es wird achtmal so groß, denn G wird viermal und h_K zweimal so groß.
+  - ☐ Es wird sechsmal so groß, denn 2 · 3 = 6.
+  - ☐ Es verdoppelt sich, denn alle Längen werden verdoppelt.
+
+## 10.3.2-Y2: Ich kann in Pyramiden Winkel und fehlende Strecken berechnen und rückwärts rechnen.
+
+Grundlage, die F übt: Im gefärbten Teildreieck der Pyramide die Seitenhöhe mit dem Satz des Pythagoras ausrechnen
+
+Baut auf: 10.3.2-Y1 (Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen, auch über die Seitenhöhe, die Körperhöhe oder die Seitenkante.), 10.1.5-K1 (Ich kann in Quader, Pyramide und Kegel Strecken und Winkel berechnen, zum Beispiel Höhen und Neigungswinkel.), 9.7.5-R2 (Ich kann aus dem Volumen einer Pyramide fehlende Größen berechnen und Pyramiden mit Prismen vergleichen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In der Pyramide steckt ein rechtwinkliges Dreieck aus h_K, der halben Grundkante und h_s. Die Seitenhöhe h_s ist die längste Seite. *Beispiel:* V = 48 cm³, G = 36 cm²: h_K = 3 · 48 : 36 = 4 cm. *Lösungsschritt:* Halbiere zuerst die Grundkante. Nur die Hälfte gehört zum farbigen Dreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K der Pyramide. / Nutze das farbige Dreieck. / h_K² = 5² − 3² = ▢ / h_K = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = ?, h_s = 5 cm)_ Lösung: q = **16**, h = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat V = 64 cm³ und G = 64 cm². / Ergänze die Körperhöhe. / h_K = 3 · V : G / h_K = 192 : 64 = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = ?)_ Lösung: h = **3**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In der Pyramide ist ein rechtwinkliges Dreieck gefärbt. / Gib die längste Seite dieses Dreiecks an. _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☐ die halbe Grundkante
+  - ☐ die Körperhöhe h_K
+  - ☑ die Seitenhöhe h_s
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In der Pyramide ist ein rechtwinkliges Dreieck gefärbt. / Gib an, wie lang seine Seite am Boden ist. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm)_
+  - ☐ 18 cm
+  - ☐ 36 cm
+  - ☑ 9 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Seitenhöhe h_s der Pyramide. / Die halbe Grundkante ist ▢ cm lang. / h_s² = 4² + ▢² = 25 / h_s = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 cm, h_K = 4 cm, h_s = ?)_ Lösung: k = **3**, k2 = **3**, hs = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat mit G = 16 cm². / Ergänze die Länge der Grundkante. / a · a = 16 / a = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = ?)_ Lösung: a = **4**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Neigungswinkel liegt am Boden des Teildreiecks: tan α = h_K geteilt durch die Strecke am Boden. Rückwärts: Formel aufschreiben, einsetzen, umstellen. *Beispiel:* a = 6 cm, h_K = 4 cm: tan α = 4 : 3. α ≈ 53,1°. *Lösungsschritt:* Zeichne das Teildreieck flach ins Heft. Schreibe h_K, die halbe Grundkante und h_s an die Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Neigungswinkel α der Seitenfläche. / Nutze tan α = h_K : (a : 2). / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, h_K = 6 cm)_ Lösung: **71,6 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 56,3 (pyth-ganze-grundseite), 18,4 (trig-kathete-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 10 cm und V = 300 cm³. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3 (pyr-drittel-vergessen), 90 (formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 7 cm und den Mantel M = 156,8 cm². / Berechne die Seitenhöhe h_s. / Runde auf eine Stelle nach dem Komma. Lösung: **11,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 5,6 (pyr-dreieck-ganz), 22,4 (pyr-ein-dreieck).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat h_K = 15 cm und V = 605 cm³. / Berechne die Grundkante a. / Runde auf eine Stelle nach dem Komma. Lösung: **11 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 121 (pyth-wurzel-vergessen), 6,4 (pyr-drittel-vergessen).
+- `05` AFB II · _Argumentieren_ · Eine quadratische Pyramide hat a = 16 cm und h_K = 6 cm. / Sara rechnet: h_s = √(6² + 16²) ≈ 17,1 cm / Beurteile die Rechnung. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_K = 6 cm)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 14 cm.
+  - ☑ Stimmt nicht. / Richtig ist 10 cm.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K der Pyramide. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 9,9 cm, h_K = ?, h_s = 7,2 cm)_ Lösung: **5,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8,7 (pyth-hypotenuse-falsch).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zur Seitenfläche gehört das Teildreieck mit der halben Grundkante, zur Seitenkante das Teildreieck mit der halben Diagonale d : 2 = a · √2 : 2. *Lösungsschritt:* Entscheide zuerst, welches Teildreieck den gesuchten Winkel enthält. Skizziere es flach und beschrifte es.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 7 cm und h_K = 12 cm. / Berechne den Neigungswinkel β der Seitenkante gegen die Grundfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 7 cm, h_K = 12 cm)_ Lösung: **67,6 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 73,7 (pyth-ganze-grundseite), 22,4 (trig-kathete-vertauscht), 50,5 (pyth-ganze-grundseite).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Seitenflächen einer quadratischen Pyramide sind gleichschenklige Dreiecke mit der Grundseite a = 12 cm und der Höhe h_s = 8 cm. / Berechne den Winkel an der Spitze einer Seitenfläche. / Runde auf eine Stelle nach dem Komma. Lösung: **73,7 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 36,9 (sach-schritt-vergessen), 112,6 (pyth-ganze-grundseite), 106,3 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 11 cm. Ihre Seitenflächen sind um α = 60° gegen die Grundfläche geneigt. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **384,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 768,5 (pyth-ganze-grundseite), 1152,7 (pyr-drittel-vergessen), 128,1 (trig-falsch-umgestellt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Pyramide hat ein regelmäßiges Sechseck mit a = 4 cm als Grundfläche. Ihre Seitenkanten sind s = 11 cm lang. / Skizziere das Teildreieck aus Körperhöhe, Seitenkante und der Strecke von der Mitte zur Ecke. Berechne die Körperhöhe und das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, V ≈ ▢ cm³ Lösung: h = **10,2**, V = **142**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide mit a = 6 cm und h_K = 10 cm wird längs einer Diagonale der Grundfläche durch die Spitze zerschnitten. / Berechne den Flächeninhalt der Schnittfläche (Diagonalschnitt). / Runde auf eine Stelle nach dem Komma. Lösung: **42,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 30 (pyth-ganze-grundseite), 84,9 (prisma-dreieck-halb), 44,3 (pyr-seitenhoehe-im-volumen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 14 cm und den Oberflächeninhalt O = 896 cm². / Berechne zuerst die Seitenhöhe und dann die Körperhöhe h_K. Lösung: **24 cm**. Typische Fehler: 25 (sach-frage-verfehlt), 31,2 (prisma-grundflaeche-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verbinde mehrere Teildreiecke: Was du im ersten ausrechnest, ist im zweiten gegeben. Runde erst ganz am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bei einer quadratischen Pyramide sind die Seitenkanten s = 13 cm lang und um β = 60° gegen die Grundfläche geneigt. / Skizziere die Pyramide mit dem Teildreieck. Berechne die Körperhöhe, die Grundkante und das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, a ≈ ▢ cm, V ≈ ▢ cm³ Lösung: h = **11,3**, a = **9,2**, V = **317,1**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a = 4 cm und die Seitenkante s = 7 cm. / Berechne den Neigungswinkel der Seitenflächen gegen die Grundfläche. / Runde auf eine Stelle nach dem Komma. Lösung: **72,7 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 73,4 (pyr-seitenhoehe-im-volumen), 66,2 (sach-frage-verfehlt), 17,3 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einem Tetraeder sind alle sechs Kanten 5 cm lang. Die Spitze liegt über dem Schwerpunkt der Grundfläche; er teilt jede Höhe des Dreiecks im Verhältnis 2 : 1. / Berechne die Körperhöhe des Tetraeders. / Runde auf eine Stelle nach dem Komma. Lösung: **4,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,8 (formel-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Turmdach hat die Form einer quadratischen Pyramide mit a = 4,1 m. Die Dachflächen sind um 60° gegen die Waagrechte geneigt. / Berechne den Flächeninhalt der vier Dachflächen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **33,6 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 29,1 (trig-kathete-vertauscht), 50,4 (sach-frage-verfehlt), 16,8 (pyr-dreieck-ganz).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über gerade quadratische Pyramiden. / Kreuze alle richtigen Aussagen an.
+  - ☐ Ist die Körperhöhe so lang wie die Grundkante, dann sind die Seitenflächen um 45° geneigt.
+  - ☐ Die Seitenkante ist steiler geneigt als die Seitenfläche.
+  - ☑ Bei gleicher Grundkante gilt: Je größer die Körperhöhe, desto größer der Neigungswinkel der Seitenfläche.
+  - ☑ Ist die Körperhöhe so lang wie die halbe Grundkante, dann sind die Seitenflächen um 45° geneigt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Pyramide hat ein Rechteck mit a = 9 cm und b = 6 cm als Grundfläche und die Körperhöhe h_K = 8 cm. Ihre Seitenflächen sind verschieden steil. / Berechne den Neigungswinkel der steileren Seitenflächen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 9 cm, b = 6 cm, h_K = 8 cm)_ Lösung: **69,4 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 60,6 (sach-frage-verfehlt), 53,1 (pyth-ganze-grundseite), 20,6 (trig-kathete-vertauscht).
+
+## 10.3.3-K1: Ich kenne Spitze, Mantellinie und Achsenschnitt des Kegels und kann Mantellinie, Radius und Körperhöhe berechnen.
+
+Grundlage, die F übt: Am Kegel Spitze, Radius, Körperhöhe und Mantellinie zeigen und die Mantellinie im gefärbten Teildreieck ausrechnen
+
+Baut auf: 9.4.2-L1 (Ich kann mit dem Satz des Pythagoras die Hypotenuse und eine Kathete berechnen.), 9.7.1-S1 (Ich kann das Schrägbild eines Zylinders lesen, prüfen und zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Kegel bilden r, h_K und s ein rechtwinkliges Dreieck. Die Mantellinie s ist die längste Seite: s² = r² + h_K². *Beispiel:* r = 6 cm, h_K = 8 cm: s² = 6² + 8² = 100. s = 10 cm. *Lösungsschritt:* Fahre das farbige Dreieck mit dem Finger nach. Die schräge Seite ist die Mantellinie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kegel. / Eine Strecke hat ein Fragezeichen. / Gib den Namen dieser Strecke an. _(Bild: Pyramide, Maße ?)_
+  - ☐ Radius r
+  - ☐ Körperhöhe h_K
+  - ☑ Mantellinie s
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Mantellinie s des Kegels. / s² = r² + h_K² / s² = 6² + 8² = ▢ / s = ▢ cm _(Bild: Pyramide, Maße s = ?, r = 6 cm, h_K = 8 cm)_ Lösung: q = **100**, s = **10**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Körper ist ein Kegel. / Kreuze den Kegel an.
+  - ☐ A _(Bild: Pyramide mit viereckiger Grundfläche)_
+  - ☑ B _(Bild: Pyramide)_
+  - ☐ C _(Bild: Zylinder)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser des Kegels. / Gib den Radius an. _(Bild: Pyramide, Maße d = 16 cm, h_K = 6 cm)_
+  - ☑ r = 8 cm
+  - ☐ r = 32 cm
+  - ☐ r = 16 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K des Kegels. / h_K² = s² − r² / h_K² = 10² − 6² = ▢ / h_K = ▢ cm _(Bild: Pyramide, Maße s = 10 cm, r = 6 cm, h_K = ?)_ Lösung: q = **64**, h = **8**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kegel. / Vergleiche die Mantellinie s mit der Körperhöhe h_K. _(Bild: Pyramide)_
+  - ☐ Beide Strecken sind gleich lang.
+  - ☐ Die Körperhöhe h_K ist länger als s.
+  - ☑ Die Mantellinie s ist länger als h_K.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schneidest du den Kegel längs durch die Spitze, siehst du den Achsenschnitt. Darin gilt: s² = r² + h_K². *Beispiel:* r = 2 cm, h_K = 5 cm: s = √(2² + 5²) = √29 ≈ 5,4 cm. *Lösungsschritt:* Halbiere zuerst den Durchmesser. Setze dann r und die zweite Länge in den Satz des Pythagoras ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Mantellinie s des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = ?, r = 4 cm, h_K = 4,9 cm)_ Lösung: **6,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8,9 (pyth-kathete-addiert), 2,8 (pyth-hypotenuse-falsch).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne die Körperhöhe h_K des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 12 cm, d = 12 cm)_ Lösung: **10,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,4 (pyth-hypotenuse-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel wird längs durch die Spitze in zwei Hälften geschnitten. / Gib die Form des Achsenschnitts an. _(Bild: Pyramide)_
+  - ☐ ein Rechteck
+  - ☑ ein gleichschenkliges Dreieck
+  - ☐ ein Kreis
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Körperhöhe h_K = 5,2 cm und die Mantellinie s = 9,2 cm. / Berechne den Radius r. / Runde auf eine Stelle nach dem Komma. Lösung: **7,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 10,6 (pyth-hypotenuse-falsch), 4 (pyth-kathete-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α zwischen der Mantellinie und der Grundfläche. / Nutze tan α = h_K : r. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 4 cm, h_K = 6 cm)_ Lösung: **56,3 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 33,7 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ein Kegel hat r = 12 cm und h_K = 16 cm. / Noah rechnet: s = 12 cm + 16 cm = 28 cm / Beurteile die Rechnung. _(Bild: Pyramide, Maße r = 12 cm, h_K = 16 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 10,6 cm.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 20 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Achsenschnitt des Kegels liegt das rechtwinklige Dreieck aus r, h_K und s. Der Öffnungswinkel an der Spitze ist doppelt so groß wie der Winkel im Teildreieck. *Lösungsschritt:* Skizziere den Achsenschnitt und trage ein, was gegeben ist. Entscheide dann: Satz des Pythagoras oder sin, cos, tan.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Durchmesser d = 9,1 cm und die Körperhöhe h_K = 9,4 cm. / Berechne die Mantellinie s. / Runde auf eine Stelle nach dem Komma. Lösung: **10,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,1 (radius-durchmesser), 14 (pyth-kathete-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche eines Kegels hat den Umfang u = 36 cm. Der Kegel ist 6 cm hoch. / Berechne zuerst den Radius und dann die Mantellinie s. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **8,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12,9 (radius-durchmesser), 5,7 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 4 cm und die Körperhöhe h_K = 14 cm. / Berechne den Öffnungswinkel an der Spitze. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 4 cm, h_K = 14 cm)_ Lösung: **31,9 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 15,9 (keg-oeffnung-halb), 148,1 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Mantellinie eines Kegels ist s = 10 cm lang. Sie schließt mit der Grundfläche den Winkel α = 52° ein. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **7,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 6,2 (trig-kathete-vertauscht), 12,7 (trig-falsch-umgestellt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Skizziere einen Kegel im Schrägbild mit r = 2 cm und h_K = 5 cm. / Zeichne die Grundfläche als Ellipse und die verdeckte Hälfte gestrichelt. Trage r, h_K und s ein. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: s ≈ ▢ cm Lösung: s = **5,4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über gerade Kegel. / Kreuze alle richtigen Aussagen an.
+  - ☑ Der Achsenschnitt ist ein gleichschenkliges Dreieck.
+  - ☐ Der Öffnungswinkel ist der Winkel zwischen Mantellinie und Grundfläche.
+  - ☑ Verdoppelt man r und h_K, dann verdoppelt sich auch s.
+  - ☐ Die Mantellinie ist so lang wie r + h_K.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Skizziere den Achsenschnitt. Mit der Höhe zerfällt er in zwei gleiche rechtwinklige Dreiecke; der halbe Öffnungswinkel liegt an der Spitze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Achsenschnitt eines Kegels ist ein gleichseitiges Dreieck: Der Durchmesser und die Mantellinien sind je 13 cm lang. / Berechne die Körperhöhe h_K des Kegels. / Runde auf eine Stelle nach dem Komma. Lösung: **11,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 22,5 (radius-durchmesser), 14,5 (pyth-hypotenuse-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 4,7 cm und die Mantellinie s = 10,6 cm. / Berechne den Flächeninhalt des Achsenschnitts. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **44,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 89,3 (pyr-dreieck-ganz), 49,8 (keg-hoehe-mantellinie).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Mantellinie s = 18 cm und den Öffnungswinkel 70°. / Berechne Radius und Körperhöhe. / Runde auf eine Stelle nach dem Komma. / r ≈ ▢ cm / h_K ≈ ▢ cm Lösung: r = **10,3**, h = **14,7**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 3 cm und h_K = 4 cm. Ein zweiter Kegel hat den 2-fachen Radius und die 2-fache Körperhöhe. / Entscheide und begründe, wie sich die Mantellinie ändert.
+  - ☐ Sie bleibt gleich, denn die Form des Kegels ändert sich nicht.
+  - ☑ Sie wird 2-mal so lang, denn alle Seiten des Teildreiecks werden mit 2 gestreckt.
+  - ☐ Sie wird um 2 cm länger.
+  - ☐ Sie wird 4-mal so lang, denn r und h_K werden quadriert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Skizziere den Achsenschnitt eines Kegels mit d = 14 cm und dem Öffnungswinkel 70°. / Berechne die Körperhöhe und die Mantellinie. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: h_K ≈ ▢ cm Lösung: h = **10**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel (r = 15 cm, h_K = 8 cm) wird in halber Höhe parallel zur Grundfläche durchgeschnitten. / Oben bleibt ein kleiner Kegel. Berechne seine Mantellinie. / Runde auf eine Stelle nach dem Komma. Lösung: **8,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 17 (sach-schritt-vergessen), 15,5 (aehnlich-addiert).
+
+## 10.3.3-K2: Ich kann das Netz eines Kegels erkennen und seinen Mantel und Oberflächeninhalt berechnen, auch rückwärts.
+
+Grundlage, die F übt: Mit der gegebenen Formel M = π · r · s und dem Taschenrechner den Mantel eines Kegels ausrechnen
+
+Baut auf: 10.3.3-K1 (Ich kenne Spitze, Mantellinie und Achsenschnitt des Kegels und kann Mantellinie, Radius und Körperhöhe berechnen.), 9.6.3-B2 (Ich kann den Flächeninhalt eines Kreisausschnitts berechnen und fehlende Größen bestimmen.), 9.7.2-O1 (Ich kann das Netz eines Zylinders zeichnen und seinen Mantel und Oberflächeninhalt berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel des Kegels ist M = π · r · s. Der Oberflächeninhalt ist Grundfläche plus Mantel: O = π · r² + π · r · s. *Beispiel:* r = 2 cm, s = 6 cm: M = π · 2 · 6 ≈ 37,7 cm². *Lösungsschritt:* Tippe π · r · s in den Taschenrechner. Nimm für s die Mantellinie, nicht die Körperhöhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel des Kegels. / M = π · r · s / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 10 cm, r = 6 cm)_ Lösung: **188,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 150,8 (keg-hoehe-mantellinie), 377 (keg-mantel-zwei-pi), 60 (pi-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bild zeigt das Netz eines Kegels. / Kreuze das Netz des Kegels an.
+  - ☐ A _(Bild: Netz auf Karopapier: ein Kreis, ein Rechteck)_
+  - ☐ B _(Bild: Netz auf Karopapier: ein Kreisausschnitt)_
+  - ☑ C _(Bild: Netz auf Karopapier: ein Kreisausschnitt, ein Kreis)_
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Kegels. / Runde auf eine Stelle nach dem Komma. / Grundfläche: G = π · 3² ≈ ▢ cm² / Mantel: M = π · 3 · 5 ≈ ▢ cm² / O = G + M ≈ ▢ cm² _(Bild: Pyramide, Maße s = 5 cm, r = 3 cm)_ Lösung: G = **28,3**, M = **47,1**, O = **75,4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für den Mantel gilt M = π · r · s. / Gib an, welche Länge im Bild für s steht. _(Bild: Pyramide, Maße 10 cm, 6 cm, 8 cm)_
+  - ☑ 10 cm
+  - ☐ 6 cm
+  - ☐ 8 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Kegels. / Berechne den Mantel. / M = π · r · s / Runde auf eine Stelle nach dem Komma. _(Bild: Netz eines Kegels (Kreisausschnitt und Kreis), Maße s = 6 cm, r = 2 cm)_ Lösung: **37,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 12,6 (volumen-oberflaeche-verwechselt), 75,4 (keg-mantel-zwei-pi), 113,1 (keg-netz-winkel).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Partyhut hat die Form eines Kegels ohne Boden. / Es ist r = 3 dm und s = 4 dm. / Berechne den Mantel: M = π · r · s / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 4 dm, r = 3 dm)_ Lösung: **37,7 dm²** (bis 0.1 dm² daneben gilt als richtig). Typische Fehler: 66 (sach-frage-verfehlt), 75,4 (keg-mantel-zwei-pi).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* M = π · r · s und O = π · r² + π · r · s. Fehlt die Mantellinie, rechnest du sie zuerst mit dem Satz des Pythagoras aus. *Beispiel:* r = 3 cm, h_K = 4 cm: s = 5 cm. M = π · 3 · 5 ≈ 47,1 cm². O ≈ 28,3 cm² + 47,1 cm² = 75,4 cm². *Lösungsschritt:* Schreibe s, G, M und O in eigene Zeilen. Runde erst das Endergebnis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 9,6 cm, r = 3,9 cm)_ Lösung: **117,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 235,2 (keg-mantel-zwei-pi), 165,4 (sach-frage-verfehlt), 37,4 (pi-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Durchmesser d = 6 cm und die Mantellinie s = 5 cm. / Berechne den Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. Lösung: **75,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 207,3 (radius-durchmesser), 47,1 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild fehlt die Mantellinie. / Berechne zuerst s und dann den Mantel. / Runde auf eine Stelle nach dem Komma. / s = ▢ cm / M ≈ ▢ cm² _(Bild: Pyramide, Maße r = 12 cm, h_K = 5 cm)_ Lösung: s = **13**, M = **490,1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 6 cm und den Mantel M = 120 cm². / Berechne die Mantellinie s. / Stelle M = π · r · s nach s um. / Runde auf eine Stelle nach dem Komma. Lösung: **6,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3,2 (keg-mantel-zwei-pi), 20 (pi-vergessen).
+- `05` AFB II · _Argumentieren_ · Ein Kegel hat r = 5 cm, h_K = 12 cm und s = 13 cm. / Tom rechnet: M = π · 5 cm · 12 cm ≈ 188,5 cm² / Beurteile die Rechnung. _(Bild: Pyramide, Maße s = 13 cm, r = 5 cm, h_K = 12 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 408,4 cm².
+  - ☑ Stimmt nicht. / Richtig ist 204,2 cm².
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Für ein Fest werden 10 Spitzhüte gebastelt. / Jeder Hut ist ein Kegel ohne Boden. / Es ist r = 3 dm und s = 8 dm. / Berechne, wie viel Karton für alle Hüte nötig ist. / Runde auf eine Stelle nach dem Komma. Lösung: **754 dm²** (bis 0.1 dm² daneben gilt als richtig). Typische Fehler: 75,4 (sach-schritt-vergessen), 1036,7 (sach-frage-verfehlt).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel des Kegels ist ein Kreisausschnitt mit dem Radius s. Sein Bogen ist so lang wie der Umfang der Grundfläche, deshalb gilt α = 360° · r : s. *Lösungsschritt:* Schreibe auf, welche der Größen r, s, h_K, M und O gegeben sind. Wähle dann die Formel, in der nur eine Größe fehlt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 7,1 cm und die Körperhöhe h_K = 8,7 cm. / Berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **408,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 352,4 (keg-hoehe-mantellinie), 250,5 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 6 cm und die Mantellinie s = 16 cm. Sein Mantel ist abgewickelt ein Kreisausschnitt. / Berechne den Mittelpunktswinkel α des Kreisausschnitts. / Runde auf eine Stelle nach dem Komma. _(Bild: Netz eines Kegels (Kreisausschnitt und Kreis), Maße s = 16 cm, r = 6 cm)_ Lösung: **135 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 67,5 (keg-netz-winkel), 98,2 (keg-netz-winkel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 3 cm und den Mantel M = 280 cm². / Berechne die Mantellinie und die Körperhöhe. / Runde erst am Ende auf eine Stelle nach dem Komma. / s ≈ ▢ cm / h_K ≈ ▢ cm Lösung: s = **29,7**, h = **29,6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt mit dem Mittelpunktswinkel α = 90° und dem Radius 24 cm wird der Mantel eines Kegels gebogen. / Berechne den Radius r der Grundfläche des Kegels. / Runde auf eine Stelle nach dem Komma. Lösung: **6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 96 (keg-netz-winkel), 12 (radius-durchmesser).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turmdach hat die Form eines Kegels mit r = 2,9 m und s = 8,6 m. Es wird neu gedeckt. Ein Quadratmeter kostet 18 €. / Berechne die Kosten. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **1410,3 €** (bis 0.1 € daneben gilt als richtig). Typische Fehler: 1885,9 (sach-frage-verfehlt), 78,4 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 8 cm und h_K = 6 cm. / Wähle die Rechnung, die den Oberflächeninhalt liefert.
+  - ☐ π · 8² + π · 8 · 6
+  - ☐ 2 · π · 8² + 2 · π · 8 · 10
+  - ☐ π · 8 · 10
+  - ☑ π · 8² + π · 8 · 10
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Biegen wird der Radius des Kreisausschnitts zur Mantellinie s und der Bogen zum Umfang der Grundfläche. Daraus folgt r = s · α : 360°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt (Radius 15 cm, Mittelpunktswinkel 150°) wird ein Kegel gebogen. / Berechne den Radius und die Körperhöhe des Kegels. / Runde auf eine Stelle nach dem Komma. / r ≈ ▢ cm / h_K ≈ ▢ cm _(Bild: Netz eines Kegels (Kreisausschnitt und Kreis), Maße s = 15 cm)_ Lösung: r = **6,3**, h = **13,6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 12 cm und h_K = 5 cm. / Berechne, wie viel Prozent des Oberflächeninhalts auf den Mantel entfallen. / Runde auf eine Stelle nach dem Komma. Lösung: **52 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 48 (sach-frage-verfehlt), 29,4 (keg-hoehe-mantellinie).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 8 cm und den Oberflächeninhalt O = 780 cm². / Berechne die Mantellinie s. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **23 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 31 (sach-schritt-vergessen), 11,5 (keg-mantel-zwei-pi).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einem Kegel werden der Radius und die Mantellinie beide verdoppelt. / Entscheide und begründe, wie sich der Oberflächeninhalt ändert.
+  - ☐ Er wird 2-mal so groß, denn jede Länge wird 2-mal so groß.
+  - ☐ Er wird 4-mal so groß, denn zwei Längen ändern sich.
+  - ☐ Er wird 8-mal so groß, denn der Kegel ist ein Körper.
+  - ☑ Er wird 4-mal so groß, denn in π · r² und in π · r · s stecken je zwei Längen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zelt hat die Form eines Kegels. Der Mantel ist 190 dm² groß, der Boden gehört dazu: O = 300 dm². / Berechne den Radius und die Körperhöhe des Zelts. / Runde erst am Ende auf eine Stelle nach dem Komma. / r ≈ ▢ dm / h_K ≈ ▢ dm Lösung: r = **5,9**, h = **8,3**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ida behauptet: „Ist die Mantellinie doppelt so lang wie der Radius, dann ist der Mantel abgewickelt ein Halbkreis.“ / Prüfe die Behauptung am Kegel mit r = 4 cm und s = 8 cm und begründe.
+  - ☑ Stimmt: α = 360° · 4 : 8 = 180°.
+  - ☐ Stimmt nicht: α = 360° · 8 : 4 = 720°.
+  - ☐ Stimmt nicht: α = 360° : 8 = 45°.
+  - ☐ Stimmt nicht: Der Mantel ist immer ein Viertelkreis.
+
+## 10.3.4-V1: Ich kann das Volumen eines Kegels berechnen.
+
+Grundlage, die F übt: Mit der gegebenen Formel und dem Taschenrechner das Volumen eines Kegels mit runden Zahlen ausrechnen
+
+Baut auf: 10.3.3-K1 (Ich kenne Spitze, Mantellinie und Achsenschnitt des Kegels und kann Mantellinie, Radius und Körperhöhe berechnen.), 9.7.5-R1 (Ich kann das Volumen einer Pyramide berechnen und erklären, warum es ein Drittel des Prismas ist.), 9.7.3-V1 (Ich kann das Volumen eines Zylinders berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Volumen des Kegels ist V = 1⁄3 · π · r² · h_K. Der Kegel ist ein Drittel des Zylinders mit gleichem r und h_K. *Beispiel:* r = 2 cm, h_K = 6 cm: V = 1⁄3 · π · 2² · 6 ≈ 25,1 cm³. *Lösungsschritt:* Tippe 1 : 3 · π · r² · h_K in den Taschenrechner. Nimm die Körperhöhe, nicht die Mantellinie.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Kegels. / V = 1⁄3 · π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm, h_K = 9 cm)_ Lösung: **84,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 254,5 (keg-drittel-vergessen), 28,3 (zyl-r-nicht-quadriert), 27 (pi-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Der Kegel wird mit Wasser gefüllt und in den Zylinder gegossen. / Gib an, wie oft das geht, bis der Zylinder voll ist. _(Bild: Körper aus Zylinder, Pyramide, Maße 4 cm)_
+  - ☑ 3-mal
+  - ☐ 2-mal
+  - ☐ 1-mal
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Kegels. / Runde auf eine Stelle nach dem Komma. / Grundfläche: G = π · 3² ≈ ▢ cm² / V = 1⁄3 · π · 3² · 4 ≈ ▢ cm³ _(Bild: Pyramide, Maße s = 5 cm, r = 3 cm, h_K = 4 cm)_ Lösung: G = **28,3**, V = **37,7**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für das Volumen gilt V = 1⁄3 · π · r² · h_K. / Gib an, welche Länge im Bild für h_K steht. _(Bild: Pyramide, Maße 13 cm, 5 cm, 12 cm)_
+  - ☐ 13 cm
+  - ☐ 5 cm
+  - ☑ 12 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen des Kegels. / V = 1⁄3 · π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 6 cm, h_K = 12 cm)_ Lösung: **113,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 452,4 (radius-durchmesser), 339,3 (keg-drittel-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Eistüte hat die Form eines Kegels. / Es ist r = 3 cm und h_K = 9 cm. / Berechne das Volumen: V = 1⁄3 · π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm, h_K = 9 cm)_ Lösung: **84,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 254,5 (keg-drittel-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = 1⁄3 · π · r² · h_K. Ist der Durchmesser gegeben, halbierst du ihn. Ist die Mantellinie gegeben, rechnest du zuerst h_K aus. *Beispiel:* d = 8 cm, h_K = 6 cm: r = 4 cm. V = 1⁄3 · π · 4² · 6 ≈ 100,5 cm³. *Lösungsschritt:* Schreibe r und h_K auf. Tippe dann die ganze Formel in einem Zug ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 5,1 cm, h_K = 8,5 cm)_ Lösung: **231,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 694,6 (keg-drittel-vergessen), 45,4 (zyl-r-nicht-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Durchmesser d = 8 cm und die Körperhöhe h_K = 12,3 cm. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. Lösung: **206,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 824,4 (radius-durchmesser), 618,3 (keg-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild fehlt die Körperhöhe. / Berechne zuerst h_K und dann das Volumen. / Runde auf eine Stelle nach dem Komma. / h_K = ▢ cm / V ≈ ▢ cm³ _(Bild: Pyramide, Maße s = 13 cm, r = 12 cm)_ Lösung: h = **5**, V = **754**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Körper haben denselben Radius und dieselbe Körperhöhe. / Es ist r = 5 cm und h_K = 6 cm. / Ordne jedem Körper sein Volumen zu. Lösung: Zylinder → 471,2 cm³, Kegel → 157,1 cm³, 2 Kegel → 314,2 cm³
+- `05` AFB II · _Argumentieren_ · Ein Kegel hat r = 4 cm und h_K = 12 cm. / Noah rechnet: V = π · 4² · 12 ≈ 603,2 cm³ / Beurteile die Rechnung. _(Bild: Pyramide, Maße r = 4 cm, h_K = 12 cm)_
+  - ☑ Stimmt nicht. / Richtig ist 201,1 cm³.
+  - ☐ Stimmt nicht. / Richtig ist 50,3 cm³.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Sandhaufen hat die Form eines Kegels. / Er ist 1,5 m hoch. / Sein Durchmesser am Boden ist 4 m. / Berechne das Volumen des Sandes. / Runde auf eine Stelle nach dem Komma. Lösung: **6,3 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 25,1 (radius-durchmesser), 18,8 (keg-drittel-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = 1⁄3 · π · r² · h_K. Rechne alle Längen in dieselbe Einheit um. 1 dm³ ist 1 Liter, 1 cm³ ist 1 Milliliter. *Lösungsschritt:* Bestimme zuerst r und h_K, wenn nötig mit dem Satz des Pythagoras. Setze dann in die Formel ein und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 2,7 cm und die Mantellinie s = 8,4 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **60,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 64,1 (keg-hoehe-mantellinie), 182,2 (keg-drittel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sektglas hat innen die Form eines Kegels mit dem Durchmesser 8 cm und der Höhe 8 cm. / Berechne, wie viel Milliliter hineinpassen. / Runde auf eine Stelle nach dem Komma. Lösung: **134 ml** (bis 0.1 ml daneben gilt als richtig). Typische Fehler: 536,2 (radius-durchmesser), 402,1 (keg-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kieshaufen hat die Form eines Kegels. Sein Umfang am Boden ist 18 m, er ist 2 m hoch. / Berechne zuerst den Radius und dann das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **17,2 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 68,8 (radius-durchmesser), 51,6 (keg-drittel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat den Radius r = 7 cm. Die Mantellinie schließt mit der Grundfläche den Winkel 65° ein. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **770,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 167,5 (trig-falsch-umgestellt), 325,5 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 3 cm und h_K = 9 cm. Bei einem zweiten Kegel ist nur der Radius 3-mal so groß. / Vergleiche die Volumen.
+  - ☑ Das Volumen ist 9-mal so groß.
+  - ☐ Das Volumen ist 27-mal so groß.
+  - ☐ Das Volumen ist 3-mal so groß.
+  - ☐ Das Volumen ist 6-mal so groß.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel aus Stahl hat r = 6 cm und h_K = 8 cm. Die Dichte ist 7,9 g pro cm³. / Berechne die Masse des Kegels in Gramm. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2382,6 g** (bis 0.1 g daneben gilt als richtig). Typische Fehler: 301,6 (dichte-vergessen), 7147,8 (keg-drittel-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schneidest du einen Kegel parallel zur Grundfläche ab, ist der kleine Kegel dem großen ähnlich: Alle Längen ändern sich mit demselben Faktor k, das Volumen mit k³.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Mantellinie s = 17 cm und den Öffnungswinkel 70°. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **1386,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1553,8 (keg-oeffnung-halb), 1980,1 (trig-kathete-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel (r = 5 cm, h_K = 12 cm) wird in halber Höhe parallel zur Grundfläche durchgeschnitten. / Berechne das Volumen des unteren Teils (Kegelstumpf). / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **274,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 157,1 (volumen-waechst-wie-kante), 39,3 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck mit den Katheten 13 cm und 17 cm dreht sich um die längere Kathete. / Berechne das Volumen des Drehkörpers. / Runde auf eine Stelle nach dem Komma. Lösung: **3008,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 3934,3 (keg-hoehe-mantellinie), 9025,8 (keg-drittel-vergessen).
+- `04` AFB III · _Argumentieren_ · Lena behauptet: „Ein Kegelglas, das bis zur halben Höhe gefüllt ist, ist halb voll.“ / Beurteile die Behauptung und begründe.
+  - ☐ Falsch: Es ist ein Drittel, wegen des Faktors 1⁄3 in der Formel.
+  - ☐ Richtig: halbe Höhe heißt halbes Volumen.
+  - ☐ Falsch: Es ist ein Viertel, denn der Radius wird quadriert.
+  - ☑ Falsch: Der gefüllte Teil ist ein Kegel mit halbem Radius und halber Höhe, also nur ein Achtel des Volumens.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Zylinder (r = 3 cm, h_K = 8 cm) steht ein Kegel mit gleicher Grundfläche und gleicher Höhe. Der Rest wird mit Wasser gefüllt. / Berechne, wie viel Milliliter Wasser hineinpassen. / Runde auf eine Stelle nach dem Komma. Lösung: **150,8 ml** (bis 0.1 ml daneben gilt als richtig). Typische Fehler: 75,4 (sach-frage-verfehlt), 226,2 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck mit den Katheten 3 cm und 4 cm dreht sich einmal um die kurze und einmal um die lange Kathete. / Entscheide und begründe, welcher Kegel das größere Volumen hat.
+  - ☐ Die Drehung um die lange Kathete: Dann ist der Kegel 4 cm hoch.
+  - ☐ Das lässt sich ohne die Hypotenuse 5 cm nicht sagen.
+  - ☐ Beide sind gleich groß, denn es ist dasselbe Dreieck.
+  - ☑ Die Drehung um die kurze Kathete: Dann ist r = 4 cm, und der Radius wird quadriert.
+
+## 10.3.4-V2: Ich kann aus dem Volumen eines Kegels fehlende Größen berechnen und Kegel mit Zylindern vergleichen.
+
+Grundlage, die F übt: Im Umfüllversuch erkennen: Dreimal der Kegel füllt den Zylinder
+
+Baut auf: 10.3.4-V1 (Ich kann das Volumen eines Kegels berechnen.), 9.7.3-V2 (Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.), 10.1.5-K1 (Ich kann in Quader, Pyramide und Kegel Strecken und Winkel berechnen, zum Beispiel Höhen und Neigungswinkel.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Dreimal der Kegel füllt den Zylinder. In der Formel V = 1⁄3 · π · r² · h_K kannst du auch rückwärts rechnen. *Beispiel:* Zylinder 60 cm³: Der Kegel hat 60 cm³ : 3 = 20 cm³. *Lösungsschritt:* Lies ab, welches Volumen gegeben ist. Vom Zylinder zum Kegel teilst du durch 3, zurück nimmst du mal 3.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Der Zylinder hat das Volumen 60 cm³. / Gib das Volumen des Kegels an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ 30 cm³
+  - ☑ 20 cm³
+  - ☐ 180 cm³
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Der Kegel hat das Volumen 30 cm³. / Gib das Volumen des Zylinders an. _(Bild: Körper aus Pyramide, Zylinder)_
+  - ☑ 90 cm³
+  - ☐ 60 cm³
+  - ☐ 30 cm³
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat die Grundfläche G = 12,6 cm² und das Volumen V = 37,8 cm³. / Ergänze die Körperhöhe. / V = 1⁄3 · G · h_K / 37,8 = 1⁄3 · 12,6 · ▢ _(Bild: Pyramide, Maße h_K = ?)_ Lösung: h = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius. / Beide sollen das gleiche Volumen haben. / Gib an, wie hoch der Kegel sein muss. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ 3-mal so hoch wie der Zylinder
+  - ☐ ein Drittel so hoch wie der Zylinder
+  - ☐ so hoch wie der Zylinder
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Kegel passt genau in den Zylinder. / Runde auf eine Stelle nach dem Komma. / Zylinder: V = π · 3² · 12 ≈ ▢ cm³ / Kegel: V ≈ ▢ cm³ _(Bild: Körper aus Zylinder, Pyramide, Maße 3 cm, 12 cm)_ Lösung: Z = **339,3**, K = **113,1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder aus Holz wird ein Kegel geschnitzt. / Der Kegel ist so groß wie möglich. / Gib an, welcher Anteil des Holzes abfällt. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ zwei Drittel
+  - ☐ die Hälfte
+  - ☐ ein Drittel
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: Aus V = 1⁄3 · π · r² · h_K wird h_K = 3 · V : (π · r²). Nimm das Volumen zuerst mal 3. *Beispiel:* V = 100 cm³, r = 4 cm: h_K = 300 : (π · 16) ≈ 6,0 cm. *Lösungsschritt:* Rechne zuerst π · r² aus. Teile dann das dreifache Volumen durch diese Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat das Volumen V = 120 cm³ und den Radius r = 4 cm. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 4 cm, h_K = ?)_ Lösung: **7,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 2,4 (keg-drittel-vergessen), 28,6 (zyl-r-nicht-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat V = 90 cm³ und r = 4 cm. / Berechne die Körperhöhe in zwei Schritten. / Runde auf eine Stelle nach dem Komma. / Grundfläche: G = π · 4² ≈ ▢ cm² / h_K = 3 · 90 : G ≈ ▢ cm Lösung: G = **50,3**, h = **5,4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder und ein Kegel haben beide r = 4 cm und h_K = 9 cm. / Berechne, um wie viel cm³ das Volumen des Zylinders größer ist. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße 4 cm, 9 cm)_ Lösung: **301,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 150,8 (sach-frage-verfehlt), 452,4 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trichter hat die Form eines Kegels. / Es ist r = 5 cm und h_K = 9 cm. / Berechne, wie viel Milliliter hineinpassen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 5 cm, h_K = 9 cm)_ Lösung: **235,6 ml** (bis 0.1 ml daneben gilt als richtig). Typische Fehler: 706,9 (keg-drittel-vergessen), 942,5 (radius-durchmesser).
+- `05` AFB II · _Argumentieren_ · Ein Kegel hat V = 301,6 cm³ und r = 6 cm. / Mara rechnet: h_K = 301,6 : (π · 6²) ≈ 2,7 cm / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 8 cm.
+  - ☐ Stimmt nicht. / Richtig ist 48 cm.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Zylinder (r = 5 cm, h_K = 4 cm) ist voll Wasser. / Das Wasser wird in einen Kegel mit gleichem Radius gegossen. / Entscheide, wie hoch der Kegel mindestens sein muss.
+  - ☐ 4 cm
+  - ☑ 12 cm
+  - ☐ 8 cm
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts aus V = 1⁄3 · π · r² · h_K: h_K = 3 · V : (π · r²) und r = √(3 · V : (π · h_K)). *Lösungsschritt:* Schreibe die Formel auf und setze ein, was gegeben ist. Stelle nach der gesuchten Größe um; für den Radius ziehst du zum Schluss die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat das Volumen V = 80 cm³ und die Körperhöhe h_K = 5 cm. / Berechne den Radius r. / Runde auf eine Stelle nach dem Komma. Lösung: **3,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 15,3 (kreis-wurzel-vergessen), 2,3 (keg-drittel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Kegel hat das Volumen V = 150 cm³ und den Radius r = 4 cm. / Berechne die Körperhöhe, skizziere den Kegel im Schrägbild und berechne den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: h_K ≈ ▢ cm / O ≈ ▢ cm² Lösung: h = **9**, O = **173,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 4 cm und h_K = 10 cm. / Berechne den Öffnungswinkel. / Runde auf eine Stelle nach dem Komma. Lösung: **43,6 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 21,8 (keg-oeffnung-halb), 136,4 (trig-kathete-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder (r = 6 cm, h_K = 12 cm) und ein Kegel mit gleichem Radius sollen das gleiche Volumen haben. / Berechne die Mantellinie des Kegels. / Runde auf eine Stelle nach dem Komma. Lösung: **36,5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13,4 (keg-drittel-vergessen), 36 (keg-hoehe-mantellinie).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Messbecher in Kegelform soll 500 ml fassen. Sein Durchmesser oben ist 8 cm. / Berechne, wie tief der Becher sein muss. / Runde auf eine Stelle nach dem Komma. Lösung: **29,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,5 (radius-durchmesser), 9,9 (keg-drittel-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 5 cm und h_K = 9 cm. Emre möchte das Volumen verdoppeln. / Entscheide, welche Änderung das Volumen genau verdoppelt.
+  - ☐ Die Mantellinie verdoppeln.
+  - ☐ Den Radius verdoppeln, die Körperhöhe bleibt.
+  - ☐ Radius und Körperhöhe verdoppeln.
+  - ☑ Die Körperhöhe verdoppeln, der Radius bleibt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sind zwei Größen über den Öffnungswinkel verbunden, drücke r durch h_K aus (r = h_K · tan des halben Öffnungswinkels) und setze in die Volumenformel ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Tipi hat die Form eines Kegels. Die Zeltwand (Mantel) ist 290 dm² groß. Mit dem Boden zusammen sind es 350 dm² Stoff. / Berechne den Radius, die Höhe und das Volumen des Tipis. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ dm / V ≈ ▢ dm³ Lösung: r = **4,4**, V = **413,3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Schüttkegel aus Sand hat den Öffnungswinkel 60° und das Volumen 160 dm³. / Berechne die Höhe des Schüttkegels. / Runde auf eine Stelle nach dem Komma. Lösung: **7,7 dm** (bis 0.1 dm daneben gilt als richtig). Typische Fehler: 21,4 (kug-wurzel-falsch), 5,3 (keg-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 12 cm und h_K = 16 cm. Die Körperhöhe wird um 50 % vergrößert, der Radius bleibt. / Berechne, um wie viel cm³ das Volumen zunimmt. / Runde auf eine Stelle nach dem Komma. Lösung: **1206,4 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 3619,1 (sach-frage-verfehlt), 603,2 (prozent-dezimal-stelle).
+- `04` AFB III · _Argumentieren_ · Finn füllt einen Kegel dreimal mit Sand und schüttet ihn in einen Zylinder mit gleichem Radius und gleicher Höhe. Der Zylinder ist danach genau voll. / Begründe mit dem Versuch die Formel für das Volumen des Kegels.
+  - ☐ Der Kegel hat eine Spitze, deshalb ist er halb so groß wie der Zylinder.
+  - ☑ Drei Kegel füllen den Zylinder, also ist ein Kegel ein Drittel von π · r² · h_K.
+  - ☐ Der Versuch zeigt nur, dass Sand in beide Körper passt.
+  - ☐ Drei Kegel füllen den Zylinder, also ist der Kegel dreimal so groß wie der Zylinder.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat das Volumen V = 380 cm³ und den Radius r = 4 cm. / Berechne den Winkel zwischen Mantellinie und Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **80 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 10 (trig-kathete-vertauscht), 62,1 (keg-drittel-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel und ein Zylinder haben das gleiche Volumen und die gleiche Körperhöhe 9 cm. Der Zylinder hat r = 3 cm. / Entscheide und begründe, welchen Radius der Kegel hat.
+  - ☐ r = 3 cm, denn die Höhen sind gleich.
+  - ☐ r = 9 cm, denn der Kegel hat nur ein Drittel des Volumens.
+  - ☑ r = 3 · √3 cm, denn r² muss dreimal so groß sein.
+  - ☐ r = 27 cm, denn 3² = 9.
+
+## 10.3.X1-C1: Ich kann den Satz von Cavalieri formulieren und ihn anwenden.
+
+Grundlage, die F übt: Am geraden und am schiefen Münzstapel erkennen, dass das Volumen gleich bleibt
+
+Baut auf: 10.3.4-V1 (Ich kann das Volumen eines Kegels berechnen.), 10.3.1-Z1 (Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen und die Grundfläche dafür selbst bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schiebst du einen Stapel Münzen schief, dann bleibt jede Münze gleich groß. Deshalb bleibt auch das Volumen gleich. *Beispiel:* Gerader Stapel: 10 Münzen zu je 2 cm³ sind 20 cm³. *Lösungsschritt:* Die Körperhöhe misst du immer senkrecht, nie an der schrägen Kante.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Beide Stapel bestehen aus gleich vielen gleichen Münzen. / Vergleiche die Volumen der Stapel. _(Bild: Körper aus Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder)_
+  - ☐ Der schiefe Stapel hat mehr Volumen.
+  - ☑ Beide Volumen sind gleich groß.
+  - ☐ Der gerade Stapel hat mehr Volumen.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Körper ist ein schiefer Zylinder. / Kreuze diesen Körper an.
+  - ☐ A _(Bild: Zylinder)_
+  - ☐ B _(Bild: Pyramide)_
+  - ☑ C _(Bild: Zylinder)_
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der schiefe Zylinder hat dasselbe Volumen wie ein gerader Zylinder. / Berechne das Volumen. / V = π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 3 cm, h_K = 5 cm)_ Lösung: **141,4 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 47,1 (zyl-r-nicht-quadriert), 94,2 (volumen-oberflaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild stehen zwei Längen am schiefen Zylinder. / Gib die Körperhöhe h_K an. _(Bild: Zylinder, Maße 8 cm, 10 cm)_
+  - ☑ 8 cm
+  - ☐ 10 cm
+  - ☐ 18 cm
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gerader Stapel hat 6 Münzen. / Jede Münze hat das Volumen 2 cm³. / Der Stapel wird schief geschoben. / Ergänze das Volumen des schiefen Stapels. / V = ▢ cm³ _(Bild: Körper aus Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder)_ Lösung: V = **12**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der rechte Stapel wurde schief geschoben. / Vergleiche die Höhen der beiden Stapel. _(Bild: Körper aus Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder, Zylinder)_
+  - ☐ Der schiefe Stapel ist niedriger.
+  - ☐ Der schiefe Stapel ist höher.
+  - ☑ Beide Stapel sind gleich hoch.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein schiefer Körper hat dasselbe Volumen wie der gerade Körper mit gleicher Grundfläche und gleicher Körperhöhe. Gerechnet wird mit h_K, nicht mit der schrägen Kante. *Beispiel:* Schiefer Zylinder r = 2 cm, h_K = 5 cm: V = π · 2² · 5 ≈ 62,8 cm³. *Lösungsschritt:* Suche im Bild die gestrichelte Strecke. Sie steht senkrecht und ist die Körperhöhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des schiefen Zylinders. / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 1,5 cm, h_K = 4,4 cm)_ Lösung: **31,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 20,7 (zyl-r-nicht-quadriert), 34,2 (cav-schief-anders).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht auch die Länge der schrägen Kante. / Berechne das Volumen des schiefen Quaders. _(Bild: Quader, Maße 7 cm, 3 cm, h_K = 8 cm, 10 cm)_ Lösung: **168 cm³**. Typische Fehler: 210 (cav-schief-anders), 21 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein schiefer Zylinder wird parallel zur Grundfläche durchgeschnitten. / Gib die Form der Schnittfläche an. _(Bild: Zylinder)_
+  - ☐ ein Rechteck
+  - ☐ ein Kreis, kleiner als die Grundfläche
+  - ☑ ein Kreis, so groß wie die Grundfläche
+- `04` AFB I · _Argumentieren_ · Ein schiefes Prisma hat G = 15 cm² und h_K = 9 cm. / Seine Seitenkanten sind 11 cm lang. / Emre rechnet: V = 15 · 11 = 165 cm³ / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 135 cm³.
+  - ☐ Stimmt nicht. / Richtig ist 24 cm³.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Beide Zylinder haben den gleichen Radius. / Beide sind gleich hoch. / Vergleiche die Volumen. _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☐ Der schiefe Zylinder hat mehr Volumen.
+  - ☐ Der gerade Zylinder hat mehr Volumen.
+  - ☑ Beide Volumen sind gleich groß.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein schiefer Zylinder hat r = 5 cm und V = 707 cm³. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 45 (zyl-r-nicht-quadriert), 22,5 (formel-verwechselt).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Satz von Cavalieri: Gleiche Körperhöhe und in jeder Höhe gleich große Schnittflächen ergeben das gleiche Volumen. Die Körperhöhe bekommst du aus der schrägen Kante mit Pythagoras oder Sinus. *Lösungsschritt:* Skizziere das rechtwinklige Dreieck aus schräger Kante, Körperhöhe und Verschiebung. Rechne erst h_K aus, dann das Volumen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein schiefer Zylinder hat r = 5 cm. Seine Mantellinien sind 10 cm lang und um 70° gegen die Grundfläche geneigt. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **738 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 785,4 (cav-schief-anders), 268,6 (trig-kathete-vertauscht), 147,6 (zyl-r-nicht-quadriert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche eines schiefen Prismas ist ein rechtwinkliges Dreieck mit den Katheten 5 cm und 12 cm. Das Prisma hat die Körperhöhe 8 cm, seine Seitenkanten sind 11 cm lang. / Berechne das Volumen. Lösung: **240 cm³**. Typische Fehler: 330 (cav-schief-anders), 480 (prisma-dreieck-halb), 660 (cav-schief-anders).
+- `03` AFB II · _Argumentieren_ · Ein gerader und ein schiefer Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Begründe mit dem Satz von Cavalieri, warum beide das gleiche Volumen haben.
+  - ☑ In jeder Höhe sind die Schnittflächen gleich große Kreise.
+  - ☐ Die Mantellinien beider Zylinder sind gleich lang.
+  - ☐ Beide Zylinder haben den gleichen Oberflächeninhalt.
+  - ☐ Der schiefe Zylinder ist höher, aber dafür schmaler.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Bei einem schiefen Zylinder mit r = 4 cm sind die Mantellinien 13 cm lang. Die Deckfläche ist gegenüber der Grundfläche um 5 cm verschoben. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **603,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 653,5 (cav-schief-anders), 700,1 (pyth-hypotenuse-falsch), 251,3 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zum Satz von Cavalieri. / Kreuze alle richtigen Aussagen an.
+  - ☑ Beim schiefen Zylinder ist die Mantellinie länger als die Körperhöhe.
+  - ☑ Ein schiefes Prisma hat dasselbe Volumen wie ein gerades Prisma mit gleicher Grundfläche und Körperhöhe.
+  - ☑ Schneidet man ein schiefes Prisma parallel zur Grundfläche, dann ist die Schnittfläche so groß wie die Grundfläche.
+  - ☐ Je schiefer ein Stapel Münzen steht, desto kleiner ist sein Volumen.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein schiefer Turm hat die Form eines schiefen Zylinders mit dem Durchmesser 12 m. Seine Achse ist 40 m lang und um 6° gegen die Senkrechte geneigt. / Berechne das Volumen des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **4499,1 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 472,9 (trig-kathete-vertauscht), 17996,4 (radius-durchmesser).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Satz von Cavalieri gilt auch für spitze Körper: Eine schiefe Pyramide oder ein schiefer Kegel hat das Volumen 1⁄3 · G · h_K. Begründe über gleich große Schnittflächen in jeder Höhe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Spitze des schiefen Kegels liegt nicht über dem Mittelpunkt der Grundfläche. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm, h_K = 7 cm)_ Lösung: **66 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 197,9 (keg-drittel-vergessen), 76 (cav-schief-anders).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einer schiefen Pyramide mit quadratischer Grundfläche (a = 4 cm) steht die Spitze senkrecht über einer Ecke. Die längste Seitenkante ist 12,4 cm lang. / Berechne das Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße a = 4 cm)_ Lösung: **58,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 66,1 (cav-schief-anders), 62,6 (pyth-ganze-grundseite), 176,6 (pyr-drittel-vergessen).
+- `03` AFB II · _Argumentieren_ · Ein schiefer Kegel und ein gerader Kegel haben die gleiche Grundfläche und die gleiche Körperhöhe. / Begründe, warum beide das gleiche Volumen haben.
+  - ☐ Beide Kegel haben gleich lange Mantellinien.
+  - ☐ Der schiefe Kegel hat einen größeren Mantel, das gleicht die Neigung aus.
+  - ☐ Das Volumen hängt nur vom Radius ab.
+  - ☑ In jeder Höhe sind die Schnittflächen parallel zur Grundfläche gleich große Kreise.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Halbkugel mit r = 13 cm liegt auf ihrer ebenen Fläche. Sie wird in der Höhe 5 cm parallel dazu durchgeschnitten. / Berechne den Flächeninhalt der Schnittfläche. / Runde auf eine Stelle nach dem Komma. Lösung: **452,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 201,1 (pyth-kathete-addiert), 530,9 (cav-schief-anders), 78,5 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zum Satz von Cavalieri. / Kreuze alle richtigen Aussagen an.
+  - ☑ Eine schiefe Pyramide hat das Volumen 1⁄3 · G · h_K.
+  - ☑ Zwei Pyramiden mit gleicher Grundfläche und gleicher Körperhöhe haben das gleiche Volumen.
+  - ☐ Zwei Körper mit gleicher Höhe und gleicher Grundfläche haben immer das gleiche Volumen.
+  - ☐ Ein schiefer Kegel hat ein kleineres Volumen als der gerade Kegel mit gleicher Grundfläche und Körperhöhe.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einem schiefen Kegel mit r = 3 cm ist die Strecke vom Mittelpunkt der Grundfläche zur Spitze 12 cm lang und um 55° gegen die Grundfläche geneigt. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **92,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 113,1 (cav-schief-anders), 277,9 (keg-drittel-vergessen), 64,9 (trig-kathete-vertauscht).
+
+## 10.3.5-U1: Ich kann das Volumen einer Kugel und einer Halbkugel berechnen.
+
+Grundlage, die F übt: Mit der gegebenen Formel und dem Taschenrechner das Volumen einer Kugel aus dem Radius ausrechnen
+
+Baut auf: 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.), 9.1.7-K2 (Ich kann n-te Wurzeln berechnen und mit Potenzen prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Volumen der Kugel ist V = 4⁄3 · π · r³. Dabei ist r³ = r · r · r. *Beispiel:* r = 1 cm: V = 4⁄3 · π · 1³ ≈ 4,2 cm³. *Lösungsschritt:* Tippe 4 : 3 · π · r³ in den Taschenrechner. Nimm den Radius, nicht den Durchmesser.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Kugel. / V = 4⁄3 · π · r³ / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 6 cm)_ Lösung: **904,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 150,8 (kug-hochzahl), 678,6 (kug-vier-drittel), 452,4 (volumen-oberflaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser der Kugel. / Gib den Radius an. _(Bild: Pyramide, Maße d = 12 cm)_
+  - ☐ r = 12 cm
+  - ☑ r = 6 cm
+  - ☐ r = 24 cm
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Kugel in zwei Schritten. / Runde auf eine Stelle nach dem Komma. / r³ = 2 · 2 · 2 = ▢ / V = 4⁄3 · π · r³ ≈ ▢ cm³ _(Bild: Pyramide, Maße r = 2 cm)_ Lösung: k = **8**, V = **33,5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Körper ist eine Halbkugel. / Kreuze die Halbkugel an.
+  - ☐ A _(Bild: Pyramide)_
+  - ☐ B _(Bild: Pyramide)_
+  - ☑ C _(Bild: Pyramide)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen der Kugel. / V = 4⁄3 · π · r³ / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 4 cm)_ Lösung: **33,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 268,1 (radius-durchmesser), 25,1 (kug-vier-drittel).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Halbkugel. / V = 2⁄3 · π · r³ / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm)_ Lösung: **56,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 113,1 (sach-schritt-vergessen), 18,8 (kug-hochzahl).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = 4⁄3 · π · r³. Die Halbkugel hat das halbe Volumen. Ist der Durchmesser gegeben, halbierst du ihn zuerst. *Beispiel:* d = 2 cm: r = 1 cm. V = 4⁄3 · π · 1³ ≈ 4,2 cm³. *Lösungsschritt:* Schreibe zuerst r auf. Tippe dann 4 : 3 · π · r³ in einem Zug ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Kugel. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 1,7 cm)_ Lösung: **20,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 12,1 (kug-hochzahl), 15,4 (kug-vier-drittel).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fußball hat den Durchmesser 22 cm. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. Lösung: **5575,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 44602,2 (radius-durchmesser), 1520,5 (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Schüssel hat die Form einer Halbkugel. / Berechne ihr Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 15 cm)_ Lösung: **7068,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 14137,2 (sach-schritt-vergessen), 56548,7 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Radius das Volumen der Kugel zu. Lösung: r = 4 cm → V ≈ 268,1 cm³, r = 3 cm → V ≈ 113,1 cm³, r = 5 cm → V ≈ 523,6 cm³
+- `05` AFB II · _Argumentieren_ · Eine Kugel hat r = 4 cm. / Tom rechnet: V = 4⁄3 · π · 4² ≈ 67 cm³ / Beurteile die Rechnung. _(Bild: Pyramide, Maße r = 4 cm)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 268,1 cm³.
+  - ☐ Stimmt nicht. / Richtig ist 201,1 cm³.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kugel A hat r = 3 cm. / Kugel B hat r = 6 cm. / Vergleiche die Volumen.
+  - ☑ B hat das 8-fache Volumen.
+  - ☐ B hat das doppelte Volumen.
+  - ☐ B hat das 4-fache Volumen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = 4⁄3 · π · r³. Aus dem Umfang bekommst du den Radius mit r = u : (2 · π). 1 dm³ ist 1 Liter. *Lösungsschritt:* Bestimme zuerst den Radius in der passenden Einheit. Setze ihn dann in die Formel ein und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball hat den Umfang 75 cm. / Berechne zuerst den Radius und dann das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **7124,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 56993,2 (radius-durchmesser), 11,9 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Salatschüssel hat innen die Form einer Halbkugel mit dem Durchmesser 24 cm. / Berechne, wie viel Liter hineinpassen. / Runde auf eine Stelle nach dem Komma. Lösung: **3,6 l** (bis 0.1 l daneben gilt als richtig). Typische Fehler: 7,2 (sach-schritt-vergessen), 29 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Eiskugel hat den Radius 2 cm. In einem Becher sind 6 Kugeln. / Berechne, wie viel Milliliter Eis das zusammen sind. / Runde auf eine Stelle nach dem Komma. Lösung: **201,1 ml** (bis 0.1 ml daneben gilt als richtig). Typische Fehler: 33,5 (sach-schritt-vergessen), 1608,5 (radius-durchmesser).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Halbkugel hat den Durchmesser d = 8 cm. / Wähle die Rechnung für ihr Volumen.
+  - ☐ 2⁄3 · π · 4²
+  - ☐ 2⁄3 · π · 8³
+  - ☑ 2⁄3 · π · 4³
+  - ☐ 4⁄3 · π · 4³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Holzwürfel mit der Kantenlänge 6 cm wird die größte mögliche Kugel gedrechselt. / Berechne, wie viel cm³ Holz dabei abfallen. / Runde auf eine Stelle nach dem Komma. Lösung: **102,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 113,1 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einen Würfel mit der Kantenlänge 10 cm passt genau eine Kugel. Ihr Durchmesser ist so lang wie die Kante. / Berechne, wie viel Prozent des Würfels die Kugel ausfüllt. / Runde auf eine Stelle nach dem Komma. Lösung: **52,4 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 47,6 (sach-frage-verfehlt), 41,9 (radius-durchmesser).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege in bekannte Körper: Eine Hohlkugel ist große Kugel minus kleine Kugel. Verdrängtes Wasser hat das Volumen des eingetauchten Körpers.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel hat den Außenradius 6 cm. Ihre Wand ist 2 cm dick. / Berechne das Volumen des Materials. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **636,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1172,9 (hohlraum-addiert), 33,5 (sach-schritt-vergessen), 871,3 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel mit r = 3 cm steckt genau in einem Zylinder: Sie berührt den Boden, den Deckel und den Mantel. / Berechne, wie viel Prozent des Zylinders die Kugel ausfüllt. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide)_ Lösung: **66,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 33,3 (sach-frage-verfehlt), 50 (volumen-waechst-wie-kante).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Messzylinder mit dem Innenradius 5 cm steht Wasser. Eine Kugel aus Stahl mit r = 3 cm wird ganz eingetaucht. / Berechne, um wie viel Zentimeter das Wasser steigt. / Runde auf eine Stelle nach dem Komma. Lösung: **1,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3,6 (zyl-r-nicht-quadriert), 1,1 (kug-vier-drittel).
+- `04` AFB III · _Argumentieren_ · Emre füllt einen Kegel mit Sand und schüttet ihn in eine Halbkugel. Kegel und Halbkugel haben den Radius r, der Kegel ist auch r hoch. Nach zwei Kegeln ist die Halbkugel genau voll. / Begründe mit dem Versuch die Formel für das Volumen der Kugel.
+  - ☑ Zwei Kegel füllen die Halbkugel, also vier die Kugel: V = 4 · 1⁄3 · π · r² · r = 4⁄3 · π · r³.
+  - ☐ Zwei Kegel füllen die Halbkugel, also zwei die Kugel: V = 2⁄3 · π · r³.
+  - ☐ Die Kugel ist rund, deshalb kommt π zweimal vor: V = π² · r³.
+  - ☐ Der Versuch zeigt, dass Kegel und Kugel das gleiche Volumen haben.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Erde ist fast eine Kugel mit dem Radius 6371 km. / Berechne ihr Volumen in Billionen km³ (1 Billion = 1 000 000 000 000). / Runde auf eine Stelle nach dem Komma. Lösung: **1,1 Billionen km³** (bis 0.1 Billionen km³ daneben gilt als richtig). Typische Fehler: 8,7 (radius-durchmesser), 510,1 (volumen-oberflaeche-verwechselt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Kugeln. / Kreuze alle richtigen Aussagen an.
+  - ☑ Eine Halbkugel hat das Volumen von zwei Kegeln mit gleichem Radius r und der Körperhöhe r.
+  - ☐ Bei doppeltem Durchmesser ist das Volumen 4-mal so groß.
+  - ☑ Eine Kugel füllt zwei Drittel des Zylinders, in den sie genau passt.
+  - ☑ Bei doppeltem Radius ist das Volumen 8-mal so groß.
+
+## 10.3.5-U2: Ich kann aus dem Volumen einer Kugel den Radius berechnen und Sachaufgaben lösen, auch mit der Dichte.
+
+Grundlage, die F übt: In der eingesetzten Formel der Kugel den Radius oder das Volumen als Lücke bestimmen
+
+Baut auf: 10.3.5-U1 (Ich kann das Volumen einer Kugel und einer Halbkugel berechnen.), 9.1.7-K2 (Ich kann n-te Wurzeln berechnen und mit Potenzen prüfen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus r³ bekommst du r mit der dritten Wurzel: Welche Zahl ergibt dreimal mit sich selbst malgenommen r³? *Beispiel:* r³ = 1000: r = 10, denn 10 · 10 · 10 = 1000. *Lösungsschritt:* Probiere kleine Zahlen aus, zum Beispiel 2 · 2 · 2 = 8 oder 3 · 3 · 3 = 27.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Kugel hat den Radius r = 2 cm. / Ergänze die Rechnung. / r³ = 2 · 2 · 2 = ▢ _(Bild: Pyramide, Maße r = 2 cm)_ Lösung: k = **8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für eine Kugel gilt r³ = 64. / Gib den Radius an. _(Bild: Pyramide, Maße r = ?)_
+  - ☑ r = 4 cm
+  - ☐ r = 21,3 cm
+  - ☐ r = 8 cm
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Bei einer Kugel kennst du r³. / Ordne jedem Wert den Radius zu. _(Bild: Pyramide, Maße r = ?)_ Lösung: r³ = 64 → r = 4 cm, r³ = 1000 → r = 10 cm, r³ = 125 → r = 5 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen 1436 cm³. / Sie wird in zwei gleiche Halbkugeln geschnitten. / Ergänze den Satz. / Jede Halbkugel hat das Volumen ▢ cm³. _(Bild: Pyramide)_ Lösung: h = **718**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kugel A hat den Radius 6 cm. / Kugel B hat den Durchmesser 10 cm. / Entscheide, welche Kugel das größere Volumen hat. _(Bild: Körper aus Pyramide, Pyramide, Maße r = 6 cm, d = 10 cm)_
+  - ☐ Kugel B
+  - ☐ Beide sind gleich groß.
+  - ☑ Kugel A
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Kugel hat den Durchmesser d = 6 cm. / Runde auf eine Stelle nach dem Komma. / r = ▢ cm / V = 4⁄3 · π · r³ ≈ ▢ cm³ _(Bild: Pyramide, Maße d = 6 cm)_ Lösung: r = **3**, V = **113,1**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: r³ = 3 · V : (4 · π). Danach ziehst du die dritte Wurzel. *Beispiel:* V = 500 cm³: r³ = 1500 : (4 · π) ≈ 119,4. r ≈ 4,9 cm. *Lösungsschritt:* Rechne zuerst r³ aus. Drücke dann die Taste für die dritte Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen V = 240 cm³. / Berechne den Radius in zwei Schritten. / Runde auf eine Stelle nach dem Komma. / r³ = 3 · 240 : (4 · π) ≈ ▢ / r ≈ ▢ cm Lösung: k = **57,3**, r = **3,9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen V = 250 cm³. / Berechne den Radius. / Nutze r = ∛(3 · V : (4 · π)). / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = ?)_ Lösung: **3,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,7 (kug-wurzel-falsch), 4,3 (kug-vier-drittel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für eine Kugel gilt r³ = 90. / Wähle die richtige Rechnung für r.
+  - ☑ r = ∛90
+  - ☐ r = 90 : 3
+  - ☐ r = √90
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen V = 2270 cm³. / Berechne den Durchmesser. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = ?)_ Lösung: **16,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 8,2 (radius-durchmesser), 46,6 (kug-wurzel-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Halbkugel hat das Volumen V = 360 cm³. / Berechne den Radius. / Nutze r = ∛(3 · V : (2 · π)). / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = ?)_ Lösung: **5,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,4 (sach-schritt-vergessen), 13,1 (kug-wurzel-falsch).
+- `06` AFB III · _Argumentieren_ · Eine Kugel hat V = 904,8 cm³. / Daraus folgt r³ ≈ 216. / Paul rechnet: r = √216 ≈ 14,7 cm / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 6 cm.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 72 cm.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: r = ∛(3 · V : (4 · π)). Die Masse ist Volumen mal Dichte; achte auf die Einheiten (1 kg = 1000 g, 1 Liter = 1 dm³). *Lösungsschritt:* Schreibe auf, was gegeben ist: Volumen, Masse oder Dichte. Rechne zuerst das Volumen aus und stelle dann nach dem Radius um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein kugelförmiger Tank soll 2000 Liter fassen. / Berechne seinen Durchmesser innen in Dezimetern. / Runde auf eine Stelle nach dem Komma. Lösung: **15,6 dm** (bis 0.1 dm daneben gilt als richtig). Typische Fehler: 7,8 (radius-durchmesser), 43,7 (kug-wurzel-falsch).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugelstoßkugel aus Stahl hat den Durchmesser 9,5 cm. Die Dichte von Stahl ist 7,86 g pro cm³. / Berechne die Masse der Kugel in Kilogramm. / Runde auf eine Stelle nach dem Komma. Lösung: **3,5 kg** (bis 0.1 kg daneben gilt als richtig). Typische Fehler: 0,4 (dichte-vergessen), 28,2 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel aus Metall wiegt 1000 g. Die Dichte ist 7,9 g pro cm³. / Berechne das Volumen und den Radius der Kugel. / Runde erst am Ende auf eine Stelle nach dem Komma. / V ≈ ▢ cm³ / r ≈ ▢ cm Lösung: V = **126,6**, r = **3,1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen 100 cm³. / Wähle die Rechnung für den Radius.
+  - ☐ 3 · 100 : (4 · π)
+  - ☐ ∛(100 : (4 · π))
+  - ☑ ∛(3 · 100 : (4 · π))
+  - ☐ √(3 · 100 : (4 · π))
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel aus Gold mit der Kantenlänge 6 cm wird eingeschmolzen und zu einer Kugel gegossen. / Berechne den Radius der Kugel. / Runde auf eine Stelle nach dem Komma. Lösung: **3,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3 (sach-schritt-vergessen), 7,2 (kug-wurzel-falsch).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · 50 kleine Kugeln aus Blei mit r = 2 cm werden zu einer großen Kugel zusammengeschmolzen. / Berechne den Radius der großen Kugel. / Runde auf eine Stelle nach dem Komma. Lösung: **7,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 14,1 (kug-wurzel-falsch), 100 (volumen-waechst-wie-kante).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verbinde die Schritte: Masse und Dichte geben das Volumen, das Volumen gibt den Radius. Bei Hohlkugeln zählt nur das Material: außen minus innen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel aus Metall hat den Außenradius 5 cm und eine 1 cm dicke Wand. Die Dichte ist 8,9 g pro cm³. / Berechne die Masse der Hohlkugel in Gramm. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2274,1 g** (bis 0.1 g daneben gilt als richtig). Typische Fehler: 4660 (sach-schritt-vergessen), 255,5 (dichte-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine massive Kugel aus Gold hat den Durchmesser 6 cm. Die Dichte von Gold ist 19,3 g pro cm³, ein Gramm kostet 60 €. / Berechne die Masse und den Wert der Kugel. / Runde erst am Ende auf eine Stelle nach dem Komma. / m ≈ ▢ g / Wert ≈ ▢ € Lösung: m = **2182,8**, w = **130966,7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel aus Wachs wiegt 120 g. Die Dichte von Wachs ist 0,9 g pro cm³. / Berechne den Durchmesser der Kugel. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **6,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 5,9 (dichte-vergessen), 3,2 (radius-durchmesser).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kugel soll das doppelte Volumen bekommen. / Entscheide und begründe, wie sich der Radius ändern muss.
+  - ☑ Er wird mit ∛2 ≈ 1,26 malgenommen, denn 1,26³ ≈ 2.
+  - ☐ Er wird mit √2 ≈ 1,41 malgenommen, denn 1,41² ≈ 2.
+  - ☐ Er wird um 2 cm größer.
+  - ☐ Er wird verdoppelt, denn doppelter Radius heißt doppeltes Volumen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Glaszylinder mit dem Innenradius 6 cm steigt das Wasser um 2 cm, als eine Kugel ganz eingetaucht wird. / Berechne den Radius der Kugel. / Runde auf eine Stelle nach dem Komma. Lösung: **3,8 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,3 (kug-wurzel-falsch), 6,1 (kug-vier-drittel).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen. / Kreuze alle richtigen Aussagen an.
+  - ☑ Zwei Kugeln aus dem gleichen Stoff mit doppeltem Radius wiegen 8-mal so viel.
+  - ☑ Aus dem Volumen findet man den Radius mit der dritten Wurzel.
+  - ☐ Die Masse einer Kugel ist ihr Volumen geteilt durch die Dichte.
+  - ☑ Eine Hohlkugel wiegt weniger als eine massive Kugel mit gleichem Außenradius aus dem gleichen Stoff.
+
+## 10.3.6-O1: Ich kann den Oberflächeninhalt einer Kugel und einer Halbkugel berechnen.
+
+Grundlage, die F übt: Mit der gegebenen Formel und dem Taschenrechner den Oberflächeninhalt einer Kugel aus dem Radius ausrechnen
+
+Baut auf: 10.3.5-U1 (Ich kann das Volumen einer Kugel und einer Halbkugel berechnen.), 9.6.2-K1 (Ich kann den Flächeninhalt eines Kreises berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Oberflächeninhalt der Kugel ist O = 4 · π · r². Das sind vier Kreise mit dem Radius der Kugel. *Beispiel:* r = 1 cm: O = 4 · π · 1² ≈ 12,6 cm². *Lösungsschritt:* Tippe 4 · π · r² in den Taschenrechner. Die Hochzahl ist 2, denn es ist eine Fläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der Kugel. / O = 4 · π · r² / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 5 cm)_ Lösung: **314,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 78,5 (kug-ein-kreis), 1570,8 (kug-hochzahl), 523,6 (volumen-oberflaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Oberfläche der Kugel ist so groß wie mehrere Kreise mit dem gleichen Radius. / Gib an, wie viele Kreise es sind. _(Bild: Pyramide, Maße r = 3 cm)_
+  - ☐ 1 Kreis
+  - ☐ 2 Kreise
+  - ☑ 4 Kreise
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der Kugel in zwei Schritten. / Runde auf eine Stelle nach dem Komma. / r² = 2 · 2 = ▢ / O = 4 · π · r² ≈ ▢ cm² _(Bild: Pyramide, Maße r = 2 cm)_ Lösung: q = **4**, O = **50,3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball wird außen ganz mit Farbe angemalt. / Gib an, was du dafür berechnest. _(Bild: Pyramide)_
+  - ☐ das Volumen
+  - ☐ den Durchmesser
+  - ☑ den Oberflächeninhalt
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne den Oberflächeninhalt der Kugel. / O = 4 · π · r² / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 4 cm)_ Lösung: **50,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 201,1 (radius-durchmesser), 12,6 (kug-ein-kreis).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Wölbung der Halbkugel. / Die Wölbung ist die halbe Kugeloberfläche: 2 · π · r² / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm)_ Lösung: **56,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 113,1 (sach-schritt-vergessen), 84,8 (kug-halbkugel-kreis).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = 4 · π · r². Die Wölbung der Halbkugel ist 2 · π · r². Liegt die Kreisfläche außen, kommt π · r² dazu. *Beispiel:* d = 2 cm: r = 1 cm. O = 4 · π · 1² ≈ 12,6 cm². *Lösungsschritt:* Schreibe zuerst r auf. Überlege bei der Halbkugel, ob die Kreisfläche mitzählt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der Kugel. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 6,6 cm)_ Lösung: **547,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 136,8 (kug-ein-kreis), 1204,3 (volumen-oberflaeche-verwechselt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Volleyball hat den Durchmesser 21 cm. / Berechne, wie viel Leder für seine Hülle nötig ist. / Runde auf eine Stelle nach dem Komma. Lösung: **1385,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 5541,8 (radius-durchmesser), 4849 (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Halbkugel ist aus Holz. / Berechne ihren ganzen Oberflächeninhalt. / Denke an die Wölbung und an die Kreisfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 4 cm)_ Lösung: **150,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 100,5 (kug-halbkugel-kreis), 201,1 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Größe ihre Formel zu. Lösung: Volumen der Kugel → 4⁄3 · π · r³, Oberflächeninhalt der Kugel → 4 · π · r², Flächeninhalt des Kreises → π · r²
+- `05` AFB II · _Argumentieren_ · Eine Kugel hat r = 5 cm. / Lina rechnet: O = π · 5² ≈ 78,5 cm² / Beurteile die Rechnung. _(Bild: Pyramide, Maße r = 5 cm)_
+  - ☐ Stimmt nicht. / Richtig ist 157,1 cm².
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 314,2 cm².
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kugel A hat r = 5 cm. / Kugel B hat r = 10 cm. / Vergleiche die Oberflächeninhalte.
+  - ☑ B hat den 4-fachen Oberflächeninhalt.
+  - ☐ B hat den doppelten Oberflächeninhalt.
+  - ☐ B hat den 8-fachen Oberflächeninhalt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* O = 4 · π · r². Für Material und Kosten zählt nur die Fläche, die wirklich bedeckt wird. Rechne in der Einheit, in der der Preis angegeben ist. *Lösungsschritt:* Bestimme den Radius in der passenden Einheit. Rechne die Fläche aus und nimm sie erst dann mit dem Preis oder der Anzahl mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball hat den Umfang 60 cm. / Berechne zuerst den Radius und dann den Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **1145,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 4583,7 (radius-durchmesser), 3647,6 (volumen-oberflaeche-verwechselt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Kuppel einer Sternwarte ist eine Halbkugel mit dem Durchmesser 10 m. Sie wird außen neu gestrichen. Ein Quadratmeter kostet 32 €. / Berechne die Kosten. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **5026,5 €** (bis 0.1 € daneben gilt als richtig). Typische Fehler: 10053,1 (sach-schritt-vergessen), 7539,8 (kug-halbkugel-kreis), 20106,2 (radius-durchmesser).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Erde ist fast eine Kugel mit dem Radius 6371 km. / Berechne ihren Oberflächeninhalt in Millionen km². / Runde auf eine Stelle nach dem Komma. Lösung: **510,1 Mio. km²** (bis 0.1 Mio. km² daneben gilt als richtig). Typische Fehler: 2040,3 (radius-durchmesser), 127,5 (kug-ein-kreis).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schüssel hat die Form einer Halbkugel mit d = 30 cm. Sie wird außen glasiert. / Wähle die Rechnung für die glasierte Fläche.
+  - ☐ 4 · π · 15²
+  - ☐ 2 · π · 30²
+  - ☑ 2 · π · 15²
+  - ☐ 3 · π · 15²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Firma näht 100 Bälle mit dem Durchmesser 24 cm. Für Nähte und Verschnitt rechnet sie 15 % mehr Leder. / Berechne, wie viel Quadratmeter Leder sie braucht. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **20,8 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 18,1 (sach-schritt-vergessen), 83,2 (radius-durchmesser).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einen Würfel mit der Kantenlänge 6 cm passt genau eine Kugel. Ihr Durchmesser ist so lang wie die Kante. / Berechne, wie viel Prozent der Würfeloberfläche die Kugeloberfläche ausmacht. / Runde auf eine Stelle nach dem Komma. Lösung: **52,4 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 20,9 (radius-durchmesser), 31,4 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche über Faktoren: Wird jede Länge mit k malgenommen, wächst jede Fläche mit k² und jedes Volumen mit k³.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bei einer Kugel sind die Maßzahlen von Volumen (in cm³) und Oberflächeninhalt (in cm²) gleich. / Bestimme den Radius und begründe.
+  - ☐ r = 1 cm, denn dann ist r³ = r².
+  - ☐ r = 4 cm, denn in beiden Formeln steht die 4.
+  - ☐ Das gibt es nicht, denn ein Volumen ist nie so groß wie eine Fläche.
+  - ☑ r = 3 cm, denn 4⁄3 · π · r³ = 4 · π · r² gilt für r = 3.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel hat den Außenradius 10 cm und eine 2 cm dicke Wand. Sie wird außen und innen lackiert. / Berechne die lackierte Fläche. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2060,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 1256,6 (sach-schritt-vergessen), 452,4 (hohlraum-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine massive Kugel wird durch den Mittelpunkt in zwei Halbkugeln zersägt. / Entscheide und begründe, um wie viel Prozent die gesamte Oberfläche zunimmt.
+  - ☐ Gar nicht: Die Wölbung bleibt gleich groß.
+  - ☐ Um 25 %: Es kommt eine Kreisfläche π · r² dazu.
+  - ☑ Um 50 %: Es kommen zwei Kreisflächen dazu, also 2 · π · r² zu 4 · π · r².
+  - ☐ Um 100 %: Aus einem Körper werden zwei.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Würfel aus Wachs (a = 4 cm) wird eingeschmolzen und zu einer Kugel gegossen. Die Kugel wird mit Goldfarbe bemalt; 1 cm² kostet 5 Cent. / Berechne die Kosten in Euro. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **3,9 €** (bis 0.1 € daneben gilt als richtig). Typische Fehler: 4,8 (sach-schritt-vergessen), 2,5 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Radius einer Kugel wird um 20 % vergrößert. / Entscheide, um wie viel Prozent der Oberflächeninhalt zunimmt.
+  - ☐ um 40 %
+  - ☐ um 72,8 %
+  - ☑ um 44 %
+  - ☐ um 20 %
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Kugeln. / Kreuze alle richtigen Aussagen an.
+  - ☐ Eine massive Halbkugel hat die halbe Oberfläche der Kugel.
+  - ☑ Bei doppeltem Radius ist der Oberflächeninhalt 4-mal so groß.
+  - ☑ Die Oberfläche der Kugel ist so groß wie der Mantel des Zylinders, in den sie genau passt.
+  - ☑ Eine massive Halbkugel hat den Oberflächeninhalt 3 · π · r².
+
+## 10.3.6-O2: Ich kann aus dem Oberflächeninhalt einer Kugel den Radius berechnen und Sachaufgaben zu Material und Kosten lösen.
+
+Grundlage, die F übt: Die Oberfläche einer Kugel als vier Kreise mit dem gleichen Radius erkennen und ausrechnen
+
+Baut auf: 10.3.6-O1 (Ich kann den Oberflächeninhalt einer Kugel und einer Halbkugel berechnen.), 9.6.2-K2 (Ich kann aus dem Flächeninhalt den Radius berechnen und den Flächeninhalt von Kreisringen bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Kugel hat eine Oberfläche so groß wie vier Kreise. Aus r² bekommst du r mit der Wurzel. *Beispiel:* r² = 100: r = 10, denn 10 · 10 = 100. *Lösungsschritt:* Lies ab, was gegeben ist. Vier Kreise ergeben die Kugel, die Hälfte davon ist die Wölbung der Halbkugel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kreis mit r = 2 cm hat den Flächeninhalt 12,6 cm². / Die Kugel hat den gleichen Radius. / Ergänze den Oberflächeninhalt der Kugel. / O = 4 · 12,6 cm² = ▢ cm² _(Bild: Pyramide, Maße r = 2 cm)_ Lösung: O = **50,4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Kugel hat den Radius r = 4 cm. / Ergänze die Rechnung für O = 4 · π · r². / r² = 4 · 4 = ▢ _(Bild: Pyramide, Maße r = 4 cm)_ Lösung: q = **16**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Für eine Kugel gilt r² = 49. / Gib den Radius an. _(Bild: Pyramide, Maße r = ?)_
+  - ☐ r = 2401 cm
+  - ☑ r = 7 cm
+  - ☐ r = 24,5 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt 452 cm². / Sie wird in zwei Halbkugeln geschnitten. / Ergänze den Satz. / Die Wölbung einer Halbkugel ist ▢ cm² groß. _(Bild: Pyramide)_ Lösung: w = **226**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Ball wird ganz mit Stoff bezogen. / Berechne, wie viel Stoff nötig ist. / O = 4 · π · r² / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 15 cm)_ Lösung: **2827,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 706,9 (kug-ein-kreis), 14137,2 (volumen-oberflaeche-verwechselt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Halbkugel im Bild ist aus Holz. / Gib an, aus welchen Flächen ihre Oberfläche besteht. _(Bild: Pyramide)_
+  - ☐ aus zwei Kreisflächen
+  - ☑ aus einer Wölbung und einer Kreisfläche
+  - ☐ nur aus einer Wölbung
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: r² = O : (4 · π). Danach ziehst du die Wurzel. *Beispiel:* O = 500 cm²: r² = 500 : (4 · π) ≈ 39,8. r ≈ 6,3 cm. *Lösungsschritt:* Rechne zuerst r² aus. Drücke dann die Wurzeltaste.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt O = 560 cm². / Berechne den Radius in zwei Schritten. / Runde auf eine Stelle nach dem Komma. / r² = 560 : (4 · π) ≈ ▢ / r ≈ ▢ cm Lösung: q = **44,6**, r = **6,7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt O = 1280 cm². / Berechne den Radius. / Nutze r = √(O : (4 · π)). / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = ?)_ Lösung: **10,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 20,2 (kug-ein-kreis), 101,9 (kreis-wurzel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt O = 2100 cm². / Berechne den Durchmesser. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = ?)_ Lösung: **25,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 12,9 (radius-durchmesser), 334,2 (kreis-wurzel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Schüssel hat die Form einer Halbkugel. / Ihr Durchmesser ist 30 cm. / Berechne die Wölbung außen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 30 cm)_ Lösung: **1413,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 5654,9 (radius-durchmesser), 2120,6 (kug-halbkugel-kreis).
+- `05` AFB II · _Argumentieren_ · Eine Kugel hat O = 113,1 cm². / Daraus folgt r² ≈ 9. / Mara rechnet: r = 9 : 2 = 4,5 cm / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 3 cm.
+  - ☐ Stimmt nicht. / Richtig ist 2,1 cm.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kugel soll den 4-fachen Oberflächeninhalt bekommen. / Entscheide, wie sich der Radius ändern muss.
+  - ☐ Der Radius wird 16-mal so groß.
+  - ☑ Der Radius wird verdoppelt.
+  - ☐ Der Radius wird 4-mal so groß.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: r = √(O : (4 · π)). Bei der massiven Halbkugel ist O = 3 · π · r². Kosten sind Fläche mal Preis je Flächeneinheit. *Lösungsschritt:* Schreibe die passende Formel auf und setze ein. Stelle nach r² um und ziehe zum Schluss die Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt O = 1350 cm². / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **10,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 20,7 (kug-ein-kreis), 107,4 (kreis-wurzel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine massive Halbkugel hat den Oberflächeninhalt 450 cm² (Wölbung und Kreisfläche). / Berechne den Radius und das Volumen. Skizziere die Halbkugel. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ cm / V ≈ ▢ cm³ Lösung: r = **6,9**, V = **691**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat den Oberflächeninhalt O = 1050 cm². / Berechne ihr Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **3199,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 9,1 (sach-schritt-vergessen), 2443582 (kreis-wurzel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein kugelförmiger Gastank hat den Durchmesser 6 m. Er bekommt einen neuen Schutzanstrich für 22 € je Quadratmeter. / Berechne die Kosten. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **2488,1 €** (bis 0.1 € daneben gilt als richtig). Typische Fehler: 9952,6 (radius-durchmesser), 113,1 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Kugel auf einer Kirchturmspitze hat den Durchmesser 60 cm. Sie wird mit Blattgold belegt. / Berechne die Fläche in Quadratmetern. / Runde auf eine Stelle nach dem Komma. Lösung: **1,1 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 4,5 (radius-durchmesser), 113,1 (umrechnungszahl).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kugel hat das Volumen V = 1210 cm³. / Berechne ihren Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **549,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 6,6 (sach-schritt-vergessen), 3630 (kug-wurzel-falsch).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei gleichem Volumen hat die Kugel die kleinste Oberfläche aller Körper. Rechne über das Volumen zum Radius und von dort zur Oberfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Würfel aus Knete (a = 10 cm) wird zu einer Kugel geformt. / Berechne den Radius der Kugel und um wie viel Prozent die Oberfläche dabei kleiner wird. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwert: r ≈ ▢ cm / Die Oberfläche wird um ≈ ▢ % kleiner. Lösung: r = **6,2**, p = **19,4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel hat außen den Oberflächeninhalt 640 cm². Ihre Wand ist 1 cm dick. / Berechne das Volumen des Materials. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **554,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1522,5 (sach-schritt-vergessen), 640 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für den Anstrich eines kugelförmigen Wasserturms stehen 800 € bereit. Ein Quadratmeter kostet 8 €. / Berechne den größten Durchmesser, den die Kugel haben darf. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **5,6 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 2,8 (radius-durchmesser), 45,1 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Würfel (a = 10 cm) und eine Kugel haben das gleiche Volumen. / Entscheide und begründe, welcher Körper die kleinere Oberfläche hat.
+  - ☑ Die Kugel: Sie hat etwa 483,6 cm², der Würfel 600 cm².
+  - ☐ Beide gleich, denn gleiches Volumen heißt gleiche Oberfläche.
+  - ☐ Die Kugel: Sie hat 4 · π · 5² cm².
+  - ☐ Der Würfel, denn er hat nur ebene Flächen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine massive Halbkugel hat den Oberflächeninhalt 460 cm². Sie wird in eine Kiste in Quaderform gelegt, in die sie genau passt. / Berechne das Volumen der Kiste. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **1363,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 2727,8 (sach-schritt-vergessen), 2505,7 (kug-halbkugel-kreis).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen. / Kreuze alle richtigen Aussagen an.
+  - ☑ Bei gleichem Volumen hat eine Kugel eine kleinere Oberfläche als ein Würfel.
+  - ☐ Halber Oberflächeninhalt heißt halber Radius.
+  - ☑ Aus dem Oberflächeninhalt findet man den Radius mit der Quadratwurzel.
+  - ☐ Zwei Halbkugeln haben zusammen die gleiche Oberfläche wie die ganze Kugel.
+
+## 10.3.7-T1: Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen, auch mit Hohlräumen.
+
+Grundlage, die F übt: Einen Körper aus Zylinder und Kegel in zwei Teilkörper zerlegen und die gegebenen Volumen addieren
+
+Baut auf: 10.3.4-V1 (Ich kann das Volumen eines Kegels berechnen.), 10.3.5-U1 (Ich kann das Volumen einer Kugel und einer Halbkugel berechnen.), 9.7.6-K1 (Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den zusammengesetzten Körper in Teilkörper. Rechne jedes Volumen einzeln und zähle zusammen. *Beispiel:* Zylinder 50 cm³ und Kegel 12 cm³: V = 50 + 12 = 62 cm³. *Lösungsschritt:* Fahre mit dem Finger die Grenze zwischen den Teilkörpern nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Zylinder und einem Kegel. / Der Zylinder hat V ≈ 75,4 cm³. / Der Kegel hat V ≈ 20,9 cm³. / Berechne das Volumen des ganzen Körpers. / V ≈ ▢ cm³ _(Bild: Körper aus Zylinder, Pyramide, Maße r = 2 cm, 6 cm, 5 cm)_ Lösung: V = **96,3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper ist aus zwei Teilkörpern zusammengesetzt. / Gib die beiden Teilkörper an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ Zylinder und Pyramide
+  - ☑ Zylinder und Kegel
+  - ☐ Quader und Kegel
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Zylinders unten. / V = π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 3 cm, 5 cm, 4 cm)_ Lösung: **141,4 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 254,5 (sach-frage-verfehlt), 47,1 (zyl-r-nicht-quadriert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen des Kegels oben. / V = π · r² · h_K : 3 / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 3 cm, 7 cm, 6 cm)_ Lösung: **56,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 169,6 (keg-drittel-vergessen), 122,5 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Körper besteht aus einem Zylinder und einer Halbkugel. / Kreuze diesen Körper an.
+  - ☐ A _(Bild: Körper aus Pyramide, Pyramide)_
+  - ☐ B _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ C _(Bild: Körper aus Zylinder, Pyramide)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel sitzt als Dach auf einem Zylinder. / Gib an, wie du das Volumen des ganzen Körpers bekommst. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ Ich zähle beide Volumen zusammen.
+  - ☐ Ich ziehe das Volumen des Kegels ab.
+  - ☐ Ich nehme beide Volumen miteinander mal.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jeden Teilkörper einzeln und addiere. Eine Halbkugel hat das halbe Volumen der Kugel: V = 2⁄3 · π · r³. *Beispiel:* Zylinder r = 2 cm, h_K = 5 cm mit Kegel h_K = 3 cm: V = π · 2² · 5 + 1⁄3 · π · 2² · 3 ≈ 75,4 cm³. *Lösungsschritt:* Schreibe zu jedem Teilkörper eine eigene Zeile. Zähle erst am Ende zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Eistüte besteht aus einem Kegel und einer Halbkugel. / Berechne das Volumen des ganzen Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Pyramide, Maße r = 2 cm, 8 cm)_ Lösung: **50,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 67 (kug-halbkugel-kreis), 117,3 (keg-drittel-vergessen), 33,5 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Berechne das Volumen des Silos. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 2 m, 8 m)_ Lösung: **117,3 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 134 (kug-halbkugel-kreis), 100,5 (sach-schritt-vergessen), 125,7 (formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einem Kegel. / Berechne das Volumen des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 m, 8 m, 7 m)_ Lösung: **519,4 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 754 (keg-drittel-vergessen), 402,1 (sach-schritt-vergessen), 251,3 (formel-verwechselt).
+- `04` AFB I · _Argumentieren_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Noah rechnet: V = π · 3² · 8 + 4⁄3 · π · 3³ ≈ 339,3 m³ / Beurteile die Rechnung. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 3 m, 8 m)_
+  - ☐ Stimmt nicht. / Richtig ist 226,2 m³.
+  - ☑ Stimmt nicht. / Richtig ist 282,7 m³.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus zwei Zylindern. / Berechne sein Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Zylinder, Maße r = 4 cm, 4 cm, r = 2 cm, 8 cm)_ Lösung: **301,6 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 603,2 (formel-verwechselt), 100,5 (hohlraum-addiert), 201,1 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Gib die passende Rechnung für das Volumen an. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 m, 6 m)_
+  - ☐ π · 4² · 6 + 2 · π · 4²
+  - ☐ π · 4² · 6 + 4⁄3 · π · 4³
+  - ☑ π · 4² · 6 + 2⁄3 · π · 4³
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile addierst du, Hohlräume ziehst du ab. Schreibe zuerst auf, aus welchen Teilkörpern der Körper besteht und welche fehlen. *Lösungsschritt:* Skizziere die Teilkörper einzeln nebeneinander. Markiere Hohlräume farbig, damit du sie abziehst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch einen Würfel wird von oben nach unten ein zylinderförmiges Loch gebohrt. / Berechne das Volumen des Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Bohrung, Maße 8 cm, r = 1,5 cm)_ Lösung: **455,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 568,5 (hohlraum-addiert), 285,8 (radius-durchmesser), 512 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel hat außen den Radius 10 cm. Ihre Wand ist 1 cm dick. / Berechne das Volumen des Materials. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **1135,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 4,2 (formel-verwechselt), 4188,8 (sach-schritt-vergessen), 7242,4 (hohlraum-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder wird ein Kegel mit gleicher Grundfläche und gleicher Höhe ausgefräst. / Berechne das Volumen des Restkörpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße r = 5 cm, 9 cm)_ Lösung: **471,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 235,6 (sach-frage-verfehlt), 942,5 (hohlraum-addiert), 706,9 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Tank besteht aus einem Zylinder und zwei Halbkugeln. / Berechne das Volumen des Tanks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Zylinder, Pyramide, Maße r = 4 m, 7 m)_ Lösung: **619,9 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 485,9 (sach-schritt-vergessen), 888 (kug-halbkugel-kreis), 754 (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Spielfigur aus Holz besteht aus einem Zylinder und einem Kegel. Das Holz hat die Dichte 0,8 g pro cm³. / Berechne die Masse der Figur in Gramm. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 2 cm, 8 cm, 5 cm)_ Lösung: **97,2 g** (bis 0.1 g daneben gilt als richtig). Typische Fehler: 121,5 (dichte-vergessen), 151,8 (trig-falsch-umgestellt), 130,7 (keg-drittel-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Futtersilo besteht aus einem Zylinder mit r = 3 m und einem Kegel als Auslauf darunter. Der Kegel ist 3 m hoch, das ganze Silo fasst 283 m³. / Berechne die Höhe des Zylinders. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **9 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 10 (sach-schritt-vergessen), 7 (keg-drittel-vergessen), 12 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Drehkörper entsteht, wenn sich eine Fläche um eine Achse dreht: Ein Rechteck ergibt einen Zylinder, ein rechtwinkliges Dreieck einen Kegel. Skizziere den Achsenschnitt und lies die Maße der Teilkörper ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Dreieck mit den Katheten 3 cm und 4 cm dreht sich um seine Hypotenuse. Es entsteht ein Doppelkegel. / Berechne das Volumen dieses Drehkörpers. Der gemeinsame Radius ist die Höhe des Dreiecks auf der Hypotenuse. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **30,2 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 37,7 (sach-frage-verfehlt), 88 (formel-verwechselt), 90,5 (keg-drittel-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einen Kegel mit r = 6 cm und h_K = 7 cm ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen. / Berechne das Volumen zwischen Kegel und Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **95,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 179,9 (radius-durchmesser), 168 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechtwinkliges Trapez hat die parallelen Seiten a = 9 cm und c = 3 cm und die Höhe 3 cm. Es dreht sich um die Seite a. / Berechne das Volumen des Drehkörpers. Er besteht aus einem Zylinder und einem Kegel. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **141,4 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 254,5 (keg-drittel-vergessen), 169,6 (sach-schritt-vergessen), 282,7 (formel-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Kugel mit r = 3 cm passt genau in eine zylinderförmige Dose: Sie berührt Boden, Deckel und Mantel. / Berechne das Volumen der Luft, die in der Dose bleibt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **56,5 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 113,1 (sach-frage-verfehlt), 169,6 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Holzwürfel mit der Kante 8 cm wird der größtmögliche Zylinder gedreht. / Berechne, wie viel Prozent des Holzes als Abfall anfallen. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **21,5 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 78,5 (sach-frage-verfehlt), 109,9 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ein Kegel, eine Halbkugel und ein Zylinder haben denselben Radius r. Kegel und Zylinder haben die Körperhöhe r. / Begründe, in welchem Verhältnis die drei Volumen stehen.
+  - ☑ 1 : 2 : 3, denn die Volumen sind 1⁄3 · π · r³, 2⁄3 · π · r³ und π · r³.
+  - ☐ 1 : 2 : 4, denn die Halbkugel ist doppelt und der Zylinder viermal so groß.
+  - ☐ 1 : 4 : 3, denn die Kugel hat 4⁄3 · π · r³.
+  - ☐ 1 : 1 : 3, denn Kegel und Halbkugel haben beide ein Drittel.
+
+## 10.3.7-T2: Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen und auf Klebeflächen achten.
+
+Grundlage, die F übt: An einem Körper aus zwei Teilen die Flächen zeigen, die außen liegen
+
+Baut auf: 10.3.7-T1 (Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen, auch mit Hohlräumen.), 10.3.3-K2 (Ich kann das Netz eines Kegels erkennen und seinen Mantel und Oberflächeninhalt berechnen, auch rückwärts.), 10.3.6-O1 (Ich kann den Oberflächeninhalt einer Kugel und einer Halbkugel berechnen.), 9.7.6-K2 (Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zur Oberfläche gehört nur, was außen liegt. Wo zwei Teilkörper aneinanderstoßen, sieht man die Flächen nicht mehr. *Beispiel:* Zylinder mit Kegel als Dach: außen liegen der Boden, der Mantel des Zylinders und der Mantel des Kegels. *Lösungsschritt:* Stell dir vor, du malst den Körper an. Alles, was Farbe bekommt, gehört zur Oberfläche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kegel steht fest auf dem Zylinder. / Eine Fläche des Kegels liegt nicht mehr außen. / Gib diese Fläche an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ die Grundfläche des Kegels
+  - ☐ der Mantel des Kegels
+  - ☐ der Mantel des Zylinders
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Zylinder und einem Kegel. / Gib an, aus wie vielen Flächen seine Oberfläche besteht. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ aus 3 Flächen
+  - ☐ aus 4 Flächen
+  - ☐ aus 5 Flächen
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Boden ist 28,3 cm² groß. / Der Mantel des Zylinders ist 94,2 cm² groß. / Der Mantel des Kegels ist 47,1 cm² groß. / Berechne den Oberflächeninhalt des Körpers. / O ≈ ▢ cm² _(Bild: Körper aus Zylinder, Pyramide)_ Lösung: O = **169,6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Zylinder und einer Halbkugel. / Manche Flächen liegen außen. / Gib genau diese Flächen an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ Boden, Deckel, Mantel und Wölbung
+  - ☐ nur Mantel und Wölbung
+  - ☑ Boden, Mantel und Wölbung
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel des Zylinders unten. / M = 2 · π · r · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 cm, 6 cm, 6 cm)_ Lösung: **150,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 301,6 (sach-frage-verfehlt), 75,4 (formel-verwechselt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel des Kegels oben. / M = π · r · s / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 5 cm, 6 cm, s = 13 cm)_ Lösung: **204,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 94,2 (sach-frage-verfehlt), 408,4 (keg-mantel-zwei-pi), 282,7 (klebeflaeche-mitgezaehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe alle Flächen auf, die außen liegen, und addiere sie. Die Klebefläche zwischen zwei Teilkörpern zählt nicht. *Beispiel:* Silo r = 2 m, h_K = 5 m: O = π · 2² + 2 · π · 2 · 5 + 2 · π · 2² ≈ 100,5 m². *Lösungsschritt:* Hake im Bild jede Fläche ab, die du schon gerechnet hast.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Berechne den Oberflächeninhalt mit Boden. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 2 m, 7 m)_ Lösung: **125,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 138,2 (klebeflaeche-mitgezaehlt), 113,1 (prisma-grundflaeche-vergessen), 150,8 (kug-halbkugel-kreis).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Eistüte besteht aus einem Kegel und einer Halbkugel. / Berechne den Oberflächeninhalt des ganzen Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Pyramide, Maße r = 6 cm, s = 10 cm)_ Lösung: **414,7 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 527,8 (klebeflaeche-mitgezaehlt), 377 (keg-hoehe-mantellinie), 640,9 (kug-halbkugel-kreis).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einem Kegel. / Berechne den Oberflächeninhalt mit Boden. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 6 m, 4 m, s = 10 m)_ Lösung: **452,4 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 678,6 (klebeflaeche-mitgezaehlt), 339,3 (prisma-grundflaeche-vergessen), 414,7 (keg-hoehe-mantellinie).
+- `04` AFB I · _Argumentieren_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Finn zählt Boden, Deckel, Mantel und Wölbung zusammen. / Finn erhält O ≈ 452,4 m². / Beurteile die Rechnung. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 m, 10 m)_
+  - ☑ Stimmt nicht. / Richtig ist 402,1 m².
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 351,9 m².
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel wird auf einen Zylinder geklebt. / Gib die Klebefläche an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ der Mantel des Kegels
+  - ☐ der Boden des Zylinders
+  - ☑ der Kreis zwischen Zylinder und Kegel
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Silo wird außen gestrichen: die Wand und das Dach. / Der Boden wird nicht gestrichen. / Berechne die gestrichene Fläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 3 m, 5 m)_ Lösung: **150,8 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 179,1 (sach-frage-verfehlt), 207,3 (kug-halbkugel-kreis), 94,2 (sach-schritt-vergessen).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zur Oberfläche gehört alles, was man außen oder in einem Hohlraum berühren kann. Klebeflächen zählen nicht, die Wand einer Bohrung kommt dazu. *Lösungsschritt:* Liste alle Flächen auf: außen, innen, oben, unten. Streiche die Flächen, die durch Kleben oder Bohren verschwinden.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Durch einen Würfel wird von oben nach unten ein zylinderförmiges Loch gebohrt. / Berechne den Oberflächeninhalt des Körpers. Die Wand der Bohrung gehört dazu. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Bohrung, Maße 6 cm, r = 2 cm)_ Lösung: **266,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 190,9 (sach-schritt-vergessen), 291,4 (hohlraum-addiert), 140,6 (hohlraum-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Turm besteht aus einem Zylinder (r = 5 m, h_K = 9 m) und einem Kegel als Dach, der 12 m hoch ist. / Skizziere den Turm. Berechne die Mantellinie des Dachs und den Oberflächeninhalt des Turms ohne Boden. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: s = ▢ m, O ≈ ▢ m² Lösung: s = **13**, O = **486,9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder wird ein Kegel mit gleicher Grundfläche und gleicher Höhe ausgefräst. / Berechne den Oberflächeninhalt des Restkörpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße r = 8 cm, 15 cm)_ Lösung: **1382,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 1583,4 (klebeflaeche-mitgezaehlt), 728,8 (hohlraum-addiert), 1332 (keg-hoehe-mantellinie).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Tank besteht aus einem Zylinder und zwei Halbkugeln. / Berechne seinen Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Zylinder, Pyramide, Maße r = 4 m, 10 m)_ Lösung: **452,4 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 552,9 (klebeflaeche-mitgezaehlt), 351,9 (sach-schritt-vergessen), 653,5 (kug-halbkugel-kreis).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Hohlkugel mit dem Außenradius 5 cm und der Wandstärke 2 cm wird halbiert. Es entsteht eine Schale. / Berechne den gesamten Oberflächeninhalt der Schale: außen, innen und der Rand. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **263,9 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 213,6 (sach-schritt-vergessen), 235,6 (hohlraum-addiert), 427,3 (kug-halbkugel-kreis).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei Kegel sind an ihren Grundflächen zu einem Doppelkegel zusammengesetzt. / Berechne seinen Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Pyramide, Maße r = 3 cm, 4 cm, 10 cm)_ Lösung: **145,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 202,1 (klebeflaeche-mitgezaehlt), 131,9 (keg-hoehe-mantellinie), 134,9 (formel-verwechselt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Skizziere den Achsenschnitt des Körpers. Jede Linie des Schnitts erzeugt beim Drehen eine Fläche: eine waagrechte einen Kreis oder Kreisring, eine senkrechte einen Zylindermantel, eine schräge einen Kegelmantel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein rechtwinkliges Dreieck mit den Katheten 8 cm und 15 cm dreht sich um seine Hypotenuse. / Skizziere den Drehkörper (Doppelkegel). Berechne seinen Radius, seinen Oberflächeninhalt und sein Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: r ≈ ▢ cm, O ≈ ▢ cm², V ≈ ▢ cm³ Lösung: r = **7,1**, O = **510**, V = **887**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Zylinder wird von oben eine Halbkugel mit dem Radius des Zylinders ausgefräst. / Berechne den Oberflächeninhalt des Restkörpers. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, ausgefräste Pyramide, Maße r = 2 cm, 4 cm)_ Lösung: **88 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 100,5 (klebeflaeche-mitgezaehlt), 50,3 (hohlraum-addiert), 113,1 (kug-halbkugel-kreis).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf einem Würfel mit der Kante 10 cm sitzt eine Halbkugel, die genau auf die Deckfläche passt (r = 5 cm). / Berechne den Oberflächeninhalt des Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **678,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 757,1 (klebeflaeche-mitgezaehlt), 835,6 (klebeflaeche-mitgezaehlt), 657,1 (formel-verwechselt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel mit r = 12 cm und h_K = 5 cm wird auf halber Höhe parallel zur Grundfläche durchgeschnitten. Die Spitze wird entfernt. / Berechne den Oberflächeninhalt des Körpers, der übrig bleibt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **933,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 820 (sach-schritt-vergessen), 810,5 (formel-verwechselt), 706,9 (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Silo besteht aus einem Zylinder mit r = 3 m und einer Halbkugel als Dach. Wand und Dach sind zusammen 245 m² groß. / Berechne die Höhe des Zylinders. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **10 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 13 (sach-schritt-vergessen), 8,5 (sach-frage-verfehlt), 7 (kug-halbkugel-kreis).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über zusammengesetzte Körper. / Kreuze alle richtigen Aussagen an.
+  - ☑ Bohrt man ein Loch ganz durch einen Würfel, dann kann die Oberfläche größer werden.
+  - ☐ Beim Zusammenkleben geht die Klebefläche genau einmal verloren.
+  - ☑ Beim Zusammenkleben bleibt das Volumen die Summe der Teilvolumen.
+  - ☑ Klebt man zwei Körper zusammen, dann ist die Oberfläche kleiner als die Summe der beiden Oberflächen.
+
+## 10.3.8-P1: Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie.
+
+Grundlage, die F übt: Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen
+
+Baut auf: 10.3.7-T2 (Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen und auf Klebeflächen achten.), 10.3.2-Y2 (Ich kann in Pyramiden Winkel und fehlende Strecken berechnen und rückwärts rechnen.), 10.1.5-K2 (Ich kann in Prismen und zusammengesetzten Körpern Strecken, Winkel und Schnittflächen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst, welcher Körper es ist und was gesucht ist. Nimm dann die Formel aus dem Auftrag und setze die Zahlen aus dem Bild ein. *Beispiel:* Kegel r = 3 cm, h_K = 4 cm: V = π · 3² · 4 : 3 ≈ 37,7 cm³. *Lösungsschritt:* Schreibe die Formel ab und ersetze jeden Buchstaben durch seine Zahl. Tippe dann alles in einem Zug ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Eistüte hat die Form eines Kegels. / Berechne ihr Volumen. / V = π · r² · h_K : 3 / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 3 cm, h_K = 4 cm)_ Lösung: **37,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 113,1 (keg-drittel-vergessen), 12,6 (zyl-r-nicht-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Kugel. / V = 4 : 3 · π · r³ / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 6 cm)_ Lösung: **904,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 150,8 (kug-hochzahl), 678,6 (kug-vier-drittel).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Mantellinie s des Kegels. / s² = 4² + 3² = ▢ / s = ▢ cm _(Bild: Pyramide, Maße s = ?, r = 4 cm, h_K = 3 cm)_ Lösung: q = **25**, s = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Dose hat die Form eines Zylinders. / Berechne ihr Volumen. / V = π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 3 cm, h_K = 10 cm)_ Lösung: **282,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 94,2 (zyl-r-nicht-quadriert), 188,5 (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne das Volumen der Pyramide. / V = 16 · 16 · 15 : 3 = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_K = 15 cm)_ Lösung: V = **1280**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kegel. / Kreuze die Formel für sein Volumen an. _(Bild: Pyramide)_
+  - ☐ V = π · r² · h_K
+  - ☑ V = π · r² · h_K : 3
+  - ☐ V = 4 : 3 · π · r³
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Skizziere den Körper, trage Gegeben und Gesucht ein und suche die Formel auf dem Merkzettel. Achte darauf, ob der Radius oder der Durchmesser gegeben ist. *Beispiel:* Kegel r = 3 cm, s = 5 cm: O = π · 3² + π · 3 · 5 ≈ 75,4 cm². *Lösungsschritt:* Unterstreiche im Text alle Zahlen. Schreibe zu jeder Zahl den passenden Buchstaben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 5 cm, r = 4 cm)_ Lösung: **113,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 62,8 (sach-schritt-vergessen), 88 (keg-hoehe-mantellinie), 175,9 (keg-mantel-zwei-pi).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball hat den Durchmesser d = 8 cm. / Berechne seinen Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 8 cm)_ Lösung: **201,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 804,2 (radius-durchmesser), 50,3 (kug-ein-kreis), 268,1 (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sandhaufen hat die Form eines Kegels. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 6 m, h_K = 1,8 m)_ Lösung: **17 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 67,9 (radius-durchmesser), 50,9 (keg-drittel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne zuerst die Seitenhöhe h_s. / Berechne dann den Oberflächeninhalt. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 16 cm, h_K = 15 cm)_ Lösung: **800 cm²**. Typische Fehler: 736 (pyr-koerperhoehe-im-mantel), 544 (prisma-grundflaeche-vergessen), 1344 (pyr-dreieck-ganz).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fußball hat ungefähr den Durchmesser 22 cm. / Schätze sein Volumen ohne Taschenrechner. / Gib den passenden Wert an.
+  - ☐ etwa 56 Liter
+  - ☐ etwa 0,56 Liter
+  - ☑ etwa 5,6 Liter
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 2 cm und V = 29 cm³. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **6,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 2,3 (keg-drittel-vergessen), 13,8 (zyl-r-nicht-quadriert).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfungsaufgaben haben mehrere Teile, die aufeinander aufbauen. Rechne mit dem genauen Zwischenergebnis weiter und runde erst am Ende. *Lösungsschritt:* Skizziere, trage Gegeben und Gesucht ein und markiere rechtwinklige Teildreiecke. Prüfe jedes Zwischenergebnis mit dem Kontrollwert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Tipi hat die Form eines Kegels. Sein Durchmesser am Boden ist 8 m, die Mantellinie ist 8,5 m lang. / Skizziere das Tipi mit dem Teildreieck. Berechne die Körperhöhe, das Volumen und den Stoff für den Mantel. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K = ▢ m, V ≈ ▢ m³, M ≈ ▢ m² Lösung: h = **7,5**, V = **125,7**, M = **106,8**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Kegel und einer Halbkugel. / Berechne die Mantellinie des Kegels, den Oberflächeninhalt und das Volumen des ganzen Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) s = ▢ cm / b) O ≈ ▢ cm² / c) V ≈ ▢ cm³ _(Bild: Körper aus Pyramide, Pyramide, Maße r = 3 cm, 4 cm)_ Lösung: s = **5**, O = **103,7**, V = **94,2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wachskugel mit r = 6 cm wird eingeschmolzen. Aus dem Wachs wird ein Kegel mit demselben Radius gegossen. / Berechne das Volumen der Kugel und die Körperhöhe des Kegels. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) V ≈ ▢ cm³ / b) h_K = ▢ cm Lösung: V = **904,8**, h = **24**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 7 cm und h_K = 12 cm. / Berechne die Seitenhöhe, den Oberflächeninhalt und den Neigungswinkel der Seitenflächen gegen die Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) h_s ≈ ▢ cm / b) O ≈ ▢ cm² / c) α ≈ ▢° _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 7 cm, h_K = 12 cm)_ Lösung: hs = **12,5**, O = **224**, w = **73,7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel aus Gold hat den Durchmesser 5 cm. Gold hat die Dichte 19,3 g pro cm³. / Berechne das Volumen und die Masse der Kugel. Berechne auch den Radius einer Goldkugel mit der doppelten Masse. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) V ≈ ▢ cm³ / b) m ≈ ▢ g / c) r ≈ ▢ cm Lösung: V = **65,4**, m = **1263,2**, r = **3,1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ordne jedem Körper die Formel für sein Volumen zu. Lösung: Zylinder → π · r² · h_K, Kegel → 1⁄3 · π · r² · h_K, Kugel → 4⁄3 · π · r³, Pyramide → 1⁄3 · G · h_K
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Aufgabe in Schritte: Welche Strecke brauche ich zuerst? In welchem Teildreieck steckt sie? Schreibe jeden Schritt mit Formel, Einsetzen und Ergebnis auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bei einem Kegel mit r = 9 cm sind die Mantellinien um 70° gegen die Grundfläche geneigt. In den Kegel ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen. / Skizziere den Körper. Berechne die Körperhöhe, die Grundkante der Pyramide und den Oberflächeninhalt der Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, a ≈ ▢ cm, O ≈ ▢ cm² Lösung: h = **24,7**, a = **12,7**, O = **812**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Burgturm besteht aus einem Zylinder (r = 6 m, h_K = 10 m) und einem Kegel als Dach. Die Mantellinien des Dachs sind um 50° gegen die Waagrechte geneigt. / Berechne die Höhe des Dachs, seine Mantellinie, die Dachfläche und das Volumen des ganzen Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) Höhe des Dachs ≈ ▢ m / b) s ≈ ▢ m / c) Dachfläche ≈ ▢ m² / d) V ≈ ▢ m³ Lösung: d = **7,2**, s = **9,3**, M = **175,9**, V = **1400,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt mit dem Radius 12 cm und dem Mittelpunktswinkel 120° wird ein Kegel gebogen. / Berechne den Radius, die Körperhöhe und das Volumen des Kegels. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) r = ▢ cm / b) h_K ≈ ▢ cm / c) V ≈ ▢ cm³ Lösung: r = **4**, h = **11,3**, V = **189,6**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Erde ist fast eine Kugel mit dem Umfang 40 000 km. Etwa 29 % ihrer Oberfläche sind Land. / Berechne den Radius der Erde, ihren Oberflächeninhalt und die Fläche, die mit Land bedeckt ist. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) r ≈ ▢ km / b) O ≈ ▢ Millionen km² / c) Land ≈ ▢ Millionen km² Lösung: r = **6366,2**, O = **509,3**, W = **147,7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugelstoßkugel aus Eisen hat die Masse 5 kg. Eisen hat die Dichte 7,85 g pro cm³. / Berechne den Durchmesser der Kugel in cm. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **10,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 5,3 (radius-durchmesser), 24,7 (kug-wurzel-falsch), 1,1 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · In der Prüfung steht: Ein Zylinder und ein Kegel haben denselben Radius und dasselbe Volumen. / Begründe, wie sich ihre Körperhöhen verhalten.
+  - ☑ Der Kegel ist dreimal so hoch, denn er hat nur ein Drittel von G · h_K.
+  - ☐ Beide sind gleich hoch, denn Radius und Volumen sind gleich.
+  - ☐ Der Kegel ist doppelt so hoch, denn er läuft spitz zu.
+  - ☐ Der Zylinder ist dreimal so hoch, denn sein Volumen ist dreimal so groß.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -2322,18 +3472,24 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pot-bruch-exponent` | Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5). | Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2. | Du liest einen Bruch als Exponent jetzt als Wurzel. |
 | `pot-wurzel-vertauscht` | Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³). | Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x². | Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent. |
 | `pot-summe` | Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²). | Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24. | Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an. |
+| `keg-hoehe-mantellinie` | Verwechselt beim Kegel die Körperhöhe h_K und die Mantellinie s (rechnet das Volumen mit s oder den Mantel mit h_K). | Die Körperhöhe steht senkrecht auf der Grundfläche, die Mantellinie liegt schräg auf dem Mantel. V braucht h_K, M braucht s. | Du nimmst jetzt h_K für das Volumen und s für den Mantel. |
+| `keg-drittel-vergessen` | Rechnet beim Volumen des Kegels π · r² · h_K wie beim Zylinder und teilt nicht durch 3. | Dreimal der Kegel füllt den Zylinder mit gleichem Radius und gleicher Körperhöhe. V = 1⁄3 · π · r² · h_K. | Du teilst beim Volumen des Kegels jetzt durch 3. |
+| `keg-mantel-zwei-pi` | Rechnet den Mantel des Kegels mit 2 · π · r · s wie beim Zylinder. | Der Mantel des Kegels ist ein Kreisausschnitt, kein Rechteck: M = π · r · s. | Du rechnest den Mantel des Kegels jetzt mit π · r · s. |
+| `keg-netz-winkel` | Rechnet den Mittelpunktswinkel des Mantels verkehrt (360° · s : r) oder hält den Mantel für einen Halbkreis. | Der Bogen des Mantels ist so lang wie der Umfang des Grundkreises: α = 360° · r : s. | Du rechnest den Winkel im Netz jetzt mit r geteilt durch s. |
+| `keg-oeffnung-halb` | Gibt als Öffnungswinkel nur den halben Winkel an der Spitze an (den Winkel im rechtwinkligen Teildreieck). | Das Teildreieck aus r, h_K und s hat an der Spitze den halben Öffnungswinkel. Verdopple ihn. | Du verdoppelst jetzt den halben Winkel an der Spitze. |
+| `kug-hochzahl` | Vertauscht bei der Kugel die Hochzahlen: rechnet das Volumen mit r² oder den Oberflächeninhalt mit r³. | Ein Volumen hat drei Längen als Faktoren (r³), eine Fläche zwei (r²). V = 4⁄3 · π · r³, O = 4 · π · r². | Du nimmst jetzt r³ für das Volumen und r² für die Oberfläche. |
+| `kug-vier-drittel` | Lässt beim Volumen der Kugel den Faktor 4⁄3 weg oder rechnet mit 3⁄4 oder 4. | V = 4⁄3 · π · r³. Tippe 4 : 3 · π · r³ in den Taschenrechner. | Du rechnest das Volumen der Kugel jetzt mit 4⁄3. |
+| `kug-wurzel-falsch` | Zieht beim Rückwärtsrechnen die falsche Wurzel (√ statt ∛ beim Volumen) oder vergisst die Wurzel. | Steht r³ da, brauchst du die dritte Wurzel. Steht r² da, die Quadratwurzel. | Du ziehst bei r³ jetzt die dritte Wurzel. |
+| `kug-halbkugel-kreis` | Vergisst bei der Oberfläche der Halbkugel die ebene Kreisfläche oder zählt sie mit, obwohl sie offen oder verklebt ist. | Die Wölbung der Halbkugel ist 2 · π · r². Die Kreisfläche π · r² kommt nur dazu, wenn sie außen liegt. | Du achtest bei der Halbkugel jetzt auf die Kreisfläche. |
+| `kug-ein-kreis` | Rechnet den Oberflächeninhalt der Kugel mit π · r² (ein Kreis) oder 2 · π · r². | Die Kugel hat eine Oberfläche so groß wie vier Kreise mit ihrem Radius: O = 4 · π · r². | Du rechnest die Oberfläche der Kugel jetzt mit 4 · π · r². |
+| `dichte-vergessen` | Gibt das Volumen als Masse an oder teilt durch die Dichte, statt malzunehmen. | Die Dichte sagt, wie viel Gramm ein Kubikzentimeter wiegt: Masse = Volumen · Dichte. | Du nimmst das Volumen jetzt mit der Dichte mal. |
+| `cav-schief-anders` | Meint, ein schiefer Körper habe ein anderes Volumen als der gerade Körper mit gleicher Grundfläche und gleicher Körperhöhe. | Verschiebe einen Stapel Münzen: Jede Schicht bleibt gleich groß. Gleiche Grundfläche und gleiche Höhe heißt gleiches Volumen (Satz von Cavalieri). | Du weißt jetzt: Schief gestapelt bleibt das Volumen gleich. |
+| `hohlraum-addiert` | Addiert den Hohlraum oder die Bohrung zum Volumen, statt sie abzuziehen (oder zieht bei der Oberfläche die Innenfläche ab). | Was herausgenommen wird, fehlt im Volumen: abziehen. Die Wand des Hohlraums kommt aber zur Oberfläche dazu. | Du ziehst den Hohlraum jetzt ab. |
+| `streckenzug-netz` | Überträgt einen Streckenzug auf dem Körper falsch ins Netz (falsche Fläche, falsche Richtung) oder rechnet die Luftlinie. | Geh den Weg Fläche für Fläche nach. Im Netz liegen die Seitenflächen nebeneinander, der Weg geht dort geradeaus weiter. | Du verfolgst den Streckenzug jetzt Fläche für Fläche im Netz. |
+| `prozent-vergleich-grundwert` | Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird). | „Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A. | Du teilst jetzt durch den Vergleichswert. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 10.3.1-L1 Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen. Baut auf: nur Grundschulstoff
-- 10.3.2-L1 Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen. Baut auf: nur Grundschulstoff
-- 10.3.3-L1 Ich kenne die geometrischen Besonderheiten des Kegels und kann dessen Oberflächeninhalt berechnen. Baut auf: nur Grundschulstoff
-- 10.3.4-L1 Ich kann das Volumen eines Kegels berechnen. Baut auf: nur Grundschulstoff
-- 10.3.X1-L1 Ich kann den Satz von Cavalieri formulieren und ihn anwenden. Baut auf: nur Grundschulstoff
-- 10.3.5-L1 Ich kann das Volumen einer Kugel berechnen. Baut auf: nur Grundschulstoff
-- 10.3.6-L1 Ich kann den Oberflächeninhalt einer Kugel berechnen. Baut auf: nur Grundschulstoff
-- 10.3.7-L1 Ich kann Berechnungen an zusammengesetzten Körpern durchführen. Baut auf: nur Grundschulstoff
-- 10.3.8-L1 Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. Baut auf: nur Grundschulstoff
 - 10.4.1-L1 Ich kann Jahreszinsen und Tageszinsen berechnen. Baut auf: nur Grundschulstoff
 - 10.4.2-L1 Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff
 - 10.4.3-L1 Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff

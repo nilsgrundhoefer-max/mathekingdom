@@ -5788,16 +5788,16 @@ Baut auf: 9.6.1-U1 (Ich kann den Umfang eines Kreises aus dem Radius oder dem Du
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel ist abgewickelt ein Rechteck. Es ist so lang wie der Umfang u = 2 · π · r und so breit wie die Körperhöhe h_K. O = 2 · G + M. *Beispiel:* r = 3 cm, h_K = 4 cm: u = 2 · 3,14 · 3 cm = 18,84 cm. M = 18,84 cm · 4 cm = 75,36 cm². *Lösungsschritt:* Rechne zuerst den Umfang des Kreises aus. Nimm ihn dann mit der Körperhöhe mal.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Es ist r = 1 cm und h_K = 5 cm. / Rechne mit π ≈ 3,14. / Länge des Rechtecks: u = 2 · 3,14 · 1 cm = ▢ cm / Mantel: M = u · 5 cm = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße h_K = 5 cm)_ Lösung: u = **6,28**, M = **31,4**
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Wie lang ist das Rechteck in der Mitte? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Es ist r = 1 cm und h_K = 5 cm. / Rechne mit π ≈ 3,14. / Länge des Rechtecks: u = 2 · 3,14 · 1 cm = ▢ cm / Mantel: M = u · 5 cm = ▢ cm² _(Bild: Netz eines Zylinders, Maße h_K = 5 cm)_ Lösung: u = **6,28**, M = **31,4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz eines Zylinders. / Wie lang ist das Rechteck in der Mitte? _(Bild: Netz auf Karopapier: 2 Kreise, ein Rechteck)_
   - ☐ So lang wie die Körperhöhe.
   - ☐ So lang wie der Durchmesser des Kreises.
   - ☑ So lang wie der Umfang des Kreises.
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Zylinders. / Rechne mit π ≈ 3,14. / Grundfläche: G = 3,14 · 2 cm · 2 cm = ▢ cm² / Mantel: M = 2 · 3,14 · 2 cm · 3 cm = ▢ cm² / O = 2 · G + M = ▢ cm² _(Bild: Zylinder, Maße r = 2 cm, h_K = 3 cm)_ Lösung: G = **12,56**, M = **37,68**, O = **62,8**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist das Netz eines Zylinders? / Kreuze es an.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen:  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 2 Kreise, ein Rechteck)_
+  - ☐ B _(Bild: Netz auf Karopapier: 2 Kreise, ein Rechteck)_
+  - ☐ C _(Bild: Netz auf Karopapier: ein Kreis, ein Rechteck)_
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Zylinder sind beide h_K = 2 cm hoch. / Im Bild siehst du Zylinder A. / Ergänze die Tabelle. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 1 cm, h_K = 2 cm)_ 
 
   | Zylinder | Radius | Umfang | Mantel |
@@ -5868,12 +5868,12 @@ Baut auf: 9.7.2-O1 (Ich kann das Netz eines Zylinders zeichnen und seinen Mantel
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Mantel ist Umfang mal Körperhöhe. Rückwärts: h_K = M : u. *Beispiel:* u = 12,56 cm, M = 50,24 cm²: h_K = 50,24 cm² : 12,56 cm = 4 cm. *Lösungsschritt:* Teile den Mantel durch den Umfang.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel eines Zylinders ist M = 94,2 cm² groß. / Der Umfang ist u = 31,4 cm. / Berechne die Körperhöhe. / h_K = 94,2 cm² : 31,4 cm = ▢ cm _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 31,4 cm)_ Lösung: h = **3**
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild siehst du das Netz eines Zylinders. / Das Rechteck ist 12,56 cm lang. / Wie lang ist der Durchmesser der Kreise? / Rechne mit π ≈ 3,14. / d = 12,56 cm : 3,14 = ▢ cm / r = ▢ cm _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 12,6 cm)_ Lösung: d = **4**, r = **2**
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel eines Zylinders ist M = 94,2 cm² groß. / Der Umfang ist u = 31,4 cm. / Berechne die Körperhöhe. / h_K = 94,2 cm² : 31,4 cm = ▢ cm _(Bild: Netz eines Zylinders, Maße 31,4 cm)_ Lösung: h = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild siehst du das Netz eines Zylinders. / Das Rechteck ist 12,56 cm lang. / Wie lang ist der Durchmesser der Kreise? / Rechne mit π ≈ 3,14. / d = 12,56 cm : 3,14 = ▢ cm / r = ▢ cm _(Bild: Netz eines Zylinders, Maße 12,6 cm)_ Lösung: d = **4**, r = **2**
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Oberflächeninhalt O = 251,2 cm². / Eine Grundfläche ist G = 78,5 cm² groß. / Berechne den Mantel. / M = 251,2 cm² − 2 · 78,5 cm² = ▢ cm² _(Bild: Zylinder)_ Lösung: M = **94,2**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat den Umfang u = 6,28 cm und den Mantel M = 25,12 cm². / Wie hoch ist der Zylinder? _(Bild: Zylinder, Maße h_K = ?)_ Lösung: **4 cm**. Typische Fehler: 18,84 (umfang-flaeche-verwechselt), 8 (radius-durchmesser).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Etikett ist 502,4 cm² groß und geht genau einmal um eine Dose. / Die Dose hat den Radius 10 cm. / Wie hoch ist das Etikett? / Rechne mit π ≈ 3,14. / u = ▢ cm / h_K = ▢ cm _(Bild: Zylinder, Maße r = 10 cm)_ Lösung: u = **62,8**, h = **8**
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel ist M = 12,56 cm² groß. / Der Umfang ist u = 6,28 cm. / Welche Rechnung ergibt die Körperhöhe? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 6,3 cm)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Der Mantel ist M = 12,56 cm² groß. / Der Umfang ist u = 6,28 cm. / Welche Rechnung ergibt die Körperhöhe? _(Bild: Netz eines Zylinders, Maße 6,3 cm)_
   - ☑ 12,56 : 6,28
   - ☐ 12,56 · 6,28
   - ☐ 12,56 − 6,28
@@ -6096,16 +6096,16 @@ Baut auf: 6.3.5-Y2 (Ich kann Netze von Pyramiden erkennen und prüfen.), 8.6.3-O
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Netz einer quadratischen Pyramide besteht aus einem Quadrat und vier gleichen Dreiecken. Ein Dreieck: a · h_s : 2. Mantel M = 4 Dreiecke. O = G + M. *Beispiel:* a = 6 cm, h_s = 5 cm: Dreieck 6 · 5 : 2 = 15 cm². M = 4 · 15 cm² = 60 cm². G = 36 cm². O = 96 cm². *Lösungsschritt:* Rechne zuerst ein Seitendreieck aus. Nimm es dann mal 4.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz einer quadratischen Pyramide. / Ein Seitendreieck: 6 cm · 7 cm : 2 = ▢ cm² / Mantel: M = 4 · Seitendreieck = ▢ cm² / Grundfläche: G = 6 cm · 6 cm = ▢ cm² / O = G + M = ▢ cm² _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße a = 6 cm, h_s = 7 cm)_ Lösung: d = **21**, m = **84**, g = **36**, o = **120**
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Flächen besteht das Netz einer quadratischen Pyramide? _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Netz einer quadratischen Pyramide. / Ein Seitendreieck: 6 cm · 7 cm : 2 = ▢ cm² / Mantel: M = 4 · Seitendreieck = ▢ cm² / Grundfläche: G = 6 cm · 6 cm = ▢ cm² / O = G + M = ▢ cm² _(Bild: Netz einer Pyramide, Maße a = 6 cm, h_s = 7 cm)_ Lösung: d = **21**, m = **84**, g = **36**, o = **120**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Aus welchen Flächen besteht das Netz einer quadratischen Pyramide? _(Bild: Netz einer Pyramide, Maße )_
   - ☐ Aus zwei Quadraten und vier Dreiecken.
   - ☑ Aus einem Quadrat und vier Dreiecken.
   - ☐ Aus einem Quadrat und einem Dreieck.
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Mantel der Pyramide. / M = 4 · 12 cm · 10 cm : 2 = ▢ cm² _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_s = 10 cm)_ Lösung: m = **240**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welches Bild ist das Netz einer quadratischen Pyramide? / Kreuze es an.
   - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
-  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße )_
+  - ☐ B _(Bild: Netz einer Pyramide, Maße )_
+  - ☑ C _(Bild: Netz einer Pyramide, Maße )_
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt der Pyramide. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 12 cm, h_K = 8 cm, h_s = 10 cm)_ Lösung: **384 cm²**. Typische Fehler: 336 (pyr-koerperhoehe-im-mantel), 204 (pyr-ein-dreieck), 624 (pyr-dreieck-ganz), 240 (sach-schritt-vergessen).
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Pyramidenzelt hat eine quadratische Grundfläche mit a = 6 m. / Die Seitenhöhe ist h_s = 5 m. / Wie viel Stoff braucht man für die vier Seitenwände? _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 6 m, h_s = 5 m)_ Lösung: **60 m²**. Typische Fehler: 120 (pyr-dreieck-ganz), 15 (pyr-ein-dreieck), 96 (sach-frage-verfehlt).
 
@@ -7684,6 +7684,21 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pot-bruch-exponent` | Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5). | Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2. | Du liest einen Bruch als Exponent jetzt als Wurzel. |
 | `pot-wurzel-vertauscht` | Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³). | Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x². | Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent. |
 | `pot-summe` | Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²). | Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24. | Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an. |
+| `keg-hoehe-mantellinie` | Verwechselt beim Kegel die Körperhöhe h_K und die Mantellinie s (rechnet das Volumen mit s oder den Mantel mit h_K). | Die Körperhöhe steht senkrecht auf der Grundfläche, die Mantellinie liegt schräg auf dem Mantel. V braucht h_K, M braucht s. | Du nimmst jetzt h_K für das Volumen und s für den Mantel. |
+| `keg-drittel-vergessen` | Rechnet beim Volumen des Kegels π · r² · h_K wie beim Zylinder und teilt nicht durch 3. | Dreimal der Kegel füllt den Zylinder mit gleichem Radius und gleicher Körperhöhe. V = 1⁄3 · π · r² · h_K. | Du teilst beim Volumen des Kegels jetzt durch 3. |
+| `keg-mantel-zwei-pi` | Rechnet den Mantel des Kegels mit 2 · π · r · s wie beim Zylinder. | Der Mantel des Kegels ist ein Kreisausschnitt, kein Rechteck: M = π · r · s. | Du rechnest den Mantel des Kegels jetzt mit π · r · s. |
+| `keg-netz-winkel` | Rechnet den Mittelpunktswinkel des Mantels verkehrt (360° · s : r) oder hält den Mantel für einen Halbkreis. | Der Bogen des Mantels ist so lang wie der Umfang des Grundkreises: α = 360° · r : s. | Du rechnest den Winkel im Netz jetzt mit r geteilt durch s. |
+| `keg-oeffnung-halb` | Gibt als Öffnungswinkel nur den halben Winkel an der Spitze an (den Winkel im rechtwinkligen Teildreieck). | Das Teildreieck aus r, h_K und s hat an der Spitze den halben Öffnungswinkel. Verdopple ihn. | Du verdoppelst jetzt den halben Winkel an der Spitze. |
+| `kug-hochzahl` | Vertauscht bei der Kugel die Hochzahlen: rechnet das Volumen mit r² oder den Oberflächeninhalt mit r³. | Ein Volumen hat drei Längen als Faktoren (r³), eine Fläche zwei (r²). V = 4⁄3 · π · r³, O = 4 · π · r². | Du nimmst jetzt r³ für das Volumen und r² für die Oberfläche. |
+| `kug-vier-drittel` | Lässt beim Volumen der Kugel den Faktor 4⁄3 weg oder rechnet mit 3⁄4 oder 4. | V = 4⁄3 · π · r³. Tippe 4 : 3 · π · r³ in den Taschenrechner. | Du rechnest das Volumen der Kugel jetzt mit 4⁄3. |
+| `kug-wurzel-falsch` | Zieht beim Rückwärtsrechnen die falsche Wurzel (√ statt ∛ beim Volumen) oder vergisst die Wurzel. | Steht r³ da, brauchst du die dritte Wurzel. Steht r² da, die Quadratwurzel. | Du ziehst bei r³ jetzt die dritte Wurzel. |
+| `kug-halbkugel-kreis` | Vergisst bei der Oberfläche der Halbkugel die ebene Kreisfläche oder zählt sie mit, obwohl sie offen oder verklebt ist. | Die Wölbung der Halbkugel ist 2 · π · r². Die Kreisfläche π · r² kommt nur dazu, wenn sie außen liegt. | Du achtest bei der Halbkugel jetzt auf die Kreisfläche. |
+| `kug-ein-kreis` | Rechnet den Oberflächeninhalt der Kugel mit π · r² (ein Kreis) oder 2 · π · r². | Die Kugel hat eine Oberfläche so groß wie vier Kreise mit ihrem Radius: O = 4 · π · r². | Du rechnest die Oberfläche der Kugel jetzt mit 4 · π · r². |
+| `dichte-vergessen` | Gibt das Volumen als Masse an oder teilt durch die Dichte, statt malzunehmen. | Die Dichte sagt, wie viel Gramm ein Kubikzentimeter wiegt: Masse = Volumen · Dichte. | Du nimmst das Volumen jetzt mit der Dichte mal. |
+| `cav-schief-anders` | Meint, ein schiefer Körper habe ein anderes Volumen als der gerade Körper mit gleicher Grundfläche und gleicher Körperhöhe. | Verschiebe einen Stapel Münzen: Jede Schicht bleibt gleich groß. Gleiche Grundfläche und gleiche Höhe heißt gleiches Volumen (Satz von Cavalieri). | Du weißt jetzt: Schief gestapelt bleibt das Volumen gleich. |
+| `hohlraum-addiert` | Addiert den Hohlraum oder die Bohrung zum Volumen, statt sie abzuziehen (oder zieht bei der Oberfläche die Innenfläche ab). | Was herausgenommen wird, fehlt im Volumen: abziehen. Die Wand des Hohlraums kommt aber zur Oberfläche dazu. | Du ziehst den Hohlraum jetzt ab. |
+| `streckenzug-netz` | Überträgt einen Streckenzug auf dem Körper falsch ins Netz (falsche Fläche, falsche Richtung) oder rechnet die Luftlinie. | Geh den Weg Fläche für Fläche nach. Im Netz liegen die Seitenflächen nebeneinander, der Weg geht dort geradeaus weiter. | Du verfolgst den Streckenzug jetzt Fläche für Fläche im Netz. |
+| `prozent-vergleich-grundwert` | Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird). | „Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A. | Du teilst jetzt durch den Vergleichswert. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
