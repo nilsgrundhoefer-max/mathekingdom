@@ -2,7 +2,8 @@
 // und 10.3.8 „Prüfungsaufgaben“ (P1) nach ADR 0088.
 // C1: F und G am Münzstapel und an schiefen Körpern mit Bild, M schiefe Prismen und Zylinder, E schiefe Pyramiden und Kegel und Begründen.
 // T1 und T2: F Zylinder mit Kegel (nur Teile erkennen und zusammenzählen), G Eistüte und Silo, M Bohrung, Hohlkugel, ausgefräster Kegel,
-// E Drehkörper, Körper im Körper, Schnittflächen. P1: F und G kurz, M und E lang und mehrteilig wie in der Abschlussprüfung.
+// E Drehkörper, Körper im Körper, Schnittflächen. P1: F und G kurz, M lang und mehrteilig wie in der ganzen Abschlussprüfung samt Wahlteil
+// (ADR 0093: Pyramide im Kegel, Burgturm mit Dachneigung, Kegel aus Kreisausschnitt), E schwerer: rückwärts und ohne Zwischenfragen.
 
 import { S, H, Z, zz, wahl, mische, kind, luecken, zuordnen, lk, L1, opt, n2t, aw, aussagen, AUFTRAG_AUSSAGEN, TR, OHNE, ur, r1, RUNDE, ENDE, zp, LP, lueckenP, RG, WERT, PAARE, FREI, bildkarten,
   zt, lueckenT, lr, zg, atanG, sinG, cosG, tanG, hyp, kat, kM, kO, kV, uV, uO, zV, zM, zO, KEGEL, KEGEL_F, KEG, KUG, ZYL, PYR, PRI, KOE, TRIPEL,
@@ -365,10 +366,11 @@ export function koerper10() {
   const hP1M = H('M', 'Prüfungsaufgaben haben mehrere Teile, die aufeinander aufbauen. Rechne mit dem genauen Zwischenergebnis weiter und runde erst am Ende.',
     'Skizziere, trage Gegeben und Gesucht ein und markiere rechtwinklige Teildreiecke. Prüfe jedes Zwischenergebnis mit dem Kontrollwert.');
   S(P1, 'M', [
-    () => { const [r, h, s] = wahl(KEGEL.filter((k) => k[1] > k[0]));
-      return lueckenP(Z(`Im Heft: Ein Tipi hat die Form eines Kegels. Sein Durchmesser am Boden ist ${n2t((2 * r) / 2)} m, die Mantellinie ist ${n2t(s / 2)} m lang.`, 'Skizziere das Tipi mit dem Teildreieck. Berechne die Körperhöhe, das Volumen und den Stoff für den Mantel.', ENDE, 'Kontrollwerte: h_K = {{h}} m, V ≈ {{V}} m³, M ≈ {{M}} m²'),
-        { h: lk(L1(h / 2), [[L1(r1(hyp(s / 2, r / 2))), HF]]), V: LP((p) => kV(p, r / 2, h / 2), [[(p) => zV(p, r / 2, h / 2), KD], [(p) => kV(p, r, h / 2), RD]]), M: LP((p) => kM(p, r / 2, s / 2), [[(p) => kM(p, r, s / 2), RD], [(p) => kO(p, r / 2, s / 2), SF]]) }, hP1M,
-        { nachweis: [KEG('h', { d: r, s: s / 2 }, 'h'), KEG('V', { d: r, s: s / 2 }, 'V'), KEG('M', { d: r, s: s / 2 }, 'M')] }); },
+    () => { const r = zz(4, 9), al = wahl([55, 60, 65, 70]), h = r * tanG(al), a = r * Math.SQRT2, hs = hyp(h, a / 2);
+      return lueckenT(Z(`Im Heft: Bei einem Kegel mit r = ${r} cm sind die Mantellinien um ${al}° gegen die Grundfläche geneigt. In den Kegel ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen.`,
+        'Skizziere den Körper. Berechne die Körperhöhe, die Grundkante der Pyramide und den Oberflächeninhalt der Pyramide.', ENDE, 'Kontrollwerte: h_K ≈ {{h}} cm, a ≈ {{a}} cm, O ≈ {{O}} cm²'),
+      { h: lr(h, [[r / tanG(al), FU], [r * sinG(al), KV]]), a: lr(a, [[2 * r, GS], [r, RD]]), O: lr(a * a + 2 * a * hs, [[a * a + 2 * a * h, 'pyr-koerperhoehe-im-mantel'], [2 * a * hs, GV]]) }, hP1M,
+      { nachweis: [WERT(`${r} · tan ${al}°`, 'h'), WERT(`${r} · √2`, 'a'), WERT(`(${r} · √2)² + 2 · ${r} · √2 · √((${r} · tan ${al}°)² + (${r} · √2 : 2)²)`, 'O')] }); },
     () => { const [r, h, s] = wahl(KEGEL.filter((k) => k[1] > k[0] && k[0] <= 6));
       return lueckenP(Z('Der Körper besteht aus einem Kegel und einer Halbkugel.', 'Berechne die Mantellinie des Kegels, den Oberflächeninhalt und das Volumen des ganzen Körpers.', ENDE, 'a) s = {{s}} cm', 'b) O ≈ {{O}} cm²', 'c) V ≈ {{V}} cm³'),
         { s: lk(s, [[r + h, KA]]), O: LP((p) => kM(p, r, s) + 2 * p * r * r, [[(p) => kO(p, r, s) + 2 * p * r * r, KL], [(p) => kM(p, r, s) + 4 * p * r * r, HK]]), V: LP((p) => kV(p, r, h) + uV(p, r) / 2, [[(p) => kV(p, r, h) + uV(p, r), HK], [(p) => zV(p, r, h) + uV(p, r) / 2, KD]]) }, hP1M,
@@ -381,28 +383,29 @@ export function koerper10() {
       return lueckenT(Z(`Eine quadratische Pyramide hat a = ${a} cm und h_K = ${h} cm.`, 'Berechne die Seitenhöhe, den Oberflächeninhalt und den Neigungswinkel der Seitenflächen gegen die Grundfläche.', ENDE, 'a) h_s ≈ {{hs}} cm', 'b) O ≈ {{O}} cm²', 'c) α ≈ {{w}}°'),
         { hs: lr(hyp(h, a / 2), [[hyp(h, a), GS]]), O: lr(a * a + 2 * a * hyp(h, a / 2), [[a * a + 2 * a * h, 'pyr-koerperhoehe-im-mantel'], [2 * a * hyp(h, a / 2), GV]]), w: lr(atanG(h / (a / 2)), [[atanG(h / a), GS], [atanG(a / 2 / h), KV]]) }, hP1M,
         { bild: pyrBild(quadrat(a), h, 'cm', { zeige: ['a', 'hK'], dreieck: true }), nachweis: [PYR('hs', { grund: 'quadrat', a, hK: h }, 'hs'), PYR('O', { grund: 'quadrat', a, hK: h }, 'O'), WERT(`tan⁻¹(${h} : (${a} : 2))`, 'w')] }); },
-    () => { const d = wahl([2, 3, 4, 5]);
-      return lueckenP(Z(`Eine Kugel aus Gold hat den Durchmesser ${d} cm. Gold hat die Dichte 19,3 g pro cm³.`, 'Berechne das Volumen und die Masse der Kugel. Berechne auch den Radius einer Goldkugel mit der doppelten Masse.', ENDE, 'a) V ≈ {{V}} cm³', 'b) m ≈ {{m}} g', 'c) r ≈ {{r}} cm'),
-        { V: LP((p) => uV(p, d / 2), [[(p) => uV(p, d), RD]]), m: LP((p) => uV(p, d / 2) * 19.3, [[(p) => uV(p, d / 2) / 19.3, FU], [(p) => uV(p, d) * 19.3, RD]]), r: LP(() => (d / 2) * Math.cbrt(2), [[d, 'volumen-waechst-wie-kante'], [(d / 2) * Math.sqrt(2), 'kug-wurzel-falsch']]) }, hP1M,
-        { nachweis: [KUG('V', { d }, 'V'), KUG('V', { d }, 'm', { mal: 19.3 }), WERT(`${n2t(d / 2)} · ∛2`, 'r')] }); },
-    () => OHNE(zuordnen(Z('Ordne jedem Körper die Formel für sein Volumen zu.'), [['Zylinder', 'π · r² · h_K'], ['Kegel', '1⁄3 · π · r² · h_K'], ['Kugel', '4⁄3 · π · r³'], ['Pyramide', '1⁄3 · G · h_K']], hP1M,
-      { nachweis: [PAARE, FREI('Spitze Körper haben ein Drittel vom Volumen des passenden Zylinders oder Prismas. Nur die Kugel hat r³.')] })),
-  ]);
-  const hP1E = H('E', 'Zerlege die Aufgabe in Schritte: Welche Strecke brauche ich zuerst? In welchem Teildreieck steckt sie? Schreibe jeden Schritt mit Formel, Einsetzen und Ergebnis auf.');
-  S(P1, 'E', [
-    () => { const r = zz(4, 9), al = wahl([55, 60, 65, 70]), h = r * tanG(al), a = r * Math.SQRT2, hs = hyp(h, a / 2);
-      return lueckenT(Z(`Im Heft: Bei einem Kegel mit r = ${r} cm sind die Mantellinien um ${al}° gegen die Grundfläche geneigt. In den Kegel ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen.`,
-        'Skizziere den Körper. Berechne die Körperhöhe, die Grundkante der Pyramide und den Oberflächeninhalt der Pyramide.', ENDE, 'Kontrollwerte: h_K ≈ {{h}} cm, a ≈ {{a}} cm, O ≈ {{O}} cm²'),
-      { h: lr(h, [[r / tanG(al), FU], [r * sinG(al), KV]]), a: lr(a, [[2 * r, GS], [r, RD]]), O: lr(a * a + 2 * a * hs, [[a * a + 2 * a * h, 'pyr-koerperhoehe-im-mantel'], [2 * a * hs, GV]]) }, hP1E,
-      { nachweis: [WERT(`${r} · tan ${al}°`, 'h'), WERT(`${r} · √2`, 'a'), WERT(`(${r} · √2)² + 2 · ${r} · √2 · √((${r} · tan ${al}°)² + (${r} · √2 : 2)²)`, 'O')] }); },
     () => { const r = zz(3, 6), h = zz(8, 15), al = wahl([35, 40, 45, 50, 55]);
       return lueckenP(Z(`Ein Burgturm besteht aus einem Zylinder (r = ${r} m, h_K = ${h} m) und einem Kegel als Dach. Die Mantellinien des Dachs sind um ${al}° gegen die Waagrechte geneigt.`, 'Berechne die Höhe des Dachs, seine Mantellinie, die Dachfläche und das Volumen des ganzen Turms.', ENDE, 'a) Höhe des Dachs ≈ {{d}} m', 'b) s ≈ {{s}} m', 'c) Dachfläche ≈ {{M}} m²', 'd) V ≈ {{V}} m³'),
-        { d: LP(() => r * tanG(al), [[r / tanG(al), FU]]), s: LP(() => r / cosG(al), [[r / sinG(al), KV]]), M: LP((p) => (p * r * r) / cosG(al), [[(p) => p * r * r * tanG(al), HM]]), V: LP((p) => zV(p, r, h) + kV(p, r, r * tanG(al)), [[(p) => zV(p, r, h) + zV(p, r, r * tanG(al)), KD]]) }, hP1E,
+        { d: LP(() => r * tanG(al), [[r / tanG(al), FU]]), s: LP(() => r / cosG(al), [[r / sinG(al), KV]]), M: LP((p) => (p * r * r) / cosG(al), [[(p) => p * r * r * tanG(al), HM]]), V: LP((p) => zV(p, r, h) + kV(p, r, r * tanG(al)), [[(p) => zV(p, r, h) + zV(p, r, r * tanG(al)), KD]]) }, hP1M,
         { nachweis: [WERT(`${r} · tan ${al}°`, 'd'), WERT(`${r} : cos ${al}°`, 's'), WERT(`π · ${r} · ${r} : cos ${al}°`, 'M'), WERT(`π · ${r}² · ${h} + π · ${r}² · ${r} · tan ${al}° : 3`, 'V')] }); },
     () => { const [s, al] = wahl([[10, 144], [10, 216], [12, 120], [12, 240], [15, 120], [15, 144], [15, 216], [20, 144], [20, 216]]), r = Math.round((al / 360) * s);
       return lueckenP(Z(`Aus einem Kreisausschnitt mit dem Radius ${s} cm und dem Mittelpunktswinkel ${al}° wird ein Kegel gebogen.`, 'Berechne den Radius, die Körperhöhe und das Volumen des Kegels.', ENDE, 'a) r = {{r}} cm', 'b) h_K ≈ {{h}} cm', 'c) V ≈ {{V}} cm³'),
-        { r: lk(r, [[s / 2, RD]]), h: LP(() => kat(s, r), [[hyp(s, r), HF]]), V: LP((p) => kV(p, r, kat(s, r)), [[(p) => kV(p, r, s), HM], [(p) => zV(p, r, kat(s, r)), KD]]) }, hP1E,
+        { r: lk(r, [[s / 2, RD]]), h: LP(() => kat(s, r), [[hyp(s, r), HF]]), V: LP((p) => kV(p, r, kat(s, r)), [[(p) => kV(p, r, s), HM], [(p) => zV(p, r, kat(s, r)), KD]]) }, hP1M,
         { nachweis: [KEG('r', { alpha: al, s }, 'r'), KEG('h', { alpha: al, s }, 'h'), KEG('V', { alpha: al, s }, 'V')] }); },
+  ]);
+  const hP1E = H('E', 'Zerlege die Aufgabe in Schritte: Welche Strecke brauche ich zuerst? In welchem Teildreieck steckt sie? Schreibe jeden Schritt mit Formel, Einsetzen und Ergebnis auf.');
+  S(P1, 'E', [
+    () => { const [r, h, s] = wahl(KEGEL.filter((k) => k[1] > k[0])), sm = s / 2, Mr = r1((Math.PI * r * s) / 4), rr = Mr / (Math.PI * sm), hh = kat(sm, rr);
+      return lueckenT(Z(`Im Heft: Für den Mantel eines Tipis werden ${n2t(Mr)} m² Stoff gebraucht. Die Mantellinie ist ${n2t(sm)} m lang.`, 'Skizziere das Tipi mit dem Teildreieck. Berechne den Radius, die Körperhöhe und das Volumen des Tipis.', ENDE, 'Kontrollwerte: r ≈ {{r}} m, h_K ≈ {{h}} m, V ≈ {{V}} m³'),
+        { r: lr(rr, [[Mr / (2 * Math.PI * sm), M2], [Mr / sm, PW]]), h: lr(hh, [[hyp(sm, rr), HF]]), V: lr((Math.PI * rr * rr * hh) / 3, [[Math.PI * rr * rr * hh, KD]]) }, hP1E,
+        { nachweis: [WERT(`${n2t(Mr)} : (π · ${n2t(sm)})`, 'r'), WERT(`√(${n2t(sm)}² − (${n2t(Mr)} : (π · ${n2t(sm)}))²)`, 'h'), WERT(`π · (${n2t(Mr)} : (π · ${n2t(sm)}))² · √(${n2t(sm)}² − (${n2t(Mr)} : (π · ${n2t(sm)}))²) : 3`, 'V')] }); },
+    () => { const r = zz(4, 9), al = wahl([55, 60, 65, 70]), h = r * tanG(al), a = r * Math.SQRT2, hs = hyp(h, a / 2), Dp = (p) => (p * r * r) / cosG(al) - 2 * a * hs, D = Dp(Math.PI), alt = r1(Dp(3.14));
+      return zt(Z(`In einen Kegel mit r = ${r} cm ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen. Die Mantellinien des Kegels sind um ${al}° gegen die Grundfläche geneigt.`, 'Berechne, um wie viel der Mantel des Kegels größer ist als der Mantel der Pyramide.', ENDE), D,
+        [[(Math.PI * r * r) / cosG(al) - 4 * a * hs, GV], [(Math.PI * r * r) / cosG(al) - 2 * a * h, 'pyr-koerperhoehe-im-mantel']], hP1E,
+        { einheit: 'cm²', ...(Math.abs(alt - r1(D)) > 0.1 + 1e-9 ? { auch: [L1(alt)] } : {}), nachweis: [WERT(`π · ${r} · ${r} : cos ${al}° − 2 · ${r} · √2 · √((${r} · tan ${al}°)² + (${r} · √2 : 2)²)`)] }); },
+    () => { const r = zz(3, 6), h = zz(8, 15), al = wahl([35, 40, 45, 50, 55]), V = Math.round(Math.PI * r * r * h + (Math.PI * r * r * r * tanG(al)) / 3), wp = (p) => atanG(((V - p * r * r * h) * 3) / (p * r * r) / r), hd = ((V - Math.PI * r * r * h) * 3) / (Math.PI * r * r), w = wp(Math.PI), alt = r1(wp(3.14));
+      return zt(Z(`Ein Burgturm besteht aus einem Zylinder (r = ${r} m, h_K = ${h} m) und einem Kegel als Dach. Der ganze Turm hat das Volumen ${V} m³.`, 'Berechne, wie stark die Mantellinien des Dachs gegen die Waagrechte geneigt sind.', ENDE), w,
+        [[atanG(hd / 3 / r), KD], [atanG(r / hd), KV]], hP1E,
+        { einheit: '°', ...(Math.abs(alt - r1(w)) > 0.1 + 1e-9 ? { auch: [L1(alt)] } : {}), nachweis: [WERT(`tan⁻¹((${V} − π · ${r}² · ${h}) · 3 : (π · ${r}²) : ${r})`)] }); },
     () => { const u = 40000, anteil = wahl([71, 29]), wort = anteil === 71 ? 'Wasser' : 'Land';
       return lueckenP(Z(`Die Erde ist fast eine Kugel mit dem Umfang ${u / 1000} 000 km. Etwa ${anteil} % ihrer Oberfläche sind ${wort}.`, `Berechne den Radius der Erde, ihren Oberflächeninhalt und die Fläche, die mit ${wort} bedeckt ist.`, ENDE, 'a) r ≈ {{r}} km', 'b) O ≈ {{O}} Millionen km²', `c) ${wort} ≈ {{W}} Millionen km²`),
         { r: LP((p) => u / (2 * p), [[(p) => u / p, RD]]), O: LP((p) => (u * u) / p / 1e6, [[(p) => (u * u) / (4 * p) / 1e6, 'kug-ein-kreis']]), W: LP((p) => ((u * u) / p / 1e6) * (anteil / 100), [[(p) => ((u * u) / p / 1e6) * (1 - anteil / 100), SF]]) }, hP1E,
