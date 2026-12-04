@@ -65,15 +65,17 @@ Die Prüfungsaufgaben in 2.6 weichen von der Regel oben ab: Sie sind auf allen S
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 3.1 | Prisma. Zylinder |  | Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen. |
-| 3.2 | Pyramide |  | Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen. |
-| 3.3 | Kegel. Oberflächeninhalt |  | Ich kenne die geometrischen Besonderheiten des Kegels und kann dessen Oberflächeninhalt berechnen. |
-| 3.4 | Kegel. Volumen |  | Ich kann das Volumen eines Kegels berechnen. |
-| 3.X1 | Satz von Cavalieri | EXTRA | Ich kann den Satz von Cavalieri formulieren und ihn anwenden. |
-| 3.5 | Kugel. Volumen |  | Ich kann das Volumen einer Kugel berechnen. |
-| 3.6 | Kugel. Oberflächeninhalt |  | Ich kann den Oberflächeninhalt einer Kugel berechnen. |
-| 3.7 | Zusammengesetzte Körper |  | Ich kann Berechnungen an zusammengesetzten Körpern durchführen. |
-| 3.8 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. |
+| 3.1 | Prisma. Zylinder |  | **Z1** Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen und die Grundfläche dafür selbst bestimmen.<br>**Z2** Ich kann bei Prisma und Zylinder rückwärts rechnen, Körper vergleichen und Unterschiede in Prozent angeben. |
+| 3.2 | Pyramide |  | **Y1** Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen, auch über die Seitenhöhe, die Körperhöhe oder die Seitenkante.<br>**Y2** Ich kann in Pyramiden Winkel und fehlende Strecken berechnen und rückwärts rechnen. |
+| 3.3 | Kegel. Oberflächeninhalt |  | **K1** Ich kenne Spitze, Mantellinie und Achsenschnitt des Kegels und kann Mantellinie, Radius und Körperhöhe berechnen.<br>**K2** Ich kann das Netz eines Kegels erkennen und seinen Mantel und Oberflächeninhalt berechnen, auch rückwärts. |
+| 3.4 | Kegel. Volumen |  | **V1** Ich kann das Volumen eines Kegels berechnen.<br>**V2** Ich kann aus dem Volumen eines Kegels fehlende Größen berechnen und Kegel mit Zylindern vergleichen. |
+| 3.X1 | Satz von Cavalieri | EXTRA | **C1** Ich kann den Satz von Cavalieri formulieren und ihn anwenden. |
+| 3.5 | Kugel. Volumen |  | **U1** Ich kann das Volumen einer Kugel und einer Halbkugel berechnen.<br>**U2** Ich kann aus dem Volumen einer Kugel den Radius berechnen und Sachaufgaben lösen, auch mit der Dichte. |
+| 3.6 | Kugel. Oberflächeninhalt |  | **O1** Ich kann den Oberflächeninhalt einer Kugel und einer Halbkugel berechnen.<br>**O2** Ich kann aus dem Oberflächeninhalt einer Kugel den Radius berechnen und Sachaufgaben zu Material und Kosten lösen. |
+| 3.7 | Zusammengesetzte Körper |  | **T1** Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen, auch mit Hohlräumen.<br>**T2** Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen und auf Klebeflächen achten. |
+| 3.8 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. |
+
+Gebaut in Version 0.105 (ADR 0088): 16 Lernziele, zusammen 384 Aufgaben, 6 je Niveau und Lernziel. 3.1 und 3.2 wiederholen auf F und G den Stoff aus Klasse 8 und 9 und arbeiten auf M und E auf Prüfungsniveau (Grundfläche selbst bestimmen, Schnittflächen, Streckenzüge, Netz zum Streckenzug, Vergleich in Prozent). Kegel und Kugel gibt es auf allen Stufen: F hat immer ein Bild und die Formel im Auftrag, G nimmt die Formel vom Merkzettel, M rechnet frei und rückwärts, E verknüpft und begründet. Gerechnet wird ab F mit Taschenrechner und π-Taste, gerundet auf eine Stelle; das Ergebnis mit π ≈ 3,14 gilt auch. Ohne Taschenrechner sind 94 Aufgaben zum Erkennen, Zuordnen, Wählen einer Formel, Schätzen und Begründen. Der Satz des Pythagoras kommt ab F vor (das Teildreieck ist gefärbt), Trigonometrie ab G. Es gibt 14 Heftaufgaben, je eine auf M und E bei Z2, Y2, K1, V2, O2, T2 und P1. Die Prüfungsaufgaben in 3.8 sind auf M und E lang und mehrteilig, auf F und G kurz.
 
 ## Kapitel 4: Exponentialrechnung
 

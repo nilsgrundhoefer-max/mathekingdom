@@ -13,7 +13,7 @@
 // b: { art: 'koerper', form: 'quaderbau', teile: [{ x, y, z, a, b, c }] (x nach rechts, y nach hinten, z nach oben; a, b, c wie beim Quader),
 //      zerlegt?: true (die Teile in zwei Tönen, dazwischen eine gestrichelte Schnittlinie), raster?: true (Einheitswürfel auf den Flächen),
 //      masse?: [{ von: [x, y, z], bis: [x, y, z], t, seite?: 'oben' | 'unten' | 'links' | 'rechts' | 'schraeg' | 'schraeg-links' }] }
-// b: { art: 'netz', flaechen: [{ ecken: [[x, y]], n?, farbe? }], kreise?: [{ m, r, n? }], sektoren?: [{ m, r, von, bis, n? }], titel? }  (Einheit Kästchen)
+// b: { art: 'netz', flaechen: [{ ecken: [[x, y]], n?, farbe? }], kreise?: [{ m, r, n? }], sektoren?: [{ m, r, von, bis, n? }], linien?: [{ von, bis, weg?: true (Streckenzug, rot) }], titel? }  (Einheit Kästchen)
 // b: { art: 'risse', risse: [{ n, b, h, zellen: [[x, y]], zahlen?: [[x, y, z]] }] }  (Kästchen, x nach rechts, y nach oben)
 // Klasse 8, Kapitel 6 (ADR 0076): Prisma mit beliebiger Grundfläche.
 // b: { art: 'koerper', form: 'prisma', grund: [[u, v]] (Ecken der Grundfläche gegen den Uhrzeigersinn), h (Körperhöhe), liegend?: false,
@@ -32,6 +32,11 @@
 //      | { form: 'quader', x, y, z, a, b, c } | { form: 'pyramide', grund, z, h, spitze?, innen? (ausgefräst, nach unten) }],
 //      masse?: [{ von: [x, y, z], bis: [x, y, z], t, linie?, frage?, seite?: -1 }], namen?: [{ p: [x, y, z], t }],
 //      deckel?: 'kreis', verdeckt?: 'durchgezogen' | 'ohne' (Fehlerbilder) }
+// Klasse 10, Kapitel 3 (ADR 0088): Im Bau gibt es auch Kegel, Halbkugel und Kugel, dazu schiefe Körper für den Satz von Cavalieri.
+//      | { form: 'kegel', m, z, r, h, spitze?: [x, y] (schief), kopf? (Spitze unten, Grundkreis oben), innen? (von oben ausgefräst) }
+//      | { form: 'halbkugel', m, z (Höhe der ebenen Fläche), r, kopf? (Wölbung nach unten), innen? (von oben ausgefräst) }
+//      | { form: 'kugel', m, z (tiefster Punkt), r }; Zylinder und Quader mit versatz: [dx, dy] sind schief (die Deckfläche ist verschoben).
+//      dreiecke?: [[p, q, r]] (gefärbtes Hilfsdreieck, Punkte im Raum), rechte?: [{ s, a, b }], winkel?: [{ s, a, b, t, frage? }]
 // Mit einem Zylinder wird der Bau von vorn oben gezeichnet (Tiefe halb so hoch nach oben, Kreise als Ellipsen), sonst im Schrägbild.
 // Maße weichen Kanten, Ellipsen, Namen und einander aus; findet ein Maß neben seiner Strecke keinen Platz, steht es außen mit einem Zeiger.
 import { gluecksradSvg } from './zufallsbilder.js';
@@ -559,6 +564,11 @@ function rundBild(b) {
 //      deckel?: 'kreis' (Fehlerbild: Ellipse als Kreis), verdeckt?: 'gestrichelt' | 'ohne' | 'durchgezogen', einheit? }
 const ELL = 0.5; // Höhe der Ellipse im Verhältnis zur Breite
 function bauEcken(t) {
+  if (t.form === 'kugel') return [[t.m[0] - t.r, t.m[1], t.z + t.r], [t.m[0] + t.r, t.m[1], t.z + t.r], [t.m[0], t.m[1], t.z - t.r * ELL * 0.3], [t.m[0], t.m[1], t.z + 2 * t.r]];
+  if (t.form === 'halbkugel') { const u = t.kopf || t.innen ? -1 : 1; return [[t.m[0] - t.r, t.m[1], t.z], [t.m[0] + t.r, t.m[1], t.z], [t.m[0], t.m[1] - t.r, t.z], [t.m[0], t.m[1] + t.r, t.z], [t.m[0], t.m[1], t.z + u * t.r]]; }
+  if (t.form === 'kegel') { const zb = t.kopf ? t.z + t.h : t.z, za = t.kopf ? t.z : t.innen ? t.z - t.h : t.z + t.h, sp = t.spitze ?? t.m; return [[t.m[0] - t.r, t.m[1], zb], [t.m[0] + t.r, t.m[1], zb], [t.m[0], t.m[1] - t.r, zb], [t.m[0], t.m[1] + t.r, zb], [sp[0], sp[1], za]]; }
+  if (t.form === 'zylinder' && t.versatz) return [...[0, 1].flatMap((o) => { const x = t.m[0] + o * t.versatz[0], y = t.m[1] + o * t.versatz[1], z = t.z + o * t.h; return [[x - t.r, y, z], [x + t.r, y, z], [x, y - t.r, z], [x, y + t.r, z]]; })];
+  if (t.form === 'quader' && t.versatz) return [[t.x, t.y, t.z], [t.x + t.a, t.y + t.b, t.z], [t.x + t.versatz[0], t.y + t.versatz[1], t.z + t.c], [t.x + t.a + t.versatz[0], t.y + t.b + t.versatz[1], t.z + t.c]];
   if (t.form === 'zylinder') return [[t.m[0] - t.r, t.m[1], t.z], [t.m[0] + t.r, t.m[1], t.z], [t.m[0], t.m[1] - t.r, t.z], [t.m[0], t.m[1] + t.r, t.z + t.h], [t.m[0] - t.r, t.m[1], t.z + t.h], [t.m[0] + t.r, t.m[1], t.z + t.h]];
   if (t.form === 'quader') return [[t.x, t.y, t.z], [t.x + t.a, t.y + t.b, t.z + t.c]];
   return [...t.grund.map(([x, y]) => [x, y, t.z]), [t.grund.reduce((s, p) => s + p[0], 0) / t.grund.length, t.grund.reduce((s, p) => s + p[1], 0) / t.grund.length, t.z + (t.innen ? -t.h : t.h)]];
@@ -567,7 +577,7 @@ export function bauKoerper(t) {
   // Quader und Pyramiden eines Baus als eckiger Körper (Punkte im Raum, Flächen, Kanten).
   if (t.form === 'quader') {
     const k = eckigerKoerper({ form: 'quader', a: t.a, b: t.b, c: t.c });
-    for (const [n, p] of k.punkte) k.punkte.set(n, [p[0] + t.x, p[1] + t.y, p[2] + t.z]);
+    for (const [n, p] of k.punkte) k.punkte.set(n, [p[0] + t.x + (t.versatz && p[2] > 0 ? t.versatz[0] : 0), p[1] + t.y + (t.versatz && p[2] > 0 ? t.versatz[1] : 0), p[2] + t.z]);
     return k;
   }
   const n = t.grund.length, sp = t.spitze ?? [t.grund.reduce((s, p) => s + p[0], 0) / n, t.grund.reduce((s, p) => s + p[1], 0) / n];
@@ -578,7 +588,7 @@ export function bauKoerper(t) {
 // Mit einem Zylinder im Bau wird von vorn oben geblickt: Die Tiefe wird nur halb so hoch nach oben gezeichnet, nicht schräg. Dann ist jeder
 // Kreis genau die Ellipse des Zylinders, und ein Quader zeigt Vorderfläche und Deckfläche. Ohne Zylinder gilt das Schrägbild wie oben.
 let OEFFNUNGEN = 0;
-export const bauVonVorn = (b) => b.teile.some((t) => t.form === 'zylinder');
+export const bauVonVorn = (b) => b.teile.some((t) => ['zylinder', 'kegel', 'halbkugel', 'kugel'].includes(t.form));
 function bauBild(b) {
   const vorn = bauVonVorn(b), q = TIEFE, P = vorn ? (p) => [p[0], p[2] + ELL * p[1]] : (p) => [p[0] + q * p[1], p[2] + q * p[1]];
   const richtung = vorn ? [0, 1, -ELL] : [-q, 1, -q];
@@ -591,8 +601,68 @@ function bauBild(b) {
   const versteckt = b.verdeckt === 'durchgezogen' ? 'kante' : 'kante verdeckt';
   const ellipse = (c, r, kl, ganz = b.deckel === 'kreis') => s('ellipse', { cx: m.X(c[0]), cy: m.Y(c[1]), rx: Z(r * m.k), ry: Z(r * (ganz ? 1 : ELL) * m.k), class: kl });
   const halbe = (c, r, vorn, kl) => { const ry = r * (b.deckel === 'kreis' ? 1 : ELL); return s('path', { d: `M${m.X(c[0] + r)} ${m.Y(c[1])} A${Z(r * m.k)} ${Z(ry * m.k)} 0 0 ${vorn ? 1 : 0} ${m.X(c[0] - r)} ${m.Y(c[1])}`, class: kl }); };
+  // Klasse 10, Kapitel 3 (ADR 0088): Kegel, Halbkugel, Kugel und schiefer Zylinder. Bögen sind Linienzüge aus Punkten der Ellipse.
+  const bogenPkt = (c, r, von, bis, n = 40) => Array.from({ length: n + 1 }, (_, i) => { const w = von + ((bis - von) * i) / n; return [c[0] + r * Math.cos(w), c[1] + r * ELL * Math.sin(w)]; });
+  const zug = (pts, kl, zu = false) => s('path', { d: `M${pts.map(XY).join(' L')}${zu ? ' Z' : ''}`, class: kl });
+  const VOLL = 2 * Math.PI;
+  const rundTeil = (t, ton) => {
+    if (t.form === 'kugel') {
+      const c = P([t.m[0], t.m[1], t.z + t.r]);
+      svg.append(s('circle', { cx: m.X(c[0]), cy: m.Y(c[1]), r: Z(t.r * m.k), class: `flaeche ton-vorne kante${ton}` }));
+      if (b.verdeckt !== 'ohne') svg.append(zug(bogenPkt(c, t.r, 0, Math.PI), 'kante verdeckt duenn rund'));
+      svg.append(zug(bogenPkt(c, t.r, Math.PI, VOLL), 'kante duenn rund'));
+      return;
+    }
+    if (t.form === 'halbkugel') {
+      const c = P([t.m[0], t.m[1], t.z]), r = t.r, unten = t.kopf || t.innen;
+      const kreis = Array.from({ length: 41 }, (_, i) => { const w = (Math.PI * i) / 40; return [c[0] + r * Math.cos(w), c[1] + (unten ? -1 : 1) * r * Math.sin(w)]; });
+      if (t.innen) {
+        svg.append(zug(bogenPkt(c, r, 0, VOLL), 'flaeche loch', true), zug(bogenPkt(c, r, 0, VOLL), 'kante rund', true));
+        if (b.verdeckt !== 'ohne') svg.append(zug(kreis, 'kante verdeckt rund'));
+        return;
+      }
+      if (unten) {
+        svg.append(zug(kreis, `flaeche ton-vorne${ton}`, true), zug(kreis, 'kante rund'), zug(bogenPkt(c, r, 0, VOLL), `flaeche ton-oben${ton}`, true), zug(bogenPkt(c, r, 0, VOLL), 'kante rund', true));
+        return;
+      }
+      svg.append(zug([...kreis, ...bogenPkt(c, r, Math.PI, VOLL)], `flaeche ton-vorne${ton}`, true));
+      if (b.verdeckt !== 'ohne') svg.append(zug(bogenPkt(c, r, 0, Math.PI), `${versteckt} rund`));
+      svg.append(zug(kreis, 'kante rund'), zug(bogenPkt(c, r, Math.PI, VOLL), 'kante rund'));
+      return;
+    }
+    if (t.form === 'kegel') {
+      const zb = t.kopf ? t.z + t.h : t.z, za = t.kopf ? t.z : t.innen ? t.z - t.h : t.z + t.h, sp = t.spitze ?? t.m;
+      const c = P([t.m[0], t.m[1], zb]), a = P([sp[0], sp[1], za]), r = t.r, ry = r * ELL;
+      const A = (a[0] - c[0]) / r, B = (a[1] - c[1]) / ry, R = Math.hypot(A, B), phi = Math.atan2(B, A), d = R > 1 ? Math.acos(1 / R) : 0;
+      const pt = (w) => [c[0] + r * Math.cos(w), c[1] + ry * Math.sin(w)];
+      if (t.innen) {
+        svg.append(zug(bogenPkt(c, r, 0, VOLL), 'flaeche loch', true), zug(bogenPkt(c, r, 0, VOLL), 'kante rund', true));
+        if (b.verdeckt !== 'ohne') svg.append(linie([c[0] - r, c[1]], a, 'kante verdeckt'), linie([c[0] + r, c[1]], a, 'kante verdeckt'));
+        return;
+      }
+      if (t.kopf) {
+        svg.append(zug([a, ...bogenPkt(c, r, phi - d, phi + d)], `flaeche ton-vorne${ton}`, true), zug(bogenPkt(c, r, 0, VOLL), `flaeche ton-oben${ton}`, true), zug(bogenPkt(c, r, 0, VOLL), 'kante rund', true));
+        if (R > 1) svg.append(linie(a, pt(phi - d), 'kante'), linie(a, pt(phi + d), 'kante'));
+        return;
+      }
+      svg.append(zug([a, ...bogenPkt(c, r, phi + d, phi - d + VOLL)], `flaeche ton-vorne${ton}`, true));
+      if (R > 1 && b.verdeckt !== 'ohne') svg.append(zug(bogenPkt(c, r, phi - d, phi + d), `${versteckt} rund`));
+      svg.append(zug(bogenPkt(c, r, phi + d, phi - d + VOLL), 'kante rund'));
+      if (R > 1) svg.append(linie(a, pt(phi - d), 'kante'), linie(a, pt(phi + d), 'kante'));
+      return;
+    }
+    // Schiefer Zylinder: Die Deckfläche ist um `versatz` verschoben; die Mantellinien berühren beide Ellipsen.
+    const c0 = P([t.m[0], t.m[1], t.z]), c1 = P([t.m[0] + t.versatz[0], t.m[1] + t.versatz[1], t.z + t.h]), r = t.r, ry = r * ELL, v = [c1[0] - c0[0], c1[1] - c0[1]];
+    let t0 = Math.atan2(-ry * v[0], r * v[1]);
+    if (Math.cos(t0 + Math.PI / 2) * r * v[0] + Math.sin(t0 + Math.PI / 2) * ry * v[1] < 0) t0 += Math.PI;
+    const pt = (c, w) => [c[0] + r * Math.cos(w), c[1] + ry * Math.sin(w)];
+    svg.append(zug([pt(c0, t0), ...bogenPkt(c0, r, t0 + Math.PI, t0 + VOLL).reverse(), pt(c1, t0 + Math.PI), pt(c1, t0)], `flaeche ton-vorne${ton}`, true), zug(bogenPkt(c1, r, 0, VOLL), `flaeche ton-oben${ton}`, true));
+    if (b.verdeckt !== 'ohne') svg.append(zug(bogenPkt(c0, r, t0, t0 + Math.PI), `${versteckt} rund`));
+    svg.append(zug(bogenPkt(c0, r, t0 + Math.PI, t0 + VOLL), 'kante rund'), linie(pt(c0, t0), pt(c1, t0), 'kante'), linie(pt(c0, t0 + Math.PI), pt(c1, t0 + Math.PI), 'kante'), zug(bogenPkt(c1, r, 0, VOLL), 'kante rund', true));
+  };
   for (const t of b.teile) {
     const ton = t.farbe ? ` teil-${t.farbe}` : '';
+    if (['kegel', 'halbkugel', 'kugel'].includes(t.form) || (t.form === 'zylinder' && t.versatz)) { rundTeil(t, ton); continue; }
     if (t.form === 'zylinder') {
       const c0 = P([t.m[0], t.m[1], t.z]), c1 = P([t.m[0], t.m[1], t.z + t.h]), r = t.r, ry = r * (b.deckel === 'kreis' ? 1 : ELL);
       if (t.loch) { // verdeckte Bohrung: alles gestrichelt
@@ -641,6 +711,25 @@ function bauBild(b) {
   }
   const c2 = [(Math.min(...alle.map((p) => p[0])) + Math.max(...alle.map((p) => p[0]))) / 2, (Math.min(...alle.map((p) => p[1])) + Math.max(...alle.map((p) => p[1]))) / 2];
   const texte = [], massTexte = [];
+  // Klasse 10, Kapitel 3 (ADR 0088): Hilfsdreieck, rechter Winkel und Winkel im Bau (Punkte im Raum), zum Beispiel im Achsenschnitt des Kegels.
+  for (const d of b.dreiecke ?? []) svg.append(s('path', { d: pfad(m, d.map(P)), class: 'hilfsdreieck' }));
+  for (const w of b.rechte ?? []) {
+    const e = (p) => { const v = minus(p, w.s), l = Math.hypot(...v) || 1; return v.map((x) => (x / l) * (w.k ?? 0.12) * Math.max(...alle.map((q) => q[0])) ); };
+    const u = e(w.a), v = e(w.b), pl = (x, y = [0, 0, 0]) => P([w.s[0] + x[0] + y[0], w.s[1] + x[1] + y[1], w.s[2] + x[2] + y[2]]);
+    svg.append(s('path', { d: `M${XY(pl(u))} L${XY(pl(u, v))} L${XY(pl(v))}`, class: 'rechterwinkel innen' }));
+  }
+  const winkelTexte = [];
+  for (const w of b.winkel ?? []) {
+    const S0 = P(w.s), sx = m.X(S0[0]), sy = m.Y(S0[1]), richtungW = (q) => { const p = P(q); return Math.atan2(m.Y(p[1]) - sy, m.X(p[0]) - sx); };
+    const w1 = richtungW(w.a); let d = richtungW(w.b) - w1;
+    while (d > Math.PI) d -= 2 * Math.PI;
+    while (d < -Math.PI) d += 2 * Math.PI;
+    const r = 26, e1 = [sx + r * Math.cos(w1), sy + r * Math.sin(w1)], e2 = [sx + r * Math.cos(w1 + d), sy + r * Math.sin(w1 + d)];
+    svg.append(s('path', { d: `M${Z(e1[0])} ${Z(e1[1])} A${r} ${r} 0 0 ${d > 0 ? 1 : 0} ${Z(e2[0])} ${Z(e2[1])}`, class: `winkelbogen${w.frage ? ' frage' : ''}` }));
+    const mitteW = w1 + d / 2, t = String(w.t ?? '?'), rt = r + 8 + 3.6 * t.length;
+    const el = s('text', { x: Z(sx + rt * Math.cos(mitteW)), y: Z(sy + rt * Math.sin(mitteW) + 5), 'text-anchor': 'middle', class: `winkeltext${w.frage ? ' frage' : ' wert'}` }, t);
+    winkelTexte.push(el);
+  }
   for (const ms of b.masse ?? []) {
     const p = P(ms.von), r = P(ms.bis);
     if (ms.linie) svg.append(linie(p, r, 'masslinie'));
@@ -654,17 +743,23 @@ function bauBild(b) {
   // Kapitel 7 (ADR 0084): Maße an zusammengesetzten Körpern weichen den Kanten, Namen und einander aus wie die Strecken in eckigen Körpern.
   if (massTexte.length) {
     // Die Ellipsen der Zylinder zählen als Linienzüge mit, die hintere Hälfte des Bodens als verdeckt.
-    for (const t of b.teile.filter((x) => x.form === 'zylinder')) for (const [z, rr] of [[t.z, t.r], [t.z + t.h, t.r], ...(t.innen ? [[t.z + t.h, t.innen]] : [])]) {
-      const c = P([t.m[0], t.m[1], z]), ry = rr * (b.deckel === 'kreis' ? 1 : ELL), unten = z === t.z;
+    const kreise = (t) => (t.form === 'zylinder' ? [[t.z, t.r, 0], [t.z + t.h, t.r, 1], ...(t.innen ? [[t.z + t.h, t.innen, 1]] : [])] : t.form === 'kegel' ? [[t.kopf ? t.z + t.h : t.z, t.r, 0]] : t.form === 'halbkugel' ? [[t.z, t.r, 0]] : t.form === 'kugel' ? [[t.z + t.r, t.r, 0]] : []);
+    for (const t of b.teile) for (const [z, rr, o] of kreise(t)) {
+      const c = P([t.m[0] + o * (t.versatz?.[0] ?? 0), t.m[1] + o * (t.versatz?.[1] ?? 0), z]), ry = rr * (b.deckel === 'kreis' ? 1 : ELL), unten = z === t.z;
       for (let i = 0; i < 24; i++) {
         const w0 = (i * Math.PI) / 12, w1 = ((i + 1) * Math.PI) / 12, hinten = unten && i < 12;
         linie([c[0] + rr * Math.cos(w0), c[1] + ry * Math.sin(w0)], [c[0] + rr * Math.cos(w1), c[1] + ry * Math.sin(w1)], hinten || t.loch ? 'kante verdeckt' : 'kante');
       }
     }
-    entzerre(m, striche, [], massTexte, namen, { aussenZuerst: true });
+    // Der Umriss von Halbkugel und Kugel zählt ebenfalls als Linienzug.
+    for (const t of b.teile.filter((x) => x.form === 'halbkugel' || x.form === 'kugel')) {
+      const c = P([t.m[0], t.m[1], t.form === 'kugel' ? t.z + t.r : t.z]), halb = t.form === 'halbkugel', vz = halb && (t.kopf || t.innen) ? -1 : 1, n = halb ? 12 : 24;
+      for (let i = 0; i < n; i++) { const w0 = (i * Math.PI) / 12, w1 = ((i + 1) * Math.PI) / 12; linie([c[0] + t.r * Math.cos(w0), c[1] + vz * t.r * Math.sin(w0)], [c[0] + t.r * Math.cos(w1), c[1] + vz * t.r * Math.sin(w1)], t.innen ? 'kante verdeckt' : 'kante'); }
+    }
+    entzerre(m, striche, [], massTexte, [...namen, ...winkelTexte], { aussenZuerst: true });
     svg.append(...massTexte.filter((x) => x.zeiger).map((x) => x.zeiger));
   }
-  svg.append(...texte);
+  svg.append(...texte, ...winkelTexte);
   return svg;
 }
 
@@ -695,7 +790,7 @@ export function netzSvg(b, { klein = false } = {}) {
     svg.append(s('path', { d: `M${m.X(k.m[0])} ${m.Y(k.m[1])} L${m.X(a[0])} ${m.Y(a[1])} A${Z(k.r * m.k)} ${Z(k.r * m.k)} 0 ${k.bis - k.von > 180 ? 1 : 0} 0 ${m.X(e[0])} ${m.Y(e[1])} Z`, class: 'netzflaeche' }));
   }
   // Klasse 9, Kapitel 7 (ADR 0084): Hilfslinien im Netz, zum Beispiel die Seitenhöhe eines Seitendreiecks (gestrichelt).
-  for (const l of b.linien ?? []) svg.append(s('line', { x1: m.X(l.von[0]), y1: m.Y(l.von[1]), x2: m.X(l.bis[0]), y2: m.Y(l.bis[1]), class: 'masslinie' }));
+  for (const l of b.linien ?? []) svg.append(s('line', { x1: m.X(l.von[0]), y1: m.Y(l.von[1]), x2: m.X(l.bis[0]), y2: m.Y(l.bis[1]), class: l.weg ? 'innenstrecke' : 'masslinie' }));
   // Klasse 6, Kapitel 6: Maße am Netz (Kästchen), der Text steht außen neben der Strecke.
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
   for (const ms of b.masse ?? []) {
@@ -708,6 +803,8 @@ export function netzSvg(b, { klein = false } = {}) {
       : waag ? [0, my >= cy ? -8 : 18] : [mx <= cx ? -(10 + breit / 2) : 10 + breit / 2, 5];
     namen.push(s('text', { x: Z(m.X(mx) + dx), y: Z(m.Y(my) + dy), 'text-anchor': 'middle', class: 'masszahl' }, ms.t));
   }
+  // Klasse 10, Kapitel 3 (ADR 0088): freie Texte im Netz, zum Beispiel der Mittelpunktswinkel im Kreisausschnitt eines Kegelmantels.
+  for (const t of b.texte ?? []) namen.push(s('text', { x: m.X(t.p[0]), y: Z(m.Y(t.p[1]) + 5), 'text-anchor': 'middle', class: 'masszahl' }, t.t));
   svg.append(...namen);
   return svg;
 }
@@ -738,7 +835,7 @@ export function risseSvg(b, { klein = false } = {}) {
   return svg;
 }
 
-const NAMEN = { quader: 'Quader', prisma: 'Prisma', pyramide: 'Pyramide', zylinder: 'Zylinder', kegel: 'Kegel', kugel: 'Kugel', wuerfelbau: 'Würfelbau' };
+const NAMEN = { quader: 'Quader', prisma: 'Prisma', pyramide: 'Pyramide', zylinder: 'Zylinder', kegel: 'Kegel', kugel: 'Kugel', halbkugel: 'Halbkugel', wuerfelbau: 'Würfelbau' };
 function beschreibung(b) {
   if (b.art === 'netz') return `Netz aus ${(b.flaechen ?? []).length + (b.kreise ?? []).length + (b.sektoren ?? []).length} Flächen`;
   if (b.art === 'risse') return b.risse.map((r) => `${r.n ?? 'Ansicht'} mit ${r.zellen.length} Kästchen`).join(', ');

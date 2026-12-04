@@ -5856,10 +5856,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem P
 - `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 14 × 13; Strecke durch (1|5) und (4|5); Figur mit den Ecken (1|5) (4|5) (4|8) (1|8), Figur mit den Ecken (4|5) (9|5) (9|8) (4|8), Figur mit den Ecken (9|5) (13|5) (13|8) (9|8), Figur mit den Ecken (1|8) (4|8) (1|12))_ Lösung: **(1|5) (4|5) (1|1)**
 - `02` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 14 × 9; Strecke durch (11|3) und (11|6); Figur mit den Ecken (1|3) (5|3) (5|6) (1|6), Figur mit den Ecken (5|3) (7|3) (7|6) (5|6), Figur mit den Ecken (7|3) (11|3) (11|6) (7|6), Figur mit den Ecken (1|3) (5|3) (5|1) (1|1), Figur mit den Ecken (1|6) (5|6) (5|8) (1|8))_ Lösung: **(11|3) (13|3) (13|6) (11|6)**
 - `03` AFB I · _Kommunizieren_ · Aus einem Netz entsteht ein Prisma. / Kreuze dieses Netz an.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Grundflächen sind dunkler. / Zähle alle Flächen im Netz. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_ Lösung: **6**. Typische Fehler: 4 (koerper-unvollstaendig-gezaehlt), 2 (koerper-unvollstaendig-gezaehlt), 5 (koerper-unvollstaendig-gezaehlt).
+  - ☑ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 4 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Grundflächen sind dunkler. / Zähle alle Flächen im Netz. _(Bild: Netz auf Karopapier: 6 eckige Flächen)_ Lösung: **6**. Typische Fehler: 4 (koerper-unvollstaendig-gezaehlt), 2 (koerper-unvollstaendig-gezaehlt), 5 (koerper-unvollstaendig-gezaehlt).
 - `05` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz liegt eine Grundfläche in der Mitte. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 12 × 10; Strecke durch (8|2) und (4|2); Figur mit den Ecken (4|5) (8|5) (8|6) (4|6), Figur mit den Ecken (4|5) (8|5) (8|2) (4|2), Figur mit den Ecken (8|5) (8|6) (11|6) (11|5), Figur mit den Ecken (8|6) (4|6) (4|9) (8|9), Figur mit den Ecken (4|6) (4|5) (1|5) (1|6))_ Lösung: **(4|2) (8|2) (8|1) (4|1)**
 - `06` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 14 × 12; Strecke durch (9|5) und (9|7); Figur mit den Ecken (1|5) (4|5) (4|7) (1|7), Figur mit den Ecken (4|5) (9|5) (9|7) (4|7), Figur mit den Ecken (1|5) (4|5) (1|1), Figur mit den Ecken (1|7) (4|7) (1|11))_ Lösung: **(9|5) (13|5) (13|7) (9|7)**
 
@@ -5870,12 +5870,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem P
 - `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein rechtwinkliges Dreieck. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 3 Punkte antippen; Karogitter 14 × 10; Strecke durch (5|6) und (1|6); Figur mit den Ecken (1|4) (5|4) (5|6) (1|6), Figur mit den Ecken (5|4) (10|4) (10|6) (5|6), Figur mit den Ecken (10|4) (13|4) (13|6) (10|6), Figur mit den Ecken (1|4) (5|4) (1|1))_ Lösung: **(1|6) (5|6) (1|9)**
 - `02` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 18 × 13; Strecke durch (12|5) und (12|8); Figur mit den Ecken (1|5) (7|5) (7|8) (1|8), Figur mit den Ecken (7|5) (12|5) (12|8) (7|8), Figur mit den Ecken (1|5) (7|5) (4|1), Figur mit den Ecken (1|8) (7|8) (4|12))_ Lösung: **(12|5) (17|5) (17|8) (12|8)**
 - `03` AFB II · _Kommunizieren_ · Nur ein Netz lässt sich zu einem Prisma falten. / Kreuze dieses Netz an.
-  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Seitenflächen bilden zusammen einen Streifen. / Gib an, wie lang der Streifen ist. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 360 cm (umfang-flaeche-verwechselt), 4 cm (mantel-streifen), 9 cm (mantel-streifen).
+  - ☐ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☑ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+- `04` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Die Seitenflächen bilden zusammen einen Streifen. / Gib an, wie lang der Streifen ist. _(Bild: Netz einer Pyramide, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 360 cm (umfang-flaeche-verwechselt), 4 cm (mantel-streifen), 9 cm (mantel-streifen).
 - `05` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Rechteck. / Im Netz liegt eine Grundfläche in der Mitte. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 10 × 8; Strecke durch (7|5) und (3|5); Figur mit den Ecken (3|4) (7|4) (7|5) (3|5), Figur mit den Ecken (3|4) (7|4) (7|2) (3|2), Figur mit den Ecken (7|4) (7|5) (9|5) (9|4), Figur mit den Ecken (3|5) (3|4) (1|4) (1|5), Figur mit den Ecken (3|2) (7|2) (7|1) (3|1))_ Lösung: **(7|5) (3|5) (3|7) (7|7)**
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Finn sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Finn sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Falsch. / Beide Grundflächen liegen auf derselben Seite vom Streifen. / Eine Seite vom Prisma bleibt offen.
   - ☐ Falsch. / Es fehlt eine Seitenfläche.
   - ☐ Stimmt. / Das Netz hat zwei Grundflächen und drei Seitenflächen.
@@ -5887,16 +5887,16 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem P
 - `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist eine L-Form. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 6 Punkte antippen; Karogitter 16 × 10; Strecke durch (5|6) und (1|6); Figur mit den Ecken (1|4) (5|4) (5|6) (1|6), Figur mit den Ecken (5|4) (6|4) (6|6) (5|6), Figur mit den Ecken (6|4) (8|4) (8|6) (6|6), Figur mit den Ecken (8|4) (10|4) (10|6) (8|6), Figur mit den Ecken (10|4) (12|4) (12|6) (10|6), Figur mit den Ecken (12|4) (15|4) (15|6) (12|6), Figur mit den Ecken (1|4) (5|4) (5|3) (3|3) (3|1) (1|1))_ Lösung: **(1|6) (5|6) (5|7) (3|7) (3|9) (1|9)**
 - `02` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Trapez. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 13; Strecke durch (1|5) und (5|5); Figur mit den Ecken (1|5) (5|5) (5|8) (1|8), Figur mit den Ecken (5|5) (10|5) (10|8) (5|8), Figur mit den Ecken (10|5) (11|5) (11|8) (10|8), Figur mit den Ecken (11|5) (15|5) (15|8) (11|8), Figur mit den Ecken (1|8) (5|8) (2|12) (1|12))_ Lösung: **(1|5) (5|5) (2|1) (1|1)**
 - `03` AFB II · _Kommunizieren_ · Kreuze das Netz an, das sich zu einem Prisma falten lässt.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ D _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
 - `04` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Dreieck. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 18 × 12; Strecke durch (12|5) und (12|7); Figur mit den Ecken (1|5) (7|5) (7|7) (1|7), Figur mit den Ecken (7|5) (12|5) (12|7) (7|7), Figur mit den Ecken (1|5) (7|5) (4|1), Figur mit den Ecken (1|7) (7|7) (4|11))_ Lösung: **(12|5) (17|5) (17|7) (12|7)**
 - `05` AFB II · _Kommunizieren_ · Ein Prisma hat ein rechtwinkliges Dreieck mit den Seiten 3 cm, 4 cm und 5 cm als Grundfläche. / Es ist 2 cm hoch. / Kreuze das Netz an, das zu diesem Prisma gehört. Ein Kästchen ist 1 cm lang.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jonas hat ein Netz gezeichnet und sagt: „Ich habe zwei Dreiecke und drei Rechtecke. Also wird es ein Prisma.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Jonas hat ein Netz gezeichnet und sagt: „Ich habe zwei Dreiecke und drei Rechtecke. Also wird es ein Prisma.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Falsch. Eine Grundfläche liegt falsch herum und passt beim Falten nicht.
   - ☐ Stimmt. Die Grundflächen liegen oben und unten.
   - ☐ Stimmt. Die Zahl der Flächen ist richtig, mehr muss man nicht prüfen.
@@ -5909,18 +5909,18 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Falte das Netz in Gedanken zu einem P
 - `01` AFB I · _Kommunizieren_ · Die Grundfläche von dem Prisma ist ein Trapez. / Im Netz fehlt eine Grundfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 13; Strecke durch (11|8) und (10|8); Figur mit den Ecken (1|5) (5|5) (5|8) (1|8), Figur mit den Ecken (5|5) (10|5) (10|8) (5|8), Figur mit den Ecken (10|5) (11|5) (11|8) (10|8), Figur mit den Ecken (11|5) (15|5) (15|8) (11|8), Figur mit den Ecken (1|5) (5|5) (2|1) (1|1))_ Lösung: **(11|12) (7|12) (10|8) (11|8)**
 - `02` AFB II · _Kommunizieren_ · Die Grundfläche von dem Prisma ist eine L-Form. / Im Netz fehlt eine Seitenfläche. / Sie hängt an der roten Kante. / Tippe ihre Ecken der Reihe nach an. _(Gitterzeichnen, 4 Punkte antippen; Karogitter 16 × 11; Strecke durch (12|4) und (12|7); Figur mit den Ecken (1|4) (5|4) (5|7) (1|7), Figur mit den Ecken (5|4) (6|4) (6|7) (5|7), Figur mit den Ecken (6|4) (9|4) (9|7) (6|7), Figur mit den Ecken (9|4) (11|4) (11|7) (9|7), Figur mit den Ecken (11|4) (12|4) (12|7) (11|7), Figur mit den Ecken (1|4) (5|4) (5|3) (2|3) (2|1) (1|1), Figur mit den Ecken (1|7) (5|7) (5|8) (2|8) (2|10) (1|10))_ Lösung: **(12|4) (15|4) (15|7) (12|7)**
 - `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, die sich zu einem Prisma falten lassen.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☑ E _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-- `04` AFB III · _Kommunizieren_ · Aus dem Netz im Bild entsteht kein Prisma. / Kreuze die Erklärung an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ D _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☑ E _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+- `04` AFB III · _Kommunizieren_ · Aus dem Netz im Bild entsteht kein Prisma. / Kreuze die Erklärung an. _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
   - ☐ Die Grundflächen liegen beide auf derselben Seite vom Papierstreifen.
   - ☑ Eine Seitenfläche ist zu schmal. Ihre Breite passt nicht zur Seite der Grundfläche.
   - ☐ Die Grundflächen müssten Rechtecke sein.
   - ☐ Es sind zu wenige Flächen.
-- `05` AFB II · _Kommunizieren_ · Das Prisma zu diesem Netz hat 9 Kanten. / Im Netz hängen die 5 Flächen an 4 Faltkanten zusammen. / Gib an, wie viele Kanten man beim Zusammenbauen noch kleben muss. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_ Lösung: **5**. Typische Fehler: 9 (netz-kleben), 4 (netz-kleben), 6 (netz-kleben).
-- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida sagt: „In einem Netz dürfen beide Grundflächen an derselben Seitenfläche hängen.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `05` AFB II · _Kommunizieren_ · Das Prisma zu diesem Netz hat 9 Kanten. / Im Netz hängen die 5 Flächen an 4 Faltkanten zusammen. / Gib an, wie viele Kanten man beim Zusammenbauen noch kleben muss. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_ Lösung: **5**. Typische Fehler: 9 (netz-kleben), 4 (netz-kleben), 6 (netz-kleben).
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Ida sagt: „In einem Netz dürfen beide Grundflächen an derselben Seitenfläche hängen.“ / Beurteile die Aussage mit dem Bild. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Stimmt. Beim Falten liegen sich die Grundflächen dann gegenüber.
   - ☐ Falsch. Dann liegen die Grundflächen beim Falten aufeinander.
   - ☐ Falsch. Die Grundflächen müssen immer an verschiedenen Seitenflächen hängen.
@@ -5937,42 +5937,42 @@ Baut auf: 8.6.2-N1 (Ich kann das Bandnetz und das Sternnetz eines Prismas vervol
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe drei Dinge: die Zahl der Flächen, ihre Größe und ihre Lage. *Beispiel:* Die zwei Grundflächen liegen auf verschiedenen Seiten vom Streifen. *Lösungsschritt:* Jede Seitenfläche ist so breit wie eine Seite der Grundfläche.
 
 - `01` AFB I · _Kommunizieren_ · Ein Netz ist richtig. / Kreuze das richtige Netz von einem Prisma an.
-  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
-  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Lena sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☐ A _(Bild: Netz auf Karopapier: 4 eckige Flächen)_
+  - ☑ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Lena sagt: „Aus diesem Netz entsteht ein Prisma.“ / Beurteile die Aussage. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Stimmt. / Alle Flächen sind da und liegen richtig.
   - ☐ Falsch. / Beide Grundflächen liegen auf derselben Seite.
-- `03` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib an, wie viele Ecken die Grundfläche hat. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_ Lösung: **3**. Typische Fehler: 5 (koerper-unvollstaendig-gezaehlt), 6 (koerper-unvollstaendig-gezaehlt), 4 (koerper-unvollstaendig-gezaehlt).
+- `03` AFB I · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib an, wie viele Ecken die Grundfläche hat. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_ Lösung: **3**. Typische Fehler: 5 (koerper-unvollstaendig-gezaehlt), 6 (koerper-unvollstaendig-gezaehlt), 4 (koerper-unvollstaendig-gezaehlt).
 - `04` AFB I · _Kommunizieren_ · Ein Prisma hat ein Dreieck als Grundfläche. / Kreuze sein Netz an.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
-- `05` AFB II · _Kommunizieren_ · Aus dem Netz soll ein Prisma werden. / Eine Fläche fehlt noch. / Kreuze an, welche Fläche fehlt. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , ,  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 4 eckige Flächen)_
+- `05` AFB II · _Kommunizieren_ · Aus dem Netz soll ein Prisma werden. / Eine Fläche fehlt noch. / Kreuze an, welche Fläche fehlt. _(Bild: Netz auf Karopapier: 4 eckige Flächen)_
   - ☑ eine Seitenfläche
   - ☐ eine Grundfläche
   - ☐ eine Seitenfläche und eine Grundfläche
 - `06` AFB I · _Kommunizieren_ · Die Netze haben eine Grundfläche in der Mitte. / Kreuze das richtige Netz von einem Prisma an.
-  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ B _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☑ C _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst den Streifen aus allen Seitenflächen. *Beispiel:* Dreieck mit 3 cm, 4 cm und 5 cm: Der Streifen ist 3 cm + 4 cm + 5 cm = 12 cm lang. *Lösungsschritt:* Addiere alle Seiten der Grundfläche. Das ist die Länge vom Streifen.
 
 - `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **24**. Typische Fehler: 12 (sach-schritt-vergessen), 18 (mantel-streifen), 8 (mantel-streifen).
-- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Mara hat das Netz im Bild gezeichnet. / Mara sagt: „Daraus kann ich ein Prisma falten.“ / Beurteile die Aussage. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `02` AFB I · _Argumentieren (+ Kommunizieren)_ · Mara hat das Netz im Bild gezeichnet. / Mara sagt: „Daraus kann ich ein Prisma falten.“ / Beurteile die Aussage. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Falsch. / Eine Grundfläche liegt falsch herum.
   - ☐ Falsch. / Es fehlt eine Seitenfläche.
   - ☐ Stimmt. / Es sind zwei Grundflächen und drei Seitenflächen.
 - `03` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / Miss den Streifen aus allen Seitenflächen. / Gib seine Länge an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **10 cm**. Typische Fehler: 300 cm (umfang-flaeche-verwechselt), 9 cm (mantel-streifen), 4 cm (mantel-streifen).
 - `04` AFB I · _Kommunizieren_ · Die Grundfläche von einem Prisma ist ein Dreieck. / Die Seiten sind 3 cm, 4 cm und 5 cm lang. / Das Prisma ist 3 cm hoch. / Ein Kästchen ist 1 cm lang. / Kreuze das Netz von diesem Prisma an.
-  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-- `05` AFB II · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib den Umfang der Grundfläche an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 60 cm (umfang-flaeche-verwechselt), 360 cm (umfang-flaeche-verwechselt), 8 cm (mantel-streifen).
-- `06` AFB III · _Kommunizieren_ · Emre prüft das Netz im Bild. / Kreuze das richtige Urteil an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☑ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+- `05` AFB II · _Kommunizieren_ · Das Bild zeigt das Netz von einem Prisma. / Gib den Umfang der Grundfläche an. _(Bild: Netz einer Pyramide, Maße 4 cm, 5 cm, 3 cm, 3 cm)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **12 cm**. Typische Fehler: 60 cm (umfang-flaeche-verwechselt), 360 cm (umfang-flaeche-verwechselt), 8 cm (mantel-streifen).
+- `06` AFB III · _Kommunizieren_ · Emre prüft das Netz im Bild. / Kreuze das richtige Urteil an. _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
   - ☐ Kein Prisma: Die Seitenflächen sind verschieden breit.
   - ☑ Kein Prisma: Beide Grundflächen liegen auf derselben Seite.
   - ☐ Ein Prisma: Die Zahl der Flächen stimmt.
@@ -5984,12 +5984,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne zuerst den Streifen aus allen
 - `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **32**. Typische Fehler: 16 (sach-schritt-vergessen), 24 (mantel-streifen), 10 (mantel-streifen).
 - `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / Gib den Flächeninhalt vom Streifen aus allen Seitenflächen an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **56 cm²**. Typische Fehler: 1,6 cm² (umfang-flaeche-verwechselt), 80 cm² (prisma-grundflaeche-vergessen), 10,5 cm² (mantel-streifen).
 - `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, aus denen ein Prisma entsteht.
-  - ☑ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
-  - ☐ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+  - ☑ A _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☑ B _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ C _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
+  - ☐ D _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
 - `04` AFB I · _Kommunizieren_ · Ein Prisma hat ein Trapez als Grundfläche. Die Seiten sind 8 cm, 5 cm, 2 cm, 5 cm lang. / Die Körperhöhe ist 3 cm. / Gib an, wie lang der Streifen aus allen Seitenflächen im Netz ist. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **20 cm**. Typische Fehler: 600 cm (umfang-flaeche-verwechselt), 18 cm (mantel-streifen), 26 cm (mantel-streifen).
-- `05` AFB II · _Kommunizieren_ · Das Netz im Bild ist falsch. / Kreuze die Erklärung an. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , ,  cm²)_
+- `05` AFB II · _Kommunizieren_ · Das Netz im Bild ist falsch. / Kreuze die Erklärung an. _(Bild: Netz auf Karopapier: 5 eckige Flächen)_
   - ☑ Eine Grundfläche ist gespiegelt und passt beim Falten nicht.
   - ☐ Es fehlt eine Fläche.
   - ☐ Der Streifen ist zu kurz.
@@ -6007,11 +6007,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das ganze Netz ist so groß wie die O
 - `01` AFB I · _Kommunizieren_ · **[Heftaufgabe]** Zeichne ein Sternnetz von dem Prisma in dein Heft: eine Grundfläche in der Mitte. / Gib den Flächeninhalt von deinem ganzen Netz an. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **42 cm²**. Typische Fehler: 30 cm² (prisma-grundflaeche-vergessen), 36 cm² (prisma-grundflaeche-vergessen), 18 cm² (volumen-oberflaeche-verwechselt).
 - `02` AFB II · _Kommunizieren_ · **[Heftaufgabe]** Zeichne das Netz von dem Prisma in dein Heft. / 1 cm sind 2 Kästchen. / Die Grundfläche ist eine L-Form. / Gib an, wie viele Kästchen lang der Streifen aus allen Seitenflächen ist. _(Bild: koerper)_ Lösung: **28**. Typische Fehler: 14 (sach-schritt-vergessen), 22 (mantel-streifen), 8 (mantel-streifen).
 - `03` AFB II · _Kommunizieren_ · Kreuze alle Netze an, die falsch sind.
-  - ☐ A _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☑ B _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☑ C _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☑ D _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
-  - ☐ E _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Flächeninhalte in den Flächen: , , , , ,  cm²)_
+  - ☐ A _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☑ B _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☑ C _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☑ D _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
+  - ☐ E _(Bild: Netz auf Karopapier: 6 eckige Flächen)_
 - `04` AFB III · _Kommunizieren_ · Ein Prisma hat ein Dreieck mit drei verschieden langen Seiten als Grundfläche. / Im Bandnetz hängt eine Grundfläche oben am Streifen, die andere unten an derselben Seitenfläche. / Kreuze an, wie die zwei Grundflächen zueinander liegen müssen.
   - ☐ Eine ist um 180° gedreht.
   - ☑ Sie sind Spiegelbilder voneinander. Die Spiegelachse läuft längs durch den Streifen.
@@ -6044,7 +6044,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne jede Fläche für sich aus. *B
   | Seitenfläche 3 | 3 · 7 | **21** |
   | Oberflächeninhalt | alle Flächen zusammen | **96** |
 
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Netz von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: Netz eines Quaders, Flächenpaare in drei Farben, Maße 4 cm, 5 cm, 3 cm, 2 cm)_ 
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt das Netz von einem Prisma. / Berechne den Oberflächeninhalt. / Fülle die Tabelle aus. _(Bild: Netz einer Pyramide, Maße 4 cm, 5 cm, 3 cm, 2 cm)_ 
 
   | Fläche | Rechnung | Größe in cm² |
   |---|---|---|
@@ -7889,6 +7889,21 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `pot-bruch-exponent` | Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5). | Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2. | Du liest einen Bruch als Exponent jetzt als Wurzel. |
 | `pot-wurzel-vertauscht` | Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³). | Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x². | Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent. |
 | `pot-summe` | Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²). | Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24. | Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an. |
+| `keg-hoehe-mantellinie` | Verwechselt beim Kegel die Körperhöhe h_K und die Mantellinie s (rechnet das Volumen mit s oder den Mantel mit h_K). | Die Körperhöhe steht senkrecht auf der Grundfläche, die Mantellinie liegt schräg auf dem Mantel. V braucht h_K, M braucht s. | Du nimmst jetzt h_K für das Volumen und s für den Mantel. |
+| `keg-drittel-vergessen` | Rechnet beim Volumen des Kegels π · r² · h_K wie beim Zylinder und teilt nicht durch 3. | Dreimal der Kegel füllt den Zylinder mit gleichem Radius und gleicher Körperhöhe. V = 1⁄3 · π · r² · h_K. | Du teilst beim Volumen des Kegels jetzt durch 3. |
+| `keg-mantel-zwei-pi` | Rechnet den Mantel des Kegels mit 2 · π · r · s wie beim Zylinder. | Der Mantel des Kegels ist ein Kreisausschnitt, kein Rechteck: M = π · r · s. | Du rechnest den Mantel des Kegels jetzt mit π · r · s. |
+| `keg-netz-winkel` | Rechnet den Mittelpunktswinkel des Mantels verkehrt (360° · s : r) oder hält den Mantel für einen Halbkreis. | Der Bogen des Mantels ist so lang wie der Umfang des Grundkreises: α = 360° · r : s. | Du rechnest den Winkel im Netz jetzt mit r geteilt durch s. |
+| `keg-oeffnung-halb` | Gibt als Öffnungswinkel nur den halben Winkel an der Spitze an (den Winkel im rechtwinkligen Teildreieck). | Das Teildreieck aus r, h_K und s hat an der Spitze den halben Öffnungswinkel. Verdopple ihn. | Du verdoppelst jetzt den halben Winkel an der Spitze. |
+| `kug-hochzahl` | Vertauscht bei der Kugel die Hochzahlen: rechnet das Volumen mit r² oder den Oberflächeninhalt mit r³. | Ein Volumen hat drei Längen als Faktoren (r³), eine Fläche zwei (r²). V = 4⁄3 · π · r³, O = 4 · π · r². | Du nimmst jetzt r³ für das Volumen und r² für die Oberfläche. |
+| `kug-vier-drittel` | Lässt beim Volumen der Kugel den Faktor 4⁄3 weg oder rechnet mit 3⁄4 oder 4. | V = 4⁄3 · π · r³. Tippe 4 : 3 · π · r³ in den Taschenrechner. | Du rechnest das Volumen der Kugel jetzt mit 4⁄3. |
+| `kug-wurzel-falsch` | Zieht beim Rückwärtsrechnen die falsche Wurzel (√ statt ∛ beim Volumen) oder vergisst die Wurzel. | Steht r³ da, brauchst du die dritte Wurzel. Steht r² da, die Quadratwurzel. | Du ziehst bei r³ jetzt die dritte Wurzel. |
+| `kug-halbkugel-kreis` | Vergisst bei der Oberfläche der Halbkugel die ebene Kreisfläche oder zählt sie mit, obwohl sie offen oder verklebt ist. | Die Wölbung der Halbkugel ist 2 · π · r². Die Kreisfläche π · r² kommt nur dazu, wenn sie außen liegt. | Du achtest bei der Halbkugel jetzt auf die Kreisfläche. |
+| `kug-ein-kreis` | Rechnet den Oberflächeninhalt der Kugel mit π · r² (ein Kreis) oder 2 · π · r². | Die Kugel hat eine Oberfläche so groß wie vier Kreise mit ihrem Radius: O = 4 · π · r². | Du rechnest die Oberfläche der Kugel jetzt mit 4 · π · r². |
+| `dichte-vergessen` | Gibt das Volumen als Masse an oder teilt durch die Dichte, statt malzunehmen. | Die Dichte sagt, wie viel Gramm ein Kubikzentimeter wiegt: Masse = Volumen · Dichte. | Du nimmst das Volumen jetzt mit der Dichte mal. |
+| `cav-schief-anders` | Meint, ein schiefer Körper habe ein anderes Volumen als der gerade Körper mit gleicher Grundfläche und gleicher Körperhöhe. | Verschiebe einen Stapel Münzen: Jede Schicht bleibt gleich groß. Gleiche Grundfläche und gleiche Höhe heißt gleiches Volumen (Satz von Cavalieri). | Du weißt jetzt: Schief gestapelt bleibt das Volumen gleich. |
+| `hohlraum-addiert` | Addiert den Hohlraum oder die Bohrung zum Volumen, statt sie abzuziehen (oder zieht bei der Oberfläche die Innenfläche ab). | Was herausgenommen wird, fehlt im Volumen: abziehen. Die Wand des Hohlraums kommt aber zur Oberfläche dazu. | Du ziehst den Hohlraum jetzt ab. |
+| `streckenzug-netz` | Überträgt einen Streckenzug auf dem Körper falsch ins Netz (falsche Fläche, falsche Richtung) oder rechnet die Luftlinie. | Geh den Weg Fläche für Fläche nach. Im Netz liegen die Seitenflächen nebeneinander, der Weg geht dort geradeaus weiter. | Du verfolgst den Streckenzug jetzt Fläche für Fläche im Netz. |
+| `prozent-vergleich-grundwert` | Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird). | „Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A. | Du teilst jetzt durch den Vergleichswert. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

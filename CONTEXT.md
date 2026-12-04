@@ -146,8 +146,28 @@ _Avoid_: Potenzregeln für Summen, Hochzahlregeln
 Die Term-Eingabe für Potenzen ab Niveaustufe M in Klasse 10 Kapitel 2, mit der Taste xʸ für beliebige ganze Exponenten und Brüche als Exponenten. Ein Term ist **fertig**, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben. „Schreibe ohne negativen Exponenten“ ist eine eigene Aufgabenart mit Bruch. F und G tragen nur den Exponenten in eine Lücke ein.
 _Avoid_: Hochzahl-Taste, Caret-Eingabe
 
+**Kegel, Mantellinie, Achsenschnitt**:
+Der Kegel (Klasse 10 Kapitel 3) hat einen Kreis als Grundfläche, eine **Spitze** und einen gewölbten **Mantel**. Die **Mantellinie** s läuft auf dem Mantel von der Spitze zum Rand der Grundfläche; mit Radius und Körperhöhe bildet sie ein rechtwinkliges Teildreieck (s² = r² + h_K²). Der **Achsenschnitt** ist der Schnitt längs durch die Spitze, ein gleichschenkliges Dreieck; das Wort steht ab G. Der **Öffnungswinkel** liegt an der Spitze des Achsenschnitts (ab M).
+_Avoid_: Seitenlinie, Seitenhöhe (gehört zur Pyramide), Mantelfläche, Höhe ohne Zusatz
+
+**Kegelnetz**:
+Das Netz eines Kegels: der Mantel als **Kreisausschnitt** mit dem Radius s und dem **Mittelpunktswinkel** α = 360° · r : s, dazu der Grundkreis. Der Bogen des Kreisausschnitts ist so lang wie der Umfang des Grundkreises. F erkennt das Netz, die Formel für α gibt es ab M.
+_Avoid_: Kreissektor, Tortenstück, Abwicklung
+
+**Kugel, Halbkugel**:
+Die Kugel hat nur den Radius r (V = 4⁄3 · π · r³, O = 4 · π · r²). Die **Halbkugel** hat das halbe Volumen; ihre Oberfläche besteht aus der **Wölbung** (2 · π · r²) und, wenn sie mitzählt, der ebenen Kreisfläche. Eine **Hohlkugel** hat innen eine kleinere Kugel als Hohlraum.
+_Avoid_: Kugelfläche für das Volumen, Kuppel als Fachwort, halbe Oberfläche ohne zu sagen, ob der Kreis mitzählt
+
+**Satz von Cavalieri**:
+Abstecher in Klasse 10 Kapitel 3: Haben zwei Körper die gleiche Körperhöhe und in jeder Höhe gleich große Schnittflächen, dann haben sie das gleiche Volumen. Ein **schiefer Körper** (die Deckfläche oder die Spitze ist zur Seite verschoben) hat deshalb das Volumen des **geraden Körpers** mit gleicher Grundfläche und Körperhöhe. F und G arbeiten am Münzstapel, das Wort „Cavalieri“ steht ab M.
+_Avoid_: Prinzip von Cavalieri, schräger Körper, Höhe entlang der schrägen Kante
+
+**Zusammengesetzter Körper (Klasse 10)**:
+Ein Körper aus **Teilkörpern** (Zylinder, Kegel, Halbkugel, Kugel, Quader, Pyramide). Volumen: Teile addieren, **Hohlräume** abziehen. Oberflächeninhalt: alles, was außen liegt oder in einem Hohlraum berührt werden kann; die **Klebefläche**, an der sich zwei Teilkörper berühren, zählt bei beiden nicht. Ein **Drehkörper** entsteht, wenn sich eine Fläche um eine Achse dreht (ab M).
+_Avoid_: Verbundkörper, Kontaktfläche, Rotationskörper
+
 **Prüfungsaufgaben**:
-Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“).
+Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“). In Kapitel 3 „Körper“ gilt die Regel: lang und mehrteilig auf M und E (Tipi, Burgturm, Pyramide im Kegel), kurz auf F und G.
 _Avoid_: Probeprüfung (ein ganzer Prüfungsdurchgang ist eine spätere Idee)
 
 **Rundungstoleranz**:
@@ -409,7 +429,7 @@ Alle Seitenflächen eines Prismas zusammen. Abgewickelt ist der Mantel ein Recht
 _Avoid_: Mantelfläche, Seitenfläche (meint nur ein Rechteck)
 
 **Körperhöhe**:
-Der Abstand der zwei Grundflächen eines Prismas oder Zylinders, bei der Pyramide der Abstand der Spitze von der Grundfläche, geschrieben h_K. Die Höhe h gehört dagegen zur Grundfläche, zum Beispiel zum Dreieck. In zusammengesetzten Körpern aus Klasse 9 Kapitel 7 heißt die Höhe eines Teilzylinders kurz h.
+Der Abstand der zwei Grundflächen eines Prismas oder Zylinders, bei der Pyramide der Abstand der Spitze von der Grundfläche, geschrieben h_K. Die Höhe h gehört dagegen zur Grundfläche, zum Beispiel zum Dreieck. In zusammengesetzten Körpern aus Klasse 9 Kapitel 7 heißt die Höhe eines Teilzylinders kurz h. Beim Kegel ist die Körperhöhe der Abstand der Spitze von der Grundfläche; sie ist kürzer als die Mantellinie.
 _Avoid_: Höhe (allein, beim Prisma), Länge, Tiefe
 
 **Seitenhöhe**:
