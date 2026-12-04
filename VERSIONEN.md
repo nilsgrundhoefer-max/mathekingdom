@@ -8,6 +8,28 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.107 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Lineare und quadratische Funktionen“ da. Du wiederholst Geraden, Parabeln und Gleichungssysteme und rechnest dann wie in der Abschlussprüfung: Schnittpunkte, Nullstellen und Gleichungen von Parabeln.
+- Im Abstecher „Quadratische Gleichungen grafisch lösen“ zeichnest du eine Normalparabel und eine Gerade und liest die Lösungen ab.
+- Im Abstecher „Quadratische Ungleichungen“ findest du heraus, wo eine Parabel über oder unter der x-Achse liegt. Die Lösung zeigst du auch an einer Zahlengeraden mit zwei Grenzen.
+- Auf dem E-Niveau gibt es Aufgaben mit vielen richtigen Antworten: „Gib eine Parabel an, die …“. Jede Parabel, die passt, zählt.
+- Am Ende des Kapitels üben Prüfungsaufgaben mit mehreren Teilen, zum Beispiel zum Frosch, zum Brückenbogen und zur Golden Gate Bridge.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 5 „Lineare und quadratische Funktionen“ mit 7 Unterkapiteln und den Abstechern „Quadratische Gleichungen grafisch lösen“ und „Quadratische Ungleichungen“, 15 Lernzielen und 360 Aufgaben (ADR 0090).
+- F und G wiederholen auf dem Niveau der Klassen 8 und 9, M und E rechnen auf Prüfungsniveau (quadratische Ergänzung, Lösungsformel, Gleichungssysteme mit Klammern und Brüchen, Parameter, Fehlersuche).
+- Die Normalform heißt y = x² + px + q. Nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Prüfung; der Merkzettel weist darauf hin.
+- Das Bild heißt „Schaubild“. Bei Parabeln heißt es auf F und G „Kreuzung“, ab M „Schnittpunkt“, „Berührpunkt“ nur auf E.
+- Taschenrechner nur ab M bei krummen Wurzeln, Abständen und Winkeln (11 Aufgaben). Abstand zweier Punkte und Steigungswinkel ab M, Dreiecksflächen in den Prüfungsaufgaben.
+- Offene Aufgaben auf E: Das Kind gibt den Scheitel einer Parabel an, die zum Beispiel keinen gemeinsamen Punkt mit einer Geraden hat. Jeder passende Scheitel zählt.
+- 12 Heftaufgaben, je eine auf M und E bei L2, S2, Y2, N2, B1 und P1, jede mit Kontrollwerten.
+- Bildkärtchen zeigen jetzt auch Zahlengeraden; die Zahlengerade gibt es mit zwei Grenzen (zwischen zwei Zahlen oder links und rechts davon).
+- 6 neue Fehlvorstellungen: „Abstand ohne Wurzel“, „Steigung als Winkel genommen“, „p und q aus der Scheitelform abgelesen“, „nur eine Grenze angegeben“, „falscher Bereich bei der Ungleichung“ und „Mitte der Nullstellen falsch bestimmt“.
+
 ## 0.106 vom 04.12.2026
 
 ### Schüler

@@ -32,6 +32,7 @@ import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pru
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
 import { pruefeParabel9Aufgabe, istParabel9Lernziel, parabel9Gleichungen } from './pruefe-parabeln9.mjs';
+import { pruefeFunktion10Aufgabe, istFunktion10Lernziel, funktion10Gleichungen, funktion10HatBild } from './pruefe-funktionen10.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
 import { pruefeZuordnungAufgabe, zGleichungen, zuordnungHatBild } from './pruefe-zuordnungen.mjs';
 import { pruefeDatenAufgabe, datenHatBild } from './pruefe-daten.mjs';
@@ -150,6 +151,8 @@ let kreis9Modus = false;
 let zylinder9Modus = false;
 let zufall9Modus = false;
 let parabel9Modus = false;
+// Klasse 10 Kapitel 5 (ADR 0090): das Lernziel, nach dem sich richtet, welcher Prüfer die Rechnungen liest (Geraden, Gleichungssysteme, Parabeln).
+let funk10Modus = false;
 // Die Prüfung arbeitet auf einer Kopie, damit sie am Pool nichts verändert.
 
 // Ein Satz, der fürs Heft beauftragt: „Im Heft: …“ oder ein Auftrag (Verb am Satzanfang) mit „ins Heft“, „in dein Heft“, „im Heft“.
@@ -207,6 +210,7 @@ function gleichungenIn(text) {
   if (potenz10Modus) return potenz10Gleichungen(text);
   if (koerper10Modus) return koerper10Gleichungen(text);
   if (exp10Modus) return exp10Gleichungen(text);
+  if (funk10Modus) return funktion10Gleichungen(text, funk10Modus);
   if (parabel9Modus) return parabel9Gleichungen(text);
   if (kreis9Modus) return kreis9Gleichungen(text);
   if (zylinder9Modus) return zylinder9Gleichungen(text);
@@ -331,7 +335,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel) || istExp10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel) || istExp10Lernziel(a.lernziel) || istFunktion10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2071,6 +2075,8 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (istZins8Lernziel(a.lernziel) && zins8HatBild(a))
   // Klasse 10, Kapitel 4 (ADR 0089): Die Tabelle zum Ausfüllen ist das Bild der Aufgabe.
   || (istExp10Lernziel(a.lernziel) && exp10HatBild(a))
+  // Klasse 10, Kapitel 5 (ADR 0090): Wertetabellen zum Ausfüllen und Bildkarten sind das Bild der Aufgabe.
+  || (istFunktion10Lernziel(a.lernziel) && funktion10HatBild(a))
   // Klasse 6 Kapitel 3: Bildkarten sind das Bild der Aufgabe.
   || (a.optionen ?? []).some((o) => o.bild);
 
@@ -2125,7 +2131,7 @@ function pruefeFormat(a) {
       if (new Set(a.paare.map((p) => rechne(p.rechts))).size !== a.paare.length) melde(a.id, 'zwei Paare haben denselben Wert');
     }
     // Mit Nachweis: Zu jedem Paar gehört eine Rechnung, in der seine Zahlen vorkommen.
-    if (a.nachweis && !groessenModus && !parabel9Modus) for (const p of a.paare) {
+    if (a.nachweis && !groessenModus && !parabel9Modus && !funk10Modus) for (const p of a.paare) {
       const z = zahlenIn(`${p.links} ${p.rechts}`);
       // Ein Nachweis mit eigener Art (Zahlwort, römisch, Zweiersystem) prüft das Paar selbst.
       if (z.length && !a.nachweis.some((n) => (typeof n === 'string' ? z.every((x) => zahlenIn(n).includes(x)) : n?.art && z.every((x) => zahlenImObjekt(n).includes(x))))) melde(a.id, `Paar „${p.links}“ und „${p.rechts}“ steht nicht im Nachweis`);
@@ -2475,6 +2481,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   koerper10Modus = istKoerper10Lernziel(a.lernziel);
   exp10Modus = istExp10Lernziel(a.lernziel);
   parabel9Modus = istParabel9Lernziel(a.lernziel);
+  funk10Modus = istFunktion10Lernziel(a.lernziel) ? a.lernziel : false;
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
   zufall9Modus = istZufall9Lernziel(a.lernziel);
@@ -2536,6 +2543,15 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
     for (const x of pruefeExp10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
     exp10Modus = false;
+    continue;
+  }
+  // Klasse 10, Kapitel 5 (ADR 0090): Der eigene Prüfer gibt jede Aufgabe an den Prüfer der Klasse 8 oder 9 weiter und rechnet Neues selbst nach (tools/pruefe-funktionen10.mjs).
+  if (funk10Modus) {
+    if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
+    for (const x of pruefeFunktion10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    funk10Modus = false;
+    if (a.niveau === 'F' && !hatBild(a)) melde(a.id, 'auf F braucht jede Aufgabe ein Bild');
+    if (a.niveau === 'F' && a.afb === 3) melde(a.id, 'auf F gibt es keinen Anforderungsbereich III');
     continue;
   }
   // Klasse 9, Kapitel 5 (ADR 0082): Der eigene Prüfer rechnet jede Parabel nach (tools/pruefe-parabeln9.mjs).
@@ -2753,6 +2769,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   koerper10Modus = k.id === '10.3';
   exp10Modus = k.id === '10.4';
   parabel9Modus = k.id === '9.5';
+  funk10Modus = k.id === '10.5' ? `${u.id}-` : false;
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
   zufall9Modus = k.id === '9.8';
@@ -2799,6 +2816,7 @@ potenz10Modus = false;
 koerper10Modus = false;
 exp10Modus = false;
 parabel9Modus = false;
+funk10Modus = false;
 kreis9Modus = false;
 zylinder9Modus = false;
 zufall9Modus = false;

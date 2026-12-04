@@ -884,11 +884,11 @@ Baut auf: 7.4.2-U2 (Ich kann Gleichungen mit der Variable auf beiden Seiten durc
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ungleichung hat viele Lösungen. An der Zahlengeraden sind alle Lösungen markiert. *Beispiel:* x < 4 heißt: alle Zahlen links von 4. Die 4 gehört nicht dazu. *Lösungsschritt:* Schau ins Bild: Liegt die Markierung links oder rechts von der Zahl? Ist der Punkt leer oder voll?
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: Zahlengerade von 2 bis 12. Markiert sind alle Zahlen rechts von 7. Bei 7 ist ein leerer Kreis.)_
   - ☐ x < 7
   - ☐ x ≥ 7
   - ☑ x > 7
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Kreuze alle Lösungen an. _(Bild: ungleichungsbild)_
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Kreuze alle Lösungen an. _(Bild: Zahlengerade von 6 bis 16. Markiert sind alle Zahlen links von 11. Bei 11 ist ein leerer Kreis.)_
   - ☐ 15
   - ☑ 8
   - ☐ 11
@@ -896,11 +896,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ungleichung hat viele Lösungen.
   - ☐ 12
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · x + 4 < 11 / Lies die Grenze aus der Tabelle ab. / Lösung: x < ▢ _(Tabelle: x | 5 | 6 | 7 | 8 | 9 / x + 4 | 9 | 10 | 11 | 12 | 13)_ Lösung: a = **7**
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · 5x < 25 / Löse die Ungleichung mit der Tabelle. _(Tabelle: x | 3 | 4 | 5 | 6 | 7 / 5x | 15 | 20 | 25 | 30 | 35)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x < 5**. Typische Fehler: 20 (gl-teilen-statt), 25 (gl-seitenwert-statt-x).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Paket wiegt x Kilogramm. / Es ist leichter als 5 Kilogramm. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Paket wiegt x Kilogramm. / Es ist leichter als 5 Kilogramm. / Wähle die passende Ungleichung. _(Bild: Zahlengerade von 0 bis 10. Markiert sind alle Zahlen links von 5. Bei 5 ist ein leerer Kreis.)_
   - ☑ x < 5
   - ☐ x > 5
   - ☐ x ≤ 5
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf den Punkt bei 5. / Wähle die passende Aussage. _(Bild: ungleichungsbild)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Schau auf den Punkt bei 5. / Wähle die passende Aussage. _(Bild: Zahlengerade von 0 bis 10. Markiert sind alle Zahlen links von 5. Bei 5 ist ein leerer Kreis.)_
   - ☐ Die Zahl 5 ist eine Lösung.
   - ☑ Die Zahl 5 ist keine Lösung.
   - ☐ Nur die Zahl 5 ist eine Lösung.
@@ -915,11 +915,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Ungleichung löst du wie eine Gl
   - ☐ x ≤ 6
   - ☐ x > 6
   - ☑ x < 6
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: ungleichungsbild)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Zahlengerade zeigt alle Lösungen. / Wähle die passende Ungleichung. _(Bild: Zahlengerade von −7 bis 3. Markiert sind alle Zahlen rechts von −2. Bei −2 ist ein leerer Kreis.)_
   - ☐ x < −2
   - ☐ x ≥ −2
   - ☑ x > −2
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Emre hat 30 €. / Er spart jede Woche 8 €. / Er braucht mindestens 54 €. / Für die Zahl x der Wochen gilt: 8x + 30 ≥ 54 / Löse die Ungleichung. _(Bild: ungleichungsbild)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ 3**. Typische Fehler: 24 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Emre hat 30 €. / Er spart jede Woche 8 €. / Er braucht mindestens 54 €. / Für die Zahl x der Wochen gilt: 8x + 30 ≥ 54 / Löse die Ungleichung. _(Bild: Zahlengerade von −2 bis 8. Markiert sind alle Zahlen rechts von 3. Bei 3 ist ein voller Punkt.)_ _(nur x = … eintippen; Bruch und Dezimalzahl gelten gleich, ungekürzt „fast richtig“)_ Lösung: **x ≥ 3**. Typische Fehler: 24 (sach-schritt-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · 3x + 4 ≤ 10 / Kreuze alle passenden Zahlen an.
   - ☐ 4
   - ☐ 3
@@ -7916,6 +7916,12 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `halbwert-linear` | Meint, nach zwei Halbwertzeiten sei nichts mehr da (oder nach zwei Verdopplungszeiten das Dreifache). | Nach jeder Halbwertzeit halbiert sich der Rest: erst die Hälfte, dann ein Viertel, dann ein Achtel. | Du halbierst jetzt nach jeder Halbwertzeit den Rest. |
 | `verdopplung-hundert-durch-p` | Rechnet die Verdopplungszeit als 100 : p, als würde der Zuwachs immer gleich bleiben. | Der Zuwachs wird jedes Mal größer. Deshalb verdoppelt sich der Bestand früher. Rechne mit qⁿ = 2. | Du weißt jetzt: Die Verdopplung kommt früher als nach 100 : p Schritten. |
 | `linear-exponentiell-verwechselt` | Verwechselt lineares und exponentielles Wachstum. | Bilde die Unterschiede und die Quotienten der Werte. Gleicher Unterschied heißt linear, gleicher Quotient heißt exponentiell. | Du prüfst jetzt: Kommt immer gleich viel dazu, oder wird immer mit der gleichen Zahl malgenommen? |
+| `ungl-eine-grenze` | Gibt bei einer quadratischen Ungleichung nur eine Grenze an (x > 3 statt x < −1 oder x > 3), als wäre sie linear. | Eine Parabel schneidet die x-Achse an zwei Stellen. Die Lösung einer quadratischen Ungleichung hat deshalb zwei Grenzen: Sie liegt zwischen den Nullstellen oder außerhalb. | Du schaust jetzt auf beide Nullstellen: Die Lösung hat zwei Grenzen. |
+| `ungl-falsche-seite` | Nimmt bei einer quadratischen Ungleichung den falschen Bereich: zwischen den Nullstellen statt außerhalb oder umgekehrt. | Schau, wo die Parabel unter der x-Achse liegt (y < 0) und wo darüber (y > 0). Bei einer nach oben geöffneten Parabel liegt der Bereich mit y < 0 zwischen den Nullstellen. | Du schaust jetzt nach: Liegt die Parabel zwischen den Nullstellen über oder unter der x-Achse? |
+| `par-mitte-nullstellen` | Bestimmt die Stelle des Scheitels aus den Nullstellen falsch, zum Beispiel als halben Abstand (x₂ − x₁) : 2 oder als eine der Nullstellen. | Der Scheitel liegt genau in der Mitte zwischen den Nullstellen: x = (x₁ + x₂) : 2. Dann setzt du x ein und erhältst y. | Du nimmst für den Scheitel jetzt die Mitte der beiden Nullstellen: (x₁ + x₂) : 2. |
+| `par-pq-aus-scheitelform` | Liest p und q der Normalform direkt aus der Scheitelform ab: Aus y = (x − 2)² + 3 wird y = x² − 2x + 3. | Löse die Klammer mit der binomischen Formel auf: (x − 2)² + 3 = x² − 4x + 4 + 3 = x² − 4x + 7. | Du löst die Klammer jetzt erst auf und liest p und q dann ab. |
+| `abstand-ohne-wurzel` | Rechnet beim Abstand zweier Punkte nur (Δx)² + (Δy)² oder Δx + Δy und vergisst die Wurzel. | Der Abstand ist die Hypotenuse im Steigungsdreieck: d = √((Δx)² + (Δy)²). Am Ende kommt die Wurzel. | Du ziehst beim Abstand jetzt am Ende die Wurzel. |
+| `winkel-steigung-grad` | Nimmt beim Steigungswinkel die Steigung selbst als Winkel, rechnet tan(m) statt tan⁻¹(m) oder den Kehrwert. | Im Steigungsdreieck gilt tan(α) = Δy : Δx = m. Den Winkel bekommst du mit α = tan⁻¹(m). | Du rechnest den Winkel jetzt mit tan⁻¹ aus der Steigung aus. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 

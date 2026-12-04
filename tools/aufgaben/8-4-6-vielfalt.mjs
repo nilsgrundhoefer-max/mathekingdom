@@ -2,7 +2,7 @@
 // Es heißt „keine Lösung“, „genau eine Lösung“ und „unendlich viele Lösungen“. F und G entscheiden am Bild oder an Wertetabellen,
 // M über m und b (ab M heißt es „identisch“), E rechnet bis 0 = 5 oder 0 = 0 und bestimmt Parameter.
 
-import { zz, wahl, mische, suche, Z, opt, auswahl, kind, sechs, zuordnen, H, zt, qt, kl, zahl, luecken, lk, wbild, karten, lueckenGl, ks, gerade, gitterpunkte, Q, q, mal, neg, ganz, FREI, URTEIL,
+import { zz, wahl, mische, suche, Z, opt, auswahl, kind, sechs as sechs8, zuordnen, H, zt, qt, kl, zahl, luecken, lk, wbild, karten, lueckenGl, ks, gerade, gitterpunkte, Q, q, mal, neg, ganz, FREI, URTEIL,
   G, GY, GS, loese, SYS, ANZAHL, sysBild, R, zweiGeraden, yBei, ANZ, GLEICHE, BILDSYS, TEIL } from './8-4-lgs.mjs';
 
 const L1 = '8.4.6-L1', L2 = '8.4.6-L2';
@@ -14,7 +14,8 @@ const anzOpt = (n, art) => [...['keine', 'eine', 'unendlich'].map((a) => opt(SAT
   ...(n === 'M' || n === 'E' ? [opt('Es gibt genau zwei Lösungen.', false)] : []), ...(n === 'E' ? [opt('Das lässt sich ohne Zeichnung nicht entscheiden.', false)] : [])];
 const mit = (f) => (f < 0 ? `(${zt(f)})` : String(f));
 
-export function vielfalt8() {
+// sechs ist austauschbar: Klasse 10 Kapitel 5 (ADR 0090) holt sich mit vielfalt8(() => {}) die Bausteine, ohne Aufgaben zu erzeugen.
+export function vielfalt8(sechs = sechs8) {
   // ---------- Systeme ----------
   const allg = (m, b, k) => GS(mal(neg(m), k), k, mal(b, k));
   // form 'y': beide Gleichungen beginnen mit y. 'g2': Gleichung (2) in der Form ax + by = c. 'beide': beide in dieser Form.
@@ -176,4 +177,5 @@ export function vielfalt8() {
   sechs(L2, 'G', [lTab('G', 'keine'), lSub('G'), lSatz('G'), lTab('G', 'unendlich'), lWelches('G'), lTeile('G')]);
   sechs(L2, 'M', [lRechnen('M'), lAussage('M', 'unendlich'), lAnzahlRechnen('M', 'keine'), lSach('M'), lRechnen('M', true), lMehrfach('M', 'unendlich', { rechnen: true })]);
   sechs(L2, 'E', [paramC2('E'), lFehler2('E'), lBegr('E'), lAnzahlRechnen('E', 'keine'), paramA('E', true), lNicht('E')]);
+  return { allg, fertig, sys, bild, sysF, FALL, HB, HMB, HRECH, lBild, lKarten, lSatzF, lZeichne, lGleichungen, lKartenGl, lErgaenze, lErgaenzeM, lZuordnen, allgVon, lBegruende, lMehrfach, paramC, paramA, lFehler, lHeft1, lNicht, tabs, lTab, geordnet, lSub, lSatz, lWelches, lTeile, lRechnen, lAussage, lAnzahlRechnen, lSach, paramC2, lFehler2, lBegr };
 }

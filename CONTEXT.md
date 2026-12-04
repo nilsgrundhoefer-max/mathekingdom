@@ -199,7 +199,7 @@ Die Gleichung y = a(x − d)² + e, an der man den Scheitelpunkt S(d|e) abliest 
 _Avoid_: Scheitelpunktform
 
 **Normalform**:
-Die Gleichung y = x² + px + q. Wie in den Kopiervorlagen heißen die Zahlen p und q (im Schulbuch b und c). Aus ihr wird die Scheitelform mit der **quadratischen Ergänzung** (ab M).
+Die Gleichung y = x² + px + q. Wie in den Kopiervorlagen heißen die Zahlen p und q (im Schulbuch b und c). Aus ihr wird die Scheitelform mit der **quadratischen Ergänzung** (ab M). In Klasse 10 Kapitel 5 bleibt es bei p und q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Abschlussprüfung, und der Merkzettel sagt: „In der Prüfung heißen p und q oft b und c.“
 _Avoid_: allgemeine Form (die ist y = ax² + bx + c)
 
 **Nullstelle**:
@@ -684,6 +684,22 @@ _Avoid_: Halbwertszeit, Verdoppelungszeit, 70er-Regel
 Fragt eine Aufgabe, wann ein Bestand einen Wert „zum ersten Mal“ erreicht oder überschreitet, dann ist der erste volle Zeitschritt gemeint: Es wird aufgerundet, nie kaufmännisch gerundet.
 _Avoid_: erstmals (im Aufgabentext), ungefähr nach
 
+**Quadratische Ungleichung, Lösungsbereich**:
+Eine Ungleichung wie x² − 2x − 3 < 0 (Klasse 10 Kapitel 5, Abstecher, alle Niveaus). Gelöst wird sie über die Nullstellen und die Öffnung der Parabel: Bei einer nach oben geöffneten Parabel liegen die Zahlen mit „< 0“ zwischen den Nullstellen, die mit „> 0“ links und rechts davon. Die Lösung heißt ab M **Lösungsbereich** und wird als „−1 < x < 3“ oder „x < −1 oder x > 3“ geschrieben. Ohne Nullstelle sind es keine Zahl oder alle Zahlen. Keine Fallunterscheidung beim Umformen, keine Intervallschreibweise.
+_Avoid_: Lösungsmenge, Intervall, L = ]−1; 3[
+
+**Grafisch lösen**:
+Eine quadratische Gleichung am Schaubild lösen (Klasse 10 Kapitel 5, Abstecher): Man zeichnet die Normalparabel y = x² und die Gerade, die zur anderen Seite gehört (x² = −px − q), und liest die x-Werte der Kreuzungen oder Schnittpunkte ab. Die Lösungen sind ganze Zahlen. Gezeichnet wird mit einer **Schablone** (Wort ab G) oder einer Wertetabelle.
+_Avoid_: zeichnerisch lösen, graphisch lösen
+
+**Offene Aufgabe**:
+Eine Aufgabe mit vielen richtigen Antworten: „Gib eine Parabel an, die …“ (Klasse 10 Kapitel 5, nur auf E). Das Kind tippt den Scheitel S(d|e) einer Parabel, deren Öffnung der Auftrag festlegt; richtig ist jeder Scheitel, mit dem die Parabel alle Bedingungen erfüllt (zum Beispiel keinen gemeinsamen Punkt mit der Geraden g). Die Lösung im Pool ist nur ein Beispiel.
+_Avoid_: freie Aufgabe, Aufgabe mit beliebiger Lösung
+
+**Abstand zweier Punkte, Steigungswinkel**:
+Der Abstand zweier Punkte im Koordinatensystem wird mit dem Satz des Pythagoras am Steigungsdreieck berechnet, der Steigungswinkel einer Geraden mit tan(α) = m (Klasse 10 Kapitel 5, ab M, mit Taschenrechner). Gemessen wird der Winkel zwischen Gerade und x-Achse, zwischen 0° und 90°.
+_Avoid_: Abstandsformel (als eigene Formel), Neigungswinkel
+
 **Zufallsexperiment, Zufallsgerät**:
 Ein Versuch, dessen Ausgang vorher nicht feststeht: Würfeln, eine Münze werfen, ein Glücksrad drehen, eine Kugel blind ziehen. Das Zufallsgerät ist das Ding dazu (Würfel, Münze, Glücksrad, Beutel mit Kugeln, Lostrommel). Am Bildschirm wird nicht gewürfelt: Eine **Versuchsreihe** ist immer als Tabelle vorgegeben. Beide Wörter stehen ab F.
 _Avoid_: Zufallsversuch, Zufallsvorgang, Simulation, Urne (im Text heißt das Gefäß Beutel, Schale, Kiste oder Truhe)
@@ -1026,7 +1042,7 @@ _Avoid_: Definitionsbereich, Lösungsmenge
 Eine Zahl, die beim Umformen einer Bruchgleichung herauskommt, aber nicht erlaubt ist, weil sie einen Nenner zu null macht. Die Gleichung hat dann keine Lösung. Nur auf E.
 
 **Ungleichungsbild**:
-Ein Bild der Zahlengeraden mit markierten Lösungen einer Ungleichung: voller Punkt, wenn die Grenze dazugehört (≤, ≥), leerer Kreis, wenn nicht (<, >).
+Ein Bild der Zahlengeraden mit markierten Lösungen einer Ungleichung: voller Punkt, wenn die Grenze dazugehört (≤, ≥), leerer Kreis, wenn nicht (<, >). Seit Klasse 10 Kapitel 5 gibt es das Bild auch mit zwei Grenzen: die Strecke zwischen zwei Zahlen oder die beiden Strahlen links und rechts davon.
 
 **Formel-Eingabe**:
 Eine Term-Eingabe beim Umstellen einer Formel: Vor dem Feld steht fest die gesuchte Größe („b =“), der Schüler tippt die rechte Seite. Jeder gleichwertige Term zählt.

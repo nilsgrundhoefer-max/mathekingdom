@@ -2,7 +2,7 @@
 // und als Gerade zeichnen) und 4.2 Lineare Gleichungssysteme (S1 Wertetabellen und Punktprobe, S2 zeichnerisch lösen).
 // F: natürliche Zahlen, immer mit Bild oder Wertetabelle. G: ganze Zahlen. M: erst umstellen, Sachaufgaben. E: Parameter, Fehlersuche.
 
-import { zz, wahl, mische, suche, Z, opt, auswahl, kind, sechs, zuordnen, H, S, einfach, zt, qt, gl, pt, P, zahl, luecken, lk, LK, wertetabelle, wbild, punkte, zeichne, karten, termGl, lueckenGl,
+import { zz, wahl, mische, suche, Z, opt, auswahl, kind, sechs as sechs8, zuordnen, H, S, einfach, zt, qt, gl, pt, P, zahl, luecken, lk, LK, wertetabelle, wbild, punkte, zeichne, karten, termGl, lueckenGl,
   sbild, ks, lbild, gerade, gitterpunkte, PKT, Q, q, plus, minus, mal, durch, neg, gleich, ganz, wert, fx, BEREICH, FREI, URTEIL, teil, sach, teilWahl, mbBild, kehr,
   G, GY, GS, mb, erfuellt, loese, SYS, paar, sysBild, R, zweiGeraden, lgs, wahlteil, antwort, mitSys, setze, einS, wertS, rechenseite, yBei, xBei, SYSTEM, ERF, GLEICHE, BILDSYS, AUSWERT, TEIL } from './8-4-lgs.mjs';
 
@@ -11,7 +11,8 @@ const einzig = (liste, schl = (x) => JSON.stringify(x)) => liste.filter((x, i) =
 const HEIN = (n, g, x, y) => H(n, 'Setze die erste Zahl für x ein und die zweite Zahl für y.', 'Stimmt die Gleichung danach, ist das Zahlenpaar eine Lösung.', `${setze(g.L, x, y)} = ${qt(seitenwertL(g, x, y))}`);
 const seitenwertL = (g, x, y) => g.L.reduce((s, [k, v]) => plus(s, mal(k, v === 'x' ? x : v === 'y' ? y : 1)), Q(0));
 
-export function zweiVariablen8() {
+// sechs ist austauschbar: Klasse 10 Kapitel 5 (ADR 0090) holt sich mit zweiVariablen8(() => {}) die Bausteine, ohne Aufgaben zu erzeugen.
+export function zweiVariablen8(sechs = sechs8) {
   // ================= V1: Zahlenpaare prüfen und finden =================
   // Eine Gleichung der Stufe. `allg`: immer in der Form ax + by = c.
   const glV1 = (n, allg = false) => {
@@ -283,4 +284,5 @@ export function zweiVariablen8() {
   sechs(S2, 'G', [s2Ablesen('G'), s2Eine('G'), s2Zahl('G', 'y'), s2Loesung('G'), s2System('G'), s2Eine('G')]);
   sechs(S2, 'M', [s2Beide('M'), s2System('M'), s2Tarif('M'), s2Beide('M', { allg: true }), heftS2('M'), s2Eine('M', { allg: true })]);
   sechs(S2, 'E', [s2Ungenau('E'), s2Beide('E', { allg: true }), s2Tarif('E'), s2Param('E'), heftS2('E'), s2Beide('E')]);
+  return { glV1, stellen, tabBild, v1Tab, v1Welches, v1Pruef, v1Ergaenze, v1Einsetzen, SV, sachV, v1SachGl, v1SachWert, anzahlPaare, v1Anzahl, v1Fehler, v1Param, heftV1, glV2, HUM, v2Luecke, v2Zeichne, v2Punkte, v2Karten, v2Ablesen, v2Term, v2Achsen, summeText, v2Zuordnen, v2Welche, v2Fehler, v2Param, heftV2, sysS, xsUm, zweiTab, HTAB, tabOk, s1Tabellen, s1Ergaenze, falschePaare, s1Welches, s1Probe, sysProbier, HPROB, s1Probieren, SS1, s1Sach, s1Fehler, s1Param, s1Mehrfach, heftS1, sysZ, HS2, sOpt, s2Ablesen, s2Loesung, s2Zahl, s2Karten, s2Eine, beide, s2Beide, s2System, s2Ungenau, ST, s2Tarif, s2Param, heftS2 };
 }

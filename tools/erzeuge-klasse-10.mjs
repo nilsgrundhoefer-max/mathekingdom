@@ -25,6 +25,12 @@ import { zinsen10 } from './aufgaben/10-4-zinsen.mjs';
 import { wachstum10 } from './aufgaben/10-4-wachstum.mjs';
 import { logarithmus10 } from './aufgaben/10-4-logarithmus.mjs';
 import { pruefung10Exp } from './aufgaben/10-4-pruefung.mjs';
+import { geraden10 } from './aufgaben/10-5-geraden.mjs';
+import { parabeln10 } from './aufgaben/10-5-parabeln.mjs';
+import { lgs10 } from './aufgaben/10-5-lgs.mjs';
+import { schnitt10 } from './aufgaben/10-5-schnitt.mjs';
+import { aufstellen10 } from './aufgaben/10-5-aufstellen.mjs';
+import { pruefung10Funktionen } from './aufgaben/10-5-pruefung.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 Trigonometrie (ADR 0086)
@@ -49,6 +55,13 @@ const ERZEUGER = [
   [104301301, wachstum10],
   [104401401, logarithmus10],
   [104501501, pruefung10Exp],
+  // Kapitel 5 Lineare und quadratische Funktionen (ADR 0090)
+  [105101101, geraden10],
+  [105201201, parabeln10],
+  [105401401, lgs10],
+  [105501501, schnitt10],
+  [105601601, aufstellen10],
+  [105701701, pruefung10Funktionen],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
