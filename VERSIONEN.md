@@ -8,6 +8,27 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.106 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Exponentialrechnung“ da. Du rechnest mit Zinsen und Zinseszinsen und lernst exponentielles Wachstum und exponentielle Abnahme kennen, zum Beispiel bei Bakterien, Medikamenten und dem Wert eines Autos.
+- Neu ist das Bild mit der Wachstumskurve. Du liest daran ab, wie groß ein Bestand nach einer Zeit ist und wann er einen Wert erreicht.
+- Ab dem M-Niveau lernst du den Logarithmus. Damit berechnest du, nach wie vielen Jahren sich ein Kapital verdoppelt hat. Auf F und G findest du das mit einer Tabelle heraus.
+- Im Abstecher „Verdopplungszeit und Halbwertzeit“ geht es darum, wie lange es dauert, bis sich ein Bestand verdoppelt oder halbiert.
+- Am Ende des Kapitels üben Prüfungsaufgaben mit mehreren Teilen, auch mit einem Säulendiagramm wie in der Abschlussprüfung.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 4 „Exponentialrechnung“ mit 5 Unterkapiteln und dem Abstecher „Verdopplungszeit und Halbwertzeit“, 10 Lernzielen und 240 Aufgaben (ADR 0089). 4.3 und 4.4 sind Pflicht ab M.
+- Staffel: F arbeitet immer an Tabelle oder Bild, der Faktor ist genannt (verdoppeln, halbieren, 10 %). G bildet den Wachstumsfaktor selbst und rechnet bis zu 5 Schritte. M rechnet frei und rückwärts (Anfangswert, Zinssatz mit der n-ten Wurzel). E vergleicht, sucht Fehler und begründet.
+- Der Logarithmus kommt erst ab M: ohne Taschenrechner bei einfachen Werten, mit Taschenrechner als n = log(c) : log(q). F und G lösen Exponentialgleichungen durch Probieren, mit der Tabelle und am Graphen. Keine Logarithmengesetze.
+- Geschrieben wird Kₙ = K₀ · qⁿ und Bₙ = B₀ · qⁿ, ohne Funktionsschreibweise. Es heißt „Wachstumsfaktor“ und „Abnahmefaktor“, nie „Wachstumsrate“, und „Halbwertzeit“ wie im Buch.
+- Taschenrechner ab F bei Potenzen und Logarithmus (126 Aufgaben), 114 Aufgaben ohne. Geld wird auf Cent gerundet, sonst auf eine Stelle, Anzahlen auf ganze Zahlen. „Zum ersten Mal“ heißt: das erste volle Jahr, in dem der Wert erreicht ist.
+- 10 Heftaufgaben, je eine auf M und E bei Z2, J2, W2, L2 und P1, jede mit Kontrollwerten; in W2 wird ein Graph gezeichnet.
+- Neue Bilder: Wachstumskurve im Koordinatensystem (nur zum Ablesen), Wertetabellen und das Säulendiagramm der Prüfungsaufgabe. Der Prüfer rechnet jede Tabelle, jede Kurve und jede Säule nach.
+- 12 neue Fehlvorstellungen, zum Beispiel „linear statt exponentiell gerechnet“, „Abnahme mit 1 + p gerechnet“, „mal n statt hoch n“, „Schwelle abgerundet“, „Logarithmus vertauscht“ und „Halbwertzeit linear gerechnet“.
+
 ## 0.105 vom 04.12.2026
 
 ### Schüler

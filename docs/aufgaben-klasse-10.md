@@ -3311,7 +3311,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Schritt für Schritt. Nimm jed
 
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken einen Teich. / Die Fläche verdoppelt sich jede Woche. / Der Wachstumsfaktor ist 2. / Berechne die Fläche nach 3 Wochen. _(Bild: Wertetabelle: Woche: 0 | 1 | 2 | 3 / Fläche in m²: 4 | 8 | 16 | ?)_ Lösung: **32 m²**. Typische Fehler: 24 (exp-mal-n), 10 (exp-linear-gerechnet), 16 (sach-schritt-vergessen).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Medikament wird im Körper abgebaut. / Jede Stunde halbiert sich die Menge. / Der Faktor ist 0,5. / Berechne die Menge nach 3 Stunden. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 / Menge in mg: 160 | 80 | ? | ?)_ Lösung: **20 mg**. Typische Fehler: 40 (sach-schritt-vergessen), 26,6667 (exp-mal-n), 80 (sach-schritt-vergessen).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies die Anzahl nach 3 Stunden ab. _(Bild: wachstum)_ Lösung: **1600**. Typische Fehler: 800 (tabelle-falsche-zeile), 3200 (tabelle-falsche-zeile), 1200 (exp-mal-n).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies die Anzahl nach 3 Stunden ab. _(Bild: Koordinatensystem (Zeit in Stunden bis 4, Anzahl bis 3200): Kurve 200 · 2^x)_ Lösung: **1600**. Typische Fehler: 800 (tabelle-falsche-zeile), 3200 (tabelle-falsche-zeile), 1200 (exp-mal-n).
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jonas hat 2000 Follower. / Jede Woche werden es 10 % mehr. / Der Wachstumsfaktor ist 1,1. / Ergänze die Tabelle. 
 
   | Woche | Follower |
@@ -3332,7 +3332,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde zuerst den Faktor q. Bei Zunahm
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Stadt wächst jedes Jahr um 12 %. / Gib den Wachstumsfaktor an. Lösung: **1,12**. Typische Fehler: 0,12 (zins-faktor-ohne-eins), 12 (prozentsatz-als-prozentwert), 0,88 (exp-abnahme-faktor).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Handy verliert jedes Jahr 10 % an Wert. / Gib den Abnahmefaktor an. Lösung: **0,9**. Typische Fehler: 1,1 (exp-abnahme-faktor), 0,1 (zins-faktor-ohne-eins), 10 (prozentsatz-als-prozentwert).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Schale sind 500 Bakterien. / Jede Stunde werden es 5 % mehr. / Berechne die Anzahl nach 4 Stunden. / Runde auf eine ganze Zahl. _(Bild: Wertetabelle: Stunde: 0 | 4 / Anzahl: 500 | ?)_ Lösung: **608** (bis 1  daneben gilt als richtig). Typische Fehler: 600 (exp-linear-gerechnet), 2100 (exp-mal-n), 525 (sach-schritt-vergessen).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Medikaments. / Lies ab, nach wie vielen Stunden noch 200 mg da sind. _(Bild: wachstum)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile), 200 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Medikaments. / Lies ab, nach wie vielen Stunden noch 200 mg da sind. _(Bild: Koordinatensystem (Zeit in Stunden bis 5, Menge in mg bis 1600): Kurve 1600 · 0,5^x)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile), 200 (sach-frage-verfehlt).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto kostet neu 20 000 €. / Es verliert jedes Jahr 20 % an Wert. / Berechne den Wert nach 3 Jahren. / Runde auf Cent. _(Bild: Wertetabelle: Jahr: 0 | 3 / Wert: 20 000 € | ?)_ Lösung: **10240 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 8000 (exp-linear-gerechnet), 34560 (exp-abnahme-faktor), 16000 (sach-schritt-vergessen).
 - `06` AFB III · _Argumentieren_ · Ein Handy kostet neu 2000 €. / Es verliert jedes Jahr 20 % an Wert. / Mia sagt: „Nach 5 Jahren ist es 0 € wert.“ / Beurteile die Aussage.
   - ☑ Stimmt nicht. / Richtig sind 655,36 €.
@@ -3402,7 +3402,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche Nachbarn in der Tabelle. K
   | 2 | **60** | **80** |
   | 3 | **80** | **160** |
 
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Graphen. / Ein Graph zeigt exponentielles Wachstum. / Kreuze an, welcher Graph das ist. _(Bild: wachstum)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Graphen. / Ein Graph zeigt exponentielles Wachstum. / Kreuze an, welcher Graph das ist. _(Bild: Koordinatensystem (Zeit in Wochen bis 3, Anzahl bis 800): A: Gerade 100 + 100 · x; B: Kurve 100 · 2^x)_
   - ☑ Graph B
   - ☐ Graph A
   - ☐ beide Graphen
@@ -3427,7 +3427,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lineares Wachstum: immer der gleiche 
   - ☐ Bₙ = 200 + 1,1 · n
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt einen Bestand. / Er ändert sich exponentiell. / Bestimme den Anfangsbestand und den Faktor. / Anfangsbestand: B₀ = ▢ / Faktor: q = ▢ _(Bild: Wertetabelle: Zeit n: 0 | 1 | 2 / Bestand Bₙ: 300 | 360 | 432)_ Lösung: a = **300**, b = **1,2**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Am Anfang sind es 500. / Ordne jedem Satz die Formel zu. Lösung: jede Stunde 30 % mehr → Bₙ = 500 · 1,3ⁿ, jede Stunde 30 % weniger → Bₙ = 500 · 0,7ⁿ, jede Stunde 30 mehr → Bₙ = 500 + 30 · n
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kanal A hat 500 Follower. / Jede Woche kommen 100 dazu. / Kanal B hat 100 Follower. / Jede Woche verdoppelt sich die Zahl. / Ben sagt: „Kanal B holt Kanal A nie ein.“ / Gib an, nach wie vielen Wochen Kanal B zum ersten Mal mehr Follower hat. _(Bild: wachstum)_ Lösung: **4**. Typische Fehler: 3 (tabelle-falsche-zeile), 5 (tabelle-falsche-zeile).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kanal A hat 500 Follower. / Jede Woche kommen 100 dazu. / Kanal B hat 100 Follower. / Jede Woche verdoppelt sich die Zahl. / Ben sagt: „Kanal B holt Kanal A nie ein.“ / Gib an, nach wie vielen Wochen Kanal B zum ersten Mal mehr Follower hat. _(Bild: Koordinatensystem (Zeit in Wochen bis 4, Follower bis 1600): A: Gerade 500 + 100 · x; B: Kurve 100 · 2^x)_ Lösung: **4**. Typische Fehler: 3 (tabelle-falsche-zeile), 5 (tabelle-falsche-zeile).
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
@@ -3511,7 +3511,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Exponentialgleichung steht 
   - ☐ n = 120
   - ☐ n = 25
   - ☑ n = 3
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Bestand 200 · 2ⁿ. / Lies die Lösung der Exponentialgleichung 200 · 2ⁿ = 800 ab. _(Bild: wachstum)_ Lösung: **2**. Typische Fehler: 1 (tabelle-falsche-zeile), 3 (tabelle-falsche-zeile), 4 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Bestand 200 · 2ⁿ. / Lies die Lösung der Exponentialgleichung 200 · 2ⁿ = 800 ab. _(Bild: Koordinatensystem (Zeit n bis 4, Bestand bis 3200): Kurve 200 · 2^x)_ Lösung: **2**. Typische Fehler: 1 (tabelle-falsche-zeile), 3 (tabelle-falsche-zeile), 4 (sach-frage-verfehlt).
 - `06` AFB III · _Argumentieren_ · Ali löst die Exponentialgleichung 2ⁿ = 16. / Ali rechnet 16 : 2 = 8 und schreibt n = 8. / Beurteile die Lösung. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 2ⁿ: 2 | 4 | 8 | 16 | 32)_
   - ☐ Stimmt.
   - ☐ Stimmt nicht. / Richtig ist n = 14.
@@ -3575,10 +3575,10 @@ Baut auf: 10.4.4-L1 (Ich kann einfache Exponentialgleichungen lösen und kenne d
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe in der Tabelle von links nach rechts. Suche den ersten Wert, der passt. *Beispiel:* 100, 200, 400, 800: Der erste Wert über 300 ist 400. *Lösungsschritt:* Suche in der unteren Zeile den ersten passenden Wert. Lies darüber die Zeit ab.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Elif legt 2000 € an. / Jedes Jahr kommen 10 % Zinsen dazu. / Gib an, nach wie vielen Jahren es zum ersten Mal mehr als 2800 € sind. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 | 4 | 5 / Guthaben in €: 2000 | 2200 | 2420 | 2662 | 2928 | 3221)_ Lösung: **4 Jahre**. Typische Fehler: 3 (exp-schwelle-abgerundet), 5 (tabelle-falsche-zeile).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies ab, nach wie vielen Stunden es 400 sind. _(Bild: wachstum)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies ab, nach wie vielen Stunden es 400 sind. _(Bild: Koordinatensystem (Zeit in Stunden bis 4, Anzahl bis 800): Kurve 50 · 2^x)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Medikament wird im Körper abgebaut. / Jede Stunde halbiert sich die Menge. / Gib an, nach wie vielen Stunden es zum ersten Mal unter 64 mg sind. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 | 4 / Menge in mg: 320 | 160 | 80 | 40 | 20)_ Lösung: **3 h**. Typische Fehler: 2 (exp-schwelle-abgerundet), 4 (tabelle-falsche-zeile).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken 5 m² von einem Teich. / Die Fläche verdoppelt sich jede Woche. / Der Teich ist 40 m² groß. / Gib an, nach wie vielen Wochen der Teich ganz bedeckt ist. _(Bild: Wertetabelle: Woche: 0 | 1 | 2 | 3 | 4 / Fläche in m²: 5 | 10 | 20 | 40 | 80)_ Lösung: **3 Wochen**. Typische Fehler: 2 (tabelle-falsche-zeile), 8 (sach-frage-verfehlt), 4 (tabelle-falsche-zeile).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Handy kostet neu 800 €. / Jedes Jahr halbiert sich der Wert. / Lies ab, nach wie vielen Jahren der Wert zum ersten Mal unter 320 € liegt. _(Bild: wachstum)_ Lösung: **2 Jahre**. Typische Fehler: 1 (exp-schwelle-abgerundet), 3 (tabelle-falsche-zeile).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Handy kostet neu 800 €. / Jedes Jahr halbiert sich der Wert. / Lies ab, nach wie vielen Jahren der Wert zum ersten Mal unter 320 € liegt. _(Bild: Koordinatensystem (Zeit in Jahren bis 5, Wert in € bis 800): Kurve 800 · 0,5^x, Hilfslinie bei 320)_ Lösung: **2 Jahre**. Typische Fehler: 1 (exp-schwelle-abgerundet), 3 (tabelle-falsche-zeile).
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum. / Kreuze an, wann es zum ersten Mal mehr als 300 sind. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 | 4 / Anzahl: 100 | 200 | 400 | 800 | 1600)_
   - ☑ nach 2 Jahren
   - ☐ nach 3 Jahren
@@ -3651,7 +3651,7 @@ Baut auf: 10.4.3-W1 (Ich kann exponentielles Wachstum und exponentielle Abnahme 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Verdopplungszeit ist die Zeit, in der sich die Anzahl verdoppelt. Vergleiche zwei Nachbarn. *Beispiel:* Von 100 auf 200 ist es doppelt so viel: 100 · 2 = 200. *Lösungsschritt:* Suche zwei Spalten, in denen sich die Anzahl verdoppelt. Lies ab, wie viel Zeit dazwischen liegt.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt das Wachstum von Bakterien. / Gib die Verdopplungszeit an. _(Bild: Wertetabelle: Zeit in Tagen: 0 | 5 | 10 | 15 / Anzahl: 300 | 600 | 1200 | 2400)_ Lösung: **5 Tage**. Typische Fehler: 2 (sach-frage-verfehlt), 15 (tabelle-falsche-zeile).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Stoffes. / Die rote Linie zeigt die Hälfte vom Anfang. / Lies die Halbwertzeit ab. _(Bild: wachstum)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile), 400 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Stoffes. / Die rote Linie zeigt die Hälfte vom Anfang. / Lies die Halbwertzeit ab. _(Bild: Koordinatensystem (Zeit in Tagen bis 8, Menge in mg bis 800): Kurve 800 · 0,7071067811865476^x, Hilfslinie bei 400)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile), 400 (sach-frage-verfehlt).
 - `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 5 Tagen. / Am Anfang sind es 400 mg. / Berechne die Menge nach 15 Tagen. _(Bild: Wertetabelle: Zeit in Tagen: 0 | 5 | 10 | 15 / Menge in mg: 400 | 200 | ? | ?)_ Lösung: **50 mg**. Typische Fehler: 100 (sach-schritt-vergessen), 66,6667 (exp-mal-n), 133,3333 (halbwert-linear).
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Verdopplungszeit ist 2 Stunden. / Ergänze die Tabelle. 
 
@@ -3673,11 +3673,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Verdopplungszeit ist die Zeit, in
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Halbwertzeiten. Nach k Halbwertzeiten halbierst du k-mal. *Beispiel:* 3 Halbwertzeiten von 80 aus: 80 · 0,5 · 0,5 · 0,5 = 10. *Lösungsschritt:* Teile die Zeit durch die Halbwertzeit. So oft halbierst du den Bestand.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 4 Stunden. / Am Anfang sind es 96 mg. / Berechne die Menge nach 12 Stunden. Lösung: **12 mg**. Typische Fehler: 16 (exp-mal-n), 48 (sach-schritt-vergessen), 32 (halbwert-linear).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Lies die Verdopplungszeit ab. _(Bild: wachstum)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Lies die Verdopplungszeit ab. _(Bild: Koordinatensystem (Zeit in Tagen bis 6, Anzahl bis 800): Kurve 100 · 1,4142135623730951^x)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bakterien haben eine Verdopplungszeit von 30 Minuten. / Am Anfang sind es 200. / Berechne die Anzahl nach 3 Stunden. Lösung: **12800**. Typische Fehler: 2400 (exp-mal-n), 1200 (exp-linear-gerechnet), 6400 (sach-schritt-vergessen).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Von einem Stoff ist noch 1⁄16 da. / Gib an, wie viele Halbwertzeiten vergangen sind. Lösung: **4**. Typische Fehler: 8 (log-geteilt), 16 (sach-frage-verfehlt).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein radioaktiver Stoff hat eine Halbwertzeit von 8 Jahren. / Am Anfang sind es 400 g. / Berechne, nach wie vielen Jahren noch 50 g da sind. _(Bild: Wertetabelle: Zeit in Jahren: 0 | 8 | 16 | ? / Menge in g: 400 | 200 | 100 | 50)_ Lösung: **24 Jahre**. Typische Fehler: 16 (tabelle-falsche-zeile), 14 (halbwert-linear), 64 (log-geteilt).
-- `06` AFB III · _Argumentieren_ · Ein Stoff hat eine Halbwertzeit von 3 Tagen. / Jonas sagt: „Nach 6 Tagen ist nichts mehr da.“ / Beurteile die Aussage mit dem Bild. _(Bild: wachstum)_
+- `06` AFB III · _Argumentieren_ · Ein Stoff hat eine Halbwertzeit von 3 Tagen. / Jonas sagt: „Nach 6 Tagen ist nichts mehr da.“ / Beurteile die Aussage mit dem Bild. _(Bild: Koordinatensystem (Zeit in Tagen bis 12, Menge in mg bis 800): Kurve 800 · 0,7937005259840998^x)_
   - ☑ Stimmt nicht. / Es ist noch ein Viertel da.
   - ☐ Stimmt.
   - ☐ Stimmt nicht. / Es ist noch die Hälfte da.
@@ -3745,7 +3745,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst 1 % oder 10 % aus. Die 
 
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Finn hat 1200 € auf dem Sparkonto. / Die Bank zahlt 2 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 2 % / Geld: 1200 € | 12 € | ?)_ Lösung: **24 €**. Typische Fehler: 12 (sach-schritt-vergessen), 1224 (zins-statt-endkapital), 2 (prozentsatz-als-prozentwert).
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Der Wert von 2023 ist der Grundwert, also 100 %. / Berechne den Zuwachs in Prozent. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 400, Linien alle 50, beschriftet alle 50; 2023 300, 2024 330)_ Lösung: **10 %**. Typische Fehler: 30 (prozentsatz-als-prozentwert), 110 (sach-frage-verfehlt), 9,0909 (grundwert-prozentwert-vertauscht).
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Kreuze den Wert nach 3 Jahren an. _(Bild: wachstum)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Kreuze den Wert nach 3 Jahren an. _(Bild: Koordinatensystem (Zeit in Jahren bis 4, Anzahl bis 3200): Kurve 200 · 2^x)_
   - ☑ 1600
   - ☐ 800
   - ☐ 3200

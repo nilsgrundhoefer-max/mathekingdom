@@ -793,3 +793,29 @@ Nachweise in 10.3 (`tools/pruefe-koerper10.mjs`; der Prüfer rechnet mit `tools/
 | `wert`, `rechnung`, `urteil`, `aussagen`, `paare`, `frei` | Wie in 10.1. `wert` und `rechnung` werden mit π und mit 3,14 gerechnet. |
 
 Regeln, die die Prüfung in 10.3 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ und `toleranz` gehören zusammen und brauchen den Taschenrechner; mit π wird nur mit Taschenrechner gerechnet; auf F hat jede Aufgabe ein Bild, keinen Anforderungsbereich III und bei Kegel und Kugel die Formel im Auftrag; nie „Mantelfläche“; „Achsenschnitt“ ab G; „Kreisausschnitt“, „Mittelpunktswinkel“, „Öffnungswinkel“ und „Dichte“ ab M; Heftaufgaben nur an den genannten Stellen; jede Zahl und jede Lücke ist durch einen Nachweis gedeckt; jedes Maß im Bild passt zur gezeichneten Länge; im Netz des Kegels ist der Bogen so lang wie der Umfang des Grundkreises.
+
+## Klasse 10 Kapitel 4: Exponentialrechnung (ADR 0089)
+
+| Feld | Inhalt |
+|---|---|
+| `taschenrechner` | Bei jeder Aufgabe gesetzt. `true`, sobald eine Potenz mit Kommazahl als Basis, eine n-te Wurzel oder ein Logarithmus gerechnet wird, auch auf F; `false` beim Ablesen, Zuordnen, Wählen einer Formel, bei einfachen Logarithmen und beim Begründen. |
+| `toleranz` | Genau dann, wenn „Runde …“ im Text steht: `0.01` bei Geld (auf Cent), `0.1` bei einer Stelle nach dem Komma, `1` bei Anzahlen (ganze Zahl). |
+| `bild` (Art `wachstum`) | `{ art: "wachstum", x: { name, max, schritt? }, y: { name, max, schritt, fein? }, kurven: [{ b0, q, n? } \| { b0, d, n? }], punkte?: [{ x, kurve?, frage?, lot? }], linien?: [{ y, t? }] }`. Eine Kurve mit `q` ist exponentiell (b0 · q^x), eine mit `d` linear (b0 + d · x). `punkte` markiert Stellen auf der Kurve, mit `lot` führen gestrichelte Linien zu den Achsen. `linien` sind waagrechte Hilfslinien, zum Beispiel beim halben Anfangsbestand. Das Bild ist nur zum Ablesen da; gezeichnet wird im Heft. |
+| `bild` (Art `wertetabellen`) | `{ art: "wertetabellen", tabellen: [{ n?, zeilen: [[…], […]] }] }`: eine bis drei Wertetabellen mit je zwei gleich langen Zeilen und höchstens 8 Spalten; mehrere Tabellen brauchen Namen. |
+| `bild` (Art `saeulen`) | `{ art: "saeulen", max, schritt, saeulen: [{ name, wert }] }`: Säulendiagramm der Prüfungsaufgabe mit höchstens 8 Säulen. |
+| Format `tabelle` | Die Tabelle zum Ausfüllen zählt auf F als Bild. |
+| `heftaufgabe` | Nur bei Z2, J2, W2, L2 und P1 auf M und E; Format `luecken`, der Text beginnt mit „Im Heft:“ und nennt Kontrollwerte. |
+
+Nachweise in 10.4 (`tools/pruefe-exponential10.mjs`; der Prüfer rechnet mit `tools/exp10.mjs`, das Potenzen, n-te Wurzeln und `log` kennt):
+
+| Art | Bedeutung |
+|---|---|
+| `rechnung` | `{ zeilen: ["…"] }`: Jede Zeile ist eine Rechenkette mit „=“ oder „≈“; `{{name}}` setzt den Wert einer Lücke ein. Der Prüfer rechnet jede Seite aus. |
+| `wert` | `{ term, stellen?, luecke? }`: Der Term ergibt die Lösung oder die genannte Lücke, mit `stellen` gerundet. Beim Ankreuzen darf keine falsche Antwort denselben Wert haben. |
+| `schwelle` | `{ b0, q, ziel, strikt?, luecke? }`: der erste Schritt n, in dem b0 · qⁿ das Ziel erreicht (bei q < 1 unterschreitet). Der Prüfer zählt Schritt für Schritt nach, statt mit dem Logarithmus zu rechnen, und lehnt Zahlen ab, die zu knapp an der Grenze liegen. |
+| `ablesen` | `{ x \| y, kurve?, luecke? }`: Wert, der an der Kurve des Bildes abzulesen ist. Der Punkt muss auf einem Kreuz des Rasters und im Bild liegen. |
+| `art` | `{ werte, was, nurWerte? }`: Die Folge ist `linear` (gleiche Differenzen) oder `exponentiell` (gleiche Quotienten); beim Ankreuzen nennt nur die richtige Antwort diese Art. |
+| `urteil` | `{ term, behauptet, stellen? }`: Fehlersuche beim Ankreuzen. „Stimmt.“ ist genau dann richtig, wenn der behauptete Wert stimmt; jede andere Antwort endet auf „Richtig ist …“ (auch mit Namen, „Richtig ist q = 1,03.“) und wird am gerechneten Wert gemessen. |
+| `aussagen`, `paare`, `frei` | Wie in 10.1. Neben `aussagen` braucht eine Ankreuzaufgabe einen Nachweis mit Rechnung oder Grund. |
+
+Regeln, die die Prüfung in 10.4 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ und `toleranz` gehören zusammen und passen zur Größe (Cent, eine Stelle, ganze Zahl); eine Rechnung, die ohne Taschenrechner zu schwer ist, fällt auf; auf F hat jede Aufgabe ein Bild oder eine Tabelle und keinen Anforderungsbereich III; nie „Wachstumsrate“, „Halbwertszeit“, „Hochzahl“ oder Funktionsschreibweise; „Abnahmefaktor“, „Anfangsbestand“, „lineares Wachstum“ und „Exponentialgleichung“ ab G; „Logarithmus“ und „log“ ab M; Heftaufgaben nur an den genannten Stellen; jede Zahl und jede Lücke ist durch einen Nachweis gedeckt; jede Wertetabelle, jede Kurve und jede Säule passt zur Rechnung; abgelesen wird nur an Gitterstellen.
