@@ -123,7 +123,7 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar. Ab Klasse 10 trägt jede Aufgabe `taschenrechner: true` oder `false`; bei `false` steht das rötliche Band „Ohne Taschenrechner.“, wie im Pflichtteil A1 der Abschlussprüfung. In Klasse 10 Kapitel 7 steht an seiner Stelle das **Hilfsmittel-Band**.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar. Ab Klasse 10 trägt jede Aufgabe `taschenrechner: true` oder `false`; bei `false` steht das rötliche Band „Ohne Taschenrechner.“, wie im Pflichtteil A1 der Abschlussprüfung. In ganz Klasse 10 steht seit Version 0.110 an seiner Stelle das **Hilfsmittel-Band** (ADR 0093).
 _Avoid_: TR-Aufgabe, Rechnerhinweis
 
 **Prüfungsteil**:
@@ -135,7 +135,7 @@ Taschenrechner und Formelsammlung, immer beide zusammen. Teil A1 der Abschlusspr
 _Avoid_: Hilfen (das sind die Hilfekärtchen), Material
 
 **Hilfsmittel-Band**:
-Das Band über jeder Aufgabe in Klasse 10 Kapitel 7. In Teil A1 steht rötlich „Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung.“, in Teil A2 und Teil B grün „Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt.“ Es ersetzt dort das Taschenrechner-Band.
+Das Band über jeder Aufgabe in Klasse 10. In Kapitel 7 steht in Teil A1 rötlich „Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung.“, in Teil A2 und Teil B grün „Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt.“ (Feld `hilfsmittel`, ADR 0092). In den Kapiteln 1 bis 6 steht dieselbe Beschriftung; dort folgt sie dem Feld `taschenrechner`, und der Merkzettel bleibt auch neben Aufgaben ohne Hilfsmittel sichtbar (ADR 0093). Es ersetzt in Klasse 10 das Taschenrechner-Band.
 _Avoid_: Prüfungsband, A1-Band
 
 **Formelsammlung**:
@@ -713,7 +713,7 @@ Eine quadratische Gleichung am Schaubild lösen (Klasse 10 Kapitel 5, Abstecher)
 _Avoid_: zeichnerisch lösen, graphisch lösen
 
 **Offene Aufgabe**:
-Eine Aufgabe mit vielen richtigen Antworten: „Gib eine Parabel an, die …“ (Klasse 10 Kapitel 5, nur auf E). Das Kind tippt den Scheitel S(d|e) einer Parabel, deren Öffnung der Auftrag festlegt; richtig ist jeder Scheitel, mit dem die Parabel alle Bedingungen erfüllt (zum Beispiel keinen gemeinsamen Punkt mit der Geraden g). Die Lösung im Pool ist nur ein Beispiel.
+Eine Aufgabe mit vielen richtigen Antworten: „Gib eine Parabel an, die …“ (Klasse 10 Kapitel 5, ab M, ADR 0093). Das Kind tippt den Scheitel S(d|e) einer Parabel, deren Öffnung der Auftrag festlegt; richtig ist jeder Scheitel, mit dem die Parabel alle Bedingungen erfüllt (zum Beispiel keinen gemeinsamen Punkt mit der Geraden g). Die Lösung im Pool ist nur ein Beispiel.
 _Avoid_: freie Aufgabe, Aufgabe mit beliebiger Lösung
 
 **Abstand zweier Punkte, Steigungswinkel**:
@@ -777,7 +777,7 @@ Ein Spiel, bei dem alle Spieler die gleiche Wahrscheinlichkeit für den Sieg hab
 _Avoid_: gerechtes Spiel, ausgeglichenes Spiel
 
 **Erwartungswert, Einsatz, Auszahlung, Gewinnplan**:
-Der **Erwartungswert** sagt, was ein Spiel auf lange Sicht im Durchschnitt pro Spiel bringt (Klasse 10 Kapitel 6, ADR 0091): jede Auszahlung mal ihre Wahrscheinlichkeit, alles addiert, minus Einsatz. Er gilt immer aus Sicht des Spielers; ein negativer Wert heißt, der Spieler verliert auf lange Sicht. Auf F heißt er „im Durchschnitt pro Spiel“ und zählt Punkte, das Wort und der **Einsatz** (was ein Spiel kostet) stehen ab G. Der **Gewinnplan** ist die Tabelle, die jedem Ereignis seine **Auszahlung** zuordnet (was der Spieler bekommt, bevor der Einsatz abgezogen ist). Das Wort „Gewinn“ steht dafür nur auf E, weil die Abschlussprüfung es so benutzt; der Merkzettel weist darauf hin. Die Sicht des Veranstalters (was ihm pro Spiel bleibt) steht ab M. Um Euro geht es nur bei Tombola, Schulfest und Klassenkasse oder mit Spielgeld, nie im Casino und nie beim Lotto. Beträge stehen auf Cent genau, negative mit „−“.
+Der **Erwartungswert** sagt, was ein Spiel auf lange Sicht im Durchschnitt pro Spiel bringt (Klasse 10 Kapitel 6, ADR 0091): jede Auszahlung mal ihre Wahrscheinlichkeit, alles addiert, minus Einsatz. Er gilt immer aus Sicht des Spielers; ein negativer Wert heißt, der Spieler verliert auf lange Sicht. Auf F heißt er „im Durchschnitt pro Spiel“ und zählt Punkte, das Wort und der **Einsatz** (was ein Spiel kostet) stehen ab G. Der **Gewinnplan** ist die Tabelle, die jedem Ereignis seine **Auszahlung** zuordnet (was der Spieler bekommt, bevor der Einsatz abgezogen ist). Das Wort „Gewinn“ steht dafür ab M, weil die Abschlussprüfung es so benutzt (ADR 0093, bis dahin nur auf E); der Merkzettel weist darauf hin. Die Sicht des Veranstalters (was ihm pro Spiel bleibt) steht ab M. Um Euro geht es nur bei Tombola, Schulfest und Klassenkasse oder mit Spielgeld, nie im Casino und nie beim Lotto. Beträge stehen auf Cent genau, negative mit „−“.
 _Avoid_: Gewinnerwartung, Mittelwert (für den Erwartungswert), Reingewinn, Preis (für die Auszahlung), Zufallsgröße
 
 **Planfigur**:

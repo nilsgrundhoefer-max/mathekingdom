@@ -1176,12 +1176,8 @@ function aufgabenAnsicht() {
       a.heuteAlles && h('p', { class: 'klein heute-geloest', id: 'heute-geloest', role: 'note' }, 'Hier hast du heute alles gelöst. Morgen zählt es wieder.'),
       // Heftaufgabe (Nils, 2026-11-25, ADR 0047): Das Band sagt vor dem Text, dass im Heft gearbeitet wird.
       auf.heftaufgabe && heftband(auf),
-      // Klasse 9, Kapitel 4 (ADR 0081): Bei dieser Aufgabe ist der Taschenrechner erlaubt.
-      auf.hilfsmittel == null && auf.taschenrechner && rechnerband(),
-      // Klasse 10, Kapitel 1 (ADR 0086): Jede Aufgabe sagt, ob der Taschenrechner erlaubt ist; false heißt ausdrücklich ohne.
-      auf.hilfsmittel == null && auf.taschenrechner === false && ohneRechnerband(),
-      // Klasse 10, Kapitel 7 (ADR 0092): Das Band nennt den Prüfungsteil: ohne Hilfsmittel (A1) oder mit Taschenrechner und Formelsammlung (A2, B).
-      auf.hilfsmittel != null && hilfsmittelband(auf.hilfsmittel),
+      // Band zu Taschenrechner und Hilfsmitteln, siehe aufgabenband.
+      aufgabenband(auf),
       formular,
       a.ueberraschung && !fertig && h('p', { class: 'hinweis ueberraschung', id: 'ueberraschung' }, a.ueberraschung),
       a.hinweis && !fertig && h('p', { class: 'hinweis', role: 'alert' }, a.hinweis),
@@ -1991,6 +1987,20 @@ export const ohneRechnerband = () => h('p', { class: 'rechnerband ohne', id: 're
   s('svg', { class: 'rechnersymbol', viewBox: '0 0 20 26', width: 20, height: 26, 'aria-hidden': 'true' },
     s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: '#a3302a', 'stroke-width': 2 }), s('line', { x1: 2, y1: 24, x2: 18, y2: 2, stroke: '#a3302a', 'stroke-width': 2.4 })),
   h('b', {}, 'Ohne Taschenrechner.'));
+
+// Welches Band über der Aufgabe steht:
+// - Klasse 9, Kapitel 4 (ADR 0081): „Taschenrechner erlaubt.“, wenn taschenrechner true ist.
+// - Klasse 10, Kapitel 1 (ADR 0086): false heißt ausdrücklich „Ohne Taschenrechner.“
+// - Klasse 10, Kapitel 7 (ADR 0092): Das Feld hilfsmittel nennt den Prüfungsteil (A1 ohne, A2 und B mit Hilfsmitteln).
+// - Klasse 10, Kapitel 1 bis 6 (ADR 0093): Wie in der Prüfung heißen die Bänder „Mit Hilfsmitteln“ und „Ohne Hilfsmittel“; sie folgen taschenrechner.
+//   Der Merkzettel bleibt dort sichtbar, er ist nur in Teil A1 von Kapitel 7 zu.
+export const aufgabenband = (auf) => {
+  if (auf.hilfsmittel != null) return hilfsmittelband(auf.hilfsmittel);
+  if (typeof auf.taschenrechner === 'boolean' && String(auf.lernziel ?? '').startsWith('10.')) return hilfsmittelband(auf.taschenrechner);
+  if (auf.taschenrechner) return rechnerband();
+  if (auf.taschenrechner === false) return ohneRechnerband();
+  return null;
+};
 
 // Klasse 10, Kapitel 7 (ADR 0092, Nils 2026-12-04): Die Hilfsmittel der Abschlussprüfung sind immer Taschenrechner und Formelsammlung.
 // Teil A1 ist ohne Hilfsmittel, Teil A2 und Teil B sind mit Hilfsmitteln.

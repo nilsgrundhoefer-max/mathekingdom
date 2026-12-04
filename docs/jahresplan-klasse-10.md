@@ -9,7 +9,7 @@ Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels,
 
 ## Regeln
 
-- **Niveaustufen**: F, G, M und E bleiben. Die ganze Abschlussprüfung zum Realschulabschluss (Teil A1, Teil A2 und Wahlteil B) ist die Definition des M-Niveaus. Was schwerer ist als die Prüfung, ist E; was leichter ist, ist G oder F. F und G fangen Kinder auf, die den Hauptschulabschluss nach Klasse 10 anstreben oder Lücken haben. (Festgelegt von der Lehrkraft am 04.12.2026, ADR 0092. Bis dahin galt „M = A1 und A2, E = Wahlteil B“; Kapitel 7 ist nach der neuen Regel gebaut, die Kapitel 1 bis 6 werden in einem eigenen Schritt angepasst.)
+- **Niveaustufen**: F, G, M und E bleiben. Die ganze Abschlussprüfung zum Realschulabschluss (Teil A1, Teil A2 und Wahlteil B) ist die Definition des M-Niveaus. Was schwerer ist als die Prüfung, ist E; was leichter ist, ist G oder F. F und G fangen Kinder auf, die den Hauptschulabschluss nach Klasse 10 anstreben oder Lücken haben. (Festgelegt von der Lehrkraft am 04.12.2026, ADR 0092. Bis dahin galt „M = A1 und A2, E = Wahlteil B“. Kapitel 7 ist nach der neuen Regel gebaut, die Kapitel 1 bis 6 sind seit Version 0.110 angepasst, ADR 0093.)
 - **Hilfsmittel** der Prüfung sind immer Taschenrechner und Formelsammlung, beide zusammen. Teil A1 ist ohne Hilfsmittel.
 - **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
 - **EXTRA am Computer** (Tabellenkalkulation, Alternative Anlageformen): lässt sich nicht automatisch auswerten und entfällt.
@@ -45,7 +45,7 @@ Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels,
 | 1.6 | Einheitskreis und Sinusfunktion | Pflicht ab M | **U1** Ich kann Sinus und Kosinus am Einheitskreis ablesen, auch für Winkel über 90°.<br>**U2** Ich kann den Graphen der Sinusfunktion lesen und Werte und Winkel bestimmen. |
 | 1.7 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zur Trigonometrie lösen, auch wenn sie mehrere Schritte und Teilfiguren verbinden. |
 
-Gebaut in Version 0.103 (ADR 0086): 13 Lernziele, zusammen 312 Aufgaben, 6 je Niveau und Lernziel. Kein Sinussatz und kein Kosinussatz; allgemeine Dreiecke werden über eine Höhe zerlegt, die Flächenformel mit sin gibt es ab M. Der Taschenrechner ist ab F erlaubt, 76 Aufgaben (Benennen, Aufstellen, Ablesen) gehen ausdrücklich ohne. Strecken mit Überstrich erst ab M. Heftaufgaben in R2, A2, V2, K1, K2 und P1 je eine auf M und E, zusammen 12, jede mit Kontrollwert.
+Gebaut in Version 0.103 (ADR 0086): 13 Lernziele, zusammen 312 Aufgaben, 6 je Niveau und Lernziel. Kein Sinussatz und kein Kosinussatz; allgemeine Dreiecke werden über eine Höhe zerlegt, die Flächenformel mit sin gibt es ab M. Der Taschenrechner ist ab F erlaubt, 77 Aufgaben (Benennen, Aufstellen, Ablesen, exakte Werte) gehen ausdrücklich ohne. Strecken mit Überstrich erst ab M. Heftaufgaben in R2, A2, V2, K1, K2 und P1 je eine auf M und E, zusammen 12, jede mit Kontrollwert.
 
 ## Kapitel 2: Potenzen
 
@@ -76,7 +76,7 @@ Die Prüfungsaufgaben in 2.6 weichen von der Regel oben ab: Sie sind auf allen S
 | 3.7 | Zusammengesetzte Körper |  | **T1** Ich kann einen zusammengesetzten Körper in Teilkörper zerlegen und sein Volumen berechnen, auch mit Hohlräumen.<br>**T2** Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen und auf Klebeflächen achten. |
 | 3.8 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie. |
 
-Gebaut in Version 0.105 (ADR 0088): 16 Lernziele, zusammen 384 Aufgaben, 6 je Niveau und Lernziel. 3.1 und 3.2 wiederholen auf F und G den Stoff aus Klasse 8 und 9 und arbeiten auf M und E auf Prüfungsniveau (Grundfläche selbst bestimmen, Schnittflächen, Streckenzüge, Netz zum Streckenzug, Vergleich in Prozent). Kegel und Kugel gibt es auf allen Stufen: F hat immer ein Bild und die Formel im Auftrag, G nimmt die Formel vom Merkzettel, M rechnet frei und rückwärts, E verknüpft und begründet. Gerechnet wird ab F mit Taschenrechner und π-Taste, gerundet auf eine Stelle; das Ergebnis mit π ≈ 3,14 gilt auch. Ohne Taschenrechner sind 94 Aufgaben zum Erkennen, Zuordnen, Wählen einer Formel, Schätzen und Begründen. Der Satz des Pythagoras kommt ab F vor (das Teildreieck ist gefärbt), Trigonometrie ab G. Es gibt 14 Heftaufgaben, je eine auf M und E bei Z2, Y2, K1, V2, O2, T2 und P1. Die Prüfungsaufgaben in 3.8 sind auf M und E lang und mehrteilig, auf F und G kurz.
+Gebaut in Version 0.105 (ADR 0088): 16 Lernziele, zusammen 384 Aufgaben, 6 je Niveau und Lernziel. 3.1 und 3.2 wiederholen auf F und G den Stoff aus Klasse 8 und 9 und arbeiten auf M und E auf Prüfungsniveau (Grundfläche selbst bestimmen, Schnittflächen, Streckenzüge, Netz zum Streckenzug, Vergleich in Prozent). Kegel und Kugel gibt es auf allen Stufen: F hat immer ein Bild und die Formel im Auftrag, G nimmt die Formel vom Merkzettel, M rechnet frei und rückwärts, E verknüpft und begründet. Gerechnet wird ab F mit Taschenrechner und π-Taste, gerundet auf eine Stelle; das Ergebnis mit π ≈ 3,14 gilt auch. Ohne Taschenrechner sind 93 Aufgaben zum Erkennen, Zuordnen, Wählen einer Formel, Schätzen und Begründen. Der Satz des Pythagoras kommt ab F vor (das Teildreieck ist gefärbt), Trigonometrie ab G. Es gibt 14 Heftaufgaben, je eine auf M und E bei Z2, Y2, K1, V2, O2, T2 und P1. Die Prüfungsaufgaben in 3.8 sind auf M und E lang und mehrteilig, auf F und G kurz.
 
 ## Kapitel 4: Exponentialrechnung
 
@@ -107,7 +107,7 @@ Entfällt: EXTRA „Tabellenkalkulation“ und EXTRA „Alternative Anlageformen
 | 5.6 | Funktionsgleichungen aufstellen |  | **B1** Ich kann Funktionsgleichungen von Geraden und Parabeln aus gegebenen Punkten aufstellen.<br>**B2** Ich kann Funktionsgleichungen von Parabeln mithilfe der Symmetrie aufstellen, zum Beispiel aus den Nullstellen oder aus einer Wertetabelle. |
 | 5.7 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen. |
 
-Gebaut in Version 0.107 (ADR 0090): 15 Lernziele, zusammen 360 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klassen 8 und 9 (F meist am Bild und mit ganzen Zahlen, G in geführten Schritten), M und E rechnen auf Prüfungsniveau mit quadratischer Ergänzung, Lösungsformel, Klammern und Brüchen, Parametern und Fehlersuche. Die Normalform heißt y = x² + px + q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Prüfung. Das Bild heißt Schaubild; bei Parabeln heißt es auf F und G „Kreuzung“, ab M „Schnittpunkt“, „Berührpunkt“ nur auf E. Der Taschenrechner ist nur ab M bei krummen Wurzeln, Abständen und Winkeln erlaubt (11 Aufgaben). Offene Aufgaben „Gib eine Parabel an, die …“ gibt es auf E. Im Abstecher „Quadratische Ungleichungen“ wird über die Nullstellen und die Öffnung gelöst, mit Zahlengeraden mit zwei Grenzen. Es gibt 12 Heftaufgaben, je eine auf M und E bei L2, S2, Y2, N2, B1 und P1. Die Prüfungsaufgaben in 5.7 sind auf F und G kurz, auf M und E lang mit Teilen a, b, c wie in der Prüfung 2023.
+Gebaut in Version 0.107 (ADR 0090): 15 Lernziele, zusammen 360 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klassen 8 und 9 (F meist am Bild und mit ganzen Zahlen, G in geführten Schritten), M und E rechnen auf Prüfungsniveau mit quadratischer Ergänzung, Lösungsformel, Klammern und Brüchen, Parametern und Fehlersuche. Die Normalform heißt y = x² + px + q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Prüfung. Das Bild heißt Schaubild; bei Parabeln heißt es auf F und G „Kreuzung“, ab M „Schnittpunkt“, „Berührpunkt“ nur auf E. Der Taschenrechner ist nur ab M bei krummen Wurzeln, Abständen und Winkeln erlaubt (9 Aufgaben). Offene Aufgaben „Gib eine Parabel an, die …“ gibt es ab M. Im Abstecher „Quadratische Ungleichungen“ wird über die Nullstellen und die Öffnung gelöst, mit Zahlengeraden mit zwei Grenzen. Es gibt 12 Heftaufgaben, je eine auf M und E bei L2, S2, Y2, N2, B1 und P1. Die Prüfungsaufgaben in 5.7 sind auf F und G kurz, auf M und E lang mit Teilen a, b, c wie in der Prüfung 2023.
 
 ## Kapitel 6: Zufall und Wahrscheinlichkeit
 
@@ -119,7 +119,7 @@ Gebaut in Version 0.107 (ADR 0090): 15 Lernziele, zusammen 360 Aufgaben, 6 je Ni
 | 6.4 | Erwartungswert |  | **W1** Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.<br>**W2** Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird. |
 | 6.5 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. |
 
-Gebaut in Version 0.108 (ADR 0091): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klasse 9 (F liest am fertigen Baumdiagramm oder an der Tabelle, G rechnet zweistufig in geführten Schritten), M rechnet frei bis drei Stufen, E schließt rückwärts, sucht Fehler und begründet. Den Erwartungswert gibt es ab F als „im Durchschnitt pro Spiel“ mit Punkten; das Wort und der Einsatz stehen ab G, die Sicht des Veranstalters ab M. Gerechnet wird immer aus Sicht des Spielers, der Einsatz ist abgezogen; im Gewinnplan steht „Auszahlung“, „Gewinn“ wie in der Prüfung nur auf E. Um Euro geht es nur bei Tombola und Schulfest oder mit Spielgeld. „Ohne Zurücklegen“ steht ab F, „gleichzeitig“ und der Kreisel als eigenes Zufallsgerät ab M. F und G antworten mit gekürzten Brüchen ohne Taschenrechner, ab M auch in Prozent; der Taschenrechner ist nur bei krummen Zahlen erlaubt (11 Aufgaben). 8 Heftaufgaben (Z2, O1, W1 und P1 je auf M und E).
+Gebaut in Version 0.108 (ADR 0091): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klasse 9 (F liest am fertigen Baumdiagramm oder an der Tabelle, G rechnet zweistufig in geführten Schritten), M rechnet frei bis drei Stufen, E schließt rückwärts, sucht Fehler und begründet. Den Erwartungswert gibt es ab F als „im Durchschnitt pro Spiel“ mit Punkten; das Wort und der Einsatz stehen ab G, die Sicht des Veranstalters ab M. Gerechnet wird immer aus Sicht des Spielers, der Einsatz ist abgezogen; im Gewinnplan steht „Auszahlung“, „Gewinn“ wie in der Prüfung ab M. Um Euro geht es nur bei Tombola und Schulfest oder mit Spielgeld. „Ohne Zurücklegen“ steht ab F, „gleichzeitig“ und der Kreisel als eigenes Zufallsgerät ab M. F und G antworten mit gekürzten Brüchen ohne Taschenrechner, ab M auch in Prozent; der Taschenrechner ist nur bei krummen Zahlen erlaubt (10 Aufgaben). 8 Heftaufgaben (Z2, O1, W1 und P1 je auf M und E).
 
 ## Kapitel 7: Fit für die Prüfung
 
@@ -142,8 +142,18 @@ Gebaut in Version 0.109 (ADR 0092): 10 Meilensteine, 20 Lernziele, zusammen 480 
 
 453 der 480 Aufgaben entstehen aus den Erzeugern der Kapitel 1 bis 6 und der Klassen 8 und 9 (Boxplots 8.7, Prozente 8.5, Bruchgleichungen 9.2) mit neuen Zahlen; 27 Aufgaben sind neu (24 zu Mustern, 3 Kopfrechenaufgaben in Teil A1).
 
+## Anpassung der Kapitel 1 bis 6 an „die ganze Prüfung ist M“
+
+Gebaut in Version 0.110 (ADR 0093). Aufgaben vom Typ Wahlteil B, die bisher nur auf E standen, stehen jetzt auf M; E geht darüber hinaus (ohne Zwischenfragen, rückwärts, mit Parameter, exakte Werte, Fehlersuche). F und G bleiben, ebenso Zahl und Lage der Heftaufgaben. Geändert sind vor allem die Prüfungsaufgaben am Kapitelende (1.7, 3.8, 4.5, 5.7, 6.5) und die offenen Aufgaben in 5.6.
+
+- Kapitel 1: Sechseck und Seilbahn auf M; E neu mit der Sechseckfläche als exaktem Term ohne Taschenrechner.
+- Kapitel 2 bleibt; es hat nur Aufgaben im Stil von Teil A1.
+- Kapitel 3: Pyramide im Kegel, Burgturm und Kegel aus Kreisausschnitt auf M; E neu mit dem Tipi rückwärts aus dem Mantel, dem Mantelunterschied ohne Zwischenfragen und der Neigung des Burgturms aus dem Volumen.
+- Kapitel 4: Mittlerer jährlicher Zuwachs und Bankvergleich mit Bonus auf M; E neu mit dem Zinssatz, bei dem zwei Angebote gleich viel bringen.
+- Kapitel 5: Offene Aufgaben „Gib eine Parabel an, die …“, „Halbiert die Gerade die Fläche?“ und das Aufstellen von y = ax² + c auf M; Berührpunkt, Parameter und y = a(x − d)² + e bleiben E. E neu: Dreiecksfläche ohne Zwischenfragen, Steigung der halbierenden Geraden, q aus der Fläche, Brücke rückwärts.
+- Kapitel 6: „Gewinn“ im Gewinnplan ab M (F und G „Auszahlung“), Rubbellos und faire Spiele auf M; E neu rückwärts: Gewinn so festlegen, dass das Spiel fair ist oder dem Veranstalter ein Betrag bleibt.
+
 ## Spätere Ideen
 
 - Eine Probeprüfung als Ganzes (Pflichtteil und Wahlteil am Stück, mit Zeit und Punkten) ist vorerst nicht geplant.
-- Die Kapitel 1 bis 6 an die Regel „die ganze Prüfung ist M“ anpassen (Aufgaben vom Typ Wahlteil B, die bisher nur auf E stehen).
 - Eigene lange Wahlaufgaben mit Teilen a und b für Kapitel 7, Teil B, die mehrere Themen in einer Aufgabe verbinden.
