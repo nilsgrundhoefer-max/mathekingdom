@@ -112,11 +112,13 @@ Gebaut in Version 0.107 (ADR 0090): 15 Lernziele, zusammen 360 Aufgaben, 6 je Ni
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 6.1 | Einstufige Zufallsexperimente |  | Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen. |
-| 6.2 | Zufallsexperimente mit Zurücklegen |  | Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente mit Zurücklegen berechnen. |
-| 6.3 | Zufallsexperimente ohne Zurücklegen |  | Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen berechnen. |
-| 6.4 | Erwartungswert |  | Ich kann den Erwartungswert von Ereignissen berechnen. |
-| 6.5 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. |
+| 6.1 | Einstufige Zufallsexperimente |  | **L1** Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.<br>**L2** Ich kann aus einer Wahrscheinlichkeit auf Anzahlen und Winkel zurückrechnen und ein Zufallsgerät passend zusammenstellen. |
+| 6.2 | Zufallsexperimente mit Zurücklegen |  | **Z1** Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.<br>**Z2** Ich kann Wahrscheinlichkeiten für „mindestens“ und „höchstens“ über das Gegenereignis berechnen, auch bei drei Stufen. |
+| 6.3 | Zufallsexperimente ohne Zurücklegen |  | **O1** Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen mit dem Baumdiagramm berechnen.<br>**O2** Ich kann gleichzeitiges Ziehen als Ziehen ohne Zurücklegen berechnen, Ziehen mit und ohne Zurücklegen vergleichen und rückwärts schließen. |
+| 6.4 | Erwartungswert |  | **W1** Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.<br>**W2** Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird. |
+| 6.5 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. |
+
+Gebaut in Version 0.108 (ADR 0091): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klasse 9 (F liest am fertigen Baumdiagramm oder an der Tabelle, G rechnet zweistufig in geführten Schritten), M rechnet frei bis drei Stufen, E schließt rückwärts, sucht Fehler und begründet. Den Erwartungswert gibt es ab F als „im Durchschnitt pro Spiel“ mit Punkten; das Wort und der Einsatz stehen ab G, die Sicht des Veranstalters ab M. Gerechnet wird immer aus Sicht des Spielers, der Einsatz ist abgezogen; im Gewinnplan steht „Auszahlung“, „Gewinn“ wie in der Prüfung nur auf E. Um Euro geht es nur bei Tombola und Schulfest oder mit Spielgeld. „Ohne Zurücklegen“ steht ab F, „gleichzeitig“ und der Kreisel als eigenes Zufallsgerät ab M. F und G antworten mit gekürzten Brüchen ohne Taschenrechner, ab M auch in Prozent; der Taschenrechner ist nur bei krummen Zahlen erlaubt (11 Aufgaben). 8 Heftaufgaben (Z2, O1, W1 und P1 je auf M und E).
 
 ## Kapitel 7: Fit für die Prüfung
 

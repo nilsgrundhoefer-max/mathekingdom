@@ -31,6 +31,7 @@ import { pruefeExp10Aufgabe, istExp10Lernziel, exp10Gleichungen, exp10HatBild } 
 import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pruefe-kreis9.mjs';
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
+import { pruefeZufall10Aufgabe, istZufall10Lernziel, zufall10HatBild } from './pruefe-zufall10.mjs';
 import { pruefeParabel9Aufgabe, istParabel9Lernziel, parabel9Gleichungen } from './pruefe-parabeln9.mjs';
 import { pruefeFunktion10Aufgabe, istFunktion10Lernziel, funktion10Gleichungen, funktion10HatBild } from './pruefe-funktionen10.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
@@ -335,7 +336,7 @@ function pruefeSprache(a) {
   if (istDreieckLernziel(a.lernziel)) for (const x of dreieckSprachMaengel(a, mitHilfen)) melde(a.id, x);
   if (a.lernziel.startsWith('7.5.')) for (const x of [...viereckSprachMaengel(a, mitHilfen), ...operatorMaengel(a)]) melde(a.id, x);
   if (istKoerperLernziel(a.lernziel)) for (const x of koerperSprachMaengel(a)) melde(a.id, x);
-  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel) || istExp10Lernziel(a.lernziel) || istFunktion10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
+  if (/^5\./.test(a.lernziel) || /^6\.(?:[12456789]|10)\./.test(a.lernziel) || /^7\.[126]\./.test(a.lernziel) || a.lernziel.startsWith('7.7.') || a.lernziel.startsWith('7.8.') || istQuadrat9Lernziel(a.lernziel) || istTermLernziel(a.lernziel) || istGleichungLernziel(a.lernziel) || istTerm8Lernziel(a.lernziel) || istFlaechen8Lernziel(a.lernziel) || istFunktion8Lernziel(a.lernziel) || istLgs8Lernziel(a.lernziel) || istZins8Lernziel(a.lernziel) || istPrisma8Lernziel(a.lernziel) || a.lernziel.startsWith('8.7.') || istWurzel9Lernziel(a.lernziel) || istParabel9Lernziel(a.lernziel) || istTrig10Lernziel(a.lernziel) || istKoerper10Lernziel(a.lernziel) || istExp10Lernziel(a.lernziel) || istFunktion10Lernziel(a.lernziel) || istZufall10Lernziel(a.lernziel)) for (const x of operatorMaengel(a)) melde(a.id, x);
   // Ein Platzhalter wie „${k}“ im sichtbaren Text heißt: Im Erzeuger fehlen die Backticks (ADR 0073).
   for (const t of mitHilfen) if (/\$\{/.test(t)) melde(a.id, `Platzhalter im Text („${t.slice(0, 60)}“)`);
   // Einfache Sprache auf F und G: kurze Sätze, jeder Satz in einer eigenen Zeile, keine Nebensätze.
@@ -2059,6 +2060,8 @@ const hatBild = (a) => Boolean(a.bild) || ['zahlenstrahl', 'diagramm', 'strichli
   || (istQuadrat9Lernziel(a.lernziel) && (Boolean(a.daten) || a.format === 'tabelle'))
   // Klasse 9, Kapitel 8 (ADR 0085): Versuchsreihen und Umfragen stehen als Tabelle da (kein Simulator); die Tabelle ist das Bild der Aufgabe.
   || (istZufall9Lernziel(a.lernziel) && Boolean(a.daten))
+  // Klasse 10, Kapitel 6 (ADR 0091): Gewinnplan und Tabelle zum Ausfüllen sind das Bild der Aufgabe.
+  || (istZufall10Lernziel(a.lernziel) && zufall10HatBild(a))
   // Klasse 9, Kapitel 5 (ADR 0082): Wertetabelle und Bildkarten mit Parabeln sind das Bild der Aufgabe.
   || (istParabel9Lernziel(a.lernziel) && (a.format === 'tabelle' || (a.optionen ?? []).some((o) => o.bild)))
   || (istBruchLernziel(a.lernziel) && bruchHatBild(a))
@@ -2484,7 +2487,7 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   funk10Modus = istFunktion10Lernziel(a.lernziel) ? a.lernziel : false;
   kreis9Modus = istKreis9Lernziel(a.lernziel);
   zylinder9Modus = istZylinder9Lernziel(a.lernziel);
-  zufall9Modus = istZufall9Lernziel(a.lernziel);
+  zufall9Modus = istZufall9Lernziel(a.lernziel) || istZufall10Lernziel(a.lernziel);
   setzeUrteil(a);
   pruefeHilfen(a);
   pruefeSprache(a);
@@ -2578,7 +2581,8 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   // Klasse 9, Kapitel 8 (ADR 0085): Der eigene Prüfer rechnet jede Wahrscheinlichkeit genau mit Brüchen nach und prüft die Baumdiagramme (tools/pruefe-zufall9.mjs).
   if (zufall9Modus) {
     if (['auswahl', 'zuordnen'].includes(a.format)) pruefeFormat(a);
-    for (const x of pruefeZufall9Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x);
+    // Klasse 10, Kapitel 6 (ADR 0091): gleicher Rechner, eigene Regeln und Nachweise (tools/pruefe-zufall10.mjs).
+    for (const x of (istZufall10Lernziel(a.lernziel) ? pruefeZufall10Aufgabe : pruefeZufall9Aufgabe)(a, pool.fehlvorstellungen)) melde(a.id, x);
     zufall9Modus = false;
     continue;
   }
@@ -2772,7 +2776,7 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) if (u.lernziele.so
   funk10Modus = k.id === '10.5' ? `${u.id}-` : false;
   kreis9Modus = k.id === '9.6';
   zylinder9Modus = k.id === '9.7';
-  zufall9Modus = k.id === '9.8';
+  zufall9Modus = k.id === '9.8' || k.id === '10.6';
   for (const n of ['F', 'G', 'M'].filter((x) => !u.ab || NIVEAUS.indexOf(x) >= NIVEAUS.indexOf(u.ab))) if (!(u.wortspeicher ?? []).some((w) => w.ab === n && w.wort && w.erklaerung)) melde(u.id, `Wortspeicher ohne Wörter ab Niveaustufe ${n}`);
   for (const w of u.wortspeicher ?? []) {
     if (!NIVEAUS.includes(w.ab)) melde(u.id, `Wortspeicher: unbekannte Stufe bei ${w.wort}`);

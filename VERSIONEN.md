@@ -8,6 +8,29 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.108 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Zufall und Wahrscheinlichkeit“ da. Du wiederholst Glücksrad, Beutel und Baumdiagramm und rechnest dann wie in der Abschlussprüfung.
+- Neu ist der Erwartungswert: Du berechnest, was ein Spiel auf lange Sicht im Durchschnitt bringt, und prüfst, ob es fair ist.
+- Bei zwei Würfeln hilft dir eine Tabelle mit allen 36 Augensummen. Die passenden Felder sind farbig markiert.
+- Ab dem M-Niveau gibt es Kreisel mit Symbolen und grauen Feldern, wie in der Prüfung.
+- Am Ende des Kapitels üben Prüfungsaufgaben mit mehreren Teilen, zum Beispiel zum Rubbellos und zur Tombola.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 6 „Zufall und Wahrscheinlichkeit“ mit 5 Unterkapiteln, 9 Lernzielen und 216 Aufgaben (ADR 0091).
+- F und G wiederholen auf dem Niveau der Klasse 9 (fertiges Baumdiagramm, Tabelle, zwei Stufen), M rechnet frei bis drei Stufen, E schließt rückwärts, sucht Fehler und begründet.
+- Erwartungswert ab F als „im Durchschnitt pro Spiel“ mit Punkten; das Wort und der Einsatz ab G, die Sicht des Veranstalters ab M. Gerechnet wird immer aus Sicht des Spielers, der Einsatz ist abgezogen.
+- Im Gewinnplan steht „Auszahlung“. „Gewinn“ wie in der Prüfung steht nur auf E; der Merkzettel weist darauf hin.
+- Um Euro geht es nur bei Tombola und Schulfest oder mit Spielgeld, nie im Casino oder beim Lotto.
+- Ein Spiel mit Einsatz ist fair, wenn der Erwartungswert 0 ist (ab G); ohne Einsatz bleibt es bei der gleichen Gewinnwahrscheinlichkeit.
+- „Ohne Zurücklegen“ ab F, „gleichzeitig ziehen“ und der Kreisel als eigenes Zufallsgerät ab M, Glücksrad mit Winkeln ab M.
+- F und G antworten mit gekürzten Brüchen ohne Taschenrechner; ab M auch Prozent auf eine Stelle. Taschenrechner nur bei krummen Zahlen (11 Aufgaben).
+- 8 Heftaufgaben, je eine auf M und E bei Z2, O1, W1 und P1, jede mit Kontrollwerten.
+- Zwei neue Bilder: Kreisel und Ergebnistabelle (Augensummen zweier Würfel, Zahlen eines Rubbelloses).
+
 ## 0.107 vom 04.12.2026
 
 ### Schüler

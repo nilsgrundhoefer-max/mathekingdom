@@ -727,6 +727,13 @@ const KIND = {
   'par-pq-aus-scheitelform': 'Du löst die Klammer jetzt erst auf und liest p und q dann ab.',
   'abstand-ohne-wurzel': 'Du ziehst beim Abstand jetzt am Ende die Wurzel.',
   'winkel-steigung-grad': 'Du rechnest den Winkel jetzt mit tan⁻¹ aus der Steigung aus.',
+  // Klasse 10, Kapitel 6 (ADR 0091)
+  'erw-ohne-einsatz': 'Du ziehst beim Erwartungswert jetzt am Ende den Einsatz ab.',
+  'erw-ohne-wahrscheinlichkeit': 'Du nimmst jede Auszahlung jetzt mit ihrer Wahrscheinlichkeit mal.',
+  'gleichzeitig-ein-pfad': 'Du rechnest bei zwei verschiedenen Farben jetzt beide Reihenfolgen.',
+  'ohne-zuruecklegen-nur-zaehler': 'Du machst ohne Zurücklegen jetzt auch den Nenner um 1 kleiner.',
+  'fair-gleiche-felder': 'Du prüfst ein Spiel mit Einsatz jetzt mit dem Erwartungswert.',
+  'laplace-immer': 'Du zählst jetzt nur gleich wahrscheinliche Ergebnisse.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1320,6 +1327,13 @@ export const fehlvorstellungen = {
   'par-pq-aus-scheitelform': fv('Liest p und q der Normalform direkt aus der Scheitelform ab: Aus y = (x − 2)² + 3 wird y = x² − 2x + 3.', 'Löse die Klammer mit der binomischen Formel auf: (x − 2)² + 3 = x² − 4x + 4 + 3 = x² − 4x + 7.'),
   'abstand-ohne-wurzel': fv('Rechnet beim Abstand zweier Punkte nur (Δx)² + (Δy)² oder Δx + Δy und vergisst die Wurzel.', 'Der Abstand ist die Hypotenuse im Steigungsdreieck: d = √((Δx)² + (Δy)²). Am Ende kommt die Wurzel.'),
   'winkel-steigung-grad': fv('Nimmt beim Steigungswinkel die Steigung selbst als Winkel, rechnet tan(m) statt tan⁻¹(m) oder den Kehrwert.', 'Im Steigungsdreieck gilt tan(α) = Δy : Δx = m. Den Winkel bekommst du mit α = tan⁻¹(m).'),
+  // Klasse 10, Kapitel 6 (ADR 0091)
+  'erw-ohne-einsatz': fv('Berechnet beim Erwartungswert nur die durchschnittliche Auszahlung und zieht den Einsatz nicht ab.', 'Der Spieler bezahlt bei jedem Spiel den Einsatz. Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz.'),
+  'erw-ohne-wahrscheinlichkeit': fv('Addiert oder mittelt die Auszahlungen, ohne sie mit ihren Wahrscheinlichkeiten zu gewichten.', 'Eine seltene Auszahlung zählt weniger als eine häufige. Nimm jede Auszahlung mit ihrer Wahrscheinlichkeit mal und addiere dann.'),
+  'gleichzeitig-ein-pfad': fv('Rechnet bei „eine rote und eine blaue Kugel“ oder beim gleichzeitigen Ziehen nur einen Pfad (erst Rot, dann Blau) und vergisst die zweite Reihenfolge.', 'Zu zwei verschiedenen Farben gehören zwei Pfade: Rot–Blau und Blau–Rot. Rechne beide aus und addiere sie.'),
+  'ohne-zuruecklegen-nur-zaehler': fv('Verkleinert beim Ziehen ohne Zurücklegen auf der zweiten Stufe nur den Zähler und lässt den Nenner gleich (3⁄5 · 2⁄5).', 'Nach dem ersten Zug fehlt eine Kugel im Beutel. Auch die Anzahl aller Kugeln, also der Nenner, wird um 1 kleiner.'),
+  'fair-gleiche-felder': fv('Hält ein Spiel mit Einsatz für fair, wenn es gleich viele Gewinnfelder wie Nieten gibt oder Gewinnen und Verlieren gleich wahrscheinlich sind.', 'Bei einem Spiel mit Einsatz zählen auch die Beträge. Fair ist es, wenn der Erwartungswert 0 € ist.'),
+  'laplace-immer': fv('Nimmt an, dass alle Ergebnisse gleich wahrscheinlich sind, obwohl sie es nicht sind (alle Augensummen, zwei Seiten einer Reißzwecke).', 'Die Formel „günstige durch mögliche“ gilt nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Zähle sonst feiner, zum Beispiel alle 36 Würfe.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
