@@ -413,7 +413,7 @@ const wortspeicher = {
     w('Diagramm', 'F', 'Ein Bild, das Zahlen zeigt, zum Beispiel mit Säulen.'),
     w('Zuwachs', 'F', 'Wie viel etwas mehr geworden ist.'),
     w('Prognose', 'G', 'Eine begründete Vorhersage, wie sich etwas weiter entwickelt.'),
-    w('Grundwert', 'G', 'Das Ganze, also 100 %.'),
+    w('Grundwert', 'F', 'Das Ganze, also 100 %.'),
     w('Inflation', 'M', 'Die Preise steigen von Jahr zu Jahr. Für das gleiche Geld bekommt man weniger.'),
   ],
 };

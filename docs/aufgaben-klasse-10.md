@@ -1,10 +1,10 @@
 # Aufgaben Klasse 10: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (960 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (1200 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 960).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1200).
 
 ## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
 
@@ -2959,6 +2959,847 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Aufgabe in Schritte: Welc
   - ☐ Der Kegel ist doppelt so hoch, denn er läuft spitz zu.
   - ☐ Der Zylinder ist dreimal so hoch, denn sein Volumen ist dreimal so groß.
 
+## 10.4.1-Z1: Ich kann Jahreszinsen, Kapital und Zinssatz berechnen.
+
+Grundlage, die F übt: Mit der Tabelle 100 %, 1 %, p % die Zinsen für ein Jahr ausrechnen
+
+Baut auf: 8.5.3-Z1 (Ich kann die Jahreszinsen berechnen.), 8.5.3-Z2 (Ich kann das Kapital oder den Zinssatz berechnen.), 7.7.5-R1 (Ich kann den Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Zinsen sind ein Teil vom Guthaben. Rechne zuerst 1 % aus: Teile durch 100. *Beispiel:* 300 € zu 2 %: 1 % sind 3 €. 2 % sind 6 €. *Lösungsschritt:* Teile das Guthaben durch 100. Nimm das Ergebnis mal den Zinssatz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas hat 600 € auf dem Sparkonto. / Die Bank zahlt 5 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 5 % / Geld: 600 € | 6 € | ?)_ Lösung: **30 €**. Typische Fehler: 6 (sach-schritt-vergessen), 630 (zins-statt-endkapital), 120 (grundwert-prozentwert-vertauscht), 5 (prozentsatz-als-prozentwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ben hat 300 € auf dem Sparkonto. / Die Bank zahlt 4 % Zinsen im Jahr. / Berechne die Zinsen und das Guthaben nach einem Jahr. / Zinsen: ▢ € / Guthaben nach einem Jahr: ▢ € _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 4 % / Geld: 300 € | 3 € | ?)_ Lösung: a = **12**, b = **312**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Auf einem Sparkonto sind 800 €. / Die Bank zahlt 2 % Zinsen im Jahr. / Kreuze die Rechnung für die Zinsen an. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 2 % / Geld: 800 € | 8 € | ?)_
+  - ☐ 800 · 2
+  - ☑ 800 : 100 · 2
+  - ☐ 800 : 2
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Bank zahlt 3 % Zinsen im Jahr. / Ergänze die Tabelle. 
+
+  | Guthaben in € | Zinsen im Jahr in € |
+  |---|---|
+  | 100 | **3** |
+  | 300 | **9** |
+  | 600 | **18** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ida hat 600 € auf dem Sparkonto. / Nach einem Jahr gibt es 60 € Zinsen. / Bestimme den Zinssatz. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | ? / Geld: 600 € | 6 € | 60 €)_ Lösung: **10 %**. Typische Fehler: 60 (prozentsatz-als-prozentwert), 0,6 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Mia leiht sich 600 € für ein Jahr. / Der Kredit kostet 10 % Zinsen. / Berechne, wie viel Euro Mia nach einem Jahr zurückzahlt. _(Bild: Wertetabelle: Prozent: 100 % | 10 % | 110 % / Geld: 600 € | 60 € | ?)_ Lösung: **660 €**. Typische Fehler: 60 (zins-statt-endkapital), 610 (prozentsatz-als-prozentwert), 600 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jahreszinsen: Kapital durch 100 mal Zinssatz. Beim Rückwärtsrechnen hilft die Tabelle mit 1 %. *Beispiel:* 600 € zu 3 %: 600 : 100 · 3 = 18. Die Zinsen sind 18 €. *Lösungsschritt:* Rechne zuerst 1 % aus. Rechne dann auf den gesuchten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ida legt 4500 € für ein Jahr an. / Der Zinssatz ist 4 %. / Berechne die Jahreszinsen. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 4 % / Geld: 4500 € | 45 € | ?)_ Lösung: **180 €**. Typische Fehler: 45 (sach-schritt-vergessen), 4680 (zins-statt-endkapital), 1125 (grundwert-prozentwert-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Finn legt 1800 € für ein Jahr an. / Die Jahreszinsen sind 72 €. / Berechne den Zinssatz. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | ? / Geld: 1800 € | 18 € | 72 €)_ Lösung: **4 %**. Typische Fehler: 72 (prozentsatz-als-prozentwert), 25 (grundwert-prozentwert-vertauscht), 0,72 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Elif bekommt in einem Jahr 128 € Zinsen. / Der Zinssatz ist 4 %. / Berechne das Kapital. _(Bild: Wertetabelle: Prozent: 4 % | 1 % | 100 % / Geld: 128 € | 32 € | ?)_ Lösung: **3200 €**. Typische Fehler: 32 (sach-schritt-vergessen), 5,12 (grundwert-prozentwert-vertauscht), 512 (grundwert-prozentwert-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lina leiht sich 1200 € für ein Jahr. / Der Kredit kostet 3 % Zinsen im Jahr. / Berechne, wie viel Euro Lina zurückzahlt. Lösung: **1236 €**. Typische Fehler: 36 (zins-statt-endkapital), 1203 (prozentsatz-als-prozentwert), 1164 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ole will 1500 € für ein Jahr anlegen. / Angebot A zahlt 3 % Zinsen. / Angebot B zahlt 40 € Zinsen. / Entscheide, welches Angebot mehr Zinsen bringt.
+  - ☐ Angebot A mit 15 €
+  - ☐ Angebot B mit 40 €
+  - ☑ Angebot A mit 45 €
+- `06` AFB III · _Argumentieren_ · Paul legt 700 € zu 6 % an. / Paul rechnet die Jahreszinsen so: 700 € · 6 = 4200 €. / Beurteile die Rechnung. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 6 % / Geld: 700 € | 7 € | ?)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig sind 42 €.
+  - ☐ Stimmt nicht. / Richtig sind 116,67 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze die Zinsformel Z = K · p : 100 und stelle sie nach der gesuchten Größe um. *Lösungsschritt:* Schreibe auf, was gegeben und was gesucht ist. Setze in die Zinsformel ein und stelle dann um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Mia legt 1350 € für ein Jahr zu 2,7 % an. / Berechne die Jahreszinsen. / Runde auf Cent. Lösung: **36,45 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 3645 (prozentsatz-als-prozentwert), 364,5 (prozent-dezimal-stelle), 1386,45 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Noah legt 6400 € für ein Jahr an und bekommt 240 € Zinsen. / Berechne den Zinssatz. Lösung: **3,75 %**. Typische Fehler: 0,0375 (sach-schritt-vergessen), 26,6667 (grundwert-prozentwert-vertauscht), 0,375 (prozent-dezimal-stelle).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali bekommt in einem Jahr 98 € Zinsen. Der Zinssatz ist 1,75 %. / Berechne das Kapital. Lösung: **5600 €**. Typische Fehler: 1,715 (grundwert-prozentwert-vertauscht), 56 (sach-schritt-vergessen), 171,5 (grundwert-prozentwert-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lena nimmt einen Kredit über 3800 € für ein Jahr auf. Der Zinssatz ist 6,9 %. / Berechne, wie viel Euro Lena nach einem Jahr zurückzahlt. / Runde auf Cent. Lösung: **4062,2 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 262,2 (zins-statt-endkapital), 3806,9 (prozentsatz-als-prozentwert), 6422 (prozent-dezimal-stelle).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lina möchte jeden Monat 150 € aus Zinsen bekommen. Die Bank zahlt 3 % Zinsen im Jahr. / Berechne das Kapital, das dafür nötig ist. Lösung: **60000 €**. Typische Fehler: 5000 (zins-zeit-vergessen), 1800 (sach-schritt-vergessen), 54 (grundwert-prozentwert-vertauscht).
+- `06` AFB III · _Argumentieren_ · Lina legt 4800 € an und bekommt nach einem Jahr 132 € Zinsen. Paul berechnet den Zinssatz so: 132 : 4800 = 0,0275. Paul sagt: „Der Zinssatz ist 0,0275 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 36,36 %.
+  - ☑ Stimmt nicht. Richtig sind 2,75 %.
+  - ☐ Stimmt nicht. Richtig sind 27,5 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe für jede Geldanlage die Zinsformel auf. Überlege, welche Größe gesucht ist, und stelle um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 23 600 € für ein Jahr zu 2,15 % an. / Berechne die Jahreszinsen. / Runde auf Cent. Lösung: **507,4 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 5074 (prozent-dezimal-stelle), 24107,4 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Paul hat zwei Sparkonten: 3500 € zu 1,6 % und 2400 € zu 3,9 %. / Berechne die Zinsen, die beide Konten zusammen in einem Jahr bringen. / Runde auf Cent. Lösung: **149,6 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 56 (sach-schritt-vergessen), 324,5 (prozentsatz-als-prozentwert), 93,6 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Tom hat Geld für ein Jahr zu 4,5 % angelegt. Mit den Zinsen sind jetzt 3135 € auf dem Konto. / Berechne das Kapital am Anfang. Lösung: **3000 €**. Typische Fehler: 2993,93 (alter-grundwert), 141,08 (zins-statt-endkapital), 696,67 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Geld wird für ein Jahr angelegt. / Kreuze alle richtigen Aussagen an.
+  - ☐ Halbes Kapital und halber Zinssatz bringen die Hälfte der Zinsen.
+  - ☑ Der doppelte Zinssatz bringt beim gleichen Kapital doppelt so viele Zinsen.
+  - ☑ Für die gleichen Zinsen braucht man bei 2 % doppelt so viel Kapital wie bei 4 %.
+  - ☐ Für die gleichen Zinsen braucht man bei 4 % doppelt so viel Kapital wie bei 2 %.
+  - ☑ Das doppelte Kapital bringt beim gleichen Zinssatz doppelt so viele Zinsen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Lena kauft ein Motorrad für 2400 € und zahlt erst nach einem Jahr. / Die Bank verlangt für einen Kredit 5,9 % Zinsen im Jahr. / Der Händler verlangt bei Zahlung nach einem Jahr 180 € Aufpreis. / Berechne die Kreditzinsen und den Unterschied der beiden Angebote. / Runde auf Cent. / Kreditzinsen: ▢ € / Unterschied: ▢ € Lösung: a = **141,6**, b = **38,4**
+- `06` AFB III · _Argumentieren_ · Sara bekommt für 2000 € bei 2 % in einem Jahr 40 € Zinsen. Im nächsten Jahr ist das Kapital um die Hälfte größer, aber der Zinssatz nur noch halb so groß. Sara sagt: „Dann bekomme ich wieder 40 € Zinsen.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 20 €.
+  - ☐ Stimmt nicht. Richtig sind 60 €.
+  - ☐ Stimmt nicht. Richtig sind 80 €.
+  - ☑ Stimmt nicht. Richtig sind 30 €.
+  - ☐ Stimmt.
+
+## 10.4.1-Z2: Ich kann Monatszinsen und Tageszinsen berechnen und Kredite vergleichen.
+
+Grundlage, die F übt: Aus den Jahreszinsen die Zinsen für ein halbes Jahr, ein Vierteljahr und einen Monat ausrechnen
+
+Baut auf: 10.4.1-Z1 (Ich kann Jahreszinsen, Kapital und Zinssatz berechnen.), 8.5.4-T1 (Ich kann Monatszinsen berechnen.), 8.5.4-T2 (Ich kann Tageszinsen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Zinssatz gilt für ein ganzes Jahr. Für ein halbes Jahr gibt es die Hälfte der Zinsen. *Beispiel:* 80 € Zinsen im Jahr: Für 6 Monate sind es 40 €. *Lösungsschritt:* Überlege, welcher Teil vom Jahr gemeint ist. Teile die Jahreszinsen passend.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas bekommt für ein ganzes Jahr 160 € Zinsen. / Das Geld bleibt aber nur 6 Monate auf dem Konto. / Berechne die Zinsen für 6 Monate. _(Bild: Wertetabelle: Zeit: 12 Monate | 6 Monate / Zinsen: 160 € | ?)_ Lösung: **80 €**. Typische Fehler: 160 (zins-zeit-vergessen), 960 (zins-monate-ohne-zwoelf), 26,6667 (zins-monate-ohne-zwoelf).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Elif bekommt für ein ganzes Jahr 96 € Zinsen. / Das Geld bleibt aber nur 2 Monate auf dem Konto. / Berechne die Zinsen für 2 Monate. _(Bild: Wertetabelle: Zeit: 12 Monate | 1 Monat | 2 Monate / Zinsen: 96 € | 8 € | ?)_ Lösung: **16 €**. Typische Fehler: 96 (zins-zeit-vergessen), 192 (zins-monate-ohne-zwoelf), 8 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 3000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr und für 6 Monate. / Zinsen für ein Jahr: ▢ € / Zinsen für 6 Monate: ▢ € _(Bild: Wertetabelle: Zeit: 1 Jahr | 6 Monate / Zinsen: ? | ?)_ Lösung: a = **300**, b = **150**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bank rechnet jeden Monat mit 30 Tagen. / Bestimme, wie viele Tage die Bank für 5 Monate rechnet. _(Bild: Wertetabelle: Monate: 1 | 2 | 5 / Tage: 30 | 60 | ?)_ Lösung: **150 Tage**. Typische Fehler: 155 (zins-tage-365), 60 (zins-monate-ohne-zwoelf), 35 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Paul bekommt für ein ganzes Jahr 360 € Zinsen. / Die Bank rechnet das Jahr mit 360 Tagen. / Berechne die Zinsen für 90 Tage. _(Bild: Wertetabelle: Zeit: 360 Tage | 180 Tage | 90 Tage / Zinsen: 360 € | 180 € | ?)_ Lösung: **90 €**. Typische Fehler: 360 (zins-zeit-vergessen), 4 (zins-monate-ohne-zwoelf), 180 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Guthaben bringt im Jahr 240 € Zinsen. / Ergänze die Tabelle. 
+
+  | Zeit | Zinsen in € |
+  |---|---|
+  | 12 Monate | 240 |
+  | 6 Monate | **120** |
+  | 3 Monate | **60** |
+  | 1 Monat | **20** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die Jahreszinsen aus. Für Monate teilst du durch 12, für Tage durch 360. *Beispiel:* 1200 € zu 5 %: 60 € im Jahr. Für 4 Monate: 60 : 12 · 4 = 20. *Lösungsschritt:* Berechne die Jahreszinsen. Rechne dann auf 1 Monat oder 1 Tag und danach auf die Zeit.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Elif legt 2400 € für 9 Monate an. / Der Zinssatz ist 6 % im Jahr. / Berechne die Zinsen für 9 Monate. _(Bild: Wertetabelle: Zeit: 12 Monate | 1 Monat | 9 Monate / Zinsen: 144 € | 12 € | ?)_ Lösung: **108 €**. Typische Fehler: 144 (zins-zeit-vergessen), 1296 (zins-monate-ohne-zwoelf), 12 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Lina legt 1800 € für 100 Tage an. / Der Zinssatz ist 3 % im Jahr. / Berechne die Zinsen für 100 Tage. _(Bild: Wertetabelle: Zeit: 360 Tage | 100 Tage / Zinsen: 54 € | ?)_ Lösung: **15 €**. Typische Fehler: 54 (zins-zeit-vergessen), 14,7945 (zins-tage-365), 5400 (zins-monate-ohne-zwoelf).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kapital von 6000 € wird zu 4 % im Jahr angelegt. / Ergänze die Tabelle. 
+
+  | Zeit | Zinsen in € |
+  |---|---|
+  | 1 Jahr | **240** |
+  | 1 Monat | **20** |
+  | 4 Monate | **80** |
+  | 9 Monate | **180** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Lina leiht sich 4800 € für 9 Monate. / Der Kredit kostet 2 % Zinsen im Jahr. / Berechne, wie viel Euro Lina zurückzahlt. Lösung: **4872 €**. Typische Fehler: 72 (zins-statt-endkapital), 4896 (zins-zeit-vergessen), 4800 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ben legt 6000 € zu 2 % im Jahr an. / Ben bekommt 40 € Zinsen. / Berechne, wie viele Monate das Geld angelegt war. _(Bild: Wertetabelle: Zeit: 12 Monate | 1 Monat | ? / Zinsen: 120 € | 10 € | 40 €)_ Lösung: **4 Monate**. Typische Fehler: 3,3333 (zins-monate-ohne-zwoelf), 3 (grundwert-prozentwert-vertauscht), 12 (zins-zeit-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Guthaben bringt im Jahr 120 € Zinsen. / Ali rechnet die Zinsen für 4 Monate so: 120 € · 4 = 480 €. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig sind 120 €.
+  - ☐ Stimmt nicht. / Richtig sind 30 €.
+  - ☑ Stimmt nicht. / Richtig sind 40 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Für einen Teil des Jahres gilt Z = K · p : 100 · m : 12 für Monate und Z = K · p : 100 · t : 360 für Tage. *Lösungsschritt:* Schreibe die passende Zinsformel auf. Setze ein oder stelle zuerst nach der gesuchten Größe um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ole legt 6890 € für 5 Monate zu 1,8 % im Jahr an. / Berechne die Zinsen. / Runde auf Cent. Lösung: **51,68 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 124,02 (zins-zeit-vergessen), 620,1 (zins-monate-ohne-zwoelf), 6941,68 (zins-statt-endkapital).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ali legt 5280 € für 138 Tage zu 2,2 % im Jahr an. / Berechne die Zinsen. / Runde auf Cent. Lösung: **44,53 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 43,92 (zins-tage-365), 116,16 (zins-zeit-vergessen), 1335,84 (zins-monate-ohne-zwoelf).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Konto von Ole ist 12 Tage lang um 480 € überzogen. Dafür verlangt die Bank 11,5 % Zinsen im Jahr. / Berechne die Zinsen. / Runde auf Cent. Lösung: **1,84 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 55,2 (zins-zeit-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Sara nimmt einen Kredit über 3500 € für 7 Monate auf. Der Zinssatz ist 4,8 % im Jahr. / Berechne, wie viel Euro Sara am Ende zurückzahlt. / Runde auf Cent. Lösung: **3598 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 98 (zins-statt-endkapital), 3668 (zins-zeit-vergessen), 4676 (zins-monate-ohne-zwoelf).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Elif legt 1800 € zu 2,5 % im Jahr an und bekommt 8,75 € Zinsen. / Berechne, wie viele Tage das Geld angelegt war. Lösung: **70 Tage**. Typische Fehler: 71 (zins-tage-365), 2,33 (zins-monate-ohne-zwoelf).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lena braucht 4800 € für 8 Monate. Kredit A kostet 8,5 % Zinsen im Jahr. Kredit B kostet 5,5 % Zinsen im Jahr und einmal 60 € Gebühr. / Berechne die Kosten beider Kredite und vergleiche. / Runde auf Cent. / Kontrollwert Kosten für Kredit A: ▢ € / Kontrollwert Kosten für Kredit B: ▢ € Lösung: a = **272**, b = **236**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Zinstage nach der Regel der Bank: Jeder Monat hat 30 Tage. Stelle die Zinsformel nach der gesuchten Größe um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Sara legt vom 7. März bis zum 19. Mai 6200 € zu 3,6 % im Jahr an. / Bestimme die Zinstage nach der Regel der Bank und berechne die Zinsen. / Runde auf Cent. / Zinstage: ▢ / Zinsen: ▢ € Lösung: a = **72**, b = **44,64**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lena bekommt für 72 Tage 36 € Zinsen. Der Zinssatz ist 2 % im Jahr. / Berechne das Kapital. Lösung: **9000 €**. Typische Fehler: 1800 (zins-zeit-vergessen), 9125 (zins-tage-365).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Sara legt 7200 € für 4 Monate an und bekommt 108 € Zinsen. / Berechne den Zinssatz für ein Jahr. Lösung: **4,5 %**. Typische Fehler: 1,5 (zins-zeit-vergessen), 0,375 (zins-monate-ohne-zwoelf).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Bank rechnet mit dem Bankjahr. / Kreuze alle richtigen Aussagen an.
+  - ☑ Für 240 Tage gibt es zwei Drittel der Jahreszinsen.
+  - ☑ Vom 15. April bis zum 15. Oktober rechnet die Bank 180 Zinstage.
+  - ☐ Für 4 Monate gibt es ein Viertel der Jahreszinsen.
+  - ☐ Das Bankjahr hat 365 Tage.
+  - ☑ Für 45 Tage gibt es ein Achtel der Jahreszinsen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lina bekommt eine Rechnung über 3600 €. Wer sofort zahlt, darf 3 % Skonto abziehen. Sonst ist die Rechnung in 30 Tagen fällig. Lina zahlt sofort und nimmt dafür 30 Tage lang einen Kredit zu 12 % im Jahr auf. / Berechne die Kreditzinsen und den Vorteil gegenüber dem späten Zahlen. / Runde auf Cent. / Kontrollwert Kreditzinsen: ▢ € / Kontrollwert Vorteil: ▢ € Lösung: a = **34,92**, b = **73,08**
+- `06` AFB III · _Argumentieren_ · Emre berechnet die Zinsen für 7200 € zu 2 % im Jahr für 219 Tage: 7200 € · 2 : 100 · 219 : 365 = 86,40 €. Die Bank rechnet mit dem Bankjahr. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig sind 144 €.
+  - ☑ Stimmt nicht. Richtig sind 87,60 €.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 2628 €.
+
+## 10.4.2-J1: Ich kann das Endkapital bei Zinseszinsen mit dem Zinsfaktor berechnen.
+
+Grundlage, die F übt: Mit dem Zinsfaktor 1,1 in einer Tabelle das Guthaben Jahr für Jahr ausrechnen
+
+Baut auf: 10.4.1-Z1 (Ich kann Jahreszinsen, Kapital und Zinssatz berechnen.), 8.5.5-J2 (Ich kann Zinseszinsen mit dem Zinsfaktor berechnen und Angebote vergleichen.), 8.5.2-V1 (Ich kann den vermehrten oder verminderten Grundwert berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei 10 % Zinsen wird das Guthaben jedes Jahr mit 1,1 malgenommen. *Beispiel:* 100 € · 1,1 = 110 €. Im nächsten Jahr: 110 € · 1,1 = 121 €. *Lösungsschritt:* Nimm das Guthaben mal 1,1. Rechne für jedes Jahr noch einmal mal 1,1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ida legt 3000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Der Zinsfaktor ist q = 1,1. / Ergänze die Tabelle. 
+
+  | Jahr | Guthaben in € |
+  |---|---|
+  | 0 | 3000 |
+  | 1 | **3300** |
+  | 2 | **3630** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas legt 4000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Der Zinsfaktor ist q = 1,1. / Berechne das Guthaben nach 3 Jahren. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 / Guthaben: 4000 € | 4400 € | 4840 € | ?)_ Lösung: **5324 €**. Typische Fehler: 5200 (zins-zinseszins-linear), 4840 (sach-schritt-vergessen), 13200 (exp-mal-n).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Bank zahlt 10 % Zinsen im Jahr. / Kreuze den passenden Zinsfaktor an. _(Bild: Wertetabelle: Prozent: 100 % | 10 % | 110 % / Faktor: 1 | 0,1 | ?)_
+  - ☑ q = 1,1
+  - ☐ q = 0,1
+  - ☐ q = 1,01
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Emre legt 1000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Der Zinsfaktor ist q = 1,1. / Berechne das Guthaben nach 2 Jahren. / K₂ = 1000 € · 1,1² = ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: 1000 € | 1100 € | ?)_ Lösung: a = **1210**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ben legt 2000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Bestimme die Zinsen für jedes Jahr. / Zinsen im ersten Jahr: ▢ € / Zinsen im zweiten Jahr: ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: 2000 € | 2200 € | 2420 €)_ Lösung: a = **200**, b = **220**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Finn legt 4000 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Kreuze an, wie viel Geld nach 2 Jahren auf dem Konto ist. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: 4000 € | 4400 € | ?)_
+  - ☐ 4800 €
+  - ☐ 840 €
+  - ☑ 4840 €
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde zuerst den Zinsfaktor: q = 1 + p : 100. Nimm das Kapital für jedes Jahr mal q. *Beispiel:* 3 % Zinsen: q = 1,03. Nach 2 Jahren: 1000 · 1,03² = 1060,9. *Lösungsschritt:* Schreibe q auf. Rechne dann Kapital mal q hoch Zahl der Jahre.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Bank zahlt 2 % Zinsen im Jahr. / Gib den Zinsfaktor q an. _(Bild: Wertetabelle: Zinssatz: 1 % | 2 % | 10 % / Zinsfaktor q: 1,01 | ? | 1,1)_ Lösung: **1,02**. Typische Fehler: 0,02 (zins-faktor-ohne-eins), 1,2 (prozent-dezimal-stelle), 2 (prozentsatz-als-prozentwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mara legt 6000 € an. / Die Bank zahlt 4 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Ergänze die Tabelle. / Runde auf Cent. 
+
+  | Jahr | Kapital in € |
+  |---|---|
+  | 0 | 6000 |
+  | 1 | **6240** |
+  | 2 | **6489,6** |
+  | 3 | **6749,18** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ida legt 2500 € an. / Die Bank zahlt 4 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne die Zinsen aus 3 Jahren zusammen. / Runde auf Cent. Lösung: **312,16 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 300 (zins-zinseszins-linear), 2812,16 (zins-statt-endkapital), 100 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Tom legt 8000 € an. / Die Bank zahlt 3 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Kapital nach 4 Jahren. / Runde auf Cent. Lösung: **9004,07 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 8960 (zins-zinseszins-linear), 32960 (exp-mal-n), 0,01 (zins-faktor-ohne-eins), 8240 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ida will 4000 € anlegen. / Die Zinsen bleiben auf dem Konto. / Berechne das Kapital am Ende für beide Angebote. / Runde auf Cent. / Angebot A: ▢ € / Angebot B: ▢ € _(Bild: 2 Wertetabellen: Angebot A: Zinssatz: 2 % / Jahre: 5; Angebot B: Zinssatz: 5 % / Jahre: 2)_ Lösung: a = **4416,32**, b = **4410**
+- `06` AFB III · _Argumentieren_ · Noah legt 4000 € an. / Die Bank zahlt 3 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Noah rechnet für 4 Jahre: 4000 € + 4 · 120 € = 4480 €. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig sind 4502,04 €.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig sind 16 480 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Zinseszinsen gilt Kₙ = K₀ · qⁿ mit dem Zinsfaktor q = 1 + p : 100. *Lösungsschritt:* Bilde q aus dem Zinssatz. Setze K₀, q und die Zahl der Jahre in Kₙ = K₀ · qⁿ ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Finn legt 15 000 € für 12 Jahre zu 4,5 % im Jahr an. Die Zinsen bleiben auf dem Konto. / Berechne das Endkapital. / Runde auf Cent. Lösung: **25438,22 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 23100 (zins-zinseszins-linear), 188100 (exp-mal-n), 1295708,43 (prozent-dezimal-stelle).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Lina nimmt einen Kredit über 20 000 € auf. Der Zinssatz ist 6,4 % im Jahr. Lina zahlt 4 Jahre lang nichts zurück, die Zinsen kommen jedes Jahr zu den Schulden dazu. / Berechne die Schulden nach 4 Jahren. / Runde auf Cent. Lösung: **25632,83 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 25120 (zins-zinseszins-linear), 5632,83 (zins-statt-endkapital).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ole legt 4800 € für 8 Jahre zu 2,75 % im Jahr an. Die Zinsen bleiben auf dem Konto. / Berechne die Zinsen, die insgesamt dazukommen. / Runde auf Cent. Lösung: **1163,43 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 1056 (zins-zinseszins-linear), 5963,43 (zins-statt-endkapital).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kapital von 7200 € wird 12 Jahre lang zu 2,25 % im Jahr angelegt. Die Zinsen bleiben auf dem Konto. / Kreuze die Rechnung für das Endkapital an.
+  - ☑ 7200 · 1,0225¹²
+  - ☐ 7200 · 0,0225¹²
+  - ☐ 7200 · 1,0225 · 12
+  - ☐ 7200 + 12 · 162
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ben legt 4000 € an. Die Zinsen bleiben auf dem Konto. In den ersten 3 Jahren ist der Zinssatz 1,5 %, in den nächsten 5 Jahren 3 %. / Berechne das Kapital nach 8 Jahren. / Runde auf Cent. Lösung: **4848,91 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 5688,4 (sach-schritt-vergessen), 4182,71 (sach-schritt-vergessen), 4780 (zins-zinseszins-linear).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mia legt 8000 € für 12 Jahre zu 3 % im Jahr an. Bei Angebot A bleiben die Zinsen auf dem Konto. Bei Angebot B werden die Zinsen jedes Jahr ausgezahlt. / Berechne, wie viel Euro Angebot A am Ende mehr bringt. / Runde auf Cent. Lösung: **526,09 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 3406,09 (sach-frage-verfehlt), 2880 (zins-zinseszins-linear).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Jeder Abschnitt hat seinen eigenen Zinsfaktor. Rechne Abschnitt für Abschnitt mit Kₙ = K₀ · qⁿ weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Paul legt 6000 € für 3 Jahre an. Die Zinsen bleiben auf dem Konto. Der Zinssatz ist im ersten Jahr 1 %, im zweiten Jahr 1,75 % und im dritten Jahr 3,5 %. / Berechne das Kapital nach 3 Jahren. / Runde auf Cent. Lösung: **6381,86 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 6375 (zins-zinseszins-linear), 6652,31 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ole legt 5000 € zu 2,5 % im Jahr an. Die Zinsen bleiben auf dem Konto. Nach 5 Jahren zahlt Ole noch 2000 € ein. Dann bleibt alles weitere 4 Jahre liegen. / Berechne das Kapital am Ende. / Runde auf Cent. Lösung: **8451,94 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 8742,04 (sach-schritt-vergessen), 8244,31 (sach-schritt-vergessen), 6244,31 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jonas will 10 000 € für 3 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt jedes Jahr 3 %. Angebot B zahlt im ersten Jahr 1,5 %, im zweiten 3 % und im dritten 4,5 %. / Berechne, um wie viel Euro sich die beiden Endkapitale unterscheiden. / Runde auf Cent. Lösung: **2,32 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 10927,27 (sach-frage-verfehlt), 10924,95 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird viele Jahre zum gleichen Zinssatz angelegt. Die Zinsen bleiben auf dem Konto. / Kreuze alle richtigen Aussagen an.
+  - ☑ Das Kapital wird jedes Jahr mit dem gleichen Faktor multipliziert.
+  - ☑ Die Zinsen sind in jedem Jahr größer als im Jahr davor.
+  - ☐ Das Kapital wächst jedes Jahr um den gleichen Betrag.
+  - ☐ Nach der doppelten Laufzeit sind genau doppelt so viele Zinsen dazugekommen.
+  - ☐ Der Zinsfaktor wird jedes Jahr größer.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird 12 Jahre lang zu 3 % im Jahr angelegt. Die Zinsen bleiben auf dem Konto. / Berechne, um wie viel Prozent das Kapital insgesamt gewachsen ist. / Runde auf eine Stelle nach dem Komma. Lösung: **42,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 36 (zins-zinseszins-linear), 142,6 (sach-frage-verfehlt), 0,4 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ben legt 5000 € zu 2 % im Jahr an. Die Zinsen bleiben auf dem Konto. Ben sagt: „50 mal 2 % sind 100 %. Nach 50 Jahren habe ich also genau 10 000 €.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig sind 13 457,94 €.
+  - ☐ Stimmt nicht. Richtig sind 8203,03 €.
+  - ☐ Stimmt nicht. Richtig sind 255 000 €.
+
+## 10.4.2-J2: Ich kann bei Zinseszinsen das Anfangskapital und den Zinssatz berechnen und Angebote vergleichen.
+
+Grundlage, die F übt: In der Tabelle der Guthaben ein Jahr zurückgehen: durch den Zinsfaktor teilen
+
+Baut auf: 10.4.2-J1 (Ich kann das Endkapital bei Zinseszinsen mit dem Zinsfaktor berechnen.), 8.5.2-V2 (Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen.), 10.2.5-R1 (Ich kann Potenzen mit einem Bruch als Exponenten und Wurzeln ineinander umwandeln und berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorwärts wird mit 1,1 malgenommen. Rückwärts wird durch 1,1 geteilt. *Beispiel:* Nach einem Jahr sind es 110 €. Am Anfang waren es 110 € : 1,1 = 100 €. *Lösungsschritt:* Teile das Guthaben durch 1,1. Für zwei Jahre teilst du zweimal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ben hat nach einem Jahr 6600 € auf dem Konto. / Die Bank zahlt 10 % Zinsen im Jahr. / Der Zinsfaktor ist q = 1,1. / Berechne das Guthaben am Anfang. _(Bild: Wertetabelle: Jahr: 0 | 1 / Guthaben: ? | 6600 €)_ Lösung: **6000 €**. Typische Fehler: 7260 (exp-rueckwaerts-mal), 5940 (alter-grundwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Elif hat nach 2 Jahren 1210 € auf dem Konto. / Die Bank zahlt 10 % Zinsen im Jahr. / Der Zinsfaktor ist q = 1,1. / Rechne zurück. / Guthaben nach einem Jahr: ▢ € / Guthaben am Anfang: ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: ? | ? | 1210 €)_ Lösung: a = **1100**, b = **1000**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Bank zahlt 10 % Zinsen im Jahr. / Nach einem Jahr steht das neue Guthaben in der Tabelle. / Kreuze an, wie du zum Guthaben am Anfang kommst. _(Bild: Wertetabelle: Jahr: 0 | 1 / Guthaben: ? | 5500 €)_
+  - ☐ 10 % abziehen
+  - ☑ durch 1,1 teilen
+  - ☐ durch 10 teilen
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ali will 3000 € für 2 Jahre anlegen. / Angebot A zahlt jedes Jahr 10 % Zinsen. / Die Zinsen bleiben bei Angebot A auf dem Konto. / Angebot B zahlt am Ende einmal 20 % Zinsen. / Entscheide, welches Angebot mehr bringt. _(Bild: 2 Wertetabellen: Angebot A: Jahr: 0 | 1 | 2 / Guthaben: 3000 € | 3300 € | ?; Angebot B: Jahr: 0 | 2 / Guthaben: 3000 € | ?)_
+  - ☑ Angebot A mit 3630 €
+  - ☐ Angebot B mit 3600 €
+  - ☐ Beide bringen gleich viel.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein Guthaben. / Es wird jedes Jahr mit demselben Faktor malgenommen. / Kreuze den Faktor an. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: 2000 € | 3000 € | 4500 €)_
+  - ☑ q = 1,5
+  - ☐ q = 0,5
+  - ☐ q = 50
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Elif hat nach einem Jahr 3300 € auf dem Konto. / Die Bank zahlt 10 % Zinsen im Jahr. / Der Zinsfaktor ist q = 1,1. / Berechne das Guthaben am Anfang und die Zinsen. / Guthaben am Anfang: ▢ € / Zinsen: ▢ € _(Bild: Wertetabelle: Jahr: 0 | 1 / Guthaben: ? | 3300 €)_ Lösung: a = **3000**, b = **300**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vorwärts: Kapital mal q für jedes Jahr. Rückwärts: Kapital durch q für jedes Jahr. *Beispiel:* Nach 2 Jahren bei 5 %: 2205 € : 1,05² = 2000 €. *Lösungsschritt:* Bilde q = 1 + p : 100. Teile das Kapital am Ende durch q hoch Zahl der Jahre.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah hat nach 2 Jahren 3244,80 € auf dem Konto. / Der Zinssatz war 4 % im Jahr. / Die Zinsen blieben auf dem Konto. / Berechne das Kapital am Anfang. / Runde auf eine ganze Zahl. _(Bild: Wertetabelle: Jahr: 0 | 2 / Kapital: ? | 3244,80 €)_ Lösung: **3000 €** (bis 1 € daneben gilt als richtig). Typische Fehler: 3510 (exp-rueckwaerts-mal), 2985 (alter-grundwert), 3120 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Mara hat nach 3 Jahren 11 248,64 € auf dem Konto. / Der Zinssatz war 4 % im Jahr. / Rechne zurück und ergänze die Tabelle. / Runde auf Cent. 
+
+  | Jahr | Kapital in € |
+  |---|---|
+  | 3 | 11248,64 |
+  | 2 | **10816** |
+  | 1 | **10400** |
+  | 0 | **10000** |
+
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali hat 800 € angelegt. / Nach einem Jahr sind es 864 €. / Berechne den Zinssatz. _(Bild: Wertetabelle: Jahr: 0 | 1 / Kapital: 800 € | 864 €)_ Lösung: **8 %**. Typische Fehler: 1,08 (sach-frage-verfehlt), 64 (prozentsatz-als-prozentwert), 0,08 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Nach 3 Jahren sind 3472,88 € auf einem Konto. / Der Zinssatz war 5 % im Jahr. / Kreuze die Rechnung für das Kapital am Anfang an. _(Bild: Wertetabelle: Jahr: 0 | 3 / Kapital: ? | 3472,88 €)_
+  - ☑ 3472,88 : 1,05³
+  - ☐ 3472,88 : (1,05 · 3)
+  - ☐ 3472,88 · 1,05³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Noah legt 4000 € für 2 Jahre an. / Die Zinsen bleiben auf dem Konto. / Im ersten Jahr zahlt die Bank 1 % Zinsen. / Im zweiten Jahr zahlt die Bank 5 % Zinsen. / Berechne das Kapital nach 2 Jahren. / Runde auf Cent. Lösung: **4242 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 4240 (zins-zinseszins-linear), 4410 (sach-schritt-vergessen), 4040 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Mara will 2000 € für 2 Jahre anlegen. / Die Zinsen bleiben auf dem Konto. / Angebot A zahlt zweimal 3 % Zinsen. / Angebot B zahlt erst 1 % und dann 5 % Zinsen. / Entscheide, welches Angebot mehr bringt.
+  - ☐ Angebot B mit 2121 €
+  - ☐ Beide bringen gleich viel.
+  - ☑ Angebot A mit 2121,80 €
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle Kₙ = K₀ · qⁿ um: K₀ = Kₙ : qⁿ. Den Zinsfaktor bekommst du mit der n-ten Wurzel aus Kₙ : K₀. *Lösungsschritt:* Schreibe auf, welche Größe gesucht ist. Stelle Kₙ = K₀ · qⁿ danach um und setze ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ole hat nach 8 Jahren 3022,31 € auf dem Konto. Der Zinssatz war 2,4 % im Jahr, die Zinsen blieben auf dem Konto. / Berechne das Anfangskapital. / Runde auf Cent. Lösung: **2500 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 3653,75 (exp-rueckwaerts-mal), 2535,49 (zins-zinseszins-linear), 2442,03 (alter-grundwert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Mia hat 5000 € angelegt. Nach 6 Jahren sind mit Zinseszinsen 5901,04 € auf dem Konto. / Berechne den Zinssatz. / Runde auf eine Stelle nach dem Komma. Lösung: **2,8 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 18 (sach-schritt-vergessen), 1 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ida legt 8000 € für 3 Jahre an. Die Zinsen bleiben auf dem Konto. Die Zinssätze sind 1,2 %, 2,7 % und 3 %. / Berechne das Endkapital. / Runde auf Cent. Lösung: **8564,03 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 8552 (zins-zinseszins-linear), 8665,65 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Aus 5000 € sind in 5 Jahren mit Zinseszinsen 6200 € geworden. / Kreuze die Rechnung für den Zinsfaktor q an.
+  - ☑ ⁵√(6200 : 5000)
+  - ☐ 6200 : 5000 : 5
+  - ☐ 6200 : 5000
+  - ☐ ⁵√(6200 − 5000)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Paul will 5000 € für 3 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt jedes Jahr 3,1 %. Angebot B zahlt nacheinander 1,9 %, 3,1 % und 4,5 %. / Berechne beide Endkapitale. / Runde auf Cent. / Angebot A: ▢ € / Angebot B: ▢ € Lösung: a = **5479,56**, b = **5489,33**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Stelle die Formel Kₙ = K₀ · qⁿ nach K₀ und nach q um. / Finn hat nach 5 Jahren bei 4,2 % im Jahr 9827,17 €. Berechne das Anfangskapital. / Mia hat aus 4000 € in 8 Jahren 4505,97 € gemacht. Berechne den Zinssatz. / Runde das Kapital auf Cent und den Zinssatz auf eine Stelle nach dem Komma. / Kontrollwert Anfangskapital von Finn: ▢ € / Kontrollwert Zinssatz von Mia: ▢ % Lösung: a = **8000**, b = **1,5**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Rückwärtsrechnen wird durch jeden Zinsfaktor geteilt. Ein gleichbleibender Zinsfaktor ergibt sich mit der n-ten Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah hat nach 3 Jahren 6491,94 € auf dem Konto. Die Zinsen blieben auf dem Konto. Die Zinssätze waren 1,5 %, 2,5 % und 4 %. / Berechne das Anfangskapital. / Runde auf Cent. Lösung: **6000 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 7024,21 (exp-rueckwaerts-mal), 6011,06 (zins-zinseszins-linear), 5771,31 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kapital soll in 12 Jahren mit Zinseszinsen um 50 % wachsen. / Berechne den Zinssatz, der dafür nötig ist. / Runde auf eine Stelle nach dem Komma. Lösung: **3,4 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 4,2 (exp-wurzel-geteilt), 1 (sach-frage-verfehlt), 94,4 (zins-faktor-ohne-eins).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ida möchte in 10 Jahren genau 25 000 € haben. Die Zinsen bleiben auf dem Konto. / Berechne, wie viel Euro Ida heute bei 3 % und bei 5 % im Jahr anlegen muss. / Runde auf Cent. / Bei 3 %: ▢ € / Bei 5 %: ▢ € Lösung: a = **18602,35**, b = **15347,83**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird mit Zinseszinsen angelegt. / Kreuze alle richtigen Aussagen an.
+  - ☐ Der Zinsfaktor ist der Quotient Kₙ : K₀ geteilt durch die Zahl der Jahre.
+  - ☐ Erst 1 % und dann 5 % bringt genauso viel wie zweimal 3 %.
+  - ☑ Wer 10 % dazubekommt und dann 10 % verliert, hat weniger als am Anfang.
+  - ☑ Das Anfangskapital ist das Endkapital geteilt durch qⁿ.
+  - ☑ Erst 1 % und dann 5 % bringt genauso viel wie erst 5 % und dann 1 %.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Paul will 10 000 € für 5 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 2,9 % im Jahr. Angebot B zahlt 1,8 % im Jahr und am Ende einen Bonus von 4 % auf das Endkapital. / Berechne beide Endkapitale und entscheide. Bestimme auch, welcher feste Zinssatz zu Angebot B gleichwertig wäre. / Runde auf Cent. / Kontrollwert Angebot A: ▢ € / Kontrollwert Angebot B: ▢ € Lösung: a = **11536,57**, b = **11370,31**
+- `06` AFB III · _Argumentieren_ · Nach 3 Jahren mit 5 % Zinseszinsen sind 4630,50 € auf dem Konto. Mara berechnet das Anfangskapital so: 4630,5 € : 1,15 ≈ 4026,52 €. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig sind 3935,93 €.
+  - ☐ Stimmt nicht. Richtig sind 4410 €.
+  - ☑ Stimmt nicht. Richtig sind 4000 €.
+  - ☐ Stimmt.
+
+## 10.4.3-W1: Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.
+
+Grundlage, die F übt: In einer Tabelle einen Bestand Schritt für Schritt verdoppeln, halbieren oder mit dem genannten Faktor malnehmen
+
+Baut auf: 10.4.2-J1 (Ich kann das Endkapital bei Zinseszinsen mit dem Zinsfaktor berechnen.), 8.5.2-V1 (Ich kann den vermehrten oder verminderten Grundwert berechnen.), 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Schritt für Schritt. Nimm jeden Wert mit dem Faktor mal. *Beispiel:* Faktor 2 und Start 5: 5 · 2 = 10. Dann 10 · 2 = 20. *Lösungsschritt:* Nimm den Startwert mit dem Faktor mal. Nimm dann das Ergebnis wieder mit dem Faktor mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bakterien verdoppeln sich jede Stunde. / Der Wachstumsfaktor ist 2. / Ergänze die Tabelle. 
+
+  | Zeit in Stunden | Anzahl |
+  |---|---|
+  | 0 | 250 |
+  | 1 | **500** |
+  | 2 | **1000** |
+  | 3 | **2000** |
+
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken einen Teich. / Die Fläche verdoppelt sich jede Woche. / Der Wachstumsfaktor ist 2. / Berechne die Fläche nach 3 Wochen. _(Bild: Wertetabelle: Woche: 0 | 1 | 2 | 3 / Fläche in m²: 4 | 8 | 16 | ?)_ Lösung: **32 m²**. Typische Fehler: 24 (exp-mal-n), 10 (exp-linear-gerechnet), 16 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Medikament wird im Körper abgebaut. / Jede Stunde halbiert sich die Menge. / Der Faktor ist 0,5. / Berechne die Menge nach 3 Stunden. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 / Menge in mg: 160 | 80 | ? | ?)_ Lösung: **20 mg**. Typische Fehler: 40 (sach-schritt-vergessen), 26,6667 (exp-mal-n), 80 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies die Anzahl nach 3 Stunden ab. _(Bild: wachstum)_ Lösung: **1600**. Typische Fehler: 800 (tabelle-falsche-zeile), 3200 (tabelle-falsche-zeile), 1200 (exp-mal-n).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Jonas hat 2000 Follower. / Jede Woche werden es 10 % mehr. / Der Wachstumsfaktor ist 1,1. / Ergänze die Tabelle. 
+
+  | Woche | Follower |
+  |---|---|
+  | 0 | 2000 |
+  | 1 | **2200** |
+  | 2 | **2420** |
+
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum. / Kreuze an, was in jedem Schritt passiert. _(Bild: Wertetabelle: Schritt: 0 | 1 | 2 | 3 / Anzahl: 4 | 12 | 36 | 108)_
+  - ☑ Die Anzahl wird mit 3 malgenommen.
+  - ☐ Es kommen immer 8 dazu.
+  - ☐ Die Anzahl wird halbiert.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde zuerst den Faktor q. Bei Zunahme um p % ist q = 1 + p : 100. Bei Abnahme ist q = 1 − p : 100. *Beispiel:* 20 % mehr: q = 1 + 20 : 100 = 1,2. *Lösungsschritt:* Bilde den Faktor q. Nimm den Anfangsbestand für jeden Zeitschritt einmal mit q mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Stadt wächst jedes Jahr um 12 %. / Gib den Wachstumsfaktor an. Lösung: **1,12**. Typische Fehler: 0,12 (zins-faktor-ohne-eins), 12 (prozentsatz-als-prozentwert), 0,88 (exp-abnahme-faktor).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Handy verliert jedes Jahr 10 % an Wert. / Gib den Abnahmefaktor an. Lösung: **0,9**. Typische Fehler: 1,1 (exp-abnahme-faktor), 0,1 (zins-faktor-ohne-eins), 10 (prozentsatz-als-prozentwert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Schale sind 500 Bakterien. / Jede Stunde werden es 5 % mehr. / Berechne die Anzahl nach 4 Stunden. / Runde auf eine ganze Zahl. _(Bild: Wertetabelle: Stunde: 0 | 4 / Anzahl: 500 | ?)_ Lösung: **608** (bis 1  daneben gilt als richtig). Typische Fehler: 600 (exp-linear-gerechnet), 2100 (exp-mal-n), 525 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Medikaments. / Lies ab, nach wie vielen Stunden noch 200 mg da sind. _(Bild: wachstum)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile), 200 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto kostet neu 20 000 €. / Es verliert jedes Jahr 20 % an Wert. / Berechne den Wert nach 3 Jahren. / Runde auf Cent. _(Bild: Wertetabelle: Jahr: 0 | 3 / Wert: 20 000 € | ?)_ Lösung: **10240 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 8000 (exp-linear-gerechnet), 34560 (exp-abnahme-faktor), 16000 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Handy kostet neu 2000 €. / Es verliert jedes Jahr 20 % an Wert. / Mia sagt: „Nach 5 Jahren ist es 0 € wert.“ / Beurteile die Aussage.
+  - ☑ Stimmt nicht. / Richtig sind 655,36 €.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig sind 1600 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze Bₙ = B₀ · qⁿ. Bei Zunahme um p % ist q = 1 + p : 100, bei Abnahme q = 1 − p : 100. *Lösungsschritt:* Schreibe B₀, q und n auf. Setze in Bₙ = B₀ · qⁿ ein und stelle nach der gesuchten Größe um.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Stadt hat 36 500 Einwohner. Die Zahl wächst jedes Jahr um 3,1 %. / Berechne die Einwohnerzahl nach 10 Jahren. / Runde auf eine ganze Zahl. Lösung: **49531** (bis 1  daneben gilt als richtig). Typische Fehler: 47815 (exp-linear-gerechnet), 37632 (sach-schritt-vergessen), 0 (zins-faktor-ohne-eins).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Verein hat heute 6060 Mitglieder. In den letzten 4 Jahren ist die Zahl jedes Jahr um 6 % gewachsen. / Berechne den Anfangsbestand vor 4 Jahren. / Runde auf eine ganze Zahl. Lösung: **4800** (bis 1  daneben gilt als richtig). Typische Fehler: 7651 (exp-rueckwaerts-mal), 4887 (exp-linear-gerechnet), 5717 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand wächst exponentiell. In 8 Jahren steigt er von 400 auf 527. / Berechne, um wie viel Prozent der Bestand jedes Jahr wächst. / Runde auf eine Stelle nach dem Komma. Lösung: **3,5 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 4 (exp-wurzel-geteilt), 31,8 (sach-schritt-vergessen), 1 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem See nimmt die Helligkeit mit jedem Meter Wassertiefe um 25 % ab. An der Oberfläche sind es 100 %. / Berechne, wie viel Prozent der Helligkeit in 4 m Tiefe noch da sind. / Runde auf eine Stelle nach dem Komma. Lösung: **31,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 75 (sach-schritt-vergessen), 0,4 (zins-faktor-ohne-eins).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Blut sind 250 mg eines Medikaments. Jede Stunde werden 35 % davon abgebaut. / Bestimme den Abnahmefaktor und die Menge nach 4 Stunden. / Runde auf eine Stelle nach dem Komma. / Abnahmefaktor: q = ▢ / Menge nach 4 Stunden: ▢ mg Lösung: a = **0,65**, b = **44,6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. / Kreuze alle richtigen Aussagen an.
+  - ☐ Bei exponentiellem Wachstum kommt in jedem Zeitschritt gleich viel dazu.
+  - ☑ Ein Wachstumsfaktor von 2 bedeutet eine Zunahme um 100 %.
+  - ☑ Bei einem Wachstumsfaktor von 1,5 nimmt der Bestand in jedem Zeitschritt um 50 % zu.
+  - ☐ Bei einem Abnahmefaktor von 0,9 nimmt der Bestand in jedem Zeitschritt um 90 % ab.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege in Abschnitte mit je einem eigenen Faktor. Rechne mit Bₙ = B₀ · qⁿ und runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Stadt hat 62 000 Einwohner. 5 Jahre lang wächst die Zahl jedes Jahr um 1,5 %, danach sinkt sie 3 Jahre lang jedes Jahr um 1,6 %. / Berechne die Einwohnerzahl nach 8 Jahren. / Runde auf eine ganze Zahl. Lösung: **63637** (bis 1  daneben gilt als richtig). Typische Fehler: 66792 (sach-schritt-vergessen), 70049 (exp-abnahme-faktor), 63674 (exp-linear-gerechnet).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Stadt A hat 75 000 Einwohner und wächst jedes Jahr um 1,4 %. Stadt B hat 90 000 Einwohner und schrumpft jedes Jahr um 1,3 %. / Berechne, wie viele Einwohner Stadt A nach 8 Jahren mehr hat als Stadt B. / Runde auf eine ganze Zahl. Lösung: **2768** (bis 1  daneben gilt als richtig). Typische Fehler: 83823 (sach-schritt-vergessen), 15000 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto kostet neu 32 000 €. Nach 4 Jahren ist es noch 19 190,25 € wert. Der Wert nimmt exponentiell ab. / Berechne den Wertverlust in Prozent pro Jahr und den Wert nach 2 weiteren Jahren. / Runde den Prozentsatz auf eine Stelle nach dem Komma und den Wert auf Cent. / Wertverlust pro Jahr: ▢ % / Wert nach insgesamt 6 Jahren: ▢ € Lösung: a = **12**, b = **14860,93**
+- `04` AFB III · _Argumentieren_ · Ein Bestand wächst jede Stunde um 20 %. Tom sagt: „Nach 5 Stunden ist der Bestand um 100 % gewachsen, denn 5 · 20 % = 100 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 107,4 %.
+  - ☐ Stimmt nicht. Richtig sind 248,8 %.
+  - ☐ Stimmt nicht. Richtig sind 120 %.
+  - ☑ Stimmt nicht. Richtig sind 148,8 %.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken einen Teich. Ihre Fläche verdoppelt sich jede Woche. Nach 12 Wochen ist der ganze Teich mit 1600 m² bedeckt. / Berechne die Fläche nach 9 Wochen. Lösung: **200 m²**. Typische Fehler: 1200 (exp-linear-gerechnet), 800 (sach-schritt-vergessen), 266,6667 (exp-mal-n).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. / Kreuze alle richtigen Aussagen an.
+  - ☐ Erst 20 % Zunahme und dann 20 % Abnahme führen wieder zum Anfangsbestand.
+  - ☐ Nimmt ein Bestand jedes Jahr um 10 % ab, dann ist er nach 10 Jahren verschwunden.
+  - ☑ Bei exponentieller Abnahme wird der Bestand nie genau 0.
+  - ☑ Der Faktor 0,75 bedeutet eine Abnahme um 25 %.
+  - ☑ Wächst ein Bestand jedes Jahr um 10 %, dann ist er nach 2 Jahren um 21 % größer.
+
+## 10.4.3-W2: Ich kann die Formel für ein exponentielles Wachstum aufstellen und lineares von exponentiellem Wachstum unterscheiden.
+
+Grundlage, die F übt: An einer Tabelle erkennen, ob immer der gleiche Betrag dazukommt oder immer mit der gleichen Zahl malgenommen wird
+
+Baut auf: 10.4.3-W1 (Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.), 8.3.1-A1 (Ich kann Schaubildern Informationen entnehmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Vergleiche Nachbarn in der Tabelle. Kommt immer gleich viel dazu? Oder wird immer mit der gleichen Zahl malgenommen? *Beispiel:* 10, 20, 30, 40: Es kommen immer 10 dazu. *Lösungsschritt:* Rechne den Unterschied von zwei Nachbarn aus. Ist er nicht immer gleich, dann teile die Nachbarn.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt, wie eine Zahl wächst. / Kreuze an, was hier passiert. _(Bild: Wertetabelle: Schritt: 0 | 1 | 2 | 3 / Zahl: 30 | 40 | 50 | 60)_
+  - ☑ Es kommt immer gleich viel dazu.
+  - ☐ Es wird immer mit der gleichen Zahl malgenommen.
+  - ☐ Die Zahl wird immer halbiert.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt, wie eine Zahl wächst. / Kreuze an, was hier passiert. _(Bild: Wertetabelle: Schritt: 0 | 1 | 2 | 3 / Zahl: 5 | 10 | 20 | 40)_
+  - ☐ Es kommt immer gleich viel dazu.
+  - ☑ Es wird immer mit der gleichen Zahl malgenommen.
+  - ☐ Die Zahl wird immer halbiert.
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Zwei Sparpläne beginnen gleich. / Bei Plan A kommen jede Woche 20 € dazu. / Bei Plan B wird das Geld jede Woche verdoppelt. / Ergänze die Tabelle. 
+
+  | Woche | Plan A in € | Plan B in € |
+  |---|---|---|
+  | 0 | 20 | 20 |
+  | 1 | **40** | **40** |
+  | 2 | **60** | **80** |
+  | 3 | **80** | **160** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt zwei Graphen. / Ein Graph zeigt exponentielles Wachstum. / Kreuze an, welcher Graph das ist. _(Bild: wachstum)_
+  - ☑ Graph B
+  - ☐ Graph A
+  - ☐ beide Graphen
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum. / Bestimme den Wachstumsfaktor und den nächsten Wert. / Wachstumsfaktor: ▢ / Wert bei Schritt 4: ▢ _(Bild: Wertetabelle: Schritt: 0 | 1 | 2 | 3 | 4 / Wert: 2 | 20 | 200 | 2000 | ?)_ Lösung: a = **10**, b = **20000**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum. / Kreuze die Rechnung für den Wert bei Schritt 3 an. _(Bild: Wertetabelle: Schritt: 0 | 1 | 2 | 3 / Wert: 4 | 12 | 36 | ?)_
+  - ☐ 4 · 3 · 3
+  - ☐ 4 + 3 + 3 + 3
+  - ☑ 4 · 3 · 3 · 3
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lineares Wachstum: immer der gleiche Betrag dazu. Exponentielles Wachstum: immer mal den gleichen Faktor. *Beispiel:* 100, 150, 200: immer 50 dazu, also linear. *Lösungsschritt:* Bilde die Unterschiede der Nachbarn. Sind sie nicht gleich, dann teile jeden Wert durch den Wert davor.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt einen Bestand. / Entscheide, was die Tabelle zeigt. _(Bild: Wertetabelle: Zeit: 0 | 1 | 2 | 3 / Bestand: 200 | 260 | 320 | 380)_
+  - ☑ lineares Wachstum
+  - ☐ weder linear noch exponentiell
+  - ☐ exponentielles Wachstum
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum oder eine exponentielle Abnahme. / Bestimme den Faktor q. _(Bild: Wertetabelle: Zeit: 0 | 1 | 2 / Bestand: 800 | 400 | 200)_ Lösung: **0,5**. Typische Fehler: 400 (exp-linear-gerechnet), 2 (exp-rueckwaerts-mal).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand von 200 wächst jede Stunde um 10 %. / Kreuze die Formel für den Bestand nach n Stunden an.
+  - ☐ Bₙ = 200 · 0,1ⁿ
+  - ☑ Bₙ = 200 · 1,1ⁿ
+  - ☐ Bₙ = 200 + 1,1 · n
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt einen Bestand. / Er ändert sich exponentiell. / Bestimme den Anfangsbestand und den Faktor. / Anfangsbestand: B₀ = ▢ / Faktor: q = ▢ _(Bild: Wertetabelle: Zeit n: 0 | 1 | 2 / Bestand Bₙ: 300 | 360 | 432)_ Lösung: a = **300**, b = **1,2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Am Anfang sind es 500. / Ordne jedem Satz die Formel zu. Lösung: jede Stunde 30 % mehr → Bₙ = 500 · 1,3ⁿ, jede Stunde 30 % weniger → Bₙ = 500 · 0,7ⁿ, jede Stunde 30 mehr → Bₙ = 500 + 30 · n
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kanal A hat 500 Follower. / Jede Woche kommen 100 dazu. / Kanal B hat 100 Follower. / Jede Woche verdoppelt sich die Zahl. / Ben sagt: „Kanal B holt Kanal A nie ein.“ / Gib an, nach wie vielen Wochen Kanal B zum ersten Mal mehr Follower hat. _(Bild: wachstum)_ Lösung: **4**. Typische Fehler: 3 (tabelle-falsche-zeile), 5 (tabelle-falsche-zeile).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Linear: gleiche Differenz, Bₙ = B₀ + d · n. Exponentiell: gleicher Quotient, Bₙ = B₀ · qⁿ. *Lösungsschritt:* Prüfe Differenzen und Quotienten der Nachbarwerte. Lies B₀ ab, bestimme q oder d und stelle die Formel auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Wald hat 12 000 m³ Holz. Der Bestand wächst jedes Jahr um 3 %. / Kreuze die Formel für den Bestand nach n Jahren an.
+  - ☐ Bₙ = 12 000 + 1,03 · n
+  - ☑ Bₙ = 12 000 · 1,03ⁿ
+  - ☐ Bₙ = 12 000 · 0,97ⁿ
+  - ☐ Bₙ = 12 000 · 0,03ⁿ
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. Es ist B₀ = 500 und B₁ = 700. / Bestimme den Faktor q und berechne B₆. / Runde auf eine Stelle nach dem Komma. / q = ▢ / B₆ = ▢ Lösung: a = **1,4**, b = **3764,8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand hat nacheinander die Werte 2000; 1800; 1620; 1458. / Entscheide, welche Beschreibung passt.
+  - ☑ exponentielle Abnahme mit q = 0,9
+  - ☐ weder linear noch exponentiell
+  - ☐ lineare Abnahme um 200 je Schritt
+  - ☐ exponentielle Abnahme mit q = 0,1
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Für einen Bestand gilt Bₙ = 480 · 0,94ⁿ. / Berechne den Bestand für n = 15. / Runde auf eine Stelle nach dem Komma. Lösung: **189,7** (bis 0.1  daneben gilt als richtig). Typische Fehler: 6768 (exp-mal-n), 48 (exp-linear-gerechnet).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Für einen Bestand gilt Bₙ = 400 · 0,5ⁿ. / Lege eine Wertetabelle für n = 0 bis 5 an und zeichne den Graphen in ein Koordinatensystem. / Kontrollwert: B₄ = ▢ Lösung: a = **25**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Vergleiche lineares und exponentielles Wachstum. / Kreuze alle richtigen Aussagen an.
+  - ☐ Ein exponentielles Wachstum mit q = 1,01 bleibt immer unter jedem linearen Wachstum.
+  - ☑ Bei exponentiellem Wachstum ist der Quotient zweier Nachbarwerte immer gleich.
+  - ☐ Die Werte 40, 60, 80, 100 wachsen exponentiell.
+  - ☑ Bei linearem Wachstum ist die Differenz zweier Nachbarwerte immer gleich.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus zwei Werten bekommst du q: Teile die Werte und ziehe die Wurzel für die Zahl der Schritte dazwischen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. Es ist B₂ = 1210 und B₅ = 1610,51. / Berechne den Faktor q. Lösung: **1,1**. Typische Fehler: 0,4437 (exp-wurzel-geteilt), 1,331 (sach-schritt-vergessen), 0,7513 (exp-rueckwaerts-mal).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. Es ist B₂ = 720 und B₅ = 1244,16. / Berechne den Anfangsbestand B₀ und den Wert B₈. / Runde auf eine Stelle nach dem Komma. / B₀ = ▢ / B₈ = ▢ Lösung: a = **500**, b = **2149,9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Sparpläne beginnen mit 2000 €. Bei Plan A kommen jedes Jahr 200 € dazu. Bei Plan B wächst das Guthaben jedes Jahr um 6 %. / Bestimme mit einer Tabelle, nach wie vielen Jahren Plan B zum ersten Mal mehr Guthaben hat als Plan A. Lösung: **18 Jahre**. Typische Fehler: 17 (tabelle-falsche-zeile), 19 (tabelle-falsche-zeile), 1 (linear-exponentiell-verwechselt).
+- `04` AFB III · _Argumentieren_ · Ein Bestand ändert sich exponentiell. Es ist B₀ = 400 und B₂ = 576. Ali rechnet 576 : 400 = 1,44 und schreibt: Bₙ = 400 · 1,44ⁿ. / Beurteile den Faktor in der Formel von Ali.
+  - ☑ Stimmt nicht. Richtig ist q = 1,2.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist q = 0,8333.
+  - ☐ Stimmt nicht. Richtig ist q = 0,72.
+  - ☐ Stimmt nicht. Richtig ist q = 1,22.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne die Graphen zu Bₙ = 400 · 1,2ⁿ und zu Bₙ = 400 + 120 · n für n = 0 bis 6 in ein Koordinatensystem. / Lies ab, ab welchem n der exponentielle Graph über dem linearen Graphen liegt. / Runde auf eine Stelle nach dem Komma. / Kontrollwert für den exponentiellen Graphen: B₆ = ▢ / Der exponentielle Graph liegt höher ab n = ▢ Lösung: a = **1194,4**, b = **6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Für einen Bestand gilt Bₙ = B₀ · qⁿ mit q > 1. / Kreuze alle richtigen Aussagen an.
+  - ☑ Aus B₀ = 50 und B₂ = 200 folgt q = 2.
+  - ☑ Verdoppelt man den Anfangsbestand B₀, dann verdoppelt sich jeder spätere Wert.
+  - ☐ Aus B₀ = 50 und B₂ = 200 folgt q = 4.
+  - ☐ Verdoppelt man den Faktor q, dann verdoppelt sich jeder spätere Wert.
+  - ☑ Jedes exponentielle Wachstum überholt irgendwann jedes lineare Wachstum.
+
+## 10.4.4-L1: Ich kann einfache Exponentialgleichungen lösen und kenne den Logarithmus als gesuchten Exponenten.
+
+Grundlage, die F übt: Mit einer Tabelle der Potenzen von 2, 3 oder 10 den gesuchten Exponenten finden
+
+Baut auf: 10.4.3-W1 (Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.), 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.), 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Exponent sagt, wie oft die Zahl mit sich selbst malgenommen wird. Suche in der Tabelle. *Beispiel:* 10 · 10 = 100. Also ist 10 hoch 2 gleich 100. *Lösungsschritt:* Suche den Wert in der unteren Zeile der Tabelle. Lies darüber den Exponenten ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Potenzen von 2. / Bestimme den Exponenten n in 2ⁿ = 8. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 2ⁿ: 2 | 4 | 8 | 16 | 32)_ Lösung: **3**. Typische Fehler: 4 (log-geteilt), 16 (log-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Potenzen von 3. / Bestimme den Exponenten n in 3ⁿ = 9. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 3ⁿ: 3 | 9 | 27 | 81 | 243)_ Lösung: **2**. Typische Fehler: 3 (log-geteilt), 27 (log-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Es ist 10 · 10 · 10 = 1000. / Ergänze den Exponenten. / 10 hoch ▢ ist 1000. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 / 10ⁿ: 10 | 100 | 1000 | 10 000)_ Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Potenzen von 3. / Kreuze an, welche Zahl für n in 3ⁿ = 81 passt. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 3ⁿ: 3 | 9 | 27 | 81 | 243)_
+  - ☐ 27
+  - ☑ 4
+  - ☐ 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bakterien verdoppeln sich jede Stunde. / Am Anfang sind es 10. / Gib an, nach wie vielen Stunden es 80 sind. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 | 4 | 5 / Anzahl: 10 | 20 | 40 | 80 | 160 | 320)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile), 8 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Exponent sagt, wie oft die Zahl als Faktor vorkommt. / Ergänze die Exponenten. 
+
+  | Gleichung | Exponent n |
+  |---|---|
+  | 2ⁿ = 4 | **2** |
+  | 2ⁿ = 16 | **4** |
+  | 10ⁿ = 100 | **2** |
+
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einer Exponentialgleichung steht die gesuchte Zahl im Exponenten. Probiere Exponenten aus. *Beispiel:* 2ⁿ = 32: 2 · 2 · 2 · 2 · 2 = 32. Also ist n = 5. *Lösungsschritt:* Nimm die Basis so oft mit sich selbst mal, bis der Wert erreicht ist. Zähle die Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Exponentialgleichung 3ⁿ = 81. Lösung: **4**. Typische Fehler: 27 (log-geteilt), 243 (log-vertauscht), 3 (log-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt gerundete Potenzen von 1,3. / Gib an, für welches n die Potenz zum ersten Mal größer als 2 ist. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 1,3ⁿ: 1,3 | 1,69 | 2,2 | 2,86 | 3,71)_ Lösung: **3**. Typische Fehler: 2 (exp-schwelle-abgerundet), 4 (tabelle-falsche-zeile).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand von 200 verdreifacht sich jede Woche. / Für die Zeit n gilt 200 · 3ⁿ = 5400. / Löse die Exponentialgleichung durch Probieren. Lösung: **3**. Typische Fehler: 9 (log-geteilt), 27 (sach-schritt-vergessen), 4 (tabelle-falsche-zeile).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Lösung der Exponentialgleichung 5ⁿ = 125 an.
+  - ☐ n = 120
+  - ☐ n = 25
+  - ☑ n = 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Bestand 200 · 2ⁿ. / Lies die Lösung der Exponentialgleichung 200 · 2ⁿ = 800 ab. _(Bild: wachstum)_ Lösung: **2**. Typische Fehler: 1 (tabelle-falsche-zeile), 3 (tabelle-falsche-zeile), 4 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Ali löst die Exponentialgleichung 2ⁿ = 16. / Ali rechnet 16 : 2 = 8 und schreibt n = 8. / Beurteile die Lösung. _(Bild: Wertetabelle: Exponent n: 1 | 2 | 3 | 4 | 5 / 2ⁿ: 2 | 4 | 8 | 16 | 32)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist n = 14.
+  - ☑ Stimmt nicht. / Richtig ist n = 4.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* log₂(8) fragt: 2 hoch wie viel ist 8? Der Logarithmus ist der Exponent. *Lösungsschritt:* Schreibe den Wert als Potenz der Basis. Der Exponent ist der Logarithmus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne log₄(64) ohne Taschenrechner. Lösung: **3**. Typische Fehler: 16 (log-geteilt), 256 (log-vertauscht), 4 (log-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Exponentialgleichung 0,5ⁿ = 0,1 mit dem Logarithmus. / Runde auf eine Stelle nach dem Komma. Lösung: **3,3** (bis 0.1  daneben gilt als richtig). Typische Fehler: 0,2 (log-geteilt), 0,3 (log-basis-wert), 0,1 (log-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Exponentialgleichung 250 · 1,08ⁿ = 1000. / Runde auf eine Stelle nach dem Komma. Lösung: **18** (bis 0.1  daneben gilt als richtig). Typische Fehler: 89,8 (sach-schritt-vergessen), 3,7 (log-geteilt), 0,1 (log-basis-wert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Es ist log₂(64) = 6. / Kreuze die Potenz an, die dasselbe sagt.
+  - ☐ 64⁶ = 2
+  - ☑ 2⁶ = 64
+  - ☐ 6² = 64
+  - ☐ 2 · 6 = 64
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Bestimme die Logarithmen ohne Taschenrechner. 
+
+  | Logarithmus | Wert |
+  |---|---|
+  | log₂(8) | **3** |
+  | log₃(27) | **3** |
+  | log(100) | **2** |
+  | log₂(1) | **0** |
+
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zum Logarithmus. / Kreuze alle richtigen Aussagen an.
+  - ☐ log₂(16) = 8, denn 2 · 8 = 16.
+  - ☐ log₂(4) = 16, denn 4² = 16.
+  - ☑ log₂(8) = 3, denn 2³ = 8.
+  - ☑ log(1000) = 3, denn 10³ = 1000.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Forme so um, dass die Potenz allein steht. Dann ist n = log(c) : log(q).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Löse die Exponentialgleichung 4 · 3ⁿ − 10 = 120. / Runde auf eine Stelle nach dem Komma. Lösung: **3,2** (bis 0.1  daneben gilt als richtig). Typische Fehler: 4,4 (sach-schritt-vergessen), 0,3 (log-basis-wert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Exponentialgleichung 0,85ⁿ = 0,5. / Runde auf eine Stelle nach dem Komma. Lösung: **4,3** (bis 0.1  daneben gilt als richtig). Typische Fehler: 0,2 (log-basis-wert), 0,6 (log-geteilt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schätze log₂(20) zuerst mit zwei Nachbarpotenzen ab. Berechne dann mit dem Taschenrechner. / Runde auf eine Stelle nach dem Komma. / ▢ < log₂(20) < ▢ / log₂(20) ≈ ▢ Lösung: a = **4**, b = **5**, c = **4,3**
+- `04` AFB III · _Argumentieren_ · Mara löst 200 · 1,05ⁿ = 600 so: n = log(600) : log(1,05) ≈ 131,1. / Beurteile die Lösung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist n = 2,9.
+  - ☑ Stimmt nicht. Richtig ist n = 22,5.
+  - ☐ Stimmt nicht. Richtig ist n = 0.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Einmal ist der Exponent gesucht, einmal die Basis. Löse beide Gleichungen. / Runde auf eine Stelle nach dem Komma. / 2ⁿ = 1000 hat die Lösung n ≈ ▢ / b⁴ = 1000 hat die positive Lösung b ≈ ▢ Lösung: a = **10**, b = **5,6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zum Logarithmus. / Kreuze alle richtigen Aussagen an.
+  - ☑ log(50) liegt zwischen 1 und 2.
+  - ☐ Der Logarithmus zur Basis 2 von einer Zahl zwischen 0 und 1 ist positiv.
+  - ☑ log₂(0,5) = −1, denn 2⁻¹ = 0,5.
+  - ☑ log₂(1) = 0, denn 2⁰ = 1.
+  - ☐ log₂(10) = 5, denn 2 · 5 = 10.
+
+## 10.4.4-L2: Ich kann berechnen, wann ein Bestand einen bestimmten Wert erreicht.
+
+Grundlage, die F übt: In einer Tabelle ablesen, nach wie vielen Zeitschritten ein Wert zum ersten Mal erreicht ist
+
+Baut auf: 10.4.4-L1 (Ich kann einfache Exponentialgleichungen lösen und kenne den Logarithmus als gesuchten Exponenten.), 10.4.3-W2 (Ich kann die Formel für ein exponentielles Wachstum aufstellen und lineares von exponentiellem Wachstum unterscheiden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe in der Tabelle von links nach rechts. Suche den ersten Wert, der passt. *Beispiel:* 100, 200, 400, 800: Der erste Wert über 300 ist 400. *Lösungsschritt:* Suche in der unteren Zeile den ersten passenden Wert. Lies darüber die Zeit ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Elif legt 2000 € an. / Jedes Jahr kommen 10 % Zinsen dazu. / Gib an, nach wie vielen Jahren es zum ersten Mal mehr als 2800 € sind. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 | 4 | 5 / Guthaben in €: 2000 | 2200 | 2420 | 2662 | 2928 | 3221)_ Lösung: **4 Jahre**. Typische Fehler: 3 (exp-schwelle-abgerundet), 5 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies ab, nach wie vielen Stunden es 400 sind. _(Bild: wachstum)_ Lösung: **3 h**. Typische Fehler: 2 (tabelle-falsche-zeile), 4 (tabelle-falsche-zeile).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Medikament wird im Körper abgebaut. / Jede Stunde halbiert sich die Menge. / Gib an, nach wie vielen Stunden es zum ersten Mal unter 64 mg sind. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 | 4 / Menge in mg: 320 | 160 | 80 | 40 | 20)_ Lösung: **3 h**. Typische Fehler: 2 (exp-schwelle-abgerundet), 4 (tabelle-falsche-zeile).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken 5 m² von einem Teich. / Die Fläche verdoppelt sich jede Woche. / Der Teich ist 40 m² groß. / Gib an, nach wie vielen Wochen der Teich ganz bedeckt ist. _(Bild: Wertetabelle: Woche: 0 | 1 | 2 | 3 | 4 / Fläche in m²: 5 | 10 | 20 | 40 | 80)_ Lösung: **3 Wochen**. Typische Fehler: 2 (tabelle-falsche-zeile), 8 (sach-frage-verfehlt), 4 (tabelle-falsche-zeile).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Handy kostet neu 800 €. / Jedes Jahr halbiert sich der Wert. / Lies ab, nach wie vielen Jahren der Wert zum ersten Mal unter 320 € liegt. _(Bild: wachstum)_ Lösung: **2 Jahre**. Typische Fehler: 1 (exp-schwelle-abgerundet), 3 (tabelle-falsche-zeile).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein exponentielles Wachstum. / Kreuze an, wann es zum ersten Mal mehr als 300 sind. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 | 4 / Anzahl: 100 | 200 | 400 | 800 | 1600)_
+  - ☑ nach 2 Jahren
+  - ☐ nach 3 Jahren
+  - ☐ nach 1 Jahren
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bilde den Faktor q. Rechne Jahr für Jahr weiter, bis der Wert zum ersten Mal erreicht ist. *Beispiel:* 1000 und 10 % mehr: 1000 · 1,1 = 1100. Dann 1100 · 1,1 = 1210. *Lösungsschritt:* Nimm den Bestand immer wieder mit q mal. Zähle die Schritte, bis der Wert erreicht ist.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Noah legt 2000 € an. / Jedes Jahr kommen 8 % Zinsen dazu. / Gib an, nach wie vielen Jahren es zum ersten Mal mehr als 2500 € sind. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 | 3 | 4 | 5 / Guthaben in €: 2000 | 2160 | 2333 | 2519 | 2721 | 2939)_ Lösung: **3 Jahre**. Typische Fehler: 2 (exp-schwelle-abgerundet), 4 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Stadt hat 2000 Einwohner. / Sie wächst jedes Jahr um 20 %. / Es sollen zum ersten Mal mehr als 2500 Einwohner werden. / Bestimme durch Probieren die Zahl der Jahre. Lösung: **2 Jahre**. Typische Fehler: 1 (exp-schwelle-abgerundet), 3 (tabelle-falsche-zeile).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Auto kostet neu 8000 €. / Es verliert jedes Jahr 50 % an Wert. / Der Wert soll zum ersten Mal unter 3200 € liegen. / Bestimme durch Probieren die Zahl der Jahre. Lösung: **2 Jahre**. Typische Fehler: 1 (exp-schwelle-abgerundet), 3 (tabelle-falsche-zeile).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Guthaben von 500 € wächst jedes Jahr um 10 %. / Gesucht ist die Zeit n bis 1000 €. / Kreuze die passende Exponentialgleichung an.
+  - ☐ 500 · 1,1 · n = 1000
+  - ☐ 500 · 0,1ⁿ = 1000
+  - ☑ 500 · 1,1ⁿ = 1000
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand von 400 wächst jede Stunde um 50 %. / Berechne die Bestände. / Nach 1 Stunde: ▢ / Nach 2 Stunden: ▢ / Nach 3 Stunden: ▢ / Mehr als 1000 sind es zum ersten Mal nach ▢ Stunden. _(Bild: Wertetabelle: Stunde: 0 | 1 | 2 | 3 / Bestand: 400 | ? | ? | ?)_ Lösung: a = **600**, b = **900**, c = **1350**, d = **3**
+- `06` AFB III · _Argumentieren_ · Ole legt 1000 € zu 10 % Zinsen im Jahr an. / Ole sagt: „Nach 10 Jahren ist es zum ersten Mal doppelt so viel.“ / Beurteile die Aussage mit der Tabelle. _(Bild: Wertetabelle: Jahr: 6 | 7 | 8 | 9 | 10 / Guthaben in €: 1772 | 1949 | 2144 | 2358 | 2594)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Es dauert 7 Jahre.
+  - ☑ Stimmt nicht. / Es dauert 8 Jahre.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Gleichung B₀ · qⁿ = Bₙ auf. Teile durch B₀ und rechne n = log(Bₙ : B₀) : log(q). *Lösungsschritt:* Schreibe B₀, q und den Zielwert auf. Löse nach n auf. Bei „zum ersten Mal“ rundest du auf den vollen Zeitschritt auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Finn legt 1500 € zu 7,5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Berechne mit dem Logarithmus, nach wie vielen Jahren 3000 € erreicht sind. / Runde auf eine Stelle nach dem Komma. Lösung: **9,6 Jahre** (bis 0.1 Jahre daneben gilt als richtig). Typische Fehler: 13,3 (exp-linear-gerechnet), 0,1 (log-basis-wert), 1,9 (log-geteilt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Stadt hat 5000 Einwohner. Die Zahl wächst jedes Jahr um 2,5 %. / Berechne, nach wie vielen vollen Jahren die Stadt zum ersten Mal mehr als 15 000 Einwohner hat. Lösung: **45 Jahre**. Typische Fehler: 44 (exp-schwelle-abgerundet), 80 (exp-linear-gerechnet), 46 (tabelle-falsche-zeile).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Blut sind 500 mg eines Medikaments. Jede Stunde werden 20 % davon abgebaut. / Berechne, nach wie vielen vollen Stunden zum ersten Mal weniger als 40 mg im Blut sind. Lösung: **12 h**. Typische Fehler: 11 (exp-schwelle-abgerundet), 5 (exp-linear-gerechnet), 13 (tabelle-falsche-zeile).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird zu 5 % Zinsen im Jahr angelegt. Die Zinsen bleiben auf dem Konto. / Kreuze die Rechnung für die Zeit an, in der sich das Kapital vervierfacht.
+  - ☐ 300 : 5
+  - ☐ log(1,05) : log(4)
+  - ☐ 4 : 1,05
+  - ☑ log(4) : log(1,05)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Noah legt 1500 € zu 4 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. Noah möchte 3750 € erreichen. / Stelle die Exponentialgleichung auf und löse sie mit dem Logarithmus. Schreibe einen Antwortsatz mit vollen Jahren. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: n ≈ ▢ / Volle Jahre: ▢ Lösung: a = **23,4**, b = **24**
+- `06` AFB III · _Argumentieren_ · Eine Stadt verliert jedes Jahr 3 % ihrer Einwohner. Jonas berechnet, wann nur noch die Hälfte dort wohnt: n = log(0,5) : log(0,03) ≈ 0,2. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig sind 16,7 Jahre.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig sind 22,8 Jahre.
+  - ☐ Stimmt nicht. Richtig sind 23,4 Jahre.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle für jede Entwicklung die Formel auf. Löse mit dem Logarithmus oder vergleiche zwei Entwicklungen mit einer Tabelle.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bestand wächst jeden Tag um 8 %. / Berechne, nach wie vielen Tagen er sich verfünffacht hat. / Runde auf eine Stelle nach dem Komma. Lösung: **20,9 Tage** (bis 0.1 Tage daneben gilt als richtig). Typische Fehler: 50 (exp-linear-gerechnet), 0 (log-basis-wert), 4,6 (log-geteilt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ole legt 12 000 € zu 6 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. Ole möchte mindestens 24 000 € haben. / Berechne die Zeit mit dem Logarithmus und das Guthaben nach den nötigen vollen Jahren. / Runde die Zeit auf eine Stelle nach dem Komma und das Guthaben auf Cent. / Zeit: n ≈ ▢ Jahre / Nötige volle Jahre: ▢ / Guthaben dann: ▢ € Lösung: a = **11,9**, b = **12**, c = **24146,36**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Stadt A hat 64 000 Einwohner und wächst jedes Jahr um 3 %. Stadt B hat 76 800 Einwohner und schrumpft jedes Jahr um 0,5 %. / Bestimme mit einer Tabelle, nach wie vielen Jahren Stadt A zum ersten Mal mehr Einwohner hat als Stadt B. Lösung: **6 Jahre**. Typische Fehler: 5 (exp-schwelle-abgerundet), 7 (tabelle-falsche-zeile).
+- `04` AFB III · _Argumentieren_ · Bei 6 % Zinseszinsen verdoppelt sich ein Kapital in etwa 12 Jahren. Ida sagt: „Dann verdreifacht es sich in 18 Jahren.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 24 Jahre.
+  - ☑ Stimmt nicht. Richtig sind 18,9 Jahre.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 7 Jahre.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Im Blut sind 500 mg eines Medikaments. Jede Stunde werden 26 % davon abgebaut. Das Medikament wirkt, solange mindestens 80 mg im Blut sind. / Stelle die Exponentialgleichung auf und löse sie. Gib an, in welcher vollen Stunde die Wirkung endet, und prüfe mit einer Wertetabelle. / Runde auf eine Stelle nach dem Komma. / Kontrollwert: n ≈ ▢ / Weniger als die nötige Menge sind es zum ersten Mal nach ▢ vollen Stunden. Lösung: a = **6,1**, b = **7**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bestand wächst jedes Jahr um 5 %. / Kreuze alle richtigen Aussagen an.
+  - ☐ Bei 10 % Wachstum im Jahr dauert die Verdopplung genau halb so lange.
+  - ☐ Zum ersten Mal mehr als das Doppelte ist nach 14 vollen Jahren da.
+  - ☑ Für die Zeit bis zur Verdopplung gilt n = log(2) : log(1,05) ≈ 14,2.
+  - ☑ Von 100 auf 200 dauert es genauso lange wie von 200 auf 400.
+  - ☑ Der Anfangsbestand spielt für die Zeit bis zur Verdopplung keine Rolle.
+
+## 10.4.X1-H1: Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen.
+
+Grundlage, die F übt: An Tabelle und Graph die Zeit ablesen, in der sich ein Bestand verdoppelt oder halbiert
+
+Baut auf: 10.4.3-W1 (Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.), 10.4.4-L1 (Ich kann einfache Exponentialgleichungen lösen und kenne den Logarithmus als gesuchten Exponenten.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Verdopplungszeit ist die Zeit, in der sich die Anzahl verdoppelt. Vergleiche zwei Nachbarn. *Beispiel:* Von 100 auf 200 ist es doppelt so viel: 100 · 2 = 200. *Lösungsschritt:* Suche zwei Spalten, in denen sich die Anzahl verdoppelt. Lies ab, wie viel Zeit dazwischen liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt das Wachstum von Bakterien. / Gib die Verdopplungszeit an. _(Bild: Wertetabelle: Zeit in Tagen: 0 | 5 | 10 | 15 / Anzahl: 300 | 600 | 1200 | 2400)_ Lösung: **5 Tage**. Typische Fehler: 2 (sach-frage-verfehlt), 15 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Abbau eines Stoffes. / Die rote Linie zeigt die Hälfte vom Anfang. / Lies die Halbwertzeit ab. _(Bild: wachstum)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile), 400 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 5 Tagen. / Am Anfang sind es 400 mg. / Berechne die Menge nach 15 Tagen. _(Bild: Wertetabelle: Zeit in Tagen: 0 | 5 | 10 | 15 / Menge in mg: 400 | 200 | ? | ?)_ Lösung: **50 mg**. Typische Fehler: 100 (sach-schritt-vergessen), 66,6667 (exp-mal-n), 133,3333 (halbwert-linear).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Verdopplungszeit ist 2 Stunden. / Ergänze die Tabelle. 
+
+  | Zeit in Stunden | Anzahl |
+  |---|---|
+  | 0 | 25 |
+  | 2 | **50** |
+  | 4 | **100** |
+  | 6 | **200** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Medikament hat eine Halbwertzeit von 10 Stunden. / Am Anfang sind es 200 mg. / Gib an, nach wie vielen Stunden noch 50 mg da sind. _(Bild: Wertetabelle: Zeit in Stunden: 0 | 10 | ? / Menge in mg: 200 | 100 | 50)_ Lösung: **20 h**. Typische Fehler: 15 (halbwert-linear), 30 (tabelle-falsche-zeile), 10 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 8 Jahren. / Kreuze an, wie viel nach 16 Jahren noch da ist. _(Bild: Wertetabelle: Zeit in Jahren: 0 | 8 | 16 / Anteil: 1 | 1⁄2 | ?)_
+  - ☐ die Hälfte
+  - ☑ ein Viertel
+  - ☐ nichts mehr
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Halbwertzeiten. Nach k Halbwertzeiten halbierst du k-mal. *Beispiel:* 3 Halbwertzeiten von 80 aus: 80 · 0,5 · 0,5 · 0,5 = 10. *Lösungsschritt:* Teile die Zeit durch die Halbwertzeit. So oft halbierst du den Bestand.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 4 Stunden. / Am Anfang sind es 96 mg. / Berechne die Menge nach 12 Stunden. Lösung: **12 mg**. Typische Fehler: 16 (exp-mal-n), 48 (sach-schritt-vergessen), 32 (halbwert-linear).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Lies die Verdopplungszeit ab. _(Bild: wachstum)_ Lösung: **2 Tage**. Typische Fehler: 4 (tabelle-falsche-zeile).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bakterien haben eine Verdopplungszeit von 30 Minuten. / Am Anfang sind es 200. / Berechne die Anzahl nach 3 Stunden. Lösung: **12800**. Typische Fehler: 2400 (exp-mal-n), 1200 (exp-linear-gerechnet), 6400 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Von einem Stoff ist noch 1⁄16 da. / Gib an, wie viele Halbwertzeiten vergangen sind. Lösung: **4**. Typische Fehler: 8 (log-geteilt), 16 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein radioaktiver Stoff hat eine Halbwertzeit von 8 Jahren. / Am Anfang sind es 400 g. / Berechne, nach wie vielen Jahren noch 50 g da sind. _(Bild: Wertetabelle: Zeit in Jahren: 0 | 8 | 16 | ? / Menge in g: 400 | 200 | 100 | 50)_ Lösung: **24 Jahre**. Typische Fehler: 16 (tabelle-falsche-zeile), 14 (halbwert-linear), 64 (log-geteilt).
+- `06` AFB III · _Argumentieren_ · Ein Stoff hat eine Halbwertzeit von 3 Tagen. / Jonas sagt: „Nach 6 Tagen ist nichts mehr da.“ / Beurteile die Aussage mit dem Bild. _(Bild: wachstum)_
+  - ☑ Stimmt nicht. / Es ist noch ein Viertel da.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Es ist noch die Hälfte da.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Verdopplungszeit: qⁿ = 2, also n = log(2) : log(q). Halbwertzeit: qⁿ = 0,5, also n = log(0,5) : log(q). *Lösungsschritt:* Bilde den Faktor q. Setze in n = log(2) : log(q) oder n = log(0,5) : log(q) ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bestand wächst jedes Jahr um 12 %. / Berechne die Verdopplungszeit. / Runde auf eine Stelle nach dem Komma. Lösung: **6,1 Jahre** (bis 0.1 Jahre daneben gilt als richtig). Typische Fehler: 8,3 (verdopplung-hundert-durch-p), 1,8 (log-geteilt), 0,2 (log-basis-wert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Stoff zerfällt. Jeden Tag nimmt die Menge um 5 % ab. / Berechne die Halbwertzeit. / Runde auf eine Stelle nach dem Komma. Lösung: **13,5 Tage** (bis 0.1 Tage daneben gilt als richtig). Typische Fehler: 10 (halbwert-linear), 14,2 (exp-abnahme-faktor), 0,1 (log-basis-wert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 6 Tagen. Am Anfang sind es 250 mg. / Berechne die Menge nach 45 Tagen. / Runde auf eine Stelle nach dem Komma. Lösung: **1,4 mg** (bis 0.1 mg daneben gilt als richtig). Typische Fehler: 227,9 (log-vertauscht), 2 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bestand wächst jedes Jahr um 3 %. / Kreuze die Rechnung für die Verdopplungszeit an.
+  - ☐ 2 : 1,03
+  - ☐ log(1,03) : log(2)
+  - ☐ 100 : 3
+  - ☑ log(2) : log(1,03)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird mit Zinseszinsen angelegt. / Berechne die Verdopplungszeit für beide Zinssätze. / Runde auf eine Stelle nach dem Komma. / Bei 4 %: ▢ Jahre / Bei 8 %: ▢ Jahre Lösung: a = **17,7**, b = **9**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zu Verdopplungszeit und Halbwertzeit. / Kreuze alle richtigen Aussagen an.
+  - ☑ Nach 7 Halbwertzeiten ist weniger als 1 % da.
+  - ☐ Bei 10 % Wachstum im Jahr ist die Verdopplungszeit 10 Jahre.
+  - ☐ Nach 2 Halbwertzeiten ist nichts mehr da.
+  - ☑ Nach 3 Halbwertzeiten ist noch ein Achtel da.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus der Halbwertzeit T folgt der Faktor: qᵀ = 0,5, also ist q die T-te Wurzel aus 0,5.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Stoff hat eine Halbwertzeit von 12 Jahren. / Berechne, um wie viel Prozent die Menge jedes Jahr abnimmt. / Runde auf eine Stelle nach dem Komma. Lösung: **5,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 4,2 (halbwert-linear), 94,4 (sach-frage-verfehlt), 100 (log-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bestand hat eine Verdopplungszeit von 5 Tagen. / Berechne, um wie viel Prozent er jeden Tag wächst. / Runde auf eine Stelle nach dem Komma. Lösung: **14,9 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 20 (verdopplung-hundert-durch-p), 114,9 (sach-frage-verfehlt), 10 (halbwert-linear).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kohlenstoff C-14 hat eine Halbwertzeit von 5730 Jahren. Mit ihm bestimmt man das Alter von Funden. / Berechne, wie viel Prozent des C-14 nach 1500 Jahren noch da sind. Bestimme das Alter eines Fundes, in dem noch 25 % sind. / Runde auf eine Stelle nach dem Komma. / Nach 1500 Jahren: ▢ % / Alter bei 25 %: ▢ Jahre Lösung: a = **83,4**, b = **11460**
+- `04` AFB III · _Argumentieren_ · Für einen Bestand gilt Bₙ = B₀ · qⁿ mit q > 1. Begründe mit der Gleichung B₀ · qⁿ = 2 · B₀. / Kreuze alle richtigen Aussagen an.
+  - ☑ Die Verdopplungszeit hängt nicht vom Anfangsbestand ab.
+  - ☐ Bei halber Zunahme in Prozent ist die Verdopplungszeit genau doppelt so lang.
+  - ☐ Wer den Anfangsbestand verdoppelt, halbiert die Verdopplungszeit.
+  - ☑ Teilt man die Gleichung durch B₀, dann bleibt qⁿ = 2.
+  - ☑ Die Verdopplungszeit hängt nur vom Wachstumsfaktor ab.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Von einem Stoff sind nach 12 Tagen noch 70 % da. Er zerfällt exponentiell. / Berechne die Halbwertzeit. / Runde auf eine Stelle nach dem Komma. Lösung: **23,3 Tage** (bis 0.1 Tage daneben gilt als richtig). Typische Fehler: 20 (halbwert-linear), 6,2 (log-basis-wert), 6 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Medikament hat eine Halbwertzeit von 8 Stunden. Sara sagt: „In 8 Stunden werden 50 % abgebaut, also in jeder Stunde 6,25 %.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 91,7 %.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig sind 8,3 %.
+  - ☐ Stimmt nicht. Richtig sind 99,6 %.
+  - ☐ Stimmt nicht. Richtig sind 12,5 %.
+
+## 10.4.5-P1: Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.
+
+Grundlage, die F übt: Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen
+
+Baut auf: 10.4.2-J2 (Ich kann bei Zinseszinsen das Anfangskapital und den Zinssatz berechnen und Angebote vergleichen.), 10.4.3-W2 (Ich kann die Formel für ein exponentielles Wachstum aufstellen und lineares von exponentiellem Wachstum unterscheiden.), 8.5.2-V2 (Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst 1 % oder 10 % aus. Die Tabelle hilft dir. *Beispiel:* 10 % von 400 €: 400 : 10 = 40. *Lösungsschritt:* Teile durch 100 für 1 % oder durch 10 für 10 %. Rechne dann weiter zum gesuchten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fahrrad kostet 300 €. / Der Preis sinkt um 10 %. / Berechne den neuen Preis. _(Bild: Wertetabelle: Prozent: 100 % | 10 % | 90 % / Preis: 300 € | 30 € | ?)_ Lösung: **270 €**. Typische Fehler: 30 (sach-schritt-vergessen), 330 (exp-abnahme-faktor), 290 (prozentsatz-als-prozentwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs von 2023 auf 2024. _(Bild: Säulendiagramm „Verkaufte E-Bikes“; Achse 0 bis 400, Linien alle 50, beschriftet alle 50; 2023 200, 2024 350)_ Lösung: **150**. Typische Fehler: 550 (sach-frage-verfehlt), 350 (tabelle-falsche-zeile).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Besucherzahl einer Internetseite verdoppelt sich jedes Jahr. / Der Wachstumsfaktor ist 2. / Ergänze die Tabelle. 
+
+  | Jahr | Besucher |
+  |---|---|
+  | 0 | 400 |
+  | 1 | **800** |
+  | 2 | **1600** |
+  | 3 | **3200** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Finn hat 1200 € auf dem Sparkonto. / Die Bank zahlt 2 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 2 % / Geld: 1200 € | 12 € | ?)_ Lösung: **24 €**. Typische Fehler: 12 (sach-schritt-vergessen), 1224 (zins-statt-endkapital), 2 (prozentsatz-als-prozentwert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Der Wert von 2023 ist der Grundwert, also 100 %. / Berechne den Zuwachs in Prozent. _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 400, Linien alle 50, beschriftet alle 50; 2023 300, 2024 330)_ Lösung: **10 %**. Typische Fehler: 30 (prozentsatz-als-prozentwert), 110 (sach-frage-verfehlt), 9,0909 (grundwert-prozentwert-vertauscht).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Kreuze den Wert nach 3 Jahren an. _(Bild: wachstum)_
+  - ☑ 1600
+  - ☐ 800
+  - ☐ 3200
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei Zunahme um p % ist der Faktor q = 1 + p : 100. Rückwärts teilst du durch q. *Beispiel:* 15 % mehr: q = 1 + 15 : 100 = 1,15. *Lösungsschritt:* Bilde den Faktor q. Rechne vorwärts mal q und rückwärts geteilt durch q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Monatskarte kostet 80 €. / Der Preis steigt um 25 %. / Berechne den neuen Preis. Lösung: **100 €**. Typische Fehler: 20 (sach-schritt-vergessen), 105 (prozentsatz-als-prozentwert), 60 (exp-abnahme-faktor).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs in Prozent. _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 450, Linien alle 50, beschriftet alle 50; 2023 320, 2024 400)_ Lösung: **25 %**. Typische Fehler: 80 (prozentsatz-als-prozentwert), 125 (sach-frage-verfehlt), 20 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Tom legt 2000 € an. / Die Bank zahlt 2 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Guthaben nach 5 Jahren. / Runde auf Cent. _(Bild: Wertetabelle: Jahr: 0 | 5 / Guthaben: 2000 € | ?)_ Lösung: **2208,16 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 2200 (zins-zinseszins-linear), 208,16 (zins-statt-endkapital), 2040 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Preis ist um 10 % gestiegen. / Jetzt kostet die Ware 330 €. / Berechne den alten Preis. _(Bild: Wertetabelle: Prozent: 110 % | 100 % / Preis: 330 € | ?)_ Lösung: **300 €**. Typische Fehler: 297 (alter-grundwert), 363 (grundwert-prozentwert-vertauscht), 33 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt den Wert von 2024. / Für die Prognose wächst der Wert jedes Jahr um 20 %. / Berechne die Prognose für 2027. / Runde auf eine Stelle nach dem Komma. _(Bild: Säulendiagramm „Umsatz einer Firma“; Achse 0 bis 250, Linien alle 50, beschriftet alle 50; 2024 200)_ Lösung: **345,6** (bis 0.1  daneben gilt als richtig). Typische Fehler: 320 (exp-linear-gerechnet), 240 (sach-schritt-vergessen), 720 (exp-mal-n).
+- `06` AFB III · _Argumentieren_ · Ein Preis von 400 € steigt um 20 %. / Danach sinkt der neue Preis um 20 %. / Jonas sagt: „Jetzt sind es wieder 400 €.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig sind 480 €.
+  - ☑ Stimmt nicht. / Richtig sind 384 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch q, für die Prognose rechnest du mal qⁿ. *Lösungsschritt:* Kläre für jede Teilaufgabe den Grundwert. Bilde den Faktor q und rechne vorwärts mit · qⁿ oder rückwärts mit : q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs von 2023 auf 2024. / Runde auf eine Stelle nach dem Komma. / Zuwachs: ▢ / Zuwachs in Prozent: ▢ % _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 500, Linien alle 100, beschriftet alle 100; 2023 420, 2024 447)_ Lösung: a = **27**, b = **6,4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt die Jahre 2023 und 2024. Der Wert von 2023 lag um 12,8 % über dem Wert von 2022. Für die Zukunft rechnet man mit 12,25 % Zuwachs im Jahr. / Berechne den Zuwachs von 2023 auf 2024 in Prozent, den Wert von 2022 und die Prognose für 2029. / Runde auf eine Stelle nach dem Komma. / a) Zuwachs von 2023 auf 2024: ▢ % / b) Wert von 2022: ▢ / c) Prognose für 2029: ▢ _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 600, Linien alle 100, beschriftet alle 100; 2023 420, 2024 468)_ Lösung: a = **11,4**, b = **372,3**, c = **834**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Paul legt 8000 € zu 2,5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Berechne das Kapital nach 5 Jahren und die Zinsen bis dahin. Bestimme, nach wie vielen vollen Jahren zum ersten Mal mehr als 12 000 € auf dem Konto sind. / Runde auf Cent. / a) Kapital nach 5 Jahren: ▢ € / b) Zinsen insgesamt: ▢ € / c) Volle Jahre: ▢ Lösung: a = **9051,27**, b = **1051,27**, c = **17**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas nimmt einen Kredit über 1800 € für 8 Monate auf. Der Zinssatz ist 11,5 % im Jahr. / Berechne die Zinsen. / Runde auf Cent. Lösung: **138 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 207 (zins-zeit-vergessen), 1656 (zins-zeit-vergessen), 1938 (zins-statt-endkapital).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Auto kostet neu 45 000 €. Es verliert jedes Jahr 22 % an Wert. / Berechne den Wert nach 3 Jahren. Bestimme, nach wie vielen vollen Jahren das Auto zum ersten Mal weniger als die Hälfte wert ist. Schreibe Antwortsätze. / Runde auf Cent. / Kontrollwert Wert nach 3 Jahren: ▢ € / Kontrollwert volle Jahre: ▢ Lösung: a = **21354,84**, b = **3**
+- `06` AFB III · _Argumentieren_ · Bei einer Inflation von 2 % steigen die Preise jedes Jahr um 2 %. Emre sagt: „Dann ist in 20 Jahren alles um 40 % teurer.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 45,7 %.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig sind 48,6 %.
+  - ☐ Stimmt nicht. Richtig sind 148,6 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Preis steigt erst um 15 %, sinkt dann um 10 % und steigt danach um 6 %. / Berechne, um wie viel Prozent der Preis insgesamt gestiegen ist. / Runde auf eine Stelle nach dem Komma. Lösung: **9,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 11 (alter-grundwert), 109,7 (sach-frage-verfehlt), 34,1 (exp-abnahme-faktor).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 8,5 % Zuwachs im Jahr. / Berechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029. / Runde auf eine Stelle nach dem Komma. / a) Zuwachs von 2023 auf 2024: ▢ % / b) Mittlerer jährlicher Zuwachs: ▢ % / c) Prognose für 2029: ▢ _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 700, Linien alle 100, beschriftet alle 100; 2021 480, 2022 538, 2023 592, 2024 639)_ Lösung: a = **7,9**, b = **10**, c = **960,8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Noah will 8000 € für 6 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 3,2 % Zinsen im Jahr. Angebot B zahlt 2,5 % Zinsen im Jahr und am Ende einmal 100 € Bonus. / Berechne das Endkapital beider Angebote und den Vorteil des besseren Angebots. / Runde auf Cent. / a) Angebot A: ▢ € / b) Angebot B: ▢ € / c) Angebot A bringt ▢ € mehr. Lösung: a = **9664,25**, b = **9377,55**, c = **286,7**
+- `04` AFB III · _Argumentieren_ · Der Wert einer Maschine sinkt 2 Jahre lang jedes Jahr um 10 %. Lina sagt: „Insgesamt ist der Wert um 20 % gesunken.“ / Beurteile die Aussage.
+  - ☑ Stimmt nicht. Richtig sind 19 %.
+  - ☐ Stimmt nicht. Richtig sind 10 %.
+  - ☐ Stimmt nicht. Richtig sind 81 %.
+  - ☐ Stimmt nicht. Richtig sind 21 %.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Stadt hat 42 000 Einwohner. Die Zahl wächst jedes Jahr um 1,4 %. / Stelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 63 000 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre. / Runde auf eine ganze Zahl. / Kontrollwert Prognose für 10 Jahre: ▢ / Kontrollwert volle Jahre: ▢ Lösung: a = **48265**, b = **30**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen zu Prozenten, Zinsen und Wachstum. / Kreuze alle richtigen Aussagen an.
+  - ☐ Eine Erhöhung um 20 % wird durch eine Senkung um 20 % genau ausgeglichen.
+  - ☐ Bei Zinseszinsen sind die Zinsen in jedem Jahr gleich groß.
+  - ☑ Der Faktor 1,0225 gehört zu einer Zunahme um 2,25 %.
+  - ☑ Eine Erhöhung um 25 % wird durch eine Senkung um 20 % genau ausgeglichen.
+  - ☑ Bei 2 % Inflation im Jahr sind die Preise nach 35 Jahren etwa doppelt so hoch.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -3487,15 +4328,21 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `hohlraum-addiert` | Addiert den Hohlraum oder die Bohrung zum Volumen, statt sie abzuziehen (oder zieht bei der Oberfläche die Innenfläche ab). | Was herausgenommen wird, fehlt im Volumen: abziehen. Die Wand des Hohlraums kommt aber zur Oberfläche dazu. | Du ziehst den Hohlraum jetzt ab. |
 | `streckenzug-netz` | Überträgt einen Streckenzug auf dem Körper falsch ins Netz (falsche Fläche, falsche Richtung) oder rechnet die Luftlinie. | Geh den Weg Fläche für Fläche nach. Im Netz liegen die Seitenflächen nebeneinander, der Weg geht dort geradeaus weiter. | Du verfolgst den Streckenzug jetzt Fläche für Fläche im Netz. |
 | `prozent-vergleich-grundwert` | Nimmt beim Vergleich in Prozent den falschen Grundwert (teilt durch den größeren statt durch den Wert, mit dem verglichen wird). | „Um wie viel Prozent größer als A?“ heißt: Unterschied geteilt durch A. | Du teilst jetzt durch den Vergleichswert. |
+| `exp-linear-gerechnet` | Rechnet exponentielles Wachstum linear: addiert in jedem Zeitschritt den gleichen Betrag oder nimmt den Prozentsatz mal die Zahl der Schritte. | Der Bestand wird in jedem Zeitschritt mit dem Wachstumsfaktor malgenommen. Der Zuwachs wird dabei jedes Mal größer. | Du nimmst jetzt in jedem Zeitschritt mal den Wachstumsfaktor. |
+| `exp-abnahme-faktor` | Nimmt bei einer Abnahme um p % den Faktor 1 + p : 100 oder nur p : 100 statt 1 − p : 100. | Bei einer Abnahme bleibt weniger als 100 % übrig. Bei 20 % weniger bleiben 80 %, der Faktor ist 0,8. | Du rechnest bei einer Abnahme jetzt mit einem Faktor unter 1. |
+| `exp-mal-n` | Rechnet q · n statt qⁿ. | Der Faktor q wird n-mal hintereinander malgenommen. Das ist q hoch n, nicht q mal n. | Du rechnest jetzt q hoch n und nicht q mal n. |
+| `exp-rueckwaerts-mal` | Nimmt beim Zurückrechnen auf einen früheren Wert mit dem Faktor mal, statt durch ihn zu teilen. | Zurück in der Zeit geht es mit der Umkehrung: Teile durch den Faktor. | Du teilst beim Zurückrechnen jetzt durch den Faktor. |
+| `exp-wurzel-geteilt` | Teilt den Gesamtfaktor oder den gesamten Zuwachs durch die Zahl der Schritte, statt die n-te Wurzel zu ziehen. | Gesucht ist die Zahl, die n-mal mit sich selbst malgenommen den Gesamtfaktor ergibt. Das ist die n-te Wurzel. | Du ziehst für den Faktor jetzt die n-te Wurzel. |
+| `exp-schwelle-abgerundet` | Rundet bei „zum ersten Mal erreicht“ ab oder kaufmännisch, statt auf den nächsten vollen Zeitschritt aufzurunden. | Nach dem abgerundeten Zeitschritt ist der Wert noch nicht erreicht. Erst der nächste volle Zeitschritt reicht. | Du rundest bei „zum ersten Mal“ jetzt auf den vollen Zeitschritt auf. |
+| `log-vertauscht` | Vertauscht beim Logarithmus Basis, Exponent und Potenzwert (liest log₂(8) als 2⁸ oder als 8²). | log₂(8) fragt: 2 hoch wie viel ist 8? Die Antwort ist der Exponent. | Du weißt jetzt: Der Logarithmus ist der Exponent. |
+| `log-geteilt` | Teilt beim Logarithmus den Wert durch die Basis (log₂(8) = 4) oder teilt in der Exponentialgleichung durch die Basis. | Die gesuchte Zahl steht im Exponenten. Frage: Wie oft muss ich die Basis mit sich selbst malnehmen? | Du suchst beim Logarithmus jetzt den Exponenten und teilst nicht. |
+| `log-basis-wert` | Vertauscht bei n = log(c) : log(q) Zähler und Nenner oder teilt nur c durch q. | Oben steht der Logarithmus des Werts, unten der Logarithmus des Faktors: n = log(c) : log(q). | Du teilst jetzt den Logarithmus des Werts durch den Logarithmus der Basis. |
+| `halbwert-linear` | Meint, nach zwei Halbwertzeiten sei nichts mehr da (oder nach zwei Verdopplungszeiten das Dreifache). | Nach jeder Halbwertzeit halbiert sich der Rest: erst die Hälfte, dann ein Viertel, dann ein Achtel. | Du halbierst jetzt nach jeder Halbwertzeit den Rest. |
+| `verdopplung-hundert-durch-p` | Rechnet die Verdopplungszeit als 100 : p, als würde der Zuwachs immer gleich bleiben. | Der Zuwachs wird jedes Mal größer. Deshalb verdoppelt sich der Bestand früher. Rechne mit qⁿ = 2. | Du weißt jetzt: Die Verdopplung kommt früher als nach 100 : p Schritten. |
+| `linear-exponentiell-verwechselt` | Verwechselt lineares und exponentielles Wachstum. | Bilde die Unterschiede und die Quotienten der Werte. Gleicher Unterschied heißt linear, gleicher Quotient heißt exponentiell. | Du prüfst jetzt: Kommt immer gleich viel dazu, oder wird immer mit der gleichen Zahl malgenommen? |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 10.4.1-L1 Ich kann Jahreszinsen und Tageszinsen berechnen. Baut auf: nur Grundschulstoff
-- 10.4.2-L1 Ich kenne die Grundbegriffe der Zinseszinsrechnung und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff
-- 10.4.3-L1 Ich kenne die Grundbegriffe von exponentiellem Wachstum und exponentieller Abnahme und kann mit ihnen rechnen. Baut auf: nur Grundschulstoff
-- 10.4.4-L1 Ich kann Exponentialgleichungen aufstellen und mithilfe des Logarithmus Berechnungen anstellen. Baut auf: nur Grundschulstoff
-- 10.4.X1-L1 Ich kenne die Begriffe Verdopplungszeit und Halbwertzeit und kann diese berechnen. Baut auf: nur Grundschulstoff
-- 10.4.5-L1 Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen. Baut auf: nur Grundschulstoff
 - 10.5.1-L1 Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist. Baut auf: nur Grundschulstoff
 - 10.5.2-L1 Ich kann quadratische Funktionen der Form y = ax² + c aufstellen und das entsprechende Schaubild zuordnen. Baut auf: nur Grundschulstoff
 - 10.5.3-L1 Ich kenne die Normal- und die Scheitelform einer quadratischen Funktion und kann die Gleichungen ineinander umwandeln. Baut auf: nur Grundschulstoff
