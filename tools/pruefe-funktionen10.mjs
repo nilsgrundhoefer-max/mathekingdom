@@ -109,7 +109,7 @@ function offenMaengel(a, fv) {
   const probe = [[0, 0], [d + 1, e], [d, e + 1], [d, e - 1], [-d, -e]].find(([u, v]) => o.bedingungen.some((b) => gemeinsam(o.a, u, v, b.k) !== b.anzahl));
   if (probe && pruefeAntwort(a, { d: T(probe[0]), e: T(probe[1]) }).richtig) m.push(`offen: S(${T(probe[0])}|${T(probe[1])}) wird als richtig erkannt`);
   if (o.fehlvorstellung && !(o.fehlvorstellung in fv)) m.push(`unbekannte Fehlvorstellung ${o.fehlvorstellung}`);
-  if (a.niveau !== 'E') m.push('offene Aufgaben „Gib eine Parabel an, die …“ gibt es nur auf E');
+  if (!['M', 'E'].includes(a.niveau)) m.push('offene Aufgaben „Gib eine Parabel an, die …“ gibt es ab M (Wahlteil B der Prüfung, ADR 0093)');
   return m;
 }
 

@@ -182,7 +182,7 @@ export function modell9(S = S9) {
     const t = wahl([160, 320, 480]), h = 140 * (t / 640) ** 2;
     return TR(zahl(T(n, 'Die Hauptspannweite der Golden Gate Bridge zwischen den beiden Türmen ist etwa 1280 m. Die Tragseile hängen dazwischen wie eine Parabel durch.',
       'Lege den tiefsten Punkt des Seils in den Nullpunkt. An den Türmen hängt das Seil etwa 140 m höher.', `Berechne, wie hoch das Seil ${t} m von der Mitte entfernt über seinem tiefsten Punkt hängt.`), h,
-      [[140 * t / 640, 'pyth-verdoppelt'], [140 - h, SF]], H(n, 'Das Seil hat die Gleichung y = ax². Bestimme a mit dem Turm bei (640|140). Setze dann den Abstand ein.'),
+      [[140 * t / 640, 'pyth-verdoppelt'], [140 - h, SF]], H(n, 'Das Seil hat die Gleichung y = ax². Bestimme a mit dem Turm bei (640|140). Setze dann den Abstand ein.', null, `140 = a · 640², also a = 140 : 409600. Setze dann x = ${t} ein.`),
       { einheit: 'm', nachweis: [{ art: 'wert', f: '7⁄20480x²', x: '640', y: '140' }, { art: 'wert', f: '7⁄20480x²', x: String(t), y: n2t(h), ziel: 'loesung' }] }));
   };
   const bremsTR = (n) => () => {
