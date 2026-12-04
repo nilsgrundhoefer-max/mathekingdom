@@ -2702,6 +2702,36 @@
    "beschreibung": "Nimmt beim Steigungswinkel die Steigung selbst als Winkel, rechnet tan(m) statt tan⁻¹(m) oder den Kehrwert.",
    "hinweis": "Im Steigungsdreieck gilt tan(α) = Δy : Δx = m. Den Winkel bekommst du mit α = tan⁻¹(m).",
    "kind": "Du rechnest den Winkel jetzt mit tan⁻¹ aus der Steigung aus."
+  },
+  "erw-ohne-einsatz": {
+   "beschreibung": "Berechnet beim Erwartungswert nur die durchschnittliche Auszahlung und zieht den Einsatz nicht ab.",
+   "hinweis": "Der Spieler bezahlt bei jedem Spiel den Einsatz. Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz.",
+   "kind": "Du ziehst beim Erwartungswert jetzt am Ende den Einsatz ab."
+  },
+  "erw-ohne-wahrscheinlichkeit": {
+   "beschreibung": "Addiert oder mittelt die Auszahlungen, ohne sie mit ihren Wahrscheinlichkeiten zu gewichten.",
+   "hinweis": "Eine seltene Auszahlung zählt weniger als eine häufige. Nimm jede Auszahlung mit ihrer Wahrscheinlichkeit mal und addiere dann.",
+   "kind": "Du nimmst jede Auszahlung jetzt mit ihrer Wahrscheinlichkeit mal."
+  },
+  "gleichzeitig-ein-pfad": {
+   "beschreibung": "Rechnet bei „eine rote und eine blaue Kugel“ oder beim gleichzeitigen Ziehen nur einen Pfad (erst Rot, dann Blau) und vergisst die zweite Reihenfolge.",
+   "hinweis": "Zu zwei verschiedenen Farben gehören zwei Pfade: Rot–Blau und Blau–Rot. Rechne beide aus und addiere sie.",
+   "kind": "Du rechnest bei zwei verschiedenen Farben jetzt beide Reihenfolgen."
+  },
+  "ohne-zuruecklegen-nur-zaehler": {
+   "beschreibung": "Verkleinert beim Ziehen ohne Zurücklegen auf der zweiten Stufe nur den Zähler und lässt den Nenner gleich (3⁄5 · 2⁄5).",
+   "hinweis": "Nach dem ersten Zug fehlt eine Kugel im Beutel. Auch die Anzahl aller Kugeln, also der Nenner, wird um 1 kleiner.",
+   "kind": "Du machst ohne Zurücklegen jetzt auch den Nenner um 1 kleiner."
+  },
+  "fair-gleiche-felder": {
+   "beschreibung": "Hält ein Spiel mit Einsatz für fair, wenn es gleich viele Gewinnfelder wie Nieten gibt oder Gewinnen und Verlieren gleich wahrscheinlich sind.",
+   "hinweis": "Bei einem Spiel mit Einsatz zählen auch die Beträge. Fair ist es, wenn der Erwartungswert 0 € ist.",
+   "kind": "Du prüfst ein Spiel mit Einsatz jetzt mit dem Erwartungswert."
+  },
+  "laplace-immer": {
+   "beschreibung": "Nimmt an, dass alle Ergebnisse gleich wahrscheinlich sind, obwohl sie es nicht sind (alle Augensummen, zwei Seiten einer Reißzwecke).",
+   "hinweis": "Die Formel „günstige durch mögliche“ gilt nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Zähle sonst feiner, zum Beispiel alle 36 Würfe.",
+   "kind": "Du zählst jetzt nur gleich wahrscheinliche Ergebnisse."
   }
  },
  "kompetenzen": {

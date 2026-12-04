@@ -170,7 +170,7 @@ function astAn(b, namen) {
   for (const n of namen) { x = (aeste ?? []).find((y) => String(y.n) === String(n)); if (!x) return null; aeste = x.kinder; }
   return x;
 }
-function baumMaengel(b, a) {
+export function baumMaengel(b, a) {
   const m = [];
   const geh = (aeste, ort) => {
     const mitP = aeste.filter((x) => x.p != null);
@@ -249,7 +249,8 @@ function anzahlen(a) {
   return null;
 }
 
-function nachweisMaengel(a) {
+// fremd: { pruefe(n, a) → Mängel oder null, rechnen: [Arten] } für Nachweise eines anderen Kapitels (Klasse 10 Kapitel 6, tools/pruefe-zufall10.mjs).
+export function nachweisMaengel(a, fremd = null) {
   const m = [], b = a.bild?.art === 'baum' ? a.bild : null;
   const anz = (a.nachweis ?? []).filter((n) => n.art === 'anzahl');
   for (const n of a.nachweis ?? []) {
@@ -415,14 +416,14 @@ function nachweisMaengel(a) {
       case 'paare': break;
       case 'aussagen': if (a.format !== 'auswahl' || !a.mehrfach) m.push('Nachweis aussagen ohne Mehrfachauswahl'); break;
       case 'frei': if (!n.grund) m.push('Nachweis frei ohne Grund'); break;
-      default: m.push(`Nachweis der Art ${n.art} gibt es in diesem Kapitel nicht`);
+      default: { const r = fremd?.pruefe(n, a); if (r) m.push(...r); else m.push(`Nachweis der Art ${n.art} gibt es in diesem Kapitel nicht`); }
     }
   }
   if (a.format === 'zuordnen' && !(a.nachweis ?? []).some((n) => ['paare', 'frei', 'gegenpaare'].includes(n.art))) m.push('Zuordnen ohne Nachweis paare, gegenpaare oder frei');
   // Jede Lücke und jede Lösung ist durch einen Nachweis gedeckt.
   const gedeckt = new Set((a.nachweis ?? []).flatMap((n) => (n.art === 'rechnung' ? (n.zeilen ?? []).flatMap((z) => [...z.matchAll(/\{\{(\w+)\}\}/g)].map((x) => x[1])) : n.luecke ? [n.luecke] : [])));
   for (const name of Object.keys(a.luecken ?? {})) if (!gedeckt.has(name)) m.push(`Lücke ${name} ist durch keinen Nachweis gedeckt`);
-  const RECHNEN = ['wert', 'pfad', 'anzahl', 'pfadzahl', 'anteil', 'rueckfang', 'quadrat', 'folgen', 'haeufigkeit', 'gesamt'];
+  const RECHNEN = ['wert', 'pfad', 'anzahl', 'pfadzahl', 'anteil', 'rueckfang', 'quadrat', 'folgen', 'haeufigkeit', 'gesamt', ...(fremd?.rechnen ?? [])];
   if (['zahl', 'bruch'].includes(a.format) && !(a.nachweis ?? []).some((n) => (RECHNEN.includes(n.art) && !n.luecke) || (n.art === 'rechnung' && n.zeilen.some((z) => { const r = rechneQ(z.split(/ [=≈] /).pop()), l = loesungQ(a); return r && l && gleich(r, l); }))))
     m.push('Die Lösung ist durch keinen Nachweis gedeckt');
   return m;
@@ -431,20 +432,21 @@ function nachweisMaengel(a) {
 // ---------- Format ----------
 const loesungOk = (x) => (typeof x === 'number' && Number.isFinite(x)) || (typeof x === 'string' && /^−?\d+(,\d+)?$/.test(x));
 const r1 = (x) => Math.round(x * 10 + 1e-7) / 10;
-function fehlerMaengel(l, fv, was) {
+function fehlerMaengel(l, fv, was, o = {}) {
   const m = [], zahl = (t) => num(dezQ(t) ?? Q(0n));
   if (!loesungOk(l?.loesung)) m.push(`${was}: Die Lösung ist keine Zahl`);
   const w = (l?.typischeFehler ?? []).map((f) => String(f.wert));
   if (new Set(w).size !== w.length) m.push(`${was}: typischer Fehler doppelt`);
   for (const f of l?.typischeFehler ?? []) {
-    if (!loesungOk(f.wert) || zahl(f.wert) < 0) m.push(`${was}: typischer Fehler ${f.wert} ist keine Zahl oder negativ`);
+    if (!loesungOk(f.wert) || (zahl(f.wert) < 0 && !o.negativ)) m.push(`${was}: typischer Fehler ${f.wert} ist keine Zahl oder negativ`);
     else if (Math.abs(zahl(f.wert) - zahl(l.loesung)) <= (l.toleranz ?? 0) + 1e-9) m.push(`${was}: typischer Fehler ${f.wert} ist gleich der Lösung oder liegt in ihrer Toleranz`);
     if (!(f.fehlvorstellung in fv)) m.push(`unbekannte Fehlvorstellung ${f.fehlvorstellung}`);
   }
   return m;
 }
 const BRUCH = /^(\d+)⁄(\d+)$|^\d+$/;
-function formatMaengel(a, fv) {
+// o.negativ: Lösungen und typische Fehler dürfen negativ sein (Erwartungswert in Klasse 10).
+export function formatMaengel(a, fv, o = {}) {
   const m = [], komma = (x) => String(x).replace('.', ',');
   if (a.format === 'bruch') {
     const l = rechneQ(a.loesung);
@@ -463,7 +465,7 @@ function formatMaengel(a, fv) {
     if (l && l.n > 1n) { const u = `${l.z * 2n}⁄${l.n * 2n}`, r = pruefeAntwort(a, u); if (r.richtig || r.nachbessern !== 'kuerzen') m.push('Bruch: Ungekürzt gilt nicht als „fast richtig“'); }
   }
   if (a.format === 'zahl') {
-    m.push(...fehlerMaengel(a, fv, 'Zahl'));
+    m.push(...fehlerMaengel(a, fv, 'Zahl', o));
     if (!pruefeAntwort(a, String(a.loesung)).richtig) m.push('Format: Die getippte Lösung wird nicht als richtig erkannt');
     for (const f of a.typischeFehler ?? []) if (pruefeAntwort(a, String(f.wert)).richtig) m.push(`Format: Der typische Fehler ${f.wert} gilt als richtig`);
     if (a.toleranz) { const x = num(dezQ(a.loesung) ?? Q(0n)), t = (d) => komma(r1(x + d)); if (!pruefeAntwort(a, t(0.1)).richtig || !pruefeAntwort(a, t(-0.1)).richtig || pruefeAntwort(a, t(0.3)).richtig) m.push('Zahl: Die Toleranz von 0,1 greift nicht richtig'); }
@@ -472,7 +474,7 @@ function formatMaengel(a, fv) {
     const namen = a.format === 'luecken' ? [...a.text.matchAll(/\{\{(\w+)\}\}/g)].map((x) => x[1]) : a.tabelle.zeilen.flat().filter((c) => typeof c === 'object' && c).map((c) => c.luecke);
     if (!namen.length) m.push('Format: keine Lücke');
     if (new Set(namen).size !== namen.length) m.push('Format: Lücke doppelt');
-    for (const n of namen) if (!a.luecken?.[n]) m.push(`Lücke ${n} ohne Lösung`); else m.push(...fehlerMaengel(a.luecken[n], fv, `Lücke ${n}`));
+    for (const n of namen) if (!a.luecken?.[n]) m.push(`Lücke ${n} ohne Lösung`); else m.push(...fehlerMaengel(a.luecken[n], fv, `Lücke ${n}`, o));
     for (const n of Object.keys(a.luecken ?? {})) if (!namen.includes(n)) m.push(`Lösung ${n} ohne Lücke`);
     if (namen.every((n) => a.luecken?.[n]) && !pruefeAntwort(a, Object.fromEntries(namen.map((k) => [k, String(a.luecken[k].loesung)]))).richtig) m.push('Format: Die getippte Lösung wird nicht als richtig erkannt');
     if (a.format === 'tabelle' && (!a.tabelle.kopf?.length || a.tabelle.zeilen.some((z) => z.length !== a.tabelle.kopf.length))) m.push('Format tabelle: Jede Zeile hat so viele Zellen wie der Kopf');
@@ -516,6 +518,9 @@ function regelMaengel(a) {
   if (a.bild?.art === 'baum') m.push(...baumMaengel(a.bild, a));
   return m;
 }
+
+// Für tools/pruefe-zufall10.mjs: der Bruchrechner und die Vergleiche dieses Prüfers.
+export const zufall9Werkzeug = { Q, add, sub, mul, div, gleich, num, EINS, NULL, ausInt, dezQ, loesungQ, vergleiche, richtige, eingesetzt, pfadeIm, textZahl, gerundet };
 
 export function pruefeZufall9Aufgabe(a, fehlvorstellungen) {
   const m = [];

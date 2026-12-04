@@ -145,6 +145,9 @@ const bild = (b) => {
     // Klasse 7, Kapitel 5 (ADR 0063)
     // Klasse 10, Kapitel 4 (ADR 0089)
     wachstum: () => `Koordinatensystem (${b.x.name} bis ${b.x.max}, ${b.y.name} bis ${b.y.max}): ${b.kurven.map((k) => `${k.n ? `${k.n}: ` : ''}${k.q != null ? `Kurve ${k.b0} · ${String(k.q).replace('.', ',')}^x` : `Gerade ${k.b0} ${k.d < 0 ? '−' : '+'} ${String(Math.abs(k.d)).replace('.', ',')} · x`}`).join('; ')}${(b.punkte ?? []).length ? `, markiert bei x = ${b.punkte.map((q) => q.x).join(', ')}` : ''}${(b.linien ?? []).length ? `, Hilfslinie bei ${b.linien.map((l) => l.y).join(', ')}` : ''}`,
+    // Klasse 10, Kapitel 6 (ADR 0091): Kreisel und Ergebnistabelle.
+    kreisel: () => b.kreisel.map((k, i) => `${k.name ?? (b.kreisel.length > 1 ? `Kreisel ${i + 1}` : 'Kreisel')} mit ${k.felder.length} gleich großen Feldern: ${k.felder.map((f) => `${f.zeigt} ${f.grau ? 'grau' : 'weiß'}`).join(', ')}`).join('; '),
+    ergebnistabelle: () => `Tabelle aller ${b.links.length * b.oben.length} Ergebnisse (${b.zeichen === '+' ? 'Summen' : b.zeichen === '·' ? 'Produkte' : 'zweistellige Zahlen'}), links ${b.links.join(', ')}, oben ${b.oben.join(', ')}${b.markiert?.length ? `, ${b.markiert.length} Felder markiert` : ''}`,
     viereckhaus: () => `Haus der Vierecke${(b.offen ?? []).length ? `, offenes Feld: ${b.offen.join(', ')}` : ''}${(b.markiert ?? []).length ? `, hervorgehobener Pfeil: ${b.markiert.map(([von, nach]) => `${von} → ${nach}`).join(', ')}` : ''}`,
   }[b.art];
   return ` _(Bild: ${text ? text() : b.art})_`;

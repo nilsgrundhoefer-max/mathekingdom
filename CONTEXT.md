@@ -714,7 +714,7 @@ _Avoid_: Ergebnismenge, Ergebnisraum, Komplement
 
 **Wahrscheinlichkeit, Laplace-Experiment**:
 Die Wahrscheinlichkeit ist eine Zahl von 0 (unmöglich) bis 1 (sicher). Bei einem Laplace-Experiment sind alle Ergebnisse gleich wahrscheinlich; dann gilt Anzahl der günstigen durch Anzahl der möglichen Ergebnisse. Auf F und G steht sie als vollständig gekürzter Bruch, ab M auch als Dezimalzahl und in Prozent, gerundet nur auf E. „Laplace-Experiment“ steht ab G. Die relative Häufigkeit einer langen Versuchsreihe ist nur ein Schätzwert für die Wahrscheinlichkeit.
-_Avoid_: Chance (als Fachwort ab G; auf F ist „Chance“ das Alltagswort), Erwartungswert (kommt nicht vor), Baumdiagramm und Pfadregeln (kommen in Klasse 7 nicht vor, erst in Klasse 9 Kapitel 8)
+_Avoid_: Chance (als Fachwort ab G; auf F ist „Chance“ das Alltagswort), Baumdiagramm und Pfadregeln (kommen in Klasse 7 nicht vor, erst in Klasse 9 Kapitel 8), Erwartungswert (kommt in Klasse 7 und 9 nicht vor, erst in Klasse 10 Kapitel 6)
 
 **Baumdiagramm, Stufe, Ast, Pfad**:
 Ein Bild für mehrstufige Zufallsexperimente und Auswahlen (Klasse 9 Kapitel 8, ADR 0085). Der Baum wächst von links nach rechts; jede **Stufe** ist ein Schritt (erster Wurf, zweiter Zug), jeder **Ast** eine Möglichkeit, an ihm steht seine Wahrscheinlichkeit. Ein **Pfad** führt vom Anfang zu einem Ende und ist ein Ergebnis; Pfade heißen nach ihren Ästen („RB“: erst Rot, dann Blau). Ein leerer Ast trägt einen Buchstaben in Klammern, „(a)“, und das Kind ergänzt ihn in der Lücke (a). Der **verkürzte Baum** unterscheidet nur das Wichtige („6“ und „keine 6“) und steht ab M. Alle vier Wörter stehen ab F.
@@ -725,7 +725,7 @@ Die beiden Pfadregeln. Produktregel: Die Wahrscheinlichkeit eines Pfades ist das
 _Avoid_: 1. Pfadregel, 2. Pfadregel, Pfadmultiplikationsregel, Pfadadditionsregel
 
 **Mit Zurücklegen, ohne Zurücklegen**:
-Beim Ziehen aus einem Beutel kommt die Kugel zurück (jede Stufe ist wie die erste) oder bleibt draußen (auf der nächsten Stufe ist eine Kugel weniger da, Zähler und Nenner werden kleiner). „Ohne Zurücklegen“ steht ab M, „mit Zurücklegen“ ab G.
+Beim Ziehen aus einem Beutel kommt die Kugel zurück (jede Stufe ist wie die erste) oder bleibt draußen (auf der nächsten Stufe ist eine Kugel weniger da, Zähler und Nenner werden kleiner). „Ohne Zurücklegen“ steht ab M, „mit Zurücklegen“ ab G. In Klasse 10 Kapitel 6 (ADR 0091) steht „ohne Zurücklegen“ ab F, weil ein eigenes Unterkapitel so heißt. **Gleichzeitig ziehen** ist dasselbe wie nacheinander ziehen ohne Zurücklegen; das steht ab M.
 _Avoid_: mit/ohne Wiederholung (das heißt es nur beim Zählen von Codes), Urne
 
 **Zählprinzip**:
@@ -742,11 +742,23 @@ _Avoid_: Sample, Erhebung (für die Stichprobe), Capture-Recapture, Vierfelderta
 
 **Glücksrad**:
 Ein Zufallsgerät als Bild: ein Kreis mit Feldern und einem Zeiger oben. Jedes Feld trägt eine Zahl oder eine Farbe mit ihrem Anfangsbuchstaben. Ohne Angabe sind alle Felder gleich groß; mit verschieden großen Feldern wird erst ab M gerechnet (Winkel durch 360°), F und G erkennen nur, welche Farbe mehr Platz hat.
-_Avoid_: Drehscheibe, Zufallsrad, Kreisel
+_Avoid_: Drehscheibe, Zufallsrad, Kreisel (das ist ein eigenes Zufallsgerät)
+
+**Kreisel**:
+Ein Zufallsgerät als Bild (Klasse 10 Kapitel 6, wie in der Abschlussprüfung): ein Vieleck mit gleich großen Feldern, das gedreht wird und auf einer Kante liegen bleibt. Jedes Feld trägt ein Symbol (Kreis, Dreieck, Quadrat, Stern) und ist grau oder weiß. Der Kreisel hat keinen Zeiger und ist nie ein anderes Wort für das Glücksrad. Er steht ab M.
+_Avoid_: Drehkreisel, Glücksrad (für den Kreisel)
+
+**Ergebnistabelle**:
+Eine Tabelle mit allen Ergebnissen eines zweistufigen Zufallsexperiments: links die erste Stufe, oben die zweite, im Feld die Summe, das Produkt oder die zweistellige Zahl. Bei zwei Würfeln hat sie 36 Felder und zeigt die Augensummen. Im Aufgabentext heißt sie nur „Tabelle“. Markierte Felder sind farbig hinterlegt.
+_Avoid_: Augensummentabelle (im Aufgabentext), Kreuztabelle, Vierfeldertafel
 
 **Faires Spiel**:
-Ein Spiel, bei dem alle Spieler die gleiche Wahrscheinlichkeit für den Sieg haben. Geprüft wird durch Zählen der günstigen Ergebnisse je Spieler. Das Wort steht ab F.
+Ein Spiel, bei dem alle Spieler die gleiche Wahrscheinlichkeit für den Sieg haben. Geprüft wird durch Zählen der günstigen Ergebnisse je Spieler. Das Wort steht ab F. Hat ein Spiel einen Einsatz (Klasse 10 Kapitel 6, ab G), ist es fair, wenn der Erwartungswert 0 ist.
 _Avoid_: gerechtes Spiel, ausgeglichenes Spiel
+
+**Erwartungswert, Einsatz, Auszahlung, Gewinnplan**:
+Der **Erwartungswert** sagt, was ein Spiel auf lange Sicht im Durchschnitt pro Spiel bringt (Klasse 10 Kapitel 6, ADR 0091): jede Auszahlung mal ihre Wahrscheinlichkeit, alles addiert, minus Einsatz. Er gilt immer aus Sicht des Spielers; ein negativer Wert heißt, der Spieler verliert auf lange Sicht. Auf F heißt er „im Durchschnitt pro Spiel“ und zählt Punkte, das Wort und der **Einsatz** (was ein Spiel kostet) stehen ab G. Der **Gewinnplan** ist die Tabelle, die jedem Ereignis seine **Auszahlung** zuordnet (was der Spieler bekommt, bevor der Einsatz abgezogen ist). Das Wort „Gewinn“ steht dafür nur auf E, weil die Abschlussprüfung es so benutzt; der Merkzettel weist darauf hin. Die Sicht des Veranstalters (was ihm pro Spiel bleibt) steht ab M. Um Euro geht es nur bei Tombola, Schulfest und Klassenkasse oder mit Spielgeld, nie im Casino und nie beim Lotto. Beträge stehen auf Cent genau, negative mit „−“.
+_Avoid_: Gewinnerwartung, Mittelwert (für den Erwartungswert), Reingewinn, Preis (für die Auszahlung), Zufallsgröße
 
 **Planfigur**:
 Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.

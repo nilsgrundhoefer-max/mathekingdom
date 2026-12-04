@@ -6,8 +6,8 @@
 // Hauptschulabschluss nicht verbindlich; sie haben Aufgaben auf allen Stufen und sind ab M Pflicht (ADR 0044).
 // Jedes Kapitel endet mit dem Meilenstein „Prüfungsaufgaben“. Kapitel 7* des Buchs („Vorbereitung auf die Oberstufe“) entfällt; an seine
 // Stelle tritt das Kapitel „Fit für die Prüfung“ mit dem Prüfungsstoff aus Klasse 7 bis 9.
-// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088), Kapitel 4 (ADR 0089) und Kapitel 5 (ADR 0090). Die Kapitel 6
-// und 7 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088), Kapitel 4 (ADR 0089), Kapitel 5 (ADR 0090) und Kapitel 6 (ADR 0091).
+// Kapitel 7 hat vorerst nur vorläufige „Ich kann“-Sätze.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -161,11 +161,25 @@ const roh = [
     uk(7, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen.' }),
   ]],
   ['Zufall und Wahrscheinlichkeit', [
-    uk(1, 'Einstufige Zufallsexperimente', ['Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen.']),
-    uk(2, 'Zufallsexperimente mit Zurücklegen', ['Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente mit Zurücklegen berechnen.']),
-    uk(3, 'Zufallsexperimente ohne Zurücklegen', ['Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen berechnen.']),
-    uk(4, 'Erwartungswert', ['Ich kann den Erwartungswert von Ereignissen berechnen.']),
-    uk(5, PRUEFUNG, ['Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-04, ADR 0091). F und G wiederholen Klasse 7 und 9, M und E rechnen auf Prüfungsniveau.
+    // Die Kürzel meiden F, G, M und E: „mit Zurücklegen“ heißt Z, „ohne Zurücklegen“ O, der Erwartungswert W.
+    uk(1, 'Einstufige Zufallsexperimente', {
+      L1: 'Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.',
+      L2: 'Ich kann aus einer Wahrscheinlichkeit auf Anzahlen und Winkel zurückrechnen und ein Zufallsgerät passend zusammenstellen.',
+    }),
+    uk(2, 'Zufallsexperimente mit Zurücklegen', {
+      Z1: 'Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.',
+      Z2: 'Ich kann Wahrscheinlichkeiten für „mindestens“ und „höchstens“ über das Gegenereignis berechnen, auch bei drei Stufen.',
+    }),
+    uk(3, 'Zufallsexperimente ohne Zurücklegen', {
+      O1: 'Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen mit dem Baumdiagramm berechnen.',
+      O2: 'Ich kann gleichzeitiges Ziehen als Ziehen ohne Zurücklegen berechnen, Ziehen mit und ohne Zurücklegen vergleichen und rückwärts schließen.',
+    }),
+    uk(4, 'Erwartungswert', {
+      W1: 'Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.',
+      W2: 'Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird.',
+    }),
+    uk(5, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen.' }),
   ]],
   ['Fit für die Prüfung', [
     // Kein Kapitel des Buchs (Fragerunde mit Nils, 2026-12-03): Prüfungsstoff aus Klasse 7 bis 9 und gemischte Runden.
@@ -215,6 +229,11 @@ const heft = {
   '10.5.X2': 'Skizziere die Parabel und markiere die Nullstellen auf der x-Achse. Färbe den Teil der x-Achse, über oder unter dem die Parabel liegt.',
   '10.5.6': 'Schreibe für jeden Punkt eine Gleichung auf. Hast du zwei Unbekannte, brauchst du zwei Gleichungen.',
   '10.5.7': 'Schreibe zu jeder Teilaufgabe die Gleichungen, die du benutzt. Zeichne eine Skizze ins Koordinatensystem und trage jeden Punkt ein.',
+  '10.6.1': 'Schreibe zuerst alle möglichen Ergebnisse auf und unterstreiche die günstigen. Schreibe dann den Bruch günstige durch mögliche und kürze.',
+  '10.6.2': 'Zeichne das Baumdiagramm und schreibe an jeden Ast seine Wahrscheinlichkeit. Markiere alle Pfade des Ereignisses farbig.',
+  '10.6.3': 'Schreibe unter jede Stufe des Baums, wie viele Kugeln von jeder Farbe noch da sind. Erst dann schreibst du die Brüche an die Äste.',
+  '10.6.4': 'Lege eine Tabelle mit drei Spalten an: Ereignis, Wahrscheinlichkeit, Auszahlung. Multipliziere in jeder Zeile, addiere und ziehe den Einsatz ab.',
+  '10.6.5': 'Schreibe zu jeder Teilaufgabe das Ereignis in Worten auf und markiere seine Pfade oder Felder. Prüfe, ob das Gegenereignis schneller geht.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -504,6 +523,54 @@ const wortspeicher = {
     w('Bedingung', 'G', 'Eine Angabe, die die gesuchte Gleichung erfüllen muss, zum Beispiel ein Punkt, durch den sie geht.'),
     w('symmetrisch', 'M', 'Spiegelbildlich: Zu gleichen y-Werten gehören x-Werte, die gleich weit vom Scheitel entfernt sind.'),
   ],
+  '10.6.1': [
+    w('Zufallsexperiment', 'F', 'Ein Versuch, dessen Ausgang vorher nicht feststeht, zum Beispiel Würfeln.'),
+    w('Ergebnis', 'F', 'Das, was bei einem Zufallsexperiment herauskommt, zum Beispiel die Augenzahl 4.'),
+    w('Wahrscheinlichkeit', 'F', 'Eine Zahl von 0 bis 1. Sie sagt, wie sicher etwas eintritt.'),
+    w('günstig', 'F', 'Günstige Ergebnisse sind die Ergebnisse, die zum gesuchten Ereignis gehören.'),
+    w('Ereignis', 'F', 'Mehrere Ergebnisse unter einer Beschreibung, zum Beispiel „gerade Zahl“.'),
+    w('Gegenereignis', 'F', 'Alle Ergebnisse, die nicht zum Ereignis gehören.'),
+    w('Laplace-Experiment', 'G', 'Ein Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind.'),
+    w('Dodekaeder', 'G', 'Ein Spielwürfel mit 12 gleichen Flächen und den Zahlen 1 bis 12.'),
+    w('Kreisel', 'M', 'Ein Zufallsgerät mit gleich großen Feldern. Er bleibt auf einer Kante liegen, das Feld an dieser Kante zählt.'),
+    w('Primzahl', 'M', 'Eine Zahl, die nur durch 1 und durch sich selbst teilbar ist: 2, 3, 5, 7, 11 …'),
+  ],
+  '10.6.2': [
+    w('Baumdiagramm', 'F', 'Ein Bild für mehrere Stufen. Es wächst von links nach rechts.'),
+    w('Pfad', 'F', 'Ein Weg durch das Baumdiagramm vom Anfang bis zu einem Ende.'),
+    w('Augensumme', 'F', 'Die Summe der Augenzahlen von zwei Würfeln.'),
+    w('Pasch', 'F', 'Beide Würfel zeigen die gleiche Augenzahl.'),
+    w('mit Zurücklegen', 'F', 'Die gezogene Kugel kommt zurück. Beim nächsten Zug ist alles wie am Anfang.'),
+    w('Produktregel', 'G', 'Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten an seinen Ästen.'),
+    w('Summenregel', 'G', 'Gehören mehrere Pfade zu einem Ereignis, werden ihre Wahrscheinlichkeiten addiert.'),
+    w('mindestens', 'F', 'So viel oder mehr. „Mindestens einmal“ heißt einmal, zweimal oder öfter.'),
+    w('höchstens', 'G', 'So viel oder weniger. „Höchstens einmal“ heißt keinmal oder einmal.'),
+    w('verkürztes Baumdiagramm', 'M', 'Ein Baumdiagramm, das nur zwei Fälle unterscheidet, zum Beispiel „6“ und „keine 6“.'),
+  ],
+  '10.6.3': [
+    w('ohne Zurücklegen', 'F', 'Die gezogene Kugel bleibt draußen. Beim nächsten Zug ist eine Kugel weniger da.'),
+    w('Ast', 'F', 'Eine Linie im Baumdiagramm. An ihr steht die Wahrscheinlichkeit.'),
+    w('Stufe', 'F', 'Ein Schritt im Baumdiagramm, zum Beispiel der erste Zug.'),
+    w('Niete', 'G', 'Ein Los ohne Gewinn.'),
+    w('gleichzeitig', 'M', 'Zwei Kugeln auf einmal ziehen. Gerechnet wird wie nacheinander ohne Zurücklegen, die Reihenfolge ist egal.'),
+    w('Reihenfolge', 'M', 'Was zuerst und was danach kommt. „Rot, Blau“ und „Blau, Rot“ sind zwei verschiedene Pfade.'),
+  ],
+  '10.6.4': [
+    w('Durchschnitt', 'F', 'Der Wert, den man auf lange Sicht pro Spiel bekommt.'),
+    w('fair', 'F', 'Ein Spiel ist fair, wenn niemand im Vorteil ist.'),
+    w('Erwartungswert', 'G', 'Der Betrag, den ein Spieler auf lange Sicht im Durchschnitt pro Spiel gewinnt oder verliert. Der Einsatz ist schon abgezogen.'),
+    w('Einsatz', 'G', 'Das Geld, das man für ein Spiel bezahlt.'),
+    w('Auszahlung', 'G', 'Das Geld, das man bei einem Ereignis bekommt. In der Prüfung steht dafür oft „Gewinn“.'),
+    w('Gewinnplan', 'G', 'Eine Tabelle: Bei welchem Ereignis gibt es welche Auszahlung.'),
+    w('Tombola', 'G', 'Eine Verlosung mit Losen, zum Beispiel auf dem Schulfest.'),
+    w('Veranstalter', 'M', 'Wer das Spiel anbietet, zum Beispiel die Klasse am Schulfest. Was der Spieler im Durchschnitt verliert, bleibt dem Veranstalter.'),
+  ],
+  '10.6.5': [
+    w('Tabelle', 'F', 'Zeilen und Spalten. In jedem Feld steht ein Ergebnis.'),
+    w('Glücksrad', 'F', 'Ein Kreis mit Feldern und einem Zeiger. Das Feld unter dem Zeiger zählt.'),
+    w('Rubbellos', 'G', 'Ein Los, bei dem man Felder freirubbelt.'),
+    w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
+  ],
   '10.5.7': [
     w('Formelsammlung', 'F', 'Ein Heft mit allen wichtigen Formeln. In der Prüfung darfst du sie benutzen.'),
     w('Skizze', 'F', 'Eine schnelle Zeichnung ohne genaue Maße. An ihr trägst du ein, was gegeben und was gesucht ist.'),
@@ -514,6 +581,15 @@ const wortspeicher = {
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
 const merkzettel = {
+  '10.6.1-L1': { regel: 'Sind alle Ergebnisse gleich wahrscheinlich, gilt P = günstige Ergebnisse : mögliche Ergebnisse. Am Glücksrad mit verschieden großen Feldern gilt P = Winkel : 360°.', beispiel: 'Dodekaeder, Zahl größer als 7:\n8, 9, 10, 11, 12 sind günstig\nP = 5⁄12' },
+  '10.6.1-L2': { regel: 'Aus der Wahrscheinlichkeit bekommst du die Anzahl: Anzahl = P · alle. Am Glücksrad gilt Winkel = P · 360°.', beispiel: '12 Kugeln, P(Blau) = 1⁄4\n1⁄4 · 12 = 3 blaue Kugeln' },
+  '10.6.2-Z1': { regel: 'Produktregel: Entlang eines Pfades multiplizierst du. Summenregel: Die Pfade eines Ereignisses addierst du.', beispiel: 'P(Rot) = 2⁄5, zweimal drehen\nP(RR) = 2⁄5 · 2⁄5 = 4⁄25' },
+  '10.6.2-Z2': { regel: '„Mindestens einmal“ ist das Gegenereignis von „keinmal“: P(mindestens einmal) = 1 − P(keinmal). „Höchstens einmal“ bei zwei Stufen ist 1 − P(zweimal).', beispiel: 'zweimal würfeln, mindestens eine 6:\n1 − 5⁄6 · 5⁄6 = 11⁄36' },
+  '10.6.3-O1': { regel: 'Ohne Zurücklegen fehlt nach jedem Zug eine Kugel: Der Nenner wird um 1 kleiner und der Zähler der gezogenen Farbe auch.', beispiel: '3 rote und 2 blaue Kugeln\nP(RR) = 3⁄5 · 2⁄4 = 3⁄10' },
+  '10.6.3-O2': { regel: 'Gleichzeitig ziehen rechnest du wie nacheinander ohne Zurücklegen. Bei zwei verschiedenen Farben gibt es zwei Pfade.', beispiel: '3 rote und 2 blaue, zwei gleichzeitig\nP(Rot und Blau) = 3⁄5 · 2⁄4 + 2⁄5 · 3⁄4 = 3⁄5' },
+  '10.6.4-W1': { regel: 'Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz (negativ: Der Spieler verliert auf lange Sicht). In der Prüfung steht oft „Gewinn“ statt „Auszahlung“.', beispiel: 'P = 1⁄4 für 6 €, Einsatz 2 €\n1⁄4 · 6 − 2 = −0,5\nErwartungswert: −0,50 €' },
+  '10.6.4-W2': { regel: 'Ein Spiel mit Einsatz ist fair, wenn der Erwartungswert 0 € ist. Der faire Einsatz ist die Summe aus Wahrscheinlichkeit mal Auszahlung.', beispiel: 'P = 1⁄5 für 10 €\nfairer Einsatz: 1⁄5 · 10 = 2 €' },
+  '10.6.5-P1': { regel: 'Lies genau: mit oder ohne Zurücklegen, mit oder ohne Reihenfolge. Prüfe bei „mindestens“ und „höchstens“ das Gegenereignis und ziehe beim Erwartungswert den Einsatz ab.', beispiel: 'zwei Würfel, Augensumme kleiner als 4:\n(1|1), (1|2), (2|1)\nP = 3⁄36 = 1⁄12' },
   '10.1.1-S1': { regel: 'sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete. Die Hypotenuse liegt gegenüber vom rechten Winkel.', beispiel: 'rechter Winkel bei C\nsin α = a : c\ncos α = b : c\ntan α = a : b' },
   '10.1.1-S2': { regel: 'Für den Wert tippst du sin, cos oder tan und dann den Winkel. Für den Winkel zu einem Wert nimmst du die Umkehrtaste sin⁻¹, cos⁻¹ oder tan⁻¹; der Rechner steht auf DEG.', beispiel: 'sin 30° = 0,5\ncos 60° = 0,5\nsin⁻¹(0,5) = 30°' },
   '10.1.2-R1': { regel: 'Wähle die Funktion, in der die gesuchte und eine bekannte Seite vorkommen. Stelle dann um: Gegenkathete = Hypotenuse · sin α.', beispiel: 'c = 8 cm, α = 30°\na = 8 · sin 30° = 4\na = 4 cm' },
@@ -585,6 +661,15 @@ const merkzettel = {
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
 const voraussetzungen = {
+  '10.6.1-L1': ['7.8.2-L1', '7.8.3-N1', '9.8.3-N1'],
+  '10.6.1-L2': ['10.6.1-L1', '7.8.2-L2'],
+  '10.6.2-Z1': ['10.6.1-L1', '9.8.2-P1', '9.8.2-P2'],
+  '10.6.2-Z2': ['10.6.2-Z1', '9.8.3-N2'],
+  '10.6.3-O1': ['10.6.2-Z1', '9.8.2-P1'],
+  '10.6.3-O2': ['10.6.3-O1', '9.8.2-P2'],
+  '10.6.4-W1': ['10.6.2-Z1', '7.8.3-N2'],
+  '10.6.4-W2': ['10.6.4-W1', '7.8.3-N2'],
+  '10.6.5-P1': ['10.6.2-Z2', '10.6.3-O2', '10.6.4-W2'],
   '10.1.1-S1': ['9.4.1-S1', '9.3.3-D1'],
   '10.1.1-S2': ['10.1.1-S1'],
   '10.1.2-R1': ['10.1.1-S1', '10.1.1-S2'],
@@ -719,10 +804,19 @@ const grundlagen = {
   '10.5.6-B1': 'Den y-Achsenabschnitt am Punkt auf der y-Achse ablesen und die Steigung am Steigungsdreieck',
   '10.5.6-B2': 'Am Bild die Symmetrieachse in der Mitte zwischen den Nullstellen einzeichnen und den Scheitel ablesen',
   '10.5.7-P1': 'Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen',
+  '10.6.1-L1': 'An Würfel, Glücksrad mit gleich großen Feldern und Beutel die günstigen und die möglichen Ergebnisse zählen und als Bruch schreiben',
+  '10.6.1-L2': 'Am Bild zählen, wie viele Felder oder Kugeln zu einer einfachen Wahrscheinlichkeit wie 1⁄2 oder 1⁄4 gehören',
+  '10.6.2-Z1': 'Am fertigen Baumdiagramm einen Pfad entlanggehen und in der Tabelle der Augensummen markierte Felder zählen',
+  '10.6.2-Z2': 'Am fertigen Baumdiagramm den Pfad „keinmal“ finden und von 1 abziehen',
+  '10.6.3-O1': 'Am Bild erkennen, dass nach dem ersten Zug eine Kugel fehlt, und am fertigen Baumdiagramm einen Pfad ausrechnen',
+  '10.6.3-O2': 'Am fertigen Baumdiagramm erkennen, ob mit oder ohne Zurücklegen gezogen wird, und zwei Pfade addieren',
+  '10.6.4-W1': 'Am Glücksrad mit gleich großen Feldern die Punkte aller Felder addieren und durch die Anzahl der Felder teilen',
+  '10.6.4-W2': 'An Glücksrad und Würfel prüfen, ob zwei Spieler die gleiche Wahrscheinlichkeit haben',
+  '10.6.5-P1': 'Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 10 (Leitidee Raum und Form, Messen, Funktionaler Zusammenhang). Nummern nicht geprüft.
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.5.') ? '3.3.4 Funktionaler Zusammenhang (lineare und quadratische Funktionen, lineare Gleichungssysteme), Nummer nicht geprüft' : id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.6.') ? '3.3.5 Daten und Zufall (mehrstufige Zufallsexperimente, Pfadregeln, Erwartungswert), Nummer nicht geprüft' : id.startsWith('10.5.') ? '3.3.4 Funktionaler Zusammenhang (lineare und quadratische Funktionen, lineare Gleichungssysteme), Nummer nicht geprüft' : id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
 
 // IDs: Kapitel "10.1", Unterkapitel "10.1.3", Abstecher "10.3.X1", Lernziel "10.1.3-A2". Unterkapitel ohne feine Lernziele haben "10.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

@@ -31,6 +31,11 @@ import { lgs10 } from './aufgaben/10-5-lgs.mjs';
 import { schnitt10 } from './aufgaben/10-5-schnitt.mjs';
 import { aufstellen10 } from './aufgaben/10-5-aufstellen.mjs';
 import { pruefung10Funktionen } from './aufgaben/10-5-pruefung.mjs';
+import { einstufig10 } from './aufgaben/10-6-einstufig.mjs';
+import { mitZuruecklegen10 } from './aufgaben/10-6-mit.mjs';
+import { ohneZuruecklegen10 } from './aufgaben/10-6-ohne.mjs';
+import { erwartung10 } from './aufgaben/10-6-erwartung.mjs';
+import { pruefung10Zufall } from './aufgaben/10-6-pruefung.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 Trigonometrie (ADR 0086)
@@ -62,6 +67,12 @@ const ERZEUGER = [
   [105501501, schnitt10],
   [105601601, aufstellen10],
   [105701701, pruefung10Funktionen],
+  // Kapitel 6 Zufall und Wahrscheinlichkeit (ADR 0091)
+  [106101101, einstufig10],
+  [106201201, mitZuruecklegen10],
+  [106301301, ohneZuruecklegen10],
+  [106401401, erwartung10],
+  [106501501, pruefung10Zufall],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

@@ -842,3 +842,31 @@ Nachweise in 10.5 (`tools/pruefe-funktionen10.mjs`; alle anderen Nachweise prüf
 | `offen` | `{}`: Das Beispiel erfüllt die Bedingungen und wird als richtig erkannt, ein Scheitel, der eine Bedingung verletzt, nicht. |
 
 Regeln, die die Prüfung in 10.5 erzwingt: `taschenrechner` an jeder Aufgabe, erst ab M; Toleranz nur mit Taschenrechner; Heftaufgaben nur an den genannten Stellen und mit „Im Heft:“; nie „Graph“ und nie f(x); bei Parabeln „Kreuzung“ auf F und G, „Schnittpunkt“ ab M; „Berührpunkt“ und „berührt“ nur auf E; Scheitelform, Normalform, quadratische Ergänzung, Lösungsformel und Diskriminante ab M; „y = x² + bx + c“ nur in 5.6 und 5.7 auf M und E; offene Aufgaben nur auf E.
+
+## Klasse 10 Kapitel 6: Zufall und Wahrscheinlichkeit (ADR 0091)
+
+Das Kapitel benutzt die Formate, Bilder und Nachweise aus Klasse 9 Kapitel 8 (Baumdiagramm, Glücksrad, Gefäß, `bruch` mit `gekuerzt`). Neu sind:
+
+| Feld | Inhalt |
+|---|---|
+| `bild` (Art `kreisel`) | `{ art: "kreisel", kreisel: [{ name?, felder: [{ zeigt, grau? }] }] }`: ein oder zwei Kreisel als Vieleck mit gleich großen Feldern. `zeigt` ist „Kreis“, „Dreieck“, „Quadrat“, „Stern“ oder ein kurzer Text; `grau: true` färbt das Feld grau. Die Felder beginnen oben und laufen im Uhrzeigersinn. Ohne `name` heißt ein einzelner Kreisel „Kreisel“, zwei heißen „Kreisel 1“ und „Kreisel 2“. Nur auf M und E. |
+| `bild` (Art `ergebnistabelle`) | `{ art: "ergebnistabelle", links, oben, zeichen, ecke?, markiert? }`: alle Ergebnisse zweier Stufen. `links` ist die erste Stufe, `oben` die zweite, `zeichen` „+“ (Summe), „·“ (Produkt) oder „zahl“ (zweistellige Zahl aus Zehner- und Einerziffer). `markiert` nennt Felder als `[Zeile, Spalte]`, ab 0 gezählt; sie sind farbig hinterlegt. |
+| `daten` | Gewinnplan als Tabelle (Ereignis oder Los, Anzahl, Auszahlung). Im Kopf steht „Auszahlung“, nur auf E „Gewinn“ wie in der Prüfung. |
+| `taschenrechner` | Bei jeder Aufgabe gesetzt. `true` nur auf M und E bei krummen Zahlen; `toleranz` 0,1 nur mit Taschenrechner und dem Auftrag „Runde …“. |
+| `einheit: "€"` | Erwartungswert, Einsatz oder Auszahlung in Euro, auf Cent genau, negativ mit „−“. |
+| `heftaufgabe` | Nur bei Z2, O1, W1 und P1 auf M und E; Format `luecken`, der Text beginnt mit „Im Heft:“ und nennt Kontrollwerte. |
+
+Nachweise in 10.6 (`tools/pruefe-zufall10.mjs`; alle Nachweise aus 9.8 gelten weiter, gerechnet wird genau mit Brüchen):
+
+| Art | Bedeutung |
+|---|---|
+| `laplace` | `{ werte, regel }`: einstufig. Die Lösung ist der Anteil der Werte, für die die Regel gilt (Dodekaeder, Zahlenrad, Lose). |
+| `felder` | `{ links?, oben?, zeichen?, regel }`: zwei Stufen als Tabelle (zwei Würfel, Rubbellos). Ohne `links` und `oben` gilt die Ergebnistabelle im Bild. Sind im Bild Felder markiert, sind es genau die Felder der Regel. |
+| `rad` | `{ folgen, felder? }`: Glücksrad mit Winkeln. Die Wahrscheinlichkeit eines Feldes ist sein Winkel durch 360°; die Lösung ist die Summe der Produkte der Folgen. |
+| `ziehen` | `{ kugeln, folgen, zurueck }`: Ziehen mit oder ohne Zurücklegen. Zeigt das Bild ein Gefäß, liegen genau diese Kugeln darin. |
+| `kreisel` | `{ regel }`: ein oder zwei Kreisel aus dem Bild; gezählt werden alle Kombinationen der Felder. |
+| `erwartung` | `{ p, x, einsatz?, sicht?, soll? }`: Erwartungswert Σ p · x − Einsatz aus Sicht des Spielers (`sicht: "veranstalter"`: umgekehrt). `p` sind Brüche oder Ereignisse (`{ felder: Regel }`, `{ ziehen: Folgen }`). Ein „?“ in `x` oder `einsatz` steht für die Lösung; mit `soll` hat der Erwartungswert dann diesen Wert (faires Spiel: 0). Die Wahrscheinlichkeiten ergeben zusammen höchstens 1, jede Auszahlung und der Einsatz stehen in der Aufgabe. |
+
+Zusätze bei allen: `als: "anzahl"` (nur zählen) oder `"prozent"`, `rund` (Stellen), `gegen` (1 minus), `luecke`, `nenner`, `nennt` (eine Antwort nennt den Wert).
+
+Regeln, die die Prüfung in 10.6 erzwingt: `taschenrechner` an jeder Aufgabe, erlaubt und gerundet nur auf M und E; auf F und G gekürzte Brüche; auf F ein Bild oder eine Tabelle und kein Anforderungsbereich III; „Erwartungswert“, „Einsatz“ und P(…) ab G; „gleichzeitig“, Kreisel, Winkel am Glücksrad und Ā ab M; „Gewinn“ im Kopf eines Gewinnplans nur auf E; nie Urne, Fakultät, Lotto, Casino oder Wette; Ereignisse heißen nie E; Geld auf Cent genau; Heftaufgaben nur an den genannten Stellen.

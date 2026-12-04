@@ -1,10 +1,10 @@
 # Aufgaben Klasse 10: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (1560 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (1776 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1560).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1776).
 
 ## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
 
@@ -4939,6 +4939,601 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Ergänze das Dreieck zu einem Rechtec
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p hat die Gleichung y = x² − 4x + 1. Die Gerade g hat die Gleichung y = −x + 5. / a) Bestimme den Scheitelpunkt von p: S(▢|▢) / b) Berechne die Schnittpunkte P und Q von p und g (P hat den kleineren x-Wert): P(▢|▢) und Q(▢|▢) / c) Berechne den Abstand von P und Q. Runde auf eine Stelle nach dem Komma. ▢ LE Lösung: sx = **2**, sy = **−3**, px = **−1**, py = **6**, qx = **4**, qy = **1**, d = **7,1**
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Brückenbogen hat die Form einer Parabel mit der Gleichung y = −0,04x² + 35. Die x-Achse ist die Straße, 1 LE entspricht 1 m. Berechne die Spannweite des Bogens auf der Straße. Runde auf eine Stelle nach dem Komma. Lösung: **59,2 m**. Typische Fehler: 29,6 (sach-schritt-vergessen), 1750 (abstand-ohne-wurzel).
 
+## 10.6.1-L1: Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.
+
+Grundlage, die F übt: An Würfel, Glücksrad mit gleich großen Feldern und Beutel die günstigen und die möglichen Ergebnisse zählen und als Bruch schreiben
+
+Baut auf: 7.8.2-L1 (Ich kann die Wahrscheinlichkeit bei einem Laplace-Experiment berechnen.), 7.8.3-N1 (Ich kann Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen.), 9.8.3-N1 (Ich kann das Gegenereignis formulieren und seine Wahrscheinlichkeit mit 1 − P(A) berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die günstigen Ergebnisse und alle möglichen Ergebnisse. Die Wahrscheinlichkeit ist günstige durch mögliche. *Beispiel:* Würfel, eine 5 oder 6: 2 von 6 Ergebnissen sind günstig. 2⁄6 = 1⁄3. *Lösungsschritt:* Zähle zuerst alle Ergebnisse. Zähle dann die günstigen und schreibe den Bruch. Kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Bestimme die Wahrscheinlichkeit für eine Zahl größer als 2. / Kürze vollständig. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3**. Typische Fehler: 1⁄3 (sach-frage-verfehlt), 2 (guenstig-durch-unguenstig), 1⁄6 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder mit den Zahlen 1 bis 8. / Bestimme die Wahrscheinlichkeit für eine Zahl kleiner als 7. / Kürze vollständig. _(Bild: Glücksrad mit 8 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄4**. Typische Fehler: 7⁄8 (sach-schritt-vergessen), 1⁄4 (sach-frage-verfehlt), 3 (guenstig-durch-unguenstig).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote, 3 blaue und 2 grüne Kugeln. / Eine Kugel wird gezogen. / Bestimme die Wahrscheinlichkeit für Blau. / Kürze vollständig. _(Bild: Beutel mit 6 Kugeln: rot, blau, blau, blau, grün, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1 (guenstig-durch-unguenstig), 1⁄3 (laplace-immer).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 12 gleich große Felder mit den Zahlen 1 bis 12. / Das Ereignis heißt „Zahl kleiner als 4“. / Ergänze. / Mögliche Ergebnisse: ▢ / Günstige Ergebnisse: ▢ _(Bild: Glücksrad mit 12 gleich großen Feldern: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)_ Lösung: a = **12**, b = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 10 gleich große Felder. / 1 Feld ist rot. / Bestimme die Wahrscheinlichkeit für „nicht Rot“. / Kürze vollständig. _(Bild: Glücksrad mit 10 gleich großen Feldern: blau, rot, blau, blau, blau, blau, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄10**. Typische Fehler: 1⁄10 (sach-frage-verfehlt), 9 (guenstig-durch-unguenstig).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 Kugeln mit Zahlen. / Eine Kugel wird gezogen. / Bestimme die Wahrscheinlichkeit für eine ungerade Zahl. / Kürze vollständig. _(Bild: Beutel mit 5 Kugeln: 6, 5, 7, 8, 3)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 2⁄5 (sach-frage-verfehlt), 3⁄2 (guenstig-durch-unguenstig), 1⁄2 (laplace-immer).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei einem Laplace-Experiment sind alle Ergebnisse gleich wahrscheinlich. Dann gilt: P = Anzahl der günstigen Ergebnisse durch Anzahl aller Ergebnisse. *Beispiel:* Dodekaeder, Zahl größer als 10: 11 und 12 sind günstig. P = 2⁄12 = 1⁄6. *Lösungsschritt:* Schreibe die günstigen Ergebnisse auf und zähle sie. Teile durch die Anzahl aller Ergebnisse und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Das Dodekaeder wird einmal geworfen. / Bestimme P(Zahl größer als 7). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄12**. Typische Fehler: 7⁄12 (sach-frage-verfehlt), 5⁄7 (guenstig-durch-unguenstig), 1⁄2 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Das Dodekaeder wird einmal geworfen. / Bestimme P(durch 4 teilbare Zahl). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 3⁄4 (sach-frage-verfehlt), 1⁄3 (guenstig-durch-unguenstig).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 200 Lose. / 30 Lose sind kleine Gewinne und 10 Lose sind Hauptgewinne. / Die anderen Lose sind Nieten. / Bestimme die Wahrscheinlichkeit für eine Niete. / Kürze vollständig. _(Tabelle: Lose | Anzahl / kleine Gewinne | 30 / Hauptgewinne | 10 / alle Lose | 200)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 1⁄5 (sach-frage-verfehlt), 17⁄20 (sach-schritt-vergessen), 4 (guenstig-durch-unguenstig).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Das Ereignis A heißt „größer als 6 und kleiner als 11“. / Ergänze. / Anzahl der günstigen Ergebnisse: ▢ / P(A) gekürzt: ▢⁄▢ Lösung: a = **4**, b = **1**, c = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 10 gleich große Felder: 3 rote, 4 blaue und 3 grüne. / Bestimme P(nicht Rot). / Kürze vollständig. _(Bild: Glücksrad mit 10 gleich großen Feldern: grün, blau, rot, rot, grün, blau, blau, blau, rot, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄10**. Typische Fehler: 3⁄10 (sach-frage-verfehlt), 7⁄3 (guenstig-durch-unguenstig), 2⁄3 (laplace-immer).
+- `06` AFB III · _Argumentieren_ · Ein Glücksrad hat 8 gleich große Felder: 5 rote und 3 blaue. / Elif sagt: „Es gibt zwei Farben, also ist P(Rot) = 1⁄2.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, rot, rot, rot, rot, blau, blau, blau)_
+  - ☑ Stimmt nicht. / Richtig ist 5⁄8.
+  - ☐ Stimmt nicht. / Richtig ist 3⁄8.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Glücksrad mit verschieden großen Feldern gilt P = Winkel des Feldes : 360°. Für das Gegenereignis gilt P(Ā) = 1 − P(A). *Lösungsschritt:* Schreibe den Winkel über 360 und kürze. Bei „nicht“ oder „kein“ rechnest du 1 minus die Wahrscheinlichkeit des Ereignisses.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat verschieden große Felder. / Das Feld Blau hat den Winkel 60°. / Bestimme P(Blau). / Kürze vollständig. _(Bild: Glücksrad mit 4 verschieden großen Feldern: rot (120°), blau (60°), orange (48°), grün (132°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 1⁄4 (felder-statt-groesse), 5⁄6 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Bestimme die Wahrscheinlichkeit für „keine durch 3 teilbare Zahl“. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **66,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 33,3 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird einmal gedreht. / Die Winkel sind: Rot 120°, Blau 60°, Orange 48°, Grün 132°. / Bestimme P(Grün oder Orange). / Kürze vollständig. _(Bild: Glücksrad mit 4 verschieden großen Feldern: rot (120°), blau (60°), orange (48°), grün (132°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 11⁄30 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreisel hat 6 gleich große Felder. / Er wird gedreht und bleibt auf einer Kante liegen. / Bestimme P(Kreis). / Kürze vollständig. _(Bild: Kreisel mit 6 gleich großen Feldern: Kreis grau, Dreieck weiß, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄3 (laplace-immer), 1 (guenstig-durch-unguenstig).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kartenspiel mit 32 Karten sind 8 Herzkarten. / Eine Karte wird gezogen. / Bestimme die Wahrscheinlichkeit für „keine Herzkarte“. / Gib das Ergebnis in Prozent an. Lösung: **75 %**. Typische Fehler: 25 (sach-frage-verfehlt), 60 (guenstig-durch-unguenstig).
+- `06` AFB III · _Argumentieren_ · Das Glücksrad hat vier verschieden große Felder. / Das Feld Orange hat den Winkel 48°. / Finn sagt: „Es gibt vier Felder, also ist P(Orange) = 1⁄4.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 4 verschieden großen Feldern: rot (120°), blau (60°), orange (48°), grün (132°))_
+  - ☑ Stimmt nicht. Richtig ist 2⁄15.
+  - ☐ Stimmt nicht. Richtig ist 13⁄15.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 4⁄15.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle genau, welche Ergebnisse zum Ereignis gehören. Prüfe zuerst, ob alle Ergebnisse gleich wahrscheinlich sind.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Kreisel wird gedreht und bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für ein graues Feld mit Kreis. / Kürze vollständig. _(Bild: Kreisel mit 5 gleich großen Feldern: Dreieck weiß, Kreis grau, Quadrat weiß, Kreis weiß, Dreieck grau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄5**. Typische Fehler: 2⁄5 (sach-schritt-vergessen), 1⁄2 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Bestimme die Wahrscheinlichkeit für eine Primzahl. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **41,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 50 (sach-schritt-vergessen), 58,3 (sach-frage-verfehlt), 33,3 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen Lose mit den Nummern 1 bis 50. / Ein Los wird gezogen. / Bestimme die Wahrscheinlichkeit für eine Nummer, die durch 6 teilbar ist. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 1⁄6 (laplace-immer), 9⁄50 (sach-schritt-vergessen), 21⁄25 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren_ · Zwei Münzen werden geworfen. / Noah sagt: „Es gibt drei Ergebnisse: zweimal Kopf, zweimal Zahl und gemischt. Also ist P(gemischt) = 1⁄3.“ / Beurteile die Aussage.
+  - ☑ Stimmt nicht. Richtig ist 1⁄2.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 2⁄3.
+  - ☐ Stimmt nicht. Richtig ist 1⁄4.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein blaues Feld. / Es gilt P(Blau) = 37,5 %. / Bestimme den Winkel des blauen Feldes in Grad. Lösung: **135 °**. Typische Fehler: 225 (sach-frage-verfehlt), 1350 (prozent-dezimal-stelle).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Zufallsexperimente. / Kreuze alle richtigen Aussagen an.
+  - ☑ Bei einem Glücksrad mit verschieden großen Feldern zählt der Winkel, nicht die Anzahl der Felder.
+  - ☑ Die Wahrscheinlichkeiten von Ereignis und Gegenereignis ergeben zusammen 1.
+  - ☐ Eine Reißzwecke fällt gleich oft auf den Kopf wie auf die Seite, weil es zwei Ergebnisse gibt.
+  - ☐ Bei zwei Würfeln sind alle Augensummen von 2 bis 12 gleich wahrscheinlich.
+
+## 10.6.1-L2: Ich kann aus einer Wahrscheinlichkeit auf Anzahlen und Winkel zurückrechnen und ein Zufallsgerät passend zusammenstellen.
+
+Grundlage, die F übt: Am Bild zählen, wie viele Felder oder Kugeln zu einer einfachen Wahrscheinlichkeit wie 1⁄2 oder 1⁄4 gehören
+
+Baut auf: 10.6.1-L1 (Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.), 7.8.2-L2 (Ich kann Wahrscheinlichkeitsaussagen deuten und entscheiden, ob ein Laplace-Experiment vorliegt.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Wahrscheinlichkeit sagt, welcher Anteil günstig ist. 1⁄2 heißt: die Hälfte aller Felder oder Kugeln. *Beispiel:* 8 Felder, Wahrscheinlichkeit 1⁄4 für Rot: 8 : 4 = 2 rote Felder. *Lösungsschritt:* Zähle alle Felder oder Kugeln. Nimm dann den Anteil davon.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Ergänze. / Kugeln im Beutel: ▢ / Wahrscheinlichkeit für Rot: ▢⁄5 _(Bild: Beutel mit 5 Kugeln: rot, rot, blau, blau, blau)_ Lösung: a = **5**, b = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 6 gleich große Felder. / Die Wahrscheinlichkeit für Rot soll 2⁄3 sein. / Bestimme die Anzahl der roten Felder. _(Bild: Glücksrad mit 6 gleich großen Feldern: weiß, weiß, weiß, weiß, weiß, weiß)_ Lösung: **4**. Typische Fehler: 2 (sach-schritt-vergessen), 3 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 3 blaue Kugeln. / Rot und Blau sollen gleich wahrscheinlich sein. / Bestimme, wie viele rote Kugeln dazukommen müssen. _(Bild: Beutel mit 4 Kugeln: rot, blau, blau, blau)_ Lösung: **2**. Typische Fehler: 3 (sach-frage-verfehlt), 4 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 10 gleich große Felder. / 2 Felder sind rot und 4 Felder sind blau. / Die anderen Felder sind grün. / Ergänze. / Grüne Felder: ▢ / Wahrscheinlichkeit für Grün: ▢⁄10 _(Bild: Glücksrad mit 10 gleich großen Feldern: blau, blau, grün, blau, grün, blau, grün, grün, rot, rot)_ Lösung: a = **4**, b = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 12 Kugeln. / Ihre Farbe ist noch nicht zu sehen. / Die Wahrscheinlichkeit für Blau ist 1⁄4. / Bestimme die Anzahl der blauen Kugeln. _(Bild: Beutel mit 12 Kugeln: ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)_ Lösung: **3**. Typische Fehler: 4 (sach-schritt-vergessen), 9 (sach-frage-verfehlt), 8 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder: 3 rote und 5 blaue. / Rot und Blau sollen gleich wahrscheinlich sein. / Bestimme, wie viele blaue Felder rot gefärbt werden müssen. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, blau, blau, rot, blau, rot, rot, blau)_ Lösung: **1**. Typische Fehler: 2 (sach-schritt-vergessen), 5 (sach-frage-verfehlt), 4 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts rechnest du: Anzahl = Wahrscheinlichkeit · Anzahl aller Ergebnisse. *Beispiel:* 20 Kugeln, P(Rot) = 2⁄5: 2⁄5 · 20 = 8 rote Kugeln. *Lösungsschritt:* Nimm die Wahrscheinlichkeit mit der Anzahl aller Kugeln, Felder oder Lose mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 18 Kugeln. / Es gilt P(Rot) = 5⁄6. / Bestimme die Anzahl der roten Kugeln. Lösung: **15**. Typische Fehler: 5 (sach-schritt-vergessen), 3 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 12 gleich große Felder. / Es gilt P(Rot) = 1⁄2 und P(Blau) = 1⁄6. / Die anderen Felder sind grün. / Bestimme die Anzahl der grünen Felder. Lösung: **4**. Typische Fehler: 6 (sach-schritt-vergessen), 8 (sach-frage-verfehlt), 2 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder: 2 rote, 1 blaues und 1 grünes. / Ein Beutel mit 20 Kugeln soll das Glücksrad ersetzen. / Jede Farbe soll gleich wahrscheinlich bleiben. / Ergänze die Anzahlen der Kugeln. / Rot: ▢ / Blau: ▢ / Grün: ▢ _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, grün, blau, rot)_ Lösung: a = **10**, b = **5**, c = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel sollen 3 Gewinne liegen. / Es soll P(Gewinn) = 1⁄12 gelten. / Bestimme, wie viele Lose insgesamt in der Lostrommel liegen müssen. Lösung: **36**. Typische Fehler: 33 (sach-frage-verfehlt), 12 (sach-schritt-vergessen), 15 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 5 blaue Kugeln. / Es kommt 1 rote Kugel dazu. / Bestimme P(Rot) für den neuen Beutel. / Kürze vollständig. _(Bild: Beutel mit 7 Kugeln: rot, rot, blau, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄7 (sach-schritt-vergessen), 2⁄7 (sach-schritt-vergessen), 3⁄5 (guenstig-durch-unguenstig).
+- `06` AFB III · _Argumentieren_ · In Beutel A sind 1 von 2 Kugeln rot. / In Beutel B sind 4 von 10 Kugeln rot. / Lina sagt: „In Beutel B ist Rot wahrscheinlicher, denn dort liegen mehr rote Kugeln.“ / Beurteile die Aussage. _(Tabelle: Beutel | rote Kugeln | alle Kugeln / A | 1 | 2 / B | 4 | 10)_
+  - ☑ Stimmt nicht. / In Beutel A ist Rot wahrscheinlicher: 1⁄2 − 4⁄10 = 1⁄10.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Rot ist in beiden Beuteln gleich wahrscheinlich.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Winkel = P · 360°. Für einen Beutel mit gleichen Wahrscheinlichkeiten teilst du alle Winkel durch denselben Wert. *Lösungsschritt:* Kürze alle Brüche Winkel⁄360 auf den gleichen Nenner. Die Zähler sind die Anzahlen der Kugeln.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad soll durch einen Beutel mit Kugeln ersetzt werden. / Die Winkel sind: Rot 100°, Blau 80°, Orange 60°, Grün 120°. / Jede Farbe soll gleich wahrscheinlich bleiben. / Bestimme die kleinstmögliche Anzahl der Kugeln. / Kugeln insgesamt: ▢ / Rot: ▢ / Blau: ▢ / Orange: ▢ / Grün: ▢ _(Bild: Glücksrad mit 4 verschieden großen Feldern: rot (100°), blau (80°), orange (60°), grün (120°))_ Lösung: n = **18**, a = **5**, b = **4**, c = **3**, d = **6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes Feld. / Es gilt P(Rot) = 0,35. / Bestimme den Winkel des roten Feldes in Grad. Lösung: **126 °**. Typische Fehler: 35 (prozent-dezimal-stelle), 234 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 8 blaue Kugeln. / Dazu kommen grüne Kugeln. / Danach gilt P(Grün) = 1⁄3. / Bestimme die Anzahl der grünen Kugeln. Lösung: **5**. Typische Fehler: 15 (sach-frage-verfehlt), 2 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat drei Felder. / Das rote Feld hat den Winkel 80° und das blaue Feld den Winkel 160°. / Das dritte Feld ist grün. / Bestimme P(Grün). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 2⁄3 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kreisel hat 8 gleich große Felder. / Jedes Feld ist grau oder weiß. / Es soll P(grau) = 3⁄4 gelten. / Bestimme die Anzahl der weißen Felder. Lösung: **2**. Typische Fehler: 6 (sach-frage-verfehlt), 1 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Mia wirft eine Reißzwecke 200-mal. / Sie landet 124-mal auf dem Kopf und 76-mal auf der Seite. / Mia sagt: „Es gibt zwei Ergebnisse. Also ist P(Kopf) = 1⁄2.“ / Beurteile die Aussage.
+  - ☑ Stimmt nicht. Die beiden Ergebnisse sind nicht gleich wahrscheinlich. Ein Schätzwert ist 124⁄200 = 0,62.
+  - ☐ Stimmt nicht. Bei einer Reißzwecke gibt es keine Wahrscheinlichkeit.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Die Wahrscheinlichkeit ist genau 124⁄76.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle eine Gleichung für die gesuchte Anzahl oder den gesuchten Winkel auf. Alle Wahrscheinlichkeiten ergeben zusammen 1, alle Winkel zusammen 360°.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad soll durch einen Kreisel mit gleich großen Feldern ersetzt werden. / Die Winkel sind: Rot 160°, Blau 40°, Orange 100°, Grün 60°. / Jede Farbe soll gleich wahrscheinlich bleiben. / Bestimme die kleinstmögliche Anzahl der Felder. / Felder insgesamt: ▢ / Rot: ▢ / Blau: ▢ / Orange: ▢ / Grün: ▢ Lösung: n = **18**, a = **8**, b = **2**, c = **5**, d = **3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 2 blaue Kugeln. / Es kommen rote Kugeln dazu. / Danach gilt P(Rot) = 3⁄5. / Bestimme, wie viele rote Kugeln dazukommen. Lösung: **1**. Typische Fehler: 3 (sach-frage-verfehlt), 5 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 400 Lose. / Es gilt P(Gewinn) = 0,2. / Jeder 8. Gewinn ist ein Hauptgewinn. / Bestimme die Anzahl der Hauptgewinne. Lösung: **10**. Typische Fehler: 80 (sach-schritt-vergessen), 50 (sach-schritt-vergessen), 320 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Bestimme die Wahrscheinlichkeit für eine Zahl, die durch 2 oder durch 5 teilbar ist. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄12**. Typische Fehler: 2⁄3 (sach-schritt-vergessen), 5⁄12 (sach-frage-verfehlt), 1⁄2 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes, ein blaues und ein grünes Feld. / Das grüne Feld hat den Winkel 120°. / Rot ist doppelt so wahrscheinlich wie Blau. / Bestimme den Winkel des blauen Feldes in Grad. Lösung: **80 °**. Typische Fehler: 160 (sach-frage-verfehlt), 120 (sach-schritt-vergessen), 240 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Der Kreisel hat 5 gleich große Felder. / Tom sagt: „2 Felder sind grau und 3 Felder sind weiß. Also ist P(grau) = 2⁄3.“ / Beurteile die Aussage. _(Bild: Kreisel mit 5 gleich großen Feldern: Kreis weiß, Kreis grau, Dreieck weiß, Dreieck grau, Quadrat weiß)_
+  - ☐ Stimmt nicht. Richtig ist 1⁄2.
+  - ☐ Stimmt nicht. Richtig ist 3⁄5.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 2⁄5.
+
+## 10.6.2-Z1: Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.
+
+Grundlage, die F übt: Am fertigen Baumdiagramm einen Pfad entlanggehen und in der Tabelle der Augensummen markierte Felder zählen
+
+Baut auf: 10.6.1-L1 (Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.), 9.8.2-P1 (Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.), 9.8.2-P2 (Ich kann die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden mit der Summenregel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei zwei Würfeln zählst du die Felder in der Tabelle. Im Baumdiagramm multiplizierst du die Brüche entlang eines Pfades. *Beispiel:* Augensumme 3: Die Felder 1 + 2 und 2 + 1 passen. 2 von 36 Feldern: 2⁄36 = 1⁄18. *Lösungsschritt:* Zähle die markierten Felder und teile durch 36. Im Baum: Nimm die Brüche am Pfad mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle 36 Augensummen. / Die Felder mit der Augensumme 4 sind markiert. / Bestimme die Wahrscheinlichkeit für die Augensumme 4. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 3 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄12**. Typische Fehler: 1⁄11 (laplace-immer), 1⁄36 (sach-schritt-vergessen), 1⁄9 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Die Felder mit einem Pasch sind markiert. / Ergänze. / Felder in der Tabelle: ▢ / Felder mit Pasch: ▢ _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 6 Felder markiert)_ Lösung: a = **36**, b = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Eine Kugel wird gezogen und wieder zurückgelegt. / Dann wird noch einmal gezogen. / Der Pfad R-R ist markiert. / Bestimme die Wahrscheinlichkeit für zweimal Rot. / Kürze vollständig. _(Bild: Baumdiagramm: R 4⁄6 → [R 4⁄6, B 2⁄6], B 2⁄6 → [R 4⁄6, B 2⁄6], Ergebnisse am Ende, markiert R-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄9**. Typische Fehler: 4⁄3 (pfad-addiert), 2⁄3 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Markiert sind alle Felder mit einer Augensumme größer als 10. / Bestimme die Wahrscheinlichkeit für eine Augensumme größer als 10. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 3 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄12**. Typische Fehler: 11⁄12 (sach-frage-verfehlt), 3⁄11 (laplace-immer), 1⁄4 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 3 gleich große Felder: 1 rotes und 2 blaue. / Es wird zweimal gedreht. / Am Ende jedes Pfades steht seine Wahrscheinlichkeit. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄3, B 2⁄3], B 2⁄3 → [R 1⁄3, B 2⁄3], Ergebnisse am Ende, Werte R-R 1⁄9, R-B 2⁄9, B-R 2⁄9, B-B 4⁄9, markiert R-B, B-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄9**. Typische Fehler: 2⁄9 (sach-schritt-vergessen), 4⁄81 (pfade-multipliziert), 5⁄9 (sach-frage-verfehlt).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Die erste Kugel wird wieder zurückgelegt. / Ergänze die Rechnung für den markierten Pfad. / 2⁄5 · 3⁄5 = ▢⁄25 _(Bild: Baumdiagramm: R 2⁄5 → [R 2⁄5, B 3⁄5], B 3⁄5 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende, markiert R-B)_ Lösung: a = **6**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Entlang eines Pfades multiplizierst du. Summenregel: Gehören mehrere Pfade zum Ereignis, addierst du sie. *Beispiel:* Rot 2⁄5, zweimal drehen: P(RR) = 2⁄5 · 2⁄5 = 4⁄25. *Lösungsschritt:* Schreibe die Pfade des Ereignisses auf. Rechne jeden Pfad mit der Produktregel und addiere dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Beutel mit 6 Kugeln: rot, rot, rot, rot, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄9**. Typische Fehler: 2⁄3 (pfad-addiert), 1⁄3 (sach-schritt-vergessen), 1⁄15 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Bestimme P(Augensumme kleiner als 6). / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄18**. Typische Fehler: 10⁄11 (laplace-immer), 13⁄18 (sach-frage-verfehlt), 11⁄36 (sach-schritt-vergessen), 1⁄4 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 7 gleich große Felder: 3 rote und 4 blaue. / Es wird zweimal gedreht. / Zwei Äste im Baumdiagramm sind leer. / Ergänze sie. / (a) = ▢⁄7 / (b) = ▢⁄7 _(Bild: Baumdiagramm: R (a) → [R 3⁄7, B 4⁄7], B 4⁄7 → [R 3⁄7, B (b)], Ergebnisse am Ende)_ Lösung: a = **3**, b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder: 3 rote und 5 blaue. / Es wird zweimal gedreht. / Bestimme P(RB): erst Rot, dann Blau. / Kürze vollständig. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, rot, rot, blau, blau, blau, blau, rot)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **15⁄64**. Typische Fehler: 1⁄2 (pfad-addiert), 15⁄32 (sach-frage-verfehlt), 15⁄8 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 5⁄7 → [R 5⁄7, B 2⁄7], B 2⁄7 → [R 5⁄7, B 2⁄7], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **20⁄49**. Typische Fehler: 10⁄49 (reihenfolge-ein-ergebnis), 100⁄2401 (pfade-multipliziert), 29⁄49 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Ben sagt: „Es gibt 11 Augensummen, also ist P(Augensumme 6) = 1⁄11.“ / Beurteile die Aussage. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 5⁄36.
+  - ☐ Stimmt nicht. / Richtig ist 1⁄36.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Am Glücksrad mit Winkeln gilt P = Winkel : 360°. Bei zwei Würfeln gibt es 36 gleich wahrscheinliche Ergebnisse, bei zwei Kreiseln Felder mal Felder. *Lösungsschritt:* Schreibe alle Ergebnisse auf, die zum Ereignis gehören. Achte auf beide Reihenfolgen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme P(erst Blau, dann Rot). / Kürze vollständig. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (90°), blau (180°), grün (90°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄8**. Typische Fehler: 1⁄9 (felder-statt-groesse), 3⁄4 (pfad-addiert), 1⁄4 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für einmal Rot und einmal Blau. / Die Reihenfolge ist egal. / Gib das Ergebnis in Prozent an. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (144°), blau (72°), grün (144°))_ Lösung: **16 %**. Typische Fehler: 8 (reihenfolge-ein-ergebnis), 22,2 (felder-statt-groesse), 60 (pfad-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Bestimme P(Augensumme durch 5 teilbar). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄36**. Typische Fehler: 7⁄11 (laplace-immer), 29⁄36 (sach-frage-verfehlt), 1⁄6 (sach-schritt-vergessen), 2⁄9 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für zwei gleiche Symbole. / Kürze vollständig. _(Bild: Kreisel 1 mit 6 gleich großen Feldern: Dreieck weiß, Kreis grau, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß; Kreisel 2 mit 5 gleich großen Feldern: Quadrat weiß, Kreis grau, Dreieck weiß, Kreis weiß, Dreieck grau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **11⁄30**. Typische Fehler: 1⁄3 (laplace-immer), 19⁄30 (sach-frage-verfehlt), 1 (pfad-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für einen Kreis und ein Dreieck. / Kürze vollständig. _(Bild: Kreisel 1 mit 4 gleich großen Feldern: Kreis weiß, Kreis grau, Dreieck weiß, Quadrat grau; Kreisel 2 mit 5 gleich großen Feldern: Dreieck grau, Kreis weiß, Dreieck weiß, Quadrat weiß, Kreis grau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄10**. Typische Fehler: 1⁄5 (reihenfolge-ein-ergebnis), 7⁄10 (sach-frage-verfehlt), 2⁄9 (laplace-immer).
+- `06` AFB III · _Argumentieren_ · Das Glücksrad wird zweimal gedreht. / Gesucht ist die Wahrscheinlichkeit für einmal Rot und einmal Blau. / Sara rechnet: 5⁄12 · 1⁄4 = 5⁄48 / Beurteile die Rechnung. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (150°), blau (90°), grün (120°))_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 25⁄2304.
+  - ☐ Stimmt nicht. Richtig ist 2⁄3.
+  - ☑ Stimmt nicht. Richtig ist 5⁄24.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe, ob die Reihenfolge eine Rolle spielt. Rückwärts: Aus P(zweimal Rot) = p · p bekommst du p mit der Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 1, 4, 5, 8. Einerstreifen: 2, 4, 6, 9. / Auf jedem Streifen wird ein Feld freigerubbelt. / Die beiden Ziffern bilden eine zweistellige Zahl. / Bestimme P(Zahl größer als 45). / Kürze vollständig. _(Bild: Tabelle aller 16 Ergebnisse (zweistellige Zahlen), links 1, 4, 5, 8, oben 2, 4, 6, 9)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄8**. Typische Fehler: 3⁄8 (sach-frage-verfehlt), 9⁄16 (sach-schritt-vergessen), 11⁄16 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes Feld. / Es wird zweimal gedreht. / Es gilt P(zweimal Rot) = 1⁄16. / Bestimme den Winkel des roten Feldes in Grad. Lösung: **90 °**. Typische Fehler: 270 (sach-frage-verfehlt), 45 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (120°), blau (90°), grün (150°))_ Lösung: **65,3 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 34,7 (gegenereignis-falsch), 66,7 (felder-statt-groesse), 3,5 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Mia sagt: „Ein Pasch ist seltener als die Augensumme 7.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Ein Pasch ist häufiger, denn es gibt 6 Zahlen.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Beide haben die Wahrscheinlichkeit 6⁄36 = 1⁄6.
+  - ☐ Stimmt nicht. Beide haben die Wahrscheinlichkeit 1⁄11.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen und ein Glücksrad gedreht. / Das Feld Rot hat den Winkel 135°. / Bestimme die Wahrscheinlichkeit für eine 6 und Rot. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄16**. Typische Fehler: 13⁄24 (pfad-addiert), 1⁄6 (sach-schritt-vergessen), 3⁄8 (sach-schritt-vergessen), 5⁄48 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Gesucht ist die Wahrscheinlichkeit für „eine 3 und eine 4“. / Noah rechnet: 1⁄6 · 1⁄6 = 1⁄36 / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 1⁄12.
+  - ☐ Stimmt nicht. Richtig ist 1⁄6.
+  - ☐ Stimmt nicht. Richtig ist 1⁄3.
+  - ☑ Stimmt nicht. Richtig ist 1⁄18.
+  - ☐ Stimmt.
+
+## 10.6.2-Z2: Ich kann Wahrscheinlichkeiten für „mindestens“ und „höchstens“ über das Gegenereignis berechnen, auch bei drei Stufen.
+
+Grundlage, die F übt: Am fertigen Baumdiagramm den Pfad „keinmal“ finden und von 1 abziehen
+
+Baut auf: 10.6.2-Z1 (Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.), 9.8.3-N2 (Ich kann die Wahrscheinlichkeit für „mindestens einmal“ über das Gegenereignis „keinmal“ berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* „Mindestens einmal“ ist das Gegenteil von „keinmal“. Rechne 1 minus die Wahrscheinlichkeit für keinmal. *Beispiel:* Keinmal Rot hat die Wahrscheinlichkeit 4⁄9. Mindestens einmal Rot: 1 − 4⁄9 = 5⁄9. *Lösungsschritt:* Suche den Pfad für „keinmal“. Ziehe seine Wahrscheinlichkeit von 1 ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 2 rote und 3 blaue. / Es wird zweimal gedreht. / Der Pfad B-B ist markiert. / Bestimme die Wahrscheinlichkeit für mindestens einmal Rot. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 2⁄5, B 3⁄5], B 3⁄5 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende, Werte B-B 9⁄25, markiert B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **16⁄25**. Typische Fehler: 9⁄25 (gegenereignis-falsch), 4⁄5 (mindestens-n-mal-p), 4⁄25 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 1 rotes und 4 blaue. / Es wird zweimal gedreht. / Keinmal Rot heißt: zweimal Blau. / Ergänze. / Zweimal Blau: 4⁄5 · 4⁄5 = ▢⁄25 / Mindestens einmal Rot: ▢⁄25 _(Bild: Baumdiagramm: R 1⁄5 → [R 1⁄5, B 4⁄5], B 4⁄5 → [R 1⁄5, B 4⁄5], Ergebnisse am Ende)_ Lösung: a = **16**, b = **9**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Das Ereignis heißt „mindestens einmal Kopf“. / Kreuze das Gegenereignis an. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_
+  - ☐ zweimal Kopf
+  - ☑ zweimal Zahl
+  - ☐ genau einmal Kopf
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einem Pasch sind markiert. / Bestimme die Wahrscheinlichkeit für „kein Pasch“. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 6 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄6**. Typische Fehler: 1⁄6 (gegenereignis-falsch), 5 (guenstig-durch-unguenstig), 35⁄36 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 2 rote und 3 blaue. / Es wird zweimal gedreht. / Der Pfad R-R ist markiert. / Bestimme die Wahrscheinlichkeit für „nicht zweimal Rot“. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 2⁄5, B 3⁄5], B 3⁄5 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende, Werte R-R 4⁄25, markiert R-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **21⁄25**. Typische Fehler: 4⁄25 (gegenereignis-falsch), 12⁄25 (sach-schritt-vergessen), 9⁄25 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Bestimme die Anzahl der Pfade für „mindestens einmal Kopf“. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_ Lösung: **3**. Typische Fehler: 1 (sach-schritt-vergessen), 2 (sach-schritt-vergessen), 4 (sach-frage-verfehlt).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* P(mindestens einmal) = 1 − P(keinmal). P(höchstens einmal) bei zwei Stufen = 1 − P(zweimal). *Beispiel:* Mindestens eine 6 bei zwei Würfen: 1 − 5⁄6 · 5⁄6 = 11⁄36. *Lösungsschritt:* Schreibe das Gegenereignis in Worten auf. Rechne es mit der Produktregel und ziehe es von 1 ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für mindestens einmal Rot. / Kürze vollständig. _(Bild: Beutel mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄9**. Typische Fehler: 4⁄9 (gegenereignis-falsch), 2⁄3 (mindestens-n-mal-p), 1⁄9 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Bestimme P(mindestens eine 6). / Kürze vollständig. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **11⁄36**. Typische Fehler: 25⁄36 (gegenereignis-falsch), 1⁄3 (mindestens-n-mal-p), 1⁄36 (sach-schritt-vergessen), 5⁄6 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 3 rote und 2 blaue. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für höchstens einmal Rot. / Kürze vollständig. _(Bild: Glücksrad mit 5 gleich großen Feldern: rot, rot, blau, blau, rot)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **16⁄25**. Typische Fehler: 9⁄25 (gegenereignis-falsch), 12⁄25 (sach-schritt-vergessen), 4⁄25 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder mit den Zahlen 1 bis 4. / Es wird zweimal gedreht. / Ergänze die Rechnung. / P(keine 1) = 3⁄4 · 3⁄4 = ▢⁄16 / P(mindestens eine 1) = ▢⁄16 _(Bild: Glücksrad mit 4 gleich großen Feldern: 1, 2, 3, 4)_ Lösung: a = **9**, b = **7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Bestimme P(Augensumme mindestens 3). / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **35⁄36**. Typische Fehler: 1⁄36 (gegenereignis-falsch), 35 (guenstig-durch-unguenstig), 17⁄18 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Würfel wird zweimal geworfen. / Gesucht ist P(mindestens eine 6). / Noah rechnet: 1⁄6 + 1⁄6 = 1⁄3 / Beurteile die Rechnung. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 11⁄36.
+  - ☐ Stimmt nicht. / Richtig ist 25⁄36.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei „mindestens“ und „höchstens“ ist das Gegenereignis oft nur ein Pfad: P(A) = 1 − P(Ā). Bei drei Stufen multiplizierst du drei Brüche. *Lösungsschritt:* Formuliere Ā in Worten. Rechne P(Ā) mit der Produktregel und ziehe das Ergebnis von 1 ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für höchstens ein graues Feld. / Kürze vollständig. _(Bild: Kreisel 1 mit 6 gleich großen Feldern: Dreieck weiß, Kreis grau, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß; Kreisel 2 mit 5 gleich großen Feldern: Quadrat weiß, Kreis grau, Dreieck weiß, Kreis weiß, Dreieck grau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 1⁄5 (gegenereignis-falsch), 1⁄2 (sach-schritt-vergessen), 3⁄10 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Mara trifft jeden Elfmeter mit der Wahrscheinlichkeit 0,5. / Mara schießt dreimal. / Bestimme die Wahrscheinlichkeit für mindestens einen Treffer. / Gib das Ergebnis in Prozent an. Lösung: **87,5 %**. Typische Fehler: 12,5 (gegenereignis-falsch), 50 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme P(nicht zweimal Grün). / Kürze vollständig. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (150°), blau (90°), grün (120°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄9**. Typische Fehler: 1⁄9 (gegenereignis-falsch), 2⁄3 (sach-schritt-vergessen), 4⁄9 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird dreimal geworfen. / Bestimme P(nicht dreimal dasselbe). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄4**. Typische Fehler: 1⁄4 (gegenereignis-falsch), 1⁄8 (sach-schritt-vergessen), 3⁄2 (mindestens-n-mal-p), 1⁄2 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für dreimal Drehen am Glücksrad. / Es gilt P(Rot) = 2⁄5 und P(Blau) = 3⁄5. / Markiere den Pfad für „keinmal Rot“. / Kontrollwert: P(mindestens einmal Rot) = ▢⁄125 Lösung: a = **98**
+- `06` AFB III · _Argumentieren_ · An einem Glücksrad gilt P(Rot) = 1⁄4. / Es wird dreimal gedreht. / Gesucht ist P(mindestens einmal Rot). / Ole rechnet: 3 · 1⁄4 = 3⁄4 / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 37⁄64.
+  - ☐ Stimmt nicht. Richtig ist 27⁄64.
+  - ☐ Stimmt nicht. Richtig ist 1⁄64.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei vielen Stufen rechnest du nur den einen Pfad des Gegenereignisses: P(mindestens einmal) = 1 − P(keinmal). n · p ist keine Wahrscheinlichkeit.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird 5-mal geworfen. / Bestimme die Wahrscheinlichkeit für mindestens eine 6. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **59,8 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 40,2 (gegenereignis-falsch), 83,3 (mindestens-n-mal-p).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Maschine stellt Schrauben her, 4 % davon sind fehlerhaft. / Bei einer Kontrolle werden 8 Schrauben zufällig geprüft. / Bestimme die Wahrscheinlichkeit für mindestens eine fehlerhafte Schraube. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **27,9 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 72,1 (gegenereignis-falsch), 32 (mindestens-n-mal-p).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für mindestens ein graues Feld. / Gib das Ergebnis in Prozent an. _(Bild: Kreisel 1 mit 5 gleich großen Feldern: Kreis weiß, Dreieck grau, Kreis grau, Quadrat weiß, Dreieck weiß; Kreisel 2 mit 4 gleich großen Feldern: Dreieck weiß, Kreis grau, Quadrat grau, Kreis weiß)_ Lösung: **70 %**. Typische Fehler: 30 (gegenereignis-falsch), 20 (sach-schritt-vergessen), 50 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Ein Würfel wird 6-mal geworfen. / Ali sagt: „Dann kommt sicher eine 6, denn 6 · 1⁄6 = 1.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 1⁄6, denn jeder Wurf ist gleich.
+  - ☐ Stimmt nicht. Richtig ist rund 33,5 %.
+  - ☑ Stimmt nicht. Mit dem Gegenereignis „keine 6“ ergeben sich rund 66,5 %.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird dreimal gedreht. / Bestimme P(mindestens einmal Rot). / Kürze vollständig. _(Bild: Glücksrad mit 2 verschieden großen Feldern: rot (72°), blau (288°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **61⁄125**. Typische Fehler: 64⁄125 (gegenereignis-falsch), 3⁄5 (mindestens-n-mal-p), 1⁄125 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Zeichne ein verkürztes Baumdiagramm für vier Lose. / Jedes Los gewinnt mit der Wahrscheinlichkeit 1⁄4. / Begründe im Heft, warum ein einziger Pfad genügt. / Kontrollwert: P(mindestens ein Gewinn) = ▢⁄256 Lösung: a = **175**
+
+## 10.6.3-O1: Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen mit dem Baumdiagramm berechnen.
+
+Grundlage, die F übt: Am Bild erkennen, dass nach dem ersten Zug eine Kugel fehlt, und am fertigen Baumdiagramm einen Pfad ausrechnen
+
+Baut auf: 10.6.2-Z1 (Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.), 9.8.2-P1 (Ich kann mehrstufige Zufallsexperimente im Baumdiagramm darstellen und die Wahrscheinlichkeit eines Pfades mit der Produktregel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ohne Zurücklegen fehlt beim zweiten Zug eine Kugel. Im Baumdiagramm stehen deshalb auf der zweiten Stufe andere Brüche. *Beispiel:* 5 rote und 2 blaue Kugeln: zuerst Rot 5⁄7, danach Rot 4⁄6. Zweimal Rot: 5⁄7 · 4⁄6 = 20⁄42 = 10⁄21. *Lösungsschritt:* Lies die Brüche am Pfad ab. Nimm sie mal und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Der Pfad R-R ist markiert. / Bestimme die Wahrscheinlichkeit für zweimal Rot. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄5 → [R 2⁄4, B 2⁄4], B 2⁄5 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende, markiert R-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄10**. Typische Fehler: 9⁄25 (ohne-zuruecklegen-gleich), 5⁄9 (pfad-addiert), 3⁄5 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Eine rote Kugel wird gezogen und nicht zurückgelegt. / Ergänze. / Kugeln im Beutel danach: ▢ / Rote Kugeln danach: ▢ _(Bild: Beutel mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_ Lösung: a = **5**, b = **1**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ein Ast im Baumdiagramm ist leer. / Ergänze ihn. / (a) = ▢⁄6 _(Bild: Baumdiagramm: R 4⁄7 → [R (a), B 3⁄6], B 3⁄7 → [R 4⁄6, B 2⁄6], Ergebnisse am Ende)_ Lösung: a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die Rechnung für den markierten Pfad. / 3⁄5 · 2⁄4 = ▢⁄20 _(Bild: Baumdiagramm: R 3⁄5 → [R 2⁄4, B 2⁄4], B 2⁄5 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende, markiert R-B)_ Lösung: a = **6**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Am Ende jedes Pfades steht seine Wahrscheinlichkeit. / Bestimme die Wahrscheinlichkeit für zwei gleiche Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 4⁄6 → [R 3⁄5, B 2⁄5], B 2⁄6 → [R 4⁄5, B 1⁄5], Ergebnisse am Ende, Werte R-R 12⁄30, R-B 8⁄30, B-R 8⁄30, B-B 2⁄30, markiert R-R, B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 2⁄5 (sach-schritt-vergessen), 8⁄15 (sach-frage-verfehlt), 2⁄75 (pfade-multipliziert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Kreuze die passende Rechnung für zweimal Blau an. _(Bild: Beutel mit 8 Kugeln: rot, rot, blau, blau, blau, blau, blau, blau)_
+  - ☐ 6⁄8 · 6⁄8
+  - ☑ 6⁄8 · 5⁄7
+  - ☐ 6⁄8 · 5⁄8
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ohne Zurücklegen wird nach jedem Zug der Nenner um 1 kleiner. Der Zähler der gezogenen Farbe wird auch um 1 kleiner. *Beispiel:* 4 rote, 3 blaue: P(RR) = 4⁄7 · 3⁄6 = 12⁄42 = 2⁄7. *Lösungsschritt:* Schreibe auf, welche Kugeln nach dem ersten Zug noch im Beutel liegen. Rechne dann mit der Produktregel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Beutel mit 8 Kugeln: rot, rot, rot, blau, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄14**. Typische Fehler: 25⁄64 (ohne-zuruecklegen-gleich), 5⁄16 (ohne-zuruecklegen-nur-zaehler), 5⁄8 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Zwei Äste im Baumdiagramm sind leer. / Ergänze sie. / (a) = ▢⁄6 / (b) = ▢⁄6 _(Bild: Baumdiagramm: R 3⁄7 → [R (a), B 4⁄6], B 4⁄7 → [R 3⁄6, B (b)], Ergebnisse am Ende)_ Lösung: a = **2**, b = **3**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄10 (reihenfolge-ein-ergebnis), 12⁄25 (ohne-zuruecklegen-gleich), 2⁄5 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 4 Gewinne und 5 Nieten. / Zwei Lose werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(zwei Gewinne). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 16⁄81 (ohne-zuruecklegen-gleich), 4⁄27 (ohne-zuruecklegen-nur-zaehler), 4⁄9 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die Rechnung für zwei verschiedene Farben. / P(RB) = 2⁄5 · 3⁄4 = ▢⁄20 / P(BR) = 3⁄5 · 2⁄4 = ▢⁄20 / Zusammen: ▢⁄20 _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende)_ Lösung: a = **6**, b = **6**, c = **12**
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Paul rechnet: P(RR) = 3⁄5 · 3⁄5 = 9⁄25 / Beurteile die Rechnung. _(Bild: Beutel mit 5 Kugeln: rot, rot, rot, blau, blau)_
+  - ☐ Stimmt nicht. / Richtig ist 6⁄25.
+  - ☑ Stimmt nicht. / Richtig ist 3⁄10.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ohne Zurücklegen ändern sich Zähler und Nenner nach jedem Zug. Bei drei Farben und bei drei Zügen hilft ein Baumdiagramm mit allen Pfaden des Ereignisses. *Lösungsschritt:* Schreibe für jeden Pfad des Ereignisses die Brüche auf. Multipliziere entlang des Pfades und addiere die Pfade.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote, 3 blaue und 3 grüne Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(RR). / Kürze vollständig. _(Bild: Beutel mit 8 Kugeln: rot, rot, blau, blau, blau, grün, grün, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄28**. Typische Fehler: 1⁄16 (ohne-zuruecklegen-gleich), 1⁄32 (ohne-zuruecklegen-nur-zaehler), 1⁄4 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote, 3 blaue und 3 grüne Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei Kugeln mit der gleichen Farbe. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **26,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 34 (ohne-zuruecklegen-gleich), 13,3 (sach-schritt-vergessen), 73,3 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Tisch liegen 10 verdeckte Karten: 3 Asse, 2 Könige und 5 Damen. / Zwei Karten werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(erst ein Ass, dann eine Dame). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 3⁄20 (ohne-zuruecklegen-gleich), 1⁄3 (sach-frage-verfehlt), 77⁄90 (pfad-addiert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 3 blaue Kugeln. / Drei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(RRR). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄28**. Typische Fehler: 125⁄512 (ohne-zuruecklegen-gleich), 5⁄14 (sach-schritt-vergessen), 15⁄128 (ohne-zuruecklegen-nur-zaehler).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für zwei Züge ohne Zurücklegen. / Im Beutel liegen 2 rote und 3 blaue Kugeln. / Schreibe an jeden Ast seine Wahrscheinlichkeit. / Kontrollwert: P(zwei gleiche Farben) = ▢⁄20 Lösung: a = **8**
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 3 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Jonas rechnet: P(BB) = 6⁄9 · 5⁄9 = 30⁄81 / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 2⁄3.
+  - ☑ Stimmt nicht. Richtig ist 5⁄12.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 4⁄9.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe bei jedem Zug, was noch da ist. Bei „mindestens eine“ rechnest du über das Gegenereignis „keine“. Bei mehreren Reihenfolgen addierst du alle Pfade.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Tüte sind 6 grüne, 5 gelbe, 4 rote und 3 weiße Gummibärchen. / Zwei Gummibärchen werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei gelbe Gummibärchen. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **10⁄153**. Typische Fehler: 25⁄324 (ohne-zuruecklegen-gleich), 5⁄81 (ohne-zuruecklegen-nur-zaehler), 5⁄18 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 4 Gewinne und 11 Nieten. / Drei Lose werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für drei Nieten. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **36,3 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 39,4 (ohne-zuruecklegen-gleich), 52,4 (sach-schritt-vergessen), 63,7 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote, 3 blaue und 2 grüne Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(mindestens eine rote Kugel). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄14**. Typische Fehler: 5⁄14 (gegenereignis-falsch), 39⁄64 (ohne-zuruecklegen-gleich), 3⁄28 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · In einem Beutel liegen 2 rote und 5 blaue Kugeln. / Drei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Noah sagt: „Dreimal Rot hat die Wahrscheinlichkeit 2⁄7 · 2⁄7 · 2⁄7.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig ist 2⁄7 · 1⁄6.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 2⁄7 · 1⁄7 · 1⁄7.
+  - ☑ Stimmt nicht. Nach zwei roten Kugeln ist keine rote Kugel mehr da: Die Wahrscheinlichkeit ist 0.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote, 3 blaue und 1 grüne Kugeln. / Drei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für drei verschiedene Farben. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄10**. Typische Fehler: 1⁄20 (reihenfolge-ein-ergebnis), 1⁄6 (ohne-zuruecklegen-gleich), 7⁄10 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für drei Züge ohne Zurücklegen. / In einer Schale liegen 2 rote und 2 blaue Gummibärchen. / Markiere alle Pfade mit genau zwei roten Gummibärchen. / Kontrollwert: P(genau zwei rote) = ▢⁄24 Lösung: a = **12**
+
+## 10.6.3-O2: Ich kann gleichzeitiges Ziehen als Ziehen ohne Zurücklegen berechnen, Ziehen mit und ohne Zurücklegen vergleichen und rückwärts schließen.
+
+Grundlage, die F übt: Am fertigen Baumdiagramm erkennen, ob mit oder ohne Zurücklegen gezogen wird, und zwei Pfade addieren
+
+Baut auf: 10.6.3-O1 (Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen mit dem Baumdiagramm berechnen.), 9.8.2-P2 (Ich kann die Wahrscheinlichkeit eines Ereignisses aus mehreren Pfaden mit der Summenregel berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Zurücklegen bleiben die Brüche auf beiden Stufen gleich. Ohne Zurücklegen wird der Nenner auf der zweiten Stufe kleiner. *Beispiel:* Eine rote und eine blaue Kugel: Die Pfade R-B und B-R gehören dazu. 3⁄10 + 3⁄10 = 6⁄10 = 3⁄5. *Lösungsschritt:* Suche alle Pfade des Ereignisses. Addiere ihre Wahrscheinlichkeiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Ida zieht eine Kugel und legt sie auf den Tisch. / Dann zieht Ida noch eine Kugel. / Kreuze an, wie gezogen wird. _(Bild: Beutel mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_
+  - ☐ mit Zurücklegen
+  - ☑ ohne Zurücklegen
+  - ☐ einmal mit und einmal ohne Zurücklegen
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Die Pfade für „eine rote und eine blaue Kugel“ sind markiert. / Bestimme die Wahrscheinlichkeit für eine rote und eine blaue Kugel. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄6 → [R 1⁄5, B 4⁄5], B 4⁄6 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende, Werte R-B 8⁄30, B-R 8⁄30, markiert R-B, B-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄15**. Typische Fehler: 4⁄15 (gleichzeitig-ein-pfad), 7⁄15 (sach-frage-verfehlt), 16⁄225 (pfade-multipliziert).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die Wahrscheinlichkeiten der beiden Pfade. / Erst Rot, dann Blau: ▢⁄20 / Erst Blau, dann Rot: ▢⁄20 _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende)_ Lösung: a = **6**, b = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Kreuze an, zu welchem Ziehen das Baumdiagramm passt. _(Bild: Baumdiagramm: R 3⁄5 → [R 3⁄5, B 2⁄5], B 2⁄5 → [R 3⁄5, B 2⁄5], Ergebnisse am Ende)_
+  - ☐ Ziehen ohne Zurücklegen
+  - ☐ Das Baumdiagramm passt zu beiden.
+  - ☑ Ziehen mit Zurücklegen
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄5 → [R 2⁄4, B 2⁄4], B 2⁄5 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄10 (gleichzeitig-ein-pfad), 2⁄5 (sach-frage-verfehlt), 12⁄25 (ohne-zuruecklegen-gleich).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Anzahl der Pfade im Baumdiagramm. _(Bild: Baumdiagramm: R 1⁄3 → [B 2⁄2], B 2⁄3 → [R 1⁄2, B 1⁄2], Ergebnisse am Ende)_ Lösung: **3**. Typische Fehler: 4 (ohne-zuruecklegen-gleich), 2 (sach-schritt-vergessen).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu „eine rote und eine blaue Kugel“ gehören zwei Pfade: erst Rot oder erst Blau. Mit Zurücklegen bleibt der Nenner gleich, ohne wird er kleiner. *Beispiel:* 3 rote, 2 blaue, ohne Zurücklegen: P(RB) + P(BR) = 6⁄20 + 6⁄20 = 3⁄5. *Lösungsschritt:* Schreibe beide Pfade auf. Rechne jeden mit der Produktregel und addiere.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(eine rote und eine blaue Kugel). / Kürze vollständig. _(Bild: Beutel mit 7 Kugeln: rot, rot, rot, rot, rot, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **10⁄21**. Typische Fehler: 5⁄21 (gleichzeitig-ein-pfad), 20⁄49 (ohne-zuruecklegen-gleich), 11⁄21 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(zwei gleiche Farben). / Kürze vollständig. _(Bild: Baumdiagramm: R 5⁄8 → [R 4⁄7, B 3⁄7], B 3⁄8 → [R 5⁄7, B 2⁄7], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **13⁄28**. Typische Fehler: 5⁄14 (sach-schritt-vergessen), 17⁄32 (ohne-zuruecklegen-gleich), 15⁄28 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Vergleiche die Wahrscheinlichkeit für zweimal Rot. / Mit Zurücklegen: ▢⁄49 / Ohne Zurücklegen: ▢⁄42 _(Bild: Beutel mit 7 Kugeln: rot, rot, rot, rot, rot, blau, blau)_ Lösung: a = **25**, b = **20**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 3 Gewinne und 6 Nieten. / Zwei Lose werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(genau ein Gewinn). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 1⁄4 (gleichzeitig-ein-pfad), 4⁄9 (ohne-zuruecklegen-gleich), 1⁄12 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 7 Kugeln. / Die erste gezogene Kugel ist rot und wird nicht zurückgelegt. / Danach ist die Wahrscheinlichkeit für Rot 4⁄6. / Bestimme die Anzahl der roten Kugeln am Anfang. _(Bild: Beutel mit 7 Kugeln: ?, ?, ?, ?, ?, ?, ?)_ Lösung: **5**. Typische Fehler: 4 (sach-schritt-vergessen), 6 (sach-frage-verfehlt), 2 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Gesucht ist P(eine rote und eine blaue Kugel). / Sara rechnet: 4⁄6 · 2⁄5 = 4⁄15 / Beurteile die Rechnung. _(Bild: Baumdiagramm: R 4⁄6 → [R 3⁄5, B 2⁄5], B 2⁄6 → [R 4⁄5, B 1⁄5], Ergebnisse am Ende)_
+  - ☐ Stimmt nicht. / Richtig ist 4⁄9.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 8⁄15.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleichzeitig ziehen rechnest du wie nacheinander ohne Zurücklegen. Bei zwei verschiedenen Farben oder Karten gibt es zwei Reihenfolgen. *Lösungsschritt:* Stelle dir vor, die Kugeln werden nacheinander gezogen. Schreibe alle Reihenfolgen auf und addiere ihre Wahrscheinlichkeiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 8 rote und 2 blaue Kugeln. / Zwei Kugeln werden gleichzeitig gezogen. / Bestimme die Wahrscheinlichkeit für zwei blaue Kugeln. / Kürze vollständig. _(Bild: Beutel mit 10 Kugeln: rot, rot, rot, rot, rot, rot, rot, rot, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄45**. Typische Fehler: 1⁄25 (ohne-zuruecklegen-gleich), 1⁄5 (sach-schritt-vergessen), 1⁄50 (ohne-zuruecklegen-nur-zaehler).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 9 rote, 6 blaue und 5 grüne Kugeln. / Zwei Kugeln werden gleichzeitig gezogen. / Bestimme P(eine Kugel ist rot und eine ist grün). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄38**. Typische Fehler: 9⁄76 (gleichzeitig-ein-pfad), 9⁄40 (ohne-zuruecklegen-gleich), 7⁄10 (pfad-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Tisch liegen 8 verdeckte Karten: 2 Asse, 4 Könige und 2 Damen. / Zwei Karten werden gleichzeitig gezogen. / Bestimme die Wahrscheinlichkeit für ein Ass und einen König. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **28,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 14,3 (gleichzeitig-ein-pfad), 25 (ohne-zuruecklegen-gleich).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Tisch liegen 8 verdeckte Karten: 2 Asse, 4 Könige und 2 Damen. / Zwei Karten werden gleichzeitig gezogen. / Bestimme P(zwei Damen). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄28**. Typische Fehler: 1⁄16 (ohne-zuruecklegen-gleich), 1⁄4 (sach-schritt-vergessen), 1⁄32 (ohne-zuruecklegen-nur-zaehler).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Tüte sind 6 grüne, 5 gelbe, 4 rote und 3 weiße Gummibärchen. / Lena isst zuerst 3 grüne Gummibärchen. / Danach nimmt Lena zwei Gummibärchen gleichzeitig aus der Tüte. / Bestimme die Wahrscheinlichkeit für zwei grüne Gummibärchen. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄35**. Typische Fehler: 5⁄51 (sach-schritt-vergessen), 1⁄25 (ohne-zuruecklegen-gleich), 1⁄5 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Unter 6 verdeckten Karten sind einige Damen. / Zwei Karten werden gleichzeitig gezogen. / Es gilt P(zwei Damen) = 1⁄15. / Bestimme die Anzahl der Damen. Lösung: **2**. Typische Fehler: 1 (sach-schritt-vergessen), 3 (sach-schritt-vergessen), 15 (sach-frage-verfehlt), 4 (sach-frage-verfehlt).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: Setze für die gesuchte Anzahl x ein und probiere, bis das Produkt der Brüche passt. Vergleiche mit und ohne Zurücklegen an den Nennern.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 10 Kugeln, 4 davon sind rot. / Zwei Kugeln werden nacheinander gezogen. / Es gilt P(zweimal Rot) = 2⁄15. / Prüfe, ob mit oder ohne Zurücklegen gezogen wird.
+  - ☐ Mit Zurücklegen, denn die Brüche bleiben gleich.
+  - ☐ Das lässt sich mit diesen Angaben nicht prüfen.
+  - ☐ Beides passt, denn die Wahrscheinlichkeit ist dieselbe.
+  - ☑ Ohne Zurücklegen, denn 4⁄10 · 3⁄9 = 2⁄15.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 11 Kugeln, einige davon sind rot. / Zwei Kugeln werden gleichzeitig gezogen. / Es gilt P(zwei rote Kugeln) = 2⁄11. / Bestimme die Anzahl der roten Kugeln. Lösung: **5**. Typische Fehler: 4 (sach-schritt-vergessen), 6 (sach-schritt-vergessen), 11 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden gezogen: einmal mit und einmal ohne Zurücklegen. / Bestimme, um wie viel P(zweimal Rot) mit Zurücklegen größer ist. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄50**. Typische Fehler: 9⁄25 (sach-schritt-vergessen), 3⁄10 (sach-schritt-vergessen), 1⁄5 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren_ · Unter 4 verdeckten Karten ist ein Joker. / Vier Kinder ziehen nacheinander je eine Karte ohne Zurücklegen. / Ida sagt: „Wer zuerst zieht, hat die größte Chance auf den Joker.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Das zweite Kind hat die Wahrscheinlichkeit 1⁄3.
+  - ☐ Stimmt nicht. Wer zuletzt zieht, hat die größte Chance.
+  - ☑ Stimmt nicht. Jedes Kind hat die Wahrscheinlichkeit 1⁄4, das zweite zum Beispiel 3⁄4 · 1⁄3 = 1⁄4.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Tisch liegen 5 Herzkarten und 5 Pikkarten verdeckt. / Drei Karten werden gleichzeitig gezogen. / Bestimme die Wahrscheinlichkeit für genau zwei Herzkarten. / Gib das Ergebnis in Prozent an. / Runde auf eine Stelle nach dem Komma. Lösung: **41,7 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 13,9 (gleichzeitig-ein-pfad), 37,5 (ohne-zuruecklegen-gleich), 22,2 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen rote und blaue Kugeln. / Zwei Kugeln werden gezogen. / Kreuze alle richtigen Aussagen an.
+  - ☑ Gleichzeitig ziehen rechnet man wie nacheinander ohne Zurücklegen.
+  - ☐ Beim gleichzeitigen Ziehen kann dieselbe Kugel zweimal gezogen werden.
+  - ☑ Zu „eine rote und eine blaue Kugel“ gehören zwei Pfade.
+  - ☑ Zweimal Rot ist mit Zurücklegen wahrscheinlicher als ohne Zurücklegen.
+
+## 10.6.4-W1: Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.
+
+Grundlage, die F übt: Am Glücksrad mit gleich großen Feldern die Punkte aller Felder addieren und durch die Anzahl der Felder teilen
+
+Baut auf: 10.6.2-Z1 (Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.), 7.8.3-N2 (Ich kann beurteilen, ob ein Spiel fair ist, und eine Regel fair machen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Durchschnitt pro Spiel: Nimm jede Punktzahl mit ihrer Wahrscheinlichkeit mal. Addiere dann. *Beispiel:* 4 gleich große Felder mit 0, 2, 4 und 6 Punkten: 1⁄4 · 0 + 1⁄4 · 2 + 1⁄4 · 4 + 1⁄4 · 6 = 3 Punkte. *Lösungsschritt:* Schreibe zu jeder Punktzahl ihre Wahrscheinlichkeit. Nimm mal und addiere.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder. / Auf den Feldern stehen die Punkte 2, 4, 8 und 2. / Bestimme, wie viele Punkte es im Durchschnitt pro Dreh gibt. _(Bild: Glücksrad mit 4 gleich großen Feldern: 2, 4, 8, 2)_ Lösung: **4 Punkte**. Typische Fehler: 16 (erw-ohne-wahrscheinlichkeit), 8 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 1 rotes und 4 blaue. / Rot bringt 10 Punkte und Blau bringt 5 Punkte. / Ergänze die Rechnung für den Durchschnitt pro Dreh. / 1⁄5 · 10 + 4⁄5 · 5 = ▢ _(Bild: Glücksrad mit 5 gleich großen Feldern: blau, blau, blau, rot, blau)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Bei einer 6 gibt es 6 Punkte. / Bei den anderen Zahlen gibt es keine Punkte. / Bestimme, wie viele Punkte es im Durchschnitt pro Wurf gibt. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: **1 Punkt**. Typische Fehler: 6 (erw-ohne-wahrscheinlichkeit), 3 (erw-ohne-wahrscheinlichkeit).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Eine Kugel wird gezogen. / Rot bringt 10 Punkte und Blau bringt 5 Punkte. / Bestimme, wie viele Punkte es im Durchschnitt pro Zug gibt. _(Bild: Beutel mit 5 Kugeln: rot, rot, rot, blau, blau)_ Lösung: **8 Punkte**. Typische Fehler: 15 (erw-ohne-wahrscheinlichkeit), 7,5 (erw-ohne-wahrscheinlichkeit), 6 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 10 gleich große Felder. / Die Tabelle zeigt die Punkte. / Bestimme, wie viele Punkte es im Durchschnitt pro Dreh gibt. _(Tabelle: Farbe | Felder | Punkte / rot | 1 | 30 / blau | 2 | 10 / grün | 7 | 0)_ Lösung: **5 Punkte**. Typische Fehler: 40 (erw-ohne-wahrscheinlichkeit), 13,33 (erw-ohne-wahrscheinlichkeit), 3 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 1 rotes und 4 blaue. / Rot bringt 10 Punkte und Blau bringt 5 Punkte. / Kreuze die Rechnung für den Durchschnitt pro Dreh an. _(Bild: Glücksrad mit 5 gleich großen Feldern: rot, blau, blau, blau, blau)_
+  - ☐ 10 + 5
+  - ☐ (10 + 5) : 2
+  - ☑ 1⁄5 · 10 + 4⁄5 · 5
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erwartungswert = Wahrscheinlichkeit mal Auszahlung, für alle Ereignisse addiert, minus Einsatz. Ist er negativ, verliert der Spieler auf lange Sicht. *Beispiel:* P(Rot) = 1⁄4, Auszahlung 6 €, Einsatz 2 €: 1⁄4 · 6 − 2 = −0,50 €. *Lösungsschritt:* Rechne zuerst die Auszahlung im Durchschnitt. Ziehe dann den Einsatz ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 8 gleich große Felder: 4 rote und 4 blaue. / Der Einsatz beträgt 2 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, rot, blau, rot, rot, blau, blau, rot)_ _(Tabelle: Ereignis | Auszahlung / Rot | 5 € / Blau | 0 €)_ Lösung: **0,50 €**. Typische Fehler: 2,50 (erw-ohne-einsatz), 3 (erw-ohne-wahrscheinlichkeit), −0,50 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Für die Klassenkasse gibt es beim Schulfest eine Tombola. / Es gibt 200 Lose. / Ein Los kostet 1 €. / Bestimme den Erwartungswert für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 10 | 10 € / Trostpreis | 40 | 2 €)_ Lösung: **−0,10 €**. Typische Fehler: 0,90 (erw-ohne-einsatz), 5 (erw-ohne-wahrscheinlichkeit), 0,10 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Schulfest wird an einem Stand um Spielgeld gewürfelt. / Bei einer 6 beträgt die Auszahlung 3 €, bei einer 5 beträgt sie 1,50 €. / Der Einsatz beträgt 1 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: **−0,25 €**. Typische Fehler: 0,75 (erw-ohne-einsatz), 1,25 (erw-ohne-wahrscheinlichkeit), −0,50 (sach-schritt-vergessen), 0,25 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest hat die Klasse 10b einen Stand mit einem Glücksrad. / Das Glücksrad hat 5 gleich große Felder: 1 rotes und 4 blaue. / Bei Rot beträgt die Auszahlung 6 €. / Der Einsatz beträgt 1 €. / Ergänze. / Auszahlung im Durchschnitt: 1⁄5 · 6 € = ▢ € / Erwartungswert: ▢ € _(Bild: Glücksrad mit 5 gleich großen Feldern: blau, blau, rot, blau, blau)_ Lösung: a = **1,20**, b = **0,20**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Erwartungswert eines Spiels auf dem Schulfest ist −0,50 €. / Kreuze an, was das für den Spieler bedeutet.
+  - ☐ Auf lange Sicht gewinnt der Spieler im Durchschnitt 0,50 € pro Spiel.
+  - ☑ Auf lange Sicht verliert der Spieler im Durchschnitt 0,50 € pro Spiel.
+  - ☐ Der Spieler verliert bei jedem Spiel genau 0,50 €.
+- `06` AFB III · _Argumentieren_ · Beim Sommerfest der Schule gibt es einen Stand mit einem Glücksrad. / Das Glücksrad hat 8 gleich große Felder: 3 rote und 5 blaue. / Bei Rot beträgt die Auszahlung 8 €. / Der Einsatz beträgt 2 €. / Ole rechnet für den Erwartungswert: 3⁄8 · 8 € = 3 € / Beurteile die Rechnung. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, rot, blau, blau, blau, rot, rot, blau)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 1 €.
+  - ☐ Stimmt nicht. / Richtig ist 6 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz. Was der Spieler im Durchschnitt verliert, bleibt dem Veranstalter. *Lösungsschritt:* Lege eine Tabelle an: Ereignis, Wahrscheinlichkeit, Auszahlung. Multipliziere in jeder Zeile, addiere und ziehe den Einsatz ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 500 Lose, die anderen Lose sind Nieten. / Ein Los kostet 2 €. / Bestimme den Erwartungswert für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 40 € / Gutschein | 45 | 10 € / Trostpreis | 100 | 2 €)_ Lösung: **−0,30 €**. Typische Fehler: 1,70 (erw-ohne-einsatz), 0,30 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest wird mit zwei Würfeln um Spielgeld gewürfelt. / Der Einsatz beträgt 1,50 €. / Bestimme den Erwartungswert für den Spieler. _(Tabelle: Ereignis | Auszahlung / Augensumme 12 | 18 € / Augensumme 7 | 3 €)_ Lösung: **−0,50 €**. Typische Fehler: 1 (erw-ohne-einsatz), 9 (erw-ohne-wahrscheinlichkeit), 0,50 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 250 Lose, ein Los kostet 2 €. / Bestimme, wie viel Euro dem Veranstalter im Durchschnitt pro Los bleiben. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 30 € / Gutschein | 20 | 5 € / Trostpreis | 75 | 2 €)_ Lösung: **0,40 €**. Typische Fehler: 1,60 (erw-ohne-einsatz), −0,40 (sach-frage-verfehlt), 2 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest hat die Klasse 10b einen Stand mit einem Glücksrad. / Die Winkel sind: Rot 90°, Blau 120°, Grün 150°. / Der Einsatz beträgt 1 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (90°), blau (120°), grün (150°))_ _(Tabelle: Ereignis | Auszahlung / Rot | 4 € / Blau | 1,50 € / Grün | 0 €)_ Lösung: **0,50 €**. Typische Fehler: 1,50 (erw-ohne-einsatz), −0,50 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Lege eine Tabelle mit Ereignis, Wahrscheinlichkeit und Auszahlung an. / Die Klasse plant ein Spiel für das Schulfest. / In einem Beutel liegen 2 rote, 3 blaue und 5 weiße Kugeln, eine Kugel wird gezogen. / Auszahlung bei Rot: 5 €. Auszahlung bei Blau: 2 €. Einsatz: 2 €. / Kontrollwert: Der Erwartungswert ist ▢ €. Lösung: a = **−0,40**
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Der Spieler zieht zwei Kugeln nacheinander ohne Zurücklegen. / Bei zwei roten Kugeln beträgt die Auszahlung 6 € Spielgeld. / Der Einsatz beträgt 1 €. / Beurteile, ob sich das Spiel für den Spieler auf lange Sicht lohnt. _(Bild: Beutel mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_
+  - ☑ Nein. Der Erwartungswert ist −0,60 €: Auf lange Sicht verliert der Spieler.
+  - ☐ Ja. Der Erwartungswert ist 0,40 €: Auf lange Sicht gewinnt der Spieler.
+  - ☐ Ja. Der Erwartungswert ist 0,60 €: Auf lange Sicht gewinnt der Spieler.
+  - ☐ Das lässt sich nicht sagen, denn jedes Spiel ist Zufall.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Wahrscheinlichkeit jedes Ereignisses im Gewinnplan. In der Prüfung heißt die Auszahlung oft „Gewinn“: Der Einsatz wird trotzdem abgezogen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 1, 4, 5, 8. Einerstreifen: 2, 4, 6, 9. / Auf jedem Streifen wird ein Feld freigerubbelt. / Die beiden Ziffern bilden eine zweistellige Zahl. / Ein Los kostet 1 €. / Bestimme den Erwartungswert für ein Los. _(Bild: Tabelle aller 16 Ergebnisse (zweistellige Zahlen), links 1, 4, 5, 8, oben 2, 4, 6, 9)_ _(Tabelle: Ereignis | Gewinn / Zahl größer als 50 | 2 € / Zahl 44 | 4 €)_ Lösung: **0,25 €**. Typische Fehler: 1,25 (erw-ohne-einsatz), 2 (erw-ohne-wahrscheinlichkeit), −0,25 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest werden drei Münzen geworfen. / Der Einsatz beträgt 1 € Spielgeld. / Bestimme den Erwartungswert für den Spieler. _(Tabelle: Ereignis | Gewinn / dreimal Kopf | 4 € / genau zweimal Kopf | 2 €)_ Lösung: **0,25 €**. Typische Fehler: 1,25 (erw-ohne-einsatz), 2 (erw-ohne-wahrscheinlichkeit), −0,25 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Beim Sommerfest der Schule gibt es einen Stand mit einem Glücksrad. / Das Glücksrad hat 4 gleich große Felder: 2 rote und 2 blaue. / Bei Rot beträgt die Auszahlung 2 €. / Der Einsatz beträgt 1,50 €. / An einem Tag wird 400-mal gedreht. / Bestimme, wie viel Euro der Klasse an diesem Tag im Durchschnitt bleiben. Lösung: **200 €**. Typische Fehler: 0,50 (sach-schritt-vergessen), 400 (erw-ohne-einsatz), 600 (sach-schritt-vergessen).
+- `04` AFB III · _Argumentieren_ · Ein Glücksrad auf dem Schulfest hat 10 gleich große Felder. / 1 Feld bringt 12 €, 4 Felder bringen 3 €, die anderen bringen 0 €. / Der Einsatz beträgt 3 €. / Ida sagt: „Im Durchschnitt gibt es (12 € + 3 € + 0 €) : 3. Der Erwartungswert ist also 2 €.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 2,40 €.
+  - ☑ Stimmt nicht. Richtig ist −0,60 €.
+  - ☐ Stimmt nicht. Richtig ist 0,60 €.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest werden zwei Kreisel gedreht. / Bei zwei gleichen Symbolen beträgt der Gewinn 3 €. / Der Einsatz beträgt 1 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Kreisel 1 mit 4 gleich großen Feldern: Kreis weiß, Kreis grau, Dreieck weiß, Quadrat grau; Kreisel 2 mit 5 gleich großen Feldern: Dreieck grau, Kreis weiß, Dreieck weiß, Quadrat weiß, Kreis grau)_ Lösung: **0,05 €**. Typische Fehler: 1,05 (erw-ohne-einsatz), 0,50 (erw-ohne-wahrscheinlichkeit), −0,05 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für zwei Kugeln und lege einen Gewinnplan mit Wahrscheinlichkeiten an. / Die Klasse plant ein Spiel für das Schulfest. / In einem Beutel liegen 3 rote und 3 blaue Kugeln, zwei werden gleichzeitig gezogen. / Gewinn bei zwei roten Kugeln: 4 €. Gewinn bei zwei blauen Kugeln: 4 €. Einsatz: 1,50 €. / Begründe im Heft, ob sich das Spiel für den Spieler lohnt. / Kontrollwert: Der Erwartungswert ist ▢ €. Lösung: a = **0,10**
+
+## 10.6.4-W2: Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird.
+
+Grundlage, die F übt: An Glücksrad und Würfel prüfen, ob zwei Spieler die gleiche Wahrscheinlichkeit haben
+
+Baut auf: 10.6.4-W1 (Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.), 7.8.3-N2 (Ich kann beurteilen, ob ein Spiel fair ist, und eine Regel fair machen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel ist fair, wenn beide die gleiche Wahrscheinlichkeit haben zu gewinnen. *Beispiel:* Glücksrad mit 3 roten und 3 blauen Feldern: Rot 3⁄6, Blau 3⁄6. Das Spiel ist fair. *Lösungsschritt:* Bestimme für beide die Wahrscheinlichkeit zu gewinnen. Vergleiche die beiden Brüche.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder: 4 rote und 4 blaue. / Mara gewinnt bei Rot und Jonas gewinnt bei Blau. / Kreuze an: fair oder nicht fair. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, rot, blau, blau, blau, rot, blau, rot)_
+  - ☐ Nicht fair. / Jonas gewinnt öfter.
+  - ☑ Fair. / Beide gewinnen gleich oft.
+  - ☐ Nicht fair. / Mara gewinnt öfter.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 5 blaue Kugeln. / Sara gewinnt bei Rot und Noah gewinnt bei Blau. / Bestimme, wie viele rote Kugeln für ein faires Spiel dazukommen müssen. _(Bild: Beutel mit 6 Kugeln: rot, blau, blau, blau, blau, blau)_ Lösung: **4**. Typische Fehler: 5 (sach-frage-verfehlt), 6 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen. / Paul gewinnt bei einer Zahl größer als 4. / Noah gewinnt bei allen anderen Zahlen. / Kreuze an: fair oder nicht fair. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_
+  - ☐ Nicht fair. / Paul gewinnt öfter.
+  - ☑ Nicht fair. / Noah gewinnt öfter.
+  - ☐ Fair. / Beide gewinnen gleich oft.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Jonas bekommt bei Blau 1 Punkt. / Ali bekommt nur bei Rot Punkte. / Im Durchschnitt sollen beide gleich viele Punkte bekommen. / Bestimme die Punkte für Rot. _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_ Lösung: **3**. Typische Fehler: 1 (sach-frage-verfehlt), 4 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Paul gewinnt bei einer ungeraden Augensumme. / Ida gewinnt bei allen anderen Feldern. / Kreuze an: fair oder nicht fair. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_
+  - ☐ Nicht fair. / Ida gewinnt öfter.
+  - ☑ Fair. / Beide gewinnen gleich oft.
+  - ☐ Nicht fair. / Paul gewinnt öfter.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Münze wird zweimal geworfen. / Ali gewinnt bei zwei gleichen Seiten. / Mara gewinnt bei allen anderen Pfaden. / Kreuze an: fair oder nicht fair. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2], Ergebnisse am Ende)_
+  - ☐ Nicht fair. / Ali gewinnt öfter.
+  - ☐ Nicht fair. / Mara gewinnt öfter.
+  - ☑ Fair. / Beide gewinnen gleich oft.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Spiel mit Einsatz ist fair, wenn der Erwartungswert 0 € ist. Dann ist der Einsatz so groß wie die Auszahlung im Durchschnitt. *Beispiel:* P(Rot) = 1⁄5, Auszahlung 10 €: Im Durchschnitt 1⁄5 · 10 € = 2 €. Der faire Einsatz ist 2 €. *Lösungsschritt:* Rechne die Auszahlung im Durchschnitt. Vergleiche sie mit dem Einsatz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Bei Rot beträgt die Auszahlung 4 €. / Der Einsatz beträgt 1,50 €. / Kreuze an: fair oder nicht fair. _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_
+  - ☐ Nicht fair. / Der Spieler gewinnt im Durchschnitt 0,50 € pro Spiel.
+  - ☑ Nicht fair. / Der Spieler verliert im Durchschnitt 0,50 € pro Spiel.
+  - ☐ Fair. / Der Erwartungswert ist 0 €.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 4 gleich große Felder: 2 rote und 2 blaue. / Bei Rot beträgt die Auszahlung 3 €. / Bestimme den Einsatz, bei dem das Spiel fair ist. _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, rot, blau)_ Lösung: **1,50 €**. Typische Fehler: 3 (erw-ohne-wahrscheinlichkeit).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest hat die Klasse 10b einen Stand mit einem Glücksrad. / Das Glücksrad hat 8 gleich große Felder: 1 rotes und 7 blaue. / Der Einsatz beträgt 0,50 €, nur bei Rot gibt es eine Auszahlung. / Bestimme die Auszahlung, bei der das Spiel fair ist. _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, blau, blau, blau, blau, blau, rot, blau)_ Lösung: **4 €**. Typische Fehler: 0,50 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Beim Sommerfest der Schule gibt es einen Stand mit einem Glücksrad. / Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Bei Rot beträgt die Auszahlung 5 €. / Ergänze. / Auszahlung im Durchschnitt: 1⁄4 · 5 € = ▢ € / Fairer Einsatz: ▢ € _(Bild: Glücksrad mit 4 gleich großen Feldern: blau, blau, blau, rot)_ Lösung: a = **1,25**, b = **1,25**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Klassenkasse gibt es beim Schulfest eine Tombola. / Es gibt 100 Lose. / Bestimme den Preis für ein Los, bei dem die Tombola fair ist. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 10 € / Trostpreis | 20 | 1 €)_ Lösung: **0,70 €**. Typische Fehler: 5,50 (erw-ohne-wahrscheinlichkeit), 11 (erw-ohne-wahrscheinlichkeit), 0,50 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Beim Sommerfest der Schule gibt es einen Stand mit einem Glücksrad. / Das Glücksrad hat 10 gleich große Felder: 5 rote und 5 blaue. / Bei Rot beträgt die Auszahlung 2,50 €. / Der Einsatz beträgt 1,50 €. / Finn sagt: „Die Hälfte der Felder gewinnt, also ist das Spiel fair.“ / Beurteile die Aussage. _(Bild: Glücksrad mit 10 gleich großen Feldern: blau, rot, rot, blau, rot, blau, rot, blau, rot, blau)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Der Erwartungswert ist −0,25 €: Der Spieler verliert auf lange Sicht.
+  - ☐ Stimmt nicht. / Der Erwartungswert ist 1,25 €: Der Spieler gewinnt auf lange Sicht.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Fair heißt: Erwartungswert 0 €. Soll dem Veranstalter im Durchschnitt ein Betrag bleiben, ist der Einsatz um diesen Betrag höher als die Auszahlung im Durchschnitt. *Lösungsschritt:* Rechne zuerst die Auszahlung im Durchschnitt. Stelle dann eine Gleichung für den Einsatz oder die gesuchte Auszahlung auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 500 Lose, die anderen Lose sind Nieten. / Dem Veranstalter sollen im Durchschnitt 0,40 € pro Los bleiben. / Bestimme den Preis für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 40 € / Gutschein | 45 | 10 € / Trostpreis | 100 | 2 €)_ Lösung: **2,10 €**. Typische Fehler: 1,70 (sach-schritt-vergessen), 1,30 (sach-frage-verfehlt), 0,40 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest wird mit zwei Würfeln um Spielgeld gewürfelt. / Bestimme den Einsatz, bei dem das Spiel fair ist. _(Tabelle: Ereignis | Auszahlung / Augensumme kleiner als 4 | 6 € / Augensumme 7 | 6 €)_ Lösung: **1,50 €**. Typische Fehler: 6 (erw-ohne-wahrscheinlichkeit), 12 (erw-ohne-wahrscheinlichkeit), 0,50 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Klassenkasse gibt es beim Schulfest eine Tombola. / Es gibt 50 Lose: 1 Hauptgewinn, 5 Trostpreise zu je 4 € und Nieten. / Ein Los kostet 1 €. / Bestimme die Auszahlung für den Hauptgewinn, bei der die Tombola fair ist. Lösung: **30 €**. Typische Fehler: 50 (sach-schritt-vergessen), 0,60 (sach-frage-verfehlt), 20 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · An einem Glücksrad auf dem Schulfest gilt P(Rot) = 1⁄4. / Die Auszahlung bei Rot wird von 4 € auf 6 € erhöht. / Der Einsatz bleibt gleich. / Bestimme, um wie viel Euro der Erwartungswert für den Spieler steigt. Lösung: **0,50 €**. Typische Fehler: 2 (erw-ohne-wahrscheinlichkeit), 1,50 (sach-schritt-vergessen), 1 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Der Spieler zieht zwei Kugeln nacheinander ohne Zurücklegen. / Der Einsatz beträgt 1,50 € Spielgeld, nur bei zwei roten Kugeln gibt es eine Auszahlung. / Bestimme die Auszahlung, bei der das Spiel fair ist. _(Bild: Beutel mit 5 Kugeln: rot, rot, rot, blau, blau)_ Lösung: **5 €**. Typische Fehler: 1,50 (sach-schritt-vergessen), 7,50 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest hat die Klasse 10b einen Stand mit einem Glücksrad. / Die Winkel sind: Rot 72°, Blau 108°, Grün 180°. / Der Einsatz beträgt 2 €. / Kreuze an: fair oder nicht fair. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (72°), blau (108°), grün (180°))_ _(Tabelle: Ereignis | Auszahlung / Rot | 5 € / Blau | 2,50 € / Grün | 0 €)_
+  - ☑ Nicht fair. Der Spieler verliert im Durchschnitt 0,25 € pro Spiel.
+  - ☐ Nicht fair. Der Spieler gewinnt im Durchschnitt 0,25 € pro Spiel.
+  - ☐ Fair. Der Erwartungswert ist 0 €.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ändert sich eine Regel, ändern sich die Wahrscheinlichkeiten im Gewinnplan. Rechne den Erwartungswert vorher und nachher und vergleiche.
+
+- `01` AFB I · _Argumentieren_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 1, 4, 5, 8. Einerstreifen: 2, 4, 6, 9. / Auf jedem Streifen wird ein Feld freigerubbelt. / Die beiden Ziffern bilden eine zweistellige Zahl. / Ein Los kostet 1 €. / Auf dem Zehnerstreifen wird die Ziffer 8 durch die Ziffer 3 ersetzt. / Beurteile, wie sich die Änderung für den Spieler auswirkt. _(Tabelle: Ereignis | Gewinn / Zahl größer als 50 | 2 € / Zahl 44 | 4 €)_
+  - ☐ Der Erwartungswert bleibt bei 0,25 €, denn es gibt weiter 16 Zahlen.
+  - ☑ Der Erwartungswert sinkt von 0,25 € auf −0,25 €: Jetzt verliert der Spieler auf lange Sicht.
+  - ☐ Der Erwartungswert steigt von −0,25 € auf 0,25 €: Jetzt gewinnt der Spieler auf lange Sicht.
+  - ☐ Der Erwartungswert sinkt von 1,25 € auf 0,75 €: Der Spieler gewinnt immer.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Der Einsatz beträgt 1,50 € Spielgeld. / Nur beim Ereignis „Augensumme kleiner als 5“ gibt es einen Gewinn. / Bestimme den Gewinn, bei dem das Spiel fair ist. Lösung: **9 €**. Typische Fehler: 54 (sach-schritt-vergessen), 16,50 (laplace-immer).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Der Einsatz beträgt 1 € Spielgeld, bei einem Ereignis A beträgt der Gewinn 2 €. / Kreuze das Ereignis A an, bei dem das Spiel fair ist.
+  - ☐ Augensumme größer als 5
+  - ☐ Augensumme 7
+  - ☐ Pasch
+  - ☑ gerade Augensumme
+  - ☐ Augensumme kleiner als 7
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 250 Lose, die anderen Lose sind Nieten. / Dem Veranstalter sollen 20 % der Einnahmen bleiben. / Bestimme den Preis für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 30 € / Gutschein | 20 | 5 € / Trostpreis | 75 | 2 €)_ Lösung: **2 €**. Typische Fehler: 1,92 (sach-frage-verfehlt), 1,60 (sach-schritt-vergessen), 1,28 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Klassenkasse gibt es beim Schulfest eine Tombola. / Es gibt 100 Lose zu je 1,50 €, die anderen Lose sind Nieten. / Die Tombola wird mit dem gleichen Gewinnplan mehrmals wiederholt. / Bestimme, nach wie vielen Losen dem Veranstalter im Durchschnitt 450 € bleiben. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 2 | 20 € / Gutschein | 8 | 5 € / Trostpreis | 30 | 1 €)_ Lösung: **1125**. Typische Fehler: 300 (erw-ohne-einsatz), 450 (sach-schritt-vergessen), 409 (sach-frage-verfehlt).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Spiele mit Einsatz. / Kreuze alle richtigen Aussagen an.
+  - ☐ Ein Spiel mit Einsatz ist fair, wenn die Hälfte der Felder gewinnt.
+  - ☐ Ist der Erwartungswert negativ, verliert der Spieler bei jedem einzelnen Spiel.
+  - ☑ Bei einem fairen Spiel mit Einsatz ist der Erwartungswert 0 €.
+  - ☑ Verliert der Spieler im Durchschnitt 0,50 €, bleiben dem Veranstalter im Durchschnitt 0,50 €.
+
+## 10.6.5-P1: Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen.
+
+Grundlage, die F übt: Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen
+
+Baut auf: 10.6.2-Z2 (Ich kann Wahrscheinlichkeiten für „mindestens“ und „höchstens“ über das Gegenereignis berechnen, auch bei drei Stufen.), 10.6.3-O2 (Ich kann gleichzeitiges Ziehen als Ziehen ohne Zurücklegen berechnen, Ziehen mit und ohne Zurücklegen vergleichen und rückwärts schließen.), 10.6.4-W2 (Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei zwei Würfeln zählst du die Felder der Tabelle: günstige Felder durch 36. Im Baumdiagramm multiplizierst du entlang des Pfades. *Beispiel:* Augensumme kleiner als 4: Die Felder 1 + 1, 1 + 2 und 2 + 1 passen. 3⁄36 = 1⁄12. *Lösungsschritt:* Zähle die markierten Felder oder suche die Pfade. Schreibe den Bruch und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einer geraden Augensumme sind markiert. / Bestimme die Wahrscheinlichkeit für eine gerade Augensumme. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 18 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 18⁄11 (laplace-immer), 6⁄11 (laplace-immer), 1⁄36 (sach-schritt-vergessen), 1⁄18 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einer Augensumme größer als 9 sind markiert. / Bestimme die Wahrscheinlichkeit für eine Augensumme größer als 9. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 6 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 6⁄11 (laplace-immer), 5⁄6 (sach-frage-verfehlt), 1⁄2 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote, 4 blaue und 3 grüne Kugeln. / Eine Kugel wird gezogen. / Bestimme die Wahrscheinlichkeit für „nicht Rot“. / Kürze vollständig. _(Bild: Beutel mit 9 Kugeln: rot, rot, blau, blau, blau, blau, grün, grün, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄9**. Typische Fehler: 2⁄9 (gegenereignis-falsch), 7⁄2 (guenstig-durch-unguenstig), 2⁄3 (laplace-immer).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 3 gleich große Felder: 2 rote und 1 blaues. / Es wird zweimal gedreht. / Am Ende jedes Pfades steht seine Wahrscheinlichkeit. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄3 → [R 2⁄3, B 1⁄3], B 1⁄3 → [R 2⁄3, B 1⁄3], Ergebnisse am Ende, Werte R-R 4⁄9, R-B 2⁄9, B-R 2⁄9, B-B 1⁄9, markiert R-R, B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄9**. Typische Fehler: 4⁄9 (sach-schritt-vergessen), 4⁄81 (pfade-multipliziert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 4⁄6 → [R 3⁄5, B 2⁄5], B 2⁄6 → [R 4⁄5, B 1⁄5], Ergebnisse am Ende, Werte R-B 8⁄30, B-R 8⁄30, markiert R-B, B-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **8⁄15**. Typische Fehler: 4⁄15 (gleichzeitig-ein-pfad), 7⁄15 (sach-frage-verfehlt), 4⁄9 (ohne-zuruecklegen-gleich).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Rot bringt 12 Punkte und Blau bringt 0 Punkte. / Bestimme, wie viele Punkte es im Durchschnitt pro Dreh gibt. _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_ Lösung: **3 Punkte**. Typische Fehler: 12 (erw-ohne-wahrscheinlichkeit), 6 (erw-ohne-wahrscheinlichkeit).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies genau: mit oder ohne Zurücklegen. Entlang eines Pfades multiplizierst du, mehrere Pfade addierst du. Beim Erwartungswert ziehst du den Einsatz ab. *Beispiel:* Zwei Würfel, Augensumme größer als 10: 3 Felder von 36, also 1⁄12. *Lösungsschritt:* Schreibe das Ereignis in Worten auf. Suche seine Felder oder Pfade und rechne.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Bestimme P(Augensumme größer als 8). / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄18**. Typische Fehler: 10⁄11 (laplace-immer), 13⁄18 (sach-frage-verfehlt), 11⁄36 (sach-schritt-vergessen), 1⁄4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 7 gleich große Felder: 4 rote und 3 blaue. / Es wird zweimal gedreht. / Bestimme P(zweimal Blau). / Kürze vollständig. _(Bild: Glücksrad mit 7 gleich großen Feldern: rot, blau, rot, blau, rot, blau, rot)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄49**. Typische Fehler: 6⁄7 (pfad-addiert), 3⁄7 (sach-schritt-vergessen), 1⁄7 (ohne-zuruecklegen-gleich).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(zwei gleiche Farben). / Kürze vollständig. _(Bild: Beutel mit 7 Kugeln: rot, rot, rot, rot, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄7**. Typische Fehler: 2⁄7 (sach-schritt-vergessen), 25⁄49 (ohne-zuruecklegen-gleich), 4⁄7 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Dodekaeder ist ein Spielwürfel mit 12 gleichen Flächen. / Auf den Flächen stehen die Zahlen 1 bis 12. / Bestimme P(durch 3 teilbare Zahl). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄3**. Typische Fehler: 2⁄3 (sach-frage-verfehlt), 1⁄2 (guenstig-durch-unguenstig), 5⁄12 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 100 Lose. / Ein Los kostet 1 €. / Bestimme den Erwartungswert für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 4 | 10 € / Trostpreis | 20 | 2 €)_ Lösung: **−0,20 €**. Typische Fehler: 0,80 (erw-ohne-einsatz), 5 (erw-ohne-wahrscheinlichkeit), 0,20 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Ole sagt: „Eine gerade Augensumme ist wahrscheinlicher als eine ungerade.“ / Beurteile die Aussage. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_
+  - ☑ Stimmt nicht. / Beide haben die Wahrscheinlichkeit 18⁄36 = 1⁄2.
+  - ☐ Stimmt nicht. / Die ungerade Augensumme ist wahrscheinlicher.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bearbeite die Teile der Reihe nach. Prüfe bei „höchstens“ und „mindestens“ das Gegenereignis und bei zwei verschiedenen Ergebnissen beide Reihenfolgen. *Lösungsschritt:* Schreibe zu jedem Teil das Ereignis in Worten auf. Zähle seine Felder oder rechne seine Pfade.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Bestimme die Wahrscheinlichkeiten. / a) P(Pasch) = ▢⁄36 / b) P(Augensumme größer als 10) = ▢⁄36 / c) P(Augensumme höchstens 5) = ▢⁄36 Lösung: a = **6**, b = **3**, c = **10**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei gleiche Symbole) = ▢⁄30 / b) P(ein Kreis und ein Dreieck) = ▢⁄30 / c) P(höchstens ein graues Feld) = ▢⁄30 _(Bild: Kreisel 1 mit 6 gleich großen Feldern: Dreieck weiß, Kreis grau, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß; Kreisel 2 mit 5 gleich großen Feldern: Quadrat weiß, Kreis grau, Dreieck weiß, Kreis weiß, Dreieck grau)_ Lösung: a = **11**, b = **10**, c = **24**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme die Wahrscheinlichkeiten in Prozent. / Runde auf eine Stelle nach dem Komma. / a) P(zweimal Rot) = ▢ % / b) P(einmal Rot und einmal Blau) = ▢ % / c) P(mindestens einmal Grün) = ▢ % _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (90°), blau (180°), grün (90°))_ Lösung: a = **6,3**, b = **25**, c = **43,8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei rote Kugeln) = ▢⁄72 / b) P(zwei verschiedene Farben) = ▢⁄72 / c) P(mindestens eine rote Kugel) = ▢⁄72 _(Bild: Beutel mit 9 Kugeln: rot, rot, rot, blau, blau, blau, blau, blau, blau)_ Lösung: a = **6**, b = **36**, c = **42**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 100 Lose, ein Los kostet 1 €. / Alle anderen Lose sind Nieten. / Ergänze die Teile a, b und c. / a) Anzahl der Nieten: ▢ / b) Erwartungswert für ein Los: ▢ € / c) Preis für ein Los bei einer fairen Tombola: ▢ € _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 10 | 5 € / Trostpreis | 30 | 1 €)_ Lösung: a = **60**, b = **−0,20**, c = **0,80**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für zweimal Drehen am Glücksrad. / Die Winkel sind: Rot 120°, Blau 90°, Grün 150°. / Berechne die Wahrscheinlichkeit jedes Pfades mit zwei gleichen Farben. / Kontrollwert: P(zwei gleiche Farben) = ▢⁄144 Lösung: a = **50**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies jede Angabe genau und lege zuerst eine Tabelle oder ein Baumdiagramm an. Ändert sich eine Regel, rechnest du die Wahrscheinlichkeiten neu.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 2, 3, 6, 7. Einerstreifen: 1, 3, 5, 8. / Auf jedem Streifen wird ein Feld freigerubbelt, die Ziffern bilden eine zweistellige Zahl. / Ein Los kostet 2 €. / Ergänze die Teile a, b und c. / a) P(Zahl größer als 60) = ▢⁄16 / b) Erwartungswert für ein Los: ▢ € / c) Die Ziffer 3 auf dem Zehnerstreifen wird durch 6 ersetzt. Neuer Erwartungswert: ▢ € _(Bild: Tabelle aller 16 Ergebnisse (zweistellige Zahlen), links 2, 3, 6, 7, oben 1, 3, 5, 8)_ _(Tabelle: Ereignis | Gewinn / Zahl größer als 60 | 3 € / Zahl 33 | 4 €)_ Lösung: a = **8**, b = **−0,25**, c = **0,25**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest wird mit zwei Würfeln um Spielgeld gewürfelt. / Der Einsatz beträgt 2 €. / Ergänze die Teile a, b und c. / a) P(Augensumme kleiner als 4) = ▢⁄36 / b) Erwartungswert für den Spieler: ▢ € / c) Einsatz bei einem fairen Spiel: ▢ € _(Tabelle: Ereignis | Gewinn / Augensumme kleiner als 4 | 6 € / Augensumme 7 | 6 €)_ Lösung: a = **3**, b = **−0,50**, c = **1,50**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest werden zwei Kreisel gedreht. / Bei zwei gleichen Symbolen beträgt der Gewinn 4 €, der Einsatz beträgt 2,50 €. / Ergänze die Teile a, b und c. / a) P(zwei gleiche Symbole) = ▢⁄20 / b) P(mindestens ein graues Feld) = ▢⁄20 / c) Erwartungswert für den Spieler: ▢ € _(Bild: Kreisel 1 mit 4 gleich großen Feldern: Kreis weiß, Kreis grau, Dreieck weiß, Quadrat grau; Kreisel 2 mit 5 gleich großen Feldern: Dreieck grau, Kreis weiß, Dreieck weiß, Quadrat weiß, Kreis grau)_ Lösung: a = **7**, b = **14**, c = **−1,10**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Tüte sind 6 grüne, 5 gelbe, 4 rote und 3 weiße Gummibärchen. / Zwei Gummibärchen werden gleichzeitig gezogen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei rote) = ▢⁄306 / b) P(zwei mit der gleichen Farbe) = ▢⁄306 / c) P(mindestens ein grünes) = ▢⁄306 Lösung: a = **12**, b = **68**, c = **174**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 12 Kugeln, sie sind rot oder blau. / Zwei Kugeln werden gleichzeitig gezogen. / Es gilt P(zwei rote Kugeln) = 1⁄11. / Ergänze die Teile a, b und c. / a) Anzahl der roten Kugeln: ▢ / b) P(zwei blaue Kugeln) = ▢⁄132 / c) P(zwei verschiedene Farben) = ▢⁄132 Lösung: a = **4**, b = **56**, c = **64**
+- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Lege für die Tombola eine Tabelle mit Wahrscheinlichkeit und Gewinn an. / Es gibt 100 Lose, ein Los kostet 1 €. / Der Preis für ein Los wird um 1 € erhöht. / Begründe im Heft, wie sich der Erwartungswert für den Spieler ändert. / Kontrollwert: Der neue Erwartungswert ist ▢ €. _(Tabelle: Los | Anzahl | Gewinn / Hauptgewinn | 10 | 5 € / Trostpreis | 30 | 1 €)_ Lösung: a = **−1,20**
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -5485,14 +6080,15 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `par-pq-aus-scheitelform` | Liest p und q der Normalform direkt aus der Scheitelform ab: Aus y = (x − 2)² + 3 wird y = x² − 2x + 3. | Löse die Klammer mit der binomischen Formel auf: (x − 2)² + 3 = x² − 4x + 4 + 3 = x² − 4x + 7. | Du löst die Klammer jetzt erst auf und liest p und q dann ab. |
 | `abstand-ohne-wurzel` | Rechnet beim Abstand zweier Punkte nur (Δx)² + (Δy)² oder Δx + Δy und vergisst die Wurzel. | Der Abstand ist die Hypotenuse im Steigungsdreieck: d = √((Δx)² + (Δy)²). Am Ende kommt die Wurzel. | Du ziehst beim Abstand jetzt am Ende die Wurzel. |
 | `winkel-steigung-grad` | Nimmt beim Steigungswinkel die Steigung selbst als Winkel, rechnet tan(m) statt tan⁻¹(m) oder den Kehrwert. | Im Steigungsdreieck gilt tan(α) = Δy : Δx = m. Den Winkel bekommst du mit α = tan⁻¹(m). | Du rechnest den Winkel jetzt mit tan⁻¹ aus der Steigung aus. |
+| `erw-ohne-einsatz` | Berechnet beim Erwartungswert nur die durchschnittliche Auszahlung und zieht den Einsatz nicht ab. | Der Spieler bezahlt bei jedem Spiel den Einsatz. Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz. | Du ziehst beim Erwartungswert jetzt am Ende den Einsatz ab. |
+| `erw-ohne-wahrscheinlichkeit` | Addiert oder mittelt die Auszahlungen, ohne sie mit ihren Wahrscheinlichkeiten zu gewichten. | Eine seltene Auszahlung zählt weniger als eine häufige. Nimm jede Auszahlung mit ihrer Wahrscheinlichkeit mal und addiere dann. | Du nimmst jede Auszahlung jetzt mit ihrer Wahrscheinlichkeit mal. |
+| `gleichzeitig-ein-pfad` | Rechnet bei „eine rote und eine blaue Kugel“ oder beim gleichzeitigen Ziehen nur einen Pfad (erst Rot, dann Blau) und vergisst die zweite Reihenfolge. | Zu zwei verschiedenen Farben gehören zwei Pfade: Rot–Blau und Blau–Rot. Rechne beide aus und addiere sie. | Du rechnest bei zwei verschiedenen Farben jetzt beide Reihenfolgen. |
+| `ohne-zuruecklegen-nur-zaehler` | Verkleinert beim Ziehen ohne Zurücklegen auf der zweiten Stufe nur den Zähler und lässt den Nenner gleich (3⁄5 · 2⁄5). | Nach dem ersten Zug fehlt eine Kugel im Beutel. Auch die Anzahl aller Kugeln, also der Nenner, wird um 1 kleiner. | Du machst ohne Zurücklegen jetzt auch den Nenner um 1 kleiner. |
+| `fair-gleiche-felder` | Hält ein Spiel mit Einsatz für fair, wenn es gleich viele Gewinnfelder wie Nieten gibt oder Gewinnen und Verlieren gleich wahrscheinlich sind. | Bei einem Spiel mit Einsatz zählen auch die Beträge. Fair ist es, wenn der Erwartungswert 0 € ist. | Du prüfst ein Spiel mit Einsatz jetzt mit dem Erwartungswert. |
+| `laplace-immer` | Nimmt an, dass alle Ergebnisse gleich wahrscheinlich sind, obwohl sie es nicht sind (alle Augensummen, zwei Seiten einer Reißzwecke). | Die Formel „günstige durch mögliche“ gilt nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Zähle sonst feiner, zum Beispiel alle 36 Würfe. | Du zählst jetzt nur gleich wahrscheinliche Ergebnisse. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 10.6.1-L1 Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen. Baut auf: nur Grundschulstoff
-- 10.6.2-L1 Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente mit Zurücklegen berechnen. Baut auf: nur Grundschulstoff
-- 10.6.3-L1 Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen berechnen. Baut auf: nur Grundschulstoff
-- 10.6.4-L1 Ich kann den Erwartungswert von Ereignissen berechnen. Baut auf: nur Grundschulstoff
-- 10.6.5-L1 Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen. Baut auf: nur Grundschulstoff
 - 10.7.1-L1 Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen. Baut auf: nur Grundschulstoff
 - 10.7.2-L1 Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen. Baut auf: nur Grundschulstoff
 - 10.7.3-L1 Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden. Baut auf: nur Grundschulstoff
