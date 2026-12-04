@@ -28,6 +28,7 @@ import { WURZELBILDER } from './wurzelbilder.js';
 import { TRIGBILDER } from './trigbilder.js';
 import { WACHSTUMSBILDER } from './wachstumsbilder.js';
 import { ZUFALLSBILDER10 } from './zufallsbilder10.js';
+import { MUSTERBILDER } from './musterbild.js';
 
 const DUNKEL = '#2f4f7f';
 const HELL = '#fbf6e9';
@@ -255,7 +256,7 @@ function paeckchenbild({ einzeln = 0, paeckchen, je }) {
   return rahmen(breite, hoehe, titel, teile);
 }
 
-const ARTEN = { quadratbild, paeckchen: paeckchenbild, zehnerfeld, mengenbild, gruppenbild, punktefeld, zehnermaterial, stellenwerttafel, streifen, vergleich, zahlenstrahl: (b) => zahlenstrahl(b, { startwort: Boolean(b.spruenge?.length) }), ...DATENBILDER, ...ZAHLENBILDER, ...GEOBILDER, ...GROESSENBILDER, ...WINKELBILDER, ...FLAECHENBILDER, ...BRUCHBILDER, ...RATIONALBILDER, ...FIGURBILDER, ...KOERPERBILDER, ...DEZIMALBILDER, ...ZUORDNUNGSBILDER, ...DATENBILDER6, ...VIELECKBILDER, ...TERMBILDER, ...GLEICHUNGSBILDER, ...VIERECKBILDER, ...PROZENTBILDER, ...ZUFALLSBILDER, ...BAUMBILDER, ...DATENBILDER8, ...WURZELBILDER, ...TRIGBILDER, ...WACHSTUMSBILDER, ...ZUFALLSBILDER10,
+const ARTEN = { quadratbild, paeckchen: paeckchenbild, zehnerfeld, mengenbild, gruppenbild, punktefeld, zehnermaterial, stellenwerttafel, streifen, vergleich, zahlenstrahl: (b) => zahlenstrahl(b, { startwort: Boolean(b.spruenge?.length) }), ...DATENBILDER, ...ZAHLENBILDER, ...GEOBILDER, ...GROESSENBILDER, ...WINKELBILDER, ...FLAECHENBILDER, ...BRUCHBILDER, ...RATIONALBILDER, ...FIGURBILDER, ...KOERPERBILDER, ...DEZIMALBILDER, ...ZUORDNUNGSBILDER, ...DATENBILDER6, ...VIELECKBILDER, ...TERMBILDER, ...GLEICHUNGSBILDER, ...VIERECKBILDER, ...PROZENTBILDER, ...ZUFALLSBILDER, ...BAUMBILDER, ...DATENBILDER8, ...WURZELBILDER, ...TRIGBILDER, ...WACHSTUMSBILDER, ...ZUFALLSBILDER10, ...MUSTERBILDER,
   // Klasse 8, Kapitel 7 (ADR 0077): zwei Bilder nebeneinander oder untereinander zum Vergleichen, jedes mit einem Namen („Diagramm A“).
   bildpaar: (b) => h('div', { class: 'bildpaar' }, b.bilder.map((x) => h('figure', { class: 'bildpaar-teil' }, h('figcaption', {}, x.name), ARTEN[x.bild.art](x.bild)))) };
 export const BILDARTEN = Object.keys(ARTEN);

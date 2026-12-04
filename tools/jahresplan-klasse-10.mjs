@@ -5,9 +5,10 @@
 // die am Computer entfallen (Tabellenkalkulation, Alternative Anlageformen). `pflicht`: Einheiten mit Sternchen sind für den
 // Hauptschulabschluss nicht verbindlich; sie haben Aufgaben auf allen Stufen und sind ab M Pflicht (ADR 0044).
 // Jedes Kapitel endet mit dem Meilenstein „Prüfungsaufgaben“. Kapitel 7* des Buchs („Vorbereitung auf die Oberstufe“) entfällt; an seine
-// Stelle tritt das Kapitel „Fit für die Prüfung“ mit dem Prüfungsstoff aus Klasse 7 bis 9.
-// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088), Kapitel 4 (ADR 0089), Kapitel 5 (ADR 0090) und Kapitel 6 (ADR 0091).
-// Kapitel 7 hat vorerst nur vorläufige „Ich kann“-Sätze.
+// Stelle tritt das Kapitel „Fit für die Prüfung“, gegliedert nach den Teilen der Prüfung.
+// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088), Kapitel 4 (ADR 0089), Kapitel 5 (ADR 0090), Kapitel 6 (ADR 0091)
+// und Kapitel 7 (ADR 0092). Kapitel 7 folgt den Teilen der Prüfung: A1 ohne Hilfsmittel, A2 mit Hilfsmitteln, B Wahlaufgaben.
+// Die ganze Prüfung ist das M-Niveau (Nils, 2026-12-04); E geht darüber hinaus, G und F führen hin.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -182,11 +183,50 @@ const roh = [
     uk(5, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Zufall und Wahrscheinlichkeit lösen.' }),
   ]],
   ['Fit für die Prüfung', [
-    // Kein Kapitel des Buchs (Fragerunde mit Nils, 2026-12-03): Prüfungsstoff aus Klasse 7 bis 9 und gemischte Runden.
-    // Die Lernziele entstehen in der Fragerunde zu diesem Kapitel.
-    uk(1, 'Prüfungsstoff aus Klasse 7 bis 9', ['Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen.']),
-    uk(2, 'Pflichtteil ohne Taschenrechner', ['Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen.']),
-    uk(3, 'Gemischte Prüfungsaufgaben', ['Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden.']),
+    // Kein Kapitel des Buchs (Fragerunde mit Nils, 2026-12-04, ADR 0092): Das Kapitel folgt den drei Teilen der Abschlussprüfung.
+    // Teil A1 ohne Hilfsmittel (7.1 bis 7.4), Teil A2 mit Hilfsmitteln (7.5 bis 7.7), Teil B Wahlaufgaben (7.8 bis 7.10).
+    // Die ganze Prüfung ist das M-Niveau; E geht darüber hinaus, G führt durch die Prüfungsaufgabe, F übt einen Schritt mit Bild.
+    // Die Kürzel meiden F, G, M und E.
+    uk(1, 'Teil A1: Körper und Dreiecke', {
+      K1: 'Ich kann ohne Hilfsmittel Körper erkennen, Netze zuordnen und Volumen und Oberfläche mit einfachen Zahlen berechnen und vergleichen.',
+      D1: 'Ich kann ohne Hilfsmittel Sinus, Kosinus und Tangens im rechtwinkligen Dreieck als Seitenverhältnis aufschreiben und Aussagen dazu prüfen.',
+    }),
+    uk(2, 'Teil A1: Potenzen und Muster', {
+      Z1: 'Ich kann ohne Hilfsmittel mit Zehnerpotenzen rechnen, Zahlen in Zehnerpotenzschreibweise vergleichen und fehlende Zahlen bestimmen.',
+      T1: 'Ich kann Muster aus Plättchen fortsetzen, die Anzahl für eine spätere Figur bestimmen und passende Terme für die Stelle n erkennen.',
+    }),
+    uk(3, 'Teil A1: Zufall und Daten', {
+      W1: 'Ich kann ohne Hilfsmittel Wahrscheinlichkeiten an Würfel, Glücksrad und Baumdiagramm bestimmen.',
+      B1: 'Ich kann Boxplots lesen, einer Rangliste zuordnen, Fehler finden und Behauptungen zu Kennwerten prüfen.',
+    }),
+    uk(4, 'Teil A1: Prozente und Parabeln', {
+      R1: 'Ich kann ohne Hilfsmittel Prozentaufgaben und Aufgaben zu Wachstum mit einfachen Zahlen lösen und Behauptungen dazu prüfen.',
+      Q1: 'Ich kann ohne Hilfsmittel Parabeln und ihre Gleichungen zuordnen und Scheitel, Öffnung und Zahl der Nullstellen angeben.',
+    }),
+    uk(5, 'Teil A2: Figuren und Körper', {
+      V1: 'Ich kann in zusammengesetzten ebenen Figuren Strecken, Winkel, Umfang und Flächeninhalt berechnen.',
+      Y1: 'Ich kann Volumen, Oberfläche und Strecken an Körpern und zusammengesetzten Körpern berechnen.',
+    }),
+    uk(6, 'Teil A2: Gleichungen und Funktionen', {
+      L1: 'Ich kann Bruchgleichungen, quadratische Gleichungen und lineare Gleichungssysteme lösen.',
+      S1: 'Ich kann Gleichungen von Parabeln und Geraden bestimmen und ihre Schnittpunkte berechnen.',
+    }),
+    uk(7, 'Teil A2: Zufall und Sachrechnen', {
+      O1: 'Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit und ohne Zurücklegen berechnen.',
+      N1: 'Ich kann Sachaufgaben zu Prozenten, Zinseszins und Wachstum lösen, auch rückwärts und als Prognose.',
+    }),
+    uk(8, 'Teil B: Wahlaufgabe 1', {
+      I1: 'Ich kann lange Aufgaben zu ebenen Figuren in mehreren Schritten lösen.',
+      J1: 'Ich kann lange Aufgaben zu Parabeln, Geraden und Flächen im Koordinatensystem lösen und Behauptungen prüfen.',
+    }),
+    uk(9, 'Teil B: Wahlaufgabe 2', {
+      P1: 'Ich kann lange Aufgaben mit zwei Parabeln lösen und Parabeln oder Geraden zu einer Bedingung angeben.',
+      X1: 'Ich kann lange Aufgaben zu Pyramiden, Kegeln und zusammengesetzten Körpern lösen und Körper vergleichen.',
+    }),
+    uk(10, 'Teil B: Wahlaufgabe 3', {
+      C1: 'Ich kann Wahrscheinlichkeiten und den Erwartungswert eines Glücksspiels berechnen und Änderungen am Spiel beurteilen.',
+      U1: 'Ich kann Parabeln in Sachaufgaben nutzen, zum Beispiel bei Brücken, Würfen und Sprüngen.',
+    }),
   ]],
 ];
 
@@ -234,6 +274,16 @@ const heft = {
   '10.6.3': 'Schreibe unter jede Stufe des Baums, wie viele Kugeln von jeder Farbe noch da sind. Erst dann schreibst du die Brüche an die Äste.',
   '10.6.4': 'Lege eine Tabelle mit drei Spalten an: Ereignis, Wahrscheinlichkeit, Auszahlung. Multipliziere in jeder Zeile, addiere und ziehe den Einsatz ab.',
   '10.6.5': 'Schreibe zu jeder Teilaufgabe das Ereignis in Worten auf und markiere seine Pfade oder Felder. Prüfe, ob das Gegenereignis schneller geht.',
+  '10.7.1': 'In Teil A1 gibt es keine Hilfsmittel. Skizziere den Körper oder das Dreieck und schreibe die Formel aus dem Kopf dazu.',
+  '10.7.2': 'Schreibe jede Zehnerpotenz mit ihrem Exponenten untereinander. Lege bei einem Muster eine Tabelle an: Nummer der Figur und Anzahl.',
+  '10.7.3': 'Schreibe die Rangliste geordnet auf und markiere Zentralwert und Quartile. Zeichne bei zwei Stufen ein kleines Baumdiagramm.',
+  '10.7.4': 'Rechne Prozente im Kopf über 10 % und 1 % und schreibe die Zwischenschritte auf. Skizziere eine Parabel aus Scheitelpunkt und Öffnung.',
+  '10.7.5': 'Skizziere die Figur oder den Körper und zeichne die rechtwinkligen Hilfsdreiecke farbig ein. Schreibe die Formel aus der Formelsammlung dazu.',
+  '10.7.6': 'Schreibe bei jeder Umformung auf, was du auf beiden Seiten tust. Mache am Ende die Probe mit der Gleichung vom Anfang.',
+  '10.7.7': 'Zeichne das Baumdiagramm mit allen Wahrscheinlichkeiten an den Ästen. Schreibe bei Prozenten auf, was der Grundwert ist.',
+  '10.7.8': 'Lies die ganze Wahlaufgabe, bevor du rechnest. Schreibe zu jeder Teilaufgabe auf, was gegeben und was gesucht ist.',
+  '10.7.9': 'Skizziere alle Schaubilder in ein Koordinatensystem und jeden Körper mit seinen Maßen. Rechne mit ungerundeten Zwischenergebnissen weiter.',
+  '10.7.10': 'Lege für das Glücksspiel eine Tabelle mit Ereignis, Wahrscheinlichkeit und Auszahlung an. Schreibe bei der Parabel auf, was x und y bedeuten.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -577,6 +627,66 @@ const wortspeicher = {
     w('Flächeneinheit', 'G', 'Ein Kästchen im Koordinatensystem mit der Seitenlänge 1. Kurz: FE.'),
     w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
   ],
+  '10.7.1': [
+    w('Netz', 'F', 'Die aufgeklappte Oberfläche eines Körpers. Alle Flächen liegen flach nebeneinander.'),
+    w('Hypotenuse', 'F', 'Die längste Seite im rechtwinkligen Dreieck. Sie liegt dem rechten Winkel gegenüber.'),
+    w('volumengleich', 'G', 'Zwei Körper sind volumengleich, wenn sie das gleiche Volumen haben.'),
+    w('Hilfsmittel', 'M', 'Taschenrechner und Formelsammlung. In Teil A1 der Prüfung sind sie nicht erlaubt.'),
+  ],
+  '10.7.2': [
+    w('Zehnerpotenz', 'F', 'Eine Potenz mit der Basis 10. Der Exponent sagt, wie viele Nullen die Zahl hat.'),
+    w('Muster', 'F', 'Figuren aus Plättchen, die nach einer festen Regel wachsen.'),
+    w('Term', 'G', 'Ein Rechenausdruck mit Zahlen und Variablen.'),
+    w('Stelle n', 'M', 'Die Nummer der Figur im Muster. Für die fünfte Figur setzt du für n die Zahl 5 ein.'),
+  ],
+  '10.7.3': [
+    w('Baumdiagramm', 'F', 'Ein Bild mit Ästen für jede Stufe eines Zufallsexperiments.'),
+    w('Boxplot', 'F', 'Ein Bild aus einer Box und zwei Antennen. Es zeigt, wie Daten verteilt sind.'),
+    w('Zentralwert', 'G', 'Der Wert in der Mitte der Rangliste. Er heißt auch Median.'),
+    w('Behauptung', 'M', 'Eine Aussage, die du prüfen sollst. Sie kann stimmen oder nicht stimmen.'),
+  ],
+  '10.7.4': [
+    w('Rabatt', 'F', 'Ein Nachlass auf den Preis. Die Ware wird billiger.'),
+    w('Scheitelpunkt', 'F', 'Der tiefste oder höchste Punkt einer Parabel.'),
+    w('Nullstelle', 'G', 'Eine Stelle, an der das Schaubild die x-Achse trifft.'),
+    w('Behauptung', 'M', 'Eine Aussage, die du prüfen sollst. Sie kann stimmen oder nicht stimmen.'),
+  ],
+  '10.7.5': [
+    w('Formelsammlung', 'F', 'Ein Heft mit allen wichtigen Formeln. In Teil A2 und Teil B der Prüfung darfst du sie benutzen.'),
+    w('Skizze', 'F', 'Eine schnelle Zeichnung ohne genaue Maße. An ihr trägst du ein, was gegeben und was gesucht ist.'),
+    w('Mantel', 'G', 'Alle Seitenflächen eines Körpers zusammen, ohne Grundfläche und Deckfläche.'),
+    w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
+  ],
+  '10.7.6': [
+    w('Formelsammlung', 'F', 'Ein Heft mit allen wichtigen Formeln. In Teil A2 und Teil B der Prüfung darfst du sie benutzen.'),
+    w('Hauptnenner', 'G', 'Ein gemeinsames Vielfaches aller Nenner. Damit multiplizierst du eine Bruchgleichung.'),
+    w('Schnittpunkt', 'M', 'Ein Punkt, der auf beiden Schaubildern liegt.'),
+    w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
+  ],
+  '10.7.7': [
+    w('Baumdiagramm', 'F', 'Ein Bild mit Ästen für jede Stufe eines Zufallsexperiments.'),
+    w('Zuwachs', 'F', 'So viel ist ein Wert größer geworden.'),
+    w('Wachstumsfaktor', 'G', 'Die Zahl, mit der ein Wert in jedem Schritt multipliziert wird.'),
+    w('Prognose', 'M', 'Eine Vorhersage: So groß wird der Wert später sein, wenn er weiter gleich wächst.'),
+  ],
+  '10.7.8': [
+    w('Wahlaufgabe', 'F', 'In Teil B der Prüfung wählst du zwei von drei Aufgaben aus.'),
+    w('Skizze', 'F', 'Eine schnelle Zeichnung ohne genaue Maße. An ihr trägst du ein, was gegeben und was gesucht ist.'),
+    w('Flächeneinheit', 'G', 'Ein Kästchen im Koordinatensystem mit der Seitenlänge 1. Kurz: FE.'),
+    w('Behauptung', 'M', 'Eine Aussage, die du prüfen sollst. Sie kann stimmen oder nicht stimmen.'),
+  ],
+  '10.7.9': [
+    w('Wahlaufgabe', 'F', 'In Teil B der Prüfung wählst du zwei von drei Aufgaben aus.'),
+    w('Scheitelpunkt', 'F', 'Der tiefste oder höchste Punkt einer Parabel.'),
+    w('Seitenhöhe', 'G', 'Die Höhe eines Seitendreiecks der Pyramide. Kurz: h_s.'),
+    w('Schnittpunkt', 'M', 'Ein Punkt, der auf beiden Schaubildern liegt.'),
+  ],
+  '10.7.10': [
+    w('Wahlaufgabe', 'F', 'In Teil B der Prüfung wählst du zwei von drei Aufgaben aus.'),
+    w('Einsatz', 'G', 'Das Geld, das ein Spieler für ein Spiel bezahlt.'),
+    w('Erwartungswert', 'G', 'So viel gewinnt oder verliert ein Spieler im Durchschnitt pro Spiel.'),
+    w('Gewinnplan', 'M', 'Eine Tabelle, die zeigt, was es bei welchem Ergebnis gibt.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -657,6 +767,27 @@ const merkzettel = {
   '10.5.6-B1': { regel: 'Setze jeden Punkt in die Gleichung mit den Unbekannten ein. Zwei Unbekannte brauchen zwei Punkte, dann löst du das Gleichungssystem.', beispiel: 'y = x² + px + q durch (0|3) und (1|0)\nq = 3\n0 = 1 + p + 3, also p = −4' },
   '10.5.6-B2': { regel: 'Eine Parabel ist symmetrisch zu ihrer Symmetrieachse. Der Scheitel liegt in der Mitte zwischen zwei Punkten mit gleichem y-Wert, zum Beispiel zwischen den Nullstellen.', beispiel: 'Nullstellen 1 und 5\nMitte (1 + 5) : 2 = 3\ny = (x − 1)(x − 5) = (x − 3)² − 4' },
   '10.5.7-P1': { regel: 'Lies die ganze Aufgabe, skizziere alle Schaubilder und bestimme zuerst die Gleichungen, dann Punkte, Strecken und Flächen. In der Prüfung heißen p und q oft b und c.', beispiel: 'y = x² + bx − 2 durch A(1|1)\n1 = 1 + b − 2, also b = 2\ny = x² + 2x − 2' },
+  // Kapitel 7 (ADR 0092): In Teil A2 und B nennt der Merkzettel das Kapitel der Formelsammlung (Klett, 978-3-12-744342-4). In Teil A1 zeigt die App keinen Merkzettel.
+  '10.7.1-K1': { regel: 'Pyramide und Kegel haben ein Drittel des Volumens von Prisma und Zylinder mit gleicher Grundfläche und Höhe. Bei gleichem Volumen und gleicher Grundfläche sind sie dreimal so hoch.', beispiel: 'Quader: V = 6 · 6 · 4 = 144 cm³\nPyramide mit G = 36 cm²\nh_K = 3 · 144 : 36 = 12 cm' },
+  '10.7.1-D1': { regel: 'Sinus ist Gegenkathete durch Hypotenuse, Kosinus ist Ankathete durch Hypotenuse, Tangens ist Gegenkathete durch Ankathete. Die Hypotenuse liegt dem rechten Winkel gegenüber.', beispiel: 'rechter Winkel bei C\nsin α = a : c\ncos α = b : c\ntan α = a : b' },
+  '10.7.2-Z1': { regel: 'Beim Multiplizieren von Zehnerpotenzen werden die Exponenten addiert, beim Dividieren subtrahiert. Ein negativer Exponent steht für eine Zahl zwischen 0 und 1.', beispiel: '10³ · 10⁴ = 10⁷\n10⁵ : 10² = 10³\n10⁻² = 0,01' },
+  '10.7.2-T1': { regel: 'Zähle, wie viele Plättchen von Figur zu Figur dazukommen: Diese Zahl steht im Term vor dem n. Prüfe den Term mit der ersten Figur.', beispiel: 'Figuren mit 3, 5 und 7 Plättchen\nimmer 2 dazu, also 2 · n und ein Rest\nFigur 1: 2 · 1 + 1 = 3\nTerm: 2 · n + 1' },
+  '10.7.3-W1': { regel: 'Wahrscheinlichkeit = günstige Ergebnisse durch mögliche Ergebnisse. Längs eines Pfades im Baumdiagramm wird multipliziert, mehrere Pfade werden addiert.', beispiel: 'zwei Würfel, Augensumme 3:\n(1|2), (2|1)\nP = 2⁄36, gekürzt 1⁄18' },
+  '10.7.3-B1': { regel: 'Der Boxplot zeigt Minimum, unteres Quartil, Zentralwert, oberes Quartil und Maximum. In der Box liegt die mittlere Hälfte der Werte.', beispiel: 'Rangliste: 2, 4, 5, 7, 9, 10, 12\nZentralwert: 7\nSpannweite: 12 − 2 = 10' },
+  '10.7.4-R1': { regel: 'Rechne im Kopf über 10 % und 1 %: Teile durch 10 oder durch 100. Bei zwei Rabatten nacheinander gilt der zweite Rabatt nur für den neuen Preis.', beispiel: '200 €, erst 30 % Rabatt, dann 10 %\n200 € − 60 € = 140 €\n140 € − 14 € = 126 €' },
+  '10.7.4-Q1': { regel: 'Die Parabel y = (x − d)² + e hat den Scheitelpunkt S(d|e). Liegt der Scheitelpunkt einer nach oben geöffneten Parabel unter der x-Achse, hat sie zwei Nullstellen.', beispiel: 'y = (x − 2)² − 1\nS(2|−1), nach oben geöffnet\nzwei Nullstellen: 1 und 3' },
+  '10.7.5-V1': { regel: 'Zerlege die Figur in rechtwinklige Dreiecke und rechne mit Sinus, Kosinus, Tangens und dem Satz des Pythagoras. Formelsammlung: Trigonometrie, ab Seite 25.', beispiel: '1. Skizze und Hilfsdreiecke\n2. Gleichung mit Buchstaben\n3. Zahlen einsetzen\n4. Ergebnis runden' },
+  '10.7.5-Y1': { regel: 'Schreibe die Formel für den Körper auf, stelle sie um und setze erst dann ein. Formelsammlung: Geometrische Körper, ab Seite 20.', beispiel: 'Kegel V = 66 cm³, r = 3 cm\nh_K = 3 · 66 : (π · 3²) ≈ 7,0 cm\ns = √(3² + 7²) ≈ 7,6 cm' },
+  '10.7.6-L1': { regel: 'Multipliziere eine Bruchgleichung mit dem Hauptnenner und prüfe, ob die Lösungen erlaubt sind. Formelsammlung: Gleichungen, ab Seite 8 (b und c heißen im Buch p und q).', beispiel: 'x² + 2x − 8 = 0\nx = −1 ± √(1 + 8)\nx₁ = 2 und x₂ = −4' },
+  '10.7.6-S1': { regel: 'Setze die Gleichungen gleich, löse die quadratische Gleichung und setze jede Lösung in die Geradengleichung ein. Formelsammlung: Lineare und quadratische Funktionen, ab Seite 10.', beispiel: 'y = x² und y = x + 2\nx² − x − 2 = 0\nx₁ = 2 und x₂ = −1\nS₁(2|4) und S₂(−1|1)' },
+  '10.7.7-O1': { regel: 'Längs eines Pfades im Baumdiagramm multiplizierst du, mehrere Pfade addierst du. Formelsammlung: Wahrscheinlichkeitsrechnung, ab Seite 33.', beispiel: '3 rote und 2 blaue Kugeln\nzwei Züge ohne Zurücklegen\nP(zweimal Rot): 3⁄5 · 2⁄4, also 3⁄10' },
+  '10.7.7-N1': { regel: 'Wächst ein Wert jedes Jahr um p %, multiplizierst du jedes Jahr mit q = 1 + p : 100. Formelsammlung: Prozent- und Zinsrechnung, ab Seite 28.', beispiel: '2000 € zu 3 % für 2 Jahre\nq = 1,03\nRechnung: 2000 € · 1,03 · 1,03\nnach 2 Jahren: 2121,80 €' },
+  '10.7.8-I1': { regel: 'Skizziere die Figur, zeichne Höhen als Hilfslinien ein und rechne mit ungerundeten Werten weiter. Formelsammlung: Geometrische Figuren, ab Seite 16, und Trigonometrie, ab Seite 25.', beispiel: '1. Skizze und Hilfsdreiecke\n2. Gleichung mit Buchstaben\n3. Zahlen einsetzen\n4. Ergebnis runden' },
+  '10.7.8-J1': { regel: 'Bestimme zuerst die Gleichungen, dann Punkte, Strecken und Flächen, und prüfe eine Behauptung immer mit einer Rechnung. Formelsammlung: Lineare und quadratische Funktionen, ab Seite 10.', beispiel: 'y = x² + bx − 2 durch A(1|1)\n1 = 1 + b − 2, also b = 2\ny = x² + 2x − 2' },
+  '10.7.9-P1': { regel: 'Zwei Schaubilder haben keinen Schnittpunkt, wenn beim Gleichsetzen unter der Wurzel eine negative Zahl steht. Formelsammlung: Lineare und quadratische Funktionen, ab Seite 10.', beispiel: 'y = x² + 3 und y = −x²\ngleichsetzen: 2x² = −3\nkeine Lösung, kein Schnittpunkt' },
+  '10.7.9-X1': { regel: 'Zerlege den Körper in Teilkörper und suche rechtwinklige Teildreiecke für fehlende Strecken. Formelsammlung: Geometrische Körper, ab Seite 20.', beispiel: 'Pyramide mit a = 6 cm, h_K = 4 cm\n3² + 4² = 25, also h_s = 5 cm\nM = 2 · 6 · 5 = 60 cm²' },
+  '10.7.10-C1': { regel: 'Erwartungswert = Summe aus Wahrscheinlichkeit mal Auszahlung, minus Einsatz. Formelsammlung: Wahrscheinlichkeitsrechnung, ab Seite 33.', beispiel: 'P = 1⁄4 für 6 €, Einsatz 2 €\n1⁄4 · 6 − 2 = −0,5\nErwartungswert: −0,50 €' },
+  '10.7.10-U1': { regel: 'Lege fest, was x und y bedeuten: Der Scheitelpunkt ist der höchste Punkt, die Nullstellen sind Start und Landung. Formelsammlung: Lineare und quadratische Funktionen, ab Seite 10.', beispiel: 'Sprung: y = −x² + 4x\nNullstellen: 0 und 4\nSprungweite: 4 m\nhöchster Punkt: S(2|4)' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -735,6 +866,27 @@ const voraussetzungen = {
   '10.5.6-B1': ['10.5.1-L2', '10.5.3-S2', '10.5.4-Y1'],
   '10.5.6-B2': ['10.5.6-B1', '10.5.5-N1'],
   '10.5.7-P1': ['10.5.6-B2', '10.5.5-N2', '10.1.2-R2'],
+  // Kapitel 7 (ADR 0092): die Lernziele aus Klasse 8 bis 10, aus denen die Prüfungsaufgaben kommen.
+  '10.7.1-K1': ['10.3.1-Z1', '10.3.2-Y1', '10.3.4-V1'],
+  '10.7.1-D1': ['10.1.1-S1', '10.1.6-U1'],
+  '10.7.2-Z1': ['10.2.4-W1', '10.2.6-P1'],
+  '10.7.2-T1': ['7.3.1-V1', '7.3.5-D2'],
+  '10.7.3-W1': ['10.6.1-L1', '10.6.2-Z1'],
+  '10.7.3-B1': ['8.7.4-B1', '8.7.4-B2'],
+  '10.7.4-R1': ['8.5.1-P2', '8.5.2-V2', '10.4.5-P1'],
+  '10.7.4-Q1': ['10.5.2-A1', '10.5.3-S1', '10.5.5-N1'],
+  '10.7.5-V1': ['10.1.4-V2', '10.1.7-P1'],
+  '10.7.5-Y1': ['10.3.8-P1'],
+  '10.7.6-L1': ['9.2.4-B1', '10.5.4-Y1'],
+  '10.7.6-S1': ['10.5.5-N2', '10.5.6-B1'],
+  '10.7.7-O1': ['10.6.2-Z2', '10.6.3-O1', '10.6.3-O2'],
+  '10.7.7-N1': ['10.4.5-P1', '10.4.2-J2', '10.4.3-W1'],
+  '10.7.8-I1': ['10.7.5-V1', '10.1.4-V1', '10.1.3-A2'],
+  '10.7.8-J1': ['10.7.6-S1', '10.5.7-P1', '10.5.6-B2'],
+  '10.7.9-P1': ['10.7.6-S1', '10.5.5-N2', '10.5.3-S2'],
+  '10.7.9-X1': ['10.7.5-Y1', '10.3.2-Y2', '10.3.7-T2'],
+  '10.7.10-C1': ['10.7.7-O1', '10.6.4-W1', '10.6.4-W2'],
+  '10.7.10-U1': ['10.5.7-P1', '10.5.2-A2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -813,10 +965,30 @@ const grundlagen = {
   '10.6.4-W1': 'Am Glücksrad mit gleich großen Feldern die Punkte aller Felder addieren und durch die Anzahl der Felder teilen',
   '10.6.4-W2': 'An Glücksrad und Würfel prüfen, ob zwei Spieler die gleiche Wahrscheinlichkeit haben',
   '10.6.5-P1': 'Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen',
+  '10.7.1-K1': 'Körper am Bild erkennen und das Volumen mit der fertigen Formel in einem Schritt berechnen',
+  '10.7.1-D1': 'Im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete am Bild benennen',
+  '10.7.2-Z1': 'Zehnerpotenzen als Zahl schreiben und Zahlen als Zehnerpotenz',
+  '10.7.2-T1': 'Ein Muster aus Plättchen fortsetzen und die Plättchen der nächsten Figur zählen',
+  '10.7.3-W1': 'Wahrscheinlichkeiten an Tabelle, Glücksrad und fertigem Baumdiagramm ablesen',
+  '10.7.3-B1': 'Am Boxplot Minimum, Maximum, Zentralwert und Quartile ablesen',
+  '10.7.4-R1': 'Prozentwert und neuen Preis mit glatten Zahlen und Bild in einem Schritt berechnen',
+  '10.7.4-Q1': 'Am Schaubild einer Parabel Scheitelpunkt, Öffnung und Nullstellen ablesen',
+  '10.7.5-V1': 'In einer zusammengesetzten Figur mit vorgegebener Rechnung eine Strecke berechnen',
+  '10.7.5-Y1': 'Kurze Prüfungsaufgaben zu Körpern mit Bild in einem Schritt lösen',
+  '10.7.6-L1': 'Einfache Bruchgleichungen lösen und die Lösung eines Gleichungssystems am Bild ablesen',
+  '10.7.6-S1': 'Kreuzungen von Parabel und Gerade am Bild ablesen und Gleichungen am Bild ergänzen',
+  '10.7.7-O1': 'Wahrscheinlichkeiten am fertigen Baumdiagramm mit einem markierten Pfad bestimmen',
+  '10.7.7-N1': 'Zuwachs am Diagramm ablesen und Zinsen für ein Jahr berechnen',
+  '10.7.8-I1': 'Im gleichschenkligen Dreieck und im Rechteck mit vorgegebener Rechnung eine Strecke berechnen',
+  '10.7.8-J1': 'Am Bild Kreuzungen, Nullstellen und Scheitelpunkt ablesen und eine Dreiecksfläche bestimmen',
+  '10.7.9-P1': 'Kreuzungen zweier Parabeln am Bild ablesen und Punkte mit der Symmetrie ergänzen',
+  '10.7.9-X1': 'An Pyramide, Kegel und zusammengesetztem Körper mit vorgegebener Rechnung einen Schritt rechnen',
+  '10.7.10-C1': 'Am Glücksrad die Punkte im Durchschnitt pro Spiel bestimmen und faire Spiele erkennen',
+  '10.7.10-U1': 'Am Bild eines Wurfs oder Bogens Höhe und Weite ablesen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 10 (Leitidee Raum und Form, Messen, Funktionaler Zusammenhang). Nummern nicht geprüft.
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.6.') ? '3.3.5 Daten und Zufall (mehrstufige Zufallsexperimente, Pfadregeln, Erwartungswert), Nummer nicht geprüft' : id.startsWith('10.5.') ? '3.3.4 Funktionaler Zusammenhang (lineare und quadratische Funktionen, lineare Gleichungssysteme), Nummer nicht geprüft' : id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.7.') ? 'Standards für den mittleren Schulabschluss, alle Leitideen (Vorbereitung auf die Abschlussprüfung), Nummer nicht geprüft' : id.startsWith('10.6.') ? '3.3.5 Daten und Zufall (mehrstufige Zufallsexperimente, Pfadregeln, Erwartungswert), Nummer nicht geprüft' : id.startsWith('10.5.') ? '3.3.4 Funktionaler Zusammenhang (lineare und quadratische Funktionen, lineare Gleichungssysteme), Nummer nicht geprüft' : id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
 
 // IDs: Kapitel "10.1", Unterkapitel "10.1.3", Abstecher "10.3.X1", Lernziel "10.1.3-A2". Unterkapitel ohne feine Lernziele haben "10.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

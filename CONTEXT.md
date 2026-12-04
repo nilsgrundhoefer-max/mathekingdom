@@ -123,8 +123,28 @@ Eine Aufgabe, die das Kind im Heft rechnet oder zeichnet; am Bildschirm gibt es 
 _Avoid_: Heftauftrag ohne Kennzeichen, Schreibaufgabe
 
 **Taschenrechner-Band**:
-Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar. Ab Klasse 10 trägt jede Aufgabe `taschenrechner: true` oder `false`; bei `false` steht das rötliche Band „Ohne Taschenrechner.“, wie im Pflichtteil A1 der Abschlussprüfung.
+Das grüne Band „Taschenrechner erlaubt“ über einer Aufgabe. Es steht genau bei den Aufgaben, die im Pool `taschenrechner: true` tragen (in Klasse 9 Kapitel 4 nur auf M und E, in Kapitel 5 nur in 5.7 auf M und E, in Kapitel 6 und 7 bei den Rechenaufgaben auf M und E). Ohne Band ist die Aufgabe im Kopf oder schriftlich lösbar. Ab Klasse 10 trägt jede Aufgabe `taschenrechner: true` oder `false`; bei `false` steht das rötliche Band „Ohne Taschenrechner.“, wie im Pflichtteil A1 der Abschlussprüfung. In Klasse 10 Kapitel 7 steht an seiner Stelle das **Hilfsmittel-Band**.
 _Avoid_: TR-Aufgabe, Rechnerhinweis
+
+**Prüfungsteil**:
+Einer der drei Teile der Abschlussprüfung zum Realschulabschluss in Baden-Württemberg: **Teil A1** (Pflichtteil ohne Hilfsmittel, kurze Aufgaben), **Teil A2** (Pflichtteil mit Hilfsmitteln) und **Teil B** (Wahlteil mit Hilfsmitteln). In Teil B heißt ein Aufgabenpaar **Wahlaufgabe**. Klasse 10 Kapitel 7 „Fit für die Prüfung“ ist nach den Prüfungsteilen gegliedert, nicht nach Themen. Die ganze Prüfung, alle drei Teile, ist das M-Niveau (siehe **Niveaustufe**).
+_Avoid_: Pflichtbereich, Wahlbereich, Teil C
+
+**Hilfsmittel**:
+Taschenrechner und Formelsammlung, immer beide zusammen. Teil A1 der Abschlussprüfung ist ohne Hilfsmittel, Teil A2 und Teil B sind mit Hilfsmitteln.
+_Avoid_: Hilfen (das sind die Hilfekärtchen), Material
+
+**Hilfsmittel-Band**:
+Das Band über jeder Aufgabe in Klasse 10 Kapitel 7. In Teil A1 steht rötlich „Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung.“, in Teil A2 und Teil B grün „Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt.“ Es ersetzt dort das Taschenrechner-Band.
+_Avoid_: Prüfungsband, A1-Band
+
+**Formelsammlung**:
+Das gedruckte Heft, das an der Realschule in Baden-Württemberg ab Klasse 8 und in der Abschlussprüfung benutzt wird (Klett, ISBN 978-3-12-744342-4). Mathekingdom bildet sie nicht nach; der Merkzettel nennt nur Kapitel und Seite. In den Kapiteln 1 bis 6 von Klasse 10 heißt der Merkzettel „Formelsammlung der Kinder“; gemeint ist dort der Merkzettel, nicht das Heft.
+_Avoid_: Formelheft, Tafelwerk
+
+**Muster**:
+Eine Folge von Figuren aus Plättchen, die von Figur zu Figur nach einer festen Regel wächst (Klasse 10 Kapitel 7, wie in Teil A1 der Abschlussprüfung). Die Figuren tragen Nummern („Figur 1“, „Figur 2“). Die Anzahl der Plättchen an der **Stelle n** beschreibt ein Term mit n (ab G). Zwei Terme sind **gleichwertig**, wenn sie für jede Figur dieselbe Anzahl liefern.
+_Avoid_: Folge, Zahlenfolge, Bildfolge, Kärtchenmuster
 
 **Sinus, Kosinus, Tangens**:
 Seitenverhältnisse im rechtwinkligen Dreieck zu einem spitzen Winkel α: sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete (Klasse 10 Kapitel 1). Die **Gegenkathete** liegt dem Winkel gegenüber, die **Ankathete** liegt an ihm an. Den Winkel zu einem Wert liefert die **Umkehrtaste** sin⁻¹, cos⁻¹ oder tan⁻¹ (ab G); der Rechner steht auf Grad (DEG). Sinussatz und Kosinussatz kommen nicht vor; allgemeine Dreiecke werden über eine Höhe in rechtwinklige **Teildreiecke** zerlegt.
@@ -167,7 +187,7 @@ Ein Körper aus **Teilkörpern** (Zylinder, Kegel, Halbkugel, Kugel, Quader, Pyr
 _Avoid_: Verbundkörper, Kontaktfläche, Rotationskörper
 
 **Prüfungsaufgaben**:
-Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“). In Kapitel 3 „Körper“ gilt die Regel: lang und mehrteilig auf M und E (Tipi, Burgturm, Pyramide im Kegel), kurz auf F und G.
+Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“). In Kapitel 3 „Körper“ gilt die Regel: lang und mehrteilig auf M und E (Tipi, Burgturm, Pyramide im Kegel), kurz auf F und G. Kapitel 7 „Fit für die Prüfung“ hat keinen solchen Meilenstein; es besteht ganz aus Aufgaben im Stil der drei Prüfungsteile.
 _Avoid_: Probeprüfung (ein ganzer Prüfungsdurchgang ist eine spätere Idee)
 
 **Rundungstoleranz**:
@@ -199,7 +219,7 @@ Die Gleichung y = a(x − d)² + e, an der man den Scheitelpunkt S(d|e) abliest 
 _Avoid_: Scheitelpunktform
 
 **Normalform**:
-Die Gleichung y = x² + px + q. Wie in den Kopiervorlagen heißen die Zahlen p und q (im Schulbuch b und c). Aus ihr wird die Scheitelform mit der **quadratischen Ergänzung** (ab M). In Klasse 10 Kapitel 5 bleibt es bei p und q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Abschlussprüfung, und der Merkzettel sagt: „In der Prüfung heißen p und q oft b und c.“
+Die Gleichung y = x² + px + q. Wie in den Kopiervorlagen heißen die Zahlen p und q (im Schulbuch b und c). Aus ihr wird die Scheitelform mit der **quadratischen Ergänzung** (ab M). In Klasse 10 Kapitel 5 bleibt es bei p und q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Abschlussprüfung, und der Merkzettel sagt: „In der Prüfung heißen p und q oft b und c.“ Kapitel 7 schreibt wie Prüfung und Formelsammlung auf allen Stufen y = x² + bx + c.
 _Avoid_: allgemeine Form (die ist y = ax² + bx + c)
 
 **Nullstelle**:
@@ -306,7 +326,7 @@ Eine Stichprobe, etwa jede achte Aufgabe ab M: Der Schüler wählt aus vier Antw
 _Avoid_: Heftkontrolle (die macht die Lehrkraft von Hand)
 
 **Niveaustufe**:
-Eine von vier Anforderungsstufen einer Aufgabe: F (Grundlage: Basiskompetenzen mit größtmöglicher Unterstützung), G (grundlegendes Niveau, Hauptschulabschluss), M (mittleres Niveau, Realschulabschluss), E (erweitertes Niveau, Zugabe Richtung Gymnasium). Die Stufen unterscheiden sich in der Art der Anforderung, nicht in der Zahlengröße: F ein Schritt am Bild oder Material, G ein Standardverfahren, M mehrschrittig mit Übersetzen und Deuten, E Strukturen, Verallgemeinern und Begründen. F wird nie gewählt, sondern nur über die Grundlagen-Schleife erreicht (siehe ADR 0015).
+Eine von vier Anforderungsstufen einer Aufgabe: F (Grundlage: Basiskompetenzen mit größtmöglicher Unterstützung), G (grundlegendes Niveau, Hauptschulabschluss), M (mittleres Niveau, Realschulabschluss), E (erweitertes Niveau, Zugabe Richtung Gymnasium). Die Stufen unterscheiden sich in der Art der Anforderung, nicht in der Zahlengröße: F ein Schritt am Bild oder Material, G ein Standardverfahren, M mehrschrittig mit Übersetzen und Deuten, E Strukturen, Verallgemeinern und Begründen. F wird nie gewählt, sondern nur über die Grundlagen-Schleife erreicht (siehe ADR 0015). In Klasse 10 ist die Abschlussprüfung zum Realschulabschluss die Definition des M-Niveaus, und zwar die ganze Prüfung mit Teil A1, Teil A2 und Wahlteil B: Was schwerer ist als die Prüfung, ist E (ohne Zwischenfragen, rückwärts, mit Parameter, mit Fehlersuche), was leichter ist, ist G (geführt) oder F (ein Schritt am Bild).
 _Avoid_: Schwierigkeit, Level, Sterne, Siegel
 
 **Grundlage**:
@@ -1102,7 +1122,7 @@ Ein Export der Diagnose als PDF oder Excel-Datei; Namen werden erst beim Export 
 _Avoid_: Report, Ausdruck
 
 **Merkzettel**:
-Die Regel eines Lernziels in höchstens zwei Sätzen mit einem vorgerechneten Beispiel, neben der Aufgabe dieses Lernziels. Eine Rechnung im Beispiel steht wie im Heft. Jederzeit frei zugänglich, kostet keine Münzen und zählt nicht als Hilfekärtchen. An der Meilenstein-Tafel stehen die Merkzettel aller Lernziele des Meilensteins. Der Hinweis fürs Heft erscheint nur bei einer Heftaufgabe.
+Die Regel eines Lernziels in höchstens zwei Sätzen mit einem vorgerechneten Beispiel, neben der Aufgabe dieses Lernziels. Eine Rechnung im Beispiel steht wie im Heft. Jederzeit frei zugänglich, kostet keine Münzen und zählt nicht als Hilfekärtchen. An der Meilenstein-Tafel stehen die Merkzettel aller Lernziele des Meilensteins. Der Hinweis fürs Heft erscheint nur bei einer Heftaufgabe. Bei einer Aufgabe ohne Hilfsmittel (Klasse 10 Kapitel 7, Teil A1) ist der Merkzettel neben der Aufgabe ausgeblendet; an der Meilenstein-Tafel bleibt er zum Lernen stehen.
 _Avoid_: Regelheft, Spickzettel
 
 **Wortspeicher**:

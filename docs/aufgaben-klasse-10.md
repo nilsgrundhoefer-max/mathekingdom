@@ -1,10 +1,10 @@
 # Aufgaben Klasse 10: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (1776 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (2256 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 1776).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 2256).
 
 ## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
 
@@ -5534,6 +5534,1550 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies jede Angabe genau und lege zuers
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 12 Kugeln, sie sind rot oder blau. / Zwei Kugeln werden gleichzeitig gezogen. / Es gilt P(zwei rote Kugeln) = 1⁄11. / Ergänze die Teile a, b und c. / a) Anzahl der roten Kugeln: ▢ / b) P(zwei blaue Kugeln) = ▢⁄132 / c) P(zwei verschiedene Farben) = ▢⁄132 Lösung: a = **4**, b = **56**, c = **64**
 - `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Lege für die Tombola eine Tabelle mit Wahrscheinlichkeit und Gewinn an. / Es gibt 100 Lose, ein Los kostet 1 €. / Der Preis für ein Los wird um 1 € erhöht. / Begründe im Heft, wie sich der Erwartungswert für den Spieler ändert. / Kontrollwert: Der neue Erwartungswert ist ▢ €. _(Tabelle: Los | Anzahl | Gewinn / Hauptgewinn | 10 | 5 € / Trostpreis | 30 | 1 €)_ Lösung: a = **−1,20**
 
+## 10.7.1-K1: Ich kann ohne Hilfsmittel Körper erkennen, Netze zuordnen und Volumen und Oberfläche mit einfachen Zahlen berechnen und vergleichen.
+
+Grundlage, die F übt: Körper am Bild erkennen und das Volumen mit der fertigen Formel in einem Schritt berechnen
+
+Baut auf: 10.3.1-Z1 (Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen und die Grundfläche dafür selbst bestimmen.), 10.3.2-Y1 (Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen, auch über die Seitenhöhe, die Körperhöhe oder die Seitenkante.), 10.3.4-V1 (Ich kann das Volumen eines Kegels berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze in V = G · h_K ein, was du kennst. Die fehlende Zahl findest du, indem du teilst. *Beispiel:* V = 120 cm³, G = 24 cm²: 120 = 24 · h_K. h_K = 120 : 24 = 5 cm. *Lösungsschritt:* Decke die Lücke mit dem Finger zu. Überlege: Welche Zahl mal die andere ergibt das Volumen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat das Volumen V = 40 cm³. / Seine Grundfläche ist G = 10 cm² groß. / Ergänze die Körperhöhe. / 40 = 10 · ▢ _(Bild: koerper)_ Lösung: h = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne das Volumen der Pyramide. / G = 8 · 8 = ▢ cm² / V = G · h_K : 3 = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = 3 cm)_ Lösung: G = **64**, V = **64**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Der Kegel wird mit Wasser gefüllt und in den Zylinder gegossen. / Gib an, wie oft das geht, bis der Zylinder voll ist. _(Bild: Körper aus Zylinder, Pyramide, Maße 6 cm)_
+  - ☐ 1-mal
+  - ☐ 2-mal
+  - ☑ 3-mal
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Netz gehört zu einer Pyramide. / Kreuze dieses Netz an.
+  - ☑ A _(Bild: Netz einer Pyramide, Maße )_
+  - ☐ B _(Bild: Netz auf Karopapier: ein Kreisausschnitt, ein Kreis)_
+  - ☐ C _(Bild: Netz auf Karopapier: 2 Kreise, ein Rechteck)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kegel und Zylinder haben den gleichen Radius und die gleiche Körperhöhe. / Der Zylinder hat das Volumen 60 cm³. / Gib das Volumen des Kegels an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ 180 cm³
+  - ☑ 20 cm³
+  - ☐ 30 cm³
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Bild zeigt das Netz eines Kegels. / Kreuze das Netz des Kegels an.
+  - ☐ A _(Bild: Netz auf Karopapier: ein Kreis, ein Rechteck)_
+  - ☐ B _(Bild: Netz auf Karopapier: ein Kreisausschnitt)_
+  - ☑ C _(Bild: Netz auf Karopapier: ein Kreisausschnitt, ein Kreis)_
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K und O = 2 · G + M. Der Mantel ist der Umfang der Grundfläche mal die Körperhöhe. *Beispiel:* Dreieck 6 cm und 4 cm, h_K = 10 cm: G = 6 · 4 : 2 = 12 cm². V = 12 · 10 = 120 cm³. *Lösungsschritt:* Zeichne die Grundfläche flach ins Heft. Rechne sie aus, bevor du weitermachst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder und ein Prisma haben gleich große Grundflächen. / Beide Körper sind gleich hoch. / Vergleiche die Volumen.
+  - ☐ Der Zylinder hat das größere Volumen.
+  - ☐ Das Prisma hat das größere Volumen.
+  - ☑ Beide Volumen sind gleich groß.
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Pyramide und ein Prisma haben die gleiche Grundfläche. / Beide Körper sind gleich hoch. / Vergleiche die Volumen.
+  - ☑ Die Pyramide hat ein Drittel vom Volumen des Prismas.
+  - ☐ Beide Volumen sind gleich groß.
+  - ☐ Die Pyramide hat die Hälfte vom Volumen des Prismas.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder (r = 4 cm, h_K = 5 cm) ist voll Wasser. / Das Wasser wird in einen Kegel mit gleichem Radius gegossen. / Entscheide, wie hoch der Kegel mindestens sein muss.
+  - ☐ 5 cm
+  - ☐ 10 cm
+  - ☑ 15 cm
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel wird längs durch die Spitze in zwei Hälften geschnitten. / Gib die Form des Achsenschnitts an. _(Bild: Pyramide)_
+  - ☑ ein gleichschenkliges Dreieck
+  - ☐ ein Kreis
+  - ☐ ein Rechteck
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die rechte Dose hat den doppelten Radius der linken Dose. / Beide Dosen sind gleich hoch. / Gib an, wie viel mehr in die rechte Dose passt. _(Bild: Körper aus Zylinder, Zylinder)_
+  - ☐ doppelt so viel
+  - ☑ viermal so viel
+  - ☐ achtmal so viel
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel wird auf einen Zylinder geklebt. / Gib die Klebefläche an. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☐ der Mantel des Kegels
+  - ☑ der Kreis zwischen Zylinder und Kegel
+  - ☐ der Boden des Zylinders
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne zuerst das Volumen des Quaders. Für die Pyramide gilt: V = G · h_K : 3. *Lösungsschritt:* Stelle die Formel der Pyramide nach h_K um: h_K = 3 · V : G.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Quader ist 10 cm lang, 5 cm breit und 2 cm hoch. / Eine quadratische Pyramide mit der Grundkante 5 cm hat das gleiche Volumen. / Berechne die Körperhöhe der Pyramide. Lösung: **12 cm**. Typische Fehler: 4 (pyr-drittel-vergessen), 100 (sach-schritt-vergessen), 2 (prisma-pyramide).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Quader ABCDEFGH läuft ein Streckenzug von A über F nach C: erst über die vordere, dann über die rechte Seitenfläche. / Kreuze das Netz an, in dem der Streckenzug richtig eingezeichnet ist. _(Bild: koerper)_
+  - ☐ A _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☑ B _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☐ C _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+  - ☐ D _(Bild: Netz auf Karopapier: 6 eckige Flächen, eingezeichneter Streckenzug)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine hohle quadratische Pyramide hat die Grundkante 4 cm und die Körperhöhe 12 cm. / Sie ist ganz mit Wasser gefüllt. Das Wasser wird in ein quadratisches Prisma mit der Grundkante 2 cm gegossen. / Berechne, wie hoch das Wasser im Prisma steht. Lösung: **16 cm**. Typische Fehler: 48 (pyr-drittel-vergessen), 64 (sach-schritt-vergessen), 12 (prisma-pyramide).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Körper die Formel für sein Volumen zu. Lösung: Zylinder → π · r² · h_K, Kegel → 1⁄3 · π · r² · h_K, Kugel → 4⁄3 · π · r³, Pyramide → 1⁄3 · G · h_K
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über gerade Pyramiden. / Kreuze alle richtigen Aussagen an.
+  - ☐ Für den Mantel einer Pyramide rechnet man mit der Körperhöhe.
+  - ☑ Die Seitenkante einer quadratischen Pyramide ist länger als ihre Seitenhöhe.
+  - ☑ Verdoppelt man die Körperhöhe, dann verdoppelt sich das Volumen der Pyramide.
+  - ☑ Die Seitenhöhe einer Pyramide ist immer länger als ihre Körperhöhe.
+- `06` AFB III · _Argumentieren_ · Ben behauptet: „Ein Kegelglas, das bis zur halben Höhe gefüllt ist, ist halb voll.“ / Beurteile die Behauptung und begründe.
+  - ☐ Richtig: halbe Höhe heißt halbes Volumen.
+  - ☐ Falsch: Es ist ein Viertel, denn der Radius wird quadriert.
+  - ☑ Falsch: Der gefüllte Teil ist ein Kegel mit halbem Radius und halber Höhe, also nur ein Achtel des Volumens.
+  - ☐ Falsch: Es ist ein Drittel, wegen des Faktors 1⁄3 in der Formel.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper oder seine Grundfläche in bekannte Teile. Schreibe für den Oberflächeninhalt jede Fläche einzeln auf, damit keine fehlt und keine doppelt zählt.
+
+- `01` AFB I · _Argumentieren_ · Bei einem Zylinder wird der Radius verdoppelt und die Körperhöhe halbiert. / Begründe, wie sich das Volumen ändert.
+  - ☐ Es bleibt gleich, denn das Doppelte und die Hälfte heben sich auf.
+  - ☐ Es vervierfacht sich, denn r steht im Quadrat.
+  - ☐ Es halbiert sich, denn die Körperhöhe wird halbiert.
+  - ☑ Es verdoppelt sich, denn r² wird viermal so groß und h_K halb so groß.
+- `02` AFB II · _Argumentieren_ · Bei einer quadratischen Pyramide werden die Grundkante und die Körperhöhe verdoppelt. / Begründe, wie sich das Volumen ändert.
+  - ☐ Es wird sechsmal so groß, denn 2 · 3 = 6.
+  - ☐ Es wird viermal so groß, denn zwei Längen werden verdoppelt.
+  - ☐ Es verdoppelt sich, denn alle Längen werden verdoppelt.
+  - ☑ Es wird achtmal so groß, denn G wird viermal und h_K zweimal so groß.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Bei einem Kegel werden der Radius und die Mantellinie beide verdreifacht. / Entscheide und begründe, wie sich der Oberflächeninhalt ändert.
+  - ☑ Er wird 9-mal so groß, denn in π · r² und in π · r · s stecken je zwei Längen.
+  - ☐ Er wird 6-mal so groß, denn zwei Längen ändern sich.
+  - ☐ Er wird 3-mal so groß, denn jede Länge wird 3-mal so groß.
+  - ☐ Er wird 27-mal so groß, denn der Kegel ist ein Körper.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Emre behauptet: „Ist die Mantellinie doppelt so lang wie der Radius, dann ist der Mantel abgewickelt ein Halbkreis.“ / Prüfe die Behauptung am Kegel mit r = 4 cm und s = 8 cm und begründe.
+  - ☐ Stimmt nicht: α = 360° : 8 = 45°.
+  - ☐ Stimmt nicht: α = 360° · 8 : 4 = 720°.
+  - ☐ Stimmt nicht: Der Mantel ist immer ein Viertelkreis.
+  - ☑ Stimmt: α = 360° · 4 : 8 = 180°.
+- `05` AFB II · _Argumentieren_ · Ida füllt einen Kegel mit Sand und schüttet ihn in eine Halbkugel. Kegel und Halbkugel haben den Radius r, der Kegel ist auch r hoch. Nach zwei Kegeln ist die Halbkugel genau voll. / Begründe mit dem Versuch die Formel für das Volumen der Kugel.
+  - ☐ Die Kugel ist rund, deshalb kommt π zweimal vor: V = π² · r³.
+  - ☐ Zwei Kegel füllen die Halbkugel, also zwei die Kugel: V = 2⁄3 · π · r³.
+  - ☐ Der Versuch zeigt, dass Kegel und Kugel das gleiche Volumen haben.
+  - ☑ Zwei Kegel füllen die Halbkugel, also vier die Kugel: V = 4 · 1⁄3 · π · r² · r = 4⁄3 · π · r³.
+- `06` AFB III · _Argumentieren_ · Ein Kegel, eine Halbkugel und ein Zylinder haben denselben Radius r. Kegel und Zylinder haben die Körperhöhe r. / Begründe, in welchem Verhältnis die drei Volumen stehen.
+  - ☐ 1 : 1 : 3, denn Kegel und Halbkugel haben beide ein Drittel.
+  - ☐ 1 : 2 : 4, denn die Halbkugel ist doppelt und der Zylinder viermal so groß.
+  - ☐ 1 : 4 : 3, denn die Kugel hat 4⁄3 · π · r³.
+  - ☑ 1 : 2 : 3, denn die Volumen sind 1⁄3 · π · r³, 2⁄3 · π · r³ und π · r³.
+
+## 10.7.1-D1: Ich kann ohne Hilfsmittel Sinus, Kosinus und Tangens im rechtwinkligen Dreieck als Seitenverhältnis aufschreiben und Aussagen dazu prüfen.
+
+Grundlage, die F übt: Im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete am Bild benennen
+
+Baut auf: 10.1.1-S1 (Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.), 10.1.6-U1 (Ich kann Sinus und Kosinus am Einheitskreis ablesen, auch für Winkel über 90°.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche zuerst den rechten Winkel. Die Seite gegenüber ist die Hypotenuse. Die Ankathete liegt am Winkel an. Die Gegenkathete liegt ihm gegenüber. *Beispiel:* Rechter Winkel bei C: Die Hypotenuse ist c. Zu α ist a die Gegenkathete und b die Ankathete. *Lösungsschritt:* Zeige mit dem Finger auf den Winkel. Welche Seiten berühren ihn?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Hypotenuse an. _(Bild: figur)_
+  - ☐ Seite b
+  - ☑ Seite c
+  - ☐ Seite a
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Gegenkathete zu α an. _(Bild: figur)_
+  - ☐ Seite b
+  - ☑ Seite a
+  - ☐ Seite c
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Ankathete zu α an. _(Bild: figur)_
+  - ☑ Seite b
+  - ☐ Seite a
+  - ☐ Seite c
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel α markiert. / Ordne jeder Seite ihren Namen zu. _(Bild: figur)_ Lösung: Seite c → Hypotenuse, Seite b → Ankathete zu α, Seite a → Gegenkathete zu α
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel α markiert. / Kreuze an: tan α = … _(Bild: figur)_
+  - ☐ a : c
+  - ☐ b : a
+  - ☑ a : b
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Leiter ist 6 m lang. / Sie steht im Winkel 65° zum Boden. / Kreuze die richtige Rechnung für die Höhe h an. _(Bild: figur)_
+  - ☑ h = 6 · sin 65°
+  - ☐ h = 6 : sin 65°
+  - ☐ h = 6 · tan 65°
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* sin = Gegenkathete : Hypotenuse. cos = Ankathete : Hypotenuse. tan = Gegenkathete : Ankathete. Geh immer vom Winkel aus, den du betrachtest. *Beispiel:* Rechter Winkel bei C, Winkel β bei B: sin β = b : c, cos β = a : c, tan β = b : a. *Lösungsschritt:* Markiere den Winkel. Schreibe an jede Seite H, G oder A.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Gegenkathete zu β an. _(Bild: figur)_
+  - ☑ Seite b
+  - ☐ Seite c
+  - ☐ Seite a
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: sin β = … _(Bild: figur)_
+  - ☐ c : b
+  - ☐ b : a
+  - ☑ b : c
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild ist der Winkel β markiert. / Ordne zu. _(Bild: figur)_ Lösung: tan β → b : a, cos β → a : c, sin β → b : c
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: tan α = … _(Bild: figur)_
+  - ☐ b : c
+  - ☑ a : b
+  - ☐ b : a
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Bild sind α und β markiert. / Kreuze alle richtigen Aussagen an. _(Bild: figur)_
+  - ☑ cos β = a : c
+  - ☐ tan β = a : b
+  - ☐ sin β = a : c
+  - ☑ sin α = a : c
+- `06` AFB III · _Argumentieren_ · Noah sagt: Die Seite c ist immer die Hypotenuse. / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / Hier liegt der rechte Winkel bei B. / Die Hypotenuse ist b.
+  - ☐ Stimmt. / Die Seite c heißt in jedem Dreieck Hypotenuse. / Das gilt immer.
+  - ☐ Stimmt nicht. / Die Hypotenuse ist die kürzeste Seite.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Hypotenuse gegenüber vom rechten Winkel. Vom betrachteten Winkel aus: Ankathete liegt an, Gegenkathete liegt gegenüber. *Lösungsschritt:* Schreibe an jede Seite H, G oder A. Stelle dann das Verhältnis auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: sin γ = … _(Bild: figur)_
+  - ☐ A̅C̅ : A̅B̅
+  - ☑ A̅B̅ : A̅C̅
+  - ☐ A̅B̅ : B̅C̅
+  - ☐ B̅C̅ : A̅C̅
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne ohne Taschenrechner die Werte für den Winkel φ. / sin φ = ▢ / cos φ = ▢ / tan φ = ▢ _(Bild: figur)_ Lösung: s = **0,6**, c = **0,8**, t = **0,75**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Lies die Werte am Einheitskreis ab. / sin α = ▢ / cos α = ▢ _(Bild: einheitskreis)_ Lösung: s = **−0,6**, c = **−0,8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die passende Gleichung für x an. _(Bild: figur)_
+  - ☐ sin 58° = x : 8
+  - ☐ cos 58° = 8 : x
+  - ☑ cos 58° = x : 8
+  - ☐ tan 58° = x : 8
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Winkel zwischen 0° und 360° mit cos α = −0,5. / α₁ = ▢° / α₂ = ▢° _(Bild: einheitskreis)_ Lösung: a = **120**, b = **240**
+- `06` AFB III · _Argumentieren_ · Ole sagt: Zu sin α = 0,5 gibt es zwischen 0° und 360° nur den Winkel 30°. / Beurteile. _(Bild: einheitskreis)_
+  - ☑ Stimmt nicht. Auch 150° hat den Sinuswert 0,5, denn sin(180° − 30°) = sin 30°.
+  - ☐ Stimmt. Der Taschenrechner zeigt nur 30°.
+  - ☐ Stimmt nicht. Auch 60° hat den Sinuswert 0,5.
+  - ☐ Stimmt nicht. Auch 210° hat den Sinuswert 0,5.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Sinus, Kosinus und Tangens gelten nur im rechtwinkligen Dreieck. Suche das Teildreieck mit dem rechten Winkel, in dem der Winkel liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an: sin α = … _(Bild: figur)_
+  - ☑ C̅D̅ : A̅C̅
+  - ☐ C̅D̅ : A̅B̅
+  - ☐ B̅C̅ : A̅B̅
+  - ☐ A̅D̅ : A̅C̅
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme sin α im großen Dreieck ABC. / Berechne damit ohne Taschenrechner die Länge der Höhe C̅D̅. / sin α = ▢ / C̅D̅ = ▢ cm _(Bild: figur)_ Lösung: s = **0,6**, h = **4,8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Im rechtwinkligen Dreieck ABC liegt der rechte Winkel bei C. / Kreuze alle richtigen Aussagen an. _(Bild: figur)_
+  - ☑ tan α · tan β = 1
+  - ☑ tan α = sin α : cos α
+  - ☐ sin α = sin β
+  - ☑ sin α = cos β
+  - ☐ sin α + cos α = 1
+- `04` AFB III · _Argumentieren_ · Lena stellt für das Dreieck auf: tan δ = D̅F̅ : E̅F̅ / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. Richtig ist tan δ = E̅F̅ : D̅F̅.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist tan δ = E̅F̅ : D̅E̅.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Dreieck ABC liegt der rechte Winkel bei C. Es gilt sin α = 0,6 und c = 20 cm. / Berechne ohne Taschenrechner: / a = ▢ cm / b = ▢ cm / tan α = ▢ Lösung: a = **12**, b = **16**, t = **0,75**
+- `06` AFB III · _Argumentieren_ · Begründe: Für jeden spitzen Winkel α im rechtwinkligen Dreieck gilt (sin α)² + (cos α)² = 1.
+  - ☐ Der Taschenrechner zeigt für 30° genau 1 an. Ein Beispiel reicht als Begründung, also gilt es für jeden Winkel.
+  - ☑ (a : c)² + (b : c)² = (a² + b²) : c². Nach dem Satz des Pythagoras ist a² + b² = c², also ergibt sich 1.
+  - ☐ Es gilt sin α = cos α, also ist jeder Summand 1 : 2.
+  - ☐ sin α + cos α = 1, also gilt das auch für die Quadrate.
+
+## 10.7.2-Z1: Ich kann ohne Hilfsmittel mit Zehnerpotenzen rechnen, Zahlen in Zehnerpotenzschreibweise vergleichen und fehlende Zahlen bestimmen.
+
+Grundlage, die F übt: Zehnerpotenzen als Zahl schreiben und Zahlen als Zehnerpotenz
+
+Baut auf: 10.2.4-W1 (Ich kann Zahlen in die wissenschaftliche Schreibweise und zurück umwandeln, auch mit Vorsätzen wie Kilo, Mega, Milli und Mikro.), 10.2.6-P1 (Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Exponent der Zehnerpotenz zählt die Stellen. Bei 10⁴ rückt das Komma um 4 Stellen nach rechts. Bei 10⁻⁴ rückt es um 4 Stellen nach links. *Beispiel:* 3 · 10⁴ = 3 · 10 000 = 30 000. *Lösungsschritt:* Schreibe zuerst die Zehnerpotenz als Zahl. Multipliziere dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10⁴ heißt: 10 · 10 · 10 · 10. / Ergänze: 10⁴ = ▢ _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 1 0 0 0 0)_ Lösung: a = **10000**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10⁶ = 1 000 000 / Ergänze: 3 · 10⁶ = ▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 3 0 0 0 0 0 0)_ Lösung: a = **3000000**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe mit einer Zehnerpotenz. / Ergänze den Exponenten: 60 000 = 6 · 10▢ _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 6 0 0 0 0)_ Lösung: hoch = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze die Zahl zu 4,8 · 10⁵ an. _(Bild: Stellenwerttafel, Spalten HT ZT T H Z E: 4 8 0 0 0 0)_
+  - ☐ 4 800 000
+  - ☑ 480 000
+  - ☐ 48 000
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 10⁵ : 10▢ = 10² Lösung: hoch = **3**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 3▢ = 1⁄9 Lösung: hoch = **−2**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wissenschaftliche Schreibweise: Die Vorzahl liegt zwischen 1 und 10. Der Exponent zählt die Stellen, um die das Komma rückt. Kleine Zahlen haben einen negativen Exponenten. *Beispiel:* 45 000 = 4,5 · 10⁴. Das Komma rückt um 4 Stellen. *Lösungsschritt:* Setze das Komma hinter die erste Ziffer außer 0. Zähle dann die Stellen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 6 400 000 = ▢ · 10▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 6 4 0 0 0 0 0)_ Lösung: a = **6,4**, hoch = **6**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,052 = ▢ · 10▢ Lösung: a = **5,2**, hoch = **−2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Taschenrechner zeigt 5,2E−5 an. / Das E steht für „mal 10 hoch“. / Ergänze den Exponenten: 5,2 · 10▢ Lösung: hoch = **−5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Dezimalzahl. / 4,5 · 10⁻⁴ = ▢ Lösung: a = **0,00045**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 3 · 10▢ = 0,003 Lösung: hoch = **−3**
+- `06` AFB III · _Argumentieren_ · Ali rechnet: 0,05 = 5 · 10². / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 5 · 10⁻³.
+  - ☑ Stimmt nicht. / Richtig ist 5 · 10⁻².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle zuerst die Vorzahl zwischen 1 und 10. Wird die Vorzahl kleiner, wird der Exponent größer. Wird die Vorzahl größer, wird der Exponent kleiner. *Lösungsschritt:* Setze das Komma hinter die erste Ziffer außer 0. Gleiche dann den Exponenten aus: Für jede Stelle, um die das Komma nach links rückt, wird er um 1 größer.
+
+- `01` AFB I · _Probleme lösen_ · Vergleiche die drei Zahlen. / Kreuze die größte Zahl an.
+  - ☐ 5 · 10⁻⁵
+  - ☑ 1,2 · 10⁻⁴
+  - ☐ 9,8 · 10⁻⁶
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √(8 · ▢) − √4 = 2 Lösung: a = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / (2²)▢ : 2² = 2² Lösung: hoch = **2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,64 · 10⁻⁶ = ▢ · 10▢ Lösung: a = **6,4**, hoch = **−7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die vier Zahlen der Größe nach. / 3 · 10⁶ | 0,5 · 10⁶ | 45 · 10³ | 4,5 · 10⁵ / Kreuze die richtige Reihenfolge an.
+  - ☑ 45 · 10³ < 4,5 · 10⁵ < 0,5 · 10⁶ < 3 · 10⁶
+  - ☐ 45 · 10³ < 4,5 · 10⁵ < 3 · 10⁶ < 0,5 · 10⁶
+  - ☐ 3 · 10⁶ < 0,5 · 10⁶ < 4,5 · 10⁵ < 45 · 10³
+  - ☐ 0,5 · 10⁶ < 3 · 10⁶ < 4,5 · 10⁵ < 45 · 10³
+- `06` AFB III · _Argumentieren_ · Lena rechnet: (3y⁴)² = 3y⁸. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 6y⁸.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 9y⁶.
+  - ☑ Stimmt nicht. Richtig ist 9y⁸.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe Wurzeln als Potenzen und Zahlen in wissenschaftlicher Schreibweise. Stelle Gleichungen Schritt für Schritt um und mache die Probe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahlen müssen eingesetzt werden? / Der Bruch ist gekürzt. / 32▢⁄▢ = 8 Lösung: hochz = **3**, hochn = **5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,036 · 10⁸ = ▢ · 10▢ Lösung: a = **3,6**, hoch = **6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √(▢ · 10⁻⁴) = 7 · 10⁻² Lösung: a = **49**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahl a · 10ⁿ steht in wissenschaftlicher Schreibweise. / Sie wird mit 100 multipliziert. / Kreuze an, was sich ändert.
+  - ☐ Der Exponent wird 100-mal so groß.
+  - ☑ Der Exponent wird um 2 größer.
+  - ☐ Der Exponent wird um 2 kleiner.
+  - ☐ Die Vorzahl wird 100-mal so groß.
+- `05` AFB II · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Tom rechnet: (x¹⁄² · x³⁄²)² = x³⁄². / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist x³.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist x³⁄⁴.
+  - ☐ Stimmt nicht. Richtig ist x².
+  - ☑ Stimmt nicht. Richtig ist x⁴.
+- `06` AFB III · _Argumentieren_ · Paul rechnet: 0,25 · 10⁻⁴ = 2,5 · 10⁻³. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 2,5 · 10⁵.
+  - ☑ Stimmt nicht. Richtig ist 2,5 · 10⁻⁵.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 2,5 · 10⁻⁴.
+
+## 10.7.2-T1: Ich kann Muster aus Plättchen fortsetzen, die Anzahl für eine spätere Figur bestimmen und passende Terme für die Stelle n erkennen.
+
+Grundlage, die F übt: Ein Muster aus Plättchen fortsetzen und die Plättchen der nächsten Figur zählen
+
+Baut auf: 7.3.1-V1 (Ich kann Terme zu Texten und Bildern zuordnen, in Worten beschreiben und aufstellen.), 7.3.5-D2 (Ich kann ausmultiplizieren und zusammenfassen und prüfen, ob zwei Terme gleichwertig sind.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Plättchen in jeder Figur. Schau dann, wie viele von Figur zu Figur dazukommen. *Beispiel:* Ein Muster hat 6, 11 und 16 Plättchen. Es kommen immer 5 dazu. Die nächste Figur hat 16 + 5 = 21 Plättchen. *Lösungsschritt:* Schreibe die Anzahlen der Figuren nebeneinander auf. Rechne von Figur zu Figur weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Bestimme die Anzahl der Plättchen in Figur 3. _(Bild: muster)_ Lösung: **8**. Typische Fehler: 6 (sach-frage-verfehlt), 12 (muster-proportional).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Von Figur zu Figur kommen immer gleich viele Plättchen dazu. / Bestimme, wie viele Plättchen dazukommen. _(Bild: muster)_ Lösung: **3**. Typische Fehler: 5 (sach-frage-verfehlt), 8 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 4. _(Bild: muster)_ Lösung: **14**. Typische Fehler: 11 (sach-frage-verfehlt), 12 (muster-nur-zuwachs), 20 (muster-proportional).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Ergänze die Anzahl der Plättchen. / Figur 3: ▢ / Figur 4: ▢ _(Bild: muster)_ Lösung: a = **8**, b = **10**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 5. _(Bild: muster)_ Lösung: **18**. Typische Fehler: 15 (sach-frage-verfehlt), 30 (muster-proportional).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Kreuze an, wie das Muster wächst. _(Bild: muster)_
+  - ☑ Es kommen immer 3 Plättchen dazu.
+  - ☐ Die Anzahl verdoppelt sich immer.
+  - ☐ Es kommen immer 4 Plättchen dazu.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Plättchen in jeder Figur. Schau dann, wie viele von Figur zu Figur dazukommen. *Beispiel:* Ein Muster hat 6, 11 und 16 Plättchen. Es kommen immer 5 dazu. Die nächste Figur hat 16 + 5 = 21 Plättchen. *Lösungsschritt:* Schreibe die Anzahlen der Figuren nebeneinander auf. Rechne von Figur zu Figur weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 6. _(Bild: muster)_ Lösung: **21**. Typische Fehler: 18 (sach-frage-verfehlt), 36 (muster-proportional).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Ergänze die Anzahl der Plättchen. / Figur 4: ▢ / Figur 5: ▢ / Figur 6: ▢ _(Bild: muster)_ Lösung: a = **13**, b = **16**, c = **19**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 8. _(Bild: muster)_ Lösung: **33**. Typische Fehler: 29 (sach-frage-verfehlt), 32 (muster-nur-zuwachs), 40 (muster-proportional).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Kreuze den Term für die Anzahl der Plättchen in Figur n an. _(Bild: muster)_
+  - ☑ 4 · n + 4
+  - ☐ n + 7
+  - ☐ 4 · n
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Für die Anzahl der Plättchen in Figur n gilt der Term 3 · n + 3. / Berechne die Anzahl der Plättchen in Figur 10. _(Bild: muster)_ Lösung: **33**. Typische Fehler: 30 (muster-nur-zuwachs), 60 (muster-proportional), 16 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Ben sagt: / „Figur 6 hat doppelt so viele Plättchen wie Figur 3.“ / Beurteile die Aussage von Ben. _(Bild: muster)_
+  - ☑ Stimmt nicht. / Figur 3 hat 13 und Figur 6 hat 25 Plättchen.
+  - ☐ Stimmt nicht. / Figur 3 hat 13 und Figur 6 hat 21 Plättchen.
+  - ☐ Stimmt. / Figur 3 hat 13 und Figur 6 hat 26 Plättchen.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Plättchen in jeder Figur. Schau dann, wie viele von Figur zu Figur dazukommen. *Lösungsschritt:* Schreibe die Anzahlen der Figuren nebeneinander auf. Rechne von Figur zu Figur weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 7. _(Bild: muster)_ Lösung: **32**. Typische Fehler: 28 (sach-frage-verfehlt), 56 (muster-proportional).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Kreuze alle Terme an, die die Anzahl der Plättchen in Figur n angeben. _(Bild: muster)_
+  - ☑ 4 · (n − 1) + 5
+  - ☑ 4 · n + 1
+  - ☐ 4 · n
+  - ☐ n + 4
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 20. _(Bild: muster)_ Lösung: **43**. Typische Fehler: 41 (sach-frage-verfehlt), 40 (muster-nur-zuwachs), 100 (muster-proportional).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Ergänze die Anzahl der Plättchen. / Figur 5: ▢ / Figur 10: ▢ _(Bild: muster)_ Lösung: a = **12**, b = **22**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Zwei der Terme geben die Anzahl der Plättchen in Figur n an. Kreuze beide an. _(Bild: muster)_
+  - ☑ 2 · n + 3
+  - ☐ 3 · n + 2
+  - ☑ 2 · (n + 1) + 1
+  - ☐ 2 · n
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. Finn behauptet: „Es gibt eine Figur mit genau 30 Plättchen.“ / Überprüfe die Behauptung. _(Bild: muster)_
+  - ☐ Stimmt. Es ist Figur 13.
+  - ☑ Stimmt nicht. Figur 14 hat 29 und Figur 15 hat 31 Plättchen.
+  - ☐ Stimmt. Es ist Figur 14.
+  - ☐ Stimmt. Es ist Figur 15.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Plättchen in jeder Figur. Schau dann, wie viele von Figur zu Figur dazukommen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Anzahl der Plättchen in Figur 6. _(Bild: muster)_ Lösung: **48**. Typische Fehler: 35 (sach-frage-verfehlt), 36 (muster-nur-erste-figur).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Stelle einen Term für die Anzahl der Plättchen in Figur n auf. / ▢ · n + ▢ _(Bild: muster)_ Lösung: a = **3**, b = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Nummer der Figur mit genau 106 Plättchen. _(Bild: muster)_ Lösung: **35**. Typische Fehler: 36 (sach-frage-verfehlt), 34 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Kreuze alle Terme an, die die Anzahl der Plättchen in Figur n angeben. _(Bild: muster)_
+  - ☑ n² + 2
+  - ☑ n · n + 2
+  - ☐ n²
+  - ☐ n² + 3
+  - ☐ 3 · n
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Das Muster geht immer so weiter. / Bestimme die Nummer der ersten Figur mit mehr als 100 Plättchen. _(Bild: muster)_ Lösung: **25**. Typische Fehler: 24 (sach-frage-verfehlt), 26 (muster-nur-zuwachs).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein Muster aus Plättchen. / Emre behauptet: „Von Figur zu Figur kommen immer gleich viele Plättchen dazu.“ / Überprüfe die Behauptung. _(Bild: muster)_
+  - ☐ Stimmt. Es kommen immer 5 Plättchen dazu.
+  - ☐ Stimmt nicht. Zuerst kommen 5 Plättchen dazu, dann 10.
+  - ☑ Stimmt nicht. Zuerst kommen 5 Plättchen dazu, dann 7.
+  - ☐ Stimmt. Es kommen immer 7 Plättchen dazu.
+
+## 10.7.3-W1: Ich kann ohne Hilfsmittel Wahrscheinlichkeiten an Würfel, Glücksrad und Baumdiagramm bestimmen.
+
+Grundlage, die F übt: Wahrscheinlichkeiten an Tabelle, Glücksrad und fertigem Baumdiagramm ablesen
+
+Baut auf: 10.6.1-L1 (Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen, auch am Glücksrad mit verschieden großen Feldern und über das Gegenereignis.), 10.6.2-Z1 (Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit Zurücklegen mit der Produktregel und der Summenregel berechnen, auch für zwei Würfel.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei zwei Würfeln zählst du die Felder der Tabelle: günstige Felder durch 36. Im Baumdiagramm multiplizierst du entlang des Pfades. *Beispiel:* Augensumme kleiner als 4: Die Felder 1 + 1, 1 + 2 und 2 + 1 passen. 3⁄36 = 1⁄12. *Lösungsschritt:* Zähle die markierten Felder oder suche die Pfade. Schreibe den Bruch und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einer ungeraden Augensumme sind markiert. / Bestimme die Wahrscheinlichkeit für eine ungerade Augensumme. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 18 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄2**. Typische Fehler: 18⁄11 (laplace-immer), 6⁄11 (laplace-immer), 1⁄36 (sach-schritt-vergessen), 1⁄18 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einer Augensumme kleiner als 4 sind markiert. / Bestimme die Wahrscheinlichkeit für eine Augensumme kleiner als 4. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 3 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄12**. Typische Fehler: 3⁄11 (laplace-immer), 11⁄12 (sach-frage-verfehlt), 1⁄4 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote, 4 blaue und 2 grüne Kugeln. / Eine Kugel wird gezogen. / Bestimme die Wahrscheinlichkeit für „nicht Grün“. / Kürze vollständig. _(Bild: Beutel mit 9 Kugeln: rot, rot, rot, blau, blau, blau, blau, grün, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄9**. Typische Fehler: 2⁄9 (gegenereignis-falsch), 7⁄2 (guenstig-durch-unguenstig), 2⁄3 (laplace-immer).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Es wird zweimal gedreht. / Am Ende jedes Pfades steht seine Wahrscheinlichkeit. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄4 → [R 1⁄4, B 3⁄4], B 3⁄4 → [R 1⁄4, B 3⁄4], Ergebnisse am Ende, Werte R-R 1⁄16, R-B 3⁄16, B-R 3⁄16, B-B 9⁄16, markiert R-R, B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄8**. Typische Fehler: 1⁄16 (sach-schritt-vergessen), 3⁄8 (sach-frage-verfehlt), 9⁄256 (pfade-multipliziert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄5 → [R 2⁄4, B 2⁄4], B 2⁄5 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende, Werte R-B 6⁄20, B-R 6⁄20, markiert R-B, B-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄10 (gleichzeitig-ein-pfad), 2⁄5 (sach-frage-verfehlt), 12⁄25 (ohne-zuruecklegen-gleich).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Die erste Kugel wird wieder zurückgelegt. / Ergänze die Rechnung für den markierten Pfad. / 3⁄5 · 2⁄5 = ▢⁄25 _(Bild: Baumdiagramm: R 3⁄5 → [R 3⁄5, B 2⁄5], B 2⁄5 → [R 3⁄5, B 2⁄5], Ergebnisse am Ende, markiert R-B)_ Lösung: a = **6**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies genau: mit oder ohne Zurücklegen. Entlang eines Pfades multiplizierst du, mehrere Pfade addierst du. Beim Erwartungswert ziehst du den Einsatz ab. *Beispiel:* Zwei Würfel, Augensumme größer als 10: 3 Felder von 36, also 1⁄12. *Lösungsschritt:* Schreibe das Ereignis in Worten auf. Suche seine Felder oder Pfade und rechne.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Bestimme P(Augensumme mindestens 10). / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 6⁄11 (laplace-immer), 5⁄6 (sach-frage-verfehlt), 7⁄36 (sach-schritt-vergessen), 5⁄36 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 6 gleich große Felder: 2 rote und 4 blaue. / Es wird zweimal gedreht. / Bestimme P(zweimal Rot). / Kürze vollständig. _(Bild: Glücksrad mit 6 gleich großen Feldern: blau, blau, rot, rot, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄9**. Typische Fehler: 2⁄3 (pfad-addiert), 1⁄3 (sach-schritt-vergessen), 1⁄15 (ohne-zuruecklegen-gleich).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(zwei gleiche Farben). / Kürze vollständig. _(Bild: Beutel mit 6 Kugeln: rot, rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 1⁄15 (sach-schritt-vergessen), 5⁄9 (ohne-zuruecklegen-gleich), 8⁄15 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 6 gleich große Felder: 4 rote und 2 blaue. / Es wird zweimal gedreht. / Zwei Äste im Baumdiagramm sind leer. / Ergänze sie. / (a) = ▢⁄6 / (b) = ▢⁄6 _(Bild: Baumdiagramm: R (a) → [R 4⁄6, B 2⁄6], B 2⁄6 → [R 4⁄6, B (b)], Ergebnisse am Ende)_ Lösung: a = **4**, b = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 11 gleich große Felder: 4 rote, 3 blaue und 4 grüne. / Bestimme P(nicht Grün). / Kürze vollständig. _(Bild: Glücksrad mit 11 gleich großen Feldern: rot, grün, rot, grün, blau, rot, blau, grün, rot, blau, grün)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄11**. Typische Fehler: 4⁄11 (sach-frage-verfehlt), 7⁄4 (guenstig-durch-unguenstig), 2⁄3 (laplace-immer).
+- `06` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Emre sagt: „Eine gerade Augensumme ist wahrscheinlicher als eine ungerade.“ / Beurteile die Aussage. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Die ungerade Augensumme ist wahrscheinlicher.
+  - ☑ Stimmt nicht. / Beide haben die Wahrscheinlichkeit 18⁄36 = 1⁄2.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bearbeite die Teile der Reihe nach. Prüfe bei „höchstens“ und „mindestens“ das Gegenereignis und bei zwei verschiedenen Ergebnissen beide Reihenfolgen. *Lösungsschritt:* Schreibe zu jedem Teil das Ereignis in Worten auf. Zähle seine Felder oder rechne seine Pfade.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Bestimme die Wahrscheinlichkeiten. / a) P(gerade Augensumme) = ▢⁄36 / b) P(Augensumme kleiner als 4) = ▢⁄36 / c) P(Augensumme mindestens 4) = ▢⁄36 Lösung: a = **18**, b = **3**, c = **33**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Glücksrad wird zweimal gedreht. / Bestimme P(erst Blau, dann Grün). / Kürze vollständig. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (60°), blau (120°), grün (180°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄6**. Typische Fehler: 1⁄9 (felder-statt-groesse), 5⁄6 (pfad-addiert), 1⁄3 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 7 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei rote Kugeln) = ▢⁄72 / b) P(zwei verschiedene Farben) = ▢⁄72 / c) P(mindestens eine rote Kugel) = ▢⁄72 _(Bild: Beutel mit 9 Kugeln: rot, rot, blau, blau, blau, blau, blau, blau, blau)_ Lösung: a = **2**, b = **28**, c = **30**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat verschieden große Felder. / Das Feld Rot hat den Winkel 90°. / Bestimme P(Rot). / Kürze vollständig. _(Bild: Glücksrad mit 4 verschieden großen Feldern: rot (90°), blau (60°), grün (150°), orange (60°))_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄4**. Typische Fehler: 3⁄4 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für zwei gleiche Symbole. / Kürze vollständig. _(Bild: Kreisel 1 mit 5 gleich großen Feldern: Kreis weiß, Dreieck grau, Kreis grau, Quadrat weiß, Dreieck weiß; Kreisel 2 mit 4 gleich großen Feldern: Dreieck weiß, Kreis grau, Quadrat grau, Kreis weiß)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄20**. Typische Fehler: 1⁄3 (laplace-immer), 13⁄20 (sach-frage-verfehlt), 7⁄9 (pfad-addiert).
+- `06` AFB III · _Argumentieren_ · Das Glücksrad wird zweimal gedreht. / Gesucht ist die Wahrscheinlichkeit für einmal Blau und einmal Grün. / Paul rechnet: 1⁄4 · 1⁄3 = 1⁄12 / Beurteile die Rechnung. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (150°), blau (90°), grün (120°))_
+  - ☐ Stimmt nicht. Richtig ist 1⁄144.
+  - ☑ Stimmt nicht. Richtig ist 1⁄6.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 7⁄12.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe, ob die Reihenfolge eine Rolle spielt. Rückwärts: Aus P(zweimal Rot) = p · p bekommst du p mit der Wurzel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 3, 5, 6, 9. Einerstreifen: 1, 3, 7, 8. / Auf jedem Streifen wird ein Feld freigerubbelt. / Die beiden Ziffern bilden eine zweistellige Zahl. / Bestimme P(Zahl größer als 56). / Kürze vollständig. _(Bild: Tabelle aller 16 Ergebnisse (zweistellige Zahlen), links 3, 5, 6, 9, oben 1, 3, 7, 8)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄8**. Typische Fehler: 3⁄8 (sach-frage-verfehlt), 9⁄16 (sach-schritt-vergessen), 11⁄16 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat ein rotes Feld. / Es wird zweimal gedreht. / Es gilt P(zweimal Rot) = 4⁄9. / Bestimme den Winkel des roten Feldes in Grad. Lösung: **240 °**. Typische Fehler: 160 (sach-schritt-vergessen), 120 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen Lose mit den Nummern 1 bis 60. / Ein Los wird gezogen. / Bestimme die Wahrscheinlichkeit für eine Nummer, die durch 8 teilbar ist. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄60**. Typische Fehler: 1⁄8 (laplace-immer), 2⁄15 (sach-schritt-vergessen), 53⁄60 (sach-frage-verfehlt).
+- `04` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Finn sagt: „Ein Pasch ist seltener als die Augensumme 7.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Beide haben die Wahrscheinlichkeit 6⁄36 = 1⁄6.
+  - ☐ Stimmt nicht. Beide haben die Wahrscheinlichkeit 1⁄11.
+  - ☐ Stimmt nicht. Ein Pasch ist häufiger, denn es gibt 6 Zahlen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird geworfen und ein Glücksrad gedreht. / Das Feld Rot hat den Winkel 150°. / Bestimme die Wahrscheinlichkeit für eine gerade Zahl und Rot. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄24**. Typische Fehler: 11⁄12 (pfad-addiert), 1⁄2 (sach-schritt-vergessen), 5⁄12 (sach-schritt-vergessen), 7⁄24 (sach-frage-verfehlt).
+- `06` AFB III · _Argumentieren_ · Zwei Würfel werden geworfen. / Gesucht ist die Wahrscheinlichkeit für „eine 3 und eine 4“. / Paul rechnet: 1⁄6 · 1⁄6 = 1⁄36 / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 1⁄3.
+  - ☑ Stimmt nicht. Richtig ist 1⁄18.
+  - ☐ Stimmt nicht. Richtig ist 1⁄12.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 1⁄6.
+
+## 10.7.3-B1: Ich kann Boxplots lesen, einer Rangliste zuordnen, Fehler finden und Behauptungen zu Kennwerten prüfen.
+
+Grundlage, die F übt: Am Boxplot Minimum, Maximum, Zentralwert und Quartile ablesen
+
+Baut auf: 8.7.4-B1 (Ich kann Kenngrößen aus Boxplots ablesen und Boxplots vergleichen.), 8.7.4-B2 (Ich kann einen Boxplot zeichnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. *Beispiel:* Die Box beginnt beim unteren Quartil. Der Strich in der Box ist der Zentralwert. *Lösungsschritt:* Der Zentralwert ist der Strich in der Box.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Lies ab: Zentralwert. _(Bild: Boxplot über einer Skala von 157 bis 171 cm: 158 | 162 | 166 | 168 | 170)_ Lösung: **166 cm**. Typische Fehler: 162 (quartile-vertauscht), 167 (skala-zwischenwert), 165 (skala-zwischenwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Boxplot zeigt die Werte. / Lies Minimum und Maximum ab. / Minimum: ▢ € / Maximum: ▢ € _(Bild: Boxplot über einer Skala von 24 bis 37 €: 25 | 28 | 31 | 34 | 36)_ Lösung: a = **25**, b = **36**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Lies ab: unteres Quartil. _(Bild: Boxplot über einer Skala von 14 bis 27 Punkte: 15 | 17 | 21 | 24 | 26)_ Lösung: **17 Punkte**. Typische Fehler: 21 (quartile-vertauscht), 24 (quartile-vertauscht), 18 (skala-zwischenwert), 16 (skala-zwischenwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Der Boxplot zeigt die Werte. / Bestimme die Spannweite. _(Bild: Boxplot über einer Skala von 6 bis 19 Treffer: 7 | 10 | 13 | 16 | 18)_ Lösung: **11 Treffer**. Typische Fehler: 18 (sach-schritt-vergessen), 6 (quartilsabstand-spannweite), 25 (unterschied-addiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Ordne jedem Teil des Boxplots die passende Kenngröße zu. _(Bild: Boxplot über einer Skala von 12 bis 26 Punkte: 13 | 17 | 19 | 22 | 25)_ Lösung: linker Rand der Box → unteres Quartil, Strich in der Box → Zentralwert, rechter Rand der Box → oberes Quartil, Ende der rechten Antenne → Maximum
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Der Boxplot zeigt die Werte. / Lies die fünf Kenngrößen ab (in Treffer). / Minimum: ▢ / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ / Maximum: ▢ _(Bild: Boxplot über einer Skala von 2 bis 16 Treffer: 3 | 5 | 7 | 9 | 15)_ Lösung: a = **3**, b = **5**, c = **7**, d = **9**, e = **15**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Von links nach rechts: Minimum, unteres Quartil, Zentralwert, oberes Quartil, Maximum. *Beispiel:* Die Box beginnt beim unteren Quartil und endet beim oberen Quartil. *Lösungsschritt:* Beginne ganz links mit dem Minimum.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Boxplot zeigt die Werte. / Lies die fünf Kenngrößen ab (in €). / Minimum: ▢ / unteres Quartil: ▢ / Zentralwert: ▢ / oberes Quartil: ▢ / Maximum: ▢ _(Bild: Boxplot über einer Skala von 28 bis 46 €: 30 | 32 | 37 | 43 | 45)_ Lösung: a = **30**, b = **32**, c = **37**, d = **43**, e = **45**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Der Boxplot zeigt die Werte. / Bestimme die Länge der Box. _(Bild: Boxplot über einer Skala von 2 bis 20 Treffer: 4 | 6 | 13 | 15 | 18)_ Lösung: **9 Treffer**. Typische Fehler: 15 (sach-schritt-vergessen), 14 (quartilsabstand-spannweite), 21 (unterschied-addiert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Der Boxplot zeigt die Werte. / Kreuze an, wie viele Werte rechts vom Zentralwert liegen. _(Bild: Boxplot über einer Skala von 22 bis 48 Punkte: 24 | 37 | 43 | 45 | 47)_
+  - ☐ etwa drei Viertel der Werte
+  - ☐ etwa ein Viertel der Werte
+  - ☑ etwa die Hälfte der Werte
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Rangliste zeigt die 7 Werte in °C. / Zu den Werten gehört ein Boxplot. / Ergänze die Sätze. / Die linke Antenne beginnt bei ▢. / Die Box beginnt bei ▢. / Die Box endet bei ▢. / Die rechte Antenne endet bei ▢. _(Bild: Rangliste als Kärtchenreihe in °C: 9, 11, 14, 15, 20, 22, 27, Mitte hervorgehoben, Hälften mit Klammern markiert)_ Lösung: a = **9**, b = **11**, c = **22**, d = **27**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Boxplot zeigt die Werte. / Bestimme den Abstand vom Zentralwert zum Maximum. _(Bild: Boxplot über einer Skala von 6 bis 28 °C: 7 | 10 | 16 | 24 | 26)_ Lösung: **10 °C**. Typische Fehler: 26 (sach-schritt-vergessen), 19 (quartilsabstand-spannweite), 42 (unterschied-addiert).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Kärtchen zeigen die 7 Werte in °C. / Im Boxplot zu den Werten steckt ein Fehler. / Kreuze den Fehler an. _(Bild: Boxplot über einer Skala von 10 bis 28 °C: 12 | 15 | 19 | 23 | 26)_ _(Antwortkärtchen: 26, 17, 24, 19, 23, 15, 12)_
+  - ☐ Der Zentralwert ist falsch.
+  - ☑ Das oberes quartil ist falsch.
+  - ☐ Das untere Quartil ist falsch.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme die Quartile selbst. Bei 9 Werten gehört der Zentralwert zu keiner Hälfte, jede Hälfte hat 4 Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Die Kärtchen zeigen die 9 Werte in Punkte. / Kreuze den Boxplot an, der zu den Werten passt. _(Bild: Boxplot über einer Skala von 10 bis 50 Punkte: A: 12 | 15 | 26 | 28 | 48; B: 12 | 14 | 26 | 31 | 48)_ _(Antwortkärtchen: 48, 26, 13, 27, 34, 28, 24, 15, 12)_
+  - ☐ keiner der beiden Boxplots
+  - ☐ beide Boxplots
+  - ☐ Boxplot A
+  - ☑ Boxplot B
+- `02` AFB II · _Argumentieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 9 Werte in Treffer. / Mia zeichnet dazu diesen Boxplot und sagt: „Mein Boxplot passt zu den Werten.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: 2 | 7 | 11 | 14 | 19)_ _(Antwortkärtchen: 3, 7, 8, 2, 12, 16, 19, 11, 14)_
+  - ☐ Stimmt. Minimum, Zentralwert und Maximum sind richtig eingetragen, also stimmt der ganze Boxplot.
+  - ☐ Stimmt. Die Box beginnt bei 7 und endet bei 14, das sind die Mitten der beiden Hälften mit je fünf Werten.
+  - ☐ Falsch. Der Strich in der Box muss beim Mittelwert der neun Werte stehen, nicht bei 11.
+  - ☑ Falsch. Der Zentralwert gehört zu keiner Hälfte. Die Quartile sind 5 und 15.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Knappen schießen beim Turnier mit dem Bogen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Bestimme, um wie viel sich die Zentralwerte der beiden Gruppen unterscheiden. _(Bild: Boxplot über einer Skala von 10 bis 45 Punkte: Rot: 14 | 18 | 25 | 28 | 33; Blau: 15 | 25 | 30 | 39 | 44)_ Lösung: **5 Punkte**. Typische Fehler: 11 (extrem-verwechselt), 55 (unterschied-addiert), 30 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Die Boxplots zeigen zwei Gruppen: Burgstadt und Seedorf. / Bestimme für die Gruppe Seedorf Spannweite und Quartilsabstand. / Spannweite: ▢ °C / Quartilsabstand: ▢ °C _(Bild: Boxplot über einer Skala von 8 bis 30 °C: Burgstadt: 13 | 15 | 19 | 23 | 26; Seedorf: 10 | 14 | 17 | 19 | 28)_ Lösung: a = **18**, b = **5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche messen ihre Körpergröße. / Der Boxplot zeigt die Werte. / Das Maximum 176 cm war falsch notiert. Richtig ist der Ausreißer 183 cm. / Kreuze an, was sich am Boxplot ändert, und begründe. _(Bild: Boxplot über einer Skala von 156 bis 178 cm: 157 | 159 | 164 | 169 | 176)_
+  - ☐ Die Box wird breiter, weil der Quartilsabstand so groß ist wie die Spannweite.
+  - ☑ Nur die rechte Antenne wird länger. Die Box und der Zentralwert bleiben gleich.
+  - ☐ Der Strich in der Box wandert nach rechts, weil der Zentralwert vom größten Wert abhängt.
+  - ☐ Die ganze Box verschiebt sich nach rechts, weil alle fünf Kenngrößen größer werden.
+- `06` AFB III · _Argumentieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Lena sagt: „Die Gruppe Rot hat insgesamt die größeren Werte, denn ihr Maximum ist größer.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 0 bis 20 Treffer: Rot: 2 | 5 | 7 | 14 | 19; Blau: 5 | 7 | 12 | 15 | 17)_
+  - ☑ Falsch. Das Maximum ist nur ein einzelner Wert. Zentralwert und Box liegen bei Blau weiter rechts.
+  - ☐ Das kann man nicht sagen. Zwei Boxplots darf man nur vergleichen, wenn beide Gruppen gleich viele Werte haben.
+  - ☐ Stimmt. Die rechte Antenne von Rot ist länger, dort liegen also besonders viele große Werte.
+  - ☐ Stimmt. Das Maximum von Rot ist 19, das von Blau nur 17. Das größte Maximum entscheidet über die ganze Gruppe.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Boxplot zeigt nur fünf Kenngrößen. Zwischen zwei Strichen liegt jeweils etwa ein Viertel der Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Der Boxplot zeigt die Werte. / Kreuze die Aussage an, die sicher stimmt. _(Bild: Boxplot über einer Skala von 6 bis 28 °C: 8 | 10 | 13 | 15 | 27)_
+  - ☐ Kein Wert ist größer als 14 °C, denn dort endet die Mitte der Box.
+  - ☑ Etwa die Hälfte der Werte liegt zwischen 10 und 15 °C.
+  - ☐ Der Mittelwert aller Werte ist genau 13 °C, das zeigt der Strich in der Box.
+  - ☐ Zwischen 15 und 27 °C liegen mehr Werte als zwischen 8 und 10 °C, denn die Antenne ist länger.
+  - ☐ Genau ein Wert ist kleiner als 10 °C, denn links von der Box ist nur eine Linie.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Jugendliche nennen ihr Taschengeld im Monat. / Der Boxplot gehört zu 20 verschiedenen Werten. / Bestimme, wie viele Werte etwa höchstens so groß wie das obere Quartil sind. _(Bild: Boxplot über einer Skala von 24 bis 44 €: 25 | 28 | 30 | 34 | 42)_ Lösung: **15**. Typische Fehler: 5 (sach-frage-verfehlt), 10 (sach-frage-verfehlt), 20 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Boxplot gehört zu sieben natürlichen Zahlen. / Finde sieben Zahlen, die zu diesem Boxplot passen, und trage sie ein. / ▢ ▢ ▢ ▢ ▢ ▢ ▢ _(Bild: Boxplot über einer Skala von 6 bis 28 °C: 8 | 13 | 22 | 25 | 27)_ _(Datensatz erfinden: 7 natürliche Zahlen von 0 bis 200; Zentralwert 22, Minimum 8, Maximum 27, unteres Quartil 13, oberes Quartil 25; jede passende Reihe ist richtig)_ Lösung zum Beispiel: **8, 13, 14, 22, 23, 25, 27**
+- `04` AFB III · _Argumentieren_ · Eine Wetterstation misst jeden Mittag die Temperatur. / Ben sagt: „An diesem Boxplot kann man den Mittelwert ablesen.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 4 bis 28 °C: 6 | 11 | 20 | 24 | 26)_
+  - ☐ Das hängt von der Skala ab: Bei einer feinen Skala geht es, bei einer groben nicht.
+  - ☑ Falsch. Der Strich in der Box ist der Zentralwert. Den Mittelwert zeigt ein Boxplot nicht.
+  - ☐ Stimmt. Der Strich in der Box zeigt die Mitte aller Werte, und das ist der Mittelwert.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Kärtchen zeigen die 9 Werte in Treffer. / Zeichne den Boxplot: Setze die fünf Striche an die Skala. _(Antwortkärtchen: 9, 6, 19, 10, 14, 4, 12, 16, 8)_ _(Boxplot zeichnen: fünf Striche an eine Skala von 2 bis 20 Treffer setzen, Teilstriche alle 1)_ Lösung: **Minimum 4, unteres Quartil 7, Zentralwert 10, oberes Quartil 15, Maximum 19** · typische Fehler: 4/8/10/14/19 (quartil-zentralwert-mitgezaehlt), 4/15/10/7/19 (quartile-vertauscht), 4/19/14/12/19 (quartil-unsortiert), 4/7/11/15/19 (boxplot-strich-mittelwert)
+- `06` AFB III · _Argumentieren_ · Ritter zählen ihre Treffer beim Lanzenstechen. / Die Boxplots zeigen zwei Gruppen: Rot und Blau. / Ben sagt: „Die Box von Blau liegt ganz rechts von der Box von Rot. Also ist jeder Wert von Blau größer als jeder Wert von Rot.“ / Beurteile die Aussage. _(Bild: Boxplot über einer Skala von 2 bis 20 Treffer: Rot: 3 | 5 | 8 | 10 | 17; Blau: 5 | 12 | 14 | 16 | 19)_
+  - ☐ Falsch. Die beiden Boxen überschneiden sich zwischen 10 und 12 Treffer.
+  - ☑ Falsch. Das Maximum von Rot ist 17, das Minimum von Blau nur 5 Treffer.
+  - ☐ Stimmt. Das untere Quartil von Blau ist mit 12 größer als das obere Quartil von Rot mit 10 Treffer, damit ist alles entschieden.
+  - ☐ Stimmt. Der Zentralwert von Blau ist größer, und der Zentralwert steht für alle Werte seiner Gruppe.
+
+## 10.7.4-R1: Ich kann ohne Hilfsmittel Prozentaufgaben und Aufgaben zu Wachstum mit einfachen Zahlen lösen und Behauptungen dazu prüfen.
+
+Grundlage, die F übt: Prozentwert und neuen Preis mit glatten Zahlen und Bild in einem Schritt berechnen
+
+Baut auf: 8.5.1-P2 (Ich kann Sachaufgaben zu Rabatt, Mehrwertsteuer und Anteilen von Anteilen lösen.), 8.5.2-V2 (Ich kann vom vermehrten oder verminderten Grundwert auf den Grundwert zurückrechnen.), 10.4.5-P1 (Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst 1 % oder 10 % aus. Die Tabelle hilft dir. *Beispiel:* 10 % von 400 €: 400 : 10 = 40. *Lösungsschritt:* Teile durch 100 für 1 % oder durch 10 für 10 %. Rechne dann weiter zum gesuchten Wert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Fahrrad kostet 400 €. / Der Preis sinkt um 10 %. / Berechne den neuen Preis. _(Bild: Wertetabelle: Prozent: 100 % | 10 % | 90 % / Preis: 400 € | 40 € | ?)_ Lösung: **360 €**. Typische Fehler: 40 (sach-schritt-vergessen), 440 (exp-abnahme-faktor), 390 (prozentsatz-als-prozentwert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Besucherzahl einer Internetseite verdoppelt sich jedes Jahr. / Der Wachstumsfaktor ist 2. / Ergänze die Tabelle. 
+
+  | Jahr | Besucher |
+  |---|---|
+  | 0 | 400 |
+  | 1 | **800** |
+  | 2 | **1600** |
+  | 3 | **3200** |
+
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Ole hat 500 € auf dem Sparkonto. / Die Bank zahlt 2 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr. _(Bild: Wertetabelle: Prozent: 100 % | 1 % | 2 % / Geld: 500 € | 5 € | ?)_ Lösung: **10 €**. Typische Fehler: 5 (sach-schritt-vergessen), 510 (zins-statt-endkapital), 2 (prozentsatz-als-prozentwert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt ein exponentielles Wachstum. / Kreuze den Wert nach 2 Jahren an. _(Bild: Koordinatensystem (Zeit in Jahren bis 4, Anzahl bis 1600): Kurve 100 · 2^x)_
+  - ☐ 200
+  - ☑ 400
+  - ☐ 800
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Bank zahlt 10 % Zinsen im Jahr. / Nach einem Jahr steht das neue Guthaben in der Tabelle. / Kreuze an, wie du zum Guthaben am Anfang kommst. _(Bild: Wertetabelle: Jahr: 0 | 1 / Guthaben: ? | 1100 €)_
+  - ☐ mit 1,1 malnehmen
+  - ☐ 10 % abziehen
+  - ☑ durch 1,1 teilen
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt ein Guthaben. / Es wird jedes Jahr mit demselben Faktor malgenommen. / Kreuze den Faktor an. _(Bild: Wertetabelle: Jahr: 0 | 1 | 2 / Guthaben: 2000 € | 3000 € | 4500 €)_
+  - ☐ q = 50
+  - ☐ q = 0,5
+  - ☑ q = 1,5
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei Zunahme um p % ist der Faktor q = 1 + p : 100. Rückwärts teilst du durch q. *Beispiel:* 15 % mehr: q = 1 + 15 : 100 = 1,15. *Lösungsschritt:* Bilde den Faktor q. Rechne vorwärts mal q und rückwärts geteilt durch q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Monatskarte kostet 60 €. / Der Preis steigt um 20 %. / Berechne den neuen Preis. Lösung: **72 €**. Typische Fehler: 12 (sach-schritt-vergessen), 80 (prozentsatz-als-prozentwert), 48 (exp-abnahme-faktor).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs in Prozent. _(Bild: Säulendiagramm „Umsatz einer Firma“; Achse 0 bis 450, Linien alle 50, beschriftet alle 50; 2023 320, 2024 400)_ Lösung: **25 %**. Typische Fehler: 80 (prozentsatz-als-prozentwert), 125 (sach-frage-verfehlt), 20 (grundwert-prozentwert-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Skateboard kostet 250 €. / Es gibt 15 % Rabatt. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Preis | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 250 € |  |
+  | : **20** | 5 % | **12,50** € | : **20** |
+  | · **3** | 15 % | **37,50** € | · **3** |
+
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Uhr kostet 50 €. / Es gibt 40 % Rabatt. / Berechne den Rabatt und den neuen Preis. / Rabatt: ▢ € / Neuer Preis: ▢ € Lösung: r = **20**, n = **30**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kopfhörer kostet 60 €. / Der Preis sinkt um 25 %. / Berechne den neuen Prozentsatz und den neuen Wert. / Neuer Prozentsatz: 100 % − 25 % = ▢ % / Neuer Preis: ▢ € _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 75 %: 0 % ↔ 0 | · ↔ ? | 100 % ↔ 60 €)_ Lösung: q = **75**, n = **45**
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Sportverein hat 1200 Mitglieder. / Die Zahl der Mitglieder steigt um 25 %. / Die neue Zahl gehört zu 125 %. / Ergänze die Tabelle.  _(Dreisatztabelle; fett = Eingabefeld, auch in den Rechenpfeilen)_
+
+  | Rechenpfeil | Prozent | Mitglieder | Rechenpfeil |
+  |---|---|---|---|
+  |  | 100 % | 1200 Mitglieder |  |
+  | : **4** | 25 % | **300** Mitglieder | : **4** |
+  | · **5** | 125 % | **1500** Mitglieder | · **5** |
+
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Berechne für jeden Laden den neuen Preis. *Beispiel:* 25 % Rabatt auf 60 € sind 15 €. Der neue Preis ist 45 €. *Lösungsschritt:* Berechne erst den Rabatt in Euro. Ziehe ihn dann vom alten Preis ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Lautsprecher kostet im Laden am Markt 100 €. / Dort gibt es 40 % Rabatt. / Im Laden am Bahnhof kostet der Lautsprecher 70 €. / Dort gibt es 10 % Rabatt. / Entscheide, wo der neue Preis kleiner ist.
+  - ☐ Beide Preise sind gleich.
+  - ☐ Am Bahnhof mit 63 €
+  - ☑ Am Markt mit 60 €
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Schule lernen 500 Jugendliche. 20 % von ihnen kommen mit dem Fahrrad. 30 % dieser Jugendlichen fahren ein E-Bike. / Berechne, wie viele Jugendliche mit dem E-Bike kommen. Lösung: **30**. Typische Fehler: 100 (sach-schritt-vergessen), 150 (anteil-nicht-beachtet), 250 (anteil-nicht-beachtet).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Nach einer Preissenkung um 25 % kostet eine Uhr 225 €. / Berechne den alten Preis. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 75 %: 0 % ↔ 0 | 75 % ↔ 225 € | 100 % ↔ ?)_ Lösung: **300 €**. Typische Fehler: 281,25 (alter-grundwert), 250 (prozentsatz-als-prozentwert), 168,75 (sach-falsche-rechnung).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Uhr kostet 250 €. / Der Preis ist auf 150 € reduziert. / Berechne den Rabatt in Prozent. _(Bild: Prozentband bis 100 % (unten: Preis), gefärbt bis 40 %: 0 % ↔ 0 | ? ↔ · | 100 % ↔ 250 €)_ Lösung: **40 %**. Typische Fehler: 100 (prozentsatz-als-prozentwert), 60 (sach-frage-verfehlt), 66,667 (alter-grundwert).
+- `05` AFB II · _Argumentieren_ · Ein Preis von 200 € steigt um 20 %. / Danach sinkt der neue Preis um 20 %. / Ole sagt: „Jetzt sind es wieder 200 €.“ / Beurteile die Aussage.
+  - ☑ Stimmt nicht. / Richtig sind 192 €.
+  - ☐ Stimmt nicht. / Richtig sind 240 €.
+  - ☐ Stimmt.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Wald hat 15 000 m³ Holz. Der Bestand wächst jedes Jahr um 6 %. / Kreuze die Formel für den Bestand nach n Jahren an.
+  - ☐ Bₙ = 15 000 · 0,06ⁿ
+  - ☑ Bₙ = 15 000 · 1,06ⁿ
+  - ☐ Bₙ = 15 000 + 1,06 · n
+  - ☐ Bₙ = 15 000 · 0,94ⁿ
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe für jede Geldanlage die Zinsformel auf. Überlege, welche Größe gesucht ist, und stelle um.
+
+- `01` AFB I · _Argumentieren_ · Mara bekommt für 8000 € bei 6 % in einem Jahr 480 € Zinsen. Im nächsten Jahr ist das Kapital um die Hälfte größer, aber der Zinssatz nur noch halb so groß. Mara sagt: „Dann bekomme ich wieder 480 € Zinsen.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 240 €.
+  - ☐ Stimmt nicht. Richtig sind 720 €.
+  - ☑ Stimmt nicht. Richtig sind 360 €.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 960 €.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken einen Teich. Ihre Fläche verdoppelt sich jede Woche. Nach 12 Wochen ist der ganze Teich mit 1200 m² bedeckt. / Berechne die Fläche nach 9 Wochen. Lösung: **150 m²**. Typische Fehler: 900 (exp-linear-gerechnet), 600 (sach-schritt-vergessen), 200 (exp-mal-n).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kapital wird mit Zinseszinsen angelegt. / Kreuze alle richtigen Aussagen an.
+  - ☑ Wer 10 % dazubekommt und dann 10 % verliert, hat weniger als am Anfang.
+  - ☑ Erst 1 % und dann 5 % bringt genauso viel wie erst 5 % und dann 1 %.
+  - ☑ Das Anfangskapital ist das Endkapital geteilt durch qⁿ.
+  - ☐ Der Zinsfaktor ist der Quotient Kₙ : K₀ geteilt durch die Zahl der Jahre.
+  - ☐ Erst 1 % und dann 5 % bringt genauso viel wie zweimal 3 %.
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bestand hat nacheinander die Werte 2000; 1800; 1620; 1458. / Entscheide, welche Beschreibung passt.
+  - ☐ weder linear noch exponentiell
+  - ☐ lineare Abnahme um 200 je Schritt
+  - ☑ exponentielle Abnahme mit q = 0,9
+  - ☐ exponentielle Abnahme mit q = 0,1
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für einen Bestand gilt Bₙ = B₀ · qⁿ mit q > 1. / Kreuze alle richtigen Aussagen an.
+  - ☑ Aus B₀ = 50 und B₂ = 200 folgt q = 2.
+  - ☐ Verdoppelt man den Faktor q, dann verdoppelt sich jeder spätere Wert.
+  - ☑ Verdoppelt man den Anfangsbestand B₀, dann verdoppelt sich jeder spätere Wert.
+  - ☐ Aus B₀ = 50 und B₂ = 200 folgt q = 4.
+  - ☑ Jedes exponentielle Wachstum überholt irgendwann jedes lineare Wachstum.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Bestand ändert sich exponentiell. / Kreuze alle richtigen Aussagen an.
+  - ☑ Wächst ein Bestand jedes Jahr um 10 %, dann ist er nach 2 Jahren um 21 % größer.
+  - ☐ Nimmt ein Bestand jedes Jahr um 10 % ab, dann ist er nach 10 Jahren verschwunden.
+  - ☐ Erst 20 % Zunahme und dann 20 % Abnahme führen wieder zum Anfangsbestand.
+  - ☑ Bei exponentieller Abnahme wird der Bestand nie genau 0.
+  - ☑ Der Faktor 0,75 bedeutet eine Abnahme um 25 %.
+
+## 10.7.4-Q1: Ich kann ohne Hilfsmittel Parabeln und ihre Gleichungen zuordnen und Scheitel, Öffnung und Zahl der Nullstellen angeben.
+
+Grundlage, die F übt: Am Schaubild einer Parabel Scheitelpunkt, Öffnung und Nullstellen ablesen
+
+Baut auf: 10.5.2-A1 (Ich kann Parabeln der Form y = ax² + c ihrer Gleichung zuordnen, Wertetabellen anlegen und beschreiben, wie a und c die Parabel verändern.), 10.5.3-S1 (Ich kann den Scheitelpunkt aus der Scheitelform ablesen, die Parabel zeichnen und die Scheitelform aus dem Schaubild aufstellen.), 10.5.5-N1 (Ich kann die Nullstellen und den Schnittpunkt mit der y-Achse einer Parabel berechnen und begründen, wie viele Nullstellen sie hat.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies bei jeder Parabel den Scheitelpunkt ab. Vergleiche ihn mit den Zahlen in den Gleichungen. *Beispiel:* Liegt der Scheitel bei (0|2), passt y = x² + 2. *Lösungsschritt:* p₁ hat den Scheitel (0|1).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 1, Parabel p₂ y = x² + 4, Parabel p₃ y = x² + 2)_ Lösung: Parabel p₁ → y = x² + 1, Parabel p₂ → y = x² + 4, Parabel p₃ → y = x² + 2
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 2)_ Lösung: x = **2**, y = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)²)_
+  - ☑ Genau eine Nullstelle.
+  - ☐ Keine Nullstelle.
+  - ☐ Zwei Nullstellen.
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = x² + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 2)_ Lösung: e = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 3)² + 2, Parabel p₂ y = (x − 1)² + 3, Parabel p₃ y = (x − 3)² + 1)_ Lösung: Parabel p₁ → y = (x − 3)² + 2, Parabel p₂ → y = (x − 1)² + 3, Parabel p₃ → y = (x − 3)² + 1
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² − 1)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 4; x₂ = 2
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Vorzeichen von a sagt, ob die Parabel nach oben oder unten geht. Ist a ohne Vorzeichen größer als 1, ist sie enger. *Beispiel:* y = 3x²: a = 3 ist positiv und größer als 1. *Lösungsschritt:* Hier ist a = 0,5.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = 0,5x² − 1. / Kreuze die passende Beschreibung an.
+  - ☐ Sie ist nach unten geöffnet und gestaucht.
+  - ☐ Sie ist nach oben geöffnet und gestreckt.
+  - ☑ Sie ist nach oben geöffnet und gestaucht.
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 2)² + 1, Parabel p₂ y = (x + 2)² + 1, Parabel p₃ y = (x − 3)²)_ Lösung: Parabel p₁ → y = (x − 2)² + 1, Parabel p₂ → y = (x + 2)² + 1, Parabel p₃ → y = (x − 3)²
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)²)_ Lösung: d = **3**, e = **0**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² + 2. / Berechne ihre Nullstellen. _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: keine Nullstelle
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² − 1)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 2; x₂ = 0
+- `06` AFB III · _Argumentieren_ · Ben sagt: „Die Parabel zu y = (x − 3)² − 2 hat den Scheitelpunkt S(−2|3).“ / Beurteile die Aussage von Ben.
+  - ☐ Das stimmt. / Der Scheitel ist S(−2|3).
+  - ☐ Das stimmt nicht. / Der Scheitel ist S(3|2).
+  - ☑ Das stimmt nicht. / Der Scheitel ist S(3|−2).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne (p : 2)² − q aus. Ist das positiv, gibt es zwei Nullstellen, bei 0 eine, sonst keine. *Lösungsschritt:* (−2 : 2)² − 2 = −1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 2x + 2. Bestimme mit der Diskriminante die Anzahl der Nullstellen.
+  - ☑ Keine Nullstelle, denn (p : 2)² − q = −1.
+  - ☐ Zwei Nullstellen.
+  - ☐ Genau eine Nullstelle.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel zu y = (x − 1,5)² − 2 entsteht aus der Normalparabel. Kreuze an, wie die Normalparabel verschoben wird.
+  - ☐ Um 1,5 nach links und um 2 nach unten.
+  - ☐ Um 2 nach links und um 1,5 nach oben.
+  - ☑ Um 1,5 nach rechts und um 2 nach unten.
+  - ☐ Um 1,5 nach rechts und um 2 nach oben.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 1)² + 2. Kreuze ihr Schaubild an.
+  - ☑ A _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x + 1)² + 2)_
+  - ☐ B _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_
+  - ☐ C _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² − 1)_
+  - ☐ D _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x + 1)² − 2)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Gleichung an, deren Parabel am stärksten gestaucht ist.
+  - ☐ y = −1,5x²
+  - ☐ y = 2x²
+  - ☐ y = −3x²
+  - ☑ y = 0,5x²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 2)² − 1. Kreuze alle richtigen Aussagen an.
+  - ☑ Sie geht durch den Punkt (−1|0).
+  - ☑ Ihr tiefster Punkt hat den y-Wert −1.
+  - ☐ Sie ist die Normalparabel, um 1 nach links und um 2 nach unten verschoben.
+  - ☐ Ihr Scheitel liegt bei (2|−1).
+- `06` AFB III · _Argumentieren_ · Emre sagt: „Bei y = x² − 14x + 45 ist p = 14. Also sind die Nullstellen −9 und −5.“ Beurteile die Aussage von Emre.
+  - ☑ Das stimmt nicht. p ist −14, das Minus gehört dazu. Die Nullstellen sind 9 und 5.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Die Nullstelle ist 45.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Diskriminante ist (p : 2)² − q. Vergleiche sie mit 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel y = x² − 8x + q soll zwei Nullstellen haben. Kreuze an, für welche q das gilt.
+  - ☐ q > 16
+  - ☐ q = 16
+  - ☐ q < −16
+  - ☑ q < 16
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Bei y = a(x − d)² + e mit a < 0 ist e der größte y-Wert.
+  - ☐ Bei y = −(x − d)² + e ist e der kleinste y-Wert.
+  - ☑ Parabeln mit demselben a haben dieselbe Form.
+  - ☐ Bei y = a(x − d)² + e verschiebt a die Parabel nach oben.
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel y = ax² soll nach unten geöffnet und gestaucht sein. Kreuze an, für welche Werte von a das gilt.
+  - ☑ −1 < a < 0
+  - ☐ a < −1
+  - ☐ a > 1
+  - ☐ 0 < a < 1
+- `04` AFB III · _Argumentieren_ · Noah sagt: „Die Parabel zu y = −0,5(x + 2)² + 2 hat den Scheitelpunkt S(−2|2).“ Beurteile die Aussage von Noah.
+  - ☑ Das stimmt. Der Scheitel ist S(−2|2).
+  - ☐ Das stimmt nicht. Der Scheitel ist S(2|2).
+  - ☐ Das stimmt nicht. Der Scheitel ist S(2|−2).
+  - ☐ Das stimmt nicht. Der Scheitel ist S(−2|−2).
+- `05` AFB II · _Argumentieren_ · Ali sagt: „Bei y = x² − 6x setze ich y = 0. Ich teile x² = 6x durch x und erhalte die Nullstelle 6.“ Beurteile die Aussage von Ali.
+  - ☑ Das stimmt nicht. Auch x = 0 ist eine Nullstelle, denn 0² − 6 · 0 = 0.
+  - ☐ Das stimmt.
+  - ☐ Das stimmt nicht. Die Nullstellen sind 6 und −6.
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Eine Parabel mit genau einer Nullstelle berührt die x-Achse im Scheitel.
+  - ☐ Ist die Diskriminante 0, hat die Parabel keine Nullstelle.
+  - ☐ Hat eine Normalparabel die Nullstellen 2 und 6, so hat sie die Gleichung y = (x + 2)(x + 6).
+  - ☑ Eine Parabel hat höchstens zwei Nullstellen.
+
+## 10.7.5-V1: Ich kann in zusammengesetzten ebenen Figuren Strecken, Winkel, Umfang und Flächeninhalt berechnen.
+
+Grundlage, die F übt: In einer zusammengesetzten Figur mit vorgegebener Rechnung eine Strecke berechnen
+
+Baut auf: 10.1.4-V2 (Ich kann in zusammengesetzten Figuren Strecken, Winkel und Flächeninhalte über mehrere Teildreiecke berechnen.), 10.1.7-P1 (Ich kann Prüfungsaufgaben zur Trigonometrie lösen, auch wenn sie mehrere Schritte und Teilfiguren verbinden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Figur besteht aus zwei rechtwinkligen Dreiecken. Rechne zuerst in dem Dreieck, in dem zwei Größen bekannt sind. *Beispiel:* Erstes Dreieck: Hypotenuse 8 cm, Winkel 30°. Die gemeinsame Seite ist 8 · sin 30° = 4. Sie ist 4 cm lang. *Lösungsschritt:* Welches Dreieck hat eine bekannte Seite und einen bekannten Winkel?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Berechne die gemeinsame Seite h. / Rechne: h = 8 · sin 35° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm**. Typische Fehler: 6,6 (trig-kathete-vertauscht), 13,9 (trig-falsch-umgestellt), 4,5 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die gemeinsame Seite h ist schon bekannt. / Berechne im rechten Dreieck die Strecke x. / Rechne: x = 5 : tan 55° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,5 cm**. Typische Fehler: 7,1 (trig-falsch-umgestellt), 6,1 (trig-hypotenuse-falsch).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Haus hat ein Dach mit zwei gleich langen Seiten. / Berechne die Höhe des Dachs. / Rechne: h = 5,222 · sin 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **3,4 m**. Typische Fehler: 4 (trig-kathete-vertauscht), 3,3 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Diagonale d. / Rechne: d = 6 : cos 35° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,3 cm**. Typische Fehler: 4,9 (trig-falsch-umgestellt), 10,5 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst im linken Dreieck die Seite h. / Berechne dann im rechten Dreieck die Strecke x. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / x ≈ ▢ cm _(Bild: figur)_ Lösung: h = **3,9**, x = **2,7**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Gesucht ist die Strecke x. / Kreuze an: Wo rechnest du zuerst _(Bild: figur)_
+  - ☑ im linken Dreieck
+  - ☐ im rechten Dreieck
+  - ☐ im ganzen Dreieck
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Schritt für Schritt: Was du im ersten Dreieck berechnest, ist im zweiten Dreieck bekannt. Runde erst ganz am Ende. *Beispiel:* Erstes Dreieck: h = 8 · sin 30° = 4. Zweites Dreieck mit 45°: x = 4 : tan 45° = 4. Die Strecke x ist 4 cm lang. *Lösungsschritt:* Markiere die gemeinsame Seite der beiden Dreiecke.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Figur besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Länge der Strecke t. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3,5 (trig-falsch-umgestellt), 7,4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Viereck besteht aus zwei rechtwinkligen Dreiecken. / Berechne die Länge der Strecke von A nach D. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **9,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 7,9 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 10 m breit. / Die Wände sind 5,5 m hoch. / Das Dach ist um 35° geneigt. / Berechne die Höhe des ganzen Hauses. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **9 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 3,5 (sach-schritt-vergessen), 12,5 (pyth-ganze-grundseite).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Drachen hat oben zwei kurze und unten zwei lange Seiten. / Die Querstange steht senkrecht auf der Längsstange. / Berechne die Länge der Querstange. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4,3 (halbieren-vergessen), 5 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rechteckiger Garten ist 18 m lang und 7 m breit. / Ein Weg führt diagonal hindurch. / Berechne den Winkel α zwischen Weg und langer Seite und die Länge des Wegs. / Runde erst am Ende auf eine Stelle nach dem Komma. / α ≈ ▢° / Weg ≈ ▢ m _(Bild: figur)_ Lösung: al = **21,3**, d = **19,3**
+- `06` AFB III · _Argumentieren_ · Jonas rechnet für x: x = 7 : tan 60° ≈ 4 / Beurteile. _(Bild: figur)_
+  - ☑ Stimmt nicht. / Richtig ist 2,3 cm.
+  - ☐ Stimmt nicht. / Richtig ist 7 cm.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende. *Lösungsschritt:* Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Diagonale A̅C̅ teilt das Viereck ABCD in zwei rechtwinklige Dreiecke. / Die rechten Winkel liegen bei B und bei C. / Gegeben sind A̅B̅ = 8 cm, ∢BAC = 41,8° und ∢CAD = 30°. / Berechne die Strecken und den Flächeninhalt des Vierecks. / Runde erst am Ende auf eine Stelle nach dem Komma. / A̅C̅ ≈ ▢ cm / C̅D̅ ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: ac = **10,7**, cd = **6,2**, A = **61,9**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Das Viereck ABCD hat bei B und C rechte Winkel. / Berechne die Länge von C̅D̅. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,6 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 3,7 (sach-schritt-vergessen), 3,8 (trig-hypotenuse-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Grundstück hat die Form eines Trapezes. Die parallelen Seiten haben den Abstand 30 m, die längere ist 70 m lang. / Die Winkel an der längeren Seite sind 70° und 45°. / Skizziere das Grundstück und berechne die kürzere parallele Seite und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: kürzere Seite ≈ ▢ m, A ≈ ▢ m² Lösung: c = **29,1**, A = **1486,2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Drachenviereck ABCD hat die Symmetrieachse AC. / Berechne den Winkel ∢BCA. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **28,8 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 62 (sach-schritt-vergessen), 61,2 (trig-kathete-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Grundstück hat die Form eines Trapezes ABCD mit A̅B̅ = 16 m und A̅D̅ = 6 m. / Die Winkel an der Grundseite sind α = 60° und β = 50°. / Berechne die Höhe, die Seite c und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ m / c ≈ ▢ m / A ≈ ▢ m² _(Bild: figur)_ Lösung: h = **5,2**, c = **8,6**, A = **64**
+- `06` AFB III · _Argumentieren_ · In einer Figur aus zwei rechtwinkligen Dreiecken ist die Strecke x gesucht. / Finn rundet das Zwischenergebnis h auf eine ganze Zahl und rechnet damit weiter. / Beurteile.
+  - ☐ Richtig. Zwischenergebnisse muss man immer auf ganze Zahlen runden, sonst wird die Rechnung zu ungenau und das Ergebnis falsch.
+  - ☐ Richtig. So wird die Rechnung einfacher und das Ergebnis bleibt gleich.
+  - ☑ Ungünstig. Das Runden des Zwischenergebnisses verfälscht x. Man rechnet mit dem ungerundeten Wert weiter und rundet erst am Ende.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke und verknüpfe sie über gemeinsame Seiten. Stelle bei zwei Unbekannten eine Gleichung auf. Runde erst am Ende.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kirchturm wird vermessen. Von Punkt P sieht man die Spitze unter 32°, 50 m näher am Turm unter 38°. / Das Messgerät steht 1,7 m über dem Boden. / Berechne die Höhe des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **157,8 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 156,1 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechteck ist 8 cm lang und 5 cm breit. Von der Ecke A geht eine Strecke zur gegenüberliegenden langen Seite. / Sie trifft diese Seite 4 cm vor der Ecke C. / Berechne den Winkel zwischen dieser Strecke und der Diagonale AC. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **19,3 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 26,6 (sach-schritt-vergessen), 32 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Um die Breite eines Sees zu bestimmen, misst man am Ufer die Strecke A̅B̅ = 120 m. / Ein Punkt C am anderen Ufer erscheint von A unter 42° und von B unter 56° zur Strecke A̅B̅. / Skizziere die Lage mit der Höhe von C auf A̅B̅. Berechne die Höhe und die Entfernung A̅C̅. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Höhe ≈ ▢ m, A̅C̅ ≈ ▢ m Lösung: h = **67,2**, a = **100,5**
+- `04` AFB III · _Argumentieren_ · Eine Figur besteht aus zwei rechtwinkligen Dreiecken mit der gemeinsamen Seite h. / Bekannt sind nur die Winkel α und β an den Enden der Grundseite c und die Länge von c. Die Höhe h teilt c in zwei Stücke. / Begründe, wie man h trotzdem berechnen kann.
+  - ☐ Man rechnet h = Summe · tan α.
+  - ☐ Man teilt die Summe einfach in zwei gleiche Hälften.
+  - ☑ Man drückt beide Grundseiten durch h aus (h : tan α und h : tan β). Ihre Summe ist bekannt, daraus ergibt sich eine Gleichung für h.
+  - ☐ Gar nicht. Man braucht in jedem rechtwinkligen Dreieck mindestens zwei Seiten. Hier ist in keinem Teildreieck eine Seite bekannt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Viereck wird durch eine Diagonale in zwei Dreiecke geteilt. / Im ersten Dreieck schließen die Seiten 6 cm und 9 cm den Winkel 50° ein. / Im zweiten Dreieck schließen die Seiten 5 cm und 8 cm den Winkel 105° ein. / Berechne den Flächeninhalt des Vierecks. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **40 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 20,7 (sach-schritt-vergessen), 80 (halbieren-vergessen).
+- `06` AFB III · _Argumentieren_ · Noah berechnet zuerst h = 10 · sin 40° und rundet auf 6 cm. / Dann erhält Noah x = 6 : tan 55° ≈ 4,2 cm. / Beurteile.
+  - ☐ Stimmt nicht. Richtig ist 9,2 cm.
+  - ☑ Stimmt nicht. Richtig ist 4,5 cm.
+  - ☐ Stimmt.
+
+## 10.7.5-Y1: Ich kann Volumen, Oberfläche und Strecken an Körpern und zusammengesetzten Körpern berechnen.
+
+Grundlage, die F übt: Kurze Prüfungsaufgaben zu Körpern mit Bild in einem Schritt lösen
+
+Baut auf: 10.3.8-P1 (Ich kann Prüfungsaufgaben zu Körpern lösen, auch mit Trigonometrie.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst, welcher Körper es ist und was gesucht ist. Nimm dann die Formel aus dem Auftrag und setze die Zahlen aus dem Bild ein. *Beispiel:* Kegel r = 3 cm, h_K = 4 cm: V = π · 3² · 4 : 3 ≈ 37,7 cm³. *Lösungsschritt:* Schreibe die Formel ab und ersetze jeden Buchstaben durch seine Zahl. Tippe dann alles in einem Zug ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Eistüte hat die Form eines Kegels. / Berechne ihr Volumen. / V = π · r² · h_K : 3 / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 8 cm, h_K = 6 cm)_ Lösung: **402,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 1206,4 (keg-drittel-vergessen), 50,3 (zyl-r-nicht-quadriert).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne das Volumen der Kugel. / V = 4 : 3 · π · r³ / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße r = 6 cm)_ Lösung: **904,8 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 150,8 (kug-hochzahl), 678,6 (kug-vier-drittel).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Mantellinie s des Kegels. / s² = 8² + 6² = ▢ / s = ▢ cm _(Bild: Pyramide, Maße s = ?, r = 8 cm, h_K = 6 cm)_ Lösung: q = **100**, s = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Dose hat die Form eines Zylinders. / Berechne ihr Volumen. / V = π · r² · h_K / Runde auf eine Stelle nach dem Komma. _(Bild: Zylinder, Maße r = 5 cm, h_K = 9 cm)_ Lösung: **706,9 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 141,4 (zyl-r-nicht-quadriert), 282,7 (volumen-oberflaeche-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne das Volumen der Pyramide. / V = 10 · 10 · 12 : 3 = ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 10 cm, h_K = 12 cm)_ Lösung: V = **400**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Kegel. / Kreuze die Formel für sein Volumen an. _(Bild: Pyramide)_
+  - ☐ V = 4 : 3 · π · r³
+  - ☑ V = π · r² · h_K : 3
+  - ☐ V = π · r² · h_K
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Skizziere den Körper, trage Gegeben und Gesucht ein und suche die Formel auf dem Merkzettel. Achte darauf, ob der Radius oder der Durchmesser gegeben ist. *Beispiel:* Kegel r = 3 cm, s = 5 cm: O = π · 3² + π · 3 · 5 ≈ 75,4 cm². *Lösungsschritt:* Unterstreiche im Text alle Zahlen. Schreibe zu jeder Zahl den passenden Buchstaben.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Kegels. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße s = 10 cm, r = 8 cm)_ Lösung: **452,4 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 251,3 (sach-schritt-vergessen), 351,9 (keg-hoehe-mantellinie), 703,7 (keg-mantel-zwei-pi).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball hat den Durchmesser d = 20 cm. / Berechne seinen Oberflächeninhalt. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 20 cm)_ Lösung: **1256,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 5026,5 (radius-durchmesser), 314,2 (kug-ein-kreis), 4188,8 (volumen-oberflaeche-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Sandhaufen hat die Form eines Kegels. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide, Maße d = 5 m, h_K = 2,4 m)_ Lösung: **15,7 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 62,8 (radius-durchmesser), 47,1 (keg-drittel-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Grundfläche der Pyramide ist ein Quadrat. / Berechne zuerst die Seitenhöhe h_s. / Berechne dann den Oberflächeninhalt. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm, h_K = 12 cm)_ Lösung: **864 cm²**. Typische Fehler: 756 (pyr-koerperhoehe-im-mantel), 540 (prisma-grundflaeche-vergessen), 1404 (pyr-dreieck-ganz).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Fußball hat ungefähr den Durchmesser 22 cm. / Schätze sein Volumen ohne Taschenrechner. / Gib den passenden Wert an.
+  - ☑ etwa 5,6 Liter
+  - ☐ etwa 56 Liter
+  - ☐ etwa 0,56 Liter
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 5 cm und V = 314 cm³. / Berechne die Körperhöhe h_K. / Runde auf eine Stelle nach dem Komma. Lösung: **12 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 4 (keg-drittel-vergessen), 60 (zyl-r-nicht-quadriert).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfungsaufgaben haben mehrere Teile, die aufeinander aufbauen. Rechne mit dem genauen Zwischenergebnis weiter und runde erst am Ende. *Lösungsschritt:* Skizziere, trage Gegeben und Gesucht ein und markiere rechtwinklige Teildreiecke. Prüfe jedes Zwischenergebnis mit dem Kontrollwert.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Kegel und einer Halbkugel. / Berechne die Mantellinie des Kegels, den Oberflächeninhalt und das Volumen des ganzen Körpers. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) s = ▢ cm / b) O ≈ ▢ cm² / c) V ≈ ▢ cm³ _(Bild: Körper aus Pyramide, Pyramide, Maße r = 6 cm, 8 cm)_ Lösung: s = **10**, O = **414,7**, V = **754**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Wachskugel mit r = 2 cm wird eingeschmolzen. Aus dem Wachs wird ein Kegel mit demselben Radius gegossen. / Berechne das Volumen der Kugel und die Körperhöhe des Kegels. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) V ≈ ▢ cm³ / b) h_K = ▢ cm Lösung: V = **33,5**, h = **8**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Tipi hat die Form eines Kegels. Sein Durchmesser am Boden ist 6 m, die Mantellinie ist 5 m lang. / Skizziere das Tipi mit dem Teildreieck. Berechne die Körperhöhe, das Volumen und den Stoff für den Mantel. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K = ▢ m, V ≈ ▢ m³, M ≈ ▢ m² Lösung: h = **4**, V = **37,7**, M = **47,1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 8 cm und h_K = 10 cm. / Berechne die Seitenhöhe, den Oberflächeninhalt und den Neigungswinkel der Seitenflächen gegen die Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) h_s ≈ ▢ cm / b) O ≈ ▢ cm² / c) α ≈ ▢° _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = 10 cm)_ Lösung: hs = **10,8**, O = **236,3**, w = **68,2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugel aus Gold hat den Durchmesser 5 cm. Gold hat die Dichte 19,3 g pro cm³. / Berechne das Volumen und die Masse der Kugel. Berechne auch den Radius einer Goldkugel mit der doppelten Masse. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) V ≈ ▢ cm³ / b) m ≈ ▢ g / c) r ≈ ▢ cm Lösung: V = **65,4**, m = **1263,2**, r = **3,1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 3 cm und h_K = 6 cm. Ali möchte das Volumen verdoppeln. / Entscheide, welche Änderung das Volumen genau verdoppelt.
+  - ☐ Die Mantellinie verdoppeln.
+  - ☑ Die Körperhöhe verdoppeln, der Radius bleibt.
+  - ☐ Den Radius verdoppeln, die Körperhöhe bleibt.
+  - ☐ Radius und Körperhöhe verdoppeln.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Aufgabe in Schritte: Welche Strecke brauche ich zuerst? In welchem Teildreieck steckt sie? Schreibe jeden Schritt mit Formel, Einsetzen und Ergebnis auf.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Burgturm besteht aus einem Zylinder (r = 6 m, h_K = 15 m) und einem Kegel als Dach. Die Mantellinien des Dachs sind um 50° gegen die Waagrechte geneigt. / Berechne die Höhe des Dachs, seine Mantellinie, die Dachfläche und das Volumen des ganzen Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) Höhe des Dachs ≈ ▢ m / b) s ≈ ▢ m / c) Dachfläche ≈ ▢ m² / d) V ≈ ▢ m³ Lösung: d = **7,2**, s = **9,3**, M = **175,9**, V = **1966**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt mit dem Radius 10 cm und dem Mittelpunktswinkel 216° wird ein Kegel gebogen. / Berechne den Radius, die Körperhöhe und das Volumen des Kegels. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) r = ▢ cm / b) h_K ≈ ▢ cm / c) V ≈ ▢ cm³ Lösung: r = **6**, h = **8**, V = **301,6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bei einem Kegel mit r = 5 cm sind die Mantellinien um 55° gegen die Grundfläche geneigt. In den Kegel ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen. / Skizziere den Körper. Berechne die Körperhöhe, die Grundkante der Pyramide und den Oberflächeninhalt der Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, a ≈ ▢ cm, O ≈ ▢ cm² Lösung: h = **7,1**, a = **7,1**, O = **162,7**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Erde ist fast eine Kugel mit dem Umfang 40 000 km. Etwa 29 % ihrer Oberfläche sind Land. / Berechne den Radius der Erde, ihren Oberflächeninhalt und die Fläche, die mit Land bedeckt ist. / Runde erst am Ende auf eine Stelle nach dem Komma. / a) r ≈ ▢ km / b) O ≈ ▢ Millionen km² / c) Land ≈ ▢ Millionen km² Lösung: r = **6366,2**, O = **509,3**, W = **147,7**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Kugelstoßkugel aus Eisen hat die Masse 7,26 kg. Eisen hat die Dichte 7,85 g pro cm³. / Berechne den Durchmesser der Kugel in cm. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **12,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 6 (radius-durchmesser), 29,7 (kug-wurzel-falsch), 1,2 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · In der Prüfung steht: Ein Zylinder und ein Kegel haben denselben Radius und dasselbe Volumen. / Begründe, wie sich ihre Körperhöhen verhalten.
+  - ☐ Beide sind gleich hoch, denn Radius und Volumen sind gleich.
+  - ☐ Der Zylinder ist dreimal so hoch, denn sein Volumen ist dreimal so groß.
+  - ☑ Der Kegel ist dreimal so hoch, denn er hat nur ein Drittel von G · h_K.
+  - ☐ Der Kegel ist doppelt so hoch, denn er läuft spitz zu.
+
+## 10.7.6-L1: Ich kann Bruchgleichungen, quadratische Gleichungen und lineare Gleichungssysteme lösen.
+
+Grundlage, die F übt: Einfache Bruchgleichungen lösen und die Lösung eines Gleichungssystems am Bild ablesen
+
+Baut auf: 9.2.4-B1 (Ich kann Bruchgleichungen lösen, die auf eine quadratische Gleichung führen, und beachte, welche Zahlen nicht erlaubt sind.), 10.5.4-Y1 (Ich kann lineare Gleichungssysteme mit dem Gleichsetzungs-, Einsetzungs- und Additionsverfahren lösen, auch mit Klammern und Brüchen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Durch 0 kannst du nicht teilen. Darum darf der Nenner eines Bruchs nie 0 sein. *Beispiel:* Bei 20 : x darfst du für x nicht 0 einsetzen. Für x = 4 ist 20 : 4 = 5. *Lösungsschritt:* Schau in die Tabelle. Bei „geht nicht“ ist der Nenner 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt die Werte von {12⁄x−3}. / Eine Zahl darfst du für x nicht einsetzen. / Kreuze diese Zahl an. _(Tabelle: x | 3 | 4 | 5 | 6 | 7 / {12⁄x−3} | geht nicht | 12 | 6 | 4 | 3)_
+  - ☑ 3
+  - ☐ 0
+  - ☐ 12
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {12⁄x} = 2. / Lies die Lösung in der Tabelle ab. / x = ▢ _(Tabelle: x | 0 | 1 | 2 | 3 | 4 | 6 / {12⁄x} | geht nicht | 12 | 6 | 4 | 3 | 2)_ Lösung: a = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Bruchterm heißt {12⁄x−6}. / Ergänze: Der Nenner x − 6 wird 0 für x = ▢. _(Tabelle: x | 6 | 7 | 8 | 9 | 10 / {12⁄x−6} | geht nicht | 12 | 6 | 4 | 3)_ Lösung: a = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 2 / (2) x + y = 4 / Setze für y ein: x + (x + 2) = 4 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|2) und (8|10), Gerade h durch (0|4) und (4|0))_ Lösung: x = **1**, y = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 5x + y = 26 / (2) 2x − y = 9 / Addiere die Gleichungen: 7x = 35 / Löse diese Gleichung. / Gib dann die Lösung an. _(Bild: Koordinatensystem 8 × 10; Gerade g durch (4|6) und (5|1), Gerade h durch (5|1) und (8|7))_ _(Gleichungssystem; nur x = … eintippen (aus 7x = 35); dann das Zahlenpaar (x; y))_ Lösung: **x = 5, Zahlenpaar (5; 1)**.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = 3x / (2) y = x + 6 / Setze gleich: 3x = x + 6 / Löse diese Gleichung. / Ergänze die Lösung. / x = ▢ / y = ▢ _(Bild: Koordinatensystem 8 × 10; Gerade g durch (0|0) und (3|9), Gerade h durch (0|6) und (4|10))_ Lösung: x = **3**, y = **9**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe zuerst auf, welche Zahl du nicht einsetzen darfst. Multipliziere dann beide Seiten mit dem Nenner und löse die neue Gleichung. *Beispiel:* {6⁄x} = x + 1: Die Zahl 0 ist verboten. Mal x ergibt 6 = x² + x. Die Lösungen sind 2 und −3. *Lösungsschritt:* Multipliziere jedes Glied mit dem Nenner. Bringe dann alles auf eine Seite und nimm die Lösungsformel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gleichung heißt {12⁄x+3} = 6. / Eine Zahl darfst du für x nicht einsetzen. / Kreuze diese Zahl an. _(Tabelle: x | −4 | −3 | −2 | −1 | 0 / {12⁄x+3} | −12 | geht nicht | 12 | 6 | 4)_
+  - ☐ 3
+  - ☑ −3
+  - ☐ 0
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) y = x + 1 / (2) y = 2x / Löse das Gleichungssystem mit dem Gleichsetzungsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (−5|−4) und (4|5), Gerade h durch (−2|−4) und (2|4))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz x + 1 = 2x, Auswahl der Umformung (+ x, − x); dann das Zahlenpaar (x; y))_ Lösung: **x = 1, Zahlenpaar (1; 2)**. Typische Fehler: 3x + 1 = 0 (lgs-gleichsetzen-falsch).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Löse {6⁄x} = x − 1 Schritt für Schritt. / Multipliziere beide Seiten mit x. / 6 = x² − ▢x / x² − 1x − 6 = 0 / x₁ = ▢ und x₂ = ▢ Lösung: a = **1**, b = **3**, c = **−2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) y = 3x + 6 / (2) 4x + y = 34 / Löse das Gleichungssystem mit dem Einsetzungsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 4x + (3x + 6) = 34, Auswahl der Umformung (+ 6, − 6, · 7, : 7); dann das Zahlenpaar (x; y))_ Lösung: **x = 4, Zahlenpaar (4; 18)**. Typische Fehler: 3x + 6 = 34 (lgs-gleichsetzen-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Tabelle zeigt eine der Lösungen. / Löse die Gleichung. / {8⁄x} = x + 2 _(Tabelle: x | 1 | 2 | 4 | 8 / {8⁄x} | 8 | 4 | 2 | 1 / x + 2 | 3 | 4 | 6 | 10)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −4
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · (1) 4x + y = 21 / (2) 2x − y = 9 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Gerade g durch (4|5) und (5|1), Gerade h durch (2|−5) und (5|1))_ _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz 6x = 30, Auswahl der Umformung (· 6, : 6); dann das Zahlenpaar (x; y))_ Lösung: **x = 5, Zahlenpaar (5; 1)**. Typische Fehler: 6x = 12 (sach-falsche-rechnung), 6x = 21 (gl-eine-seite).
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Definitionsmenge: Alle Zahlen, für die ein Nenner 0 wird, sind ausgeschlossen. Multipliziere dann jedes Glied mit dem Hauptnenner und vergleiche die Lösungen am Ende mit der Definitionsmenge. *Lösungsschritt:* Setze jeden Nenner gleich 0 und schließe diese Zahlen aus. Multipliziere dann beide Seiten mit dem Hauptnenner.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Definitionsmenge der Gleichung. / {3⁄x−6} + {6⁄x} = 5
+  - ☑ D = ℚ \ {0; 6}
+  - ☐ D = ℚ \ {0; −6}
+  - ☐ D = ℚ \ {6}
+  - ☐ D = ℚ \ {−6}
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {3⁄x} + {3⁄x+8} = 1 _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 4; x₂ = −6
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme die Definitionsmenge von {5⁄x−4} = x und löse die Gleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 5; x₂ = −1
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · (1) −3x − 4y = −31 / (2) −2x + 2y = −2 / Löse das Gleichungssystem mit dem Additionsverfahren. _(Gleichungssystem; Umformungskette, Zeile 1 ist der Ansatz −7x = −35, Umformung selbst schreiben; dann das Zahlenpaar (x; y))_ Lösung: **x = 5, Zahlenpaar (5; 4)**. Typische Fehler: −7x = −33 (lgs-eine-seite-vervielfacht), −7x = −27 (sach-falsche-rechnung), −5x = −33 (lgs-eine-seite-vervielfacht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · (1) x + 4y = −7 / (2) 3x + 4y = −13 / Löse das Gleichungssystem mit einem Verfahren deiner Wahl. _(Gleichungssystem; nur das Zahlenpaar eintippen; dann das Zahlenpaar (x; y); Punktprobe in beiden Gleichungen)_ Lösung: **x = −3, Zahlenpaar (−3; −1)**.
+- `06` AFB III · _Argumentieren_ · Mara löst die Gleichung {x²−3x⁄x−2} = {−2⁄x−2}. / Sie schreibt: x₁ = 2 und x₂ = 1. / Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist: x = 2.
+  - ☐ Stimmt nicht. Richtig ist: Es gibt keine Lösung.
+  - ☑ Stimmt nicht. Richtig ist: x = 1.
+  - ☐ Stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schließe zuerst alle Zahlen aus, für die ein Nenner 0 wird: D = ℝ \ {…}. Multipliziere jedes Glied auf beiden Seiten mit dem Hauptnenner. Eine Zahl, die nicht in der Definitionsmenge liegt, ist keine Lösung, auch wenn sie die neue Gleichung löst.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bestimme die Definitionsmenge der Gleichung. / {8⁄x²−36} = {1⁄x}
+  - ☐ D = ℝ \ {36}
+  - ☐ D = ℝ \ {0; 6}
+  - ☑ D = ℝ \ {−6; 0; 6}
+  - ☐ D = ℝ \ {0; 36}
+  - ☐ D = ℝ \ {−6; 6}
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Löse die Gleichung. / {x²+x⁄x−2} = {6⁄x−2} _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x = −3
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bestimme die Definitionsmenge von {x⁄x−1} + {2⁄x} = 3 und löse die Gleichung. / Gib die Lösungen hier ein. _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = 0,5
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Das Gleichungssystem hat eine Lösung mit x = −2. Bestimme c. / (1) y = 3x + 6 / (2) y = 2x + c Lösung: **4**. Typische Fehler: −4 (vorzeichen-vergessen), 0 (lgs-nur-eine-variable).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gleichung {a⁄x} = x − 3 hat die Lösung 5. / Bestimme a und die zweite Lösung. / a = ▢ / x₂ = ▢ Lösung: a = **10**, z = **−2**
+- `06` AFB III · _Argumentieren_ · Sara löst die Gleichung {14⁄x} + 5 = x und rechnet: / 14 + 5 = x² / x₁ = √19 und x₂ = −√19 / Beurteile die Lösung.
+  - ☐ Stimmt nicht. Richtig ist: x = 7.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist: x₁ = 2 und x₂ = −7.
+  - ☑ Stimmt nicht. Richtig ist: x₁ = 7 und x₂ = −2.
+
+## 10.7.6-S1: Ich kann Gleichungen von Parabeln und Geraden bestimmen und ihre Schnittpunkte berechnen.
+
+Grundlage, die F übt: Kreuzungen von Parabel und Gerade am Bild ablesen und Gleichungen am Bild ergänzen
+
+Baut auf: 10.5.5-N2 (Ich kann die Schnittpunkte einer Parabel mit einer Geraden oder mit einer zweiten Parabel berechnen.), 10.5.6-B1 (Ich kann Funktionsgleichungen von Geraden und Parabeln aus gegebenen Punkten aufstellen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst den x-Wert auf der x-Achse ab, dann den y-Wert. *Beispiel:* Die Kreuzung bei 2 nach rechts und 4 nach oben ist K(2|4). *Lösungsschritt:* Die Kreuzungen sind (0|2) und (2|2).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Lies die Koordinaten der beiden Kreuzungen ab. / Schreibe die Kreuzung mit dem kleineren x-Wert zuerst. / K₁(▢|▢) und K₂(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−4|2) und (4|2); Parabel p₁ y = (x − 1)² + 1)_ Lösung: x1 = **0**, y1 = **2**, x2 = **2**, y2 = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: d = **3**, e = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g geht durch die Punkte A(0|1) und B(2|3). / Bestimme ihre Gleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte A(0|1), B(2|3); Gerade g durch (−4|−3) und (3|4))_ Lösung: m = **1**, b = **1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Kreuze an, wie viele Kreuzungen es gibt. _(Bild: Koordinatensystem 9 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (0|−2) und (4|6); Parabel p₁ y = (x − 2)² + 2)_
+  - ☑ Zwei Kreuzungen.
+  - ☐ Keine Kreuzung.
+  - ☐ Genau eine Kreuzung.
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel p₁ hat die Gleichung y = (x − 1)². / Die Gerade g hat die Gleichung y = 2x − 2. / Der Punkt K(3|3) soll eine Kreuzung sein. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (0|−2) und (3|4); Parabel p₁ y = (x − 1)²)_
+  - ☐ Ja. g: 2 · 3 − 2 = 4.
+  - ☐ Ja. (3 − 1)² = 4.
+  - ☑ Nein. p₁: (3 − 1)² = 4.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Markiere alle Kreuzungen. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−1|−3) und (3|5); Parabel p₁ y = (x − 1)² + 1)_ Lösung: **(3|5) (1|1)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies den Scheitelpunkt S(d|e) ab. Setze d und e in y = (x − d)² + e ein. *Beispiel:* Scheitel (3|1): y = (x − 3)² + 1. *Lösungsschritt:* Der Scheitel ist (−3|−3).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x + ▢)² − ▢ _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 5|4; Parabel y = (x + 3)² − 3)_ Lösung: d = **3**, e = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g geht durch die Punkte A(1|3) und B(3|7). / Bestimme ihre Gleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte A(1|3), B(3|7); Gerade g durch (−2|−3) und (3|7))_ Lösung: m = **2**, b = **1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Lies die Koordinaten der beiden Kreuzungen ab. / Schreibe die Kreuzung mit dem kleineren x-Wert zuerst. / K₁(▢|▢) und K₂(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−2|4) und (4|−2); Parabel p₁ y = (x − 2)²)_ Lösung: x1 = **1**, y1 = **1**, x2 = **2**, y2 = **0**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x − 4)² + 2. / Gib die Gleichung ihrer Symmetrieachse an. / x = ▢ Lösung: d = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel p₁ hat die Gleichung y = (x + 2)² + 2. / Die Parabel p₂ hat die Gleichung y = −(x + 1)² + 3. / Der Punkt K(−1|2) soll eine Kreuzung sein. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x + 2)² + 2, Parabel p₂ y = −(x + 1)² + 3)_
+  - ☐ Ja. p₂: −(−1 + 1)² + 3 = 3.
+  - ☐ Ja. (2 + 2)² + 2 = 18.
+  - ☑ Nein. p₁: (−1 + 2)² + 2 = 3.
+- `06` AFB III · _Argumentieren (+ Kommunizieren)_ · Paul sagt: / „Die Linien haben nur eine Kreuzung, nämlich K(0|2).“ / Beurteile die Aussage von Paul. _(Bild: Koordinatensystem 10 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 6|3; Gerade g durch (−6|8) und (4|−2); Parabel p₁ y = (x + 2)² − 2)_
+  - ☐ Das stimmt nicht. / Die zweite Kreuzung ist K(7|−5).
+  - ☑ Das stimmt nicht. / Auch K(−5|7) liegt auf beiden Linien.
+  - ☐ Das stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies den Scheitelpunkt S(d|e) ab. Setze d und e in y = (x − d)² + e ein. *Lösungsschritt:* Der Scheitel ist (−3|−3).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Gib ihre Funktionsgleichung an. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 5|4; Parabel y = (x + 3)² − 3)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x + 3)² − 3**. Typische Fehler: (x − 3)² − 3 (par-scheitel-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade g geht durch die Punkte A(2|3) und B(3|5). Bestimme ihre Gleichung. / y = ▢x − ▢ Lösung: m = **2**, b = **1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = x² + 4x + 4. Die Gerade g hat die Gleichung y = −x. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S₁(−1|1); S₂(−4|4)
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel p hat die Gleichung y = x² − 2x − 3. Die Gerade g hat die Gleichung y = 3x − 3. / a) Bestimme den Scheitelpunkt von p: S(▢|▢) / b) Berechne die Schnittpunkte P und Q von p und g (P hat den kleineren x-Wert): P(▢|▢) und Q(▢|▢) / c) Berechne den Abstand von P und Q. Runde auf eine Stelle nach dem Komma. ▢ LE Lösung: sx = **1**, sy = **−4**, px = **0**, py = **−3**, qx = **5**, qy = **12**, d = **15,8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Berechne die Schnittpunkte der Parabel y = x² + 2x mit der Geraden y = −x − 2. / Zeichne zur Kontrolle beide Schaubilder in ein Koordinatensystem. / Kontrollwert: S₁(▢|▢) und S₂(▢|▢) mit x₁ > x₂ Lösung: x1 = **−1**, y1 = **−1**, x2 = **−2**, y2 = **0**
+- `06` AFB III · _Argumentieren_ · Lina sagt: „Die Schnittpunkte von p₁: y = x² + 4x + 5 und g: y = −x + 1 sind −1 und −4.“ Beurteile die Aussage von Lina.
+  - ☐ Das stimmt nicht. Das sind nur die x-Werte. Die Schnittpunkte sind (−1|−1) und (−4|−4).
+  - ☐ Das stimmt.
+  - ☑ Das stimmt nicht. Das sind nur die x-Werte. Die Schnittpunkte sind (−1|2) und (−4|5).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme den Scheitel mit der quadratischen Ergänzung und den Punkt (0|q). Berechne dann die Steigung.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Gerade g geht durch den Scheitelpunkt der Parabel y = x² − 4x + 1 und durch den Punkt, in dem die Parabel die y-Achse schneidet. Bestimme die Gleichung von g. / y = ▢x + ▢ Lösung: m = **−2**, b = **1**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = −x² − 4x − 5. Die Gerade g hat die Gleichung y = 0,5x − 3. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S₁(−0,5|−3,25); S₂(−4|−5)
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Berechne die Schnittpunkte der Parabel y = 0,5x² − x + 3,5 mit der Geraden y = −2x + 5. / Zeichne zur Kontrolle beide Schaubilder in ein Koordinatensystem. / Kontrollwert: S₁(▢|▢) und S₂(▢|▢) mit x₁ > x₂ Lösung: x1 = **1**, y1 = **3**, x2 = **−3**, y2 = **11**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Gerade y = −4x + b soll die Parabel y = x² + 3 berühren. Bestimme b. Lösung: **−1**. Typische Fehler: 7 (pq-q-addiert), −13 (pq-halbieren-vergessen), 3 (par-q-scheitel).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p hat die Gleichung y = x² + 6x + 4. Die Gerade g hat die Gleichung y = −2x + 4. / a) Bestimme den Scheitelpunkt von p: S(▢|▢) / b) Berechne die Schnittpunkte P und Q von p und g (P hat den kleineren x-Wert): P(▢|▢) und Q(▢|▢) / c) Berechne den Abstand von P und Q. Runde auf eine Stelle nach dem Komma. ▢ LE Lösung: sx = **−3**, sy = **−5**, px = **−8**, py = **20**, qx = **0**, qy = **4**, d = **17,9**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ Berührt eine Gerade eine Parabel, gibt es genau einen gemeinsamen Punkt.
+  - ☑ Eine senkrechte Gerade schneidet eine Parabel genau einmal.
+  - ☐ Beim Gleichsetzen bekommt man die Schnittpunkte mit beiden Koordinaten.
+  - ☑ Eine Gerade und eine Parabel haben höchstens zwei Schnittpunkte.
+
+## 10.7.7-O1: Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit und ohne Zurücklegen berechnen.
+
+Grundlage, die F übt: Wahrscheinlichkeiten am fertigen Baumdiagramm mit einem markierten Pfad bestimmen
+
+Baut auf: 10.6.2-Z2 (Ich kann Wahrscheinlichkeiten für „mindestens“ und „höchstens“ über das Gegenereignis berechnen, auch bei drei Stufen.), 10.6.3-O1 (Ich kann Wahrscheinlichkeiten für mehrstufige Zufallsexperimente ohne Zurücklegen mit dem Baumdiagramm berechnen.), 10.6.3-O2 (Ich kann gleichzeitiges Ziehen als Ziehen ohne Zurücklegen berechnen, Ziehen mit und ohne Zurücklegen vergleichen und rückwärts schließen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ohne Zurücklegen fehlt beim zweiten Zug eine Kugel. Im Baumdiagramm stehen deshalb auf der zweiten Stufe andere Brüche. *Beispiel:* 5 rote und 2 blaue Kugeln: zuerst Rot 5⁄7, danach Rot 4⁄6. Zweimal Rot: 5⁄7 · 4⁄6 = 20⁄42 = 10⁄21. *Lösungsschritt:* Lies die Brüche am Pfad ab. Nimm sie mal und kürze.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Der Pfad R-R ist markiert. / Bestimme die Wahrscheinlichkeit für zweimal Rot. / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende, markiert R-R)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄10**. Typische Fehler: 4⁄25 (ohne-zuruecklegen-gleich), 1⁄3 (pfad-addiert), 2⁄5 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Es wird zweimal gedreht. / Der Pfad B-B ist markiert. / Bestimme die Wahrscheinlichkeit für mindestens einmal Rot. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄4 → [R 1⁄4, B 3⁄4], B 3⁄4 → [R 1⁄4, B 3⁄4], Ergebnisse am Ende, Werte B-B 9⁄16, markiert B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄16**. Typische Fehler: 9⁄16 (gegenereignis-falsch), 1⁄2 (mindestens-n-mal-p), 1⁄16 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die Rechnung für den markierten Pfad. / 2⁄5 · 3⁄4 = ▢⁄20 _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende, markiert R-B)_ Lösung: a = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Felder mit einem Pasch sind markiert. / Bestimme die Wahrscheinlichkeit für „kein Pasch“. / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6, 6 Felder markiert)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄6**. Typische Fehler: 1⁄6 (gegenereignis-falsch), 5 (guenstig-durch-unguenstig), 35⁄36 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Am Ende jedes Pfades steht seine Wahrscheinlichkeit. / Bestimme die Wahrscheinlichkeit für zwei gleiche Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 4⁄6 → [R 3⁄5, B 2⁄5], B 2⁄6 → [R 4⁄5, B 1⁄5], Ergebnisse am Ende, Werte R-R 12⁄30, R-B 8⁄30, B-R 8⁄30, B-B 2⁄30, markiert R-R, B-B)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 2⁄5 (sach-schritt-vergessen), 8⁄15 (sach-frage-verfehlt), 2⁄75 (pfade-multipliziert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Kreuze an, zu welchem Ziehen das Baumdiagramm passt. _(Bild: Baumdiagramm: R 2⁄5 → [R 1⁄4, B 3⁄4], B 3⁄5 → [R 2⁄4, B 2⁄4], Ergebnisse am Ende)_
+  - ☑ Ziehen ohne Zurücklegen
+  - ☐ Das Baumdiagramm passt zu beiden.
+  - ☐ Ziehen mit Zurücklegen
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ohne Zurücklegen wird nach jedem Zug der Nenner um 1 kleiner. Der Zähler der gezogenen Farbe wird auch um 1 kleiner. *Beispiel:* 4 rote, 3 blaue: P(RR) = 4⁄7 · 3⁄6 = 12⁄42 = 2⁄7. *Lösungsschritt:* Schreibe auf, welche Kugeln nach dem ersten Zug noch im Beutel liegen. Rechne dann mit der Produktregel.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Beutel mit 5 Kugeln: rot, rot, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄10**. Typische Fehler: 9⁄25 (ohne-zuruecklegen-gleich), 6⁄25 (ohne-zuruecklegen-nur-zaehler), 3⁄5 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder: 5 rote und 3 blaue. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für höchstens einmal Rot. / Kürze vollständig. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, rot, rot, blau, rot, blau, rot, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **39⁄64**. Typische Fehler: 25⁄64 (gegenereignis-falsch), 15⁄32 (sach-schritt-vergessen), 9⁄64 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄5 → [R 2⁄4, B 2⁄4], B 2⁄5 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄5**. Typische Fehler: 3⁄10 (reihenfolge-ein-ergebnis), 12⁄25 (ohne-zuruecklegen-gleich), 2⁄5 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Bestimme P(Augensumme höchstens 11). / Kürze vollständig. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **35⁄36**. Typische Fehler: 1⁄36 (gegenereignis-falsch), 35 (guenstig-durch-unguenstig), 17⁄18 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 5 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander gezogen. / Vergleiche die Wahrscheinlichkeit für zweimal Rot. / Mit Zurücklegen: ▢⁄49 / Ohne Zurücklegen: ▢⁄42 _(Bild: Beutel mit 7 Kugeln: rot, rot, rot, rot, rot, blau, blau)_ Lösung: a = **25**, b = **20**
+- `06` AFB III · _Argumentieren_ · In einem Beutel liegen 4 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Emre rechnet: P(RR) = 4⁄6 · 4⁄6 = 16⁄36 / Beurteile die Rechnung. _(Bild: Beutel mit 6 Kugeln: rot, rot, rot, rot, blau, blau)_
+  - ☐ Stimmt nicht. / Richtig ist 1⁄3.
+  - ☑ Stimmt nicht. / Richtig ist 2⁄5.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bearbeite die Teile der Reihe nach. Prüfe bei „höchstens“ und „mindestens“ das Gegenereignis und bei zwei verschiedenen Ergebnissen beide Reihenfolgen. *Lösungsschritt:* Schreibe zu jedem Teil das Ereignis in Worten auf. Zähle seine Felder oder rechne seine Pfade.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei gleiche Symbole) = ▢⁄30 / b) P(ein Kreis und ein Dreieck) = ▢⁄30 / c) P(höchstens ein graues Feld) = ▢⁄30 _(Bild: Kreisel 1 mit 6 gleich großen Feldern: Dreieck weiß, Kreis grau, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß; Kreisel 2 mit 5 gleich großen Feldern: Quadrat weiß, Kreis grau, Dreieck weiß, Kreis weiß, Dreieck grau)_ Lösung: a = **11**, b = **10**, c = **24**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote und 6 blaue Kugeln. / Zwei Kugeln werden gleichzeitig gezogen. / Bestimme die Wahrscheinlichkeit für zwei rote Kugeln. / Kürze vollständig. _(Bild: Beutel mit 9 Kugeln: rot, rot, rot, blau, blau, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄12**. Typische Fehler: 1⁄9 (ohne-zuruecklegen-gleich), 1⁄3 (sach-schritt-vergessen), 2⁄27 (ohne-zuruecklegen-nur-zaehler).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 4 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeiten. / a) P(zwei rote Kugeln) = ▢⁄42 / b) P(zwei verschiedene Farben) = ▢⁄42 / c) P(mindestens eine rote Kugel) = ▢⁄42 _(Bild: Beutel mit 7 Kugeln: rot, rot, rot, rot, blau, blau, blau)_ Lösung: a = **12**, b = **24**, c = **36**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für höchstens ein graues Feld. / Kürze vollständig. _(Bild: Kreisel 1 mit 5 gleich großen Feldern: Kreis weiß, Dreieck grau, Kreis grau, Quadrat weiß, Dreieck weiß; Kreisel 2 mit 4 gleich großen Feldern: Dreieck weiß, Kreis grau, Quadrat grau, Kreis weiß)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 1⁄5 (gegenereignis-falsch), 1⁄2 (sach-schritt-vergessen), 3⁄10 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für zwei Züge ohne Zurücklegen. / Im Beutel liegen 3 rote und 2 blaue Kugeln. / Schreibe an jeden Ast seine Wahrscheinlichkeit. / Kontrollwert: P(zwei gleiche Farben) = ▢⁄20 Lösung: a = **8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einer Tüte sind 6 grüne, 5 gelbe, 4 rote und 3 weiße Gummibärchen. / Jonas isst zuerst 3 grüne Gummibärchen. / Danach nimmt Jonas zwei Gummibärchen gleichzeitig aus der Tüte. / Bestimme die Wahrscheinlichkeit für zwei grüne Gummibärchen. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄35**. Typische Fehler: 5⁄51 (sach-schritt-vergessen), 1⁄25 (ohne-zuruecklegen-gleich), 1⁄5 (sach-schritt-vergessen).
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies jede Angabe genau und lege zuerst eine Tabelle oder ein Baumdiagramm an. Ändert sich eine Regel, rechnest du die Wahrscheinlichkeiten neu.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 10 Kugeln, sie sind rot oder blau. / Zwei Kugeln werden gleichzeitig gezogen. / Es gilt P(zwei rote Kugeln) = 2⁄9. / Ergänze die Teile a, b und c. / a) Anzahl der roten Kugeln: ▢ / b) P(zwei blaue Kugeln) = ▢⁄90 / c) P(zwei verschiedene Farben) = ▢⁄90 Lösung: a = **5**, b = **20**, c = **50**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 3 rote, 3 blaue und 3 grüne Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(mindestens eine rote Kugel). / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄12**. Typische Fehler: 5⁄12 (gegenereignis-falsch), 5⁄9 (ohne-zuruecklegen-gleich), 1⁄12 (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kreisel werden gedreht. / Jeder bleibt auf einer Kante liegen. / Bestimme die Wahrscheinlichkeit für mindestens ein graues Feld. / Gib das Ergebnis in Prozent an. _(Bild: Kreisel 1 mit 6 gleich großen Feldern: Dreieck weiß, Kreis grau, Kreis weiß, Quadrat grau, Dreieck grau, Kreis weiß; Kreisel 2 mit 5 gleich großen Feldern: Quadrat weiß, Kreis grau, Dreieck weiß, Kreis weiß, Dreieck grau)_ Lösung: **70 %**. Typische Fehler: 30 (gegenereignis-falsch), 20 (sach-schritt-vergessen), 50 (sach-schritt-vergessen).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 10 Kugeln, 4 davon sind rot. / Zwei Kugeln werden nacheinander gezogen. / Es gilt P(zweimal Rot) = 2⁄15. / Prüfe, ob mit oder ohne Zurücklegen gezogen wird.
+  - ☑ Ohne Zurücklegen, denn 4⁄10 · 3⁄9 = 2⁄15.
+  - ☐ Beides passt, denn die Wahrscheinlichkeit ist dieselbe.
+  - ☐ Mit Zurücklegen, denn die Brüche bleiben gleich.
+  - ☐ Das lässt sich mit diesen Angaben nicht prüfen.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für drei Züge ohne Zurücklegen. / In einer Schale liegen 2 rote und 2 blaue Gummibärchen. / Markiere alle Pfade mit genau zwei roten Gummibärchen. / Kontrollwert: P(genau zwei rote) = ▢⁄24 Lösung: a = **12**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen rote und blaue Kugeln. / Zwei Kugeln werden gezogen. / Kreuze alle richtigen Aussagen an.
+  - ☑ Zu „eine rote und eine blaue Kugel“ gehören zwei Pfade.
+  - ☐ Ohne Zurücklegen ändert sich beim zweiten Zug nur der Zähler.
+  - ☑ Zweimal Rot ist mit Zurücklegen wahrscheinlicher als ohne Zurücklegen.
+  - ☑ Gleichzeitig ziehen rechnet man wie nacheinander ohne Zurücklegen.
+
+## 10.7.7-N1: Ich kann Sachaufgaben zu Prozenten, Zinseszins und Wachstum lösen, auch rückwärts und als Prognose.
+
+Grundlage, die F übt: Zuwachs am Diagramm ablesen und Zinsen für ein Jahr berechnen
+
+Baut auf: 10.4.5-P1 (Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.), 10.4.2-J2 (Ich kann bei Zinseszinsen das Anfangskapital und den Zinssatz berechnen und Angebote vergleichen.), 10.4.3-W1 (Ich kann exponentielles Wachstum und exponentielle Abnahme mit dem Wachstumsfaktor berechnen und an Tabelle und Graph ablesen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Zuwachs ist der Unterschied der beiden Werte. Lies die Zahlen über den Säulen ab. *Beispiel:* 300 und 350: 350 − 300 = 50. *Lösungsschritt:* Lies beide Werte ab. Ziehe den kleineren Wert vom größeren ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs von 2023 auf 2024. _(Bild: Säulendiagramm „Verkaufte E-Bikes“; Achse 0 bis 500, Linien alle 100, beschriftet alle 100; 2023 300, 2024 450)_ Lösung: **150**. Typische Fehler: 750 (sach-frage-verfehlt), 450 (tabelle-falsche-zeile).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Finn bekommt für ein ganzes Jahr 60 € Zinsen. / Das Geld bleibt aber nur 6 Monate auf dem Konto. / Berechne die Zinsen für 6 Monate. _(Bild: Wertetabelle: Zeit: 12 Monate | 6 Monate / Zinsen: 60 € | ?)_ Lösung: **30 €**. Typische Fehler: 60 (zins-zeit-vergessen), 360 (zins-monate-ohne-zwoelf), 10 (zins-monate-ohne-zwoelf).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Seerosen bedecken einen Teich. / Die Fläche verdoppelt sich jede Woche. / Der Wachstumsfaktor ist 2. / Berechne die Fläche nach 3 Wochen. _(Bild: Wertetabelle: Woche: 0 | 1 | 2 | 3 / Fläche in m²: 6 | 12 | 24 | ?)_ Lösung: **48 m²**. Typische Fehler: 36 (exp-mal-n), 12 (exp-linear-gerechnet), 24 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Der Wert von 2023 ist der Grundwert, also 100 %. / Berechne den Zuwachs in Prozent. _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 700, Linien alle 100, beschriftet alle 100; 2023 500, 2024 600)_ Lösung: **20 %**. Typische Fehler: 100 (prozentsatz-als-prozentwert), 120 (sach-frage-verfehlt), 16,6667 (grundwert-prozentwert-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ben legt 600 € an. / Die Bank zahlt 10 % Zinsen im Jahr. / Berechne die Zinsen für ein Jahr und für 6 Monate. / Zinsen für ein Jahr: ▢ € / Zinsen für 6 Monate: ▢ € _(Bild: Wertetabelle: Zeit: 1 Jahr | 6 Monate / Zinsen: ? | ?)_ Lösung: a = **60**, b = **30**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt das Wachstum von Bakterien. / Lies die Anzahl nach 3 Stunden ab. _(Bild: Koordinatensystem (Zeit in Stunden bis 4, Anzahl bis 800): Kurve 50 · 2^x)_ Lösung: **400**. Typische Fehler: 200 (tabelle-falsche-zeile), 800 (tabelle-falsche-zeile), 300 (exp-mal-n).
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei Zinseszinsen nimmst du das Guthaben jedes Jahr mit dem Zinsfaktor mal. *Beispiel:* 1000 € zu 2 %: 1000 · 1,02 = 1020. Dann 1020 · 1,02 = 1040,4. *Lösungsschritt:* Bilde den Zinsfaktor q. Nimm das Guthaben für jedes Jahr einmal mit q mal.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Jonas legt 2000 € an. / Die Bank zahlt 2 % Zinsen im Jahr. / Die Zinsen bleiben auf dem Konto. / Berechne das Guthaben nach 5 Jahren. / Runde auf Cent. _(Bild: Wertetabelle: Jahr: 0 | 5 / Guthaben: 2000 € | ?)_ Lösung: **2208,16 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 2200 (zins-zinseszins-linear), 208,16 (zins-statt-endkapital), 2040 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt den Wert von 2024. / Für die Prognose wächst der Wert jedes Jahr um 10 %. / Berechne die Prognose für 2027. / Runde auf eine Stelle nach dem Komma. _(Bild: Säulendiagramm „Verkaufte E-Bikes“; Achse 0 bis 250, Linien alle 50, beschriftet alle 50; 2024 200)_ Lösung: **266,2** (bis 0.1  daneben gilt als richtig). Typische Fehler: 260 (exp-linear-gerechnet), 220 (sach-schritt-vergessen), 660 (exp-mal-n).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Sara hat 1200 € angelegt. / Nach einem Jahr sind es 1260 €. / Berechne den Zinssatz. _(Bild: Wertetabelle: Jahr: 0 | 1 / Kapital: 1200 € | 1260 €)_ Lösung: **5 %**. Typische Fehler: 1,05 (sach-frage-verfehlt), 60 (prozentsatz-als-prozentwert), 0,05 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Auto kostet neu 20 000 €. / Es verliert jedes Jahr 25 % an Wert. / Berechne den Wert nach 5 Jahren. / Runde auf Cent. _(Bild: Wertetabelle: Jahr: 0 | 5 / Wert: 20 000 € | ?)_ Lösung: **4746,09 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 61035,16 (exp-abnahme-faktor), 15000 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Elif legt 5000 € für 2 Jahre an. / Die Zinsen bleiben auf dem Konto. / Im ersten Jahr zahlt die Bank 2 % Zinsen. / Im zweiten Jahr zahlt die Bank 5 % Zinsen. / Berechne das Kapital nach 2 Jahren. / Runde auf Cent. Lösung: **5355 €** (bis 0.01 € daneben gilt als richtig). Typische Fehler: 5350 (zins-zinseszins-linear), 5512,5 (sach-schritt-vergessen), 5100 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Ein Handy kostet neu 2000 €. / Es verliert jedes Jahr 20 % an Wert. / Finn sagt: „Nach 5 Jahren ist es 0 € wert.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. / Richtig sind 1600 €.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig sind 655,36 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch q, für die Prognose rechnest du mal qⁿ. *Lösungsschritt:* Kläre für jede Teilaufgabe den Grundwert. Bilde den Faktor q und rechne vorwärts mit · qⁿ oder rückwärts mit : q.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt zwei Jahre. / Berechne den Zuwachs von 2023 auf 2024. / Runde auf eine Stelle nach dem Komma. / Zuwachs: ▢ / Zuwachs in Prozent: ▢ % _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 700, Linien alle 100, beschriftet alle 100; 2023 560, 2024 624)_ Lösung: a = **64**, b = **11,4**
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt die Jahre 2023 und 2024. Der Wert von 2023 lag um 12,8 % über dem Wert von 2022. Für die Zukunft rechnet man mit 12,25 % Zuwachs im Jahr. / Berechne den Zuwachs von 2023 auf 2024 in Prozent, den Wert von 2022 und die Prognose für 2029. / Runde auf eine Stelle nach dem Komma. / a) Zuwachs von 2023 auf 2024: ▢ % / b) Wert von 2022: ▢ / c) Prognose für 2029: ▢ _(Bild: Säulendiagramm „Follower eines Kanals“; Achse 0 bis 500, Linien alle 100, beschriftet alle 100; 2023 420, 2024 447)_ Lösung: a = **6,4**, b = **372,3**, c = **796,6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ben legt 2500 € zu 3,5 % Zinsen im Jahr an. Die Zinsen bleiben auf dem Konto. / Berechne das Kapital nach 5 Jahren und die Zinsen bis dahin. Bestimme, nach wie vielen vollen Jahren zum ersten Mal mehr als 5000 € auf dem Konto sind. / Runde auf Cent. / a) Kapital nach 5 Jahren: ▢ € / b) Zinsen insgesamt: ▢ € / c) Volle Jahre: ▢ Lösung: a = **2969,22**, b = **469,22**, c = **21**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Verein hat heute 1633 Mitglieder. In den letzten 4 Jahren ist die Zahl jedes Jahr um 8 % gewachsen. / Berechne den Anfangsbestand vor 4 Jahren. / Runde auf eine ganze Zahl. Lösung: **1200** (bis 1  daneben gilt als richtig). Typische Fehler: 2222 (exp-rueckwaerts-mal), 1237 (exp-linear-gerechnet), 1512 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Auto kostet neu 45 000 €. Es verliert jedes Jahr 14 % an Wert. / Berechne den Wert nach 3 Jahren. Bestimme, nach wie vielen vollen Jahren das Auto zum ersten Mal weniger als die Hälfte wert ist. Schreibe Antwortsätze. / Runde auf Cent. / Kontrollwert Wert nach 3 Jahren: ▢ € / Kontrollwert volle Jahre: ▢ Lösung: a = **28622,52**, b = **5**
+- `06` AFB III · _Argumentieren_ · Bei einer Inflation von 4 % steigen die Preise jedes Jahr um 4 %. Jonas sagt: „Dann ist in 10 Jahren alles um 40 % teurer.“ / Beurteile die Aussage.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 148 %.
+  - ☑ Stimmt nicht. Richtig sind 48 %.
+  - ☐ Stimmt nicht. Richtig sind 42,3 %.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Preis steigt erst um 25 %, sinkt dann um 5 % und steigt danach um 10 %. / Berechne, um wie viel Prozent der Preis insgesamt gestiegen ist. / Runde auf eine Stelle nach dem Komma. Lösung: **30,6 %** (bis 0.1 % daneben gilt als richtig). Typische Fehler: 30 (alter-grundwert), 130,6 (sach-frage-verfehlt), 44,4 (exp-abnahme-faktor).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 10,5 % Zuwachs im Jahr. / Berechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029. / Runde auf eine Stelle nach dem Komma. / a) Zuwachs von 2023 auf 2024: ▢ % / b) Mittlerer jährlicher Zuwachs: ▢ % / c) Prognose für 2029: ▢ _(Bild: Säulendiagramm „Besucher im Freibad“; Achse 0 bis 700, Linien alle 100, beschriftet alle 100; 2021 480, 2022 509, 2023 545, 2024 605)_ Lösung: a = **11**, b = **8**, c = **996,7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Jonas will 8000 € für 4 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 2,8 % Zinsen im Jahr. Angebot B zahlt 2,9 % Zinsen im Jahr und am Ende einmal 250 € Bonus. / Berechne das Endkapital beider Angebote und den Vorteil des besseren Angebots. / Runde auf Cent. / a) Angebot A: ▢ € / b) Angebot B: ▢ € / c) Angebot B bringt ▢ € mehr. Lösung: a = **8934,34**, b = **9219,15**, c = **284,81**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Stadt A hat 75 000 Einwohner und wächst jedes Jahr um 1,4 %. Stadt B hat 81 000 Einwohner und schrumpft jedes Jahr um 0,9 %. / Berechne, wie viele Einwohner Stadt A nach 12 Jahren mehr hat als Stadt B. / Runde auf eine ganze Zahl. Lösung: **15945** (bis 1  daneben gilt als richtig). Typische Fehler: 88617 (sach-schritt-vergessen), 6000 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Stadt hat 76 000 Einwohner. Die Zahl wächst jedes Jahr um 1,8 %. / Stelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 114 000 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre. / Runde auf eine ganze Zahl. / Kontrollwert Prognose für 10 Jahre: ▢ / Kontrollwert volle Jahre: ▢ Lösung: a = **90843**, b = **23**
+- `06` AFB III · _Argumentieren_ · Der Wert einer Maschine sinkt 2 Jahre lang jedes Jahr um 20 %. Jonas sagt: „Insgesamt ist der Wert um 40 % gesunken.“ / Beurteile die Aussage.
+  - ☐ Stimmt nicht. Richtig sind 64 %.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig sind 20 %.
+  - ☑ Stimmt nicht. Richtig sind 36 %.
+  - ☐ Stimmt nicht. Richtig sind 44 %.
+
+## 10.7.8-I1: Ich kann lange Aufgaben zu ebenen Figuren in mehreren Schritten lösen.
+
+Grundlage, die F übt: Im gleichschenkligen Dreieck und im Rechteck mit vorgegebener Rechnung eine Strecke berechnen
+
+Baut auf: 10.7.5-V1 (Ich kann in zusammengesetzten ebenen Figuren Strecken, Winkel, Umfang und Flächeninhalt berechnen.), 10.1.4-V1 (Ich kann in gleichschenkligen Dreiecken, Rechtecken, Rauten, Trapezen und regelmäßigen Vielecken Strecken und Winkel berechnen.), 10.1.3-A2 (Ich kann Umfang und Flächeninhalt allgemeiner Dreiecke berechnen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Höhe im gleichschenkligen Dreieck halbiert die Basis. So entstehen zwei gleiche rechtwinklige Dreiecke. Rechne in einem davon. *Beispiel:* Schenkel 10 cm, Basiswinkel 60°: halbe Basis = 10 · cos 60° = 5. Die halbe Basis ist 5 cm lang. *Lösungsschritt:* Sieh dir nur die eine Hälfte des Dreiecks an.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die halbe Basis x. / Rechne: x = 9 · cos 25° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,2 cm**. Typische Fehler: 3,8 (trig-kathete-vertauscht), 9,9 (trig-falsch-umgestellt), 8,1 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Rechteck ist die Diagonale eingezeichnet. / Berechne die Seite a. / Rechne: a = 10 · cos 40° / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,7 cm**. Typische Fehler: 6,4 (trig-kathete-vertauscht), 13,1 (trig-falsch-umgestellt), 7,6 (runden-abschneiden).
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Alle drei Seiten sind bekannt. / Berechne den Umfang des Dreiecks. _(Bild: figur)_ Lösung: **17 cm**. Typische Fehler: 10 (sach-schritt-vergessen), 168 (umfang-flaeche-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne zuerst die halbe Basis. / Berechne dann die ganze Basis. / Runde erst am Ende auf eine Stelle nach dem Komma. / halbe Basis ≈ ▢ cm / Basis ≈ ▢ cm _(Bild: figur)_ Lösung: x = **4**, g = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst die Höhe h. / Berechne dann den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: h = **4,6**, A = **22,9**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die Höhe zur Grundseite c an. _(Bild: figur)_
+  - ☑ die gestrichelte Strecke h
+  - ☐ die Seite b
+  - ☐ die Seite a
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ein rechtwinkliges Dreieck in der Figur. In der Raute halbieren die Diagonalen die Winkel und stehen senkrecht. Im Trapez hilft die Höhe. *Beispiel:* Raute mit a = 10 cm und α = 60°: Die halbe Diagonale ist 10 · cos 30° ≈ 8,7. Die ganze Diagonale ist etwa 17,3 cm lang. *Lösungsschritt:* Zeichne das rechtwinklige Dreieck farbig nach.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Diagonalen der Raute halbieren die Winkel. / Berechne die Strecke von A bis M. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **7,8 cm**. Typische Fehler: 4,5 (halbieren-vergessen), 7,7 (runden-abschneiden).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Trapez ist gleichschenklig. / Berechne die Höhe h. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **4,5 cm**. Typische Fehler: 2,1 (trig-kathete-vertauscht), 5,5 (trig-falsch-umgestellt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne die Höhe h und den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / A ≈ ▢ cm² _(Bild: figur)_ Lösung: h = **4,2**, A = **21,2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die Länge eines Schenkels. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,8 cm**. Typische Fehler: 5,3 (trig-falsch-umgestellt), 12,8 (trig-kathete-vertauscht), 6,7 (runden-abschneiden).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Trapez ist gleichschenklig. / Berechne die Länge der oberen Seite. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **6,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 9,4 (halbieren-vergessen), 5,9 (trig-kathete-vertauscht).
+- `06` AFB III · _Argumentieren_ · Ein gleichschenkliges Dreieck hat die Basis 8 cm und die Schenkel 5 cm. / Emre rechnet für den Basiswinkel: cos α = 8 : 5 / Beurteile. _(Bild: figur)_
+  - ☐ Stimmt. / Die Basis liegt am Basiswinkel an. / Der Schenkel ist die Hypotenuse. / Also ist cos α richtig.
+  - ☐ Stimmt nicht. / Richtig ist sin α = 4 : 5.
+  - ☑ Stimmt nicht. / Die Ankathete ist die halbe Basis. / Richtig ist cos α = 4 : 5, also α ≈ 36,9°.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Regelmäßiges n-Eck: Verbinde den Mittelpunkt mit zwei Nachbarecken. Der Mittelpunktswinkel ist 360° : n; die Höhe halbiert ihn und die Seite. *Lösungsschritt:* Zeichne ein Bestimmungsdreieck und halbiere es.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein regelmäßiges Sechseck hat die Seitenlänge 4 cm. / Berechne seinen Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **41,6 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 6,9 (sach-schritt-vergessen), 83,1 (halbieren-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein gleichschenkliges Trapez hat die Grundseite 14 cm und die Schenkel 6 cm. / Die Winkel an der Grundseite sind 65° groß. / Berechne den Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **62,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 76,1 (sach-schritt-vergessen), 124,7 (halbieren-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Gegeben sind A̅C̅ = 8 cm, A̅B̅ = 9 cm und α = 42°. / Berechne den Umfang des Dreiecks. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **23,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 22,4 (hoehe-schraege-seite), 14,2 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Raute hat die Diagonalen e = 12 cm und f = 7 cm. / Berechne den Innenwinkel an der Ecke, an der die Diagonale e beginnt. / Runde auf eine Stelle nach dem Komma. Lösung: **60,5 °**. Typische Fehler: 30,3 (halbieren-vergessen), 119,5 (trig-bruch-umgedreht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Um die Breite eines Flusses zu messen, steckt man am Ufer die Strecke A̅B̅ = 60 m ab. / Ein Baum C am anderen Ufer liegt genau gegenüber von A. Von B aus sieht man ihn unter dem Winkel 67° zu A̅B̅. / Skizziere die Lage und berechne die Breite des Flusses und den Abstand von B zum Baum. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: Breite ≈ ▢ m, B̅C̅ ≈ ▢ m Lösung: w = **141,4**, bc = **153,6**
+- `06` AFB III · _Argumentieren_ · In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 7 : cos 42° und C̅D̅ = A̅C̅ · tan 32°. / Lina rundet A̅C̅ auf 9 cm und erhält C̅D̅ ≈ 5,6 cm. / Beurteile.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 5 cm.
+  - ☑ Stimmt nicht. Richtig ist 5,9 cm.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dreiecke mit bekannten Größen. Im regelmäßigen n-Eck: halber Mittelpunktswinkel 180° : n und halbe Seite.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Trapez hat die Grundseite 12 cm und die Höhe 4 cm. / Die Winkel an der Grundseite sind 60° und 40°. / Berechne die Länge der oberen Seite. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **4,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 1,7 (trig-falsch-umgestellt), 7,4 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat A̅C̅ = 7 cm, A̅B̅ = 10 cm und α = 52°. / Berechne den Flächeninhalt und den Umfang. / Runde erst am Ende auf eine Stelle nach dem Komma. / A ≈ ▢ cm² / u ≈ ▢ cm Lösung: A = **27,6**, u = **24,9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 6 m. / Berechne den Flächeninhalt und den Umfang des Beets. / Runde erst am Ende auf eine Stelle nach dem Komma. / A ≈ ▢ m² / u ≈ ▢ m Lösung: A = **93,5**, u = **36**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Dreieck hat den Flächeninhalt 24 cm², die Seite A̅C̅ = 7 cm und α = 40°. / Berechne die Länge der Seite A̅B̅. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **10,7 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 5,3 (halbieren-vergessen), 216 (trig-falsch-umgestellt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 45 m. / Der Winkel bei A ist α = 72°. / Skizziere das Dreieck mit der Höhe von D auf A̅B̅. / Berechne die Höhe, den Flächeninhalt und die Länge von B̅D̅. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h ≈ ▢ m, A ≈ ▢ m², B̅D̅ ≈ ▢ m Lösung: h = **42,8**, A = **1497,9**, bd = **70,6**
+- `06` AFB III · _Argumentieren_ · Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich. / Tom behauptet: Der Flächeninhalt ist bei α = 45° am größten. / Beurteile.
+  - ☐ Stimmt nicht. Der Flächeninhalt hängt nur von der Diagonale ab.
+  - ☐ Stimmt nicht. Bei 30° ist das Rechteck länger und hat mehr Fläche.
+  - ☑ Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².
+
+## 10.7.8-J1: Ich kann lange Aufgaben zu Parabeln, Geraden und Flächen im Koordinatensystem lösen und Behauptungen prüfen.
+
+Grundlage, die F übt: Am Bild Kreuzungen, Nullstellen und Scheitelpunkt ablesen und eine Dreiecksfläche bestimmen
+
+Baut auf: 10.7.6-S1 (Ich kann Gleichungen von Parabeln und Geraden bestimmen und ihre Schnittpunkte berechnen.), 10.5.7-P1 (Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen.), 10.5.6-B2 (Ich kann Funktionsgleichungen von Parabeln mithilfe der Symmetrie aufstellen, zum Beispiel aus den Nullstellen oder aus einer Wertetabelle.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst den x-Wert auf der x-Achse ab, dann den y-Wert. *Beispiel:* Die Kreuzung bei 2 nach rechts und 4 nach oben ist K(2|4). *Lösungsschritt:* Die Kreuzungen sind (1|1) und (4|4).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Lies die Koordinaten der beiden Kreuzungen ab. / Schreibe die Kreuzung mit dem kleineren x-Wert zuerst. / K₁(▢|▢) und K₂(▢|▢) _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−3|−3) und (5|5); Parabel p₁ y = (x − 2)²)_ Lösung: x1 = **1**, y1 = **1**, x2 = **4**, y2 = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Gerade g geht durch die Punkte A(1|5) und B(3|9). / Bestimme ihre Gleichung. / y = ▢x + ▢ _(Bild: Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte A(1|5), B(3|9); Gerade g durch (−3|−3) und (3|9))_ Lösung: m = **2**, b = **3**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ihre Nullstellen N₁, N₂ und ihr Scheitelpunkt S bilden ein Dreieck. / Berechne seinen Flächeninhalt in Kästchen. _(Bild: Koordinatensystem 10 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte N₁(1|0), N₂(5|0), S(3|4); Parabel y = −(x − 3)² + 4)_ Lösung: **8**. Typische Fehler: 16 (halbieren-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel mit den Nullstellen 2 und 6. / Der Scheitelpunkt liegt in der Mitte darüber oder darunter. / Gib seine Koordinaten an. / S(▢|▢) _(Bild: Koordinatensystem 11 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Punkte N₁(2|0), N₂(6|0); Parabel y = (x − 4)² − 4)_ Lösung: x = **4**, y = **−4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 1)_ Lösung: x = **1**, y = **1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Markiere alle Kreuzungen. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−4|3) und (5|3); Parabel p₁ y = (x − 3)² + 2)_ Lösung: **(4|3) (2|3)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies zuerst den x-Wert auf der x-Achse ab, dann den y-Wert. *Beispiel:* Die Kreuzung bei 2 nach rechts und 4 nach oben ist K(2|4). *Lösungsschritt:* Die Kreuzungen sind (−4|−2) und (0|−2).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Lies die Koordinaten der beiden Kreuzungen ab. / Schreibe die Kreuzung mit dem kleineren x-Wert zuerst. / K₁(▢|▢) und K₂(▢|▢) _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 5|3; Gerade g durch (−5|−2) und (4|−2); Parabel p₁ y = −(x + 2)² + 2)_ Lösung: x1 = **−4**, y1 = **−2**, x2 = **0**, y2 = **−2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Punkt P(−2|16) liegt auf der Parabel y = ax². / Bestimme a. Lösung: **4**. Typische Fehler: −4 (pyth-verdoppelt), 64 (formel-gegenoperation).
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ihre Nullstellen N₁, N₂ und ihr Scheitelpunkt S bilden ein Dreieck. / Berechne seinen Flächeninhalt in Flächeneinheiten. _(Bild: Koordinatensystem 9 × 14 mit vier Quadranten, Nullpunkt bei Kästchen 5|10; Punkte N₁(−4|0), N₂(2|0), S(−1|−9); Parabel y = (x + 1)² − 9)_ Lösung: **27 FE**. Typische Fehler: 54 (halbieren-vergessen), 15 (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel mit den Nullstellen −5 und −1. / Der Scheitelpunkt liegt in der Mitte darüber oder darunter. / Gib seine Koordinaten an. / S(▢|▢) _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 6|5; Punkte N₁(−5|0), N₂(−1|0); Parabel y = (x + 3)² − 4)_ Lösung: x = **−3**, y = **−4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Punkt P(3|1) liegt auf der Parabel y = x² − 2x + q. / Bestimme q. Lösung: **−2**. Typische Fehler: −6 (fkt-xy-vertauscht), 4 (koord-vorzeichen), −8 (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Punkt P(−3|−2) liegt auf der Parabel mit dem Scheitelpunkt S(−2|−1). / Der Punkt Q liegt auch auf der Parabel und hat denselben y-Wert. / Ergänze die Koordinaten von Q. / Q(▢|−2) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte S(−2|−1), P(−3|−2); Parabel y = −(x + 2)² − 1)_ Lösung: x = **−1**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ergänze das Dreieck zu einem Rechteck mit Seiten parallel zu den Achsen und ziehe die drei Randdreiecke ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel p hat die Gleichung y = x² + bx + c. Sie geht durch A(0|−2) und B(−1|1). Die Gerade g hat die Gleichung y = 3x − 2. Löse die Teilaufgaben a) bis c). / a) Bestimme b und c: b = ▢ und c = ▢ / b) Berechne die Schnittpunkte P und Q von p und g (P hat den kleineren x-Wert): P(▢|▢) und Q(▢|▢) / c) Berechne den Flächeninhalt des Dreiecks PQS mit dem Scheitelpunkt S von p: ▢ FE Lösung: b = **−2**, c = **−2**, px = **0**, py = **−2**, qx = **5**, qy = **13**, A = **10**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel y = x² + bx + c geht durch A(3|2) und B(−2|17). Bestimme b und c. / b = ▢ / c = ▢ Lösung: b = **−4**, c = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Normalparabel hat die Nullstellen −5 und −2. Gib ihre Gleichung in der Normalform an. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 7x + 10**. Typische Fehler: x² − 7x + 10 (quad-loesung-vorzeichen), x² + 7x + 12,25 (par-nullstelle-y).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel y = x² + bx + c hat die Nullstellen −2 und 4. Bestimme b und c. / b = ▢ / c = ▢ Lösung: b = **−2**, c = **−8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Die Parabel y = x² + bx + c geht durch A(−2|10) und B(2|2). / Bestimme b und c. Wandle die Gleichung dann in die Scheitelform um. / Kontrollwert: S(▢|▢) Lösung: x = **1**, y = **1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Parabel p mit y = x² − 2x − 8 hat die Nullstellen N₁(−2|0) und N₂(4|0) und den Scheitelpunkt S(1|−9). Die Gerade h hat die Gleichung y = −x − 2. Untersuche, ob h das Dreieck N₁N₂S in zwei gleich große Teile zerlegt.
+  - ☐ Nein. h geht nicht durch den Scheitelpunkt.
+  - ☐ Nein. Nur die Symmetrieachse halbiert das Dreieck.
+  - ☑ Ja. h geht durch N₁ und durch die Mitte (2,5|−4,5) der Seite N₂S.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze beide Punkte ein. Du erhältst zwei Gleichungen mit b und c. Ziehe sie voneinander ab, dann fällt c weg.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel y = x² + bx + c hat die Nullstelle 3 und geht durch P(−2|10). Bestimme b und c. / b = ▢ / c = ▢ Lösung: b = **−3**, c = **0**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Normalparabel hat die Nullstellen −5 und −2. Ergänze ihre Gleichung. / y = (x + ▢)(x + ▢) Lösung: a = **2**, b = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = −x² + 1. Die Gerade g hat die Gleichung y = 0,5x − 2. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S₁(1,5|−1,25); S₂(−2|−3)
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Punkte P(1|3) und Q(2|−3) liegen auf einer Parabel y = ax² + c. Bestimme ihre Gleichung. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **−2x² + 5**. Typische Fehler: 3x² (sach-schritt-vergessen), −2x² − 5 (koord-vorzeichen), 2x² + 5 (par-minus-quadrat).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Die Gerade g hat die Gleichung y = −1⁄2x + 1. Die Gerade h steht senkrecht auf g und geht durch P(−4|−10). Stelle die Gleichung von h auf. Zeichne g und h in ein Koordinatensystem. Kontrollwert: Gib den y-Achsenabschnitt von h an. Lösung: **−2**. Typische Fehler: −18 (fkt-senkrecht-nur-vorzeichen), −12 (senkrecht-parallel-verwechselt).
+- `06` AFB III · _Argumentieren_ · Finn sagt: „Die Parabel hat die Nullstellen −2 und 6. Ihr Scheitelpunkt liegt also bei x = 4.“ Beurteile die Aussage von Finn.
+  - ☐ Das stimmt nicht. Der Scheitelpunkt liegt bei x = 6.
+  - ☑ Das stimmt nicht. Die Mitte ist (−2 + 6) : 2 = 2.
+  - ☐ Das stimmt.
+
+## 10.7.9-P1: Ich kann lange Aufgaben mit zwei Parabeln lösen und Parabeln oder Geraden zu einer Bedingung angeben.
+
+Grundlage, die F übt: Kreuzungen zweier Parabeln am Bild ablesen und Punkte mit der Symmetrie ergänzen
+
+Baut auf: 10.7.6-S1 (Ich kann Gleichungen von Parabeln und Geraden bestimmen und ihre Schnittpunkte berechnen.), 10.5.5-N2 (Ich kann die Schnittpunkte einer Parabel mit einer Geraden oder mit einer zweiten Parabel berechnen.), 10.5.3-S2 (Ich kann Normalform und Scheitelform ineinander umwandeln und eine fehlende Zahl der Gleichung aus einem Punkt bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Kreuzung liegt auf beiden Linien. Suche die Punkte, an denen sie sich treffen. *Beispiel:* Treffen sich die Linien bei (1|2) und (3|4), sind das die Kreuzungen. *Lösungsschritt:* Die Kreuzungen sind (1|2).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Parabel p₂. / Markiere alle Kreuzungen. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 1, Parabel p₂ y = (x + 1)² − 2)_ Lösung: **(1|2)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Parabel p₂. / Lies die Koordinaten der beiden Kreuzungen ab. / Schreibe die Kreuzung mit dem kleineren x-Wert zuerst. / K₁(▢|▢) und K₂(▢|▢) _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 1, Parabel p₂ y = −(x − 2)² + 5)_ Lösung: x1 = **0**, y1 = **1**, x2 = **2**, y2 = **5**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Punkt P(2|2) liegt auf der Parabel mit dem Scheitelpunkt S(3|1). / Der Punkt Q liegt auch auf der Parabel und hat denselben y-Wert. / Ergänze die Koordinaten von Q. / Q(▢|2) _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte S(3|1), P(2|2); Parabel y = (x − 3)² + 1)_ Lösung: x = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle gehört zu einer Parabel mit dem Scheitelpunkt S(2|2). / Ergänze die fehlenden y-Werte. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 2)_ 
+
+  | x | 0 | 1 | 2 | 3 | 4 |
+  |---|---|---|---|---|---|
+  | y | 6 | 3 | 2 | **3** | **6** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 4x + 7. / Kreuze ihr Schaubild an.
+  - ☐ A _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 7)_
+  - ☐ B _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_
+  - ☑ C _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 3)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 2x + 3. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_ Lösung: x = **1**, y = **2**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Kreuzung liegt auf beiden Linien. Suche die Punkte, an denen sie sich treffen. *Beispiel:* Treffen sich die Linien bei (1|2) und (3|4), sind das die Kreuzungen. *Lösungsschritt:* Die Kreuzungen sind (1|2) und (0|1).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Parabel p₂. / Markiere alle Kreuzungen. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 1, Parabel p₂ y = −(x − 1)² + 2)_ Lösung: **(1|2) (0|1)**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Parabel p₂. / Kreuze an, wie viele Kreuzungen es gibt. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 2)², Parabel p₂ y = (x − 3)² − 1)_
+  - ☐ Zwei Kreuzungen.
+  - ☐ Keine Kreuzung.
+  - ☑ Genau eine Kreuzung.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Der Punkt P(−2|0) liegt auf der Parabel mit dem Scheitelpunkt S(−1|−1). / Der Punkt Q liegt auch auf der Parabel und hat denselben y-Wert. / Ergänze die Koordinaten von Q. / Q(▢|0) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte S(−1|−1), P(−2|0); Parabel y = (x + 1)² − 1)_ Lösung: x = **0**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle gehört zu einer Parabel mit dem Scheitelpunkt S(−2|1). / Ergänze die fehlenden y-Werte. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x + 2)² + 1)_ 
+
+  | x | −4 | −3 | −2 | −1 | 0 |
+  |---|---|---|---|---|---|
+  | y | 5 | 2 | 1 | **2** | **5** |
+
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 1)² − 2, Parabel p₂ y = (x + 1)² − 2, Parabel p₃ y = (x − 2)² + 1)_ Lösung: Parabel p₁ → y = x² − 2x − 1, Parabel p₂ → y = x² + 2x − 1, Parabel p₃ → y = x² − 4x + 5
+- `06` AFB III · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁ und die Gerade g. / Markiere alle Kreuzungen. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Gerade g durch (−4|4) und (3|−3); Parabel p₁ y = −(x + 2)² + 4)_ Lösung: **(0|0) (−3|3)**
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die beiden rechten Seiten gleich und bringe alles auf eine Seite. Setze jede Lösung in eine Gleichung ein. *Lösungsschritt:* 2x² − 6x = 0 ergibt x = 3 und x = 0.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = x² − 4x + 2. Die Parabel p₂ hat die Gleichung y = −x² + 2x + 2. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S₁(3|−1); S₂(0|2)
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = x² − 2x − 1. Die Parabel p₂ hat die Gleichung y = x² + 2x + 3. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S(−1|2)
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = x² − 4x + 5, die Parabel p₂ die Gleichung y = −x² − 1. Zeige mit einer Rechnung, dass sie keinen Schnittpunkt haben. / Gleichsetzen und umformen, dann durch 2 teilen: x² − 2x + 3 = 0 / (p : 2)² − q = ▢ / Anzahl der Schnittpunkte: ▢ Lösung: D = **−2**, k = **0**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Normalparabel geht durch P(0|−3) und Q(−2|−3). Gib ihre Gleichung in der Normalform an. _(Term eintippen, Tasten x ²; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x² + 2x − 3**. Typische Fehler: x² − 2x − 3 (par-scheitel-vorzeichen), x² + 4x − 3 (sach-frage-verfehlt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Wandle y = x² − 4x + 5 mit der quadratischen Ergänzung in die Scheitelform um. / Schreibe jeden Schritt in eine eigene Zeile. / Kontrollwert: S(▢|▢) Lösung: x = **2**, y = **1**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Gib den Scheitelpunkt einer nach oben geöffneten Normalparabel an, die die x-Achse zweimal schneidet und die Gerade y = −2 nicht schneidet. / S(▢|▢) Lösung: d = **−3**, e = **−1**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze die beiden rechten Seiten gleich und bringe alles auf eine Seite. Setze jede Lösung in eine Gleichung ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Parabel p₁ hat die Gleichung y = x² − 4x. Die Parabel p₂ hat die Gleichung y = −x² − 4x. Berechne alle Schnittpunkte. _(Schnittpunkte eintippen: je Punkt x und y, dazu „Nur ein Schnittpunkt“ und „Kein Schnittpunkt“)_ Lösung: S(0|0)
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Gib den Scheitelpunkt einer nach unten geöffneten Normalparabel an, die die Gerade y = 4 berührt und die x-Achse zweimal schneidet. / S(▢|▢) Lösung: d = **−2**, e = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Gerade y = −2x − 3 berührt die Parabel y = x² + 2x + 1. Berechne den Berührpunkt. / B(▢|▢) Lösung: x = **−2**, y = **1**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Normalparabel geht durch die Punkte P(2|2) und Q(4|2). Gib ihre Gleichung in der Scheitelform an. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 3)² + 1**. Typische Fehler: (x − 3)² + 2 (par-q-scheitel), (x + 3)² + 1 (par-scheitel-vorzeichen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Wandle y = x² + 5x + 6 mit der quadratischen Ergänzung in die Scheitelform um. / Schreibe jeden Schritt in eine eigene Zeile. / Kontrollwert: S(▢|▢) Lösung: x = **−2,5**, y = **−0,25**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ Jede Gerade schneidet jede Parabel.
+  - ☑ Eine senkrechte Gerade schneidet eine Parabel genau einmal.
+  - ☐ Beim Gleichsetzen bekommt man die Schnittpunkte mit beiden Koordinaten.
+  - ☑ Berührt eine Gerade eine Parabel, gibt es genau einen gemeinsamen Punkt.
+
+## 10.7.9-X1: Ich kann lange Aufgaben zu Pyramiden, Kegeln und zusammengesetzten Körpern lösen und Körper vergleichen.
+
+Grundlage, die F übt: An Pyramide, Kegel und zusammengesetztem Körper mit vorgegebener Rechnung einen Schritt rechnen
+
+Baut auf: 10.7.5-Y1 (Ich kann Volumen, Oberfläche und Strecken an Körpern und zusammengesetzten Körpern berechnen.), 10.3.2-Y2 (Ich kann in Pyramiden Winkel und fehlende Strecken berechnen und rückwärts rechnen.), 10.3.7-T2 (Ich kann den Oberflächeninhalt zusammengesetzter und ausgehöhlter Körper berechnen und auf Klebeflächen achten.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* In der Pyramide steckt ein rechtwinkliges Dreieck aus h_K, der halben Grundkante und h_s. Die Seitenhöhe h_s ist die längste Seite. *Beispiel:* a = 6 cm, h_s = 5 cm: h_K² = 5² − 3² = 16. h_K = 4 cm. *Lösungsschritt:* Halbiere zuerst die Grundkante. Nur die Hälfte gehört zum farbigen Dreieck.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K der Pyramide. / Nutze das farbige Dreieck. / h_K² = 15² − 9² = ▢ / h_K = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm, h_K = ?, h_s = 15 cm)_ Lösung: q = **144**, h = **12**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Oberflächeninhalt des Kegels. / Runde auf eine Stelle nach dem Komma. / Grundfläche: G = π · 8² ≈ ▢ cm² / Mantel: M = π · 8 · 10 ≈ ▢ cm² / O = G + M ≈ ▢ cm² _(Bild: Pyramide, Maße s = 10 cm, r = 8 cm)_ Lösung: G = **201,1**, M = **251,3**, O = **452,4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Körper besteht aus einem Zylinder und einem Kegel. / Der Zylinder hat V ≈ 351,9 cm³. / Der Kegel hat V ≈ 100,5 cm³. / Berechne das Volumen des ganzen Körpers. / V ≈ ▢ cm³ _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 cm, 7 cm, 6 cm)_ Lösung: V = **452,4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Seitenhöhe h_s der Pyramide. / Die halbe Grundkante ist ▢ cm lang. / h_s² = 12² + ▢² = 225 / h_s = ▢ cm _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 18 cm, h_K = 12 cm, h_s = ?)_ Lösung: k = **9**, k2 = **9**, hs = **15**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Boden ist 113,1 cm² groß. / Der Mantel des Zylinders ist 188,5 cm² groß. / Der Mantel des Kegels ist 188,5 cm² groß. / Berechne den Oberflächeninhalt des Körpers. / O ≈ ▢ cm² _(Bild: Körper aus Zylinder, Pyramide)_ Lösung: O = **490,1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kegel sitzt als Dach auf einem Zylinder. / Gib an, wie du das Volumen des ganzen Körpers bekommst. _(Bild: Körper aus Zylinder, Pyramide)_
+  - ☑ Ich zähle beide Volumen zusammen.
+  - ☐ Ich ziehe das Volumen des Kegels ab.
+  - ☐ Ich nehme beide Volumen miteinander mal.
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Neigungswinkel liegt am Boden des Teildreiecks: tan α = h_K geteilt durch die Strecke am Boden. Rückwärts: Formel aufschreiben, einsetzen, umstellen. *Beispiel:* a = 6 cm, h_K = 4 cm: tan α = 4 : 3. α ≈ 53,1°. *Lösungsschritt:* Zeichne das Teildreieck flach ins Heft. Schreibe h_K, die halbe Grundkante und h_s an die Seiten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Neigungswinkel α der Seitenfläche. / Nutze tan α = h_K : (a : 2). / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, h_K = 7 cm)_ Lösung: **74,1 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 60,3 (pyth-ganze-grundseite), 15,9 (trig-kathete-vertauscht).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild fehlt die Mantellinie. / Berechne zuerst s und dann den Mantel. / Runde auf eine Stelle nach dem Komma. / s = ▢ cm / M ≈ ▢ cm² _(Bild: Pyramide, Maße r = 6 cm, h_K = 8 cm)_ Lösung: s = **10**, M = **188,5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einem Kegel. / Berechne das Volumen des Turms. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 2 m, 5 m, 5 m)_ Lösung: **83,8 m³** (bis 0.1 m³ daneben gilt als richtig). Typische Fehler: 125,7 (keg-drittel-vergessen), 62,8 (sach-schritt-vergessen), 41,9 (formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne die Körperhöhe h_K der Pyramide. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 5,8 cm, h_K = ?, h_s = 4,4 cm)_ Lösung: **3,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 5,3 (pyth-hypotenuse-falsch).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einem Kegel. / Berechne den Oberflächeninhalt mit Boden. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 3 m, 9 m, s = 5 m)_ Lösung: **245 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 301,6 (klebeflaeche-mitgezaehlt), 216,8 (prisma-grundflaeche-vergessen), 235,6 (keg-hoehe-mantellinie).
+- `06` AFB III · _Argumentieren_ · Ein Silo besteht aus einem Zylinder und einer Halbkugel. / Jonas zählt Boden, Deckel, Mantel und Wölbung zusammen. / Jonas erhält O ≈ 427,3 m². / Beurteile die Rechnung. _(Bild: Körper aus Zylinder, Pyramide, Maße r = 4 m, 9 m)_
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 377 m².
+  - ☐ Stimmt nicht. / Richtig ist 326,7 m².
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zur Seitenfläche gehört das Teildreieck mit der halben Grundkante, zur Seitenkante das Teildreieck mit der halben Diagonale d : 2 = a · √2 : 2. *Lösungsschritt:* Entscheide zuerst, welches Teildreieck den gesuchten Winkel enthält. Skizziere es flach und beschrifte es.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 8 cm und h_K = 13 cm. / Berechne den Neigungswinkel β der Seitenkante gegen die Grundfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 8 cm, h_K = 13 cm)_ Lösung: **66,5 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 72,9 (pyth-ganze-grundseite), 23,5 (trig-kathete-vertauscht), 49 (pyth-ganze-grundseite).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt mit dem Mittelpunktswinkel α = 180° und dem Radius 10 cm wird der Mantel eines Kegels gebogen. / Berechne den Radius r der Grundfläche des Kegels. / Runde auf eine Stelle nach dem Komma. Lösung: **5 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 20 (keg-netz-winkel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Kegel sind an ihren Grundflächen zu einem Doppelkegel zusammengesetzt. / Berechne seinen Oberflächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Körper aus Pyramide, Pyramide, Maße r = 3 cm, 4 cm, 10 cm)_ Lösung: **145,5 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 202,1 (klebeflaeche-mitgezaehlt), 131,9 (keg-hoehe-mantellinie), 134,9 (formel-verwechselt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide mit a = 5 cm und h_K = 6 cm wird längs einer Diagonale der Grundfläche durch die Spitze zerschnitten. / Berechne den Flächeninhalt der Schnittfläche (Diagonalschnitt). / Runde auf eine Stelle nach dem Komma. Lösung: **21,2 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 15 (pyth-ganze-grundseite), 42,4 (prisma-dreieck-halb), 23 (pyr-seitenhoehe-im-volumen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Eine Pyramide hat ein regelmäßiges Sechseck mit a = 6 cm als Grundfläche. Ihre Seitenkanten sind s = 11 cm lang. / Skizziere das Teildreieck aus Körperhöhe, Seitenkante und der Strecke von der Mitte zur Ecke. Berechne die Körperhöhe und das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, V ≈ ▢ cm³ Lösung: h = **9,2**, V = **287,4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Kegel hat r = 12 cm und h_K = 5 cm. / Wähle die Rechnung, die den Oberflächeninhalt liefert.
+  - ☐ π · 12 · 13
+  - ☐ π · 12² + π · 12 · 5
+  - ☑ π · 12² + π · 12 · 13
+  - ☐ 2 · π · 12² + 2 · π · 12 · 13
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Drehkörper entsteht, wenn sich eine Fläche um eine Achse dreht: Ein Rechteck ergibt einen Zylinder, ein rechtwinkliges Dreieck einen Kegel. Skizziere den Achsenschnitt und lies die Maße der Teilkörper ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einen Kegel mit r = 8 cm und h_K = 15 cm ist eine quadratische Pyramide einbeschrieben: Ihre Ecken liegen auf dem Grundkreis, die Spitzen fallen zusammen. / Berechne das Volumen zwischen Kegel und Pyramide. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **365,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 685,3 (radius-durchmesser), 640 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kegel mit r = 8 cm und h_K = 6 cm wird auf halber Höhe parallel zur Grundfläche durchgeschnitten. Die Spitze wird entfernt. / Berechne den Oberflächeninhalt des Körpers, der übrig bleibt. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **439,8 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 389,6 (sach-schritt-vergessen), 377 (formel-verwechselt), 339,3 (formel-verwechselt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Aus einem Kreisausschnitt (Radius 10 cm, Mittelpunktswinkel 270°) wird ein Kegel gebogen. / Berechne den Radius und die Körperhöhe des Kegels. / Runde auf eine Stelle nach dem Komma. / r ≈ ▢ cm / h_K ≈ ▢ cm _(Bild: Netz eines Kegels (Kreisausschnitt und Kreis), Maße s = 10 cm)_ Lösung: r = **7,5**, h = **6,6**
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei einem Tetraeder sind alle sechs Kanten 15 cm lang. Die Spitze liegt über dem Schwerpunkt der Grundfläche; er teilt jede Höhe des Dreiecks im Verhältnis 2 : 1. / Berechne die Körperhöhe des Tetraeders. / Runde auf eine Stelle nach dem Komma. Lösung: **12,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 13 (pyr-seitenhoehe-im-volumen), 14,4 (formel-verwechselt).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Bei einer quadratischen Pyramide sind die Seitenkanten s = 9 cm lang und um β = 55° gegen die Grundfläche geneigt. / Skizziere die Pyramide mit dem Teildreieck. Berechne die Körperhöhe, die Grundkante und das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. / Kontrollwerte: h_K ≈ ▢ cm, a ≈ ▢ cm, V ≈ ▢ cm³ Lösung: h = **7,4**, a = **7,3**, V = **131**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über zusammengesetzte Körper. / Kreuze alle richtigen Aussagen an.
+  - ☑ Klebt man zwei Körper zusammen, dann ist die Oberfläche kleiner als die Summe der beiden Oberflächen.
+  - ☑ Beim Zusammenkleben bleibt das Volumen die Summe der Teilvolumen.
+  - ☑ Bohrt man ein Loch ganz durch einen Würfel, dann kann die Oberfläche größer werden.
+  - ☐ Bohrt man ein Loch in einen Körper, dann wird seine Oberfläche immer kleiner.
+
+## 10.7.10-C1: Ich kann Wahrscheinlichkeiten und den Erwartungswert eines Glücksspiels berechnen und Änderungen am Spiel beurteilen.
+
+Grundlage, die F übt: Am Glücksrad die Punkte im Durchschnitt pro Spiel bestimmen und faire Spiele erkennen
+
+Baut auf: 10.7.7-O1 (Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit und ohne Zurücklegen berechnen.), 10.6.4-W1 (Ich kann den Erwartungswert eines Spiels aus einem Gewinnplan berechnen und deuten.), 10.6.4-W2 (Ich kann beurteilen, ob ein Spiel fair ist, und Einsatz oder Auszahlung so bestimmen, dass es fair wird.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Im Durchschnitt pro Spiel: Nimm jede Punktzahl mit ihrer Wahrscheinlichkeit mal. Addiere dann. *Beispiel:* 4 gleich große Felder mit 0, 2, 4 und 6 Punkten: 1⁄4 · 0 + 1⁄4 · 2 + 1⁄4 · 4 + 1⁄4 · 6 = 3 Punkte. *Lösungsschritt:* Schreibe zu jeder Punktzahl ihre Wahrscheinlichkeit. Nimm mal und addiere.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder. / Auf den Feldern stehen die Punkte 0, 10, 6 und 0. / Bestimme, wie viele Punkte es im Durchschnitt pro Dreh gibt. _(Bild: Glücksrad mit 4 gleich großen Feldern: 0, 10, 6, 0)_ Lösung: **4 Punkte**. Typische Fehler: 16 (erw-ohne-wahrscheinlichkeit), 10 (sach-frage-verfehlt), 8 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Rot bringt 12 Punkte und Blau bringt 0 Punkte. / Ergänze die Rechnung für den Durchschnitt pro Dreh. / 1⁄4 · 12 + 3⁄4 · 0 = ▢ _(Bild: Glücksrad mit 4 gleich großen Feldern: blau, blau, rot, blau)_ Lösung: a = **3**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 8 gleich große Felder: 3 rote und 5 blaue. / Emre gewinnt bei Rot und Finn gewinnt bei Blau. / Kreuze an: fair oder nicht fair. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, blau, blau, rot, blau, blau, blau, rot)_
+  - ☐ Fair. / Beide gewinnen gleich oft.
+  - ☑ Nicht fair. / Finn gewinnt öfter.
+  - ☐ Nicht fair. / Emre gewinnt öfter.
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 3 blaue Kugeln. / Eine Kugel wird gezogen. / Rot bringt 8 Punkte und Blau bringt 4 Punkte. / Bestimme, wie viele Punkte es im Durchschnitt pro Zug gibt. _(Bild: Beutel mit 4 Kugeln: rot, blau, blau, blau)_ Lösung: **5 Punkte**. Typische Fehler: 12 (erw-ohne-wahrscheinlichkeit), 6 (erw-ohne-wahrscheinlichkeit), 2 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Die Tabelle zeigt alle Augensummen. / Elif gewinnt bei einer ungeraden Augensumme. / Ida gewinnt bei allen anderen Feldern. / Kreuze an: fair oder nicht fair. _(Bild: Tabelle aller 36 Ergebnisse (Summen), links 1, 2, 3, 4, 5, 6, oben 1, 2, 3, 4, 5, 6)_
+  - ☐ Nicht fair. / Ida gewinnt öfter.
+  - ☑ Fair. / Beide gewinnen gleich oft.
+  - ☐ Nicht fair. / Elif gewinnt öfter.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Glücksrad hat 5 gleich große Felder: 2 rote und 3 blaue. / Rot bringt 10 Punkte und Blau bringt 5 Punkte. / Kreuze die Rechnung für den Durchschnitt pro Dreh an. _(Bild: Glücksrad mit 5 gleich großen Feldern: blau, blau, rot, blau, rot)_
+  - ☑ 2⁄5 · 10 + 3⁄5 · 5
+  - ☐ (10 + 5) : 2
+  - ☐ 10 + 5
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Erwartungswert = Wahrscheinlichkeit mal Auszahlung, für alle Ereignisse addiert, minus Einsatz. Ist er negativ, verliert der Spieler auf lange Sicht. *Beispiel:* P(Rot) = 1⁄4, Auszahlung 6 €, Einsatz 2 €: 1⁄4 · 6 − 2 = −0,50 €. *Lösungsschritt:* Rechne zuerst die Auszahlung im Durchschnitt. Ziehe dann den Einsatz ab.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 8 gleich große Felder: 4 rote und 4 blaue. / Der Einsatz beträgt 1,50 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Glücksrad mit 8 gleich großen Feldern: rot, blau, rot, blau, blau, rot, rot, blau)_ _(Tabelle: Ereignis | Auszahlung / Rot | 5 € / Blau | 0 €)_ Lösung: **1 €**. Typische Fehler: 2,50 (erw-ohne-einsatz), 3,50 (erw-ohne-wahrscheinlichkeit), −1 (sach-frage-verfehlt).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Beim Schulfest wird an einem Stand um Spielgeld gewürfelt. / Bei einer 6 beträgt die Auszahlung 3 €, bei einer 5 beträgt sie 3 €. / Der Einsatz beträgt 0,50 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Würfel mit den Flächen 1, 2, 3, 4, 5, 6)_ Lösung: **0,50 €**. Typische Fehler: 1 (erw-ohne-einsatz), 2,50 (erw-ohne-wahrscheinlichkeit), 0 (sach-schritt-vergessen), −0,50 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 5 gleich große Felder: 1 rotes und 4 blaue. / Bei Rot beträgt die Auszahlung 5 €. / Bestimme den Einsatz, bei dem das Spiel fair ist. _(Bild: Glücksrad mit 5 gleich großen Feldern: rot, blau, blau, blau, blau)_ Lösung: **1 €**. Typische Fehler: 5 (erw-ohne-wahrscheinlichkeit), 2,50 (erw-ohne-wahrscheinlichkeit), 4 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Das Glücksrad hat 8 gleich große Felder: 2 rote und 6 blaue. / Bei Rot beträgt die Auszahlung 4 €. / Der Einsatz beträgt 0,50 €. / Ergänze. / Auszahlung im Durchschnitt: 2⁄8 · 4 € = ▢ € / Erwartungswert: ▢ € _(Bild: Glücksrad mit 8 gleich großen Feldern: blau, blau, blau, blau, rot, blau, rot, blau)_ Lösung: a = **1**, b = **0,50**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Für die Klassenkasse gibt es beim Schulfest eine Tombola. / Es gibt 200 Lose. / Bestimme den Preis für ein Los, bei dem die Tombola fair ist. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 10 | 10 € / Trostpreis | 40 | 2 €)_ Lösung: **0,90 €**. Typische Fehler: 6 (erw-ohne-wahrscheinlichkeit), 12 (erw-ohne-wahrscheinlichkeit), 0,50 (sach-schritt-vergessen).
+- `06` AFB III · _Argumentieren_ · Auf dem Schulfest hat die Klasse 10b einen Stand mit einem Glücksrad. / Das Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. / Bei Rot beträgt die Auszahlung 8 €. / Der Einsatz beträgt 1,50 €. / Lina rechnet für den Erwartungswert: 1⁄4 · 8 € = 2 € / Beurteile die Rechnung. _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 6,50 €.
+  - ☑ Stimmt nicht. / Richtig ist 0,50 €.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies jede Angabe genau und lege zuerst eine Tabelle oder ein Baumdiagramm an. Ändert sich eine Regel, rechnest du die Wahrscheinlichkeiten neu.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 2, 3, 6, 7. Einerstreifen: 1, 3, 5, 8. / Auf jedem Streifen wird ein Feld freigerubbelt, die Ziffern bilden eine zweistellige Zahl. / Ein Los kostet 2 €. / Ergänze die Teile a, b und c. / a) P(Zahl größer als 60) = ▢⁄16 / b) Erwartungswert für ein Los: ▢ € / c) Die Ziffer 3 auf dem Zehnerstreifen wird durch 6 ersetzt. Neuer Erwartungswert: ▢ € _(Bild: Tabelle aller 16 Ergebnisse (zweistellige Zahlen), links 2, 3, 6, 7, oben 1, 3, 5, 8)_ _(Tabelle: Ereignis | Gewinn / Zahl größer als 60 | 3 € / Zahl 33 | 4 €)_ Lösung: a = **8**, b = **−0,25**, c = **0,25**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest wird mit zwei Würfeln um Spielgeld gewürfelt. / Der Einsatz beträgt 1,50 €. / Ergänze die Teile a, b und c. / a) P(Augensumme 12) = ▢⁄36 / b) Erwartungswert für den Spieler: ▢ € / c) Einsatz bei einem fairen Spiel: ▢ € _(Tabelle: Ereignis | Gewinn / Augensumme 12 | 18 € / Augensumme 7 | 3 €)_ Lösung: a = **1**, b = **−0,50**, c = **1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Klasse 10a macht auf dem Schulfest eine Tombola. / Es gibt 200 Lose, ein Los kostet 1 €. / Alle anderen Lose sind Nieten. / Ergänze die Teile a, b und c. / a) Anzahl der Nieten: ▢ / b) Erwartungswert für ein Los: ▢ € / c) Preis für ein Los bei einer fairen Tombola: ▢ € _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 10 | 10 € / Trostpreis | 40 | 2 €)_ Lösung: a = **150**, b = **−0,10**, c = **0,90**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Am Tag der offenen Tür steht in der Aula ein Glücksrad. / Die Winkel sind: Rot 90°, Blau 120°, Grün 150°. / Der Einsatz beträgt 1 €. / Bestimme den Erwartungswert für den Spieler. _(Bild: Glücksrad mit 3 verschieden großen Feldern: rot (90°), blau (120°), grün (150°))_ _(Tabelle: Ereignis | Auszahlung / Rot | 4 € / Blau | 1,50 € / Grün | 0 €)_ Lösung: **0,50 €**. Typische Fehler: 1,50 (erw-ohne-einsatz), −0,50 (sach-frage-verfehlt).
+- `05` AFB II · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Lege für die Tombola eine Tabelle mit Wahrscheinlichkeit und Gewinn an. / Es gibt 100 Lose, ein Los kostet 1 €. / Der Preis für ein Los wird um 0,50 € erhöht. / Begründe im Heft, wie sich der Erwartungswert für den Spieler ändert. / Kontrollwert: Der neue Erwartungswert ist ▢ €. _(Tabelle: Los | Anzahl | Gewinn / Hauptgewinn | 10 | 5 € / Trostpreis | 30 | 1 €)_ Lösung: a = **−0,70**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Auf dem Schulfest werden zwei Kreisel gedreht. / Bei zwei gleichen Symbolen beträgt der Gewinn 6 €, der Einsatz beträgt 1 €. / Ergänze die Teile a, b und c. / a) P(zwei gleiche Symbole) = ▢⁄24 / b) P(mindestens ein graues Feld) = ▢⁄24 / c) Erwartungswert für den Spieler: ▢ € _(Bild: Kreisel 1 mit 4 gleich großen Feldern: Kreis grau, Dreieck weiß, Quadrat weiß, Kreis weiß; Kreisel 2 mit 6 gleich großen Feldern: Kreis weiß, Dreieck grau, Dreieck weiß, Quadrat grau, Kreis grau, Dreieck weiß)_ Lösung: a = **8**, b = **15**, c = **1**
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ändert sich eine Regel, ändern sich die Wahrscheinlichkeiten im Gewinnplan. Rechne den Erwartungswert vorher und nachher und vergleiche.
+
+- `01` AFB I · _Argumentieren_ · Ein Rubbellos hat einen Zehnerstreifen und einen Einerstreifen mit je 4 Feldern. / Zehnerstreifen: 1, 4, 5, 8. Einerstreifen: 2, 4, 6, 9. / Auf jedem Streifen wird ein Feld freigerubbelt. / Die beiden Ziffern bilden eine zweistellige Zahl. / Ein Los kostet 1 €. / Auf dem Zehnerstreifen wird die Ziffer 8 durch die Ziffer 3 ersetzt. / Beurteile, wie sich die Änderung für den Spieler auswirkt. _(Tabelle: Ereignis | Gewinn / Zahl größer als 50 | 2 € / Zahl 44 | 4 €)_
+  - ☐ Der Erwartungswert sinkt von 1,25 € auf 0,75 €: Der Spieler gewinnt immer.
+  - ☐ Der Erwartungswert bleibt bei 0,25 €, denn es gibt weiter 16 Zahlen.
+  - ☑ Der Erwartungswert sinkt von 0,25 € auf −0,25 €: Jetzt verliert der Spieler auf lange Sicht.
+  - ☐ Der Erwartungswert steigt von −0,25 € auf 0,25 €: Jetzt gewinnt der Spieler auf lange Sicht.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Der Einsatz beträgt 1,50 € Spielgeld. / Nur beim Ereignis „Augensumme durch 4 teilbar“ gibt es einen Gewinn. / Bestimme den Gewinn, bei dem das Spiel fair ist. Lösung: **6 €**. Typische Fehler: 13,50 (sach-frage-verfehlt), 54 (sach-schritt-vergessen), 16,50 (laplace-immer).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Förderverein der Schule macht eine Tombola. / Es gibt 250 Lose, die anderen Lose sind Nieten. / Dem Veranstalter sollen 20 % der Einnahmen bleiben. / Bestimme den Preis für ein Los. _(Tabelle: Los | Anzahl | Auszahlung / Hauptgewinn | 5 | 30 € / Gutschein | 20 | 5 € / Trostpreis | 75 | 2 €)_ Lösung: **2 €**. Typische Fehler: 1,92 (sach-frage-verfehlt), 1,60 (sach-schritt-vergessen), 1,28 (sach-frage-verfehlt).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Zwei Würfel werden geworfen. / Der Einsatz beträgt 1 € Spielgeld, bei einem Ereignis A beträgt der Gewinn 2,40 €. / Kreuze das Ereignis A an, bei dem das Spiel fair ist.
+  - ☐ Pasch
+  - ☑ Augensumme kleiner als 7
+  - ☐ Augensumme 7
+  - ☐ gerade Augensumme
+  - ☐ Augensumme größer als 5
+- `05` AFB II · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm für zwei Kugeln und lege einen Gewinnplan mit Wahrscheinlichkeiten an. / Die Klasse plant ein Spiel für das Schulfest. / In einem Beutel liegen 3 rote und 3 blaue Kugeln, zwei werden gleichzeitig gezogen. / Gewinn bei zwei roten Kugeln: 4 €. Gewinn bei zwei blauen Kugeln: 4 €. Einsatz: 1,50 €. / Begründe im Heft, ob sich das Spiel für den Spieler lohnt. / Kontrollwert: Der Erwartungswert ist ▢ €. Lösung: a = **0,10**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Prüfe die Aussagen über Spiele mit Einsatz. / Kreuze alle richtigen Aussagen an.
+  - ☑ Verliert der Spieler im Durchschnitt 0,50 €, bleiben dem Veranstalter im Durchschnitt 0,50 €.
+  - ☑ Bei einem fairen Spiel mit Einsatz ist der Erwartungswert 0 €.
+  - ☐ Ein Spiel mit Einsatz ist fair, wenn die Hälfte der Felder gewinnt.
+  - ☐ Ist der Erwartungswert negativ, verliert der Spieler bei jedem einzelnen Spiel.
+
+## 10.7.10-U1: Ich kann Parabeln in Sachaufgaben nutzen, zum Beispiel bei Brücken, Würfen und Sprüngen.
+
+Grundlage, die F übt: Am Bild eines Wurfs oder Bogens Höhe und Weite ablesen
+
+Baut auf: 10.5.7-P1 (Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen.), 10.5.2-A2 (Ich kann bei y = ax² + c die Punktprobe machen, fehlende Koordinaten berechnen und a oder c bestimmen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der höchste Punkt ist der Scheitelpunkt. *Beispiel:* Der Strahl steigt bis (2|5) und fällt dann: höchster Punkt (2|5). *Lösungsschritt:* Der höchste Punkt ist S(1|1).
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Springbrunnen spritzt Wasser im Bogen. / 1 Kästchen entspricht 1 m. / Gib den höchsten Punkt des Wasserstrahls an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 1)² + 1)_ Lösung: x = **1**, y = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 9 m hoch und 6 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −(x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: d = **3**, e = **9**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kind schleudert einen Ball. / Die Bahn hat die Gleichung y = −(x − 2)² + 4. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_ Lösung: **4 m**. Typische Fehler: 2 (par-d-e-vertauscht).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 4. / Der Punkt P(3|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 4)_ Lösung: **13**. Typische Fehler: 10 (pyth-verdoppelt), 9 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Der Punkt P(3|9) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(3|9); Parabel y = x² + 1)_
+  - ☐ Nein, P liegt nicht auf der Parabel. / Denn 3² + 1 = 7.
+  - ☑ Nein, P liegt nicht auf der Parabel. / Denn 3² + 1 = 10.
+  - ☐ Ja, P liegt auf der Parabel. / Denn 3² = 9.
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² + 3. / Markiere auf der Parabel den Punkt mit dem x-Wert 2. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 12 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_ Lösung: **(2|7)**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze y = 15. Löse dann nach x auf. Es gibt zwei Lösungen. *Beispiel:* Bei y = −(x − 3)² + 9 und y = 8: (x − 3)² = 1, also x = 2 oder x = 4. *Lösungsschritt:* (x − 4)² = 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Ball fliegt auf der Bahn y = −(x − 4)² + 16. / x ist die Weite, y die Höhe in Metern. / Bestimme beide Weiten, bei denen der Ball 15 m hoch ist. / Schreibe die kleinere Weite zuerst. / x₁ = ▢ m und x₂ = ▢ m Lösung: a = **3**, b = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −0,25(x − 4)² + 4. / Ein Wagen ist 2 m breit und 4 m hoch. / Er soll genau in der Mitte durch das Tor fahren. / Kreuze die richtige Antwort an. _(Bild: Koordinatensystem 10 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,25(x − 4)² + 4)_
+  - ☐ Der Wagen passt. / In der Mitte ist der Bogen 4 m hoch.
+  - ☐ Der Wagen passt. / Am Rand des Wagens ist der Bogen 4,25 m hoch.
+  - ☑ Der Wagen passt nicht. / Am Rand des Wagens ist der Bogen 3,75 m hoch.
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Frosch springt im Nullpunkt ab. / Seine Bahn hat die Gleichung y = −x² + 2x. / x ist die Weite und y die Höhe in Dezimetern. / Bestimme die Sprungweite und die größte Höhe. / Sprungweite: ▢ dm / größte Höhe: ▢ dm _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 1)² + 1)_ Lösung: w = **2**, h = **1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 8 m hoch und 8 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −0,5(x − ▢)² + ▢ _(Bild: Koordinatensystem 10 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 4)² + 8)_ Lösung: d = **4**, e = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 3x² − 2. / Gesucht sind die Punkte P(▢|1) auf der Parabel. / Bestimme alle möglichen x-Koordinaten. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 3x² − 2)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 1; x₂ = −1
+- `06` AFB III · _Argumentieren_ · Paul sagt: / „Der Punkt P(−1|2) liegt auf der Parabel zu y = −x² + 1.“ / Beurteile die Aussage von Paul.
+  - ☑ Das stimmt nicht. / Denn −(−1)² + 1 = 0.
+  - ☐ Das stimmt nicht. / Denn −2 + 1 = −1.
+  - ☐ Das stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Sprungweite ist die zweite Nullstelle. Die größte Höhe hat der Scheitel, er liegt in der Mitte zwischen den Nullstellen. *Lösungsschritt:* Die Nullstellen sind 0 und 4. Die Mitte ist 2.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Frosch springt im Nullpunkt ab. Seine Bahn hat die Gleichung y = −0,25x² + x. x ist die Weite und y die Höhe in Dezimetern. Bestimme die Sprungweite und die größte Höhe. / Sprungweite: ▢ dm / größte Höhe: ▢ dm Lösung: w = **4**, h = **1**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Brückenbogen hat die Form einer Parabel mit der Gleichung y = −0,02x² + 24. Die x-Achse ist die Straße, 1 LE entspricht 1 m. Berechne die Spannweite des Bogens auf der Straße. Runde auf eine Stelle nach dem Komma. Lösung: **69,3 m**. Typische Fehler: 34,6 (sach-schritt-vergessen), 2400 (abstand-ohne-wurzel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Kugelstoßer stößt die Kugel auf der Bahn y = −0,05x² + 0,8x + 1,5. x ist die Weite, y die Höhe in Metern. Berechne die Stoßweite. Runde auf eine Stelle nach dem Komma. Lösung: **17,7 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: −17,7 (sach-negative-loesung), 17,6 (runden-abschneiden).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat den Scheitelpunkt S(0|1) und geht durch den Punkt P(2|−1). Gib ihre Gleichung in der Form y = ax² + c an. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **−0,5x² + 1**. Typische Fehler: −0,25x² + 1 (sach-schritt-vergessen), −x² + 1 (pyth-verdoppelt), 0x² + 1 (koord-vorzeichen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Die Parabel p hat die Gleichung y = x² + 2x − 8. / Berechne die Nullstellen N₁ und N₂ und den Scheitelpunkt S. Zeichne p in ein Koordinatensystem. / Berechne den Flächeninhalt des Dreiecks N₁N₂S. / Kontrollwert: ▢ FE Lösung: A = **27**
+- `06` AFB III · _Argumentieren_ · Lina sagt: „Der Punkt P(2|7) liegt auf y = ax² − 1. Also ist a = 7 : 4 = 1,75.“ Beurteile die Aussage von Lina.
+  - ☑ Das stimmt nicht. 7 + 1 = 8 und 8 : 4 = 2. Also ist a = 2.
+  - ☐ Das stimmt nicht. Es ist a = 7 : 2 = 3,5.
+  - ☐ Das stimmt.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Seil hat die Gleichung y = ax². Bestimme a mit dem Turm bei (640|140). Setze dann den Abstand ein.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Hauptspannweite der Golden Gate Bridge zwischen den beiden Türmen ist etwa 1280 m. Die Tragseile hängen dazwischen wie eine Parabel durch. Lege den tiefsten Punkt des Seils in den Nullpunkt. An den Türmen hängt das Seil etwa 140 m höher. Berechne, wie hoch das Seil 480 m von der Mitte entfernt über seinem tiefsten Punkt hängt. Lösung: **78,75 m**. Typische Fehler: 105 (pyth-verdoppelt), 61,25 (sach-frage-verfehlt).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Brückenbogen hat die Form einer Parabel mit der Gleichung y = −0,04x² + 18. Die x-Achse ist die Straße, 1 LE entspricht 1 m. Berechne die Spannweite des Bogens auf der Straße. Runde auf eine Stelle nach dem Komma. Lösung: **42,4 m**. Typische Fehler: 21,2 (sach-schritt-vergessen), 900 (abstand-ohne-wurzel).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Punkte P(1|0,5) und Q(2|−4) liegen auf einer Parabel y = ax² + c. Bestimme ihre Gleichung. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **−1,5x² + 2**. Typische Fehler: 0,5x² (sach-schritt-vergessen), −1,5x² − 2 (koord-vorzeichen), 1,5x² + 2 (par-minus-quadrat).
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Parabel y = x² + c geht durch den Punkt P(−1,5|6,25). Berechne den y-Wert der Parabel an der Stelle x = 3. Lösung: **13**. Typische Fehler: 15,25 (sach-schritt-vergessen), 9 (sach-schritt-vergessen), 5 (koord-vorzeichen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Die Parabel p mit y = x² + bx + c geht durch A(0|15) und B(2|35). Bestimme zuerst b und c. / Berechne die Nullstellen N₁ und N₂ und den Scheitelpunkt S. Zeichne p in ein Koordinatensystem. / Berechne den Flächeninhalt des Dreiecks N₁N₂S. / Kontrollwert: ▢ FE Lösung: A = **1**
+- `06` AFB III · _Argumentieren_ · Lina sagt: „Jede Parabel y = ax² geht durch den Punkt (2|2a).“ Beurteile die Aussage von Lina.
+  - ☑ Das stimmt nicht. Sie geht durch (2|4a), denn a · 2² = 4a.
+  - ☐ Das stimmt. Denn a · 2 = 2a.
+  - ☐ Das stimmt nur für positive a.
+
 ## Typische Fehler und Aha-Momente
 
 Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fehlversuch liest, und der Satz für den Aha-Moment, wenn er den Fehler überwunden hat (ADR 0017).
@@ -6086,9 +7630,10 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `ohne-zuruecklegen-nur-zaehler` | Verkleinert beim Ziehen ohne Zurücklegen auf der zweiten Stufe nur den Zähler und lässt den Nenner gleich (3⁄5 · 2⁄5). | Nach dem ersten Zug fehlt eine Kugel im Beutel. Auch die Anzahl aller Kugeln, also der Nenner, wird um 1 kleiner. | Du machst ohne Zurücklegen jetzt auch den Nenner um 1 kleiner. |
 | `fair-gleiche-felder` | Hält ein Spiel mit Einsatz für fair, wenn es gleich viele Gewinnfelder wie Nieten gibt oder Gewinnen und Verlieren gleich wahrscheinlich sind. | Bei einem Spiel mit Einsatz zählen auch die Beträge. Fair ist es, wenn der Erwartungswert 0 € ist. | Du prüfst ein Spiel mit Einsatz jetzt mit dem Erwartungswert. |
 | `laplace-immer` | Nimmt an, dass alle Ergebnisse gleich wahrscheinlich sind, obwohl sie es nicht sind (alle Augensummen, zwei Seiten einer Reißzwecke). | Die Formel „günstige durch mögliche“ gilt nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Zähle sonst feiner, zum Beispiel alle 36 Würfe. | Du zählst jetzt nur gleich wahrscheinliche Ergebnisse. |
+| `muster-nur-zuwachs` | Nimmt bei einem Muster nur den Zuwachs mal die Nummer der Figur und vergisst den festen Teil (4 · n statt 4 · n + 1). | Prüfe mit Figur 1: Der Term muss genau die Anzahl im Bild liefern. Was fehlt, kommt als feste Zahl dazu. | Du denkst beim Term jetzt auch an die Plättchen von Anfang an. |
+| `muster-vertauscht` | Vertauscht im Term den Zuwachs und den festen Teil (1 · n + 4 statt 4 · n + 1). | Vor dem n steht die Zahl, die von Figur zu Figur dazukommt. Die feste Zahl steht allein. | Du schreibst vor das n jetzt die Zahl für den Zuwachs. |
+| `muster-nur-erste-figur` | Prüft einen Term nur an der ersten Figur oder setzt ein Muster aus nur einem Schritt fort. | Ein Term passt erst, wenn er für Figur 1, Figur 2 und Figur 3 die richtige Anzahl liefert. | Du prüfst einen Term jetzt mit mehreren Figuren. |
+| `muster-proportional` | Rechnet bei einem Muster proportional: doppelte Nummer, doppelte Anzahl. | Das gilt nur, wenn der Term keine feste Zahl hat. Rechne die Anzahl mit dem Term oder Schritt für Schritt aus. | Du rechnest bei einem Muster jetzt Schritt für Schritt weiter. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 10.7.1-L1 Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen. Baut auf: nur Grundschulstoff
-- 10.7.2-L1 Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen. Baut auf: nur Grundschulstoff
-- 10.7.3-L1 Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden. Baut auf: nur Grundschulstoff

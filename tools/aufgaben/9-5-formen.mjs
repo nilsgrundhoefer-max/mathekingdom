@@ -58,6 +58,8 @@ export function formen9(S = S9) {
   };
   const aussagenS = (n, allgemein) => () => {
     const f = zSg('G')(), d = f.d, e = f.e;
+    // Bei d = e stimmt auch die Aussage mit vertauschter Verschiebung (aufgefallen in Klasse 10 Kapitel 7, ADR 0092): neu ziehen.
+    if (!allgemein && d === e) return null;
     const liste = mische(allgemein ? [
       ['Jede Parabel y = (x − d)² + e ist eine verschobene Normalparabel.', true],
       ['Bei y = (x + d)² + e mit positivem d liegt der Scheitel rechts von der y-Achse.', false, SVZ],

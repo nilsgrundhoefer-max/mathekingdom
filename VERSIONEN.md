@@ -8,6 +8,25 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.109 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Fit für die Prüfung“ da. Es ist aufgebaut wie die Abschlussprüfung: Teil A1 ohne Hilfsmittel, Teil A2 mit Hilfsmitteln und Teil B mit den Wahlaufgaben.
+- Über jeder Aufgabe steht, ob Taschenrechner und Formelsammlung erlaubt sind. In Teil A1 arbeitest du ohne beides, auch der Merkzettel ist dort zu.
+- Neu sind Muster aus Plättchen: Du setzt das Muster fort, bestimmst eine späte Figur und findest den passenden Term mit n.
+- In Teil A2 und Teil B sagt dir der Merkzettel, auf welcher Seite der Formelsammlung du nachschlagen kannst.
+- Parabeln stehen in diesem Kapitel wie in der Prüfung als y = x² + bx + c.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 7 „Fit für die Prüfung“ mit 10 Meilensteinen, 20 Lernzielen und 480 Aufgaben (ADR 0092), gegliedert nach Teil A1 (7.1 bis 7.4), Teil A2 (7.5 bis 7.7) und Teil B (7.8 bis 7.10).
+- Neue Regel für Klasse 10: Die ganze Abschlussprüfung (A1, A2 und Wahlteil B) ist das M-Niveau. E geht darüber hinaus, G führt in Schritten, F ist ein Schritt am Bild. Kapitel 7 ist so gebaut; die Kapitel 1 bis 6 folgen in einem eigenen Schritt.
+- Hilfsmittel sind immer Taschenrechner und Formelsammlung. Jede Aufgabe trägt das Band „Ohne Hilfsmittel“ (192 Aufgaben in Teil A1) oder „Mit Hilfsmitteln“ (288 Aufgaben).
+- Die Formelsammlung (Klett, 978-3-12-744342-4) wird nicht nachgebaut; der Merkzettel nennt Kapitel und Seite.
+- 453 Aufgaben stammen aus den Erzeugern der Kapitel 1 bis 6 und der Klassen 8 und 9 mit neuen Zahlen, 27 sind neu (24 zu Plättchenmustern, 3 Kopfrechenaufgaben). 24 Heftaufgaben, je eine auf M und E in Teil A2 und B.
+- Keine Punkte und keine Probeprüfung am Stück; beides steht als spätere Idee im Jahresplan.
+
 ## 0.108 vom 04.12.2026
 
 ### Schüler

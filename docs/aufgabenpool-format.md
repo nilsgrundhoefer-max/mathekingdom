@@ -870,3 +870,22 @@ Nachweise in 10.6 (`tools/pruefe-zufall10.mjs`; alle Nachweise aus 9.8 gelten we
 Zusätze bei allen: `als: "anzahl"` (nur zählen) oder `"prozent"`, `rund` (Stellen), `gegen` (1 minus), `luecke`, `nenner`, `nennt` (eine Antwort nennt den Wert).
 
 Regeln, die die Prüfung in 10.6 erzwingt: `taschenrechner` an jeder Aufgabe, erlaubt und gerundet nur auf M und E; auf F und G gekürzte Brüche; auf F ein Bild oder eine Tabelle und kein Anforderungsbereich III; „Erwartungswert“, „Einsatz“ und P(…) ab G; „gleichzeitig“, Kreisel, Winkel am Glücksrad und Ā ab M; „Gewinn“ im Kopf eines Gewinnplans nur auf E; nie Urne, Fakultät, Lotto, Casino oder Wette; Ereignisse heißen nie E; Geld auf Cent genau; Heftaufgaben nur an den genannten Stellen.
+
+## Klasse 10 Kapitel 7: Fit für die Prüfung (ADR 0092)
+
+| Feld | Bedeutung |
+|---|---|
+| `hilfsmittel` | Nur in 10.7, bei jeder Aufgabe gesetzt. `false` in Teil A1 (10.7.1 bis 10.7.4): Band „Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung.“, der Merkzettel neben der Aufgabe ist ausgeblendet. `true` in Teil A2 und B (10.7.5 bis 10.7.10): Band „Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt.“ Das Band ersetzt das Taschenrechner-Band. |
+| `taschenrechner` | Bei jeder Aufgabe gesetzt; in Teil A1 immer `false`. In Teil A2 und B steuert es weiter Toleranz und „Runde …“. |
+| `pruefer` | `{ lernziel, niveau }`: Die Aufgabe stammt aus dem Erzeuger eines anderen Lernziels (Klasse 10 Kapitel 1 bis 6 oder Vorstufe aus Klasse 8 und 9). Die Prüfung rechnet sie nach, als stünde sie dort, mit allen Regeln jenes Kapitels. Das Dashboard beachtet das Feld nicht. |
+| `bild` (Art `muster`) | `{ art: "muster", figuren: [{ nr, felder: [[spalte, zeile], …] }] }`: drei oder vier Figuren aus Plättchen nebeneinander, jede mit „Figur nr“ beschriftet. |
+| `heftaufgabe` | Genau eine auf M und eine auf E in jedem Lernziel von Teil A2 und B (24), keine in Teil A1. |
+
+Nachweise in 10.7 für die Aufgaben ohne `pruefer` (`tools/pruefe-fit10.mjs`):
+
+| Art | Bedeutung |
+|---|---|
+| `muster` | `{ f: [c, a, b], frage, … }`: Figur n hat c · n² + a · n + b Plättchen. Das Bild zeigt genau diese Anzahlen. `frage` ist `anzahl` (`n`: Figur), `zuwachs`, `nummer` (`wert`: Anzahl, gesucht ist die Figur), `ab` (`grenze`: erste Figur mit mehr Plättchen), `luecken` (`n`: Lücke → Figur), `koeffizienten` (Lücken a und b in „a · n + b“), `wachstum` (Antwort nennt den Zuwachs), `term` (jede Antwort ist ein Term in n; richtig sind genau die gleichwertigen, mit `mehrfach` genau zwei) oder `urteil` (`behauptung`: `doppelt`, `gibt`, `gleicherZuwachs`; die richtige Antwort beginnt mit „Stimmt.“ oder „Stimmt nicht.“ und jede Zahl in ihr wird nachgerechnet). |
+| `fit` | `{ term, fest? }`: Kopfrechenaufgabe aus Teil A1 auf M. Der Term liefert die ganze Lösung; jede Zahl des Terms steht im Auftrag oder in `fest`. |
+
+Regeln, die die Prüfung in 10.7 erzwingt: `hilfsmittel` an jeder Aufgabe und passend zum Prüfungsteil; in Teil A1 kein Taschenrechner und keine Heftaufgabe; `pruefer` nennt ein vorhandenes Lernziel außerhalb von 10.7; ohne `pruefer` nur Muster-Aufgaben in 10.7.2-T1 und Aufgaben mit dem Nachweis `fit`; quadratische Muster nur auf E, Terme mit n erst ab G, auf F und G jedes Muster im Bild. `pruefer` und `hilfsmittel` gibt es in keinem anderen Kapitel.
