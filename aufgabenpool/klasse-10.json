@@ -33455,113 +33455,6 @@
    "kompetenz": [
     "symbolisch"
    ],
-   "format": "zahl",
-   "text": "Ein Hochhaus ist 24 m hoch.\nDie Sonne steht 41,8° über dem Horizont.\nBerechne die Länge des Schattens.\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "26,8",
-   "typischeFehler": [
-    {
-     "wert": "21,5",
-     "fehlvorstellung": "trig-falsch-umgestellt"
-    },
-    {
-     "wert": "36",
-     "fehlvorstellung": "trig-kathete-vertauscht"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.",
-    "loesungsschritt": "Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein."
-   },
-   "einheit": "m",
-   "bild": {
-    "art": "figur",
-    "punkte": [
-     {
-      "n": "A",
-      "p": [
-       26.843,
-       0
-      ]
-     },
-     {
-      "n": "B",
-      "p": [
-       0,
-       24
-      ]
-     },
-     {
-      "n": "C",
-      "p": [
-       0,
-       0
-      ]
-     }
-    ],
-    "linien": [
-     {
-      "a": "A",
-      "b": "B"
-     },
-     {
-      "a": "B",
-      "b": "C"
-     },
-     {
-      "a": "C",
-      "b": "A"
-     }
-    ],
-    "winkel": [
-     {
-      "s": "C",
-      "a": "A",
-      "b": "B",
-      "wert": 90
-     },
-     {
-      "s": "A",
-      "a": "B",
-      "b": "C",
-      "wert": 41.8
-     }
-    ],
-    "masse": [
-     {
-      "a": "C",
-      "b": "A",
-      "t": "s",
-      "frage": true
-     },
-     {
-      "a": "C",
-      "b": "B",
-      "t": "24 m"
-     }
-    ]
-   },
-   "nachweis": [
-    {
-     "art": "runden",
-     "term": "24 : tan 41,8°",
-     "stellen": 1
-    },
-    {
-     "art": "mass",
-     "a": "A",
-     "b": "C"
-    }
-   ],
-   "taschenrechner": true
-  },
-  {
-   "id": "10.1.7-P1-M-05",
-   "lernziel": "10.1.7-P1",
-   "niveau": "M",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
    "format": "luecken",
    "text": "Ein dreieckiges Beet hat zwei Seiten von 7 m und 12 m.\nSie schließen den Winkel 41,8° ein.\nBerechne die Höhe auf die 12 m lange Seite und den Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nh ≈ {{h}} m\nA ≈ {{A}} m²",
    "luecken": {
@@ -33611,183 +33504,96 @@
    "taschenrechner": true
   },
   {
-   "id": "10.1.7-P1-M-06",
+   "id": "10.1.7-P1-M-05",
    "lernziel": "10.1.7-P1",
    "niveau": "M",
-   "afb": 3,
+   "afb": 2,
    "kompetenz": [
-    "argumentieren"
+    "symbolisch"
    ],
-   "format": "auswahl",
-   "text": "In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 9 : cos 48° und C̅D̅ = A̅C̅ · tan 32°.\nMia rundet A̅C̅ auf 13 cm und erhält C̅D̅ ≈ 8,1 cm.\nBeurteile.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "Stimmt nicht. Richtig ist 7,1 cm.",
-     "richtig": false,
-     "fehlvorstellung": "trig-kathete-vertauscht"
+   "format": "luecken",
+   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 8 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
+   "luecken": {
+    "A": {
+     "loesung": "166,3",
+     "typischeFehler": [
+      {
+       "wert": "384",
+       "fehlvorstellung": "hoehe-schraege-seite"
+      },
+      {
+       "wert": "332,6",
+       "fehlvorstellung": "halbieren-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     },
-    {
-     "text": "Stimmt nicht. Richtig ist 8,4 cm.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt.",
-     "richtig": false,
-     "fehlvorstellung": "trig-zu-frueh-gerundet"
+    "u": {
+     "loesung": 48,
+     "typischeFehler": [
+      {
+       "wert": "96",
+       "fehlvorstellung": "halbieren-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     }
-   ],
+   },
    "hilfen": {
     "tipp": "Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.",
     "loesungsschritt": "Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein."
    },
    "nachweis": [
     {
-     "art": "urteil",
-     "behauptet": "8,1",
-     "term": "9 : cos 48° · tan 32°",
-     "stellen": 1
-    }
-   ],
-   "taschenrechner": true
-  },
-  {
-   "id": "10.1.7-P1-E-01",
-   "lernziel": "10.1.7-P1",
-   "niveau": "E",
-   "afb": 1,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "zahl",
-   "text": "Von einem Punkt P sieht man die Spitze eines Turms unter 28°.\nGeht man 50 m auf den Turm zu, sieht man sie unter 48°.\nBerechne die Höhe des Turms (Augenhöhe vernachlässigt).\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": 51,
-   "typischeFehler": [
-    {
-     "wert": "26,6",
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "wert": "55,5",
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "wert": "28,9",
-     "fehlvorstellung": "trig-falsch-umgestellt"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
-   },
-   "einheit": "m",
-   "nachweis": [
-    {
      "art": "runden",
-     "term": "50 : (1 : tan 28° − 1 : tan 48°)",
-     "stellen": 1
-    }
-   ],
-   "toleranz": 0.1,
-   "taschenrechner": true
-  },
-  {
-   "id": "10.1.7-P1-E-02",
-   "lernziel": "10.1.7-P1",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "luecken",
-   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 55 m.\nDer Winkel bei A ist α = 72°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
-   "luecken": {
-    "h": {
-     "loesung": "52,3",
-     "typischeFehler": [
-      {
-       "wert": "17",
-       "fehlvorstellung": "trig-kathete-vertauscht"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "A": {
-     "loesung": "1830,8",
-     "typischeFehler": [
-      {
-       "wert": "1925",
-       "fehlvorstellung": "hoehe-schraege-seite"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "bd": {
-     "loesung": "74,5",
-     "typischeFehler": [],
-     "toleranz": 0.1
-    }
-   },
-   "hilfen": {
-    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
-   },
-   "nachweis": [
-    {
-     "art": "runden",
-     "term": "55 · sin 72°",
-     "stellen": 1,
-     "luecke": "h"
-    },
-    {
-     "art": "runden",
-     "term": "0,5 · 70 · 55 · sin 72°",
+     "term": "6 · 0,5 · 8 · 8 · sin 60°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "√((70 − 55 · cos 72°)² + (55 · sin 72°)²)",
+     "term": "6 · 2 · 8 · sin 30°",
      "stellen": 1,
-     "luecke": "bd"
+     "luecke": "u"
     }
    ],
-   "taschenrechner": true,
-   "heftaufgabe": true
+   "taschenrechner": true
   },
   {
-   "id": "10.1.7-P1-E-03",
+   "id": "10.1.7-P1-M-06",
    "lernziel": "10.1.7-P1",
-   "niveau": "E",
-   "afb": 2,
+   "niveau": "M",
+   "afb": 3,
    "kompetenz": [
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Eine Seilbahn überwindet 300 m Höhenunterschied auf 1200 m waagrechter Entfernung.\nBerechne den Steigungswinkel, die Länge des Seils und die Steigung in Prozent.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nα ≈ {{al}}°\ns ≈ {{s}} m\nSteigung ≈ {{p}} %",
+   "text": "Eine Seilbahn überwindet 300 m Höhenunterschied auf 800 m waagrechter Entfernung.\nBerechne den Steigungswinkel, die Länge des Seils und die Steigung in Prozent.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nα ≈ {{al}}°\ns ≈ {{s}} m\nSteigung ≈ {{p}} %",
    "luecken": {
     "al": {
-     "loesung": 14,
+     "loesung": "20,6",
      "typischeFehler": [
       {
-       "wert": "76",
+       "wert": "69,4",
        "fehlvorstellung": "trig-bruch-umgedreht"
       }
      ],
      "toleranz": 0.1
     },
     "s": {
-     "loesung": "1236,9",
+     "loesung": "854,4",
      "typischeFehler": [],
      "toleranz": 0.1
     },
     "p": {
-     "loesung": 25,
+     "loesung": "37,5",
      "typischeFehler": [
       {
-       "wert": "14",
+       "wert": "20,6",
        "fehlvorstellung": "sach-frage-verfehlt"
       },
       {
-       "wert": "24,3",
+       "wert": "35,1",
        "fehlvorstellung": "trig-hypotenuse-falsch"
       }
      ],
@@ -33795,7 +33601,8 @@
     }
    },
    "hilfen": {
-    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
+    "tipp": "Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.",
+    "loesungsschritt": "Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein."
    },
    "bild": {
     "art": "figur",
@@ -33803,7 +33610,7 @@
      {
       "n": "A",
       "p": [
-       1200,
+       800,
        0
       ]
      },
@@ -33861,7 +33668,7 @@
      {
       "a": "C",
       "b": "A",
-      "t": "1200 m"
+      "t": "800 m"
      },
      {
       "a": "C",
@@ -33873,19 +33680,19 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "tan⁻¹(300 : 1200)",
+     "term": "tan⁻¹(300 : 800)",
      "stellen": 1,
      "luecke": "al"
     },
     {
      "art": "runden",
-     "term": "√(1200² + 300²)",
+     "term": "√(800² + 300²)",
      "stellen": 1,
      "luecke": "s"
     },
     {
      "art": "runden",
-     "term": "300 : 1200 · 100",
+     "term": "300 : 800 · 100",
      "stellen": 1,
      "luecke": "p"
     },
@@ -33900,10 +33707,112 @@
    "taschenrechner": true
   },
   {
-   "id": "10.1.7-P1-E-04",
+   "id": "10.1.7-P1-E-01",
    "lernziel": "10.1.7-P1",
    "niveau": "E",
-   "afb": 3,
+   "afb": 1,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Von einem Punkt P sieht man die Spitze eines Turms unter 25°.\nGeht man 30 m auf den Turm zu, sieht man sie unter 42°.\nBerechne die Höhe des Turms (Augenhöhe vernachlässigt).\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": 29,
+   "typischeFehler": [
+    {
+     "wert": "14",
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": "27",
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "wert": "13",
+     "fehlvorstellung": "trig-falsch-umgestellt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
+   },
+   "einheit": "m",
+   "nachweis": [
+    {
+     "art": "runden",
+     "term": "30 : (1 : tan 25° − 1 : tan 42°)",
+     "stellen": 1
+    }
+   ],
+   "toleranz": 0.1,
+   "taschenrechner": true
+  },
+  {
+   "id": "10.1.7-P1-E-02",
+   "lernziel": "10.1.7-P1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "luecken",
+   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 45 m.\nDer Winkel bei A ist α = 52°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
+   "luecken": {
+    "h": {
+     "loesung": "35,5",
+     "typischeFehler": [
+      {
+       "wert": "27,7",
+       "fehlvorstellung": "trig-kathete-vertauscht"
+      }
+     ],
+     "toleranz": 0.1
+    },
+    "A": {
+     "loesung": "1241,1",
+     "typischeFehler": [
+      {
+       "wert": "1575",
+       "fehlvorstellung": "hoehe-schraege-seite"
+      }
+     ],
+     "toleranz": 0.1
+    },
+    "bd": {
+     "loesung": "55,2",
+     "typischeFehler": [],
+     "toleranz": 0.1
+    }
+   },
+   "hilfen": {
+    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
+   },
+   "nachweis": [
+    {
+     "art": "runden",
+     "term": "45 · sin 52°",
+     "stellen": 1,
+     "luecke": "h"
+    },
+    {
+     "art": "runden",
+     "term": "0,5 · 70 · 45 · sin 52°",
+     "stellen": 1,
+     "luecke": "A"
+    },
+    {
+     "art": "runden",
+     "term": "√((70 − 45 · cos 52°)² + (45 · sin 52°)²)",
+     "stellen": 1,
+     "luecke": "bd"
+    }
+   ],
+   "taschenrechner": true,
+   "heftaufgabe": true
+  },
+  {
+   "id": "10.1.7-P1-E-03",
+   "lernziel": "10.1.7-P1",
+   "niveau": "E",
+   "afb": 2,
    "kompetenz": [
     "argumentieren"
    ],
@@ -33912,20 +33821,20 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Weil sin α und cos α zusammen 1 ergeben.",
-     "richtig": false
+     "text": "Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.",
+     "richtig": false,
+     "fehlvorstellung": "trig-bruch-umgedreht"
     },
     {
      "text": "sin α : cos α = (Gegenkathete : Hypotenuse) : (Ankathete : Hypotenuse). Die Hypotenuse kürzt sich, es bleibt Gegenkathete : Ankathete, also tan α.",
      "richtig": true
     },
     {
-     "text": "Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.",
-     "richtig": false,
-     "fehlvorstellung": "trig-bruch-umgedreht"
+     "text": "Das gilt nur für α = 45°.",
+     "richtig": false
     },
     {
-     "text": "Das gilt nur für α = 45°.",
+     "text": "Weil sin α und cos α zusammen 1 ergeben.",
      "richtig": false
     }
    ],
@@ -33941,62 +33850,7 @@
    "taschenrechner": false
   },
   {
-   "id": "10.1.7-P1-E-05",
-   "lernziel": "10.1.7-P1",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "luecken",
-   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 6 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
-   "luecken": {
-    "A": {
-     "loesung": "93,5",
-     "typischeFehler": [
-      {
-       "wert": "216",
-       "fehlvorstellung": "hoehe-schraege-seite"
-      },
-      {
-       "wert": "187,1",
-       "fehlvorstellung": "halbieren-vergessen"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "u": {
-     "loesung": 36,
-     "typischeFehler": [
-      {
-       "wert": "72",
-       "fehlvorstellung": "halbieren-vergessen"
-      }
-     ],
-     "toleranz": 0.1
-    }
-   },
-   "hilfen": {
-    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
-   },
-   "nachweis": [
-    {
-     "art": "runden",
-     "term": "6 · 0,5 · 6 · 6 · sin 60°",
-     "stellen": 1,
-     "luecke": "A"
-    },
-    {
-     "art": "runden",
-     "term": "6 · 2 · 6 · sin 30°",
-     "stellen": 1,
-     "luecke": "u"
-    }
-   ],
-   "taschenrechner": true
-  },
-  {
-   "id": "10.1.7-P1-E-06",
+   "id": "10.1.7-P1-E-04",
    "lernziel": "10.1.7-P1",
    "niveau": "E",
    "afb": 3,
@@ -34004,7 +33858,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ben behauptet: Eine Steigung von 50 % bedeutet einen Steigungswinkel von 45°.\nBeurteile.",
+   "text": "Sara behauptet: Eine Steigung von 50 % bedeutet einen Steigungswinkel von 45°.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -34012,14 +33866,14 @@
      "richtig": true
     },
     {
-     "text": "Stimmt.",
-     "richtig": false,
-     "fehlvorstellung": "sach-frage-verfehlt"
-    },
-    {
      "text": "Stimmt nicht. Richtig ist 63,4°.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
+    },
+    {
+     "text": "Stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
    "hilfen": {
@@ -34034,6 +33888,87 @@
     }
    ],
    "taschenrechner": true
+  },
+  {
+   "id": "10.1.7-P1-E-05",
+   "lernziel": "10.1.7-P1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 7 : cos 42° und C̅D̅ = A̅C̅ · tan 32°.\nMia rundet A̅C̅ auf 9 cm und erhält C̅D̅ ≈ 5,6 cm.\nBeurteile.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "trig-zu-frueh-gerundet"
+    },
+    {
+     "text": "Stimmt nicht. Richtig ist 5 cm.",
+     "richtig": false,
+     "fehlvorstellung": "trig-kathete-vertauscht"
+    },
+    {
+     "text": "Stimmt nicht. Richtig ist 5,9 cm.",
+     "richtig": true
+    }
+   ],
+   "hilfen": {
+    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
+   },
+   "nachweis": [
+    {
+     "art": "urteil",
+     "behauptet": "5,6",
+     "term": "7 : cos 42° · tan 32°",
+     "stellen": 1
+    }
+   ],
+   "taschenrechner": true
+  },
+  {
+   "id": "10.1.7-P1-E-06",
+   "lernziel": "10.1.7-P1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "auswahl",
+   "text": "Ein regelmäßiges Sechseck hat die Seitenlänge e.\nBestimme seinen Flächeninhalt ohne gerundete Werte.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A = 6 · e²",
+     "richtig": false
+    },
+    {
+     "text": "A = 3⁄4 · √3 · e²",
+     "richtig": false
+    },
+    {
+     "text": "A = 3⁄2 · √3 · e²",
+     "richtig": true
+    },
+    {
+     "text": "A = 3 · √3 · e²",
+     "richtig": false,
+     "fehlvorstellung": "halbieren-vergessen"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
+   },
+   "nachweis": [
+    {
+     "art": "frei",
+     "grund": "Das Sechseck besteht aus sechs gleichseitigen Dreiecken mit der Seite e und der Höhe e · sin 60° = √3⁄2 · e. A = 6 · 1⁄2 · e · √3⁄2 · e = 3⁄2 · √3 · e²."
+    }
+   ],
+   "taschenrechner": false
   },
   {
    "id": "10.2.1-N1-F-01",
@@ -155808,37 +155743,52 @@
    "niveau": "M",
    "afb": 3,
    "kompetenz": [
-    "argumentieren"
+    "symbolisch"
    ],
-   "format": "auswahl",
-   "text": "In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 9 : cos 48° und C̅D̅ = A̅C̅ · tan 32°.\nLina rundet A̅C̅ auf 13 cm und erhält C̅D̅ ≈ 8,1 cm.\nBeurteile.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "Stimmt.",
-     "richtig": false,
-     "fehlvorstellung": "trig-zu-frueh-gerundet"
+   "format": "luecken",
+   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 4 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
+   "luecken": {
+    "A": {
+     "loesung": "41,6",
+     "typischeFehler": [
+      {
+       "wert": "96",
+       "fehlvorstellung": "hoehe-schraege-seite"
+      },
+      {
+       "wert": "83,1",
+       "fehlvorstellung": "halbieren-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     },
-    {
-     "text": "Stimmt nicht. Richtig ist 7,1 cm.",
-     "richtig": false,
-     "fehlvorstellung": "trig-kathete-vertauscht"
-    },
-    {
-     "text": "Stimmt nicht. Richtig ist 8,4 cm.",
-     "richtig": true
+    "u": {
+     "loesung": 24,
+     "typischeFehler": [
+      {
+       "wert": "48",
+       "fehlvorstellung": "halbieren-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     }
-   ],
+   },
    "hilfen": {
     "tipp": "Lies die ganze Aufgabe und markiere Gegebenes und Gesuchtes. Zerlege die Figur in rechtwinklige Dreiecke. Rechne mit ungerundeten Zwischenergebnissen und runde erst am Ende.",
     "loesungsschritt": "Schreibe zuerst eine Gleichung mit Buchstaben, setze dann die Zahlen ein."
    },
    "nachweis": [
     {
-     "art": "urteil",
-     "behauptet": "8,1",
-     "term": "9 : cos 48° · tan 32°",
-     "stellen": 1
+     "art": "runden",
+     "term": "6 · 0,5 · 4 · 4 · sin 60°",
+     "stellen": 1,
+     "luecke": "A"
+    },
+    {
+     "art": "runden",
+     "term": "6 · 2 · 4 · sin 30°",
+     "stellen": 1,
+     "luecke": "u"
     }
    ],
    "taschenrechner": true,
@@ -155857,11 +155807,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Trapez hat die Grundseite 15 cm und die Höhe 5 cm.\nDie Winkel an der Grundseite sind 60° und 55°.\nBerechne die Länge der oberen Seite.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": "8,6",
+   "text": "Ein Trapez hat die Grundseite 14 cm und die Höhe 4 cm.\nDie Winkel an der Grundseite sind 60° und 45°.\nBerechne die Länge der oberen Seite.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": "7,7",
    "typischeFehler": [
     {
-     "wert": "9,2",
+     "wert": "3,1",
+     "fehlvorstellung": "trig-falsch-umgestellt"
+    },
+    {
+     "wert": "9,4",
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -155872,7 +155826,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "15 − 5 : tan 60° − 5 : tan 55°",
+     "term": "14 − 4 : tan 60° − 4 : tan 45°",
      "stellen": 1
     }
    ],
@@ -155893,23 +155847,23 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Ein Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 9 cm und α = 58°.\nBerechne den Flächeninhalt und den Umfang.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} cm²\nu ≈ {{u}} cm",
+   "text": "Ein Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 10 cm und α = 44°.\nBerechne den Flächeninhalt und den Umfang.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} cm²\nu ≈ {{u}} cm",
    "luecken": {
     "A": {
-     "loesung": "30,5",
+     "loesung": "27,8",
      "typischeFehler": [
       {
-       "wert": "36",
+       "wert": "40",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
      "toleranz": 0.1
     },
     "u": {
-     "loesung": "25,3",
+     "loesung": 25,
      "typischeFehler": [
       {
-       "wert": "23,8",
+       "wert": "23,6",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
@@ -155922,13 +155876,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "0,5 · 8 · 9 · sin 58°",
+     "term": "0,5 · 8 · 10 · sin 44°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "8 + 9 + √((8 · sin 58°)² + (9 − 8 · cos 58°)²)",
+     "term": "8 + 10 + √((8 · sin 44°)² + (10 − 8 · cos 44°)²)",
      "stellen": 1,
      "luecke": "u"
     }
@@ -155948,52 +155902,38 @@
    "kompetenz": [
     "symbolisch"
    ],
-   "format": "luecken",
-   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 8 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
-   "luecken": {
-    "A": {
-     "loesung": "166,3",
-     "typischeFehler": [
-      {
-       "wert": "384",
-       "fehlvorstellung": "hoehe-schraege-seite"
-      },
-      {
-       "wert": "332,6",
-       "fehlvorstellung": "halbieren-vergessen"
-      }
-     ],
-     "toleranz": 0.1
+   "format": "auswahl",
+   "text": "Ein regelmäßiges Sechseck hat die Seitenlänge e.\nBestimme seinen Flächeninhalt ohne gerundete Werte.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "A = 3⁄2 · √3 · e²",
+     "richtig": true
     },
-    "u": {
-     "loesung": 48,
-     "typischeFehler": [
-      {
-       "wert": "96",
-       "fehlvorstellung": "halbieren-vergessen"
-      }
-     ],
-     "toleranz": 0.1
+    {
+     "text": "A = 3 · √3 · e²",
+     "richtig": false,
+     "fehlvorstellung": "halbieren-vergessen"
+    },
+    {
+     "text": "A = 6 · e²",
+     "richtig": false
+    },
+    {
+     "text": "A = 3⁄4 · √3 · e²",
+     "richtig": false
     }
-   },
+   ],
    "hilfen": {
     "tipp": "Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende."
    },
    "nachweis": [
     {
-     "art": "runden",
-     "term": "6 · 0,5 · 8 · 8 · sin 60°",
-     "stellen": 1,
-     "luecke": "A"
-    },
-    {
-     "art": "runden",
-     "term": "6 · 2 · 8 · sin 30°",
-     "stellen": 1,
-     "luecke": "u"
+     "art": "frei",
+     "grund": "Das Sechseck besteht aus sechs gleichseitigen Dreiecken mit der Seite e und der Höhe e · sin 60° = √3⁄2 · e. A = 6 · 1⁄2 · e · √3⁄2 · e = 3⁄2 · √3 · e²."
     }
    ],
-   "taschenrechner": true,
+   "taschenrechner": false,
    "pruefer": {
     "lernziel": "10.1.7-P1",
     "niveau": "E"
@@ -156009,15 +155949,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Dreieck hat den Flächeninhalt 36 cm², die Seite A̅C̅ = 8 cm und α = 40°.\nBerechne die Länge der Seite A̅B̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": 14,
+   "text": "Ein Dreieck hat den Flächeninhalt 36 cm², die Seite A̅C̅ = 6 cm und α = 50°.\nBerechne die Länge der Seite A̅B̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": "15,7",
    "typischeFehler": [
     {
-     "wert": "7",
+     "wert": "7,8",
      "fehlvorstellung": "halbieren-vergessen"
     },
     {
-     "wert": "370,2",
+     "wert": "330,9",
      "fehlvorstellung": "trig-falsch-umgestellt"
     }
    ],
@@ -156028,7 +155968,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "2 · 36 : (8 · sin 40°)",
+     "term": "2 · 36 : (6 · sin 50°)",
      "stellen": 1
     }
    ],
@@ -156049,30 +155989,30 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 55 m.\nDer Winkel bei A ist α = 64°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
+   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 80 m und A̅D̅ = 55 m.\nDer Winkel bei A ist α = 58°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
    "luecken": {
     "h": {
-     "loesung": "49,4",
+     "loesung": "46,6",
      "typischeFehler": [
       {
-       "wert": "24,1",
+       "wert": "29,1",
        "fehlvorstellung": "trig-kathete-vertauscht"
       }
      ],
      "toleranz": 0.1
     },
     "A": {
-     "loesung": "1730,2",
+     "loesung": "1865,7",
      "typischeFehler": [
       {
-       "wert": "1925",
+       "wert": "2200",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
      "toleranz": 0.1
     },
     "bd": {
-     "loesung": "67,5",
+     "loesung": 69,
      "typischeFehler": [],
      "toleranz": 0.1
     }
@@ -156083,19 +156023,19 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "55 · sin 64°",
+     "term": "55 · sin 58°",
      "stellen": 1,
      "luecke": "h"
     },
     {
      "art": "runden",
-     "term": "0,5 · 70 · 55 · sin 64°",
+     "term": "0,5 · 80 · 55 · sin 58°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "√((70 − 55 · cos 64°)² + (55 · sin 64°)²)",
+     "term": "√((80 − 55 · cos 58°)² + (55 · sin 58°)²)",
      "stellen": 1,
      "luecke": "bd"
     }
@@ -156117,16 +156057,16 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich.\nBen behauptet: Der Flächeninhalt ist bei α = 45° am größten.\nBeurteile.",
+   "text": "Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich.\nEmre behauptet: Der Flächeninhalt ist bei α = 45° am größten.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².",
-     "richtig": true
-    },
-    {
      "text": "Stimmt nicht. Bei 30° ist das Rechteck länger und hat mehr Fläche.",
      "richtig": false
+    },
+    {
+     "text": "Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².",
+     "richtig": true
     },
     {
      "text": "Stimmt nicht. Der Flächeninhalt hängt nur von der Diagonale ab.",
@@ -156168,13 +156108,13 @@
      "loesung": 0,
      "typischeFehler": [
       {
-       "wert": 2,
+       "wert": 3,
        "fehlvorstellung": "fkt-xy-vertauscht"
       }
      ]
     },
     "y1": {
-     "loesung": 2,
+     "loesung": 3,
      "typischeFehler": [
       {
        "wert": 0,
@@ -156186,13 +156126,13 @@
      "loesung": 1,
      "typischeFehler": [
       {
-       "wert": 3,
+       "wert": 2,
        "fehlvorstellung": "fkt-xy-vertauscht"
       }
      ]
     },
     "y2": {
-     "loesung": 3,
+     "loesung": 2,
      "typischeFehler": [
       {
        "wert": 1,
@@ -156204,7 +156144,7 @@
    "hilfen": {
     "tipp": "Lies zuerst den x-Wert auf der x-Achse ab, dann den y-Wert.",
     "beispiel": "Die Kreuzung bei 2 nach rechts und 4 nach oben ist K(2|4).",
-    "loesungsschritt": "Die Kreuzungen sind (0|2) und (1|3)."
+    "loesungsschritt": "Die Kreuzungen sind (0|3) und (1|2)."
    },
    "bild": {
     "art": "gitter",
@@ -156219,7 +156159,7 @@
      {
       "n": "p₁",
       "a": 1,
-      "d": 0,
+      "d": 1,
       "e": 2,
       "stil": "farbe"
      }
@@ -156228,12 +156168,12 @@
      {
       "n": "g",
       "a": [
-       -4,
-       -2
+       -1,
+       4
       ],
       "b": [
-       2,
-       4
+       4,
+       -1
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156243,16 +156183,16 @@
    "nachweis": [
     {
      "art": "schnitt",
-     "f": "x² + 2",
-     "g": "x + 2",
+     "f": "x² − 2x + 3",
+     "g": "−x + 3",
      "punkte": [
       [
        "1",
-       "3"
+       "2"
       ],
       [
        "0",
-       "2"
+       "3"
       ]
      ],
      "luecken": [
@@ -156284,13 +156224,17 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Die Gerade g geht durch die Punkte A(0|1) und B(2|3).\nBestimme ihre Gleichung.\ny = {{m}}x + {{b}}",
+   "text": "Die Gerade g geht durch die Punkte A(0|1) und B(2|7).\nBestimme ihre Gleichung.\ny = {{m}}x + {{b}}",
    "luecken": {
     "m": {
-     "loesung": 1,
+     "loesung": 3,
      "typischeFehler": [
       {
-       "wert": -1,
+       "wert": "0,333",
+       "fehlvorstellung": "fkt-xy-vertauscht"
+      },
+      {
+       "wert": -3,
        "fehlvorstellung": "koord-vorzeichen"
       }
      ]
@@ -156303,12 +156247,12 @@
    "hilfen": {
     "tipp": "Berechne zuerst die Steigung m: Unterschied der y-Werte geteilt durch den Unterschied der x-Werte. Setze dann einen Punkt ein.",
     "beispiel": "A(1|3) und B(2|5): m = (5 − 3) : (2 − 1) = 2. Aus 2 · 1 + b = 3 folgt b = 1.",
-    "loesungsschritt": "m = (3 − 1) : (2 − 0) = 1."
+    "loesungsschritt": "m = (7 − 1) : (2 − 0) = 3."
    },
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -156318,12 +156262,12 @@
      {
       "n": "g",
       "a": [
-       -4,
-       -3
+       -1,
+       -2
       ],
       "b": [
-       3,
-       4
+       2,
+       7
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156338,14 +156282,14 @@
      {
       "n": "B",
       "x": 2,
-      "y": 3
+      "y": 7
      }
     ]
    },
    "nachweis": [
     {
      "art": "gl",
-     "f": "x + 1",
+     "f": "3x + 1",
      "zeile": "y = {{m}}x + {{b}}"
     }
    ],
@@ -156555,24 +156499,20 @@
    "text": "Das Bild zeigt eine Parabel.\nGib die Koordinaten des Scheitelpunkts an.\nS({{x}}|{{y}})",
    "luecken": {
     "x": {
-     "loesung": 1,
+     "loesung": 2,
      "typischeFehler": [
       {
-       "wert": -1,
+       "wert": -2,
        "fehlvorstellung": "par-scheitel-vorzeichen"
-      },
-      {
-       "wert": 0,
-       "fehlvorstellung": "par-d-e-vertauscht"
       }
      ]
     },
     "y": {
-     "loesung": 0,
+     "loesung": 2,
      "typischeFehler": [
       {
-       "wert": 1,
-       "fehlvorstellung": "par-d-e-vertauscht"
+       "wert": -2,
+       "fehlvorstellung": "koord-vorzeichen"
       }
      ]
     }
@@ -156580,7 +156520,7 @@
    "hilfen": {
     "tipp": "Suche den tiefsten oder den höchsten Punkt der Parabel. Lies seine Koordinaten an den Achsen ab.",
     "beispiel": "Bei y = (x − 4)² + 1 ist S(4|1).",
-    "loesungsschritt": "Der Scheitel ist S(1|0)."
+    "loesungsschritt": "Der Scheitel ist S(2|2)."
    },
    "bild": {
     "art": "gitter",
@@ -156594,8 +156534,8 @@
     "parabeln": [
      {
       "a": 1,
-      "d": 1,
-      "e": 0,
+      "d": 2,
+      "e": 2,
       "stil": "farbe"
      }
     ]
@@ -156603,9 +156543,9 @@
    "nachweis": [
     {
      "art": "scheitel",
-     "f": "x² − 2x + 1",
-     "x": "1",
-     "y": "0",
+     "f": "x² − 4x + 6",
+     "x": "2",
+     "y": "2",
      "lx": "x",
      "ly": "y"
     }
@@ -156641,8 +156581,8 @@
      {
       "n": "p₁",
       "a": 1,
-      "d": 1,
-      "e": 2,
+      "d": 0,
+      "e": 1,
       "stil": "farbe"
      }
     ],
@@ -156651,11 +156591,11 @@
       "n": "g",
       "a": [
        -4,
-       3
+       -3
       ],
       "b": [
-       4,
-       3
+       3,
+       4
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156664,20 +156604,20 @@
    },
    "loesung": [
     [
-     2,
-     3
+     1,
+     2
     ],
     [
      0,
-     3
+     1
     ]
    ],
    "typischeFehler": [
     {
      "punkte": [
       [
-       2,
-       3
+       1,
+       2
       ]
      ],
      "fehlvorstellung": "par-schnitt-einer"
@@ -156685,11 +156625,11 @@
     {
      "punkte": [
       [
-       3,
-       2
+       2,
+       1
       ],
       [
-       3,
+       1,
        0
       ]
      ],
@@ -156699,21 +156639,21 @@
    "hilfen": {
     "tipp": "Eine Kreuzung liegt auf beiden Linien. Suche die Punkte, an denen sie sich treffen.",
     "beispiel": "Treffen sich die Linien bei (1|2) und (3|4), sind das die Kreuzungen.",
-    "loesungsschritt": "Die Kreuzungen sind (2|3) und (0|3)."
+    "loesungsschritt": "Die Kreuzungen sind (1|2) und (0|1)."
    },
    "nachweis": [
     {
      "art": "schnitt",
-     "f": "x² − 2x + 3",
-     "g": "3",
+     "f": "x² + 1",
+     "g": "x + 1",
      "punkte": [
       [
-       "2",
-       "3"
+       "1",
+       "2"
       ],
       [
        "0",
-       "3"
+       "1"
       ]
      ]
     }
