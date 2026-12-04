@@ -1,10 +1,10 @@
 # Aufgaben Klasse 10: Übersicht zur Durchsicht
 
-Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (312 Aufgaben). Nicht von Hand bearbeiten.
+Automatisch erzeugt aus `aufgabenpool/klasse-10.json` (576 Aufgaben). Nicht von Hand bearbeiten.
 
 Bei Auswahlaufgaben ist ☑ die Antwort, die der Schüler ankreuzen muss.
 
-✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 312).
+✔ vor einer Aufgabe: vom Administrator im Aufgabentester kontrolliert (0 von 576).
 
 ## 10.1.1-S1: Ich kann im rechtwinkligen Dreieck Hypotenuse, Gegenkathete und Ankathete zu einem Winkel benennen und Sinus, Kosinus und Tangens als Seitenverhältnis aufschreiben.
 
@@ -62,7 +62,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* sin = Gegenkathete : Hypotenuse. cos 
   - ☐ tan β = a : b
 - `06` AFB III · _Argumentieren_ · Mara sagt: Die Seite c ist immer die Hypotenuse. / Beurteile. _(Bild: figur)_
   - ☑ Stimmt nicht. / Hier liegt der rechte Winkel bei B. / Die Hypotenuse ist b.
-  - ☐ Stimmt. / Die Seite c heißt immer Hypotenuse.
+  - ☐ Stimmt. / Die Seite c heißt in jedem Dreieck Hypotenuse. / Das gilt immer.
   - ☐ Stimmt nicht. / Die Hypotenuse ist die kürzeste Seite.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -88,7 +88,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst die Hypotenuse gegen�
   - ☐ tan 36° = x : 12
 - `06` AFB III · _Argumentieren_ · Im rechtwinkligen Dreieck sind α und β die spitzen Winkel. / Begründe: sin α = cos β.
   - ☑ Die Gegenkathete von α ist die Ankathete von β. Die Hypotenuse ist dieselbe.
-  - ☐ Sinus und Kosinus sind immer gleich.
+  - ☐ Sinus und Kosinus sind in jedem rechtwinkligen Dreieck gleich groß, also auch hier.
   - ☐ α und β sind gleich groß.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
@@ -116,7 +116,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Sinus, Kosinus und Tangens gelten nur
   - ☑ (a : c)² + (b : c)² = (a² + b²) : c². Nach dem Satz des Pythagoras ist a² + b² = c², also ergibt sich 1.
   - ☐ Es gilt sin α = cos α, also ist jeder Summand 1 : 2.
   - ☐ sin α + cos α = 1, also gilt das auch für die Quadrate.
-  - ☐ Der Taschenrechner zeigt für 30° genau 1 an, also gilt es immer.
+  - ☐ Der Taschenrechner zeigt für 30° genau 1 an. Ein Beispiel reicht als Begründung, also gilt es für jeden Winkel.
 
 ## 10.1.1-S2: Ich kann mit dem Taschenrechner Sinus, Kosinus und Tangens eines Winkels und den Winkel zu einem Wert bestimmen.
 
@@ -164,7 +164,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Wert berechnen: sin, cos oder tan und
 - `06` AFB III · _Argumentieren_ · Noah tippt sin 20 und erhält 0,913. / Beurteile.
   - ☐ Stimmt nicht. / Richtig ist sin 20° ≈ 0,94.
   - ☑ Stimmt nicht. / Der Rechner steht nicht auf DEG. / Richtig ist sin 20° ≈ 0,34.
-  - ☐ Stimmt. / Der Rechner rechnet immer richtig.
+  - ☐ Stimmt. / Der Rechner rechnet immer richtig. / Die Einstellung spielt keine Rolle.
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
@@ -210,7 +210,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Werte mit sin, cos, tan; Winkel mit d
 - `06` AFB III · _Argumentieren_ · Tom soll α mit sin α = 1,5 berechnen. / Der Taschenrechner zeigt eine Fehlermeldung. / Beurteile.
   - ☐ Es gibt den Winkel. Man muss 1,5 : 100 tippen.
   - ☐ Es gibt den Winkel. Man muss cos⁻¹ nehmen.
-  - ☐ Der Rechner steht falsch. Auf DEG klappt es.
+  - ☐ Der Rechner steht falsch. Auf DEG klappt es, denn im Gradmaß gibt es zu jedem Wert einen Winkel mit diesem Sinus.
   - ☑ Der Rechner hat recht. Im rechtwinkligen Dreieck ist der Sinus nie größer als 1, denn die Gegenkathete ist kürzer als die Hypotenuse.
 
 ## 10.1.2-R1: Ich kann im rechtwinkligen Dreieck fehlende Seitenlängen mit Sinus, Kosinus und Tangens berechnen.
@@ -306,7 +306,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zwei Seiten bekannt: Verhältnis bild
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **45 °**. Typische Fehler: 1 (trig-umkehr-vergessen), 0,8 (trig-bogenmass).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Rampe ist 6 m lang. / Sie überwindet einen Höhenunterschied von 0,6 m. / Berechne den Steigungswinkel. / Runde auf eine Stelle nach dem Komma. Lösung: **5,7 °**. Typische Fehler: 0,1 (trig-umkehr-vergessen), 84,3 (trig-kathete-vertauscht).
 - `06` AFB III · _Argumentieren_ · Sara rechnet: sin α = 0,3, also α = sin 0,3 ≈ 0,01° / Beurteile.
-  - ☐ Stimmt. / Der Winkel ist sehr klein.
+  - ☐ Stimmt. / Der Sinuswert ist 0,3. / Bei kleinen Winkeln ist der Winkel genauso groß. / Also ist α = 0,3°.
   - ☐ Stimmt nicht. / Richtig ist α = 0,3°.
   - ☑ Stimmt nicht. / Für den Winkel braucht man die Umkehrtaste. / Richtig ist α = sin⁻¹(0,3) ≈ 17,5°.
 
@@ -322,7 +322,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Verhältnis der beiden bekannten Stre
 - `06` AFB III · _Argumentieren_ · Ein Schild zeigt 100 % Steigung. / Jonas sagt: Dann geht die Straße senkrecht nach oben. / Beurteile.
   - ☑ Stimmt nicht. 100 % heißt: Höhenunterschied und waagrechte Strecke sind gleich lang. tan α = 1, also α = 45°.
   - ☐ Stimmt nicht. 100 % heißt sin α = 1, also α = 30°.
-  - ☐ Stimmt. 100 % ist das Höchste, also 90°.
+  - ☐ Stimmt. 100 % ist die größte Steigung, die es gibt. Dann steht die Straße senkrecht, also ist α = 90°.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -335,11 +335,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Übersetze die Situation in ein recht
   - ☑ tan 30° ≈ 0,58 ist größer als 0,5. Der Tangens wächst mit dem Winkel, also ist der Winkel kleiner als 30°.
   - ☐ 50 % von 90° sind 45°.
   - ☐ sin 30° ≈ 0,5, also passt es.
-  - ☐ Der Winkel ist immer kleiner als die Prozentzahl.
+  - ☐ sin 30° = 0,5 und 50 % sind 0,5. Also ist der Steigungswinkel genau 30° und weder kleiner noch größer.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Gerade geht durch die Punkte (0|0) und (5|2). / Berechne den Winkel zwischen der Geraden und der x-Achse. / Runde auf eine Stelle nach dem Komma. Lösung: **21,8 °**. Typische Fehler: 68,2 (trig-bruch-umgedreht), 0,4 (trig-umkehr-vergessen).
 - `06` AFB III · _Argumentieren_ · Ida berechnet beide spitzen Winkel im Dreieck ABC (rechter Winkel bei C) mit sin α = a : c und sin β = a : c. / Beurteile.
   - ☐ Stimmt nicht. Für β gilt sin β = c : a.
-  - ☐ Stimmt. Beide Winkel liegen an der Hypotenuse.
+  - ☐ Stimmt. Beide Winkel liegen an der Hypotenuse, also gilt für β dieselbe Gleichung wie für α.
   - ☑ Stimmt nicht. Für β ist a die Ankathete, also cos β = a : c. Einfacher ist β = 90° − α.
 
 ## 10.1.3-A1: Ich kann ein allgemeines Dreieck mit einer Höhe in rechtwinklige Teildreiecke zerlegen und Seiten und Winkel berechnen.
@@ -373,7 +373,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne in zwei Schritten: Im ersten T
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Zwei Seile halten einen senkrechten Mast. / Das erste Seil ist 18 m lang und bildet mit dem Boden 52°. / Das zweite Seil bildet mit dem Boden 62°. / Berechne die Höhe des Mastes und die Länge des zweiten Seils. / Runde erst am Ende auf eine Stelle nach dem Komma. / Mast ≈ ▢ m / zweites Seil ≈ ▢ m _(Bild: figur)_ Lösung: h = **14,2**, s = **16,1**
 - `06` AFB III · _Argumentieren_ · Elif rechnet im Dreieck ohne rechten Winkel: sin α = a : c. / Beurteile. _(Bild: figur)_
   - ☐ Stimmt nicht. / Richtig ist sin α = c : a.
-  - ☐ Stimmt. / a liegt dem Winkel α gegenüber.
+  - ☐ Stimmt. / a liegt dem Winkel α gegenüber. / c ist die längste Seite. / Also gilt sin α = a : c auch hier.
   - ☑ Stimmt nicht. / Das Dreieck hat keinen rechten Winkel. / Sinus gilt nur im rechtwinkligen Teildreieck: sin α = h : b.
 
 ### M · Mittleres Niveau (Realschulabschluss)
@@ -388,7 +388,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege das Dreieck mit einer Höhe s
 - `06` AFB III · _Argumentieren_ · Beurteile: In jedem Dreieck liegt die Höhe auf die Seite c innerhalb des Dreiecks. _(Bild: figur)_
   - ☐ Stimmt. Eine Höhe liegt immer im Dreieck.
   - ☑ Stimmt nicht. Ist α oder β stumpf, trifft die Höhe die Verlängerung von c. Sie liegt dann außerhalb.
-  - ☐ Stimmt nicht. Nur im rechtwinkligen Dreieck liegt sie innen.
+  - ☐ Stimmt nicht. Nur im rechtwinkligen Dreieck liegt die Höhe auf c innen, in allen anderen Dreiecken außen.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -406,7 +406,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lege die Höhe so, dass rechtwinklige
 - `06` AFB III · _Argumentieren_ · Finn kennt die Höhe h und den Winkel β. / Finn rechnet für die Seite a: a = h : cos β. / Beurteile. _(Bild: figur)_
   - ☐ Stimmt nicht. Richtig ist a = h · sin β.
   - ☑ Stimmt nicht. Im Teildreieck DBC liegt h dem Winkel β gegenüber und a ist die Hypotenuse. Also a = h : sin β.
-  - ☐ Stimmt. h liegt am Winkel β an.
+  - ☐ Stimmt. Im Teildreieck DBC liegt h am Winkel β an und a ist die Hypotenuse. Also gilt a = h : cos β.
 
 ## 10.1.3-A2: Ich kann Umfang und Flächeninhalt allgemeiner Dreiecke berechnen.
 
@@ -502,7 +502,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ein rechtwinkliges Dreieck in d
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dreieck ist gleichschenklig. / Berechne die Länge eines Schenkels. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **5,7 cm**. Typische Fehler: 4,4 (trig-falsch-umgestellt), 10,7 (trig-kathete-vertauscht), 5,6 (runden-abschneiden).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Das Trapez ist gleichschenklig. / Berechne die Länge der oberen Seite. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **8,9 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 11,4 (halbieren-vergessen), 7,9 (trig-kathete-vertauscht).
 - `06` AFB III · _Argumentieren_ · Ein gleichschenkliges Dreieck hat die Basis 10 cm und die Schenkel 6 cm. / Noah rechnet für den Basiswinkel: cos α = 10 : 6 / Beurteile. _(Bild: figur)_
-  - ☐ Stimmt. / Die Basis liegt am Winkel an.
+  - ☐ Stimmt. / Die Basis liegt am Basiswinkel an. / Der Schenkel ist die Hypotenuse. / Also ist cos α richtig.
   - ☐ Stimmt nicht. / Richtig ist sin α = 5 : 6.
   - ☑ Stimmt nicht. / Die Ankathete ist die halbe Basis. / Richtig ist cos α = 5 : 6, also α ≈ 33,6°.
 
@@ -584,7 +584,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche eine Kette von rechtwinkligen D
 - `06` AFB III · _Argumentieren_ · In einer Figur aus zwei rechtwinkligen Dreiecken ist die Strecke x gesucht. / Emre rundet das Zwischenergebnis h auf eine ganze Zahl und rechnet damit weiter. / Beurteile.
   - ☐ Richtig. So wird die Rechnung einfacher und das Ergebnis bleibt gleich.
   - ☑ Ungünstig. Das Runden des Zwischenergebnisses verfälscht x. Man rechnet mit dem ungerundeten Wert weiter und rundet erst am Ende.
-  - ☐ Richtig. Zwischenergebnisse muss man immer runden.
+  - ☐ Richtig. Zwischenergebnisse muss man immer auf ganze Zahlen runden, sonst wird die Rechnung zu ungenau und das Ergebnis falsch.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -597,7 +597,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege die Figur in rechtwinklige Dr
   - ☐ Man teilt die Summe einfach in zwei gleiche Hälften.
   - ☑ Man drückt beide Grundseiten durch h aus (h : tan α und h : tan β). Ihre Summe ist bekannt, daraus ergibt sich eine Gleichung für h.
   - ☐ Man rechnet h = Summe · tan α.
-  - ☐ Gar nicht. Man braucht in einem Dreieck immer zwei Seiten.
+  - ☐ Gar nicht. Man braucht in jedem rechtwinkligen Dreieck mindestens zwei Seiten. Hier ist in keinem Teildreieck eine Seite bekannt.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Viereck wird durch eine Diagonale in zwei Dreiecke geteilt. / Im ersten Dreieck schließen die Seiten 8 cm und 9 cm den Winkel 70° ein. / Im zweiten Dreieck schließen die Seiten 5 cm und 8 cm den Winkel 105° ein. / Berechne den Flächeninhalt des Vierecks. / Runde erst am Ende auf eine Stelle nach dem Komma. Lösung: **53,1 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 33,8 (sach-schritt-vergessen), 106,3 (halbieren-vergessen).
 - `06` AFB III · _Argumentieren_ · Mia berechnet zuerst h = 9 · sin 40° und rundet auf 6 cm. / Dann erhält Mia x = 6 : tan 60° ≈ 3,5 cm. / Beurteile.
   - ☑ Stimmt nicht. Richtig ist 3,3 cm.
@@ -631,7 +631,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche ein rechtwinkliges Dreieck im K
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat eine quadratische Grundfläche. / Berechne den Neigungswinkel α der Seitenfläche. / Runde auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 8 cm, 11 cm)_ Lösung: **70 °**. Typische Fehler: 20 (trig-kathete-vertauscht), 54 (halbieren-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne den Winkel α zwischen der Raumdiagonale und der Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 3 cm, 4 cm, 5 cm)_ Lösung: **45 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 59 (sach-schritt-vergessen).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Pyramide hat eine quadratische Grundfläche. / Berechne den Winkel α zwischen der Kante CS und der Grundfläche. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, 5 cm)_ Lösung: **35,3 °** (bis 0.1 ° daneben gilt als richtig). Typische Fehler: 45 (sach-schritt-vergessen), 54,7 (trig-kathete-vertauscht).
-- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Schnitt durch die Spitze eines Kegels. / Berechne den Winkel α zwischen Grundfläche und schräger Seite. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **73,3 °**. Typische Fehler: 16,7 (trig-kathete-vertauscht), 59 (halbieren-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt einen Schnitt durch die Spitze eines Kegels. / Berechne den Winkel α zwischen Grundfläche und schräger Seite. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **63,4 °**. Typische Fehler: 26,6 (trig-kathete-vertauscht), 45 (halbieren-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat die Grundkante a = 10 cm. / Der Neigungswinkel der Seitenfläche ist 62°. / Berechne die Höhe h und das Volumen V. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / V ≈ ▢ cm³ _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, h)_ Lösung: h = **9,4**, V = **313,5**
 - `06` AFB III · _Argumentieren_ · Paul rechnet für den Neigungswinkel der Seitenfläche: α = tan⁻¹(7 : 10) ≈ 35° / Beurteile. _(Bild: Pyramide mit viereckiger Grundfläche, Maße 10 cm, 7 cm)_
   - ☐ Stimmt nicht. / Richtig ist 35,5°.
@@ -650,7 +650,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zeichne das rechtwinklige Hilfsdreiec
 - `06` AFB III · _Argumentieren_ · Bei einer quadratischen Pyramide vergleicht man zwei Winkel mit der Grundfläche. / Beurteile: Die Seitenkante ist immer flacher geneigt als die Seitenfläche.
   - ☑ Stimmt. Beide Hilfsdreiecke haben die Höhe h. Die halbe Diagonale ist länger als die halbe Kante. Also ist der Tangens bei der Seitenkante kleiner.
   - ☐ Das hängt nur von der Grundkante ab.
-  - ☐ Stimmt nicht. Die Seitenkante ist länger, also ist sie steiler.
+  - ☐ Stimmt nicht. Die Seitenkante ist länger als die Seitenhöhe. Eine längere Strecke bei gleicher Höhe ist immer steiler, also ist die Kante steiler.
   - ☐ Stimmt nicht. Beide Winkel sind immer gleich groß.
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
@@ -688,8 +688,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche im Körper ein rechtwinkliges D
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Keil hat die Form eines Prismas. / Berechne die Länge s der schrägen Kante. / Rechne: s = 4 : sin 25° / Runde auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **9,5 cm**. Typische Fehler: 1,7 (trig-falsch-umgestellt), 4,4 (trig-kathete-vertauscht), 9,4 (runden-abschneiden).
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Das Prisma hat die Form eines Dachs. / Kreuze die Ankathete zum Winkel α im farbigen Dreieck an. _(Bild: koerper)_
   - ☑ Die Strecke von A bis M
-  - ☐ Die Kante von A bis C
-  - ☐ Die Strecke von M bis C
+  - ☐ Die schräge Kante von A zur Spitze
+  - ☐ Die Strecke von M bis zur Spitze
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -697,7 +697,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege den Körper in Teile. Suche d
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Das Dach hat zwei schräge Rechtecke als Dachflächen. / Berechne den Inhalt beider Dachflächen zusammen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **66,7 m²** (bis 0.1 m² daneben gilt als richtig). Typische Fehler: 33,4 (sach-frage-verfehlt), 54 (hoehe-schraege-seite), 133,5 (halbieren-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Keil ist ein Prisma mit einem rechtwinkligen Dreieck vorn. / Berechne die Höhe h und das Volumen V. / Runde erst am Ende auf eine Stelle nach dem Komma. / h ≈ ▢ cm / V ≈ ▢ cm³ _(Bild: koerper)_ Lösung: h = **4,3**, V = **85,1**
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die farbige Fläche geht schräg durch den Quader. / Berechne ihren Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 8 cm, 6 cm)_ Lösung: **59,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 48 (hoehe-schraege-seite), 38,8 (trig-falsch-umgestellt), 34,9 (trig-kathete-vertauscht).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Quader ist 8 cm lang und 6 cm tief. / Die farbige Fläche geht schräg durch den Quader. / Berechne ihren Flächeninhalt. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Quader im Schrägbild, Maße 8 cm)_ Lösung: **59,3 cm²** (bis 0.1 cm² daneben gilt als richtig). Typische Fehler: 48 (hoehe-schraege-seite), 38,8 (trig-falsch-umgestellt), 34,9 (trig-kathete-vertauscht).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Das Bild zeigt den Querschnitt eines Grabens. / Berechne das Stück x. / Runde auf eine Stelle nach dem Komma. _(Bild: figur)_ Lösung: **2,4 m**. Typische Fehler: 1,7 (trig-falsch-umgestellt), 3,1 (trig-kathete-vertauscht), 2,3 (runden-abschneiden).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Haus ist 9 m breit. / Die Wände sind 6 m hoch. / Das Dach ist um 42° geneigt. / Berechne die Höhe des ganzen Hauses. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: koerper)_ Lösung: **10,1 m** (bis 0.1 m daneben gilt als richtig). Typische Fehler: 4,1 (sach-schritt-vergessen), 14,1 (halbieren-vergessen).
 - `06` AFB III · _Argumentieren_ · Ein Dach ist 8 m breit und um 30° geneigt. / Ole rechnet für die Höhe: h = 8 · tan 30° ≈ 4,6 / Beurteile. _(Bild: koerper)_
@@ -804,7 +804,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze P(cos α | sin α), die Symmetr
 - `04` AFB III · _Argumentieren_ · Begründe: Für jeden Winkel α gilt sin²α + cos²α = 1. _(Bild: einheitskreis)_
   - ☐ Weil der Kreis den Umfang 1 hat.
   - ☐ Das gilt nur für α = 45°, sonst nicht.
-  - ☐ Weil sin α und cos α zusammen immer 1 ergeben.
+  - ☐ Am Einheitskreis gilt sin α + cos α = 1, weil P auf dem Kreis mit Radius 1 liegt. Quadriert man beide Seiten der Gleichung, bleibt das Ergebnis weiterhin genau 1.
   - ☑ P(cos α | sin α), der Ursprung und der Lotfußpunkt bilden ein rechtwinkliges Dreieck mit der Hypotenuse 1. Nach dem Satz des Pythagoras gilt sin²α + cos²α = 1².
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Punkt P liegt auf einem Kreis mit dem Radius 6 cm um den Ursprung. / Der Winkel zur x-Achse ist 150°. / Berechne die Koordinaten von P. / Runde auf zwei Stellen nach dem Komma. / x ≈ ▢ / y ≈ ▢ Lösung: x = **−5,2**, y = **3**
 - `06` AFB III · _Argumentieren_ · Ben rechnet: cos 215° = −cos 35° ≈ −0,82 / Beurteile.
@@ -873,7 +873,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Nutze die Symmetrie des Graphen: sin(
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Bestimme alle Winkel zwischen 0° und 360° mit sin x = −0,55. / Runde auf eine Stelle nach dem Komma. / x₁ ≈ ▢° / x₂ ≈ ▢° Lösung: a = **213,4**, b = **326,6**
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Höhe einer Gondel im Riesenrad ist h = 14 + 11 · sin α (in m). / Berechne die Höhe bei α = 330°. / Gib die Winkel zwischen 0° und 360° an, bei denen die Gondel 19,5 m hoch ist. / h = ▢ m / α₁ = ▢°, α₂ = ▢° _(Bild: sinuskurve)_ Lösung: h = **8,5**, a = **30**, b = **150**
 - `04` AFB III · _Argumentieren_ · Begründe, warum die Gleichung sin x = 1,2 keine Lösung hat. _(Bild: sinuskurve)_
-  - ☐ Sie hat eine Lösung, der Taschenrechner rechnet nur ungenau.
+  - ☐ Sie hat eine Lösung. Der Taschenrechner zeigt nur einen Fehler, weil er auf DEG steht. Auf RAD klappt es.
   - ☑ Am Einheitskreis ist sin x der y-Wert eines Punktes auf dem Kreis mit Radius 1. Er liegt immer zwischen −1 und 1.
   - ☐ Weil 1,2 keine ganze Zahl ist.
   - ☐ Weil der Sinus nur für Winkel bis 90° geht.
@@ -942,13 +942,872 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Plane den Lösungsweg: Skizze, rechtw
 - `04` AFB III · _Argumentieren_ · Begründe für einen spitzen Winkel α im rechtwinkligen Dreieck: tan α = sin α : cos α.
   - ☐ Weil sin α und cos α zusammen 1 ergeben.
   - ☑ sin α : cos α = (Gegenkathete : Hypotenuse) : (Ankathete : Hypotenuse). Die Hypotenuse kürzt sich, es bleibt Gegenkathete : Ankathete, also tan α.
-  - ☐ tan α ist sin α · cos α, das ist dasselbe.
+  - ☐ Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.
   - ☐ Das gilt nur für α = 45°.
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 6 m. / Berechne den Flächeninhalt und den Umfang des Beets. / Runde erst am Ende auf eine Stelle nach dem Komma. / A ≈ ▢ m² / u ≈ ▢ m Lösung: A = **93,5**, u = **36**
 - `06` AFB III · _Argumentieren_ · Ben behauptet: Eine Steigung von 50 % bedeutet einen Steigungswinkel von 45°. / Beurteile.
   - ☑ Stimmt nicht. Richtig ist 26,6°.
   - ☐ Stimmt.
   - ☐ Stimmt nicht. Richtig ist 63,4°.
+
+## 10.2.1-N1: Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.
+
+Grundlage, die F übt: Eine Potenz mit negativem Exponenten und kleiner Basis als Bruch mit 1 im Zähler schreiben und den Nenner ausrechnen
+
+Baut auf: 9.1.1-P1 (Ich kann Produkte aus gleichen Faktoren als Potenz schreiben und Potenzen berechnen.), 9.1.2-Z2 (Ich kann kleine Zahlen mit Zehnerpotenzen schreiben und Vorsätze wie Kilo, Milli und Mikro nutzen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein negativer Exponent heißt: 1 geteilt durch die Potenz. Die Zahl wird dadurch nicht negativ. Der Exponent 0 gibt immer 1. *Beispiel:* 2⁻³ = {1⁄2³} = 1⁄8. Im Nenner steht 2 · 2 · 2. *Lösungsschritt:* Schreibe zuerst den Bruch mit der Potenz im Nenner. Rechne dann den Nenner aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Von Zeile zu Zeile wird durch 5 geteilt. / 5³ = 125 / 5² = 25 / 5¹ = 5 / Ergänze: 5⁰ = ▢ Lösung: a = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Im Nenner steht 6 · 6. / Ergänze: 6⁻² = {1⁄6²} = 1⁄▢ Lösung: n = **36**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz mit negativem Exponenten. / Ergänze den Exponenten: {1⁄2⁵} = 2▢ Lösung: hoch = **−5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · 2⁻⁴ heißt: 1 geteilt durch 2 · 2 · 2 · 2. / Kreuze den Wert von 2⁻⁴ an.
+  - ☑ 1⁄16
+  - ☐ −16
+  - ☐ 16
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Im Nenner steht 10. / Ergänze: 10⁻¹ = 1⁄▢ / Schreibe als Dezimalzahl: 10⁻¹ = ▢ Lösung: n = **10**, a = **0,1**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Potenz ihren Wert zu. Lösung: 5⁻¹ → 1⁄5, 5⁻² → 1⁄25, 5⁰ → 1, 5² → 25
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein negativer Exponent heißt Kehrwert: 1 geteilt durch die Potenz mit positivem Exponenten. Das gilt auch für Variablen. Jede Zahl außer 0 hoch 0 ist 1. *Beispiel:* 4⁻² = {1⁄4²} = 1⁄16. *Lösungsschritt:* Schreibe die Potenz als Bruch mit 1 im Zähler. Der Exponent im Nenner ist dann positiv.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: 3⁻² = ▢⁄▢ Lösung: z = **1**, n = **9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz mit negativem Exponenten. / Ergänze den Exponenten: {1⁄a⁹} = a▢ Lösung: hoch = **−9**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von (−2)⁻² an.
+  - ☑ 1⁄4
+  - ☐ −1⁄4
+  - ☐ 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ 7⁰ = 0
+  - ☑ 7¹ = 7
+  - ☐ 9⁻¹ = −9
+  - ☑ 7⁰ = 1
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz mit negativem Exponenten. / Ergänze den Exponenten: 1⁄128 = 2▢ Lösung: hoch = **−7**
+- `06` AFB III · _Argumentieren_ · Noah rechnet: 2⁻⁴ = −8. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist −16.
+  - ☑ Stimmt nicht. / Richtig ist 1⁄16.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Kehrwert eines Bruchs entsteht durch Vertauschen von Zähler und Nenner: (2⁄3)⁻¹ = 3⁄2. Eine Vorzahl ohne Exponenten bleibt, wo sie ist. *Lösungsschritt:* Bilde zuerst den Kehrwert der Basis. Rechne dann mit dem positiven Exponenten weiter.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: (2⁄3)⁻³ = ▢⁄▢ Lösung: z = **27**, n = **8**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Bruch. / {7⁄x⁶} _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **7x⁻⁶**. Typische Fehler: 7x⁶ (pot-kehrwert-vergessen), (7x)⁻⁶ (pot-vorzahl-nicht-potenziert), x⁻⁶ (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne 0,1⁻⁴. Lösung: **10000**. Typische Fehler: −10000 (pot-negativ-vorzeichen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze den Term ohne negativen Exponenten an. / 5p⁻⁴q³
+  - ☐ −5p⁴q³
+  - ☐ {q³⁄5p⁴}
+  - ☐ {5p⁴⁄q³}
+  - ☑ {5q³⁄p⁴}
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / 2⁻² + 2⁻¹ = ▢⁄▢ Lösung: z = **3**, n = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (−3)⁻² = 1⁄9
+  - ☐ 10⁻² = 0,02
+  - ☐ 4⁻² = −16
+  - ☐ 5⁻¹ = −5
+  - ☑ 0,1⁻² = 100
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein negativer Exponent wechselt die Seite des Bruchstrichs: Was oben mit negativem Exponenten steht, steht unten mit positivem, und umgekehrt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für Zahlen, die nicht 0 sind. / Kreuze den Term an, der zu {a⁻²⁄b⁻⁵} gleichwertig ist.
+  - ☐ {a²⁄b⁵}
+  - ☑ {b⁵⁄a²}
+  - ☐ {b²⁄a⁵}
+  - ☐ a²b⁵
+  - ☐ −{a²⁄b⁵}
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (2⁻¹ + 8⁻¹)⁻¹. Lösung: **1,6**. Typische Fehler: 10 (pot-summe), −10 (pot-negativ-vorzeichen).
+- `03` AFB II · _Argumentieren_ · Die Variable a steht für eine positive Zahl. / Kreuze alle Aussagen an, die für jede solche Zahl stimmen.
+  - ☑ a⁻¹ = {1⁄a}
+  - ☐ a⁻¹ < a
+  - ☑ (a⁻¹)⁻¹ = a
+  - ☑ a⁰ = 1
+  - ☑ a⁻² = {1⁄a²}
+- `04` AFB III · _Argumentieren_ · Lena sagt: „Eine Potenz mit negativem Exponenten ist immer eine negative Zahl.“ / Beurteile die Aussage.
+  - ☐ Das stimmt. Zum Beispiel ist 4⁻¹ = −4.
+  - ☐ Das stimmt. Zum Beispiel ist 4⁻² = −16.
+  - ☑ Das stimmt nicht. Ein Gegenbeispiel ist 4⁻¹ = 1⁄4.
+  - ☐ Das stimmt nicht. Ein Gegenbeispiel ist 4⁻¹ = 4.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze die Potenz an, die zu {1⁄4ⁿ} gleichwertig ist.
+  - ☐ 2ⁿ⁻²
+  - ☐ −2²ⁿ
+  - ☐ 4⁻²ⁿ
+  - ☐ 2²ⁿ
+  - ☑ 2⁻²ⁿ
+- `06` AFB III · _Probleme lösen_ · Vergleiche (1⁄3)⁻¹, 3⁻³, (−3)⁻¹, 4⁻². / Kreuze die größte Zahl an.
+  - ☐ 3⁻³
+  - ☐ (−3)⁻¹
+  - ☑ (1⁄3)⁻¹
+  - ☐ 4⁻²
+
+## 10.2.1-N2: Ich kann Potenzen mit ganzem Exponenten vergleichen und ordnen und dabei auf Vorzeichen, Klammern und Brüche als Basis achten.
+
+Grundlage, die F übt: Eine Potenz mit negativer Basis als Malaufgabe ausschreiben und auf die Klammer achten
+
+Baut auf: 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.), 9.1.1-P2 (Ich kann Potenzen vergleichen und dabei auf Vorzeichen und Klammern achten.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Klammer gehört das Minus zur Basis: (−3)² = 9. Ohne Klammer gehört der Exponent nur zur Zahl: −3² = −9. Bei einem Bruch potenzierst du Zähler und Nenner. *Beispiel:* (−2)² = (−2) · (−2) = 4. *Lösungsschritt:* Schreibe die Potenz als Malaufgabe aus. Achte darauf, ob das Minus in der Klammer steht.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 10⁻¹ = 1⁄10 und 10⁻³ = 1⁄1000. / Vergleiche 10⁻¹ und 10⁻³. / Kreuze die richtige Aussage an.
+  - ☐ 10⁻¹ = 10⁻³
+  - ☐ 10⁻¹ < 10⁻³
+  - ☑ 10⁻¹ > 10⁻³
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: (−4)³ = (−4) · (−4) · (−4) = ▢ Lösung: a = **−64**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Hier steht keine Klammer. / Ergänze: −5² = −(5 · 5) = ▢ Lösung: a = **−25**
+- `04` AFB I · _Probleme lösen_ · 10⁻¹ = 0,1 und 10⁻² = 0,01 und 10⁻³ = 0,001. / Kreuze die größte Zahl an.
+  - ☑ 10⁻¹
+  - ☐ 10⁻³
+  - ☐ 10⁻²
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze: (3⁄4)² = 3⁄4 · 3⁄4 = ▢⁄▢ Lösung: z = **9**, n = **16**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Potenz ihren Wert zu. Lösung: (−4)² → 16, −4² → −16, 4⁻² → 1⁄16
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei gleicher Basis größer als 1 gilt: Je kleiner der Exponent, desto kleiner die Potenz. Eine negative Basis mit geradem Exponenten wird positiv, mit ungeradem negativ. *Beispiel:* 2⁻³ < 2⁻¹, denn 1⁄8 < 1⁄2. *Lösungsschritt:* Rechne jede Potenz einzeln aus. Vergleiche dann die Werte.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vergleiche 10⁻⁵ und 10⁻³. / Kreuze die richtige Aussage an.
+  - ☑ 10⁻⁵ < 10⁻³
+  - ☐ 10⁻⁵ = 10⁻³
+  - ☐ 10⁻⁵ > 10⁻³
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−2)². Lösung: **4**. Typische Fehler: −4 (potenz-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Der Kehrwert von 1⁄4 ist 4. / Ergänze: (1⁄4)⁻³ = 4³ = ▢ Lösung: a = **64**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne 10⁻³, 10⁰, 10⁻¹ der Größe nach. / Kreuze die richtige Reihenfolge an.
+  - ☐ 10⁻¹ < 10⁻³ < 10⁰
+  - ☑ 10⁻³ < 10⁻¹ < 10⁰
+  - ☐ 10⁰ < 10⁻¹ < 10⁻³
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ 4⁻² = −16
+  - ☐ −4² = 16
+  - ☑ (−4)³ = −64
+  - ☑ (−4)² = 16
+- `06` AFB III · _Argumentieren_ · Emre rechnet: (1⁄2)⁻² = 1⁄4. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 4.
+  - ☐ Stimmt nicht. / Richtig ist −4.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Bestimme zuerst das Vorzeichen: gerader Exponent positiv, ungerader Exponent behält das Minus der Basis. Ein negativer Exponent dreht den Bruch um, das Vorzeichen bleibt. *Lösungsschritt:* Bilde den Kehrwert der Basis und rechne mit dem positiven Exponenten. Setze am Ende das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−0,2)⁻². Lösung: **25**. Typische Fehler: −25 (potenz-vorzeichen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von (−3⁄2)⁻³ an.
+  - ☐ 8⁄27
+  - ☑ −8⁄27
+  - ☐ −27⁄8
+  - ☐ 27⁄8
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne −2², (1⁄2)⁻², (−2)⁻¹, 2⁻² der Größe nach. / Kreuze die richtige Reihenfolge an.
+  - ☑ −2² < (−2)⁻¹ < 2⁻² < (1⁄2)⁻²
+  - ☐ (1⁄2)⁻² < 2⁻² < (−2)⁻¹ < −2²
+  - ☐ −2² < (−2)⁻¹ < (1⁄2)⁻² < 2⁻²
+  - ☐ (−2)⁻¹ < −2² < 2⁻² < (1⁄2)⁻²
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: (2⁄5)▢ = 25⁄4 Lösung: hoch = **−2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne 12 · 2⁻² + (−4)² − 3⁰. Lösung: **18**. Typische Fehler: 19 (pot-null), −14 (potenz-vorzeichen), 16 (pot-null).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ (−1)⁻⁵ = −1
+  - ☐ −2⁻² = 1⁄4
+  - ☑ (1⁄10)⁻³ = 1000
+  - ☐ (−2)⁻² < 0
+  - ☑ −(−3)⁻² < 0
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Trenne Vorzeichen und Betrag: Ein gerader Exponent macht jede Basis außer 0 positiv, ein ungerader behält das Vorzeichen. Der negative Exponent bildet nur den Kehrwert.
+
+- `01` AFB I · _Argumentieren_ · Die Variable a steht für eine positive Zahl. / Kreuze alle Aussagen an, die für jede solche Zahl stimmen.
+  - ☑ (−a)³ = −a³
+  - ☐ a⁻¹ > a⁻²
+  - ☑ −a⁻² < 0
+  - ☐ (−a)⁻² < 0
+  - ☑ (−a)² = a²
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (−1)⁻⁹ + (−1)⁻⁶ + (−1)⁻¹. Lösung: **−1**. Typische Fehler: 1 (potenz-vorzeichen), −3 (potenz-vorzeichen), 3 (potenz-vorzeichen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Variable x steht für eine positive Zahl. / Kreuze den Term an, der zu (−x)⁻⁴ gleichwertig ist.
+  - ☐ −{1⁄x⁴}
+  - ☐ −x⁴
+  - ☑ {1⁄x⁴}
+  - ☐ x⁴
+- `04` AFB III · _Argumentieren_ · Paul sagt: „(−5)ⁿ ist für jede natürliche Zahl n positiv.“ / Beurteile die Aussage.
+  - ☐ Das stimmt. Zum Beispiel ist (−5)² = 25.
+  - ☐ Das stimmt. Minus mal Minus ist immer Plus.
+  - ☑ Das stimmt nicht. Für ungerade n ist die Potenz negativ, zum Beispiel (−5)³ = −125.
+  - ☐ Das stimmt nicht. Die Potenz ist immer negativ, zum Beispiel (−5)² = −25.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Setze x = −4 ein. / x² = ▢ / x³ = ▢ / −x² = ▢ / x⁻² = 1⁄▢ Lösung: a = **16**, b = **−64**, c = **−16**, d = **16**
+- `06` AFB III · _Probleme lösen_ · Vergleiche (−1⁄2)⁻³, −2⁻³, (−2)⁻², −(1⁄2)⁻². / Kreuze die größte Zahl an.
+  - ☐ −(1⁄2)⁻²
+  - ☐ −2⁻³
+  - ☑ (−2)⁻²
+  - ☐ (−1⁄2)⁻³
+
+## 10.2.2-B1: Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.
+
+Grundlage, die F übt: Zwei Potenzen mit gleicher Basis ausschreiben, die Faktoren zählen und den Exponenten eintragen
+
+Baut auf: 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Basis: Beim Malnehmen zählst du die Faktoren zusammen. Du addierst die Exponenten. Beim Teilen ziehst du die Exponenten ab. *Beispiel:* 2² · 2³ = (2 · 2) · (2 · 2 · 2) = 2⁵. Das sind 5 Faktoren. *Lösungsschritt:* Schreibe beide Potenzen als Malaufgabe aus. Zähle dann alle Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zähle die Faktoren. / Ergänze: 5³ · 5³ = (5 · 5 · 5) · (5 · 5 · 5) = 5▢ Lösung: hoch = **6**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Basis bleibt. / Die Exponenten werden addiert. / Ergänze: 4² · 4⁵ = 4²⁺⁵ = 4▢ Lösung: hoch = **7**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Kürze gleiche Faktoren. / Ergänze: 5⁴ : 5² = {5 · 5 · 5 · 5⁄5 · 5} = 5▢ Lösung: hoch = **2**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 2² · 2⁵ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 4⁷
+  - ☐ 2¹⁰
+  - ☑ 2⁷
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Addiere zuerst die Exponenten. / Rechne dann die Potenz aus. / Ergänze: 10² · 10³ = 10▢ = ▢ Lösung: hoch = **5**, a = **100000**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Basis bleibt. / Die Exponenten werden subtrahiert. / Ergänze: 5³ : 5⁵ = 5³⁻⁵ = 5▢ Lösung: hoch = **−2**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Basis: Beim Multiplizieren werden die Exponenten addiert, beim Dividieren subtrahiert. Die Basis bleibt. Das gilt auch für negative Exponenten. *Beispiel:* a⁵ · a⁻² = a³, denn 5 + (−2) = 3. *Lösungsschritt:* Schreibe die Rechnung mit den Exponenten auf: plus beim Malnehmen, minus beim Teilen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: y⁹ · y⁻² = y▢ Lösung: hoch = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: a⁷ : a⁵ = a▢ Lösung: hoch = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Minus mal Minus: Aus „− (−5)“ wird „+ 5“. / Ergänze den Exponenten: a⁻⁴ : a⁻³ = a▢ Lösung: hoch = **−1**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 3⁻⁵ · 3⁶ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 3⁻³⁰
+  - ☐ 3¹¹
+  - ☑ 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: a▢ · a⁶ = a¹¹ Lösung: hoch = **5**
+- `06` AFB III · _Argumentieren_ · Elif rechnet: 2² · 2⁴ = 2⁸. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 4⁸.
+  - ☑ Stimmt nicht. / Richtig ist 2⁶.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Vorzahlen und Potenzen getrennt: Vorzahl mal Vorzahl, und für jede Basis die Exponenten addieren oder subtrahieren. *Lösungsschritt:* Sortiere zuerst: Zahlen zu Zahlen, gleiche Basen zueinander. Fasse dann jede Basis einzeln zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache 3p⁴ · 6p³. _(Term eintippen, Tasten p; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **18p⁷**. Typische Fehler: 18p¹² (pot-exponenten-multipliziert), 9p⁷ (pot-summe).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache 6b⁷ : 3b³. _(Term eintippen, Tasten b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2b⁴**. Typische Fehler: 2b¹⁰ (pot-exponenten-dividiert), 3b⁴ (pot-summe).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache a⁴b⁴ · a⁻²b⁵. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a²b⁹**. Typische Fehler: a⁻⁸b²⁰ (pot-exponenten-multipliziert), a⁶b⁹ (pot-kehrwert-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Vereinfache. / {a⁵b²⁄a³b⁵} _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a²b⁻³**. Typische Fehler: a²b³ (pot-kehrwert-vergessen), a⁸b⁷ (pot-exponenten-dividiert).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Denke daran: 3 = 3¹. / Ergänze: 3⁵ · 3⁻² · 3 = 3▢ = ▢ Lösung: hoch = **4**, a = **81**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Variable x steht für eine Zahl, die nicht 0 ist. / Kreuze alle richtigen Aussagen an.
+  - ☐ x³ · x⁴ = x¹²
+  - ☐ x⁴ : x⁻¹ = x³
+  - ☑ x³ · x⁴ = x⁷
+  - ☑ x⁵ : x⁵ = 1
+  - ☑ x · x = x²
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Regeln gelten auch, wenn im Exponenten eine Variable steht: Exponenten addieren beim Multiplizieren, subtrahieren beim Dividieren. Fasse die Exponenten wie Terme zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze die Potenz an, die zu 5⁵ⁿ · 5ⁿ gleichwertig ist.
+  - ☐ 25⁶ⁿ
+  - ☐ 5⁴ⁿ
+  - ☑ 5⁶ⁿ
+  - ☐ 5⁵ⁿ⁺¹
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze den Term an, der zu xⁿ⁺⁴ : xⁿ gleichwertig ist.
+  - ☐ xⁿ
+  - ☑ x⁴
+  - ☐ xⁿ⁺⁴
+  - ☐ x²ⁿ⁺⁴
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache. / {10x⁷y⁻³⁄15x³y³} _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁄3x⁴y⁻⁶**. Typische Fehler: 2⁄3x⁴y⁰ (pot-exponenten-dividiert), 2⁄3x⁴y⁶ (pot-kehrwert-vergessen), 3⁄2x⁴y⁻⁶ (potenz-vertauscht).
+- `04` AFB III · _Argumentieren_ · Emre rechnet: (−2)⁻⁴ · (−2)⁻⁴ = {1⁄2¹⁶}. / Kreuze an, was falsch ist und wie es richtig heißt.
+  - ☐ Die Exponenten wurden multipliziert statt subtrahiert. Richtig ist (−2)⁰.
+  - ☑ Die Exponenten wurden multipliziert statt addiert. Richtig ist (−2)⁻⁸.
+  - ☐ Die Rechnung stimmt.
+  - ☐ Die Basen wurden nicht multipliziert. Richtig ist 4⁻⁸.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / {3⁹ · 3⁻³⁄3²} Lösung: **81**. Typische Fehler: 6561 (pot-exponenten-dividiert), 12 (potenz-mal-exponent).
+- `06` AFB III · _Probleme lösen_ · Bestimme den Exponenten. / 3▢ · 3² : 3⁻² = 3⁷ Lösung: hoch = **3**
+
+## 10.2.2-B2: Ich kann Potenzen potenzieren und die Regeln für Potenzen mit gleicher Basis verbinden.
+
+Grundlage, die F übt: Eine Potenz einer Potenz ausschreiben, die Faktoren zählen und den Exponenten eintragen
+
+Baut auf: 10.2.2-B1 (Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Potenz hoch einen Exponenten: Du nimmst die Exponenten mal. (5²)³ heißt 5² · 5² · 5². *Beispiel:* (2²)³ = 2² · 2² · 2² = 2⁶. Das sind 3 mal 2 Faktoren. *Lösungsschritt:* Schreibe die Klammer so oft hin, wie der äußere Exponent sagt. Zähle dann alle Faktoren.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Zähle die Faktoren. / Ergänze: (10⁴)³ = 10⁴ · 10⁴ · 10⁴ = 10▢ Lösung: hoch = **12**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne mit den Exponenten: 3 · 5. / Ergänze: (2³)⁵ = 2▢ Lösung: hoch = **15**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe (2⁴)⁴ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 2⁸
+  - ☐ 2²⁵⁶
+  - ☑ 2¹⁶
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere zuerst die Exponenten. / Rechne dann die Potenz aus. / Ergänze: (2²)³ = 2▢ = ▢ Lösung: hoch = **6**, a = **64**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Term die Potenz zu. Lösung: (2²)² → 2⁴, 2² · 2³ → 2⁵, (2³)² → 2⁶
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden multipliziert. / Ergänze den Exponenten: (3▢)² = 3⁶ Lösung: hoch = **3**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Beim Potenzieren einer Potenz werden die Exponenten multipliziert. Achte bei negativen Exponenten auf das Vorzeichen des Produkts. *Beispiel:* (a⁴)³ = a¹², denn 4 · 3 = 12. *Lösungsschritt:* Multipliziere die beiden Exponenten. Bestimme zuerst das Vorzeichen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: (y⁵)⁵ = y▢ Lösung: hoch = **25**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze den Exponenten: (p⁻⁶)³ = p▢ Lösung: hoch = **−18**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Minus mal Minus ergibt Plus. / Ergänze den Exponenten: (y⁻⁵)⁻² = y▢ Lösung: hoch = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe (10⁻²)² als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☑ 10⁻⁴
+  - ☐ 10⁰
+  - ☐ 10⁴
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne zuerst die Klammer. / Ergänze: (y²)² · y⁴ = y▢ · y⁴ = y▢ Lösung: hoch1 = **4**, hoch2 = **8**
+- `06` AFB III · _Argumentieren_ · Mia rechnet: (3³)⁴ = 3⁷. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 3¹².
+  - ☐ Stimmt nicht. / Richtig ist 3⁸¹.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Exponent hinter der Klammer gilt für jeden Faktor in der Klammer, auch für die Vorzahl: (3x²)³ = 3³ · x⁶ = 27x⁶. *Lösungsschritt:* Potenziere zuerst die Vorzahl. Multipliziere dann für jede Variable die Exponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer: (2x⁴)⁴ _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **16x¹⁶**. Typische Fehler: 2x¹⁶ (pot-vorzahl-nicht-potenziert), 8x¹⁶ (potenz-mal-exponent), 16x⁸ (pot-exponenten-addiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer: (2x³y)³ _(Term eintippen, Tasten x y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8x⁹y³**. Typische Fehler: 2x⁹y³ (pot-vorzahl-nicht-potenziert), 6x⁹y³ (potenz-mal-exponent), 8x⁹y (pot-vorzahl-nicht-potenziert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache (x⁻²)³ · x⁹. _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x³**. Typische Fehler: x¹⁰ (pot-exponenten-addiert), x⁻⁵⁴ (pot-exponenten-multipliziert), x¹⁵ (pot-kehrwert-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer: (a³b⁻³)⁻³ _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a⁻⁹b⁹**. Typische Fehler: a⁰b⁻⁶ (pot-exponenten-addiert), a⁻⁹b⁻⁹ (pot-kehrwert-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache (2x²y)³ · (xy²)² Schritt für Schritt. / Schreibe zu jedem Schritt die Regel dazu. / Setze dann x = 1 und y = 2 ein. / Kontrollwert: ▢ Lösung: a = **1024**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Die Variable x steht für eine Zahl, die nicht 0 ist. / Kreuze alle richtigen Aussagen an.
+  - ☑ (3x)² = 9x²
+  - ☐ (x²)³ = x⁵
+  - ☐ (x⁻²)² = x⁰
+  - ☑ (x²)³ = x⁶
+  - ☑ (x³)² = (x²)³
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Arbeite von innen nach außen: erst Klammern potenzieren, dann gleiche Basen zusammenfassen. Ein Exponent mit Variable wird wie ein Term behandelt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze die Potenz an, die zu (3ⁿ)⁴ · 3ⁿ gleichwertig ist.
+  - ☑ 3⁵ⁿ
+  - ☐ 3²ⁿ⁺⁴
+  - ☐ 3⁴ⁿ
+  - ☐ 9⁵ⁿ
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache. / {(3b²)²⁄9b⁻¹} _(Term eintippen, Tasten b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **b⁵**. Typische Fehler: b³ (pot-kehrwert-vergessen), 1⁄3b⁵ (pot-vorzahl-nicht-potenziert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache (u⁴v⁻¹)² · (u⁻²v)³. _(Term eintippen, Tasten u v; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **u²v**. Typische Fehler: u⁷v⁵ (pot-exponenten-addiert), u⁻⁴⁸v⁻⁶ (pot-exponenten-multipliziert).
+- `04` AFB III · _Argumentieren_ · Begründe, warum (a²)³ = (a³)² gilt. / Kreuze die richtige Begründung an.
+  - ☐ Das gilt nicht. (a²)³ = a⁸ und (a³)² = a⁹.
+  - ☐ Beide Terme sind a⁵, denn 2 + 3 = 3 + 2.
+  - ☐ Das gilt nur für a = 1.
+  - ☑ Beide Terme sind a⁶, denn 2 · 3 = 3 · 2.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache den Bruch Schritt für Schritt zu einer Potenz. / {(3³)⁴ · 3⁻⁵⁄(3²)³} / Kontrollwert: 3▢ = ▢ Lösung: hoch = **1**, a = **3**
+- `06` AFB III · _Probleme lösen_ · Bestimme den Exponenten. / (b▢)² · b = b⁻¹ Lösung: hoch = **−1**
+
+## 10.2.3-H1: Ich kann Potenzen mit gleichem Exponenten multiplizieren und dividieren.
+
+Grundlage, die F übt: Zwei Potenzen mit gleichem Exponenten ausschreiben, paarweise malnehmen und die neue Basis eintragen
+
+Baut auf: 10.2.2-B1 (Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleicher Exponent: Du nimmst die Basen mal und lässt den Exponenten stehen. Beim Teilen teilst du die Basen. *Beispiel:* 2² · 5² = (2 · 5) · (2 · 5) = 10². *Lösungsschritt:* Bilde Paare aus je einem Faktor der ersten und der zweiten Potenz. Rechne ein Paar aus.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Bilde Paare. / Ergänze: 5² · 4² = (5 · 4) · (5 · 4) = ▢² Lösung: b = **20**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Der Exponent bleibt. / Ergänze: 5² · 4² = (5 · 4)² = ▢² = ▢ Lösung: b = **20**, a = **400**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Der Exponent bleibt. / Ergänze: 9³ : 3³ = (9 : 3)³ = ▢³ Lösung: b = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 4⁴ · 5⁴ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 9⁴
+  - ☐ 20⁸
+  - ☑ 20⁴
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Rechne geschickt. / Ergänze: 5³ · 2³ = ▢³ = ▢ _(Bild: Stellenwerttafel, Spalten T H Z E: 1 0 0 0)_ Lösung: b = **10**, a = **1000**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Teile zuerst die Basen. / Ergänze: 8³ : 4³ = ▢³ = ▢ Lösung: b = **2**, a = **8**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleicher Exponent: Die Basen werden multipliziert oder dividiert, der Exponent bleibt. Rückwärts gilt: Ein Exponent hinter der Klammer gehört zu jedem Faktor. *Beispiel:* 2³ · 5³ = 10³. *Lösungsschritt:* Prüfe zuerst, ob die Exponenten gleich sind. Rechne dann nur mit den Basen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Der Exponent gehört zu jedem Faktor in der Klammer. / Ergänze: (10b)² = 10² · b² = ▢b² Lösung: a = **100**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ergänze: 15⁶ : 3⁶ = ▢▢ Lösung: b = **5**, hoch = **6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Regel gilt auch für negative Exponenten. / Ergänze: 2⁻³ · 5⁻³ = ▢▢ Lösung: b = **10**, hoch = **−3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe a⁷ · b⁷ mit einer Klammer. / Kreuze den richtigen Term an.
+  - ☐ (a + b)⁷
+  - ☐ (ab)¹⁴
+  - ☑ (ab)⁷
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Teile zuerst die Basen. / Berechne 18² : 6². Lösung: **9**. Typische Fehler: 3 (sach-schritt-vergessen), 6 (potenz-mal-exponent), 144 (pot-summe).
+- `06` AFB III · _Argumentieren_ · Ben rechnet: 2⁴ · 3⁴ = 6⁸. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 5⁴.
+  - ☐ Stimmt nicht. / Richtig ist 6¹⁶.
+  - ☑ Stimmt nicht. / Richtig ist 6⁴.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Ein Exponent hinter der Klammer gilt für Zähler und Nenner und für jeden Faktor. Passen die Basen gut zusammen, rechne erst die Basen und dann die Potenz. *Lösungsschritt:* Suche Basen, deren Produkt oder Quotient eine einfache Zahl ist, zum Beispiel 10 oder 1.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer: (4p)³ _(Term eintippen, Tasten p; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **64p³**. Typische Fehler: 4p³ (pot-vorzahl-nicht-potenziert), 12p³ (potenz-mal-exponent).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe ohne Klammer. / ({b⁄3})² _(Term eintippen, Tasten b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄9b²**. Typische Fehler: 1⁄3b² (pot-vorzahl-nicht-potenziert), 1⁄6b² (potenz-mal-exponent).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne geschickt. / Berechne 0,25⁷ · 4⁷. Lösung: **1**. Typische Fehler: 10 (potenz-nullen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Zerlege die Basis in zwei Faktoren. / Ergänze: 14⁴ = 2⁴ · ▢▢ Lösung: b = **7**, hoch = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / 0,1⁻² · 20⁻² = ▢⁄▢ Lösung: z = **1**, n = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für Zahlen, die nicht 0 sind. / Kreuze alle richtigen Aussagen an.
+  - ☐ a² · b³ = (ab)⁵
+  - ☑ {a⁴⁄b⁴} = ({a⁄b})⁴
+  - ☑ (ab)⁻² = a⁻²b⁻²
+  - ☑ a³ · b³ = (ab)³
+  - ☐ (2a)³ = 2a³
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Gesetz für gleiche Exponenten gilt auch mit Variablen im Exponenten und in beide Richtungen. Fasse zuerst Basen mit gleichem Exponenten zusammen und kürze dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze die Potenz an, die zu 2ⁿ · 7ⁿ gleichwertig ist.
+  - ☐ 9ⁿ
+  - ☐ 14²ⁿ
+  - ☑ 14ⁿ
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache (5p)³ · (4p)³ : (20p)². _(Term eintippen, Tasten p; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **20p⁴**. Typische Fehler: 20p⁷ (pot-exponenten-dividiert), 20p (pot-exponent-auch), p⁴ (pot-vorzahl-nicht-potenziert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne geschickt. / Berechne 0,25³ · 4³ + 2⁻³ · 6³. Lösung: **28**. Typische Fehler: 29 (pot-null), 27 (pot-null).
+- `04` AFB III · _Argumentieren_ · Emre sagt: „2³ · 3⁴ = 6⁷.“ / Beurteile die Aussage.
+  - ☐ Das stimmt nicht. Richtig ist 6¹².
+  - ☐ Das stimmt. Die Basen werden multipliziert und die Exponenten addiert.
+  - ☑ Das stimmt nicht. Weder die Basis noch der Exponent ist gleich. Richtig ist 8 · 81 = 648.
+  - ☐ Das stimmt nicht. Richtig ist 5⁷.
+- `05` AFB II · _Probleme lösen_ · Bestimme die Basis. / ▢⁴ · 2⁴ = 1296 Lösung: b = **3**
+- `06` AFB III · _Argumentieren_ · Die Variable n steht für eine natürliche Zahl. / Kreuze alle Aussagen an, die für jede solche Zahl stimmen.
+  - ☐ 2ⁿ · 3ⁿ = 6²ⁿ
+  - ☐ 6ⁿ : 2ⁿ = 3
+  - ☐ 2ⁿ + 3ⁿ = 5ⁿ
+  - ☑ 2ⁿ · 3ⁿ = 6ⁿ
+  - ☑ 10ⁿ : 5ⁿ = 2ⁿ
+
+## 10.2.3-H2: Ich kann die Potenzgesetze rückwärts nutzen, geschickt rechnen und die passende Regel wählen.
+
+Grundlage, die F übt: Mit 2 · 5 = 10 ein Produkt aus Potenzen geschickt zu einer Zehnerpotenz zusammenfassen
+
+Baut auf: 10.2.3-H1 (Ich kann Potenzen mit gleichem Exponenten multiplizieren und dividieren.), 10.2.2-B2 (Ich kann Potenzen potenzieren und die Regeln für Potenzen mit gleicher Basis verbinden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst: Ist die Basis gleich oder der Exponent? Gleiche Basis: Exponenten addieren. Gleicher Exponent: Basen malnehmen. 2 · 5 = 10 macht das Rechnen leicht. *Beispiel:* 2³ · 5³ = 10³ = 1000. *Lösungsschritt:* Unterstreiche, was gleich ist: die Basis oder der Exponent.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Rechne geschickt: 2 · 5 = 10. / Ergänze: 2⁶ · 5⁶ = 10⁶ = ▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 1 0 0 0 0 0 0)_ Lösung: a = **1000000**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze an, was bei 4² · 4³ gleich ist.
+  - ☐ der Exponent
+  - ☑ die Basis
+  - ☐ nichts
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · 12 = 3 · 4 / Ergänze: 12² = 3² · ▢² Lösung: b = **4**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 4³ · 4⁴ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 16⁷
+  - ☑ 4⁷
+  - ☐ 4¹²
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Rechne geschickt. / Berechne 50² · 2². _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 1 0 0 0 0)_ Lösung: **10000**. Typische Fehler: 200 (potenz-mal-exponent), 100000 (potenz-nullen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Term die Potenz zu. Lösung: 3³ · 3² → 3⁵, 3³ · 2³ → 6³, (3³)² → 3⁶
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Potenzgesetze gelten in beide Richtungen. Sie gelten nur für Mal und Geteilt, und nur bei gleicher Basis oder gleichem Exponenten. *Beispiel:* x⁶ = x² · x⁴, denn 2 + 4 = 6. *Lösungsschritt:* Frage dich: Welche Rechnung mit den Exponenten ergibt den Exponenten auf der anderen Seite?
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze die passende Regel für u³ · v³ an.
+  - ☑ Basen multiplizieren und den Exponenten behalten
+  - ☐ Exponenten addieren und die Basis behalten
+  - ☐ Exponenten multiplizieren und die Basis behalten
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt. / Berechne 0,25² · 8². Lösung: **4**. Typische Fehler: 40 (potenz-nullen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Produkt von zwei Potenzen mit gleicher Basis. / Ergänze den Exponenten: x⁸ = x⁵ · x▢ Lösung: hoch = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz einer Potenz. / Ergänze den Exponenten: a¹⁰ = (a⁵)▢ Lösung: hoch = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den Term an, zu dem kein Potenzgesetz passt.
+  - ☑ 2³ · 5⁵
+  - ☐ 2³ · 5³
+  - ☐ 2³ · 2⁵
+- `06` AFB III · _Argumentieren_ · Ida rechnet: 2⁴ + 2⁴ = 2⁸. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. / Richtig ist 16.
+  - ☐ Stimmt nicht. / Richtig ist 2¹⁶.
+  - ☑ Stimmt nicht. / Richtig ist 32.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe Zahlen als Potenzen derselben Basis: 4 = 2², 8 = 2³, 9 = 3², 27 = 3³. Dann passen die Gesetze für gleiche Basen. Bei Plus hilft Ausklammern: 2³ + 2³ = 2 · 2³. *Lösungsschritt:* Suche die gemeinsame Basis und schreibe jede Zahl als Potenz dieser Basis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Rechne geschickt. / Berechne 2⁵ · 5⁵ : 10⁴. Lösung: **10**. Typische Fehler: 1000000000 (pot-exponenten-dividiert).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als eine Potenz mit der Basis 2: 32 · 2³ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **2⁸**. Typische Fehler: 64³ (pot-basen-multipliziert), 2¹⁵ (pot-exponenten-multipliziert), 2⁴ (sach-schritt-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als eine Potenz mit der Basis 10: 100⁻³ _(Term eintippen, Tasten ; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **10⁻⁶**. Typische Fehler: 10⁻¹ (pot-exponenten-addiert), 10⁻³ (sach-schritt-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Schreibe 4⁵ als Potenz mit der Basis 2. / Berechne dann 4⁵ : 2⁸. / Kontrollwert: ▢ Lösung: a = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Hier stehen 5 gleiche Summanden. / Ergänze: 5⁵ + 5⁵ + 5⁵ + 5⁵ + 5⁵ = 5 · 5⁵ = 5▢ Lösung: hoch = **6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 2⁵ · 5⁵ = 10⁵
+  - ☑ 4³ = 2⁶
+  - ☐ 8² = 2⁵
+  - ☑ 9⁵ = 3¹⁰
+  - ☐ 2³ · 3² = 6⁵
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege jede Basis in Primfaktoren oder schreibe sie als Potenz einer gemeinsamen Basis. Kürze dann Potenzen mit gleicher Basis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze die Potenz mit der Basis 2 an, die zu 4ⁿ · 2 gleichwertig ist.
+  - ☐ 2³ⁿ
+  - ☑ 2²ⁿ⁺¹
+  - ☐ 2²ⁿ
+  - ☐ 2ⁿ⁺¹
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Zerlege die Basen und kürze. / Berechne {4⁶ · 5⁵⁄2¹⁰ · 10⁵}. Lösung: **0,125**. Typische Fehler: 8 (pot-kehrwert-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Vereinfache. / {(2p)⁵ · p⁻¹⁄4p} _(Term eintippen, Tasten p; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **8p³**. Typische Fehler: 1⁄2p³ (pot-vorzahl-nicht-potenziert), 8p⁴ (pot-null), 8p⁵ (pot-kehrwert-vergessen).
+- `04` AFB III · _Argumentieren_ · Begründe, warum 2ⁿ + 2ⁿ = 2ⁿ⁺¹ gilt. / Kreuze die richtige Begründung an.
+  - ☐ Das gilt nicht. Richtig ist 2ⁿ + 2ⁿ = 4ⁿ.
+  - ☐ Das gilt nicht. Richtig ist 2ⁿ + 2ⁿ = 2²ⁿ.
+  - ☑ Es gilt 2ⁿ + 2ⁿ = 2 · 2ⁿ. Und 2¹ · 2ⁿ = 2ⁿ⁺¹.
+  - ☐ Beim Addieren gleicher Potenzen wird der Exponent um 1 größer. Das gilt für jede Basis.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel hat die Kantenlänge 2p⁴. / Bestimme das Volumen: V = ▢p▢ / Bestimme den Oberflächeninhalt: O = ▢p▢ _(Bild: wurzelwuerfel)_ Lösung: a = **8**, hoch1 = **12**, b = **24**, hoch2 = **8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Schreibe 9⁴ und 27² als Potenzen mit der Basis 3. / Vereinfache dann 9⁴ : 27² zu einer Potenz. / Kontrollwert: 3▢ Lösung: hoch = **2**
+
+## 10.2.4-W1: Ich kann Zahlen in die wissenschaftliche Schreibweise und zurück umwandeln, auch mit Vorsätzen wie Kilo, Mega, Milli und Mikro.
+
+Grundlage, die F übt: In der Stellenwerttafel eine Zehnerpotenz als Zahl schreiben und umgekehrt
+
+Baut auf: 9.1.2-Z1 (Ich kann große Zahlen mit Zehnerpotenzen schreiben, auch in wissenschaftlicher Schreibweise.), 9.1.2-Z2 (Ich kann kleine Zahlen mit Zehnerpotenzen schreiben und Vorsätze wie Kilo, Milli und Mikro nutzen.), 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Exponent der Zehnerpotenz zählt die Stellen. Bei 10⁴ rückt das Komma um 4 Stellen nach rechts. Bei 10⁻⁴ rückt es um 4 Stellen nach links. *Beispiel:* 3 · 10⁴ = 3 · 10 000 = 30 000. *Lösungsschritt:* Schreibe zuerst die Zehnerpotenz als Zahl. Multipliziere dann.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10⁶ heißt: 10 · 10 · 10 · 10 · 10 · 10. / Ergänze: 10⁶ = ▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 1 0 0 0 0 0 0)_ Lösung: a = **1000000**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · 10⁶ = 1 000 000 / Ergänze: 6 · 10⁶ = ▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 6 0 0 0 0 0 0)_ Lösung: a = **6000000**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe mit einer Zehnerpotenz. / Ergänze den Exponenten: 5 000 000 = 5 · 10▢ _(Bild: Stellenwerttafel, Spalten M HT ZT T H Z E: 5 0 0 0 0 0 0)_ Lösung: hoch = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Kreuze die Zahl zu 2,4 · 10⁴ an. _(Bild: Stellenwerttafel, Spalten ZT T H Z E: 2 4 0 0 0)_
+  - ☐ 240 000
+  - ☑ 24 000
+  - ☐ 2400
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · 10⁻² = 1⁄100 / Ergänze die Dezimalzahl: 10⁻² = ▢ Lösung: a = **0,01**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Zehnerpotenz die Zahl zu. Lösung: 10⁴ → 10 000, 10⁶ → 1 000 000, 10⁻¹ → 0,1, 10⁻² → 0,01
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Wissenschaftliche Schreibweise: Die Vorzahl liegt zwischen 1 und 10. Der Exponent zählt die Stellen, um die das Komma rückt. Kleine Zahlen haben einen negativen Exponenten. *Beispiel:* 45 000 = 4,5 · 10⁴. Das Komma rückt um 4 Stellen. *Lösungsschritt:* Setze das Komma hinter die erste Ziffer außer 0. Zähle dann die Stellen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Schreibe in wissenschaftlicher Schreibweise. / 96 000 000 = ▢ · 10▢ _(Bild: Stellenwerttafel, Spalten ZM M HT ZT T H Z E: 9 6 0 0 0 0 0 0)_ Lösung: a = **9,6**, hoch = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,00018 = ▢ · 10▢ Lösung: a = **1,8**, hoch = **−4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Vorsatz die Zehnerpotenz zu. Lösung: Nano (n) → 10⁻⁹, Giga (G) → 10⁹, Milli (m) → 10⁻³, Kilo (k) → 10³
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Taschenrechner zeigt 1,8E−5 an. / Das E steht für „mal 10 hoch“. / Ergänze den Exponenten: 1,8 · 10▢ Lösung: hoch = **−5**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe als Dezimalzahl. / 1,5 · 10⁻³ = ▢ Lösung: a = **0,0015**
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 0,00009 = 9 · 10⁵. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. / Richtig ist 9 · 10⁻⁵.
+  - ☐ Stimmt nicht. / Richtig ist 9 · 10⁻⁶.
+  - ☐ Stimmt.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle zuerst die Vorzahl zwischen 1 und 10. Wird die Vorzahl kleiner, wird der Exponent größer. Wird die Vorzahl größer, wird der Exponent kleiner. *Lösungsschritt:* Setze das Komma hinter die erste Ziffer außer 0. Gleiche dann den Exponenten aus: Für jede Stelle, um die das Komma nach links rückt, wird er um 1 größer.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,00000238 = ▢ · 10▢ Lösung: a = **2,38**, hoch = **−6**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 150 · 10⁵ = ▢ · 10▢ Lösung: a = **1,5**, hoch = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 750 MW = ▢ · 10▢ W Lösung: a = **7,5**, hoch = **8**
+- `04` AFB I · _Probleme lösen_ · Vergleiche die drei Zahlen. / Kreuze die größte Zahl an.
+  - ☐ 9,8 · 10⁵
+  - ☐ 5 · 10⁶
+  - ☑ 1,2 · 10⁷
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein rotes Blutkörperchen ist etwa 0,0000075 m breit. / Schreibe die Zahl in wissenschaftlicher Schreibweise. / ▢ · 10▢ m Lösung: a = **7,5**, hoch = **−6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 10⁶ = 1 000 000
+  - ☐ 7 · 10⁻³ = 0,0007
+  - ☑ 0,05 = 5 · 10⁻²
+  - ☐ 2 · 10⁻⁴ = −20 000
+  - ☑ 45 · 10³ = 4,5 · 10⁴
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe jede Zahl als Vorzahl mal Zehnerpotenz und fasse die Zehnerpotenzen zusammen. Vorsätze sind Zehnerpotenzen: Kilo 10³, Mega 10⁶, Giga 10⁹, Milli 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe in wissenschaftlicher Schreibweise. / 0,0075 · 10⁻⁹ = ▢ · 10▢ Lösung: a = **7,5**, hoch = **−12**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Rechne um und schreibe in wissenschaftlicher Schreibweise. / 64 m = ▢ · 10▢ µm Lösung: a = **6,4**, hoch = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die vier Zahlen der Größe nach. / 4,5 · 10⁵ | 3 · 10⁶ | 0,5 · 10⁶ | 45 · 10³ / Kreuze die richtige Reihenfolge an.
+  - ☐ 0,5 · 10⁶ < 3 · 10⁶ < 4,5 · 10⁵ < 45 · 10³
+  - ☐ 3 · 10⁶ < 0,5 · 10⁶ < 4,5 · 10⁵ < 45 · 10³
+  - ☐ 45 · 10³ < 4,5 · 10⁵ < 3 · 10⁶ < 0,5 · 10⁶
+  - ☑ 45 · 10³ < 4,5 · 10⁵ < 0,5 · 10⁶ < 3 · 10⁶
+- `04` AFB III · _Mit symbolischen Elementen umgehen_ · Die Zahl a · 10ⁿ steht in wissenschaftlicher Schreibweise. / Sie wird mit 1000 multipliziert. / Kreuze an, was sich ändert.
+  - ☐ Der Exponent wird um 3 kleiner.
+  - ☐ Die Vorzahl wird 1000-mal so groß.
+  - ☑ Der Exponent wird um 3 größer.
+  - ☐ Der Exponent wird 1000-mal so groß.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Staubkorn ist 25 µm breit. / 400 Staubkörner liegen dicht nebeneinander. / Gib die Breite der Reihe in Meter an. / ▢ · 10▢ m Lösung: a = **1**, hoch = **−2**
+- `06` AFB III · _Argumentieren_ · Ole rechnet: 0,15 · 10⁻⁶ = 1,5 · 10⁻⁵. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 1,5 · 10⁻⁶.
+  - ☐ Stimmt nicht. Richtig ist 1,5 · 10⁷.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 1,5 · 10⁻⁷.
+
+## 10.2.4-W2: Ich kann mit Zahlen in wissenschaftlicher Schreibweise rechnen und Sachaufgaben lösen.
+
+Grundlage, die F übt: Zwei Zehnerpotenzen multiplizieren, indem die Exponenten addiert werden
+
+Baut auf: 10.2.4-W1 (Ich kann Zahlen in die wissenschaftliche Schreibweise und zurück umwandeln, auch mit Vorsätzen wie Kilo, Mega, Milli und Mikro.), 10.2.2-B1 (Ich kann Potenzen mit gleicher Basis multiplizieren und dividieren.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Zehnerpotenzen multiplizieren: Die Exponenten werden addiert. Zehnerpotenzen dividieren: Die Exponenten werden subtrahiert. *Beispiel:* 10² · 10⁴ = 10⁶. Zusammen sind es 6 Faktoren 10. *Lösungsschritt:* Rechne zuerst mit den Vorzahlen. Rechne dann mit den Exponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · 10³ · 10² = 10 · 10 · 10 · 10 · 10 / Ergänze: 10³ · 10² = 10▢ Lösung: hoch = **5**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden subtrahiert. / Ergänze: 10⁸ : 10² = 10▢ Lösung: hoch = **6**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Multipliziere die Vorzahlen. / Addiere die Exponenten. / (2 · 10²) · (4 · 10⁴) = ▢ · 10▢ Lösung: a = **8**, hoch = **6**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (3 · 10⁵) · 3. / Kreuze das Ergebnis an.
+  - ☐ 6 · 10⁵
+  - ☐ 9 · 10¹⁰
+  - ☑ 9 · 10⁵
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Blatt Papier ist 10⁻¹ mm dick. / Ein Stapel hat 10⁵ Blätter. / Ergänze: 10⁻¹ · 10⁵ = 10▢ / Der Stapel ist ▢ mm hoch. Lösung: hoch = **4**, a = **10000**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Dividiere die Vorzahlen. / Subtrahiere die Exponenten. / (6 · 10⁵) : (2 · 10⁴) = ▢ · 10▢ Lösung: a = **3**, hoch = **1**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne getrennt: Vorzahl mit Vorzahl und Zehnerpotenz mit Zehnerpotenz. Ist die Vorzahl danach 10 oder größer, dann rücke das Komma und erhöhe den Exponenten um 1. *Beispiel:* (4 · 10³) · (5 · 10²) = 20 · 10⁵ = 2 · 10⁶. *Lösungsschritt:* Multipliziere die Vorzahlen. Addiere die Exponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne. / (2 · 10³) · (3 · 10⁻⁵) = ▢ · 10▢ Lösung: a = **6**, hoch = **−2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne. / (9 · 10⁻³) : (3 · 10³) = ▢ · 10▢ Lösung: a = **3**, hoch = **−6**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / Schreibe das Ergebnis in wissenschaftlicher Schreibweise. / (4 · 10⁴) · (3 · 10⁵) = 12 · 10⁹ = ▢ · 10▢ Lösung: a = **1,2**, hoch = **10**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 10⁻⁵ · 10⁻² als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ 10¹⁰
+  - ☑ 10⁻⁷
+  - ☐ 10⁷
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bakterium ist 3 · 10⁻⁶ m lang. / 2 · 10³ Bakterien liegen in einer Reihe. / Berechne die Länge der Reihe. / (3 · 10⁻⁶) · (2 · 10³) = ▢ · 10▢ m Lösung: a = **6**, hoch = **−3**
+- `06` AFB III · _Argumentieren_ · Ida rechnet: (3 · 10³) · (3 · 10⁴) = 9 · 10¹². / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. / Richtig ist 9 · 10⁷.
+  - ☐ Stimmt nicht. / Richtig ist 6 · 10⁷.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne Vorzahlen und Zehnerpotenzen getrennt. Bringe am Ende die Vorzahl zwischen 1 und 10. Addieren geht nur bei gleichem Exponenten. *Lösungsschritt:* Rechne zuerst Vorzahl mit Vorzahl. Fasse dann die Zehnerpotenzen zusammen. Prüfe am Ende, ob die Vorzahl zwischen 1 und 10 liegt.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne und schreibe in wissenschaftlicher Schreibweise. / (4,5 · 10³) · (2 · 10⁻⁸) = ▢ · 10▢ Lösung: a = **9**, hoch = **−5**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne und schreibe in wissenschaftlicher Schreibweise. / (1,2 · 10⁵) : (4 · 10⁻³) = ▢ · 10▢ Lösung: a = **3**, hoch = **7**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Erde legt in einer Sekunde etwa 3 · 10¹ km zurück. / Ein Jahr hat etwa 3,15 · 10⁷ Sekunden. / Berechne die Strecke der Erde in einem Jahr. / ▢ · 10▢ km Lösung: a = **9,45**, hoch = **8**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Der Mars ist etwa 2,28 · 10⁸ km von der Sonne entfernt. / Licht legt in einer Sekunde 3 · 10⁵ km zurück. / Berechne die Zeit, die das Licht für diese Strecke braucht. / Schreibe Rechnung und Antwort ins Heft. / Kontrollwert: ▢ s Lösung: a = **760**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Foto braucht 2,5 · 10⁶ Byte. / Ein Handy fasst 1,28 · 10¹¹ Byte. / Berechne die Anzahl der Fotos. / ▢ · 10▢ Fotos Lösung: a = **5,12**, hoch = **4**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☐ 4 · 10⁶ + 4 · 10⁵ = 8 · 10¹¹
+  - ☑ 3 · 10⁵ + 2 · 10⁵ = 5 · 10⁵
+  - ☑ (3 · 10⁵) · (2 · 10⁵) = 6 · 10¹⁰
+  - ☑ 4 · 10⁶ + 4 · 10⁵ = 4,4 · 10⁶
+  - ☐ 3 · 10⁵ + 2 · 10⁵ = 5 · 10¹⁰
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Potenziere bei einer Klammer die Vorzahl und die Zehnerpotenz. Rechne dann Vorzahlen und Zehnerpotenzen getrennt und stelle am Ende die Vorzahl zwischen 1 und 10.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne und schreibe in wissenschaftlicher Schreibweise. / (7 · 10⁶)² = ▢ · 10▢ Lösung: a = **4,9**, hoch = **13**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne und schreibe in wissenschaftlicher Schreibweise. / (2 · 10⁻³)³ : (2 · 10⁻⁶) = ▢ · 10▢ Lösung: a = **4**, hoch = **−3**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Auf dem 41. Feld eines Schachbretts liegen 2⁴⁰ Reiskörner. / Ein Reiskorn wiegt etwa 2,5 · 10⁻⁵ kg. / Berechne die Masse der Körner auf diesem Feld. / Runde die Vorzahl auf eine Stelle nach dem Komma. / ▢ · 10▢ kg Lösung: a = **2,7**, hoch = **7**
+- `04` AFB III · _Argumentieren_ · Ben rechnet: (7 · 10⁵)² = 14 · 10¹⁰. / Beurteile die Rechnung.
+  - ☑ Stimmt nicht. Richtig ist 4,9 · 10¹¹.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 4,9 · 10⁷.
+  - ☐ Stimmt nicht. Richtig ist 7 · 10¹⁰.
+  - ☐ Stimmt nicht. Richtig ist 4,9 · 10¹⁰.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Blatt Papier ist 10⁻⁴ m dick. / Bei jedem Falten verdoppelt sich die Dicke. / Berechne die Dicke nach 42-mal Falten. / Runde die Vorzahl auf eine Stelle nach dem Komma. / ▢ · 10▢ m Lösung: a = **4,4**, hoch = **8**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Ein rotes Blutkörperchen ist 7,5 · 10⁻⁶ m breit. / Ein Mensch hat etwa 2 · 10¹³ rote Blutkörperchen. / Berechne die Länge einer Reihe aus allen Blutkörperchen in Kilometern. / Vergleiche mit dem Erdumfang von 4 · 10⁴ km. / Schreibe Rechnung und Antwort ins Heft. / Kontrollwert: ▢ km Lösung: a = **150000**
+
+## 10.2.5-R1: Ich kann Potenzen mit einem Bruch als Exponenten und Wurzeln ineinander umwandeln und berechnen.
+
+Grundlage, die F übt: Hoch ½ als Quadratwurzel und hoch ⅓ als Kubikwurzel lesen und bei Quadrat- und Kubikzahlen berechnen
+
+Baut auf: 9.1.3-W1 (Ich kann Quadratwurzeln aus Quadratzahlen berechnen und mit dem Quadrieren prüfen.), 9.1.7-K2 (Ich kann n-te Wurzeln berechnen und mit Potenzen prüfen.), 10.2.1-N1 (Ich kann Potenzen mit negativem Exponenten als Bruch schreiben und berechnen, auch mit dem Exponenten 0.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Hoch ½ heißt Quadratwurzel. Hoch ⅓ heißt Kubikwurzel. Suche die Zahl, die mit sich selbst multipliziert die Basis ergibt. *Beispiel:* 25¹⁄² = √25 = 5. Denn 5 · 5 = 25. *Lösungsschritt:* Schreibe die Potenz zuerst als Wurzel. Suche dann die Zahl.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Hoch ½ heißt Quadratwurzel. / Ergänze: 4¹⁄² = √4 = ▢ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Hoch ⅓ heißt Kubikwurzel. / Ergänze: 8¹⁄³ = ∛8 = ▢ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe 7¹⁄² als Wurzel. / Kreuze die richtige Wurzel an.
+  - ☐ ∛7
+  - ☑ √7
+  - ☐ 7⁄2
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz. / Ergänze den Exponenten: ∛10 = 10▢⁄▢ Lösung: hochz = **1**, hochn = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne zuerst beide Potenzen. / 36¹⁄² + 125¹⁄³ = ▢ Lösung: a = **11**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jeder Potenz ihren Wert zu. Lösung: 16¹⁄² → 4, 8¹⁄³ → 2, 81¹⁄² → 9, 125¹⁄³ → 5
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Nenner im Exponenten ist der Wurzelexponent. Hoch ¼ heißt vierte Wurzel: Die gesuchte Zahl ergibt viermal mit sich selbst multipliziert die Basis. *Beispiel:* 16¹⁄⁴ = ⁴√16 = 2. Denn 2 · 2 · 2 · 2 = 16. *Lösungsschritt:* Schreibe die Potenz als Wurzel. Der Nenner wird zum Wurzelexponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne: 16¹⁄⁴ = ▢ Lösung: a = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe als Potenz. / Ergänze den Exponenten: ⁵√7 = 7▢⁄▢ Lösung: hochz = **1**, hochn = **5**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Zahl hoch ½ ist 3. / Kreuze die Zahl an.
+  - ☑ 9
+  - ☐ 27
+  - ☐ 6
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe ⁴√y als Potenz. / Kreuze die richtige Potenz an.
+  - ☐ y⁴
+  - ☐ y⁻⁴
+  - ☑ y¹⁄⁴
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / 16¹⁄² · 8¹⁄³ = ▢ Lösung: a = **8**
+- `06` AFB III · _Argumentieren_ · Mara rechnet: 64¹⁄² = 32. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 128.
+  - ☑ Stimmt nicht. / Richtig ist 8.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst die Wurzel, dann die Potenz: Der Nenner ist der Wurzelexponent, der Zähler der Exponent. Ein Minus im Exponenten heißt Kehrwert. *Lösungsschritt:* Schreibe die Potenz als Wurzel mit dem Nenner als Wurzelexponenten. Berechne zuerst die Wurzel und potenziere dann mit dem Zähler.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 4³⁄². Lösung: **8**. Typische Fehler: 6 (pot-bruch-exponent).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Kreuze den Wert von 4⁻¹⁄² an.
+  - ☐ −2
+  - ☑ 1⁄2
+  - ☐ −1⁄2
+  - ☐ 2
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe als Potenz mit einem Bruch als Exponenten. / ∛(y⁴) _(Term eintippen, Tasten y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **y⁴⁄³**. Typische Fehler: y³⁄⁴ (pot-wurzel-vertauscht), y¹² (pot-exponenten-multipliziert).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe y⁴⁄³ als Wurzel. / Kreuze den richtigen Term an.
+  - ☐ {1⁄∛(y⁴)}
+  - ☐ ⁴√(y³)
+  - ☐ {y⁴⁄3}
+  - ☑ ∛(y⁴)
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne. / 64²⁄³ · 25¹⁄² = ▢ Lösung: a = **80**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
+  - ☑ 8¹⁄³ = ∛8
+  - ☐ 16³⁄⁴ = 12
+  - ☑ 25⁻¹⁄² = 1⁄5
+  - ☐ 9¹⁄² = 4,5
+  - ☑ 4³⁄² = 8
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe jede Wurzel als Potenz mit einem Bruch als Exponenten. Bei einer Wurzel aus einer Wurzel werden die Exponenten multipliziert. Eine Dezimalzahl als Exponent schreibst du zuerst als Bruch: 0,5 ist ½.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Schreibe den Exponenten zuerst als Bruch. / Berechne 32 hoch 0,2. Lösung: **2**.
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe als eine Potenz. / ∛(∛a) _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a¹⁄⁹**. Typische Fehler: a¹⁄⁶ (pot-exponenten-addiert), a⁹ (pot-kehrwert-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe als eine Potenz. / {1⁄⁴√a} _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a⁻¹⁄⁴**. Typische Fehler: a¹⁄⁴ (pot-kehrwert-vergessen), a⁻⁴ (pot-wurzel-vertauscht).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Begründe, warum a¹⁄³ = ∛a gilt. / Kreuze die richtige Begründung an.
+  - ☑ Weil a¹⁄³ · a¹⁄³ · a¹⁄³ = a¹ = a gilt.
+  - ☐ Weil a¹⁄³ = {1⁄a³} gilt.
+  - ☐ Weil a¹⁄³ · a¹⁄³ · a¹⁄³ = a¹⁄²⁷ gilt.
+  - ☐ Weil a¹⁄³ der dritte Teil von a ist.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne 0,125⁻¹⁄³. Lösung: **2**. Typische Fehler: −2 (pot-negativ-vorzeichen).
+- `06` AFB III · _Argumentieren_ · Noah rechnet: 4³⁄² = 12⁄2. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. Richtig ist 1⁄8.
+  - ☑ Stimmt nicht. Richtig ist 8.
+  - ☐ Stimmt nicht. Richtig ist 64.
+
+## 10.2.5-R2: Ich kann die Potenzgesetze auf Potenzen mit einem Bruch als Exponenten anwenden.
+
+Grundlage, die F übt: Zwei Potenzen mit gleicher Basis und den Exponenten ½ multiplizieren
+
+Baut auf: 10.2.5-R1 (Ich kann Potenzen mit einem Bruch als Exponenten und Wurzeln ineinander umwandeln und berechnen.), 10.2.2-B2 (Ich kann Potenzen potenzieren und die Regeln für Potenzen mit gleicher Basis verbinden.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Die Regeln für Potenzen gelten auch für Brüche als Exponenten. Gleiche Basis: Die Exponenten werden addiert. Zwei Hälften sind ein Ganzes. *Beispiel:* 5¹⁄² · 5¹⁄² = 5¹ = 5. Denn ½ + ½ = 1. *Lösungsschritt:* Rechne zuerst mit den Exponenten. Schreibe dann die Potenz.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden addiert. / Zwei Hälften sind ein Ganzes. / Ergänze: 3¹⁄² · 3¹⁄² = 3¹ = ▢ Lösung: a = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden addiert. / Drei Drittel sind ein Ganzes. / Ergänze: 2¹⁄³ · 2¹⁄³ · 2¹⁄³ = ▢ Lösung: a = **2**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden multipliziert. / Zwei mal ein halb ist 1. / Ergänze: (3¹⁄²)² = 3▢ = ▢ Lösung: hoch = **1**, a = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Der Exponent ist gleich. / Die Basen werden multipliziert. / Ergänze: 2¹⁄² · 8¹⁄² = 16¹⁄² = ▢ Lösung: a = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Exponenten werden multipliziert. / Ergänze: (10¹⁄²)⁴ = 10▢ = ▢ Lösung: hoch = **2**, a = **100**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ordne jedem Term seinen Wert zu. Lösung: 7¹⁄² · 7¹⁄² → 7, (6¹⁄²)² → 6, 4¹⁄² · 25¹⁄² → 10, 2¹⁄³ · 2¹⁄³ · 2¹⁄³ → 2
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Gleiche Basis: Die Exponenten werden addiert oder subtrahiert. Potenz einer Potenz: Die Exponenten werden multipliziert. Rechne mit den Brüchen wie gewohnt. *Beispiel:* x¹⁄² · x¹⁄² = x¹ = x. *Lösungsschritt:* Rechne zuerst nur mit den Exponenten. Kürze den Bruch.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Ergänze und kürze: b¹⁄⁶ · b¹⁄⁶ = b▢⁄▢ Lösung: hochz = **1**, hochn = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Ergänze den Exponenten: (a¹⁄³)⁶ = a▢ Lösung: hoch = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Es gilt x = x¹. / Ergänze: x : x¹⁄⁵ = x▢⁄▢ Lösung: hochz = **4**, hochn = **5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe (a¹⁄²)¹⁄⁵ als eine Potenz. / Kreuze die richtige Potenz an.
+  - ☐ a¹⁄⁷
+  - ☑ a¹⁄¹⁰
+  - ☐ a¹⁰
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Der Exponent ist gleich. / Berechne: 5¹⁄³ · 25¹⁄³ = 125¹⁄³ = ▢ Lösung: a = **5**
+- `06` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Ida rechnet: y¹⁄² · y¹⁄² = y¹⁄⁴. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist y².
+  - ☑ Stimmt nicht. / Richtig ist y.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne mit den Exponenten wie mit Brüchen: Beim Addieren und Subtrahieren zuerst gleichnamig machen, beim Multiplizieren Zähler mal Zähler und Nenner mal Nenner. Kürze am Ende. *Lösungsschritt:* Schreibe nur die Exponenten auf und rechne mit ihnen wie mit Brüchen. Schreibe das gekürzte Ergebnis als Exponenten an die Basis.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache x¹⁄² · x¹⁄³. _(Term eintippen, Tasten x; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **x⁵⁄⁶**. Typische Fehler: x¹⁄⁶ (pot-exponenten-multipliziert), x²⁄⁵ (pot-summe).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache y⁵⁄⁶ : y¹⁄³. _(Term eintippen, Tasten y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **y¹⁄²**. Typische Fehler: y⁵⁄² (pot-exponenten-dividiert), y⁷⁄⁶ (pot-exponenten-multipliziert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache (y⁻¹⁄²)⁴. _(Term eintippen, Tasten y; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **y⁻²**. Typische Fehler: y⁷⁄² (pot-exponenten-addiert), y² (pot-kehrwert-vergessen).
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne 3¹⁄² · 3³⁄². Lösung: **9**. Typische Fehler: 3 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache (27a³b⁶)¹⁄³. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **3ab²**. Typische Fehler: 27ab² (pot-vorzahl-nicht-potenziert), 3a³b⁶ (sach-schritt-vergessen).
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Kreuze alle richtigen Aussagen an.
+  - ☐ x¹⁄² + x¹⁄² = x
+  - ☐ x¹⁄² : x¹⁄² = 0
+  - ☑ (x¹⁄³)³ = x
+  - ☐ x¹⁄² · x¹⁄³ = x¹⁄⁶
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe zuerst alle Wurzeln als Potenzen. Wende dann die Potenzgesetze an und fasse die Exponenten als Brüche zusammen.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe √a · ⁵√a als eine Potenz. _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a⁷⁄¹⁰**. Typische Fehler: a¹⁄¹⁰ (pot-exponenten-multipliziert), a¹⁄⁷ (pot-summe).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Schreibe als eine Potenz. / {a⁄√a} _(Term eintippen, Tasten a; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **a¹⁄²**. Typische Fehler: a³⁄² (pot-exponenten-multipliziert).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Alle Variablen stehen für positive Zahlen. / Vereinfache (a¹⁄³b²⁄³)³ : b. _(Term eintippen, Tasten a b; nur fertig vereinfacht richtig, sonst Hinweis „fast richtig“)_ Lösung: **ab**. Typische Fehler: ab² (sach-schritt-vergessen), ab³ (pot-exponenten-dividiert).
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Elif rechnet: √a · ⁴√a = ⁸√a. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist a⁶.
+  - ☐ Stimmt nicht. Richtig ist a¹⁄⁶.
+  - ☐ Stimmt nicht. Richtig ist a¹⁄³.
+  - ☑ Stimmt nicht. Richtig ist a³⁄⁴.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Variable n steht für eine natürliche Zahl. / Kreuze den Term an, der zu (3³ⁿ)¹⁄³ gleichwertig ist.
+  - ☐ 3³ⁿ
+  - ☑ 3ⁿ
+  - ☐ 3⁴ⁿ
+  - ☐ 3⁹ⁿ
+- `06` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Begründe, warum ⁶√(x²) = ∛x gilt. / Kreuze die richtige Begründung an.
+  - ☐ Weil x²⁄⁶ = x⁶⁄² gilt.
+  - ☐ Weil 6 − 2 = 4 gilt. Der Wurzelexponent wird 4.
+  - ☐ Weil sich Wurzel und Potenz immer aufheben.
+  - ☑ Weil x²⁄⁶ = x¹⁄³ gilt. Der Bruch 2⁄6 wird zu 1⁄3 gekürzt.
+
+## 10.2.6-P1: Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner.
+
+Grundlage, die F übt: Kurze Aufgaben ohne Taschenrechner lösen, in denen eine Zahl in eine Lücke eingesetzt wird
+
+Baut auf: 10.2.3-H2 (Ich kann die Potenzgesetze rückwärts nutzen, geschickt rechnen und die passende Regel wählen.), 10.2.4-W2 (Ich kann mit Zahlen in wissenschaftlicher Schreibweise rechnen und Sachaufgaben lösen.)
+
+### F · Grundlage (Basiskompetenzen, nur über die Grundlagen-Schleife)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst alles aus, was du schon kennst. Überlege dann, welche Zahl in die Lücke passt. Setze deine Zahl am Ende ein und rechne nach. *Beispiel:* 2³ · 2² = 2⁵. Denn 3 + 2 = 5. *Lösungsschritt:* Schreibe die Regel auf. Vergleiche dann die Exponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 5⁵ · 5▢ = 5⁹ Lösung: hoch = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √▢ = 10 Lösung: a = **100**
+- `03` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 10⁷ : 10▢ = 10⁴ Lösung: hoch = **3**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 5▢ = 125 Lösung: hoch = **3**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / (4 · ▢)² = 20² Lösung: a = **5**
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 10▢ = 1⁄10 Lösung: hoch = **−1**
+
+### G · Grundlegendes Niveau (Hauptschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rechne zuerst alles aus, was du schon kennst. Schreibe dann beide Seiten mit derselben Basis und vergleiche die Exponenten. *Beispiel:* x² · x⁻⁵ = x⁻³. Denn 2 + (−5) = −3. *Lösungsschritt:* Schreibe die passende Regel auf. Rechne dann nur mit den Exponenten.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / y▢ · y⁻⁴ = y³ Lösung: hoch = **7**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / (x⁵)▢ = x²⁰ Lösung: hoch = **4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √▢ + 2² = 12 Lösung: a = **64**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 2 · 10▢ = 0,0002 Lösung: hoch = **−4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / 4 · 2⁵ = 2▢ Lösung: hoch = **7**
+- `06` AFB III · _Argumentieren_ · Ben rechnet: 5² · 5⁵ = 25⁷. / Beurteile die Rechnung.
+  - ☐ Stimmt.
+  - ☐ Stimmt nicht. / Richtig ist 5¹⁰.
+  - ☑ Stimmt nicht. / Richtig ist 5⁷.
+
+### M · Mittleres Niveau (Realschulabschluss)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Stelle die Gleichung Schritt für Schritt um: Rechne zuerst die bekannten Wurzeln und Potenzen aus. Mache am Ende die Probe mit deiner Zahl. *Lösungsschritt:* Rechne zuerst die Wurzeln und Potenzen aus, in denen keine Lücke steht, und bringe sie auf die andere Seite. Überlege dann, welche Zahl unter der Wurzel oder im Exponenten stehen muss.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √(50 · ▢) − √16 = 6 Lösung: a = **2**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Der Mond ist etwa 3,84 · 10⁵ km von der Erde entfernt. / Eine Raumsonde fliegt 4 · 10³ km in einer Stunde. / Berechne die Flugzeit in Stunden. / ▢ · 10▢ h Lösung: a = **9,6**, hoch = **1**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Bakterium wiegt etwa 10⁻¹² g. / Nach 8 Stunden sind aus einem Bakterium 2²⁴ Bakterien geworden. / Berechne die Masse aller Bakterien. / Runde die Vorzahl auf eine Stelle nach dem Komma. / ▢ · 10▢ g Lösung: a = **1,7**, hoch = **−5**
+- `04` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / (2³)▢ : 2³ = 2³ Lösung: hoch = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Vereinfache (2x)⁴ · x⁻² : (8x) Schritt für Schritt. / Schreibe zu jedem Schritt die Regel dazu. / Setze dann x = 3 ein. / Kontrollwert: ▢ Lösung: a = **6**
+- `06` AFB III · _Argumentieren_ · Mara rechnet: (4y³)² = 4y⁶. / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist 16y⁵.
+  - ☐ Stimmt nicht. Richtig ist 8y⁶.
+  - ☐ Stimmt.
+  - ☑ Stimmt nicht. Richtig ist 16y⁶.
+
+### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
+
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Schreibe Wurzeln als Potenzen und Zahlen in wissenschaftlicher Schreibweise. Stelle Gleichungen Schritt für Schritt um und mache die Probe.
+
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Welche Zahlen müssen eingesetzt werden? / Der Bruch ist gekürzt. / 8▢⁄▢ = 4 Lösung: hochz = **2**, hochn = **3**
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · Wega ist 25 Lichtjahre von der Erde entfernt. / Ein Lichtjahr sind 9,46 · 10¹² km. / Berechne die Entfernung in Kilometern. / Runde die Vorzahl auf eine Stelle nach dem Komma. / ▢ · 10▢ km Lösung: a = **2,4**, hoch = **14**
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Rechenzentrum speichert 1,2 · 10¹⁴ Byte. / Ein Foto braucht 3 MB. / Berechne die Anzahl der Fotos. / ▢ · 10▢ Fotos Lösung: a = **4**, hoch = **7**
+- `04` AFB III · _Argumentieren_ · Alle Variablen stehen für positive Zahlen. / Mara rechnet: (a¹⁄² · a³⁄²)² = a³⁄². / Beurteile die Rechnung.
+  - ☐ Stimmt nicht. Richtig ist a².
+  - ☐ Stimmt nicht. Richtig ist a³⁄⁴.
+  - ☑ Stimmt nicht. Richtig ist a⁴.
+  - ☐ Stimmt nicht. Richtig ist a³.
+  - ☐ Stimmt.
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Welche Zahl muss eingesetzt werden? / √(▢ · 10⁻²) = 2 · 10⁻¹ Lösung: a = **4**
+- `06` AFB III · _Argumentieren_ · **[Heftaufgabe]** Im Heft: Ein Würfel hat das Volumen 1,25 · 10⁸ cm³. / Berechne die Kantenlänge ohne Taschenrechner. / Berechne dann die Oberfläche des Würfels. / Begründe jeden Schritt mit einer Regel. / Kontrollwert für die Oberfläche: ▢ · 10▢ cm² Lösung: a = **1,5**, hoch = **6**
 
 ## Typische Fehler und Aha-Momente
 
@@ -1449,15 +2308,23 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `trig-zu-frueh-gerundet` | Rundet Zwischenergebnisse (oder den Wert von sin, cos, tan) früh und erhält dadurch ein ungenaues Endergebnis. | Rechne mit dem ganzen Wert im Taschenrechner weiter. Runde erst das Endergebnis. | Du rechnest jetzt mit genauen Zwischenergebnissen und rundest erst am Ende. |
 | `trig-vorzeichen-quadrant` | Gibt am Einheitskreis für Winkel über 90° das Vorzeichen von Sinus oder Kosinus falsch an. | Links von der y-Achse ist der Kosinus negativ, unter der x-Achse ist der Sinus negativ. | Du achtest am Einheitskreis jetzt auf das Vorzeichen. |
 | `trig-zweiter-winkel` | Findet zu einem Sinuswert zwischen 0° und 360° nur einen Winkel und übersieht den zweiten. | Die Welle trifft fast jede Höhe zweimal. Der zweite Winkel ist 180° minus der erste (bei negativen Werten liegen beide über 180°). | Du suchst bei der Sinusfunktion jetzt auch den zweiten Winkel. |
+| `pot-negativ-vorzeichen` | Hält eine Potenz mit negativem Exponenten für eine negative Zahl (2⁻³ = −8). | Der negative Exponent heißt Kehrwert, nicht Minus: 2⁻³ = 1 geteilt durch 2³ = 1⁄8. | Du weißt jetzt: Ein negativer Exponent macht die Zahl nicht negativ. |
+| `pot-kehrwert-vergessen` | Beachtet den negativen Exponenten nicht oder bildet den Kehrwert nicht (2⁻³ = 8). | Ein negativer Exponent heißt: 1 geteilt durch die Potenz. 2⁻³ = 1⁄8, und 1⁄8 ist kleiner als 1⁄2. | Du bildest bei einem negativen Exponenten jetzt den Kehrwert. |
+| `pot-null` | Rechnet mit dem Exponenten 0 falsch (5⁰ = 0 oder 5⁰ = 5). | Jede Zahl außer 0 hoch 0 ist 1. Das passt zur Reihe 5² = 25, 5¹ = 5, 5⁰ = 1: Immer wird durch 5 geteilt. | Du weißt jetzt: Hoch 0 ist 1. |
+| `pot-exponenten-multipliziert` | Multipliziert die Exponenten beim Multiplizieren von Potenzen mit gleicher Basis (a² · a³ = a⁶). | Schreibe aus: a² · a³ = a · a · a · a · a = a⁵. Beim Multiplizieren werden die Exponenten addiert. | Du addierst die Exponenten jetzt beim Multiplizieren gleicher Basen. |
+| `pot-exponenten-addiert` | Addiert die Exponenten beim Potenzieren einer Potenz ((a²)³ = a⁵). | Schreibe aus: (a²)³ = a² · a² · a² = a⁶. Beim Potenzieren werden die Exponenten multipliziert. | Du multiplizierst die Exponenten jetzt beim Potenzieren einer Potenz. |
+| `pot-exponenten-dividiert` | Dividiert die Exponenten beim Dividieren von Potenzen mit gleicher Basis (a⁶ : a² = a³) oder addiert sie. | Beim Dividieren werden die Exponenten subtrahiert: a⁶ : a² = a⁴. Zwei der sechs Faktoren kürzen sich weg. | Du subtrahierst die Exponenten jetzt beim Dividieren gleicher Basen. |
+| `pot-basen-multipliziert` | Verändert bei gleicher Basis auch die Basis (2³ · 2⁴ = 4⁷ oder 4¹²). | Bei gleicher Basis bleibt die Basis stehen. Nur die Exponenten werden addiert: 2³ · 2⁴ = 2⁷. | Du lässt die gleiche Basis jetzt stehen. |
+| `pot-ungleiche-basis` | Wendet ein Potenzgesetz an, obwohl weder die Basis noch der Exponent gleich ist (2³ · 3⁴ = 6⁷). | Ein Potenzgesetz passt nur bei gleicher Basis oder bei gleichem Exponenten. Sonst rechnest du jede Potenz einzeln aus. | Du prüfst jetzt zuerst: gleiche Basis oder gleicher Exponent? |
+| `pot-exponent-auch` | Verändert bei gleichem Exponenten auch den Exponenten (2³ · 5³ = 10⁶ oder 10⁹). | Bei gleichem Exponenten bleibt der Exponent stehen. Nur die Basen werden multipliziert: 2³ · 5³ = 10³. | Du lässt den gleichen Exponenten jetzt stehen. |
+| `pot-vorzahl-nicht-potenziert` | Potenziert in einer Klammer nicht jeden Faktor ((3x)² = 3x²) oder bezieht einen Exponenten auf eine Vorzahl, zu der er nicht gehört. | Der Exponent hinter der Klammer gilt für jeden Faktor in der Klammer: (3x)² = 3² · x² = 9x². Ohne Klammer gehört er nur zur Variablen. | Du potenzierst jetzt jeden Faktor in der Klammer. |
+| `pot-komma-richtung` | Verschiebt das Komma bei einer Zehnerpotenz in die falsche Richtung oder um die falsche Zahl von Stellen. | Ein positiver Exponent macht die Zahl groß, ein negativer macht sie klein. Der Exponent sagt, um wie viele Stellen das Komma springt. | Du verschiebst das Komma jetzt in die richtige Richtung. |
+| `pot-bruch-exponent` | Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5). | Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2. | Du liest einen Bruch als Exponent jetzt als Wurzel. |
+| `pot-wurzel-vertauscht` | Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³). | Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x². | Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent. |
+| `pot-summe` | Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²). | Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24. | Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an. |
 
 ## Voraussetzungen der Lernziele ohne Aufgaben
 
-- 10.2.1-L1 Ich kann Potenzen mit einer ganzen Zahl im Exponenten berechnen. Baut auf: nur Grundschulstoff
-- 10.2.2-L1 Ich kann die Rechenregeln für Potenzen mit gleicher Basis anwenden. Baut auf: nur Grundschulstoff
-- 10.2.3-L1 Ich kann die Rechenregeln für Potenzen mit gleichem Exponenten anwenden. Baut auf: nur Grundschulstoff
-- 10.2.4-L1 Ich kenne die wissenschaftliche Schreibweise und kann Potenzen in verschiedene Schreibweisen umwandeln. Baut auf: nur Grundschulstoff
-- 10.2.5-L1 Ich kann die Rechenregeln für Potenzen mit einer rationalen Zahl im Exponenten anwenden. Baut auf: nur Grundschulstoff
-- 10.2.6-L1 Ich kann Prüfungsaufgaben zu Potenzen lösen, auch ohne Taschenrechner. Baut auf: nur Grundschulstoff
 - 10.3.1-L1 Ich kann Oberflächeninhalt und Volumen von Prisma und Zylinder berechnen. Baut auf: nur Grundschulstoff
 - 10.3.2-L1 Ich kann Oberflächeninhalt und Volumen von Pyramiden berechnen. Baut auf: nur Grundschulstoff
 - 10.3.3-L1 Ich kenne die geometrischen Besonderheiten des Kegels und kann dessen Oberflächeninhalt berechnen. Baut auf: nur Grundschulstoff

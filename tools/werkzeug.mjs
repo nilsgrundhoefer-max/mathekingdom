@@ -677,6 +677,20 @@ const KIND = {
   'trig-zu-frueh-gerundet': 'Du rechnest jetzt mit genauen Zwischenergebnissen und rundest erst am Ende.',
   'trig-vorzeichen-quadrant': 'Du achtest am Einheitskreis jetzt auf das Vorzeichen.',
   'trig-zweiter-winkel': 'Du suchst bei der Sinusfunktion jetzt auch den zweiten Winkel.',
+  'pot-negativ-vorzeichen': 'Du weißt jetzt: Ein negativer Exponent macht die Zahl nicht negativ.',
+  'pot-kehrwert-vergessen': 'Du bildest bei einem negativen Exponenten jetzt den Kehrwert.',
+  'pot-null': 'Du weißt jetzt: Hoch 0 ist 1.',
+  'pot-exponenten-multipliziert': 'Du addierst die Exponenten jetzt beim Multiplizieren gleicher Basen.',
+  'pot-exponenten-addiert': 'Du multiplizierst die Exponenten jetzt beim Potenzieren einer Potenz.',
+  'pot-exponenten-dividiert': 'Du subtrahierst die Exponenten jetzt beim Dividieren gleicher Basen.',
+  'pot-basen-multipliziert': 'Du lässt die gleiche Basis jetzt stehen.',
+  'pot-ungleiche-basis': 'Du prüfst jetzt zuerst: gleiche Basis oder gleicher Exponent?',
+  'pot-exponent-auch': 'Du lässt den gleichen Exponenten jetzt stehen.',
+  'pot-vorzahl-nicht-potenziert': 'Du potenzierst jetzt jeden Faktor in der Klammer.',
+  'pot-komma-richtung': 'Du verschiebst das Komma jetzt in die richtige Richtung.',
+  'pot-bruch-exponent': 'Du liest einen Bruch als Exponent jetzt als Wurzel.',
+  'pot-wurzel-vertauscht': 'Du weißt jetzt: Der Nenner im Exponenten ist der Wurzelexponent.',
+  'pot-summe': 'Du wendest die Potenzgesetze jetzt nur bei Mal und Geteilt an.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1218,6 +1232,21 @@ export const fehlvorstellungen = {
   'trig-zu-frueh-gerundet': fv('Rundet Zwischenergebnisse (oder den Wert von sin, cos, tan) früh und erhält dadurch ein ungenaues Endergebnis.', 'Rechne mit dem ganzen Wert im Taschenrechner weiter. Runde erst das Endergebnis.'),
   'trig-vorzeichen-quadrant': fv('Gibt am Einheitskreis für Winkel über 90° das Vorzeichen von Sinus oder Kosinus falsch an.', 'Links von der y-Achse ist der Kosinus negativ, unter der x-Achse ist der Sinus negativ.'),
   'trig-zweiter-winkel': fv('Findet zu einem Sinuswert zwischen 0° und 360° nur einen Winkel und übersieht den zweiten.', 'Die Welle trifft fast jede Höhe zweimal. Der zweite Winkel ist 180° minus der erste (bei negativen Werten liegen beide über 180°).'),
+  // Klasse 10, Kapitel 2 „Potenzen“ (ADR 0087)
+  'pot-negativ-vorzeichen': fv('Hält eine Potenz mit negativem Exponenten für eine negative Zahl (2⁻³ = −8).', 'Der negative Exponent heißt Kehrwert, nicht Minus: 2⁻³ = 1 geteilt durch 2³ = 1⁄8.'),
+  'pot-kehrwert-vergessen': fv('Beachtet den negativen Exponenten nicht oder bildet den Kehrwert nicht (2⁻³ = 8).', 'Ein negativer Exponent heißt: 1 geteilt durch die Potenz. 2⁻³ = 1⁄8, und 1⁄8 ist kleiner als 1⁄2.'),
+  'pot-null': fv('Rechnet mit dem Exponenten 0 falsch (5⁰ = 0 oder 5⁰ = 5).', 'Jede Zahl außer 0 hoch 0 ist 1. Das passt zur Reihe 5² = 25, 5¹ = 5, 5⁰ = 1: Immer wird durch 5 geteilt.'),
+  'pot-exponenten-multipliziert': fv('Multipliziert die Exponenten beim Multiplizieren von Potenzen mit gleicher Basis (a² · a³ = a⁶).', 'Schreibe aus: a² · a³ = a · a · a · a · a = a⁵. Beim Multiplizieren werden die Exponenten addiert.'),
+  'pot-exponenten-addiert': fv('Addiert die Exponenten beim Potenzieren einer Potenz ((a²)³ = a⁵).', 'Schreibe aus: (a²)³ = a² · a² · a² = a⁶. Beim Potenzieren werden die Exponenten multipliziert.'),
+  'pot-exponenten-dividiert': fv('Dividiert die Exponenten beim Dividieren von Potenzen mit gleicher Basis (a⁶ : a² = a³) oder addiert sie.', 'Beim Dividieren werden die Exponenten subtrahiert: a⁶ : a² = a⁴. Zwei der sechs Faktoren kürzen sich weg.'),
+  'pot-basen-multipliziert': fv('Verändert bei gleicher Basis auch die Basis (2³ · 2⁴ = 4⁷ oder 4¹²).', 'Bei gleicher Basis bleibt die Basis stehen. Nur die Exponenten werden addiert: 2³ · 2⁴ = 2⁷.'),
+  'pot-ungleiche-basis': fv('Wendet ein Potenzgesetz an, obwohl weder die Basis noch der Exponent gleich ist (2³ · 3⁴ = 6⁷).', 'Ein Potenzgesetz passt nur bei gleicher Basis oder bei gleichem Exponenten. Sonst rechnest du jede Potenz einzeln aus.'),
+  'pot-exponent-auch': fv('Verändert bei gleichem Exponenten auch den Exponenten (2³ · 5³ = 10⁶ oder 10⁹).', 'Bei gleichem Exponenten bleibt der Exponent stehen. Nur die Basen werden multipliziert: 2³ · 5³ = 10³.'),
+  'pot-vorzahl-nicht-potenziert': fv('Potenziert in einer Klammer nicht jeden Faktor ((3x)² = 3x²) oder bezieht einen Exponenten auf eine Vorzahl, zu der er nicht gehört.', 'Der Exponent hinter der Klammer gilt für jeden Faktor in der Klammer: (3x)² = 3² · x² = 9x². Ohne Klammer gehört er nur zur Variablen.'),
+  'pot-komma-richtung': fv('Verschiebt das Komma bei einer Zehnerpotenz in die falsche Richtung oder um die falsche Zahl von Stellen.', 'Ein positiver Exponent macht die Zahl groß, ein negativer macht sie klein. Der Exponent sagt, um wie viele Stellen das Komma springt.'),
+  'pot-bruch-exponent': fv('Rechnet mit einem Bruch als Exponenten wie mit einer Malaufgabe oder einem Bruch (8¹⁄³ = 8⁄3 oder 9¹⁄² = 4,5).', 'Ein Bruch als Exponent ist eine Wurzel: hoch ½ ist die Quadratwurzel, hoch ⅓ die Kubikwurzel. Die Kubikwurzel aus 8 ist 2.'),
+  'pot-wurzel-vertauscht': fv('Vertauscht bei einem Bruch als Exponenten Zähler und Nenner (x²⁄³ als Quadratwurzel aus x³).', 'Der Nenner ist der Wurzelexponent, der Zähler der Exponent der Potenz: x²⁄³ ist die dritte Wurzel aus x².'),
+  'pot-summe': fv('Wendet ein Potenzgesetz auf eine Summe oder Differenz an (2³ + 2⁴ = 2⁷ oder (a + b)² = a² + b²).', 'Die Potenzgesetze gelten nur für Mal und Geteilt. Bei Plus und Minus rechnest du jede Potenz einzeln aus: 2³ + 2⁴ = 8 + 16 = 24.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

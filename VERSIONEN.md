@@ -8,6 +8,24 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.104 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 ist das Kapitel „Potenzen“ da. Du rechnest mit negativen Exponenten, lernst die Potenzgesetze und schreibst sehr große und sehr kleine Zahlen in wissenschaftlicher Schreibweise.
+- Ab Klasse 10 heißt die Hochzahl „Exponent“ und die Grundzahl „Basis“. Im Wortspeicher stehen beide Wörter mit Erklärung.
+- Neue Taste xʸ: Damit tippst du einen Exponenten, auch mit Minus oder als Bruch. Ein Bruch als Exponent steht klein und hochgestellt da, zum Beispiel bei 8 hoch zwei Drittel.
+- Am Ende des Kapitels üben kurze Prüfungsaufgaben ohne Taschenrechner, zum Beispiel „Welche Zahl muss eingesetzt werden?“.
+
+### Lehrkraft
+
+- Klasse 10 Kapitel 2 „Potenzen“ mit 6 Unterkapiteln, 11 Lernzielen und 264 Aufgaben (ADR 0087). 2.5 „Potenzen mit rationalen Exponenten“ ist Pflicht ab M.
+- Staffel: F rechnet mit Zahlen und einer Regel je Aufgabe, das Produkt steht ausgeschrieben daneben. G nimmt ganze Exponenten und eine Variable als Basis dazu. M verbindet mehrere Regeln mit Vorzahlen, Brüchen und mehreren Variablen. E hat Variablen im Exponenten, Bruchterme, Fehlersuche und Begründungen.
+- Das Kapitel läuft ohne Taschenrechner. Ausnahme: zehn Sachaufgaben auf M und E in 2.4 und 2.6 (Weltall, Zellen, Datenmengen, Papier falten, Schachbrett).
+- F und G tragen nur den Exponenten in eine Lücke ein. Ab M gibt es die Term-Eingabe mit der Taste xʸ. Ein Term ist fertig, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben.
+- 2.6 „Prüfungsaufgaben“ folgt dem Pflichtteil A1: kurze Aufgaben mit Lücke, auch mit Wurzeln, dazu auf M und E eine Fehlersuche und je zwei Sachaufgaben mit wissenschaftlicher Schreibweise.
+- 8 Heftaufgaben (B2, H2, W2 und P1 auf M und E), jede mit Kontrollwert. 14 neue Fehlvorstellungen, zum Beispiel „negativer Exponent macht die Zahl negativ“, „Exponenten multipliziert statt addiert“ und „Bruch als Exponent nicht als Wurzel gelesen“.
+
 ## 0.103 vom 03.12.2026
 
 ### Schüler

@@ -421,6 +421,19 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .wurzelindex { font-size: 0.62em; align-self: flex-start; margin-right: -0.42em; margin-top: -0.1em; position: relative; z-index: 1; }
 #mathekingdom sup.hochluecke { vertical-align: 0.75em; font-size: 0.85em; line-height: 0; }
 #mathekingdom sup.hochluecke input { font-size: 0.95rem; width: 4.2ch; min-width: 4.2ch; padding: 1px 3px; }
+/* Klasse 10 Kapitel 2 (ADR 0087): Bruch als Exponent, im Text und als Lücke. */
+#mathekingdom sup.hochbruch, sup.hochbruch { vertical-align: 0.7em; font-size: 0.78em; line-height: 1; white-space: nowrap; }
+#mathekingdom sup.hochbruch .bruch, sup.hochbruch .bruch { font-size: 0.92em; margin: 0 .05em; line-height: 1.05; }
+#mathekingdom sup.hochbruch .bruch .bz, sup.hochbruch .bruch .bz { padding: 0 .12em .02em; min-width: .6em; }
+#mathekingdom sup.hochbruch .bruch .bn, sup.hochbruch .bruch .bn { padding: .02em .12em 0; }
+#mathekingdom .aufgabentext:has(sup.hochbruch), #mathekingdom .option span:has(sup.hochbruch), #mathekingdom .hinweis:has(sup.hochbruch) { line-height: 2.3; }
+#mathekingdom sup.hochbruchluecke { vertical-align: 1.5em; }
+#mathekingdom .luecken sup.hochbruchluecke .lueckenbruch { margin: 0 .1em; font-size: 1em; position: relative; top: -1.05em; }
+#mathekingdom .luecken :has(> sup.hochbruchluecke) { padding-top: 1.1em; }
+#mathekingdom .luecken sup.hochbruchluecke .lueckenbruch .bz, #mathekingdom .luecken sup.hochbruchluecke .lueckenbruch .bn { min-height: 0; padding: 2px 2px; }
+#mathekingdom .luecken sup.hochbruchluecke .lueckenbruch .bz { border-bottom-width: 2px; }
+#mathekingdom .termhinweis { margin: 6px 0 0; color: var(--grau); }
+#mathekingdom .termtaste.hochtaste { font-style: italic; }
 #mathekingdom .periodeeingabe { display: flex; gap: 14px; align-items: flex-end; flex-wrap: wrap; }
 #mathekingdom .periodefeld { display: flex; flex-direction: column; gap: 2px; }
 #mathekingdom .periodefeld input { font-size: 1.15rem; }
