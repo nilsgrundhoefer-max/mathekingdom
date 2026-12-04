@@ -3,7 +3,7 @@
 // Der Rechenweg ist geführt: In Zeile 1 der Umformungskette steht die Gleichung, die beim Gleichsetzen, Einsetzen oder Addieren entsteht.
 // F rechnet ohne Kette (die neue Gleichung steht im Auftrag), G wählt die Umformung aus einer Liste, ab M tippt das Kind alles.
 
-import { zz, wahl, mische, suche, Z, opt, auswahl, kind, zweiKinder, sechs, H, S, einfach, zt, qt, zahl, luecken, lk, wbild, lueckenGl, lbild,
+import { zz, wahl, mische, suche, Z, opt, auswahl, kind, zweiKinder, sechs as sechs8, H, S, einfach, zt, qt, zahl, luecken, lk, wbild, lueckenGl, lbild,
   Q, q, plus, minus, mal, durch, neg, gleich, ganz, wert, R, G, GY, GX, GS, mb, loese, SYS, paar, sysBild, zweiGeraden, lgs, wahlteil, antwort, mitSys, summe, wurzel,
   gleichsetzen, einsetzen, addieren, mal_, SYSTEM, GLEICHE, BILDSYS, AUSWERT, ANSATZOPT, WEGFALL, FREI, URTEIL } from './8-4-lgs.mjs';
 
@@ -15,7 +15,8 @@ const KT = (v, wie) => `${wie} Schreibe die neue Gleichung mit ${v} in Zeile 1. 
 const rsum = (g1, g2, v) => { const k = (g, w) => g.R.filter((x) => x[1] === w).reduce((s, x) => plus(s, x[0]), Q(0)); return summe([[plus(k(g1, v), k(g2, v)), v], [plus(k(g1, ''), k(g2, '')), '']]); };
 const istNat = (t) => !/−\d|−[xy]|^−/.test(t);
 
-export function verfahren8() {
+// sechs ist austauschbar: Klasse 10 Kapitel 5 (ADR 0090) holt sich mit verfahren8(() => {}) die Bausteine, ohne Aufgaben zu erzeugen.
+export function verfahren8(sechs = sechs8) {
   // ---------- Systeme ----------
   // Gleichsetzen: beide Gleichungen nach y (oder x) aufgelöst.
   const ansK = (g1, g2, v = 'x') => ({ ansatz: gleichsetzen(g1, g2), variable: v, fehler: [[`${rsum(g1, g2, v)} = 0`, 'lgs-gleichsetzen-falsch'], [`${g1.rechts} = ${g2.links}`, 'lgs-gleichsetzen-falsch']] });
@@ -305,4 +306,5 @@ export function verfahren8() {
   sechs(A2, 'G', [aMalLuecke('G'), aKette('G', { art: 'minus', pp: true, bild: true }), aSachG('G', 0), aArt('G'), aKette('G', { art: 'plus', pp: true }), aSachG('G', 1)]);
   sechs(A2, 'M', [aKetteMal('M'), aSach('M', 0, 'mal'), aKetteMal('M', { pp: true }), aVerfahren('M'), aHeft2('M'), aFrei('M')]);
   sechs(A2, 'E', [aKetteMal('E', { beide: true }), aSach('E', 1, 'beide'), aFehlerMal('E'), aKetteMal('E', { beide: true, pp: true }), aHeft2('E'), aFrei('E')]);
+  return { ansK, sysK, ansN, sysN, ansA, sysA, sysMal, HK, HN, HA, HMAL, sol, kette, ergebnis, ansatzWahl, lueckenXY, zweite, fehlerAnsatz, param, heft, AUF, WIE, kAnsatz, kLuecken, kErgebnis, kKette, kZweite, kFehler, kParam, kHeft, SK, tarif, tarifTab, kTarifTab, kTarifAnsatz, sysK2, HK2, kUmErgebnis, kUmLuecke, umWahl, kKette2, sysWahl, fuerWahl, kSach, kFehler2, kBewegung, kHeft2, nSatz, nZahl, nAnsatz, nLuecken, nErgebnis, nKette, nZweite, klammerZeilen, nKlammer, nFehler, nParam, nHeft, SALT, alter, nAlter, sysN2, HN2, nUmErgebnis, nAnsatz2, nUmLuecke, nKette2, nSachG, SN, sorten, nSach, nFehler2, nHeft2, aSatz, aLuecken, aAnsatz, aErgebnis, aArt, aKette, aSubWahl, aFehler, aParam, aHeft, SP, einkauf, aArtF, aSubLuecken, aSachG, aMalLuecke, malText, aKetteMal, aSach, aVerfahren, aFrei, aFehlerMal, aHeft2 };
 }

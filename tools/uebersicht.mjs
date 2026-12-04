@@ -139,7 +139,7 @@ const bild = (b) => {
     // Klasse 6, Kapitel 10 (ADR 0060)
     vieleck: () => vieleckText(b),
     // Klasse 7, Kapitel 3 (ADR 0061)
-    streckenbild: () => termBildText(b), rechteckbild: () => termBildText(b), plattenrand: () => termBildText(b), variablenfigur: () => termBildText(b),
+    streckenbild: () => termBildText(b), rechteckbild: () => termBildText(b), plattenrand: () => termBildText(b), variablenfigur: () => termBildText(b), ungleichungsbild: () => termBildText(b),
     // Klasse 7, Kapitel 4 (ADR 0062)
     gleichungswaage: () => waageText(b),
     // Klasse 7, Kapitel 5 (ADR 0063)

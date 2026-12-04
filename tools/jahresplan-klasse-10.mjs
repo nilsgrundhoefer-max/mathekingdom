@@ -6,8 +6,8 @@
 // Hauptschulabschluss nicht verbindlich; sie haben Aufgaben auf allen Stufen und sind ab M Pflicht (ADR 0044).
 // Jedes Kapitel endet mit dem Meilenstein „Prüfungsaufgaben“. Kapitel 7* des Buchs („Vorbereitung auf die Oberstufe“) entfällt; an seine
 // Stelle tritt das Kapitel „Fit für die Prüfung“ mit dem Prüfungsstoff aus Klasse 7 bis 9.
-// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088) und Kapitel 4 (ADR 0089). Die Kapitel 5 bis 7 haben vorerst nur
-// die „Ich kann“-Sätze des Kompetenzrasters.
+// Gebaut sind Kapitel 1 (ADR 0086), Kapitel 2 (ADR 0087), Kapitel 3 (ADR 0088), Kapitel 4 (ADR 0089) und Kapitel 5 (ADR 0090). Die Kapitel 6
+// und 7 haben vorerst nur die „Ich kann“-Sätze des Kompetenzrasters.
 
 const w = (wort, ab, erklaerung) => ({ wort, ab, erklaerung });
 const uk = (nr, titel, lernziele, ab = null, { pflicht = null } = {}) => ({ nr, titel, lernziele, ab, pflicht, extra: false });
@@ -130,15 +130,35 @@ const roh = [
     uk(5, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Prozenten, Zinsen und Wachstum lösen.' }),
   ]],
   ['Lineare und quadratische Funktionen', [
-    uk(1, 'Lineare Funktionen', ['Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist.']),
-    uk(2, 'Die quadratische Funktion y = ax² + c', ['Ich kann quadratische Funktionen der Form y = ax² + c aufstellen und das entsprechende Schaubild zuordnen.']),
-    uk(3, 'Scheitelform. Normalform', ['Ich kenne die Normal- und die Scheitelform einer quadratischen Funktion und kann die Gleichungen ineinander umwandeln.']),
-    uk(4, 'Lineare Gleichungssysteme', ['Ich kann lineare Gleichungssysteme aufstellen und lösen.']),
-    uk(5, 'Schnittpunkte. Nullstellen', ['Ich kann die Nullstellen und die Schnittpunkte verschiedener Funktionen berechnen.']),
-    ex('Quadratische Gleichungen grafisch lösen', ['Ich kann quadratische Gleichungen grafisch lösen.']),
-    ex('Quadratische Ungleichungen', ['Ich kann quadratische Ungleichungen lösen.']),
-    uk(6, 'Funktionsgleichungen aufstellen', ['Ich kann Funktionsgleichungen mithilfe gegebener Punkte oder Symmetrieeigenschaften aufstellen.']),
-    uk(7, PRUEFUNG, ['Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen.']),
+    // Feinere Lernziele (Fragerunde mit Nils, 2026-12-04, ADR 0090). 5.1 bis 5.5 wiederholen Klasse 8 und 9 auf Prüfungsniveau.
+    // Die Kürzel meiden F, G, M und E: das Gleichungssystem heißt Y, das grafische Lösen R, die Ungleichung U, das Aufstellen B.
+    uk(1, 'Lineare Funktionen', {
+      L1: 'Ich kann die Steigung einer Geraden aus zwei Punkten berechnen, den y-Achsenabschnitt ablesen und die Gerade zeichnen.',
+      L2: 'Ich kann Geradengleichungen aus einem Punkt und der Steigung, aus zwei Punkten und zu parallelen und senkrechten Geraden aufstellen und Abstände und Steigungswinkel berechnen.',
+    }),
+    uk(2, 'Die quadratische Funktion y = ax² + c', {
+      A1: 'Ich kann Parabeln der Form y = ax² + c ihrer Gleichung zuordnen, Wertetabellen anlegen und beschreiben, wie a und c die Parabel verändern.',
+      A2: 'Ich kann bei y = ax² + c die Punktprobe machen, fehlende Koordinaten berechnen und a oder c bestimmen.',
+    }),
+    uk(3, 'Scheitelform. Normalform', {
+      S1: 'Ich kann den Scheitelpunkt aus der Scheitelform ablesen, die Parabel zeichnen und die Scheitelform aus dem Schaubild aufstellen.',
+      S2: 'Ich kann Normalform und Scheitelform ineinander umwandeln und eine fehlende Zahl der Gleichung aus einem Punkt bestimmen.',
+    }),
+    uk(4, 'Lineare Gleichungssysteme', {
+      Y1: 'Ich kann lineare Gleichungssysteme mit dem Gleichsetzungs-, Einsetzungs- und Additionsverfahren lösen, auch mit Klammern und Brüchen.',
+      Y2: 'Ich kann zu Sachaufgaben lineare Gleichungssysteme aufstellen und bestimmen, wie viele Lösungen ein Gleichungssystem hat.',
+    }),
+    uk(5, 'Schnittpunkte. Nullstellen', {
+      N1: 'Ich kann die Nullstellen und den Schnittpunkt mit der y-Achse einer Parabel berechnen und begründen, wie viele Nullstellen sie hat.',
+      N2: 'Ich kann die Schnittpunkte einer Parabel mit einer Geraden oder mit einer zweiten Parabel berechnen.',
+    }),
+    ex('Quadratische Gleichungen grafisch lösen', { R1: 'Ich kann quadratische Gleichungen grafisch lösen.' }),
+    ex('Quadratische Ungleichungen', { U1: 'Ich kann quadratische Ungleichungen mit den Nullstellen und der Öffnung der Parabel lösen.' }),
+    uk(6, 'Funktionsgleichungen aufstellen', {
+      B1: 'Ich kann Funktionsgleichungen von Geraden und Parabeln aus gegebenen Punkten aufstellen.',
+      B2: 'Ich kann Funktionsgleichungen von Parabeln mithilfe der Symmetrie aufstellen, zum Beispiel aus den Nullstellen oder aus einer Wertetabelle.',
+    }),
+    uk(7, PRUEFUNG, { P1: 'Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen.' }),
   ]],
   ['Zufall und Wahrscheinlichkeit', [
     uk(1, 'Einstufige Zufallsexperimente', ['Ich kenne die Grundbegriffe für Zufallsexperimente und kann die Wahrscheinlichkeit von Ereignissen berechnen.']),
@@ -186,6 +206,15 @@ const heft = {
   '10.4.4': 'Schreibe die Gleichung so auf, dass die Potenz allein steht, zum Beispiel 1,05ⁿ = 2. Notiere dann n = log(2) : log(1,05).',
   '10.4.X1': 'Schreibe in eine Tabelle, wie viel nach 1, 2 und 3 Halbwertzeiten noch da ist: die Hälfte, ein Viertel, ein Achtel.',
   '10.4.5': 'Schreibe zu jeder Teilaufgabe Grundwert, Prozentsatz oder Wachstumsfaktor auf. Prüfe am Ende, ob das Ergebnis zur Frage passt.',
+  '10.5.1': 'Schreibe die beiden Punkte untereinander. Bilde erst den Unterschied der y-Werte, dann den der x-Werte, und teile.',
+  '10.5.2': 'Lege eine Wertetabelle von x = −3 bis x = 3 an. Rechne erst x², dann mal a, dann plus c.',
+  '10.5.3': 'Schreibe die quadratische Ergänzung in drei Zeilen: ergänzen und abziehen, Klammer bilden, Scheitel ablesen.',
+  '10.5.4': 'Nummeriere die Gleichungen mit (1) und (2). Schreibe neben jede Zeile, was du machst: gleichsetzen, einsetzen oder addieren.',
+  '10.5.5': 'Setze die beiden rechten Seiten gleich und bringe alles auf eine Seite. Den y-Wert rechnest du mit der einfacheren Gleichung aus.',
+  '10.5.X1': 'Zeichne die Normalparabel mit Schablone oder Wertetabelle und dazu die Gerade. Lies die x-Werte der Kreuzungen ab.',
+  '10.5.X2': 'Skizziere die Parabel und markiere die Nullstellen auf der x-Achse. Färbe den Teil der x-Achse, über oder unter dem die Parabel liegt.',
+  '10.5.6': 'Schreibe für jeden Punkt eine Gleichung auf. Hast du zwei Unbekannte, brauchst du zwei Gleichungen.',
+  '10.5.7': 'Schreibe zu jeder Teilaufgabe die Gleichungen, die du benutzt. Zeichne eine Skizze ins Koordinatensystem und trage jeden Punkt ein.',
 };
 
 // Wortspeicher: Es zählt die früheste Stufe im ganzen Kapitel, und zwar je einzelnem Wort.
@@ -416,6 +445,71 @@ const wortspeicher = {
     w('Grundwert', 'F', 'Das Ganze, also 100 %.'),
     w('Inflation', 'M', 'Die Preise steigen von Jahr zu Jahr. Für das gleiche Geld bekommt man weniger.'),
   ],
+  '10.5.1': [
+    w('Steigung', 'F', 'Wie viel die Gerade nach oben oder unten geht, wenn du 1 nach rechts gehst. Kurz: m.'),
+    w('y-Achsenabschnitt', 'F', 'Die Stelle, an der die Gerade die y-Achse schneidet. Kurz: b.'),
+    w('Steigungsdreieck', 'F', 'Ein Dreieck an der Geraden: so weit nach rechts, so weit nach oben oder unten.'),
+    w('fallend', 'G', 'Eine Gerade fällt, wenn sie nach rechts nach unten geht. Ihre Steigung ist negativ.'),
+    w('Steigungswinkel', 'M', 'Der Winkel zwischen der Geraden und der x-Achse. Es gilt tan(α) = m.'),
+    w('Abstand', 'M', 'Die Länge der Strecke zwischen zwei Punkten. Du rechnest sie mit dem Satz des Pythagoras aus.'),
+  ],
+  '10.5.2': [
+    w('Parabel', 'F', 'Das Schaubild einer quadratischen Funktion. Es ist ein runder Bogen ohne Spitze.'),
+    w('Normalparabel', 'F', 'Die Parabel zu y = x². Ihr tiefster Punkt ist der Nullpunkt.'),
+    w('nach unten geöffnet', 'G', 'Die Parabel hat oben einen Scheitel und geht links und rechts nach unten. Das ist so, wenn a negativ ist.'),
+    w('gestreckt', 'G', 'Enger als die Normalparabel. Das ist so, wenn a größer als 1 oder kleiner als −1 ist.'),
+    w('gestaucht', 'G', 'Weiter als die Normalparabel. Das ist so, wenn a zwischen −1 und 1 liegt.'),
+    w('Punktprobe', 'M', 'Du setzt die Koordinaten eines Punkts in die Gleichung ein. Stimmt die Gleichung, liegt der Punkt auf dem Schaubild.'),
+  ],
+  '10.5.3': [
+    w('Scheitelpunkt', 'F', 'Der tiefste Punkt einer nach oben geöffneten Parabel oder der höchste Punkt einer nach unten geöffneten. Kurz: Scheitel.'),
+    w('verschoben', 'G', 'An eine andere Stelle gerückt, ohne die Form zu ändern.'),
+    w('Scheitelform', 'M', 'Die Gleichung y = (x − d)² + e. Aus ihr liest du den Scheitelpunkt S(d|e) ab.'),
+    w('Normalform', 'M', 'Die Gleichung y = x² + px + q. Vor x² steht 1, die Klammer ist aufgelöst.'),
+    w('quadratische Ergänzung', 'M', 'Du ergänzt (p : 2)² und ziehst es gleich wieder ab. So entsteht eine binomische Formel und daraus die Scheitelform.'),
+  ],
+  '10.5.4': [
+    w('Gleichungssystem', 'F', 'Zwei Gleichungen mit x und y, die zugleich gelten sollen.'),
+    w('Zahlenpaar', 'F', 'Zwei Zahlen (x; y), die zusammen eine Lösung bilden.'),
+    w('Gleichsetzungsverfahren', 'G', 'Beide Gleichungen nach y auflösen und die rechten Seiten gleichsetzen.'),
+    w('Einsetzungsverfahren', 'G', 'Eine Gleichung nach x oder y auflösen und in die andere einsetzen.'),
+    w('Additionsverfahren', 'G', 'Die Gleichungen so vervielfachen, dass beim Addieren eine Variable wegfällt.'),
+    w('Schnittpunkt', 'F', 'Ein Punkt, den zwei Schaubilder gemeinsam haben. Bei zwei Geraden sind seine Koordinaten die Lösung des Gleichungssystems.'),
+    w('vervielfachen', 'M', 'Jedes Glied einer Gleichung auf beiden Seiten mit derselben Zahl malnehmen.'),
+    w('Gegenzahlen', 'M', 'Zwei Zahlen, die sich nur im Vorzeichen unterscheiden, wie 3 und −3. Ihre Summe ist 0.'),
+  ],
+  '10.5.5': [
+    w('Nullstelle', 'F', 'Eine Stelle x, an der das Schaubild die x-Achse trifft. Dort ist y = 0.'),
+    w('Kreuzung', 'F', 'Ein Punkt, an dem sich zwei Schaubilder treffen.'),
+    w('gleichsetzen', 'G', 'Zwei Terme, die beide gleich y sind, miteinander gleich setzen.'),
+    w('Diskriminante', 'M', 'Die Zahl unter der Wurzel in der Lösungsformel. Sie sagt, wie viele Lösungen es gibt.'),
+    w('Berührpunkt', 'E', 'Der einzige gemeinsame Punkt, wenn sich zwei Schaubilder nur berühren.'),
+  ],
+  '10.5.X1': [
+    w('grafisch', 'F', 'Mit einer Zeichnung statt mit einer Rechnung.'),
+    w('Normalparabel', 'F', 'Die Parabel zu y = x². Ihr tiefster Punkt ist der Nullpunkt.'),
+    w('Schablone', 'G', 'Eine Normalparabel aus Pappe oder Kunststoff zum Nachzeichnen.'),
+    w('umstellen', 'M', 'Eine Gleichung so umformen, dass x² allein auf einer Seite steht.'),
+  ],
+  '10.5.X2': [
+    w('Ungleichung', 'F', 'Wie eine Gleichung, aber mit <, >, ≤ oder ≥ statt =.'),
+    w('zwischen', 'F', 'Alle Zahlen, die größer als die kleinere und kleiner als die größere Grenze sind.'),
+    w('außerhalb', 'G', 'Alle Zahlen, die kleiner als die kleinere oder größer als die größere Grenze sind.'),
+    w('Grenze', 'G', 'Die Zahl, an der die Lösungen anfangen oder aufhören. Bei < und > gehört sie nicht dazu.'),
+    w('Lösungsbereich', 'M', 'Alle Zahlen, die eine Ungleichung erfüllen, zusammen. Er hat eine oder zwei Grenzen.'),
+  ],
+  '10.5.6': [
+    w('Mitte', 'F', 'Die Stelle genau zwischen zwei Zahlen a und b. Du rechnest (a + b) : 2.'),
+    w('Symmetrieachse', 'G', 'Die senkrechte Gerade durch den Scheitelpunkt. Links und rechts davon sieht die Parabel gleich aus.'),
+    w('Bedingung', 'G', 'Eine Angabe, die die gesuchte Gleichung erfüllen muss, zum Beispiel ein Punkt, durch den sie geht.'),
+    w('symmetrisch', 'M', 'Spiegelbildlich: Zu gleichen y-Werten gehören x-Werte, die gleich weit vom Scheitel entfernt sind.'),
+  ],
+  '10.5.7': [
+    w('Formelsammlung', 'F', 'Ein Heft mit allen wichtigen Formeln. In der Prüfung darfst du sie benutzen.'),
+    w('Skizze', 'F', 'Eine schnelle Zeichnung ohne genaue Maße. An ihr trägst du ein, was gegeben und was gesucht ist.'),
+    w('Flächeneinheit', 'G', 'Ein Kästchen im Koordinatensystem mit der Seitenlänge 1. Kurz: FE.'),
+    w('Kontrollwert', 'M', 'Ein Zwischenergebnis, mit dem du prüfst, ob du richtig gerechnet hast.'),
+  ],
 };
 
 // Merkzettel je Lernziel (ADR 0056): eine Regel in höchstens zwei Sätzen und ein Beispiel. Jede Rechnung darin rechnet der Prüfer nach.
@@ -471,6 +565,22 @@ const merkzettel = {
   '10.4.4-L2': { regel: 'Stelle B₀ · qⁿ = Bₙ auf und rechne n = log(Bₙ : B₀) : log(q). „Zum ersten Mal“ heißt: auf volle Zeitschritte aufrunden.', beispiel: '1000 · 1,05ⁿ = 1500\n1,05ⁿ = 1,5\nn = log(1,5) : log(1,05) ≈ 8,3\nnach 9 Jahren' },
   '10.4.X1-H1': { regel: 'Nach jeder Halbwertzeit ist noch die Hälfte da, nach k Halbwertzeiten der Anteil (1⁄2)ᵏ. Die Verdopplungszeit ist n = log(2) : log(q).', beispiel: 'Halbwertzeit 8 Tage, B₀ = 80 mg\nnach 24 Tagen: 3 Halbwertzeiten\n80 · 0,5³ = 10 mg' },
   '10.4.5-P1': { regel: 'Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch den Faktor q, für eine Prognose rechnest du G · qⁿ.', beispiel: '614 Mio. €, jedes Jahr 12,25 % mehr\nnach 5 Jahren:\n614 · 1,1225⁵ ≈ 1094,2 Mio. €' },
+  // Kapitel 5 „Lineare und quadratische Funktionen“ (ADR 0090)
+  '10.5.1-L1': { regel: 'Steigung aus zwei Punkten: m = (y₂ − y₁) : (x₂ − x₁). Der y-Achsenabschnitt b ist der y-Wert bei x = 0.', beispiel: 'P(1|3) und Q(3|7)\nm = (7 − 3) : (3 − 1) = 2\ny = 2x + 1' },
+  '10.5.1-L2': { regel: 'Setze die Steigung und einen Punkt in y = mx + b ein und rechne b aus. Parallele Geraden haben dieselbe Steigung, für senkrechte gilt m₁ · m₂ = −1.', beispiel: 'm = 3, P(2|5)\n3 · 2 + b = 5, also b = −1\ny = 3x − 1' },
+  '10.5.2-A1': { regel: 'Ist a negativ, ist die Parabel nach unten geöffnet. Ist a größer als 1 oder kleiner als −1, ist sie gestreckt, zwischen −1 und 1 gestaucht. c verschiebt nach oben oder unten.', beispiel: 'y = 2x² − 1: gestreckt, S(0|−1)\ny = −0,5x² + 3: nach unten, gestaucht' },
+  '10.5.2-A2': { regel: 'Setze x ein, rechne x², nimm mal a und addiere c. Ist a oder c gesucht, setze einen Punkt ein und löse nach der Zahl auf.', beispiel: 'y = 0,5x² + 2, x = 4\n0,5 · 16 + 2 = 10\nP(2|11) auf y = ax² + 3: a · 4 + 3 = 11, also a = 2' },
+  '10.5.3-S1': { regel: 'Aus y = (x − d)² + e liest du den Scheitel S(d|e) ab. Minus in der Klammer heißt nach rechts, Plus nach links.', beispiel: 'y = (x − 3)² + 1: S(3|1)\ny = (x + 2)² − 4: S(−2|−4)\ny = −(x − 1)² + 5: S(1|5), nach unten' },
+  '10.5.3-S2': { regel: 'Normalform zu Scheitelform: (p : 2)² ergänzen und abziehen. Scheitelform zu Normalform: Klammer mit der binomischen Formel auflösen.', beispiel: 'y = x² − 6x + 5\ny = x² − 6x + 9 − 9 + 5\ny = (x − 3)² − 4' },
+  '10.5.4-Y1': { regel: 'Gleichsetzen, wenn beide Gleichungen nach y aufgelöst sind, einsetzen, wenn eine nach x oder y aufgelöst ist. Addieren, wenn vor einer Variable Gegenzahlen stehen.', beispiel: '(1) y = 2x + 1\n(2) y = −x + 7\n2x + 1 = −x + 7, also x = 2\ny = 5, Lösung (2; 5)' },
+  '10.5.4-Y2': { regel: 'Lege fest, wofür x und y stehen, und schreibe zu jeder Angabe eine Gleichung. Rechnung mit 0 = 5 heißt keine Lösung, mit 0 = 0 unendlich viele Lösungen.', beispiel: 'x Erwachsene, y Kinder\n(1) x + y = 7\n(2) 9x + 4y = 43\nLösung (3; 4)' },
+  '10.5.5-N1': { regel: 'Für die Nullstellen setzt du y = 0 und löst die quadratische Gleichung. Den Schnittpunkt mit der y-Achse bekommst du mit x = 0.', beispiel: 'y = x² − 4x + 3\nx² − 4x + 3 = 0\nx₁ = 3 und x₂ = 1\ny-Achse: (0|3)' },
+  '10.5.5-N2': { regel: 'Setze die rechten Seiten gleich, bringe alles auf eine Seite und löse die Gleichung. Die y-Werte rechnest du mit einer der beiden Gleichungen aus.', beispiel: 'x² − 1 = x + 1\nx² − x − 2 = 0\nx₁ = 2 und x₂ = −1\nS₁(2|3) und S₂(−1|0)' },
+  '10.5.X1-R1': { regel: 'Stelle die Gleichung so um, dass links x² steht: x² = −px − q. Die x-Werte der Kreuzungen von Normalparabel und Gerade sind die Lösungen.', beispiel: 'x² − x − 2 = 0\nx² = x + 2\nKreuzungen bei x = −1 und x = 2' },
+  '10.5.X2-U1': { regel: 'Bestimme die Nullstellen. Bei einer nach oben geöffneten Parabel liegen die Lösungen von „< 0“ zwischen den Nullstellen, die von „> 0“ außerhalb.', beispiel: 'x² − 4 < 0\nNullstellen −2 und 2\nLösung: −2 < x < 2' },
+  '10.5.6-B1': { regel: 'Setze jeden Punkt in die Gleichung mit den Unbekannten ein. Zwei Unbekannte brauchen zwei Punkte, dann löst du das Gleichungssystem.', beispiel: 'y = x² + px + q durch (0|3) und (1|0)\nq = 3\n0 = 1 + p + 3, also p = −4' },
+  '10.5.6-B2': { regel: 'Eine Parabel ist symmetrisch zu ihrer Symmetrieachse. Der Scheitel liegt in der Mitte zwischen zwei Punkten mit gleichem y-Wert, zum Beispiel zwischen den Nullstellen.', beispiel: 'Nullstellen 1 und 5\nMitte (1 + 5) : 2 = 3\ny = (x − 1)(x − 5) = (x − 3)² − 4' },
+  '10.5.7-P1': { regel: 'Lies die ganze Aufgabe, skizziere alle Schaubilder und bestimme zuerst die Gleichungen, dann Punkte, Strecken und Flächen. In der Prüfung heißen p und q oft b und c.', beispiel: 'y = x² + bx − 2 durch A(1|1)\n1 = 1 + b − 2, also b = 2\ny = x² + 2x − 2' },
 };
 
 // Voraussetzungen (ADR 0017): Lernziele, auf denen ein Lernziel aufbaut. Sie dürfen in früheren Klassenstufen liegen (ADR 0037).
@@ -525,6 +635,21 @@ const voraussetzungen = {
   '10.4.4-L2': ['10.4.4-L1', '10.4.3-W2'],
   '10.4.X1-H1': ['10.4.3-W1', '10.4.4-L1'],
   '10.4.5-P1': ['10.4.2-J2', '10.4.3-W2', '8.5.2-V2'],
+  '10.5.1-L1': ['8.3.3-P1', '8.3.4-L1', '8.3.4-L2'],
+  '10.5.1-L2': ['10.5.1-L1', '8.3.5-S2', '8.3.6-B2', '9.4.2-L2', '10.1.2-R2'],
+  '10.5.2-A1': ['9.5.1-P1', '9.5.2-A1'],
+  '10.5.2-A2': ['10.5.2-A1', '9.5.2-A2', '9.5.1-P2'],
+  '10.5.3-S1': ['9.5.3-S1', '9.5.3-S2', '10.5.2-A1'],
+  '10.5.3-S2': ['10.5.3-S1', '9.5.4-N1', '9.5.4-N2'],
+  '10.5.4-Y1': ['8.4.3-K1', '8.4.4-N1', '8.4.5-A1', '8.4.5-A2'],
+  '10.5.4-Y2': ['10.5.4-Y1', '8.4.6-L2', '8.4.4-N2'],
+  '10.5.5-N1': ['9.5.5-Z1', '9.5.5-Z2', '9.2.3-L1'],
+  '10.5.5-N2': ['10.5.5-N1', '9.5.6-K1', '9.5.6-K2'],
+  '10.5.X1-R1': ['10.5.5-N2', '9.5.1-P1'],
+  '10.5.X2-U1': ['10.5.5-N1', '8.1.X3-U1'],
+  '10.5.6-B1': ['10.5.1-L2', '10.5.3-S2', '10.5.4-Y1'],
+  '10.5.6-B2': ['10.5.6-B1', '10.5.5-N1'],
+  '10.5.7-P1': ['10.5.6-B2', '10.5.5-N2', '10.1.2-R2'],
 };
 
 // Grundlage (ADR 0015): der Baustein, den die Förderstufe F übt. Er steht im Hinweis für die Lehrkraft.
@@ -579,10 +704,25 @@ const grundlagen = {
   '10.4.4-L2': 'In einer Tabelle ablesen, nach wie vielen Zeitschritten ein Wert zum ersten Mal erreicht ist',
   '10.4.X1-H1': 'An Tabelle und Graph die Zeit ablesen, in der sich ein Bestand verdoppelt oder halbiert',
   '10.4.5-P1': 'Kurze Prüfungsaufgaben mit Tabelle oder Bild in einem Schritt lösen',
+  '10.5.1-L1': 'Am Steigungsdreieck zwischen zwei Gitterpunkten die Kästchen nach rechts und nach oben zählen und teilen',
+  '10.5.1-L2': 'Den y-Achsenabschnitt am Bild ablesen und mit der Steigung in y = mx + b einsetzen',
+  '10.5.2-A1': 'Die Normalparabel und eine Parabel mit a = 2 oder a = −1 im selben Bild vergleichen und die Wertetabelle ausfüllen',
+  '10.5.2-A2': 'Zu y = 2x² + 1 mit kleinen ganzen x die y-Werte ausrechnen und mit dem Punkt im Bild vergleichen',
+  '10.5.3-S1': 'Am Bild einer verschobenen Normalparabel den Scheitel ablesen und die Zahlen in y = (x − ▢)² + ▢ eintragen',
+  '10.5.3-S2': 'Eine Scheitelform mit der binomischen Formel als Lückentext ausmultiplizieren',
+  '10.5.4-Y1': 'Am Bild zweier Geraden den Schnittpunkt ablesen und das Zahlenpaar in beide Gleichungen einsetzen',
+  '10.5.4-Y2': 'Zu einer Sachaufgabe mit Tabelle das passende Zahlenpaar durch Probieren finden',
+  '10.5.5-N1': 'Am Bild ablesen, wo die Parabel die x-Achse trifft, und die Werte in die Gleichung einsetzen',
+  '10.5.5-N2': 'Am Bild die Kreuzungen einer Parabel mit einer Geraden ablesen und mit der Punktprobe prüfen',
+  '10.5.X1-R1': 'Am Bild der Normalparabel und einer Geraden die x-Werte der Kreuzungen ablesen',
+  '10.5.X2-U1': 'Am Bild einer Parabel ablesen, wo sie über und wo sie unter der x-Achse liegt',
+  '10.5.6-B1': 'Den y-Achsenabschnitt am Punkt auf der y-Achse ablesen und die Steigung am Steigungsdreieck',
+  '10.5.6-B2': 'Am Bild die Symmetrieachse in der Mitte zwischen den Nullstellen einzeichnen und den Scheitel ablesen',
+  '10.5.7-P1': 'Kurze Prüfungsaufgaben mit Bild in einem Schritt lösen',
 };
 
 // Bildungsplan 2016, Standards der Klassen 10 (Leitidee Raum und Form, Messen, Funktionaler Zusammenhang). Nummern nicht geprüft.
-const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
+const bp = Object.fromEntries(Object.keys(voraussetzungen).map((id) => [id, id.startsWith('10.5.') ? '3.3.4 Funktionaler Zusammenhang (lineare und quadratische Funktionen, lineare Gleichungssysteme), Nummer nicht geprüft' : id.startsWith('10.4.') ? '3.3.1 Zahl – Variable – Operation (Zinseszins, Logarithmus als Exponent) und 3.3.4 Funktionaler Zusammenhang (exponentielles Wachstum), Nummer nicht geprüft' : id.startsWith('10.3.') ? '3.3.2 Leitidee Messen und 3.3.3 Leitidee Raum und Form (Prisma, Zylinder, Pyramide, Kegel, Kugel, zusammengesetzte Körper), Nummer nicht geprüft' : id.startsWith('10.2.') ? '3.3.1 Zahl – Variable – Operation (Potenzen, Potenzgesetze, wissenschaftliche Schreibweise), Nummer nicht geprüft' : id.startsWith('10.1.6') ? '3.3.4 Funktionaler Zusammenhang (Sinusfunktion am Einheitskreis), Nummer nicht geprüft' : '3.3.2 Messen (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Nummer nicht geprüft']));
 
 // IDs: Kapitel "10.1", Unterkapitel "10.1.3", Abstecher "10.3.X1", Lernziel "10.1.3-A2". Unterkapitel ohne feine Lernziele haben "10.2.1-L1".
 export const kapitel = roh.map(([titel, unterkapitel], k) => {

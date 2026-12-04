@@ -5,7 +5,7 @@
 // „nach unten offen“; in 9.5.2 zeigt F auch Parabeln mit a = −1, 2 und 0,5, gerechnet wird mit ganzen Zahlen.
 // G: negative Zahlen, a = −1, 2 und 0,5. M: Dezimalzahlen, Rückwärtsaufgaben. E: Parameter, Fehlersuche, Begründen.
 
-import { S, H, T, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, y, gl, sf, pbild, NAMEN, zahl, termGl, aw, aussagen, auswahl, einfach,
+import { S as S9, H, T, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, y, gl, sf, pbild, NAMEN, zahl, termGl, aw, aussagen, auswahl, einfach,
   WERT, GL, BILD, FREI, PARAM, FORM, nurGanz } from './9-5-gemeinsam.mjs';
 import { bildVon, rech, rechnung, HW, lueckenGl, mTabelle, mScheitel, mZeichne, mKarten, mZuordnen, mGlAusBild, mPunktprobe, mPunkteWahl, mPunktAufParabel,
   mFehlendY, mFehlendX, mUrteilScheitel, urteil } from './9-5-muster.mjs';
@@ -83,7 +83,7 @@ const urteilVerschiebung = (n) => () => {
 };
 const falscheC = (f) => [[par(1, 0, -f.e), VZ], [par(1, f.e, 0), DE], [par(1, -f.e, 0), DE], [par(1, 0, f.e + 1), 'sach-falsche-rechnung']];
 
-export function parabeln9() {
+export function parabeln9(S = S9) {
   // ---------- P1 ----------
   S(P1, 'F', [mTabelle('F', zC('F')), mScheitel('F', zC('F'), { ausBild: false }), mZeichne('F', () => par(1, 0, zz(0, 3))), mGlAusBild('F', () => par(1, 0, zz(1, 4))), mZuordnen('F', zC3('F')), mKarten('F', () => par(1, 0, zz(1, 3)), falscheC)]);
   S(P1, 'G', [mTabelle('G', zC('G')), mScheitel('G', zC('G')), mZuordnen('G', zC3('G')), mZeichne('G', () => par(1, 0, wahl([-4, -3, -2, -1, 1, 2]))), verschieben('G', false), urteilVerschiebung('G')]);
@@ -262,4 +262,6 @@ export function parabeln9() {
   S(A2, 'G', [mFehlendY('G', zA2('G'), { x: () => wahl([-3, -2, -1, 2]), bild: true }), mPunktprobe('G', zA2('G')), aBestimmen('G', false), mTabelle('G', zA2('G')), mFehlendX('G', () => par(wahl([2, -2, 3]), 0, zz(-2, 2)), { dx: [1, 2], bild: true }), urteilMinus('G')]);
   S(A2, 'M', [mPunktprobe('M', zA2('M'), { x: () => wahl([-2, 2, 4]) }), aBestimmen('M', true), mFehlendX('M', () => par(wahl([0.5, 2, -0.5]), 0, wahl([-2, 1, 3])), { dx: [2, 4] }), mFehlendY('M', zA2('M'), { x: () => wahl([-3, -1, 1.5, 3]) }), aUndC('M'), urteilA2('M')]);
   S(A2, 'E', [aBestimmen('E', false), zweiPunkte('E'), mFehlendX('E', () => par(wahl([0.5, -0.5, 2, -2]), 0, wahl([-2, 1, 3])), { art: wahl([0, 2]), dx: [2, 4] }), aussagenA2('E'), aBestimmen('E', true), urteilA2E('E')]);
+  // Klasse 10 Kapitel 5 (ADR 0090) nutzt die Muster weiter: parabeln9(() => {}) liefert sie, ohne Aufgaben zu erzeugen.
+  return { A_G, A_M, A_E, falscheC, aAusBild, aBestimmen, aUndC, amWeitesten, aussagenA, aussagenA2, aussagenC, aussagenCAllgemein, aussagenPunkt, bereichA, beschreibe, cBestimmen, cVon, falscheA, glAusPunkten, urteilA, urteilA2, urteilA2E, urteilEinsetzen, urteilMinus, urteilVerschiebung, vergleich, verschieben, verschiebenBild, zA, zA2, zA3, zC, zC3, zweiPunkte };
 }

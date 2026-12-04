@@ -32,7 +32,7 @@ import { bruchEingabe, liesBruch, faerbenEingabe, faerbenLoesungBild } from './b
 import { NACHBESSERN, NACHBESSERN_HOECHSTENS } from './bruch.js';
 import { faerbenLoesung, bruchLoesung } from './bruch.js';
 import { periodeEingabe, liesPeriode, divisionBild } from './dezimalbilder.js';
-import { termEingabe, liesTermEingabe } from './termbilder.js';
+import { termEingabe, liesTermEingabe, TERMBILDER } from './termbilder.js';
 import { gleichungEingabe, liesGleichungEingabe } from './gleichungbilder.js';
 import { gleichungLoesung } from './gleichung.js';
 import { loesungenEingabe, liesLoesungenEingabe } from './quadratbilder.js';
@@ -1272,7 +1272,7 @@ export function eingabefelder(auf, a, gesperrt) {
       // Klasse 6 Kapitel 3 (ADR 0045): Bildkarten. Jede Antwort ist ein kleines Bild mit dem Buchstaben A, B, C …, am Handy zwei je Reihe.
       auf.optionen.some((o) => o.bild) ? h('div', { class: 'bildkarten' }, auf.optionen.map((o) => h('label', { class: 'option bildkarte' },
         h('input', { type: auf.mehrfach ? 'checkbox' : 'radio', name: 'option', value: o.text, disabled: gesperrt, checked: Boolean(letzte?.includes(o.text)) }),
-        h('span', { class: 'kartenname' }, o.text), h('span', { class: 'kartenbild' }, o.bild && kartenBild(o.bild)))))
+        h('span', { class: 'kartenname' }, o.text), h('span', { class: 'kartenbild' }, o.bild && (kartenBild(o.bild) ?? TERMBILDER[o.bild.art]?.(o.bild) ?? null)))))
         : auf.optionen.map((o) => h('label', { class: 'option' },
           h('input', { type: auf.mehrfach ? 'checkbox' : 'radio', name: 'option', value: o.text, disabled: gesperrt, checked: Boolean(letzte?.includes(o.text)) }), h('span', {}, o.text))));
     case 'luecken': {
@@ -1581,6 +1581,8 @@ function loesungstext(auf) {
     case 'luecken': {
       // Klasse 6, Kapitel 8 (ADR 0058): Beim erfundenen Datensatz ist die Lösung nur ein Beispiel.
       if (auf.datensatz) return `zum Beispiel ${Object.values(auf.luecken).map((l) => gliedere(l.loesung)).join(', ')}`;
+      // Klasse 10, Kapitel 5 (ADR 0090): Bei „Gib eine Parabel an, die …“ ist die Lösung nur ein Beispiel.
+      if (auf.offen) return `zum Beispiel ${auf.text.split(/(?<=[.?!:])\s+(?=\S)/).filter((t) => t.includes('{{')).join(' ').replace(/\{\{(\w+)\}\}/g, (_, n) => gliedere(auf.luecken[n].loesung)).replace(/[\s.]+$/, '')}`;
       const saetze = auf.text.split(/(?<=[.?!:])\s+(?=\S)/), mit = saetze.filter((t) => t.includes('{{'));
       return (mit.length ? mit : saetze).join(' ').replace(/\{\{(\w+)\}\}/g, (_, n) => (n.startsWith('hoch') ? M.hochzahl(auf.luecken[n].loesung) : gliedere(auf.luecken[n].loesung))).replace(/[\s.]+$/, '');
     }

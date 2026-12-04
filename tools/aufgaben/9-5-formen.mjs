@@ -5,7 +5,7 @@
 // V1: ablesen, zeichnen, a aus Scheitel und einem Punkt; „a ausklammern“ nur auf E.
 // „Scheitelform“, „Normalform“ und „quadratische Ergänzung“ stehen erst ab M im Text; auf F und G heißt es „Gleichung“.
 
-import { S, H, T, Z, opt, wahl, zz, mische, n2t, kn, kx, MINUS, pt, P, par, y, gl, sf, nf, pq, koeff, ausPQ, pbild, NAMEN, zahl, luecken, LK, termGl, lueckenNF, lueckenS,
+import { S as S9, H, T, Z, opt, wahl, zz, mische, n2t, kn, kx, MINUS, pt, P, par, y, gl, sf, nf, pq, koeff, ausPQ, pbild, NAMEN, zahl, luecken, LK, termGl, lueckenNF, lueckenS,
   aw, aussagen, einfach, WERT, GL, GLEICH, BILD, FREI, SCHEITEL, PARAM, FORM, nurGanz } from './9-5-gemeinsam.mjs';
 import { bildVon, rech, HW, lueckenGl, mTabelle, mScheitel, mScheitelMarkieren, mZeichne, mKarten, mZuordnen, mGlAusBild, mWahlAusBild, mPunktprobe, mFehlendY, mUrteilScheitel, urteil } from './9-5-muster.mjs';
 
@@ -30,7 +30,7 @@ const falscheS = (f) => [[par(f.a, -f.d, f.e), SVZ], [par(f.a, f.e, f.d), DE], [
 // Die Scheitelform kurz beschrieben: „um 2 nach rechts und 3 nach unten“.
 const verschiebung = (d, e) => [d ? `um ${n2t(Math.abs(d))} nach ${d > 0 ? 'rechts' : 'links'}` : null, e ? `um ${n2t(Math.abs(e))} nach ${e > 0 ? 'oben' : 'unten'}` : null].filter(Boolean).join(' und ');
 
-export function formen9() {
+export function formen9(S = S9) {
   // ---------- S1 ----------
   const achse = (n) => () => {
     const f = zS(n)();
@@ -331,4 +331,6 @@ export function formen9() {
   S(V1, 'G', [mScheitel('G', zV('G')), beschreibeV('G'), mZuordnen('G', zV3('G')), mZeichne('G', zeichneV('G')), mGlAusBild('G', () => par(wahl([2, -1, -2]), wahl([-2, -1, 1, 2]), zz(-2, 3)), { felder: ['a', 'd', 'e'], tipp: 'Lies den Scheitel ab. Gehe dann vom Scheitel 1 nach rechts: So weit geht es nach oben oder unten, so groß ist a.', beispiel: ['Scheitel (1|2), 1 nach rechts und 3 nach oben: y = 3(x − 1)² + 2.'], schritt: (f) => `S${pt(f.d, f.e)} und a = ${n2t(f.a)}.` }), mUrteilScheitel('G', zV('G'))]);
   S(V1, 'M', [mScheitel('M', zV('M')), aAusScheitelPunkt('M'), mKarten('M', zeichneV('M'), (f) => [[par(1 / f.a, f.d, f.e), AB], [par(-f.a, f.d, f.e), MQ], [par(f.a, -f.d, f.e), SVZ]]), mZeichne('M', zeichneV('M')), mGlAusBild('M', () => par(wahl([2, -2, 0.5, -0.5]), wahl([-2, -1, 1, 2]), zz(-2, 3))), aussagenV('M', false)]);
   S(V1, 'E', [ausklammern('E'), aAusScheitelPunkt('E'), mGlAusBild('E', () => par(wahl([0.5, -0.5, 3, -3, 1.5]), wahl([-2, -1, 1, 2]), zz(-3, 3))), urteilAusklammern('E'), mKarten('E', zeichneV('E'), (f) => [[par(1 / f.a, f.d, f.e), AB], [par(-f.a, f.d, f.e), MQ], [par(f.a, f.e, f.d), DE]]), aussagenV('E', true)]);
+  // Klasse 10 Kapitel 5 (ADR 0090) nutzt die Muster weiter: formen9(() => {}) liefert sie, ohne Aufgaben zu erzeugen.
+  return { falscheS, aAusScheitelPunkt, achse, achsenpunkt, ausScheitel, ausScheitelNF, ausZweiPunkten, ausklammern, ausmultiplizieren, aussagenN1, aussagenN2, aussagenS, aussagenS2, aussagenV, beschreibeV, beschreibeVerschiebung, dVon, eVon, ergaenzeLuecken, ergaenzeTerm, falscheN, fehlerzeile, heftN1, heftS2, mitteNullstellen, nfTerm, pqAusScheitel, qBeruehrt, qBestimmen, scheitelAusNF, scheitelBildNF, symmetrieNF, symmetriePunkte, urteilAufstellen, urteilAusklammern, urteilBinom, verschiebeNormal, verschobenerScheitel, wahlS, zN, zS, zS3, zSg, zV, zV3, zVz, zeichneV, zweiPunkteNF };
 }

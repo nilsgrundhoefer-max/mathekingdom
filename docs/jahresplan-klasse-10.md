@@ -96,15 +96,17 @@ Entfällt: EXTRA „Tabellenkalkulation“ und EXTRA „Alternative Anlageformen
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 5.1 | Lineare Funktionen |  | Ich kann Geradengleichungen aufstellen, die Steigung von Geraden berechnen und weiß, was der y-Achsenabschnitt ist. |
-| 5.2 | Die quadratische Funktion y = ax² + c |  | Ich kann quadratische Funktionen der Form y = ax² + c aufstellen und das entsprechende Schaubild zuordnen. |
-| 5.3 | Scheitelform. Normalform |  | Ich kenne die Normal- und die Scheitelform einer quadratischen Funktion und kann die Gleichungen ineinander umwandeln. |
-| 5.4 | Lineare Gleichungssysteme |  | Ich kann lineare Gleichungssysteme aufstellen und lösen. |
-| 5.5 | Schnittpunkte. Nullstellen |  | Ich kann die Nullstellen und die Schnittpunkte verschiedener Funktionen berechnen. |
-| 5.X1 | Quadratische Gleichungen grafisch lösen | EXTRA | Ich kann quadratische Gleichungen grafisch lösen. |
-| 5.X2 | Quadratische Ungleichungen | EXTRA | Ich kann quadratische Ungleichungen lösen. |
-| 5.6 | Funktionsgleichungen aufstellen |  | Ich kann Funktionsgleichungen mithilfe gegebener Punkte oder Symmetrieeigenschaften aufstellen. |
-| 5.7 | Prüfungsaufgaben |  | Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen. |
+| 5.1 | Lineare Funktionen |  | **L1** Ich kann die Steigung einer Geraden aus zwei Punkten berechnen, den y-Achsenabschnitt ablesen und die Gerade zeichnen.<br>**L2** Ich kann Geradengleichungen aus einem Punkt und der Steigung, aus zwei Punkten und zu parallelen und senkrechten Geraden aufstellen und Abstände und Steigungswinkel berechnen. |
+| 5.2 | Die quadratische Funktion y = ax² + c |  | **A1** Ich kann Parabeln der Form y = ax² + c ihrer Gleichung zuordnen, Wertetabellen anlegen und beschreiben, wie a und c die Parabel verändern.<br>**A2** Ich kann bei y = ax² + c die Punktprobe machen, fehlende Koordinaten berechnen und a oder c bestimmen. |
+| 5.3 | Scheitelform. Normalform |  | **S1** Ich kann den Scheitelpunkt aus der Scheitelform ablesen, die Parabel zeichnen und die Scheitelform aus dem Schaubild aufstellen.<br>**S2** Ich kann Normalform und Scheitelform ineinander umwandeln und eine fehlende Zahl der Gleichung aus einem Punkt bestimmen. |
+| 5.4 | Lineare Gleichungssysteme |  | **Y1** Ich kann lineare Gleichungssysteme mit dem Gleichsetzungs-, Einsetzungs- und Additionsverfahren lösen, auch mit Klammern und Brüchen.<br>**Y2** Ich kann zu Sachaufgaben lineare Gleichungssysteme aufstellen und bestimmen, wie viele Lösungen ein Gleichungssystem hat. |
+| 5.5 | Schnittpunkte. Nullstellen |  | **N1** Ich kann die Nullstellen und den Schnittpunkt mit der y-Achse einer Parabel berechnen und begründen, wie viele Nullstellen sie hat.<br>**N2** Ich kann die Schnittpunkte einer Parabel mit einer Geraden oder mit einer zweiten Parabel berechnen. |
+| 5.X1 | Quadratische Gleichungen grafisch lösen | EXTRA | **R1** Ich kann quadratische Gleichungen grafisch lösen. |
+| 5.X2 | Quadratische Ungleichungen | EXTRA | **U1** Ich kann quadratische Ungleichungen mit den Nullstellen und der Öffnung der Parabel lösen. |
+| 5.6 | Funktionsgleichungen aufstellen |  | **B1** Ich kann Funktionsgleichungen von Geraden und Parabeln aus gegebenen Punkten aufstellen.<br>**B2** Ich kann Funktionsgleichungen von Parabeln mithilfe der Symmetrie aufstellen, zum Beispiel aus den Nullstellen oder aus einer Wertetabelle. |
+| 5.7 | Prüfungsaufgaben |  | **P1** Ich kann Prüfungsaufgaben zu Parabeln, Geraden und Gleichungssystemen lösen. |
+
+Gebaut in Version 0.107 (ADR 0090): 15 Lernziele, zusammen 360 Aufgaben, 6 je Niveau und Lernziel. F und G wiederholen auf dem Niveau der Klassen 8 und 9 (F meist am Bild und mit ganzen Zahlen, G in geführten Schritten), M und E rechnen auf Prüfungsniveau mit quadratischer Ergänzung, Lösungsformel, Klammern und Brüchen, Parametern und Fehlersuche. Die Normalform heißt y = x² + px + q; nur in 5.6 und 5.7 auf M und E steht auch y = x² + bx + c wie in der Prüfung. Das Bild heißt Schaubild; bei Parabeln heißt es auf F und G „Kreuzung“, ab M „Schnittpunkt“, „Berührpunkt“ nur auf E. Der Taschenrechner ist nur ab M bei krummen Wurzeln, Abständen und Winkeln erlaubt (11 Aufgaben). Offene Aufgaben „Gib eine Parabel an, die …“ gibt es auf E. Im Abstecher „Quadratische Ungleichungen“ wird über die Nullstellen und die Öffnung gelöst, mit Zahlengeraden mit zwei Grenzen. Es gibt 12 Heftaufgaben, je eine auf M und E bei L2, S2, Y2, N2, B1 und P1. Die Prüfungsaufgaben in 5.7 sind auf F und G kurz, auf M und E lang mit Teilen a, b, c wie in der Prüfung 2023.
 
 ## Kapitel 6: Zufall und Wahrscheinlichkeit
 

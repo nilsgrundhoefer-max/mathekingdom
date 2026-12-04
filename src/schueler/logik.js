@@ -7,6 +7,7 @@ import { pruefeWinkel } from './winkel.js';
 import { pruefeTerm } from './term.js';
 import { pruefeGleichung } from './gleichung.js';
 import { pruefeLoesungen } from './quadrat.js';
+import { pruefeOffen } from './offen.js';
 import { pruefeGroesse } from './groessen.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseDezimal, pruefePeriode } from './bruch.js';
 
@@ -213,6 +214,8 @@ function pruefeRoh(aufgabe, eingabe) {
     case 'luecken': case 'tabelle': {
       // Klasse 6, Kapitel 8 (ADR 0058): Datensatz erfinden. Jede Zahlenreihe mit den verlangten Kenngrößen ist richtig.
       if (aufgabe.datensatz) return pruefeDatensatz(aufgabe, eingabe);
+      // Klasse 10, Kapitel 5 (ADR 0090): Gib eine Parabel an, die … Jeder Scheitel zählt, mit dem die Bedingungen gelten.
+      if (aufgabe.offen) return pruefeOffen(aufgabe, eingabe);
       // Klasse 6, Kapitel 6 (ADR 0049): Bei `reihenfolgeEgal` dürfen die Zahlen dieser Lücken in beliebiger Reihenfolge stehen (die drei Kanten eines Quaders).
       // Version 0.91 (Audit L013): In einer Stellentafel des Zweiersystems gibt es nur die Ziffern 0 und 1.
       if (aufgabe.nachweis?.some((n) => n?.art === 'tafel' && n.basis === 2) && Object.values(eingabe ?? {}).some((w) => /[2-9]/.test(String(w ?? '')))) return { richtig: false, fehlvorstellung: 'dual-ziffer' };

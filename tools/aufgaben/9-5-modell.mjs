@@ -5,7 +5,7 @@
 // auf der y-Achse liegen, E beurteilt Modellgrenzen. Taschenrechner nur auf M und E (Band), gerundet auf eine Stelle nach dem Komma, bei
 // mehreren Schritten mit Toleranz 0,1. Auf F heißt es noch nicht „Modell“ (Wortspeicher ab G). Heftaufgaben auf M und E in D1 und D2.
 
-import { S, H, T, Z, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, y, gl, sf, nf, pq, koeff, ausPQ, pbild, NAMEN, zahl, luecken, LK, termGl, lueckenS,
+import { S as S9, H, T, Z, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, y, gl, sf, nf, pq, koeff, ausPQ, pbild, NAMEN, zahl, luecken, LK, termGl, lueckenS,
   aw, aussagen, karten, einfach, nullstellenVon, WERT, GL, GLEICH, BILD, FREI, SCHEITEL, PARAM, NULLST, RUNDEN, LIEGT, nurGanz } from './9-5-gemeinsam.mjs';
 import { bildVon, rech, lueckenGl, urteil } from './9-5-muster.mjs';
 
@@ -23,7 +23,7 @@ const BOGEN_F = [[2, 4], [3, 9]], BOGEN_G = [[2, 4], [3, 9], [4, 8], [2, 8], [4,
 // Bogen mit der Mitte auf der y-Achse: Füße bei ±w, höchster Punkt (0|h); a = −h⁄w² ist eine „schöne“ Zahl.
 const MITTE = [[4, 4], [4, 8], [6, 9], [4, 12], [10, 5], [6, 18], [10, 20], [5, 10], [8, 16]];
 
-export function modell9() {
+export function modell9(S = S9) {
   // ---------- D1 ----------
   const OBJ = [['Ein Torbogen', 'Tor'], ['Ein Brückenbogen', 'Brücke'], ['Der Bogen eines Kellerfensters', 'Fenster'], ['Ein Tunneleingang', 'Tunnel']];
   const hoechster = (n, art) => () => {
@@ -218,4 +218,6 @@ export function modell9() {
   S(D2, 'G', [hoeheBei('G'), hoechsteHoehe('G'), weite('G'), durchfahrt('G'), wannHoehe('G'), urteilD2('G')]);
   S(D2, 'M', [hoeheBei('M'), weiteTR('M'), heftD2('M'), hoechsteHoehe('M', 'normal'), gehegeMax('M'), urteilD2('M')]);
   S(D2, 'E', [goldenGate('E'), bremsTR('E'), heftD2('E'), urteilModellE('E'), weiteTR('E'), aussagenD2('E')]);
+  // Klasse 10 Kapitel 5 (ADR 0090) nutzt die Muster weiter: modell9(() => {}) liefert sie, ohne Aufgaben zu erzeugen.
+  return { OBJ, aussagenD1, aussagenD2, bogenGl, bogenKarten, bremsA, bremsTR, durchfahrt, gehegeGl, gehegeMax, goldenGate, heftD1, heftD2, hoechsteHoehe, hoechster, hoeheBei, mitte, springD1, urteilD2, urteilGrenzen, urteilModellE, urteilScheitel, wahlBogen, wannHoehe, weite, weiteTR, wurfAufstellen, wurfTabelle };
 }

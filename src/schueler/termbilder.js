@@ -182,16 +182,26 @@ function termfeldBild(b) {
 // ---------- Ungleichung an der Zahlengeraden (Klasse 8, ADR 0068) ----------
 // b: { von, bis, grenze, richtung: 'links' | 'rechts', voll }: Alle Zahlen links oder rechts von der Grenze sind markiert.
 // Ein voller Punkt heißt: Die Grenze gehört dazu (≤, ≥). Ein leerer Kreis heißt: Sie gehört nicht dazu (<, >).
-export const ungleichungsText = (b) => `Zahlengerade von ${b.von} bis ${b.bis}. Markiert sind alle Zahlen ${b.richtung === 'links' ? 'links' : 'rechts'} von ${b.grenze}. Bei ${b.grenze} ist ein ${b.voll ? 'voller Punkt' : 'leerer Kreis'}.`.replace(/-/g, '−');
+// Klasse 10, Kapitel 5 (ADR 0090): Bei quadratischen Ungleichungen gibt es zwei Grenzen. richtung 'zwischen' markiert die Strecke von
+// grenze bis grenze2, richtung 'aussen' die beiden Strahlen links von grenze und rechts von grenze2.
+const minus = (x) => String(x).replace(/-/g, '−');
+export const ungleichungsText = (b) => (b.richtung === 'zwischen' || b.richtung === 'aussen'
+  ? `Zahlengerade von ${b.von} bis ${b.bis}. Markiert sind alle Zahlen ${b.richtung === 'zwischen' ? `zwischen ${b.grenze} und ${b.grenze2}` : `links von ${b.grenze} und rechts von ${b.grenze2}`}. Bei ${b.grenze} und ${b.grenze2} ist je ein ${b.voll ? 'voller Punkt' : 'leerer Kreis'}.`
+  : `Zahlengerade von ${b.von} bis ${b.bis}. Markiert sind alle Zahlen ${b.richtung === 'links' ? 'links' : 'rechts'} von ${b.grenze}. Bei ${b.grenze} ist ein ${b.voll ? 'voller Punkt' : 'leerer Kreis'}.`).replace(/-/g, '−');
 function ungleichungsBild(b) {
   const n = b.bis - b.von, u = Math.min(44, 440 / n), rand = 30, B = rand * 2 + n * u, H = 76, y = 34;
-  const X = (w) => Z(rand + (w - b.von) * u), ende = b.richtung === 'links' ? 8 : B - 8, pfeil = b.richtung === 'links' ? 1 : -1;
+  const X = (w) => Z(rand + (w - b.von) * u);
   const svg = s('svg', { class: 'termbild ungleichungsbild', viewBox: `0 0 ${Z(B)} ${H}`, role: 'img', 'aria-label': ungleichungsText(b) });
   svg.style.maxWidth = `${Z(B * 1.25)}px`;
   svg.append(s('line', { x1: 6, y1: y, x2: Z(B - 6), y2: y, class: 'achse' }), s('path', { d: `M ${Z(B - 6)} ${y} l -9 -5 v 10 z`, class: 'achsenspitze' }));
-  for (let w = b.von; w <= b.bis; w++) svg.append(s('line', { x1: X(w), y1: y - 6, x2: X(w), y2: y + 6, class: 'achse' }), s('text', { x: X(w), y: y + 26, 'text-anchor': 'middle', class: 'masszahl' }, String(w).replace('-', '−')));
-  svg.append(s('line', { x1: X(b.grenze), y1: y, x2: Z(ende + pfeil * 8), y2: y, class: 'bereich' }), s('path', { d: `M ${Z(ende)} ${y} l ${pfeil * 12} -7 v 14 z`, class: 'bereichsspitze' }),
-    s('circle', { cx: X(b.grenze), cy: y, r: 7, class: `grenzpunkt${b.voll ? ' voll' : ''}` }));
+  for (let w = b.von; w <= b.bis; w++) svg.append(s('line', { x1: X(w), y1: y - 6, x2: X(w), y2: y + 6, class: 'achse' }), s('text', { x: X(w), y: y + 26, 'text-anchor': 'middle', class: 'masszahl' }, minus(w)));
+  // Ein Strahl vom Grenzpunkt bis an den Rand, mit Spitze.
+  const strahl = (grenze, links) => { const ende = links ? 8 : B - 8, pfeil = links ? 1 : -1;
+    return [s('line', { x1: X(grenze), y1: y, x2: Z(ende + pfeil * 8), y2: y, class: 'bereich' }), s('path', { d: `M ${Z(ende)} ${y} l ${pfeil * 12} -7 v 14 z`, class: 'bereichsspitze' })]; };
+  const punkt = (grenze) => s('circle', { cx: X(grenze), cy: y, r: 7, class: `grenzpunkt${b.voll ? ' voll' : ''}` });
+  if (b.richtung === 'zwischen') svg.append(s('line', { x1: X(b.grenze), y1: y, x2: X(b.grenze2), y2: y, class: 'bereich' }), punkt(b.grenze), punkt(b.grenze2));
+  else if (b.richtung === 'aussen') svg.append(...strahl(b.grenze, true), ...strahl(b.grenze2, false), punkt(b.grenze), punkt(b.grenze2));
+  else svg.append(...strahl(b.grenze, b.richtung === 'links'), punkt(b.grenze));
   return h('figure', { class: 'datenbild termfigur' }, svg);
 }
 

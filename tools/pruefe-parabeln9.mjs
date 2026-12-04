@@ -94,7 +94,7 @@ export function aussageStimmt(text, f0) {
     if ((m = rest.match(new RegExp(`^liegt der Scheitel(?:punkt)? bei x = (${ZAHL})$`)))) { const s = scheitel(f); return Boolean(s) && gl(s.x, z(m[1])); }
     if ((m = rest.match(new RegExp(`^ist symmetrisch zur Geraden x = (${ZAHL})$`)))) { const s = scheitel(f); return Boolean(s) && gl(s.x, z(m[1])); }
     if (/^ist symmetrisch zur y-Achse$/.test(rest)) return gl(f.b, 0);
-    if ((m = rest.match(/^ist (gestaucht|gestreckt|nach oben geöffnet|nach unten geöffnet)$/))) return { gestaucht: Math.abs(f.a) < 1, gestreckt: Math.abs(f.a) > 1, 'nach oben geöffnet': f.a > 0, 'nach unten geöffnet': f.a < 0 }[m[1]];
+    if ((m = rest.match(/^ist (gestaucht|gestreckt|nach oben geöffnet|nach unten geöffnet|enger als die Normalparabel|weiter als die Normalparabel)$/))) return { gestaucht: Math.abs(f.a) < 1, gestreckt: Math.abs(f.a) > 1, 'nach oben geöffnet': f.a > 0, 'nach unten geöffnet': f.a < 0, 'enger als die Normalparabel': Math.abs(f.a) > 1, 'weiter als die Normalparabel': Math.abs(f.a) < 1 }[m[1]];
     if (/^berührt die x-Achse$/.test(rest)) return nullstellen(f).length === 1;
     if ((m = rest.match(new RegExp(`^erreicht y-Werte über (${ZAHL})$`)))) return f.a > 0 || scheitel(f).y > z(m[1]) + EPS;
     if ((m = t.match(new RegExp(`^Zum y-Wert (${ZAHL}) gibt es (zwei Punkte|genau einen Punkt|keinen Punkt) auf der Parabel$`)))) return loese({ ...f, c: f.c - z(m[1]) }).length === ['keinen Punkt', 'genau einen Punkt', 'zwei Punkte'].indexOf(m[2]);

@@ -6,7 +6,7 @@
 // heißt der Schnittpunkt „Kreuzung“. Ab M wird gerechnet (Eingabe zweier Punkte), E nimmt den Berührpunkt dazu.
 // Heftaufgaben auf M und E in Z1, Z2 und K1.
 
-import { S, H, T, Z, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, ger, y, gl, sf, nf, pq, koeff, ausPQ, pbild, ks, bereichFuer, NAMEN, zahl, luecken, LK, termGl,
+import { S as S9, H, T, Z, opt, wahl, zz, mische, n2t, kn, MINUS, pt, P, par, ger, y, gl, sf, nf, pq, koeff, ausPQ, pbild, ks, bereichFuer, NAMEN, zahl, luecken, LK, termGl,
   aw, aussagen, zuordnen, einfach, punkte, karten, nullstellen, schnittpunkte, nullstellenVon, pform, geradeLinie, istGerade,
   WERT, GL, GLEICH, BILD, FREI, NULLST, ANZAHL, SCHNITT, PARAM, LIEGT, nurGanz } from './9-5-gemeinsam.mjs';
 import { bildVon, rech, urteil } from './9-5-muster.mjs';
@@ -65,7 +65,7 @@ function paar(n, art, anzahl = 2) {
   return null;
 }
 
-export function nullstellen9() {
+export function nullstellen9(S = S9) {
   // ---------- Z1 ----------
   const ablesen = (n, art = 2) => () => {
     const r = n === 'F' ? zz(0, 3) : zz(-4, 2), s = art === 1 ? r : r + wahl([2, 4, 6]), f = art === 1 ? par(1, r, 0) : ausNull(r, s);
@@ -361,4 +361,6 @@ export function nullstellen9() {
   S(K2, 'G', [markiereKreuzungen('G', 'parabel'), kreuzungProbe('G', 'parabel'), kreuzungAblesen('G', 'parabel'), markiereKreuzungen('G', 'parabel', 1), anzahlKreuz('G', 'parabel'), urteilKreuz('G', 'parabel')]);
   S(K2, 'M', [rechnePaar('M', zPP('M', 'gleich'), { anzahl: 1 }), rechnePaar('M', zPP('M', 'auf'), { anzahl: 2 }), rechnePaar('M', zPP('M', 'auf')), rechnePaar('M', zPP('M', 'gleich')), rechnePaar('M', () => { const c = zz(-3, 2); return [par(1, 0, c), par(1, 0, c + zz(1, 4))]; }, { anzahl: 0 }), urteilNurX('M', 'parabel')]);
   S(K2, 'E', [rechnePaar('E', zPP('E', 'auf'), { anzahl: 2 }), rechnePaar('E', zPP('E', 'auf'), { anzahl: 1 }), rechnePaar('E', zPP('E', 'auf')), urteilNurX('E', 'parabel'), rechnePaar('E', zPP('E', 'gleich'), { anzahl: 1 }), aussagenK('E', 'parabel')]);
+  // Klasse 10 Kapitel 5 (ADR 0090) nutzt die Muster weiter: nullstellen9(() => {}) liefert sie, ohne Aufgaben zu erzeugen.
+  return { ANZ, SCHEITELN, W, ablesen, anzahlKreuz, anzahlWahl, ausNullstellen, ausklammernNS, aussagenK, aussagenZ1, aussagenZ2, bereichQ, beruehrB, diskriminante, formelNS, heftK1, heftZ1, heftZ2, kartenAnz, kindName, kreuzungAblesen, kreuzungProbe, markiereKreuzungen, markieren, nachObenSchieben, nsScheitel, qUndZweite, rechG, rechnePaar, scheitelGelenkt, tabelleNS, urteilAnz, urteilKreuz, urteilNS, urteilNurX, xQuadratC, zF, zG, zPG, zPH, zPP, zuordnenAnz };
 }

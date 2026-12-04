@@ -720,6 +720,13 @@ const KIND = {
   'halbwert-linear': 'Du halbierst jetzt nach jeder Halbwertzeit den Rest.',
   'verdopplung-hundert-durch-p': 'Du weißt jetzt: Die Verdopplung kommt früher als nach 100 : p Schritten.',
   'linear-exponentiell-verwechselt': 'Du prüfst jetzt: Kommt immer gleich viel dazu, oder wird immer mit der gleichen Zahl malgenommen?',
+  // Klasse 10, Kapitel 5 „Lineare und quadratische Funktionen“ (ADR 0090).
+  'ungl-eine-grenze': 'Du schaust jetzt auf beide Nullstellen: Die Lösung hat zwei Grenzen.',
+  'ungl-falsche-seite': 'Du schaust jetzt nach: Liegt die Parabel zwischen den Nullstellen über oder unter der x-Achse?',
+  'par-mitte-nullstellen': 'Du nimmst für den Scheitel jetzt die Mitte der beiden Nullstellen: (x₁ + x₂) : 2.',
+  'par-pq-aus-scheitelform': 'Du löst die Klammer jetzt erst auf und liest p und q dann ab.',
+  'abstand-ohne-wurzel': 'Du ziehst beim Abstand jetzt am Ende die Wurzel.',
+  'winkel-steigung-grad': 'Du rechnest den Winkel jetzt mit tan⁻¹ aus der Steigung aus.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1306,6 +1313,13 @@ export const fehlvorstellungen = {
   'halbwert-linear': fv('Meint, nach zwei Halbwertzeiten sei nichts mehr da (oder nach zwei Verdopplungszeiten das Dreifache).', 'Nach jeder Halbwertzeit halbiert sich der Rest: erst die Hälfte, dann ein Viertel, dann ein Achtel.'),
   'verdopplung-hundert-durch-p': fv('Rechnet die Verdopplungszeit als 100 : p, als würde der Zuwachs immer gleich bleiben.', 'Der Zuwachs wird jedes Mal größer. Deshalb verdoppelt sich der Bestand früher. Rechne mit qⁿ = 2.'),
   'linear-exponentiell-verwechselt': fv('Verwechselt lineares und exponentielles Wachstum.', 'Bilde die Unterschiede und die Quotienten der Werte. Gleicher Unterschied heißt linear, gleicher Quotient heißt exponentiell.'),
+  // Klasse 10, Kapitel 5 „Lineare und quadratische Funktionen“ (ADR 0090).
+  'ungl-eine-grenze': fv('Gibt bei einer quadratischen Ungleichung nur eine Grenze an (x > 3 statt x < −1 oder x > 3), als wäre sie linear.', 'Eine Parabel schneidet die x-Achse an zwei Stellen. Die Lösung einer quadratischen Ungleichung hat deshalb zwei Grenzen: Sie liegt zwischen den Nullstellen oder außerhalb.'),
+  'ungl-falsche-seite': fv('Nimmt bei einer quadratischen Ungleichung den falschen Bereich: zwischen den Nullstellen statt außerhalb oder umgekehrt.', 'Schau, wo die Parabel unter der x-Achse liegt (y < 0) und wo darüber (y > 0). Bei einer nach oben geöffneten Parabel liegt der Bereich mit y < 0 zwischen den Nullstellen.'),
+  'par-mitte-nullstellen': fv('Bestimmt die Stelle des Scheitels aus den Nullstellen falsch, zum Beispiel als halben Abstand (x₂ − x₁) : 2 oder als eine der Nullstellen.', 'Der Scheitel liegt genau in der Mitte zwischen den Nullstellen: x = (x₁ + x₂) : 2. Dann setzt du x ein und erhältst y.'),
+  'par-pq-aus-scheitelform': fv('Liest p und q der Normalform direkt aus der Scheitelform ab: Aus y = (x − 2)² + 3 wird y = x² − 2x + 3.', 'Löse die Klammer mit der binomischen Formel auf: (x − 2)² + 3 = x² − 4x + 4 + 3 = x² − 4x + 7.'),
+  'abstand-ohne-wurzel': fv('Rechnet beim Abstand zweier Punkte nur (Δx)² + (Δy)² oder Δx + Δy und vergisst die Wurzel.', 'Der Abstand ist die Hypotenuse im Steigungsdreieck: d = √((Δx)² + (Δy)²). Am Ende kommt die Wurzel.'),
+  'winkel-steigung-grad': fv('Nimmt beim Steigungswinkel die Steigung selbst als Winkel, rechnet tan(m) statt tan⁻¹(m) oder den Kehrwert.', 'Im Steigungsdreieck gilt tan(α) = Δy : Δx = m. Den Winkel bekommst du mit α = tan⁻¹(m).'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);

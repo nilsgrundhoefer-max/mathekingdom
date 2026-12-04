@@ -819,3 +819,26 @@ Nachweise in 10.4 (`tools/pruefe-exponential10.mjs`; der Prüfer rechnet mit `to
 | `aussagen`, `paare`, `frei` | Wie in 10.1. Neben `aussagen` braucht eine Ankreuzaufgabe einen Nachweis mit Rechnung oder Grund. |
 
 Regeln, die die Prüfung in 10.4 erzwingt: Jede Aufgabe sagt mit `taschenrechner`, ob der Taschenrechner erlaubt ist; „Runde …“ und `toleranz` gehören zusammen und passen zur Größe (Cent, eine Stelle, ganze Zahl); eine Rechnung, die ohne Taschenrechner zu schwer ist, fällt auf; auf F hat jede Aufgabe ein Bild oder eine Tabelle und keinen Anforderungsbereich III; nie „Wachstumsrate“, „Halbwertszeit“, „Hochzahl“ oder Funktionsschreibweise; „Abnahmefaktor“, „Anfangsbestand“, „lineares Wachstum“ und „Exponentialgleichung“ ab G; „Logarithmus“ und „log“ ab M; Heftaufgaben nur an den genannten Stellen; jede Zahl und jede Lücke ist durch einen Nachweis gedeckt; jede Wertetabelle, jede Kurve und jede Säule passt zur Rechnung; abgelesen wird nur an Gitterstellen.
+
+## Klasse 10 Kapitel 5: Lineare und quadratische Funktionen (ADR 0090)
+
+Das Kapitel benutzt die Formate und Nachweise der Klassen 8 und 9: 5.1 wie 8.3 (Geraden), 5.4 wie 8.4 (Gleichungssysteme), alle anderen Lernziele wie 9.5 (Parabeln, Nullstellen, Schnittpunkte, Eingaben `parabel`, `loesungen`). Neu sind:
+
+| Feld | Inhalt |
+|---|---|
+| `taschenrechner` | Bei jeder Aufgabe gesetzt. `true` nur auf M und E bei krummen Wurzeln, Abständen und Winkeln; `toleranz` nur mit Taschenrechner. |
+| `offen` | `{ a, bedingungen: [{ k: [A, B, C], anzahl }], fehlvorstellung? }` an einer Lückenaufgabe mit den Lücken `d` und `e` („Gib eine Parabel an, die …“, nur E). Das Kind tippt den Scheitel S(d\|e) der Parabel y = a(x − d)² + e. Richtig ist jeder Scheitel, mit dem die Parabel mit jedem Schaubild y = Ax² + Bx + C genau `anzahl` gemeinsame Punkte hat (0, 1 oder 2). Die Lösungen der Lücken sind ein Beispiel. Ausgewertet wird mit `src/schueler/offen.js`. |
+| `bild` (Art `ungleichungsbild`) | Wie in 8.1, dazu `richtung: "zwischen"` (Strecke von `grenze` bis `grenze2`) und `richtung: "aussen"` (Strahlen links von `grenze` und rechts von `grenze2`). Das Bild steht auch auf Bildkärtchen (`optionen[].bild`). |
+| `heftaufgabe` | Nur bei L2, S2, Y2, N2, B1 und P1 auf M und E; Format `luecken`, der Text beginnt mit „Im Heft:“ und nennt Kontrollwerte. |
+
+Nachweise in 10.5 (`tools/pruefe-funktionen10.mjs`; alle anderen Nachweise prüft der Prüfer der Klasse 8 oder 9, an den die Aufgabe geht):
+
+| Art | Bedeutung |
+|---|---|
+| `abstand` | `{ p: [x, y], q: [x, y], stellen, luecke? }`: Abstand der beiden Punkte, gerundet. |
+| `winkel` | `{ m, stellen, luecke? }`: Steigungswinkel der Geraden mit der Steigung m gegen die x-Achse (0° bis 90°); mit `rueck: α` statt `m` die Steigung zum Winkel. |
+| `flaeche` | `{ punkte: [[x, y], [x, y], [x, y]], stellen, luecke? }`: Flächeninhalt des Dreiecks. |
+| `ungleichung` | `{ f, zeichen, bereich, grenzen? }`: Lösung von f < 0, ≤ 0, > 0 oder ≥ 0 für die Parabel oder Gerade y = f. `bereich` ist `zwischen`, `aussen`, `keine`, `alle`, `ausser`, `punkt`, `links` oder `rechts`. Beim Ankreuzen wird jede Antwort gelesen („−1 < x < 3“, „x < −1 oder x > 3“, „keine Zahl“, „alle Zahlen außer 2“) oder ihr Bild ausgewertet; beim Lückentext die Zeile mit den Lücken. |
+| `offen` | `{}`: Das Beispiel erfüllt die Bedingungen und wird als richtig erkannt, ein Scheitel, der eine Bedingung verletzt, nicht. |
+
+Regeln, die die Prüfung in 10.5 erzwingt: `taschenrechner` an jeder Aufgabe, erst ab M; Toleranz nur mit Taschenrechner; Heftaufgaben nur an den genannten Stellen und mit „Im Heft:“; nie „Graph“ und nie f(x); bei Parabeln „Kreuzung“ auf F und G, „Schnittpunkt“ ab M; „Berührpunkt“ und „berührt“ nur auf E; Scheitelform, Normalform, quadratische Ergänzung, Lösungsformel und Diskriminante ab M; „y = x² + bx + c“ nur in 5.6 und 5.7 auf M und E; offene Aufgaben nur auf E.
