@@ -84397,58 +84397,18 @@
    "kompetenz": [
     "symbolisch"
    ],
-   "format": "zahl",
-   "text": "Jonas nimmt einen Kredit über 1800 € für 8 Monate auf. Der Zinssatz ist 11,5 % im Jahr.\nBerechne die Zinsen.\nRunde auf Cent.",
-   "loesung": 138,
-   "typischeFehler": [
-    {
-     "wert": 207,
-     "fehlvorstellung": "zins-zeit-vergessen"
-    },
-    {
-     "wert": 1656,
-     "fehlvorstellung": "zins-zeit-vergessen"
-    },
-    {
-     "wert": 1938,
-     "fehlvorstellung": "zins-statt-endkapital"
-    }
-   ],
-   "hilfen": {
-    "tipp": "Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch q, für die Prognose rechnest du mal qⁿ.",
-    "loesungsschritt": "Kläre für jede Teilaufgabe den Grundwert. Bilde den Faktor q und rechne vorwärts mit · qⁿ oder rückwärts mit : q."
-   },
-   "einheit": "€",
-   "nachweis": [
-    {
-     "art": "wert",
-     "term": "1800 · 11,5 : 100 · 8 : 12",
-     "stellen": 2
-    }
-   ],
-   "toleranz": 0.01,
-   "taschenrechner": true
-  },
-  {
-   "id": "10.4.5-P1-M-05",
-   "lernziel": "10.4.5-P1",
-   "niveau": "M",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
    "format": "luecken",
-   "text": "Im Heft: Ein Auto kostet neu 45 000 €. Es verliert jedes Jahr 22 % an Wert.\nBerechne den Wert nach 3 Jahren. Bestimme, nach wie vielen vollen Jahren das Auto zum ersten Mal weniger als die Hälfte wert ist. Schreibe Antwortsätze.\nRunde auf Cent.\nKontrollwert Wert nach 3 Jahren: {{a}} €\nKontrollwert volle Jahre: {{b}}",
+   "text": "Im Heft: Ein Auto kostet neu 18 000 €. Es verliert jedes Jahr 22 % an Wert.\nBerechne den Wert nach 3 Jahren. Bestimme, nach wie vielen vollen Jahren das Auto zum ersten Mal weniger als die Hälfte wert ist. Schreibe Antwortsätze.\nRunde auf Cent.\nKontrollwert Wert nach 3 Jahren: {{a}} €\nKontrollwert volle Jahre: {{b}}",
    "luecken": {
     "a": {
-     "loesung": "21354,84",
+     "loesung": "8541,94",
      "typischeFehler": [
       {
-       "wert": 15300,
+       "wert": 6120,
        "fehlvorstellung": "exp-linear-gerechnet"
       },
       {
-       "wert": "81713,16",
+       "wert": "32685,26",
        "fehlvorstellung": "exp-abnahme-faktor"
       }
      ],
@@ -84471,15 +84431,15 @@
    "nachweis": [
     {
      "art": "wert",
-     "term": "45000 · 0,78³",
+     "term": "18000 · 0,78³",
      "stellen": 2,
      "luecke": "a"
     },
     {
      "art": "schwelle",
-     "b0": 45000,
+     "b0": 18000,
      "q": 0.78,
-     "ziel": 22500,
+     "ziel": 9000,
      "strikt": true,
      "luecke": "b"
     }
@@ -84488,50 +84448,183 @@
    "heftaufgabe": true
   },
   {
+   "id": "10.4.5-P1-M-05",
+   "lernziel": "10.4.5-P1",
+   "niveau": "M",
+   "afb": 2,
+   "kompetenz": [
+    "symbolisch",
+    "kommunizieren"
+   ],
+   "format": "luecken",
+   "text": "Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 12,25 % Zuwachs im Jahr.\nBerechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029.\nRunde auf eine Stelle nach dem Komma.\na) Zuwachs von 2023 auf 2024: {{a}} %\nb) Mittlerer jährlicher Zuwachs: {{b}} %\nc) Prognose für 2029: {{c}}",
+   "luecken": {
+    "a": {
+     "loesung": 8,
+     "typischeFehler": [
+      {
+       "wert": "7,4",
+       "fehlvorstellung": "grundwert-prozentwert-vertauscht"
+      },
+      {
+       "wert": 42,
+       "fehlvorstellung": "prozentsatz-als-prozentwert"
+      }
+     ],
+     "toleranz": 0.1
+    },
+    "b": {
+     "loesung": "11,3",
+     "typischeFehler": [
+      {
+       "wert": "12,6",
+       "fehlvorstellung": "exp-linear-gerechnet"
+      },
+      {
+       "wert": "37,8",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ],
+     "toleranz": 0.1
+    },
+    "c": {
+     "loesung": "1006,9",
+     "typischeFehler": [
+      {
+       "wert": "911,1",
+       "fehlvorstellung": "exp-linear-gerechnet"
+      },
+      {
+       "wert": "634,2",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ],
+     "toleranz": 0.1
+    }
+   },
+   "hilfen": {
+    "tipp": "Der mittlere jährliche Zuwachs gehört zum Faktor q mit q³ = Endwert : Anfangswert. Ziehe die dritte Wurzel.",
+    "loesungsschritt": "q³ = Wert 2024 : Wert 2021. Der Zuwachs in Prozent ist dann (q − 1) · 100."
+   },
+   "bild": {
+    "art": "saeulen",
+    "titel": "Follower eines Kanals",
+    "einheit": "Follower in Tausend",
+    "max": 700,
+    "schritt": 100,
+    "werteZeigen": true,
+    "saeulen": [
+     {
+      "name": "2021",
+      "wert": 410
+     },
+     {
+      "name": "2022",
+      "wert": 459
+     },
+     {
+      "name": "2023",
+      "wert": 523
+     },
+     {
+      "name": "2024",
+      "wert": 565
+     }
+    ]
+   },
+   "nachweis": [
+    {
+     "art": "wert",
+     "term": "(565 − 523) : 523 · 100",
+     "stellen": 1,
+     "luecke": "a"
+    },
+    {
+     "art": "wert",
+     "term": "(∛(565 : 410) − 1) · 100",
+     "stellen": 1,
+     "luecke": "b"
+    },
+    {
+     "art": "wert",
+     "term": "565 · 1,1225⁵",
+     "stellen": 1,
+     "luecke": "c"
+    }
+   ],
+   "taschenrechner": true
+  },
+  {
    "id": "10.4.5-P1-M-06",
    "lernziel": "10.4.5-P1",
    "niveau": "M",
    "afb": 3,
    "kompetenz": [
-    "argumentieren"
+    "symbolisch"
    ],
-   "format": "auswahl",
-   "text": "Bei einer Inflation von 2 % steigen die Preise jedes Jahr um 2 %. Emre sagt: „Dann ist in 20 Jahren alles um 40 % teurer.“\nBeurteile die Aussage.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "Stimmt nicht. Richtig sind 45,7 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-schritt-vergessen"
+   "format": "luecken",
+   "text": "Paul will 8000 € für 5 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 3,2 % Zinsen im Jahr. Angebot B zahlt 2,9 % Zinsen im Jahr und am Ende einmal 150 € Bonus.\nBerechne das Endkapital beider Angebote und den Vorteil des besseren Angebots.\nRunde auf Cent.\na) Angebot A: {{a}} €\nb) Angebot B: {{b}} €\nc) Angebot B bringt {{c}} € mehr.",
+   "luecken": {
+    "a": {
+     "loesung": "9364,58",
+     "typischeFehler": [
+      {
+       "wert": 9280,
+       "fehlvorstellung": "zins-zinseszins-linear"
+      }
+     ],
+     "toleranz": 0.01
     },
-    {
-     "text": "Stimmt.",
-     "richtig": false,
-     "fehlvorstellung": "exp-linear-gerechnet"
+    "b": {
+     "loesung": "9379,26",
+     "typischeFehler": [
+      {
+       "wert": "9229,26",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      },
+      {
+       "wert": "9402,31",
+       "fehlvorstellung": "sach-frage-verfehlt"
+      }
+     ],
+     "toleranz": 0.01
     },
-    {
-     "text": "Stimmt nicht. Richtig sind 48,6 %.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt nicht. Richtig sind 148,6 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-frage-verfehlt"
+    "c": {
+     "loesung": "14,68",
+     "typischeFehler": [
+      {
+       "wert": "135,32",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ],
+     "toleranz": 0.01
     }
-   ],
+   },
    "hilfen": {
     "tipp": "Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch q, für die Prognose rechnest du mal qⁿ.",
     "loesungsschritt": "Kläre für jede Teilaufgabe den Grundwert. Bilde den Faktor q und rechne vorwärts mit · qⁿ oder rückwärts mit : q."
    },
-   "taschenrechner": true,
    "nachweis": [
     {
-     "art": "urteil",
-     "term": "(1,02²⁰ − 1) · 100",
-     "behauptet": 40,
-     "stellen": 1
+     "art": "wert",
+     "term": "8000 · 1,032⁵",
+     "stellen": 2,
+     "luecke": "a"
+    },
+    {
+     "art": "wert",
+     "term": "8000 · 1,029⁵ + 150",
+     "stellen": 2,
+     "luecke": "b"
+    },
+    {
+     "art": "wert",
+     "term": "8000 · 1,029⁵ + 150 − 8000 · 1,032⁵",
+     "stellen": 2,
+     "luecke": "c"
     }
-   ]
+   ],
+   "taschenrechner": true
   },
   {
    "id": "10.4.5-P1-E-01",
@@ -84578,207 +84671,25 @@
    "niveau": "E",
    "afb": 2,
    "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
-   ],
-   "format": "luecken",
-   "text": "Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 8,5 % Zuwachs im Jahr.\nBerechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029.\nRunde auf eine Stelle nach dem Komma.\na) Zuwachs von 2023 auf 2024: {{a}} %\nb) Mittlerer jährlicher Zuwachs: {{b}} %\nc) Prognose für 2029: {{c}}",
-   "luecken": {
-    "a": {
-     "loesung": "7,9",
-     "typischeFehler": [
-      {
-       "wert": "7,4",
-       "fehlvorstellung": "grundwert-prozentwert-vertauscht"
-      },
-      {
-       "wert": 47,
-       "fehlvorstellung": "prozentsatz-als-prozentwert"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "b": {
-     "loesung": 10,
-     "typischeFehler": [
-      {
-       "wert": 11,
-       "fehlvorstellung": "exp-linear-gerechnet"
-      },
-      {
-       "wert": "33,1",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "c": {
-     "loesung": "960,8",
-     "typischeFehler": [
-      {
-       "wert": "910,6",
-       "fehlvorstellung": "exp-linear-gerechnet"
-      },
-      {
-       "wert": "693,3",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.1
-    }
-   },
-   "hilfen": {
-    "tipp": "Der mittlere jährliche Zuwachs gehört zum Faktor q mit q³ = Endwert : Anfangswert. Ziehe die dritte Wurzel."
-   },
-   "bild": {
-    "art": "saeulen",
-    "titel": "Follower eines Kanals",
-    "einheit": "Follower in Tausend",
-    "max": 700,
-    "schritt": 100,
-    "werteZeigen": true,
-    "saeulen": [
-     {
-      "name": "2021",
-      "wert": 480
-     },
-     {
-      "name": "2022",
-      "wert": 538
-     },
-     {
-      "name": "2023",
-      "wert": 592
-     },
-     {
-      "name": "2024",
-      "wert": 639
-     }
-    ]
-   },
-   "nachweis": [
-    {
-     "art": "wert",
-     "term": "(639 − 592) : 592 · 100",
-     "stellen": 1,
-     "luecke": "a"
-    },
-    {
-     "art": "wert",
-     "term": "(∛(639 : 480) − 1) · 100",
-     "stellen": 1,
-     "luecke": "b"
-    },
-    {
-     "art": "wert",
-     "term": "639 · 1,085⁵",
-     "stellen": 1,
-     "luecke": "c"
-    }
-   ],
-   "taschenrechner": true
-  },
-  {
-   "id": "10.4.5-P1-E-03",
-   "lernziel": "10.4.5-P1",
-   "niveau": "E",
-   "afb": 2,
-   "kompetenz": [
-    "symbolisch"
-   ],
-   "format": "luecken",
-   "text": "Noah will 8000 € für 6 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 3,2 % Zinsen im Jahr. Angebot B zahlt 2,5 % Zinsen im Jahr und am Ende einmal 100 € Bonus.\nBerechne das Endkapital beider Angebote und den Vorteil des besseren Angebots.\nRunde auf Cent.\na) Angebot A: {{a}} €\nb) Angebot B: {{b}} €\nc) Angebot A bringt {{c}} € mehr.",
-   "luecken": {
-    "a": {
-     "loesung": "9664,25",
-     "typischeFehler": [
-      {
-       "wert": 9536,
-       "fehlvorstellung": "zins-zinseszins-linear"
-      }
-     ],
-     "toleranz": 0.01
-    },
-    "b": {
-     "loesung": "9377,55",
-     "typischeFehler": [
-      {
-       "wert": "9277,55",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      },
-      {
-       "wert": "9393,52",
-       "fehlvorstellung": "sach-frage-verfehlt"
-      }
-     ],
-     "toleranz": 0.01
-    },
-    "c": {
-     "loesung": "286,7",
-     "typischeFehler": [
-      {
-       "wert": "386,7",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.01
-    }
-   },
-   "hilfen": {
-    "tipp": "Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren."
-   },
-   "nachweis": [
-    {
-     "art": "wert",
-     "term": "8000 · 1,032⁶",
-     "stellen": 2,
-     "luecke": "a"
-    },
-    {
-     "art": "wert",
-     "term": "8000 · 1,025⁶ + 100",
-     "stellen": 2,
-     "luecke": "b"
-    },
-    {
-     "art": "wert",
-     "term": "8000 · 1,032⁶ − (8000 · 1,025⁶ + 100)",
-     "stellen": 2,
-     "luecke": "c"
-    }
-   ],
-   "taschenrechner": true
-  },
-  {
-   "id": "10.4.5-P1-E-04",
-   "lernziel": "10.4.5-P1",
-   "niveau": "E",
-   "afb": 3,
-   "kompetenz": [
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Der Wert einer Maschine sinkt 2 Jahre lang jedes Jahr um 10 %. Lina sagt: „Insgesamt ist der Wert um 20 % gesunken.“\nBeurteile die Aussage.",
+   "text": "Der Wert einer Maschine sinkt 2 Jahre lang jedes Jahr um 25 %. Lena sagt: „Insgesamt ist der Wert um 50 % gesunken.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt nicht. Richtig sind 19 %.",
+     "text": "Stimmt nicht. Richtig sind 43,8 %.",
      "richtig": true
     },
     {
-     "text": "Stimmt nicht. Richtig sind 10 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "text": "Stimmt nicht. Richtig sind 81 %.",
+     "text": "Stimmt nicht. Richtig sind 56,3 %.",
      "richtig": false,
      "fehlvorstellung": "sach-frage-verfehlt"
     },
     {
-     "text": "Stimmt nicht. Richtig sind 21 %.",
+     "text": "Stimmt nicht. Richtig sind 25 %.",
      "richtig": false,
-     "fehlvorstellung": "exp-abnahme-faktor"
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
      "text": "Stimmt.",
@@ -84793,14 +84704,14 @@
    "nachweis": [
     {
      "art": "urteil",
-     "term": "(1 − 0,9²) · 100",
-     "behauptet": 20,
+     "term": "(1 − 0,75²) · 100",
+     "behauptet": 50,
      "stellen": 1
     }
    ]
   },
   {
-   "id": "10.4.5-P1-E-05",
+   "id": "10.4.5-P1-E-03",
    "lernziel": "10.4.5-P1",
    "niveau": "E",
    "afb": 2,
@@ -84808,17 +84719,17 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Eine Stadt hat 42 000 Einwohner. Die Zahl wächst jedes Jahr um 1,4 %.\nStelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 63 000 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre.\nRunde auf eine ganze Zahl.\nKontrollwert Prognose für 10 Jahre: {{a}}\nKontrollwert volle Jahre: {{b}}",
+   "text": "Im Heft: Eine Stadt hat 58 000 Einwohner. Die Zahl wächst jedes Jahr um 1,4 %.\nStelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 87 000 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre.\nRunde auf eine ganze Zahl.\nKontrollwert Prognose für 10 Jahre: {{a}}\nKontrollwert volle Jahre: {{b}}",
    "luecken": {
     "a": {
-     "loesung": 48265,
+     "loesung": 66651,
      "typischeFehler": [
       {
-       "wert": 47880,
+       "wert": 66120,
        "fehlvorstellung": "exp-linear-gerechnet"
       },
       {
-       "wert": 42588,
+       "wert": 58812,
        "fehlvorstellung": "sach-schritt-vergessen"
       }
      ],
@@ -84844,15 +84755,15 @@
    "nachweis": [
     {
      "art": "wert",
-     "term": "42000 · 1,014¹⁰",
+     "term": "58000 · 1,014¹⁰",
      "stellen": 0,
      "luecke": "a"
     },
     {
      "art": "schwelle",
-     "b0": 42000,
+     "b0": 58000,
      "q": 1.014,
-     "ziel": 63000,
+     "ziel": 87000,
      "strikt": true,
      "luecke": "b"
     }
@@ -84861,7 +84772,7 @@
    "heftaufgabe": true
   },
   {
-   "id": "10.4.5-P1-E-06",
+   "id": "10.4.5-P1-E-04",
    "lernziel": "10.4.5-P1",
    "niveau": "E",
    "afb": 3,
@@ -84873,6 +84784,10 @@
    "mehrfach": true,
    "optionen": [
     {
+     "text": "Bei 2 % Inflation im Jahr sind die Preise nach 35 Jahren etwa doppelt so hoch.",
+     "richtig": true
+    },
+    {
      "text": "Eine Erhöhung um 20 % wird durch eine Senkung um 20 % genau ausgeglichen.",
      "richtig": false,
      "fehlvorstellung": "alter-grundwert"
@@ -84883,15 +84798,11 @@
      "fehlvorstellung": "zins-zinseszins-linear"
     },
     {
-     "text": "Der Faktor 1,0225 gehört zu einer Zunahme um 2,25 %.",
-     "richtig": true
-    },
-    {
      "text": "Eine Erhöhung um 25 % wird durch eine Senkung um 20 % genau ausgeglichen.",
      "richtig": true
     },
     {
-     "text": "Bei 2 % Inflation im Jahr sind die Preise nach 35 Jahren etwa doppelt so hoch.",
+     "text": "Der Faktor 1,0225 gehört zu einer Zunahme um 2,25 %.",
      "richtig": true
     }
    ],
@@ -84913,6 +84824,82 @@
      "art": "aussagen"
     }
    ]
+  },
+  {
+   "id": "10.4.5-P1-E-05",
+   "lernziel": "10.4.5-P1",
+   "niveau": "E",
+   "afb": 2,
+   "kompetenz": [
+    "argumentieren"
+   ],
+   "format": "auswahl",
+   "text": "Bei einer Inflation von 2 % steigen die Preise jedes Jahr um 2 %. Elif sagt: „Dann ist in 20 Jahren alles um 40 % teurer.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt nicht. Richtig sind 45,7 %.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Stimmt nicht. Richtig sind 48,6 %.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "exp-linear-gerechnet"
+    },
+    {
+     "text": "Stimmt nicht. Richtig sind 148,6 %.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren."
+   },
+   "taschenrechner": true,
+   "nachweis": [
+    {
+     "art": "urteil",
+     "term": "(1,02²⁰ − 1) · 100",
+     "behauptet": 40,
+     "stellen": 1
+    }
+   ]
+  },
+  {
+   "id": "10.4.5-P1-E-06",
+   "lernziel": "10.4.5-P1",
+   "niveau": "E",
+   "afb": 3,
+   "kompetenz": [
+    "symbolisch"
+   ],
+   "format": "zahl",
+   "text": "Ali will 12 000 € für 6 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot B zahlt 2,5 % Zinsen im Jahr und am Ende einmal 250 € Bonus. Angebot A zahlt keinen Bonus.\nBerechne den Zinssatz, den Angebot A zahlen muss, damit beide Angebote gleich viel bringen.\nRunde auf eine Stelle nach dem Komma.",
+   "loesung": "2,8",
+   "typischeFehler": [
+    {
+     "wert": "18,1",
+     "fehlvorstellung": "exp-mal-n"
+    }
+   ],
+   "hilfen": {
+    "tipp": "Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren."
+   },
+   "einheit": "%",
+   "taschenrechner": true,
+   "nachweis": [
+    {
+     "art": "wert",
+     "term": "(⁶√((12000 · 1,025⁶ + 250) : 12000) − 1) · 100",
+     "stellen": 1
+    }
+   ],
+   "toleranz": 0.1
   },
   {
    "id": "10.5.1-L1-F-01",
@@ -153718,45 +153705,106 @@
    "niveau": "M",
    "afb": 3,
    "kompetenz": [
-    "argumentieren"
+    "symbolisch",
+    "kommunizieren"
    ],
-   "format": "auswahl",
-   "text": "Bei einer Inflation von 4 % steigen die Preise jedes Jahr um 4 %. Ida sagt: „Dann ist in 10 Jahren alles um 40 % teurer.“\nBeurteile die Aussage.",
-   "mehrfach": false,
-   "optionen": [
-    {
-     "text": "Stimmt nicht. Richtig sind 148 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-frage-verfehlt"
+   "format": "luecken",
+   "text": "Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 10,5 % Zuwachs im Jahr.\nBerechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029.\nRunde auf eine Stelle nach dem Komma.\na) Zuwachs von 2023 auf 2024: {{a}} %\nb) Mittlerer jährlicher Zuwachs: {{b}} %\nc) Prognose für 2029: {{c}}",
+   "luecken": {
+    "a": {
+     "loesung": "7,9",
+     "typischeFehler": [
+      {
+       "wert": "7,3",
+       "fehlvorstellung": "grundwert-prozentwert-vertauscht"
+      },
+      {
+       "wert": 39,
+       "fehlvorstellung": "prozentsatz-als-prozentwert"
+      }
+     ],
+     "toleranz": 0.1
     },
-    {
-     "text": "Stimmt nicht. Richtig sind 42,3 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-schritt-vergessen"
+    "b": {
+     "loesung": 9,
+     "typischeFehler": [
+      {
+       "wert": "9,8",
+       "fehlvorstellung": "exp-linear-gerechnet"
+      },
+      {
+       "wert": "29,5",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     },
-    {
-     "text": "Stimmt nicht. Richtig sind 48 %.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt.",
-     "richtig": false,
-     "fehlvorstellung": "exp-linear-gerechnet"
+    "c": {
+     "loesung": "874,8",
+     "typischeFehler": [
+      {
+       "wert": "809,8",
+       "fehlvorstellung": "exp-linear-gerechnet"
+      },
+      {
+       "wert": "586,8",
+       "fehlvorstellung": "sach-schritt-vergessen"
+      }
+     ],
+     "toleranz": 0.1
     }
-   ],
-   "hilfen": {
-    "tipp": "Zuwachs in Prozent: Unterschied geteilt durch den alten Wert. Rückwärts teilst du durch q, für die Prognose rechnest du mal qⁿ.",
-    "loesungsschritt": "Kläre für jede Teilaufgabe den Grundwert. Bilde den Faktor q und rechne vorwärts mit · qⁿ oder rückwärts mit : q."
    },
-   "taschenrechner": true,
+   "hilfen": {
+    "tipp": "Der mittlere jährliche Zuwachs gehört zum Faktor q mit q³ = Endwert : Anfangswert. Ziehe die dritte Wurzel.",
+    "loesungsschritt": "q³ = Wert 2024 : Wert 2021. Der Zuwachs in Prozent ist dann (q − 1) · 100."
+   },
+   "bild": {
+    "art": "saeulen",
+    "titel": "Verkaufte E-Bikes",
+    "einheit": "E-Bikes in Tausend",
+    "max": 600,
+    "schritt": 100,
+    "werteZeigen": true,
+    "saeulen": [
+     {
+      "name": "2021",
+      "wert": 410
+     },
+     {
+      "name": "2022",
+      "wert": 447
+     },
+     {
+      "name": "2023",
+      "wert": 492
+     },
+     {
+      "name": "2024",
+      "wert": 531
+     }
+    ]
+   },
    "nachweis": [
     {
-     "art": "urteil",
-     "term": "(1,04¹⁰ − 1) · 100",
-     "behauptet": 40,
-     "stellen": 1
+     "art": "wert",
+     "term": "(531 − 492) : 492 · 100",
+     "stellen": 1,
+     "luecke": "a"
+    },
+    {
+     "art": "wert",
+     "term": "(∛(531 : 410) − 1) · 100",
+     "stellen": 1,
+     "luecke": "b"
+    },
+    {
+     "art": "wert",
+     "term": "531 · 1,105⁵",
+     "stellen": 1,
+     "luecke": "c"
     }
    ],
+   "taschenrechner": true,
    "pruefer": {
     "lernziel": "10.4.5-P1",
     "niveau": "M"
@@ -153813,105 +153861,34 @@
    "niveau": "E",
    "afb": 2,
    "kompetenz": [
-    "symbolisch",
-    "kommunizieren"
+    "symbolisch"
    ],
-   "format": "luecken",
-   "text": "Das Diagramm zeigt die Jahre 2021 bis 2024. Für die Zukunft rechnet man mit 10,5 % Zuwachs im Jahr.\nBerechne den Zuwachs von 2023 auf 2024 in Prozent, den mittleren jährlichen Zuwachs von 2021 bis 2024 in Prozent und die Prognose für 2029.\nRunde auf eine Stelle nach dem Komma.\na) Zuwachs von 2023 auf 2024: {{a}} %\nb) Mittlerer jährlicher Zuwachs: {{b}} %\nc) Prognose für 2029: {{c}}",
-   "luecken": {
-    "a": {
-     "loesung": 8,
-     "typischeFehler": [
-      {
-       "wert": "7,4",
-       "fehlvorstellung": "grundwert-prozentwert-vertauscht"
-      },
-      {
-       "wert": 46,
-       "fehlvorstellung": "prozentsatz-als-prozentwert"
-      }
-     ],
-     "toleranz": 0.1
+   "format": "zahl",
+   "text": "Jonas will 5000 € für 5 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot B zahlt 2,2 % Zinsen im Jahr und am Ende einmal 250 € Bonus. Angebot A zahlt keinen Bonus.\nBerechne den Zinssatz, den Angebot A zahlen muss, damit beide Angebote gleich viel bringen.\nRunde auf eine Stelle nach dem Komma.",
+   "loesung": "3,1",
+   "typischeFehler": [
+    {
+     "wert": "2,2",
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
-    "b": {
-     "loesung": 9,
-     "typischeFehler": [
-      {
-       "wert": "9,9",
-       "fehlvorstellung": "exp-linear-gerechnet"
-      },
-      {
-       "wert": "29,6",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.1
-    },
-    "c": {
-     "loesung": "1024,7",
-     "typischeFehler": [
-      {
-       "wert": "948,6",
-       "fehlvorstellung": "exp-linear-gerechnet"
-      },
-      {
-       "wert": "687,3",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.1
+    {
+     "wert": "16,5",
+     "fehlvorstellung": "exp-mal-n"
     }
-   },
+   ],
    "hilfen": {
-    "tipp": "Der mittlere jährliche Zuwachs gehört zum Faktor q mit q³ = Endwert : Anfangswert. Ziehe die dritte Wurzel."
+    "tipp": "Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren."
    },
-   "bild": {
-    "art": "saeulen",
-    "titel": "Umsatz einer Firma",
-    "einheit": "Umsatz in Mio. €",
-    "max": 700,
-    "schritt": 100,
-    "werteZeigen": true,
-    "saeulen": [
-     {
-      "name": "2021",
-      "wert": 480
-     },
-     {
-      "name": "2022",
-      "wert": 538
-     },
-     {
-      "name": "2023",
-      "wert": 576
-     },
-     {
-      "name": "2024",
-      "wert": 622
-     }
-    ]
-   },
+   "einheit": "%",
+   "taschenrechner": true,
    "nachweis": [
     {
      "art": "wert",
-     "term": "(622 − 576) : 576 · 100",
-     "stellen": 1,
-     "luecke": "a"
-    },
-    {
-     "art": "wert",
-     "term": "(∛(622 : 480) − 1) · 100",
-     "stellen": 1,
-     "luecke": "b"
-    },
-    {
-     "art": "wert",
-     "term": "622 · 1,105⁵",
-     "stellen": 1,
-     "luecke": "c"
+     "term": "(⁵√((5000 · 1,022⁵ + 250) : 5000) − 1) · 100",
+     "stellen": 1
     }
    ],
-   "taschenrechner": true,
+   "toleranz": 0.1,
    "pruefer": {
     "lernziel": "10.4.5-P1",
     "niveau": "E"
@@ -153924,70 +153901,44 @@
    "niveau": "E",
    "afb": 2,
    "kompetenz": [
-    "symbolisch"
+    "argumentieren"
    ],
-   "format": "luecken",
-   "text": "Noah will 12 000 € für 6 Jahre anlegen. Die Zinsen bleiben auf dem Konto. Angebot A zahlt 3,6 % Zinsen im Jahr. Angebot B zahlt 2,2 % Zinsen im Jahr und am Ende einmal 150 € Bonus.\nBerechne das Endkapital beider Angebote und den Vorteil des besseren Angebots.\nRunde auf Cent.\na) Angebot A: {{a}} €\nb) Angebot B: {{b}} €\nc) Angebot A bringt {{c}} € mehr.",
-   "luecken": {
-    "a": {
-     "loesung": "14836,78",
-     "typischeFehler": [
-      {
-       "wert": 14592,
-       "fehlvorstellung": "zins-zinseszins-linear"
-      }
-     ],
-     "toleranz": 0.01
+   "format": "auswahl",
+   "text": "Bei einer Inflation von 2 % steigen die Preise jedes Jahr um 2 %. Noah sagt: „Dann ist in 15 Jahren alles um 30 % teurer.“\nBeurteile die Aussage.",
+   "mehrfach": false,
+   "optionen": [
+    {
+     "text": "Stimmt nicht. Richtig sind 134,6 %.",
+     "richtig": false,
+     "fehlvorstellung": "sach-frage-verfehlt"
     },
-    "b": {
-     "loesung": "13823,72",
-     "typischeFehler": [
-      {
-       "wert": "13673,72",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      },
-      {
-       "wert": "13844,64",
-       "fehlvorstellung": "sach-frage-verfehlt"
-      }
-     ],
-     "toleranz": 0.01
+    {
+     "text": "Stimmt.",
+     "richtig": false,
+     "fehlvorstellung": "exp-linear-gerechnet"
     },
-    "c": {
-     "loesung": "1013,07",
-     "typischeFehler": [
-      {
-       "wert": "1163,07",
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ],
-     "toleranz": 0.01
+    {
+     "text": "Stimmt nicht. Richtig sind 31,9 %.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
+    },
+    {
+     "text": "Stimmt nicht. Richtig sind 34,6 %.",
+     "richtig": true
     }
-   },
+   ],
    "hilfen": {
     "tipp": "Kläre für jede Teilaufgabe den Grundwert und den Faktor. Mehrere Änderungen nacheinander ergeben ein Produkt von Faktoren."
    },
+   "taschenrechner": true,
    "nachweis": [
     {
-     "art": "wert",
-     "term": "12000 · 1,036⁶",
-     "stellen": 2,
-     "luecke": "a"
-    },
-    {
-     "art": "wert",
-     "term": "12000 · 1,022⁶ + 150",
-     "stellen": 2,
-     "luecke": "b"
-    },
-    {
-     "art": "wert",
-     "term": "12000 · 1,036⁶ − (12000 · 1,022⁶ + 150)",
-     "stellen": 2,
-     "luecke": "c"
+     "art": "urteil",
+     "term": "(1,02¹⁵ − 1) · 100",
+     "behauptet": 30,
+     "stellen": 1
     }
    ],
-   "taschenrechner": true,
    "pruefer": {
     "lernziel": "10.4.5-P1",
     "niveau": "E"
@@ -154003,15 +153954,19 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Stadt A hat 68 000 Einwohner und wächst jedes Jahr um 2,3 %. Stadt B hat 81 000 Einwohner und schrumpft jedes Jahr um 1,3 %.\nBerechne, wie viele Einwohner Stadt A nach 8 Jahren mehr hat als Stadt B.\nRunde auf eine ganze Zahl.",
-   "loesung": 8617,
+   "text": "Stadt A hat 75 000 Einwohner und wächst jedes Jahr um 2,3 %. Stadt B hat 81 000 Einwohner und schrumpft jedes Jahr um 0,9 %.\nBerechne, wie viele Einwohner Stadt A nach 12 Jahren mehr hat als Stadt B.\nRunde auf eine ganze Zahl.",
+   "loesung": 25858,
    "typischeFehler": [
     {
-     "wert": 81567,
+     "wert": 98530,
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": 13000,
+     "wert": 8336,
+     "fehlvorstellung": "exp-abnahme-faktor"
+    },
+    {
+     "wert": 6000,
      "fehlvorstellung": "sach-frage-verfehlt"
     }
    ],
@@ -154021,7 +153976,7 @@
    "nachweis": [
     {
      "art": "wert",
-     "term": "68000 · 1,023⁸ − 81000 · 0,987⁸",
+     "term": "75000 · 1,023¹² − 81000 · 0,991¹²",
      "stellen": 0
     }
    ],
@@ -154042,31 +153997,31 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Eine Stadt hat 95 000 Einwohner. Die Zahl wächst jedes Jahr um 1,8 %.\nStelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 118 750 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre.\nRunde auf eine ganze Zahl.\nKontrollwert Prognose für 10 Jahre: {{a}}\nKontrollwert volle Jahre: {{b}}",
+   "text": "Im Heft: Eine Stadt hat 95 000 Einwohner. Die Zahl wächst jedes Jahr um 2,3 %.\nStelle die Formel für die Einwohnerzahl nach n Jahren auf. Berechne die Prognose für 10 Jahre und bestimme, nach wie vielen vollen Jahren es zum ersten Mal mehr als 142 500 Einwohner sind. Zeichne den Graphen für die ersten 20 Jahre.\nRunde auf eine ganze Zahl.\nKontrollwert Prognose für 10 Jahre: {{a}}\nKontrollwert volle Jahre: {{b}}",
    "luecken": {
     "a": {
-     "loesung": 113554,
+     "loesung": 119256,
      "typischeFehler": [
       {
-       "wert": 112100,
+       "wert": 116850,
        "fehlvorstellung": "exp-linear-gerechnet"
       },
       {
-       "wert": 96710,
+       "wert": 97185,
        "fehlvorstellung": "sach-schritt-vergessen"
       }
      ],
      "toleranz": 1
     },
     "b": {
-     "loesung": 13,
+     "loesung": 18,
      "typischeFehler": [
       {
-       "wert": 12,
+       "wert": 17,
        "fehlvorstellung": "exp-schwelle-abgerundet"
       },
       {
-       "wert": 14,
+       "wert": 22,
        "fehlvorstellung": "exp-linear-gerechnet"
       }
      ]
@@ -154078,15 +154033,15 @@
    "nachweis": [
     {
      "art": "wert",
-     "term": "95000 · 1,018¹⁰",
+     "term": "95000 · 1,023¹⁰",
      "stellen": 0,
      "luecke": "a"
     },
     {
      "art": "schwelle",
      "b0": 95000,
-     "q": 1.018,
-     "ziel": 118750,
+     "q": 1.023,
+     "ziel": 142500,
      "strikt": true,
      "luecke": "b"
     }
@@ -154108,27 +154063,27 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Der Wert einer Maschine sinkt 3 Jahre lang jedes Jahr um 20 %. Mia sagt: „Insgesamt ist der Wert um 60 % gesunken.“\nBeurteile die Aussage.",
+   "text": "Der Wert einer Maschine sinkt 3 Jahre lang jedes Jahr um 10 %. Ben sagt: „Insgesamt ist der Wert um 30 % gesunken.“\nBeurteile die Aussage.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt nicht. Richtig sind 72,8 %.",
+     "text": "Stimmt nicht. Richtig sind 27,1 %.",
+     "richtig": true
+    },
+    {
+     "text": "Stimmt nicht. Richtig sind 33,1 %.",
      "richtig": false,
      "fehlvorstellung": "exp-abnahme-faktor"
     },
     {
-     "text": "Stimmt nicht. Richtig sind 48,8 %.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt nicht. Richtig sind 20 %.",
-     "richtig": false,
-     "fehlvorstellung": "sach-schritt-vergessen"
-    },
-    {
-     "text": "Stimmt nicht. Richtig sind 51,2 %.",
+     "text": "Stimmt nicht. Richtig sind 72,9 %.",
      "richtig": false,
      "fehlvorstellung": "sach-frage-verfehlt"
+    },
+    {
+     "text": "Stimmt nicht. Richtig sind 10 %.",
+     "richtig": false,
+     "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
      "text": "Stimmt.",
@@ -154143,8 +154098,8 @@
    "nachweis": [
     {
      "art": "urteil",
-     "term": "(1 − 0,8³) · 100",
-     "behauptet": 60,
+     "term": "(1 − 0,9³) · 100",
+     "behauptet": 30,
      "stellen": 1
     }
    ],
@@ -154163,16 +154118,20 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Das Dreieck ist gleichschenklig.\nBerechne die halbe Basis x.\nRechne: x = 10 · cos 65°\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "4,2",
+   "text": "Das Dreieck ist gleichschenklig.\nBerechne die halbe Basis x.\nRechne: x = 7 · cos 65°\nRunde auf eine Stelle nach dem Komma.",
+   "loesung": 3,
    "typischeFehler": [
     {
-     "wert": "9,1",
+     "wert": "6,3",
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
     {
-     "wert": "23,7",
+     "wert": "16,6",
      "fehlvorstellung": "trig-falsch-umgestellt"
+    },
+    {
+     "wert": "2,9",
+     "fehlvorstellung": "runden-abschneiden"
     }
    ],
    "hilfen": {
@@ -154187,14 +154146,14 @@
      {
       "n": "A",
       "p": [
-       -4.226,
+       -2.958,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       4.226,
+       2.958,
        0
       ]
      },
@@ -154202,7 +154161,7 @@
       "n": "C",
       "p": [
        0,
-       9.063
+       6.344
       ]
      },
      {
@@ -154252,7 +154211,7 @@
      {
       "a": "A",
       "b": "C",
-      "t": "10 cm"
+      "t": "7 cm"
      },
      {
       "a": "A",
@@ -154265,7 +154224,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "10 · cos 65°",
+     "term": "7 · cos 65°",
      "stellen": 1
     },
     {
@@ -154419,14 +154378,14 @@
    ],
    "format": "zahl",
    "text": "Alle drei Seiten sind bekannt.\nBerechne den Umfang des Dreiecks.",
-   "loesung": 18,
+   "loesung": 21,
    "typischeFehler": [
     {
-     "wert": "11",
+     "wert": "12",
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": "210",
+     "wert": "315",
      "fehlvorstellung": "umfang-flaeche-verwechselt"
     }
    ],
@@ -154442,14 +154401,14 @@
      {
       "n": "A",
       "p": [
-       -4.286,
+       -5.833,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       2.714,
+       3.167,
        0
       ]
      },
@@ -154457,7 +154416,7 @@
       "n": "C",
       "p": [
        0,
-       4.199
+       3.869
       ]
      },
      {
@@ -154493,12 +154452,12 @@
      {
       "a": "C",
       "b": "A",
-      "t": "b = 6 cm"
+      "t": "b = 7 cm"
      },
      {
       "a": "A",
       "b": "B",
-      "t": "c = 7 cm"
+      "t": "c = 9 cm"
      }
     ]
    },
@@ -154506,7 +154465,7 @@
     {
      "art": "rechnung",
      "zeilen": [
-      "5 + 6 + 7 = 18"
+      "5 + 7 + 9 = 21"
      ]
     },
     {
@@ -154537,20 +154496,20 @@
    "text": "Das Dreieck ist gleichschenklig.\nBerechne zuerst die halbe Basis.\nBerechne dann die ganze Basis.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nhalbe Basis ≈ {{x}} cm\nBasis ≈ {{g}} cm",
    "luecken": {
     "x": {
-     "loesung": "6,9",
+     "loesung": "6,3",
      "typischeFehler": [
       {
-       "wert": "5,8",
+       "wert": "3",
        "fehlvorstellung": "trig-kathete-vertauscht"
       }
      ],
      "toleranz": 0.1
     },
     "g": {
-     "loesung": "13,8",
+     "loesung": "12,7",
      "typischeFehler": [
       {
-       "wert": "6,9",
+       "wert": "6,3",
        "fehlvorstellung": "halbieren-vergessen"
       }
      ],
@@ -154568,14 +154527,14 @@
      {
       "n": "A",
       "p": [
-       -6.894,
+       -6.344,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       6.894,
+       6.344,
        0
       ]
      },
@@ -154583,7 +154542,7 @@
       "n": "C",
       "p": [
        0,
-       5.785
+       2.958
       ]
      },
      {
@@ -154626,27 +154585,27 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 40
+      "wert": 25
      }
     ],
     "masse": [
      {
       "a": "A",
       "b": "C",
-      "t": "9 cm"
+      "t": "7 cm"
      }
     ]
    },
    "nachweis": [
     {
      "art": "runden",
-     "term": "9 · cos 40°",
+     "term": "7 · cos 25°",
      "stellen": 1,
      "luecke": "x"
     },
     {
      "art": "runden",
-     "term": "2 · 9 · cos 40°",
+     "term": "2 · 7 · cos 25°",
      "stellen": 1,
      "luecke": "g"
     }
@@ -154670,24 +154629,24 @@
    "text": "Berechne zuerst die Höhe h.\nBerechne dann den Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nh ≈ {{h}} cm\nA ≈ {{A}} cm²",
    "luecken": {
     "h": {
-     "loesung": "3,9",
+     "loesung": "6,1",
      "typischeFehler": [
       {
-       "wert": "4,6",
+       "wert": "5,1",
        "fehlvorstellung": "trig-kathete-vertauscht"
       }
      ],
      "toleranz": 0.1
     },
     "A": {
-     "loesung": "13,5",
+     "loesung": "27,6",
      "typischeFehler": [
       {
-       "wert": "27",
+       "wert": "55,2",
        "fehlvorstellung": "halbieren-vergessen"
       },
       {
-       "wert": "21",
+       "wert": "36",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
@@ -154705,14 +154664,14 @@
      {
       "n": "A",
       "p": [
-       -4.596,
+       -5.142,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       2.404,
+       3.858,
        0
       ]
      },
@@ -154720,7 +154679,7 @@
       "n": "C",
       "p": [
        0,
-       3.857
+       6.128
       ]
      },
      {
@@ -154761,19 +154720,19 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 40
+      "wert": 50
      }
     ],
     "masse": [
      {
       "a": "C",
       "b": "A",
-      "t": "b = 6 cm"
+      "t": "b = 8 cm"
      },
      {
       "a": "A",
       "b": "B",
-      "t": "c = 7 cm"
+      "t": "c = 9 cm"
      },
      {
       "a": "C",
@@ -154791,13 +154750,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 · sin 40°",
+     "term": "8 · sin 50°",
      "stellen": 1,
      "luecke": "h"
     },
     {
      "art": "runden",
-     "term": "7 · 6 · sin 40° : 2",
+     "term": "9 · 8 · sin 50° : 2",
      "stellen": 1,
      "luecke": "A"
     },
@@ -154831,13 +154790,13 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "die gestrichelte Strecke h",
-     "richtig": true
-    },
-    {
      "text": "die Seite a",
      "richtig": false,
      "fehlvorstellung": "hoehe-schraege-seite"
+    },
+    {
+     "text": "die gestrichelte Strecke h",
+     "richtig": true
     },
     {
      "text": "die Seite b",
@@ -154863,7 +154822,7 @@
      {
       "n": "B",
       "p": [
-       1.456,
+       2.801,
        0
       ]
      },
@@ -154956,18 +154915,14 @@
    ],
    "format": "zahl",
    "text": "Die Diagonalen der Raute halbieren die Winkel.\nBerechne die Strecke von A bis M.\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "4,6",
+   "loesung": "6,1",
    "typischeFehler": [
     {
-     "wert": "1",
+     "wert": "3,5",
      "fehlvorstellung": "halbieren-vergessen"
     },
     {
-     "wert": "3,9",
-     "fehlvorstellung": "trig-kathete-vertauscht"
-    },
-    {
-     "wert": "4,5",
+     "wert": "6",
      "fehlvorstellung": "runden-abschneiden"
     }
    ],
@@ -154983,7 +154938,7 @@
      {
       "n": "A",
       "p": [
-       -4.596,
+       -6.062,
        0
       ]
      },
@@ -154991,13 +154946,13 @@
       "n": "B",
       "p": [
        0,
-       -3.857
+       -3.5
       ]
      },
      {
       "n": "C",
       "p": [
-       4.596,
+       6.062,
        0
       ]
      },
@@ -155005,7 +154960,7 @@
       "n": "D",
       "p": [
        0,
-       3.857
+       3.5
       ]
      },
      {
@@ -155055,14 +155010,14 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 80
+      "wert": 60
      }
     ],
     "masse": [
      {
       "a": "A",
       "b": "D",
-      "t": "6 cm"
+      "t": "7 cm"
      },
      {
       "a": "A",
@@ -155075,7 +155030,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 · cos 40°",
+     "term": "7 · cos 30°",
      "stellen": 1
     },
     {
@@ -155101,19 +155056,15 @@
    ],
    "format": "zahl",
    "text": "Das Trapez ist gleichschenklig.\nBerechne die Höhe h.\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "3,5",
+   "loesung": "4,5",
    "typischeFehler": [
     {
-     "wert": "2",
+     "wert": "2,1",
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
     {
-     "wert": "4,6",
+     "wert": "5,5",
      "fehlvorstellung": "trig-falsch-umgestellt"
-    },
-    {
-     "wert": "3,4",
-     "fehlvorstellung": "runden-abschneiden"
     }
    ],
    "hilfen": {
@@ -155142,21 +155093,21 @@
      {
       "n": "C",
       "p": [
-       10,
-       3.464
+       9.887,
+       4.532
       ]
      },
      {
       "n": "D",
       "p": [
-       2,
-       3.464
+       2.113,
+       4.532
       ]
      },
      {
       "n": "E",
       "p": [
-       2,
+       2.113,
        0
       ]
      }
@@ -155197,14 +155148,14 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 60
+      "wert": 65
      }
     ],
     "masse": [
      {
       "a": "A",
       "b": "D",
-      "t": "4 cm"
+      "t": "5 cm"
      },
      {
       "a": "D",
@@ -155217,7 +155168,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "4 · sin 60°",
+     "term": "5 · sin 65°",
      "stellen": 1
     },
     {
@@ -155245,24 +155196,24 @@
    "text": "Berechne die Höhe h und den Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nh ≈ {{h}} cm\nA ≈ {{A}} cm²",
    "luecken": {
     "h": {
-     "loesung": "3,2",
+     "loesung": 3,
      "typischeFehler": [
       {
-       "wert": "5,1",
+       "wert": "7,4",
        "fehlvorstellung": "trig-kathete-vertauscht"
       }
      ],
      "toleranz": 0.1
     },
     "A": {
-     "loesung": "14,3",
+     "loesung": 18,
      "typischeFehler": [
       {
-       "wert": "28,6",
+       "wert": "36",
        "fehlvorstellung": "halbieren-vergessen"
       },
       {
-       "wert": "27",
+       "wert": "48",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
@@ -155280,14 +155231,14 @@
      {
       "n": "A",
       "p": [
-       -5.088,
+       -7.417,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       3.912,
+       4.583,
        0
       ]
      },
@@ -155295,7 +155246,7 @@
       "n": "C",
       "p": [
        0,
-       3.18
+       2.997
       ]
      },
      {
@@ -155336,19 +155287,19 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 32
+      "wert": 22
      }
     ],
     "masse": [
      {
       "a": "C",
       "b": "A",
-      "t": "b = 6 cm"
+      "t": "b = 8 cm"
      },
      {
       "a": "A",
       "b": "B",
-      "t": "c = 9 cm"
+      "t": "c = 12 cm"
      },
      {
       "a": "C",
@@ -155366,13 +155317,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 · sin 32°",
+     "term": "8 · sin 22°",
      "stellen": 1,
      "luecke": "h"
     },
     {
      "art": "runden",
-     "term": "9 · 6 · sin 32° : 2",
+     "term": "12 · 8 · sin 22° : 2",
      "stellen": 1,
      "luecke": "A"
     },
@@ -155403,18 +155354,18 @@
    ],
    "format": "zahl",
    "text": "Das Dreieck ist gleichschenklig.\nBerechne die Länge eines Schenkels.\nRunde auf eine Stelle nach dem Komma.",
-   "loesung": "6,8",
+   "loesung": 9,
    "typischeFehler": [
     {
-     "wert": "5,3",
+     "wert": "4",
      "fehlvorstellung": "trig-falsch-umgestellt"
     },
     {
-     "wert": "12,8",
+     "wert": "8,1",
      "fehlvorstellung": "trig-kathete-vertauscht"
     },
     {
-     "wert": "6,7",
+     "wert": "8,9",
      "fehlvorstellung": "runden-abschneiden"
     }
    ],
@@ -155430,22 +155381,22 @@
      {
       "n": "A",
       "p": [
-       2.891,
-       1.348
+       -5.105,
+       -4.283
       ]
      },
      {
       "n": "B",
       "p": [
-       -2.891,
-       -1.348
+       5.105,
+       4.283
       ]
      },
      {
       "n": "C",
       "p": [
-       2.536,
-       -5.438
+       -3.857,
+       4.596
       ]
      },
      {
@@ -155488,7 +155439,7 @@
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 62
+      "wert": 42
      }
     ],
     "masse": [
@@ -155508,7 +155459,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 : sin 62°",
+     "term": "6 : sin 42°",
      "stellen": 1
     },
     {
@@ -155534,14 +155485,14 @@
    ],
    "format": "zahl",
    "text": "Das Trapez ist gleichschenklig.\nBerechne die Länge der oberen Seite.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": "4,9",
+   "loesung": "6,9",
    "typischeFehler": [
     {
-     "wert": "7,4",
+     "wert": "9,4",
      "fehlvorstellung": "halbieren-vergessen"
     },
     {
-     "wert": "3,9",
+     "wert": "5,9",
      "fehlvorstellung": "trig-kathete-vertauscht"
     }
    ],
@@ -155564,14 +155515,14 @@
      {
       "n": "B",
       "p": [
-       10,
+       12,
        0
       ]
      },
      {
       "n": "C",
       "p": [
-       7.429,
+       9.429,
        3.064
       ]
      },
@@ -155633,7 +155584,7 @@
      {
       "a": "A",
       "b": "B",
-      "t": "10 cm"
+      "t": "12 cm"
      },
      {
       "a": "A",
@@ -155651,7 +155602,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "10 − 2 · 4 · cos 50°",
+     "term": "12 − 2 · 4 · cos 50°",
      "stellen": 1
     },
     {
@@ -155677,22 +155628,22 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ein gleichschenkliges Dreieck hat die Basis 10 cm und die Schenkel 7 cm.\nAli rechnet für den Basiswinkel: cos α = 10 : 7\nBeurteile.",
+   "text": "Ein gleichschenkliges Dreieck hat die Basis 12 cm und die Schenkel 7 cm.\nMara rechnet für den Basiswinkel: cos α = 12 : 7\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt nicht.\nRichtig ist sin α = 5 : 7.",
-     "richtig": false,
-     "fehlvorstellung": "trig-kathete-vertauscht"
-    },
-    {
-     "text": "Stimmt nicht.\nDie Ankathete ist die halbe Basis.\nRichtig ist cos α = 5 : 7, also α ≈ 44,4°.",
+     "text": "Stimmt nicht.\nDie Ankathete ist die halbe Basis.\nRichtig ist cos α = 6 : 7, also α ≈ 31°.",
      "richtig": true
     },
     {
      "text": "Stimmt.\nDie Basis liegt am Basiswinkel an.\nDer Schenkel ist die Hypotenuse.\nAlso ist cos α richtig.",
      "richtig": false,
      "fehlvorstellung": "pyth-ganze-grundseite"
+    },
+    {
+     "text": "Stimmt nicht.\nRichtig ist sin α = 6 : 7.",
+     "richtig": false,
+     "fehlvorstellung": "trig-kathete-vertauscht"
     }
    ],
    "hilfen": {
@@ -155706,14 +155657,14 @@
      {
       "n": "A",
       "p": [
-       -5,
+       -6,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       5,
+       6,
        0
       ]
      },
@@ -155721,7 +155672,7 @@
       "n": "C",
       "p": [
        0,
-       4.899
+       3.606
       ]
      },
      {
@@ -155772,7 +155723,7 @@
      {
       "a": "A",
       "b": "B",
-      "t": "10 cm"
+      "t": "12 cm"
      },
      {
       "a": "A",
@@ -155784,7 +155735,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "cos⁻¹(5 : 7)",
+     "term": "cos⁻¹(6 : 7)",
      "stellen": 1
     }
    ],
@@ -155804,15 +155755,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein regelmäßiges Sechseck hat die Seitenlänge 5 cm.\nBerechne seinen Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": 65,
+   "text": "Ein regelmäßiges Fünfeck hat die Seitenlänge 4 cm.\nBerechne seinen Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": "27,5",
    "typischeFehler": [
     {
-     "wert": "10,8",
+     "wert": "5,5",
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": "129,9",
+     "wert": "55,1",
      "fehlvorstellung": "halbieren-vergessen"
     }
    ],
@@ -155824,7 +155775,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 · 5 · (5 : 2 : tan(180° : 6)) : 2",
+     "term": "5 · 4 · (4 : 2 : tan(180° : 5)) : 2",
      "stellen": 1
     }
    ],
@@ -155845,15 +155796,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein gleichschenkliges Trapez hat die Grundseite 12 cm und die Schenkel 6 cm.\nDie Winkel an der Grundseite sind 70° groß.\nBerechne den Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": "56,1",
+   "text": "Ein gleichschenkliges Trapez hat die Grundseite 10 cm und die Schenkel 4 cm.\nDie Winkel an der Grundseite sind 70° groß.\nBerechne den Flächeninhalt.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": "32,4",
    "typischeFehler": [
     {
-     "wert": "67,7",
+     "wert": "37,6",
      "fehlvorstellung": "sach-schritt-vergessen"
     },
     {
-     "wert": "112,2",
+     "wert": "64,9",
      "fehlvorstellung": "halbieren-vergessen"
     }
    ],
@@ -155865,7 +155816,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "(12 + 12 − 2 · 6 · cos 70°) : 2 · 6 · sin 70°",
+     "term": "(10 + 10 − 2 · 4 · cos 70°) : 2 · 4 · sin 70°",
      "stellen": 1
     }
    ],
@@ -155886,15 +155837,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Gegeben sind A̅C̅ = 6 cm, A̅B̅ = 10 cm und α = 42°.\nBerechne den Umfang des Dreiecks.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "text": "Gegeben sind A̅C̅ = 7 cm, A̅B̅ = 9 cm und α = 48°.\nBerechne den Umfang des Dreiecks.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
    "loesung": "22,8",
    "typischeFehler": [
     {
-     "wert": "20",
+     "wert": "21,2",
      "fehlvorstellung": "hoehe-schraege-seite"
     },
     {
-     "wert": "12,8",
+     "wert": "13,8",
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -155909,14 +155860,14 @@
      {
       "n": "A",
       "p": [
-       -4.459,
+       -4.684,
        0
       ]
      },
      {
       "n": "B",
       "p": [
-       5.541,
+       4.316,
        0
       ]
      },
@@ -155924,7 +155875,7 @@
       "n": "C",
       "p": [
        0,
-       4.015
+       5.202
       ]
      },
      {
@@ -155973,19 +155924,19 @@
      {
       "a": "C",
       "b": "A",
-      "t": "6 cm"
+      "t": "7 cm"
      },
      {
       "a": "A",
       "b": "B",
-      "t": "10 cm"
+      "t": "9 cm"
      }
     ]
    },
    "nachweis": [
     {
      "art": "runden",
-     "term": "√((6 · sin 42°)² + (10 − 6 · cos 42°)²) + 6 + 10",
+     "term": "√((7 · sin 48°)² + (9 − 7 · cos 48°)²) + 7 + 9",
      "stellen": 1
     },
     {
@@ -156054,27 +156005,27 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Um die Breite eines Flusses zu messen, steckt man am Ufer die Strecke A̅B̅ = 80 m ab.\nEin Baum C am anderen Ufer liegt genau gegenüber von A. Von B aus sieht man ihn unter dem Winkel 63° zu A̅B̅.\nSkizziere die Lage und berechne die Breite des Flusses und den Abstand von B zum Baum.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: Breite ≈ {{w}} m, B̅C̅ ≈ {{bc}} m",
+   "text": "Im Heft: Um die Breite eines Flusses zu messen, steckt man am Ufer die Strecke A̅B̅ = 80 m ab.\nEin Baum C am anderen Ufer liegt genau gegenüber von A. Von B aus sieht man ihn unter dem Winkel 67° zu A̅B̅.\nSkizziere die Lage und berechne die Breite des Flusses und den Abstand von B zum Baum.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: Breite ≈ {{w}} m, B̅C̅ ≈ {{bc}} m",
    "luecken": {
     "w": {
-     "loesung": 157,
+     "loesung": "188,5",
      "typischeFehler": [
       {
-       "wert": "71,3",
+       "wert": "73,6",
        "fehlvorstellung": "trig-kathete-vertauscht"
       },
       {
-       "wert": "40,8",
+       "wert": "34",
        "fehlvorstellung": "trig-bruch-umgedreht"
       }
      ],
      "toleranz": 0.1
     },
     "bc": {
-     "loesung": "176,2",
+     "loesung": "204,7",
      "typischeFehler": [
       {
-       "wert": "36,3",
+       "wert": "31,3",
        "fehlvorstellung": "trig-falsch-umgestellt"
       }
      ],
@@ -156088,13 +156039,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "80 · tan 63°",
+     "term": "80 · tan 67°",
      "stellen": 1,
      "luecke": "w"
     },
     {
      "art": "runden",
-     "term": "80 : cos 63°",
+     "term": "80 : cos 67°",
      "stellen": 1,
      "luecke": "bc"
     }
@@ -156116,7 +156067,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 7 : cos 42° und C̅D̅ = A̅C̅ · tan 32°.\nNoah rundet A̅C̅ auf 9 cm und erhält C̅D̅ ≈ 5,6 cm.\nBeurteile.",
+   "text": "In einer Figur aus zwei rechtwinkligen Dreiecken gilt A̅C̅ = 9 : cos 48° und C̅D̅ = A̅C̅ · tan 32°.\nLina rundet A̅C̅ auf 13 cm und erhält C̅D̅ ≈ 8,1 cm.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -156125,13 +156076,13 @@
      "fehlvorstellung": "trig-zu-frueh-gerundet"
     },
     {
-     "text": "Stimmt nicht. Richtig ist 5,9 cm.",
-     "richtig": true
-    },
-    {
-     "text": "Stimmt nicht. Richtig ist 5 cm.",
+     "text": "Stimmt nicht. Richtig ist 7,1 cm.",
      "richtig": false,
      "fehlvorstellung": "trig-kathete-vertauscht"
+    },
+    {
+     "text": "Stimmt nicht. Richtig ist 8,4 cm.",
+     "richtig": true
     }
    ],
    "hilfen": {
@@ -156141,8 +156092,8 @@
    "nachweis": [
     {
      "art": "urteil",
-     "behauptet": "5,6",
-     "term": "7 : cos 42° · tan 32°",
+     "behauptet": "8,1",
+     "term": "9 : cos 48° · tan 32°",
      "stellen": 1
     }
    ],
@@ -156162,15 +156113,11 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Trapez hat die Grundseite 15 cm und die Höhe 5 cm.\nDie Winkel an der Grundseite sind 50° und 55°.\nBerechne die Länge der oberen Seite.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": "7,3",
+   "text": "Ein Trapez hat die Grundseite 15 cm und die Höhe 5 cm.\nDie Winkel an der Grundseite sind 60° und 55°.\nBerechne die Länge der oberen Seite.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": "8,6",
    "typischeFehler": [
     {
-     "wert": "1,9",
-     "fehlvorstellung": "trig-falsch-umgestellt"
-    },
-    {
-     "wert": "6,6",
+     "wert": "9,2",
      "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
@@ -156181,7 +156128,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "15 − 5 : tan 50° − 5 : tan 55°",
+     "term": "15 − 5 : tan 60° − 5 : tan 55°",
      "stellen": 1
     }
    ],
@@ -156202,23 +156149,23 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Ein Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 11 cm und α = 58°.\nBerechne den Flächeninhalt und den Umfang.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} cm²\nu ≈ {{u}} cm",
+   "text": "Ein Dreieck hat A̅C̅ = 8 cm, A̅B̅ = 9 cm und α = 58°.\nBerechne den Flächeninhalt und den Umfang.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} cm²\nu ≈ {{u}} cm",
    "luecken": {
     "A": {
-     "loesung": "37,3",
+     "loesung": "30,5",
      "typischeFehler": [
       {
-       "wert": "44",
+       "wert": "36",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
      "toleranz": 0.1
     },
     "u": {
-     "loesung": "28,6",
+     "loesung": "25,3",
      "typischeFehler": [
       {
-       "wert": "25,8",
+       "wert": "23,8",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
@@ -156231,13 +156178,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "0,5 · 8 · 11 · sin 58°",
+     "term": "0,5 · 8 · 9 · sin 58°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "8 + 11 + √((8 · sin 58°)² + (11 − 8 · cos 58°)²)",
+     "term": "8 + 9 + √((8 · sin 58°)² + (9 − 8 · cos 58°)²)",
      "stellen": 1,
      "luecke": "u"
     }
@@ -156258,27 +156205,27 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 4 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
+   "text": "Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius 8 m.\nBerechne den Flächeninhalt und den Umfang des Beets.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nA ≈ {{A}} m²\nu ≈ {{u}} m",
    "luecken": {
     "A": {
-     "loesung": "41,6",
+     "loesung": "166,3",
      "typischeFehler": [
       {
-       "wert": "96",
+       "wert": "384",
        "fehlvorstellung": "hoehe-schraege-seite"
       },
       {
-       "wert": "83,1",
+       "wert": "332,6",
        "fehlvorstellung": "halbieren-vergessen"
       }
      ],
      "toleranz": 0.1
     },
     "u": {
-     "loesung": 24,
+     "loesung": 48,
      "typischeFehler": [
       {
-       "wert": "48",
+       "wert": "96",
        "fehlvorstellung": "halbieren-vergessen"
       }
      ],
@@ -156291,13 +156238,13 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "6 · 0,5 · 4 · 4 · sin 60°",
+     "term": "6 · 0,5 · 8 · 8 · sin 60°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "6 · 2 · 4 · sin 30°",
+     "term": "6 · 2 · 8 · sin 30°",
      "stellen": 1,
      "luecke": "u"
     }
@@ -156318,15 +156265,15 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Ein Dreieck hat den Flächeninhalt 30 cm², die Seite A̅C̅ = 8 cm und α = 60°.\nBerechne die Länge der Seite A̅B̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
-   "loesung": "8,7",
+   "text": "Ein Dreieck hat den Flächeninhalt 36 cm², die Seite A̅C̅ = 8 cm und α = 40°.\nBerechne die Länge der Seite A̅B̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "loesung": 14,
    "typischeFehler": [
     {
-     "wert": "4,3",
+     "wert": "7",
      "fehlvorstellung": "halbieren-vergessen"
     },
     {
-     "wert": "415,7",
+     "wert": "370,2",
      "fehlvorstellung": "trig-falsch-umgestellt"
     }
    ],
@@ -156337,7 +156284,7 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "2 · 30 : (8 · sin 60°)",
+     "term": "2 · 36 : (8 · sin 40°)",
      "stellen": 1
     }
    ],
@@ -156358,30 +156305,30 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 60 m und A̅D̅ = 55 m.\nDer Winkel bei A ist α = 72°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
+   "text": "Im Heft: Ein Grundstück ABD hat die Seiten A̅B̅ = 70 m und A̅D̅ = 55 m.\nDer Winkel bei A ist α = 64°.\nSkizziere das Dreieck mit der Höhe von D auf A̅B̅.\nBerechne die Höhe, den Flächeninhalt und die Länge von B̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.\nKontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², B̅D̅ ≈ {{bd}} m",
    "luecken": {
     "h": {
-     "loesung": "52,3",
+     "loesung": "49,4",
      "typischeFehler": [
       {
-       "wert": "17",
+       "wert": "24,1",
        "fehlvorstellung": "trig-kathete-vertauscht"
       }
      ],
      "toleranz": 0.1
     },
     "A": {
-     "loesung": "1569,2",
+     "loesung": "1730,2",
      "typischeFehler": [
       {
-       "wert": "1650",
+       "wert": "1925",
        "fehlvorstellung": "hoehe-schraege-seite"
       }
      ],
      "toleranz": 0.1
     },
     "bd": {
-     "loesung": "67,7",
+     "loesung": "67,5",
      "typischeFehler": [],
      "toleranz": 0.1
     }
@@ -156392,19 +156339,19 @@
    "nachweis": [
     {
      "art": "runden",
-     "term": "55 · sin 72°",
+     "term": "55 · sin 64°",
      "stellen": 1,
      "luecke": "h"
     },
     {
      "art": "runden",
-     "term": "0,5 · 60 · 55 · sin 72°",
+     "term": "0,5 · 70 · 55 · sin 64°",
      "stellen": 1,
      "luecke": "A"
     },
     {
      "art": "runden",
-     "term": "√((60 − 55 · cos 72°)² + (55 · sin 72°)²)",
+     "term": "√((70 − 55 · cos 64°)² + (55 · sin 64°)²)",
      "stellen": 1,
      "luecke": "bd"
     }
@@ -156426,20 +156373,20 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich.\nTom behauptet: Der Flächeninhalt ist bei α = 45° am größten.\nBeurteile.",
+   "text": "Ein Rechteck hat die Diagonale 10 cm. Der Winkel α zwischen Diagonale und langer Seite ändert sich.\nBen behauptet: Der Flächeninhalt ist bei α = 45° am größten.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "Stimmt nicht. Der Flächeninhalt hängt nur von der Diagonale ab.",
-     "richtig": false
+     "text": "Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².",
+     "richtig": true
     },
     {
      "text": "Stimmt nicht. Bei 30° ist das Rechteck länger und hat mehr Fläche.",
      "richtig": false
     },
     {
-     "text": "Stimmt. Es ist A = 10 · cos α · 10 · sin α. Bei 45° ist A = 50 cm², bei 30° nur etwa 43,3 cm².",
-     "richtig": true
+     "text": "Stimmt nicht. Der Flächeninhalt hängt nur von der Diagonale ab.",
+     "richtig": false
     }
    ],
    "hilfen": {
@@ -156492,18 +156439,28 @@
      ]
     },
     "x2": {
-     "loesung": 2,
-     "typischeFehler": []
+     "loesung": 1,
+     "typischeFehler": [
+      {
+       "wert": 3,
+       "fehlvorstellung": "fkt-xy-vertauscht"
+      }
+     ]
     },
     "y2": {
-     "loesung": 2,
-     "typischeFehler": []
+     "loesung": 3,
+     "typischeFehler": [
+      {
+       "wert": 1,
+       "fehlvorstellung": "fkt-xy-vertauscht"
+      }
+     ]
     }
    },
    "hilfen": {
     "tipp": "Lies zuerst den x-Wert auf der x-Achse ab, dann den y-Wert.",
     "beispiel": "Die Kreuzung bei 2 nach rechts und 4 nach oben ist K(2|4).",
-    "loesungsschritt": "Die Kreuzungen sind (0|2) und (2|2)."
+    "loesungsschritt": "Die Kreuzungen sind (0|2) und (1|3)."
    },
    "bild": {
     "art": "gitter",
@@ -156518,8 +156475,8 @@
      {
       "n": "p₁",
       "a": 1,
-      "d": 1,
-      "e": 1,
+      "d": 0,
+      "e": 2,
       "stil": "farbe"
      }
     ],
@@ -156528,11 +156485,11 @@
       "n": "g",
       "a": [
        -4,
-       2
+       -2
       ],
       "b": [
-       4,
-       2
+       2,
+       4
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156542,12 +156499,12 @@
    "nachweis": [
     {
      "art": "schnitt",
-     "f": "x² − 2x + 2",
-     "g": "2",
+     "f": "x² + 2",
+     "g": "x + 2",
      "punkte": [
       [
-       "2",
-       "2"
+       "1",
+       "3"
       ],
       [
        "0",
@@ -156583,40 +156540,31 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Die Gerade g geht durch die Punkte A(1|3) und B(2|5).\nBestimme ihre Gleichung.\ny = {{m}}x + {{b}}",
+   "text": "Die Gerade g geht durch die Punkte A(0|1) und B(2|3).\nBestimme ihre Gleichung.\ny = {{m}}x + {{b}}",
    "luecken": {
     "m": {
-     "loesung": 2,
+     "loesung": 1,
      "typischeFehler": [
       {
-       "wert": "0,5",
-       "fehlvorstellung": "fkt-xy-vertauscht"
-      },
-      {
-       "wert": -2,
+       "wert": -1,
        "fehlvorstellung": "koord-vorzeichen"
       }
      ]
     },
     "b": {
      "loesung": 1,
-     "typischeFehler": [
-      {
-       "wert": 3,
-       "fehlvorstellung": "sach-schritt-vergessen"
-      }
-     ]
+     "typischeFehler": []
     }
    },
    "hilfen": {
     "tipp": "Berechne zuerst die Steigung m: Unterschied der y-Werte geteilt durch den Unterschied der x-Werte. Setze dann einen Punkt ein.",
-    "beispiel": "A(0|1) und B(1|4): m = (4 − 1) : (1 − 0) = 3. b = 1.",
-    "loesungsschritt": "m = (5 − 3) : (2 − 1) = 2."
+    "beispiel": "A(1|3) und B(2|5): m = (5 − 3) : (2 − 1) = 2. Aus 2 · 1 + b = 3 folgt b = 1.",
+    "loesungsschritt": "m = (3 − 1) : (2 − 0) = 1."
    },
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 9,
+    "h": 7,
     "achsen": true,
     "ursprung": [
      4,
@@ -156626,12 +156574,12 @@
      {
       "n": "g",
       "a": [
-       -2,
+       -4,
        -3
       ],
       "b": [
-       2,
-       5
+       3,
+       4
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156640,20 +156588,20 @@
     "punkte": [
      {
       "n": "A",
-      "x": 1,
-      "y": 3
+      "x": 0,
+      "y": 1
      },
      {
       "n": "B",
       "x": 2,
-      "y": 5
+      "y": 3
      }
     ]
    },
    "nachweis": [
     {
      "art": "gl",
-     "f": "2x + 1",
+     "f": "x + 1",
      "zeile": "y = {{m}}x + {{b}}"
     }
    ],
@@ -156773,58 +156721,62 @@
     "kommunizieren"
    ],
    "format": "luecken",
-   "text": "Das Bild zeigt eine Parabel mit den Nullstellen 2 und 6.\nDer Scheitelpunkt liegt in der Mitte darüber oder darunter.\nGib seine Koordinaten an.\nS({{x}}|{{y}})",
+   "text": "Das Bild zeigt eine Parabel mit den Nullstellen 1 und 3.\nDer Scheitelpunkt liegt in der Mitte darüber oder darunter.\nGib seine Koordinaten an.\nS({{x}}|{{y}})",
    "luecken": {
     "x": {
-     "loesung": 4,
+     "loesung": 2,
      "typischeFehler": [
       {
-       "wert": 2,
+       "wert": 1,
        "fehlvorstellung": "par-mitte-nullstellen"
       }
      ]
     },
     "y": {
-     "loesung": -4,
+     "loesung": -1,
      "typischeFehler": [
       {
-       "wert": 4,
+       "wert": 1,
        "fehlvorstellung": "koord-vorzeichen"
+      },
+      {
+       "wert": 2,
+       "fehlvorstellung": "fkt-xy-vertauscht"
       }
      ]
     }
    },
    "hilfen": {
     "tipp": "Die Mitte zwischen den Nullstellen ist (x₁ + x₂) : 2. Lies dort den y-Wert ab.",
-    "beispiel": "Nullstellen 1 und 5: Die Mitte ist (1 + 5) : 2 = 3.",
-    "loesungsschritt": "(2 + 6) : 2 = 4."
+    "beispiel": "Nullstellen 0 und 4: Die Mitte ist (0 + 4) : 2 = 2.",
+    "loesungsschritt": "(1 + 3) : 2 = 2."
    },
    "bild": {
     "art": "gitter",
-    "b": 11,
-    "h": 9,
+    "b": 8,
+    "h": 7,
     "achsen": true,
     "ursprung": [
      4,
-     5
+     3
     ],
     "parabeln": [
      {
       "a": 1,
-      "d": 4,
-      "e": -4,
+      "d": 2,
+      "e": -1,
       "stil": "farbe"
      }
     ],
     "punkte": [
      {
       "n": "N₁",
-      "x": 2,
+      "x": 1,
       "y": 0
      },
      {
       "n": "N₂",
-      "x": 6,
+      "x": 3,
       "y": 0
      }
     ]
@@ -156832,9 +156784,9 @@
    "nachweis": [
     {
      "art": "scheitel",
-     "f": "x² − 8x + 12",
-     "x": "4",
-     "y": "−4",
+     "f": "x² − 4x + 3",
+     "x": "2",
+     "y": "−1",
      "lx": "x",
      "ly": "y"
     }
@@ -156866,21 +156818,17 @@
        "fehlvorstellung": "par-scheitel-vorzeichen"
       },
       {
-       "wert": 3,
+       "wert": 0,
        "fehlvorstellung": "par-d-e-vertauscht"
       }
      ]
     },
     "y": {
-     "loesung": 3,
+     "loesung": 0,
      "typischeFehler": [
       {
        "wert": 1,
        "fehlvorstellung": "par-d-e-vertauscht"
-      },
-      {
-       "wert": -3,
-       "fehlvorstellung": "koord-vorzeichen"
       }
      ]
     }
@@ -156888,12 +156836,12 @@
    "hilfen": {
     "tipp": "Suche den tiefsten oder den höchsten Punkt der Parabel. Lies seine Koordinaten an den Achsen ab.",
     "beispiel": "Bei y = (x − 4)² + 1 ist S(4|1).",
-    "loesungsschritt": "Der Scheitel ist S(1|3)."
+    "loesungsschritt": "Der Scheitel ist S(1|0)."
    },
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 7,
     "achsen": true,
     "ursprung": [
      4,
@@ -156903,7 +156851,7 @@
      {
       "a": 1,
       "d": 1,
-      "e": 3,
+      "e": 0,
       "stil": "farbe"
      }
     ]
@@ -156911,9 +156859,9 @@
    "nachweis": [
     {
      "art": "scheitel",
-     "f": "x² − 2x + 4",
+     "f": "x² − 2x + 1",
      "x": "1",
-     "y": "3",
+     "y": "0",
      "lx": "x",
      "ly": "y"
     }
@@ -156949,8 +156897,8 @@
      {
       "n": "p₁",
       "a": 1,
-      "d": 0,
-      "e": 1,
+      "d": 1,
+      "e": 2,
       "stil": "farbe"
      }
     ],
@@ -156959,11 +156907,11 @@
       "n": "g",
       "a": [
        -4,
-       -3
+       3
       ],
       "b": [
-       3,
-       4
+       4,
+       3
       ],
       "art": "gerade",
       "stil": "dritte"
@@ -156972,20 +156920,20 @@
    },
    "loesung": [
     [
-     1,
-     2
+     2,
+     3
     ],
     [
      0,
-     1
+     3
     ]
    ],
    "typischeFehler": [
     {
      "punkte": [
       [
-       1,
-       2
+       2,
+       3
       ]
      ],
      "fehlvorstellung": "par-schnitt-einer"
@@ -156993,11 +156941,11 @@
     {
      "punkte": [
       [
-       2,
-       1
+       3,
+       2
       ],
       [
-       1,
+       3,
        0
       ]
      ],
@@ -157007,21 +156955,21 @@
    "hilfen": {
     "tipp": "Eine Kreuzung liegt auf beiden Linien. Suche die Punkte, an denen sie sich treffen.",
     "beispiel": "Treffen sich die Linien bei (1|2) und (3|4), sind das die Kreuzungen.",
-    "loesungsschritt": "Die Kreuzungen sind (1|2) und (0|1)."
+    "loesungsschritt": "Die Kreuzungen sind (2|3) und (0|3)."
    },
    "nachweis": [
     {
      "art": "schnitt",
-     "f": "x² + 1",
-     "g": "x + 1",
+     "f": "x² − 2x + 3",
+     "g": "3",
      "punkte": [
       [
-       "1",
-       "2"
+       "2",
+       "3"
       ],
       [
        "0",
-       "1"
+       "3"
       ]
      ]
     }
