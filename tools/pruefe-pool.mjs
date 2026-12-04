@@ -32,6 +32,7 @@ import { pruefeKreis9Aufgabe, istKreis9Lernziel, kreis9Gleichungen } from './pru
 import { pruefeZylinder9Aufgabe, istZylinder9Lernziel, zylinder9Gleichungen } from './pruefe-zylinder9.mjs';
 import { pruefeZufall9Aufgabe, istZufall9Lernziel, zufall9Gleichungen } from './pruefe-zufall9.mjs';
 import { pruefeZufall10Aufgabe, istZufall10Lernziel, zufall10HatBild } from './pruefe-zufall10.mjs';
+import { pruefeFit10Aufgabe, istFit10Lernziel, FIT10_OHNE } from './pruefe-fit10.mjs';
 import { pruefeParabel9Aufgabe, istParabel9Lernziel, parabel9Gleichungen } from './pruefe-parabeln9.mjs';
 import { pruefeFunktion10Aufgabe, istFunktion10Lernziel, funktion10Gleichungen, funktion10HatBild } from './pruefe-funktionen10.mjs';
 import { pruefeTerm8Aufgabe, term8HatBild, istTerm8Umformen, norm as norm8 } from './pruefe-terme8.mjs';
@@ -56,7 +57,7 @@ const MAX_OPTIONEN = { F: 3, G: 3, M: 4, E: 5 };
 const BILDER_JE_GRUPPE = { F: 6, G: 3 };
 const FORMATE = ['zahl', 'zahlenstrahl', 'auswahl', 'luecken', 'tabelle', 'zuordnen', 'sachaufgabe', 'diagramm', 'strichliste', 'zeichnen', 'ordnen', 'zeichen', 'schaetzen', 'gitter', 'groesse', 'winkel', 'bruch', 'faerben', 'periode', 'streifenfaerben', 'term', 'gleichung', 'boxplot', 'loesungen'];
 const KOMPETENZEN = ['argumentieren', 'probleme-loesen', 'modellieren', 'symbolisch', 'kommunizieren'];
-const SCHLUESSEL = ['hochbruch', 'taschenrechner', 'was', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
+const SCHLUESSEL = ['pruefer', 'hilfsmittel', 'hochbruch', 'taschenrechner', 'was', 'toleranz', 'wurzel', 'knapp', 'loesungen', 'id', 'lernziel', 'niveau', 'afb', 'kompetenz', 'format', 'text', 'loesung', 'typischeFehler', 'hilfen', 'bild', 'nachweis', 'eingabe', 'strahl',
   'luecken', 'mehrfach', 'optionen', 'teile', 'paare', 'tabelle', 'ziffernfelder', 'einheit', 'diagramm',
   'zeilen', 'buendeln', 'urliste', 'daten', 'auch',
   'karten', 'tasten', 'system', 'paar', 'punktprobe', 'ansatz', 'ansatzFehler', 'bedingungen', 'bereich', 'lang', 'umgekehrt', 'sonst', 'links', 'rechts', 'skala',
@@ -2433,7 +2434,7 @@ function pruefeRasterMal(a) {
 // ---------- Durchlauf ----------
 const ids = new Set();
 const gruppen = new Map();
-for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
+for (let a of pool.aufgaben.map((x) => ({ ...x }))) {
   if (ids.has(a.id)) melde(a.id, 'ID doppelt');
   ids.add(a.id);
   for (const k of Object.keys(a)) if (!SCHLUESSEL.includes(k)) melde(a.id, `unbekanntes Feld ${k}`);
@@ -2456,6 +2457,20 @@ for (const a of pool.aufgaben.map((x) => ({ ...x }))) {
   const schluessel = `${a.lernziel} ${a.niveau}`;
   if (!gruppen.has(schluessel)) gruppen.set(schluessel, []);
   gruppen.get(schluessel).push(a);
+  // Klasse 10 Kapitel 7 „Fit für die Prüfung“ (ADR 0092): Teil A1 ist ohne Hilfsmittel, A2 und B sind mit Hilfsmitteln.
+  // Eine Aufgabe aus dem Erzeuger eines anderen Kapitels nennt mit `pruefer` dessen Lernziel und Niveaustufe; sie wird wie dort nachgerechnet.
+  if (istFit10Lernziel(a.lernziel)) {
+    const ohne = FIT10_OHNE.test(a.lernziel);
+    if (a.hilfsmittel !== !ohne) melde(a.id, ohne ? 'Teil A1: hilfsmittel muss false sein' : 'Teil A2 und B: hilfsmittel muss true sein');
+    if (ohne && a.taschenrechner !== false) melde(a.id, 'Teil A1 ist ohne Taschenrechner');
+    if (ohne && a.heftaufgabe) melde(a.id, 'Teil A1 hat keine Heftaufgaben');
+    if (!a.pruefer) { for (const x of pruefeFit10Aufgabe(a, pool.fehlvorstellungen)) melde(a.id, x); pruefeHilfen(a); pruefeSprache(a); continue; }
+    if (!(lernziele.has(a.pruefer.lernziel) || (pool.vorstufe?.lernziele ?? []).some((l) => l.id === a.pruefer.lernziel)) || !NIVEAUS.includes(a.pruefer.niveau) || istFit10Lernziel(a.pruefer.lernziel)) { melde(a.id, `pruefer nennt kein Lernziel eines anderen Kapitels: ${JSON.stringify(a.pruefer)}`); continue; }
+    a = { ...a, lernziel: a.pruefer.lernziel, niveau: a.pruefer.niveau };
+    if (!a.lernziel.startsWith('10.')) delete a.taschenrechner;
+    delete a.pruefer; delete a.hilfsmittel;
+    gruppen.get(schluessel)[gruppen.get(schluessel).length - 1] = a;
+  } else if (a.pruefer != null || a.hilfsmittel != null) melde(a.id, 'pruefer und hilfsmittel gibt es nur in Klasse 10 Kapitel 7');
   bruchModus = istBruchLernziel(a.lernziel);
   rationalModus = istRationalLernziel(a.lernziel);
   dreieckModus = istDreieckLernziel(a.lernziel);
@@ -2734,7 +2749,7 @@ for (const l of mitAufgaben) for (const n of NIVEAUS) {
   if (folge.join() !== sollFolge.join()) melde(`${l} ${n}`, `Anforderungsbereiche ${folge.join(', ')} statt ${sollFolge.join(', ')}`);
   const bilder = gruppe.filter(hatBild).length;
   // Klasse 10 Kapitel 2 (ADR 0087, Fragerunde Frage 10): Potenzen sind rechnerisch. Bilder nur, wo sie tragen; auf F steht die Rechnung ausgeschrieben.
-  if (!istPotenz10Lernziel(l) && bilder < (BILDER_JE_GRUPPE[n] ?? 0)) melde(`${l} ${n}`, `nur ${bilder} Aufgaben mit Bild, nötig sind ${BILDER_JE_GRUPPE[n]}`);
+  if (!istPotenz10Lernziel(l) && l !== '10.7.2-Z1' && bilder < (BILDER_JE_GRUPPE[n] ?? 0)) melde(`${l} ${n}`, `nur ${bilder} Aufgaben mit Bild, nötig sind ${BILDER_JE_GRUPPE[n]}`);
   // Keine zwei Aufgaben einer Gruppe mit demselben Text und denselben Antworten.
   const gesehen = new Set();
   for (const a of gruppe) {

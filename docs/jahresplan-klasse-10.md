@@ -1,22 +1,23 @@
 # Jahresplan Klasse 10
 
-Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 10, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744301-1), und das Kompetenzraster des Verlags zu Klasse 10 (Klett 2020), dazu die Kopiervorlagen „Was kann ich?“ zu den Kapiteln 1, 2, 3, 5 und 6. Maßstab für das Niveau ist die Abschlussprüfung zum Realschulabschluss in Baden-Württemberg, Haupttermin 2023 (Pflichtteil A1 ohne Taschenrechner, A2 und Wahlteil B). Alles hat die Lehrkraft am 03.12.2026 geliefert.
+Grundlage: Inhaltsverzeichnis von Schnittpunkt Mathematik 10, Differenzierende Ausgabe Baden-Württemberg (Klett, ISBN 978-3-12-744301-1), und das Kompetenzraster des Verlags zu Klasse 10 (Klett 2020), dazu die Kopiervorlagen „Was kann ich?“ zu den Kapiteln 1, 2, 3, 5 und 6. Maßstab für das Niveau ist die Abschlussprüfung zum Realschulabschluss in Baden-Württemberg, Haupttermin 2023 (Teil A1 ohne Hilfsmittel, Teil A2 und Wahlteil B mit Hilfsmitteln). Alles hat die Lehrkraft am 03.12.2026 geliefert. Für Kapitel 7 kam am 04.12.2026 ein Blueprint der Prüfungen 1990 bis 2024 dazu (`docs/quellen/blueprint-realschulabschluss-bw.md`) und das Inhaltsverzeichnis der Formelsammlung (Klett, ISBN 978-3-12-744342-4).
 
 Klasse 10 dient ganz der Vorbereitung auf die Abschlussprüfung. Die Prüfung liegt Anfang Mai; bis dahin läuft das ganze Jahr auf sie zu.
 
 Was aus der Quelle stammt: Reihenfolge und Titel der Kapitel 1 bis 6, Nummern und Titel der Lerneinheiten, die EXTRA-Einheiten, die Sternchen und die „Ich kann“-Sätze der Kapitel 2 bis 6.
-Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Die Lernziele von Kapitel 2 stammen aus der Fragerunde am 04.12.2026 (ADR 0087). Die Lernziele von Kapitel 3 und 4 stammen aus den Fragerunden am 04.12.2026 (ADR 0088 und 0089). Gebaut sind bisher Kapitel 1 bis 4.
+Was von mir stammt: das Lernziel „Prüfungsaufgaben“ am Ende jedes Kapitels, das Kapitel 7 „Fit für die Prüfung“ und die feineren Lernziele von Kapitel 1, abgestimmt in den Fragerunden am 03.12.2026 (ADR 0086). Die feineren Lernziele der übrigen Kapitel entstehen erst in der Fragerunde zum jeweiligen Kapitel. Die Lernziele von Kapitel 2 stammen aus der Fragerunde am 04.12.2026 (ADR 0087). Die Lernziele von Kapitel 3 und 4 stammen aus den Fragerunden am 04.12.2026 (ADR 0088 und 0089). Die Lernziele von Kapitel 7 stammen aus den Fragerunden am 04.12.2026 (ADR 0092). Gebaut sind die Kapitel 1 bis 7.
 
 ## Regeln
 
-- **Niveaustufen**: F, G, M und E bleiben. M entspricht dem Realschulabschluss (Pflichtteil A1 und A2), E dem Wahlteil B. F und G fangen Kinder auf, die den Hauptschulabschluss nach Klasse 10 anstreben oder Lücken haben.
+- **Niveaustufen**: F, G, M und E bleiben. Die ganze Abschlussprüfung zum Realschulabschluss (Teil A1, Teil A2 und Wahlteil B) ist die Definition des M-Niveaus. Was schwerer ist als die Prüfung, ist E; was leichter ist, ist G oder F. F und G fangen Kinder auf, die den Hauptschulabschluss nach Klasse 10 anstreben oder Lücken haben. (Festgelegt von der Lehrkraft am 04.12.2026, ADR 0092. Bis dahin galt „M = A1 und A2, E = Wahlteil B“; Kapitel 7 ist nach der neuen Regel gebaut, die Kapitel 1 bis 6 werden in einem eigenen Schritt angepasst.)
+- **Hilfsmittel** der Prüfung sind immer Taschenrechner und Formelsammlung, beide zusammen. Teil A1 ist ohne Hilfsmittel.
 - **EXTRA mit Mathe-Inhalt**: ein Abstecher für alle auf den vier Niveaustufen. Er hängt an einem Meilenstein und zählt nicht für den Kapitelabschluss.
 - **EXTRA am Computer** (Tabellenkalkulation, Alternative Anlageformen): lässt sich nicht automatisch auswerten und entfällt.
 - **Sternchen** (nicht verbindlich für den Hauptschulabschluss): Marke „Pflicht ab M“ mit Aufgaben auf allen vier Stufen (ADR 0044). Das gilt für 2.5, 4.3 und 4.4, dazu für 1.6, obwohl das Buch dort kein Sternchen setzt (die Prüfung fragt den Einheitskreis kaum ab).
 - **Prüfungsaufgaben**: Jedes Kapitel endet mit einem Meilenstein „Prüfungsaufgaben“. Auf M und E sind die Aufgaben lang und mehrteilig wie in A2 und B, auf F und G kurz wie in A1. Ausnahme ist Kapitel 2 „Potenzen“: Dort sind die Prüfungsaufgaben auf allen Stufen kurz und ohne Taschenrechner wie in A1.
 - **Taschenrechner**: Jede Aufgabe sagt, ob sie mit oder ohne Taschenrechner gerechnet wird. Gerundet wird auf eine Stelle nach dem Komma (Längen, Flächen, Winkel).
 - **Wiederholter Stoff** (Kapitel 3, 4.2, 5.1 bis 5.5 und 6) wird auf Prüfungsniveau gehoben. Die Lernziele aus Klasse 7 bis 9 stehen als Voraussetzung davor.
-- **Merkzettel** sind die Formelsammlung der Kinder.
+- **Merkzettel** sind in den Kapiteln 1 bis 6 die Formelsammlung der Kinder. In Kapitel 7 verweist der Merkzettel auf Kapitel und Seite der gedruckten Formelsammlung; die App bildet sie nicht nach.
 - Zwei Lernziele je Meilenstein, eines je Abstecher, je sechs Aufgaben auf F, G, M und E.
 - **Kapitel 7\*** des Buchs („Vorbereitung auf die Oberstufe“) liegt nach der Prüfung und wird nicht gebaut. An seine Stelle tritt „Fit für die Prüfung“.
 
@@ -122,14 +123,27 @@ Gebaut in Version 0.108 (ADR 0091): 9 Lernziele, zusammen 216 Aufgaben, 6 je Niv
 
 ## Kapitel 7: Fit für die Prüfung
 
-Kein Kapitel des Buchs. Es sammelt den Prüfungsstoff aus Klasse 7 bis 9, der in den Kapiteln 1 bis 6 nicht vorkommt, und übt die Prüfung in gemischten Runden. Die Sätze sind vorläufig; die Lernziele entstehen in einer eigenen Fragerunde.
+Kein Kapitel des Buchs. Es ist nach den drei Teilen der Abschlussprüfung gegliedert: Teil A1 ohne Hilfsmittel (7.1 bis 7.4), Teil A2 mit Hilfsmitteln (7.5 bis 7.7) und Teil B, die Wahlaufgaben (7.8 bis 7.10). Jeder Meilenstein übt die Aufgabentypen, die an dieser Stelle der Prüfung seit Jahren vorkommen.
 
 | Nr. | Unterkapitel | Marke | Lernziel |
 |---|---|---|---|
-| 7.1 | Prüfungsstoff aus Klasse 7 bis 9 |  | Ich kann Prüfungsaufgaben zu Prozenten, Diagrammen, Termen, Mustern, Boxplots, Netzen und Schrägbildern lösen. |
-| 7.2 | Pflichtteil ohne Taschenrechner |  | Ich kann kurze Prüfungsaufgaben aus allen Themen ohne Taschenrechner lösen. |
-| 7.3 | Gemischte Prüfungsaufgaben |  | Ich kann lange Prüfungsaufgaben lösen, die mehrere Themen verbinden. |
+| 7.1 | Teil A1: Körper und Dreiecke |  | **K1** Ich kann ohne Hilfsmittel Körper erkennen, Netze zuordnen und Volumen und Oberfläche mit einfachen Zahlen berechnen und vergleichen.<br>**D1** Ich kann ohne Hilfsmittel Sinus, Kosinus und Tangens im rechtwinkligen Dreieck als Seitenverhältnis aufschreiben und Aussagen dazu prüfen. |
+| 7.2 | Teil A1: Potenzen und Muster |  | **Z1** Ich kann ohne Hilfsmittel mit Zehnerpotenzen rechnen, Zahlen in Zehnerpotenzschreibweise vergleichen und fehlende Zahlen bestimmen.<br>**T1** Ich kann Muster aus Plättchen fortsetzen, die Anzahl für eine spätere Figur bestimmen und passende Terme für die Stelle n erkennen. |
+| 7.3 | Teil A1: Zufall und Daten |  | **W1** Ich kann ohne Hilfsmittel Wahrscheinlichkeiten an Würfel, Glücksrad und Baumdiagramm bestimmen.<br>**B1** Ich kann Boxplots lesen, einer Rangliste zuordnen, Fehler finden und Behauptungen zu Kennwerten prüfen. |
+| 7.4 | Teil A1: Prozente und Parabeln |  | **R1** Ich kann ohne Hilfsmittel Prozentaufgaben und Aufgaben zu Wachstum mit einfachen Zahlen lösen und Behauptungen dazu prüfen.<br>**Q1** Ich kann ohne Hilfsmittel Parabeln und ihre Gleichungen zuordnen und Scheitel, Öffnung und Zahl der Nullstellen angeben. |
+| 7.5 | Teil A2: Figuren und Körper |  | **V1** Ich kann in zusammengesetzten ebenen Figuren Strecken, Winkel, Umfang und Flächeninhalt berechnen.<br>**Y1** Ich kann Volumen, Oberfläche und Strecken an Körpern und zusammengesetzten Körpern berechnen. |
+| 7.6 | Teil A2: Gleichungen und Funktionen |  | **L1** Ich kann Bruchgleichungen, quadratische Gleichungen und lineare Gleichungssysteme lösen.<br>**S1** Ich kann Gleichungen von Parabeln und Geraden bestimmen und ihre Schnittpunkte berechnen. |
+| 7.7 | Teil A2: Zufall und Sachrechnen |  | **O1** Ich kann Wahrscheinlichkeiten für zweistufige Zufallsexperimente mit und ohne Zurücklegen berechnen.<br>**N1** Ich kann Sachaufgaben zu Prozenten, Zinseszins und Wachstum lösen, auch rückwärts und als Prognose. |
+| 7.8 | Teil B: Wahlaufgabe 1 |  | **I1** Ich kann lange Aufgaben zu ebenen Figuren in mehreren Schritten lösen.<br>**J1** Ich kann lange Aufgaben zu Parabeln, Geraden und Flächen im Koordinatensystem lösen und Behauptungen prüfen. |
+| 7.9 | Teil B: Wahlaufgabe 2 |  | **P1** Ich kann lange Aufgaben mit zwei Parabeln lösen und Parabeln oder Geraden zu einer Bedingung angeben.<br>**X1** Ich kann lange Aufgaben zu Pyramiden, Kegeln und zusammengesetzten Körpern lösen und Körper vergleichen. |
+| 7.10 | Teil B: Wahlaufgabe 3 |  | **C1** Ich kann Wahrscheinlichkeiten und den Erwartungswert eines Glücksspiels berechnen und Änderungen am Spiel beurteilen.<br>**U1** Ich kann Parabeln in Sachaufgaben nutzen, zum Beispiel bei Brücken, Würfen und Sprüngen. |
+
+Gebaut in Version 0.109 (ADR 0092): 10 Meilensteine, 20 Lernziele, zusammen 480 Aufgaben, 6 je Niveau und Lernziel. M ist die Prüfungsaufgabe selbst, E geht darüber hinaus (ohne Zwischenfragen, rückwärts, Parameter, Fehlersuche), G führt in Schritten, F ist ein Schritt am Bild. Jede Aufgabe trägt das Band „Ohne Hilfsmittel“ (192 Aufgaben in Teil A1) oder „Mit Hilfsmitteln“ (288 Aufgaben in Teil A2 und B); in Teil A1 ist der Merkzettel neben der Aufgabe ausgeblendet. Geschrieben wird wie in Prüfung und Formelsammlung y = x² + bx + c. Bruchgleichungen stehen in 7.6. Neu ist das Bild „Muster“ aus Plättchen in 7.2 (T1): F und G setzen fort, M bestimmt eine späte Figur und kreuzt gleichwertige Terme an, E stellt den Term auf, rechnet rückwärts und arbeitet mit quadratischen Mustern. Es gibt 24 Heftaufgaben, je eine auf M und E in den zwölf Lernzielen von Teil A2 und B; in Teil A1 gibt es keine. Punkte wie in der Prüfung gibt es nicht.
+
+453 der 480 Aufgaben entstehen aus den Erzeugern der Kapitel 1 bis 6 und der Klassen 8 und 9 (Boxplots 8.7, Prozente 8.5, Bruchgleichungen 9.2) mit neuen Zahlen; 27 Aufgaben sind neu (24 zu Mustern, 3 Kopfrechenaufgaben in Teil A1).
 
 ## Spätere Ideen
 
-- Eine Probeprüfung als Ganzes (Pflichtteil und Wahlteil am Stück, mit Zeit) ist vorerst nicht geplant.
+- Eine Probeprüfung als Ganzes (Pflichtteil und Wahlteil am Stück, mit Zeit und Punkten) ist vorerst nicht geplant.
+- Die Kapitel 1 bis 6 an die Regel „die ganze Prüfung ist M“ anpassen (Aufgaben vom Typ Wahlteil B, die bisher nur auf E stehen).
+- Eigene lange Wahlaufgaben mit Teilen a und b für Kapitel 7, Teil B, die mehrere Themen in einer Aufgabe verbinden.

@@ -36,6 +36,7 @@ import { mitZuruecklegen10 } from './aufgaben/10-6-mit.mjs';
 import { ohneZuruecklegen10 } from './aufgaben/10-6-ohne.mjs';
 import { erwartung10 } from './aufgaben/10-6-erwartung.mjs';
 import { pruefung10Zufall } from './aufgaben/10-6-pruefung.mjs';
+import { fit10 } from './aufgaben/10-7-fit.mjs';
 
 const ERZEUGER = [
   // Kapitel 1 Trigonometrie (ADR 0086)
@@ -73,6 +74,8 @@ const ERZEUGER = [
   [106301301, ohneZuruecklegen10],
   [106401401, erwartung10],
   [106501501, pruefung10Zufall],
+  // Kapitel 7 Fit für die Prüfung (ADR 0092): wählt Plätze der Kapitel 1 bis 6 und zieht neue Zahlen
+  [107101101, fit10],
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }

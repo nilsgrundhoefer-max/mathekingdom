@@ -1367,3 +1367,9 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .bildpaar { display: flex; flex-direction: column; gap: 14px; }
 #mathekingdom .bildpaar-teil { margin: 0; }
 #mathekingdom .bildpaar-teil > figcaption { font-weight: 700; color: var(--nacht); margin-bottom: 4px; }
+
+/* Klasse 10, Kapitel 7 (ADR 0092): Plättchenmuster und das Band zu den Hilfsmitteln der Prüfung */
+#mathekingdom .musterbild { display: block; width: 100%; height: auto; margin: 0 auto; }
+#mathekingdom .musterbild .plaettchen { fill: #e9b949; stroke: var(--tinte); stroke-width: 1.5; }
+#mathekingdom .musterbild .mustername { font-size: 13px; font-weight: 700; fill: var(--tinte); }
+#mathekingdom .rechnerband.hilfsmittel b { margin-right: 2px; }

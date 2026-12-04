@@ -847,7 +847,8 @@ export function merkzettelInhalt(m) {
 // In der Aufgabe: der Merkzettel des Lernziels dieser Aufgabe. Der Hinweis fürs Heft steht nur bei einer Heftaufgabe.
 function merkzettel(lernziel, meilenstein, a) {
   const m = lernziel?.merkzettel;
-  if (!m) return null;
+  // Klasse 10, Kapitel 7 (ADR 0092): Ohne Hilfsmittel (Teil A1 der Prüfung) gibt es in der Aufgabe keinen Merkzettel.
+  if (!m || a.aufgabe.hilfsmittel === false) return null;
   return h('details', { class: 'merkzettel', open: Boolean(a.merkzettelOffen), ontoggle: (e) => { a.merkzettelOffen = e.target.open; } },
     h('summary', {}, 'Merkzettel'),
     merkzettelInhalt(m),
@@ -1176,9 +1177,11 @@ function aufgabenAnsicht() {
       // Heftaufgabe (Nils, 2026-11-25, ADR 0047): Das Band sagt vor dem Text, dass im Heft gearbeitet wird.
       auf.heftaufgabe && heftband(auf),
       // Klasse 9, Kapitel 4 (ADR 0081): Bei dieser Aufgabe ist der Taschenrechner erlaubt.
-      auf.taschenrechner && rechnerband(),
+      auf.hilfsmittel == null && auf.taschenrechner && rechnerband(),
       // Klasse 10, Kapitel 1 (ADR 0086): Jede Aufgabe sagt, ob der Taschenrechner erlaubt ist; false heißt ausdrücklich ohne.
-      auf.taschenrechner === false && ohneRechnerband(),
+      auf.hilfsmittel == null && auf.taschenrechner === false && ohneRechnerband(),
+      // Klasse 10, Kapitel 7 (ADR 0092): Das Band nennt den Prüfungsteil: ohne Hilfsmittel (A1) oder mit Taschenrechner und Formelsammlung (A2, B).
+      auf.hilfsmittel != null && hilfsmittelband(auf.hilfsmittel),
       formular,
       a.ueberraschung && !fertig && h('p', { class: 'hinweis ueberraschung', id: 'ueberraschung' }, a.ueberraschung),
       a.hinweis && !fertig && h('p', { class: 'hinweis', role: 'alert' }, a.hinweis),
@@ -1988,6 +1991,15 @@ export const ohneRechnerband = () => h('p', { class: 'rechnerband ohne', id: 're
   s('svg', { class: 'rechnersymbol', viewBox: '0 0 20 26', width: 20, height: 26, 'aria-hidden': 'true' },
     s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: '#a3302a', 'stroke-width': 2 }), s('line', { x1: 2, y1: 24, x2: 18, y2: 2, stroke: '#a3302a', 'stroke-width': 2.4 })),
   h('b', {}, 'Ohne Taschenrechner.'));
+
+// Klasse 10, Kapitel 7 (ADR 0092, Nils 2026-12-04): Die Hilfsmittel der Abschlussprüfung sind immer Taschenrechner und Formelsammlung.
+// Teil A1 ist ohne Hilfsmittel, Teil A2 und Teil B sind mit Hilfsmitteln.
+export const hilfsmittelband = (mit) => h('p', { class: `rechnerband hilfsmittel${mit ? '' : ' ohne'}`, id: 'rechnerband', role: 'note' },
+  s('svg', { class: 'rechnersymbol', viewBox: '0 0 20 26', width: 20, height: 26, 'aria-hidden': 'true' },
+    s('rect', { x: 1.5, y: 1.5, width: 17, height: 23, rx: 3, fill: '#fffdf6', stroke: mit ? '#4c6b34' : '#a3302a', 'stroke-width': 2 }),
+    mit ? s('rect', { x: 4.5, y: 4.5, width: 11, height: 5, fill: '#b9d3a2' }) : s('line', { x1: 2, y1: 24, x2: 18, y2: 2, stroke: '#a3302a', 'stroke-width': 2.4 }),
+    ...(mit ? [0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => s('rect', { x: 4.5 + c * 4, y: 12 + r * 4, width: 3, height: 3, fill: '#4c6b34' }))) : [])),
+  h('span', {}, h('b', {}, mit ? 'Mit Hilfsmitteln: ' : 'Ohne Hilfsmittel: '), mit ? 'Taschenrechner und Formelsammlung erlaubt.' : 'kein Taschenrechner, keine Formelsammlung.'));
 
 // ---------- Heftcheck (ADR 0014) ----------
 function heftcheckAnsicht() {

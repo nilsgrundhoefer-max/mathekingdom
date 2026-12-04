@@ -734,6 +734,11 @@ const KIND = {
   'ohne-zuruecklegen-nur-zaehler': 'Du machst ohne Zurücklegen jetzt auch den Nenner um 1 kleiner.',
   'fair-gleiche-felder': 'Du prüfst ein Spiel mit Einsatz jetzt mit dem Erwartungswert.',
   'laplace-immer': 'Du zählst jetzt nur gleich wahrscheinliche Ergebnisse.',
+  // Klasse 10, Kapitel 7 (ADR 0092)
+  'muster-nur-zuwachs': 'Du denkst beim Term jetzt auch an die Plättchen von Anfang an.',
+  'muster-vertauscht': 'Du schreibst vor das n jetzt die Zahl für den Zuwachs.',
+  'muster-nur-erste-figur': 'Du prüfst einen Term jetzt mit mehreren Figuren.',
+  'muster-proportional': 'Du rechnest bei einem Muster jetzt Schritt für Schritt weiter.',
 };
 export const fehlvorstellungen = {
   'begriffe-verwechselt': fv('Verwechselt Fachbegriffe oder Bezeichnungen (zum Beispiel Summand und Summe, Guthaben und Schulden).', 'Schau dir die Fachbegriffe noch einmal an: Was bedeutet welches Wort?'),
@@ -1334,6 +1339,11 @@ export const fehlvorstellungen = {
   'ohne-zuruecklegen-nur-zaehler': fv('Verkleinert beim Ziehen ohne Zurücklegen auf der zweiten Stufe nur den Zähler und lässt den Nenner gleich (3⁄5 · 2⁄5).', 'Nach dem ersten Zug fehlt eine Kugel im Beutel. Auch die Anzahl aller Kugeln, also der Nenner, wird um 1 kleiner.'),
   'fair-gleiche-felder': fv('Hält ein Spiel mit Einsatz für fair, wenn es gleich viele Gewinnfelder wie Nieten gibt oder Gewinnen und Verlieren gleich wahrscheinlich sind.', 'Bei einem Spiel mit Einsatz zählen auch die Beträge. Fair ist es, wenn der Erwartungswert 0 € ist.'),
   'laplace-immer': fv('Nimmt an, dass alle Ergebnisse gleich wahrscheinlich sind, obwohl sie es nicht sind (alle Augensummen, zwei Seiten einer Reißzwecke).', 'Die Formel „günstige durch mögliche“ gilt nur, wenn alle Ergebnisse gleich wahrscheinlich sind. Zähle sonst feiner, zum Beispiel alle 36 Würfe.'),
+  // Klasse 10, Kapitel 7 (ADR 0092)
+  'muster-nur-zuwachs': fv('Nimmt bei einem Muster nur den Zuwachs mal die Nummer der Figur und vergisst den festen Teil (4 · n statt 4 · n + 1).', 'Prüfe mit Figur 1: Der Term muss genau die Anzahl im Bild liefern. Was fehlt, kommt als feste Zahl dazu.'),
+  'muster-vertauscht': fv('Vertauscht im Term den Zuwachs und den festen Teil (1 · n + 4 statt 4 · n + 1).', 'Vor dem n steht die Zahl, die von Figur zu Figur dazukommt. Die feste Zahl steht allein.'),
+  'muster-nur-erste-figur': fv('Prüft einen Term nur an der ersten Figur oder setzt ein Muster aus nur einem Schritt fort.', 'Ein Term passt erst, wenn er für Figur 1, Figur 2 und Figur 3 die richtige Anzahl liefert.'),
+  'muster-proportional': fv('Rechnet bei einem Muster proportional: doppelte Nummer, doppelte Anzahl.', 'Das gilt nur, wenn der Term keine feste Zahl hat. Rechne die Anzahl mit dem Term oder Schritt für Schritt aus.'),
 };
 for (const [id, f] of Object.entries(fehlvorstellungen)) {
   if (!KIND[id]) throw new Error(`Fehlvorstellung ${id} hat keinen Kindersatz`);
@@ -1921,7 +1931,12 @@ function nachbearbeiten(a, niveau) {
 }
 // Sechs Plätze je Lernziel und Niveaustufe. Jeder Platz ist ein Erzeuger; der Anforderungsbereich folgt aus dem Platz.
 // Niveau-Meilensteine (ADR 0037, 0038) haben auf M und E zwölf oder auf E 24 Plätze: Die Folge der Anforderungsbereiche wiederholt sich.
+// Klasse 10 Kapitel 7 (ADR 0092): Im Fangmodus erzeugt sechs() nichts, sondern merkt sich die Plätze je Lernziel und Niveaustufe.
+// So kann „Fit für die Prüfung“ die Erzeuger der Kapitel 1 bis 6 mit neuen Zahlen wiederverwenden (tools/aufgaben/10-7-gemeinsam.mjs).
+let fang = null;
+export function fange(erzeuge) { const alt = fang, neu = new Map(); fang = neu; try { erzeuge(); } finally { fang = alt; } return neu; }
 export function sechs(lernziel, niveau, plaetze, anzahl = PRO_GRUPPE) {
+  if (fang) { fang.set(`${lernziel} ${niveau}`, plaetze); return; }
   if (plaetze.length !== anzahl || anzahl % PRO_GRUPPE !== 0) throw new Error(`${lernziel} ${niveau}: ${plaetze.length} statt ${anzahl} Plätze`);
   const gesehen = new Set();
   plaetze.forEach((erzeuge, i) => {
