@@ -6,7 +6,7 @@ import { termBildText } from '../src/schueler/termbilder.js';
 import { waageText } from '../src/schueler/gleichungbilder.js';
 import { gleichungLoesung } from '../src/schueler/gleichung.js';
 import { loesungenLoesung } from '../src/schueler/quadrat.js';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { zustand } from '../src/gemeinsam/kontrolle.js';
 import { schreibe } from '../src/schueler/groessen.js';
 
@@ -265,6 +265,8 @@ for (const k of pool.kapitel) for (const u of k.unterkapitel) for (const l of u.
 }
 // Ab Klasse 7 (ADR 0043) stehen negative Zahlen mit dem echten Minuszeichen in der Übersicht, so wie die App sie zeigt.
 if (stufe >= 7) md = md.replace(/(?<![\w−-])-(?=\d)/g, '−');
-const ziel = stufe === 5 ? 'aufgaben-klasse-5-pilot.md' : `aufgaben-klasse-${stufe}.md`;
-writeFileSync(new URL(`../docs/${ziel}`, import.meta.url), md);
-console.log(`Übersicht geschrieben: docs/${ziel}`);
+const ziel = `aufgaben-klasse-${stufe}.md`;
+// Seit 0.120 nur zur Durchsicht und nicht mehr eingecheckt: build/ steht in .gitignore.
+mkdirSync(new URL('../build/', import.meta.url), { recursive: true });
+writeFileSync(new URL(`../build/${ziel}`, import.meta.url), md);
+console.log(`Übersicht geschrieben: build/${ziel}`);

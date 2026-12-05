@@ -13,14 +13,14 @@ Lizenz: CC BY-NC-SA 4.0, siehe [LICENSE](LICENSE).
 | Teil | Stand |
 |---|---|
 | Jahresplan Klasse 5 | [docs/jahresplan-klasse-5.md](docs/jahresplan-klasse-5.md) |
-| Aufgabenpool Klasse 5 | Kapitel 1 Daten und Diagramme, Kapitel 2 Natürliche Zahlen (2.1 bis 2.5 und Abstecher Römische Zahlzeichen), Kapitel 3 Addieren und Subtrahieren, Kapitel 4 Multiplizieren und Dividieren (3.1 bis 3.5, 4.1 bis 4.7 und Abstecher Zahlenmuster), Kapitel 5 Geometrische Grundbegriffe und ebene Figuren (5.1 bis 5.9, mit Gitterzeichnen, ADR 0032) und Kapitel 6 Größen und Sachaufgaben (6.1 bis 6.7 und Abstecher Beruf und Alltag, ADR 0033) vollständig, 2328 Aufgaben, [Übersicht](docs/aufgaben-klasse-5-pilot.md), [Aufbau](docs/aufgabenpool-format.md) |
+| Aufgabenpool Klasse 5 | Kapitel 1 Daten und Diagramme, Kapitel 2 Natürliche Zahlen (2.1 bis 2.5 und Abstecher Römische Zahlzeichen), Kapitel 3 Addieren und Subtrahieren, Kapitel 4 Multiplizieren und Dividieren (3.1 bis 3.5, 4.1 bis 4.7 und Abstecher Zahlenmuster), Kapitel 5 Geometrische Grundbegriffe und ebene Figuren (5.1 bis 5.9, mit Gitterzeichnen, ADR 0032) und Kapitel 6 Größen und Sachaufgaben (6.1 bis 6.7 und Abstecher Beruf und Alltag, ADR 0033) vollständig, 2328 Aufgaben, Übersicht zur Durchsicht mit `npm run uebersicht` (schreibt `build/aufgaben-klasse-<n>.md`), [Aufbau](docs/aufgabenpool-format.md) |
 | Probeprüfung Klasse 10 | zwei feste Prüfungen P1 und P2 mit Teil A1, A2 und B (ADR 0099), Daten `tools/probepruefung-10.mjs`, Prüfer `tools/pruefe-probe10.mjs`, Logik `src/gemeinsam/probepruefung.js`, PDF `node tools/probe-pdf.mjs <Ordner>` |
 | Schüler-Dashboard | erste Version, siehe unten |
 | Lehrer-Dashboard | erste Version, siehe unten |
 
 ## Schüler-Dashboard ausprobieren
 
-`dist/Mathekingdom-ohne-Netz.html` herunterladen und in Edge oder Chrome öffnen. Einen Schülercode wie `5A-K4M2` eingeben. Die PIN wird nur verlangt, wenn die Klasse im Lehrer-Dashboard eingerichtet ist.
+`https://nilsgrundhoefer-max.github.io/mathekingdom/dist/Mathekingdom-ohne-Netz.html` herunterladen (oder nach `npm run build` aus `dist/` nehmen) und in Edge oder Chrome öffnen. Einen Schülercode wie `5A-K4M2` eingeben. Die PIN wird nur verlangt, wenn die Klasse im Lehrer-Dashboard eingerichtet ist.
 
 - **Ohne Ordner ausprobieren** speichert nur im Browser.
 - **Klassenordner wählen** speichert wie im Unterricht: Der Ordner muss wie die Klasse heißen (`5a`). Darin entsteht der Speicherstand `5A-K4M2.json`.
@@ -33,17 +33,16 @@ Ohne Klassendatei sind alle Kapitel offen, das Zielniveau ist M, und jeder Code 
 
 ## Lehrer-Dashboard ausprobieren
 
-`dist/Mathekingdom-Lehrer-ohne-Netz.html` herunterladen und in Edge oder Chrome öffnen (nur zum Ausprobieren und für die Tests). Für den Unterricht bekommt jede Lehrkraft ihre Startdatei aus dem Administrator-Dashboard, siehe „Einrichtung im Schulnetz“.
+`https://nilsgrundhoefer-max.github.io/mathekingdom/dist/Mathekingdom-Lehrer-ohne-Netz.html` herunterladen und in Edge oder Chrome öffnen (nur zum Ausprobieren und für die Tests). Für den Unterricht bekommt jede Lehrkraft ihre Startdatei aus dem Administrator-Dashboard, siehe „Einrichtung im Schulnetz“.
 
-- **Mit einer Beispielklasse ausprobieren** zeigt alle Ansichten mit 14 erfundenen Schülern. Nichts wird gespeichert.
-- **Ordner auf dem Lehrerlaufwerk wählen** richtet den echten Betrieb ein: Dort entstehen `lehrerdaten.json` (Namenslisten, Notizen, Schlüssel) und der Ordner `backup/`. Danach eine Klasse anlegen, ihren Klassenordner wählen, Namen eintragen, Codes und PINs erzeugen, Code-Kärtchen drucken und die Startdatei für die Schülerlaufwerke herunterladen.
+- **Mit einer Beispielklasse ausprobieren** zeigt alle Ansichten mit 14 erfundenen Schülern. Nichts wird gespeichert. Ohne Startdatei vom Administrator gibt es seit 0.120 nur das (ADR 0102); den Einzelbetrieb mit eigenem Ordner auf dem Lehrerlaufwerk gibt es nicht mehr.
 
 Vier Bereiche (beim Öffnen „Jetzt“, wenn in den letzten 10 Minuten jemand gearbeitet hat, sonst „Lernstand“):
 
 - **Jetzt:** Akut-Zone (Hilferufe und blockierte Schüler mit Aufgabe, Fehlversuchen, gezogenen Hilfekärtchen und möglichen Lernbegleitern), Impulse (Mini-Workshop bei gehäuftem Fehler, Brücke bei wackeligem Lernziel mit offener Voraussetzung, Schnellläufer), Klassenraum als Sitzplan mit Ampel. Ein Tipp auf einen Schüler öffnet die Detailansicht über dem Sitzplan, mit „Nachricht senden“ und „Sonderauftrag schicken“ (Lernziel aus den schwächsten und ihren Voraussetzungen, Niveau F bis E, 3 bis 5 Aufgaben, Stand und Rückzug).
 - **Lernstand:** Kennzahlen der Klasse, Heatmap Schüler × Lernziel mit den Zuständen gefestigt, Siegel, aufzufrischen, wackelig, begonnen und nicht begonnen, umschaltbar auf Schüler × Fehlvorstellung (aktiv oder überwunden), darüber die Filter „Braucht viel Hilfe“, „Überschätzt sich“ und „Unterschätzt sich“ (ADR 0017), gestapelte Balken je Lernziel, Selbsteinschätzung je Schüler (erste Wahl am Meilenstein gegen das erste erreichte Niveau), Vorwissen aus dem Einstiegscheck, Auffälligkeiten, Meilensteine öffnen und sperren. Ein Lernziel öffnet seine Seite (wer steht wo, häufigste typische Fehler, Lösungsquote nach Niveau, schwierigste Aufgaben), ein Name die Seite des Schülers (Siegel, Zielniveau, zuletzt aktiv, Weg über die Lernziele, AFB, Hilfekärtchen, typische Fehler mit „überwunden“, Hilfebedarf je Lernziel, Versuchsverlauf der letzten 20 Aufgaben mit erstem und zweitem Versuch, Versuchsprotokoll zugeklappt, Notiz). Die Lernziel-Seite zeigt zusätzlich den Hilfebedarf je Schüler mit Trend und die Liste „baut auf“. Lernstand und Schüler-Seite zeigen das Kompetenzprofil über die fünf prozessbezogenen Kompetenzen (seit 0.13); die Kompetenz jeder Aufgabe legt `kompetenzVon` in `tools/werkzeug.mjs` je Aufgabenmuster fest, ein Erzeuger kann sie mit `extra.kompetenz` selbst setzen.
 - **Aufgaben:** Auswertung nach Anforderungsbereich, Aufgabentyp und Niveau, dazu einzelne Aufgaben: schwierigste, nie gelöste, am häufigsten gelöste, bearbeitete oder abgebrochene sowie nie bearbeitete, obwohl sie hätten drankommen können.
-- **Klasse** (bis 0.21 „Verwaltung“, ADR 0025) mit drei Abschnitten: Schüler (Namensliste, Codes und PINs, Zielniveau, Code-Kärtchen, Startdatei), Unterricht (Tore als Liste Schüler × Tor, Expedition, Einstiegscheck als Pflicht je Kapitel, Sicherheitsangabe, Rast und Ton, Spiele, Bestenliste, Hoftitel) und Berichte. Backup und Betriebsprotokoll liegen im Administrator-Dashboard; nur ohne Schulverzeichnis (bis 0.20) gibt es dafür noch einen vierten Abschnitt.
+- **Klasse** (bis 0.21 „Verwaltung“, ADR 0025) mit drei Abschnitten: Schüler (Namensliste, Codes und PINs, Zielniveau, Code-Kärtchen, Startdatei), Unterricht (Tore als Liste Schüler × Tor, Expedition, Einstiegscheck als Pflicht je Kapitel, Sicherheitsangabe, Rast und Ton, Spiele, Bestenliste, Hoftitel) und Berichte. Backup und Betriebsprotokoll liegen im Administrator-Dashboard.
 - **Tafelbild:** aus dem Mini-Workshop-Impuls oder der Lernziel-Seite, Vollbild für den Beamer mit den häufigsten falschen Antworten ohne Namen.
 
 Berichte: Klassenbericht und einseitiger Diagnosebericht je Schüler über den Druckdialog als PDF, Rohdaten als Excel-Datei mit acht Blättern.
@@ -54,7 +53,7 @@ Seit 0.23: Aufgabenkennung beim Schüler, Aufgabenmeldungen der Lehrkräfte, ges
 
 ## Einrichtung im Schulnetz (seit 0.21, ADR 0024)
 
-Alles beginnt mit dem **Administrator-Dashboard** `dist/Mathekingdom-Admin.html`. Beim ersten Öffnen wählt der Administrator drei Ordner: einen auf seinem persönlichen Lehrerlaufwerk (für den Administrator-Schlüssel) und auf dem Schüler- und dem Lehrertauschlaufwerk jeweils den Ordner `Mathekingdom` (fehlt er, wird er angelegt). Danach: Lehrkräfte mit Kürzel anlegen, Pfade für die Hinweise eintragen (z. B. `S:\Mathekingdom`), Klassen anlegen, Lehrkräfte zuordnen, Namen eintragen, Code-Kärtchen drucken. Die Schüler-Startdatei (eine für die ganze Schule) und die Lehrer-Startdatei je Kürzel erstellt das Administrator-Dashboard. Im August legt der Administrator das neue Schuljahr an, übernimmt die Klassen (5A-K4M2 wird 6A-K4M2) und macht es zum aktuellen. Das Administrator-Dashboard hat die Bereiche Übersicht, Schule, Klassen und Lehrkräfte sowie Betrieb (Backups sichern und wiederherstellen, Betriebsprotokoll aller Klassen). Dort werden auch Klassen aufgelöst und gelöscht, Schüler und Lehrkräfte endgültig gelöscht (ADR 0025).
+Alles beginnt mit dem **Administrator-Dashboard** `https://nilsgrundhoefer-max.github.io/mathekingdom/dist/Mathekingdom-Admin.html`. Beim ersten Öffnen wählt der Administrator drei Ordner: einen auf seinem persönlichen Lehrerlaufwerk (für den Administrator-Schlüssel) und auf dem Schüler- und dem Lehrertauschlaufwerk jeweils den Ordner `Mathekingdom` (fehlt er, wird er angelegt). Danach: Lehrkräfte mit Kürzel anlegen, Pfade für die Hinweise eintragen (z. B. `S:\Mathekingdom`), Klassen anlegen, Lehrkräfte zuordnen, Namen eintragen, Code-Kärtchen drucken. Die Schüler-Startdatei (eine für die ganze Schule) und die Lehrer-Startdatei je Kürzel erstellt das Administrator-Dashboard. Im August legt der Administrator das neue Schuljahr an, übernimmt die Klassen (5A-K4M2 wird 6A-K4M2) und macht es zum aktuellen. Das Administrator-Dashboard hat die Bereiche Übersicht, Schule, Klassen und Lehrkräfte sowie Betrieb (Backups sichern und wiederherstellen, Betriebsprotokoll aller Klassen). Dort werden auch Klassen aufgelöst und gelöscht, Schüler und Lehrkräfte endgültig gelöscht (ADR 0025).
 
 Schüler und Lehrkräfte wählen nur beim ersten Öffnen den Ordner `Mathekingdom`; danach merkt sich der Browser ihn. Die Klasse eines Schülers ergibt sich aus seinem Code.
 
@@ -67,11 +66,11 @@ Schüler und Lehrkräfte wählen nur beim ersten Öffnen den Ordner `Mathekingdo
 | Schülertauschlaufwerk `Mathekingdom/` | `schulverzeichnis.json` (vom Administrator unterschrieben: Schuljahr, Klassen, Lehrkräfte und ihre Schlüssel), `Mathekingdom.html` (zum Kopieren), `_mathekingdom/schueler-kopie.txt` (Kopie für Tage ohne Internet), `2026-27/5a/5A-K4M2.json` (ein Speicherstand pro Schüler), `2026-27/5a/klassendatei.json`, `2026-27/5a/_mathekingdom/klasse-5.json` |
 | Schülerlaufwerk | `Mathekingdom.html` (Startdatei, enthält den öffentlichen Schlüssel des Administrators) |
 
-Die Startdateien laden ihr Dashboard von GitHub Pages (`dist/schueler.js`, `dist/lehrer.js`, `dist/admin.js`). Dafür muss das Repository öffentlich und Pages für den Branch `main` eingeschaltet sein; die Adresse steht in `tools/baue.mjs`. Die Dateien von Version 0.20 (`dist/schueler-dashboard.js`, `dist/lehrer-paket.js` und ihre Startdateien) bleiben eingefroren liegen, damit alte Startdateien bis zum Umzug weiterlaufen.
+Die Startdateien laden ihr Dashboard von GitHub Pages (`dist/schueler.js`, `dist/lehrer.js`, `dist/admin.js`). `dist/` liegt seit 0.120 nicht im Repository: Nach jedem Stand auf main baut GitHub Actions (`.github/workflows/pages.yml`) und veröffentlicht `dist/` und `aufgabenpool/` (ADR 0102). Dafür muss das Repository öffentlich und in den Einstellungen unter Pages die Quelle „GitHub Actions“ gewählt sein; die Adresse steht in `tools/baue.mjs`.
 
 ## Versionen
 
-Beide Dashboards tragen dieselbe Versionsnummer und zeigen sie unten rechts an; ein Klick zeigt die Neuerungen. Das Versionslog steht in [VERSIONEN.md](VERSIONEN.md). Für eine neue Version oben einen Eintrag ergänzen, `npm run build` ausführen und per Pull Request nach `main` bringen. Mit dem Zusammenführen ist die Version veröffentlicht.
+Beide Dashboards tragen dieselbe Versionsnummer und zeigen sie unten rechts an; ein Klick zeigt die Neuerungen. Das Versionslog steht in [VERSIONEN.md](VERSIONEN.md). Für eine neue Version oben einen Eintrag ergänzen und per Pull Request nach `main` bringen. Mit dem Zusammenführen baut GitHub die Dashboards und veröffentlicht sie (Lauf „Veröffentlichung“ unter Actions).
 
 ## Entwickeln
 
@@ -80,7 +79,8 @@ npm install
 npm run pool     # Aufgabenpool erzeugen, prüfen, Übersicht schreiben
 npm run layout -- 5.7.   # Bilder eines Kapitels bei 690 px (Aufgabenkarte am PC) und 560 px auf Überlappung und Abstand der Beschriftungen prüfen und Winkel nachmessen
 npm test         # Auswertungslogik testen
-npm run build    # dist/ bauen
+npm run build    # dist/ bauen (nur lokal, für Tests und Ausprobieren)
+npm run uebersicht   # Aufgabenübersichten zur Durchsicht nach build/
 NODE_PATH=<Pfad zu Playwright> node tests/browser.mjs   # Dashboard im Browser durchfahren
 node tests/browser-probepruefung.mjs          # Probeprüfung als Kind durchspielen
 node tests/browser-probepruefung-lehrer.mjs   # Probeprüfung im Lehrer-Dashboard

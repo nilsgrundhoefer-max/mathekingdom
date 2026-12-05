@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFileSync, mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import * as L from '../src/schueler/logik.js';
+import { richteSchuleEin } from './schulbetrieb.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -230,19 +231,10 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
 
 // ---------- 8. Lehrkraft: Einstellung, Sitzplan-Marke und Impuls ----------
 {
-  const kontext = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  const lehrer = await kontext.newPage();
-  lehrer.on('pageerror', (e) => fehler.push(`Lehrer: ${e.message}`));
-  lehrer.on('dialog', (d) => d.accept());
-  await lehrer.addInitScript(() => {
-    let wahl = 0;
-    window.showDirectoryPicker = async () => (await navigator.storage.getDirectory()).getDirectoryHandle(wahl++ === 0 ? 'lehrer' : '5a', { create: true });
-  });
-  await lehrer.goto(`${basis}dist/Mathekingdom-Lehrer-ohne-Netz.html`);
-  await lehrer.click('#lehrerordner');
-  await lehrer.fill('#neue-klasse', '5a');
-  await lehrer.click('#klasse-anlegen');
-  await lehrer.waitForSelector('#namen', { timeout: 15000 });
+  // Seit 0.120 (ADR 0102) nur noch mit Schulverzeichnis: tests/schulbetrieb.mjs richtet Schule, Lehrkraft und Klasse 5a ein.
+  const schule = await richteSchuleEin(browser, { basis, wurzel, fehler, viewport: { width: 1366, height: 900 } });
+  const { kontext, lehrer } = schule;
+  const klassenpfad = schule.klassenordner.split('/');
   await lehrer.fill('#namen', 'Lea Ammann\nTim Berg\nMia Celik');
   await lehrer.click('#codes');
   await lehrer.waitForSelector('td.code');
@@ -256,10 +248,11 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   loese(staende[1], lernziele('5.1'), 'M', vor(30));
   loese(staende[2], lernziele('5.1').slice(0, 2), 'M', vor(30));
   for (const s of staende) s.geaendert = new Date().toISOString();
-  await lehrer.evaluate(async (liste) => {
-    const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
+  await lehrer.evaluate(async ([liste, pfad]) => {
+    let o = await navigator.storage.getDirectory();
+    for (const t of pfad) o = await o.getDirectoryHandle(t);
     for (const s of liste) { const w = await (await o.getFileHandle(`${s.code}.json`, { create: true })).createWritable(); await w.write(JSON.stringify(s)); await w.close(); }
-  }, staende);
+  }, [staende, klassenpfad]);
   await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForSelector('[data-kapitelmarke]', { timeout: 20000 });
   const marke = async (code) => ((await lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).count()) ? lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).innerText() : null);
@@ -273,10 +266,11 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   assert.equal(await lehrer.isChecked('#vorausarbeiten'), true, 'Standard an');
   if (bilder) await lehrer.locator('#voraus-karte').screenshot({ path: `${bilder}/10-lehrkraft-einstellung.png` });
   await lehrer.uncheck('#vorausarbeiten');
-  const liesDatei = () => lehrer.evaluate(async () => {
-    const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
+  const liesDatei = () => lehrer.evaluate(async (pfad) => {
+    let o = await navigator.storage.getDirectory();
+    for (const t of pfad) o = await o.getDirectoryHandle(t);
     try { return JSON.parse(JSON.parse(await (await (await o.getFileHandle('klassendatei.json')).getFile()).text()).inhalt); } catch { return null; }
-  });
+  }, klassenpfad);
   let inhalt = null;
   for (let i = 0; i < 50 && inhalt?.vorausarbeiten !== false; i++) { await lehrer.waitForTimeout(200); inhalt = await liesDatei(); }
   assert.equal(inhalt?.vorausarbeiten, false);
