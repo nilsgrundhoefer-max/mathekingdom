@@ -8,6 +8,20 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.112 vom 05.12.2026
+
+### Schüler
+
+- Für die Kinder ändert sich nichts.
+
+### Lehrkraft
+
+- Neuer Bereich „Schülervorschau“ statt „Aufgaben“ (ADR 0096): Du siehst das Mathekingdom wie die Kinder deiner Klasse, als Probeschüler ohne Account. Nichts wird gespeichert.
+- Am Rand stehen zur gezeigten Aufgabe Lösung, typische Fehler, Kennung und die Zahlen der Klasse, dazu „Aufgabe melden“.
+- Über Kapitel, Lernziel und Niveau oder die Kennung springst du direkt zu einer Aufgabe. Das Zielniveau des Probeschülers ist wählbar.
+- Im Klassenraum steht oben, wie viele Kinder mit dem Aktuellen Kapitel fertig sind.
+- Die Tabelle aller Aufgaben steht jetzt unter Auswerten bei „Aufgaben der Klasse“, deine Meldungen unter der Schülervorschau.
+
 ## 0.111 vom 05.12.2026
 
 ### Schüler

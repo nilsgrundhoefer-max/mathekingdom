@@ -667,3 +667,27 @@ body { margin: 0; background: #f4f1ea; }
 @media (min-width: 1100px) {
   #mathekingdom-lehrer .stunde-akut, #mathekingdom-lehrer .stunde-impulse { top: 96px; max-height: calc(100vh - 106px); }
 }
+
+/* ---------- Version 0.112 (ADR 0096): Schülervorschau ---------- */
+#mathekingdom-lehrer .vorschau-leiste { margin-bottom: 10px; gap: 8px 14px; }
+#mathekingdom-lehrer .vorschau-leiste select { min-height: 32px; padding: 3px 8px; }
+#mathekingdom-lehrer .vorschau { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 14px; align-items: start; margin-bottom: 14px; }
+#mathekingdom-lehrer .vorschau.ohne-rand { grid-template-columns: minmax(0, 1fr); }
+#mathekingdom-lehrer .vorschau.ohne-rand .vorschau-rand { display: none; }
+#mathekingdom-lehrer .vorschau-rahmen { width: 100%; height: max(560px, calc(100vh - 160px)); border: 1px solid var(--rand); border-radius: 12px; background: #fbf7ee; display: block; }
+#mathekingdom-lehrer .vorschau-rand { background: #fff; border: 1px solid var(--rand); border-radius: 12px; padding: 4px 14px 14px; max-height: max(560px, calc(100vh - 160px)); overflow-y: auto; }
+#mathekingdom-lehrer .vorschau-rand h3 { margin: 10px 0 6px; }
+#mathekingdom-lehrer .vorschau-rand .reihe h3 { margin: 10px 0 6px; }
+#mathekingdom-lehrer .vorschau-rand label { display: grid; gap: 2px; margin-bottom: 6px; }
+#mathekingdom-lehrer .vorschau-rand label select { width: 100%; min-height: 32px; padding: 3px 8px; }
+#mathekingdom-lehrer .vorschau-rand .umschalter { margin: 0; }
+#mathekingdom-lehrer .vorschau-rand .umschalter button { min-height: 30px; padding: 3px 12px; }
+#mathekingdom-lehrer .vorschau-rand .sprung-aufgaben { margin: 8px 0; gap: 4px; }
+#mathekingdom-lehrer .vorschau-rand .sprung-aufgaben .aktiv { background: var(--nacht); color: #fff; }
+#mathekingdom-lehrer .vorschau-rand form.reihe input { flex: 1; min-width: 0; }
+#mathekingdom-lehrer .vorschau-rand #vorschau-loesung { background: var(--gut-hell); border-radius: 8px; padding: 6px 10px; overflow-wrap: anywhere; }
+#mathekingdom-lehrer .vorschau-melden { display: grid; gap: 6px; padding: 10px; border: 1px solid #e0c98c; border-radius: 8px; background: #fdf6df; }
+#mathekingdom-lehrer .vorschau-melden input { width: 100%; }
+@media (max-width: 1000px) { #mathekingdom-lehrer .vorschau { grid-template-columns: 1fr; } }
+#mathekingdom-lehrer .punkt.kapitel-fertig { color: #1d5a48; font-weight: 600; }
+#mathekingdom-lehrer .punkt.kapitel-fertig i { background: #2e7d6b; }
