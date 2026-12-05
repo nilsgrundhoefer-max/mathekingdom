@@ -2,7 +2,7 @@
 
 Gemeinsames Versionslog für das Schüler-Dashboard (`Mathekingdom.html`) und das Lehrer-Dashboard (`Mathekingdom-Lehrer.html`). Beide tragen dieselbe Nummer, weil das Lehrer-Dashboard die Klassendatei schreibt, die das Schüler-Dashboard liest.
 
-Die erste Ziffer steigt nur, wenn alte Speicherstände oder Klassendateien nicht mehr passen. Sonst steigt die zweite.
+Bis zur Freigabe für die Fachschaft (ADR 0094) bleibt die erste Ziffer 0; die Freigabe trägt 1.0. Danach steigt die erste Ziffer nur, wenn alte Speicherstände oder Klassendateien nicht mehr passen. Sonst steigt die zweite.
 
 Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hier und zeigt sie in beiden Dashboards unten in der Ecke an. Aufbau eines Eintrags: Überschrift `## <Nummer> vom <TT.MM.JJJJ>`, darunter die Abschnitte `### Schüler` und `### Lehrkraft` mit je einer Liste.
 
@@ -147,6 +147,8 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - 8 Heftaufgaben (B2, H2, W2 und P1 auf M und E), jede mit Kontrollwert. 14 neue Fehlvorstellungen, zum Beispiel „negativer Exponent macht die Zahl negativ“, „Exponenten multipliziert statt addiert“ und „Bruch als Exponent nicht als Wurzel gelesen“.
 
 ## 0.103 vom 03.12.2026
+
+Im Schulnetz erprobt am 04.12.2026.
 
 ### Schüler
 

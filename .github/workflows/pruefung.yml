@@ -1,0 +1,50 @@
+# Automatische Prüfung (ADR 0094): läuft bei jedem Pull Request und jedem Stand auf main.
+name: Prüfung
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: pruefung-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Tests (npm test)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: openpyxl für tests/xlsx.test.js (liest die Excel-Datei mit einem fremden Programm)
+        run: pip install openpyxl
+      - run: npm test
+
+  pool-und-build:
+    name: Aufgabenpool unverändert, Build läuft
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Aufgabenpool neu erzeugen und prüfen
+        run: npm run pool
+      - name: Pool und Übersichten müssen gleich bleiben
+        run: |
+          if ! git diff --quiet -- aufgabenpool docs; then
+            echo "::error::npm run pool ändert den Aufgabenpool oder die Übersichten. Bitte npm run pool ausführen und das Ergebnis mit einchecken."
+            git diff --stat -- aufgabenpool docs
+            exit 1
+          fi
+      - name: Dashboards bauen
+        run: npm run build
