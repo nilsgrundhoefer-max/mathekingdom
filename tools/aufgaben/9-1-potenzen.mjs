@@ -100,9 +100,9 @@ export function potenzen9() {
     ['(−2)² = (−2) · (−2) = 4.', '−5² = −(5 · 5) = −25.'], 'Prüfe zuerst: Steht das Minus in der Klammer? Rechne dann die Potenz aus und setze das Vorzeichen.');
   S(P2, 'G', [
     () => { const n = zz(3, 9);
-      return zl(`Berechne (−${n})².`, n * n, [[-(n * n), 'potenz-vorzeichen'], [-2 * n, 'potenz-mal-exponent']], h2G, { bild: B.rechtecke({ b: n, h: n, raster: n <= 6, innen: `${n} · ${n}` }), nachweis: WERT(`(−${n})²`) }); },
+      return zl(`Berechne (−${n})².`, n * n, [[-(n * n), 'potenz-klammer-uebersehen'], [-2 * n, 'potenz-mal-exponent']], h2G, { bild: B.rechtecke({ b: n, h: n, raster: n <= 6, innen: `${n} · ${n}` }), nachweis: WERT(`(−${n})²`) }); },
     () => { const n = zz(3, 9);
-      return zl(`Berechne −${n}².`, -(n * n), [[n * n, 'potenz-vorzeichen'], [-2 * n, 'potenz-mal-exponent']], h2G, { bild: B.rechtecke({ b: n, h: n, raster: n <= 6, innen: `${n} · ${n}` }), nachweis: WERT(`−${n}²`) }); },
+      return zl(`Berechne −${n}².`, -(n * n), [[n * n, 'potenz-minus-ohne-klammer'], [-2 * n, 'potenz-mal-exponent']], h2G, { bild: B.rechtecke({ b: n, h: n, raster: n <= 6, innen: `${n} · ${n}` }), nachweis: WERT(`−${n}²`) }); },
     () => { const n = zz(2, 5);
       return zl(`Berechne (−${n})³.`, -(n ** 3), [[n ** 3, 'potenz-vorzeichen'], [-3 * n, 'potenz-mal-exponent']], h2G, { bild: B.wuerfel9(n), nachweis: WERT(`(−${n})³`) }); },
     () => { const a = zz(2, 3), b = zz(3, 5);
@@ -110,30 +110,30 @@ export function potenzen9() {
     () => { const n = zz(3, 5);
       return luecken(Z(`In einer Kiste liegen ${n} Schachteln.`, `In jeder Schachtel sind ${n} Beutel.`, `In jedem Beutel sind ${n} Murmeln.`, `Berechne die Anzahl der Murmeln: ${n}{{hoch}} = {{a}}`), { hoch: lk(3, [[n, 'potenz-vertauscht']]), a: lk(n ** 3, [[3 * n, 'potenz-mal-exponent']]) }, h2G, { nachweis: RG(`${Array(3).fill(n).join(' · ')} = ${n}{{hoch}}`, `${n}{{hoch}} = {{a}}`) }); },
     () => { const n = zz(3, 7), k = kind();
-      return urteil(rechnet(k, `−${n}² = ${n * n}`), `−${n}²`, n * n, zt(-(n * n)), false, 'potenz-vorzeichen', [[zt(-2 * n), 'potenz-mal-exponent'], [2 * n, 'potenz-mal-exponent']], h2G); },
+      return urteil(rechnet(k, `−${n}² = ${n * n}`), `−${n}²`, n * n, zt(-(n * n)), false, 'potenz-minus-ohne-klammer', [[zt(-2 * n), 'potenz-mal-exponent'], [2 * n, 'potenz-mal-exponent']], h2G); },
   ]);
   const h2M = H('M', 'Eine negative Basis mit gerader Hochzahl gibt ein positives Ergebnis, mit ungerader Hochzahl ein negatives. Ohne Klammer gehört das Minus nicht zur Basis.',
     'Bestimme zuerst das Vorzeichen. Rechne dann den Betrag der Potenz aus.');
   S(P2, 'M', [
     () => { const [m, e] = wahl([[[5, 1], 2], [[3, 1], 2], [[12, 1], 2], [[2, 1], 4]]), b = mz(m);
-      return zl(`Berechne (−${b})${hoch(e)}.`, dz(m[0] ** e, e), [[dz(-(m[0] ** e), e), 'potenz-vorzeichen'], [dz(-m[0] * e, 1), 'potenz-mal-exponent']], h2M, { nachweis: WERT(`(−${b})${hoch(e)}`) }); },
+      return zl(`Berechne (−${b})${hoch(e)}.`, dz(m[0] ** e, e), [[dz(-(m[0] ** e), e), 'potenz-klammer-uebersehen'], [dz(-m[0] * e, 1), 'potenz-mal-exponent']], h2M, { nachweis: WERT(`(−${b})${hoch(e)}`) }); },
     () => { const b = zz(2, 3), t = [`(−${b})⁴`, `−${b}⁴`, `(−${b})³`, `${b}³`], werte = [b ** 4, -(b ** 4), -(b ** 3), b ** 3];
       return wahl1(Z(`Vergleiche ${t.join(', ')}.`, 'Kreuze die größte Zahl an.'), t[0], [[t[1], 'potenz-vorzeichen'], [t[2], 'potenz-vorzeichen'], [t[3], null]], h2M, { nachweis: EXTREM('groesste')}); },
     () => { const [m, e] = wahl([[[2, 1], 3], [[1, 1], 3], [[3, 1], 3], [[5, 1], 3]]), b = mz(m);
       return zl(`Berechne (−${b})${hoch(e)}.`, dz(-(m[0] ** e), e), [[dz(m[0] ** e, e), 'potenz-vorzeichen'], [dz(-m[0] * e, 1), 'potenz-mal-exponent']], h2M, { nachweis: WERT(`(−${b})${hoch(e)}`) }); },
     () => { const n = zz(2, 4);
-      return aussagen('Kreuze alle richtigen Aussagen an.', mische([[`−${n}² = (−${n})²`, false, 'potenz-vorzeichen'], [`(−${n})³ = −${n}³`, true], [`(−1)⁴ = 1`, true], [`−1⁴ = 1`, false, 'potenz-vorzeichen']]), h2M); },
+      return aussagen('Kreuze alle richtigen Aussagen an.', mische([[`−${n}² = (−${n})²`, false, 'potenz-vorzeichen'], [`(−${n})³ = −${n}³`, true], [`(−1)⁴ = 1`, true], [`−1⁴ = 1`, false, 'potenz-minus-ohne-klammer']]), h2M); },
     () => { const h = wahl([8, 16, 32]), s = zz(2, 3);
       return zl(Z(`Ein Ball fällt aus ${h} m Höhe.`, 'Nach jedem Aufprall springt er halb so hoch wie vorher.', `Berechne die Höhe nach dem ${s}. Aufprall: ${h} · 0,5${hoch(s)}`), h / 2 ** s, [[h / 2, null], [h - s, null]], h2M, { einheit: 'm', nachweis: WERT(`${h} · 0,5${hoch(s)}`) }); },
     () => { const n = zz(2, 3), e = wahl([4, 6]), k = kind();
-      return urteil(rechnet(k, `(−${n})${hoch(e)} = −${n ** e}`), `(−${n})${hoch(e)}`, `−${n ** e}`, n ** e, false, 'potenz-vorzeichen', [[zt(-n * e), 'potenz-mal-exponent']], h2M); },
+      return urteil(rechnet(k, `(−${n})${hoch(e)} = −${n ** e}`), `(−${n})${hoch(e)}`, `−${n ** e}`, n ** e, false, 'potenz-klammer-uebersehen', [[zt(-n * e), 'potenz-mal-exponent']], h2M); },
   ]);
   const h2E = H('E', 'Achte auf Klammern: −a² ist −(a · a), (−a)² ist (−a) · (−a). Eine gerade Hochzahl macht jede Basis außer 0 positiv.');
   S(P2, 'E', [
     () => zl('Berechne (−1)²⁰²⁶ + (−1)²⁰²⁵ + (−1)².', 1, [[3, 'potenz-vorzeichen'], [-1, 'potenz-vorzeichen']], h2E, { nachweis: WERT('(−1)²⁰²⁶ + (−1)²⁰²⁵ + (−1)²') }),
     () => aussagen('Kreuze alle richtigen Aussagen an.', mische([['(2⁄3)² < 2⁄3', true], ['(3⁄2)² < 3⁄2', false, 'mal-macht-groesser'], ['0,9² < 0,9', true], ['(1⁄2)² = 1⁄4', true], ['1,1² < 1,1', false, 'mal-macht-groesser']]), h2E),
     () => { const a = zz(2, 5);
-      return luecken(Z(`Setze a = −${a} ein.`, '−a² = {{a}}', '(−a)² = {{b}}', 'a³ = {{c}}'), { a: lk(-(a * a), [[a * a, 'potenz-vorzeichen']]), b: lk(a * a, [[-(a * a), 'potenz-vorzeichen']]), c: lk(-(a ** 3), [[a ** 3, 'potenz-vorzeichen']]) }, h2E, { nachweis: RG(`−(−${a})² = {{a}}`, `(−(−${a}))² = {{b}}`, `(−${a})³ = {{c}}`) }); },
+      return luecken(Z(`Setze a = −${a} ein.`, '−a² = {{a}}', '(−a)² = {{b}}', 'a³ = {{c}}'), { a: lk(-(a * a), [[a * a, 'potenz-minus-ohne-klammer']]), b: lk(a * a, [[-(a * a), 'potenz-klammer-uebersehen']]), c: lk(-(a ** 3), [[a ** 3, 'potenz-vorzeichen']]) }, h2E, { nachweis: RG(`−(−${a})² = {{a}}`, `(−(−${a}))² = {{b}}`, `(−${a})³ = {{c}}`) }); },
     () => aussagen(Z('Die Variable a steht für eine Zahl, die nicht 0 ist.', 'Kreuze alle Aussagen an, die für jede solche Zahl stimmen.'), [['a² > 0', true], ['−a² < 0', true], ['a³ > 0', false, 'potenz-vorzeichen'], ['(−a)² = a²', true], ['(−a)³ = a³', false, 'potenz-vorzeichen']], h2E, { kompetenz: ['argumentieren'] }),
     () => { const n = zz(4, 6);
       return zl(Z('Lena erzählt ein Geheimnis an 3 Personen weiter.', 'Jede dieser Personen erzählt es an 3 neue Personen.', `Berechne, wie viele Personen es in der ${n}. Runde neu hören.`), 3 ** n, [[3 * n, 'potenz-mal-exponent'], [n ** 3, 'potenz-vertauscht']], h2E, { nachweis: WERT(`3${hoch(n)}`) }); },

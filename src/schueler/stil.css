@@ -698,6 +698,15 @@ body { margin: 0; background: #efe6d2; }
 /* 0.37: Aufgabentester im Admin-Dashboard. Weitergehen, Zurück und Hilferuf steuert dort das Admin-Dashboard. */
 #mathekingdom.probe #zurueck, #mathekingdom.probe .ergebnis button, #mathekingdom.probe .ergebnis .vorschlag, #mathekingdom.probe #hilferuf, #mathekingdom.probe #hilfegrund, #mathekingdom.probe .versionshinweis, #mathekingdom.probe .kennung { display: none !important; }
 
+/* Lehrer-Audit 0.116 (B04): Tafelbild im Lehrer-Dashboard. Nur die Aufgabe mit ihren Feldern, nichts zum Bedienen. */
+#mathekingdom.tafel > :not(main), #mathekingdom.tafel section.aufgabe > :not(.karte), #mathekingdom.tafel .karte > :not(form.antwort):not(.heftband):not(.aufgabenband),
+#mathekingdom.tafel .pruefleiste, #mathekingdom.tafel .heftfeld, #mathekingdom.tafel .worthinweis, #mathekingdom.tafel .rasterhinweis { display: none !important; }
+html:has(#mathekingdom.tafel), html:has(#mathekingdom.tafel) body { background: transparent !important; }
+#mathekingdom.tafel { min-height: 0; background: none; padding: 0; font-size: 1.15rem; }
+#mathekingdom.tafel main { padding: 0; max-width: none; margin: 0; }
+#mathekingdom.tafel .karte { box-shadow: none; margin: 0; max-width: none; }
+#mathekingdom.tafel form.antwort { pointer-events: none; }
+
 /* Kapitel 5: Karogitter, Gitterzeichnen und Lineal (ADR 0032) */
 #mathekingdom svg.gitterbild { display: block; width: 100%; min-width: 300px; height: auto; user-select: none; }
 #mathekingdom .gitterbild .blatt { fill: #fffdf6; }

@@ -143,3 +143,27 @@ test('Lehrkraft sieht gesendet, geöffnet mit Fortschritt und Fehlvorstellungen'
   assert.deepEqual([st.status, st.erledigt, st.gesamt, st.fehlvorstellungen], ['geoeffnet', 1, 3, ['test-fehler']]);
   assert.equal(A.sonderauftragStand(stand, null), null);
 });
+
+// Lehrer-Audit 0.116 (B07, B08): Der Vorschlag kommt aus dem Aktuellen Kapitel. Fördern, wenn das Kind dort wackelt
+// oder viel Hilfe braucht (ältere Lücken getrennt), sonst fordern: eine Stufe über dem Zielniveau.
+test('Lehrkraft: Vorschlag für den Sonderauftrag aus dem Aktuellen Kapitel', () => {
+  const stand = neu();
+  for (const a of aufgaben(LZ, 'G').slice(0, 4)) L.verbuche(stand, a, ok({ geloest: false, versuche: 2 }), 'G', '2026-11-19T10:05:00Z', index);
+  const alt = '5.1.1-H1';
+  for (const a of aufgaben(alt, 'G').slice(0, 3)) L.verbuche(stand, a, ok({ geloest: false, versuche: 2 }), 'G', '2026-11-19T10:06:00Z', index);
+  const f = A.sonderauftragVorschlag(stand, pool, index, '5.3', 'G');
+  assert.equal(f.art, 'foerdern');
+  assert.equal(f.lernziele[0], LZ, 'das wackelige Lernziel des Kapitels vorn');
+  assert.ok(f.lernziele.every((id) => id.startsWith('5.3.')), 'nur Lernziele des Aktuellen Kapitels');
+  assert.ok(f.aeltere.includes(alt), 'die ältere Lücke steht getrennt');
+  assert.equal(f.niveau, 'F');
+  // Ohne Schwäche im Kapitel: fordern, eine Stufe über dem Zielniveau.
+  const stark = neu();
+  for (const a of aufgaben(LZ, 'G').slice(0, 3)) L.verbuche(stark, a, ok(), 'G', '2026-11-19T10:05:00Z', index);
+  const g = A.sonderauftragVorschlag(stark, pool, index, '5.3', 'G');
+  assert.equal(g.art, 'fordern');
+  assert.equal(g.niveau, 'M');
+  assert.equal(g.lernziele.length, 3);
+  assert.equal(g.lernziele[0], LZ, 'zuerst, was das Kind auf dem Zielniveau schon kann');
+  assert.ok(g.lernziele.every((id) => id.startsWith('5.3.')));
+});

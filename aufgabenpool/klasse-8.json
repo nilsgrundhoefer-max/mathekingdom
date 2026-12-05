@@ -1954,9 +1954,24 @@
    "kind": "Du weißt jetzt: 1 ist keine Primzahl."
   },
   "potenz-vorzeichen": {
-   "beschreibung": "Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis.",
-   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9.",
+   "beschreibung": "Bestimmt das Vorzeichen einer Potenz falsch, etwa bei einer negativen Basis mit ungerader Hochzahl oder beim Vergleich von −a² und (−a)².",
+   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −9. Mit Klammer wird die negative Zahl potenziert: (−3)² = 9, (−3)³ = −27. Gerade Hochzahl: positiv, ungerade: negativ.",
+   "kind": "Du bestimmst das Vorzeichen einer Potenz jetzt sicher."
+  },
+  "potenz-minus-ohne-klammer": {
+   "beschreibung": "Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht: rechnet −3² = 9.",
+   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9.",
    "kind": "Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus."
+  },
+  "potenz-klammer-uebersehen": {
+   "beschreibung": "Übersieht die Klammer um die negative Zahl und rechnet (−3)² = −9.",
+   "hinweis": "Mit Klammer wird die ganze negative Zahl potenziert: (−3)² = (−3) · (−3) = 9.",
+   "kind": "Du weißt jetzt: Mit Klammer wird die negative Zahl mitpotenziert."
+  },
+  "exponent-vorzeichen": {
+   "beschreibung": "Rechnet mit dem Vorzeichen eines Exponenten falsch, etwa 10⁻³ · 10⁻² = 10⁵ oder 10⁵ : 10³ = 10⁻².",
+   "hinweis": "Beim Malnehmen werden die Exponenten addiert, beim Teilen subtrahiert, jeweils mit ihrem Vorzeichen: 10⁻³ · 10⁻² = 10⁻⁵, 10⁵ : 10³ = 10².",
+   "kind": "Du rechnest jetzt mit den Vorzeichen der Exponenten richtig."
   },
   "hochzahl-negativ-minus": {
    "beschreibung": "Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000).",

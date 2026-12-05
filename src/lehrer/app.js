@@ -9,7 +9,6 @@ import * as K from '../gemeinsam/krypto.js';
 import { xlsx } from './xlsx.js';
 import { beispielklasse } from './beispiel.js';
 import { NIVEAU_FARBE } from '../schueler/bilder.js';
-import { aufgabenBild } from '../schueler/aufgabenbilder.js';
 import { versionsHinweis, versionstext, VERSION_STIL } from '../gemeinsam/version.js';
 import * as P from '../gemeinsam/protokoll.js';
 import * as B from '../gemeinsam/backup.js';
@@ -61,7 +60,7 @@ const saetze = ordnersaetze(gemerkt, ['schule-schueler', 'schule-lehrer']);
 async function speichereLehrer() {
   if (!z.schule) return z.lehrer.schreibe(LEHRERDATEN, JSON.stringify(z.daten, null, 1));
   const ich = await z.schule.lehrer.unterordner(z.schule.kuerzel);
-  await ich.schreibe(SCH.LEHRER_DATEI, JSON.stringify({ kuerzel: z.schule.kuerzel, schluessel: z.daten.schluessel, protokoll: z.daten.protokoll ?? [], meldungen: z.daten.meldungen ?? [], ansicht: z.daten.ansicht ?? {} }, null, 1));
+  await ich.schreibe(SCH.LEHRER_DATEI, JSON.stringify({ kuerzel: z.schule.kuerzel, schluessel: z.daten.schluessel, protokoll: z.daten.protokoll ?? [], meldungen: z.daten.meldungen ?? [], ansicht: z.daten.ansicht ?? {}, gesehen: z.daten.gesehen ?? {} }, null, 1));
 }
 const klasseImLehrerlaufwerk = async (klasse = z.klasse) => (await z.schule.lehrer.unterordner(z.schule.schuljahr)).unterordner(klasse);
 // Hat eine andere Lehrkraft die Klassendaten inzwischen geändert, wird die Änderung auf ihre Fassung angewandt (ADR 0024).
@@ -139,7 +138,7 @@ async function oeffneSchule(schueler, lehrer, kuerzel) {
   const text = ichOrdner && await ichOrdner.lies(SCH.LEHRER_DATEI);
   if (!text) throw new Error(`Auf dem Lehrertauschlaufwerk fehlt der Ordner „${kuerzel}“ mit deinem Schlüssel. Hast du dort den Ordner „Mathekingdom“ gewählt?`);
   const ich = JSON.parse(text);
-  Object.assign(z, { schule: { schueler, lehrer, kuerzel, verzeichnis: v.daten, schuljahr: v.daten.schuljahr }, lehrer, daten: { version: 2, schluessel: ich.schluessel, protokoll: ich.protokoll ?? [], meldungen: ich.meldungen ?? [], ansicht: ich.ansicht ?? {}, klassen: {} } });
+  Object.assign(z, { schule: { schueler, lehrer, kuerzel, verzeichnis: v.daten, schuljahr: v.daten.schuljahr }, lehrer, daten: { version: 2, schluessel: ich.schluessel, protokoll: ich.protokoll ?? [], meldungen: ich.meldungen ?? [], ansicht: ich.ansicht ?? {}, gesehen: ich.gesehen ?? {}, klassen: {} } });
   const e = P.starteintrag({ t: jetzt(), version: versionstext(), dashboard: window.MK_QUELLE ?? 'ohne-netz', grund: window.MK_GRUND, browser: P.browserName(navigator.userAgent) });
   await notiere(e.art, e.text);
   // Kopien für Tage ohne Internet: Lehrer-Dashboard aufs Lehrer-, Schüler-Dashboard aufs Schülertauschlaufwerk.
@@ -195,7 +194,7 @@ async function oeffneKlasse(klasse, ablage) {
   // Bestehende Klassen ohne Torfreigabe behalten genau die Tore, die bisher offen waren.
   if (!Array.isArray(e.tore)) e.tore = [...L.toreDerKlasse(e, pool)];
   e.toreEinzeln ??= {};
-  Object.assign(z, { melden: null, meldungGesendet: null, overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), akutOffen: new Set(), pfadKapitel: null, zweitesGemeldet: false, nurAnzeigen: null, kapitelWahl: undefined });
+  Object.assign(z, { melden: null, meldungGesendet: null, overlay: null, sitzplanOffen: false, sitzGewaehlt: null, kindKapitel: null, gesehen: gesehenDerKlasse(klasse), akutOffen: new Set(), pfadKapitel: null, schnellOffen: null, zweitesGemeldet: false, nurAnzeigen: null, kapitelWahl: undefined });
   Object.assign(z, { klasse, ordner: ablage, pool, index: L.indexiere(pool), ansicht: 'klasse', fehler: null, warnungen: [], klassendateiText: null, schueler: null, ls: { art: 'klasse' } });
   // Kopien für den Unterricht ohne Internet. Ein Fehlschlag kommt nur ins Betriebsprotokoll und hält das Öffnen nicht auf.
   await ablage.schreibe(`${S.SYSTEMORDNER}/klasse-${stufe}.json`, JSON.stringify(pool))
@@ -222,7 +221,7 @@ async function oeffneKlasse(klasse, ablage) {
     await lade();
     const fokus = document.activeElement?.tagName;
     // Eine neue Warnung wird sofort gezeigt. Sonst nur neu zeichnen, wo es nicht beim Tippen stört.
-    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && ['stunde', 'auswerten', 'probe'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
+    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && !z.tafel && ['stunde', 'auswerten', 'probe'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
   };
   // Dauert das Lesen im Netz länger als 5 Sekunden, wird der nächste Durchgang ausgelassen statt doppelt gestartet.
   let laeuft = false;
@@ -1026,10 +1025,12 @@ function sonderauftragFeld(code) {
   if (offen) return h('div', { class: 'sonderauftrag' }, statusZeile);
   // Zusammenstellen. Der Entwurf bleibt beim Neuzeichnen erhalten.
   const ziel = kl().einst.zielniveaus[code] ?? L.STANDARD_ZIELNIVEAU;
-  const schwach = A.schwaechsteLernziele(stand, z.index).map((x) => x.lernziel);
-  const vor = A.voraussetzungenVon(z.index, schwach);
+  // Lehrer-Audit 0.116 (B07, B08): Vorschlag aus dem Aktuellen Kapitel, fördern oder fordern.
+  const vorschlag = A.sonderauftragVorschlag(stand, z.pool, z.index, kl().einst.aktuellesKapitel, ziel);
+  const schwach = vorschlag.lernziele;
+  const vor = vorschlag.art === 'foerdern' ? A.voraussetzungenVon(z.index, schwach).filter((id) => !vorschlag.aeltere.includes(id)) : [];
   if (z.sa?.code !== code) {
-    z.sa = { code, offen: false, lernziel: schwach[0] ?? null, niveau: L.NIVEAUS[Math.max(0, L.NIVEAUS.indexOf(ziel) - 1)], anzahl: 4, satz: '', aufgaben: null };
+    z.sa = { code, offen: false, lernziel: schwach[0] ?? null, niveau: vorschlag.niveau, anzahl: 4, satz: '', aufgaben: null };
   }
   const sa = z.sa;
   const neu = () => { sa.aufgaben = null; male(); };
@@ -1057,14 +1058,21 @@ function sonderauftragFeld(code) {
       h('div', { class: 'reihe' },
         h('label', {}, 'Lernziel ', h('select', { 'data-sa-lernziel': code, onchange: (ev) => { sa.lernziel = ev.target.value || null; neu(); } },
           !sa.lernziel && h('option', { value: '' }, 'bitte wählen'),
-          schwach.length > 0 && h('optgroup', { label: 'Schwächste Lernziele' }, schwach.map((id) => option(id, ''))),
+          schwach.length > 0 && h('optgroup', { label: vorschlag.art === 'foerdern' ? 'Vorschlag: braucht hier Hilfe (Aktuelles Kapitel)' : `Vorschlag: eine Stufe höher, Niveau ${vorschlag.niveau} (Aktuelles Kapitel)` }, schwach.map((id) => option(id, ''))),
           vor.length > 0 && h('optgroup', { label: 'Voraussetzungen dazu' }, vor.map((id) => option(id, ''))),
-          h('optgroup', { label: 'Alle Lernziele' }, alle.filter((l) => !schwach.includes(l.id) && !vor.includes(l.id)).map((l) => option(l.id, `${l.milestone}: `))))),
+          vorschlag.aeltere.length > 0 && h('optgroup', { label: 'Ältere Lücken' }, vorschlag.aeltere.filter((id) => !schwach.includes(id) && !vor.includes(id)).map((id) => option(id, ''))),
+          // Die übrigen Lernziele nach Kapiteln, das Aktuelle Kapitel zuerst.
+          [...z.pool.kapitel].sort((a, b) => (b.id === kl().einst.aktuellesKapitel) - (a.id === kl().einst.aktuellesKapitel)).map((k) => {
+            const rest = alle.filter((l) => l.kapitel === k.id && !schwach.includes(l.id) && !vor.includes(l.id) && !vorschlag.aeltere.includes(l.id));
+            return rest.length > 0 && h('optgroup', { label: kapitelTitel(k.id) }, rest.map((l) => option(l.id, `${l.milestone}: `)));
+          }))),
         h('label', {}, 'Niveau ', h('select', { 'data-sa-niveau': code, onchange: (ev) => { sa.niveau = ev.target.value; neu(); } },
           L.NIVEAUS.map((n) => h('option', { value: n, selected: sa.niveau === n }, `${n}${n === ziel ? ' (Zielniveau)' : ''}`)))),
         h('label', {}, 'Aufgaben ', h('select', { 'data-sa-anzahl': code, onchange: (ev) => { sa.anzahl = Number(ev.target.value); neu(); } },
           [3, 4, 5].map((n) => h('option', { value: n, selected: sa.anzahl === n }, n))))),
-      !schwach.length && h('p', { class: 'klein' }, 'Noch keine Schwächen erkennbar. Wähle ein Lernziel aus der Liste.'),
+      h('p', { class: 'klein', id: 'sa-vorschlag' }, !schwach.length ? 'Im Aktuellen Kapitel gibt es nichts vorzuschlagen. Wähle ein Lernziel aus der Liste.'
+        : vorschlag.art === 'foerdern' ? 'Vorgeschlagen: das Lernziel im Aktuellen Kapitel, bei dem gerade am meisten Hilfe nötig ist.'
+          : `Keine Schwäche im Aktuellen Kapitel. Vorgeschlagen: ein Lernziel des Kapitels auf Niveau ${vorschlag.niveau}, eine Stufe über dem Zielniveau.`),
       auswahl && auswahl.ungeloest < sa.anzahl && h('p', { class: 'klein warnhinweis', id: 'sa-knapp' },
         `Auf Niveau ${sa.niveau} hat ${name(code)} nur ${auswahl.ungeloest} ungelöste Aufgaben zu diesem Lernziel, der Rest wurde schon einmal gelöst und bringt nur 1 Münze.`,
         auswahl.nachbar && [' ', h('button', { class: 'link', 'data-sa-nachbar': auswahl.nachbar, onclick: () => { sa.niveau = auswahl.nachbar; neu(); } }, `Niveau ${auswahl.nachbar} hat genug.`)]),
@@ -1110,7 +1118,7 @@ function akutZone(status) {
           h('span', { class: 'rechts reihe' },
             ruf && !unterwegs && h('button', { class: 'haupt', 'data-komme': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'unterwegs' }; }) }, 'Ich komme'),
             ruf && h('button', { class: 'schlicht', 'data-erledigt': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'erledigt' }; }) }, 'Erledigt'),
-            !ruf && h('button', { class: 'schlicht', 'data-kuemmere': code, onclick: () => { z.gesehen.add(`${code}|${st.seit}`); male(); } }, 'Ich kümmere mich'),
+            !ruf && h('button', { class: 'schlicht', 'data-kuemmere': code, onclick: () => { merkeGesehen(`${code}|${st.seit}`); male(); } }, 'Ich kümmere mich'),
             einzeilig && h('button', { class: 'schlicht', 'data-akut-mehr': code, 'aria-expanded': String(offen), onclick: () => { if (offen) z.akutOffen.delete(code); else z.akutOffen.add(code); male(); }, 'aria-label': offen ? `Weniger zu ${name(code)}` : `Mehr zu ${name(code)}`, title: offen ? 'Weniger' : 'Mehr: Aufgabe, Helfer, Nachricht' }, offen ? '▴' : '▾'))),
         offen && [
           st.aufgabe && !gruppe && h('div', {}, aufgabentext(st.aufgabe), ' ', kennungMitMelden(st.aufgabe)),
@@ -1135,8 +1143,19 @@ function abgelaufenZeile() {
     '. Ein Hilferuf gilt für den Tag.');
 }
 
+// Lehrer-Audit 0.116 (B02): „Gesehen“ und „Ich kümmere mich“ stehen in den Lehrerdaten, je Klasse mit dem Tag.
+// So überstehen sie Neuladen und Klassenwechsel. Nach GESEHEN_TAGE Tagen fallen sie weg.
+const GESEHEN_TAGE = 14;
+function merkeGesehen(...schluessel) {
+  const je = ((z.daten.gesehen ??= {})[z.klasse] ??= {});
+  const heute = jetzt().slice(0, 10), grenze = new Date(Date.now() - GESEHEN_TAGE * 86400000).toISOString().slice(0, 10);
+  for (const k of schluessel) { z.gesehen.add(k); je[k] = heute; }
+  for (const [k, tag] of Object.entries(je)) if (tag < grenze) delete je[k];
+  speichereLehrer().catch(() => {});
+}
+const gesehenDerKlasse = (klasse) => new Set(Object.keys(z.daten?.gesehen?.[klasse] ?? {}));
 function impulse() {
-  const gesehen = (schluessel) => h('button', { class: 'schlicht', onclick: () => { z.gesehen.add(schluessel); male(); } }, 'Gesehen');
+  const gesehen = (schluessel) => h('button', { class: 'schlicht', onclick: () => { merkeGesehen(schluessel); male(); } }, 'Gesehen');
   const karten = [];
   for (const x of A.klasseHaengt(z.staende, z.index, 3, jetzt())) {
     if (z.gesehen.has(`lz|${x.lernziel}`)) continue;
@@ -1212,13 +1231,27 @@ function impulse() {
         ...ausgelassen.map((x) => h('span', { class: 'klein', 'data-ausgelassen': x.id }, ` Nicht bearbeitet, weil erst ab ${L.KRONEN[x.pflicht]} Pflicht: „${x.titel}“ (${x.codes.map(name).join(', ')}).`))), gesehen(schluessel)));
     }
   }
-  for (const x of A.schnelllaeufer(z.staende, z.pool, z.index, kl().einst.zielniveaus, jetzt())) {
-    const schluessel = `fertig|${x.code}|${x.milestone}|${x.zielniveau}`;
-    if (z.gesehen.has(schluessel)) continue;
-    karten.push(h('li', { class: 'gut' }, h('span', {}, h('b', {}, 'Schnellläufer: '), `${name(x.code)} hat den Meilenstein „${x.titel}“ auf Zielniveau ${x.zielniveau} gemeistert. `,
-      x.naechstes ? '' : 'Zeit für eine Knobelaufgabe oder für die Rolle als Lernbegleiter.'),
-      x.naechstes && h('button', { class: 'haupt', 'data-anheben': x.code, onclick: () => aendere((k) => { k.einst.zielniveaus[x.code] = x.naechstes; }) }, `Zielniveau auf ${x.naechstes} anheben`),
-      gesehen(schluessel)));
+  // Lehrer-Audit 0.116 (B02): Schnellläufer stehen zusammen in einer Sammelkarte, nur mit Meilensteinen des Aktuellen Kapitels,
+  // je Kind eine Zeile (der zuletzt gemeisterte Meilenstein). Vorher gab es eine Karte je Kind und Meilenstein, bis zu 105 in einer Stunde.
+  {
+    const jeKind = new Map();
+    for (const x of A.schnelllaeufer(z.staende, z.pool, z.index, kl().einst.zielniveaus, jetzt(), kl().einst.aktuellesKapitel)) {
+      if (!kl().namen[x.code] || z.gesehen.has(`fertig|${x.code}|${x.milestone}|${x.zielniveau}`)) continue;
+      const da = jeKind.get(x.code);
+      jeKind.set(x.code, { ...x, alle: [...(da?.alle ?? []), x], ...(da && da.fertig > x.fertig && { titel: da.titel, fertig: da.fertig }) });
+    }
+    const kinder = [...jeKind.values()].sort((a, b) => name(a.code).localeCompare(name(b.code), 'de'));
+    if (kinder.length) {
+      const schluessel = kinder.flatMap((x) => x.alle.map((y) => `fertig|${y.code}|${y.milestone}|${y.zielniveau}`));
+      const offen = z.schnellOffen ?? kinder.length <= 3;
+      karten.push(h('li', { class: 'gut sammelkarte', id: 'impuls-schnelllaeufer' },
+        h('details', { open: offen, ontoggle: (ev) => { z.schnellOffen = ev.target.open; } },
+          h('summary', {}, h('b', {}, 'Schnellläufer: '), `${kinder.length === 1 ? '1 Kind hat' : `${kinder.length} Kinder haben`} in dieser Stunde einen Meilenstein im Kapitel gemeistert.`),
+          h('ul', { class: 'schnell-liste' }, kinder.map((x) => h('li', { 'data-schnell': x.code },
+            h('span', {}, h('b', {}, name(x.code)), ` „${x.titel}“${x.alle.length > 1 ? ` und ${x.alle.length - 1} weitere` : ''}, Zielniveau ${x.zielniveau}.`, x.naechstes ? '' : ' Knobelaufgabe oder Lernbegleiter?'),
+            x.naechstes && h('button', { class: 'schlicht', 'data-anheben': x.code, onclick: () => aendere((k) => { k.einst.zielniveaus[x.code] = x.naechstes; }) }, `Zielniveau auf ${x.naechstes} anheben`))))),
+        h('button', { class: 'schlicht', id: 'schnell-gesehen', onclick: () => { merkeGesehen(...schluessel); male(); } }, 'Gesehen')));
+    }
   }
   for (const x of A.unterschaetzer(angemeldet(), z.pool, kl().einst.zielniveaus)) {
     const schluessel = `unter|${x.code}|${x.meilensteine.join(',')}`;
@@ -1350,7 +1383,8 @@ function zielWahl(code) {
 }
 // Version 0.81 (ADR 0067): Die Notiz ist intern. Sie steht nur im Diagnosebericht, wenn die Lehrkraft das ankreuzt.
 function druckeEinzelbericht(code) {
-  drucke(h('h1', {}, `${name(code)}, Klasse ${z.klasse}`), h('p', {}, `Diagnosebericht, Stand ${new Date().toLocaleDateString('de-DE')}`), einzelInhalt(code, true),
+  const kap = kindKapitel();
+  drucke(h('h1', {}, `${name(code)}, Klasse ${z.klasse}`), h('p', {}, `Diagnosebericht ${kap === JAHR ? 'zum ganzen Schuljahr' : `zu ${kapitelTitel(kap)}`}, Stand ${new Date().toLocaleDateString('de-DE')}`), einzelInhalt(code, true),
     z.notizDrucken && kl().notizen[code] && h('p', { class: 'bericht-notiz' }, h('b', {}, kl().notizVon?.[code] ? `Notiz (${kl().notizVon[code]}): ` : 'Notiz: '), kl().notizen[code]));
 }
 // Elternbericht: eine Seite in Alltagssprache, ohne Anforderungsbereiche und ohne die interne Notiz.
@@ -1377,6 +1411,10 @@ function elternberichtInhalt(code) {
     h('p', {}, `Lassen Sie sich von ${vorname} eine Aufgabe zeigen und den Rechenweg erklären. Wer etwas erklärt, lernt dabei am meisten. Fehler gehören zum Üben dazu. Bei Fragen sprechen Sie mich gern an.`));
 }
 const druckeElternbericht = (code) => drucke(elternberichtInhalt(code));
+// Alle Elternberichte auf einmal (Nils, 05.12.2026, Lehrer-Audit 0.116 B01): Nie stehen zwei Kinder auf derselben Seite oder
+// demselben Bogen. Jeder Bericht beginnt auf einer neuen Seite und hat eine leere Rückseite. So bekommt jedes Kind ein eigenes
+// Blatt, gleich ob einseitig oder beidseitig gedruckt wird. Ein Elternbericht passt immer auf eine Seite (Test im Browser).
+const alleElternberichte = (codes) => codes.flatMap((code) => [elternberichtInhalt(code), h('div', { class: 'leerseite', 'aria-hidden': 'true' })]);
 // Knöpfe für die Berichte eines Kindes: Diagnosebericht (für Lehrkräfte) und Elternbericht.
 function berichtKnoepfe(code, ort) {
   return [h('label', { class: 'klein schalter', title: 'Die Notiz ist intern. Ohne Haken steht sie nicht im Diagnosebericht.' },
@@ -1482,6 +1520,19 @@ function meldungenKarte() {
 const loesungVon = M.loesungVon;
 // Antworten der Kinder stehen mit Bindestrich im Speicherstand. An der Tafel steht ein echtes Minuszeichen.
 const mitMinus = (t) => String(t).replace(/(^|[\s(=;:])-(?=[\d,a-zA-Z(])/g, '$1−');
+// Lehrer-Audit 0.116 (B04): Die Aufgabe steht im Tafelbild so, wie das Schüler-Dashboard sie zeigt, nur zur Ansicht und ohne Eingabe.
+// Sie läuft im Rahmen im Probemodus des Aufgabentesters (window.MK_PROBE) mit dem Zusatz window.MK_TAFEL. So sind Gitter,
+// Tabellen, Zahlenstrahl, Zuordnen und jedes künftige Format vollständig da. Solange das Tafelbild offen ist, zeichnet das
+// Dashboard nicht neu (frisch), sonst lüde der Rahmen alle 5 Sekunden neu.
+function tafelRahmen(a) {
+  return h('iframe', { class: 'tafel-rahmen', id: 'tafel-rahmen', title: 'Die Aufgabe, wie die Kinder sie sehen', tabindex: -1,
+    srcdoc: `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0"><div id="mathekingdom"></div>`
+      + `<script>try { window.MK_POOLS = parent.MK_POOLS; } catch (e) {} window.MK_TAFEL = true; window.MK_PROBE = ${sicherSkript(JSON.stringify(a.id))};</script><script>${sicherSkript(window.MK_SCHUELER_JS ?? '')}</script></body></html>` });
+}
+window.addEventListener?.('message', (ev) => {
+  const hoehe = ev.data?.mkTafelHoehe, rahmen = wurzel?.querySelector('#tafel-rahmen');
+  if (typeof hoehe === 'number' && rahmen && ev.source === rahmen.contentWindow) rahmen.style.height = `${Math.ceil(hoehe) + 4}px`;
+});
 function tafelbildAnsicht() {
   const t = z.tafel, a = z.index.aufgabe.get(t.aufgabe);
   const zu = () => { z.tafel = null; male(); };
@@ -1489,24 +1540,18 @@ function tafelbildAnsicht() {
   const bild = A.tafelbild(angemeldet(), a.id);
   const groesste = Math.max(1, ...bild.falsche.map((f) => f.anzahl));
   setTimeout(() => wurzel.querySelector('.tafelbild')?.focus());
+  const loesung = h('p', { class: 'tafel-loesung', id: 'tafel-loesung-text', hidden: !t.loesung }, h('b', {}, 'Lösung: '), loesungVon(a));
   return h('div', { class: 'tafelbild', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Tafelbild', tabindex: -1, onkeydown: (ev) => { if (ev.key === 'Escape') zu(); } },
     h('div', { class: 'tafel-kopf' }, h('span', {}, `Aufgabe · ${lernzieltext(a.lernziel)}`),
-      h('span', { class: 'rechts reihe' }, h('button', { class: 'schlicht', id: 'tafel-loesung', onclick: () => { t.loesung = !t.loesung; male(); } }, t.loesung ? 'Lösung verbergen' : 'Lösung zeigen'),
+      // Die Lösung wird ein- und ausgeblendet, ohne neu zu zeichnen: Der Rahmen mit der Aufgabe bleibt stehen.
+      h('span', { class: 'rechts reihe' }, h('button', { class: 'schlicht', id: 'tafel-loesung', onclick: (ev) => { t.loesung = !t.loesung; loesung.hidden = !t.loesung; ev.target.textContent = t.loesung ? 'Lösung verbergen' : 'Lösung zeigen'; } }, t.loesung ? 'Lösung verbergen' : 'Lösung zeigen'),
         h('button', { class: 'haupt', id: 'tafel-zu', onclick: zu }, 'Schließen'))),
-    h('p', { class: 'tafel-aufgabe' }, aufgabentext(a.id)),
-    // Das Bild trägt die Kennung des Schüler-Dashboards, damit dessen Bildregeln greifen (stil.css der Schüler).
-    a.bild && h('div', { class: 'tafel-bild', id: 'mathekingdom' }, aufgabenBild(a.bild)),
-    a.format === 'auswahl' && h('ul', { class: 'tafel-optionen' }, a.optionen.map((o) => h('li', {}, o.text))),
-    a.format === 'zuordnen' && h('ul', { class: 'tafel-optionen' }, a.paare.map((p) => h('li', {}, p.links))),
-    a.format === 'strichliste' && h('ul', { class: 'tafel-optionen' }, a.zeilen.map((x) => h('li', {}, x.name))),
-    a.format === 'ordnen' && h('ul', { class: 'tafel-optionen' }, a.karten.map((x) => h('li', {}, x))),
-    a.format === 'zeichnen' && h('ul', { class: 'tafel-optionen' }, a.diagramm.saeulen.filter((x) => x.offen).map((x) => h('li', {}, `Säule ${x.name}`))),
-    a.teile && h('ol', { class: 'tafel-optionen' }, a.teile.map((x) => h('li', {}, x.text))),
+    tafelRahmen(a),
+    loesung,
     h('h2', {}, 'Antworten aus der Klasse'),
     bild.falsche.length === 0 ? h('p', {}, 'Noch keine falschen Antworten.')
       : h('ul', { class: 'tafel-balken' }, bild.falsche.map((f) => h('li', {}, h('b', {}, mitMinus(f.antwort)), h('span', { class: 'spur' }, h('i', { style: `width:${Math.round((f.anzahl / groesste) * 100)}%` })), h('span', {}, `${f.anzahl}-mal`)))),
     h('p', { class: 'tafel-fuss' }, `${bild.richtig} von ${bild.bearbeitet} Bearbeitungen im ersten Versuch richtig.`),
-    t.loesung && h('p', { class: 'tafel-loesung' }, h('b', {}, 'Lösung: '), loesungVon(a)),
     h('p', { class: 'tafel-frage' }, 'Wie könnte man auf diese Antworten kommen? Was wurde dabei gedacht?'));
 }
 
@@ -1654,7 +1699,7 @@ function ausdruckLeiste() {
   const mitStand = alleCodes().filter((c) => z.staende.some((x) => x.code === c));
   return h('div', { class: 'reihe ausdrucken', role: 'group', 'aria-label': 'Ausdrucken' }, h('span', { class: 'klein' }, 'Ausdrucken:'),
     h('button', { class: 'schlicht', id: 'pdf', title: 'A4 quer, je Kapitel eine Seite', onclick: () => drucke(klassenbericht()) }, 'Klassenbericht'),
-    h('button', { class: 'schlicht', id: 'alle-elternberichte', disabled: !mitStand.length, title: 'Je Kind eine Seite, ohne die interne Notiz', onclick: () => drucke(...mitStand.map(elternberichtInhalt)) }, `Elternberichte (${mitStand.length})`),
+    h('button', { class: 'schlicht', id: 'alle-elternberichte', disabled: !mitStand.length, title: 'Je Kind ein Blatt: Vorderseite der Bericht, Rückseite leer. Ohne die interne Notiz.', onclick: () => drucke(...alleElternberichte(mitStand)) }, `Elternberichte (${mitStand.length}), je Kind ein Blatt`),
     h('button', { class: 'schlicht', id: 'excel', title: 'Rohdaten als Excel-Datei', onclick: exportiereExcel }, 'Excel'));
 }
 
@@ -1731,7 +1776,7 @@ function lernstandKlasse(kap) {
             [hilfe.treffer.size ? `Viel Hilfe: ${namenListe(hilfe.treffer)}.` : 'Niemand braucht gerade viel Hilfe.', ' ', mehr.treffer.size ? `Kann mehr: ${namenListe(mehr.treffer)}.` : ''],
             h('span', { class: 'reihe' }, h('button', { class: 'link', id: 'vorschlag-hilfe', onclick: () => zuFilter('hilfe') }, 'Förderliste'), mehr.treffer.size > 0 && h('button', { class: 'link', id: 'vorschlag-mehr', onclick: () => zuFilter('mehr') }, 'Wer kann mehr?'))),
           vorschlag('An die Tafel', tafel ? h('span', { class: 'tafeltext' }, aufgabentext(tafel.aufgabe)) : 'Noch keine Aufgabe',
-            tafel ? `${prozent(tafel.quote)} im ersten Versuch richtig${tafel.haeufigsteFalsche ? `, oft „${tafel.haeufigsteFalsche}“ (${tafel.haeufigsteAnzahl}-mal)` : ''}.` : 'Sobald mehrere Kinder an einer Aufgabe scheitern, steht sie hier.',
+            tafel ? `${prozent(tafel.quote)} im ersten Versuch richtig${tafel.haeufigsteFalsche ? `, oft „${tafel.haeufigsteFalsche}“ (${tafel.haeufigsteAnzahl}-mal)` : ''}.` : `Erst ab ${A.GENUG_KINDER} Kindern je Aufgabe; darunter sind es zu wenig Daten.`,
             tafel && h('span', { class: 'reihe' }, h('button', { class: 'link', id: 'vorschlag-tafel', 'data-tafelbild': tafel.aufgabe, onclick: () => { z.tafel = { aufgabe: tafel.aufgabe }; male(); } }, 'Tafelbild zeigen'),
               h('button', { class: 'link', 'data-vorschau-oeffnen': tafel.aufgabe, onclick: () => inVorschau(tafel.aufgabe) }, 'in der Vorschau'))))),
       h('section', { class: 'kennzahlen kompakt', id: 'kennzahlen-klasse' },
@@ -1761,7 +1806,7 @@ function lernstandKlasse(kap) {
             : [erklaerung('Wie viele Kinder den Fehler gerade machen.', 'Gezählt wird, wer den Fehler in mindestens zwei verschiedenen Aufgaben gezeigt und danach noch nicht überwunden hat.'),
               balkenListe(fehlerKlasse.map(([f, wer]) => ({ name: fehlerName(f), wert: wer.length, zusatz: `· ${wer.map(name).join(', ')}` })), { format: (x) => `${x} ${x === 1 ? 'Kind' : 'Kinder'}` })]),
         h('section', { class: 'karte', id: 'ansehen-klasse' }, h('h2', {}, 'Diese Aufgaben ansehen'),
-          ansehen.length === 0 ? h('p', { class: 'klein' }, 'Gerade fällt keine Aufgabe auf.')
+          ansehen.length === 0 ? h('p', { class: 'klein' }, `Gerade fällt keine Aufgabe auf. Gezählt werden Aufgaben, die mindestens ${A.GENUG_KINDER} Kinder bearbeitet haben.`)
             : [erklaerung('Zum Prüfen markiert, nie gelöst oder besonders schwer.'),
               h('ul', { class: 'liste ansehen' }, ansehen.map(({ a, grund }) => h('li', { 'data-aufgabe': a.aufgabe }, aufgabentext(a.aufgabe), ' ', chip(a.niveau),
                 h('span', { class: 'klein' }, ` · ${grund}, ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} im ersten Versuch richtig`), h('br'),
@@ -2064,6 +2109,7 @@ function lernstandSchueler(code) {
         h('div', { class: 'reihe' },
           h('h2', { id: 'kind-name' }, name(code)), h('span', { class: 'klein' }, code),
           h('label', { class: 'klein' }, 'Zielniveau ', zielWahl(code)),
+          kindKapitelWahl(),
           h('span', { class: 'rechts reihe' }, berichtKnoepfe(code, 'seite'))),
         nachrichtFeld(code, 'seite')),
       einzelInhalt(code),
@@ -2090,11 +2136,13 @@ const AUFGABEN_SPALTEN = [
   { id: 'spalte-zeit', titel: 'Zeit', zelle: (a) => h('td', { class: 'zahl' }, a.zeitMedian == null ? '–' : `${a.zeitMedian} s`) },
 ];
 // Zum Ansehen: zum Prüfen markiert, bearbeitet und nie gelöst, dazu die fünf schwierigsten. Höchstens zehn.
-function ansehenListe(aufgaben) {
+// Lehrer-Audit 0.116 (B05): nur Aufgaben, die mindestens drei verschiedene Kinder bearbeitet haben.
+function ansehenListe(alle) {
+  const aufgaben = alle.filter(A.genugDaten);
   const gesehen = new Map();
   const nimm = (liste, grund) => { for (const a of liste) if (!gesehen.has(a.aufgabe)) gesehen.set(a.aufgabe, { a, grund }); };
   nimm(aufgaben.filter((a) => a.auffaellig), 'zum Prüfen markiert');
-  nimm(A.aufgabenSicht(aufgaben, 'nieGeloest'), 'bearbeitet, nie gelöst');
+  nimm(A.aufgabenSicht(aufgaben, 'nieGeloest'), `von ${A.GENUG_KINDER} oder mehr Kindern bearbeitet, nie gelöst`);
   nimm(A.aufgabenSicht(aufgaben, 'schwierig').filter((a) => a.quote < 1).slice(0, 5), 'schwer');
   return [...gesehen.values()].slice(0, 10);
 }
@@ -2120,7 +2168,7 @@ function aufgabenAuswertung() {
   return h('div', {},
     h('section', { class: 'karte', id: 'ansehen' }, h('h2', {}, 'Diese Aufgaben solltest du dir ansehen'),
       h('p', { class: 'klein', id: 'aufg-ueberblick' }, `${bearbeitet} von ${u.aufgaben.length} Aufgaben bearbeitet · ${A.aufgabenSicht(u.aufgaben, 'nieGeloest').length} nie gelöst · ${u.aufgaben.filter((a) => a.auffaellig).length} zum Prüfen markiert`),
-      ansehen.length === 0 ? h('p', { class: 'klein' }, 'Gerade fällt keine Aufgabe auf.')
+      ansehen.length === 0 ? h('p', { class: 'klein' }, `Gerade fällt keine Aufgabe auf. Gezählt werden Aufgaben, die mindestens ${A.GENUG_KINDER} Kinder bearbeitet haben.`)
         : h('ul', { class: 'liste ansehen' }, ansehen.map(({ a, grund }) => h('li', { 'data-aufgabe': a.aufgabe },
           h('span', { class: `marke${grund === 'schwer' ? '' : ' schlecht'}` }, grund), ' ', aufgabentext(a.aufgabe), ' ', chip(a.niveau),
           h('span', { class: 'klein' }, ` · ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} im ersten Versuch richtig${a.haeufigsteFalsche ? `, oft „${a.haeufigsteFalsche}“` : ''} · `),
@@ -2158,17 +2206,37 @@ function heftUndSicherText(stand) {
 // Der Diagnosebericht (PDF) zeigt immer dasselbe, unabhängig von der Ansicht. Ohne Kompetenzprofil, Nutzung der Hilfekärtchen
 // und Hilfebedarf (0.35); Versuchsverlauf und Versuchsprotokoll waren nie darin.
 const DIAGNOSEBERICHT = new Set(['meilensteine-schueler', 'afb-schueler', 'niveauverlauf']);
+// Lehrer-Audit 0.116 (B06): Kindseite und Diagnosebericht zeigen ein Kapitel, anfangs das Aktuelle Kapitel, oder das ganze Schuljahr.
+const JAHR = 'jahr';
+function kindKapitel() {
+  const da = new Set(A.lernzieleMitAufgaben(z.pool, z.index).map((l) => l.kapitel));
+  const wahl = z.kindKapitel ?? aktKap();
+  return wahl !== JAHR && da.has(wahl) ? wahl : JAHR;
+}
+const kapitelTitel = (id) => { const i = z.pool.kapitel.findIndex((k) => k.id === id); return i < 0 ? id : `Kapitel ${i + 1} · ${z.pool.kapitel[i].titel}`; };
+function kindKapitelWahl() {
+  const da = new Set(A.lernzieleMitAufgaben(z.pool, z.index).map((l) => l.kapitel)), wahl = kindKapitel();
+  return h('label', { class: 'klein' }, 'Zeige ', h('select', { id: 'kind-kapitel', onchange: (ev) => { z.kindKapitel = ev.target.value; male(); } },
+    z.pool.kapitel.filter((k) => da.has(k.id)).map((k) => h('option', { value: k.id, selected: wahl === k.id }, `${kapitelTitel(k.id)}${k.id === aktKap() ? ' (aktuell)' : ''}`)),
+    h('option', { value: JAHR, selected: wahl === JAHR }, 'Ganzes Schuljahr')));
+}
 function einzelInhalt(code, fuerDruck = false) {
   const stand = z.staende.find((s) => s.code === code)?.stand;
   if (!stand) return h('section', { class: 'karte' }, h('p', {}, `${name(code)} hat sich noch nicht angemeldet.`));
   const k = A.kennzahlen(stand, ziel(code), jetzt());
   const auff = A.auffaelligkeiten(stand, ziel(code), jetzt());
   const maengel = A.pruefeStand(stand, ziel(code));
-  const lernziele = A.lernzieleMitAufgaben(z.pool, z.index);
+  const kap = kindKapitel();
+  const alleZiele = A.lernzieleMitAufgaben(z.pool, z.index);
+  const lernziele = kap === JAHR ? alleZiele : alleZiele.filter((l) => l.kapitel === kap);
+  const imKapitel = new Set(lernziele.map((l) => l.id));
+  // Siegel im Kapitel: Pflicht-Lernziele ohne Extra-Meilensteine; ein Abstecher zählt nur, wenn er ein Siegel hat (wie unter Auswerten › Klasse).
+  const zellen = A.lernzielmatrix([{ code, stand }], lernziele.filter((l) => !z.index.meilensteinVon.get(l.id)?.extra), kl().einst.zielniveaus)[0].zellen.filter((c) => !c.abstecher || A.hatSiegel(c.status));
+  const siegelKap = zellen.filter((c) => A.hatSiegel(c.status)).length;
   const protokoll = [...stand.versuche].reverse();
   const afb = A.afbProfil(stand, z.index), nutzung = A.hilfenNutzung(stand);
   const fehlerRang = { aktiv: 0, einmal: 1, ueberwunden: 2 };
-  const fehler = A.fehlerStand(stand.versuche.filter((v) => !v.einstieg), z.index).sort((a, b) => fehlerRang[a.status] - fehlerRang[b.status] || b.anzahl - a.anzahl).slice(0, fuerDruck ? 4 : 8);
+  const fehler = A.fehlerStand(stand.versuche.filter((v) => !v.einstieg && imKapitel.has(v.lernziel)), z.index).sort((a, b) => fehlerRang[a.status] - fehlerRang[b.status] || b.anzahl - a.anzahl).slice(0, fuerDruck ? 4 : 8);
   const hilfe = lernziele.map((l) => ({ name: `${kurzname(l)} ${l.text}`, ...L.hilfebedarf(stand, l.id) })).filter((x) => x.bearbeitet >= L.HILFE_MIN);
   const d = A.diskrepanz(stand, z.pool);
   const zuletzt = k.minutenStill == null ? 'noch nie' : k.minutenStill < 2 ? 'gerade eben' : k.minutenStill < 60 ? `vor ${k.minutenStill} min` : new Date(k.letzteAktivitaet).toLocaleDateString('de-DE');
@@ -2178,7 +2246,8 @@ function einzelInhalt(code, fuerDruck = false) {
   const zeigt = (id) => (fuerDruck ? DIAGNOSEBERICHT.has(id) : an(id));
   return h('div', { class: 'schuelerseite' },
     h('section', { class: 'kennzahlen' },
-      kennzahl(`${k.siegel} von ${lernziele.length}`, 'Siegel', k.rang),
+      kap === JAHR ? kennzahl(`${k.siegel} von ${lernziele.length}`, 'Siegel im Schuljahr', k.rang)
+        : kennzahl(`${siegelKap} von ${zellen.length}`, 'Siegel im Kapitel', `${k.siegel} im Schuljahr · ${k.rang}`),
       kennzahl(ziel(code), 'Zielniveau', L.NIVEAU_NAMEN[ziel(code)]),
       kennzahl(zuletzt, 'zuletzt aktiv')),
     h('p', { class: 'klein nebenwerte' }, `${k.gewertet} Bearbeitungen · ${prozent(k.quote)} im ersten Versuch richtig · ${prozent(k.amEnde)} am Ende richtig · ${k.hilfekaertchen} Hilfekärtchen · ${k.hilferufe} Hilferufe · ${prozent(k.trainingAnteil)} Training`,
@@ -2209,7 +2278,7 @@ function einzelInhalt(code, fuerDruck = false) {
     !fuerDruck && hilfe.length > 0 && h('section', { class: 'karte' }, h('h2', {}, 'Hilfebedarf'),
       h('p', { class: 'klein' }, `Lernziele mit mindestens ${L.HILFE_MIN} Aufgaben: Wie oft Beispiel oder Lösungsschritt aufgedeckt wurden und ob es weniger wird.`),
       hilfebedarfTabelle(hilfe, 'Lernziel')),
-    zeigt('meilensteine-schueler') && meilensteineVon(code, stand),
+    zeigt('meilensteine-schueler') && meilensteineVon(code, stand, kap),
     zeigt('versuchsverlauf') && versuchsverlaufKarte(stand),
     zeigt('kompetenz-schueler') && h('section', { class: 'karte', id: 'kompetenz-schueler' }, h('h2', {}, 'Kompetenzprofil'),
       h('p', { class: 'klein' }, kompetenzErklaerung),
@@ -2260,9 +2329,9 @@ function versuchsverlaufKarte(stand) {
         h('td', {}, v.karten.map((k) => KARTEN_KURZ[k]).join(', ') || '–')))))));
 }
 // Meilensteine eines Schülers: erreichtes Niveau gegen Ziel, dazu die Selbsteinschätzung (ADR 0012).
-function meilensteineVon(code, stand) {
+function meilensteineVon(code, stand, kap = JAHR) {
   const se = new Map(A.selbsteinschaetzung(stand, z.pool).liste.map((x) => [x.meilenstein, x]));
-  const zeilen = z.pool.kapitel.flatMap((k) => k.unterkapitel).filter((u) => L.milestoneStatus(z.index, stand, u) !== 'leer')
+  const zeilen = z.pool.kapitel.filter((k) => kap === JAHR || k.id === kap).flatMap((k) => k.unterkapitel).filter((u) => L.milestoneStatus(z.index, stand, u) !== 'leer')
     .map((u) => ({ u, status: L.milestoneStatus(z.index, stand, u), erreicht: L.krone(z.index, stand, u), e: se.get(u.id) }))
     .filter((x) => x.status !== 'offen' || x.e);
   if (zeilen.length === 0) return null;

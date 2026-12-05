@@ -164,8 +164,10 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
     await seite.click('[data-tab=stunde]');
     await seite.locator('.impulse button', { hasText: 'Tafelbild zeigen' }).first().click();
     await seite.waitForSelector('.tafelbild');
-    const mitBild = await seite.evaluate(() => { const t = document.querySelector('.tafelbild .tafel-aufgabe').innerText; return !!window.MK_POOLS[5].aufgaben.find((a) => a.text === t || t.startsWith(a.text))?.bild; });
-    assert.equal(await seite.locator('.tafelbild #mathekingdom.tafel-bild svg').count(), mitBild ? 1 : 0);
+    // Seit dem Lehrer-Audit 0.116 (B04) steht die Aufgabe im Rahmen, so wie das Schüler-Dashboard sie zeigt, ohne Prüfen-Knopf.
+    const rahmen = seite.frameLocator('#tafel-rahmen');
+    await rahmen.locator('form.antwort').waitFor();
+    assert.equal(await rahmen.locator('#pruefen').isVisible(), false);
     await foto('tafelbild');
     await seite.click('#tafel-zu');
   }

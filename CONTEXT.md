@@ -1126,7 +1126,7 @@ Die Auswertung des Lernstands im Lehrer-Dashboard: was Schüler und Klasse bearb
 _Avoid_: Statistik, Analyse
 
 **Bericht**:
-Ein Export der Diagnose als PDF oder Excel-Datei; Namen werden erst beim Export aus der Namensliste eingesetzt. Der Diagnosebericht ist für Lehrkräfte und enthält die Notiz nur auf Wunsch. Der Elternbericht ist eine Seite in Alltagssprache für Eltern, ohne Anforderungsbereiche und ohne Notiz. Der Klassenbericht zeigt die ganze Klasse.
+Ein Export der Diagnose als PDF oder Excel-Datei; Namen werden erst beim Export aus der Namensliste eingesetzt. Der Diagnosebericht ist für Lehrkräfte und enthält die Notiz nur auf Wunsch. Der Elternbericht ist eine Seite in Alltagssprache für Eltern, ohne Anforderungsbereiche und ohne Notiz. Er passt immer auf eine DIN-A4-Seite. Werden alle Elternberichte auf einmal gedruckt, steht nie ein zweites Kind auf derselben Seite oder demselben **Bogen** (Blatt mit Vorder- und Rückseite), auch nicht im beidseitigen Druck. Der Klassenbericht zeigt die ganze Klasse.
 _Avoid_: Report, Ausdruck
 
 **Merkzettel**:

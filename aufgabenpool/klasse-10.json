@@ -1954,9 +1954,24 @@
    "kind": "Du weißt jetzt: 1 ist keine Primzahl."
   },
   "potenz-vorzeichen": {
-   "beschreibung": "Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis.",
-   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9.",
+   "beschreibung": "Bestimmt das Vorzeichen einer Potenz falsch, etwa bei einer negativen Basis mit ungerader Hochzahl oder beim Vergleich von −a² und (−a)².",
+   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −9. Mit Klammer wird die negative Zahl potenziert: (−3)² = 9, (−3)³ = −27. Gerade Hochzahl: positiv, ungerade: negativ.",
+   "kind": "Du bestimmst das Vorzeichen einer Potenz jetzt sicher."
+  },
+  "potenz-minus-ohne-klammer": {
+   "beschreibung": "Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht: rechnet −3² = 9.",
+   "hinweis": "Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9.",
    "kind": "Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus."
+  },
+  "potenz-klammer-uebersehen": {
+   "beschreibung": "Übersieht die Klammer um die negative Zahl und rechnet (−3)² = −9.",
+   "hinweis": "Mit Klammer wird die ganze negative Zahl potenziert: (−3)² = (−3) · (−3) = 9.",
+   "kind": "Du weißt jetzt: Mit Klammer wird die negative Zahl mitpotenziert."
+  },
+  "exponent-vorzeichen": {
+   "beschreibung": "Rechnet mit dem Vorzeichen eines Exponenten falsch, etwa 10⁻³ · 10⁻² = 10⁵ oder 10⁵ : 10³ = 10⁻².",
+   "hinweis": "Beim Malnehmen werden die Exponenten addiert, beim Teilen subtrahiert, jeweils mit ihrem Vorzeichen: 10⁻³ · 10⁻² = 10⁻⁵, 10⁵ : 10³ = 10².",
+   "kind": "Du rechnest jetzt mit den Vorzeichen der Exponenten richtig."
   },
   "hochzahl-negativ-minus": {
    "beschreibung": "Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000).",
@@ -35067,7 +35082,7 @@
      "typischeFehler": [
       {
        "wert": 25,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "potenz-minus-ohne-klammer"
       },
       {
        "wert": -10,
@@ -35272,7 +35287,7 @@
    "typischeFehler": [
     {
      "wert": -4,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "potenz-klammer-uebersehen"
     }
    ],
    "hilfen": {
@@ -35387,7 +35402,7 @@
     {
      "text": "−4² = 16",
      "richtig": false,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "potenz-minus-ohne-klammer"
     },
     {
      "text": "(−4)³ = −64",
@@ -35658,7 +35673,7 @@
     {
      "text": "−2⁻² = 1⁄4",
      "richtig": false,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "potenz-minus-ohne-klammer"
     },
     {
      "text": "(1⁄10)⁻³ = 1000",
@@ -35667,7 +35682,7 @@
     {
      "text": "(−2)⁻² < 0",
      "richtig": false,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "potenz-klammer-uebersehen"
     },
     {
      "text": "−(−3)⁻² < 0",
@@ -35713,7 +35728,7 @@
     {
      "text": "(−a)⁻² < 0",
      "richtig": false,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "potenz-klammer-uebersehen"
     },
     {
      "text": "(−a)² = a²",
@@ -35868,7 +35883,7 @@
      "typischeFehler": [
       {
        "wert": -16,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "potenz-klammer-uebersehen"
       }
      ]
     },
@@ -35886,7 +35901,7 @@
      "typischeFehler": [
       {
        "wert": 16,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "potenz-minus-ohne-klammer"
       }
      ]
     },
@@ -35895,7 +35910,7 @@
      "typischeFehler": [
       {
        "wert": -16,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "potenz-klammer-uebersehen"
       }
      ]
     }
@@ -41224,7 +41239,7 @@
       },
       {
        "wert": -6,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -41457,7 +41472,7 @@
       },
       {
        "wert": 8,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -41502,11 +41517,11 @@
      "typischeFehler": [
       {
        "wert": 0,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       },
       {
        "wert": 6,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -41603,7 +41618,7 @@
     {
      "text": "10⁷",
      "richtig": false,
-     "fehlvorstellung": "potenz-vorzeichen"
+     "fehlvorstellung": "exponent-vorzeichen"
     }
    ],
    "hilfen": {
@@ -41648,7 +41663,7 @@
       },
       {
        "wert": 9,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -41733,7 +41748,7 @@
       },
       {
        "wert": 11,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -41785,7 +41800,7 @@
       },
       {
        "wert": 1,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -42086,7 +42101,7 @@
       },
       {
        "wert": -15,
-       "fehlvorstellung": "potenz-vorzeichen"
+       "fehlvorstellung": "exponent-vorzeichen"
       }
      ]
     }
@@ -228477,7 +228492,7 @@
     "typischeFehler": [
      {
       "wert": -49,
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-klammer-uebersehen"
      },
      {
       "wert": -14,
@@ -228521,7 +228536,7 @@
     "typischeFehler": [
      {
       "wert": 9,
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-minus-ohne-klammer"
      },
      {
       "wert": -6,
@@ -228690,7 +228705,7 @@
      {
       "text": "Stimmt.",
       "richtig": false,
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-minus-ohne-klammer"
      },
      {
       "text": "Stimmt nicht.\nRichtig ist 12.",
@@ -228729,7 +228744,7 @@
     "typischeFehler": [
      {
       "wert": "−0,09",
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-klammer-uebersehen"
      },
      {
       "wert": "−0,6",
@@ -228840,7 +228855,7 @@
      {
       "text": "−1⁴ = 1",
       "richtig": false,
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-minus-ohne-klammer"
      },
      {
       "text": "−4² = (−4)²",
@@ -228910,7 +228925,7 @@
      {
       "text": "Stimmt.",
       "richtig": false,
-      "fehlvorstellung": "potenz-vorzeichen"
+      "fehlvorstellung": "potenz-klammer-uebersehen"
      }
     ],
     "hilfen": {

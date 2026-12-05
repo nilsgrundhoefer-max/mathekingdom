@@ -353,10 +353,12 @@ export function fehlerHaeufung(staende, jetzt, mindestens = 3) {
 }
 
 // Schnellläufer: hat in der laufenden Stunde einen Meilenstein gemeistert.
-export function schnelllaeufer(staende, pool, index, zielniveaus, jetzt) {
+// Lehrer-Audit 0.116 (B02): Mit `kapitelId` zählen nur Meilensteine dieses Kapitels (des Aktuellen Kapitels der Klasse).
+export function schnelllaeufer(staende, pool, index, zielniveaus, jetzt, kapitelId = null) {
   const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   const liste = [];
-  for (const { code, stand } of staende) for (const u of pool.kapitel.flatMap((k) => k.unterkapitel)) {
+  const kapitel = kapitelId ? pool.kapitel.filter((k) => k.id === kapitelId) : pool.kapitel;
+  for (const { code, stand } of staende) for (const u of kapitel.flatMap((k) => k.unterkapitel)) {
     if (L.milestoneStatus(index, stand, u) !== 'gemeistert') continue;
     // Wer vermutlich rät, ist kein Schnellläufer (Version 0.79).
     if (raetVermutlich(stand, jetzt)) continue;
@@ -455,12 +457,13 @@ export const alsText = (e) => (e == null ? '' : typeof e === 'string' ? e : Arra
 export function aufgabenAudit(staende, index, mindestens = 3) {
   const je = new Map();
   const eintrag = (id) => {
-    if (!je.has(id)) je.set(id, { aufgabe: id, bearbeitet: 0, geloest: 0, erster: 0, abbrueche: 0, dauern: [], falsch: new Map() });
+    if (!je.has(id)) je.set(id, { aufgabe: id, bearbeitet: 0, geloest: 0, erster: 0, abbrueche: 0, dauern: [], falsch: new Map(), kinder: new Set() });
     return je.get(id);
   };
-  for (const { stand } of staende) {
+  for (const { code, stand } of staende) {
     for (const x of stand.versuche) {
       const e = eintrag(x.aufgabe);
+      e.kinder.add(code ?? stand.code ?? stand);
       e.bearbeitet++; if (x.richtig) e.geloest++; if (imErsten(x)) e.erster++; e.dauern.push(x.dauer);
       const falsche = x.richtig ? (x.eingaben ?? []).slice(0, -1) : x.eingaben ?? [];
       for (const f of falsche) { const t = alsText(f); if (t && t !== '?') e.falsch.set(t, (e.falsch.get(t) ?? 0) + 1); }
@@ -471,7 +474,7 @@ export function aufgabenAudit(staende, index, mindestens = 3) {
     const [antwort, anzahl] = [...e.falsch].sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
     const falscheGesamt = [...e.falsch.values()].reduce((s, n) => s + n, 0);
     const a = index.aufgabe.get(e.aufgabe);
-    return { aufgabe: e.aufgabe, lernziel: a?.lernziel ?? null, niveau: a?.niveau ?? null, afb: a?.afb ?? null, bearbeitet: e.bearbeitet, geloest: e.geloest, erster: e.erster, quote: anteil(e.erster, e.bearbeitet), amEnde: anteil(e.geloest, e.bearbeitet),
+    return { aufgabe: e.aufgabe, lernziel: a?.lernziel ?? null, niveau: a?.niveau ?? null, afb: a?.afb ?? null, bearbeitet: e.bearbeitet, kinder: e.kinder.size, geloest: e.geloest, erster: e.erster, quote: anteil(e.erster, e.bearbeitet), amEnde: anteil(e.geloest, e.bearbeitet),
       ersterVersuch: anteil(e.erster, e.bearbeitet), abbrueche: e.abbrueche, abbruchquote: anteil(e.abbrueche, e.bearbeitet + e.abbrueche),
       zeitMedian: median(e.dauern), haeufigsteFalsche: antwort, haeufigsteAnzahl: anzahl,
       // Viele scheitern, und fast alle mit derselben Antwort: Die Aufgabe ist womöglich missverständlich.
@@ -493,7 +496,7 @@ export function aufgabenUebersicht(staende, pool, index) {
   const aufgaben = pool.aufgaben.map((a) => {
     const e = zahlen.get(a.id);
     return { aufgabe: a.id, lernziel: a.lernziel, milestone: meilenstein.get(a.lernziel) ?? null, niveau: a.niveau, afb: a.afb, format: a.format,
-      bearbeitet: e?.bearbeitet ?? 0, geloest: e?.geloest ?? 0, erster: e?.erster ?? 0, abbrueche: e?.abbrueche ?? 0,
+      bearbeitet: e?.bearbeitet ?? 0, kinder: e?.kinder ?? 0, geloest: e?.geloest ?? 0, erster: e?.erster ?? 0, abbrueche: e?.abbrueche ?? 0,
       quote: e?.quote ?? null, amEnde: e?.amEnde ?? null, ersterVersuch: e?.ersterVersuch ?? null, zeitMedian: e?.zeitMedian ?? null,
       haeufigsteFalsche: e?.haeufigsteFalsche ?? null, haeufigsteAnzahl: e?.haeufigsteAnzahl ?? 0, auffaellig: e?.auffaellig ?? false,
       angeboten: begonnen.has(`${a.lernziel}|${a.niveau}`) };
@@ -508,10 +511,15 @@ export function aufgabenUebersicht(staende, pool, index) {
   }).filter((g) => g.imPool > 0);
   return { aufgaben, afb: gruppe('afb', [1, 2, 3], AFB_NAMEN), format: gruppe('format', Object.keys(FORMAT_NAMEN), FORMAT_NAMEN), niveau: gruppe('niveau', L.NIVEAUS) };
 }
+// Lehrer-Audit 0.116 (B05): Eine Aufgabe gilt erst als „nie gelöst“ oder als Vorschlag für die Tafel, wenn mindestens drei
+// verschiedene Kinder sie bearbeitet haben. Darunter sagt eine Bearbeitung zu wenig über die Aufgabe.
+export const GENUG_KINDER = 3;
+export const genugDaten = (a) => (a.kinder ?? 0) >= GENUG_KINDER;
 // Sichten auf die Aufgabenliste. Jede liefert die passenden Aufgaben in sinnvoller Reihenfolge.
 export const AUFGABEN_SICHTEN = {
   schwierig: { titel: 'Schwierigste zuerst', wahl: (a) => a.bearbeitet > 0, ordnung: (a, b) => a.quote - b.quote || b.bearbeitet - a.bearbeitet },
-  nieGeloest: { titel: 'Bearbeitet, aber nie gelöst', wahl: (a) => a.bearbeitet > 0 && a.geloest === 0, ordnung: (a, b) => b.bearbeitet - a.bearbeitet },
+  // Lehrer-Audit 0.116 (B05): „nie gelöst“ erst, wenn mindestens GENUG_KINDER verschiedene Kinder die Aufgabe bearbeitet haben.
+  nieGeloest: { titel: `Von mindestens ${GENUG_KINDER} Kindern bearbeitet, nie gelöst`, wahl: (a) => genugDaten(a) && a.geloest === 0, ordnung: (a, b) => b.bearbeitet - a.bearbeitet },
   geloest: { titel: 'Am häufigsten gelöst', wahl: (a) => a.geloest > 0, ordnung: (a, b) => b.geloest - a.geloest || b.quote - a.quote },
   bearbeitet: { titel: 'Am häufigsten bearbeitet', wahl: (a) => a.bearbeitet > 0, ordnung: (a, b) => b.bearbeitet - a.bearbeitet },
   abgebrochen: { titel: 'Am häufigsten abgebrochen', wahl: (a) => a.abbrueche > 0, ordnung: (a, b) => b.abbrueche - a.abbrueche },
@@ -565,7 +573,7 @@ export function berichtstabellen(staende, pool, index, zielniveaus, name, jetzt)
   const alle = [['Aufgabe', 'Text', 'Meilenstein', 'Lernziel', 'Niveaustufe', 'AFB', 'Aufgabentyp', 'Bearbeitet', 'Gelöst', 'Lösungsquote in %', 'Im ersten Versuch in %', 'Abgebrochen', 'Zeit (Median, s)', 'Status']];
   for (const a of ueb.aufgaben.filter((x) => x.bearbeitet || x.abbrueche || x.angeboten)) {
     alle.push([a.aufgabe, index.aufgabe.get(a.aufgabe)?.text ?? '', a.milestone?.titel ?? '', a.lernziel, a.niveau, a.afb, FORMAT_NAMEN[a.format] ?? a.format, a.bearbeitet, a.geloest,
-      prozent(a.quote), prozent(a.ersterVersuch), a.abbrueche, a.zeitMedian ?? '', a.bearbeitet === 0 ? (a.abbrueche ? 'nur abgebrochen' : 'nie bearbeitet') : a.geloest === 0 ? 'nie gelöst' : '']);
+      prozent(a.quote), prozent(a.ersterVersuch), a.abbrueche, a.zeitMedian ?? '', a.bearbeitet === 0 ? (a.abbrueche ? 'nur abgebrochen' : 'nie bearbeitet') : a.geloest === 0 ? (genugDaten(a) ? 'nie gelöst' : 'noch nicht gelöst, zu wenig Daten') : '']);
   }
   return [
     { name: 'Übersicht', zeilen: uebersicht }, { name: 'Lernzielmatrix', zeilen: matrix }, { name: 'Lernziele', zeilen: ziele },
@@ -819,6 +827,28 @@ export function schwaechsteLernziele(stand, index, anzahl = 3) {
     return { ...e, zustand, fehlvorstellungen, wert };
   }).filter((e) => !['siegel', 'anlauf', 'gefestigt'].includes(e.zustand) && (e.falsch > 0 || e.zustand !== 'begonnen'))
     .sort((a, b) => b.wert - a.wert || a.lernziel.localeCompare(b.lernziel)).slice(0, anzahl);
+}
+// Lehrer-Audit 0.116 (B07, B08): Vorschlag für einen Sonderauftrag aus dem Aktuellen Kapitel.
+// Fördern: Lernziele des Kapitels, bei denen das Kind viel Hilfe braucht oder wackelt, die schwächsten zuerst; ältere Lücken getrennt.
+// Fordern (keine Schwäche im Kapitel): Lernziele des Kapitels eine Stufe über dem Zielniveau, Abstecher eingeschlossen,
+// zuerst die, die das Kind auf dem Zielniveau schon kann.
+export function sonderauftragVorschlag(stand, pool, index, kapitelId, ziel, anzahl = 3) {
+  const imKapitel = lernzieleMitAufgaben(pool, index).filter((l) => l.kapitel === kapitelId);
+  const ids = new Set(imKapitel.map((l) => l.id));
+  const schwach = schwaechsteLernziele(stand, index, Infinity);
+  const wert = new Map(schwach.map((x) => [x.lernziel, x.wert]));
+  const foerdern = imKapitel.map((l) => {
+    const zustand = lernzielZustand(stand, l.id), hilfe = L.hilfebedarf(stand, l.id);
+    const offen = !['siegel', 'anlauf', 'gefestigt'].includes(zustand) || zustand === 'aufzufrischen';
+    return { lernziel: l.id, wert: offen ? (wert.get(l.id) ?? 0) + (hilfe.viel ? 80 : 0) : 0 };
+  }).filter((x) => x.wert > 0).sort((a, b) => b.wert - a.wert).slice(0, anzahl).map((x) => x.lernziel);
+  const aeltere = schwach.filter((x) => !ids.has(x.lernziel)).slice(0, anzahl).map((x) => x.lernziel);
+  if (foerdern.length) return { art: 'foerdern', lernziele: foerdern, aeltere, niveau: L.NIVEAUS[Math.max(0, L.NIVEAUS.indexOf(ziel) - 1)] };
+  const hoeher = L.NIVEAUS[Math.min(L.NIVEAUS.length - 1, L.NIVEAUS.indexOf(ziel) + 1)];
+  const fordern = imKapitel.filter((l) => !L.lernzielStand(stand, l.id, hoeher, index).erreicht)
+    .map((l) => ({ lernziel: l.id, kann: hatSiegel(lernzielZustand(stand, l.id)) ? 0 : 1 }))
+    .sort((a, b) => a.kann - b.kann).slice(0, anzahl).map((x) => x.lernziel);
+  return { art: 'fordern', lernziele: fordern, aeltere, niveau: hoeher };
 }
 // Voraussetzungen der schwächsten Lernziele, ohne die Lernziele selbst und nur solche mit Aufgaben.
 export function voraussetzungenVon(index, lernziele) {

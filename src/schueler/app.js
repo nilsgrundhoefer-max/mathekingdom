@@ -2374,6 +2374,7 @@ export function zeigeProbe(kennung) {
   z.einst.spielpause = true;
   z.dienst = { markiere() {}, sofort() {} };
   zeigeAufgabe(aufgabe);
+  if (window.MK_TAFEL) for (const f of wurzel.querySelectorAll('form.antwort')) f.inert = true;
 }
 
 // ---------- Schülervorschau (Version 0.112, ADR 0096) ----------
@@ -2398,6 +2399,11 @@ export function starte(ziel) {
   document.head.append(h('style', {}, stil + VERSION_STIL));
   if (window.MK_PROBE) {
     wurzel.classList.add('probe');
+    // Lehrer-Audit 0.116 (B04): Tafelbild im Lehrer-Dashboard. Nur die Aufgabe, ohne Eingabe; die Höhe geht an den Rahmen.
+    if (window.MK_TAFEL) {
+      wurzel.classList.add('tafel');
+      if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => window.parent?.postMessage({ mkTafelHoehe: document.documentElement.scrollHeight }, '*')).observe(document.body);
+    }
     window.addEventListener('message', (ev) => { if (ev.source === window.parent && typeof ev.data?.mkProbe === 'string') zeigeProbe(ev.data.mkProbe); });
     window.parent?.postMessage({ mkProbeBereit: true }, '*');
     if (typeof window.MK_PROBE === 'string') zeigeProbe(window.MK_PROBE);
