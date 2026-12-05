@@ -75830,8 +75830,8 @@
     }
    },
    "hilfen": {
-    "tipp": "Bestimme zuerst alle fehlenden Strecken mit einem Hilfsdreieck. Rechne mit den ungerundeten Werten weiter. Umfang: alle Randstrecken addieren. Flächeninhalt: mit der passenden Formel und der Höhe.",
-    "loesungsschritt": "Skizziere die Figur mit dem Hilfsdreieck. Runde erst das Endergebnis."
+    "tipp": "Der Längsstab teilt den Drachen in rechtwinklige Dreiecke. Jedes Schnurstück ist eine Hypotenuse: Die Katheten sind ein Stück des Längsstabs und der halbe Querstab. Addiere alle vier Schnurstücke.",
+    "loesungsschritt": "Skizziere den Drachen mit beiden Stäben. Rechne mit den ungerundeten Werten weiter und runde erst das Endergebnis."
    },
    "nachweis": [
     {

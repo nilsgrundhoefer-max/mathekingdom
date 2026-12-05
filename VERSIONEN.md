@@ -8,6 +8,23 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.119 vom 05.12.2026
+
+### Schüler
+
+- Klasse 9, Satz des Pythagoras: Der Tipp zur Drachen-Aufgabe passt jetzt zur Frage nach der Schnurlänge.
+
+### Lehrkraft
+
+- Lehrer-Audit 0.116, Verbesserungen (ADR 0101):
+- Akut-Zone: Wartende Hilferufe stehen oben. Wer nach „Ich komme“ seit 5 Minuten wartet, rückt wieder nach oben und ist rot.
+- Klassenraum: kurz „★ N fertig“. Stundenverlauf: Tabelle mit fester Kopfzeile in eigener Rollbox, „Median der Klasse: N Aufgaben je 10 Minuten“.
+- „Kapitel fertig“ sagt „können weiterarbeiten“, wenn das nächste Tor schon offen ist.
+- Auswerten: „Kann mehr“ nur aus den gezeigten Kapiteln, „↷ Abstecher“ in der Zeichenerklärung, nie „100 %“ für 220 von 221.
+- Elternbericht: die neuesten Siegel zuerst.
+- Verwalten: „Kapitelstart und Vorausarbeiten“ statt „Prüfungen“, „Sicherheitsangabe“ ohne „(Probe)“.
+- Testklassen (Administrator): Aktuelles Kapitel beim Anlegen, Tore nur bis dahin, Vorlauf über die früheren Kapitel, simulierte Kinder halb so schnell. Probe-Codes erscheinen erst nach der Anmeldung im Sitzplan.
+
 ## 0.118 vom 05.12.2026
 
 ### Schüler

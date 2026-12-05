@@ -152,6 +152,9 @@ export function figuren9() {
   ]);
   const hP2M = H('M', 'Bestimme zuerst alle fehlenden Strecken mit einem Hilfsdreieck. Rechne mit den ungerundeten Werten weiter. Umfang: alle Randstrecken addieren. Flächeninhalt: mit der passenden Formel und der Höhe.',
     'Skizziere die Figur mit dem Hilfsdreieck. Runde erst das Endergebnis.');
+  // Version 0.119 (Lehrer-Audit 0.116, B15): Beim Drachen ist nur die Schnurlänge gefragt, der Tipp nennt keinen Flächeninhalt.
+  const hP2MDrachen = H('M', 'Der Längsstab teilt den Drachen in rechtwinklige Dreiecke. Jedes Schnurstück ist eine Hypotenuse: Die Katheten sind ein Stück des Längsstabs und der halbe Querstab. Addiere alle vier Schnurstücke.',
+    'Skizziere den Drachen mit beiden Stäben. Rechne mit den ungerundeten Werten weiter und runde erst das Endergebnis.');
   S(P2, 'M', [
     () => { const u = wahl([4, 5, 6, 7]), v = wahl([3, 5, 7, 8]), x = u + v + hyp(u, v); if (u === v || Number.isInteger(hyp(u, v)) || !klar(x)) return null;
       return zrm(Z('Berechne den Umfang des rechtwinkligen Dreiecks.', ENDE), x, [[u + v, SS], [hyp(u, v), SF], [(u * v) / 2, UF]], hP2M, { einheit: 'cm', bild: rwBild(u, v, [M('C', 'A', u), M('B', 'C', v)]), nachweis: [RU(`${u} + ${v} + √(${u}² + ${v}²)`), UMF(['A', 'B', 'C'])] }); },
@@ -162,7 +165,7 @@ export function figuren9() {
     () => { const d = wahl([9, 10, 11, 12, 8]), a = wahl([4, 5, 6, 7]), b = kat(d, a), x = a * b; if (d - a < 2 || Number.isInteger(b) || !klar(x)) return null;
       return zrm(Z(`Ein Rechteck hat eine ${d} cm lange Diagonale. Eine Seite ist ${a} cm lang.`, 'Berechne den Flächeninhalt.', ENDE), x, [[b, SS], [a * d, SF], [(a * b) / 2, FV]], hP2M, { einheit: 'cm²', nachweis: [RU(`${a} · √(${d}² − ${a}²)`)] }); },
     () => { const [l, q, o] = wahl([[100, 60, 30], [90, 60, 30], [80, 50, 20], [120, 80, 40], [100, 70, 25]]), x = 2 * (hyp(o, q / 2) + hyp(l - o, q / 2)); if (!klar(x)) return null;
-      return TOL(luecken(Z(`Im Heft: Ein Drachen hat einen ${l} cm langen Längsstab und einen ${q} cm langen Querstab. Der Querstab kreuzt den Längsstab senkrecht, ${o} cm unter der Spitze, und wird von ihm halbiert.`, 'Skizziere den Drachen. Um die vier Stabenden wird eine Schnur gespannt. Berechne ihre Länge.', ENDE, 'Kontrollwert: {{u}} cm'), { u: lr(x, [[hyp(o, q / 2) + hyp(l - o, q / 2), SS], [2 * (hyp(o, q) + hyp(l - o, q)), GG]]) }, hP2M,
+      return TOL(luecken(Z(`Im Heft: Ein Drachen hat einen ${l} cm langen Längsstab und einen ${q} cm langen Querstab. Der Querstab kreuzt den Längsstab senkrecht, ${o} cm unter der Spitze, und wird von ihm halbiert.`, 'Skizziere den Drachen. Um die vier Stabenden wird eine Schnur gespannt. Berechne ihre Länge.', ENDE, 'Kontrollwert: {{u}} cm'), { u: lr(x, [[hyp(o, q / 2) + hyp(l - o, q / 2), SS], [2 * (hyp(o, q) + hyp(l - o, q)), GG]]) }, hP2MDrachen,
         { nachweis: [RU(`2 · (√(${o}² + (${q} : 2)²) + √((${l} − ${o})² + (${q} : 2)²))`, 'u')] }), ['u']); },
     () => { const [g, s, h, w] = wahl([[6, 5, 4, 4], [8, 5, 3, 5], [12, 10, 8, 6], [10, 13, 12, 7], [6, 5, 4, 7]]);
       return luecken(Z(`Eine Hauswand ist ${g} m breit und bis zur Dachkante ${w} m hoch. Darüber liegt ein Giebel mit ${s} m langen Dachkanten.`, 'Höhe des Giebels: {{h}} m', 'Höhe des Hauses bis zur Spitze: {{H}} m', 'Fläche der ganzen Wand: {{A}} m²'), { h: lk(h, [[s - g / 2, WE]]), H: lk(w + h, [[w + s, SF]]), A: lk(g * w + (g * h) / 2, [[g * w + g * h, FV], [g * w, SS]]) }, hP2M,

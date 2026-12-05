@@ -40,7 +40,9 @@ const kl = () => z.daten.klassen[z.klasse];
 const aktKap = () => z.nurAnzeigen ?? kl().einst.aktuellesKapitel;
 const name = (code) => kl().namen[code] ?? code;
 const ziel = (code) => kl().einst.zielniveaus[code] ?? L.STANDARD_ZIELNIVEAU;
-const prozent = (x) => (x == null ? '–' : `${Math.round(x * 100)} %`);
+// Version 0.119 (B16): Unter 100 % wird nie auf 100 gerundet (220 von 221 ist 99 %), über 0 nie auf 0.
+const prozentZahl = (x) => { const r = Math.round(x * 100); return r === 100 && x < 1 ? 99 : r === 0 && x > 0 ? 1 : r; };
+const prozent = (x) => (x == null ? '–' : `${prozentZahl(x)} %`);
 const chip = (n) => h('span', { class: 'chip', style: `background:${NIVEAU_FARBE[n]}`, title: L.NIVEAU_NAMEN[n] }, n);
 const aufgabentext = (id) => z.index.aufgabe.get(id)?.text.replace(/\{\{\w+\}\}/g, '▢') ?? id;
 // Ersetzt Lernziel-Kennungen in Hinweistexten durch etwas Lesbares, z. B. „Subtrahieren S2“.
@@ -908,7 +910,7 @@ function ersteStundeSeite() {
       h('ol', {},
         h('li', {}, h('b', {}, 'Vor der Stunde: '), 'Die Kinder brauchen ihren Code und ihre PIN. Beides steht unter ', gehe('verwalten'), ' auf der Seite „Schüler und Codes“, dort gibt es auch Kärtchen zum Ausdrucken.'),
         h('li', {}, h('b', {}, 'Während der Stunde: '), 'Bleib im Bereich ', gehe('stunde'), '. Links steht die Akut-Zone mit den Hilferufen, daneben der Klassenraum. Die Ansicht aktualisiert sich von selbst.'),
-        h('li', {}, h('b', {}, 'Ein Kind ruft Hilfe: '), 'Klick auf „Ich komme“, dann sieht das Kind, dass du unterwegs bist. Danach „Erledigt“. Ein Ruf, der länger als 10 Minuten wartet, ist rot.'),
+        h('li', {}, h('b', {}, 'Ein Kind ruft Hilfe: '), 'Klick auf „Ich komme“, dann sieht das Kind, dass du unterwegs bist. Danach „Erledigt“. Ein Ruf, der länger als 10 Minuten wartet, ist rot, ebenso einer, zu dem du seit 5 Minuten unterwegs bist. Wartende Rufe stehen oben.'),
         h('li', {}, h('b', {}, 'Ein Kind genauer ansehen: '), 'Klick auf den Namen. Im Fenster stehen die Notiz der Fachlehrkraft, die Aufgabe, an der das Kind gerade sitzt, und der Verlauf der Stunde. Dort kannst du auch eine kurze Nachricht schicken.'),
         h('li', {}, h('b', {}, 'Viele machen denselben Fehler: '), 'Unter den Impulsen schlägt das Dashboard eine Aufgabe für die Tafel vor. Das Tafelbild zeigt die Aufgabe und die häufigsten falschen Antworten ohne Namen.'),
         h('li', {}, h('b', {}, 'Nach der Stunde: '), 'Im Bereich ', gehe('stunde'), ' zeigt der Stundenverlauf, wer wie viel geschafft hat. Der Bereich ', gehe('auswerten'), ' zeigt, welche Lernziele sicher sind und wo es wackelt.')),
@@ -922,7 +924,10 @@ const STATUS = {
 };
 // Als erledigt abgehakte Rufe verschwinden sofort, auch wenn der Speicherstand des Schülers erst gleich nachzieht.
 const erledigt = (code, seit) => kl().einst.hilfe[code]?.zu === seit && kl().einst.hilfe[code].status === 'erledigt';
-const alleCodes = () => Object.keys(kl().namen).sort((a, b) => name(a).localeCompare(name(b), 'de'));
+// Version 0.119 (Lehrer-Audit 0.116, B22): Probe-Codes einer Testklasse zählen erst mit, wenn jemand damit angemeldet war.
+// Vorher stehen sie nicht im Sitzplan und nicht in „heute aktiv“; unter Verwalten bleiben sie sichtbar.
+const probeOhneStand = (code) => (kl().test?.probe ?? []).includes(code) && !z.staende.some((x) => x.code === code);
+const alleCodes = () => Object.keys(kl().namen).filter((c) => !probeOhneStand(c)).sort((a, b) => name(a).localeCompare(name(b), 'de'));
 function statusAller() {
   const m = new Map();
   for (const code of alleCodes()) {
@@ -965,7 +970,8 @@ function sitzplanKarte(status) {
     h('div', { class: 'reihe' }, h('h2', {}, 'Klassenraum'),
       h('span', { class: 'legende' }, Object.entries(STATUS).filter(([id]) => zaehler[id]).map(([id, [titel, zeichen]]) => h('span', { class: `punkt ${id}` }, h('i', {}, zeichen), `${zaehler[id]} ${titel}`)),
         // Version 0.112: Wie viele Kinder mit dem Aktuellen Kapitel fertig sind, steht gleich oben (Schüler-Audit 8 bis 10, S034).
-        fertig > 0 && h('span', { class: 'punkt kapitel-fertig', id: 'zaehler-fertig', title: 'Mit dem Aktuellen Kapitel fertig oder schon im nächsten Kapitel' }, h('i', {}, '★'), `${fertig} mit dem Kapitel fertig`)),
+        // Version 0.119: kurz „★ N fertig“, damit die Legende bei 1366 px in einer Zeile bleibt (Lehrer-Audit 0.116, B11).
+        fertig > 0 && h('span', { class: 'punkt kapitel-fertig', id: 'zaehler-fertig', title: `${fertig} mit dem Aktuellen Kapitel fertig oder schon im nächsten Kapitel` }, h('i', {}, '★'), `${fertig} fertig`)),
       h('span', { class: 'rechts reihe' }, jetztUmschalter(),
         bearbeiten && h('label', {}, 'Plätze pro Reihe ', h('select', { id: 'spalten', onchange: async (ev) => { plan.spalten = Number(ev.target.value); await speichereDaten(); male(); } },
           [3, 4, 5, 6, 7, 8].map((n) => h('option', { value: n, selected: n === plan.spalten }, n)))),
@@ -1087,11 +1093,22 @@ function sonderauftragFeld(code) {
 // Version 0.81 (ADR 0067): Unter Last bleibt die Akut-Zone lesbar. Ab AKUT_EINZEILIG Einträgen ist jede Karte eine Zeile
 // und klappt auf; „Ich komme“ bleibt in der Zeile. Rufe zur selben Aufgabe stehen zusammen, ein Ruf über
 // RUF_LANG_MINUTEN Minuten ist rot und steht oben.
-const AKUT_EINZEILIG = 4, RUF_LANG_MINUTEN = 10;
+// Version 0.119 (ADR 0101): Wartende Rufe stehen vor denen, zu denen die Lehrkraft schon unterwegs ist. Wer nach
+// UNTERWEGS_MINUTEN immer noch „unterwegs“ hat, rückt wieder nach oben und ist rot hervorgehoben.
+const AKUT_EINZEILIG = 4, RUF_LANG_MINUTEN = 10, UNTERWEGS_MINUTEN = 5;
+const unterwegsSeit = (code, st) => {
+  const h0 = kl().einst.hilfe[code];
+  if (st.status !== 'hilfe' || h0?.zu !== st.seit || h0.status !== 'unterwegs') return null;
+  return h0.um ? Math.max(0, Math.floor((Date.parse(jetzt()) - Date.parse(h0.um)) / 60000)) : 0;
+};
 function akutZone(status) {
-  const hilfe = kl().einst.hilfe;
+  const rang = ([code, st]) => {
+    if (st.status !== 'hilfe') return 2;
+    const u = unterwegsSeit(code, st);
+    return u === null || u >= UNTERWEGS_MINUTEN ? 0 : 1;
+  };
   const akut = [...status].filter(([code, st]) => st.status === 'hilfe' || (st.status === 'blockiert' && !z.gesehen.has(`${code}|${st.seit}`)))
-    .sort(([, a], [, b]) => (a.status === b.status ? (a.seit < b.seit ? -1 : 1) : a.status === 'hilfe' ? -1 : 1));
+    .sort((a, b) => rang(a) - rang(b) || (a[1].seit < b[1].seit ? -1 : 1));
   // Rufe zur selben Aufgabe rücken zum ältesten Ruf dieser Aufgabe auf.
   const jeAufgabe = new Map();
   for (const e of akut) if (e[1].status === 'hilfe' && e[1].aufgabe) jeAufgabe.set(e[1].aufgabe, [...(jeAufgabe.get(e[1].aufgabe) ?? []), e]);
@@ -1104,8 +1121,10 @@ function akutZone(status) {
   const einzeilig = akut.length >= AKUT_EINZEILIG;
   const karte = ([code, st, gruppe]) => {
     const ruf = st.status === 'hilfe';
-    const unterwegs = ruf && hilfe[code]?.zu === st.seit && hilfe[code].status === 'unterwegs';
-    const lang = ruf && !unterwegs && st.minuten >= RUF_LANG_MINUTEN;
+    const seitUnterwegs = unterwegsSeit(code, st);
+    const unterwegs = seitUnterwegs !== null;
+    const zulange = unterwegs && seitUnterwegs >= UNTERWEGS_MINUTEN;
+    const lang = ruf && ((!unterwegs && st.minuten >= RUF_LANG_MINUTEN) || zulange);
     const lz = z.index.aufgabe.get(st.aufgabe)?.lernziel;
     const helfer = A.lernbegleiter(z.staende, lz, kl().einst.zielniveaus, jetzt(), code);
     const offen = !einzeilig || z.akutOffen.has(code);
@@ -1114,9 +1133,10 @@ function akutZone(status) {
       h('li', { class: `${ruf ? 'ruf' : 'blockiert'}${unterwegs ? ' unterwegs' : ''}${lang ? ' lang' : ''}${gruppe ? ' in-gruppe' : ''}`, 'data-akut': code },
         h('div', { class: 'akut-zeile' }, h('button', { class: 'link', title: name(code), onclick: () => { z.overlay = code; male(); } }, name(code)),
           h('span', { class: `marke ${ruf ? (lang ? 'schlecht' : 'warn') : 'schlecht'}` }, ruf ? (einzeilig ? `${st.minuten} min` : `Hilferuf seit ${st.minuten} min`) : st.text),
+          zulange && h('span', { class: 'marke schlecht', 'data-unterwegs-lang': code }, `unterwegs seit ${seitUnterwegs} min`),
           ruf && st.anlass && L.HILFERUF_GRUENDE[st.anlass] && h('span', { class: `marke hilfegrund grund-${st.anlass}`, 'data-hilfegrund': st.anlass, title: L.HILFERUF_GRUENDE[st.anlass].kurz }, `${L.HILFERUF_GRUENDE[st.anlass].zeichen} ${L.HILFERUF_GRUENDE[st.anlass].kurz}`),
           h('span', { class: 'rechts reihe' },
-            ruf && !unterwegs && h('button', { class: 'haupt', 'data-komme': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'unterwegs' }; }) }, 'Ich komme'),
+            ruf && !unterwegs && h('button', { class: 'haupt', 'data-komme': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'unterwegs', um: jetzt() }; }) }, 'Ich komme'),
             ruf && h('button', { class: 'schlicht', 'data-erledigt': code, onclick: () => aendere((k) => { k.einst.hilfe[code] = { zu: st.seit, status: 'erledigt' }; }) }, 'Erledigt'),
             !ruf && h('button', { class: 'schlicht', 'data-kuemmere': code, onclick: () => { merkeGesehen(`${code}|${st.seit}`); male(); } }, 'Ich kümmere mich'),
             einzeilig && h('button', { class: 'schlicht', 'data-akut-mehr': code, 'aria-expanded': String(offen), onclick: () => { if (offen) z.akutOffen.delete(code); else z.akutOffen.add(code); male(); }, 'aria-label': offen ? `Weniger zu ${name(code)}` : `Mehr zu ${name(code)}`, title: offen ? 'Weniger' : 'Mehr: Aufgabe, Helfer, Nachricht' }, offen ? '▴' : '▾'))),
@@ -1225,7 +1245,9 @@ function impulse() {
       const ausgelassen = A.ausgelasseneMeilensteine(fertig, z.pool.kapitel[kap], kl().einst.zielniveaus);
       karten.push(h('li', { class: 'gut', id: 'impuls-kapitel-fertig' }, h('span', {}, h('b', {}, 'Kapitel fertig: '),
         `${fertig.length === 1 ? '1 Kind ist' : `${fertig.length} Kinder sind`} mit Kapitel ${kap + 1} fertig (${fertig.map((x) => name(x.code)).join(', ')}). `,
-        geht ? `Sie dürfen in Kapitel ${kap + 2} vorausarbeiten.` : voraus ? 'Im nächsten Kapitel gibt es noch keine Aufgaben. Ein Sonderauftrag oder die Rolle als Lernbegleiter passt jetzt.'
+        // Version 0.119 (B19): Ist das Tor zum nächsten Kapitel für die Klasse schon offen, ist das kein Vorausarbeiten mehr.
+        geht && L.toreDerKlasse(kl().einst, z.pool).has(naechstes.id) ? `Sie können in Kapitel ${kap + 2} weiterarbeiten.`
+          : geht ? `Sie dürfen in Kapitel ${kap + 2} vorausarbeiten.` : voraus ? 'Im nächsten Kapitel gibt es noch keine Aufgaben. Ein Sonderauftrag oder die Rolle als Lernbegleiter passt jetzt.'
           : 'Vorausarbeiten ist ausgeschaltet. Sie bekommen Rückblick, offene Lernziele und höhere Kronen angeboten.',
         // Version 0.80 (ADR 0067): ehrlich sagen, welcher Meilenstein für das Zielniveau nicht Pflicht war und unbearbeitet blieb.
         ...ausgelassen.map((x) => h('span', { class: 'klein', 'data-ausgelassen': x.id }, ` Nicht bearbeitet, weil erst ab ${L.KRONEN[x.pflicht]} Pflicht: „${x.titel}“ (${x.codes.map(name).join(', ')}).`))), gesehen(schluessel)));
@@ -1316,8 +1338,9 @@ function stundenverlauf() {
     h('section', { class: 'karte' },
       h('h2', {}, 'Wer wie viele Aufgaben auf welchem Niveau'),
       h('p', { class: 'klein' }, `Gelöst von bearbeitet in der laufenden Stunde (ab der ersten Aufgabe heute, höchstens ${A.STUNDE_MINUTEN} Minuten). Tempo: Aufgaben je ${A.TEMPO_MINUTEN} Minuten. Es sagt nichts über die Schwierigkeit; verglichen wird nur mit Kindern, die überwiegend auf derselben Niveaustufe arbeiten (ab ${A.TEMPO_GRUPPE} Kindern)`,
-        tabelle.median !== null ? `, Median der Klasse ${tempoText(tabelle.median)}.` : '.'),
-      h('div', { class: 'rollbar' }, h('table', { class: 'tabelle stundentabelle' },
+        tabelle.median !== null ? `. Median der Klasse: ${tempoText(tabelle.median)} Aufgaben je ${A.TEMPO_MINUTEN} Minuten.` : '.'),
+      // Version 0.119 (B18): eigene Rollbox mit fester Kopfzeile, damit 26 Kinder die Seite nicht verlängern.
+      h('div', { class: 'rollbar stundentabelle-rahmen', id: 'stundentabelle-rahmen' }, h('table', { class: 'tabelle stundentabelle' },
         h('thead', {}, h('tr', {}, h('th', {}, 'Name'), L.NIVEAUS.map((n) => h('th', { class: 'zahl' }, h('i', { class: `nk ${n}` }, n))), h('th', { class: 'zahl' }, 'Gesamt'), h('th', { class: 'zahl' }, 'Tempo'), h('th', {}, ''))),
         h('tbody', {}, tabelle.zeilen.map((x) => h('tr', { 'data-stunde': x.code },
           h('td', {}, h('button', { class: 'link', onclick: () => { z.overlay = x.code; male(); } }, name(x.code))),
@@ -1666,8 +1689,10 @@ const ZUSTAND = {
 const ZUSTAND_TEXT = {
   gefestigt: 'Siegel und mindestens eine Woche später im Rückblick oder Seitenblick richtig gelöst', siegel: 'Lernziel erreicht', anlauf: 'Lernziel erreicht, aber weniger als zwei der Aufgaben im ersten Versuch richtig', aufzufrischen: 'Siegel vorhanden, aber im Rückblick falsch gelöst', unterziel: 'auf einer Krone unter dem Zielniveau geschafft, noch ohne Siegel', wackelig: 'begonnen, aber viele Fehlversuche oder Lösungsschritt-Kärtchen', begonnen: 'begonnen', offen: 'noch nicht begonnen',
 };
-const zustandLegende = () => h('ul', { class: 'zlegende', 'aria-label': 'Zeichenerklärung' },
-  Object.entries(ZUSTAND).map(([id, [titel, zeichen]]) => h('li', {}, h('i', { class: `zelle ${id}` }, zeichen), titel)));
+const zustandLegende = (mitAbstecher = false) => h('ul', { class: 'zlegende', 'aria-label': 'Zeichenerklärung' },
+  Object.entries(ZUSTAND).map(([id, [titel, zeichen]]) => h('li', {}, h('i', { class: `zelle ${id}` }, zeichen), titel)),
+  // Version 0.119 (B13): Das Zeichen für Abstecher steht auch in der Zeichenerklärung, nicht nur im Hinweis.
+  mitAbstecher && h('li', { 'data-legende': 'abstecher' }, h('i', { class: 'zelle abstecher' }, '↷'), 'Abstecher (über dem Zielniveau, freiwillig)'));
 const gehe = (ls) => { z.ls = ls; male(); window.scrollTo?.(0, 0); };
 const lernziel = (id) => A.lernzieleMitAufgaben(z.pool, z.index).find((l) => l.id === id);
 const kurzname = (l) => `${l.milestone} ${l.id.split('-').pop()}`;
@@ -1698,7 +1723,7 @@ function lernstand() {
 function ausdruckLeiste() {
   const mitStand = alleCodes().filter((c) => z.staende.some((x) => x.code === c));
   return h('div', { class: 'reihe ausdrucken', role: 'group', 'aria-label': 'Ausdrucken' }, h('span', { class: 'klein' }, 'Ausdrucken:'),
-    h('button', { class: 'schlicht', id: 'pdf', title: 'A4 quer, je Kapitel eine Seite', onclick: () => drucke(klassenbericht()) }, 'Klassenbericht'),
+    h('button', { class: 'schlicht', id: 'pdf', title: 'A4 quer, je Kapitel eine Tabelle. Kapitel mit vielen Lernzielen oder Kindern können über zwei Seiten gehen.', onclick: () => drucke(klassenbericht()) }, 'Klassenbericht'),
     h('button', { class: 'schlicht', id: 'alle-elternberichte', disabled: !mitStand.length, title: 'Je Kind ein Blatt: Vorderseite der Bericht, Rückseite leer. Ohne die interne Notiz.', onclick: () => drucke(...alleElternberichte(mitStand)) }, `Elternberichte (${mitStand.length}), je Kind ein Blatt`),
     h('button', { class: 'schlicht', id: 'excel', title: 'Rohdaten als Excel-Datei', onclick: exportiereExcel }, 'Excel'));
 }
@@ -1789,7 +1814,7 @@ function lernstandKlasse(kap) {
         h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'),
           h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Heatmap zeigt' }, [['lernziele', 'nach Lernzielen'], ['fehler', 'nach typischen Fehlern']].map(([id, text]) =>
             h('button', { 'data-sicht': id, 'aria-pressed': String(sicht === id), onclick: () => { z.lsSicht = id; male(); } }, text))),
-          h('span', { class: 'rechts' }, sicht === 'lernziele' ? zustandLegende() : fehlerLegende())),
+          h('span', { class: 'rechts' }, sicht === 'lernziele' ? zustandLegende(true) : fehlerLegende())),
         filter.leiste,
         sicht === 'lernziele'
           ? [erklaerung('Eine Zeile je Kind, eine Spalte je Lernziel. Ein Klick auf den Namen öffnet das Kind, auf das Lernziel die Einzelheiten.'), heatmap(matrix, lernziele, true)]
@@ -1870,7 +1895,7 @@ function heftUndSicherheitKlasse(staende) {
     heft.length > 0 && h('div', {}, h('h3', {}, 'Heftcheck'),
       h('p', {}, `${richtig} von ${summe} Heftchecks richtig (${prozent(richtig / summe)}).`),
       auffaellig.length > 0 && h('p', { class: 'klein' }, `Weniger als 70 % richtig: ${auffaellig.map((x) => `${name(x.code)} (${x.richtig} von ${x.gesamt})`).join(', ')}. Ein Blick ins Heft lohnt sich.`)),
-    p.gesamt > 0 && h('div', {}, h('h3', {}, 'Sicherheitsangabe (Probe)'),
+    p.gesamt > 0 && h('div', {}, h('h3', {}, 'Sicherheitsangabe'),
       h('table', { class: 'tabelle vierfeld' },
         h('thead', {}, h('tr', {}, h('th', {}, ''), h('th', {}, 'im 1. Versuch richtig'), h('th', {}, 'nicht im 1. Versuch'))),
         h('tbody', {},
@@ -1917,7 +1942,7 @@ function heatmap(matrix, lernziele, klickbar) {
 function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
   const ids = lernziele.map((l) => l.id);
   const hilfe = new Map(), ueber = new Map(), unter = new Map();
-  const mehr = new Map(A.kannMehr(staende, z.pool, z.index, kl().einst.zielniveaus, jetzt()).map((x) => [x.code, `${x.gruende.join('; ')} (Zielniveau ${x.zielniveau}, möglich wäre ${x.naechstes})`]));
+  const mehr = new Map(A.kannMehr(staende, z.pool, z.index, kl().einst.zielniveaus, jetzt(), ids).map((x) => [x.code, `${x.gruende.join('; ')} (Zielniveau ${x.zielniveau}, möglich wäre ${x.naechstes})`]));
   for (const { code, stand } of staende) {
     const viel = A.vielHilfe(stand, ids);
     if (viel.length) hilfe.set(code, viel.map((x) => `${kurzname(lernziel(x.lernziel))} (${x.mitHilfe} von ${x.letzte})`).join(', '));
@@ -1929,7 +1954,7 @@ function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
     hilfe: { titel: 'Braucht viel Hilfe', treffer: hilfe, erklaerung: 'Beispiel oder Lösungsschritt in mindestens der Hälfte der letzten 10 Aufgaben eines Lernziels (ab 4 Aufgaben). Der Tipp zählt nicht.' },
     ueber: { titel: 'Überschätzt sich', treffer: ueber, erklaerung: 'Mindestens 3-mal „sicher falsch“ in den letzten 20 Aufgaben, oder am Meilenstein eher zu hoch gewählt.' },
     unter: { titel: 'Unterschätzt sich', treffer: unter, erklaerung: 'Mindestens die Hälfte von mindestens 6 „unsicher“-Antworten im ersten Versuch richtig, oder am Meilenstein eher zu niedrig gewählt.' },
-    mehr: { titel: 'Kann mehr', treffer: mehr, erklaerung: 'Dreimal in Folge am Meilenstein unterschätzt, oder die letzten zwei Meilensteine auf dem Zielniveau mit mindestens 80 % im ersten Versuch gemeistert (je mindestens 6 Bearbeitungen). Wer vermutlich rät oder gerade an einem Lernziel wackelt, steht hier nicht.' },
+    mehr: { titel: 'Kann mehr', treffer: mehr, erklaerung: 'Dreimal in Folge am Meilenstein unterschätzt, oder die letzten zwei Meilensteine der gezeigten Kapitel auf dem Zielniveau mit mindestens 80 % im ersten Versuch gemeistert (je mindestens 6 Bearbeitungen). Wer vermutlich rät oder gerade an einem Lernziel wackelt, steht hier nicht.' },
   };
   if (!filter[z.lsFilter]) z.lsFilter = null;
   const aktiv = z.lsFilter ? filter[z.lsFilter] : null;
@@ -2055,7 +2080,7 @@ function lernstandLernziel(id) {
       kennzahl(prozent(st.quote), 'Lösungsquote', `im ersten Versuch · am Ende richtig ${prozent(st.amEnde)} · ${st.bearbeitet} Bearbeitungen`),
       kennzahl(st.zeitMedian == null ? '–' : `${st.zeitMedian} s`, 'Zeit pro Aufgabe', 'Median'),
       kennzahl(prozent(st.hilfenAnteil), 'mit Hilfekärtchen')),
-    h('section', { class: 'karte' }, h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'), h('span', { class: 'rechts' }, zustandLegende())),
+    h('section', { class: 'karte' }, h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'), h('span', { class: 'rechts' }, zustandLegende(true))),
       h('div', { class: 'vierspaltig' }, Object.entries(gruppen).map(([s, liste]) => h('div', { class: `gruppenliste ${s}` },
         h('h3', {}, h('i', { class: `zelle ${s}` }, ZUSTAND[s][1]), `${ZUSTAND[s][0]} (${liste.length})`),
         liste.length ? h('ul', {}, liste.map((c) => h('li', {}, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code: c }) }, name(c))))) : h('p', { class: 'klein' }, 'niemand'))))),
@@ -2430,14 +2455,14 @@ function pruefungen() {
       einstellung('voraus-karte', 'Vorausarbeiten', 'Wer mit dem Aktuellen Kapitel fertig ist, darf ein Kapitel weiter.',
         'Wer alle Pflicht-Meilensteine geschafft hat, sieht „Kapitel geschafft“ und bekommt keine alten Aufgaben mehr. Mit dieser Einstellung öffnet sich für diese Kinder das nächste Tor, höchstens ein Kapitel voraus, mit dem Einstiegscheck. Im Sitzplan steht dann „fertig“ oder „voraus“.',
         haken('vorausarbeiten', e.vorausarbeiten !== false, (x, an) => { x.vorausarbeiten = an; })),
-      einstellung('sicherheitsangabe-karte', 'Sicherheitsangabe (Probe)', 'Beim ersten Versuch sagen die Kinder, ob sie sicher sind.',
+      einstellung('sicherheitsangabe-karte', 'Sicherheitsangabe', 'Beim ersten Versuch sagen die Kinder, ob sie sicher sind.',
         'Ist eine sichere Antwort falsch, kommt sofort ein deutlicher Hinweis. Münzen ändern sich nicht. Die Auswertung „Heftcheck und Sicherheitsangabe“ schaltest du unter Auswerten über „Ansicht anpassen“ ein.',
         haken('sicherheitsangabe', Boolean(e.sicherheitsangabe), (x, an) => { x.sicherheitsangabe = an; }))),
     einstiegKarte());
 }
 // Ohne Schulverzeichnis gibt es keinen Administrator: Backup und Protokoll bleiben dann bei der Lehrkraft.
 const sicherungAbschnitt = () => h('div', {}, sicherung(), protokollKarte());
-const VERWALTEN = [['schueler', 'Schüler und Codes', schuelerAbschnitt], ['kapitel', 'Kapitel und Tore', kapitelUndTore], ['spielregeln', 'Spielregeln', spielregeln], ['pruefungen', 'Prüfungen', pruefungen], ['sicherung', 'Backup und Protokoll', sicherungAbschnitt]];
+const VERWALTEN = [['schueler', 'Schüler und Codes', schuelerAbschnitt], ['kapitel', 'Kapitel und Tore', kapitelUndTore], ['spielregeln', 'Spielregeln', spielregeln], ['pruefungen', 'Kapitelstart und Vorausarbeiten', pruefungen], ['sicherung', 'Backup und Protokoll', sicherungAbschnitt]];
 function bereichVerwalten() {
   const seiten = VERWALTEN.filter(([id]) => id !== 'sicherung' || !z.schule);
   const aktiv = seiten.find(([id]) => id === z.abschnitt) ?? seiten[0];

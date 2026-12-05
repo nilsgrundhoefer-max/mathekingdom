@@ -779,3 +779,7 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .probe-tabelle td.zahl { text-align: right; font-variant-numeric: tabular-nums; }
 #mathekingdom-lehrer .probe-matrix { margin-top: 10px; }
 #mathekingdom-lehrer .probe-matrix summary { cursor: pointer; font-weight: 600; }
+/* Version 0.119 (Lehrer-Audit 0.116, B18): Stundentabelle in eigener Rollbox mit fester Kopfzeile. */
+#mathekingdom-lehrer .stundentabelle-rahmen { max-height: max(14em, calc(100vh - 380px)); overflow-y: auto; }
+#mathekingdom-lehrer .stundentabelle-rahmen thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+#mk-druck .stundentabelle-rahmen { max-height: none; }

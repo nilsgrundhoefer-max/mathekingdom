@@ -161,11 +161,14 @@ function ereignis(bot, ctx, t) {
   bot.naechster = t + sek(dauerVon(bot, p, lauf));
 }
 
+// Version 0.119 (Lehrer-Audit 0.116, B22): Simulierte Schüler brauchen doppelt so lange je Aufgabe wie bis 0.118. Vorher
+// war eine Klasse nach sechs Stunden mit einem Kapitel fertig; echte Klassen brauchen dafür einige Wochen.
+export const ARBEITSZEIT_FAKTOR = 2;
 function dauerVon(bot, p, lauf) {
   const z = bot.zufall;
   if (lauf.raet) return zwischen(z, [2, 3]);
   if (lauf.haengt) return zwischen(z, [5.5, 8]) * 60;
-  return zwischen(z, p.tempo) * (lauf.versuch > 1 ? 0.6 : 1);
+  return zwischen(z, p.tempo) * ARBEITSZEIT_FAKTOR * (lauf.versuch > 1 ? 0.6 : 1);
 }
 
 // Was als Nächstes dran ist, in der Reihenfolge des Schüler-Dashboards: Sonderauftrag, Rückblick, Einstiegscheck, Meilenstein.
@@ -305,8 +308,27 @@ export function stundenDesVorlaufs(wochen, jetzt) {
   }
   return stunden;
 }
-export function vorlauf(bots, ctx, wochen, jetzt) {
-  const stunden = stundenDesVorlaufs(wochen, jetzt);
+// Version 0.119 (B22): Mit `frueher` (Kapitel-ids vor dem Aktuellen Kapitel) arbeitet die Klasse vor den `wochen` Wochen
+// je STUNDEN_JE_KAPITEL Stunden in jedem früheren Kapitel, mit Toren nur bis zu diesem Kapitel. So kommt eine Testklasse
+// mitten im Schuljahr an: frühere Kapitel weitgehend fertig, das Aktuelle Kapitel begonnen.
+export const STUNDEN_JE_KAPITEL = 9;
+export function vorlauf(bots, ctx, wochen, jetzt, frueher = []) {
+  const vorher = frueher.length * STUNDEN_JE_KAPITEL;
+  const alle = stundenDesVorlaufs(wochen + Math.ceil(vorher / 3) + 1, jetzt);
+  const jetztStunden = stundenDesVorlaufs(wochen, jetzt);
+  const davor = vorher ? alle.slice(0, alle.length - jetztStunden.length).slice(-vorher) : [];
+  const tore = ctx.klassendatei.tore ?? [];
+  const phasen = [
+    ...frueher.map((kap, i) => ({ stunden: davor.slice(i * STUNDEN_JE_KAPITEL, (i + 1) * STUNDEN_JE_KAPITEL), klassendatei: { ...ctx.klassendatei, aktuellesKapitel: kap, tore: tore.slice(0, Math.max(1, tore.indexOf(kap) + 1)) } })),
+    { stunden: jetztStunden, klassendatei: ctx.klassendatei },
+  ];
+  for (const phase of phasen) vorlaufStunden(bots, { ...ctx, klassendatei: phase.klassendatei }, phase.stunden);
+  for (const b of bots) { b.fertig = false; b.ende = null; b.lauf = null; b.stand.aktiv = null; }
+  return phasen.reduce((n, x) => n + x.stunden.length, 0);
+}
+// Wie viele Wochen vor heute der Vorlauf beginnt (für das Anlegedatum der Speicherstände).
+export const vorlaufWochen = (wochen, frueher = []) => wochen + (frueher.length ? Math.ceil((frueher.length * STUNDEN_JE_KAPITEL) / 3) + 1 : 0);
+function vorlaufStunden(bots, ctx, stunden) {
   for (const beginn of stunden) {
     for (const b of bots) {
       if (b.zufall() < 0.05) continue;
@@ -316,6 +338,4 @@ export function vorlauf(bots, ctx, wochen, jetzt) {
       schritt(b, { ...ctx, tempo: 1, vorlauf: true }, b.ende + 1);
     }
   }
-  for (const b of bots) { b.fertig = false; b.ende = null; b.lauf = null; b.stand.aktiv = null; }
-  return stunden.length;
 }

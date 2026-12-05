@@ -1649,7 +1649,7 @@ async function weiter(seite, wahl = '#weiter') {
   await lehrer.click('[data-tab=verwalten]');
   await lehrer.waitForSelector('#codes');
   // Backup und Protokoll gibt es mit Schulverzeichnis nur im Administrator-Dashboard.
-  assert.deepEqual(await lehrer.$$eval('.abschnitte button', (b) => b.map((x) => x.textContent)), ['Schüler und Codes', 'Kapitel und Tore', 'Spielregeln', 'Prüfungen']);
+  assert.deepEqual(await lehrer.$$eval('.abschnitte button', (b) => b.map((x) => x.textContent)), ['Schüler und Codes', 'Kapitel und Tore', 'Spielregeln', 'Kapitelstart und Vorausarbeiten']);
   assert.equal(await lehrer.locator('#backup, #protokoll, #klassenwahl').count(), 0);
   // Nur eine eigene Klasse: Statt der Auswahl steht ihr Name oben.
   assert.match(await lehrer.innerText('#klassenknopf'), /^Klasse 5a/);
@@ -2140,12 +2140,16 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.selectOption('#test-lehrkraft', 'NG');
   await admin.fill('#test-anzahl', '8'); await admin.dispatchEvent('#test-anzahl', 'change');
   await admin.selectOption('#test-vorlauf', '1');
+  // Version 0.119 (B22): Aktuelles Kapitel beim Anlegen, Tore nur bis dahin, Vorlauf über die Kapitel davor.
+  await admin.fill('#test-kapitel', '3'); await admin.dispatchEvent('#test-kapitel', 'change');
   await admin.click('#test-anlegen');
   await admin.waitForFunction(() => /Testklasse 5t angelegt: 8 simulierte Schüler/.test(document.getElementById('hinweis')?.textContent ?? ''), null, { timeout: 30000 });
   assert.equal(JSON.parse(JSON.parse(await lies(admin, 'S/Mathekingdom/schulverzeichnis.json')).inhalt).klassen[jahr]['5t'].test, true);
   const testDaten = JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5t/klasse.json`));
   assert.equal(Object.keys(testDaten.test.profile).length, 8);
   assert.equal(testDaten.test.probe.length, 3);
+  assert.equal(testDaten.einst.aktuellesKapitel, '5.3');
+  assert.deepEqual(testDaten.einst.tore, ['5.1', '5.2', '5.3']);
   assert.match(testDaten.notizen[Object.keys(testDaten.test.profile)[3]], /Profil: rät/);
   const ersterBot = Object.keys(testDaten.test.profile)[0];
   assert.ok(JSON.parse(await lies(admin, `S/Mathekingdom/${jahr}/5t/${ersterBot}.json`)).versuche.length > 10, 'Vorlauf');
@@ -2164,6 +2168,8 @@ async function weiter(seite, wahl = '#weiter') {
   await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForFunction(() => /Ayla/.test(document.querySelector('main')?.textContent ?? '') && /arbeitet|im Flow|beobachten|an dieser Aufgabe|kommt nicht weiter/.test(document.querySelector('main')?.textContent ?? ''), null, { timeout: 30000 });
   await foto(lehrer, 'lehrer-testklasse');
+  // Probe-Codes ohne Anmeldung stehen nicht im Sitzplan (B22).
+  assert.doesNotMatch(await lehrer.innerText('.sitzplan'), /Probe \d/);
   // Testklassen zählen nicht in der Nutzungsstatistik.
   await admin.click('[data-tab="betrieb"]');
   await admin.waitForSelector('#nutzung');

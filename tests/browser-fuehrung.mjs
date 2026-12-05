@@ -264,7 +264,7 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   await lehrer.waitForSelector('[data-kapitelmarke]', { timeout: 20000 });
   const marke = async (code) => ((await lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).count()) ? lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).innerText() : null);
   assert.deepEqual([await marke(lea), await marke(tim), await marke(mia)], ['voraus', 'fertig', null]);
-  assert.match(await lehrer.innerText('#zaehler-fertig'), /2 mit dem Kapitel fertig/);
+  assert.match(await lehrer.innerText('#zaehler-fertig'), /★\s*2 fertig/);
   assert.match(await lehrer.innerText('#impuls-kapitel-fertig'), /Kapitel fertig: 2 Kinder sind mit Kapitel 1 fertig \(.*\)\. Sie dürfen in Kapitel 2 vorausarbeiten\./);
   if (bilder) await lehrer.screenshot({ path: `${bilder}/09-lehrkraft-jetzt.png`, fullPage: true });
   // Die Einstellung steht unter Verwalten › Prüfungen und landet in der Klassendatei.
