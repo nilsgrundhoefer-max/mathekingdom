@@ -11,6 +11,7 @@ const NACHBARN = [['m³', 'dm³', 'm³-dm³'], ['dm³', 'cm³', 'dm³-cm³'], ['
 const NAME = { 'mm³': 'Kubikmillimeter', 'cm³': 'Kubikzentimeter', 'dm³': 'Kubikdezimeter', 'm³': 'Kubikmeter', l: 'Liter', ml: 'Milliliter', hl: 'Hektoliter' };
 // Wert in mm³ aus Maßzahl (auch Tausendstel als ganze Zahl mit teiler) und Einheit.
 const V = (n, e, teiler = 1) => (n * faktor(e)) / teiler;
+// Version 0.112 (ADR 0096, Audit 8–10 S005): Die Antwort „falsche Richtung“ nennt keine Zahl mehr; T schrieb Bruchteile der Grundeinheit als „1,0.8 mm³“.
 const hGross = (g, k) => H('F', `1 ${g} sind 1000 ${k}.`, `2 ${g} = 2000 ${k}`, `Rechne mal 1000: Hänge drei Nullen an.`);
 const hKlein = (g, k) => H('F', `1000 ${k} sind 1 ${g}.`, `3000 ${k} = 3 ${g}`, 'Rechne durch 1000: Streiche drei Nullen.');
 const hG = (g, k) => H('G', `Die Umrechnungszahl ist 1000: 1 ${g} = 1000 ${k}.`, `2 ${g} 500 ${k} = 2000 ${k} + 500 ${k} = 2500 ${k}`, `Wandle zuerst die ${g} um. Addiere dann den Rest.`);
@@ -77,7 +78,7 @@ export function einheiten6() {
       return wandle('E', w, k, g, [g, k, g.replace('³', '²'), k.replace('³', '²')], [[w * 10, 'umrechnungszahl'], [w * 100, 'umrechnungszahl'], [w * 1000, 'umrechnungsrichtung']], 'Teile durch die Umrechnungszahl. Achte auf die Nullen nach dem Komma.'); },
     () => { const [g, k] = wahl(NACHBARN), z = wahl([35, 24, 18, 75, 62]), kn = kind(), l = T(V(z, g, 10), g);
       return auswahl(Z(`${kn} wandelt um: ${l} = ${z * 10} ${k}.`, 'Kreuze die Erklärung für den Fehler an.'),
-        [opt(`Die Umrechnungszahl ist 1000 und nicht 100. Richtig ist ${l} = ${z * 100} ${k}.`, true), opt(`Die Umrechnungszahl ist 10. Richtig ist ${l} = ${z} ${k}.`, false, 'umrechnungszahl'), opt(`Es wurde in die falsche Richtung gerechnet. Richtig ist ${l} = ${T(V(z, g, 10) / 1000, k)}.`, false, 'umrechnungsrichtung'), opt('Das Ergebnis stimmt, nur die Einheit ist falsch.', false)],
+        [opt(`Die Umrechnungszahl ist 1000 und nicht 100. Richtig ist ${l} = ${z * 100} ${k}.`, true), opt(`Die Umrechnungszahl ist 10. Richtig ist ${l} = ${z} ${k}.`, false, 'umrechnungszahl'), opt(`Es wurde in die falsche Richtung gerechnet. Man muss durch 1000 teilen.`, false, 'umrechnungsrichtung'), opt('Das Ergebnis stimmt, nur die Einheit ist falsch.', false)],
         H('E', 'Überlege, wie viele kleine Würfel in den nächstgrößeren Würfel passen.'), { nachweis: [`${l} = ${z * 100} ${k}`, FREI('Fehler beim Umwandeln erklären')] }); },
     () => { const werte = mische([[2500, 'mm³', 1], [3, 'cm³', 1], [4, 'dm³', 1000], [35, 'cm³', 10], [1, 'dm³', 100], [9000, 'mm³', 1], [12, 'cm³', 1], [5, 'dm³', 1000]]).slice(0, 5).map(([n, e, t]) => [V(n, e, t), e]).sort((x, y) => x[0] - y[0]);
       if (new Set(werte.map((x) => x[0])).size !== 5 || new Set(werte.map((x) => x[1])).size !== 3) return null;

@@ -163,7 +163,7 @@ Die Regeln für das Rechnen mit Potenzen (Klasse 10 Kapitel 2): Bei **gleicher B
 _Avoid_: Potenzregeln für Summen, Hochzahlregeln
 
 **Potenz-Eingabe**:
-Die Term-Eingabe für Potenzen ab Niveaustufe M in Klasse 10 Kapitel 2, mit der Taste xʸ für beliebige ganze Exponenten und Brüche als Exponenten. Ein Term ist **fertig**, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben. „Schreibe ohne negativen Exponenten“ ist eine eigene Aufgabenart mit Bruch. F und G tragen nur den Exponenten in eine Lücke ein.
+Die Term-Eingabe für Potenzen ab Niveaustufe M in Klasse 10 Kapitel 2, mit der Taste xʸ für beliebige ganze Exponenten und Brüche als Exponenten. Den Bruchstrich gibt die Taste „/“; ein „:“ im Exponenten gilt ebenfalls als Bruchstrich (ADR 0096). Ein Term ist **fertig**, wenn jede Basis einmal vorkommt; ein negativer Exponent darf stehen bleiben. „Schreibe ohne negativen Exponenten“ ist eine eigene Aufgabenart mit Bruch. F und G tragen nur den Exponenten in eine Lücke ein.
 _Avoid_: Hochzahl-Taste, Caret-Eingabe
 
 **Kegel, Mantellinie, Achsenschnitt**:
@@ -393,7 +393,7 @@ Die Einstellung je Klasse „Wer fertig ist, darf ein Kapitel vorausarbeiten“,
 _Avoid_: Vorarbeiten, Überspringen, Zusatzkapitel (das ist ein einzeln geöffnetes Tor)
 
 **Tagessperre**:
-Die Regel, dass eine am selben Tag gelöste Aufgabe an diesem Tag nicht wiederkommt, auch nicht aus dem Einstiegscheck. Sie gilt beim Üben am Meilenstein und bei der „ähnlichen Aufgabe“ nach einem Fehler; eine falsch gelöste Aufgabe kommt frühestens nach zwei anderen wieder. Sind alle Aufgaben eines Lernziels heute gelöst, ist es für heute fertig und die Aufgabenführung geht weiter. Wählt der Schüler es trotzdem selbst, steht über der Aufgabe „Hier hast du heute alles gelöst. Morgen zählt es wieder.“; er bekommt 1 Münze und keinen neuen Heftcode. Rückblick, Seitenblick, Brücke und Sonderauftrag sind nicht betroffen.
+Die Regel, dass eine am selben Tag gelöste Aufgabe an diesem Tag nicht wiederkommt, auch nicht aus dem Einstiegscheck. Sie gilt beim Üben am Meilenstein und bei der „ähnlichen Aufgabe“ nach einem Fehler; eine falsch gelöste Aufgabe kommt frühestens nach zwei anderen wieder. Sind alle Aufgaben eines Lernziels heute gelöst, ist es für heute fertig und die Aufgabenführung geht weiter. Wählt der Schüler es trotzdem selbst, steht über der Aufgabe „Hier hast du heute alles gelöst. Morgen zählt es wieder.“; er bekommt 1 Münze und keinen neuen Heftcode. Rückblick, Seitenblick und Sonderauftrag sind nicht betroffen. In der Brücke gilt sie, solange das Lernziel eine andere Aufgabe gleichen Niveaus hat (ADR 0096).
 _Avoid_: Aufgabensperre (das ist das Sperren einer fehlerhaften Aufgabe), Tageslimit
 
 **Unter dem Ziel geschafft**:
@@ -793,7 +793,7 @@ Ein freiwilliges Päckchen aus drei bis fünf gemischten Aufgaben zu Lernzielen,
 _Avoid_: Wiederholung (allein), Auffrischen, Review
 
 **Einstiegscheck**:
-Sechs bis acht Aufgaben über alle Meilensteine eines Kapitels, angeboten auf der Regionskarte, solange im Kapitel noch keine Aufgabe bearbeitet ist. Je Aufgabe ein Versuch, ohne Hilfekärtchen. Sein Ergebnis stellt die Kronenwahl vor; er bringt keine Siegel und zählt für kein Lernziel. Freiwillig, außer die Lehrkraft macht ihn für ein Kapitel zur Pflicht.
+Sechs bis acht Aufgaben über alle Meilensteine eines Kapitels, angeboten auf der Regionskarte, solange im Kapitel noch keine Aufgabe bearbeitet ist. Je Aufgabe ein Versuch, ohne Hilfekärtchen. Sein Ergebnis stellt die Kronenwahl vor, höchstens bis zum Zielniveau der Lehrkraft; ein höheres Niveau steht nur als freiwilliges Angebot daneben (ADR 0096); er bringt keine Siegel und zählt für kein Lernziel. Freiwillig, außer die Lehrkraft macht ihn für ein Kapitel zur Pflicht.
 _Avoid_: Eingangstest, Vortest, Diagnosetest
 
 **Voraussetzung**:
@@ -1146,7 +1146,7 @@ Die Art des Denkens, die eine Aufgabe verlangt: I wiedergeben, II Zusammenhänge
 _Avoid_: Schwierigkeit
 
 **Etappe**:
-Das Aktuelle Kapitel mit dem nächsten Meilenstein, den die Aufgabenführung vorschlägt. Auf der Startseite leuchtet sein Tor, auf seiner Regionskarte der nächste Meilenstein; einen eigenen Knopf „Weitermachen“ gibt es nicht. Ist das Aktuelle Kapitel gemeistert oder keines gesetzt, leuchtet das Kapitel, das die Aufgabenführung wählt; ist alles gemeistert, leuchtet nichts. Gesperrte Meilensteine zählen nicht mit.
+Das Aktuelle Kapitel mit dem nächsten Meilenstein, den die Aufgabenführung vorschlägt. Auf der Startseite leuchtet sein Tor, auf seiner Regionskarte der nächste Meilenstein; einen eigenen Knopf „Weitermachen“ gibt es nicht. Ist das Aktuelle Kapitel gemeistert oder keines gesetzt, leuchtet das Kapitel, das die Aufgabenführung wählt; ist alles gemeistert, leuchtet nichts. Gesperrte Meilensteine zählen nicht mit. Das Aktuelle Kapitel geht immer vor; offene Meilensteine früherer Kapitel sind nur ein Angebot zum Wiederholen. Solange es etwas zu tun gibt, leuchtet immer ein Tor (ADR 0096).
 _Avoid_: Wochenmission, Wochenziel
 
 **Wegstück**:

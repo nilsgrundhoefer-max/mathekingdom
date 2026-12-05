@@ -60,7 +60,7 @@ export function zylinder9() {
       return zl(Z(`Ein Zylinder hat den Radius r = ${r} cm und die Körperhöhe h_K = ${h} cm.`, 'Berechne den Oberflächeninhalt.', MIT314), L1(q4(p3(2 * r * r + 2 * r * h))),
         [[q4(p3(r * r + 2 * r * h)), EG], [q4(p3(2 * r * h)), SS], [q4(p3(8 * r * r + 4 * r * h)), RD]], hO1G, { einheit: 'cm²', bild: zylBild(r, h), nachweis: [ZYL('O', { r, h })] }); },
     () => { const r = wahl([2, 3, 5, 10]), h = wahl([4, 5, 6]), kk = kind(), G = q4(p3(r * r)), M = q4(p3(2 * r * h));
-      return urteil(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${h} cm.`, `${kk} rechnet: O = G + M = ${n2t(G)} cm² + ${n2t(M)} cm² = ${n2t(q4(G + M))} cm²`, 'Beurteile die Rechnung.'),
+      return urteil(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${n2t(h)} cm.`, `${kk} rechnet: O = G + M = ${n2t(G)} cm² + ${n2t(M)} cm² = ${n2t(q4(G + M))} cm²`, 'Beurteile die Rechnung.'),
         q4(G + M), q4(2 * G + M), EG, [[q4(M), SS]], hO1G, { term: `2 · 3,14 · ${r}² + 2 · 3,14 · ${r} · ${h}` }, 'cm²'); },
     () => { const [r, h] = wahl([[2, 10], [4, 5], [5, 4], [10, 2]]), [r2, h2] = [h, r];
       return aw(Z(`Dose A hat r = ${r} cm und h_K = ${h} cm.`, `Dose B hat r = ${r2} cm und h_K = ${h2} cm.`, 'Vergleiche die Mäntel.'),
@@ -229,14 +229,14 @@ export function zylinder9() {
       return zl(Z('Im Bild steht der Durchmesser.', 'Berechne das Volumen.', MIT314), L1(q4(p3((d * d) / 4) * h)), [[q4(p3(d * d) * h), RD], [q4(p3(d) * h), RQ]], hV1G,
         { einheit: 'cm³', bild: zylBild(d / 2, h, 'cm', { zeige: 'dh' }), nachweis: [ZYL('V', { d, h })] }); },
     () => { const r = wahl([2, 3, 4, 6, 10]), h = wahl([1.5, 2.5, 4]), G = q4(p3(r * r));
-      return luecken(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${h} cm.`, 'Berechne das Volumen.', MIT314, 'G = {{G}} cm²', 'V = {{V}} cm³'), { G: lk(L1(G), [[p3(2 * r), RQ]]), V: lk(L1(q4(G * h)), [[q4(p3(2 * r) * h), RQ]]) }, hV1G,
+      return luecken(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${n2t(h)} cm.`, 'Berechne das Volumen.', MIT314, 'G = {{G}} cm²', 'V = {{V}} cm³'), { G: lk(L1(G), [[p3(2 * r), RQ]]), V: lk(L1(q4(G * h)), [[q4(p3(2 * r) * h), RQ]]) }, hV1G,
         { bild: zylBild(r, h), nachweis: [RG(`3,14 · ${n2t(r)} · ${n2t(r)} = {{G}}`, `{{G}} · ${n2t(h)} = {{V}}`), ZYL('V', { r, h }, 'V')] }); },
     () => { const p = mische([['r = 1 cm, h_K = 10 cm', 31.4], ['r = 2 cm, h_K = 5 cm', 62.8], ['r = 10 cm, h_K = 1 cm', 314], ['d = 2 cm, h_K = 5 cm', 15.7], ['r = 5 cm, h_K = 2 cm', 157]]).slice(0, 4);
       return zuordnen(Z('Ordne jedem Zylinder sein Volumen zu.', MIT314), p.map(([l, v]) => [l, `V = ${n2t(v)} cm³`]), hV1G, { nachweis: [PAARE] }); },
     () => { const r = wahl([1, 2, 3, 5]), h = wahl([2, 4, 5, 6]);
-      return zl(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${h} cm.`, 'Berechne das Volumen.', MIT314), L1(q4(p3(r * r * h))), [[q4(p3(2 * r * h)), RQ], [q4(p3(4 * r * r * h)), RD]], hV1G, { einheit: 'cm³', bild: zylBild(r, h), nachweis: [ZYL('V', { r, h })] }); },
+      return zl(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${n2t(h)} cm.`, 'Berechne das Volumen.', MIT314), L1(q4(p3(r * r * h))), [[q4(p3(2 * r * h)), RQ], [q4(p3(4 * r * r * h)), RD]], hV1G, { einheit: 'cm³', bild: zylBild(r, h), nachweis: [ZYL('V', { r, h })] }); },
     () => { const r = wahl([2, 3, 5]), h = wahl([4, 6, 10]), kk = kind();
-      return urteil(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${h} cm.`, `${kk} rechnet: V = 2 · 3,14 · ${r} cm · ${h} cm = ${n2t(q4(p3(2 * r * h)))} cm³`, 'Beurteile die Rechnung.'),
+      return urteil(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${n2t(h)} cm.`, `${kk} rechnet: V = 2 · 3,14 · ${r} cm · ${h} cm = ${n2t(q4(p3(2 * r * h)))} cm³`, 'Beurteile die Rechnung.'),
         q4(p3(2 * r * h)), q4(p3(r * r * h)), RQ, [[q4(p3(4 * r * r * h)), RD]], hV1G, { term: `3,14 · ${r}² · ${h}` }, 'cm³'); },
     () => { const k = wahl([2, 3]), wort = k === 2 ? 'doppelt' : 'dreimal';
       return aw(Z(`Zylinder B hat einen ${wort} so großen Radius wie Zylinder A.`, 'Beide sind gleich hoch.', 'Vergleiche die Volumen.'),
@@ -253,7 +253,7 @@ export function zylinder9() {
       return zp(Z(`Ein Wasserrohr hat innen den Durchmesser ${n2t(d)} cm und ist ${l} m lang.`, 'Wie viel Wasser ist darin in Kubikzentimetern?', RUNDE), (p) => zV(p, d / 2, l * 100), [[(p) => zV(p, d / 2, l), EV], [(p) => zV(p, d, l * 100), RD]], hV1M,
         { einheit: 'cm³', nachweis: [ZYL('V', { d, h: l * 100 })] }); },
     () => { const r = zz(15, 50) / 10, h = zz(5, 20);
-      return lueckenP(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${h} cm.`, 'Berechne Grundfläche und Volumen.', ENDE, 'G ≈ {{G}} cm²', 'V ≈ {{V}} cm³'), { G: LP((p) => zG(p, r), [[(p) => zU(p, r), RQ]]), V: LP((p) => zV(p, r, h), [[(p) => zM(p, r, h), RQ]]) }, hV1M,
+      return lueckenP(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${n2t(h)} cm.`, 'Berechne Grundfläche und Volumen.', ENDE, 'G ≈ {{G}} cm²', 'V ≈ {{V}} cm³'), { G: LP((p) => zG(p, r), [[(p) => zU(p, r), RQ]]), V: LP((p) => zV(p, r, h), [[(p) => zM(p, r, h), RQ]]) }, hV1M,
         { nachweis: [ZYL('G', { r }, 'G'), ZYL('V', { r, h }, 'V')] }); },
     () => { const d = wahl([1.6, 1.8, 2, 2.4]), h = wahl([1.2, 1.5, 1.8]);
       return zp(Z(`Ein Rundballen Heu hat den Durchmesser ${n2t(d)} m und ist ${n2t(h)} m breit.`, 'Berechne sein Volumen.', RUNDE), (p) => zV(p, d / 2, h), [[(p) => zV(p, d, h), RD], [(p) => zO(p, d / 2, h), VO]], hV1M,
@@ -268,7 +268,7 @@ export function zylinder9() {
     () => { const r = zz(25, 90) / 10, h = zz(10, 60) / 10;
       return zp(Z(`Ein Zylinder hat r = ${n2t(r)} cm und h_K = ${n2t(h)} cm.`, 'Berechne das Volumen.', RUNDE), (p) => zV(p, r, h), [[(p) => zM(p, r, h), RQ], [(p) => zO(p, r, h), VO]], hV1E, { einheit: 'cm³', nachweis: [ZYL('V', { r, h })] }); },
     () => { const r = wahl([2, 3, 4, 5]), h = wahl([3, 5, 7]);
-      return wahl1(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${h} cm.`, 'Gib das Volumen genau als Vielfaches von π an.'), `${r * r * h}π cm³`, [[`${2 * r * h}π cm³`, RQ], [`${4 * r * r * h}π cm³`, RD], [`${2 * r * r + 2 * r * h}π cm³`, VO]], hV1E,
+      return wahl1(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${n2t(h)} cm.`, 'Gib das Volumen genau als Vielfaches von π an.'), `${r * r * h}π cm³`, [[`${2 * r * h}π cm³`, RQ], [`${4 * r * r * h}π cm³`, RD], [`${2 * r * r + 2 * r * h}π cm³`, VO]], hV1E,
         { nachweis: [RG(`${r}² · ${h} = ${r * r * h}`), ZYL('V', { r, h }, null, { genau: true })] }); },
     () => { const r = wahl([10, 15, 20, 25]), h = wahl([0.8, 1, 1.2, 1.5]);
       return zp(Z(`Ein Zylinder hat den Radius ${r} cm und ist ${n2t(h)} m hoch.`, 'Berechne das Volumen in Kubikdezimetern.', RUNDE), (p) => zV(p, r / 10, h * 10), [[(p) => zV(p, r, h * 100), EV], [(p) => zV(p, r / 10, h * 10) / 10, EV]], hV1E,

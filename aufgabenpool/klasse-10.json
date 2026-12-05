@@ -267899,7 +267899,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Ein Zylinder hat r = 6 cm und h_K = 2.5 cm.\nBerechne das Volumen.\nRechne mit π ≈ 3,14.\nG = {{G}} cm²\nV = {{V}} cm³",
+    "text": "Ein Zylinder hat r = 6 cm und h_K = 2,5 cm.\nBerechne das Volumen.\nRechne mit π ≈ 3,14.\nG = {{G}} cm²\nV = {{V}} cm³",
     "luecken": {
      "G": {
       "loesung": "113,04",
@@ -278871,7 +278871,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "In einem Kiste liegen 1 rote und 4 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nBestimme P(BR): erst Blau, dann Rot.\nKürze vollständig.",
+    "text": "In einer Kiste liegen 1 rote und 4 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nBestimme P(BR): erst Blau, dann Rot.\nKürze vollständig.",
     "loesung": "4⁄25",
     "typischeFehler": [
      {
@@ -279067,7 +279067,7 @@
      "argumentieren"
     ],
     "format": "auswahl",
-    "text": "In einem Kiste liegen 6 rote und 2 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nJonas rechnet: P(BB) = 2⁄8 + 2⁄8 = 4⁄8\nBeurteile die Rechnung.",
+    "text": "In einer Kiste liegen 6 rote und 2 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nJonas rechnet: P(BB) = 2⁄8 + 2⁄8 = 4⁄8\nBeurteile die Rechnung.",
     "mehrfach": false,
     "optionen": [
      {
@@ -279107,7 +279107,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "In einem Kiste liegen 7 rote und 2 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nBestimme P(BB).\nKürze vollständig.",
+    "text": "In einer Kiste liegen 7 rote und 2 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nBestimme P(BB).\nKürze vollständig.",
     "loesung": "1⁄36",
     "typischeFehler": [
      {
@@ -279180,7 +279180,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "In einem Kiste liegen 3 rote und 5 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nErgänze die leeren Äste.\n(a) = {{a}}⁄7\n(b) = {{b}}⁄7",
+    "text": "In einer Kiste liegen 3 rote und 5 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nErgänze die leeren Äste.\n(a) = {{a}}⁄7\n(b) = {{b}}⁄7",
     "luecken": {
      "a": {
       "loesung": 2,
@@ -279491,7 +279491,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Im Heft: Zeichne das Baumdiagramm mit allen Ästen.\nIn einem Schale liegen 3 rote und 5 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nKontrollwert: P(RR) = {{a}}⁄56",
+    "text": "Im Heft: Zeichne das Baumdiagramm mit allen Ästen.\nIn einer Schale liegen 3 rote und 5 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nKontrollwert: P(RR) = {{a}}⁄56",
     "luecken": {
      "a": {
       "loesung": 6,
@@ -280140,7 +280140,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "In einem Schale liegen 7 rote und 1 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nRechne die Wahrscheinlichkeit für verschiedene Farben.\nP(RB) + P(BR) = {{a}}⁄64 + {{b}}⁄64 = {{c}}⁄64",
+    "text": "In einer Schale liegen 7 rote und 1 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nRechne die Wahrscheinlichkeit für verschiedene Farben.\nP(RB) + P(BR) = {{a}}⁄64 + {{b}}⁄64 = {{c}}⁄64",
     "luecken": {
      "a": {
       "loesung": 7,
@@ -280346,7 +280346,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "In einem Schale liegen 5 rote und 1 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nWelche Rechnung gehört zu „zwei verschiedene Farben“?",
+    "text": "In einer Schale liegen 5 rote und 1 blaue Kugeln.\nZwei Kugeln werden nacheinander mit Zurücklegen gezogen.\nWelche Rechnung gehört zu „zwei verschiedene Farben“?",
     "mehrfach": false,
     "optionen": [
      {
@@ -280462,7 +280462,7 @@
      "symbolisch"
     ],
     "format": "bruch",
-    "text": "In einem Kiste liegen 2 rote und 4 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nBestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe.\nKürze vollständig.",
+    "text": "In einer Kiste liegen 2 rote und 4 blaue Kugeln.\nZwei Kugeln werden nacheinander ohne Zurücklegen gezogen.\nBestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe.\nKürze vollständig.",
     "loesung": "7⁄15",
     "typischeFehler": [
      {

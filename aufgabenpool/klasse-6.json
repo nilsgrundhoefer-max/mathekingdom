@@ -112648,7 +112648,7 @@
      "richtig": false
     },
     {
-     "text": "Es wurde in die falsche Richtung gerechnet. Richtig ist 1,8 cm³ = 1,0.8 mm³.",
+     "text": "Es wurde in die falsche Richtung gerechnet. Man muss durch 1000 teilen.",
      "richtig": false,
      "fehlvorstellung": "umrechnungsrichtung"
     }

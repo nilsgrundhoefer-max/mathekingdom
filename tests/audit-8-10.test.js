@@ -1,0 +1,64 @@
+// Automatische Prüfungen aus dem Audit aus Schülersicht der Klassen 8 bis 10 (ADR 0096).
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { lueckenLoesungstext } from '../src/schueler/luecken.js';
+import { gliedere } from '../src/schueler/zahlenbilder.js';
+import { hochzahl } from '../src/gemeinsam/meldungen.js';
+
+const lies = (n) => JSON.parse(readFileSync(new URL(`../aufgabenpool/klasse-${n}.json`, import.meta.url), 'utf8'));
+const pools = [5, 6, 7, 8, 9, 10].map(lies);
+const aufgaben = pools.flatMap((p) => p.aufgaben);
+const zeige = (liste) => `${liste.length} Funde:\n${liste.slice(0, 12).join('\n')}`;
+
+test('S007: „Die Lösung ist: …“ zeigt bei Lückentexten jede Zeile mit Lücke ganz, auch mit Geteiltzeichen', () => {
+  const funde = [];
+  const wert = (a, n) => (n.startsWith('hoch') ? hochzahl(a.luecken[n].loesung) : gliedere(a.luecken[n].loesung));
+  for (const a of aufgaben) {
+    if (a.format !== 'luecken' || a.offen || a.datensatz || !a.text) continue;
+    const loesung = lueckenLoesungstext(a);
+    if (/^[\s=:+·]|^[−-](?![\d(\p{L}{])/u.test(loesung)) funde.push(`${a.id}: beginnt mit Rechenzeichen: ${loesung}`);
+    for (const zeile of a.text.split('\n')) {
+      if (!zeile.includes('{{')) continue;
+      // Der Teil der Zeile ab dem letzten Satzende oder Doppelpunkt hinter einem Wort („Rechne: …“).
+      const rest = zeile.split(/(?<=[.?!]|[^\s:]:)\s+(?=\S)/).filter((t) => t.includes('{{'));
+      for (const r of rest) {
+        const soll = r.replace(/\{\{(\w+)\}\}/g, (_, n) => wert(a, n)).replace(/[\s.]+$/, '');
+        if (!loesung.includes(soll)) funde.push(`${a.id}: „${loesung}“ fehlt „${soll}“`);
+      }
+    }
+  }
+  assert.equal(funde.length, 0, zeige(funde));
+});
+
+test('S006: Bruch als Exponent geht mit den Bildschirmtasten, „:“ und „/“ gelten als Bruchstrich', async () => {
+  const { saeuberePotenz, pruefePotenz } = await import('../src/schueler/potenz.js');
+  // Wie im Feld: Nach jedem Tastendruck säubert die Eingabe den Text.
+  const tippe = (tasten) => tasten.reduce((v, k) => saeuberePotenz(v + k), '');
+  assert.equal(tippe(['a', '^', '(', '1', ':', '9', ')']), 'a¹⁄⁹');
+  assert.equal(tippe(['a', '^', '(', '1', '/', '9', ')']), 'a¹⁄⁹');
+  const auf = aufgaben.find((a) => a.id === '10.2.5-R1-E-02');
+  assert.equal(pruefePotenz(auf, tippe([...'a^(1:9)'])).richtig, true);
+});
+
+test('S003, S005: Dezimalzahlen stehen mit Komma, nie mit Punkt („2.5 cm“, „1,0.8 mm³“)', () => {
+  const OHNE = new Set(['bild', 'nachweis', 'id', 'lernziel', 'format', 'kompetenz', 'gitter', 'luecke', 'loesung', 'typischeFehler', 'wert']);
+  function* texte(o, pfad = '') {
+    if (typeof o === 'string') yield [pfad, o];
+    else if (Array.isArray(o)) for (const v of o) yield* texte(v, pfad);
+    else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!OHNE.has(k)) yield* texte(v, `${pfad}.${k}`);
+  }
+  const funde = [];
+  for (const a of aufgaben) for (const [pfad, s] of texte(a)) {
+    // Kennungen wie 9.7.3 sind erlaubt, Dezimalpunkte nicht.
+    const m = s.match(/(?<![\d.])\d+\.\d+(?![.\d])|\d,\d+\.\d|\d\.\d+,\d/);
+    if (m) funde.push(`${a.id}${pfad}: ${s.slice(Math.max(0, m.index - 30), m.index + 20)}`);
+  }
+  assert.equal(funde.length, 0, zeige(funde));
+});
+
+test('S004: Artikel vor Behältern passen („in einer Kiste“, nicht „in einem Kiste“)', () => {
+  const funde = [];
+  for (const a of aufgaben) if (/\b[Ii]n einem (Kiste|Schale|Dose|Urne|Box|Tüte|Truhe)\b|\b[Ii]n einer (Beutel|Sack|Topf|Eimer|Korb)\b/.test(JSON.stringify(a))) funde.push(a.id);
+  assert.equal(funde.length, 0, zeige(funde));
+});
