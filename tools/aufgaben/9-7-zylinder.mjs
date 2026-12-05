@@ -305,10 +305,10 @@ export function zylinder9() {
         { a: lk(h, [[q4(V - G), UF]]), b: lk(2 * h, [[h, SS]]) }, hV2F, { bild: zylBild(r, h, 'cm', { zeige: 'h', frage: 'h' }), nachweis: [ZYL('h-aus-V', { r, V }, 'a'), ZYL('h-aus-V', { r, V: 2 * V }, 'b')] }); },
     () => { const r = wahl([10, 20]), h = wahl([10, 20, 30]), V = q4(p3(r * r * h));
       return zl(Z(`Ein Eimer ist ein Zylinder mit r = ${r} cm und h_K = ${h} cm.`, 'Wie viele Liter passen hinein?', MIT314), L1(q4(V / 1000)), [[L1(V), LI], [q4(p3(2 * r * h) / 1000), RQ]], hV2F,
-        { einheit: 'ℓ', bild: zylBild(r, h), nachweis: [ZYL('V', { r, h }, null, { mal: 0.001 })] }); },
+        { einheit: 'l', bild: zylBild(r, h), nachweis: [ZYL('V', { r, h }, null, { mal: 0.001 })] }); },
   ]);
-  const hV2G = H('G', 'h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.',
-    ['V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.', '2,5 dm³ sind 2,5 ℓ, 500 cm³ sind 500 ml.'], 'Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche.');
+  const hV2G = H('G', 'h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.',
+    ['V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.', '2,5 dm³ sind 2,5 l, 500 cm³ sind 500 ml.'], 'Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche.');
   S(V2, 'G', [
     () => { const r = wahl([1, 2, 5, 10]), h = wahl([1.5, 2, 2.5, 3, 4]), V = q4(p3(r * r) * h);
       return zl(Z(`Ein Zylinder hat r = ${r} cm und V = ${n2t(V)} cm³.`, 'Berechne die Körperhöhe.', MIT314), L1(h), [[q4(V / p3(2 * r)), RQ], [q4(V / p3(4 * r * r)), RD]], hV2G, { einheit: 'cm', bild: zylBild(r, h, 'cm', { zeige: 'rh', frage: 'h' }), nachweis: [ZYL('h-aus-V', { r, V })] }); },
@@ -316,8 +316,8 @@ export function zylinder9() {
       return luecken(Z(`Ein Zylinder hat d = ${d} dm und V = ${n2t(V)} dm³.`, MIT314, 'G = {{G}} dm²', 'h_K = {{h}} dm', 'In den Zylinder passen {{l}} Liter.'),
         { G: lk(L1(q4(p3((d * d) / 4))), [[p3(d * d), RD]]), h: lk(h, [[q4(V / p3(d * d)), RD]]), l: lk(L1(V), [[q4(V * 1000), LI]]) }, hV2G,
         { bild: zylBild(d / 2, h, 'dm', { zeige: 'dh', frage: 'h' }), nachweis: [RG(`3,14 · ${d / 2} · ${d / 2} = {{G}}`, `${n2t(V)} : {{G}} = {{h}}`, `${n2t(V)} = {{l}}`), ZYL('h-aus-V', { d, V }, 'h')] }); },
-    () => { const p = mische([['3 dm³', '3 ℓ'], ['500 cm³', '0,5 ℓ'], ['2 m³', '2000 ℓ'], ['250 cm³', '250 ml'], ['1,5 dm³', '1500 ml']]).slice(0, 4);
-      return zuordnen(Z('Ordne jedem Volumen dieselbe Menge in Litern oder Millilitern zu.'), p, hV2G, { nachweis: [FREI(`Paare: ${p.map(([a, b]) => `„${a}“ und „${b}“`).join(', ')}. 1 dm³ ist 1 ℓ, 1 cm³ ist 1 ml.`)] }); },
+    () => { const p = mische([['3 dm³', '3 l'], ['500 cm³', '0,5 l'], ['2 m³', '2000 l'], ['250 cm³', '250 ml'], ['1,5 dm³', '1500 ml']]).slice(0, 4);
+      return zuordnen(Z('Ordne jedem Volumen dieselbe Menge in Litern oder Millilitern zu.'), p, hV2G, { nachweis: [FREI(`Paare: ${p.map(([a, b]) => `„${a}“ und „${b}“`).join(', ')}. 1 dm³ ist 1 l, 1 cm³ ist 1 ml.`)] }); },
     () => { const r = wahl([5, 10]), h = wahl([2, 4, 5, 8, 10]), G = q4(p3(r * r)), l = q4((G * h) / 1000);
       return zl(Z(`In einen zylinderförmigen Topf mit r = ${r} cm werden ${n2t(l)} Liter Wasser gegossen.`, 'Wie hoch steht das Wasser?', MIT314), L1(h), [[q4(l / G), LI]], hV2G, { einheit: 'cm', bild: zylBild(r, h, 'cm', { zeige: 'rh', frage: 'h' }), nachweis: [ZYL('h-aus-V', { r, V: q4(l * 1000) })] }); },
     () => { const r = wahl([5, 10]), h = wahl([10, 20]), V = q4(p3(r * r * h)), kk = kind();
@@ -327,7 +327,7 @@ export function zylinder9() {
       return aw(Z(`Zylinder A hat r = ${r} cm und h_K = ${h} cm.`, `Zylinder B hat denselben Radius und das doppelte Volumen ${n2t(q4(2 * V))} cm³.`, 'Wie hoch ist Zylinder B?'),
         [opt(`${2 * h} cm`, true), opt(`${4 * h} cm`, false, RQ), opt(`${h} cm`, false, SS)], hV2G, { nachweis: [ZYL('h-aus-V', { r, V: 2 * V })] }); },
   ]);
-  const hV2M = H('M', 'h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.', 'Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind.');
+  const hV2M = H('M', 'h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.', 'Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind.');
   S(V2, 'M', [
     () => { const r = zz(15, 60) / 10, V = zz(100, 900);
       return zp(Z(`Ein Zylinder hat r = ${n2t(r)} cm und V = ${V} cm³.`, 'Berechne die Körperhöhe.', RUNDE), (p) => V / (p * r * r), [[(p) => V / (2 * p * r), RQ], [(p) => V / (p * 4 * r * r), RD]], hV2M, { einheit: 'cm', nachweis: [ZYL('h-aus-V', { r, V })] }); },
@@ -346,7 +346,7 @@ export function zylinder9() {
       return TR(urteil(Z(`Ein Zylinder hat r = ${n2t(r)} cm und V = ${n2t(V)} cm³.`, `${kk} rechnet: h_K = ${n2t(V)} : (2 · π · ${n2t(r)}) ≈ ${n2t(falsch)} cm`, 'Beurteile die Rechnung.'),
         falsch, r1(V / (PI * r * r)), RQ, [[r1(V / (PI * r)), RQ]], hV2M, { term: `${n2t(V)} : (π · ${n2t(r)}²)` }, 'cm')); },
   ]);
-  const hV2E = H('E', 'V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ.');
+  const hV2E = H('E', 'V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l.');
   S(V2, 'E', [
     () => { const h = zz(10, 30), l = wahl([1, 1.5, 2, 3]);
       return zp(Z(`Ein zylinderförmiger Behälter ist ${h} cm hoch und soll ${n2t(l)} Liter fassen.`, 'Wie groß muss der Radius sein?', RUNDE), (p) => Math.sqrt((l * 1000) / (p * h)), [[(p) => (l * 1000) / (p * h), WV], [(p) => Math.sqrt(l / (p * h)), LI]], hV2E,
@@ -359,7 +359,7 @@ export function zylinder9() {
         { einheit: 'cm³', nachweis: [ZYL('V', { d: d / 10, h: t / 10 })] }); },
     () => { const liste = mische([['Ein Zylinder mit 1 dm Radius und 1 dm Höhe fasst etwa 3,14 Liter.', true], ['Ein Zylinder mit 10 cm Durchmesser und 10 cm Höhe fasst etwa 3,14 Liter.', false, RD], ['1 m³ sind 1000 Liter.', true],
       ['1000 cm³ sind 1000 Liter.', false, LI], ['Bei halbem Radius braucht ein Zylinder die vierfache Höhe für dasselbe Volumen.', true]]).slice(0, 4);
-      return aussagen(AUFTRAG_AUSSAGEN(liste), liste, hV2E, { nachweis: [FREI('π · 1² · 1 dm³ ≈ 3,14 ℓ; mit d = 10 cm ist r = 0,5 dm und V ≈ 0,79 ℓ; V bleibt gleich, wenn r² · h_K gleich bleibt.')] }); },
+      return aussagen(AUFTRAG_AUSSAGEN(liste), liste, hV2E, { nachweis: [FREI('π · 1² · 1 dm³ ≈ 3,14 l; mit d = 10 cm ist r = 0,5 dm und V ≈ 0,79 l; V bleibt gleich, wenn r² · h_K gleich bleibt.')] }); },
     () => { const r = zz(20, 50) / 10, h = zz(10, 25), V = r1(zV(PI, r, h)), kk = kind(), falsch = r1(V / (PI * h));
       return TR(urteil(Z(`Ein Zylinder hat h_K = ${h} cm und V = ${n2t(V)} cm³.`, `${kk} rechnet für den Radius: r = ${n2t(V)} : (π · ${h}) ≈ ${n2t(falsch)} cm`, 'Beurteile die Rechnung.'),
         falsch, r1(Math.sqrt(V / (PI * h))), WV, [[r1(2 * Math.sqrt(V / (PI * h))), RD]], hV2E, { term: `√(${n2t(V)} : (π · ${h}))` }, 'cm')); },

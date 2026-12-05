@@ -151677,7 +151677,7 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "Alle drei Prismen sind gleich hoch.\nJedes Kästchen in der Grundfläche ist 1 cm² groß.\nKreuze das Prisma mit dem größten Volumen an.",
+   "text": "Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.\nJedes Kästchen in der Grundfläche ist 1 cm² groß.\nKreuze das Prisma mit dem größten Volumen an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -154425,7 +154425,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Alle drei Prismen sind gleich hoch.\nJede Grundfläche hat den Umfang 12 cm.\nKreuze das Prisma mit dem größten Volumen an.",
+   "text": "Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.\nJede Grundfläche hat den Umfang 12 cm.\nKreuze das Prisma mit dem größten Volumen an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -154679,7 +154679,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Alle drei Prismen sind gleich hoch.\nJede Grundfläche hat den Umfang 16 cm.\nKreuze das Prisma mit dem kleinsten Volumen an.",
+   "text": "Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.\nJede Grundfläche hat den Umfang 16 cm.\nKreuze das Prisma mit dem kleinsten Volumen an.",
    "mehrfach": false,
    "optionen": [
     {
@@ -155331,7 +155331,7 @@
     "probleme-loesen"
    ],
    "format": "auswahl",
-   "text": "Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet.\nAlle Prismen sind gleich hoch.\nKreuze das Prisma mit dem größten Volumen an.",
+   "text": "Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet.\nAlle Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.\nKreuze das Prisma mit dem größten Volumen an.",
    "mehrfach": false,
    "optionen": [
     {

@@ -80,3 +80,17 @@ test('S001, S002: Fragt eine Aufgabe nach Nullstelle, Fußpunkt oder Scheitel, l
   }
   assert.equal(funde.length, 0, zeige(funde));
 });
+
+test('S020, S021: Zahl und Einheit sowie kurze Klammern brechen nicht um', async () => {
+  const { bindeUmbrueche } = await import('../src/schueler/umbruch.js');
+  const sichtbar = (t) => bindeUmbrueche(t).replace(/ /g, '_');
+  assert.equal(sichtbar('Es kostet 306,25 € im Monat.'), 'Es kostet 306,25_€ im Monat.');
+  assert.equal(sichtbar('y = (x − 3)² + 1'), 'y = (x_−_3)² + 1');
+  assert.equal(sichtbar('3 cm und 62,8 cm², 5 Minuten'), '3_cm und 62,8_cm², 5 Minuten');
+  assert.equal(sichtbar('(eine sehr lange Klammer mit vielen Worten)'), '(eine sehr lange Klammer mit vielen Worten)');
+});
+
+test('S031: Liter heißt „l“, nicht „ℓ“', () => {
+  const funde = aufgaben.filter((a) => JSON.stringify(a).includes('ℓ')).map((a) => a.id);
+  assert.equal(funde.length, 0, zeige(funde));
+});

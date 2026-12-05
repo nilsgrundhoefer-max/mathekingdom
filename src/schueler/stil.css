@@ -651,7 +651,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom table.stellentafel.mit-plaettchen td { vertical-align: top; min-width: 126px; padding: 8px 4px; }
 #mathekingdom .tafelplaettchen { display: block; margin: 0 auto; }
 #mathekingdom .tafelplaettchen circle { fill: #2f4f7f; stroke: #2f4f7f; stroke-width: 2; }
-#mathekingdom table.stellentafel.eingabe input.ziffer { width: 1.7rem; height: 2rem; margin: 0; padding: 0; font-size: 1.3rem; }
+#mathekingdom table.stellentafel.eingabe input.ziffer { width: 2.1rem; height: 2rem; margin: 0; padding: 0; font-size: 1.3rem; }
 #mathekingdom .loesungsbild table.stellentafel { margin-bottom: 8px; }
 #mathekingdom .schaetzfigur { margin: 0; }
 #mathekingdom svg.schaetzbild { display: block; width: 100%; min-width: 480px; max-width: 700px; height: auto; }
@@ -919,7 +919,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .luecken button.vorzeichen, #mathekingdom .aufgabentabelle button.vorzeichen, #mathekingdom .stein button.vorzeichen { min-width: 2rem; min-height: 2.2rem; padding: 0 5px; font-size: 1.05rem; }
 #mathekingdom .stein .zahlfeld.mit-vorzeichen { gap: 2px; }
 #mathekingdom .stein .zahlfeld.mit-vorzeichen input { width: 3.3rem; }
-#mathekingdom .mauer .stein:has(.mit-vorzeichen), #mathekingdom .mauer:has(.mit-vorzeichen) .stein { width: 6.6rem; }
+#mathekingdom .mauer .stein:has(.mit-vorzeichen), #mathekingdom .mauer:has(.mit-vorzeichen) .stein { width: 7.8rem; } /* Version 0.114 (ADR 0097, Audit 8–10 S026): Platz für zweistellige Zahlen neben ±. */
 #mathekingdom .aufgabentabelle td .zahlfeld.mit-vorzeichen { gap: 3px; }
 #mathekingdom .brucheingabe .bruchvorzeichen { min-width: .9rem; font-size: 1.6rem; font-weight: 700; text-align: center; }
 #mathekingdom .vorzeichenbruch { white-space: nowrap; }
@@ -1197,7 +1197,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .zahlfeld input.termfeld { font-size: 1.35rem; width: 28ch; max-width: 100%; min-width: 0; box-sizing: border-box; flex: 0 1 auto; text-align: left; letter-spacing: .04em; font-weight: 600; font-variant-numeric: tabular-nums; }
 #mathekingdom .termeingabe { grid-template-columns: minmax(0, 1fr); }
 #mathekingdom .termeingabe .zahlfeld { display: flex; justify-self: stretch; min-width: 0; }
-#mathekingdom .termeingabe .termvor { font-size: 1.25rem; font-weight: 600; margin-right: 8px; }
+#mathekingdom .termeingabe .termvor { font-size: 1.25rem; font-weight: 600; margin-right: 8px; white-space: nowrap; }
 #mathekingdom .termtaste.variable { font-style: italic; background: #fbf1dc; }
 #mathekingdom svg.termbild { display: block; width: 100%; height: auto; user-select: none; }
 #mathekingdom .termbild .stueck { stroke: var(--nacht); stroke-width: 1.6; }
@@ -1222,7 +1222,7 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .gleichungseingabe { display: grid; gap: 12px; }
 #mathekingdom .glteile .glteil-kopf { display: block; margin-bottom: 6px; }
 #mathekingdom .glteile .zahlfeld.glzeile { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
-#mathekingdom .glteile .termvor { font-size: 1.25rem; font-weight: 600; }
+#mathekingdom .glteile .termvor { font-size: 1.25rem; font-weight: 600; white-space: nowrap; }
 #mathekingdom .glteile input.termfeld { width: 12ch; }
 #mathekingdom .glteile .zahlfeld.glzeile input.termfeld { width: 22ch; }
 #mathekingdom input.termfeld.klein { width: 8ch; font-size: 1.15rem; }
