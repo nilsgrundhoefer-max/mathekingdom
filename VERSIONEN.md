@@ -23,6 +23,19 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau. Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt, mit Lösung am Rand.
 - Erklärtexte sind kürzer; mehr steht hinter dem ⓘ.
 
+## 0.114 vom 05.12.2026
+
+### Schüler
+
+- Zahl und Einheit, kurze Klammern und „y =“ vor einem Feld brechen nicht mehr auseinander.
+- Bei Lückentexten steht der Aufgabentext oben, dann Bild und Daten, dann die Lücken.
+- Achsenzahlen in Bildern sind größer, Felder in Stellenwerttafeln und Zahlenmauern breiter.
+- Die Körperhöhe heißt überall h mit tiefgestelltem K, Liter heißt „l“. Bei liegenden Prismen steht, welche Kante die Körperhöhe ist.
+
+### Lehrkraft
+
+- Darstellungs-Befunde aus dem Audit aus Schülersicht der Klassen 8 bis 10 (S018 bis S027, S031 bis S033) sind umgesetzt, Entscheidungen in ADR 0097. S032 und S033 waren schon erledigt bzw. ließen sich nicht nachstellen.
+
 ## 0.113 vom 05.12.2026
 
 ### Schüler

@@ -39,6 +39,7 @@ import { loesungenEingabe, liesLoesungenEingabe } from './quadratbilder.js';
 import { loesungenLoesung } from './quadrat.js';
 import { klinge } from './ton.js';
 import { lueckenLoesungstext, offenerLoesungstext } from './luecken.js';
+import { bindeUmbrueche } from './umbruch.js';
 import { starteSpiel } from './spiele.js';
 
 const jetzt = () => new Date().toISOString();
@@ -1137,8 +1138,11 @@ function aufgabenAnsicht() {
   // Sicherheitsangabe (ADR 0014): Beim ersten Versuch gibt es zwei Prüfen-Knöpfe, wenn die Lehrkraft sie eingeschaltet hat.
   const zweiKnoepfe = !fertig && a.versuch === 0 && z.einst.sicherheitsangabe && !a.einstieg;
   // Version 0.66 (ADR 0057): Ein hohes Bild steht links, Text und Antworten stehen rechts daneben. In einem schmalen Fenster bleibt alles untereinander.
-  const felder = eingabefelder(auf, a, fertig);
-  const text = auf.format !== 'luecken' && h('p', { class: 'aufgabentext' }, rechnungen(auf.text, mitTermen(auf)).map((r) => (r.fest ? h('span', { class: 'rechnung' }, r.text) : r.text)));
+  // Version 0.114 (ADR 0097, Audit 8–10 S023, S024, S027): Bei einem Lückentext stehen die Zeilen vor der ersten Lücke als Aufgabentext oben,
+  // vor Bild, Daten, Worthinweis und „Ergebnis aus deinem Heft“. Sonst stand das alles über der Frage.
+  const [einleitung, lueckenteil] = auf.format === 'luecken' ? teileLueckentext(auf.text) : [null, null];
+  const felder = eingabefelder(lueckenteil ? { ...auf, text: lueckenteil } : auf, a, fertig);
+  const text = (auf.format !== 'luecken' || einleitung) && h('p', { class: 'aufgabentext' }, rechnungen(einleitung ?? auf.text, mitTermen(auf)).map((r) => (r.fest ? h('span', { class: 'rechnung' }, r.text) : r.text)));
   const bild = auf.bild && h('div', { class: 'bildrahmen zumtext' }, aufgabenBild(auf.bild));
   // Kapitel 1: die Antworten einer Umfrage und eine Tabelle, aus denen abgelesen wird.
   const beigaben = [auf.urliste && urlisteBild(auf.urliste, fertig), auf.daten && h('div', { class: 'bildrahmen zumtext' }, datenTabelle(auf.daten))];
@@ -1200,6 +1204,17 @@ function aufgabenAnsicht() {
   if (zs?.querySelector('.zs-antwort table, .zs-text table') && typeof ResizeObserver !== 'undefined') {
     new ResizeObserver(() => { if (zuBreit(zstext)) zs.classList.add('tabelle-text'); else if (zuBreit(antwort)) zs.classList.add('tabelle-breit'); }).observe(zs);
   }
+  // Version 0.114 (ADR 0097, Audit 8–10 S025): Achsenzahlen sind auf dem Bildschirm mindestens 11 Pixel groß, auch wenn das Bild verkleinert ist.
+  if (typeof ResizeObserver !== 'undefined') for (const svg of karte.querySelectorAll('svg')) {
+    const zahlen = svg.querySelectorAll('text.achsenzahl');
+    if (!zahlen.length || !svg.viewBox?.baseVal?.width) continue;
+    new ResizeObserver(() => {
+      const breite = svg.getBoundingClientRect().width;
+      if (!breite) return;
+      const mass = svg.viewBox.baseVal.width / breite;
+      for (const t of zahlen) { t.style.fontSize = ''; const px = parseFloat(getComputedStyle(t).fontSize) / mass; if (px < 11) t.style.fontSize = `${Math.round(11 * mass * 10) / 10}px`; }
+    }).observe(svg);
+  }
   // Worterklärung am Wort (ADR 0056). Bei den ersten Aufgaben mit unterstrichenen Wörtern sagt ein Satz, wozu die Linie da ist.
   if (!fertig) {
     z.woerter ??= wortVerzeichnis(z.pool);
@@ -1230,6 +1245,11 @@ const WORT_EINHEIT = /^(?:mm|cm|dm|m|km|g|kg|t|ml|l|€|ct|min|h|s|°C|[mcdk]?m[
 const RECHNUNG_HOECHSTENS = 30; // Zeichen; eine Lücke zählt wie sieben
 // Klasse 7, Kapitel 4 (ADR 0062): Auch Gleichungen mit Variablen bleiben als Rechnung zusammen.
 const mitTermen = (auf) => /^7\.[34]\./.test(auf?.lernziel ?? '');
+// Zeilen vor der ersten Lücke und der Rest; [null, null], wenn schon die erste Zeile eine Lücke hat.
+export function teileLueckentext(text) {
+  const zeilen = String(text ?? '').split('\n'), k = zeilen.findIndex((z) => z.includes('{{'));
+  return k > 0 ? [zeilen.slice(0, k).join('\n'), zeilen.slice(k).join('\n')] : [null, null];
+}
 export function rechnungen(text, mitTermen = false) {
   const teile = [];
   const fliess = (t) => { if (teile.length && !teile.at(-1).fest) teile.at(-1).text += t; else teile.push({ text: t, fest: false }); };
@@ -1254,7 +1274,8 @@ export function rechnungen(text, mitTermen = false) {
     if (/[.,;!?]$/.test(wort)) { schliesse(lauf, davor); lauf = []; }
   });
   schliesse(lauf, davor);
-  return teile;
+  // Version 0.114 (ADR 0097, Audit 8–10 S020, S021): Zahl und Einheit und kurze Klammern brechen nicht um.
+  return teile.map((t) => ({ ...t, text: bindeUmbrueche(t.text) }));
 }
 // Version 0.66 (Audit L016, L098): Ein Zahlenfeld in einem Lückentext wächst mit der Eingabe, damit das Kind seine Zahl ganz sieht.
 function passeBreiteAn(feld) {
@@ -1282,9 +1303,9 @@ export function eingabefelder(auf, a, gesperrt) {
       // Klasse 6 Kapitel 3 (ADR 0045): Bildkarten. Jede Antwort ist ein kleines Bild mit dem Buchstaben A, B, C …, am Handy zwei je Reihe.
       auf.optionen.some((o) => o.bild) ? h('div', { class: 'bildkarten' }, auf.optionen.map((o) => h('label', { class: 'option bildkarte' },
         h('input', { type: auf.mehrfach ? 'checkbox' : 'radio', name: 'option', value: o.text, disabled: gesperrt, checked: Boolean(letzte?.includes(o.text)) }),
-        h('span', { class: 'kartenname' }, o.text), h('span', { class: 'kartenbild' }, o.bild && (kartenBild(o.bild) ?? TERMBILDER[o.bild.art]?.(o.bild) ?? null)))))
+        h('span', { class: 'kartenname' }, bindeUmbrueche(o.text)), h('span', { class: 'kartenbild' }, o.bild && (kartenBild(o.bild) ?? TERMBILDER[o.bild.art]?.(o.bild) ?? null)))))
         : auf.optionen.map((o) => h('label', { class: 'option' },
-          h('input', { type: auf.mehrfach ? 'checkbox' : 'radio', name: 'option', value: o.text, disabled: gesperrt, checked: Boolean(letzte?.includes(o.text)) }), h('span', {}, o.text))));
+          h('input', { type: auf.mehrfach ? 'checkbox' : 'radio', name: 'option', value: o.text, disabled: gesperrt, checked: Boolean(letzte?.includes(o.text)) }), h('span', {}, bindeUmbrueche(o.text)))));
     case 'luecken': {
       // Version 0.69 (ADR 0057, Audit L135): Steht die Lücke ohne Klammer direkt hinter „+“ oder „−“, gehört dorthin eine Zahl ohne Vorzeichen.
       // Der Knopf „±“ fehlt dort, damit nicht zwei Zeichen hintereinander stehen. Eine negative Zahl stünde in Klammern.
@@ -2060,7 +2081,7 @@ function kaertchen(a) {
   if (!karten.length) return null;
   // Zugedeckt zeigt sich nur das nächste Kärtchen; die übrigen stehen klein dahinter.
   return h('div', { class: 'kaertchen', 'aria-label': 'Hilfekärtchen' }, karten.map(([feld, titel, kosten], i) => i < a.hilfen
-    ? h('div', { class: 'kaertchen-offen' }, h('b', {}, titel), h('p', {}, a.aufgabe.hilfen[feld]), feld === 'tipp' && a.aufgabe.tippBild && h('div', { class: 'bildrahmen tippbild', id: 'tippbild' }, aufgabenBild(a.aufgabe.tippBild)))
+    ? h('div', { class: 'kaertchen-offen' }, h('b', {}, titel), h('p', {}, bindeUmbrueche(a.aufgabe.hilfen[feld])), feld === 'tipp' && a.aufgabe.tippBild && h('div', { class: 'bildrahmen tippbild', id: 'tippbild' }, aufgabenBild(a.aufgabe.tippBild)))
     : h('button', { class: `kaertchen-zu${i > a.hilfen ? ' spaeter' : ''}`, type: 'button', disabled: i > a.hilfen, 'data-hilfe': feld, onclick: () => { a.hilfen++; if (z.stand.aktiv) { z.stand.aktiv.hilfen = a.hilfen; z.stand.aktiv.zuletzt = jetzt(); geaendert(); } maleMitEntwurf(liesEingabe(a.aufgabe, wurzel.querySelector('form.antwort')).eingabe); } },
       h('b', {}, titel), h('span', {}, i > a.hilfen ? 'Erst das Kärtchen davor.' : kosten))));
 }

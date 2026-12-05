@@ -6451,7 +6451,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle die Kästchen in der Grundflä
   - ☐ 4 cm · 3 cm · 7 cm = 84 cm³
   - ☑ 4 cm · 3 cm : 2 · 7 cm = 42 cm³
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Wassertrog hat die Form von einem Prisma. / Ergänze die Zahlen. / Grundfläche: 3 dm · 2 dm = ▢ dm² / Volumen: ▢ dm² · 3 dm = ▢ dm³ _(Bild: koerper)_ Lösung: g = **6**, g2 = **6**, v = **18**
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Alle drei Prismen sind gleich hoch. / Jedes Kästchen in der Grundfläche ist 1 cm² groß. / Kreuze das Prisma mit dem größten Volumen an.
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten. / Jedes Kästchen in der Grundfläche ist 1 cm² groß. / Kreuze das Prisma mit dem größten Volumen an.
   - ☐ A _(Bild: koerper)_
   - ☐ B _(Bild: koerper)_
   - ☑ C _(Bild: koerper)_
@@ -6587,12 +6587,12 @@ Baut auf: 8.6.5-V1 (Ich kann die Grundfläche und das Volumen eines Prismas bere
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Bei gleicher Körperhöhe hat das Prisma mit der größten Grundfläche das größte Volumen. *Beispiel:* Umfang 12 cm: Das Quadrat mit 3 cm hat 9 cm², das Rechteck mit 4 cm und 2 cm hat nur 8 cm². *Lösungsschritt:* Berechne bei jedem Prisma zuerst die Grundfläche.
 
-- `01` AFB I · _Probleme lösen_ · Alle drei Prismen sind gleich hoch. / Jede Grundfläche hat den Umfang 12 cm. / Kreuze das Prisma mit dem größten Volumen an.
+- `01` AFB I · _Probleme lösen_ · Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten. / Jede Grundfläche hat den Umfang 12 cm. / Kreuze das Prisma mit dem größten Volumen an.
   - ☐ A _(Bild: koerper)_
   - ☐ B _(Bild: koerper)_
   - ☑ C _(Bild: koerper)_
 - `02` AFB I · _Probleme lösen_ · In der Grundfläche ist jedes Kästchen 1 cm² groß. / Ergänze die Zahlen. / Umfang der Grundfläche: 5 cm + 1 cm + 5 cm + 1 cm = ▢ cm / Grundfläche: ▢ cm² / Volumen: ▢ cm² · 4 cm = ▢ cm³ _(Bild: koerper)_ Lösung: u = **12**, g = **5**, g2 = **5**, v = **20**
-- `03` AFB I · _Probleme lösen_ · Alle drei Prismen sind gleich hoch. / Jede Grundfläche hat den Umfang 16 cm. / Kreuze das Prisma mit dem kleinsten Volumen an.
+- `03` AFB I · _Probleme lösen_ · Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten. / Jede Grundfläche hat den Umfang 16 cm. / Kreuze das Prisma mit dem kleinsten Volumen an.
   - ☐ A _(Bild: koerper)_
   - ☑ B _(Bild: koerper)_
   - ☐ C _(Bild: koerper)_
@@ -6617,7 +6617,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der Papierstreifen ist so lang wie de
 - `01` AFB I · _Probleme lösen_ · Ein Papierstreifen ist 36 cm lang und 7 cm breit. / Er wird zum Mantel von einem Prisma gefaltet. / Die Grundfläche ist ein Quadrat. / Berechne die Seitenlänge von dem Quadrat. _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **9 cm**. Typische Fehler: 18 cm (sach-schritt-vergessen), 7 cm (prisma-hoehe-verwechselt), 36 cm (sach-schritt-vergessen).
 - `02` AFB I · _Probleme lösen_ · Ein Papierstreifen ist 28 cm lang und 6 cm breit. / Er wird zum Mantel von diesem Prisma gefaltet. / Die Grundfläche ist ein Quadrat. / Berechne das Volumen von dem Prisma. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **294 cm³**. Typische Fehler: 168 cm³ (volumen-oberflaeche-verwechselt), 42 cm³ (sach-schritt-vergessen).
 - `03` AFB II · _Probleme lösen_ · Aus einem 24 cm langen Papierstreifen wurde der Mantel von diesem Prisma gefaltet. / Die Grundfläche ist ein rechtwinkliges Dreieck. / Berechne das Volumen von dem Prisma. _(Bild: koerper)_ _(Größe eingeben, Einheit wählen aus cm, cm², cm³)_ Lösung: **240 cm³**. Typische Fehler: 480 cm³ (prisma-dreieck-halb).
-- `04` AFB I · _Probleme lösen_ · Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet. / Alle Prismen sind gleich hoch. / Kreuze das Prisma mit dem größten Volumen an.
+- `04` AFB I · _Probleme lösen_ · Jedes Prisma wurde aus einem 24 cm langen Papierstreifen gefaltet. / Alle Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten. / Kreuze das Prisma mit dem größten Volumen an.
   - ☑ A _(Bild: koerper)_
   - ☐ B _(Bild: koerper)_
   - ☐ C _(Bild: koerper)_
