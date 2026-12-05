@@ -22,6 +22,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: openpyxl für tests/xlsx.test.js (liest die Excel-Datei mit einem fremden Programm)
+        run: pip install openpyxl
       - run: npm test
 
   pool-und-build:
