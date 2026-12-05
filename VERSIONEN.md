@@ -8,6 +8,18 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.122 vom 05.12.2026
+
+### Schüler
+
+- Keine Änderung für Schüler.
+
+### Lehrkraft
+
+- Administrator-Dashboard, zweiter Teil (ADR 0103): „Im Tester öffnen“ bei Aufgabenmeldungen, Auffälligen Aufgaben und in der Aufgabenanalyse springt direkt zur Aufgabe im Aufgabentester; „← zurück“ führt wieder hin.
+- Der Aufgabentester nutzt die ganze Breite und Höhe des Fensters.
+- Testklassen öffnen eine Klassenseite wie unter Klassen: Simulation oben, darunter Lehrkräfte, Schüler mit Codes, Backup und Nutzung. Links stehen die Testklassen und „Neue Testklasse“.
+
 ## 0.121 vom 05.12.2026
 
 ### Schüler

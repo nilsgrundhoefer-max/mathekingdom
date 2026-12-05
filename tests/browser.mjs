@@ -2060,6 +2060,13 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.waitForSelector(`[data-auffaellig="${auffaellig.id}"]`);
   assert.match(await admin.innerText(`[data-auffaellig="${auffaellig.id}"]`), /5 Schüler antworten „424242“/);
   if (bilder) await admin.locator('#auffaellig').screenshot({ path: `${bilder}/${String(++nr).padStart(2, '0')}-admin-auffaellig.png` });
+  // „Im Tester öffnen“ (0.122): springt zur Aufgabe im Aufgabentester und wieder zurück.
+  await admin.click(`[data-im-tester="${auffaellig.id}"]`);
+  await admin.waitForSelector(`#tester-info[data-kennung="${auffaellig.id}"]`);
+  assert.ok(await admin.locator('main.admin.breit #tester-rahmen').count(), 'Tester in voller Breite');
+  await admin.click('#tester-zurueck-zu');
+  await admin.waitForSelector(`[data-auffaellig="${auffaellig.id}"]`);
+  assert.equal(await admin.getAttribute('[data-seite="auffaellig"]', 'aria-current'), 'page');
   await geh('teststunden', 'typen');
   assert.match(await admin.innerText('#aufgabentypen'), /Zahl eingeben/);
   await geh('aufgaben', 'meldungen');
@@ -2097,6 +2104,11 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(testDaten.notizen[Object.keys(testDaten.test.profile)[3]], /Profil: rät/);
   const ersterBot = Object.keys(testDaten.test.profile)[0];
   assert.ok(JSON.parse(await lies(admin, `S/Mathekingdom/${jahr}/5t/${ersterBot}.json`)).versuche.length > 10, 'Vorlauf');
+  // Die Testklasse öffnet eine Klassenseite (0.122): Simulation oben, darunter Lehrkräfte und Schüler.
+  await admin.waitForSelector('#simulation[data-testklasse="5t"]');
+  assert.match(await admin.innerText('#klassenkopf'), /Testklasse 5t/);
+  await admin.waitForFunction(() => document.querySelectorAll('#namen-karte tbody tr').length >= 8);
+  assert.equal(await admin.locator('[data-testklasse-wahl="5t"].aktiv').count(), 1);
   await admin.selectOption('[data-test-tempo="5t"]', '3');
   await admin.click('[data-sim-start="5t"]');
   await admin.waitForSelector('#sim-status');

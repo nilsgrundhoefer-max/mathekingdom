@@ -17,19 +17,37 @@ let lauf = null;
 export const laeuft = (klasse) => lauf?.klasse === klasse;
 export const laufendeSimulation = () => lauf?.klasse ?? null;
 
-// api: { z, tue, male, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke }
+// api: { z, tue, male, erklaerung, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke,
+//        klassenKopf, namenKarte, klassenBetrieb, gefahrKlasse }
+// Version 0.122 (ADR 0103): Testklassen öffnen eine Klassenseite wie unter Klassen, mit der Simulationssteuerung oben.
+// Links stehen die Testklassen und „Neue Testklasse“.
 export function testklassenKarte(api) {
   const { z } = api, v = z.v, jahr = z.jahr;
   const tests = Object.keys(v.klassen[jahr] ?? {}).filter((k) => v.klassen[jahr][k].test).sort(SCH.vergleicheKlassen);
   const f = (z.testForm ??= { anzahl: SIM.ANZAHL_STANDARD, vorlauf: 1, kapitel: 1, zufall: 1000 + Math.floor(Math.random() * 9000), dauer: 90, tempo: 1 });
+  if (z.testKlasse !== 'neu' && !tests.includes(z.testKlasse)) z.testKlasse = tests[0] ?? 'neu';
+  const wahl = (k) => () => { z.testKlasse = k; z.gabe = null; z.wechsel = null; api.male(); };
+  const liste = h('nav', { class: 'karte seitenliste klassenwahl', 'aria-label': 'Testklassen', id: 'testklassen-liste' },
+    h('div', { class: 'klein' }, `Testklassen ${jahr}`),
+    tests.map((k) => h('button', { class: z.testKlasse === k ? 'aktiv' : '', 'data-testklasse-wahl': k, onclick: wahl(k) },
+      h('b', {}, k), h('span', { class: 'klein' }, ` ${laeuft(k) ? '▶ läuft' : (v.klassen[jahr][k].lehrkraefte ?? []).join(', ') || 'ohne Lehrkraft'}`))),
+    !tests.length && h('p', { class: 'klein' }, 'Noch keine Testklasse.'),
+    h('button', { class: `haupt${z.testKlasse === 'neu' ? ' aktiv' : ''}`, id: 'neue-testklasse', onclick: wahl('neu') }, '+ Neue Testklasse'));
+  const k = z.testKlasse;
+  if (k === 'neu') return h('div', { class: 'klassen-raster' }, liste, h('div', { class: 'spalte' }, neueTestklasse(api, f)));
+  return h('div', { class: 'klassen-raster' }, liste,
+    h('div', { class: 'spalte' }, simulationKarte(api, k, f), api.klassenKopf(k), api.namenKarte(k), api.gefahrKlasse(k)),
+    h('div', { class: 'spalte' }, api.klassenBetrieb(k)));
+}
+
+function neueTestklasse(api, f) {
+  const { z } = api, v = z.v, jahr = z.jahr;
   const name = h('input', { id: 'test-name', type: 'text', size: 5, maxLength: 3, placeholder: 'z. B. 5t' });
   const lehrkraft = h('select', { id: 'test-lehrkraft' }, h('option', { value: '' }, 'keine'), Object.keys(v.lehrkraefte).sort().map((k) => h('option', { value: k }, k)));
   const zahl = (id, wert, min, max, setze) => h('input', { id, type: 'number', min, max, value: wert, style: 'width:5em', onchange: (ev) => setze(Number(ev.target.value)) });
   const auswahl = (id, wert, liste, setze) => h('select', { id, onchange: (ev) => setze(Number(ev.target.value)) }, liste.map(([w, t]) => h('option', { value: w, selected: wert === w }, t)));
-  return h('section', { class: 'karte', id: 'testklassen' }, h('h2', {}, 'Testklassen'),
+  return h('section', { class: 'karte', id: 'testklassen' }, h('h2', {}, 'Neue Testklasse'),
     api.erklaerung('Erfundene Schüler arbeiten nach der echten Spiellogik; die Lehrkraft sieht sie live im Lehrer-Dashboard.', 'Eine Testklasse ist eine Klasse mit erfundenen Schülern, die nach der echten Spiellogik arbeiten. Die zugeordnete Lehrkraft sieht sie im Lehrer-Dashboard live, mit Ampel, Hilferufen und Lernstand, und kann alles ausprobieren: Hilferufe beantworten, Tore öffnen und Sonderaufträge schicken. Münzgaben schickst nur du als Administrator. Dazu gibt es drei Probe-Codes, mit denen du selbst als Schüler mitarbeitest. Testklassen zählen nicht in Nutzungsstatistik, Auffällige Aufgaben und Aufgabenmeldungen. Die Simulation läuft, solange dieses Fenster offen ist, auch auf demselben PC wie das Lehrer-Dashboard. Bremst der Browser das Fenster im Hintergrund, holen die Schüler die Zeit nach. Ein PC schreibt alle Speicherstände: Das prüft das Lehrer-Dashboard, nicht die Belastung des Schulnetzes durch 25 PCs.'),
-    tests.length > 0 && h('ul', { class: 'klassenliste', id: 'testklassen-liste' }, tests.map((k) => testklasseZeile(api, k, f))),
-    h('h3', {}, 'Neue Testklasse'),
     h('div', { class: 'reihe' },
       h('label', {}, 'Name ', name), h('label', {}, 'Lehrkraft ', lehrkraft),
       h('label', {}, 'Simulierte Schüler ', zahl('test-anzahl', f.anzahl, SIM.ANZAHL_MIN, SIM.ANZAHL_MAX, (x) => { f.anzahl = x; })),
@@ -42,27 +60,31 @@ export function testklassenKarte(api) {
       if (v.klassen[jahr]?.[k]) throw new Error(`Die Klasse ${k} gibt es schon.`);
       if (!window.MK_POOLS?.[parseInt(k, 10)]) throw new Error(`Für Klassenstufe ${parseInt(k, 10)} gibt es noch keine Aufgaben.`);
       const n = await legeTestklasseAn(api, k, lehrkraft.value ? [lehrkraft.value] : [], f);
+      z.testKlasse = k;
       z.hinweis = `Testklasse ${k} angelegt: ${n.anzahl} simulierte Schüler${n.stunden ? ` mit ${n.stunden} Unterrichtsstunden Vorlauf` : ''} und ${SIM.PROBE_CODES} Probe-Codes. Starte die Simulation, wenn die Lehrkraft die Klasse offen hat.`;
       f.zufall = 1000 + Math.floor(Math.random() * 9000);
     }) }, 'Testklasse anlegen')));
 }
 
-function testklasseZeile(api, k, f) {
+// Oben auf der Klassenseite einer Testklasse: Simulation starten oder anhalten, Probe-Kärtchen, Zurücksetzen.
+function simulationKarte(api, k, f) {
   const { z } = api;
-  const lehr = (z.v.klassen[z.jahr][k].lehrkraefte ?? []).join(', ') || 'keine Lehrkraft';
   const dauer = h('select', { 'data-test-dauer': k, onchange: (ev) => { f.dauer = Number(ev.target.value); } }, SIM.DAUERN.map((d) => h('option', { value: d ?? 0, selected: (f.dauer || 0) === (d ?? 0) }, DAUER_TEXT[d ?? 0])));
   const tempo = h('select', { 'data-test-tempo': k, onchange: (ev) => { f.tempo = Number(ev.target.value); } }, SIM.TEMPI.map((t) => h('option', { value: t, selected: f.tempo === t }, t === 1 ? 'echtes Tempo' : `${t}-fach`)));
-  return h('li', { 'data-testklasse': k }, h('b', {}, k), h('span', { class: 'klein' }, lehr),
-    laeuft(k)
-      ? h('span', {}, h('span', { id: 'sim-status', class: 'klein' }, statusText()), ' ', h('button', { class: 'haupt', id: 'sim-anhalten', onclick: api.tue(async () => { await halteAn(); }) }, 'Anhalten'))
-      : h('span', { class: 'reihe' }, dauer, tempo,
-        h('button', { class: 'haupt', 'data-sim-start': k, disabled: Boolean(lauf), title: lauf ? `In ${lauf.klasse} läuft schon eine Simulation.` : '', onclick: api.tue(async () => { await starte(api, k, f.dauer || null, f.tempo); }) }, 'Simulation starten')),
-    h('button', { class: 'schlicht', 'data-probe': k, onclick: api.tue(async () => druckeProbe(api, k)) }, 'Probe-Kärtchen drucken'),
-    h('button', { class: 'schlicht', 'data-zuruecksetzen': k, disabled: laeuft(k), onclick: api.tue(async () => {
-      if (!confirm(`Testklasse ${k} zurücksetzen? Die Speicherstände der simulierten Schüler werden gelöscht und mit Vorlauf neu erzeugt. Die Probe-Codes behalten ihren Stand.`)) return;
-      const n = await setzeZurueck(api, k);
-      z.hinweis = `Testklasse ${k} zurückgesetzt${n ? `, ${n} Unterrichtsstunden Vorlauf neu erzeugt` : ''}.`;
-    }) }, 'Zurücksetzen'));
+  return h('section', { class: `karte simulation${laeuft(k) ? ' laeuft' : ''}`, id: 'simulation', 'data-testklasse': k },
+    h('div', { class: 'reihe' }, h('h3', {}, 'Simulation'),
+      laeuft(k)
+        ? h('span', { class: 'reihe' }, h('span', { id: 'sim-status', class: 'klein' }, statusText()), h('button', { class: 'haupt', id: 'sim-anhalten', onclick: api.tue(async () => { await halteAn(); }) }, 'Anhalten'))
+        : h('span', { class: 'reihe' }, h('label', {}, 'Dauer ', dauer), h('label', {}, 'Tempo ', tempo),
+          h('button', { class: 'haupt', 'data-sim-start': k, disabled: Boolean(lauf), title: lauf ? `In ${lauf.klasse} läuft schon eine Simulation.` : '', onclick: api.tue(async () => { await starte(api, k, f.dauer || null, f.tempo); }) }, 'Simulation starten')),
+      h('span', { class: 'rechts reihe' },
+        h('button', { class: 'schlicht', 'data-probe': k, onclick: api.tue(async () => druckeProbe(api, k)) }, 'Probe-Kärtchen drucken'),
+        h('button', { class: 'schlicht', 'data-zuruecksetzen': k, disabled: laeuft(k), onclick: api.tue(async () => {
+          if (!confirm(`Testklasse ${k} zurücksetzen? Die Speicherstände der simulierten Schüler werden gelöscht und mit Vorlauf neu erzeugt. Die Probe-Codes behalten ihren Stand.`)) return;
+          const n = await setzeZurueck(api, k);
+          z.hinweis = `Testklasse ${k} zurückgesetzt${n ? `, ${n} Unterrichtsstunden Vorlauf neu erzeugt` : ''}.`;
+        }) }, 'Zurücksetzen'))),
+    lauf && !laeuft(k) && h('p', { class: 'klein' }, `In ${lauf.klasse} läuft gerade eine Simulation; es läuft immer nur eine.`));
 }
 
 // ---------- Anlegen und Zurücksetzen ----------

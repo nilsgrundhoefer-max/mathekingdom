@@ -16,7 +16,7 @@ import { erzeugeCode, FORMAT_NAMEN } from '../lehrer/auswertung.js';
 import { gemerkteOrdner, zugriff, startwache, haengerText, ordnersaetze, gleicherOrdner, stummText } from '../gemeinsam/gemerkt.js';
 import { versionsHinweis, versionstext, VERSION_STIL } from '../gemeinsam/version.js';
 import { testklassenKarte, laufendeSimulation } from './testklasse.js';
-import { aufgabentesterKarte, testerFortschritt, TESTER_STIL, ADMIN_MELDUNGEN } from './aufgabentester.js';
+import { aufgabentesterKarte, testerFortschritt, zeigeImTester, TESTER_STIL, ADMIN_MELDUNGEN } from './aufgabentester.js';
 import { laufwerkSchild, LAUFWERK_STIL } from '../gemeinsam/laufwerke.js';
 
 const gemerkt = gemerkteOrdner('mathekingdom-admin');
@@ -263,7 +263,7 @@ function klassenKopf(klasse) {
     if (!an) await unterschreibeNeu([klasse], z.jahr);
     await speichereVerzeichnis();
   });
-  return h('section', { class: 'karte', id: 'klassenkopf' }, h('div', { class: 'reihe' }, h('h2', { class: 'gross' }, `Klasse ${klasse}`),
+  return h('section', { class: 'karte', id: 'klassenkopf' }, h('div', { class: 'reihe' }, h('h2', { class: 'gross' }, `${v.klassen[z.jahr][klasse]?.test ? 'Testklasse' : 'Klasse'} ${klasse}`),
     h('span', { class: 'rechts reihe' }, h('span', { class: 'klein' }, 'Lehrkräfte'),
       kuerzel.length ? kuerzel.map((kz) => h('label', { class: 'schalter' },
         h('input', { type: 'checkbox', 'data-lehrkraft': `${klasse}|${kz}`, checked: (v.klassen[z.jahr][klasse].lehrkraefte ?? []).includes(kz), onchange: (ev) => setzeLehrkraft(kz, ev.target.checked) }), ` ${kz}`))
@@ -275,7 +275,7 @@ function gefahrKlasse(k) {
     h('div', { class: 'reihe' }, h('button', { class: 'schlicht gefahr', 'data-aufloesen': k, onclick: tue(async () => {
       if (!confirm(`Klasse ${k} auflösen? Sie verschwindet aus dem Schulverzeichnis, die Schüler können sich nicht mehr anmelden. Ihre Ordner bleiben liegen; du kannst sie wieder aufnehmen oder danach endgültig löschen.`)) return;
       delete z.v.klassen[z.jahr][k];
-      z.klasse = null;
+      z.klasse = null; z.testKlasse = null;
       await speichereVerzeichnis();
       geheZu('klassen', 'aufgeloest');
       z.hinweis = `Klasse ${k} aufgelöst. Hier kannst du sie wieder aufnehmen oder ihre Daten endgültig löschen.`;
@@ -305,8 +305,7 @@ function klassenBetrieb(klasse) {
   });
 }
 
-function namenKarte() {
-  const klasse = z.klasse;
+function namenKarte(klasse = z.klasse) {
   const platz = h('section', { class: 'karte', id: 'namen-karte' }, h('p', {}, 'Lade …'));
   ladeKlasse(klasse).then((d) => {
     const daten = d ?? SCH.neueKlassendaten(ersteTore(klasse));
@@ -1003,7 +1002,7 @@ function meldungenKarte() {
           h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Gemeldet', 'Stand', 'Gesperrt'].map((t) => h('th', {}, t)))),
           h('tbody', {}, liste.map((g) => {
             const a = aufgabeZu(g.kennung);
-            return h('tr', { 'data-meldung': g.kennung }, h('td', {}, h('code', { class: 'kennung' }, g.kennung)),
+            return h('tr', { 'data-meldung': g.kennung }, h('td', {}, h('code', { class: 'kennung' }, g.kennung), imTester(g.kennung)),
               h('td', {}, a ? kurz(a.text.replace(/\{\{\w+\}\}/g, '▢').replace(/\s*\n\s*/g, ' ')) : h('span', { class: 'fehlertext' }, 'nicht im Pool'),
                 a && h('div', { class: 'klein' }, `Lösung im Pool: ${M.loesungVon(a)}`),
                 h('ul', { class: 'liste klein' }, g.meldungen.map((m) => h('li', {}, `${new Date(m.t).toLocaleDateString('de-DE')}, ${m.kuerzel}${m.klasse ? ` (${m.klasse})` : ''}: ${M.ARTEN[m.art] ?? m.art}${m.satz ? `. ${m.satz}` : ''}`)))),
@@ -1028,10 +1027,10 @@ function auffaelligKarte() {
       erklaerung('Aufgaben, die über alle Klassen an ihren Zahlen auffallen, ohne Namen. Auffällig heißt nicht fehlerhaft.', `Auffällig ist eine Aufgabe, wenn viele dieselbe falsche Antwort geben, die nicht als typischer Fehler hinterlegt ist (vielleicht stimmt die Lösung im Pool nicht), wenn sie viel seltener gelöst wird als die übrigen Aufgaben desselben Lernziels und Niveaus, oder wenn sie oft abgebrochen wird. Beurteilt wird erst ab ${ST.MINDESTENS} Bearbeitungen von mindestens ${ST.MIN_SCHUELER} Schülern. Sieh dir die Aufgabe an und sperre sie, wenn sie nicht stimmt.`),
       !liste.length ? h('p', { id: 'auffaellig-leer' }, 'Keine Aufgabe fällt auf.')
         : h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
-          h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', 'Warum auffaellig', 'Gesperrt'].map((t) => h('th', {}, t)))),
+          h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', 'Warum auffällig', 'Gesperrt'].map((t) => h('th', {}, t)))),
           h('tbody', {}, liste.map((x) => {
             const a = aufgabeZu(x.aufgabe);
-            return h('tr', { 'data-auffaellig': x.aufgabe }, h('td', {}, h('code', { class: 'kennung' }, x.aufgabe), h('div', { class: 'klein' }, FORMAT_NAMEN[x.format] ?? x.format)),
+            return h('tr', { 'data-auffaellig': x.aufgabe }, h('td', {}, h('code', { class: 'kennung' }, x.aufgabe), h('div', { class: 'klein' }, FORMAT_NAMEN[x.format] ?? x.format), imTester(x.aufgabe)),
               h('td', {}, a ? kurz(a.text.replace(/\{\{\w+\}\}/g, '▢').replace(/\s*\n\s*/g, ' ')) : '', a && h('div', { class: 'klein' }, `Lösung im Pool: ${M.loesungVon(a)}`)),
               h('td', { class: 'zahl' }, `${x.bearbeitet} (${x.schueler} Schüler)`), h('td', { class: 'zahl' }, prozent(x.quote)),
               h('td', {}, h('ul', { class: 'liste klein' }, x.gruende.map((g) => h('li', {}, g)))),
@@ -1137,7 +1136,7 @@ function aufgabenanalyseKarte() {
           h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', '1. Versuch', 'Dauer', 'Vergleich', 'Hilfen', 'Abbrüche', 'Zu schwer', 'Auffällig'].map((t) => h('th', {}, t)))),
           h('tbody', {}, zeilen.map((x) => {
             const a = aufgabeZu(x.aufgabe);
-            return h('tr', { 'data-analyse': x.aufgabe, class: x.gruende.length ? 'auffaellig' : '' }, h('td', {}, h('code', { class: 'kennung' }, x.aufgabe)),
+            return h('tr', { 'data-analyse': x.aufgabe, class: x.gruende.length ? 'auffaellig' : '' }, h('td', {}, h('code', { class: 'kennung' }, x.aufgabe), imTester(x.aufgabe)),
               h('td', {}, a ? kurz(a.text) : '', x.falsch[0] && h('div', { class: 'klein' }, `Häufigste falsche Antwort: „${x.falsch[0][0]}“ (${x.falsch[0][1]})`)),
               h('td', { class: 'zahl' }, `${x.bearbeitet} (${x.schueler})`), h('td', { class: 'zahl' }, p(x.quote)), h('td', { class: 'zahl' }, p(x.ersterVersuch)),
               h('td', { class: 'zahl' }, s(x.dauer)), h('td', { class: 'zahl' }, s(x.vergleichDauer)), h('td', { class: 'zahl' }, x.hilfen == null ? '–' : x.hilfen.toFixed(1)),
@@ -1175,10 +1174,19 @@ function sperrenKarte() {
 }
 
 // ---------- Testklassen (ADR 0028) ----------
-const testApi = { z, tue, male: () => male(), erklaerung, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke };
+const testApi = { z, tue, male: () => male(), erklaerung, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke,
+  klassenKopf, namenKarte, klassenBetrieb, gefahrKlasse };
 
 // ---------- Aufgabentester (0.37) ----------
-const testerApi = { z, tue, male: () => male(), jetzt, ladeHerunter, setzeSperre, formatName: (f) => FORMAT_NAMEN[f] ?? f };
+const testerApi = { z, tue, male: () => male(), jetzt, ladeHerunter, setzeSperre, erklaerung, formatName: (f) => FORMAT_NAMEN[f] ?? f,
+  zurueck: (ziel) => { geheZu(ziel.tab, ziel.seite); male(); } };
+// „Im Tester öffnen“ (ADR 0103): von Meldungen, Auffälligen und der Aufgabenanalyse direkt zur Aufgabe im Aufgabentester.
+const imTester = (kennung) => aufgabeZu(kennung) && h('button', { class: 'schlicht klein-knopf', 'data-im-tester': kennung, onclick: () => {
+  const titel = { meldungen: 'Meldungen', auffaellig: 'Auffällige', analyse: 'Aufgabenanalyse' };
+  const seite = seiteVon(bereiche().find((b) => b.id === z.tab));
+  zeigeImTester(z, kennung, { tab: z.tab, seite, titel: titel[seite] ?? 'zurück' });
+  geheZu('aufgaben', 'tester'); male(); window.scrollTo?.(0, 0);
+} }, 'Im Tester öffnen');
 
 // ---------- Rahmen ----------
 // Sechs Bereiche nach Häufigkeit, jeder mit Unterseiten in einer festen Leiste (Version 0.121, ADR 0103, ersetzt die
@@ -1304,7 +1312,7 @@ function male(behalten = true) {
     kopfleiste(),
     z.fehler && h('div', { class: 'meldung fehler', role: 'alert' }, z.fehler),
     z.hinweis && h('div', { class: 'meldung warnung', id: 'hinweis' }, z.hinweis),
-    h('main', { class: z.v ? `admin bereich-${z.tab}` : '' }, z.v ? hauptansicht() : start()),
+    h('main', { class: z.v ? `admin bereich-${z.tab}${z.tab === 'aufgaben' && z.seiten?.aufgaben === 'tester' ? ' breit' : ''}` : '' }, z.v ? hauptansicht() : start()),
     h('footer', { class: 'fuss' }, versionsHinweis('lehrkraft')),
   ].filter(Boolean));
   if (gemerkt) stelleEingabenHer(gemerkt);
@@ -1326,6 +1334,12 @@ const ADMIN_STIL = `
 #mathekingdom-lehrer .teststunde-filter .reihe { gap: 8px; }
 #mathekingdom-lehrer .teststunde-filter .gezeigt { color: var(--grau); }
 #mathekingdom-lehrer main.admin { max-width: 1400px; }
+#mathekingdom-lehrer main.admin.breit { max-width: none; }
+#mathekingdom-lehrer .seitenliste.klassenwahl #neue-testklasse { margin-top: 8px; text-align: center; border: 0; border-radius: 8px; background: var(--nacht); color: #fff; }
+#mathekingdom-lehrer .simulation { border-left: 4px solid #c9c2b2; }
+#mathekingdom-lehrer .simulation.laeuft { border-left-color: var(--gut); background: #f4faf3; }
+#mathekingdom-lehrer .simulation h3 { margin: 0; }
+#mathekingdom-lehrer .klein-knopf { display: block; margin-top: 4px; padding: 2px 8px; font-size: .8rem; white-space: nowrap; }
 #mathekingdom-lehrer main.admin > section > h2:first-child, #mathekingdom-lehrer #uebersicht > .reihe h2 { margin: 0; }
 #mathekingdom-lehrer .kacheln { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 12px 0 14px; }
 #mathekingdom-lehrer .kachel { background: var(--karte); border: 1px solid #e3c46a; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
