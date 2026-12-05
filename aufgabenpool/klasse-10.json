@@ -264895,9 +264895,9 @@
      }
     ],
     "hilfen": {
-     "tipp": "Im Schrägbild wird der Kreis zur Ellipse: so breit wie der Durchmesser und halb so hoch. Die hintere Hälfte des Bodens ist verdeckt und wird gestrichelt.",
-     "beispiel": "r = 2 cm: d = 4 cm. Die Ellipse ist 4 cm breit und 2 cm hoch.",
-     "loesungsschritt": "Zeichne zuerst die untere Ellipse, dann die obere genau darüber."
+     "tipp": "Die Oberfläche ist alles, was man von außen anfassen kann: Boden, Deckel und die Seite dazwischen.",
+     "beispiel": "Eine Dose: Boden und Deckel sind Kreise, das Etikett rundherum ist der Mantel.",
+     "loesungsschritt": "Zähle die Flächen: Was ist unten, was ist oben, was ist rundherum?"
     },
     "bild": {
      "art": "koerper",

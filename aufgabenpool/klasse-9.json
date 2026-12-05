@@ -111220,9 +111220,9 @@
     }
    ],
    "hilfen": {
-    "tipp": "Teile den Umfang durch den Durchmesser. Bei jedem Kreis kommt etwa 3,14 heraus. Diese Zahl heißt π.",
-    "beispiel": "Umfang 314 cm, Durchmesser 100 cm: 314 : 100 = 3,14.",
-    "loesungsschritt": "Rechne Umfang geteilt durch Durchmesser."
+    "tipp": "Zähle zuerst die ganzen Felder im Kreis. Zwei angeschnittene Felder zählen zusammen etwa wie ein ganzes.",
+    "beispiel": "Ein Kreis bedeckt 8 ganze Felder und 8 angeschnittene: 8 + 8 : 2 = 12 Felder.",
+    "loesungsschritt": "Zähle die ganzen Felder, dann die angeschnittenen. Nimm die angeschnittenen halb und addiere."
    },
    "bild": {
     "art": "vieleck",
@@ -124045,9 +124045,9 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Schrägbild wird der Kreis zur Ellipse: so breit wie der Durchmesser und halb so hoch. Die hintere Hälfte des Bodens ist verdeckt und wird gestrichelt.",
-    "beispiel": "r = 2 cm: d = 4 cm. Die Ellipse ist 4 cm breit und 2 cm hoch.",
-    "loesungsschritt": "Zeichne zuerst die untere Ellipse, dann die obere genau darüber."
+    "tipp": "Die Oberfläche ist alles, was man von außen anfassen kann: Boden, Deckel und die Seite dazwischen.",
+    "beispiel": "Eine Dose: Boden und Deckel sind Kreise, das Etikett rundherum ist der Mantel.",
+    "loesungsschritt": "Zähle die Flächen: Was ist unten, was ist oben, was ist rundherum?"
    },
    "bild": {
     "art": "koerper",
