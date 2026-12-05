@@ -2,6 +2,12 @@
 
 Lernplattform für den Mathematikunterricht im Schulnetz. Begriffe stehen in [CONTEXT.md](CONTEXT.md), Grundsatzentscheidungen in [docs/adr/](docs/adr/). Das Setting ist eine mittelalterliche Landkarte (ADR 0010): Schlossgarten, Regionskarte mit einem Weg, Meilensteine mit Kronen (ADR 0012), Siegel, Wappen.
 
+## Phase
+
+Beta (ADR 0094): Die Aufgaben der Klassen 5 bis 10 liegen vollständig vor, Klassen arbeiten regelmäßig damit, und es wird weitergebaut. In die Klassen kommt nur eine Version, die im Schulnetz erprobt ist (VERSIONEN.md). Die Freigabe für die Fachschaft trägt 1.0. Jeder Pull Request wird von GitHub Actions geprüft (`.github/workflows/pruefung.yml`).
+
+Lizenz: CC BY-NC-SA 4.0, siehe [LICENSE](LICENSE).
+
 ## Stand
 
 | Teil | Stand |

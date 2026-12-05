@@ -1361,6 +1361,28 @@ _Avoid_: Klasse löschen (für den ersten Schritt)
 Zahlen zum Betrieb im Administrator-Dashboard, über alle Klassen und je Klasse: Starts, Versionen, Browser, technische Probleme, aktive Schüler, Alter des letzten Backups. Sie enthält keine Namen und keinen Lernstand; Lernstände sieht man im Lehrer-Dashboard.
 _Avoid_: Statistik (allein), Auswertung
 
+## Entwicklungsphasen
+
+**Alpha**:
+Die Phase bis 0.110 (Dezember 2026), in der Mathekingdom aufgebaut und nur in einzelnen Teststunden genutzt wurde. Sie endete, als die Aufgaben aller Klassenstufen 5 bis 10 vorlagen.
+_Avoid_: Prototyp, Pilot
+
+**Beta**:
+Die Phase ab 0.110 bis zum Ende des ersten Halbjahrs 2026/27, in der die Klassen der Lehrkraft regelmäßig mit Mathekingdom arbeiten, während weiter neue Funktionen und Aufgaben dazukommen. Dabei darf kein Speicherstand verloren gehen oder unbrauchbar werden, und in die Klassen kommt nur ein Stand, der die Abnahme im Schulnetz bestanden hat.
+_Avoid_: Testphase, Funktionsstopp (den gibt es in der Beta nicht)
+
+**Freigabe**:
+Der Stand, den die Mathe-Fachschaft der eigenen Schule ohne den Entwickler einrichten und nutzen kann; er trägt die Versionsnummer 1.0. Bedingungen: Lehrer-Dashboard überarbeitet, Fehler und Hindernisse aus dem Schüler-Audit der Klassen 8 bis 10 behoben, Abnahme im Schulnetz bestanden, Datenschutzkonzept von der Schulleitung abgenommen, Lizenz festgelegt, automatische Prüfung grün.
+_Avoid_: Release, Launch, Veröffentlichung
+
+**Abnahme im Schulnetz**:
+Die Erprobung einer Version im echten Schulnetz nach fester Liste (Administrator einrichten, Lehrer- und Schülerstart, Tag ohne Internet, gleichzeitiges Speichern vieler Schüler, Startdatei auf alten Schulrechnern, Schuljahreswechsel mit einer Testklasse). Eine bestandene Version trägt in VERSIONEN.md die Zeile „Im Schulnetz erprobt am …“.
+_Avoid_: Test, Probelauf
+
+**Automatische Prüfung**:
+Die Tests, die GitHub bei jeder Änderung von selbst laufen lässt, bevor sie in den Hauptstand kommt; ihr Ergebnis steht als grüner Haken oder rotes Kreuz am Pull Request.
+_Avoid_: CI, Pipeline
+
 ## Ergänzungen zum Lehrer-Dashboard
 
 - **Live-Status**: Einschätzung, wie es einem Schüler in der laufenden Stunde geht: Hilferuf, blockiert, lässt nach, beobachten, im Flow, arbeitet, inaktiv, nicht da. Blockiert ist ein Schüler nach mehreren Fehlversuchen in Folge oder wenn er lange an einer Aufgabe sitzt, auch ohne Hilferuf. „Lässt nach“ heißt: Die Quote richtiger Aufgaben ist über zwei Wegstücke hinweg deutlich gesunken; der Schüler selbst bekommt dazu keine Meldung.
