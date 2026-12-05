@@ -62,3 +62,21 @@ test('S004: Artikel vor Behältern passen („in einer Kiste“, nicht „in ein
   for (const a of aufgaben) if (/\b[Ii]n einem (Kiste|Schale|Dose|Urne|Box|Tüte|Truhe)\b|\b[Ii]n einer (Beutel|Sack|Topf|Eimer|Korb)\b/.test(JSON.stringify(a))) funde.push(a.id);
   assert.equal(funde.length, 0, zeige(funde));
 });
+
+test('S001, S002: Fragt eine Aufgabe nach Nullstelle, Fußpunkt oder Scheitel, liegt die Stelle mit einem Kästchen Rand im Gitter', () => {
+  const funde = [];
+  for (const a of aufgaben) {
+    const b = a.bild;
+    if (b?.art !== 'gitter' || !b.parabeln?.length) continue;
+    const nachNull = /Nullstelle|am Boden|Fuß|Füße|breit|Ungleichung|Tor/.test(a.text), nachScheitel = /Scheitel|höchste|tiefste|hoch/.test(a.text);
+    if (!nachNull && !nachScheitel) continue;
+    const [ox, oy] = b.ursprung ?? [0, 0], x0 = -ox, x1 = b.b - ox, y0 = -oy, y1 = b.h - oy;
+    for (const q of b.parabeln) {
+      const stellen = [[q.d, q.e]];
+      if (nachNull && q.e / q.a <= 0) { const w = Math.sqrt(-q.e / q.a); stellen.push([q.d - w, 0], [q.d + w, 0]); }
+      const raus = stellen.filter(([x, y]) => x < x0 + 0.99 || x > x1 - 0.99 || y < y0 + 0.99 || y > y1 - 0.99);
+      if (raus.length) funde.push(`${a.id}: Gitter x ${x0} bis ${x1}, y ${y0} bis ${y1}, außerhalb ${JSON.stringify(raus)}`);
+    }
+  }
+  assert.equal(funde.length, 0, zeige(funde));
+});

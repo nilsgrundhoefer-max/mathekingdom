@@ -18,6 +18,9 @@ const breite = Number(process.env.BREITE ?? 1366);
 
 const browser = await chromium.launch();
 const seite = await browser.newPage({ viewport: { width: breite, height: 900 } });
+// Version 0.112 (ADR 0096, Audit 8–10 S008): Im Audit lief der Test bei 9.8.2-P1-G-01 in die Zeitgrenze von 30 Sekunden, weil der Rechner
+// nebenher Simulationen rechnete; einzeln läuft er durch. Die längere Zeitgrenze fängt einen ausgelasteten Rechner ab.
+seite.setDefaultTimeout(90000);
 const fehler = [];
 seite.on('pageerror', (e) => fehler.push(e.message));
 await seite.addInitScript(() => { window.MK_PROBE = true; window.ergebnisse = []; window.addEventListener('message', (ev) => { if (ev.data?.mkProbeErgebnis) window.ergebnisse.push(ev.data.mkProbeErgebnis); }); });

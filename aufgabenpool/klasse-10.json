@@ -88181,7 +88181,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -88363,7 +88363,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 9,
+    "h": 12,
     "achsen": true,
     "ursprung": [
      4,
@@ -88441,7 +88441,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -88589,7 +88589,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -89020,7 +89020,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 13,
     "achsen": true,
     "ursprung": [
      4,
@@ -90010,7 +90010,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -90072,7 +90072,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -90219,7 +90219,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 9,
+    "h": 12,
     "achsen": true,
     "ursprung": [
      4,
@@ -90292,7 +90292,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -90419,11 +90419,11 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 13,
     "achsen": true,
     "ursprung": [
      4,
-     3
+     9
     ],
     "parabeln": [
      {
@@ -90481,11 +90481,11 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 13,
     "achsen": true,
     "ursprung": [
      4,
-     4
+     9
     ],
     "parabeln": [
      {
@@ -90601,7 +90601,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 13,
     "achsen": true,
     "ursprung": [
      4,
@@ -90679,7 +90679,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 14,
     "achsen": true,
     "ursprung": [
      4,
@@ -91332,8 +91332,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -91406,8 +91406,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 8,
+    "b": 9,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -91628,8 +91628,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -91966,11 +91966,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 8,
+    "b": 10,
+    "h": 10,
     "achsen": true,
     "ursprung": [
-     4,
+     5,
      4
     ],
     "parabeln": [
@@ -92248,12 +92248,12 @@
    "hoch": 2,
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
-     3
+     5
     ],
     "parabeln": [
      {
@@ -93013,8 +93013,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -93085,8 +93085,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 8,
+    "b": 10,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -93179,8 +93179,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -93264,8 +93264,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 8,
+    "b": 9,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -93437,8 +93437,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -93566,7 +93566,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -93641,11 +93641,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 8,
+    "b": 10,
+    "h": 11,
     "achsen": true,
     "ursprung": [
-     5,
+     6,
      3
     ],
     "parabeln": [
@@ -93705,11 +93705,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 7,
     "achsen": true,
     "ursprung": [
-     5,
+     6,
      3
     ],
     "parabeln": [
@@ -93809,11 +93809,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 11,
+    "h": 10,
     "achsen": true,
     "ursprung": [
-     5,
+     6,
      3
     ],
     "parabeln": [
@@ -98588,7 +98588,7 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -98742,8 +98742,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -98818,7 +98818,7 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -98896,8 +98896,8 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -98959,7 +98959,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -99079,7 +99079,7 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 14,
     "achsen": true,
     "ursprung": [
@@ -99170,7 +99170,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -99239,7 +99239,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 12,
     "achsen": true,
     "ursprung": [
@@ -103741,7 +103741,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -103832,7 +103832,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -103904,7 +103904,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -103969,7 +103969,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -104136,7 +104136,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 10,
+    "b": 11,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -104364,7 +104364,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 11,
     "achsen": true,
     "ursprung": [
@@ -104430,11 +104430,11 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
-     3
+     4
     ],
     "parabeln": [
      {
@@ -104505,7 +104505,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 10,
+    "b": 12,
     "h": 14,
     "achsen": true,
     "ursprung": [
@@ -104596,7 +104596,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -104933,7 +104933,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 11,
+    "b": 12,
     "h": 11,
     "achsen": true,
     "ursprung": [
@@ -105283,8 +105283,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 8,
+    "b": 9,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -105634,7 +105634,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -105840,7 +105840,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -106055,11 +106055,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 10,
     "achsen": true,
     "ursprung": [
-     4,
+     5,
      3
     ],
     "parabeln": [
@@ -106863,8 +106863,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -106958,7 +106958,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -107055,8 +107055,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -107157,7 +107157,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -107234,7 +107234,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -107324,12 +107324,12 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
-     3
+     4
     ],
     "parabeln": [
      {
@@ -108546,7 +108546,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 13,
     "achsen": true,
     "ursprung": [
@@ -108607,7 +108607,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -108766,7 +108766,7 @@
    "einheit": "m",
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -109095,12 +109095,12 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 8,
     "achsen": true,
     "ursprung": [
-     5,
-     3
+     6,
+     4
     ],
     "parabeln": [
      {
@@ -109200,7 +109200,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -109268,7 +109268,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -109346,7 +109346,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 10,
+    "b": 13,
     "h": 12,
     "achsen": true,
     "ursprung": [
@@ -140506,7 +140506,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 9,
+    "h": 12,
     "achsen": true,
     "ursprung": [
      4,
@@ -140599,7 +140599,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -140666,8 +140666,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -140726,7 +140726,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -140791,8 +140791,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 8,
+    "b": 10,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -140889,7 +140889,7 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 11,
+    "b": 13,
     "h": 14,
     "achsen": true,
     "ursprung": [
@@ -140999,11 +140999,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 8,
+    "b": 11,
+    "h": 11,
     "achsen": true,
     "ursprung": [
-     5,
+     6,
      4
     ],
     "parabeln": [
@@ -141092,11 +141092,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 8,
     "achsen": true,
     "ursprung": [
-     5,
+     6,
      3
     ],
     "parabeln": [
@@ -141209,7 +141209,7 @@
    "was": "nullstelle",
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 10,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -148614,8 +148614,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -149039,8 +149039,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 9,
     "achsen": true,
     "ursprung": [
      4,
@@ -149535,12 +149535,12 @@
    "hoch": 2,
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 9,
+    "b": 10,
+    "h": 12,
     "achsen": true,
     "ursprung": [
-     5,
-     5
+     6,
+     8
     ],
     "parabeln": [
      {
@@ -156441,7 +156441,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 7,
     "achsen": true,
     "ursprung": [
@@ -156524,8 +156524,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -157087,11 +157087,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 7,
     "achsen": true,
     "ursprung": [
-     4,
+     5,
      3
     ],
     "parabeln": [
@@ -158172,8 +158172,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 10,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
@@ -158295,8 +158295,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 7,
+    "b": 9,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -158503,8 +158503,8 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
-    "h": 8,
+    "b": 9,
+    "h": 11,
     "achsen": true,
     "ursprung": [
      4,
@@ -158872,11 +158872,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 7,
     "achsen": true,
     "ursprung": [
-     4,
+     5,
      3
     ],
     "parabeln": [
@@ -158965,11 +158965,11 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
-    "h": 7,
+    "b": 11,
+    "h": 9,
     "achsen": true,
     "ursprung": [
-     4,
+     5,
      3
     ],
     "parabeln": [
@@ -164168,11 +164168,11 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 8,
     "achsen": true,
     "ursprung": [
      4,
-     3
+     4
     ],
     "parabeln": [
      {
@@ -164233,7 +164233,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 8,
     "achsen": true,
     "ursprung": [
@@ -164303,7 +164303,7 @@
    "einheit": "m",
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 13,
     "achsen": true,
     "ursprung": [
@@ -164369,7 +164369,7 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 7,
+    "h": 10,
     "achsen": true,
     "ursprung": [
      4,
@@ -164653,7 +164653,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 9,
     "achsen": true,
     "ursprung": [
@@ -164734,7 +164734,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 9,
+    "b": 11,
     "h": 13,
     "achsen": true,
     "ursprung": [
@@ -164826,7 +164826,7 @@
    },
    "bild": {
     "art": "gitter",
-    "b": 8,
+    "b": 9,
     "h": 12,
     "achsen": true,
     "ursprung": [
@@ -164901,11 +164901,11 @@
    "bild": {
     "art": "gitter",
     "b": 8,
-    "h": 8,
+    "h": 14,
     "achsen": true,
     "ursprung": [
      4,
-     4
+     10
     ],
     "parabeln": [
      {
@@ -245935,7 +245935,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -246012,7 +246012,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -246158,7 +246158,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -246218,7 +246218,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 9,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
@@ -246585,7 +246585,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 10,
+     "h": 13,
      "achsen": true,
      "ursprung": [
       4,
@@ -247308,7 +247308,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -247369,7 +247369,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 10,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
@@ -247437,7 +247437,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -247566,7 +247566,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 9,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
@@ -247956,7 +247956,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -248506,7 +248506,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 13,
      "achsen": true,
      "ursprung": [
       4,
@@ -248793,11 +248793,11 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
-      3
+      8
      ],
      "parabeln": [
       {
@@ -249218,11 +249218,11 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
-      3
+      6
      ],
      "parabeln": [
       {
@@ -249727,7 +249727,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 14,
      "achsen": true,
      "ursprung": [
       4,
@@ -250032,7 +250032,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
@@ -250136,11 +250136,11 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
-      4
+      7
      ],
      "parabeln": [
       {
@@ -250798,7 +250798,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -250866,8 +250866,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -251076,8 +251076,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -251380,8 +251380,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -251931,11 +251931,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 8,
+     "b": 11,
+     "h": 11,
      "achsen": true,
      "ursprung": [
-      5,
+      6,
       4
      ],
      "parabeln": [
@@ -252063,8 +252063,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 8,
+     "b": 9,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -252129,8 +252129,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -252194,8 +252194,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 8,
+     "b": 10,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -252250,8 +252250,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 10,
-     "h": 7,
+     "b": 11,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -252316,8 +252316,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -252382,7 +252382,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -252446,11 +252446,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 9,
+     "b": 10,
+     "h": 12,
      "achsen": true,
      "ursprung": [
-      5,
+      6,
       3
      ],
      "parabeln": [
@@ -252511,8 +252511,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -252625,11 +252625,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 8,
      "achsen": true,
      "ursprung": [
-      4,
+      5,
       3
      ],
      "parabeln": [
@@ -252844,8 +252844,8 @@
     "hoch": 2,
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -252954,7 +252954,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -253106,8 +253106,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -253199,8 +253199,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -253294,8 +253294,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -253361,8 +253361,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -253426,8 +253426,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -253672,8 +253672,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -253737,8 +253737,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -253950,11 +253950,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 7,
+     "b": 9,
+     "h": 10,
      "achsen": true,
      "ursprung": [
-      4,
+      5,
       3
      ],
      "parabeln": [
@@ -254395,7 +254395,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -254457,7 +254457,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -254544,8 +254544,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 9,
-     "h": 7,
+     "b": 10,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -254629,7 +254629,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 9,
      "achsen": true,
      "ursprung": [
       4,
@@ -254795,8 +254795,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 8,
+     "b": 9,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -254979,7 +254979,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -255444,7 +255444,7 @@
     "was": "nullstelle",
     "bild": {
      "art": "gitter",
-     "b": 10,
+     "b": 12,
      "h": 14,
      "achsen": true,
      "ursprung": [
@@ -255578,7 +255578,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -255646,7 +255646,7 @@
     "was": "nullstelle",
     "bild": {
      "art": "gitter",
-     "b": 11,
+     "b": 12,
      "h": 9,
      "achsen": true,
      "ursprung": [
@@ -255710,7 +255710,7 @@
     "was": "nullstelle",
     "bild": {
      "art": "gitter",
-     "b": 9,
+     "b": 10,
      "h": 7,
      "achsen": true,
      "ursprung": [
@@ -256026,11 +256026,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
+     "b": 9,
      "h": 9,
      "achsen": true,
      "ursprung": [
-      4,
+      5,
       5
      ],
      "parabeln": [
@@ -256542,7 +256542,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 7,
+     "h": 8,
      "achsen": true,
      "ursprung": [
       4,
@@ -256708,7 +256708,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 8,
+     "h": 11,
      "achsen": true,
      "ursprung": [
       4,
@@ -256822,8 +256822,8 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 10,
-     "h": 7,
+     "b": 11,
+     "h": 10,
      "achsen": true,
      "ursprung": [
       4,
@@ -256906,7 +256906,7 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
+     "b": 9,
      "h": 7,
      "achsen": true,
      "ursprung": [
@@ -257006,7 +257006,7 @@
     "bild": {
      "art": "gitter",
      "b": 8,
-     "h": 9,
+     "h": 12,
      "achsen": true,
      "ursprung": [
       4,
@@ -257208,11 +257208,11 @@
     },
     "bild": {
      "art": "gitter",
-     "b": 8,
-     "h": 8,
+     "b": 10,
+     "h": 11,
      "achsen": true,
      "ursprung": [
-      4,
+      5,
       4
      ],
      "parabeln": [
