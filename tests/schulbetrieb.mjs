@@ -65,10 +65,10 @@ export async function richteSchuleEin(browser, { basis, wurzel, klasse = '5a', v
   await admin.click('#weiter');
   await admin.waitForSelector('#neues-kuerzel');
   await admin.fill('#neues-kuerzel', 'NG'); await admin.click('#lehrkraft-anlegen'); await admin.waitForSelector('[data-admin="NG"]');
-  await admin.click('[data-tab="schule"]');
+  await admin.click('[data-tab="schule"]'); await admin.click('[data-seite="startdateien"]');
   await admin.click('#schueler-startdatei-ablegen');
   await admin.waitForFunction(() => document.getElementById('hinweis')?.textContent.includes('kopieren'));
-  await admin.click('[data-tab="klassen"]');
+  await admin.click('[data-tab="klassen"]'); await admin.click('[data-seite="klassen"]');
   await admin.fill('#neue-klasse', klasse);
   await admin.click('#klasse-anlegen');
   await admin.waitForSelector(`[data-lehrkraft="${klasse}|NG"]`);

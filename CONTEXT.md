@@ -1272,7 +1272,18 @@ _Avoid_: Administratorrechte
 
 **Administrator-Dashboard**:
 Die dritte Anwendung neben Schüler- und Lehrer-Dashboard, nur für Administratoren. Mit ihr beginnt die Einrichtung.
-_Avoid_: Verwaltung, Klasse (das ist ein Bereich im Lehrer-Dashboard)
+_Avoid_: Verwaltung, Admin-Board
+
+**Bereich (Administrator-Dashboard)**:
+Einer der sechs Teile des Administrator-Dashboards, geordnet danach, wie oft der Administrator ihn braucht: Übersicht (was jetzt Aufmerksamkeit braucht), Aufgaben (Aufgabenmeldungen, Auffällige Aufgaben, Aufgabentester, Gesperrte Aufgaben), Teststunden (Teststunde mit Export, Feedback, Aufgabenanalyse, je Aufgabentyp, Testklassen), Klassen (Klassen, Schüler, Lehrkräfte, Aufgelöste Klassen), Betrieb (Nutzungsstatistik, Backups, Betriebsprotokoll) und Schule (Schuljahr und Schuljahreswechsel, Pfade und Startdateien, Schlüssel). Nach dem Start erscheint die Übersicht.
+_Avoid_: Reiter, Tab
+
+**Unterseite**:
+Ein Teil eines Bereichs im Administrator-Dashboard, der genau eine Sache zeigt, etwa „Aufgabenmeldungen“ unter Aufgaben. Die Unterseiten eines Bereichs stehen mit Zählern in einer festen Leiste unter den Bereichen; aufgeklappt oder zugeklappt wird im Administrator-Dashboard nichts.
+_Avoid_: Karte, Abschnitt
+
+**Klassenseite**:
+Die Seite im Administrator-Dashboard, die alles zu einer einzigen Klasse zeigt: Lehrkräfte, Namen, Schülercodes und PINs, Münzgabe, Klassenwechsel, Feedbackabfrage, letztes Backup samt Wiederherstellen und die Probleme dieser Klasse. Auflösen und Löschen stehen abgesetzt ganz unten. Die Übersichten über alle Klassen bleiben unter Betrieb und Teststunden.
 
 **Kürzel**:
 Das Lehrerkürzel, mit dem der Administrator eine Lehrkraft anlegt; jede Lehrkraft hat einen eigenen Schlüssel.
@@ -1339,7 +1350,7 @@ Ein weiteres Fenster oder ein weiterer Tab im selben Browser, in dem sich dersel
 _Avoid_: Doppelanmeldung (das ist der Doppelklick beim Anmelden, den das Dashboard einfach ignoriert)
 
 **Aufgabentester**:
-Die Karte im Admin-Dashboard unter Aufgaben, in der der Administrator jede Aufgabe einmal so sieht und bedient, wie ein Schüler sie sieht, mit Lösung, typischen Fehlern und Aufgabenkennung daneben. Er hakt sie als kontrolliert ab, meldet einen Fehler oder überspringt sie.
+Die Unterseite im Administrator-Dashboard unter Aufgaben, in der der Administrator jede Aufgabe einmal so sieht und bedient, wie ein Schüler sie sieht, mit Lösung, typischen Fehlern und Aufgabenkennung daneben. Er hakt sie als kontrolliert ab, meldet einen Fehler oder überspringt sie.
 _Avoid_: Aufgabenprüfung, Testmodus
 
 **Kontrolliert**:

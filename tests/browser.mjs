@@ -1470,6 +1470,8 @@ async function weiter(seite, wahl = '#weiter') {
   admin.on('pageerror', (e) => fehler.push(`admin: ${e.message}`));
   let antwort = ''; // für Rückfragen, bei denen man etwas eintippt
   admin.on('dialog', (dlg) => dlg.accept(dlg.type() === 'prompt' ? antwort : undefined));
+  // Bereich und Unterseite öffnen (Version 0.121, ADR 0103).
+  const geh = async (tab, seite) => { await admin.click(`[data-tab="${tab}"]`); if (seite) await admin.click(`[data-seite="${seite}"]`); };
   await admin.goto(`${basis}dist/Mathekingdom-Admin.html`);
   await admin.waitForSelector('#wahl-persoenlich');
   for (const [art, pfad] of [['persoenlich', 'P'], ['schueler', 'S'], ['lehrer', 'L']]) { await waehle(admin, pfad); await admin.click(`#wahl-${art}`); await admin.waitForSelector(`#wahl-${art}.schlicht`); }
@@ -1480,20 +1482,20 @@ async function weiter(seite, wahl = '#weiter') {
   assert.ok(await lies(admin, 'L/Mathekingdom/schulverzeichnis.json'));
   for (const k of ['NG', 'HR']) { await admin.fill('#neues-kuerzel', k); await admin.click('#lehrkraft-anlegen'); await admin.waitForSelector(`[data-admin="${k}"]`); }
   assert.ok(JSON.parse(await lies(admin, 'L/Mathekingdom/NG/lehrer.json')).schluessel.privat);
-  await admin.click('[data-tab="schule"]');
+  await geh('schule', 'startdateien');
   await admin.fill('#pfad-schueler', 'S:\\Mathekingdom');
   await admin.fill('#pfad-lehrer', 'L:\\Mathekingdom');
   await admin.click('#pfade-speichern');
   await admin.waitForSelector('#hinweis');
   await admin.click('#schueler-startdatei-ablegen');
   await admin.waitForFunction(() => document.getElementById('hinweis')?.textContent.includes('kopieren'));
-  await admin.click('[data-tab="klassen"]');
+  await geh('klassen', 'klassen');
   await admin.fill('#neue-klasse', '5a');
   await admin.click('#klasse-anlegen');
   await admin.waitForSelector('[data-lehrkraft="5a|NG"]');
   await admin.check('[data-lehrkraft="5a|NG"]');
   await admin.waitForFunction(() => document.querySelector('[data-lehrkraft="5a|NG"]')?.checked);
-  await admin.click('[data-namen="5a"]');
+  await admin.click('[data-klasse-wahl="5a"]');
   await admin.fill('#namen', 'Lena Müller\nTim Schmidt');
   await admin.click('#codes');
   await admin.waitForFunction(() => document.querySelectorAll('#namen-karte td.code.pin').length === 2 && ![...document.querySelectorAll('#namen-karte td.code.pin')].some((t) => t.textContent === '…'));
@@ -1722,8 +1724,8 @@ async function weiter(seite, wahl = '#weiter') {
 
   // Münzgabe (ADR 0027): Der Administrator schickt Lena 500 Münzen. Sie kommen als Brief, gutgeschrieben beim Öffnen.
   // Eine zweite Gabe zieht er zurück, bevor sie geöffnet ist. Die Lehrkraft sieht die Gabe im Schülerprofil.
-  await admin.click('[data-tab="klassen"]');
-  await admin.click('[data-namen="5a"]');
+  await geh('klassen', 'klassen');
+  await admin.click('[data-klasse-wahl="5a"]');
   await admin.waitForSelector(`[data-muenzen="${code}"]`);
   await admin.click(`[data-muenzen="${code}"]`);
   await admin.check('input[name="gabe-muenzen"][value="500"]');
@@ -1780,7 +1782,7 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.waitForFunction(() => /Briefe? zurückgezogen/.test(document.getElementById('hinweis')?.textContent ?? ''));
   assert.equal(Object.values(JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5a/klasse.json`)).einst.muenzgaben).flat().filter((g) => g.anKlasse).length, 0);
   // Teststunde (ADR 0042): Feedback je Klasse einschalten, Aufgabenanalyse von heute, Export ohne Namen und Codes.
-  await admin.click('[data-tab="aufgaben"]');
+  await geh('teststunden', 'feedback');
   await admin.waitForSelector('#teststunde');
   await admin.check('[data-feedback-an="5a"]');
   await admin.waitForFunction(() => /Feedbackfragen in Klasse 5a: an, nach jeder 5\. Aufgabe/.test(document.getElementById('hinweis')?.textContent ?? ''));
@@ -1788,9 +1790,10 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.waitForFunction(() => /nach jeder 10\. Aufgabe/.test(document.getElementById('hinweis')?.textContent ?? ''));
   assert.deepEqual(JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5a/klasse.json`)).einst.feedback, { an: true, alle: 10 });
   assert.deepEqual(JSON.parse(JSON.parse(await lies(admin, `S/Mathekingdom/${jahr}/5a/klassendatei.json`)).inhalt).feedback, { an: true, alle: 10 });
+  await admin.locator('#feedback').screenshot(bilder ? { path: `${bilder}/admin-feedback.png` } : {});
+  await geh('teststunden', 'analyse');
   await admin.waitForSelector('#aufgabenanalyse');
   await admin.locator('#teststunde').screenshot(bilder ? { path: `${bilder}/admin-teststunde.png` } : {});
-  await admin.locator('#feedback').screenshot(bilder ? { path: `${bilder}/admin-feedback.png` } : {});
   await admin.locator('#aufgabenanalyse').screenshot(bilder ? { path: `${bilder}/admin-aufgabenanalyse.png` } : {});
   const [download] = await Promise.all([admin.waitForEvent('download'), admin.click('#teststunde-export')]);
   const export_ = readFileSync(await download.path(), 'utf8');
@@ -1812,6 +1815,7 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.locator('#teststunde').screenshot(bilder ? { path: `${bilder}/admin-teststunde-filter.png` } : {});
   await admin.selectOption('#analyse-version', '');
   await admin.selectOption('#analyse-zeitraum', 'heute');
+  await geh('teststunden', 'feedback');
   await admin.uncheck('[data-feedback-an="5a"]');
   await admin.waitForFunction(() => /Feedbackfragen in Klasse 5a: aus/.test(document.getElementById('hinweis')?.textContent ?? ''));
   // Lehrkraft: Belohnung des Sonderauftrags für die Klasse auf 250 stellen, Münzgabe im Schülerprofil sehen.
@@ -1859,11 +1863,11 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await lehrer.innerText('#meldungen'), /offen/);
 
   // Klassenwechsel im Schuljahr (0.62, ADR 0054): Mara kommt neu in die 5a und zieht nach 5c, sein alter Code führt zum neuen.
-  await admin.click('[data-tab="klassen"]');
+  await geh('klassen', 'klassen');
   await admin.fill('#neue-klasse', '5c');
   await admin.click('#klasse-anlegen');
-  await admin.waitForSelector('[data-namen="5c"]');
-  await admin.click('[data-namen="5a"]');
+  await admin.waitForSelector('[data-klasse-wahl="5c"]');
+  await admin.click('[data-klasse-wahl="5a"]');
   await admin.fill('#namen', 'Mara Wechsel');
   await admin.click('#codes');
   await admin.waitForFunction(() => document.querySelectorAll('#namen-karte td.code.pin').length === 3 && ![...document.querySelectorAll('#namen-karte td.code.pin')].some((t) => t.textContent === '…'));
@@ -1897,7 +1901,7 @@ async function weiter(seite, wahl = '#weiter') {
   }
 
   // Administrator: neues Schuljahr, 5a wird 6a, Mara wiederholt die 5 in der 5c.
-  await admin.click('[data-tab="schule"]');
+  await geh('schule', 'schuljahr');
   await admin.fill('#neues-schuljahr', naechstes);
   await admin.click('#schuljahr-anlegen');
   await admin.waitForSelector('#uebernahme-start');
@@ -1922,21 +1926,19 @@ async function weiter(seite, wahl = '#weiter') {
 
   // Klasse 5b für HR im laufenden Schuljahr (bis 0.119 kam sie aus alten Lehrerdaten; den Umzug aus 0.20 gibt es seit 0.120
   // nicht mehr, ADR 0102). Nach der Übernahme zeigt das Administrator-Dashboard das neue Schuljahr, also erst zurückschalten.
-  await admin.click('[data-tab="schule"]');
-  await admin.selectOption('#schuljahr-wahl', jahr);
-  await admin.click('[data-tab="klassen"]');
+  await admin.selectOption('#schuljahr-wahl', jahr); // in der Kopfleiste (ADR 0103)
+  await geh('klassen', 'klassen');
   await admin.fill('#neue-klasse', '5b');
   await admin.click('#klasse-anlegen');
   await admin.waitForSelector('[data-lehrkraft="5b|HR"]');
   await admin.check('[data-lehrkraft="5b|HR"]');
   await admin.waitForFunction(() => document.querySelector('[data-lehrkraft="5b|HR"]')?.checked);
-  await admin.click('[data-namen="5b"]');
+  await admin.click('[data-klasse-wahl="5b"]');
   await admin.fill('#namen', 'Ali Alt');
   await admin.click('#codes');
   await admin.waitForFunction(() => document.querySelectorAll('#namen-karte td.code.pin').length === 1 && ![...document.querySelectorAll('#namen-karte td.code.pin')].some((t) => t.textContent === '…'));
   for (let i = 0; i < 50 && !(await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`)); i++) await admin.waitForTimeout(100);
   assert.ok(await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`));
-  await admin.click('[data-tab="schule"]');
   await admin.selectOption('#schuljahr-wahl', naechstes);
 
   // Betrieb (ADR 0025): Backups und Betriebsprotokoll aller Klassen, Sichern und Wiederherstellen.
@@ -1947,24 +1949,29 @@ async function weiter(seite, wahl = '#weiter') {
     const strom = await (await o.getFileHandle(teile.at(-1), { create: true })).createWritable();
     await strom.write(t); await strom.close();
   }, [pfad, text]);
-  await admin.click('[data-tab="schule"]');
   await admin.selectOption('#schuljahr-wahl', jahr);
-  await admin.click('[data-tab="betrieb"]');
+  assert.equal(await admin.locator('#anderes-jahr').count(), 0);
+  await geh('betrieb', 'backups');
   await admin.waitForSelector('[data-sichern="5a"]', { timeout: 15000 });
   await admin.click('[data-sichern="5a"]');
   await admin.waitForFunction(() => /Klasse 5a gesichert/.test(document.getElementById('hinweis')?.textContent ?? ''));
+  await geh('betrieb', 'protokoll');
   await admin.waitForSelector('#protokoll');
   await admin.uncheck('#protokoll-probleme');
   await admin.waitForFunction(() => /Lehrkraft NG/.test(document.getElementById('protokoll')?.textContent ?? ''));
   assert.match(await admin.innerText('#protokoll'), /Lena Müller/);
   // Nutzungsstatistik: je Klasse und für alle, ohne Namen.
+  await geh('betrieb', 'nutzung');
   await admin.waitForSelector('[data-nutzung="5a"]');
   assert.match(await admin.innerText('#nutzung'), /Alle Klassen/);
   assert.doesNotMatch(await admin.innerText('#nutzung'), /Lena/);
   await foto(admin, 'admin-betrieb');
   const pfadLena = `S/Mathekingdom/${jahr}/5a/${code}.json`;
   await schreibe(pfadLena, JSON.stringify({ ...JSON.parse(await lies(admin, pfadLena)), muenzen: 99999 }));
-  await admin.selectOption('#backup-klasse', '5a');
+  // Wiederhergestellt wird auf der Klassenseite (ADR 0103).
+  await geh('klassen', 'klassen');
+  await admin.click('[data-klasse-wahl="5a"]');
+  await admin.click('#wiederherstellen-karte summary');
   await admin.waitForSelector('#backup-schueler');
   await admin.selectOption('#backup-schueler', code);
   await admin.click('#wiederherstellen');
@@ -1978,9 +1985,9 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5a/klasse.json`)).namen[code], 'Lena Müller');
 
   // Neue PIN und Schüler endgültig löschen: Tim mit Speicherstand und Backup.
-  await admin.click('[data-tab="klassen"]');
-  await admin.click('[data-namen="5a"]');
-  await admin.waitForSelector('#namen-karte [data-loeschen]');
+  await geh('klassen', 'klassen');
+  await admin.click('[data-klasse-wahl="5a"]');
+  await admin.waitForSelector('#namen-karte [data-loeschen]', { state: 'attached' });
   const tim = await admin.locator('#namen-karte tr', { hasText: 'Tim Schmidt' }).locator('td.code').first().innerText();
   const timPin = JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5a/klasse.json`)).pins[tim].pin;
   await admin.click(`[data-neue-pin="${tim}"]`);
@@ -1989,11 +1996,13 @@ async function weiter(seite, wahl = '#weiter') {
   const bstempel = (await admin.evaluate(async ([j]) => { let o = await navigator.storage.getDirectory(); for (const t of ['L', 'Mathekingdom', j, '5a', 'backup']) o = await o.getDirectoryHandle(t); const n = []; for await (const [x] of o.entries()) n.push(x); return n.sort(); }, [jahr])).at(-1);
   await schreibe(`L/Mathekingdom/${jahr}/5a/backup/${bstempel}/${tim}.json`, JSON.stringify({ code: tim }));
   antwort = 'FALSCH';
+  await admin.click(`[data-mehr="${tim}"]`); // Entfernen und Löschen stehen unter „Mehr ▾“
   await admin.click(`[data-loeschen="${tim}"]`);
   await admin.waitForSelector('.meldung.fehler');
   assert.ok(await lies(admin, `S/Mathekingdom/${jahr}/5a/${tim}.json`));
   antwort = tim;
-  await admin.waitForSelector(`[data-loeschen="${tim}"]`);
+  await admin.waitForSelector(`[data-mehr="${tim}"]`);
+  await admin.click(`[data-mehr="${tim}"]`);
   await admin.click(`[data-loeschen="${tim}"]`);
   await admin.waitForFunction(() => /ist gelöscht/.test(document.getElementById('hinweis')?.textContent ?? ''));
   assert.equal(await lies(admin, `S/Mathekingdom/${jahr}/5a/${tim}.json`), null);
@@ -2003,7 +2012,9 @@ async function weiter(seite, wahl = '#weiter') {
   // Lehrkraft löschen: HR ist allein in 5b. Die Klassendatei von 5b wird vom Administrator neu unterschrieben.
   const vorher5b = await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`);
   antwort = 'HR';
-  await admin.click('[data-lehrkraft-loeschen="HR"]');
+  await geh('klassen', 'lehrkraefte');
+  await admin.selectOption('#lehrkraft-loeschen-wahl', 'HR');
+  await admin.click('#lehrkraft-loeschen');
   await admin.waitForFunction(() => /Lehrkraft HR gelöscht.*Ohne Lehrkraft: 5b/.test(document.getElementById('hinweis')?.textContent ?? ''));
   assert.notEqual(await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`), vorher5b);
   assert.equal(await lies(admin, 'L/Mathekingdom/HR/lehrer.json'), null);
@@ -2011,7 +2022,9 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(vNachher.lehrkraefte.HR, undefined);
   assert.deepEqual(vNachher.klassen[jahr]['5b'].lehrkraefte, []);
 
-  // Klasse auflösen, dann ihre Daten löschen.
+  // Klasse auflösen (unten auf der Klassenseite), dann ihre Daten löschen (unter „Aufgelöste“).
+  await geh('klassen', 'klassen');
+  await admin.click('[data-klasse-wahl="5b"]');
   await admin.click('[data-aufloesen="5b"]');
   await admin.waitForSelector('[data-daten-loeschen="5b"]');
   await foto(admin, 'admin-klassen');
@@ -2027,22 +2040,31 @@ async function weiter(seite, wahl = '#weiter') {
   }
   await admin.click('[data-tab="uebersicht"]');
   await admin.waitForSelector('#uebersicht');
-  assert.match(await admin.innerText('#uebersicht'), /1 offene Aufgabenmeldung/);
-  assert.match(await admin.innerText('#uebersicht'), /1 auffällige Aufgabe/);
+  assert.equal(await admin.getAttribute('#kachel-meldungen', 'data-zahl'), '1');
+  assert.match(await admin.innerText('#kachel-meldungen'), /offene Meldung/);
+  assert.equal(await admin.getAttribute('#kachel-auffaellig', 'data-zahl'), '1');
+  assert.match(await admin.innerText('#kachel-lehrkraft'), /5c/, 'Klasse ohne Lehrkraft steht in der Kachel');
+  assert.match(await admin.innerText('#kachel-feedback'), /✓ 0/, 'nichts zu tun: graue Kachel bleibt stehen');
   await foto(admin, 'admin-uebersicht');
 
-  // Aufgaben: Meldung ansehen, Aufgabe sperren, als behoben markieren.
-  await admin.click('[data-tab="aufgaben"]');
+  // Aufgaben: Meldung ansehen (Sprung aus der Kachel), Aufgabe sperren, als behoben markieren.
+  await admin.click('[data-sprung="kachel-meldungen"]');
+  await admin.waitForSelector('[data-tab="aufgaben"].aktiv');
   await admin.waitForSelector(`[data-meldung="${gemeldet}"]`, { timeout: 15000 });
   assert.match(await admin.innerText(`[data-meldung="${gemeldet}"]`), /NG \(5a\): Lösung falsch\. Die Lösung im Pool stimmt nicht/);
   await admin.check(`[data-sperre="${gemeldet}"]`);
+  await geh('aufgaben', 'gesperrt');
   await admin.waitForFunction(([k]) => [...document.querySelectorAll('#gesperrt code')].some((c) => c.textContent === k), [gemeldet]);
   assert.deepEqual(JSON.parse(JSON.parse(await lies(admin, 'S/Mathekingdom/schulverzeichnis.json')).inhalt).gesperrt, [gemeldet]);
-  await foto(admin, 'admin-aufgaben');
+  await geh('aufgaben', 'auffaellig');
   await admin.waitForSelector(`[data-auffaellig="${auffaellig.id}"]`);
   assert.match(await admin.innerText(`[data-auffaellig="${auffaellig.id}"]`), /5 Schüler antworten „424242“/);
-  assert.match(await admin.innerText('#aufgabentypen'), /Zahl eingeben/);
   if (bilder) await admin.locator('#auffaellig').screenshot({ path: `${bilder}/${String(++nr).padStart(2, '0')}-admin-auffaellig.png` });
+  await geh('teststunden', 'typen');
+  assert.match(await admin.innerText('#aufgabentypen'), /Zahl eingeben/);
+  await geh('aufgaben', 'meldungen');
+  await admin.waitForSelector(`[data-meldung="${gemeldet}"]`, { timeout: 15000 });
+  await foto(admin, 'admin-aufgaben');
   const [exportDatei] = await Promise.all([admin.waitForEvent('download'), admin.click('#meldungen-export')]);
   assert.match(readFileSync(await exportDatei.path(), 'utf8'), new RegExp(`## ${gemeldet.replace(/\./g, '\\.')} \\(gesperrt\\)[\\s\\S]*Lösung im Pool`));
   await admin.selectOption(`[data-status="${gemeldet}"]`, 'behoben');
@@ -2056,7 +2078,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await lehrer.innerText('#meldungen'), /gesperrt/);
 
   // Testklasse mit simulierten Schülern (ADR 0028): anlegen mit Vorlauf, live simulieren, im Lehrer-Dashboard sehen, anhalten.
-  await admin.click('[data-tab="klassen"]');
+  await geh('teststunden', 'testklassen');
   await admin.waitForSelector('#test-anlegen');
   await admin.fill('#test-name', '5t');
   await admin.selectOption('#test-lehrkraft', 'NG');
@@ -2093,11 +2115,16 @@ async function weiter(seite, wahl = '#weiter') {
   // Probe-Codes ohne Anmeldung stehen nicht im Sitzplan (B22).
   assert.doesNotMatch(await lehrer.innerText('.sitzplan'), /Probe \d/);
   // Testklassen zählen nicht in der Nutzungsstatistik.
-  await admin.click('[data-tab="betrieb"]');
+  await geh('betrieb', 'nutzung');
   await admin.waitForSelector('#nutzung');
   assert.equal(await admin.locator('[data-nutzung="5t"]').count(), 0);
+  // Unter Klassen stehen Testklassen nicht; dafür meldet die Übersicht die laufende Simulation.
+  await geh('klassen', 'klassen');
+  assert.equal(await admin.locator('[data-klasse-wahl="5t"]').count(), 0);
+  await geh('uebersicht');
+  await admin.waitForFunction(() => /Testklasse 5t läuft/.test(document.getElementById('faellig')?.textContent ?? ''));
   // Die Aufgabenanalyse lässt eine Testklasse gezielt wählen (ADR 0042).
-  await admin.click('[data-tab="aufgaben"]');
+  await geh('teststunden', 'analyse');
   await admin.waitForSelector('#analyse-klasse');
   await admin.selectOption('#analyse-klasse', '5t');
   await admin.waitForFunction(() => /Klasse 5t \(Testklasse\)/.test(document.getElementById('teststunde')?.textContent ?? ''));
@@ -2107,36 +2134,37 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await admin.innerText('#teststunde'), /Klasse 5t \(Testklasse\), das ganze Schuljahr/);
   await admin.locator('#aufgabenanalyse').screenshot(bilder ? { path: `${bilder}/admin-aufgabenanalyse-testklasse.png` } : {});
   await admin.selectOption('#analyse-klasse', '');
-  await admin.click('[data-tab="klassen"]');
+  await geh('teststunden', 'testklassen');
   await admin.waitForSelector('#sim-anhalten');
   await admin.click('#sim-anhalten');
   await admin.waitForFunction(() => /Simulation in 5t beendet/.test(document.getElementById('hinweis')?.textContent ?? ''));
   assert.equal(JSON.parse(await lies(admin, `S/Mathekingdom/${jahr}/5t/${ersterBot}.json`)).aktiv, null);
 
   // Administrator nach dem Neuladen: ohne Laufwerkswahl gleich in die Übersicht, mit grünem Schild (Version 0.32).
-  // Dabei anfangs alles zugeklappt, eine Karte allein im Reiter offen; der Zustand bleibt nach dem Neuladen.
-  await admin.evaluate(() => localStorage.setItem('mk-aufgeklappt-admin', '{}'));
+  // Seit 0.121 (ADR 0103) klappt nichts mehr auf und zu: feste Kopfleiste, Bereiche und Unterseiten mit Zählern.
   await admin.reload();
   await admin.waitForSelector('nav.bereiche');
   assert.equal(await admin.innerText('#laufwerke'), '✓ Laufwerke verbunden');
   assert.match(await admin.getAttribute('#laufwerke', 'title'), /Persönliches Lehrerlaufwerk: Ordner „P“, Administrator-Schlüssel gefunden/);
-  await admin.waitForSelector('#uebersicht.klappbar:not(.zu)');
-  await admin.click('[data-tab="aufgaben"]');
-  await admin.waitForSelector('#aufgabenmeldungen.klappbar.zu');
-  assert.equal(await admin.locator('main section.klappbar:not(.zu)').count(), 0);
-  assert.ok(!(await admin.isVisible('#aufgabenmeldungen #meldungen-leer, #aufgabenmeldungen table')));
-  await foto(admin, 'admin-aufgaben-zugeklappt');
-  await admin.click('#aufgabenmeldungen h2');
-  await admin.waitForSelector('#aufgabenmeldungen.klappbar:not(.zu)');
-  await admin.reload();
-  await admin.waitForSelector('nav.bereiche');
-  await admin.click('[data-tab="aufgaben"]');
-  await admin.waitForSelector('#aufgabenmeldungen.klappbar:not(.zu)');
-  assert.ok(await admin.locator('#auffaellig.klappbar.zu').count());
-  await admin.click('#alle-auf');
-  assert.equal(await admin.locator('main section.klappbar.zu').count(), 0);
-  await admin.click('#alle-zu');
-  assert.equal(await admin.locator('main section.klappbar:not(.zu)').count(), 0);
+  await admin.waitForSelector('[data-tab="uebersicht"].aktiv');
+  await admin.waitForSelector('#uebersicht .kacheln');
+  assert.equal(await admin.locator('main .klappbar, #alle-auf').count(), 0);
+  assert.equal(await admin.evaluate(() => getComputedStyle(document.querySelector('.oben')).position), 'sticky');
+  // Das Suchfeld springt zur passenden Unterseite.
+  await admin.fill('#suche', 'PIN');
+  await admin.press('#suche', 'Enter');
+  await admin.waitForSelector('[data-tab="klassen"].aktiv');
+  await admin.waitForSelector('[data-seite="klassen"].aktiv');
+  await admin.fill('#suche', 'schlüssel');
+  await admin.press('#suche', 'Enter');
+  await admin.waitForSelector('[data-seite="schluessel"].aktiv');
+  await admin.waitForSelector('#admin-sichern');
+  // Die Unterseite bleibt je Bereich gemerkt.
+  await geh('aufgaben', 'gesperrt');
+  await geh('schule');
+  await admin.waitForSelector('[data-seite="schluessel"].aktiv');
+  await geh('aufgaben');
+  await admin.waitForSelector('[data-seite="gesperrt"].aktiv');
   // Lehrkraft: Seit 0.111 klappt nichts mehr auf und zu. Nach dem Neuladen geht es über Klassen- und Kapitelwahl in die Stunde.
   await lehrer.reload();
   await lehrer.waitForSelector('nav.bereiche, [data-klasse="5a"], #kapitel-weiter');
@@ -2152,7 +2180,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await lehrer.locator('main .klappbar').count(), 0);
 
   // Aufgabentester (0.37): Der Administrator sieht die Aufgabe wie ein Schüler, probiert sie aus und hakt sie ab.
-  await admin.click('#alle-auf');
+  await geh('aufgaben', 'tester');
   await admin.waitForSelector('#tester-rahmen');
   const erste = await admin.getAttribute('#tester-info', 'data-kennung');
   assert.equal(erste, '5.1.1-H1-F-01');
@@ -2175,8 +2203,11 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.click('#tester-melden-ok');
   await admin.waitForSelector(`#tester-info:not([data-kennung="${zweite}"])`);
   assert.match(await admin.innerText('#hinweis'), new RegExp(`Aufgabe ${zweite.replace(/\./g, '\\.')} ist gemeldet und gesperrt`));
+  await geh('aufgaben', 'meldungen');
   await admin.waitForSelector(`[data-meldung="${zweite}"]`);
   assert.match(await admin.innerText(`[data-meldung="${zweite}"]`), /Administrator: Lösung falsch\. Probe aus dem Aufgabentester/);
+  await geh('aufgaben', 'tester');
+  await admin.waitForSelector('#tester-info');
   // Export: alle Häkchen, als Datei für Claude.
   const [kontrollliste] = await Promise.all([admin.waitForEvent('download'), admin.click('#kontrollliste-export')]);
   const liste = JSON.parse(readFileSync(await kontrollliste.path(), 'utf8'));
@@ -2194,8 +2225,7 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.waitForFunction((n) => document.querySelector('#tester-fortschritt')?.textContent === `1 von ${n} kontrolliert`, alleAufgaben);
   await admin.reload();
   await admin.waitForSelector('nav.bereiche');
-  await admin.click('[data-tab="aufgaben"]');
-  await admin.click('#alle-auf');
+  await geh('aufgaben', 'tester');
   await admin.waitForSelector('#tester-fortschritt');
   assert.equal(await admin.innerText('#tester-fortschritt'), `1 von ${alleAufgaben} kontrolliert`);
 

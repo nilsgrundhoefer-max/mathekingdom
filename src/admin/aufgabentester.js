@@ -24,15 +24,29 @@ export function reihenfolge(pools) {
   return liste;
 }
 
+// Häkchen vom Lehrertauschlaufwerk einmal lesen; danach zeichnet das Dashboard neu.
+function ladeHaekchen(api) {
+  const t = (api.z.tester ??= { filter: { kapitel: '', niveau: '', nurOffen: true }, kennung: null, laufwerk: null, laedt: false, melden: false });
+  if (!t.laufwerk && !t.laedt) {
+    t.laedt = true;
+    api.z.lehrer.lies(K.LAUFWERK_DATEI).then((text) => { t.laufwerk = (text && JSON.parse(text)) || {}; })
+      .catch(() => { t.laufwerk = {}; }).finally(() => { t.laedt = false; api.male(); });
+  }
+  return t;
+}
+// Für die Übersicht (Version 0.121): wie viele Aufgaben kontrolliert sind, oder null, solange die Häkchen geladen werden.
+export function testerFortschritt(api) {
+  const t = ladeHaekchen(api);
+  if (!t.laufwerk) return null;
+  const repo = window.MK_KONTROLLIERT ?? {};
+  const alle = reihenfolge(window.MK_POOLS);
+  return { kontrolliert: alle.filter(({ a }) => K.zustand(a, repo, t.laufwerk).kontrolliert).length, alle: alle.length };
+}
+
 export function aufgabentesterKarte(api) {
   const { z } = api;
-  const t = (z.tester ??= { filter: { kapitel: '', niveau: '', nurOffen: true }, kennung: null, laufwerk: null, laedt: false, melden: false });
+  const t = ladeHaekchen(api);
   if (!t.laufwerk) {
-    if (!t.laedt) {
-      t.laedt = true;
-      z.lehrer.lies(K.LAUFWERK_DATEI).then((text) => { t.laufwerk = (text && JSON.parse(text)) || {}; })
-        .catch(() => { t.laufwerk = {}; }).finally(() => { t.laedt = false; api.male(); });
-    }
     return h('section', { class: 'karte', id: 'aufgabentester' }, h('h2', {}, 'Aufgabentester'), h('p', { class: 'klein' }, 'Häkchen werden gelesen …'));
   }
   const repo = window.MK_KONTROLLIERT ?? {};
