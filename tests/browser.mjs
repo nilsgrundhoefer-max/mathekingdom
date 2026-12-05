@@ -1054,7 +1054,8 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.waitForFunction(() => document.querySelectorAll('.sperre.zu').length === 13);
   await foto(seite, 'lehrer-meilensteine-sperren');
   // Aufgaben: Auswertung nach AFB, Typ und Linie, Liste mit Sichten und Filtern.
-  await seite.click('[data-tab=aufgaben]');
+  await seite.click('[data-tab=auswerten]'); // seit 0.112 unter Auswerten › Aufgaben der Klasse
+  await seite.click('#auswerten-aufgaben');
   await seite.waitForSelector('#aufg-liste');
   // Seit 0.35: oben die Aufgaben zum Ansehen mit Tafelbild, darunter sechs Spalten; Gruppen und weitere Spalten über die Ansicht.
   assert.ok(await seite.locator('#ansehen li [data-tafelbild]').count() > 0);
@@ -1097,6 +1098,25 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(readFileSync(await excel.path()).subarray(0, 2).toString(), 'PK');
   await seite.click('#alle-elternberichte');
   assert.equal(await seite.locator('#mk-druck .elternbericht').count(), 14);
+  // Schülervorschau (0.112, ADR 0096): echtes Schüler-Dashboard als Probeschüler mit den Einstellungen der Klasse.
+  await seite.click('[data-tab=vorschau]');
+  const rahmen = seite.frameLocator('#vorschau-rahmen');
+  await rahmen.locator('.region').first().waitFor();
+  assert.deepEqual(await rahmen.locator('.region').evaluateAll((b) => b.map((x) => x.dataset.kapitel)), ['5.1', '5.2', '5.3', '5.4']);
+  assert.match(await rahmen.locator('body').innerText(), /Multiplizieren und Dividieren/);
+  assert.match(await seite.innerText('#vorschau-aufgabe'), /Öffne links eine Aufgabe/);
+  const erste = await seite.getAttribute('[data-sprung] >> nth=0', 'data-sprung');
+  await seite.click('[data-sprung] >> nth=0');
+  await seite.waitForFunction((k) => document.querySelector('#vorschau-kennung')?.textContent === k, erste);
+  assert.match(await seite.innerText('#vorschau-loesung'), /^Lösung: /);
+  assert.equal(await rahmen.locator('#hilferuf').isVisible().catch(() => false), false, 'kein Hilferuf in der Vorschau');
+  await foto(seite, 'lehrer-schuelervorschau');
+  // Der Rahmen lädt beim Auffrischen nicht neu: Die Aufgabe steht nach 6 Sekunden noch da.
+  await seite.waitForTimeout(6000);
+  assert.match(await rahmen.locator('body').innerText(), new RegExp(erste.replace(/[.-]/g, '\\$&')));
+  await seite.click('#vorschau-rand-knopf');
+  assert.equal(await seite.isVisible('#vorschau-rand'), false);
+  await seite.click('#vorschau-rand-knopf');
   await seite.click('[data-tab=verwalten]');
   await seite.click('[data-abschnitt=schueler]');
   await seite.waitForSelector('td.code');
@@ -1859,15 +1879,18 @@ async function weiter(seite, wahl = '#weiter') {
 
   // Aufgabenmeldung (ADR 0025): Die Lehrkraft meldet eine Aufgabe mit ihrer Kennung.
   const gemeldet = pool.aufgaben[0].id;
-  await lehrer.click('[data-tab="aufgaben"]');
-  await lehrer.click('#melden-frei');
-  await lehrer.fill('#melde-kennung', gemeldet);
-  await lehrer.click('#melde-senden');
-  await lehrer.waitForSelector('#melde-dialog .fehlertext');
-  await lehrer.check('input[name="melde-art"][value="loesung"]');
-  await lehrer.fill('#melde-satz', 'Die Lösung im Pool stimmt nicht.');
+  // Seit 0.112 in der Schülervorschau: Aufgabe über ihre Kennung zeigen, am Rand melden.
+  await lehrer.click('[data-tab=vorschau]');
+  await lehrer.frameLocator('#vorschau-rahmen').locator('.regionen, .etappe, #weiter').first().waitFor();
+  await lehrer.fill('#sprung-kennung', gemeldet);
+  await lehrer.press('#sprung-kennung', 'Enter');
+  await lehrer.waitForFunction((k) => document.querySelector('#vorschau-kennung')?.textContent === k, gemeldet);
+  assert.ok((await lehrer.innerText('#vorschau-loesung')).startsWith('Lösung:'));
+  await lehrer.click('#vorschau-melden-knopf');
+  await lehrer.selectOption('#vorschau-melden select[name=art]', 'loesung');
+  await lehrer.fill('#vorschau-melden input[name=satz]', 'Die Lösung im Pool stimmt nicht.');
   await foto(lehrer, 'lehrer-meldung');
-  await lehrer.click('#melde-senden');
+  await lehrer.click('#vorschau-melden-ok');
   await lehrer.waitForSelector('#meldung-gesendet');
   const meldung = JSON.parse(await lies(lehrer, 'L/Mathekingdom/NG/lehrer.json')).meldungen[0];
   assert.equal(meldung.kennung, gemeldet); assert.equal(meldung.art, 'loesung'); assert.equal(meldung.klasse, '5a');
@@ -2071,7 +2094,7 @@ async function weiter(seite, wahl = '#weiter') {
   // Die Lehrkraft sieht die Sperre bei ihrer Meldung.
   await lehrer.reload();
   await ueberKapitelwahl(lehrer);
-  await lehrer.click('[data-tab="aufgaben"]');
+  await lehrer.click('[data-tab=vorschau]');
   await lehrer.waitForFunction(() => /behoben/.test(document.getElementById('meldungen')?.textContent ?? ''));
   assert.match(await lehrer.innerText('#meldungen'), /gesperrt/);
 

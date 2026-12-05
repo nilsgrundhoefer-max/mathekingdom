@@ -24,6 +24,20 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - Fehler und Hindernisse aus dem Audit aus Schülersicht der Klassen 8 bis 10 sind behoben, bis auf die Führung in Kapiteln, die erst ab Gold Pflicht sind (folgt in einer eigenen Version). Entscheidungen in ADR 0097.
 - Neue automatische Prüfungen: Lösungstext aller Lückenaufgaben, Bruch als Exponent, Dezimalpunkt, Nullstellen im Bild (tests/audit-8-10.test.js), Tabellen und Beschriftungen im echten Dashboard (tests/browser-alle-aufgaben.mjs).
 
+## 0.112 vom 05.12.2026
+
+### Schüler
+
+- Für die Kinder ändert sich nichts.
+
+### Lehrkraft
+
+- Neuer Bereich „Schülervorschau“ statt „Aufgaben“ (ADR 0096): Du siehst das Mathekingdom wie die Kinder deiner Klasse, als Probeschüler ohne Account. Nichts wird gespeichert.
+- Am Rand stehen zur gezeigten Aufgabe Lösung, typische Fehler, Kennung und die Zahlen der Klasse, dazu „Aufgabe melden“.
+- Über Kapitel, Lernziel und Niveau oder die Kennung springst du direkt zu einer Aufgabe. Das Zielniveau des Probeschülers ist wählbar.
+- Im Klassenraum steht oben, wie viele Kinder mit dem Aktuellen Kapitel fertig sind.
+- Die Tabelle aller Aufgaben steht jetzt unter Auswerten bei „Aufgaben der Klasse“, deine Meldungen unter der Schülervorschau.
+
 ## 0.111 vom 05.12.2026
 
 ### Schüler
