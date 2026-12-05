@@ -160,6 +160,12 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .impulse li { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border: 1px solid #ecd58a; background: var(--hell); border-radius: 10px; padding: 8px 12px; }
 #mathekingdom-lehrer .impulse li > span { flex: 1 1 320px; }
 #mathekingdom-lehrer .impulse li.gut { border-color: #a9dcbf; background: var(--gut-hell); }
+/* Lehrer-Audit 0.116: Knöpfe in Impulskarten brechen um statt aus der Karte zu ragen (B03). Schnellläufer als Sammelkarte (B02). */
+#mathekingdom-lehrer .impulse li button { white-space: normal; max-width: 100%; text-align: left; }
+#mathekingdom-lehrer .impulse li.sammelkarte > details { flex: 1 1 100%; }
+#mathekingdom-lehrer .impulse li.sammelkarte summary { cursor: pointer; }
+#mathekingdom-lehrer .impulse .schnell-liste { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 4px; }
+#mathekingdom-lehrer .impulse .schnell-liste li { border: 0; background: none; padding: 2px 0; border-top: 1px solid #cfe9da; border-radius: 0; }
 
 /* Detailansicht */
 #mathekingdom-lehrer .overlay { position: fixed; inset: 0; background: rgba(29,43,79,.55); display: grid; place-items: center; padding: 16px; z-index: 10; }
@@ -278,8 +284,7 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .tafelbild { position: fixed; inset: 0; z-index: 20; background: #fbfaf6; color: #1f2533; padding: 3vh 5vw; overflow-y: auto; font-size: clamp(18px, 2.2vw, 30px); }
 #mathekingdom-lehrer .tafelbild:focus { outline: none; }
 #mathekingdom-lehrer .tafel-kopf { display: flex; align-items: center; gap: 12px; font-size: .7em; color: #5a6275; border-bottom: 1px solid var(--rand); padding-bottom: 8px; }
-#mathekingdom-lehrer .tafel-aufgabe { font-size: 1.3em; line-height: 1.4; margin: 1em 0 .5em; white-space: pre-line; }
-#mathekingdom-lehrer .tafel-optionen { margin: 0 0 1em; }
+#mathekingdom-lehrer .tafel-rahmen { display: block; width: 100%; min-height: 240px; border: 0; margin: 1em 0 .5em; background: transparent; }
 #mathekingdom-lehrer .tafelbild h2 { font-size: 1em; margin: 1em 0 .4em; }
 #mathekingdom-lehrer .tafel-balken { list-style: none; padding: 0; margin: 0; display: grid; gap: .4em; }
 #mathekingdom-lehrer .tafel-balken li { display: grid; grid-template-columns: minmax(6em, auto) 1fr auto; gap: .6em; align-items: center; }
@@ -341,6 +346,9 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .sonderauftrag .reihe { margin-top: 6px; }
 #mathekingdom-lehrer .sonderauftrag select { max-width: 100%; min-height: 36px; }
 #mathekingdom-lehrer .sonderauftrag label select { margin-left: 4px; }
+/* Lehrer-Audit 0.116 (B09): Die Lernziel-Auswahl bleibt im Schülerfenster, lange Lernzieltexte werden abgeschnitten. */
+#mathekingdom-lehrer .sonderauftrag label:has([data-sa-lernziel]) { flex: 1 1 100%; display: flex; align-items: center; min-width: 0; }
+#mathekingdom-lehrer .sonderauftrag [data-sa-lernziel] { flex: 1 1 auto; min-width: 0; width: 100%; text-overflow: ellipsis; }
 #mathekingdom-lehrer .sonderauftrag input { flex: 1 1 160px; min-height: 40px; }
 #mathekingdom-lehrer .sonderauftrag .schlicht.aktiv { outline: 2px solid var(--nacht); }
 #mathekingdom-lehrer .sa-aufgaben { margin: 8px 0; padding-left: 22px; }
@@ -456,8 +464,6 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .schlange li.ruf-gruppe { counter-increment: none; grid-column: 1 / -1; padding: 6px 12px; border-style: dashed; background: #fff; display: block; }
 #mathekingdom-lehrer .schlange li.ruf-gruppe::before { content: none; }
 #mathekingdom-lehrer .schlange li.in-gruppe { margin-left: 18px; }
-#mathekingdom.tafel-bild { min-height: 0; background: none; margin: 0 0 1em; overflow-x: auto; }
-#mathekingdom.tafel-bild svg.aufgabenbild { min-width: min(100%, 520px); }
 #mathekingdom-lehrer .kopf button.rund { width: 30px; height: 30px; min-height: 0; padding: 0; border-radius: 50%; font-weight: 700; }
 #mathekingdom-lehrer .fenster-notiz { background: #fff8e1; border-left: 5px solid #d9a521; padding: 6px 10px; margin: 8px 0; white-space: pre-line; }
 #mathekingdom-lehrer .erste-stunde ol { display: grid; gap: 8px; padding-left: 1.3em; }
@@ -466,6 +472,10 @@ body { margin: 0; background: #f4f1ea; }
 #mk-druck .elternbericht h2 { font-size: 12.5pt; margin: 14px 0 4px; }
 #mk-druck .elternbericht ul { margin: 4px 0; padding-left: 1.2em; }
 #mk-druck .elternbericht li { break-inside: avoid; }
+/* Lehrer-Audit 0.116 B01: Je Kind ein Blatt. Bericht vorne, Rückseite leer, das nächste Kind beginnt auf einem neuen Bogen. */
+#mk-druck .elternbericht + .leerseite, #mk-druck .leerseite + .elternbericht { break-before: page; }
+#mk-druck .elternbericht { break-inside: avoid; }
+#mk-druck .leerseite { height: 1px; }
 @page quer { size: A4 landscape; margin: 10mm; }
 @media print {
   #mk-druck .quer { page: quer; font-size: 8pt; }
@@ -760,3 +770,4 @@ body { margin: 0; background: #f4f1ea; }
 @media print { #mathekingdom-lehrer .auswerten-leiste, #mathekingdom-lehrer .schuelerliste { display: none; } }
 #mathekingdom-lehrer .auswerten-leiste #ls-kapitel { max-width: 230px; }
 #mathekingdom-lehrer #wer-steht-wo, #mathekingdom-lehrer #foerderung { scroll-margin-top: 170px; }
+#mathekingdom-lehrer #kind-kapitel { max-width: 24em; }

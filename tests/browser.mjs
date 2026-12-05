@@ -1018,7 +1018,9 @@ async function weiter(seite, wahl = '#weiter') {
   // Tafelbild: eine Aufgabe mit den häufigsten falschen Antworten, ohne Namen, Lösung auf Knopfdruck.
   await seite.locator('[data-tafelbild]').first().click();
   await seite.waitForSelector('.tafelbild');
-  assert.equal(await seite.locator('.tafelbild .tafel-loesung').count(), 0);
+  // Seit dem Lehrer-Audit 0.116 (B04) wird die Lösung nur ein- und ausgeblendet; die Aufgabe steht im Rahmen wie bei den Kindern.
+  assert.equal(await seite.locator('.tafelbild .tafel-loesung').isVisible(), false);
+  await seite.frameLocator('#tafel-rahmen').locator('form.antwort').waitFor();
   await seite.click('#tafel-loesung');
   assert.match(await seite.innerText('.tafel-loesung'), /Lösung:/);
   const namen = Object.values(JSON.parse(await seite.evaluate(() => JSON.stringify(window.MK_BEISPIEL_NAMEN ?? {}))));
@@ -1046,6 +1048,8 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.locator('#kompetenz-schueler').screenshot(bilder ? { path: `${bilder}/lehrer-kompetenz-schueler.png` } : {});
   assert.match(await seite.innerText('#versuchsverlauf thead'), /1\. Versuch[\s\S]*2\. Versuch/);
   await seite.locator('#versuchsverlauf').screenshot(bilder ? { path: `${bilder}/lehrer-versuchsverlauf.png` } : {});
+  // Lehrer-Audit 0.116 (B06): Die Kindseite zeigt anfangs das Aktuelle Kapitel; die Meilensteine aller Kapitel unter „Ganzes Schuljahr“.
+  await seite.selectOption('#kind-kapitel', 'jahr');
   assert.match(await seite.innerText('#meilensteine-schueler'), /Gewählt beim Start/);
   await seite.click('#einzelbericht');
   assert.ok(await seite.locator('#mk-druck .kennzahl').count() >= 3);
@@ -1316,10 +1320,13 @@ async function weiter(seite, wahl = '#weiter') {
   // sondern nach dem Ergebnis. Am Ende gibt es 100 Münzen, und es geht zurück an den Meilenstein, an dem die Schülerin war.
   await lehrer.click(`.sitzplan [data-schueler="${aylin}"]`);
   await lehrer.click('.overlay details.sonderauftrag summary');
+  // Lehrer-Audit 0.116 (B07): Ohne Schwäche im Aktuellen Kapitel ist eine Stufe über dem Zielniveau M vorbelegt.
+  const saVorschlag = await lehrer.innerText('#sa-vorschlag');
+  assert.equal(await lehrer.inputValue(`[data-sa-niveau="${aylin}"]`), /Keine Schwäche/.test(saVorschlag) ? 'E' : 'G');
   await lehrer.selectOption(`[data-sa-lernziel="${aylin}"]`, '5.4.1-K1');
+  await lehrer.selectOption(`[data-sa-niveau="${aylin}"]`, 'G');
   await lehrer.selectOption(`[data-sa-anzahl="${aylin}"]`, '3');
   assert.equal(await lehrer.locator('.overlay .sa-aufgaben li').count(), 3);
-  assert.equal(await lehrer.inputValue(`[data-sa-niveau="${aylin}"]`), 'G', 'vorbelegt eine Stufe unter dem Zielniveau M');
   await lehrer.click('.overlay .sonderauftrag button:has-text("Das schaffst du!")');
   await lehrer.locator('.overlay div.sonderauftrag').screenshot(bilder ? { path: `${bilder}/lehrer-sonderauftrag.png` } : {});
   await lehrer.click(`[data-sa-senden="${aylin}"]`);

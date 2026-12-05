@@ -183,6 +183,9 @@ test('Impulse: Lernbegleiter, Fehlerhäufung, Schnellläufer', () => {
   const lauf = A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }, ...staende], pool, index, { '5A-FERT': 'G' }, JETZT);
   assert.equal(lauf.length, 1);
   assert.deepEqual([lauf[0].code, lauf[0].milestone, lauf[0].naechstes], ['5A-FERT', '5.3.3', 'M']);
+  // Lehrer-Audit 0.116 (B02): nur Meilensteine des Aktuellen Kapitels.
+  assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, JETZT, '5.3').length, 1);
+  assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, JETZT, '5.1').length, 0);
 });
 
 test('Anforderungsbereiche, Wirkung der Hilfen und Aufgaben-Audit', () => {
@@ -268,7 +271,11 @@ test('Auswertung nach AFB, Aufgabentyp und Linie, Sichten auf einzelne Aufgaben'
   const ids = (sicht, filter) => A.aufgabenSicht(u.aufgaben, sicht, filter).map((a) => a.aufgabe);
   assert.deepEqual(ids('geloest'), [g[0].id]);
   assert.deepEqual(ids('schwierig'), [g[1].id, g[0].id]);
-  assert.deepEqual(ids('nieGeloest'), [g[1].id]);
+  // Lehrer-Audit 0.116 (B05): „nie gelöst“ erst ab drei verschiedenen Kindern. Hier hat nur eines die Aufgabe bearbeitet.
+  assert.deepEqual(ids('nieGeloest'), []);
+  assert.equal(u.aufgaben.find((a) => a.aufgabe === g[1].id).kinder, 1);
+  assert.equal(u.aufgaben.find((a) => a.aufgabe === g[0].id).kinder, 2);
+  assert.deepEqual([A.genugDaten({ kinder: 2 }), A.genugDaten({ kinder: 3 })], [false, true]);
   assert.deepEqual(ids('abgebrochen'), [g[2].id]);
   // Nie bearbeitet: nur aus Lernziel und Linie, an denen gearbeitet wurde, und ohne die abgebrochene Aufgabe.
   assert.deepEqual(ids('nie'), g.slice(3).map((a) => a.id).sort());

@@ -45,7 +45,7 @@ export const ALLE = 'Alle Variablen stehen für positive Zahlen.';
 export const NV = 'pot-negativ-vorzeichen', KV = 'pot-kehrwert-vergessen', NU = 'pot-null', EM = 'pot-exponenten-multipliziert', EA = 'pot-exponenten-addiert',
   ED = 'pot-exponenten-dividiert', BM = 'pot-basen-multipliziert', UB = 'pot-ungleiche-basis', EX = 'pot-exponent-auch', VN = 'pot-vorzahl-nicht-potenziert',
   KR = 'pot-komma-richtung', BE = 'pot-bruch-exponent', WV = 'pot-wurzel-vertauscht', SU = 'pot-summe';
-export const ME = 'potenz-mal-exponent', VT = 'potenz-vertauscht', NL = 'potenz-nullen', VZ = 'potenz-vorzeichen', WZ = 'wissenschaftlich-vorzahl', VS = 'vorsatz-verwechselt',
+export const ME = 'potenz-mal-exponent', VT = 'potenz-vertauscht', NL = 'potenz-nullen', VZ = 'potenz-vorzeichen', MK = 'potenz-minus-ohne-klammer', KU = 'potenz-klammer-uebersehen', EV = 'exponent-vorzeichen', WZ = 'wissenschaftlich-vorzahl', VS = 'vorsatz-verwechselt',
   KI = 'klammer-ignoriert', SS = 'sach-schritt-vergessen', SF = 'sach-frage-verfehlt', NF = 'term-nicht-fertig';
 
 // ---------- Texte ----------

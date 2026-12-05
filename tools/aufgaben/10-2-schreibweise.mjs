@@ -4,7 +4,7 @@
 //     dazu, für die der Taschenrechner erlaubt ist (`taschenrechner: true`).
 
 import { S, TR, H, Z, zz, wahl, mische, kind, B, opt, auswahl, luecken, zuordnen, lk, wahl1, aussagen, urteil, rechnet, zt, dz, fz,
-  NV, EM, EA, ED, KR, SU, VN, ME, NL, VZ, WZ, VS, SS, P, hx, ws, wsZahl, vz, aus, RG, WERT, AUSSAGEN, PAARE, FORM, EXTREM, FREI, heft, pwahl } from './10-2-gemeinsam.mjs';
+  NV, EM, EA, ED, KR, SU, VN, ME, NL, EV, WZ, VS, SS, P, hx, ws, wsZahl, vz, aus, RG, WERT, AUSSAGEN, PAARE, FORM, EXTREM, FREI, heft, pwahl } from './10-2-gemeinsam.mjs';
 
 const W1 = '10.2.4-W1', W2 = '10.2.4-W2';
 const VORZAHLEN = [12, 15, 18, 24, 25, 32, 36, 45, 48, 52, 64, 72, 75, 84, 96];
@@ -96,7 +96,7 @@ export function schreibweise10() {
     () => { const m = zz(2, 3), n = zz(2, 3);
       return luecken(Z(`${P(10, m)} · ${P(10, n)} = ${aus(10, m)} · ${aus(10, n)}`, `Ergänze: ${P(10, m)} · ${P(10, n)} = 10{{hoch}}`), { hoch: lk(m + n, [[m * n, EM]]) }, h2F, { nachweis: RG(`${P(10, m)} · ${P(10, n)} = 10{{hoch}}`) }); },
     () => { const m = zz(5, 8), n = zz(2, 3);
-      return luecken(Z('Die Exponenten werden subtrahiert.', `Ergänze: ${P(10, m)} : ${P(10, n)} = 10{{hoch}}`), { hoch: lk(m - n, [[m + n, ED], [n - m, VZ]]) }, h2F, { nachweis: RG(`${P(10, m)} : ${P(10, n)} = 10{{hoch}}`) }); },
+      return luecken(Z('Die Exponenten werden subtrahiert.', `Ergänze: ${P(10, m)} : ${P(10, n)} = 10{{hoch}}`), { hoch: lk(m - n, [[m + n, ED], [n - m, EV]]) }, h2F, { nachweis: RG(`${P(10, m)} : ${P(10, n)} = 10{{hoch}}`) }); },
     () => { const [a, b] = wahl([[2, 3], [2, 4], [3, 3], [4, 2], [2, 2], [3, 2]]), m = zz(2, 5), n = zz(3, 5), t = `(${a} · ${P(10, m)}) · (${b} · ${P(10, n)})`;
       return luecken(Z('Multipliziere die Vorzahlen.', 'Addiere die Exponenten.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a * b, [[a + b, SU]]), hoch: lk(m + n, [[m * n, EM]]) }, h2F, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, b] = wahl([[2, 3], [2, 4], [3, 3], [4, 2], [3, 2]]), m = zz(3, 6);
@@ -111,15 +111,15 @@ export function schreibweise10() {
     'Multipliziere die Vorzahlen. Addiere die Exponenten.');
   S(W2, 'G', [
     () => { const [a, b] = wahl([[2, 3], [2, 4], [3, 3], [4, 2], [3, 2]]), m = zz(3, 6), n = zz(5, 9), t = `(${a} · ${P(10, m)}) · (${b} · ${P(10, -n)})`;
-      return luecken(Z('Berechne.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a * b, [[a + b, SU]]), hoch: lk(m - n, [[-m * n, EM], [m + n, VZ]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z('Berechne.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a * b, [[a + b, SU]]), hoch: lk(m - n, [[-m * n, EM], [m + n, EV]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, b] = wahl([[6, 2], [8, 2], [8, 4], [9, 3], [6, 3]]), m = zz(2, 5), n = zz(2, 5), t = `(${a} · ${P(10, -m)}) : (${b} · ${P(10, n)})`;
-      return luecken(Z('Berechne.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a / b, [[a - b, SU]]), hoch: lk(-m - n, [[n - m, VZ], [m + n, VZ]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z('Berechne.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a / b, [[a - b, SU]]), hoch: lk(-m - n, [[n - m, EV], [m + n, EV]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, b] = wahl([[4, 5], [5, 6], [4, 3], [6, 2], [5, 5], [8, 5], [3, 5]]), p = a * b, m = zz(2, 5), n = zz(2, 5), t = `(${a} · ${P(10, m)}) · (${b} · ${P(10, n)})`;
       return luecken(Z('Berechne.', 'Schreibe das Ergebnis in wissenschaftlicher Schreibweise.', `${t} = ${p} · ${P(10, m + n)} = {{a}} · 10{{hoch}}`), { a: lk(dz(p, 1), [[p, WZ]]), hoch: lk(m + n + 1, [[m + n, WZ], [m + n - 1, KR]]) }, h2G, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const m = zz(2, 5), n = zz(2, 5);
-      return pwahl(Z(`Schreibe ${P(10, -m)} · ${P(10, -n)} als eine Potenz.`, 'Kreuze die richtige Potenz an.'), P(10, -(m + n)), [[P(10, m * n), EM], [P(10, m + n), VZ]], h2G, { aus: `${P(10, -m)} · ${P(10, -n)}` }); },
+      return pwahl(Z(`Schreibe ${P(10, -m)} · ${P(10, -n)} als eine Potenz.`, 'Kreuze die richtige Potenz an.'), P(10, -(m + n)), [[P(10, m * n), EM], [P(10, m + n), EV]], h2G, { aus: `${P(10, -m)} · ${P(10, -n)}` }); },
     () => { const [a, b] = wahl([[2, 3], [2, 4], [3, 2], [3, 3], [2, 2]]), k = zz(2, 4), t = `(${a} · ${P(10, -6)}) · (${b} · ${P(10, k)})`;
-      return luecken(Z(`Ein Bakterium ist ${ws(a, -6)} m lang.`, `${ws(b, k)} Bakterien liegen in einer Reihe.`, 'Berechne die Länge der Reihe.', `${t} = {{a}} · 10{{hoch}} m`), { a: lk(a * b, [[a + b, SU]]), hoch: lk(k - 6, [[-6 * k, EM], [k + 6, VZ]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z(`Ein Bakterium ist ${ws(a, -6)} m lang.`, `${ws(b, k)} Bakterien liegen in einer Reihe.`, 'Berechne die Länge der Reihe.', `${t} = {{a}} · 10{{hoch}} m`), { a: lk(a * b, [[a + b, SU]]), hoch: lk(k - 6, [[-6 * k, EM], [k + 6, EV]]) }, h2G, { nachweis: RG(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, b] = wahl([[2, 3], [2, 4], [3, 3], [4, 2], [3, 2]]), m = zz(3, 5), n = zz(3, 5), k = kind(), t = `(${a} · ${P(10, m)}) · (${b} · ${P(10, n)})`;
       return urteil(rechnet(k, `${t} = ${ws(a * b, m * n)}`), t, ws(a * b, m * n), ws(a * b, m + n), false, EM, [[ws(a + b, m + n), SU]], h2G); },
   ]);
@@ -133,9 +133,9 @@ export function schreibweise10() {
     ['Ein Film braucht', '4 · 10⁹', 'Eine Festplatte fasst', '2 · 10¹²', 'Filme', '5', 2], ['Ein Foto braucht', '2,5 · 10⁶', 'Ein Handy fasst', '1,28 · 10¹¹', 'Fotos', '5,12', 4]];
   S(W2, 'M', [
     () => { const [a, b, p] = wahl([['2,5', 6, 15], ['1,5', 4, 6], ['3,5', 4, 14], ['1,2', 5, 6], ['4,5', 2, 9], ['2,5', 8, 20], ['7,5', 4, 30]]), m = zz(3, 6), n = zz(5, 9), gross = p >= 10, t = `(${a} · ${P(10, m)}) · (${b} · ${P(10, -n)})`;
-      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(gross ? dz(p, 1) : p, gross ? [[p, WZ]] : []), hoch: lk(m - n + (gross ? 1 : 0), [[-m * n, EM], ...(gross ? [[m - n, WZ]] : []), [m + n, VZ]]) }, h2M, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(gross ? dz(p, 1) : p, gross ? [[p, WZ]] : []), hoch: lk(m - n + (gross ? 1 : 0), [[-m * n, EM], ...(gross ? [[m - n, WZ]] : []), [m + n, EV]]) }, h2M, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, b, q] = wahl([['1,2', 4, 3], ['1,5', 5, 3], ['2,4', 8, 3], ['3,6', 9, 4], ['1,8', 6, 3], ['4,2', 7, 6]]), m = zz(3, 6), n = zz(2, 5), t = `(${a} · ${P(10, m)}) : (${b} · ${P(10, -n)})`;
-      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(q, [[dz(q, 1), WZ]]), hoch: lk(m + n - 1, [[m + n, WZ], [m - n - 1, VZ]]) }, h2M, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(q, [[dz(q, 1), WZ]]), hoch: lk(m + n - 1, [[m + n, WZ], [m - n - 1, EV]]) }, h2M, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [zeilen, t, a, h, ein] = wahl(JAHR);
       return TR(luecken(Z(...zeilen, `{{a}} · 10{{hoch}} ${ein}`), { a: lk(a, [[dz(Number(a.replace(',', '')), 1), WZ]]), hoch: lk(h, [[h - 1, WZ], [h + 1, NL]]) }, h2M, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) })); },
     () => { const [wer, d, wo, s] = wahl(LICHT);
@@ -150,7 +150,7 @@ export function schreibweise10() {
     () => { const a = wahl([2, 3, 4, 5, 6, 7]), m = wahl([-5, -4, -3, -2, 3, 4, 5, 6]), q = a * a, gross = q >= 10, t = `(${a} · ${P(10, m)})²`;
       return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(gross ? dz(q, 1) : q, [[2 * a, ME], [a, VN], ...(gross ? [[q, WZ]] : [])]), hoch: lk(2 * m + (gross ? 1 : 0), [[m + 2, EA], ...(gross ? [[2 * m, WZ]] : [])]) }, h2E, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [a, p, b] = wahl([[2, 3, 4], [3, 2, 3], [4, 2, 8], [6, 2, 4], [2, 3, 2]]), m = zz(2, 3), n = zz(4, 6), t = `(${a} · ${P(10, -m)})${hx(p)} : (${b} · ${P(10, -n)})`;
-      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a ** p / b, [[a * p / b, ME]]), hoch: lk(n - m * p, [[n - m - p, EA], [-m * p - n, VZ]]) }, h2E, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
+      return luecken(Z('Berechne und schreibe in wissenschaftlicher Schreibweise.', `${t} = {{a}} · 10{{hoch}}`), { a: lk(a ** p / b, [[a * p / b, ME]]), hoch: lk(n - m * p, [[n - m - p, EA], [-m * p - n, EV]]) }, h2E, { nachweis: FORM(`${t} = {{a}} · 10{{hoch}}`) }); },
     () => { const [feld, a, h] = wahl([[64, '2,3', 14], [33, '1,1', 5], [50, '1,4', 10], [41, '2,7', 7]]);
       return TR(luecken(Z(`Auf dem ${feld}. Feld eines Schachbretts liegen ${P(2, feld - 1)} Reiskörner.`, 'Ein Reiskorn wiegt etwa 2,5 · 10⁻⁵ kg.', 'Berechne die Masse der Körner auf diesem Feld.', 'Runde die Vorzahl auf eine Stelle nach dem Komma.', '{{a}} · 10{{hoch}} kg'), { a: lk(a), hoch: lk(h, [[h + 5 + 5, SS], [h - 1, WZ], [h + 1, WZ]]) }, h2E, { nachweis: FORM(`${P(2, feld - 1)} · 2,5 · 10⁻⁵ ≈ {{a}} · 10{{hoch}}`) })); },
     () => { const a = wahl([4, 5, 6, 7]), m = zz(3, 6), k = kind(), q = dz(a * a, 1), t = `(${a} · ${P(10, m)})²`;

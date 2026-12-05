@@ -3,7 +3,7 @@
 // N2: Potenzen mit ganzem Exponenten vergleichen und ordnen, mit Vorzeichen, Klammern und Brüchen als Basis.
 
 import { S, H, Z, zz, wahl, mische, kind, opt, auswahl, luecken, zuordnen, zl, lk, wahl1, aussagen, urteil, rechnet, zt, fz, hoch,
-  NV, KV, NU, ME, VT, VZ, SU, VN, EA, P, BT, aus, RG, WERT, AUSSAGEN, PAARE, EXTREM, FREI, pterm, pwahl, kuerze } from './10-2-gemeinsam.mjs';
+  NV, KV, NU, ME, VT, VZ, MK, KU, SU, VN, EA, P, BT, aus, RG, WERT, AUSSAGEN, PAARE, EXTREM, FREI, pterm, pwahl, kuerze } from './10-2-gemeinsam.mjs';
 
 const N1 = '10.2.1-N1', N2 = '10.2.1-N2';
 
@@ -84,9 +84,9 @@ export function exponenten10() {
     () => { const b = wahl([2, 3, 5, 10]), [e, f] = wahl([[1, 2], [1, 3], [2, 3]]);
       return aussagen(Z(`${P(b, -e)} = 1⁄${b ** e} und ${P(b, -f)} = 1⁄${b ** f}.`, `Vergleiche ${P(b, -e)} und ${P(b, -f)}.`, 'Kreuze die richtige Aussage an.'), [[`${P(b, -e)} > ${P(b, -f)}`, true], [`${P(b, -e)} < ${P(b, -f)}`, false, KV], [`${P(b, -e)} = ${P(b, -f)}`, false, null]], h2F); },
     () => { const b = zz(2, 6), e = wahl([2, 3]);
-      return luecken(`Ergänze: ${P(-b, e)} = ${aus(-b, e)} = {{a}}`, { a: lk((-b) ** e, [[-((-b) ** e), VZ], [-b * e, ME]]) }, h2F, { nachweis: RG(`${P(-b, e)} = {{a}}`) }); },
+      return luecken(`Ergänze: ${P(-b, e)} = ${aus(-b, e)} = {{a}}`, { a: lk((-b) ** e, [[-((-b) ** e), e % 2 ? VZ : KU], [-b * e, ME]]) }, h2F, { nachweis: RG(`${P(-b, e)} = {{a}}`) }); },
     () => { const b = zz(2, 9);
-      return luecken(Z('Hier steht keine Klammer.', `Ergänze: −${b}² = −(${b} · ${b}) = {{a}}`), { a: lk(-(b * b), [[b * b, VZ], [-2 * b, ME]]) }, h2F, { nachweis: RG(`−${b}² = {{a}}`) }); },
+      return luecken(Z('Hier steht keine Klammer.', `Ergänze: −${b}² = −(${b} · ${b}) = {{a}}`), { a: lk(-(b * b), [[b * b, MK], [-2 * b, ME]]) }, h2F, { nachweis: RG(`−${b}² = {{a}}`) }); },
     () => wahl1(Z('10⁻¹ = 0,1 und 10⁻² = 0,01 und 10⁻³ = 0,001.', `Kreuze die ${'größte'} Zahl an.`), '10⁻¹', [['10⁻³', KV], ['10⁻²', null]], h2F, { nachweis: EXTREM('groesste') }),
     () => { const [z, n, e] = wahl([[1, 2, 2], [1, 3, 2], [2, 3, 2], [1, 2, 3], [3, 4, 2], [2, 5, 2], [1, 4, 2]]), b = `${z}⁄${n}`;
       return luecken(`Ergänze: (${b})${hoch(e)} = ${Array(e).fill(b).join(' · ')} = {{z}}⁄{{n}}`, { z: lk(z ** e, z * e !== z ** e ? [[z * e, ME]] : []), n: lk(n ** e, [[n * e, ME], [n, VN]]) }, h2F, { nachweis: RG(`(${b})${hoch(e)} = {{z}}⁄{{n}}`) }); },
@@ -100,14 +100,14 @@ export function exponenten10() {
     () => { const b = wahl([2, 3, 4, 5, 10]), e = zz(1, 3), f = e + zz(1, 2), dreh = wahl([true, false]), [x, y] = dreh ? [P(b, -f), P(b, -e)] : [P(b, -e), P(b, -f)];
       return aussagen(Z(`Vergleiche ${x} und ${y}.`, 'Kreuze die richtige Aussage an.'), [[`${x} ${dreh ? '<' : '>'} ${y}`, true], [`${x} ${dreh ? '>' : '<'} ${y}`, false, KV], [`${x} = ${y}`, false, null]], h2G); },
     () => { const b = zz(2, 5), e = wahl([2, 3, 4]);
-      return zl(`Berechne ${P(-b, e)}.`, (-b) ** e, [[-((-b) ** e), VZ], [-b * e, ME]], h2G, { nachweis: WERT(P(-b, e)) }); },
+      return zl(`Berechne ${P(-b, e)}.`, (-b) ** e, [[-((-b) ** e), e % 2 ? VZ : KU], [-b * e, ME]], h2G, { nachweis: WERT(P(-b, e)) }); },
     () => { const n = wahl([2, 3, 4, 5, 10]), e = wahl([2, 3]), w = n ** e;
       if (w > 125) return null;
       return luecken(Z('Der Kehrwert von 1⁄' + n + ' ist ' + n + '.', `Ergänze: (1⁄${n})${P('', -e)} = ${P(n, e)} = {{a}}`), { a: lk(w, [[-w, NV], [n * e, ME]]) }, h2G, { nachweis: RG(`(1⁄${n})${P('', -e)} = {{a}}`) }); },
     () => { const b = wahl([2, 3, 5, 10]), t = [P(b, -3), P(b, -1), P(b, 0)];
       return auswahl(Z(`Ordne ${mische(t).join(', ')} der Größe nach.`, 'Kreuze die richtige Reihenfolge an.'), [opt(`${t[0]} < ${t[1]} < ${t[2]}`, true), opt(`${t[2]} < ${t[1]} < ${t[0]}`, false, KV), opt(`${t[1]} < ${t[0]} < ${t[2]}`, false, NU)], h2G, { nachweis: AUSSAGEN }); },
     () => { const n = zz(2, 4);
-      return aussagen('Kreuze alle richtigen Aussagen an.', mische([[`(−${n})² = ${n * n}`, true], [`−${n}² = ${n * n}`, false, VZ], [`(−${n})³ = −${n ** 3}`, true], [`${n}⁻² = −${n * n}`, false, NV]]), h2G); },
+      return aussagen('Kreuze alle richtigen Aussagen an.', mische([[`(−${n})² = ${n * n}`, true], [`−${n}² = ${n * n}`, false, MK], [`(−${n})³ = −${n ** 3}`, true], [`${n}⁻² = −${n * n}`, false, NV]]), h2G); },
     () => { const n = wahl([2, 3, 4, 5]), k = kind();
       return urteil(rechnet(k, `(1⁄${n})⁻² = 1⁄${n * n}`), `(1⁄${n})⁻²`, `1⁄${n * n}`, n * n, false, KV, [[`−1⁄${n * n}`, NV], [zt(-n * n), NV]], h2G); },
   ]);
@@ -124,11 +124,11 @@ export function exponenten10() {
       return luecken(`Ergänze den Exponenten: (${a}⁄${b}){{hoch}} = ${b ** e}⁄${a ** e}`, { hoch: lk(-e, [[e, KV]]) }, h2M, { nachweis: RG(`(${a}⁄${b}){{hoch}} = ${b ** e}⁄${a ** e}`) }); },
     () => { const k = zz(1, 3), m = zz(2, 5), n = zz(2, 5), c = zz(3, 9), w = m + n * n - 1;
       return zl(`Berechne ${m * 2 ** k} · ${P(2, -k)} + ${P(-n, 2)} − ${c}⁰.`, w, [[w + 1, NU], [m - n * n - 1, VZ], [w + 1 - c, NU]], h2M, { nachweis: WERT(`${m * 2 ** k} · ${P(2, -k)} + ${P(-n, 2)} − ${c}⁰`) }); },
-    () => aussagen('Kreuze alle richtigen Aussagen an.', mische([['(2⁄3)⁻¹ = 3⁄2', true], ['0,5⁻¹ < 0,5', false, KV], ['(−1)⁻⁵ = −1', true], ['−2⁻² = 1⁄4', false, VZ], ['(1⁄10)⁻³ = 1000', true], ['(−2)⁻² < 0', false, VZ], ['−(−3)⁻² < 0', true], ['(−1⁄2)⁻² = −4', false, VZ]]).slice(0, 5), h2M),
+    () => aussagen('Kreuze alle richtigen Aussagen an.', mische([['(2⁄3)⁻¹ = 3⁄2', true], ['0,5⁻¹ < 0,5', false, KV], ['(−1)⁻⁵ = −1', true], ['−2⁻² = 1⁄4', false, MK], ['(1⁄10)⁻³ = 1000', true], ['(−2)⁻² < 0', false, KU], ['−(−3)⁻² < 0', true], ['(−1⁄2)⁻² = −4', false, KU]]).slice(0, 5), h2M),
   ]);
   const h2E = H('E', 'Trenne Vorzeichen und Betrag: Ein gerader Exponent macht jede Basis außer 0 positiv, ein ungerader behält das Vorzeichen. Der negative Exponent bildet nur den Kehrwert.');
   S(N2, 'E', [
-    () => aussagen(Z('Die Variable a steht für eine positive Zahl.', 'Kreuze alle Aussagen an, die für jede solche Zahl stimmen.'), mische([['(−a)² = a²', true], ['(−a)³ = −a³', true], ['−a⁻² < 0', true], ['(−a)⁻² < 0', false, VZ], ['a⁻¹ > a⁻²', false, KV], ['(−a)⁻¹ = −a⁻¹', true], ['(−a)⁻² = −a⁻²', false, VZ]]).slice(0, 5), h2E, { kompetenz: ['argumentieren'] }),
+    () => aussagen(Z('Die Variable a steht für eine positive Zahl.', 'Kreuze alle Aussagen an, die für jede solche Zahl stimmen.'), mische([['(−a)² = a²', true], ['(−a)³ = −a³', true], ['−a⁻² < 0', true], ['(−a)⁻² < 0', false, KU], ['a⁻¹ > a⁻²', false, KV], ['(−a)⁻¹ = −a⁻¹', true], ['(−a)⁻² = −a⁻²', false, KU]]).slice(0, 5), h2E, { kompetenz: ['argumentieren'] }),
     () => { const e = wahl([3, 5, 7, 9]), f = wahl([2, 4, 6, 8]), g = wahl([1, 3, 5]), w = -1 + 1 - 1;
       return zl(`Berechne (−1)${P('', -e)} + (−1)${P('', -f)} + (−1)${P('', -g)}.`, w, [[1, VZ], [-3, VZ], [3, VZ]], h2E, { nachweis: WERT(`(−1)${P('', -e)} + (−1)${P('', -f)} + (−1)${P('', -g)}`) }); },
     () => { const e = zz(2, 7), neg = e % 2 === 1;
@@ -138,7 +138,7 @@ export function exponenten10() {
         [opt(`Das stimmt nicht. Für ungerade n ist die Potenz negativ, zum Beispiel (−${b})³ = −${b ** 3}.`, true), opt('Das stimmt. Minus mal Minus ist immer Plus.', false, VZ), opt(`Das stimmt nicht. Die Potenz ist immer negativ, zum Beispiel (−${b})² = −${b * b}.`, false, VZ), opt(`Das stimmt. Zum Beispiel ist (−${b})² = ${b * b}.`, false, VZ)], h2E,
         { nachweis: FREI('Gegenbeispiel mit ungeradem Exponenten'), kompetenz: ['argumentieren'] }); },
     () => { const n = zz(2, 5);
-      return luecken(Z(`Setze x = −${n} ein.`, 'x² = {{a}}', 'x³ = {{b}}', '−x² = {{c}}', 'x⁻² = 1⁄{{d}}'), { a: lk(n * n, [[-n * n, VZ]]), b: lk(-(n ** 3), [[n ** 3, VZ]]), c: lk(-n * n, [[n * n, VZ]]), d: lk(n * n, [[-n * n, VZ]]) }, h2E, { nachweis: RG(`(−${n})² = {{a}}`, `(−${n})³ = {{b}}`, `−(−${n})² = {{c}}`, `(−${n})⁻² = 1⁄{{d}}`) }); },
+      return luecken(Z(`Setze x = −${n} ein.`, 'x² = {{a}}', 'x³ = {{b}}', '−x² = {{c}}', 'x⁻² = 1⁄{{d}}'), { a: lk(n * n, [[-n * n, KU]]), b: lk(-(n ** 3), [[n ** 3, VZ]]), c: lk(-n * n, [[n * n, MK]]), d: lk(n * n, [[-n * n, KU]]) }, h2E, { nachweis: RG(`(−${n})² = {{a}}`, `(−${n})³ = {{b}}`, `−(−${n})² = {{c}}`, `(−${n})⁻² = 1⁄{{d}}`) }); },
     () => { const b = wahl([2, 3]), t = [`(−1⁄${b})⁻³`, `−${P(b, -3)}`, `(−${b})⁻²`, `−(1⁄${b})⁻²`], was = wahl(['kleinste', 'groesste']), r = was === 'kleinste' ? t[0] : t[2];
       return wahl1(Z(`Vergleiche ${t.join(', ')}.`, `Kreuze die ${was === 'groesste' ? 'größte' : 'kleinste'} Zahl an.`), r, t.filter((x) => x !== r).map((x) => [x, VZ]), h2E, { nachweis: EXTREM(was) }); },
   ]);
