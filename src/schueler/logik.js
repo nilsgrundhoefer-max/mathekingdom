@@ -117,6 +117,10 @@ export function indexiere(pool) {
   const lernzielMitAufgaben = new Set(pool.aufgaben.map((a) => a.lernziel));
   // Lernziel → Unterkapitel (Meilenstein), für Kronen und Selbsteinschätzung.
   const meilensteinVon = new Map((pool.kapitel ?? []).flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele.map((l) => [l.id, u])));
+  for (const k of pool.kapitel ?? []) {
+    const weg = k.unterkapitel.filter((u) => !u.extra);
+    if (weg.length && weg.every((u) => u.pflicht && !u.ab)) for (const u of weg) sternchenWeg.add(u);
+  }
   const aufgabe = new Map(pool.aufgaben.map((a) => [a.id, a]));
   const lernziel = new Map((pool.kapitel ?? []).flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).map((l) => [l.id, l]));
   // Lernziele, die auf jeder Niveaustufe Aufgaben aus AFB II oder III haben: Nur dort kann das Siegel eine solche Aufgabe verlangen.
@@ -321,7 +325,11 @@ export const stufeFuer = (index, lernzielId, niveau) => stufeAb(niveau, index?.m
 // Pflicht-ab-Marke (ADR 0044): `pflicht` (M oder E) macht eine Einheit erst ab dieser Stufe verbindlich. Sie hat aber Aufgaben auf allen Stufen:
 // Wer ein Zielniveau darunter hat, erlebt sie als freiwilligen Abstecher auf seiner eigenen Stufe (stufeAb hebt nicht an).
 export const pflichtAb = (u) => u?.ab ?? u?.pflicht ?? null;
-export const istNiveauAbstecher = (u, zielniveau) => Boolean(pflichtAb(u) && zielniveau && NIVEAUS.indexOf(zielniveau) < NIVEAUS.indexOf(pflichtAb(u)));
+// Version 0.115 (ADR 0097, S014/S015): Trägt der ganze Weg eines Kapitels die Pflicht-ab-Marke (Sternchen-Kapitel wie Kl. 9 Kap. 2),
+// bleibt er auch darunter der Weg: Das Kind arbeitet mit der Klasse auf seinem eigenen Niveau, statt in frühere Kapitel geführt zu werden.
+// indexiere trägt diese Meilensteine ein.
+const sternchenWeg = new WeakSet();
+export const istNiveauAbstecher = (u, zielniveau) => Boolean(pflichtAb(u) && !sternchenWeg.has(u) && zielniveau && NIVEAUS.indexOf(zielniveau) < NIVEAUS.indexOf(pflichtAb(u)));
 export const istAbstecher = (u, zielniveau) => Boolean(u.extra) || istNiveauAbstecher(u, zielniveau);
 
 // Mit `index` gilt zusätzlich: Mindestens eine der richtigen Aufgaben stammt aus AFB II oder III,
@@ -375,6 +383,12 @@ export function kronen(pool, index, stand) {
   return alle;
 }
 export const unterZiel = (niveau, zielniveau) => NIVEAUS.indexOf(niveau) < NIVEAUS.indexOf(zielniveau);
+// Einstiegscheck (ADR 0097, S030): Der Vorschlag geht höchstens bis zum Zielniveau der Lehrkraft.
+// Zeigt der Check mehr, bietet das Programm die höhere Krone nur freiwillig an.
+export function einstiegsVorschlag(empfehlung, zielniveau) {
+  if (zielniveau && NIVEAUS.includes(zielniveau) && unterZiel(zielniveau, empfehlung)) return { krone: zielniveau, freiwillig: empfehlung };
+  return { krone: empfehlung, freiwillig: null };
+}
 
 // ---------- Selbsteinschätzung ----------
 // Die Kronenwahl beim ersten Start eines Meilensteins wird festgehalten. Wer dort schon vor dieser Version gearbeitet hat, bekommt keine.
@@ -511,7 +525,7 @@ export function abstecherAm(index, stand, kapitel, unterkapitel, einst, niveau, 
 export function etappe(pool, index, stand, einst) {
   const zu = einst.gesperrteMeilensteine ?? new Set();
   const lage = (k) => {
-    const meilensteine = k.unterkapitel.filter((u) => !zu.has(u.id) && !istNiveauAbstecher(u, einst.zielniveau) && milestoneStatus(index, stand, u) !== 'leer');
+    const meilensteine = k.unterkapitel.filter((u) => !zu.has(u.id) && !istAbstecher(u, einst.zielniveau) && milestoneStatus(index, stand, u) !== 'leer');
     const offen = meilensteine.filter((u) => milestoneStatus(index, stand, u) !== 'gemeistert');
     const naechste = einst.zielniveau ? fuehrungsMeilenstein(index, stand, k, einst, arbeitsniveau(stand, k.id, einst.zielniveau))
       : offen.find((u) => milestoneStatus(index, stand, u) === 'begonnen') ?? offen[0] ?? null;
@@ -614,14 +628,16 @@ export function naechstesLernziel(index, stand, unterkapitel, niveau = null, zie
 // Version 0.67 (ADR 0057, Tagessperre): Mit `jetzt` kommt eine heute schon gelöste Aufgabe heute nicht wieder, auch nicht aus dem
 // Einstiegscheck. Sind heute alle Aufgaben gelöst, gibt es keine (null), außer mit `frei` (das Kind hat das Lernziel selbst gewählt).
 // Eine gerade bearbeitete Aufgabe kommt frühestens nach zwei anderen wieder.
-export const heuteGeloest = (stand, jetzt) => {
+export const heuteGeloest = (stand, jetzt, auch = null) => {
   // Tagesgrenzen in Ortszeit als ISO-Text: Der Vergleich als Text ist schnell, auch bei einem langen Versuchsprotokoll.
   const d = new Date(jetzt), ids = new Set();
   if (Number.isNaN(d.getTime())) return ids;
   const von = new Date(d.getFullYear(), d.getMonth(), d.getDate()).toISOString(), bis = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1).toISOString();
-  for (const v of stand.versuche) if (v.richtig && v.t >= von && v.t < bis) ids.add(v.aufgabe);
+  for (const v of stand.versuche) if ((v.richtig || auch?.(v)) && v.t >= von && v.t < bis) ids.add(v.aufgabe);
   return ids;
 };
+// Version 0.115 (ADR 0097, S037): Aufgaben, die heute schon gelöst wurden oder deren Lösung heute zu sehen war (auch in einer Brücke).
+export const heuteGesehen = (stand, jetzt) => heuteGeloest(stand, jetzt, loesungGesehen);
 export function heuteFertig(index, stand, lernzielId, niveau, jetzt) {
   const kandidaten = index.nach.get(`${lernzielId}|${stufeFuer(index, lernzielId, niveau)}`) ?? [];
   if (kandidaten.length === 0) return false;
@@ -635,6 +651,9 @@ export function naechsteAufgabe(index, stand, lernzielId, niveau, zufall = Math.
     const heute = heuteGeloest(stand, jetzt);
     const offen = kandidaten.filter((a) => !heute.has(a.id));
     if (offen.length) kandidaten = offen; else if (!frei) return null;
+    // Eine Aufgabe, deren Lösung heute zu sehen war, kommt heute nicht wieder, solange es eine andere gibt (S037).
+    const gesehen = heuteGesehen(stand, jetzt), unbekannt = kandidaten.filter((a) => !gesehen.has(a.id));
+    if (unbekannt.length) kandidaten = unbekannt;
   }
   const geloest = new Set(), bearbeitet = new Set();
   for (const v of stand.versuche) { if (v.einstieg) continue; bearbeitet.add(v.aufgabe); if (v.richtig) geloest.add(v.aufgabe); }
@@ -985,8 +1004,11 @@ export function stelleBruecke(stand, index, vorschlag, zielniveau, jetzt, zufall
   const niveau = brueckenNiveau(zielniveau);
   const geloest = new Set(stand.versuche.filter((v) => v.richtig).map((v) => v.aufgabe));
   const alle = index.nach.get(`${vorschlag.zu}|${niveau}`) ?? [];
-  const frisch = alle.filter((a) => !geloest.has(a.id));
-  const quelle = [...(frisch.length >= BRUECKE_AUFGABEN ? frisch : alle)];
+  // Version 0.115 (ADR 0097, S037): Tagessperre auch in der Brücke. Heute gelöste oder gesehene Aufgaben kommen nur, wenn sonst keine bleibt.
+  const heute = heuteGesehen(stand, jetzt);
+  const frisch = alle.filter((a) => !geloest.has(a.id) && !heute.has(a.id));
+  const nichtHeute = alle.filter((a) => !heute.has(a.id));
+  const quelle = [...(frisch.length >= BRUECKE_AUFGABEN ? frisch : nichtHeute.length >= BRUECKE_AUFGABEN ? nichtHeute : alle)];
   const aufgaben = [];
   while (aufgaben.length < BRUECKE_AUFGABEN && quelle.length) aufgaben.push(quelle.splice(Math.floor(zufall() * quelle.length), 1)[0].id);
   if (!aufgaben.length) return null;

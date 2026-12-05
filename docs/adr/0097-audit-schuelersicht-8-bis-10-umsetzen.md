@@ -41,6 +41,8 @@ Das Audit aus Schülersicht der Klassen 8 bis 10 (Stand 0.110, 05.12.2026) liefe
 
 ## Führung
 
+**Sternchen-Kapitel (S014, S015, umgesetzt in 0.115).** Trägt der ganze Weg eines Kapitels die Marke „Pflicht ab“ (`pflicht`, etwa Klasse 8 Kapitel 4, Klasse 9 Kapitel 2, 3 und 5), ist dieser Weg auch für Kinder mit niedrigerem Zielniveau der Weg und kein Abstecher. Das Kind arbeitet mit der Klasse auf seinem eigenen Niveau; Siegel und Kronen gelten wie in jedem anderen Kapitel auf seinem Zielniveau. Bisher fiel die Etappe hier auf frühere Kapitel zurück. Kapitel mit der Marke `ab` (Aufgaben erst ab einer Stufe, etwa Klasse 6 Kapitel 10, ADR 0060) bleiben unter dieser Stufe Abstecher. Findet die Führung gar keinen Meilenstein und gibt es kein Kapitelende-Angebot, führt die Karte „Hier geht es weiter“ ins Aktuelle Kapitel zur Regionskarte.
+
 **Torzähler (S028).** Der Zähler an einem Tor und „geschafft“ widersprechen sich nicht: Er zählt die Meilensteine, die für das Kind gelten.
 
 **Brücke (S029).** Während einer Brücke zeigt die Kopfzeile nur den Zähler der Brücke.
