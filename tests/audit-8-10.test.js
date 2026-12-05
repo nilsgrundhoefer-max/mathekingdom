@@ -94,3 +94,56 @@ test('S031: Liter heißt „l“, nicht „ℓ“', () => {
   const funde = aufgaben.filter((a) => JSON.stringify(a).includes('ℓ')).map((a) => a.id);
   assert.equal(funde.length, 0, zeige(funde));
 });
+
+// ---------- Führung (Version 0.115) ----------
+const L = await import('../src/schueler/logik.js');
+const loes = (g = true) => ({ geloest: g, versuche: g ? 1 : 2, eingaben: [], fehlvorstellungen: [], hilfen: 0, dauer: 20 });
+
+test('S014, S015: In einem Sternchen-Kapitel führt „Hier geht es weiter“ ein Silber-Kind ins Aktuelle Kapitel', () => {
+  const pool = pools[4], index = L.indexiere(pool), code = '9A-WACK';
+  const stand = L.neuerSpeicherstand(code, '9a', '2026-11-19T10:00:00Z');
+  for (const id of ['9.2', '9.3', '9.5']) {
+    const e = L.einstellungen({ tore: ['9.1', '9.2', '9.3', '9.4', '9.5'], aktuellesKapitel: id, zielniveaus: { [code]: 'G' } }, code, pool);
+    const et = L.etappe(pool, index, stand, e);
+    assert.equal(et?.kapitel.id, id);
+    assert.ok(et.milestone && !et.milestone.extra, `${id}: kein Meilenstein auf dem Weg`);
+    // S028: Der Zähler zählt nur den eigenen Weg, keine Abstecher.
+    const k = pool.kapitel.find((x) => x.id === id);
+    assert.equal(et.gesamt, k.unterkapitel.filter((u) => !u.extra).length);
+  }
+  // Klasse 6 Kapitel 10 (Marke `ab`, ADR 0060) bleibt unter E ein Abstecher.
+  const k610 = pools[1].kapitel.find((k) => k.id === '6.10');
+  L.indexiere(pools[1]);
+  assert.ok(k610.unterkapitel.every((u) => L.istAbstecher(u, 'M')));
+});
+
+test('S030: Der Einstiegscheck schlägt höchstens das Zielniveau vor, darüber nur freiwillig', () => {
+  assert.deepEqual(L.einstiegsVorschlag('M', 'G'), { krone: 'G', freiwillig: 'M' });
+  assert.deepEqual(L.einstiegsVorschlag('G', 'G'), { krone: 'G', freiwillig: null });
+  assert.deepEqual(L.einstiegsVorschlag('F', 'M'), { krone: 'F', freiwillig: null });
+  assert.deepEqual(L.einstiegsVorschlag('E', null), { krone: 'E', freiwillig: null });
+});
+
+test('S037: Eine Aufgabe, deren Lösung heute zu sehen war, kommt heute nicht wieder, auch nicht in der Brücke', () => {
+  const pool = pools[4], index = L.indexiere(pool), code = '9A-RAET';
+  const lz = '9.1.1-P1', kandidaten = index.nach.get(`${lz}|G`) ?? [];
+  assert.ok(kandidaten.length > 3, `${lz} hat zu wenige Aufgaben`);
+  const t = '2026-11-19T10:00:00Z';
+  for (let i = 0; i < 20; i++) {
+    const stand = L.neuerSpeicherstand(code, '9a', '2026-11-18T10:00:00Z');
+    const falsch = kandidaten[i % kandidaten.length];
+    // Gestern waren alle anderen gelöst: Ohne Tagessperre käme die heute falsch gelöste Aufgabe als einzige ungelöste zuerst.
+    for (const a of kandidaten) if (a !== falsch) L.verbuche(stand, a, loes(true), 'G', '2026-11-18T10:00:00Z', index);
+    L.verbuche(stand, falsch, loes(false), 'G', t, index, { bruecke: true });
+    for (let n = 0; n < 3; n++) {
+      const a = L.naechsteAufgabe(index, stand, lz, 'G', Math.random, '2026-11-19T10:05:00Z');
+      assert.notEqual(a.id, falsch.id);
+      L.verbuche(stand, a, loes(true), 'G', '2026-11-19T10:05:00Z', index);
+    }
+    // Die Brücke nimmt sie heute auch nicht.
+    const zweiter = L.neuerSpeicherstand(code, '9a', t);
+    L.verbuche(zweiter, falsch, loes(false), 'G', t, index, { bruecke: true });
+    const brueckeHeute = L.stelleBruecke(zweiter, index, { fuer: '9.1.2-Z1', zu: lz }, 'M', '2026-11-19T10:06:00Z', Math.random);
+    assert.ok(!brueckeHeute.aufgaben.includes(falsch.id));
+  }
+});

@@ -23,6 +23,21 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau. Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt, mit Lösung am Rand.
 - Erklärtexte sind kürzer; mehr steht hinter dem ⓘ.
 
+## 0.115 vom 05.12.2026
+
+### Schüler
+
+- In Kapiteln, die erst ab Gold Pflicht sind (Klasse 8 Kapitel 4, Klasse 9 Kapitel 2, 3 und 5), arbeitest du mit Bronze oder Silber mit der Klasse auf deinem Niveau, statt in alte Kapitel geschickt zu werden. Im Schlossgarten gibt es immer einen Weg.
+- Der Zähler am Tor zählt nur die Meilensteine auf deinem Weg, ohne Abstecher.
+- In einer Brücke steht oben nur „Brücke 1 von 3“.
+- Nach dem Einstiegscheck geht der Vorschlag höchstens bis zu deinem Ziel. Ein höheres Niveau kannst du freiwillig wählen.
+- Bist du fertig, schlägt die Karte zuerst Abstecher vor.
+- Eine Aufgabe, deren Lösung du heute gesehen hast, kommt heute nicht wieder, solange es andere gibt, auch nicht in einer Brücke.
+
+### Lehrkraft
+
+- Führungs-Befunde aus dem Audit aus Schülersicht der Klassen 8 bis 10 (S014, S015, S028 bis S030, S034, S037) sind umgesetzt, Entscheidungen in ADR 0097. Damit sind alle Befunde dieses Audits bearbeitet.
+
 ## 0.114 vom 05.12.2026
 
 ### Schüler
