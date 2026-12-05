@@ -361,7 +361,11 @@ function maleSanft() {
   const a = document.activeElement?.matches?.(HAELT_STAND) ? document.activeElement : null;
   const fokus = a && { sel: a.dataset.nachricht ? `input[data-nachricht="${a.dataset.nachricht}"][data-ort="${a.dataset.ort}"]` : `input[data-sa-satz="${a.dataset.saSatz}"]`, von: a.selectionStart, bis: a.selectionEnd };
   const rollY = window.scrollY;
+  // Version 0.116: Auch die Heatmap und die Klassenliste behalten beim Auffrischen ihre Rollposition.
+  const rollen = [...document.querySelectorAll('.heatmap-rahmen, .schuelerliste-namen')].map((e, i) => [i, e.scrollTop, e.scrollLeft]);
   male();
+  const neu = document.querySelectorAll('.heatmap-rahmen, .schuelerliste-namen');
+  for (const [i, t, l] of rollen) if (neu[i]) { neu[i].scrollTop = t; neu[i].scrollLeft = l; }
   for (const feld of offen) for (const d of document.querySelectorAll(`details.nachricht[data-nachricht-feld="${feld}"]`)) d.open = true;
   for (const [ort, code, text] of texte) { const e = document.querySelector(`input[data-nachricht="${code}"][data-ort="${ort}"]`); if (e) e.value = text; }
   if (fokus) { const e = document.querySelector(fokus.sel); if (e) { e.focus({ preventScroll: true }); try { e.setSelectionRange(fokus.von, fokus.bis); } catch { /* kein Textfeld */ } } }
@@ -693,6 +697,8 @@ function vorschauRahmen() {
 window.addEventListener?.('message', (ev) => {
   const d = ev.data?.mkVorschau;
   if (!d || !z.vor || ev.source !== wurzel?.querySelector('#vorschau-rahmen')?.contentWindow) return;
+  // Version 0.116: Aus Auswerten geöffnet, springt die Vorschau gleich nach dem Laden zur Aufgabe.
+  if (z.vor.start) { const k = z.vor.start; z.vor.start = null; zeigeImRahmen(k); }
   if (d.aufgabe !== z.vor.aufgabe) { z.vor.aufgabe = d.aufgabe; z.vor.melden = false; }
   z.vor.ansicht = d.ansicht;
   erneuereRand();
@@ -765,8 +771,11 @@ function vorschauRand() {
   return h('aside', { class: 'vorschau-rand', id: 'vorschau-rand' }, vorschauAufgabe(), anspringen());
 }
 
+const neueVorschau = () => (z.vor ??= { ziel: L.STANDARD_ZIELNIVEAU, aufgabe: null, ansicht: null, randAus: false });
+// Eine Aufgabe aus Auswerten in der Schülervorschau öffnen, mit Lösung und typischen Fehlern im Rand.
+function inVorschau(kennung) { neueVorschau().start = kennung; z.tab = 'vorschau'; z.ansichtOffen = false; male(); window.scrollTo?.(0, 0); }
 function bereichVorschau() {
-  const v = (z.vor ??= { ziel: L.STANDARD_ZIELNIVEAU, aufgabe: null, ansicht: null, randAus: false });
+  const v = neueVorschau();
   v.uebersicht = null;
   const neu = () => { v.aufgabe = null; v.melden = false; male(); };
   return h('div', {},
@@ -1321,7 +1330,9 @@ function kennungMitMelden(kennung) {
 function aktuelleAufgabe(code) {
   const id = z.staende.find((s) => s.code === code)?.stand.aktiv?.aufgabe;
   if (!id) return null;
-  return h('div', { class: 'karte aktuelle-aufgabe', id: 'aktuelle-aufgabe' }, h('span', { class: 'klein' }, 'Gerade bei: '), aufgabentext(id), ' ', kennungMitMelden(id));
+  // Version 0.116: Lösung und typische Fehler gibt es nicht hier am Platz, sondern mit einem Klick am Rand der Schülervorschau.
+  return h('div', { class: 'karte aktuelle-aufgabe', id: 'aktuelle-aufgabe' }, h('span', { class: 'klein' }, 'Gerade bei: '), aufgabentext(id), ' ', kennungMitMelden(id), ' ',
+    h('button', { class: 'link', id: 'aufgabe-in-vorschau', title: 'Öffnet die Aufgabe in der Schülervorschau, mit Lösung am Rand', onclick: () => { z.overlay = null; inVorschau(id); } }, 'in der Vorschau'));
 }
 async function ladeMeldungsStatus() {
   try { z.meldungsStatus = JSON.parse(await z.schule.lehrer.lies(M.STATUS_DATEI)) ?? {}; } catch { z.meldungsStatus = {}; }
@@ -1514,27 +1525,34 @@ const lernziel = (id) => A.lernzieleMitAufgaben(z.pool, z.index).find((l) => l.i
 const kurzname = (l) => `${l.milestone} ${l.id.split('-').pop()}`;
 const angemeldet = () => alleCodes().map((code) => ({ code, stand: z.staende.find((x) => x.code === code)?.stand })).filter((x) => x.stand);
 
+// Version 0.116 (ADR 0098): Auswerten hat oben eine feste Leiste mit drei Sichten (Klasse, Schüler, Aufgaben der Klasse),
+// der Kapitelwahl, dem Ausdrucken und „Ansicht anpassen“. Ein Lernziel öffnet sich aus der Klasse heraus.
 function lernstand() {
   if (alleCodes().length === 0) return h('section', { class: 'karte' }, h('p', {}, 'Lege zuerst unter „Verwalten“ die Namensliste an.'));
   const ls = (z.ls ??= { art: 'klasse' });
-  const pfad = ls.art !== 'klasse' && h('nav', { class: 'brotkrumen', 'aria-label': 'Ebene' },
-    h('button', { class: ls.art === 'klasse' ? 'aktiv' : 'link', onclick: () => gehe({ art: 'klasse' }) }, `Klasse ${z.klasse}`),
-    ls.art === 'lernziel' && [h('span', {}, '›'), h('span', { class: 'aktiv' }, kurzname(lernziel(ls.id)))],
-    ls.art === 'schueler' && [h('span', {}, '›'), h('span', { class: 'aktiv' }, name(ls.code))]);
-  // Version 0.112: Die Auswertung der Aufgaben (bis 0.111 im Bereich Aufgaben) steht als zweite Sicht neben der Klasse.
-  const oben = ['klasse', 'aufgaben'].includes(ls.art) && h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Sicht' },
-    [['klasse', 'Klasse', 'auswerten-klasse'], ['aufgaben', 'Aufgaben der Klasse', 'auswerten-aufgaben']].map(([art, text, id]) => h('button', { id, class: ls.art === art ? 'aktiv' : '', 'aria-pressed': String(ls.art === art), onclick: () => gehe({ art }) }, text)));
-  if (ls.art === 'aufgaben') return h('div', {}, h('div', { class: 'reihe ansichtleiste' }, oben, h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('aufgaben'), aufgabenAuswertung());
-  const inhalt = ls.art === 'lernziel' && lernziel(ls.id) ? lernstandLernziel(ls.id) : ls.art === 'schueler' && kl().namen[ls.code] ? lernstandSchueler(ls.code) : lernstandKlasse();
-  return h('div', {}, h('div', { class: 'reihe ansichtleiste' }, oben, pfad, ls.art === 'klasse' && ausdruckLeiste(), h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('lernstand'), inhalt);
+  if (ls.art === 'schueler') { if (!kl().namen[ls.code]) ls.code = alleCodes()[0]; z.lsCode = ls.code; }
+  if (ls.art === 'lernziel' && !lernziel(ls.id)) ls.art = 'klasse';
+  const sicht = ls.art === 'lernziel' ? 'klasse' : ls.art;
+  const zuKind = () => gehe({ art: 'schueler', code: kl().namen[z.lsCode] ? z.lsCode : (angemeldet()[0]?.code ?? alleCodes()[0]) });
+  const sichten = h('div', { class: 'umschalter sichten', role: 'group', 'aria-label': 'Sicht' },
+    [['klasse', 'Klasse', 'auswerten-klasse', () => gehe({ art: 'klasse' })], ['schueler', 'Schüler', 'auswerten-schueler', zuKind], ['aufgaben', 'Aufgaben der Klasse', 'auswerten-aufgaben', () => gehe({ art: 'aufgaben' })]]
+      .map(([art, text, id, tun]) => h('button', { id, class: sicht === art ? 'aktiv' : '', 'aria-pressed': String(sicht === art), onclick: tun }, text)));
+  const kap = ls.art === 'klasse' ? lernstandKapitel(angemeldet()) : null;
+  const pfad = ls.art === 'lernziel' && h('nav', { class: 'brotkrumen', 'aria-label': 'Ebene' },
+    h('button', { class: 'link', onclick: () => gehe({ art: 'klasse' }) }, `Klasse ${z.klasse}`), h('span', {}, '›'), h('span', { class: 'aktiv' }, kurzname(lernziel(ls.id))));
+  const leiste = h('div', { class: 'auswerten-leiste', id: 'auswerten-leiste' }, sichten, kap?.auswahl, pfad, h('span', { class: 'luecke' }),
+    ls.art === 'klasse' && ausdruckLeiste(), ansichtKnopf());
+  const tafel = ansichtTafel({ klasse: 'lernstand', lernziel: 'lernstand', schueler: 'lernstand', aufgaben: 'aufgaben' }[ls.art]);
+  const inhalt = ls.art === 'aufgaben' ? aufgabenAuswertung() : ls.art === 'lernziel' ? lernstandLernziel(ls.id) : ls.art === 'schueler' ? lernstandSchueler(ls.code) : lernstandKlasse(kap);
+  return h('div', { class: `auswerten sicht-${ls.art}` }, leiste, tafel, inhalt);
 }
 // Version 0.111 (ADR 0095): Berichte zur ganzen Klasse stehen hier, Berichte zu einem Kind bei diesem Kind.
 function ausdruckLeiste() {
   const mitStand = alleCodes().filter((c) => z.staende.some((x) => x.code === c));
   return h('div', { class: 'reihe ausdrucken', role: 'group', 'aria-label': 'Ausdrucken' }, h('span', { class: 'klein' }, 'Ausdrucken:'),
     h('button', { class: 'schlicht', id: 'pdf', title: 'A4 quer, je Kapitel eine Seite', onclick: () => drucke(klassenbericht()) }, 'Klassenbericht'),
-    h('button', { class: 'schlicht', id: 'alle-elternberichte', disabled: !mitStand.length, title: 'Je Kind eine Seite, ohne die interne Notiz', onclick: () => drucke(...mitStand.map(elternberichtInhalt)) }, `Alle Elternberichte (${mitStand.length})`),
-    h('button', { class: 'schlicht', id: 'excel', onclick: exportiereExcel }, 'Rohdaten als Excel'));
+    h('button', { class: 'schlicht', id: 'alle-elternberichte', disabled: !mitStand.length, title: 'Je Kind eine Seite, ohne die interne Notiz', onclick: () => drucke(...mitStand.map(elternberichtInhalt)) }, `Elternberichte (${mitStand.length})`),
+    h('button', { class: 'schlicht', id: 'excel', title: 'Rohdaten als Excel-Datei', onclick: exportiereExcel }, 'Excel'));
 }
 
 // Kennzahl: groß der Wert, darunter in Worten, was er bedeutet.
@@ -1556,7 +1574,7 @@ function lernstandKapitel(staende) {
   return { lernziele: alle.filter((l) => zeige.includes(l.kapitel)), auswahl };
 }
 
-function lernstandKlasse() {
+function lernstandKlasse(kap) {
   const alleZiele = A.lernzieleMitAufgaben(z.pool, z.index);
   const staende = angemeldet();
   const codes = alleCodes();
@@ -1564,64 +1582,94 @@ function lernstandKlasse() {
   // Version 0.79 (ADR 0067): Die Kennzahlen beziehen sich auf die gezeigten Kapitel (anfangs das Aktuelle Kapitel),
   // die Zahl fürs Schuljahr steht klein dahinter. Abstecher zählen nicht als offene Siegel.
   const zellenJahr = A.lernzielmatrix(staende, alleZiele, kl().einst.zielniveaus).flatMap((m) => m.zellen).filter((c) => !c.abstecher || A.hatSiegel(c.status));
-  const { lernziele, auswahl } = lernstandKapitel(staende);
+  const { lernziele } = kap ?? lernstandKapitel(staende);
   const zellen = A.lernzielmatrix(staende, lernziele.filter((l) => !z.index.meilensteinVon.get(l.id)?.extra), kl().einst.zielniveaus).flatMap((m) => m.zellen).filter((c) => !c.abstecher || A.hatSiegel(c.status));
   const siegelJahr = zellenJahr.filter((c) => A.hatSiegel(c.status)).length, anlauf = zellen.filter((c) => c.status === 'anlauf').length;
   const auff = staende.flatMap(({ code, stand }) => [...A.auffaelligkeiten(stand, ziel(code), jetzt()), ...A.pruefeStand(stand, ziel(code)).map((text) => ({ art: 'datei', text }))].map((a) => ({ code, ...a })));
-  const filter = lernstandFilter(staende, lernziele, ['Auffälligkeiten', auff.length]);
+  const filter = lernstandFilter(staende, lernziele, ['Alle', null]);
   const gezeigt = filter.aktiv ? staende.filter(({ code }) => filter.aktiv.treffer.has(code)) : staende;
   const matrix = A.lernzielmatrix(gezeigt, lernziele, kl().einst.zielniveaus);
+  const matrixAlle = filter.aktiv ? A.lernzielmatrix(staende, lernziele, kl().einst.zielniveaus) : matrix;
   const sicht = z.lsSicht ?? 'lernziele';
-  const idsGezeigt = new Set(lernziele.map((l) => l.id));
-  const versuche = staende.flatMap(({ stand }) => stand.versuche.filter((v) => A.gewertet(v) && idsGezeigt.has(v.lernziel)));
+  const ids = new Set(lernziele.map((l) => l.id));
+  const versuche = staende.flatMap(({ stand }) => stand.versuche.filter((v) => A.gewertet(v) && ids.has(v.lernziel)));
   const ersterVersuch = versuche.filter(A.imErsten).length, amEnde = versuche.filter((v) => v.richtig).length;
   const istHeute = (t) => t && new Date(t).toLocaleDateString('sv-SE') === heute();
   const heuteAktiv = staende.filter(({ stand }) => istHeute(stand.aktiv?.seit) || stand.versuche.some((v) => istHeute(v.t))).length;
   const fehlen = codes.filter((c) => !staende.some((x) => x.code === c));
   // Häufigste typische Fehler der Klasse in den gezeigten Lernzielen: wie viele Schüler den Fehler gerade noch machen.
-  const ids = new Set(lernziele.map((l) => l.id)), jeFehler = new Map();
+  const jeFehler = new Map();
   for (const { code, stand } of staende) {
     for (const f of A.fehlerStand(stand.versuche.filter((v) => ids.has(v.lernziel) && !v.einstieg), z.index).filter((x) => x.status === 'aktiv')) {
       if (!jeFehler.has(f.fehlvorstellung)) jeFehler.set(f.fehlvorstellung, []);
       jeFehler.get(f.fehlvorstellung).push(code);
     }
   }
-  const fehlerKlasse = [...jeFehler].sort((a, b) => b[1].length - a[1].length).slice(0, 6);
-  return h('div', {},
-    h('section', { class: 'kennzahlen' },
-      kennzahl(zellen.filter((c) => A.hatSiegel(c.status)).length, 'Siegel in den gezeigten Kapiteln', `von ${zellen.length} möglichen${anlauf ? `, davon ${anlauf} mit Anlauf` : ''} · im Schuljahr ${siegelJahr}`),
-      kennzahl(zellen.filter((c) => c.status === 'wackelig').length, 'wackelige Stellen', 'je ein Kind bei einem Lernziel'),
-      kennzahl(prozent(versuche.length ? ersterVersuch / versuche.length : null), 'Lösungsquote', versuche.length ? `im ersten Versuch · am Ende richtig ${prozent(amEnde / versuche.length)} · ${versuche.length} Bearbeitungen` : 'noch keine Bearbeitungen'),
-      kennzahl(`${heuteAktiv} von ${codes.length}`, 'heute aktiv', fehlen.length ? `${fehlen.length} noch nie angemeldet` : 'mit geöffneter oder gelöster Aufgabe')),
-    // Wen fördere ich? Auffälligkeiten und die drei Filter in einer Karte, mit Namen. Ein Filter wirkt auch auf die Heatmap.
-    h('section', { class: 'karte', id: 'foerderung' }, h('h2', {}, 'Wer braucht Förderung?'),
-      filter.leiste,
-      !filter.aktiv && (auff.length === 0 ? h('p', { class: 'klein', id: 'auffaelligkeiten' }, 'Keine Auffälligkeiten.')
-        : h('ul', { class: 'liste', id: 'auffaelligkeiten' }, auff.map((a) => h('li', {}, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code: a.code }) }, name(a.code)), `: ${lesbar(a.text)}`))))),
-    h('section', { class: 'karte', id: 'wer-steht-wo' },
-      h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'), auswahl,
-        h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Heatmap zeigt' }, [['lernziele', 'nach Lernzielen'], ['fehler', 'nach Fehlvorstellungen']].map(([id, text]) =>
-          h('button', { 'data-sicht': id, 'aria-pressed': String(sicht === id), onclick: () => { z.lsSicht = id; male(); } }, text))),
-        h('span', { class: 'rechts' }, sicht === 'lernziele' ? zustandLegende() : fehlerLegende())),
-      filter.aktiv && h('p', { class: 'klein', id: 'heatmap-gefiltert' }, `Gefiltert: ${filter.aktiv.titel} (${gezeigt.length} von ${staende.length}). `,
-        h('button', { class: 'link', onclick: () => { z.lsFilter = null; male(); } }, 'Alle zeigen')),
-      sicht === 'lernziele'
-        ? [h('p', { class: 'klein' }, 'Eine Zeile pro Schüler, eine Spalte pro Lernziel. Tippe auf einen Namen, um den Schüler zu öffnen, oder auf ein Lernziel, um zu sehen, woran die Klasse dort hängt.'),
-          heatmap(matrix, lernziele, true)]
-        : fehlerHeatmap(gezeigt, lernziele),
-      fehlen.length > 0 && h('p', { class: 'klein' }, `Noch nicht angemeldet: ${fehlen.map(name).join(', ')}.`)),
-    // Was wiederhole ich mit allen?
-    h('section', { class: 'karte', id: 'wiederholen' }, h('h2', {}, 'Was wiederhole ich mit allen?'),
-      h('div', {},
-        h('div', {}, h('h3', {}, 'Lernziele im Vergleich'),
-          h('p', { class: 'klein' }, 'Wie viele Schüler bei jedem Lernziel wo stehen. Tippe auf eine Zeile für die Einzelheiten.'),
-          lernzielBalken(matrix, lernziele)),
-        h('div', { id: 'fehler-klasse' }, h('h3', {}, 'Häufigste typische Fehler'),
+  const fehlerKlasse = [...jeFehler].sort((a, b) => b[1].length - a[1].length).slice(0, 5);
+  const aufgaben = A.aufgabenUebersicht(staende, z.pool, z.index).aufgaben.filter((a) => ids.has(a.lernziel));
+  const ansehen = ansehenListe(aufgaben).slice(0, 3);
+  const zuFilter = (id) => { z.lsFilter = id; z.lsSicht = 'lernziele'; male(); wurzel.querySelector('#wer-steht-wo')?.scrollIntoView?.({ block: 'start' }); };
+  const wieder = lernziele.map((l, i) => ({ l, wackelig: matrixAlle.filter((m) => m.zellen[i].status === 'wackelig').length, siegel: matrixAlle.filter((m) => A.hatSiegel(m.zellen[i].status)).length }))
+    .filter((x) => x.wackelig >= 2).sort((a, b) => b.wackelig - a.wackelig || a.siegel - b.siegel)[0];
+  const tafel = ansehen.find(({ a }) => a.haeufigsteFalsche)?.a ?? ansehen[0]?.a;
+  const namenListe = (treffer, n = 4) => { const alle = [...treffer.keys()].map(name).sort((a, b) => a.localeCompare(b, 'de')); return alle.slice(0, n).join(', ') + (alle.length > n ? ` und ${alle.length - n} weitere` : ''); };
+  const vorschlag = (titel, kopf, text, knopf) => h('div', { class: 'vorschlag' }, h('small', {}, titel), h('b', {}, kopf), h('p', {}, text), knopf);
+  const { hilfe, mehr } = filter.alle;
+  return h('div', { class: 'auswerten-klasse' },
+    // Version 0.116: oben in einer Zeile drei Vorschläge für die nächste Stunde und die Kennzahlen.
+    h('div', { class: 'auswerten-kopf' },
+      h('section', { class: 'karte', id: 'naechste-stunde' }, h('h2', {}, 'Für die nächste Stunde'),
+        erklaerung('Drei Vorschläge aus den Daten der gezeigten Kapitel.', 'Mit allen wiederholen: das Lernziel, an dem die meisten Kinder gerade wackeln (ab zwei). Fördern und fordern: die Filter „Braucht viel Hilfe“ und „Kann mehr“. An die Tafel: eine Aufgabe, die viele nicht gelöst haben, möglichst mit einer häufigen falschen Antwort.'),
+        h('div', { class: 'vorschlaege' },
+          vorschlag('Mit allen wiederholen', wieder ? kurzname(wieder.l) : 'Nichts Dringendes',
+            wieder ? `${wieder.l.text.replace(/[.:]$/, '')}: ${wieder.wackelig} von ${staende.length} wackeln.` : 'Bei keinem Lernziel wackeln gerade zwei oder mehr Kinder.',
+            wieder && h('button', { class: 'link', id: 'vorschlag-lernziel', onclick: () => gehe({ art: 'lernziel', id: wieder.l.id }) }, 'Lernziel ansehen')),
+          vorschlag('Fördern und fordern', `${hilfe.treffer.size} fördern · ${mehr.treffer.size} fordern`,
+            [hilfe.treffer.size ? `Viel Hilfe: ${namenListe(hilfe.treffer)}.` : 'Niemand braucht gerade viel Hilfe.', ' ', mehr.treffer.size ? `Kann mehr: ${namenListe(mehr.treffer)}.` : ''],
+            h('span', { class: 'reihe' }, h('button', { class: 'link', id: 'vorschlag-hilfe', onclick: () => zuFilter('hilfe') }, 'Förderliste'), mehr.treffer.size > 0 && h('button', { class: 'link', id: 'vorschlag-mehr', onclick: () => zuFilter('mehr') }, 'Wer kann mehr?'))),
+          vorschlag('An die Tafel', tafel ? h('span', { class: 'tafeltext' }, aufgabentext(tafel.aufgabe)) : 'Noch keine Aufgabe',
+            tafel ? `${prozent(tafel.quote)} im ersten Versuch richtig${tafel.haeufigsteFalsche ? `, oft „${tafel.haeufigsteFalsche}“ (${tafel.haeufigsteAnzahl}-mal)` : ''}.` : 'Sobald mehrere Kinder an einer Aufgabe scheitern, steht sie hier.',
+            tafel && h('span', { class: 'reihe' }, h('button', { class: 'link', id: 'vorschlag-tafel', 'data-tafelbild': tafel.aufgabe, onclick: () => { z.tafel = { aufgabe: tafel.aufgabe }; male(); } }, 'Tafelbild zeigen'),
+              h('button', { class: 'link', 'data-vorschau-oeffnen': tafel.aufgabe, onclick: () => inVorschau(tafel.aufgabe) }, 'in der Vorschau'))))),
+      h('section', { class: 'kennzahlen kompakt', id: 'kennzahlen-klasse' },
+        kennzahl(`${zellen.filter((c) => A.hatSiegel(c.status)).length} von ${zellen.length}`, 'Siegel', `${anlauf ? `${anlauf} mit Anlauf · ` : ''}im Schuljahr ${siegelJahr}`),
+        kennzahl(zellen.filter((c) => c.status === 'wackelig').length, 'wackelige Stellen', 'Kind × Lernziel'),
+        kennzahl(prozent(versuche.length ? ersterVersuch / versuche.length : null), 'im ersten Versuch richtig', versuche.length ? `am Ende ${prozent(amEnde / versuche.length)} · ${versuche.length} Bearbeitungen` : 'noch keine Bearbeitungen'),
+        kennzahl(`${heuteAktiv} von ${codes.length}`, 'heute aktiv', fehlen.length ? `${fehlen.length} noch nie angemeldet` : null))),
+    h('div', { class: 'auswerten-mitte' },
+      h('section', { class: 'karte', id: 'wer-steht-wo' },
+        h('div', { class: 'reihe' }, h('h2', {}, 'Wer steht wo?'),
+          h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Heatmap zeigt' }, [['lernziele', 'nach Lernzielen'], ['fehler', 'nach typischen Fehlern']].map(([id, text]) =>
+            h('button', { 'data-sicht': id, 'aria-pressed': String(sicht === id), onclick: () => { z.lsSicht = id; male(); } }, text))),
+          h('span', { class: 'rechts' }, sicht === 'lernziele' ? zustandLegende() : fehlerLegende())),
+        filter.leiste,
+        sicht === 'lernziele'
+          ? [erklaerung('Eine Zeile je Kind, eine Spalte je Lernziel. Ein Klick auf den Namen öffnet das Kind, auf das Lernziel die Einzelheiten.'), heatmap(matrix, lernziele, true)]
+          : fehlerHeatmap(gezeigt, lernziele),
+        fehlen.length > 0 && h('p', { class: 'klein' }, `Noch nicht angemeldet: ${fehlen.map(name).join(', ')}.`)),
+      h('div', { class: 'auswerten-seite' },
+        // Wen fördere ich? Ohne Filter die Auffälligkeiten, mit Filter die Gründe je Kind.
+        h('section', { class: 'karte', id: 'foerderung' }, h('h2', {}, filter.aktiv ? filter.aktiv.titel : 'Auffälligkeiten'),
+          filter.aktiv ? filter.gruende
+            : auff.length === 0 ? h('p', { class: 'klein', id: 'auffaelligkeiten' }, 'Keine Auffälligkeiten.')
+              : h('ul', { class: 'liste', id: 'auffaelligkeiten' }, auff.map((a) => h('li', {}, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code: a.code }) }, name(a.code)), `: ${lesbar(a.text)}`)))),
+        h('section', { class: 'karte', id: 'fehler-klasse' }, h('h2', {}, 'Häufigste typische Fehler'),
           fehlerKlasse.length === 0 ? h('p', { class: 'klein' }, 'Gerade macht niemand einen typischen Fehler, der noch nicht überwunden ist.')
-            : [h('p', { class: 'klein' }, 'Wie viele Schüler den Fehler gerade machen, also noch nicht überwunden haben.'),
-              balkenListe(fehlerKlasse.map(([f, wer]) => ({ name: fehlerName(f), wert: wer.length, zusatz: `· ${wer.map(name).join(', ')}` })), { format: (x) => `${x} Schüler` })]))),
+            : [erklaerung('Wie viele Kinder den Fehler gerade machen.', 'Gezählt wird, wer den Fehler in mindestens zwei verschiedenen Aufgaben gezeigt und danach noch nicht überwunden hat.'),
+              balkenListe(fehlerKlasse.map(([f, wer]) => ({ name: fehlerName(f), wert: wer.length, zusatz: `· ${wer.map(name).join(', ')}` })), { format: (x) => `${x} ${x === 1 ? 'Kind' : 'Kinder'}` })]),
+        h('section', { class: 'karte', id: 'ansehen-klasse' }, h('h2', {}, 'Diese Aufgaben ansehen'),
+          ansehen.length === 0 ? h('p', { class: 'klein' }, 'Gerade fällt keine Aufgabe auf.')
+            : [erklaerung('Zum Prüfen markiert, nie gelöst oder besonders schwer.'),
+              h('ul', { class: 'liste ansehen' }, ansehen.map(({ a, grund }) => h('li', { 'data-aufgabe': a.aufgabe }, aufgabentext(a.aufgabe), ' ', chip(a.niveau),
+                h('span', { class: 'klein' }, ` · ${grund}, ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} im ersten Versuch richtig`), h('br'),
+                tafelbildKnopf(a.aufgabe), ' · ', h('button', { class: 'link', 'data-vorschau-oeffnen': a.aufgabe, onclick: () => inVorschau(a.aufgabe) }, 'in der Vorschau öffnen'))))],
+          h('button', { class: 'link', onclick: () => gehe({ art: 'aufgaben' }) }, 'Alle Aufgaben der Klasse')))),
+    // Was wiederhole ich mit allen?
+    h('section', { class: 'karte', id: 'wiederholen' }, h('h2', {}, 'Lernziele im Vergleich'),
+      erklaerung('Wie viele Kinder bei jedem Lernziel wo stehen. Ein Klick zeigt die Einzelheiten.'),
+      lernzielBalken(matrix, lernziele)),
     an('kompetenz-klasse') && h('section', { class: 'karte', id: 'kompetenz-klasse' }, h('h2', {}, 'Kompetenzprofil der Klasse'),
-      h('p', { class: 'klein' }, kompetenzErklaerung), kompetenzNetz(A.kompetenzProfil(versuche, z.index), null, 'Kompetenzprofil der Klasse')),
+      erklaerung('Anteil der Aufgaben je Kompetenz, die im ersten Versuch ohne Hilfe richtig waren.', kompetenzErklaerung), kompetenzNetz(A.kompetenzProfil(versuche, z.index), null, 'Kompetenzprofil der Klasse')),
     an('selbsteinschaetzung') && selbsteinschaetzungKlasse(staende),
     an('vorwissen') && vorwissenKlasse(staende),
     an('heft-sicherheit') && heftUndSicherheitKlasse(staende),
@@ -1704,7 +1752,7 @@ function heatmap(matrix, lernziele, klickbar) {
   for (const l of lernziele) { const g = gruppen.at(-1); if (g?.id === l.unterkapitel) g.anzahl++; else gruppen.push({ id: l.unterkapitel, titel: l.ab ? `${l.milestone} (ab ${L.KRONEN[l.ab]})` : l.pflicht ? `${l.milestone} (Pflicht ab ${L.KRONEN[l.pflicht]})` : l.milestone, anzahl: 1 }); }
   const zeilen = [...matrix].sort((a, b) => name(a.code).localeCompare(name(b.code), 'de'));
   const kopf = (l) => (klickbar ? h('button', { class: 'spalte', 'data-lernziel': l.id, title: l.text, onclick: () => gehe({ art: 'lernziel', id: l.id }) }, l.id.split('-').pop()) : l.id.split('-').pop());
-  return h('div', { class: 'rollbar' }, h('table', { class: 'heatmap' },
+  return h('div', { class: `rollbar${klickbar ? ' heatmap-rahmen' : ''}` }, h('table', { class: 'heatmap' },
     h('thead', {},
       h('tr', {}, h('th', {}, ''), gruppen.map((g) => h('th', { colSpan: g.anzahl, class: 'gruppe' }, g.titel)), h('th', {}, '')),
       h('tr', {}, h('th', { class: 'name' }, 'Name'), lernziele.map((l) => h('th', { class: 'kurz' }, kopf(l))), h('th', { class: 'summe' }, 'Siegel'))),
@@ -1740,12 +1788,14 @@ function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
   const knopf = (id, text, n) => h('button', { 'data-filter': id ?? 'alle', 'aria-pressed': String((z.lsFilter ?? null) === id), onclick: () => { z.lsFilter = id; male(); } }, text, n != null && h('b', {}, ` ${n}`));
   const leiste = h('div', { class: 'filterleiste', id: 'ls-filter' },
     h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Schüler filtern' },
-      knopf(null, ohneFilter[0], ohneFilter[1]), Object.entries(filter).map(([id, f]) => knopf(id, f.titel, f.treffer.size))),
-    aktiv && h('div', { class: 'filtergruende' }, h('p', { class: 'klein' }, aktiv.erklaerung),
-      aktiv.treffer.size === 0 ? h('p', { class: 'klein' }, 'Niemand in der Klasse.')
-        : h('ul', { class: 'liste' }, [...aktiv.treffer].sort((a, b) => name(a[0]).localeCompare(name(b[0]), 'de')).map(([code, grund]) =>
-          h('li', {}, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code }) }, name(code)), `: ${grund}`)))));
-  return { aktiv, leiste };
+      knopf(null, ohneFilter[0], ohneFilter[1]), Object.entries(filter).map(([id, f]) => knopf(id, f.titel, f.treffer.size))));
+  // Version 0.116: Die Gründe stehen neben der Heatmap, die Knöpfe darüber.
+  const gruende = aktiv && h('div', { class: 'filtergruende' }, erklaerung(aktiv.erklaerung),
+    aktiv.treffer.size === 0 ? h('p', { class: 'klein' }, 'Niemand in der Klasse.')
+      : h('ul', { class: 'liste' }, [...aktiv.treffer].sort((a, b) => name(a[0]).localeCompare(name(b[0]), 'de')).map(([code, grund]) =>
+        h('li', {}, h('button', { class: 'link', onclick: () => gehe({ art: 'schueler', code }) }, name(code)), `: ${grund}`))),
+    h('button', { class: 'link', onclick: () => { z.lsFilter = null; male(); } }, 'Filter aufheben'));
+  return { aktiv, leiste, gruende, alle: filter };
 }
 
 const FEHLER_ZUSTAND = { aktiv: ['Aktiv', '!'], einmal: ['Bisher nur in einer Aufgabe', '?'], ueberwunden: ['Überwunden', '✓'], nie: ['Nie gezeigt', '·'] };
@@ -1764,8 +1814,8 @@ function fehlerHeatmap(staende, lernziele) {
     return h('td', { class: `zelle fv-${art}`, title: titel }, FEHLER_ZUSTAND[art][1]);
   };
   return h('div', { id: 'fehler-heatmap' },
-    h('p', { class: 'klein' }, 'Eine Zeile pro Schüler, eine Spalte pro typischem Fehler, die Fehler mit den meisten aktiven Schülern links. Aktiv ist ein Fehler, wenn er in mindestens zwei verschiedenen Aufgaben vorkam; ein einzelnes Vorkommen steht als „?“. Überwunden ist er, wenn danach drei Aufgaben richtig waren, in denen genau dieser Fehler möglich gewesen wäre. Taucht er wieder auf, ist er wieder aktiv.'),
-    h('div', { class: 'rollbar' }, h('table', { class: 'heatmap fehlermap' },
+    erklaerung('Eine Zeile je Kind, eine Spalte je typischem Fehler, die häufigsten links.', 'Aktiv ist ein Fehler, wenn er in mindestens zwei verschiedenen Aufgaben vorkam; ein einzelnes Vorkommen steht als „?“. Überwunden ist er, wenn danach drei Aufgaben richtig waren, in denen genau dieser Fehler möglich gewesen wäre. Taucht er wieder auf, ist er wieder aktiv.'),
+    h('div', { class: 'rollbar heatmap-rahmen' }, h('table', { class: 'heatmap fehlermap' },
       h('thead', {}, h('tr', {}, h('th', { class: 'name' }, 'Name'),
         m.spalten.map((s, i) => h('th', { class: 'kurz', title: fehlerName(s.fehlvorstellung) }, String(i + 1))), h('th', { class: 'summe' }, 'aktiv'))),
       h('tbody', {}, zeilen.map((zeile) => h('tr', {},
@@ -1885,20 +1935,37 @@ function lernstandLernziel(id) {
     ausgeblendet('lernziel'));
 }
 
+// Version 0.116 (ADR 0098): links die Klassenliste mit Suche, rechts das Kind. Die Berichte zum Kind stehen oben bei ihm.
+function schuelerListe(code) {
+  const suche = (z.lsSuche ?? '').toLowerCase();
+  const passt = (c) => !suche || name(c).toLowerCase().includes(suche);
+  const marke = (c) => {
+    const stand = z.staende.find((x) => x.code === c)?.stand;
+    if (!stand) return ['nie', 'nicht angemeldet', '–'];
+    const n = A.auffaelligkeiten(stand, ziel(c), jetzt()).length;
+    return n ? ['auffaellig', `${n} ${n === 1 ? 'Auffälligkeit' : 'Auffälligkeiten'}`, '!'] : null;
+  };
+  return h('nav', { class: 'karte schuelerliste', id: 'schuelerliste', 'aria-label': 'Schüler der Klasse' },
+    h('input', { type: 'search', id: 'schueler-suche', placeholder: 'Name suchen', 'aria-label': 'Name suchen', value: z.lsSuche ?? '',
+      oninput: (ev) => { z.lsSuche = ev.target.value; const s = z.lsSuche.toLowerCase(); for (const b of wurzel.querySelectorAll('[data-schueler-liste]')) b.hidden = Boolean(s) && !b.dataset.name.toLowerCase().includes(s); } }),
+    h('div', { class: 'schuelerliste-namen' }, alleCodes().map((c) => { const m = marke(c); return h('button', { class: c === code ? 'aktiv' : '', 'data-schueler-liste': c, 'data-name': name(c), hidden: !passt(c), 'aria-current': c === code ? 'page' : null, onclick: () => gehe({ art: 'schueler', code: c }) },
+      h('span', {}, name(c)), m && h('i', { class: `listenmarke ${m[0]}`, title: m[1], 'aria-label': m[1] }, m[2])); })));
+}
 function lernstandSchueler(code) {
   const notiz = h('textarea', { rows: 3, placeholder: z.schule ? 'Notiz, für alle Lehrkräfte der Klasse' : 'Notiz, nur für dich', value: kl().notizen[code] ?? '',
     onchange: (ev) => { const text = ev.target.value; aendere((k) => { k.notizen[code] = text; if (z.schule) (k.notizVon ??= {})[code] = z.schule.kuerzel; }); } });
-  return h('div', {},
-    h('section', { class: 'karte' },
-      h('div', { class: 'reihe' },
-        h('label', {}, 'Schüler ', h('select', { id: 'schueler', onchange: (ev) => gehe({ art: 'schueler', code: ev.target.value }) }, alleCodes().map((c) => h('option', { value: c, selected: c === code }, name(c))))),
-        h('span', { class: 'klein' }, code),
-        h('label', {}, 'Zielniveau ', zielWahl(code)),
-        h('span', { class: 'rechts reihe' }, berichtKnoepfe(code, 'seite'))),
-      nachrichtFeld(code, 'seite')),
-    einzelInhalt(code),
-    h('section', { class: 'karte' }, h('h2', {}, 'Notiz'), notiz),
-    ausgeblendet('schueler'));
+  return h('div', { class: 'auswerten-schueler' },
+    schuelerListe(code),
+    h('div', { class: 'auswerten-kind' },
+      h('section', { class: 'karte kindkopf' },
+        h('div', { class: 'reihe' },
+          h('h2', { id: 'kind-name' }, name(code)), h('span', { class: 'klein' }, code),
+          h('label', { class: 'klein' }, 'Zielniveau ', zielWahl(code)),
+          h('span', { class: 'rechts reihe' }, berichtKnoepfe(code, 'seite'))),
+        nachrichtFeld(code, 'seite')),
+      einzelInhalt(code),
+      h('section', { class: 'karte' }, h('h2', {}, 'Notiz'), notiz),
+      ausgeblendet('schueler')));
 }
 
 // ---------- Aufgaben (0.35): Welche Aufgaben funktionieren nicht, und welche greife ich an der Tafel auf? ----------
@@ -1954,7 +2021,7 @@ function aufgabenAuswertung() {
         : h('ul', { class: 'liste ansehen' }, ansehen.map(({ a, grund }) => h('li', { 'data-aufgabe': a.aufgabe },
           h('span', { class: `marke${grund === 'schwer' ? '' : ' schlecht'}` }, grund), ' ', aufgabentext(a.aufgabe), ' ', chip(a.niveau),
           h('span', { class: 'klein' }, ` · ${a.bearbeitet}-mal bearbeitet, ${prozent(a.quote)} im ersten Versuch richtig${a.haeufigsteFalsche ? `, oft „${a.haeufigsteFalsche}“` : ''} · `),
-          tafelbildKnopf(a.aufgabe), ' ', kennungMitMelden(a.aufgabe))))),
+          tafelbildKnopf(a.aufgabe), ' · ', h('button', { class: 'link', 'data-vorschau-oeffnen': a.aufgabe, onclick: () => inVorschau(a.aufgabe) }, 'in der Vorschau öffnen'), ' ', kennungMitMelden(a.aufgabe))))),
     h('section', { class: 'karte', id: 'alle-aufgaben' }, h('h2', {}, 'Alle Aufgaben'),
       h('div', { class: 'filter' },
         wahl('sicht', 'aufg-sicht', ['Zeige', null], Object.entries(A.AUFGABEN_SICHTEN).map(([id, x]) => [id, x.titel])),
@@ -2126,7 +2193,7 @@ function klassenbericht() {
 // Ein Satz sagt, wozu eine Einstellung da ist; der Rest steht hinter dem ⓘ.
 function erklaerung(satz, mehr) {
   return h('div', { class: 'erklaerung klein' }, h('span', {}, satz),
-    mehr && h('details', { class: 'info' }, h('summary', { title: 'Mehr dazu', 'aria-label': 'Mehr dazu' }, 'i'), h('p', {}, mehr)));
+    mehr && h('details', { class: 'info', open: Boolean(z.infoOffen?.[satz]), ontoggle: (ev) => { (z.infoOffen ??= {})[satz] = ev.target.open; } }, h('summary', { title: 'Mehr dazu', 'aria-label': 'Mehr dazu' }, 'i'), h('p', {}, mehr)));
 }
 const einstellung = (id, titel, satz, mehr, feld) => h('div', { class: 'einstellung', id }, h('div', {}, h('b', {}, titel), erklaerung(satz, mehr)), h('div', { class: 'feld' }, feld));
 const haken = (id, an, setze) => h('input', { id, type: 'checkbox', checked: an, onchange: (ev) => aendere((k) => setze(k.einst, ev.target.checked)) });
