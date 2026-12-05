@@ -1190,6 +1190,14 @@ function aufgabenAnsicht() {
     const stapel = karte.querySelector(':scope > .kaertchen'), knopf = pruefleiste.querySelector('#zur-hilfe');
     if (stapel && knopf) new IntersectionObserver(([e]) => { knopf.hidden = e.isIntersecting; }, { rootMargin: '0px 0px -70px 0px' }).observe(stapel);
   }
+  // Version 0.113 (ADR 0097, Audit 8–10 S009, S010, S013): Ist eine Tabelle in der rechten Spalte breiter als die Spalte, stehen die Antworten
+  // unter beiden Spalten über die ganze Breite. Sonst ragte die Tabelle aus der Karte oder war angeschnitten.
+  // Steht die breite Tabelle beim Aufgabentext, stehen Text, Bild und Antworten untereinander.
+  const zs = karte.querySelector('.zweispaltig'), antwort = zs?.querySelector('.zs-antwort'), zstext = zs?.querySelector('.zs-text');
+  const zuBreit = (teil) => [...(teil?.querySelectorAll('table') ?? [])].some((t) => t.scrollWidth > teil.clientWidth + 1);
+  if (zs?.querySelector('.zs-antwort table, .zs-text table') && typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => { if (zuBreit(zstext)) zs.classList.add('tabelle-text'); else if (zuBreit(antwort)) zs.classList.add('tabelle-breit'); }).observe(zs);
+  }
   // Worterklärung am Wort (ADR 0056). Bei den ersten Aufgaben mit unterstrichenen Wörtern sagt ein Satz, wozu die Linie da ist.
   if (!fertig) {
     z.woerter ??= wortVerzeichnis(z.pool);

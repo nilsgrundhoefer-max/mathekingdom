@@ -1,4 +1,4 @@
-// Automatische Prüfungen aus dem Audit aus Schülersicht der Klassen 8 bis 10 (ADR 0096).
+// Automatische Prüfungen aus dem Audit aus Schülersicht der Klassen 8 bis 10 (ADR 0097).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';

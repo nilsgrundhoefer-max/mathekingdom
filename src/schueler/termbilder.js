@@ -35,7 +35,7 @@ export function termEingabe(auf, letzte, gesperrt) {
       (auf.variablen ?? ['x']).map((v) => knopf(v, () => setze(v), `Variable ${v}`, ' variable')),
       zeichen.map((t) => knopf(t, () => setze(t), `Zeichen ${NAME[t]}`)),
       potenz && knopf('xʸ', () => tippe('^'), 'Exponent: Die nächsten Ziffern stehen oben', ' hochtaste'),
-      // Version 0.112 (ADR 0096, Audit 8–10 S006): Für den Bruch als Exponent gibt es die Taste „/“; „:“ geht dort auch.
+      // Version 0.113 (ADR 0097, Audit 8–10 S006): Für den Bruch als Exponent gibt es die Taste „/“; „:“ geht dort auch.
       potenz && auf.hochbruch && knopf('/', () => tippe('/'), 'Bruchstrich im Exponenten'),
       knopf('⌫', loesche, 'Letztes Zeichen löschen')),
     potenz && h('p', { class: 'klein termhinweis' }, auf.hochbruch

@@ -18,7 +18,7 @@ const breite = Number(process.env.BREITE ?? 1366);
 
 const browser = await chromium.launch();
 const seite = await browser.newPage({ viewport: { width: breite, height: 900 } });
-// Version 0.112 (ADR 0096, Audit 8–10 S008): Im Audit lief der Test bei 9.8.2-P1-G-01 in die Zeitgrenze von 30 Sekunden, weil der Rechner
+// Version 0.113 (ADR 0097, Audit 8–10 S008): Im Audit lief der Test bei 9.8.2-P1-G-01 in die Zeitgrenze von 30 Sekunden, weil der Rechner
 // nebenher Simulationen rechnete; einzeln läuft er durch. Die längere Zeitgrenze fängt einen ausgelasteten Rechner ab.
 seite.setDefaultTimeout(90000);
 const fehler = [];

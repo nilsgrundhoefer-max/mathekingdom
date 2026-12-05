@@ -11,7 +11,7 @@ const NACHBARN = [['m³', 'dm³', 'm³-dm³'], ['dm³', 'cm³', 'dm³-cm³'], ['
 const NAME = { 'mm³': 'Kubikmillimeter', 'cm³': 'Kubikzentimeter', 'dm³': 'Kubikdezimeter', 'm³': 'Kubikmeter', l: 'Liter', ml: 'Milliliter', hl: 'Hektoliter' };
 // Wert in mm³ aus Maßzahl (auch Tausendstel als ganze Zahl mit teiler) und Einheit.
 const V = (n, e, teiler = 1) => (n * faktor(e)) / teiler;
-// Version 0.112 (ADR 0096, Audit 8–10 S005): Die Antwort „falsche Richtung“ nennt keine Zahl mehr; T schrieb Bruchteile der Grundeinheit als „1,0.8 mm³“.
+// Version 0.113 (ADR 0097, Audit 8–10 S005): Die Antwort „falsche Richtung“ nennt keine Zahl mehr; T schrieb Bruchteile der Grundeinheit als „1,0.8 mm³“.
 const hGross = (g, k) => H('F', `1 ${g} sind 1000 ${k}.`, `2 ${g} = 2000 ${k}`, `Rechne mal 1000: Hänge drei Nullen an.`);
 const hKlein = (g, k) => H('F', `1000 ${k} sind 1 ${g}.`, `3000 ${k} = 3 ${g}`, 'Rechne durch 1000: Streiche drei Nullen.');
 const hG = (g, k) => H('G', `Die Umrechnungszahl ist 1000: 1 ${g} = 1000 ${k}.`, `2 ${g} 500 ${k} = 2000 ${k} + 500 ${k} = 2500 ${k}`, `Wandle zuerst die ${g} um. Addiere dann den Rest.`);

@@ -210,7 +210,7 @@ export function flaeche9() {
         { bild: kreisBild(d / 2, 'cm', { zeige: 'd' }), nachweis: [RG(`3,14 · ${d} = ${n2t(p3(d))}`), FREI('u = π · d, und π ist etwas größer als 3.')] }); },
     () => { const r = wahl([2, 3, 4]), n = Math.round(3.14 * r * r);
       return aw(Z('Der Kreis liegt auf dem Raster.', 'Zähle ganze und halbe Felder im Kreis.', 'Wie viele Felder bedeckt der Kreis ungefähr?'), [opt(`etwa ${n} Felder`, true), opt(`${4 * r * r} Felder`, false, PV), opt(`etwa ${Math.round(6.28 * r)} Felder`, false, UF)],
-        // Version 0.112 (ADR 0096, Audit 8–10 S016): Die Hilfe erklärt das Zählen, nicht u : d.
+        // Version 0.113 (ADR 0097, Audit 8–10 S016): Die Hilfe erklärt das Zählen, nicht u : d.
         H('F', 'Zähle zuerst die ganzen Felder im Kreis. Zwei angeschnittene Felder zählen zusammen etwa wie ein ganzes.',
           ['Ein Kreis bedeckt 8 ganze Felder und 8 angeschnittene: 8 + 8 : 2 = 12 Felder.', 'Ein Kreis bedeckt 20 ganze Felder und 12 angeschnittene: 20 + 12 : 2 = 26 Felder.'],
           'Zähle die ganzen Felder, dann die angeschnittenen. Nimm die angeschnittenen halb und addiere.'),

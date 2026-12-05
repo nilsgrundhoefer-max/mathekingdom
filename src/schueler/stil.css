@@ -1109,10 +1109,18 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .zs-antwort { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; min-width: 0; }
 @media (min-width: 1100px) {
   #mathekingdom main:has(.karte.breit) { max-width: 1340px; }
+  /* Version 0.113 (ADR 0097, Audit 8–10 S013): Eine Strichliste zum Anlegen braucht Platz für viele Striche; die Seite wird so breit wie bei zwei Spalten. */
+  #mathekingdom main:has(.strichliste-anlegen) { max-width: 1340px; }
   #mathekingdom .zweispaltig { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 28px; align-items: start; }
   #mathekingdom .zs-bild { grid-column: 1; grid-row: 1 / span 2; margin-bottom: 0; }
   #mathekingdom .zs-text { grid-column: 2; grid-row: 1; }
   #mathekingdom .zs-antwort { grid-column: 2; grid-row: 2; }
+  /* Version 0.113 (ADR 0097): Eine breite Tabelle steht mit den Antworten unter beiden Spalten. */
+  #mathekingdom .zweispaltig.tabelle-breit { grid-template-rows: auto auto auto; }
+  #mathekingdom .zweispaltig.tabelle-breit .zs-bild { grid-row: 1 / span 2; }
+  #mathekingdom .zweispaltig.tabelle-breit .zs-antwort { grid-column: 1 / -1; grid-row: 3; margin-top: 18px; }
+  #mathekingdom .zweispaltig.tabelle-text { display: block; }
+  #mathekingdom .zweispaltig.tabelle-text .zs-bild { margin-bottom: 18px; }
   /* Das Bild passt in der Höhe ins Fenster: Kopfleiste, Aufgabenkopf und die Leiste mit „Prüfen“ brauchen zusammen etwa 215 Pixel. */
   #mathekingdom .zs-bild svg { max-height: max(300px, calc(100vh - 215px)); }
 }

@@ -1,4 +1,4 @@
-// Lösungstext eines Lückentexts (Version 0.66, Audit L083; Version 0.112, ADR 0096, Audit 8–10 S007).
+// Lösungstext eines Lückentexts (Version 0.66, Audit L083; Version 0.113, ADR 0097, Audit 8–10 S007).
 // Gezeigt werden nur die Sätze mit Lücke. Ein Satz endet an „.“, „!“ oder „?“ und an einem Doppelpunkt direkt hinter
 // einem Wort („Rechne:“), nie am Geteiltzeichen „ : “ mit Leerzeichen davor: Sonst stand „Die Lösung ist: 4 = 2,3“ da.
 import { gliedere } from './zahlenbilder.js';
