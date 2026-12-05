@@ -117,7 +117,7 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   const lea = leer('5A-LEAP'); lea.niveau['5.1'] = 'E'; loese(lea, lernziele('5.1'), 'E', vor(30));
   const s2 = await schueler(lea, klassendatei({ vorausarbeiten: false }));
   assert.equal(await s2.getAttribute('#kapitelende', 'data-angebot'), 'fertig');
-  assert.match(await s2.innerText('#kapitelende-fertig'), /Du bist fertig\. Sag deiner Lehrkraft Bescheid\./);
+  assert.match(await s2.innerText('#kapitelende-fertig'), /Du bist fertig\. (Wenn du magst, mach einen Abstecher\. Er ist freiwillig\. Sonst s|S)ag deiner Lehrkraft Bescheid\./);
   await s2.close();
 }
 
