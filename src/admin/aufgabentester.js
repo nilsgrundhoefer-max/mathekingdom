@@ -24,9 +24,17 @@ export function reihenfolge(pools) {
   return liste;
 }
 
+const testerZustand = (z) => (z.tester ??= { filter: { kapitel: '', niveau: '', nurOffen: true }, kennung: null, laufwerk: null, laedt: false, melden: false });
+// „Im Tester öffnen“ (Version 0.122): Die Aufgabe bleibt stehen, auch wenn sie nicht zum Filter passt; „zurück“ führt
+// zur Unterseite, von der der Administrator kam.
+export function zeigeImTester(z, kennung, zurueck = null) {
+  const t = testerZustand(z);
+  const vorher = t.zurueck ? t.vorher : { kennung: t.kennung, festhalten: t.festhalten };
+  Object.assign(t, { kennung, festhalten: true, melden: false, ergebnis: null, zurueck, vorher });
+}
 // Häkchen vom Lehrertauschlaufwerk einmal lesen; danach zeichnet das Dashboard neu.
 function ladeHaekchen(api) {
-  const t = (api.z.tester ??= { filter: { kapitel: '', niveau: '', nurOffen: true }, kennung: null, laufwerk: null, laedt: false, melden: false });
+  const t = testerZustand(api.z);
   if (!t.laufwerk && !t.laedt) {
     t.laedt = true;
     api.z.lehrer.lies(K.LAUFWERK_DATEI).then((text) => { t.laufwerk = (text && JSON.parse(text)) || {}; })
@@ -43,6 +51,7 @@ export function testerFortschritt(api) {
   return { kontrolliert: alle.filter(({ a }) => K.zustand(a, repo, t.laufwerk).kontrolliert).length, alle: alle.length };
 }
 
+const zurueckText = (z) => `zurück zu ${z.titel}`;
 export function aufgabentesterKarte(api) {
   const { z } = api;
   const t = ladeHaekchen(api);
@@ -69,14 +78,15 @@ export function aufgabentesterKarte(api) {
   const kapitel = Object.values(window.MK_POOLS ?? {}).flatMap((p) => p.kapitel);
 
   const kopf = [
-    h('div', { class: 'reihe' }, h('h2', {}, 'Aufgabentester'),
+    h('div', { class: 'reihe' }, t.zurueck && h('button', { class: 'schlicht', id: 'tester-zurueck-zu', onclick: () => { const ziel = t.zurueck; Object.assign(t, { zurueck: null, melden: false, ...t.vorher }); api.zurueck(ziel); } }, `← ${zurueckText(t.zurueck)}`),
+      h('h2', {}, 'Aufgabentester'),
       h('span', { class: 'marke', id: 'tester-fortschritt' }, `${kontrolliert} von ${alle.length} kontrolliert`),
       h('span', { class: 'rechts' }, h('button', { class: 'schlicht', id: 'kontrollliste-export', onclick: api.tue(async () => {
         const daten = K.alsExport(alle.map(({ a }) => a), repo, t.laufwerk, api.jetzt());
         api.ladeHerunter(`Mathekingdom_Kontrollliste_${new Date().toLocaleDateString('sv-SE')}.json`, JSON.stringify(daten, null, 1), 'application/json');
         z.hinweis = `Kontrollliste mit ${daten.anzahl} Aufgaben gespeichert. Gib die Datei Claude, damit die Häkchen ins Repository kommen.`;
       }) }, 'Kontrollliste exportieren'))),
-    h('p', { class: 'klein' }, 'Jede Aufgabe einmal ansehen und ausprobieren, so wie ein Schüler sie sieht. Stimmt sie, hake sie als kontrolliert ab. Die Schüler bekommen kontrollierte und nicht kontrollierte Aufgaben gleichermaßen; das Häkchen ist eine zweite Sicherheitsstufe. Ändert sich eine Aufgabe in einer späteren Version, verliert sie ihr Häkchen. Die Kontrollliste enthält immer alle Häkchen.'),
+    api.erklaerung('Jede Aufgabe einmal so ausprobieren, wie ein Schüler sie sieht; stimmt sie, hake sie ab.', 'Die Schüler bekommen kontrollierte und nicht kontrollierte Aufgaben gleichermaßen; das Häkchen ist eine zweite Sicherheitsstufe. Ändert sich eine Aufgabe in einer späteren Version, verliert sie ihr Häkchen. Die Kontrollliste enthält immer alle Häkchen.'),
     h('div', { class: 'reihe' },
       h('label', {}, 'Kapitel ', h('select', { id: 'tester-kapitel', onchange: (ev) => { f.kapitel = ev.target.value; t.kennung = null; api.male(); } },
         h('option', { value: '' }, 'alle'), kapitel.map((k) => h('option', { value: k.id, selected: f.kapitel === k.id }, `${k.id} ${k.titel}`)))),
@@ -94,7 +104,8 @@ export function aufgabentesterKarte(api) {
   const gesperrt = (z.v.gesperrt ?? []).includes(a.id);
   const lernziel = pool.kapitel.flatMap((k) => k.unterkapitel).flatMap((u) => u.lernziele).find((l) => l.id === a.lernziel);
   // Das Schüler-Dashboard im Rahmen: dieselbe Seite wie beim Schüler, die Aufgabenpools leiht es sich vom Admin-Dashboard.
-  const rahmen = h('iframe', { class: 'tester-rahmen', id: 'tester-rahmen', title: `Aufgabe ${a.id} wie beim Schüler`,
+  // Das Eingabefeld im Rahmen bekommt den Fokus; das soll die Seite nicht nach unten rollen (Version 0.122).
+  const rahmen = h('iframe', { class: 'tester-rahmen', id: 'tester-rahmen', title: `Aufgabe ${a.id} wie beim Schüler`, onload: () => { for (const ms of [50, 400, 1200]) setTimeout(() => window.scrollTo?.(0, 0), ms); },
     srcdoc: `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0"><div id="mathekingdom"></div>`
       + `<script>try { window.MK_POOLS = parent.MK_POOLS; } catch (e) {} window.MK_PROBE = ${JSON.stringify(a.id)};</script><script>${sicher(window.MK_SCHUELER_JS ?? '')}</script></body></html>` });
   const fehler = (a.typischeFehler ?? []).map((x) => h('li', {}, h('b', {}, String(x.wert ?? x.werte ?? JSON.stringify(x.eingabe ?? ''))), ': ', pool.fehlvorstellungen?.[x.fehlvorstellung]?.beschreibung ?? x.fehlvorstellung ?? ''));
@@ -140,7 +151,7 @@ export function aufgabentesterKarte(api) {
 
 export const TESTER_STIL = `
 #mathekingdom-lehrer .tester { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 16px; align-items: start; margin-top: 12px; }
-#mathekingdom-lehrer .tester-rahmen { width: 100%; height: 680px; border: 1px solid #d9d4c7; border-radius: 10px; background: #fbf7ee; }
+#mathekingdom-lehrer .tester-rahmen { width: 100%; height: max(460px, calc(100vh - 290px)); border: 1px solid #d9d4c7; border-radius: 10px; background: #fbf7ee; }
 #mathekingdom-lehrer .tester-info h3 { font-size: .95rem; margin: 14px 0 4px; }
 #mathekingdom-lehrer .tester-info p { margin: 4px 0; }
 #mathekingdom-lehrer .tester-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }

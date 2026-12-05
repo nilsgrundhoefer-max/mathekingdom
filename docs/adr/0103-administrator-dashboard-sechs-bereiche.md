@@ -10,6 +10,8 @@ Nils hat am 05.12.2026 gewünscht, das Administrator-Dashboard wie das Lehrer-Da
 
 **Klassenseite.** Alles zu einer Klasse auf einer Seite: Lehrkräfte zuordnen, Schüler mit Name, Code und PIN (Neue PIN, Münzen, Klasse wechseln je Zeile; Entfernen und Löschen hinter „Mehr ▾“), Namen und Codes eintragen, Kärtchen und Münzen an die Klasse, Backup sichern und wiederherstellen, Probleme, Feedback-Schalter und Nutzung. Links steht die Klassenliste mit „Klasse anlegen“. Testklassen stehen nicht unter Klassen, sondern unter Teststunden.
 
+**Aufgabentester und Testklassen (Version 0.122).** Der Aufgabentester ist eine eigene Unterseite in voller Breite. Aufgabenmeldungen, Auffällige Aufgaben und die Aufgabenanalyse haben je Zeile „Im Tester öffnen“; die Aufgabe bleibt dann stehen, auch wenn sie nicht zum Filter passt, und „← zurück“ führt zur Unterseite, von der man kam. Eine Testklasse öffnet unter Teststunden › Testklassen dieselbe Klassenseite wie eine echte Klasse, mit der Simulationssteuerung (Dauer, Tempo, Start, Anhalten, Probe-Kärtchen, Zurücksetzen) oben.
+
 **Gefährliches abgesetzt.** Auflösen einer Klasse und Löschen einer Lehrkraft stehen unten in einer abgesetzten Zone, das Löschen einer Lehrkraft mit Auswahl des Kürzels statt eines Knopfs je Zeile.
 
 **Suchfeld „Was willst du tun?“.** In der Kopfleiste; es springt zu der Unterseite, auf der eine Aufgabe erledigt wird (zum Beispiel „PIN“ zur Klassenseite, „Schlüssel“ zu Schule › Schlüssel).
