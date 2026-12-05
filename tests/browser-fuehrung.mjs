@@ -231,7 +231,6 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
 // ---------- 8. Lehrkraft: Einstellung, Sitzplan-Marke und Impuls ----------
 {
   const kontext = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  await kontext.addInitScript(() => { try { localStorage.setItem('mk-aufgeklappt-lehrer', '{"*":true}'); } catch { /* about:blank */ } });
   const lehrer = await kontext.newPage();
   lehrer.on('pageerror', (e) => fehler.push(`Lehrer: ${e.message}`));
   lehrer.on('dialog', (d) => d.accept());
@@ -248,7 +247,9 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   await lehrer.click('#codes');
   await lehrer.waitForSelector('td.code');
   const [lea, tim, mia] = await lehrer.locator('td.code:not(.pin)').allInnerTexts();
-  await lehrer.selectOption('#kapitel', '5.1');
+  await lehrer.click('#kapitelknopf'); // seit 0.111 Kapitelwahl als eigener Schritt
+  await lehrer.click('[data-kapitel-karte="5.1"]');
+  await lehrer.click('#kapitel-weiter');
   // Lea ist fertig und schon im nächsten Kapitel, Tim ist fertig, Mia noch nicht.
   const staende = [lea, tim, mia].map((c) => leer(c));
   loese(staende[0], lernziele('5.1'), 'M', vor(30)); L.stelleEinstieg(staende[0], index, pool.kapitel[1], vor(0.1));
@@ -259,15 +260,15 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
     const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
     for (const s of liste) { const w = await (await o.getFileHandle(`${s.code}.json`, { create: true })).createWritable(); await w.write(JSON.stringify(s)); await w.close(); }
   }, staende);
-  await lehrer.click('[data-tab=jetzt]');
+  await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForSelector('[data-kapitelmarke]', { timeout: 20000 });
   const marke = async (code) => ((await lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).count()) ? lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).innerText() : null);
   assert.deepEqual([await marke(lea), await marke(tim), await marke(mia)], ['voraus', 'fertig', null]);
   assert.match(await lehrer.innerText('#impuls-kapitel-fertig'), /Kapitel fertig: 2 Kinder sind mit Kapitel 1 fertig \(.*\)\. Sie dürfen in Kapitel 2 vorausarbeiten\./);
   if (bilder) await lehrer.screenshot({ path: `${bilder}/09-lehrkraft-jetzt.png`, fullPage: true });
-  // Die Einstellung steht unter Klasse › Unterricht und landet in der Klassendatei.
-  await lehrer.click('[data-tab=klasse]');
-  if (!(await lehrer.locator('#vorausarbeiten').count())) await lehrer.locator('button', { hasText: /^Unterricht$/ }).first().click();
+  // Die Einstellung steht unter Verwalten › Prüfungen und landet in der Klassendatei.
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=pruefungen]');
   assert.equal(await lehrer.isChecked('#vorausarbeiten'), true, 'Standard an');
   if (bilder) await lehrer.locator('#voraus-karte').screenshot({ path: `${bilder}/10-lehrkraft-einstellung.png` });
   await lehrer.uncheck('#vorausarbeiten');
@@ -278,7 +279,7 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   let inhalt = null;
   for (let i = 0; i < 50 && inhalt?.vorausarbeiten !== false; i++) { await lehrer.waitForTimeout(200); inhalt = await liesDatei(); }
   assert.equal(inhalt?.vorausarbeiten, false);
-  await lehrer.click('[data-tab=jetzt]');
+  await lehrer.click('[data-tab=stunde]');
   assert.match(await lehrer.innerText('#impuls-kapitel-fertig'), /Vorausarbeiten ist ausgeschaltet/);
   await kontext.close();
 }

@@ -1389,7 +1389,7 @@ _Avoid_: CI, Pipeline
 - **Akut-Zone**: Die Liste der Schüler, um die sich die Lehrkraft jetzt kümmern sollte: offene Hilferufe zuerst, dann blockierte Schüler. Ersetzt die frühere reine Hilfe-Warteschlange in der Anzeige; die Hilfe-Warteschlange ist ihr erster Teil.
 - **Sitzplan**: Anordnung der Schüler im Klassenraum. Gehört zu den Klassendaten.
 - **Laufende Stunde**: Die Zeit seit der ersten Aufgabe, die ein Schüler heute abgeschlossen hat, höchstens die letzten 90 Minuten. Einen Stundenplan kennt das Dashboard nicht.
-- **Stundenverlauf**: Die zweite Ansicht im Bereich Jetzt neben dem Sitzplan: welche Aufgaben die Klasse in der laufenden Stunde auf welcher Niveaustufe abgeschlossen hat, je fünf Minuten und je Schüler.
+- **Stundenverlauf**: Die zweite Ansicht im Bereich Stunde neben dem Sitzplan: welche Aufgaben die Klasse in der laufenden Stunde auf welcher Niveaustufe abgeschlossen hat, je fünf Minuten und je Schüler.
 - **Tempo**: Abgeschlossene Aufgaben je zehn Minuten in der laufenden Stunde, verglichen mit dem Median der Klasse. Es sagt nichts über die Güte, nur über die Menge.
   _Avoid_: Geschwindigkeit, Leistung
 - **Zeitleiste**: Die Folge der Aufgaben eines Schülers in der laufenden Stunde, jede mit Niveaustufe und gelöst oder nicht, im Schülerfenster.
@@ -1401,8 +1401,13 @@ _Avoid_: CI, Pipeline
 - **Anforderungsbereich (AFB)**: Einordnung jeder Aufgabe in I (Reproduzieren), II (Zusammenhänge herstellen) oder III (Verallgemeinern und Reflektieren). Unabhängig von der Niveaustufe.
 - **Aufgaben-Audit**: Auswertung je Aufgabe, um unklare oder zu schwere Aufgaben im Aufgabenpool zu finden.
 - **Abbruch**: Ein Schüler verlässt eine Aufgabe ohne Ergebnis.
-- **Bereich**: Einer der vier Teile des Lehrer-Dashboards: Jetzt (Akut-Zone, Impulse, Sitzplan oder Stundenverlauf), Lernstand (Klasse, Lernziel, Schüler), Aufgaben (Aufgaben-Audit), Klasse (Schüler, Unterricht, Berichte; bis 0.21 „Verwaltung“). Beim Öffnen einer Klasse erscheint Jetzt, wenn in den letzten 10 Minuten jemand gearbeitet hat, sonst Lernstand.
-- **Leitfrage**: Die eine Frage, die ein Bereich beantwortet. Jetzt: Wer braucht mich in dieser Minute? Lernstand: Was plane ich für die nächste Stunde, wen fördere ich, was wiederhole ich mit allen? Aufgaben: Welche Aufgaben funktionieren nicht, und welche greife ich an der Tafel auf? Was keiner Leitfrage dient, gehört in den Bereich Klasse oder ist eine ausschaltbare Auswertung.
+- **Bereich**: Einer der vier Teile des Lehrer-Dashboards, geordnet nach dem Ablauf der Lehrkraft: Stunde (Akut-Zone, Impulse, Sitzplan oder Stundenverlauf; bis 0.110 „Jetzt“), Auswerten (Klasse und einzelne Schüler samt Berichten; bis 0.110 „Lernstand“), Schülervorschau (ersetzt den Bereich „Aufgaben“ bis 0.110), Verwalten (Schüler und Codes, Kapitel und Tore, Spielregeln, Prüfungen, Backup; bis 0.110 „Klasse“). Nach der Klassenwahl und der Wahl des Aktuellen Kapitels erscheint Stunde.
+  _Avoid_: Reiter, Tab
+- **Leitfrage**: Die eine Frage, die ein Bereich beantwortet. Stunde: Wer braucht mich in dieser Minute? Auswerten: Was plane ich für die nächste Stunde, wen fördere ich, was wiederhole ich mit allen, was gebe ich Eltern mit? Schülervorschau: Was sehen meine Schüler gerade, und stimmt die Aufgabe? Was keiner Leitfrage dient, gehört nach Verwalten oder ist eine ausschaltbare Auswertung.
+- **Schülervorschau**: Das Schüler-Dashboard einer Klasse, wie es ein Schüler dieser Klasse sieht (offene Tore, Aktuelles Kapitel, Spielregeln), aber ohne Schülercode und ohne dass etwas gespeichert wird. Die Lehrkraft kann jede Aufgabe direkt anspringen, sieht daneben Lösung, typische Fehler, Aufgabenkennung und wie ihre Klasse die Aufgabe gelöst hat, und macht von dort eine Aufgabenmeldung.
+  _Avoid_: Schüleransicht (Ansicht ist die Wahl der Auswertungen), Testmodus, Aufgabentester (das ist die Karte des Administrators)
+- **Schülerfenster**: Das kurze Fenster im Bereich Stunde, das sich beim Klick auf einen Namen öffnet: heute in dieser Stunde, Nachricht, Sonderauftrag und der Weg zur ganzen Auswertung des Schülers unter Auswerten.
+- **Typischer Fehler (Lehrersicht)**: Im Lehrer-Dashboard heißt es überall „typischer Fehler“, auch wo die Fehlvorstellung dahinter gemeint ist.
 - **Auswertung**: Eine einzelne Karte mit Zahlen oder Namen in den Bereichen Lernstand und Aufgaben, etwa die Heatmap „Wer steht wo?“ oder das Kompetenzprofil. Sie ist entweder fest (beantwortet die Leitfrage des Bereichs) oder ausschaltbar. Eine Einstellung wie „Meilensteine sperren“ ist keine Auswertung.
   _Avoid_: Statistik, Analyse, Widget
 - **Ansicht**: Welche ausschaltbaren Auswertungen eine Lehrkraft eingeschaltet hat. Sie gilt für alle Klassen dieser Lehrkraft und liegt in ihren Lehrerdaten, damit sie an jedem Schulrechner gleich ist. Eine ausgeschaltete Auswertung verschwindet ganz; der Bereich nennt nur, wie viele ausgeblendet sind. Geändert wird sie über „Ansicht anpassen“ oben im Bereich.

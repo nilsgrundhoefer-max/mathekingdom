@@ -24,6 +24,13 @@ const pool = JSON.parse(readFileSync(new URL('aufgabenpool/klasse-5.json', wurze
 // Der Aufgabentester des Administrators zählt die Aufgaben aller Klassenstufen (seit 0.43 auch Klasse 6).
 const alleAufgaben = pool.aufgaben.length + [6, 7, 8, 9, 10].reduce((n, k) => n + JSON.parse(readFileSync(new URL(`aufgabenpool/klasse-${k}.json`, wurzel), 'utf8')).aufgaben.length, 0);
 const browser = await chromium.launch();
+// Seit 0.111 (ADR 0095) kommt nach dem Öffnen einer Klasse zuerst die Kapitelwahl. Sie bestätigt das bisherige Kapitel.
+async function ueberKapitelwahl(seite) {
+  await seite.waitForSelector('nav.bereiche, #kapitel-weiter');
+  if (await seite.locator('#kapitel-weiter:not([disabled])').count()) await seite.click('#kapitel-weiter');
+  else if (await seite.locator('#kapitel-spaeter').count()) await seite.click('#kapitel-spaeter');
+  await seite.waitForSelector('nav.bereiche');
+}
 // Seit 0.32 sind die Karten in Lehrer- und Administrator-Dashboard anfangs zugeklappt. Die Tests arbeiten mit allem
 // offen; das Auf- und Zuklappen selbst prüft Teil 8.
 const alleOffen = () => { try { for (const n of ['lehrer', 'admin']) if (!localStorage.getItem(`mk-aufgeklappt-${n}`)) localStorage.setItem(`mk-aufgeklappt-${n}`, '{"*":true}'); } catch { /* about:blank */ } };
@@ -891,9 +898,13 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.goto(new URL('dist/Mathekingdom-Lehrer-ohne-Netz.html', wurzel).href);
   await foto(seite, 'lehrer-start');
   await seite.click('#beispiel');
+  // Seit 0.111 (ADR 0095): nach der Klassenwahl die Kapitelwahl, das bisherige Kapitel ist vorgewählt.
+  assert.equal(await seite.getAttribute('[data-kapitel-karte="5.4"]', 'aria-checked'), 'true');
+  await foto(seite, 'lehrer-kapitelwahl');
+  await seite.click('#kapitel-weiter');
   await seite.waitForSelector('.schlange li');
   assert.equal(await seite.locator('.tabs.bereiche > button').count(), 4);
-  assert.equal(await seite.locator('[data-tab=jetzt].aktiv').count(), 1); // im Unterricht öffnet „Jetzt“
+  assert.equal(await seite.locator('[data-tab=stunde].aktiv').count(), 1); // im Unterricht öffnet „Stunde“
   await foto(seite, 'lehrer-jetzt');
   assert.match(await seite.innerText('.impulse'), /Selbsteinschätzung: Carla Rossi hat sich an den letzten 3 Meilensteinen unterschätzt/);
   // Seit 0.81 steht über Rufen zur selben Aufgabe eine Gruppenzeile; gezählt werden die Karten der Kinder.
@@ -907,9 +918,10 @@ async function weiter(seite, wahl = '#weiter') {
   assert.ok(await seite.locator('.sitzplan .platz.blockiert').count() >= 1);
   assert.ok(await seite.locator('.schlange li.blockiert').count() >= 1);
   await seite.locator('[data-kuemmere]').first().click();
-  // Detailansicht über dem Sitzplan.
+  // Schülerfenster (seit 0.111 kurz, als Leiste rechts): Heute, Nachricht, Sonderauftrag, Knopf zur ganzen Auswertung.
   await seite.locator('.sitzplan .platz[data-schueler]').first().click();
-  await seite.waitForSelector('.overlay .kennzahlen');
+  await seite.waitForSelector('.overlay.schuelerfenster #ganze-auswertung');
+  assert.equal(await seite.locator('.overlay .kennzahlen').count(), 0);
   assert.equal(await seite.locator('.sitzplan').count(), 1);
   await foto(seite, 'lehrer-overlay');
   // Stundenverlauf (0.61, ADR 0053): Zeitleiste im Schülerfenster, Kachel mit den letzten Aufgaben.
@@ -917,7 +929,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await seite.innerText('#zeitleiste'), /\d+ Aufgaben?: [FGME](, [FGME])*/);
   await seite.click('#overlay-zu');
   assert.equal(await seite.locator('.overlay').count(), 0);
-  assert.match(await seite.innerText('.sitzplan .platz[data-schueler] .heute >> nth=0'), /^heute \d+ Aufgaben?$/);
+  assert.match(await seite.innerText('.sitzplan .platz[data-schueler] .heute >> nth=0'), /^heute \d+$/);
   assert.ok(await seite.locator('.sitzplan .aufgabenreihe i').count() > 14);
   assert.ok(await seite.locator('.sitzplan .aufgabenreihe').evaluateAll((l) => l.every((x) => x.children.length <= 8)));
   assert.equal(await seite.locator('.wegreihe').count(), 0);
@@ -945,8 +957,8 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.setViewportSize({ width: 820, height: 1100 });
   await foto(seite, 'lehrer-jetzt-tablet');
   await seite.setViewportSize({ width: 1400, height: 900 });
-  // Lernstand: Heatmap der Klasse, ein Lernziel, ein Schüler.
-  await seite.click('[data-tab=lernstand]');
+  // Auswerten: Heatmap der Klasse, ein Lernziel, ein Schüler.
+  await seite.click('[data-tab=auswerten]');
   await seite.waitForSelector('.heatmap');
   // Seit 0.35 nur die festen Auswertungen und anfangs das Aktuelle Kapitel; hat dort noch niemand gearbeitet (Beispielklasse: 5.4), die Kapitel mit Daten.
   assert.equal(await seite.locator('#kompetenz-klasse, #selbsteinschaetzung, #vorwissen, #heft-sicherheit, #hoftitel-lehrer, #meilensteine-sperren').count(), 0);
@@ -1027,14 +1039,14 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await seite.innerText('#meilensteine-schueler'), /Gewählt beim Start/);
   await seite.click('#einzelbericht');
   assert.ok(await seite.locator('#mk-druck .kennzahl').count() >= 3);
-  // Meilensteine für eine ganze Gruppe sperren (seit 0.35 unter Klasse › Unterricht), Hoftitel unter Klasse › Schüler.
-  await seite.click('[data-tab=klasse]');
-  await seite.click('[data-abschnitt=schueler]');
+  // Seit 0.111: Hoftitel unter Verwalten › Spielregeln, Meilensteine sperren unter Verwalten › Kapitel und Tore.
+  await seite.click('[data-tab=verwalten]');
+  await seite.click('[data-abschnitt=spielregeln]');
   assert.ok(await seite.locator('#hoftitel-lehrer tbody tr').count() >= 1);
   assert.match(await seite.innerText('#hoftitel-lehrer tbody tr >> nth=0'), /^1\s+Klassenkönig/);
   await seite.locator('#hoftitel-lehrer').screenshot(bilder ? { path: `${bilder}/lehrer-hoftitel.png` } : {});
-  await seite.click('[data-abschnitt=unterricht]');
-  await seite.waitForSelector('#meilensteine-sperren:not(.zu)'); // seit 0.32 eine aufklappbare Karte, im Test offen
+  await seite.click('[data-abschnitt=kapitel]');
+  await seite.waitForSelector('#meilensteine-sperren');
   await seite.selectOption('#pfad-kapitel', '5.3');
   await seite.selectOption('[data-masse="5.3.3"]', 'zu|alle');
   await seite.waitForFunction(() => document.querySelectorAll('.sperre.zu').length === 14);
@@ -1066,11 +1078,12 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('#aufg-liste tbody tr').first().locator('td.zahl').nth(0).innerText(), '0');
   await seite.selectOption('#aufg-niveau', 'G');
   assert.equal(await seite.inputValue('#aufg-sicht'), 'nie'); // Die Auswahl bleibt beim Neuzeichnen erhalten.
-  await seite.click('[data-tab=klasse]');
-  await seite.click('[data-abschnitt=unterricht]');
+  await seite.click('[data-tab=verwalten]');
+  await seite.click('[data-abschnitt=pruefungen]');
   assert.ok(await seite.locator('#einstieg-karte [data-einstieg-pflicht]').count() >= 2);
   await seite.locator('#einstieg-karte').screenshot(bilder ? { path: `${bilder}/lehrer-einstieg-pflicht.png` } : {});
-  await seite.click('[data-abschnitt=berichte]');
+  // Seit 0.111: Berichte zur ganzen Klasse als Knopfleiste „Ausdrucken“ unter Auswerten › Klasse.
+  await seite.click('[data-tab=auswerten]');
   await seite.click('#pdf');
   // Version 0.81 (ADR 0067): je Kapitel mit Bearbeitungen eine Tabelle, gesetzt für A4 quer.
   assert.ok(await seite.locator('#mk-druck .quer [data-bericht-kapitel] .heatmap').count() >= 1);
@@ -1082,6 +1095,9 @@ async function weiter(seite, wahl = '#weiter') {
   const [excel] = await Promise.all([seite.waitForEvent('download'), seite.click('#excel')]);
   assert.match(excel.suggestedFilename(), /^Mathekingdom_5a_.*\.xlsx$/);
   assert.equal(readFileSync(await excel.path()).subarray(0, 2).toString(), 'PK');
+  await seite.click('#alle-elternberichte');
+  assert.equal(await seite.locator('#mk-druck .elternbericht').count(), 14);
+  await seite.click('[data-tab=verwalten]');
   await seite.click('[data-abschnitt=schueler]');
   await seite.waitForSelector('td.code');
   await foto(seite, 'lehrer-klasse');
@@ -1123,11 +1139,13 @@ async function weiter(seite, wahl = '#weiter') {
   assert.ok(codes.every((c) => /^5A-[A-Z0-9]{4}$/.test(c)));
   const aylin = codes[0]; // alphabetisch nach Namen
   await lehrer.selectOption(`[data-ziel="${aylin}"]`, 'M');
-  await lehrer.selectOption('#kapitel', '5.4');
-  // Version 0.81 (ADR 0067): Das Tor zu 5.4 ist noch zu, also fragt das Dashboard nach.
-  assert.match(await lehrer.innerText('#kapitel-frage'), /Tor zu „.+“ für alle öffnen\?/);
-  await lehrer.click('#kapitel-oeffnen');
+  // Seit 0.111 (ADR 0095): Kapitelwahl als eigener Schritt. Das Tor zu 5.4 ist noch zu, also steht ein Hinweis da.
+  await lehrer.click('#kapitelknopf');
+  await lehrer.click('[data-kapitel-karte="5.4"]');
+  assert.match(await lehrer.innerText('#kapitel-frage'), /Das Tor zu „.+“ ist für die Klasse noch zu/);
+  await lehrer.click('#kapitel-weiter');
   await lehrer.waitForSelector('#kapitel-frage', { state: 'detached' });
+  await lehrer.waitForSelector('[data-tab=stunde].aktiv');
 
   const lies = (pfad) => lehrer.evaluate(async (pfad) => {
     let o = await navigator.storage.getDirectory();
@@ -1163,7 +1181,9 @@ async function weiter(seite, wahl = '#weiter') {
   assert.ok((await lies('5a/_mathekingdom/schueler-dashboard.js')).length > 10000);
   assert.equal(JSON.parse(await lies('5a/_mathekingdom/klasse-5.json')).aufgaben.length, pool.aufgaben.length);
 
-  // Die Startdatei enthält den öffentlichen Schlüssel.
+  // Die Startdatei enthält den öffentlichen Schlüssel (Verwalten › Schüler und Codes).
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=schueler]');
   const [start] = await Promise.all([lehrer.waitForEvent('download'), lehrer.click('#startdatei')]);
   const startText = readFileSync(await start.path(), 'utf8');
   assert.ok(startText.includes(JSON.stringify(lehrerdaten.schluessel.oeffentlich)));
@@ -1194,8 +1214,8 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(schueler, 'schlossgarten-tore');
   // Die Lehrkraft öffnet Aylin zusätzlich Tor 3: Die Ankündigung kommt beim nächsten Lesen der Klassendatei.
   const tabVorher = await lehrer.getAttribute('.bereiche button.aktiv', 'data-tab');
-  await lehrer.click('[data-tab="klasse"]');
-  await lehrer.click('[data-abschnitt="unterricht"]');
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=kapitel]');
   await lehrer.waitForSelector('#tore-karte');
   assert.equal(await lehrer.locator('[data-tor-klasse="5.4"]').isChecked(), true);
   await lehrer.check(`[data-tor="5.3|${aylin}"]`);
@@ -1219,7 +1239,7 @@ async function weiter(seite, wahl = '#weiter') {
   await schueler.waitForSelector('.hilfebanner');
 
   // Der Hilferuf erscheint bei der Lehrkraft, die Antwort beim Schüler.
-  await lehrer.click('[data-tab=jetzt]');
+  await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForSelector(`[data-komme="${aylin}"]`, { timeout: 8000 });
   assert.match(await lehrer.innerText('.schlange'), /Aylin Kaya[\s\S]*Aufgabe falsch\?/);
   await foto(lehrer, 'lehrer-hilferuf');
@@ -1302,9 +1322,9 @@ async function weiter(seite, wahl = '#weiter') {
   await lehrer.click('#overlay-zu');
 
   // Station sperren: Die Schülerin sieht das Schloss und kann dort nichts starten. Öffnen macht es rückgängig.
-  await lehrer.click('[data-tab=klasse]');
-  await lehrer.click('[data-abschnitt=unterricht]');
-  await lehrer.waitForSelector('#meilensteine-sperren:not(.zu)'); // seit 0.32 eine aufklappbare Karte, im Test offen
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=kapitel]');
+  await lehrer.waitForSelector('#meilensteine-sperren');
   await lehrer.click(`[data-sperre="5.4.1|${aylin}"]`);
   await warteAuf((k) => k.sperren?.['5.4.1']?.includes(aylin));
   await schueler.click('#zurueck');
@@ -1320,8 +1340,8 @@ async function weiter(seite, wahl = '#weiter') {
   await warteAuf((k) => k.spielpause === true);
 
   // Expedition: Die Lehrkraft setzt ein Ziel, die Schülerin sieht den Stand der Klasse und ihren eigenen Beitrag.
-  await lehrer.click('[data-tab=klasse]');
-  await lehrer.click('[data-abschnitt=unterricht]');
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=spielregeln]');
   await lehrer.fill('#expedition-ziel', '2');
   await lehrer.click('#expedition-starten');
   await warteAuf((k) => k.expedition?.ziel === 2);
@@ -1330,6 +1350,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await schueler.innerText('#expedition-stand'), /Die Klasse hat \d von 2\. Davon/);
 
   // Meilensteinfreigabe (ADR 0026): Die Lehrkraft lässt in Kapitel 4 nur den ersten Meilenstein offen. Der Rest liegt im Nebel.
+  await lehrer.click('[data-abschnitt=kapitel]');
   await lehrer.waitForSelector('#meilenstein-freigabe');
   await lehrer.uncheck('#alle-meilensteine');
   await warteAuf((k) => Array.isArray(k.meilensteinFreigabe?.['5.4']));
@@ -1355,9 +1376,11 @@ async function weiter(seite, wahl = '#weiter') {
   await warteAuf((k) => !k.meilensteinFreigabe?.['5.4']);
   await schueler.click('nav button:has-text("Schlossgarten")');
   await foto(schueler, 'schueler-expedition');
+  await lehrer.click('[data-abschnitt=spielregeln]');
   assert.match(await lehrer.innerText('#expedition'), /von 2 Expeditionszeichen/);
 
   // Sicherheitsangabe: Die Lehrkraft schaltet sie ein, die Schülerin prüft mit „ich bin sicher“ und bekommt bei Fehlern den deutlichen Hinweis.
+  await lehrer.click('[data-abschnitt=pruefungen]');
   await lehrer.check('#sicherheitsangabe');
   await warteAuf((k) => k.sicherheitsangabe === true);
   await lehrer.check('[data-einstieg-pflicht="5.4"]');
@@ -1377,7 +1400,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(JSON.parse(await lies(`5a/${aylin}.json`)).abbrueche.length, 2);
 
   // Backup und Wiederherstellen.
-  await lehrer.click('[data-tab=klasse]');
+  await lehrer.click('[data-tab=verwalten]');
   await lehrer.click('[data-abschnitt=sicherung]');
   await lehrer.waitForSelector('#backup-wahl');
   const stempel = await lehrer.inputValue('#backup-wahl');
@@ -1557,20 +1580,24 @@ async function weiter(seite, wahl = '#weiter') {
   await waehle(lehrer, 'S/Mathekingdom'); await lehrer.click('#wahl-schueler'); await lehrer.waitForSelector('#wahl-schueler.schlicht');
   await waehle(lehrer, 'L'); await lehrer.click('#wahl-lehrer'); await lehrer.waitForSelector('#wahl-lehrer.schlicht');
   await lehrer.click('#weiter');
-  // NG hat nur eine Klasse: Sie öffnet sich gleich (ADR 0025).
+  // NG hat nur eine Klasse: Sie öffnet sich gleich (ADR 0025), seit 0.111 mit der Kapitelwahl.
+  await lehrer.waitForSelector('#kapitel-weiter');
+  assert.match(await lehrer.innerText('h1'), /Woran arbeitet die 5a\?/);
+  // Noch kein Aktuelles Kapitel: „Weiter“ ist gesperrt, der Link darunter führt ohne Kapitel weiter.
+  assert.equal(await lehrer.isDisabled('#kapitel-weiter'), true);
+  await lehrer.click('#kapitel-spaeter');
   await lehrer.waitForSelector('nav.bereiche');
-  assert.match(await lehrer.innerText('h1'), /Klasse 5a/);
   assert.ok(await lies(lehrer, 'L/Mathekingdom/_mathekingdom/lehrer-kopie.txt'));
   assert.ok(await lies(lehrer, 'S/Mathekingdom/_mathekingdom/schueler-kopie.txt'));
   // Im Schulbetrieb keine Kopie mehr im Klassenordner (seit 0.29).
   assert.ok(!(await lies(lehrer, `S/Mathekingdom/${jahr}/5a/_mathekingdom/schueler-dashboard.js`).catch(() => null)));
-  await lehrer.click('[data-tab="klasse"]');
+  await lehrer.click('[data-tab=verwalten]');
   await lehrer.waitForSelector('#codes');
   // Backup und Protokoll gibt es mit Schulverzeichnis nur im Administrator-Dashboard.
-  assert.deepEqual(await lehrer.$$eval('.abschnitte button', (b) => b.map((x) => x.textContent)), ['Schüler', 'Unterricht', 'Berichte']);
+  assert.deepEqual(await lehrer.$$eval('.abschnitte button', (b) => b.map((x) => x.textContent)), ['Schüler und Codes', 'Kapitel und Tore', 'Spielregeln', 'Prüfungen']);
   assert.equal(await lehrer.locator('#backup, #protokoll, #klassenwahl').count(), 0);
   // Nur eine eigene Klasse: Statt der Auswahl steht ihr Name oben.
-  assert.equal(await lehrer.innerText('#klassenname'), 'Klasse 5a');
+  assert.match(await lehrer.innerText('#klassenknopf'), /^Klasse 5a/);
   assert.match(await lehrer.innerText('main'), /Lena Müller/);
   // Eine zweite Lehrkraft hat die Klasse offen: Das steht oben.
   await lehrer.evaluate(async ([j]) => {
@@ -1592,7 +1619,7 @@ async function weiter(seite, wahl = '#weiter') {
   // Nach dem Neuladen sind beide Ordner gemerkt. Hat der Browser die Erlaubnis noch, geht es ohne Zwischenschritt
   // in die Klasse (Version 0.32); oben rechts steht das Schild „Laufwerke verbunden“.
   await lehrer.reload();
-  await lehrer.waitForSelector('nav.bereiche');
+  await ueberKapitelwahl(lehrer);
   assert.equal(await lehrer.innerText('#laufwerke'), '✓ Laufwerke verbunden');
   assert.match(await lehrer.getAttribute('#laufwerke', 'title'), /Lehrertauschlaufwerk: Ordner „Mathekingdom“, Ordner „NG“ mit deinem Schlüssel gefunden/);
   await lehrer.click('#laufwerke');
@@ -1613,7 +1640,7 @@ async function weiter(seite, wahl = '#weiter') {
     assert.equal(await ohne.locator('#hinterlegt button, #wahl-schueler, #kuerzel').count(), 0);
     await foto(ohne, 'laufwerke-hinterlegt');
     await ohne.click('#hinterlegt h1');
-    await ohne.waitForSelector('nav.bereiche');
+    await ohne.waitForSelector('nav.bereiche, #kapitel-weiter');
     await ohne.close();
   }
   // Zu Hause (Version 0.47, ADR 0040): Die Tauschlaufwerke sind nicht erreichbar, und der Browser antwortet auf keine
@@ -1668,7 +1695,7 @@ async function weiter(seite, wahl = '#weiter') {
     await waehle(leh, 'S2/Mathekingdom'); await leh.click('#wahl-schueler'); await leh.waitForSelector('#wahl-schueler.schlicht');
     await waehle(leh, 'L2'); await leh.click('#wahl-lehrer'); await leh.waitForSelector('#wahl-lehrer.schlicht');
     await leh.click('#weiter');
-    await leh.waitForSelector('nav.bereiche', { timeout: 15000 });
+    await leh.waitForSelector('nav.bereiche, #kapitel-weiter', { timeout: 15000 });
     await leh.close();
 
     // Schüler: Unter dem Knopf steht, dass der gemerkte Ordner nicht antwortet; der Klick wählt einen anderen.
@@ -1700,7 +1727,7 @@ async function weiter(seite, wahl = '#weiter') {
     await sch.close();
     const leh2 = await neu('lehrer schule');
     await leh2.goto(`${basis}test/Lehrer-NG.html`);
-    await leh2.waitForSelector('nav.bereiche', { timeout: 15000 });
+    await leh2.waitForSelector('nav.bereiche, #kapitel-weiter', { timeout: 15000 });
     await leh2.close();
     await weg('');
     await schueler.goto(`${basis}test/Mathekingdom.html`);
@@ -1806,8 +1833,8 @@ async function weiter(seite, wahl = '#weiter') {
   await admin.uncheck('[data-feedback-an="5a"]');
   await admin.waitForFunction(() => /Feedbackfragen in Klasse 5a: aus/.test(document.getElementById('hinweis')?.textContent ?? ''));
   // Lehrkraft: Belohnung des Sonderauftrags für die Klasse auf 250 stellen, Münzgabe im Schülerprofil sehen.
-  await lehrer.click('[data-tab="klasse"]');
-  await lehrer.click('.abschnitte button:has-text("Unterricht")');
+  await lehrer.click('[data-tab=verwalten]');
+  await lehrer.click('[data-abschnitt=spielregeln]');
   await lehrer.waitForSelector('#sonderauftrag-belohnung');
   assert.equal(await lehrer.inputValue('#sonderauftrag-belohnung'), '100');
   await lehrer.selectOption('#sonderauftrag-belohnung', '250');
@@ -1820,7 +1847,7 @@ async function weiter(seite, wahl = '#weiter') {
     return k.einst.sonderauftragBelohnung === 250 && k.einst.muenzgaben?.[Object.keys(k.namen).find((c) => k.namen[c] === 'Lena Müller')]?.length === 1;
   }, [jahr], { timeout: 15000 });
   await fotoStabil(lehrer, '#belohnung-karte', 'lehrer-belohnung');
-  await lehrer.click('[data-tab="jetzt"]');
+  await lehrer.click('[data-tab=stunde]');
   await lehrer.click(`.sitzplan [data-schueler="${code}"]`);
   await lehrer.waitForSelector('#muenzgaben');
   // Das Lehrer-Dashboard liest die Speicherstände alle 5 Sekunden: auf den geöffneten Stand warten.
@@ -2043,6 +2070,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(JSON.parse(await lies(admin, 'L/Mathekingdom/aufgabenmeldungen.json'))[gemeldet].status, 'behoben');
   // Die Lehrkraft sieht die Sperre bei ihrer Meldung.
   await lehrer.reload();
+  await ueberKapitelwahl(lehrer);
   await lehrer.click('[data-tab="aufgaben"]');
   await lehrer.waitForFunction(() => /behoben/.test(document.getElementById('meldungen')?.textContent ?? ''));
   assert.match(await lehrer.innerText('#meldungen'), /gesperrt/);
@@ -2070,16 +2098,12 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(admin, 'admin-testklasse');
   // Die Lehrkraft öffnet die Testklasse und sieht die simulierten Schüler live.
   await lehrer.reload();
-  await lehrer.waitForSelector('#klassenwahl, [data-klasse="5t"]');
-  if (await lehrer.locator('#klassenwahl').count()) await lehrer.selectOption('#klassenwahl', '5t'); else await lehrer.click('[data-klasse="5t"]');
+  await lehrer.waitForSelector('[data-klasse="5t"]');
+  await lehrer.click('[data-klasse="5t"]');
   await lehrer.waitForSelector('#testklasse');
-  // Die Klassenwahl im dunklen Kopf ist lesbar: dunkle Schrift auf hellem Feld, auch in der aufgeklappten Liste.
-  if (await lehrer.locator('#klassenwahl').count()) {
-    const farben = await lehrer.$eval('#klassenwahl', (s) => [s, s.options[0]].map((e) => [getComputedStyle(e).color, getComputedStyle(e).backgroundColor]));
-    for (const [schrift, grund] of farben) assert.notEqual(schrift, grund);
-    assert.equal(await lehrer.$eval('#klassenwahl', (s) => s.selectedOptions[0].value), '5t');
-  }
-  await lehrer.click('[data-tab="jetzt"]');
+  if (await lehrer.locator('#kapitel-weiter:not([disabled])').count()) await lehrer.click('#kapitel-weiter');
+  else if (await lehrer.locator('#kapitel-spaeter').count()) await lehrer.click('#kapitel-spaeter');
+  await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForFunction(() => /Ayla/.test(document.querySelector('main')?.textContent ?? '') && /arbeitet|im Flow|beobachten|an dieser Aufgabe|kommt nicht weiter/.test(document.querySelector('main')?.textContent ?? ''), null, { timeout: 30000 });
   await foto(lehrer, 'lehrer-testklasse');
   // Testklassen zählen nicht in der Nutzungsstatistik.
@@ -2127,28 +2151,19 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await admin.locator('main section.klappbar.zu').count(), 0);
   await admin.click('#alle-zu');
   assert.equal(await admin.locator('main section.klappbar:not(.zu)').count(), 0);
-  // Lehrkraft: im Reiter „Jetzt“ sind Klassenraum und Akut-Zone anfangs offen, in „Aufgaben“ ist alles zu.
-  await lehrer.evaluate(() => localStorage.setItem('mk-aufgeklappt-lehrer', '{}'));
+  // Lehrkraft: Seit 0.111 klappt nichts mehr auf und zu. Nach dem Neuladen geht es über Klassen- und Kapitelwahl in die Stunde.
   await lehrer.reload();
-  await lehrer.waitForSelector('nav.bereiche, [data-klasse="5a"]');
+  await lehrer.waitForSelector('nav.bereiche, [data-klasse="5a"], #kapitel-weiter');
   if (await lehrer.locator('[data-klasse="5a"]').count()) {
-    // Mehrere Klassen: Unten auf „Deine Klassen“ steht die Beispielklasse als kleiner Link.
+    // Mehrere Klassen: Unten auf der Klassenwahl steht die Beispielklasse als kleiner Link.
     assert.equal(await lehrer.innerText('#beispiel'), 'Mit einer Beispielklasse ausprobieren');
     await lehrer.click('[data-klasse="5a"]');
   }
-  await lehrer.waitForSelector('nav.bereiche');
-  if (await lehrer.locator('[data-tab="jetzt"]:not(.aktiv)').count()) await lehrer.click('[data-tab="jetzt"]');
-  await lehrer.waitForSelector('section.klappbar[data-klapp="jetzt|Klassenraum"]:not(.zu)');
-  await lehrer.waitForSelector('section.klappbar[data-klapp="jetzt|Akut-Zone"]:not(.zu)');
-  await lehrer.click('[data-tab="aufgaben"]');
-  await lehrer.waitForSelector('#meldungen.klappbar.zu');
-  assert.equal(await lehrer.locator('main section.klappbar:not(.zu)').count(), 0);
-  await foto(lehrer, 'lehrer-aufgaben-zugeklappt');
-  await lehrer.click('#alle-auf');
-  // Auch nach dem Neuzeichnen (alle 5 Sekunden) bleibt alles offen.
-  await lehrer.waitForTimeout(5500);
-  assert.equal(await lehrer.locator('main section.klappbar.zu').count(), 0);
-  await foto(lehrer, 'lehrer-aufgaben-aufgeklappt');
+  await lehrer.waitForSelector('nav.bereiche, #kapitel-weiter');
+  if (await lehrer.locator('#kapitel-weiter:not([disabled])').count()) await lehrer.click('#kapitel-weiter');
+  else if (await lehrer.locator('#kapitel-spaeter').count()) await lehrer.click('#kapitel-spaeter');
+  await lehrer.waitForSelector('[data-tab=stunde].aktiv');
+  assert.equal(await lehrer.locator('main .klappbar').count(), 0);
 
   // Aufgabentester (0.37): Der Administrator sieht die Aufgabe wie ein Schüler, probiert sie aus und hakt sie ab.
   await admin.click('#alle-auf');

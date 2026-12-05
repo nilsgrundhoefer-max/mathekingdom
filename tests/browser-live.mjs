@@ -17,7 +17,6 @@ const browser = await chromium.launch();
 // Die Beispielklasse liegt nur im Arbeitsspeicher. Beim ersten Schreiben bekommen sieben Kinder einen Hilferuf dazu:
 // zwei warten länger als 10 Minuten, drei rufen zur selben Aufgabe (einer Aufgabe mit Bild).
 const mitHilferufen = () => {
-  try { localStorage.setItem('mk-aufgeklappt-lehrer', '{"*":true}'); } catch { /* ohne Speicher */ }
   window.print = () => { window.gedruckt = (window.gedruckt ?? 0) + 1; };
   const alt = Map.prototype.set, fertig = new Set();
   Map.prototype.set = function setze(k, v) {
@@ -42,6 +41,7 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
   await seite.addInitScript(mitHilferufen);
   await seite.goto(new URL('dist/Mathekingdom-Lehrer-ohne-Netz.html', wurzel).href);
   await seite.click('#beispiel');
+  await seite.click('#kapitel-weiter'); // seit 0.111 erst die Kapitelwahl
   await seite.waitForSelector('.schlange.einzeilig li');
   const foto = (name) => (bilder ? seite.screenshot({ path: `${bilder}/${name}-${breite}.png` }) : null);
   await foto('jetzt');
@@ -53,7 +53,7 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
       const a = li.getBoundingClientRect(), knoepfe = [...li.querySelectorAll('.akut-zeile button')].map((b) => b.getBoundingClientRect());
       return { hoehe: a.height, ragt: knoepfe.some((b) => b.right > a.right + 1 || b.left < a.left - 1), name: li.querySelector('.akut-zeile .link').scrollWidth <= li.querySelector('.akut-zeile .link').clientWidth + 1 };
     });
-    return { links: r('.jetzt-links'), rechts: r('.jetzt-rechts'), akut: r('.akut-zone'), breit: document.documentElement.scrollWidth, zeilen,
+    return { links: r('.stunde-akut'), rechts: r('.stunde-raum'), akut: r('.akut-zone'), breit: document.documentElement.scrollWidth, zeilen,
       gruppe: document.querySelector('.ruf-gruppe')?.innerText, inGruppe: document.querySelectorAll('li.in-gruppe').length, lang: document.querySelectorAll('li.lang').length,
       ersteLang: document.querySelector('.akut-zone li[data-akut]').classList.contains('lang') };
   });
@@ -83,42 +83,48 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
     await foto('akut-offen');
     await seite.locator('[data-akut-mehr]').first().click();
 
-    // Kapitelrückfrage: „Nur anzeigen“ öffnet kein Tor, „Tor für alle öffnen“ schon.
-    const tore = () => seite.evaluate(() => document.querySelector('#kapitel').value);
-    await seite.selectOption('#kapitel', '5.6');
-    assert.match(await seite.innerText('#kapitel-frage'), /Tor zu „.+“ für alle öffnen\?/);
+    // Kapitelwahl (seit 0.111 eigener Schritt): Ein Kapitel mit geschlossenem Tor zeigt den Hinweis. „Nur ansehen“ öffnet kein Tor, „Weiter“ schon.
+    const kapitel = () => seite.innerText('#kapitelknopf .kaptitel');
+    const waehle = async (id) => { await seite.click('#kapitelknopf'); await seite.click(`[data-kapitel-karte="${id}"]`); };
+    await waehle('5.6');
+    assert.match(await seite.innerText('#kapitel-frage'), /Das Tor zu „.+“ ist für die Klasse noch zu/);
+    assert.match(await seite.innerText('#kapitel-weiter'), /^Tor öffnen und weiter mit Kapitel 6$/);
     await foto('kapitelfrage');
-    await seite.click('#kapitel-abbrechen');
-    assert.equal(await tore(), '5.4');
-    await seite.selectOption('#kapitel', '5.6');
+    await seite.click('[data-kapitel-karte="5.4"]');
+    assert.equal(await seite.locator('#kapitel-frage').count(), 0);
+    await seite.click('#kapitel-weiter');
+    assert.match(await kapitel(), /^Kap\. 4/);
+    await waehle('5.6');
     await seite.click('#kapitel-nur-anzeigen');
     assert.equal(await seite.innerText('#nur-anzeigen'), 'Nur Ansicht: Tor ist zu');
-    assert.equal(await tore(), '5.6');
-    await seite.click('[data-tab=klasse]');
-    await seite.click('[data-abschnitt=unterricht]');
+    assert.match(await kapitel(), /^Kap\. 6/);
+    await seite.click('[data-tab=verwalten]');
+    await seite.click('[data-abschnitt=kapitel]');
     assert.equal(await seite.isChecked('[data-tor-klasse="5.6"]'), false, 'kein Tor dazugekommen');
-    await seite.selectOption('#kapitel', '5.6');
-    await seite.click('#kapitel-oeffnen');
+    await waehle('5.6');
+    await seite.click('#kapitel-weiter');
     await seite.waitForSelector('#nur-anzeigen', { state: 'detached' });
+    await seite.click('[data-tab=verwalten]');
     assert.equal(await seite.isChecked('[data-tor-klasse="5.6"]'), true);
-    await seite.selectOption('#kapitel', '5.4'); // offenes Tor: keine Rückfrage
+    await waehle('5.4'); // offenes Tor: kein Hinweis
     assert.equal(await seite.locator('#kapitel-frage').count(), 0);
+    await seite.click('#kapitel-weiter');
 
     // Erste Stunde mit dieser Klasse: hinter dem Fragezeichen in der Kopfzeile.
     await seite.click('#erste-stunde');
     assert.match(await seite.innerText('#erste-stunde-seite'), /Erste Stunde mit der Klasse 5a[\s\S]*Vor der Stunde[\s\S]*Während der Stunde[\s\S]*Nach der Stunde/);
     await foto('erste-stunde');
-    await seite.click('#erste-stunde-seite [data-erste-tab=jetzt]');
+    await seite.click('#erste-stunde-seite [data-erste-tab=stunde]');
     assert.equal(await seite.locator('#erste-stunde-seite').count(), 0);
-    assert.equal(await seite.locator('[data-tab=jetzt].aktiv').count(), 1);
+    assert.equal(await seite.locator('[data-tab=stunde].aktiv').count(), 1);
 
     // Notiz: auf der Schülerseite schreiben, im Schülerfenster unter „Jetzt“ lesen.
     const code = await seite.locator('.akut-zone li[data-akut]').first().getAttribute('data-akut');
-    await seite.click('[data-tab=lernstand]');
+    await seite.click('[data-tab=auswerten]');
     await seite.locator(`[data-schueler-zeile="${code}"]`).first().click();
     await seite.locator('textarea[placeholder^=Notiz]').fill('Braucht die Lupe und sitzt vorn.');
     await seite.locator('textarea[placeholder^=Notiz]').dispatchEvent('change');
-    await seite.click('[data-tab=jetzt]');
+    await seite.click('[data-tab=stunde]');
     await seite.locator(`.akut-zone li[data-akut="${code}"] .akut-zeile .link`).click();
     assert.match(await seite.innerText('#fenster-notiz'), /Notiz: Braucht die Lupe und sitzt vorn\./);
     await foto('fenster-notiz');
@@ -143,8 +149,7 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
     await seite.click('#overlay-zu');
 
     // Klassenbericht: je Kapitel mit Bearbeitungen eine Tabelle, keine ist breiter als A4 quer (277 mm bei 10 mm Rand).
-    await seite.click('[data-tab=klasse]');
-    await seite.click('[data-abschnitt=berichte]');
+    await seite.click('[data-tab=auswerten]'); // seit 0.111 Knopfleiste „Ausdrucken“ unter Auswerten › Klasse
     await seite.click('#pdf');
     await seite.emulateMedia({ media: 'print' });
     await seite.setViewportSize({ width: 1047, height: 740 }); // 277 mm bei 96 dpi
@@ -156,7 +161,7 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
     await seite.setViewportSize({ width: breite, height: hoehe });
 
     // Tafelbild: Eine Aufgabe mit Bild zeigt ihr Bild auch an der Tafel.
-    await seite.click('[data-tab=jetzt]');
+    await seite.click('[data-tab=stunde]');
     await seite.locator('.impulse button', { hasText: 'Tafelbild zeigen' }).first().click();
     await seite.waitForSelector('.tafelbild');
     const mitBild = await seite.evaluate(() => { const t = document.querySelector('.tafelbild .tafel-aufgabe').innerText; return !!window.MK_POOLS[5].aufgaben.find((a) => a.text === t || t.startsWith(a.text))?.bild; });
