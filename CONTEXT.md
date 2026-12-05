@@ -1311,7 +1311,7 @@ Die Datei einer Klasse auf dem Lehrertauschlaufwerk (`Mathekingdom/2026-27/5a/kl
 _Avoid_: Lehrer-Klassendatei, Lehrerdaten (für diese Datei)
 
 **Lehrerdaten**:
-Bis Version 0.20 die eine Datei der Lehrkraft mit allen Klassen (`lehrerdaten.json`); seit 0.21 nur noch Schlüssel und Betriebsprotokoll einer Lehrkraft (`Mathekingdom/<Kürzel>/lehrer.json`).
+Schlüssel, Betriebsprotokoll, Aufgabenmeldungen und Ansicht einer Lehrkraft (`Mathekingdom/<Kürzel>/lehrer.json` auf dem Lehrertauschlaufwerk). Namenslisten und Einstellungen einer Klasse sind Klassendaten.
 _Avoid_: Lehrer-Klassendatei
 
 **Aufgabenkennung**:
@@ -1409,18 +1409,18 @@ _Avoid_: CI, Pipeline
 - **Anforderungsbereich (AFB)**: Einordnung jeder Aufgabe in I (Reproduzieren), II (Zusammenhänge herstellen) oder III (Verallgemeinern und Reflektieren). Unabhängig von der Niveaustufe.
 - **Aufgaben-Audit**: Auswertung je Aufgabe, um unklare oder zu schwere Aufgaben im Aufgabenpool zu finden.
 - **Abbruch**: Ein Schüler verlässt eine Aufgabe ohne Ergebnis.
-- **Bereich**: Einer der vier Teile des Lehrer-Dashboards, geordnet nach dem Ablauf der Lehrkraft: Stunde (Akut-Zone, Impulse, Sitzplan oder Stundenverlauf; bis 0.110 „Jetzt“), Auswerten (Klasse und einzelne Schüler samt Berichten; bis 0.110 „Lernstand“), Schülervorschau (ersetzt den Bereich „Aufgaben“ bis 0.110), Verwalten (Schüler und Codes, Kapitel und Tore, Spielregeln, Kapitelstart und Vorausarbeiten (bis 0.118 „Prüfungen“), Backup; bis 0.110 „Klasse“). Nach der Klassenwahl und der Wahl des Aktuellen Kapitels erscheint Stunde.
+- **Bereich**: Einer der vier Teile des Lehrer-Dashboards, geordnet nach dem Ablauf der Lehrkraft: Stunde (Akut-Zone, Impulse, Sitzplan oder Stundenverlauf), Auswerten (Klasse und einzelne Schüler samt Berichten), Schülervorschau, Verwalten (Schüler und Codes, Kapitel und Tore, Spielregeln, Kapitelstart und Vorausarbeiten). Nach der Klassenwahl und der Wahl des Aktuellen Kapitels erscheint Stunde.
   _Avoid_: Reiter, Tab
 - **Leitfrage**: Die eine Frage, die ein Bereich beantwortet. Stunde: Wer braucht mich in dieser Minute? Auswerten: Was plane ich für die nächste Stunde, wen fördere ich, was wiederhole ich mit allen, was gebe ich Eltern mit? Schülervorschau: Was sehen meine Schüler gerade, und stimmt die Aufgabe? Was keiner Leitfrage dient, gehört nach Verwalten oder ist eine ausschaltbare Auswertung.
 - **Schülervorschau**: Das Schüler-Dashboard einer Klasse, wie es ein Schüler dieser Klasse sieht (offene Tore, Aktuelles Kapitel, Spielregeln), aber ohne Schülercode und ohne dass etwas gespeichert wird. Die Lehrkraft kann jede Aufgabe direkt anspringen, sieht daneben Lösung, typische Fehler, Aufgabenkennung und wie ihre Klasse die Aufgabe gelöst hat, und macht von dort eine Aufgabenmeldung.
   _Avoid_: Schüleransicht (Ansicht ist die Wahl der Auswertungen), Testmodus, Aufgabentester (das ist die Karte des Administrators)
 - **Schülerfenster**: Das kurze Fenster im Bereich Stunde, das sich beim Klick auf einen Namen öffnet: heute in dieser Stunde, Nachricht, Sonderauftrag und der Weg zur ganzen Auswertung des Schülers unter Auswerten.
 - **Typischer Fehler (Lehrersicht)**: Im Lehrer-Dashboard heißt es überall „typischer Fehler“, auch wo die Fehlvorstellung dahinter gemeint ist.
-- **Auswertung**: Eine einzelne Karte mit Zahlen oder Namen in den Bereichen Lernstand und Aufgaben, etwa die Heatmap „Wer steht wo?“ oder das Kompetenzprofil. Sie ist entweder fest (beantwortet die Leitfrage des Bereichs) oder ausschaltbar. Eine Einstellung wie „Meilensteine sperren“ ist keine Auswertung.
+- **Auswertung**: Eine einzelne Karte mit Zahlen oder Namen im Bereich Auswerten, etwa die Heatmap „Wer steht wo?“ oder das Kompetenzprofil. Sie ist entweder fest (beantwortet die Leitfrage des Bereichs) oder ausschaltbar. Eine Einstellung wie „Meilensteine sperren“ ist keine Auswertung.
   _Avoid_: Statistik, Analyse, Widget
 - **Ansicht**: Welche ausschaltbaren Auswertungen eine Lehrkraft eingeschaltet hat. Sie gilt für alle Klassen dieser Lehrkraft und liegt in ihren Lehrerdaten, damit sie an jedem Schulrechner gleich ist. Eine ausgeschaltete Auswertung verschwindet ganz; der Bereich nennt nur, wie viele ausgeblendet sind. Geändert wird sie über „Ansicht anpassen“ oben im Bereich.
   _Avoid_: Einstellungen, Layout, Profil
-- **Tafelbild**: Vollbild-Ansicht im Bereich Jetzt, die eine Aufgabe mit den häufigsten falschen Antworten der Klasse am Beamer zeigt, ohne Codes und Namen. Sie wird aus einem Mini-Workshop-Impuls geöffnet.
+- **Tafelbild**: Vollbild-Ansicht aus dem Bereich Stunde oder Auswerten, die eine Aufgabe mit den häufigsten falschen Antworten der Klasse am Beamer zeigt, ohne Codes und Namen. Sie wird aus einem Mini-Workshop-Impuls geöffnet.
 - **Lernzielstand**: Wie weit ein Schüler bei einem Lernziel ist: nicht begonnen, begonnen, wackelig, unter dem Ziel geschafft, Siegel mit Anlauf, Siegel, gefestigt oder aufzufrischen. Siegel mit Anlauf heißt: Siegel vorhanden, aber von den Aufgaben, die es tragen, waren weniger als zwei im ersten Versuch richtig. Nur die Lehrkraft sieht diese Stufe; für den Schüler ist es ein Siegel wie jedes andere. Gefestigt heißt: Siegel vorhanden und das Lernziel mindestens sieben Tage nach dem Siegel im Rückblick oder im Seitenblick richtig gelöst. Aufzufrischen heißt: Siegel vorhanden, aber im Rückblick falsch gelöst.
 - **Lösungsquote**: Der Anteil der Bearbeitungen, die im ersten Versuch richtig waren. Einstiegscheck und Rückblick zählen nicht mit. Daneben steht klein „am Ende richtig“, das auch den zweiten Versuch zählt.
   _Avoid_: Erfolgsquote, Trefferquote
