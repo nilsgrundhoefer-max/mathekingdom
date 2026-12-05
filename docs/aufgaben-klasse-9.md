@@ -6009,7 +6009,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Bei Volumeneinh
 
 ## 9.7.3-V2: Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.
 
-Grundlage, die F übt: Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 ℓ nutzen
+Grundlage, die F übt: Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 l nutzen
 
 Baut auf: 9.7.3-V1 (Ich kann das Volumen eines Zylinders berechnen.), 9.6.2-K2 (Ich kann aus dem Flächeninhalt den Radius berechnen und den Flächeninhalt von Kreisringen bestimmen.), 6.6.3-U2 (Ich kann Liter und Milliliter umwandeln und Volumen über mehrere Einheiten umrechnen.)
 
@@ -6031,15 +6031,15 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rückwärts: h_K = V : G. Und 1 dm³ 
   | A | 12,56 cm² | 62,8 cm³ | **5** |
   | B | 12,56 cm² | 125,6 cm³ | **10** |
 
-- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Eimer ist ein Zylinder mit r = 10 cm und h_K = 10 cm. / Wie viele Liter passen hinein? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 10 cm, h_K = 10 cm)_ Lösung: **3,14 ℓ**. Typische Fehler: 3140 (liter-nicht-dm3), 0,628 (zyl-r-nicht-quadriert).
+- `06` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Eimer ist ein Zylinder mit r = 10 cm und h_K = 10 cm. / Wie viele Liter passen hinein? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 10 cm, h_K = 10 cm)_ Lösung: **3,14 l**. Typische Fehler: 3140 (liter-nicht-dm3), 0,628 (zyl-r-nicht-quadriert).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml. *Beispiel:* V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm. *Lösungsschritt:* Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml. *Beispiel:* V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm. *Lösungsschritt:* Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 2 cm und V = 25,12 cm³. / Berechne die Körperhöhe. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 2 cm, h_K = ?)_ Lösung: **2 cm**. Typische Fehler: 0,5 (radius-durchmesser).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat d = 4 dm und V = 25,12 dm³. / Rechne mit π ≈ 3,14. / G = ▢ dm² / h_K = ▢ dm / In den Zylinder passen ▢ Liter. _(Bild: Zylinder, Maße d = 4 dm, h_K = ?)_ Lösung: G = **12,56**, h = **2**, l = **25,12**
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Volumen dieselbe Menge in Litern oder Millilitern zu. Lösung: 1,5 dm³ → 1500 ml, 250 cm³ → 250 ml, 3 dm³ → 3 ℓ, 500 cm³ → 0,5 ℓ
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Volumen dieselbe Menge in Litern oder Millilitern zu. Lösung: 1,5 dm³ → 1500 ml, 250 cm³ → 250 ml, 3 dm³ → 3 l, 500 cm³ → 0,5 l
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einen zylinderförmigen Topf mit r = 5 cm werden 0,628 Liter Wasser gegossen. / Wie hoch steht das Wasser? / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 5 cm, h_K = ?)_ Lösung: **8 cm**. Typische Fehler: 0,008 (liter-nicht-dm3).
 - `05` AFB II · _Argumentieren_ · Ein Glas hat V = 6280 cm³. / Ben sagt: „Das sind 6280 Liter.“ / Beurteile die Aussage.
   - ☐ Richtig. / 1 cm³ ist 1 Liter.
@@ -6052,7 +6052,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : G. 1 dm³ = 1 ℓ und 1 cm�
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ. *Lösungsschritt:* Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l. *Lösungsschritt:* Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 3 cm und V = 831 cm³. / Berechne die Körperhöhe. / Runde auf eine Stelle nach dem Komma. Lösung: **29,4 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 44,1 (zyl-r-nicht-quadriert), 7,3 (radius-durchmesser).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder ist h_K = 7 cm hoch und hat V = 1163 cm³. / Berechne den Radius. / Runde auf eine Stelle nach dem Komma. Lösung: **7,3 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 52,9 (kreis-wurzel-vergessen), 14,5 (radius-durchmesser).
@@ -6066,7 +6066,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = V : (π · r²). r = √(V : (�
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein zylinderförmiger Behälter ist 12 cm hoch und soll 1 Liter fassen. / Wie groß muss der Radius sein? / Runde auf eine Stelle nach dem Komma. Lösung: **5,2 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 26,5 (kreis-wurzel-vergessen), 0,2 (liter-nicht-dm3).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat V = 96π cm³ und h_K = 6 cm. / Wie groß ist der Radius?
@@ -6282,11 +6282,11 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Rechteck: G = a · 
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml. *Lösungsschritt:* Kläre zuerst, welche Höhen gegeben sind.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml. *Lösungsschritt:* Kläre zuerst, welche Höhen gegeben sind.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine dreieckige Pyramide hat als Grundfläche ein gleichseitiges Dreieck mit a = 8 cm und h_g = 6,9 cm. / Sie ist h_K = 12 cm hoch. / Berechne das Volumen. _(Bild: Pyramide mit dreieckiger Grundfläche, Maße a = 8 cm)_ Lösung: **110,4 cm³**. Typische Fehler: 331,2 (pyr-drittel-vergessen), 220,8 (pyr-dreieck-ganz).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide hat a = 4 cm und h_s = 8 cm. / Berechne das Volumen. / Runde erst am Ende auf eine Stelle nach dem Komma. _(Bild: Pyramide mit viereckiger Grundfläche, Maße a = 4 cm, h_s = 8 cm)_ Lösung: **41,3 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 42,7 (pyr-seitenhoehe-im-volumen), 123,9 (pyr-drittel-vergessen).
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parfümflakon ist eine quadratische Glaspyramide mit innen a = 6 cm und h_K = 20 cm. / Wie viele Liter passen hinein? Lösung: **0,24 ℓ**. Typische Fehler: 240 (liter-nicht-dm3), 0,72 (pyr-drittel-vergessen).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Parfümflakon ist eine quadratische Glaspyramide mit innen a = 6 cm und h_K = 20 cm. / Wie viele Liter passen hinein? Lösung: **0,24 l**. Typische Fehler: 240 (liter-nicht-dm3), 0,72 (pyr-drittel-vergessen).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
   - ☑ Verdoppelt man die Körperhöhe, verdoppelt sich das Volumen.
   - ☑ Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und Höhe.
@@ -6369,7 +6369,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = 3 · V : G. Quadrat: G = a², R
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³. *Lösungsschritt:* Stelle die Formel zuerst um, dann rechne die Einheiten passend um.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³. *Lösungsschritt:* Stelle die Formel zuerst um, dann rechne die Einheiten passend um.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine quadratische Pyramide ist h_K = 8 cm hoch und hat V = 329 cm³. / Wie lang ist die Grundkante? / Runde auf eine Stelle nach dem Komma. Lösung: **11,1 cm** (bis 0.1 cm daneben gilt als richtig). Typische Fehler: 123,4 (pyth-wurzel-vergessen), 6,4 (pyr-drittel-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Gefäß hat die Form einer Pyramide (Spitze nach unten) mit G = 200 cm². / Es fasst 3 Liter. / Wie tief ist es? Lösung: **45 cm**. Typische Fehler: 0,045 (liter-nicht-dm3), 15 (pyr-drittel-vergessen).
@@ -6453,7 +6453,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zerlege: Quader V = a · b · c, Wür
 
 ### M · Mittleres Niveau (Realschulabschluss)
 
-Hilfekärtchen der ersten Aufgabe: *Tipp:* Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ. *Lösungsschritt:* Skizziere die Teilkörper und schreibe zu jedem + oder −.
+Hilfekärtchen der ersten Aufgabe: *Tipp:* Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l. *Lösungsschritt:* Skizziere die Teilkörper und schreibe zu jedem + oder −.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Rohr ist 15 cm lang, außen R = 4 cm und innen r = 3,5 cm. / Wie viel Material hat es? / Runde auf eine Stelle nach dem Komma. _(Bild: Rohr, Maße R = 4 cm, r = 3,5 cm, h = 15 cm)_ Lösung: **176,7 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 754 (sach-schritt-vergessen), 11,8 (kreisring-differenz).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Turm besteht aus einem Zylinder und einer quadratischen Pyramide als Dach. / Das Dach hat a = 3 cm und h_K = 5 cm. / Berechne sein Volumen. / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Zylinder, Pyramide, Maße h = 8 cm, r = 4 cm)_ Lösung: **417,1 cm³** (bis 0.1 cm³ daneben gilt als richtig). Typische Fehler: 447,1 (pyr-drittel-vergessen), 402,1 (sach-schritt-vergessen).
@@ -6463,7 +6463,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Rohr: V = π · (R² − r²) · h. H
   - ☐ Bei einem Rohr rechnet man π · (R − r)² · h.
   - ☑ Eine Bohrung wird vom Volumen abgezogen.
   - ☐ Aufeinandergestellte Körper haben zusammen weniger Volumen als einzeln.
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Spielzeugturm ist ein Würfel mit a = 3 dm und darauf ein Zylinder mit r = 0,5 dm und h = 1 dm. / Er ist hohl. Wie viele Liter Sand passen hinein? / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Zylinder, Maße a = 3 dm, r = 0,5 dm, h = 1 dm)_ Lösung: **27,8 ℓ** (bis 0.1 ℓ daneben gilt als richtig). Typische Fehler: 27785,4 (liter-nicht-dm3), 27 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Spielzeugturm ist ein Würfel mit a = 3 dm und darauf ein Zylinder mit r = 0,5 dm und h = 1 dm. / Er ist hohl. Wie viele Liter Sand passen hinein? / Runde auf eine Stelle nach dem Komma. _(Bild: Körper aus Würfel, Zylinder, Maße a = 3 dm, r = 0,5 dm, h = 1 dm)_ Lösung: **27,8 l** (bis 0.1 l daneben gilt als richtig). Typische Fehler: 27785,4 (liter-nicht-dm3), 27 (sach-schritt-vergessen).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Ein Burgturm ist ein Quader mit quadratischer Grundfläche a = 8 m, 12 m hoch, mit einem Pyramidendach (h_K = 5 m). / Das Dach ist innen offen. Wie groß ist der umbaute Raum? _(Bild: Körper aus Quader, Pyramide, Maße a = 8 m, b = 8 m, c = 12 m, h_K = 5 m)_ Lösung: **874,667 m³**. Typische Fehler: 1088 (pyr-drittel-vergessen), 768 (sach-schritt-vergessen), 362,667 (sach-frage-verfehlt).
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)

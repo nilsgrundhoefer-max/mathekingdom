@@ -5552,14 +5552,14 @@
        "text": "Ich kann aus dem Volumen eines Zylinders fehlende Größen berechnen und Sachaufgaben mit Litern lösen.",
        "merkzettel": {
         "regel": "Aus dem Volumen bekommst du die Körperhöhe: h_K = V : G. 1 dm³ ist 1 Liter, 1 cm³ ist 1 Milliliter.",
-        "beispiel": "V = 1570 cm³, G = 314 cm²\nh_K = 1570 cm³ : 314 cm² = 5 cm\n1570 cm³ sind 1,57 ℓ"
+        "beispiel": "V = 1570 cm³, G = 314 cm²\nh_K = 1570 cm³ : 314 cm² = 5 cm\n1570 cm³ sind 1,57 l"
        },
        "voraussetzungen": [
         "9.7.3-V1",
         "9.6.2-K2",
         "6.6.3-U2"
        ],
-       "grundlage": "Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 ℓ nutzen",
+       "grundlage": "Das Volumen durch die Grundfläche teilen und 1 dm³ = 1 l nutzen",
        "bp": "3.3.2 Messen (Zylinder und Pyramide: Oberflächeninhalt und Volumen), Nummer nicht geprüft"
       }
      ],
@@ -5583,7 +5583,7 @@
       {
        "wort": "Liter",
        "ab": "F",
-       "erklaerung": "Ein Hohlmaß: 1 ℓ ist 1 dm³, ein Würfel mit 10 cm Kante."
+       "erklaerung": "Ein Hohlmaß: 1 l ist 1 dm³, ein Würfel mit 10 cm Kante."
       },
       {
        "wort": "Milliliter",
@@ -132830,7 +132830,7 @@
     "beispiel": "V = 125,6 cm³, G = 12,56 cm²: h_K = 125,6 cm³ : 12,56 cm² = 10 cm.",
     "loesungsschritt": "Teile das Volumen durch die Grundfläche."
    },
-   "einheit": "ℓ",
+   "einheit": "l",
    "bild": {
     "art": "koerper",
     "form": "bau",
@@ -132905,7 +132905,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
@@ -133006,7 +133006,7 @@
     }
    },
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
@@ -133096,22 +133096,22 @@
     },
     {
      "links": "3 dm³",
-     "rechts": "3 ℓ"
+     "rechts": "3 l"
     },
     {
      "links": "500 cm³",
-     "rechts": "0,5 ℓ"
+     "rechts": "0,5 l"
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
    "nachweis": [
     {
      "art": "frei",
-     "grund": "Paare: „1,5 dm³“ und „1500 ml“, „250 cm³“ und „250 ml“, „3 dm³“ und „3 ℓ“, „500 cm³“ und „0,5 ℓ“. 1 dm³ ist 1 ℓ, 1 cm³ ist 1 ml."
+     "grund": "Paare: „1,5 dm³“ und „1500 ml“, „250 cm³“ und „250 ml“, „3 dm³“ und „3 l“, „500 cm³“ und „0,5 l“. 1 dm³ ist 1 l, 1 cm³ ist 1 ml."
     }
    ]
   },
@@ -133133,7 +133133,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
@@ -133222,7 +133222,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
@@ -133263,7 +133263,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : G. 1 dm³ = 1 ℓ und 1 cm³ = 1 ml.",
+    "tipp": "h_K = V : G. 1 dm³ = 1 l und 1 cm³ = 1 ml.",
     "beispiel": "V = 31,4 dm³, r = 1 dm: G = 3,14 dm². h_K = 31,4 dm³ : 3,14 dm² = 10 dm.",
     "loesungsschritt": "Rechne zuerst die Grundfläche aus. Teile dann das Volumen durch die Grundfläche."
    },
@@ -133298,7 +133298,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "toleranz": 0.1,
@@ -133335,7 +133335,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "toleranz": 0.1,
@@ -133372,7 +133372,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "toleranz": 0.1,
@@ -133409,7 +133409,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "toleranz": 0.1,
@@ -133491,7 +133491,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "toleranz": 0.1,
@@ -133535,7 +133535,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 ℓ, 1 m³ sind 1000 ℓ.",
+    "tipp": "h_K = V : (π · r²). r = √(V : (π · h_K)). 1 dm³ ist 1 l, 1 m³ sind 1000 l.",
     "loesungsschritt": "Stelle zuerst die Formel um. Rechne die Einheiten vorher in dm um, wenn Liter gefragt sind."
    },
    "nachweis": [
@@ -133569,7 +133569,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "toleranz": 0.1,
    "einheit": "cm",
@@ -133616,7 +133616,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "nachweis": [
     {
@@ -133649,7 +133649,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "toleranz": 0.1,
    "einheit": "cm³",
@@ -133695,7 +133695,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "nachweis": [
     {
@@ -133703,7 +133703,7 @@
     },
     {
      "art": "frei",
-     "grund": "π · 1² · 1 dm³ ≈ 3,14 ℓ; mit d = 10 cm ist r = 0,5 dm und V ≈ 0,79 ℓ; V bleibt gleich, wenn r² · h_K gleich bleibt."
+     "grund": "π · 1² · 1 dm³ ≈ 3,14 l; mit d = 10 cm ist r = 0,5 dm und V ≈ 0,79 l; V bleibt gleich, wenn r² · h_K gleich bleibt."
     }
    ]
   },
@@ -133735,7 +133735,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "nachweis": [
     {
@@ -133768,7 +133768,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 ℓ."
+    "tipp": "V = π · r² · h_K. Für den Radius: r = √(V : (π · h_K)). 1 m³ sind 1000 dm³, also 1000 l."
    },
    "toleranz": 0.1,
    "nachweis": [
@@ -139587,7 +139587,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
    "einheit": "cm³",
@@ -139663,7 +139663,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
    "toleranz": 0.1,
@@ -139756,10 +139756,10 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
-   "einheit": "ℓ",
+   "einheit": "l",
    "nachweis": [
     {
      "art": "pyramide",
@@ -139803,7 +139803,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
    "nachweis": [
@@ -139834,7 +139834,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
    "einheit": "m³",
@@ -139876,7 +139876,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.",
+    "tipp": "V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.",
     "loesungsschritt": "Kläre zuerst, welche Höhen gegeben sind."
    },
    "nachweis": [
@@ -141417,7 +141417,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "toleranz": 0.1,
@@ -141455,7 +141455,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "einheit": "cm",
@@ -141490,7 +141490,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "einheit": "cm",
@@ -141537,7 +141537,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "nachweis": [
@@ -141572,7 +141572,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "toleranz": 0.1,
@@ -141610,7 +141610,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.",
+    "tipp": "h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.",
     "loesungsschritt": "Stelle die Formel zuerst um, dann rechne die Einheiten passend um."
    },
    "einheit": "m",
@@ -143268,7 +143268,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "toleranz": 0.1,
@@ -143367,7 +143367,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "toleranz": 0.1,
@@ -143480,7 +143480,7 @@
     }
    },
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "bild": {
@@ -143611,7 +143611,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "nachweis": [
@@ -143646,11 +143646,11 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "toleranz": 0.1,
-   "einheit": "ℓ",
+   "einheit": "l",
    "bild": {
     "art": "koerper",
     "form": "bau",
@@ -143754,7 +143754,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.",
+    "tipp": "Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.",
     "loesungsschritt": "Skizziere die Teilkörper und schreibe zu jedem + oder −."
    },
    "einheit": "m³",
@@ -237186,7 +237186,7 @@
      "symbolisch"
     ],
     "format": "auswahl",
-    "text": "Alle drei Prismen sind gleich hoch.\nJedes Kästchen in der Grundfläche ist 1 cm² groß.\nKreuze das Prisma mit dem größten Volumen an.",
+    "text": "Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.\nJedes Kästchen in der Grundfläche ist 1 cm² groß.\nKreuze das Prisma mit dem größten Volumen an.",
     "mehrfach": false,
     "optionen": [
      {

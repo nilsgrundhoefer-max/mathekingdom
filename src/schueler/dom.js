@@ -60,6 +60,21 @@ export function mitPeriode(text) {
 }
 // Version 0.65: Ein Index im Text („h_c“, die Höhe auf c) wird tiefgestellt gezeichnet. In Auswahllisten und Zeichnungen bleibt er Text.
 const INDEX = /(?<![A-Za-zÄÖÜäöüß0-9_])([A-Za-zα-ω])_([a-zK0-9])(?![A-Za-zÄÖÜäöüß0-9_])/g;
+function svgIndex(text) {
+  const teile = [];
+  let ende = 0;
+  for (const m of text.matchAll(INDEX)) {
+    teile.push(text.slice(ende, m.index) + m[1]);
+    const t = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+    t.setAttribute('dy', '0.3em'); t.setAttribute('font-size', '0.75em'); t.textContent = m[2];
+    const zurueck = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+    zurueck.setAttribute('dy', '-0.3em'); zurueck.textContent = '\u200b';
+    teile.push(t, zurueck);
+    ende = m.index + m[0].length;
+  }
+  teile.push(text.slice(ende));
+  return teile.filter((x) => x !== '');
+}
 export function mitIndex(text) {
   const teile = [];
   let ende = 0;
@@ -143,6 +158,8 @@ function fuelle(el, kinder) {
     if (stapeln && typeof k === 'string' && k.includes('\u2044') && k.match(HOCHBRUCH)) { for (const x of mitHochbruch(k)) fuelle(el, [x]); continue; }
     if (stapeln && typeof k === 'string' && /[√∛∜]/.test(k) && k.match(WURZEL)) { for (const x of mitWurzel(k)) fuelle(el, [x]); continue; }
     if (!stapeln && typeof k === 'string' && k.includes('{') && k.includes('\u2044')) k = ohneTermbruch(k);
+    // Version 0.114 (ADR 0097, Audit 8–10 S018): Im Bild steht der Index tiefgestellt wie im Text (h_K als h mit kleinem K), nicht als „hK“.
+    if (!stapeln && typeof k === 'string' && k.includes('_') && el instanceof SVGElement && (el.tagName === 'text' || el.tagName === 'tspan')) { el.append(...svgIndex(k)); continue; }
     if (!stapeln && typeof k === 'string' && k.includes('_')) { el.append(k.replace(INDEX, '$1$2')); continue; }
     const stuecke = stapeln && typeof k === 'string' && k.includes('\u2044') ? mitBruch(k) : [k];
     for (const x of stuecke) {

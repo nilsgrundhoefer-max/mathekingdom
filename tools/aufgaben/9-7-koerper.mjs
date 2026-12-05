@@ -86,7 +86,7 @@ export function koerper9() {
         [opt(`Beide haben ${a * a * z} cm³.`, true), opt('A hat mehr: A ist höher.', false, DV), opt('B hat mehr: B hat keine Spitze.', false, SS)], hK1G,
         { nachweis: [RG(`${a} · ${a} · ${a} + ${a} · ${a} · ${h} : 3 = ${a * a * z}`, `${a} · ${a} · ${n2t(z)} = ${a * a * z}`)] }); },
   ]);
-  const hK1M = H('M', 'Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 ℓ.', 'Skizziere die Teilkörper und schreibe zu jedem + oder −.');
+  const hK1M = H('M', 'Rohr: V = π · (R² − r²) · h. Hohlräume abziehen, Aufgesetztes addieren. Liter: 1 dm³ = 1 l.', 'Skizziere die Teilkörper und schreibe zu jedem + oder −.');
   S(K1, 'M', [
     () => { const R = wahl([3, 4, 5, 6]), r = R - wahl([0.5, 1, 1.5]), h = wahl([10, 15, 20]);
       return zp(Z(`Ein Rohr ist ${h} cm lang, außen R = ${R} cm und innen r = ${n2t(r)} cm.`, 'Wie viel Material hat es?', RUNDE), (p) => p * (R * R - r * r) * h, [[(p) => p * R * R * h, SS], [(p) => p * (R - r) ** 2 * h, RDF]], hK1M,
@@ -102,7 +102,7 @@ export function koerper9() {
       return aussagen(AUFTRAG_AUSSAGEN(liste), liste, hK1M, { nachweis: [FREI('Volumen addieren sich, Hohlräume werden abgezogen; Rohr: π · (R² − r²) · h.')] }); },
     () => { const a = wahl([2, 3]), r = wahl([0.5, 0.8]), h = wahl([1, 1.5]);
       return zp(Z(`Ein Spielzeugturm ist ein Würfel mit a = ${a} dm und darauf ein Zylinder mit r = ${n2t(r)} dm und h = ${n2t(h)} dm.`, 'Er ist hohl. Wie viele Liter Sand passen hinein?', RUNDE), (p) => a ** 3 + zV(p, r, h),
-        [[(p) => (a ** 3 + zV(p, r, h)) * 1000, LI], [a ** 3, SS]], hK1M, { einheit: 'ℓ', bild: wuerfelZyl(a, r, h, 'dm'), nachweis: [KOE('V')] }); },
+        [[(p) => (a ** 3 + zV(p, r, h)) * 1000, LI], [a ** 3, SS]], hK1M, { einheit: 'l', bild: wuerfelZyl(a, r, h, 'dm'), nachweis: [KOE('V')] }); },
     () => { const a = wahl([6, 8]), c = wahl([10, 12]), h = wahl([4, 5]);
       return zl(Z(`Ein Burgturm ist ein Quader mit quadratischer Grundfläche a = ${a} m, ${c} m hoch, mit einem Pyramidendach (h_K = ${h} m).`, 'Das Dach ist innen offen. Wie groß ist der umbaute Raum?'), L1(q4(a * a * c + (a * a * h) / 3)),
         [[L1(q4(a * a * (c + h))), DV], [a * a * c, SS], [L1(q4((a * a * (c + h)) / 3)), SF]], hK1M, { einheit: 'm³', bild: haus(a, a, c, h, 'm'), nachweis: [KOE('V')] }); },

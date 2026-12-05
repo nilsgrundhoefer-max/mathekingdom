@@ -262,7 +262,7 @@ export function pyramide9() {
       [opt('Die Pyramide ist dreimal so hoch wie der Quader.', true), opt('Beide sind gleich hoch.', false, DV), opt('Der Quader ist dreimal so hoch wie die Pyramide.', false, PP)], hR1G,
       { nachweis: [FREI('G · h_Q = G · h_P : 3, also h_P = 3 · h_Q.')] }),
   ]);
-  const hR1M = H('M', 'V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 ℓ, 1 cm³ = 1 ml.', 'Kläre zuerst, welche Höhen gegeben sind.');
+  const hR1M = H('M', 'V = G · h_K : 3. Dreieck: G = a · h_g : 2. Ist nur h_s gegeben, rechne zuerst h_K mit dem Satz des Pythagoras. 1 dm³ = 1 l, 1 cm³ = 1 ml.', 'Kläre zuerst, welche Höhen gegeben sind.');
   S(R1, 'M', [
     () => { const a = wahl([4, 6, 8]), hg = r1((a * W3) / 2), h = wahl([6, 9, 12]);
       return zl(Z(`Eine dreieckige Pyramide hat als Grundfläche ein gleichseitiges Dreieck mit a = ${a} cm und h_g = ${n2t(hg)} cm.`, `Sie ist h_K = ${h} cm hoch.`, 'Berechne das Volumen.'), L1(q4((a * hg * h) / 6)),
@@ -272,7 +272,7 @@ export function pyramide9() {
         { einheit: 'cm³', bild: pyrBild(quadrat(a), hK, 'cm', { zeige: ['a', 'hs'], werte: { hs } }), nachweis: [PYR('V', { grund: 'quadrat', a, hs })] }); },
     () => { const a = wahl([6, 9, 12]), h = wahl([10, 15, 20]);
       return zl(Z(`Ein Parfümflakon ist eine quadratische Glaspyramide mit innen a = ${a} cm und h_K = ${h} cm.`, 'Wie viele Liter passen hinein?'), L1(q4((a * a * h) / 3000)), [[(a * a * h) / 3, LI], [L1(q4((a * a * h) / 1000)), DV]], hR1M,
-        { einheit: 'ℓ', nachweis: [PYR('V', { grund: 'quadrat', a, hK: h }, null, { mal: 0.001 })] }); },
+        { einheit: 'l', nachweis: [PYR('V', { grund: 'quadrat', a, hK: h }, null, { mal: 0.001 })] }); },
     () => { const liste = mische([['Eine Pyramide hat ein Drittel des Volumens eines Prismas mit gleicher Grundfläche und Höhe.', true], ['Für das Volumen braucht man die Seitenhöhe.', false, SV],
       ['Verdoppelt man die Körperhöhe, verdoppelt sich das Volumen.', true], ['Zwei Pyramiden mit gleicher Grundfläche haben immer gleiches Volumen.', false, SS]]);
       return aussagen(AUFTRAG_AUSSAGEN(liste), liste, hR1M, { nachweis: [FREI('V = G · h_K : 3.')] }); },
@@ -348,7 +348,7 @@ export function pyramide9() {
       [opt('Die Pyramide hat zwei Drittel des Prismavolumens.', true), opt('Die Pyramide hat das doppelte Volumen.', false, DV), opt('Beide haben dasselbe Volumen.', false, SS)], hR2G,
       { nachweis: [FREI('G · 2h : 3 = 2/3 · G · h.')] }),
   ]);
-  const hR2M = H('M', 'h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 ℓ ist 1 dm³ oder 1000 cm³.', 'Stelle die Formel zuerst um, dann rechne die Einheiten passend um.');
+  const hR2M = H('M', 'h_K = 3 · V : G, G = 3 · V : h_K. Quadrat: a = √G. 1 l ist 1 dm³ oder 1000 cm³.', 'Stelle die Formel zuerst um, dann rechne die Einheiten passend um.');
   S(R2, 'M', [
     () => { const h = zz(5, 15), V = zz(60, 400);
       return zt(Z(`Eine quadratische Pyramide ist h_K = ${h} cm hoch und hat V = ${V} cm³.`, 'Wie lang ist die Grundkante?', RUNDE), Math.sqrt((3 * V) / h), [[(3 * V) / h, PW], [Math.sqrt(V / h), DV]], hR2M,

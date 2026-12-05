@@ -38,7 +38,7 @@ export function volumen8() {
     () => { const P = PR(fRe(2, 6, 'dm'), zz(2, 6)), { a, b } = P.F.p, g = a * b, h = P.hK;
       return luecken(Z('Ein Wassertrog hat die Form von einem Prisma.', 'Ergänze die Zahlen.', `Grundfläche: ${a} dm · ${b} dm = {{g}} dm²`, `Volumen: {{g2}} dm² · ${h} dm = {{v}} dm³`), { g: lk(g, [[2 * (a + b), UF]]), g2: lk(g), v: lk(g * h, [[g + h, SV], [P.O / 10000, VO]]) }, hF, { bild: K(P), nachweis: [...vZeilen(P), BN('volumen', `${g * h} dm³`)] }); },
     () => { const h = zz(3, 6), fl = suche(() => [fRe(2, 4), fRe(3, 5), FORM.rdreieck(4, 3, 5)], (l) => new Set(l.map((F) => F.G)).size === 3), max = Math.max(...fl.map((F) => F.G));
-      return bildkarten(Z('Alle drei Prismen sind gleich hoch.', 'Jedes Kästchen in der Grundfläche ist 1 cm² groß.', 'Kreuze das Prisma mit dem größten Volumen an.'), fl.map((F) => [nurHoehe(PR(F, h), { karo: true }), F.G === max, F.G === max ? undefined : SV]),
+      return bildkarten(Z('Alle drei Prismen haben dieselbe Körperhöhe h_K, im Bild die Kante nach hinten.', 'Jedes Kästchen in der Grundfläche ist 1 cm² groß.', 'Kreuze das Prisma mit dem größten Volumen an.'), fl.map((F) => [nurHoehe(PR(F, h), { karo: true }), F.G === max, F.G === max ? undefined : SV]),
         H('F', 'Bei gleicher Körperhöhe entscheidet die Grundfläche.', 'Das Prisma mit den meisten Kästchen in der Grundfläche hat das größte Volumen.', 'Zähle bei jedem Prisma die Kästchen in der Grundfläche.'), { nachweis: [{ art: 'karten', was: 'volumen', regel: 'max' }] }); },
   ]);
   sechs(V1, 'G', [
