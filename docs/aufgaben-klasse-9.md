@@ -110,8 +110,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Was in der Klammer steht, rechnest du
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Klammer wird das Minus mitgenommen: (−3)² = 9. Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −9. *Beispiel:* (−2)² = (−2) · (−2) = 4. *Lösungsschritt:* Prüfe zuerst: Steht das Minus in der Klammer? Rechne dann die Potenz aus und setze das Vorzeichen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−7)². _(Bild: rechtecke)_ Lösung: **49**. Typische Fehler: −49 (potenz-vorzeichen), −14 (potenz-mal-exponent).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne −3². _(Bild: rechtecke)_ Lösung: **−9**. Typische Fehler: 9 (potenz-vorzeichen), −6 (potenz-mal-exponent).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−7)². _(Bild: rechtecke)_ Lösung: **49**. Typische Fehler: −49 (potenz-klammer-uebersehen), −14 (potenz-mal-exponent).
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne −3². _(Bild: rechtecke)_ Lösung: **−9**. Typische Fehler: 9 (potenz-minus-ohne-klammer), −6 (potenz-mal-exponent).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Berechne (−2)³. _(Bild: wurzelwuerfel)_ Lösung: **−8**. Typische Fehler: 8 (potenz-vorzeichen), −6 (potenz-mal-exponent).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
   - ☐ (3 · 3)² = 3 · 3²
@@ -128,7 +128,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Mit Klammer wird das Minus mitgenomme
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine negative Basis mit gerader Hochzahl gibt ein positives Ergebnis, mit ungerader Hochzahl ein negatives. Ohne Klammer gehört das Minus nicht zur Basis. *Lösungsschritt:* Bestimme zuerst das Vorzeichen. Rechne dann den Betrag der Potenz aus.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−0,3)². Lösung: **0,09**. Typische Fehler: −0,09 (potenz-vorzeichen), −0,6 (potenz-mal-exponent).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · Berechne (−0,3)². Lösung: **0,09**. Typische Fehler: −0,09 (potenz-klammer-uebersehen), −0,6 (potenz-mal-exponent).
 - `02` AFB II · _Probleme lösen_ · Vergleiche (−2)⁴, −2⁴, (−2)³, 2³. / Kreuze die größte Zahl an.
   - ☐ −2⁴
   - ☐ (−2)³
@@ -7567,7 +7567,10 @@ Je Fehlvorstellung: was die Lehrkraft liest, was der Schüler nach dem ersten Fe
 | `teilbar-regel-verwechselt` | Wendet eine Teilbarkeitsregel falsch an oder verwechselt die Regeln, zum Beispiel die letzte Ziffer bei 3 oder 9 statt der Quersumme. | Für 2, 5 und 10 schaust du auf die letzte Ziffer, für 3 und 9 auf die Quersumme. Rechne zur Probe. | Du nimmst jetzt für jeden Teiler die passende Regel. |
 | `kgv-produkt` | Nimmt als kleinstes gemeinsames Vielfaches das Produkt der beiden Zahlen. | Das Produkt ist ein gemeinsames Vielfaches, aber oft nicht das kleinste. Schreibe die Vielfachen der größeren Zahl auf. | Du suchst jetzt das kleinste gemeinsame Vielfache und nimmst nicht einfach das Produkt. |
 | `eins-ist-primzahl` | Hält 1 für eine Primzahl. | Eine Primzahl hat genau zwei Teiler. 1 hat nur einen Teiler. | Du weißt jetzt: 1 ist keine Primzahl. |
-| `potenz-vorzeichen` | Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht (−3² = 9), oder vergisst bei (−3)² das Vorzeichen der Basis. | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. Mit Klammer wird das Minus mitgenommen: (−3)² = 9. | Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus. |
+| `potenz-vorzeichen` | Bestimmt das Vorzeichen einer Potenz falsch, etwa bei einer negativen Basis mit ungerader Hochzahl oder beim Vergleich von −a² und (−a)². | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −9. Mit Klammer wird die negative Zahl potenziert: (−3)² = 9, (−3)³ = −27. Gerade Hochzahl: positiv, ungerade: negativ. | Du bestimmst das Vorzeichen einer Potenz jetzt sicher. |
+| `potenz-minus-ohne-klammer` | Bezieht die Hochzahl auf das Minus, obwohl keine Klammer steht: rechnet −3² = 9. | Ohne Klammer gehört die Hochzahl nur zur Zahl: −3² = −(3 · 3) = −9. | Du weißt jetzt: Ohne Klammer gehört die Hochzahl nicht zum Minus. |
+| `potenz-klammer-uebersehen` | Übersieht die Klammer um die negative Zahl und rechnet (−3)² = −9. | Mit Klammer wird die ganze negative Zahl potenziert: (−3)² = (−3) · (−3) = 9. | Du weißt jetzt: Mit Klammer wird die negative Zahl mitpotenziert. |
+| `exponent-vorzeichen` | Rechnet mit dem Vorzeichen eines Exponenten falsch, etwa 10⁻³ · 10⁻² = 10⁵ oder 10⁵ : 10³ = 10⁻². | Beim Malnehmen werden die Exponenten addiert, beim Teilen subtrahiert, jeweils mit ihrem Vorzeichen: 10⁻³ · 10⁻² = 10⁻⁵, 10⁵ : 10³ = 10². | Du rechnest jetzt mit den Vorzeichen der Exponenten richtig. |
 | `hochzahl-negativ-minus` | Hält eine Zehnerpotenz mit negativer Hochzahl für eine negative Zahl (10⁻³ = −1000). | Eine negative Hochzahl heißt: durch 10 teilen. 10⁻³ = 1 : 1000 = 0,001. Die Zahl bleibt positiv. | Du weißt jetzt: Eine negative Hochzahl bei 10 macht die Zahl klein und nicht negativ. |
 | `wissenschaftlich-vorzahl` | Schreibt in der wissenschaftlichen Schreibweise eine Vorzahl, die nicht zwischen 1 und 10 liegt (32 · 10⁴ statt 3,2 · 10⁵). | Vor der Zehnerpotenz steht genau eine Ziffer vor dem Komma, und sie ist nicht 0. Verschiebe das Komma und passe die Hochzahl an. | Du schreibst vor die Zehnerpotenz jetzt eine Zahl von 1 bis unter 10. |
 | `vorsatz-verwechselt` | Verwechselt die Vorsätze Kilo, Mega, Giga, Milli, Mikro und Nano oder ihre Zehnerpotenzen. | Kilo ist 10³, Mega 10⁶, Giga 10⁹. Milli ist 10⁻³, Mikro 10⁻⁶, Nano 10⁻⁹. | Du hältst Kilo, Mega, Milli und Mikro jetzt auseinander. |
