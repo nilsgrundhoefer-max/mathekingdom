@@ -13,8 +13,8 @@
 //   Die Wahrscheinlichkeiten ergeben zusammen höchstens 1, und jede Auszahlung und der Einsatz stehen in der Aufgabe.
 // Bei allen: als 'anzahl' (nur zählen), 'prozent', rund (Stellen), gegen (1 minus), luecke, nenner wie in Klasse 9.
 // Regeln der Fragerunde (2026-12-04): jede Aufgabe trägt `taschenrechner`; Taschenrechner und Runden nur auf M und E; auf F und G gekürzte
-// Brüche; „Erwartungswert“, „Einsatz“ und P(…) ab G; „gleichzeitig“, Kreisel und Ā ab M; „Gewinn“ im Kopf eines Gewinnplans nur auf E
-// (sonst „Auszahlung“); Geld nur in Schulkontexten; Heftaufgaben nur bei Z2, O1, W1 und P1 auf M und E.
+// Brüche; „Erwartungswert“, „Einsatz“ und P(…) ab G; „gleichzeitig“, Kreisel und Ā ab M; „Gewinn“ im Kopf eines Gewinnplans ab M
+// (wie in der Prüfung, ADR 0093; auf F und G „Auszahlung“); Geld nur in Schulkontexten; Heftaufgaben nur bei Z2, O1, W1 und P1 auf M und E.
 // tools/pruefe-pool.mjs ruft pruefeZufall10Aufgabe für jede Aufgabe mit einem Lernziel 10.6.… auf.
 
 import { rechneQ, zufall9Gleichungen, nachweisMaengel, formatMaengel, baumMaengel, zufall9Werkzeug } from './pruefe-zufall9.mjs';
@@ -211,7 +211,7 @@ function regelMaengel(a) {
   if (stufe <= 1 && /gleichzeitig/.test(sicht)) m.push('„gleichzeitig ziehen“ gibt es erst ab M');
   if (stufe <= 1 && (/Kreisel/.test(sicht) || a.bild?.art === 'kreisel')) m.push('den Kreisel gibt es erst ab M');
   if (stufe <= 1 && (a.nachweis ?? []).some((n) => n.art === 'rad')) m.push('mit Winkeln am Glücksrad wird erst ab M gerechnet');
-  if (a.daten && a.daten.kopf.includes('Gewinn') && stufe < 3) m.push('im Gewinnplan steht „Auszahlung“; „Gewinn“ wie in der Prüfung nur auf E');
+  if (a.daten && a.daten.kopf.includes('Gewinn') && stufe < 2) m.push('im Gewinnplan steht auf F und G „Auszahlung“; „Gewinn“ wie in der Prüfung ab M');
   const kurz = a.lernziel.split('-')[1];
   if (a.heftaufgabe && !(HEFT.includes(kurz) && stufe >= 2)) m.push(`Heftaufgaben gibt es bei ${kurz} nicht auf ${a.niveau}`);
   if (a.heftaufgabe && (!/^Im Heft:/.test(a.text) || !/Kontrollwert/.test(a.text) || a.format !== 'luecken')) m.push('eine Heftaufgabe beginnt mit „Im Heft:“ und hat einen Kontrollwert als Lücke');

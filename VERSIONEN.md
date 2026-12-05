@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.110 vom 04.12.2026
+
+### Schüler
+
+- In Klasse 10 Kapitel 1 bis 6 kommen die Aufgaben aus dem Wahlteil der Abschlussprüfung jetzt schon auf M, zum Beispiel die Pyramide im Kegel, das Rubbellos oder „Gib eine Parabel an, die …“.
+- Auf E wird es schwerer als in der Prüfung: ohne Zwischenfragen, rückwärts gerechnet oder mit genauen Werten ohne Taschenrechner.
+- Über jeder Aufgabe in Klasse 10 steht wie in der Prüfung „Mit Hilfsmitteln“ oder „Ohne Hilfsmittel“.
+- Im Gewinnplan heißt es ab M „Gewinn“ wie in der Prüfung.
+
+### Lehrkraft
+
+- Die Kapitel 1 bis 6 von Klasse 10 folgen jetzt der Regel „die ganze Prüfung ist M“ (ADR 0093). 58 Aufgaben sind geändert, vor allem die Prüfungsaufgaben am Kapitelende; F und G bleiben, ebenso die Heftaufgaben je Lernziel.
+- Kapitel 2 bleibt unverändert, weil Potenzen in der Prüfung nur in Teil A1 vorkommen.
+- Das Hilfsmittel-Band aus Kapitel 7 gilt in ganz Klasse 10; der Merkzettel bleibt in den Kapiteln 1 bis 6 überall sichtbar.
+- Kapitel 7 zeigt auf die neuen Plätze der Aufgaben und zieht dadurch an vielen Stellen neue Zahlen.
+
 ## 0.109 vom 04.12.2026
 
 ### Schüler

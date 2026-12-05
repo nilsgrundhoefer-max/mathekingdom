@@ -6,7 +6,7 @@
 //   F liest am fertigen Baum oder an der Tabelle ab, G rechnet zweistufig geführt, M rechnet frei bis dreistufig, E rechnet rückwärts,
 //   sucht Fehler und begründet.
 // - Erwartungswert: auf F „im Durchschnitt pro Spiel“ mit Punkten und ohne Einsatz; das Wort und der Einsatz ab G. Er steht immer aus
-//   Sicht des Spielers da, der Einsatz ist schon abgezogen. Im Gewinnplan steht „Auszahlung“; „Gewinn“ wie in der Prüfung nur auf E.
+//   Sicht des Spielers da, der Einsatz ist schon abgezogen. Im Gewinnplan steht „Auszahlung“; „Gewinn“ wie in der Prüfung ab M (ADR 0093).
 //   Die Sicht des Veranstalters ab M als eigene Frage. Geld auf Cent, negative Zahlen mit Minus. Euro nur in Schulkontexten.
 // - Faires Spiel: ohne Einsatz gleiche Wahrscheinlichkeit für alle, mit Einsatz Erwartungswert 0 (ab G).
 // - „Ohne Zurücklegen“ ab F, „gleichzeitig ziehen“ ab M. Der Kreisel ist ein eigenes Zufallsgerät ab M. Mit Winkeln am Glücksrad wird ab M

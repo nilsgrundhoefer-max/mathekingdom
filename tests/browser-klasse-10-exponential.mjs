@@ -62,6 +62,8 @@ for (const auf of aufgaben) {
   if (mitBild) { assert.ok(await seite.locator('section.aufgabe form.antwort svg').count() >= mitBild, `${auf.id}: Bild in einer Antwort fehlt`); karten++; }
   assert.equal(await seite.locator('section.aufgabe .rechnerband').count(), 1, `${auf.id}: Band Taschenrechner`);
   assert.equal(await seite.locator('section.aufgabe .rechnerband.ohne').count(), auf.taschenrechner ? 0 : 1, `${auf.id}: Band „Ohne Taschenrechner“`);
+  // ADR 0093: In Klasse 10 heißen die Bänder wie in der Prüfung „Mit Hilfsmitteln“ und „Ohne Hilfsmittel“.
+  assert.match(await seite.locator('section.aufgabe .rechnerband').innerText(), auf.taschenrechner ? /^Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt/ : /^Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung/, `${auf.id}: Text des Bands`);
   if (auf.taschenrechner) rechner++;
   if (auf.heftaufgabe) { assert.ok(await seite.locator('section.aufgabe .heftband').count() >= 1, `${auf.id}: Heftband fehlt`); heft++; }
   assert.doesNotMatch(await seite.locator('section.aufgabe').innerText(), /\{\{|\}\}/, `${auf.id}: Platzhalter im Text`);

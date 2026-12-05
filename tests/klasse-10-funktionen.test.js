@@ -68,7 +68,7 @@ test('Stufen: F mit Bild, Taschenrechner ab M, Wörter nach Stufe, nie f(x) und 
     assert.doesNotMatch(t, /\bf\(x\)|\bGraph/, a.id);
     assert.doesNotMatch(a.text, /\?/, a.id);
   }
-  assert.ok(rechner >= 10, `nur ${rechner} Aufgaben mit Taschenrechner`);
+  assert.ok(rechner >= 8, `nur ${rechner} Aufgaben mit Taschenrechner`);
 });
 
 function richtigeEingabe(a) {
@@ -100,11 +100,11 @@ test('Jede Aufgabe: Die Lösung gilt als richtig, jeder typische Fehler einer Za
   assert.ok(geprueft >= 320, `nur ${geprueft} Aufgaben geprüft`);
 });
 
-test('Offene Aufgaben (nur E): Jeder Scheitel, der alle Bedingungen erfüllt, ist richtig', () => {
+test('Offene Aufgaben (ab M, ADR 0093): Jeder Scheitel, der alle Bedingungen erfüllt, ist richtig', () => {
   const offen = kap5.filter((a) => a.offen);
   assert.ok(offen.length >= 2, `nur ${offen.length} offene Aufgaben`);
   for (const a of offen) {
-    assert.equal(a.niveau, 'E', a.id);
+    assert.ok(['M', 'E'].includes(a.niveau), a.id);
     assert.match(a.text, /^Gib /, a.id);
     const { d, e } = a.luecken;
     assert.deepEqual(L.pruefeAntwort(a, { d: String(d.loesung), e: String(e.loesung) }), RICHTIG, a.id);
@@ -178,7 +178,7 @@ test('Der Prüfer erkennt verfälschte Aufgaben', () => {
   // Offene Aufgabe: Das Beispiel verletzt eine Bedingung.
   { const a = finde((x) => x.offen, 'offen'); a.luecken.d.loesung = 0; a.luecken.e.loesung = 0; assert.match(maengel(a), /offen:/); }
   // Offene Aufgabe auf M.
-  { const a = finde((x) => x.offen, 'offen M'); a.niveau = 'M'; assert.match(maengel(a), /nur auf E/); }
+  { const a = finde((x) => x.offen, 'offen G'); a.niveau = 'G'; assert.match(maengel(a), /ab M/); }
   // Regeln der Fragerunde.
   { const a = finde((x) => x.taschenrechner && x.niveau === 'M', 'TR'); a.niveau = 'G'; assert.match(maengel(a), /Taschenrechner/); }
   { const a = finde((x) => typeof x.taschenrechner === 'boolean', 'TR fehlt'); delete a.taschenrechner; assert.match(maengel(a), /taschenrechner/); }

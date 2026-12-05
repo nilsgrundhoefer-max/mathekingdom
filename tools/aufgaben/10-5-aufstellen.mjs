@@ -103,23 +103,29 @@ export function aufstellen10() {
       { m: LK(m, [[-m, VZ], [r6(1 / m), XY]]), b: LK(Math.abs(q), [[Math.abs(f.e), SV]]) }, H(n, 'Bestimme den Scheitel mit der quadratischen Ergänzung und den Punkt (0|q). Berechne dann die Steigung.'),
       { nachweis: [GL(g, zeile), SCHEITEL(f), WERT(f, 0, q, null)] });
   };
-  // Offen (E): eine nach oben geöffnete Normalparabel mit Bedingungen.
+  // Offen (ab M, ADR 0093: Wahlteil B der Prüfung): eine nach oben geöffnete Normalparabel mit Bedingungen.
   const offenB1 = (n) => () => {
     const art = wahl(['band', 'gerade']);
     if (art === 'band') {
       const h = wahl([2, 3, 4]), e = -zz(1, h - 1), d = zz(-3, 3);
       return offenAufgabe(n, `Gib den Scheitelpunkt einer nach oben geöffneten Normalparabel an, die die x-Achse zweimal schneidet und die Gerade y = ${MINUS}${h} nicht schneidet.`, 1,
-        [{ k: [0, 0, 0], anzahl: 2 }, { k: [0, 0, -h], anzahl: 0 }], [d, e], H(n, `Der Scheitel muss unter der x-Achse und über der Geraden y = ${MINUS}${h} liegen.`), 'diskriminante-anzahl');
+        [{ k: [0, 0, 0], anzahl: 2 }, { k: [0, 0, -h], anzahl: 0 }], [d, e], H(n, `Der Scheitel muss unter der x-Achse und über der Geraden y = ${MINUS}${h} liegen.`, null, 'Wähle den y-Wert des Scheitels passend. Der x-Wert ist dann frei.'), 'diskriminante-anzahl');
     }
     const d = wahl([-3, -2]), e = -1;
     return offenAufgabe(n, 'Gib den Scheitelpunkt einer nach oben geöffneten Normalparabel an, die die x-Achse zweimal schneidet und die Gerade y = x nicht schneidet.', 1,
+      [{ k: [0, 0, 0], anzahl: 2 }, { k: [0, 1, 0], anzahl: 0 }], [d, e], H(n, 'Setze die Parabel mit y = x gleich. Die Diskriminante muss negativ sein. Der Scheitel liegt unter der x-Achse.', null, 'Probiere einen Scheitel links unter dem Nullpunkt, zum Beispiel mit e = −1. Prüfe dann mit der Diskriminante, dass y = x nicht geschnitten wird.'), 'diskriminante-anzahl');
+  };
+  // Offen (E, schwerer als die Prüfung): keine Normalparabel, a ist vorgegeben.
+  const offenB1E = (n) => () => {
+    const a = wahl([2, 0.5]), d = a === 2 ? wahl([-3, -2]) : -4, e = -1;
+    return offenAufgabe(n, `Gib den Scheitelpunkt einer Parabel mit der Gleichung y = ${n2t(a)}(x − d)² + e an, die die x-Achse zweimal schneidet und die Gerade y = x nicht schneidet.`, a,
       [{ k: [0, 0, 0], anzahl: 2 }, { k: [0, 1, 0], anzahl: 0 }], [d, e], H(n, 'Setze die Parabel mit y = x gleich. Die Diskriminante muss negativ sein. Der Scheitel liegt unter der x-Achse.'), 'diskriminante-anzahl');
   };
 
   S(B1, 'F', [mGlAusBild('F', F9.zSg('F')), geradeZwei('F'), cAusPunkt('F'), qAblesen('F'), geradeZwei('F'), cAusPunkt('F')]);
   S(B1, 'G', [F9.qBestimmen('G'), geradeZwei('G'), pqGefuehrt('G'), K.aBestimmen('G', false), pqGefuehrt('G'), mGlAusBild('G', F9.zSg('G'))]);
-  S(B1, 'M', [F9.zweiPunkteNF('M'), bcZwei('M'), K.aUndC('M'), heftB1('M'), geradeZwei('M'), urteilEinsetzen('M')]);
-  S(B1, 'E', [F9.aAusScheitelPunkt('E'), bcZwei('E'), offenB1('E'), heftB1('E'), geradeScheitelY('E'), K.zweiPunkte('E')]);
+  S(B1, 'M', [F9.zweiPunkteNF('M'), bcZwei('M'), K.aUndC('M'), heftB1('M'), offenB1('M'), urteilEinsetzen('M')]);
+  S(B1, 'E', [F9.aAusScheitelPunkt('E'), bcZwei('E'), offenB1E('E'), heftB1('E'), geradeScheitelY('E'), K.zweiPunkte('E')]);
 
   // ================= B2: Symmetrie =================
   // Scheitel in der Mitte zwischen den Nullstellen (F: Bild).
@@ -182,10 +188,14 @@ export function aufstellen10() {
       { s: LK(s, [[d + (d - r) / 2, MN], [-r, VZ]]), q: LK(q, [[-q, VZ]]) }, H(n, 'Die zweite Nullstelle liegt genauso weit von der Symmetrieachse entfernt wie die erste.'),
       { nachweis: [NULLST(f, [r, s]), WERT(f, s, 0, { luecke: 's' }, 'x'), PQ(f, 'q', 'q')] });
   };
-  // Offen (E): nach unten geöffnete Normalparabel.
+  // Offen: nach unten geöffnete Parabel. M (ADR 0093, Wahlteil B): Normalparabel, die eine waagrechte Gerade nicht schneidet.
+  // E: berührt die Gerade („berührt“ nur auf E), mit vorgegebenem a ≠ −1.
   const offenB2 = (n) => () => {
     const h = wahl([2, 3, 4]), d = zz(-3, 3);
-    return offenAufgabe(n, `Gib den Scheitelpunkt einer nach unten geöffneten Normalparabel an, die die Gerade y = ${h} berührt und die x-Achse zweimal schneidet.`, -1,
+    if (n !== 'E') return offenAufgabe(n, `Gib den Scheitelpunkt einer nach unten geöffneten Normalparabel an, die die Gerade y = ${h} nicht schneidet und die x-Achse zweimal schneidet.`, -1,
+      [{ k: [0, 0, h], anzahl: 0 }, { k: [0, 0, 0], anzahl: 2 }], [d, 1], H(n, `Der Scheitel ist der höchste Punkt der Parabel. Er muss über der x-Achse und unter der Geraden y = ${h} liegen.`, null, `Wähle für den Scheitel einen y-Wert zwischen 0 und ${h}. Der x-Wert ist frei.`), 'diskriminante-anzahl');
+    const a = wahl([-2, -0.5]);
+    return offenAufgabe(n, `Gib den Scheitelpunkt einer Parabel mit der Gleichung y = ${n2t(a)}(x − d)² + e an, die die Gerade y = ${h} berührt und die x-Achse zweimal schneidet.`, a,
       [{ k: [0, 0, h], anzahl: 1 }, { k: [0, 0, 0], anzahl: 2 }], [d, h], H(n, `Eine nach unten geöffnete Parabel berührt y = ${h} genau in ihrem Scheitel.`), 'diskriminante-anzahl');
   };
   const aussagenB2 = (n) => () => {
@@ -202,6 +212,6 @@ export function aufstellen10() {
 
   S(B2, 'F', [mitteNS('F'), spiegel('F'), mScheitel('F', F9.zSg('F'), { ausBild: true }), tabelleSym('F'), mitteNS('F'), spiegel('F')]);
   S(B2, 'G', [mitteNS('G'), spiegel('G'), tabelleSym('G'), F9.achse('G'), mitteNS('G'), spiegel('G')]);
-  S(B2, 'M', [N.ausNullstellen('M', 'normal'), aAusNS('M'), F9.symmetrieNF('M'), F9.symmetriePunkte('M'), bcNull('M'), urteilMitte('M')]);
+  S(B2, 'M', [N.ausNullstellen('M', 'normal'), aAusNS('M'), offenB2('M'), F9.symmetriePunkte('M'), bcNull('M'), urteilMitte('M')]);
   S(B2, 'E', [F9.ausZweiPunkten('E'), offenB2('E'), urteilMitte('E'), zweiteNS('E'), N.ausNullstellen('E', 'faktor'), aussagenB2('E')]);
 }

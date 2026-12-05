@@ -1,6 +1,7 @@
 // Aufgaben zu 10.1.7 „Prüfungsaufgaben Trigonometrie“ (P1) nach ADR 0086, nach dem Vorbild der Abschlussprüfung (Haupttermin 2023).
-// F und G: kurze Sachaufgaben mit Bild in einem oder zwei Schritten (wie Teil A1). M und E: mehrteilige Aufgaben mit Lücken,
-// die rechtwinklige Teildreiecke verbinden (wie Teil A2 und B). Auf M und E je eine Heftaufgabe mit Kontrollwerten.
+// F und G: kurze Sachaufgaben mit Bild in einem oder zwei Schritten (wie Teil A1). M: die ganze Prüfung (ADR 0093): mehrteilige Aufgaben
+// mit Lücken, die rechtwinklige Teildreiecke verbinden (wie Teil A2 und B, auch das regelmäßige Sechseck und die Seilbahn). E: schwerer als
+// die Prüfung: Turm aus zwei Standpunkten, Fehlersuche, Begründen, Formeln ohne gerundete Werte. Auf M und E je eine Heftaufgabe.
 
 import { S, H, Z, wahl, kind, luecken, opt, n2t, aw, figur, RECHT, rd,
   sinG, cosG, tanG, atanG, runde,
@@ -87,17 +88,18 @@ export function pruefung10() {
         { h: lr(h, [[d * cosG(al), KV]]), c: lr(c, [[a - x1, SS], [a - 2 * x1, null]]), A: lr(A, [[a * h, SF], [(a + c) * h, HV]]) }, hP1M,
         { bild: figur({ punkte: { A: [0, 0], B: [a, 0], C: [a - x2, h], D: [x1, h] }, linien: [['A', 'B'], ['B', 'C'], ['C', 'D'], ['D', 'A']], masse: [[`A`, 'B', `${a} m`, {}], ['A', 'D', `${d} m`, {}]], winkel: [WI('A', 'B', 'D', al), WI('B', 'C', 'A', be)] }),
           nachweis: [RU(`${d} · sin ${g(al)}`, 'h'), RU(`${a} − ${d} · cos ${g(al)} − ${d} · sin ${g(al)} : tan ${g(be)}`, 'c'), MASS('C', 'D', 'c')] }), ['h', 'c', 'A']); },
-    () => { const h = wahl([18, 24, 30, 36]), al = wahl(GRAD_M.filter((x) => x < 45)), s = h / tanG(al);
-      return zr(Z(`Ein Hochhaus ist ${h} m hoch.`, `Die Sonne steht ${g(al)} über dem Horizont.`, 'Berechne die Länge des Schattens.', RUNDE), s, [[h * tanG(al), FU], [h / sinG(al), KV]], hP1M,
-        { einheit: 'm', bild: sach(s, h, { ank: 's', geg: h, wp: al, e: 'm' }), nachweis: [RU(`${h} : tan ${g(al)}`), MASS('A', 'C')] }); },
     () => { const b = wahl([7, 8, 9]), c = wahl([10, 11, 12]), al = wahl(GRAD_M.filter((x) => x > 35)), A = 0.5 * b * c * sinG(al), h = b * sinG(al);
       return TOL(luecken(Z(`Ein dreieckiges Beet hat zwei Seiten von ${b} m und ${c} m.`, `Sie schließen den Winkel ${g(al)} ein.`, `Berechne die Höhe auf die ${c} m lange Seite und den Flächeninhalt.`, ENDE, 'h ≈ {{h}} m', 'A ≈ {{A}} m²'),
         { h: lr(h, [[b * cosG(al), KV]]), A: lr(A, [[b * c / 2, HS], [b * c * sinG(al), HV]]) }, hP1M,
         { nachweis: [RU(`${b} · sin ${g(al)}`, 'h'), RU(`0,5 · ${b} · ${c} · sin ${g(al)}`, 'A')] }), ['h', 'A']); },
-    () => { const kk = kind(), ab = wahl([7, 8, 9]), al = wahl([38, 42, 48]), be = wahl([26, 32]), ac = ab / cosG(al), cd = ac * tanG(be), falsch = runde(ac, 0) * tanG(be);
-      if (Math.abs(runde(cd, 1) - runde(falsch, 1)) < 0.3) return null;
-      return TR(ur(Z(`In einer Figur aus zwei rechtwinkligen Dreiecken gilt ${st('AC')} = ${ab} : cos ${g(al)} und ${st('CD')} = ${st('AC')} · tan ${g(be)}.`, `${kk} rundet ${st('AC')} auf ${runde(ac, 0)} cm und erhält ${st('CD')} ≈ ${n2t(runde(falsch, 1))} cm.`, 'Beurteile.'), runde(falsch, 1), runde(cd, 1), ZR,
-        [[ac * sinG(be), KV]], hP1M, { term: `${ab} : cos ${g(al)} · tan ${g(be)}`, einheit: 'cm' })); },
+    () => { const r = wahl([4, 5, 6, 8]), s = 2 * r * sinG(30), A = 6 * 0.5 * r * r * sinG(60);
+      return TOL(luecken(Z(`Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius ${r} m.`, 'Berechne den Flächeninhalt und den Umfang des Beets.', ENDE, 'A ≈ {{A}} m²', 'u ≈ {{u}} m'),
+        { A: lr(A, [[6 * r * r, HS], [6 * r * r * sinG(60), HV]]), u: lr(6 * s, [[6 * r * 2, HV]]) }, hP1M,
+        { nachweis: [RU(`6 · 0,5 · ${r} · ${r} · sin 60°`, 'A'), RU(`6 · 2 · ${r} · sin 30°`, 'u')] }), ['A', 'u']); },
+    () => { const d = wahl([800, 1000, 1200, 1500]), hu = wahl([300, 350, 400, 450]), al = atanG(hu / d), s = Math.hypot(d, hu), p = hu / d * 100;
+      return TOL(luecken(Z(`Eine Seilbahn überwindet ${hu} m Höhenunterschied auf ${d} m waagrechter Entfernung.`, 'Berechne den Steigungswinkel, die Länge des Seils und die Steigung in Prozent.', ENDE, 'α ≈ {{al}}°', 's ≈ {{s}} m', 'Steigung ≈ {{p}} %'),
+        { al: lr(al, [[atanG(d / hu), BU]]), s: lr(s, [[d + hu, null]]), p: lr(p, [[al, SF], [hu / s * 100, HF]]) }, hP1M,
+        { bild: sach(d, hu, { ank: d, geg: hu, hyp: 's', wp: 'α', e: 'm' }), nachweis: [RU(`tan⁻¹(${hu} : ${d})`, 'al'), RU(`√(${d}² + ${hu}²)`, 's'), RU(`${hu} : ${d} · 100`, 'p'), WMASS('A', 'B', 'C', 'al')] }), ['al', 's', 'p']); },
   ]);
 
   const hP1E = H('E', 'Plane den Lösungsweg: Skizze, rechtwinklige Teildreiecke, Gleichungen mit Buchstaben, dann Zahlen. Bei zwei Unbekannten verbinde zwei Dreiecke über eine gemeinsame Seite. Runde erst am Ende.');
@@ -109,21 +111,20 @@ export function pruefung10() {
       return TOL(luecken(Z(`Im Heft: Ein Grundstück ABD hat die Seiten ${st('AB')} = ${b} m und ${st('AD')} = ${c} m.`, `Der Winkel bei A ist α = ${g(al)}.`, `Skizziere das Dreieck mit der Höhe von D auf ${st('AB')}.`, `Berechne die Höhe, den Flächeninhalt und die Länge von ${st('BD')}.`, ENDE, `Kontrollwerte: h ≈ {{h}} m, A ≈ {{A}} m², ${st('BD')} ≈ {{bd}} m`),
         { h: lr(h, [[c * cosG(al), KV]]), A: lr(A, [[b * c / 2, HS]]), bd: lr(bd, [[Math.hypot(b, c), null], [b - c, null]]) }, hP1E,
         { nachweis: [RU(`${c} · sin ${g(al)}`, 'h'), RU(`0,5 · ${b} · ${c} · sin ${g(al)}`, 'A'), RU(`√((${b} − ${c} · cos ${g(al)})² + (${c} · sin ${g(al)})²)`, 'bd')] }), ['h', 'A', 'bd']); },
-    () => { const d = wahl([800, 1000, 1200, 1500]), hu = wahl([300, 350, 400, 450]), al = atanG(hu / d), s = Math.hypot(d, hu), p = hu / d * 100;
-      return TOL(luecken(Z(`Eine Seilbahn überwindet ${hu} m Höhenunterschied auf ${d} m waagrechter Entfernung.`, 'Berechne den Steigungswinkel, die Länge des Seils und die Steigung in Prozent.', ENDE, 'α ≈ {{al}}°', 's ≈ {{s}} m', 'Steigung ≈ {{p}} %'),
-        { al: lr(al, [[atanG(d / hu), BU]]), s: lr(s, [[d + hu, null]]), p: lr(p, [[al, SF], [hu / s * 100, HF]]) }, hP1E,
-        { bild: sach(d, hu, { ank: d, geg: hu, hyp: 's', wp: 'α', e: 'm' }), nachweis: [RU(`tan⁻¹(${hu} : ${d})`, 'al'), RU(`√(${d}² + ${hu}²)`, 's'), RU(`${hu} : ${d} · 100`, 'p'), WMASS('A', 'B', 'C', 'al')] }), ['al', 's', 'p']); },
     () => OHNE(aw(Z('Begründe für einen spitzen Winkel α im rechtwinkligen Dreieck: tan α = sin α : cos α.'),
       [opt('sin α : cos α = (Gegenkathete : Hypotenuse) : (Ankathete : Hypotenuse). Die Hypotenuse kürzt sich, es bleibt Gegenkathete : Ankathete, also tan α.', true),
         opt('Weil sin α und cos α zusammen 1 ergeben.', false, null), opt('Das gilt nur für α = 45°.', false, null), opt('Man multipliziert: sin α · cos α = (Gegenkathete · Ankathete) : Hypotenuse². Das ist dasselbe wie tan α, nur anders geschrieben.', false, BU)], hP1E,
       { nachweis: [FREI('Hypotenuse kürzt sich')] })),
-    () => { const r = wahl([4, 5, 6, 8]), s = 2 * r * sinG(30), A = 6 * 0.5 * r * r * sinG(60);
-      return TOL(luecken(Z(`Ein Beet hat die Form eines regelmäßigen Sechsecks mit dem Umkreisradius ${r} m.`, 'Berechne den Flächeninhalt und den Umfang des Beets.', ENDE, 'A ≈ {{A}} m²', 'u ≈ {{u}} m'),
-        { A: lr(A, [[6 * r * r, HS], [6 * r * r * sinG(60), HV]]), u: lr(6 * s, [[6 * r * 2, HV]]) }, hP1E,
-        { nachweis: [RU(`6 · 0,5 · ${r} · ${r} · sin 60°`, 'A'), RU(`6 · 2 · ${r} · sin 30°`, 'u')] }), ['A', 'u']); },
     () => { const kk = kind(), p = wahl([20, 50, 80]), falsch = p * 0.9, richtig = atanG(p / 100);
       return TR(ur(Z(`${kk} behauptet: Eine Steigung von ${p} % bedeutet einen Steigungswinkel von ${g(falsch)}.`, 'Beurteile.'), falsch, runde(richtig, 1), SF,
         [[90 - richtig, KV]], hP1E, { term: `tan⁻¹(${p} : 100)`, einheit: '°' })); },
+    () => { const kk = kind(), ab = wahl([7, 8, 9]), al = wahl([38, 42, 48]), be = wahl([26, 32]), ac = ab / cosG(al), cd = ac * tanG(be), falsch = runde(ac, 0) * tanG(be);
+      if (Math.abs(runde(cd, 1) - runde(falsch, 1)) < 0.3) return null;
+      return TR(ur(Z(`In einer Figur aus zwei rechtwinkligen Dreiecken gilt ${st('AC')} = ${ab} : cos ${g(al)} und ${st('CD')} = ${st('AC')} · tan ${g(be)}.`, `${kk} rundet ${st('AC')} auf ${runde(ac, 0)} cm und erhält ${st('CD')} ≈ ${n2t(runde(falsch, 1))} cm.`, 'Beurteile.'), runde(falsch, 1), runde(cd, 1), ZR,
+        [[ac * sinG(be), KV]], hP1E, { term: `${ab} : cos ${g(al)} · tan ${g(be)}`, einheit: 'cm' })); },
+    () => OHNE(aw(Z('Ein regelmäßiges Sechseck hat die Seitenlänge e.', 'Bestimme seinen Flächeninhalt ohne gerundete Werte.'),
+      [opt('A = 3⁄2 · √3 · e²', true), opt('A = 3 · √3 · e²', false, HV), opt('A = 3⁄4 · √3 · e²', false, null), opt('A = 6 · e²', false, null)], hP1E,
+      { nachweis: [FREI('Das Sechseck besteht aus sechs gleichseitigen Dreiecken mit der Seite e und der Höhe e · sin 60° = √3⁄2 · e. A = 6 · 1⁄2 · e · √3⁄2 · e = 3⁄2 · √3 · e².')] })),
   ]);
 }
 void GRAD_F; void HF; void SS; void SF;

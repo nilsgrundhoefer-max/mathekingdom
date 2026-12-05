@@ -58,6 +58,8 @@ for (const auf of aufgaben) {
   if (auf.bild) { assert.ok(await seite.locator('section.aufgabe [role="img"], section.aufgabe table, section.aufgabe svg').count() >= 1, `${auf.id}: Bild fehlt`); bilder++; }
   assert.equal(await seite.locator('section.aufgabe .rechnerband').count(), 1, `${auf.id}: Band Taschenrechner`);
   assert.equal(await seite.locator('section.aufgabe .rechnerband.ohne').count(), auf.taschenrechner ? 0 : 1, `${auf.id}: Band „Ohne Taschenrechner“`);
+  // ADR 0093: In Klasse 10 heißen die Bänder wie in der Prüfung „Mit Hilfsmitteln“ und „Ohne Hilfsmittel“.
+  assert.match(await seite.locator('section.aufgabe .rechnerband').innerText(), auf.taschenrechner ? /^Mit Hilfsmitteln: Taschenrechner und Formelsammlung erlaubt/ : /^Ohne Hilfsmittel: kein Taschenrechner, keine Formelsammlung/, `${auf.id}: Text des Bands`);
   if (auf.taschenrechner) rechner++;
   if (auf.heftaufgabe) { assert.ok(await seite.locator('section.aufgabe .heftband').count() >= 1, `${auf.id}: Heftband fehlt`); heft++; }
   // Ein Bruch als Exponent im Auftrag steht hochgestellt mit Bruchstrich, nicht als „¹⁄²“ in einer Zeile.
