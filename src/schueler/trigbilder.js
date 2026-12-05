@@ -47,10 +47,16 @@ export function einheitskreis(b) {
     if (b.bogen !== false && i === 0 && p.winkel > 0) {
       const r = 26, gross = p.winkel > 180 ? 1 : 0, ex = mx + r * Math.cos(rad(p.winkel)), ey = my - r * Math.sin(rad(p.winkel));
       teile.push(s('path', { d: `M${mx + r} ${my} A${r} ${r} 0 ${gross} 0 ${Z(ex)} ${Z(ey)}`, fill: 'none', stroke: ROT, 'stroke-width': 2 }));
-      if (p.zeige) { const wm = rad(p.winkel / 2), rt = p.zeige.length > 2 ? 52 : 40; teile.push(text(mx + rt * Math.cos(wm), my - rt * Math.sin(wm) + 5, p.zeige, { farbe: ROT, fett: true, groesse: 15 })); }
+      // Version 0.113 (ADR 0097, Audit 8–10 S011): Liegt die Mitte des Bogens nahe an einer Achse, steht die Winkelangabe in der Mitte eines
+      // Viertels im Bogen. Sonst lag „215°“ auf der Achse und über der Achsenzahl „0,5“.
+      if (p.zeige) { const mitte = p.winkel / 2, nahe = Math.abs(mitte - 90 * Math.round(mitte / 90)) < 20, viertel = [45, 135, 225, 315].filter((v) => v < p.winkel - 10);
+        const wm = rad(nahe && viertel.length ? viertel.reduce((x, y) => (Math.abs(y - mitte) < Math.abs(x - mitte) ? y : x)) : mitte), rt = p.zeige.length > 2 ? 52 : 40; teile.push(text(mx + rt * Math.cos(wm), my - rt * Math.sin(wm) + 5, p.zeige, { farbe: ROT, fett: true, groesse: 15 })); }
     }
     teile.push(s('circle', { cx: Z(px), cy: Z(py), r: 4.5, fill: farbe }));
-    const nx = px + 16 * Math.cos(rad(p.winkel)), ny = py - 16 * Math.sin(rad(p.winkel)) + 5;
+    // Version 0.113 (ADR 0097, Audit 8–10 S011): Auf der x-Achse rückt der Name schräg nach oben, weg von den Achsenzahlen „1“ und „−1“.
+    const w = ((p.winkel % 360) + 360) % 360, nah = (g) => Math.abs(w - g) < 8 || Math.abs(w - g - 360) < 8;
+    const richtung = rad(w + (nah(0) ? 30 : nah(180) ? -30 : 0));
+    const nx = px + 16 * Math.cos(richtung), ny = py - 16 * Math.sin(richtung) + 5;
     teile.push(text(nx, ny, p.n, { fett: true, farbe, groesse: 16 }));
   });
   const lesen = punkte.map((p) => (p.frage ? `gesuchter Punkt ${p.n}` : `Punkt ${p.n}${p.zeige && p.zeige !== 'α' ? ` bei ${p.zeige}` : ''}`)).join(', ');
@@ -80,7 +86,8 @@ export function sinuskurve(b) {
     const v = Math.sin(rad(p.x)), px = X(p.x), py = Y(v), farbe = p.frage ? ROT : NACHT;
     teile.push(s('line', { x1: Z(px), y1: Y(0), x2: Z(px), y2: Z(py), stroke: farbe, 'stroke-width': 1.4, 'stroke-dasharray': '4 4' }));
     teile.push(s('circle', { cx: Z(px), cy: Z(py), r: 4.5, fill: farbe }));
-    if (p.n) teile.push(text(px + (p.x >= bis - 10 ? -12 : 12), py + (v >= 0 ? -8 : 20), p.n, { fett: true, farbe, groesse: 15 }));
+    // Version 0.113 (ADR 0097, Audit 8–10 S011): Am Tiefpunkt steht der Name rechts über dem Punkt, nicht unten bei den Winkelzahlen.
+    if (p.n) teile.push(v < -0.75 ? text(px + 9, py - 11, p.n, { fett: true, farbe, groesse: 15, anker: 'start' }) : text(px + (p.x >= bis - 10 ? -12 : 12), py + (v >= 0 ? -8 : 20), p.n, { fett: true, farbe, groesse: 15 }));
   }
   const lesen = [...(b.punkte ?? []).map((p) => `${p.n ? `Punkt ${p.n}` : 'Punkt'} bei ${p.x}°`), ...(b.gerade != null ? [`waagrechte Linie bei ${komma(b.gerade)}`] : [])];
   return rahmen(Math.ceil(B), H, `Graph der Sinusfunktion von 0° bis ${bis}°${lesen.length ? `, ${lesen.join(', ')}` : ''}`, teile, 'sinusbild');

@@ -19,7 +19,8 @@ const tiefText = (t) => [...t].map((c) => TIEF[c] ?? c).join('');
 // „^“ leitet einen Exponenten ein: „x^-3“ wird zu „x⁻³“, „x^(1/2)“ zu „x¹⁄²“. Eine Ziffer direkt hinter einer Hochzahl gehört
 // noch zum Exponenten („x^1“, dann „2“, ist x¹²). Ein Bruch als Exponent steht beim Tippen in Klammern.
 const hochstellen = (t) => t
-  .replace(/\^\(([-−+]?[0-9nmkx]+(?:[\/⁄][0-9]+)?)\)/g, (_, e) => hochText(e))
+  // Version 0.113 (ADR 0097, Audit 8–10 S006): Die Bildschirmtasten haben „:“; im Exponenten gilt es als Bruchstrich, x^(1:2) ist x¹⁄².
+  .replace(/\^\(([-−+]?[0-9nmkx]+(?:[\/⁄:][0-9]+)?)\)/g, (_, e) => hochText(e.replace(':', '/')))
   .replace(/\^([-−]?\d+)/g, (_, e) => hochText(e))
   .replace(new RegExp(`(?<=[${SUP}])\\d+`, 'g'), (z) => hochText(z));
 const abbilden = (text) => String(text ?? '').replace(/[-‐‑–—]/g, '−').replace(/[*×⋅•]/g, '·').replace(/÷/g, ':').replace(/\./g, ',').replace(/[A-ZÄÖÜ]/g, (c) => c.toLowerCase());
@@ -27,7 +28,7 @@ const abbilden = (text) => String(text ?? '').replace(/[-‐‑–—]/g, '−')
 export function saeuberePotenz(text) {
   let t = hochstellen(abbilden(text));
   const offen = t.match(/\^(?:[-−]|\([^()]*)?$/);
-  const kopf = offen ? t.slice(0, offen.index) : t, ende = offen ? offen[0].replace(/[^\^()\-−+0-9nmkx\/]/g, '') : '';
+  const kopf = offen ? t.slice(0, offen.index) : t, ende = offen ? offen[0].replace(/[^\^()\-−+0-9nmkx\/:]/g, '') : '';
   const sauber = kopf.replace(/(?<=(?<![\d,⁄\/])\d+)\/(?=\d|$)/g, '⁄').replace(/\//g, ':')
     .replace(new RegExp(`[^0-9a-z,+−·:()⁄√ ${SUP}]`, 'g'), '');
   return sauber + ende;

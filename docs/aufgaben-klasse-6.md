@@ -5440,7 +5440,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Teile durch die Umrechnungszahl. Acht
   - ☑ Die Umrechnungszahl ist 1000 und nicht 100. Richtig ist 1,8 cm³ = 1800 mm³.
   - ☐ Die Umrechnungszahl ist 10. Richtig ist 1,8 cm³ = 18 mm³.
   - ☐ Das Ergebnis stimmt, nur die Einheit ist falsch.
-  - ☐ Es wurde in die falsche Richtung gerechnet. Richtig ist 1,8 cm³ = 1,0.8 mm³.
+  - ☐ Es wurde in die falsche Richtung gerechnet. Man muss durch 1000 teilen.
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne die Angaben nach der Größe. Beginne mit dem kleinsten Volumen. _(Ordnen; die Karten liegen so da: 3 cm³, 2500 mm³, 3,5 cm³, 9000 mm³, 0,01 dm³)_ Lösung: **2500 mm³, 3 cm³, 3,5 cm³, 9000 mm³, 0,01 dm³**
 - `04` AFB III · _Mit symbolischen Elementen umgehen_ · Bei Längen ist die Umrechnungszahl 10, bei Flächen 100 und bei Volumen 1000. / Kreuze die Begründung an.
   - ☐ Die Hochzahl gibt an, wie viele Nullen dazukommen: bei cm² zwei Nullen, bei cm³ drei Nullen. Das ist nur eine Abmachung.

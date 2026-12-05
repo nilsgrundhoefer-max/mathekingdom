@@ -152,8 +152,14 @@ export function zeichenPunkte(f) {
 }
 // Bild mit Parabeln (und Geraden): liste [[f, name?]]; der Bereich passt, wenn jeder Scheitel und je zwei Punkte daneben im Bild liegen.
 export function pbild(liste, { r = null, punkte = [], teile = {}, namen = true } = {}) {
-  const wichtig = liste.flatMap(([f]) => (istGerade(f) ? [] : [[f.d, f.e], [f.d - 1, y(f, f.d - 1)], [f.d + 1, y(f, f.d + 1)]]));
-  const rr = r ?? bereichFuer([...wichtig, ...punkte.map((p) => [p.x, p.y])]);
+  // Version 0.113 (ADR 0097, Audit 8–10 S001): Auch die Nullstellen liegen im Bild, mit einem Kästchen Rand. Sonst lag die gesuchte Stelle
+  // („Lies ihre Nullstellen ab“, Fußpunkt eines Bogens) außerhalb des Gitters.
+  const nullen = (f) => (f.e / f.a <= 0 ? [[f.d - Math.sqrt(-f.e / f.a), 0], [f.d + Math.sqrt(-f.e / f.a), 0]] : []);
+  const wichtig = liste.flatMap(([f]) => (istGerade(f) ? [] : [[f.d, f.e], [f.d - 1, y(f, f.d - 1)], [f.d + 1, y(f, f.d + 1)], ...nullen(f)]));
+  // Version 0.113 (ADR 0097, Audit 8–10 S033): Passt es, liegen auch die Punkte zwei Kästchen neben dem Scheitel im Bild. Sonst war von einer
+  // Parabel nur ein kurzes Stück am Rand zu sehen, und „Gib ihre Funktionsgleichung an“ ließ sich kaum ablesen.
+  const weiter = liste.flatMap(([f]) => (istGerade(f) ? [] : [[f.d - 2, y(f, f.d - 2)], [f.d + 2, y(f, f.d + 2)]]));
+  const rr = r ?? bereichFuer([...wichtig, ...weiter, ...punkte.map((p) => [p.x, p.y])]) ?? bereichFuer([...wichtig, ...punkte.map((p) => [p.x, p.y])]);
   if (!rr) return null;
   const parabeln = liste.filter(([f]) => !istGerade(f)).map(([f, n], i) => pform(f, namen ? n : undefined, STILE[i]));
   const linien = liste.filter(([f]) => istGerade(f)).map(([f, n]) => geradeLinie(f, rr, namen ? n : undefined));
