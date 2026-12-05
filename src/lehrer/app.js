@@ -17,6 +17,8 @@ import * as M from '../gemeinsam/meldungen.js';
 import * as SCH from '../gemeinsam/schule.js';
 import { gemerkteOrdner, erlaube, zugriff, startwache, haengerText, ordnersaetze, stummText } from '../gemeinsam/gemerkt.js';
 import { laufwerkSchild, LAUFWERK_STIL } from '../gemeinsam/laufwerke.js';
+import * as PP from '../gemeinsam/probepruefung.js';
+import { probeDruck, PROBEDRUCK_STIL } from './probedruck.js';
 
 // Version 0.111 (ADR 0095): keine aufklappbaren Karten mehr. Was ein Bereich zeigt, steht offen da; Weiteres über „Ansicht anpassen“.
 const LEHRERDATEN = 'lehrerdaten.json';
@@ -220,7 +222,7 @@ async function oeffneKlasse(klasse, ablage) {
     await lade();
     const fokus = document.activeElement?.tagName;
     // Eine neue Warnung wird sofort gezeigt. Sonst nur neu zeichnen, wo es nicht beim Tippen stört.
-    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && ['stunde', 'auswerten'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
+    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && ['stunde', 'auswerten', 'probe'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
   };
   // Dauert das Lesen im Netz länger als 5 Sekunden, wird der nächste Durchgang ausgelassen statt doppelt gestartet.
   let laeuft = false;
@@ -390,7 +392,7 @@ function male() {
         z.ansicht === 'klasse' && h('span', { class: 'klein', id: 'aktualisiert' }, z.aktualisiert ? `aktualisiert ${z.aktualisiert.toLocaleTimeString('de-DE')}` : ''),
         z.ansicht === 'klasse' && h('button', { class: 'schlicht hell rund', id: 'erste-stunde', title: 'Erste Stunde mit dieser Klasse', 'aria-label': 'Erste Stunde mit dieser Klasse', onclick: () => { z.ersteStunde = true; male(); } }, '?'),
         z.schule && laufwerkSchild(laufwerkEintraege(), { offen: z.laufwerkPanel, umschalten: () => { z.laufwerkPanel = !z.laufwerkPanel; male(); }, waehle: andererOrdner })),
-      z.ansicht === 'klasse' && h('nav', { class: 'tabs bereiche' }, BEREICHE.map(([id, titel]) => h('button', { class: z.tab === id ? 'aktiv' : '', 'data-tab': id,
+      z.ansicht === 'klasse' && h('nav', { class: 'tabs bereiche' }, bereiche().map(([id, titel]) => h('button', { class: z.tab === id ? 'aktiv' : '', 'data-tab': id,
         onclick: () => { z.tab = id; z.ansichtOffen = false; if (id === 'auswerten') z.ls = { art: 'klasse' }; if (id === 'verwalten') z.backups = null; male(); window.scrollTo?.(0, 0); } }, titel)))),
     z.fehler && h('div', { class: 'meldung fehler', role: 'alert' }, z.fehler),
     h('main', { class: `ansicht-${z.ansicht}${z.ansicht === 'klasse' ? ` bereich-${z.tab}` : ''}` }, ansichten[z.ansicht]()),
@@ -671,13 +673,114 @@ function kapitelSeite() {
 
 // ---------- Klasse ----------
 // Vier Bereiche statt vieler Reiter (ADR 0010). Jeder Bereich geht beim Anklicken in die Tiefe.
-const BEREICHE = [['stunde', 'Stunde'], ['auswerten', 'Auswerten'], ['vorschau', 'Schülervorschau'], ['verwalten', 'Verwalten']];
+const BEREICHE = [['stunde', 'Stunde'], ['auswerten', 'Auswerten'], ['vorschau', 'Schülervorschau'], ['probe', 'Probeprüfung'], ['verwalten', 'Verwalten']];
 function klassenAnsicht() {
-  const inhalte = { stunde: bereichStunde, auswerten: lernstand, vorschau: bereichVorschau, verwalten: bereichVerwalten };
+  const inhalte = { stunde: bereichStunde, auswerten: lernstand, vorschau: bereichVorschau, probe: bereichProbe, verwalten: bereichVerwalten };
+  if (z.tab === 'probe' && !hatProbe()) z.tab = 'stunde';
   return h('div', {},
     z.warnungen.length > 0 && h('div', { class: 'meldung warnung' }, h('ul', {}, z.warnungen.slice(0, 4).map((w) => h('li', {}, w))),
       h('button', { class: 'schlicht', onclick: () => { z.warnungen = []; male(); } }, 'Gelesen')),
     inhalte[z.tab]());
+}
+
+// ---------- Probeprüfung (Version 0.117, ADR 0099) ----------
+// Nur in Klasse 10. Die Lehrkraft gibt eine der Prüfungen frei, stellt die Zeiten ein und sieht Punkte je Kind und je Aufgabe.
+// Die Freigabe steht in der Klassendatei (`probepruefung`); frühere Freigaben bleiben in `probepruefungen` nur im Lehrer-Dashboard.
+const hatProbe = () => (z.pool?.probepruefungen ?? []).length > 0;
+const bereiche = () => BEREICHE.filter(([id]) => id !== 'probe' || hatProbe());
+function bereichProbe() {
+  const e = kl().einst, f = PP.gueltigeFreigabe(e.probepruefung, z.pool);
+  const frueher = (e.probepruefungen ?? []).map((x) => PP.gueltigeFreigabe(x, z.pool)).filter(Boolean);
+  const sicht = (z.probeSicht && frueher.find((x) => x.id === z.probeSicht)) || f || frueher.at(-1) || null;
+  return h('div', { class: 'probe-lehrer' },
+    f ? probeLaeuftKarte(f) : probeFreigabeKarte(),
+    sicht && probeErgebnisKarte(sicht, sicht === f),
+    frueher.length > 0 && h('section', { class: 'karte', id: 'probe-frueher' }, h('h2', {}, 'Frühere Probeprüfungen'),
+      h('ul', { class: 'probe-liste' }, [...frueher].reverse().map((x) => h('li', {},
+        `${PP.pruefungVon(z.pool, x).titel}, freigegeben am ${new Date(x.id).toLocaleDateString('de-DE')} `,
+        x === sicht ? h('span', { class: 'marke' }, 'wird angezeigt') : h('button', { class: 'link', 'data-probe-sicht': x.id, onclick: () => { z.probeSicht = x.id; male(); } }, 'Ergebnisse ansehen'))))));
+}
+function probeDruckKnoepfe(pruefung, minuten) {
+  return h('div', { class: 'reihe' },
+    h('button', { class: 'schlicht', id: 'probe-druck', onclick: () => drucke(probeDruck(pruefung, { minuten })) }, 'Prüfung drucken'),
+    h('button', { class: 'schlicht', id: 'probe-druck-loesung', onclick: () => drucke(probeDruck(pruefung, { minuten, loesung: true })) }, 'Lösungen drucken'));
+}
+function probeFreigabeKarte() {
+  const form = (z.probeForm ??= { pruefung: z.pool.probepruefungen[0].id, minuten: { ...(z.pool.probezeiten ?? PP.STANDARD_MINUTEN) }, a2bOffen: true });
+  const pruefung = z.pool.probepruefungen.find((p) => p.id === form.pruefung) ?? z.pool.probepruefungen[0];
+  const minutenFeld = (teil, text, min) => h('label', { class: 'probe-minuten' }, text, ' ',
+    h('input', { type: 'number', min, max: 600, id: `probe-min-${teil}`, value: form.minuten[teil], style: 'width:5em', oninput: (ev) => { form.minuten[teil] = Number(ev.target.value); } }), ' Min.');
+  const freigeben = () => {
+    const m = form.minuten, ok = (x, min) => Number.isFinite(x) && x >= min && x <= 600;
+    if (!ok(m.a1, 1) || !ok(m.pause, 0) || !ok(m.a2b, 1)) { z.fehler = 'Bitte gültige Zeiten eintragen: Teil A1 und Teil A2/B mindestens 1 Minute, Pause 0 bis 600 Minuten.'; return male(); }
+    z.fehler = null;
+    aendere((k) => { k.einst.probepruefung = { id: jetzt(), pruefung: pruefung.id, minuten: { ...m }, a2bOffen: form.a2bOffen, neu: {} }; });
+    z.probeSicht = null; z.probeForm = null;
+  };
+  return h('section', { class: 'karte', id: 'probe-freigabe' }, h('h2', {}, 'Probeprüfung freigeben'),
+    h('p', {}, 'Ein ganzer Durchgang wie im Realschulabschluss: Teil A1 ohne Hilfsmittel, nach der Abgabe gesperrt, dann eine Pause, dann Teil A2 und Teil B (2 von 3 Wahlaufgaben). '
+      + 'Die Kinder tippen nur Ergebnisse ein, den Rechenweg schreiben sie ins Heft. Während der Prüfung gibt es keine Rückmeldung, keinen Merkzettel und keine Münzen; die Prüfung zählt nicht für Kronen und Siegel.'),
+    h('div', { class: 'umschalter', role: 'radiogroup', 'aria-label': 'Prüfung' }, z.pool.probepruefungen.map((p) =>
+      h('button', { class: p === pruefung ? 'aktiv' : '', role: 'radio', 'aria-checked': String(p === pruefung), 'data-probe-wahl': p.id, onclick: () => { form.pruefung = p.id; male(); } }, p.titel))),
+    h('div', { class: 'reihe probe-zeiten' }, minutenFeld('a1', 'Teil A1', 1), minutenFeld('pause', 'Pause', 0), minutenFeld('a2b', 'Teil A2 und B', 1)),
+    h('p', { class: 'klein' }, `Vorgabe wie in der Prüfung: ${PP.STANDARD_MINUTEN.a1} + ${PP.STANDARD_MINUTEN.pause} + ${PP.STANDARD_MINUTEN.a2b} Minuten. Die Zeit läuft für jedes Kind ab seinem Start und weiter, auch wenn das Fenster zu ist; danach gilt der Teil als abgegeben.`),
+    h('label', { class: 'schalter' }, h('input', { type: 'checkbox', id: 'probe-a2b-offen', checked: form.a2bOffen, onchange: (ev) => { form.a2bOffen = ev.target.checked; } }),
+      ' Teil A2 und B gleich nach der Pause freigeben (sonst gibst du sie später frei, etwa an einem anderen Tag)'),
+    h('div', { class: 'reihe' }, h('button', { class: 'haupt', id: 'probe-freigeben', onclick: freigeben }, `${pruefung.titel} freigeben`), probeDruckKnoepfe(pruefung, form.minuten)));
+}
+function probeLaeuftKarte(f) {
+  const pruefung = PP.pruefungVon(z.pool, f), m = f.minuten;
+  const beenden = () => {
+    if (!confirm('Probeprüfung beenden? Kinder, die noch schreiben, kommen nicht mehr an die Prüfung. Die Ergebnisse bleiben unter „Frühere Probeprüfungen“.')) return;
+    aendere((k) => { (k.einst.probepruefungen ??= []).push(k.einst.probepruefung); k.einst.probepruefung = null; });
+    z.probeSicht = f.id;
+  };
+  return h('section', { class: 'karte', id: 'probe-laeuft' }, h('h2', {}, `${pruefung.titel} ist freigegeben`),
+    h('p', {}, `Seit ${new Date(f.id).toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' })} Uhr. Teil A1 ${m.a1} Min., Pause ${m.pause} Min., Teil A2 und B ${m.a2b} Min. Die Kinder finden die Prüfung im Schlossgarten.`),
+    f.a2bOffen ? h('p', { class: 'klein' }, 'Teil A2 und B sind freigegeben: Nach der Pause können die Kinder weiterschreiben.')
+      : h('p', {}, h('b', {}, 'Teil A2 und B sind noch zurückgehalten. '), 'Die Kinder warten nach Teil A1, bis du sie freigibst.'),
+    h('div', { class: 'reihe' },
+      !f.a2bOffen && h('button', { class: 'haupt', id: 'probe-a2b-freigeben', onclick: () => aendere((k) => { k.einst.probepruefung.a2bOffen = true; }) }, 'Teil A2 und B jetzt freigeben'),
+      f.a2bOffen && h('button', { class: 'schlicht', id: 'probe-a2b-zurueck', onclick: () => aendere((k) => { k.einst.probepruefung.a2bOffen = false; }) }, 'Teil A2 und B zurückhalten'),
+      h('button', { class: 'schlicht', id: 'probe-beenden', onclick: beenden }, 'Probeprüfung beenden'),
+      probeDruckKnoepfe(pruefung, m)));
+}
+function probeErgebnisKarte(f, laufend) {
+  const pruefung = PP.pruefungVon(z.pool, f);
+  const staende = alleCodes().map((code) => ({ code, stand: z.staende.find((x) => x.code === code)?.stand ?? { code } }));
+  const { zeilen, aufgaben } = PP.klassenErgebnis(pruefung, f, staende, jetzt());
+  const zahl = (x) => (x == null || x === '' ? '–' : PP.punktText(x));
+  const teil = (r, id) => (r.ergebnis && (id === 'A1' ? PP.a1Abgegeben(r.phase) : r.phase === 'fertig') ? r.ergebnis.teile[id].punkte : null);
+  const fertig = zeilen.filter((r) => r.phase === 'fertig');
+  const schnitt = fertig.length ? fertig.reduce((s, r) => s + r.ergebnis.gesamt, 0) / fertig.length : null;
+  const neuGeben = (code) => {
+    if (!confirm(`${name(code)} bekommt die Prüfung neu und beginnt wieder mit Teil A1. Das bisherige Ergebnis bleibt im Speicherstand, zählt hier aber nicht mehr.`)) return;
+    aendere((k) => { (k.einst.probepruefung.neu ??= {})[code] = jetzt(); });
+  };
+  const schwach = aufgaben.filter((a) => a.anzahl > 0).sort((a, b) => a.anteil - b.anteil).slice(0, 5);
+  const exportiere = () => ladeHerunter(`Mathekingdom_Probepruefung_${pruefung.id}_${z.klasse}_${heute()}.xlsx`, xlsx(PP.ergebnisTabellen(pruefung, f, staende, name, jetzt())), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+  const alle = pruefung.teile.flatMap((t) => t.aufgaben.map((a) => ({ a, t: t.id })));
+  return h('section', { class: 'karte', id: 'probe-ergebnisse' },
+    h('div', { class: 'reihe' }, h('h2', {}, `Ergebnisse: ${pruefung.titel}`), h('span', { class: 'luecke' }),
+      h('button', { class: 'schlicht', id: 'probe-export', onclick: exportiere }, 'Als Excel speichern')),
+    h('p', { class: 'klein' }, `${fertig.length} von ${zeilen.length} abgegeben${schnitt == null ? '' : `, im Mittel ${PP.punktText(Math.round(schnitt * 10) / 10)} von ${PP.MAX_PUNKTE} Punkten`}. Punkte vergibt die App nach den eingetippten Ergebnissen; den Rechenweg im Heft siehst du selbst an. Keine Note.`),
+    h('div', { class: 'rollbar' }, h('table', { class: 'tabelle probe-tabelle' },
+      h('thead', {}, h('tr', {}, ['Name', 'Stand', 'A1 (10)', 'A2 (20)', 'B (20)', 'Gesamt (50)', 'Gewählt', ''].map((x) => h('th', {}, x)))),
+      h('tbody', {}, zeilen.map((r) => h('tr', { 'data-probe-kind': r.code },
+        h('td', {}, name(r.code)), h('td', {}, PP.PHASE_TEXT[r.phase]),
+        h('td', { class: 'zahl' }, zahl(teil(r, 'A1'))), h('td', { class: 'zahl' }, zahl(teil(r, 'A2'))), h('td', { class: 'zahl' }, zahl(teil(r, 'B'))),
+        h('td', { class: 'zahl' }, r.phase === 'fertig' ? h('b', {}, PP.punktText(r.ergebnis.gesamt)) : '–'),
+        h('td', {}, r.phase === 'fertig' ? r.ergebnis.wahl.join(', ') : ''),
+        h('td', {}, laufend && r.eintrag?.beginn && h('button', { class: 'link', 'data-probe-neu': r.code, onclick: () => neuGeben(r.code) }, 'neu geben'))))))),
+    schwach.length > 0 && h('div', {}, h('h3', {}, 'Schwächste Aufgaben'),
+      h('ul', { class: 'probe-liste', id: 'probe-schwach' }, schwach.map((a) => h('li', {}, h('b', {}, a.nr), ` (Teil ${a.pruefungsteil}): im Mittel ${PP.punktText(Math.round(a.mittel * 100) / 100)} von ${PP.punktText(a.max)} ${a.max === 1 ? 'Punkt' : 'Punkten'}, ${Math.round(a.anteil * 100)} %, ${a.anzahl} ${a.anzahl === 1 ? 'Kind' : 'Kinder'}`)))),
+    fertig.length + zeilen.filter((r) => PP.a1Abgegeben(r.phase)).length > 0 && h('details', { class: 'probe-matrix' }, h('summary', {}, 'Punkte je Kind und Aufgabe'),
+      h('div', { class: 'rollbar' }, h('table', { class: 'tabelle probe-tabelle klein' },
+        h('thead', {}, h('tr', {}, h('th', {}, 'Name'), alle.map(({ a }) => h('th', { title: `${a.punkte} Punkte` }, a.nr)))),
+        h('tbody', {}, zeilen.filter((r) => PP.a1Abgegeben(r.phase)).map((r) => h('tr', {}, h('td', {}, name(r.code)), alle.map(({ a, t }) => {
+          const sichtbar = t === 'A1' || r.phase === 'fertig', zaehlt = !a.gruppe || r.ergebnis.wahl.includes(a.gruppe);
+          return h('td', { class: 'zahl' }, sichtbar && zaehlt ? PP.punktText(r.ergebnis.aufgaben[a.nr].punkte) : '');
+        }))))))));
 }
 
 // ---------- Schülervorschau (Version 0.112, ADR 0096) ----------
@@ -2468,7 +2571,7 @@ function sicherung() {
 // ---------- Start ----------
 if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
-  document.head.append(h('style', {}, schuelerStil.replace(/^body \{[^}]*\}$/m, '') + stil + VERSION_STIL + LAUFWERK_STIL));
+  document.head.append(h('style', {}, schuelerStil.replace(/^body \{[^}]*\}$/m, '') + stil + VERSION_STIL + LAUFWERK_STIL + PROBEDRUCK_STIL));
   // Kam das Dashboard als Kopie vom Lehrerlaufwerk, ist der Ordner schon gewählt.
   if (window.MK_LEHRER_ORDNER) merke('lehrer', window.MK_LEHRER_ORDNER).then(() => oeffneLehrer(S.ordnerAblage(window.MK_LEHRER_ORDNER)))
     .catch((e) => { z.fehler = e.message; male(); });

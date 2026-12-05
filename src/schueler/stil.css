@@ -1383,3 +1383,38 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .rechnerband.hilfsmittel b { margin-right: 2px; }
 /* Schülervorschau im Lehrer-Dashboard (Version 0.112): kein Hilferuf, die Lehrkraft ist selbst der Probeschüler. */
 #mathekingdom.vorschau #hilferuf, #mathekingdom.vorschau #hilfegrund, #mathekingdom.vorschau .versionshinweis { display: none !important; }
+/* Probeprüfung Klasse 10 (ADR 0099): ganzer Prüfungsdurchgang, gesiezt, ohne Rückmeldung bis zur Abgabe. */
+#mathekingdom .probe-karte { display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; align-items: center; border-left: 6px solid #2f4f7f; margin-bottom: 14px; }
+#mathekingdom .probe-karte h2 { margin: 2px 0 4px; }
+#mathekingdom .probe-karte p { margin: 0; }
+#mathekingdom .probepruefung { max-width: 900px; margin: 0 auto; }
+#mathekingdom .probe-leiste { position: sticky; top: 0; z-index: 5; background: var(--papier); padding: 6px 0 8px; border-bottom: 1px solid var(--rand); margin-bottom: 12px; }
+#mathekingdom .probe-kopf { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+#mathekingdom .probe-kopf h1 { margin: 0; font-size: 1.5rem; }
+#mathekingdom .probe-zeit { text-align: right; display: flex; flex-direction: column; }
+#mathekingdom .probe-zeit b { font-size: 1.5rem; font-variant-numeric: tabular-nums; color: var(--nacht); }
+#mathekingdom .probe-sprung { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+#mathekingdom .probe-sprung button { padding: 3px 8px; font-size: .85rem; }
+#mathekingdom .probe-teiltitel { margin: 22px 0 8px; font-size: 1.25rem; }
+#mathekingdom .probe-aufgabe { margin: 0 0 14px; scroll-margin-top: 130px; }
+#mathekingdom .probe-nr { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 8px; font-size: 1.1rem; }
+#mathekingdom .mehrzeilig { white-space: pre-line; }
+#mathekingdom .probe-aufgabe > .aufgabentext { white-space: pre-line; }
+#mathekingdom .probe-teil { margin: 12px 0 0; padding: 10px 0 0; border-top: 1px dashed var(--rand); }
+#mathekingdom .probe-teil .aufgabentext { white-space: pre-line; margin: 0 0 8px; }
+#mathekingdom .teilpunkte { margin: 6px 0 0; text-align: right; }
+#mathekingdom .probe-loesung { margin-top: 6px; padding: 6px 10px; background: #fff6d6; border-left: 4px solid #c9a227; border-radius: 6px; }
+#mathekingdom .probe-loesung.voll { background: #eef4e6; border-left-color: #6b8f4e; }
+#mathekingdom .probe-weg { margin-top: 10px; }
+#mathekingdom .probe-weg summary { cursor: pointer; font-weight: 600; }
+#mathekingdom .probe-wahl { margin: 0 0 14px; border-left: 6px solid #9a6a1f; }
+#mathekingdom .probe-wahl .reihe { gap: 8px 18px; }
+#mathekingdom .probe-gruppe h3 { margin: 16px 0 8px; }
+#mathekingdom .probe-abgabe { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; }
+#mathekingdom .probe-abgabe p { margin: 0; }
+#mathekingdom .probe-start ol { margin: 8px 0 12px; padding-left: 1.4rem; }
+#mathekingdom .probe-start li { margin: 4px 0; }
+#mathekingdom .probe-gesamt { font-size: 1.3rem; margin: 0 0 8px; }
+#mathekingdom .probe-gesamt b { font-size: 2rem; }
+#mathekingdom .probe-tabelle th { text-align: left; padding-right: 18px; font-weight: 600; }
+#mathekingdom .probe-zaehlt-nicht { opacity: .7; }
