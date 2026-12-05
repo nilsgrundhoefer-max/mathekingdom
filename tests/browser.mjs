@@ -1322,7 +1322,7 @@ async function weiter(seite, wahl = '#weiter') {
   await lehrer.click('.overlay details.sonderauftrag summary');
   // Lehrer-Audit 0.116 (B07): Ohne Schwäche im Aktuellen Kapitel ist eine Stufe über dem Zielniveau M vorbelegt.
   const saVorschlag = await lehrer.innerText('#sa-vorschlag');
-  assert.equal(await lehrer.inputValue(`[data-sa-niveau="${aylin}"]`), /Keine Schwäche/.test(saVorschlag) ? 'E' : 'G');
+  assert.equal(await lehrer.inputValue(`[data-sa-niveau="${aylin}"]`), /Keine Schwäche|auch auf Niveau/.test(saVorschlag) ? 'E' : 'G');
   await lehrer.selectOption(`[data-sa-lernziel="${aylin}"]`, '5.4.1-K1');
   await lehrer.selectOption(`[data-sa-niveau="${aylin}"]`, 'G');
   await lehrer.selectOption(`[data-sa-anzahl="${aylin}"]`, '3');

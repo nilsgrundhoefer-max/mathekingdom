@@ -1076,7 +1076,10 @@ function sonderauftragFeld(code) {
           L.NIVEAUS.map((n) => h('option', { value: n, selected: sa.niveau === n }, `${n}${n === ziel ? ' (Zielniveau)' : ''}`)))),
         h('label', {}, 'Aufgaben ', h('select', { 'data-sa-anzahl': code, onchange: (ev) => { sa.anzahl = Number(ev.target.value); neu(); } },
           [3, 4, 5].map((n) => h('option', { value: n, selected: sa.anzahl === n }, n))))),
-      h('p', { class: 'klein', id: 'sa-vorschlag' }, !schwach.length ? 'Im Aktuellen Kapitel gibt es nichts vorzuschlagen. Wähle ein Lernziel aus der Liste.'
+      // Version 0.119 (Nachprüfung): Wer im Aktuellen Kapitel schon alles eine Stufe höher kann, liest das auch so.
+      h('p', { class: 'klein', id: 'sa-vorschlag' }, !schwach.length ? (vorschlag.art === 'fordern'
+        ? `${name(code).split(' ')[0]} hat im Aktuellen Kapitel alles auch auf Niveau ${vorschlag.niveau} geschafft. ${vorschlag.aeltere.length ? 'Unter „Ältere Lücken“ stehen Lernziele aus früheren Kapiteln. Sonst wähle' : 'Wähle'} ein Lernziel aus der Liste, oder biete die Rolle als Lernbegleiter an.`
+        : 'Im Aktuellen Kapitel gibt es nichts vorzuschlagen. Wähle ein Lernziel aus der Liste.')
         : vorschlag.art === 'foerdern' ? 'Vorgeschlagen: das Lernziel im Aktuellen Kapitel, bei dem gerade am meisten Hilfe nötig ist.'
           : `Keine Schwäche im Aktuellen Kapitel. Vorgeschlagen: ein Lernziel des Kapitels auf Niveau ${vorschlag.niveau}, eine Stufe über dem Zielniveau.`),
       auswahl && auswahl.ungeloest < sa.anzahl && h('p', { class: 'klein warnhinweis', id: 'sa-knapp' },
