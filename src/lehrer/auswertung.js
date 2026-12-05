@@ -398,7 +398,9 @@ export function unterschaetzer(staende, pool, zielniveaus, folge = 3) {
 // Kann mehr (Version 0.79, ADR 0067): dreimal in Folge unterschätzt, oder die letzten zwei gemeisterten Meilensteine auf dem
 // Zielniveau mit mindestens 80 % im ersten Versuch. Wer schon auf E steht, vermutlich rät oder gerade an einem Lernziel wackelt, steht nicht in der Liste.
 export const KANN_MEHR_QUOTE = 0.8;
-export function kannMehr(staende, pool, index, zielniveaus, jetzt) {
+// Version 0.119 (Lehrer-Audit 0.116, B12): Mit nurLernziele zählen nur Meilensteine aus diesen Lernzielen (die gezeigten Kapitel).
+export function kannMehr(staende, pool, index, zielniveaus, jetzt, nurLernziele = null) {
+  const nur = nurLernziele ? new Set(nurLernziele) : null;
   const unter = new Map(unterschaetzer(staende, pool, zielniveaus).map((x) => [x.code, x]));
   const liste = [];
   for (const { code, stand } of staende) {
@@ -409,7 +411,7 @@ export function kannMehr(staende, pool, index, zielniveaus, jetzt) {
     if (pool.kapitel.some((k) => k.unterkapitel.some((u) => u.lernziele.some((l) => lernzielZustand(stand, l.id) === 'wackelig')))) continue;
     const gruende = [];
     if (unter.has(code)) gruende.push('hat sich dreimal in Folge unterschätzt');
-    const gemeistert = pool.kapitel.flatMap((k) => k.unterkapitel).filter((u) => !u.extra && L.milestoneStatus(index, stand, u) === 'gemeistert')
+    const gemeistert = pool.kapitel.flatMap((k) => k.unterkapitel).filter((u) => !u.extra && (!nur || u.lernziele.some((l) => nur.has(l.id))) && L.milestoneStatus(index, stand, u) === 'gemeistert')
       .map((u) => {
         const ids = new Set(u.lernziele.map((l) => l.id));
         const v = stand.versuche.filter((x) => ids.has(x.lernziel) && gewertet(x) && L.NIVEAUS.indexOf(x.niveau) >= L.NIVEAUS.indexOf(ziel));
@@ -638,7 +640,10 @@ export function elternbericht(stand, pool, index) {
     tage: new Set(stand.versuche.map((v) => L.tagVon(v.t))).size,
     aufgaben: w.length, sofortRichtig: w.filter(imErsten).length, amEndeRichtig: w.filter((x) => x.richtig).length,
     kapitel: pool.kapitel.filter((k) => kapitelIds.has(k.id)).map((k) => k.titel),
-    kann: lernziele.filter((l) => hatSiegel(l.zustand)).map((l) => l.text),
+    // Version 0.119 (Lehrer-Audit 0.116, B17): die neuesten Siegel zuerst, damit das Aktuelle nicht unter „und N weitere“ verschwindet.
+    kann: lernziele.filter((l) => hatSiegel(l.zustand))
+      .map((l, i) => ({ l, i, am: stand.lernziele[l.id]?.erreichtAm ?? '' }))
+      .sort((a, b) => String(b.am).localeCompare(String(a.am)) || a.i - b.i).map(({ l }) => l.text),
     uebt: lernziele.filter((l) => l.zustand in rang).sort((a, b) => rang[a.zustand] - rang[b.zustand]).map((l) => l.text),
   };
 }

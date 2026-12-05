@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as L from '../src/schueler/logik.js';
 import * as SIM from '../src/gemeinsam/simulation.js';
+import * as A from '../src/lehrer/auswertung.js';
 
 const pool = JSON.parse(readFileSync(new URL('../aufgabenpool/klasse-5.json', import.meta.url), 'utf8'));
 const index = L.indexiere(pool);
@@ -137,4 +138,34 @@ test('Schnelllauf 3×: in derselben Zeit etwa dreimal so viele Aufgaben', () => 
   for (const x of b.bots) SIM.schritt(x, b.ctx, JETZT + 20 * MIN);
   const n = (k) => k.bots.flatMap((x) => x.stand.versuche).length;
   assert.ok(n(b) > 2 * n(a), `${n(b)} gegen ${n(a)}`);
+});
+
+// Version 0.119 (Lehrer-Audit 0.116, B22, B12, B17)
+test('Vorlauf mit früheren Kapiteln: erst die Kapitel davor, dann das Aktuelle Kapitel, Tore nur bis zur jeweiligen Phase', () => {
+  const { bots, ctx } = klasse(8, 4711, { tore: ['5.1', '5.2', '5.3'], aktuellesKapitel: '5.3' });
+  const stunden = SIM.vorlauf(bots, ctx, 1, JETZT, ['5.1', '5.2']);
+  assert.equal(stunden, 2 * SIM.STUNDEN_JE_KAPITEL + 3);
+  const alle = bots.flatMap((b) => b.stand.versuche.filter((v) => !v.einstieg));
+  const erste = (kap) => Math.min(...alle.filter((v) => L.kapitelVon(v.lernziel) === kap).map((v) => Date.parse(v.t)));
+  assert.ok(erste('5.1') < erste('5.2') && erste('5.2') < erste('5.3'), 'Kapitel nacheinander');
+  // Solange Kapitel 5.1 dran ist, ist das Tor zu 5.3 noch zu.
+  assert.ok(alle.filter((v) => L.kapitelVon(v.lernziel) === '5.3').every((v) => Date.parse(v.t) > erste('5.2')));
+  assert.ok(alle.every((v) => Date.parse(v.t) < JETZT));
+  assert.ok(Date.parse(bots[0].stand.versuche[0].t) > JETZT - (SIM.vorlaufWochen(1, ['5.1', '5.2']) * 7 + 1) * 86400000, 'Anlegedatum reicht');
+  // Das Aktuelle Kapitel ist nach einer Woche noch nicht bei allen fertig.
+  const fertig = bots.filter((b) => L.kapitelMarke(pool, index, b.stand, L.einstellungen(ctx.klassendatei, b.code, pool))).length;
+  assert.ok(fertig < bots.length, `${fertig} von ${bots.length} schon fertig`);
+
+  // Kann mehr nennt mit Kapitelfilter nur Meilensteine aus dem gezeigten Kapitel (B12).
+  const staende = bots.map((b) => ({ code: b.code, stand: b.stand }));
+  const lz51 = pool.kapitel.find((k) => k.id === '5.1').unterkapitel.flatMap((u) => u.lernziele.map((l) => l.id));
+  const titel51 = new Set(pool.kapitel.find((k) => k.id === '5.1').unterkapitel.map((u) => u.titel));
+  for (const x of A.kannMehr(staende, pool, index, ctx.klassendatei.zielniveaus, new Date(JETZT).toISOString(), lz51)) {
+    for (const [, t] of x.gruende.join(' ').matchAll(/„([^“]+)“/g)) assert.ok(titel51.has(t), `${t} gehört nicht zu Kapitel 5.1`);
+  }
+  // Elternbericht: das neueste Siegel steht vorn (B17).
+  const b = bots.find((x) => x.profil === 'sicher');
+  const neuestes = Object.entries(b.stand.lernziele).filter(([, v]) => v.erreichtAm).sort((p, q) => String(q[1].erreichtAm).localeCompare(String(p[1].erreichtAm)))[0][0];
+  const bericht = A.elternbericht(b.stand, pool, index);
+  assert.equal(bericht.kann[0], index.lernziel.get(neuestes)?.text ?? pool.kapitel.flatMap((k) => k.unterkapitel.flatMap((u) => u.lernziele)).find((l) => l.id === neuestes).text);
 });

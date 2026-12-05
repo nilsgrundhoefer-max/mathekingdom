@@ -20,7 +20,7 @@ export const laeuft = (klasse) => lauf?.klasse === klasse;
 export function testklassenKarte(api) {
   const { z } = api, v = z.v, jahr = z.jahr;
   const tests = Object.keys(v.klassen[jahr] ?? {}).filter((k) => v.klassen[jahr][k].test).sort(SCH.vergleicheKlassen);
-  const f = (z.testForm ??= { anzahl: SIM.ANZAHL_STANDARD, vorlauf: 3, zufall: 1000 + Math.floor(Math.random() * 9000), dauer: 90, tempo: 1 });
+  const f = (z.testForm ??= { anzahl: SIM.ANZAHL_STANDARD, vorlauf: 1, kapitel: 1, zufall: 1000 + Math.floor(Math.random() * 9000), dauer: 90, tempo: 1 });
   const name = h('input', { id: 'test-name', type: 'text', size: 5, maxLength: 3, placeholder: 'z. B. 5t' });
   const lehrkraft = h('select', { id: 'test-lehrkraft' }, h('option', { value: '' }, 'keine'), Object.keys(v.lehrkraefte).sort().map((k) => h('option', { value: k }, k)));
   const zahl = (id, wert, min, max, setze) => h('input', { id, type: 'number', min, max, value: wert, style: 'width:5em', onchange: (ev) => setze(Number(ev.target.value)) });
@@ -33,6 +33,7 @@ export function testklassenKarte(api) {
     h('div', { class: 'reihe' },
       h('label', {}, 'Name ', name), h('label', {}, 'Lehrkraft ', lehrkraft),
       h('label', {}, 'Simulierte Schüler ', zahl('test-anzahl', f.anzahl, SIM.ANZAHL_MIN, SIM.ANZAHL_MAX, (x) => { f.anzahl = x; })),
+      h('label', { title: 'Die Klasse steht in diesem Kapitel. Mit Vorlauf hat sie die Kapitel davor schon bearbeitet, die Tore sind bis hierher offen.' }, 'Aktuelles Kapitel ', zahl('test-kapitel', f.kapitel, 1, 12, (x) => { f.kapitel = x; })),
       h('label', {}, 'Vorlauf ', auswahl('test-vorlauf', f.vorlauf, SIM.VORLAUF_WOCHEN.map((w) => [w, w ? `${w} ${w === 1 ? 'Woche' : 'Wochen'}` : 'keiner']), (x) => { f.vorlauf = x; })),
       h('label', {}, 'Zufallswert ', zahl('test-zufall', f.zufall, 1, 99999, (x) => { f.zufall = x; }))),
     h('div', { class: 'reihe' }, h('button', { class: 'haupt', id: 'test-anlegen', onclick: api.tue(async () => {
@@ -68,13 +69,16 @@ function testklasseZeile(api, k, f) {
 const poolVon = (api, klasse) => M.ohneGesperrte(window.MK_POOLS[parseInt(klasse, 10)], api.z.v.gesperrt ?? []);
 const kapitelMitAufgaben = (pool) => { const mit = new Set(pool.aufgaben.map((a) => L.kapitelVon(a.lernziel))); return pool.kapitel.filter((k) => mit.has(k.id)).map((k) => k.id); };
 
+// Version 0.119 (Lehrer-Audit 0.116, B22): Tore nur bis zum gewählten Aktuellen Kapitel, nicht mehr alle.
 async function legeTestklasseAn(api, k, lehrkraefte, f) {
   const { z } = api, pool = poolVon(api, k);
-  const tore = kapitelMitAufgaben(pool);
+  const mitAufgaben = kapitelMitAufgaben(pool);
+  if (!(f.kapitel >= 1 && f.kapitel <= mitAufgaben.length)) throw new Error(`Klassenstufe ${parseInt(k, 10)} hat ${mitAufgaben.length} Kapitel mit Aufgaben.`);
+  const tore = mitAufgaben.slice(0, f.kapitel);
   z.v.klassen[z.jahr] ??= {};
   z.v.klassen[z.jahr][k] = { lehrkraefte, test: true };
   const daten = SCH.neueKlassendaten(tore);
-  daten.einst.aktuellesKapitel = tore[0] ?? null;
+  daten.einst.aktuellesKapitel = tore.at(-1) ?? null;
   const vergeben = await api.alleCodes();
   const neu = () => { const c = erzeugeCode(k, vergeben); vergeben.push(c); return c; };
   const profile = {};
@@ -95,10 +99,12 @@ async function legeTestklasseAn(api, k, lehrkraefte, f) {
 // Neue Speicherstände für alle simulierten Schüler, mit Vorlauf; sie überschreiben vorhandene.
 async function schreibeVorlauf(api, k, daten) {
   const pool = poolVon(api, k), index = L.indexiere(pool), jetzt = Date.now();
-  const t = daten.test, beginn = iso(jetzt - ((t.vorlauf ?? 0) * 7 + 1) * 86400000);
+  // Die Kapitel vor dem Aktuellen Kapitel bearbeitet die Klasse im Vorlauf zuerst (B22).
+  const mitAufgaben = kapitelMitAufgaben(pool), frueher = daten.test.vorlauf ? mitAufgaben.slice(0, Math.max(0, mitAufgaben.indexOf(daten.einst.aktuellesKapitel))) : [];
+  const t = daten.test, beginn = iso(jetzt - (SIM.vorlaufWochen(t.vorlauf ?? 0, frueher) * 7 + 1) * 86400000);
   const bots = Object.entries(t.profile).map(([code, profil]) => SIM.neuerBot(code, profil, L.neuerSpeicherstand(code, k, beginn), t.zufallswert));
   const klassendatei = SCH.klassendateiInhalt(k, daten, iso(jetzt));
-  const stunden = t.vorlauf ? SIM.vorlauf(bots, { pool, index, klassendatei, tempo: 1 }, t.vorlauf, jetzt) : 0;
+  const stunden = t.vorlauf ? SIM.vorlauf(bots, { pool, index, klassendatei, tempo: 1 }, t.vorlauf, jetzt, frueher) : 0;
   const ordner = await api.klassenOrdner(api.z.schueler, k);
   for (const b of bots) await ordner.schreibe(`${b.code}.json`, JSON.stringify(b.stand));
   return stunden;
