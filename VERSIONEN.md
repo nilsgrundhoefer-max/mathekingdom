@@ -23,7 +23,7 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - Auswerten: „Kann mehr“ nur aus den gezeigten Kapiteln, „↷ Abstecher“ in der Zeichenerklärung, nie „100 %“ für 220 von 221.
 - Elternbericht: die neuesten Siegel zuerst.
 - Verwalten: „Kapitelstart und Vorausarbeiten“ statt „Prüfungen“, „Sicherheitsangabe“ ohne „(Probe)“.
-- Testklassen (Administrator): Aktuelles Kapitel beim Anlegen, Tore nur bis dahin, Vorlauf über die früheren Kapitel, simulierte Kinder halb so schnell. Probe-Codes erscheinen erst nach der Anmeldung im Sitzplan.
+- Testklassen (Administrator): Aktuelles Kapitel beim Anlegen, Tore nur bis dahin, Vorlauf über die früheren Kapitel, simulierte Kinder arbeiten langsamer. Probe-Codes erscheinen erst nach der Anmeldung im Sitzplan.
 
 ## 0.118 vom 05.12.2026
 

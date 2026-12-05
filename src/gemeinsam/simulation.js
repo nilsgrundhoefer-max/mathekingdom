@@ -161,9 +161,11 @@ function ereignis(bot, ctx, t) {
   bot.naechster = t + sek(dauerVon(bot, p, lauf));
 }
 
-// Version 0.119 (Lehrer-Audit 0.116, B22): Simulierte Schüler brauchen doppelt so lange je Aufgabe wie bis 0.118. Vorher
-// war eine Klasse nach sechs Stunden mit einem Kapitel fertig; echte Klassen brauchen dafür einige Wochen.
-export const ARBEITSZEIT_FAKTOR = 2;
+// Version 0.119 (Lehrer-Audit 0.116, B22): Simulierte Schüler arbeiten langsamer als bis 0.118: je Aufgabe anderthalbmal so
+// lange und zwischen zwei Aufgaben eine Pause von 1 bis 2,5 Minuten (Heft, Lesen, Nachbar). Vorher war eine Klasse nach
+// sechs Stunden mit einem Kapitel fertig. Die Aufgabe selbst wird nicht länger als nötig, sonst stünden durchschnittliche
+// Kinder nach 5 Minuten als „blockiert“ in der Akut-Zone.
+export const ARBEITSZEIT_FAKTOR = 1.5, PAUSE_SEKUNDEN = [60, 150];
 function dauerVon(bot, p, lauf) {
   const z = bot.zufall;
   if (lauf.raet) return zwischen(z, [2, 3]);
@@ -292,7 +294,7 @@ function fertigMitAufgabe(bot, t, sek) {
   bot.stand.aktiv = null;
   bot.lauf = null;
   aenderung(bot, t);
-  bot.naechster = t + sek(zwischen(bot.zufall, [5, 25]));
+  bot.naechster = t + sek(zwischen(bot.zufall, PAUSE_SEKUNDEN));
 }
 
 // Vorlauf: Unterrichtsstunden der letzten `wochen` Wochen (Montag, Mittwoch, Donnerstag, je 45 Minuten ab 9:45 Uhr),
