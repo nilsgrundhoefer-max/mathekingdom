@@ -1372,7 +1372,7 @@ Die Phase ab 0.110 bis zum Ende des ersten Halbjahrs 2026/27, in der die Klassen
 _Avoid_: Testphase, Funktionsstopp (den gibt es in der Beta nicht)
 
 **Freigabe**:
-Der Stand, den die Mathe-Fachschaft der eigenen Schule ohne den Entwickler einrichten und nutzen kann; er trägt die Versionsnummer 1.0. Bedingungen: Lehrer-Dashboard überarbeitet, Fehler und Hindernisse aus dem Schüler-Audit der Klassen 8 bis 10 behoben, Abnahme im Schulnetz bestanden, Datenschutzkonzept von der Schulleitung abgenommen, Lizenz festgelegt, automatische Prüfung grün.
+Der Stand, den die Mathe-Fachschaft der eigenen Schule nach einer persönlichen Einführung durch den Entwickler selbst einrichten und nutzen kann; ein Handbuch gehört nicht dazu. Er trägt die Versionsnummer 1.0. Bedingungen: Lehrer-Dashboard überarbeitet, Fehler und Hindernisse aus dem Schüler-Audit der Klassen 8 bis 10 behoben, Abnahme im Schulnetz bestanden, Datenschutzkonzept von der Schulleitung abgenommen, Lizenz festgelegt, automatische Prüfung grün.
 _Avoid_: Release, Launch, Veröffentlichung
 
 **Abnahme im Schulnetz**:
