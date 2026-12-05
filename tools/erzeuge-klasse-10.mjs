@@ -3,6 +3,7 @@
 // Wie in den Klassen 5 bis 9: fester Zufall, jedes Unterkapitel mit eigenem Erzeuger in tools/aufgaben/ und eigener Saat.
 
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { probepruefungen, PROBE_ZEITEN } from './probepruefung-10.mjs';
 import { kapitel } from './jahresplan-klasse-10.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
@@ -104,6 +105,9 @@ const pool = {
   grundwoerter: grundwoerter[10] ?? [],
   aufgaben,
   vorstufe,
+  // Probeprüfung (ADR 0099): zwei ganze Prüfungsdurchgänge außerhalb der Regionskarte, Zeiten nach den Ausführungsbestimmungen.
+  probezeiten: PROBE_ZEITEN,
+  probepruefungen: probepruefungen(),
 };
 mkdirSync(new URL('../aufgabenpool/', import.meta.url), { recursive: true });
 writeFileSync(new URL('../aufgabenpool/klasse-10.json', import.meta.url), JSON.stringify(pool, null, 1) + '\n');

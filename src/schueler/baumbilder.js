@@ -3,14 +3,16 @@
 // - Der Baum wächst von links nach rechts. Am Ast steht die Wahrscheinlichkeit, am Ende des Astes das Ergebnis der Stufe.
 // - Ein leerer Ast trägt einen Buchstaben in Klammern, „(a)“; das Kind gibt den Wert darunter in die Lücke (a) ein.
 // - Am Ende jedes Pfads kann das Ergebnis stehen (ende) und ein Wert (werte). Markierte Pfade sind farbig und dick.
-// b: { art: 'baum', aeste: [{ n, p?, kinder? }], ende?, werte?: { 'R-B': '6⁄25' }, markiert?: ['R-B'] }
+// b: { art: 'baum', aeste: [{ n, p?, kinder? }], ende?, werte?: { 'R-B': '6⁄25' }, markiert?: ['R-B'], zeile? }
+// Probeprüfung (ADR 0099): `zeile` ist der Abstand der Blätter in Pixeln (Standard 34); drei Äste mit Wahrscheinlichkeiten brauchen mehr Platz.
 import { h, s } from './dom.js';
 
-const ZEILE = 34, OBEN = 16, LINKS = 14, ZEICHEN = 8.6;
+const ZEILE_STANDARD = 34, OBEN = 16, LINKS = 14, ZEICHEN = 8.6;
 const pfadName = (namen) => (namen.every((n) => String(n).length === 1) ? namen.join('') : namen.join(', '));
 const astText = (p) => (p == null ? null : typeof p === 'object' ? (p.frage ? '?' : `(${p.luecke})`) : String(p));
 
 export function baumSvg(b) {
+  const ZEILE = b.zeile ?? ZEILE_STANDARD;
   // Blätter zählen und Tiefe bestimmen.
   const tiefe = (aeste) => 1 + Math.max(0, ...aeste.map((a) => (a.kinder ? tiefe(a.kinder) : 0)));
   const T = tiefe(b.aeste);

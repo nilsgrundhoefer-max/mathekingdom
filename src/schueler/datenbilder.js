@@ -152,6 +152,8 @@ const beschreibung = (d) => `${d.liegend ? 'Balkendiagramm' : 'Säulendiagramm'}
 // Säulen- oder Balkendiagramm als Bild. Eine Säule mit { frage: true } fehlt: An ihrer Stelle steht ein Fragezeichen.
 export function saeulenBild(d) {
   const m = masse(d);
+  // Probeprüfung (ADR 0099): Ein Wert mit Nachkommastellen steht mit Komma über der Säule (12,5 statt 12.5).
+  const wertText = (w) => (Number.isInteger(w) ? gliedere(w) : String(w).replace('.', ','));
   const svg = s('svg', { class: 'datendiagramm', viewBox: `0 0 ${m.B} ${m.H}`, role: 'img', 'aria-label': beschreibung(d) }, achse(d, m));
   d.saeulen.forEach((sa, i) => {
     if (istFrage(sa.wert)) {
@@ -161,8 +163,8 @@ export function saeulenBild(d) {
     } else {
       svg.append(balken(d, m, i, sa.wert));
       if (d.werteZeigen) svg.append(d.liegend
-        ? s('text', { x: m.x(sa.wert) + 8, y: m.oben + i * m.zeile + m.zeile / 2 + 5, class: 'wert' }, gliedere(sa.wert))
-        : s('text', { x: m.links + m.platz * i + m.platz / 2, y: m.y(sa.wert) - 7, 'text-anchor': 'middle', class: 'wert' }, gliedere(sa.wert)));
+        ? s('text', { x: m.x(sa.wert) + 8, y: m.oben + i * m.zeile + m.zeile / 2 + 5, class: 'wert' }, wertText(sa.wert))
+        : s('text', { x: m.links + m.platz * i + m.platz / 2, y: m.y(sa.wert) - 7, 'text-anchor': 'middle', class: 'wert' }, wertText(sa.wert)));
     }
     svg.append(name(d, m, i, sa.name));
   });
