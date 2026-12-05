@@ -1,0 +1,51 @@
+# Veröffentlichung (ADR 0102): Nach jedem Stand auf main baut GitHub Actions die Dashboards und stellt sie auf GitHub Pages.
+# dist/ liegt seit 0.120 nicht mehr im Repository. Die Adressen bleiben gleich (…/dist/schueler.js, …/aufgabenpool/klasse-5.json),
+# alte Startdateien merken nichts davon. In den Einstellungen unter Pages muss die Quelle „GitHub Actions“ sein.
+name: Veröffentlichung
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    name: Dashboards bauen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Seite zusammenstellen (nur dist und aufgabenpool werden ausgeliefert)
+        run: |
+          mkdir -p _site
+          cp -r dist aufgabenpool _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  veroeffentlichen:
+    name: Auf GitHub Pages stellen
+    needs: bauen
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4

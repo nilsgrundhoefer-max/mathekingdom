@@ -1,4 +1,5 @@
-// Baut die auslieferbaren Dateien nach dist/.
+// Baut die auslieferbaren Dateien nach dist/. dist/ ist seit 0.120 nicht mehr im Repository: Nach jedem Stand auf main
+// baut GitHub Actions neu und stellt dist/ und aufgabenpool/ auf GitHub Pages (.github/workflows/pages.yml, ADR 0102).
 // Aufruf: node tools/baue.mjs
 //
 // Seit Version 0.21 (ADR 0024):
@@ -8,9 +9,6 @@
 //   dist/Mathekingdom-Admin.html         die Startdatei des Administrators. Die Startdateien für Schüler und
 //                                        Lehrkräfte erstellt das Administrator-Dashboard (mit Schlüssel, Kürzel, Pfad).
 //   dist/Mathekingdom-ohne-Netz.html, dist/Mathekingdom-Lehrer-ohne-Netz.html  nur für die Tests
-//
-// Eingefroren auf Version 0.20, damit die alten Startdateien bis zum Umzug weiterlaufen (nicht mehr gebaut):
-//   dist/schueler-dashboard.js, dist/Mathekingdom.html, dist/lehrer-paket.js, dist/lehrer-dashboard.js, dist/Mathekingdom-Lehrer.html
 //
 // Versionsnummer, Datum und Neuerungen kommen aus VERSIONEN.md (oberster Eintrag).
 
@@ -203,9 +201,6 @@ const adminStart = seite(`<script>
 </script>`, 'Mathekingdom Administrator', 'mathekingdom-lehrer');
 writeFileSync(new URL('dist/Mathekingdom-Admin.html', wurzel), adminStart);
 
-// Alte Schüler-Startdatei (0.20). Nur noch für das Lehrer-Dashboard ohne Schulverzeichnis (Ausprobieren).
-const alteStartdatei = readFileSync(new URL('dist/Mathekingdom.html', wurzel), 'utf8');
-
 const pools = {};
 for (const name of readdirSync(new URL('aufgabenpool/', wurzel))) {
   const m = name.match(/^klasse-(\d+)\.json$/);
@@ -218,7 +213,6 @@ const gemeinsam = `window.MK_POOLS = ${JSON.stringify(pools)};
 window.MK_KONTROLLIERT = ${JSON.stringify(kontrolliert)};
 window.MK_BASIS = ${JSON.stringify(BASIS)};
 window.MK_SCHUELER_JS = ${JSON.stringify(dashboard)};
-window.MK_STARTDATEI = ${JSON.stringify(alteStartdatei)};
 window.MK_STARTDATEI_SCHUELER = ${JSON.stringify(schuelerStart)};
 window.MK_STARTDATEI_LEHRER = ${JSON.stringify(lehrerStart)};
 `;

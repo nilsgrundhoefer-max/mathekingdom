@@ -26,7 +26,7 @@ const BACKUP_ABSTAND = 60 * 60000;
 const z = {
   lehrer: null, daten: null, klasse: null, ordner: null, pool: null, index: null,
   staende: [], unbekannt: [], warnungen: [], klassendateiText: null, aktualisiert: null, letztesBackup: null,
-  ansicht: 'start', tab: 'stunde', ls: null, schueler: null, fehler: null, backups: null, backupGewaehlt: null,
+  ansicht: 'start', tab: 'stunde', ls: null, schueler: null, fehler: null,
   overlay: null, sitzplanOffen: false, sitzGewaehlt: null, gesehen: new Set(), akutOffen: new Set(), pfadKapitel: null,
   // Mit Schulverzeichnis (ADR 0024): { schueler, lehrer, kuerzel, verzeichnis, schuljahr }. Ohne: alte Lehrerdaten in einer Datei.
   schule: null, klasseText: null, alleCodes: [], andereOffen: [], wahl: null,
@@ -51,13 +51,11 @@ const lernzieltext = (id) => A.lernzieleMitAufgaben(z.pool, z.index).find((l) =>
 
 // ---------- Gemerkte Ordner ----------
 const gemerkt = gemerkteOrdner('mathekingdom-lehrer');
-const merke = (schluessel, handle) => gemerkt.merke(schluessel, handle);
-const erinnere = (schluessel) => gemerkt.hole(schluessel);
 // Mit Schulverzeichnis zwei Ordnersätze, etwa Schule und zu Hause (Version 0.47, ADR 0040).
 const saetze = ordnersaetze(gemerkt, ['schule-schueler', 'schule-lehrer']);
 
 // ---------- Dateien ----------
-// Ohne Schulverzeichnis steht alles in den Lehrerdaten. Mit Schulverzeichnis gehören Schlüssel und Protokoll der
+// In der Beispielklasse steht alles in den Lehrerdaten im Browser. Mit Schulverzeichnis gehören Schlüssel und Protokoll der
 // Lehrkraft (<Kürzel>/lehrer.json), Namensliste, PINs und Einstellungen der Klasse (Schuljahr/Klasse/klasse.json).
 async function speichereLehrer() {
   if (!z.schule) return z.lehrer.schreibe(LEHRERDATEN, JSON.stringify(z.daten, null, 1));
@@ -113,18 +111,13 @@ function aendere(tun) {
   return schlange;
 }
 
+// Nur noch für die Beispielklasse (Speicher im Browser). Den Einzelbetrieb mit eigenem Ordner auf dem Lehrerlaufwerk gibt
+// es seit 0.120 nicht mehr (ADR 0102): Im Unterricht startet das Dashboard immer über die Startdatei vom Administrator.
 async function oeffneLehrer(ablage) {
   z.lehrer = ablage;
   const text = await ablage.lies(LEHRERDATEN);
   z.daten = text ? JSON.parse(text) : { version: 1, schluessel: await K.erzeugeSchluessel(), klassen: {} };
   if (!text) await speichereDaten();
-  if (!ablage.demo) {
-    const e = P.starteintrag({ t: jetzt(), version: versionstext(), dashboard: window.MK_QUELLE ?? 'ohne-netz', grund: window.MK_GRUND, browser: P.browserName(navigator.userAgent) });
-    await notiere(e.art, e.text);
-  }
-  // Kopie des gerade geladenen Dashboards für Tage ohne Internet (ADR 0011).
-  if (window.MK_LEHRER_PAKET && !ablage.demo) await ablage.schreibe(`${S.SYSTEMORDNER}/lehrer-paket.js`, window.MK_LEHRER_PAKET)
-    .catch((e) => notiere('problem', `Kopie des Dashboards aufs Lehrerlaufwerk fehlgeschlagen: ${e.message}`));
   z.ansicht = 'klassen'; z.fehler = null; male();
 }
 
@@ -201,9 +194,6 @@ async function oeffneKlasse(klasse, ablage) {
   // Kopien für den Unterricht ohne Internet. Ein Fehlschlag kommt nur ins Betriebsprotokoll und hält das Öffnen nicht auf.
   await ablage.schreibe(`${S.SYSTEMORDNER}/klasse-${stufe}.json`, JSON.stringify(pool))
     .catch((e) => notiere('problem', `Kopie der Aufgaben in den Klassenordner fehlgeschlagen: ${e.message}`, klasse));
-  // Nur die alte Startdatei (bis 0.20) liest die Kopie im Klassenordner; im Schulbetrieb liegt sie im Mathekingdom-Ordner.
-  if (window.MK_SCHUELER_JS && !z.schule) await ablage.schreibe(`${S.SYSTEMORDNER}/schueler-dashboard.js`, window.MK_SCHUELER_JS)
-    .catch((e) => notiere('problem', `Kopie des Schüler-Dashboards in den Klassenordner fehlgeschlagen: ${e.message}`, klasse));
   clearInterval(takt);
   schritt(`Klassendatei ${klasse} schreiben`);
   await speichereDaten();
@@ -325,12 +315,6 @@ async function sichere() {
   kl().letztesBackup = d.toISOString();
   await speichereDaten();
 }
-async function stelleWiederHer(stempel, code) {
-  await B.stelleStandWiederHer({ backupOrdner: await backupOrdner(), stempel, code, klassenordner: z.ordner });
-  await lade();
-  z.warnungen.unshift(`${uhr(Date.now())} Uhr: Speicherstand von ${name(code)} aus dem Backup ${stempel} wiederhergestellt.`);
-  male();
-}
 
 // ---------- Herunterladen und Drucken ----------
 function ladeHerunter(dateiname, inhalt, typ) {
@@ -350,8 +334,7 @@ function drucke(...inhalt) {
   window.print();
 }
 function ladeStartdatei() {
-  if (z.schule) return ladeHerunter('Mathekingdom.html', SCH.fuelleStartdatei(window.MK_STARTDATEI_SCHUELER, { SCHLUESSEL: z.schule.verzeichnis.admin, PFAD: z.schule.verzeichnis.pfade?.schueler || null }), 'text/html');
-  ladeHerunter('Mathekingdom.html', window.MK_STARTDATEI.replace('/*SCHLUESSEL*/null', JSON.stringify(z.daten.schluessel.oeffentlich)), 'text/html');
+  ladeHerunter('Mathekingdom.html', SCH.fuelleStartdatei(window.MK_STARTDATEI_SCHUELER, { SCHLUESSEL: z.schule.verzeichnis.admin, PFAD: z.schule.verzeichnis.pfade?.schueler || null }), 'text/html');
 }
 
 // ---------- Rahmen ----------
@@ -394,7 +377,7 @@ function male() {
         z.ansicht === 'klasse' && h('button', { class: 'schlicht hell rund', id: 'erste-stunde', title: 'Erste Stunde mit dieser Klasse', 'aria-label': 'Erste Stunde mit dieser Klasse', onclick: () => { z.ersteStunde = true; male(); } }, '?'),
         z.schule && laufwerkSchild(laufwerkEintraege(), { offen: z.laufwerkPanel, umschalten: () => { z.laufwerkPanel = !z.laufwerkPanel; male(); }, waehle: andererOrdner })),
       z.ansicht === 'klasse' && h('nav', { class: 'tabs bereiche' }, bereiche().map(([id, titel]) => h('button', { class: z.tab === id ? 'aktiv' : '', 'data-tab': id,
-        onclick: () => { z.tab = id; z.ansichtOffen = false; if (id === 'auswerten') z.ls = { art: 'klasse' }; if (id === 'verwalten') z.backups = null; male(); window.scrollTo?.(0, 0); } }, titel)))),
+        onclick: () => { z.tab = id; z.ansichtOffen = false; if (id === 'auswerten') z.ls = { art: 'klasse' }; male(); window.scrollTo?.(0, 0); } }, titel)))),
     z.fehler && h('div', { class: 'meldung fehler', role: 'alert' }, z.fehler),
     h('main', { class: `ansicht-${z.ansicht}${z.ansicht === 'klasse' ? ` bereich-${z.tab}` : ''}` }, ansichten[z.ansicht]()),
     z.ansicht === 'klasse' && z.overlay && kl().namen[z.overlay] && overlay(),
@@ -420,21 +403,13 @@ function spielpauseSchalter() {
   return h('label', { class: 'schalter' }, h('input', { id: 'spielpause', type: 'checkbox', checked: e.spielpause, onchange: (ev) => aendere((k) => { k.einst.spielpause = ev.target.checked; }) }), ' Spielpause jetzt');
 }
 
+// Ohne Startdatei vom Administrator (etwa die Datei ohne Netz) gibt es seit 0.120 nur die Beispielklasse (ADR 0102).
 function start() {
   if (window.MK_SCHULE) return startSchule();
-  const knopf = h('button', { class: 'haupt', id: 'lehrerordner', onclick: async () => {
-    try { const a = await S.waehleOrdner(); await merke('lehrer', a.handle); await oeffneLehrer(a); }
-    catch (e) { if (e.name !== 'AbortError') { z.fehler = e.message; male(); } }
-  } }, 'Ordner auf dem Lehrerlaufwerk wählen');
-  const weiter = h('span', {});
-  erinnere('lehrer').then((handle) => {
-    if (handle) weiter.append(h('button', { class: 'haupt', id: 'weiter', onclick: async () => { if (await erlaube(handle)) oeffneLehrer(S.ordnerAblage(handle)); } }, `Weiter mit Ordner „${handle.name}“`));
-  });
   return h('section', { class: 'karte schmal' },
     h('h1', {}, 'Willkommen'),
-    h('p', {}, 'Wähle einen Ordner auf deinem Lehrerlaufwerk. Dort liegen die Namenslisten, dein Schlüssel für die Klassendateien und die Backups. Schüler dürfen auf diesen Ordner keinen Zugriff haben.'),
-    S.kannOrdner() ? h('div', { class: 'reihe' }, weiter, knopf) : h('p', { class: 'fehlertext' }, 'Dieser Browser kann nicht in Ordnern speichern. Öffne die Datei bitte mit Edge oder Chrome.'),
-    h('button', { class: 'schlicht', id: 'beispiel', onclick: starteBeispiel }, 'Mit einer Beispielklasse ausprobieren'));
+    h('p', {}, 'Im Unterricht öffnest du Mathekingdom mit deiner Startdatei. Sie liegt auf dem Lehrertauschlaufwerk im Ordner mit deinem Kürzel, der Administrator erstellt sie im Administrator-Dashboard.'),
+    h('button', { class: 'haupt', id: 'beispiel', onclick: starteBeispiel }, 'Mit einer Beispielklasse ausprobieren'));
 }
 
 // Erster Start mit Schulverzeichnis: Kürzel (aus der Startdatei), dann einmal die beiden Mathekingdom-Ordner.
@@ -562,15 +537,8 @@ async function starteBeispiel() {
 
 function klassen() {
   if (z.schule) return klassenSchule();
-  const eingabe = h('input', { id: 'neue-klasse', type: 'text', placeholder: 'z. B. 5a', size: 6, maxLength: 3 });
-  const oeffne = async (klasse) => {
-    try {
-      let handle = await erinnere(`klasse-${klasse}`);
-      if (!handle || !(await erlaube(handle))) handle = (await S.waehleOrdner()).handle;
-      await merke(`klasse-${klasse}`, handle);
-      await oeffneKlasse(klasse, S.ordnerAblage(handle));
-    } catch (e) { if (e.name !== 'AbortError') { z.fehler = e.message; male(); } }
-  };
+  // Ohne Schulverzeichnis nur die Beispielklasse: Sie wird beim Öffnen neu angelegt.
+  const oeffne = () => starteBeispiel();
   const z0 = zuletzt(), wann = (k) => z0[`|${k}`] ?? '';
   const namen = Object.keys(z.daten.klassen).sort((a, b) => wann(b).localeCompare(wann(a)) || a.localeCompare(b));
   const info = (k) => {
@@ -581,14 +549,7 @@ function klassen() {
   return h('section', { class: 'klassenwahl-seite' },
     h('h1', {}, 'Welche Klasse unterrichtest du jetzt?'),
     h('p', { class: 'klein' }, 'Danach wählst du das Kapitel, an dem die Klasse gerade arbeitet.'),
-    namen.length ? h('div', { class: 'klassenkarten' }, namen.map((k) => klassenKarte(k, info(k), false, oeffne))) : h('p', {}, 'Noch keine Klasse eingerichtet.'),
-    h('h2', {}, 'Neue Klasse einrichten'),
-    h('p', { class: 'klein' }, 'Gib den Namen der Klasse ein und wähle danach ihren Ordner auf dem Klassenlaufwerk. Der Ordner muss genauso heißen wie die Klasse.'),
-    h('div', { class: 'reihe' }, eingabe, h('button', { class: 'haupt', id: 'klasse-anlegen', onclick: () => {
-      const k = eingabe.value.trim().toLowerCase();
-      if (!/^\d{1,2}[a-z]$/.test(k)) { z.fehler = 'Ein Klassenname sieht so aus: 5a.'; return male(); }
-      oeffne(k);
-    } }, 'Klassenordner wählen')));
+    h('div', { class: 'klassenkarten' }, namen.map((k) => klassenKarte(k, info(k), false, oeffne))));
 }
 
 // Version 0.111 (ADR 0095): Klassenwahl als Karten. Kapitel und Schülerzahl liest das Dashboard aus den Klassendaten nach,
@@ -2128,7 +2089,7 @@ function schuelerListe(code) {
       h('span', {}, name(c)), m && h('i', { class: `listenmarke ${m[0]}`, title: m[1], 'aria-label': m[1] }, m[2])); })));
 }
 function lernstandSchueler(code) {
-  const notiz = h('textarea', { rows: 3, placeholder: z.schule ? 'Notiz, für alle Lehrkräfte der Klasse' : 'Notiz, nur für dich', value: kl().notizen[code] ?? '',
+  const notiz = h('textarea', { rows: 3, placeholder: 'Notiz, für alle Lehrkräfte der Klasse', value: kl().notizen[code] ?? '',
     onchange: (ev) => { const text = ev.target.value; aendere((k) => { k.notizen[code] = text; if (z.schule) (k.notizVon ??= {})[code] = z.schule.kuerzel; }); } });
   return h('div', { class: 'auswerten-schueler' },
     schuelerListe(code),
@@ -2402,7 +2363,7 @@ function schuelerAbschnitt() {
   const codes = Object.keys(kl().namen).sort((a, b) => name(a).localeCompare(name(b), 'de'));
   return h('div', {},
     h('section', { class: 'karte' }, h('h2', {}, 'Namensliste und Schülercodes'),
-      erklaerung(z.schule ? 'Namen und PINs liegen auf dem Lehrertauschlaufwerk, für alle Lehrkräfte der Klasse.' : 'Namen und PINs bleiben in deinem Ordner auf dem Lehrerlaufwerk.',
+      erklaerung('Namen und PINs liegen auf dem Lehrertauschlaufwerk, für alle Lehrkräfte der Klasse.',
         'Im Klassenordner der Schüler stehen nur die Codes und zu jeder PIN ein Prüfwert.'),
       codes.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
         h('thead', {}, h('tr', {}, ['Name', 'Schülercode', 'PIN', 'Zielniveau', '', ''].map((t) => h('th', {}, t)))),
@@ -2416,8 +2377,8 @@ function schuelerAbschnitt() {
           for (const n of liste.value.split('\n').map((x) => x.trim()).filter(Boolean)) k.namen[A.erzeugeCode(z.klasse, [...Object.keys(k.namen), ...z.alleCodes])] = n;
         }) }, 'Codes erzeugen'),
         codes.length > 0 && h('button', { class: 'schlicht', id: 'kaertchen', onclick: () => drucke(h('div', { class: 'kaertchen' }, codes.map((c) => h('div', {}, h('small', {}, 'Mathekingdom · Dein Schülercode'), h('b', {}, c), h('small', {}, 'Deine PIN'), h('b', { class: 'pin' }, kl().pins?.[c]?.pin ?? ''), h('span', {}, name(c)))))) }, 'Code-Kärtchen drucken'))),
-    h('section', { class: 'karte' }, h('h2', {}, 'Startdatei für die Schüler'),
-      erklaerung('Diese Datei kommt einmal auf jedes Schülerlaufwerk.', z.schule ? 'Sie ist für alle Schüler der Schule gleich und enthält den öffentlichen Schlüssel des Administrators. Normalerweise verteilt sie der Administrator.' : 'Sie enthält deinen öffentlichen Schlüssel: Damit erkennen die Schüler-Dashboards, ob die Klassendatei wirklich von dir stammt.'),
+    z.schule && h('section', { class: 'karte' }, h('h2', {}, 'Startdatei für die Schüler'),
+      erklaerung('Diese Datei kommt einmal auf jedes Schülerlaufwerk.', 'Sie ist für alle Schüler der Schule gleich und enthält den öffentlichen Schlüssel des Administrators. Normalerweise verteilt sie der Administrator.'),
       h('button', { class: 'haupt', id: 'startdatei', onclick: ladeStartdatei }, 'Startdatei herunterladen')));
 }
 function kapitelUndTore() {
@@ -2464,14 +2425,14 @@ function pruefungen() {
     einstiegKarte());
 }
 // Ohne Schulverzeichnis gibt es keinen Administrator: Backup und Protokoll bleiben dann bei der Lehrkraft.
-const sicherungAbschnitt = () => h('div', {}, sicherung(), protokollKarte());
-const VERWALTEN = [['schueler', 'Schüler und Codes', schuelerAbschnitt], ['kapitel', 'Kapitel und Tore', kapitelUndTore], ['spielregeln', 'Spielregeln', spielregeln], ['pruefungen', 'Kapitelstart und Vorausarbeiten', pruefungen], ['sicherung', 'Backup und Protokoll', sicherungAbschnitt]];
+// Backups und Betriebsprotokoll liegen im Administrator-Dashboard (ADR 0025); die eigene Seite des Einzelbetriebs ist seit 0.120 weg.
+const VERWALTEN = [['schueler', 'Schüler und Codes', schuelerAbschnitt], ['kapitel', 'Kapitel und Tore', kapitelUndTore], ['spielregeln', 'Spielregeln', spielregeln], ['pruefungen', 'Kapitelstart und Vorausarbeiten', pruefungen]];
 function bereichVerwalten() {
-  const seiten = VERWALTEN.filter(([id]) => id !== 'sicherung' || !z.schule);
+  const seiten = VERWALTEN;
   const aktiv = seiten.find(([id]) => id === z.abschnitt) ?? seiten[0];
   return h('div', { class: 'verwalten' },
     h('nav', { class: 'seitenliste abschnitte', 'aria-label': 'Verwalten' },
-      seiten.map(([id, titel]) => h('button', { class: aktiv[0] === id ? 'aktiv' : '', 'data-abschnitt': id, 'aria-current': aktiv[0] === id ? 'page' : null, onclick: () => { z.abschnitt = id; z.backups = null; male(); window.scrollTo?.(0, 0); } }, titel)),
+      seiten.map(([id, titel]) => h('button', { class: aktiv[0] === id ? 'aktiv' : '', 'data-abschnitt': id, 'aria-current': aktiv[0] === id ? 'page' : null, onclick: () => { z.abschnitt = id; male(); window.scrollTo?.(0, 0); } }, titel)),
       h('p', { class: 'klein' }, 'Selten gebraucht. In der Stunde reicht der Bereich Stunde.')),
     h('div', { class: 'verwalten-inhalt' }, aktiv[2]()));
 }
@@ -2619,58 +2580,9 @@ function expeditionKarte() {
 }
 
 // ---------- Betriebsprotokoll (ADR 0013) ----------
-function protokollKarte() {
-  const alle = P.sammle(z.staende, z.daten.protokoll, z.klasse, name);
-  const nurProbleme = z.protokollNurProbleme ?? false;
-  const zeilen = (nurProbleme ? alle.filter((e) => e.art === 'problem') : alle).slice(0, 100);
-  const probleme = alle.filter((e) => e.art === 'problem').length;
-  return h('section', { class: 'karte', id: 'protokoll' }, h('h2', {}, 'Protokoll'),
-    erklaerung('Technische Ereignisse aus allen Speicherständen und von diesem Dashboard. Lerndaten stehen hier nicht.', 'Zum Beispiel woher das Dashboard geladen wurde, welche Version lief und was schiefging, etwa GitHub nicht erreichbar oder Speichern fehlgeschlagen.'),
-    h('p', {}, alle.length ? `${alle.length} Einträge, davon ${probleme} Probleme.` : 'Noch keine Einträge.'),
-    alle.length > 0 && h('div', { class: 'reihe' },
-      h('label', {}, h('input', { type: 'checkbox', id: 'protokoll-probleme', checked: nurProbleme, onchange: (ev) => { z.protokollNurProbleme = ev.target.checked; document.getElementById('protokoll').replaceWith(protokollKarte()); } }), ' Nur Probleme'),
-      h('button', { class: 'schlicht', id: 'protokoll-export', onclick: () => ladeHerunter(`Mathekingdom_Protokoll_${z.klasse}_${heute()}.txt`, P.alsText(alle, z.klasse, jetzt()), 'text/plain;charset=utf-8') }, 'Protokoll als Textdatei speichern')),
-    zeilen.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
-      h('thead', {}, h('tr', {}, ['Zeit', 'Wer', 'Art', 'Ereignis'].map((t) => h('th', {}, t)))),
-      h('tbody', {}, zeilen.map((e) => h('tr', { class: e.art === 'problem' ? 'problem' : '' },
-        h('td', { style: 'white-space:nowrap' }, new Date(e.t).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })),
-        h('td', { style: 'white-space:nowrap' }, e.wer), h('td', { class: e.art === 'problem' ? 'fehlertext' : '' }, P.ART_TEXT[e.art] ?? e.art), h('td', {}, e.text)))))),
-    alle.length > zeilen.length && h('p', { class: 'klein' }, 'Gezeigt werden die neuesten 100. Die Textdatei enthält alle.'));
-}
-
-// ---------- Backup ----------
-function sicherung() {
-  if (z.backups === null) {
-    // Nur diesen Teil nachzeichnen, damit angefangene Eingaben stehen bleiben.
-    const platz = h('section', { class: 'karte' }, h('p', {}, 'Lade Backups …'));
-    backupOrdner().then((o) => o.ordnernamen()).then((n) => { z.backups = n.sort().reverse(); if (platz.isConnected) platz.replaceWith(sicherung()); });
-    return platz;
-  }
-  const letztes = kl().letztesBackup;
-  const alt = letztes && Date.now() - new Date(letztes) > 7 * 86400000;
-  const gewaehlt = z.backupGewaehlt ?? z.backups[0];
-  return h('section', { class: 'karte' }, h('h2', {}, 'Backup'),
-    h('p', {}, z.schule ? `Solange dieses Dashboard offen ist, werden alle Speicherstände, die Klassendatei und die Klassendaten stündlich in den Ordner „backup“ der Klasse auf dem Lehrertauschlaufwerk kopiert (${z.schule.schuljahr}/${z.klasse}/backup).` : 'Solange dieses Dashboard offen ist, werden alle Speicherstände, die Klassendatei und deine Lehrerdaten stündlich in den Ordner „backup“ auf deinem Lehrerlaufwerk kopiert.'),
-    h('p', { class: alt ? 'fehlertext' : '' }, letztes ? `Letztes Backup: ${new Date(letztes).toLocaleString('de-DE')}${alt ? '. Das ist älter als eine Woche.' : ''}` : 'Es gibt noch kein Backup.'),
-    h('button', { class: 'haupt', id: 'backup', onclick: async () => { await sichere(); z.backups = null; male(); } }, 'Jetzt sichern'),
-    z.backups.length > 0 && h('div', {}, h('h3', {}, 'Einen Speicherstand wiederherstellen'),
-      h('p', { class: 'klein' }, 'Der Speicherstand des Schülers im Klassenordner wird durch die gesicherte Fassung ersetzt. Der Schüler sollte dabei nicht angemeldet sein.'),
-      h('div', { class: 'reihe' },
-        h('label', {}, 'Backup vom ', h('select', { id: 'backup-wahl', onchange: (ev) => { z.backupGewaehlt = ev.target.value; } }, z.backups.map((b) => h('option', { value: b, selected: b === gewaehlt }, b.replace('_', ' um ').replace(/-(\d\d)$/, ':$1'))))),
-        h('label', {}, 'Schüler ', h('select', { id: 'backup-schueler' }, Object.keys(kl().namen).sort((a, b) => name(a).localeCompare(name(b), 'de')).map((c) => h('option', { value: c }, name(c))))),
-        h('button', { class: 'schlicht', id: 'wiederherstellen', onclick: async () => {
-          const code = document.getElementById('backup-schueler').value, stempel = document.getElementById('backup-wahl').value;
-          try { if (confirm(`Speicherstand von ${name(code)} auf das Backup ${stempel} zurücksetzen?`)) await stelleWiederHer(stempel, code); }
-          catch { z.fehler = `In diesem Backup gibt es keinen Speicherstand von ${name(code)}.`; male(); }
-        } }, 'Wiederherstellen'))));
-}
-
 // ---------- Start ----------
 if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
   document.head.append(h('style', {}, schuelerStil.replace(/^body \{[^}]*\}$/m, '') + stil + VERSION_STIL + LAUFWERK_STIL + PROBEDRUCK_STIL));
-  // Kam das Dashboard als Kopie vom Lehrerlaufwerk, ist der Ordner schon gewählt.
-  if (window.MK_LEHRER_ORDNER) merke('lehrer', window.MK_LEHRER_ORDNER).then(() => oeffneLehrer(S.ordnerAblage(window.MK_LEHRER_ORDNER)))
-    .catch((e) => { z.fehler = e.message; male(); });
-  else male();
+  male();
 }

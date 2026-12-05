@@ -9,20 +9,40 @@ const text = readFileSync(new URL('../aufgabenpool/klasse-5.json', import.meta.u
 const frisch = () => JSON.parse(text);
 const anzahl = frisch().aufgaben.length;
 
+// Schnell, aber ohne Lücke (Version 0.120): Nach einer Änderung an Aufgabe i wird nur ihr Lernziel geprüft, nicht der ganze Pool,
+// und nur dieses Lernziel wird kopiert. Der Teilpool meldet von sich aus Dinge wie „0 Aufgaben statt 6“ für die übrigen Lernziele;
+// gezählt wird nur eine Meldung, die der unveränderte Teilpool nicht hat. Den ganzen unveränderten Pool prüft der erste Test.
+const basis = frisch();
+const grundmeldungen = new Map();
+// Ändert Aufgabe i in einer Kopie ihres Lernziels. Ergebnis: undefined (Aufgabe passt nicht), true (gemeldet) oder false.
+function probe(i, aendere) {
+  const lz = basis.aufgaben[i].lernziel;
+  const nummern = basis.aufgaben.flatMap((a, j) => (a.lernziel === lz ? [j] : []));
+  const aufgaben = structuredClone(nummern.map((j) => basis.aufgaben[j]));
+  if (!grundmeldungen.has(lz)) grundmeldungen.set(lz, new Set(pruefePool({ ...basis, aufgaben }).fehler));
+  if (aendere(aufgaben[nummern.indexOf(i)]) === false) return undefined;
+  const vorher = grundmeldungen.get(lz);
+  return pruefePool({ ...basis, aufgaben }).fehler.some((f) => !vorher.has(f));
+}
+
 test('Der Pool besteht die Prüfung, und fast jede Aufgabe ist nachgerechnet', () => {
   const pool = frisch();
   assert.deepEqual(pruefePool(pool).fehler, []);
   assert.ok(pool.aufgaben.filter((a) => a.nachweis).length >= anzahl * 0.95);
 });
 
+test('Eine unveränderte Aufgabe meldet im Teilpool nichts Neues', () => {
+  for (let i = 0; i < anzahl; i += 97) assert.equal(probe(i, () => {}), false, basis.aufgaben[i].id);
+});
+
 // Baut in jede `schritt`-te Aufgabe einen Fehler ein und zählt, wie oft der Prüfer ihn meldet.
 function quote(aendere, schritt = 7) {
   let alle = 0, gemeldet = 0; const durch = [];
   for (let i = 0; i < anzahl; i += schritt) {
-    const pool = frisch(), a = pool.aufgaben[i];
-    if (aendere(a) === false) continue;
+    const ergebnis = probe(i, aendere);
+    if (ergebnis === undefined) continue;
     alle++;
-    if (pruefePool(pool).fehler.length) gemeldet++; else durch.push(a.id);
+    if (ergebnis) gemeldet++; else durch.push(basis.aufgaben[i].id);
   }
   return { alle, gemeldet, durch };
 }
@@ -88,27 +108,27 @@ test('Zahlenmauer, Malkreuz und Rechenraster: falsche Steine, Felder und Zahlen 
     assert.ok(stellen.length >= 5, `${art}: nur ${stellen.length} Aufgaben`);
     for (const i of stellen) {
       // Ein Eingabefeld mit falscher Lösung.
-      let pool = frisch(), a = pool.aufgaben[i];
-      const l = Object.values(a.luecken); l[0].loesung += 1;
-      assert.ok(pruefePool(pool).fehler.length > 0, `${a.id}: falsches Eingabefeld nicht gemeldet`);
+      const id = basis.aufgaben[i].id;
+      assert.ok(probe(i, (a) => { Object.values(a.luecken)[0].loesung += 1; }), `${id}: falsches Eingabefeld nicht gemeldet`);
       // Eine vorgegebene Zahl in der Tabelle verändert.
-      pool = frisch(); a = pool.aufgaben[i];
-      const zeile = a.tabelle.zeilen.find((z) => z.some((c) => typeof c === 'string' && /^\d+$/.test(c)));
-      if (!zeile) continue;
-      const k = zeile.findIndex((c) => typeof c === 'string' && /^\d+$/.test(c));
-      zeile[k] = String(Number(zeile[k]) + 1);
-      assert.ok(pruefePool(pool).fehler.length > 0, `${a.id}: veränderte Zahl ${zeile[k]} nicht gemeldet`);
+      const veraendert = probe(i, (a) => {
+        const zeile = a.tabelle.zeilen.find((z) => z.some((c) => typeof c === 'string' && /^\d+$/.test(c)));
+        if (!zeile) return false;
+        const k = zeile.findIndex((c) => typeof c === 'string' && /^\d+$/.test(c));
+        zeile[k] = String(Number(zeile[k]) + 1);
+      });
+      assert.ok(veraendert !== false, `${id}: veränderte Zahl nicht gemeldet`);
     }
   }
 });
 
 test('Kapitel 1 Daten: falsche Striche, Säulen, Achsen und Antworten fallen auf', () => {
   const kap1 = frisch().aufgaben.map((a, i) => [a, i]).filter(([a]) => a.lernziel.startsWith('5.1.'));
-  const meldet = (i, aendere) => { const pool = frisch(); aendere(pool.aufgaben[i]); return pruefePool(pool).fehler.length > 0; };
+  const meldetNach = (i, aendere) => probe(i, aendere);
   const alle = (filter, aendere, name) => {
     const stellen = kap1.filter(([a]) => filter(a));
     assert.ok(stellen.length >= 5, `${name}: nur ${stellen.length} Aufgaben`);
-    for (const [a, i] of stellen) assert.ok(meldet(i, aendere), `${a.id}: ${name} nicht gemeldet`);
+    for (const [a, i] of stellen) assert.ok(meldetNach(i, aendere), `${a.id}: ${name} nicht gemeldet`);
   };
   alle((a) => a.format === 'strichliste', (a) => { a.zeilen[0].loesung += 1; }, 'Strichliste mit einem Strich zu viel');
   alle((a) => a.format === 'strichliste' && ['F', 'G'].includes(a.niveau), (a) => { a.buendeln = 'selbst'; }, 'selbst bündeln auf F oder G');
@@ -127,11 +147,11 @@ test('Kapitel 1 Daten: falsche Striche, Säulen, Achsen und Antworten fallen auf
 
 test('Kapitel 5 Geometrie: verschobene Punkte, falsche Linien und falsch benannte Figuren fallen auf', () => {
   const kap5 = frisch().aufgaben.map((a, i) => [a, i]).filter(([a]) => a.lernziel.startsWith('5.5.'));
-  const meldet = (i, aendere) => { const pool = frisch(); aendere(pool.aufgaben[i]); return pruefePool(pool).fehler.length > 0; };
+  const meldetNach = (i, aendere) => probe(i, aendere);
   const alle = (filter, aendere, name, mindestens = 10) => {
     const stellen = kap5.filter(([a]) => filter(a));
     assert.ok(stellen.length >= mindestens, `${name}: nur ${stellen.length} Aufgaben`);
-    for (const [a, i] of stellen) assert.ok(meldet(i, aendere), `${a.id}: ${name} nicht gemeldet`);
+    for (const [a, i] of stellen) assert.ok(meldetNach(i, aendere), `${a.id}: ${name} nicht gemeldet`);
   };
   const frei = (a, p) => !a.loesung.some((q) => q[0] === p[0] && q[1] === p[1]);
   // Gitterzeichnen mit Punkten: Ein Punkt der Lösung rutscht ein Kästchen weiter.

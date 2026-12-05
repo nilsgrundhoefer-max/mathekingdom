@@ -10,7 +10,7 @@ Die Datei wird nicht von Hand geschrieben, sondern erzeugt:
 node tools/erzeuge-klasse-5.mjs   # schreibt aufgabenpool/klasse-5.json
 node tools/erzeuge-klasse-6.mjs   # schreibt aufgabenpool/klasse-6.json, braucht die Datei der Klasse 5 für die Vorstufe
 node tools/pruefe-pool.mjs [Datei] # prüft Aufbau, Abdeckung und rechnet Rechenaufgaben nach (ohne Angabe: Klasse 5)
-node tools/uebersicht.mjs [6]     # schreibt docs/aufgaben-klasse-5-pilot.md oder docs/aufgaben-klasse-6.md zur Durchsicht
+node tools/uebersicht.mjs [6]     # schreibt build/aufgaben-klasse-5.md oder build/aufgaben-klasse-6.md zur Durchsicht (nicht eingecheckt)
 ```
 
 `npm run pool` erledigt alles für beide Klassenstufen. Bilderbogen und Layoutprüfung wählen die Datei nach dem Kapitelanfang: `node tools/bilderbogen.mjs 6.1.` und `node tools/pruefe-layout.mjs 6.1.`.

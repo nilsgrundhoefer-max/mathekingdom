@@ -133,11 +133,16 @@ test('Der Pool der Klasse 6 besteht die Prüfung, jede Aufgabe ist nachgerechnet
 
 test('Der Prüfer meldet eine falsche Lösung und eine veränderte Vorstufe', () => {
   let alle = 0, gemeldet = 0;
+  // Seit 0.120 nur das Lernziel der veränderten Aufgabe prüfen (wie tests/pruefer.test.js): gezählt wird eine neue Meldung.
+  const grund = new Map();
   for (let i = 0; i < pool.aufgaben.length; i += 5) {
-    const p = lies(6), a = p.aufgaben[i];
-    if (a.format !== 'zahl') continue;
+    if (pool.aufgaben[i].format !== 'zahl') continue;
+    const lz = pool.aufgaben[i].lernziel;
+    const aufgaben = structuredClone(pool.aufgaben.filter((x) => x.lernziel === lz));
+    if (!grund.has(lz)) grund.set(lz, new Set(pruefePool({ ...pool, aufgaben }, [fuenf]).fehler));
+    const a = aufgaben.find((x) => x.id === pool.aufgaben[i].id);
     a.loesung = Number(a.loesung) + 1; alle++;
-    if (pruefePool(p, [fuenf]).fehler.length) gemeldet++;
+    if (pruefePool({ ...pool, aufgaben }, [fuenf]).fehler.some((f) => !grund.get(lz).has(f))) gemeldet++;
   }
   assert.ok(alle >= 4 && gemeldet === alle, `${gemeldet} von ${alle} gemeldet`);
   const p = lies(6); p.vorstufe.aufgaben[0].text += ' Zusatz.';

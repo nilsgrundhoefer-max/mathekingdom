@@ -1,6 +1,7 @@
 // Fährt das gebaute Schüler-Dashboard in einem echten Browser durch.
 // Aufruf: node tools/baue.mjs && node tests/browser.mjs   (braucht Playwright)
 import { createRequire } from 'node:module';
+import { richteSchuleEin } from './schulbetrieb.mjs';
 import { createServer } from 'node:http';
 import { readFileSync, mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
@@ -852,43 +853,6 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.close();
 }
 
-// ---------- 3. Startdatei ohne Netz: Dashboard und Pool kommen aus dem Klassenordner ----------
-{
-  const kontext = await browser.newContext({ viewport: { width: 1200, height: 800 } });
-  const seite = await kontext.newPage();
-  await seite.route(/github\.io/, (r) => r.abort());
-  await seite.addInitScript(ordnerErsatz('5a'));
-  await seite.goto(`${basis}dist/Mathekingdom.html`);
-  await seite.evaluate(async ([dashboard, poolText]) => {
-    const ordner = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a', { create: true });
-    const system = await ordner.getDirectoryHandle('_mathekingdom', { create: true });
-    for (const [name, text] of [['schueler-dashboard.js', dashboard], ['klasse-5.json', poolText]]) {
-      const strom = await (await system.getFileHandle(name, { create: true })).createWritable();
-      await strom.write(text); await strom.close();
-    }
-  }, [readFileSync(new URL('dist/schueler-dashboard.js', wurzel), 'utf8'), JSON.stringify(pool)]);
-  await seite.waitForSelector('#mk-ordner');
-  await foto(seite, 'startdatei-ohne-netz');
-  await seite.click('#mk-ordner');
-  await seite.waitForSelector('#code');
-  await seite.fill('#code', '5A-K4M2');
-  await seite.click('#ordner');
-  await seite.waitForSelector('.regionen', { timeout: 15000 });
-  // Betriebsprotokoll: Der Start aus der Kopie steht als Problem mit Grund im Speicherstand.
-  const betrieb = await seite.evaluate(async () => {
-    const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
-    for (let i = 0; i < 40; i++) {
-      try { const s = JSON.parse(await (await (await o.getFileHandle('5A-K4M2.json')).getFile()).text()); if (s.betrieb?.length) return s.betrieb; } catch { /* noch nicht geschrieben */ }
-      await new Promise((r) => setTimeout(r, 250));
-    }
-    return [];
-  });
-  assert.equal(betrieb[0]?.art, 'problem');
-  assert.match(betrieb[0].text, /Kopie im Klassenordner/);
-  assert.match(betrieb[0].text, /Grund: GitHub/);
-  await kontext.close();
-}
-
 // ---------- 4. Lehrer-Dashboard mit Beispielklasse, als lokale Datei ----------
 {
   const seite = await browser.newPage({ viewport: { width: 1400, height: 900 } });
@@ -1155,32 +1119,20 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(seite, 'lehrer-klasse');
   await seite.click('#kaertchen');
   assert.equal(await seite.locator('#mk-druck .kaertchen > div').count(), 14);
-  await seite.click('[data-abschnitt=sicherung]');
-  await seite.click('#backup');
-  await seite.waitForSelector('#backup-wahl');
-  await foto(seite, 'lehrer-backup');
+  // Backup und Protokoll liegen seit 0.120 nur im Administrator-Dashboard, auch in der Beispielklasse gibt es die Seite nicht.
+  assert.equal(await seite.locator('[data-abschnitt=sicherung]').count(), 0);
   assert.deepEqual(fehler, []);
   await seite.close();
 }
 
 // ---------- 5. Lehrkraft und Schüler arbeiten im selben Klassenordner ----------
+// Seit 0.120 (ADR 0102) gibt es keinen Einzelbetrieb mehr: Der Administrator legt Schule, Lehrkraft NG und Klasse 5a an
+// (tests/schulbetrieb.mjs), danach arbeiten Lehrkraft und Schülerin über ihre Startdateien.
 {
-  const kontext = await browser.newContext({ viewport: { width: 1400, height: 900 }, acceptDownloads: true });
-  await kontext.route(/github\.io/, (r) => r.abort());
-  const lehrer = await kontext.newPage();
   const fehler = [];
-  lehrer.on('pageerror', (e) => fehler.push(`Lehrer: ${e.message}`));
-  lehrer.on('dialog', (d) => d.accept());
-  // Erste Ordnerwahl: Lehrerlaufwerk. Danach: Klassenordner.
-  await lehrer.addInitScript(() => {
-    let wahl = 0;
-    window.showDirectoryPicker = async () => (await navigator.storage.getDirectory()).getDirectoryHandle(wahl++ === 0 ? 'lehrer' : '5a', { create: true });
-  });
-  await lehrer.goto(`${basis}dist/Mathekingdom-Lehrer-ohne-Netz.html`);
-  await lehrer.click('#lehrerordner');
-  await lehrer.fill('#neue-klasse', '5a');
-  await lehrer.click('#klasse-anlegen');
-  await lehrer.waitForSelector('#namen', { timeout: 15000 });
+  const schule = await richteSchuleEin(browser, { basis, wurzel, fehler, kontextOptionen: { acceptDownloads: true } });
+  const { kontext, lehrer, adminSchluessel } = schule;
+  const K5 = schule.klassenordner, L5 = schule.klassendaten;
   await lehrer.fill('#namen', 'Lena Müller\nTim Schmidt\n\nAylin Kaya');
   await lehrer.click('#codes');
   await lehrer.waitForSelector('td.code');
@@ -1199,53 +1151,36 @@ async function weiter(seite, wahl = '#weiter') {
   await lehrer.waitForSelector('#kapitel-frage', { state: 'detached' });
   await lehrer.waitForSelector('[data-tab=stunde].aktiv');
 
-  const lies = (pfad) => lehrer.evaluate(async (pfad) => {
-    let o = await navigator.storage.getDirectory();
-    const teile = pfad.split('/');
-    for (const t of teile.slice(0, -1)) o = await o.getDirectoryHandle(t);
-    // Wird die Datei gerade geschrieben, scheitert das Lesen kurz: dann noch einmal versuchen.
-    for (let i = 0; ; i++) {
-      try { return await (await (await o.getFileHandle(teile.at(-1))).getFile()).text(); }
-      catch (e) { if (i >= 20) throw e; await new Promise((r) => setTimeout(r, 50)); }
-    }
-  }, pfad);
-  const schreibe = (pfad, text) => lehrer.evaluate(async ([pfad, text]) => {
-    let o = await navigator.storage.getDirectory();
-    const teile = pfad.split('/');
-    for (const t of teile.slice(0, -1)) o = await o.getDirectoryHandle(t);
-    const strom = await (await o.getFileHandle(teile.at(-1), { create: true })).createWritable();
-    await strom.write(text); await strom.close();
-  }, [pfad, text]);
+  const lies = (pfad) => schule.lies(pfad);
+  const schreibe = (pfad, text) => schule.schreibe(pfad, text);
 
   // Im Klassenordner stehen keine Namen, auf dem Lehrerlaufwerk schon.
-  const inhalt = async () => JSON.parse(JSON.parse(await lies('5a/klassendatei.json')).inhalt);
+  const inhalt = async () => JSON.parse(JSON.parse(await lies(`${K5}/klassendatei.json`)).inhalt);
   const warteAuf = async (pruefe) => { for (let i = 0; i < 50 && !pruefe(await inhalt()); i++) await lehrer.waitForTimeout(100); assert.ok(pruefe(await inhalt())); };
   await warteAuf((k) => k.aktuellesKapitel === '5.4');
-  const klassendatei = await lies('5a/klassendatei.json');
+  const klassendatei = await lies(`${K5}/klassendatei.json`);
   assert.ok(!/Lena|Schmidt|Aylin/.test(klassendatei));
-  // Die PIN steht nur bei den Lehrerdaten, in der Klassendatei steht ein Prüfwert.
-  assert.equal(JSON.parse(await lies('lehrer/lehrerdaten.json')).klassen['5a'].pins[aylin].pin, pin);
+  // Die PIN steht nur in den Klassendaten auf dem Lehrertauschlaufwerk, in der Klassendatei steht ein Prüfwert.
+  assert.equal(JSON.parse(await lies(`${L5}/klasse.json`)).pins[aylin].pin, pin);
   assert.deepEqual(Object.keys((await inhalt()).pins[aylin]).sort(), ['salz', 'wert']);
   assert.ok(!klassendatei.includes(`"${pin}"`));
   assert.equal(JSON.parse(JSON.parse(klassendatei).inhalt).aktuellesKapitel, '5.4');
-  const lehrerdaten = JSON.parse(await lies('lehrer/lehrerdaten.json'));
-  assert.deepEqual(Object.values(lehrerdaten.klassen['5a'].namen).sort(), ['Aylin Kaya', 'Lena Müller', 'Tim Schmidt']);
-  assert.ok((await lies('5a/_mathekingdom/schueler-dashboard.js')).length > 10000);
-  assert.equal(JSON.parse(await lies('5a/_mathekingdom/klasse-5.json')).aufgaben.length, pool.aufgaben.length);
+  assert.deepEqual(Object.values(JSON.parse(await lies(`${L5}/klasse.json`)).namen).sort(), ['Aylin Kaya', 'Lena Müller', 'Tim Schmidt']);
+  assert.equal(JSON.parse(await lies(`${K5}/_mathekingdom/klasse-5.json`)).aufgaben.length, pool.aufgaben.length);
 
-  // Die Startdatei enthält den öffentlichen Schlüssel (Verwalten › Schüler und Codes).
+  // Die Startdatei enthält den öffentlichen Schlüssel des Administrators (Verwalten › Schüler und Codes).
   await lehrer.click('[data-tab=verwalten]');
   await lehrer.click('[data-abschnitt=schueler]');
   const [start] = await Promise.all([lehrer.waitForEvent('download'), lehrer.click('#startdatei')]);
   const startText = readFileSync(await start.path(), 'utf8');
-  assert.ok(startText.includes(JSON.stringify(lehrerdaten.schluessel.oeffentlich)));
+  assert.ok(startText.includes(JSON.stringify(adminSchluessel)));
   assert.ok(!startText.includes('/*SCHLUESSEL*/null'));
 
   // Schülerin meldet sich an: Zielniveau M, Kapitel bis 5.4 offen, fremder Code wird abgelehnt.
   const schueler = await kontext.newPage();
   schueler.on('pageerror', (e) => fehler.push(`Schüler: ${e.message}`));
-  await schueler.addInitScript(`${ordnerErsatz('5a')}; window.MK_SCHLUESSEL = ${JSON.stringify(lehrerdaten.schluessel.oeffentlich)};`);
-  await schueler.goto(`${basis}dist/Mathekingdom-ohne-Netz.html`);
+  await schueler.goto(schule.startdatei);
+  await schueler.waitForSelector('#code');
   await schueler.fill('#code', '5A-ZZZZ');
   await schueler.click('#ordner');
   await schueler.waitForSelector('.fehler');
@@ -1345,7 +1280,7 @@ async function weiter(seite, wahl = '#weiter') {
   await schueler.locator('#brief').screenshot(bilder ? { path: `${bilder}/brief.png` } : {});
   await schueler.click('#brief-spaeter');
   await schueler.waitForSelector('#brief-klein');
-  const muenzenVorher = JSON.parse(await lies(`5a/${aylin}.json`)).muenzen;
+  const muenzenVorher = JSON.parse(await lies(`${K5}/${aylin}.json`)).muenzen;
   await schueler.click('#brief-oeffnen');
   for (let i = 0; i < 3; i++) {
     await schueler.waitForSelector('#sonderauftrag-marke');
@@ -1365,8 +1300,8 @@ async function weiter(seite, wahl = '#weiter') {
   const msVon = (id) => pool.aufgaben.find((a) => a.id === id).lernziel.split('-')[0];
   assert.equal(msVon(zurueckAufgabe), msVon(vorherAufgabe), 'zurück am selben Meilenstein');
   assert.equal(await schueler.locator('#brief, #brief-klein').count(), 0);
-  for (let i = 0; i < 50 && !(JSON.parse(await lies(`5a/${aylin}.json`)).sonderauftraege ?? []).length; i++) await lehrer.waitForTimeout(100);
-  const nachher = JSON.parse(await lies(`5a/${aylin}.json`));
+  for (let i = 0; i < 50 && !(JSON.parse(await lies(`${K5}/${aylin}.json`)).sonderauftraege ?? []).length; i++) await lehrer.waitForTimeout(100);
+  const nachher = JSON.parse(await lies(`${K5}/${aylin}.json`));
   assert.equal(nachher.sonderauftraege.length, 1);
   assert.ok(nachher.muenzen >= muenzenVorher + 100);
   assert.equal(nachher.versuche.filter((v) => v.sonderauftrag).length, 3);
@@ -1388,7 +1323,7 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(schueler, 'schueler-meilenstein-gesperrt');
   await lehrer.click(`[data-sperre="5.4.1|${aylin}"]`);
   await schueler.waitForSelector('#aufbrechen', { timeout: 15000 });
-  assert.equal(JSON.parse(await lies(`5a/${aylin}.json`)).abbrueche.length, 1);
+  assert.equal(JSON.parse(await lies(`${K5}/${aylin}.json`)).abbrueche.length, 1);
 
   // Spielpause wirkt beim Schüler.
   await lehrer.check('#spielpause');
@@ -1451,50 +1386,42 @@ async function weiter(seite, wahl = '#weiter') {
   await foto(schueler, 'schueler-sicher-falsch');
   await schueler.click('#zurueck');
   // Warten, bis der Abbruch im Speicherstand steht, damit das folgende Backup nicht überholt wird.
-  for (let i = 0; i < 150 && JSON.parse(await lies(`5a/${aylin}.json`)).abbrueche.length < 2; i++) await lehrer.waitForTimeout(100);
-  assert.equal(JSON.parse(await lies(`5a/${aylin}.json`)).abbrueche.length, 2);
+  for (let i = 0; i < 150 && JSON.parse(await lies(`${K5}/${aylin}.json`)).abbrueche.length < 2; i++) await lehrer.waitForTimeout(100);
+  assert.equal(JSON.parse(await lies(`${K5}/${aylin}.json`)).abbrueche.length, 2);
 
-  // Backup und Wiederherstellen.
-  await lehrer.click('[data-tab=verwalten]');
-  await lehrer.click('[data-abschnitt=sicherung]');
-  await lehrer.waitForSelector('#backup-wahl');
-  const stempel = await lehrer.inputValue('#backup-wahl');
-  assert.equal(JSON.parse(await lies(`lehrer/backup/5a/${stempel}/${aylin}.json`)).code, aylin);
-  await schreibe(`5a/${aylin}.json`, JSON.stringify({ ...JSON.parse(await lies(`5a/${aylin}.json`)), muenzen: 99999 }));
-  await lehrer.selectOption('#backup-schueler', aylin);
-  await lehrer.click('#wiederherstellen');
-  await lehrer.waitForFunction(() => /wiederhergestellt/.test(document.querySelector('.meldung.warnung')?.textContent ?? ''));
-  assert.ok(JSON.parse(await lies(`5a/${aylin}.json`)).muenzen < 1000);
+  // Stündliches Backup: Es liegt im Ordner „backup“ der Klasse auf dem Lehrertauschlaufwerk (Wiederherstellen: Administrator-Dashboard).
+  const stempel = await lehrer.evaluate(async (p) => {
+    let o = await navigator.storage.getDirectory();
+    for (const t of p.split('/')) o = await o.getDirectoryHandle(t);
+    const namen = []; for await (const [n] of o.entries()) namen.push(n);
+    return namen.sort().at(-1);
+  }, `${L5}/backup`);
+  assert.equal(JSON.parse(await lies(`${L5}/backup/${stempel}/${aylin}.json`)).code, aylin);
 
   // Eine ältere, aber echt unterschriebene Klassendatei (etwa ein Überbleibsel eines überholten Schreibvorgangs)
   // wird still ersetzt, ohne Warnung.
   const warnungenVorher = await lehrer.locator('.meldung.warnung li').count();
-  await schreibe('5a/klassendatei.json', klassendatei);
-  for (let i = 0; i < 100 && (await lies('5a/klassendatei.json')) === klassendatei; i++) await lehrer.waitForTimeout(200);
-  assert.notEqual(await lies('5a/klassendatei.json'), klassendatei);
+  await schreibe(`${K5}/klassendatei.json`, klassendatei);
+  for (let i = 0; i < 100 && (await lies(`${K5}/klassendatei.json`)) === klassendatei; i++) await lehrer.waitForTimeout(200);
+  assert.notEqual(await lies(`${K5}/klassendatei.json`), klassendatei);
   assert.equal(await lehrer.locator('.meldung.warnung li').count(), warnungenVorher);
 
-  // Eine von außen veränderte Klassendatei erkennt die Lehrkraft und stellt sie wieder her.
+  // Eine von außen veränderte Klassendatei erkennt die Lehrkraft und stellt sie wieder her. Im Schulbetrieb geht das nur ins
+  // Betriebsprotokoll für den Administrator (ADR 0025), die Lehrkraft bekommt keine Warnung.
   const gefaelscht = JSON.stringify({ inhalt: JSON.stringify({ klasse: '5a', aktuellesKapitel: null, codes: [aylin, '5A-ZZZZ'], zielniveaus: {}, spielpause: true, hilfe: {} }), signatur: JSON.parse(klassendatei).signatur });
-  await schreibe('5a/klassendatei.json', gefaelscht);
-  await lehrer.waitForFunction(() => /von außen verändert/.test(document.querySelector('.meldung.warnung')?.textContent ?? ''), null, { timeout: 25000 });
-  assert.notEqual(await lies('5a/klassendatei.json'), gefaelscht);
-  // Betriebsprotokoll: Starts der Schüler und das Problem der Lehrkraft stehen in der Verwaltung.
-  await lehrer.waitForFunction(() => /von außen/.test(document.getElementById('protokoll')?.textContent ?? ''), null, { timeout: 15000 });
-  assert.ok(await lehrer.locator('#protokoll tbody tr').count() >= 3);
-  assert.ok(JSON.parse(await lies('lehrer/lehrerdaten.json')).protokoll.some((e) => /von außen/.test(e.text)));
-  assert.ok(JSON.parse(await lies(`5a/${aylin}.json`)).betrieb.some((e) => e.art === 'start'));
-  await foto(lehrer, 'lehrer-protokoll');
-  await foto(lehrer, 'lehrer-warnung');
+  await schreibe(`${K5}/klassendatei.json`, gefaelscht);
+  for (let i = 0; i < 125 && (await lies(`${K5}/klassendatei.json`)) === gefaelscht; i++) await lehrer.waitForTimeout(200);
+  assert.notEqual(await lies(`${K5}/klassendatei.json`), gefaelscht);
+  // Betriebsprotokoll: das Problem bei der Lehrkraft, die Starts im Speicherstand der Schülerin.
+  for (let i = 0; i < 75 && !JSON.parse(await lies('L/Mathekingdom/NG/lehrer.json')).protokoll.some((e) => /von außen/.test(e.text)); i++) await lehrer.waitForTimeout(200);
+  assert.ok(JSON.parse(await lies('L/Mathekingdom/NG/lehrer.json')).protokoll.some((e) => /von außen/.test(e.text)));
+  assert.ok(JSON.parse(await lies(`${K5}/${aylin}.json`)).betrieb.some((e) => e.art === 'start'));
 
   // Ohne offenes Lehrer-Dashboard: Das Schüler-Dashboard lehnt die gefälschte Datei ab.
   await lehrer.goto('about:blank');
-  await schueler.goto(`${basis}dist/Mathekingdom-ohne-Netz.html`);
-  await schueler.evaluate(async (text) => {
-    const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
-    const strom = await (await o.getFileHandle('klassendatei.json')).createWritable();
-    await strom.write(text); await strom.close();
-  }, gefaelscht);
+  await schueler.goto(schule.startdatei);
+  await schueler.waitForSelector('#code');
+  await schule.schreibe(`${K5}/klassendatei.json`, gefaelscht, schueler);
   await schueler.fill('#code', '5A-ZZZZ');
   await schueler.click('#ordner');
   await schueler.waitForSelector('.fehler');
@@ -1993,29 +1920,24 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(klasse6.namen[neuerCode], 'Lena Müller');
   assert.equal(klasse6.pins[neuerCode].pin, pin);
 
-  // Alte Lehrerdaten (bis 0.20) ziehen um: Namensliste und Backups der Klasse 5b.
-  await admin.evaluate(async () => {
-    const schreibe = async (pfad, text) => {
-      let o = await navigator.storage.getDirectory();
-      const teile = pfad.split('/');
-      for (const t of teile.slice(0, -1)) o = await o.getDirectoryHandle(t, { create: true });
-      const strom = await (await o.getFileHandle(teile.at(-1), { create: true })).createWritable();
-      await strom.write(text); await strom.close();
-    };
-    await schreibe('ALT/lehrerdaten.json', JSON.stringify({ version: 1, schluessel: {}, klassen: { '5b': { namen: { '5B-ALT1': 'Ali Alt' }, notizen: {}, pins: {}, einst: { aktuellesKapitel: null, tore: ['5.1'], toreEinzeln: {}, zielniveaus: {}, hilfe: {}, nachrichten: {}, sperren: {} } } } }));
-    await schreibe('ALT/backup/5b/2026-11-01_10-00/5B-ALT1.json', '{"code":"5B-ALT1"}');
-  });
+  // Klasse 5b für HR im laufenden Schuljahr (bis 0.119 kam sie aus alten Lehrerdaten; den Umzug aus 0.20 gibt es seit 0.120
+  // nicht mehr, ADR 0102). Nach der Übernahme zeigt das Administrator-Dashboard das neue Schuljahr, also erst zurückschalten.
   await admin.click('[data-tab="schule"]');
-  await waehle(admin, 'ALT');
-  await admin.click('#alt-waehlen');
-  await admin.waitForSelector('[data-alt-uebernehmen="5b"]');
-  await admin.selectOption('[data-alt-lehrkraft="5b"]', 'HR');
-  await admin.click('[data-alt-uebernehmen="5b"]');
-  await admin.waitForFunction(() => document.getElementById('hinweis')?.textContent.includes('Klasse 5b übernommen'));
-  assert.match(await admin.innerText('#hinweis'), /1 Schüler, 1 Backups/);
-  assert.equal(JSON.parse(await lies(admin, `L/Mathekingdom/${jahr}/5b/klasse.json`)).namen['5B-ALT1'], 'Ali Alt');
-  assert.ok(await lies(admin, `L/Mathekingdom/${jahr}/5b/backup/2026-11-01_10-00/5B-ALT1.json`));
+  await admin.selectOption('#schuljahr-wahl', jahr);
+  await admin.click('[data-tab="klassen"]');
+  await admin.fill('#neue-klasse', '5b');
+  await admin.click('#klasse-anlegen');
+  await admin.waitForSelector('[data-lehrkraft="5b|HR"]');
+  await admin.check('[data-lehrkraft="5b|HR"]');
+  await admin.waitForFunction(() => document.querySelector('[data-lehrkraft="5b|HR"]')?.checked);
+  await admin.click('[data-namen="5b"]');
+  await admin.fill('#namen', 'Ali Alt');
+  await admin.click('#codes');
+  await admin.waitForFunction(() => document.querySelectorAll('#namen-karte td.code.pin').length === 1 && ![...document.querySelectorAll('#namen-karte td.code.pin')].some((t) => t.textContent === '…'));
+  for (let i = 0; i < 50 && !(await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`)); i++) await admin.waitForTimeout(100);
   assert.ok(await lies(admin, `S/Mathekingdom/${jahr}/5b/klassendatei.json`));
+  await admin.click('[data-tab="schule"]');
+  await admin.selectOption('#schuljahr-wahl', naechstes);
 
   // Betrieb (ADR 0025): Backups und Betriebsprotokoll aller Klassen, Sichern und Wiederherstellen.
   const schreibe = (pfad, text) => admin.evaluate(async ([p, t]) => {

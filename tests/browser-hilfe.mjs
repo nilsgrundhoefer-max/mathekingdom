@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFileSync, mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import * as L from '../src/schueler/logik.js';
+import { richteSchuleEin } from './schulbetrieb.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -189,19 +190,10 @@ const AUFGABE = pool.aufgaben.find((a) => a.lernziel.startsWith('5.1.') && a.for
 
 // ---------- 7. Lehrkraft: Der Ruf von gestern steht nicht in der Akut-Zone, sondern unter „Abgelaufene Hilferufe“ ----------
 {
-  const kontext = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  const lehrer = await kontext.newPage();
-  lehrer.on('pageerror', (e) => fehler.push(`Lehrer: ${e.message}`));
-  lehrer.on('dialog', (d) => d.accept());
-  await lehrer.addInitScript(() => {
-    let wahl = 0;
-    window.showDirectoryPicker = async () => (await navigator.storage.getDirectory()).getDirectoryHandle(wahl++ === 0 ? 'lehrer' : '5a', { create: true });
-  });
-  await lehrer.goto(`${basis}dist/Mathekingdom-Lehrer-ohne-Netz.html`);
-  await lehrer.click('#lehrerordner');
-  await lehrer.fill('#neue-klasse', '5a');
-  await lehrer.click('#klasse-anlegen');
-  await lehrer.waitForSelector('#namen', { timeout: 15000 });
+  // Seit 0.120 (ADR 0102) nur noch mit Schulverzeichnis: tests/schulbetrieb.mjs richtet Schule, Lehrkraft und Klasse 5a ein.
+  const schule = await richteSchuleEin(browser, { basis, wurzel, fehler, viewport: { width: 1366, height: 900 } });
+  const { kontext, lehrer } = schule;
+  const klassenpfad = schule.klassenordner.split('/');
   await lehrer.fill('#namen', 'Lea Ammann\nTim Berg\nMia Celik');
   await lehrer.click('#codes');
   await lehrer.waitForSelector('td.code');
@@ -213,10 +205,11 @@ const AUFGABE = pool.aufgaben.find((a) => a.lernziel.startsWith('5.1.') && a.for
   L.rufeHilfe(staende[0], AUFGABE, vor(30), 'schwer');   // gestern gerufen, heute wieder da
   L.rufeHilfe(staende[1], AUFGABE, vor(0.1), 'verstehe'); // ruft gerade
   for (const s of staende) { s.geaendert = new Date().toISOString(); s.aktiv = { aufgabe: AUFGABE, seit: vor(0.02), fehlversuche: 0, hilfen: 0 }; }
-  await lehrer.evaluate(async (liste) => {
-    const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
+  await lehrer.evaluate(async ([liste, pfad]) => {
+    let o = await navigator.storage.getDirectory();
+    for (const t of pfad) o = await o.getDirectoryHandle(t);
     for (const s of liste) { const w = await (await o.getFileHandle(`${s.code}.json`, { create: true })).createWritable(); await w.write(JSON.stringify(s)); await w.close(); }
-  }, staende);
+  }, [staende, klassenpfad]);
   await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForSelector('#hilferufe-abgelaufen', { timeout: 20000 });
   const zeile = (await lehrer.innerText('#hilferufe-abgelaufen')).match(/^Abgelaufene Hilferufe: (\S+ \S+) \(vom \d+\.\d+\., Aufgabe zu schwer\)\. Ein Hilferuf gilt für den Tag\.$/);

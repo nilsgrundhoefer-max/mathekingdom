@@ -31,7 +31,7 @@ const LAUFWERKE = {
   schueler: ['Schülertauschlaufwerk', 'Wähle den Ordner „Mathekingdom“ oder das Laufwerk; fehlt der Ordner, wird er angelegt.'],
   lehrer: ['Lehrertauschlaufwerk', 'Wähle den Ordner „Mathekingdom“ oder das Laufwerk; fehlt der Ordner, wird er angelegt.'],
 };
-const z = { wahl: null, persoenlich: null, schueler: null, lehrer: null, admin: null, v: null, tab: 'uebersicht', jahr: null, betrieb: null, betriebLaedt: false, protokoll: { klasse: '', nurProbleme: true }, klasse: null, gabe: null, wechsel: null, uebernahme: null, alt: null, fehler: null, hinweis: null };
+const z = { wahl: null, persoenlich: null, schueler: null, lehrer: null, admin: null, v: null, tab: 'uebersicht', jahr: null, betrieb: null, betriebLaedt: false, protokoll: { klasse: '', nurProbleme: true }, klasse: null, gabe: null, wechsel: null, uebernahme: null, fehler: null, hinweis: null };
 let wurzel;
 const jetzt = () => new Date().toISOString();
 
@@ -649,47 +649,6 @@ function startdateien() {
       h('button', { class: 'schlicht', id: 'admin-sichern', onclick: () => ladeHerunter(SCH.ADMIN_DATEI, JSON.stringify(z.admin, null, 1), 'application/json') }, 'Schlüsseldatei herunterladen')));
 }
 
-// ---------- Alte Lehrerdaten übernehmen (Umzug aus Version 0.20) ----------
-function altKarte() {
-  const v = z.v, kuerzel = Object.keys(v.lehrkraefte).sort();
-  const a = z.alt;
-  return h('section', { class: 'karte' }, h('h2', {}, 'Alte Lehrerdaten übernehmen'),
-    h('p', { class: 'klein' }, `Für Klassen aus der Zeit vor dem Administrator-Dashboard: Namensliste, PINs, Einstellungen, Notizen und Backups ziehen aus der alten lehrerdaten.json in das Schuljahr ${v.schuljahr} um. Verschiebe vorher den Klassenordner (zum Beispiel 5a) auf dem Schülertauschlaufwerk in „Mathekingdom/${v.schuljahr}“. Danach brauchen die Schüler die neue Startdatei.`),
-    h('button', { class: a ? 'schlicht' : 'haupt', id: 'alt-waehlen', onclick: tue(async () => {
-      const ordner = S.ordnerAblage(await window.showDirectoryPicker({ id: 'mk-admin-alt', mode: 'read' }));
-      const text = await ordner.lies('lehrerdaten.json');
-      if (!text) throw new Error('In diesem Ordner liegt keine lehrerdaten.json.');
-      z.alt = { ordner, daten: JSON.parse(text) };
-    }) }, 'Ordner mit der alten lehrerdaten.json wählen'),
-    a && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle', id: 'alte-klassen' },
-      h('thead', {}, h('tr', {}, ['Klasse', 'Schüler', 'Lehrkraft', ''].map((t) => h('th', {}, t)))),
-      h('tbody', {}, Object.keys(a.daten.klassen ?? {}).sort(SCH.vergleicheKlassen).map((k) => {
-        const wahl = h('select', { 'data-alt-lehrkraft': k }, kuerzel.map((kz) => h('option', { value: kz }, kz)));
-        return h('tr', {}, h('td', {}, h('b', {}, k)), h('td', {}, String(Object.keys(a.daten.klassen[k].namen ?? {}).length)), h('td', {}, kuerzel.length ? wahl : 'Lege zuerst eine Lehrkraft an.'),
-          h('td', {}, kuerzel.length > 0 && h('button', { class: 'haupt', 'data-alt-uebernehmen': k, onclick: tue(() => uebernimmAlt(k, wahl.value)) }, 'Übernehmen')));
-      })))));
-}
-async function uebernimmAlt(klasse, kuerzel) {
-  const jahr = z.v.schuljahr, alt = z.alt.daten.klassen[klasse];
-  if (await ladeKlasse(klasse, jahr) && !confirm(`Für ${klasse} gibt es im Schuljahr ${jahr} schon Klassendaten. Überschreiben?`)) return;
-  (z.v.klassen[jahr] ??= {})[klasse] = { lehrkraefte: [...new Set([...(z.v.klassen[jahr][klasse]?.lehrkraefte ?? []), kuerzel])] };
-  await speichereKlasse(klasse, structuredClone(alt), jahr);
-  // Backups ziehen mit: backup/<Klasse>/<Zeitpunkt>/ → <Schuljahr>/<Klasse>/backup/<Zeitpunkt>/
-  let backups = 0;
-  const quelle = await (await z.alt.ordner.ordner('backup'))?.ordner(klasse);
-  if (quelle) {
-    const ziel = await (await klassenOrdner(z.lehrer, klasse, jahr)).unterordner('backup');
-    for (const stempel of await quelle.ordnernamen()) {
-      const von = await quelle.ordner(stempel), nach = await ziel.unterordner(stempel);
-      for (const datei of await von.liste()) await nach.schreibe(datei, await von.lies(datei));
-      backups++;
-    }
-  }
-  await speichereVerzeichnis();
-  const staende = (await (await klassenOrdner(z.schueler, klasse, jahr)).liste()).filter((n) => /^\d{1,2}[A-Z]-[A-Z0-9]{4}\.json$/.test(n)).length;
-  z.hinweis = `Klasse ${klasse} übernommen: ${Object.keys(alt.namen ?? {}).length} Schüler, ${backups} Backups. Im Klassenordner auf dem Schülertauschlaufwerk liegen ${staende} Speicherstände.${staende ? '' : ' Hast du den alten Klassenordner schon verschoben?'}`;
-}
-
 // ---------- Löschen (ADR 0025) ----------
 // Klassendateien mit dem Administrator-Schlüssel neu unterschreiben, bevor eine Lehrkraft ihr Recht verliert.
 async function unterschreibeNeu(klassen, jahr) {
@@ -1141,7 +1100,7 @@ const TABS = [['uebersicht', 'Übersicht'], ['schule', 'Schule'], ['klassen', 'K
 function hauptansicht() {
   const inhalt = {
     uebersicht: () => uebersichtKarte(),
-    schule: () => [schuljahrKarte(), uebernahmeKarte(), startdateien(), altKarte()],
+    schule: () => [schuljahrKarte(), uebernahmeKarte(), startdateien()],
     klassen: () => [lehrkraefte(), klassenKarte(), z.klasse && namenKarte(), testklassenKarte(testApi), aufgeloesteKarte()],
     betrieb: () => [nutzungKarte(), backupKarte(), protokollKarte()],
     aufgaben: () => [meldungenKarte(), teststundeKarte(), feedbackKarte(), aufgabenanalyseKarte(), aufgabentesterKarte(testerApi), auffaelligKarte(), typenKarte(), sperrenKarte()],
