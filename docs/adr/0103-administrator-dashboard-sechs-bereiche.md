@@ -1,0 +1,17 @@
+# Administrator-Dashboard: sechs Bereiche mit Unterseiten und fester Leiste
+
+Nils hat am 05.12.2026 gewünscht, das Administrator-Dashboard wie das Lehrer-Dashboard (ADR 0095 bis 0098) übersichtlicher und intuitiver zu machen, ohne eine Einstellung oder Ansicht zu verlieren; eine feste Menüleiste ist erlaubt. Befund auf 0.120 bei 1366x768: fünf Bereiche nach ADR 0025, jede Funktion eine aufklappbare Karte mit langem Erklärtext. „Aufgaben“ war 3539 px lang (acht Karten, der Aufgabentester mitten darin), „Schule“ 1234 px; Namen und Codes einer Klasse erschienen unter der Klassentabelle, Backups und Wiederherstellen lagen getrennt von der Klasse unter „Betrieb“. Entschieden in zwei Fragerunden (Q1 bis Q16) und an einer Skizze. Ersetzt die Aufteilung aus ADR 0025; was das Dashboard kann, bleibt gleich.
+
+**Sechs Bereiche nach Häufigkeit.** Übersicht, Aufgaben (Meldungen, Auffällige, Aufgabentester, Gesperrte), Teststunden (Aufgabenanalyse mit Export, Feedback, Je Aufgabentyp, Testklassen), Klassen (Klassen, Lehrkräfte, Aufgelöste), Betrieb (Nutzung, Backups, Protokoll), Schule (Schuljahr, Startdateien und Pfade, Schlüssel). Jeder Bereich hat Unterseiten; die gewählte Unterseite merkt sich das Dashboard je Bereich.
+
+**Feste Leisten statt Aufklappen.** Kopfleiste, Bereichsleiste und Unterseitenleiste bleiben beim Rollen stehen. Die Leisten zeigen Zähler: rot, wenn etwas zu tun ist, grau als Bestand. Nichts klappt mehr auf oder zu; „Alle auf/zuklappen“ entfällt. Jede Unterseite erklärt sich in einem Satz, der Rest steht hinter ⓘ (Stil von 0.116). Der Filter der Teststunden (Klasse, Zeitraum, ab Version, Export) steht fest in der Leiste und gilt für Aufgabenanalyse und Feedback. Die Schuljahreswahl steht in der Kopfleiste; ist ein anderes als das aktuelle Jahr gewählt, färbt sich die Kopfleiste.
+
+**Übersicht als Kacheln.** Je eine Kachel mit Zahl und Sprungknopf für offene Meldungen, auffällige Aufgaben, Klassen mit Problemen in den letzten 7 Tagen, neues Feedback, Backups und Klassen ohne Lehrkraft. Kacheln ohne Arbeit bleiben grau mit „✓ 0“ stehen, damit das Bild gleich bleibt. Darunter steht, was gerade fällig ist (Klassen ohne Namen, laufende Testklasse, ab Juli der Schuljahreswechsel), und der Fortschritt des Aufgabentesters.
+
+**Klassenseite.** Alles zu einer Klasse auf einer Seite: Lehrkräfte zuordnen, Schüler mit Name, Code und PIN (Neue PIN, Münzen, Klasse wechseln je Zeile; Entfernen und Löschen hinter „Mehr ▾“), Namen und Codes eintragen, Kärtchen und Münzen an die Klasse, Backup sichern und wiederherstellen, Probleme, Feedback-Schalter und Nutzung. Links steht die Klassenliste mit „Klasse anlegen“. Testklassen stehen nicht unter Klassen, sondern unter Teststunden.
+
+**Gefährliches abgesetzt.** Auflösen einer Klasse und Löschen einer Lehrkraft stehen unten in einer abgesetzten Zone, das Löschen einer Lehrkraft mit Auswahl des Kürzels statt eines Knopfs je Zeile.
+
+**Suchfeld „Was willst du tun?“.** In der Kopfleiste; es springt zu der Unterseite, auf der eine Aufgabe erledigt wird (zum Beispiel „PIN“ zur Klassenseite, „Schlüssel“ zu Schule › Schlüssel).
+
+**Verworfen.** Aufklappbare Karten behalten und nur umsortieren: Das Rollen über 3500 px bliebe, und zugeklappte Karten verbergen, was Aufmerksamkeit braucht. Eine Seite je Klasse unter „Betrieb“ für Backups: Wiederherstellen gehört zur Klasse, „Betrieb“ zeigt nur noch die Übersicht aller Backups. Neue Funktionen: Nils wollte ausdrücklich nur Ordnung, nichts Neues außer dem Suchfeld.

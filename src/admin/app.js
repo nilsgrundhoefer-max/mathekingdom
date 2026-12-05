@@ -15,13 +15,9 @@ import * as L from '../schueler/logik.js';
 import { erzeugeCode, FORMAT_NAMEN } from '../lehrer/auswertung.js';
 import { gemerkteOrdner, zugriff, startwache, haengerText, ordnersaetze, gleicherOrdner, stummText } from '../gemeinsam/gemerkt.js';
 import { versionsHinweis, versionstext, VERSION_STIL } from '../gemeinsam/version.js';
-import { testklassenKarte } from './testklasse.js';
-import { aufgabentesterKarte, TESTER_STIL, ADMIN_MELDUNGEN } from './aufgabentester.js';
-import { aufklapper, AUFKLAPP_STIL } from '../gemeinsam/aufklappen.js';
+import { testklassenKarte, laufendeSimulation } from './testklasse.js';
+import { aufgabentesterKarte, testerFortschritt, TESTER_STIL, ADMIN_MELDUNGEN } from './aufgabentester.js';
 import { laufwerkSchild, LAUFWERK_STIL } from '../gemeinsam/laufwerke.js';
-
-// Aufklappbare Karten (Version 0.32): anfangs alles zu; eine Karte allein im Reiter ist offen.
-const klapp = aufklapper('admin');
 
 const gemerkt = gemerkteOrdner('mathekingdom-admin');
 // Zwei Ordnersätze, etwa Schule und zu Hause (Version 0.47, ADR 0040).
@@ -31,7 +27,7 @@ const LAUFWERKE = {
   schueler: ['Schülertauschlaufwerk', 'Wähle den Ordner „Mathekingdom“ oder das Laufwerk; fehlt der Ordner, wird er angelegt.'],
   lehrer: ['Lehrertauschlaufwerk', 'Wähle den Ordner „Mathekingdom“ oder das Laufwerk; fehlt der Ordner, wird er angelegt.'],
 };
-const z = { wahl: null, persoenlich: null, schueler: null, lehrer: null, admin: null, v: null, tab: 'uebersicht', jahr: null, betrieb: null, betriebLaedt: false, protokoll: { klasse: '', nurProbleme: true }, klasse: null, gabe: null, wechsel: null, uebernahme: null, fehler: null, hinweis: null };
+const z = { seiten: {}, wahl: null, persoenlich: null, schueler: null, lehrer: null, admin: null, v: null, tab: 'uebersicht', jahr: null, betrieb: null, betriebLaedt: false, protokoll: { klasse: '', nurProbleme: true }, klasse: null, gabe: null, wechsel: null, uebernahme: null, fehler: null, hinweis: null };
 let wurzel;
 const jetzt = () => new Date().toISOString();
 
@@ -82,8 +78,10 @@ const lehrerStartdatei = (kuerzel) => SCH.fuelleStartdatei(window.MK_STARTDATEI_
 
 // Jede Aktion meldet Fehler oben und zeichnet neu.
 const tue = (fn) => async (...a) => {
-  try { z.fehler = null; await fn(...a); } catch (e) { if (e.name !== 'AbortError') z.fehler = e.message; }
-  male();
+  let ok = true;
+  try { z.fehler = null; await fn(...a); } catch (e) { ok = false; if (e.name !== 'AbortError') z.fehler = e.message; }
+  // Nach einer gelungenen Handlung beginnen die Eingabefelder leer; nach einem Fehler bleibt das Eingetippte stehen.
+  male(!ok);
 };
 
 // ---------- Start: drei Ordner, nur beim ersten Mal ----------
@@ -138,7 +136,7 @@ async function weiter(fragen = true) {
   Object.assign(z, { persoenlich, schueler, lehrer, admin, v, jahr: v.schuljahr });
   // Wann zuletzt eine Teststunde exportiert wurde (Version 0.59), für den Filter „seit dem letzten Export“.
   try { z.letzterExport = JSON.parse(await persoenlich.lies(EXPORT_DATEI) ?? 'null')?.t ?? null; } catch { z.letzterExport = null; }
-  if (!vorhanden) { await jahrOrdner(schueler); await jahrOrdner(lehrer); await speichereVerzeichnis(); z.hinweis = `Mathekingdom ist eingerichtet, Schuljahr ${v.schuljahr}. Lege jetzt die Lehrkräfte an, dann die Klassen.`; z.tab = 'klassen'; }
+  if (!vorhanden) { await jahrOrdner(schueler); await jahrOrdner(lehrer); await speichereVerzeichnis(); z.hinweis = `Mathekingdom ist eingerichtet, Schuljahr ${v.schuljahr}. Lege jetzt die Lehrkräfte an, dann die Klassen.`; z.tab = 'klassen'; z.seiten = { klassen: 'lehrkraefte' }; }
   // Kopie für Tage ohne Internet, damit Schüler-Startdateien auch dann starten.
   schritt('Kopie des Schüler-Dashboards aufs Schülertauschlaufwerk schreiben');
   if (window.MK_SCHUELER_JS) await schueler.schreibe(`${S.SYSTEMORDNER}/${S.KOPIE_SCHUELER}`, window.MK_SCHUELER_JS).catch(() => {});
@@ -210,11 +208,9 @@ function start() {
 function schuljahrKarte() {
   const v = z.v;
   const neuFeld = h('input', { id: 'neues-schuljahr', type: 'text', size: 8, value: SCH.naechstesSchuljahr([...v.schuljahre].sort().at(-1)) });
-  return h('section', { class: 'karte' }, h('h2', {}, 'Schuljahr'),
-    h('p', {}, 'Aktuelles Schuljahr: ', h('b', { id: 'aktuelles-schuljahr' }, v.schuljahr), '. Darin arbeiten alle Schüler und Lehrkräfte.'),
+  return h('section', { class: 'karte', id: 'schuljahr' }, h('h2', {}, 'Schuljahr'),
+    h('p', {}, 'Aktuelles Schuljahr: ', h('b', { id: 'aktuelles-schuljahr' }, v.schuljahr), '. Darin arbeiten alle Schüler und Lehrkräfte. Ein anderes Schuljahr ansehen: oben in der Kopfleiste.'),
     h('div', { class: 'reihe' },
-      h('label', {}, 'Ansehen und bearbeiten: ', h('select', { id: 'schuljahr-wahl', onchange: (ev) => { z.jahr = ev.target.value; z.klasse = null; z.uebernahme = null; male(); } },
-        [...v.schuljahre].sort().reverse().map((j) => h('option', { value: j, selected: j === z.jahr }, j)))),
       z.jahr !== v.schuljahr && h('button', { class: 'haupt', id: 'schuljahr-wechseln', onclick: tue(async () => {
         if (!confirm(`Ab sofort arbeiten alle Schüler und Lehrkräfte im Schuljahr ${z.jahr}. Wechseln?`)) return;
         v.schuljahr = z.jahr; await speichereVerzeichnis(); z.hinweis = `Das aktuelle Schuljahr ist jetzt ${z.jahr}.`;
@@ -230,10 +226,36 @@ function schuljahrKarte() {
     }) }, 'Anlegen')));
 }
 
-function klassenKarte() {
-  const v = z.v, klassen = Object.keys(v.klassen[z.jahr] ?? {}).sort(SCH.vergleicheKlassen), kuerzel = Object.keys(v.lehrkraefte).sort();
-  const eingabe = h('input', { id: 'neue-klasse', type: 'text', placeholder: 'z. B. 5a', size: 6, maxLength: 3 });
-  const setzeLehrkraft = tue(async (klasse, k, an) => {
+// Klassen (Version 0.121, ADR 0103): links die Liste der Klassen, rechts die Klassenseite mit allem zu einer Klasse.
+// Testklassen stehen unter Teststunden, nicht hier.
+const klassenDesJahres = () => Object.keys(z.v.klassen[z.jahr] ?? {}).filter((k) => !z.v.klassen[z.jahr][k].test).sort(SCH.vergleicheKlassen);
+function klassenListe() {
+  const v = z.v, klassen = klassenDesJahres();
+  const eingabe = h('input', { id: 'neue-klasse', type: 'text', placeholder: 'z. B. 5a', size: 5, maxLength: 3 });
+  return h('nav', { class: 'karte seitenliste klassenwahl', 'aria-label': 'Klassen' },
+    h('div', { class: 'klein' }, `Klassen ${z.jahr}`),
+    klassen.map((k) => h('button', { class: z.klasse === k ? 'aktiv' : '', 'data-klasse-wahl': k, onclick: () => { z.klasse = k; z.gabe = null; z.wechsel = null; male(); } },
+      h('b', {}, k), h('span', { class: 'klein' }, ` ${(v.klassen[z.jahr][k].lehrkraefte ?? []).join(', ') || 'ohne Lehrkraft'}`))),
+    !klassen.length && h('p', { class: 'klein' }, 'Noch keine Klassen.'),
+    h('div', { class: 'reihe' }, eingabe, h('button', { class: 'haupt', id: 'klasse-anlegen', onclick: tue(async () => {
+      const k = eingabe.value.trim().toLowerCase();
+      if (!SCH.istKlasse(k)) throw new Error('Ein Klassenname sieht so aus: 5a.');
+      if (v.klassen[z.jahr]?.[k]) throw new Error(`Die Klasse ${k} gibt es schon.`);
+      await legeKlasseAn(k);
+      await speichereVerzeichnis();
+      Object.assign(z, { klasse: k, gabe: null, wechsel: null, hinweis: `Klasse ${k} angelegt. Ordne ihr eine Lehrkraft zu und trage die Namen ein.` });
+    }) }, 'Anlegen')));
+}
+function klassenSeiteBereich() {
+  const klassen = klassenDesJahres();
+  if (!klassen.includes(z.klasse)) z.klasse = klassen[0] ?? null;
+  return h('div', { class: 'klassen-raster' }, klassenListe(),
+    z.klasse ? [h('div', { class: 'spalte' }, klassenKopf(z.klasse), namenKarte(), gefahrKlasse(z.klasse)), h('div', { class: 'spalte' }, klassenBetrieb(z.klasse))]
+      : h('section', { class: 'karte' }, h('p', {}, Object.keys(z.v.lehrkraefte).length ? 'Lege links die erste Klasse an, etwa 5a.' : 'Lege zuerst unter „Lehrkräfte“ die Lehrkräfte an, dann hier die Klassen.')));
+}
+function klassenKopf(klasse) {
+  const v = z.v, kuerzel = Object.keys(v.lehrkraefte).sort();
+  const setzeLehrkraft = tue(async (k, an) => {
     const liste = new Set(v.klassen[z.jahr][klasse].lehrkraefte ?? []);
     if (an) liste.add(k); else liste.delete(k);
     v.klassen[z.jahr][klasse].lehrkraefte = [...liste].sort();
@@ -241,29 +263,46 @@ function klassenKarte() {
     if (!an) await unterschreibeNeu([klasse], z.jahr);
     await speichereVerzeichnis();
   });
-  return h('section', { class: 'karte' }, h('h2', {}, `Klassen im Schuljahr ${z.jahr}`),
-    klassen.length ? h('div', { class: 'rollbar' }, h('table', { class: 'tabelle', id: 'klassen' },
-      h('thead', {}, h('tr', {}, h('th', {}, 'Klasse'), h('th', {}, 'Lehrkräfte'), h('th', {}, ''))),
-      h('tbody', {}, klassen.map((k) => h('tr', {}, h('td', {}, h('b', {}, k), v.klassen[z.jahr][k].test && h('span', { class: 'klein' }, ' Testklasse')),
-        h('td', {}, kuerzel.length ? kuerzel.map((kz) => h('label', { class: 'schalter', style: 'margin-right:10px' },
-          h('input', { type: 'checkbox', 'data-lehrkraft': `${k}|${kz}`, checked: (v.klassen[z.jahr][k].lehrkraefte ?? []).includes(kz), onchange: (ev) => setzeLehrkraft(k, kz, ev.target.checked) }), ` ${kz}`))
-          : h('span', { class: 'klein' }, 'Lege zuerst Lehrkräfte an.')),
-        h('td', {}, h('div', { class: 'reihe' }, h('button', { class: 'schlicht', 'data-namen': k, onclick: () => { z.klasse = k; z.gabe = null; z.wechsel = null; male(); } }, 'Namen und Codes'),
-          h('button', { class: 'schlicht', 'data-aufloesen': k, onclick: tue(async () => {
-            if (!confirm(`Klasse ${k} auflösen? Sie verschwindet aus dem Schulverzeichnis, die Schüler können sich nicht mehr anmelden. Ihre Ordner bleiben liegen; du kannst sie wieder aufnehmen oder danach endgültig löschen.`)) return;
-            delete v.klassen[z.jahr][k];
-            if (z.klasse === k) z.klasse = null;
-            await speichereVerzeichnis();
-            z.hinweis = `Klasse ${k} aufgelöst. Sie steht jetzt unten unter „Aufgelöste Klassen“.`;
-          }) }, 'Auflösen')))))))) : h('p', {}, 'Noch keine Klassen.'),
-    h('div', { class: 'reihe' }, eingabe, h('button', { class: 'haupt', id: 'klasse-anlegen', onclick: tue(async () => {
-      const k = eingabe.value.trim().toLowerCase();
-      if (!SCH.istKlasse(k)) throw new Error('Ein Klassenname sieht so aus: 5a.');
-      if (v.klassen[z.jahr]?.[k]) throw new Error(`Die Klasse ${k} gibt es schon.`);
-      await legeKlasseAn(k);
+  return h('section', { class: 'karte', id: 'klassenkopf' }, h('div', { class: 'reihe' }, h('h2', { class: 'gross' }, `Klasse ${klasse}`),
+    h('span', { class: 'rechts reihe' }, h('span', { class: 'klein' }, 'Lehrkräfte'),
+      kuerzel.length ? kuerzel.map((kz) => h('label', { class: 'schalter' },
+        h('input', { type: 'checkbox', 'data-lehrkraft': `${klasse}|${kz}`, checked: (v.klassen[z.jahr][klasse].lehrkraefte ?? []).includes(kz), onchange: (ev) => setzeLehrkraft(kz, ev.target.checked) }), ` ${kz}`))
+        : h('button', { class: 'schlicht', onclick: () => { geheZu('klassen', 'lehrkraefte'); male(); } }, 'Erst Lehrkräfte anlegen'))));
+}
+// Auflösen steht abgesetzt ganz unten (ADR 0103); die Daten löscht man danach unter „Aufgelöste“.
+function gefahrKlasse(k) {
+  return h('section', { class: 'karte gefahrzone' }, h('b', {}, 'Selten und endgültig'),
+    h('div', { class: 'reihe' }, h('button', { class: 'schlicht gefahr', 'data-aufloesen': k, onclick: tue(async () => {
+      if (!confirm(`Klasse ${k} auflösen? Sie verschwindet aus dem Schulverzeichnis, die Schüler können sich nicht mehr anmelden. Ihre Ordner bleiben liegen; du kannst sie wieder aufnehmen oder danach endgültig löschen.`)) return;
+      delete z.v.klassen[z.jahr][k];
+      z.klasse = null;
       await speichereVerzeichnis();
-      z.hinweis = `Klasse ${k} angelegt. Ordne ihr eine Lehrkraft zu und trage die Namen ein.`;
-    }) }, 'Klasse anlegen')));
+      geheZu('klassen', 'aufgeloest');
+      z.hinweis = `Klasse ${k} aufgelöst. Hier kannst du sie wieder aufnehmen oder ihre Daten endgültig löschen.`;
+    }) }, `Klasse ${k} auflösen`),
+    h('span', { class: 'klein' }, 'Danach steht sie unter „Aufgelöste“; erst dort lassen sich ihre Daten löschen.')));
+}
+// Rechte Spalte der Klassenseite: Backup, Probleme, Feedbackabfrage und Nutzung dieser einen Klasse.
+function klassenBetrieb(klasse) {
+  if (z.jahr !== z.v.schuljahr) return h('section', { class: 'karte' }, h('p', { class: 'klein' }, `Backup, Probleme und Nutzung gibt es nur im aktuellen Schuljahr ${z.v.schuljahr}.`));
+  return mitBetrieb((b) => {
+    const k = b.klassen.find((x) => x.klasse === klasse);
+    if (!k) return h('section', { class: 'karte' }, h('p', { class: 'klein' }, 'Die Klasse ist neu. ', neuLaden()));
+    const probleme = problemeWoche(b, klasse);
+    const n = ST.nutzung([{ ...k, staende: k.standListe }], jetzt(), 7).zeilen[0];
+    return [
+      h('section', { class: 'karte', id: 'klasse-backup' }, h('h3', {}, 'Backup'),
+        h('p', { class: `klein${k.staende && backupAlt(k) ? ' fehlertext' : ''}` }, k.backups.length ? `Letztes ${B.lesbarerStempel(k.backups[0])} · ${k.backups.length} Stände` : 'Noch kein Backup.'),
+        h('div', { class: 'reihe' }, sichernKnopf(k.klasse)),
+        k.backups.length > 0 && wiederherstellen(k)),
+      h('section', { class: 'karte', id: 'klasse-probleme' }, h('h3', {}, 'Probleme, 7 Tage ', probleme.length > 0 && h('span', { class: 'zaehler' }, String(probleme.length))),
+        probleme.length ? h('ul', { class: 'liste klein' }, probleme.slice(0, 4).map((e) => h('li', {}, `${kurzeZeit(e.t)} · ${e.code ?? e.wer}: ${e.text}`))) : h('p', { class: 'klein' }, 'Keine.'),
+        h('button', { class: 'schlicht', onclick: () => { geheZu('betrieb', 'protokoll'); z.protokoll = { klasse, nurProbleme: true }; male(); } }, 'Protokoll der Klasse')),
+      h('section', { class: 'karte', id: 'klasse-feedback' }, h('h3', {}, 'Feedbackabfrage'), h('div', { class: 'reihe eng' }, feedbackSchalter(k))),
+      n && h('section', { class: 'karte', id: 'klasse-nutzung' }, h('h3', {}, 'Nutzung, 7 Tage'),
+        h('p', { class: 'klein' }, `${n.aktiv} von ${n.staende} Speicherständen aktiv · ${n.aufgaben} Aufgaben · ${prozent(n.quote)} gelöst · ${n.starts} Starts${n.ohneNetz ? ` · ${n.ohneNetz} nicht online` : ''}${n.versionen.length ? ` · ${haeufigste(n.versionen, 1)}` : ''}`)),
+    ];
+  });
 }
 
 function namenKarte() {
@@ -272,44 +311,50 @@ function namenKarte() {
   ladeKlasse(klasse).then((d) => {
     const daten = d ?? SCH.neueKlassendaten(ersteTore(klasse));
     const codes = Object.keys(daten.namen).sort((a, b) => daten.namen[a].localeCompare(daten.namen[b], 'de'));
-    const liste = h('textarea', { id: 'namen', rows: 6, placeholder: 'Ein Name pro Zeile, zum Beispiel:\nLena Müller\nTim Schmidt' });
-    platz.replaceChildren(h('h2', {}, `Klasse ${klasse}: Namen und Codes`),
-      h('p', { class: 'klein' }, 'Die Namen und PINs liegen auf dem Lehrertauschlaufwerk. Die Lehrkräfte der Klasse sehen und ändern dieselbe Liste.'),
-      codes.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
-        h('thead', {}, h('tr', {}, ['Name', 'Schülercode', 'PIN', '', '', '', '', ''].map((t) => h('th', {}, t)))),
-        h('tbody', {}, codes.map((c) => h('tr', {}, h('td', {}, daten.namen[c]), h('td', { class: 'code' }, c), h('td', { class: 'code pin' }, daten.pins?.[c]?.pin ?? '…'),
-          h('td', {}, h('button', { class: 'schlicht', 'data-neue-pin': c, onclick: tue(async () => {
-            if (!confirm(`Neue PIN für ${daten.namen[c]} vergeben? Die alte gilt dann nicht mehr.`)) return;
-            delete daten.pins[c]; await speichereKlasse(klasse, daten);
-          }) }, 'Neue PIN')),
-          h('td', {}, h('button', { class: 'schlicht', 'data-entfernen': c, onclick: tue(async () => {
-            if (!confirm(`${daten.namen[c]} aus der Namensliste entfernen? Der Speicherstand bleibt liegen.`)) return;
-            delete daten.namen[c]; delete daten.einst.zielniveaus?.[c]; await speichereKlasse(klasse, daten);
-          }) }, 'Entfernen')),
-          h('td', {}, h('button', { class: 'schlicht gefahr', 'data-loeschen': c, onclick: tue(() => loescheSchueler(klasse, daten, c)) }, 'Löschen')),
-          h('td', {}, h('button', { class: 'schlicht', 'data-muenzen': c, onclick: () => { z.gabe = { code: c, muenzen: 100 }; z.wechsel = null; male(); } }, 'Münzen schicken')),
-          h('td', {}, h('button', { class: 'schlicht', 'data-wechseln': c, onclick: () => { z.wechsel = { code: c }; z.gabe = null; male(); } }, 'Klasse wechseln'))))))),
-      z.wechsel && daten.namen[z.wechsel.code] && wechselKarte(klasse, daten),
-      codes.length > 0 && h('div', { class: 'reihe' }, h('button', { class: 'schlicht', id: 'klassengabe', onclick: () => { z.gabe = { klasse: true, muenzen: 100 }; male(); } }, 'Münzen an die ganze Klasse schicken')),
+    const liste = h('textarea', { id: 'namen', rows: 4, placeholder: 'Ein Name pro Zeile, zum Beispiel:\nLena Müller\nTim Schmidt' });
+    const mehr = (c) => h('details', { class: 'mehr-menue' }, h('summary', { class: 'schlicht', 'data-mehr': c, 'aria-label': `Mehr zu ${daten.namen[c]}: Entfernen, Löschen` }, 'Mehr ▾'),
+      h('div', { class: 'menue' },
+        h('button', { class: 'schlicht', 'data-entfernen': c, onclick: tue(async () => {
+          if (!confirm(`${daten.namen[c]} aus der Namensliste entfernen? Der Speicherstand bleibt liegen.`)) return;
+          delete daten.namen[c]; delete daten.einst.zielniveaus?.[c]; await speichereKlasse(klasse, daten);
+        }) }, 'Entfernen (Speicherstand bleibt)'),
+        h('button', { class: 'schlicht gefahr', 'data-loeschen': c, onclick: tue(() => loescheSchueler(klasse, daten, c)) }, 'Endgültig löschen')));
+    platz.replaceChildren(...[h('div', { class: 'reihe' }, h('h3', {}, `Schüler (${codes.length})`),
+      codes.length > 0 && h('span', { class: 'rechts reihe' },
+        h('button', { class: 'schlicht', id: 'kaertchen', onclick: () => drucke(h('div', { class: 'kaertchen' }, codes.map((c) => h('div', {}, h('small', {}, 'Mathekingdom · Dein Schülercode'), h('b', {}, c), h('small', {}, 'Deine PIN'), h('b', { class: 'pin' }, daten.pins?.[c]?.pin ?? ''), h('span', {}, daten.namen[c]))))) }, 'Code-Kärtchen drucken'),
+        h('button', { class: 'schlicht', id: 'klassengabe', onclick: () => { z.gabe = { klasse: true, muenzen: 100 }; z.wechsel = null; male(); } }, 'Münzen an die ganze Klasse'))),
+      erklaerung('Namen und PINs liegen auf dem Lehrertauschlaufwerk; die Lehrkräfte der Klasse sehen dieselbe Liste.', '„Entfernen“ unter „Mehr“ nimmt einen Schüler nur aus der Namensliste, sein Speicherstand bleibt. „Endgültig löschen“ löscht auch den Speicherstand und seine Backups, etwa bei einem Schulwechsel.'),
       z.gabe?.klasse && klassengabeKarte(klasse, daten),
-      z.gabe && daten.namen[z.gabe.code] && gabeKarte(klasse, daten),
-      h('p', { class: 'klein' }, '„Entfernen“ nimmt einen Schüler nur aus der Namensliste, sein Speicherstand bleibt. „Löschen“ löscht auch den Speicherstand und seine Backups endgültig, etwa bei einem Schulwechsel.'),
+      codes.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
+        h('thead', {}, h('tr', {}, ['Name', 'Schülercode', 'PIN', ''].map((t) => h('th', {}, t)))),
+        h('tbody', {}, codes.map((c) => [h('tr', {}, h('td', {}, daten.namen[c]), h('td', { class: 'code' }, c), h('td', { class: 'code pin' }, daten.pins?.[c]?.pin ?? '…'),
+          h('td', { class: 'knoepfe' },
+            h('button', { class: 'schlicht', 'data-neue-pin': c, onclick: tue(async () => {
+              if (!confirm(`Neue PIN für ${daten.namen[c]} vergeben? Die alte gilt dann nicht mehr.`)) return;
+              delete daten.pins[c]; await speichereKlasse(klasse, daten);
+            }) }, 'Neue PIN'),
+            h('button', { class: 'schlicht', 'data-muenzen': c, onclick: () => { z.gabe = { code: c, muenzen: 100 }; z.wechsel = null; male(); } }, 'Münzen'),
+            h('button', { class: 'schlicht', 'data-wechseln': c, onclick: () => { z.wechsel = { code: c }; z.gabe = null; male(); } }, 'Klasse wechseln'),
+            mehr(c))),
+          z.wechsel?.code === c && daten.namen[c] && h('tr', { class: 'unterzeile' }, h('td', { colspan: 4 }, wechselKarte(klasse, daten))),
+          z.gabe?.code === c && daten.namen[c] && h('tr', { class: 'unterzeile' }, h('td', { colspan: 4 }, gabeKarte(klasse, daten)))])))),
       h('h3', {}, 'Schüler hinzufügen'), liste,
       h('div', { class: 'reihe' },
         h('button', { class: 'haupt', id: 'codes', onclick: tue(async () => {
           const vergeben = await alleCodes();
           for (const n of liste.value.split('\n').map((x) => x.trim()).filter(Boolean)) { const c = erzeugeCode(klasse, vergeben); vergeben.push(c); daten.namen[c] = n; }
           await speichereKlasse(klasse, daten);
-        }) }, 'Codes erzeugen'),
-        codes.length > 0 && h('button', { class: 'schlicht', id: 'kaertchen', onclick: () => drucke(h('div', { class: 'kaertchen' }, codes.map((c) => h('div', {}, h('small', {}, 'Mathekingdom · Dein Schülercode'), h('b', {}, c), h('small', {}, 'Deine PIN'), h('b', { class: 'pin' }, daten.pins?.[c]?.pin ?? ''), h('span', {}, daten.namen[c]))))) }, 'Code-Kärtchen drucken'),
-        h('button', { class: 'schlicht', onclick: () => { z.klasse = null; male(); } }, 'Schließen')));
+        }) }, 'Codes erzeugen'))].filter(Boolean));
   }).catch((e) => { platz.replaceChildren(h('p', { class: 'fehlertext' }, e.message)); });
   return platz;
 }
 
-// ---------- Münzgabe (ADR 0027) ----------
-// Der Administrator schickt einem Schüler Münzen über die Klassendatei. Feste Stufen, ein optionaler Satz.
-// Zurückziehen geht nur, solange der Schüler die Gabe nicht geöffnet hat; abziehen geht nie.
+// Erklärtext in einem Satz, der Rest hinter ⓘ (wie im Lehrer-Dashboard, Version 0.111).
+function erklaerung(satz, mehr) {
+  return h('div', { class: 'erklaerung klein' }, h('span', {}, satz),
+    mehr && h('details', { class: 'info', open: Boolean(z.infoOffen?.[satz]), ontoggle: (ev) => { (z.infoOffen ??= {})[satz] = ev.target.open; } }, h('summary', { title: 'Mehr dazu', 'aria-label': 'Mehr dazu' }, 'i'), h('p', {}, mehr)));
+}
+
 async function ladeStand(klasse, code, jahr = z.jahr) {
   const ordner = await (await z.schueler.ordner(jahr))?.ordner(klasse);
   const t = ordner && await ordner.lies(`${code}.json`).catch(() => null);
@@ -588,18 +633,18 @@ function wechselKarte(klasse, daten) {
 function lehrkraefte() {
   const v = z.v, kuerzel = Object.keys(v.lehrkraefte).sort();
   const eingabe = h('input', { id: 'neues-kuerzel', type: 'text', size: 6, maxLength: 5, placeholder: 'z. B. NG' });
-  return h('section', { class: 'karte' }, h('h2', {}, 'Lehrkräfte'),
-    h('p', { class: 'klein' }, `Jede Lehrkraft bekommt einen eigenen Schlüssel in ihrem Ordner auf dem Lehrertauschlaufwerk und eine eigene Startdatei. Die Startdatei liegt auch in diesem Ordner (Mathekingdom/<Kürzel>/Mathekingdom-Lehrer.html). Mit „Einblick in alle Klassen“ öffnet eine Lehrkraft im Lehrer-Dashboard jede Klasse der Schule. Administrator wird man nur mit einer Kopie der Schlüsseldatei.`),
+  const loeschWahl = h('select', { id: 'lehrkraft-loeschen-wahl' }, h('option', { value: '' }, 'Kürzel wählen'), kuerzel.map((k) => h('option', { value: k }, k)));
+  return h('section', { class: 'karte', id: 'lehrkraefte-karte' }, h('h2', {}, 'Lehrkräfte'),
+    erklaerung('Jede Lehrkraft hat einen eigenen Schlüssel und eine eigene Startdatei; zugeordnet wird auf der Klassenseite.', `Schlüssel und Startdatei liegen im Ordner der Lehrkraft auf dem Lehrertauschlaufwerk (Mathekingdom/<Kürzel>/Mathekingdom-Lehrer.html). Mit „Einblick in alle Klassen“ öffnet eine Lehrkraft im Lehrer-Dashboard jede Klasse der Schule. Administrator wird man nur mit einer Kopie der Schlüsseldatei.`),
     kuerzel.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle', id: 'lehrkraefte' },
-      h('thead', {}, h('tr', {}, ['Kürzel', 'Klassen im Schuljahr ' + v.schuljahr, 'Einblick in alle Klassen', '', ''].map((t) => h('th', {}, t)))),
+      h('thead', {}, h('tr', {}, ['Kürzel', 'Klassen im Schuljahr ' + v.schuljahr, 'Einblick in alle Klassen', ''].map((t) => h('th', {}, t)))),
       h('tbody', {}, kuerzel.map((k) => h('tr', {}, h('td', {}, h('b', {}, k)),
         h('td', {}, SCH.klassenDerLehrkraft({ ...v, lehrkraefte: { [k]: { ...v.lehrkraefte[k], admin: false } } }, v.schuljahr, k).join(', ') || '–'),
         h('td', {}, h('input', { type: 'checkbox', 'data-admin': k, checked: Boolean(v.lehrkraefte[k].admin), onchange: tue(async (ev) => {
           if (!ev.target.checked) await unterschreibeNeu(Object.keys(v.klassen[v.schuljahr] ?? {}), v.schuljahr);
           v.lehrkraefte[k].admin = ev.target.checked; await speichereVerzeichnis();
         }) })),
-        h('td', {}, h('button', { class: 'schlicht', 'data-startdatei': k, onclick: () => ladeHerunter(`Mathekingdom-Lehrer-${k}.html`, lehrerStartdatei(k), 'text/html') }, 'Startdatei herunterladen')),
-        h('td', {}, h('button', { class: 'schlicht gefahr', 'data-lehrkraft-loeschen': k, onclick: tue(() => loescheLehrkraft(k)) }, 'Löschen'))))))),
+        h('td', { class: 'knoepfe' }, h('button', { class: 'schlicht', 'data-startdatei': k, onclick: () => ladeHerunter(`Mathekingdom-Lehrer-${k}.html`, lehrerStartdatei(k), 'text/html') }, 'Startdatei herunterladen'))))))),
     h('div', { class: 'reihe' }, eingabe, h('button', { class: 'haupt', id: 'lehrkraft-anlegen', onclick: tue(async () => {
       const k = eingabe.value.trim().toUpperCase();
       if (!SCH.istKuerzel(k)) throw new Error('Ein Kürzel besteht aus 2 bis 5 Buchstaben, zum Beispiel NG.');
@@ -617,7 +662,13 @@ function lehrkraefte() {
       await speichereVerzeichnis();
       await ordner.schreibe('Mathekingdom-Lehrer.html', lehrerStartdatei(k));
       z.hinweis = `Lehrkraft ${k} angelegt. Ihre Startdatei liegt im Ordner ${k} auf dem Lehrertauschlaufwerk.`;
-    }) }, 'Lehrkraft anlegen')));
+    }) }, 'Lehrkraft anlegen')),
+    kuerzel.length > 0 && h('div', { class: 'gefahrzone reihe' }, h('b', {}, 'Lehrkraft löschen'), loeschWahl,
+      h('button', { class: 'schlicht gefahr', id: 'lehrkraft-loeschen', onclick: tue(async () => {
+        if (!loeschWahl.value) throw new Error('Wähle zuerst das Kürzel der Lehrkraft.');
+        await loescheLehrkraft(loeschWahl.value);
+      }) }, 'Löschen'),
+      h('span', { class: 'klein' }, 'Ihre Klassen werden neu unterschrieben; bestätigt wird durch Eintippen des Kürzels.')));
 }
 
 // ---------- Startdateien und Pfade ----------
@@ -625,9 +676,17 @@ function startdateien() {
   const v = z.v;
   const sp = h('input', { id: 'pfad-schueler', type: 'text', size: 28, value: v.pfade?.schueler ?? '', placeholder: 'z. B. S:\\Mathekingdom' });
   const lp = h('input', { id: 'pfad-lehrer', type: 'text', size: 28, value: v.pfade?.lehrer ?? '', placeholder: 'z. B. L:\\Mathekingdom' });
-  return h('div', {},
+  return h('div', { class: 'zwei-spalten' },
+    h('section', { class: 'karte', id: 'startdatei-schueler' }, h('h2', {}, 'Startdatei für die Schüler'),
+      erklaerung('Eine Datei für alle Schüler, über alle Schuljahre; sie kommt einmal auf jedes Schülerlaufwerk.', 'Direkt vom Tauschlaufwerk starten soll niemand, weil dort jeder die Datei austauschen könnte. Die Startdateien der Lehrkräfte stehen unter Klassen › Lehrkräfte.'),
+      h('div', { class: 'reihe' },
+        h('button', { class: 'haupt', id: 'schueler-startdatei', onclick: () => ladeHerunter('Mathekingdom.html', schuelerStartdatei(), 'text/html') }, 'Herunterladen'),
+        h('button', { class: 'schlicht', id: 'schueler-startdatei-ablegen', onclick: tue(async () => {
+          await z.schueler.schreibe('Mathekingdom.html', schuelerStartdatei());
+          z.hinweis = 'Die Startdatei liegt jetzt im Mathekingdom-Ordner auf dem Schülertauschlaufwerk. Lass sie die Schüler einmal auf ihr eigenes Laufwerk kopieren.';
+        }) }, 'Zum Kopieren auf das Schülertauschlaufwerk legen'))),
     h('section', { class: 'karte' }, h('h2', {}, 'Pfade für die Hinweise'),
-      h('p', { class: 'klein' }, 'Die Startdateien zeigen beim ersten Öffnen an, welchen Ordner man wählen soll. Den Zugriff selbst kann eine Datei nicht mitbringen; einmal wählt jeder den Ordner selbst. Nach einer Änderung hier müssen die Startdateien neu verteilt werden.'),
+      erklaerung('Welchen Ordner man beim ersten Öffnen einer Startdatei wählen soll.', 'Den Zugriff selbst kann eine Datei nicht mitbringen; einmal wählt jeder den Ordner selbst. Nach einer Änderung hier müssen die Startdateien neu verteilt werden; die der Lehrkräfte erneuert das Dashboard selbst.'),
       h('div', { class: 'reihe' }, h('label', {}, 'Schülertauschlaufwerk ', sp)),
       h('div', { class: 'reihe' }, h('label', {}, 'Lehrertauschlaufwerk ', lp)),
       h('button', { class: 'haupt', id: 'pfade-speichern', onclick: tue(async () => {
@@ -635,18 +694,12 @@ function startdateien() {
         await speichereVerzeichnis();
         for (const k of Object.keys(v.lehrkraefte)) await (await z.lehrer.unterordner(k)).schreibe('Mathekingdom-Lehrer.html', lehrerStartdatei(k));
         z.hinweis = 'Pfade gespeichert. Die Lehrer-Startdateien in den Kürzel-Ordnern sind erneuert.';
-      }) }, 'Speichern')),
-    h('section', { class: 'karte' }, h('h2', {}, 'Startdatei für die Schüler'),
-      h('p', {}, 'Eine Datei für alle Schüler der Schule. Sie kommt einmal auf jedes Schülerlaufwerk und gilt über alle Schuljahre. Direkt vom Tauschlaufwerk starten soll niemand, weil dort jeder die Datei austauschen könnte.'),
-      h('div', { class: 'reihe' },
-        h('button', { class: 'haupt', id: 'schueler-startdatei', onclick: () => ladeHerunter('Mathekingdom.html', schuelerStartdatei(), 'text/html') }, 'Herunterladen'),
-        h('button', { class: 'schlicht', id: 'schueler-startdatei-ablegen', onclick: tue(async () => {
-          await z.schueler.schreibe('Mathekingdom.html', schuelerStartdatei());
-          z.hinweis = 'Die Startdatei liegt jetzt im Mathekingdom-Ordner auf dem Schülertauschlaufwerk. Lass sie die Schüler einmal auf ihr eigenes Laufwerk kopieren.';
-        }) }, 'Zum Kopieren auf das Schülertauschlaufwerk legen'))),
-    h('section', { class: 'karte' }, h('h2', {}, 'Administrator-Schlüssel sichern'),
-      h('p', { class: 'klein' }, `Ohne diesen Schlüssel lässt sich das Schulverzeichnis nicht mehr ändern, und alle Startdateien müssten neu verteilt werden. Bewahre eine Kopie sicher auf. Ein weiterer Administrator legt die Datei ${SCH.ADMIN_DATEI} auf sein eigenes Lehrerlaufwerk.`),
-      h('button', { class: 'schlicht', id: 'admin-sichern', onclick: () => ladeHerunter(SCH.ADMIN_DATEI, JSON.stringify(z.admin, null, 1), 'application/json') }, 'Schlüsseldatei herunterladen')));
+      }) }, 'Speichern')));
+}
+function schluesselKarte() {
+  return h('section', { class: 'karte eng', id: 'schluessel' }, h('h2', {}, 'Administrator-Schlüssel sichern'),
+    erklaerung('Ohne diesen Schlüssel lässt sich das Schulverzeichnis nicht mehr ändern, und alle Startdateien müssten neu verteilt werden.', `Bewahre eine Kopie sicher auf. Ein weiterer Administrator legt die Datei ${SCH.ADMIN_DATEI} auf sein eigenes Lehrerlaufwerk.`),
+    h('button', { class: 'schlicht', id: 'admin-sichern', onclick: () => ladeHerunter(SCH.ADMIN_DATEI, JSON.stringify(z.admin, null, 1), 'application/json') }, 'Schlüsseldatei herunterladen'));
 }
 
 // ---------- Löschen (ADR 0025) ----------
@@ -691,9 +744,9 @@ async function aufgeloesteKlassen(jahr) {
 }
 function aufgeloesteKarte() {
   const jahr = z.jahr;
-  const platz = h('section', { class: 'karte', id: 'aufgeloest' });
+  const platz = h('section', { class: 'karte eng', id: 'aufgeloest' }, h('p', {}, 'Lese die Klassenordner …'));
   aufgeloesteKlassen(jahr).then((liste) => {
-    if (!liste.length) return platz.remove();
+    if (!liste.length) return platz.replaceChildren(h('h2', {}, 'Aufgelöste Klassen'), h('p', { id: 'aufgeloest-leer' }, `Keine aufgelöste Klasse im Schuljahr ${jahr}.`));
     platz.replaceChildren(h('h2', {}, 'Aufgelöste Klassen'),
       h('p', { class: 'klein' }, 'Diese Ordner stehen nicht mehr im Schulverzeichnis. „Daten löschen“ entfernt sie auf beiden Tauschlaufwerken endgültig, mit Speicherständen, Namensliste und Backups.'),
       h('ul', { class: 'klassenliste' }, liste.map((k) => h('li', {}, h('b', {}, k),
@@ -756,14 +809,14 @@ async function ladeBetrieb() {
   return { klassen, eintraege, meldungen, status, geladen: new Date() };
 }
 // Zeichnet `zeichne(betrieb)` erst, wenn die Daten da sind.
-function mitBetrieb(zeichne) {
+function mitBetrieb(zeichne, still = false) {
   if (z.betrieb) return zeichne(z.betrieb);
   if (!z.betriebLaedt) {
     z.betriebLaedt = true;
     ladeBetrieb().then((b) => { z.betrieb = b; }).catch((e) => { z.fehler = `Lesen der Klassenordner fehlgeschlagen: ${e.message}`; z.betrieb = { klassen: [], eintraege: [], meldungen: {}, status: {}, geladen: new Date() }; })
       .finally(() => { z.betriebLaedt = false; male(); });
   }
-  return h('section', { class: 'karte' }, h('p', {}, 'Lese alle Klassenordner …'));
+  return still ? h('span', { class: 'klein' }, 'Lese …') : h('section', { class: 'karte' }, h('p', {}, 'Lese alle Klassenordner …'));
 }
 const TAG = 86400000;
 // Testklassen zählen nicht in Nutzungsstatistik und Auffällige Aufgaben (ADR 0028).
@@ -772,28 +825,50 @@ const backupAlt = (k) => !k.backups.length || Date.now() - B.backupZeit(k.backup
 const kurzeZeit = (t) => new Date(t).toLocaleString('de-DE', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const neuLaden = () => h('button', { class: 'schlicht', id: 'betrieb-neu', onclick: () => { z.betrieb = null; male(); } }, 'Neu lesen');
 
+// Die Übersicht (Version 0.121, ADR 0103): Kacheln mit Zahl und Sprung, darunter, was gerade fällig ist.
+// Eine Kachel ohne Befund bleibt grau mit „✓ 0“ stehen, damit man sieht, dass geprüft wurde, und nichts springt.
+const offeneMeldungen = (b) => M.sammle(b.meldungen, b.status, z.v.gesperrt ?? []).filter((g) => g.status === 'offen');
+const offeneAuffaellige = (b) => auffaelligeVon(b).filter((x) => !(z.v.gesperrt ?? []).includes(x.aufgabe));
+const problemeWoche = (b, klasse) => b.eintraege.filter((e) => e.art === 'problem' && Date.now() - new Date(e.t) < 7 * TAG && (!klasse || e.klasse === klasse));
+const neuesFeedback = (b) => AN.feedbackAuswertung(b.klassen.map((k) => ({ klasse: k.klasse, staende: k.standListe })), z.letzterExport ? { seit: z.letzterExport } : {}).antworten;
+function kachel(id, titel, zahl, text, knopf, ziel) {
+  const ok = !zahl;
+  return h('div', { class: `kachel${ok ? ' ok' : ''}`, id, 'data-zahl': String(zahl) },
+    h('div', { class: 'kachel-titel' }, titel), h('div', { class: 'kachel-zahl' }, ok ? '✓ 0' : String(zahl)), h('div', { class: 'klein' }, text),
+    !ok && knopf && h('button', { class: 'haupt', 'data-sprung': id, onclick: () => { ziel(); male(); window.scrollTo?.(0, 0); } }, knopf));
+}
 function uebersichtKarte() {
   return mitBetrieb((b) => {
-    const woche = b.eintraege.filter((e) => e.art === 'problem' && Date.now() - new Date(e.t) < 7 * TAG);
+    const woche = problemeWoche(b);
     const ohneBackup = echteKlassen(b).filter((k) => k.staende && backupAlt(k));
-    const ohneLehrkraft = b.klassen.filter((k) => !k.lehrkraefte.length);
-    const offen = M.sammle(b.meldungen, b.status, z.v.gesperrt ?? []).filter((g) => g.status === 'offen');
-    const auffaellig = auffaelligeVon(b).filter((x) => !(z.v.gesperrt ?? []).includes(x.aufgabe));
-    const punkte = [
-      offen.length > 0 && h('li', {}, h('b', {}, `${offen.length} ${offen.length === 1 ? 'offene Aufgabenmeldung' : 'offene Aufgabenmeldungen'}: `), offen.slice(0, 5).map((g) => g.kennung).join(', '), ' ',
-        h('button', { class: 'schlicht', onclick: () => { z.tab = 'aufgaben'; male(); } }, 'Ansehen')),
-      auffaellig.length > 0 && h('li', {}, h('b', {}, `${auffaellig.length} ${auffaellig.length === 1 ? 'auffällige Aufgabe' : 'auffällige Aufgaben'} `), 'nach den Antworten der Schüler. ',
-        h('button', { class: 'schlicht', onclick: () => { z.tab = 'aufgaben'; male(); } }, 'Ansehen')),
-      woche.length > 0 && h('li', {}, h('b', {}, `${woche.length} technische ${woche.length === 1 ? 'Problem' : 'Probleme'} in den letzten 7 Tagen. `),
-        h('button', { class: 'schlicht', onclick: () => { z.tab = 'betrieb'; z.protokoll.nurProbleme = true; male(); } }, 'Im Protokoll ansehen'),
-        h('ul', { class: 'liste' }, woche.slice(0, 5).map((e) => h('li', { class: 'klein' }, `${kurzeZeit(e.t)} · ${e.klasse ?? e.wer}: ${e.text}`)))),
-      ohneBackup.length > 0 && h('li', {}, h('b', {}, 'Kein Backup in den letzten 7 Tagen: '), ohneBackup.map((k) => k.klasse).join(', '),
-        h('span', { class: 'klein' }, '. Backups entstehen, solange ein Lehrer-Dashboard der Klasse offen ist; unter „Betrieb“ kannst du sofort sichern.')),
-      ohneLehrkraft.length > 0 && h('li', {}, h('b', {}, 'Ohne Lehrkraft: '), ohneLehrkraft.map((k) => k.klasse).join(', ')),
+    const ohneLehrkraft = echteKlassen(b).filter((k) => !k.lehrkraefte.length);
+    const ohneNamen = echteKlassen(b).filter((k) => !Object.keys(k.namen).length);
+    const offen = offeneMeldungen(b), auffaellig = offeneAuffaellige(b), feedback = neuesFeedback(b);
+    const lauf = laufendeSimulation();
+    const monat = new Date().getMonth();
+    const fortschritt = testerFortschritt(testerApi);
+    const faellig = [
+      ...ohneNamen.map((k) => h('li', {}, h('b', {}, `Klasse ${k.klasse} hat noch keine Namensliste. `), h('button', { class: 'schlicht', 'data-zur-klasse': k.klasse, onclick: () => { geheZu('klassen', 'klassen'); z.klasse = k.klasse; male(); } }, 'Namen eintragen'))),
+      lauf && h('li', {}, h('b', {}, `Testklasse ${lauf} läuft. `), h('span', { class: 'klein' }, 'Die Simulation rechnet nur, solange dieses Fenster offen ist. '),
+        h('button', { class: 'schlicht', onclick: () => { geheZu('teststunden', 'testklassen'); male(); } }, 'Zur Testklasse')),
+      monat >= 6 && monat <= 8 && !z.v.schuljahre.some((j) => j > z.v.schuljahr) && h('li', { id: 'faellig-wechsel' }, h('b', {}, 'Der Schuljahreswechsel steht an. '),
+        h('button', { class: 'schlicht', onclick: () => { geheZu('schule', 'schuljahr'); male(); } }, 'Neues Schuljahr anlegen')),
     ].filter(Boolean);
-    return h('section', { class: 'karte', id: 'uebersicht' }, h('div', { class: 'reihe' }, h('h2', {}, 'Was jetzt Aufmerksamkeit braucht'), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, `Schuljahr ${z.v.schuljahr}: ${echteKlassen(b).length} Klassen, ${echteKlassen(b).reduce((n, k) => n + k.staende, 0)} Speicherstände, ${Object.keys(z.v.lehrkraefte).length} Lehrkräfte${b.klassen.length > echteKlassen(b).length ? `, dazu ${b.klassen.length - echteKlassen(b).length} Testklasse${b.klassen.length - echteKlassen(b).length > 1 ? 'n' : ''}` : ''}.`),
-      punkte.length ? h('ul', { class: 'liste' }, punkte) : h('p', { id: 'alles-gut' }, 'Alles in Ordnung: keine offenen Aufgabenmeldungen, keine auffälligen Aufgaben, keine technischen Probleme in den letzten 7 Tagen, jede Klasse hat ein frisches Backup und eine Lehrkraft.'));
+    return h('section', { id: 'uebersicht' },
+      h('div', { class: 'reihe' }, h('h2', {}, 'Was jetzt Aufmerksamkeit braucht'),
+        h('span', { class: 'klein' }, `Schuljahr ${z.v.schuljahr}: ${echteKlassen(b).length} Klassen, ${echteKlassen(b).reduce((n, k) => n + k.staende, 0)} Speicherstände, ${Object.keys(z.v.lehrkraefte).length} Lehrkräfte${b.klassen.length > echteKlassen(b).length ? `, dazu ${b.klassen.length - echteKlassen(b).length} Testklasse${b.klassen.length - echteKlassen(b).length > 1 ? 'n' : ''}` : ''}.`),
+        h('span', { class: 'rechts' }, neuLaden())),
+      h('div', { class: 'kacheln' },
+        kachel('kachel-meldungen', 'Aufgabenmeldungen', offen.length, offen.length ? `${offen.length === 1 ? 'offene Meldung' : 'offene Meldungen'}: ${offen.slice(0, 3).map((g) => g.kennung).join(', ')}${offen.length > 3 ? ' …' : ''}` : 'Keine offene Meldung.', 'Ansehen', () => geheZu('aufgaben', 'meldungen')),
+        kachel('kachel-auffaellig', 'Auffällige Aufgaben', auffaellig.length, auffaellig.length ? `${auffaellig.length === 1 ? 'auffällige Aufgabe' : 'auffällige Aufgaben'} nach den Antworten der Schüler.` : 'Keine Aufgabe fällt auf.', 'Ansehen', () => geheZu('aufgaben', 'auffaellig')),
+        kachel('kachel-probleme', 'Technische Probleme', woche.length, woche.length ? `in den letzten 7 Tagen, zuletzt ${kurzeZeit(woche[0].t)} · ${woche[0].klasse ?? woche[0].wer}: ${woche[0].text}` : 'Keine in den letzten 7 Tagen.', 'Im Protokoll ansehen', () => { geheZu('betrieb', 'protokoll'); z.protokoll = { klasse: '', nurProbleme: true }; }),
+        kachel('kachel-feedback', 'Neues Feedback', feedback, feedback ? `${feedback === 1 ? 'Antwort' : 'Antworten'} ${z.letzterExport ? 'seit dem letzten Export' : 'im Schuljahr'}.` : `Keine neue Antwort${z.letzterExport ? ' seit dem letzten Export' : ''}.`, 'Ansehen', () => { geheZu('teststunden', 'feedback'); const f = (z.analyse ??= { klasse: '', zeitraum: 'heute', datum: heuteTag(), abVersion: '' }); f.zeitraum = z.letzterExport ? 'export' : 'alles'; }),
+        kachel('kachel-backups', 'Backups', ohneBackup.length, ohneBackup.length ? `Kein Backup in den letzten 7 Tagen: ${ohneBackup.map((k) => k.klasse).join(', ')}. Backups entstehen, solange ein Lehrer-Dashboard der Klasse offen ist.` : 'Jede Klasse mit Speicherständen hat ein Backup der letzten 7 Tage.', 'Ansehen', () => geheZu('betrieb', 'backups')),
+        kachel('kachel-lehrkraft', 'Klassen ohne Lehrkraft', ohneLehrkraft.length, ohneLehrkraft.length ? ohneLehrkraft.map((k) => k.klasse).join(', ') : 'Jede Klasse hat eine Lehrkraft.', 'Zuordnen', () => { geheZu('klassen', 'klassen'); z.klasse = ohneLehrkraft[0].klasse; })),
+      faellig.length > 0 && h('section', { class: 'karte', id: 'faellig' }, h('h2', {}, 'Gerade fällig'), h('ul', { class: 'liste' }, faellig)),
+      fortschritt && h('section', { class: 'karte reihe', id: 'tester-stand' }, h('div', { style: 'flex:1' }, h('b', {}, 'Aufgabentester '), h('span', { class: 'klein' }, `${fortschritt.kontrolliert} von ${fortschritt.alle} Aufgaben kontrolliert`),
+        h('div', { class: 'fortschritt', 'aria-hidden': 'true' }, h('span', { style: `width:${fortschritt.alle ? (100 * fortschritt.kontrolliert) / fortschritt.alle : 0}%` }))),
+        h('button', { class: 'schlicht', onclick: () => { geheZu('aufgaben', 'tester'); male(); } }, 'Weiter kontrollieren')));
   });
 }
 
@@ -811,59 +886,65 @@ function nutzungKarte() {
       h('td', { class: 'klein' }, haeufigste(r.versionen)), h('td', { class: 'klein' }, haeufigste(r.browser)));
     const alteVersion = gesamt.versionen.length > 1 ? gesamt.versionen.slice(1).reduce((n, [, c]) => n + c, 0) : 0;
     return h('section', { class: 'karte', id: 'nutzung' }, h('div', { class: 'reihe' }, h('h2', {}, 'Nutzungsstatistik'), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, 'Wie Mathekingdom an der Schule genutzt wird und ob es technisch läuft. Gezählt werden Speicherstände, keine Personen; Lernstände sehen die Lehrkräfte in ihrem Dashboard. „Nicht online“ heißt: gestartet aus einer Kopie oder der Datei ohne Netz, meist weil GitHub nicht erreichbar war. Version und Browser stammen vom jeweils letzten Start eines Speicherstands.'),
+      erklaerung('Wie Mathekingdom an der Schule genutzt wird und ob es technisch läuft, ohne Namen und ohne Lernstand.', 'Gezählt werden Speicherstände, keine Personen; Lernstände sehen die Lehrkräfte in ihrem Dashboard. „Nicht online“ heißt: gestartet aus einer Kopie oder der Datei ohne Netz, meist weil GitHub nicht erreichbar war. Version und Browser stammen vom jeweils letzten Start eines Speicherstands.'),
       h('div', { class: 'reihe' }, h('label', {}, 'Zeitraum ', h('select', { id: 'nutzung-tage', onchange: (ev) => { z.nutzungTage = Number(ev.target.value); male(); } },
         [[7, 'letzte 7 Tage'], [30, 'letzte 30 Tage'], [365, 'ganzes Schuljahr']].map(([w, t]) => h('option', { value: w, selected: tage === w }, t))))),
       !zeilen.length ? h('p', {}, 'Noch keine Klasse in diesem Schuljahr.') : h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
         h('thead', {}, h('tr', {}, ['Klasse', 'Aktive Speicherstände', 'Aufgaben', 'Gelöst', 'Starts', 'Nicht online', 'Probleme', 'Version', 'Browser'].map((t) => h('th', {}, t)))),
         h('tbody', {}, zeilen.map((r) => zeile(r)), zeilen.length > 1 && zeile(gesamt, true)))),
-      alteVersion > 0 && h('p', { class: 'klein', id: 'alte-version' }, `${alteVersion} Speicherstände starteten zuletzt nicht mit der häufigsten Version ${gesamt.versionen[0][0]}. Liegt im Klassenordner noch eine alte Kopie? Unter „Schule“ kannst du die Startdateien neu schreiben.`));
+      alteVersion > 0 && h('p', { class: 'klein', id: 'alte-version' }, `${alteVersion} Speicherstände starteten zuletzt nicht mit der häufigsten Version ${gesamt.versionen[0][0]}. Liegt im Klassenordner noch eine alte Kopie? Unter Schule › Startdateien und Pfade kannst du die Startdateien neu schreiben.`));
   });
 }
 
+const backupOrdnerVon = async (k, jahr = z.v.schuljahr) => (await klassenOrdner(z.lehrer, k, jahr)).unterordner('backup');
+function sichernKnopf(klasse) {
+  const jahr = z.v.schuljahr;
+  return h('button', { class: 'schlicht', 'data-sichern': klasse, onclick: tue(async () => {
+    const daten = await ladeKlasse(klasse, jahr);
+    const r = await B.sichereKlasse({ klassenordner: await klassenOrdner(z.schueler, klasse, jahr), backupOrdner: await backupOrdnerVon(klasse), zusatz: daten ? { [SCH.KLASSE_DATEI]: JSON.stringify(daten) } : {} });
+    z.betrieb = null; z.hinweis = `Klasse ${klasse} gesichert: ${r.anzahl} Speicherstände.`;
+  }) }, 'Jetzt sichern');
+}
 function backupKarte() {
   return mitBetrieb((b) => {
     const jahr = z.v.schuljahr;
-    const mitBackups = b.klassen.filter((k) => k.backups.length);
-    const wahl = z.wiederher ??= {};
-    const klasse = mitBackups.find((k) => k.klasse === wahl.klasse) ?? mitBackups[0];
-    const backupOrdner = async (k) => (await klassenOrdner(z.lehrer, k, jahr)).unterordner('backup');
     return h('section', { class: 'karte', id: 'backups' }, h('div', { class: 'reihe' }, h('h2', {}, 'Backups'), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, `Solange ein Lehrer-Dashboard offen ist, sichert es seine Klasse stündlich in den Ordner „backup“ auf dem Lehrertauschlaufwerk (${jahr}/<Klasse>/backup). Je Klasse bleiben höchstens ${B.MAX_BACKUPS} Stände: der neueste und je der letzte der vier Tage davor, an denen gesichert wurde.`),
+      erklaerung('Solange ein Lehrer-Dashboard offen ist, sichert es seine Klasse stündlich. Wiederhergestellt wird auf der Klassenseite.', `Die Stände liegen auf dem Lehrertauschlaufwerk unter ${jahr}/<Klasse>/backup. Je Klasse bleiben höchstens ${B.MAX_BACKUPS} Stände: der neueste und je der letzte der vier Tage davor, an denen gesichert wurde.`),
       b.klassen.length > 0 && h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
         h('thead', {}, h('tr', {}, ['Klasse', 'Speicherstände', 'Letztes Backup', 'Stände', ''].map((t) => h('th', {}, t)))),
-        h('tbody', {}, b.klassen.map((k) => h('tr', {}, h('td', {}, h('b', {}, k.klasse)), h('td', { class: 'zahl' }, String(k.staende)),
+        h('tbody', {}, b.klassen.map((k) => h('tr', {}, h('td', {}, h('b', {}, k.klasse), k.test && h('span', { class: 'klein' }, ' Testklasse')), h('td', { class: 'zahl' }, String(k.staende)),
           h('td', { class: k.staende && backupAlt(k) ? 'fehlertext' : '' }, k.backups.length ? B.lesbarerStempel(k.backups[0]) : 'noch keins'),
           h('td', { class: 'zahl' }, String(k.backups.length)),
-          h('td', {}, h('button', { class: 'schlicht', 'data-sichern': k.klasse, onclick: tue(async () => {
-            const daten = await ladeKlasse(k.klasse, jahr);
-            const r = await B.sichereKlasse({ klassenordner: await klassenOrdner(z.schueler, k.klasse, jahr), backupOrdner: await backupOrdner(k.klasse), zusatz: daten ? { [SCH.KLASSE_DATEI]: JSON.stringify(daten) } : {} });
-            z.betrieb = null; z.hinweis = `Klasse ${k.klasse} gesichert: ${r.anzahl} Speicherstände.`;
-          }) }, 'Jetzt sichern'))))))),
-      klasse && h('div', { id: 'wiederherstellen-karte' }, h('h3', {}, 'Wiederherstellen'),
-        h('p', { class: 'klein' }, 'Ein Speicherstand oder alle Speicherstände einer Klasse werden durch die gesicherte Fassung ersetzt. Die Schüler sollten dabei nicht angemeldet sein. Bei der ganzen Klasse kommen auch Namensliste und Einstellungen aus dem Backup zurück.'),
-        h('div', { class: 'reihe' },
-          h('label', {}, 'Klasse ', h('select', { id: 'backup-klasse', onchange: (ev) => { z.wiederher = { klasse: ev.target.value }; male(); } }, mitBackups.map((k) => h('option', { value: k.klasse, selected: k === klasse }, k.klasse)))),
-          h('label', {}, 'Backup vom ', h('select', { id: 'backup-wahl' }, klasse.backups.map((s) => h('option', { value: s, selected: s === wahl.stempel }, B.lesbarerStempel(s))))),
-          h('label', {}, 'Was ', h('select', { id: 'backup-schueler' }, h('option', { value: '' }, 'die ganze Klasse'),
-            Object.keys(klasse.namen).sort((a, c) => klasse.namen[a].localeCompare(klasse.namen[c], 'de')).map((c) => h('option', { value: c }, `${klasse.namen[c]} (${c})`)))),
-          h('button', { class: 'haupt', id: 'wiederherstellen', onclick: tue(async () => {
-            const stempel = document.getElementById('backup-wahl').value, code = document.getElementById('backup-schueler').value;
-            const zeit = B.lesbarerStempel(stempel), ziel = await klassenOrdner(z.schueler, klasse.klasse, jahr), bo = await backupOrdner(klasse.klasse);
-            if (code) {
-              if (!confirm(`Speicherstand von ${klasse.namen[code]} auf das Backup vom ${zeit} zurücksetzen?`)) return;
-              await B.stelleStandWiederHer({ backupOrdner: bo, stempel, code, klassenordner: ziel });
-              z.hinweis = `Speicherstand von ${klasse.namen[code]} aus dem Backup vom ${zeit} wiederhergestellt.`;
-            } else {
-              if (!confirm(`Alle Speicherstände der Klasse ${klasse.klasse} auf das Backup vom ${zeit} zurücksetzen? Was seitdem gelöst wurde, geht verloren.`)) return;
-              const r = await B.stelleKlasseWiederHer({ backupOrdner: bo, stempel, klassenordner: ziel });
-              if (r.zusatz[SCH.KLASSE_DATEI]) await speichereKlasse(klasse.klasse, JSON.parse(r.zusatz[SCH.KLASSE_DATEI]), jahr);
-              z.hinweis = `Klasse ${klasse.klasse} aus dem Backup vom ${zeit} wiederhergestellt: ${r.codes.length} Speicherstände.`;
-            }
-            z.wiederher = { klasse: klasse.klasse, stempel };
-            z.betrieb = null;
-          }) }, 'Wiederherstellen'))));
+          h('td', { class: 'knoepfe' }, sichernKnopf(k.klasse),
+            !k.test && k.backups.length > 0 && h('button', { class: 'schlicht', 'data-zur-klasse': k.klasse, onclick: () => { geheZu('klassen', 'klassen'); z.klasse = k.klasse; male(); } }, 'Wiederherstellen …'))))))));
   });
+}
+// Wiederherstellen auf der Klassenseite: ein Speicherstand oder die ganze Klasse aus einem Backup.
+function wiederherstellen(klasse) {
+  const jahr = z.v.schuljahr;
+  const wahl = (z.wiederher ??= {});
+  return h('details', { class: 'aufklappteil', id: 'wiederherstellen-karte', open: wahl.klasse === klasse.klasse, ontoggle: (ev) => { if (ev.target.open) wahl.klasse = klasse.klasse; } },
+    h('summary', {}, 'Wiederherstellen …'),
+    erklaerung('Ersetzt einen oder alle Speicherstände durch die gesicherte Fassung; die Schüler sollten dabei nicht angemeldet sein.', 'Bei der ganzen Klasse kommen auch Namensliste und Einstellungen aus dem Backup zurück.'),
+    h('label', {}, 'Backup vom ', h('select', { id: 'backup-wahl' }, klasse.backups.map((s) => h('option', { value: s, selected: s === wahl.stempel }, B.lesbarerStempel(s))))),
+    h('label', {}, 'Was ', h('select', { id: 'backup-schueler' }, h('option', { value: '' }, 'die ganze Klasse'),
+      Object.keys(klasse.namen).sort((a, c) => klasse.namen[a].localeCompare(klasse.namen[c], 'de')).map((c) => h('option', { value: c }, `${klasse.namen[c]} (${c})`)))),
+    h('button', { class: 'haupt', id: 'wiederherstellen', onclick: tue(async () => {
+      const stempel = document.getElementById('backup-wahl').value, code = document.getElementById('backup-schueler').value;
+      const zeit = B.lesbarerStempel(stempel), ziel = await klassenOrdner(z.schueler, klasse.klasse, jahr), bo = await backupOrdnerVon(klasse.klasse);
+      if (code) {
+        if (!confirm(`Speicherstand von ${klasse.namen[code]} auf das Backup vom ${zeit} zurücksetzen?`)) return;
+        await B.stelleStandWiederHer({ backupOrdner: bo, stempel, code, klassenordner: ziel });
+        z.hinweis = `Speicherstand von ${klasse.namen[code]} aus dem Backup vom ${zeit} wiederhergestellt.`;
+      } else {
+        if (!confirm(`Alle Speicherstände der Klasse ${klasse.klasse} auf das Backup vom ${zeit} zurücksetzen? Was seitdem gelöst wurde, geht verloren.`)) return;
+        const r = await B.stelleKlasseWiederHer({ backupOrdner: bo, stempel, klassenordner: ziel });
+        if (r.zusatz[SCH.KLASSE_DATEI]) await speichereKlasse(klasse.klasse, JSON.parse(r.zusatz[SCH.KLASSE_DATEI]), jahr);
+        z.hinweis = `Klasse ${klasse.klasse} aus dem Backup vom ${zeit} wiederhergestellt: ${r.codes.length} Speicherstände.`;
+      }
+      z.wiederher = { klasse: klasse.klasse, stempel };
+      z.betrieb = null;
+    }) }, 'Wiederherstellen'));
 }
 
 function protokollKarte() {
@@ -872,7 +953,7 @@ function protokollKarte() {
     const alle = b.eintraege.filter((e) => !f.klasse || e.klasse === f.klasse || (!e.klasse && f.klasse === '-'));
     const zeilen = (f.nurProbleme ? alle.filter((e) => e.art === 'problem') : alle).slice(0, 200);
     return h('section', { class: 'karte', id: 'protokoll' }, h('h2', {}, 'Betriebsprotokoll'),
-      h('p', { class: 'klein' }, 'Technische Ereignisse aus allen Speicherständen und von allen Lehrer-Dashboards: woher geladen wurde, welche Version, welcher Browser, und was schiefging, etwa GitHub nicht erreichbar, Speichern fehlgeschlagen oder eine von außen veränderte Klassendatei. Lerndaten stehen hier nicht. Die Lehrkräfte sehen davon nur Warnungen, bei denen sie selbst etwas tun können.'),
+      erklaerung('Technische Ereignisse aus allen Speicherständen und Lehrer-Dashboards, ohne Lerndaten.', 'Woher geladen wurde, welche Version, welcher Browser, und was schiefging, etwa GitHub nicht erreichbar, Speichern fehlgeschlagen oder eine von außen veränderte Klassendatei. Die Lehrkräfte sehen davon nur Warnungen, bei denen sie selbst etwas tun können.'),
       h('div', { class: 'reihe' },
         h('label', {}, 'Klasse ', h('select', { id: 'protokoll-klasse', onchange: (ev) => { f.klasse = ev.target.value; male(); } },
           h('option', { value: '' }, 'alle'), b.klassen.map((k) => h('option', { value: k.klasse, selected: f.klasse === k.klasse }, k.klasse)), h('option', { value: '-', selected: f.klasse === '-' }, 'ohne Klasse (Starts der Lehrkräfte)'))),
@@ -913,7 +994,7 @@ function meldungenKarte() {
     const liste = f.nurOffen ? alle.filter((g) => g.status === 'offen') : alle;
     const kurz = (t) => (t.length > 90 ? `${t.slice(0, 88)} …` : t);
     return h('section', { class: 'karte', id: 'aufgabenmeldungen' }, h('div', { class: 'reihe' }, h('h2', {}, 'Aufgabenmeldungen'), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, 'Lehrkräfte melden fehlerhafte Aufgaben mit ihrer Kennung. Korrigiert wird die Aufgabe in ihrem Erzeuger; dafür kannst du die Meldungen als Text speichern und weitergeben. Bis die korrigierte Version da ist, kannst du die Aufgabe sperren: Die Schüler bekommen dann eine andere Aufgabe desselben Lernziels und Niveaus, Fehlversuche an ihr zählen nicht. Kommt nach „behoben“ eine neue Meldung, ist die Aufgabe wieder offen.'),
+      erklaerung('Lehrkräfte melden fehlerhafte Aufgaben; bis die Korrektur da ist, kannst du die Aufgabe sperren.', 'Korrigiert wird die Aufgabe in ihrem Erzeuger; dafür kannst du die Meldungen als Text speichern und weitergeben. Eine gesperrte Aufgabe ersetzen die Schüler durch eine andere desselben Lernziels und Niveaus, Fehlversuche an ihr zählen nicht. Kommt nach „behoben“ eine neue Meldung, ist die Aufgabe wieder offen.'),
       h('div', { class: 'reihe' },
         h('label', { class: 'schalter' }, h('input', { type: 'checkbox', id: 'meldungen-offen', checked: f.nurOffen, onchange: (ev) => { f.nurOffen = ev.target.checked; male(); } }), ' Nur offene'),
         liste.length > 0 && h('button', { class: 'schlicht', id: 'meldungen-export', onclick: () => ladeHerunter(`Mathekingdom_Aufgabenmeldungen_${new Date().toLocaleDateString('sv-SE')}.txt`, M.alsText(liste, aufgabeZu, jetzt()), 'text/plain;charset=utf-8') }, 'Als Textdatei speichern')),
@@ -944,10 +1025,10 @@ function auffaelligKarte() {
     const liste = auffaelligeVon(b), gesperrt = new Set(z.v.gesperrt ?? []);
     const kurz = (t) => (t.length > 90 ? `${t.slice(0, 88)} …` : t);
     return h('section', { class: 'karte', id: 'auffaellig' }, h('div', { class: 'reihe' }, h('h2', {}, `Auffällige Aufgaben (${liste.length})`), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, `Aus den Antworten aller Schüler dieses Schuljahres, ohne Namen. Auffällig ist eine Aufgabe, wenn viele dieselbe falsche Antwort geben, die nicht als typischer Fehler hinterlegt ist (vielleicht stimmt die Lösung im Pool nicht), wenn sie viel seltener gelöst wird als die übrigen Aufgaben desselben Lernziels und Niveaus, oder wenn sie oft abgebrochen wird. Beurteilt wird erst ab ${ST.MINDESTENS} Bearbeitungen von mindestens ${ST.MIN_SCHUELER} Schülern. Auffällig heißt nicht fehlerhaft: Sieh dir die Aufgabe an und sperre sie, wenn sie nicht stimmt.`),
+      erklaerung('Aufgaben, die über alle Klassen an ihren Zahlen auffallen, ohne Namen. Auffällig heißt nicht fehlerhaft.', `Auffällig ist eine Aufgabe, wenn viele dieselbe falsche Antwort geben, die nicht als typischer Fehler hinterlegt ist (vielleicht stimmt die Lösung im Pool nicht), wenn sie viel seltener gelöst wird als die übrigen Aufgaben desselben Lernziels und Niveaus, oder wenn sie oft abgebrochen wird. Beurteilt wird erst ab ${ST.MINDESTENS} Bearbeitungen von mindestens ${ST.MIN_SCHUELER} Schülern. Sieh dir die Aufgabe an und sperre sie, wenn sie nicht stimmt.`),
       !liste.length ? h('p', { id: 'auffaellig-leer' }, 'Keine Aufgabe fällt auf.')
         : h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
-          h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', 'Warum auffällig', 'Gesperrt'].map((t) => h('th', {}, t)))),
+          h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', 'Warum auffaellig', 'Gesperrt'].map((t) => h('th', {}, t)))),
           h('tbody', {}, liste.map((x) => {
             const a = aufgabeZu(x.aufgabe);
             return h('tr', { 'data-auffaellig': x.aufgabe }, h('td', {}, h('code', { class: 'kennung' }, x.aufgabe), h('div', { class: 'klein' }, FORMAT_NAMEN[x.format] ?? x.format)),
@@ -988,8 +1069,8 @@ function teststundeKarte() {
       try { await z.persoenlich.schreibe(EXPORT_DATEI, JSON.stringify({ t: z.letzterExport })); } catch { /* der Export selbst hat geklappt */ }
       z.hinweis = 'Teststunde exportiert. Die Datei enthält keine Namen und keine Schülercodes; du kannst sie so bei Claude hochladen. Gelöscht wird nichts: Mit „seit dem letzten Export“ siehst du beim nächsten Mal nur das Neue.';
     });
-    return h('section', { class: 'karte', id: 'teststunde' }, h('div', { class: 'reihe' }, h('h2', {}, 'Teststunde'), h('span', { class: 'rechts' }, neuLaden())),
-      h('p', { class: 'klein' }, 'Wähle Klasse, Tag und Version. Feedback und Aufgabenanalyse darunter zeigen dann genau diese Stunde, und der Export enthält beides als eine Datei für Claude, ohne Namen und Schülercodes. Nach dem Export wird nichts gelöscht: Jede Bearbeitung trägt die Version des Schüler-Dashboards, und „seit dem letzten Export“ zeigt nur, was danach dazukam.'),
+    // Fester Filter in der Leiste des Bereichs Teststunden (Version 0.121, ADR 0103): gilt für alle Unterseiten.
+    return h('div', { class: 'teststunde-filter', id: 'teststunde', title: 'Feedback, Aufgabenanalyse und Export zeigen genau diese Stunde. Nach dem Export wird nichts gelöscht; „seit dem letzten Export“ zeigt nur, was danach dazukam.' },
       h('div', { class: 'reihe' },
         h('label', {}, 'Klasse ', h('select', { id: 'analyse-klasse', onchange: (e) => { f.klasse = e.target.value; neu(); } },
           h('option', { value: '', selected: !f.klasse }, 'alle Klassen außer Testklassen'),
@@ -1000,34 +1081,39 @@ function teststundeKarte() {
         h('label', {}, 'Version ', h('select', { id: 'analyse-version', onchange: (e) => { f.abVersion = e.target.value; neu(); } },
           h('option', { value: '', selected: !f.abVersion }, 'alle Versionen'),
           versionen.map((ver) => h('option', { value: ver, selected: f.abVersion === ver }, `ab ${ver}`)))),
-        h('button', { class: 'haupt', id: 'teststunde-export', onclick: exportieren }, 'Teststunde exportieren')),
-      h('p', { class: 'klein' }, `Gezeigt: ${klassenText}, ${zeitraumText}.`));
-  });
+        h('button', { class: 'haupt', id: 'teststunde-export', onclick: exportieren }, 'Teststunde exportieren'), neuLaden()),
+      h('div', { class: 'klein gezeigt' }, `Gezeigt: ${klassenText}, ${zeitraumText}. Der Export enthält Aufgabenanalyse und Feedback als eine Datei für Claude, ohne Namen und Schülercodes.`));
+  }, true);
 }
+// Feedbackabfrage einer Klasse ein- und ausschalten (auf der Klassenseite und unter Teststunden › Feedback).
+const stelleFeedback = (k, neu) => tue(async () => {
+  const daten = await ladeKlasse(k.klasse);
+  if (!daten) throw new Error(`Die Klasse ${k.klasse} ließ sich nicht lesen.`);
+  const alt = daten.einst.feedback ?? { an: false, alle: L.FEEDBACK_STANDARD };
+  daten.einst.feedback = { ...alt, ...neu };
+  await speichereKlasse(k.klasse, daten);
+  k.feedback = daten.einst.feedback;
+  z.hinweis = `Feedbackfragen in Klasse ${k.klasse}: ${daten.einst.feedback.an ? `an, nach jeder ${daten.einst.feedback.alle}. Aufgabe` : 'aus'}.`;
+});
+const feedbackSchalter = (k) => [
+  h('label', { class: 'schalter' }, h('input', { type: 'checkbox', 'data-feedback-an': k.klasse, checked: Boolean(k.feedback?.an), onchange: (e) => stelleFeedback(k, { an: e.target.checked })() }), ' an, nach jeder '),
+  h('select', { 'data-feedback-alle': k.klasse, disabled: !k.feedback?.an, onchange: (e) => stelleFeedback(k, { alle: Number(e.target.value) })() },
+    L.FEEDBACK_ABSTAENDE.map((n) => h('option', { value: n, selected: (k.feedback?.alle ?? L.FEEDBACK_STANDARD) === n }, `${n}.`))), ' Aufgabe'];
 function feedbackKarte() {
   return mitBetrieb((b) => {
     const { klassen, zeitraum } = analyseFilter(b);
     const fb = AN.feedbackAuswertung(klassen.map((k) => ({ klasse: k.klasse, staende: k.standListe })), zeitraum);
-    const stelle = (k, neu) => tue(async () => {
-      const daten = await ladeKlasse(k.klasse);
-      if (!daten) throw new Error(`Die Klasse ${k.klasse} ließ sich nicht lesen.`);
-      const alt = daten.einst.feedback ?? { an: false, alle: L.FEEDBACK_STANDARD };
-      daten.einst.feedback = { ...alt, ...neu };
-      await speichereKlasse(k.klasse, daten);
-      k.feedback = daten.einst.feedback;
-      z.hinweis = `Feedbackfragen in Klasse ${k.klasse}: ${daten.einst.feedback.an ? `an, nach jeder ${daten.einst.feedback.alle}. Aufgabe` : 'aus'}.`;
-    });
     const balken = (zahlen) => {
       const summe = zahlen[0] + zahlen[1];
       return h('div', { class: 'fb-balken', 'aria-hidden': 'true' }, h('span', { class: 'eins', style: `width:${summe ? (100 * zahlen[0]) / summe : 0}%` }), h('span', { class: 'zwei', style: `width:${summe ? (100 * zahlen[1]) / summe : 0}%` }));
     };
     return h('section', { class: 'karte', id: 'feedback' }, h('h2', {}, 'Feedback der Schüler'),
-      h('p', { class: 'klein' }, 'Ist die Abfrage an, bekommt jeder Schüler der Klasse nach jeder n-ten Aufgabe eine kurze Frage mit zwei Antworten, nie mitten in einer Aufgabe, im Rückblick oder im Einstiegscheck. Er muss antworten, bekommt dafür aber nichts. Die Fragen kommen reihum. Die Antworten siehst nur du, ohne Namen.'),
+      erklaerung('Nach jeder n-ten Aufgabe eine kurze Frage mit zwei Antworten; die Antworten siehst nur du, ohne Namen.', 'Nie mitten in einer Aufgabe, im Rückblick oder im Einstiegscheck. Der Schüler muss antworten, bekommt dafür aber nichts. Die Fragen kommen reihum.'),
       h('div', { class: 'rollbar' }, h('table', { class: 'tabelle', id: 'feedback-einstellung' },
         h('thead', {}, h('tr', {}, ['Klasse', 'Abfrage', 'Nach jeder'].map((t) => h('th', {}, t)))),
         h('tbody', {}, b.klassen.map((k) => h('tr', { 'data-feedback-klasse': k.klasse }, h('td', {}, `${k.klasse}${k.test ? ' (Testklasse)' : ''}`),
-          h('td', {}, h('label', { class: 'schalter' }, h('input', { type: 'checkbox', 'data-feedback-an': k.klasse, checked: Boolean(k.feedback?.an), onchange: (e) => stelle(k, { an: e.target.checked })() }), ' an')),
-          h('td', {}, h('select', { 'data-feedback-alle': k.klasse, disabled: !k.feedback?.an, onchange: (e) => stelle(k, { alle: Number(e.target.value) })() },
+          h('td', {}, h('label', { class: 'schalter' }, h('input', { type: 'checkbox', 'data-feedback-an': k.klasse, checked: Boolean(k.feedback?.an), onchange: (e) => stelleFeedback(k, { an: e.target.checked })() }), ' an')),
+          h('td', {}, h('select', { 'data-feedback-alle': k.klasse, disabled: !k.feedback?.an, onchange: (e) => stelleFeedback(k, { alle: Number(e.target.value) })() },
             L.FEEDBACK_ABSTAENDE.map((n) => h('option', { value: n, selected: (k.feedback?.alle ?? L.FEEDBACK_STANDARD) === n }, `${n}. Aufgabe`))))))))),
       h('h3', {}, `Antworten (${fb.antworten})`),
       !fb.antworten ? h('p', { class: 'klein', id: 'feedback-leer' }, 'Im gewählten Zeitraum gibt es noch keine Antworten.')
@@ -1045,7 +1131,7 @@ function aufgabenanalyseKarte() {
     const p = (x) => (x == null ? '–' : `${Math.round(x * 100)} %`), s = (x) => (x == null ? '–' : `${Math.round(x)} s`);
     const kurz = (t) => { const x = t.replace(/\{\{\w+\}\}/g, '▢').replace(/\s*\n\s*/g, ' '); return x.length > 80 ? `${x.slice(0, 78)} …` : x; };
     return h('section', { class: 'karte', id: 'aufgabenanalyse' }, h('h2', {}, `Aufgabenanalyse (${an.zeilen.length} Aufgaben, ${an.auffaellig} auffällig)`),
-      h('p', { class: 'klein' }, `Je Aufgabe aus den Speicherständen berechnet, ohne Namen. Auffällig ist eine Aufgabe ab ${AN.MIN_BEARBEITUNGEN} Bearbeitungen von mindestens ${AN.MIN_SCHUELER} verschiedenen Schülern, wenn sie mindestens doppelt so lange dauert wie die übrigen Aufgaben ihres Lernziels und Niveaus, wenn sie deutlich seltener gelöst wird, wenn sie oft abgebrochen wird oder im Feedback oft „zu schwer“, „Text nicht verstanden“, „Eingeben hat nicht geklappt“ oder „Bild schlecht zu erkennen“ heißt. ${an.aktiv} von ${an.schueler} Schülern haben im Zeitraum gearbeitet, ${an.bearbeitungen} Bearbeitungen.`),
+      erklaerung(`Jede Aufgabe der gezeigten Stunde, ohne Namen: ${an.aktiv} von ${an.schueler} Schülern haben gearbeitet, ${an.bearbeitungen} Bearbeitungen.`, `Auffällig ist eine Aufgabe ab ${AN.MIN_BEARBEITUNGEN} Bearbeitungen von mindestens ${AN.MIN_SCHUELER} verschiedenen Schülern, wenn sie mindestens doppelt so lange dauert wie die übrigen Aufgaben ihres Lernziels und Niveaus, wenn sie deutlich seltener gelöst wird, wenn sie oft abgebrochen wird oder im Feedback oft „zu schwer“, „Text nicht verstanden“, „Eingeben hat nicht geklappt“ oder „Bild schlecht zu erkennen“ heißt.`),
       !an.zeilen.length ? h('p', { id: 'analyse-leer' }, 'Im gewählten Zeitraum wurde keine Aufgabe bearbeitet.')
         : h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
           h('thead', {}, h('tr', {}, ['Kennung', 'Aufgabe', 'Bearbeitet', 'Gelöst', '1. Versuch', 'Dauer', 'Vergleich', 'Hilfen', 'Abbrüche', 'Zu schwer', 'Auffällig'].map((t) => h('th', {}, t)))),
@@ -1065,7 +1151,7 @@ function typenKarte() {
   return mitBetrieb((b) => {
     const typen = ST.jeAufgabentyp(alleStaendeVon(b), allePoolAufgaben(), auffaelligeVon(b), FORMAT_NAMEN);
     return h('section', { class: 'karte', id: 'aufgabentypen' }, h('h2', {}, 'Je Aufgabentyp'),
-      h('p', { class: 'klein' }, 'Wie die Aufgabenformate laufen: Eine hohe Abbruchquote bei einem Format deutet eher auf ein Problem mit der Bedienung als mit einzelnen Aufgaben.'),
+      erklaerung('Wie die Aufgabenformate im ganzen Schuljahr laufen.', 'Eine hohe Abbruchquote bei einem Format deutet eher auf ein Problem mit der Bedienung als mit einzelnen Aufgaben.'),
       h('div', { class: 'rollbar' }, h('table', { class: 'tabelle' },
         h('thead', {}, h('tr', {}, ['Aufgabentyp', 'Im Pool', 'Genutzt', 'Bearbeitungen', 'Gelöst', 'Abgebrochen', 'Auffällig'].map((t) => h('th', {}, t)))),
         h('tbody', {}, typen.map((t) => h('tr', { 'data-typ': t.format }, h('td', {}, t.name), h('td', { class: 'zahl' }, String(t.imPool)), h('td', { class: 'zahl' }, String(t.genutzt)),
@@ -1089,48 +1175,210 @@ function sperrenKarte() {
 }
 
 // ---------- Testklassen (ADR 0028) ----------
-const testApi = { z, tue, male: () => male(), ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke };
+const testApi = { z, tue, male: () => male(), erklaerung, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke };
 
 // ---------- Aufgabentester (0.37) ----------
 const testerApi = { z, tue, male: () => male(), jetzt, ladeHerunter, setzeSperre, formatName: (f) => FORMAT_NAMEN[f] ?? f };
 
 // ---------- Rahmen ----------
-// Fünf Bereiche (ADR 0025).
-const TABS = [['uebersicht', 'Übersicht'], ['schule', 'Schule'], ['klassen', 'Klassen und Lehrkräfte'], ['betrieb', 'Betrieb'], ['aufgaben', 'Aufgaben']];
-function hauptansicht() {
-  const inhalt = {
-    uebersicht: () => uebersichtKarte(),
-    schule: () => [schuljahrKarte(), uebernahmeKarte(), startdateien()],
-    klassen: () => [lehrkraefte(), klassenKarte(), z.klasse && namenKarte(), testklassenKarte(testApi), aufgeloesteKarte()],
-    betrieb: () => [nutzungKarte(), backupKarte(), protokollKarte()],
-    aufgaben: () => [meldungenKarte(), teststundeKarte(), feedbackKarte(), aufgabenanalyseKarte(), aufgabentesterKarte(testerApi), auffaelligKarte(), typenKarte(), sperrenKarte()],
-  }[z.tab];
-  return h('div', {},
-    h('nav', { class: 'tabs bereiche' }, TABS.map(([id, titel]) => h('button', { class: z.tab === id ? 'aktiv' : '', 'data-tab': id, onclick: () => { z.tab = id; z.hinweis = null; if (id !== 'schule' && id !== 'klassen') z.betrieb = null; male(); } }, titel)),
-      klapp.alleKnoepfe(() => wurzel.querySelector('main'))),
-    inhalt());
+// Sechs Bereiche nach Häufigkeit, jeder mit Unterseiten in einer festen Leiste (Version 0.121, ADR 0103, ersetzt die
+// fünf Bereiche aus ADR 0025). Aufgeklappt wird im Administrator-Dashboard nichts mehr.
+const zahlen = () => {
+  const b = z.betrieb;
+  if (!b) return {};
+  return { meldungen: offeneMeldungen(b).length, auffaellig: offeneAuffaellige(b).length, probleme: problemeWoche(b).length,
+    backups: echteKlassen(b).filter((k) => k.staende && backupAlt(k)).length };
+};
+const testklassenDesJahres = () => Object.keys(z.v.klassen[z.jahr] ?? {}).filter((k) => z.v.klassen[z.jahr][k].test);
+function bereiche() {
+  const n = zahlen();
+  return [
+    { id: 'uebersicht', titel: 'Übersicht', seiten: [] },
+    { id: 'aufgaben', titel: 'Aufgaben', zahl: (n.meldungen ?? 0) + (n.auffaellig ?? 0), seiten: [
+      ['meldungen', 'Meldungen', n.meldungen, () => meldungenKarte()],
+      ['auffaellig', 'Auffällige', n.auffaellig, () => auffaelligKarte()],
+      ['tester', 'Aufgabentester', 0, () => aufgabentesterKarte(testerApi)],
+      ['gesperrt', 'Gesperrte', -(z.v.gesperrt ?? []).length, () => sperrenKarte()]] },
+    { id: 'teststunden', titel: 'Teststunden', seiten: [
+      ['analyse', 'Aufgabenanalyse', 0, () => aufgabenanalyseKarte()],
+      ['feedback', 'Feedback', 0, () => feedbackKarte()],
+      ['typen', 'Je Aufgabentyp', 0, () => typenKarte()],
+      ['testklassen', 'Testklassen', -testklassenDesJahres().length, () => testklassenKarte(testApi)]] },
+    { id: 'klassen', titel: 'Klassen', seiten: [
+      ['klassen', 'Klassen', -klassenDesJahres().length, () => klassenSeiteBereich()],
+      ['lehrkraefte', 'Lehrkräfte', -Object.keys(z.v.lehrkraefte).length, () => lehrkraefte()],
+      ['aufgeloest', 'Aufgelöste', 0, () => aufgeloesteKarte()]] },
+    { id: 'betrieb', titel: 'Betrieb', zahl: n.probleme ?? 0, seiten: [
+      ['nutzung', 'Nutzung', 0, () => nutzungKarte()],
+      ['backups', 'Backups', n.backups, () => backupKarte()],
+      ['protokoll', 'Protokoll', n.probleme, () => protokollKarte()]] },
+    { id: 'schule', titel: 'Schule', seiten: [
+      ['schuljahr', 'Schuljahr', 0, () => [schuljahrKarte(), uebernahmeKarte()]],
+      ['startdateien', 'Startdateien und Pfade', 0, () => startdateien()],
+      ['schluessel', 'Schlüssel', 0, () => schluesselKarte()]] },
+  ];
 }
-function male() {
+// Positive Zahl: braucht Aufmerksamkeit (rot). Negative Zahl: nur ein Bestand (grau).
+const zaehler = (n) => (n ? h('span', { class: `zaehler${n < 0 ? ' ruhig' : ''}` }, String(Math.abs(n))) : null);
+function geheZu(tab, seite) {
+  if (tab !== z.tab && tab !== 'schule') z.betrieb = null;
+  z.tab = tab;
+  if (seite) (z.seiten ??= {})[tab] = seite;
+  z.hinweis = null;
+}
+const seiteVon = (b) => (z.seiten ??= {})[b.id] ?? b.seiten[0]?.[0];
+// Das Suchfeld „Was willst du tun?“ (ADR 0103): findet jede Handlung und springt zur Unterseite.
+const SUCHE = [
+  ['Schüler hinzufügen, Codes erzeugen', 'klassen', 'klassen'], ['Neue PIN vergeben', 'klassen', 'klassen'], ['Code-Kärtchen drucken', 'klassen', 'klassen'],
+  ['Münzen schicken', 'klassen', 'klassen'], ['Schüler in andere Klasse (Klassenwechsel)', 'klassen', 'klassen'], ['Schüler entfernen oder löschen', 'klassen', 'klassen'],
+  ['Klasse anlegen', 'klassen', 'klassen'], ['Lehrkraft einer Klasse zuordnen', 'klassen', 'klassen'], ['Klasse auflösen', 'klassen', 'klassen'],
+  ['Backup wiederherstellen', 'klassen', 'klassen'], ['Aufgelöste Klasse aufnehmen oder Daten löschen', 'klassen', 'aufgeloest'],
+  ['Lehrkraft anlegen', 'klassen', 'lehrkraefte'], ['Lehrkraft löschen', 'klassen', 'lehrkraefte'], ['Startdatei einer Lehrkraft', 'klassen', 'lehrkraefte'], ['Einblick in alle Klassen', 'klassen', 'lehrkraefte'],
+  ['Aufgabenmeldungen bearbeiten', 'aufgaben', 'meldungen'], ['Auffällige Aufgaben', 'aufgaben', 'auffaellig'], ['Aufgabentester', 'aufgaben', 'tester'],
+  ['Aufgabe sperren oder freigeben', 'aufgaben', 'gesperrt'], ['Teststunde exportieren', 'teststunden', 'analyse'], ['Aufgabenanalyse', 'teststunden', 'analyse'],
+  ['Feedbackfragen ein- und ausschalten', 'teststunden', 'feedback'], ['Je Aufgabentyp', 'teststunden', 'typen'], ['Testklasse anlegen, Simulation starten', 'teststunden', 'testklassen'],
+  ['Nutzungsstatistik', 'betrieb', 'nutzung'], ['Backup jetzt sichern', 'betrieb', 'backups'], ['Betriebsprotokoll', 'betrieb', 'protokoll'],
+  ['Neues Schuljahr anlegen', 'schule', 'schuljahr'], ['Schuljahreswechsel', 'schule', 'schuljahr'], ['Startdatei für die Schüler', 'schule', 'startdateien'],
+  ['Pfade der Laufwerke', 'schule', 'startdateien'], ['Administrator-Schlüssel sichern', 'schule', 'schluessel'],
+];
+function suchfeld() {
+  const finde = (text) => {
+    const t = text.trim().toLowerCase();
+    if (!t) return null;
+    return SUCHE.find(([w]) => w.toLowerCase() === t) ?? SUCHE.find(([w]) => w.toLowerCase().includes(t)) ?? SUCHE.find(([w]) => t.split(/\s+/).every((x) => w.toLowerCase().includes(x)));
+  };
+  const springe = (ev) => {
+    const treffer = finde(ev.target.value);
+    if (!treffer) { if (ev.type === 'keydown') z.hinweis = `Zu „${ev.target.value}“ gibt es nichts. Versuche etwa „PIN“, „Backup“ oder „Startdatei“.`; else return; }
+    else { geheZu(treffer[1], treffer[2]); z.hinweis = null; }
+    ev.target.value = '';
+    male(); window.scrollTo?.(0, 0);
+  };
+  return h('span', { class: 'suche' },
+    h('input', { id: 'suche', type: 'search', list: 'suche-liste', placeholder: 'Was willst du tun? z. B. PIN, Backup, Startdatei', 'aria-label': 'Was willst du tun?', autocomplete: 'off',
+      onchange: springe, onkeydown: (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); springe(ev); } } }),
+    h('datalist', { id: 'suche-liste' }, SUCHE.map(([w]) => h('option', { value: w }))));
+}
+function kopfleiste() {
+  const v = z.v, anderes = v && z.jahr !== v.schuljahr;
+  return h('div', { class: 'oben' },
+    h('header', { class: `kopf${anderes ? ' anderes-jahr' : ''}` }, h('strong', {}, 'Mathekingdom'), h('span', {}, 'Administrator'),
+      v && h('label', { class: 'pille schuljahr', title: 'Welches Schuljahr du ansiehst und bearbeitest' }, 'Schuljahr ',
+        h('select', { id: 'schuljahr-wahl', onchange: (ev) => { z.jahr = ev.target.value; z.klasse = null; z.uebernahme = null; z.hinweis = null; male(); } },
+          [...v.schuljahre].sort().reverse().map((j) => h('option', { value: j, selected: j === z.jahr }, `${j}${j === v.schuljahr ? ' (aktuell)' : ''}`)))),
+      anderes && h('span', { class: 'demo', id: 'anderes-jahr' }, `Du bearbeitest ${z.jahr}; aktuell ist ${v.schuljahr}.`),
+      v && suchfeld(),
+      h('span', { class: 'luecke' }),
+      v && z.laufwerke && laufwerkSchild(z.laufwerke, { offen: z.laufwerkPanel, umschalten: () => { z.laufwerkPanel = !z.laufwerkPanel; male(); }, waehle: andererOrdner })),
+    v && leisten());
+}
+function leisten() {
+  const alle = bereiche(), b = alle.find((x) => x.id === z.tab) ?? alle[0], seite = seiteVon(b);
+  return [
+    h('nav', { class: 'tabs bereiche', 'aria-label': 'Bereiche' }, alle.map((x) => h('button', { class: x.id === b.id ? 'aktiv' : '', 'data-tab': x.id,
+      onclick: () => { geheZu(x.id); male(); window.scrollTo?.(0, 0); } }, x.titel, zaehler(x.zahl)))),
+    b.seiten.length > 0 && h('nav', { class: 'unterseiten', 'aria-label': `Unterseiten von ${b.titel}` },
+      b.seiten.map(([id, titel, n]) => h('button', { class: id === seite ? 'aktiv' : '', 'data-seite': id, 'aria-current': id === seite ? 'page' : null,
+        onclick: () => { (z.seiten ??= {})[b.id] = id; z.hinweis = null; male(); window.scrollTo?.(0, 0); } }, titel, zaehler(n))),
+      b.id === 'teststunden' && ['analyse', 'feedback'].includes(seite) && teststundeKarte()),
+  ];
+}
+function hauptansicht() {
+  const b = bereiche().find((x) => x.id === z.tab) ?? bereiche()[0];
+  if (!b.seiten.length) return uebersichtKarte();
+  const seite = b.seiten.find(([id]) => id === seiteVon(b)) ?? b.seiten[0];
+  return seite[3]();
+}
+// Beim Neuzeichnen (etwa wenn die Klassenordner fertig gelesen sind) bleiben Eingaben in Textfeldern und der Fokus erhalten.
+function merkeEingaben() {
+  const werte = [...wurzel.querySelectorAll('input[id]:not([type=checkbox]):not([type=radio]), textarea[id]')].filter((e) => e.value && e.value !== e.defaultValue).map((e) => [e.id, e.value]);
+  return { werte, fokus: document.activeElement?.id || null };
+}
+function stelleEingabenHer({ werte, fokus }) {
+  for (const [id, wert] of werte) { const e = document.getElementById(id); if (e && !e.value) e.value = wert; }
+  if (fokus) document.getElementById(fokus)?.focus?.();
+}
+function male(behalten = true) {
+  const gemerkt = behalten && wurzel.firstChild ? merkeEingaben() : null;
   wurzel.replaceChildren(...[
-    h('header', { class: 'kopf' }, h('strong', {}, 'Mathekingdom'), h('span', {}, 'Administrator'), z.v && h('span', { class: 'demo' }, `Schuljahr ${z.v.schuljahr}`),
-      z.v && z.laufwerke && laufwerkSchild(z.laufwerke, { offen: z.laufwerkPanel, umschalten: () => { z.laufwerkPanel = !z.laufwerkPanel; male(); }, waehle: andererOrdner })),
+    kopfleiste(),
     z.fehler && h('div', { class: 'meldung fehler', role: 'alert' }, z.fehler),
     z.hinweis && h('div', { class: 'meldung warnung', id: 'hinweis' }, z.hinweis),
-    h('main', {}, z.v ? hauptansicht() : start()),
-    versionsHinweis('lehrkraft'),
+    h('main', { class: z.v ? `admin bereich-${z.tab}` : '' }, z.v ? hauptansicht() : start()),
+    h('footer', { class: 'fuss' }, versionsHinweis('lehrkraft')),
   ].filter(Boolean));
+  if (gemerkt) stelleEingabenHer(gemerkt);
 }
+
+const ADMIN_STIL = `
+#mathekingdom-lehrer .oben .unterseiten { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; background: #faf8f3; border-bottom: 1px solid var(--rand); padding: 6px 18px; }
+#mathekingdom-lehrer .unterseiten > button { background: transparent; border: 1px solid transparent; border-radius: 99px; padding: 5px 14px; min-height: 34px; color: var(--nacht); font-weight: 600; }
+#mathekingdom-lehrer .unterseiten > button:hover { background: #f0ebdd; }
+#mathekingdom-lehrer .unterseiten > button.aktiv { background: #fff3cc; border-color: var(--nacht); }
+#mathekingdom-lehrer .zaehler { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; margin-left: 6px; border-radius: 99px; background: var(--schlecht); color: #fff; font-size: .72rem; font-weight: 700; vertical-align: 1px; }
+#mathekingdom-lehrer .zaehler.ruhig { background: #e4dfd2; color: var(--tinte); }
+#mathekingdom-lehrer .kopf.anderes-jahr { background: #6b4300; }
+#mathekingdom-lehrer .kopf .pille.schuljahr { display: inline-flex; align-items: center; gap: 6px; color: #ffe08a; font-weight: 600; }
+#mathekingdom-lehrer .kopf .pille.schuljahr select { font: inherit; font-weight: 600; border: 0; border-radius: 6px; padding: 2px 6px; color: var(--nacht); background: #fff; }
+#mathekingdom-lehrer .kopf .suche { flex: 0 1 380px; min-width: 180px; }
+#mathekingdom-lehrer .kopf .suche input { width: 100%; box-sizing: border-box; border: 0; border-radius: 8px; padding: 7px 10px; font: inherit; font-size: .92rem; }
+#mathekingdom-lehrer .teststunde-filter { flex-basis: 100%; display: flex; flex-direction: column; gap: 2px; padding-top: 4px; border-top: 1px solid #ece8dd; }
+#mathekingdom-lehrer .teststunde-filter .reihe { gap: 8px; }
+#mathekingdom-lehrer .teststunde-filter .gezeigt { color: var(--grau); }
+#mathekingdom-lehrer main.admin { max-width: 1400px; }
+#mathekingdom-lehrer main.admin > section > h2:first-child, #mathekingdom-lehrer #uebersicht > .reihe h2 { margin: 0; }
+#mathekingdom-lehrer .kacheln { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 12px 0 14px; }
+#mathekingdom-lehrer .kachel { background: var(--karte); border: 1px solid #e3c46a; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+#mathekingdom-lehrer .kachel.ok { background: #f7f6f2; border-color: var(--rand); }
+#mathekingdom-lehrer .kachel-titel { font-weight: 600; font-size: .92rem; color: var(--nacht); }
+#mathekingdom-lehrer .kachel-zahl { font-size: 1.9rem; font-weight: 700; color: var(--nacht); line-height: 1.15; }
+#mathekingdom-lehrer .kachel.ok .kachel-zahl { color: #7d8595; }
+#mathekingdom-lehrer .kachel button { margin-top: 8px; }
+#mathekingdom-lehrer .fortschritt { height: 10px; background: #eee9de; border-radius: 99px; overflow: hidden; margin-top: 8px; }
+#mathekingdom-lehrer .fortschritt span { display: block; height: 100%; background: var(--gold); }
+#mathekingdom-lehrer .klassen-raster { display: grid; grid-template-columns: 190px minmax(0, 1fr) 300px; gap: 14px; align-items: start; }
+#mathekingdom-lehrer .klassen-raster .spalte { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+#mathekingdom-lehrer .klassen-raster .karte { margin: 0; }
+#mathekingdom-lehrer .klassen-raster .spalte .karte h3 { margin: 0 0 6px; }
+#mathekingdom-lehrer .klassenwahl.seitenliste { top: 150px; padding: 8px; }
+#mathekingdom-lehrer .klassenwahl .reihe { margin-top: 8px; gap: 6px; flex-direction: column; align-items: stretch; }
+#mathekingdom-lehrer .klassenwahl input { width: 100%; box-sizing: border-box; }
+#mathekingdom-lehrer .seitenliste.klassenwahl .reihe button { text-align: center; border: 0; border-radius: 8px; background: var(--nacht); color: #fff; }
+#mathekingdom-lehrer .reihe.eng { gap: 4px; flex-wrap: nowrap; white-space: nowrap; }
+#mathekingdom-lehrer #klassenkopf { padding: 12px 18px; }
+#mathekingdom-lehrer h2.gross { font-size: 1.4rem; margin: 0; }
+#mathekingdom-lehrer .gefahrzone { border: 1px solid #e7b3ad; background: #fdf7f6; border-radius: 10px; padding: 10px 14px; margin-top: 14px; }
+#mathekingdom-lehrer .gefahrzone > b { color: var(--schlecht); }
+#mathekingdom-lehrer .knoepfe { white-space: nowrap; text-align: right; }
+#mathekingdom-lehrer .knoepfe > * { margin-left: 4px; }
+#mathekingdom-lehrer .knoepfe button, #mathekingdom-lehrer .mehr-menue summary { min-height: 32px; padding: 3px 10px; font-size: .88rem; }
+#mathekingdom-lehrer .mehr-menue { display: inline-block; position: relative; }
+#mathekingdom-lehrer .mehr-menue summary { list-style: none; display: inline-flex; align-items: center; cursor: pointer; border: 1px solid var(--rand); border-radius: 8px; background: #fff; color: var(--nacht); font-weight: 600; }
+#mathekingdom-lehrer .mehr-menue summary::-webkit-details-marker { display: none; }
+#mathekingdom-lehrer .mehr-menue .menue { position: absolute; right: 0; top: calc(100% + 4px); z-index: 6; background: #fff; border: 1px solid var(--rand); border-radius: 10px; padding: 6px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 6px 18px rgba(29,43,79,.16); }
+#mathekingdom-lehrer .mehr-menue .menue button { margin: 0; text-align: left; white-space: nowrap; }
+#mathekingdom-lehrer tr.unterzeile > td { background: #faf8f3; }
+#mathekingdom-lehrer .aufklappteil { margin-top: 8px; }
+#mathekingdom-lehrer .aufklappteil > summary { cursor: pointer; font-weight: 600; color: var(--nacht); }
+#mathekingdom-lehrer .aufklappteil label { display: block; margin: 6px 0; }
+#mathekingdom-lehrer .aufklappteil select { max-width: 100%; }
+#mathekingdom-lehrer .zwei-spalten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+#mathekingdom-lehrer .zwei-spalten > .karte { margin: 0; }
+#mathekingdom-lehrer .karte.eng { max-width: 860px; }
+@media (max-width: 1100px) {
+  #mathekingdom-lehrer .klassen-raster { grid-template-columns: 170px minmax(0, 1fr); }
+  #mathekingdom-lehrer .klassen-raster > .spalte:last-child { grid-column: 2; }
+  #mathekingdom-lehrer .kacheln { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  #mathekingdom-lehrer .klassen-raster, #mathekingdom-lehrer .zwei-spalten, #mathekingdom-lehrer .kacheln { grid-template-columns: 1fr; }
+  #mathekingdom-lehrer .klassen-raster > .spalte:last-child { grid-column: auto; }
+  #mathekingdom-lehrer .klassenwahl.seitenliste { position: static; }
+}
+`;
 
 if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
-  document.head.append(h('style', {}, stil + VERSION_STIL + AUFKLAPP_STIL + LAUFWERK_STIL + TESTER_STIL));
-  klapp.binde(wurzel);
-  // Auch spät nachgeladene Karten (Namensliste, Betrieb) werden aufklappbar.
-  let geplant = false;
-  new MutationObserver(() => {
-    if (geplant) return;
-    geplant = true;
-    queueMicrotask(() => { geplant = false; if (z.v) klapp.wandle(wurzel.querySelector('main'), () => z.tab); });
-  }).observe(wurzel, { childList: true, subtree: true });
+  document.head.append(h('style', {}, stil + VERSION_STIL + LAUFWERK_STIL + TESTER_STIL + ADMIN_STIL));
   male();
 }

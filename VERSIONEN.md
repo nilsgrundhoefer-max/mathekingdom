@@ -8,6 +8,19 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.121 vom 05.12.2026
+
+### Schüler
+
+- Keine Änderung für Schüler.
+
+### Lehrkraft
+
+- Administrator-Dashboard neu geordnet (ADR 0103): sechs Bereiche (Übersicht, Aufgaben, Teststunden, Klassen, Betrieb, Schule) mit Unterseiten und fester Leiste samt Zählern; nichts klappt mehr auf.
+- Übersicht als Kacheln mit Sprung; darunter, was gerade fällig ist, und der Fortschritt des Aufgabentesters.
+- Klassenseite: Lehrkräfte, Schüler mit Code und PIN, Münzen, Klassenwechsel, Backup und Wiederherstellen, Feedback und Nutzung einer Klasse auf einer Seite. Auflösen und Löschen stehen abgesetzt unten.
+- Schuljahreswahl und Suchfeld „Was willst du tun?“ in der Kopfleiste; der Teststunden-Filter steht fest in der Leiste.
+
 ## 0.120 vom 05.12.2026
 
 ### Schüler

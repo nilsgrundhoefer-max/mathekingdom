@@ -15,6 +15,7 @@ const DAUER_TEXT = { 45: '45 Minuten', 90: '90 Minuten', 0: 'bis ich anhalte' };
 // Die laufende Simulation. Es läuft höchstens eine; sie lebt nur, solange das Administrator-Dashboard offen ist.
 let lauf = null;
 export const laeuft = (klasse) => lauf?.klasse === klasse;
+export const laufendeSimulation = () => lauf?.klasse ?? null;
 
 // api: { z, tue, male, ladeKlasse, speichereKlasse, klassenOrdner, speichereVerzeichnis, alleCodes, drucke }
 export function testklassenKarte(api) {
@@ -26,8 +27,7 @@ export function testklassenKarte(api) {
   const zahl = (id, wert, min, max, setze) => h('input', { id, type: 'number', min, max, value: wert, style: 'width:5em', onchange: (ev) => setze(Number(ev.target.value)) });
   const auswahl = (id, wert, liste, setze) => h('select', { id, onchange: (ev) => setze(Number(ev.target.value)) }, liste.map(([w, t]) => h('option', { value: w, selected: wert === w }, t)));
   return h('section', { class: 'karte', id: 'testklassen' }, h('h2', {}, 'Testklassen'),
-    h('p', { class: 'klein' }, 'Eine Testklasse ist eine Klasse mit erfundenen Schülern, die nach der echten Spiellogik arbeiten. Die zugeordnete Lehrkraft sieht sie im Lehrer-Dashboard live, mit Ampel, Hilferufen und Lernstand, und kann alles ausprobieren: Hilferufe beantworten, Tore öffnen und Sonderaufträge schicken. Münzgaben schickst nur du als Administrator. Dazu gibt es drei Probe-Codes, mit denen du selbst als Schüler mitarbeitest. Testklassen zählen nicht in Nutzungsstatistik, Auffällige Aufgaben und Aufgabenmeldungen.'),
-    h('p', { class: 'klein' }, 'Die Simulation läuft, solange dieses Fenster offen ist, auch auf demselben PC wie das Lehrer-Dashboard. Bremst der Browser das Fenster im Hintergrund, holen die Schüler die Zeit nach. Ein PC schreibt alle Speicherstände: Das prüft das Lehrer-Dashboard, nicht die Belastung des Schulnetzes durch 25 PCs.'),
+    api.erklaerung('Erfundene Schüler arbeiten nach der echten Spiellogik; die Lehrkraft sieht sie live im Lehrer-Dashboard.', 'Eine Testklasse ist eine Klasse mit erfundenen Schülern, die nach der echten Spiellogik arbeiten. Die zugeordnete Lehrkraft sieht sie im Lehrer-Dashboard live, mit Ampel, Hilferufen und Lernstand, und kann alles ausprobieren: Hilferufe beantworten, Tore öffnen und Sonderaufträge schicken. Münzgaben schickst nur du als Administrator. Dazu gibt es drei Probe-Codes, mit denen du selbst als Schüler mitarbeitest. Testklassen zählen nicht in Nutzungsstatistik, Auffällige Aufgaben und Aufgabenmeldungen. Die Simulation läuft, solange dieses Fenster offen ist, auch auf demselben PC wie das Lehrer-Dashboard. Bremst der Browser das Fenster im Hintergrund, holen die Schüler die Zeit nach. Ein PC schreibt alle Speicherstände: Das prüft das Lehrer-Dashboard, nicht die Belastung des Schulnetzes durch 25 PCs.'),
     tests.length > 0 && h('ul', { class: 'klassenliste', id: 'testklassen-liste' }, tests.map((k) => testklasseZeile(api, k, f))),
     h('h3', {}, 'Neue Testklasse'),
     h('div', { class: 'reihe' },
