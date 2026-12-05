@@ -691,3 +691,72 @@ body { margin: 0; background: #f4f1ea; }
 @media (max-width: 1000px) { #mathekingdom-lehrer .vorschau { grid-template-columns: 1fr; } }
 #mathekingdom-lehrer .punkt.kapitel-fertig { color: #1d5a48; font-weight: 600; }
 #mathekingdom-lehrer .punkt.kapitel-fertig i { background: #2e7d6b; }
+
+/* Version 0.113 (ADR 0097): Auswerten mit fester Leiste, Vorschlägen für die nächste Stunde, Heatmap mit fester Kopfzeile und Namensspalte, Klassenliste links. */
+#mathekingdom-lehrer main.bereich-auswerten { padding-top: 0; }
+#mathekingdom-lehrer .auswerten-leiste { position: sticky; top: 96px; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 -16px 12px; padding: 9px 16px; background: var(--papier); border-bottom: 1px solid #e6e1d5; }
+#mathekingdom-lehrer .auswerten-leiste .umschalter { margin: 0; }
+#mathekingdom-lehrer .auswerten-leiste .umschalter button { min-height: 34px; }
+#mathekingdom-lehrer .auswerten-leiste .luecke { flex: 1; }
+#mathekingdom-lehrer .auswerten-leiste .ausdrucken { margin: 0; }
+#mathekingdom-lehrer .auswerten-leiste .brotkrumen { margin: 0; }
+#mathekingdom-lehrer .auswerten-leiste select { padding: 5px 8px; }
+#mathekingdom-lehrer .auswerten-kopf { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 12px; margin-bottom: 12px; }
+#mathekingdom-lehrer .auswerten-kopf > .karte { margin: 0; }
+#mathekingdom-lehrer #naechste-stunde h2 { margin-bottom: 2px; }
+#mathekingdom-lehrer .vorschlaege { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+#mathekingdom-lehrer .vorschlag { background: #faf8f3; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+#mathekingdom-lehrer .vorschlag small { color: var(--grau); font-size: .8rem; }
+#mathekingdom-lehrer .vorschlag b { color: var(--nacht); }
+#mathekingdom-lehrer .vorschlag .tafeltext { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#mathekingdom-lehrer .vorschlag p { margin: 2px 0 4px; font-size: .86rem; flex: 1; }
+#mathekingdom-lehrer .vorschlag .reihe { gap: 12px; }
+#mathekingdom-lehrer .kennzahlen.kompakt { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; align-content: start; }
+#mathekingdom-lehrer .kennzahlen.kompakt .kennzahl { padding: 9px 12px; border-radius: 10px; }
+#mathekingdom-lehrer .kennzahlen.kompakt .kennzahl b { font-size: 1.35rem; }
+#mathekingdom-lehrer .kennzahlen.kompakt .kennzahl span { font-size: .84rem; }
+#mathekingdom-lehrer .kennzahlen.kompakt .kennzahl small { font-size: .74rem; }
+#mathekingdom-lehrer .auswerten-mitte { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 12px; align-items: start; margin-bottom: 12px; }
+#mathekingdom-lehrer .auswerten-mitte .karte, #mathekingdom-lehrer .auswerten-seite .karte { margin: 0; }
+#mathekingdom-lehrer .auswerten-seite { display: flex; flex-direction: column; gap: 12px; }
+#mathekingdom-lehrer .auswerten-seite .balkenliste li { grid-template-columns: 1fr; gap: 2px; }
+#mathekingdom-lehrer .auswerten-seite .ansehen li { margin-bottom: 8px; font-size: .9rem; }
+#mathekingdom-lehrer #wer-steht-wo .filterleiste { margin: 6px 0 8px; }
+#mathekingdom-lehrer #wer-steht-wo .zlegende { font-size: .78rem; }
+#mathekingdom-lehrer #foerderung .filtergruende { margin: 0; padding: 0; background: none; }
+#mathekingdom-lehrer #foerderung .liste { max-height: 260px; overflow: auto; }
+/* Heatmap: feste Kopfzeilen und Namensspalte, damit man bei 26 Kindern und vielen Lernzielen nicht die Orientierung verliert. */
+#mathekingdom-lehrer .heatmap-rahmen { max-height: calc(100vh - 230px); overflow: auto; border: 1px solid #eee9de; border-radius: 8px; }
+#mathekingdom-lehrer .heatmap-rahmen thead { position: sticky; top: 0; z-index: 2; background: #fff; }
+#mathekingdom-lehrer .heatmap-rahmen thead th { background: #fff; }
+#mathekingdom-lehrer .heatmap-rahmen thead th.gruppe { background: #ece8dd; }
+#mathekingdom-lehrer .heatmap-rahmen th.name { position: sticky; left: 0; z-index: 1; background: #fff; }
+#mathekingdom-lehrer .heatmap-rahmen thead th.name { z-index: 3; }
+#mathekingdom-lehrer .heatmap-rahmen thead tr:first-child th:first-child { position: sticky; left: 0; z-index: 3; }
+/* Schüler: Liste links, Kind rechts. */
+#mathekingdom-lehrer .auswerten-schueler { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 12px; align-items: start; }
+#mathekingdom-lehrer .schuelerliste { position: sticky; top: 160px; padding: 8px; margin: 0; display: flex; flex-direction: column; gap: 6px; max-height: calc(100vh - 176px); }
+#mathekingdom-lehrer .schuelerliste input { width: 100%; box-sizing: border-box; padding: 6px 8px; }
+#mathekingdom-lehrer .schuelerliste-namen { overflow: auto; display: flex; flex-direction: column; gap: 1px; }
+#mathekingdom-lehrer .schuelerliste-namen button { display: flex; align-items: center; gap: 6px; width: 100%; text-align: left; border: 0; border-radius: 6px; background: transparent; color: var(--tinte); padding: 6px 8px; font-weight: 500; min-height: 0; }
+#mathekingdom-lehrer .schuelerliste-namen button span { flex: 1; }
+#mathekingdom-lehrer .schuelerliste-namen button:hover { background: #f3efe5; }
+#mathekingdom-lehrer .schuelerliste-namen button.aktiv { background: #fff3cc; font-weight: 700; color: var(--nacht); }
+#mathekingdom-lehrer .schuelerliste-namen button[hidden] { display: none; }
+#mathekingdom-lehrer .listenmarke { font-style: normal; font-size: .74rem; font-weight: 700; min-width: 18px; height: 18px; border-radius: 9px; display: inline-grid; place-items: center; }
+#mathekingdom-lehrer .listenmarke.auffaellig { background: #fde7c7; color: #8a4b00; }
+#mathekingdom-lehrer .listenmarke.nie { color: var(--grau); }
+#mathekingdom-lehrer .auswerten-kind .kindkopf h2 { margin: 0; font-size: 1.4rem; color: var(--nacht); }
+#mathekingdom-lehrer .auswerten-kind > .karte, #mathekingdom-lehrer .auswerten-kind .schuelerseite > .karte { margin-bottom: 12px; }
+@media (max-width: 1100px) {
+  #mathekingdom-lehrer .auswerten-kopf, #mathekingdom-lehrer .auswerten-mitte { grid-template-columns: 1fr; }
+}
+@media (max-width: 860px) {
+  #mathekingdom-lehrer .vorschlaege { grid-template-columns: 1fr; }
+  #mathekingdom-lehrer .auswerten-schueler { grid-template-columns: 1fr; }
+  #mathekingdom-lehrer .schuelerliste { position: static; max-height: 220px; }
+  #mathekingdom-lehrer .auswerten-leiste { position: static; }
+}
+@media print { #mathekingdom-lehrer .auswerten-leiste, #mathekingdom-lehrer .schuelerliste { display: none; } }
+#mathekingdom-lehrer .auswerten-leiste #ls-kapitel { max-width: 230px; }
+#mathekingdom-lehrer #wer-steht-wo, #mathekingdom-lehrer #foerderung { scroll-margin-top: 170px; }

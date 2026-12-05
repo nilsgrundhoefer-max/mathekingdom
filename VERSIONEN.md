@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.113 vom 05.12.2026
+
+### Schüler
+
+- Für die Kinder ändert sich nichts.
+
+### Lehrkraft
+
+- Auswerten neu geordnet (ADR 0097): Eine feste Leiste oben wechselt zwischen Klasse, Schüler und Aufgaben der Klasse. Dort stehen auch die Kapitelwahl und „Ausdrucken“.
+- Neu oben: „Für die nächste Stunde“ mit drei Vorschlägen (mit allen wiederholen, fördern und fordern, an die Tafel), daneben vier Kennzahlen.
+- Die Heatmap behält beim Rollen Kopfzeile und Namen. Rechts daneben stehen Auffälligkeiten, häufigste typische Fehler und Aufgaben zum Ansehen.
+- Schüler: links die Klassenliste mit Suche, rechts das Kind mit seinen Berichten.
+- Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau.
+- Erklärtexte sind kürzer; mehr steht hinter dem ⓘ.
+
 ## 0.112 vom 05.12.2026
 
 ### Schüler
