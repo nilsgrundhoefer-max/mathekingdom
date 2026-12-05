@@ -496,3 +496,174 @@ body { margin: 0; background: #f4f1ea; }
 }
 @media (min-width: 1600px) { #mathekingdom-lehrer .jetzt-raster { grid-template-columns: minmax(380px, 5fr) minmax(0, 7fr); } }
 #mathekingdom-lehrer .jetzt-rechts .platz .heute { white-space: normal; }
+
+/* ---------- Version 0.111 (ADR 0095): Gerüst nach dem Ablauf der Lehrkraft ---------- */
+#mathekingdom-lehrer main, #mathekingdom-lehrer main:has(.jetzt-raster) { max-width: 1600px; padding-top: 14px; }
+#mathekingdom-lehrer .oben { position: sticky; top: 0; z-index: 8; box-shadow: 0 2px 6px rgba(29,43,79,.12); }
+#mathekingdom-lehrer .oben .kopf { gap: 10px; padding: 7px 18px; border-bottom: 0; }
+#mathekingdom-lehrer .oben .kopf button { margin-left: 0; }
+#mathekingdom-lehrer .kopf .luecke { flex: 1; }
+#mathekingdom-lehrer .kopf .pille { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 99px; padding: 4px 14px; min-height: 34px; }
+#mathekingdom-lehrer .kopf .pille:hover { background: rgba(255,255,255,.2); }
+#mathekingdom-lehrer .kopf .pille b { font-size: 1.05rem; }
+#mathekingdom-lehrer .kopf .pille u { color: var(--gold); text-underline-offset: 3px; margin-left: 6px; font-size: .86rem; }
+#mathekingdom-lehrer .kopf #aktualisiert { font-size: .82rem; color: #c9d1e8; }
+#mathekingdom-lehrer .oben .bereiche { background: #fff; margin: 0; padding: 0 18px; border-bottom: 3px solid var(--gold); gap: 2px; }
+#mathekingdom-lehrer .oben .bereiche button { padding: 9px 20px; font-size: .98rem; margin-bottom: -3px; }
+#mathekingdom-lehrer .oben .bereiche button.aktiv { background: #faf6ea; }
+#mathekingdom-lehrer .fuss { max-width: 1600px; margin: 0 auto; padding: 0 16px 16px; }
+#mathekingdom-lehrer .fuss .mk-version, #mathekingdom-lehrer .mk-version { position: static !important; }
+
+/* Klassenwahl und Kapitelwahl */
+#mathekingdom-lehrer .klassenwahl-seite, #mathekingdom-lehrer .kapitelwahl-seite { max-width: 1100px; margin: 4vh auto 0; }
+#mathekingdom-lehrer .klassenkarten { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin: 16px 0; }
+#mathekingdom-lehrer .klassenkarte, #mathekingdom-lehrer .kapitelkarte { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-align: left; white-space: normal;
+  background: #fff; border: 1.5px solid var(--rand); border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(29,43,79,.06); }
+#mathekingdom-lehrer .klassenkarte:hover, #mathekingdom-lehrer .kapitelkarte:hover { border-color: var(--nacht); box-shadow: 0 3px 10px rgba(29,43,79,.14); }
+#mathekingdom-lehrer .klassenkarte > .reihe b { font-size: 1.6rem; color: var(--nacht); line-height: 1.1; }
+#mathekingdom-lehrer .klassenkarte .kapitelname { font-weight: 600; color: var(--tinte); margin-bottom: 4px; }
+#mathekingdom-lehrer .kapitelkarten { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; margin: 14px 0; }
+#mathekingdom-lehrer .kapitelkarte { width: 100%; gap: 5px; }
+#mathekingdom-lehrer .kapitelkarte .nr { font-size: .8rem; color: var(--grau); font-weight: 600; }
+#mathekingdom-lehrer .kapitelkarte .titel { font-weight: 700; color: var(--nacht); }
+#mathekingdom-lehrer .kapitelkarte.gewaehlt { border: 2.5px solid var(--gold); background: #fffbef; box-shadow: 0 0 0 3px rgba(212,164,25,.25); }
+#mathekingdom-lehrer .kapitelkarte .bisher { font-size: .74rem; font-weight: 700; color: #7a5b00; background: var(--hell); border: 1px solid #ecd58a; border-radius: 99px; padding: 0 8px; }
+#mathekingdom-lehrer .balken-duenn { display: block; width: 100%; height: 6px; background: #ece8dd; border-radius: 3px; overflow: hidden; }
+#mathekingdom-lehrer .balken-duenn i { display: block; height: 100%; background: var(--gold); }
+#mathekingdom-lehrer .haupt.gross { padding: 11px 26px; font-size: 1.05rem; }
+
+/* Stunde: drei Spalten ohne Scrollen, nur die Akut-Zone rollt */
+#mathekingdom-lehrer .stunde-raster { display: grid; gap: 14px; align-items: start; }
+#mathekingdom-lehrer .stunde-raster > * { min-width: 0; display: grid; gap: 14px; }
+#mathekingdom-lehrer .stunde-raster .karte { margin-bottom: 0; padding: 12px 14px; }
+#mathekingdom-lehrer .stunde-akut .schlange { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(300px, 330px) minmax(0, 1fr) minmax(230px, 270px); }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(300px, 330px) minmax(0, 1fr); }
+  #mathekingdom-lehrer .stunde-akut { position: sticky; top: 104px; max-height: calc(100vh - 120px); overflow-y: auto; }
+  #mathekingdom-lehrer .stunde-impulse { position: sticky; top: 104px; max-height: calc(100vh - 120px); overflow-y: auto; }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 360px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-impulse .impulse li > span { flex: 1 1 100%; }
+#mathekingdom-lehrer .stunde-impulse .impulse li { font-size: .9rem; padding: 7px 10px; }
+#mathekingdom-lehrer .stunde-raum .platz { min-height: 64px; padding: 5px 7px; border-radius: 8px; }
+#mathekingdom-lehrer .stunde-raum .platz b { font-size: .86rem; }
+#mathekingdom-lehrer .stunde-raum .platz .was, #mathekingdom-lehrer .stunde-raum .platz .unten { font-size: .74rem; }
+#mathekingdom-lehrer .stunde-raum .platz .zeichen { width: 20px; height: 20px; font-size: .72rem; }
+#mathekingdom-lehrer .stunde-raum .sitzplan { gap: 6px; }
+#mathekingdom-lehrer .stunde-raum .platz .heute { white-space: normal; }
+#mathekingdom-lehrer .stunde-raum .aufgabenreihe i { width: 12px; height: 14px; font-size: .56rem; }
+#mathekingdom-lehrer .vor-der-stunde { border-left: 5px solid var(--gold); }
+#mathekingdom-lehrer .vor-der-stunde .reihe h2 { margin: 0; }
+#mathekingdom-lehrer .vor-liste { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+
+/* Schülerfenster: Leiste rechts, die Stunde bleibt daneben sichtbar */
+#mathekingdom-lehrer .overlay.schuelerfenster { place-items: stretch end; padding: 0; background: rgba(29,43,79,.25); }
+#mathekingdom-lehrer .schuelerfenster .overlay-inhalt { width: min(500px, 100%); max-height: 100vh; height: 100vh; border-radius: 0; padding: 0 18px 18px; }
+#mathekingdom-lehrer .schuelerfenster .overlay-kopf { top: 0; margin-top: 0; padding-top: 14px; }
+#mathekingdom-lehrer .schuelerfenster .fenster-fuss { position: sticky; bottom: -18px; background: #fff; border-top: 1px solid var(--rand); padding: 10px 0; margin-top: 12px; }
+
+/* Verwalten: Seitenliste links */
+#mathekingdom-lehrer .verwalten { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 18px; align-items: start; }
+#mathekingdom-lehrer .seitenliste { position: sticky; top: 110px; display: flex; flex-direction: column; gap: 4px; margin: 0; }
+#mathekingdom-lehrer .seitenliste button { text-align: left; background: transparent; border: 0; border-left: 4px solid transparent; border-radius: 0 8px 8px 0; color: var(--grau); padding: 9px 12px; }
+#mathekingdom-lehrer .seitenliste button:hover { background: #ece8dd; }
+#mathekingdom-lehrer .seitenliste button.aktiv { background: #fff; color: var(--nacht); font-weight: 700; border-left-color: var(--gold); }
+#mathekingdom-lehrer .seitenliste p { margin-top: 10px; padding: 0 12px; }
+#mathekingdom-lehrer .verwalten-inhalt { max-width: 1000px; }
+@media (max-width: 860px) { #mathekingdom-lehrer .verwalten { grid-template-columns: 1fr; } #mathekingdom-lehrer .seitenliste { position: static; flex-direction: row; flex-wrap: wrap; } }
+#mathekingdom-lehrer .erklaerung { display: flex; align-items: flex-start; gap: 6px; margin: 0 0 10px; }
+#mathekingdom-lehrer .erklaerung > span { flex: 0 1 auto; }
+#mathekingdom-lehrer details.info { display: contents; }
+#mathekingdom-lehrer details.info summary { list-style: none; cursor: pointer; flex: none; width: 19px; height: 19px; border-radius: 50%; border: 1.5px solid var(--grau); color: var(--grau);
+  display: inline-grid; place-items: center; font: italic 700 .74rem Georgia, serif; }
+#mathekingdom-lehrer details.info summary::-webkit-details-marker { display: none; }
+#mathekingdom-lehrer details.info[open] summary { background: var(--nacht); border-color: var(--nacht); color: #fff; }
+#mathekingdom-lehrer details.info > p { flex-basis: 100%; order: 3; margin: 6px 0 0; padding: 8px 12px; background: #f6f3ea; border-radius: 8px; color: var(--tinte); }
+#mathekingdom-lehrer .erklaerung:has(details[open]) { flex-wrap: wrap; }
+#mathekingdom-lehrer .einstellungen .einstellung { display: flex; gap: 18px; align-items: center; justify-content: space-between; padding: 10px 0; border-top: 1px solid #ece8dd; }
+#mathekingdom-lehrer .einstellungen .einstellung:first-of-type { border-top: 0; }
+#mathekingdom-lehrer .einstellung .erklaerung { margin: 2px 0 0; }
+#mathekingdom-lehrer .einstellung .feld { flex: none; }
+#mathekingdom-lehrer .einstellung input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--nacht); }
+#mathekingdom-lehrer .teil + .teil { border-top: 1px solid #ece8dd; margin-top: 14px; padding-top: 4px; }
+#mathekingdom-lehrer .teil h3 { margin-top: 10px; }
+#mathekingdom-lehrer .klein-knopf { padding: 3px 10px; min-height: 30px; font-size: .86rem; }
+
+/* Auswerten: Ausdrucken-Leiste */
+#mathekingdom-lehrer .ausdrucken { gap: 6px; }
+#mathekingdom-lehrer .ausdrucken button { padding: 5px 12px; min-height: 34px; font-size: .9rem; }
+#mathekingdom-lehrer .kopf .pille { display: inline-flex; align-items: center; max-width: 100%; }
+#mathekingdom-lehrer .kopf .kaptitel { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 30ch; }
+#mathekingdom-lehrer .oben .kopf { flex-wrap: nowrap; }
+#mathekingdom-lehrer .oben .kopf > * { flex: none; }
+#mathekingdom-lehrer .oben .kopf > .luecke { flex: 1; }
+#mathekingdom-lehrer .stunde-raum .platz b, #mathekingdom-lehrer .stunde-raum .platz .was { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; hyphens: none; }
+#mathekingdom-lehrer .stunde-raum .platz .heute { font-size: .7rem; }
+#mathekingdom-lehrer .stunde-raum .platz .unten:has(.aufgabenreihe) { gap: 1px; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(260px, 285px) minmax(0, 1fr) minmax(210px, 235px); gap: 12px; }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(260px, 285px) minmax(0, 1fr); }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 340px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-akut .schlange li { padding: 8px 10px 8px 40px; font-size: .92rem; }
+#mathekingdom-lehrer .stunde-akut .schlange li::before { left: 8px; top: 8px; width: 24px; height: 24px; }
+#mathekingdom-lehrer .stunde-akut button:not(.link) { min-height: 32px; padding: 4px 10px; font-size: .9rem; }
+#mathekingdom-lehrer .stunde-impulse .impulse li { font-size: .84rem; }
+#mathekingdom-lehrer .stunde-impulse .impulse button { min-height: 30px; padding: 3px 10px; font-size: .84rem; }
+#mathekingdom-lehrer .stunde-raum .platz .unten:has(.aufgabenreihe) { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 1px 4px; }
+#mathekingdom-lehrer .stunde-raum .platz b { white-space: normal; overflow-wrap: normal; text-overflow: clip; }
+#mathekingdom-lehrer .verwalten .tabelle select, #mathekingdom-lehrer .verwalten .tabelle button { min-height: 30px; padding-top: 3px; padding-bottom: 3px; }
+#mathekingdom-lehrer .verwalten .tabelle td { vertical-align: middle; }
+#mathekingdom-lehrer .kopf #klassenknopf span { margin-left: 4px; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(310px, 340px) minmax(0, 1fr) minmax(200px, 225px); }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(310px, 340px) minmax(0, 1fr); }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 380px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-raster > * > *, #mathekingdom-lehrer .stunde-raster .karte { min-width: 0; }
+#mathekingdom-lehrer .stunde-raum .platz .unten { min-width: 0; }
+#mathekingdom-lehrer .stunde-raum .aufgabenreihe { max-width: 100%; overflow: hidden; justify-content: flex-end; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(340px, 360px) minmax(0, 1fr) minmax(200px, 215px); }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(340px, 360px) minmax(0, 1fr); }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 420px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-akut .karte { padding: 12px 10px; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig li { padding: 5px 6px 5px 32px; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig li::before { left: 6px; top: 7px; width: 22px; height: 22px; font-size: .8rem; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile { gap: 4px; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile .marke { font-size: .72rem; padding: 1px 6px; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile button:not(.link) { min-height: 30px; padding: 3px 7px; font-size: .82rem; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig li.in-gruppe { margin-left: 10px; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(370px, 400px) minmax(0, 1fr) minmax(190px, 205px); }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(370px, 400px) minmax(0, 1fr); }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 440px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile > .link { font-size: .9rem; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile button:not(.link) { padding: 3px 6px; font-size: .8rem; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile .rechts { gap: 3px; }
+#mathekingdom-lehrer .stunde-impulse .karte { padding: 10px; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-raster { grid-template-columns: minmax(380px, 420px) minmax(0, 1fr) minmax(180px, 195px); }
+  #mathekingdom-lehrer .stunde-raster.ohne-impulse { grid-template-columns: minmax(380px, 420px) minmax(0, 1fr); }
+}
+@media (min-width: 1700px) { #mathekingdom-lehrer .stunde-raster { grid-template-columns: 460px minmax(0, 1fr) 300px; } }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile .marke { margin: 0; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile > .link { font-size: .88rem; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig .akut-zeile button:not(.link) { padding: 3px 5px; }
+#mathekingdom-lehrer .stunde-akut .schlange.einzeilig li { padding-right: 4px; border-width: 1.5px; }
+#mathekingdom-lehrer .stunde-impulse .impulse li { min-width: 0; overflow-wrap: anywhere; }
+#mathekingdom-lehrer .stunde-impulse .impulse li > span { min-width: 0; }
+@media (max-width: 1500px) { #mathekingdom-lehrer .stunde-raum .platz b { font-size: .8rem; } }
+#mathekingdom-lehrer .stunde-raum .platz b { hyphens: auto; overflow-wrap: break-word; }
+#mathekingdom-lehrer .stunde-raum .karte > .reihe:first-child { margin-bottom: 8px; row-gap: 6px; }
+#mathekingdom-lehrer .stunde-raum .legende { font-size: .8rem; gap: 10px; }
+#mathekingdom-lehrer .stunde-raum .umschalter { margin-bottom: 0; }
+#mathekingdom-lehrer .stunde-raum .karte > .reihe:first-child button { min-height: 32px; padding-top: 4px; padding-bottom: 4px; }
+#mathekingdom-lehrer .stunde-raum .platz { line-height: 1.25; }
+#mathekingdom-lehrer main.bereich-stunde { padding-top: 10px; }
+@media (min-width: 1100px) {
+  #mathekingdom-lehrer .stunde-akut, #mathekingdom-lehrer .stunde-impulse { top: 96px; max-height: calc(100vh - 106px); }
+}

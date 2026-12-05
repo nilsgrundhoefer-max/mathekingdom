@@ -190,7 +190,6 @@ const AUFGABE = pool.aufgaben.find((a) => a.lernziel.startsWith('5.1.') && a.for
 // ---------- 7. Lehrkraft: Der Ruf von gestern steht nicht in der Akut-Zone, sondern unter „Abgelaufene Hilferufe“ ----------
 {
   const kontext = await browser.newContext({ viewport: { width: 1366, height: 900 } });
-  await kontext.addInitScript(() => { try { localStorage.setItem('mk-aufgeklappt-lehrer', '{"*":true}'); } catch { /* about:blank */ } });
   const lehrer = await kontext.newPage();
   lehrer.on('pageerror', (e) => fehler.push(`Lehrer: ${e.message}`));
   lehrer.on('dialog', (d) => d.accept());
@@ -207,7 +206,9 @@ const AUFGABE = pool.aufgaben.find((a) => a.lernziel.startsWith('5.1.') && a.for
   await lehrer.click('#codes');
   await lehrer.waitForSelector('td.code');
   const [lea, tim, mia] = await lehrer.locator('td.code:not(.pin)').allInnerTexts();
-  await lehrer.selectOption('#kapitel', '5.1');
+  await lehrer.click('#kapitelknopf'); // seit 0.111 Kapitelwahl als eigener Schritt
+  await lehrer.click('[data-kapitel-karte="5.1"]');
+  await lehrer.click('#kapitel-weiter');
   const staende = [lea, tim, mia].map((c) => leer(c));
   L.rufeHilfe(staende[0], AUFGABE, vor(30), 'schwer');   // gestern gerufen, heute wieder da
   L.rufeHilfe(staende[1], AUFGABE, vor(0.1), 'verstehe'); // ruft gerade
@@ -216,7 +217,7 @@ const AUFGABE = pool.aufgaben.find((a) => a.lernziel.startsWith('5.1.') && a.for
     const o = await (await navigator.storage.getDirectory()).getDirectoryHandle('5a');
     for (const s of liste) { const w = await (await o.getFileHandle(`${s.code}.json`, { create: true })).createWritable(); await w.write(JSON.stringify(s)); await w.close(); }
   }, staende);
-  await lehrer.click('[data-tab=jetzt]');
+  await lehrer.click('[data-tab=stunde]');
   await lehrer.waitForSelector('#hilferufe-abgelaufen', { timeout: 20000 });
   const zeile = (await lehrer.innerText('#hilferufe-abgelaufen')).match(/^Abgelaufene Hilferufe: (\S+ \S+) \(vom \d+\.\d+\., Aufgabe zu schwer\)\. Ein Hilferuf gilt für den Tag\.$/);
   assert.ok(zeile, await lehrer.innerText('#hilferufe-abgelaufen'));

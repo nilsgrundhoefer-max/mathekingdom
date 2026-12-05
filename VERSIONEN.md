@@ -8,6 +8,22 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.111 vom 05.12.2026
+
+### Schüler
+
+- Für die Kinder ändert sich nichts.
+
+### Lehrkraft
+
+- Das Lehrer-Dashboard folgt jetzt dem Ablauf der Stunde (ADR 0095): Klasse wählen, dann das Aktuelle Kapitel, dann die Bereiche Stunde, Auswerten, Aufgaben und Verwalten.
+- Klassen und Kapitel wählst du auf Karten. Das bisherige Kapitel ist vorgewählt; ein geschlossenes Tor öffnet „Weiter“ für alle, „Nur ansehen“ lässt es zu.
+- Kopfleiste und Bereiche bleiben beim Rollen oben stehen. Die Versionsanzeige verdeckt nichts mehr.
+- Stunde: Akut-Zone, Klassenraum und Impulse nebeneinander, auch bei 1366 × 768 ohne Rollen. Vor der Stunde steht eine kurze Übersicht.
+- Das Schülerfenster öffnet sich rechts neben dem Sitzplan; „Ganze Auswertung“ führt zur Seite des Kindes.
+- Verwalten hat links eine Liste: Schüler und Codes, Kapitel und Tore, Spielregeln, Prüfungen, Backup. Jede Einstellung hat einen Satz, mehr steht hinter dem ⓘ. Nichts klappt mehr auf und zu.
+- Klassenbericht, alle Elternberichte auf einmal und Excel stehen unter Auswerten in der Leiste „Ausdrucken“.
+
 ## 0.110 vom 04.12.2026
 
 ### Schüler
