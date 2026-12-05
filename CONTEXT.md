@@ -130,6 +130,14 @@ _Avoid_: TR-Aufgabe, Rechnerhinweis
 Einer der drei Teile der Abschlussprüfung zum Realschulabschluss in Baden-Württemberg: **Teil A1** (Pflichtteil ohne Hilfsmittel, kurze Aufgaben), **Teil A2** (Pflichtteil mit Hilfsmitteln) und **Teil B** (Wahlteil mit Hilfsmitteln). In Teil B heißt ein Aufgabenpaar **Wahlaufgabe**. Klasse 10 Kapitel 7 „Fit für die Prüfung“ ist nach den Prüfungsteilen gegliedert, nicht nach Themen. Die ganze Prüfung, alle drei Teile, ist das M-Niveau (siehe **Niveaustufe**).
 _Avoid_: Pflichtbereich, Wahlbereich, Teil C
 
+**Probeprüfung**:
+Ein ganzer Durchgang der Abschlussprüfung in Klasse 10, mit Teil A1, Pause, Teil A2 und Teil B, mit Zeit und Punkten (ADR 0099). Es gibt zwei feste Prüfungen, P1 und P2, für alle Kinder mit denselben Zahlen, je 50 Punkte. Die Lehrkraft gibt eine davon im Bereich „Probeprüfung“ frei; die Kinder finden sie im Schlossgarten. Während der Probeprüfung gibt es keine Rückmeldung, keinen Merkzettel und keine Münzen; die Kinder tippen nur Ergebnisse ein und rechnen im Heft. Nach der Abgabe sehen sie Punkte und Lösungsweg. Die Probeprüfung zählt nicht für Kronen und Siegel. Keine Note.
+_Avoid_: Abschlussprüfung (das ist die echte), Klassenarbeit, Test, Prüfungsaufgaben (das ist der Meilenstein am Kapitelende)
+
+**Wahlaufgabe**:
+In Teil B ein Paar aus zwei Aufgaben a und b zu je 5 Punkten, meist aus zwei Themen, eines davon ein funktionaler Zusammenhang. Von drei Wahlaufgaben (B1, B2, B3) werden zwei bearbeitet und gewertet. In der **Probeprüfung** kreuzt das Kind die zwei an, die zählen sollen; kreuzt es weniger an, zählen die besten.
+_Avoid_: Wahlteil-Aufgabe, B-Aufgabe
+
 **Hilfsmittel**:
 Taschenrechner und Formelsammlung, immer beide zusammen. Teil A1 der Abschlussprüfung ist ohne Hilfsmittel, Teil A2 und Teil B sind mit Hilfsmitteln.
 _Avoid_: Hilfen (das sind die Hilfekärtchen), Material
@@ -188,7 +196,7 @@ _Avoid_: Verbundkörper, Kontaktfläche, Rotationskörper
 
 **Prüfungsaufgaben**:
 Der letzte Meilenstein jedes Kapitels in Klasse 10. Auf M und E sind die Aufgaben lang und verbinden mehrere Schritte wie im Pflichtteil A2 und im Wahlteil B der Abschlussprüfung, auf F und G sind sie kurz wie in A1. In Kapitel 2 „Potenzen“ sind sie auf allen Stufen kurz und ohne Taschenrechner wie in A1 („Welche Zahl muss eingesetzt werden?“). In Kapitel 3 „Körper“ gilt die Regel: lang und mehrteilig auf M und E (Tipi, Burgturm, Pyramide im Kegel), kurz auf F und G. Kapitel 7 „Fit für die Prüfung“ hat keinen solchen Meilenstein; es besteht ganz aus Aufgaben im Stil der drei Prüfungsteile.
-_Avoid_: Probeprüfung (ein ganzer Prüfungsdurchgang ist eine spätere Idee)
+_Avoid_: Probeprüfung (das ist der ganze Prüfungsdurchgang, siehe dort)
 
 **Rundungstoleranz**:
 Der Spielraum von 0,1 bei einem gerundeten Ergebnis, das in mehreren Schritten entsteht: Wer zwischendurch rundet, landet oft ein Zehntel daneben und bekommt trotzdem recht. Im Auftrag steht dann „Runde erst am Ende“. Nach nur einem Rechenschritt gibt es keinen Spielraum.

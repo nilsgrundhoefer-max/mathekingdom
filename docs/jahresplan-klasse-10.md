@@ -155,5 +155,8 @@ Gebaut in Version 0.110 (ADR 0093). Aufgaben vom Typ Wahlteil B, die bisher nur 
 
 ## Spätere Ideen
 
-- Eine Probeprüfung als Ganzes (Pflichtteil und Wahlteil am Stück, mit Zeit und Punkten) ist vorerst nicht geplant.
-- Eigene lange Wahlaufgaben mit Teilen a und b für Kapitel 7, Teil B, die mehrere Themen in einer Aufgabe verbinden.
+- Eigene lange Wahlaufgaben mit Teilen a und b für Kapitel 7, Teil B, die mehrere Themen in einer Aufgabe verbinden. In der Probeprüfung gibt es solche Paare seit Version 0.117.
+
+## Probeprüfung (Version 0.117, ADR 0099)
+
+Zwei feste Probeprüfungen P1 und P2 als ganzer Durchgang: Teil A1 (10 Punkte, ohne Hilfsmittel), Pause, Teil A2 (20 Punkte) und Teil B (2 von 3 Wahlaufgaben, 20 Punkte). Zeiten nach den Ausführungsbestimmungen 2027: 45 + 20 + 165 Minuten, von der Lehrkraft änderbar. Die Lehrkraft gibt sie im Bereich „Probeprüfung“ frei, sinnvoll nach Kapitel 7, etwa im März und April. Druckfassungen mit und ohne Lösungen gibt es im selben Bereich.

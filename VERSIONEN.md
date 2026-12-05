@@ -8,6 +8,34 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.118 vom 05.12.2026
+
+### Schüler
+
+- Klasse 9 und 10, Potenzen: Der Hinweis nach einem Vorzeichenfehler passt jetzt zur Antwort. Wer bei (−7)² auf −49 kommt, liest etwas anderes als jemand, der bei −7² auf 49 kommt.
+
+### Lehrkraft
+
+- Lehrer-Audit 0.116 umgesetzt, die acht Freigabebedingungen (ADR 0100):
+- „Elternberichte“ druckt je Kind ein Blatt: vorne der Bericht, hinten eine leere Seite. Nie stehen zwei Kinder auf einer Seite oder einem Bogen, auch beim beidseitigen Druck.
+- Impulse: Schnellläufer stehen zusammen in einer Karte, nur mit Meilensteinen des Aktuellen Kapitels. „Gesehen“ bleibt nach dem Neuladen gespeichert. Lange Knöpfe brechen um.
+- Das Tafelbild zeigt die Aufgabe so, wie die Kinder sie sehen, auch mit Gitter, Tabelle, Zahlenstrahl oder Zuordnen.
+- „Nie gelöst“, „Diese Aufgaben ansehen“ und „An die Tafel“ zählen erst ab drei Kindern je Aufgabe.
+- Auswerten › Schüler: Kapitelwahl, anfangs das Aktuelle Kapitel. Die Kennzahl zeigt die Siegel im Kapitel, darunter die im Schuljahr. Der Diagnosebericht druckt die gewählte Sicht.
+- Sonderauftrag: Vorschlag aus dem Aktuellen Kapitel, fördern oder eine Stufe höher fordern. Die Lernziele stehen nach Kapiteln, das Aktuelle Kapitel zuerst.
+
+## 0.117 vom 05.12.2026
+
+### Schüler
+
+- Klasse 10: Probeprüfung im Schlossgarten, sobald die Lehrkraft sie freigibt. Ein ganzer Durchgang wie im Realschulabschluss: Teil A1 ohne Hilfsmittel, Pause, dann Teil A2 und Teil B (2 von 3 Wahlaufgaben). Eine Uhr zeigt die Restzeit. Du tippst nur Ergebnisse ein und rechnest im Heft; nach der Abgabe siehst du Punkte und Lösungsweg. Die Probeprüfung zählt nicht für Kronen und Siegel.
+
+### Lehrkraft
+
+- Neuer Bereich „Probeprüfung“ in Klasse 10 (ADR 0099): eine von zwei Prüfungen freigeben, Zeiten einstellen (Vorgabe 45 + 20 + 165 Minuten), Teil A2 und B zurückhalten, einem Kind die Prüfung neu geben, beenden.
+- Ergebnisse je Kind (A1, A2, B, gesamt, gewählte Wahlaufgaben), schwächste Aufgaben, Punkte je Kind und Aufgabe, Export als Excel. Keine Note.
+- Prüfung und Lösungen zum Drucken.
+
 ## 0.116 vom 05.12.2026
 
 ### Schüler

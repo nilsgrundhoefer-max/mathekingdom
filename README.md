@@ -14,6 +14,7 @@ Lizenz: CC BY-NC-SA 4.0, siehe [LICENSE](LICENSE).
 |---|---|
 | Jahresplan Klasse 5 | [docs/jahresplan-klasse-5.md](docs/jahresplan-klasse-5.md) |
 | Aufgabenpool Klasse 5 | Kapitel 1 Daten und Diagramme, Kapitel 2 Natürliche Zahlen (2.1 bis 2.5 und Abstecher Römische Zahlzeichen), Kapitel 3 Addieren und Subtrahieren, Kapitel 4 Multiplizieren und Dividieren (3.1 bis 3.5, 4.1 bis 4.7 und Abstecher Zahlenmuster), Kapitel 5 Geometrische Grundbegriffe und ebene Figuren (5.1 bis 5.9, mit Gitterzeichnen, ADR 0032) und Kapitel 6 Größen und Sachaufgaben (6.1 bis 6.7 und Abstecher Beruf und Alltag, ADR 0033) vollständig, 2328 Aufgaben, [Übersicht](docs/aufgaben-klasse-5-pilot.md), [Aufbau](docs/aufgabenpool-format.md) |
+| Probeprüfung Klasse 10 | zwei feste Prüfungen P1 und P2 mit Teil A1, A2 und B (ADR 0099), Daten `tools/probepruefung-10.mjs`, Prüfer `tools/pruefe-probe10.mjs`, Logik `src/gemeinsam/probepruefung.js`, PDF `node tools/probe-pdf.mjs <Ordner>` |
 | Schüler-Dashboard | erste Version, siehe unten |
 | Lehrer-Dashboard | erste Version, siehe unten |
 
@@ -81,6 +82,8 @@ npm run layout -- 5.7.   # Bilder eines Kapitels bei 690 px (Aufgabenkarte am PC
 npm test         # Auswertungslogik testen
 npm run build    # dist/ bauen
 NODE_PATH=<Pfad zu Playwright> node tests/browser.mjs   # Dashboard im Browser durchfahren
+node tests/browser-probepruefung.mjs          # Probeprüfung als Kind durchspielen
+node tests/browser-probepruefung-lehrer.mjs   # Probeprüfung im Lehrer-Dashboard
 ```
 
 Quelltext des Schüler-Dashboards: `src/schueler/` (`logik.js` Regeln, `speicher.js` Dateizugriff, `app.js` Oberfläche, `bilder.js` Wappen, Siegel, Kronen, Regionskarte und Schlossgarten, `wappenzeichen.js` die Zeichen des Wappens, `spiele.js` die Belohnungsspiele).

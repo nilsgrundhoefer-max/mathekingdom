@@ -41,6 +41,7 @@ import { klinge } from './ton.js';
 import { lueckenLoesungstext, offenerLoesungstext } from './luecken.js';
 import { bindeUmbrueche } from './umbruch.js';
 import { starteSpiel } from './spiele.js';
+import * as PA from './probeansicht.js';
 
 const jetzt = () => new Date().toISOString();
 const z = { // Zustand der laufenden Sitzung
@@ -51,6 +52,7 @@ let wurzel;
 
 // ---------- Rahmen ----------
 function zeige(ansicht) {
+  PA.sichere(); // Probeprüfung (ADR 0099): Eingaben vor dem Wechsel sichern.
   // Wer ein laufendes Belohnungsspiel verlässt, beendet die Runde.
   if (z.ansicht.name === 'minispiel' && ansicht.name !== 'minispiel') { spielStopp?.(); spielStopp = null; clearInterval(spieluhr); }
   if (z.meldungHier) { z.meldung = null; z.meldungHier = false; }
@@ -114,10 +116,10 @@ function speicherMeldung(status) {
   maleStatus();
 }
 // Fokus-Modus (ADR 0016): In Aufgabe, Heftcheck und Wegstück-Abschluss bleibt nur das Nötige sichtbar.
-const FOKUS = new Set(['aufgabe', 'heftcheck', 'wegstueck']);
+const FOKUS = new Set(['aufgabe', 'heftcheck', 'wegstueck', 'probe']);
 const imFokus = () => Boolean(z.stand) && FOKUS.has(z.ansicht.name);
 function male() {
-  const ansichten = { anmeldung, schlossgarten, region: regionsAnsicht, kapitelende: kapitelendeAnsicht, aufgabe: aufgabenAnsicht, heftcheck: heftcheckAnsicht, wegstueck: wegstueckAnsicht, feedback: feedbackAnsicht, wappen: wappenAnsicht, koennen: koennenAnsicht, spiele: spieleAnsicht, minispiel };
+  const ansichten = { anmeldung, schlossgarten, region: regionsAnsicht, kapitelende: kapitelendeAnsicht, aufgabe: aufgabenAnsicht, heftcheck: heftcheckAnsicht, wegstueck: wegstueckAnsicht, feedback: feedbackAnsicht, wappen: wappenAnsicht, koennen: koennenAnsicht, spiele: spieleAnsicht, minispiel, probe: PA.probeAnsicht };
   const fokus = imFokus();
   wurzel.classList.toggle('fokus', fokus);
   // Neu verdiente Ehrenzeichen (ADR 0018) zeigt das Zeichen am Knopf „Wappen“ an. Nicht mitten in einer Aufgabe prüfen.
@@ -144,7 +146,7 @@ function fokussiere() {
   if (n === 'aufgabe' && !z.ansicht.ergebnis) {
     const felder = [...wurzel.querySelectorAll('form.antwort input:not([type=hidden]):not(:disabled), form.antwort select:not(:disabled), form.antwort .bildrahmen [tabindex="0"]')];
     ziel = felder.find((f) => 'value' in f && f.type !== 'radio' && f.type !== 'checkbox' && f.value === '') ?? felder[0];
-  } else if (FOKUS.has(n)) ziel = wurzel.querySelector('main .haupt:not(:disabled)');
+  } else if (FOKUS.has(n) && n !== 'probe') ziel = wurzel.querySelector('main .haupt:not(:disabled)');
   if (ziel) setTimeout(() => { if (ziel.isConnected) ziel.focus({ preventScroll: n !== 'aufgabe' }); });
 }
 // Per Tastatur reagiert ein Knopf nach dem Ergebnis erst nach einem kurzen Moment. Sonst überspringt ein doppeltes Enter
@@ -631,7 +633,7 @@ async function takt() {
       if (platz !== z.wartePlatz) { z.wartePlatz = platz; neu = true; }
     }
     // Nicht mitten in einer Eingabe neu zeichnen.
-    if (neu && !['aufgabe', 'minispiel'].includes(z.ansicht.name)) male();
+    if (neu && !['aufgabe', 'minispiel', 'probe'].includes(z.ansicht.name)) male();
     else if (neu) {
       // Mitten in einer Aufgabe nur die Banner austauschen.
       wurzel.querySelectorAll('.hilfebanner, .brief').forEach((b) => b.remove());
@@ -677,6 +679,8 @@ function schlossgarten() {
     neuTitel.length > 0 && h('div', { class: 'karte neues-tor', id: 'neues-tor', role: 'status' },
       h('p', {}, h('strong', {}, neuTitel.length === 1 ? 'Ein neues Tor hat sich geöffnet: ' : 'Neue Tore haben sich geöffnet: '), neuTitel.join(', '))),
     // Version 0.67 (Audit L085): „Hier geht es weiter“ steht oben, der Rückblick gleich groß daneben. Ist nichts mehr offen, steht dort das Kapitelende.
+    // Probeprüfung (ADR 0099): steht über allem, solange die Lehrkraft sie freigegeben hat.
+    PA.probeKarte(),
     h('div', { class: 'oben-zeile' }, weiterKarte ?? endeKarte ?? wegKarte, rueckblickKarte()),
     brueckeKarte(),
     expeditionKarte(),
@@ -1465,7 +1469,7 @@ export function eingabefelder(auf, a, gesperrt) {
     default: return null;
   }
 }
-function liesEingabe(auf, formular) {
+export function liesEingabe(auf, formular) {
   const feld = (name) => formular.elements[name]?.value.trim() ?? '';
   switch (auf.format) {
     case 'zahl': { const v = feld('zahl'); return { eingabe: v, leer: !v }; }
@@ -2389,6 +2393,7 @@ export function zeigeVorschau(d) {
 }
 
 // ---------- Start ----------
+PA.verbinde({ z, zeige: (a) => zeige(a), male: () => male(), geaendert: () => geaendert(), sofort: () => z.dienst?.sofort(), eingabefelder, liesEingabe, teileLueckentext, hilfsmittelband, rechnungen });
 export function starte(ziel) {
   wurzel = ziel;
   document.head.append(h('style', {}, stil + VERSION_STIL));
