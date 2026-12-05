@@ -220,7 +220,7 @@ async function oeffneKlasse(klasse, ablage) {
     await lade();
     const fokus = document.activeElement?.tagName;
     // Eine neue Warnung wird sofort gezeigt. Sonst nur neu zeichnen, wo es nicht beim Tippen stört.
-    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && ['stunde', 'auswerten', 'aufgaben'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
+    if (z.warnungen.length > vorher || z.andereOffen.join() !== vorherOffen || (z.ansicht === 'klasse' && ['stunde', 'auswerten'].includes(z.tab) && fokus !== 'SELECT' && (!['INPUT', 'TEXTAREA'].includes(fokus) || document.activeElement.matches(HAELT_STAND)))) maleSanft();
   };
   // Dauert das Lesen im Netz länger als 5 Sekunden, wird der nächste Durchgang ausgelassen statt doppelt gestartet.
   let laeuft = false;
@@ -667,13 +667,121 @@ function kapitelSeite() {
 
 // ---------- Klasse ----------
 // Vier Bereiche statt vieler Reiter (ADR 0010). Jeder Bereich geht beim Anklicken in die Tiefe.
-const BEREICHE = [['stunde', 'Stunde'], ['auswerten', 'Auswerten'], ['aufgaben', 'Aufgaben'], ['verwalten', 'Verwalten']];
+const BEREICHE = [['stunde', 'Stunde'], ['auswerten', 'Auswerten'], ['vorschau', 'Schülervorschau'], ['verwalten', 'Verwalten']];
 function klassenAnsicht() {
-  const inhalte = { stunde: bereichStunde, auswerten: lernstand, aufgaben: aufgabenTab, verwalten: bereichVerwalten };
+  const inhalte = { stunde: bereichStunde, auswerten: lernstand, vorschau: bereichVorschau, verwalten: bereichVerwalten };
   return h('div', {},
     z.warnungen.length > 0 && h('div', { class: 'meldung warnung' }, h('ul', {}, z.warnungen.slice(0, 4).map((w) => h('li', {}, w))),
       h('button', { class: 'schlicht', onclick: () => { z.warnungen = []; male(); } }, 'Gelesen')),
     inhalte[z.tab]());
+}
+
+// ---------- Schülervorschau (Version 0.112, ADR 0096) ----------
+// Das echte Schüler-Dashboard als neutraler Probeschüler mit den Einstellungen dieser Klasse. Nichts wird gespeichert.
+// Rechts der Rand: Lösung, typische Fehler, Kennung, Zahlen der Klasse und „Aufgabe melden“ zur Aufgabe, die gerade dran ist.
+// Der Rahmen wird nur neu geladen, wenn die Lehrkraft das will (Zielniveau, „Neu starten“); der Rand malt sich allein neu.
+const PROBE_CODE = (klasse) => `${klasse.toUpperCase()}-PROB`;
+const sicherSkript = (text) => text.replace(/<\/script/gi, '<\\/script');
+function vorschauRahmen() {
+  const v = z.vor, gesperrt = z.schule?.verzeichnis.gesperrt ?? [];
+  const daten = { klasse: z.klasse, code: PROBE_CODE(z.klasse), ziel: v.ziel, gesperrt, inhalt: SCH.klassendateiInhalt(z.klasse, kl(), jetzt()) };
+  return h('iframe', { class: 'vorschau-rahmen', id: 'vorschau-rahmen', title: `Mathekingdom wie bei den Kindern der ${z.klasse}`,
+    srcdoc: `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0"><div id="mathekingdom"></div>`
+      + `<script>try { window.MK_POOLS = parent.MK_POOLS; } catch (e) {} window.MK_VORSCHAU = ${sicherSkript(JSON.stringify(daten))};</script><script>${sicherSkript(window.MK_SCHUELER_JS ?? '')}</script></body></html>` });
+}
+// Nachricht aus dem Rahmen: welche Ansicht, welche Aufgabe.
+window.addEventListener?.('message', (ev) => {
+  const d = ev.data?.mkVorschau;
+  if (!d || !z.vor || ev.source !== wurzel?.querySelector('#vorschau-rahmen')?.contentWindow) return;
+  if (d.aufgabe !== z.vor.aufgabe) { z.vor.aufgabe = d.aufgabe; z.vor.melden = false; }
+  z.vor.ansicht = d.ansicht;
+  erneuereRand();
+});
+const zeigeImRahmen = (kennung) => wurzel.querySelector('#vorschau-rahmen')?.contentWindow?.postMessage({ mkVorschauAufgabe: kennung }, '*');
+function erneuereRand() { wurzel.querySelector('#vorschau-rand')?.replaceWith(vorschauRand()); }
+
+function anspringen() {
+  const v = z.vor, alle = A.lernzieleMitAufgaben(z.pool, z.index);
+  const kapitel = z.pool.kapitel.filter((k) => alle.some((l) => l.kapitel === k.id));
+  v.sprung ??= { kapitel: aktKap() ?? kapitel[0]?.id, lernziel: null, niveau: v.ziel };
+  const sp = v.sprung;
+  if (!kapitel.some((k) => k.id === sp.kapitel)) sp.kapitel = kapitel[0]?.id;
+  const lz = alle.filter((l) => l.kapitel === sp.kapitel);
+  if (!lz.some((l) => l.id === sp.lernziel)) sp.lernziel = lz[0]?.id ?? null;
+  const aufgaben = z.pool.aufgaben.filter((a) => a.lernziel === sp.lernziel && a.niveau === sp.niveau);
+  const setze = (feld) => (ev) => { sp[feld] = ev.target.value; erneuereRand(); };
+  return h('div', { class: 'teil', id: 'vorschau-sprung' }, h('h3', {}, 'Aufgabe direkt ansehen'),
+    h('label', { class: 'klein' }, 'Kapitel', h('select', { id: 'sprung-kapitel', onchange: setze('kapitel') },
+      kapitel.map((k) => h('option', { value: k.id, selected: k.id === sp.kapitel }, `${z.pool.kapitel.indexOf(k) + 1} · ${k.titel}`)))),
+    h('label', { class: 'klein' }, 'Lernziel', h('select', { id: 'sprung-lernziel', onchange: setze('lernziel') },
+      lz.map((l) => h('option', { value: l.id, selected: l.id === sp.lernziel, title: l.text }, `${kurzname(l)} · ${l.text}`)))),
+    h('div', { class: 'reihe' }, h('span', { class: 'klein' }, 'Niveau'),
+      h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Niveau' }, L.NIVEAUS.map((n) => h('button', { class: sp.niveau === n ? 'aktiv' : '', 'aria-pressed': String(sp.niveau === n), 'data-sprung-niveau': n, onclick: () => { sp.niveau = n; erneuereRand(); } }, n)))),
+    aufgaben.length ? h('div', { class: 'reihe sprung-aufgaben' }, aufgaben.map((a, i) => h('button', { class: `schlicht klein-knopf${a.id === v.aufgabe ? ' aktiv' : ''}`, 'data-sprung': a.id, title: a.id, onclick: () => zeigeImRahmen(a.id) }, `Aufgabe ${i + 1}`)))
+      : h('p', { class: 'klein' }, 'Auf diesem Niveau gibt es zu diesem Lernziel keine Aufgaben.'),
+    h('form', { class: 'reihe', onsubmit: (ev) => { ev.preventDefault(); const k = ev.target.elements.kennung.value.trim(); v.sprungFehler = z.index.aufgabe.has(k) ? null : `Die Kennung ${k || '(leer)'} steht nicht im Aufgabenpool der Klasse ${parseInt(z.klasse, 10)}.`; if (!v.sprungFehler) zeigeImRahmen(k); else erneuereRand(); } },
+      h('input', { name: 'kennung', id: 'sprung-kennung', size: 16, placeholder: 'Kennung, z. B. 5.4.1-…' }), h('button', { class: 'schlicht klein-knopf', type: 'submit' }, 'Zeigen')),
+    v.sprungFehler && h('p', { class: 'fehlertext klein' }, v.sprungFehler));
+}
+
+function vorschauAufgabe() {
+  const v = z.vor, a = v.aufgabe && z.index.aufgabe.get(v.aufgabe);
+  if (!a) return h('div', { class: 'teil', id: 'vorschau-aufgabe' }, h('h3', {}, 'Zur Aufgabe'),
+    h('p', { class: 'klein' }, 'Öffne links eine Aufgabe oder wähle unten eine aus. Dann stehen hier Lösung, typische Fehler und die Zahlen der Klasse.'));
+  const l = lernziel(a.lernziel);
+  v.uebersicht ??= A.aufgabenUebersicht(z.staende, z.pool, z.index).aufgaben;
+  const zahlen = v.uebersicht.find((x) => x.aufgabe === a.id);
+  const fehler = (a.typischeFehler ?? []).map((x) => h('li', {}, h('b', {}, String(x.wert ?? x.werte ?? JSON.stringify(x.eingabe ?? ''))), ': ', z.pool.fehlvorstellungen?.[x.fehlvorstellung]?.beschreibung ?? x.fehlvorstellung ?? ''));
+  const melden = v.melden && h('form', { class: 'vorschau-melden', id: 'vorschau-melden', onsubmit: async (ev) => {
+    ev.preventDefault();
+    const e = ev.target.elements;
+    try {
+      const neu = M.neueMeldung({ kennung: a.id, art: e.art.value, satz: e.satz.value, klasse: z.klasse, t: jetzt() });
+      (z.daten.meldungen ??= []).push(neu);
+      await speichereLehrer();
+      v.melden = false; z.meldungGesendet = neu.kennung; erneuereRand();
+      wurzel.querySelector('#meldungen')?.replaceWith(meldungenKarte());
+    } catch (err) { v.meldeFehler = err.message; erneuereRand(); }
+  } },
+  h('label', { class: 'klein' }, 'Was stimmt nicht?', h('select', { name: 'art' }, Object.entries(M.ARTEN).map(([w, t]) => h('option', { value: w }, t)))),
+  h('input', { name: 'satz', maxLength: M.MAX_SATZ, placeholder: 'Ein Satz dazu (freiwillig)' }),
+  v.meldeFehler && h('p', { class: 'fehlertext klein' }, v.meldeFehler),
+  h('div', { class: 'reihe' }, h('button', { class: 'haupt klein-knopf', type: 'submit', id: 'vorschau-melden-ok' }, 'Melden'),
+    h('button', { class: 'schlicht klein-knopf', type: 'button', onclick: () => { v.melden = false; erneuereRand(); } }, 'Abbrechen')));
+  return h('div', { class: 'teil', id: 'vorschau-aufgabe', 'data-kennung': a.id },
+    h('div', { class: 'reihe' }, h('h3', {}, 'Zur Aufgabe'), h('code', { class: 'kennung', id: 'vorschau-kennung' }, a.id), gesperrt(a.id) && h('span', { class: 'marke schlecht' }, 'gesperrt')),
+    h('p', { class: 'klein' }, l ? `${kurzname(l)} · ${l.text}` : a.lernziel, ' · ', chip(a.niveau)),
+    h('p', { id: 'vorschau-loesung' }, h('b', {}, 'Lösung: '), loesungVon(a)),
+    h('b', { class: 'klein' }, 'Typische Fehler'),
+    fehler.length ? h('ul', { class: 'liste klein' }, fehler) : h('p', { class: 'klein' }, 'Keine hinterlegt.'),
+    h('p', { class: 'klein', id: 'vorschau-klasse' }, zahlen?.bearbeitet
+      ? `In der Klasse ${zahlen.bearbeitet}-mal bearbeitet, ${prozent(zahlen.quote)} im ersten Versuch richtig${zahlen.haeufigsteFalsche ? `, häufigste falsche Antwort ${zahlen.haeufigsteFalsche}` : ''}.`
+      : 'In der Klasse noch nicht bearbeitet.'),
+    z.meldungGesendet === a.id && h('p', { class: 'meldung warnung', id: 'meldung-gesendet' }, `Aufgabe ${a.id} gemeldet.`),
+    melden || h('button', { class: 'schlicht klein-knopf', id: 'vorschau-melden-knopf', onclick: () => { v.melden = true; v.meldeFehler = null; erneuereRand(); } }, 'Aufgabe melden'));
+}
+
+function vorschauRand() {
+  return h('aside', { class: 'vorschau-rand', id: 'vorschau-rand' }, vorschauAufgabe(), anspringen());
+}
+
+function bereichVorschau() {
+  const v = (z.vor ??= { ziel: L.STANDARD_ZIELNIVEAU, aufgabe: null, ansicht: null, randAus: false });
+  v.uebersicht = null;
+  const neu = () => { v.aufgabe = null; v.melden = false; male(); };
+  return h('div', {},
+    h('div', { class: 'reihe vorschau-leiste' },
+      h('span', {}, h('b', {}, `Probeschüler der ${z.klasse}`), h('span', { class: 'klein' }, ' · sieht, was die Kinder sehen: Aktuelles Kapitel, offene Tore, Meilensteine, Sperren. Nichts wird gespeichert.')),
+      h('span', { class: 'rechts reihe' },
+        h('label', { class: 'klein' }, 'Zielniveau ', h('select', { id: 'vorschau-ziel', onchange: (ev) => { v.ziel = ev.target.value; if (v.sprung) v.sprung.niveau = v.ziel; neu(); } },
+          L.NIVEAUS.map((n) => h('option', { value: n, selected: v.ziel === n }, `${n} · ${L.NIVEAU_NAMEN[n]}`)))),
+        h('button', { class: 'schlicht klein-knopf', id: 'vorschau-neu', title: 'Mit frischem Speicherstand und den aktuellen Einstellungen der Klasse', onclick: neu }, 'Neu starten'),
+        h('button', { class: 'schlicht klein-knopf', id: 'vorschau-rand-knopf', 'aria-pressed': String(!v.randAus), onclick: (ev) => {
+          v.randAus = !v.randAus; ev.target.closest('.bereich-vorschau, main')?.querySelector('.vorschau')?.classList.toggle('ohne-rand', v.randAus);
+          ev.target.textContent = v.randAus ? 'Rand einblenden' : 'Rand ausblenden'; ev.target.setAttribute('aria-pressed', String(!v.randAus));
+        } }, v.randAus ? 'Rand einblenden' : 'Rand ausblenden'))),
+    h('div', { class: `vorschau${v.randAus ? ' ohne-rand' : ''}` }, vorschauRahmen(), vorschauRand()),
+    z.schule && meldungenKarte());
 }
 
 // Version 0.81 (ADR 0067): Kurze Seite für die Vertretung und für die erste Stunde mit einer Klasse.
@@ -741,9 +849,12 @@ function sitzplanKarte(status) {
   };
   const zaehler = {};
   for (const st of status.values()) zaehler[st.status] = (zaehler[st.status] ?? 0) + 1;
+  const fertig = [...status.values()].filter((st) => st.kapitel === 'fertig' || st.kapitel === 'voraus').length;
   return h('section', { class: 'karte' },
     h('div', { class: 'reihe' }, h('h2', {}, 'Klassenraum'),
-      h('span', { class: 'legende' }, Object.entries(STATUS).filter(([id]) => zaehler[id]).map(([id, [titel, zeichen]]) => h('span', { class: `punkt ${id}` }, h('i', {}, zeichen), `${zaehler[id]} ${titel}`))),
+      h('span', { class: 'legende' }, Object.entries(STATUS).filter(([id]) => zaehler[id]).map(([id, [titel, zeichen]]) => h('span', { class: `punkt ${id}` }, h('i', {}, zeichen), `${zaehler[id]} ${titel}`)),
+        // Version 0.112: Wie viele Kinder mit dem Aktuellen Kapitel fertig sind, steht gleich oben (Schüler-Audit 8 bis 10, S034).
+        fertig > 0 && h('span', { class: 'punkt kapitel-fertig', id: 'zaehler-fertig', title: 'Mit dem Aktuellen Kapitel fertig oder schon im nächsten Kapitel' }, h('i', {}, '★'), `${fertig} mit dem Kapitel fertig`)),
       h('span', { class: 'rechts reihe' }, jetztUmschalter(),
         bearbeiten && h('label', {}, 'Plätze pro Reihe ', h('select', { id: 'spalten', onchange: async (ev) => { plan.spalten = Number(ev.target.value); await speichereDaten(); male(); } },
           [3, 4, 5, 6, 7, 8].map((n) => h('option', { value: n, selected: n === plan.spalten }, n)))),
@@ -1239,7 +1350,7 @@ function meldeDialog() {
       h('div', { class: 'reihe' }, h('button', { class: 'haupt', id: 'melde-senden', onclick: senden }, 'Melden'), h('button', { class: 'schlicht', onclick: zu }, 'Abbrechen'))));
 }
 function meldungenKarte() {
-  if (z.meldungsStatus === undefined) { z.meldungsStatus = null; ladeMeldungsStatus().then(male); }
+  if (z.meldungsStatus === undefined) { z.meldungsStatus = null; ladeMeldungsStatus().then(() => wurzel.querySelector('#meldungen')?.replaceWith(meldungenKarte())); }
   const eigene = M.sammle({ [z.schule.kuerzel]: z.daten.meldungen ?? [] }, z.meldungsStatus ?? {}, z.schule.verzeichnis.gesperrt ?? []);
   return h('section', { class: 'karte', id: 'meldungen' }, h('div', { class: 'reihe' }, h('h2', {}, 'Aufgabenmeldungen'),
     h('button', { class: 'schlicht rechts', id: 'melden-frei', onclick: () => { z.melden = { kennung: '', art: '', satz: '' }; male(); } }, 'Aufgabe melden')),
@@ -1410,8 +1521,12 @@ function lernstand() {
     h('button', { class: ls.art === 'klasse' ? 'aktiv' : 'link', onclick: () => gehe({ art: 'klasse' }) }, `Klasse ${z.klasse}`),
     ls.art === 'lernziel' && [h('span', {}, '›'), h('span', { class: 'aktiv' }, kurzname(lernziel(ls.id)))],
     ls.art === 'schueler' && [h('span', {}, '›'), h('span', { class: 'aktiv' }, name(ls.code))]);
+  // Version 0.112: Die Auswertung der Aufgaben (bis 0.111 im Bereich Aufgaben) steht als zweite Sicht neben der Klasse.
+  const oben = ['klasse', 'aufgaben'].includes(ls.art) && h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Sicht' },
+    [['klasse', 'Klasse', 'auswerten-klasse'], ['aufgaben', 'Aufgaben der Klasse', 'auswerten-aufgaben']].map(([art, text, id]) => h('button', { id, class: ls.art === art ? 'aktiv' : '', 'aria-pressed': String(ls.art === art), onclick: () => gehe({ art }) }, text)));
+  if (ls.art === 'aufgaben') return h('div', {}, h('div', { class: 'reihe ansichtleiste' }, oben, h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('aufgaben'), aufgabenAuswertung());
   const inhalt = ls.art === 'lernziel' && lernziel(ls.id) ? lernstandLernziel(ls.id) : ls.art === 'schueler' && kl().namen[ls.code] ? lernstandSchueler(ls.code) : lernstandKlasse();
-  return h('div', {}, h('div', { class: 'reihe ansichtleiste' }, pfad, ls.art === 'klasse' && ausdruckLeiste(), h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('lernstand'), inhalt);
+  return h('div', {}, h('div', { class: 'reihe ansichtleiste' }, oben, pfad, ls.art === 'klasse' && ausdruckLeiste(), h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('lernstand'), inhalt);
 }
 // Version 0.111 (ADR 0095): Berichte zur ganzen Klasse stehen hier, Berichte zu einem Kind bei diesem Kind.
 function ausdruckLeiste() {
@@ -1789,14 +1904,6 @@ function lernstandSchueler(code) {
 // ---------- Aufgaben (0.35): Welche Aufgaben funktionieren nicht, und welche greife ich an der Tafel auf? ----------
 // Oben die Aufgaben zum Ansehen, darunter alle Aufgaben mit sechs Spalten. Weitere Spalten und die Gruppen schaltet die Ansicht ein.
 // Aufgabenmeldungen stehen oben, solange eine offen ist, sonst unten.
-function aufgabenTab() {
-  const offen = z.schule && M.sammle({ [z.schule.kuerzel]: z.daten.meldungen ?? [] }, z.meldungsStatus ?? {}, z.schule.verzeichnis.gesperrt ?? []).some((g) => g.status === 'offen');
-  return h('div', {},
-    h('div', { class: 'reihe ansichtleiste' }, h('span', { class: 'rechts' }, ansichtKnopf())), ansichtTafel('aufgaben'),
-    offen && meldungenKarte(),
-    aufgabenAuswertung(),
-    z.schule && !offen && meldungenKarte());
-}
 const tafelbildKnopf = (id) => h('button', { class: 'link', 'data-tafelbild': id, onclick: () => { z.tafel = { aufgabe: id }; male(); } }, 'Tafelbild');
 // Spalten der Tabelle „Alle Aufgaben“: die ersten sechs immer, die übrigen nach der Ansicht.
 const AUFGABEN_SPALTEN = [
