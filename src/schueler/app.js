@@ -178,7 +178,8 @@ function fokusKopf() {
 // „Aufgabe 3 von 5“ mit fünf Punkten: grün gelöst, hell nicht gelöst, umrandet die laufende Aufgabe.
 function wegstueckAnzeige() {
   const a = z.ansicht;
-  if (a.name !== 'aufgabe' || !zaehltFuerWegstueck(a)) return null;
+  // In einer Brücke zählt nur „Brücke 1 von 3“; zwei Zähler zugleich verwirren (ADR 0097, S029).
+  if (a.name !== 'aufgabe' || !zaehltFuerWegstueck(a) || a.bruecke) return null;
   const fertig = a.ergebnis?.wegstueck;
   const punkte = fertig?.punkte ?? (z.stand.wegstueck?.aufgaben ?? []).map((x) => x.richtig);
   const nummer = fertig ? fertig.nummer : punkte.length + 1;
@@ -658,24 +659,31 @@ function schlossgarten() {
   hoftitelLaden();
   // Seit 0.48 leuchtet das Tor der Etappe statt eines Knopfs „Weitermachen“ (ADR 0041): das Aktuelle Kapitel, solange es dort etwas gibt.
   const etappe = L.etappe(z.pool, z.index, z.stand, z.einst);
-  const leuchtet = etappe?.milestone ? etappe.kapitel.id : null;
+  let leuchtet = etappe?.milestone ? etappe.kapitel.id : null;
   const weiterKarte = etappe?.milestone ? h('div', { class: 'karte weiter-karte', id: 'weiter-karte' },
     h('div', {}, h('span', { class: 'klein' }, 'Hier geht es weiter'), h('h2', {}, etappe.kapitel.titel), h('p', {}, `Nächster Meilenstein: ${etappe.milestone.titel}`)),
     h('button', { class: 'haupt', id: 'weiter-knopf', onclick: () => zeige({ name: 'region', kapitel: etappe.kapitel.id }) }, 'Weiter')) : null;
   const endeKapitel = !weiterKarte && (z.pool.kapitel.find((k) => k.id === z.einst.aktuellesKapitel && z.einst.offeneKapitel.has(k.id)) ?? etappe?.kapitel);
   const endeKarte = endeKapitel ? kapitelendeKarte(endeKapitel) : null;
+  // Version 0.115 (ADR 0097, S015): Der Schlossgarten steht nie ohne Weg da. Findet die Führung nichts, führt die Karte ins Aktuelle Kapitel.
+  const ohneWeg = !weiterKarte && !endeKarte && endeKapitel;
+  const wegKarte = ohneWeg ? h('div', { class: 'karte weiter-karte', id: 'weiter-karte' },
+    h('div', {}, h('span', { class: 'klein' }, 'Hier geht es weiter'), h('h2', {}, endeKapitel.titel), h('p', {}, 'Wähle einen Meilenstein auf der Regionskarte.')),
+    h('button', { class: 'haupt', id: 'weiter-knopf', onclick: () => zeige({ name: 'region', kapitel: endeKapitel.id }) }, 'Weiter')) : null;
+  if (ohneWeg) leuchtet = endeKapitel.id;
   return h('section', {},
     neuTitel.length > 0 && h('div', { class: 'karte neues-tor', id: 'neues-tor', role: 'status' },
       h('p', {}, h('strong', {}, neuTitel.length === 1 ? 'Ein neues Tor hat sich geöffnet: ' : 'Neue Tore haben sich geöffnet: '), neuTitel.join(', '))),
     // Version 0.67 (Audit L085): „Hier geht es weiter“ steht oben, der Rückblick gleich groß daneben. Ist nichts mehr offen, steht dort das Kapitelende.
-    h('div', { class: 'oben-zeile' }, weiterKarte ?? endeKarte, rueckblickKarte()),
+    h('div', { class: 'oben-zeile' }, weiterKarte ?? endeKarte ?? wegKarte, rueckblickKarte()),
     brueckeKarte(),
     expeditionKarte(),
     h('div', { class: 'schlosskopf' }, schlossBild(),
       h('h1', {}, 'Der Schlossgarten'),
       h('p', { class: 'unter' }, `Klasse ${z.pool.klassenstufe}: Hinter jedem Tor liegt eine Region des Königreichs. Wähle ein Tor und erkunde die Region.`)),
     h('ol', { class: 'regionen' }, offene.map(({ k, nr }) => {
-      const mit = k.unterkapitel.filter((u) => !L.istNiveauAbstecher(u, z.einst.zielniveau) && L.milestoneStatus(z.index, z.stand, u) !== 'leer');
+      // Version 0.115 (ADR 0097, S028): Der Zähler am Tor zählt nur den eigenen Weg, keine Abstecher.
+      const mit = k.unterkapitel.filter((u) => !L.istAbstecher(u, z.einst.zielniveau) && L.milestoneStatus(z.index, z.stand, u) !== 'leer');
       const gemeistert = mit.filter((u) => L.milestoneStatus(z.index, z.stand, u) === 'gemeistert').length;
       const hier = k.id === leuchtet;
       return h('li', {}, h('button', { class: `region${z.toreNeu?.has(k.id) ? ' neu' : ''}${hier ? ' leuchtet' : ''}`, 'data-kapitel': k.id, ...(hier && { 'aria-current': 'step', id: 'tor-hier' }), onclick: () => zeige({ name: 'region', kapitel: k.id }) },
@@ -997,7 +1005,9 @@ function kapitelendeKarte(kapitel, gross = false) {
       h('span', { class: 'klein' }, kapitel.titel),
       h(gross ? 'h1' : 'h2', {}, zustand !== 'heute' && kroneBild(niveau, gross ? 40 : 26), ` ${titel}`.trimStart()),
       h('p', {}, text),
-      angebot ? h('p', {}, angebot[0]) : h('p', { id: 'kapitelende-fertig' }, h('b', {}, zustand === 'heute' ? 'Für heute bist du fertig. ' : 'Du bist fertig. '), 'Sag deiner Lehrkraft Bescheid.')),
+      // Version 0.115 (ADR 0097, S034): Bleiben Abstecher, nennt die Karte sie zuerst; die Lehrkraft kommt danach.
+      angebot ? h('p', {}, angebot[0]) : h('p', { id: 'kapitelende-fertig' }, h('b', {}, zustand === 'heute' ? 'Für heute bist du fertig. ' : 'Du bist fertig. '),
+        an.abstecher.length ? `Wenn du magst, mach einen Abstecher. Er ist freiwillig. Sonst sag deiner Lehrkraft Bescheid.` : 'Sag deiner Lehrkraft Bescheid.')),
     h('div', { class: 'knoepfe' },
       angebot && h('button', { class: 'haupt', id: 'kapitelende-haupt', onclick: angebot[2] }, hp.art === 'krone' && kroneBild(hp.niveau, 20), ` ${angebot[1]}`.trimStart()),
       an.abstecher.map((u) => h('button', { class: 'schlicht', 'data-abstecher': u.id, onclick: () => zeige({ name: 'region', kapitel: kapitel.id, milestone: u.id }) },
@@ -1955,7 +1965,8 @@ function einstiegErgebnis(a) {
       h('p', {}, 'Deine Antwort ist notiert. Am Ende siehst du, wie es gelaufen ist.'),
       h('button', { class: 'haupt', id: 'weiter', onclick: bereit(() => starteEinstieg(kapitel)) }, 'Nächste Aufgabe'));
   }
-  const n = r.empfehlung;
+  // Version 0.115 (ADR 0097, S030): Vorschlag höchstens bis zum Ziel der Lehrkraft, darüber nur freiwillig.
+  const { krone: n, freiwillig } = L.einstiegsVorschlag(r.empfehlung, z.einst.zielniveau);
   // Version 0.67 (ADR 0057): Der Vorschlag nennt seinen Grund. Eine eigene Purpur-Wahl aus dem letzten Kapitel gilt weiter.
   const geerbt = z.stand.wahlGeerbt?.[kapitel.id] && z.stand.niveau[kapitel.id] === 'E';
   const grund = r.gold?.gesamt ? ` Du hast ${r.gold.richtig} von ${r.gold.gesamt} Gold-Aufgaben gelöst.` : '';
@@ -1966,10 +1977,12 @@ function einstiegErgebnis(a) {
     geerbt
       ? h('p', { class: 'lohn neu', id: 'wahl-geerbt' }, kroneBild('E', 32), h('b', {}, 'Du spielst weiter um Purpur.'), ` Das hast du im letzten Kapitel selbst gewählt.${grund}`)
       : h('p', { class: 'lohn neu', id: 'einstieg-vorschlag' }, kroneBild(n, 32), h('b', {}, `Unser Vorschlag: Spiel um ${L.KRONEN[n]}.`), h('span', { id: 'einstieg-grund' }, grund),
-        L.unterZiel(n, z.einst.zielniveau) ? ` Dort sammelst du erst Sicherheit. Für die Meilensteine brauchst du später ${L.KRONEN[z.einst.zielniveau]}.` : ''),
+        L.unterZiel(n, z.einst.zielniveau) ? ` Dort sammelst du erst Sicherheit. Für die Meilensteine brauchst du später ${L.KRONEN[z.einst.zielniveau]}.` : '',
+        freiwillig ? h('span', { id: 'einstieg-freiwillig' }, ` Das ist dein Ziel. Du kannst auch freiwillig um ${L.KRONEN[freiwillig]} spielen.`) : ''),
     geerbt ? [h('button', { class: 'haupt', id: 'einstieg-krone', onclick: () => zeige({ name: 'region', kapitel: kapitel.id }) }, kroneBild('E', 20), ' Weiter um Purpur'),
       h('button', { class: 'schlicht', onclick: waehle(n) }, kroneBild(n, 20), ` Um ${L.KRONEN[n]} spielen`)]
       : h('button', { class: 'haupt', id: 'einstieg-krone', onclick: waehle(n) }, kroneBild(n, 20), ` Um ${L.KRONEN[n]} spielen`),
+    !geerbt && freiwillig && h('button', { class: 'schlicht', id: 'einstieg-hoeher', onclick: waehle(freiwillig) }, kroneBild(freiwillig, 20), ` Freiwillig um ${L.KRONEN[freiwillig]} spielen`),
     h('button', { class: 'schlicht', onclick: () => zeige({ name: 'region', kapitel: kapitel.id }) }, 'Selbst wählen'));
 }
 
