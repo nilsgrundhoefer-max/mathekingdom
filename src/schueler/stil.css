@@ -1373,3 +1373,5 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .musterbild .plaettchen { fill: #e9b949; stroke: var(--tinte); stroke-width: 1.5; }
 #mathekingdom .musterbild .mustername { font-size: 13px; font-weight: 700; fill: var(--tinte); }
 #mathekingdom .rechnerband.hilfsmittel b { margin-right: 2px; }
+/* Schülervorschau im Lehrer-Dashboard (Version 0.112): kein Hilferuf, die Lehrkraft ist selbst der Probeschüler. */
+#mathekingdom.vorschau #hilferuf, #mathekingdom.vorschau #hilfegrund, #mathekingdom.vorschau .versionshinweis { display: none !important; }

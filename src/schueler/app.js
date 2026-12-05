@@ -53,6 +53,8 @@ function zeige(ansicht) {
   if (z.ansicht.name === 'minispiel' && ansicht.name !== 'minispiel') { spielStopp?.(); spielStopp = null; clearInterval(spieluhr); }
   if (z.meldungHier) { z.meldung = null; z.meldungHier = false; }
   z.ansicht = { ...ansicht, seit: Date.now() };
+  // Schülervorschau im Lehrer-Dashboard (Version 0.112): Der Rand neben dem Rahmen zeigt, welche Aufgabe gerade dran ist.
+  if (z.vorschau) window.parent?.postMessage({ mkVorschau: { ansicht: ansicht.name, aufgabe: ansicht.aufgabe?.id ?? null } }, '*');
   if (z.hilfeErledigtWartet && ansicht.name !== 'minispiel') meldeErledigt(); // Version 0.68: erst nach dem Spiel
   if (ansicht.name !== 'aufgabe' && z.stand?.aktiv) {
     // Aufgabe ohne Ergebnis verlassen: für das Aufgaben-Audit der Lehrkraft festhalten.
@@ -1099,7 +1101,7 @@ function starteAufgabe(lernzielId, niveau) {
 }
 function zeigeAufgabe(aufgabe, extra = {}) {
   // Heftcheck vor der nächsten Aufgabe, nicht mitten im Rückblick und nicht beim Nachlösen.
-  if (!extra.rueckblick && !extra.heftNachloesen && !extra.einstieg && !extra.bruecke && !extra.sonderauftrag) {
+  if (!extra.rueckblick && !extra.heftNachloesen && !extra.einstieg && !extra.bruecke && !extra.sonderauftrag && !extra.vorschau) {
     const frage = L.heftcheckFrage(z.stand, z.index);
     if (frage) return zeige({ name: 'heftcheck', frage, danach: { aufgabe, extra }, gewaehlt: null });
   }
@@ -2328,6 +2330,21 @@ export function zeigeProbe(kennung) {
   zeigeAufgabe(aufgabe);
 }
 
+// ---------- Schülervorschau (Version 0.112, ADR 0096) ----------
+// Im Lehrer-Dashboard läuft dieses Dashboard in einem Rahmen (window.MK_VORSCHAU) als neutraler Probeschüler mit den
+// Einstellungen der Klasse: Aktuelles Kapitel, Tore, Meilensteinfreigabe, gesperrte Aufgaben. Nichts wird gespeichert.
+// Das Lehrer-Dashboard schickt { mkVorschauAufgabe: kennung }, um eine Aufgabe direkt zu zeigen.
+export function zeigeVorschau(d) {
+  const stufe = parseInt(d.klasse, 10), voll = window.MK_POOLS?.[stufe];
+  if (!voll) { wurzel.replaceChildren(h('p', { class: 'karte' }, `Für Klasse ${stufe} gibt es noch keine Aufgaben.`)); return; }
+  const pool = M.ohneGesperrte(voll, d.gesperrt ?? []);
+  const klassendatei = { ...d.inhalt, zielniveaus: { ...(d.inhalt?.zielniveaus ?? {}), [d.code]: d.ziel } };
+  Object.assign(z, { vorschau: true, ablage: probeAblage(d.klasse), pool, woerter: null, index: L.indexiere(pool), klassendatei, einst: L.einstellungen(klassendatei, d.code, pool),
+    stand: L.neuerSpeicherstand(d.code, d.klasse, jetzt()), speicherstatus: null, meldung: null, gesperrt: d.gesperrt ?? [] });
+  z.dienst = { markiere() {}, sofort() {}, zumSchluss() {} };
+  zeige({ name: 'schlossgarten' });
+}
+
 // ---------- Start ----------
 export function starte(ziel) {
   wurzel = ziel;
@@ -2337,6 +2354,15 @@ export function starte(ziel) {
     window.addEventListener('message', (ev) => { if (ev.source === window.parent && typeof ev.data?.mkProbe === 'string') zeigeProbe(ev.data.mkProbe); });
     window.parent?.postMessage({ mkProbeBereit: true }, '*');
     if (typeof window.MK_PROBE === 'string') zeigeProbe(window.MK_PROBE);
+    return;
+  }
+  if (window.MK_VORSCHAU) {
+    wurzel.classList.add('vorschau');
+    window.addEventListener('message', (ev) => {
+      const a = ev.source === window.parent && typeof ev.data?.mkVorschauAufgabe === 'string' && z.index?.aufgabe.get(ev.data.mkVorschauAufgabe);
+      if (a) zeigeAufgabe(a, { vorschau: true });
+    });
+    zeigeVorschau(window.MK_VORSCHAU);
     return;
   }
   male();
