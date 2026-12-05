@@ -1,0 +1,29 @@
+# Zweige aufräumen (ADR 0102): löscht auf GitHub jeden Zweig, dessen Stand vollständig in main steckt.
+# Nur von Hand starten: Actions › „Zweige aufräumen“ › Run workflow. Zweige mit Commits, die nicht in main sind, bleiben.
+name: Zweige aufräumen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aufraeumen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: In main enthaltene Zweige löschen
+        run: |
+          geloescht=0
+          for zweig in $(git for-each-ref --format='%(refname:lstrip=3)' refs/remotes/origin); do
+            [ "$zweig" = "main" ] || [ "$zweig" = "HEAD" ] && continue
+            if git merge-base --is-ancestor "origin/$zweig" origin/main; then
+              git push origin --delete "$zweig" && geloescht=$((geloescht+1))
+            else
+              echo "bleibt (nicht in main): $zweig"
+            fi
+          done
+          echo "Gelöscht: $geloescht Zweige"
