@@ -116,7 +116,7 @@ export function klassenErgebnis(pruefung, f, staende, jetzt) {
     return { code, eintrag: e, phase: p.name, ergebnis: e?.beginn ? bewerte(pruefung, e) : null };
   });
   const aufgaben = pruefung.teile.flatMap((t) => t.aufgaben.map((a) => {
-    const mit = zeilen.filter((z) => z.ergebnis && (z.phase === 'fertig' || t.id === 'A1') && (!a.gruppe || z.ergebnis.wahl.includes(a.gruppe)));
+    const mit = zeilen.filter((z) => z.ergebnis && (z.phase === 'fertig' || (t.id === 'A1' && a1Abgegeben(z.phase))) && (!a.gruppe || z.ergebnis.wahl.includes(a.gruppe)));
     const mittel = mit.length ? mit.reduce((s, z) => s + z.ergebnis.aufgaben[a.nr].punkte, 0) / mit.length : null;
     return { nr: a.nr, pruefungsteil: t.id, max: a.punkte, mittel, anteil: mittel == null ? null : mittel / a.punkte, anzahl: mit.length };
   }));
@@ -135,4 +135,27 @@ export function loesungAlsText(teil) {
     case 'loesungen': return teil.was === 'schnittpunkt' ? teil.loesungen.map((p) => `(${p})`).join(' und ') : teil.loesungen.map((x, i) => `x${teil.loesungen.length > 1 ? '₁₂'[i] : ''} = ${x}`).join(', ');
     default: return minus(teil.loesung);
   }
+}
+
+// ---------- Für die Lehrkraft ----------
+export const PHASE_TEXT = { bereit: 'noch nicht begonnen', a1: 'schreibt Teil A1', pause: 'Pause', warten: 'wartet auf Teil A2 und B', weiter: 'darf Teil A2 und B beginnen', a2b: 'schreibt Teil A2 und B', fertig: 'abgegeben' };
+// Ist Teil A1 schon abgegeben? Erst dann zeigt die Übersicht seine Punkte; Teil A2 und B erst nach der Abgabe.
+export function a1Abgegeben(phaseName) { return !['bereit', 'a1'].includes(phaseName); }
+// Excel-Blätter: Übersicht je Kind, Punkte je Kind und Aufgabe, Mittelwerte je Aufgabe.
+export function ergebnisTabellen(pruefung, f, staende, name, jetzt) {
+  const { zeilen, aufgaben } = klassenErgebnis(pruefung, f, staende, jetzt);
+  const sortiert = [...zeilen].sort((a, b) => name(a.code).localeCompare(name(b.code), 'de'));
+  const teil = (r, id) => (r.ergebnis && (id === 'A1' ? a1Abgegeben(r.phase) : r.phase === 'fertig') ? r.ergebnis.teile[id].punkte : '');
+  const uebersicht = [['Name', 'Code', 'Stand', 'Teil A1 (10)', 'Teil A2 (20)', 'Teil B (20)', 'Gesamt (50)', 'Gewählt in B'],
+    ...sortiert.map((r) => [name(r.code), r.code, PHASE_TEXT[r.phase], teil(r, 'A1'), teil(r, 'A2'), teil(r, 'B'), r.phase === 'fertig' ? r.ergebnis.gesamt : '', r.phase === 'fertig' ? r.ergebnis.wahl.join(', ') : ''])];
+  const alle = pruefung.teile.flatMap((t) => t.aufgaben.map((a) => ({ a, t: t.id })));
+  const jeAufgabe = [['Name', ...alle.map(({ a }) => `${a.nr} (${a.punkte})`)],
+    ...sortiert.map((r) => [name(r.code), ...alle.map(({ a, t }) => {
+      if (!r.ergebnis || !(t === 'A1' ? a1Abgegeben(r.phase) : r.phase === 'fertig')) return '';
+      if (a.gruppe && !r.ergebnis.wahl.includes(a.gruppe)) return '';
+      return r.ergebnis.aufgaben[a.nr].punkte;
+    })])];
+  const mittel = [['Aufgabe', 'Teil', 'Punkte', 'Mittelwert', 'Anteil in %', 'Anzahl Kinder'],
+    ...aufgaben.map((a) => [a.nr, a.pruefungsteil, a.max, a.mittel == null ? '' : Math.round(a.mittel * 100) / 100, a.anteil == null ? '' : Math.round(a.anteil * 100), a.anzahl])];
+  return [{ name: 'Übersicht', zeilen: uebersicht }, { name: 'Punkte je Aufgabe', zeilen: jeAufgabe }, { name: 'Aufgaben', zeilen: mittel }];
 }

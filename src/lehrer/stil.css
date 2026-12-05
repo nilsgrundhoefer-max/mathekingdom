@@ -760,3 +760,11 @@ body { margin: 0; background: #f4f1ea; }
 @media print { #mathekingdom-lehrer .auswerten-leiste, #mathekingdom-lehrer .schuelerliste { display: none; } }
 #mathekingdom-lehrer .auswerten-leiste #ls-kapitel { max-width: 230px; }
 #mathekingdom-lehrer #wer-steht-wo, #mathekingdom-lehrer #foerderung { scroll-margin-top: 170px; }
+/* Probeprüfung (Version 0.117, ADR 0099) */
+#mathekingdom-lehrer .probe-zeiten { gap: 18px; margin: 12px 0 4px; }
+#mathekingdom-lehrer .probe-liste { margin: 4px 0 10px; padding-left: 20px; }
+#mathekingdom-lehrer .probe-liste li { margin: 3px 0; }
+#mathekingdom-lehrer .probe-tabelle td.zahl, #mathekingdom-lehrer .probe-tabelle th { text-align: left; }
+#mathekingdom-lehrer .probe-tabelle td.zahl { text-align: right; font-variant-numeric: tabular-nums; }
+#mathekingdom-lehrer .probe-matrix { margin-top: 10px; }
+#mathekingdom-lehrer .probe-matrix summary { cursor: pointer; font-weight: 600; }

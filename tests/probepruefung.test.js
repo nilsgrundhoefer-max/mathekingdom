@@ -98,3 +98,21 @@ test('Probeprüfung: Klassenübersicht mit Mittelwerten je Aufgabe', () => {
   assert.equal(k.aufgaben.find((a) => a.nr === 'A1/1').anteil, 0.5);
   assert.equal(k.aufgaben.find((a) => a.nr === 'B3a').anzahl, 0);
 });
+
+test('Probeprüfung: Excel-Blätter zeigen nur abgegebene Teile', () => {
+  const p = pool.probepruefungen[0], f = freigabe();
+  const antworten = Object.fromEntries(teileVon(p).map((t) => [t.id, muster(t)]));
+  const jetzt = '2026-12-05T12:00:00Z', vor = (m) => new Date(Date.parse(jetzt) - m * 60000).toISOString();
+  const staende = [
+    { code: 'X1', stand: { code: 'X1', probepruefung: { f1: { pruefung: 'P1', beginn: vor(200), a1Ende: vor(160), a2Beginn: vor(140), ende: vor(1), antworten, wahl: ['B1', 'B3'] } } } },
+    { code: 'X2', stand: { code: 'X2', probepruefung: { f1: { pruefung: 'P1', beginn: vor(10), antworten } } } },
+    { code: 'X3', stand: { code: 'X3' } },
+  ];
+  const [uebersicht, jeAufgabe, mittel] = PP.ergebnisTabellen(p, f, staende, (c) => `Kind ${c}`, jetzt);
+  assert.deepEqual(uebersicht.zeilen[1], ['Kind X1', 'X1', 'abgegeben', 10, 20, 20, 50, 'B1, B3']);
+  assert.deepEqual(uebersicht.zeilen[2].slice(2, 7), ['schreibt Teil A1', '', '', '', '']);
+  assert.equal(uebersicht.zeilen[3][2], 'noch nicht begonnen');
+  const b2 = jeAufgabe.zeilen[0].findIndex((x) => x.startsWith('B2a'));
+  assert.equal(jeAufgabe.zeilen[1][b2], '', 'nicht gewählte Wahlaufgabe bleibt leer');
+  assert.ok(mittel.zeilen.slice(1).every((z) => z[5] === (z[1] === 'B' && z[0].startsWith('B2') ? 0 : 1)), 'Mittel nur über abgegebene Teile');
+});
