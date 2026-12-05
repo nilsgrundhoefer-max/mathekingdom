@@ -1,9 +1,14 @@
 # Zweige aufräumen (ADR 0102): löscht auf GitHub jeden Zweig, dessen Stand vollständig in main steckt.
-# Nur von Hand starten: Actions › „Zweige aufräumen“ › Run workflow. Zweige mit Commits, die nicht in main sind, bleiben.
+# Läuft einmal von selbst, wenn diese Datei auf main geändert wird, sonst von Hand: Actions › „Zweige aufräumen“ › Run workflow.
+# Zweige mit Commits, die nicht in main sind, bleiben.
+# Der Auslöser „push“ steht hier, weil GitHub einen Lauf nur mit workflow_dispatch nicht in die Liste aufgenommen hat.
 name: Zweige aufräumen
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/zweige-aufraeumen.yml']
 
 permissions:
   contents: write
