@@ -1094,6 +1094,19 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.locator('#ansehen [data-vorschau-oeffnen]').first().click();
   await seite.waitForFunction((k) => document.querySelector('#vorschau-kennung')?.textContent === k, oeffne, { timeout: 20000 });
   assert.ok(await seite.locator('#vorschau-loesung').count());
+  // Seit 0.113: Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt.
+  await seite.click('[data-tab=stunde]');
+  let mitAufgabe = false;
+  for (const platz of await seite.locator('.sitzplan .platz[data-schueler]').all()) {
+    await platz.click();
+    if (await seite.locator('#aufgabe-in-vorschau').count()) { mitAufgabe = true; break; }
+    await seite.click('#overlay-zu');
+  }
+  assert.ok(mitAufgabe, 'mindestens ein Kind sitzt gerade an einer Aufgabe');
+  const sitztAn = (await seite.innerText('#aktuelle-aufgabe')).match(/\d+\.\d+\.\d+-[\w-]+/)[0];
+  await seite.click('#aufgabe-in-vorschau');
+  await seite.waitForFunction((k) => document.querySelector('#vorschau-kennung')?.textContent === k, sitztAn, { timeout: 20000 });
+  assert.equal(await seite.locator('.overlay').count(), 0);
   await seite.click('[data-tab=verwalten]');
   await seite.click('[data-abschnitt=pruefungen]');
   assert.ok(await seite.locator('#einstieg-karte [data-einstieg-pflicht]').count() >= 2);

@@ -1330,7 +1330,9 @@ function kennungMitMelden(kennung) {
 function aktuelleAufgabe(code) {
   const id = z.staende.find((s) => s.code === code)?.stand.aktiv?.aufgabe;
   if (!id) return null;
-  return h('div', { class: 'karte aktuelle-aufgabe', id: 'aktuelle-aufgabe' }, h('span', { class: 'klein' }, 'Gerade bei: '), aufgabentext(id), ' ', kennungMitMelden(id));
+  // Version 0.113: Lösung und typische Fehler gibt es nicht hier am Platz, sondern mit einem Klick am Rand der Schülervorschau.
+  return h('div', { class: 'karte aktuelle-aufgabe', id: 'aktuelle-aufgabe' }, h('span', { class: 'klein' }, 'Gerade bei: '), aufgabentext(id), ' ', kennungMitMelden(id), ' ',
+    h('button', { class: 'link', id: 'aufgabe-in-vorschau', title: 'Öffnet die Aufgabe in der Schülervorschau, mit Lösung am Rand', onclick: () => { z.overlay = null; inVorschau(id); } }, 'in der Vorschau'));
 }
 async function ladeMeldungsStatus() {
   try { z.meldungsStatus = JSON.parse(await z.schule.lehrer.lies(M.STATUS_DATEI)) ?? {}; } catch { z.meldungsStatus = {}; }

@@ -20,7 +20,7 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 - Neu oben: „Für die nächste Stunde“ mit drei Vorschlägen (mit allen wiederholen, fördern und fordern, an die Tafel), daneben vier Kennzahlen.
 - Die Heatmap behält beim Rollen Kopfzeile und Namen. Rechts daneben stehen Auffälligkeiten, häufigste typische Fehler und Aufgaben zum Ansehen.
 - Schüler: links die Klassenliste mit Suche, rechts das Kind mit seinen Berichten.
-- Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau.
+- Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau. Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt, mit Lösung am Rand.
 - Erklärtexte sind kürzer; mehr steht hinter dem ⓘ.
 
 ## 0.112 vom 05.12.2026

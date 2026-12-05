@@ -14,6 +14,6 @@ Darunter links die Heatmap mit den Filterknöpfen. Ihre Kopfzeilen und die Namen
 
 **Schüler.** Links steht die Klassenliste mit Suche und einem Zeichen bei Auffälligkeiten, rechts das Kind. Oben beim Kind stehen Zielniveau, Diagnosebericht und Elternbericht sowie „Nachricht senden“. Darunter folgt die Auswertung wie bisher. Das Schülerfenster aus der Stunde führt mit „Ganze Auswertung“ hierher.
 
-**Aufgabe in der Vorschau öffnen.** Wo Auswerten eine Aufgabe nennt, öffnet „in der Vorschau öffnen“ sie in der Schülervorschau (ADR 0096). Lösung und typische Fehler stehen dann am Rand.
+**Aufgabe in der Vorschau öffnen.** Wo Auswerten eine Aufgabe nennt, öffnet „in der Vorschau öffnen“ sie in der Schülervorschau (ADR 0096). Lösung und typische Fehler stehen dann am Rand. Ebenso öffnet „in der Vorschau“ im Schülerfenster die Aufgabe, an der das Kind gerade sitzt (Nils, 05.12.2026, nach der Messung der Klickwege). Die Lösung steht damit weiter nicht im Schülerfenster selbst, wie im Lehrer-Audit beschlossen (ADR 0067, Q9), ist aber mit zwei Klicks da.
 
 **Verworfen.** Ein eigener Bereich „Berichte“: Nils wollte ihn nicht (Q1). Ein Auswahlfeld für das Kind statt der Liste: Die Liste zeigt die ganze Klasse auf einen Blick und braucht einen Klick weniger. Vorschläge, die das Dashboard selbst ausformuliert: Sie würden Gründe erfinden, die die Daten nicht hergeben.
