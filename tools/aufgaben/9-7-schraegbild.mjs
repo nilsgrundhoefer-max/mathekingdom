@@ -31,7 +31,11 @@ export function schraegbild9() {
       return wahl1(Z(`Ein Zylinder hat r = ${r} cm und h_K = ${h} cm.`, 'Wie lang zeichnest du die beiden senkrechten Linien im Schrägbild?'), `${h} cm`, [[`${n2t(h / 2)} cm`, TV], [`${2 * r} cm`, RD]], hS1F,
         { bild: zylBild(r, h, 'cm', { zeige: 'rh' }), nachweis: [FREI('Höhen bleiben im Schrägbild so lang wie in Wirklichkeit.')] }); },
     () => aw(Z('Aus welchen Teilen besteht die Oberfläche eines Zylinders?'),
-      [opt('Aus zwei Kreisen und einem Mantel.', true), opt('Aus einem Kreis und einem Mantel.', false, EG), opt('Aus zwei Kreisen und vier Rechtecken.', false)], hS1F,
+      [opt('Aus zwei Kreisen und einem Mantel.', true), opt('Aus einem Kreis und einem Mantel.', false, EG), opt('Aus zwei Kreisen und vier Rechtecken.', false)],
+      // Version 0.113 (ADR 0097, Audit 8–10 S017): Der Tipp erklärt die Oberfläche, nicht das Schrägbild.
+      H('F', 'Die Oberfläche ist alles, was man von außen anfassen kann: Boden, Deckel und die Seite dazwischen.',
+        ['Eine Dose: Boden und Deckel sind Kreise, das Etikett rundherum ist der Mantel.', 'Ein Quader: Seine Oberfläche besteht aus sechs Rechtecken.'],
+        'Zähle die Flächen: Was ist unten, was ist oben, was ist rundherum?'),
       { bild: zylBild(2, 3, 'cm', { zeige: '' }), nachweis: [FREI('Boden und Deckel sind Kreise, dazwischen liegt der gebogene Mantel.')] }),
   ]);
   const hS1G = H('G', 'Ellipse: Breite = d, Höhe = d : 2. Die senkrechten Linien sind h_K lang. Das ganze Bild ist h_K + d : 2 hoch (oben und unten je eine halbe Ellipse).',

@@ -247,6 +247,7 @@ function entzerre(m, striche, namen, streckenTexte, kantenMasse, { aussenZuerst 
     for (const weit of [15, 20]) for (const d of [0, 35, -35, 70, -70, 105, -105, 140, -140, 180]) orte.push([n.x + weit * Math.cos(w0 + rad(d)), n.y - weit * Math.sin(w0 + rad(d)) + 5.5]);
     setze(n.el, orte);
   }
+  const zeigerStriche = [];
   for (const st of streckenTexte) {
     const x0 = zahl(st.el, 'x'), y0 = zahl(st.el, 'y') - 5, d = [st.r[0] - st.p[0], st.r[1] - st.p[1]], l = Math.hypot(...d) || 1;
     let nv = [-d[1] / l, d[0] / l];
@@ -265,12 +266,18 @@ function entzerre(m, striche, namen, streckenTexte, kantenMasse, { aussenZuerst 
       const fx = st.p[0] + t * d[0], fy = st.p[1] + t * d[1];
       aussen.push([fx + seite * weit * abst, fy + 5, fx, fy]);
     }
-    const ort = aussen.find((o) => frei(kasten(o[0], o[1], st.el)));
+    // Version 0.113 (ADR 0097, Audit 8–10 S012): Ein Maß mit Zeiger hält mehr Abstand nach oben und unten, und sein Zeiger kreuzt keinen anderen.
+    // Sonst lagen „h_K = ?“ und „h_s = 10 cm“ dicht übereinander, und die Zeiger überkreuzten sich.
+    const weit = (k) => [k[0], k[1] - 8, k[2], k[3] + 8];
+    const kreuzt = (o) => zeigerStriche.some((z) => { const r = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); const p1 = [o[0], o[1] - 5], p2 = [o[2], o[3]], q1 = [z[0], z[1]], q2 = [z[2], z[3]];
+      return r(p1, p2, q1) * r(p1, p2, q2) < 0 && r(q1, q2, p1) * r(q1, q2, p2) < 0; });
+    const ort = aussen.find((o) => frei(weit(kasten(o[0], o[1], st.el))) && !kreuzt(o)) ?? aussen.find((o) => frei(kasten(o[0], o[1], st.el)));
     if (!ort) { setze(st.el, orte); continue; }
     st.el.setAttribute('x', Z(ort[0])); st.el.setAttribute('y', Z(ort[1]));
     belegt.push(kasten(ort[0], ort[1], st.el));
     const rand = ort[0] - Math.sign(ort[0] - ort[2]) * (breit / 2);
     st.zeiger = s('line', { x1: Z(rand), y1: Z(ort[1] - 5), x2: Z(ort[2]), y2: Z(ort[3]), class: 'zeiger' });
+    zeigerStriche.push([rand, ort[1] - 5, ort[2], ort[3]]);
   }
 }
 

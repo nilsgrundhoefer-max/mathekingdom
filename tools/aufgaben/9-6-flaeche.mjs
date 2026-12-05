@@ -209,7 +209,11 @@ export function flaeche9() {
       return aw(Z('Lege den Durchmesser auf der Kreislinie ab.', 'Wie oft passt er in den Umfang?'), [opt('etwas mehr als 3-mal', true), opt('genau 2-mal', false, RD), opt('etwas mehr als 6-mal', false, RD)], hN1F,
         { bild: kreisBild(d / 2, 'cm', { zeige: 'd' }), nachweis: [RG(`3,14 · ${d} = ${n2t(p3(d))}`), FREI('u = π · d, und π ist etwas größer als 3.')] }); },
     () => { const r = wahl([2, 3, 4]), n = Math.round(3.14 * r * r);
-      return aw(Z('Der Kreis liegt auf dem Raster.', 'Zähle ganze und halbe Felder im Kreis.', 'Wie viele Felder bedeckt der Kreis ungefähr?'), [opt(`etwa ${n} Felder`, true), opt(`${4 * r * r} Felder`, false, PV), opt(`etwa ${Math.round(6.28 * r)} Felder`, false, UF)], hN1F,
+      return aw(Z('Der Kreis liegt auf dem Raster.', 'Zähle ganze und halbe Felder im Kreis.', 'Wie viele Felder bedeckt der Kreis ungefähr?'), [opt(`etwa ${n} Felder`, true), opt(`${4 * r * r} Felder`, false, PV), opt(`etwa ${Math.round(6.28 * r)} Felder`, false, UF)],
+        // Version 0.113 (ADR 0097, Audit 8–10 S016): Die Hilfe erklärt das Zählen, nicht u : d.
+        H('F', 'Zähle zuerst die ganzen Felder im Kreis. Zwei angeschnittene Felder zählen zusammen etwa wie ein ganzes.',
+          ['Ein Kreis bedeckt 8 ganze Felder und 8 angeschnittene: 8 + 8 : 2 = 12 Felder.', 'Ein Kreis bedeckt 20 ganze Felder und 12 angeschnittene: 20 + 12 : 2 = 26 Felder.'],
+          'Zähle die ganzen Felder, dann die angeschnittenen. Nimm die angeschnittenen halb und addiere.'),
         { bild: rasterKreis(r, 'cm'), nachweis: [RG(`3,14 · ${r * r} ≈ ${n}`), FREI('Der Kreis bedeckt etwa π · r · r Felder.')] }); },
     () => { const [[u1, d1], [u2, d2]] = mische(PAAR_F.filter(([, d]) => d !== 5)).slice(0, 2);
       return tabelle(Z('Im Bild siehst du den Teller.', 'Teile jeden Umfang durch den Durchmesser.'), ['Gegenstand', 'Umfang', 'Durchmesser', 'Umfang : Durchmesser'], [['Teller', `${u1} cm`, `${d1} cm`, L('a')], ['Dose', `${u2} cm`, `${d2} cm`, L('b')]],

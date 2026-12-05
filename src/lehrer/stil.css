@@ -692,7 +692,7 @@ body { margin: 0; background: #f4f1ea; }
 #mathekingdom-lehrer .punkt.kapitel-fertig { color: #1d5a48; font-weight: 600; }
 #mathekingdom-lehrer .punkt.kapitel-fertig i { background: #2e7d6b; }
 
-/* Version 0.113 (ADR 0097): Auswerten mit fester Leiste, Vorschlägen für die nächste Stunde, Heatmap mit fester Kopfzeile und Namensspalte, Klassenliste links. */
+/* Version 0.116 (ADR 0098): Auswerten mit fester Leiste, Vorschlägen für die nächste Stunde, Heatmap mit fester Kopfzeile und Namensspalte, Klassenliste links. */
 #mathekingdom-lehrer main.bereich-auswerten { padding-top: 0; }
 #mathekingdom-lehrer .auswerten-leiste { position: sticky; top: 96px; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 -16px 12px; padding: 9px 16px; background: var(--papier); border-bottom: 1px solid #e6e1d5; }
 #mathekingdom-lehrer .auswerten-leiste .umschalter { margin: 0; }

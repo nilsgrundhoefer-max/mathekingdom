@@ -361,7 +361,7 @@ function maleSanft() {
   const a = document.activeElement?.matches?.(HAELT_STAND) ? document.activeElement : null;
   const fokus = a && { sel: a.dataset.nachricht ? `input[data-nachricht="${a.dataset.nachricht}"][data-ort="${a.dataset.ort}"]` : `input[data-sa-satz="${a.dataset.saSatz}"]`, von: a.selectionStart, bis: a.selectionEnd };
   const rollY = window.scrollY;
-  // Version 0.113: Auch die Heatmap und die Klassenliste behalten beim Auffrischen ihre Rollposition.
+  // Version 0.116: Auch die Heatmap und die Klassenliste behalten beim Auffrischen ihre Rollposition.
   const rollen = [...document.querySelectorAll('.heatmap-rahmen, .schuelerliste-namen')].map((e, i) => [i, e.scrollTop, e.scrollLeft]);
   male();
   const neu = document.querySelectorAll('.heatmap-rahmen, .schuelerliste-namen');
@@ -697,7 +697,7 @@ function vorschauRahmen() {
 window.addEventListener?.('message', (ev) => {
   const d = ev.data?.mkVorschau;
   if (!d || !z.vor || ev.source !== wurzel?.querySelector('#vorschau-rahmen')?.contentWindow) return;
-  // Version 0.113: Aus Auswerten geöffnet, springt die Vorschau gleich nach dem Laden zur Aufgabe.
+  // Version 0.116: Aus Auswerten geöffnet, springt die Vorschau gleich nach dem Laden zur Aufgabe.
   if (z.vor.start) { const k = z.vor.start; z.vor.start = null; zeigeImRahmen(k); }
   if (d.aufgabe !== z.vor.aufgabe) { z.vor.aufgabe = d.aufgabe; z.vor.melden = false; }
   z.vor.ansicht = d.ansicht;
@@ -1330,7 +1330,7 @@ function kennungMitMelden(kennung) {
 function aktuelleAufgabe(code) {
   const id = z.staende.find((s) => s.code === code)?.stand.aktiv?.aufgabe;
   if (!id) return null;
-  // Version 0.113: Lösung und typische Fehler gibt es nicht hier am Platz, sondern mit einem Klick am Rand der Schülervorschau.
+  // Version 0.116: Lösung und typische Fehler gibt es nicht hier am Platz, sondern mit einem Klick am Rand der Schülervorschau.
   return h('div', { class: 'karte aktuelle-aufgabe', id: 'aktuelle-aufgabe' }, h('span', { class: 'klein' }, 'Gerade bei: '), aufgabentext(id), ' ', kennungMitMelden(id), ' ',
     h('button', { class: 'link', id: 'aufgabe-in-vorschau', title: 'Öffnet die Aufgabe in der Schülervorschau, mit Lösung am Rand', onclick: () => { z.overlay = null; inVorschau(id); } }, 'in der Vorschau'));
 }
@@ -1525,7 +1525,7 @@ const lernziel = (id) => A.lernzieleMitAufgaben(z.pool, z.index).find((l) => l.i
 const kurzname = (l) => `${l.milestone} ${l.id.split('-').pop()}`;
 const angemeldet = () => alleCodes().map((code) => ({ code, stand: z.staende.find((x) => x.code === code)?.stand })).filter((x) => x.stand);
 
-// Version 0.113 (ADR 0097): Auswerten hat oben eine feste Leiste mit drei Sichten (Klasse, Schüler, Aufgaben der Klasse),
+// Version 0.116 (ADR 0098): Auswerten hat oben eine feste Leiste mit drei Sichten (Klasse, Schüler, Aufgaben der Klasse),
 // der Kapitelwahl, dem Ausdrucken und „Ansicht anpassen“. Ein Lernziel öffnet sich aus der Klasse heraus.
 function lernstand() {
   if (alleCodes().length === 0) return h('section', { class: 'karte' }, h('p', {}, 'Lege zuerst unter „Verwalten“ die Namensliste an.'));
@@ -1616,7 +1616,7 @@ function lernstandKlasse(kap) {
   const vorschlag = (titel, kopf, text, knopf) => h('div', { class: 'vorschlag' }, h('small', {}, titel), h('b', {}, kopf), h('p', {}, text), knopf);
   const { hilfe, mehr } = filter.alle;
   return h('div', { class: 'auswerten-klasse' },
-    // Version 0.113: oben in einer Zeile drei Vorschläge für die nächste Stunde und die Kennzahlen.
+    // Version 0.116: oben in einer Zeile drei Vorschläge für die nächste Stunde und die Kennzahlen.
     h('div', { class: 'auswerten-kopf' },
       h('section', { class: 'karte', id: 'naechste-stunde' }, h('h2', {}, 'Für die nächste Stunde'),
         erklaerung('Drei Vorschläge aus den Daten der gezeigten Kapitel.', 'Mit allen wiederholen: das Lernziel, an dem die meisten Kinder gerade wackeln (ab zwei). Fördern und fordern: die Filter „Braucht viel Hilfe“ und „Kann mehr“. An die Tafel: eine Aufgabe, die viele nicht gelöst haben, möglichst mit einer häufigen falschen Antwort.'),
@@ -1789,7 +1789,7 @@ function lernstandFilter(staende, lernziele, ohneFilter = ['Alle', null]) {
   const leiste = h('div', { class: 'filterleiste', id: 'ls-filter' },
     h('div', { class: 'umschalter', role: 'group', 'aria-label': 'Schüler filtern' },
       knopf(null, ohneFilter[0], ohneFilter[1]), Object.entries(filter).map(([id, f]) => knopf(id, f.titel, f.treffer.size))));
-  // Version 0.113: Die Gründe stehen neben der Heatmap, die Knöpfe darüber.
+  // Version 0.116: Die Gründe stehen neben der Heatmap, die Knöpfe darüber.
   const gruende = aktiv && h('div', { class: 'filtergruende' }, erklaerung(aktiv.erklaerung),
     aktiv.treffer.size === 0 ? h('p', { class: 'klein' }, 'Niemand in der Klasse.')
       : h('ul', { class: 'liste' }, [...aktiv.treffer].sort((a, b) => name(a[0]).localeCompare(name(b[0]), 'de')).map(([code, grund]) =>
@@ -1935,7 +1935,7 @@ function lernstandLernziel(id) {
     ausgeblendet('lernziel'));
 }
 
-// Version 0.113 (ADR 0097): links die Klassenliste mit Suche, rechts das Kind. Die Berichte zum Kind stehen oben bei ihm.
+// Version 0.116 (ADR 0098): links die Klassenliste mit Suche, rechts das Kind. Die Berichte zum Kind stehen oben bei ihm.
 function schuelerListe(code) {
   const suche = (z.lsSuche ?? '').toLowerCase();
   const passt = (c) => !suche || name(c).toLowerCase().includes(suche);

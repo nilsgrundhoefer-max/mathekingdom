@@ -4,7 +4,9 @@
 // - die Seite ist nicht breiter als das Fenster,
 // - ein Bild in der linken Spalte ist nicht höher als das Fenster,
 // - kein Zahlenfeld in einem Lückentext ist schmaler als drei Ziffern,
-// - beim Zeichnen der Aufgabe tritt kein Programmfehler auf.
+// - beim Zeichnen der Aufgabe tritt kein Programmfehler auf,
+// - keine Tabelle ragt aus der Karte oder ist in ihrem Rahmen angeschnitten (Version 0.113, ADR 0097, Audit 8–10 S009 bis S013),
+// - in keinem Bild überdeckt eine Beschriftung eine andere um mehr als 2 Pixel (Audit 8–10 S011, S012).
 // Aufruf: node tools/baue.mjs && node tests/browser-alle-aufgaben.mjs [Anfang der Kennung, z. B. 5.7.]
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
@@ -44,6 +46,21 @@ for (const id of kennungen) {
       const probe = document.createElement('span'); probe.textContent = '888'; probe.style.cssText = `font:${st.font};position:absolute;visibility:hidden`; document.body.append(probe);
       const drei = probe.getBoundingClientRect().width; probe.remove();
       if (innen < drei) { funde.push(`Lückenfeld ist mit ${Math.round(innen)} Pixel schmaler als drei Ziffern (${Math.round(drei)} Pixel)`); break; }
+    }
+    const k = karte.getBoundingClientRect();
+    for (const t of karte.querySelectorAll('table')) {
+      const r = t.getBoundingClientRect();
+      if (r.right > k.right + 1 || r.left < k.left - 1) { funde.push(`Tabelle ragt ${Math.round(Math.max(r.right - k.right, k.left - r.left))} Pixel aus der Karte`); break; }
+      let p = t.parentElement;
+      while (p && p !== karte && !(p.scrollWidth > p.clientWidth + 1 && getComputedStyle(p).overflowX !== 'visible')) p = p.parentElement;
+      if (p && p !== karte) { funde.push(`Tabelle ist um ${p.scrollWidth - p.clientWidth} Pixel angeschnitten`); break; }
+    }
+    for (const svg of karte.querySelectorAll('svg')) {
+      const T = [...svg.querySelectorAll('text')].filter((t) => t.textContent.trim() && getComputedStyle(t).visibility !== 'hidden' && getComputedStyle(t).display !== 'none').map((t) => [t.textContent.trim(), t.getBoundingClientRect()]);
+      for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
+        const [a, A] = T[i], [b, B] = T[j], ux = Math.min(A.right, B.right) - Math.max(A.left, B.left), uy = Math.min(A.bottom, B.bottom) - Math.max(A.top, B.top);
+        if (ux > 2 && uy > 2) funde.push(`Beschriftung „${a}“ überdeckt „${b}“`);
+      }
     }
     return funde;
   }, id);

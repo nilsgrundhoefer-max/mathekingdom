@@ -8,7 +8,7 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
-## 0.113 vom 05.12.2026
+## 0.116 vom 05.12.2026
 
 ### Schüler
 
@@ -16,12 +16,28 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 
 ### Lehrkraft
 
-- Auswerten neu geordnet (ADR 0097): Eine feste Leiste oben wechselt zwischen Klasse, Schüler und Aufgaben der Klasse. Dort stehen auch die Kapitelwahl und „Ausdrucken“.
+- Auswerten neu geordnet (ADR 0098): Eine feste Leiste oben wechselt zwischen Klasse, Schüler und Aufgaben der Klasse. Dort stehen auch die Kapitelwahl und „Ausdrucken“.
 - Neu oben: „Für die nächste Stunde“ mit drei Vorschlägen (mit allen wiederholen, fördern und fordern, an die Tafel), daneben vier Kennzahlen.
 - Die Heatmap behält beim Rollen Kopfzeile und Namen. Rechts daneben stehen Auffälligkeiten, häufigste typische Fehler und Aufgaben zum Ansehen.
 - Schüler: links die Klassenliste mit Suche, rechts das Kind mit seinen Berichten.
 - Eine Aufgabe aus Auswerten öffnet sich mit einem Klick in der Schülervorschau. Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt, mit Lösung am Rand.
 - Erklärtexte sind kürzer; mehr steht hinter dem ⓘ.
+
+## 0.113 vom 05.12.2026
+
+### Schüler
+
+- Nach zwei Fehlversuchen steht bei Lückenaufgaben mit Geteiltzeichen wieder die ganze Lösung da, zum Beispiel „9,2 : 4 = 2,3“ statt „4 = 2,3“. Das betraf rund 150 Aufgaben in allen Klassen.
+- Einen Bruch als Exponent tippst du mit der neuen Taste „/“ oder mit „:“: xʸ ( 1 : 9 ) wird zu a¹⁄⁹.
+- In Funktionsbildern liegen Nullstellen, Fußpunkte und Scheitel immer im Gitter, und von jeder Parabel ist genug zu sehen.
+- Breite Tabellen stehen unter Bild und Text über die ganze Breite und sind nicht mehr angeschnitten. Eine Strichliste zum Anlegen hat mehr Platz.
+- Am Einheitskreis, an der Sinuskurve und an der Pyramide überdecken sich keine Beschriftungen mehr.
+- Hilfen passen zur Aufgabe (Felder zählen am Kreis, Oberfläche des Zylinders). Einzelfehler sind behoben: „In einer Kiste“, Komma statt Punkt.
+
+### Lehrkraft
+
+- Fehler und Hindernisse aus dem Audit aus Schülersicht der Klassen 8 bis 10 sind behoben, bis auf die Führung in Kapiteln, die erst ab Gold Pflicht sind (folgt in einer eigenen Version). Entscheidungen in ADR 0097.
+- Neue automatische Prüfungen: Lösungstext aller Lückenaufgaben, Bruch als Exponent, Dezimalpunkt, Nullstellen im Bild (tests/audit-8-10.test.js), Tabellen und Beschriftungen im echten Dashboard (tests/browser-alle-aufgaben.mjs).
 
 ## 0.112 vom 05.12.2026
 

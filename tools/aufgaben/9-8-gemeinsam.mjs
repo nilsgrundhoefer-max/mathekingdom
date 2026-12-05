@@ -132,5 +132,6 @@ export const LUECKE = (luecke, nenner) => ({ luecke, ...(nenner ? { nenner } : {
 // Farben mit Namen im Baum (Anfangsbuchstabe) und Wörtern im Text.
 export const FARBE = { R: ['rot', 'rote', 'Rot'], B: ['blau', 'blaue', 'Blau'], G: ['grün', 'grüne', 'Grün'], W: ['weiß', 'weiße', 'Weiß'] };
 export const kugelText = (anzahl) => Object.entries(anzahl).map(([f, k]) => `${k} ${FARBE[f][1]}`).join(' und ');
-export const GEFAESS = ['Beutel', 'Schale', 'Kiste'];
+// Version 0.113 (ADR 0097, Audit 8–10 S004): mit Artikel, sonst stand „In einem Kiste“ da.
+export const GEFAESS = ['einem Beutel', 'einer Schale', 'einer Kiste'];
 export const BURG = ['In der Schatzkammer der Burg', 'Im Burgkeller', 'Auf dem Burgfest'];

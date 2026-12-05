@@ -3610,16 +3610,16 @@ Baut auf: 8.3.2-Q2 (Ich kann prüfen, ob ein Punkt auf dem Schaubild liegt, und 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleichung ein. Rechne zuerst die Klammer und das Quadrat aus. *Beispiel:* Bei y = x² + 1 und x = 3 ist y = 3² + 1 = 10. *Lösungsschritt:* 0² + 3 = 3
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² + 3. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_ 
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² + 3. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
   | y | **3** | 4 | **7** | 12 |
 
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x². / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_ Lösung: x = **0**, y = **0**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x². / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_ Lösung: x = **0**, y = **0**
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3)_ Lösung: **Parabel y = x² + 1**, zum Beispiel durch (−2|5) (−1|2) (0|1) (1|2) (2|5)
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = x² + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ Lösung: e = **1**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 3, Parabel p₂ y = x² + 2, Parabel p₃ y = x² + 4)_ Lösung: Parabel p₁ → y = x² + 3, Parabel p₂ → y = x² + 2, Parabel p₃ → y = x² + 4
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = x² + ▢ _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ Lösung: e = **1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = x² + 3, Parabel p₂ y = x² + 2, Parabel p₃ y = x² + 4)_ Lösung: Parabel p₁ → y = x² + 3, Parabel p₂ → y = x² + 2, Parabel p₃ → y = x² + 4
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² + 1. / Kreuze ihr Schaubild an.
   - ☐ A _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 2)_
   - ☑ B _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_
@@ -3636,7 +3636,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleich
   | y | **13** | 8 | **5** | **4** | 5 | 8 | 13 |
 
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 2. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) Lösung: x = **0**, y = **−2**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel p₁ y = x² + 2, Parabel p₂ y = x² − 4, Parabel p₃ y = x² + 3)_ Lösung: Parabel p₁ → y = x² + 2, Parabel p₂ → y = x² − 4, Parabel p₃ → y = x² + 3
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel p₁ y = x² + 2, Parabel p₂ y = x² − 4, Parabel p₃ y = x² + 3)_ Lösung: Parabel p₁ → y = x² + 2, Parabel p₂ → y = x² − 4, Parabel p₃ → y = x² + 3
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 3. / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_ Lösung: **Parabel y = x² − 3**, zum Beispiel durch (−2|1) (−1|−2) (0|−3) (1|−2) (2|1)
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Die Normalparabel wird um 4 nach unten verschoben. / Ergänze die Gleichung der neuen Parabel. / y = x² − ▢ Lösung: e = **4**
 - `06` AFB III · _Argumentieren_ · Mia sagt: / „Die Parabel zu y = x² + 4 ist die Normalparabel, um 4 nach unten verschoben.“ / Beurteile die Aussage von Mia.
@@ -3672,7 +3672,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleich
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies bei jeder Parabel den Scheitelpunkt ab. Vergleiche ihn mit den Zahlen in den Gleichungen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel p₁ y = x² − 1, Parabel p₂ y = x² + 2, Parabel p₃ y = x² − 4)_ Lösung: Parabel p₁ → y = x² − 1, Parabel p₂ → y = x² + 2, Parabel p₃ → y = x² − 4
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel p₁ y = x² − 1, Parabel p₂ y = x² + 2, Parabel p₃ y = x² − 4)_ Lösung: Parabel p₁ → y = x² − 1, Parabel p₂ → y = x² + 2, Parabel p₃ → y = x² − 4
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Die Punkte (−2|−1) und (2|−1) liegen auf einer Parabel mit der Gleichung y = x² + c. Gib die Gleichung der Parabel an. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **x² − 5**. Typische Fehler: x² + 5 (koord-vorzeichen), x² − 1 (sach-schritt-vergessen), (x + 5)² (par-d-e-vertauscht).
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel p₁. Die Parabel p₂ entsteht, wenn du p₁ um 3 nach oben verschiebst. Gib die Gleichung von p₂ an. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel p₁ y = x² − 4)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **x² − 1**. Typische Fehler: x² − 7 (koord-vorzeichen), x² + 3 (sach-schritt-vergessen), (x + 3)² − 4 (par-d-e-vertauscht).
 - `04` AFB III · _Argumentieren_ · Noah sagt: „Die Parabel zu y = x² + 4 ist die Normalparabel, um 4 nach unten verschoben.“ Beurteile die Aussage von Noah.
@@ -3701,14 +3701,14 @@ Baut auf: 9.5.1-P1 (Ich kann die Normalparabel und Parabeln mit y = x² + c zeic
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleichung ein. Rechne zuerst die Klammer und das Quadrat aus. *Beispiel:* Bei y = x² + 1 und x = 3 ist y = 3² + 1 = 10. *Lösungsschritt:* 2² + 1 = 5
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Der Punkt P(2|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ Lösung: **5**. Typische Fehler: 4 (sach-schritt-vergessen).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 4. / Der Punkt P(1|6) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(1|6); Parabel y = x² + 4)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Der Punkt P(2|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ Lösung: **5**. Typische Fehler: 4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 4. / Der Punkt P(1|6) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(1|6); Parabel y = x² + 4)_
   - ☐ Ja, P liegt auf der Parabel. / Denn 1² + 4 = 6.
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn 6² + 4 = 40.
   - ☑ Nein, P liegt nicht auf der Parabel. / Denn 1² + 4 = 5.
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 3. / Der Punkt P(5|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_ Lösung: **28**. Typische Fehler: 13 (pyth-verdoppelt), 25 (sach-schritt-vergessen).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 3. / Der Punkt P(5|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_ Lösung: **28**. Typische Fehler: 13 (pyth-verdoppelt), 25 (sach-schritt-vergessen).
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² + 1. / Markiere auf der Parabel den Punkt mit dem x-Wert 1. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ Lösung: **(1|2)**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 4. / Kreuze alle Punkte auf der Parabel an. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 4)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 4. / Kreuze alle Punkte auf der Parabel an. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 4)_
   - ☐ P(0|5)
   - ☐ P(1|6)
   - ☑ P(3|13)
@@ -3732,7 +3732,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleich
   - ☑ P(−1|−1)
   - ☐ P(2|4)
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 1. / Der Punkt P(−4|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. Lösung: **15**. Typische Fehler: −9 (pyth-verdoppelt), −17 (par-minus-quadrat), 16 (sach-schritt-vergessen).
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Gesucht sind die Punkte P(▢|5) auf der Parabel. / Bestimme alle möglichen x-Koordinaten. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −2
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² + 1. / Gesucht sind die Punkte P(▢|5) auf der Parabel. / Bestimme alle möglichen x-Koordinaten. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 1)_ _(Lösungen eintippen: zwei Felder, dazu „Nur eine Lösung“ und „Keine Lösung“)_ Lösung: x₁ = 2; x₂ = −2
 - `06` AFB III · _Argumentieren_ · Tom sagt: / „Der Punkt P(−1|−2) liegt nicht auf der Parabel zu y = x² − 3. / Denn −1² − 3 = −4.“ / Beurteile die Aussage von Tom.
   - ☐ Das stimmt. / P liegt nicht auf der Parabel.
   - ☐ Das stimmt nicht. / P liegt auf der Parabel. / Denn −2 − 3 = −5.
@@ -3796,7 +3796,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst den Scheitelpunkt. Ein 
   - ☐ p₂ ist genauso weit wie die Normalparabel.
   - ☐ p₂ ist weiter als die Normalparabel.
   - ☑ p₂ ist enger als die Normalparabel.
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = 2x² + 1, Parabel p₂ y = x² + 1, Parabel p₃ y = −x² + 3)_ Lösung: Parabel p₁ → y = 2x² + 1, Parabel p₂ → y = x² + 1, Parabel p₃ → y = −x² + 3
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = 2x² + 1, Parabel p₂ y = x² + 1, Parabel p₃ y = −x² + 3)_ Lösung: Parabel p₁ → y = 2x² + 1, Parabel p₂ → y = x² + 1, Parabel p₃ → y = −x² + 3
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = 3x². / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 3x²)_ 
 
   | x | 0 | 1 | 2 | 3 |
@@ -3807,7 +3807,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe zuerst den Scheitelpunkt. Ein 
   - ☐ A _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 0,5x² + 2)_
   - ☐ B _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 2)_
   - ☑ C _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x² + 2)_
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −2x² + 1. / Kreuze die passende Beschreibung an. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2x² + 1)_
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −2x² + 1. / Kreuze die passende Beschreibung an. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|8; Parabel y = −2x² + 1)_
   - ☑ Sie ist nach unten offen und enger als die Normalparabel.
   - ☐ Sie ist nach unten offen und weiter als die Normalparabel.
   - ☐ Sie ist nach oben offen und enger als die Normalparabel.
@@ -3831,7 +3831,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Vorzeichen von a sagt, ob die Par
   |---|---|---|---|---|---|---|---|
   | y | **−19** | −9 | −3 | **−1** | −3 | −9 | **−19** |
 
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢x² − ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −x² − 1)_ Lösung: a = **−1**, e = **1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢x² − ▢ _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|6; Parabel y = −x² − 1)_ Lösung: a = **−1**, e = **1**
 - `06` AFB III · _Argumentieren_ · Ali sagt: / „Die Parabel zu y = −0,5x² ist gestaucht.“ / Beurteile die Aussage von Ali.
   - ☐ Das stimmt nicht. / Sie ist nach oben geöffnet und eine Normalparabel.
   - ☑ Das stimmt. / Die y-Werte sind kleiner als bei der Normalparabel.
@@ -3868,7 +3868,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Vorzeichen von a sagt, ob die Par
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies bei jeder Parabel den Scheitelpunkt ab. Vergleiche ihn mit den Zahlen in den Gleichungen.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Parabel p₁ y = 0,25x² − 3, Parabel p₂ y = −0,5x² + 3, Parabel p₃ y = −0,25x²)_ Lösung: Parabel p₁ → y = 0,25x² − 3, Parabel p₂ → y = −0,5x² + 3, Parabel p₃ → y = −0,25x²
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 10 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 5|4; Parabel p₁ y = 0,25x² − 3, Parabel p₂ y = −0,5x² + 3, Parabel p₃ y = −0,25x²)_ Lösung: Parabel p₁ → y = 0,25x² − 3, Parabel p₂ → y = −0,5x² + 3, Parabel p₃ → y = −0,25x²
 - `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel mit der Gleichung y = ax² + c. Gib ihre Gleichung an. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(2|4); Parabel y = 1,5x² − 2)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **1,5x² − 2**. Typische Fehler: 0,667x² − 2 (par-a-breiter), −1,5x² − 2 (par-minus-quadrat), 4x² − 2 (sach-schritt-vergessen), 1,5x² + 2 (koord-vorzeichen).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Parabel y = ax² soll nach unten geöffnet und gestaucht sein. Kreuze an, für welche Werte von a das gilt.
   - ☐ a < −1
@@ -3900,7 +3900,7 @@ Baut auf: 9.5.2-A1 (Ich kann beschreiben, wie a die Normalparabel streckt, stauc
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleichung ein. Rechne zuerst die Klammer und das Quadrat aus. *Beispiel:* Bei y = x² + 1 und x = 3 ist y = 3² + 1 = 10. *Lösungsschritt:* 2 · 3² + 2 = 20
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2x² + 2. / Der Punkt P(3|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x² + 2)_ Lösung: **20**. Typische Fehler: 18 (sach-schritt-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2x² + 2. / Der Punkt P(3|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 14 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x² + 2)_ Lösung: **20**. Typische Fehler: 18 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 3x². / Der Punkt P(1|2) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(1|2); Parabel y = 3x²)_
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn 3 · 2² = 12.
   - ☑ Nein, P liegt nicht auf der Parabel. / Denn 3 · 1² = 3.
@@ -3912,14 +3912,14 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleich
   | y | 0 | 3 | **12** | **27** |
 
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = 2x² + 1. / Markiere auf der Parabel den Punkt mit dem x-Wert 1. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x² + 1)_ Lösung: **(1|3)**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢x² _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x²)_ Lösung: a = **2**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢x² _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2x²)_ Lösung: a = **2**
 - `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −x² + 9. / Der Punkt P(1|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −x² + 9)_ Lösung: **8**. Typische Fehler: −1 (sach-schritt-vergessen).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den x-Wert für x in die Gleichung ein. Rechne zuerst die Klammer und das Quadrat aus. *Beispiel:* Bei y = x² + 1 und x = 3 ist y = 3² + 1 = 10. *Lösungsschritt:* −(−1)² − 2 = −3
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −x² − 2. / Der Punkt P(−1|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Parabel y = −x² − 2)_ Lösung: **−3**. Typische Fehler: −1 (par-minus-quadrat).
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −x² − 2. / Der Punkt P(−1|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|7; Parabel y = −x² − 2)_ Lösung: **−3**. Typische Fehler: −1 (par-minus-quadrat).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = −2x² + 2. / Der Punkt P(3|−15) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung.
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn 3² + 2 = 11.
   - ☑ Nein, P liegt nicht auf der Parabel. / Denn −2 · 3² + 2 = −16.
@@ -3982,11 +3982,11 @@ Baut auf: 9.5.1-P1 (Ich kann die Normalparabel und Parabeln mit y = x² + c zeic
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = (x − d)² + e liest du den Scheitel S(d|e) ab. Achte auf das Vorzeichen in der Klammer. *Beispiel:* Bei y = (x − 4)² + 1 ist S(4|1). *Lösungsschritt:* Der Scheitel ist S(1|2).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 1)² + 2. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_ Lösung: x = **1**, y = **2**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_ Lösung: x = **2**, y = **0**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 1)² + 2. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_ Lösung: x = **1**, y = **2**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_ Lösung: x = **2**, y = **0**
 - `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 1)². / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3)_ Lösung: **Parabel y = (x − 1)²**, zum Beispiel durch (−1|4) (0|1) (1|0) (2|1) (3|4)
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 2)². / Markiere ihren Scheitelpunkt. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3)_ Lösung: **(2|0)**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 1)², Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 3)² + 2)_ Lösung: Parabel p₁ → y = (x − 1)², Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x − 3)² + 2
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 1)², Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 3)² + 2)_ Lösung: Parabel p₁ → y = (x − 1)², Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x − 3)² + 2
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x − 1)² + 3. / Kreuze ihr Schaubild an.
   - ☐ A _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 1)² + 3)_
   - ☑ B _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 3)_
@@ -3998,7 +3998,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = (x − d)² + e liest du den 
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x − 4)² + 3. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) Lösung: x = **4**, y = **3**
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 2)² + 3. / Markiere ihren Scheitelpunkt. _(Gitterzeichnen, einen Punkt antippen; Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4)_ Lösung: **(2|3)**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 3)², Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 1)² − 2)_ Lösung: Parabel p₁ → y = (x − 3)², Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x − 1)² − 2
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 3)², Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 1)² − 2)_ Lösung: Parabel p₁ → y = (x − 3)², Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x − 1)² − 2
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x − 2)². / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3)_ Lösung: **Parabel y = (x − 2)²**, zum Beispiel durch (0|4) (1|1) (2|0) (3|1) (4|4)
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 1)² + 4. / Gib die Gleichung ihrer Symmetrieachse an. / x = ▢ Lösung: d = **−1**
 - `06` AFB III · _Argumentieren_ · Mara sagt: „Die Parabel zu y = (x + 3)² − 4 hat den Scheitelpunkt S(−3|−4).“ / Beurteile die Aussage von Mara.
@@ -4022,7 +4022,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = (x − d)² + e liest du den 
   - ☑ Um 3 nach rechts und um 4,5 nach oben.
   - ☐ Um 3 nach rechts und um 4,5 nach unten.
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = (x + 2)² − 2. Zeichne die Parabel. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 5|3)_ Lösung: **Parabel y = (x + 2)² − 2**, zum Beispiel durch (−4|2) (−3|−1) (−2|−2) (−1|−1) (0|2)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 5|4; Parabel p₁ y = x² − 3, Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x + 3)² + 2)_ Lösung: Parabel p₁ → y = x² − 3, Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x + 3)² + 2
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 11 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 6|4; Parabel p₁ y = x² − 3, Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x + 3)² + 2)_ Lösung: Parabel p₁ → y = x² − 3, Parabel p₂ → y = (x − 2)² + 1, Parabel p₃ → y = (x + 3)² + 2
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 3)² + 1. Kreuze alle richtigen Aussagen an.
   - ☑ Sie geht durch den Punkt (−2|2).
   - ☐ Ihr Scheitel liegt bei (3|1).
@@ -4062,15 +4062,15 @@ Baut auf: 9.5.3-S1 (Ich kann den Scheitelpunkt aus der Scheitelform ablesen und 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies den Scheitelpunkt S(d|e) ab. Setze d und e in y = (x − d)² + e ein. *Beispiel:* Scheitel (3|1): y = (x − 3)² + 1. *Lösungsschritt:* Der Scheitel ist (2|3).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 3)_ Lösung: d = **2**, e = **3**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(2|0). / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_ Lösung: d = **2**, e = **0**
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 3)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 3)_ Lösung: d = **2**, e = **3**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(2|0). / Ergänze ihre Gleichung. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_ Lösung: d = **2**, e = **0**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 10 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 3)_
   - ☑ y = (x − 3)² + 3
   - ☐ y = (x − 3)² − 3
   - ☐ y = (x + 3)² + 3
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² _(Bild: Koordinatensystem 10 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 4)²)_ Lösung: d = **4**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Normalparabel wird um 3 nach rechts und um 2 nach oben geschoben. / Ergänze die Gleichung der neuen Parabel. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: d = **3**, e = **2**
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 3)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x − ▢)² _(Bild: Koordinatensystem 11 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 4)²)_ Lösung: d = **4**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Normalparabel wird um 3 nach rechts und um 2 nach oben geschoben. / Ergänze die Gleichung der neuen Parabel. / y = (x − ▢)² + ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: d = **3**, e = **2**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 3)_
   - ☐ y = (x + 1)² + 3
   - ☐ y = (x − 3)² + 1
   - ☑ y = (x − 1)² + 3
@@ -4079,13 +4079,13 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Lies den Scheitelpunkt S(d|e) ab. Set
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Scheitel S(d|e) in y = (x − d)² + e ein. Ist d negativ, wird aus dem Minus ein Plus. *Beispiel:* S(4|2): y = (x − 4)² + 2. *Lösungsschritt:* y = (x + 3)² + 4.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(−3|4). / Ergänze ihre Gleichung. / y = (x + ▢)² + ▢ _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 5|3; Parabel y = (x + 3)² + 4)_ Lösung: d = **3**, e = **4**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(−3|4). / Ergänze ihre Gleichung. / y = (x + ▢)² + ▢ _(Bild: Koordinatensystem 10 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 6|3; Parabel y = (x + 3)² + 4)_ Lösung: d = **3**, e = **4**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_
   - ☑ y = (x − 2)²
   - ☐ y = (x + 2)²
   - ☐ y = x² + 2
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Normalparabel wird um 4 nach rechts und um 2 nach oben verschoben. / Ergänze die Gleichung der neuen Parabel. / y = (x − ▢)² + ▢ Lösung: d = **4**, e = **2**
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x + ▢)² + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x + 2)²)_ Lösung: d = **2**, e = **0**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = (x + ▢)² + ▢ _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 5|3; Parabel y = (x + 2)²)_ Lösung: d = **2**, e = **0**
 - `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine nach unten geöffnete Normalparabel hat den Scheitelpunkt S(−1|4). / Ergänze ihre Gleichung. / y = −(x + ▢)² + ▢ _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x + 1)² + 4)_ Lösung: d = **1**, e = **4**
 - `06` AFB III · _Argumentieren_ · Ali sagt: / „Die Normalparabel mit dem Scheitel S(3|−3) hat die Gleichung y = (x + 3)² − 3.“ / Beurteile die Aussage von Ali.
   - ☐ Das stimmt.
@@ -4097,9 +4097,9 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Scheitel S(d|e) in y = (x �
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Scheitel S(d|e) in y = (x − d)² + e ein. Ist d negativ, wird aus dem Minus ein Plus. *Lösungsschritt:* y = (x + 1,5)² + 1,5.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Normalparabel hat den Scheitelpunkt S(−1,5|1,5). Gib ihre Gleichung in der Scheitelform an. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x + 1,5)² + 1,5**. Typische Fehler: (x − 1,5)² + 1,5 (par-scheitel-vorzeichen), (x − 1,5)² − 1,5 (par-d-e-vertauscht), (x + 1,5)² − 1,5 (koord-vorzeichen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Gib ihre Funktionsgleichung an. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)²)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 3)²**. Typische Fehler: (x + 3)² (par-scheitel-vorzeichen), x² + 3 (par-d-e-vertauscht).
+- `02` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Gib ihre Funktionsgleichung an. _(Bild: Koordinatensystem 10 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)²)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 3)²**. Typische Fehler: (x + 3)² (par-scheitel-vorzeichen), x² + 3 (par-d-e-vertauscht).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Die Normalparabel wird um 1,5 nach rechts und um 2 nach unten verschoben. Gib die Gleichung der neuen Parabel in der Scheitelform an. _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 1,5)² − 2**. Typische Fehler: (x + 1,5)² − 2 (par-scheitel-vorzeichen), (x + 2)² + 1,5 (par-d-e-vertauscht), (x − 1,5)² + 2 (koord-vorzeichen).
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 1)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 1)_
   - ☐ y = (x + 1)² + 1
   - ☐ y = (x − 1)² − 1
   - ☑ y = (x − 1)² + 1
@@ -4120,7 +4120,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Scheitel S(d|e) in y = (x �
   - ☐ Das stimmt nicht. Die Gleichung ist y = (x − 0,75)² + 3,5.
   - ☐ Das stimmt.
   - ☑ Das stimmt nicht. Die Gleichung ist y = (x − 3,5)² + 0,75.
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Gib ihre Funktionsgleichung an. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 3)² + 2**. Typische Fehler: (x + 3)² + 2 (par-scheitel-vorzeichen), (x − 2)² + 3 (par-d-e-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. Gib ihre Funktionsgleichung an. _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ _(Term eintippen, Tasten x ²; jeder gleichwertige Term ist richtig)_ Lösung: **(x − 3)² + 2**. Typische Fehler: (x + 3)² + 2 (par-scheitel-vorzeichen), (x − 2)² + 3 (par-d-e-vertauscht).
 - `06` AFB III · _Mit symbolischen Elementen umgehen_ · Kreuze alle richtigen Aussagen an.
   - ☑ Zu zwei Punkten mit demselben y-Wert kennt man die Symmetrieachse der Parabel.
   - ☐ Die Normalparabel mit dem Scheitel S(3|4) geht durch (5|6).
@@ -4137,16 +4137,16 @@ Baut auf: 9.5.3-S1 (Ich kann den Scheitelpunkt aus der Scheitelform ablesen und 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den tiefsten Punkt der Parabel im Bild. Lies seine Koordinaten ab. *Beispiel:* Liegt der tiefste Punkt bei x = 2 und y = 1, ist S(2|1). *Lösungsschritt:* Der Scheitel ist S(3|1).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 10. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 1)_ Lösung: x = **3**, y = **1**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² − 4x + 6. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 2)_ 
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 10. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 1)_ Lösung: x = **3**, y = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² − 4x + 6. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 9 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 2)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
   | y | 6 | 3 | **2** | **3** |
 
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = (x − 3)² + 2. / Multipliziere die Klammer aus und ergänze. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: p = **6**, q = **11**
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 9. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)²)_ Lösung: x = **3**, y = **0**
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 1)² + 1, Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 3)²)_ Lösung: Parabel p₁ → y = x² − 2x + 2, Parabel p₂ → y = x² − 4x + 5, Parabel p₃ → y = x² − 6x + 9
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = (x − 3)² + 2. / Multipliziere die Klammer aus und ergänze. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: p = **6**, q = **11**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 9. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 10 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)²)_ Lösung: x = **3**, y = **0**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 1)² + 1, Parabel p₂ y = (x − 2)² + 1, Parabel p₃ y = (x − 3)²)_ Lösung: Parabel p₁ → y = x² − 2x + 2, Parabel p₂ → y = x² − 4x + 5, Parabel p₃ → y = x² − 6x + 9
 - `06` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 4x + 7. / Kreuze ihr Schaubild an.
   - ☐ A _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 7)_
   - ☐ B _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_
@@ -4157,15 +4157,15 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche den tiefsten Punkt der Parabel 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer auf: (x − d)² = x² − 2dx + d². *Beispiel:* (x − 4)² + 1 = x² − 8x + 16 + 1 = x² − 8x + 17. *Lösungsschritt:* y = (x + 3)² − 4 = x² + 6x + 9 − 4.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 3)² − 4. / Multipliziere die Klammer aus und ergänze. / y = x² + ▢x + ▢ Lösung: p = **6**, q = **5**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 11. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: x = **3**, y = **2**
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 3)², Parabel p₂ y = (x + 1)² − 2, Parabel p₃ y = (x − 2)² + 1)_ Lösung: Parabel p₁ → y = x² − 6x + 9, Parabel p₂ → y = x² + 2x − 1, Parabel p₃ → y = x² − 4x + 5
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 11. / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 10 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 2)_ Lösung: x = **3**, y = **2**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 3)², Parabel p₂ y = (x + 1)² − 2, Parabel p₃ y = (x − 2)² + 1)_ Lösung: Parabel p₁ → y = x² − 6x + 9, Parabel p₂ → y = x² + 2x − 1, Parabel p₃ → y = x² − 4x + 5
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² + 2x + 3. / Ergänze die Wertetabelle. 
 
   | x | −3 | −2 | −1 | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|---|---|---|
   | y | 6 | **3** | 2 | 3 | **6** | 11 | **18** |
 
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x + 2)² + 2)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze die passende Gleichung an. _(Bild: Koordinatensystem 9 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 5|3; Parabel y = (x + 2)² + 2)_
   - ☐ y = x² − 4x + 2
   - ☑ y = x² + 4x + 6
   - ☐ y = x² − 4x + 6
@@ -4216,15 +4216,15 @@ Baut auf: 9.5.3-S2 (Ich kann die Scheitelform aus dem Schaubild oder aus dem Sch
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer auf: (x − d)² = x² − 2dx + d². *Beispiel:* (x − 4)² + 1 = x² − 8x + 16 + 1 = x² − 8x + 17. *Lösungsschritt:* y = (x − 1)² = x² − 2x + 1.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = (x − 1)². / Multipliziere die Klammer aus und ergänze. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)²)_ Lösung: p = **2**, q = **1**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 2x + 4. / Gib den Punkt an, in dem sie die y-Achse trifft. / P(0|▢) _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 3)_ Lösung: q = **4**
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² − 6x + 10. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 1)_ 
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = (x − 1)². / Multipliziere die Klammer aus und ergänze. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)²)_ Lösung: p = **2**, q = **1**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 2x + 4. / Gib den Punkt an, in dem sie die y-Achse trifft. / P(0|▢) _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 3)_ Lösung: q = **4**
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = x² − 6x + 10. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 1)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
   | y | 10 | 5 | **2** | **1** |
 
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 2x + 2. / Der Punkt P(2|2) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(2|2); Parabel y = (x − 1)² + 1)_
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 2x + 2. / Der Punkt P(2|2) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(2|2); Parabel y = (x − 1)² + 1)_
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn (2 − 1)² = 1.
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn (2 + 1)² + 1 = 10.
   - ☑ Ja, P liegt auf der Parabel. / Denn (2 − 1)² + 1 = 2.
@@ -4232,7 +4232,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer auf: (x − d)² = 
   - ☐ A _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_
   - ☑ B _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 1)_
   - ☐ C _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 5)_
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 4x + 7. / Der Punkt P(0|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 3)_ Lösung: **7**. Typische Fehler: −1 (par-minus-quadrat), 4 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 4x + 7. / Der Punkt P(0|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 9 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² + 3)_ Lösung: **7**. Typische Fehler: −1 (par-minus-quadrat), 4 (sach-schritt-vergessen).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -4240,7 +4240,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Löse die Klammer auf: (x − d)² = 
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = (x + 1)² + 4. / Multipliziere die Klammer aus und ergänze. / y = x² + ▢x + ▢ Lösung: p = **2**, q = **5**
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 2x − 3. / Der Punkt P(2|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 1)² − 4)_ Lösung: **−3**. Typische Fehler: 5 (par-scheitel-vorzeichen), −5 (par-minus-quadrat), 1 (sach-schritt-vergessen).
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(1|2). / Ergänze ihre Gleichung in der Form y = x² + px + q. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_ Lösung: p = **2**, q = **3**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Normalparabel hat den Scheitelpunkt S(1|2). / Ergänze ihre Gleichung in der Form y = x² + px + q. / y = x² − ▢x + ▢ _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 1)² + 2)_ Lösung: p = **2**, q = **3**
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = x² − 2x. / Der Punkt P(1|1) soll auf der Parabel liegen. / Prüfe das mit einer Rechnung. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Punkte P(1|1); Parabel y = (x − 1)² − 1)_
   - ☐ Nein, P liegt nicht auf der Parabel. / Denn (1 − 1)² = 0.
   - ☑ Nein, P liegt nicht auf der Parabel. / Denn (1 − 1)² − 1 = −1.
@@ -4293,20 +4293,20 @@ Baut auf: 9.5.2-A1 (Ich kann beschreiben, wie a die Normalparabel streckt, stauc
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = (x − d)² + e liest du den Scheitel S(d|e) ab. Achte auf das Vorzeichen in der Klammer. *Beispiel:* Bei y = (x − 4)² + 1 ist S(4|1). *Lösungsschritt:* Der Scheitel ist S(2|0).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −(x − 2)². / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)²)_ Lösung: x = **2**, y = **0**
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = −(x − 2)². / Gib die Koordinaten des Scheitelpunkts an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = −(x − 2)²)_ Lösung: x = **2**, y = **0**
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = −(x − 3)² + 4. / Kreuze ihr Schaubild an.
   - ☐ A _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 2)_
   - ☑ B _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 4)_
   - ☐ C _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² + 4)_
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = 2(x − 2)² + 1. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x − 2)² + 1)_ 
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Parabel hat die Gleichung y = 2(x − 2)² + 1. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x − 2)² + 1)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
   | y | 9 | **3** | 1 | **3** |
 
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2(x − 2)² + 1. / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3)_ Lösung: **Parabel y = 2(x − 2)² + 1**, zum Beispiel durch (0|9) (1|3) (2|1) (3|3) (4|9)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 2)² + 3, Parabel p₂ y = 2(x − 1)², Parabel p₃ y = −(x − 1)² + 4)_ Lösung: Parabel p₁ → y = (x − 2)² + 3, Parabel p₂ → y = 2(x − 1)², Parabel p₃ → y = −(x − 1)² + 4
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2(x − 2)² + 2. / Der Punkt P(0|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x − 2)² + 2)_ Lösung: **10**. Typische Fehler: −6 (par-minus-quadrat), 8 (sach-schritt-vergessen).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 2)² + 3, Parabel p₂ y = 2(x − 1)², Parabel p₃ y = −(x − 1)² + 4)_ Lösung: Parabel p₁ → y = (x − 2)² + 3, Parabel p₂ → y = 2(x − 1)², Parabel p₃ → y = −(x − 1)² + 4
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2(x − 2)² + 2. / Der Punkt P(0|▢) liegt auf der Parabel. / Berechne seine y-Koordinate. _(Bild: Koordinatensystem 9 × 14 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x − 2)² + 2)_ Lösung: **10**. Typische Fehler: −6 (par-minus-quadrat), 8 (sach-schritt-vergessen).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
@@ -4319,7 +4319,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Aus y = (x − d)² + e liest du den 
   - ☐ Scheitel S(3|2), nach oben geöffnet, gestreckt.
 - `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel ihre Gleichung zu. _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Parabel p₁ y = 0,5(x + 2)² + 1, Parabel p₂ y = −(x − 1)² − 2, Parabel p₃ y = 2(x − 2)² + 3)_ Lösung: Parabel p₁ → y = 0,5(x + 2)² + 1, Parabel p₂ → y = −(x − 1)² − 2, Parabel p₃ → y = 2(x − 2)² + 3
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Eine Parabel hat die Gleichung y = 2(x + 2)². / Zeichne die Parabel. / Tippe den Scheitelpunkt und links und rechts je zwei Punkte an. _(Parabel zeichnen: Scheitel und je zwei Punkte links und rechts antippen; Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 5|3)_ Lösung: **Parabel y = 2(x + 2)²**, zum Beispiel durch (−4|8) (−3|2) (−2|0) (−1|2) (0|8)
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢(x + ▢)² − ▢ _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x + 1)² − 1)_ Lösung: a = **2**, d = **1**, e = **1**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Ergänze ihre Gleichung. / y = ▢(x + ▢)² − ▢ _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = 2(x + 1)² − 1)_ Lösung: a = **2**, d = **1**, e = **1**
 - `06` AFB III · _Argumentieren_ · Jonas sagt: „Die Parabel zu y = −(x − 2)² + 1 hat den Scheitelpunkt S(−2|1).“ / Beurteile die Aussage von Jonas.
   - ☐ Das stimmt nicht. / Der Scheitel ist S(1|2).
   - ☑ Das stimmt nicht. / Der Scheitel ist S(2|1).
@@ -4375,11 +4375,11 @@ Baut auf: 9.5.4-N1 (Ich kann die Normalform in die Scheitelform umwandeln und so
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Eine Nullstelle ist eine Stelle auf der x-Achse. Dort trifft die Parabel die x-Achse. *Beispiel:* Trifft die Parabel die x-Achse bei 1 und bei 5, sind 1 und 5 die Nullstellen. *Lösungsschritt:* Die Parabel trifft die x-Achse bei 7 und 1.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 10 × 14 mit vier Quadranten, Nullpunkt bei Kästchen 4|10; Parabel y = (x − 4)² − 9)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 7; x₂ = 1
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 12 × 14 mit vier Quadranten, Nullpunkt bei Kästchen 4|10; Parabel y = (x − 4)² − 9)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 7; x₂ = 1
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 5. / Markiere ihre Nullstellen auf der x-Achse. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 11 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 3)² − 4)_ Lösung: **(1|0) (5|0)**
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x = 0
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 11 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 5)² − 4)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 7; x₂ = 3
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle gehört zur Parabel im Bild. / Gib die Nullstellen an. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² − 1)_ _(Tabelle: x | 1 | 2 | 3 | 4 | 5 / y | 3 | 0 | −1 | 0 | 3)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 4; x₂ = 2
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x = 0
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 12 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 5)² − 4)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 7; x₂ = 3
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Tabelle gehört zur Parabel im Bild. / Gib die Nullstellen an. _(Bild: Koordinatensystem 10 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² − 1)_ _(Tabelle: x | 1 | 2 | 3 | 4 | 5 / y | 3 | 0 | −1 | 0 | 3)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 4; x₂ = 2
 - `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 6x + 8. / Markiere ihre Nullstellen auf der x-Achse. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 10 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 3)² − 1)_ Lösung: **(2|0) (4|0)**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
@@ -4388,7 +4388,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze y = 0 und löse nach x² auf. Z
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² − 16. / Berechne ihre Nullstellen. _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 4; x₂ = −4
 - `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Lies ihre Nullstellen ab. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² − 1)_ _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: x₁ = 1; x₂ = −1
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Nullstellen von y = (x + 2)² − 4 werden berechnet. / Ergänze die Rechnung. / (x + 2)² − 4 = 0 / (x + 2)² = ▢ / x + 2 = ▢ oder x + 2 = −▢ / x₁ = ▢ und x₂ = ▢ _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x + 2)² − 4)_ Lösung: r = **4**, w = **2**, w2 = **2**, x1 = **0**, x2 = **−4**
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Die Nullstellen von y = (x + 2)² − 4 werden berechnet. / Ergänze die Rechnung. / (x + 2)² − 4 = 0 / (x + 2)² = ▢ / x + 2 = ▢ oder x + 2 = −▢ / x₁ = ▢ und x₂ = ▢ _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 5|5; Parabel y = (x + 2)² − 4)_ Lösung: r = **4**, w = **2**, w2 = **2**, x1 = **0**, x2 = **−4**
 - `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt die Parabel zu y = x² − 4x. / Markiere ihre Nullstellen auf der x-Achse. _(Gitterzeichnen, 2 Punkte antippen; Koordinatensystem 10 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 2)² − 4)_ Lösung: **(0|0) (4|0)**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Parabel hat die Gleichung y = x² + 8. / Berechne ihre Nullstellen. _(Nullstellen eintippen: zwei Felder, dazu „Nur eine Nullstelle“ und „Keine Nullstelle“)_ Lösung: keine Nullstelle
 - `06` AFB III · _Argumentieren_ · Ali sagt: / „Die Parabel zu y = x² − 25 hat nur die Nullstelle 5.“ / Beurteile die Aussage von Ali.
@@ -4438,7 +4438,7 @@ Baut auf: 9.5.5-Z1 (Ich kann die Nullstellen einer Parabel ablesen und berechnen
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft die Parabel die x-Achse trifft. *Beispiel:* Scheitel (1|−2), nach oben geöffnet: zwei Nullstellen. *Lösungsschritt:* Der Scheitel ist S(0|0).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x²)_
   - ☑ Genau eine Nullstelle.
   - ☐ Keine Nullstelle.
   - ☐ Zwei Nullstellen.
@@ -4446,7 +4446,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft die Parabel die x-Ach
   - ☐ A _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)²)_
   - ☐ B _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 2)_
   - ☑ C _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² − 1)_
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 3)_
   - ☐ Genau eine Nullstelle.
   - ☑ Keine Nullstelle.
   - ☐ Zwei Nullstellen.
@@ -4454,8 +4454,8 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zähle, wie oft die Parabel die x-Ach
   - ☐ Keine Nullstelle.
   - ☑ Zwei Nullstellen.
   - ☐ Genau eine Nullstelle.
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel die Anzahl ihrer Nullstellen zu. _(Bild: Koordinatensystem 10 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 4)² − 2, Parabel p₂ y = (x − 1)², Parabel p₃ y = x² + 2)_ Lösung: Parabel p₁ → Zwei Nullstellen, Parabel p₂ → Genau eine Nullstelle, Parabel p₃ → Keine Nullstelle
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² − 1)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel die Anzahl ihrer Nullstellen zu. _(Bild: Koordinatensystem 11 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel p₁ y = (x − 4)² − 2, Parabel p₂ y = (x − 1)², Parabel p₃ y = x² + 2)_ Lösung: Parabel p₁ → Zwei Nullstellen, Parabel p₂ → Genau eine Nullstelle, Parabel p₃ → Keine Nullstelle
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = (x − 2)² − 1)_
   - ☐ Keine Nullstelle.
   - ☑ Zwei Nullstellen.
   - ☐ Genau eine Nullstelle.
@@ -4468,7 +4468,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe, wo der Scheitel liegt und ob 
   - ☐ Keine Nullstelle.
   - ☑ Zwei Nullstellen.
   - ☐ Genau eine Nullstelle.
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 4)_
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt eine Parabel. / Kreuze an, wie viele Nullstellen sie hat. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = x² + 4)_
   - ☐ Zwei Nullstellen.
   - ☐ Genau eine Nullstelle.
   - ☑ Keine Nullstelle.
@@ -4480,7 +4480,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Prüfe, wo der Scheitel liegt und ob 
   - ☐ A _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x − 2)²)_
   - ☑ B _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x + 1)² − 4)_
   - ☐ C _(Bild: Koordinatensystem 8 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|5; Parabel y = (x + 1)² + 3)_
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel die Anzahl ihrer Nullstellen zu. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|4; Parabel p₁ y = (x − 1)² + 2, Parabel p₂ y = (x − 2)², Parabel p₃ y = (x + 2)² − 3)_ Lösung: Parabel p₁ → Keine Nullstelle, Parabel p₂ → Genau eine Nullstelle, Parabel p₃ → Zwei Nullstellen
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Das Bild zeigt drei Parabeln. / Ordne jeder Parabel die Anzahl ihrer Nullstellen zu. _(Bild: Koordinatensystem 10 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 5|4; Parabel p₁ y = (x − 1)² + 2, Parabel p₂ y = (x − 2)², Parabel p₃ y = (x + 2)² − 3)_ Lösung: Parabel p₁ → Keine Nullstelle, Parabel p₂ → Genau eine Nullstelle, Parabel p₃ → Zwei Nullstellen
 - `06` AFB III · _Argumentieren_ · Mara sagt: / „Der Scheitel von y = −(x − 1)² − 3 liegt unter der x-Achse. / Also hat die Parabel zwei Nullstellen.“ / Beurteile die Aussage von Mara.
   - ☐ Das stimmt.
   - ☐ Das stimmt nicht. / Der Scheitel liegt auf der x-Achse. / Sie hat genau eine Nullstelle.
@@ -4688,10 +4688,10 @@ Baut auf: 9.5.2-A2 (Ich kann die Punktprobe bei y = ax² + c anwenden und a aus 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der höchste Punkt ist der Scheitelpunkt. Er liegt genau in der Mitte zwischen den Füßen. *Beispiel:* Füße bei 0 und 6, Höhe 5: höchster Punkt (3|5). *Lösungsschritt:* Der höchste Punkt ist S(3|9).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Gib den höchsten Punkt des Bogens an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: x = **3**, y = **9**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Tunneleingang hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Lies ab, wie breit der Bogen am Boden ist. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 9 (sach-frage-verfehlt).
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 9 m hoch und 6 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −(x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: d = **3**, e = **9**
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn y = −(x − 3)² + 9. / x ist die Weite und y die Höhe in Metern. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ 
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Gib den höchsten Punkt des Bogens an. / S(▢|▢) _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: x = **3**, y = **9**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Tunneleingang hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Lies ab, wie breit der Bogen am Boden ist. _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 9 (sach-frage-verfehlt).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 9 m hoch und 6 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −(x − ▢)² + ▢ _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: d = **3**, e = **9**
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn y = −(x − 3)² + 9. / x ist die Weite und y die Höhe in Metern. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
@@ -4701,25 +4701,25 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Der höchste Punkt ist der Scheitelpu
   - ☑ A _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 1|1; Parabel y = −(x − 3)² + 9)_
   - ☐ B _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 1|1; Parabel y = −(x − 2)² + 4)_
   - ☐ C _(Bild: Koordinatensystem 8 × 11 mit vier Quadranten, Nullpunkt bei Kästchen 1|1; Parabel y = −(x − 6)² + 9)_
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Springbrunnen spritzt Wasser im Bogen. / 1 Kästchen entspricht 1 m. / Gib den höchsten Punkt des Wasserstrahls an. / S(▢|▢) _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_ Lösung: x = **2**, y = **4**
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Springbrunnen spritzt Wasser im Bogen. / 1 Kästchen entspricht 1 m. / Gib den höchsten Punkt des Wasserstrahls an. / S(▢|▢) _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_ Lösung: x = **2**, y = **4**
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Der höchste Punkt liegt in der Mitte über dem Boden. Seine Koordinaten setzt du für d und e ein. *Beispiel:* 8 m hoch, 6 m breit: Der höchste Punkt ist (3|8). *Lösungsschritt:* Der höchste Punkt ist S(4|8).
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 8 m hoch und 8 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −0,5(x − ▢)² + ▢ _(Bild: Koordinatensystem 10 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 4)² + 8)_ Lösung: d = **4**, e = **8**
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Brückenbogen hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Lies ab, wie breit der Bogen am Boden ist. _(Bild: Koordinatensystem 9 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 3)² + 4,5)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 4,5 (sach-frage-verfehlt).
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 8 m hoch und 8 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −0,5(x − ▢)² + ▢ _(Bild: Koordinatensystem 13 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 4)² + 8)_ Lösung: d = **4**, e = **8**
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Brückenbogen hat die Form einer Parabel. / 1 Kästchen entspricht 1 m. / Lies ab, wie breit der Bogen am Boden ist. _(Bild: Koordinatensystem 11 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 3)² + 4,5)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 4,5 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Brückenbogen ist 9 m hoch und 6 m breit. / Der linke Fuß liegt im Nullpunkt. / Kreuze die passende Gleichung an.
   - ☐ y = −(x − 9)² + 3
   - ☐ y = −(x − 6)² + 9
   - ☑ y = −(x − 3)² + 9
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn y = −(x − 2)² + 5. / x ist die Weite und y die Höhe in Metern. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 8 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 5)_ 
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn y = −(x − 2)² + 5. / x ist die Weite und y die Höhe in Metern. / Ergänze die Wertetabelle. _(Bild: Koordinatensystem 10 × 9 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 5)_ 
 
   | x | 0 | 1 | 2 | 3 |
   |---|---|---|---|---|
   | y | 1 | **4** | 5 | **4** |
 
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 8 m hoch und 4 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −2(x − ▢)² + ▢ _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_ Lösung: d = **2**, e = **8**
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Form einer Parabel. / Er ist 8 m hoch und 4 m breit. / Der linke Fuß liegt im Nullpunkt. / Ergänze die Gleichung des Bogens. / y = −2(x − ▢)² + ▢ _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_ Lösung: d = **2**, e = **8**
 - `06` AFB III · _Argumentieren_ · Jonas sagt: / „Der Bogen ist 4 m hoch und 4 m breit. / Also ist der höchste Punkt S(4|4).“ / Beurteile die Aussage von Jonas.
   - ☐ Das stimmt nicht. / Der höchste Punkt ist S(4|2).
   - ☐ Das stimmt.
@@ -4767,24 +4767,24 @@ Baut auf: 9.5.7-D1 (Ich kann zu einer Sachsituation eine Parabelgleichung aufste
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Abstand für x in die Gleichung ein. *Beispiel:* Bei y = −(x − 2)² + 4 und x = 1: −(1 − 2)² + 4 = 3. *Lösungsschritt:* −(5 − 3)² + 9 = 5.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 3)² + 9. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 5 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **5 m**. Typische Fehler: 13 (par-minus-quadrat), 9 (sach-frage-verfehlt), −4 (sach-schritt-vergessen).
-- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Katapult schleudert einen Stein. / Die Bahn hat die Gleichung y = −(x − 3)² + 6. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. _(Bild: Koordinatensystem 9 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 6)_ Lösung: **6 m**. Typische Fehler: 3 (par-d-e-vertauscht).
-- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn im Bild. / 1 Kästchen entspricht 1 m. / Lies ab, wie weit der Ball fliegt. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 9 (sach-frage-verfehlt).
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 2)² + 4. / Ein Wagen ist 2 m breit und 4 m hoch. / Er soll genau in der Mitte durch das Tor fahren. / Kreuze die richtige Antwort an. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 3)² + 9. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 5 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **5 m**. Typische Fehler: 13 (par-minus-quadrat), 9 (sach-frage-verfehlt), −4 (sach-schritt-vergessen).
+- `02` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Katapult schleudert einen Stein. / Die Bahn hat die Gleichung y = −(x − 3)² + 6. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. _(Bild: Koordinatensystem 11 × 10 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 6)_ Lösung: **6 m**. Typische Fehler: 3 (par-d-e-vertauscht).
+- `03` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt auf der Bahn im Bild. / 1 Kästchen entspricht 1 m. / Lies ab, wie weit der Ball fliegt. _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **6 m**. Typische Fehler: 3 (sach-frage-verfehlt), 9 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 2)² + 4. / Ein Wagen ist 2 m breit und 4 m hoch. / Er soll genau in der Mitte durch das Tor fahren. / Kreuze die richtige Antwort an. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_
   - ☑ Der Wagen passt nicht. / Am Rand des Wagens ist der Bogen 3 m hoch.
   - ☐ Der Wagen passt. / Am Rand des Wagens ist der Bogen 5 m hoch.
   - ☐ Der Wagen passt. / In der Mitte ist der Bogen 4 m hoch.
-- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 2)² + 4. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 3 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 8 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_ Lösung: **3 m**. Typische Fehler: 5 (par-minus-quadrat), 4 (sach-frage-verfehlt), −1 (sach-schritt-vergessen).
-- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kind schleudert einen Ball. / Die Bahn hat die Gleichung y = −(x − 3)² + 9. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. _(Bild: Koordinatensystem 9 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **9 m**. Typische Fehler: 3 (par-d-e-vertauscht).
+- `05` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −(x − 2)² + 4. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 3 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 9 × 8 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 2)² + 4)_ Lösung: **3 m**. Typische Fehler: 5 (par-minus-quadrat), 4 (sach-frage-verfehlt), −1 (sach-schritt-vergessen).
+- `06` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Kind schleudert einen Ball. / Die Bahn hat die Gleichung y = −(x − 3)² + 9. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. _(Bild: Koordinatensystem 11 × 13 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −(x − 3)² + 9)_ Lösung: **9 m**. Typische Fehler: 3 (par-d-e-vertauscht).
 
 ### G · Grundlegendes Niveau (Hauptschulabschluss)
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Setze den Abstand für x in die Gleichung ein. *Beispiel:* Bei y = −(x − 2)² + 4 und x = 1: −(1 − 2)² + 4 = 3. *Lösungsschritt:* −2 · (1 − 2)² + 8 = 6.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −2(x − 2)² + 8. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 1 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_ Lösung: **6 m**. Typische Fehler: 10 (par-minus-quadrat), 8 (sach-frage-verfehlt), −2 (sach-schritt-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −2(x − 2)² + 8. / x ist der Abstand vom linken Fuß, y die Höhe in Metern. / Berechne, wie hoch der Bogen 1 m vom linken Fuß entfernt ist. _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_ Lösung: **6 m**. Typische Fehler: 10 (par-minus-quadrat), 8 (sach-frage-verfehlt), −2 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Kind schleudert einen Ball. / Die Bahn hat die Gleichung y = −2(x − 3)² + 6. / x ist die Weite, y die Höhe in Metern. / Bestimme die größte Höhe. Lösung: **6 m**. Typische Fehler: 3 (par-d-e-vertauscht).
-- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt vom Boden auf der Bahn y = −0,5(x − 2)² + 2. / x ist die Weite, y die Höhe in Metern. / Berechne, wie weit der Ball fliegt. _(Bild: Koordinatensystem 8 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 2)² + 2)_ Lösung: **4 m**. Typische Fehler: 2 (sach-frage-verfehlt).
-- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −2(x − 2)² + 8. / Ein Wagen ist 2 m breit und 7 m hoch. / Er soll genau in der Mitte durch das Tor fahren. / Kreuze die richtige Antwort an. _(Bild: Koordinatensystem 8 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_
+- `03` AFB II · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Ball fliegt vom Boden auf der Bahn y = −0,5(x − 2)² + 2. / x ist die Weite, y die Höhe in Metern. / Berechne, wie weit der Ball fliegt. _(Bild: Koordinatensystem 9 × 7 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −0,5(x − 2)² + 2)_ Lösung: **4 m**. Typische Fehler: 2 (sach-frage-verfehlt).
+- `04` AFB I · _Mit symbolischen Elementen umgehen (+ Kommunizieren)_ · Ein Torbogen hat die Gleichung y = −2(x − 2)² + 8. / Ein Wagen ist 2 m breit und 7 m hoch. / Er soll genau in der Mitte durch das Tor fahren. / Kreuze die richtige Antwort an. _(Bild: Koordinatensystem 9 × 12 mit vier Quadranten, Nullpunkt bei Kästchen 4|3; Parabel y = −2(x − 2)² + 8)_
   - ☐ Der Wagen passt. / Am Rand des Wagens ist der Bogen 10 m hoch.
   - ☑ Der Wagen passt nicht. / Am Rand des Wagens ist der Bogen 6 m hoch.
   - ☐ Der Wagen passt. / In der Mitte ist der Bogen 8 m hoch.
@@ -5959,7 +5959,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Das Volumen ist Grundfläche mal Kör
 Hilfekärtchen der ersten Aufgabe: *Tipp:* V = π · r² · h_K. Ist der Durchmesser gegeben, halbierst du ihn zuerst. *Beispiel:* d = 6 cm, h_K = 10 cm: r = 3 cm, G = 28,26 cm², V = 282,6 cm³. *Lösungsschritt:* Suche den Radius, rechne die Grundfläche und nimm sie mit der Körperhöhe mal.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Im Bild steht der Durchmesser. / Berechne das Volumen. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße d = 4 cm, h_K = 10 cm)_ Lösung: **125,6 cm³**. Typische Fehler: 502,4 (radius-durchmesser).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 6 cm und h_K = 2.5 cm. / Berechne das Volumen. / Rechne mit π ≈ 3,14. / G = ▢ cm² / V = ▢ cm³ _(Bild: Zylinder, Maße r = 6 cm, h_K = 2,5 cm)_ Lösung: G = **113,04**, V = **282,6**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 6 cm und h_K = 2,5 cm. / Berechne das Volumen. / Rechne mit π ≈ 3,14. / G = ▢ cm² / V = ▢ cm³ _(Bild: Zylinder, Maße r = 6 cm, h_K = 2,5 cm)_ Lösung: G = **113,04**, V = **282,6**
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ordne jedem Zylinder sein Volumen zu. / Rechne mit π ≈ 3,14. Lösung: r = 2 cm, h_K = 5 cm → V = 62,8 cm³, r = 1 cm, h_K = 10 cm → V = 31,4 cm³, d = 2 cm, h_K = 5 cm → V = 15,7 cm³, r = 10 cm, h_K = 1 cm → V = 314 cm³
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Zylinder hat r = 5 cm und h_K = 4 cm. / Berechne das Volumen. / Rechne mit π ≈ 3,14. _(Bild: Zylinder, Maße r = 5 cm, h_K = 4 cm)_ Lösung: **314 cm³**. Typische Fehler: 125,6 (zyl-r-nicht-quadriert), 1256 (radius-durchmesser).
 - `05` AFB II · _Argumentieren_ · Ein Zylinder hat r = 3 cm und h_K = 10 cm. / Ali rechnet: V = 2 · 3,14 · 3 cm · 10 cm = 188,4 cm³ / Beurteile die Rechnung.
@@ -6742,10 +6742,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Die Wahrscheinlichkeit 
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 3 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(RR). / Kürze vollständig. _(Bild: Baumdiagramm: R 2⁄5 → [R 2⁄5, B 3⁄5], B 3⁄5 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 4⁄5 (pfad-addiert), 2⁄5 (sach-schritt-vergessen).
 - `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 7 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Zwei Äste im Baum sind leer. / Ergänze sie. / (a) = ▢⁄8 / (b) = ▢⁄8 _(Bild: Baumdiagramm: R 1⁄8 → [R (a), B 7⁄8], B 7⁄8 → [R 1⁄8, B (b)], Ergebnisse am Ende)_ Lösung: a = **1**, b = **7**
-- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 1 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(BR): erst Blau, dann Rot. / Kürze vollständig. _(Bild: Beutel mit 5 Kugeln: rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 1 (pfad-addiert), 4⁄5 (sach-frage-verfehlt), 8⁄25 (sach-frage-verfehlt).
+- `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 1 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme P(BR): erst Blau, dann Rot. / Kürze vollständig. _(Bild: Beutel mit 5 Kugeln: rot, blau, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄25**. Typische Fehler: 1 (pfad-addiert), 4⁄5 (sach-frage-verfehlt), 8⁄25 (sach-frage-verfehlt).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Rechne mit der Produktregel. / P(BB) = ▢⁄5 · ▢⁄5 = ▢⁄25 _(Bild: Baumdiagramm: R 1⁄5 → [R 1⁄5, B 4⁄5], B 4⁄5 → [R 1⁄5, B 4⁄5], Ergebnisse am Ende)_ Lösung: a = **4**, b = **4**, c = **16**
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder. / 1 Feld ist rot, 3 Felder sind blau. / Es wird zweimal gedreht. / Bestimme P(BB). _(Bild: Glücksrad mit 4 gleich großen Feldern: rot, blau, blau, blau)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **9⁄16**. Typische Fehler: 3⁄2 (pfad-addiert), 3⁄4 (sach-schritt-vergessen), 1⁄4 (sach-frage-verfehlt).
-- `06` AFB III · _Argumentieren_ · In einem Kiste liegen 6 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Jonas rechnet: P(BB) = 2⁄8 + 2⁄8 = 4⁄8 / Beurteile die Rechnung.
+- `06` AFB III · _Argumentieren_ · In einer Kiste liegen 6 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Jonas rechnet: P(BB) = 2⁄8 + 2⁄8 = 4⁄8 / Beurteile die Rechnung.
   - ☐ Stimmt.
   - ☐ Stimmt nicht. / Richtig ist 1⁄4.
   - ☑ Stimmt nicht. / Richtig ist 1⁄16.
@@ -6754,12 +6754,12 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Die Wahrscheinlichkeit 
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Produktregel: Multipliziere entlang des Pfades. Ohne Zurücklegen ändern sich auf der zweiten Stufe die Anzahlen. *Lösungsschritt:* Zeichne den Baum. Schreibe an jeden Ast, wie viele Kugeln noch da sind.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 7 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Baumdiagramm: R 7⁄9 → [R 3⁄4, B 1⁄4], B 2⁄9 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄36**. Typische Fehler: 4⁄81 (ohne-zuruecklegen-gleich), 1⁄3 (pfad-addiert), 2⁄9 (sach-schritt-vergessen).
-- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die leeren Äste. / (a) = ▢⁄7 / (b) = ▢⁄7 _(Bild: Baumdiagramm: R 3⁄8 → [R (a), B 5⁄7], B 5⁄8 → [R 3⁄7, B (b)], Ergebnisse am Ende)_ Lösung: a = **2**, b = **4**
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 7 rote und 2 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme P(BB). / Kürze vollständig. _(Bild: Baumdiagramm: R 7⁄9 → [R 3⁄4, B 1⁄4], B 2⁄9 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄36**. Typische Fehler: 4⁄81 (ohne-zuruecklegen-gleich), 1⁄3 (pfad-addiert), 2⁄9 (sach-schritt-vergessen).
+- `02` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Ergänze die leeren Äste. / (a) = ▢⁄7 / (b) = ▢⁄7 _(Bild: Baumdiagramm: R 3⁄8 → [R (a), B 5⁄7], B 5⁄8 → [R 3⁄7, B (b)], Ergebnisse am Ende)_ Lösung: a = **2**, b = **4**
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Sara trifft beim Elfmeter mit der Wahrscheinlichkeit 0,8. / Sara schießt zweimal. / Wie groß ist die Wahrscheinlichkeit, dass Sara beide Male trifft? / Gib das Ergebnis als Dezimalzahl an. _(Bild: Baumdiagramm: T 0,8 → [T 0,8, D 0,2], D 0,2 → [T 0,8, D 0,2], Ergebnisse am Ende)_ Lösung: **0,64**. Typische Fehler: 1,6 (pfad-addiert), 0,8 (sach-schritt-vergessen), 0,04 (sach-frage-verfehlt).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad zeigt Rot mit der Wahrscheinlichkeit 3⁄4. / Es wird dreimal gedreht. / Bestimme P(RRR). / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄4 → [R 3⁄4 → [R 3⁄4, N 1⁄4], N 1⁄4 → [R 3⁄4, N 1⁄4]], N 1⁄4 → [R 3⁄4 → [R 3⁄4, N 1⁄4], N 1⁄4 → [R 3⁄4, N 1⁄4]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **27⁄64**. Typische Fehler: 9⁄16 (sach-schritt-vergessen), 9⁄4 (pfad-addiert), 3⁄4 (sach-schritt-vergessen).
 - `05` AFB II · _Mit symbolischen Elementen umgehen_ · An einer Ampel ist es mit 40 % Wahrscheinlichkeit grün. / Auf dem Schulweg kommen zwei solche Ampeln. / Wie groß ist die Wahrscheinlichkeit, dass beide grün sind? / Gib das Ergebnis in Prozent an. Lösung: **16 %**. Typische Fehler: 80 (pfad-addiert), 40 (sach-schritt-vergessen), 0,16 (prozent-dezimal-stelle).
-- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm mit allen Ästen. / In einem Schale liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Kontrollwert: P(RR) = ▢⁄56 Lösung: a = **6**
+- `06` AFB III · _Mit symbolischen Elementen umgehen_ · **[Heftaufgabe]** Im Heft: Zeichne das Baumdiagramm mit allen Ästen. / In einer Schale liegen 3 rote und 5 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Kontrollwert: P(RR) = ▢⁄56 Lösung: a = **6**
 
 ### E · Erweitertes Niveau (Zugabe Richtung Gymnasium)
 
@@ -6768,7 +6768,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Gehe im Baum rückwärts: Die Wahrsch
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad wird zweimal gedreht. / Die Wahrscheinlichkeit für zweimal Rot ist 16⁄25. / Bestimme die Wahrscheinlichkeit für Rot bei einem Dreh. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **4⁄5**. Typische Fehler: 8⁄25 (sach-frage-verfehlt), 16⁄25 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Ein Würfel wird zweimal geworfen. / Der verkürzte Baum unterscheidet nur „6“ und „keine 6“. / Bestimme die Wahrscheinlichkeit, dass erst beim zweiten Wurf eine 6 fällt. _(Bild: Baumdiagramm: 6 1⁄6 → [6 1⁄6, keine 6 5⁄6], keine 6 5⁄6 → [6 1⁄6, keine 6 5⁄6], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **5⁄36**. Typische Fehler: 1⁄36 (sach-frage-verfehlt), 1⁄6 (sach-schritt-vergessen), 1 (pfad-addiert).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Lostrommel liegen 10 Lose, davon 3 Gewinne. / Drei Lose werden ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für drei Gewinne. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **1⁄120**. Typische Fehler: 27⁄1000 (ohne-zuruecklegen-gleich), 3⁄5 (pfad-addiert).
-- `04` AFB III · _Argumentieren_ · In einem Kiste liegen 4 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Lina rechnet: P(RR) = 4⁄5 · 4⁄5 = 16⁄25 / Beurteile die Rechnung.
+- `04` AFB III · _Argumentieren_ · In einer Kiste liegen 4 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Lina rechnet: P(RR) = 4⁄5 · 4⁄5 = 16⁄25 / Beurteile die Rechnung.
   - ☐ Stimmt.
   - ☑ Stimmt nicht. Richtig ist 3⁄5.
   - ☐ Stimmt nicht. Richtig ist 7⁄5.
@@ -6800,10 +6800,10 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Zu einem Ereignis gehören oft mehrer
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Summenregel: Gehören mehrere Pfade zu einem Ereignis, addiere ihre Wahrscheinlichkeiten. *Beispiel:* P(RB) = 6⁄25 und P(BR) = 6⁄25. Verschiedene Farben: 6⁄25 + 6⁄25 = 12⁄25. *Lösungsschritt:* Rechne jeden Pfad mit der Produktregel aus. Addiere dann.
 
 - `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 1 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄7 → [R 1⁄7, B 6⁄7], B 6⁄7 → [R 1⁄7, B 6⁄7], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **37⁄49**. Typische Fehler: 1⁄49 (sach-schritt-vergessen), 36⁄2401 (pfade-multipliziert), 1⁄7 (pfad-addiert).
-- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Schale liegen 7 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Rechne die Wahrscheinlichkeit für verschiedene Farben. / P(RB) + P(BR) = ▢⁄64 + ▢⁄64 = ▢⁄64 _(Bild: Baumdiagramm: R 7⁄8 → [R 7⁄8, B 1⁄8], B 1⁄8 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ Lösung: a = **7**, b = **7**, c = **14**
+- `02` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Schale liegen 7 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Rechne die Wahrscheinlichkeit für verschiedene Farben. / P(RB) + P(BR) = ▢⁄64 + ▢⁄64 = ▢⁄64 _(Bild: Baumdiagramm: R 7⁄8 → [R 7⁄8, B 1⁄8], B 1⁄8 → [R 7⁄8, B 1⁄8], Ergebnisse am Ende)_ Lösung: a = **7**, b = **7**, c = **14**
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Beutel liegen 2 rote und 6 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zwei verschiedene Farben. / Kürze vollständig. _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄16 (sach-schritt-vergessen), 9⁄256 (pfade-multipliziert), 1 (pfad-addiert).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · Ein Glücksrad hat 4 gleich große Felder: 3 rote und 1 blaues. / Es wird zweimal gedreht. / Bestimme die Wahrscheinlichkeit für genau einmal Blau. / Kürze vollständig. _(Bild: Baumdiagramm: R 3⁄4 → [R 3⁄4, B 1⁄4], B 1⁄4 → [R 3⁄4, B 1⁄4], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 3⁄16 (sach-schritt-vergessen), 9⁄256 (pfade-multipliziert), 1⁄2 (sach-frage-verfehlt).
-- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einem Schale liegen 5 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Welche Rechnung gehört zu „zwei verschiedene Farben“? _(Bild: Baumdiagramm: R 5⁄6 → [R 5⁄6, B 1⁄6], B 1⁄6 → [R 5⁄6, B 1⁄6], Ergebnisse am Ende)_
+- `05` AFB II · _Mit symbolischen Elementen umgehen_ · In einer Schale liegen 5 rote und 1 blaue Kugeln. / Zwei Kugeln werden nacheinander mit Zurücklegen gezogen. / Welche Rechnung gehört zu „zwei verschiedene Farben“? _(Bild: Baumdiagramm: R 5⁄6 → [R 5⁄6, B 1⁄6], B 1⁄6 → [R 5⁄6, B 1⁄6], Ergebnisse am Ende)_
   - ☑ 5⁄6 · 1⁄6 + 1⁄6 · 5⁄6
   - ☐ 5⁄6 + 1⁄6
   - ☐ 5⁄6 · 1⁄6
@@ -6816,7 +6816,7 @@ Hilfekärtchen der ersten Aufgabe: *Tipp:* Summenregel: Gehören mehrere Pfade z
 
 Hilfekärtchen der ersten Aufgabe: *Tipp:* Suche alle Pfade des Ereignisses. Rechne jeden Pfad mit der Produktregel und addiere sie mit der Summenregel. *Lösungsschritt:* Schreibe die Pfade untereinander, daneben ihre Wahrscheinlichkeit.
 
-- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einem Kiste liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄5, B 4⁄5], B 2⁄3 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 5⁄9 (ohne-zuruecklegen-gleich), 1⁄15 (sach-schritt-vergessen).
+- `01` AFB I · _Mit symbolischen Elementen umgehen_ · In einer Kiste liegen 2 rote und 4 blaue Kugeln. / Zwei Kugeln werden nacheinander ohne Zurücklegen gezogen. / Bestimme die Wahrscheinlichkeit für zweimal die gleiche Farbe. / Kürze vollständig. _(Bild: Baumdiagramm: R 1⁄3 → [R 1⁄5, B 4⁄5], B 2⁄3 → [R 2⁄5, B 3⁄5], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **7⁄15**. Typische Fehler: 5⁄9 (ohne-zuruecklegen-gleich), 1⁄15 (sach-schritt-vergessen).
 - `02` AFB II · _Mit symbolischen Elementen umgehen_ · Eine Münze wird dreimal geworfen. / Bestimme die Wahrscheinlichkeit für genau zweimal Zahl. _(Bild: Baumdiagramm: K 1⁄2 → [K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2]], Z 1⁄2 → [K 1⁄2 → [K 1⁄2, Z 1⁄2], Z 1⁄2 → [K 1⁄2, Z 1⁄2]], Ergebnisse am Ende)_ _(Brucheingabe; nur vollständig gekürzt richtig, sonst Hinweis „fast richtig“)_ Lösung: **3⁄8**. Typische Fehler: 1⁄8 (sach-schritt-vergessen), 1⁄4 (sach-frage-verfehlt), 1⁄2 (sach-frage-verfehlt).
 - `03` AFB II · _Mit symbolischen Elementen umgehen_ · Ali trifft beim Freiwurf mit der Wahrscheinlichkeit 0,6. / Ali wirft zweimal. / Wie groß ist die Wahrscheinlichkeit für genau einen Treffer? / Gib das Ergebnis als Dezimalzahl an. _(Bild: Baumdiagramm: T 0,6 → [T 0,6, D 0,4], D 0,4 → [T 0,6, D 0,4], Ergebnisse am Ende)_ Lösung: **0,48**. Typische Fehler: 0,24 (sach-schritt-vergessen), 0,058 (pfade-multipliziert), 1 (pfad-addiert).
 - `04` AFB I · _Mit symbolischen Elementen umgehen_ · An einer Ampel ist es mit 70 % Wahrscheinlichkeit grün. / Auf dem Weg kommen zwei solche Ampeln. / Wie groß ist die Wahrscheinlichkeit, dass genau eine grün ist? / Gib das Ergebnis in Prozent an. Lösung: **42 %**. Typische Fehler: 21 (sach-schritt-vergessen), 0,42 (prozent-dezimal-stelle), 100 (pfad-addiert).

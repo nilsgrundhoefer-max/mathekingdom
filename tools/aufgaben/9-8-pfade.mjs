@@ -16,7 +16,7 @@ const RAD3 = [['R', drittel], ['B', drittel], ['G', drittel]];
 const beutel = (min = 5, max = 8) => { for (;;) { const n = zz(min, max), r = zz(1, n - 1); if (2 * r !== n) return { R: r, B: n - r }; } };
 const geraetVon = (a) => { const n = a.R + a.B; return [['R', [a.R, n]], ['B', [a.B, n]]].map(([x, p]) => [x, q(...p)]); };
 const ungekuerzt = (a) => { const n = a.R + a.B; return [['R', `${a.R}⁄${n}`], ['B', `${a.B}⁄${n}`]]; };
-const satzBeutel = (a, mit = true) => [`In einem ${wahl(GEFAESS)} liegen ${kugelText(a)} Kugeln.`, `Zwei Kugeln werden nacheinander ${mit ? 'mit' : 'ohne'} Zurücklegen gezogen.`];
+const satzBeutel = (a, mit = true) => [`In ${wahl(GEFAESS)} liegen ${kugelText(a)} Kugeln.`, `Zwei Kugeln werden nacheinander ${mit ? 'mit' : 'ohne'} Zurücklegen gezogen.`];
 const NAME = { R: 'Rot', B: 'Blau', G: 'Grün' };
 
 export function pfade9() {

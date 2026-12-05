@@ -964,7 +964,7 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('#kompetenz-klasse, #selbsteinschaetzung, #vorwissen, #heft-sicherheit, #hoftitel-lehrer, #meilensteine-sperren').count(), 0);
   assert.equal(await seite.inputValue('#ls-kapitel'), 'daten');
   assert.match(await seite.innerText('#ausgeblendet'), /^4 Auswertungen ausgeblendet/);
-  assert.ok(await seite.locator('#wer-steht-wo #ls-filter').count()); // seit 0.113 über der Heatmap, die Gründe daneben in #foerderung
+  assert.ok(await seite.locator('#wer-steht-wo #ls-filter').count()); // seit 0.116 über der Heatmap, die Gründe daneben in #foerderung
   assert.equal(await seite.locator('#naechste-stunde .vorschlag').count(), 3);
   assert.ok(await seite.locator('#wiederholen .stapel li').count() > 0);
   await foto(seite, 'lehrer-lernstand-schlank');
@@ -1031,7 +1031,7 @@ async function weiter(seite, wahl = '#weiter') {
   await seite.locator('[data-schueler-zeile]').first().click();
   await seite.waitForSelector('.weg');
   assert.equal(await seite.locator('.schuelerseite .kennzahl').count(), 3);
-  // Seit 0.113 (ADR 0097): links die Klassenliste mit Suche, oben beim Kind die Berichte.
+  // Seit 0.116 (ADR 0098): links die Klassenliste mit Suche, oben beim Kind die Berichte.
   assert.equal(await seite.locator('[data-schueler-liste]').count(), 14);
   assert.equal(await seite.locator('[data-schueler-liste].aktiv').count(), 1);
   await seite.fill('#schueler-suche', 'ida');
@@ -1089,12 +1089,12 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('#aufg-liste tbody tr').first().locator('td.zahl').nth(0).innerText(), '0');
   await seite.selectOption('#aufg-niveau', 'G');
   assert.equal(await seite.inputValue('#aufg-sicht'), 'nie'); // Die Auswahl bleibt beim Neuzeichnen erhalten.
-  // Seit 0.113: Eine auffällige Aufgabe öffnet sich mit einem Klick in der Schülervorschau, mit Lösung am Rand.
+  // Seit 0.116: Eine auffällige Aufgabe öffnet sich mit einem Klick in der Schülervorschau, mit Lösung am Rand.
   const oeffne = await seite.locator('#ansehen [data-vorschau-oeffnen]').first().getAttribute('data-vorschau-oeffnen');
   await seite.locator('#ansehen [data-vorschau-oeffnen]').first().click();
   await seite.waitForFunction((k) => document.querySelector('#vorschau-kennung')?.textContent === k, oeffne, { timeout: 20000 });
   assert.ok(await seite.locator('#vorschau-loesung').count());
-  // Seit 0.113: Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt.
+  // Seit 0.116: Im Schülerfenster öffnet „in der Vorschau“ die Aufgabe, an der das Kind gerade sitzt.
   await seite.click('[data-tab=stunde]');
   let mitAufgabe = false;
   for (const platz of await seite.locator('.sitzplan .platz[data-schueler]').all()) {

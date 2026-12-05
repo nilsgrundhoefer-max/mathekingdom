@@ -192,7 +192,7 @@ function karteBild(b) {
     svg.append(s('line', { x1: X(w), y1: yL, x2: X(w), y2: yL + (w % 10 === 0 ? 24 : w % 5 === 0 ? 17 : 11), class: `mm${w % 10 === 0 ? ' cm' : ''}` }));
     if (w % 10 === 0) svg.append(s('text', { x: X(w), y: yL + 43, 'text-anchor': 'middle', class: 'cmzahl' }, String(w / 10)));
   }
-  svg.append(s('text', { x: X(b.lang) + 4, y: yL + 55, 'text-anchor': 'end', class: 'cmwort' }, 'cm'));
+  svg.append(s('text', { x: X(b.lang) + 4, y: yL + 57, 'text-anchor': 'end', class: 'cmwort' }, 'cm'));
   return h('figure', { class: 'datenbild geobild' }, svg);
 }
 
