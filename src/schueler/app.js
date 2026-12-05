@@ -1194,7 +1194,7 @@ function aufgabenAnsicht() {
   // unter beiden Spalten über die ganze Breite. Sonst ragte die Tabelle aus der Karte oder war angeschnitten.
   // Steht die breite Tabelle beim Aufgabentext, stehen Text, Bild und Antworten untereinander.
   const zs = karte.querySelector('.zweispaltig'), antwort = zs?.querySelector('.zs-antwort'), zstext = zs?.querySelector('.zs-text');
-  const zuBreit = (teil) => [...(teil?.querySelectorAll('table') ?? [])].some((t) => t.scrollWidth > teil.clientWidth + 1);
+  const zuBreit = (teil) => [...(teil?.querySelectorAll('table') ?? [])].some((t) => { const r = t.parentElement; return t.scrollWidth > teil.clientWidth + 1 || r.scrollWidth > r.clientWidth + 1; });
   if (zs?.querySelector('.zs-antwort table, .zs-text table') && typeof ResizeObserver !== 'undefined') {
     new ResizeObserver(() => { if (zuBreit(zstext)) zs.classList.add('tabelle-text'); else if (zuBreit(antwort)) zs.classList.add('tabelle-breit'); }).observe(zs);
   }
