@@ -18,6 +18,7 @@ import { gemerkteOrdner, erlaube, zugriff, startwache, haengerText, ordnersaetze
 import { laufwerkSchild, LAUFWERK_STIL } from '../gemeinsam/laufwerke.js';
 import * as PP from '../gemeinsam/probepruefung.js';
 import { probeDruck, PROBEDRUCK_STIL } from './probedruck.js';
+import { starteVerlauf } from '../gemeinsam/verlauf.js';
 
 // Version 0.111 (ADR 0095): keine aufklappbaren Karten mehr. Was ein Bereich zeigt, steht offen da; Weiteres über „Ansicht anpassen“.
 const LEHRERDATEN = 'lehrerdaten.json';
@@ -31,7 +32,7 @@ const z = {
   // Mit Schulverzeichnis (ADR 0024): { schueler, lehrer, kuerzel, verzeichnis, schuljahr }. Ohne: alte Lehrerdaten in einer Datei.
   schule: null, klasseText: null, alleCodes: [], andereOffen: [], wahl: null,
 };
-let wurzel, takt;
+let wurzel, takt, verlauf = { merke() {} };
 
 const jetzt = () => new Date().toISOString();
 const uhr = (d) => new Date(d).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
@@ -387,6 +388,31 @@ function male() {
     h('footer', { class: 'fuss' }, versionsHinweis('lehrkraft')),
   ].filter(Boolean));
   if (gerollt) { const o = wurzel.querySelector('.overlay-inhalt'); if (o) o.scrollTop = gerollt; }
+  verlauf.merke();
+}
+// ---------- Browser-Zurück (Version 0.123, ADR 0104) ----------
+// Jeder Bereich, jede Seite in Auswerten, jedes Schülerfenster und Tafelbild ist ein Eintrag im Browser-Verlauf.
+// Zurück und Vor blättern darin. In eine Klasse hinein führt nur die Klassenwahl, denn eine Klasse muss erst geladen werden.
+function lehrerStand() {
+  if (z.ansicht === 'start') return null;
+  if (z.ansicht === 'klassen') return { a: 'klassen' };
+  if (z.ansicht === 'kapitel') return { a: 'kapitel', klasse: z.klasse };
+  return { a: 'klasse', klasse: z.klasse, tab: z.tab, abschnitt: z.abschnitt ?? null, ls: z.ls ?? null, overlay: z.overlay ?? null, tafel: z.tafel?.aufgabe ?? null, erste: Boolean(z.ersteStunde) };
+}
+function geheZuStand(s) {
+  if (z.ansicht === 'start') return;
+  Object.assign(z, { overlay: null, tafel: null, ersteStunde: false, melden: null });
+  const inDerKlasse = s && s.klasse && s.klasse === z.klasse && (z.ansicht === 'klasse' || z.ansicht === 'kapitel');
+  if (!inDerKlasse) { clearInterval(takt); z.ansicht = 'klassen'; }
+  else if (s.a === 'kapitel') { z.kapitelWahl = aktKap() ?? null; z.ansicht = 'kapitel'; }
+  else {
+    Object.assign(z, { ansicht: 'klasse', kapitelWahl: undefined, tab: s.tab, ls: s.ls ?? { art: 'klasse' }, ersteStunde: s.erste, ansichtOffen: false });
+    if (s.abschnitt) z.abschnitt = s.abschnitt;
+    if (s.overlay && kl().namen[s.overlay]) z.overlay = s.overlay;
+    if (s.tafel) z.tafel = { aufgabe: s.tafel };
+  }
+  male();
+  window.scrollTo?.(0, 0);
 }
 // Das Aktuelle Kapitel steht oben als Knopf; ein Klick führt zurück zur Kapitelwahl.
 function kapitelKnopf() {
@@ -2585,4 +2611,5 @@ if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
   document.head.append(h('style', {}, schuelerStil.replace(/^body \{[^}]*\}$/m, '') + stil + VERSION_STIL + LAUFWERK_STIL + PROBEDRUCK_STIL));
   male();
+  verlauf = starteVerlauf({ schnappschuss: lehrerStand, zurueck: geheZuStand, vor: geheZuStand, angemeldet: () => z.ansicht !== 'start' });
 }

@@ -1,0 +1,15 @@
+# Browser-Zurück bleibt in der App
+
+Nils hat am 07.12.2026 gemeldet, dass Schüler in einer Aufgabe für „zurück ins Menü“ oft den Zurück-Pfeil des Browsers klicken und damit abgemeldet sind. Der Zurück-Knopf mit dem Wappen lag in der Aufgaben-Kopfzeile links oben, genau unter dem Pfeil des Browsers. Keines der drei Dashboards nutzte den Browser-Verlauf: Jeder Wechsel geschah auf derselben Seite, also verließ Browser-Zurück die Seite, und wer zurückkommt, muss Ordner und Code neu wählen. Entschieden in zwei Fragerunden (Q1 bis Q8).
+
+**Zurück-Knopf in der Mitte.** In der schmalen Kopfzeile während einer Aufgabe (Fokus-Modus, ADR 0016) steht der Zurück-Knopf in der Mitte, „Aufgabe 3 von 5“ links, die Speicherwarnung rechts. Links oben liegt nichts Anklickbares mehr unter dem Browser-Pfeil. Das große Wappen der normalen Kopfzeile (Schlossgarten, Regionskarte) bleibt links: Ein Fehlklick dort öffnet nur die Wappen-Ansicht.
+
+**Schüler: Browser-Zurück ist der Zurück-Knopf.** Jeder Wechsel der Ansicht legt einen Eintrag im Browser-Verlauf an. Browser-Zurück verlässt die Seite deshalb nicht, sondern führt wie der Zurück-Knopf eine Ebene höher: Aufgabe → Meilenstein → Regionskarte → Schlossgarten; Wappen, Siegel und Spiele führen zum Schlossgarten, ein Minispiel zu den Spielen. Im Schlossgarten bleibt es stehen. Der Vor-Pfeil tut nichts. Es geht nie zurück in eine frühere, schon gelöste Aufgabe.
+
+**Lehrkraft und Administrator: echter Verlauf.** Jeder Bereich, jede Unterseite, jede Seite in Auswerten (Klasse, Schüler, Lernziel), jedes Schülerfenster, Tafelbild und die Hilfe „Erste Stunde“ ist ein Eintrag; im Administrator-Dashboard Bereich, Unterseite und gewählte Klasse. Zurück und Vor blättern darin, offene Fenster schließen zuerst. Wer ein Fenster mit seinem Knopf schließt, geht dabei im Verlauf einen Schritt zurück, statt einen neuen Eintrag anzulegen. In eine Klasse hinein führt nur die Klassenwahl, weil eine Klasse erst geladen werden muss: Vor aus der Klassenwahl bleibt dort stehen.
+
+**Ganz oben fragt der Browser.** Gibt es nichts mehr zurückzublättern und ist jemand angemeldet, fragt Chrome „Seite verlassen?“ mit seinem eigenen Text, der sich nicht ändern lässt. Das Schließen des Fensters am Stundenende fragt nicht, solange es noch Einträge gibt, also im normalen Betrieb nie.
+
+**Eingebettet ohne Verlauf.** Schülervorschau, Aufgabentester und Tafelbild zeigen das Schüler-Dashboard in einem Rahmen. Dort legt es keine Einträge an, denn der Verlauf eines Rahmens teilt sich den Zurück-Pfeil mit der Seite darum.
+
+**Verworfen.** Nur verschieben: Kinder greifen auch weiter zum Pfeil des Browsers. Nur die Rückfrage „Seite verlassen?“ bei jedem Zurück: der Text ist für Kinder unverständlich, wird weggeklickt, und Schließen am Stundenende würde jedes Mal fragen. Im Schüler-Dashboard ein echter Verlauf: Zurück nach fünf Aufgaben führte in eine schon gelöste Aufgabe. Nur das Schüler-Dashboard ändern: Nils wollte Lehrer- und Administrator-Dashboard ausdrücklich dazu.
