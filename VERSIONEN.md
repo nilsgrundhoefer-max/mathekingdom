@@ -10,6 +10,8 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 
 ## 0.122 vom 05.12.2026
 
+Im Schulnetz erprobt am 07.12.2026. Geprüft mit Internet und einzelnen Logins: Administrator, Lehrer- und Schülerstart, Startdateien, Speicherstände aus früheren Versionen, Testklasse, Backup und Wiederherstellen, Druck. Noch nicht im Schulnetz erprobt: eine ganze Klasse gleichzeitig, Start ohne Internet, Schuljahreswechsel und Probeprüfung.
+
 ### Schüler
 
 - Keine Änderung für Schüler.
