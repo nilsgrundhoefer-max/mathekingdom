@@ -1395,7 +1395,7 @@ Der Stand, den die Mathe-Fachschaft der eigenen Schule nach einer persönlichen 
 _Avoid_: Release, Launch, Veröffentlichung
 
 **Abnahme im Schulnetz**:
-Die Erprobung einer Version im echten Schulnetz nach fester Liste (Administrator einrichten, Lehrer- und Schülerstart, Tag ohne Internet, gleichzeitiges Speichern vieler Schüler, Startdatei auf alten Schulrechnern, Schuljahreswechsel mit einer Testklasse). Eine bestandene Version trägt in VERSIONEN.md die Zeile „Im Schulnetz erprobt am …“.
+Die Erprobung einer Version im echten Schulnetz nach fester Liste (Administrator einrichten, Lehrer- und Schülerstart, Tag ohne Internet, gleichzeitiges Speichern vieler Schüler, Startdatei auf alten Schulrechnern, Schuljahreswechsel mit einer Testklasse). Ein Tag ohne Internet heißt: Das Schulnetz mit den Tauschlaufwerken läuft, nur GitHub ist nicht erreichbar; nachgestellt wird er, indem man GitHub im Browser sperrt, nicht durch Ziehen des Netzwerkkabels (dann meldet Windows ab). Eine bestandene Version trägt in VERSIONEN.md die Zeile „Im Schulnetz erprobt am …“.
 _Avoid_: Test, Probelauf
 
 **Automatische Prüfung**:

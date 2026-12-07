@@ -10,7 +10,7 @@ Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht dire
 
 ## 0.122 vom 05.12.2026
 
-Im Schulnetz erprobt am 07.12.2026. Geprüft mit Internet und einzelnen Logins: Administrator, Lehrer- und Schülerstart, Startdateien, Speicherstände aus früheren Versionen, Testklasse, Backup und Wiederherstellen, Druck. Noch nicht im Schulnetz erprobt: eine ganze Klasse gleichzeitig, Start ohne Internet, Schuljahreswechsel und Probeprüfung.
+Im Schulnetz erprobt am 07.12.2026. Die ganze Liste der Abnahme ist bestanden: Administrator einrichten, Lehrer- und Schülerstart, ohne Internet (GitHub im Browser gesperrt, Schulnetz läuft), eine ganze Klasse gleichzeitig, alte Schulrechner, Schuljahreswechsel mit einer Testklasse; dazu Speicherstände aus früheren Versionen, Backup und Wiederherstellen, Druck. Noch nicht im Schulnetz erprobt: Probeprüfung.
 
 ### Schüler
 
