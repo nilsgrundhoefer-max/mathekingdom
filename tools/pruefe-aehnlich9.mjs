@@ -16,6 +16,7 @@ import { wert, gleich, wertText, gleichungen, naeherung } from './wurzel9.mjs';
 import { pruefeAntwort } from '../src/schueler/logik.js';
 import { pruefeGitter } from '../src/schueler/geo.js';
 import { figurBildMaengel, winkelMass } from './pruefe-dreiecke.mjs';
+import { ohneUeberstrich, ueberstrichMaengel } from './ueberstrich.mjs';
 
 export const istAehnlich9Lernziel = (id) => id.startsWith('9.3.');
 // Gleichungen im Text für die allgemeine Prüfung: Einheiten und Gradzeichen fallen weg, dann wird genau gerechnet.
@@ -386,8 +387,9 @@ function regelMaengel(a) {
   return m;
 }
 
-export function pruefeAehnlich9Aufgabe(a, fehlvorstellungen) {
-  const m = [];
+// Version 0.124 (ADR 0105): Der Prüfer rechnet mit dem Text ohne Überstrich; die Regel für den Strich prüft tools/ueberstrich.mjs.
+export function pruefeAehnlich9Aufgabe(gesetzt, fehlvorstellungen) {
+  const a = ohneUeberstrich(gesetzt), m = [...ueberstrichMaengel(gesetzt)];
   m.push(...formatMaengel(a, fehlvorstellungen), ...regelMaengel(a), ...nachweisMaengel(a));
   if (!(a.nachweis ?? []).length) m.push('Nachweis fehlt');
   // Rechnungen im Auftrag stimmen, außer sie werden jemandem zugeschrieben (Fehlersuche).

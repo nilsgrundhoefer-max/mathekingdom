@@ -117,8 +117,9 @@ export function satz9() {
       return aw('Welche Gleichung gilt in diesem Dreieck?', [opt(`${x}² + ${y}² = ${z}²`, true), opt(`${x}² + ${z}² = ${y}²`, false, HY), opt(`${y}² + ${z}² = ${x}²`, false, HY), opt(`${x} + ${y} = ${z}`, false, WE)], hS1M,
         { bild: dreieck(rw(u, v, t, { dreh: drehG(), spiegel: wahl([true, false]) }), { ecken: t, recht: 'R', seiten: { RP: x, RQ: y, PQ: z }, ohneName: t }), nachweis: [DR(t, 'R')] }); },
     () => { const [p, q, r] = wahl(TRIOS);
-      return zuordnen(Z(`Im Dreieck ${p}${q}${r} liegt der rechte Winkel jedes Mal an einer anderen Ecke.`, 'Ordne die passende Gleichung zu.'),
-        [[`rechter Winkel bei ${p}`, `${p}${q}² + ${p}${r}² = ${q}${r}²`], [`rechter Winkel bei ${q}`, `${p}${q}² + ${q}${r}² = ${p}${r}²`], [`rechter Winkel bei ${r}`, `${p}${r}² + ${q}${r}² = ${p}${q}²`]], hS1M, { nachweis: [FREI('Die Seite gegenüber vom rechten Winkel steht allein')] }); },
+      // Version 0.124 (ADR 0105): Die Gleichungen mit Strecken stehen links, weil eine Ausklappliste keinen durchgehenden Überstrich zeichnen kann.
+      return zuordnen(Z(`Im Dreieck ${p}${q}${r} liegt der rechte Winkel jedes Mal an einer anderen Ecke.`, 'Ordne jeder Gleichung die Lage des rechten Winkels zu.'),
+        [[`${p}${q}² + ${p}${r}² = ${q}${r}²`, `rechter Winkel bei ${p}`], [`${p}${q}² + ${q}${r}² = ${p}${r}²`, `rechter Winkel bei ${q}`], [`${p}${r}² + ${q}${r}² = ${p}${q}²`, `rechter Winkel bei ${r}`]], hS1M, { nachweis: [FREI('Die Seite gegenüber vom rechten Winkel steht allein')] }); },
     () => { const [w, e] = wahl([['α', 'A'], ['β', 'B'], ['γ', 'C']]);
       return aw(Z(`Im Dreieck ABC ist ${w} = 90°.`, 'Welche Seite ist die Hypotenuse?'), [opt(HYP[e], true), ...KAT[e].map((x) => opt(x, false, HY))], hS1M, { nachweis: [FREI(`Der Winkel ${w} liegt bei ${e}, gegenüber liegt die Seite ${HYP[e]}`)] }); },
     () => { const [u, v] = wahl([[3, 4], [4, 3], [5, 12], [8, 6]]), links = wahl([true, false]);

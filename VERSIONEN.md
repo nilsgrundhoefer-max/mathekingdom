@@ -8,6 +8,17 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.124 vom 07.12.2026
+
+### Schüler
+
+- Klasse 9 ab M: Strecken stehen wie in Klasse 10 und in der Prüfung mit einem durchgehenden Strich über beiden Buchstaben (A̅B̅), in Auftrag, Antworten, Lücken, Hilfen und Lösungsweg; betroffen sind Ähnlichkeit (Strahlensatz) und Satz des Pythagoras. F und G bleiben ohne Strich (ADR 0105).
+- Pythagoras M „Im Dreieck RST …“: Die Gleichungen stehen jetzt links, die Lage des rechten Winkels wird ausgewählt.
+
+### Lehrkraft
+
+- Der Aufgabenprüfer für Klasse 9 erzwingt die Regel: ab M jede Strecke mit Strich, auf F und G keiner, keine Strecke in einer Ausklappliste.
+
 ## 0.123 vom 07.12.2026
 
 ### Schüler

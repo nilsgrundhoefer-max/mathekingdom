@@ -16,6 +16,7 @@ import { wert, gleich, wertText, gleichungen, naeherung } from './wurzel9.mjs';
 import { pruefeAntwort } from '../src/schueler/logik.js';
 import { eckigerKoerper } from '../src/schueler/koerperbilder.js';
 import { figurBildMaengel, winkelMass } from './pruefe-dreiecke.mjs';
+import { ohneUeberstrich, ueberstrichMaengel } from './ueberstrich.mjs';
 
 export const istPythagoras9Lernziel = (id) => id.startsWith('9.4.');
 // Gleichungen im Text für die allgemeine Prüfung: Einheiten und Gradzeichen fallen weg, dann wird genau gerechnet.
@@ -298,8 +299,9 @@ function regelMaengel(a) {
   return m;
 }
 
-export function pruefePythagoras9Aufgabe(a, fehlvorstellungen) {
-  const m = [];
+// Version 0.124 (ADR 0105): Der Prüfer rechnet mit dem Text ohne Überstrich; die Regel für den Strich prüft tools/ueberstrich.mjs.
+export function pruefePythagoras9Aufgabe(gesetzt, fehlvorstellungen) {
+  const a = ohneUeberstrich(gesetzt), m = [...ueberstrichMaengel(gesetzt)];
   m.push(...formatMaengel(a, fehlvorstellungen), ...regelMaengel(a), ...nachweisMaengel(a));
   if (!(a.nachweis ?? []).length) m.push('Nachweis fehlt');
   // Rechnungen im Auftrag stimmen, außer sie werden jemandem zugeschrieben (Fehlersuche).

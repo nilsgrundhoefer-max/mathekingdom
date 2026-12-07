@@ -236412,7 +236412,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Prüfe den Ähnlichkeitssatz sws.\nA′B′ : AB = {{a}}\nC′A′ : CA = {{b}}\nDer Winkel dazwischen ist in beiden Dreiecken {{c}}° groß.",
+    "text": "Prüfe den Ähnlichkeitssatz sws.\nA̅′̅B̅′̅ : A̅B̅ = {{a}}\nC̅′̅A̅′̅ : C̅A̅ = {{b}}\nDer Winkel dazwischen ist in beiden Dreiecken {{c}}° groß.",
     "luecken": {
      "a": {
       "loesung": "0,5",
@@ -236595,7 +236595,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "DE ist parallel zu AB.\nDie Dreiecke DEC und ABC sind ähnlich. Bestimme den Ähnlichkeitsfaktor k von DEC nach ABC.",
+    "text": "D̅E̅ ist parallel zu A̅B̅.\nDie Dreiecke DEC und ABC sind ähnlich. Bestimme den Ähnlichkeitsfaktor k von DEC nach ABC.",
     "loesung": 2,
     "typischeFehler": [
      {
@@ -238165,17 +238165,17 @@
     "mehrfach": false,
     "optionen": [
      {
-      "text": "LM",
+      "text": "L̅M̅",
       "richtig": false,
       "fehlvorstellung": "pyth-hypotenuse-falsch"
      },
      {
-      "text": "KL",
+      "text": "K̅L̅",
       "richtig": false,
       "fehlvorstellung": "pyth-hypotenuse-falsch"
      },
      {
-      "text": "KM",
+      "text": "K̅M̅",
       "richtig": true
      }
     ],
@@ -238368,19 +238368,19 @@
      "symbolisch"
     ],
     "format": "zuordnen",
-    "text": "Im Dreieck RST liegt der rechte Winkel jedes Mal an einer anderen Ecke.\nOrdne die passende Gleichung zu.",
+    "text": "Im Dreieck RST liegt der rechte Winkel jedes Mal an einer anderen Ecke.\nOrdne jeder Gleichung die Lage des rechten Winkels zu.",
     "paare": [
      {
-      "links": "rechter Winkel bei R",
-      "rechts": "RS² + RT² = ST²"
+      "links": "R̅S̅² + R̅T̅² = S̅T̅²",
+      "rechts": "rechter Winkel bei R"
      },
      {
-      "links": "rechter Winkel bei S",
-      "rechts": "RS² + ST² = RT²"
+      "links": "R̅S̅² + S̅T̅² = R̅T̅²",
+      "rechts": "rechter Winkel bei S"
      },
      {
-      "links": "rechter Winkel bei T",
-      "rechts": "RT² + ST² = RS²"
+      "links": "R̅T̅² + S̅T̅² = R̅S̅²",
+      "rechts": "rechter Winkel bei T"
      }
     ],
     "hilfen": {
@@ -240045,7 +240045,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Berechne die Länge der Strecke RS.\nRunde auf eine Stelle nach dem Komma.",
+    "text": "Berechne die Länge der Strecke R̅S̅.\nRunde auf eine Stelle nach dem Komma.",
     "loesung": "4,3",
     "typischeFehler": [
      {
@@ -240155,7 +240155,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Berechne die Länge der Strecke QR.\nRunde auf eine Stelle nach dem Komma.",
+    "text": "Berechne die Länge der Strecke Q̅R̅.\nRunde auf eine Stelle nach dem Komma.",
     "loesung": "10,4",
     "typischeFehler": [
      {
@@ -242148,7 +242148,7 @@
      "symbolisch"
     ],
     "format": "luecken",
-    "text": "Im Heft: Zeichne ein Koordinatensystem mit der Einheit 1 cm und trage A(−2|−2) und B(3|4) ein.\nZeichne das Hilfsdreieck ein und berechne die Länge der Strecke AB. Miss zur Kontrolle nach.\nKontrollwert: AB ≈ {{d}} cm (gerundet auf eine Stelle nach dem Komma)",
+    "text": "Im Heft: Zeichne ein Koordinatensystem mit der Einheit 1 cm und trage A(−2|−2) und B(3|4) ein.\nZeichne das Hilfsdreieck ein und berechne die Länge der Strecke A̅B̅. Miss zur Kontrolle nach.\nKontrollwert: A̅B̅ ≈ {{d}} cm (gerundet auf eine Stelle nach dem Komma)",
     "luecken": {
      "d": {
       "loesung": "7,8",
@@ -242200,7 +242200,7 @@
      "symbolisch"
     ],
     "format": "zahl",
-    "text": "Gegeben sind P(−2|−2) und Q(3|3).\nBerechne die Länge der Strecke PQ.\nRunde auf eine Stelle nach dem Komma.",
+    "text": "Gegeben sind P(−2|−2) und Q(3|3).\nBerechne die Länge der Strecke P̅Q̅.\nRunde auf eine Stelle nach dem Komma.",
     "loesung": "7,1",
     "typischeFehler": [
      {

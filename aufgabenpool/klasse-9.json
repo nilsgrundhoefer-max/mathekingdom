@@ -42677,7 +42677,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Berechne die Verhältnisse der entsprechenden Seiten.\nA′B′ : AB = {{a}}\nB′C′ : BC = {{b}}\nC′A′ : CA = {{c}}\nAlle drei sind gleich, also sind die Dreiecke ähnlich.",
+   "text": "Berechne die Verhältnisse der entsprechenden Seiten.\nA̅′̅B̅′̅ : A̅B̅ = {{a}}\nB̅′̅C̅′̅ : B̅C̅ = {{b}}\nC̅′̅A̅′̅ : C̅A̅ = {{c}}\nAlle drei sind gleich, also sind die Dreiecke ähnlich.",
    "luecken": {
     "a": {
      "loesung": "1,2",
@@ -45426,7 +45426,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Die Dreiecke ABC und DEF sind ähnlich. DEF ist gespiegelt.\nFE = {{a}} cm\nED = {{b}} cm",
+   "text": "Die Dreiecke ABC und DEF sind ähnlich. DEF ist gespiegelt.\nF̅E̅ = {{a}} cm\nE̅D̅ = {{b}} cm",
    "luecken": {
     "a": {
      "loesung": 20,
@@ -45651,7 +45651,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "Die Dreiecke ABC und DEF sind ähnlich. A entspricht F, B entspricht E und C entspricht D.\nEs gilt AB = 7 cm, BC = 5 cm, CA = 6 cm und FE = 10,5 cm.\nOle sagt: „DF = 7,5 cm.“\nBeurteile.",
+   "text": "Die Dreiecke ABC und DEF sind ähnlich. A entspricht F, B entspricht E und C entspricht D.\nEs gilt A̅B̅ = 7 cm, B̅C̅ = 5 cm, C̅A̅ = 6 cm und F̅E̅ = 10,5 cm.\nOle sagt: „D̅F̅ = 7,5 cm.“\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -47767,7 +47767,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Prüfe den Ähnlichkeitssatz sws.\nA′B′ : AB = {{a}}\nC′A′ : CA = {{b}}\nDer Winkel dazwischen ist in beiden Dreiecken {{c}}° groß.",
+   "text": "Prüfe den Ähnlichkeitssatz sws.\nA̅′̅B̅′̅ : A̅B̅ = {{a}}\nC̅′̅A̅′̅ : C̅A̅ = {{b}}\nDer Winkel dazwischen ist in beiden Dreiecken {{c}}° groß.",
    "luecken": {
     "a": {
      "loesung": "0,5",
@@ -47950,7 +47950,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "DE ist parallel zu AB.\nDie Dreiecke DEC und ABC sind ähnlich. Bestimme den Ähnlichkeitsfaktor k von DEC nach ABC.",
+   "text": "D̅E̅ ist parallel zu A̅B̅.\nDie Dreiecke DEC und ABC sind ähnlich. Bestimme den Ähnlichkeitsfaktor k von DEC nach ABC.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -52540,7 +52540,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Geraden AC und BD sind parallel.\nBerechne SD mit dem 1. Strahlensatz.",
+   "text": "Die Geraden AC und BD sind parallel.\nBerechne S̅D̅ mit dem 1. Strahlensatz.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -52553,7 +52553,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "einheit": "cm",
@@ -52701,7 +52701,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "AC und BD sind parallel.\nSB = {{a}} cm\nNach dem 1. Strahlensatz ist SD = {{b}} cm.",
+   "text": "A̅C̅ und B̅D̅ sind parallel.\nS̅B̅ = {{a}} cm\nNach dem 1. Strahlensatz ist S̅D̅ = {{b}} cm.",
    "luecken": {
     "a": {
      "loesung": 5,
@@ -52727,7 +52727,7 @@
     }
    },
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "bild": {
@@ -52868,7 +52868,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Zeichne zwei Strahlen, die in S beginnen. Trage auf dem ersten SA = 3 cm und SB = 4,5 cm ab, auf dem zweiten SC = 4 cm.\nZeichne durch A und C eine Gerade und durch B die Parallele dazu. Sie schneidet den zweiten Strahl in D.\nKontrollwert: SD = {{a}} cm",
+   "text": "Im Heft: Zeichne zwei Strahlen, die in S beginnen. Trage auf dem ersten S̅A̅ = 3 cm und S̅B̅ = 4,5 cm ab, auf dem zweiten S̅C̅ = 4 cm.\nZeichne durch A und C eine Gerade und durch B die Parallele dazu. Sie schneidet den zweiten Strahl in D.\nKontrollwert: S̅D̅ = {{a}} cm",
    "luecken": {
     "a": {
      "loesung": 6,
@@ -52881,7 +52881,7 @@
     }
    },
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "nachweis": [
@@ -52903,7 +52903,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "AC und BD sind parallel.\nBerechne den Abschnitt CD.",
+   "text": "A̅C̅ und B̅D̅ sind parallel.\nBerechne den Abschnitt C̅D̅.",
    "loesung": "1,5",
    "typischeFehler": [
     {
@@ -52912,7 +52912,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "einheit": "cm",
@@ -53073,7 +53073,7 @@
     }
    },
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "bild": {
@@ -53214,7 +53214,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "In der X-Figur sind AC und BD parallel.\nSA = 2 cm, SB = 5 cm und SC = 3 cm.\nBen rechnet: SD = 3 · 2 : 5 = 1,2 cm.\nBeurteile.",
+   "text": "In der X-Figur sind A̅C̅ und B̅D̅ parallel.\nS̅A̅ = 2 cm, S̅B̅ = 5 cm und S̅C̅ = 3 cm.\nBen rechnet: S̅D̅ = 3 · 2 : 5 = 1,2 cm.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -53233,7 +53233,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt SA : SB = SC : SD. Das gilt auch für die Abschnitte und bei der X-Figur.",
+    "tipp": "1. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅. Das gilt auch für die Abschnitte und bei der X-Figur.",
     "loesungsschritt": "Stelle die Verhältnisgleichung mit der gesuchten Strecke auf. Löse sie nach der gesuchten Strecke auf."
    },
    "bild": {
@@ -53373,7 +53373,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "SA = 2 cm, SB = 3 cm, SC = 5 cm und SD = 7,5 cm.\nSind AC und BD parallel? Begründe.",
+   "text": "S̅A̅ = 2 cm, S̅B̅ = 3 cm, S̅C̅ = 5 cm und S̅D̅ = 7,5 cm.\nSind A̅C̅ und B̅D̅ parallel? Begründe.",
    "mehrfach": false,
    "optionen": [
     {
@@ -53392,7 +53392,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "bild": {
     "art": "figur",
@@ -53517,7 +53517,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Zeichne eine X-Figur mit Kreuzungspunkt S: SA = 6 cm, SC = 3 cm, auf der anderen Seite von S liegt B mit SB = 4 cm.\nZeichne durch B die Parallele zu AC. Sie schneidet die Gerade durch C und S in D.\nKontrollwert: SD = {{a}} cm",
+   "text": "Im Heft: Zeichne eine X-Figur mit Kreuzungspunkt S: S̅A̅ = 6 cm, S̅C̅ = 3 cm, auf der anderen Seite von S liegt B mit S̅B̅ = 4 cm.\nZeichne durch B die Parallele zu A̅C̅. Sie schneidet die Gerade durch C und S in D.\nKontrollwert: S̅D̅ = {{a}} cm",
    "luecken": {
     "a": {
      "loesung": 2,
@@ -53534,7 +53534,7 @@
     }
    },
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "nachweis": [
     {
@@ -53555,7 +53555,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "AC und BD sind parallel. Es gilt SA = x, AB = 3 cm, SC = 4 cm und CD = 6 cm.\nBerechne x.",
+   "text": "A̅C̅ und B̅D̅ sind parallel. Es gilt S̅A̅ = x, A̅B̅ = 3 cm, S̅C̅ = 4 cm und C̅D̅ = 6 cm.\nBerechne x.",
    "loesung": 2,
    "typischeFehler": [
     {
@@ -53568,7 +53568,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "einheit": "cm",
    "nachweis": [
@@ -53587,7 +53587,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "SA = 2 cm, SB = 4 cm, SC = 3 cm. Die Geraden AC und BD sind nicht parallel.\nOle rechnet mit dem 1. Strahlensatz: SD = 3 · 4 : 2 = 6 cm.\nBeurteile.",
+   "text": "S̅A̅ = 2 cm, S̅B̅ = 4 cm, S̅C̅ = 3 cm. Die Geraden AC und BD sind nicht parallel.\nOle rechnet mit dem 1. Strahlensatz: S̅D̅ = 3 · 4 : 2 = 6 cm.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -53596,22 +53596,22 @@
      "fehlvorstellung": "strahlensatz-ohne-parallele"
     },
     {
-     "text": "Falsch. Richtig ist SD = 3 · 2 : 4 cm.",
+     "text": "Falsch. Richtig ist S̅D̅ = 3 · 2 : 4 cm.",
      "richtig": false,
      "fehlvorstellung": "verhaeltnis-vertauscht"
     },
     {
-     "text": "Falsch. Ohne Parallelen gilt der Strahlensatz nicht. SD lässt sich so nicht berechnen.",
+     "text": "Falsch. Ohne Parallelen gilt der Strahlensatz nicht. S̅D̅ lässt sich so nicht berechnen.",
      "richtig": true
     },
     {
-     "text": "Falsch. Richtig ist SD = 3 + 2 = 5 cm.",
+     "text": "Falsch. Richtig ist S̅D̅ = 3 + 2 = 5 cm.",
      "richtig": false,
      "fehlvorstellung": "aehnlich-addiert"
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "bild": {
     "art": "figur",
@@ -53733,7 +53733,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "In der X-Figur sind AC und BD parallel.\nSA = 4 cm, SB = 5 cm, SC = 2,4 cm.\nSD = {{a}} cm\nCD = {{b}} cm",
+   "text": "In der X-Figur sind A̅C̅ und B̅D̅ parallel.\nS̅A̅ = 4 cm, S̅B̅ = 5 cm, S̅C̅ = 2,4 cm.\nS̅D̅ = {{a}} cm\nC̅D̅ = {{b}} cm",
    "luecken": {
     "a": {
      "loesung": 3,
@@ -53759,7 +53759,7 @@
     }
    },
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "bild": {
     "art": "figur",
@@ -53916,11 +53916,11 @@
    "mehrfach": true,
    "optionen": [
     {
-     "text": "Der 1. Strahlensatz gilt auch für die Abschnitte: SA : AB = SC : CD.",
+     "text": "Der 1. Strahlensatz gilt auch für die Abschnitte: S̅A̅ : A̅B̅ = S̅C̅ : C̅D̅.",
      "richtig": true
     },
     {
-     "text": "Gilt SA : SB = SC : SD, dann sind AC und BD parallel.",
+     "text": "Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel.",
      "richtig": true
     },
     {
@@ -53928,13 +53928,13 @@
      "richtig": true
     },
     {
-     "text": "Der 1. Strahlensatz gilt auch, wenn AC und BD nicht parallel sind.",
+     "text": "Der 1. Strahlensatz gilt auch, wenn A̅C̅ und B̅D̅ nicht parallel sind.",
      "richtig": false,
      "fehlvorstellung": "strahlensatz-ohne-parallele"
     }
    ],
    "hilfen": {
-    "tipp": "1. Strahlensatz: SA : SB = SC : SD, auch für Abschnitte und die X-Figur. Umkehrung: Gilt SA : SB = SC : SD, dann sind AC und BD parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
+    "tipp": "1. Strahlensatz: S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, auch für Abschnitte und die X-Figur. Umkehrung: Gilt S̅A̅ : S̅B̅ = S̅C̅ : S̅D̅, dann sind A̅C̅ und B̅D̅ parallel. Für die Abschnitte allein gilt die Umkehrung nur, wenn du die Strecken ab S nimmst."
    },
    "nachweis": [
     {
@@ -55754,7 +55754,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In der X-Figur sind AC und BD parallel.\nBerechne BD mit dem 2. Strahlensatz.",
+   "text": "In der X-Figur sind A̅C̅ und B̅D̅ parallel.\nBerechne B̅D̅ mit dem 2. Strahlensatz.",
    "loesung": "2,4",
    "typischeFehler": [
     {
@@ -55763,7 +55763,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "einheit": "cm",
@@ -55909,7 +55909,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Um die Breite AB eines Flusses zu bestimmen, steckt Lena am Ufer Stäbe ab. AC und BD sind parallel.\nSie misst SA = 20 m, AC = 16 m und BD = 36 m.\nBerechne die Breite AB des Flusses.",
+   "text": "Um die Breite A̅B̅ eines Flusses zu bestimmen, steckt Lena am Ufer Stäbe ab. A̅C̅ und B̅D̅ sind parallel.\nSie misst S̅A̅ = 20 m, A̅C̅ = 16 m und B̅D̅ = 36 m.\nBerechne die Breite A̅B̅ des Flusses.",
    "loesung": 25,
    "typischeFehler": [
     {
@@ -55922,7 +55922,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "einheit": "m",
@@ -56070,7 +56070,7 @@
     }
    },
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "nachweis": [
@@ -56092,7 +56092,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "In der X-Figur sind AC und BD parallel.\nBerechne AC.",
+   "text": "In der X-Figur sind A̅C̅ und B̅D̅ parallel.\nBerechne A̅C̅.",
    "loesung": "1,6",
    "typischeFehler": [
     {
@@ -56105,7 +56105,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "einheit": "cm",
@@ -56277,7 +56277,7 @@
     }
    },
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "nachweis": [
@@ -56299,7 +56299,7 @@
     "argumentieren"
    ],
    "format": "auswahl",
-   "text": "AC und BD sind parallel.\nSA = 4 cm, AB = 2 cm und AC = 3 cm.\nTom rechnet mit dem 2. Strahlensatz: BD : AC = AB : SA, also BD = 1,5 cm.\nBeurteile.",
+   "text": "A̅C̅ und B̅D̅ sind parallel.\nS̅A̅ = 4 cm, A̅B̅ = 2 cm und A̅C̅ = 3 cm.\nTom rechnet mit dem 2. Strahlensatz: B̅D̅ : A̅C̅ = A̅B̅ : S̅A̅, also B̅D̅ = 1,5 cm.\nBeurteile.",
    "mehrfach": false,
    "optionen": [
     {
@@ -56318,7 +56318,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt BD : AC = SB : SA. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
+    "tipp": "2. Strahlensatz: Werden zwei Strahlen von zwei Parallelen geschnitten, gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅. Die Parallelen stehen immer mit den ganzen Strecken ab S im Verhältnis, auch bei der X-Figur.",
     "loesungsschritt": "Suche die Parallelen und den Punkt S. Stelle die Verhältnisgleichung mit den ganzen Strecken ab S auf und löse sie."
    },
    "bild": {
@@ -56442,7 +56442,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "In der X-Figur sind AC und BD parallel.\nSA = 4 cm, SB = 3 cm und AC = 6 cm.\nBD = {{a}} cm\nAB = {{b}} cm",
+   "text": "In der X-Figur sind A̅C̅ und B̅D̅ parallel.\nS̅A̅ = 4 cm, S̅B̅ = 3 cm und A̅C̅ = 6 cm.\nB̅D̅ = {{a}} cm\nA̅B̅ = {{b}} cm",
    "luecken": {
     "a": {
      "loesung": "4,5",
@@ -56464,7 +56464,7 @@
     }
    },
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "bild": {
     "art": "figur",
@@ -56615,7 +56615,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Um die Breite AB eines Flusses zu bestimmen, misst Ole am Ufer SA = 20 m, AC = 8 m und BD = 18 m. AC und BD sind parallel.\nZeichne eine Skizze im Maßstab 1 cm für 2 m und berechne die Breite des Flusses.\nKontrollwert: AB = {{a}} m",
+   "text": "Im Heft: Um die Breite A̅B̅ eines Flusses zu bestimmen, misst Ole am Ufer S̅A̅ = 20 m, A̅C̅ = 8 m und B̅D̅ = 18 m. A̅C̅ und B̅D̅ sind parallel.\nZeichne eine Skizze im Maßstab 1 cm für 2 m und berechne die Breite des Flusses.\nKontrollwert: A̅B̅ = {{a}} m",
    "luecken": {
     "a": {
      "loesung": 25,
@@ -56632,7 +56632,7 @@
     }
    },
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "nachweis": [
     {
@@ -56653,7 +56653,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "AC und BD sind parallel. Es gilt AC = 5 cm, BD = 8 cm, AB = 6 cm und SA = x.\nBerechne x.",
+   "text": "A̅C̅ und B̅D̅ sind parallel. Es gilt A̅C̅ = 5 cm, B̅D̅ = 8 cm, A̅B̅ = 6 cm und S̅A̅ = x.\nBerechne x.",
    "loesung": 10,
    "typischeFehler": [
     {
@@ -56666,7 +56666,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "einheit": "cm",
    "nachweis": [
@@ -56691,11 +56691,11 @@
     "symbolisch"
    ],
    "format": "auswahl",
-   "text": "AC und BD sind parallel.\nSA = 3 cm, AB = 3 cm, AC = 2 cm.\nTom rechnet: BD : AC = AB : SA, also BD = 2 cm.\nFinde den Fehler.",
+   "text": "A̅C̅ und B̅D̅ sind parallel.\nS̅A̅ = 3 cm, A̅B̅ = 3 cm, A̅C̅ = 2 cm.\nTom rechnet: B̅D̅ : A̅C̅ = A̅B̅ : S̅A̅, also B̅D̅ = 2 cm.\nFinde den Fehler.",
    "mehrfach": false,
    "optionen": [
     {
-     "text": "BD ist AC + AB = 5 cm.",
+     "text": "B̅D̅ ist A̅C̅ + A̅B̅ = 5 cm.",
      "richtig": false,
      "fehlvorstellung": "aehnlich-addiert"
     },
@@ -56705,7 +56705,7 @@
      "fehlvorstellung": "strahlensatz-abschnitt"
     },
     {
-     "text": "Beim 2. Strahlensatz gehören die Parallelen zu den ganzen Strecken ab S: BD : AC = SB : SA.",
+     "text": "Beim 2. Strahlensatz gehören die Parallelen zu den ganzen Strecken ab S: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅.",
      "richtig": true
     },
     {
@@ -56715,7 +56715,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "bild": {
     "art": "figur",
@@ -56846,7 +56846,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "einheit": "m",
    "nachweis": [
@@ -56869,7 +56869,7 @@
    "mehrfach": true,
    "optionen": [
     {
-     "text": "Beim 2. Strahlensatz gilt BD : AC = SB : SA.",
+     "text": "Beim 2. Strahlensatz gilt B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅.",
      "richtig": true
     },
     {
@@ -56877,18 +56877,18 @@
      "richtig": true
     },
     {
-     "text": "Beim 2. Strahlensatz gilt BD : AC = AB : SA.",
+     "text": "Beim 2. Strahlensatz gilt B̅D̅ : A̅C̅ = A̅B̅ : S̅A̅.",
      "richtig": false,
      "fehlvorstellung": "strahlensatz-abschnitt"
     },
     {
-     "text": "Aus BD : AC = SB : SA folgt immer, dass AC und BD parallel sind.",
+     "text": "Aus B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅ folgt immer, dass A̅C̅ und B̅D̅ parallel sind.",
      "richtig": false,
      "fehlvorstellung": "strahlensatz-ohne-parallele"
     }
    ],
    "hilfen": {
-    "tipp": "2. Strahlensatz: BD : AC = SB : SA, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
+    "tipp": "2. Strahlensatz: B̅D̅ : A̅C̅ = S̅B̅ : S̅A̅, auch in der X-Figur. Steht eine Strecke ab S als Variable da, stelle die Verhältnisgleichung auf und löse sie nach der Variablen auf."
    },
    "nachweis": [
     {
@@ -58313,17 +58313,17 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "LM",
+     "text": "L̅M̅",
      "richtig": false,
      "fehlvorstellung": "pyth-hypotenuse-falsch"
     },
     {
-     "text": "KL",
+     "text": "K̅L̅",
      "richtig": false,
      "fehlvorstellung": "pyth-hypotenuse-falsch"
     },
     {
-     "text": "KM",
+     "text": "K̅M̅",
      "richtig": true
     }
    ],
@@ -58516,19 +58516,19 @@
     "symbolisch"
    ],
    "format": "zuordnen",
-   "text": "Im Dreieck RST liegt der rechte Winkel jedes Mal an einer anderen Ecke.\nOrdne die passende Gleichung zu.",
+   "text": "Im Dreieck RST liegt der rechte Winkel jedes Mal an einer anderen Ecke.\nOrdne jeder Gleichung die Lage des rechten Winkels zu.",
    "paare": [
     {
-     "links": "rechter Winkel bei R",
-     "rechts": "RS² + RT² = ST²"
+     "links": "R̅S̅² + R̅T̅² = S̅T̅²",
+     "rechts": "rechter Winkel bei R"
     },
     {
-     "links": "rechter Winkel bei S",
-     "rechts": "RS² + ST² = RT²"
+     "links": "R̅S̅² + S̅T̅² = R̅T̅²",
+     "rechts": "rechter Winkel bei S"
     },
     {
-     "links": "rechter Winkel bei T",
-     "rechts": "RT² + ST² = RS²"
+     "links": "R̅T̅² + S̅T̅² = R̅S̅²",
+     "rechts": "rechter Winkel bei T"
     }
    ],
    "hilfen": {
@@ -68423,7 +68423,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Berechne die Länge der Strecke RS.\nRunde auf eine Stelle nach dem Komma.",
+   "text": "Berechne die Länge der Strecke R̅S̅.\nRunde auf eine Stelle nach dem Komma.",
    "loesung": "4,3",
    "typischeFehler": [
     {
@@ -68533,7 +68533,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Berechne die Länge der Strecke QR.\nRunde auf eine Stelle nach dem Komma.",
+   "text": "Berechne die Länge der Strecke Q̅R̅.\nRunde auf eine Stelle nach dem Komma.",
    "loesung": "10,4",
    "typischeFehler": [
     {
@@ -68947,7 +68947,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Die Figur besteht aus zwei rechtwinkligen Dreiecken.\nBerechne die Länge der Strecke AD.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "text": "Die Figur besteht aus zwei rechtwinkligen Dreiecken.\nBerechne die Länge der Strecke A̅D̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
    "loesung": "4,7",
    "typischeFehler": [
     {
@@ -70876,7 +70876,7 @@
     "symbolisch"
    ],
    "format": "luecken",
-   "text": "Im Heft: Zeichne ein Koordinatensystem mit der Einheit 1 cm und trage A(−2|−2) und B(3|4) ein.\nZeichne das Hilfsdreieck ein und berechne die Länge der Strecke AB. Miss zur Kontrolle nach.\nKontrollwert: AB ≈ {{d}} cm (gerundet auf eine Stelle nach dem Komma)",
+   "text": "Im Heft: Zeichne ein Koordinatensystem mit der Einheit 1 cm und trage A(−2|−2) und B(3|4) ein.\nZeichne das Hilfsdreieck ein und berechne die Länge der Strecke A̅B̅. Miss zur Kontrolle nach.\nKontrollwert: A̅B̅ ≈ {{d}} cm (gerundet auf eine Stelle nach dem Komma)",
    "luecken": {
     "d": {
      "loesung": "7,8",
@@ -70928,7 +70928,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "Gegeben sind P(−2|−2) und Q(3|3).\nBerechne die Länge der Strecke PQ.\nRunde auf eine Stelle nach dem Komma.",
+   "text": "Gegeben sind P(−2|−2) und Q(3|3).\nBerechne die Länge der Strecke P̅Q̅.\nRunde auf eine Stelle nach dem Komma.",
    "loesung": "7,1",
    "typischeFehler": [
     {
@@ -71301,15 +71301,15 @@
    "mehrfach": false,
    "optionen": [
     {
-     "text": "AC und BC",
+     "text": "A̅C̅ und B̅C̅",
      "richtig": false
     },
     {
-     "text": "AB und BC",
+     "text": "A̅B̅ und B̅C̅",
      "richtig": false
     },
     {
-     "text": "AB und AC",
+     "text": "A̅B̅ und A̅C̅",
      "richtig": true
     }
    ],
@@ -71414,11 +71414,11 @@
      "richtig": false
     },
     {
-     "text": "Ja, bei A. Es gilt AB² + AC² = BC², denn 17 + 17 = 34.",
+     "text": "Ja, bei A. Es gilt A̅B̅² + A̅C̅² = B̅C̅², denn 17 + 17 = 34.",
      "richtig": true
     },
     {
-     "text": "Ja, bei B. Es gilt AB² + BC² = AC², denn 17 + 34 = 17.",
+     "text": "Ja, bei B. Es gilt A̅B̅² + B̅C̅² = A̅C̅², denn 17 + 34 = 17.",
      "richtig": false,
      "fehlvorstellung": "pyth-hypotenuse-falsch"
     }
@@ -80133,7 +80133,7 @@
     "symbolisch"
    ],
    "format": "zahl",
-   "text": "M ist der Mittelpunkt der Kante AB, N der Mittelpunkt der Kante CG.\nBerechne die Länge der Strecke MN.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
+   "text": "M ist der Mittelpunkt der Kante A̅B̅, N der Mittelpunkt der Kante C̅G̅.\nBerechne die Länge der Strecke M̅N̅.\nRunde erst am Ende auf eine Stelle nach dem Komma.",
    "loesung": "8,4",
    "typischeFehler": [
     {

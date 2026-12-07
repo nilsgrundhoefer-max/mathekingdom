@@ -7,6 +7,7 @@ import { kapitel } from './jahresplan-klasse-9.mjs';
 import { grundwoerter, fruehereWoerter } from './grundwoerter.mjs';
 import { aufgaben, fehlvorstellungen, setzeSaat, KOMPETENZEN } from './werkzeug.mjs';
 import { begruende, ersterSchritt, entdoppleSchritte } from './begruende.mjs';
+import { setzeUeberstrich } from './ueberstrich.mjs';
 import { potenzen9 } from './aufgaben/9-1-potenzen.mjs';
 import { wurzeln9 } from './aufgaben/9-1-wurzeln.mjs';
 import { rechnen9 } from './aufgaben/9-1-rechnen.mjs';
@@ -78,6 +79,8 @@ const ERZEUGER = [
 ];
 for (const [saat, erzeuge] of ERZEUGER) { setzeSaat(saat); erzeuge(); }
 { const offen = []; for (const a of aufgaben) { begruende(a, offen); ersterSchritt(a); } entdoppleSchritte(aufgaben); if (offen.length) throw new Error(`Grund fehlt:\n${offen.join('\n')}`); }
+// Version 0.124 (ADR 0105): Ab M stehen Strecken mit Überstrich wie in Klasse 10. Zuletzt, damit auch Begründungen und erste Schritte ihn haben.
+setzeUeberstrich(aufgaben);
 
 // Vorstufe (ADR 0037): Eine Brücke darf zu einem Lernziel aus einer früheren Klassenstufe führen. Die Aufgaben dieser Lernziele
 // (Niveaustufen F, G und M) liegen als Kopie im Pool. Zuerst müssen deshalb die Pools der Klassen 5 bis 8 erzeugt sein (npm run pool).

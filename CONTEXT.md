@@ -154,6 +154,10 @@ _Avoid_: Formelheft, Tafelwerk
 Eine Folge von Figuren aus Plättchen, die von Figur zu Figur nach einer festen Regel wächst (Klasse 10 Kapitel 7, wie in Teil A1 der Abschlussprüfung). Die Figuren tragen Nummern („Figur 1“, „Figur 2“). Die Anzahl der Plättchen an der **Stelle n** beschreibt ein Term mit n (ab G). Zwei Terme sind **gleichwertig**, wenn sie für jede Figur dieselbe Anzahl liefern.
 _Avoid_: Folge, Zahlenfolge, Bildfolge, Kärtchenmuster
 
+**Strecke mit Überstrich**:
+Eine Strecke zwischen zwei Punkten, geschrieben wie in der Abschlussprüfung mit einem durchgehenden Strich über beiden Buchstaben (A̅B̅, auch A̅′̅B̅′̅); dieselbe Schreibweise steht für ihre Länge (A̅B̅ = 5 cm). Gilt ab Niveau M in Klasse 9 und 10; auf F und G heißen die Seiten a, b, c oder die Strecke steht ohne Strich. Keinen Strich bekommen Figurnamen (Dreieck KLM), Winkel (∢ABC), Punkte und Geraden (die Geraden AC und BD).
+_Avoid_: Seite AB (ab M), Strecke |AB|
+
 **Sinus, Kosinus, Tangens**:
 Seitenverhältnisse im rechtwinkligen Dreieck zu einem spitzen Winkel α: sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete (Klasse 10 Kapitel 1). Die **Gegenkathete** liegt dem Winkel gegenüber, die **Ankathete** liegt an ihm an. Den Winkel zu einem Wert liefert die **Umkehrtaste** sin⁻¹, cos⁻¹ oder tan⁻¹ (ab G); der Rechner steht auf Grad (DEG). Sinussatz und Kosinussatz kommen nicht vor; allgemeine Dreiecke werden über eine Höhe in rechtwinklige **Teildreiecke** zerlegt.
 _Avoid_: Sinussatz, Kosinussatz, Bogenmaß, arcsin
