@@ -17,6 +17,7 @@
 
 import { pruefeAntwort } from '../src/schueler/logik.js';
 import { rechne, kreis9Gleichungen } from './pruefe-kreis9.mjs';
+import { ohneUeberstrich, ueberstrichMaengel } from './ueberstrich.mjs';
 
 export const istZylinder9Lernziel = (id) => id.startsWith('9.7.');
 export const zylinder9Gleichungen = (text, pi = null) => kreis9Gleichungen(text, pi);
@@ -346,8 +347,9 @@ function koerperPasst(a) {
   return m;
 }
 
-export function pruefeZylinder9Aufgabe(a, fehlvorstellungen) {
-  const m = [];
+// Version 0.124 (ADR 0105): Der Prüfer rechnet mit dem Text ohne Überstrich; die Regel für den Strich prüft tools/ueberstrich.mjs.
+export function pruefeZylinder9Aufgabe(gesetzt, fehlvorstellungen) {
+  const a = ohneUeberstrich(gesetzt), m = [...ueberstrichMaengel(gesetzt)];
   m.push(...formatMaengel(a, fehlvorstellungen), ...regelMaengel(a), ...nachweisMaengel(a), ...koerperPasst(a));
   if (!(a.nachweis ?? []).length) m.push('Nachweis fehlt');
   // Rechnungen im Auftrag stimmen, außer sie werden jemandem zugeschrieben (Fehlersuche).

@@ -11,6 +11,7 @@
 // tools/pruefe-pool.mjs ruft pruefeKreis9Aufgabe für jede Aufgabe mit einem Lernziel 9.6.… auf.
 
 import { pruefeAntwort } from '../src/schueler/logik.js';
+import { ohneUeberstrich, ueberstrichMaengel } from './ueberstrich.mjs';
 
 export const istKreis9Lernziel = (id) => id.startsWith('9.6.');
 
@@ -397,8 +398,9 @@ function regelMaengel(a) {
   return m;
 }
 
-export function pruefeKreis9Aufgabe(a, fehlvorstellungen) {
-  const m = [];
+// Version 0.124 (ADR 0105): Der Prüfer rechnet mit dem Text ohne Überstrich; die Regel für den Strich prüft tools/ueberstrich.mjs.
+export function pruefeKreis9Aufgabe(gesetzt, fehlvorstellungen) {
+  const a = ohneUeberstrich(gesetzt), m = [...ueberstrichMaengel(gesetzt)];
   m.push(...formatMaengel(a, fehlvorstellungen), ...regelMaengel(a), ...nachweisMaengel(a));
   if (!(a.nachweis ?? []).length) m.push('Nachweis fehlt');
   // Rechnungen im Auftrag stimmen, außer sie werden jemandem zugeschrieben (Fehlersuche).

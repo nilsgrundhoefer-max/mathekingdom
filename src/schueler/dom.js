@@ -53,9 +53,10 @@ export function mitBruch(text) {
 // Klasse 6, Kapitel 4 (ADR 0047): Über den Ziffern der Periode steht ein Strich (im Text U+0305 nach jeder Ziffer: „0,16̅“).
 // Gezeichnet wird er als Überstrich über den Ziffern, damit er in jeder Schrift gleich aussieht.
 // Klasse 10, Kapitel 1 (ADR 0086): Ab M steht eine Strecke wie in der Prüfung mit Überstrich über den Großbuchstaben („A̅B̅“).
-const PERIODE = /((?:[\dA-Z]\u0305)+)/;
+// Klasse 9 (ADR 0105): auch Strecken mit Strich (′) wie „A̅′̅B̅′̅“; der Überstrich läuft durchgehend über die ganze Strecke.
+const PERIODE = /((?:[\dA-Z]\u0305(?:′\u0305)?)+)/;
 export function mitPeriode(text) {
-  return text.split(PERIODE).filter((t) => t !== '').map((t, i) => (PERIODE.test(t) && /^(?:[\dA-Z]\u0305)+$/.test(t)
+  return text.split(PERIODE).filter((t) => t !== '').map((t, i) => (PERIODE.test(t) && /^(?:[\dA-Z]\u0305(?:′\u0305)?)+$/.test(t)
     ? Object.assign(document.createElement('span'), { className: 'periode', textContent: t.replace(/\u0305/g, '') }) : t));
 }
 // Version 0.65: Ein Index im Text („h_c“, die Höhe auf c) wird tiefgestellt gezeichnet. In Auswahllisten und Zeichnungen bleibt er Text.
