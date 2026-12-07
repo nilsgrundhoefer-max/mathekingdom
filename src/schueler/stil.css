@@ -479,10 +479,14 @@ body { margin: 0; background: #efe6d2; }
 #mathekingdom .vorschlag.bruecke { border-left: 5px solid #2e7d6b; margin-top: 10px; }
 
 /* Fokus-Modus und Wegstück (ADR 0016) */
-#mathekingdom .kopf.fokus { padding: 6px 18px; gap: 18px; }
+/* Version 0.123 (ADR 0104): Zurück-Knopf in der Mitte, Wegstück links, Speicherwarnung rechts. Links oben liegt nichts mehr unter dem Zurück-Pfeil des Browsers. */
+#mathekingdom .kopf.fokus { padding: 6px 18px; gap: 18px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+#mathekingdom .kopf.fokus > .wegstueck-anzeige { grid-column: 1; justify-self: start; margin-left: 0; }
+#mathekingdom .kopf.fokus > .zurueck { grid-column: 2; justify-self: center; }
+#mathekingdom .kopf.fokus > .speicher { grid-column: 3; justify-self: end; }
 #mathekingdom .kopf.fokus .zurueck { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px 4px 4px; border: 1px solid transparent; border-radius: 10px; line-height: 1.2; color: var(--nacht); font-size: .92rem; }
 #mathekingdom .kopf.fokus .zurueck:hover { border-color: var(--rand); background: #f1e7cf; }
-#mathekingdom .kopf.fokus .speicher { flex-basis: auto; margin-left: auto; }
+#mathekingdom .kopf.fokus .speicher { flex-basis: auto; }
 #mathekingdom .kopf.fokus .speicher:empty { display: none; }
 #mathekingdom .wegstueck-anzeige { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; font-size: .9rem; color: var(--grau); font-variant-numeric: tabular-nums; }
 #mathekingdom .wegpunkte { display: inline-flex; gap: 6px; }

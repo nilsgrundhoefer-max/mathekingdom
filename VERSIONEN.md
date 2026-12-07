@@ -8,6 +8,18 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.123 vom 07.12.2026
+
+### Schüler
+
+- Der Zurück-Knopf mit dem Wappen steht in der Aufgabe jetzt in der Mitte der Kopfzeile, nicht mehr links unter dem Zurück-Pfeil des Browsers. „Aufgabe 3 von 5“ steht links (ADR 0104).
+- Der Zurück-Pfeil des Browsers meldet nicht mehr ab: Er wirkt wie der Zurück-Knopf und führt eine Ebene höher, nie in eine frühere Aufgabe. Im Schlossgarten bleibt er stehen.
+
+### Lehrkraft
+
+- Lehrer- und Administrator-Dashboard: Der Zurück-Pfeil des Browsers führt zur zuletzt gesehenen Seite (Bereich, Unterseite, Schüler, Klasse) und schließt zuerst ein offenes Schülerfenster oder Tafelbild; Vor geht wieder vorwärts (ADR 0104).
+- Gibt es nichts mehr zurückzublättern, fragt der Browser „Seite verlassen?“, statt still abzumelden.
+
 ## 0.122 vom 05.12.2026
 
 ### Schüler

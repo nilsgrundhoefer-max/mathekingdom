@@ -18,6 +18,7 @@ import { versionsHinweis, versionstext, VERSION_STIL } from '../gemeinsam/versio
 import { testklassenKarte, laufendeSimulation } from './testklasse.js';
 import { aufgabentesterKarte, testerFortschritt, zeigeImTester, TESTER_STIL, ADMIN_MELDUNGEN } from './aufgabentester.js';
 import { laufwerkSchild, LAUFWERK_STIL } from '../gemeinsam/laufwerke.js';
+import { starteVerlauf } from '../gemeinsam/verlauf.js';
 
 const gemerkt = gemerkteOrdner('mathekingdom-admin');
 // Zwei Ordnersätze, etwa Schule und zu Hause (Version 0.47, ADR 0040).
@@ -1316,6 +1317,20 @@ function male(behalten = true) {
     h('footer', { class: 'fuss' }, versionsHinweis('lehrkraft')),
   ].filter(Boolean));
   if (gemerkt) stelleEingabenHer(gemerkt);
+  verlauf.merke();
+}
+// ---------- Browser-Zurück (Version 0.123, ADR 0104) ----------
+// Bereich, Unterseite und gewählte Klasse sind Einträge im Browser-Verlauf; Zurück und Vor blättern darin.
+// Der erste Eintrag ist die Übersicht; ein Zurück darüber hinaus fragt Chrome „Seite verlassen?“.
+let verlauf = { merke() {} };
+const adminStand = () => (z.v ? { tab: z.tab, seiten: { ...z.seiten }, klasse: z.klasse ?? null } : null);
+function geheZuStand(s) {
+  if (!z.v) return;
+  geheZu(s?.tab ?? 'uebersicht');
+  z.seiten = { ...(s?.seiten ?? z.seiten) };
+  if (s && s.klasse !== undefined) { z.klasse = s.klasse; z.gabe = null; z.wechsel = null; }
+  male();
+  window.scrollTo?.(0, 0);
 }
 
 const ADMIN_STIL = `
@@ -1395,4 +1410,5 @@ if (typeof document !== 'undefined') {
   wurzel = document.getElementById('mathekingdom-lehrer') ?? document.body.appendChild(h('div', { id: 'mathekingdom-lehrer' }));
   document.head.append(h('style', {}, stil + VERSION_STIL + LAUFWERK_STIL + TESTER_STIL + ADMIN_STIL));
   male();
+  verlauf = starteVerlauf({ schnappschuss: adminStand, zurueck: geheZuStand, vor: geheZuStand, angemeldet: () => Boolean(z.v) });
 }

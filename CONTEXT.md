@@ -1161,6 +1161,14 @@ _Avoid_: Wochenmission, Wochenziel
 Ein Päckchen von fünf Aufgaben, etwa fünf Minuten Arbeit, mit „Aufgabe 3 von 5“ und einem kurzen Abschluss („Wegstück geschafft: 4 von 5“). Es gliedert eine lange Arbeitsphase in kleine, abschließbare Teile; eine Stunde hat etwa zehn bis zwölf Wegstücke.
 _Avoid_: Runde (das ist ein Knopftext), Etappe (das ist das Kapitel), Chunk, Sequenz
 
+**Zurück-Knopf**:
+Der Knopf mit dem eigenen Wappen und „← Meilenstein“ (oder „← Regionskarte“, „← Schlossgarten“) in der schmalen Kopfzeile während einer Aufgabe. Er führt eine Ebene höher und steht in der Mitte der Kopfzeile, nicht links unter dem Zurück-Pfeil des Browsers (ADR 0104).
+_Avoid_: Menü, Startseite
+
+**Browser-Zurück**:
+Der Zurück-Pfeil des Browsers, Alt+← oder die Zurück-Taste der Maus. Er verlässt keines der drei Dashboards, solange man angemeldet ist: im Schüler-Dashboard wirkt er wie der Zurück-Knopf und bleibt im Schlossgarten stehen, im Lehrer- und Administrator-Dashboard führt er zur zuletzt gesehenen Seite. Erst wenn es nichts mehr zurückzublättern gibt, fragt der Browser „Seite verlassen?“ (ADR 0104).
+_Avoid_: Abmelden (das wäre nur das Schließen des Fensters)
+
 **Seitenblick**:
 Die eine Aufgabe in einem Wegstück, die zu einem schon besiegelten Lernziel desselben Kapitels gehört statt zum laufenden. Sie bringt Münzen, zählt für kein Siegel und nimmt keines weg. Sie kommt erst, wenn der Schüler in der aktuellen Klassenstufe mindestens 10 Siegel und im selben Kapitel mindestens 3 Siegel hat; vorher entfällt sie. Sie sagt dazu, wo es danach weitergeht.
 _Avoid_: Rückblick (der ist ein eigenes Päckchen, einmal am Tag), Wiederholungsaufgabe

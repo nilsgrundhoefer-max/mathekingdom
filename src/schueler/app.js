@@ -42,6 +42,7 @@ import { lueckenLoesungstext, offenerLoesungstext } from './luecken.js';
 import { bindeUmbrueche } from './umbruch.js';
 import { starteSpiel } from './spiele.js';
 import * as PA from './probeansicht.js';
+import { starteVerlauf } from '../gemeinsam/verlauf.js';
 
 const jetzt = () => new Date().toISOString();
 const z = { // Zustand der laufenden Sitzung
@@ -49,6 +50,7 @@ const z = { // Zustand der laufenden Sitzung
   ansicht: { name: 'anmeldung' }, speicherstatus: null, meldung: null, wartePlatz: null,
 };
 let wurzel;
+let verlauf = { merke() {} }; // Browser-Zurück (ADR 0104); in Schülervorschau und Aufgabentester ohne Verlauf
 
 // ---------- Rahmen ----------
 function zeige(ansicht) {
@@ -67,6 +69,7 @@ function zeige(ansicht) {
     z.stand.aktiv = null; z.dienst.markiere();
   }
   male();
+  verlauf.merke();
 }
 function geaendert() { z.dienst?.markiere(); }
 // Betriebsprotokoll im Speicherstand: nur Starts und technische Probleme, nie Lerndaten (ADR 0013).
@@ -172,11 +175,19 @@ function zurueckVon(a) {
   if (a.kapitel) return { text: 'Regionskarte', tun: () => zeige({ name: 'region', kapitel: a.kapitel }) };
   return { text: 'Schlossgarten', tun: () => zeige({ name: 'schlossgarten' }) };
 }
+// Browser-Zurück (ADR 0104) geht wie der Zurück-Knopf eine Ebene höher, nie in eine frühere Aufgabe. Im Schlossgarten bleibt es stehen.
+function ebeneHoeher(a) {
+  if (a.name === 'schlossgarten' || a.name === 'anmeldung') return null;
+  if (a.name === 'minispiel') return () => zeige({ name: 'spiele' });
+  if (a.name === 'region') return () => zeige({ name: 'schlossgarten' });
+  return zurueckVon(a).tun;
+}
+// Version 0.123 (ADR 0104): Der Zurück-Knopf steht in der Mitte, nicht mehr links unter dem Zurück-Pfeil des Browsers.
 function fokusKopf() {
   const zurueck = zurueckVon(z.ansicht), status = z.speicherstatus;
   return h('header', { class: 'kopf fokus' },
-    h('button', { class: 'wappenknopf zurueck', id: 'zurueck', title: `Zurück: ${zurueck.text}`, onclick: zurueck.tun }, wappenBild(z.stand.wappen, 30), h('span', {}, `← ${zurueck.text}`)),
     wegstueckAnzeige(),
+    h('button', { class: 'wappenknopf zurueck', id: 'zurueck', title: `Zurück: ${zurueck.text}`, onclick: zurueck.tun }, wappenBild(z.stand.wappen, 30), h('span', {}, `← ${zurueck.text}`)),
     h('div', { class: 'speicher fehler', id: 'speicherstatus', role: 'status' }, status && !status.ok ? 'Speichern fehlgeschlagen. Sag deiner Lehrkraft Bescheid.' : ''));
 }
 // „Aufgabe 3 von 5“ mit fünf Punkten: grün gelöst, hell nicht gelöst, umrandet die laufende Aufgabe.
@@ -2419,6 +2430,11 @@ export function starte(ziel) {
     return;
   }
   male();
+  verlauf = starteVerlauf({
+    schnappschuss: () => (z.stand ? `${z.ansicht.name}:${z.ansicht.seit ?? 0}` : null),
+    zurueck: () => { if (z.stand) ebeneHoeher(z.ansicht)?.(); },
+    angemeldet: () => Boolean(z.stand),
+  });
   setTimeout(() => wurzel.querySelector('#code')?.focus());
 }
 if (typeof document !== 'undefined') {
