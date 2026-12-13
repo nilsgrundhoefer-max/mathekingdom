@@ -151,6 +151,16 @@ export function koerperZellen(bed, punkte) {
   return neu.length === punkte.length && neu.length === bed.fehlt && istWuerfelnetz([...bed.gegeben, ...neu]);
 }
 
+// Version 0.125 (ADR 0106): Fehlt im Würfelnetz genau ein Quadrat, passen oft mehrere Kästchen. Alle passenden im Gitter,
+// damit Lösung, Tafelbild und Meldung nicht nur ein Beispiel zeigen.
+export function passendeKaestchen(aufgabe) {
+  const bed = aufgabe.bedingung;
+  if (aufgabe.eingabe !== 'zellen' || bed?.art !== 'netz' || bed.fehlt !== 1) return aufgabe.loesung;
+  const alle = [];
+  for (let y = 0; y < aufgabe.gitter.h; y++) for (let x = 0; x < aufgabe.gitter.b; x++) if (koerperZellen(bed, [[x, y]])) alle.push([x, y]);
+  return alle.length ? alle : aufgabe.loesung;
+}
+
 // Die Lösung in Worten, für Ergebniszeile, Tafelbild und Meldungen.
 export function gitterLoesung(aufgabe) {
   if (aufgabe.eingabe === 'parabel') return `zum Beispiel die Parabel durch ${aufgabe.beispiel.map(punktText).join(', ')}`;
@@ -159,6 +169,7 @@ export function gitterLoesung(aufgabe) {
   if (aufgabe.eingabe === 'linien') return `zum Beispiel die Geraden durch ${aufgabe.beispiel.map((l) => alsEingabe(l).replace(' ', ' und ')).join(' sowie durch ')}${nachfrage}`;
   if (aufgabe.eingabe === 'linie') return !aufgabe.gitter.achsen ? 'die Linie im Lösungsbild' : `zum Beispiel die Linie durch ${alsEingabe(aufgabe.beispiel).replace(' ', ' und ')}${nachfrage}`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'flaeche') return `zum Beispiel ${aufgabe.loesung.length} Kästchen wie im Bild`;
+  if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'netz' && passendeKaestchen(aufgabe).length > 1 && aufgabe.bedingung.fehlt === 1) return `eines der ${passendeKaestchen(aufgabe).length} Kästchen im Bild, jedes passt`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'netz') return `zum Beispiel ${aufgabe.loesung.length === 1 ? 'das Kästchen' : `die ${aufgabe.loesung.length} Kästchen`} im Bild`;
   if (aufgabe.eingabe === 'zellen' && aufgabe.bedingung?.art === 'form') return `${aufgabe.loesung.length} Kästchen wie im Bild, an jeder Stelle im Gitter`;
   if (aufgabe.eingabe === 'zellen') return `die ${aufgabe.loesung.length} Kästchen im Lösungsbild`;

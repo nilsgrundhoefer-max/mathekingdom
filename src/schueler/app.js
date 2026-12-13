@@ -111,11 +111,29 @@ if (typeof window !== 'undefined') {
   window.addEventListener('unhandledrejection', (e) => meldeProgrammfehler(e.reason?.message ?? String(e.reason), ''));
 }
 // Ein Speicherfehler wird nur beim Wechsel notiert, nicht bei jedem neuen Versuch alle 10 Sekunden.
+// Version 0.125 (ADR 0106): Erholt sich das Speichern innerhalb einer Minute, steht nur eine Info im Protokoll. Erst wenn es
+// länger dauert (oder das Fenster vorher geschlossen wird), wird daraus ein PROBLEM mit „klappt wieder“.
+const SPEICHER_GEDULD = 60000;
+let speicherStoerung = null; // { seit, text, gemeldet, uhr }
+function meldeStoerung() {
+  if (!speicherStoerung || speicherStoerung.gemeldet || !z.stand) return;
+  speicherStoerung.gemeldet = true;
+  notiere('problem', speicherStoerung.text);
+}
+if (typeof window !== 'undefined') window.addEventListener('pagehide', meldeStoerung);
 function speicherMeldung(status) {
   const vorher = z.speicherstatus;
   z.speicherstatus = status;
-  if (!status.ok && vorher?.ok !== false) notiere('problem', `Speichern im Klassenordner fehlgeschlagen: ${status.fehler?.name ?? ''} ${status.fehler?.message ?? ''}`.trim());
-  if (status.ok && vorher?.ok === false) notiere('ok', 'Speichern im Klassenordner klappt wieder');
+  if (!status.ok && vorher?.ok !== false) {
+    speicherStoerung = { seit: Date.now(), text: `Speichern im Klassenordner fehlgeschlagen: ${status.fehler?.name ?? ''} ${status.fehler?.message ?? ''}`.trim(), gemeldet: false };
+    speicherStoerung.uhr = setTimeout(meldeStoerung, SPEICHER_GEDULD);
+  }
+  if (status.ok && vorher?.ok === false && speicherStoerung) {
+    clearTimeout(speicherStoerung.uhr);
+    if (speicherStoerung.gemeldet) notiere('ok', 'Speichern im Klassenordner klappt wieder');
+    else notiere('info', `Speichern im Klassenordner kurz gestört, nach ${Math.max(1, Math.round((Date.now() - speicherStoerung.seit) / 1000))} s von selbst wieder ok (${speicherStoerung.text.replace(/^Speichern im Klassenordner fehlgeschlagen: /, '').split(' ')[0]})`);
+    speicherStoerung = null;
+  }
   maleStatus();
 }
 // Fokus-Modus (ADR 0016): In Aufgabe, Heftcheck und Wegstück-Abschluss bleibt nur das Nötige sichtbar.
@@ -1480,15 +1498,18 @@ export function eingabefelder(auf, a, gesperrt) {
     default: return null;
   }
 }
+// Eine Lücke, deren Lösung eine Zahl ist, enthält keine einzige Ziffer (Version 0.125, ADR 0106).
+const ohneZiffer = (auf, v) => Object.entries(v).some(([n, x]) => x && /\d/.test(String(auf.luecken[n]?.loesung ?? '')) && !/\d/.test(x));
 export function liesEingabe(auf, formular) {
   const feld = (name) => formular.elements[name]?.value.trim() ?? '';
   switch (auf.format) {
-    case 'zahl': { const v = feld('zahl'); return { eingabe: v, leer: !v }; }
+    // Version 0.125 (ADR 0106): Ein Zahlfeld ohne jede Ziffer („ddfdd“) ist keine Antwort und kostet keinen Versuch.
+    case 'zahl': { const v = feld('zahl'); return { eingabe: v, leer: !v, keineZahl: Boolean(v) && !/\d/.test(v) }; }
     case 'zahlenstrahl': { const v = feld(auf.eingabe === 'markieren' ? 'strahl' : 'zahl'); return { eingabe: v, leer: !v }; }
-    case 'tabelle': { const v = Object.fromEntries(Object.keys(auf.luecken).map((n) => [n, feld(`luecke-${n}`)])); return { eingabe: v, leer: Object.values(v).some((x) => !x) }; }
+    case 'tabelle': { const v = Object.fromEntries(Object.keys(auf.luecken).map((n) => [n, feld(`luecke-${n}`)])); return { eingabe: v, leer: Object.values(v).some((x) => !x), keineZahl: ohneZiffer(auf, v) }; }
     case 'diagramm': { const v = auf.teile.map((_, i) => feld(`teil-${i}`)); return { eingabe: v, leer: v.some((x) => !x) }; }
     case 'auswahl': { const v = [...formular.querySelectorAll('input[name=option]:checked')].map((i) => i.value); return { eingabe: v, leer: v.length === 0 }; }
-    case 'luecken': { const v = Object.fromEntries(Object.keys(auf.luecken).map((n) => [n, feld(`luecke-${n}`)])); return { eingabe: v, leer: Object.values(v).some((x) => !x) }; }
+    case 'luecken': { const v = Object.fromEntries(Object.keys(auf.luecken).map((n) => [n, feld(`luecke-${n}`)])); return { eingabe: v, leer: Object.values(v).some((x) => !x), keineZahl: ohneZiffer(auf, v) }; }
     case 'zuordnen': { const v = Object.fromEntries(auf.paare.map((p) => [p.links, feld(`paar-${p.links}`)])); return { eingabe: v, leer: Object.values(v).some((x) => !x) }; }
     case 'sachaufgabe': { const v = auf.teile.map((t, i) => (t.optionen ? [...formular.querySelectorAll(`input[name="teil-${i}"]:checked`)].map((x) => x.value) : feld(`teil-${i}`))); return { eingabe: v, leer: v.some((x) => !x || x.length === 0) }; }
     case 'groesse': return liesGroesse(auf, formular);
@@ -1521,7 +1542,8 @@ export function liesEingabe(auf, formular) {
 
 function pruefe(formular, sicher = null) {
   const a = z.ansicht, auf = a.aufgabe;
-  const { eingabe, leer } = liesEingabe(auf, formular);
+  const { eingabe, leer, keineZahl } = liesEingabe(auf, formular);
+  if (!leer && keineZahl) { a.hinweis = 'Gib eine Zahl ein. Eine Eingabe ohne Ziffern prüft Mathekingdom nicht und sie zählt nicht als Versuch.'; return maleMitEntwurf(eingabe); }
   if (leer) { a.hinweis = auf.format === 'boxplot' ? 'Da fehlt noch etwas. Setze erst alle fünf Striche, bevor du prüfst.' : ['gitter', 'zeichnen', 'winkel', 'faerben', 'streifenfaerben', 'zahlenstrahl'].includes(auf.format) ? 'Da fehlt noch etwas. Tippe oder zeichne erst deine Lösung ins Bild, bevor du prüfst.' : auf.format === 'auswahl' ? 'Da fehlt noch etwas. Kreuze erst eine Antwort an, bevor du prüfst.' : 'Da fehlt noch etwas. Fülle alles aus, bevor du prüfst.'; return maleMitEntwurf(eingabe); }
   if (a.versuch === 0 && sicher != null) a.sicher = sicher;
   const ergebnis = L.pruefeAntwort(auf, eingabe);

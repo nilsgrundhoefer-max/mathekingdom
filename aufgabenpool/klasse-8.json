@@ -193938,26 +193938,43 @@
     "kompetenz": [
      "kommunizieren"
     ],
-    "format": "zahl",
-    "text": "Zeichne das Schrägbild eines Quaders mit a = 4 cm, b = 3 cm und c = 2 cm in dein Heft. Gib an, wie viele Kästchen breit dein Schrägbild ist.",
-    "loesung": 11,
-    "typischeFehler": [
-     {
-      "wert": 14,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    "format": "luecken",
+    "text": "Zeichne das Schrägbild eines Quaders mit a = 4 cm, b = 3 cm und c = 2 cm in dein Heft.\nErgänze dann die Zahlen.\nDie Vorderfläche ist {{v}} Kästchen breit.\nDie Kanten nach hinten gehen {{t}} Kästchen nach rechts.\nDas ganze Schrägbild ist {{w}} Kästchen breit.",
+    "luecken": {
+     "v": {
+      "loesung": 8,
+      "typischeFehler": []
      },
-     {
-      "wert": 8,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     "t": {
+      "loesung": 3,
+      "typischeFehler": [
+       {
+        "wert": 6,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       }
+      ]
      },
-     {
-      "wert": 7,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     "w": {
+      "loesung": 11,
+      "typischeFehler": [
+       {
+        "wert": 14,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       },
+       {
+        "wert": 8,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       },
+       {
+        "wert": 7,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       }
+      ]
      }
-    ],
+    },
     "hilfen": {
      "tipp": "1 cm sind 2 Kästchen. Für 1 cm Tiefe geht es 1 Kästchen nach rechts.",
-     "loesungsschritt": "2 · 4 + 3 = 11"
+     "loesungsschritt": "Vorderfläche 2 · 4 = 8, nach hinten 3, zusammen 8 + 3 = 11."
     },
     "nachweis": [
      {
@@ -193972,6 +193989,19 @@
       "frage": "breite",
       "wert": 11
      },
+     {
+      "art": "schraegbild",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "tiefe",
+      "wert": 3
+     },
+     "2 · 4 = 8",
      "2 · 4 + 3 = 11"
     ],
     "heftaufgabe": true
@@ -194349,26 +194379,43 @@
     "kompetenz": [
      "kommunizieren"
     ],
-    "format": "zahl",
-    "text": "Zeichne das Schrägbild eines Quaders mit a = 5 cm, b = 2 cm und c = 4 cm in dein Heft. Gib an, wie viele Kästchen hoch dein Schrägbild ist.",
-    "loesung": 10,
-    "typischeFehler": [
-     {
-      "wert": 12,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+    "format": "luecken",
+    "text": "Zeichne das Schrägbild eines Quaders mit a = 5 cm, b = 2 cm und c = 4 cm in dein Heft.\nErgänze dann die Zahlen.\nDie Vorderfläche ist {{v}} Kästchen hoch.\nDie Kanten nach hinten gehen {{t}} Kästchen nach oben.\nDas ganze Schrägbild ist {{w}} Kästchen hoch.",
+    "luecken": {
+     "v": {
+      "loesung": 8,
+      "typischeFehler": []
      },
-     {
-      "wert": 8,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     "t": {
+      "loesung": 2,
+      "typischeFehler": [
+       {
+        "wert": 4,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       }
+      ]
      },
-     {
-      "wert": 6,
-      "fehlvorstellung": "tiefe-nicht-verkuerzt"
+     "w": {
+      "loesung": 10,
+      "typischeFehler": [
+       {
+        "wert": 12,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       },
+       {
+        "wert": 8,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       },
+       {
+        "wert": 6,
+        "fehlvorstellung": "tiefe-nicht-verkuerzt"
+       }
+      ]
      }
-    ],
+    },
     "hilfen": {
      "tipp": "Die Kanten nach hinten gehen auch nach oben: 1 Kästchen je cm.",
-     "loesungsschritt": "2 · 4 + 2 = 10"
+     "loesungsschritt": "Vorderfläche 2 · 4 = 8, nach hinten 2, zusammen 8 + 2 = 10."
     },
     "nachweis": [
      {
@@ -194383,6 +194430,19 @@
       "frage": "hoehe",
       "wert": 10
      },
+     {
+      "art": "schraegbild",
+      "a": 5,
+      "b": 2,
+      "c": 4,
+      "o": [
+       0,
+       0
+      ],
+      "frage": "tiefe",
+      "wert": 2
+     },
+     "2 · 4 = 8",
      "2 · 4 + 2 = 10"
     ],
     "heftaufgabe": true

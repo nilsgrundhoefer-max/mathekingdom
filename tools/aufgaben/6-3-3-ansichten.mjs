@@ -141,11 +141,14 @@ function a1() {
 }
 
 // ---------- A2: Ansichten im Gitter färben ----------
-const hFaerben = (n, von) => H(n, `Stell dir vor, du schaust ${VON[von]}.`, 'Färbe für jeden Würfel, den du siehst, ein Kästchen.', 'Würfel hintereinander siehst du nur einmal.');
+// Version 0.125 (ADR 0106): Auf F und G sind im Würfelbau die Flächen farbig, die man aus der gefragten Richtung sieht (vorne oder oben).
+// Bei der Ansicht von vorne sagt der Tipp, dass man nur von der Pfeilseite schaut; die Kinder färbten oft den Grundriss.
+const hFaerben = (n, von) => H(n, ['F', 'G'].includes(n) && von === 'vorne' ? 'Schau nur von der Pfeilseite. Die farbigen Flächen siehst du von vorne.' : `Stell dir vor, du schaust ${VON[von]}.`, 'Färbe für jeden Würfel, den du siehst, ein Kästchen.', 'Würfel hintereinander siehst du nur einmal.');
+const blickVon = (n, von) => (['F', 'G'].includes(n) && ['vorne', 'oben'].includes(von) ? { blick: von } : {});
 function faerbeBau(text, w, von, n, { bild = 'bau', hilfen = null, fehler = null } = {}) {
   const soll = ansicht(w, von), andere = { vorne: ['oben', 'links'], oben: ['vorne', 'links'], links: ['vorne', 'oben'], hinten: ['oben', 'links'], rechts: ['vorne', 'oben'] }[von];
   const fl = fehler ?? [...andere.map((v) => [ansicht(w, v), 'riss-verwechselt']), [spiegleZellen(soll), 'riss-gespiegelt']];
-  return ansichtFaerben(text, soll, fl, hilfen ?? hFaerben(n, von), { bild: bild === 'bau' ? bau(w, { vorne: true }) : risseBild(grundrissMitZahlen(w)), nachweis: [ANSICHT(von, { wuerfel: w })] });
+  return ansichtFaerben(text, soll, fl, hilfen ?? hFaerben(n, von), { bild: bild === 'bau' ? bau(w, { vorne: true, ...blickVon(n, von) }) : risseBild(grundrissMitZahlen(w)), nachweis: [ANSICHT(von, { wuerfel: w })] });
 }
 function faerbeQuader(text, [a, b, c], von, n, hilfen) {
   const soll = { vorne: quaderZellen(a, c), oben: quaderZellen(a, b), links: quaderZellen(b, c) }[von];

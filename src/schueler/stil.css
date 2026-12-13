@@ -1006,6 +1006,8 @@ html:has(#mathekingdom.tafel), html:has(#mathekingdom.tafel) body { background: 
 #mathekingdom .koerperbild .wuerfelflaeche.ton-vorne { fill: #dbe6f3; }
 #mathekingdom .koerperbild .wuerfelflaeche.ton-oben { fill: #f5f8fc; }
 #mathekingdom .koerperbild .wuerfelflaeche.ton-rechts { fill: #a9c0dc; }
+/* Version 0.125 (ADR 0106): Flächen, die man aus der gefragten Richtung sieht. */
+#mathekingdom .koerperbild .wuerfelflaeche.blick { fill: #f2c46b; }
 #mathekingdom .koerperbild .karo { stroke: #d9e3ee; stroke-width: 1; }
 /* Klasse 6 Kapitel 6 (ADR 0049): Körper aus Quadern. Der zweite Teil ist sandfarben, die Schnittlinie gestrichelt, Einheitswürfel als dünnes Raster. */
 #mathekingdom .koerperbild .flaeche.teil-b.ton-vorne { fill: #f6e3b8; }

@@ -8,6 +8,21 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.125 vom 13.12.2026
+
+### Schüler
+
+- Zahlfelder und Zahllücken: Eine Eingabe ohne jede Ziffer (etwa „ddfdd“) wird nicht geprüft und zählt nicht als Versuch; es erscheint „Gib eine Zahl ein“ (ADR 0106).
+- Grundrisse mit Zahlen (Klasse 6, Ansichten): Ein Pfeil „vorne“ unter dem Grundriss zeigt, von wo der Aufriss gesehen wird, wie beim Würfelbau.
+- Ansichten im Gitter färben auf Bronze und Silber: Im Würfelbau sind die Flächen farbig, die man von vorne bzw. von oben sieht; bei „von vorne“ sagt der Tipp „Schau nur von der Pfeilseite“.
+- Würfelnetz ergänzen: Die Lösung zeigt alle Kästchen, die passen, nicht nur ein Beispiel.
+- Schrägbild im Heft (6.3.2-S2-M-02 und -M-05): Nach dem Zeichnen werden Vorderfläche, Tiefe und Gesamtzahl der Kästchen einzeln abgefragt.
+- Betriebsprotokoll: Ein Speicherfehler, der sich innerhalb einer Minute von selbst behebt, steht nur noch als Info im Protokoll; erst danach (oder wenn das Fenster vorher geschlossen wird) als Problem.
+
+### Lehrkraft
+
+- Teststunde exportieren und Auffällige Aufgaben: Bei Gitteraufgaben steht jetzt die hinterlegte Fehlvorstellung (etwa Grund- und Aufriss verwechselt) statt immer „unbekannt“.
+
 ## 0.124 vom 07.12.2026
 
 ### Schüler

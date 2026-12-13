@@ -9,6 +9,7 @@ import { pruefeTerm } from '../schueler/term.js';
 import { pruefeGleichung, gleichungText } from '../schueler/gleichung.js';
 import { pruefeLoesungen, loesungenText } from '../schueler/quadrat.js';
 import { pruefeDezimal, pruefeBruch, pruefeFaerben, leseTeile, pruefePeriode } from '../schueler/bruch.js';
+import { pruefeGitter } from '../schueler/geo.js';
 
 const TAG = 86400000;
 const anteil = (a, b) => (b ? a / b : null);
@@ -94,7 +95,8 @@ export function falscheTeile(a, eingabe) {
     case 'zeichen': { const n = String(eingabe ?? '').replace(/\s/g, '').toUpperCase(); const f = (a.typischeFehler ?? []).find((x) => x.wert === n); return !n || n === a.loesung ? [] : [{ text: n, erwartet: Boolean(f), ...(f?.fehlvorstellung && { fehlvorstellung: f?.fehlvorstellung }) }]; }
     case 'schaetzen': { const n = Number(norm(eingabe)); return !norm(eingabe) || (n >= a.bereich[0] && n <= a.bereich[1]) ? [] : [{ text: norm(eingabe), erwartet: (a.typischeFehler ?? []).some((f) => n >= f.von && n <= f.bis) }]; }
     // Kapitel 5: Gitterzeichnen. Die Eingabe ist schon ein lesbarer Text aus Punkten.
-    case 'gitter': return eingabe ? [{ text: String(eingabe), erwartet: false }] : [];
+    // Version 0.125 (ADR 0106): Die Fehlvorstellung kommt aus derselben Prüfung wie im Schüler-Dashboard, sonst stand bei Gitteraufgaben immer „unbekannt“.
+    case 'gitter': { if (!eingabe) return []; const e = pruefeGitter(a, eingabe); return [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     // Kapitel 9: Brucheingabe und Teile färben.
     case 'bruch': { const e = pruefeBruch(a, eingabe); return !String(eingabe ?? '').trim() || e.richtig ? [] : [{ text: String(eingabe), erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
     case 'faerben': { const e = pruefeFaerben(a, eingabe); return eingabe == null || e.richtig ? [] : [{ text: `${leseTeile(eingabe).length} Teile gefärbt`, erwartet: !!e.fehlvorstellung, ...(e.fehlvorstellung && { fehlvorstellung: e.fehlvorstellung }) }]; }
