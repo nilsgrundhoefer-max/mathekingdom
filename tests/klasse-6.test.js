@@ -229,7 +229,7 @@ test('Simulierte Klasse 6: Schüler arbeiten in Kapitel 1, die Lehrerauswertung 
   assert.doesNotThrow(() => {
     A.lernzielmatrix(staende, eigene, zielniveaus); A.lernzielStatistik(staende, eigene); A.aufgabenStatistik(staende); A.fehlerStatistik(staende);
     A.aufgabenAudit(staende, index); A.aufgabenUebersicht(staende, pool, index); A.berichtstabellen(staende, pool, index, zielniveaus, (c) => c, jetzt);
-    A.brueckenImpulse(staende, index, jetzt); A.grundlagenHinweise(staende, index); A.vorwissen(staende, pool, '6.1'); A.schnelllaeufer(staende, pool, index, zielniveaus, jetzt);
+    A.brueckenHinweise(staende, index, jetzt); A.grundlagenHinweise(staende, index); A.vorwissen(staende, pool, '6.1'); A.schnelllaeufer(staende, pool, index, zielniveaus, jetzt);
     A.voraussetzungenVon(index, eigene.map((l) => l.id));
     for (const s of staende) { A.kennzahlen(s.stand, zielniveaus[s.code], jetzt); A.livestatus(s.stand, zielniveaus[s.code], jetzt); A.afbProfil(s.stand, index); A.kompetenzProfil(s.stand.versuche, index); A.schwaechsteLernziele(s.stand, index); A.selbsteinschaetzung(s.stand, pool); A.diskrepanz(s.stand, pool); }
   });

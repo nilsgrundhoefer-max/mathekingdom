@@ -8,6 +8,15 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.126 vom 14.12.2026
+
+### Lehrkraft
+
+- Stunde: Die Spalte „Impulse“ ist weg. Die Kinder arbeiten einzeln, darum zeigt die Stunde nur noch die Akut-Zone und den Klassenraum; der Sitzplan bekommt die frei gewordene Breite (ADR 0107).
+- Auswerten › Klasse: neue Karte „Hinweise zu einzelnen Kindern“ mit zwei Gruppen. Braucht Aufmerksamkeit: Brücke, Grundlage zum zweiten Mal, unter dem Ziel geschafft, lässt heute nach. Kann mehr: Kapitel fertig, Schnellläufer und Selbsteinschätzung (beide mit „Zielniveau anheben“), Sonderauftrag erledigt. Ein Klick auf den Namen öffnet das Kind, „Gesehen“ blendet einen Hinweis für 14 Tage aus.
+- Brücke und Schnellläufer zählen die letzten 7 Tage statt nur der laufenden Stunde, damit sie nach der Stunde noch da sind.
+- Schülerfenster und Schülerseite zeigen die Hinweise zu diesem Kind.
+- Mini-Workshops („kommen hier nicht weiter“, „machen denselben Fehler“) gibt es nicht mehr. Das Tafelbild öffnet sich aus „Für die nächste Stunde“ und „Diese Aufgaben ansehen“.
 ## 0.125 vom 13.12.2026
 
 ### Schüler

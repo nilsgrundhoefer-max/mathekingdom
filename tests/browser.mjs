@@ -870,7 +870,9 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(await seite.locator('.tabs.bereiche > button').count(), 4);
   assert.equal(await seite.locator('[data-tab=stunde].aktiv').count(), 1); // im Unterricht öffnet „Stunde“
   await foto(seite, 'lehrer-jetzt');
-  assert.match(await seite.innerText('.impulse'), /Selbsteinschätzung: Carla Rossi hat sich an den letzten 3 Meilensteinen unterschätzt/);
+  // Seit 0.126 (ADR 0107): keine Impulse mehr in der Stunde, nur Akut-Zone und Klassenraum.
+  assert.equal(await seite.locator('.stunde-raster > *').count(), 2);
+  assert.equal(await seite.locator('[data-hinweis]').count(), 0);
   // Seit 0.81 steht über Rufen zur selben Aufgabe eine Gruppenzeile; gezählt werden die Karten der Kinder.
   const wartend = await seite.locator('.schlange li[data-akut]').count();
   await seite.locator('[data-komme]').first().click();
@@ -897,7 +899,6 @@ async function weiter(seite, wahl = '#weiter') {
   assert.ok(await seite.locator('.sitzplan .aufgabenreihe i').count() > 14);
   assert.ok(await seite.locator('.sitzplan .aufgabenreihe').evaluateAll((l) => l.every((x) => x.children.length <= 8)));
   assert.equal(await seite.locator('.wegreihe').count(), 0);
-  assert.match(await seite.innerText('.impulse'), /Unter dem Ziel: Jonas Weber hat .* zum 2\. Mal nur auf/);
   await seite.click('[data-jetzt=verlauf]');
   await seite.waitForSelector('#stundenverlauf .saeulenbild svg rect');
   assert.equal(await seite.locator('.stundentabelle tbody tr').count(), 14);
@@ -930,6 +931,11 @@ async function weiter(seite, wahl = '#weiter') {
   assert.match(await seite.innerText('#ausgeblendet'), /^4 Auswertungen ausgeblendet/);
   assert.ok(await seite.locator('#wer-steht-wo #ls-filter').count()); // seit 0.116 über der Heatmap, die Gründe daneben in #foerderung
   assert.equal(await seite.locator('#naechste-stunde .vorschlag').count(), 3);
+  // Hinweise zu einzelnen Kindern (seit 0.126, ADR 0107) unter Auswerten › Klasse.
+  assert.match(await seite.innerText('#hinweise'), /Selbsteinschätzung: Carla Rossi hat sich an den letzten 3 Meilensteinen unterschätzt/);
+  assert.match(await seite.innerText('#hinweise'), /Unter dem Ziel: Jonas Weber hat .* zum 2\. Mal nur auf/);
+  await seite.locator('#hinweise [data-hinweis=selbsteinschaetzung] [data-gesehen]').click();
+  assert.equal(await seite.locator('#hinweise [data-hinweis=selbsteinschaetzung]').count(), 0);
   assert.ok(await seite.locator('#wiederholen .stapel li').count() > 0);
   await foto(seite, 'lehrer-lernstand-schlank');
   await seite.click('#ansicht-anpassen');
@@ -1305,9 +1311,14 @@ async function weiter(seite, wahl = '#weiter') {
   assert.equal(nachher.sonderauftraege.length, 1);
   assert.ok(nachher.muenzen >= muenzenVorher + 100);
   assert.equal(nachher.versuche.filter((v) => v.sonderauftrag).length, 3);
-  await lehrer.waitForSelector(`[data-sa-erledigt="${aylin}"]`, { timeout: 15000 });
-  assert.match(await lehrer.innerText(`[data-sa-erledigt="${aylin}"]`), /2 von 3 Aufgaben/);
-  await lehrer.click(`[data-sa-erledigt="${aylin}"] button:has-text("Ansehen")`);
+  // Seit 0.126 (ADR 0107) steht „Sonderauftrag erledigt“ als Hinweis unter Auswerten › Klasse und im Schülerfenster.
+  await lehrer.click('[data-tab=auswerten]');
+  const saHinweis = `#hinweise [data-hinweis=sonderauftrag][data-code="${aylin}"]`;
+  await lehrer.waitForSelector(saHinweis, { timeout: 15000 });
+  assert.match(await lehrer.innerText(saHinweis), /2 von 3 Aufgaben/);
+  await lehrer.click('[data-tab=stunde]');
+  await lehrer.click(`.sitzplan .platz[data-schueler="${aylin}"]`);
+  assert.match(await lehrer.innerText('#hinweise-kind'), /Sonderauftrag erledigt: .* 2 von 3 Aufgaben/);
   assert.match(await lehrer.innerText('#sonderauftrag-stand'), /erledigt[\s\S]*2 von 3 richtig/);
   await lehrer.click('#overlay-zu');
 

@@ -346,7 +346,7 @@ Der Baustein, den ein Lernziel voraussetzt und den seine F-Aufgaben üben, in ei
 _Avoid_: Förderaufgabe, Bronze-Aufgabe
 
 **Grundlagen-Schleife**:
-Der Umweg über F bei einem einzelnen Lernziel: Löst ein Schüler auf G zwei Aufgaben trotz Lösungsschritt-Kärtchen nicht oder wird das Lernziel wackelig, kommen F-Aufgaben, bis drei richtig sind. Dann geht es von selbst zurück. Beim zweiten Mal erfährt es die Lehrkraft als Impuls mit dem Namen der Grundlage.
+Der Umweg über F bei einem einzelnen Lernziel: Löst ein Schüler auf G zwei Aufgaben trotz Lösungsschritt-Kärtchen nicht oder wird das Lernziel wackelig, kommen F-Aufgaben, bis drei richtig sind. Dann geht es von selbst zurück. Beim zweiten Mal erfährt es die Lehrkraft als Hinweis mit dem Namen der Grundlage.
 _Avoid_: Abstieg, Herunterstufen
 
 **Nachweis**:
@@ -389,7 +389,7 @@ Ein Unterkapitel auf der Regionskarte. Er ist gemeistert, wenn der Schüler alle
 _Avoid_: Station, Haltestelle, Level, Knotenpunkt
 
 **Aufgabenführung**:
-Der Weg, den das Schüler-Dashboard von selbst vorschlägt, wenn der Schüler auf „Nächste Aufgabe“ oder „Hier geht es weiter“ drückt. Sie geht in Runden: In der ersten Runde kommt jedes Lernziel des Meilensteins, an dem er zuletzt gearbeitet hat, einmal dran, bis es ein Siegel hat oder unter dem Ziel geschafft ist, dann der nächste Meilenstein im Lernpfad. Lieber den ganzen Lernpfad auf Silber als lange in einem Lernziel. Ist der Lernpfad einmal durchgearbeitet, beginnt die nächste Runde vorn bei den Lernzielen ohne Siegel, wieder auf dem Zielniveau. Ein Lernziel, das zweimal nur unter dem Ziel geschafft ist, schlägt sie nicht mehr von selbst vor; die Lehrkraft bekommt dazu einen Impuls. Abstecher überspringt sie, bietet sie aber an. Sie zwingt nichts; der Schüler darf jeden offenen Meilenstein selbst wählen.
+Der Weg, den das Schüler-Dashboard von selbst vorschlägt, wenn der Schüler auf „Nächste Aufgabe“ oder „Hier geht es weiter“ drückt. Sie geht in Runden: In der ersten Runde kommt jedes Lernziel des Meilensteins, an dem er zuletzt gearbeitet hat, einmal dran, bis es ein Siegel hat oder unter dem Ziel geschafft ist, dann der nächste Meilenstein im Lernpfad. Lieber den ganzen Lernpfad auf Silber als lange in einem Lernziel. Ist der Lernpfad einmal durchgearbeitet, beginnt die nächste Runde vorn bei den Lernzielen ohne Siegel, wieder auf dem Zielniveau. Ein Lernziel, das zweimal nur unter dem Ziel geschafft ist, schlägt sie nicht mehr von selbst vor; die Lehrkraft bekommt dazu einen Hinweis. Abstecher überspringt sie, bietet sie aber an. Sie zwingt nichts; der Schüler darf jeden offenen Meilenstein selbst wählen.
 _Avoid_: Empfehlung, Lernpfad (das ist der Weg durch das Kapitel)
 
 **Kapitel geschafft**:
@@ -920,7 +920,7 @@ Die Tabelle aus Buchungen und Kontostand im Abstecher „Girokonto“. Eine Guts
 _Avoid_: Kontotabelle, Bankauszug
 
 **Brücke**:
-Drei Aufgaben zu einer Voraussetzung, eine Niveaustufe unter dem Zielniveau, die das Schüler-Dashboard auf M und E vorschlägt, wenn ein Lernziel wackelig wird. Auf G greift stattdessen die Grundlagen-Schleife. Höchstens eine je Lernziel und Tag, freiwillig; die Lehrkraft bekommt dazu einen Impuls.
+Drei Aufgaben zu einer Voraussetzung, eine Niveaustufe unter dem Zielniveau, die das Schüler-Dashboard auf M und E vorschlägt, wenn ein Lernziel wackelig wird. Auf G greift stattdessen die Grundlagen-Schleife. Höchstens eine je Lernziel und Tag, freiwillig; die Lehrkraft bekommt dazu einen Hinweis.
 _Avoid_: Förderaufgabe, Rückweg
 
 **Vorstufe**:
@@ -1424,26 +1424,27 @@ _Avoid_: CI, Pipeline
 - **Tempo**: Abgeschlossene Aufgaben je zehn Minuten in der laufenden Stunde, verglichen mit dem Median der Klasse. Es sagt nichts über die Güte, nur über die Menge.
   _Avoid_: Geschwindigkeit, Leistung
 - **Zeitleiste**: Die Folge der Aufgaben eines Schülers in der laufenden Stunde, jede mit Niveaustufe und gelöst oder nicht, im Schülerfenster.
-- **Impuls**: Vorschlag des Lehrer-Dashboards an die Lehrkraft, zum Beispiel ein Mini-Workshop, wenn mehrere Schüler denselben typischen Fehler machen, oder ein Hinweis auf einen Schnellläufer.
+- **Hinweis (Lehrersicht)**: Was das Lehrer-Dashboard der Lehrkraft über ein einzelnes Kind mitteilt, damit sie es nach der Stunde in Ruhe entscheidet. Zwei Arten: Braucht Aufmerksamkeit (Brücke, Grundlage zum zweiten Mal, unter dem Ziel geschafft, lässt nach) und Kann mehr (Kapitel fertig, Schnellläufer, Selbsteinschätzung zu niedrig, Sonderauftrag erledigt). Hinweise stehen unter Auswerten › Klasse, im Schülerfenster und auf der Schülerseite, nie im Bereich Stunde, weil die Kinder einzeln arbeiten. Vorschläge für die ganze Klasse gibt es nur unter „Für die nächste Stunde“.
+  _Avoid_: Impuls, Mini-Workshop (beides gibt es nicht mehr)
 - **Lernbegleiter**: Ein Schüler, der ein Lernziel schon erreicht hat und einem blockierten Mitschüler helfen könnte. Wer vermutlich rät, wird nicht vorgeschlagen. Nur ein Vorschlag an die Lehrkraft.
-- **Schnellläufer**: Ein Schüler, der in der laufenden Stunde einen Meilenstein gemeistert hat. Wer vermutlich rät, ist kein Schnellläufer. Die Lehrkraft kann sein Zielniveau anheben.
+- **Schnellläufer**: Ein Schüler, der in den letzten sieben Tagen einen Meilenstein im Aktuellen Kapitel gemeistert hat. Wer vermutlich rät, ist kein Schnellläufer. Die Lehrkraft kann sein Zielniveau anheben.
 - **Gesperrter Meilenstein**: Ein Meilenstein, den die Lehrkraft für einen Schüler geschlossen hat. Der Schüler sieht sie, kann dort aber keine Aufgaben starten. Gemeistert wird ein Meilenstein nie von Hand, sondern nur über seine Lernziele.
 - **Nachricht**: Kurzer Text der Lehrkraft an einen einzelnen Schüler. Der Schüler bestätigt ihn.
 - **Anforderungsbereich (AFB)**: Einordnung jeder Aufgabe in I (Reproduzieren), II (Zusammenhänge herstellen) oder III (Verallgemeinern und Reflektieren). Unabhängig von der Niveaustufe.
 - **Aufgaben-Audit**: Auswertung je Aufgabe, um unklare oder zu schwere Aufgaben im Aufgabenpool zu finden.
 - **Abbruch**: Ein Schüler verlässt eine Aufgabe ohne Ergebnis.
-- **Bereich**: Einer der vier Teile des Lehrer-Dashboards, geordnet nach dem Ablauf der Lehrkraft: Stunde (Akut-Zone, Impulse, Sitzplan oder Stundenverlauf), Auswerten (Klasse und einzelne Schüler samt Berichten), Schülervorschau, Verwalten (Schüler und Codes, Kapitel und Tore, Spielregeln, Kapitelstart und Vorausarbeiten). Nach der Klassenwahl und der Wahl des Aktuellen Kapitels erscheint Stunde.
+- **Bereich**: Einer der vier Teile des Lehrer-Dashboards, geordnet nach dem Ablauf der Lehrkraft: Stunde (Akut-Zone, Sitzplan oder Stundenverlauf), Auswerten (Klasse samt Hinweisen und einzelne Schüler samt Berichten), Schülervorschau, Verwalten (Schüler und Codes, Kapitel und Tore, Spielregeln, Kapitelstart und Vorausarbeiten). Nach der Klassenwahl und der Wahl des Aktuellen Kapitels erscheint Stunde.
   _Avoid_: Reiter, Tab
 - **Leitfrage**: Die eine Frage, die ein Bereich beantwortet. Stunde: Wer braucht mich in dieser Minute? Auswerten: Was plane ich für die nächste Stunde, wen fördere ich, was wiederhole ich mit allen, was gebe ich Eltern mit? Schülervorschau: Was sehen meine Schüler gerade, und stimmt die Aufgabe? Was keiner Leitfrage dient, gehört nach Verwalten oder ist eine ausschaltbare Auswertung.
 - **Schülervorschau**: Das Schüler-Dashboard einer Klasse, wie es ein Schüler dieser Klasse sieht (offene Tore, Aktuelles Kapitel, Spielregeln), aber ohne Schülercode und ohne dass etwas gespeichert wird. Die Lehrkraft kann jede Aufgabe direkt anspringen, sieht daneben Lösung, typische Fehler, Aufgabenkennung und wie ihre Klasse die Aufgabe gelöst hat, und macht von dort eine Aufgabenmeldung.
   _Avoid_: Schüleransicht (Ansicht ist die Wahl der Auswertungen), Testmodus, Aufgabentester (das ist die Karte des Administrators)
-- **Schülerfenster**: Das kurze Fenster im Bereich Stunde, das sich beim Klick auf einen Namen öffnet: heute in dieser Stunde, Nachricht, Sonderauftrag und der Weg zur ganzen Auswertung des Schülers unter Auswerten.
+- **Schülerfenster**: Das kurze Fenster im Bereich Stunde, das sich beim Klick auf einen Namen öffnet: heute in dieser Stunde, Hinweise zu diesem Kind, Nachricht, Sonderauftrag und der Weg zur ganzen Auswertung des Schülers unter Auswerten.
 - **Typischer Fehler (Lehrersicht)**: Im Lehrer-Dashboard heißt es überall „typischer Fehler“, auch wo die Fehlvorstellung dahinter gemeint ist.
 - **Auswertung**: Eine einzelne Karte mit Zahlen oder Namen im Bereich Auswerten, etwa die Heatmap „Wer steht wo?“ oder das Kompetenzprofil. Sie ist entweder fest (beantwortet die Leitfrage des Bereichs) oder ausschaltbar. Eine Einstellung wie „Meilensteine sperren“ ist keine Auswertung.
   _Avoid_: Statistik, Analyse, Widget
 - **Ansicht**: Welche ausschaltbaren Auswertungen eine Lehrkraft eingeschaltet hat. Sie gilt für alle Klassen dieser Lehrkraft und liegt in ihren Lehrerdaten, damit sie an jedem Schulrechner gleich ist. Eine ausgeschaltete Auswertung verschwindet ganz; der Bereich nennt nur, wie viele ausgeblendet sind. Geändert wird sie über „Ansicht anpassen“ oben im Bereich.
   _Avoid_: Einstellungen, Layout, Profil
-- **Tafelbild**: Vollbild-Ansicht aus dem Bereich Stunde oder Auswerten, die eine Aufgabe mit den häufigsten falschen Antworten der Klasse am Beamer zeigt, ohne Codes und Namen. Sie wird aus einem Mini-Workshop-Impuls geöffnet.
+- **Tafelbild**: Vollbild-Ansicht aus dem Bereich Auswerten, die eine Aufgabe mit den häufigsten falschen Antworten der Klasse am Beamer zeigt, ohne Codes und Namen. Sie wird aus „Für die nächste Stunde“ (An die Tafel), „Diese Aufgaben ansehen“ oder der Aufgabenliste geöffnet.
 - **Lernzielstand**: Wie weit ein Schüler bei einem Lernziel ist: nicht begonnen, begonnen, wackelig, unter dem Ziel geschafft, Siegel mit Anlauf, Siegel, gefestigt oder aufzufrischen. Siegel mit Anlauf heißt: Siegel vorhanden, aber von den Aufgaben, die es tragen, waren weniger als zwei im ersten Versuch richtig. Nur die Lehrkraft sieht diese Stufe; für den Schüler ist es ein Siegel wie jedes andere. Gefestigt heißt: Siegel vorhanden und das Lernziel mindestens sieben Tage nach dem Siegel im Rückblick oder im Seitenblick richtig gelöst. Aufzufrischen heißt: Siegel vorhanden, aber im Rückblick falsch gelöst.
 - **Lösungsquote**: Der Anteil der Bearbeitungen, die im ersten Versuch richtig waren. Einstiegscheck und Rückblick zählen nicht mit. Daneben steht klein „am Ende richtig“, das auch den zweiten Versuch zählt.
   _Avoid_: Erfolgsquote, Trefferquote
