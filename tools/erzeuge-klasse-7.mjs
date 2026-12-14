@@ -137,6 +137,11 @@ for (const a of aufgaben) if (/^7\.[25]\./.test(a.id) && a.eingabe === 'punkte' 
   else a.typischeFehler = (a.typischeFehler ?? []).filter((f) => f.punkte.length === a.loesung.length);
 }
 
+// Rechter Winkel auf F und G (ADR 0108, Teststunde 7a vom 14.12.2026): Neben dem Quadrat mit Punkt steht „90°“.
+// Ab M bleibt das Quadrat allein, das Zeichen ist dann bekannt.
+const bilderVon = (a) => [a.bild, ...(a.teile ?? []).map((t) => t?.bild)].filter((b) => b?.art === 'figur');
+for (const a of aufgaben) if (a.niveau === 'F' || a.niveau === 'G') for (const b of bilderVon(a)) for (const w of b.winkel ?? []) if (w.wert === 90 && !w.frage && !w.n) w.grad = true;
+
 // Layout (Nils, 2026-11-21: „korrekte Darstellung und das Layout der Aufgaben“): Steht hinter einer Rechnung noch ein Auftrag
 // („Kürze vollständig.“), beginnt er auf einer neuen Zeile. Sonst liest man ihn als Teil der Rechnung.
 const AUFTRAG = /([^.?!:\n]) (Kürze vollständig|Gib das Ergebnis als|Kreuze alle an\.|Schreibe (?:das Ergebnis|eine|einen|sie) )/g;

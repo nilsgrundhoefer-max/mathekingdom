@@ -1628,6 +1628,11 @@
    "hinweis": "Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°.",
    "kind": "Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°."
   },
+  "viereck-gegenueber-gleich": {
+   "beschreibung": "Übernimmt im Viereck den gegenüberliegenden Winkel, als wären gegenüberliegende Winkel in jedem Viereck gleich groß.",
+   "hinweis": "Gegenüberliegende Winkel sind nur im Parallelogramm gleich groß. Ziehe die drei bekannten Winkel von 360° ab.",
+   "kind": "Du rechnest im Viereck jetzt mit der Winkelsumme 360°."
+  },
   "drachen-winkelpaar": {
    "beschreibung": "Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen).",
    "hinweis": "Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen.",
@@ -30085,13 +30090,13 @@
    "text": "Die Geraden g und h schneiden sich. Begründe, warum α und γ gleich groß sind. Ordne die Schritte.",
    "karten": [
     "α + β = 180°, denn α und β sind Nebenwinkel.",
-    "β + γ = 180°, denn β und γ sind Nebenwinkel.",
+    "Auch β + γ = 180°, denn β und γ sind ebenfalls Nebenwinkel.",
     "Nimm auf beiden Seiten β weg: α = γ.",
     "Also ist α + β = β + γ."
    ],
    "loesung": [
     "α + β = 180°, denn α und β sind Nebenwinkel.",
-    "β + γ = 180°, denn β und γ sind Nebenwinkel.",
+    "Auch β + γ = 180°, denn β und γ sind ebenfalls Nebenwinkel.",
     "Also ist α + β = β + γ.",
     "Nimm auf beiden Seiten β weg: α = γ."
    ],
@@ -33854,15 +33859,15 @@
    "format": "ordnen",
    "text": "Die Geraden g und h sind parallel. Begründe, warum die Wechselwinkel γ und α′ gleich groß sind. Ordne die Schritte.",
    "karten": [
-    "Beide sind so groß wie α.",
-    "α und γ sind Scheitelwinkel, also ist α = γ.",
+    "γ und α′ sind also beide so groß wie α.",
+    "Außerdem sind α und γ Scheitelwinkel, also ist auch α = γ.",
     "α und α′ sind Stufenwinkel an Parallelen, also ist α = α′.",
     "Also ist γ = α′."
    ],
    "loesung": [
     "α und α′ sind Stufenwinkel an Parallelen, also ist α = α′.",
-    "α und γ sind Scheitelwinkel, also ist α = γ.",
-    "Beide sind so groß wie α.",
+    "Außerdem sind α und γ Scheitelwinkel, also ist auch α = γ.",
+    "γ und α′ sind also beide so groß wie α.",
     "Also ist γ = α′."
    ],
    "hilfen": {
@@ -34212,7 +34217,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+    "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
     "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
     "loesungsschritt": "Rechne 180° − 50° − 90°."
    },
@@ -34267,7 +34272,8 @@
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
@@ -34623,7 +34629,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+    "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
     "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
     "loesungsschritt": "Rechne 180° − 90° − 60°."
    },
@@ -34672,7 +34678,8 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -34724,7 +34731,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+    "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
     "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
     "loesungsschritt": "Rechne 180° − 90° − 40°."
    },
@@ -34773,7 +34780,8 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -36747,7 +36755,7 @@
     }
    ],
    "hilfen": {
-    "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+    "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
     "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
     "loesungsschritt": "Rechne 180° − 30° − 90°."
    },
@@ -36802,7 +36810,8 @@
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
@@ -36964,6 +36973,10 @@
     {
      "wert": 265,
      "fehlvorstellung": "winkelsumme"
+    },
+    {
+     "wert": 70,
+     "fehlvorstellung": "viereck-gegenueber-gleich"
     }
    ],
    "hilfen": {
@@ -37140,7 +37153,8 @@
       "a": "A",
       "b": "C",
       "farbe": 0,
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
@@ -37471,6 +37485,10 @@
     {
      "wert": 294,
      "fehlvorstellung": "winkelsumme"
+    },
+    {
+     "wert": 96,
+     "fehlvorstellung": "viereck-gegenueber-gleich"
     }
    ],
    "hilfen": {
@@ -38075,6 +38093,10 @@
     {
      "wert": 87,
      "fehlvorstellung": "seite-ecke-vertauscht"
+    },
+    {
+     "wert": 174,
+     "fehlvorstellung": "sach-schritt-vergessen"
     }
    ],
    "hilfen": {
@@ -38404,16 +38426,16 @@
    "format": "ordnen",
    "text": "Die Gerade p ist parallel zu AB und geht durch C. Beweise den Winkelsummensatz. Ordne die Schritte.",
    "karten": [
-    "Die drei Winkel an p bilden einen gestreckten Winkel: α + γ + β = 180°.",
+    "Die drei Winkel an p bilden einen gestreckten Winkel. Mit den Wechselwinkeln folgt α + γ + β = 180°.",
     "Zeichne durch C die Parallele p zu AB.",
-    "Der rechte Winkel an p ist Wechselwinkel zu β, also gleich groß.",
+    "Ebenso ist der rechte Winkel an p Wechselwinkel zu β, also gleich groß.",
     "Der linke Winkel an p ist Wechselwinkel zu α, also gleich groß."
    ],
    "loesung": [
     "Zeichne durch C die Parallele p zu AB.",
     "Der linke Winkel an p ist Wechselwinkel zu α, also gleich groß.",
-    "Der rechte Winkel an p ist Wechselwinkel zu β, also gleich groß.",
-    "Die drei Winkel an p bilden einen gestreckten Winkel: α + γ + β = 180°."
+    "Ebenso ist der rechte Winkel an p Wechselwinkel zu β, also gleich groß.",
+    "Die drei Winkel an p bilden einen gestreckten Winkel. Mit den Wechselwinkeln folgt α + γ + β = 180°."
    ],
    "hilfen": {
     "tipp": "Ohne die Parallele gibt es keine Wechselwinkel."
@@ -38598,7 +38620,8 @@
       "s": "A",
       "a": "B",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -39125,7 +39148,8 @@
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
@@ -44241,23 +44265,21 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Dreieck aus drei Seiten wird konstruiert.\nBringe die Schritte in die richtige Reihenfolge.",
+   "text": "Ein Dreieck aus drei Seiten wird konstruiert.\nDie Planfigur ist schon gezeichnet.\nBringe die übrigen Schritte in die richtige Reihenfolge.",
    "karten": [
     "Zeichne einen Kreisbogen um A mit dem Radius b und einen um B mit dem Radius a.",
-    "Zeichne eine Planfigur und markiere die gegebenen Seiten.",
     "Der Schnittpunkt der Bögen ist C. Verbinde C mit A und B.",
     "Zeichne die Seite c von A nach B."
    ],
    "loesung": [
-    "Zeichne eine Planfigur und markiere die gegebenen Seiten.",
     "Zeichne die Seite c von A nach B.",
     "Zeichne einen Kreisbogen um A mit dem Radius b und einen um B mit dem Radius a.",
     "Der Schnittpunkt der Bögen ist C. Verbinde C mit A und B."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt immer die Planfigur.",
-    "beispiel": "Danach zeichnest du die erste Seite.",
-    "loesungsschritt": "Die Kreisbögen brauchen A und B."
+    "tipp": "Du beginnst mit der Seite c.",
+    "beispiel": "Die Kreisbögen brauchen A und B.",
+    "loesungsschritt": "C ist der Schnittpunkt der Bögen."
    },
    "sonst": "konstruktion-reihenfolge",
    "nachweis": [
@@ -44546,21 +44568,19 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Dreieck aus einer Seite und zwei Winkeln wird konstruiert.\nBringe die Schritte in die richtige Reihenfolge.",
+   "text": "Ein Dreieck aus einer Seite und zwei Winkeln wird konstruiert.\nDie Planfigur ist schon gezeichnet.\nBringe die übrigen Schritte in die richtige Reihenfolge.",
    "karten": [
-    "Zeichne eine Planfigur und markiere die gegebenen Stücke.",
     "Der Schnittpunkt der beiden freien Schenkel ist C.",
     "Zeichne die Seite c von A nach B.",
     "Trage bei A den Winkel α und bei B den Winkel β an."
    ],
    "loesung": [
-    "Zeichne eine Planfigur und markiere die gegebenen Stücke.",
     "Zeichne die Seite c von A nach B.",
     "Trage bei A den Winkel α und bei B den Winkel β an.",
     "Der Schnittpunkt der beiden freien Schenkel ist C."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt die Planfigur.",
+    "tipp": "Du beginnst mit der Seite c.",
     "beispiel": "Die Winkel trägst du an den Enden der Seite c an.",
     "loesungsschritt": "Zuletzt findest du C."
    },
@@ -44857,21 +44877,19 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Dreieck aus zwei Seiten und dem Winkel dazwischen wird konstruiert.\nBringe die Schritte in die richtige Reihenfolge.",
+   "text": "Ein Dreieck aus zwei Seiten und dem Winkel dazwischen wird konstruiert.\nDie Planfigur ist schon gezeichnet.\nBringe die übrigen Schritte in die richtige Reihenfolge.",
    "karten": [
     "Trage bei A den Winkel α an.",
     "Miss auf dem freien Schenkel die Länge b ab. So erhältst du C. Verbinde C mit B.",
-    "Zeichne die Seite c von A nach B.",
-    "Zeichne eine Planfigur und markiere die gegebenen Stücke."
+    "Zeichne die Seite c von A nach B."
    ],
    "loesung": [
-    "Zeichne eine Planfigur und markiere die gegebenen Stücke.",
     "Zeichne die Seite c von A nach B.",
     "Trage bei A den Winkel α an.",
     "Miss auf dem freien Schenkel die Länge b ab. So erhältst du C. Verbinde C mit B."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt die Planfigur.",
+    "tipp": "Du beginnst mit der Seite c.",
     "beispiel": "Den Winkel α trägst du an der Ecke A an.",
     "loesungsschritt": "Die Länge b misst du auf dem freien Schenkel ab."
    },
@@ -46418,7 +46436,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -46623,7 +46642,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "A",
@@ -46964,7 +46984,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -47076,7 +47097,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "A",
@@ -47313,7 +47335,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -48962,7 +48985,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "kreise": [
@@ -49513,7 +49537,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "kreise": [
@@ -54816,7 +54841,8 @@
       "s": "C",
       "a": "A",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ]
    },
@@ -58744,14 +58770,14 @@
    "format": "ordnen",
    "text": "Finde alle Punkte, die von A und B gleich weit und von M genau 3 cm entfernt sind. Ordne die Schritte.",
    "karten": [
-    "Zeichne den Kreis um M mit dem Radius 3 cm.",
-    "Zeichne die Mittelsenkrechte von AB.",
+    "Zeichne dann den Kreis um M mit dem Radius 3 cm.",
+    "Zeichne zuerst die Mittelsenkrechte von AB.",
     "Markiere die Schnittpunkte von Kreis und Mittelsenkrechte.",
     "Beschreibe die Lösung: Es gibt zwei, einen oder keinen Punkt."
    ],
    "loesung": [
-    "Zeichne die Mittelsenkrechte von AB.",
-    "Zeichne den Kreis um M mit dem Radius 3 cm.",
+    "Zeichne zuerst die Mittelsenkrechte von AB.",
+    "Zeichne dann den Kreis um M mit dem Radius 3 cm.",
     "Markiere die Schnittpunkte von Kreis und Mittelsenkrechte.",
     "Beschreibe die Lösung: Es gibt zwei, einen oder keinen Punkt."
    ],
@@ -87816,25 +87842,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ]
    },
@@ -89441,25 +89471,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ]
    },
@@ -89568,25 +89602,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "masse": [
@@ -92328,7 +92366,8 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -92684,7 +92723,8 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
@@ -92704,7 +92744,8 @@
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "titel": "Grundstück"
@@ -92913,13 +92954,15 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
@@ -95202,25 +95245,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ]
    },
@@ -95693,7 +95740,8 @@
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "A",
@@ -97690,25 +97738,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "masse": [
@@ -98078,24 +98130,22 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Rechteck wird aus den Seiten a und b gezeichnet.\nOrdne die Schritte in der richtigen Reihenfolge.",
+   "text": "Ein Rechteck wird aus den Seiten a und b gezeichnet.\nDie Planfigur ist schon gezeichnet.\nOrdne die übrigen Schritte in der richtigen Reihenfolge.",
    "karten": [
     "Zeichne in A und in B je eine Senkrechte zu a.",
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Verbinde die Punkte C und D.",
     "Zeichne die Seite a.",
     "Miss auf beiden Senkrechten die Länge von b ab."
    ],
    "loesung": [
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Seite a.",
     "Zeichne in A und in B je eine Senkrechte zu a.",
     "Miss auf beiden Senkrechten die Länge von b ab.",
     "Verbinde die Punkte C und D."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt immer die Planfigur.",
-    "beispiel": "Danach zeichnest du die erste Seite.",
+    "tipp": "Du beginnst mit der Seite a.",
+    "beispiel": "In A und in B stehen die Senkrechten.",
     "loesungsschritt": "C und D findest du auf den Senkrechten."
    },
    "sonst": "konstruktion-reihenfolge",
@@ -98159,25 +98209,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "masse": [
@@ -98274,25 +98328,29 @@
       "s": "A",
       "a": "B",
       "b": "D",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "B",
       "a": "C",
       "b": "A",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "C",
       "a": "D",
       "b": "B",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      },
      {
       "s": "D",
       "a": "A",
       "b": "C",
-      "wert": 90
+      "wert": 90,
+      "grad": true
      }
     ],
     "masse": [
@@ -98331,23 +98389,21 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Parallelogramm wird aus a, d und α gezeichnet.\nOrdne die Schritte in der richtigen Reihenfolge.",
+   "text": "Ein Parallelogramm wird aus a, d und α gezeichnet.\nDie Planfigur ist schon gezeichnet.\nOrdne die übrigen Schritte in der richtigen Reihenfolge.",
    "karten": [
     "Trage in A den Winkel α an.",
     "Miss auf dem neuen Schenkel die Länge von d ab. So findest du D.",
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Seite a.",
     "Zeichne die Parallele zu a durch D und die Parallele zu d durch B. Sie schneiden sich in C."
    ],
    "loesung": [
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Seite a.",
     "Trage in A den Winkel α an.",
     "Miss auf dem neuen Schenkel die Länge von d ab. So findest du D.",
     "Zeichne die Parallele zu a durch D und die Parallele zu d durch B. Sie schneiden sich in C."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt immer die Planfigur.",
+    "tipp": "Du beginnst mit der Seite a.",
     "beispiel": "Der Winkel α liegt an der Ecke A.",
     "loesungsschritt": "Die Parallelen kommen zum Schluss."
    },
@@ -98927,23 +98983,21 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Trapez ABCD mit parallelen Seiten a und c wird aus a, d, α und β gezeichnet. Ordne die Schritte in der richtigen Reihenfolge.",
+   "text": "Ein Trapez ABCD mit parallelen Seiten a und c wird aus a, d, α und β gezeichnet. Die Planfigur ist schon gezeichnet. Ordne die übrigen Schritte in der richtigen Reihenfolge.",
    "karten": [
     "Miss auf dem Schenkel bei A die Länge von d ab. So findest du D.",
     "Zeichne die Seite a.",
     "Trage in A den Winkel α und in B den Winkel β an.",
-    "Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C.",
-    "Zeichne eine Planfigur. Markiere, was gegeben ist."
+    "Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C."
    ],
    "loesung": [
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Seite a.",
     "Trage in A den Winkel α und in B den Winkel β an.",
     "Miss auf dem Schenkel bei A die Länge von d ab. So findest du D.",
     "Zeichne die Parallele zu a durch D. Sie schneidet den Schenkel bei B in C."
    ],
    "hilfen": {
-    "tipp": "Nach der Planfigur beginnst du mit der Seite, an der beide Winkel liegen.",
+    "tipp": "Du beginnst mit der Seite, an der beide Winkel liegen.",
     "loesungsschritt": "C liegt auf der Parallelen zu a durch D."
    },
    "sonst": "konstruktion-reihenfolge",
@@ -100327,17 +100381,15 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Eine Raute wird aus ihren Diagonalen AC und BD gezeichnet.\nOrdne die Schritte in der richtigen Reihenfolge.",
+   "text": "Eine Raute wird aus ihren Diagonalen AC und BD gezeichnet.\nDie Planfigur ist schon gezeichnet.\nOrdne die übrigen Schritte in der richtigen Reihenfolge.",
    "karten": [
     "Zeichne durch M die Senkrechte zu AC.",
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Diagonale AC.",
     "Markiere die Mitte M von AC.",
     "Miss von M aus nach beiden Seiten die halbe Länge von BD ab.",
     "Verbinde die Punkte A, B, C und D."
    ],
    "loesung": [
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Diagonale AC.",
     "Markiere die Mitte M von AC.",
     "Zeichne durch M die Senkrechte zu AC.",
@@ -100345,7 +100397,7 @@
     "Verbinde die Punkte A, B, C und D."
    ],
    "hilfen": {
-    "tipp": "Zuerst kommt immer die Planfigur.",
+    "tipp": "Du beginnst mit der Diagonale AC.",
     "beispiel": "In der Raute halbieren sich die Diagonalen. Sie sind senkrecht zueinander.",
     "loesungsschritt": "Die Seiten zeichnest du zum Schluss."
    },
@@ -100949,23 +101001,21 @@
     "symbolisch"
    ],
    "format": "ordnen",
-   "text": "Ein Rechteck wird aus der Diagonale AC und dem Winkel zwischen den Diagonalen gezeichnet. Ordne die Schritte in der richtigen Reihenfolge.",
+   "text": "Ein Rechteck wird aus der Diagonale AC und dem Winkel zwischen den Diagonalen gezeichnet. Die Planfigur ist schon gezeichnet. Ordne die übrigen Schritte in der richtigen Reihenfolge.",
    "karten": [
     "Zeichne die Diagonale AC und markiere ihre Mitte M.",
     "Verbinde die Punkte A, B, C und D.",
     "Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert.",
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Trage in M den Winkel zwischen den Diagonalen an."
    ],
    "loesung": [
-    "Zeichne eine Planfigur. Markiere, was gegeben ist.",
     "Zeichne die Diagonale AC und markiere ihre Mitte M.",
     "Trage in M den Winkel zwischen den Diagonalen an.",
     "Zeichne die Diagonale BD durch M. Sie ist so lang wie AC und wird von M halbiert.",
     "Verbinde die Punkte A, B, C und D."
    ],
    "hilfen": {
-    "tipp": "Nach der Planfigur beginnst du mit einer Diagonale.",
+    "tipp": "Du beginnst mit der Diagonale AC.",
     "loesungsschritt": "Die zweite Diagonale geht durch den Schnittpunkt M."
    },
    "sonst": "konstruktion-reihenfolge",

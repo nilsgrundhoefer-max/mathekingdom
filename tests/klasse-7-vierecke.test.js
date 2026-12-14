@@ -118,13 +118,15 @@ test('Gitteraufgaben: Die fehlende Ecke wird angenommen, der typische Fehler erk
   }
 });
 
-test('Konstruktionsschritte ordnen: Nur die richtige Reihenfolge zählt, die Planfigur steht am Anfang', () => {
+// Seit 0.127 (ADR 0108): Steht die Planfigur als Bild über der Aufgabe, ist sie keine Karte mehr; sonst steht sie am Anfang.
+test('Konstruktionsschritte ordnen: Nur die richtige Reihenfolge zählt, die Planfigur steht am Anfang oder schon im Bild', () => {
   const ordnen = kap5.filter((a) => a.format === 'ordnen');
   assert.ok(ordnen.length >= 5);
   for (const a of ordnen) {
     assert.deepEqual(L.pruefeAntwort(a, a.loesung), RICHTIG, a.id);
     assert.equal(L.pruefeAntwort(a, [...a.loesung].reverse()).richtig, false, a.id);
-    assert.match(a.loesung[0], /Planfigur/, a.id);
+    if (a.bild) assert.ok(!a.karten.some((k) => /Planfigur/.test(k)) && /Die Planfigur ist schon gezeichnet/.test(a.text), a.id);
+    else assert.match(a.loesung[0], /Planfigur/, a.id);
   }
 });
 

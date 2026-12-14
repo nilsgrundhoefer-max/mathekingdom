@@ -1628,6 +1628,11 @@
    "hinweis": "Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°.",
    "kind": "Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°."
   },
+  "viereck-gegenueber-gleich": {
+   "beschreibung": "Übernimmt im Viereck den gegenüberliegenden Winkel, als wären gegenüberliegende Winkel in jedem Viereck gleich groß.",
+   "hinweis": "Gegenüberliegende Winkel sind nur im Parallelogramm gleich groß. Ziehe die drei bekannten Winkel von 360° ab.",
+   "kind": "Du rechnest im Viereck jetzt mit der Winkelsumme 360°."
+  },
   "drachen-winkelpaar": {
    "beschreibung": "Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen).",
    "hinweis": "Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen.",
@@ -170976,7 +170981,7 @@
      }
     ],
     "hilfen": {
-     "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+     "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
      "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
      "loesungsschritt": "Rechne 180° − 50° − 90°."
     },
@@ -171031,7 +171036,8 @@
        "s": "B",
        "a": "C",
        "b": "A",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "C",
@@ -171387,7 +171393,7 @@
      }
     ],
     "hilfen": {
-     "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+     "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
      "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
      "loesungsschritt": "Rechne 180° − 90° − 60°."
     },
@@ -171436,7 +171442,8 @@
        "s": "A",
        "a": "B",
        "b": "C",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "B",
@@ -171488,7 +171495,7 @@
      }
     ],
     "hilfen": {
-     "tipp": "Im Dreieck sind die drei Winkel zusammen 180°.",
+     "tipp": "Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.",
      "beispiel": "α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.",
      "loesungsschritt": "Rechne 180° − 90° − 40°."
     },
@@ -171537,7 +171544,8 @@
        "s": "A",
        "a": "B",
        "b": "C",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "B",

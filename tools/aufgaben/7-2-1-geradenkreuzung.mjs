@@ -95,7 +95,7 @@ function w1() {
       return grad('Drei Geraden schneiden sich in einem Punkt. Bestimme φ.', z, [[180 - x, 'scheitel-neben-verwechselt'], [360 - x - y, 'gestreckt-voll']], H('E', 'Suche zu jedem Winkel seinen Scheitelwinkel. Drei Winkel nebeneinander ergeben 180°.'),
         { bild: buendel('E', [x, y, z], [WERT(x), null, GESUCHT('φ', z), null, WERT(y), null]), nachweis: [BEZ(['β*', 'β'], 'scheitel', { aus: 'buendel' }), R(`180° − ${x}° − ${y}° = ${z}°`), FIG('φ')] }); },
     () => ordnen('Die Geraden g und h schneiden sich. Begründe, warum α und γ gleich groß sind. Ordne die Schritte.',
-      ['α + β = 180°, denn α und β sind Nebenwinkel.', 'β + γ = 180°, denn β und γ sind Nebenwinkel.', 'Also ist α + β = β + γ.', 'Nimm auf beiden Seiten β weg: α = γ.'],
+      ['α + β = 180°, denn α und β sind Nebenwinkel.', 'Auch β + γ = 180°, denn β und γ sind ebenfalls Nebenwinkel.', 'Also ist α + β = β + γ.', 'Nimm auf beiden Seiten β weg: α = γ.'],
       H('E', 'Beginne mit den beiden Nebenwinkeln von β.'), { bild: namenBild('E', alphaFuer('E')) }),
   ]);
 }
@@ -204,7 +204,7 @@ function w2() {
       return grad(`Die Geraden g und h sind parallel. Der Winkel β′ ist ${k}-mal so groß wie α. Bestimme α.`, a, [[180 / k, 'gestreckt-voll'], [k * a, 'stufen-wechsel-verwechselt']], H('E', 'β′ und α′ sind Nebenwinkel. Und α′ ist der Stufenwinkel von α.'),
         { bild: pb('E', a, [GESUCHT('α', a), null, null, null], [null, NAME(`β${STRICH}`), null, null]), nachweis: [`180° : ${k + 1} = ${a}°`, FIG('α')] }); },
     () => ordnen(`${SATZ} Begründe, warum die Wechselwinkel γ und α′ gleich groß sind. Ordne die Schritte.`,
-      ['α und α′ sind Stufenwinkel an Parallelen, also ist α = α′.', 'α und γ sind Scheitelwinkel, also ist α = γ.', 'Beide sind so groß wie α.', 'Also ist γ = α′.'],
+      ['α und α′ sind Stufenwinkel an Parallelen, also ist α = α′.', 'Außerdem sind α und γ Scheitelwinkel, also ist auch α = γ.', 'γ und α′ sind also beide so groß wie α.', 'Also ist γ = α′.'],
       H('E', 'Gehe über den Winkel α.'), { bild: pb('E', alphaP('E'), [NAME('α'), null, NAME('γ'), null], [NAME(`α${STRICH}`), null, null, null]) }),
   ]);
 }

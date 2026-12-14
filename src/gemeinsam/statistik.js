@@ -91,7 +91,10 @@ export function falscheTeile(a, eingabe) {
     });
     case 'zeichnen': return a.diagramm.saeulen.flatMap((sa, i) => (sa.offen && Number(eingabe?.[i]) !== sa.wert ? [{ text: `${sa.name}: ${eingabe?.[i] ?? 0}`, erwartet: false }] : []));
     // Kapitel 2: Reihenfolge der Karten, Zeichenfolge, Schätzung außerhalb des Schätzbereichs.
-    case 'ordnen': return Array.isArray(eingabe) && eingabe.join() !== a.loesung.join() ? [{ text: eingabe.join(', '), erwartet: false }] : [];
+    // Fehlvorstellung wie beim Prüfen im Schüler-Dashboard: umgekehrte Reihenfolge → umgekehrt, sonst → sonst (ADR 0108).
+    case 'ordnen': { if (!Array.isArray(eingabe) || eingabe.join() === a.loesung.join()) return [];
+      const fv = eingabe.join() === [...a.loesung].reverse().join() ? a.umgekehrt : a.sonst;
+      return [{ text: eingabe.join(', '), erwartet: !!fv, ...(fv && { fehlvorstellung: fv }) }]; }
     case 'zeichen': { const n = String(eingabe ?? '').replace(/\s/g, '').toUpperCase(); const f = (a.typischeFehler ?? []).find((x) => x.wert === n); return !n || n === a.loesung ? [] : [{ text: n, erwartet: Boolean(f), ...(f?.fehlvorstellung && { fehlvorstellung: f?.fehlvorstellung }) }]; }
     case 'schaetzen': { const n = Number(norm(eingabe)); return !norm(eingabe) || (n >= a.bereich[0] && n <= a.bereich[1]) ? [] : [{ text: norm(eingabe), erwartet: (a.typischeFehler ?? []).some((f) => n >= f.von && n <= f.bis) }]; }
     // Kapitel 5: Gitterzeichnen. Die Eingabe ist schon ein lesbarer Text aus Punkten.

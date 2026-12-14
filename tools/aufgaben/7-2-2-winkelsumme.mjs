@@ -9,7 +9,8 @@ const S1 = '7.2.2-S1', S2 = '7.2.2-S2';
 const ECKE = ['A', 'B', 'C'], NAMEN = { A: 'α', B: 'β', C: 'γ' };
 const SUMME = 'Die drei Winkel im Dreieck sind zusammen 180°.';
 const fl3 = (a, b) => [[360 - a - b, 'winkelsumme'], [a + b, 'winkelsumme'], [180 - a, 'winkelsumme']];
-const hSumme = (n, a, b) => H(n, 'Im Dreieck sind die drei Winkel zusammen 180°.', 'α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.', `Rechne 180° − ${a}° − ${b}°.`);
+// Ist einer der bekannten Winkel ein rechter, nennt der Tipp ihn (ADR 0108: In der Teststunde vom 14.12.2026 übersahen ihn die Kinder).
+const hSumme = (n, a, b) => H(n, a === 90 || b === 90 ? 'Das Quadrat mit Punkt zeigt einen rechten Winkel: 90°. Im Dreieck sind die drei Winkel zusammen 180°.' : 'Im Dreieck sind die drei Winkel zusammen 180°.', 'α = 50° und β = 60°. Dann ist γ = 180° − 50° − 60° = 70°.', `Rechne 180° − ${a}° − ${b}°.`);
 // Ein Dreieck mit den Winkeln w (bei A, B, C); gesucht ist der Winkel an der Ecke `ecke`.
 function fehlt(n, w, ecke, text, o = {}) {
   const i = ECKE.indexOf(ecke), andere = [0, 1, 2].filter((k) => k !== i), E = dreieckAus(w[0], w[1], o.dreh ?? drehFuer(n));
@@ -137,7 +138,9 @@ function s2() {
   const vier = (n) => suche(() => [winkelFuer(n, 25, 70), winkelFuer(n, 25, 70), winkelFuer(n, 25, 70), winkelFuer(n, 25, 70)], ([a1, c1, a2, c2]) => a1 + c1 <= 130 && a2 + c2 <= 130 && a1 + a2 >= 60 && c1 + c2 >= 60);
   const viereckFehlt = (n, text, hilfen) => { const [a1, c1, a2, c2] = vier(n), W = { A: a1 + a2, B: 180 - a1 - c1, C: c1 + c2, D: 180 - a2 - c2 }, p = wahl(['A', 'B', 'C', 'D']), nm = { A: 'α', B: 'β', C: 'γ', D: 'δ' };
     const andere = Object.keys(W).filter((k) => k !== p), s = andere.reduce((x, k) => x + W[k], 0);
-    return grad(text(nm[p]), W[p], [[180 - s > 0 ? 180 - s : 0, 'winkelsumme'], [540 - s, 'winkelsumme']].filter(([x]) => x > 0), hilfen,
+    // Teststunde 7a vom 14.12.2026 (ADR 0108): Kinder übernahmen den gegenüberliegenden Winkel wie im Parallelogramm.
+    const gegenueber = W[{ A: 'C', B: 'D', C: 'A', D: 'B' }[p]];
+    return grad(text(nm[p]), W[p], [[180 - s > 0 ? 180 - s : 0, 'winkelsumme'], [540 - s, 'winkelsumme'], [gegenueber, 'viereck-gegenueber-gleich']].filter(([x]) => x > 0 && x !== W[p]), hilfen,
       { bild: viereckBild(viereckAus(a1, c1, a2, c2, drehFuer(n)), Object.fromEntries(Object.keys(W).map((k) => [k, k === p ? GESUCHT(nm[k], W[k]) : WERT(W[k])]))), nachweis: [R(`360° − ${andere.map((k) => `${W[k]}°`).join(' − ')} = ${W[p]}°`), FIG(nm[p])] }); };
   sechs(S2, 'F', [
     () => { const w = dreiWinkel('F', { max: 90 }), E = dreieckAus(w[0], w[1], 0);
@@ -208,7 +211,7 @@ function s2() {
   ]);
   sechs(S2, 'E', [
     () => { const [a1, c1, a2, c2] = vier('E'), W = { A: a1 + a2, B: 180 - a1 - c1, C: c1 + c2, D: 180 - a2 - c2 }, x = W.A - W.C; if (Math.abs(x) < 4) return null;
-      return grad(`Im Viereck ABCD ist β = ${W.B}° und δ = ${W.D}°. Der Winkel α ist um ${x > 0 ? x : -x}° ${x > 0 ? 'größer' : 'kleiner'} als γ. Bestimme γ.`, W.C, [[W.A, 'seite-ecke-vertauscht'], [(360 - W.B - W.D) / 2, 'seite-ecke-vertauscht']].filter(([v]) => Number.isInteger(v)),
+      return grad(`Im Viereck ABCD ist β = ${W.B}° und δ = ${W.D}°. Der Winkel α ist um ${x > 0 ? x : -x}° ${x > 0 ? 'größer' : 'kleiner'} als γ. Bestimme γ.`, W.C, [[W.A, 'seite-ecke-vertauscht'], [(360 - W.B - W.D) / 2, 'seite-ecke-vertauscht'], [W.A + W.C, 'sach-schritt-vergessen']].filter(([v]) => Number.isInteger(v)),
         H('E', 'α und γ sind zusammen 360° − β − δ. Verteile den Rest wie bei einer Summe mit Unterschied.'),
         { bild: viereckBild(viereckAus(a1, c1, a2, c2, drehFuer('E')), { A: NAME('α'), B: WERT(W.B), C: GESUCHT('γ', W.C), D: WERT(W.D) }), nachweis: [R(`360° − ${W.B}° − ${W.D}° = ${W.A + W.C}°`), R(`${W.A + W.C}° ${x > 0 ? '−' : '+'} ${Math.abs(x)}° = ${2 * W.C}°`), `${2 * W.C}° : 2 = ${W.C}°`, FIG('γ')] }); },
     () => { const n = suche(() => zz(5, 12), (x) => ((x - 2) * 180) % x === 0), s = ((n - 2) * 180) / n;
@@ -227,7 +230,7 @@ function s2() {
         H('E', `Jeder Außenwinkel ist 180° minus Innenwinkel. Probiere es an α = ${w[0]}°, β = ${w[1]}°, γ = ${w[2]}°.`), { nachweis: ['3 · 180° = 540°', R('540° − 180° = 360°')] }); },
     () => { const w = dreiWinkel('E', { max: 100 });
       return ordnen('Die Gerade p ist parallel zu AB und geht durch C. Beweise den Winkelsummensatz. Ordne die Schritte.',
-        ['Zeichne durch C die Parallele p zu AB.', 'Der linke Winkel an p ist Wechselwinkel zu α, also gleich groß.', 'Der rechte Winkel an p ist Wechselwinkel zu β, also gleich groß.', 'Die drei Winkel an p bilden einen gestreckten Winkel: α + γ + β = 180°.'],
+        ['Zeichne durch C die Parallele p zu AB.', 'Der linke Winkel an p ist Wechselwinkel zu α, also gleich groß.', 'Ebenso ist der rechte Winkel an p Wechselwinkel zu β, also gleich groß.', 'Die drei Winkel an p bilden einen gestreckten Winkel. Mit den Wechselwinkeln folgt α + γ + β = 180°.'],
         H('E', 'Ohne die Parallele gibt es keine Wechselwinkel.'), { bild: mitParallele(dreieckAus(w[0], w[1], drehFuer('E')), { links: NAME('α′'), mitte: NAME('γ'), rechts: NAME('β′') }, { ecken: { A: NAME('α'), B: NAME('β') } }) }); },
   ]);
 }

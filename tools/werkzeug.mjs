@@ -499,6 +499,7 @@ const KIND = {
   'wenn-dann-umgekehrt': 'Du liest einen Wenn-dann-Satz jetzt nur in Pfeilrichtung.',
   'viereck-winkelsumme': 'Du weißt jetzt: Die vier Winkel im Viereck ergeben zusammen 360°.',
   'winkel-gegenueber-benachbart': 'Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°.',
+  'viereck-gegenueber-gleich': 'Du rechnest im Viereck jetzt mit der Winkelsumme 360°.',
   'drachen-winkelpaar': 'Du findest im Drachenviereck jetzt die zwei gleich großen Winkel.',
   'mittelpunkt-innenwinkel': 'Du hältst jetzt Mittelpunktswinkel und Innenwinkel auseinander.',
   'gl-eine-seite': 'Du rechnest jetzt auf beiden Seiten dasselbe.',
@@ -1095,6 +1096,8 @@ export const fehlvorstellungen = {
   'wenn-dann-umgekehrt': fv('Liest einen Wenn-dann-Satz in beide Richtungen (aus „jedes Quadrat ist ein Rechteck“ wird „jedes Rechteck ist ein Quadrat“).', 'Folge dem Pfeil im Haus der Vierecke nur in Pfeilrichtung. Suche für die Gegenrichtung ein Gegenbeispiel.'),
   'viereck-winkelsumme': fv('Rechnet im Viereck mit einer falschen Winkelsumme (meist 180° wie im Dreieck).', 'Eine Diagonale teilt das Viereck in zwei Dreiecke. Zusammen sind das 2 · 180° = 360°.'),
   'winkel-gegenueber-benachbart': fv('Verwechselt im Parallelogramm gegenüberliegende und benachbarte Winkel (ergänzt gegenüberliegende zu 180° oder setzt benachbarte gleich).', 'Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°.'),
+  // Klasse 7, Kapitel 2 (ADR 0108, Teststunde 14.12.2026): Im beliebigen Viereck den gegenüberliegenden Winkel übernommen.
+  'viereck-gegenueber-gleich': fv('Übernimmt im Viereck den gegenüberliegenden Winkel, als wären gegenüberliegende Winkel in jedem Viereck gleich groß.', 'Gegenüberliegende Winkel sind nur im Parallelogramm gleich groß. Ziehe die drei bekannten Winkel von 360° ab.'),
   'drachen-winkelpaar': fv('Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen).', 'Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen.'),
   'mittelpunkt-innenwinkel': fv('Verwechselt im regelmäßigen Vieleck den Mittelpunktswinkel mit dem Innenwinkel.', 'Der Mittelpunktswinkel liegt in der Mitte des Kreises, der Innenwinkel an einer Ecke. Zusammen sind sie 180°.'),
   'gl-eine-seite': fv('Formt nur eine Seite der Gleichung um.', 'Eine Gleichung ist wie eine Waage: Was du auf einer Seite rechnest, rechnest du auch auf der anderen.'),
