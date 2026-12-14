@@ -5,7 +5,7 @@
 // - Echte Zentimeter gibt es am Bildschirm nicht. Längen stehen in Kästchen (2 Kästchen = 1 cm) oder werden am gezeichneten Lineal abgelesen.
 // - Beim Ergänzen symmetrischer Figuren tippt das Kind auf F und G Kästchen an, ab M setzt es Eckpunkte.
 import { h, s } from './dom.js';
-import { lesePunkte, alsEingabe, gleich, parabelDurch } from './geo.js';
+import { lesePunkte, alsEingabe, gleich, parabelDurch, passendeKaestchen } from './geo.js';
 
 // ---------- Karogitter ----------
 // g: { b, h, achsen?, punkte?: [{ n, x, y, pos? }], linien?: [{ n?, a, b, art, stil? }], figuren?: [{ n?, ecken, stil? }],
@@ -395,7 +395,7 @@ function gezeichneteParabel(punkte) {
 // Das Gitter mit eingezeichneter Lösung.
 export function gitterLoesungBild(auf) {
   const dazu = auf.eingabe === 'parabel' ? { punkte: auf.beispiel, parabel: auf.bedingung }
-    : auf.eingabe === 'zellen' ? { zellen: auf.loesung }
+    : auf.eingabe === 'zellen' ? { zellen: passendeKaestchen(auf) }
     : auf.eingabe === 'kreis' ? { punkte: auf.beispiel, kreis: auf.beispiel }
     : auf.eingabe === 'linie' ? { punkte: auf.beispiel, linie: { p: auf.beispiel[0], q: auf.beispiel[1], art: auf.linie ?? 'gerade' } }
     : auf.eingabe === 'linien' ? { punkte: auf.beispiel.flat(), linien: auf.beispiel.map(([p, q]) => ({ p, q, art: 'gerade' })) }

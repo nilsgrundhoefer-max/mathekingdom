@@ -8,7 +8,7 @@
 // b: { art: 'koerper', form: 'quader' | 'prisma' | 'pyramide' | 'zylinder' | 'kegel' | 'kugel' | 'wuerfelbau',
 //      a, b, c (Quader: Länge, Tiefe, Höhe), n, r, h, dreh, liegend (Prisma, Pyramide), r, h (rund), wuerfel: [[x, y, z]] (Würfelbau),
 //      namen?: true, verdeckt?: 'gestrichelt' | 'ohne' | 'durchgezogen', tiefe?: 0.5 (nur für Fehlerbilder anders),
-//      markiert?: { ecken?: [n], kanten?: [[n, n]], flaechen?: [[n, …]] }, masse?: [{ von, bis, t }], augen?: { oben, vorne, rechts }, vorne?: true, titel? }
+//      markiert?: { ecken?: [n], kanten?: [[n, n]], flaechen?: [[n, …]] }, masse?: [{ von, bis, t }], augen?: { oben, vorne, rechts }, vorne?: true, blick?: 'vorne' | 'oben' (nur Würfelbau), titel? }
 // Klasse 6, Kapitel 6 (ADR 0049): Körper aus Quadern, auch ein einzelner Quader mit Einheitswürfeln.
 // b: { art: 'koerper', form: 'quaderbau', teile: [{ x, y, z, a, b, c }] (x nach rechts, y nach hinten, z nach oben; a, b, c wie beim Quader),
 //      zerlegt?: true (die Teile in zwei Tönen, dazwischen eine gestrichelte Schnittlinie), raster?: true (Einheitswürfel auf den Flächen),
@@ -464,7 +464,8 @@ export function wuerfelbauBild(b, { klein = false } = {}) {
   const sortiert = [...b.wuerfel].sort((u, v) => v[1] - u[1] || u[2] - v[2] || u[0] - v[0]);
   for (const [x, y, z] of sortiert) {
     const vorne = [[x, y, z], [x + 1, y, z], [x + 1, y, z + 1], [x, y, z + 1]], oben = [[x, y, z + 1], [x + 1, y, z + 1], [x + 1, y + 1, z + 1], [x, y + 1, z + 1]], rechts = [[x + 1, y, z], [x + 1, y + 1, z], [x + 1, y + 1, z + 1], [x + 1, y, z + 1]];
-    for (const [f, t] of [[vorne, 'vorne'], [oben, 'oben'], [rechts, 'rechts']]) svg.append(s('path', { d: pfad(m, f.map(P)), class: `wuerfelflaeche ton-${t}` }));
+    // Version 0.125 (ADR 0106): blick 'vorne' oder 'oben' färbt die Flächen, die man aus dieser Richtung sieht.
+    for (const [f, t] of [[vorne, 'vorne'], [oben, 'oben'], [rechts, 'rechts']]) svg.append(s('path', { d: pfad(m, f.map(P)), class: `wuerfelflaeche ton-${t}${b.blick === t ? ' blick' : ''}` }));
   }
   if (b.vorne) svg.append(...vornePfeil(m, { punkte: new Map(b.wuerfel.flatMap(([x, y, z]) => [[`${x}${y}${z}a`, [x, y, z]], [`${x}${y}${z}b`, [x + 1, y, z]]])) }, P));
   return svg;
@@ -819,7 +820,9 @@ export function netzSvg(b, { klein = false } = {}) {
 // ---------- Risse (Ansichten) ----------
 export function risseSvg(b, { klein = false } = {}) {
   const u = klein ? 18 : 32, abstand = 28, unten = 26, rand = 8;
-  const breiten = b.risse.map((r) => r.b * u), B = Math.max(rand * 2 + breiten.reduce((x, y) => x + y, 0) + abstand * (b.risse.length - 1), 120), H = rand * 2 + Math.max(...b.risse.map((r) => r.h)) * u + (b.risse.some((r) => r.n) ? unten : 0);
+  // Version 0.125 (ADR 0106): Unter dem Grundriss zeigt ein Pfeil „vorne“, von wo der Aufriss gesehen wird, wie beim Würfelbau.
+  const istGrundriss = (r) => r.n === 'von oben', pfeil = b.risse.some(istGrundriss) ? 24 : 0;
+  const breiten = b.risse.map((r) => r.b * u), B = Math.max(rand * 2 + breiten.reduce((x, y) => x + y, 0) + abstand * (b.risse.length - 1), 120), H = rand * 2 + Math.max(...b.risse.map((r) => r.h)) * u + (b.risse.some((r) => r.n) ? unten : 0) + pfeil;
   const svg = s('svg', { class: `koerperbild rissebild${klein ? ' klein' : ''}`, viewBox: `0 0 ${B} ${H}`, role: 'img', 'aria-label': beschreibung(b) });
   svg.style.maxWidth = `${B}px`;
   svg.append(s('rect', { x: 0, y: 0, width: B, height: H, class: 'blatt' }));
@@ -836,7 +839,12 @@ export function risseSvg(b, { klein = false } = {}) {
       if (!voll.has(String([x + dx, y + dy]))) svg.append(s('line', { x1: X(l[0][0]), y1: Y(l[0][1]), x2: X(l[1][0]), y2: Y(l[1][1]), class: 'rissrand' }));
     }
     for (const [x, y, z] of r.zahlen ?? []) svg.append(s('text', { x: Z(X(x) + u / 2), y: Z(Y(y) - u / 2 + 6), 'text-anchor': 'middle', class: 'risszahl' }, String(z)));
-    if (r.n) svg.append(s('text', { x: Z(x0 + (r.b * u) / 2), y: Z(rand + hMax * u + 19), 'text-anchor': 'middle', class: 'bildtext rissname' }, r.n));
+    if (istGrundriss(r)) {
+      const px = Z(x0 + (r.b * u) / 2 - 14), py = Z(rand + hMax * u + 4);
+      svg.append(s('path', { d: `M${px} ${py + 16} L${px} ${py + 2} M${px - 5} ${py + 8} L${px} ${py + 2} L${px + 5} ${py + 8}`, class: 'pfeil' }),
+        s('text', { x: px + 8, y: py + 16, class: 'bildtext risspfeil' }, 'vorne'));
+    }
+    if (r.n) svg.append(s('text', { x: Z(x0 + (r.b * u) / 2), y: Z(rand + hMax * u + 19 + pfeil), 'text-anchor': 'middle', class: 'bildtext rissname' }, r.n));
     x0 += r.b * u + abstand;
   }
   return svg;

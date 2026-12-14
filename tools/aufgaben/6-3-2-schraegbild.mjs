@@ -3,7 +3,7 @@
 // mit dem Kontrollwert „Breite in Kästchen = 2 · a + b“ oder „Höhe = 2 · c + b“.
 // Stolpersteine aus der Niveauübersicht: verdeckte Kanten durchgezogen oder weggelassen, Tiefe nicht verkürzt oder im falschen Winkel.
 import { sechs } from '../werkzeug.mjs';
-import { zz, wahl, mische, suche, Z, H, zahl, opt, auswahl, kind, U, SB, SICHT, KL, QF, quader, wuerfelBild, prisma, pyramide, bildkarten,
+import { zz, wahl, mische, suche, Z, H, zahl, opt, auswahl, kind, U, SB, SICHT, KL, QF, quader, wuerfelBild, prisma, pyramide, bildkarten, luecken, lk,
   schraegGitter, gitterEcke, streckeVon, gitterLinie, gitterPunkte, B } from './6-3-koerper.mjs';
 
 const S1 = '6.3.2-S1', S2 = '6.3.2-S2';
@@ -154,17 +154,20 @@ function s2() {
   ]);
   sechs(S2, 'M', [
     () => { const m = dreiMasse(); return kanteZeichnen(`Der Quader ist ${m[0]} cm lang, ${m[1]} cm tief und ${m[2]} cm hoch. Zeichne die fehlende Kante ein.`, m, 'FG', H('M', 'Die fehlende Kante läuft nach hinten. Sie ist im Bild verkürzt.', `Für ${m[1]} cm Tiefe ${m[1]} Kästchen nach rechts und ${m[1]} nach oben.`), { fehler: [[[2 * m[1], 2 * m[1]], 'tiefe-nicht-verkuerzt'], [[2 * m[1], 0], 'tiefe-nicht-verkuerzt']] }); },
+    // Version 0.125 (ADR 0106): In der Teststunde 0 % gelöst. Die Zahl wird jetzt in Schritten erfragt; gezeichnet wird weiter im Heft.
     () => { const [a, b, c] = dreiMasse(), w = 2 * a + b;
-      return zahl(`Zeichne das Schrägbild eines Quaders mit a = ${a} cm, b = ${b} cm und c = ${c} cm in dein Heft. Gib an, wie viele Kästchen breit dein Schrägbild ist.`, w,
-        [[2 * a + 2 * b, 'tiefe-nicht-verkuerzt'], [2 * a, 'tiefe-nicht-verkuerzt'], [a + b, 'tiefe-nicht-verkuerzt']], H('M', '1 cm sind 2 Kästchen. Für 1 cm Tiefe geht es 1 Kästchen nach rechts.', `2 · ${a} + ${b} = ${w}`),
-        { nachweis: [SB(a, b, c, [0, 0], { frage: 'breite', wert: w }), `2 · ${a} + ${b} = ${w}`] }); },
+      return luecken(Z(`Zeichne das Schrägbild eines Quaders mit a = ${a} cm, b = ${b} cm und c = ${c} cm in dein Heft.`, 'Ergänze dann die Zahlen.', 'Die Vorderfläche ist {{v}} Kästchen breit.', 'Die Kanten nach hinten gehen {{t}} Kästchen nach rechts.', 'Das ganze Schrägbild ist {{w}} Kästchen breit.'),
+        { v: lk(2 * a), t: lk(b, [[2 * b, 'tiefe-nicht-verkuerzt']]), w: lk(w, [[2 * a + 2 * b, 'tiefe-nicht-verkuerzt'], [2 * a, 'tiefe-nicht-verkuerzt'], [a + b, 'tiefe-nicht-verkuerzt']]) },
+        H('M', '1 cm sind 2 Kästchen. Für 1 cm Tiefe geht es 1 Kästchen nach rechts.', `Vorderfläche 2 · ${a} = ${2 * a}, nach hinten ${b}, zusammen ${2 * a} + ${b} = ${w}.`),
+        { nachweis: [SB(a, b, c, [0, 0], { frage: 'breite', wert: w }), SB(a, b, c, [0, 0], { frage: 'tiefe', wert: b }), `2 · ${a} = ${2 * a}`, `2 · ${a} + ${b} = ${w}`] }); },
     () => { const m = dreiMasse(); return eckeTippen(`Gezeichnet ist die Vorderfläche eines Quaders, der ${m[1]} cm tief ist. Tippe die Stelle an, an der die Ecke G liegt.`, m, 'G', VORNE,
       H('M', 'G liegt hinter F.', `Von F aus ${m[1]} Kästchen nach rechts und ${m[1]} nach oben.`), { namen: ['A', 'B', 'E', 'F'], fehler: [[(o) => plus(P(...m, o, 'F'), [2 * m[1], 2 * m[1]]), 'tiefe-nicht-verkuerzt'], [(o) => plus(P(...m, o, 'F'), [2 * m[1], 0]), 'tiefe-nicht-verkuerzt']] }); },
     () => kanteZeichnen('Zeichne die Kante GH ein.', dreiMasse(), 'GH', H('M', 'GH ist parallel zu EF und genauso lang.', 'Verbinde die Ecken G und H oben hinten.'), { namen: true }),
     () => { const [a, b, c] = dreiMasse(), w = 2 * c + b;
-      return zahl(`Zeichne das Schrägbild eines Quaders mit a = ${a} cm, b = ${b} cm und c = ${c} cm in dein Heft. Gib an, wie viele Kästchen hoch dein Schrägbild ist.`, w,
-        [[2 * c + 2 * b, 'tiefe-nicht-verkuerzt'], [2 * c, 'tiefe-nicht-verkuerzt'], [c + b, 'tiefe-nicht-verkuerzt']], H('M', 'Die Kanten nach hinten gehen auch nach oben: 1 Kästchen je cm.', `2 · ${c} + ${b} = ${w}`),
-        { nachweis: [SB(a, b, c, [0, 0], { frage: 'hoehe', wert: w }), `2 · ${c} + ${b} = ${w}`] }); },
+      return luecken(Z(`Zeichne das Schrägbild eines Quaders mit a = ${a} cm, b = ${b} cm und c = ${c} cm in dein Heft.`, 'Ergänze dann die Zahlen.', 'Die Vorderfläche ist {{v}} Kästchen hoch.', 'Die Kanten nach hinten gehen {{t}} Kästchen nach oben.', 'Das ganze Schrägbild ist {{w}} Kästchen hoch.'),
+        { v: lk(2 * c), t: lk(b, [[2 * b, 'tiefe-nicht-verkuerzt']]), w: lk(w, [[2 * c + 2 * b, 'tiefe-nicht-verkuerzt'], [2 * c, 'tiefe-nicht-verkuerzt'], [c + b, 'tiefe-nicht-verkuerzt']]) },
+        H('M', 'Die Kanten nach hinten gehen auch nach oben: 1 Kästchen je cm.', `Vorderfläche 2 · ${c} = ${2 * c}, nach hinten ${b}, zusammen ${2 * c} + ${b} = ${w}.`),
+        { nachweis: [SB(a, b, c, [0, 0], { frage: 'hoehe', wert: w }), SB(a, b, c, [0, 0], { frage: 'tiefe', wert: b }), `2 · ${c} = ${2 * c}`, `2 · ${c} + ${b} = ${w}`] }); },
     () => { const k = kind(), b = zz(2, 5), [schritt, stimmt] = wahl([[b, true], [2 * b, false]]);
       return auswahl(`${k} zeichnet einen Quader mit ${b} cm Tiefe. Die Kanten nach hinten zeichnet ${k} ${schritt} Kästchen nach rechts und ${schritt} Kästchen nach oben. Beurteile die Zeichnung.`,
         [opt(stimmt ? `Richtig. ${b} cm Tiefe sind ${b} Kästchendiagonalen.` : `Falsch. ${b} cm Tiefe sind nur ${b} Kästchendiagonalen.`, true), opt(stimmt ? `Falsch. Es müssen ${2 * b} Kästchen sein, denn 1 cm sind 2 Kästchen.` : 'Richtig. 1 cm sind immer 2 Kästchen.', false, 'tiefe-nicht-verkuerzt'),
