@@ -1628,6 +1628,11 @@
    "hinweis": "Im Parallelogramm sind gegenüberliegende Winkel gleich groß. Benachbarte Winkel sind zusammen 180°.",
    "kind": "Du weißt jetzt: Im Parallelogramm sind gegenüberliegende Winkel gleich groß und benachbarte zusammen 180°."
   },
+  "viereck-gegenueber-gleich": {
+   "beschreibung": "Übernimmt im Viereck den gegenüberliegenden Winkel, als wären gegenüberliegende Winkel in jedem Viereck gleich groß.",
+   "hinweis": "Gegenüberliegende Winkel sind nur im Parallelogramm gleich groß. Ziehe die drei bekannten Winkel von 360° ab.",
+   "kind": "Du rechnest im Viereck jetzt mit der Winkelsumme 360°."
+  },
   "drachen-winkelpaar": {
    "beschreibung": "Setzt im Drachenviereck das falsche Winkelpaar gleich (die Winkel an der Symmetrieachse statt der beiden anderen).",
    "hinweis": "Falte das Drachenviereck in Gedanken an der Symmetrieachse. Gleich groß sind die Winkel, die dabei aufeinanderfallen.",
@@ -230215,25 +230220,29 @@
        "s": "A",
        "a": "B",
        "b": "D",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "B",
        "a": "C",
        "b": "A",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "C",
        "a": "D",
        "b": "B",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "D",
        "a": "A",
        "b": "C",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       }
      ]
     },
@@ -230342,25 +230351,29 @@
        "s": "A",
        "a": "B",
        "b": "D",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "B",
        "a": "C",
        "b": "A",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "C",
        "a": "D",
        "b": "B",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       },
       {
        "s": "D",
        "a": "A",
        "b": "C",
-       "wert": 90
+       "wert": 90,
+       "grad": true
       }
      ],
      "masse": [

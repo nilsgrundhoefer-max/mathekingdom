@@ -8,6 +8,19 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.127 vom 14.12.2026
+
+### Schüler
+
+- Schritte ordnen beim Konstruieren (Kl. 7 Kap. 2 und 5): Steht die Planfigur schon als Bild über der Aufgabe, gibt es keine Karte „Zeichne eine Planfigur“ mehr. Der Auftrag sagt „Die Planfigur ist schon gezeichnet“ (ADR 0108).
+- Klasse 7, Niveau F und G: Neben dem Quadrat mit Punkt steht „90°“. Bei der Winkelsumme im Dreieck nennt der Tipp den rechten Winkel.
+- Vier Beweise zum Ordnen (7.2.1-W1-E-06, 7.2.1-W2-E-06, 7.2.2-S2-E-06, 7.2.7-O1-E-06) sind so formuliert, dass nur eine Reihenfolge passt.
+- Neue typische Fehler: im Viereck den gegenüberliegenden Winkel übernommen, bei 7.2.2-S2-E-01 bei α + γ stehen geblieben.
+
+### Lehrkraft
+
+- Teststunde exportieren: Bei Aufgaben „Schritte ordnen“ steht die hinterlegte Fehlvorstellung statt „unbekannt“.
+
 ## 0.126 vom 14.12.2026
 
 ### Lehrkraft

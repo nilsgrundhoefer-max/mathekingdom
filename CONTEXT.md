@@ -793,7 +793,7 @@ Der **Erwartungswert** sagt, was ein Spiel auf lange Sicht im Durchschnitt pro S
 _Avoid_: Gewinnerwartung, Mittelwert (für den Erwartungswert), Reingewinn, Preis (für die Auszahlung), Zufallsgröße
 
 **Planfigur**:
-Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet.
+Eine Skizze der gesuchten Figur (Dreieck, in Klasse 7 Kapitel 5 auch Viereck), in der alle gegebenen Seiten, Winkel und Diagonalen markiert sind. In Kapitel 2 steht sie neben jeder Heftaufgabe des Konstruierens und ist maßstabsgetreu gezeichnet. Steht sie als Bild über einer Aufgabe „Schritte ordnen“, ist sie kein Schritt mehr, den das Kind einordnen muss.
 _Avoid_: Skizze, Entwurf
 
 **Lernziel**:

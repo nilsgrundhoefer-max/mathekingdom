@@ -7,7 +7,7 @@
 // - Beschriftungen überdecken keine Linie und keine andere Beschriftung (geprüft von tools/pruefe-layout.mjs).
 // b: { art: 'figur', punkte: [{ n, p: [x, y], zeigen?: false, pos?: Richtung des Namens in Grad, rand?: true (Punkt auf einem Kreis) }],
 //      linien: [{ a, b, n?, stil?: 'hilfs' | 'hoehe' | 'ort' | 'dick', gleich?: 1 | 2, par?: 1 | 2 (Pfeilspitzen für parallele Seiten) }],
-//      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true }], masse: [{ a, b, t, seite?: 1 | −1, ebene?: 1 | 2 (eigene Maßlinie) }],
+//      winkel: [{ s, a, b, n?, wert?, frage?, gleich?: 1 | 2, farbe?, ueber?: true, grad?: true (rechter Winkel mit „90°“, ADR 0108) }], masse: [{ a, b, t, seite?: 1 | −1, ebene?: 1 | 2 (eigene Maßlinie) }],
 //      kreise: [{ m, r, stil? }], titel?,
 //      flaechen?: [{ ecken: [n, …], t?, farbe?, frage? }] (Klasse 9 Kapitel 4, ADR 0081: gefärbte Vielecke mit Beschriftung in der Mitte,
 //      zum Beispiel die Quadrate über den Seiten eines rechtwinkligen Dreiecks) }
@@ -136,6 +136,8 @@ export function figurSvg(b, dazu = {}) {
       svg.append(s('path', { d: `M${PS(S)} L${PS(e1)} L${PS(e2)} L${PS(e3)} Z`, class: 'winkelflaeche', fill: farbe }),
         s('path', { d: `M${PS(e1)} L${PS(e2)} L${PS(e3)}`, class: 'winkelbogen rechter', stroke: farbe }), s('circle', { cx: Z(mp[0]), cy: Z(SY(mp[1])), r: 2.2, fill: farbe, class: 'rechterpunkt' }));
       if (w.n) namen.push(text(setze([34, 44, 56].map((weit) => plus(S, mitte, weit)), w.n, 17), w.n, 'winkelname', farbe));
+      // F und G (ADR 0108): „90°“ neben dem Quadrat.
+      else if (w.grad) { const ort = setze([[0, 34], [0, 44], [25, 36], [-25, 36], [25, 46], [-25, 46], [30, 58], [-30, 58], [0, 56], [0, 70]].map(([dreh, weit]) => plus(S, richtung(von + 45 + dreh), weit)), '90°', 15); winkelnamen.push([ort, 5 + 4.6 * 3]); namen.push(text(ort, '90°', 'winkelname wert', farbe)); }
       return;
     }
     const rb = w.r ?? (groesse < 40 ? 36 : 26), p = plus(S, u, rb), q = plus(S, v, rb);

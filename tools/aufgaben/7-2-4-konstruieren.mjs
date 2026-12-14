@@ -178,17 +178,17 @@ function k2() {
       H(n, 'Die beiden Winkel sind schon an A und an B angetragen.', 'C liegt auf beiden freien Schenkeln.', 'Folge beiden Schenkeln bis zu ihrem Schnittpunkt.'), { nachweis: [{ art: 'ort', bedingungen: [{ art: 'auf', a: A, b: EA }, { art: 'auf', a: B, b: EB }] }] }); };
   sechs(K2, 'F', [
     () => tippC('F', (t) => Z('Die Seite c ist schon gezeichnet.', `Der Kreis um A hat den Radius b = ${t.b} Kästchen.`, `Der Kreis um B hat den Radius a = ${t.a} Kästchen.`, 'Tippe die Ecke C oberhalb von c an.')),
-    () => ordnen(Z('Ein Dreieck aus drei Seiten wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.sss, H('F', 'Zuerst kommt immer die Planfigur.', 'Danach zeichnest du die erste Seite.', 'Die Kreisbögen brauchen A und B.'), { bild: planfigur(angaben('sss', 'F')) }),
+    () => ordnen(Z('Ein Dreieck aus drei Seiten wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.sss, H('F', 'Du beginnst mit der Seite c.', 'Die Kreisbögen brauchen A und B.', 'C ist der Schnittpunkt der Bögen.'), { bild: planfigur(angaben('sss', 'F')) }),
     () => wswGitter('F', Z('An A und B sind die Winkel schon angetragen.', 'Tippe die Ecke C an.')),
     () => tippC('F', (t) => Z('Die Kreise um A und B sind schon gezeichnet.', 'C liegt auf beiden Kreisen.', 'Tippe C oberhalb von c an.')),
-    () => ordnen(Z('Ein Dreieck aus einer Seite und zwei Winkeln wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.wsw, H('F', 'Zuerst kommt die Planfigur.', 'Die Winkel trägst du an den Enden der Seite c an.', 'Zuletzt findest du C.'), { bild: planfigur(angaben('wsw', 'F')) }),
+    () => ordnen(Z('Ein Dreieck aus einer Seite und zwei Winkeln wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.wsw, H('F', 'Du beginnst mit der Seite c.', 'Die Winkel trägst du an den Enden der Seite c an.', 'Zuletzt findest du C.'), { bild: planfigur(angaben('wsw', 'F')) }),
     () => { const t = sssGitter();
       return gitterLinie(Z('Die Ecken A, B und C sind schon da.', 'Zeichne die Seite b ein.'), t.g({ punkte: [PT('A', ...t.A), PT('B', ...t.B), PT('C', ...t.C)], linien: [LN('c', t.A, t.B, 'strecke'), LN('a', t.B, t.C, 'strecke')] }), 'strecke', { art: 'strecke', a: t.A, b: t.C }, [t.A, t.C],
         [[{ art: 'strecke', a: t.A, b: t.B }, 'seite-ecke-vertauscht']], H('F', 'Die Seite b liegt der Ecke B gegenüber.', 'Die Seite a verbindet B und C.', 'Verbinde A mit C.')); },
   ]);
   sechs(K2, 'G', [
     () => tippC('G', (t) => Z(`Die Kreise haben die Radien b = ${t.b} und a = ${t.a} Kästchen.`, 'Tippe die Ecke C oberhalb von c an.')),
-    () => ordnen(Z('Ein Dreieck aus zwei Seiten und dem Winkel dazwischen wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.sws, H('G', 'Zuerst kommt die Planfigur.', 'Den Winkel α trägst du an der Ecke A an.', 'Die Länge b misst du auf dem freien Schenkel ab.'), { bild: planfigur(angaben('sws', 'F')) }),
+    () => ordnen(Z('Ein Dreieck aus zwei Seiten und dem Winkel dazwischen wird konstruiert.', 'Bringe die Schritte in die richtige Reihenfolge.'), SCHRITTE.sws, H('G', 'Du beginnst mit der Seite c.', 'Den Winkel α trägst du an der Ecke A an.', 'Die Länge b misst du auf dem freien Schenkel ab.'), { bild: planfigur(angaben('sws', 'F')) }),
     () => heft('G', 'sss', wahl(['α', 'β', 'γ'])),
     () => wswGitter('G', Z('An A und B sind die Winkel angetragen.', 'Tippe die Ecke C an.')),
     () => heft('G', 'wsw', wahl(['a', 'b'])),

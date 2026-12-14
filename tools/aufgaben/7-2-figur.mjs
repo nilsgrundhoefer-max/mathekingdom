@@ -138,7 +138,18 @@ export const zahl = (text, loesung, fl, hilfen, extra) => zahlRoh(text, loesung,
 export const auswahl = auswahlRoh;
 export const lk = (loesung, fl = []) => [loesung, fehler(loesung, fl)];
 export const luecken = lueckenRoh;
-export const ordnen = (text, schritte, hilfen, extra) => ordnenRoh(text, schritte, hilfen, { sonst: 'konstruktion-reihenfolge', nachweis: [{ art: 'schritte' }], ...extra });
+// Steht die Planfigur schon als Bild über der Aufgabe, gibt es keine Karte „Zeichne eine Planfigur …“ (ADR 0108, Teststunde 7a vom 14.12.2026:
+// die Kinder legten sie ans Ende). Gemischt wird wie vorher mit allen Karten, damit die Zufallszahlen der folgenden Aufgaben gleich bleiben.
+const PLANFIGUR_KARTE = /^Zeichne (zuerst )?eine Planfigur/;
+export const ordnen = (text, schritte, hilfen, extra) => {
+  const a = ordnenRoh(text, schritte, hilfen, { sonst: 'konstruktion-reihenfolge', nachweis: [{ art: 'schritte' }], ...extra });
+  if (!extra?.bild || !PLANFIGUR_KARTE.test(a.loesung[0])) return a;
+  const loesung = a.loesung.slice(1), gleich = (x, y) => x.join() === y.join();
+  let karten = a.karten.filter((k) => k !== a.loesung[0]);
+  for (let i = 0; i < karten.length && (gleich(karten, loesung) || gleich(karten, [...loesung].reverse())); i++) karten = [...karten.slice(1), karten[0]];
+  const auftrag = /(Ordne|Bringe) die Schritte/;
+  return { ...a, text: a.text.replace(auftrag, `Die Planfigur ist schon gezeichnet.${a.text.includes('\n') ? '\n' : ' '}$1 die übrigen Schritte`), karten, loesung };
+};
 export const BEZ = (paar, welche, extra = {}) => ({ art: 'beziehung', paar, ...(welche ? { welche } : {}), ...extra });
 export const FIG = (winkel, extra = {}) => ({ art: 'figur', winkel, ...extra });
 // Rechnung mit Gradzahlen: „180° − 40° = 140°“.
