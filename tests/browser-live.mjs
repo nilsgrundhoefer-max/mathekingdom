@@ -161,8 +161,8 @@ for (const [breite, hoehe] of [[1366, 768], [1920, 1080], [1280, 800]]) {
     await seite.setViewportSize({ width: breite, height: hoehe });
 
     // Tafelbild: Eine Aufgabe mit Bild zeigt ihr Bild auch an der Tafel.
-    await seite.click('[data-tab=stunde]');
-    await seite.locator('.impulse button', { hasText: 'Tafelbild zeigen' }).first().click();
+    // Seit 0.126 (ADR 0107) öffnet sich das Tafelbild aus Auswerten › Klasse, nicht mehr aus der Stunde.
+    await seite.locator('#naechste-stunde [data-tafelbild], #ansehen-klasse [data-tafelbild]').first().click();
     await seite.waitForSelector('.tafelbild');
     // Seit dem Lehrer-Audit 0.116 (B04) steht die Aufgabe im Rahmen, so wie das Schüler-Dashboard sie zeigt, ohne Prüfen-Knopf.
     const rahmen = seite.frameLocator('#tafel-rahmen');

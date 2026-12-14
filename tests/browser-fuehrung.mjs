@@ -258,7 +258,10 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   const marke = async (code) => ((await lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).count()) ? lehrer.locator(`[data-schueler="${code}"] [data-kapitelmarke]`).innerText() : null);
   assert.deepEqual([await marke(lea), await marke(tim), await marke(mia)], ['voraus', 'fertig', null]);
   assert.match(await lehrer.innerText('#zaehler-fertig'), /★\s*2 fertig/);
-  assert.match(await lehrer.innerText('#impuls-kapitel-fertig'), /Kapitel fertig: 2 Kinder sind mit Kapitel 1 fertig \(.*\)\. Sie dürfen in Kapitel 2 vorausarbeiten\./);
+  // Seit 0.126 (ADR 0107) steht „Kapitel fertig“ unter Auswerten › Klasse.
+  await lehrer.click('[data-tab=auswerten]');
+  assert.match(await lehrer.innerText('#hinweis-kapitel-fertig'), /Kapitel fertig: 2 Kinder sind mit Kapitel 1 fertig \(.*\)\. Vorausarbeiten in Kapitel 2 ist möglich\./);
+  await lehrer.click('[data-tab=stunde]');
   if (bilder) await lehrer.screenshot({ path: `${bilder}/09-lehrkraft-jetzt.png`, fullPage: true });
   // Die Einstellung steht unter Verwalten › Prüfungen und landet in der Klassendatei.
   await lehrer.click('[data-tab=verwalten]');
@@ -274,8 +277,8 @@ const imFenster = async (seite, sel) => { const b = await seite.locator(sel).bou
   let inhalt = null;
   for (let i = 0; i < 50 && inhalt?.vorausarbeiten !== false; i++) { await lehrer.waitForTimeout(200); inhalt = await liesDatei(); }
   assert.equal(inhalt?.vorausarbeiten, false);
-  await lehrer.click('[data-tab=stunde]');
-  assert.match(await lehrer.innerText('#impuls-kapitel-fertig'), /Vorausarbeiten ist ausgeschaltet/);
+  await lehrer.click('[data-tab=auswerten]');
+  assert.match(await lehrer.innerText('#hinweis-kapitel-fertig'), /Vorausarbeiten ist ausgeschaltet/);
   await kontext.close();
 }
 

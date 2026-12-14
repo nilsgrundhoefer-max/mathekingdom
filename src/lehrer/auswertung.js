@@ -255,21 +255,6 @@ export function abgelaufeneHilferufe(staende, jetzt) {
   return liste.sort((a, b) => (a.seit < b.seit ? -1 : 1));
 }
 
-// Woran arbeitet die Klasse gerade? Lernziele mit mehreren Schülern, die dort gerade wenig Erfolg haben.
-// Version 0.79: nur Bearbeitungen der laufenden Stunde, ohne Einstiegscheck. Ohne `jetzt` zählt alles (alte Aufrufe).
-export function klasseHaengt(staende, index, mindestens = 3, jetzt = null) {
-  const je = new Map();
-  const grenze = jetzt == null ? -Infinity : new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
-  for (const { code, stand } of staende) {
-    const letzte = stand.versuche.filter((x) => !x.einstieg && new Date(x.t).getTime() >= grenze).slice(-3);
-    if (letzte.length < 2 || letzte.some((x) => x.richtig)) continue;
-    const lz = letzte.at(-1).lernziel;
-    if (!letzte.every((x) => x.lernziel === lz)) continue;
-    je.set(lz, [...(je.get(lz) ?? []), code]);
-  }
-  return [...je].filter(([, codes]) => codes.length >= mindestens).map(([lernziel, codes]) => ({ lernziel, codes }));
-}
-
 // ---------- Live-Status ----------
 export const SITZUNG_MINUTEN = 90;   // ältere Daten zählen nicht mehr zur laufenden Stunde
 export const BLOCKIERT_FEHLVERSUCHE = 3;
@@ -340,22 +325,10 @@ export function lernbegleiter(staende, lernziel, zielniveaus, jetzt, ausser, hoe
     .slice(0, hoechstens).map(({ code }) => code);
 }
 
-// Dieselbe Fehlvorstellung bei mehreren Schülern in der laufenden Stunde: Anlass für einen Mini-Workshop.
-export function fehlerHaeufung(staende, jetzt, mindestens = 3) {
-  const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
-  const je = new Map();
-  for (const { code, stand } of staende) for (const x of stand.versuche) {
-    if (new Date(x.t).getTime() < grenze || x.einstieg) continue;
-    for (const f of x.fehlvorstellungen ?? []) { if (!je.has(f)) je.set(f, new Set()); je.get(f).add(code); }
-  }
-  return [...je].filter(([, codes]) => codes.size >= mindestens).map(([fehlvorstellung, codes]) => ({ fehlvorstellung, codes: [...codes] }))
-    .sort((a, b) => b.codes.length - a.codes.length);
-}
-
-// Schnellläufer: hat in der laufenden Stunde einen Meilenstein gemeistert.
+// Schnellläufer: hat seit `ab` (Zeitpunkt in ms, ohne Angabe die laufende Stunde) einen Meilenstein gemeistert.
 // Lehrer-Audit 0.116 (B02): Mit `kapitelId` zählen nur Meilensteine dieses Kapitels (des Aktuellen Kapitels der Klasse).
-export function schnelllaeufer(staende, pool, index, zielniveaus, jetzt, kapitelId = null) {
-  const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
+export function schnelllaeufer(staende, pool, index, zielniveaus, jetzt, kapitelId = null, ab = null) {
+  const grenze = ab ?? new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   const liste = [];
   const kapitel = kapitelId ? pool.kapitel.filter((k) => k.id === kapitelId) : pool.kapitel;
   for (const { code, stand } of staende) for (const u of kapitel.flatMap((k) => k.unterkapitel)) {
@@ -615,20 +588,6 @@ export function heftQuote(stand) {
   return { gesamt: c.length, richtig: c.filter((x) => x.richtig).length, quote: anteil(c.filter((x) => x.richtig).length, c.length) };
 }
 
-// ---------- Tafelbild (ADR 0014) ----------
-// Die Aufgabe, an der die Klasse eine Fehlvorstellung am häufigsten gezeigt hat, mit allen Antworten ohne Namen.
-// Version 0.79: Mit `jetzt` zählt zuerst die laufende Stunde, damit das Tafelbild zu dem passt, was die Kinder gerade vor sich haben.
-export function tafelAufgabe(staende, fehlvorstellung, jetzt = null) {
-  const zaehle = (grenze) => {
-    const je = new Map();
-    for (const { stand } of staende) for (const v of stand.versuche) {
-      if (v.einstieg || new Date(v.t).getTime() < grenze || !(v.fehlvorstellungen ?? []).includes(fehlvorstellung)) continue;
-      je.set(v.aufgabe, (je.get(v.aufgabe) ?? 0) + 1);
-    }
-    return [...je].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
-  };
-  return (jetzt != null ? zaehle(new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000) : null) ?? zaehle(-Infinity);
-}
 // Elternbericht (Version 0.81, ADR 0067): eine Seite in Alltagssprache. Zahlen statt Quoten, keine Anforderungsbereiche, keine Notiz.
 // kann: Lernziele mit Siegel. uebt: begonnene Lernziele ohne Siegel, die wackeligen zuerst.
 export function elternbericht(stand, pool, index) {
@@ -683,9 +642,10 @@ export function vorwissen(staende, pool, kapitelId) {
   }
   return { fertig, uebersprungen, empfehlungen, meilensteine: kapitel.unterkapitel.map((u) => je.get(u.id)).filter(Boolean).map((z) => ({ ...z, quote: anteil(z.richtig, z.gesamt) })) };
 }
-// Brücken-Impulse: In der laufenden Stunde ist ein Lernziel wackelig, und eine Voraussetzung hat noch kein Siegel (oder ist aufzufrischen).
-export function brueckenImpulse(staende, index, jetzt) {
-  const grenze = new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
+// Brücken-Hinweise: Ein Lernziel, an dem seit `ab` (Zeitpunkt in ms, ohne Angabe die laufende Stunde) gearbeitet wurde, ist wackelig,
+// und eine Voraussetzung hat noch kein Siegel (oder ist aufzufrischen).
+export function brueckenHinweise(staende, index, jetzt, ab = null) {
+  const grenze = ab ?? new Date(jetzt).getTime() - SITZUNG_MINUTEN * 60000;
   const liste = [];
   for (const { code, stand } of staende) {
     const heute = new Set(stand.versuche.filter((v) => !v.einstieg && new Date(v.t).getTime() >= grenze).map((v) => v.lernziel));

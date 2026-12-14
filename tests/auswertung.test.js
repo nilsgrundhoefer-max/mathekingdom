@@ -89,16 +89,6 @@ test('Hilfe-Warteschlange: Reihenfolge nach Eingang, gleiche Lernziele werden ge
   assert.equal(schlange[0].gleiche, 2);
 });
 
-test('Klasse hängt: mehrere Schüler scheitern gerade am selben Lernziel', () => {
-  const staende = ['5A-AAAA', '5A-BBBB', '5A-CCCC'].map((code) => {
-    const stand = neu(code);
-    for (const a of aufgaben(S2, 'G').slice(0, 2)) L.verbuche(stand, a, b({ geloest: false }), 'G', JETZT);
-    return { code, stand };
-  });
-  assert.deepEqual(A.klasseHaengt(staende, index), [{ lernziel: S2, codes: ['5A-AAAA', '5A-BBBB', '5A-CCCC'] }]);
-  assert.deepEqual(A.klasseHaengt(staende.slice(0, 2), index), []);
-});
-
 test('Berichtstabellen: acht Blätter, Namen aus der Namensliste', () => {
   const stand = neu();
   L.verbuche(stand, aufgaben(S2, 'G')[0], b(), 'G', JETZT);
@@ -158,7 +148,7 @@ test('Live-Status: Hilferuf, blockiert, beobachten, im Flow, inaktiv, nicht da',
   assert.notEqual(mit((st) => { for (let i = 0; i < 2; i++) L.verbuche(st, g[i], b({ geloest: false, versuche: 2 }), 'G', '2026-11-16T10:2' + i + ':00Z'); st.aktiv = { aufgabe: g[2].id, seit: '2026-11-17T10:29:30Z' }; }).status, 'blockiert');
 });
 
-test('Impulse: Lernbegleiter, Fehlerhäufung, Schnellläufer', () => {
+test('Hinweise: Lernbegleiter und Schnellläufer', () => {
   const g = aufgaben(S2, 'G');
   const gut = neu('5A-GUTE');
   for (let i = 0; i < 3; i++) L.verbuche(gut, g[i], b(), 'G', '2026-11-17T10:2' + (i + 7) + ':00Z');
@@ -169,14 +159,6 @@ test('Impulse: Lernbegleiter, Fehlerhäufung, Schnellläufer', () => {
   assert.deepEqual(A.lernbegleiter(staende, S2, {}, JETZT, '5A-HILF'), ['5A-GUTE']);
   assert.deepEqual(A.lernbegleiter(staende, S2, {}, JETZT, '5A-GUTE'), []);
 
-  const drei = ['5A-AAAA', '5A-BBBB', '5A-CCCC'].map((code) => {
-    const st = neu(code);
-    L.verbuche(st, g[0], b({ geloest: false, versuche: 2, fehlvorstellungen: ['sub-uebertrag-vergessen'] }), 'G', '2026-11-17T10:20:00Z');
-    return { code, stand: st };
-  });
-  assert.deepEqual(A.fehlerHaeufung(drei, JETZT), [{ fehlvorstellung: 'sub-uebertrag-vergessen', codes: ['5A-AAAA', '5A-BBBB', '5A-CCCC'] }]);
-  assert.deepEqual(A.fehlerHaeufung(drei.slice(0, 2), JETZT), []);
-
   // Station Subtrahieren ganz abgeschlossen
   const fertig = neu('5A-FERT');
   for (const kurz of ['S1', 'S2', 'S3', 'S4', 'S5']) for (let i = 0; i < 3; i++) L.verbuche(fertig, aufgaben(`5.3.3-${kurz}`, 'G')[i], b(), 'G', '2026-11-17T10:15:00Z');
@@ -186,6 +168,10 @@ test('Impulse: Lernbegleiter, Fehlerhäufung, Schnellläufer', () => {
   // Lehrer-Audit 0.116 (B02): nur Meilensteine des Aktuellen Kapitels.
   assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, JETZT, '5.3').length, 1);
   assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, JETZT, '5.1').length, 0);
+  // Seit 0.126 (ADR 0107): Am nächsten Tag zählt ohne `ab` nichts mehr, mit der letzten Woche schon.
+  const morgen = '2026-11-18T09:00:00Z', woche = new Date(morgen).getTime() - 7 * 86400000;
+  assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, morgen, '5.3').length, 0);
+  assert.equal(A.schnelllaeufer([{ code: '5A-FERT', stand: fertig }], pool, index, { '5A-FERT': 'G' }, morgen, '5.3', woche).length, 1);
 });
 
 test('Anforderungsbereiche, Wirkung der Hilfen und Aufgaben-Audit', () => {
@@ -338,7 +324,6 @@ test('Sicherheitsprofil und Tafelbild: Vierfeldertafel und häufigste erste fals
   const p = A.sicherheitsProfil([...a.stand.versuche, ...b.stand.versuche]);
   assert.deepEqual([p.gesamt, p.sicherRichtig, p.sicherFalsch, p.unsicherRichtig, p.unsicherFalsch], [3, 1, 1, 0, 1]);
   assert.deepEqual(p.fehler, [{ fehlvorstellung: 'f1', anzahl: 1 }]);
-  assert.equal(A.tafelAufgabe([a, b], 'f1'), 'x');
   assert.deepEqual(A.tafelbild([a, b], 'x'), { bearbeitet: 3, richtig: 1, falsche: [{ antwort: '7', anzahl: 2 }] });
   assert.deepEqual(A.heftQuote({ heftchecks: [{ richtig: true }, { richtig: false }] }), { gesamt: 2, richtig: 1, quote: 0.5 });
 });
@@ -360,16 +345,19 @@ test('Vorwissen: Anteil gelöster Einstiegsaufgaben je Meilenstein, Empfehlungen
   assert.ok(e.aufgaben.every((id) => A.lernzielZustand(a, index.aufgabe.get(id).lernziel) === 'offen'));
 });
 
-test('Brücken-Impuls: wackelig in dieser Stunde und eine Voraussetzung ohne Siegel', () => {
+test('Brücken-Hinweis: wackelig in dieser Stunde und eine Voraussetzung ohne Siegel', () => {
   const stand = neu();
   const g = aufgaben(S2, 'G');
   for (let i = 0; i < 4; i++) L.verbuche(stand, g[i], b({ geloest: false, versuche: 2 }), 'G', '2026-11-17T10:10:00Z');
-  const liste = A.brueckenImpulse([{ code: '5A-AAAA', stand }], index, JETZT);
+  const liste = A.brueckenHinweise([{ code: '5A-AAAA', stand }], index, JETZT);
   assert.equal(liste.length, 1);
   assert.equal(liste[0].lernziel, S2);
   assert.equal(liste[0].genommen, false);
   assert.ok(liste[0].voraussetzungen.some((v) => v.zustand === 'offen'));
-  assert.deepEqual(A.brueckenImpulse([{ code: '5A-AAAA', stand }], index, '2026-11-17T14:00:00Z'), [], 'nur in der laufenden Stunde');
+  assert.deepEqual(A.brueckenHinweise([{ code: '5A-AAAA', stand }], index, '2026-11-17T14:00:00Z'), [], 'ohne `ab` nur in der laufenden Stunde');
+  // Seit 0.126 (ADR 0107) zählt unter Auswerten die letzte Woche.
+  const woche = new Date('2026-11-17T14:00:00Z').getTime() - 7 * 86400000;
+  assert.equal(A.brueckenHinweise([{ code: '5A-AAAA', stand }], index, '2026-11-17T14:00:00Z', woche).length, 1);
 });
 
 test('Grundlagen-Hinweis: erst ab dem zweiten Mal, mit dem Baustein des Lernziels', () => {
@@ -425,16 +413,6 @@ test('Überwunden zählt nur Aufgaben, bei denen die Fehlvorstellung hinterlegt 
   // Für die Lehrkraft: einmal gezeigt ist noch kein aktiver Fehler.
   assert.equal(A.fehlerStand([liste[0]], index)[0].status, 'einmal');
   assert.equal(A.fehlerStand([liste[0], v(mit[1], false, '2026-11-17T10:30:00Z')], index)[0].status, 'aktiv');
-});
-
-test('„Kommen hier nicht weiter“ wertet nur die laufende Stunde', () => {
-  const staende = ['5A-AAAA', '5A-BBBB', '5A-CCCC'].map((code) => {
-    const stand = neu(code);
-    for (const a of aufgaben(S2, 'G').slice(0, 3)) L.verbuche(stand, a, b({ geloest: false, versuche: 2 }), 'G', '2026-11-17T10:10:00Z');
-    return { code, stand };
-  });
-  assert.equal(A.klasseHaengt(staende, index, 3, JETZT).length, 1);
-  assert.deepEqual(A.klasseHaengt(staende, index, 3, '2026-11-18T10:30:00Z'), []);
 });
 
 test('Kann mehr: wer rät oder schon auf E steht, fehlt', () => {
