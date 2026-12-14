@@ -951,7 +951,8 @@ export function ueberspringeEinstieg(stand, kapitelId, jetzt) {
 }
 
 // ---------- Grundlagen-Schleife (ADR 0015) ----------
-// Kommt ein Kind auf G bei einem Lernziel nicht weiter, übt es zuerst die Grundlage auf F und kehrt nach drei richtigen
+// Kommt ein Kind auf G bei einem Lernziel nicht weiter (zwei Aufgaben trotz Lösungsschritt nicht gelöst, wackelig oder seit 0.128
+// drei der letzten fünf nicht gelöst wie beim Absinken), übt es zuerst die Grundlage auf F und kehrt nach drei richtigen
 // Aufgaben von selbst zurück. Die Schleife gilt je Lernziel. F wird nie gewählt oder empfohlen.
 // stand.grundlage[lernziel] = { aktiv, ab, mal, t, zurueckAb? }: ab und zurueckAb sind Stellen im Versuchsprotokoll.
 export const GRUNDLAGE_RICHTIGE = 3;
@@ -982,7 +983,9 @@ export function pruefeGrundlage(stand, aufgabe, jetzt, index = null) {
   const ohneErfolg = v.filter((x) => !x.richtig && hatKarte(x, 'loesungsschritt')).length;
   const schritte = v.filter((x) => hatKarte(x, 'loesungsschritt')).length;
   const wackelig = (v.length >= WACKELIG_AB && v.filter((x) => x.richtig).length / v.length < 0.5) || schritte >= 2;
-  if (ohneErfolg < GRUNDLAGE_OHNE_ERFOLG && !wackelig) return null;
+  // Version 0.128 (ADR 0109): Auch die Absinkregel (3 der letzten 5 nicht gelöst) führt von Silber zur Grundlage, ohne Kärtchen.
+  const sinkt = v.slice(-RUNTER_AUS).filter((x) => !x.richtig).length >= RUNTER_FALSCH;
+  if (ohneErfolg < GRUNDLAGE_OHNE_ERFOLG && !wackelig && !sinkt) return null;
   (stand.grundlage ??= {})[id] = { aktiv: true, ab: stand.versuche.length, mal: (g?.mal ?? 0) + 1, t: jetzt };
   return { art: 'beginnt', richtige: 0, mal: stand.grundlage[id].mal };
 }

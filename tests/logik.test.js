@@ -766,12 +766,16 @@ test('Grundlagen-Schleife: zwei Aufgaben trotz Lösungsschritt nicht gelöst, da
   assert.equal(stand.grundlage[S2].mal, L.GRUNDLAGE_HINWEIS_AB);
 });
 
-test('Grundlagen-Schleife: beginnt auch bei einem wackeligen Lernziel, nicht auf M und nicht bei Ziel F', () => {
+test('Grundlagen-Schleife: beginnt auch nach drei von fünf nicht gelösten, nicht auf M und nicht bei Ziel F', () => {
   const g = aufgaben(S2, 'G'), m = aufgaben(S2, 'M');
   const falsch = ok({ geloest: false, versuche: 2 });
-  const wackelig = neu();
-  for (let i = 0; i < 3; i++) assert.equal(L.verbuche(wackelig, g[i], falsch, 'G', 't', index).grundlage, null);
-  assert.equal(L.verbuche(wackelig, g[3], falsch, 'G', 't', index).grundlage.art, 'beginnt');
+  // Seit 0.128 (ADR 0109): Die Absinkregel (3 der letzten 5 nicht gelöst) führt von Silber zur Grundlage, auch ohne Kärtchen.
+  const sinkt = neu();
+  for (let i = 0; i < 2; i++) assert.equal(L.verbuche(sinkt, g[i], falsch, 'G', 't', index).grundlage, null);
+  assert.equal(L.verbuche(sinkt, g[2], falsch, 'G', 't', index).grundlage.art, 'beginnt');
+  // Zwei falsche zwischen richtigen reichen nicht.
+  const gemischt = neu();
+  for (const [i, gut] of [[0, false], [1, true], [2, false], [3, true], [4, true]]) assert.equal(L.verbuche(gemischt, g[i], gut ? ok() : falsch, 'G', 't', index).grundlage, null);
   const aufM = neu();
   for (let i = 0; i < 5; i++) assert.equal(L.verbuche(aufM, m[i], falsch, 'M', 't', index).grundlage, null);
   const zielF = neu();

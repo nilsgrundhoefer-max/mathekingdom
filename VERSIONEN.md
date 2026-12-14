@@ -8,6 +8,16 @@ Die oberste Version gilt. `npm run build` liest Nummer, Datum und Punkte von hie
 
 Wurde eine Version im Schulnetz geprüft und lief dort ohne Probleme, steht direkt unter ihrer Überschrift die Zeile „Im Schulnetz erprobt am <TT.MM.JJJJ>.“ Auf diesen Stand ist Verlass, wenn eine spätere Version Probleme macht. Die Zeile erscheint nicht im Dashboard.
 
+## 0.128 vom 14.12.2026
+
+### Schüler
+
+- Silber → Bronze: Wer auf Silber drei der letzten fünf Aufgaben eines Lernziels nicht löst, übt jetzt auch ohne Lösungsschritt-Kärtchen die Grundlage auf Bronze und kehrt nach drei richtigen von selbst zurück (ADR 0109).
+
+### Lehrkraft
+
+- Der Hinweis „Grundlage zum zweiten Mal“ kann dadurch häufiger erscheinen.
+
 ## 0.127 vom 14.12.2026
 
 ### Schüler

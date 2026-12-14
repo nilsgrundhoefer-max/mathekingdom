@@ -346,7 +346,7 @@ Der Baustein, den ein Lernziel voraussetzt und den seine F-Aufgaben üben, in ei
 _Avoid_: Förderaufgabe, Bronze-Aufgabe
 
 **Grundlagen-Schleife**:
-Der Umweg über F bei einem einzelnen Lernziel: Löst ein Schüler auf G zwei Aufgaben trotz Lösungsschritt-Kärtchen nicht oder wird das Lernziel wackelig, kommen F-Aufgaben, bis drei richtig sind. Dann geht es von selbst zurück. Beim zweiten Mal erfährt es die Lehrkraft als Hinweis mit dem Namen der Grundlage.
+Der Umweg über F bei einem einzelnen Lernziel: Löst ein Schüler auf G zwei Aufgaben trotz Lösungsschritt-Kärtchen nicht, löst er drei der letzten fünf nicht (dieselbe Regel wie beim Absinken von Gold auf Silber) oder wird das Lernziel wackelig, kommen F-Aufgaben, bis drei richtig sind. Dann geht es von selbst zurück. Beim zweiten Mal erfährt es die Lehrkraft als Hinweis mit dem Namen der Grundlage.
 _Avoid_: Abstieg, Herunterstufen
 
 **Nachweis**:
